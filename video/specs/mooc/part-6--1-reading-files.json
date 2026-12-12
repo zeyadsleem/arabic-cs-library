@@ -1,0 +1,218 @@
+{
+ "id": "mooc/part-6--1-reading-files",
+ "book": "mooc",
+ "title": "Reading Files (قراءة الملفات)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 6 · Reading Files (الجزء 6 · قراءة الملفات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-6-1-p01",
+   "eyebrow": "البيانات تسكن في ملف",
+   "eyebrow_en": "Data lives in a file",
+   "title": "قراءة الملفات",
+   "title_en": "Reading Files",
+   "title_px": 100,
+   "byline": "الجزء 6 · القسم الأول · برمجة بايثون 2026",
+   "lede": "نفتح ملفًا بجملة with، ونقرأ محتواه كاملًا أو سطرًا بسطر، ثم نفصل حقول كل سطر لنقرأ ملفات CSV.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "جملة with تفتح وتغلق"
+    },
+    {
+     "value": "2",
+     "label": "طريقتان للقراءة"
+    },
+    {
+     "value": "3",
+     "label": "أسطر في ملف المثال"
+    }
+   ],
+   "narration": "كل ما كتبناه حتى الآن يعيش في الذاكرة ويزول مع البرنامج. اليوم نقرأ من ملف: نفتحه بجملة with، ونقرأ محتواه كاملًا أو سطرًا بسطر، ثم نفصل حقول كل سطر لنقرأ ملفات CSV.",
+   "reveal_at": "auto",
+   "duration": 19.0
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-1-p02",
+   "kicker": "الجزء 6 · القسم الأول",
+   "kicker_en": "Part 6 · Section 1",
+   "title": "جملة with",
+   "title_en": "The with statement",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "جملة with تفتح الملف",
+    "الكتلة تعمل والملف مفتوح",
+    "الإغلاق تلقائي بعد الكتلة"
+   ],
+   "code": "with open(\"example.txt\") as new_file:\n    contents = new_file.read()\n    print(contents)",
+   "code_caption": "أبسط طريقة لتضمين ملف في برنامج",
+   "narration": "أبسط طريقة لتضمين ملف في برنامج هي جملة with. سطر الترويسة يفتح الملف، ثم تأتي الكتلة التي يمكن الوصول إلى الملف من خلالها، وبعد الكتلة يُغلق الملف تلقائيًا ولا يمكن الوصول إليه بعد ذلك.",
+   "reveal_at": "auto",
+   "duration": 16.24
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-1-p03",
+   "kicker": "الجزء 6 · القسم الأول",
+   "kicker_en": "Part 6 · Section 1",
+   "title": "ما تعيده read",
+   "title_en": "What read returns",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "المقبض يصل إلى الملف المفتوح",
+    "الدالة read تعيد المحتوى كاملًا",
+    "سلسلة واحدة فيها فواصل أسطر"
+   ],
+   "code": "contents = new_file.read()\nprint(contents)",
+   "code_caption": "read تعيد الملف كله سلسلة واحدة، والطبع يُظهر فواصل الأسطر",
+   "narration": "المتغيّر الذي يعطينا إياه سطر with هو مقبض الملف، ومن خلاله نصل إلى الملف وهو مفتوح. والدالة read تعيد محتويات الملف كسلسلة نصية واحدة، فواصل الأسطر داخلها محرفان مرئيان لا أسطر منفصلة.",
+   "reveal_at": "auto",
+   "duration": 19.4
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-1-p04",
+   "kicker": "الجزء 6 · القسم الأول",
+   "kicker_en": "Part 6 · Section 1",
+   "title": "سطرًا بسطر",
+   "title_en": "Line by line",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الملف النصي قائمة من السلاسل",
+    "الحلقة for تمرّ على سطر واحد",
+    "الإزالة بالميثود replace"
+   ],
+   "code": "with open(\"example.txt\") as new_file:\n    for line in new_file:\n        line = line.replace(\"\\n\", \"\")\n        count += 1\n        print(\"Line\", count, line)",
+   "code_caption": "عدّ الأسطر وطبعها مع أطوالها",
+   "narration": "لكننا في الغالب نريد المرور على الملف سطرًا بسطر. فكّر في الملف النصي كقائمة من السلاسل النصية، كل سلسلة سطر. والحلقة for تأخذ سطرًا في كل دورة، ونزيل فاصل السطر بالميثود replace كي يصحّ الطول والطبع.",
+   "reveal_at": "auto",
+   "duration": 18.76
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-1-p05",
+   "kicker": "الجزء 6 · القسم الأول",
+   "kicker_en": "Part 6 · Section 1",
+   "title": "تقسيم السطر",
+   "title_en": "Splitting a line",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الميثود split تفصل عند محرف",
+    "المحرف يُمرَّر وسيطًا نصيًا",
+    "النتيجة قائمة من السلاسل"
+   ],
+   "code": "text = \"monkey,banana,harpsichord\"\nwords = text.split(\",\")\nfor word in words:\n    print(word)",
+   "code_caption": "سطر واحد يصير ثلاثة حقول",
+   "narration": "وملف CSV نصّي، حقوله مفصولة بمحرف محدَّد: فاصلة أو فاصلة منقوطة أو غيرهما. والميثود split تأخذ محرف الفصل وسيطًا، وتعيد السلسلة قائمة من الحقول. وهكذا يتحوّل سطر واحد إلى حقول نعمل عليها.",
+   "reveal_at": "auto",
+   "duration": 21.4
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-1-p06",
+   "kicker": "الجزء 6 · القسم الأول",
+   "kicker_en": "Part 6 · Section 1",
+   "title": "قراءة ملف CSV",
+   "title_en": "Reading a CSV file",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "كل سطر سجل واحد",
+    "الحقل الأول هو الاسم",
+    "الباقي درجات في قائمة"
+   ],
+   "code": "with open(\"grades.csv\") as new_file:\n    for line in new_file:\n        line = line.replace(\"\\n\", \"\")\n        parts = line.split(\";\")\n        name = parts[0]\n        grades = parts[1:]",
+   "code_caption": "من ملف الدرجات: اسم الطالب ثم درجاته",
+   "narration": "لنقرأ ملف درجات: كل سطر يحوي بيانات طالب واحد، والبيانات مفصولة بفاصلة منقوطة. نمرّ على الأسطر، ونزيل فاصل السطر، ونقسم السطر، فيصير الحقل الأول اسمًا والباقي قائمة درجات. والتقطيع من موضع واحد يترك الباقي كله.",
+   "reveal_at": "auto",
+   "duration": 20.88
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-1-p07",
+   "kicker": "الجزء 6 · القسم الأول",
+   "kicker_en": "Part 6 · Section 1",
+   "title": "أين يبحث البرنامج عن الملف",
+   "title_en": "Where the file is found",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الاسم وحده يعني مجلد التنفيذ",
+    "إعداد يفتح الملف من مجلد الشيفرة",
+    "المنقّح يبحث في جذر التمرين دائمًا",
+    "نسخ الملف إلى الجذر يحلّ المشكلة"
+   ],
+   "code": "example.txt\ngrades.csv\nnumbers.txt",
+   "code_caption": "أسماء الملفات كما تُكتب في البرنامج",
+   "narration": "وقد يشتكي المحرر من أنه لا يجد الملف رغم أنه موجود. السبب أن الاسم وحده يعني مجلد التنفيذ. هناك إعداد يجعل التنفيذ في مجلد الملف، أما المنقّح فيبحث دائمًا في جذر مجلد التمرين، وأسهل حل معه أن تنسخ الملف إلى الجذر.",
+   "reveal_at": "auto",
+   "duration": 20.12
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-6-1-p08",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "افتح، اقرأ، اقسم، ثم أغلق",
+   "title_en": "Open, read, split, close",
+   "title_px": 84,
+   "item_px": 38,
+   "item_pad": 18,
+   "items": [
+    "جملة with تفتح وتغلق بأمان",
+    "read تعيد الملف كله، والحلقة سطرًا سطرًا",
+    "split تحوّل السطر حقولًا",
+    "أزل فاصل السطر قبل العدّ والطبع"
+   ],
+   "narration": "الخلاصة: جملة with تفتح الملف وتغلقه بأمان. والدالة read تعيد المحتوى كاملًا، والحلقة for تعطيك سطرًا في كل دورة. وأزل فاصل السطر قبل العدّ والطبع، ثم استخدم split لتحويل السطر إلى حقول.",
+   "reveal_at": "auto",
+   "duration": 18.36
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-6-1-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كتابة الملفات",
+   "title_en": "Writing files",
+   "title_px": 92,
+   "byline": "الجزء 6 · القسم الثاني · برمجة بايثون 2026",
+   "url": "/book/mooc/part-6/2-writing-files/",
+   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "narration": "في القسم التالي نعكس الاتجاه: نكتب في ملف. سنرى كيف نفتح الملف للكتابة، وكيف نضيف سطرًا جديدًا، وكيف نتعامل مع الأخطاء حين لا يوجد الملف أصلًا أو حين نطلب ما لا يمكن.",
+   "reveal_at": "auto",
+   "duration": 15.6
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-6--1-reading-files.md",
+  "page_commit": "0e2de653c7abd52ed03ba9fcf069396247a6a5f5",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

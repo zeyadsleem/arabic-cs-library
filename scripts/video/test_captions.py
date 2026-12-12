@@ -38,6 +38,55 @@ class OneInternalPause(unittest.TestCase):
         self.assertNotAlmostEqual(cues[0][1], cues[1][1])
 
 
+class SlowSentenceThenShort(unittest.TestCase):
+    """The agentic-coding p06 shape: one sentence read far slower than its share.
+
+    Measured on missing-semester/agentic-coding p06: three sentences of 92, 27
+    and 60 characters, sentence one at 8.8 chars/sec (10.5s against a share of
+    8.74s), sentence two 1.9s and sentence three 3.2s. The boundary after the
+    short sentence two sat 1.8s from its real pause and the window its own share
+    allowed was 1.06s, so it stayed at the proportional estimate: cue 18 took the
+    1.1s floor at 24.5 chars/sec and cue 19 appeared while sentence two was still
+    being spoken. The boundary now reaches the pause, which is legal and which
+    leaves every later sentence its own floor.
+    """
+
+    S1 = "ا" * 91 + "."
+    S2 = "ب" * 26 + "."
+    S3 = "ج" * 59 + "."
+    TEXT = f"{S1} {S2} {S3}"
+    PAUSES = [(10.3, 10.7), (12.3, 12.5)]
+
+    def setUp(self):
+        self.cues = captions.build_cues([(0.0, 15.6, self.TEXT)], self.PAUSES)
+
+    def test_the_short_sentence_keeps_its_own_speech(self):
+        self.assertEqual(len(self.cues), 3)
+        start, end, _ = self.cues[1]
+        self.assertGreater(end - start, 1.7)
+        self.assertLess(len(self.cues[1][2]) / (end - start), 24.0)
+
+    def test_the_boundary_lands_in_the_pause_not_on_the_estimate(self):
+        self.assertAlmostEqual(self.cues[1][1], 12.4, places=2)
+
+    def test_the_cues_still_cover_the_paragraph(self):
+        self.assertAlmostEqual(self.cues[0][0], 0.0)
+        self.assertAlmostEqual(self.cues[-1][1], 15.6)
+        for before, after in zip(self.cues, self.cues[1:]):
+            self.assertAlmostEqual(before[1], after[0])
+
+    def test_a_boundary_off_any_pause_is_reported(self):
+        # With no pauses at all there is nothing to snap to, and the note says so
+        # rather than the gate failing a cue that is merely unaligned.
+        cues = captions.build_cues([(0.0, 15.6, self.TEXT)], [])
+        notes = captions.boundary_notes(cues, [(0.0, 0.3)])
+        self.assertTrue(notes)
+        self.assertIn("away from any measured pause", notes[0])
+
+    def test_a_boundary_inside_a_pause_is_not_reported(self):
+        self.assertEqual(captions.boundary_notes(self.cues, self.PAUSES), [])
+
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -1,0 +1,229 @@
+{
+ "id": "backend-first-principles/layers",
+ "book": "backend-first-principles",
+ "title": "What happens inside the server (ما يحدث داخل الخادم: دورة حياة الطلب)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter ten · The layers (الفصل العاشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.2
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/layers--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-layers-p01",
+   "eyebrow": "الفصل العاشر · الطبقات",
+   "eyebrow_en": "Chapter ten · The layers",
+   "title": "ما يحدث داخل الخادم",
+   "title_en": "Inside the server",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "بين وصول الطلب ورجوع الاستجابة تمرّ أشياء كثيرة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أدوار: المعالج والخدمة والمستودع"
+    },
+    {
+     "value": "2",
+     "label": "اتجاهان: الطلب والاستجابة"
+    },
+    {
+     "value": "1",
+     "label": "نقطة دخول واحدة"
+    }
+   ],
+   "reveal_at": 2.4,
+   "duration": 13.89,
+   "narration": "بين وصول الطلب إلى الخادم ورجوع الاستجابة تمرّ أشياء كثيرة، يجهلها كثيرون. عرفنا دورة الطلب خارج الخادم، في الإرسال والاستقبال، وهذا الدرس عن داخله."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-p02",
+   "kicker": "رحلة قصيرة",
+   "kicker_en": "A short journey",
+   "title": "رحلة قصيرة",
+   "title_en": "A short journey",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "دورة الطلب خارج الخادم عرفناها",
+    "في الإرسال والاستقبال",
+    "وهذا الدرس عن داخل الخادم",
+    "عن أشياء يجهلها كثيرون"
+   ],
+   "reveal_at": 2.2,
+   "duration": 19.32,
+   "narration": "رحلة قصيرة: من لحظة دخول الطلب إلى الخادم حتى خروج الاستجابة. عرفنا دورة الطلب خارج الخادم، في الإرسال والاستقبال، والآن ندخل إلى الداخل، إلى أشياء يجهلها كثيرون: من يستقبل الطلب، ومن ينفّذه، وكيف يعود الجواب."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-p03",
+   "kicker": "المحطات",
+   "kicker_en": "The stops",
+   "title": "من المنفذ إلى المعالج",
+   "title_en": "From the port to the handler",
+   "title_px": 64,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "الطلب يصل إلى نظام التشغيل",
+    "فيوجّهه إلى المنفذ الذي يعمل عليه خادمك",
+    "ثم إلى نقطة الدخول",
+    "ثم دوال تُنفّذ بالترتيب"
+   ],
+   "reveal_at": 2.2,
+   "duration": 10.6,
+   "narration": "يصل الطلب إلى نظام التشغيل، فيوجّهه إلى المنفذ الذي يعمل عليه خادمك. ثم إلى نقطة الدخول، ثم إلى دوال تُنفّذ بالترتيب."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-p04",
+   "kicker": "الترتيب",
+   "kicker_en": "In order",
+   "title": "الدوال بالترتيب",
+   "title_en": "Functions in order",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تسجيل",
+    "وتحليل",
+    "ومطابقة مسار",
+    "ثم المعالج يستدعي الخدمة",
+    "ثم المستودع"
+   ],
+   "reveal_at": 2.2,
+   "duration": 11.12,
+   "narration": "تسجيل، وتحليل، ومطابقة مسار. ثم المعالج، ويستدعي الخدمة، ثم المستودع. هذا هو الترتيب الذي يمرّ به كل طلب."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-p05",
+   "kicker": "العودة",
+   "kicker_en": "The way back",
+   "title": "العودة",
+   "title_en": "The way back",
+   "title_px": 112,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "يعود كل شيء في الاتجاه المعاكس",
+    "من المستودع إلى الخدمة إلى المعالج",
+    "حتى تخرج الاستجابة إلى العميل"
+   ],
+   "reveal_at": 2.2,
+   "duration": 9.2,
+   "narration": "ثم يعود كل شيء في الاتجاه المعاكس، من المستودع إلى الخدمة إلى المعالج، حتى تخرج الاستجابة إلى العميل."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-p06",
+   "kicker": "الحدود",
+   "kicker_en": "The boundaries",
+   "title": "الحدود بين المراحل",
+   "title_en": "Boundaries between stages",
+   "title_px": 72,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "المراحل ليست تفصيلًا داخليًا فحسب",
+    "بل حدود يمكن الوقوف عندها",
+    "نقطة دخول واحدة",
+    "ثم دوال تعبر الطلب",
+    "ثم مطابقة المسار ثم معالج"
+   ],
+   "reveal_at": 2.2,
+   "duration": 13.44,
+   "narration": "وهذه المراحل ليست تفصيلًا داخليًا فحسب، بل حدود يمكن الوقوف عندها: نقطة دخول واحدة، ثم دوال تعبر الطلب، ثم مطابقة المسار، ثم معالج."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-p07",
+   "kicker": "لماذا تهم",
+   "kicker_en": "Why they matter",
+   "title": "لماذا تهم الحدود",
+   "title_en": "Why boundaries matter",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "كل حدّ موضع لعمل مشترك بين الطلبات",
+    "أو لفحص شيء قبل أن يمضي الطلب",
+    "ومن هنا تأتي البرمجيات الوسيطة",
+    "ومعها سياق الطلب"
+   ],
+   "reveal_at": 2.2,
+   "duration": 12.56,
+   "narration": "وكل حدّ منها موضع صالح لوضع عمل مشترك بين الطلبات، أو لفحص شيء قبل أن يمضي الطلب. ومن هنا تأتي البرمجيات الوسيطة وسياق الطلب."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-p08",
+   "kicker": "ثلاثة أدوار",
+   "kicker_en": "Three roles",
+   "title": "ثلاثة أدوار",
+   "title_en": "Three roles",
+   "title_px": 104,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "المعالج يستقبل الطلب ويأخذ ما يحتاج",
+    "ويتحقق ويحوّل ثم يستدعي الخدمة",
+    "والخدمة تنفّذ منطق العمل بالمستودع",
+    "ثم يعود الناتج إلى المعالج فيصوغه"
+   ],
+   "reveal_at": 2.2,
+   "duration": 18.56,
+   "narration": "والمعالج يستقبل الطلب، ويأخذ منه ما يحتاج، ويتحقق ويحوّل، ثم يستدعي الخدمة. والخدمة تنفّذ منطق العمل، وتستعين بالمستودع في قاعدة البيانات. ثم يعود الناتج إلى المعالج فيصوغه في استجابة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-layers-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "تقسيم يعود دائمًا",
+   "title_en": "A split that repeats",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التقسيم نفسه يعود في كل واجهة تكتبها",
+    "بأسماء مختلفة قليلًا",
+    "ومن عرف الحدود عرف أين يضع كل شيء"
+   ],
+   "reveal_at": 2.2,
+   "duration": 15.2,
+   "narration": "وهذا التقسيم نفسه يعود في كل واجهة تكتبها، بأسماء مختلفة قليلًا. فمن عرف الحدود عرف أين يضع كل شيء: التحقق، والعمل المشترك، ومنطق العمل، والوصول إلى البيانات."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-layers-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الوسائط وسياق الطلب",
+   "title_px": 84,
+   "byline": "القسم التالي: ما يُنفَّذ في كل حدّ، وما يحمله الطلب معه",
+   "url": "/book/backend-first-principles/layers/middlewares/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 5.54,
+   "narration": "ويبقى في الطبقات: الوسائط وسياق الطلب."
+  }
+ ]
+}

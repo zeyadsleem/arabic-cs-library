@@ -211,6 +211,20 @@ sentence's own share of the paragraph (max(0.4s, 0.45 of that share)), never the
 paragraph's, and every sentence still to come keeps its floor, so one pause cannot
 starve the cue after it. The gate then fails any cue above 24 characters a second.
 
+Worked example, missing-semester/agentic-coding p06: three sentences of 92, 27
+and 60 characters, the first read at 8.8 chars/sec against a share of 8.74s. Its
+boundary ran late, which made the next target stale, and the pause the short
+second sentence actually ended on sat 1.8s outside the window that sentence's own
+share allowed, so the boundary stayed at the estimate: cue 18 took the 1.1s floor
+at 24.5 chars/sec and cue 19 appeared while sentence two was still being spoken.
+The splitter now widens the search for a pause when the boundary before it
+already ran late, and refuses to emit any cue above 24 chars/sec by pulling the
+boundary before it back. The build was fixed with a re-voice carrying audible
+beats plus the punctuation split: four cues at 11.2, 8.9, 9.9 and 9.6, every
+boundary inside a measured silence, no words changed. A boundary that lands off
+every measured pause is now reported in `qc.json`'s `caption_notes`, because the
+speed gate cannot see a cue that reads ahead of the voice.
+
 A cue that still reads too fast is fixed by re-voicing the clip, not by
 rewording it: the voice is given an audible beat at the sentence boundary, the
 words stay exactly as they were, and the caption then splits on that pause.
@@ -242,6 +256,17 @@ A code block clips sideways as well as downwards. A line wider than the box
 leaves the element's bottom edge well inside the frame, so a check that only
 looks at the bottom edge passes a video showing a truncated line; the probe
 measures each line on its own and the gate quotes the one that does not fit.
+
+A poster must match the revealed state of its first card. Ten shipped posters
+did not: the reveal is decided by the audio, so a reasonable-looking `poster.at`
+still landed before it, and the thumbnails showed cards with their stats column
+or item list missing. `python3 scripts/video/check_posters.py` compares every
+wired poster with both rendered states of its poster scene and counts differing
+pixels; a post-reveal poster lands 8 to 20 pixels from the revealed card and 150
+to 800 from the pre-reveal one, and `--retake` fixes the ones that fail by
+downloading the asset, finding the reveal, and verifying the new frame before it
+replaces the file. It exits non-zero on a pre-reveal poster, so it can gate a
+release. Nothing in it re-encodes a video: the poster is a sidecar in the repo.
 
 The poster is taken a beat past the poster scene's own reveal (reveal + 0.6 s),
 and at 1.5 s when that scene reveals nothing. A fixed default catches a revealing

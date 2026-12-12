@@ -1,0 +1,208 @@
+{
+ "id": "backend-first-principles/validation",
+ "book": "backend-first-principles",
+ "title": "Where validation sits in the request (أين تقع عملية التحقق في مسار الطلب)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter nine · Validation (الفصل التاسع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.2
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/validation--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-validation-p01",
+   "eyebrow": "الفصل التاسع · التحقق",
+   "eyebrow_en": "Chapter nine · Validation",
+   "title": "أين يقع التحقق",
+   "title_en": "Where validation sits",
+   "title_px": 96,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "قواعد تحملها في ذهنك، لا ميزة تُضاف إلى واجهتك.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "طبقات: المستودع والخدمة والمتحكم"
+    },
+    {
+     "value": "2",
+     "label": "غرضان: سلامة البيانات وأمن النظام"
+    },
+    {
+     "value": "1",
+     "label": "موضع للتحقق: عند المدخل"
+    }
+   ],
+   "reveal_at": 2.4,
+   "duration": 16.85,
+   "narration": "هذا الفصل عن قواعد تحملها في ذهنك وأنت تصمّم واجهتك، لا عن ميزة تُضاف إليها. وغرضها شيئان: سلامة البيانات، وأمن النظام. ولنعرف أين يقع التحقق، يعيد المؤلف رسم الطبقات."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-p02",
+   "kicker": "قواعد لا ميزات",
+   "kicker_en": "Rules, not features",
+   "title": "قواعد لا ميزات",
+   "title_en": "Rules, not features",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "هذا الدرس ليس عن ميزة تُضاف",
+    "بل عن قواعد تحملها في ذهنك",
+    "وأنت تصمّم الواجهة",
+    "وغرضها: سلامة البيانات وأمن النظام"
+   ],
+   "reveal_at": 2.2,
+   "duration": 16.32,
+   "narration": "فالدرس ليس عن ميزة، بل عن قواعد. قواعد تحملها معك في كل تصميم: ما الذي يُقبل، وما الذي يُرفض، وأين يُرفض. ومن هنا يدخل التحقق والتحويل، لأن كلًّا منهما يحمي البيانات قبل أن تصل إلى المنطق."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-p03",
+   "kicker": "الطبقات",
+   "kicker_en": "The layers",
+   "title": "ثلاث طبقات",
+   "title_en": "Three layers",
+   "title_px": 104,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "المستودع يتصل بقاعدة البيانات",
+    "وينفّذ الاستعلامات والإدخال والحذف",
+    "والخدمة تحمل منطق العمل فوقه",
+    "والمتحكم يستقبل الطلب ويستدعي الخدمة",
+    "ثم يعيد ما عاد إليه"
+   ],
+   "reveal_at": 2.2,
+   "duration": 26.28,
+   "narration": "الطبقة السفلى تُسمّى طبقة المستودع، وتتولى الاتصال بقاعدة البيانات وتنفيذ الاستعلامات والإدخال والحذف، سواء كانت قاعدة علائقية أو مخزنًا سريعًا أو أي تخزين دائم. وفوقها طبقة الخدمة، وتتولى منطق العمل. ثم فوقها طبقة المتحكم، وهي التي تستقبل الطلب وتستدعي الخدمة وتعيد ما عاد إليها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-p04",
+   "kicker": "منطق العمل",
+   "kicker_en": "Business logic",
+   "title": "أين يعيش المنطق",
+   "title_en": "Where logic lives",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "الخدمة تستدعي المستودع مرة أو مرتين",
+    "وترسل إشعارًا وبريدًا",
+    "وتسجّل بيانات وتنادي خدمة خارجية",
+    "فمنطق العمل كله يعيش هنا"
+   ],
+   "reveal_at": 2.2,
+   "duration": 16.28,
+   "narration": "والخدمة هي التي تستدعي المستودع مرة أو مرتين، وترسل إشعارًا، وترسل بريدًا، وتسجّل بيانات، وتنادي خدمة خارجية. أي أن منطق العمل كله يعيش هنا، لا في المتحكم ولا في المستودع."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-p05",
+   "kicker": "لماذا الفصل",
+   "kicker_en": "Why the split",
+   "title": "لماذا فصل المتحكم",
+   "title_en": "Why split the controller",
+   "title_px": 72,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "ما يتصل بـ HTTP يبقى في طبقة واحدة",
+    "رمز النجاح أو الخطأ يعود من هناك",
+    "وبأي صيغة تعود البيانات",
+    "ومنطق العمل لا يعرف عن ذلك شيئًا"
+   ],
+   "reveal_at": 2.2,
+   "duration": 16.96,
+   "narration": "ولماذا فصل المتحكم عن الخدمة؟ لأن ما يتصل ببروتوكول HTTP يجب أن يبقى في طبقة واحدة: أي رمز نجاح أو خطأ يعود إلى العميل، وبأي صيغة تعود البيانات. أما منطق العمل فلا يعرف شيئًا عن ذلك."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-p06",
+   "kicker": "الفائدة",
+   "kicker_en": "The gain",
+   "title": "منطق قابل للاستدعاء",
+   "title_en": "Logic you can call anywhere",
+   "title_px": 72,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "الخدمة تُستدعى من موضع آخر",
+    "دون أن تمرّ ببروتوكول الشبكة",
+    "فالفصل يجعل المنطق قابلًا لإعادة الاستعمال",
+    "ويُبقي تفاصيل الشبكة في مكان واحد"
+   ],
+   "reveal_at": 2.2,
+   "duration": 13.8,
+   "narration": "ولهذا يستطيع أحدهم أن يستدعي الخدمة من موضع آخر، دون أن يمرّ ببروتوكول الشبكة أصلًا. فالفصل يجعل المنطق قابلًا لإعادة الاستعمال، ويُبقي تفاصيل الشبكة في مكان واحد."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-p07",
+   "kicker": "الموضع",
+   "kicker_en": "The position",
+   "title": "أين يوضع التحقق",
+   "title_en": "Where validation goes",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "عند المدخل قبل أن تصل البيانات إلى المنطق",
+    "وقبل أن تلمس قاعدة البيانات",
+    "فالتحقق حارس يقف عند الباب"
+   ],
+   "reveal_at": 2.2,
+   "duration": 15.44,
+   "narration": "وهذا الفصل نفسه هو الذي يحدد أين يوضع التحقق: عند المدخل، قبل أن تصل البيانات إلى المنطق، وقبل أن تلمس قاعدة البيانات. فالتحقق حارس يقف عند الباب، لا في وسط الغرفة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-validation-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما تبقّى من التحقق",
+   "title_en": "What is left",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "التحقق يقرّر ما يُقبل",
+    "والتحويل يهيّئ المقبول لما بعده",
+    "ويبقى: من يتحقق، وأي الأنواع، وما التحويل"
+   ],
+   "reveal_at": 2.2,
+   "duration": 18.44,
+   "narration": "فالتحقق والتحويل يعملان معًا عند المدخل: الأول يقرّر ما يُقبل، والثاني يهيّئ المقبول لشكل يناسب ما بعده. ويبقى ثلاثة أسئلة: من يتحقق، وأي أنواع من التحقق، وما الذي يفعله التحويل."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-validation-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العميل أم الخادم؟",
+   "title_px": 96,
+   "byline": "القسم التالي: أين يتحقق كل طرف، ولماذا لا يكفي أحدهما",
+   "url": "/book/backend-first-principles/validation/client-vs-server/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 6.34,
+   "narration": "ونبدأ بأولها: هل يتحقق العميل أم الخادم؟"
+  }
+ ]
+}

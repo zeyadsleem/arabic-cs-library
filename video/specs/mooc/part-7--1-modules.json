@@ -1,0 +1,219 @@
+{
+ "id": "mooc/part-7--1-modules",
+ "book": "mooc",
+ "title": "Modules (الوحدات)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 7 · Modules (الجزء 7 · الوحدات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.5
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-7-1-p01",
+   "eyebrow": "لا تكتب كل شيء بنفسك",
+   "eyebrow_en": "You do not write it all",
+   "title": "الوحدات",
+   "title_en": "Modules",
+   "title_px": 100,
+   "byline": "الجزء 7 · القسم الأول · برمجة بايثون 2026",
+   "lede": "المكتبة القياسية دوال جاهزة مجموعة في وحدات. نستوردها بأمر import، أو نأخذ منها ما نحتاج بالضبط.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "أمر واحد للاستيراد"
+    },
+    {
+     "value": "3",
+     "label": "طرق لاستخدام وحدة"
+    },
+    {
+     "value": "1",
+     "label": "نقطة توقف تفاعلية"
+    }
+   ],
+   "narration": "حتى الآن كتبنا كل دالة نحتاجها. اليوم نستعير: المكتبة القياسية في Python مجموعة دوال جاهزة مجموعة في وحدات، نستوردها بأمر import، أو نأخذ منها ما نحتاج بالضبط. ونبدأ بأداة تصحيح سهلة.",
+   "reveal_at": "auto",
+   "duration": 18.32
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-1-p02",
+   "kicker": "الجزء 7 · القسم الأول",
+   "kicker_en": "Part 7 · Section 1",
+   "title": "نقطة توقف",
+   "title_en": "A breakpoint",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الأمر breakpoint يوقف التنفيذ عنده",
+    "تفتح طرفية تفاعلية عند الموضع",
+    "الأمر continue يستأنف حتى التوقف التالي",
+    "والأمر exit ينهي التنفيذ"
+   ],
+   "code": "breakpoint()",
+   "code_caption": "سطر واحد يوقف البرنامج عند الموضع الذي تختاره",
+   "narration": "منذ الإصدار ثلاثة فاصلة سبعة صار في Python أمر جديد: breakpoint. تضعه قبل السطر المشكِل، فيتوقف التنفيذ عنده وتفتح طرفية تفاعلية تجرّب فيها ما تشاء. والأمر continue يستأنف، والأمر exit ينهي. ولا تنسَ إزالته بعد التصحيح.",
+   "reveal_at": "auto",
+   "duration": 19.88
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-1-p03",
+   "kicker": "الجزء 7 · القسم الأول",
+   "kicker_en": "Part 7 · Section 1",
+   "title": "المكتبة القياسية",
+   "title_en": "The standard library",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "دوال جاهزة مثل len و sum",
+    "وحدات مجمّعة حول موضوعات",
+    "توسّع ما تعبّر عنه اللغة",
+    "استخدمنا منها الجذر التربيعي سابقًا"
+   ],
+   "code": "len(\"abc\")\nsum([1, 2, 3])",
+   "code_caption": "دالتان من المدمج، وقبلهما استيراد لما هو أبعد",
+   "narration": "في Python دوال مدمجة مثل len و sum، لكنها لا تكفي طويلًا. فالمكتبة القياسية مجموعة دوال وكائنات موحّدة، مقسّمة وحدات يجمع كل واحدة موضوع. وهي توسّع ما تستطيع التعبير عنه، وقد استخدمنا منها الجذور التربيعية في تمارين سابقة.",
+   "reveal_at": "auto",
+   "duration": 22.12
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-1-p04",
+   "kicker": "الجزء 7 · القسم الأول",
+   "kicker_en": "Part 7 · Section 1",
+   "title": "استيراد وحدة",
+   "title_en": "Importing a module",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الأمر import يجعل محتوى الوحدة متاحًا",
+    "ننادي الدالة باسم الوحدة قبلها",
+    "math فيها الجذر واللوغاريتم"
+   ],
+   "code": "import math\n\n# The square root of the number 5\nprint(math.sqrt(5))\n# the base 2 logarithm of the number 8\nprint(math.log(8, 2))",
+   "code_caption": "الوحدة math، والدالتان sqrt و log",
+   "narration": "الأمر import يجعل محتويات الوحدة المعطاة متاحة في البرنامج. لننظر إلى وحدة math: فيها الجذر التربيعي sqrt واللوغاريتم log. وبما أن الدوال معرّفة داخل الوحدة، نناديها باسم الوحدة قبلها، فنكتب math ثم نقطة ثم اسم الدالة.",
+   "reveal_at": "auto",
+   "duration": 19.32
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-1-p05",
+   "kicker": "الجزء 7 · القسم الأول",
+   "kicker_en": "Part 7 · Section 1",
+   "title": "استيراد أسماء بعينها",
+   "title_en": "Importing chosen names",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الأمر from يختار أسماء محدّدة",
+    "لا حاجة إلى بادئة الوحدة",
+    "الاسم المستورد يصبح في متناول يدك"
+   ],
+   "code": "from math import sqrt, log\n\nprint(sqrt(5))\nprint(log(5,2))",
+   "code_caption": "الدالتان فقط، بلا بادئة math",
+   "narration": "وهناك طريقة ثانية: الأمر from يختار كيانًا معيّنًا من الوحدة. إن أردنا sqrt و log وحدهما، نستوردهما بالاسم، وبعدها نناديهما مباشرة بلا بادئة. وهذا يقرأ أقصر، لكنه يخفي من أين جاء الاسم.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-1-p06",
+   "kicker": "الجزء 7 · القسم الأول",
+   "kicker_en": "Part 7 · Section 1",
+   "title": "استيراد كل المحتوى",
+   "title_en": "Importing everything",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "النجمة تستورد كل محتويات الوحدة",
+    "مفيدة في الاختبار والمشاريع الصغيرة",
+    "لكنها تجلب مشكلات تسمية لاحقًا"
+   ],
+   "code": "from math import *\n\nprint(sqrt(5))\nprint(log(5,2))",
+   "code_caption": "كل ما في الوحدة، بلا بادئة",
+   "narration": "وثالثة: النجمة تستورد كل محتويات الوحدة دفعة واحدة. وهي مفيدة في الاختبار وفي المشاريع الصغيرة، لكنها قد تطرح مشكلات جديدة حين يتشابه اسمان من وحدتين، أو حين يغطّي اسمٌ ما كان معرّفًا عندك.",
+   "reveal_at": "auto",
+   "duration": 18.04
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-1-p07",
+   "kicker": "الجزء 7 · القسم الأول",
+   "kicker_en": "Part 7 · Section 1",
+   "title": "الوتر بمبرهنة فيثاغورس",
+   "title_en": "The hypotenuse",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "دالة تأخذ طولَي الضلعين",
+    "الجذر التربيعي من وحدة math",
+    "النتيجة عدد عشري"
+   ],
+   "code": "print(hypotenuse(3,4)) # 5.0\nprint(hypotenuse(5,12)) # 13.0\nprint(hypotenuse(1,1)) # 1.4142135623730951",
+   "code_caption": "من أمثلة التمرين على صفحة القسم",
+   "narration": "لنطبّق: اكتب دالة اسمها hypotenuse تأخذ طولَي ضلعي القائمة، وتعيد طول الوتر بمبرهنة فيثاغورس، وستحتاج الدالة sqrt من وحدة math. والأمثلة على الصفحة تختبر عملك: ثلاثة وأربعة تعطي خمسة، وخمسة واثنا عشر تعطي ثلاثة عشر.",
+   "reveal_at": "auto",
+   "duration": 21.72
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-7-1-p08",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "استعر بدل أن تعيد الكتابة",
+   "title_en": "Borrow instead of rewriting",
+   "title_px": 84,
+   "item_px": 38,
+   "item_pad": 18,
+   "items": [
+    "المكتبة القياسية وحدات لكل موضوع",
+    "import ثم اسم الوحدة قبل الدالة",
+    "from يختار أسماء، والنجمة تستورد الكل",
+    "breakpoint يوقف البرنامج لتجرّب"
+   ],
+   "narration": "الخلاصة: المكتبة القياسية وحدات، كل وحدة لموضوع. والاستيراد بأمر import مع بادئة اسم الوحدة، أو بأمر from لاختيار أسماء، أو بنجمة لكل شيء. ومع breakpoint توقف البرنامج عند الموضع الذي تشكّ فيه وتجرّب.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-7-1-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العشوائية",
+   "title_en": "Randomness",
+   "title_px": 92,
+   "byline": "الجزء 7 · القسم الثاني · برمجة بايثون 2026",
+   "url": "/book/mooc/part-7/2-randomness/",
+   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "narration": "في القسم التالي نستعير وحدة أخرى: العشوائية. سنولّد أعدادًا عشوائية، ونختار عناصر من قائمة، ونبني لعبة صغيرة تعتمد على الحظ، وسنرى لماذا نحتاج البذرة في الاختبار.",
+   "reveal_at": "auto",
+   "duration": 16.52
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-7--1-modules.md",
+  "page_commit": "a35d18d166428b2c4b405ef6b14dfe841106d076",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

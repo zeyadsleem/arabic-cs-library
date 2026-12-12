@@ -96,6 +96,9 @@ def _nearest_pause(target, pauses, lo, hi, tolerance):
     return best
 
 
+MAX_CPS = 24.0          # the captions gate's own ceiling, applied while splitting
+
+
 def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
                min_share: float = 0.6):
     """paragraph_cues: [(start, end, text)] -> sentence-level cues."""
@@ -109,6 +112,7 @@ def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
         span = end - start
         bounds = [start]
         elapsed = 0
+        late = 0.0          # how far the previous boundary had to move past its estimate
         for index, sentence in enumerate(sentences[:-1]):
             elapsed += len(sentence)
             target = start + span * elapsed / total_chars
@@ -127,18 +131,47 @@ def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
             lo = bounds[-1] + min_cue
             hi = end - min_cue * (still_to_come + 1)
             snapped = _nearest_pause(target, pauses, lo, max(lo, hi), window)
+            wide = False
+            if snapped is None and late > 0.35:
+                # Nothing inside the sentence's own share, and the boundary
+                # before this one already had to run late: the voice is slower
+                # than the character count predicts, so this target is stale and
+                # the real pause sits outside the window. Take the nearest pause
+                # that is still legal, because a boundary left at the estimate
+                # ends the cue before its words stop and hands the next one the
+                # floor. On missing-semester/agentic-coding p06 sentence one ran
+                # at 8.8 chars/sec, so the boundary after the short sentence two
+                # was 1.8s short of its pause: cue 18 took the 1.1s floor at 24.5
+                # chars/sec and cue 19 appeared while sentence two was still
+                # being spoken. Without the late-previous condition, this widening
+                # broke backend-first-principles/path p08, where the pause six
+                # seconds past the estimate is not where the sentence ends.
+                snapped = _nearest_pause(target, pauses, lo, max(lo, hi),
+                                         max(lo, hi) - lo)
+                wide = snapped is not None
             boundary = snapped if snapped is not None else target
             # Inside the sentence's own share, and inside the window that share
             # allows. A boundary that is legal but late still starves the cue
             # after it, which no floor on this cue can see.
-            boundary = min(max(boundary, target - window), target + window)
+            if not wide:
+                boundary = min(max(boundary, target - window), target + window)
             # Then leave the next sentence most of its own share, whatever the
             # pause it would have liked to land on.
             next_share = span * len(sentences[index + 1]) / total_chars
             boundary = min(boundary, end - min_share * next_share)
             boundary = min(max(boundary, lo), max(lo, hi))
+            late = boundary - target
             bounds.append(boundary)
         bounds.append(end)
+        # No cue may be faster than the captions gate allows. A boundary that
+        # lands on a real pause but leaves the sentence after it too little room
+        # is legal and still unreadable: on backend-first-principles/path p08 a
+        # 62-character sentence got 1.42s, 45.6 chars/sec, which the gate
+        # refused. Pull the boundary before it back, never past the cue before.
+        for i in range(len(sentences) - 1, 0, -1):
+            need = len(sentences[i]) / MAX_CPS
+            if bounds[i + 1] - bounds[i] < need:
+                bounds[i] = max(bounds[i - 1] + min_cue, bounds[i + 1] - need)
         for i, sentence in enumerate(sentences):
             a, b = bounds[i], bounds[i + 1]
             if b - a < 0.2:
@@ -187,6 +220,28 @@ def parse_srt(path: str):
         end = g[4] * 3600 + g[5] * 60 + g[6] + g[7] / 1000
         cues.append((start, end, " ".join(rows[1:]).strip()))
     return cues
+
+
+def boundary_notes(cues, pauses, tolerance: float = 0.35):
+    """Boundaries that do not sit in a measured pause.
+
+    Reported, never enforced. The gate measures speed, so a cue that ends before
+    its words stop passes as long as it is fast enough, and that is how cue 19
+    once appeared while sentence two was still being spoken. A boundary far from
+    any pause is where to look when a cue reads ahead of the voice; the cause is
+    usually a narration run-on rather than the splitter, which snaps to a pause
+    whenever one is legal.
+    """
+    if not pauses:
+        return []
+    mids = sorted((s + e) / 2 for s, e in pauses)
+    notes = []
+    for i, (_, b, _) in enumerate(cues[:-1], start=1):
+        gap = min((abs(b - m) for m in mids), default=None)
+        if gap is not None and gap > tolerance:
+            notes.append(f"cue {i} ends {gap:.2f}s away from any measured pause; "
+                         f"the caption can run ahead of the voice there")
+    return notes
 
 
 def qc_cues(cues, duration: float, max_chars: int = 130, max_cps: float = 24.0):
