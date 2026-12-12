@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-1-3-die-hard",
+ "book": "mathematics-for-cs",
+ "title": "Die Hard (مثال الجرار)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.1.3 · الفصل 9",
+   "title": "الجرار بلا حدود",
+   "title_en": "Jugs Without Limits",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22,
+   "items": [
+    "من جرّتين ٣ و٥ إلى جرّتين ١٢ و١٨",
+    "أو ٨٩٩ و١١٤٧",
+    "والسؤال واحد: أيّ الكميات ممكنة؟"
+   ],
+   "narration": "فيلم Die Hard 3 ليس إلا فيلم حركة من الدرجة الثانية، لكن فيه رسالة باطنة: على كل واحد أن يتعلم قليلًا من علم الأعداد. فقد صغنا في الفصل السادس آلة حالة لمسألة ملء الجرار بجرتين سعتاهما ثلاثة وخمسة، وبجرتين سعتاهما ثلاثة وتسعة، وخرجنا باستنتاجات مختلفة. فما الذي يجري في الحالة العامة؟",
+   "id": "mcs-9-1-3-die-hard-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "أيّ الكميات تُصنع؟",
+   "title_en": "Which amounts are reachable",
+   "duration": 22,
+   "items": [
+    "كيف نحصل على ٤ من ١٢ و١٨",
+    "أو ٣٢ من ٨٩٩ و١١٤٧",
+    "أو ٣ من ٢١ و٢٦"
+   ],
+   "narration": "مثلًا كيف نحصل على أربعة جالونات من جرتين سعتاهما اثنا عشر وثمانية عشر، أو على اثنين وثلاثين من جرتين سعتاهما ثمانمئة وتسعة وتسعون وألف ومئة وسبعة وأربعون، أو على ثلاثة من جرتين سعتاهما واحد وعشرون وستة وعشرون؟ سيكون جميلًا لو استطعنا حل كل هذه الأسئلة دفعة واحدة، وهنا يظهر نفع علم الأعداد.",
+   "id": "mcs-9-1-3-die-hard-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الثابت",
+   "kicker_en": "The invariant",
+   "title": "مضاعفات القاسم",
+   "title_en": "Multiples of the gcd",
+   "duration": 24,
+   "items": [
+    "كل كمية قابلة للبلوغ",
+    "من مضاعفات القاسم المشترك الأكبر للسعتين",
+    "فإذا كان القاسم واحدًا فكل كمية ممكنة"
+   ],
+   "narration": "لنفترض جرتين سعتاهما a وb حيث b أكبر. وبتحليل العمليات نجد ثابتًا محفوظًا: كل كمية تظهر في أي جرة من مضاعفات القاسم المشترك الأكبر للسعتين. وهذا يعطي حدًا أعلى لما هو ممكن. والمبرهنة الأقوى تقول إن هذا الحد هو أيضًا كاف: كل مضاعف للقاسم ممكن.",
+   "id": "mcs-9-1-3-die-hard-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "القاسم يحكم",
+   "title_en": "The gcd decides",
+   "duration": 16,
+   "items": [
+    "الثابت: مضاعفات القاسم",
+    "والقاسم واحد يعني كل شيء ممكن",
+    "وهذا جواب كل مسائل الجرار دفعة واحدة"
+   ],
+   "narration": "خلاصة: القاسم المشترك الأكبر هو ما يحكم مسألة الجرار: إن كان واحدًا فكل كمية ممكنة، وإلا فالمضاعفات فقط. وهذا جواب كل مسائل الجرار دفعة واحدة، من الفيلم وإلى ما لا نهاية.",
+   "id": "mcs-9-1-3-die-hard-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-die-hard.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

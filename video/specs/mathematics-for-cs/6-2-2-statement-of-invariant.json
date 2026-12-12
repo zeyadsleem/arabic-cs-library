@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-2-2-statement-of-invariant",
+ "book": "mathematics-for-cs",
+ "title": "Statement of the Invariant Principle (صياغة مبدأ الثبات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.2.2 · الفصل 6",
+   "title": "صياغة المبدأ",
+   "title_en": "Statement of the Principle",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "التنفيذ: متتالية من الحالات",
+    "تبدأ بحالة البداية",
+    "وكل حالتين متتاليتين بينهما انتقال"
+   ],
+   "narration": "لنصغ المبدأ بدقة نحتاج تعريف التنفيذ: تنفيذ آلة الحالة متتالية من الحالات، قد تكون لا نهائية، تبدأ بحالة البداية، وإذا كانت حالتان متتاليتان في المتتالية فبينهما انتقال. والحالة التي تظهر في تنفيذ ما تسمى قابلة للبلوغ.",
+   "id": "mcs-6-2-2-statement-of-invariant-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "ثابت محفوظ",
+   "title_en": "Preserved invariant",
+   "duration": 24,
+   "items": [
+    "محمول على الحالات",
+    "إذا صحّ عند q وq تؤدي إلى r",
+    "فإنه يصحّ عند r"
+   ],
+   "narration": "الثابت المحفوظ لآلة حالة هو محمول على الحالات، بحيث متى كان صادقًا لحالة q، وكان من q انتقال إلى حالة r، كان صادقًا لـr. لاحظ أن الشرط لا يقول إن الثابت يبقى صادقًا في كل الحالات، بل إنه لا يسقط عند الانتقال.",
+   "id": "mcs-6-2-2-statement-of-invariant-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المبدأ",
+   "kicker_en": "The principle",
+   "title": "من البداية إلى كل ما يُبلغ",
+   "title_en": "From the start to all reachable",
+   "duration": 22,
+   "items": [
+    "ثابت محفوظ صادق في البداية",
+    "إذن صادق في كل حالة قابلة للبلوغ",
+    "والبرهان استقراء على عدد الخطوات"
+   ],
+   "narration": "ومبدأ الثبات يقول: إذا كان ثابت محفوظ صادقًا لحالة البداية، فإنه صادق لكل الحالات القابلة للبلوغ. والبرهان استقراء على عدد الخطوات: صادق بعد صفر خطوة، ويحفظ في كل خطوة، فهو صادق بعد أي عدد منها.",
+   "id": "mcs-6-2-2-statement-of-invariant-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "تعريفان ومبدأ",
+   "title_en": "Two definitions and a principle",
+   "duration": 16,
+   "items": [
+    "تنفيذ، وحالة قابلة للبلوغ",
+    "وثابت محفوظ",
+    "والمبدأ يجمعها في برهان واحد"
+   ],
+   "narration": "خلاصة: التنفيذ والحالة القابلة للبلوغ يعرفان ما نريد الكلام عنه، والثابت المحفوظ يعرف الأداة، والمبدأ يربطهما في برهان واحد.",
+   "id": "mcs-6-2-2-statement-of-invariant-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-statement-of-the-invariant-principle.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

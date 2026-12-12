@@ -1,0 +1,122 @@
+{
+ "id": "mathematics-for-cs/1-7-proof-by-cases",
+ "book": "mathematics-for-cs",
+ "title": "Proof by Cases (البرهان بالحالات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 1.7 · الفصل 1",
+   "title": "البرهان بالحالات",
+   "title_en": "Proof by Cases",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "duration": 20,
+   "items": [
+    "تجزئة برهان معقّد إلى حالات",
+    "كل حالة تُثبت على حدة",
+    "والمجموع يغطّي كل الاحتمالات"
+   ],
+   "narration": "تجزئة برهان معقّد إلى حالات وإثبات كل حالة على حدة استراتيجية برهانية شائعة ومفيدة. الفكرة أن الحجة الكبيرة تصير حججًا صغيرة، كل واحدة منها أسهل من الأصل.",
+   "id": "mcs-1-7-proof-by-cases-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "تعريفان",
+   "kicker_en": "Two definitions",
+   "title": "نادٍ ومجموعة غرباء",
+   "title_en": "A club and a group of strangers",
+   "duration": 20,
+   "items": [
+    "التقى كل زوجين: نادٍ",
+    "لم يلتقِ كل زوجين: مجموعة غرباء",
+    "وكل مجموعة من ٦ أشخاص تحوي أحدهما"
+   ],
+   "narration": "لنبدأ بتعريفين. إذا كان كل زوجين في مجموعة قد التقيا سمّيناها ناديًا، وإذا لم يلتقِ كل زوجين سمّيناها مجموعة غرباء. والمبرهنة تقول إن كل تجمع من ستة أشخاص يشمل ناديًا من ثلاثة أو مجموعة من ثلاثة غرباء.",
+   "id": "mcs-1-7-proof-by-cases-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "شكل البرهان",
+   "kicker_en": "The shape of the proof",
+   "title": "حالتان ثم فرعان",
+   "title_en": "Two cases, then two subcases",
+   "duration": 26,
+   "items": [
+    "خذ شخصًا واحدًا: x",
+    "الحالة ١: التقى ثلاثة على الأقل",
+    "الحالة ٢: لم يلتقِ ثلاثة على الأقل",
+    "وكل حالة تنقسم إلى حالتين فرعيتين"
+   ],
+   "narration": "البرهان يبدأ بشخص واحد نسميه x. ثم حالتان: بين الخمسة الآخرين التقى x بثلاثة على الأقل، أو لم يلتقِ بثلاثة على الأقل. وإحدى الحالتين لا بد أن تصح، لأن الخمسة قُسموا إلى من التقى x ومن لم يلتقِه. وكل حالة تنقسم بدورها إلى حالتين فرعيتين، وفي كل فرع يظهر النادي أو الغرباء.",
+   "id": "mcs-1-7-proof-by-cases-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا يعمل",
+   "kicker_en": "Why it works",
+   "title": "الحالات تستنفد الاحتمال",
+   "title_en": "The cases exhaust the possibilities",
+   "duration": 20,
+   "items": [
+    "إعلان الطريقة في البداية يوجّه القارئ",
+    "كل فرع ينتهي إلى المطلوب",
+    "فالمبرهنة تصحّ في جميع الحالات"
+   ],
+   "narration": "لماذا يعمل هذا؟ لأن الحالات تستنفد الاحتمال: لا يوجد احتمال ثالث. ولاحظ أن البرهان أعلن منهجه في السطر الأول، فصار القارئ يعرف أين يمضي. وكل فرع ينتهي إلى المطلوب، فتصح المبرهنة في جميع الحالات.",
+   "id": "mcs-1-7-proof-by-cases-p04",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "أعلن، قسّم، أثبت",
+   "title_en": "Announce, split, prove",
+   "duration": 18,
+   "items": [
+    "أعلن أنك تحلّل إلى حالات",
+    "تأكد أن الحالات تغطّي كل الاحتمالات",
+    "أثبت كل حالة على حدة"
+   ],
+   "narration": "خلاصة: أعلن أنك تحلل إلى حالات، وتأكد أن الحالات تغطي كل الاحتمالات، ثم أثبت كل حالة على حدة. هذه هي القاعدة، وبها تتحول البراهين المستحيلة إلى براهين صغيرة.",
+   "id": "mcs-1-7-proof-by-cases-p05",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

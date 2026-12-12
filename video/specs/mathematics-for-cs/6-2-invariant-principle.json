@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-2-invariant-principle",
+ "book": "mathematics-for-cs",
+ "title": "The Invariant Principle (مبدأ الثبات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.2 · الفصل 6",
+   "title": "مبدأ الثبات",
+   "title_en": "The Invariant Principle",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "روبوت يبدأ من المبدأ (0,0)",
+    "وكل خطوة قطرية",
+    "هل يبلغ (1,0) يومًا؟"
+   ],
+   "narration": "لنفترض روبوتًا يبدأ من نقطة المبدأ ويتحرك على شبكة صحيحة ثنائية الأبعاد لا نهائية. حالته في أي لحظة هي إحداثيا موضعه، وفي كل خطوة ينتقل إلى نقطة شبكة مجاورة قطريًا. والسؤال: هل يمكنه أن يبلغ الموضع واحد صفر؟",
+   "id": "mcs-6-2-invariant-principle-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الملاحظة",
+   "kicker_en": "The observation",
+   "title": "المجموع زوجي دائمًا",
+   "title_en": "The sum stays even",
+   "duration": 24,
+   "items": [
+    "من (0,0) إلى (1,1) أو (1,-1) أو (-1,1) أو (-1,-1)",
+    "مجموع الإحداثيين يبقى زوجيًّا",
+    "فـ(1,0) مستحيل"
+   ],
+   "narration": "إذا عبثت بالروبوت قليلًا لاحظت أنه لا يبلغ إلا المواضع التي يكون فيها مجموع الإحداثيين زوجيًا. وسبب ذلك أن زوجية المجموع خاصية تحفظها الانتقالات: كل خطوة تغيّر كل إحداثي بواحد، فيبقى المجموع زوجيًا. ومن ثم لا يبلغ واحدًا صفر.",
+   "id": "mcs-6-2-invariant-principle-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "التعميم",
+   "kicker_en": "The generalisation",
+   "title": "ثابت محفوظ",
+   "title_en": "A preserved invariant",
+   "duration": 24,
+   "items": [
+    "محمول صادق على الحالة الأولى",
+    "وإذا صحّ على q صحّ على كل r تليها",
+    "إذن يصحّ على كل حالة قابلة للبلوغ"
+   ],
+   "narration": "هذا مثال بسيط على طريقة برهان أساسية تسمى مبدأ الثبات. فالثابت المحفوظ محمول على الحالات، بحيث متى كان صادقًا لحالة وكان منها انتقال إلى أخرى، كان صادقًا للحالة الثانية. والمبدأ يقول: إذا كان الثابت صادقًا في حالة البداية، فهو صادق لكل الحالات القابلة للبلوغ.",
+   "id": "mcs-6-2-invariant-principle-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "استقراء بثوب آلات الحالة",
+   "title_en": "Induction in machine clothes",
+   "duration": 16,
+   "items": [
+    "الأساس: صدقه في البداية",
+    "والخطوة: حفظه عبر الانتقال",
+    "فيكفي لإثبات كل الحالات القابلة للبلوغ"
+   ],
+   "narration": "مبدأ الثبات ليس في حقيقته إلا مبدأ الاستقراء معاد الصياغة في صورة ملائمة لآلات الحالة. فإثبات صدق المحمول في حالة البداية هو الحالة الأساسية، وإثبات أنه ثابت محفوظ يقابل الخطوة الاستقرائية.",
+   "id": "mcs-6-2-invariant-principle-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-the-invariant-principle.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-9-5-turing-postscript",
+ "book": "mathematics-for-cs",
+ "title": "Turing Postscript (خاتمة عن تورنغ)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.9.5 · الفصل 9",
+   "title": "خاتمة عن تورنغ",
+   "title_en": "Postscript",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22,
+   "items": [
+    "بعد الحرب سُرق منزله",
+    "فاعتقل تورنغ نفسه",
+    "لأن المثلية كانت جريمة في بريطانيا"
+   ],
+   "narration": "بعد الحرب ببضع سنوات سرق منزل تورنغ. وسرعان ما توصل المحققون إلى أن عشيقًا سابقًا له قد تآمر في السرقة. فاعتقلوه، أي اعتقلوا آلان تورنغ، لأن المثلية كانت في بريطانيا في ذلك الوقت جريمة يعاقب عليها بالسجن حتى سنتين.",
+   "id": "mcs-9-9-5-turing-postscript-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "العقوبة",
+   "kicker_en": "The sentence",
+   "title": "«علاج» هرموني",
+   "title_en": "Hormonal treatment",
+   "duration": 22,
+   "items": [
+    "حُكم عليه بعلاج هرموني",
+    "حُقن بالإستروجين",
+    "فبدأ ينمو له ثديان"
+   ],
+   "narration": "وحكم على تورنغ بعلاج هرموني لمثليته: حقن بالإستروجين، فبدأ ينمو له ثديان. وبعد ثلاث سنوات كان آلان تورنغ، مؤسس علوم الحاسوب، ميتًا.",
+   "id": "mcs-9-9-5-turing-postscript-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "النهاية",
+   "kicker_en": "The end",
+   "title": "تفاحة وسيانيد",
+   "title_en": "An apple and cyanide",
+   "duration": 24,
+   "items": [
+    "أمه شرحت ما حدث في سيرة",
+    "كان يجري تجارب كيميائية في بيته",
+    "وسمّم نفسه بسيانيد البوتاسيوم"
+   ],
+   "narration": "وقد شرحت أمه ما حدث في سيرة كتبتها عن ابنها. فرغم تحذيراتها المتكررة كان تورنغ يجري تجارب كيميائية في بيته. ويبدو أن أسوأ مخاوفها تحقق: فبينما كان يعمل بسيانيد البوتاسيوم ويأكل تفاحة، سمم نفسه. غير أن تورنغ بقي لغزًا إلى النهاية، فقد أشار كتّاب آخرون للسير إلى أنه كان قد تحدث سابقًا عن الانتحار بأكل تفاحة مسمومة.",
+   "id": "mcs-9-9-5-turing-postscript-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "من أسّس وأنقذ",
+   "title_en": "He founded it and saved the country",
+   "duration": 16,
+   "items": [
+    "أسّس علوم الحاسوب",
+    "وأنقذ بلده في الحرب",
+    "ومات بسبب قانون ظالم"
+   ],
+   "narration": "فمن الواضح أن آلان تورنغ، الذي أسس علوم الحاسوب وأنقذ بلده، أخذ حياته في النهاية، وبطريقة تتيح لأمه أن تصدق ما تريد أن تصدقه. وهذه نهاية لا تليق برجل غيّر العالم.",
+   "id": "mcs-9-9-5-turing-postscript-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-turing-postscript.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

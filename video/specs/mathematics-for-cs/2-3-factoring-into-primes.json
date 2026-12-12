@@ -1,0 +1,103 @@
+{
+ "id": "mathematics-for-cs/2-3-factoring-into-primes",
+ "book": "mathematics-for-cs",
+ "title": "Factoring into Primes (التحليل إلى عوامل أوّلية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 2 · The Well Ordering Principle (الفصل الثاني: مبدأ الترتيب الجيّد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 2.3 · الفصل 2",
+   "title": "التحليل إلى عوامل",
+   "title_en": "Factoring into Primes",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "duration": 22,
+   "items": [
+    "كل عدد أكبر من ١ حاصل ضرب أعداد أوّلية",
+    "هذه مبرهنة أخذناها مسلَّمة",
+    "والمبدأ يعطينا برهانًا على الوجود"
+   ],
+   "narration": "سبق أن أخذنا مبرهنة التحليل إلى عوامل أولية على أنها مسلمة: كل عدد صحيح أكبر من واحد له تعبير وحيد، بمعنى الوحدة حتى ترتيب العوامل، على هيئة حاصل ضرب أعداد أولية. وهي من الحقائق المألوفة التي نأخذها بديهية، لكنها ليست واضحة عند التدقيق.",
+   "id": "mcs-2-3-factoring-into-primes-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "البرهان",
+   "kicker_en": "The proof",
+   "title": "أصغر عدد لا يُحلَّل",
+   "title_en": "The smallest unfactorable number",
+   "duration": 26,
+   "items": [
+    "C: الأعداد الأكبر من ١ التي لا تُحلَّل",
+    "خذ أصغرها n",
+    "n ليس أوّليًّا، فهو حاصل ضرب a وb",
+    "وa وb أصغر من n: فيُحلَّلان"
+   ],
+   "narration": "الآن نبرهن الوجود بمبدأ الترتيب الجيد. لتكن C مجموعة الأعداد الأكبر من واحد التي لا يمكن تحليلها إلى حاصل ضرب أعداد أولية، وافترض أنها غير خالية، فخذ أصغر عنصر فيها n. هذا العدد لا يمكن أن يكون أوليًا، لأن الأولي حاصل ضرب من حد واحد. فهو إذن حاصل ضرب عددين a وb، وكلاهما أصغر من n، فلا ينتمي إلى C، أي أنه يُحلَّل إلى عوامل أولية، ومنه n نفسه يُحلَّل. تناقض.",
+   "id": "mcs-2-3-factoring-into-primes-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "ملاحظة",
+   "kicker_en": "A note",
+   "title": "الوجود لا الوحدانية",
+   "title_en": "Existence, not uniqueness",
+   "duration": 20,
+   "items": [
+    "المبرهنة تثبت الوجود فقط",
+    "الوحدانية دعوى أخرى",
+    "تحتاج أدوات إضافية: مُعينة إقليدس"
+   ],
+   "narration": "لاحظ أن هذه المبرهنة تثبت الوجود فقط: لكل عدد أكبر من واحد تحليل ما. أما الوحدانية، أي أن التحليل لا يتغير إلا بترتيب العوامل، فهي دعوى أخرى، وبرهانها يحتاج أدوات إضافية، منها معينة إقليدس عن القسمة على عدد أولي. وسنعود إليها في فصل لاحق.",
+   "id": "mcs-2-3-factoring-into-primes-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "المبدأ يحوّل البديهي إلى برهان",
+   "title_en": "Intuition becomes proof",
+   "duration": 16,
+   "items": [
+    "«جرّب القسمة حتى تنتهي» تفترض ما نريد إثباته",
+    "المبدأ لا يفترض النهاية",
+    "بل يستنتجها من أصغر حالة فاشلة"
+   ],
+   "narration": "قد يبدو التحليل إلى عوامل عملية بديهية: جرّب القسمة على اثنين ثم ثلاثة حتى تنتهي. لكن «حتى تنتهي» يفترض مسبقًا أن العملية تنتهي، وهو ما نريد إثباته. والمبدأ لا يفترض ذلك، بل يستنتجه من استحالة وجود أصغر حالة فاشلة.",
+   "id": "mcs-2-3-factoring-into-primes-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch02-well-ordering--sec-factoring-into-primes.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

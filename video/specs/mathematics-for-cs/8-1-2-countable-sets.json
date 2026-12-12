@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/8-1-2-countable-sets",
+ "book": "mathematics-for-cs",
+ "title": "Countable Sets (المجموعات القابلة للعدّ)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 8.1.2 · الفصل 8",
+   "title": "قابلة للعدّ",
+   "title_en": "Countable Sets",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "قابلة للعدّ: يمكن سرد عناصرها",
+    "بلا تكرار، في متتالية",
+    "وهذا يكافئ وجود تقابل مع N"
+   ],
+   "narration": "تكون المجموعة قابلة للعد إذا أمكن سرد عناصرها على ترتيب، أي إن عناصرها هي بالضبط عناصر متتالية. وبافتراض عدم تكرار أي عنصر، فإن هذا يكافئ أن تكون هناك دالة تقابل من الأعداد الطبيعية إلى المجموعة.",
+   "id": "mcs-8-1-2-countable-sets-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعريفات",
+   "kicker_en": "The definitions",
+   "title": "ثلاثة أسماء",
+   "title_en": "Three names",
+   "duration": 24,
+   "items": [
+    "غير منتهية قابلة للعدّ: تقابل مع N",
+    "قابلة للعدّ: منتهية أو كذلك",
+    "غير قابلة للعدّ: ليست قابلة للعدّ"
+   ],
+   "narration": "والتعريفات ثلاثة: المجموعة غير منتهية قابلة للعد إذا وفقط إذا وجد تقابل بين الأعداد الطبيعية والمجموعة. وتكون قابلة للعد إذا وفقط إذا كانت منتهية أو غير منتهية قابلة للعد. وتكون غير قابلة للعد إذا لم تكن قابلة للعد.",
+   "id": "mcs-8-1-2-countable-sets-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "السماح بالتكرار",
+   "kicker_en": "Repeats allowed",
+   "title": "قائمة من مجموعة منتهية",
+   "title_en": "An infinite list",
+   "duration": 22,
+   "items": [
+    "يمكن سرد مجموعة منتهية بلا نهاية",
+    "إذا سمحنا بتكرار العناصر",
+    "فالقابلية للعدّ أوسع من مجرد الترتيب"
+   ],
+   "narration": "يمكننا أيضًا أن نصنع قائمة غير منتهية من مجموعة منتهية من العناصر إذا سمحنا بالتكرار. وهذا يبين أن القابلية للعد أوسع من مجرد ترتيب العناصر مرة واحدة، وأن التعريف بالتقابل هو الأدق.",
+   "id": "mcs-8-1-2-countable-sets-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "العدّ هو التقابل",
+   "title_en": "Counting is a bijection",
+   "duration": 16,
+   "items": [
+    "قابلة للعدّ: يمكن سردها",
+    "والتقابل مع N هو المعيار",
+    "وكل مجموعة منتهية قابلة للعدّ"
+   ],
+   "narration": "خلاصة: القابلية للعد تعني إمكان السرد، والتقابل مع الأعداد الطبيعية هو المعيار الدقيق. وكل مجموعة منتهية قابلة للعد بالطبع، والسؤال الحقيقي هو عن غير المنتهية.",
+   "id": "mcs-8-1-2-countable-sets-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-countable-sets.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

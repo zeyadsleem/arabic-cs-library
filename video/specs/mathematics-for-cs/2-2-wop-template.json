@@ -1,0 +1,107 @@
+{
+ "id": "mathematics-for-cs/2-2-wop-template",
+ "book": "mathematics-for-cs",
+ "title": "Template for WOP Proofs (قالب براهين مبدأ الترتيب الجيّد)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 2 · The Well Ordering Principle (الفصل الثاني: مبدأ الترتيب الجيّد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 2.2 · الفصل 2",
+   "title": "القالب",
+   "title_en": "The template",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "عرّف C: مجموعة المضادّات",
+    "افترض أنها غير خالية",
+    "خذ أصغر عنصر فيها",
+    "أبلغ تناقضًا",
+    "استنتج أنها خالية"
+   ],
+   "narration": "هناك طريقة معيارية لاستعمال المبدأ في إثبات أن خاصية ما صحيحة لكل عدد صحيح غير سالب. القالب خمس خطوات: عرّف مجموعة المضادات، أي الأعداد التي لا تصح فيها الخاصية، ثم افترض في برهان بالتناقض أنها غير خالية، ثم خذ أصغر عنصر فيها، ثم أبلغ تناقضًا، ثم استنتج أنها خالية.",
+   "id": "mcs-2-2-wop-template-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "أين الجهد",
+   "kicker_en": "Where the work is",
+   "title": "خطوتان حاسمتان",
+   "title_en": "Two steps that matter",
+   "duration": 22,
+   "items": [
+    "التعريف الخاطئ لـC يخفي التناقض",
+    "والخطوة الرابعة تحمل معظم العمل",
+    "أظهر أن الخاصية تصحّ عند n، أو أن في C أصغر"
+   ],
+   "narration": "الخطوة الأولى هي التي تحمل معظم الانتباه: إذا عرفت C تعريفًا خاطئًا فلن تجد التناقض. والخطوة الرابعة هي التي تحمل معظم العمل: إما أن تظهر أن الخاصية تصح فعلًا عند العدد الأدنى، وإما أن تظهر أن في المجموعة عضوًا أصغر منه.",
+   "id": "mcs-2-2-wop-template-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "مجموع الأعداد",
+   "title_en": "Summing the integers",
+   "duration": 26,
+   "items": [
+    "مبرهنة ٢.٢.١: مجموع ١ إلى n يساوي n(n+1)/2",
+    "الحالة n = 0: مجموع صفر من الأعداد يساوي ٠",
+    "فـc أكبر من صفر، وc-1 ليست مضادًّا",
+    "ثم أضف c للطرفين"
+   ],
+   "code": "1 + 2 + ... + n = n(n+1)/2",
+   "code_caption": "مبرهنة ٢.٢.١ لكل عدد صحيح غير سالب",
+   "narration": "لنستعمل القالب في مبرهنة مألوفة: مجموع الأعداد من واحد إلى n يساوي n في n زائد واحد على اثنين. افترض أن لها مضادًّا، وخذ أصغر مضاد c. الخاصية تصح عند صفر، فـc أكبر من صفر، ومن ثم c ناقص واحد ليست مضادًّا. فاكتب المجموع حتى c ناقص واحد بالصيغة، وأضف c إلى الطرفين، فتجد أن الصيغة تصح عند c نفسه. تناقض.",
+   "id": "mcs-2-2-wop-template-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "أصغر حالة فاشلة تعطيك أكثر",
+   "title_en": "The smallest failure tells you more",
+   "duration": 20,
+   "items": [
+    "حوّل السؤال إلى: هل توجد أصغر حالة تفشل؟",
+    "كل ما هو أصغر منها ناجح",
+    "وهذه معلومة إضافية تستخدمها في التناقض"
+   ],
+   "narration": "هذه هي القوة الحقيقية للمبدأ: إنه يحول سؤال هل تصح الخاصية لكل n إلى سؤال هل يمكن أن توجد أصغر حالة تفشل. والسؤال الثاني أسهل غالبًا، لأن أصغر حالة فاشلة تعطيك معلومة إضافية: كل ما هو أصغر منها ناجح.",
+   "id": "mcs-2-2-wop-template-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch02-well-ordering--sec-template-for-wop-proofs.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

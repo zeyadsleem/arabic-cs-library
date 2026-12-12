@@ -1,0 +1,111 @@
+{
+ "id": "mathematics-for-cs/7-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Chapter 7 Overview (أنواع البيانات العودية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "title": "أنواع البيانات العودية",
+   "title_en": "Recursive Data Types",
+   "title_px": 92,
+   "byline": "الفصل السابع · واحد وعشرون قسمًا",
+   "lede": "نوع يُعرَّف بما يُبنى منه، ودالة تُعرَّف بما تستدعيه، وبرهان يتبع البنية.",
+   "stats": [
+    {
+     "value": "21",
+     "label": "قسمًا"
+    },
+    {
+     "value": "3",
+     "label": "خطوات لكل مثال"
+    },
+    {
+     "value": "AVL",
+     "label": "شجرة متوازنة"
+    }
+   ],
+   "duration": 22,
+   "narration": "تؤدي أنواع البيانات العودية دورًا محوريًا في البرمجة، والاستقراء في حقيقته كله عنها. فالنوع العودي يعرف بتعريف عودي يقول كيف ننشئ عناصر جديدة من عناصر سابقة، ويأتي معه تعريف عودي للخصائص والدوال، وطريقة استقراء بنيوي نبرهن بها أن كل بيانات النوع تملك خاصية ما.",
+   "id": "mcs-7-0-overview-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الوصفة",
+   "kicker_en": "The recipe",
+   "title": "ثلاث خطوات",
+   "title_en": "Three steps",
+   "duration": 24,
+   "items": [
+    "تعريف عودي للنوع",
+    "تعريفات عودية للدوال عليه",
+    "وبرهان بالاستقراء البنيوي"
+   ],
+   "narration": "يعرض الفصل أمثلة قليلة من أنواع البيانات العودية: سلاسل المحارف، وسلاسل الأقواس المتوازنة، والأعداد الصحيحة غير السالبة، والتعبيرات الحسابية، وألعاب اللاعبين اثنين. ويبنى كل مثال على النمط نفسه: تعريف عودي للنوع، ثم تعريفات عودية للدوال، ثم براهين بالاستقراء البنيوي.",
+   "id": "mcs-7-0-overview-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الثمرة",
+   "kicker_en": "The payoff",
+   "title": "أشجار البحث",
+   "title_en": "Search trees",
+   "duration": 20,
+   "items": [
+    "بنية بيانات شائعة",
+    "بحث وإدراج فعّالان",
+    "وعمق لوغاريتمي في الحجم"
+   ],
+   "narration": "وتختم الأمثلة بأشجار البحث، وهي بنية بيانات شائعة تدعم البحث الفعال. نعرفها نوعًا عوديًا، ونستخرج منها إجراء بحث وإجراء إدراج، ونبرهن صحتهما بالاستقراء البنيوي نفسه. وفي أثناء ذلك نرى كيف تترجم مطالب عملية إلى تعريفات ومبرهنات دقيقة.",
+   "id": "mcs-7-0-overview-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التعريفات العودية",
+   "title_en": "Recursive Definitions",
+   "byline": "القسم ٧.١",
+   "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-recursive-definitions-and-structural-induction",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 14,
+   "narration": "لنبدأ بأبسط مثال: سلاسل المحارف.",
+   "id": "mcs-7-0-overview-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

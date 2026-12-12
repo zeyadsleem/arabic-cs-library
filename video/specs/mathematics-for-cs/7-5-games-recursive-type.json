@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-5-games-recursive-type",
+ "book": "mathematics-for-cs",
+ "title": "Games as a Recursive Data Type (الألعاب كنوع بيانات عودي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.5 · الفصل 7",
+   "title": "الألعاب كنوع عودي",
+   "title_en": "Games as a Recursive Type",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "الشطرنج والداما وغو ونيم",
+    "لاعبان يتناوبان النقلات",
+    "والمعلومات تامّة: الوضع مرئي للاثنين"
+   ],
+   "narration": "الشطرنج والداما وغو ونيم أمثلة على ألعاب اللاعبين الاثنين ذات المعلومات التامة. وهي ألعاب يتناوب فيها لاعبان على نقلات، ويعني المعلومات التامة أن الوضع في أي لحظة مرئي تمامًا للاعبين كليهما. وفي المقابل ليست معظم ألعاب الورق كذلك، لأن أحدًا لا يرى يد الآخر.",
+   "id": "mcs-7-5-games-recursive-type-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "الوضع لعبة جديدة",
+   "title_en": "A position is a game",
+   "duration": 24,
+   "items": [
+    "كل وضع في اللعب",
+    "يمكن أن يُعدّ بداية لعبة جديدة",
+    "فيتكرّر التعريف عوديًّا"
+   ],
+   "narration": "سنتناول ألعاب الفوز والخسارة ذات المعلومات التامة للاعبين اثنين. والفكرة التي يقوم عليها التعريف العودي هي الإدراك أن الوضع في أي لحظة من اللعب يمكن أن يعد هو نفسه بداية لعبة جديدة، فتصير اللعبة مجموعة نقلات إلى ألعاب أصغر.",
+   "id": "mcs-7-5-games-recursive-type-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "البنية",
+   "kicker_en": "The structure",
+   "title": "لعبة، أو نقلات",
+   "title_en": "A game or its moves",
+   "duration": 22,
+   "items": [
+    "لعبة منتهية: لا نقلات فيها",
+    "أو لعبة لها نقلات إلى ألعاب",
+    "وكل نقل يقرّب من النهاية"
+   ],
+   "narration": "فاللعبة إما وضع نهائي لا نقلات فيه، وإما وضع له نقلات إلى ألعاب أخرى أصغر. وبما أن الألعاب منتهية، فإن كل سلسلة نقلات تنتهي، وهذا ما يجعل الاستقراء البنيوي صالحًا للبرهان عن كل الألعاب.",
+   "id": "mcs-7-5-games-recursive-type-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اللعبة موقف ونقلات",
+   "title_en": "A game is a position",
+   "duration": 16,
+   "items": [
+    "تعريف عودي يغطي كل الأوضاع",
+    "والانتهاء شرط لصحّة البرهان",
+    "وبه نصير قادرين على الكلام عن الاستراتيجيات"
+   ],
+   "narration": "خلاصة: اللعبة موقف ونقلات إلى مواقف أصغر، والتعريف العودي يغطي كل الأوضاع. وبذلك نصير قادرين على تعريف الاستراتيجية والبرهان عن الاستراتيجيات الفائزة.",
+   "id": "mcs-7-5-games-recursive-type-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-games-as-a-recursive-data-type.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

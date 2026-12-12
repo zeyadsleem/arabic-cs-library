@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/3-6-predicate-formulas",
+ "book": "mathematics-for-cs",
+ "title": "Predicate Formulas (الصيغ المحمولية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 3 · Logical Formulas (الفصل الثالث: الصيغ المنطقية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 3.6 · الفصل 3",
+   "title": "الصيغ المحمولية",
+   "title_en": "Predicate Formulas",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 20,
+   "items": [
+    "«من أجل كل» و«يوجد»",
+    "تكميم كلّي ووجودي",
+    "وخلط المكمّمات يفخّ"
+   ],
+   "narration": "ظهر تدوين «من أجل كل» مبكرًا في الكتاب. وفي المقابل ثم تدوين «يوجد» للدلالة على أن محمولًا صادق من أجل شيء واحد على الأقل، لا من أجل كل الأشياء بالضرورة.",
+   "id": "mcs-3-6-predicate-formulas-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "المكمّمان",
+   "kicker_en": "The two quantifiers",
+   "title": "كلّي ووجودي",
+   "title_en": "Universal and existential",
+   "duration": 22,
+   "items": [
+    "∀: صادق من أجل كل عنصر",
+    "∃: صادق من أجل عنصر واحد على الأقل",
+    "والنفي يقلب المكمّم"
+   ],
+   "narration": "يسمى التأكيد أن محمولًا صادق دائمًا تكميمًا كليًا، والتأكيد أنه صادق أحيانًا تكميمًا وجوديًا. ومثال يوضح الفرق: لكل عدد حقيقي x يكون x مربع أكبر من أو يساوي صفرًا، وهذه صادقة دائمًا. بينما يوجد x بحيث خمسة x مربع ناقص سبعة يساوي صفرًا صادقة أحيانًا فقط.",
+   "id": "mcs-3-6-predicate-formulas-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "ترتيب المكمّمات",
+   "kicker_en": "Order matters",
+   "title": "الترتيب يغيّر المعنى",
+   "title_en": "Swapping changes the claim",
+   "duration": 24,
+   "items": [
+    "لكل شخص يوجد من يحبه",
+    "ليس مثل: يوجد من يحبه كل الناس",
+    "التبديل يغيّر المعنى تمامًا"
+   ],
+   "narration": "ومن أكثر الأخطاء شيوعًا خلط ترتيب المكممات. «لكل شخص يوجد من يحبه» ليست مثل «يوجد من يحبه كل الناس». التبديل يغير المعنى تمامًا، ولهذا يجب أن تكون دقيقًا في الترتيب.",
+   "id": "mcs-3-6-predicate-formulas-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "كمّم بدقّة",
+   "title_en": "Quantify precisely",
+   "duration": 18,
+   "items": [
+    "∀ لكل، و∃ يوجد",
+    "نفي ∀ هو ∃ للنفي",
+    "والترتيب ليس تفصيلًا"
+   ],
+   "narration": "خلاصة: كمم بدقة، وانتبه إلى الترتيب، وتذكر أن نفي «لكل» هو «يوجد» للنفي. هذه القواعد سترافقك في كل برهان لاحق.",
+   "id": "mcs-3-6-predicate-formulas-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch03-logical-formulas--sec-predicate-formulas.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

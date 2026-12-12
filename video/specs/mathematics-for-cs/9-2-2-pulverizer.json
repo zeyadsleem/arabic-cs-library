@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-2-2-pulverizer",
+ "book": "mathematics-for-cs",
+ "title": "The Pulverizer (المُسحِق)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.2.2 · الفصل 9",
+   "title": "المُسحِق",
+   "title_en": "The Pulverizer",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "القاسم المشترك الأكبر تركيبة خطية",
+    "أي s·a + t·b",
+    "بعددين صحيحين ما"
+   ],
+   "narration": "سنستفيد كثيرًا من حقيقة أساسية: القاسم المشترك الأكبر للعددين a وb هو تركيبة خطية لهما. أي أنه يساوي s في a زائد t في b، من أجل عددين صحيحين ما. وهذه النتيجة تنسب كثيرًا إلى لمّة بيزو، وهي نسبة خاطئة: نشرت في الغرب قبل ذلك بمئة وخمسين سنة، ووصفها الرياضيان الهنديان أريابهاتا وبهاسكارا قبل ذلك بألف سنة.",
+   "id": "mcs-9-2-2-pulverizer-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "النتيجة",
+   "kicker_en": "The corollary",
+   "title": "التركيبات والمضاعفات",
+   "title_en": "Combinations and multiples",
+   "duration": 24,
+   "items": [
+    "كل تركيبة خطية تقبل القسمة على القاسم",
+    "وكل مضاعف للقاسم تركيبة خطية",
+    "فالاثنان شيء واحد"
+   ],
+   "narration": "ونحن نعلم أصلًا أن كل تركيبة خطية للعددين تقبل القسمة على أي عامل مشترك لهما، فهي تقبل القسمة على أكبر هذه القواسم. وبما أن أي مضاعف ثابت لتركيبة خطية هو أيضًا تركيبة خطية، فإن المبرهنة تستلزم أن كل مضاعف للقاسم المشترك الأكبر هو تركيبة خطية. فنحصل على نتيجة: العدد الصحيح تركيبة خطية إذا وفقط إذا كان من مضاعفات القاسم.",
+   "id": "mcs-9-2-2-pulverizer-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "كيف نجده",
+   "kicker_en": "How to find it",
+   "title": "تتبّع الخوارزمية",
+   "title_en": "Trace the algorithm",
+   "duration": 24,
+   "items": [
+    "نبرهن المبرهنة برهانًا مباشرًا",
+    "بأن نتتبّع خطوات خوارزمية إقليدس",
+    "ونعبّر عن البواقي تركيبات خطية"
+   ],
+   "narration": "وسنبرهن المبرهنة برهانًا مباشرًا، بأن نشرح كيف نجد العددين s وt. والطريقة أن نتتبع خطوات خوارزمية إقليدس، ونعبر عن كل باقٍ تركيبة خطية من العددين الأصليين، ثم نعوض من الأسفل إلى الأعلى حتى نصل إلى القاسم. ولهذا سميت الخوارزمية المسحق، لأنها تسحق الأعداد إلى تركيبة خطية.",
+   "id": "mcs-9-2-2-pulverizer-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "القاسم قابل للبناء",
+   "title_en": "The gcd is constructible",
+   "duration": 16,
+   "items": [
+    "القاسم تركيبة خطية من العددين",
+    "وكل مضاعفاته كذلك",
+    "وهذه الأداة تبني الحساب النمطي"
+   ],
+   "narration": "خلاصة: القاسم المشترك الأكبر تركيبة خطية من العددين، وكل مضاعفاته كذلك. وهذه الأداة هي ما سيبني الحساب النمطي والنظائر الضربية في بقية الفصل.",
+   "id": "mcs-9-2-2-pulverizer-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-the-pulverizer.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

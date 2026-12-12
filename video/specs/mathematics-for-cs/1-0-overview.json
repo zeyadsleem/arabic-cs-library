@@ -1,0 +1,114 @@
+{
+ "id": "mathematics-for-cs/1-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Chapter 1 Overview (ما هو البرهان؟)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "eyebrow_en": "",
+   "title": "ما هو البرهان؟",
+   "title_en": "What Is a Proof?",
+   "title_px": 112,
+   "byline": "الفصل الأول · تسعة أقسام",
+   "lede": "كيف نعرف أن عبارة صادقة؟ هذا الفصل يشرح آلة البرهان: المقولة، والمحمول، والمسلَّمة، والقوالب القياسية للبرهان.",
+   "stats": [
+    {
+     "value": "9",
+     "label": "أقسام"
+    },
+    {
+     "value": "22",
+     "label": "فصلًا في الكتاب"
+    },
+    {
+     "value": "1048",
+     "label": "صفحة"
+    }
+   ],
+   "duration": 22,
+   "narration": "نبدأ الكتاب من السؤال الأول: ما هو البرهان؟ الرياضيات تبدأ من مقولات نقبلها بلا برهان، ثم تبني فوقها مقولات جديدة، كل واحدة تُستنتج من سابقاتها بخطوات منطقية مبررة. هذا الفصل يشرح هذه الآلة من أولها.",
+   "id": "mcs-1-0-overview-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "محتوى الفصل",
+   "kicker_en": "What the chapter covers",
+   "title": "من المقولة إلى البرهان",
+   "title_en": "From propositions to proofs",
+   "duration": 26,
+   "items": [
+    "المقولات والمحمولات",
+    "المنهج المسلَّماتي ومسلَّماتنا",
+    "قوالب البرهان: الاستلزام، إذا وفقط إذا، الحالات، التناقض",
+    "ومعايير البرهان الجيّد"
+   ],
+   "narration": "في أول الفصل نتعلّم ما المقولة، وما الفرق بينها وبين التعبير الذي لا يحتمل الصدق والكذب، وكيف نصوغ مقولة تتحدث عن جميع الأعداد. ثم المنهج المسلّماتي: من أين نبدأ، وأي حقائق نقبلها دون برهان.",
+   "id": "mcs-1-0-overview-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "بقية الفصل",
+   "kicker_en": "The rest of the chapter",
+   "title": "أربعة قوالب للبرهان",
+   "title_en": "Four templates",
+   "duration": 24,
+   "items": [
+    "إثبات الاستلزام",
+    "إثبات «إذا وفقط إذا»",
+    "البرهان بالحالات",
+    "البرهان بالتناقض"
+   ],
+   "narration": "وبعد الأساس تأتي القوالب القياسية: إثبات الاستلزام، وإثبات «إذا وفقط إذا»، والبرهان بالحالات، والبرهان بالتناقض. براهين كثيرة في الكتاب كله تتبع واحدًا من هذه القوالب أو تجمع بينها.",
+   "id": "mcs-1-0-overview-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المقولات",
+   "title_en": "Propositions",
+   "byline": "القسم ١.١",
+   "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-propositions",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 18,
+   "narration": "ويختم الفصل بمعايير البرهان الجيد، وهي معايير ستستخدمها في كل فصل لاحق. لنبدأ إذن من أول قسم: المقولات.",
+   "id": "mcs-1-0-overview-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch01-what-is-a-proof--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

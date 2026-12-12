@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/5-1-ordinary-induction",
+ "book": "mathematics-for-cs",
+ "title": "Ordinary Induction (الاستقراء العادي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.1 · الفصل 5",
+   "title": "الاستقراء العادي",
+   "title_en": "Ordinary Induction",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 24,
+   "items": [
+    "قاعدتان توزّعان الشوكولاتة على صفّ طويل",
+    "الأول يحصل على لوح",
+    "ومن حصل على لوح يحصل التالي"
+   ],
+   "narration": "لت فهم كيف يعمل الاستقراء، تخيل أستاذة تحضر إلى صفها الكبير بكيس لا قاع له من ألواح الشوكولاتة. تصف الطلاب بالترتيب ثم تعلن قاعدتين: الطالب الأول يحصل على لوح، وإذا حصل طالب على لوح فإن الطالب التالي له يحصل أيضًا.",
+   "id": "mcs-5-1-ordinary-induction-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "وأنت الطالب ١٧؟",
+   "title_en": "What about student 17",
+   "duration": 22,
+   "items": [
+    "الأول يحصل على لوح",
+    "فالثاني، فالثالث",
+    "وبتطبيق القاعدة سبع عشرة مرة تصل إليك"
+   ],
+   "narration": "فافترض أنك الطالب السابع عشر. هل يحق لك الحصول على لوح؟ الطالب صفر يحصل عليه بالقاعدة الأولى، إذن يحصل عليه الأول، وهذا يعني الثاني، وهكذا. وبتطبيق القاعدة الثانية سبع عشرة مرة تصل إليك الشوكولاتة. والقاعدتان تضمنان حصول كل طالب، مهما كان موقعه بعيدًا.",
+   "id": "mcs-5-1-ordinary-induction-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الصياغة الرياضية",
+   "kicker_en": "The rule",
+   "title": "قاعدة الاستقراء",
+   "title_en": "The induction rule",
+   "duration": 24,
+   "items": [
+    "P(0) صادقة",
+    "ولكل n: P(n) تستلزم P(n+1)",
+    "إذن P(m) صادقة لكل m"
+   ],
+   "narration": "هذه هي قاعدة الاستقراء العادي في صورتها الرياضية: إذا كانت P عند صفر صادقة، وإذا كان لكل عدد n أن صحة P عند n تستلزم صحتها عند n زائد واحد، فإن P صادقة عند كل عدد غير سالب. والقاعدة ليست بديهية، لكنها نتيجة مباشرة لبنية الأعداد الصحيحة.",
+   "id": "mcs-5-1-ordinary-induction-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قاعدتان تكفيان",
+   "title_en": "Two rules are enough",
+   "duration": 18,
+   "items": [
+    "الأساس: الحالة الأولى",
+    "الخطوة: من n إلى n+1",
+    "ومعهما كل الأعداد"
+   ],
+   "narration": "خلاصة: قاعدتان تكفيان لإثبات خاصية عن كل الأعداد: حالة أولى صادقة، وخطوة تنقل الصحة من عدد إلى الذي يليه. وهذا هو الاستقراء العادي، وعليه يقوم الباقي.",
+   "id": "mcs-5-1-ordinary-induction-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-ordinary-induction.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-1-divisibility",
+ "book": "mathematics-for-cs",
+ "title": "Divisibility (القسمة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.1 · الفصل 9",
+   "title": "القسمة",
+   "title_en": "Divisibility",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 22,
+   "duration": 22,
+   "items": [
+    "a يقسم b إذا وُجد k بحيث ak = b",
+    "ستّ عبارات تقول الشيء نفسه",
+    "وكل عدد يقسم الصفر"
+   ],
+   "narration": "تتجلى طبيعة علم الأعداد بمجرد أن ننظر في علاقة يقسم. نقول إن a يقسم b إذا وفقط إذا وجد عدد صحيح k بحيث حاصل ضربهما هو b. وترد هذه العلاقة كثيرًا إلى حد أن للشيء الواحد مترادفات عدة: قاسم، وعامل، ويقبل القسمة على، ومضاعف.",
+   "id": "mcs-9-1-divisibility-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الأعداد التامّة",
+   "kicker_en": "Perfect numbers",
+   "title": "مجموع القواسم",
+   "title_en": "The sum of divisors",
+   "duration": 24,
+   "items": [
+    "العدد تامّ إذا ساوى مجموع قواسمه ما عدا نفسه",
+    "٦ = ١+٢+٣، و٢٨ كذلك",
+    "و١٠ ليس تامًّا"
+   ],
+   "narration": "لنعبث قليلًا بالتعريف. كان الفيثاغوريون يقولون إن العدد تام إذا ساوى مجموع قواسمه الموجبة ما عدا نفسه. فمثلًا ستة يساوي واحدًا زائد اثنين زائد ثلاثة، وثمانية وعشرون كذلك. أما عشرة فليس تامًا لأن مجموع قواسمه ثمانية.",
+   "id": "mcs-9-1-divisibility-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "السؤال المفتوح",
+   "kicker_en": "The open question",
+   "title": "هل يوجد تامّ فردي؟",
+   "title_en": "Is there an odd perfect number",
+   "duration": 24,
+   "items": [
+    "إقليدس ميّز كل التامّة الزوجية",
+    "نحو ٣٠٠ قبل الميلاد",
+    "وبعد ألفَي سنة: لا أحد يعرف"
+   ],
+   "narration": "وقد ميز إقليدس جميع الأعداد التامة الزوجية نحو عام ثلاثمائة قبل الميلاد. لكن هل يوجد عدد تام فردي؟ بعد أكثر من ألفي سنة ما زلنا لا نعرف. لقد استبعدت كل الأعداد حتى نحو عشرة أس ثلاثمائة، لكن أحدًا لم يبرهن على أنه لا ينتظرنا عدد تام فردي خلف الأفق مباشرة.",
+   "id": "mcs-9-1-divisibility-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "نصف صفحة تكفي",
+   "title_en": "Half a page is enough",
+   "duration": 16,
+   "items": [
+    "تجاوزنا حدود المعرفة بعد نصف صفحة",
+    "فعلم الأعداد مليء بأسئلة سهلة الطرح",
+    "ويستعصي فهمها"
+   ],
+   "narration": "إذن فقد تجاوزنا حدود المعرفة البشرية بعد نصف صفحة من علم الأعداد. وهذا أمر معتاد تمامًا، فعلم الأعداد مليء بأسئلة يسهل طرحها ويستعصي فهمها إلى حد لا يصدق.",
+   "id": "mcs-9-1-divisibility-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-divisibility.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/8-4-1-large-infinities-cs",
+ "book": "mathematics-for-cs",
+ "title": "Large Infinities in Computer Science (اللانهايات الكبرى في علوم الحاسوب)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 8.4.1 · الفصل 8",
+   "title": "لانهايات وحاسوب",
+   "title_en": "Large Infinities",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 20,
+   "items": [
+    "لن يحدّك عدم معرفتها كعالِم حاسوب",
+    "فهي قلّما تظهر في الرياضيات السائدة",
+    "ولا تظهر إطلاقًا في علوم الحاسوب"
+   ],
+   "narration": "إن لم تجذبك رومانسية اللانهايات المختلفة الأحجام وفرضيات المتصل، فلن يحدك عدم معرفتها كعالم حاسوب. فهذه المسائل المجردة عن المجموعات غير المنتهية قلما تظهر في الرياضيات السائدة، ولا تظهر إطلاقًا في علوم الحاسوب، حيث ينصب التركيز عمومًا على المجموعات القابلة للعد.",
+   "id": "mcs-8-4-1-large-infinities-cs-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الاستثناء",
+   "kicker_en": "The exception",
+   "title": "التجمّعات الكبيرة جدًّا",
+   "title_en": "Very large collections",
+   "duration": 22,
+   "items": [
+    "لا يقلق منها إلا المناطقة",
+    "ومنظّرو المجموعات",
+    "وكانت مزحة القرن التاسع عشر"
+   ],
+   "narration": "وفي الممارسة لا يضطر إلى القلق بشأن التجمعات الكبيرة جدًا بحيث لا تكون مجموعات إلا المناطقة والمنظرون في المجموعات. وهذا جزء من سبب أن المجتمع الرياضي في القرن التاسع عشر كان يمزح بشأن فردوس كانتور من اللانهايات الغامضة.",
+   "id": "mcs-8-4-1-large-infinities-cs-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الثمن",
+   "kicker_en": "The payoff",
+   "title": "قادت إلى العمق",
+   "title_en": "It led somewhere deep",
+   "duration": 22,
+   "items": [
+    "تحدّي الاستدلال في هذه الأمور القصوى",
+    "قاد إلى اكتشافات في حدود الحساب",
+    "ومسألة التوقّف منها"
+   ],
+   "narration": "لكن تحدي الاستدلال على نحو صحيح في هذه الأمور القصوى هو ما قاد مباشرة إلى الاكتشافات العميقة في الحدود المنطقية للحساب، ومنها مسألة التوقف التي رأيناها. فاللانهاية، وإن لم تظهر في البرامج اليومية، هي ما يفسر لماذا لا يستطيع أي برنامج أن يحل كل مسألة.",
+   "id": "mcs-8-4-1-large-infinities-cs-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "بعيدة لكنها تفسّر",
+   "title_en": "Far away, still explaining",
+   "duration": 16,
+   "items": [
+    "لن تحتاجها في العمل اليومي",
+    "لكنها تفسّر حدود الحساب",
+    "وهذا ما يهمّ عالِم الحاسوب"
+   ],
+   "narration": "خلاصة: لن تحتاج اللانهايات الكبرى في عملك اليومي، لكنها تفسر حدود الحساب. وهذا وحده يجعلها تستحق أن تعرفها كعالم حاسوب.",
+   "id": "mcs-8-4-1-large-infinities-cs-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-large-infinities-in-computer-science.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

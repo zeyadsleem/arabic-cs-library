@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-6-4-depth-versus-size",
+ "book": "mathematics-for-cs",
+ "title": "Depth versus Size (العمق مقابل الحجم)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.6.4 · الفصل 7",
+   "title": "العمق مقابل الحجم",
+   "title_en": "Depth versus Size",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "أطول بحث هو أطول مسار إلى ورقة",
+    "أي عمق الشجرة",
+    "فكم يمكن أن نضمن قِصَر البحث؟"
+   ],
+   "narration": "ترتيب القيم في شجرة بحث يوفر طريقة فعالة لأداء عمليات بحث متكررة. وفي هذه الحالة سيكون أطول بحث بطول أطول مسار إلى ورقة، أي عمق الشجرة. فأول سؤال ينبغي طرحه: إلى أي حد يمكننا أن نضمن قصر عمليات البحث قياسًا إلى حجم المجموعة؟",
+   "id": "mcs-7-6-4-depth-versus-size-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الجواب",
+   "kicker_en": "The answer",
+   "title": "لوغاريتم الحجم",
+   "title_en": "Logarithmic",
+   "duration": 22,
+   "items": [
+    "لمجموعة من n قيمة",
+    "بعض عمليات البحث تستغرق log₂n مقارنة",
+    "وتوجد طريقة لا تتجاوز هذا الحد"
+   ],
+   "narration": "الجواب البسيط أن مجموعة البحث إذا كانت تضم n قيمة، فإن بعض عمليات البحث ستستغرق حتمًا لوغاريتم n للأساس اثنين مقارنة بين قيم. بل إن هناك طريقة لترتيب القيم بحيث لا يستغرق أي بحث أكثر من هذا القدر الأدنى.",
+   "id": "mcs-7-6-4-depth-versus-size-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المبرهنة",
+   "kicker_en": "The theorem",
+   "title": "العمق يحدّ الحجم",
+   "title_en": "Depth bounds size",
+   "duration": 24,
+   "items": [
+    "حجم الشجرة لا يتجاوز 2^(d+1) - 1",
+    "حيث d العمق",
+    "وأكبر شجرة عمقها d هي الشجرة التامّة"
+   ],
+   "narration": "نبرهن أولًا علاقة أساسية بين حجم الأشجار العودية وعمقها: حجم الشجرة لا يتجاوز اثنين أس العمق زائد واحد ناقص واحد. والطريقة سهلة: لو وجدت مسارات مختلفة الأطوال تنتهي عند أوراق، لأمكن بناء شجرة أكبر بالعمق نفسه. إذن أكبر شجرة عمقها d هي الشجرة التامة، وكل مساراتها بالعمق نفسه.",
+   "id": "mcs-7-6-4-depth-versus-size-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "العمق هو الثمن",
+   "title_en": "Depth is the cost",
+   "duration": 16,
+   "items": [
+    "الحجم ينمو أُسّيًّا في العمق",
+    "فالعمق لوغاريتمي في الحجم",
+    "وهذا سقف البحث"
+   ],
+   "narration": "خلاصة: الحجم ينمو أسيًّا في العمق، ومن ثم فالعمق لوغاريتمي في الحجم، وهذا هو سقف البحث. وكل ما يأتي بعد ذلك من أشجار متوازنة يهدف إلى الحفاظ على هذا السقف.",
+   "id": "mcs-7-6-4-depth-versus-size-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-depth-versus-size.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

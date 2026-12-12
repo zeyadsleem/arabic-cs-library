@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-4-1-evaluation-and-substitution",
+ "book": "mathematics-for-cs",
+ "title": "Evaluation and Substitution (التقييم والتعويض)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.4.1 · الفصل 7",
+   "title": "التقييم والتعويض",
+   "title_en": "Evaluation and Substitution",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "قيمة التعبير تتحدّد بقيمة x",
+    "فمثلًا عند ٣ تساوي ٣٤",
+    "ودالة التقييم تُعرَّف عوديًّا"
+   ],
+   "narration": "بما أن المتغير الوحيد في التعبير هو x، فإن قيمة التعبير تتحدد بقيمة x. فمثلًا إذا كانت قيمة x هي ثلاثة، كانت قيمة ثلاثة x مربع زائد اثنين x زائد واحد هي أربعة وثلاثين. وبصيغة عامة، إذا أعطينا أي تعبير وقيمة صحيحة للمتغير أمكننا تقييمه.",
+   "id": "mcs-7-4-1-evaluation-and-substitution-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "أساس ثم مُنشئات",
+   "title_en": "Bases then constructors",
+   "duration": 24,
+   "items": [
+    "x تُقيَّم إلى القيمة المعطاة",
+    "والرقم k يُقيَّم إلى نفسه",
+    "والمجموع والحاصل والسالب تُقيَّم من مكوّناتها"
+   ],
+   "narration": "ودالة التقييم تعرف عوديًا: المتغير x يقيم إلى القيمة المعطاة، والرقم k يقيم إلى نفسه مهما كانت قيمة x. والمجموع يقيم بجمع قيمتي مكونيه، وحاصل الضرب بضربهما، والسالب بسالب قيمة مكونه.",
+   "id": "mcs-7-4-1-evaluation-and-substitution-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "التعويض",
+   "kicker_en": "Substitution",
+   "title": "استبدل ثم قيّم",
+   "title_en": "Replace then evaluate",
+   "duration": 22,
+   "items": [
+    "التعويض دالة عودية أخرى",
+    "تستبدل x بقيمة",
+    "وتترك الأرقام كما هي"
+   ],
+   "narration": "ومع التقييم تأتي عملية التعويض: دالة عودية تستبدل المتغير بقيمة عددية وتترك الأرقام كما هي، وتنزل في البنية حتى تصل إلى الأوراق. والتعويض هو ما يجعل التقييم ممكنًا بعد أن تحدد قيمة المتغير.",
+   "id": "mcs-7-4-1-evaluation-and-substitution-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "معنى التعبير",
+   "title_en": "The meaning of an expression",
+   "duration": 16,
+   "items": [
+    "التقييم دالة عودية على البنية",
+    "والتعويض يمهّد لها",
+    "وصحتهما تُبرهن بالاستقراء البنيوي"
+   ],
+   "narration": "خلاصة: التقييم دالة عودية على البنية، والتعويض يمهد لها، وصحة الاثنين تبرهن بالاستقراء البنيوي. وهذا هو معنى التعبير الحسابي في صورة دقيقة.",
+   "id": "mcs-7-4-1-evaluation-and-substitution-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-evaluation-and-substitution.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

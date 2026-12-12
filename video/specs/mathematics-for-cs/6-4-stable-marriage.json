@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-4-stable-marriage",
+ "book": "mathematics-for-cs",
+ "title": "The Stable Marriage Problem (مسألة الزواج المستقرّ)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.4 · الفصل 6",
+   "title": "الزواج المستقرّ",
+   "title_en": "Stable Marriage",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "رجال ونساء، ولكل شخص قائمة تفضيلات",
+    "والتفضيلات ليست متماثلة",
+    "والمطلوب مطابقة مستقرّة"
+   ],
+   "narration": "لنفترض جماعة من الرجال والنساء، ولكل شخص قائمة تفضيلات تضم جميع من في الجنس الآخر. ولا يلزم أن تكون التفضيلات متماثلة: فقد تحب امرأة رجلًا أكثر من غيره، لكنه لا يلزم أن يحبها أكثر من غيرها. والهدف أن يتزوج الجميع، كل رجل بامرأة واحدة وكل امرأة برجل واحد.",
+   "id": "mcs-6-4-stable-marriage-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الاستقرار",
+   "kicker_en": "Stability",
+   "title": "لا ثنائي مارق",
+   "title_en": "No rogue couple",
+   "duration": 24,
+   "items": [
+    "المطابقة مستقرّة إذا لم يوجد ثنائي",
+    "يفضّل كلٌّ منهما الآخر على زوجه",
+    "وإلا فالزواجان في خطر"
+   ],
+   "narration": "ونريد مطابقة مستقرّة، بمعنى ألا يوجد ثنائي يفضل كل منهما الآخر على زوجه. فخذ رجلًا يحب امرأة أكثر من غيرها، وهي تحبه أكثر من غيره، لكنهما متزوجان بآخرين: هنا يفضل كل منهما الآخر على زوجه، وهذا يضع زواجيهما في خطر.",
+   "id": "mcs-6-4-stable-marriage-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الطقس",
+   "kicker_en": "The ritual",
+   "title": "كل صباح",
+   "title_en": "Every morning",
+   "duration": 24,
+   "items": [
+    "كل رجل يغنّي للمرأة الأولى في قائمته",
+    "وكل امرأة تختار المفضّل عندها",
+    "والباقي يشطب اسمها"
+   ],
+   "narration": "والخوارزمية تسمى طقس التزاوج. في كل صباح يغني كل رجل لم يعد له خاطب للمرأة الأولى في قائمته، ثم تختار كل امرأة من بين خاطبيها من تفضله، وتشطب البقية أسماءها من قوائمهم. ويتكرر ذلك حتى يصير لكل امرأة خاطب واحد.",
+   "id": "mcs-6-4-stable-marriage-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "تفضيلات لا مبالغ",
+   "title_en": "Preferences, not money",
+   "duration": 16,
+   "items": [
+    "المسألة: مطابقة بلا ثنائي مارق",
+    "والحلّ خوارزمية بسيطة متكرّرة",
+    "وهي آلة حالة نموذجية"
+   ],
+   "narration": "خلاصة: المسألة مطابقة بلا ثنائي مارق، والحل خوارزمية بسيطة متكررة. وهي آلة حالة نموذجية، لأن كل يوم خطوة، والثبات المحفوظ هو ما سيثبت الاستقرار.",
+   "id": "mcs-6-4-stable-marriage-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-the-stable-marriage-problem.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

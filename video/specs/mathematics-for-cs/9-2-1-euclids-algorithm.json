@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-2-1-euclids-algorithm",
+ "book": "mathematics-for-cs",
+ "title": "Euclid's Algorithm (خوارزمية إقليدس)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.2.1 · الفصل 9",
+   "title": "خوارزمية إقليدس",
+   "title_en": "Euclid's Algorithm",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "القاسم المشترك الأكبر للعددين",
+    "مثل: gcd(18, 24) = 6",
+    "وهو مفيد جدًّا في الاستدلال"
+   ],
+   "narration": "القاسم المشترك للعددين هو عدد يقسمهما معًا. ويكتب القاسم المشترك الأكبر للعددين على صورة gcd. فمثلًا القاسم المشترك الأكبر للعددين ثمانية عشر وأربعة وعشرين هو ستة. وما دام العددان ليسا صفرين معًا فسيكون لهما قاسم مشترك أكبر.",
+   "id": "mcs-9-2-1-euclids-algorithm-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "اللمّة",
+   "kicker_en": "The lemma",
+   "title": "الباقي يحفظ القاسم",
+   "title_en": "The remainder keeps the gcd",
+   "duration": 24,
+   "items": [
+    "gcd(a, b) = gcd(b, rem(a, b))",
+    "لأن كلًّا منهما تركيبة خطية للآخر",
+    "فالقواسم المشتركة هي نفسها"
+   ],
+   "narration": "أول ما ينبغي أن نعرفه هو كيف نجد القواسم المشتركة الكبرى. وثمة طريقة جيدة تسمى خوارزمية إقليدس، معروفة منذ بضعة آلاف من السنين. وهي تقوم على ملاحظة بسيطة: القاسم المشترك الأكبر للعددين a وb هو نفسه للعددين b وباقي قسمة a على b. والسبب أن كلا الزوجين تركيبة خطية من الآخر، فلهما القواسم المشتركة نفسها.",
+   "id": "mcs-9-2-1-euclids-algorithm-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "كيف تعمل",
+   "kicker_en": "How it runs",
+   "title": "بدّل وخذ الباقي",
+   "title_en": "Swap and take the remainder",
+   "duration": 22,
+   "items": [
+    "استبدل الزوج الأكبر بباقي القسمة",
+    "حتى يصير الباقي صفرًا",
+    "فيكون الآخر هو القاسم"
+   ],
+   "narration": "وإذن نحسب القاسم بسرعة: نستبدل العددين بb وباقي قسمة a على b، ونكرر حتى يصير الباقي صفرًا، فيكون العدد الآخر هو القاسم المشترك الأكبر. والخوارزمية تنتهي لأن البواقي تتناقص تناقصًا صارمًا في الأعداد الصحيحة غير السالبة، وهذا برهان انتهاء من الفصل السادس.",
+   "id": "mcs-9-2-1-euclids-algorithm-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قاسم سريع",
+   "title_en": "A fast gcd",
+   "duration": 16,
+   "items": [
+    "الباقي لا يغيّر القاسم",
+    "فالتبديل المتكرر يوصلك إليه",
+    "وهي من أقدم الخوارزميات"
+   ],
+   "narration": "خلاصة: الباقي لا يغير القاسم المشترك الأكبر، فالتبديل المتكرر يوصلك إليه بسرعة. وهذه من أقدم الخوارزميات المعروفة، وما زالت تستعمل في كل نظام تشفير اليوم.",
+   "id": "mcs-9-2-1-euclids-algorithm-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-euclids-algorithm.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

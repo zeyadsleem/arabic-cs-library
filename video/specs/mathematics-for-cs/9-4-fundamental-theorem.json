@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-4-fundamental-theorem",
+ "book": "mathematics-for-cs",
+ "title": "The Fundamental Theorem of Arithmetic (المبرهنة الأساسية في الحساب)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.4 · الفصل 9",
+   "title": "المبرهنة الأساسية",
+   "title_en": "The Fundamental Theorem",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22,
+   "items": [
+    "لكل عدد صحيح موجب تحليل وحيد",
+    "إلى عوامل أوّلية",
+    "والأوّلية هي أحجار البناء"
+   ],
+   "narration": "هناك حقيقة مهمة عن الأعداد الأولية تعرفها على الأرجح سلفًا: لكل عدد صحيح موجب تحليل وحيد إلى عوامل أولية. أي إن كل عدد صحيح موجب يمكن بناؤه من الأعداد الأولية بطريقة واحدة لا غير. فهذه الأعداد الأولية هي أحجار البناء التي تبنى منها الأعداد الصحيحة.",
+   "id": "mcs-9-4-fundamental-theorem-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الترتيب",
+   "kicker_en": "Ordering",
+   "title": "ثلاث طرق لكتابة ١٢",
+   "title_en": "Three ways to write twelve",
+   "duration": 22,
+   "items": [
+    "الضرب لا يتغيّر بالترتيب",
+    "فالكتابات مختلفة والتحليل واحد",
+    "والوحيد: ثلاث واحدة واثنتان من ٢"
+   ],
+   "narration": "وبما أن قيمة حاصل ضرب الأعداد لا تتغير إذا ظهرت بترتيب مختلف، فلا توجد عادة طريقة وحيدة لكتابة عدد ما حاصل ضرب لأعداد أولية. فمثلًا هناك ثلاث طرق لكتابة اثني عشر. والذي هو وحيد في تحليل اثني عشر أن أي حاصل ضرب يساويه سيتضمن ثلاثة واحدة واثنتين من العدد اثنين بالضبط.",
+   "id": "mcs-9-4-fundamental-theorem-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الصياغة",
+   "kicker_en": "The statement",
+   "title": "متتالية متناقصة",
+   "title_en": "A weakly decreasing sequence",
+   "duration": 24,
+   "items": [
+    "رتب العوامل بحسب الحجم",
+    "فتصير حاصل الضرب وحيدًا حقًّا",
+    "ونقول: متتالية متناقصة على نحو غير صارم"
+   ],
+   "narration": "وهذا يعني أننا لو رتبنا الأعداد الأولية بحسب الحجم، لصار حاصل الضرب وحيدًا حقًا. ولنصب هذا في عبارة أدق: نقول إن متتالية من الأعداد متناقصة على نحو غير صارم إذا كان كل عدد فيها أكبر من الأعداد التي تليه أو مساويًا لها. وحينها تصير المبرهنة عبارة دقيقة عن متتالية واحدة لا غير لكل عدد.",
+   "id": "mcs-9-4-fundamental-theorem-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "البناء وحيد",
+   "title_en": "The building is unique",
+   "duration": 16,
+   "items": [
+    "كل عدد أكبر من ١ حاصل ضرب أوّلي",
+    "والترتيب وحده يختلف",
+    "وبترتيب الحجم يصير التحليل واحدًا"
+   ],
+   "narration": "خلاصة: كل عدد أكبر من واحد حاصل ضرب أعداد أولية، والترتيب وحده يختلف. وبترتيب العوامل بحسب الحجم يصير التحليل واحدًا لا غير، وهذا ما تنص عليه المبرهنة الأساسية.",
+   "id": "mcs-9-4-fundamental-theorem-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-fundamental-theorem-of-arithmetic.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

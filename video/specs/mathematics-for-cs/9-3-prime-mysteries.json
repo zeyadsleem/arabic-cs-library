@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-3-prime-mysteries",
+ "book": "mathematics-for-cs",
+ "title": "Prime Mysteries (ألغاز الأعداد الأوّلية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.3 · الفصل 9",
+   "title": "ألغاز الأوّلية",
+   "title_en": "Prime Mysteries",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "الأوّلي: أكبر من ١ لا يقسمه إلا نفسه و١",
+    "وغيره مركّب",
+    "وثلاثة ألغاز شهيرة"
+   ],
+   "narration": "بعض أعظم الألغاز وأعمق الأفكار في علم الأعداد تتعلق بخواص الأعداد الأولية. فالعدد الأولي هو عدد أكبر من واحد لا يقبل القسمة إلا على نفسه وعلى واحد، وأي عدد غير صفر وواحد وسالب واحد ليس أوليًا يسمى مركبًا. وهناك ثلاثة ألغاز شهيرة.",
+   "id": "mcs-9-3-prime-mysteries-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التوأم",
+   "kicker_en": "The twins",
+   "title": "حدسية العددين التوأم",
+   "title_en": "The twin prime conjecture",
+   "duration": 22,
+   "items": [
+    "عدد لا نهائي من الأوّلية p",
+    "التي يكون p+2 أوّليًّا أيضًا",
+    "و١٩٦٦: صحيحة تقريبًا"
+   ],
+   "narration": "الحدسية الأولى: يوجد عدد لا نهائي من الأعداد الأولية التي يكون العدد الذي يزيد عنها باثنين أوليًا أيضًا. وفي عام ألف وتسعمائة وستة وستين برهن تشن أن هناك عددًا لا نهائيًا من الأعداد الأولية التي يكون الذي يزيد عنها باثنين حاصل ضرب عددين أوليين على الأكثر. إذن يعرف أن الحدسية صحيحة تقريبًا.",
+   "id": "mcs-9-3-prime-mysteries-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "التحليل",
+   "kicker_en": "Factoring",
+   "title": "لا إجراء كفء",
+   "title_en": "No efficient algorithm",
+   "duration": 24,
+   "items": [
+    "حاصل ضرب عددين أوّليين كبيرين",
+    "لا إجراء كثير الحدود يستعيدهما",
+    "وعلى هذه الصعوبة يقوم التشفير"
+   ],
+   "narration": "والحدسية الثانية هي أهمها عمليًا: إذا أعطي حاصل ضرب عددين أوليين كبيرين، فلا يوجد إجراء كفء لاستعادة العددين الأوليين. أي إنه لا يوجد إجراء يعمل في زمن كثير الحدود ويضمن له أن يجدهما. وعلى هذه الصعوبة المفترضة يقوم أمن التشفير الحديث كله.",
+   "id": "mcs-9-3-prime-mysteries-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "أسئلة سهلة صعبة",
+   "title_en": "Easy questions, hard answers",
+   "duration": 16,
+   "items": [
+    "ثلاثة أسئلة يسهل طرحها",
+    "ولا أحد يحلها",
+    "وأمن الإنترنت يعتمد على أحدها"
+   ],
+   "narration": "خلاصة: ثلاثة أسئلة يسهل طرحها ولا أحد يحلها، وأمن الإنترنت يعتمد على أحدها. وهذا هو الطابع الغريب لعلم الأعداد: أسئلة طفل، وجوابها يقف عند حدود المعرفة.",
+   "id": "mcs-9-3-prime-mysteries-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-prime-mysteries.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

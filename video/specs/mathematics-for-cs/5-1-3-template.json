@@ -1,0 +1,103 @@
+{
+ "id": "mathematics-for-cs/5-1-3-template",
+ "book": "mathematics-for-cs",
+ "title": "A Template for Induction Proofs (قالب براهين الاستقراء)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.1.3 · الفصل 5",
+   "title": "القالب",
+   "title_en": "The template",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "صرّح بأن البرهان بالاستقراء",
+    "عرّف المحمول P(n)",
+    "برهن الحالة الأساسية",
+    "وبرهن الخطوة الاستقرائية"
+   ],
+   "narration": "أعقد براهين الاستقراء تتبع القالب نفسه. والقالب أربعة عناصر: صرح بأن البرهان بالاستقراء، ثم عرف محمولًا مناسبًا، ثم برهن أن الحالة الأساسية صادقة، ثم برهن أن المحمول عند n يستلزمه عند n زائد واحد.",
+   "id": "mcs-5-1-3-template-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "أهمّ جزء",
+   "kicker_en": "The most important part",
+   "title": "فرضية الاستقراء",
+   "title_en": "The induction hypothesis",
+   "duration": 24,
+   "items": [
+    "المحمول المعلن بوضوح هو أهمّ جزء",
+    "وإغفاله أكبر مصدر للارتباك",
+    "وأحيانًا يحمل عدة متغيّرات: بيّن أيّها n"
+   ],
+   "narration": "المحمول المعلن بوضوح هو غالبًا أهم جزء في برهان الاستقراء، وإغفاله أكبر مصدر للبراهين المرتبكة. وفي أبسط الحالات يؤخذ المحمول مباشرة من العبارة المطلوبة. وأحيانًا يحمل عدة متغيرات، وعندئذ عليك أن تبين أي متغير يقوم بدور n.",
+   "id": "mcs-5-1-3-template-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الفجوة",
+   "kicker_en": "The gap",
+   "title": "ردم المسافة",
+   "title_en": "Bridging the gap",
+   "duration": 22,
+   "items": [
+    "العبارتان متشابهتان عادةً",
+    "وردم الفجوة يحتاج براعة",
+    "ويجب أن تصحّ لكل n لا لأمثلة"
+   ],
+   "narration": "ينبغي أن تكون العبارتان متشابهتين إلى حد ما، لكن ردم الفجوة بينهما قد يحتاج بعض البراعة. وأي حجة تقدمها يجب أن تصح لكل عدد غير سالب n، لأن الهدف إثبات كل الاستلزامات التالية دفعة واحدة.",
+   "id": "mcs-5-1-3-template-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "أعلن محمولك",
+   "title_en": "Declare your predicate",
+   "duration": 16,
+   "items": [
+    "التصريح بالطريقة يوجّه القارئ",
+    "والمحمول الواضح يمنع الارتباك",
+    "والحالتان تكملان القالب"
+   ],
+   "narration": "خلاصة: أعلن أنك تستخدم الاستقراء، واكتب محمولك بوضوح، ثم أثبت الحالة الأساسية والخطوة. هذا القالب هو ما ستستخدمه في كل برهان استقرائي بعد اليوم.",
+   "id": "mcs-5-1-3-template-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-a-template-for-induction-proofs.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

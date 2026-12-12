@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-5-1-game-strategies",
+ "book": "mathematics-for-cs",
+ "title": "Game Strategies (استراتيجيات اللعب)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.5.1 · الفصل 7",
+   "title": "الاستراتيجية",
+   "title_en": "Strategy",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 22,
+   "duration": 22,
+   "items": [
+    "قاعدة تخبر اللاعب أيّ نقلة يؤدي",
+    "دالة من الألعاب إلى الألعاب",
+    "ونتيجتها لعبة من نقلات اللعبة"
+   ],
+   "narration": "الاستراتيجية للاعب قاعدة تخبره أي نقلة ينبغي أن يؤديها كلما جاء دوره. وبتعبير أدق، الاستراتيجية دالة من الألعاب إلى الألعاب، لها خاصية أن ناتجها لعبة من نقلات اللعبة المعطاة.",
+   "id": "mcs-7-5-1-game-strategies-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الزوج",
+   "kicker_en": "The pair",
+   "title": "استراتيجيتان ولعب واحد",
+   "title_en": "Two strategies, one play",
+   "duration": 22,
+   "items": [
+    "زوج من الاستراتيجيتين",
+    "يحدّد النقلات تحديدًا تامًّا",
+    "فينتج لعبًا وحيدًا بحسب من يبدأ"
+   ],
+   "narration": "وزوج من الاستراتيجيات للاعبين الاثنين يحدد تحديدًا تامًا النقلات التي يختارها اللاعبون، ومن ثم يحدد لعبًا وحيدًا للعبة، بحسب من يلعب أولًا. وهذا يجعل الاستراتيجيات كائنات رياضية يمكن البرهان عنها.",
+   "id": "mcs-7-5-1-game-strategies-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "أيّها يضمن الفوز؟",
+   "title_en": "Which one wins",
+   "duration": 20,
+   "items": [
+    "كل لاعب يريد فوزًا مضمونًا",
+    "في وجه كل استراتيجية للخصم",
+    "وهذا سؤال المبرهنة الأساسية"
+   ],
+   "narration": "ومن المسائل المفتاحية في أي لعبة: أي استراتيجية تضمن للاعب أن يفوز؟ فكل لاعب يريد استراتيجية تكون نتيجتها فوزًا مضمونًا له، لا فوزًا يعتمد على خطأ خصمه.",
+   "id": "mcs-7-5-1-game-strategies-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الاستراتيجية دالة",
+   "title_en": "A strategy is a function",
+   "duration": 16,
+   "items": [
+    "تعريف دقيق يفتح باب البرهان",
+    "والزوج يحدّد لعبًا واحدًا",
+    "والسؤال صار رياضيًّا"
+   ],
+   "narration": "خلاصة: بتعريف الاستراتيجية دالة يصير السؤال عن الفوز سؤالًا رياضيًّا. وهذا التحول من الحكمة العملية إلى التعريف الدقيق هو ما يتيح المبرهنة التالية.",
+   "id": "mcs-7-5-1-game-strategies-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-game-strategies.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-5-2-fundamental-theorem",
+ "book": "mathematics-for-cs",
+ "title": "The Fundamental Theorem for Win-Lose Games (المبرهنة الأساسية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.5.2 · الفصل 7",
+   "title": "المبرهنة الأساسية",
+   "title_en": "The Fundamental Theorem",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "أحد اللاعبين يملك استراتيجية فائزة",
+    "ثابتة في وجه كل استراتيجية للخصم",
+    "في كل لعبة فوز وخسارة"
+   ],
+   "narration": "تقول المبرهنة الأساسية لألعاب الفوز والخسارة إن أحد اللاعبين يملك دائمًا استراتيجية فائزة ثابتة تضمن الفوز في وجه كل استراتيجية ممكنة للخصم.",
+   "id": "mcs-7-5-2-fundamental-theorem-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "المفارقة",
+   "kicker_en": "The paradox",
+   "title": "لماذا يخفي الشطرنجي خطته؟",
+   "title_en": "Why players hide plans",
+   "duration": 22,
+   "items": [
+    "لاعبو الشطرنج يتحفّظون على خططهم",
+    "خوفًا من استراتيجية تهزمها",
+    "والمبرهنة تقول إن هذا الخوف في غير محله"
+   ],
+   "narration": "إذا فكرنا في الشطرنج بدا ذلك مفاجئًا. فلاعبو الشطرنج الجديون متحفظون عادة في استراتيجياتهم المزمعة، لاعتقادهم أن الخصم قد يستفيد من معرفتها. ويبدو أن قلقهم هو أنه لأي استراتيجية يختارونها يستطيع الخصم أن يصمم استراتيجية تهزمها. لكن المبرهنة تقول غير ذلك.",
+   "id": "mcs-7-5-2-fundamental-theorem-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الصياغة",
+   "kicker_en": "The statement",
+   "title": "فوز أو تعادل",
+   "title_en": "Win or draw",
+   "duration": 22,
+   "items": [
+    "إما استراتيجية فائزة لأحد اللاعبين",
+    "وإما استراتيجيتان تضمنان التعادل",
+    "حتى لو كانت الاستراتيجية معلومة"
+   ],
+   "narration": "فنظريًا، في أي لعبة فوز وخسارة أو تعادل، سيملك كل لاعب استراتيجية تضمن له الفوز أو الجمود، حتى لو كانت استراتيجيته معلومة لخصمه. أي إما أن تكون هناك استراتيجية فائزة لأحد اللاعبين، وإما أن يملك اللاعبان معًا استراتيجيتين تضمنان لكل منهما في أسوأ الأحوال التعادل.",
+   "id": "mcs-7-5-2-fundamental-theorem-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "حقيقة عميقة عن الألعاب",
+   "title_en": "A deep fact about games",
+   "duration": 16,
+   "items": [
+    "لا تحتاج إلى إخفاء استراتيجيتك",
+    "إن كانت فائزة فهي فائزة",
+    "والمبرهنة تُبرهن بالاستقراء البنيوي"
+   ],
+   "narration": "ومع أن المبرهنة الأساسية تكشف حقيقة عميقة عن الألعاب، فإن برهانها بالاستقراء البنيوي قصير. وهو مثال جيد على أن التعريف الجيد يجعل البرهان سهلًا.",
+   "id": "mcs-7-5-2-fundamental-theorem-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-fundamental-theorem-for-win-lose-games.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

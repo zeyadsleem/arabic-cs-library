@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/5-2-5-stacking-game",
+ "book": "mathematics-for-cs",
+ "title": "The Stacking Game (لعبة الأكوام)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.2.5 · الفصل 5",
+   "title": "لعبة الأكوام",
+   "title_en": "The Stacking Game",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "كومة من n صندوقًا",
+    "كل حركة تقسّم كومة إلى كومتين",
+    "والنقاط حاصل ضرب الارتفاعين"
+   ],
+   "narration": "هذه لعبة أخرى مثيرة. تبدأ بكومة من n صندوقًا، وفي كل حركة تقسم كومة واحدة إلى كومتين غير خاليتين، وتنتهي اللعبة عندما تصير كل كومة صندوقًا واحدًا. وتكسب نقاطًا عن كل حركة: إذا قسمت كومة ارتفاعها a زائد b إلى كومتين بارتفاعين a وb، حصلت على حاصل ضربهما.",
+   "id": "mcs-5-2-5-stacking-game-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "أيّ استراتيجية؟",
+   "title_en": "Which strategy wins",
+   "duration": 20,
+   "items": [
+    "مجموع نقاطك هو مجموع الحركات",
+    "فأيّ ترتيب يعطي أكثر؟",
+    "أم أن الترتيب لا يهمّ؟"
+   ],
+   "narration": "السؤال: أي استراتيجية تعظم مجموع نقاطك؟ أو ربما الترتيب لا يهم أصلًا. سنستخدم الاستقراء القوي لتحليل اللعبة.",
+   "id": "mcs-5-2-5-stacking-game-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المبرهنة",
+   "kicker_en": "The theorem",
+   "title": "المجموع محدَّد",
+   "title_en": "The total is fixed",
+   "duration": 24,
+   "items": [
+    "كل طريقة لتفكيك n مكعّبًا",
+    "تعطي مجموع نقاط n(n-1)/2",
+    "فالاستراتيجية غير ذات أثر"
+   ],
+   "narration": "المبرهنة تقول إن كل طريقة لتفكيك n مكعبًا تعطي مجموع نقاط قدره n في n ناقص واحد على اثنين. أي أن مجموع نقاطك يتحدد كليًا بعدد الصناديق، واستراتيجيتك غير ذات أثر.",
+   "id": "mcs-5-2-5-stacking-game-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اللعبة بلا استراتيجية",
+   "title_en": "No strategy needed",
+   "duration": 16,
+   "items": [
+    "النتيجة لا تتغيّر بالترتيب",
+    "والاستقراء القوي يكشف الثابت",
+    "وهذا نمط تحليل الألعاب"
+   ],
+   "narration": "خلاصة: اللعبة لا تحتاج استراتيجية، لأن المجموع ثابت. والاستقراء القوي هو ما يكشف هذا الثابت، وهو نمط يتكرر في تحليل الألعاب والخوارزميات.",
+   "id": "mcs-5-2-5-stacking-game-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-the-stacking-game.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

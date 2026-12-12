@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-4-5-applications",
+ "book": "mathematics-for-cs",
+ "title": "Applications (تطبيقات طقس التزاوج)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.4.5 · الفصل 6",
+   "title": "تطبيقات",
+   "title_en": "Applications",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "Gale وShapley نشرا الطقس عام ١٩٦٢",
+    "وقبله بعشر سنوات كان يعمل سرًّا",
+    "في توزيع الأطبّاء المقيمين"
+   ],
+   "narration": "أعلن طقس التزاوج أول مرة في ورقة نشرها جيل وشابلي عام ألف وتسعمائة واثنين وستين. لكن قبل نشر الورقة بعشر سنوات، ومن دون علمهما، كانت خوارزمية شبيهة تستعمل لتوزيع الأطباء المقيمين على المستشفيات في البرنامج الوطني لمطابقة المقيمين.",
+   "id": "mcs-6-4-5-applications-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "قبل الخوارزمية",
+   "kicker_en": "Before the algorithm",
+   "title": "اضطرابات مزمنة",
+   "title_en": "Chronic disorder",
+   "duration": 22,
+   "items": [
+    "كل عام دفعة خرّيجي الطب",
+    "والمستشفيات تتنافس",
+    "وتدابير ملتوية لإبقاء التوزيع"
+   ],
+   "narration": "ومنذ مطلع القرن العشرين كان البرنامج يوزع كل عام دفعة خريجي كليات الطب على وظائف الإقامة، والمستشفيات والخريجون يلعبون دور الرجال والنساء في الطقس. وقبل تبني الخوارزمية كانت الاضطرابات مزمنة، وكانت تتخذ تدابير ملتوية لإبقاء التوزيعات غير المستقرة على حالها.",
+   "id": "mcs-6-4-5-applications-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الأثر",
+   "kicker_en": "The impact",
+   "title": "نوبل ٢٠١٢",
+   "title_en": "A Nobel in 2012",
+   "duration": 22,
+   "items": [
+    "حلّ الطقس المشكلة",
+    "واستُعمل دون تغيير جوهري حتى ١٩٨٩",
+    "ومُنح شابلي نوبل الاقتصاد ٢٠١٢"
+   ],
+   "narration": "وقد حل الطقس هذه المشكلات حلًا ناجحًا إلى حد أنه استعمل دون تغيير جوهري حتى عام ألف وتسعمائة وتسعة وثمانين على الأقل. وعلى هذا العمل وأعمال متصلة به منح شابلي جائزة نوبل في الاقتصاد عام ألفين واثني عشر.",
+   "id": "mcs-6-4-5-applications-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "من الرياضيات إلى الحياة",
+   "title_en": "From mathematics to life",
+   "duration": 16,
+   "items": [
+    "خوارزمية نظرية صارت برنامجًا وطنيًّا",
+    "وتستعمل في وكالات المواعدة",
+    "والرياضيات تسبق تطبيقاتها أحيانًا"
+   ],
+   "narration": "ولا عجب أن طقس التزاوج يستعمل أيضًا في واحدة على الأقل من وكالات المواعدة الكبرى على الإنترنت، فالحاسوب يتولى كل شيء. وهذا مثال على أن نتيجة نظرية قد تصير نظامًا يدير حياة الناس.",
+   "id": "mcs-6-4-5-applications-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-applications.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

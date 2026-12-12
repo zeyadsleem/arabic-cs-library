@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-4-3-happily-ever-after",
+ "book": "mathematics-for-cs",
+ "title": "They All Live Happily Ever After (وعاشوا في سعادة دائمة)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.4.3 · الفصل 6",
+   "title": "سعادة دائمة",
+   "title_en": "Happily Ever After",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "هل المطابقة النهائية مستقرّة؟",
+    "حقيقة مفيدة: خاطب اليوم المفضّل يبقى غدًا",
+    "فلا يسوء خاطب المرأة أبدًا"
+   ],
+   "narration": "سنبرهن أن طقس التزاوج يترك الجميع في زواج مستقر. وللقيام بذلك نلاحظ حقيقة مفيدة: إذا كان لامرأة خاطب ما في صباح يوم، فإن خاطبها المفضل سيظل يغني لها في صباح اليوم التالي، لأن قائمته لم تتغير. إذن خاطبها المفضل لا يسوء أبدًا.",
+   "id": "mcs-6-4-3-happily-ever-after-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الثابت",
+   "kicker_en": "The invariant",
+   "title": "إن شُطبت فقد رفضته",
+   "title_en": "Struck means rejected",
+   "duration": 24,
+   "items": [
+    "إذا شُطبت w من قائمة m",
+    "فلـw خاطب تفضّله على m",
+    "والثابت محفوظ عبر الأيام"
+   ],
+   "narration": "هذا يبدو ثابتًا محفوظًا، وهو كذلك. المحمول يقول: لكل امرأة ورجل، إذا شطبت المرأة من قائمة الرجل، فإن لها خاطبًا تفضله عليه. والبرهان أن المرأة لا تشطب إلا حين يكون لها خاطب تفضله، وخاطبها المفضل لا يسوء بعد ذلك.",
+   "id": "mcs-6-4-3-happily-ever-after-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "النتيجة",
+   "kicker_en": "The result",
+   "title": "لا ثنائي مارق",
+   "title_en": "No rogue couple",
+   "duration": 22,
+   "items": [
+    "الثابت صادق في البداية صدقًا فارغًا",
+    "فيصحّ في كل يوم",
+    "فلا يوجد ثنائي يفضّل كلٌّ منهما الآخر"
+   ],
+   "narration": "لاحظ أن الثابت يتحقق تحققًا فارغًا في البداية، إذ لا امرأة مشطوبة. إذن بمبدأ الثبات يتحقق في كل يوم. ومنه نستنتج أنه لا يوجد ثنائي مارق، لأن أي ثنائي كهذا كان سيشطب أحدهما من قائمة الآخر مع أنه يفضلها.",
+   "id": "mcs-6-4-3-happily-ever-after-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الاستقرار يتبع من ثابت",
+   "title_en": "Stability follows from an invariant",
+   "duration": 16,
+   "items": [
+    "الثابت: الشطب يعني الرفض",
+    "والصدق الفارغ في البداية أساس صالح",
+    "فالمطابقة النهائية مستقرّة"
+   ],
+   "narration": "خلاصة: الاستقرار يتبع من ثابت محفوظ، وصدقه الفارغ في البداية أساس صالح. وهذا مثال جميل على أن مبدأ الثبات يثبت خصائص لا تراها بالعين في الخوارزمية.",
+   "id": "mcs-6-4-3-happily-ever-after-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-they-all-live-happily-ever-after.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

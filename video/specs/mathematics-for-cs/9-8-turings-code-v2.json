@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/9-8-turings-code-v2",
+ "book": "mathematics-for-cs",
+ "title": "Turing's Code Version 2.0 (شفرة تورنغ ٢٫٠)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 9.8 · الفصل 9",
+   "title": "شفرة تورنغ ٢٫٠",
+   "title_en": "Turing's Code 2.0",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "duration": 22,
+   "items": [
+    "في ١٩٤٠ سقطت فرنسا",
+    "ووقفت بريطانيا وحدها",
+    "والمقاومة تعتمد على قوافل الإمداد"
+   ],
+   "narration": "في عام ألف وتسعمائة وأربعين سقطت فرنسا أمام جيش هتلر، فوقفت بريطانيا وحدها في وجه النازيين في أوروبا الغربية. وكانت المقاومة البريطانية تعتمد على تدفق مطرد من الإمدادات ينقل عبر شمال المحيط الأطلسي من الولايات المتحدة في قوافل سفن.",
+   "id": "mcs-9-8-turings-code-v2-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "لعبة القطّ والفأر",
+   "kicker_en": "Cat and mouse",
+   "title": "من يعرف مواقع الآخر؟",
+   "title_en": "Who knows where",
+   "duration": 22,
+   "items": [
+    "الغوّاصات الألمانية تجوب المحيط",
+    "تحاول إغراق سفن الإمداد",
+    "والصراع توازن في المعلومات"
+   ],
+   "narration": "وكانت هذه القوافل تخوض لعبة قط وفأر مع الغواصات الألمانية، وهي غواصات تجوب المحيط الأطلسي محاولة إغراق سفن الإمداد وإجهاد بريطانيا حتى تستسلم. وكانت نتيجة هذا الصراع تدور على توازن في المعلومات: هل يستطيع الألمان تحديد مواقع القوافل أفضل من قدرة الحلفاء على تحديد مواقع الغواصات؟ وخسرت ألمانيا.",
+   "id": "mcs-9-8-turings-code-v2-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "السرّ",
+   "kicker_en": "The secret",
+   "title": "إنيجما كُسرت",
+   "title_en": "Enigma was broken",
+   "duration": 24,
+   "items": [
+    "لم يُعلن السبب حتى ١٩٧٤",
+    "مكتب الشفرات البولندي كسرها أولًا",
+    "وسلّم السرّ للبريطانيين قبل ١٩٣٩"
+   ],
+   "narration": "ولم يعلن سبب حاسم من أسباب خسارة ألمانيا حتى عام ألف وتسعمائة وأربعة وسبعين: فقد كانت الشفرة البحرية الألمانية إنيجما قد كسرت على يد مكتب الشفرات البولندي، وسلم السر إلى البريطانيين قبل أسابيع من غزو النازيين لبولندا عام ألف وتسعمائة وتسعة وثلاثين. وفي معظم سنوات الحرب استطاع الحلفاء أن يوجهوا قوافلهم حول الغواصات بالتنصت على الاتصالات الألمانية.",
+   "id": "mcs-9-8-turings-code-v2-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "المعلومات تحسم",
+   "title_en": "Information decides",
+   "duration": 16,
+   "items": [
+    "الحرب حُسمت بالمعلومات",
+    "وكسر الشفرة كان السرّ",
+    "وسنرى كيف بنى تورنغ نسخته الثانية"
+   ],
+   "narration": "خلاصة: الحرب حسمت بالمعلومات، وكسر الشفرة كان السر الذي لم يعلن لعقود. وسنرى الآن كيف بنى تورنغ نسخته الثانية على الحساب النمطي.",
+   "id": "mcs-9-8-turings-code-v2-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--sec-turings-code-version-2.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

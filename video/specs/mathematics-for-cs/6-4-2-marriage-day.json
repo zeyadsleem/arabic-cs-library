@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-4-2-marriage-day",
+ "book": "mathematics-for-cs",
+ "title": "There is a Marriage Day (يوم الزواج)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.4.2 · الفصل 6",
+   "title": "يوم الزواج",
+   "title_en": "There is a Marriage Day",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 20,
+   "items": [
+    "هل ينتهي الطقس أصلًا؟",
+    "كل يوم لا ينتهي فيه الطقس",
+    "يشطب رجل واحد على الأقل امرأة"
+   ],
+   "narration": "من السهل أن نرى لماذا يكون لطقس التزاوج يوم أخير يتزوج فيه الناس في النهاية. ففي كل يوم لا ينتهي فيه الطقس، يشطب رجل واحد على الأقل امرأة من قائمته.",
+   "id": "mcs-6-4-2-marriage-day-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "لا بدّ من شطب",
+   "title_en": "Someone must be struck",
+   "duration": 22,
+   "items": [
+    "لو لم ينتهِ الطقس",
+    "فلابدّ من امرأة يغنّي لها رجلان",
+    "ولا بدّ أن يشطب أحدهما اسمها"
+   ],
+   "narration": "السبب أن الطقس لو لم ينته، فلا بد من امرأة يغني لها رجلان على الأقل، ولا بد أن يشطب أحدهما اسمها من قائمته. إذن كل يوم لا ينتهي فيه الطقس ينقص فيه عدد المدخلات في القوائم.",
+   "id": "mcs-6-4-2-marriage-day-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الحدّ",
+   "kicker_en": "The bound",
+   "title": "n² يومًا",
+   "title_en": "At most n squared",
+   "duration": 22,
+   "items": [
+    "n رجلًا وn امرأة",
+    "وكل قائمة تبدأ بـn مدخلًا",
+    "فالمجموع n²، ولا يُضاف مدخل أبدًا"
+   ],
+   "narration": "وإذا بدأنا بـn رجلًا وn امرأة، فإن قائمة كل رجل تحتوي في البداية على n امرأة، فيكون مجموع المدخلات n مربعًا. وبما أنه لا تضاف امرأة إلى أي قائمة أبدًا، فالعدد يتناقص في كل يوم يستمر فيه الطقس، ومن ثم لا يمكن للطقس أن يستمر أكثر من n مربع يومًا.",
+   "id": "mcs-6-4-2-marriage-day-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الانتهاء بالعدّ",
+   "title_en": "Termination by counting",
+   "duration": 16,
+   "items": [
+    "متغيّر مشتقّ: عدد المدخلات في القوائم",
+    "يتناقص كل يوم",
+    "فالطقس ينتهي في وقت محدود"
+   ],
+   "narration": "خلاصة: عدد المدخلات في القوائم متغير مشتق يتناقص كل يوم، ومن ثم ينتهي الطقس في وقت محدود. وهذا برهان انتهاء قصير وقاطع.",
+   "id": "mcs-6-4-2-marriage-day-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-there-is-a-marriage-day.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

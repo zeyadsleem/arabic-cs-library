@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-3-partial-correctness",
+ "book": "mathematics-for-cs",
+ "title": "Partial Correctness and Termination (الصحة الجزئية والانتهاء)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.3 · الفصل 6",
+   "title": "صحة وانتهاء",
+   "title_en": "Correctness and Termination",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "خاصيتان ميّزهما Floyd",
+    "الصحة الجزئية: النتيجة إن وُجدت صحيحة",
+    "والانتهاء: النتيجة توجد دائمًا"
+   ],
+   "narration": "ميز Floyd خاصيتين يجب التحقق منهما في البرنامج. الأولى الصحة الجزئية: أن تكون النتائج النهائية، إن وجدت، محققة لمتطلبات النظام. والثانية الانتهاء: أن تنتج العملية دائمًا قيمة نهائية.",
+   "id": "mcs-6-3-partial-correctness-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "لماذا «جزئية»؟",
+   "kicker_en": "Why partial",
+   "title": "قد لا تنتهي",
+   "title_en": "It may never finish",
+   "duration": 22,
+   "items": [
+    "«جزئية» لأن العملية قد لا تنتهي",
+    "فتحسب علاقة جزئية",
+    "والصحة تعني: حين توجد نتيجة فهي صحيحة"
+   ],
+   "narration": "قد تظن أن النتيجة إذا كانت صحيحة جزئيًا فهي خاطئة جزئيًا، لكن هذا ليس ما عناه. كلمة جزئية تأتي من النظر إلى عملية قد لا تنتهي على أنها تحسب علاقة جزئية. فالصحة الجزئية تعني أن النتيجة حين توجد صحيحة، لكن العملية قد تعلق في حلقة لا تنتهي.",
+   "id": "mcs-6-3-partial-correctness-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الأدوات",
+   "kicker_en": "The tools",
+   "title": "ثابت للصحة، وترتيب للانتهاء",
+   "title_en": "Invariant and well ordering",
+   "duration": 22,
+   "items": [
+    "الصحة الجزئية تُبرهن عادةً بمبدأ الثبات",
+    "والانتهاء بمبدأ الترتيب الجيّد",
+    "وسنوضّحهما بالرفع السريع إلى الأسّ"
+   ],
+   "narration": "يمكن عادة برهان الصحة الجزئية بمبدأ الثبات، وبرهان الانتهاء بمبدأ الترتيب الجيد. وسنوضح ذلك بالتحقق من إجراء للرفع السريع إلى الأس، وهو خوارزمية تحسب قوة عدد بضربات أقل بكثير من الطريقة الساذجة.",
+   "id": "mcs-6-3-partial-correctness-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "خاصيتان لا واحدة",
+   "title_en": "Two properties",
+   "duration": 16,
+   "items": [
+    "الصحة الجزئية: لا نتيجة خاطئة",
+    "والانتهاء: لا انتظار أبدي",
+    "والاثنان معًا صحة كلية"
+   ],
+   "narration": "خلاصة: الصحة الجزئية تنفي النتيجة الخاطئة، والانتهاء ينفي الانتظار الأبدي، والاثنان معًا يعطيان الصحة الكلية للبرنامج.",
+   "id": "mcs-6-3-partial-correctness-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-partial-correctness-and-termination.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

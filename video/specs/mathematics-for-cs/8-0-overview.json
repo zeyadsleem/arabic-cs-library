@@ -1,0 +1,111 @@
+{
+ "id": "mathematics-for-cs/8-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Chapter 8 Overview (المجموعات غير المنتهية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "title": "المجموعات غير المنتهية",
+   "title_en": "Infinite Sets",
+   "title_px": 96,
+   "byline": "الفصل الثامن · ثلاثة عشر قسمًا",
+   "lede": "لماذا اللانهاية في كتاب عن الحاسوب؟ لأن الحدود المنطقية للحساب تظهر هناك.",
+   "stats": [
+    {
+     "value": "13",
+     "label": "قسمًا"
+    },
+    {
+     "value": "ℵ₀",
+     "label": "عدديّة الأعداد"
+    },
+    {
+     "value": "ZFC",
+     "label": "المسلَّمات"
+    }
+   ],
+   "duration": 22,
+   "narration": "هذا الفصل عن المجموعات غير المنتهية، وعن بعض ما يعترض البرهان عليها من صعوبات. ومهلًا: لماذا نطرح اللانهاية في كتاب في رياضيات علوم الحاسوب؟ فكل مجموعة بيانات في حاسوب محدودة بحجم ذاكرة، وحجم الذاكرة محدود بدوره، لأن الكون محدود أو يبدو محدودًا.",
+   "id": "mcs-8-0-overview-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا لا مفرّ",
+   "kicker_en": "Why we cannot avoid it",
+   "title": "اللانهاية في كل مكان",
+   "title_en": "Infinity is already there",
+   "duration": 24,
+   "items": [
+    "الأعداد الصحيحة والجذرية والصمّاء",
+    "كلها مجموعات غير منتهية",
+    "وقد قبلتها منذ أول فصل"
+   ],
+   "narration": "هذا سؤال وجيه، لكن دعنا نحاول أن نقنعك بأن التعامل مع المجموعات غير المنتهية أمر لا مفر منه. قد لا تكون لاحظت ذلك، لكنك قبلت حتى الآن الاستعمال المألوف للأعداد الصحيحة والجذرية والصماء ومتتالياتها، وكل هذه مجموعات غير منتهية.",
+   "id": "mcs-8-0-overview-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الفكرة المذهلة",
+   "kicker_en": "The striking idea",
+   "title": "لانهايات مختلفة الأحجام",
+   "title_en": "Infinities of different sizes",
+   "duration": 24,
+   "items": [
+    "ليست كل المجموعات غير المنتهية متساوية",
+    "ومجموعة القوى أكبر تمامًا دائمًا",
+    "ومسألة التوقّف تتبع من الحجّة نفسها"
+   ],
+   "narration": "ويكشف الفصل أن ليست كل المجموعات غير المنتهية متساوية الحجم، وأن مجموعة القوى أكبر تمامًا من مجموعتها دائمًا. ثم يستعمل الحجة القطرية نفسها لإظهار أن مسائل كثيرة لا يمكن حلها بالحساب، وأولها مسألة التوقف.",
+   "id": "mcs-8-0-overview-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العددية غير المنتهية",
+   "title_en": "Infinite Cardinality",
+   "byline": "القسم ٨.١",
+   "url": "/book/mathematics-for-cs/ch08-infinite-sets/sec-infinite-cardinality",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 14,
+   "narration": "لنبدأ من السؤال الذي أرق كانتور: كيف نقارن حجم مجموعتين غير منتهيتين؟",
+   "id": "mcs-8-0-overview-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch08-infinite-sets--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

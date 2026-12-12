@@ -1,0 +1,103 @@
+{
+ "id": "mathematics-for-cs/7-4-arithmetic-expressions",
+ "book": "mathematics-for-cs",
+ "title": "Arithmetic Expressions (التعبيرات الحسابية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.4 · الفصل 7",
+   "title": "التعبيرات الحسابية",
+   "title_en": "Arithmetic Expressions",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "تقييم التعبيرات خاصية مفتاحية",
+    "وعدّها نوعًا عوديًّا يفتح الباب",
+    "مثال مصغّر: متغيّر واحد x"
+   ],
+   "narration": "تقييم التعبيرات خاصية مفتاحية من خصائص لغات البرمجة، وعد التعبيرات نوع بيانات عوديًا مفتاح لفهم كيف يمكن معالجتها. ولتوضيح ذلك نعمل على مثال مصغر: تعبيرات حسابية لا تتضمن سوى متغير واحد هو x.",
+   "id": "mcs-7-4-arithmetic-expressions-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "أساس ومُنشئات",
+   "title_en": "Bases and constructors",
+   "duration": 26,
+   "items": [
+    "الأساس: x، وكل رقم k",
+    "والمجموع [e + f]",
+    "وحاصل الضرب [e * f]",
+    "والسالب -[e]"
+   ],
+   "narration": "الحالات الأساسية: المتغير x ينتمي إلى النوع، والرقم المكتوب k لأي عدد صحيح غير سالب ينتمي إليه. وحالات المنشئ: إذا كان e وf تعبيرين، فالمجموع بين قوسين تعبير، وحاصل الضرب بين قوسين تعبير، وسالب التعبير تعبير. ولاحظ أن كل التعبيرات موضوعة بين أقواس كاملة.",
+   "id": "mcs-7-4-arithmetic-expressions-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا الأقواس",
+   "kicker_en": "Why the brackets",
+   "title": "بنية بلا لبس",
+   "title_en": "Unambiguous structure",
+   "duration": 22,
+   "items": [
+    "كل تعبير يحمل بنيته معه",
+    "فلا التباس في الأولوية",
+    "والتحليل يصير مباشرًا"
+   ],
+   "narration": "وضع الأقواس الكاملة ليس تجميلًا: به يحمل كل تعبير بنيته معه، فلا يوجد التباس في أولوية العمليات، ويصير تحليل التعبير وتقييمه مباشرين. وهذه هي الفكرة نفسها التي بُني عليها تحليل لغات البرمجة.",
+   "id": "mcs-7-4-arithmetic-expressions-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "برنامج كنوع",
+   "title_en": "A program as a type",
+   "duration": 16,
+   "items": [
+    "التعبير نوع عودي",
+    "وتقييمه دالة عودية عليه",
+    "وصحته برهان بالاستقراء البنيوي"
+   ],
+   "narration": "خلاصة: التعبير نوع عودي، وتقييمه دالة عودية عليه، وصحته برهان بالاستقراء البنيوي. وبهذه الثلاثة نفهم كيف تعمل المترجمات من الداخل.",
+   "id": "mcs-7-4-arithmetic-expressions-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-arithmetic-expressions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

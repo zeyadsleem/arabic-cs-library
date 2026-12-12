@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/5-1-4-clean-writeup",
+ "book": "mathematics-for-cs",
+ "title": "A Clean Writeup (كتابة نظيفة للبرهان)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 5 · Induction (الفصل الخامس: الاستقراء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 5.1.4 · الفصل 5",
+   "title": "كتابة نظيفة",
+   "title_en": "A Clean Writeup",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "البرهان الأول صحيح لكنه مطوّل",
+    "والكتابة المطبوعة أقصر",
+    "وهي ما ينبغي أن تنتجه"
+   ],
+   "narration": "البرهان الذي قدمناه صحيح تمامًا، لكنه يحمل شرحًا زائدًا كثيرًا لا تراه عادة في براهين الاستقراء. والكتابة النظيفة أقرب إلى ما قد تراه مطبوعًا، وينبغي أن تكون مستعدًا لإنتاج مثيلها.",
+   "id": "mcs-5-1-4-clean-writeup-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "ما يبقى",
+   "kicker_en": "What stays",
+   "title": "ثلاثة عناصر",
+   "title_en": "Three elements",
+   "duration": 22,
+   "items": [
+    "تعريف المحمول",
+    "الحالة الأساسية",
+    "والخطوة الاستقرائية"
+   ],
+   "narration": "ما بقي هو ما يحتاجه القارئ المتمرن: تعريف المحمول، والحالة الأساسية، والخطوة الاستقرائية، ثم الاستنتاج. وما حذفناه هو الشرح التعليمي: لماذا نستخدم الاستقراء، وكيف يبدو المحمول، ولماذا الحالة الأساسية صادقة بالتفصيل.",
+   "id": "mcs-5-1-4-clean-writeup-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "عيب وميزة",
+   "kicker_en": "A trade-off",
+   "title": "ضمان بلا بصيرة",
+   "title_en": "Certainty without insight",
+   "duration": 22,
+   "items": [
+    "الاستقراء أثبت الصيغة",
+    "لكنه لم يقل من أين جاءت",
+    "ضمان موثوق، لا فهم"
+   ],
+   "narration": "وقد يضايقك أن الاستقراء أثبت صيغة المجموع لكنه لم يقدم طريقة حدسية لفهمها، ولم يفسر من أين جاءت. وهذا عيب وميزة في الوقت نفسه: عيب حين لا يمنح البرهان بصيرة، وميزة أن يمنح القارئ ضمانًا موثوقًا بالصحة من غير أن يطالبه بالبصيرة.",
+   "id": "mcs-5-1-4-clean-writeup-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اكتب كالمطبوع",
+   "title_en": "Write like the journal",
+   "duration": 16,
+   "items": [
+    "احذف الشرح التعليمي",
+    "أبقِ المحمول والحالتين",
+    "واختم بالاستنتاج"
+   ],
+   "narration": "خلاصة: البرهان النظيف يحذف الشرح التعليمي ويبقي المحمول والحالتين والاستنتاج. والاستقراء يضمن الصحة، أما البصيرة فتأتي من مكان آخر.",
+   "id": "mcs-5-1-4-clean-writeup-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch05-induction--sec-a-clean-writeup.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

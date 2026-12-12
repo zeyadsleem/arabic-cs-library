@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-6-5-avl-trees",
+ "book": "mathematics-for-cs",
+ "title": "AVL Trees (أشجار AVL)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.6.5 · الفصل 7",
+   "title": "أشجار AVL",
+   "title_en": "AVL Trees",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "التوازن التامّ مكلف عند الإدراج",
+    "فتغيير الفروع يطغى على المكسب",
+    "فنُرخي الشرط قليلًا"
+   ],
+   "narration": "عندما تتطور مجموعة من القيم بالإدراج أو الحذف، قد يقتضي الحفاظ على شجرة متوازنة تمامًا تغيير فروع كل الأشجار الجزئية، وهو جهد يطغى على الوقت الذي توفره قصر عمليات البحث. ومن النهج التي تحفظ لك كعكتك وتأكلها في الوقت نفسه أن نرخي شرط التوازن التام مع الحفاظ على طول بحث لوغاريتمي.",
+   "id": "mcs-7-6-5-avl-trees-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "فرق واحد",
+   "title_en": "A difference of one",
+   "duration": 22,
+   "items": [
+    "في كل عقدة غير ورقية",
+    "عمقا الفرعين يختلفان بواحد على الأكثر",
+    "وهذا شرط AVL"
+   ],
+   "narration": "في أشجار AVL يرخى شرط التوازن التام بحيث يسمح لعمقي الفرعين الأيسر والأيمن بأن يختلفا بواحد في كل موضع. أي أن الفرق بين العمقين لا يتجاوز واحدًا عند أي شجرة جزئية غير ورقية.",
+   "id": "mcs-7-6-5-avl-trees-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "النتيجة",
+   "kicker_en": "The result",
+   "title": "النسبة الذهبية",
+   "title_en": "The golden ratio",
+   "duration": 24,
+   "items": [
+    "لمّة: عمق الشجرة محدود بلوغاريتم الحجم",
+    "والأساس هو النسبة الذهبية φ",
+    "فالبحث يبقى لوغاريتميًّا"
+   ],
+   "narration": "والمبرهنة تقول إن شجرة AVL يبقى عمقها محدودًا بلوغاريتم الحجم، والأساس في هذا الحد هو النسبة الذهبية فاي. والبرهان بالاستقراء القوي على العمق. ومن ثم يبقى البحث لوغاريتميًّا رغم إرخاء الشرط.",
+   "id": "mcs-7-6-5-avl-trees-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "إرخاء محسوب",
+   "title_en": "A measured relaxation",
+   "duration": 16,
+   "items": [
+    "شرط أضعف من التمام",
+    "يكفي للحفاظ على لوغاريتم",
+    "ويقلّل عمل الإدراج كثيرًا"
+   ],
+   "narration": "خلاصة: شرط أضعف من التمام يكفي للحفاظ على لوغاريتم، ويقلل عمل الإدراج كثيرًا. وهذا هو جوهر أشجار AVL، وهو مثال على أن الشرط الأقوى ليس دائمًا الأفضل هندسيًّا.",
+   "id": "mcs-7-6-5-avl-trees-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-avl-trees.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
