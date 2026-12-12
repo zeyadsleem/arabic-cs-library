@@ -115,3 +115,38 @@ class CodeCardDwell(unittest.TestCase):
         from scripts.video import qc
         spec = {"scenes": [{"id": "p01", "items": ["نقطة"]}]}
         self.assertEqual(qc.gate_code_dwell(spec, [4.0]), [])
+
+
+class CodeCardDwellCap(unittest.TestCase):
+    """The dwell floor yields to the dead-air gate, and says so."""
+
+    def gate(self, dur, clip):
+        from scripts.video import qc
+        spec = {"scenes": [{"id": "p01", "code": "print(1)"}]}
+        notes = []
+        found = qc.gate_code_dwell(spec, [dur], {"p01": clip}, notes)
+        return found, notes
+
+    def test_an_unpadded_short_card_still_fails(self):
+        found, notes = self.gate(11.56, 11.56)
+        self.assertEqual(len(found), 1)
+        self.assertIn("was not padded", found[0])
+        self.assertEqual(notes, [])
+
+    def test_a_card_at_the_cap_passes_with_a_note(self):
+        # an 11.56s clip can reach 14.56s of card before the audio gate objects
+        found, notes = self.gate(14.0, 11.56)
+        self.assertEqual(found, [])
+        self.assertEqual(len(notes), 1)
+        self.assertIn("14.00s", notes[0])
+        self.assertIn("14.56s", notes[0])
+
+    def test_a_card_that_reaches_the_floor_passes_silently(self):
+        found, notes = self.gate(15.0, 13.0)
+        self.assertEqual((found, notes), ([], []))
+
+    def test_a_padded_card_still_under_its_cap_fails(self):
+        # a 13.0s clip allows 15.0s, so 13.6s means padding was left unused
+        found, notes = self.gate(13.6, 13.0)
+        self.assertEqual(len(found), 1)
+        self.assertIn("15.00s", found[0])

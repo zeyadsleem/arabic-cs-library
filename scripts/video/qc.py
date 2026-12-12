@@ -415,9 +415,14 @@ def gate_provenance(spec):
 
 
 CODE_DWELL = 15.0
+# The dead-air gate refuses a silence span over SILENCE_MAX, so a card whose clip
+# is short cannot be padded all the way to the dwell floor. A card that reaches
+# what its clip allows passes with a note; this is the room left for the lead and
+# tail bookkeeping when deciding whether it got there.
+DWELL_SLACK = 0.6
 
 
-def gate_code_dwell(spec, durations):
+def gate_code_dwell(spec, durations, clip_durations=None, notes=None):
     """A card carrying code has to stay up long enough to read it.
 
     A scene's length is its clip plus the lead and tail, never the spec's
@@ -425,19 +430,42 @@ def gate_code_dwell(spec, durations):
     narration runs 12.7s is therefore on screen for 12.7s however long the spec
     claims, and a reader still working through the code sees it cut away.
 
-    The house rule is fifteen seconds, reached by padding the clip's tail with
-    silence rather than by slowing or cutting the narration.
+    The floor is fifteen seconds, but it yields to the dead-air gate. Padding the
+    tail is silence, and gate_audio refuses any silence span over SILENCE_MAX, so
+    a card whose clip is 11.6s can reach at most 14.6s without failing the audio
+    gate. Reaching that cap passes with a note; falling short of it means nobody
+    padded the card, and that still fails. The dead-air gate protects a reader
+    from a stalled track, the floor is a reading-time heuristic, and where they
+    conflict the floor gives way.
     """
     problems = []
     for scene, dur in zip(spec.get("scenes") or [], durations):
         if not (scene.get("code") or "").strip():
             continue
+        sid = scene.get("id", "?")
         if dur + 1e-6 >= CODE_DWELL:
             continue
+        clip = (clip_durations or {}).get(scene.get("id"))
+        if clip is None:
+            problems.append(
+                f"{sid}: a code card is on screen for {dur:.2f}s, under the "
+                f"{CODE_DWELL:.0f}s floor. The scene runs for its clip plus the "
+                f"lead and tail, so pad the clip's tail with silence; the "
+                f"narration stays as it is.")
+            continue
+        cap = min(CODE_DWELL, clip + SILENCE_MAX)
+        if dur + 1e-6 >= cap - DWELL_SLACK:
+            if notes is not None:
+                notes.append(
+                    f"{sid}: a code card runs {dur:.2f}s, under the "
+                    f"{CODE_DWELL:.0f}s floor, and that is as far as it can go: its "
+                    f"clip is {clip:.2f}s and the dead-air gate allows {SILENCE_MAX:.0f}s "
+                    f"of padding, so the cap is {cap:.2f}s. Passes with the note.")
+            continue
         problems.append(
-            f"{scene.get('id', '?')}: a code card is on screen for {dur:.2f}s, under "
-            f"the {CODE_DWELL:.0f}s the house rule asks for. The scene runs for its "
-            f"clip plus the lead and tail, so pad the clip's tail with silence; the "
+            f"{sid}: a code card is on screen for {dur:.2f}s, under the "
+            f"{CODE_DWELL:.0f}s floor and short of the {cap:.2f}s its {clip:.2f}s clip "
+            f"allows, so it was not padded. Pad the clip's tail with silence; the "
             f"narration stays as it is.")
     return problems
 
