@@ -93,3 +93,38 @@ class RefreshDurations(unittest.TestCase):
         built = [{"id": "s1", "duration": 30.0}]
         build.refresh_durations(built, [12.5, 9.25])
         self.assertEqual(built[0]["duration"], 12.5)
+
+
+class GateCache(unittest.TestCase):
+    """A cached gate verdict is only good for the files it looked at."""
+
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+        self.video = os.path.join(self.dir, "lesson.mp4")
+        self.poster = os.path.join(self.dir, "poster.jpg")
+        self.vtt = os.path.join(self.dir, "lesson.ar.vtt")
+        for path, body in ((self.video, b"v1"), (self.poster, b"p1"), (self.vtt, b"w1")):
+            with open(path, "wb") as fh:
+                fh.write(body)
+
+    def fingerprint(self):
+        return build.gate_inputs(self.video, self.poster, self.vtt, "demo/lesson")
+
+    def test_the_same_inputs_keep_the_cache(self):
+        previous = {"gates": {"media": []}, "gate_inputs": self.fingerprint()}
+        self.assertTrue(build.cached_gates_are_current(previous, self.fingerprint()))
+
+    def test_a_rebuilt_video_drops_the_cache(self):
+        previous = {"gates": {"media": []}, "gate_inputs": self.fingerprint()}
+        with open(self.video, "wb") as fh:
+            fh.write(b"v2")
+        self.assertFalse(build.cached_gates_are_current(previous, self.fingerprint()))
+
+    def test_new_captions_drop_the_cache(self):
+        previous = {"gates": {"captions": []}, "gate_inputs": self.fingerprint()}
+        with open(self.vtt, "wb") as fh:
+            fh.write(b"w2")
+        self.assertFalse(build.cached_gates_are_current(previous, self.fingerprint()))
+
+    def test_a_report_with_no_fingerprint_drops_the_cache(self):
+        self.assertFalse(build.cached_gates_are_current({"gates": {"media": []}}, self.fingerprint()))
