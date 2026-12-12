@@ -174,6 +174,13 @@ run and puts the waw on the wrong side), and a `?` in a bilingual running head
 (it reorders to the wrong end of the line). Each message names the scene and
 quotes the offending line, so the fix needs no re-reading of the spec.
 
+Narration is written in sentences of about seventy characters, and a sentence
+that would run long is split rather than chained with a comma. The caption layout
+gives every sentence the longer of the readable floor and its own characters over
+twenty per second, and a comma-chained sentence longer than that leaves the
+captions no room: the words are still delivered, but the reader gets one cue where
+two were needed. The layout is the safety net, not the fix.
+
 A number range never goes into an item as digit-dash-digit. This Chromium
 reverses it inside an RTL paragraph: "10-20" can read "20-10" and "15–40" reads
 "40–15", measured on rendered pixels. The guard fails the build on the shape, and

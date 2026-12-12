@@ -312,6 +312,16 @@
       "sha256": "d7d742c43ce17909e40b439e4a66e0f47925d35b117de12ee5f61fb26a144f51",
       "added": "2026-12-12"
     },
+    "/book/hono/helpers/index/": {
+      "label": "الفيديو الأول · مساعد Accepts",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--helpers--index.mp4",
+      "poster": "/media/hono/helpers--index-poster.jpg",
+      "captions": "/media/hono/helpers--index.ar.vtt",
+      "duration": "2:16",
+      "bytes": 3508903,
+      "sha256": "79e092df278b3429962359f1e8906add29182e150bf2e3e410945206322bd937",
+      "added": "2026-12-12"
+    },
     "/book/hono/middleware-builtin/index/": {
       "label": "الفيديو الأول · البرمجية الوسيطة: Basic Auth",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--middleware-builtin--index.mp4",

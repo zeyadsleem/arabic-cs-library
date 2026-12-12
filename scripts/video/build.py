@@ -79,7 +79,8 @@ def drop_scene_work(work, sid):
     from a segment encoded from the old picture: the video would show the old
     card while the render gate compared it against the new PNG.
     """
-    for name in (f"seg-{sid}.mp4", f"seg-{sid}.mp4.part.mp4", f"graph-{sid}.txt"):
+    for name in (f"seg-{sid}.mp4", f"seg-{sid}.mp4.part.mp4", f"seg-{sid}.mp4.key",
+                 f"graph-{sid}.txt"):
         path = os.path.join(work, name)
         if os.path.exists(path):
             os.remove(path)
@@ -251,6 +252,27 @@ def main(argv=None):
                   and all(os.path.exists(s["a_png"]) for s in built)
                   and all(s.get("b_png") is None or os.path.exists(s["b_png"]) for s in built))
     if reused:
+        # built.json records where the cards are, not what they say. A spec, theme
+        # or font edit changes the HTML without changing the filename, so every
+        # card is re-checked against the HTML this run would render before any of
+        # them is trusted. On mit-6100l a spec edit after a first build left a
+        # stale card in the mux and a stale verdict on disk.
+        for i, scene in enumerate(scene_list):
+            scene = dict(scene)
+            scene["duration"] = durations[i]
+            scene["reveal_at"] = built[i].get("reveal_at") or 0
+            body = scene_lib.build(scene)
+            page_a = theme.page(body, "A", scene.get("extra_css", ""), head_right, head_left)
+            stale = render.card_is_stale(built[i]["a_png"], page_a)
+            if not stale and built[i].get("b_png"):
+                page_b = theme.page(body, "B", scene.get("extra_css", ""), head_right, head_left)
+                stale = render.card_is_stale(built[i]["b_png"], page_b)
+            if stale:
+                print(f"cards: {scene['id']} no longer matches the spec; rebuilding all cards",
+                      flush=True)
+                reused = False
+                break
+    if reused:
         print(f"cards: {len(built)} reused from {built_path}", flush=True)
     else:
         built, probes = [], {}
@@ -313,7 +335,7 @@ def main(argv=None):
                               "crest_db": round(peak - integrated, 2)})
         except (KeyError, TypeError, ValueError):
             pass
-    muxed = (args.resume and os.path.exists(video_path)
+    muxed = (args.resume and reused and os.path.exists(video_path)
              and os.path.getsize(video_path) > 10000 and os.path.exists(poster_path))
     if muxed:
         print(f"mux: {video_path} reused", flush=True)
@@ -348,7 +370,7 @@ def main(argv=None):
 
     report_path = os.path.join(out_dir, "qc.json")
     previous = {}
-    if args.resume and os.path.exists(report_path):
+    if args.resume and reused and os.path.exists(report_path):
         try:
             previous = json.load(open(report_path, encoding="utf-8"))
         except ValueError:

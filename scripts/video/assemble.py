@@ -14,6 +14,7 @@ Rules that the kit proved and this keeps:
 
 from __future__ import annotations
 
+import hashlib
 import json
 import os
 import subprocess
@@ -34,13 +35,40 @@ def _run(cmd, **kw):
 KEYFRAMES = "keyint=250:min-keyint=25:scenecut=40"
 
 
+def segment_key(scene, frames=None, crf=18):
+    """Everything that decides what the segment file contains.
+
+    The segment used to cache on the scene id alone, so a re-voiced clip with a
+    different duration reused the old segment and every later scene landed off by
+    the delta: on kinney/aws scene 7 went 14.8s to 17.32s and the cuts gate then
+    failed on scene 10 with a frame mismatch that named nothing.
+    """
+    parts = [scene["id"], str(scene["a_png"]), str(scene.get("b_png")),
+             f"{float(scene['duration']):.3f}",
+             f"{float(scene.get('reveal_at') or 0):.3f}",
+             str(frames), str(crf), str(FPS), str(SIZE), str(CROSSFADE), str(DIP)]
+    for path in (scene["a_png"], scene.get("b_png")):
+        if path and os.path.exists(path):
+            parts.append(f"{os.path.getsize(path)}:{int(os.path.getmtime(path))}")
+    return hashlib.sha256("|".join(parts).encode("utf-8")).hexdigest()[:16]
+
+
 def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=None,
                    crf=18):
     """One scene -> one mp4: A, crossfade to B at reveal_at, dips at both ends."""
     sid = scene["id"]
     out = os.path.join(workdir, f"seg-{sid}.mp4")
+    key = segment_key(scene, frames=frames, crf=crf)
     if os.path.exists(out) and os.path.getsize(out) > 10000:
-        return out          # resumable: a killed run picks up where it stopped
+        # Resumable: a killed run picks up where it stopped. The key decides
+        # whether what it picks up is still the right segment.
+        try:
+            with open(out + ".key", encoding="utf-8") as fh:
+                cached = fh.read().strip()
+        except OSError:
+            cached = ""
+        if cached == key:
+            return out
     tmp = out + ".part.mp4"  # encode to a temp name so a killed run leaves no half file
     a, b = scene["a_png"], scene.get("b_png")
     dur = float(scene["duration"])
@@ -97,8 +125,21 @@ def encode_segment(scene, workdir, total, offset, fps=FPS, size=SIZE, frames=Non
             "-x264-params", KEYFRAMES, tmp])
     res = _run(cmd)
     if res.returncode != 0 or not os.path.exists(tmp):
-        raise SystemExit(f"encode failed for {sid}:\n{res.stderr[-1200:]}")
+        # A worker hit this three times with completely empty stderr, on a
+        # different scene each run, and the segment was there and valid when it
+        # resumed past it. So retry once from a clean temp file rather than
+        # spending a worker's budget on a mystery, and if it fails again say what
+        # the process actually returned instead of an empty tail.
+        if os.path.exists(tmp):
+            os.remove(tmp)
+        res = _run(cmd)
+    if res.returncode != 0 or not os.path.exists(tmp):
+        detail = res.stderr.strip()[-1200:] or "(ffmpeg printed nothing)"
+        raise SystemExit(f"encode failed for {sid}: ffmpeg exited {res.returncode}, "
+                         f"temp file {'present' if os.path.exists(tmp) else 'missing'}\n{detail}")
     os.replace(tmp, out)
+    with open(out + ".key", "w", encoding="utf-8") as fh:
+        fh.write(key)
     return out
 
 
