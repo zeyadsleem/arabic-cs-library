@@ -16,7 +16,7 @@
       "answer": [
         "0"
       ],
-      "explanation": "النص يقول عن صنف الحيوان إنه «base class (صنفي الأساسي)»، ثم يضيف أنه يُسمّى أيضًا parent class أو Superclass."
+      "explanation": "النص يقول عن صنف الحيوان إنه «base class (صنف أساسي)»، ثم يضيف أنه يُسمّى أيضًا parent class أو Superclass."
     },
     {
       "id": "l19t-subclass-syntax",
