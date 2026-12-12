@@ -51,6 +51,17 @@
       "sha256": "47dcf15ad13d8e59f109fe7328950704888fcc6dd41b5db93044e1a9a13b1719",
       "added": "2026-12-12"
     },
+    "/book/crafting-interpreters/scanning/index/": {
+      "label": "فيديو الفصل · الفحص (التحليل المعجمي)",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/crafting-interpreters--scanning.mp4",
+      "poster": "/media/crafting-interpreters/scanning--index-poster.jpg",
+      "captions": "/media/crafting-interpreters/scanning--index.ar.vtt",
+      "duration": "4:20",
+      "note": "الفصل الرابع من الكتاب: بناء الماسح المعجمي للغة Lox من أول محرف إلى آخر رمز — الوحدة المعجمية والرموز، ومؤشّرا المسح، والنظر إلى الأمام بمحرف واحد، والأعداد والنصوص والتعليقات. تعليق عربي بالفصحى · ترجمة مرافقة",
+      "bytes": 12373894,
+      "sha256": "6e367f3975ac02d1d6057bc3ccadb56bffdfa0d7cb22a2970f3eb3c03d83f36f",
+      "added": "2026-12-12"
+    },
     "/book/crypto-101/exclusive-or/index/": {
       "label": "الفيديو الأول · الأو الحصري (XOR)",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/crypto-101--exclusive-or--index.mp4",

@@ -673,15 +673,6 @@
       "format": "html",
       "pages": 35,
       "completeCourse": true,
-      "video": {
-        "title": "الفحص — كيف يتحوّل نصّ الشيفرة إلى رموز",
-        "label": "فيديو الفصل · الفحص (التحليل المعجمي)",
-        "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/crafting-interpreters--scanning.mp4",
-        "poster": "/media/crafting-interpreters/scanning-poster.jpg",
-        "captions": "/media/crafting-interpreters/scanning.ar.vtt",
-        "duration": "4:20",
-        "note": "الفصل الرابع من الكتاب: بناء الماسح المعجمي للغة Lox من أول محرف إلى آخر رمز — الوحدة المعجمية والرموز، ومؤشّرا المسح، والنظر إلى الأمام بمحرف واحد، والأعداد والنصوص والتعليقات. تعليق عربي بالفصحى · ترجمة مرافقة"
-      },
       "prerequisites": [
         "nand2tetris-2"
       ],

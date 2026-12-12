@@ -32,3 +32,27 @@ the page as it stands. The lesson's cards avoid that spot.
 
 Reported by the worker that built /book/cryptopals/set-1/index/, 2026-12-12, and
 appended here because it could not write to this file from its own clone.
+
+## crafting-interpreters, `static/media/crafting-interpreters/scanning.ar.vtt`, one squeezed cue
+
+Cue 7 reads `فار لانغويج يساوي لوكس.` from 00:00:33.728 to 00:00:34.828: 1.10s
+for 23 characters, 20.9 characters per second against a median of 8.6 for the
+file. The cue before it, `خذ السطر.`, is also exactly 1.10s, so two neighbouring
+cues sit on the floor.
+
+Cause, measured on the shipped audio: `build_cues` snapped every sentence
+boundary onto the nearest pause inside a generous window, and in a paragraph with
+one real pause two boundaries both snapped onto it; the "never collapse a cue"
+clamp then gave the sentence between them the 1.1s floor and the rest went to the
+sentence after. Fixed in the pipeline (patch head 6e453462) by making a boundary
+leave the floor for every sentence still to come.
+
+The captions cannot be repaired from the shipped file: the paragraph cues the
+build timed against are not in the single audio track, and seven different
+paragraph spans reproduce the shipped cues while disagreeing on the repair. A
+rebuild from the spec is the fix. Until then the release asset and the map entry
+stay as they are, so the page keeps playing.
+
+Measured 2026-12-12: 42 of 44 cue boundaries in the file sit within 0.05s of a
+pause midpoint in the extracted audio, so the defect is local and the audio is
+the one the captions were timed against.
