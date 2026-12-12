@@ -20,11 +20,26 @@
 // plural. Number is not folded: مُسند and مُسندات are one term in two numbers,
 // not two terms, and they are already separate entries on purpose.
 //
+// Two kinds of decision can stop a collision counting, and they are kept apart
+// because the reasons are different.
+//
 // A collision that is deliberate can be excused by an entry in
 // scripts/term-collision-allowlist.json (course, ar, en pair, reason). Excused
 // collisions are printed, never silent. Only true synonyms belong there: one
 // concept the source itself names two ways, never a collision that "looks
 // fine".
+//
+// A homonym is the other case: two different English terms that legitimately
+// share one Arabic name in one book, where both renderings are right and no
+// page writes a second name to move one of them to. That decision lives in
+// scripts/term-collision-homonyms.json (course, ar, en list, one-line reason),
+// which is the only place it can live: a record in a commit message is not read
+// by anything, and inventing an Arabic name no page uses turns a glossary
+// ambiguity into a drift site. A record excuses exactly the pair it names, so a
+// third English term arriving under the same Arabic name brings the collision
+// back rather than hiding under the old record. Recorded homonyms are printed
+// with their reason, never silent. --homonyms <file> points the run at another
+// record, which is how the tests exercise it.
 //
 // The library starts with a backlog, so the gate is baseline-based. With
 // --against <ref> every glossary is read twice, once from the working tree and
@@ -51,22 +66,24 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contentRoot = path.join(root, 'content');
 const sourceRoot = path.join(root, 'content-src');
 const allowlistPath = path.join(root, 'scripts/term-collision-allowlist.json');
+const homonymPath = path.join(root, 'scripts/term-collision-homonyms.json');
 
 function usage(message) {
   if (message) console.error(message + '\n');
-  console.error(`Usage: node scripts/check-term-collisions.mjs <course> [<course>...] [--glossary <file>] [--against <ref>] [--json]
-       node scripts/check-term-collisions.mjs --all [--against <ref>] [--json]`);
+  console.error(`Usage: node scripts/check-term-collisions.mjs <course> [<course>...] [--glossary <file>] [--homonyms <file>] [--against <ref>] [--json]
+       node scripts/check-term-collisions.mjs --all [--homonyms <file>] [--against <ref>] [--json]`);
   process.exit(2);
 }
 
 const args = process.argv.slice(2);
-const flags = { json: false, all: false, glossary: null, against: null };
+const flags = { json: false, all: false, glossary: null, homonyms: null, against: null };
 const positional = [];
 for (let i = 0; i < args.length; i += 1) {
   const arg = args[i];
   if (arg === '--json') flags.json = true;
   else if (arg === '--all') flags.all = true;
   else if (arg === '--glossary') flags.glossary = args[++i];
+  else if (arg === '--homonyms') flags.homonyms = args[++i];
   else if (arg === '--against') flags.against = args[++i];
   else if (arg.startsWith('-')) usage(`Unknown option ${arg}`);
   else positional.push(arg);
@@ -162,13 +179,53 @@ function loadAllowlist() {
   }
 }
 
+// A homonym record is only a decision when it carries its reason: the reason is
+// what a reviewer checks the next time the pair is questioned. A record with no
+// reason, or with a single English term, is not read at all.
+function loadHomonyms(file) {
+  const target = file ? path.resolve(file) : homonymPath;
+  if (!fs.existsSync(target)) return [];
+  try {
+    const data = JSON.parse(fs.readFileSync(target, 'utf8'));
+    const list = Array.isArray(data) ? data : data.records ?? [];
+    return list.filter(
+      (item) =>
+        item &&
+        typeof item.course === 'string' &&
+        typeof item.ar === 'string' &&
+        Array.isArray(item.en) &&
+        item.en.length >= 2 &&
+        typeof item.reason === 'string' &&
+        item.reason.trim().length > 0,
+    );
+  } catch (error) {
+    console.error(`could not read ${target}: ${error.message}`);
+    return [];
+  }
+}
+
 const allowlist = loadAllowlist();
+const homonyms = loadHomonyms(flags.homonyms);
+
 function excused(course, arKey, enKeys) {
   return allowlist.find(
     (item) =>
       item.course === course &&
       arabicKey(item.ar) === arKey &&
       Array.isArray(item.en) &&
+      enKeys.every((en) => item.en.map(englishKey).includes(en)),
+  );
+}
+
+// The record describes one collision, not a name: every English term the
+// collision carries has to be in it, and it may not carry more. A pair that
+// gains a third term is a new question and goes back to failing.
+function homonymFor(course, arKey, enKeys) {
+  return homonyms.find(
+    (item) =>
+      item.course === course &&
+      arabicKey(item.ar) === arKey &&
+      item.en.length === enKeys.length &&
       enKeys.every((en) => item.en.map(englishKey).includes(en)),
   );
 }
@@ -217,6 +274,7 @@ function collisionsOf(course, entries) {
         }))
         .sort((a, b) => a.en.localeCompare(b.en)),
       excused: excused(course, arKey, englishKeys)?.reason ?? null,
+      homonym: homonymFor(course, arKey, englishKeys)?.reason ?? null,
     });
   }
   return collisions.sort((a, b) => b.terms.length - a.terms.length || a.ar.localeCompare(b.ar));
@@ -248,7 +306,7 @@ function scan(course) {
 
 const selected = flags.all ? courses() : positional;
 const results = selected.map(scan);
-const isFailing = (item) => !item.excused && (!flags.against || item.isNew);
+const isFailing = (item) => !item.excused && !item.homonym && (!flags.against || item.isNew);
 const failing = results.filter((result) => result.collisions.some(isFailing));
 const backlog = results.reduce((sum, result) => sum + (result.baseline?.length ?? 0), 0);
 const added = results.reduce((sum, result) => sum + result.collisions.filter((item) => item.isNew).length, 0);
@@ -282,14 +340,16 @@ if (flags.json) {
       continue;
     }
     const newCount = result.collisions.filter((item) => item.isNew).length;
+    const homonymCount = result.collisions.filter((item) => item.homonym).length;
     const head = flags.against
       ? `${result.terms} terms, ${result.collisions.length} shared Arabic name(s), ${newCount} not in ${flags.against}`
       : `${result.terms} terms, ${result.collisions.length} shared Arabic name(s)`;
-    console.log(`${result.course}: ${head}`);
+    console.log(`${result.course}: ${head}${homonymCount ? `, ${homonymCount} recorded homonym(s)` : ''}`);
     for (const item of result.collisions) {
-      const mark = item.excused ? 'ok  ' : item.isNew === false ? 'base' : 'NEW ';
+      const mark = item.homonym ? 'hom ' : item.excused ? 'ok  ' : item.isNew === false ? 'base' : 'NEW ';
       const terms = item.terms.map((term) => `${term.en}${term.firstPage ? ` (${term.firstPage})` : ''}`).join(' / ');
-      console.log(`  ${mark} ${item.ar} ← ${terms}${item.excused ? `  [${item.excused}]` : ''}`);
+      const note = item.homonym ?? item.excused;
+      console.log(`  ${mark} ${item.ar} ← ${terms}${note ? `  [${note}]` : ''}`);
     }
   }
   if (flags.against) {

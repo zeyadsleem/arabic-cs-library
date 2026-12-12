@@ -90,7 +90,10 @@ Six steps, in this order. Two agents reading them produce the same diff.
 2. **Work by hand-form, never by substitution.** Strip the head and any agreeing adjective, keep
    the complement and anything after a preposition, and hand-write any phrase the mechanical rule
    breaks. A substitution that strips `ال` from `التقاط` breaks a form-VIII masdar; one that
-   strips it from `الذاكرة العشوائية الوصول` leaves Arabic that is not Arabic.
+   strips it from `الذاكرة العشوائية الوصول` leaves Arabic that is not Arabic. Before folding a
+   row, read it aloud as a dictionary entry and ask whether its ال is doing article work:
+   `التزام` and `التقاط الاستثناء` open with the letters of a form-VIII masdar, and the test is
+   written out under «Two English terms, one Arabic name» in [the standard](terminology-standard.md).
 3. **A row that is a phrase stays a phrase.** The glossary carries what the book calls the thing,
    so `النوع نفسه من الكائن` and `صنف الأساس` are rows. List them rather than folding them into
    something the book does not say.

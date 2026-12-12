@@ -1,0 +1,148 @@
+[
+  {
+    "course": "kinney",
+    "ar": "ترميز",
+    "en": [
+      "encoding",
+      "markup",
+      "tokenization"
+    ],
+    "reason": "a character encoding, a markup document and tokenization are all ترميز in the book's own prose (byte-level encoding, markup and tokenization each gloss الترميز), and no page writes a second name for any of them"
+  },
+  {
+    "course": "kinney",
+    "ar": "مسارات",
+    "en": [
+      "lanes",
+      "routes",
+      "tracks"
+    ],
+    "reason": "React lanes, Playwright routes and CSS Grid tracks are three different things that the book names مسارات in their own chapters, and Arabic uses مسار for all three; no page writes a second name"
+  },
+  {
+    "course": "kinney",
+    "ar": "إبطال",
+    "en": [
+      "expire",
+      "invalidation"
+    ],
+    "reason": "S3 lifecycle expiry and a CloudFront invalidation are both إبطال, the book's word for making an old or cached copy void, and neither chapter writes a second name"
+  },
+  {
+    "course": "kinney",
+    "ar": "إضافات",
+    "en": [
+      "extensions",
+      "plugins"
+    ],
+    "reason": "a VS Code extension and a Claude Code or Figma plugin are both إضافات, the ordinary Arabic word for an add-on, and each sits in its own product's chapter"
+  },
+  {
+    "course": "kinney",
+    "ar": "بوابة",
+    "en": [
+      "A gate",
+      "gateway"
+    ],
+    "reason": "a sentinel's quality gate and OpenClaw's gateway are both بوابة; one decides whether a step may proceed and the other is a network entry point, and the two chapters share no page"
+  },
+  {
+    "course": "kinney",
+    "ar": "تدفّق",
+    "en": [
+      "flow",
+      "streaming"
+    ],
+    "reason": "an authentication flow and a data stream are both تدفّق in their own chapters; the flow chapter never discusses streaming and the streaming chapters never use the word for a flow"
+  },
+  {
+    "course": "kinney",
+    "ar": "تكرار",
+    "en": [
+      "iteration",
+      "repetition"
+    ],
+    "reason": "one pass of the Ralph loop and a decoder's repetition penalty are both تكرار; the loop chapter never discusses repetition and the decoder chapter never discusses an iteration"
+  },
+  {
+    "course": "kinney",
+    "ar": "حاوية",
+    "en": [
+      "bucket",
+      "container"
+    ],
+    "reason": "an S3 bucket and a module-federation container are both حاوية; one holds objects and the other wraps a build, and the AWS and enterprise-UI chapters share no page"
+  },
+  {
+    "course": "kinney",
+    "ar": "حدود",
+    "en": [
+      "boundaries",
+      "Limits"
+    ],
+    "reason": "Suspense boundaries and a loop's rate limits are both حدود; one is the edge of a region and the other a cap on attempts and spend, and each appears only in its own chapter"
+  },
+  {
+    "course": "kinney",
+    "ar": "حزمة",
+    "en": [
+      "bundle",
+      "package"
+    ],
+    "reason": "a webpack bundle and an npm package are both حزمة, and the package pages mostly write the plural الحزم, which is one name in two numbers rather than a second name"
+  },
+  {
+    "course": "kinney",
+    "ar": "سجلات",
+    "en": [
+      "logs",
+      "records"
+    ],
+    "reason": "CloudWatch logs and Route 53 DNS records are both سجلات, which is what Arabic calls a log and a DNS record alike; the observability chapter and the Route 53 chapter do not meet"
+  },
+  {
+    "course": "kinney",
+    "ar": "سمات",
+    "en": [
+      "attributes",
+      "theming"
+    ],
+    "reason": "a DynamoDB item's attributes and a Figma variable's theming are both سمات, the plural the book uses for each, and the AWS and Figma chapters share no page"
+  },
+  {
+    "course": "kinney",
+    "ar": "شبكة",
+    "en": [
+      "grid",
+      "network"
+    ],
+    "reason": "a CSS grid and a network are both شبكة; the Tailwind chapter is about layout and the MSW chapter about requests, and neither writes a second name"
+  },
+  {
+    "course": "kinney",
+    "ar": "مخطِّط",
+    "en": [
+      "planner",
+      "schema"
+    ],
+    "reason": "Playwright's planner and a Zod schema are both مخطط once its vowels go; the book writes the planner with its kasra and the schema bare, which the fold merges, and no page writes a third name"
+  },
+  {
+    "course": "kinney",
+    "ar": "معالج",
+    "en": [
+      "handler",
+      "healer"
+    ],
+    "reason": "a Lambda handler and Playwright's healer are both معالج, one who handles; the AWS chapters and the Playwright chapter never meet, and neither writes a second name"
+  },
+  {
+    "course": "kinney",
+    "ar": "مقاييس",
+    "en": [
+      "metrics",
+      "scales"
+    ],
+    "reason": "observability metrics and the scales of a U-Net's feature pyramid are both مقاييس; one is a measurement over time and the other a level of resolution, and they stay in different chapters"
+  }
+]

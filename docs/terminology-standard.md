@@ -685,6 +685,62 @@ word, and no sentence carries both.
 - `arrays` and `matrices` share مصفوفات. Arabic calls both مصفوفة; the course
 distinguishes them by dimension in the sentence, not by name.
 
+### Recording a homonym
+
+A collision is not automatically a defect, and it is not automatically fine
+either. The question that decides it is testable: **does the book's own pages
+already write a distinct Arabic name for one of the two terms?** If they do, that
+row takes the name the pages write, the gloss sites on those pages stop drifting,
+and the collision is resolved by the row. If they do not, it is a homonym: two
+different English terms that legitimately share one Arabic name in this book, and
+the pair is recorded rather than renamed. Inventing an Arabic name for a row no
+page uses is the one answer that is always wrong, because it turns a glossary
+ambiguity into a drift site and sends a reader from the glossary to a page that
+does not say the word.
+
+The record is `scripts/term-collision-homonyms.json`, one entry per pair:
+
+```json
+{
+  "course": "kinney",
+  "ar": "شبكة",
+  "en": ["grid", "network"],
+  "reason": "a CSS grid and a network are both شبكة; the Tailwind chapter is about layout and the MSW chapter about requests, and neither writes a second name"
+}
+```
+
+`check-term-collisions` reads that file, prints the pair under its own `hom` mark
+with the reason, and stops failing the course on it. An unrecorded collision still
+fails. Three things about the record are deliberate:
+
+- **It is the only place the decision can live.** A reason in a commit message is
+  read by nothing, so the next agent meets the same collision with no evidence
+  that it was settled.
+- **It describes one collision, not one name.** Every English term under that
+  Arabic name has to be in the record. A third term arriving later is a new
+  question, and the collision comes back rather than hiding under the old record.
+- **The reason says why both renderings are defensible in that book**, in one
+  line: what the two things are, and where the book keeps them apart. A record
+  with no reason is not read at all.
+
+A pair that is one concept the source names two ways is not a homonym and does
+not belong in that file: it goes in `scripts/term-collision-allowlist.json`,
+which already holds the pairs where both English terms name the same thing. Both
+records are printed, never silent, and neither is a way to clear a count: the
+page check above comes first, and a pair whose pages write a distinct name is a
+row correction instead.
+
+### The same question asked of one row: a leading ال that is not the article
+
+Before a row is read as carrying a definite article, read it aloud as a
+dictionary entry and ask whether the ال is doing article work. التزام and
+التزام على مرحلتين open with the ا and ل of the form-VIII masdar of لزم, so
+stripping them leaves «لتزام», which is not a word. التقاط الاستثناء in mit-6100l
+is the same shape. Those rows are already in the form the rule asks for, and the
+counter that flags them is counting letters: leave the row alone and do not chase
+the count. The test is the question, not a list of exceptions, and it is not a
+licence to leave articles on anything that merely looks odd.
+
 ## One Arabic name for two terms: introtcs permutation, parity, invariants, substring
 
 **Decided 2026-12-12, not yet applied.** These four are the collisions that can
