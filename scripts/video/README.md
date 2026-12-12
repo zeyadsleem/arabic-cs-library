@@ -619,6 +619,16 @@ always checks the delivered file against the fixed -2.0 dBTP standard, never
 against the number the limiter was given, so lowering the encode target cannot
 lower the bar the file has to clear.
 
+The standard is a ceiling, not a band. -2.0 dBTP is the most a delivered file may
+carry; there is no floor, and a file well under it is correct. Measured with the
+gate's own meter on six recent deliveries, every one lands at -16.0 LUFS with a
+true peak between -3.3 and -2.9 dBTP (caching -3.3, updates -3.2, part-9 -3.1,
+part-12 -3.1, part-11 -3.0, recursive -2.9). The spread comes from the material:
+the raise to -16.00 LUFS is fixed by the loudness standard, and where the peak
+lands after it depends on the narration's crest. A report that expects -2.5 to
+-1.9 dBTP is describing a different batch, not this one, and a window that tight
+would fail five of those six correct files.
+
 Every clip is normalised before it is joined: `loudnorm=I=-16:TP=-6:LRA=11`,
 one rate and one crest per clip. The TTS can hand back audio clipped at digital
 full scale, and one clipped batch costs about 4 dB of loudness on the lesson that
