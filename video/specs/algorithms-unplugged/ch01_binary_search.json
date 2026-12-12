@@ -1,0 +1,245 @@
+{
+ "id": "algorithms-unplugged/ch01_binary_search",
+ "book": "algorithms-unplugged",
+ "title": "Binary Search (البحث الثنائي)",
+ "head_left": "Algorithms Unplugged (الخوارزميات بدون حاسوب)",
+ "head_right": "Chapter by chapter · Chapter one (فصلًا فصلًا · الفصل الأول)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 9.0
+ },
+ "provenance": {
+  "page": "content/algorithms-unplugged/ch01_binary_search--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "algorithms-unplugged-ch01-p01",
+   "eyebrow": "الفصل الأول · البحث والترتيب",
+   "eyebrow_en": "Chapter one · Searching and sorting",
+   "title": "البحث الثنائي",
+   "title_en": "Binary Search",
+   "title_px": 116,
+   "byline": "Thomas Seidl · Jost Enderle",
+   "lede": "قرص واحد مفقود في رفّ مرتّب، والفكرة التي يقوم عليها الكتاب كله تظهر في هذا الرفّ الصغير: الترتيب يحوّل بحثًا طويلًا إلى قفزات قليلة.",
+   "stats": [
+    {
+     "value": "500",
+     "label": "قرصًا في الرف"
+    },
+    {
+     "value": "14",
+     "label": "مقارنة لعشرة آلاف قرص"
+    },
+    {
+     "value": "10",
+     "label": "مقارنات لألف عنصر"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "قرص واحد مفقود في رفّ فيه خمسمائة قرص. هذه الحكاية الصغيرة تفتح الفصل الأول من كتاب الخوارزميات بدون حاسوب، وفيها الفكرة التي يقوم عليها الكتاب: الترتيب يحوّل بحثًا طويلًا إلى قفزات قليلة."
+  },
+  {
+   "template": "section",
+   "id": "algorithms-unplugged-ch01-p02",
+   "kicker": "الحكاية",
+   "kicker_en": "The story",
+   "title": "قرص مفقود في رفّ مرتّب",
+   "title_en": "A missing CD in a sorted rack",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "خمسمائة قرص في الرف، مرتّبة حسب اسم الفنان",
+    "الفحص واحدًا واحدًا يستهلك الرفّ كله",
+    "الترتيب هو الذي يفتح الطريق الأقصر"
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "الرفّ مرتّب حسب اسم الفنان، وأختي هي التي رتّبته. لو فحصنا كل قرص على حدة لاحتجنا إلى وقت طويل، لكن الترتيب يسمح بطريق أقصر بكثير."
+  },
+  {
+   "template": "section",
+   "id": "algorithms-unplugged-ch01-p03",
+   "kicker": "المحاولة الأولى",
+   "kicker_en": "The first attempt",
+   "title": "البحث التسلسلي",
+   "title_en": "Sequential search",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "نبدأ من أول عنصر ونمضي واحدًا واحدًا",
+    "في المتوسط نفحص نصف العناصر",
+    "مضاعفة العناصر تضاعف زمن البحث"
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "أول ما جرّبناه هو البحث التسلسلي: نبدأ من أول عنصر ونمضي واحدًا واحدًا حتى نجد المفتاح. في المتوسط نفحص نصف العناصر، ومضاعفة العدد تضاعف زمن البحث."
+  },
+  {
+   "template": "section",
+   "id": "algorithms-unplugged-ch01-p04",
+   "kicker": "الفكرة الثانية",
+   "kicker_en": "The second idea",
+   "title": "اقفز إلى المنتصف",
+   "title_en": "Jump to the middle",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "قارن مفتاح العنصر الأوسط بمفتاح البحث",
+    "أصغر فالمطلوب في النصف الأيمن، وأكبر ففي الأيسر",
+    "يتوقف البحث عند الوجود أو عند استحالة التنصيف"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الفكرة الثانية اسمها البحث الثنائي. نقف عند العنصر الأوسط ونقارن مفتاحه بمفتاح البحث، فإن كان أصغر انتقلنا إلى النصف الأيمن، وإن كان أكبر إلى الأيسر، ونكرّر ذلك حتى نجد العنصر أو تصبح قسمة ما بقي مستحيلة."
+  },
+  {
+   "template": "section",
+   "id": "algorithms-unplugged-ch01-p05",
+   "kicker": "الشيفرة",
+   "kicker_en": "The code",
+   "title": "البحث الثنائي بالحلقة",
+   "title_en": "Binary search with a loop",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "المصفوفة A مرتّبة، والبحث يجري بين الحدّين left و right"
+   ],
+   "code": "  1     function BinarySearch (A, key, left, right)\n  2     while left ≤ right do\n  3        middle := (left + right)/2    // أوجد الوسط مع تقريب الناتج\n  4        if A[middle] = key then return middle\n  5        if A[middle] > key then right := middle − 1\n  6        if A[middle] < key then left := middle + 1\n  7     endwhile\n  8     return not found",
+   "code_caption": "من الصفحة: الدالة BinarySearch كما وردت فيها",
+   "extra_css": ".code pre{font-size:21px}",
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "وهذه هي الشيفرة كما وردت في الصفحة. المصفوفة A والحدّان left و right يحدّدان منطقة البحث، والحلقة تقارب بين الحدّين حتى يلتقيا عند الموضع المطلوب."
+  },
+  {
+   "template": "section",
+   "id": "algorithms-unplugged-ch01-p06",
+   "kicker": "الصيغة التعاودية",
+   "kicker_en": "The recursive form",
+   "title": "الدالة تستدعي نفسها",
+   "title_en": "The function calls itself",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "كل استدعاء يضيّق الحدّين حتى يبقى موضع واحد"
+   ],
+   "code": "BinSearchRecursive (rack, “Nelly”, 1, 500)\nBinSearchRecursive (rack, “Nelly”, 251, 500)\nBinSearchRecursive (rack, “Nelly”, 251, 374)\nBinSearchRecursive (rack, “Nelly”, 313, 374)\nBinSearchRecursive (rack, “Nelly”, 344, 374)\n···",
+   "code_caption": "من الصفحة: تسلسل الاستدعاءات في رفّ من خمسمائة قرص",
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "وللعمل نفسه صيغة تعاودية: الدالة BinSearchRecursive تستدعي نفسها بحدود أضيق في كل مرة، والحدود تتقارب حتى يبقى موضع واحد."
+  },
+  {
+   "template": "section",
+   "id": "algorithms-unplugged-ch01-p07",
+   "kicker": "الحساب",
+   "kicker_en": "The arithmetic",
+   "title": "كم خطوة نحتاج",
+   "title_en": "How many steps",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "مقارنة واحدة تفحص عنصرين، ومقارنتان أربعة",
+    "بعد k مقارنة نفحص 2 أس k عنصرًا",
+    "عشر مقارنات تكفي ألفًا وأربعة وعشرين عنصرًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "كم خطوة نحتاج فعلًا؟ مقارنة واحدة تفحص عنصرين، ومقارنتان أربعة، وثلاث ثمانية. وبعد k مقارنة نفحص اثنين أس k عنصرًا، فتكفي عشر مقارنات لألف وأربعة وعشرين عنصرًا."
+  },
+  {
+   "template": "section",
+   "id": "algorithms-unplugged-ch01-p08",
+   "kicker": "العكس",
+   "kicker_en": "The inverse",
+   "title": "لوغاريتم الأساس اثنين",
+   "title_en": "The base-two logarithm",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "إن كان 2 أس k يساوي N فعدد المقارنات k",
+    "عشرة آلاف قرص تحتاج أربع عشرة مقارنة"
+   ],
+   "code": "log₂ 1000 ≈ 9.97 (قرّب الناتج إلى الأعلى!)",
+   "code_caption": "من الصفحة: عدد الأرقام الثنائية لعدد بين واحد وألف",
+   "extra_css": ".code pre{font-size:23px}",
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "والسؤال المعاكس: كم مقارنة تلزم لعدد معيّن من العناصر؟ الجواب دالة عكسية للقوة اسمها اللوغاريتم للأساس اثنين، ولهذا يحتاج رفّ فيه عشرة آلاف قرص إلى أربع عشرة مقارنة فقط."
+  },
+  {
+   "template": "section",
+   "id": "algorithms-unplugged-ch01-p09",
+   "kicker": "اللعبة",
+   "kicker_en": "The game",
+   "title": "خمّن عددًا بين واحد وألف",
+   "title_en": "Guess a number between one and a thousand",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 22,
+   "items": [
+    "عشرة أسئلة من نوع نعم أو لا تكفي",
+    "كل سؤال يحدّد رقمًا في التمثيل الثنائي",
+    "العدد 107 يُكتب 1101011 في النظام الثنائي"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "والفكرة نفسها تصير لعبة. خمّن عددًا بين واحد وألف بأسئلة من نوع نعم أو لا، فتكفي عشرة أسئلة. كل سؤال يحدّد رقمًا واحدًا في التمثيل الثنائي للعدد، ومن ثمّ يُقرأ العدد."
+  },
+  {
+   "template": "takeaway",
+   "id": "algorithms-unplugged-ch01-p10",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "رتّب أولًا، ثم ابحث",
+   "title_en": "Sort first, then search",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الترتيب شرط للبحث الثنائي",
+    "كل مقارنة تُلغي نصف ما بقي",
+    "الزمن ينمو باللوغاريتم لا بعدد العناصر"
+   ],
+   "note": "بقية الفصل: التعاود، وعدد الخطوات، ولعبة التخمين.",
+   "reveal_at": "auto",
+   "duration": 17,
+   "narration": "خلاصة الفصل ثلاثة خيوط: الترتيب شرط للبحث الثنائي، وكل مقارنة تُلغي نصف ما بقي، والزمن ينمو باللوغاريتم لا بعدد العناصر."
+  },
+  {
+   "template": "closing",
+   "id": "algorithms-unplugged-ch01-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الفصل الثاني: الترتيب بالإدراج",
+   "title_en": "Chapter two: Insertion sort",
+   "title_px": 96,
+   "byline": "الجزء الأول: البحث والترتيب · من الكتاب نفسه",
+   "url": "/book/algorithms-unplugged/ch01_binary_search/index/",
+   "note": "الترتيب هو الذي جعل البحث سريعًا، والفصل الثاني يعلّمك كيف رُتّب الرفّ أصلًا.",
+   "reveal_at": "auto",
+   "duration": 17,
+   "narration": "يبقى أن نعرف كيف تُرتَّب العناصر أصلًا. الفصل الثاني يبدأ بالترتيب بالإدراج، وهو أبسط من البحث الثنائي وأبطأ منه، ومنه نصل إلى الترتيب السريع. اقرأه بعد هذا الفيديو."
+  }
+ ]
+}
