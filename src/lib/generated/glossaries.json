@@ -24403,6 +24403,12 @@
         "firstSection": "Syntactic sugar, and computing every function"
       },
       {
+        "en": "gates",
+        "ar": "بوابات",
+        "firstPage": "lec_04_code_and_data--index",
+        "firstSection": "Code as Data, Data as Code"
+      },
+      {
         "en": "Gaussian",
         "ar": "الغاوصي",
         "firstPage": "lec_15_probability--index",
@@ -25445,6 +25451,12 @@
         "ar": "معرف العملية",
         "firstPage": "lec_19_cryptography--index",
         "firstSection": "Defining security of encryption"
+      },
+      {
+        "en": "program",
+        "ar": "برنامج",
+        "firstPage": "lec_04_code_and_data--index",
+        "firstSection": "Code as Data, Data as Code"
       },
       {
         "en": "programmer-defined functions",

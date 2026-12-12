@@ -4,6 +4,432 @@
   "updated": "2026-12-11",
   "terms": [
     {
+      "en": "App store",
+      "ar": "متجر تطبيقات",
+      "firstPage": "lec_08_uncomputability--index",
+      "firstSection": "The Halting problem {#haltingsec }"
+    },
+    {
+      "en": "BFS",
+      "ar": "بحث بالعرض أولا",
+      "firstPage": "lec_10_efficient_alg--index",
+      "firstSection": "Finding the shortest path in a graph"
+    },
+    {
+      "en": "Backpropagation",
+      "ar": "الانتشار العكسي",
+      "firstPage": "lec_01_introduction--index",
+      "firstSection": "Bibliographical notes { #bnotesintrosec }"
+    },
+    {
+      "en": "Boolean Circuits",
+      "ar": "الدوائر المنطقية",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "To potential instructors"
+    },
+    {
+      "en": "Boolean algebra",
+      "ar": "جبر بولياني",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "To potential instructors"
+    },
+    {
+      "en": "Boolean circuit",
+      "ar": "الدائرة المنطقية",
+      "firstPage": "lec_03_computation--index",
+      "firstSection": "Defining computation {#compchap }"
+    },
+    {
+      "en": "Boolean function",
+      "ar": "دالة منطقية",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "This book: notation and conventions { #notationsec }"
+    },
+    {
+      "en": "Boolean functions",
+      "ar": "دوال بوليانية",
+      "firstPage": "lec_05_infinite--index",
+      "firstSection": "Varying inputs and outputs"
+    },
+    {
+      "en": "Boolean variant",
+      "ar": "صيغة بوليانية",
+      "firstPage": "lec_05_infinite--index",
+      "firstSection": "Varying inputs and outputs"
+    },
+    {
+      "en": "Bounded Halting",
+      "ar": "التوقف المحدود",
+      "firstPage": "lec_11_running_time--index",
+      "firstSection": "The time hierarchy theorem"
+    },
+    {
+      "en": "C Major",
+      "ar": "دو الكبير",
+      "firstPage": "lec_26_quantum_computing--index",
+      "firstSection": "Period finding"
+    },
+    {
+      "en": "CFG",
+      "ar": "القاعدة النحوية الخالية من السياق",
+      "firstPage": "lec_08a_restricted_models--index",
+      "firstSection": "Context free grammars { #seccfg }"
+    },
+    {
+      "en": "CTCs",
+      "ar": "المنحنيات الزمنية المغلقة",
+      "firstPage": "lec_04_code_and_data--index",
+      "firstSection": "Attempts at refuting the PECTT"
+    },
+    {
+      "en": "Canfield solitaire",
+      "ar": "لعبة كانفيلد",
+      "firstPage": "lec_16_randomized_alg--index",
+      "firstSection": "Probabilistic computation { #randomizedalgchap }"
+    },
+    {
+      "en": "Cartesian product",
+      "ar": "الجداء الديكارتي",
+      "firstPage": "lec_00_1_math_background--index",
+      "firstSection": "Sets"
+    },
+    {
+      "en": "Chebyshev",
+      "ar": "عدم مساواة تشيبسيف",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Concentration and tail bounds"
+    },
+    {
+      "en": "Chernoff",
+      "ar": "عدم مساواة تشرنوف",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Concentration and tail bounds"
+    },
+    {
+      "en": "Chernoff bound",
+      "ar": "حد تشرنوف",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "The Chernoff bound"
+    },
+    {
+      "en": "Church encoding",
+      "ar": "ترميز Church",
+      "firstPage": "lec_07_other_models--index",
+      "firstSection": "From enhanced to pure λ calculus {#lambdacacluluspuresec}"
+    },
+    {
+      "en": "Church-Turing Thesis",
+      "ar": "أطروحة كنغ-تورينج",
+      "firstPage": "lec_08_uncomputability--index",
+      "firstSection": "Is the Halting problem really hard?"
+    },
+    {
+      "en": "Continuum Hypothesis",
+      "ar": "فرضية الاستمرار",
+      "firstPage": "lec_09_godel--index",
+      "firstSection": "Bibliographical notes"
+    },
+    {
+      "en": "Cook-Levin",
+      "ar": "كوك-ليفن",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "Preface {#prefacechap }"
+    },
+    {
+      "en": "Cook-Levin Theorem",
+      "ar": "مبرهنة كوك-ليفن",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "To potential instructors"
+    },
+    {
+      "en": "DFA",
+      "ar": "الآلة الذاتية المحدودة الحتمية",
+      "firstPage": "lec_05_infinite--index",
+      "firstSection": "Deterministic finite automata"
+    },
+    {
+      "en": "Decentralized Autonomous Organization",
+      "ar": "المنظمة اللامركزية ذاتية الإدارة",
+      "firstPage": "lec_08a_restricted_models--index",
+      "firstSection": "Turing completeness as a bug"
+    },
+    {
+      "en": "Diophantine equations",
+      "ar": "معادلات ديوفانطية",
+      "firstPage": "lec_09_godel--index",
+      "firstSection": "Is every theorem provable? { #godelchap }"
+    },
+    {
+      "en": "Directed Acyclic Graph",
+      "ar": "رسم بياني موجه غير دوري",
+      "firstPage": "lec_03_computation--index",
+      "firstSection": "Boolean circuits: a formal definition"
+    },
+    {
+      "en": "ECC",
+      "ar": "تشفير المنحنيات البيضاوية",
+      "firstPage": "lec_19_cryptography--index",
+      "firstSection": "Diffie-Hellman key exchange"
+    },
+    {
+      "en": "Effectiveness",
+      "ar": "الفاعلية",
+      "firstPage": "lec_09_godel--index",
+      "firstSection": "Defining \"Proof Systems\" { #godelproofsystemssec }"
+    },
+    {
+      "en": "FIFO",
+      "ar": "الداخل أولا، الخارج أولا",
+      "firstPage": "lec_10_efficient_alg--index",
+      "firstSection": "Finding the shortest path in a graph"
+    },
+    {
+      "en": "Fast Fourier Transform",
+      "ar": "تحويل فورييه السريع",
+      "firstPage": "lec_01_introduction--index",
+      "firstSection": "Extended Example: A faster way to multiply"
+    },
+    {
+      "en": "Fourier transform",
+      "ar": "تحويل فورييه",
+      "firstPage": "lec_01_introduction--index",
+      "firstSection": "Extended Example: A faster way to multiply"
+    },
+    {
+      "en": "Gaussian",
+      "ar": "الغاوصي",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Probability Theory 101 {#probabilitychap }"
+    },
+    {
+      "en": "Goldbach's conjecture",
+      "ar": "حدس غولدباخ",
+      "firstPage": "lec_08_uncomputability--index",
+      "firstSection": "Is the Halting problem really hard?"
+    },
+    {
+      "en": "Great Ideas",
+      "ar": "الأفكار العظيمة",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "To potential instructors"
+    },
+    {
+      "en": "Halting Problem",
+      "ar": "مسألة التوقف",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "To the student"
+    },
+    {
+      "en": "Hilbert program",
+      "ar": "برنامج هيلبرت",
+      "firstPage": "lec_09_godel--index",
+      "firstSection": "Hilbert's Program and Gödel's Incompleteness Theorem { #godelproofdef }"
+    },
+    {
+      "en": "Karatsuba",
+      "ar": "كاراتسابا",
+      "firstPage": "lec_01_introduction--index",
+      "firstSection": "Extended Example: A faster way to multiply"
+    },
+    {
+      "en": "Ladner's Theorem",
+      "ar": "مبرهنة لادنر",
+      "firstPage": "lec_13_Cook_Levin--index",
+      "firstSection": "What does this mean?"
+    },
+    {
+      "en": "Las Vegas algorithms",
+      "ar": "خوارزميات لاس فيغاس",
+      "firstPage": "lec_16_randomized_alg--index",
+      "firstSection": "Probabilistic computation { #randomizedalgchap }"
+    },
+    {
+      "en": "Longest Path",
+      "ar": "أطول مسار",
+      "firstPage": "lec_13_Cook_Levin--index",
+      "firstSection": "NP, NP completeness, and the Cook-Levin Theorem {#cooklevinchap }"
+    },
+    {
+      "en": "MRI",
+      "ar": "التصوير بالرنين المغناطيسي",
+      "firstPage": "lec_02_representation--index",
+      "firstSection": "Computation and Representation {#chaprepres }"
+    },
+    {
+      "en": "Markov's inequality",
+      "ar": "عدم مساواة ماركوف",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Concentration and tail bounds"
+    },
+    {
+      "en": "Master Theorem",
+      "ar": "مبرهنة سيجر",
+      "firstPage": "lec_03_computation--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "Maximum Cut",
+      "ar": "القطع الأقصى",
+      "firstPage": "lec_13_Cook_Levin--index",
+      "firstSection": "NP, NP completeness, and the Cook-Levin Theorem {#cooklevinchap }"
+    },
+    {
+      "en": "Monte Carlo",
+      "ar": "مونت كارلو",
+      "firstPage": "lec_16_randomized_alg--index",
+      "firstSection": "Probabilistic computation { #randomizedalgchap }"
+    },
+    {
+      "en": "NAND approximator",
+      "ar": "مقارب NAND",
+      "firstPage": "lec_03_computation--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "NAND-TM Programming language",
+      "ar": "لغة البرمجة NAND-TM",
+      "firstPage": "lec_06_loops--index",
+      "firstSection": "Loops and infinity { #chaploops }"
+    },
+    {
+      "en": "NP hard",
+      "ar": "NP-صعبة",
+      "firstPage": "lec_13_Cook_Levin--index",
+      "firstSection": "From $\\mathbf{NP}$ to 3SAT: The Cook-Levin Theorem"
+    },
+    {
+      "en": "NP-completeness",
+      "ar": "اكتمال NP",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "Preface {#prefacechap }"
+    },
+    {
+      "en": "Planck units",
+      "ar": "وحدات بلانك",
+      "firstPage": "lec_04_code_and_data--index",
+      "firstSection": "The physical extended Church-Turing thesis"
+    },
+    {
+      "en": "Poisson",
+      "ar": "بواسون",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Probability Theory 101 {#probabilitychap }"
+    },
+    {
+      "en": "Principia Mathematica",
+      "ar": "مبادئ الرياضيات",
+      "firstPage": "lec_03_computation--index",
+      "firstSection": "Biographical notes"
+    },
+    {
+      "en": "Python bytecode",
+      "ar": "شيفرة بايثون",
+      "firstPage": "lec_06_loops--index",
+      "firstSection": "\"GOTO\" and inner loops { #nandtminnerloopssec }"
+    },
+    {
+      "en": "RAM",
+      "ar": "الذاكرة العشوائية الوصول",
+      "firstPage": "lec_07_other_models--index",
+      "firstSection": "RAM machines and NAND-RAM"
+    },
+    {
+      "en": "RAM machine model",
+      "ar": "آلة الذاكرة العشوائية",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "To potential instructors"
+    },
+    {
+      "en": "ReLU",
+      "ar": "وحدة الخطية المصححة",
+      "firstPage": "lec_03_computation--index",
+      "firstSection": "Neural networks"
+    },
+    {
+      "en": "Rice's Theorem",
+      "ar": "مبرهنة رايس",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "To potential instructors"
+    },
+    {
+      "en": "Sigmoid",
+      "ar": "السيغمويد",
+      "firstPage": "lec_03_computation--index",
+      "firstSection": "Neural networks"
+    },
+    {
+      "en": "Soundness",
+      "ar": "التسليمية",
+      "firstPage": "lec_09_godel--index",
+      "firstSection": "Defining \"Proof Systems\" { #godelproofsystemssec }"
+    },
+    {
+      "en": "Stirling",
+      "ar": "صيغة ستيرلينغ",
+      "firstPage": "lec_15_probability--index",
+      "firstSection": "Exercises"
+    },
+    {
+      "en": "TSP",
+      "ar": "مسألة بائع المتجول",
+      "firstPage": "lec_10_efficient_alg--index",
+      "firstSection": "Finding the longest path in a graph"
+    },
+    {
+      "en": "The verification principle",
+      "ar": "مبدأ التحقق",
+      "firstPage": "lec_09_godel--index",
+      "firstSection": "Is every theorem provable? { #godelchap }"
+    },
+    {
+      "en": "Theory of Computation",
+      "ar": "نظرية الحوسبة",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "Is the effort worth it?"
+    },
+    {
+      "en": "Turing Complete",
+      "ar": "تامة تورينج",
+      "firstPage": "lec_03_computation--index",
+      "firstSection": "The NAND-CIRC Programming language { #nandcircsec }"
+    },
+    {
+      "en": "Turing Machine",
+      "ar": "آلة تورينج",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "Preface {#prefacechap }"
+    },
+    {
+      "en": "Turing completeness",
+      "ar": "اكتمال تورينج",
+      "firstPage": "lec_06_loops--index",
+      "firstSection": "Loops and infinity { #chaploops }"
+    },
+    {
+      "en": "Turing equivalence",
+      "ar": "تكافؤ تورينج",
+      "firstPage": "lec_06_loops--index",
+      "firstSection": "Loops and infinity { #chaploops }"
+    },
+    {
+      "en": "Turing equivalent",
+      "ar": "متكافئة بحسب تورينج",
+      "firstPage": "lec_08a_restricted_models--index",
+      "firstSection": "Restricted computational models { #restrictedchap }"
+    },
+    {
+      "en": "Turing machines",
+      "ar": "آلات تورينج",
+      "firstPage": "lec_00_0_preface--index",
+      "firstSection": "To potential instructors"
+    },
+    {
+      "en": "Y Combinator",
+      "ar": "المجمع Y",
+      "firstPage": "lec_07_other_models--index",
+      "firstSection": "Equivalent models of computation { #chapequivalentmodels }"
+    },
+    {
       "en": "a posteriori",
       "ar": "الاحتمالات البعدية",
       "firstPage": "lec_19_cryptography--index",
@@ -106,12 +532,6 @@
       "firstSection": "This book: notation and conventions { #notationsec }"
     },
     {
-      "en": "App store",
-      "ar": "متجر تطبيقات",
-      "firstPage": "lec_08_uncomputability--index",
-      "firstSection": "The Halting problem {#haltingsec }"
-    },
-    {
       "en": "arithmetic",
       "ar": "الحساب العددي",
       "firstPage": "lec_03a_computing_every_function--index",
@@ -178,12 +598,6 @@
       "firstSection": "A Python interpreter in NAND-CIRC"
     },
     {
-      "en": "Backpropagation",
-      "ar": "الانتشار العكسي",
-      "firstPage": "lec_01_introduction--index",
-      "firstSection": "Bibliographical notes { #bnotesintrosec }"
-    },
-    {
       "en": "backpropagation algorithm",
       "ar": "خوارزمية الانتشار العكسي",
       "firstPage": "lec_01_introduction--index",
@@ -206,12 +620,6 @@
       "ar": "الحالة الأساس",
       "firstPage": "lec_00_1_math_background--index",
       "firstSection": "Mathematical induction { #inductionsec }"
-    },
-    {
-      "en": "BFS",
-      "ar": "بحث بالعرض أولا",
-      "firstPage": "lec_10_efficient_alg--index",
-      "firstSection": "Finding the shortest path in a graph"
     },
     {
       "en": "bijection",
@@ -268,52 +676,10 @@
       "firstSection": "Constructing the NAND-CIRC interpreter in NAND-CIRC"
     },
     {
-      "en": "Boolean algebra",
-      "ar": "جبر بولياني",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "To potential instructors"
-    },
-    {
-      "en": "Boolean circuit",
-      "ar": "الدائرة المنطقية",
-      "firstPage": "lec_03_computation--index",
-      "firstSection": "Defining computation {#compchap }"
-    },
-    {
-      "en": "Boolean Circuits",
-      "ar": "الدوائر المنطقية",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "To potential instructors"
-    },
-    {
-      "en": "Boolean function",
-      "ar": "دالة منطقية",
-      "firstPage": "lec_00_1_math_background--index",
-      "firstSection": "This book: notation and conventions { #notationsec }"
-    },
-    {
-      "en": "Boolean functions",
-      "ar": "دوال بوليانية",
-      "firstPage": "lec_05_infinite--index",
-      "firstSection": "Varying inputs and outputs"
-    },
-    {
-      "en": "Boolean variant",
-      "ar": "صيغة بوليانية",
-      "firstPage": "lec_05_infinite--index",
-      "firstSection": "Varying inputs and outputs"
-    },
-    {
       "en": "bound",
       "ar": "مربوط",
       "firstPage": "lec_00_1_math_background--index",
       "firstSection": "Parsing formulas: bound and free variables {#boundvarsec }"
-    },
-    {
-      "en": "Bounded Halting",
-      "ar": "التوقف المحدود",
-      "firstPage": "lec_11_running_time--index",
-      "firstSection": "The time hierarchy theorem"
     },
     {
       "en": "breadth first search",
@@ -340,18 +706,6 @@
       "firstSection": "Probabilistic computation { #randomizedalgchap }"
     },
     {
-      "en": "C Major",
-      "ar": "دو الكبير",
-      "firstPage": "lec_26_quantum_computing--index",
-      "firstSection": "Period finding"
-    },
-    {
-      "en": "Canfield solitaire",
-      "ar": "لعبة كانفيلد",
-      "firstPage": "lec_16_randomized_alg--index",
-      "firstSection": "Probabilistic computation { #randomizedalgchap }"
-    },
-    {
       "en": "canonical simplification",
       "ar": "التبسيط القياسي",
       "firstPage": "lec_07_other_models--index",
@@ -368,12 +722,6 @@
       "ar": "الحمل",
       "firstPage": "lec_03_computation--index",
       "firstSection": "More examples of NAND circuits"
-    },
-    {
-      "en": "Cartesian product",
-      "ar": "الجداء الديكارتي",
-      "firstPage": "lec_00_1_math_background--index",
-      "firstSection": "Sets"
     },
     {
       "en": "causation",
@@ -400,46 +748,10 @@
       "firstSection": "The class $\\mathbf{NP}$"
     },
     {
-      "en": "CFG",
-      "ar": "القاعدة النحوية الخالية من السياق",
-      "firstPage": "lec_08a_restricted_models--index",
-      "firstSection": "Context free grammars { #seccfg }"
-    },
-    {
       "en": "challenge",
       "ar": "تحد",
       "firstPage": "lec_16_randomized_alg--index",
       "firstSection": "Exercises"
-    },
-    {
-      "en": "Chebyshev",
-      "ar": "عدم مساواة تشيبسيف",
-      "firstPage": "lec_15_probability--index",
-      "firstSection": "Concentration and tail bounds"
-    },
-    {
-      "en": "Chernoff",
-      "ar": "عدم مساواة تشرنوف",
-      "firstPage": "lec_15_probability--index",
-      "firstSection": "Concentration and tail bounds"
-    },
-    {
-      "en": "Chernoff bound",
-      "ar": "حد تشرنوف",
-      "firstPage": "lec_15_probability--index",
-      "firstSection": "The Chernoff bound"
-    },
-    {
-      "en": "Church encoding",
-      "ar": "ترميز Church",
-      "firstPage": "lec_07_other_models--index",
-      "firstSection": "From enhanced to pure λ calculus {#lambdacacluluspuresec}"
-    },
-    {
-      "en": "Church-Turing Thesis",
-      "ar": "أطروحة كنغ-تورينج",
-      "firstPage": "lec_08_uncomputability--index",
-      "firstSection": "Is the Halting problem really hard?"
     },
     {
       "en": "clause",
@@ -670,12 +982,6 @@
       "firstSection": "To potential instructors"
     },
     {
-      "en": "Continuum Hypothesis",
-      "ar": "فرضية الاستمرار",
-      "firstPage": "lec_09_godel--index",
-      "firstSection": "Bibliographical notes"
-    },
-    {
       "en": "contra positive",
       "ar": "الجهة المعاكسة",
       "firstPage": "lec_12_NP--index",
@@ -686,18 +992,6 @@
       "ar": "حجة عكسية",
       "firstPage": "lec_08_uncomputability--index",
       "firstSection": "Reductions {#reductionsuncompsec }"
-    },
-    {
-      "en": "Cook-Levin",
-      "ar": "كوك-ليفن",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "Preface {#prefacechap }"
-    },
-    {
-      "en": "Cook-Levin Theorem",
-      "ar": "مبرهنة كوك-ليفن",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "To potential instructors"
     },
     {
       "en": "copy and paste",
@@ -760,12 +1054,6 @@
       "firstSection": "Preface {#prefacechap }"
     },
     {
-      "en": "CTCs",
-      "ar": "المنحنيات الزمنية المغلقة",
-      "firstPage": "lec_04_code_and_data--index",
-      "firstSection": "Attempts at refuting the PECTT"
-    },
-    {
       "en": "cut",
       "ar": "قطع",
       "firstPage": "lec_13_Cook_Levin--index",
@@ -800,12 +1088,6 @@
       "ar": "بنى المعطيات",
       "firstPage": "lec_10_efficient_alg--index",
       "firstSection": "Efficient computation: An informal introduction { #chapefficient }"
-    },
-    {
-      "en": "Decentralized Autonomous Organization",
-      "ar": "المنظمة اللامركزية ذاتية الإدارة",
-      "firstPage": "lec_08a_restricted_models--index",
-      "firstSection": "Turing completeness as a bug"
     },
     {
       "en": "deciding a language",
@@ -844,12 +1126,6 @@
       "firstSection": "Preface {#prefacechap }"
     },
     {
-      "en": "DFA",
-      "ar": "الآلة الذاتية المحدودة الحتمية",
-      "firstPage": "lec_05_infinite--index",
-      "firstSection": "Deterministic finite automata"
-    },
-    {
       "en": "diagonalization",
       "ar": "القطرية",
       "firstPage": "lec_00_0_preface--index",
@@ -862,22 +1138,10 @@
       "firstSection": "Universality or a meta-circular evaluator"
     },
     {
-      "en": "Diophantine equations",
-      "ar": "معادلات ديوفانطية",
-      "firstPage": "lec_09_godel--index",
-      "firstSection": "Is every theorem provable? { #godelchap }"
-    },
-    {
       "en": "directed",
       "ar": "موجهة",
       "firstPage": "lec_00_1_math_background--index",
       "firstSection": "Graphs { #graphsec }"
-    },
-    {
-      "en": "Directed Acyclic Graph",
-      "ar": "رسم بياني موجه غير دوري",
-      "firstPage": "lec_03_computation--index",
-      "firstSection": "Boolean circuits: a formal definition"
     },
     {
       "en": "directed acyclic graphs",
@@ -916,22 +1180,10 @@
       "firstSection": "Proving the existence of a universal Turing Machine {#representtmsec }"
     },
     {
-      "en": "ECC",
-      "ar": "تشفير المنحنيات البيضاوية",
-      "firstPage": "lec_19_cryptography--index",
-      "firstSection": "Diffie-Hellman key exchange"
-    },
-    {
       "en": "edges",
       "ar": "حواف",
       "firstPage": "lec_03_computation--index",
       "firstSection": "Boolean circuits: a formal definition"
-    },
-    {
-      "en": "Effectiveness",
-      "ar": "الفاعلية",
-      "firstPage": "lec_09_godel--index",
-      "firstSection": "Defining \"Proof Systems\" { #godelproofsystemssec }"
     },
     {
       "en": "elementary operations",
@@ -1048,12 +1300,6 @@
       "firstSection": "RAM machines and NAND-RAM"
     },
     {
-      "en": "Fast Fourier Transform",
-      "ar": "تحويل فورييه السريع",
-      "firstPage": "lec_01_introduction--index",
-      "firstSection": "Extended Example: A faster way to multiply"
-    },
-    {
       "en": "feasible",
       "ar": "المنال",
       "firstPage": "lec_17_model_rand--index",
@@ -1070,12 +1316,6 @@
       "ar": "أثر المجال",
       "firstPage": "lec_03_computation--index",
       "firstSection": "Transistors"
-    },
-    {
-      "en": "FIFO",
-      "ar": "الداخل أولا، الخارج أولا",
-      "firstPage": "lec_10_efficient_alg--index",
-      "firstSection": "Finding the shortest path in a graph"
     },
     {
       "en": "finite automata",
@@ -1138,12 +1378,6 @@
       "firstSection": "Turing completeness as a bug"
     },
     {
-      "en": "Fourier transform",
-      "ar": "تحويل فورييه",
-      "firstPage": "lec_01_introduction--index",
-      "firstSection": "Extended Example: A faster way to multiply"
-    },
-    {
       "en": "free",
       "ar": "حر",
       "firstPage": "lec_00_1_math_background--index",
@@ -1180,10 +1414,10 @@
       "firstSection": "Syntactic sugar, and computing every function {#finiteuniversalchap }"
     },
     {
-      "en": "Gaussian",
-      "ar": "الغاوصي",
-      "firstPage": "lec_15_probability--index",
-      "firstSection": "Probability Theory 101 {#probabilitychap }"
+      "en": "gates",
+      "ar": "بوابات",
+      "firstPage": "lec_04_code_and_data--index",
+      "firstSection": "Code as Data, Data as Code"
     },
     {
       "en": "general purpose computer",
@@ -1196,12 +1430,6 @@
       "ar": "الهندسي",
       "firstPage": "lec_15_probability--index",
       "firstSection": "Probability Theory 101 {#probabilitychap }"
-    },
-    {
-      "en": "Goldbach's conjecture",
-      "ar": "حدس غولدباخ",
-      "firstPage": "lec_08_uncomputability--index",
-      "firstSection": "Is the Halting problem really hard?"
     },
     {
       "en": "graph",
@@ -1222,22 +1450,10 @@
       "firstSection": "Graphs { #graphsec }"
     },
     {
-      "en": "Great Ideas",
-      "ar": "الأفكار العظيمة",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "To potential instructors"
-    },
-    {
       "en": "group theory",
       "ar": "نظرية الزمر",
       "firstPage": "lec_09_godel--index",
       "firstSection": "Diophantine equations and the MRDP Theorem"
-    },
-    {
-      "en": "Halting Problem",
-      "ar": "مسألة التوقف",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "To the student"
     },
     {
       "en": "halting solver",
@@ -1280,12 +1496,6 @@
       "ar": "القواعد الحدسية",
       "firstPage": "lec_00_1_math_background--index",
       "firstSection": "Some \"rules of thumb\" for Big-$O$ notation"
-    },
-    {
-      "en": "Hilbert program",
-      "ar": "برنامج هيلبرت",
-      "firstPage": "lec_09_godel--index",
-      "firstSection": "Hilbert's Program and Gödel's Incompleteness Theorem { #godelproofdef }"
     },
     {
       "en": "history",
@@ -1540,12 +1750,6 @@
       "firstSection": "Reading mathematical texts"
     },
     {
-      "en": "Karatsuba",
-      "ar": "كاراتسابا",
-      "firstPage": "lec_01_introduction--index",
-      "firstSection": "Extended Example: A faster way to multiply"
-    },
-    {
       "en": "labeled graphs",
       "ar": "الرسوم البيانية الموسمة",
       "firstPage": "lec_00_1_math_background--index",
@@ -1564,12 +1768,6 @@
       "firstSection": "Graphs { #graphsec }"
     },
     {
-      "en": "Ladner's Theorem",
-      "ar": "مبرهنة لادنر",
-      "firstPage": "lec_13_Cook_Levin--index",
-      "firstSection": "What does this mean?"
-    },
-    {
       "en": "lambda calculus",
       "ar": "حساب لامدا",
       "firstPage": "lec_07_other_models--index",
@@ -1580,12 +1778,6 @@
       "ar": "اللغات",
       "firstPage": "lec_00_0_preface--index",
       "firstSection": "To potential instructors"
-    },
-    {
-      "en": "Las Vegas algorithms",
-      "ar": "خوارزميات لاس فيغاس",
-      "firstPage": "lec_16_randomized_alg--index",
-      "firstSection": "Probabilistic computation { #randomizedalgchap }"
     },
     {
       "en": "layering",
@@ -1642,22 +1834,16 @@
       "firstSection": "Random coins"
     },
     {
-      "en": "logical operations",
-      "ar": "العمليات المنطقية",
-      "firstPage": "lec_03_computation--index",
-      "firstSection": "Defining computation {#compchap }"
-    },
-    {
       "en": "logical OR",
       "ar": "أو المنطقية",
       "firstPage": "lec_15_probability--index",
       "firstSection": "Random coins"
     },
     {
-      "en": "Longest Path",
-      "ar": "أطول مسار",
-      "firstPage": "lec_13_Cook_Levin--index",
-      "firstSection": "NP, NP completeness, and the Cook-Levin Theorem {#cooklevinchap }"
+      "en": "logical operations",
+      "ar": "العمليات المنطقية",
+      "firstPage": "lec_03_computation--index",
+      "firstSection": "Defining computation {#compchap }"
     },
     {
       "en": "longest simple path",
@@ -1690,18 +1876,6 @@
       "firstSection": "Exercises"
     },
     {
-      "en": "Markov's inequality",
-      "ar": "عدم مساواة ماركوف",
-      "firstPage": "lec_15_probability--index",
-      "firstSection": "Concentration and tail bounds"
-    },
-    {
-      "en": "Master Theorem",
-      "ar": "مبرهنة سيجر",
-      "firstPage": "lec_03_computation--index",
-      "firstSection": "Exercises"
-    },
-    {
       "en": "matching parentheses",
       "ar": "الأقواس المتطابقة",
       "firstPage": "lec_08a_restricted_models--index",
@@ -1724,12 +1898,6 @@
       "ar": "المادة",
       "firstPage": "lec_00_0_preface--index",
       "firstSection": "Is the effort worth it?"
-    },
-    {
-      "en": "Maximum Cut",
-      "ar": "القطع الأقصى",
-      "firstPage": "lec_13_Cook_Levin--index",
-      "firstSection": "NP, NP completeness, and the Cook-Levin Theorem {#cooklevinchap }"
     },
     {
       "en": "maximum flow",
@@ -1808,30 +1976,6 @@
       "ar": "محكمة الترتيب",
       "firstPage": "lec_03_computation--index",
       "firstSection": "Exercises"
-    },
-    {
-      "en": "Monte Carlo",
-      "ar": "مونت كارلو",
-      "firstPage": "lec_16_randomized_alg--index",
-      "firstSection": "Probabilistic computation { #randomizedalgchap }"
-    },
-    {
-      "en": "MRI",
-      "ar": "التصوير بالرنين المغناطيسي",
-      "firstPage": "lec_02_representation--index",
-      "firstSection": "Computation and Representation {#chaprepres }"
-    },
-    {
-      "en": "NAND approximator",
-      "ar": "مقارب NAND",
-      "firstPage": "lec_03_computation--index",
-      "firstSection": "Exercises"
-    },
-    {
-      "en": "NAND-TM Programming language",
-      "ar": "لغة البرمجة NAND-TM",
-      "firstPage": "lec_06_loops--index",
-      "firstSection": "Loops and infinity { #chaploops }"
     },
     {
       "en": "natural numbers",
@@ -1922,18 +2066,6 @@
       "ar": "غير مرضية",
       "firstPage": "lec_13_Cook_Levin--index",
       "firstSection": "The class $\\mathbf{NP}$"
-    },
-    {
-      "en": "NP hard",
-      "ar": "NP-صعبة",
-      "firstPage": "lec_13_Cook_Levin--index",
-      "firstSection": "From $\\mathbf{NP}$ to 3SAT: The Cook-Levin Theorem"
-    },
-    {
-      "en": "NP-completeness",
-      "ar": "اكتمال NP",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "Preface {#prefacechap }"
     },
     {
       "en": "oblivious",
@@ -2116,18 +2248,6 @@
       "firstSection": "Introduction { #chapintro }"
     },
     {
-      "en": "Planck units",
-      "ar": "وحدات بلانك",
-      "firstPage": "lec_04_code_and_data--index",
-      "firstSection": "The physical extended Church-Turing thesis"
-    },
-    {
-      "en": "Poisson",
-      "ar": "بواسون",
-      "firstPage": "lec_15_probability--index",
-      "firstSection": "Probability Theory 101 {#probabilitychap }"
-    },
-    {
       "en": "polling",
       "ar": "استطلاع",
       "firstPage": "lec_17_model_rand--index",
@@ -2188,12 +2308,6 @@
       "firstSection": "Algorithms beyond arithmetic {#algsbeyondarithmetic }"
     },
     {
-      "en": "Principia Mathematica",
-      "ar": "مبادئ الرياضيات",
-      "firstPage": "lec_03_computation--index",
-      "firstSection": "Biographical notes"
-    },
-    {
       "en": "privacy",
       "ar": "الخصوصية",
       "firstPage": "lec_20_alg_society--index",
@@ -2222,6 +2336,12 @@
       "ar": "معرف العملية",
       "firstPage": "lec_19_cryptography--index",
       "firstSection": "Defining security of encryption"
+    },
+    {
+      "en": "program",
+      "ar": "برنامج",
+      "firstPage": "lec_04_code_and_data--index",
+      "firstSection": "Code as Data, Data as Code"
     },
     {
       "en": "programmer-defined functions",
@@ -2326,12 +2446,6 @@
       "firstSection": "Exercises"
     },
     {
-      "en": "Python bytecode",
-      "ar": "شيفرة بايثون",
-      "firstPage": "lec_06_loops--index",
-      "firstSection": "\"GOTO\" and inner loops { #nandtminnerloopssec }"
-    },
-    {
       "en": "quadratic equations",
       "ar": "المعادلات التربيعية",
       "firstPage": "lec_12_NP--index",
@@ -2372,18 +2486,6 @@
       "ar": "الآثار الميكانيكية الكمية",
       "firstPage": "lec_03_computation--index",
       "firstSection": "Physical implementations of computing devices"
-    },
-    {
-      "en": "RAM",
-      "ar": "الذاكرة العشوائية الوصول",
-      "firstPage": "lec_07_other_models--index",
-      "firstSection": "RAM machines and NAND-RAM"
-    },
-    {
-      "en": "RAM machine model",
-      "ar": "آلة الذاكرة العشوائية",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "To potential instructors"
     },
     {
       "en": "random tape",
@@ -2476,12 +2578,6 @@
       "firstSection": "Different models of computation"
     },
     {
-      "en": "ReLU",
-      "ar": "وحدة الخطية المصححة",
-      "firstPage": "lec_03_computation--index",
-      "firstSection": "Neural networks"
-    },
-    {
       "en": "remainder",
       "ar": "باقي",
       "firstPage": "lec_00_1_math_background--index",
@@ -2516,12 +2612,6 @@
       "ar": "تقييد",
       "firstPage": "lec_05_infinite--index",
       "firstSection": "Restrictions of functions"
-    },
-    {
-      "en": "Rice's Theorem",
-      "ar": "مبرهنة رايس",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "To potential instructors"
     },
     {
       "en": "roadmap",
@@ -2698,12 +2788,6 @@
       "firstSection": "Formal description of the λ calculus"
     },
     {
-      "en": "Sigmoid",
-      "ar": "السيغمويد",
-      "firstPage": "lec_03_computation--index",
-      "firstSection": "Neural networks"
-    },
-    {
       "en": "simple path",
       "ar": "المسار البسيط",
       "firstPage": "lec_00_1_math_background--index",
@@ -2770,12 +2854,6 @@
       "firstSection": "Hilbert's Program and Gödel's Incompleteness Theorem { #godelproofdef }"
     },
     {
-      "en": "Soundness",
-      "ar": "التسليمية",
-      "firstPage": "lec_09_godel--index",
-      "firstSection": "Defining \"Proof Systems\" { #godelproofsystemssec }"
-    },
-    {
       "en": "source",
       "ar": "المصدر",
       "firstPage": "lec_00_1_math_background--index",
@@ -2822,12 +2900,6 @@
       "ar": "بنية بيانات المكدس",
       "firstPage": "lec_07_other_models--index",
       "firstSection": "All the rest"
-    },
-    {
-      "en": "Stirling",
-      "ar": "صيغة ستيرلينغ",
-      "firstPage": "lec_15_probability--index",
-      "firstSection": "Exercises"
     },
     {
       "en": "straight-line programs",
@@ -2956,22 +3028,10 @@
       "firstSection": "Defining computation {#compchap }"
     },
     {
-      "en": "The verification principle",
-      "ar": "مبدأ التحقق",
-      "firstPage": "lec_09_godel--index",
-      "firstSection": "Is every theorem provable? { #godelchap }"
-    },
-    {
       "en": "theoretical computer science",
       "ar": "علم الحاسوب النظري",
       "firstPage": "lec_00_0_preface--index",
       "firstSection": "Preface {#prefacechap }"
-    },
-    {
-      "en": "Theory of Computation",
-      "ar": "نظرية الحوسبة",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "Is the effort worth it?"
     },
     {
       "en": "threshold gates",
@@ -3082,12 +3142,6 @@
       "firstSection": "To potential instructors"
     },
     {
-      "en": "TSP",
-      "ar": "مسألة بائع المتجول",
-      "firstPage": "lec_10_efficient_alg--index",
-      "firstSection": "Finding the longest path in a graph"
-    },
-    {
       "en": "tuple",
       "ar": "المعطوف",
       "firstPage": "lec_00_1_math_background--index",
@@ -3098,42 +3152,6 @@
       "ar": "الثنائيات",
       "firstPage": "lec_07_other_models--index",
       "firstSection": "Let's talk about abstractions"
-    },
-    {
-      "en": "Turing Complete",
-      "ar": "تامة تورينج",
-      "firstPage": "lec_03_computation--index",
-      "firstSection": "The NAND-CIRC Programming language { #nandcircsec }"
-    },
-    {
-      "en": "Turing completeness",
-      "ar": "اكتمال تورينج",
-      "firstPage": "lec_06_loops--index",
-      "firstSection": "Loops and infinity { #chaploops }"
-    },
-    {
-      "en": "Turing equivalence",
-      "ar": "تكافؤ تورينج",
-      "firstPage": "lec_06_loops--index",
-      "firstSection": "Loops and infinity { #chaploops }"
-    },
-    {
-      "en": "Turing equivalent",
-      "ar": "متكافئة بحسب تورينج",
-      "firstPage": "lec_08a_restricted_models--index",
-      "firstSection": "Restricted computational models { #restrictedchap }"
-    },
-    {
-      "en": "Turing Machine",
-      "ar": "آلة تورينج",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "Preface {#prefacechap }"
-    },
-    {
-      "en": "Turing machines",
-      "ar": "آلات تورينج",
-      "firstPage": "lec_00_0_preface--index",
-      "firstSection": "To potential instructors"
     },
     {
       "en": "turn it on its head",
@@ -3220,6 +3238,12 @@
       "firstSection": "Code as data, data as code { #codeanddatachap }"
     },
     {
+      "en": "universal Turing machine",
+      "ar": "آلة تورينج شاملة",
+      "firstPage": "lec_08_uncomputability--index",
+      "firstSection": "Universality and uncomputability {#chapcomputable }"
+    },
+    {
       "en": "universal circuit",
       "ar": "دائرة كونية",
       "firstPage": "lec_04_code_and_data--index",
@@ -3234,12 +3258,6 @@
     {
       "en": "universal machine/program",
       "ar": "الآلة/البرنامج الشامل",
-      "firstPage": "lec_08_uncomputability--index",
-      "firstSection": "Universality and uncomputability {#chapcomputable }"
-    },
-    {
-      "en": "universal Turing machine",
-      "ar": "آلة تورينج شاملة",
       "firstPage": "lec_08_uncomputability--index",
       "firstSection": "Universality and uncomputability {#chapcomputable }"
     },
@@ -3338,12 +3356,6 @@
       "ar": "تعقيد أسوأ حالة",
       "firstPage": "lec_11_running_time--index",
       "firstSection": "Bibliographical notes {#bibnotesrunningtime }"
-    },
-    {
-      "en": "Y Combinator",
-      "ar": "المجمع Y",
-      "firstPage": "lec_07_other_models--index",
-      "firstSection": "Equivalent models of computation { #chapequivalentmodels }"
     },
     {
       "en": "zero knowledge proofs",
