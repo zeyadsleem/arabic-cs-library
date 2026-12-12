@@ -1,0 +1,237 @@
+{
+ "id": "mooc/part-5--1-more-lists",
+ "book": "mooc",
+ "title": "More Lists (المزيد عن القوائم)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 5 · More Lists (الجزء 5 · المزيد عن القوائم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-5-1-p01",
+   "eyebrow": "قوائم تحمل أي شيء",
+   "eyebrow_en": "Lists that hold anything",
+   "title": "المزيد عن القوائم",
+   "title_en": "More Lists",
+   "title_px": 100,
+   "byline": "الجزء 5 · القسم الأول · برمجة بايثون 2026",
+   "lede": "القائمة تقبل أي نوع من القيم، وقد تحمل قوائم أخرى في داخلها، ومنها نبني المصفوفة التي تمثّل جدولًا أو شبكة لعب.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أنواع قيم في قائمة واحدة"
+    },
+    {
+     "value": "2",
+     "label": "فهرسان للوصول إلى عنصر"
+    },
+    {
+     "value": "1",
+     "label": "تحذير من الكتابة فوق معامل"
+    }
+   ],
+   "narration": "في الجزء السابق تعاملنا غالبًا مع قوائم الأعداد الصحيحة. اليوم نوسّع الفكرة: القائمة تحمل أي نوع من القيم، وقد تحمل قوائم أخرى في داخلها، ومنها نبني المصفوفة التي تمثّل جدولًا أو شبكة لعب.",
+   "reveal_at": "auto",
+   "duration": 16.68
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-1-p02",
+   "kicker": "الجزء 5 · القسم الأول",
+   "kicker_en": "Part 5 · Section 1",
+   "title": "قوائم بأنواع مختلفة",
+   "title_en": "Lists with different types",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "القائمة تقبل أي نوع من القيم",
+    "الإضافة بالدالة append",
+    "الترتيب بالدالة sort"
+   ],
+   "code": "names = [\"Marlyn\", \"Ruth\", \"Paul\"]\nnames.append(\"David\")\nnames.sort()\nfor name in names:\n  print(name)",
+   "code_caption": "من صفحة القسم: إضافة اسم ثم ترتيب القائمة وطبعها",
+   "narration": "أول ما نتذكّره أن القائمة تقبل أي نوع من القيم. هنا قائمة أسماء نصية: نطبعها، ثم نضيف اسمًا بالدالة append، ونطلب العدد بالدالة len، ونرتّب بالدالة sort، وأخيرًا تطبع الحلقة كل اسم في سطر.",
+   "reveal_at": "auto",
+   "duration": 18.16
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-1-p03",
+   "kicker": "الجزء 5 · القسم الأول",
+   "kicker_en": "Part 5 · Section 1",
+   "title": "متوسط القياسات",
+   "title_en": "The mean of measurements",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الأعداد العشرية عناصر صالحة",
+    "الجمع بالدالة sum",
+    "العدّ بالدالة len"
+   ],
+   "code": "measurements = [-2.5, 1.1, 7.5, 14.6, 21.0, 19.2]\nmean = sum(measurements) / len(measurements)\nprint(\"The mean is:\", mean)",
+   "code_caption": "المتوسط: مجموع القياسات مقسومًا على عددها",
+   "narration": "والأعداد العشرية عناصر صالحة أيضًا. في هذا المثال نجمع القياسات بالدالة sum، ونقسم على عددها بالدالة len، فيخرج المتوسط عشرة فاصلة واحد خمسة. ولاحظ أن القسمة في Python تعطي عددًا عشريًا دائمًا.",
+   "reveal_at": "auto",
+   "duration": 19.08
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-1-p04",
+   "kicker": "الجزء 5 · القسم الأول",
+   "kicker_en": "Part 5 · Section 1",
+   "title": "الكتابة فوق معامل",
+   "title_en": "Overwriting a parameter",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الحلقة تكتب فوق قيمة المعامل",
+    "فيصير الشرط صحيحًا دائمًا"
+   ],
+   "code": "def number_in_list(numbers: list, number: int):\n    for number in numbers:\n        if number == number:\n            return True\n        else:\n            return False",
+   "code_caption": "الحلقة تستخدم اسم المعامل نفسه، فيضيع العدد المطلوب",
+   "narration": "قبل التمارين، تحذير من خطأ شائع. هذه الدالة تبحث عن عدد في قائمة، لكن حلقة for تكتب فوق قيمة المعامل نفسه، فيصير الشرط صحيحًا دائمًا وتعيد الدالة القيمة True في كل مرة. والحل أن نسمّي معامل البحث باسم آخر.",
+   "reveal_at": "auto",
+   "duration": 20.16
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-1-p05",
+   "kicker": "الجزء 5 · القسم الأول",
+   "kicker_en": "Part 5 · Section 1",
+   "title": "العودة المبكرة",
+   "title_en": "Returning too early",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "العودة داخل الحلقة توقف الفحص",
+    "الحكم بعدم الوجود يحتاج فحص الكل",
+    "العودة بعد الحلقة لا داخلها"
+   ],
+   "code": "def number_in_list(numbers: list, searched_number: int):\n    for number in numbers:\n        if number == searched_number:\n            return True\n    return False",
+   "code_caption": "العودة بعد الحلقة: لا حكم قبل فحص كل العناصر",
+   "narration": "وبعد إصلاح الاسم يبقى خلل ثانٍ: أمر return False كان داخل الحلقة، فتعود الدالة بعد أول عنصر ولا تفحص الباقي. والقاعدة أن تعود بعد الحلقة، لأن الحكم بعدم وجود العدد لا يصح قبل فحص كل العناصر.",
+   "reveal_at": "auto",
+   "duration": 18.8
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-1-p06",
+   "kicker": "الجزء 5 · القسم الأول",
+   "kicker_en": "Part 5 · Section 1",
+   "title": "قوائم داخل قوائم",
+   "title_en": "Lists within lists",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "العناصر نفسها قد تكون قوائم",
+    "قائمة الشخص: اسم وعمر وطول",
+    "الحلقة تمرّ على شخص واحد في كل دورة"
+   ],
+   "code": "persons = [[\"Betty\", 10, 1.37], [\"Peter\", 7, 1.25],\n           [\"Emily\", 32, 1.64], [\"Alan\", 39, 1.78]]\nfor person in persons:\n  name = person[0]\n  age = person[1]\n  height = person[2]",
+   "code_caption": "كل شخص قائمة، والحلقة تقرأ عناصره بالفهرس",
+   "narration": "والعناصر نفسها قد تكون قوائم. لتمثيل شخص نجعل العنصر الأول اسمه، والثاني عمره، والثالث طوله بالأمتار. وقاعدة بيانات الأشخاص قائمة عناصرها قوائم، والحلقة تمرّ على شخص واحد في كل دورة، فنقرأ عناصره بالفهرس.",
+   "reveal_at": "auto",
+   "duration": 21.48
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-1-p07",
+   "kicker": "الجزء 5 · القسم الأول",
+   "kicker_en": "Part 5 · Section 1",
+   "title": "المصفوفة",
+   "title_en": "Matrices",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الفهرس الأول يختار الصف",
+    "الفهرس الثاني يختار العمود",
+    "الترقيم يبدأ من الصفر"
+   ],
+   "code": "my_matrix = [[1, 2, 3], [3, 2, 1], [4, 5, 6]]\nprint(my_matrix[0][1])\nmy_matrix[1][0] = 10\nprint(my_matrix)",
+   "code_caption": "قوسان متتاليان: صف ثم عمود",
+   "narration": "ومن هنا تأتي المصفوفة: قائمة عناصرها صفوف. الفهرس الأول يختار الصف، والثاني يختار العمود داخل ذلك الصف، والترقيم يبدأ من الصفر. ولتغيير قيمة نصل إليها بالفهرسين معًا، ثم نسند إليها القيمة الجديدة.",
+   "reveal_at": "auto",
+   "duration": 17.56
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-1-p08",
+   "kicker": "الجزء 5 · القسم الأول",
+   "kicker_en": "Part 5 · Section 1",
+   "title": "المرور على المصفوفة",
+   "title_en": "Walking the matrix by index",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "التعديل يحتاج فهرسًا لا قيمة",
+    "حلقة range للصفوف",
+    "داخلها حلقة range لأعمدة الصف"
+   ],
+   "code": "m = [[1,2,3], [4,5,6], [7,8,9]]\nfor i in range(len(m)):\n    for j in range(len(m[i])):\n        m[i][j] += 1\nprint(m)",
+   "code_caption": "حلقتان متداخلتان تزيدان كل عنصر بمقدار واحد",
+   "narration": "ولأن التعديل يحتاج فهرسًا، لا تكفي حلقة for على العناصر وحدها. نمرّ على الفهارس بحلقة range للصفوف، وداخلها حلقة range لأعمدة الصف، فنزيد كل عنصر بمقدار واحد. وبهذا تُعدَّل المصفوفة كلها لا نسخة منها.",
+   "reveal_at": "auto",
+   "duration": 21.32
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-5-1-p09",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "قائمة داخل قائمة، وفهرس لكل بُعد",
+   "title_en": "A list inside a list",
+   "title_px": 84,
+   "item_px": 38,
+   "item_pad": 18,
+   "items": [
+    "القائمة تحمل أي نوع، وقد تحمل قوائم",
+    "المصفوفة قائمة صفوف، والفهرسان يحدّدان العنصر",
+    "وللتعديل نمرّ على الفهارس لا على القيم",
+    "وانتبه إلى المعامل والعودة المبكرة"
+   ],
+   "narration": "الخلاصة: القائمة تحمل أي نوع، وقد تحمل قوائم في داخلها. والمصفوفة قائمة صفوف، والفهرسان يحدّدان العنصر. وللتعديل نمرّ على الفهارس لا على القيم. وانتبه إلى الكتابة فوق المعامل، وإلى العودة المبكرة من الحلقة.",
+   "reveal_at": "auto",
+   "duration": 18.36
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-5-1-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المراجع",
+   "title_en": "References",
+   "title_px": 92,
+   "byline": "الجزء 5 · القسم الثاني · برمجة بايثون 2026",
+   "url": "/book/mooc/part-5/2-references/",
+   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "narration": "في القسم التالي نفتح الفكرة التي لمّحنا إليها: المرجع. المتغيّر في Python لا يحمل القائمة نفسها، بل يشير إليها، وهذا يفسّر سلوكًا يبدو غريبًا حين تنسخ قائمة أو تمرّرها إلى دالة.",
+   "reveal_at": "auto",
+   "duration": 16.52
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-5--1-more-lists.md",
+  "page_commit": "0e2de653c7abd52ed03ba9fcf069396247a6a5f5",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

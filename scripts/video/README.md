@@ -155,11 +155,11 @@ previous mp4 in `--out`, so keep a delivered file before re-rendering it.
 
 | gate | catches |
 |---|---|
-| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head, a running head that wraps to a second line |
+| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), a painted background that leaves the frame, a block taller than its own box, painted content within 24 px of the bottom edge of the card, an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head, a running head that wraps to a second line |
 | media | duration off the plan, wrong resolution or codec, audio not matching the picture |
 | audio | loudness off -16 LUFS, true peak above -2.0 dBTP, a track that is barely there, silence longer than 3s |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
-| poster | a missing or flat poster frame |
+| poster | a missing or flat poster frame, a poster sampled before its scene's reveal |
 | captions | cues out of order, past the end, too long, or too fast to read |
 
 Each exists because a real defect got through once: a narration track at half
@@ -236,18 +236,35 @@ leaves the element's bottom edge well inside the frame, so a check that only
 looks at the bottom edge passes a video showing a truncated line; the probe
 measures each line on its own and the gate quotes the one that does not fit.
 
-The poster is taken at 1.6 s into the first scene by default, which is right for
-a card that is complete when it fades in. If the title card reveals something, the
-default catches it before the reveal and the poster shows an empty column where
-the content will be: set `poster.at` past the reveal, as patterns-dev's
-bundle-splitting does at 3.6 s.
+The poster is taken a beat past the poster scene's own reveal (reveal + 0.6 s),
+and at 1.5 s when that scene reveals nothing. A fixed default catches a revealing
+title card before it completes and the poster shows an empty column where the
+content will be: mooc/part-5/1-more-lists was sampled at 3.6 s against a reveal at
+4.198 s, so the poster shipped the pre-reveal card and the worker re-took it at
+5.6 s. `poster.at` still wins when a spec sets it, but one that lands before the
+reveal fails the poster gate instead of being obeyed, and the sampled second is
+recorded in `qc.json` next to the reveal it was derived from.
 
-Two card defects reached a rehearsal and passed the render gate, so they are
-worth knowing about before the gate is trusted: a 96 px Arabic title overflowed
-its column sideways, and a code card pushed a struct's closing brace off the
-bottom of the frame. Neither is visible to a probe that measures the box it is
-given. For a card with a code block, look at the bottom edge of the frame in the
-rehearsal; for a title at large type, look at the right edge of its column.
+Two card defects reached a rehearsal before the gate could see them: a 96 px
+Arabic title overflowed its column sideways, and a code card pushed a struct's
+closing brace off the bottom of the frame. The first is caught by the overflow
+probe. The second was not, and a third card shipped with the same shape: its code
+block sat flush against the bottom edge, because the tan background is painted by
+the `.code` wrapper while the probe measured the `pre` inside it, 22 px smaller.
+Two checks close that now.
+
+The probe measures every element that paints something of its own, a background
+or a border, instead of a list of selectors a wrapper can fall outside of, and
+fails one whose box leaves the frame. That still cannot see a wrapper that ends
+at 1079 px: inside the frame, background clipped by the edge. So the render gate
+also reads the card PNGs and finds the lowest painted row, on the pixels, and
+fails a card whose content comes within 24 px of the bottom edge. Between 24 and
+64 px it is reported in `qc.json` as `clearance_notes` and passes, because a card
+that fills more of the frame than the zone allows is tight, not wrong; the card
+zone itself keeps 104 px. Measured on real cards: twelve code lines end 79 px
+above the edge, thirteen end 40 px (reported), fourteen end flush (failed). The
+check runs on the revealed card, since the pre-reveal state has the second half
+of the card hidden and nothing paints down there.
 
 Font loading is reported, never enforced. The probe reads the families the page
 actually applies and checks them at the weights the cards use (600, 500, 400);

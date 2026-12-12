@@ -340,6 +340,7 @@
       "captions": "/media/go-tour/welcome--index.ar.vtt",
       "duration": "2:59",
       "bytes": 4245298,
+      "sha256": "52954d30d89c5989f3e69f0bcf8e331672731b9002b71ffc63cc86e65675ef1a",
       "added": "2026-12-12"
     },
     "/book/hello-algo/chapter_introduction/algorithms_are_everywhere/": {

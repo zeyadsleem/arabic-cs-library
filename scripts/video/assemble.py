@@ -288,6 +288,31 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total, audio_kbps=96,
     return out_mp4
 
 
+POSTER_SETTLE = 0.6     # a beat past the reveal, so the state is fully drawn
+
+
+def poster_sample_at(poster_cfg, reveal_at, duration=None):
+    """Where in its scene to grab the poster -> (seconds, too_early).
+
+    A fixed default photographs a card before it finishes: mooc/part-5/1-more-lists
+    was sampled at 3.6s and showed the title card with its stats still hidden
+    until 4.198s. The scene's own reveal decides the moment now, and an explicit
+    at that lands before it is reported instead of obeyed in silence.
+    """
+    cfg = poster_cfg or {}
+    reveal = float(reveal_at or 0)
+    at = cfg.get("at")
+    if at is None or at == "auto":
+        want = round(reveal + POSTER_SETTLE, 3) if reveal > 0 else 1.5
+    else:
+        want = round(float(at), 3)
+    if duration:
+        # The frame has to exist: a scene shorter than the moment would sample
+        # the next card instead of this one.
+        want = round(min(want, max(float(duration) - 0.2, 0.1)), 3)
+    return want, bool(reveal > 0 and want < reveal)
+
+
 def poster(video, at, out_jpg):
     res = _run(["ffmpeg", "-y", "-v", "error", "-ss", f"{at:.3f}", "-i", video,
                 "-frames:v", "1", "-q:v", "2", out_jpg])

@@ -14,6 +14,7 @@ import json
 import os
 import re
 import subprocess
+from collections import Counter
 
 FPS_TOLERANCE = 0.05
 SSIM_MIN = 0.90
@@ -318,7 +319,82 @@ def gate_render(probes):
             problems.append(
                 f"{name}: text leaves its box -> <{item['tag']} class=\"{item['cls']}\"> "
                 f"{item['text']!r} ({item['scrollW']}>{item['clientW']}px)")
+        for item in probe_result.get("painted") or []:
+            problems.append(
+                f"{name}: a painted box leaves the frame -> <{item['tag']} "
+                f"class=\"{item['cls']}\"> {item['what']} (bottom {item['bottom']}, "
+                f"right {item['right']}); the text inside it can measure inside the "
+                f"frame while the background it paints is cut off by the edge.")
+        for item in probe_result.get("clippedY") or []:
+            problems.append(
+                f"{name}: a block is taller than its box -> <{item['tag']} "
+                f"class=\"{item['cls']}\"> {item['scrollH']}px in {item['clientH']}px; "
+                f"the last lines are cut and the box never grows. Split it, or "
+                f"shrink the type.")
     return problems
+
+
+# The frame edge keeps clear of painted content, measured on the card PNG rather
+# than on the page. A card shipped with its code block's tan background running
+# off the bottom edge while every element box measured inside the frame: the
+# padding lives on the wrapper, so the box the probe watched was 22px inside the
+# one that paints. Nothing that measures boxes can see that.
+STAGE = (1920, 1080)
+PAINT_FLOOR = 24        # painted content this close to the edge is a clipped card
+PAINT_TIGHT = 64        # under this the card is tight, not wrong: reported only
+PAPER_TOLERANCE = 8     # grey levels of noise allowed around the card's paper
+
+
+def painted_bottom(png, band=None):
+    """The lowest row of a card PNG that carries ink, in stage pixels, or None.
+
+    The card's paper is one flat colour, so the most common byte in the bottom
+    band is the paper and any row that differs from it carries content. Read
+    from pixels so a wrapper's background counts, which is the whole point.
+    """
+    band = int(band or (PAINT_TIGHT + PAINT_FLOOR))
+    w, h = STAGE
+    top = max(0, h - band)
+    band = min(band, h - top)
+    # Bytes, not text: _run decodes stdout, and a grey frame is not UTF-8.
+    res = subprocess.run(["ffmpeg", "-v", "error", "-i", png, "-vf",
+                          f"crop={w}:{band}:0:{top},format=gray", "-f", "rawvideo", "-"],
+                         capture_output=True)
+    data = res.stdout
+    if len(data) < w * band:
+        return None
+    paper = Counter(data).most_common(1)[0][0]
+    for r in range(band - 1, -1, -1):
+        row = data[r * w:(r + 1) * w]
+        if max(abs(b - paper) for b in row) > PAPER_TOLERANCE:
+            return top + r
+    return None
+
+
+def gate_painted(cards):
+    """cards: [(name, png)] -> (problems, notes).
+
+    A card whose painted content reaches the frame edge is clipped and fails;
+    one that comes close is reported, because the theme's card zone ends 104px
+    above the edge and a card that ignores it is worth a look, not a refusal.
+    """
+    problems, notes = [], []
+    for name, png in cards:
+        if not png or not os.path.exists(png):
+            continue
+        low = painted_bottom(png)
+        if low is None:
+            continue
+        clearance = STAGE[1] - 1 - low
+        if clearance < PAINT_FLOOR:
+            problems.append(
+                f"{name}: painted content runs into the bottom edge ({clearance}px "
+                f"clear of it); the frame cuts the background off. Trim a line, "
+                f"shrink the type, or split the card.")
+        elif clearance < PAINT_TIGHT:
+            notes.append(f"{name}: painted content ends {clearance}px from the "
+                         f"bottom edge; the card zone keeps 104px")
+    return problems, notes
 
 
 def gate_media(video, expected_duration, audio_duration=None, segments=1):
