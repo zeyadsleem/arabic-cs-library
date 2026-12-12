@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-3-4-southeast-robot",
+ "book": "mathematics-for-cs",
+ "title": "A Southeast Jumping Robot (روبوت يقفز جنوبًا وشرقًا)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.3.4 · الفصل 6",
+   "title": "روبوت يقفز",
+   "title_en": "A Jumping Robot",
+   "title_px": 104,
+   "item_px": 34,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "يتحرّك في الربع غير السالب",
+    "خطوة غربًا بمقدار وحدة",
+    "أو جنوبًا مع قفزة اعتباطية شرقًا"
+   ],
+   "narration": "مثال مصطنع على برهان انتهاء مبني على متغير يتناقص تناقصًا صارمًا فوق مجموعة مرتبة جيدًا. فكر في روبوت يتحرك في الربع غير السالب. إذا كان في موضع غير المبدأ فله خطوتان: مسافة وحدة نحو الغرب، أو مسافة وحدة نحو الجنوب مع قفزة اعتباطية نحو الشرق.",
+   "id": "mcs-6-3-4-southeast-robot-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "الادعاء",
+   "kicker_en": "The claim",
+   "title": "سيتوقّف في المبدأ",
+   "title_en": "It stops at the origin",
+   "duration": 22,
+   "items": [
+    "الادعاء: يتوقّف عاجلًا أو آجلًا",
+    "يبدو بديهيًّا",
+    "لكنه مختلف عن الانتهاء المعتاد"
+   ],
+   "narration": "الادعاء أن الروبوت سيتوقف في المبدأ عاجلًا أو آجلًا. وقد يبدو الادعاء بديهيًا، لكنه في الحقيقة ذو طابع مختلف عن الانتهاء المبني على متغيرات ذات قيم صحيحة غير سالبة.",
+   "id": "mcs-6-3-4-southeast-robot-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "لماذا لا يكفي العدّ",
+   "kicker_en": "Why counting fails",
+   "title": "لا حدّ أعلى للوقت",
+   "title_en": "No upper bound",
+   "duration": 24,
+   "items": [
+    "من (0,1) لا حدّ أعلى للخطوات",
+    "لأنه يستطيع القفز بعيدًا شرقًا",
+    "فالمبرهنة السابقة لا تنطبق"
+   ],
+   "narration": "حتى ونحن نعلم أن الروبوت في موضع معين، لا سبيل إلى تحديد حد أعلى للوقت الذي يستغرقه حتى يتوقف. فهو يستطيع أن يؤجل توقفه ما شاء بأن يجعل خطوته التالية إلى نقطة نائية في أقصى الشرق. وهذا يستبعد البرهان بالمبرهنة السابقة، ويحتاج إلى الترتيب الجيد على الزوجين معًا.",
+   "id": "mcs-6-3-4-southeast-robot-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "الترتيب على الزوجين",
+   "title_en": "Order on pairs",
+   "duration": 16,
+   "items": [
+    "القيم هنا أزواج لا أعداد",
+    "والترتيب الجيّد يمتد إلى الأزواج",
+    "فيتوقّف الروبوت"
+   ],
+   "narration": "خلاصة: حين تكون القيم أزواجًا لا أعدادًا، يمتد الترتيب الجيد إلى الأزواج بترتيب معجمي، فيصير البرهان ممكنًا. وهذه هي الفائدة العملية للتعميم على المجموعات المرتبة جيدًا.",
+   "id": "mcs-6-3-4-southeast-robot-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-a-southeast-jumping-robot.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

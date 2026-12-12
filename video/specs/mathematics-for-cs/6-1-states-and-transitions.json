@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-1-states-and-transitions",
+ "book": "mathematics-for-cs",
+ "title": "States and Transitions (الحالات والانتقالات)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.1 · الفصل 6",
+   "title": "الحالات والانتقالات",
+   "title_en": "States and Transitions",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "duration": 22,
+   "items": [
+    "علاقة ثنائية على مجموعة",
+    "عناصرها حالات",
+    "والعلاقة علاقة انتقال"
+   ],
+   "narration": "رسميًا، آلة الحالة ليست أكثر من علاقة ثنائية على مجموعة، غير أن عناصر المجموعة تسمى حالات، والعلاقة تسمى علاقة الانتقال، والسهم في الرسم البياني يسمى انتقالًا. وتأتي الآلة مزودة بحالة بداية معينة.",
+   "id": "mcs-6-1-states-and-transitions-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "العدّاد المحدود",
+   "title_en": "The bounded counter",
+   "duration": 24,
+   "items": [
+    "يعدّ من ٠ إلى ٩٩",
+    "ثم يفيض عند ١٠٠",
+    "وحالة الفيض تعيد نفسها"
+   ],
+   "narration": "مثال بسيط عدّاد محدود يعد من صفر إلى تسعة وتسعين ثم يفيض عند مئة. ترسم الحالات دوائر والانتقالات أسهمًا، وتشار حالة البداية بدائرة مزدوجة. وفي حالة الفيض حلقة تعيدها إلى نفسها، فلا تخرج منها أبدًا.",
+   "id": "mcs-6-1-states-and-transitions-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "القراءة الدقيقة",
+   "kicker_en": "Reading the diagram",
+   "title": "ثلاثة أسطر",
+   "title_en": "Three lines",
+   "duration": 22,
+   "items": [
+    "الحالات: الأعداد مع حالة الفيض",
+    "حالة البداية: ٠",
+    "الانتقالات: من n إلى n+1، ومن ٩٩ إلى الفيض"
+   ],
+   "narration": "وما يقوله الرسم بدقة ثلاثة أسطر: مجموعة الحالات، وحالة البداية، ومجموعة الانتقالات. وبهذا تكتمل آلة الحالة: لا شيء آخر يحتاج إليه التعريف، وكل ما يأتي بعده تحليل لسلوك هذه الآلة.",
+   "id": "mcs-6-1-states-and-transitions-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "حالات وأسهم",
+   "title_en": "States and arrows",
+   "duration": 16,
+   "items": [
+    "آلة الحالة: مجموعة وعلاقة",
+    "وحالة بداية",
+    "وكل برنامج عملية متتابعة الخطوات"
+   ],
+   "narration": "خلاصة: آلة الحالة مجموعة حالات وعلاقة انتقال وحالة بداية. وكل برنامج يمكن أن يقرأ على هذا النحو، وهذا ما يجعل هذا النموذج مفيدًا في علوم الحاسوب.",
+   "id": "mcs-6-1-states-and-transitions-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-states-and-transitions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

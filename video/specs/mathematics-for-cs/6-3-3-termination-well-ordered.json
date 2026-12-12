@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/6-3-3-termination-well-ordered",
+ "book": "mathematics-for-cs",
+ "title": "Termination with Well Ordered Sets (الانتهاء بالمجموعات المرتّبة جيّدًا)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 6.3.3 · الفصل 6",
+   "title": "الانتهاء والترتيب الجيّد",
+   "title_en": "Termination and Well Ordering",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 20,
+   "items": [
+    "تعميم مباشر للمبرهنة السابقة",
+    "المتغيّر يأخذ قيمه في مجموعة مرتّبة جيّدًا",
+    "فكل تنفيذ ينتهي"
+   ],
+   "narration": "تتعمم مبرهنة الانتهاء تعممًا مباشرًا على المتغيرات المشتقة التي تأخذ قيمها في مجموعة مرتبة جيدًا. فإذا وجد متغير مشتق متناقص تمامًا مداه مجموعة مرتبة جيدًا، فإن كل تنفيذ ينتهي.",
+   "id": "mcs-6-3-3-termination-well-ordered-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "لا سلسلة تنازلية لا نهائية",
+   "title_en": "No infinite descent",
+   "duration": 22,
+   "items": [
+    "الترتيب الجيّد يعني: لا متتالية تنازلية لا نهائية",
+    "والتناقص الصارم يمنع التكرار",
+    "فالتنفيذ لا بدّ أن يتوقف"
+   ],
+   "narration": "تتبع المبرهنة مباشرة من الملاحظة القائلة إن مجموعة من الأعداد مرتبة جيدًا إذا وفقط إذا لم تكن فيها متتاليات تنازلية لا نهائية. فالتناقص الصارم فوق مجموعة كهذه يمنع الاستمرار، ومن ثم يتوقف التنفيذ.",
+   "id": "mcs-6-3-3-termination-well-ordered-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "تنبيه",
+   "kicker_en": "A warning",
+   "title": "غير صارم لا يكفي",
+   "title_en": "Non-strict is not enough",
+   "duration": 22,
+   "items": [
+    "تناقص غير صارم لا يضمن الانتهاء",
+    "لأن التنفيذ قد يمضي في حالات ثابتة القيمة",
+    "فاطلب الصرامة"
+   ],
+   "narration": "ولاحظ أن وجود متغير مشتق متناقص تناقصًا غير صارم لا يضمن أن كل تنفيذ ينتهي. فمن الممكن أن يمضي تنفيذ لا نهائي في حالات يبقى فيها المتغير ثابتًا لا يتغير. ولهذا نطلب التناقص الصارم.",
+   "id": "mcs-6-3-3-termination-well-ordered-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "تناقص صارم فوق مرتّب",
+   "title_en": "Strict descent",
+   "duration": 16,
+   "items": [
+    "المجموعة المرتّبة جيّدًا لا تسمح بتنازل لا نهائي",
+    "والتناقص يجب أن يكون صارمًا",
+    "حينها الانتهاء مضمون"
+   ],
+   "narration": "خلاصة: إذا وجدت متغيرًا مشتقًا يتناقص تناقصًا صارمًا وقيمه في مجموعة مرتبة جيدًا، فالانتهاء مضمون. وهذه هي الأداة القياسية لإثبات أن خوارزمية تتوقف.",
+   "id": "mcs-6-3-3-termination-well-ordered-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch06-state-machines--sec-termination-with-well-ordered-sets.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
