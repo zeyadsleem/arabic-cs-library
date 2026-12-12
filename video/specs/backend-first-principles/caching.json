@@ -1,0 +1,232 @@
+{
+ "id": "backend-first-principles/caching",
+ "book": "backend-first-principles",
+ "title": "التخزين المؤقت: لماذا يقوم عليه الأداء (ما يُحفظ، وكيف يُختار)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter thirteen · Caching (الفصل الثالث عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/caching--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent. The three example scenes were split into two cards each after voicing, at the sentence pauses in the clips; the words are unchanged."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-caching-p01",
+   "title": "التخزين المؤقت",
+   "title_en": "Caching",
+   "title_px": 88,
+   "stats": [
+    {
+     "value": "3",
+     "label": "أمثلة من الواقع"
+    },
+    {
+     "value": "2",
+     "label": "سببان للجوء إليه"
+    },
+    {
+     "value": "1",
+     "label": "فكرة واحدة تجمعها"
+    }
+   ],
+   "reveal_at": 2.4,
+   "duration": 17.69,
+   "narration": "التخزين المؤقت ليس تقنية واحدة، بل فكرة تتكرر في كل نظام كبير. وهذا الدرس عن الفكرة نفسها: لماذا يلجأ إليها المهندسون، وكيف يختارون ما يُحفظ، وأين يعيش ذلك المحفوظ."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-p02",
+   "kicker": "المبدأ في سطر واحد",
+   "kicker_en": "The principle in one line",
+   "title": "المبدأ في سطر واحد",
+   "title_en": "The principle in one line",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "احتفظ بجزء من بياناتك، لا بها كلها",
+    "في مكان يُقرأ أسرع وأرخص",
+    "فتصل إليه في زمن أقل من زمن المصدر"
+   ],
+   "reveal_at": 2.2,
+   "duration": 23.28,
+   "narration": "التخزين المؤقت في جملة واحدة: طريقة لتقليل الوقت والجهد اللازمين لإنجاز عمل ما. وتحت الجملة تعريف أدقّ: احتفظ بجزء من بياناتك، لا بها كلها، في مكان يُقرأ أسرع وأرخص، فتصل إليه في زمن أقل من زمن المصدر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-p03",
+   "kicker": "كيف يُختار الجزء",
+   "kicker_en": "How the part is chosen",
+   "title": "كيف يُختار الجزء",
+   "title_en": "How the part is chosen",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "بكثافة استخدامه",
+    "وباحتمال أن يُطلب مرة أخرى",
+    "وبكلفة إعادة حسابه",
+    "فالعمل المتكرر هو أصل الحاجة إليه"
+   ],
+   "reveal_at": 2.2,
+   "duration": 31.48,
+   "narration": "والجزء الذي تحتفظ به لا يُختار عشوائيًا: يُختار بكثافة استخدامه، وباحتمال أن يُطلب مرة أخرى، وبكلفة إعادة حسابه. وهذا سبب وجود التخزين المؤقت أصلًا: كل تطبيق يطارد أزمنة استجابة صغيرة يجد نفسه أمام عمل متكرر، إمّا حساب ثقيل وإمّا نقل بيانات ضخمة، فيضع نتيجته قريبة من الطالب."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-p04",
+   "kicker": "محرّك البحث",
+   "kicker_en": "The search engine",
+   "title": "محرّك البحث",
+   "title_en": "The search engine",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "زحف وفهرسة وترتيب لمليارات الصفحات",
+    "وأسئلة تتكرر ملايين المرات يوميًا"
+   ],
+   "reveal_at": 2.2,
+   "duration": 18.0,
+   "narration": "في محرّك البحث يمرّ السؤال بسلسلة ثقيلة: زحف وفهرسة وترتيب لمليارات الصفحات. وأسئلة مثل حالة الطقس في مدينة معيّنة تُسأل ملايين المرات يوميًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-p05",
+   "kicker": "الإصابة والغياب",
+   "kicker_en": "A hit and a miss",
+   "title": "الإصابة والغياب",
+   "title_en": "A hit and a miss",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "النتائج تُحفظ في نظام موزّع في الذاكرة",
+    "فإن وُجدت فهي إصابة وتُعاد فورًا",
+    "وإن غابت مرّ السؤال بالمسار الكامل ثم حُفظت"
+   ],
+   "reveal_at": 2.2,
+   "duration": 22.43,
+   "narration": "فما يحدث أن النتائج تُخزَّن في نظام موزّع في الذاكرة، وعند وصول سؤال جديد يُنظر أولًا: هل نتيجته موجودة؟ إن وُجدت فهي إصابة في الذاكرة المؤقتة وتُعاد فورًا، وإن غابت مرّ السؤال بالمسار الكامل ثم حُفظت نتيجته."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-p06",
+   "kicker": "منصّة البثّ",
+   "kicker_en": "The streaming platform",
+   "title": "منصّة البثّ",
+   "title_en": "The streaming platform",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "نسخ متعددة الجودة لكل فيلم",
+    "تيرابايتات لا تُرسل من مركز واحد"
+   ],
+   "reveal_at": 2.2,
+   "duration": 15.12,
+   "narration": "في منصّة البثّ يحتفظ الفيلم الواحد بنسخ متعددة الجودة، وهذه النسخ وحدها تيرابايتات، ولا يمكن إرسالها كلها من مركز واحد إلى العالم."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-p07",
+   "kicker": "شبكة التوصيل",
+   "kicker_en": "The delivery network",
+   "title": "شبكة التوصيل",
+   "title_en": "The delivery network",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "خوادم أصلية تحتفظ بالنسخ الكاملة",
+    "ومواقع حافّة قريبة من المشاهد",
+    "وما يُنسخ إلى الحافّة جزء لا كل"
+   ],
+   "reveal_at": 2.2,
+   "duration": 23.15,
+   "narration": "فالحلّ شبكة توصيل المحتوى: خوادم أصلية تحتفظ بالنسخ الكاملة، ثم مواقع حافّة موزّعة جغرافيًا تُختار بحسب قربها من المستخدم. ولاحظ أن ما يُنسخ إلى الحافّة جزء لا كل، واختيار هذا الجزء عمل حسابي بذاته."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-p08",
+   "kicker": "المنصّات الاجتماعية",
+   "kicker_en": "Social platforms",
+   "title": "المنصّات الاجتماعية",
+   "title_en": "Social platforms",
+   "title_px": 76,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "الرائج حساب ثقيل على ملايين المنشورات",
+    "ولو تكرر مع كل زيارة لسقطت الخوادم"
+   ],
+   "reveal_at": 2.2,
+   "duration": 16.83,
+   "narration": "في المنصّات الاجتماعية تُستخرج المواضيع الرائجة من تحليل ملايين المنشورات في الوقت الحقيقي، ولو جرى هذا التحليل عند كل زيارة لصفحة الرائج لسقطت الخوادم في دقائق."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-caching-p09",
+   "kicker": "كل بضع دقائق",
+   "kicker_en": "Every few minutes",
+   "title": "كل بضع دقائق",
+   "title_en": "Every few minutes",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "الرائج يبقى ساعة أو يومًا",
+    "فيُحفظ في مخزن مفتاح وقيمة في الذاكرة",
+    "ثم يُقرأ منه لكل زائر"
+   ],
+   "reveal_at": 2.2,
+   "duration": 17.16,
+   "narration": "لكن الرائج لا يتغيّر كل ثانية، فقد يبقى ساعة أو يومًا، فيُعاد حسابه كل بضع دقائق، وتُحفظ النتيجة في مخزن مفتاح وقيمة في الذاكرة، ثم تُقرأ من هناك لكل زائر."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-caching-p10",
+   "title": "ما يبقى",
+   "title_en": "What is left",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "حساب ثقيل لا يجب أن يتكرر مع كل طلب",
+    "وبيانات كثيرة لا تُنقل لكل مستخدم من بعيد",
+    "والذاكرة أغلى من القرص وأصغر منه"
+   ],
+   "reveal_at": 2.2,
+   "duration": 23.84,
+   "narration": "فما يبقى من هذا الدرس ثلاثة: أن التخزين المؤقت جواب على حساب ثقيل لا يجب أن يتكرر مع كل طلب، وعلى بيانات كثيرة لا يجب أن تُنقل إلى كل مستخدم من مكان بعيد، وأن الذاكرة أغلى من القرص وأصغر منه، فلا يصحّ وضع كل شيء فيها."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-caching-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أين يعيش التخزين المؤقت",
+   "title_px": 84,
+   "byline": "القسم التالي: DNS والـCDN والمتصفح ونظام التشغيل",
+   "url": "/book/backend-first-principles/caching/where-caches-live/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 8.06,
+   "narration": "ويبقى سؤال واحد: أين يعيش هذا التخزين المؤقت فعلًا؟"
+  }
+ ]
+}
