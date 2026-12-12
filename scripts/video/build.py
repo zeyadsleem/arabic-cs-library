@@ -195,6 +195,27 @@ def check_clips(spec, audio_dir):
 GATE_NAMES = ("render", "media", "audio", "cuts", "poster", "captions")
 
 
+def assert_mux_outputs(video_path, poster_path):
+    """A mux that produced a video without its poster did not finish.
+
+    The audio raise runs after the picture is finished, so an interrupted mux
+    leaves an mp4 that looks complete, a partial `<video>.raise.mp4` beside it and
+    no poster. Left alone, the next stage reuses the truncated mp4 and the build
+    reports a missing poster somewhere far from the cause. Fail here, where the
+    recovery is one command: delete both files and re-run the mux, since the
+    segments are already built and the resume cache will not redo them.
+    """
+    if os.path.exists(poster_path):
+        return
+    leftover = video_path + ".raise.mp4"
+    files = f"{video_path} {leftover}" if os.path.exists(leftover) else video_path
+    raise SystemExit(
+        f"mux produced no poster for {video_path}: the run stopped before the "
+        f"audio raise finished, so that mp4 is not a finished video."
+        + (f" The partial raise is still there ({leftover})." if os.path.exists(leftover) else "")
+        + f"\n  rm {files}\n  then --stage mux --resume  (the segments are already built)")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -319,6 +340,16 @@ def main(argv=None):
     poster_cfg = spec.get("poster") or {}
     poster_index = poster_cfg.get("scene", 0)
     poster_path = os.path.join(out_dir, "poster.jpg")
+    # A leftover raise file means an earlier mux died in the audio raise. The mp4
+    # beside it looks complete and is not, so refuse to resume from it and say
+    # what to delete. Twice now this cost a rebuild that started by debugging a
+    # missing poster somewhere else.
+    leftover_raise = video_path + ".raise.mp4"
+    if os.path.exists(leftover_raise):
+        raise SystemExit(
+            f"{leftover_raise} is a partial audio raise from an interrupted mux.\n"
+            f"  rm {video_path} {leftover_raise}\n"
+            f"  then --stage mux --resume  (the segments are already built)")
     vtt_path = os.path.join(out_dir, f"{stem}.ar.vtt")
     srt_path = os.path.join(out_dir, f"{stem}.ar.srt")
 
@@ -345,6 +376,10 @@ def main(argv=None):
                        crf=args.crf, audio_kbps=args.audio_kbps, true_peak=args.true_peak)
         # The uploader wants the poster beside the video, not buried in work/.
         shutil.copyfile(os.path.join(work, "poster.jpg"), poster_path)
+
+    # A mux that stops during the audio raise leaves a complete-looking mp4 and
+    # no poster; say so here rather than letting a later gate find it.
+    assert_mux_outputs(video_path, poster_path)
 
     paragraphs, cursor = [], 0.0
     for scene, dur in zip(scene_list, durations):

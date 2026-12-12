@@ -98,7 +98,13 @@ cache will not redo them.
     $ rm <out>/<lesson>.mp4 <out>/<lesson>.raise.mp4
     $ python3 scripts/video/build.py --spec ... --out ... --stage mux --resume
 
-Reported by the worker that built /book/mit-6100l/lecture-05/index/, 2026-12-12.
+The mux stage now refuses this state instead of leaving it to a gate: a leftover
+`<video>.raise.mp4` stops the run before it reuses anything, and a mux that ends
+without a poster fails at the mux. Both messages print the two files to delete
+and the command to re-run.
+
+Reported twice by the worker that built /book/mit-6100l/lecture-05 and
+lecture-06, 2026-12-12.
 
 ## hono/guides, one caption cue sits about a second early at 15.1 chars/second
 
