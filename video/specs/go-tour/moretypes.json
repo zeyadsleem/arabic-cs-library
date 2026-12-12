@@ -1,0 +1,233 @@
+{
+ "id": "go-tour/moretypes--index",
+ "book": "go-tour",
+ "title": "More types: structs, slices, and maps (مزيد من الأنواع)",
+ "head_left": "A Tour of Go (جولة Go التفاعلية)",
+ "head_right": "Chapter 4 · Structs and slices (الفصل الرابع · البنى والشرائح)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "provenance": {
+  "page": "src/lib/tour/translations/moretypes.json",
+  "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "id": "go-tour-moretypes-p01",
+   "template": "title",
+   "eyebrow": "الوحدة الرابعة في الجولة",
+   "eyebrow_en": "The tour's fourth module",
+   "title": "مزيد من الأنواع",
+   "title_en": "More types",
+   "title_px": 104,
+   "byline": "سبعة وعشرون درسًا · أطول وحدات الجولة",
+   "lede": "من المؤشرات إلى البنى والمصفوفات والشرائح والخرائط، ثم الدوال كقيم وإغلاقاتها.",
+   "stats": [
+    {
+     "value": "27",
+     "label": "درسًا في الوحدة"
+    },
+    {
+     "value": "struct",
+     "label": "البنية تجمع الحقول"
+    },
+    {
+     "value": "slice",
+     "label": "الشريحة نافذة على مصفوفة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 15.6,
+   "narration": "الوحدة الرابعة: مزيد من الأنواع. من المؤشرات إلى البنى والشرائح والخرائط، ثم الدوال كقيم وإغلاقاتها. سبعة وعشرون درسًا، وهي أطول وحدات الجولة."
+  },
+  {
+   "id": "go-tour-moretypes-p02",
+   "template": "section",
+   "kicker": "الدرس الأول · المؤشرات",
+   "kicker_en": "Lesson 1 · Pointers",
+   "title": "المؤشر يحمل عنوانًا",
+   "title_en": "A pointer holds an address",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "المؤشر يحمل عنوان متغير في الذاكرة (&x)",
+    "والنجمة أمام المؤشر تعيد القيمة عند العنوان (*p)",
+    "والنوع *T مؤشر إلى قيمة من النوع T"
+   ],
+   "reveal_at": "auto",
+   "duration": 15.6,
+   "narration": "المؤشر يحمل عنوان متغير في الذاكرة، ويمكن الوصول إلى القيمة عند ذلك العنوان من خلاله. ونوع المؤشر يُكتب بنجمة قبل اسم النوع."
+  },
+  {
+   "id": "go-tour-moretypes-p03",
+   "template": "section",
+   "kicker": "الدرس الثاني · البنى",
+   "kicker_en": "Lesson 2 · Structs",
+   "title": "البنية تجمع حقولًا",
+   "title_en": "A struct groups fields",
+   "title_px": 92,
+   "code": "package main\n\nimport \"fmt\"\n\ntype Vertex struct {\n\tX int\n\tY int\n}\n\nfunc main() {\n\tfmt.Println(Vertex{1, 2})\n}",
+   "code_caption": "من الصفحة: بنية بحقلين وقيمة حرفية بترتيب الحقول",
+   "reveal_at": "auto",
+   "duration": 14.3,
+   "narration": "هذه بنية بحقلين، وقيمتها الحرفية تُكتب بترتيب الحقول. والحقول تُقرأ وتُكتب بالنقطة، والمؤشر إلى بنية يصل إلى حقوله بالنقطة نفسها."
+  },
+  {
+   "id": "go-tour-moretypes-p04",
+   "template": "section",
+   "kicker": "الدرس الثاني · الحقول",
+   "kicker_en": "Lesson 2 · Fields",
+   "title": "الحقول والقيم الحرفية",
+   "title_en": "Fields and literals",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "الحقول تُقرأ وتُكتب بالنقطة: v.X = 4",
+    "والمؤشر إلى بنية يصل إلى حقوله بالنقطة نفسها",
+    "والقيم الحرفية إما بترتيب الحقول أو بأسمائها",
+    "ويمكن أخذ عنوان قيمة حرفية مباشرة"
+   ],
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "narration": "الحقول تُقرأ وتُكتب بالنقطة، والمؤشر إلى بنية يصل إلى حقوله بالنقطة نفسها. والقيم الحرفية تكتب بترتيب الحقول أو بأسمائها، ويمكن أخذ عنوان قيمة حرفية مباشرة."
+  },
+  {
+   "id": "go-tour-moretypes-p05",
+   "template": "section",
+   "kicker": "الدرس الثالث · الشرائح",
+   "kicker_en": "Lesson 3 · Slices",
+   "title": "الشريحة لا تنسخ",
+   "title_en": "A slice does not copy",
+   "title_px": 92,
+   "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tprimes := [6]int{2, 3, 5, 7, 11, 13}\n\n\tvar s []int = primes[1:4]\n\tfmt.Println(s)\n}",
+   "code_caption": "من الصفحة: شريحة تأخذ العناصر من واحد إلى أربعة",
+   "reveal_at": "auto",
+   "duration": 18.2,
+   "narration": "المصفوفة هنا ستة أعداد أولية، والشريحة تأخذ منها العناصر من واحد إلى أربعة. الشريحة لا تنسخ، بل تشير إلى المصفوفة، فما تغيّره فيها يظهر في الأصل."
+  },
+  {
+   "id": "go-tour-moretypes-p06",
+   "template": "section",
+   "kicker": "الدرس الثالث · عمليات الشرائح",
+   "kicker_en": "Lesson 3 · Working with slices",
+   "title": "الطول والسعة والقيمة المعدومة",
+   "title_en": "Length, capacity and the nil slice",
+   "title_px": 84,
+   "item_px": 31,
+   "item_pad": 12,
+   "items": [
+    "القيم الحرفية للشرائح كالمصفوفة لكن بلا طول",
+    "الحدود الافتراضية: صفر للبداية والطول للنهاية",
+    "الطول عدد العناصر، والسعة من البداية إلى نهاية المصفوفة",
+    "الشريحة المعدومة هي nil، وتُنشأ بـ make",
+    "والإلحاق بـ append قد ينقل الشريحة إلى مصفوفة أكبر"
+   ],
+   "reveal_at": "auto",
+   "duration": 18.2,
+   "narration": "وللشرائح قيم حرفية بلا طول، وحدود افتراضية، وطول وسعة. والقيمة المعدومة فيها nil، وتُنشأ بـ make، ويُضاف إليها بـ append الذي قد ينقلها إلى مصفوفة أكبر."
+  },
+  {
+   "id": "go-tour-moretypes-p07",
+   "template": "section",
+   "kicker": "الدرس الرابع · range",
+   "kicker_en": "Lesson 4 · range",
+   "title": "الفهرس والقيمة في كل دورة",
+   "title_en": "Index and value on each pass",
+   "title_px": 88,
+   "code": "package main\n\nimport \"fmt\"\n\nvar pow = []int{1, 2, 4, 8, 16, 32, 64, 128}\n\nfunc main() {\n\tfor i, v := range pow {\n\t\tfmt.Printf(\"2**%d = %d\\n\", i, v)\n\t}\n}",
+   "code_caption": "من الصفحة: range تطبع قوى الاثنين مع أسها",
+   "reveal_at": "auto",
+   "duration": 13.7,
+   "narration": "وrange تمرّ على الشريحة بفهرس وقيمة في كل دورة، وتتوقف عند نهاية الطول. هنا تطبع قوى الاثنين مع أسها."
+  },
+  {
+   "id": "go-tour-moretypes-p08",
+   "template": "section",
+   "kicker": "الدرس الخامس · الخرائط",
+   "kicker_en": "Lesson 5 · Maps",
+   "title": "مفتاح وقيمة",
+   "title_en": "A key and a value",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "الخريطة تربط مفتاحًا بقيمة، وتُنشأ بـ make",
+    "القراءة والكتابة بالقوسين المربعين، والحذف بـ delete",
+    "والقراءة بصيغتين تكشف هل المفتاح موجود",
+    "والقيم الحرفية للخرائط تُكتب كما في الشرائح"
+   ],
+   "reveal_at": "auto",
+   "duration": 15.6,
+   "narration": "والخريطة تربط مفتاحًا بقيمة، وتُنشأ بـ make، وتُقرأ وتُكتب بالقوسين المربعين، ويُحذف منها بـ delete. والقراءة بصيغتين تخبرك هل المفتاح موجود أصلًا."
+  },
+  {
+   "id": "go-tour-moretypes-p09",
+   "template": "section",
+   "kicker": "الدرس السادس · الدوال",
+   "kicker_en": "Lesson 6 · Functions as values",
+   "title": "الدوال قيم وإغلاقات",
+   "title_en": "Function values and closures",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "الدوال قيم: تُسند إلى متغير وتُمرَّر كوسيط",
+    "والدالة التي تحتفظ بمتغير خارجي إغلاق",
+    "وكل إغلاق يحتفظ بنسخته من المتغير"
+   ],
+   "reveal_at": "auto",
+   "duration": 16.9,
+   "narration": "وأخيرًا الدوال قيم: تُسند إلى متغير، وتُمرَّر كوسيط، وتُرجع من دالة. والدالة التي تحتفظ بمتغير خارجي إغلاق، وكل إغلاق يحتفظ بنسخته من ذلك المتغير."
+  },
+  {
+   "id": "go-tour-moretypes-p10",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "خمس أدوات",
+   "title_en": "Five tools",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "المؤشر يصل إلى القيمة عند عنوانها",
+    "البنية تجمع حقولًا بأسماء",
+    "الشريحة نافذة على مصفوفة، لا نسخة منها",
+    "الخريطة تربط مفتاحًا بقيمة",
+    "والدوال قيم، وإغلاقاتها تحفظ حالتها"
+   ],
+   "note": "بقية الوحدة: تمارين الشرائح والخرائط، وتمرين إغلاق فيبوناتشي.",
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "narration": "خمس أدوات: المؤشر يصل إلى القيمة عند عنوانها، والبنية تجمع الحقول، والشريحة نافذة على مصفوفة لا نسخة منها، والخريطة تربط مفتاحًا بقيمة، والدوال قيم وإغلاقات."
+  },
+  {
+   "id": "go-tour-moretypes-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الطرق والواجهات",
+   "title_en": "Methods and interfaces",
+   "title_px": 100,
+   "byline": "الوحدة الخامسة · الطرق والواجهات",
+   "url": "/book/go-tour/methods/index/",
+   "note": "A Tour of Go — The Go Authors (BSD-3-Clause)",
+   "reveal_at": "auto",
+   "duration": 13.7,
+   "narration": "بهذا تنتهي الوحدة الرابعة. في التالية ننتقل إلى الطرق والواجهات: كيف تُضاف الدوال إلى الأنواع، وكيف تُحقَّق الواجهات ضمنيًا."
+  }
+ ]
+}

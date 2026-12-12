@@ -243,6 +243,26 @@
       "added": "2026-12-12",
       "sha256": "686b0816a6eb5a2aa1aa9fb8d944a9626848c5bc380784864644385ae785b7b4"
     },
+    "/book/go-tour/flowcontrol/index/": {
+      "label": "الفيديو الأول · تعليمات التحكم في التدفق",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-tour--flowcontrol--index.mp4",
+      "poster": "/media/go-tour/flowcontrol--index-poster.jpg",
+      "captions": "/media/go-tour/flowcontrol--index.ar.vtt",
+      "duration": "2:39",
+      "bytes": 4506212,
+      "sha256": "a63aea324857b50a319b5a7eab6922e389cc4cb1c5c86fa856b25073c635dce4",
+      "added": "2026-12-12"
+    },
+    "/book/go-tour/moretypes/index/": {
+      "label": "الفيديو الأول · مزيد من الأنواع",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-tour--moretypes--index.mp4",
+      "poster": "/media/go-tour/moretypes--index-poster.jpg",
+      "captions": "/media/go-tour/moretypes--index.ar.vtt",
+      "duration": "2:37",
+      "bytes": 4337364,
+      "sha256": "87044905db364a2f9d323ecf1ce9125621c51d969f32ca9fbba22889cec09ab9",
+      "added": "2026-12-12"
+    },
     "/book/go-tour/welcome/index/": {
       "label": "الفيديو الأول · مرحبًا، أيها العالم",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-tour--welcome--index.mp4",
@@ -280,6 +300,16 @@
       "duration": "4:32",
       "bytes": 9360311,
       "sha256": "d7d742c43ce17909e40b439e4a66e0f47925d35b117de12ee5f61fb26a144f51",
+      "added": "2026-12-12"
+    },
+    "/book/hono/middleware-builtin/index/": {
+      "label": "الفيديو الأول · البرمجية الوسيطة: Basic Auth",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--middleware-builtin--index.mp4",
+      "poster": "/media/hono/middleware-builtin--index-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--index.ar.vtt",
+      "duration": "2:38",
+      "bytes": 4167502,
+      "sha256": "d836b5a5e33bdcc6431cfae903b3dfe4dcc1636ac3f6a60c26326ec525bb7f0f",
       "added": "2026-12-12"
     },
     "/book/how-to-write-go-code/code-organization/index/": {
@@ -332,6 +362,16 @@
       "sha256": "c5636e643e9e97ef95d61ccb6dcc9409be548235c14514f586d55670f0585de2",
       "added": "2026-12-12"
     },
+    "/book/kinney/enterprise-ui/monoliths-microfrontends-and-monorepos/": {
+      "label": "الفيديو الأول · الأنظمة الأحادية والواجهات المصغّرة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--enterprise-ui--monoliths-microfrontends-and-monorepos.mp4",
+      "poster": "/media/kinney/enterprise-ui--monoliths-microfrontends-and-monorepos-poster.jpg",
+      "captions": "/media/kinney/enterprise-ui--monoliths-microfrontends-and-monorepos.ar.vtt",
+      "duration": "3:03",
+      "bytes": 4481025,
+      "sha256": "56729b6e5bfd293257268f1339ff0d1f3b34ba039b1c82d87c11266bb7d2f1f9",
+      "added": "2026-12-12"
+    },
     "/book/learn-ocaml/working-environment/index/": {
       "label": "الفيديو الأول · بيئة العمل: الأدوات وأول برنامج",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/learn-ocaml--working-environment--index.mp4",
@@ -381,6 +421,26 @@
       "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
       "bytes": 7986728,
       "sha256": "39f62dc03030feed2d8be682126f74096e6ac1828d9e2f8ba549aac7b0d8409e",
+      "added": "2026-12-12"
+    },
+    "/book/mit-6100l/lecture-03/index/": {
+      "label": "الفيديو الثالث · التكرار",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mit-6100l--lecture-03--index.mp4",
+      "poster": "/media/mit-6100l/lecture-03--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-03--index.ar.vtt",
+      "duration": "2:38",
+      "bytes": 4190245,
+      "sha256": "d26de29554086130444efcc8c9fc49543a9829e1123863db43a2a3c0ecc7081a",
+      "added": "2026-12-12"
+    },
+    "/book/mit-6100l/lecture-04/index/": {
+      "label": "الفيديو الرابع · الحلقات والتخمين",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mit-6100l--lecture-04--index.mp4",
+      "poster": "/media/mit-6100l/lecture-04--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-04--index.ar.vtt",
+      "duration": "2:40",
+      "bytes": 4522398,
+      "sha256": "0274ca2f739981f38b52441a487b281e9f66d18e2f25952e89726e4343deb36d",
       "added": "2026-12-12"
     },
     "/book/mooc/part-1/1-getting-started/": {

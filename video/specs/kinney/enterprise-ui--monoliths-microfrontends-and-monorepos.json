@@ -1,0 +1,232 @@
+{
+ "id": "kinney/enterprise-ui--monoliths-microfrontends-and-monorepos",
+ "book": "kinney",
+ "title": "Enterprise UI (ثلاث حجج، لا واحدة)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "id": "kinney-enterprise-ui-p01",
+   "template": "title",
+   "eyebrow": "واجهات المؤسسات",
+   "eyebrow_en": "Enterprise UI",
+   "title": "ثلاث حجج، لا واحدة",
+   "title_en": "Three arguments, not one",
+   "title_px": 104,
+   "byline": "Steve Kinney · الدورة الرابعة في هذا الكتاب",
+   "lede": "لماذا يُخلط بين النظام الأحادي والواجهة المصغّرة، وكيف نفصل المحاور.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "محاور يخلط الناس بينها"
+    },
+    {
+     "value": "5",
+     "label": "أنواع للتركيب"
+    },
+    {
+     "value": "1",
+     "label": "توصية افتراضية"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "هذه ليست حجة واحدة، بل ثلاث حجج يظل الناس يحشرونها في الخندق نفسه. وهذا الدرس يفصلها، لأن نصف الجدل يتوقّف عن الغموض متى فُصلت."
+  },
+  {
+   "id": "kinney-enterprise-ui-p02",
+   "template": "section",
+   "kicker": "الخلط",
+   "kicker_en": "The confusion",
+   "title": "حجتان في خندق واحد",
+   "title_en": "Two arguments in one trench",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "النظام الأحادي مقابل الواجهة المصغّرة: كيف يُركَّب المنتج",
+    "المستودع الأحادي مقابل تعدّد المستودعات: أين تعيش الشيفرة",
+    "والاثنان ليسا نقيضين"
+   ],
+   "reveal_at": "auto",
+   "narration": "الأولى: النظام الأحادي مقابل الواجهة المصغّرة، ومسألتها كيف يُركَّب المنتج. الثانية: المستودع الأحادي مقابل تعدّد المستودعات، ومسألتها أين تعيش الشيفرة. وهما ليستا نقيضين."
+  },
+  {
+   "id": "kinney-enterprise-ui-p03",
+   "template": "section",
+   "kicker": "المحاور",
+   "kicker_en": "The axes",
+   "title": "ثلاثة محاور",
+   "title_en": "Three axes",
+   "title_px": 104,
+   "item_px": 40,
+   "item_pad": 26,
+   "items": [
+    "معمارية وقت التشغيل",
+    "طوبولوجيا المستودعات",
+    "طوبولوجيا النشر"
+   ],
+   "reveal_at": "auto",
+   "narration": "وبينهما ثلاثة محاور يخلط الناس بينها: معمارية وقت التشغيل، وطوبولوجيا المستودعات، وطوبولوجيا النشر. والنشر إمّا وحدة واحدة، أو وحدات تُنشر معًا، أو وحدات مستقلة حقًا."
+  },
+  {
+   "id": "kinney-enterprise-ui-p04",
+   "template": "section",
+   "kicker": "الأنظمة الأحادية",
+   "kicker_en": "Monoliths",
+   "title": "ليس فشلًا أخلاقيًا",
+   "title_en": "Not a moral failure",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "العدو كرة الطين الكبيرة، لا النظام الأحادي",
+    "حدود واهنة واقتران ينتشر كالعفن",
+    "والمطلوب: نظام أحادي معياري"
+   ],
+   "reveal_at": "auto",
+   "narration": "والنظام الأحادي ليس فشلًا أخلاقيًا. العدو الحقيقي كرة الطين الكبيرة: شيفرة واحدة بحدود واهنة واقتران ينتشر كالعفن. والنسخة المطلوبة نظام أحادي معياري: تطبيق واحد، وحدود داخلية قوية."
+  },
+  {
+   "id": "kinney-enterprise-ui-p05",
+   "template": "section",
+   "kicker": "متى تبدأ",
+   "kicker_en": "When to start",
+   "title": "الافتراضي الصحيح",
+   "title_en": "The right default",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "منتج ناشئ، وحدود غير مستقرة",
+    "فريق صغير يتواصل مباشرة",
+    "وتغذية راجعة أسرع من حدود موزّعة"
+   ],
+   "reveal_at": "auto",
+   "narration": "ويكون الخيار الافتراضي حين يكون المنتج ناشئًا، وحدود المجال غير مستقرة، والفريق صغيرًا. وحجة Fowler في النظام الأحادي أولًا: التغذية الراجعة السريعة قبل الحدود الموزّعة."
+  },
+  {
+   "id": "kinney-enterprise-ui-p06",
+   "template": "section",
+   "kicker": "الواجهات المصغّرة",
+   "kicker_en": "Microfrontends",
+   "title": "مشكلة مختلفة",
+   "title_en": "A different problem",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "تسليم مستقل مواءَم لملكية الفرق",
+    "شريحة رأسية لكل صفحة، لا أداة لكل زر",
+    "وتطبيق حاوٍ للتنقّل والمصادقة والتركيب"
+   ],
+   "reveal_at": "auto",
+   "narration": "والواجهات المصغّرة وُجدت لمشكلة أخرى: تسليم مستقل مواءَم لملكية الفرق. والشكل الطبيعي شريحة رأسية لكل صفحة، مع تطبيق حاوٍ يتولّى التنقّل والمصادقة والتركيب."
+  },
+  {
+   "id": "kinney-enterprise-ui-p07",
+   "template": "section",
+   "kicker": "الأنواع",
+   "kicker_en": "The flavors",
+   "title": "خمسة أنواع للتركيب",
+   "title_en": "Five ways to compose",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "تركيب على الخادم",
+    "تكامل وقت البناء",
+    "إطارات مدمجة، ومكوّنات الويب",
+    "واتحاد الوحدات وقت التشغيل"
+   ],
+   "reveal_at": "auto",
+   "narration": "وهي أنواع لا نوع واحد: تركيب على الخادم، وتكامل وقت البناء، وإطارات مدمجة، ومكوّنات الويب، واتحاد الوحدات. وأخطرها التكامل وقت البناء: كل تغيير يعيد بناء الحاوية كلها، فلا استقلالية."
+  },
+  {
+   "id": "kinney-enterprise-ui-p08",
+   "template": "section",
+   "kicker": "التكاليف",
+   "kicker_en": "The costs",
+   "title": "ما تجلبه دائمًا",
+   "title_en": "What it always brings",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "التوجيه والحالة والتنسيق",
+    "أنظمة التصميم وعقود التواصل",
+    "والأداء والحكامة"
+   ],
+   "reveal_at": "auto",
+   "narration": "وكل واجهة مصغّرة تفرض قرارات: التوجيه والحالة والتنسيق، وأنظمة التصميم، وعقود التواصل، والأداء، والحكامة. فالتقسيم ليس خطة، بل بداية جدال أطول."
+  },
+  {
+   "id": "kinney-enterprise-ui-p09",
+   "template": "section",
+   "kicker": "المستودعات الأحادية",
+   "kicker_en": "Monorepos",
+   "title": "أبسط مما يبدو",
+   "title_en": "Simpler than it sounds",
+   "title_px": 100,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "مستودع واحد، وتطبيقات ومكتبات متعددة",
+    "شيفرة مشتركة وتغييرات ذرية",
+    "والحدود المفروضة هي ما يصنع الفرق"
+   ],
+   "reveal_at": "auto",
+   "narration": "والمستودع الأحادي أبسط: مستودع واحد يضم تطبيقات ومكتبات. يعطيك شيفرة مشتركة وتغييرات ذرية، ثم مخطط مهام حين يبدأ التنسيق في الإضرار. والحدود المفروضة هي ما يصنع الفرق."
+  },
+  {
+   "id": "kinney-enterprise-ui-p10",
+   "template": "takeaway",
+   "eyebrow": "التوصية",
+   "eyebrow_en": "The recommendation",
+   "title": "من أين تبدأ",
+   "title_en": "Where to start",
+   "title_px": 104,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "نظام أحادي معياري داخل مستودع أحادي",
+    "وحدة نشر واحدة حتى تثبت الحاجة",
+    "ولا تركيب وقت التشغيل قبل ثلاثة أسئلة"
+   ],
+   "reveal_at": "auto",
+   "narration": "والتوصية: ابدأ بنظام أحادي معياري داخل مستودع أحادي، وأبقِ وحدة نشر واحدة حتى تصبح الحاجة إلى الاستقلال بيّنة. ولا تنتقل إلى التركيب وقت التشغيل قبل ثلاثة أسئلة: أي قدرات تُملَك باستقلال، وأي فرق تحتاج الإصدار وحدها، وهل تملك الحكامة؟"
+  },
+  {
+   "id": "kinney-enterprise-ui-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اتحاد الوحدات",
+   "title_en": "Module Federation",
+   "title_px": 104,
+   "byline": "القسم التالي في هذا الفصل",
+   "url": "/book/kinney/enterprise-ui/module-federation/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة.",
+   "reveal_at": "auto",
+   "narration": "بهذا ينتهي الدرس. والخطوة التالية أداة تتكرّر في هذا السياق: اتحاد الوحدات، وكيف يجعل التركيب وقت التشغيل ممكنًا في المتصفح."
+  }
+ ],
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--monoliths-microfrontends-and-monorepos.md",
+  "page_commit": "589fa99cacb6bb0713d045a9f33e09bbfea44437",
+  "narration_source": "Achird reading of the narration text in this spec"
+ },
+ "version": 1
+}

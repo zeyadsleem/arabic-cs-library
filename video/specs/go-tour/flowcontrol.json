@@ -1,0 +1,240 @@
+{
+ "id": "go-tour/flowcontrol--index",
+ "book": "go-tour",
+ "title": "Flow control statements (تعليمات التحكم في التدفق)",
+ "head_left": "A Tour of Go (جولة Go التفاعلية)",
+ "head_right": "Chapter 3 · Flow control (الفصل الثالث · التحكم في التدفق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "provenance": {
+  "page": "src/lib/tour/translations/flowcontrol.json",
+  "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "id": "go-tour-flowcontrol-p01",
+   "template": "title",
+   "eyebrow": "الوحدة الثالثة في الجولة",
+   "eyebrow_en": "The tour's third module",
+   "title": "تعليمات التحكم في التدفق",
+   "title_en": "Flow control statements",
+   "title_px": 92,
+   "byline": "أربعة عشر درسًا · for وif وswitch وdefer",
+   "lede": "في Go حلقة واحدة تكفي، وشرط لا يحتاج أقواسًا، وswitch لا يحتاج break، وdefer يؤجل التنفيذ حتى العودة.",
+   "stats": [
+    {
+     "value": "14",
+     "label": "درسًا في الوحدة"
+    },
+    {
+     "value": "for",
+     "label": "الحلقة الوحيدة في اللغة"
+    },
+    {
+     "value": "defer",
+     "label": "تنفيذ مؤجل حتى العودة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18.2,
+   "narration": "الوحدة الثالثة: تعليمات التحكم في التدفق. في Go حلقة واحدة هي for، ومعها if وswitch وdefer، وأربعة عشر درسًا قصيرة تشرح كل واحدة منها بمثال يعمل."
+  },
+  {
+   "id": "go-tour-flowcontrol-p02",
+   "template": "section",
+   "kicker": "الدرس الأول · for",
+   "kicker_en": "Lesson 1 · for",
+   "title": "حلقة واحدة تكفي",
+   "title_en": "One loop is enough",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "لا تتضمن Go سوى بنية واحدة للحلقات، وهي for",
+    "ثلاثة مكونات تفصل بينها فواصل منقوطة",
+    "التهيئة قبل التكرار الأول، والشرط قبل كل تكرار",
+    "والتعليمة اللاحقة في نهاية كل تكرار",
+    "المتغير المُصرَّح في التهيئة لا يُرى خارج الحلقة",
+    "ولا أقواس مستديرة حول المكونات، والمعقوفة لازمة"
+   ],
+   "reveal_at": "auto",
+   "duration": 21.4,
+   "narration": "لا تتضمن Go سوى حلقة واحدة هي for، بثلاثة مكونات بينها فواصل منقوطة: التهيئة قبل التكرار الأول، والشرط قبل كل تكرار، والتعليمة اللاحقة في نهاية كل تكرار. ولا أقواس مستديرة حولها."
+  },
+  {
+   "id": "go-tour-flowcontrol-p03",
+   "template": "section",
+   "kicker": "الدرس الأول · المثال",
+   "kicker_en": "Lesson 1 · The example",
+   "title": "مجموع من صفر إلى تسعة",
+   "title_en": "A sum from zero to nine",
+   "title_px": 92,
+   "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tsum := 0\n\tfor i := 0; i < 10; i++ {\n\t\tsum += i\n\t}\n\tfmt.Println(sum)\n}",
+   "code_caption": "من الصفحة: الحلقة تجمع الأعداد ثم تطبع الناتج",
+   "reveal_at": "auto",
+   "duration": 16.9,
+   "narration": "هذا المثال يجمع الأعداد من صفر إلى تسعة في المتغير sum، ثم يطبع الناتج خمسة وأربعين. ولاحظ أن المتغير i لا يُرى خارج الحلقة."
+  },
+  {
+   "id": "go-tour-flowcontrol-p04",
+   "template": "section",
+   "kicker": "الدرس الثاني · for بصيغ أخرى",
+   "kicker_en": "Lesson 2 · for in other forms",
+   "title": "التهيئة والشرط اختياريان",
+   "title_en": "The init and post statements are optional",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "يمكن حذف تعليمة التهيئة والتعليمة اللاحقة",
+    "وبحذف الفواصل المنقوطة تصبح for بديل while",
+    "وإن حُذف الشرط كله تكرّرت الحلقة إلى الأبد"
+   ],
+   "reveal_at": "auto",
+   "duration": 17.5,
+   "narration": "تعليمة التهيئة والتعليمة اللاحقة اختياريتان. وبحذف الفواصل المنقوطة يبقى الشرط وحده، فتصبح for بديل while في لغات أخرى، وبحذف الشرط كله تكرّرت الحلقة إلى الأبد."
+  },
+  {
+   "id": "go-tour-flowcontrol-p05",
+   "template": "section",
+   "kicker": "الدرس الثالث · if",
+   "kicker_en": "Lesson 3 · if",
+   "title": "if بلا أقواس مستديرة",
+   "title_en": "No parentheses around the condition",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "التعبير لا يُحاط بأقواس مستديرة",
+    "والأقواس المعقوفة مطلوبة دائمًا",
+    "ويمكن أن تبدأ if بتعليمة قصيرة قبل الشرط",
+    "والمتغير المُصرَّح فيها يبقى داخل if وelse وحدها"
+   ],
+   "reveal_at": "auto",
+   "duration": 16.9,
+   "narration": "وif تشبه for: لا أقواس مستديرة حول الشرط، والأقواس المعقوفة لازمة. ويمكن أن تبدأ بتعليمة قصيرة قبل الشرط، ويبقى متغيرها داخل if وelse وحدها."
+  },
+  {
+   "id": "go-tour-flowcontrol-p06",
+   "template": "section",
+   "kicker": "الدرس الرابع · switch",
+   "kicker_en": "Lesson 4 · switch",
+   "title": "أقصر من سلسلة if",
+   "title_en": "Shorter than a chain of if",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "تُنفَّذ أول حالة تطابق قيمة تعبير الشرط",
+    "ولا تحتاج break في نهاية كل حالة",
+    "وحالاتها لا يلزم أن تكون ثوابت",
+    "ولا يلزم أن تكون القيم أعدادًا صحيحة"
+   ],
+   "reveal_at": "auto",
+   "duration": 16.9,
+   "narration": "وswitch أقصر من سلسلة if وelse: تُنفَّذ أول حالة تطابق فقط، ولا تحتاج break في نهاية كل حالة، وحالاتها لا يلزم أن تكون ثوابت."
+  },
+  {
+   "id": "go-tour-flowcontrol-p07",
+   "template": "section",
+   "kicker": "الدرس الرابع · ترتيب التقييم",
+   "kicker_en": "Lesson 4 · Evaluation order",
+   "title": "من الأعلى إلى الأسفل",
+   "title_en": "Top to bottom, then it stops",
+   "title_px": 92,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "تُقيَّم الحالات من الأعلى إلى الأسفل",
+    "ويتوقف التقييم عند أول حالة تتحقق",
+    "ويمكن كتابة switch بلا شرط، فيعمل كما لو كان شرطه صحيحًا دائمًا",
+    "فيُكتب به سلسلة if طويلة بوضوح"
+   ],
+   "reveal_at": "auto",
+   "duration": 19.5,
+   "narration": "تُقيَّم الحالات من الأعلى إلى الأسفل، ويتوقف التقييم عند أول حالة تتحقق. وswitch بلا شرط يعمل كما لو كان شرطه صحيحًا دائمًا، فيكتب به سلسلة if طويلة بوضوح."
+  },
+  {
+   "id": "go-tour-flowcontrol-p08",
+   "template": "section",
+   "kicker": "الدرس الخامس · defer",
+   "kicker_en": "Lesson 5 · defer",
+   "title": "التنفيذ يؤجل حتى العودة",
+   "title_en": "The call waits for the return",
+   "title_px": 88,
+   "item_px": 31,
+   "item_pad": 12,
+   "items": [
+    "defer يؤجل تنفيذ دالة حتى تعود الدالة المحيطة",
+    "وتُقيَّم وسائط الاستدعاء المؤجل فورًا"
+   ],
+   "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tdefer fmt.Println(\"world\")\n\n\tfmt.Println(\"hello\")\n}",
+   "code_caption": "من الصفحة: world مؤجلة، فتسبقها hello",
+   "reveal_at": "auto",
+   "duration": 14.3,
+   "narration": "وdefer يؤجل تنفيذ دالة حتى تعود الدالة المحيطة. وتُقيَّم وسائطها فورًا، لكن الاستدعاء نفسه ينتظر، فيطبع المثال hello قبل world."
+  },
+  {
+   "id": "go-tour-flowcontrol-p09",
+   "template": "section",
+   "kicker": "الدرس الخامس · التكديس",
+   "kicker_en": "Lesson 5 · Stacking",
+   "title": "المكدس يعكس الترتيب",
+   "title_en": "The stack reverses the order",
+   "title_px": 92,
+   "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tfmt.Println(\"counting\")\n\n\tfor i := 0; i < 10; i++ {\n\t\tdefer fmt.Println(i)\n\t}\n\n\tfmt.Println(\"done\")\n}",
+   "code_caption": "من الصفحة: عشرة استدعاءات مؤجلة تُنفَّذ من تسعة إلى صفر",
+   "reveal_at": "auto",
+   "duration": 18.8,
+   "narration": "وإذا تعددت الدوال المؤجلة، دُفعت إلى المكدس ونُفِّذت بترتيب معاكس: آخر ما أُجِّل أول ما يُنفَّذ. فيطبع المثال counting، ثم done، ثم الأعداد من تسعة إلى صفر."
+  },
+  {
+   "id": "go-tour-flowcontrol-p10",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "أربع قواعد",
+   "title_en": "Four rules",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "for وحدها تغطي كل الحلقات",
+    "لا أقواس مستديرة حول شروط for وif وswitch",
+    "switch لا يحتاج break، ويقبل حالات غير ثابتة",
+    "defer ينفذ عند العودة، وبترتيب معكوس"
+   ],
+   "note": "بقية الوحدة: تمرين الحلقات والدوال، وطريقة نيوتن للجذر التربيعي.",
+   "reveal_at": "auto",
+   "duration": 15.6,
+   "narration": "خلاصة الوحدة: for وحدها تكفي كل الحلقات، وif وswitch بلا أقواس ولا break، وdefer يجعل التنظيف قريبًا من مكانه، وينفذ عند العودة."
+  },
+  {
+   "id": "go-tour-flowcontrol-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مزيد من الأنواع",
+   "title_en": "More types",
+   "title_px": 100,
+   "byline": "الوحدة الرابعة · البنى والشرائح والخرائط",
+   "url": "/book/go-tour/moretypes/index/",
+   "note": "A Tour of Go — The Go Authors (BSD-3-Clause)",
+   "reveal_at": "auto",
+   "duration": 11.7,
+   "narration": "بهذا تنتهي الوحدة الثالثة. في التالية ننتقل إلى مزيد من الأنواع: المؤشرات والبنى والمصفوفات والشرائح والخرائط."
+  }
+ ]
+}
