@@ -1,0 +1,236 @@
+{
+ "id": "mooc/part-8--1-objects-and-methods",
+ "book": "mooc",
+ "title": "Objects and Methods (الكائنات والطرق)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 8 · Objects and Methods (الجزء 8 · الكائنات والطرق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.5
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-8-1-p01",
+   "eyebrow": "بيانات مترابطة في كيان واحد",
+   "eyebrow_en": "Related data, one object",
+   "title": "الكائنات والطرق",
+   "title_en": "Objects and Methods",
+   "title_px": 100,
+   "byline": "الجزء 8 · القسم الأول · برمجة بايثون 2026",
+   "lede": "نجمع بيانات الكتاب في صف أو قاموس، فننشئ كائنًا مستقلًا، ونصل إلى بياناته بالطرق التي تُستدعى عليه.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "هيكلان يجمعان البيانات"
+    },
+    {
+     "value": "1",
+     "label": "كائن مستقل لكل كتاب"
+    },
+    {
+     "value": "3",
+     "label": "طرق على ثلاثة أنواع"
+    }
+   ],
+   "narration": "هذا أول جزء من الدورة المتقدمة. في الدورة الأولى جمعنا بيانات مترابطة في صف أو قاموس، فأنشأنا بذلك كائنًا. اليوم نفهم ما يعنيه ذلك بالضبط، وكيف نصل إلى البيانات المخزّنة في الكائن بالطرق التي تُستدعى عليه.",
+   "reveal_at": "auto",
+   "duration": 18.52
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-1-p02",
+   "kicker": "الجزء 8 · القسم الأول",
+   "kicker_en": "Part 8 · Section 1",
+   "title": "الكتاب في صف",
+   "title_en": "A book as a tuple",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "البيانات المترابطة تُجمع معًا",
+    "الصف يحفظ الترتيب",
+    "الوصول بالفهرس الرقمي"
+   ],
+   "code": "name = \"In Search of Lost Typing\"\nauthor = \"Marcel Pythons\"\nyear = 1992\n\nbook = (name, author, year)\nprint(book[0])",
+   "code_caption": "ثلاثة متغيّرات، ثم صف واحد يجمعها",
+   "narration": "لاحظنا في الدورة الأولى أن تجميع البيانات المترابطة مفيد. لتخزين معلومات كتاب نستطيع استخدام صف: نضع الاسم والمؤلف والسنة في هيكل واحد. والصف يحفظ الترتيب، فنصل إلى الاسم بالفهرس صفر.",
+   "reveal_at": "auto",
+   "duration": 16.96
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-1-p03",
+   "kicker": "الجزء 8 · القسم الأول",
+   "kicker_en": "Part 8 · Section 1",
+   "title": "الكتاب في قاموس",
+   "title_en": "A book as a dictionary",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "المفاتيح أسماء وصفية",
+    "لا حاجة إلى حفظ الترتيب",
+    "الوصول باسم الحقل"
+   ],
+   "code": "name = \"In Search of Lost Typing\"\nauthor = \"Marcel Pythons\"\nyear = 1992\n\nbook = {\"name\": name, \"author\": author, \"year\": year}\nprint(book[\"name\"])",
+   "code_caption": "المفاتيح نفسها تصف ما تحمله",
+   "narration": "والقاموس يقدّم ميزة واضحة: نستخدم سلاسل نصية بدل الفهارس مفاتيح، فنعطي أسماء وصفية لما نخزّنه. وهكذا نقرأ الاسم بالمفتاح name بدل أن نتذكّر أنه العنصر الأول. وفي الحالتين ننشئ كائنًا جديدًا.",
+   "reveal_at": "auto",
+   "duration": 19.48
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-1-p04",
+   "kicker": "الجزء 8 · القسم الأول",
+   "kicker_en": "Part 8 · Section 1",
+   "title": "استقلال الكائنات",
+   "title_en": "Objects are independent",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "تغيير كائن لا يمسّ غيره",
+    "لكل كتاب قاموسه الخاص"
+   ],
+   "code": "book1 = {\"name\": \"The Old Man and the Pythons\",\n         \"author\": \"Ernest Pythons\", \"year\": 1952}\nbook2 = {\"name\": \"Seven Pythons\",\n         \"author\": \"Aleksis Python\", \"year\": 1894}\nbook1[\"name\"] = \"A Farewell to ARM Processors\"\nprint(book1[\"name\"])\nprint(book2[\"name\"])",
+   "code_caption": "تغيير اسم الأول لا يغيّر الثاني",
+   "narration": "والكائن في البرمجة كيان مستقل متكامل. والاستقلالية تعني أن أي تغيير في كائن لا يؤثر في غيره. هنا قاموسان بمفاتيح متطابقة، غيّرنا اسم الأول فتغيّر وحده، وبقي اسم الثاني كما هو.",
+   "reveal_at": "auto",
+   "duration": 16.72
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-1-p05",
+   "kicker": "الجزء 8 · القسم الأول",
+   "kicker_en": "Part 8 · Section 1",
+   "title": "المتغيّر مرجع",
+   "title_en": "A variable holds a reference",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "كل قيمة في Python كائن",
+    "المتغيّر يشير إلى الكائن",
+    "الأساسية غير قابلة للتغيير",
+    "التغيير يستبدل المرجع لا الكائن"
+   ],
+   "code": "a = 3",
+   "code_caption": "المتغيّر a لا يحمل العدد، بل مرجعًا إلى كائن يحمله",
+   "narration": "وفي Python كل قيمة تُعالج داخليًا كائنًا، أي أن ما في المتغيّر مرجع إلى كائن، والبيانات نفسها في الكائن. وأنواع البيانات الأساسية غير قابلة للتغيير، فإذا أردت قيمة جديدة استُبدل المرجع كله، ويبقى الكائن القديم سليمًا في الذاكرة.",
+   "reveal_at": "auto",
+   "duration": 20.64
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-1-p06",
+   "kicker": "الجزء 8 · القسم الأول",
+   "kicker_en": "Part 8 · Section 1",
+   "title": "استدعاء الطريقة",
+   "title_en": "Calling a method",
+   "title_px": 88,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الطريقة دالة تعمل على كائنها",
+    "اسم الكائن ثم نقطة ثم الطريقة",
+    "values تعيد قيم القاموس"
+   ],
+   "code": "book = {\"name\": \"The Old Man and the Pythons\",\n        \"author\": \"Ernest Pythons\", \"year\": 1952}\n\nfor value in book.values():\n    print(value)",
+   "code_caption": "النقطة تربط الطريقة بالكائن الذي تُستدعى عليه",
+   "narration": "والبيانات في الكائن نصل إليها بالطرق، والطريقة دالة تعمل على الكائن الذي ارتبطت به. وتكتب اسم الكائن، ثم نقطة، ثم اسم الطريقة. وهذه الطريقة values تعيد كل القيم المخزّنة في القاموس، فتمرّ عليها الحلقة وتطبعها.",
+   "reveal_at": "auto",
+   "duration": 18.76
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-1-p07",
+   "kicker": "الجزء 8 · القسم الأول",
+   "kicker_en": "Part 8 · Section 1",
+   "title": "طرق السلاسل النصية",
+   "title_en": "String methods",
+   "title_px": 88,
+   "item_px": 28,
+   "item_pad": 12,
+   "items": [
+    "count تعدّ تكرار الحرف",
+    "find تعيد موضع أول ظهور"
+   ],
+   "code": "name = \"Imaginary Irene\"\n\nprint(name.count(\"I\"))\nprint(\"Irreverent Irises in Islington\".count(\"I\"))\nprint(name.find(\"Irene\"))\nprint(\"A completely different string\".find(\"Irene\"))",
+   "code_caption": "عدّ وموضع، على متغيّر وعلى سلسلة مباشرة",
+   "narration": "ولطرق السلسلة النصية أمثلة واضحة: count تعدّ مرات ظهور حرف، وfind تعيد موضع أول ظهور له. وتعيد الطريقتان قيمًا ولا تغيّران السلسلة، لأن السلاسل غير قابلة للتغيير. وانظر إلى المخرج الأخير: سالب واحد يعني أن السلسلة الفرعية غير موجودة أصلًا.",
+   "reveal_at": "auto",
+   "duration": 24.04
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-1-p08",
+   "kicker": "الجزء 8 · القسم الأول",
+   "kicker_en": "Part 8 · Section 1",
+   "title": "طرق تغيّر القائمة",
+   "title_en": "Methods that change a list",
+   "title_px": 84,
+   "item_px": 28,
+   "item_pad": 12,
+   "items": [
+    "القوائم قابلة للتغيير",
+    "append تضيف في النهاية"
+   ],
+   "code": "my_list = [1,2,3]\n\nmy_list.append(5)\nmy_list.append(1)\nprint(my_list)\n\nmy_list.pop(0)\nprint(my_list)",
+   "code_caption": "الإضافة والحذف يعملان على القائمة نفسها",
+   "narration": "وهذا لا ينطبق على كل الطرق. فالقوائم في Python قابلة للتغيير، ولذلك قد تغيّر طرقها محتوى القائمة التي تُستدعى عليها. هنا append تضيف في النهاية، وpop تحذف بالفهرس صفر، والقائمة نفسها هي التي تتغيّر في مكانها.",
+   "reveal_at": "auto",
+   "duration": 18.08
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-8-1-p09",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "كائن، ومرجع، ونقطة",
+   "title_en": "An object, a reference, a dot",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "الصف والقاموس كائنان يجمعان بيانات مترابطة",
+    "لكل كائن استقلاله",
+    "المتغيّر مرجع إلى الكائن لا الكائن نفسه",
+    "الطريقة تُستدعى بنقطة على كائنها"
+   ],
+   "narration": "الخلاصة: الصف والقاموس كائنان يجمعان بيانات مترابطة، ولكل كائن استقلاله. والمتغيّر مرجع إلى كائن لا الكائن نفسه. والطريقة دالة تُستدعى بنقطة على كائنها، فتعيد قيمة أو تغيّر الكائن إن كان قابلًا للتغيير.",
+   "reveal_at": "auto",
+   "duration": 19.8
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-8-1-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأصناف والكائنات",
+   "title_en": "Classes and Objects",
+   "title_px": 88,
+   "byline": "الجزء 8 · القسم الثاني · برمجة بايثون 2026",
+   "url": "/book/mooc/part-8/2-classes-and-objects/",
+   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "narration": "في القسم التالي ننتقل من الكائن الجاهز إلى الكائن الذي نعرّفه بأنفسنا: الصنف. نكتب الصنف بالكلمة المفتاحية class، ونحدّد ما يحمله، ثم ننشئ منه كائنات مستقلة كما أنشأنا القواميس هنا.",
+   "reveal_at": "auto",
+   "duration": 17.52
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-8--1-objects-and-methods.md",
+  "page_commit": "47d3edb8f280cc2789358752f1babcbc258537fa",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

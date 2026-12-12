@@ -138,6 +138,20 @@ arrived. The cost is that inserting a video earlier in a book renumbers the ones
 after it: 95 of 949 chapters have videos, so this will happen. When it does, fix
 it with one relabel pass in manifest order, not with a second convention.
 
+## A pre-raise mp4 left at the final path passes every gate
+
+The mux normalises the narration in two passes: it encodes the picture with the
+limited mix, measures the delivered file, and if the level is still under -16
+LUFS it encodes a raised second file and renames it over the first. A mux killed
+during that second encode used to leave the pre-raise file at the final path
+measuring about a fifth of a dB quiet: mooc/part-8 delivered -16.17 LUFS where
+the raise aimed at -16.00, the file before it looked complete, and the audio
+gate's band is ±1.5 dB, so nothing refused it. The picture is now encoded to
+`<name>.part.mp4` and renamed into place only by the pass that is meant to be
+delivered, and a leftover `.part.mp4` or `.raise.mp4` fails the next run with
+the paths to delete. If a worker reports a video a fifth of a dB quiet, that is
+this signature rather than a narration problem.
+
 ## A frame sampled at a fixed second can catch a card before its reveal
 
 The build derives `poster.at` from the reveal now, and fails an explicit one that

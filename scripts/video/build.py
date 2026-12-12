@@ -510,12 +510,15 @@ def main(argv=None):
     # beside it looks complete and is not, so refuse to resume from it and say
     # what to delete. Twice now this cost a rebuild that started by debugging a
     # missing poster somewhere else.
-    leftover_raise = video_path + ".raise.mp4"
-    if os.path.exists(leftover_raise):
+    leftover = [p for p in (video_path + ".raise.mp4", video_path + ".part.mp4")
+                if os.path.exists(p)]
+    if leftover:
         raise SystemExit(
-            f"{leftover_raise} is a partial audio raise from an interrupted mux.\n"
-            f"  rm {video_path} {leftover_raise}\n"
-            f"  then --stage mux --resume  (the segments are already built)")
+            f"{' and '.join(leftover)} left by an interrupted mux.\n"
+            f"  rm {' '.join([video_path] + leftover)}\n"
+            f"  then --stage mux --resume  (the segments are already built)\n"
+            f"  A pre-raise file left at the final path measures about 0.2 dB quiet\n"
+            f"  and passes every gate, so it is never resumed from.")
     vtt_path = os.path.join(out_dir, f"{stem}.ar.vtt")
     srt_path = os.path.join(out_dir, f"{stem}.ar.srt")
 
