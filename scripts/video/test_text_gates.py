@@ -94,3 +94,24 @@ class NumericListIsolation(unittest.TestCase):
         from scripts.video import scenes
         html = scenes.esc_mixed("بايثون 3.11 أسرع")
         self.assertNotIn("bdi", html)
+
+
+class CodeCardDwell(unittest.TestCase):
+    """A code card must stay up long enough to read, and the timeline is the clip."""
+
+    def test_a_short_code_card_is_reported(self):
+        from scripts.video import qc
+        spec = {"scenes": [{"id": "p01", "code": "print(1)"}]}
+        found = qc.gate_code_dwell(spec, [12.7])
+        self.assertEqual(len(found), 1)
+        self.assertIn("12.70s", found[0])
+
+    def test_a_padded_code_card_passes(self):
+        from scripts.video import qc
+        spec = {"scenes": [{"id": "p01", "code": "print(1)"}]}
+        self.assertEqual(qc.gate_code_dwell(spec, [15.0]), [])
+
+    def test_an_items_card_follows_its_narration(self):
+        from scripts.video import qc
+        spec = {"scenes": [{"id": "p01", "items": ["نقطة"]}]}
+        self.assertEqual(qc.gate_code_dwell(spec, [4.0]), [])

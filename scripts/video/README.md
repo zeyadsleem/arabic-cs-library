@@ -168,11 +168,18 @@ previous mp4 in `--out`, so keep a delivered file before re-rendering it.
 | gate | catches |
 |---|---|
 | render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), a painted background that leaves the frame, a block taller than its own box, painted content within 24 px of the bottom edge of the card, an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head, a running head that wraps to a second line, a spec with no `provenance.page` |
-| media | duration off the plan, wrong resolution or codec, audio not matching the picture |
+| media | duration off the plan, wrong resolution or codec, audio not matching the picture, a code card on screen for under 15 seconds |
 | audio | loudness off -16 LUFS, true peak above -2.0 dBTP, a track that is barely there, silence longer than 3s |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
 | poster | a missing or flat poster frame, a poster sampled before its scene's reveal |
 | captions | cues out of order, past the end, too long, or too fast to read |
+
+A scene runs for its clip plus the lead and the tail. The spec's `duration` is a
+staging estimate for a rehearsal and the timeline never reads it, so a card whose
+narration is 12.7s is on screen for 12.7s no matter what the spec says. A card
+carrying code has to stay up at least fifteen seconds, reached by padding the
+clip's tail with silence; the narration is not slowed down or cut. The media gate
+reports a code card under that floor, and items-only cards follow their narration.
 
 Each exists because a real defect got through once: a narration track at half
 length, a poster gate reading a statistic this ffmpeg does not emit, a title that
