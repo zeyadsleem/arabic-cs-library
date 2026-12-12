@@ -1,0 +1,216 @@
+{
+ "id": "sql-mystery/walkthrough",
+ "book": "sql-mystery",
+ "title": "Walkthrough for SQL Beginners (شرح تفصيلي للمبتدئين)",
+ "head_left": "SQL Murder Mystery (لغز القتل)",
+ "head_right": "Walkthrough for Beginners (شرح تفصيلي للمبتدئين)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 6.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "SQL Murder Mystery",
+   "eyebrow_en": "",
+   "title": "جريمة في مدينة SQL",
+   "title_en": "A murder in SQL City",
+   "title_px": 104,
+   "byline": "الفصل الثاني · شرح تفصيلي للمبتدئين",
+   "lede": "لغز قتل صُمّم ليكون درسًا ذاتيًا في SQL: تسترجع تقرير مسرح الجريمة، وتضيّق دائرة المشتبهين، وتربط الجداول حتى تصل إلى القاتل.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "فصلان"
+    },
+    {
+     "value": "12",
+     "label": "صفحة في المصدر"
+    },
+    {
+     "value": "1",
+     "label": "جريمة واحدة"
+    }
+   ],
+   "duration": 30,
+   "narration": "هذا لغز جريمة صُمّم ليكون درسًا في SQL. لن نحلّ الجريمة في هذا الفيديو، بل نتعلّم الأدوات التي تحلّها: كيف نسترجع تقرير مسرح الجريمة، وكيف نضيّق دائرة المشتبهين خطوة بعد خطوة.",
+   "id": "sql-mystery-walkthrough-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "section",
+   "id": "sql-mystery-walkthrough-p02",
+   "kicker": "التعريفات",
+   "kicker_en": "The definitions",
+   "title": "ما هي SQL",
+   "title_en": "What is SQL",
+   "title_px": 96,
+   "items": [
+    "SQL اختصار لغة الاستعلامات البنيوية",
+    "قاعدة البيانات العلائقية جداول من صفوف وأعمدة",
+    "لكل عمود اسم ونوع بيانات، ولكل صف حالة واحدة",
+    "الجزء العلائقي قواعد تربط الجداول بعضها ببعض"
+   ],
+   "item_px": 34,
+   "item_pad": 20,
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "نبدأ من التعريفات. SQL اختصار Structured Query Language، وهي طريقة للتفاعل مع قواعد البيانات العلائقية. وقاعدة البيانات العلائقية جداول تشبه جداول البيانات: لكل عمود اسم ونوع، ولكل صف حالة واحدة."
+  },
+  {
+   "template": "section",
+   "id": "sql-mystery-walkthrough-p03",
+   "kicker": "مخطط الكيانات",
+   "kicker_en": "The ERD and its keys",
+   "title": "المفاتيح في المخطط",
+   "title_en": "Primary and foreign keys",
+   "title_px": 88,
+   "items": [
+    "المفتاح الذهبي في المخطط هو المفتاح الأساسي",
+    "المفتاح الأزرق هو المفتاح الأجنبي",
+    "المعرّف المشترك بين جدولين يتصل بسهم رمادي",
+    "لكل جدول اسم في أعلى المربع، ثم الأعمدة وأنواعها"
+   ],
+   "item_px": 34,
+   "item_pad": 20,
+   "reveal_at": "auto",
+   "duration": 32,
+   "narration": "لكل جدول اسم في أعلى المربع، وتحته أعمدة وأنواعها. والمفتاح الأساسي معرّف فريد لكل صف، والمفتاح الأجنبي يشير إلى صف في جدول آخر. وحين يتشارك جدولان معرّفًا واحدًا، يتصلان بسهم في المخطط."
+  },
+  {
+   "template": "section",
+   "id": "sql-mystery-walkthrough-p04",
+   "kicker": "الاستعلام",
+   "kicker_en": "The query",
+   "title": "الاستعلام كالإنجليزية",
+   "title_en": "A query reads like English",
+   "title_px": 88,
+   "items": [
+    "الاستعلام عبارة نطلب بها بيانات من القاعدة",
+    "SELECT يجلب أعمدة محددة، والنجمة تجلب الكل",
+    "FROM يحدد الجدول أو الجداول",
+    "WHERE يصفّي النتائج وفق معيار",
+    "AND يربط عدة معايير، و OR يقبل أيًّا منها"
+   ],
+   "item_px": 32,
+   "item_pad": 16,
+   "reveal_at": "auto",
+   "duration": 32,
+   "narration": "والآن الاستعلام. الاستعلام عبارة نطلب بها بيانات من القاعدة، ويُقرأ في معظمه كالإنجليزية. SELECT يجلب أعمدة محددة، والنجمة تجلب كل الأعمدة. وFROM يحدد الجدول. وWHERE يصفّي الصفوف وفق معيار، وAND يربط عدة معايير معًا."
+  },
+  {
+   "template": "section",
+   "id": "sql-mystery-walkthrough-p05",
+   "kicker": "المطابقة الجزئية",
+   "kicker_en": "Partial matches",
+   "title": "المحرف البديل",
+   "title_en": "Wildcards",
+   "title_px": 88,
+   "code": "SELECT *\nFROM person\nWHERE name LIKE 'Ca%a'",
+   "code_caption": "علامة النسبة تطابق Canada وCalifornia، والشرطة السفلية محرف واحد بالضبط",
+   "items": [
+    "لا تستخدم علامة المساواة مع المحارف البديلة",
+    "علامة النسبة تطابق أي نص، أو لا شيء",
+    "الشرطة السفلية تطابق محرفًا واحدًا بالضبط",
+    "الدالتان UPPER و LOWER توحّدان حالة الأحرف"
+   ],
+   "item_px": 30,
+   "item_pad": 12,
+   "reveal_at": "auto",
+   "duration": 34,
+   "narration": "وأحيانًا لا تعرف إلا جزءًا من النص. هنا يأتي المحرف البديل. علامة النسبة المئوية تطابق أي نص أو لا شيء، فتطابق كندا وكاليفورنيا في المثال. والشرطة السفلية تطابق محرفًا واحدًا بالضبط. ومع المحارف البديلة نستخدم LIKE لا علامة المساواة."
+  },
+  {
+   "template": "section",
+   "id": "sql-mystery-walkthrough-p06",
+   "kicker": "أسئلة أكبر",
+   "kicker_en": "Bigger questions",
+   "title": "التجميع والترتيب",
+   "title_en": "Aggregates and ordering",
+   "title_px": 88,
+   "items": [
+    "MAX و MIN و SUM و AVG و COUNT",
+    "COUNT يعدّ الصفوف أو القيم",
+    "ترتيب النتائج تصاعديًا افتراضيًا",
+    "ASC تصاعدي، و DESC تنازلي"
+   ],
+   "item_px": 34,
+   "item_pad": 20,
+   "reveal_at": "auto",
+   "duration": 30,
+   "narration": "وحين يصير السؤال أكبر من صف واحد، تأتي الدوال التجميعية: MAX وMIN وSUM وAVG وCOUNT. وORDER BY يرتب النتائج، تصاعديًا افتراضيًا، وDESC يعكس الترتيب. بهذا تحدد الشاهدين."
+  },
+  {
+   "template": "section",
+   "id": "sql-mystery-walkthrough-p07",
+   "kicker": "الروابط",
+   "kicker_en": "Making connections",
+   "title": "ربط الجداول",
+   "title_en": "Joining tables",
+   "title_px": 88,
+   "items": [
+    "JOIN يجمع صفوف جدولين في استعلام واحد",
+    "الشائع هو الربط الداخلي، ويمكن حذف كلمة INNER",
+    "أعمدة المفاتيح أسرع في الربط من غيرها",
+    "يمكن ربط أكثر من جدولين في استعلام واحد"
+   ],
+   "item_px": 34,
+   "item_pad": 20,
+   "reveal_at": "auto",
+   "duration": 32,
+   "narration": "ثم تأتي الروابط. JOIN يجمع صفوف جدولين في استعلام واحد، والشائع منه هو الربط الداخلي، ويمكنك حذف كلمة INNER منه. وأعمدة المفاتيح أسرع في الربط، ويمكن ربط أكثر من جدولين."
+  },
+  {
+   "template": "takeaway",
+   "id": "sql-mystery-walkthrough-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "أربع حركات حتى القاتل",
+   "title_en": "Four moves to the killer",
+   "title_px": 88,
+   "items": [
+    "استرجع تقرير مسرح الجريمة",
+    "صفِّ الشهود والمشتبهين",
+    "جمّع واعدد، ثم رتّب",
+    "اربط الجداول لتصل إلى الاسم"
+   ],
+   "item_px": 38,
+   "item_pad": 17,
+   "note": "SQL Murder Mystery — Knight Lab, Northwestern University",
+   "reveal_at": "auto",
+   "duration": 28,
+   "narration": "وهذه هي الحركات الأربع التي تحلّ اللغز: استرجع التقرير، وصفِّ الشهود، وجمّع واعدد ثم رتّب، واربط الجداول حتى تصل إلى الاسم."
+  },
+  {
+   "template": "closing",
+   "id": "sql-mystery-walkthrough-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اللغز نفسه",
+   "title_en": "The puzzle itself",
+   "byline": "الفصل الأول · من هنا تبدأ",
+   "url": "/book/sql-mystery/index/index/",
+   "note": "SQL Murder Mystery — Knight Lab, Northwestern University",
+   "title_px": 104,
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "بقيت القراءة والاستنتاج. افتح صفحة اللغز وابدأ من تقرير مسرح الجريمة."
+  }
+ ],
+ "provenance": {
+  "page": "content/sql-mystery/walkthrough--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
