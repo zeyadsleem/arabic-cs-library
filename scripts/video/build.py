@@ -601,7 +601,7 @@ def main(argv=None):
               flush=True)
         gates = {}
 
-    clearance_notes = []
+    clearance_notes, caption_notes = [], []
 
     def run_gate(name):
         if name == "render":
@@ -623,6 +623,7 @@ def main(argv=None):
         if name == "poster":
             return qc.gate_poster(poster_path) + poster_problems
         if name == "captions":
+            caption_notes.extend(caps.boundary_notes(cue_list, pauses))
             return qc.gate_captions(caps.qc_cues(cue_list, total))
         raise SystemExit(f"unknown gate {name!r}; pick from {', '.join(GATE_NAMES)}")
 
@@ -655,6 +656,7 @@ def main(argv=None):
         "poster": {"scene": poster_index, "at": poster_at,
                    "reveal_at": float(poster_scene.get("reveal_at") or 0)},
         "clearance_notes": clearance_notes,
+        "caption_notes": caption_notes,
         "bytes": os.path.getsize(video_path),
         "size_warning": qc.size_warning(video_path),
         "narration": narration,

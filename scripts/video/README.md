@@ -211,6 +211,20 @@ sentence's own share of the paragraph (max(0.4s, 0.45 of that share)), never the
 paragraph's, and every sentence still to come keeps its floor, so one pause cannot
 starve the cue after it. The gate then fails any cue above 24 characters a second.
 
+Worked example, missing-semester/agentic-coding p06: three sentences of 92, 27
+and 60 characters, the first read at 8.8 chars/sec against a share of 8.74s. Its
+boundary ran late, which made the next target stale, and the pause the short
+second sentence actually ended on sat 1.8s outside the window that sentence's own
+share allowed, so the boundary stayed at the estimate: cue 18 took the 1.1s floor
+at 24.5 chars/sec and cue 19 appeared while sentence two was still being spoken.
+The splitter now widens the search for a pause when the boundary before it
+already ran late, and refuses to emit any cue above 24 chars/sec by pulling the
+boundary before it back. The build was fixed with a re-voice carrying audible
+beats plus the punctuation split: four cues at 11.2, 8.9, 9.9 and 9.6, every
+boundary inside a measured silence, no words changed. A boundary that lands off
+every measured pause is now reported in `qc.json`'s `caption_notes`, because the
+speed gate cannot see a cue that reads ahead of the voice.
+
 A cue that still reads too fast is fixed by re-voicing the clip, not by
 rewording it: the voice is given an audible beat at the sentence boundary, the
 words stay exactly as they were, and the caption then splits on that pause.

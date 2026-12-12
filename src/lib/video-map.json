@@ -344,7 +344,7 @@
       "added": "2026-12-12"
     },
     "/book/hello-algo/chapter_introduction/algorithms_are_everywhere/": {
-      "label": "الفيديو الثاني · الخوارزميات في كل مكان",
+      "label": "الفيديو الثالث · الخوارزميات في كل مكان",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hello-algo--algorithms-are-everywhere.mp4",
       "poster": "/media/hello-algo/chapter_introduction--algorithms_are_everywhere-poster.jpg",
       "captions": "/media/hello-algo/chapter_introduction--algorithms_are_everywhere.ar.vtt",
