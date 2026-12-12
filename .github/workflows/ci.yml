@@ -33,6 +33,9 @@ jobs:
       - name: The committed artifacts must match what the generators produce
         run: git diff --exit-code -- content/frontend-architecture content/frontend-architecture-structure.json content/kinney content/kinney-structure.json content/tanstack-router content/tanstack-router-structure.json content/tanstack-form content/tanstack-form-structure.json src/lib/generated src/lib/tour
 
+      - name: Every in-page anchor must land on an element that exists
+        run: pnpm check:anchors
+
       - name: Audit the rendered sections
         run: pnpm audit:content
 

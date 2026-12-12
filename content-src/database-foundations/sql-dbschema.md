@@ -30,7 +30,7 @@ Now install DBSchema at [https://dbschema.com/download.html](https://dbschema.co
 
 DBSchema has [good documentation](https://dbschema.com/documentation/). By the way, we are only using a limited portion of all the features of this client software.
 
-## To ‘reverse engineer’ a diagram
+## To ‘reverse engineer’ a diagram {#reverse-engineer-a-diagram}
 
 Usually we use DBSchema as follows: you draw a physical model and DBSchema generates all the SQL code to build this model in PostgreSQL on the server.
 
@@ -134,7 +134,7 @@ You may get an error message (`syntax error at or near "-"`) if you do not remem
 
 #### In DBSchema connect to this schema
 
-We already did this at the beginning of the chapter, see [‘reverse engineering’](#One-scheme-‘reverse-engineering’). Select the schema you just created!
+We already did this at the beginning of the chapter, see [‘reverse engineering’](#reverse-engineer-a-diagram). Select the schema you just created!
 
 #### Draw the model in DBSchema
 
