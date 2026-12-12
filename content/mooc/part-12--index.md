@@ -4,6 +4,8 @@ lang: ar
 source: "https://programming-26.mooc.fi/part-12"
 ---
 
+تعامل **functional programming (البرمجة الدالية)** الدوال بوصفها قيمًا: تُمرَّر الدالة إلى دالة أخرى، كما تقبل sort و sorted معاملًا للترتيب. ويغطّي الجزء ذلك، ثم **generators (المولّدات)** التي تنتج العناصر واحدًا واحدًا بدل بناء المتتالية كاملة، ثم النمط الدالي نفسه، ثم **regular expressions (التعبيرات النمطية)** للبحث في النصوص.
+
 **صفحات هذا القسم:**
 
 - [Functions as Arguments (الدوال كوسائط)](/book/mooc/part-12/1-functions-as-arguments)

@@ -1,0 +1,39 @@
+{
+  "id": "devops-roadmap/projects/kubernetes-operator",
+  "title": "Use-Case Project: Develop Kubernetes Operator (مشروع حالة استخدام: تطوير Kubernetes Operator)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "what",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يجسّد المشغّل في وصف الصفحة؟",
+      "options": [
+        "قياسات الأداء في لوحة واحدة",
+        "موارد العنقود في ملف واحد",
+        "سياسات الأمان في تعريف مورد واحد",
+        "المعرفة المجالية في البرمجيات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "الصفحة: «فيجسّد المعرفة المجالية في البرمجيات»"
+    },
+    {
+      "id": "crds",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يوسّع واجهة Kubernetes البرمجية بأنواع موارد جديدة؟",
+      "options": [
+        "وحدة التحكّم التي يكتبها المشغّل",
+        "تعريفات الموارد المخصّصة",
+        "كائن Application في Argo CD",
+        "أوليات العنقود المدمجة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "الصفحة تعدّها ما يُبنى في المشروع: «تعريفات الموارد المخصّصة (CRDs) التي توسّع واجهة Kubernetes البرمجية»"
+    }
+  ]
+}
