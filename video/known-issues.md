@@ -126,3 +126,11 @@ carried two glued items, `وall` and `وVariables`. The spec is corrected now, s
 rebuild is clean, but the delivered frames still show the waw touching the Latin
 token where it reads as part of it. Either re-render before wiring that page, or
 accept two cards with the glue on screen and let the rebuild batch cover it.
+
+## A frame sampled at a fixed second can catch a card before its reveal
+
+Cards with a reveal hold their second state back until the voice reaches it, so a
+frame pulled at an arbitrary second can show a bare card that is complete in the
+video. mit-6100l/lecture-09's list card is still pre-reveal at 95s. Sampling for
+review should use the reveal moment (the pipeline's own probes render both states
+and the gate checks both), not a fixed interval.

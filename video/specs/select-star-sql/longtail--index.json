@@ -1,0 +1,216 @@
+{
+  "id": "select-star-sql/longtail--index",
+  "book": "select-star-sql",
+  "title": "Long Tails (الذيل الطويل)",
+  "head_left": "Select Star SQL (SELECT النجمة)",
+  "head_right": "Long Tails (الذيل الطويل)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.0
+  },
+  "provenance": {
+    "page": "content/select-star-sql/longtail--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "sss-lt-p01",
+      "eyebrow": "من الفصل الخامس",
+      "eyebrow_en": "From chapter five",
+      "title": "الذيل الطويل",
+      "title_px": 104,
+      "title_en": "Long Tails",
+      "byline": "الفصل الخامس · الذيل الطويل",
+      "lede": "قليل من المقاطعات وراء كثير من التنفيذ. كيف نحسب النسبة لكل مقاطعة، ونقرأ الذيل؟",
+      "stats": [
+        {
+          "value": "50%",
+          "label": "نصيب أربع مقاطعات"
+        },
+        {
+          "value": "23.1%",
+          "label": "تنفيذ مقاطعة هاريس"
+        },
+        {
+          "value": "16.4%",
+          "label": "نصيبها من السكان"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 27,
+      "narration": "الذيل الطويل هو أعداد صغيرة من العينات تتكرر عددًا كبيرًا من المرات. وعندما نرسمها، تشكّل شريحة بعيدة إلى يمين مركز الكتلة تشبه الذيل. وهي تدل على قيم شاذة قد تكون سلوكياتها غير العادية موضع اهتمام لنا."
+    },
+    {
+      "template": "section",
+      "id": "sss-lt-p02",
+      "kicker": "ما هو الذيل",
+      "kicker_en": "What a long tail is",
+      "title": "شريحة بعيدة عن المركز",
+      "title_px": 72,
+      "title_en": "A sliver far from the centre",
+      "items": [
+        "أعداد صغيرة من العينات تتكرر كثيرًا",
+        "وترسم شريحة بعيدة عن مركز الكتلة كالذيل",
+        "وتدل على قيم شاذة تستحق الاهتمام",
+        "وهنا: مقاطعات قليلة تنفّذ كثيرًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 23,
+      "narration": "وفي سياق التنفيذ في تكساس، الذيل الطويل عدد صغير من المقاطعات عُرفت بتنفيذ عدد كبير من أحكام الإعدام. ولنجد النسبة المئوية للتنفيذ من كل مقاطعة، حتى نختار المقاطعات الواقعة في الذيل."
+    },
+    {
+      "template": "section",
+      "id": "sss-lt-p03",
+      "kicker": "لماذا لا تكفي أدواتنا",
+      "kicker_en": "Why our tools fall short",
+      "title": "صف واحد لكل مقاطعة",
+      "title_px": 76,
+      "title_en": "One row per county",
+      "items": [
+        "فصل بيزلي عمل على صفوف فردية",
+        "وفصل البراءة جمّع البيانات في صف واحد",
+        "ونريد هنا صفًا واحدًا لكل مقاطعة"
+      ],
+      "reveal_at": "auto",
+      "duration": 25,
+      "narration": "لكن الطرق التي غطيناها حتى الآن غير كافية. فصل بيزلي تعامل مع صفوف فردية، وفصل ادّعاءات البراءة علّمنا التجميع، لكن تلك الدوال تجمّع البيانات كلها في صف واحد. ونحن نريد صفًا واحدًا لكل مقاطعة."
+    },
+    {
+      "template": "section",
+      "id": "sss-lt-p04",
+      "kicker": "كتلة التجميع",
+      "kicker_en": "The GROUP BY block",
+      "title": "تقسيم ثم تجميع داخل كل مجموعة",
+      "title_px": 58,
+      "title_en": "Split, then aggregate within each group",
+      "item_px": 33,
+      "item_pad": 14,
+      "items": [
+        "تقسم البيانات وتجمّع داخل كل مجموعة",
+        "وتنتج صفًا واحدًا لكل مجموعة",
+        "وتأتي بعد كتلة WHERE",
+        "وأعمدة التجميع وحدها تكون غير مجمّعة"
+      ],
+      "reveal_at": "auto",
+      "duration": 15,
+      "narration": "هنا تأتي كتلة التجميع GROUP BY: تقسم البيانات وتطبّق دوال تجميعية داخل كل مجموعة. فتُنتج صفًا واحدًا لكل مجموعة. وتأتي بعد كتلة WHERE."
+    },
+    {
+      "template": "section",
+      "id": "sss-lt-p05",
+      "kicker": "الاسم المستعار",
+      "kicker_en": "Aliasing",
+      "title": "اسم يعود إليه الاستعلام",
+      "title_px": 76,
+      "title_en": "A name the query can reuse",
+      "items": [
+        "AS يمنح التعبير اسمًا مستعارًا",
+        "فيمكن الرجوع إليه لاحقًا في الاستعلام",
+        "ويوفّر إعادة كتابة التعبير الطويل"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "وربما لاحظت استخدامنا لكلمة AS. هذا ما نسميه إعطاء اسم مستعار: يوفّر للتعبير اسمًا يمكن الرجوع إليه لاحقًا في الاستعلام، فيوفّر إعادة كتابة التعبيرات الطويلة، ويوضّح الغرض منها."
+    },
+    {
+      "template": "section",
+      "id": "sss-lt-p06",
+      "kicker": "التصفية بعد التجميع",
+      "kicker_en": "Filtering after aggregating",
+      "title": "HAVING يصفّي النتيجة",
+      "title_px": 80,
+      "title_en": "HAVING filters the result",
+      "items": [
+        "WHERE يصفّي الصفوف قبل التجميع",
+        "ولهذا تسبق كتلة التجميع دائمًا",
+        "وكتلة HAVING تصفّي بعد الحساب التجميعي"
+      ],
+      "reveal_at": "auto",
+      "duration": 24,
+      "narration": "والتصفية بكتلة WHERE تحدث قبل تجميع الصفوف وحساب الدوال التجميعية، ولهذا تسبق WHERE دائمًا كتلة التجميع. فماذا لو أردنا التصفية بناءً على نتيجة التجميع نفسه؟ لا يمكننا القفز إلى المستقبل، فنستخدم HAVING."
+    },
+    {
+      "template": "section",
+      "id": "sss-lt-p07",
+      "kicker": "لماذا لا توجد هذه الدالة",
+      "kicker_en": "Why that function cannot exist",
+      "title": "البسط داخل المجموعة والمقام خارجها",
+      "title_px": 52,
+      "title_en": "Inside the group and across the table",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "البسط يحتاج التجميع داخل المجموعات",
+        "والمقام يحتاج التجميع عبر البيانات كلها",
+        "وكل استعلام إما يجمّع أو لا يجمّع"
+      ],
+      "code": "SELECT\n  county,\n  PERCENT_COUNT(*)\nFROM executions\nGROUP BY county",
+      "code_caption": "الاستعلام الذي نتمنى وجوده، كما في الصفحة",
+      "reveal_at": "auto",
+      "duration": 28,
+      "narration": "ألن نكون قد انتهينا لو وُجدت دالة تحسب النسبة المئوية مباشرة؟ لا توجد، وربما لسبب وجيه: فهي تحتاج إلى التجميع داخل المجموعات لحساب البسط، وعبر البيانات كلها لحساب المقام. وكل استعلام إما فيه كتلة تجميع أو ليس فيه."
+    },
+    {
+      "template": "section",
+      "id": "sss-lt-p08",
+      "kicker": "الاستعلامات المتداخلة",
+      "kicker_en": "Nested queries",
+      "title": "استعلام داخل استعلام",
+      "title_px": 80,
+      "title_en": "A query inside a query",
+      "items": [
+        "نحتاج استعلامين: واحد يجمّع وآخر لا",
+        "وندمجهما بتقنية التداخل",
+        "والأقواس تحدّد الحد الفاصل بينهما"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "فما نحتاجه استعلامان منفصلان: أحدهما يجمّع والآخر لا، ثم ندمجهما بتقنية التداخل. والأقواس مهمة لتعيين الحد الفاصل بين الاستعلام الداخلي والخارجي. وبهذا نحصل على النسبة المئوية للتنفيذ من كل مقاطعة."
+    },
+    {
+      "template": "takeaway",
+      "id": "sss-lt-p09",
+      "eyebrow": "خلاصة الفصل",
+      "eyebrow_en": "What this chapter leaves you with",
+      "title": "هاريس وحدها",
+      "title_px": 96,
+      "title_en": "Harris County alone",
+      "item_px": 33,
+      "item_pad": 14,
+      "items": [
+        "أربع مقاطعات تمثّل نحو نصف التنفيذ",
+        "وسكانها 40% من سكان تكساس",
+        "وهاريس: 16.4% من السكان، و23.1% من التنفيذ"
+      ],
+      "note": "التجميع عبر المجموعات والتداخل: هذا هو MapReduce داخل SQL.",
+      "reveal_at": "auto",
+      "duration": 30,
+      "narration": "والنتيجة مثيرة: أربع مقاطعات، هاريس ودالاس وبيكسار وتارانت، تمثّل نحو نصف عمليات التنفيذ. لكن سكانها أربعون في المئة من سكان تكساس، فالتوزيع يقارب توزيع السكان. وهاريس وحدها ستة عشر فاصلة أربعة في المئة من السكان، وثلاثة وعشرون فاصلة واحد في المئة من التنفيذ."
+    },
+    {
+      "template": "closing",
+      "id": "sss-lt-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملاحظات ختامية وأسئلة",
+      "title_px": 64,
+      "byline": "الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ",
+      "url": "/book/select-star-sql/questions/index/",
+      "note": "Select Star SQL — Kao",
+      "reveal_at": "auto",
+      "duration": 15,
+      "narration": "في الفصل الأخير نعود إلى الأسئلة: ماذا تعلّمنا، وأين تبقى الشكوك؟ وننظر في ملاحظات ختامية وأسئلة للتحدي. تابع معنا."
+    }
+  ]
+}
