@@ -983,7 +983,7 @@
         },
         {
           "slug": "build-time-microfrontends",
-          "title": "Build-Time Microfrontends (الواجهات الأمامية الدقيقة وقت البناء)",
+          "title": "Build-Time Microfrontends (الواجهات المصغّرة وقت البناء)",
           "order": 9
         },
         {
@@ -1088,7 +1088,7 @@
         },
         {
           "slug": "design-systems-across-microfrontends",
-          "title": "Design Systems Across Microfrontends (أنظمة التصميم عبر الواجهات الأمامية الدقيقة)",
+          "title": "Design Systems Across Microfrontends (أنظمة التصميم عبر الواجهات المصغّرة)",
           "order": 30
         },
         {
@@ -2053,7 +2053,7 @@
         },
         {
           "slug": "micro-frontend-performance",
-          "title": "Micro-Frontend Performance (أداء الواجهات الأمامية المصغّرة)",
+          "title": "Micro-Frontend Performance (أداء الواجهات المصغّرة)",
           "order": 44
         },
         {

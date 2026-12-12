@@ -145,7 +145,7 @@ source: "https://stevekinney.com/courses/tailwind/building-an-image-card-hover-o
 تحسينات التخطيط والحركة:
 
 - `flex flex-col justify-end`: يحاذي المحتوى إلى أسفل الطبقة باستخدام Flexbox
-- `space-y-2`: يعيد التباعد الرأسي بين عناصر المحتوى
+- `space-y-2`: يعيد المسافة الرأسية بين عناصر المحتوى
 - `translate-y-4`: ينقل المحتوى 16px للأسفل افتراضيًا (حالة الإخفاء)
 - `group-hover:translate-y-0`: يُزلق المحتوى إلى موضعه الطبيعي عند التمرير
 

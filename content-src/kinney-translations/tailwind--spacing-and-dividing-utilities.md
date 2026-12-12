@@ -13,9 +13,9 @@ title: "Spacing and Dividing Utilities (أدوات التباعد والفصل)"
 - **الاتجاه**: `space-x-{n}` (أفقي)، `space-y-{n}` (رأسي)
 - **بلا حواف خارجية**: لا تؤثر على هوامش العنصر الأول أو الأخير
 
-### Vertical spacing (التباعد الرأسي)
+### Vertical spacing (المسافة الرأسية)
 
-*التباعد الرأسي — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7e0f2e5e6889514a9d1a2b1fa8748eab558f05c6840d7f0ebf7865a87e8fcbc3.html)*
+*المسافة الرأسية — المثال 1 — [افتح المثال](https://stevekinney.com/generated/playgrounds/7e0f2e5e6889514a9d1a2b1fa8748eab558f05c6840d7f0ebf7865a87e8fcbc3.html)*
 
 ```html
 <div class="space-y-4 bg-sky-100 px-4">
@@ -26,9 +26,9 @@ title: "Spacing and Dividing Utilities (أدوات التباعد والفصل)"
 </div>
 ```
 
-### Horizontal spacing (التباعد الأفقي)
+### Horizontal spacing (المسافة الأفقية)
 
-*التباعد الأفقي — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/a94c30cee9d37fbb10d7bc364d9c499482f9a53727a290c017e62fffaef2821b.html)*
+*المسافة الأفقية — المثال 2 — [افتح المثال](https://stevekinney.com/generated/playgrounds/a94c30cee9d37fbb10d7bc364d9c499482f9a53727a290c017e62fffaef2821b.html)*
 
 ```html
 <div class="space-x-8">
@@ -52,8 +52,8 @@ title: "Spacing and Dividing Utilities (أدوات التباعد والفصل)"
 }
 ```
 
-- **استخدمها من أجل:** القوائم وتخطيطات الصفوف والأعمدة ذات التباعد المتساوي.
-- **القيود:** تباعد ثابت فقط، بلا هوامش خارجية.
+- **استخدمها من أجل:** القوائم وتخطيطات الصفوف والأعمدة ذات المسافة المتساوية.
+- **القيود:** مسافة ثابتة فقط، بلا هوامش خارجية.
 
 > **لماذا لا تستخدم flexbox ببساطة؟**
 >
@@ -93,7 +93,7 @@ title: "Spacing and Dividing Utilities (أدوات التباعد والفصل)"
 
 ### Both Space *and* Divide (المسافة والفواصل معًا)
 
-- تدير التباعد بين العناصر التابعة
+- تدير المسافة بين العناصر التابعة
 - تدعم المتغيّرات المتجاوبة
 - تمتلك اتجاهي `-x` و`-y`
 - قابلة للتخصيص عبر `@theme`
