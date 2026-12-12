@@ -42,7 +42,7 @@ title: "Python classes (المحاضرة 17: الأصناف في Python)"
 
 - كل واحد منها **object (كائن)**، وكل كائن له:
   - **internal data representation (تمثيل داخلي للبيانات)** — **primitive (أولي)** **composite (مركّب)**
-  - **procedures (مجموعة من الإجراءات)** للتفاعل مع الكائن
+  - **procedures (إجراءات)** للتفاعل مع الكائن
 - الكائن هو **instance (نسخة)** من **type (نوع)**
   - `1234` نسخة من `int`
   - `"hello"` نسخة من `str`
@@ -59,7 +59,7 @@ title: "Python classes (المحاضرة 17: الأصناف في Python)"
 - الكائنات هي **data abstraction (تجريد البيانات)** يلتقط:
   1. **تمثيلًا داخليًا** — عبر **data attributes (سمات بيانات)**
   2. **interface (واجهة)** للتفاعل مع الكائن — عبر **methods (الطرائق)** (أي procedures/functions)
-- **behaviors (يعرّف السلوك)** لكن **implementation (تنفيذ)**
+- **behaviors (السلوكيات)** لكن **implementation (تنفيذ)**
 
 ## Slide 5: **example: a `list` like `[1,2,3,4]`** (الشريحة 5: مثال: `list` من نوع `[1,2,3,4]`)
 
@@ -123,8 +123,8 @@ title: "Python classes (المحاضرة 17: الأصناف في Python)"
 - تعريف صنف يشبه تعريف دالة (defining a class is like defining a function)
   - مع الدوال، نخبر Python أنّ هذا الإجراء موجود
   - مع الأصناف، نخبر Python عن **blueprint (مخطّط)** لهذا النوع الجديد من البيانات
-    - **data attributes (سمات البيانات الخاصة به)**
-    - **procedural attributes (سماته الإجرائية)**
+    - **data attributes (سمات البيانات)** الخاصة به
+    - **procedural attributes (سمات إجرائية)**
 - إنشاء نسخ من الكائنات يشبه استدعاء الدالة (calling the function)
   - مع الدوال نُجري استدعاءات ب**actual parameters (المعاملات الفعلية)** مختلفة
   - مع الأصناف، نُنشئ كائنات جديدة من هذا النوع في الذاكرة

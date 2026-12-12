@@ -11,12 +11,12 @@
         "file input/output (قراءة الملفات وكتابتها) ومعالجة أخطائها",
         "recursion on non-numerics (الاستدعاء الذاتي على غير الأعداد)",
         "garbage collection (جمع القمامة) كموضوع مستقل عن الأصناف",
-        "class instances (نُسخ الصنف)"
+        "class instances (نُسخ الأصناف)"
       ],
       "answer": [
         "3"
       ],
-      "explanation": "الصفحة تسمّي «class instances (نُسخ الصنف)» ضمن الموضوعات، مع class def وmethods وdata abstraction."
+      "explanation": "الصفحة تسمّي «class instances (نُسخ الأصناف)» ضمن الموضوعات، مع class def وmethods وdata abstraction."
     },
     {
       "id": "l17-reading",
