@@ -1,0 +1,112 @@
+{
+ "id": "mathematics-for-cs/9-0-overview",
+ "book": "mathematics-for-cs",
+ "title": "Chapter 9 Overview (نظرية الأعداد)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 9 · Number Theory (الفصل التاسع: نظرية الأعداد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "title": "نظرية الأعداد",
+   "title_en": "Number Theory",
+   "title_px": 104,
+   "byline": "الفصل التاسع · خمسة وعشرون قسمًا",
+   "lede": "علم كان هاردي يبتهج بعدم جدواه، وهو اليوم ما يقوم عليه التشفير الحديث.",
+   "stats": [
+    {
+     "value": "25",
+     "label": "قسمًا"
+    },
+    {
+     "value": "RSA",
+     "label": "التشفير بالمفتاح العام"
+    },
+    {
+     "value": "gcd",
+     "label": "القاسم المشترك"
+    }
+   ],
+   "duration": 22,
+   "narration": "نظرية الأعداد هي دراسة الأعداد الصحيحة. وقد لا يكون واضحًا لماذا يريد أحد أن يدرسها: فأي هذه الأعداد هو الذي لا تفهمه؟ وأي قيمة عملية ترجى منها؟ كان الرياضي هاردي يبتهج بعدم جدواها العملية، وكتب أن علم الأعداد بعيد عن أنشطة البشر العادية بما يبقيه وديعًا نظيفًا.",
+   "id": "mcs-9-0-overview-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "المفارقة",
+   "kicker_en": "The irony",
+   "title": "هاردي أخطأ التقدير",
+   "title_en": "Hardy misjudged",
+   "duration": 24,
+   "items": [
+    "كان يخشى أن يُستعمل في الحرب",
+    "وهو ما يقوم عليه التشفير الحديث",
+    "وكل شراء على الإنترنت يعتمد عليه"
+   ],
+   "narration": "كان هاردي قلقًا بوجه خاص من أن يستعمل علم الأعداد في الحرب، فقد كان من دعاة السلم. ويمكنك أن تصفق لمشاعره، لكنه أخطأ التقدير: فعلم الأعداد هو ما يقوم عليه التشفير الحديث، وهو ما يجعل التواصل الآمن عبر الإنترنت ممكنًا. وهو أيضًا محور التجارة الإلكترونية: فكلما اشتريت كتابًا أو استعملت شهادة رقمية، فأنت تعتمد على خوارزميات من نظرية الأعداد.",
+   "id": "mcs-9-0-overview-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "خطة الفصل",
+   "kicker_en": "The plan",
+   "title": "من القاسم إلى RSA",
+   "title_en": "From gcd to RSA",
+   "duration": 24,
+   "items": [
+    "خواص القاسم المشترك الأكبر",
+    "ووحدة التحليل إلى عوامل",
+    "ثم الحساب النمطي",
+    "وقصة تورنغ، ثم RSA، ثم SAT"
+   ],
+   "narration": "ويوفر علم الأعداد بيئة ممتازة لتمرين تقنيات البرهان التي طورناها. فسنستخرج خواص القاسم المشترك الأكبر ونستعملها لبرهنة أن الأعداد الصحيحة تتحلل إلى عوامل أولية تحللًا وحيدًا. ثم ندخل الحساب النمطي ونستخرج من خواصه ما يكفي لشرح نظام RSA للتشفير بالمفتاح العام. وفي الطريق نمر بقصة آلان تورنغ ومحاولته المبكرة والفاشلة في بناء شفرة على علم الأعداد، ثم نعود إلى SAT.",
+   "id": "mcs-9-0-overview-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "القسمة",
+   "title_en": "Divisibility",
+   "byline": "القسم ٩.١",
+   "url": "/book/mathematics-for-cs/ch09-number-theory/sec-divisibility",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 14,
+   "narration": "ولأننا سنركز على خواص الأعداد الصحيحة، فسنعتمد في هذا الفصل العرف القائل إن المتغيرات تجري على مجموعة الأعداد الصحيحة. لنبدأ من القسمة.",
+   "id": "mcs-9-0-overview-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch09-number-theory--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
