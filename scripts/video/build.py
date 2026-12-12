@@ -20,6 +20,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -118,6 +119,20 @@ def narration_track(clips, scene_list, durations, workdir):
     return concat_audio(parts, os.path.join(workdir, "narration.wav"), workdir)
 
 
+def clip_peak(path):
+    """Peak level of one clip in dB, or None when it is digital silence.
+
+    ffmpeg reports "max_volume: -inf dB" for a clip of pure silence, which is
+    what an empty or failed TTS call leaves behind. Without this the build gets
+    as far as loudnorm, measures -inf, and dies inside ffmpeg with a message
+    about loudness that sends the reader hunting the wrong problem.
+    """
+    res = subprocess.run(["ffmpeg", "-v", "info", "-i", path, "-af", "volumedetect",
+                          "-f", "null", "-"], capture_output=True, text=True)
+    match = re.search(r"max_volume: (-?\d+(?:\.\d+)?) dB", res.stderr)
+    return float(match.group(1)) if match else None
+
+
 def check_clips(spec, audio_dir):
     """A staged clip whose name does not match a scene id is silent, not an
     error: every scene plans as zero seconds and the section renders wrong with
@@ -132,12 +147,22 @@ def check_clips(spec, audio_dir):
     missing = sorted(s["id"] for s in scenes
                      if s["id"] not in staged and (s.get("narration") or "").strip())
     problems = []
+    for name in sorted(os.listdir(audio_dir)):
+        stem, ext = os.path.splitext(name)
+        if ext.lower() not in (".wav", ".mp3", ".m4a") or stem not in ids:
+            continue
+        peak = clip_peak(os.path.join(audio_dir, name))
+        if peak is None or peak < -50:
+            problems.append(
+                f"{stem}: clip {name} is silent (peak "
+                f"{'-inf' if peak is None else format(peak, '.1f') + ' dB'}): the "
+                f"narration for this scene is missing or empty")
     if unmatched:
         problems.append("clips that match no scene id: " + ", ".join(unmatched))
     if missing:
         problems.append("scenes with narration but no clip: " + ", ".join(missing))
     if problems:
-        raise SystemExit("narration does not line up with the spec:\n  "
+        raise SystemExit("narration is not usable for this spec:\n  "
                          + "\n  ".join(problems))
 
 

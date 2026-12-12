@@ -64,7 +64,32 @@ window.addEventListener('load', async () => {
   // An entity that reaches the screen as text means the escaping and the bidi
   // isolation fought: the card reads "&gt;" where a symbol belongs.
   const leaks = ((document.body.innerText || '').match(/&(gt|lt|amp|quot|#\d+);/g) || []).slice(0, 4);
-  document.body.setAttribute('data-probe', JSON.stringify({ fonts, overflow, leaks }));
+  // A code block clips sideways as well as downwards: a line wider than its box
+  // leaves the element's bottom edge well inside the frame, so a check that only
+  // looks at the bottom edge passes a video showing a truncated line. Measure
+  // each line on its own so the message can quote the one that does not fit.
+  const clippedX = [];
+  document.querySelectorAll('pre, .code').forEach((el) => {
+    if (el.scrollWidth <= el.clientWidth + 1) return;
+    const cs = getComputedStyle(el);
+    const ruler = document.createElement('span');
+    ruler.style.cssText = 'position:absolute;visibility:hidden;white-space:pre;'
+      + 'font:' + cs.font + ';letter-spacing:' + cs.letterSpacing;
+    document.body.appendChild(ruler);
+    let worst = { w: 0, t: '' };
+    (el.textContent || '').split('\n').forEach((line) => {
+      ruler.textContent = line;
+      const w = ruler.getBoundingClientRect().width;
+      if (w > worst.w) worst = { w: w, t: line };
+    });
+    ruler.remove();
+    clippedX.push({
+      tag: el.tagName.toLowerCase(), cls: el.className || '',
+      clientW: el.clientWidth, scrollW: el.scrollWidth,
+      line: worst.t.slice(0, 90), lineW: Math.round(worst.w),
+    });
+  });
+  document.body.setAttribute('data-probe', JSON.stringify({ fonts, overflow, leaks, clippedX }));
 });
 </script>
 """

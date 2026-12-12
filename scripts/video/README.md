@@ -91,7 +91,9 @@ No key is in the repository, and none is in the sandbox vault as of 2026-12-12.
 Without it the narration half is the only missing input: `narrate.py --engine
 staged` writes the exact text per scene as `<scene id>.txt` plus a manifest, and
 `--check` verifies the clips that come back (names match scene ids, mono,
-audible, within a sane range of the word-count estimate).
+audible, within a sane range of the word-count estimate). A clip of pure digital
+silence is refused before anything renders, by scene id, because loudnorm would
+otherwise measure -inf and die inside ffmpeg with a message about loudness.
 
 No other model is involved. The narration text is written by a person into the
 spec; nothing in this pipeline generates prose, and nothing needs a model key to
@@ -149,7 +151,7 @@ what `version` is for: bump it and the file is obviously new.
 
 | gate | catches |
 |---|---|
-| render | a font that did not load (silent fallback), text that leaves its box, an HTML entity printed as text, box-drawing characters in a code card, an Arabic waw glued to a Latin token, a `?` in a bilingual head |
+| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), an HTML entity printed as text, box-drawing characters in a code card, an Arabic waw glued to a Latin token, a `?` in a bilingual head |
 | media | duration off the plan, wrong resolution or codec, audio not matching the picture |
 | audio | loudness off -16 LUFS, true peak above -1.5 dBTP, a track that is barely there, silence longer than 3s |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
@@ -168,6 +170,11 @@ Arabic and whose second is Latin (`وsafeParse`: the bidi algorithm sees one mix
 run and puts the waw on the wrong side), and a `?` in a bilingual running head
 (it reorders to the wrong end of the line). Each message names the scene and
 quotes the offending line, so the fix needs no re-reading of the spec.
+
+A code block clips sideways as well as downwards. A line wider than the box
+leaves the element's bottom edge well inside the frame, so a check that only
+looks at the bottom edge passes a video showing a truncated line; the probe
+measures each line on its own and the gate quotes the one that does not fit.
 
 Font loading is reported, never enforced. The probe reads the families the page
 actually applies and checks them at the weights the cards use (600, 500, 400);

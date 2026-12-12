@@ -110,6 +110,11 @@ def concat_and_mux(segments, audio, out_mp4, workdir, total):
         for seg in segments:
             fh.write(f"file '{seg}'\n")
     measured = measure_loudness(audio) if audio else {}
+    if audio and str(measured.get("input_i", "")).strip().lstrip("-").startswith("inf"):
+        raise SystemExit(
+            "the narration track measures -inf LUFS: at least one clip is silent, "
+            "so the mix has nothing to normalise. Name it with: "
+            "python3 scripts/video/narrate.py --spec <spec> --out <audio-dir> --check")
     if audio:
         # loudnorm in linear mode does not enforce true peak; a clip whose peak
         # shape overshoots lands above the ceiling. The limiter after it is what
