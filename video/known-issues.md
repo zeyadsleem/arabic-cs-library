@@ -56,3 +56,33 @@ stay as they are, so the page keeps playing.
 Measured 2026-12-12: 42 of 44 cue boundaries in the file sit within 0.05s of a
 pause midpoint in the extracted audio, so the defect is local and the audio is
 the one the captions were timed against.
+
+## Five published videos show a glued Arabic prefix on a card
+
+The render gate now fails a spec whose item glues an Arabic letter to a Latin
+token (`وhono/adapter`, `لـC`). The waw keeps its place, but its final form reads
+as a Latin letter, so the card shows `hono/adapterg` and `CJ`; one space fixes it.
+Thirty-nine items in 29 specs were corrected to the spaced form on 2026-12-12.
+
+These five are the only corrected specs whose video is on a page today. Their
+frames were rendered before the fix, so the glue is still on screen. Each needs
+one re-render and re-upload to match its spec; nothing else about the video is
+wrong, and the debt is recorded here so the rebuild can be batched.
+
+| book | page | asset | label |
+| --- | --- | --- | --- |
+| backend-first-principles | `/book/backend-first-principles/benefits/index/` | `backend-first-principles--benefits--index.mp4` | الفيديو الرابع · ما تكسبه من المبادئ الأولى |
+| backend-first-principles | `/book/backend-first-principles/what-is-backend/index/` | `backend-first-principles--what-is-backend--index.mp4` | الفيديو الثالث · ما الخلفية وكيف يصل إليها الطلب |
+| go-tour | `/book/go-tour/flowcontrol/index/` | `go-tour--flowcontrol--index.mp4` | الفيديو الأول · تعليمات التحكم في التدفق |
+| hpbn | `/book/hpbn/primer-on-latency-and-bandwidth/index/` | `hpbn--primer-on-latency-and-bandwidth--index.mp4` | الفيديو الأول · زمن الانتقال وعرض النطاق |
+| mit-6100l | `/book/mit-6100l/lecture-02/index/` | `mit-6100l--lecture-02--index.mp4` | الفيديو الثاني · السلاسل والتفرّع |
+
+Two more things to know about the 29. `fullstack-open-ar`
+(`0-b-fundamentals-of-web-apps`) was built and uploaded as
+`fullstack-open-ar--0-b-fundamentals-of-web-apps.mp4`, but no page plays it, so
+its spec fix lands before anything shows it. The other 23 corrected specs have no
+asset in the release at all: 19 mathematics-for-cs lessons, ostep/cpu-api,
+go-tour/basics and tanstack-form/index. They were fixed ahead of their first
+build, so no video carries them.
+
+Logged 2026-12-12.

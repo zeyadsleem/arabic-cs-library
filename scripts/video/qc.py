@@ -283,6 +283,12 @@ def gate_render(probes):
                             f"record); delete its PNG to re-render it")
         for leak in probe_result.get("leaks", []):
             problems.append(f"{name}: HTML entity printed as text -> {leak!r}")
+        for head in probe_result.get("headLines") or []:
+            problems.append(
+                f"{name}: the running head wraps to {head.get('lines')} lines -> "
+                f"{head.get('text')!r}; the second line grows past the rule and "
+                f"over the card, and nothing clips, so no other check sees it. "
+                f"Shorten it until it holds one line.")
         for item in probe_result.get("clippedX") or []:
             problems.append(
                 f"{name}: a code line is wider than its box -> {item.get('line')!r} "

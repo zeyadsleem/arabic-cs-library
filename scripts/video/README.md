@@ -154,7 +154,7 @@ previous mp4 in `--out`, so keep a delivered file before re-rendering it.
 
 | gate | catches |
 |---|---|
-| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head |
+| render | a font that did not load (silent fallback), text that leaves its box, a code line wider than its box (it clips sideways while the bottom edge looks fine), an HTML entity printed as text, box-drawing characters in a code card, an Arabic letter glued to a Latin token, a backtick in an item, a `?` in a bilingual head, a running head that wraps to a second line |
 | media | duration off the plan, wrong resolution or codec, audio not matching the picture |
 | audio | loudness off -16 LUFS, true peak above -2.0 dBTP, a track that is barely there, silence longer than 3s |
 | cuts | black frames that are not the intended dips, a scene whose first frame does not match its card (SSIM 0.90) |
@@ -173,6 +173,12 @@ token (`وsafeParse`, and the same glue anywhere in the sentence), and a `?` in 
 bilingual running head (it reorders to the wrong end of the line). Each message
 names the scene and quotes the offending line, so the fix needs no re-reading of
 the spec.
+
+A running head is measured for line count on the live page, by the top edge of
+each text rect, because a second line does not clip: the box grows, the rule
+runs through the text and the card is still "fine" to every other check. The
+probe records its own version, so a card measured before a check existed is
+rendered again rather than passing on a record that never looked for it.
 
 The glue shape is worth knowing on sight, because the bidi algorithm is not what
 breaks. The waw stays on the correct side of the token; it simply touches it, and
