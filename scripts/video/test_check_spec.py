@@ -54,5 +54,47 @@ class CheckSpec(unittest.TestCase):
         self.assertIn("cannot read the spec", out.getvalue())
 
 
+class ClosingLinks(unittest.TestCase):
+    """A closing card's url must name a page the site builds.
+
+    The manifest carries chapter and slug, not a path. Where the two are equal,
+    joining them and dropping the repeat gives a path one segment short, and the
+    card ships a dead link.
+    """
+
+    INDEX = ({( "sql-mystery", "index", "index"), ("pgexercises", "recursive", "index")},
+             {"sql-mystery", "pgexercises"})
+
+    def check(self, url):
+        return check_spec.check_links(
+            {"scenes": [{"id": "s1", "url": url}]}, self.INDEX)
+
+    def test_the_real_page_passes(self):
+        self.assertEqual(self.check("/book/sql-mystery/index/index/"), [])
+
+    def test_a_missing_trailing_slash_still_passes(self):
+        self.assertEqual(self.check("/book/pgexercises/recursive/index"), [])
+
+    def test_a_collapsed_path_is_refused_with_the_page_it_meant(self):
+        found = self.check("/book/sql-mystery/index/")
+        self.assertEqual(len(found), 1)
+        self.assertIn("/book/sql-mystery/index/index/", found[0])
+
+    def test_an_unknown_book_is_refused(self):
+        found = self.check("/book/not-a-book/")
+        self.assertEqual(len(found), 1)
+        self.assertIn("names no book", found[0])
+
+    def test_an_off_site_link_is_left_alone(self):
+        self.assertEqual(self.check("https://ocaml.org/manual/5.5/"), [])
+
+    def test_a_book_landing_passes(self):
+        self.assertEqual(self.check("/book/pgexercises/"), [])
+
+    def test_no_manifest_means_no_check_rather_than_a_false_alarm(self):
+        self.assertEqual(check_spec.check_links(
+            {"scenes": [{"id": "s1", "url": "/book/nope/index/"}]}, None), [])
+
+
 if __name__ == "__main__":
     unittest.main()

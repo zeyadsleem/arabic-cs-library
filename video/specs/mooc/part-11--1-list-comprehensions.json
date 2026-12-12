@@ -1,0 +1,230 @@
+{
+ "id": "mooc/part-11--1-list-comprehensions",
+ "book": "mooc",
+ "title": "List Comprehensions (إدراكات القوائم)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 11 · List Comprehensions (الجزء 11 · إدراكات القوائم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.92
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-11-1-p01",
+   "eyebrow": "قائمة جديدة في سطر واحد",
+   "eyebrow_en": "A new list in one line",
+   "title": "إدراكات القوائم",
+   "title_en": "List Comprehensions",
+   "title_px": 96,
+   "byline": "الجزء 11 · القسم الأول · برمجة بايثون 2026",
+   "lede": "بدل أن تبني قائمة فارغة وتُملأها بحلقة، تكتب ما تفعله بكل عنصر في سطر واحد.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "سطر واحد للقائمة"
+    },
+    {
+     "value": "7",
+     "label": "أعداد في القائمة الأصلية"
+    },
+    {
+     "value": "9",
+     "label": "مضاريب في المثال"
+    }
+   ],
+   "narration": "حتى الآن كنا نبني القوائم الجديدة بقائمة فارغة وحلقة تُلحق فيها. إدراكات القوائم تختصر ذلك كله في سطر واحد: تكتب ما تفعله بكل عنصر، فتأتي القائمة جاهزة.",
+   "reveal_at": "auto",
+   "duration": 17.67
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-1-p01b",
+   "kicker": "الجزء 11 · القسم الأول",
+   "kicker_en": "Part 11 · Section 1",
+   "title": "ما نراه اليوم",
+   "title_en": "What we cover today",
+   "title_px": 76,
+   "item_px": 28,
+   "item_pad": 12,
+   "items": [
+    "الشكل العام للإدراك",
+    "حساب داخل العبارة",
+    "نداء دالة كتبناها بأنفسنا"
+   ],
+   "narration": "في هذا القسم نرى الشكل العام، ثم نستعمله في حساب، وفي نداء دالة كتبناها بأنفسنا.",
+   "reveal_at": "auto",
+   "duration": 9.03
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-1-p02",
+   "kicker": "الجزء 11 · القسم الأول",
+   "kicker_en": "Part 11 · Section 1",
+   "title": "الطريقة التقليدية",
+   "title_en": "The loop way",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "قائمة فارغة، ثم حلقة تُلحق فيها",
+    "كل عدد يتحول إلى سلسلة نصية"
+   ],
+   "code": "numbers = [1, 2, 3, 6, 5, 4, 7]\n\nstrings = []\nfor number in numbers:\n    strings.append(str(number))",
+   "code_caption": "أربعة أسطر لتحويل قائمة أعداد إلى قائمة سلاسل",
+   "narration": "لنفترض أن لدينا قائمة أعداد ونريد القائمة نفسها بصيغة السلاسل النصية. الطريقة التقليدية تبدأ بقائمة فارغة، ثم تمرّ حلقة على كل عدد وتُلحق تحويله إلى سلسلة. أربعة أسطر، ومعظمها بنية متكررة نكتبها في كل مرة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-1-p03",
+   "kicker": "الجزء 11 · القسم الأول",
+   "kicker_en": "Part 11 · Section 1",
+   "title": "السطر الواحد",
+   "title_en": "The same list in one line",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "نفس العناصر، وبناء جملة مختلف",
+    "النتيجة قائمة جديدة بالحجم نفسه"
+   ],
+   "code": "numbers = [1, 2, 3, 6, 5, 4, 7]\nstrings = [str(number) for number in numbers]",
+   "code_caption": "من صفحة القسم: العملية كلها في سطر",
+   "narration": "الطريقة الأكثر باثونية هي إدراك القوائم. نجمع في سطر واحد وصف ما ينبغي فعله بكل عنصر، وإسناد النتيجة إلى قائمة جديدة. نفس الأعداد، ونفس التحويل، لكن البنية المتكررة اختفت وبقي المعنى وحده.",
+   "reveal_at": "auto",
+   "duration": 20.32
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-1-p04",
+   "kicker": "الجزء 11 · القسم الأول",
+   "kicker_en": "Part 11 · Section 1",
+   "title": "الشكل العام",
+   "title_en": "The general form",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "كل عنصر يمر على العبارة مرة واحدة",
+    "الأقواس المربعة تعني قائمة جديدة"
+   ],
+   "code": "[<expression> for <item> in <series>]",
+   "code_caption": "من صفحة القسم: ثلاث قطع فقط",
+   "narration": "لنعمّم الشكل: قوسان مربعان، ثم تعبير، ثم for، ثم العنصر، ثم in، ثم المتتالية. الأقواس المربعة تقول لبايثون إن النتيجة قائمة جديدة، فيُعالَج كل عنصر من الأصل واحدًا واحدًا وتُخزَّن النتيجة في القائمة الجديدة.",
+   "reveal_at": "auto",
+   "duration": 24.84
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-1-p05",
+   "kicker": "الجزء 11 · القسم الأول",
+   "kicker_en": "Part 11 · Section 1",
+   "title": "حساب داخل العبارة",
+   "title_en": "Arithmetic in the expression",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "range ينتج الأعداد من واحد إلى تسعة",
+    "كل عدد يضرب في عشرة"
+   ],
+   "code": "numbers = list(range(1,10))\nprint(numbers)\n\nnumbers_multiplied = [number * 10 for number in numbers]\nprint(numbers_multiplied)",
+   "code_caption": "القائمة الأصلية كما هي، والجديدة بعدد العناصر نفسه",
+   "narration": "العبارة داخل الإدراك قد تكون أي تعبير في بايثون. هنا نبني قائمة من range، ثم نضرب كل عدد في عشرة. لاحظ أن القائمة الأصلية بقيت كما هي، والقائمة الجديدة جاءت بنفس العدد من العناصر.",
+   "reveal_at": "auto",
+   "duration": 19.96
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-1-p06",
+   "kicker": "الجزء 11 · القسم الأول",
+   "kicker_en": "Part 11 · Section 1",
+   "title": "دالة كتبناها بأنفسنا",
+   "title_en": "Calling your own function",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "العبارة تنادي دالة عرفناها",
+    "المضروب محسوب لكل عدد"
+   ],
+   "code": "numbers = [5, 2, 4, 3, 0]\nfactorials = [factorial(number) for number in numbers]\nprint(factorials)",
+   "code_caption": "المضاريب الخمسة بالترتيب نفسه",
+   "narration": "ويمكنك حتى نداء دالة عرّفتها بنفسك داخل العبارة. هنا دالة المضروب تُنادى لكل عدد في القائمة، فتأتي النتائج مرتبة كما جاءت الأعداد. الحلقة التقليدية تفعل الشيء نفسه، لكن الإدراك يقول الفكرة في سطر.",
+   "reveal_at": "auto",
+   "duration": 21.08
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-1-p07",
+   "kicker": "الجزء 11 · القسم الأول",
+   "kicker_en": "Part 11 · Section 1",
+   "title": "إرجاعها من دالة",
+   "title_en": "Returning a comprehension",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الإرجاع في سطر واحد",
+    "لا قائمة وسيطة ولا حلقة"
+   ],
+   "code": "def factorials(numbers: list):\n    return [factorial(number) for number in numbers]",
+   "code_caption": "الدالة كلها سطران: ترويسة وإرجاع",
+   "narration": "ويمكن إرجاع إدراك قوائم من دالة مباشرة. لو احتجنا دالة تعطي مضاريب قائمة من الأعداد، فهي ترويسة ثم سطر إرجاع واحد. هذا الإيجاز هو ما يجعل الإدراكات مقروءة عند من يعرف الشكل، وما يجعلها غامضة عند من لا يعرفه.",
+   "reveal_at": "auto",
+   "duration": 21.28
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-11-1-p08",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "سطر واحد يصف المعالجة",
+   "title_en": "One line, one transformation",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "الشكل: تعبير، ثم for، ثم العنصر، ثم المتتالية",
+    "الأقواس المربعة تُنتج قائمة جديدة",
+    "القائمة الأصلية لا تتغيّر",
+    "قد تكون العبارة حسابًا أو نداء دالة"
+   ],
+   "narration": "إدراك القوائم يصف في سطر واحد ما تفعله بكل عنصر. الشكل ثابت: تعبير، ثم for، ثم العنصر، ثم المتتالية. النتيجة قائمة جديدة، والقائمة الأصلية تبقى كما هي، والعبارة قد تكون حسابًا أو نداء دالة.",
+   "reveal_at": "auto",
+   "duration": 22.32
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-11-1-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المزيد عن الإدراكات",
+   "title_en": "More comprehensions",
+   "title_px": 84,
+   "byline": "الجزء 11 · القسم الثاني · برمجة بايثون 2026",
+   "url": "/book/mooc/part-11/2-more-comprehensions/",
+   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "narration": "الآن تعرف كيف تبني قائمة جديدة في سطر واحد. في القسم التالي نضيف شرطًا إلى الإدراك، فنختار بعض العناصر لا كلها، ونرى كيف يتعامل مع القواميس والسلاسل.",
+   "reveal_at": "auto",
+   "duration": 17.24
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-11--1-list-comprehensions.md",
+  "page_commit": "c957a21c8554c9b31b96052774de8f03bcedaca7",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
