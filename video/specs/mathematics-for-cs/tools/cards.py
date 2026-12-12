@@ -1,5 +1,5 @@
 import json, os, sys
-sys.path.insert(0, '/tmp/acsl/video/pipeline')
+sys.path.insert(0, '/tmp/acsl/scripts/video')
 import theme, scenes as scene_lib, render
 spec_path, outdir = sys.argv[1], sys.argv[2]
 spec = json.load(open(spec_path, encoding='utf-8'))
