@@ -85,6 +85,11 @@ class NumericListIsolation(unittest.TestCase):
         html = scenes.esc_mixed("القيم [10, 20, 30] في السجل")
         self.assertIn('<bdi dir="ltr">10, 20, 30</bdi>', html)
 
+    def test_a_signed_coordinate_pair_is_isolated_with_its_sign(self):
+        from scripts.video import scenes
+        html = scenes.esc_mixed("من (0,0) إلى (-1,1)")
+        self.assertIn('<bdi dir="ltr">-1,1</bdi>', html)
+
     def test_a_version_number_is_not_a_list(self):
         from scripts.video import scenes
         html = scenes.esc_mixed("بايثون 3.11 أسرع")
