@@ -1,0 +1,226 @@
+{
+  "id": "pgexercises/updates--index",
+  "book": "pgexercises",
+  "title": "Modifying data (تعديل البيانات)",
+  "head_left": "pgexercises (تمارين SQL)",
+  "head_right": "Modifying data (تعديل البيانات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.0
+  },
+  "provenance": {
+    "page": "content/pgexercises/updates--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "code_source": "The page's own answer blocks for questions 4, 5, 7 and 8; leading tabs rendered as four spaces, SQL text unchanged. Questions 1, 2, 3, 6 and 9 have answer lines wider than the card box, so their ideas are taught in items and narration instead"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "pgx-u-p01",
+      "eyebrow": "من الفصل الرابع",
+      "eyebrow_en": "From chapter four",
+      "title": "تعديل البيانات",
+      "title_px": 96,
+      "title_en": "Modifying data",
+      "byline": "الفصل الرابع · تعديل البيانات",
+      "lede": "كيف تضيف صفوفًا وتحدّثها وتحذفها، ولماذا الشرط هو أهم ما في الجملة.",
+      "stats": [
+        {
+          "value": "9",
+          "label": "تمارين في الفصل"
+        },
+        {
+          "value": "3",
+          "label": "أفعال تغيّر البيانات"
+        },
+        {
+          "value": "1",
+          "label": "قاعدة: افحص الشرط أولًا"
+        }
+      ],
+      "reveal_at": "auto",
+      "duration": 16,
+      "narration": "في هذا الفصل ننتقل من القراءة إلى الكتابة: نضيف صفوفًا، ونحدّث صفوفًا، ونحذف صفوفًا، ونتعلم أن الشرط هو أهم ما في الجملة."
+    },
+    {
+      "template": "section",
+      "id": "pgx-u-p02",
+      "kicker": "لغة معالجة البيانات",
+      "kicker_en": "Data manipulation language",
+      "title": "ثلاثة أفعال تغيّر البيانات",
+      "title_px": 84,
+      "title_en": "Three verbs that change data",
+      "items": [
+        "الإدراج يضيف صفوفًا جديدة إلى الجدول",
+        "والتحديث يغيّر قيمًا في صفوف موجودة",
+        "والحذف يزيل صفوفًا كاملة",
+        "وثلاثتها لا تعيد صفوفًا كنتائج"
+      ],
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "العمليات التي تغيّر بياناتك تُجمع في لغة معالجة البيانات: الإدراج يضيف صفوفًا، والتحديث يغيّر قيمًا في صفوف موجودة، والحذف يزيل صفوفًا كاملة. وثلاثتها لا تعيد صفوفًا كما تعيدها استعلامات القراءة."
+    },
+    {
+      "template": "section",
+      "id": "pgx-u-p03",
+      "kicker": "التحديث",
+      "kicker_en": "Update",
+      "title": "غيّر قيمة في صف واحد",
+      "title_px": 84,
+      "title_en": "Change a value in one row",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "الجملة تبدأ بفعل التحديث ثم اسم الجدول",
+        "وكتلة التعيين تحدد العمود وقيمته الجديدة",
+        "وكتلة الشرط تحدد الصف الذي يتغير"
+      ],
+      "code": "update cd.facilities\n    set initialoutlay = 10000\n    where facid = 1;",
+      "code_caption": "سؤال ٤: تحديث تكلفة الإنشاء للمرفق الأول",
+      "reveal_at": "auto",
+      "duration": 21,
+      "narration": "التحديث يبدأ باسم الجدول، ثم كتلة التعيين التي تحدد العمود وقيمته الجديدة، ثم كتلة الشرط التي تحدد الصف الذي يتغير. وبدون شرط يتغير كل صف في الجدول."
+    },
+    {
+      "template": "section",
+      "id": "pgx-u-p04",
+      "kicker": "أكثر من صف",
+      "kicker_en": "More than one row",
+      "title": "عدة صفوف وأعمدة معًا",
+      "title_px": 84,
+      "title_en": "Several rows and columns at once",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "التعيين الواحد يجوز أن يحمل عدة أعمدة",
+        "والشرط يجوز أن يطابق عدة صفوف",
+        "فتتغير كل الصفوف المطابقة في جملة واحدة"
+      ],
+      "code": "update cd.facilities\n    set\n        membercost = 6,\n        guestcost = 30\n    where facid in (0,1);",
+      "code_caption": "سؤال ٥: تحديث تكلفتين لمرفقين",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "ويمكن في التعيين الواحد تغيير أكثر من عمود، وفي الشرط مطابقة أكثر من صف، فتتغير كل الصفوف المطابقة في جملة واحدة."
+    },
+    {
+      "template": "section",
+      "id": "pgx-u-p05",
+      "kicker": "الإدراج",
+      "kicker_en": "Insert",
+      "title": "أضف صفًا أو صفوفًا",
+      "title_px": 84,
+      "title_en": "Add one row or many",
+      "items": [
+        "الإدراج يذكر الأعمدة ثم قيمها بالترتيب",
+        "ويمكن إدراج عدة صفوف في جملة واحدة",
+        "والقيم يجوز أن تأتي من استعلام لا من قائمة"
+      ],
+      "reveal_at": "auto",
+      "duration": 19,
+      "narration": "الإدراج يذكر أسماء الأعمدة ثم قيمها بالترتيب نفسه، ويمكنه إدراج عدة صفوف في جملة واحدة، كما يجوز أن تأتي القيم من استعلام بدل قائمة صريحة."
+    },
+    {
+      "template": "section",
+      "id": "pgx-u-p06",
+      "kicker": "الحذف",
+      "kicker_en": "Delete",
+      "title": "احذف بشرط",
+      "title_px": 84,
+      "title_en": "Delete with a condition",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "الحذف يزيل صفوفًا كاملة لا أعمدة",
+        "وكتلة الشرط تحدد الصفوف التي تزول",
+        "والحذف بلا شرط يفرّغ الجدول كله"
+      ],
+      "code": "delete from cd.members where memid = 37;",
+      "code_caption": "سؤال ٨: حذف عضو واحد",
+      "reveal_at": "auto",
+      "duration": 19,
+      "narration": "الحذف يزيل صفوفًا كاملة، لا أعمدة، وكتلة الشرط تحدد الصفوف التي تزول. أما الحذف بلا شرط فيفرّغ الجدول كله، وهذا ما يفعله المثال التالي."
+    },
+    {
+      "template": "section",
+      "id": "pgx-u-p07",
+      "kicker": "بلا شرط",
+      "kicker_en": "No condition",
+      "title": "جملة واحدة تفرّغ الجدول",
+      "title_px": 84,
+      "title_en": "One statement empties the table",
+      "item_px": 32,
+      "item_pad": 12,
+      "items": [
+        "هذه الجملة تحذف كل حجوزات النادي",
+        "ولا يمكن التراجع عنها بعد التنفيذ",
+        "إلا داخل معاملة لم تُثبَّت بعد"
+      ],
+      "code": "delete from cd.bookings;",
+      "code_caption": "سؤال ٧: حذف كل الحجوزات",
+      "reveal_at": "auto",
+      "duration": 16,
+      "narration": "هذه الجملة تحذف كل حجوزات النادي، ولا يمكن التراجع عنها بعد التنفيذ، إلا إذا كانت داخل معاملة لم تُثبَّت بعد."
+    },
+    {
+      "template": "section",
+      "id": "pgx-u-p08",
+      "kicker": "قيم محسوبة",
+      "kicker_en": "Computed values",
+      "title": "اقرأ صفًا واكتب في آخر",
+      "title_px": 84,
+      "title_en": "Read one row, write another",
+      "items": [
+        "القيمة الجديدة يجوز أن تُحسب من صف آخر",
+        "فنقرأ تكلفة مرفق ونضربها في واحد فاصلة واحد",
+        "ونكتب الناتج في صف مختلف"
+      ],
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "والقيمة الجديدة يجوز أن تُحسب من صف آخر: نقرأ تكلفة مرفق، ونضربها في واحد فاصلة واحد، ونكتب الناتج في صف مختلف."
+    },
+    {
+      "template": "takeaway",
+      "id": "pgx-u-p09",
+      "eyebrow": "خلاصة الفصل",
+      "eyebrow_en": "What this chapter leaves you with",
+      "title": "الشرط قبل الفعل",
+      "title_px": 84,
+      "title_en": "The condition comes first",
+      "item_px": 33,
+      "item_pad": 14,
+      "items": [
+        "اقرأ الشرط قبل أن تنفّذ أي تعديل",
+        "وجرّب الجملة داخل معاملة ثم أثبتها",
+        "فما تحذفه أو تغيّره لا يعود بسهولة"
+      ],
+      "note": "لغة معالجة البيانات لا تسأل: هي تنفّذ ما كتبته حرفيًا.",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "خلاصة الفصل: اقرأ الشرط قبل أن تنفّذ، وجرّب الجملة داخل معاملة ثم أثبتها. فما تحذفه أو تغيّره لا يعود بسهولة."
+    },
+    {
+      "template": "closing",
+      "id": "pgx-u-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستعلامات التعاودية",
+      "title_px": 88,
+      "byline": "الفصل الخامس · الاستعلامات التعاودية",
+      "url": "/book/pgexercises/recursive/index/",
+      "note": "pgexercises",
+      "reveal_at": "auto",
+      "duration": 15,
+      "narration": "في الفصل التالي نعود إلى القراءة، لكن باستعلام يشير إلى نفسه: الاستعلامات التعاودية. تابع معنا."
+    }
+  ]
+}
