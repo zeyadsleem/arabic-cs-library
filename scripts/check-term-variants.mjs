@@ -180,6 +180,19 @@ function arabicWordKey(word) {
   else if (w.length - 2 >= 3 && (w.endsWith('ون') || w.endsWith('ين'))) w = w.slice(0, -2);
   // A trailing alif is a case ending (أصولاً), not part of the name.
   if (w.length > 3 && w.endsWith('ا')) w = w.slice(0, -1);
+  // A pronoun hanging off a preposition belongs to the sentence, not to the
+  // name: معامَل عليها, المُعامَلين عليهما and المعامَل عليه are one term, and
+  // whether the sentence needs a feminine plural or a dual is the sentence's
+  // business. The preposition stays and the clitic goes, so the three meet.
+  const AR_PREPOSITIONS = ['علي', 'في', 'من', 'الي', 'عن', 'ل', 'ب'];
+  const AR_CLITICS = ['هما', 'هم', 'هن', 'ها', 'كم', 'كن', 'نا', 'ه', 'ك', 'ي'];
+  for (const preposition of AR_PREPOSITIONS) {
+    if (!w.startsWith(preposition)) continue;
+    if (AR_CLITICS.includes(w.slice(preposition.length))) {
+      w = preposition;
+      break;
+    }
+  }
   return w;
 }
 

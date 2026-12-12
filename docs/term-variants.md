@@ -57,6 +57,7 @@ Differences that are spelling, not naming, are folded before anything is compare
 | Arabic article and the clitics that carry it | `التخزين المؤقت` / `تخزين مؤقت` |
 | Arabic sound plurals (`-ات`, `-ون`, `-ين`) | `سجلات` / `سجل` |
 | A trailing alif case ending | `أصولاً` / `أصول` |
+| A pronoun clitic on a preposition | `معامَل عليها` / `المُعامَلين عليهما` / `المعامَل عليه` |
 | A pronoun suffix, when the word without it is another name for the same term in the same run | `أصولك` folds onto `أصول`, but `فرعي` keeps its ي |
 
 The plural is folded in two places only, and this is the one asymmetry worth knowing:
@@ -88,6 +89,13 @@ sense appears on that page.
 | spacing | المسافة | a concrete distance between two things in a sentence | المسافة | the sentence says how far apart two things are, or what a space-* or gap-* utility sets |
 | mac | التحكّم في الوصول إلى الوسيط | Media Access Control: the protocol that arbitrates a shared link | التحكّم في الوصول إلى الوسيط | the sentence is about Ethernet, collisions, or who may transmit on a shared link |
 | mac | رمز مصادقة رسائل | Message Authentication Code: the integrity tag a key produces | رمز مصادقة رسائل | the sentence is about authentication, a tag, or a key rather than about a link |
+
+**One name per term across grammatical number.** A dual, a plural and a
+singular are the same name: `معامَل عليها`, `المُعامَلين عليهما` and `المعامَل عليه`
+are one term, and the number the sentence needs is the sentence's business, not a
+second name. The checker folds a pronoun clitic hanging off a preposition for this
+reason, and a pass that finds such a pair folds the sentence it sits in only when
+the sentence is wrong, never to satisfy a count.
 
 A term belongs here only when both senses are settled and a reviewer can tell
 them apart from the page. A word the library has not decided on stays a variant
