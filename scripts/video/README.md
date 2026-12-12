@@ -441,6 +441,26 @@ nothing between them. Lesson videos are not affected, because those come from
 reused as is: RTL figure, poster, `<track>` captions in Arabic, a download
 fallback. The lesson page renders it under the `<h1>` when the map has an entry.
 
+## Lesson labels
+
+A label is `<ordinal> · <short title>`, and the ordinal is the number the page's
+own heading gives it in its book. mit-6100l's lecture-01 reads الفيديو الأول
+because its heading says Lecture 1, whatever position the manifest's chapters
+array puts it in; where the two disagree it is because front matter sits ahead of
+the lessons, and the heading wins. The array is a cross-check for pages that do
+not state a number, never the source of the ordinal.
+
+The style comes from the book's own existing entries, and for a book's first
+video from the library's dominant form, `الفيديو <ordinal> · <title>`. A worker's
+report is not evidence for either, and neither is a label handed down in a
+message: on 2026-12-12 a mechanical reading of the array renumbered 47 labels,
+and thirty single-video books picked up a number from a chapter they were the
+only video of. Read the book, then label.
+
+One standing exception: a book whose only video covers a later chapter reads
+الفيديو الأول, because there is no sequence for it to join. When that book's first
+chapter gets a video, relabel the earlier one in the same commit and say so.
+
 ## Publishing one lesson video
 
 ```
