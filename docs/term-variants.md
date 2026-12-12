@@ -84,6 +84,8 @@ sense appears on that page.
 | graph | مخطط | a plotted chart of one quantity against another | مخطط | the sentence is about a figure drawn from data or from a function's values, with axes and a line that rises or falls |
 | scale | التحجيم | the CSS transform function | التحجيم | the sentence is about a `transform`, a `scale()` call, or a transform utility; kinney's tailwind-transition page is the reference |
 | scale | المقياس | a graduated set of sizes or values | المقياس | the sentence is about a scale a utility reads from, such as "a comprehensive scale of font size utilities"; kinney's text-styles page is the reference |
+| spacing | التباعد | the spacing scale a design system defines, its tokens and the utility family | التباعد | the sentence names the scale, a spacing token or variable, or the utilities as a family |
+| spacing | المسافة | a concrete distance between two things in a sentence | المسافة | the sentence says how far apart two things are, or what a space-* or gap-* utility sets |
 
 A term belongs here only when both senses are settled and a reviewer can tell
 them apart from the page. A word the library has not decided on stays a variant

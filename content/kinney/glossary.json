@@ -1069,6 +1069,12 @@
       "firstPage": "aws--s3-sdk-examples"
     },
     {
+      "en": "closing",
+      "ar": "خاتمة",
+      "firstPage": "react-performance--web-workers-with-react",
+      "firstSection": "react-performance"
+    },
+    {
       "en": "CloudFront distributions",
       "ar": "توزيعات CloudFront",
       "firstPage": "aws--creating-and-securing-an-aws-account"
@@ -3826,7 +3832,7 @@
     },
     {
       "en": "micro-frontend",
-      "ar": "الواجهة الأمامية المصغّرة",
+      "ar": "الواجهة المصغّرة",
       "firstPage": "react-performance--micro-frontend-performance"
     },
     {
@@ -3836,7 +3842,7 @@
     },
     {
       "en": "microfrontends",
-      "ar": "الواجهات الأمامية الدقيقة",
+      "ar": "الواجهات المصغّرة",
       "firstPage": "enterprise-ui--build-time-microfrontends"
     },
     {
@@ -4713,7 +4719,7 @@
     },
     {
       "en": "promise",
-      "ar": "وعدًا",
+      "ar": "وعد",
       "firstPage": "testing--how-tests-work",
       "firstSection": "testing"
     },
@@ -6511,6 +6517,12 @@
       "en": "third-party compatibility",
       "ar": "التوافق مع أطراف ثالثة",
       "firstPage": "react-performance--index"
+    },
+    {
+      "en": "third-party libraries",
+      "ar": "مكتبات الطرف الثالث",
+      "firstPage": "react-performance--concurrent-react-scheduling",
+      "firstSection": "react-performance"
     },
     {
       "en": "thresholds",

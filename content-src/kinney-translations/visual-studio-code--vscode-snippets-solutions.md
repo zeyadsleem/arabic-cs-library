@@ -116,7 +116,7 @@ title: "Visual Studio Code Snippet Exercise Solutions (حلول تمارين م�
 }
 ```
 
-## Promise (كائن الوعد)
+## Promise (الوعد)
 
 ```json
 {

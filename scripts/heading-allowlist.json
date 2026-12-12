@@ -327,5 +327,103 @@
     "kind": "clipped-arabic",
     "text": "Soft delete (الحذف الناعم)",
     "reason": "Correction: same نمط prefix, removed for the same reason."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/enterprise-ui--authentication-and-authorization.md",
+    "kind": "clipped-arabic",
+    "text": "Authentication in microfrontend architectures (المصادقة في معماريات الواجهات المصغّرة)",
+    "reason": "Recorded correction: microfrontends is الواجهات المصغّرة (docs/terminology-standard.md, the eight rulings closed on 2026-12-12), so the heading Arabic moved off the front-end phrasings onto the name the pages and the glossary already used."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/enterprise-ui--build-time-microfrontends.md",
+    "kind": "clipped-arabic",
+    "text": "Build-Time Microfrontends (الواجهات المصغّرة وقت البناء)",
+    "reason": "Recorded correction: microfrontends is الواجهات المصغّرة (docs/terminology-standard.md, the eight rulings closed on 2026-12-12), so the heading Arabic moved off the front-end phrasings onto the name the pages and the glossary already used."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/enterprise-ui--build-time-microfrontends.md",
+    "kind": "clipped-arabic",
+    "text": "Where build-time microfrontends start breaking (متى تبدأ الواجهات المصغّرة وقت البناء في الانهيار)",
+    "reason": "Recorded correction: microfrontends is الواجهات المصغّرة (docs/terminology-standard.md, the eight rulings closed on 2026-12-12), so the heading Arabic moved off the front-end phrasings onto the name the pages and the glossary already used."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/enterprise-ui--deployment-and-release-patterns.md",
+    "kind": "clipped-arabic",
+    "text": "Microfrontend deployment coordination (تنسيق نشر الواجهات المصغّرة)",
+    "reason": "Recorded correction: microfrontends is الواجهات المصغّرة (docs/terminology-standard.md, the eight rulings closed on 2026-12-12), so the heading Arabic moved off the front-end phrasings onto the name the pages and the glossary already used."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/enterprise-ui--design-systems-across-microfrontends.md",
+    "kind": "clipped-arabic",
+    "text": "Design Systems Across Microfrontends (أنظمة التصميم عبر الواجهات المصغّرة)",
+    "reason": "Recorded correction: microfrontends is الواجهات المصغّرة (docs/terminology-standard.md, the eight rulings closed on 2026-12-12), so the heading Arabic moved off the front-end phrasings onto the name the pages and the glossary already used."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/enterprise-ui--rspack-webpack-and-vite.md",
+    "kind": "clipped-arabic",
+    "text": "Microfrontends and module federation (الواجهات المصغّرة واتحاد الوحدات)",
+    "reason": "Recorded correction: microfrontends is الواجهات المصغّرة (docs/terminology-standard.md, the eight rulings closed on 2026-12-12), so the heading Arabic moved off the front-end phrasings onto the name the pages and the glossary already used."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--index.md",
+    "kind": "clipped-arabic",
+    "text": "React Compiler (مُصرّف React)",
+    "reason": "Recorded correction: React Compiler is مُصرّف React (docs/terminology-standard.md, the eight rulings), because it is a product name and المصرّف التلقائي describes it rather than naming it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--index.md",
+    "kind": "clipped-arabic",
+    "text": "React Compiler (مُصرّف React)",
+    "reason": "Recorded correction: React Compiler is مُصرّف React (docs/terminology-standard.md, the eight rulings), because it is a product name and المصرّف التلقائي describes it rather than naming it."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--micro-frontend-performance.md",
+    "kind": "clipped-arabic",
+    "text": "Micro-Frontend Performance (أداء الواجهات المصغّرة)",
+    "reason": "Recorded correction: microfrontends is الواجهات المصغّرة (docs/terminology-standard.md, the eight rulings closed on 2026-12-12), so the heading Arabic moved off the front-end phrasings onto the name the pages and the glossary already used."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--micro-frontend-performance.md",
+    "kind": "clipped-arabic",
+    "text": "Micro-frontend performance challenges (فهم تحدّيات الأداء في الواجهات المصغّرة)",
+    "reason": "Recorded correction: microfrontends is الواجهات المصغّرة (docs/terminology-standard.md, the eight rulings closed on 2026-12-12), so the heading Arabic moved off the front-end phrasings onto the name the pages and the glossary already used."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--micro-frontend-performance.md",
+    "kind": "clipped-arabic",
+    "text": "Cross-app communication (التواصل بين الواجهات المصغّرة)",
+    "reason": "Recorded correction: microfrontends is الواجهات المصغّرة (docs/terminology-standard.md, the eight rulings closed on 2026-12-12), so the heading Arabic moved off the front-end phrasings onto the name the pages and the glossary already used."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-performance--web-workers-with-react.md",
+    "kind": "clipped-arabic",
+    "text": "Closing (خاتمة)",
+    "reason": "Recorded correction: closing is خاتمة (docs/terminology-standard.md, the eight rulings), matching the other four Closing headings in the course."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/react-typescript--migrating-javascript-to-typescript.md",
+    "kind": "clipped-arabic",
+    "text": "Third-party libraries (التعامل مع مكتبات الطرف الثالث)",
+    "reason": "Recorded correction: third-party libraries is مكتبات الطرف الثالث (docs/terminology-standard.md, the eight rulings); الأطراف الثالثة moved to the singular الطرف."
+  },
+  {
+    "course": "kinney",
+    "page": "content/kinney/visual-studio-code--vscode-snippets-solutions.md",
+    "kind": "clipped-arabic",
+    "text": "Promise (الوعد)",
+    "reason": "Recorded correction: promise is وعد (docs/terminology-standard.md, the eight rulings); the row carried a case ending, not a name."
   }
 ]

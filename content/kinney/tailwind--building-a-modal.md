@@ -311,7 +311,7 @@ source: "https://stevekinney.com/courses/tailwind/building-a-modal"
 
 تحسينات التذييل:
 
-- `flex justify-end gap-3`: أزرار محاذاة إلى اليمين مع تباعد 12px بينها
+- `flex justify-end gap-3`: أزرار محاذاة إلى اليمين مع مسافة 12px بينها
 - زر إلغاء ثانوي بـ `border border-slate-300 bg-white`: حد خافت وخلفية بيضاء لوزن بصري أقل
 - زر حذف أساسي بـ `bg-red-600`: اللون الأحمر يشير إلى إجراء مدمّر
 - حالات تركيز و`transition-colors` متسقة عبر جميع العناصر التفاعلية

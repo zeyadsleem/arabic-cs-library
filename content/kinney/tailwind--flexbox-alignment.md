@@ -84,7 +84,7 @@ source: "https://stevekinney.com/courses/tailwind/flexbox-alignment"
 - `content-center` - توسيط الأسطر
 - `content-between` - مسافة بين الأسطر
 - `content-around` - مسافة حول الأسطر
-- `content-evenly` - تباعد متساوٍ
+- `content-evenly` - مسافة متساوية
 
 *محاذاة متعددة الأسطر — المثال 4 — [افتح المثال](https://stevekinney.com/generated/playgrounds/134b2ae712f7c4bd0790cb7dbc3d51e3b4a45dd404f5b6829227f04c057e87e2.html)*
 

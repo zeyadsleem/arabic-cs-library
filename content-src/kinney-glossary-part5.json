@@ -220,6 +220,12 @@
       "firstSection": "testing"
     },
     {
+      "en": "closing",
+      "ar": "خاتمة",
+      "firstPage": "react-performance--web-workers-with-react",
+      "firstSection": "react-performance"
+    },
+    {
       "en": "color palette",
       "ar": "لوحة الألوان",
       "firstPage": "tailwind--dark-mode",
@@ -923,7 +929,7 @@
     },
     {
       "en": "promise",
-      "ar": "وعدًا",
+      "ar": "وعد",
       "firstPage": "testing--how-tests-work",
       "firstSection": "testing"
     },
@@ -1268,6 +1274,12 @@
       "ar": "زخرفة النص",
       "firstPage": "tailwind--text-styles-and-font-families",
       "firstSection": "tailwind"
+    },
+    {
+      "en": "third-party libraries",
+      "ar": "مكتبات الطرف الثالث",
+      "firstPage": "react-performance--concurrent-react-scheduling",
+      "firstSection": "react-performance"
     },
     {
       "en": "top layer",
