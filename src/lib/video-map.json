@@ -281,6 +281,16 @@
       "sha256": "e16f2f294aa82860c38b6e95925f2c729e92f744b83583e91be51a999e0d1f07",
       "added": "2026-12-12"
     },
+    "/book/mckinsey-ar/agents-robots-us/index/": {
+      "label": "الفيديو الأول · الوكلاء والروبوتات ونحن",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/agents-robots-us--index.mp4",
+      "poster": "/media/mckinsey-ar/agents-robots-us--index-poster.jpg",
+      "captions": "/media/mckinsey-ar/agents-robots-us--index.ar.vtt",
+      "duration": "2:44",
+      "bytes": 4500665,
+      "sha256": "5bfad808a7ec4a8740b33c932021128669eb50158d7a848b315bf22a79789e85",
+      "added": "2026-12-12"
+    },
     "/book/missing-semester/course-shell/index/": {
       "label": "الفيديو الأول · نظرة عامة على المقرر والصدفة",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--course-shell--index.mp4",
