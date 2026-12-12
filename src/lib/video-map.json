@@ -172,6 +172,16 @@
       "sha256": "3d015cfb9e3b188bb5b9118a3852dc1b1865d20e8cf3859dc9eae68034eae5cd",
       "added": "2026-12-12"
     },
+    "/book/go-style/index/index/": {
+      "label": "الفيديو الأول · نظرة عامة على دليل أسلوب Go",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-style--index--index.mp4",
+      "poster": "/media/go-style/index--index-poster.jpg",
+      "captions": "/media/go-style/index--index.ar.vtt",
+      "duration": "2:57",
+      "bytes": 4240364,
+      "sha256": "46b904297f2cb2febb7caf08c9a17d1a808850cf6482783379520b1c6dd376d7",
+      "added": "2026-12-12"
+    },
     "/book/go-tasker/part1/index/": {
       "label": "الفيديو الأول · نظرة عامة على المشروع",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/go-tasker--part1--index.mp4",
@@ -209,6 +219,16 @@
       "duration": "4:32",
       "bytes": 9360311,
       "sha256": "d7d742c43ce17909e40b439e4a66e0f47925d35b117de12ee5f61fb26a144f51",
+      "added": "2026-12-12"
+    },
+    "/book/how-to-write-go-code/code-organization/index/": {
+      "label": "الفيديو الأول · تنظيم الشيفرة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/how-to-write-go-code--code-organization--index.mp4",
+      "poster": "/media/how-to-write-go-code/code-organization--index-poster.jpg",
+      "captions": "/media/how-to-write-go-code/code-organization--index.ar.vtt",
+      "duration": "3:20",
+      "bytes": 4809928,
+      "sha256": "7fc7aa2494595bc43f3ced4e93f72c0cf98193c906ee3e84642fcf9db8c1cf0b",
       "added": "2026-12-12"
     },
     "/book/hpbn/primer-on-latency-and-bandwidth/index/": {
@@ -303,6 +323,16 @@
       "sha256": "be3ccb8db8337961942fea30466db2dca1bb5c2c2dd22efc1fbd4b4a5154871a",
       "added": "2026-12-12"
     },
+    "/book/nand2tetris-2/project07/index/": {
+      "label": "الفيديو الأول · المشروع 7: الحساب على المكدس",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/nand2tetris-2--project07--index.mp4",
+      "poster": "/media/nand2tetris-2/project07--index-poster.jpg",
+      "captions": "/media/nand2tetris-2/project07--index.ar.vtt",
+      "duration": "3:12",
+      "bytes": 4886698,
+      "sha256": "d909b3fc161ba660c6345e6c5eabb96e819622af26b5c497cc848e3af539e00c",
+      "added": "2026-12-12"
+    },
     "/book/network-security/principles/index/": {
       "label": "الفيديو الأول · مبادئ تصميم الشبكات",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/network-security--principles--index.mp4",
@@ -341,6 +371,16 @@
       "duration": "3:29",
       "bytes": 5430803,
       "sha256": "bdef251e0215b2185bf76e65f4a7814a74c4265a8adaa7b637b10da768ba3ff6",
+      "added": "2026-12-12"
+    },
+    "/book/open-workbook-cryptology/ch01/index/": {
+      "label": "الفيديو الأول · مقدّمات: من شيفرة قيصر إلى القرص الواحد",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/open-workbook-cryptology--ch01--index.mp4",
+      "poster": "/media/open-workbook-cryptology/ch01--index-poster.jpg",
+      "captions": "/media/open-workbook-cryptology/ch01--index.ar.vtt",
+      "duration": "3:18",
+      "bytes": 5033535,
+      "sha256": "cc7bc3d5609ba294ff93043ba8bbce4fd55202180ce625cad12d99a2e18dd8d8",
       "added": "2026-12-12"
     },
     "/book/ostep/cpu-intro/index/": {

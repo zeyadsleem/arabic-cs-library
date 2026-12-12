@@ -1,0 +1,222 @@
+{
+  "id": "nand2tetris-2/project07",
+  "book": "nand2tetris-2",
+  "title": "Project 7: Virtual Machine I - Stack Arithmetic (المشروع 7: الآلة الافتراضية I - الحساب على المكدس)",
+  "head_left": "Nand2Tetris Part II (من الآلة الافتراضية إلى نظام التشغيل)",
+  "head_right": "Project by project (المشروع 7)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.0
+  },
+  "provenance": {
+    "page": "content/nand2tetris-2/project07--index.md",
+    "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription"
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "المشروع 7 · الآلة الافتراضية",
+      "kicker_en": "Project 7 · Virtual Machine I",
+      "title": "الحساب على المكدس",
+      "title_en": "Stack Arithmetic",
+      "title_px": 104,
+      "item_px": 40,
+      "item_pad": 26,
+      "items": [
+        "مترجم من VM إلى Hack",
+        "أوامر حسابية على المكدس",
+        "أوامر الوصول إلى الذاكرة",
+        "خمسة برامج اختبار"
+      ],
+      "id": "nand2tetris-2-project07-p01",
+      "reveal_at": "auto",
+      "narration": "نبدأ الجزء الثاني بسؤال عملي: كيف تُنفَّذ برامج الآلة الافتراضية على آلة Hack؟ في هذا المشروع نبني مترجمًا يحوّل أوامر VM إلى تجميع Hack، ونركّز على الحساب على المكدس والوصول إلى الذاكرة، ونترك التحكم في البرنامج للمشروع الثامن."
+    },
+    {
+      "template": "section",
+      "kicker": "الخلفية",
+      "kicker_en": "Background",
+      "title": "لماذا آلة افتراضية؟",
+      "title_en": "Why a virtual machine",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "مصرّفات Java تُولّد bytecode",
+        "bytecode يعمل على JVM أو CLR",
+        "ترجمته إلى لغة الآلة المضيفة",
+        "هذا ما نبنيه في المشروعين 7 و8"
+      ],
+      "id": "nand2tetris-2-project07-p02",
+      "reveal_at": "auto",
+      "narration": "لماذا آلة افتراضية أصلًا؟ لأن مصرّفات Java تولّد شيفرة وسيطة تُسمّى bytecode تعمل على آلة مثل JVM، وإحدى طرق تنفيذها أن نترجمها إلى لغة آلة الحاسوب المضيف. وهذا ما نبنيه في المشروعين 7 و8."
+    },
+    {
+      "template": "section",
+      "kicker": "الهدف والعقد",
+      "kicker_en": "Objective and contract",
+      "title": "ما نبنيه بالضبط",
+      "title_en": "What we build",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "مترجم VM إلى Hack",
+        "مواصفة VM الجزء الأول",
+        "التعيين القياسي على Hack",
+        "ملفات .vm إلى ملفات .asm"
+      ],
+      "id": "nand2tetris-2-project07-p03",
+      "reveal_at": "auto",
+      "narration": "العقد واضح: مترجم من VM إلى Hack يطابق مواصفة الجزء الأول والتعيين القياسي على منصة Hack. تأخذه ملفات VM المرفقة وتنتج تجميعًا، وعند تشغيله على محاكي CPU يعطي النتائج المطلوبة في سكربتات الاختبار."
+    },
+    {
+      "template": "section",
+      "kicker": "المرحلة الأولى",
+      "kicker_en": "Stage I",
+      "title": "تسعة أوامر حسابية",
+      "title_en": "Stage I: stack arithmetic",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الأوامر الحسابية والمنطقية التسعة",
+        "مع أمر push للثابت",
+        "كل أمر يعمل على قمة المكدس",
+        "النتيجة تعود إلى المكدس"
+      ],
+      "code": "push constant 3\npush constant 5\nadd",
+      "code_caption": "من قسم التنفيذ المقترح: مثال المرحلة الأولى",
+      "id": "nand2tetris-2-project07-p04",
+      "reveal_at": "auto",
+      "narration": "المرحلة الأولى هي الحساب على المكدس: الأوامر التسعة الحسابية والمنطقية، ومعها الأمر push للثابت. ندفع ثلاثة، ثم خمسة، ثم نجمع، فيصبح على المكدس ثمانية. كل أمر يقرأ من القمة ويكتب فيها."
+    },
+    {
+      "template": "section",
+      "kicker": "المرحلة الثانية",
+      "kicker_en": "Stage II",
+      "title": "مقاطع الذاكرة الثمانية",
+      "title_en": "Stage II: memory access",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "constant أولا، وقد انتهيت منه",
+        "ثم local و argument",
+        "ثم this و that",
+        "ثم pointer و temp",
+        "وأخيرا static"
+      ],
+      "id": "nand2tetris-2-project07-p05",
+      "reveal_at": "auto",
+      "narration": "المرحلة الثانية هي الوصول إلى الذاكرة: تنفيذ كامل لأوامر push و pop على المقاطع الثمانية. ابدأ من constant، ثم local و argument و this و that، ثم pointer و temp مع تعديل قاعدتي this و that، وأخيرًا static."
+    },
+    {
+      "template": "section",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "مدخل واحد ومخرج واحد",
+      "title_en": "One input, one output",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "المدخل: اسم ملف واحد",
+        "المخرج: ملف تجميع في المجلد نفسه",
+        "المسار قد يكون جزءا من الاسم"
+      ],
+      "code": "VMTranslator fileName.vm\nfileName.asm",
+      "code_caption": "من قسم الاستخدام: المدخل والمخرج",
+      "id": "nand2tetris-2-project07-p06",
+      "reveal_at": "auto",
+      "narration": "الاستخدام بسيط: اسم ملف VM واحد يدخل، وملف تجميع بامتداد asm يخرج في المجلد نفسه. وقد يحمل الاسم مسارًا كاملًا، فتعامل معه كما هو."
+    },
+    {
+      "template": "section",
+      "kicker": "الاختبار",
+      "kicker_en": "Testing",
+      "title": "خمسة برامج اختبار",
+      "title_en": "Five test programs",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "SimpleAdd لجمع ثابتين",
+        "StackTest لتسلسل العمليات",
+        "BasicTest لعدة مقاطع",
+        "PointerTest للمؤشر",
+        "StaticTest للمقطع الساكن"
+      ],
+      "id": "nand2tetris-2-project07-p07",
+      "reveal_at": "auto",
+      "narration": "خمسة برامج تختبر التدرج: SimpleAdd و StackTest للحساب، و BasicTest و PointerTest و StaticTest للذاكرة. لكل برنامج شيفرة وسكربت تشغيل على محاكي VM وسكربت اختبار وملف مقارنة."
+    },
+    {
+      "template": "section",
+      "kicker": "نقطة يسهل الخلط فيها",
+      "kicker_en": "A point that is easy to mix up",
+      "title": "التهيئة ليست مهمتك",
+      "title_en": "Bootstrap is not your job",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "التهيئة وتخطيط الذاكرة للمشروع 8",
+        "سكربتات الاختبار تتولاهما هنا",
+        "مخرجك ترجمة أوامر المدخل",
+        "ولا شيء غير ذلك"
+      ],
+      "id": "nand2tetris-2-project07-p08",
+      "reveal_at": "auto",
+      "narration": "هنا نقطة يسهل الخلط فيها: التهيئة وتخطيط الذاكرة من عمل المشروع الثامن، وتتولاهما هنا سكربتات الاختبار. مخرجك ترجمة أوامر الملف المدخل، ولا شيء غير ذلك."
+    },
+    {
+      "template": "section",
+      "kicker": "الخطوات",
+      "kicker_en": "The steps",
+      "title": "ترتيب العمل",
+      "title_en": "The order of work",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "شغّل البرنامج على محاكي VM",
+        "ترجمه، ثم افحص ملف asm",
+        "اختبره على محاكي CPU",
+        "أصلح قبل أن تنتقل",
+        "احفظ نسخة للمشروع 8"
+      ],
+      "id": "nand2tetris-2-project07-p09",
+      "reveal_at": "auto",
+      "narration": "واتبع الترتيب: شغّل البرنامج على محاكي VM لتعرف السلوك المقصود، ثم ترجمه، ثم افحص ملف التجميع، ثم اختبره على محاكي CPU بسكربت الاختبار وملف المقارنة. واحفظ نسخة من المترجم قبل المشروع الثامن."
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المشروع",
+      "eyebrow_en": "Project takeaway",
+      "title": "ما يبقى بعد المشروع 7",
+      "title_en": "What stays with you",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "VM طبقة وسيطة بين اللغات والآلة",
+        "الحساب كله يدور على المكدس",
+        "المقاطع الثمانية خريطة الذاكرة",
+        "هذا المترجم أساس المشروع 8"
+      ],
+      "id": "nand2tetris-2-project07-p10",
+      "reveal_at": "auto",
+      "narration": "خلاصة: الآلة الافتراضية طبقة وسيطة بين اللغة والآلة، والحساب كله يدور على المكدس، والمقاطع الثمانية خريطة الذاكرة. وهذا المترجم أساس المشروع الثامن."
+    }
+  ]
+}
