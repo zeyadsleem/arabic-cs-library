@@ -108,6 +108,8 @@ and stays red: this table is a decision, not a way to silence one.
 
 The first five lines are the numbers to put in a report: pages, gloss sites, and then the three counts.
 
+Every distinct spelling inside a group prints on its own line with its own count and its own sites. A name that folds several spellings together (diacritics, a hamza form, a pronoun suffix) used to print one of them with the group's total, so a stray site read as a repetition of the majority and the difference it carried was invisible. If a count is above one, the sites under it are the evidence, and each spelling now has its own.
+
 Exit codes:
 
 - `1` on a real conflict: two names for one term, in the glossary or on the pages.

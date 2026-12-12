@@ -426,12 +426,17 @@ function groupNames(records, termOf, arabicOf, whereOf) {
     const name = arabicKey(arabicOf(record));
     if (!name) continue;
     const bucket = raw.get(term);
-    if (!bucket.has(name)) bucket.set(name, { count: 0, raws: new Map(), sites: [] });
+    if (!bucket.has(name)) bucket.set(name, { count: 0, raws: new Map(), formSites: new Map(), sites: [] });
     const entry = bucket.get(name);
     entry.count += 1;
     const form = tidy(arabicOf(record));
     entry.raws.set(form, (entry.raws.get(form) || 0) + 1);
-    if (whereOf) entry.sites.push(whereOf(record));
+    if (!entry.formSites.has(form)) entry.formSites.set(form, []);
+    if (whereOf) {
+      const where = whereOf(record);
+      entry.sites.push(where);
+      entry.formSites.get(form).push(where);
+    }
   }
 
   const groups = new Map();
@@ -440,19 +445,34 @@ function groupNames(records, termOf, arabicOf, whereOf) {
     const folded = new Map();
     for (const [name, entry] of bucket) {
       const target = foldPronoun(name, known);
-      if (!folded.has(target)) folded.set(target, { count: 0, raws: new Map(), sites: [] });
+      if (!folded.has(target)) folded.set(target, { count: 0, raws: new Map(), formSites: new Map(), sites: [] });
       const into = folded.get(target);
       into.count += entry.count;
       into.sites.push(...entry.sites);
       for (const [form, count] of entry.raws) into.raws.set(form, (into.raws.get(form) || 0) + count);
+      for (const [form, where] of entry.formSites) {
+        if (!into.formSites.has(form)) into.formSites.set(form, []);
+        into.formSites.get(form).push(...where);
+      }
     }
+    // One folded name can be written in several spellings: diacritics, a hamza
+    // form, a pronoun suffix. Keeping only the commonest spelling and its total
+    // hid the others inside a count, so the report printed a stray as part of a
+    // majority it did not belong to. Every distinct spelling keeps its own count
+    // and its own sites.
     const names = [...folded.entries()]
-      .map(([key, value]) => ({
-        key,
-        raw: [...value.raws.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'ar'))[0][0],
-        count: value.count,
-        sites: value.sites,
-      }))
+      .map(([key, value]) => {
+        const forms = [...value.raws.entries()]
+          .map(([form, count]) => ({ raw: form, count, sites: value.formSites.get(form) || [] }))
+          .sort((a, b) => b.count - a.count || a.raw.localeCompare(b.raw, 'ar'));
+        return {
+          key,
+          raw: forms[0] ? forms[0].raw : '',
+          count: value.count,
+          sites: value.sites,
+          forms,
+        };
+      })
       .sort((a, b) => b.count - a.count || a.raw.localeCompare(b.raw, 'ar'));
     groups.set(term, names);
   }
@@ -577,10 +597,16 @@ function analyse(course) {
 
 function printNames(names, withSites) {
   for (const name of names) {
-    console.log(`   ${String(name.count).padStart(3)}x  ${name.raw}`);
-    if (withSites) {
-      const where = name.sites.map((site) => `${site.file}:${site.line}`).join(', ');
-      console.log(`         ${where}`);
+    // Every distinct spelling is its own line with its own count. A name that
+    // folded several spellings together used to print one of them with the total,
+    // which read as one spelling written N times.
+    const forms = name.forms && name.forms.length ? name.forms : [{ raw: name.raw, count: name.count, sites: name.sites || [] }];
+    for (const form of forms) {
+      console.log(`   ${String(form.count).padStart(3)}x  ${form.raw}`);
+      if (withSites) {
+        const where = form.sites.map((site) => `${site.file}:${site.line}`).join(', ');
+        console.log(`         ${where}`);
+      }
     }
   }
 }
