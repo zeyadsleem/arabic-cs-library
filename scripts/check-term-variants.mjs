@@ -323,6 +323,15 @@ function splitGloss(left, right, maxWords) {
   const first = tidy(left.replace(/[*_`]/g, ''));
   const second = tidy(right.replace(/[*_`]/g, ''));
   if (!first || !second) return null;
+  // Bold prose emphasis around a LaTeX variable is not a term pair:
+  // **الحالة \(k\).** arrives as the two halves `الحالة \` and `k\`, and
+  // **C (الالتزام)** is a single letter on the Latin side. A backslash means a
+  // fragment of mathematics, and a Latin half that is one letter is a variable,
+  // so neither names anything. Dropped here rather than renamed on the page.
+  if (/\\/.test(first) || /\\/.test(second)) return null;
+  const latinLetters = (text) => text.replace(/[^A-Za-z]/g, '');
+  if (!ARABIC.test(first) && latinLetters(first).length === 1) return null;
+  if (!ARABIC.test(second) && latinLetters(second).length === 1) return null;
   // A bold span holding a markdown link is a link whose text happens to be
   // Arabic, not a term pair: **[تضييق الأنواع](https://…)**.
   if (/\]\(|https?:|www\./.test(first) || /\]\(|https?:|www\./.test(second)) return null;
