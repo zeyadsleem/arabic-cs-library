@@ -1,0 +1,102 @@
+{
+ "id": "mathematics-for-cs/7-6-1-binary-branching",
+ "book": "mathematics-for-cs",
+ "title": "Binary Branching (التفريع الثنائي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "kicker": "القسم 7.6.1 · الفصل 7",
+   "title": "التفريع الثنائي",
+   "title_en": "Binary Branching",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "duration": 22,
+   "items": [
+    "ورقة أو فرعان",
+    "والثنائي هو الأكثر شيوعًا",
+    "وهو كافٍ لكل الأفكار المهمة"
+   ],
+   "narration": "الأشجار في الأمثلة إما ورقة واحدة لا تفريع فيها، وإما فرع ثنائي إلى اليسار وإلى اليمين. والسماح بأكثر من فرعين مهم في بعض التطبيقات، لكن التفريع الثنائي هو الأكثر شيوعًا، وهو كافٍ لتوضيح كل الأفكار المهمة.",
+   "id": "mcs-7-6-1-binary-branching-p01",
+   "template": "section",
+   "reveal_at": "auto"
+  },
+  {
+   "kicker": "النهج المجرّد",
+   "kicker_en": "The abstract approach",
+   "title": "لا نهتمّ بالتمثيل",
+   "title_en": "Ignore the representation",
+   "duration": 22,
+   "items": [
+    "نفترض مجموعة من الأشجار",
+    "ومحمولًا يخبرنا: ورقة أم لا",
+    "ودالتين للفرعين"
+   ],
+   "narration": "ثمة طرائق كثيرة لتمثيل الأشجار بنية بيانات حاسوبية، لكننا نتخذ نهجًا مجردًا يمكّننا من فهم الأشجار دون أن نشغل أنفسنا بكيفية تمثيلها. نفترض مجموعة من الأشياء تمثل أشجارًا، ومحمولًا يخبرنا هل الشجرة ورقة، ودالتين للفرع الأيسر والأيمن.",
+   "id": "mcs-7-6-1-binary-branching-p02",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "kicker": "الميزة",
+   "kicker_en": "The payoff",
+   "title": "البرهان لا يعتمد على التمثيل",
+   "title_en": "Proofs survive representations",
+   "duration": 22,
+   "items": [
+    "ما نبرهنه هنا يصحّ لأي تمثيل",
+    "ولا نكرّر البرهان لكل لغة برمجة",
+    "وهذا معنى التجريد"
+   ],
+   "narration": "الميزة أن كل ما نبرهنه هنا يصح لأي تمثيل، فلا نكرر البرهان لكل لغة برمجة أو بنية ذاكرة. وهذا هو معنى التجريد: نثبت الخصائص عن البنية نفسها، لا عن طريقة كتابتها.",
+   "id": "mcs-7-6-1-binary-branching-p03",
+   "template": "section",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "ورقة أو فرعان",
+   "title_en": "Leaf or two branches",
+   "duration": 16,
+   "items": [
+    "محمول ورقة، ودالتا فرع",
+    "والتعريف المجرّد يكفي",
+    "والتفريع الثنائي يغطي الأفكار"
+   ],
+   "narration": "خلاصة: محمول يحدد الأوراق، ودالتان تحددان الفرعين، وهذا كل ما نحتاجه. والتعريف المجرد يجعل البراهين مستقلة عن التمثيل.",
+   "id": "mcs-7-6-1-binary-branching-p04",
+   "reveal_at": "auto",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-binary-branching.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
