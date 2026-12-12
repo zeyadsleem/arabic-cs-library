@@ -5,10 +5,11 @@ Run from the repo root: python3 -m unittest scripts.video.test_render_probe
 
 import json
 import os
+import subprocess
 import tempfile
 import unittest
 
-from scripts.video import qc, render
+from scripts.video import assemble, qc, render
 
 
 class HeadWrap(unittest.TestCase):
@@ -60,3 +61,98 @@ class ProbeVersion(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PaintedBoxes(unittest.TestCase):
+    """A wrapper paints past the frame while the text inside it fits, so the
+    box the probe used to watch measured clean on a card whose background was
+    cut off by the edge."""
+
+    def test_a_background_past_the_frame_is_reported(self):
+        probe = {"fonts": {}, "overflow": [], "painted": [
+            {"tag": "div", "cls": "code", "what": "background",
+             "top": 481, "bottom": 1085, "left": 96, "right": 1800}]}
+        found = qc.gate_render({"s-01-A": probe})
+        self.assertEqual(len(found), 1)
+        self.assertIn("painted box leaves the frame", found[0])
+        self.assertIn("class=\"code\"", found[0])
+
+    def test_a_block_taller_than_its_box_is_reported(self):
+        probe = {"fonts": {}, "overflow": [], "clippedY": [
+            {"tag": "pre", "cls": "", "scrollH": 640, "clientH": 560}]}
+        found = qc.gate_render({"s-01-A": probe})
+        self.assertEqual(len(found), 1)
+        self.assertIn("taller than its box", found[0])
+
+    def test_a_card_that_paints_nothing_odd_passes(self):
+        probe = {"fonts": {}, "overflow": [], "painted": [], "clippedY": []}
+        self.assertEqual(qc.gate_render({"s-01-A": probe}), [])
+
+
+class PaintedClearance(unittest.TestCase):
+    """Measured on the PNG, so a padded background counts even when the text
+    inside it fits the frame."""
+
+    def setUp(self):
+        self.dir = tempfile.mkdtemp()
+
+    def _card(self, name, bar_top, bar_h=40):
+        out = os.path.join(self.dir, name)
+        subprocess.run(
+            ["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+             f"color=c=0xf5efe3:s=1920x1080,drawbox=x=100:y={bar_top}:w=800:h={bar_h}:"
+             f"color=0x171a1f:t=fill", "-frames:v", "1", out], check=True)
+        return out
+
+    def test_a_background_flush_with_the_edge_fails(self):
+        png = self._card("flush.png", 1080 - 40 - 4)
+        self.assertEqual(qc.painted_bottom(png), 1075)
+        problems, notes = qc.gate_painted([("s-01-A", png)])
+        self.assertEqual(len(problems), 1)
+        self.assertIn("runs into the bottom edge", problems[0])
+        self.assertIn("4px", problems[0])
+
+    def test_a_tight_card_is_reported_and_passes(self):
+        png = self._card("tight.png", 1080 - 40 - 40)
+        problems, notes = qc.gate_painted([("s-01-A", png)])
+        self.assertEqual(problems, [])
+        self.assertEqual(len(notes), 1)
+        self.assertIn("40px", notes[0])
+
+    def test_a_clear_card_passes_silently(self):
+        png = self._card("clear.png", 600)
+        self.assertEqual(qc.gate_painted([("s-01-A", png)]), ([], []))
+
+    def test_an_empty_card_reports_nothing(self):
+        png = self._card("empty.png", 0, bar_h=1)
+        png2 = os.path.join(self.dir, "blank.png")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+                        "color=c=0xf5efe3:s=1920x1080", "-frames:v", "1", png2],
+                       check=True)
+        self.assertIsNone(qc.painted_bottom(png2))
+        self.assertEqual(qc.gate_painted([("s-01-A", png2)]), ([], []))
+
+
+class PosterTiming(unittest.TestCase):
+    """The poster is the first frame a reader sees; it must not photograph a
+    card whose second state is still hidden."""
+
+    def test_derived_after_the_reveal(self):
+        at, early = assemble.poster_sample_at({}, 4.198, 20)
+        self.assertAlmostEqual(at, 4.798)
+        self.assertFalse(early)
+
+    def test_no_reveal_keeps_the_old_default(self):
+        self.assertEqual(assemble.poster_sample_at({}, 0, 20), (1.5, False))
+
+    def test_an_explicit_at_after_the_reveal_is_kept(self):
+        self.assertEqual(assemble.poster_sample_at({"at": 5.6}, 4.198, 20), (5.6, False))
+
+    def test_an_explicit_at_before_the_reveal_is_reported(self):
+        at, early = assemble.poster_sample_at({"at": 3.6}, 4.198, 20)
+        self.assertEqual(at, 3.6)
+        self.assertTrue(early)
+
+    def test_the_sample_stays_inside_the_scene(self):
+        at, _ = assemble.poster_sample_at({}, 9.5, 10)
+        self.assertLessEqual(at, 9.8)

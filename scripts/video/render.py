@@ -21,7 +21,9 @@ STAGE = (1920, 1080)
 
 # Bumped whenever the probe measures something new, so a card rendered by an
 # older probe is rendered again instead of passing on a check it never ran.
-PROBE_VERSION = 2
+# 3: painted boxes and vertical clipping, after a card shipped with its code
+# block's background cut by the bottom edge while the probe reported nothing.
+PROBE_VERSION = 3
 
 PROBE_JS = r"""
 <script>
@@ -109,7 +111,44 @@ window.addEventListener('load', async () => {
       headLines.push({ text: (el.textContent || '').trim(), lines: tops.size });
     }
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines }));
+  // A padded wrapper paints past the frame even when the text inside it fits:
+  // the code block's tan background is on .code, not on the pre, so measuring
+  // the pre's box says nothing about whether that background is clipped. Measure
+  // every element that paints something of its own - a background or a border -
+  // instead of a list of selectors a new wrapper can fall outside of.
+  const painted = [];
+  document.querySelectorAll('body *').forEach((el) => {
+    const cs = getComputedStyle(el);
+    const bg = !!cs.backgroundColor && !/^(transparent|rgba\(0, 0, 0, 0\))$/.test(cs.backgroundColor);
+    const border = ['Top', 'Right', 'Bottom', 'Left'].some((side) => {
+      const st = cs['border' + side + 'Style'];
+      return st && st !== 'none' && parseFloat(cs['border' + side + 'Width']) > 0;
+    });
+    if (!bg && !border) return;
+    const r = el.getBoundingClientRect();
+    if (r.width < 2 || r.height < 2) return;
+    if (r.bottom > 1081 || r.right > 1921 || r.left < -1 || r.top < -1) {
+      painted.push({
+        tag: el.tagName.toLowerCase(), cls: String(el.className || ''),
+        what: bg && border ? 'background and border' : (bg ? 'background' : 'border'),
+        top: Math.round(r.top), bottom: Math.round(r.bottom),
+        left: Math.round(r.left), right: Math.round(r.right),
+      });
+    }
+  });
+  // A block taller than its own box loses its last lines without the box
+  // growing, so the overflow check above passes it. scrollHeight is the only
+  // place that shows it.
+  const clippedY = [];
+  document.querySelectorAll('pre, .code, .cbody, .items, .late').forEach((el) => {
+    if (el.clientHeight > 0 && el.scrollHeight > el.clientHeight + 1) {
+      clippedY.push({
+        tag: el.tagName.toLowerCase(), cls: String(el.className || ''),
+        scrollH: el.scrollHeight, clientH: el.clientHeight,
+      });
+    }
+  });
+  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, painted, clippedY }));
 });
 </script>
 """

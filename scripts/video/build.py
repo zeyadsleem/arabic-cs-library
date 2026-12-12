@@ -456,6 +456,20 @@ def main(argv=None):
     video_path = os.path.join(out_dir, f"{stem}.mp4")
     poster_cfg = spec.get("poster") or {}
     poster_index = poster_cfg.get("scene", 0)
+    poster_scene = built[poster_index] if poster_index < len(built) else (built[0] if built else {})
+    # The poster is the first thing a reader sees, so it must not photograph a
+    # card whose second state is still hidden. Derived from the scene's reveal,
+    # and an explicit poster.at before that reveal is reported, not obeyed.
+    poster_at, poster_early = assemble.poster_sample_at(
+        poster_cfg, poster_scene.get("reveal_at"), poster_scene.get("duration"))
+    poster_problems = []
+    if poster_early:
+        poster_problems.append(
+            f"poster is sampled at {poster_at}s, before the reveal at "
+            f"{float(poster_scene.get('reveal_at') or 0)}s in scene {poster_index} "
+            f"({poster_scene.get('id')}): the frame shows the card with its second "
+            f"state still hidden. Move poster.at past the reveal, or drop it and "
+            f"let the build derive it.")
     poster_path = os.path.join(out_dir, "poster.jpg")
     # A leftover raise file means an earlier mux died in the audio raise. The mp4
     # beside it looks complete and is not, so refuse to resume from it and say
@@ -489,7 +503,7 @@ def main(argv=None):
         print(f"mux: {video_path} reused", flush=True)
     else:
         assemble.build(built, audio_path, video_path, work,
-                       poster_scene=poster_index, poster_at=poster_cfg.get("at", 1.5),
+                       poster_scene=poster_index, poster_at=poster_at,
                        crf=args.crf, audio_kbps=args.audio_kbps, true_peak=args.true_peak)
         # The uploader wants the poster beside the video, not buried in work/.
         shutil.copyfile(os.path.join(work, "poster.jpg"), poster_path)
@@ -535,9 +549,15 @@ def main(argv=None):
               flush=True)
         gates = {}
 
+    clearance_notes = []
+
     def run_gate(name):
         if name == "render":
-            return qc.gate_text(spec) + qc.gate_render(probes)
+            cards = [(f"{s['id']}-A", s["a_png"]) for s in built]
+            cards += [(f"{s['id']}-B", s["b_png"]) for s in built if s.get("b_png")]
+            painted_problems, notes = qc.gate_painted(cards)
+            clearance_notes.extend(notes)
+            return qc.gate_text(spec) + qc.gate_render(probes) + painted_problems
         if name == "media":
             return qc.gate_media(video_path, total, total if has_audio else None,
                                  segments=len(built))
@@ -549,7 +569,7 @@ def main(argv=None):
         if name == "cuts":
             return qc.gate_cuts(video_path, starts, pngs, work, intended_dips=len(built) - 1)
         if name == "poster":
-            return qc.gate_poster(poster_path)
+            return qc.gate_poster(poster_path) + poster_problems
         if name == "captions":
             return qc.gate_captions(caps.qc_cues(cue_list, total))
         raise SystemExit(f"unknown gate {name!r}; pick from {', '.join(GATE_NAMES)}")
@@ -580,6 +600,9 @@ def main(argv=None):
         "skipped": [] if has_audio else ["audio gates (no narration clips supplied)"],
         "captions": {"vtt": vtt_path, "srt": srt_path, "cues": len(cue_list)},
         "poster_frame": poster_path,
+        "poster": {"scene": poster_index, "at": poster_at,
+                   "reveal_at": float(poster_scene.get("reveal_at") or 0)},
+        "clearance_notes": clearance_notes,
         "bytes": os.path.getsize(video_path),
         "size_warning": qc.size_warning(video_path),
         "narration": narration,
