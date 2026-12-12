@@ -8,6 +8,11 @@
   "scene": 0,
   "at": 5.6
  },
+ "provenance": {
+  "page": "content/missing-semester/version-control--index.md",
+  "page_commit": "9ccafeb1e736a7477c0dc63adebf1dbb43e7d20b",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
  "next": null,
  "scenes": [
   {

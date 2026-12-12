@@ -562,6 +562,16 @@
       "sha256": "07c86ac162df705f3278e554387aa8e819565964a615800e7e129c4412d2c3dd",
       "added": "2026-12-12"
     },
+    "/book/missing-semester/version-control/index/": {
+      "label": "الفيديو الخامس · التحكم في الإصدارات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/missing-semester--version-control--index.mp4",
+      "poster": "/media/missing-semester/version-control--index-poster.jpg",
+      "captions": "/media/missing-semester/version-control--index.ar.vtt",
+      "duration": "2:50",
+      "bytes": 4855946,
+      "sha256": "28e875b879106f78c30fc07c1c4961a34edc4892585411e4562dd85b39cf1d75",
+      "added": "2026-12-12"
+    },
     "/book/mit-6100l/lecture-01/index/": {
       "label": "الفيديو الأول · مقدمة",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mit-6100l--lecture-01--index.mp4",
@@ -863,6 +873,16 @@
       "duration": "2:59",
       "bytes": 4427358,
       "sha256": "c369a02291adb0cbc14eb75b8dd2717135602a31f8cb6a8a2aed0bb3e78f105e",
+      "added": "2026-12-12"
+    },
+    "/book/select-star-sql/questions/index/": {
+      "label": "الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/questions--index.mp4",
+      "poster": "/media/select-star-sql/questions--index-poster.jpg",
+      "captions": "/media/select-star-sql/questions--index.ar.vtt",
+      "duration": "3:02",
+      "bytes": 4679208,
+      "sha256": "728876dd0d4194f130fbe6ac50a7b1b9b7f14be9f9e78cf009c79b9be5364d1a",
       "added": "2026-12-12"
     },
     "/book/sicp/c1-building-abstractions-with-procedures/index/": {
