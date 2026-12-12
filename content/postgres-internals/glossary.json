@@ -5,7 +5,7 @@
   "terms": [
     {
       "en": "AIO",
-      "ar": "الإدخال/الإخراج غير المتزامن",
+      "ar": "إدخال/إخراج غير متزامن",
       "firstPage": "pgsql08--index",
       "firstSection": "8.5. Asynchronous I/O in PostgreSQL"
     },
@@ -23,19 +23,19 @@
     },
     {
       "en": "Analyzer/Analyser",
-      "ar": "المحلل",
+      "ar": "محلل",
       "firstPage": "pgsql03--index",
       "firstSection": "3.1. Overview"
     },
     {
       "en": "Backend processes",
-      "ar": "العمليات الخلفية",
+      "ar": "عمليات خلفية",
       "firstPage": "pgsql02--index",
       "firstSection": "2.1. Process Architecture"
     },
     {
       "en": "Background processes",
-      "ar": "العمليات في الخلفية",
+      "ar": "عمليات في الخلفية",
       "firstPage": "pgsql02--index",
       "firstSection": "2.1. Process Architecture"
     },
@@ -47,7 +47,7 @@
     },
     {
       "en": "CC",
-      "ar": "التحكم بالتزامن",
+      "ar": "تحكم بالتزامن",
       "firstPage": "pgsql01--index",
       "firstSection": "Figure 1.4. Page layout of a heap table file."
     },
@@ -71,7 +71,7 @@
     },
     {
       "en": "Cardinality",
-      "ar": "العدد الأساسي",
+      "ar": "عدد أساسي",
       "firstPage": "pgsql03--index",
       "firstSection": "3.2.4.1. Selectivity vs. Cardinality"
     },
@@ -89,7 +89,7 @@
     },
     {
       "en": "DSM",
-      "ar": "الذاكرة المشتركة الديناميكية",
+      "ar": "ذاكرة مشتركة ديناميكية",
       "firstPage": "pgsql02--index",
       "firstSection": "2.2.1. Local Memory Area"
     },
@@ -101,19 +101,19 @@
     },
     {
       "en": "Direct I/O",
-      "ar": "الإدخال/الإخراج المباشر",
+      "ar": "إدخال/إخراج مباشر",
       "firstPage": "pgsql08--index",
       "firstSection": "8.1.5. Flushing Dirty Pages"
     },
     {
       "en": "Dirty Read",
-      "ar": "القراءة القذرة",
+      "ar": "قراءة قذرة",
       "firstPage": "pgsql05--index",
       "firstSection": "Figure 5.10. Scenario to describe visibility check."
     },
     {
       "en": "Dirty Reads",
-      "ar": "القراءات القذرة",
+      "ar": "قراءات قذرة",
       "firstPage": "pgsql05--index",
       "firstSection": "5.7. Visibility Check"
     },
@@ -125,7 +125,7 @@
     },
     {
       "en": "Fast Path",
-      "ar": "المسار السريع",
+      "ar": "مسار سريع",
       "firstPage": "pgsql08--index",
       "firstSection": "8.5.4. Actual Implementation of Asynchronous Sequential Scan"
     },
@@ -161,7 +161,7 @@
     },
     {
       "en": "Index-Only-Scan",
-      "ar": "المسح بالفهرس فقط",
+      "ar": "مسح بالفهرس فقط",
       "firstPage": "pgsql01--index",
       "firstSection": "Figure 1.7. Sequential scan and index scan."
     },
@@ -185,19 +185,19 @@
     },
     {
       "en": "Lost Update",
-      "ar": "التحديث المفقود",
+      "ar": "تحديث مفقود",
       "firstPage": "pgsql05--index",
       "firstSection": "5.8. Preventing Lost Updates"
     },
     {
       "en": "MCV",
-      "ar": "القيم الأكثر شيوعا",
+      "ar": "قيم أكثر شيوعا",
       "firstPage": "pgsql03--index",
       "firstSection": "3.2.2.2. Run Cost"
     },
     {
       "en": "MCVs",
-      "ar": "القيم الأكثر شيوعا",
+      "ar": "قيم أكثر شيوعا",
       "firstPage": "pgsql03--index",
       "firstSection": "**Frequency Distribution**"
     },
@@ -215,7 +215,7 @@
     },
     {
       "en": "Non-Repeatable Reads",
-      "ar": "القراءات غير القابلة للتكرار",
+      "ar": "قراءات غير قابلة للتكرار",
       "firstPage": "pgsql05--index",
       "firstSection": "5.7. Visibility Check"
     },
@@ -239,7 +239,7 @@
     },
     {
       "en": "PITR",
-      "ar": "الاستعادة الزمنية",
+      "ar": "استعادة زمنية",
       "firstPage": "pgsql09--index",
       "firstSection": "Figure 9.6. Transaction log and WAL segment files"
     },
@@ -251,7 +251,7 @@
     },
     {
       "en": "Parser",
-      "ar": "المحلل النحوي",
+      "ar": "محلل نحوي",
       "firstPage": "pgsql03--index",
       "firstSection": "3.1. Overview"
     },
@@ -263,7 +263,7 @@
     },
     {
       "en": "Phantom Reads",
-      "ar": "القراءات الشبحية",
+      "ar": "قراءات شبحية",
       "firstPage": "pgsql05--index",
       "firstSection": "5.7. Visibility Check"
     },
@@ -275,7 +275,7 @@
     },
     {
       "en": "Planner",
-      "ar": "المخطط",
+      "ar": "مخطط",
       "firstPage": "pgsql03--index",
       "firstSection": "3.1. Overview"
     },
@@ -287,13 +287,13 @@
     },
     {
       "en": "Preprocessing",
-      "ar": "المعالجة المسبقة",
+      "ar": "معالجة مسبقة",
       "firstPage": "pgsql03--index",
       "firstSection": "3.3. Creating the Plan Tree of a Single-Table Query"
     },
     {
       "en": "Push-Down",
-      "ar": "الدفع للأسفل",
+      "ar": "دفع للأسفل",
       "firstPage": "pgsql04--index",
       "firstSection": "4.2.3.2. Versions 10 or later"
     },
@@ -329,7 +329,7 @@
     },
     {
       "en": "Rewriter",
-      "ar": "المعيد الكتابة",
+      "ar": "معيد كتابة",
       "firstPage": "pgsql03--index",
       "firstSection": "3.1. Overview"
     },
@@ -359,21 +359,15 @@
     },
     {
       "en": "Scatter-Gather I/O",
-      "ar": "الإدخال/الإخراج بالتجميع-التفريق",
+      "ar": "إدخال/إخراج بالتجميع-التفريق",
       "firstPage": "pgsqlappendix--index",
       "firstSection": "A.2.2. The Vector-Read Approach"
     },
     {
       "en": "Selectivity",
-      "ar": "الانتقائية",
+      "ar": "انتقائية",
       "firstPage": "pgsql03--index",
       "firstSection": "3.2.2.2. Run Cost"
-    },
-    {
-      "en": "SeqScan",
-      "ar": "المسح التسلسلي",
-      "firstPage": "pgsql03--index",
-      "firstSection": "3.4.1. How the Executor Performs"
     },
     {
       "en": "Shared memory area",
@@ -383,13 +377,13 @@
     },
     {
       "en": "Sort",
-      "ar": "الفرز",
+      "ar": "فرز",
       "firstPage": "pgsql03--index",
       "firstSection": "3.4.1. How the Executor Performs"
     },
     {
       "en": "Spill to Disk",
-      "ar": "الانسكاب إلى القرص",
+      "ar": "انسكاب إلى القرص",
       "firstPage": "pgsql12--index",
       "firstSection": "Beta Version: Work in progress."
     },
@@ -407,7 +401,7 @@
     },
     {
       "en": "Total cost",
-      "ar": "الكلفة الإجمالية",
+      "ar": "كلفة إجمالية",
       "firstPage": "pgsql03--index",
       "firstSection": "3.2. Cost Estimation in Single-Table Query"
     },
@@ -425,7 +419,7 @@
     },
     {
       "en": "Vector I/O",
-      "ar": "الإدخال/الإخراج المتجهي",
+      "ar": "إدخال/إخراج متجهي",
       "firstPage": "pgsqlappendix--index",
       "firstSection": "A.2.2. The Vector-Read Approach"
     },
@@ -503,7 +497,7 @@
     },
     {
       "en": "autovacuum",
-      "ar": "التفريغ التلقائي",
+      "ar": "تفريغ تلقائي",
       "firstPage": "pgsql02--index",
       "firstSection": "2.2.2. Shared Memory Area"
     },
@@ -515,7 +509,7 @@
     },
     {
       "en": "backend",
-      "ar": "العملية الخلفية",
+      "ar": "عملية خلفية",
       "firstPage": "pgsql02--index",
       "firstSection": "2.1. Process Architecture"
     },
@@ -527,7 +521,7 @@
     },
     {
       "en": "background writer",
-      "ar": "الكاتب الخلفي",
+      "ar": "كاتب خلفي",
       "firstPage": "pgsql08--index",
       "firstSection": "8.1.5. Flushing Dirty Pages"
     },
@@ -539,7 +533,7 @@
     },
     {
       "en": "base directory",
-      "ar": "الدليل الأساسي",
+      "ar": "دليل أساسي",
       "firstPage": "pgsql01--index",
       "firstSection": "1.2. Physical Structure of Database Cluster"
     },
@@ -593,7 +587,7 @@
     },
     {
       "en": "catch-up",
-      "ar": "اللحاق",
+      "ar": "لحاق",
       "firstPage": "pgsql11--index",
       "firstSection": "Figure 11.1. SR startup sequence."
     },
@@ -611,7 +605,7 @@
     },
     {
       "en": "checksum",
-      "ar": "المجموع الاختباري",
+      "ar": "مجموع اختباري",
       "firstPage": "pgsql01--index",
       "firstSection": "Figure 1.4. Page layout of a heap table file."
     },
@@ -629,13 +623,13 @@
     },
     {
       "en": "clock sweep",
-      "ar": "المسح الدوري",
+      "ar": "مسح دوري",
       "firstPage": "pgsql08--index",
       "firstSection": "8.1.4. Page Replacement Algorithm"
     },
     {
       "en": "commit",
-      "ar": "الالتزام",
+      "ar": "التزام",
       "firstPage": "pgsql05--index",
       "firstSection": "5.4. Commit Log (clog)"
     },
@@ -683,19 +677,19 @@
     },
     {
       "en": "dirty page",
-      "ar": "الصفحة المعدلة",
+      "ar": "صفحة معدلة",
       "firstPage": "pgsql08--index",
       "firstSection": "Figure 8.2. How a backend reads a page from the buffer manager."
     },
     {
       "en": "dirty pages",
-      "ar": "الصفحات المتسخة",
+      "ar": "صفحات متسخة",
       "firstPage": "pgsql02--index",
       "firstSection": "2.1.3. Background Processes"
     },
     {
       "en": "eager mode",
-      "ar": "النمط المتلهف",
+      "ar": "نمط متلهف",
       "firstPage": "pgsql06--index",
       "firstSection": "6.3. Freeze Processing"
     },
@@ -707,13 +701,13 @@
     },
     {
       "en": "executor",
-      "ar": "المنفذ",
+      "ar": "منفذ",
       "firstPage": "pgsql01--index",
       "firstSection": "Figure 1.7. Sequential scan and index scan."
     },
     {
       "en": "external merge sort",
-      "ar": "الفرز الدمجي الخارجي",
+      "ar": "فرز دمجي خارجي",
       "firstPage": "pgsql03--index",
       "firstSection": "3.2.3. Sort"
     },
@@ -743,7 +737,7 @@
     },
     {
       "en": "free space",
-      "ar": "المساحة الحرة",
+      "ar": "مساحة حرة",
       "firstPage": "pgsql01--index",
       "firstSection": "Figure 1.4. Page layout of a heap table file."
     },
@@ -755,7 +749,7 @@
     },
     {
       "en": "freelist",
-      "ar": "القائمة الحرة",
+      "ar": "قائمة حرة",
       "firstPage": "pgsql08--index",
       "firstSection": "8.2.3. Buffer Descriptors Layer"
     },
@@ -779,13 +773,13 @@
     },
     {
       "en": "functions",
-      "ar": "الدوال",
+      "ar": "دوال",
       "firstPage": "pgsql01--index",
       "firstSection": "1.1. Logical Structure of Database Cluster"
     },
     {
       "en": "handshaking",
-      "ar": "المصافحة",
+      "ar": "مصافحة",
       "firstPage": "pgsql11--index",
       "firstSection": "Figure 11.1. SR startup sequence."
     },
@@ -827,7 +821,7 @@
     },
     {
       "en": "indexes",
-      "ar": "الفهارس",
+      "ar": "فهارس",
       "firstPage": "pgsql01--index",
       "firstSection": "1.1. Logical Structure of Database Cluster"
     },
@@ -851,13 +845,13 @@
     },
     {
       "en": "latches",
-      "ar": "المزاليج",
+      "ar": "مزاليج",
       "firstPage": "pgsql08--index",
       "firstSection": "8.6.2. Background Writer"
     },
     {
       "en": "lazy mode",
-      "ar": "النمط الكسول",
+      "ar": "نمط كسول",
       "firstPage": "pgsql06--index",
       "firstSection": "6.3. Freeze Processing"
     },
@@ -881,7 +875,7 @@
     },
     {
       "en": "logical replication",
-      "ar": "النسخ المنطقي",
+      "ar": "نسخ منطقي",
       "firstPage": "pgsql06--index",
       "firstSection": "Figure 6.10. Table bloat remains after VACUUM."
     },
@@ -893,7 +887,7 @@
     },
     {
       "en": "mean",
-      "ar": "المتوسط",
+      "ar": "متوسط",
       "firstPage": "pgsqlappendix--index",
       "firstSection": "Youngs and Cramer method:"
     },
@@ -905,7 +899,7 @@
     },
     {
       "en": "page",
-      "ar": "الصفحة",
+      "ar": "صفحة",
       "firstPage": "pgsql01--index",
       "firstSection": "1.2.3. Layout of Files Associated with Tables and Indexes"
     },
@@ -965,7 +959,7 @@
     },
     {
       "en": "pruning",
-      "ar": "التشذيب",
+      "ar": "تشذيب",
       "firstPage": "pgsql07--index",
       "firstSection": "Figure 7.2. Update a row with HOT"
     },
@@ -977,19 +971,19 @@
     },
     {
       "en": "quicksort",
-      "ar": "الفرز السريع",
+      "ar": "فرز سريع",
       "firstPage": "pgsql03--index",
       "firstSection": "3.2.3. Sort"
     },
     {
       "en": "quorum",
-      "ar": "النصاب",
+      "ar": "نصاب",
       "firstPage": "pgsql11--index",
       "firstSection": "11.3.1.2. sync_state"
     },
     {
       "en": "recovery",
-      "ar": "الاستعادة",
+      "ar": "استعادة",
       "firstPage": "pgsql09--index",
       "firstSection": "9.1. Overview"
     },
@@ -1013,7 +1007,7 @@
     },
     {
       "en": "relation",
-      "ar": "العلاقة",
+      "ar": "علاقة",
       "firstPage": "pgsql01--index",
       "firstSection": "1.2.3. Layout of Files Associated with Tables and Indexes"
     },
@@ -1037,7 +1031,7 @@
     },
     {
       "en": "row",
-      "ar": "الصف",
+      "ar": "صف",
       "firstPage": "pgsql01--index",
       "firstSection": "Figure 1.1. Logical structure of a database cluster."
     },
@@ -1055,13 +1049,13 @@
     },
     {
       "en": "semaphores",
-      "ar": "الإشارات",
+      "ar": "إشارات",
       "firstPage": "pgsql02--index",
       "firstSection": "2.2.2. Shared Memory Area"
     },
     {
       "en": "sequences",
-      "ar": "التسلسلات",
+      "ar": "تسلسلات",
       "firstPage": "pgsql01--index",
       "firstSection": "1.1. Logical Structure of Database Cluster"
     },
@@ -1069,7 +1063,8 @@
       "en": "sequential scan",
       "ar": "مسح تسلسلي",
       "firstPage": "pgsql05--index",
-      "firstSection": "Figure 5.13. Example of SIREAD Lock Aggregation."
+      "firstSection": "Figure 5.13. Example of SIREAD Lock Aggregation.",
+      "note": "also: SeqScan"
     },
     {
       "en": "serialization anomalies",
@@ -1097,13 +1092,13 @@
     },
     {
       "en": "streaming replication",
-      "ar": "النسخ المتماثل المتدفق",
+      "ar": "نسخ متماثل متدفق",
       "firstPage": "pgsql02--index",
       "firstSection": "2.1. Process Architecture"
     },
     {
       "en": "table",
-      "ar": "الجدول",
+      "ar": "جدول",
       "firstPage": "pgsql01--index",
       "firstSection": "1.1. Logical Structure of Database Cluster"
     },
@@ -1145,13 +1140,13 @@
     },
     {
       "en": "the hole",
-      "ar": "الفتحة",
+      "ar": "فتحة",
       "firstPage": "pgsql01--index",
       "firstSection": "Figure 1.4. Page layout of a heap table file."
     },
     {
       "en": "threads",
-      "ar": "الخيوط",
+      "ar": "خيوط",
       "firstPage": "pgsql02--index",
       "firstSection": "Figure 2.1. An example of the process architecture in PostgreSQL."
     },
@@ -1163,7 +1158,7 @@
     },
     {
       "en": "timeline",
-      "ar": "الخط الزمني",
+      "ar": "خط زمني",
       "firstPage": "pgsql10--index",
       "firstSection": "10.3. timelineId and Timeline History File"
     },
@@ -1193,19 +1188,19 @@
     },
     {
       "en": "transactions",
-      "ar": "المعاملات",
+      "ar": "معاملات",
       "firstPage": "pgsql01--index",
       "firstSection": "1.2.1. Layout of a Database Cluster"
     },
     {
       "en": "tuples",
-      "ar": "الصفوف",
+      "ar": "صفوف",
       "firstPage": "pgsql01--index",
       "firstSection": "Figure 1.1. Logical structure of a database cluster."
     },
     {
       "en": "two-phase commits",
-      "ar": "الالتزام على مرحلتين",
+      "ar": "التزام على مرحلتين",
       "firstPage": "pgsql02--index",
       "firstSection": "2.2.2. Shared Memory Area"
     },
@@ -1229,13 +1224,13 @@
     },
     {
       "en": "variance",
-      "ar": "التباين",
+      "ar": "تباين",
       "firstPage": "pgsqlappendix--index",
       "firstSection": "Welfold method:"
     },
     {
       "en": "victim page",
-      "ar": "الصفحة الضحية",
+      "ar": "صفحة ضحية",
       "firstPage": "pgsql08--index",
       "firstSection": "8.1.4. Page Replacement Algorithm"
     },
