@@ -51,6 +51,16 @@
       "sha256": "47dcf15ad13d8e59f109fe7328950704888fcc6dd41b5db93044e1a9a13b1719",
       "added": "2026-12-12"
     },
+    "/book/crypto-101/exclusive-or/index/": {
+      "label": "الفيديو الأول · الأو الحصري (XOR)",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/crypto-101--exclusive-or--index.mp4",
+      "poster": "/media/crypto-101/exclusive-or--index-poster.jpg",
+      "captions": "/media/crypto-101/exclusive-or--index.ar.vtt",
+      "duration": "3:04",
+      "bytes": 4220363,
+      "sha256": "024f4b03dbee6b0c1528914a09b71ced558edccd1a5f803239240a0222781fcd",
+      "added": "2026-12-12"
+    },
     "/book/cryptopals/set-1/index/": {
       "label": "الفيديو الأول · المجموعة التأهيلية: من الست عشري إلى كسر XOR",
       "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/cryptopals--set-1--index.mp4",
@@ -199,6 +209,16 @@
       "duration": "4:32",
       "bytes": 9360311,
       "sha256": "d7d742c43ce17909e40b439e4a66e0f47925d35b117de12ee5f61fb26a144f51",
+      "added": "2026-12-12"
+    },
+    "/book/hpbn/primer-on-latency-and-bandwidth/index/": {
+      "label": "الفيديو الأول · زمن الانتقال وعرض النطاق",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hpbn--primer-on-latency-and-bandwidth--index.mp4",
+      "poster": "/media/hpbn/primer-on-latency-and-bandwidth--index-poster.jpg",
+      "captions": "/media/hpbn/primer-on-latency-and-bandwidth--index.ar.vtt",
+      "duration": "3:18",
+      "bytes": 5917460,
+      "sha256": "bc914135d3148167c11e7d8f5cb85b8fdf7ad8921f76fab4cf6ddfc4f1cb6cf0",
       "added": "2026-12-12"
     },
     "/book/introtcs/lec_01_introduction/index/": {
@@ -352,6 +372,16 @@
       "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
       "bytes": 8831224,
       "sha256": "50dc5b4252168c0bf957514685efe4d586fe4c55164f76017509e34fd1190653",
+      "added": "2026-12-12"
+    },
+    "/book/postgres-internals/pgsql01/index/": {
+      "label": "الفيديو الأول · عنقود قواعد البيانات والجداول",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/postgres-internals--pgsql01--index.mp4",
+      "poster": "/media/postgres-internals/pgsql01--index-poster.jpg",
+      "captions": "/media/postgres-internals/pgsql01--index.ar.vtt",
+      "duration": "3:28",
+      "bytes": 5809704,
+      "sha256": "b8975d3043f47780e86444eee561c43da79aa813edb3e94342cc2c4a5466a2f3",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/beazley/index/": {
