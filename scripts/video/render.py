@@ -23,7 +23,7 @@ STAGE = (1920, 1080)
 # older probe is rendered again instead of passing on a check it never ran.
 # 3: painted boxes and vertical clipping, after a card shipped with its code
 # block's background cut by the bottom edge while the probe reported nothing.
-PROBE_VERSION = 5
+PROBE_VERSION = 6
 
 PROBE_JS = r"""
 <script>
@@ -81,6 +81,11 @@ window.addEventListener('load', async () => {
     return {left: Math.round(b.left), right: Math.round(b.right)};
   };
   const titleEn = [...document.querySelectorAll('.title-en')].map((el) => ({
+    text: (el.textContent || '').trim(), ...textBox(el),
+  }));
+  // The title card draws its English on a different element (.en), so the record
+  // covers both and a gate can ask any card the same question.
+  const enLine = [...document.querySelectorAll('.en')].map((el) => ({
     text: (el.textContent || '').trim(), ...textBox(el),
   }));
   // Where the card's own title sits, so a line that is present but on the wrong
@@ -165,7 +170,7 @@ window.addEventListener('load', async () => {
       });
     }
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, painted, clippedY, titleEn, h1Box }));
+  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, painted, clippedY, titleEn, enLine, h1Box }));
 });
 </script>
 """

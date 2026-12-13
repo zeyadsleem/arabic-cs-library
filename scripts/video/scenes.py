@@ -265,7 +265,7 @@ def closing(scene: dict) -> str:
     return f"""
 <div class="zone">
   <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
-  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px;text-align:right">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
+  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
   <h1 style="font-size:{title_px}px;margin-top:{6 if scene.get("title_en") else 30}px;width:1450px">{esc(scene["title"])}</h1>
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div style="font-size:34px;font-weight:500">{esc(scene.get("byline", ""))}</div>

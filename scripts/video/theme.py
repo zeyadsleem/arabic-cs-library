@@ -16,7 +16,7 @@ body{background:#f5efe3;color:#171a1f;font-family:"IBM Plex Sans Arabic",sans-se
       align-items:baseline;font-size:23px;font-weight:500;color:#5f646d;
       font-family:"IBM Plex Mono","IBM Plex Sans Arabic",sans-serif}
 .title-en{font-family:"IBM Plex Mono","IBM Plex Sans Arabic",sans-serif;font-weight:500;
-      color:#5f646d;direction:ltr;white-space:nowrap}
+      color:#5f646d;direction:ltr;white-space:nowrap;text-align:right}
 .hrule{position:absolute;top:106px;right:96px;left:96px;height:1px;background:#d8cbb4;opacity:.85}
 .zone{position:absolute;top:176px;right:96px;left:96px;height:800px;display:flex;
       flex-direction:column;justify-content:center}
