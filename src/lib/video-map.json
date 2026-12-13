@@ -333,6 +333,16 @@
       "sha256": "499101df01eaf3fb15880e6a20b36679878f3e1f30e88d37d89233e4d06a0bd7",
       "added": "2026-12-13"
     },
+    "/book/database-foundations/sql-where/index/": {
+      "label": "الفيديو التاسع · بند WHERE بالتفصيل",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-where--index.mp4",
+      "poster": "/media/database-foundations/sql-where--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-where--index.ar.vtt",
+      "duration": "3:31",
+      "bytes": 5181969,
+      "sha256": "437f2902769932949eda8a37389c1922d6b9b6fed3765945f4bbc73f5c184aa7",
+      "added": "2026-12-13"
+    },
     "/book/db-design/chapter-1/index/": {
       "label": "الفيديو الأول · قبل ظهور أنظمة قواعد البيانات",
       "src": "https://archive.org/download/arabic-cs-library-videos/db-design--chapter-1--index.mp4",
