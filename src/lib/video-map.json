@@ -1124,6 +1124,16 @@
       "sha256": "92fcac2a7555e4b76ec43107316d1acd9193df0dc7181ea2d03c96687c1c0d55",
       "added": "2026-12-13"
     },
+    "/book/mit-6100l/lecture-21/index/": {
+      "label": "الفيديو الحادي والعشرون · المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-21--index.mp4",
+      "poster": "/media/mit-6100l/lecture-21--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-21--index.ar.vtt",
+      "duration": "2:27",
+      "bytes": 3550291,
+      "sha256": "ff77802f869330d661dcc09da36ee0a7de4e858ac4ae2e32dec9614f0d221504",
+      "added": "2026-12-13"
+    },
     "/book/mooc/part-1/1-getting-started/": {
       "label": "الفيديو الأول · البدء",
       "src": "https://archive.org/download/arabic-cs-library-videos/mooc--part-1--1-getting-started.mp4",
