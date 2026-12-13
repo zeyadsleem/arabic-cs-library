@@ -42,3 +42,19 @@ Two things learned building these, both of which cost a render:
 - A mux killed during the audio raise leaves a finished-looking `<name>.mp4` next
   to a partial `<name>.mp4.raise.mp4`. Delete both and re-run the mux stage with
   `--resume`; the delivered file has to come from the clean pass.
+
+## Done means wired, not built
+
+Eight chapters of this book were built, gated green and delivered on 2026-12-13
+and still had no player on any page: the videos were finished, the map had no row
+for them, and `static/media` held no sidecars for them. Nothing was wrong with the
+videos. The step that was skipped is `scripts/video-embed.mjs`, and it is the one
+move that copies the poster and the captions into `static/media` and writes the
+map entry together, so a half-done wiring is not a thing that can be inspected
+afterwards.
+
+So a chapter is finished when video-embed has run for it, `pnpm check:video` is
+green, and the page resolves with a player. A built mp4 in a sandbox is not
+finished, and neither is one uploaded to a host with no row pointing at it: eight
+green videos were invisible for exactly that reason. That is the definition for
+every book, not just this one.
