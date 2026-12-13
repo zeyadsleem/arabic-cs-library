@@ -1034,6 +1034,16 @@
       "sha256": "294205b1ec452a2179c056e32afb98313b854b81bd7b8001e24f598b22dac5dd",
       "added": "2026-12-13"
     },
+    "/book/mit-6100l/lecture-17/index/": {
+      "label": "الفيديو السابع عشر · المحاضرة 17: الأصناف في بايثون",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-17--index.mp4",
+      "poster": "/media/mit-6100l/lecture-17--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-17--index.ar.vtt",
+      "duration": "2:01",
+      "bytes": 3479279,
+      "sha256": "25e81d4bfe53cccb9020e7fa69635298df560ab8971bcc52c08593a36fd0f2e7",
+      "added": "2026-12-13"
+    },
     "/book/mooc/part-1/1-getting-started/": {
       "label": "الفيديو الأول · البدء",
       "src": "https://archive.org/download/arabic-cs-library-videos/mooc--part-1--1-getting-started.mp4",
