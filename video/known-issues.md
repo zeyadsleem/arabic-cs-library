@@ -186,10 +186,14 @@ Cue 6 is the shape the pipeline's own notes describe: a short sentence given the
 
 **Retimed 2026-12-13, at the owner's request, without touching the narration or
 the picture.** The captions were rebuilt from the delivered audio with the
-splitter's own rate ceiling lowered to 12 chars/second, so every boundary was
-pulled as far as the measured pauses allow. The mp4 is byte-identical to the file
-that shipped (same sha256, 3,018,278 bytes), the six gates were re-run on the new
-sidecars, and the splitter reports no boundary outside a measured pause.
+splitter's own rate ceiling lowered from 24 to 12 chars/second, so every boundary
+was pulled as far as the measured pauses allow. The mp4 is byte-identical to the
+file that shipped (same sha256, 3,018,278 bytes) and the five gates that read the
+video were re-run against it; the captions gate was then run on the rebuilt
+sidecars, which is the order that matters, because the gates stage regenerates
+captions and would otherwise overwrite them. The rebuilt cues carry one note the
+original did not: cue 5 now ends 0.58 s away from any measured pause, which is the
+cost of pulling cue 6 back to a readable rate.
 
 Result: 3 of the 7 are fixed (cue 2 12.7 -> 12.0, cue 6 15.0 -> 12.0, cue 20
 stays 12.0) and the worst cue in the file falls from 15.0 to 14.3. Four remain
