@@ -1104,6 +1104,16 @@
       "sha256": "5ef0fac0b0d9c9fba2c87bf904c329658ab0544b48e07d8891b5727c625d919e",
       "added": "2026-12-13"
     },
+    "/book/mit-6100l/lecture-20/index/": {
+      "label": "الفيديو العشرون · المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-20--index.mp4",
+      "poster": "/media/mit-6100l/lecture-20--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-20--index.ar.vtt",
+      "duration": "2:24",
+      "bytes": 3788285,
+      "sha256": "92fcac2a7555e4b76ec43107316d1acd9193df0dc7181ea2d03c96687c1c0d55",
+      "added": "2026-12-13"
+    },
     "/book/mooc/part-1/1-getting-started/": {
       "label": "الفيديو الأول · البدء",
       "src": "https://archive.org/download/arabic-cs-library-videos/mooc--part-1--1-getting-started.mp4",
