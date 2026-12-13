@@ -70,6 +70,16 @@
       "sha256": "49492229381fef38e39a9c31a70d28ef86957433aab225b9f4b695301fd0ce43",
       "added": "2026-12-12"
     },
+    "/book/backend-first-principles/caching/invalidation-and-tradeoffs/": {
+      "label": "الفيديو الثالث عشر · الصلاحية والتخلّص من القديم",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--caching--invalidation-and-tradeoffs.mp4",
+      "poster": "/media/backend-first-principles/caching--invalidation-and-tradeoffs-poster.jpg",
+      "captions": "/media/backend-first-principles/caching--invalidation-and-tradeoffs.ar.vtt",
+      "duration": "2:57",
+      "bytes": 4635680,
+      "sha256": "a63a345b3bfaf4444c7a8a4cd7d59f5f47505ad4ef2896f96ab3fd05c2ad9c9d",
+      "added": "2026-12-13"
+    },
     "/book/backend-first-principles/databases/index/": {
       "label": "الفيديو الثاني عشر · قواعد البيانات",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--databases--index.mp4",
