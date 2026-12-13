@@ -1,0 +1,252 @@
+{
+ "id": "database-foundations/sql-subquery",
+ "book": "database-foundations",
+ "title": "الاستعلامات الفرعية (Subqueries)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 22 · Subqueries (الفصل الثاني والعشرون: الاستعلامات الفرعية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-22-1-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "الاستعلامات الفرعية",
+   "title_en": "Subqueries",
+   "title_px": 104,
+   "byline": "الفصل الثاني والعشرون",
+   "lede": "سؤال داخل سؤال: استعلام يعيد قيمة، فتستعملها في استعلام آخر. وبها تحل في جملة واحدة ما كان يحتاج جلستين.",
+   "stats": [
+    {
+     "value": "1000",
+     "label": "طالب في المخطط"
+    },
+    {
+     "value": "8",
+     "label": "أحرم جامعية"
+    },
+    {
+     "value": "401",
+     "label": "إجابة أول تمرين"
+    }
+   ],
+   "narration": "الفصل الثاني والعشرون: الاستعلامات الفرعية. سؤال داخل سؤال، تحل به في جملة واحدة ما كان يحتاج استعلامين.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "section",
+   "id": "dbf-22-1-p02",
+   "kicker": "المخطط",
+   "kicker_en": "The schema",
+   "title": "طلاب وأحرم",
+   "title_en": "Students and campuses",
+   "title_px": 96,
+   "items": [
+    "ثمانية أحرم جامعية في الجدول الأول",
+    "وألف طالب، ولكل طالب حرم واحد فقط",
+    "والمسافة من سكنه إلى حرمه حقل غير إلزامي",
+    "وأنشئ المخطط لتوليد البيانات تلقائيًا"
+   ],
+   "narration": "مخطط هذا الفصل جدولان: ثمانية أحرم، وألف طالب، لكل واحد حرم واحد ومسافة غير إلزامية. وأنشئ المخطط لتجربة توليد البيانات.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-22-1-p03",
+   "kicker": "باستعلامين",
+   "kicker_en": "With two queries",
+   "title": "كم يسكن أبعد من المتوسط",
+   "title_en": "Who lives beyond the average",
+   "title_px": 84,
+   "items": [
+    "أول استعلام: متوسط كل المسافات، ونتيجته 52 تقريبًا",
+    "والقيم الفارغة لا تُحتسب في المتوسط",
+    "والثاني: عدّ الطلاب الذين مسافتهم أكبر من ذلك العدد",
+    "فيكون الجواب 401 طالبًا"
+   ],
+   "narration": "السؤال الأول: كم طالبًا يسكن أبعد من متوسط المسافة؟ استعلام يحسب المتوسط، وثانٍ يعدّ من تجاوزه، فالجواب 401.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "section",
+   "id": "dbf-22-1-p04",
+   "kicker": "باستعلام واحد",
+   "kicker_en": "With one query",
+   "title": "الاستعلام داخل الشرط",
+   "title_en": "A query inside the condition",
+   "title_px": 84,
+   "items": [
+    "ضع الاستعلام الأول مكان العدد في الشرط",
+    "فيعيد قيمة واحدة يقارن بها الاستعلام الخارجي",
+    "والمطلوب في الامتحان استعلام واحد قابل للنسخ",
+    "والجواب نفسه: 401"
+   ],
+   "narration": "لكن بعض الأسئلة تطلب استعلامًا واحدًا ينسخه المحاضر وينفّذه. فضع استعلام المتوسط مكان العدد في الشرط، تحصل على 401 في جملة واحدة.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-22-1-p05",
+   "kicker": "المصطلحات",
+   "kicker_en": "The terms",
+   "title": "داخلي وخارجي",
+   "title_en": "Inner and outer",
+   "title_px": 92,
+   "items": [
+    "الاستعلام داخل الشرط هو الداخلي",
+    "والمحيط به هو الخارجي",
+    "والتداخل يقبل أكثر من مستوى",
+    "وقد يعيد الداخلي قيمة واحدة، ويُسمّى قياسيًا",
+    "وقد يعيد صفوفًا كثيرة"
+   ],
+   "narration": "الاستعلام داخل الشرط داخلي، والمحيط به خارجي، والتداخل يقبل مستويات. وقد يعيد الداخلي قيمة واحدة فيُسمّى قياسيًا، وقد يعيد صفوفًا.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-22-1-p06",
+   "kicker": "تمرين ثان",
+   "kicker_en": "The second exercise",
+   "title": "متوسط حرم بعينه",
+   "title_en": "One campus average",
+   "title_px": 88,
+   "items": [
+    "متوسط مسافة طلاب حرم Proximus",
+    "والاسم نصّ، والشرط يحتاج رقم الحرم",
+    "فاستعلم عن الرقم بالاسم داخل الشرط",
+    "والجواب 49 تقريبًا"
+   ],
+   "narration": "التمرين الثاني: متوسط مسافة طلاب حرم Proximus. والشرط يحتاج رقم الحرم لا اسمه، فاستعلم عن الرقم بالاسم داخل الشرط، فالجواب 49 تقريبًا.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-22-1-p07",
+   "kicker": "النسخة الثانية",
+   "kicker_en": "The second version",
+   "title": "نفسه بـ JOIN",
+   "title_en": "The same with a join",
+   "title_px": 96,
+   "items": [
+    "اربط الجدولين على مفتاح الحرم",
+    "واشترط الاسم في الجدول الآخر",
+    "واحسب المتوسط كما هو",
+    "فالنتيجة نفسها بطريق آخر"
+   ],
+   "narration": "وللتمرين نفسه حل بلا استعلام فرعي: اربط الجدولين على مفتاح الحرم، واشترط الاسم، واحسب المتوسط. والنتيجة نفسها.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "section",
+   "id": "dbf-22-1-p08",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "أيهما تستعمل",
+   "title_en": "Which one to use",
+   "title_px": 96,
+   "items": [
+    "أحيانًا لا خيار: التمرين الأول لا يُحلّ بربط",
+    "وأحيانًا يحتاج الاستعلام ربطًا لا غير",
+    "وفي الاستعلامات المعقّدة يكون الربط أكفأ غالبًا",
+    "والاستعلام الفرعي أسهل قراءةً عادةً",
+    "والمطلوب أن تجيد الاثنين"
+   ],
+   "narration": "أحيانًا لا خيار لك، وأحيانًا يحتاج الاستعلام ربطًا لا غير. وفي المعقّد يكون الربط أكفأ، والفرعي أسهل قراءة، فاعرف الاثنين.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-22-1-p09",
+   "kicker": "مع IN",
+   "kicker_en": "With IN",
+   "title": "أقدم خمسة في حرم",
+   "title_en": "The five oldest on a campus",
+   "title_px": 88,
+   "items": [
+    "استعلم عن أرقام أحرم Heverlee داخل IN",
+    "ثم انتق الطلاب وارتّبهم بتاريخ الميلاد",
+    "وخذ الخمسة الأولى",
+    "وللتمرين حل بالربط أيضًا"
+   ],
+   "narration": "مع المعامل IN يُستعمل الاستعلام الفرعي قائمةً: أرقام أحرم Heverlee. ثم انتق الطلاب، وارتّب بتاريخ الميلاد، وخذ الخمسة الأقدم.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-22-1-p10",
+   "kicker": "مع ALL",
+   "kicker_en": "With ALL",
+   "title": "أصغر من الجميع",
+   "title_en": "Younger than all of them",
+   "title_px": 88,
+   "items": [
+    "ALL يقارن القيمة بكل قيم نتيجة الاستعلام",
+    "أصغر من كل من يبدأ اسمه بـ Al",
+    "فالشرط أكبر من كل تواريخ ميلادهم",
+    "والنتيجة 22 طالبًا"
+   ],
+   "narration": "المعامل ALL يقارن القيمة بكل قيمة في النتيجة. فطلاب أصغر من كل من يبدأ اسمه بـ Al، أي تاريخ ميلادهم أكبر من كل تواريخهم، وهم 22.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "takeaway",
+   "id": "dbf-22-1-p11",
+   "eyebrow": "تمرين مركّب",
+   "eyebrow_en": "The compound exercise",
+   "title": "حلّه على أجزاء",
+   "title_en": "Solve it in parts",
+   "title_px": 92,
+   "items": [
+    "أولًا: ما رقم حرم Diest، وهو استعلام فرعي",
+    "ثانيًا: طلاب ذلك الحرم الذين في اسمهم الأخير حرفان",
+    "ولا تهمّ حالة الأحرف، فحوّل إلى حروف صغيرة",
+    "ثم قارن المسافة بمسافات ذلك الفريق",
+    "ورتّب بالحرم ثم بالمسافة تنازليًا"
+   ],
+   "narration": "التمرين الأخير مركّب، فحلّه على أجزاء. ابدأ برقم حرم Diest، ثم طلابه الذين في اسمهم الأخير حرفان، ثم قارن المسافة ورتّب.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "closing",
+   "id": "dbf-22-1-p12",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نادي الطبخ",
+   "title_en": "The cooking club",
+   "title_px": 104,
+   "byline": "الفصل الثالث والعشرون",
+   "url": "/book/database-foundations/sql-kookclub/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+   "narration": "صار عندك كل أدوات الاستعلام. والفصل التالي لا يعلّمك أداة جديدة، بل يضعك أمام قاعدة بيانات نادٍ ويطلب منك الأسئلة.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/database-foundations/sql-subquery--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
