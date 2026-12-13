@@ -2164,6 +2164,26 @@
       "bytes": 5844918,
       "sha256": "570b3fe9080fbcdb9a29f5d1a044a9f8030d195177a7ca09b5bb0b70101db9bb",
       "added": "2026-12-12"
+    },
+    "/book/database-foundations/sql-outerjoin/index/": {
+      "label": "الفيديو الخامس عشر · وصل الجداول باستخدام OUTER JOIN",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-outerjoin--index.mp4",
+      "poster": "/media/database-foundations/sql-outerjoin--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-outerjoin--index.ar.vtt",
+      "duration": "2:35",
+      "bytes": 4159175,
+      "sha256": "7b05d948455944eb9c4d1297aa085a6cd0e5579df31a04a619b9530eb79ff2c3",
+      "added": "2026-12-13"
+    },
+    "/book/database-foundations/sql-tennis/index/": {
+      "label": "الفيديو السادس عشر · تمارين SQL على قاعدة بيانات نادي التنس",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-tennis--index.mp4",
+      "poster": "/media/database-foundations/sql-tennis--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-tennis--index.ar.vtt",
+      "duration": "2:26",
+      "bytes": 3929509,
+      "sha256": "9f1142e92b71def490c79728319223f003440190f017019c926fcec7eb5a5ce4",
+      "added": "2026-12-13"
     }
   }
 }
