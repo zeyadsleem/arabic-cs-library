@@ -189,6 +189,7 @@
    "id": "backend-first-principles-path-p09",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
+   "title_en": "What a backend is, and how a request reaches it",
    "title": "ما الخلفية وكيف يصل إليها الطلب",
    "title_px": 96,
    "byline": "الفصل الثالث: ما الخلفية وكيف تعمل ولماذا نحتاجها",

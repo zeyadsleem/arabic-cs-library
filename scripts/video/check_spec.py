@@ -149,7 +149,8 @@ def main(argv=None):
         except (OSError, ValueError) as exc:
             problems[path] = [f"cannot read the spec: {exc}"]
             continue
-        found = list(qc.gate_text(spec)) + check_links(spec, index)
+        found = (list(qc.gate_text(spec)) + qc.gate_closing_bilingual(spec)
+                 + check_links(spec, index))
         if args.heads:
             workdir = workdir or tempfile.mkdtemp(prefix="check-spec-")
             found += check_heads(spec, workdir, os.path.basename(path).replace(".json", ""))

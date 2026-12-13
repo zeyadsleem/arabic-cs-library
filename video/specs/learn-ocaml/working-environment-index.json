@@ -195,6 +195,7 @@
       "template": "closing",
       "eyebrow": "الفصل القادم",
       "eyebrow_en": "The next chapter",
+      "title_en": "First steps",
       "title": "الخطوات الأولى",
       "byline": "Chapter 2: First Steps with OCaml (الفصل 2: الخطوات الأولى)",
       "url": "https://ocaml.org/",

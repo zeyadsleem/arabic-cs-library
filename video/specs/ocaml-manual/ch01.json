@@ -231,6 +231,7 @@
       "id": "ocaml-manual-ch01-p10",
       "eyebrow": "الفصل التالي",
       "eyebrow_en": "The next chapter",
+      "title_en": "The module system",
       "title": "نظام الوحدات",
       "byline": "Chapter 2: The module system (الفصل 2: نظام الوحدات)",
       "url": "https://ocaml.org/manual/5.5/",

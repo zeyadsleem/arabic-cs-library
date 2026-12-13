@@ -303,6 +303,16 @@
       "sha256": "fa054e6a7c99105303487d20652d33c4fc72acf0ede69bddfbfd77939098dd1e",
       "added": "2026-12-13"
     },
+    "/book/database-foundations/sql-innerjoin/index/": {
+      "label": "الفيديو الرابع عشر · وصل الجداول باستخدام INNER JOIN",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-innerjoin--index.mp4",
+      "poster": "/media/database-foundations/sql-innerjoin--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-innerjoin--index.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3730670,
+      "sha256": "a3d1e97899e5cfa467aae1189fe46eedcc85d8adc63caeb226b2a00c4072b037",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-intro/index/": {
       "label": "الفيديو الثالث · مقدمة إلى SQL",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-intro--index.mp4",
@@ -1104,6 +1114,16 @@
       "sha256": "5ef0fac0b0d9c9fba2c87bf904c329658ab0544b48e07d8891b5727c625d919e",
       "added": "2026-12-13"
     },
+    "/book/mit-6100l/lecture-20/index/": {
+      "label": "الفيديو العشرون · المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-20--index.mp4",
+      "poster": "/media/mit-6100l/lecture-20--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-20--index.ar.vtt",
+      "duration": "2:24",
+      "bytes": 3788285,
+      "sha256": "92fcac2a7555e4b76ec43107316d1acd9193df0dc7181ea2d03c96687c1c0d55",
+      "added": "2026-12-13"
+    },
     "/book/mooc/part-1/1-getting-started/": {
       "label": "الفيديو الأول · البدء",
       "src": "https://archive.org/download/arabic-cs-library-videos/mooc--part-1--1-getting-started.mp4",
@@ -1442,6 +1462,16 @@
       "duration": "3:21",
       "bytes": 5534236,
       "sha256": "132584f4e2a02e4e3d06b1717c74fa440dc55556e3526a3ea3096ee1c9273cca",
+      "added": "2026-12-13"
+    },
+    "/book/ostep/vm-api/index/": {
+      "label": "الفيديو الرابع عشر · استراحة: واجهة برمجة الذاكرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-api--index.mp4",
+      "poster": "/media/ostep/vm-api--index-poster.jpg",
+      "captions": "/media/ostep/vm-api--index.ar.vtt",
+      "duration": "2:50",
+      "bytes": 4599219,
+      "sha256": "ebad08a74baa026d005c47acc943340520de40196813833797c1e19639336b30",
       "added": "2026-12-13"
     },
     "/book/ostep/vm-intro/index/": {

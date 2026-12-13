@@ -252,11 +252,19 @@ def title(scene: dict) -> str:
 
 
 def closing(scene: dict) -> str:
-    """Last card: where the reader goes next, and the attribution."""
+    """Last card: where the reader goes next, and the attribution.
+
+    The English title sits above the h1 as a `.title-en` line, the same shape the
+    takeaway and section cards use. It used to have no line at all, so every
+    closing card read Arabic-only next to siblings that carry the English, which
+    in a bilingual book looks like a missing line rather than a choice.
+    """
+    title_px = scene.get("title_px", 112)
     return f"""
 <div class="zone">
   <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
-  <h1 style="font-size:{scene.get("title_px", 112)}px;margin-top:30px;width:1450px">{esc(scene["title"])}</h1>
+  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
+  <h1 style="font-size:{title_px}px;margin-top:{6 if scene.get("title_en") else 30}px;width:1450px">{esc(scene["title"])}</h1>
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div style="font-size:34px;font-weight:500">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:12px;text-align:right">{esc(scene.get("url", ""))}</div>
