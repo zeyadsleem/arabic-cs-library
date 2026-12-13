@@ -1,0 +1,267 @@
+{
+ "id": "mathematics-for-cs/ch07-recursive-data-types-2",
+ "book": "mathematics-for-cs",
+ "title": "دوال عودية وتعبيرات حسابية (Recursive functions and Aexp)",
+ "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+ "head_right": "Chapter 7 · Recursive data types, part 2 (الفصل السابع: أنواع البيانات العودية، الجزء الثاني)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mcs-7-2-p01",
+   "eyebrow": "Mathematics for Computer Science",
+   "eyebrow_en": "",
+   "title": "دوال وتعبيرات",
+   "title_en": "Functions and expressions",
+   "title_px": 88,
+   "byline": "الفصل السابع · الجزء الثاني",
+   "lede": "الأعداد نفسها نوع عودي، والدوال عليها تُعرَّف بحالاته. وحين يخرج التعريف عن هذا النمط، يخرج معه المعنى.",
+   "stats": [
+    {
+     "value": "0",
+     "label": "أساس كل عدد"
+    },
+    {
+     "value": "4",
+     "label": "تعريفات فاسدة"
+    },
+    {
+     "value": "5",
+     "label": "حالات لنوع التعبيرات"
+    }
+   ],
+   "narration": "الفصل السابع، الجزء الثاني: دوال وتعبيرات. الأعداد نفسها نوع عودي، والدوال عليها تُعرَّف بحالاته، وحين يخرج التعريف عن هذا النمط يخرج معه المعنى.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "section",
+   "id": "mcs-7-2-p02",
+   "kicker": "الأعداد",
+   "kicker_en": "The numbers",
+   "title": "N نوع عودي",
+   "title_en": "N as a recursive type",
+   "title_px": 88,
+   "items": [
+    "الصفر ينتمي إلى الأعداد الطبيعية",
+    "وإن كان n عددًا فخلفه n+١ عدد",
+    "فالتعريف حالة أساسية وحالة مُنشئ فقط",
+    "والاستقراء العادي حالة خاصة من الاستقراء البنيوي"
+   ],
+   "narration": "الصفر ينتمي إلى الأعداد الطبيعية، وإن كان n عددًا فخلفه n زائد واحد عدد. فالتعريف حالتان فقط، والاستقراء العادي حالة خاصة من الاستقراء البنيوي.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "section",
+   "id": "mcs-7-2-p03",
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "العاملي",
+   "title_en": "Factorial",
+   "title_px": 92,
+   "items": [
+    "العاملي عند الصفر يساوي واحدًا",
+    "وعند n+١ يساوي n+١ مضروبًا في العاملي عند n",
+    "حالتان تغطّيان كل الأعداد",
+    "ولا حاجة إلى صيغة واحدة لكل قيمة"
+   ],
+   "narration": "العاملي عند الصفر يساوي واحدًا، وعند n زائد واحد يساوي n زائد واحد مضروبًا في العاملي عند n. حالتان تغطّيان كل الأعداد.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "mcs-7-2-p04",
+   "kicker": "مثال ثانٍ",
+   "kicker_en": "A second example",
+   "title": "ترميز المجموع",
+   "title_en": "Summation notation",
+   "title_px": 88,
+   "items": [
+    "S عند الصفر تساوي صفرًا",
+    "وعند n+١ تساوي الحدّ الجديد زائد S عند n",
+    "فالتعريف يبني المجموع من آخره",
+    "ويصلح لأي دالة f على الأعداد"
+   ],
+   "narration": "ترميز المجموع يُعرَّف بحالتين: عند الصفر يساوي صفرًا، وعند n زائد واحد يساوي الحدّ الجديد زائد المجموع عند n. فالتعريف يبني المجموع من آخره.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-7-2-p05",
+   "eyebrow": "شرط السلامة",
+   "eyebrow_en": "What makes it valid",
+   "title": "أساس، وتناقص",
+   "title_en": "A base and a decrease",
+   "title_px": 88,
+   "items": [
+    "حالة أساسية تحدد قيمة واحدة بلا رجوع",
+    "وحالة مُنشئ تعود إلى أجزاء أصغر من الوسيط",
+    "فإن اختلّ أحد الشرطين لم يعد التعريف دالة",
+    "وقد يعدّد احتمالات بدل أن يحدّد واحدة"
+   ],
+   "narration": "يصحّ التعريف بحالة أساسية تحدّد قيمة واحدة بلا رجوع، وحالة مُنشئ تعود إلى أجزاء أصغر. فإن اختلّ أحد الشرطين لم يعد التعريف دالة.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "mcs-7-2-p06",
+   "kicker": "فاسد أول",
+   "kicker_en": "First failure",
+   "title": "بلا حالة أساسية",
+   "title_en": "No base case",
+   "title_px": 88,
+   "items": [
+    "f₁ عند n تساوي ٢ زائد f₁ عند n ناقص واحد",
+    "ولا أساس في التعريف أصلًا",
+    "فأي دالة تحقّقه يبقى يحقّقه إضافة ثابت إليها",
+    "إذن لا يحدّد التعريف دالة واحدة"
+   ],
+   "narration": "التعريف الأول يقول إن f واحد عند n تساوي اثنين زائد f واحد عند n ناقص واحد، ولا أساس فيه. فأي دالة تحقّقه يبقى يحقّقه إضافة ثابت إليها، فلا يحدّد شيئًا.",
+   "reveal_at": "auto",
+   "duration": 15
+  },
+  {
+   "template": "section",
+   "id": "mcs-7-2-p07",
+   "kicker": "فاسد ثانٍ",
+   "kicker_en": "Second failure",
+   "title": "يعود إلى الأكبر",
+   "title_en": "Recursing upward",
+   "title_px": 88,
+   "items": [
+    "f₂ عند الصفر تساوي صفرًا، وعند غير الصفر f₂ عند n+١",
+    "فله أساس، لكنه لا يحدّد الدالة",
+    "وأي دالة صفرية عند الصفر وثابتة بعدها تحقّقه",
+    "وتشغيليًّا: النداءات العودية لا تنتهي"
+   ],
+   "narration": "التعريف الثاني له أساس، لكنه يعود عند غير الصفر إلى f اثنين عند n زائد واحد. فأي دالة صفرية عند الصفر وثابتة بعدها تحقّقه، وتشغيليًّا لا تنتهي النداءات.",
+   "reveal_at": "auto",
+   "duration": 15
+  },
+  {
+   "template": "section",
+   "id": "mcs-7-2-p08",
+   "kicker": "فاسد ثالث",
+   "kicker_en": "Third failure",
+   "title": "تعريف متناقض",
+   "title_en": "A contradictory definition",
+   "title_px": 88,
+   "items": [
+    "f₃ صفر إن كان n زوجيًّا",
+    "وواحد إن كان n من مضاعفات الثلاثة",
+    "فعند ٦ يقتضي صفرًا وواحدًا معًا",
+    "فلا يحدّد التعريف أي شيء"
+   ],
+   "narration": "التعريف الثالث يجعل f ثلاثة صفرًا إن كان n زوجيًّا، وواحدًا إن كان من مضاعفات ثلاثة. فعند ستة يقتضي صفرًا وواحدًا معًا، فلا يحدّد شيئًا.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "mcs-7-2-p09",
+   "kicker": "حدسية",
+   "kicker_en": "The conjecture",
+   "title": "Collatz",
+   "title_en": "The Collatz conjecture",
+   "title_px": 92,
+   "items": [
+    "إن كان n زوجيًّا فنصفه، وإن كان فرديًّا فثلاثته زائد واحد",
+    "والتعريف سليم الصياغة، لكنه يعود إلى وسائط أكبر",
+    "فلا يمكن تبريره بالاستقراء على الأعداد",
+    "وقد تُحقّق قيمًا حتى ما يزيد على ١٠ أس ١٨، والحدسية مفتوحة"
+   ],
+   "narration": "حدسية Collatz تنصّف الزوجي وتضرب الفردي في ثلاثة وتزيد واحدًا. والتعريف سليم الصياغة لكنه يعود إلى وسائط أكبر، فلا يمكن تبريره بالاستقراء، والحدسية ما زالت مفتوحة.",
+   "reveal_at": "auto",
+   "duration": 16
+  },
+  {
+   "template": "section",
+   "id": "mcs-7-2-p10",
+   "kicker": "استثناء",
+   "kicker_en": "The exception",
+   "title": "دالة Ackermann",
+   "title_en": "Ackermann's function",
+   "title_px": 88,
+   "items": [
+    "تنمو نموًّا سريعًا إلى حدّ بعيد بوسيطين",
+    "وتعريفها يعود إلى وسائط قد تكون أكبر بكثير",
+    "ومع ذلك هي سليمة، لكن إثبات ذلك يحتاج براعة",
+    "وعكسها البطيء يظهر في خوارزمية الاتحاد-البحث"
+   ],
+   "narration": "دالة Ackermann تنمو نموًّا سريعًا إلى حدّ بعيد، وتعريفها يعود إلى وسائط أكبر. ومع ذلك هي سليمة، لكن إثبات ذلك يحتاج براعة، وعكسها البطيء يظهر في الاتحاد-البحث.",
+   "reveal_at": "auto",
+   "duration": 15
+  },
+  {
+   "template": "section",
+   "id": "mcs-7-2-p11",
+   "kicker": "نوع جديد",
+   "kicker_en": "A new type",
+   "title": "التعبيرات الحسابية",
+   "title_en": "Arithmetic expressions",
+   "title_px": 88,
+   "items": [
+    "المتغيّر x تعبير، والرقم المكتوب تعبير",
+    "وإن كان e و f تعبيرين فمجموعهما وحاصله تعبير",
+    "وسالب e تعبير أيضًا",
+    "وكل تعبير مقوَّس تقويسًا كاملًا"
+   ],
+   "narration": "نوع التعبيرات الحسابية: المتغيّر x تعبير، والرقم المكتوب تعبير. وإن كان e و f تعبيرين فمجموعهما وحاصله تعبير، وسالب e تعبير، وكل تعبير مقوَّس كاملًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "section",
+   "id": "mcs-7-2-p12",
+   "kicker": "التقييم",
+   "kicker_en": "Evaluation",
+   "title": "قيمة تتحدّد عوديًّا",
+   "title_en": "A value defined recursively",
+   "title_px": 88,
+   "items": [
+    "x يُقيَّم إلى القيمة المعطاة له",
+    "والرقم يُقيَّم إلى نفسه مهما كانت قيمة x",
+    "والمجموع يُقيَّم بجمع تقييمي حدّيه",
+    "وكذلك الضرب والسالب: التعريف يتبع بناء التعبير"
+   ],
+   "narration": "يُقيَّم x إلى القيمة المعطاة له، والرقم إلى نفسه مهما كانت قيمة x. ويُقيَّم المجموع بجمع تقييمي حدّيه، وكذلك الضرب والسالب، فالتعريف يتبع البناء.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "closing",
+   "id": "mcs-7-2-p13",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الألعاب كنوع عودي",
+   "title_en": "Games as a recursive type",
+   "title_px": 84,
+   "byline": "القسم ٧٫٦",
+   "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-games-as-a-recursive-data-type/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "narration": "صار عندك دوالّ على الأعداد وتعريفات فاسدة تُبيّن الحدّ. والجزء التالي يأخذ النوع العودي إلى مكان غير متوقّع: لعبة بين لاعبين.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers.md",
+  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
