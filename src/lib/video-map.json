@@ -974,6 +974,16 @@
       "sha256": "a08bcb2378d6652ee56dfd807b0fd1cdf07f125f1314166cbb6bfd6d171423e6",
       "added": "2026-12-13"
     },
+    "/book/mit-6100l/lecture-15/index/": {
+      "label": "الفيديو الخامس عشر · المحاضرة 15: الاستدعاء الذاتي (Recursion)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-15--index.mp4",
+      "poster": "/media/mit-6100l/lecture-15--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-15--index.ar.vtt",
+      "duration": "2:51",
+      "bytes": 4431713,
+      "sha256": "294205b1ec452a2179c056e32afb98313b854b81bd7b8001e24f598b22dac5dd",
+      "added": "2026-12-13"
+    },
     "/book/mooc/part-1/1-getting-started/": {
       "label": "الفيديو الأول · البدء",
       "src": "https://archive.org/download/arabic-cs-library-videos/mooc--part-1--1-getting-started.mp4",
