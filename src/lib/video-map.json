@@ -1034,6 +1034,16 @@
       "sha256": "294205b1ec452a2179c056e32afb98313b854b81bd7b8001e24f598b22dac5dd",
       "added": "2026-12-13"
     },
+    "/book/mit-6100l/lecture-16/index/": {
+      "label": "الفيديو السادس عشر · المحاضرة 16: الاستدعاء الذاتي على غير الأعداد",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-16--index.mp4",
+      "poster": "/media/mit-6100l/lecture-16--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-16--index.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3851840,
+      "sha256": "69528b0b77a1092a8267e9c6fcfc9c215599e1e6f27cfc2059182258376c52db",
+      "added": "2026-12-13"
+    },
     "/book/mit-6100l/lecture-17/index/": {
       "label": "الفيديو السابع عشر · المحاضرة 17: الأصناف في بايثون",
       "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-17--index.mp4",
