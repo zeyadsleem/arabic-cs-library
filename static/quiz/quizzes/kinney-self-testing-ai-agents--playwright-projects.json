@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«حين تشغّل `npx playwright test`، يشغّل Playwright كل project في الإعداد. وفي هذه الحالة تُشغَّل المجموعة الكاملة مرّتين — مرّة في Chromium ومرّة في Firefox.»"
+    },
+    {
+      "id": "project-definition",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يعرّف الدرس المشروع في Playwright؟",
+      "options": [
+        "سير عمل CI",
+        "متصفح مثبّت",
+        "ملف اختبار مستقل",
+        "كتلة تهيئة مسمّاة داخل playwright.config.ts"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة «project (المشروع) كتلة تهيئة مسمّاة داخل playwright.config.ts»، وهي الآلية التي تعالج حشو منطق التهيئة في beforeAll."
     }
   ]
 }

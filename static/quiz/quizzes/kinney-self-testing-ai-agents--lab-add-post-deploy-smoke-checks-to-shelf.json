@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«أنشئ اختبار الدخان، والسكربت، ودليل التشغيل، وسير العمل. واحرص على أن تستطيع تفسير سبب وجود كل واحد منها، ثم شغّل البديل المحلي لتعرف ما يُفترض أن يُثبته الإصدار المستضاف.»"
+    },
+    {
+      "id": "smoke-spec-path",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مسار ملف اختبار الدخان الذي يُضاف؟",
+      "options": [
+        "tests/post-deploy.spec.ts",
+        "tests/smoke.spec.ts",
+        "tests/smoke/post-deploy.spec.ts",
+        "tests/smoke/deploy.spec.ts"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تذكر الصفحة أن المختبر هو حيث تضيف «tests/smoke/post-deploy.spec.ts» وسكربت الاختبار ودليل التشغيل وسير العمل."
     }
   ]
 }

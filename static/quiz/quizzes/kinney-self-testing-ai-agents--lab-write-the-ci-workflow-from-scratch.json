@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«أنشئ `.github/workflows/main.yml` في مستودع Shelf، وتنقّل في كل مهمة مع إبقاء هذا الدرس مفتوحًا بجانبك.»"
+    },
+    {
+      "id": "only-file-required",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملف الوحيد المطلوب في هذا المختبر؟",
+      "options": [
+        "ci.yml",
+        "main.yml",
+        "main.yaml",
+        "nightly.yml"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة «الملف الوحيد المطلوب هنا هو main.yml»، وأن سير العمل الليلي خارج نطاق المختبر وتضيفه مختبرات الملحق."
     }
   ]
 }

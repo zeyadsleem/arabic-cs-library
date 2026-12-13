@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«حين تُوصَّل البنية، يكتب Shelf الآثار تحت `playwright-report/test-results/`، وتقرير HTML إلى `playwright-report/html/`، وتقرير JSON إلى `playwright-report/report.json`»"
+    },
+    {
+      "id": "break-which-test",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ ملف اختبار يُعدَّل لإجبار الفشل؟",
+      "options": [
+        "tests/smoke/post-deploy.spec.ts",
+        "tests/smoke.spec.ts",
+        "tests/rate-book.spec.ts",
+        "tests/playground.spec.ts"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أن أبسط طريقة لفرض الفشل هي «تغيير تحقق واحد في tests/smoke.spec.ts»، ثم تشغيل npm run test ثم npm run dossier."
     }
   ]
 }

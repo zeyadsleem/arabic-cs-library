@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«أنشئ `LOOP_TRANSLATION.md` في جذر المستودع الهدف، أو في مجلد مؤقت إن كنت تفعل هذا كتمرين تخطيط.»"
+    },
+    {
+      "id": "reference-stacks",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ تقنيتين تُقترحان لتجربة ترجمة جافة؟",
+      "options": [
+        "Next.js أو Rails",
+        "Spring أو Rails",
+        "SvelteKit أو Astro",
+        "Django أو Laravel"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة أنك تربط الحلقات «بالتقنية التي تستخدمها فعلًا، أو بتقنية مرجعية مثل Next.js أو Rails إن أردت تجربة جافة أولًا»."
     }
   ]
 }

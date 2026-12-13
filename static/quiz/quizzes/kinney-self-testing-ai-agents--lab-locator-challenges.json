@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«أنشئ ملف اختبار جديدًا في `tests/playground.spec.ts`. كل تحدٍّ كتلة `test()` واحدة.»"
+    },
+    {
+      "id": "playground-sections",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم قسمًا في صفحة /playground؟",
+      "options": [
+        "اثنا عشر",
+        "أحد عشر",
+        "سبعة",
+        "تسعة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أن Shelf يشحن صفحة /playground «مبنية لهذا الغرض تحديدًا: أحد عشر قسمًا من أنماط واجهة المستخدم»، كل قسم لتمرين جزء من تدرج المحددات."
     }
   ]
 }

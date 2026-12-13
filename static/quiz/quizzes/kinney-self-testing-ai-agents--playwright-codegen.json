@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«تُفتح نافذتان: متصفح تتفاعل معه، وPlaywright Inspector يعرض الشيفرة المولَّدة في الوقت الحقيقي.»"
+    },
+    {
+      "id": "codegen-command",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأمر الذي يشغّل مولد الشيفرة؟",
+      "options": [
+        "npx playwright trace",
+        "npx playwright install",
+        "npx playwright test --ui",
+        "npx playwright codegen"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الصفحة الأمر «npx playwright codegen http://localhost:5173»، وتذكر أن معامل URL اختياري وأن المخرجات تحتاج إلى تحرير."
     }
   ]
 }

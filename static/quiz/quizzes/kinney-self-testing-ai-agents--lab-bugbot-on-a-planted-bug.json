@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«يمكنك فحص الفرع المزروع، والتأكد من أن الفرق ليس إلا الحارس الإداري الناقص، والتحقق من وجود `.cursor/BUGBOT.md`، وتشغيل `npm run typecheck` و`npm run lint` و`npm run test`»"
+    },
+    {
+      "id": "planted-branch",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الفرع المزروع الذي يُنشأ في المختبر؟",
+      "options": [
+        "bugbot/planted-admin",
+        "bug/planted",
+        "planted-bug/auth",
+        "planted-bug/admin-feature"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة أنك تنشئ «.cursor/BUGBOT.md» أو تستعيده، و«تنشئ فرع planted-bug/admin-feature كجزء من المخبر»."
     }
   ]
 }

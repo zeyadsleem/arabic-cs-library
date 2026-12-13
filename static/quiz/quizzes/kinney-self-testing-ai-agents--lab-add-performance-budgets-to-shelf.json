@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«افتح `vite.config.ts` وأضف استيراد `rollup-plugin-visualizer`. وصله خلف علم بيئة `BUNDLE_STATS=1` ليبقى البناء العادي سريعًا وليكون بناء الإحصاءات اختياريًا.»"
+    },
+    {
+      "id": "bundle-stats-flag",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ علم بيئة يُشترط لاستيراد rollup-plugin-visualizer؟",
+      "options": [
+        "ANALYZE=1",
+        "BUNDLE_STATS=1",
+        "STATS=1",
+        "PERF=1"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تطلب الصفحة إضافة استيراد rollup-plugin-visualizer في vite.config.ts «خلف علم بيئة BUNDLE_STATS=1»، حتى لا يعمل بناء الإحصاءات دائمًا."
     }
   ]
 }

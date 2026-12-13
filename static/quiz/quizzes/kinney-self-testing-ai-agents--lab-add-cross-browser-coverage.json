@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«أضف تغطية Firefox وWebKit إلى مجموعة فرعية موسومة من اختبارات الدخان في Shelf مع إبقاء Chromium المتصفح الافتراضي محليًا وفي طلبات السحب.»"
+    },
+    {
+      "id": "browsers-added",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ متصفحين تُضاف تغطيتهما في هذا المختبر؟",
+      "options": [
+        "WebKit وEdge",
+        "Safari وEdge",
+        "Firefox وWebKit",
+        "Firefox وChromium"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تطلب الصفحة «أضف تغطية Firefox وWebKit إلى مجموعة فرعية موسومة من اختبارات الدخان»، مع إبقاء Chromium الافتراضي محليًا وفي طلبات السحب."
     }
   ]
 }

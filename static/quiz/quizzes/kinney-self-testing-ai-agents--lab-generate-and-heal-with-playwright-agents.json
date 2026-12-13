@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«ابدأ بتوليد تعريفات الوكلاء لأداة البرمجة التي تستخدمها. فإن كنت تستخدم [Claude Code]»"
+    },
+    {
+      "id": "playwright-min-version",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أقل إصدار Playwright يحتاجه المختبر؟",
+      "options": [
+        "1.50",
+        "1.40",
+        "1.60",
+        "1.56"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة «تحتاج إلى Playwright 1.56 أو أحدث»، وإلى تهيئة Shelf عاملة مع مصادقة حالة التخزين ومشروع authenticated."
     }
   ]
 }

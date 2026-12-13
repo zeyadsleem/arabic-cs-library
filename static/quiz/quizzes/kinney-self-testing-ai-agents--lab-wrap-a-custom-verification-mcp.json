@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«لاحظ أنه يعمل تحت `tsx` (TypeScript مباشرةً، بلا خطوة بناء) ويمرّر عنوان URL الأساسي عبر البيئة، لا كوسيط في سطر الأوامر.»"
+    },
+    {
+      "id": "mcp-default-entry",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مدخل MCP الوحيد الذي يشحنه ملف .mcp.json افتراضيًا؟",
+      "options": [
+        "playwright-test",
+        "مدخل svelte",
+        "filesystem",
+        "verify_shelf_page"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أن ملف .mcp.json «لا يشحن افتراضيًا إلا مدخل MCP الخاص بـsvelte»، وقد يكون لديك مدخل playwright-test إن أكملت مختبر الوكلاء."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«المحلية ما زالت تستحق الوجود. أحبّ تهيئة سريعة لـ [`Lefthook`](https://github.com/evilmartians/lefthook) أو [`Husky`](https://typicode.github.io/husky/) لأنها تقصّر الحلقة»"
+    },
+    {
+      "id": "hook-bypass",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ وسيلة يتجاوز الوكلاء الخطافات المحلية بحسب الصفحة؟",
+      "options": [
+        "تعديل package.json",
+        "git commit --no-verify",
+        "تعطيل CI",
+        "حذف مجلد .husky"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أن الوكلاء سيكتشفون «git commit --no-verify» ومتغيرات تخطي الأدوات وملفات القواعد القابلة للتحرير، ولهذا فالخطافات طبقة واحدة."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«المواصفات المعطوبة الثلاث تقيم في `tests/labs/broken-traces/`. وبادئ Shelf لا يتضمّن دالة المساعدة المولّدة للتتبّعات، وملف `playwright.config.ts` الجذري يتجاهل `tests/labs/**`»"
+    },
+    {
+      "id": "traces-count",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم تتبعًا حقيقيًا يطلب المختبر تطبيق الدرسين عليه؟",
+      "options": [
+        "ثلاثة",
+        "خمسة",
+        "أربعة",
+        "اثنان"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة «ثلاثة تتبعات حقيقية مولدة من ثلاث مواصفات معطوبة عمدًا»، تعيش في tests/labs/broken-traces/."
     }
   ]
 }
