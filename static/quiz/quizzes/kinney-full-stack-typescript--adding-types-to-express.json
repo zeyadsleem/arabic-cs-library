@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«وتوفّر حزمة `@types/express` تعريفات أنواع أساسية، لكن استخدامها بفعالية يتطلب فهم دقائقها.»"
+    },
+    {
+      "id": "express-core-types",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأنواع الثلاثة الجوهرية التي يدور حولها Express؟",
+      "options": [
+        "Request وResponse وRouter",
+        "Request وReply وNextFunction",
+        "Context وResponse وNextFunction",
+        "Request وResponse وNextFunction"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة «يدور Express أساسًا حول ثلاثة أنواع جوهرية: import { Request, Response, NextFunction } from 'express';»، وتنبه إلى أن any فيها مناطق خطر."
     }
   ]
 }

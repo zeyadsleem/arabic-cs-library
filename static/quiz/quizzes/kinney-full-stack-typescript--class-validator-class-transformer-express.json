@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«تأكد من استيراد `reflect-metadata` في أعلى ملف الدخول لديك (مثل `index.ts`):»"
+    },
+    {
+      "id": "type-guards-too",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأمر الآخر الذي يستعرضه الدليل إلى جانب التحقق الكائني؟",
+      "options": [
+        "قياس تغطية الاختبارات",
+        "صياغة حراس أنواع مخصصين",
+        "تسريع استجابات Express",
+        "توليد مواصفة OpenAPI"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أن الدليل يستعرض استخدام class-validator وclass-transformer «فضلًا عن صياغة type guards (حراس أنواع) مخصصين لمنطق معقد»."
     }
   ]
 }

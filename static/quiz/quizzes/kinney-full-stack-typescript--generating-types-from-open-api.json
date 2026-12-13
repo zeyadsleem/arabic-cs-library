@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«الآن وقد صارت لدينا الأنواع، يمكننا توليد عميل تلقائيًا. بل لم نعد نحتاج إلى Zod!»"
+    },
+    {
+      "id": "openapi-fetch-client",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ عميل يُستورد لبناء عميل API من الأنواع المولّدة؟",
+      "options": [
+        "ky",
+        "zodios",
+        "openapi-fetch",
+        "axios"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الشيفرة «import createClient from 'openapi-fetch'; import type { paths } from './api.types';»، ثم تبني عميلًا آمن الأنواع."
     }
   ]
 }

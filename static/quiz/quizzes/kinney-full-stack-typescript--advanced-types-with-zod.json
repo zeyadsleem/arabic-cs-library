@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«فإذا رأيت `z.never()`، فذلك الخاصية لا يمكن أن توجد بصورة صالحة *أبدًا*.»"
+    },
+    {
+      "id": "enum-for-fixed-sets",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ باني يُستخدم لتعريف مجموعة ثابتة من القيم النصية القليلة الصالحة؟",
+      "options": [
+        "z.enum()",
+        "z.tuple()",
+        "z.literal()",
+        "z.union()"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يخصّص الدرس قسمًا بعنوان «z.enum() for fixed sets (z.enum () للمجموعات الثابتة)»، ويبيّن أن اتحاد literal أطول للمجموعات الكبيرة فقط."
     }
   ]
 }

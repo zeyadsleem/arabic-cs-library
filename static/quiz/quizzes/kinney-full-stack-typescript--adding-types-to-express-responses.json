@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«// This isn't ideal, as we're using res.send() with»"
+    },
+    {
+      "id": "api-response-interface",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الواجهة العامة التي تُعرَّف لبنية استجابة API القياسية؟",
+      "options": [
+        "ApiResult<T>",
+        "ApiPayload<T>",
+        "ApiResponse<T>",
+        "StandardResponse<T>"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الصفحة «interface ApiResponse<T> { success: boolean; data?: T; error?: { message: string; code: string; details?: unknown; }; }» مع دوال مساعدة للاستجابات المتسقة."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«const API_URL = 'http://localhost:4001»"
+    },
+    {
+      "id": "schema-package",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أيّ حزمة تُستورد مخططات المهام في تطبيق React؟",
+      "options": [
+        "busy-bee-api",
+        "zod",
+        "busy-bee-schema",
+        "@busy-bee/schema"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الشيفرة استيراد المخططات من «busy-bee-schema»، ثم تتحقق من كل استجابة قبل استخدامها."
     }
   ]
 }

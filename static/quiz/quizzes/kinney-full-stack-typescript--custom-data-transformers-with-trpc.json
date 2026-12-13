@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«ثبّت `superjson` وسجّله على الخادم والعميل:»"
+    },
+    {
+      "id": "superjson-serialization",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مكتبة يُنصح بها لتسلسل حقول Date وMap وBigInt؟",
+      "options": [
+        "devalue",
+        "SuperJSON",
+        "flatted",
+        "JSON.stringify"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة «فكر في SuperJSON» عند الحاجة إلى تسلسل حقول Date أو Map أو BigInt، ثم تسجله على الخادم والعميل معًا."
     }
   ]
 }

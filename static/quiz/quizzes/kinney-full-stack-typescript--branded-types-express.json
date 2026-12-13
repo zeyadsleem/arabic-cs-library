@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«const userId = createUserId('123'); const user = getUserById(userId);»"
+    },
+    {
+      "id": "brand-declaration",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُعلن النوع الموسوم UserId في الشيفرة؟",
+      "options": [
+        "number & { readonly _brand: unique symbol }",
+        "string & { readonly _brand: unique symbol }",
+        "interface UserId extends String",
+        "string & { brand: string }"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعرض الصفحة «type UserId = string & { readonly _brand: unique symbol };»، ثم تبني دالة createUserId التي تعيد النوع الموسوم."
     }
   ]
 }

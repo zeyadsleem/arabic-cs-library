@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«if (!ctx.user) throw new TRPCError»"
+    },
+    {
+      "id": "is-authed-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الوسيط الذي يتحقق من المصادقة في الشيفرة؟",
+      "options": [
+        "authMiddleware",
+        "isAuth",
+        "requireUser",
+        "isAuthed"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الصفحة تعريف الوسيط باسم isAuthed، ثم تصدّر protectedProcedure الذي يستخدمه لحراسة المسارات التي تحتاج مصادقة."
     }
   ]
 }
