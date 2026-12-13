@@ -26,9 +26,9 @@ can hear. If that page ever grows real content, it earns a spec and a video.
 | 10 | react-typescript | الفيديو العاشر · React مع TypeScript | delivered 2026-12-13 |
 | 11 | self-testing-ai-agents | الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم | delivered 2026-12-13 |
 | 12 | storybook | الفيديو الثاني عشر · بناء أنظمة التصميم في Storybook | delivered 2026-12-13 |
-| 13 | tailwind | الفيديو الثالث عشر · Tailwind CSS | clips voiced, build pending |
-| 14 | testing | الفيديو الرابع عشر · مدخل إلى الاختبارات | spec staged, awaiting clips |
-| 15 | visual-studio-code | الفيديو الخامس عشر · Visual Studio Code | spec staged, awaiting clips |
+| 13 | tailwind | الفيديو الثالث عشر · Tailwind CSS | delivered 2026-12-13 |
+| 14 | testing | الفيديو الرابع عشر · مدخل إلى الاختبارات | delivered 2026-12-13 |
+| 15 | visual-studio-code | الفيديو الخامس عشر · Visual Studio Code | delivered 2026-12-13 |
 | 16 | web-security | none | deliberately uncovered, see above |
 
 Asset names are `<book>--<chapter>--<slug>.mp4`, so chapter 8 is
