@@ -1,0 +1,185 @@
+{
+ "id": "ostep/vm-freespace",
+ "book": "ostep",
+ "title": "Chapter 17 Free-Space Management (الفصل 17: إدارة المساحة الحرة)",
+ "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)",
+ "head_right": "Chapter by chapter · Chapter 17 (فصلًا فصلًا · الفصل 17)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "id": "ostep-17-p01",
+   "template": "section",
+   "kicker": "الفصل 17 · الذاكرة الافتراضية",
+   "kicker_en": "Chapter 17 · Virtual memory",
+   "title": "إدارة المساحة الحرة",
+   "title_en": "Free-space management",
+   "title_px": 92,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "malloc و free هما واجهة المخصِّص",
+    "والوحدات متغيرة الحجم تعني تجزئة خارجية",
+    "فطلب من 15 بايتًا يفشل مع 20 بايتًا حرة مقطّعة"
+   ],
+   "narration": "هذا الفصل عن إدارة المساحة الحرة. فحين تكون الوحدات ثابتة الحجم تكون الإدارة سهلة. لكن مع وحدات متغيرة الحجم تتقطّع المساحة الحرة، وقد يفشل طلب رغم كفاية المجموع.",
+   "reveal_at": "auto",
+   "duration": 15.5
+  },
+  {
+   "id": "ostep-17-p02",
+   "template": "section",
+   "kicker": "القسم 17.1",
+   "kicker_en": "Section 17.1",
+   "title": "الواجهة والافتراضات",
+   "title_en": "The interface and its assumptions",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "malloc يأخذ الحجم ويعيد مؤشرًا",
+    "و free يأخذ مؤشرًا وحده، فالحجم مخزّن",
+    "والكومة منطقة متصلة ثابتة الحجم",
+    "ولا تُنقل الكتلة بعد تسليمها"
+   ],
+   "narration": "الواجهة بسيطة: malloc يأخذ الحجم ويعيد مؤشرًا، و free يأخذ مؤشرًا وحده. ولذلك يجب أن تعرف المكتبة حجم الكتلة من المؤشر. ونفترض كومة متصلة ثابتة الحجم لا تُنقل منها كتلة بعد تسليمها.",
+   "reveal_at": "auto",
+   "duration": 17.1
+  },
+  {
+   "id": "ostep-17-p03",
+   "template": "section",
+   "kicker": "القسم 17.2 · التقسيم والالتئام",
+   "kicker_en": "Section 17.2 · Splitting and coalescing",
+   "title": "اقتطع من كتلة أكبر",
+   "title_en": "Split a bigger block",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "طلب أصغر من الكتلة الحرة يقسّمها",
+    "فالجزء الأول للمستدعي والباقي في القائمة",
+    "والتحرير بلا التئام يترك ثقوبًا",
+    "والالتئام يجمع المتجاور في كتلة واحدة"
+   ],
+   "narration": "حين يكون الطلب أصغر من الكتلة الحرة يقسّمها المخصِّص: جزء للمستدعي والباقي في القائمة. وعند التحرير يلحم المخصِّص الكتلة بجارتها الحرة، فيعود الامتداد كبيرًا كما كان.",
+   "reveal_at": "auto",
+   "duration": 15.8
+  },
+  {
+   "id": "ostep-17-p04",
+   "template": "section",
+   "kicker": "القسم 17.2 · الترويسة",
+   "kicker_en": "Section 17.2 · The header",
+   "title": "الحجم قبل الكتلة",
+   "title_en": "The size lives before the block",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "ترويسة صغيرة قبل كل كتلة",
+    "تحمل الحجم وقيمة تحقّق",
+    "وبها يعرف free كم يحرّر"
+   ],
+   "narration": "لأن free لا يأخذ حجمًا، تحمل كل كتلة ترويسة صغيرة قبلها فيها حجمها. وبها يعرف المخصِّص عند التحرير كم بايتًا يعيد إلى القائمة الحرة.",
+   "reveal_at": "auto",
+   "duration": 13.0
+  },
+  {
+   "id": "ostep-17-p05",
+   "template": "section",
+   "kicker": "القسم 17.3",
+   "kicker_en": "Section 17.3",
+   "title": "أربع استراتيجيات",
+   "title_en": "Four strategies",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الملاءمة الأولى: أول كتلة تكفي",
+    "والأفضل: الأقرب حجمًا للطلب",
+    "والأسوأ: أكبر كتلة حرة",
+    "والتالية: تكمل من موضع البحث الأخير"
+   ],
+   "narration": "أربع استراتيجيات للاختيار: الملاءمة الأولى تأخذ أول كتلة تكفي. والأفضل الأقرب حجمًا، والأسوأ الأكبر، والتالية تكمل من آخر موضع بحث. ولكل منها كلفتها في الزمن والتجزئة.",
+   "reveal_at": "auto",
+   "duration": 15.9
+  },
+  {
+   "id": "ostep-17-p06",
+   "template": "section",
+   "kicker": "القسم 17.4 · القوائم المنفصلة",
+   "kicker_en": "Section 17.4 · Segregated lists",
+   "title": "قائمة لكل حجم شائع",
+   "title_en": "A list per popular size",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "قوائم منفصلة لأكثر الأحجام طلبًا",
+    "فالطلب يذهب إلى قائمته مباشرة",
+    "وما يخرج عن تلك الأحجام يُدار في قائمة عامة"
+   ],
+   "narration": "ومقاربة أخرى أن تُحفظ قوائم منفصلة لأكثر الأحجام طلبًا، فيذهب الطلب إلى قائمته مباشرة. وما يخرج عن تلك الأحجام يُدار في قائمة عامة، وهذا ما تفعله مخصِّصات حقيقية.",
+   "reveal_at": "auto",
+   "duration": 15.5
+  },
+  {
+   "id": "ostep-17-p07",
+   "template": "section",
+   "kicker": "القسم 17.4 · الرفيق",
+   "kicker_en": "Section 17.4 · Buddy allocation",
+   "title": "التخصيص الرفيقي",
+   "title_en": "Buddy allocation",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الكتلة تُقسم إلى نصفين متساويين",
+    "فالأحجام قوى للعدد اثنين",
+    "ولكل كتلة رفيق جاهز للالتئام",
+    "والبحث يجري في شجرة ثنائية"
+   ],
+   "narration": "والتخصيص الرفيقي يقسم الكتلة إلى نصفين متساويين، فتصير الأحجام قوى للعدد اثنين. وبهذا يكون لكل كتلة رفيق جاهز للالتئام، ويجري البحث في شجرة ثنائية.",
+   "reveal_at": "auto",
+   "duration": 14.2
+  },
+  {
+   "id": "ostep-17-p08",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "لا حل عظيم",
+   "title_en": "No great solution",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "التقسيم والالتئام أساس كل مخصِّص",
+    "والترويسة تخزّن الحجم",
+    "والاستراتيجية توازن بين السرعة والتجزئة",
+    "والحل الحقيقي تجنّب القطع المتغيرة"
+   ],
+   "note": "كما قال الفصل: إذا وُجد ألف حل فليس فيها حل عظيم.",
+   "narration": "الخلاصة: التقسيم والالتئام أساس كل مخصِّص، والترويسة تحفظ الحجم، والاستراتيجية توازن بين السرعة والتجزئة. لكن الحل الحقيقي أن نتجنّب القطع المتغيرة الحجم أصلًا.",
+   "reveal_at": "auto",
+   "duration": 15.3
+  }
+ ],
+ "provenance": {
+  "page": "content-src/ostep/xml/vm-freespace.xml",
+  "narration_source": "Achird reading of the narration text in this spec; the words are written from the chapter pages and the scene mapping checked against them"
+ },
+ "version": 1
+}

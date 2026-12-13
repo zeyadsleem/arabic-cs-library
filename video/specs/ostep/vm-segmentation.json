@@ -1,0 +1,202 @@
+{
+ "id": "ostep/vm-segmentation",
+ "book": "ostep",
+ "title": "Chapter 16 Segmentation (الفصل 16: التقطيع)",
+ "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل: ثلاث قطع سهلة)",
+ "head_right": "Chapter by chapter · Chapter 16 (فصلًا فصلًا · الفصل 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "scenes": [
+  {
+   "id": "ostep-16-p01",
+   "template": "section",
+   "kicker": "الفصل 16 · الذاكرة الافتراضية",
+   "kicker_en": "Chapter 16 · Virtual memory",
+   "title": "التقطيع",
+   "title_en": "Segmentation",
+   "title_px": 96,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "القاعدة والحدود تضعان فضاء العناوين كله في الذاكرة",
+    "والمساحة بين المكدّس والكومة تبقى محجوزة بلا استخدام",
+    "ففضاء العناوين المتناثر يهدر الذاكرة المادية",
+    "والحل مقطع لكل جزء منطقي"
+   ],
+   "narration": "حتى الآن كنا نضع فضاء العناوين كاملًا في الذاكرة، بقاعدة وحدود واحدة. لكن بين المكدّس والكومة كتلة كبيرة من المساحة الحرة تستهلك ذاكرة مادية بلا فائدة. وهذا ما يدفعنا إلى التقطيع.",
+   "reveal_at": "auto",
+   "duration": 16.9
+  },
+  {
+   "id": "ostep-16-p02",
+   "template": "section",
+   "kicker": "القسم 16.1",
+   "kicker_en": "Section 16.1",
+   "title": "قاعدة وحدود لكل مقطع",
+   "title_en": "Base and bounds per segment",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "المقطع جزء متصل من فضاء العناوين",
+    "ثلاثة مقاطع: الشيفرة والمكدّس والكومة",
+    "ولكل مقطع زوج قاعدة وحدود",
+    "فيوضع كل مقطع في موضع مختلف من الذاكرة المادية"
+   ],
+   "narration": "التقطيع يعطي كل مقطع زوجًا من القاعدة والحدود. فلدينا الشيفرة والمكدّس والكومة، ولكل منها موضعه في الذاكرة المادية. ولا تُخصَّص إلا المساحة المستخدمة فعلًا.",
+   "reveal_at": "auto",
+   "duration": 15.0
+  },
+  {
+   "id": "ostep-16-p03",
+   "template": "section",
+   "kicker": "القسم 16.1 · مثال",
+   "kicker_en": "Section 16.1 · The example",
+   "title": "قاعدة زائد إزاحة",
+   "title_en": "Base plus offset",
+   "title_px": 96,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "المرجع إلى العنوان 100 داخل الشيفرة إزاحته 100",
+    "والإزاحة أصغر من الحدود، فالعنوان قانوني",
+    "والعنوان المادي 100 زائد قاعدة الشيفرة 32 ك.ب",
+    "وعنوان الكومة 4200 إزاحته 104 بعد طرح بدايتها"
+   ],
+   "narration": "لنترجم عنوانًا: المرجع إلى 100 داخل الشيفرة إزاحته 100، والقاعدة 32 ك.ب، فالعنوان المادي 32868. وعنوان الكومة 4200 إزاحته 104 بعد طرح بدايتها 4 ك.ب، فيصير 34920.",
+   "reveal_at": "auto",
+   "duration": 15.4
+  },
+  {
+   "id": "ostep-16-p04",
+   "template": "section",
+   "kicker": "القسم 16.2",
+   "kicker_en": "Section 16.2",
+   "title": "أي مقطع نشير إليه؟",
+   "title_en": "Which segment are we in?",
+   "title_px": 88,
+   "code": "// get top 2 bits of 14-bit VA\nSegment = (VirtualAddress & SEG_MASK) >> SEG_SHIFT\n// now get offset\nOffset = VirtualAddress & OFFSET_MASK\nif (Offset >= Bounds[Segment])\n\tRaiseException(PROTECTION_FAULT)\nelse\n\tPhysAddr = Base[Segment] + Offset",
+   "code_caption": "من الصفحة: البتّان العليان يختاران المقطع، والباقي إزاحة",
+   "narration": "البتان العليان من العنوان يختاران المقطع، والبتات السفلى هي الإزاحة. ثم يتحقق العتاد أن الإزاحة أصغر من الحدود ويجمع القاعدة، وإن تجاوزت الحدود رفع استثناءً.",
+   "reveal_at": "auto",
+   "duration": 15.1
+  },
+  {
+   "id": "ostep-16-p05",
+   "template": "section",
+   "kicker": "القسم 16.3",
+   "kicker_en": "Section 16.3",
+   "title": "المكدّس ينمو في الاتجاه السالب",
+   "title_en": "The stack grows backwards",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "المكدّس ينمو نحو العناوين الأدنى",
+    "وبتّة واحدة تخبر العتاد باتجاه النمو",
+    "والإزاحة السالبة تُحسب بطرح حجم المقطع",
+    "فالعنوان 15 ك.ب يقع عند 27 ك.ب"
+   ],
+   "narration": "المكدّس ينمو في الاتجاه السالب، فيحتاج العتاد إلى بتة تحدد اتجاه النمو. والإزاحة تُحسب بطرح حجم المقطع، فالعنوان 15 ك.ب بإزاحة سالبة مقدارها واحد ك.ب يقع عند 27 ك.ب.",
+   "reveal_at": "auto",
+   "duration": 15.8
+  },
+  {
+   "id": "ostep-16-p06",
+   "template": "section",
+   "kicker": "القسم 16.4",
+   "kicker_en": "Section 16.4",
+   "title": "بتات الحماية تسمح بالمشاركة",
+   "title_en": "Protection bits allow sharing",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "لكل مقطع بتات: قراءة وكتابة وتنفيذ",
+    "ومقطع الشيفرة للقراءة والتنفيذ",
+    "فيمكن مشاركة الشيفرة بين عمليات متعددة",
+    "ومحاولة الكتابة فيه استثناء"
+   ],
+   "narration": "ببتات الحماية يصبح لكل مقطع ما يُسمح به: قراءة أو كتابة أو تنفيذ. فمقطع الشيفرة للقراءة والتنفيذ، ولذلك تُشارك الشيفرة نفسها بين عمليات متعددة دون أن يفقد العزل.",
+   "reveal_at": "auto",
+   "duration": 15.4
+  },
+  {
+   "id": "ostep-16-p07",
+   "template": "section",
+   "kicker": "القسم 16.5",
+   "kicker_en": "Section 16.5",
+   "title": "ناعم مقابل خشن",
+   "title_en": "Fine-grained versus coarse-grained",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "التقطيع الخشن بضعة مقاطع كبيرة",
+    "والناعم آلاف المقاطع الصغيرة",
+    "ويحتاج جدول مقاطع في الذاكرة",
+    "كما في Multics وآلة Burroughs B5000"
+   ],
+   "narration": "التقطيع الخشن بضعة مقاطع كبيرة، والناعم آلاف المقاطع الصغيرة. والناعم يحتاج جدول مقاطع في الذاكرة، كما في Multics وآلة Burroughs B5000 التي دعمت آلاف المقاطع.",
+   "reveal_at": "auto",
+   "duration": 15.2
+  },
+  {
+   "id": "ostep-16-p08",
+   "template": "section",
+   "kicker": "القسم 16.6",
+   "kicker_en": "Section 16.6",
+   "title": "ماذا يفعل نظام التشغيل",
+   "title_en": "What the OS has to do",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "عند تبديل السياق تُحفظ سجلات المقاطع وتُستعاد",
+    "ونمو الكومة يمرّ عبر نداء نظام مثل sbrk",
+    "والمساحة الحرة تُدار بين مقاطع مختلفة الأحجام",
+    "فتظهر التجزئة الخارجية، والدمج مكلف"
+   ],
+   "narration": "أمام نظام التشغيل ثلاثة أعمال: حفظ سجلات المقاطع عند تبديل السياق. وتنمية المقاطع عبر نداء نظام مثل sbrk، ثم إدارة المساحة الحرة بين مقاطع مختلفة الأحجام. وهنا تظهر التجزئة الخارجية، والدمج مكلف.",
+   "reveal_at": "auto",
+   "duration": 18.2
+  },
+  {
+   "id": "ostep-16-p09",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "التقطيع في جملة",
+   "title_en": "Segmentation in one line",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "مقطع لكل جزء منطقي، ولكل مقطع قاعدة وحدود",
+    "البتات العليا تختار المقطع، والسفلى إزاحة",
+    "بتة اتجاه للنمو السالب، وبتات حماية للمشاركة",
+    "والتجزئة الخارجية هي الثمن"
+   ],
+   "note": "الفصل التالي: إدارة المساحة الحرة.",
+   "narration": "التقطيع يعطي كل جزء منطقي قاعدة وحدودًا، والبتات العليا تختار المقطع. وثمن هذه المرونة التجزئة الخارجية، وهي مسألة الفصل التالي.",
+   "reveal_at": "auto",
+   "duration": 12.7
+  }
+ ],
+ "provenance": {
+  "page": "content-src/ostep/xml/vm-segmentation.xml",
+  "narration_source": "Achird reading of the narration text in this spec; the words are written from the chapter pages and the scene mapping checked against them"
+ },
+ "version": 1
+}

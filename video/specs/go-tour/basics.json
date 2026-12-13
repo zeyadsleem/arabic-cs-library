@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 5.6
+  "at": 3.584
  },
  "scenes": [
   {
@@ -131,8 +131,8 @@
    "code": "package main\n\nimport \"fmt\"\n\nfunc swap(x, y string) (string, string) {\n\treturn y, x\n}\n\nfunc main() {\n\ta, b := swap(\"hello\", \"world\")\n\tfmt.Println(a, b)\n}",
    "code_caption": "من الصفحة: swap ترجع السلسلتين معكوستين",
    "reveal_at": "auto",
-   "duration": 15.6,
-   "narration": "هنا ترجع الدالة swap سلسلتين معكوستين، ويستقبلهما main في متغيرين جديدين. الإرجاع المتعدد جزء من صياغة الدالة نفسها، لا حيلة في المُصرِّف."
+   "duration": 17.6,
+   "narration": "هنا ترجع الدالة swap سلسلتين معكوستين، ويستقبلهما main في متغيرين جديدين. الإرجاع المتعدد جزء من صياغة الدالة نفسها، لا حيلة في المُصرِّف. تكتبه الدالة في تصريحها وتقرأه في سطر الاستدعاء."
   },
   {
    "id": "go-tour-basics-p07",
