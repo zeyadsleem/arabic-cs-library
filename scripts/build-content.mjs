@@ -6,7 +6,7 @@ import MarkdownIt from 'markdown-it';
 import footnotes from 'markdown-it-footnote';
 import hljs from 'highlight.js';
 import { installContentMath } from './lib/content-math.mjs';
-import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, dropLeadingHeading, demoteBodyHeadings, stripLeadingFrontmatterBlock, stripTitleAnchors, keepLatinParentheticals } from './lib/content-markup.mjs';
+import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, dropLeadingHeading, demoteBodyH1s, demoteBodyHeadings, stripLeadingFrontmatterBlock, stripTitleAnchors, keepLatinParentheticals } from './lib/content-markup.mjs';
 import { titleHeadingLines } from './lib/duplicate-title.mjs';
 import { createImageResolver } from './lib/content-images.mjs';
 import { linkAcrossSections, resolveBookReferences } from './lib/content-references.mjs';
@@ -404,11 +404,14 @@ const run = () => {
         }
         let html = markdown.render(content, { book: book.id });
         html = dropRepeatedLeadingTitle(html, pageTitle);
-        // A notes page whose markdown opens with its own `# ...` heading would
-        // print that heading as a second h1 under the title. Its text repeats
-        // the lecture the title already names, so the heading goes and the
-        // sections below it keep the levels they had.
-        if (slug === 'notes') html = dropLeadingHeading(html);
+        // A page has one h1: the title the reader prints above the body. A body
+        // that opens with an h1 of its own printed a second one under it, so
+        // that heading goes and its id stays behind as an anchor. The sections
+        // below keep the levels they had.
+        html = dropLeadingHeading(html);
+        // Any h1 left deeper in a body is still a second top-level heading to the
+        // reader, so it becomes an h2 where it stands; ids are untouched.
+        html = demoteBodyH1s(html);
         html = addHeadingIds(html);
         html = isolateBilingualHeadings(html);
         html = keepLatinParentheticals(html);
