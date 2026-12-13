@@ -1464,6 +1464,16 @@
       "sha256": "132584f4e2a02e4e3d06b1717c74fa440dc55556e3526a3ea3096ee1c9273cca",
       "added": "2026-12-13"
     },
+    "/book/ostep/vm-api/index/": {
+      "label": "الفيديو الرابع عشر · استراحة: واجهة برمجة الذاكرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-api--index.mp4",
+      "poster": "/media/ostep/vm-api--index-poster.jpg",
+      "captions": "/media/ostep/vm-api--index.ar.vtt",
+      "duration": "2:50",
+      "bytes": 4599219,
+      "sha256": "ebad08a74baa026d005c47acc943340520de40196813833797c1e19639336b30",
+      "added": "2026-12-13"
+    },
     "/book/ostep/vm-intro/index/": {
       "label": "الفيديو الثالث عشر · التجريد: فضاءات العناوين",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-intro--index.mp4",
