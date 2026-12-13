@@ -1124,6 +1124,16 @@
       "sha256": "92fcac2a7555e4b76ec43107316d1acd9193df0dc7181ea2d03c96687c1c0d55",
       "added": "2026-12-13"
     },
+    "/book/mit-6100l/lecture-21/index/": {
+      "label": "الفيديو الحادي والعشرون · المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-21--index.mp4",
+      "poster": "/media/mit-6100l/lecture-21--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-21--index.ar.vtt",
+      "duration": "2:27",
+      "bytes": 3550291,
+      "sha256": "ff77802f869330d661dcc09da36ee0a7de4e858ac4ae2e32dec9614f0d221504",
+      "added": "2026-12-13"
+    },
     "/book/mooc/part-1/1-getting-started/": {
       "label": "الفيديو الأول · البدء",
       "src": "https://archive.org/download/arabic-cs-library-videos/mooc--part-1--1-getting-started.mp4",
@@ -1484,6 +1494,16 @@
       "sha256": "0e1cfdfaf110e7a7b63cb406282b1745ba34e75d8ec603483c5dc8d6be835b99",
       "added": "2026-12-13"
     },
+    "/book/ostep/vm-mechanism/index/": {
+      "label": "الفيديو الخامس عشر · الآلية: ترجمة العناوين",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-mechanism--index.mp4",
+      "poster": "/media/ostep/vm-mechanism--index-poster.jpg",
+      "captions": "/media/ostep/vm-mechanism--index.ar.vtt",
+      "duration": "2:49",
+      "bytes": 4439210,
+      "sha256": "4c663f0ec01a14eebdac844e7592ca4a029bc688c46c7fa150f05eee99896561",
+      "added": "2026-12-13"
+    },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/patterns-dev--vanilla--bundle-splitting.mp4",
@@ -1733,6 +1753,16 @@
       "duration": "2:13",
       "bytes": 3669635,
       "sha256": "3e51b09e5d2c24a694303f1e3a8033d91fc23e449e61a9960c8c4c1d68f13b42",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/": {
+      "label": "الفيديو الثامن · الفهارس البطيئة، الجزء الثاني",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--si2.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.ar.vtt",
+      "duration": "3:32",
+      "bytes": 5848386,
+      "sha256": "ab14549bc16abc919934f6088362af9f7318a3ad04720c5ba845991b4eda49d9",
       "added": "2026-12-13"
     },
     "/book/xv6/unix/index/": {

@@ -381,6 +381,22 @@ rm -rf <out>/work/png <out>/work/seg-*.mp4
 
 Staged clips under `work/clips/` and the narration WAVs can stay.
 
+Third, two shapes that used to pass every gate while the video was wrong, both
+now refused by the build rather than reported:
+
+- A card whose `reveal_at` is `"auto"` cannot be built without its narration
+  clip. Timed from a clip that is not there, the reveal became 0, no B state was
+  rendered, nothing animated, and every gate passed because a card that never
+  reveals has nothing wrong in it. `--stage cards` needs `--audio-dir` for those
+  specs, and the build says so by scene id.
+- The clip pass stages each raw clip into `work/raw-clips/` and deletes the
+  processed clip in `work/clips/` before rebuilding it. A replacement clip copied
+  over the previous raw file used to make ffmpeg fail on a source that is also
+  its destination, and the old processed clip then stayed on disk for the mux to
+  reuse: the audio gates passed on audio nobody recorded. `normalise_clip` now
+  refuses the same-file case outright, and a failed normalise leaves nothing
+  behind to be reused.
+
 Second, segments cache by scene id, not by duration. A rehearsal built with
 estimated durations and then re-run with real clips in the same `--out` reuses
 the old segments and produces a video of the wrong length. The media gate catches
