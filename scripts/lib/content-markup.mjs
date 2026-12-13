@@ -336,6 +336,18 @@ export function dropLeadingHeading(html) {
   return anchors + html.slice(match[0].length).replace(/^\s+/, '');
 }
 
+/** A body heading left at h1 level competes with the page title the reader
+ * prints above it: two top-level headings on one page. Demote those to h2 where
+ * they stand, keeping every attribute (so the id a link points at survives).
+ * Headings below them keep their level.
+ * @param {string} html @returns {string}
+ */
+export function demoteBodyH1s(html) {
+  return html
+    .replace(/<h1(\s[^>]*)?>/g, (match, attrs = '') => `<h2${attrs}>`)
+    .replace(/<\/h1>/g, '</h2>');
+}
+
 /** Some imported pages kept a second frontmatter block at the top of the body
  * (`---\ntitle: ...\ntitleTemplate: ':title'\n---`). gray-matter strips only the
  * first, so the second reached markdown-it, where the closing `---` made a setext
