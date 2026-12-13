@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«كل بند يسمّي ما تبحث عنه *وأين* تبحث عنه. «مسارات المشرفين تحت `src/routes/api/admin/**`» بحثٌ بـ grep.»"
+    },
+    {
+      "id": "bugbot-stack",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المكدس الذي يسميه ملف .cursor/BUGBOT.md؟",
+      "options": [
+        "Next.js + TypeScript + Prisma + Postgres",
+        "Remix + TypeScript + Drizzle + Postgres",
+        "SvelteKit + TypeScript + Drizzle + SQLite",
+        "SvelteKit + JavaScript + Kysely + SQLite"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تذكر الصفحة أن السياق في .cursor/BUGBOT.md يسمي المكدس في جملة واحدة: «SvelteKit + TypeScript + Drizzle + SQLite»، مع أدوات التشغيل."
     }
   ]
 }

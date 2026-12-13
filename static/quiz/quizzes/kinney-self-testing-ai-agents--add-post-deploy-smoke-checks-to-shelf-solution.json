@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«هذا الاختبار يثبت أن التطبيق *شُحن*.»"
+    },
+    {
+      "id": "smoke-base-url",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ متغير بيئة يحدد عنوان القاعدة لاختبار الدخان؟",
+      "options": [
+        "PLAYWRIGHT_BASE_URL",
+        "SMOKE_URL",
+        "SMOKE_BASE_URL",
+        "BASE_URL"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الشيفرة «const smokeBaseUrl = process.env.SMOKE_BASE_URL ?? 'http://127.0.0.1:4173'» قبل test.use({ baseURL: smokeBaseUrl })."
     }
   ]
 }

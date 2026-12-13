@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«هذا هو الأسلوب الذي عرضه الدرس السابق — `page.routeFromHAR` مع `update: true`.»"
+    },
+    {
+      "id": "har-folder",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين توضع ملفات HAR في أمثلة الدرس؟",
+      "options": [
+        "tests/fixtures/",
+        "tests/hars/",
+        "fixtures/har/",
+        "tests/network/"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة أن الأمثلة تستخدم «tests/fixtures/ مجلدًا لـHAR files»، وتنبه إلى أنه اصطلاح تتبناه الدورة لا مجلد موجود في نسخة Shelf."
     }
   ]
 }

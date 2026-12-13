@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«إنه يعمل. وقد شحنته في كثير من المشاريع. لكن في كل مرة أُعِدّه أفكّر: هذا قدر كبير من الالتفاف مقابل «شغّل ESLint على الملفات التي أنا على وشك الالتزام بها».»"
+    },
+    {
+      "id": "lefthook-language",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ لغة كُتب Lefthook؟",
+      "options": [
+        "Rust",
+        "Node.js",
+        "Python",
+        "Go"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة أن Lefthook ملف ثنائي واحد مكتوب بGo ويوزع عبر npm إن أردت، ويستبدل Husky وlint-staged بملف YAML واحد."
     }
   ]
 }

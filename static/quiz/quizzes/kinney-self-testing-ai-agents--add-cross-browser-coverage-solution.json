@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«Chromium هو المشغّل اليومي الافتراضي. Firefox وWebKit مشروعا دخان اختياريان يشغّلان فقط الاختبارات الموسومة `@cross-browser`.»"
+    },
+    {
+      "id": "projects-count",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم مشروعًا يستهدفها الشكل الأدنى في playwright.config.ts؟",
+      "options": [
+        "أربعة",
+        "ثلاثة",
+        "مشروعان",
+        "ستة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة «الشكل الأدنى المستهدف ثلاثة مشاريع»: chromium، وfirefox-smoke، وwebkit-smoke بوسم @cross-browser."
     }
   ]
 }

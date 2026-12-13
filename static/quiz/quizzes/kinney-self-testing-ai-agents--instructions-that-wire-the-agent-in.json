@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«كتبت الكثير من هذه، ومعظمها كان *سيئًا*. لا سيئًا بمعنى «المعلومة الخاطئة»، بل سيئًا بمعنى «لم يستطع الوكيل أن يفعل شيئًا بما كتبته».»"
+    },
+    {
+      "id": "instruction-files",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ ملفات تعليمات يذكرها النص صراحةً؟",
+      "options": [
+        "CLAUDE.md وAGENTS.md",
+        "settings.json وCLAUDE.md",
+        "AGENTS.md وpackage.json",
+        ".cursorrules وREADME.md"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة «CLAUDE.md، AGENTS.md — كلها الفكرة نفسها بأسماء ملفات مختلفة»، ملف markdown في جذر المستودع يقرأه الوكيل أولًا."
     }
   ]
 }
