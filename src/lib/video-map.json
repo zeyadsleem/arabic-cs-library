@@ -925,7 +925,7 @@
     },
     "/book/kinney/python-ai/index/": {
       "label": "الفيديو الثامن · أساسيات الذكاء الاصطناعي بلغة Python",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--python-ai--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--python-ai--index.mp4",
       "poster": "/media/kinney/python-ai--index-poster.jpg",
       "captions": "/media/kinney/python-ai--index.ar.vtt",
       "duration": "1:55",
@@ -935,7 +935,7 @@
     },
     "/book/kinney/react-performance/index/": {
       "label": "الفيديو التاسع · أداء React",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--react-performance--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--react-performance--index.mp4",
       "poster": "/media/kinney/react-performance--index-poster.jpg",
       "captions": "/media/kinney/react-performance--index.ar.vtt",
       "duration": "1:51",
@@ -945,7 +945,7 @@
     },
     "/book/kinney/react-typescript/index/": {
       "label": "الفيديو العاشر · React مع TypeScript",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--react-typescript--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--react-typescript--index.mp4",
       "poster": "/media/kinney/react-typescript--index-poster.jpg",
       "captions": "/media/kinney/react-typescript--index.ar.vtt",
       "duration": "1:22",
@@ -955,7 +955,7 @@
     },
     "/book/kinney/self-testing-ai-agents/index/": {
       "label": "الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--self-testing-ai-agents--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--self-testing-ai-agents--index.mp4",
       "poster": "/media/kinney/self-testing-ai-agents--index-poster.jpg",
       "captions": "/media/kinney/self-testing-ai-agents--index.ar.vtt",
       "duration": "2:11",
@@ -965,7 +965,7 @@
     },
     "/book/kinney/storybook/index/": {
       "label": "الفيديو الثاني عشر · بناء أنظمة التصميم في Storybook",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--storybook--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--storybook--index.mp4",
       "poster": "/media/kinney/storybook--index-poster.jpg",
       "captions": "/media/kinney/storybook--index.ar.vtt",
       "duration": "2:43",
@@ -2067,7 +2067,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause-functions/index/": {
       "label": "الفيديو الحادي عشر · الدوال",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-functions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-functions.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-functions--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions--index.ar.vtt",
       "duration": "2:00",
