@@ -50,8 +50,9 @@ leave the floor for every sentence still to come.
 The captions cannot be repaired from the shipped file: the paragraph cues the
 build timed against are not in the single audio track, and seven different
 paragraph spans reproduce the shipped cues while disagreeing on the repair. A
-rebuild from the spec is the fix. Until then the release asset and the map entry
-stay as they are, so the page keeps playing.
+rebuild from the spec is the fix. Until then the map entry stays as it is, so the
+page keeps playing from the archive.org copy; the GitHub release copy was deleted
+with the other duplicated assets on 2026-12-13.
 
 Measured 2026-12-12: 42 of 44 cue boundaries in the file sit within 0.05s of a
 pause midpoint in the extracted audio, so the defect is local and the audio is
