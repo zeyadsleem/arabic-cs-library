@@ -303,6 +303,16 @@
       "sha256": "fa054e6a7c99105303487d20652d33c4fc72acf0ede69bddfbfd77939098dd1e",
       "added": "2026-12-13"
     },
+    "/book/database-foundations/sql-innerjoin/index/": {
+      "label": "الفيديو الرابع عشر · وصل الجداول باستخدام INNER JOIN",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-innerjoin--index.mp4",
+      "poster": "/media/database-foundations/sql-innerjoin--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-innerjoin--index.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3730670,
+      "sha256": "a3d1e97899e5cfa467aae1189fe46eedcc85d8adc63caeb226b2a00c4072b037",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-intro/index/": {
       "label": "الفيديو الثالث · مقدمة إلى SQL",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-intro--index.mp4",
