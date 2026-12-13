@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«const button = cva(»"
+    },
+    {
+      "id": "cva-gives",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتيح class-variance-authority بحسب الصفحة؟",
+      "options": [
+        "واجهات متغيّرات قابلة للاكتشاف وآمنة الأنواع",
+        "استبدال Tailwind بأنماط مضمّنة",
+        "فحص أسماء الأصناف وقت التشغيل",
+        "توليد ملفات CSS عند البناء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة أنّ Tailwind اقترن بـ CVA «لإنشاء واجهات متغيّرات (variants) قابلة للاكتشاف وآمنة الأنواع»."
     }
   ]
 }

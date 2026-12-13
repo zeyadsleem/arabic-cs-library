@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«استعمِل أنواعًا اتحادية قابلة للتمييز (discriminated unions) لنمذجة نتائج إجراء الخادم (server action) فيتبسّط فروع واجهة المستخدم ويضمن الشمولية (exhaustiveness).»"
+    },
+    {
+      "id": "result-library",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مكتبة يذكرها الدرس عند الحديث عن أنواع النتيجة؟",
+      "options": [
+        "axios للطلبات",
+        "rxjs للتيارات",
+        "zod للتحقّق من المخططات",
+        "neverthrow"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "يعرض الدرس قسمًا بعنوان «neverthrow basics (أساسيات neverthrow)» ضمن حديثه عن أنواع النتيجة/إما-أو."
     }
   ]
 }

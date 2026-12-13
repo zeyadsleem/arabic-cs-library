@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«npm install -D eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin»"
+    },
+    {
+      "id": "eslint-react-version",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لأيّ إصدار من React يُقدَّم إعداد ESLint في الدرس؟",
+      "options": [
+        "React 17 مع TypeScript 4",
+        "React 19",
+        "React 19 مع JavaScript وحده",
+        "React 18 مع TypeScript 5.0"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تقول الصفحة إنّها تعرض «إعدادًا متينًا لـ ESLint مع React 19 و TypeScript»، لأنّ أي إعداد لا يكتمل دون فحص ساكن."
     }
   ]
 }
