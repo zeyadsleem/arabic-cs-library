@@ -21,14 +21,14 @@ can hear. If that page ever grows real content, it earns a spec and a video.
 | 5 | figma | الفيديو الخامس · Figma للمطوّرين | published |
 | 6 | full-stack-typescript | الفيديو السادس · TypeScript للويب الكامل | published |
 | 7 | openclaw | الفيديو السابع · مساعدك الشخصي على جهازك | published |
-| 8 | python-ai | الفيديو الثامن · أساسيات الذكاء الاصطناعي بلغة Python | delivered 2026-12-13 |
-| 9 | react-performance | الفيديو التاسع · أداء React | delivered 2026-12-13 |
-| 10 | react-typescript | الفيديو العاشر · React مع TypeScript | delivered 2026-12-13 |
-| 11 | self-testing-ai-agents | الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم | delivered 2026-12-13 |
-| 12 | storybook | الفيديو الثاني عشر · بناء أنظمة التصميم في Storybook | delivered 2026-12-13 |
-| 13 | tailwind | الفيديو الثالث عشر · Tailwind CSS | delivered 2026-12-13 |
-| 14 | testing | الفيديو الرابع عشر · مدخل إلى الاختبارات | delivered 2026-12-13 |
-| 15 | visual-studio-code | الفيديو الخامس عشر · Visual Studio Code | delivered 2026-12-13 |
+| 8 | python-ai | الفيديو الثامن · أساسيات الذكاء الاصطناعي بلغة Python | built and gated 2026-12-13, NOT LIVE: no upload, no row |
+| 9 | react-performance | الفيديو التاسع · أداء React | built and gated 2026-12-13, NOT LIVE: no upload, no row |
+| 10 | react-typescript | الفيديو العاشر · React مع TypeScript | built and gated 2026-12-13, NOT LIVE: no upload, no row |
+| 11 | self-testing-ai-agents | الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم | built and gated 2026-12-13, NOT LIVE: no upload, no row |
+| 12 | storybook | الفيديو الثاني عشر · بناء أنظمة التصميم في Storybook | built and gated 2026-12-13, NOT LIVE: no upload, no row |
+| 13 | tailwind | الفيديو الثالث عشر · Tailwind CSS | built and gated 2026-12-13, NOT LIVE: no upload, no row |
+| 14 | testing | الفيديو الرابع عشر · مدخل إلى الاختبارات | built and gated 2026-12-13, NOT LIVE: no upload, no row |
+| 15 | visual-studio-code | الفيديو الخامس عشر · Visual Studio Code | built and gated 2026-12-13, NOT LIVE: no upload, no row |
 | 16 | web-security | none | deliberately uncovered, see above |
 
 Asset names are `<book>--<chapter>--<slug>.mp4`, so chapter 8 is
@@ -54,7 +54,10 @@ map entry together, so a half-done wiring is not a thing that can be inspected
 afterwards.
 
 So a chapter is finished when video-embed has run for it, `pnpm check:video` is
-green, and the page resolves with a player. A built mp4 in a sandbox is not
+green, and the page loads a player. Nothing belongs in a delivered column until
+the page loads a player: the eight chapters marked "built and gated" below were
+delivered as files, gated green, and are invisible to a reader, which is the whole
+failure this section exists to prevent. A built mp4 in a sandbox is not
 finished, and neither is one uploaded to a host with no row pointing at it: eight
 green videos were invisible for exactly that reason. That is the definition for
 every book, not just this one.
