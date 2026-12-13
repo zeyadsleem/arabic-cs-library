@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين يمكن أن تسكن تعليمات المستوى الشخصي؟",
       "options": [
+        "في `.claude/settings.json` داخل المستودع",
         "في `~/.claude/CLAUDE.md`",
-        "في `.cursor/rules`",
-        "في `.mcp.json`",
-        "في `package.json`"
+        "في `CLAUDE.md` داخل جذر المستودع",
+        "في `~/.config/claude/rules.md`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«ويمكن أن تسكن التعليمات على مستوى المستخدم في `~/.claude/CLAUDE.md`.»"
     },
