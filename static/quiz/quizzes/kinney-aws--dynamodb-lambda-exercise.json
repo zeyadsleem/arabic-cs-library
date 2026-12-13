@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«يعرض كلا من `AWSLambdaBasicExecutionRole` وسياستك الجديدة لـ DynamoDB.»"
+    },
+    {
+      "id": "exercise-endpoint",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ستحصل عليه بنهاية تمرين DynamoDB وLambda؟",
+      "options": [
+        "جدولًا محليًّا في DynamoDB Local",
+        "دالة تعمل محليًّا بلا نشر",
+        "نقطة نهاية عاملة يمكن لواجهتك الأمامية استدعاؤها",
+        "لوحة تحكم تعرض المقاييس"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تذكر الصفحة أنّه بحلول نهاية التمرين «ستكون لديك نقطة نهاية عاملة يمكن لواجهتك الأمامية استدعاؤها»."
     }
   ]
 }

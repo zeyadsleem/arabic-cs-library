@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«لا تستخدم عنوان URL لنقطة نهاية موقع S3 (مثل `my-frontend-app-assets.s3-website-us-east-1.amazonaws.com`) كاسم نطاق الأصل.»"
+    },
+    {
+      "id": "vercel-automatic",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "متى يحدث إنشاء التوزيع تلقائيًّا على Vercel بحسب الصفحة؟",
+      "options": [
+        "عند ربط نطاق مخصّص بالحساب",
+        "عند الدفع إلى فرع Git",
+        "عند تشغيل أمر النشر يدويًّا",
+        "عند إنشاء حاوية S3 جديدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تقارن الصفحة: «على Vercel، يحدث هذا تلقائيًا عندما تدفع إلى فرع Git. وعلى AWS، تضبطه صراحةً»."
     }
   ]
 }

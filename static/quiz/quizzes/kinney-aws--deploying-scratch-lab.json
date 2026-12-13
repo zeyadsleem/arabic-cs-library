@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«فكل مسار في التطبيق — `/` و`/notes/abc123` و`/not-found` — يتولاه JavaScript على جانب العميل.»"
+    },
+    {
+      "id": "scratch-lab-app",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التطبيق الذي يُبنى في Scratch Lab؟",
+      "options": [
+        "موقع ثابت من أربعة ملفات فقط",
+        "خدمة مصادقة بـ JWT",
+        "تطبيق مفكّرة مبني بـ React وTypeScript وVite",
+        "لوحة تحكّم AWS بواجهة React"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تصف الصفحة Scratch Lab بأنّه «تطبيق مفكّرة (notepad) مبني بـ React وTypeScript وVite» مع توجيه على جانب العميل."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«حد الرفع البالغ 50 MB في Lambda.»"
+    },
+    {
+      "id": "deploy-workflow",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يفعله الدرس بعد تجميع TypeScript؟",
+      "options": [
+        "يطلب شهادة ACM للنطاق",
+        "ينشئ جدول DynamoDB قبل الرفع",
+        "ينقل الشيفرة إلى Lambda ويتحقّق من أنها تعمل",
+        "يضيف سياسة CORS إلى الواجهة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يصف الدرس سير العمل بأنّه تجميع TypeScript ثم «نقل الشيفرة إلى Lambda والتحقق من أنها تعمل»."
     }
   ]
 }

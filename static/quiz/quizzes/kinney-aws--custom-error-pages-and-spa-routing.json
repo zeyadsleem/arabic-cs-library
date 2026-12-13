@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«وضبطه على `10` يعني أن CloudFront سيعيد فحص الأصل بعد 10 ثوانٍ.»"
+    },
+    {
+      "id": "aws-spa-fix",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما إصلاح مشكلة مسارات SPA على AWS بحسب الصفحة؟",
+      "options": [
+        "قاعدة rewrites في ملف vercel.json",
+        "سياسة حاوية تسمح بالقراءة العامة",
+        "استجابات الأخطاء المخصّصة في CloudFront",
+        "ملف _redirects في جذر الحاوية"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تقول الصفحة إنّ المشكلة نفسها توجد على AWS، و«الإصلاح هو custom error responses (استجابات الأخطاء المخصّصة) في CloudFront»."
     }
   ]
 }
