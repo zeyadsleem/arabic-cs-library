@@ -303,6 +303,16 @@
       "sha256": "be646c66a819ff0ec3214b0a66e3e3870455157927119542e51b711ec694d0bc",
       "added": "2026-12-12"
     },
+    "/book/database-foundations/sql-orderby/index/": {
+      "label": "الفيديو الحادي عشر · بند ORDER BY بالتفصيل",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-orderby--index.mp4",
+      "poster": "/media/database-foundations/sql-orderby--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-orderby--index.ar.vtt",
+      "duration": "3:24",
+      "bytes": 5134296,
+      "sha256": "b5cb1116526a389b1d4bb62ff4e5637b585e296b2db8f51a6168b5a260064364",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-pgadmin/index/": {
       "label": "الفيديو الثاني · تثبيت pgAdmin",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-pgadmin--index.mp4",
@@ -652,6 +662,16 @@
       "bytes": 4481025,
       "sha256": "56729b6e5bfd293257268f1339ff0d1f3b34ba039b1c82d87c11266bb7d2f1f9",
       "added": "2026-12-12"
+    },
+    "/book/kinney/full-stack-typescript/index/": {
+      "label": "الفيديو السادس · TypeScript للويب الكامل",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--full-stack-typescript--index.mp4",
+      "poster": "/media/kinney/full-stack-typescript--index-poster.jpg",
+      "captions": "/media/kinney/full-stack-typescript--index.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3646897,
+      "sha256": "69da44e8807d9da22df498c5d8c9e04f150af5b25f09f00630a54cb013c86367",
+      "added": "2026-12-13"
     },
     "/book/learn-ocaml/working-environment/index/": {
       "label": "الفيديو الأول · بيئة العمل: الأدوات وأول برنامج",
@@ -1275,7 +1295,7 @@
       "added": "2026-12-12"
     },
     "/book/ostep/cpu-intro/index/": {
-      "label": "الفيديو الأول · التجريد: العملية",
+      "label": "الفيديو الرابع · التجريد: العملية",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-intro--index.mp4",
       "poster": "/media/ostep/cpu-intro--index-poster.jpg",
       "captions": "/media/ostep/cpu-intro--index.ar.vtt",
@@ -1283,6 +1303,26 @@
       "bytes": 7786338,
       "sha256": "5128186f66b51cc12e172ac0973785345cb23f4aeed134a7dcf283237aa8904a",
       "added": "2026-12-12"
+    },
+    "/book/ostep/cpu-mechanisms/index/": {
+      "label": "الفيديو السادس · الآلية: التنفيذ المباشر المحدود",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-mechanisms--index.mp4",
+      "poster": "/media/ostep/cpu-mechanisms--index-poster.jpg",
+      "captions": "/media/ostep/cpu-mechanisms--index.ar.vtt",
+      "duration": "3:21",
+      "bytes": 5463765,
+      "sha256": "20cdb9a722845a9c09d1b99b7e23ab42f79544d039b044a6543df97b49c61487",
+      "added": "2026-12-13"
+    },
+    "/book/ostep/cpu-sched/index/": {
+      "label": "الفيديو السابع · الجدولة: مقدمة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched--index.mp4",
+      "poster": "/media/ostep/cpu-sched--index-poster.jpg",
+      "captions": "/media/ostep/cpu-sched--index.ar.vtt",
+      "duration": "3:21",
+      "bytes": 5534236,
+      "sha256": "132584f4e2a02e4e3d06b1717c74fa440dc55556e3526a3ea3096ee1c9273cca",
+      "added": "2026-12-13"
     },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
