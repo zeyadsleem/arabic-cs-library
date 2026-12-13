@@ -673,6 +673,7 @@ def main(argv=None):
             painted_problems, notes = qc.gate_painted(cards)
             clearance_notes.extend(notes)
             return (qc.gate_text(spec) + qc.gate_closing_bilingual(spec)
+                    + qc.gate_closing_last(spec)
                     + qc.gate_provenance(spec)
                     + qc.gate_english_line(spec, probes)
                     + qc.gate_render(probes) + painted_problems)
