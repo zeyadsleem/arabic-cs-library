@@ -273,6 +273,16 @@
       "sha256": "cd496b3b15157f6d26c39d3481e5462bea208c74a7404ec999cb2ae133e78c9f",
       "added": "2026-12-13"
     },
+    "/book/database-foundations/sql-groupby-having/index/": {
+      "label": "الفيديو العاشر · بندا GROUP BY و HAVING",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-groupby-having--index.mp4",
+      "poster": "/media/database-foundations/sql-groupby-having--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-groupby-having--index.ar.vtt",
+      "duration": "3:31",
+      "bytes": 5286382,
+      "sha256": "fa054e6a7c99105303487d20652d33c4fc72acf0ede69bddfbfd77939098dd1e",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-intro/index/": {
       "label": "الفيديو الثالث · مقدمة إلى SQL",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-intro--index.mp4",
@@ -952,6 +962,16 @@
       "duration": "2:10",
       "bytes": 3637089,
       "sha256": "d57ed4995a17437fb033a91ee44e5445a4fda413dd41ffade5af747cb03658e8",
+      "added": "2026-12-13"
+    },
+    "/book/mit-6100l/lecture-14/index/": {
+      "label": "الفيديو الرابع عشر · المحاضرة 14: القواميس (Dictionaries)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-14--index.mp4",
+      "poster": "/media/mit-6100l/lecture-14--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-14--index.ar.vtt",
+      "duration": "2:41",
+      "bytes": 4445517,
+      "sha256": "a08bcb2378d6652ee56dfd807b0fd1cdf07f125f1314166cbb6bfd6d171423e6",
       "added": "2026-12-13"
     },
     "/book/mooc/part-1/1-getting-started/": {
