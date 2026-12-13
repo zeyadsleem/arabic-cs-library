@@ -1555,6 +1555,36 @@
       "sha256": "da7bb1d9eacf99fdb7306cb01d6c91f72254da55bb5f43a3382a7730549c07e1",
       "added": "2026-12-12"
     },
+    "/book/use-the-index-luke/sql-anatomy-slow-indexes/index/": {
+      "label": "الفيديو الرابع · الفهارس البطيئة، الجزء الأول",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--slow.mp4",
+      "poster": "/media/use-the-index-luke/sql-anatomy-slow-indexes--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-anatomy-slow-indexes--index.ar.vtt",
+      "duration": "2:24",
+      "bytes": 3615009,
+      "sha256": "ac391e5a4ed1459b21fe249c98d350c521cec562a71f9858f736325b12a11b2f",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/": {
+      "label": "الفيديو الثاني · العقد الورقية للفهرس",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--leaf.mp4",
+      "poster": "/media/use-the-index-luke/sql-anatomy-the-leaf-nodes--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-anatomy-the-leaf-nodes--index.ar.vtt",
+      "duration": "2:34",
+      "bytes": 3881908,
+      "sha256": "2aac3ff78e6700720c95bfdde5938217125c73cca24349d2672b17273c443263",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-anatomy-the-tree/index/": {
+      "label": "الفيديو الثالث · شجرة البحث (B-Tree) تجعل الفهرس سريعًا",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--tree.mp4",
+      "poster": "/media/use-the-index-luke/sql-anatomy-the-tree--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-anatomy-the-tree--index.ar.vtt",
+      "duration": "2:37",
+      "bytes": 3905106,
+      "sha256": "80d4a6aefd045ff1453daa3fe7d6a2da95284a110b1aadfbb0175873d9c66c58",
+      "added": "2026-12-13"
+    },
     "/book/use-the-index-luke/sql-anatomy/index/": {
       "label": "الفيديو الأول · تشريح فهرس SQL",
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-anatomy--index.mp4",
