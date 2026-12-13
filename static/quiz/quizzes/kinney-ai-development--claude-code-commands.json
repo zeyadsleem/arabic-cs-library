@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«استخدم `.claude/commands` لأمر شرطة مائلة صغير هو في الأغلب اختصار لطلب. وإذا نما ليشمل خطوات أو أمثلة أو سياسة أدوات، فانقله إلى مهارة.»"
+    },
+    {
+      "id": "modern-workflow-path",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مسار يمثّل الشكل الحديث لتغليف سير العمل القابل لإعادة الاستخدام؟",
+      "options": [
+        ".claude/skills/code-review/",
+        ".claude/commands/*.md كما علّمتها الدروس الأقدم",
+        ".claude/agents/reviewer.md لكل مراجعة",
+        ".claude/hooks/pre-tool-use.json في جذر المستودع"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تقول الصفحة إنّ «مهارات Claude Code هي الطريقة الأساسية لتغليف سير العمل القابل لإعادة الاستخدام»، وإنّ الأمر المخصّص ما زال يعمل لكنه ليس الشكل الجديد."
     }
   ]
 }
