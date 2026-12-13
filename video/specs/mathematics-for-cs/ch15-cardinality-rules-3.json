@@ -1,0 +1,177 @@
+{
+ "id": "mathematics-for-cs/ch15-cardinality-rules-3",
+ "book": "mathematics-for-cs",
+ "title": "التكرار وقاعدة القسمة (Repetition and the division rule)",
+ "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+ "head_right": "Chapter 15 · Counting, part 3 (الفصل الخامس عشر: قواعد العدّ، الجزء الثالث)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mcs-15-3-p01",
+   "eyebrow": "Mathematics for Computer Science",
+   "eyebrow_en": "",
+   "title": "التكرار والقسمة",
+   "title_en": "Repetition and division",
+   "title_px": 84,
+   "byline": "الفصل الخامس عشر · الجزء الثالث",
+   "lede": "حين يُسمح بالتكرار يتغيّر العدّ، وحين تتكرّر كل نتيجة بعدد ثابت من الطرق نقسم. ثم نلخّص الترسانة كلها.",
+   "stats": [
+    {
+     "value": "k",
+     "label": "مرات تكرار النتيجة"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة للقسمة"
+    },
+    {
+     "value": "7",
+     "label": "قواعد في الترسانة"
+    }
+   ],
+   "narration": "الفصل الخامس عشر، الجزء الثالث: التكرار والقسمة. حين يُسمح بالتكرار يتغيّر العدّ، وحين تتكرّر كل نتيجة بعدد ثابت من الطرق نقسم، ثم نلخّص الترسانة كلها.",
+   "reveal_at": "auto",
+   "duration": 15
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-3-p02",
+   "kicker": "التكرار",
+   "kicker_en": "Repetition",
+   "title": "متتاليات مع التكرار",
+   "title_en": "Sequences with repetition",
+   "title_px": 84,
+   "items": [
+    "حين يُسمح بتكرار العنصر تتغيّر القاعدة",
+    "فاختيار k من n مع التكرار ليس معاملًا ذا حدّين",
+    "بل يُعدّ بفصل الاختيار إلى مجموعات",
+    "فالعدّ يتبع ما نسمح به بالضبط"
+   ],
+   "narration": "حين يُسمح بتكرار العنصر تتغيّر القاعدة، فاختيار k من n مع التكرار ليس معاملًا ذا حدّين. بل يُعدّ بفصل الاختيار إلى مجموعات، فالعدّ يتبع ما نسمح به.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-3-p03",
+   "kicker": "قاعدة القسمة",
+   "kicker_en": "The division rule",
+   "title": "كل نتيجة عدة مرات",
+   "title_en": "Each outcome several times",
+   "title_px": 80,
+   "items": [
+    "إن حُسبت كل نتيجة بعدد ثابت من الطرق",
+    "فالعدد المحسوب أكبر من الحقيقي بذلك الثابت",
+    "فنقسم عليه",
+    "والثابت يجب أن يكون واحدًا لكل النتائج"
+   ],
+   "narration": "إن حُسبت كل نتيجة بعدد ثابت من الطرق، فالعدد المحسوب أكبر من الحقيقي بذلك الثابت فنقسم عليه. والثابت يجب أن يكون واحدًا لكل النتائج.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "takeaway",
+   "id": "mcs-15-3-p04",
+   "eyebrow": "مثال",
+   "eyebrow_en": "An example",
+   "title": "طاولة مستديرة",
+   "title_en": "A round table",
+   "title_px": 88,
+   "items": [
+    "ترتيب n شخصًا في صفّ يعطي n عامليًّا",
+    "وفي طاولة مستديرة تُعدّ الدورات نفس الترتيب",
+    "فكل ترتيب يُحسب n مرّة",
+    "فنقسم على n، فيبقى n ناقص واحد عامليًّا"
+   ],
+   "narration": "ترتيب n شخصًا في صفّ يعطي n عامليًّا، وفي طاولة مستديرة تُعدّ الدورات نفس الترتيب. فكل ترتيب يُحسب n مرّة، فنقسم على n، فيبقى n ناقص واحد عامليًّا.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-3-p05",
+   "kicker": "تحذير",
+   "kicker_en": "A warning",
+   "title": "متى تفشل القسمة؟",
+   "title_en": "When division fails",
+   "title_px": 88,
+   "items": [
+    "إن اختلف عدد الطرق من نتيجة إلى أخرى",
+    "فلا يجوز القسمة على رقم واحد",
+    "كترتيب حبات عقد بعضها متماثل",
+    "فيجب عدّ كل حالة على حدة"
+   ],
+   "narration": "إن اختلف عدد الطرق من نتيجة إلى أخرى فلا يجوز القسمة على رقم واحد، كترتيب حبات عقد بعضها متماثل. فيجب عدّ كل حالة على حدة.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-3-p06",
+   "kicker": "الترسانة",
+   "kicker_en": "The arsenal",
+   "title": "سبع قواعد",
+   "title_en": "Seven rules",
+   "title_px": 88,
+   "items": [
+    "التقابل، والجداء، والجمع",
+    "والجداء المعمَّم، والقسمة، والمجموعات الجزئية",
+    "ومبدأ برج الحمام فوقها",
+    "وكلها تُبنى بعضها على بعض"
+   ],
+   "narration": "الترسانة سبع قواعد: التقابل، والجداء، والجمع، والجداء المعمَّم، والقسمة، والمجموعات الجزئية. ومبدأ برج الحمام فوقها، وكلها تُبنى بعضها على بعض.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "section",
+   "id": "mcs-15-3-p07",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "أي قاعدة تستعمل؟",
+   "title_en": "Which rule to use",
+   "title_px": 88,
+   "items": [
+    "اسأل أولًا: هل الترتيب مهمّ؟",
+    "ثم: هل التكرار مسموح؟",
+    "ثم: هل النتائج متساوية الاحتمال أم لا؟",
+    "فالجوابان يحدّدان القاعدة"
+   ],
+   "narration": "اسأل أولًا: هل الترتيب مهمّ؟ ثم: هل التكرار مسموح؟ ثم: هل النتائج متساوية الاحتمال؟ فالجوابان يحدّدان القاعدة.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "closing",
+   "id": "mcs-15-3-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الدوال المولّدة",
+   "title_en": "Generating functions",
+   "title_px": 88,
+   "byline": "الفصل السادس عشر",
+   "url": "/book/mathematics-for-cs/ch16-generating-functions/index/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "narration": "بهذا تُختم قواعد العدّ. والفصل التالي يغلّف المتتاليات في صورة دوال: الدوال المولّدة، حيث يصير العدّ جبرًا.",
+   "reveal_at": "auto",
+   "duration": 11
+  }
+ ],
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-sequences-with-repetitions.md",
+  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
