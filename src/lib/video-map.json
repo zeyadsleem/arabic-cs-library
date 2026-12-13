@@ -1755,6 +1755,16 @@
       "sha256": "3e51b09e5d2c24a694303f1e3a8033d91fc23e449e61a9960c8c4c1d68f13b42",
       "added": "2026-12-13"
     },
+    "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/": {
+      "label": "الفيديو الثامن · الفهارس البطيئة، الجزء الثاني",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--si2.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.ar.vtt",
+      "duration": "3:32",
+      "bytes": 5848386,
+      "sha256": "ab14549bc16abc919934f6088362af9f7318a3ad04720c5ba845991b4eda49d9",
+      "added": "2026-12-13"
+    },
     "/book/xv6/unix/index/": {
       "label": "الفيديو الأول · واجهات نظام التشغيل",
       "src": "https://archive.org/download/arabic-cs-library-videos/xv6--unix--index.mp4",
