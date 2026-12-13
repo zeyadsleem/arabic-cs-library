@@ -23,7 +23,7 @@ STAGE = (1920, 1080)
 # older probe is rendered again instead of passing on a check it never ran.
 # 3: painted boxes and vertical clipping, after a card shipped with its code
 # block's background cut by the bottom edge while the probe reported nothing.
-PROBE_VERSION = 3
+PROBE_VERSION = 4
 
 PROBE_JS = r"""
 <script>
@@ -70,6 +70,12 @@ window.addEventListener('load', async () => {
   });
   // An entity that reaches the screen as text means the escaping and the bidi
   // isolation fought: the card reads "&gt;" where a symbol belongs.
+  // The English line above a card's title. A gate that reads only the spec can
+  // pass while the template drops the line: that is how every closing card
+  // shipped Arabic-only with the English sitting in its spec, so the probe
+  // records what actually rendered.
+  const titleEn = [...document.querySelectorAll('.title-en')]
+    .map((el) => (el.textContent || '').trim());
   const leaks = ((document.body.innerText || '').match(/&(gt|lt|amp|quot|#\d+);/g) || []).slice(0, 4);
   // A code block clips sideways as well as downwards: a line wider than its box
   // leaves the element's bottom edge well inside the frame, so a check that only
@@ -148,7 +154,7 @@ window.addEventListener('load', async () => {
       });
     }
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, painted, clippedY }));
+  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, painted, clippedY, titleEn }));
 });
 </script>
 """

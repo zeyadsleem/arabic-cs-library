@@ -1494,6 +1494,16 @@
       "sha256": "0e1cfdfaf110e7a7b63cb406282b1745ba34e75d8ec603483c5dc8d6be835b99",
       "added": "2026-12-13"
     },
+    "/book/ostep/vm-mechanism/index/": {
+      "label": "الفيديو الخامس عشر · الآلية: ترجمة العناوين",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-mechanism--index.mp4",
+      "poster": "/media/ostep/vm-mechanism--index-poster.jpg",
+      "captions": "/media/ostep/vm-mechanism--index.ar.vtt",
+      "duration": "2:49",
+      "bytes": 4439210,
+      "sha256": "4c663f0ec01a14eebdac844e7592ca4a029bc688c46c7fa150f05eee99896561",
+      "added": "2026-12-13"
+    },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/patterns-dev--vanilla--bundle-splitting.mp4",

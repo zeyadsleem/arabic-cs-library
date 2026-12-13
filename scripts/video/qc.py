@@ -324,6 +324,35 @@ def gate_closing_bilingual(spec):
     return problems
 
 
+def gate_closing_render(spec, probes):
+    """The closing card must show its English line on the pixels, not in the spec.
+
+    gate_closing_bilingual reads the spec, and a spec can carry title_en while the
+    template drops it: every closing card shipped Arabic-only that way, with the
+    English sitting in its spec and a spec-level gate would have passed all 102 of
+    them. So this one asks the rendered card what it drew, through the probe's own
+    record of the .title-en lines, and fails when the line the spec asks for is not
+    on the card.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        wanted = " ".join(str(scene.get("title_en") or "").split())
+        if not wanted:
+            continue
+        sid = scene.get("id", "?")
+        probe = probes.get(f"{sid}-A") or {}
+        drawn = [" ".join(str(line).split()) for line in (probe.get("titleEn") or [])]
+        if wanted in drawn:
+            continue
+        problems.append(
+            f"{sid}: the closing card should draw its English line {wanted!r} but the "
+            f"rendered card carries {drawn or 'no .title-en line at all'}. The spec "
+            f"having the field is not the card showing it.")
+    return problems
+
+
 def gate_render(probes):
     problems = []
     for name, probe_result in probes.items():

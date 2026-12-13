@@ -18,7 +18,7 @@ import subprocess
 import tempfile
 import unittest
 
-from scripts.video import build
+from scripts.video import build, qc
 
 
 def a_wav(path, seconds=0.4, freq=220):
@@ -86,3 +86,28 @@ class ClipPassStagesItsSource(unittest.TestCase):
         a_wav(path, 0.6, 440)
         build.narration_track({"p01": path}, scenes, [0.6], self.work)
         self.assertTrue(os.path.exists(os.path.join(self.work, "narration.wav")))
+
+
+class ClosingCardOnThePixels(unittest.TestCase):
+    """The gate must read the rendered card, not the spec field."""
+
+    def spec(self, title_en="State and sessions"):
+        return {"scenes": [{"id": "p09", "template": "closing",
+                            "title": "الحالة والجلسات", "title_en": title_en}]}
+
+    def test_a_card_without_the_line_fails_even_though_the_spec_has_it(self):
+        found = qc.gate_closing_render(self.spec(), {"p09-A": {"titleEn": []}})
+        self.assertEqual(len(found), 1)
+        self.assertIn("no .title-en line", found[0])
+
+    def test_a_probe_that_never_recorded_the_field_fails(self):
+        found = qc.gate_closing_render(self.spec(), {"p09-A": {}})
+        self.assertEqual(len(found), 1)
+
+    def test_a_card_with_the_line_passes(self):
+        probes = {"p09-A": {"titleEn": ["State and sessions"]}}
+        self.assertEqual(qc.gate_closing_render(self.spec(), probes), [])
+
+    def test_the_comparison_ignores_whitespace(self):
+        probes = {"p09-A": {"titleEn": ["State  and   sessions "]}}
+        self.assertEqual(qc.gate_closing_render(self.spec(), probes), [])

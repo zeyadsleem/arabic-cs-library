@@ -674,6 +674,7 @@ def main(argv=None):
             clearance_notes.extend(notes)
             return (qc.gate_text(spec) + qc.gate_closing_bilingual(spec)
                     + qc.gate_provenance(spec)
+                    + qc.gate_closing_render(spec, probes)
                     + qc.gate_render(probes) + painted_problems)
         if name == "media":
             return (qc.gate_media(video_path, total, total if has_audio else None,
