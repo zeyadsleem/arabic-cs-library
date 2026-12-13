@@ -34,6 +34,38 @@
         "1"
       ],
       "explanation": "عنوان [19] هو Purely Functional Data Structures، أما [13] و[21] و[3] فكتب خوارزميات وبنى بيانات عامة."
+    },
+    {
+      "id": "ropes-alternative",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أيّ مرجع في القائمة يقترح بديلًا عن النصوص المتسلسلة (strings)؟",
+      "options": [
+        "مرجع Baker عن الربط السطحي والمصفوفات الدالية",
+        "مرجع Boehm وAtkinson وPlass المعنون «Ropes: An alternative to strings»",
+        "مرجع Adams عن المجموعات الفعّالة وتوازنها",
+        "مرجع Conway عن قاعدة يوم القيامة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "العنوان «Ropes: An alternative to strings» يظهر في القائمة لثلاثة مؤلفين في Software - Practice and Experience عام 1995، وهو بديل مقترح عن النصوص."
+    },
+    {
+      "id": "expanded-technical-report",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أيّ مرجع في القائمة يذكر أنّ له نسخةً موسّعة صدرت كتقريرٍ تقنيّ من جامعة ساوثهامبتون؟",
+      "options": [
+        "مرجع Adel'son-Vel'ski وLandis عن تنظيم المعلومات",
+        "مرجع Adams عن المجموعات المتوازنة",
+        "مرجع Cormen وLeiserson وRivest وStein عن الخوارزميات",
+        "مرجع Cousineau وMauny عن النهج الدالي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "المرجع الأول في القائمة يذكر بعد عنوانه أنّ «Expanded version available as Technical Report CSTR 92-10, University of Southampton»، وهي النسخة الموسّعة من ورقة Adams."
     }
   ]
 }

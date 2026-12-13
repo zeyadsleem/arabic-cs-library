@@ -25,15 +25,47 @@
       "difficulty": 2,
       "prompt": "ما المشروع الذي يجري مع الوحدات مرحلةً بمرحلة؟",
       "options": [
-        "مشروع أتمتة الإصدار من البداية إلى النهاية",
-        "مشروع بناء مشغّل Kubernetes",
-        "مشروع التخرّج في الوحدة السابعة",
+        "مشروع بناء مشغّل Kubernetes كاملًا، وهو المشروع الأساسي في الوحدة الرابعة",
+        "مشروع أتمتة الإصدار من البداية إلى النهاية، يجريه الطالب في نهاية الخارطة",
+        "مشروع التخرّج في الوحدة السابعة، من الفكرة إلى المراجعة النهائية",
         "مشروع HiveBox، وهو مشروع متعدّد المراحل بمستوى الصناعة"
       ],
       "answer": [
         "3"
       ],
       "explanation": "الصفحة تصفه: «وهو مشروع متعدّد المراحل بمستوى الصناعة يتبع منهج التعلّم بالممارسة»"
+    },
+    {
+      "id": "module-2-contents",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ وحدة في هذا الجزء تغطّي أساسيات Python وأدوات التطوير وGit، ثم Linux والبرمجة النصية بـ Bash، ثم Docker والحاويات؟",
+      "options": [
+        "Module 2: Basics - DevOps Core",
+        "Module 1: Welcome to the DevOps World",
+        "Module 3: Start - Laying the Base",
+        "Module 4: Expand - Constructing a Shell"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تسرد الصفحة تحت الوحدة الثانية: «أساسيات Python وأدوات التطوير وGit، ثم Linux والبرمجة النصية بـ Bash، ثم Docker والحاويات»."
+    },
+    {
+      "id": "iac-tools",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ أدوات البنية التحتية كشيفرة تذكرها الصفحة في وحدة التحوّل؟",
+      "options": [
+        "Ansible وPuppet وChef في وحدة الأتمتة",
+        "Terraform وHelm وKustomize",
+        "Docker وKubernetes وGitOps في وحدتَي الأساسيات والتوسّع",
+        "Python وGit وBash في الوحدات الأولى"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة في وحدة التحوّل «البنية التحتية كشيفرة مع Terraform وHelm وKustomize»."
     }
   ]
 }
