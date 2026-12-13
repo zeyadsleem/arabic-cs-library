@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«يجلب React 19 أنماط TypeScript أنظف تقلّل من كمّ الشيفرة (boilerplate)»"
+    },
+    {
+      "id": "react19-section",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ قسم يبدأ الدليل في حديثه عن React 19؟",
+      "options": [
+        "تحسينات الأداء في React 19",
+        "إزالة الخُطّافات القديمة",
+        "تحسينات TypeScript في React 19",
+        "حدود الأخطاء في React 19"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يبدأ الدليل بقسم عنوانه «React 19 TS improvements (تحسينات TypeScript في React 19)» قبل بقية الأنماط."
     }
   ]
 }

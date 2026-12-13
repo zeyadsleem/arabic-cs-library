@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«**`react-hooks/exhaustive-deps`: \"warn\"**: تحذّر عند نقص الاعتماديات في مصفوفات اعتماديات useEffect وuseCallback وuseMemo.»"
+    },
+    {
+      "id": "display-name-rule",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تتطلّب قاعدة react/display-name؟",
+      "options": [
+        "أن تمتلك مكوّنات React خاصية displayName",
+        "أن يحمل كل ملف اسمًا صريحًا",
+        "أن يُصدَّر كل مكوّن باسم افتراضي",
+        "أن يُسجَّل كل خُطّاف في قائمة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة أنّ القاعدة «تتطلّب أن تمتلك مكوّنات React خاصية displayName»، وهي مفيدة في تصحيح الأخطاء وDevTools."
     }
   ]
 }
