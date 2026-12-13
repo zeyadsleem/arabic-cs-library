@@ -693,6 +693,16 @@
       "sha256": "87044905db364a2f9d323ecf1ce9125621c51d969f32ca9fbba22889cec09ab9",
       "added": "2026-12-12"
     },
+    "/book/go-tour/methods/index/": {
+      "label": "الفيديو الخامس · الطرق والواجهات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--methods--index.mp4",
+      "poster": "/media/go-tour/methods--index-poster.jpg",
+      "captions": "/media/go-tour/methods--index.ar.vtt",
+      "duration": "3:07",
+      "bytes": 5294169,
+      "sha256": "fc8e4c9a14ecc59b7ecf09209731dbcb839292f31281ddef03de2580e1d40ef4",
+      "added": "2026-12-13"
+    },
     "/book/go-tour/welcome/index/": {
       "label": "الفيديو الأول · مرحبًا، أيها العالم",
       "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--welcome--index.mp4",
