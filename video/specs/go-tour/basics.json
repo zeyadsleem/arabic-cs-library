@@ -165,8 +165,8 @@
    "code": "package main\n\nimport \"fmt\"\n\nfunc main() {\n\tvar i, j int = 1, 2\n\tk := 3\n\tc, python, java := true, false, \"no!\"\n\n\tfmt.Println(i, j, k, c, python, java)\n}",
    "code_caption": "من الصفحة: تصريح كامل ثم تصريح مختصر في دالة واحدة",
    "reveal_at": "auto",
-   "duration": 16.2,
-   "narration": "مثال الصفحة: تصريح كامل بـ var، ثم تصريح مختصر لثلاثة متغيرات في سطر واحد. داخل الدالة يعمل الاثنان، وخارجها لا تعمل الصيغة المختصرة."
+   "duration": 13.7,
+   "narration": "مثال الصفحة: تصريح كامل بـ var، ثم تصريح مختصر لثلاثة متغيرات في سطر واحد. وداخل الدالة يعمل الاثنان، وخارجها لا تعمل الصيغة المختصرة أبدًا."
   },
   {
    "id": "go-tour-basics-p09",
