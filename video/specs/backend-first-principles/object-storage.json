@@ -1,0 +1,224 @@
+{
+ "id": "backend-first-principles/object-storage",
+ "book": "backend-first-principles",
+ "title": "Why a local disk cannot hold your uploads (تخزين الكائنات)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-four · Object storage (الفصل الرابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/object-storage--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-object-storage-p01",
+   "eyebrow": "الفصل الرابع والعشرون · التخزين",
+   "eyebrow_en": "Chapter twenty-four · Storage",
+   "title": "تخزين الكائنات",
+   "title_en": "Why a local disk cannot hold your uploads",
+   "title_px": 96,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ستّ مشكلات تظهر واحدة واحدة مع كل نشر حديث.",
+   "stats": [
+    {
+     "value": "6",
+     "label": "مشكلات في قرص واحد"
+    },
+    {
+     "value": "1",
+     "label": "افتراض أن الخادم ثابت"
+    },
+    {
+     "value": "0",
+     "label": "نسخة تُستعاد إن فُقد"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "المستخدم يختار صورة، فيكتبها الخادم على قرصه ويحفظ مسارها في القاعدة، ويبدو الأمر كاملًا. لكن هذا التصميم يفترض أن الخادم جهاز ثابت يعيش في مكانه، وأن ما يُكتب عليه يبقى."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-p02",
+   "kicker": "المسار المعتاد",
+   "kicker_en": "The path everyone starts with",
+   "title": "صورة تُكتب ويُحفظ مسارها",
+   "title_en": "A file written, a path saved",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "صورة تصل إلى الخادم في الطلب",
+    "تُكتب على القرص المحلّي",
+    "ويُحفظ مسارها في قاعدة البيانات",
+    "والصفحة تعرضها"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "المسار الذي يبدأ به كل من يرفع ملفًا: صورة تصل إلى الخادم، فيقرأها من الطلب ويكتبها على قرصه المحلّي. ثم يحفظ في قاعدة البيانات مسارها، والصفحة تعرضها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-p03",
+   "kicker": "افتراضان خاطئان",
+   "kicker_en": "Two wrong assumptions",
+   "title": "خادم ثابت وما يُكتب يبقى",
+   "title_en": "A fixed machine, a lasting write",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "أن الخادم جهاز ثابت يعيش في مكانه",
+    "وأن ما يُكتب عليه يبقى",
+    "وكلاهما غير صحيح في أي نشر حديث"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "هذا التصميم يفترض افتراضين: أن الخادم جهاز ثابت يعيش في مكانه، وأن ما يُكتب عليه يبقى. وكلاهما غير صحيح في أي نشر حديث."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-p04",
+   "kicker": "الأولى والثانية",
+   "kicker_en": "The first two",
+   "title": "قرص مؤقّت وملف مفكّك",
+   "title_en": "A temporary disk, a split file",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "القرص مؤقّت: الحاوية تُستبدل عند كل نشر",
+    "وما كُتب عليه يذهب معها",
+    "والتوسيع يفكّك الملف بين نسختين"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الأولى أن القرص مؤقّت: الحاوية أو النسخة تُستبدل عند كل نشر، وما كُتب على قرصها يذهب معها. والثانية أن التوسيع يفكّك الملف: يُكتب على نسخة، والطلب التالي يذهب إلى أخرى فلا يجده."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-p05",
+   "kicker": "الثالثة والرابعة",
+   "kicker_en": "The third and fourth",
+   "title": "حجم ثابت ومتانة مفقودة",
+   "title_en": "A fixed size, no durability",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "لا تضيف قرصًا إلى قرص",
+    "بل تُهاجر إلى قرص أكبر كلما كبرت البيانات",
+    "وقرص واحد يعني فقدانه فقدان كل ما عليه"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الثالثة أن القرص حجمه ثابت: لا تضيف قرصًا إلى قرص، بل تُهاجر إلى قرص أكبر. والرابعة المتانة: قرص واحد يعني أن فقدانه فقدان كل ما عليه، بلا نسخة تُستعاد."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-p06",
+   "kicker": "الخامسة",
+   "kicker_en": "The fifth",
+   "title": "التنزيل يستهلك عاملًا",
+   "title_en": "Downloads consume a worker",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "ملف كبير يُقرأ ويُرسل يمسك خيطًا حتى ينتهي",
+    "فتصير خدمة الملفات منافسًا للطلبات",
+    "وخادمك يعمل ناقلًا لا خادمًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الخامسة أن التنزيل يستهلك عاملًا: ملف كبير يُقرأ ويُرسل يمسك خيطًا حتى ينتهي. فتصير خدمة الملفات منافسًا لمعالجة الطلبات."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-p07",
+   "kicker": "السادسة",
+   "kicker_en": "The sixth",
+   "title": "الملف والصفّ ليسا في معاملة",
+   "title_en": "File and row, not one transaction",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "قد ينجح حفظ الصفّ ويفشل كتابة الملف",
+    "فتشير القاعدة إلى مسار لا وجود له",
+    "ولا معاملة تجمع الاثنين"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "والسادسة أن الملف والصفّ لا يُكتبان في معاملة واحدة: قد ينجح حفظ الصفّ ويفشل كتابة الملف. فتشير قاعدة البيانات إلى مسار لا وجود له."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-p08",
+   "kicker": "ما تفعله المنصّة",
+   "kicker_en": "What the platform does instead",
+   "title": "ستّة حلول في خدمة واحدة",
+   "title_en": "Six problems, one service",
+   "title_px": 76,
+   "item_px": 28,
+   "item_pad": 12,
+   "items": [
+    "الملفات خارج النسخ، والوصول من أي نسخة",
+    "والحجم ينمو بلا هجرة",
+    "والمتانة بالنسخ الداخلي",
+    "والتنزيل لا يستهلك خادمك",
+    "والكتابة خطوة يمكن التحقّق منها"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "تخزين الكائنات يحلّ الستة معًا: الملفات خارج النسخ، والوصول إليها من أي نسخة، والحجم ينمو بلا هجرة. والتنزيل لا يستهلك خادمك، والكتابة تصير خطوة يمكن التحقّق من نجاحها قبل حفظ الصفّ."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-object-storage-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "اخرج الملفات من الجهاز",
+   "title_en": "Move the files off the machine",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "القرص المحلّي يفترض خادمًا ثابتًا وبقاءً",
+    "وكل نشر حديث ينقض الافتراضين",
+    "فاخرج الملفات واترك في القاعدة مسارها"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "القرص المحلّي يفترض خادمًا ثابتًا وبقاءً لما يُكتب عليه، وكل نشر حديث ينقض الافتراضين. فاخرج الملفات من الجهاز، واترك في القاعدة مسارها."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-object-storage-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Storage types: disk, file and object",
+   "title": "أنواع التخزين",
+   "title_px": 96,
+   "byline": "القسم التالي: القرص والملف والكائن",
+   "url": "/book/backend-first-principles/object-storage/storage-types/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نفرّق بين القرص والملف والكائن، وأين يصلح كل واحد."
+  }
+ ]
+}
