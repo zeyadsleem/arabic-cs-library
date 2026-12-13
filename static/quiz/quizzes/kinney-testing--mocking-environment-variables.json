@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«تأمل هذا المثال في `examples/logjam/src/log.test.js`.»"
+    },
+    {
+      "id": "env-example-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مسار ملف الاختبار في مثال متغيّرات البيئة؟",
+      "options": [
+        "examples/characters/src/person.test.js",
+        "examples/logjam/src/log.test.js",
+        "examples/element-factory/src/secret-input.test.js",
+        "examples/counter/src/counter.test.js"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تشير الصفحة إلى «examples/logjam/src/log.test.js» كمثال على التأكد من سلوك الشيفرة في ظل متغيّرات بيئة مختلفة."
     }
   ]
 }
