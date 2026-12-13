@@ -733,6 +733,86 @@
       "sha256": "3d4892eb3349e285ee9a531987db60158be40c0dc1d7642bafa2e7e3159020cf",
       "added": "2026-12-13"
     },
+    "/book/kinney/python-ai/index/": {
+      "label": "الفيديو الثامن · أساسيات الذكاء الاصطناعي بلغة Python",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--python-ai--index.mp4",
+      "poster": "/media/kinney/python-ai--index-poster.jpg",
+      "captions": "/media/kinney/python-ai--index.ar.vtt",
+      "duration": "1:55",
+      "bytes": 3119827,
+      "sha256": "7c9ab8d4e4147f02d00bf6530a78ee87e4dee92edd0fef9dff0d4efc32e19d92",
+      "added": "2026-12-13"
+    },
+    "/book/kinney/react-performance/index/": {
+      "label": "الفيديو التاسع · أداء React",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--react-performance--index.mp4",
+      "poster": "/media/kinney/react-performance--index-poster.jpg",
+      "captions": "/media/kinney/react-performance--index.ar.vtt",
+      "duration": "1:51",
+      "bytes": 3018278,
+      "sha256": "9307b5c22e0aa6b2c4e450dfff95afac98dc159b77a13e90e0f4721debf071ca",
+      "added": "2026-12-13"
+    },
+    "/book/kinney/react-typescript/index/": {
+      "label": "الفيديو العاشر · React مع TypeScript",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--react-typescript--index.mp4",
+      "poster": "/media/kinney/react-typescript--index-poster.jpg",
+      "captions": "/media/kinney/react-typescript--index.ar.vtt",
+      "duration": "1:22",
+      "bytes": 2387175,
+      "sha256": "d6240b0feb01f84fd788905a0f2c514d225666ed5bb5420efaf4a9d4a62a3cf2",
+      "added": "2026-12-13"
+    },
+    "/book/kinney/self-testing-ai-agents/index/": {
+      "label": "الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--self-testing-ai-agents--index.mp4",
+      "poster": "/media/kinney/self-testing-ai-agents--index-poster.jpg",
+      "captions": "/media/kinney/self-testing-ai-agents--index.ar.vtt",
+      "duration": "2:11",
+      "bytes": 3553393,
+      "sha256": "bc5f6ed1e88b95887a4537eff25e3af41e6966573318299c7f72ac2331186806",
+      "added": "2026-12-13"
+    },
+    "/book/kinney/storybook/index/": {
+      "label": "الفيديو الثاني عشر · بناء أنظمة التصميم في Storybook",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--storybook--index.mp4",
+      "poster": "/media/kinney/storybook--index-poster.jpg",
+      "captions": "/media/kinney/storybook--index.ar.vtt",
+      "duration": "2:43",
+      "bytes": 4127888,
+      "sha256": "455f6a5f2d4951f7222ef45dd6056c374d7d0983d50344a93575749796e44d8b",
+      "added": "2026-12-13"
+    },
+    "/book/kinney/tailwind/index/": {
+      "label": "الفيديو الثالث عشر · Tailwind CSS",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--tailwind--index.mp4",
+      "poster": "/media/kinney/tailwind--index-poster.jpg",
+      "captions": "/media/kinney/tailwind--index.ar.vtt",
+      "duration": "2:29",
+      "bytes": 3668325,
+      "sha256": "9eb5c1f6d8c8e7923e04d9ace219e365ad1c42adfebbfd804ecad7b956bb58b0",
+      "added": "2026-12-13"
+    },
+    "/book/kinney/testing/index/": {
+      "label": "الفيديو الرابع عشر · مدخل إلى الاختبارات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--testing--index.mp4",
+      "poster": "/media/kinney/testing--index-poster.jpg",
+      "captions": "/media/kinney/testing--index.ar.vtt",
+      "duration": "2:43",
+      "bytes": 4051355,
+      "sha256": "f35019b2c956c05609c46369f76608c97bce4c4c8aae334b3a10411acbef3d39",
+      "added": "2026-12-13"
+    },
+    "/book/kinney/visual-studio-code/index/": {
+      "label": "الفيديو الخامس عشر · Visual Studio Code",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--visual-studio-code--index.mp4",
+      "poster": "/media/kinney/visual-studio-code--index-poster.jpg",
+      "captions": "/media/kinney/visual-studio-code--index.ar.vtt",
+      "duration": "2:32",
+      "bytes": 3747619,
+      "sha256": "a20840087a4e71a7f56eedc1cac002e1868542a6673d4bd24624b6f1da07aa53",
+      "added": "2026-12-13"
+    },
     "/book/learn-ocaml/working-environment/index/": {
       "label": "الفيديو الأول · بيئة العمل: الأدوات وأول برنامج",
       "src": "https://archive.org/download/arabic-cs-library-videos/learn-ocaml--working-environment--index.mp4",
