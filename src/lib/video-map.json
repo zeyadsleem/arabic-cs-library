@@ -1794,6 +1794,26 @@
       "sha256": "4c663f0ec01a14eebdac844e7592ca4a029bc688c46c7fa150f05eee99896561",
       "added": "2026-12-13"
     },
+    "/book/ostep/vm-freespace/index/": {
+      "label": "الفيديو السابع عشر · إدارة المساحة الحرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-freespace--index.mp4",
+      "poster": "/media/ostep/vm-freespace--index-poster.jpg",
+      "captions": "/media/ostep/vm-freespace--index.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3993772,
+      "sha256": "fbfbdedf7fc2773da29761cc101b1c6e4cab227c68e240c2dc9383f9ebbdcf66",
+      "added": "2026-12-13"
+    },
+    "/book/ostep/vm-segmentation/index/": {
+      "label": "الفيديو السادس عشر · التقطيع",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-segmentation--index.mp4",
+      "poster": "/media/ostep/vm-segmentation--index-poster.jpg",
+      "captions": "/media/ostep/vm-segmentation--index.ar.vtt",
+      "duration": "2:25",
+      "bytes": 3894338,
+      "sha256": "ddc22aa32c1bcd92451203ec06bff055094cacbf0f9c048a4869ada9c7ad0113",
+      "added": "2026-12-13"
+    },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/patterns-dev--vanilla--bundle-splitting.mp4",
