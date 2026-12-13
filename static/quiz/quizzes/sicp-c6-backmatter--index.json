@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "من مؤلّفو كتاب «Introduction to Algorithms» الصادر عام 1990 في هذه القائمة؟",
       "options": [
-        "جون ألين",
-        "توماس كورمن، وتشارلز ليسيرسون، ورونالد ريڤست",
-        "أندرو دبليو. آبل",
-        "آلان بورودين، وإيان مونرو"
+        "آلان بورودين، وإيان مونرو في كتابهما تمامًا دائمًا",
+        "أندرو دبليو. آبل وجون سيمنز في تقريرهما تمامًا",
+        "جون ألين وبول هدلمن في كتابهما تمامًا دائمًا",
+        "توماس كورمن، وتشارلز ليسيرسون، ورونالد ريڤست"
       ],
       "answer": [
-        "1"
+        "3"
       ],
       "explanation": "«توماس كورمن، وتشارلز ليسيرسون، ورونالد ريڤست. 1990. «Introduction to Algorithms». كامبريدج، ماساتشوستس: MIT Press.»"
     },
@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما عنوان مرجع ألونزو تشرتش الصادر عام 1941؟",
       "options": [
-        "Negation as failure",
-        "Anatomy of Lisp",
+        "Anatomy of LISP, McGraw-Hill تمامًا",
+        "Negation as Failure in Logic Programming",
         "The Calculi of Lambda-Conversion",
-        "Macros that work"
+        "Macros That Work, POPL 1991 تمامًا"
       ],
       "answer": [
         "2"
@@ -41,13 +41,13 @@
       "difficulty": 3,
       "prompt": "إلى أيّ لغةٍ يعود مرجع ANSI X3.226-1994 في القائمة؟",
       "options": [
+        "Pascal Standard",
+        "Scheme R4RS",
         "Common Lisp",
-        "Fortran",
-        "Pascal",
-        "Scheme"
+        "Fortran 90 أيضًا"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«ANSI X3.226-1994. «American National Standard for Information Systems—Programming Language—Common Lisp»"
     }

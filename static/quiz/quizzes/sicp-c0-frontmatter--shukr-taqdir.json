@@ -25,10 +25,10 @@
       "difficulty": 3,
       "prompt": "أيّ الجامعات يذكر القسم أنّ Franklyn Turbak فيها الآن؟",
       "options": [
-        "Yale",
-        "Cornell",
+        "Oxford University",
+        "Yale University",
         "Wellesley",
-        "Oxford"
+        "Cornell University"
       ],
       "answer": [
         "2"
