@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Virtual Machine Monitors (مراقبات الآلات الافتراضية)
-
 ## B
 
 ## B.1 Introduction (المقدمة)

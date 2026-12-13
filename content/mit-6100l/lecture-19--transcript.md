@@ -6,8 +6,6 @@ lang: ar
 title: "Full transcript of lecture 19: Inheritance (النص الكامل للمحاضرة 19: الوراثة)"
 ---
 
-# Full transcript of lecture 19: Inheritance (النص الكامل للمحاضرة 19: الوراثة)
-
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1jicSeVbkfCJ6PQAOsX0o52Z998OZwDoD_transcript.pdf)، [فيديو المحاضرة الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/6100l-lecture-19-multi-version-2_360p_16_9.mp4)، [صفحة المقرر](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L، خريف 2022، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare. هذه ترجمة عربية غير رسمية، وليست معتمدة من MIT ولا تعني تأييده لها. المواد الأصلية المشمولة والترجمة خاضعة لرخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): الاستخدام غير التجاري، مع النسبة، ومشاركة التكييفات بالرخصة نفسها. لا تشمل الرخصة الافتراضية مواد الأطراف الثالثة المستثناة.

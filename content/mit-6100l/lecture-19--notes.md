@@ -6,8 +6,6 @@ lang: ar
 title: "Inheritance (المحاضرة 19: الوراثة)"
 ---
 
-# Inheritance (المحاضرة 19: الوراثة)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:

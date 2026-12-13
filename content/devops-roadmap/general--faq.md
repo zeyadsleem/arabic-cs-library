@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/faq
 ---
 
-# Frequently Asked Questions (الأسئلة الشائعة)
-
 في ما يلي أكثر الأسئلة شيوعًا حول خارطة الطريق هذه. يُوصى بشدّة بقراءة هذه الصفحة قبل البدء بخارطة الطريق.
 
 ## Is this roadmap free? (هل خارطة الطريق هذه مجانية؟)

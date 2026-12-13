@@ -3,8 +3,6 @@ title: "List of Exercises (قائمة التمارين)"
 lang: ar
 ---
 
-## List of Exercises (قائمة التمارين)
-
 #### Chapter 1 (الفصل 1)
 
 | [1.1](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e1) | [1.2](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e2) | [1.3](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e3) | [1.4](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e4) | [1.5](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e5) | [1.6](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e6) | [1.7](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e7) | [1.8](https://sarabander.github.io/sicp/html/1_002e1.xhtml#Exercise-1_002e8) |

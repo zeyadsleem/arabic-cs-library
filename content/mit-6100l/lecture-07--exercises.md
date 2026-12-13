@@ -6,8 +6,6 @@ lang: ar
 title: "Finger exercises, lecture 7 (المحاضرة ٧: التمارين القصيرة وحلولها)"
 ---
 
-# Finger exercises, lecture 7 (المحاضرة ٧: التمارين القصيرة وحلولها)
-
 المصدران: [مطالب التمارين في صفحة المحاضرة الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-7-decomposition-abstraction-functions/)، و[حلول التمارين الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_ex07_sol.pdf) ([صفحة المورد](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/mit6_100l_f22_ex07_sol_pdf/)).
 
 تُترك الشيفرة والتعليقات الإنجليزية كما في المصدر، وتُترجم المواصفات خارج كتل الشيفرة. النص الموجود أصلًا مثل `# Your code here` هو جزء من مطلب التمرين، وليس موضعًا ناقصًا في الترجمة.

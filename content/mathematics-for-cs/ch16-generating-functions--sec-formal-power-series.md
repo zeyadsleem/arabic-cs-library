@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 16.5 Formal Power Series (متسلسلات القوى الصورية)
-
 ## 16.5.1 Divergent Generating Functions (١٦.٥.١ الدوال المولِّدة المتباعدة)
 
 ولتكن \(F(x)\) الدالة المولِّدة للمتتالية \(n!\)، أي

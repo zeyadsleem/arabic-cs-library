@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/getting-started
 ---
 
-# Roadmap Index (الفهرس التفصيلي)
-
 ### [Introduction (مقدّمة)](/book/devops-roadmap/foundations/introduction)
 
 - [نظرة عامة](/book/devops-roadmap/foundations/introduction#overview)

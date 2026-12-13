@@ -6,8 +6,6 @@ lang: ar
 title: "Full transcript of lecture 23: Complexity Classes Examples (النص الكامل للمحاضرة 23: أمثلة على فئات التعقيد)"
 ---
 
-# Full transcript of lecture 23: Complexity Classes Examples (النص الكامل للمحاضرة 23: أمثلة على فئات التعقيد)
-
 **المصدر الأصلي:** [النص الرسمي الإنجليزي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1xR3e2ychp7hYL-4PwrUUucM6a_hYVwvo_transcript.pdf)، [فيديو المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/6100l-lecture-23-version-2_360p_16_9.mp4)، [صفحة المقرر](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022 (MIT Fall 2022)، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare (MITOCW). هذه ترجمة عربية غير رسمية، ولا يعني نشرها تأييد MIT أو اعتمادها منه. المواد الأصلية المشمولة والترجمة تحت رخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): النسبة، والاستخدام غير التجاري، ومشاركة الأعمال المشتقة بالمثل تحت الرخصة نفسها. مواد الأطراف الثالثة المستثناة لا تُعاد ترخيصها بالرخصة الافتراضية للمقرر؛ تسري عليها إشعاراتها الخاصة و[شروط MIT OpenCourseWare](https://ocw.mit.edu/pages/privacy-and-terms-of-use/).

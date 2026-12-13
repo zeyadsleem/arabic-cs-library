@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-## Public-key encryption (التشفير بالمفتاح العام)
-
 #### Description (الوصف)
 
 حتى الآن، لم نُنجِز إلّا `التشفير بالمفتاح السرّي` (secret-key encryption). فلنفترض

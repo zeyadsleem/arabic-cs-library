@@ -4,8 +4,6 @@ lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# Author Details (تفاصيل المؤلفين)
-
 - **Susanne Albers** — Institut für Informatik, Humboldt-Universität zu Berlin، برلين، ألمانيا [الفصل 37، الخوارزميات الفورية — ما قيمة معرفة المستقبل؟]
 - **Helmut Alt** — Institut für Informatik, Freie Universität Berlin، برلين، ألمانيا [الفصل 3، خوارزميات الترتيب السريعة؛ نظرة الجزء الثالث: التخطيط والتنسيق والمحاكاة]
 - **Michael Behrisch** — Institut für Informatik, Humboldt-Universität zu Berlin، برلين، ألمانيا [الفصل 28، الدورات الأويلرية]

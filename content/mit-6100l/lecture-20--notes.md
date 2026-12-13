@@ -6,8 +6,6 @@ lang: ar
 title: "Fitness tracker: an OOP example (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)"
 ---
 
-# Fitness tracker: an OOP example (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:

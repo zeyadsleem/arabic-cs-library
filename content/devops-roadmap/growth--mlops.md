@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/growth/mlops
 ---
 
-# MLOps - متقدّم
-
 سيغطّي هذا القسم كيف تصبح مهندس MLOps.
 
 ::: {.note}

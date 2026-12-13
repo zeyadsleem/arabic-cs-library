@@ -6,8 +6,6 @@ lang: ar
 title: "Recursion on Non-Numerics (المحاضرة 16: الاستدعاء الذاتي على غير الأعداد)"
 ---
 
-# Recursion on non-numerics (المحاضرة 16: الاستدعاء الذاتي على غير الأعداد)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:

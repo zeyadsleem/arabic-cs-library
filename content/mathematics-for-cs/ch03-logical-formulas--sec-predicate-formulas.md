@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 3.6 Predicate Formulas (الصيغ المحمولية)
-
 ## 3.6.1 Quantifiers (المكمّمات)
 
 ظهر تدوين «من أجل كل» \(\forall\) ظهورًا مبكّرًا في المقطع ١.١. فمثلًا المحمول

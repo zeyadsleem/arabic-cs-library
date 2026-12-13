@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 3.4 The Algebra of Propositions (جبر المقولات)
-
 ## 3.4.1 Propositions in Normal Form (الصيغ في الصورة العادية)
 
 كل صيغة مقولية تكافئ «مجموع حواصل ضرب»، أو ما يُسمّى **الصورة الفصلية العادية** (disjunctive normal form، ويُرمز إليها بـDNF).

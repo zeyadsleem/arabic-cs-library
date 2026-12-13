@@ -283,6 +283,16 @@
       "sha256": "cd496b3b15157f6d26c39d3481e5462bea208c74a7404ec999cb2ae133e78c9f",
       "added": "2026-12-13"
     },
+    "/book/database-foundations/sql-eenopveel/index/": {
+      "label": "الفيديو الثالث عشر · العلاقات واحد إلى متعدد",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-eenopveel--index.mp4",
+      "poster": "/media/database-foundations/sql-eenopveel--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-eenopveel--index.ar.vtt",
+      "duration": "2:31",
+      "bytes": 4007517,
+      "sha256": "0c4a32a9ea1af41b1cfa229f820e376f5d55b2e49194d79f530dd415c531e134",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-groupby-having/index/": {
       "label": "الفيديو العاشر · بندا GROUP BY و HAVING",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-groupby-having--index.mp4",
@@ -1643,6 +1653,16 @@
       "duration": "2:06",
       "bytes": 3324494,
       "sha256": "508c3bf41eb514abfd37469d39f1c84725d3c027cb34eb80d25182d9a8b4f611",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/index/": {
+      "label": "الفيديو السادس · المفاتيح الأساسية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--pk.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index.ar.vtt",
+      "duration": "2:13",
+      "bytes": 3669635,
+      "sha256": "3e51b09e5d2c24a694303f1e3a8033d91fc23e449e61a9960c8c4c1d68f13b42",
       "added": "2026-12-13"
     },
     "/book/xv6/unix/index/": {

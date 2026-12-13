@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Dialogue: Virtual Machine Monitors (حوار: مراقبات الآلات الافتراضية)
-
 ## A
 
 ## A Dialogue on Virtual Machine Monitors (حوار حول مراقبات الآلات الافتراضية)

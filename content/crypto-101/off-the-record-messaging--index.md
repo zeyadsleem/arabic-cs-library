@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-## Off-The-Record Messaging (OTR) (الرسائل التي لا تُخزَّن)
-
 #### Description (الوصف)
 
 `OTR` (Off-The-Record Messaging) هو بروتوكول لتأمين اتّصالات المراسلة الفوريّة بين

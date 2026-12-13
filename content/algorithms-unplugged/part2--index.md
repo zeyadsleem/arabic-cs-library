@@ -4,8 +4,6 @@ lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# Part II: Arithmetic and Encryption (الجزء الثاني: الحساب والتشفير)
-
 ## Overview (نظرة عامة)
 
 **Berthold Vöcking**

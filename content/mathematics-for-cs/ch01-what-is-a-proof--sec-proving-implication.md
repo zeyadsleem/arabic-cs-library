@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 1.5 Proving an Implication (إثبات الاستلزام)
-
 المقولات على الصورة «إذا كان \(P\) فإن \(Q\)» تُسمّى **استلزامات** (implications)، وتُصاغ كثيراً على الصورة «\(P\) تستلزم \(Q\)». ومن أمثلتها:
 
 - (القانون التربيعي) إذا كان \(ax^2 + bx + c = 0\) و\(a \ne 0\)، فإن

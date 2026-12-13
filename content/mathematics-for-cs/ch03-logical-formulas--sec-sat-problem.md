@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 3.5 The SAT Problem (مسألة SAT)
-
 تحديد ما إذا كانت مقولة أكثر تعقيدًا قابلة للإرضاء ليس بالأمر السهل. فماذا عن هذه؟
 
 \[

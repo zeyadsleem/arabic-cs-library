@@ -6,8 +6,6 @@ lang: ar
 title: "Full transcript of lecture 22: Big Oh and Theta (النص الكامل للمحاضرة 22: رمزا O الكبيرة وثيتا)"
 ---
 
-# Full transcript of lecture 22: Big Oh and Theta (النص الكامل للمحاضرة 22: رمزا O الكبيرة وثيتا)
-
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1A8qBYXfGlxrh1AzmvG-kNRw4M5bppdQ-_transcript.pdf)، [فيديو المحاضرة الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/6100l-lecture-22-version-2_360p_16_9.mp4)، [صفحة المقرر](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L، خريف 2022، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare. هذه ترجمة عربية غير رسمية وليست معتمدة من MIT ولا تعني تأييده لها. المواد الأصلية المشمولة والترجمة خاضعة لرخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): الاستخدام غير التجاري، مع النسبة، ومشاركة التكييفات بالرخصة نفسها. لا تشمل الرخصة الافتراضية مواد الأطراف الثالثة المستثناة.

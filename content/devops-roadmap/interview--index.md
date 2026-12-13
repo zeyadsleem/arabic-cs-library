@@ -3,7 +3,6 @@ title: "Interview Preparation (التحضير للمقابلات)"
 lang: ar
 source: https://devopsroadmap.io/interview/
 ---
-# Interview Preparation (التحضير للمقابلات)
 
 التحضير للمقابلة لا يقلّ أهمية عن المعرفة العملية. هذا الجزء يجمع ما يُسأل عنه في مقابلات DevOps، مرتّبًا على الوحدات نفسها التي درستها، حتى تربط كل سؤال بما يشرحه.
 

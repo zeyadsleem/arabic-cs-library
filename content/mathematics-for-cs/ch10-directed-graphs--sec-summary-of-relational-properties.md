@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 10.11 Summary of Relational Properties (خلاصة خواص العلاقات)
-
 العلاقة \(R: A \to A\) هي نفسها رسم بياني موجّه رؤوسه \(A\).
 
 - **الانعكاسية.** تكون \(R\) انعكاسية عندما \(\forall x \in A:\ x\,R\,x\). أي إن لكل رأس في \(R\) حلقة ذاتية.

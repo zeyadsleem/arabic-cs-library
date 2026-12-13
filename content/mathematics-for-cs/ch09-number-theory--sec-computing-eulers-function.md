@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 9.10.1 Computing Euler’s Function (حساب دالة أويلر)
-
 يعمل RSA بالحساب بالقياس حاصل ضرب عددين أوّليين كبيرين، فنبدأ بشرح أوّلي لكيفية حساب \(\varphi(pq)\) من أجل عددين أوّليين \(p\) و\(q\):
 
 **لمّة ٩.١٠.٩.**

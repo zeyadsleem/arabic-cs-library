@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/growth/devsecops
 ---
 
-# DevSecOps - متقدّم
-
 ## 1. DevOps مقابل DevSecOps
 
 ### What you need to know (ما الذي تحتاج إلى معرفته)

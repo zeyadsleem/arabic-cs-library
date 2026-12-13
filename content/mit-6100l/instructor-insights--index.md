@@ -3,7 +3,6 @@ title: "Instructor Insights (حوار مع المدرّسة آنّا بيل)"
 lang: ar
 ---
 
-# Instructor Insights (حوار مع المدرّسة آنّا بيل)
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 - صفحة الحوار الرسمية على OCW: [Instructor Insights](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/instructor-insights/)

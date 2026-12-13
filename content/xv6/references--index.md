@@ -3,8 +3,6 @@ title: "References (المراجع)"
 lang: ar
 ---
 
-## References (المراجع)
-
 هانس-جوزيف بوهم. 2005. «Threads Cannot Be Implemented as a Library». *ACM PLDI Conference*. {#ref-boehm04}
 
 إدسخر دايكسترا. 1965. «Cooperating Sequential Processes». [Https://www.cs.utexas.edu/users/EWD/transcriptions/EWD01xx/EWD123.html](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD01xx/EWD123.html). {#ref-dijkstra65}

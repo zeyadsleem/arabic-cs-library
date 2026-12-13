@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-## OpenPGP وGPG
-
 #### Description (الوصف)
 
 OpenPGP معيار مفتوح يصف طريقةً لتشفير الرسائل وتوقيعها. أمّا GnuPG (GPG) فهو

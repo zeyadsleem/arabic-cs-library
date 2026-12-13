@@ -7,9 +7,10 @@ import footnotes from 'markdown-it-footnote';
 import hljs from 'highlight.js';
 import { installContentMath } from './lib/content-math.mjs';
 import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, demoteBodyHeadings, stripLeadingFrontmatterBlock, stripTitleAnchors, keepLatinParentheticals } from './lib/content-markup.mjs';
+import { titleHeadingLines } from './lib/duplicate-title.mjs';
 import { createImageResolver } from './lib/content-images.mjs';
 import { linkAcrossSections, resolveBookReferences } from './lib/content-references.mjs';
-import { FIGURE_BOOKS, installFigures } from './lib/content-figures.mjs';
+import { installFigures } from './lib/content-figures.mjs';
 import { assignCaptionIdsInBook } from './lib/caption-ids.mjs';
 import { assignNumberedIdsInBook } from './lib/numbered-ids.mjs';
 import { resolveBasePath } from './lib/base-path.mjs';
@@ -337,6 +338,7 @@ const run = () => {
   );
 
   const untranslated = [];
+  const duplicateTitles = [];
 
   for (const book of contentBooks) {
     const structure = JSON.parse(
@@ -385,10 +387,16 @@ const run = () => {
           untranslated.push(`${book.id}/${chapter.key}--${slug} (lang: ${data.lang})`);
         }
         currentSection = `${book.id}/${chapter.key}--${slug}`;
-        let html = markdown.render(content, { book: book.id });
-        if (FIGURE_BOOKS.has(book.id)) {
-          html = dropRepeatedLeadingTitle(html, title);
+        // A body that carries the page title as a heading prints it twice: the
+        // sheet already renders the title as the h1. The guard below hides the
+        // h1 case, but a hidden duplicate still gets copied into the next
+        // import, so the build reports it and fails.
+        const leading = titleHeadingLines(content, title);
+        if (leading.length) {
+          duplicateTitles.push(`${book.id}/${chapter.key}--${slug}`);
         }
+        let html = markdown.render(content, { book: book.id });
+        html = dropRepeatedLeadingTitle(html, title);
         html = addHeadingIds(html);
         html = isolateBilingualHeadings(html);
         html = keepLatinParentheticals(html);
@@ -426,6 +434,17 @@ const run = () => {
       `\n${untranslated.length} page(s) of translated books are not in Arabic:`
     );
     for (const entry of untranslated) console.error(`  - ${entry}`);
+    process.exit(1);
+  }
+
+  // The sheet prints the front-matter title as the page's h1, so a body that
+  // opens with the same heading puts it in front of the reader twice.
+  if (duplicateTitles.length) {
+    console.error(
+      `\n${duplicateTitles.length} page(s) open with a heading that repeats the page title:`
+    );
+    for (const entry of duplicateTitles) console.error(`  - ${entry}`);
+    console.error('Delete the leading heading line; the sheet already prints the title.');
     process.exit(1);
   }
 

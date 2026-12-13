@@ -6,8 +6,6 @@ lang: ar
 title: "Full transcript of lecture 21: Timing Programs, Counting Operations (النص الكامل للمحاضرة 21: توقيت البرامج وعدّ العمليات)"
 ---
 
-# Full transcript of lecture 21: Timing Programs, Counting Operations (النص الكامل للمحاضرة 21: توقيت البرامج وعدّ العمليات)
-
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1xvoC1C2Y-utkqO-wB9gc4lhFPNpM5Zjj_transcript.pdf)، [التعليقات النصية الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1xvoC1C2Y-utkqO-wB9gc4lhFPNpM5Zjj_transcript.webvtt).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L، خريف 2022، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare. هذه ترجمة وتكييف عربي غير رسمي للاستخدام غير التجاري، وليست معتمدة من MIT؛ تخضع المواد الأصلية المشمولة والترجمة لرخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). لا تشمل الرخصة الافتراضية مواد الأطراف الثالثة المستثناة.

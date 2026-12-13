@@ -3,10 +3,6 @@ title: "Foreword and acknowledgments (تمهيد وشكر وتقدير)"
 lang: ar
 ---
 
-## Foreword and acknowledgments (تمهيد وشكر وتقدير)
-
-# Foreword and acknowledgments (تمهيد وشكر وتقدير)
-
 هذا نصٌّ مسوّدةٌ أُعِدَّ لمقرّرٍ في نظم التشغيل، وهو يشرح المفاهيم الرئيسة لنظم التشغيل بدراسة نواةٍ نموذجيّةٍ تُسمّى xv6. وقد صُمّم xv6 على غرار الإصدار السادس من Unix (v6)، الذي أنشأه دينيس ريتشي وكين طومسون ([ريتشي وطومسون 1974](https://mit-pdos.github.io/xv6-riscv-book/references.html#ref-unix)). ويقتفي البنيةَ والأسلوبَ من ذلك الإصدار اقترابًا، لكنه مُنفَّذٌ بلغة ANSI C ([كيرنيغان 1988](https://mit-pdos.github.io/xv6-riscv-book/references.html#ref-kernighan)) من أجل RISC-V متعدّدة الأنوية ([باترسون وواترمان 2017](https://mit-pdos.github.io/xv6-riscv-book/references.html#ref-riscv)).
 
 ينبغي قراءة هذا النصّ إلى جانب الشيفرة المصدرية لـxv6، وهو منهجٌ استُلهم من تعليق جون ليونز على الطبعة السادسة من Unix ([ليونز 2000](https://mit-pdos.github.io/xv6-riscv-book/references.html#ref-lions))؛ ويحوي النصّ روابطَ فائقةً إلى الشيفرة المصدرية على [https://github.com/mit-pdos/xv6-riscv](https://github.com/mit-pdos/xv6-riscv). راجع [https://pdos.csail.mit.edu/6.1810](https://pdos.csail.mit.edu/6.1810) لمزيد من الإشارات إلى مواردَ على الشابكة للإصدار v6 وxv6، بما في ذلك عدّة تكليفاتٍ مخبريةٍ تستخدم xv6.

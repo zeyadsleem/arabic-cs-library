@@ -6,8 +6,6 @@ lang: ar
 title: "More Python class methods (المحاضرة 18: المزيد من طرائق الأصناف في Python)"
 ---
 
-# More Python class methods (المحاضرة 18: المزيد من طرائق الأصناف في Python)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:

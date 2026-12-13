@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-## Key derivation functions (دوال اشتقاق المفاتيح)
-
 #### Description (الوصف)
 
 دالة اشتقاق المفاتيح (key derivation function) هي دالة تشتقّ قيمةً سرّية واحدة

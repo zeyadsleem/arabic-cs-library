@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/growth/devops
 ---
 
-# DevOps - متقدّم
-
 سيغطّي هذا القسم مواضيع DevOps المتقدّمة مثل تحوّل DevOps (DevOps Transformation).
 
 ::: {.note}

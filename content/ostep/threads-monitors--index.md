@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Monitors (Deprecated) (المراقبات، مهجورة)
-
 ## D
 
 في الوقت الذي كانت فيه الـ **concurrent programming (البرمجة المتزامنة)** تتحوّل إلى أمر ذي شأن، كانت الـ **object-oriented programming (البرمجة كائنية التوجّه)** أيضًا تكتسب أرضًا. ولم يكن مفاجئًا أن يبدأ الناس في التفكير في سُبل دمج الـ **synchronization (المزامنة)** في بيئة برمجة أكثر تنظيمًا.

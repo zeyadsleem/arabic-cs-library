@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 19.1 Random Variable Examples (أمثلة على المتغيّرات العشوائية)
-
 ## 19.1 Random Variable Examples 857 (١٩.١ أمثلة على المتغيّرات العشوائية)
 
 **التعريف ١٩.١.١.** المتغيّر العشوائي \(R\) على فضاء احتمالي هو دالة كلّية مجالها فضاء العيّنة.

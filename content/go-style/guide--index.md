@@ -6,8 +6,6 @@ source: https://google.github.io/styleguide/go/guide
 
 أدلة أسلوب Google | أدلة أسلوب للمشاريع مفتوحة المصدر التي أطلقتها Google
 
-# Go Style Guide (دليل أسلوب Go)
-
 https://google.github.io/styleguide/go/guide
 
 [نظرة عامة](https://google.github.io/styleguide/go/index) | [دليل](/book/go-style/guide/index) | [قرارات](/book/go-style/decisions-2/index) | [أفضل الممارسات](/book/go-style/best-practices-2/index)

@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/interview/common-questions
 ---
 
-# DevOps Common Interview Questions (أسئلة المقابلات الشائعة في DevOps)
-
 ## Approach (المقاربة)
 
 التحضير للمقابلة لا يقلّ أهمية عن المعرفة العملية. لذا عليك أن تكون مستعدًّا.

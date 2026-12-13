@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 3.2 Propositional Logic in Computer Programs (منطق المقولات في برامج الحاسوب)
-
 تظهر المقولات والروابط المنطقية في برامج الحاسوب في كل حين. انظر مثلًا إلى الشيفرة الآتية، وقد تكون مكتوبة بلغة C أو C++ أو Java:
 
 ```c

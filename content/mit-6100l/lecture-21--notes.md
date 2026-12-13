@@ -6,8 +6,6 @@ lang: ar
 title: "Timing programs, counting operations (شرائح المحاضرة 21: توقيت البرامج وعدّ العمليات)"
 ---
 
-# Timing programs, counting operations (شرائح المحاضرة 21: توقيت البرامج وعدّ العمليات)
-
 **المصادر الأصلية:** [الشرائح الرسمية](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_lec21.pdf)، و[ملف الكود الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/mit6_100l_f22_lec21_code.py).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L، خريف 2022، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare. هذه ترجمة وتكييف عربي غير رسمي للاستخدام غير التجاري، وليست معتمدة من MIT؛ تخضع المواد الأصلية المشمولة والترجمة لرخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). لا تشمل الرخصة الافتراضية مواد الأطراف الثالثة المستثناة.

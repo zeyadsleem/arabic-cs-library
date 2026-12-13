@@ -6,8 +6,6 @@ lang: ar
 title: "Python classes (المحاضرة 17: الأصناف في Python)"
 ---
 
-# Python classes (المحاضرة 17: الأصناف في Python)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:

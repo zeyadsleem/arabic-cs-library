@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/learning-plan
 ---
 
-# Learning Plan (خطّة التعلّم)
-
 **قيد الإنجاز**
 
 اشترك في النشرة الإخبارية المجتمعية المجانية لتصلك التحديثات حين تجهز خطّة التعلّم.

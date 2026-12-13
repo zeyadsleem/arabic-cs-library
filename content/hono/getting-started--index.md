@@ -8,7 +8,7 @@ source: https://hono.dev/docs/index
 lang: ar
 ---
 
-# Hono {#hono}
+<span class="content-anchor" id="hono"></span>
 
 Hono - _**تعني اللهب 🔥 باليابانية**_ - هو إطار عمل ويب صغير وبسيط وفائق السرعة مبني على معايير الويب.
 يعمل على أي وقت تشغيل JavaScript: Cloudflare Workers، Fastly Compute، Deno، Bun، Vercel، Netlify، AWS Lambda، Lambda@Edge، و Node.js.

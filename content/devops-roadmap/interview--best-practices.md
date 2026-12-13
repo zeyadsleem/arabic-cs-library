@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/interview/best-practices
 ---
 
-# ⭐ Interview Best Practices (أفضل ممارسات المقابلات)
-
 ## Essentials (الأساسيات) {#essentials}
 
 - شئنا أم أبينا، نعلم جميعًا أنّ `الانطباعات الأولى تدوم`! لذا فإنّ الخطوة الأولى هي التأكّد من أنّ لديك انطباعًا أوّليًّا جيدًا.

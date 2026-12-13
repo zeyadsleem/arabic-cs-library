@@ -6,8 +6,6 @@ lang: ar
 title: "Full transcript of lecture 20: Fitness Tracker Object-Oriented Programming Example (النص الكامل للمحاضرة 20: متتبّع اللياقة مثالًا على البرمجة كائنية التوجه)"
 ---
 
-# Full transcript of lecture 20: Fitness Tracker Object-Oriented Programming Example (النص الكامل للمحاضرة 20: متتبّع اللياقة مثالًا على البرمجة كائنية التوجه)
-
 **المصدر الأصلي:** [النص الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1l8mjRn1hi9LyjpsOLlLbZwxdsseNS_va_transcript.pdf)، [فيديو المحاضرة الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/6100l-lecture-20-version-2_360p_16_9.mp4)، [صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-20-fitness-tracker-object-oriented-programming-example/).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022 (MIT Fall 2022)، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare (MITOCW). هذه ترجمة عربية غير رسمية وتكييف لغوي، ولا تعني تأييد MIT أو اعتماد الترجمة منه. المواد الأصلية المشمولة وهذه الترجمة تحت رخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): الاستخدام غير التجاري، ونسبة العمل إلى أصحابه، ومشاركة التكييفات بالرخصة نفسها. مواد الأطراف الثالثة المستثناة أو ذات إشعارات مستقلة لا تشملها رخصة OCW الافتراضية؛ تسري عليها إشعاراتها الأصلية. انظر [المقرر الأصلي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/) و[شروط MIT OCW](https://ocw.mit.edu/pages/privacy-and-terms-of-use/).

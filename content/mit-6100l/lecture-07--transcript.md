@@ -6,8 +6,6 @@ lang: ar
 title: "Full transcript of lecture 7: Decomposition, abstraction, functions (التفريغ الكامل للمحاضرة 7: التفكيك والتجريد والدوال)"
 ---
 
-# Full transcript of lecture 7: Decomposition, Abstraction, Functions (التفريغ الكامل للمحاضرة 7: التفكيك والتجريد والدوال)
-
 **المصدر الأصلي:** [التفريغ الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1NWsD4yStlMPsvHXGgvg0oT1zF13vXErk_transcript.pdf)، المرتبط بـ[صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-7-decomposition-abstraction-functions/) و[صفحة الفيديو](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-7-multi_mp4/).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare. هذه ترجمة عربية غير رسمية؛ لا تعني تأييد MIT أو اعتماده لها. تخضع المواد الأصلية المشمولة وهذه الترجمة لرخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): النسبة إلى أصحابها، والاستخدام غير التجاري، ومشاركة التكييفات بالرخصة نفسها.

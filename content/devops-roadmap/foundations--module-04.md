@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/foundations/module-04
 ---
 
-# Module 4: Expand - Constructing a Shell (التوسّع - بناء القشرة)
-
 ## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - مراجعة الأهداف في مرحلة التخطيط والمتطلّبات.

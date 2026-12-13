@@ -6,8 +6,6 @@ lang: ar
 title: "Full transcript of lecture 5: Floats and approximation methods (التفريغ الكامل للمحاضرة 5: الأعداد العائمة وطرائق التقريب)"
 ---
 
-# Full transcript of lecture 5: Floats and Approximation Methods (التفريغ الكامل للمحاضرة 5: الأعداد العائمة وطرائق التقريب)
-
 **المصدر الأصلي:** [التفريغ الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1sdzlNzf_U9Dl1VICMcDzaSFH3WDS2W3x_transcript.pdf)، المرتبط بـ[صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-5-floats-and-approximation-methods/) و[صفحة الفيديو](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-5-multi_mp4/).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare. هذه ترجمة وتكييف عربي غير رسمي، ولا يعني نشرها تأييد MIT أو اعتمادها منه. المواد الأصلية المشمولة والترجمة تحت رخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). تُستثنى مواد الأطراف الثالثة غير المشمولة بالرخصة؛ لا نعيد نشر صورها أو ملفات PDF.

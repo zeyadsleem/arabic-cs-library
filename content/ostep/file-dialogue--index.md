@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 46 Summary Dialogue on Persistence (الفصل 46: حوار ختامي حول الاستمرارية)
-
 ## Summary Dialogue On Persistence (حوار ختامي حول الاستمرارية)
 
 **الطالب:** يا للعجب، تبدو أنظمة الملفات مثيرة للاهتمام(!)، ومع ذلك معقّدة.

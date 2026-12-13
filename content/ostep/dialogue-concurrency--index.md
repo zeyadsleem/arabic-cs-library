@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 25 Dialogue: Concurrency (الفصل 25: حوار: التزامن)
-
 ## A Dialogue on Concurrency (حوار حول التزامن)
 
 **الأستاذ:** وهكذا نصل إلى العمود الثاني من أعمدة أنظمة التشغيل الثلاثة: الـ **concurrency (التزامن)**.

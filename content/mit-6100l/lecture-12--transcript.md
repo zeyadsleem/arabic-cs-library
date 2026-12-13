@@ -6,8 +6,6 @@ lang: ar
 title: "Full transcript of lecture 12: List Comprehension, Functions as Objects, Testing, Debugging (النص الكامل للمحاضرة 12: استيعاب القوائم والدوال بوصفها كائنات والاختبار وتصحيح الأخطاء)"
 ---
 
-# Full transcript of lecture 12: List Comprehension, Functions as Objects, Testing, Debugging (النص الكامل للمحاضرة 12: استيعاب القوائم والدوال بوصفها كائنات والاختبار وتصحيح الأخطاء)
-
 **المصدر الأصلي:** [النص الرسمي الإنجليزي، PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1yicNRax_Y6uXUq1RhogtauUcSorMMd66_transcript.pdf)، [المحاضرة والفيديو الرسمي](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-12-list-comprehension-functions-as-objects-testing-debugging/).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L، خريف 2022، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare. هذه ترجمة وتكييف عربي غير رسمي للاستخدام غير التجاري، وليست معتمدة من MIT ولا تعني تأييده لها؛ تخضع المواد الأصلية المشمولة والترجمة لرخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)، مع وجوب نسبة المصدر ومشاركة التكييفات بالرخصة نفسها. لا تشمل الرخصة الافتراضية مواد الأطراف الثالثة المستثناة.

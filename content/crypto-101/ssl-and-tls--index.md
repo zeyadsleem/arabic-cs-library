@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-## SSL وTLS
-
 #### Description (الوصف)
 
 وSSL، اختصارًا لـ Secure Socket Layer، هو بروتوكول تشفير أدخلته أوّلًا شركة

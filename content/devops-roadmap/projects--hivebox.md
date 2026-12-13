@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/projects/hivebox
 ---
 
-# End-to-End Project: HiveBox (مشروع من البداية إلى النهاية: HiveBox)
-
 يحبّ الجميع تقريبًا العسل، ونحن في [DevOps Hive](https://devopshive.com/) نحبّه أيضًا ونُقدّر دور النحل في كوكبنا! لأنّ [النحل أساسي للناس والكوكب](https://www.unep.org/news-and-stories/story/why-bees-are-essential-people-and-planet). ولهذا السبب، سيكون مشروعنا العملي الرئيسي في خارطة الطريق هذه من أجل النحل!
 
 في هذا المشروع العملي المتكامل من البداية إلى النهاية، سنوظّف التقنية والبرمجيات مفتوحة المصدر لبناء واجهة برمجية (API) لتتبّع بيانات المستشعرات البيئية من [openSenseMap](https://opensensemap.org/)، وهي منصّة لبيانات المستشعرات المفتوحة يمكن للجميع المشاركة فيها.

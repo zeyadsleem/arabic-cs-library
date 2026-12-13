@@ -3,7 +3,6 @@ title: "Use-Case Project: Artifact Release Automation (مشروع حالة اس�
 lang: ar
 source: https://devopsroadmap.io/projects/release-automation
 ---
-# Use-Case Project: Artifact Release Automation (مشروع حالة استخدام: أتمتة إصدار المخارج)
 
 هذا المشروع تطبيق عملي لما يشرحه [التسليم المستمر - أتمتة الإصدار من البداية إلى النهاية](/book/devops-roadmap/foundations/module-06#66-continuous-delivery---end-to-end-release-automation).
 

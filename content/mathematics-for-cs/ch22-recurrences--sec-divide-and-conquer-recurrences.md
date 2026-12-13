@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 22.4 Divide-and-Conquer Recurrences (تعاودات التقسيم والتغلّب)
-
 صار لدينا الآن وصفة لحلّ التعاودات الخطية العامة. لكن تعاود الترتيب بالدمج، الذي صادفناه سابقًا، ليس خطيًّا:
 
 \[

@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/foundations/module-05
 ---
 
-# Module 5: Transform - Finishing the Structure (التحوّل - إتمام البنية)
-
 ## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - صقل الأهداف والمتطلّبات.

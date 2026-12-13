@@ -3,8 +3,6 @@ title: "List of Figures (قائمة الأشكال)"
 lang: ar
 ---
 
-## List of Figures (قائمة الأشكال)
-
 #### Chapter 1 (الفصل 1)
 
 #### Chapter 2 (الفصل 2)

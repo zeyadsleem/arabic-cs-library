@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 3.3 Equivalence and Validity (التكافؤ والصلاحية)
-
 ## 3.3.1 Implications and Contrapositives (الاستلزامات وعكس النقيض)
 
 هل تقول هاتان الجملتان الشيء نفسه؟

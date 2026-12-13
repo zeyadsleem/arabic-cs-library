@@ -6,8 +6,6 @@ lang: ar
 title: "Dictionaries (المحاضرة 14: القواميس)"
 ---
 
-# Dictionaries (المحاضرة 14: القواميس)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:

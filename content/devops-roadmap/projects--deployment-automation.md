@@ -3,7 +3,6 @@ title: "Use-Case Project: GitOps Continuous Deployment Automation (مشروع ح
 lang: ar
 source: https://devopsroadmap.io/projects/deployment-automation
 ---
-# Use-Case Project: GitOps Continuous Deployment Automation (مشروع حالة استخدام: أتمتة النشر المستمر بـ GitOps)
 
 هذا المشروع تطبيق عملي لما يشرحه [النشر المستمر - أساسيات GitOps وArgo CD](/book/devops-roadmap/foundations/module-06#68-continuous-deployment---gitops-and-argo-cd-essentials)، ومقاربة GitOps فيه هي موضوعه لا تفصيلًا جانبيًا.
 

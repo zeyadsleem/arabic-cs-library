@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Dialogue: Labs (حوار: المعامل)
-
 ## E
 
 ## A Dialogue on Labs (حوار حول المعامل)

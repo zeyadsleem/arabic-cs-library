@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 1 Dialogue: The Three Easy Pieces (الفصل 1: حوار: القطع الثلاث السهلة)
-
 ## A Dialogue on the Book (حوار حول الكتاب)
 
 **الأستاذ:** أهلًا بك في هذا الكتاب! اسمه «أنظمة التشغيل في ثلاث قطع سهلة»، وأنا هنا لأعلّمك ما تحتاج إلى معرفته عن **operating systems (أنظمة التشغيل)**. يُنادونني «الأستاذ»؛ ومن تكون أنت؟

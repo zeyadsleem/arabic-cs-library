@@ -3,7 +3,7 @@ title: "1.3 Formulating Abstractions with Higher-Order Procedures (صياغة ا
 lang: ar
 ---
 
-### 1.3 Formulating Abstractions with Higher-Order Procedures (صياغة التجريدات بإجراءات عليا الرتبة) {#sec-1-3}
+<span class="content-anchor" id="sec-1-3"></span>
 
 لقد رأينا أنّ الإجراءات هي في الحقيقة تجريداتٌ تصف عمليّاتٍ مركّبةً على الأعداد، مستقلّةً عن الأعداد المعنيّة بعينها. فعلى سبيل المثال، عندما نكتب
 

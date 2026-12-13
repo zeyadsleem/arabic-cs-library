@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-# Foreword (الكلمة التمهيدية)
-
 ## About this book (عن هذا الكتاب)
 
    كثيرون ممّن يعملون في التشفير (cryptography) لا يعنيهم كثيرًا القضايا العملية
