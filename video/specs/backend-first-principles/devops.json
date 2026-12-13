@@ -1,0 +1,222 @@
+{
+ "id": "backend-first-principles/devops",
+ "book": "backend-first-principles",
+ "title": "From code to a running system (ديف أوبس)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter thirty-one · DevOps (الفصل الحادي والثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/devops--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-devops-p01",
+   "eyebrow": "الفصل الحادي والثلاثون · ديف أوبس",
+   "eyebrow_en": "Chapter thirty-one · DevOps",
+   "title": "من الكود إلى نظام يعمل",
+   "title_en": "From code to a running system",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "كيف يصير الكود خدمة على الإنترنت، ويبقى حيًّا؟",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أرقام من دورا"
+    },
+    {
+     "value": "2",
+     "label": "فريقان في القصة"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة: انشر صغيرًا"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "كل ما بنيناه في هذه السلسلة يعمل على آلة واحدة، على localhost، ولا يصله أحد من مستخدميك. فكيف يصير هذا الكود خدمة على الإنترنت، ويبقى حيًّا وأنت تدفع تغييراتك كل يوم؟"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-p02",
+   "kicker": "الفجوة",
+   "kicker_en": "The gap",
+   "title": "فريقان ومصلحتان",
+   "title_en": "Two teams, two interests",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "فريق يكتب الكود ويقاس بسرعة الميزات",
+    "وفريق يدير الآلات ويقاس بقِلّة الأعطال",
+    "فمصلحة الأول نشرات كثيرة والثاني قليلة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "كلمة ديف أوبس دمج كلمتين: تطوير وعمليات. وتاريخيًّا كان هناك فريقان: فريق يكتب الكود ويقاس بسرعة إخراج الميزات، وفريق يدير الآلات ويقاس بقِلّة الأعطال."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-p03",
+   "kicker": "ما آل إليه",
+   "kicker_en": "Where it ended up",
+   "title": "نشرة كل أسبوعين",
+   "title_en": "A release every two weeks",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الدورات تتعرقل والنشرة تتباطأ",
+    "وحين تنكسر الخدمة يقول كل فريق إن الخطأ في الآخر",
+    "والأداء يُقاس بالسرعة لا بالنتيجة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "مصلحة الأول في نشرات كثيرة، ومصلحة الثاني في نشرات قليلة، فتعرقلت الدورات حتى صارت النشرة مرة كل أسبوعين. وحين تنكسر الخدمة يقول كل فريق إن الخطأ في الآخر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-p04",
+   "kicker": "ليست أداة",
+   "kicker_en": "Not a tool",
+   "title": "أفكار لا منتج",
+   "title_en": "Ideas, not a product",
+   "title_px": 84,
+   "item_px": 28,
+   "item_pad": 14,
+   "items": [
+    "بنية تحتية مكتوبة في ملفات بدل إعداد يدوي",
+    "وكل شيء في Git مع الكود",
+    "وأمر واحد للبناء وأمر واحد للنشر"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "حركة ديف أوبس ليست أداة، بل أفكار لتسهيل الطريق من الكوميت إلى الخدمة. بنية تحتية في ملفات، وكل شيء في Git، وأمر واحد للبناء وآخر للنشر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-p05",
+   "kicker": "وأعلام الميزات",
+   "kicker_en": "And feature flags",
+   "title": "التشغيل منفصل عن النشر",
+   "title_en": "Shipping is not releasing",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "أعلام تفصل التشغيل عن النشر",
+    "وبيانات الرصد مشتركة بين الفريقين",
+    "لا حكرًا على فريق الآلات"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "ومعها أعلام الميزات التي تفصل التشغيل عن النشر، وبيانات الرصد مشتركة بين الفريقين لا حكرًا على فريق الآلات."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-p06",
+   "kicker": "القاعدة التي حلّت",
+   "kicker_en": "The rule that worked",
+   "title": "صغير ورخيص وممل",
+   "title_en": "Small, cheap, boring",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "اجعل النشر صغيرًا ورخيصًا ومملًّا",
+    "فما لا يخيفك تفعله عشر مرات في اليوم",
+    "والنشرة الكبيرة لا تعرف فيها أي تغيير كسر شيئًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "والقاعدة التي حلّت المشكلة فعلًا هي جعل النشر صغيرًا ورخيصًا ومملًّا، لأن ما لا يخيفك تفعله عشر مرات في اليوم."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-p07",
+   "kicker": "أربعة أرقام",
+   "kicker_en": "Four numbers",
+   "title": "اثنان للسرعة واثنان للاستقرار",
+   "title_en": "Two for speed, two for stability",
+   "title_px": 76,
+   "item_px": 28,
+   "item_pad": 14,
+   "items": [
+    "زمن التغيير من الكوميت إلى المستخدم",
+    "وعدد النشرات في اليوم أو الأسبوع",
+    "ونسبة النشرات التي سبّبت مشكلة",
+    "والزمن حتى التعافي"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "فريق دورا قاس آلاف الفرق وأخرج أربعة أرقام: زمن التغيير، وعدد النشرات. ونسبة النشرات التي سبّبت مشكلة، والزمن حتى التعافي."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-devops-p08",
+   "kicker": "النتيجة",
+   "kicker_en": "The finding",
+   "title": "السرعة ليست مقايضة للاستقرار",
+   "title_en": "Speed is not traded for stability",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الأفضل ينشر عند الطلب ويتعافى في أقل من ساعة",
+    "والأسوأ ينشر كل شهر إلى ستة أشهر ويتعافى في أسبوع",
+    "فمن ينشر كثيرًا كان أكثر استقرارًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "في قياس ألفين وأربعة وعشرين كانت المجموعة الأولى تنشر عند الطلب وتتعافى في أقل من ساعة. والمجموعة الأخيرة تنشر مرة كل شهر إلى ستة أشهر وتحتاج أسبوعًا للتعافي، فالسرعة والاستقرار ليسا مقايضة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-devops-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "انشر بأصغر حجم",
+   "title_en": "Ship the smallest change",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "النشرة الصغيرة يحمل صاحبها تغييره في ذاكرته",
+    "فيُعرف الخطأ ويُصلح في دقائق",
+    "والنشرة الكبيرة تحمل شهرًا من تغييرات عشرين شخصًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "النشرة الصغيرة تحمل تغييرًا واحدًا لشخص واحد ما زال يتذكّره، فيُعرف الخطأ في دقائق ويُصلح في دقائق. فانشر بأكبر قدر من التكرار وبأصغر حجم ممكن."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-devops-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Continuous integration",
+   "title": "التكامل المستمر",
+   "title_px": 96,
+   "byline": "القسم التالي: التكامل المستمر وما يُبنى عند كل دفع",
+   "url": "/book/backend-first-principles/devops/continuous-integration/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نبدأ بالتكامل المستمر: ما الذي يُبنى عند كل دفع، ولماذا."
+  }
+ ]
+}
