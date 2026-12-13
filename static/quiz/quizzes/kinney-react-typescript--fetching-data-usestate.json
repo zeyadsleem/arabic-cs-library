@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«لا مزيد من أخطاء «Cannot read property 'title' of undefined» في بيئة الإنتاج.»"
+    },
+    {
+      "id": "example-api",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ واجهة برمجية تُستخدم في أمثلة الجلب في هذا الدليل؟",
+      "options": [
+        "OpenWeather API",
+        "Stripe Payments API",
+        "JSONPlaceholder",
+        "GitHub REST API"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تذكر الصفحة أنّ الدليل يبني أنماطًا متينة للجلب «باستخدام واجهة مهام JSONPlaceholder»، من الجلب الأساسي إلى أنماط جاهزة للإنتاج."
     }
   ]
 }

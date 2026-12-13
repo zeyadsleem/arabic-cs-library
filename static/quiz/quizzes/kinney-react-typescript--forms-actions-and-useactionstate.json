@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«إذ تُغلّف الإجراءات مسار إرسال النموذج بالكامل — من التحقّق، إلى التواصل مع الخادم، إلى تحديثات الحالة — بأسلوبٍ آمن الأنواع،»"
+    },
+    {
+      "id": "action-hook-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الخُطّاف المرافق للإجراءات في React 19 بحسب الصفحة؟",
+      "options": [
+        "useActionReducer",
+        "useTransitionForm",
+        "useFormStatus",
+        "useActionState"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة النمط الجديد: «الإجراءات (Actions) وخُطّاف (hook) useActionState»."
     }
   ]
 }
