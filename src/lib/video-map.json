@@ -1314,6 +1314,16 @@
       "sha256": "20cdb9a722845a9c09d1b99b7e23ab42f79544d039b044a6543df97b49c61487",
       "added": "2026-12-13"
     },
+    "/book/ostep/cpu-sched/index/": {
+      "label": "الفيديو السابع · الجدولة: مقدمة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched--index.mp4",
+      "poster": "/media/ostep/cpu-sched--index-poster.jpg",
+      "captions": "/media/ostep/cpu-sched--index.ar.vtt",
+      "duration": "3:21",
+      "bytes": 5534236,
+      "sha256": "132584f4e2a02e4e3d06b1717c74fa440dc55556e3526a3ea3096ee1c9273cca",
+      "added": "2026-12-13"
+    },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/patterns-dev--vanilla--bundle-splitting.mp4",
