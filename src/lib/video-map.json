@@ -303,6 +303,16 @@
       "sha256": "be646c66a819ff0ec3214b0a66e3e3870455157927119542e51b711ec694d0bc",
       "added": "2026-12-12"
     },
+    "/book/database-foundations/sql-orderby/index/": {
+      "label": "الفيديو الحادي عشر · بند ORDER BY بالتفصيل",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-orderby--index.mp4",
+      "poster": "/media/database-foundations/sql-orderby--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-orderby--index.ar.vtt",
+      "duration": "3:24",
+      "bytes": 5134296,
+      "sha256": "b5cb1116526a389b1d4bb62ff4e5637b585e296b2db8f51a6168b5a260064364",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-pgadmin/index/": {
       "label": "الفيديو الثاني · تثبيت pgAdmin",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-pgadmin--index.mp4",
