@@ -1,0 +1,158 @@
+{
+ "id": "go-tour/generics--index",
+ "book": "go-tour",
+ "title": "Generics (البرمجة العامة)",
+ "head_left": "A Tour of Go (جولة Go التفاعلية)",
+ "head_right": "Chapter 6 · Generics (الفصل السادس · البرمجة العامة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "scenes": [
+  {
+   "id": "go-tour-generics-p01",
+   "template": "title",
+   "eyebrow": "الوحدة السادسة في الجولة",
+   "eyebrow_en": "The tour's sixth module",
+   "title": "البرمجة العامة",
+   "title_en": "Generics",
+   "title_px": 96,
+   "byline": "ثلاثة دروس · دالة واحدة لكل نوع",
+   "lede": "معامل الأنواع يكتب الدالة مرة واحدة فتعمل على أنواع كثيرة، والقيد يحدد ما يُسمح به، ثم نوع عام يحمل معامله.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "دروس في الوحدة"
+    },
+    {
+     "value": "[T]",
+     "label": "معامل النوع"
+    },
+    {
+     "value": "comparable",
+     "label": "القيد المضمّن"
+    }
+   ],
+   "narration": "الوحدة السادسة قصيرة: البرمجة العامة. معامل نوع بين قوسين مربعين، وقيد يحدد ما يصلح له، ثم نوع عام يحمل معامله. ثلاثة دروس تكفي لقراءة الشيفرة التي تستخدمها.",
+   "reveal_at": "auto",
+   "duration": 15.1
+  },
+  {
+   "id": "go-tour-generics-p02",
+   "template": "section",
+   "kicker": "الدرس الأول · معاملات الأنواع",
+   "kicker_en": "Lesson 1 · Type parameters",
+   "title": "دالة واحدة لأنواع كثيرة",
+   "title_en": "One function for many types",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الدالة العامة تُكتب مرة وتعمل على أنواع كثيرة",
+    "معامل النوع بين قوسين مربعين قبل الوسائط",
+    "القيد comparable يسمح باستخدام == و !=",
+    "وبدونه لا يعرف المُصرِّف ما يصلح لهذا النوع"
+   ],
+   "narration": "الدالة العامة تُكتب مرة وتعمل على أنواع كثيرة، ومعامل النوع يظهر بين قوسين مربعين قبل وسائط الدالة. والقيد comparable يسمح باستخدام == و != على قيم النوع.",
+   "reveal_at": "auto",
+   "duration": 14.8
+  },
+  {
+   "id": "go-tour-generics-p03",
+   "template": "section",
+   "kicker": "الدرس الأول · المثال",
+   "kicker_en": "Lesson 1 · The example",
+   "title": "Index تعمل على أي شريحة",
+   "title_en": "Index works on any slice",
+   "title_px": 96,
+   "code": "func Index[T comparable](s []T, x T) int {\n\tfor i, v := range s {\n\t\tif v == x {\n\t\t\treturn i\n\t\t}\n\t}\n\treturn -1\n}",
+   "code_caption": "من الصفحة: Index تبحث عن قيمة وتُرجع موضعها",
+   "narration": "هذه دالة Index العامة: تأخذ شريحة من النوع T وقيمة من النوع نفسه، وتبحث عن تطابق فترجع موضعه أو سالب واحد. وتعمل مع أي نوع يستوفي القيد comparable.",
+   "reveal_at": "auto",
+   "duration": 14.2
+  },
+  {
+   "id": "go-tour-generics-p04",
+   "template": "section",
+   "kicker": "الدرس الثاني · الأنواع العامة",
+   "kicker_en": "Lesson 2 · Generic types",
+   "title": "النوع يحمل معامله أيضًا",
+   "title_en": "A type can carry a parameter too",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "النوع نفسه يمكن أن يحمل معامل نوع",
+    "List[T] قائمة مرتبطة تحتفظ بقيم من أي نوع",
+    "حقل val من النوع T",
+    "وحقل next يشير إلى List من النوع نفسه"
+   ],
+   "narration": "والأنواع تحمل معاملات أيضًا: List بنية لقائمة مرتبطة. كل عقدة فيها قيمة من النوع T ومؤشر إلى عقدة من النوع نفسه. وبهذا تُبنى بنى بيانات عامة.",
+   "reveal_at": "auto",
+   "duration": 13.8
+  },
+  {
+   "id": "go-tour-generics-p05",
+   "template": "section",
+   "kicker": "الدرس الثاني · المثال",
+   "kicker_en": "Lesson 2 · The example",
+   "title": "قائمة مرتبطة عامة",
+   "title_en": "A generic linked list",
+   "title_px": 96,
+   "code": "type List[T any] struct {\n\tnext *List[T]\n\tval  T\n}",
+   "code_caption": "من الصفحة: List بمعامل نوع مقيَّد بـ any",
+   "narration": "التصريح قصير: معامل نوع T مقيَّد بـ any، وحقل val من النوع T، وحقل next يشير إلى List من النوع نفسه. ومع القيد any يقبل النوع كل شيء، فلا قيد على ما تحمله القائمة.",
+   "reveal_at": "auto",
+   "duration": 15.6
+  },
+  {
+   "id": "go-tour-generics-p06",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "ثلاث قواعد",
+   "title_en": "Three rules",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "معامل النوع قبل الوسائط",
+    "القيد يحدد ما تسمح به العملية",
+    "الأنواع تحمل معاملات كما تحملها الدوال"
+   ],
+   "note": "بقية الوحدة: تمرين على القائمة، ثم نهاية الجولة.",
+   "narration": "ثلاث قواعد تبقى: معامل النوع قبل الوسائط، والقيد الذي يحدد ما تسمح به العملية. والأنواع التي تحمل معاملات كما تحملها الدوال.",
+   "reveal_at": "auto",
+   "duration": 12.3
+  },
+  {
+   "id": "go-tour-generics-p07",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من البرمجة العامة إلى التزامن",
+   "title_en": "From generics to concurrency",
+   "title_px": 96,
+   "byline": "الوحدة السابعة · التزامن",
+   "url": "/book/go-tour/concurrency/index/",
+   "note": "A Tour of Go — The Go Authors (BSD-3-Clause)",
+   "narration": "بهذا تنتهي الوحدة السادسة. في التالية ننتقل إلى التزامن: مسارات التنفيذ الخفيفة والقنوات.",
+   "reveal_at": "auto",
+   "duration": 9.4
+  }
+ ],
+ "provenance": {
+  "page": "src/lib/tour/translations/generics.json",
+  "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

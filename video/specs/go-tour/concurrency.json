@@ -1,0 +1,214 @@
+{
+ "id": "go-tour/concurrency--index",
+ "book": "go-tour",
+ "title": "Concurrency (التزامن)",
+ "head_left": "A Tour of Go (جولة Go التفاعلية)",
+ "head_right": "Chapter 7 · Concurrency (الفصل السابع · التزامن)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.6
+ },
+ "scenes": [
+  {
+   "id": "go-tour-concurrency-p01",
+   "template": "title",
+   "eyebrow": "الوحدة السابعة في الجولة",
+   "eyebrow_en": "The tour's seventh module",
+   "title": "التزامن",
+   "title_en": "Concurrency",
+   "title_px": 96,
+   "byline": "أحد عشر درسًا · مسارات وقنوات",
+   "lede": "مسارات تنفيذ خفيفة تديرها بيئة التشغيل، وقنوات تحمل القيم بينها، وselect ينتظر أيها جاهز.",
+   "stats": [
+    {
+     "value": "11",
+     "label": "درسًا في الوحدة"
+    },
+    {
+     "value": "go",
+     "label": "كلمة إطلاق المسار"
+    },
+    {
+     "value": "chan",
+     "label": "نوع القناة"
+    }
+   ],
+   "narration": "الوحدة السابعة والأخيرة: التزامن. مسارات تنفيذ خفيفة تديرها بيئة التشغيل، وقنوات تحمل القيم بينها، وselect ينتظر أيها جاهز. أحد عشر درسًا، وهي جوهر ما يميز Go.",
+   "reveal_at": "auto",
+   "duration": 15.2
+  },
+  {
+   "id": "go-tour-concurrency-p02",
+   "template": "section",
+   "kicker": "الدرس الأول · مسارات التنفيذ",
+   "kicker_en": "Lesson 1 · Goroutines",
+   "title": "مسار خفيف بكلمة واحدة",
+   "title_en": "A lightweight thread in one keyword",
+   "title_px": 88,
+   "code": "func say(s string) {\n\tfor i := 0; i < 5; i++ {\n\t\ttime.Sleep(100 * time.Millisecond)\n\t\tfmt.Println(s)\n\t}\n}\n\nfunc main() {\n\tgo say(\"world\")\n\tsay(\"hello\")\n}",
+   "code_caption": "من الصفحة: say تعمل في مسار جديد ومسارات متوازية",
+   "narration": "كلمة go تُطلق مسار تنفيذ خفيفًا يشغّل الدالة. الوسائط تُقيَّم في المسار الحالي، والدالة تعمل في الجديد، وكل المسارات في فضاء عناوين واحد.",
+   "reveal_at": "auto",
+   "duration": 13.4
+  },
+  {
+   "id": "go-tour-concurrency-p03",
+   "template": "section",
+   "kicker": "الدرس الثاني · القنوات",
+   "kicker_en": "Lesson 2 · Channels",
+   "title": "ممر يحمل القيم",
+   "title_en": "A conduit that carries values",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "القناة ممر له نوع محدد",
+    "الإرسال والاستقبال بعامل السهم",
+    "تُنشأ بـ make قبل الاستخدام",
+    "وكل إرسال يتوقف حتى يصير الطرف الآخر جاهزًا"
+   ],
+   "narration": "القناة ممر له نوع محدد، وتُنشأ بـ make قبل الاستخدام. الإرسال والاستقبال بالعامل <-، وكلاهما يتوقف حتى يصير الطرف الآخر جاهزًا.",
+   "reveal_at": "auto",
+   "duration": 12.6
+  },
+  {
+   "id": "go-tour-concurrency-p04",
+   "template": "section",
+   "kicker": "الدرس الثالث · القناة ذات المخزن",
+   "kicker_en": "Lesson 3 · Buffered channels",
+   "title": "سعة تسمح بالإرسال بلا انتظار",
+   "title_en": "A buffer that lets sends proceed",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الوسيط الثاني في make هو سعة المخزن",
+    "الإرسال يتوقف فقط حين يمتلئ المخزن",
+    "والاستقبال يتوقف فقط حين يفرغ"
+   ],
+   "narration": "وتمرير سعة ثانية إلى make يجعل القناة ذات مخزن. عندئذ لا يتوقف الإرسال إلا حين يمتلئ المخزن، ولا يتوقف الاستقبال إلا حين يفرغ.",
+   "reveal_at": "auto",
+   "duration": 12.5
+  },
+  {
+   "id": "go-tour-concurrency-p05",
+   "template": "section",
+   "kicker": "الدرس الرابع · التكرار والإغلاق",
+   "kicker_en": "Lesson 4 · Range and close",
+   "title": "المُرسِل وحده يغلق",
+   "title_en": "Only the sender closes",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "close يعلن أنه لن تُرسل قيم أخرى",
+    "والقيمة الثانية ok تكشف الإغلاق",
+    "والحلقة range تستقبل حتى الإغلاق",
+    "والإرسال إلى قناة مغلقة panic"
+   ],
+   "narration": "المُرسِل وحده يغلق القناة بـ close ليعلن أنه لن تُرسل قيم أخرى. والحلقة for i := range c تستقبل حتى الإغلاق، والإرسال إلى قناة مغلقة يؤدي إلى panic.",
+   "reveal_at": "auto",
+   "duration": 14.3
+  },
+  {
+   "id": "go-tour-concurrency-p06",
+   "template": "section",
+   "kicker": "الدرس الخامس · الاختيار",
+   "kicker_en": "Lesson 5 · Select",
+   "title": "انتظار عدة قنوات معًا",
+   "title_en": "Waiting on several channels at once",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "select تنتظر عدة عمليات اتصال",
+    "وتنفّذ الحالة التي صارت ممكنة",
+    "وإن كانت عدة حالات جاهزة اختارت إحداها عشوائيًا"
+   ],
+   "narration": "select تنتظر عدة عمليات اتصال معًا، وتنفّذ الحالة التي صارت ممكنة. وإن كانت عدة حالات جاهزة اختارت إحداها عشوائيًا.",
+   "reveal_at": "auto",
+   "duration": 11.6
+  },
+  {
+   "id": "go-tour-concurrency-p07",
+   "template": "section",
+   "kicker": "الدرس السادس · الاختيار الافتراضي",
+   "kicker_en": "Lesson 6 · Default selection",
+   "title": "حالة لا تنتظر",
+   "title_en": "A case that never blocks",
+   "title_px": 96,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "default تُنفّذ إذا لم تكن أي حالة جاهزة",
+    "وتُستخدم للمحاولة بلا توقف انتظارًا"
+   ],
+   "narration": "وحالة default تُنفّذ إذا لم تكن أي حالة أخرى جاهزة. بها تحاول الإرسال أو الاستقبال دون أن تتوقف انتظارًا.",
+   "reveal_at": "auto",
+   "duration": 10.8
+  },
+  {
+   "id": "go-tour-concurrency-p08",
+   "template": "section",
+   "kicker": "الدرس السابع · التنافي المتبادل",
+   "kicker_en": "Lesson 7 · sync.Mutex",
+   "title": "قفل حول الخريطة",
+   "title_en": "A lock around the map",
+   "title_px": 88,
+   "code": "type SafeCounter struct {\n\tmu sync.Mutex\n\tv  map[string]int\n}\n\nfunc (c *SafeCounter) Inc(key string) {\n\tc.mu.Lock()\n\tc.v[key]++\n\tc.mu.Unlock()\n}",
+   "code_caption": "من الصفحة: القفل يمنع تعديلين متزامنين للخريطة",
+   "narration": "المسارات تتشارك الذاكرة، فتحتاج إلى مزامنة. هنا قفل sync.Mutex يحمي خريطة: يُقفل قبل التعديل ويُفتح بعده، فلا يدخل مساران معًا.",
+   "reveal_at": "auto",
+   "duration": 12.6
+  },
+  {
+   "id": "go-tour-concurrency-p09",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "أربع أدوات",
+   "title_en": "Four tools",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "go تطلق مسارًا خفيفًا",
+    "القنوات تحمل القيم وتزامن بلا أقفال صريحة",
+    "الإغلاق من المُرسِل، والتكرار حتى الإغلاق",
+    "select و default ينتظران بلا توقف"
+   ],
+   "narration": "أربع أدوات: go تطلق مسارًا خفيفًا، والقنوات تحمل القيم وتزامن بلا أقفال صريحة. والإغلاق من المُرسِل، ثم select وحالة default.",
+   "reveal_at": "auto",
+   "duration": 12.4
+  },
+  {
+   "id": "go-tour-concurrency-p10",
+   "template": "closing",
+   "eyebrow": "نهاية الجولة",
+   "eyebrow_en": "End of the tour",
+   "title": "إلى أين بعد الجولة",
+   "title_en": "Where to go from here",
+   "title_px": 96,
+   "byline": "نهاية الوحدة السابعة · عد إلى فهرس Go",
+   "url": "/book/go-tour/",
+   "note": "A Tour of Go — The Go Authors (BSD-3-Clause)",
+   "narration": "بهذا تنتهي جولة Go. تعود إلى فهرس الكتاب لتختار ما بعده، أو تكمل في الكتب التي تبني على هذه اللغة.",
+   "reveal_at": "auto",
+   "duration": 10.2
+  }
+ ],
+ "provenance": {
+  "page": "src/lib/tour/translations/concurrency.json",
+  "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
