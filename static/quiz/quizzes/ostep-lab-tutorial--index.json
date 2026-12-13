@@ -34,6 +34,38 @@
         "1"
       ],
       "explanation": "«فأنت بحاجة إلى إتقان أكثر من مجرد صياغة اللغة.»"
+    },
+    {
+      "id": "main-arguments",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي وسيطين يُستدعى روتين main() في برنامج المثال؟",
+      "options": [
+        "arg وenvp",
+        "argc وenvp",
+        "argc وargv",
+        "argv وenvp"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«الجزء التالي يحدد توقيع روتين main()، أي أنه يُرجع عددًا صحيحًا (int)، وأنه سيُستدعى بوسيطين»، وهما argc وargv."
+    },
+    {
+      "id": "first-line-include",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدّد السطر الأول في برنامج المثال؟",
+      "options": [
+        "توقيع printf",
+        "ملفًا يُضمَّن هو stdio.h",
+        "دالة main",
+        "عدد الوسائط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يحدد السطر الأول ملفًا يُضمَّن، وهو في هذه الحالة stdio.h»."
     }
   ]
 }

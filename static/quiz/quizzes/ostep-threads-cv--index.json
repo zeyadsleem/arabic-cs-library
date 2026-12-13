@@ -34,6 +34,38 @@
         "0"
       ],
       "explanation": "«رأينا كيف يمكن بناء قفل على نحو سليم بمزيج صحيح من دعم الـ hardware (العتاد) ونظام التشغيل»"
+    },
+    {
+      "id": "cv-routines",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي اسمين مختصرين يشير الفصل إلى روتينتي المتغيّرة الشرطية؟",
+      "options": [
+        "begin وend",
+        "wait وsignal",
+        "lock وunlock",
+        "create وjoin"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وسنشير إليهما غالبًا بـ wait() وsignal() للتبسيط»."
+    },
+    {
+      "id": "signal-no-waiter",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا يحدث حين يستدعي الابن signal قبل أن ينام الأب؟",
+      "options": [
+        "يستيقظ الأب مباشرة",
+        "يبقى الأب نائمًا إلى الأبد",
+        "يُلغى خيط الابن",
+        "تعود signal فحسب لأن لا نائم"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«ويستدعي signal لإيقاظ خيط نائم (لكن لا يوجد نائم، فتعود فحسب)، وينتهي»."
     }
   ]
 }

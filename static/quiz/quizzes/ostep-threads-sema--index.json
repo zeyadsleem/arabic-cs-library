@@ -34,6 +34,38 @@
         "3"
       ],
       "explanation": "«How To Use Semaphores (جوهر المسألة: كيف نستخدم الإشارات)**»"
+    },
+    {
+      "id": "posix-routines",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي روتينين يُتلاعب بقيمة الإشارة في معيار POSIX؟",
+      "options": [
+        "create وdestroy",
+        "sem_wait وsem_post",
+        "lock وunlock",
+        "wait وsignal"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وفي معيار POSIX يُسمّى هذان الروتينان sem_wait() وsem_post()»."
+    },
+    {
+      "id": "negative-value-meaning",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "ماذا تساوي قيمة الإشارة حين تكون سالبة؟",
+      "options": [
+        "عدد الخيوط النشطة",
+        "عدد الخيوط المنتظرة",
+        "قيمة القفل الحالية",
+        "عدد المعالجات المتاحة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«وثالثًا، قيمة الإشارة، حين تكون سالبة، تساوي عدد الخيوط المنتظرة»."
     }
   ]
 }
