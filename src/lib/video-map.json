@@ -263,6 +263,16 @@
       "sha256": "e92072bbbd1f40303714b2ebb734ca8b66e828e79af5773c39b7dc8ee788d61c",
       "added": "2026-12-12"
     },
+    "/book/database-foundations/sql-csv/index/": {
+      "label": "الفيديو السابع · جلب المعلومات من ملف بيانات عبر SQL",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-csv--index.mp4",
+      "poster": "/media/database-foundations/sql-csv--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-csv--index.ar.vtt",
+      "duration": "3:23",
+      "bytes": 5200405,
+      "sha256": "cd496b3b15157f6d26c39d3481e5462bea208c74a7404ec999cb2ae133e78c9f",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-intro/index/": {
       "label": "الفيديو الثالث · مقدمة إلى SQL",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-intro--index.mp4",
@@ -912,6 +922,16 @@
       "duration": "2:25",
       "bytes": 4196911,
       "sha256": "9c094ff18ac17b0b6584188c92e0f5e5d9733f81fbcc53c57e2ee5e163924551",
+      "added": "2026-12-13"
+    },
+    "/book/mit-6100l/lecture-12/index/": {
+      "label": "الفيديو الثاني عشر · المحاضرة 12: فهم القوائم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-12--index.mp4",
+      "poster": "/media/mit-6100l/lecture-12--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-12--index.ar.vtt",
+      "duration": "2:40",
+      "bytes": 4377117,
+      "sha256": "9ba7024742c5bb32e67d41daa6add9cb8191519a2f360196125aa49dc7431531",
       "added": "2026-12-13"
     },
     "/book/mooc/part-1/1-getting-started/": {
