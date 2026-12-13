@@ -10,9 +10,9 @@
       "prompt": "من أين هذه الملاحظات؟",
       "options": [
         "من ورشة React && TypeScript على Frontend Masters",
-        "بينما من توثيق TypeScript الرسمي وحده",
-        "من كتاب مطبوع عن TypeScript",
-        "من دورة أداء React على المنصّة نفسها"
+        "من كتاب React && TypeScript على Frontend Masters",
+        "من دورة Next.js && TypeScript على Frontend Masters",
+        "من ورشة React && TypeScript على Egghead أيضًا تمامًا"
       ],
       "answer": [
         "0"
