@@ -773,6 +773,16 @@
       "sha256": "81d4b8559ea5d18778823d8320de8de7103252bf1df56bc1d0ec0ef2b39a3e50",
       "added": "2026-12-13"
     },
+    "/book/missing-semester/security/index/": {
+      "label": "الفيديو الثالث عشر · الأمان والتشفير",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--security--index.mp4",
+      "poster": "/media/missing-semester/security--index-poster.jpg",
+      "captions": "/media/missing-semester/security--index.ar.vtt",
+      "duration": "3:07",
+      "bytes": 5185935,
+      "sha256": "71c0f62b6f9c9d2250ec5ba3fb23633c0e2cf6102640ba5d73425f50bf98890d",
+      "added": "2026-12-13"
+    },
     "/book/missing-semester/shipping-code/index/": {
       "label": "الفيديو السادس · تغليف الشيفرة ونشرها",
       "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--shipping-code--index.mp4",
