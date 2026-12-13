@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 5.6
+  "at": 2.526
  },
  "scenes": [
   {
@@ -76,9 +76,9 @@
    "title_px": 96,
    "code": "type Vertex struct {\n\tX, Y float64\n}\n\nfunc (v Vertex) Abs() float64 {\n\treturn math.Sqrt(v.X*v.X + v.Y*v.Y)\n}\n\nfunc main() {\n\tv := Vertex{3, 4}\n\tfmt.Println(v.Abs())\n}",
    "code_caption": "من الصفحة: Abs بمستقبِل قيمي من النوع Vertex",
-   "narration": "هذه طريقة Abs على النوع Vertex، ومستقبِلُها قيمة لا مؤشر. تحسب طول المتجه من إحداثييه، ثم تُستدعى في main كأنها دالة عادية.",
+   "narration": "هذه طريقة Abs على النوع Vertex، ومستقبِلُها قيمة لا مؤشر. تحسب طول المتجه من إحداثييه، ثم تُستدعى في main كأنها دالة عادية. والوسيط الذي بين func واسم الطريقة هو المستقبِل.",
    "reveal_at": "auto",
-   "duration": 12.2
+   "duration": 16.3
   },
   {
    "id": "go-tour-methods-p04",

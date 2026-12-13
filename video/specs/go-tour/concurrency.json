@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 5.6
+  "at": 2.517
  },
  "scenes": [
   {
@@ -56,9 +56,9 @@
    "title_px": 88,
    "code": "func say(s string) {\n\tfor i := 0; i < 5; i++ {\n\t\ttime.Sleep(100 * time.Millisecond)\n\t\tfmt.Println(s)\n\t}\n}\n\nfunc main() {\n\tgo say(\"world\")\n\tsay(\"hello\")\n}",
    "code_caption": "من الصفحة: say تعمل في مسار جديد ومسارات متوازية",
-   "narration": "كلمة go تُطلق مسار تنفيذ خفيفًا يشغّل الدالة. الوسائط تُقيَّم في المسار الحالي، والدالة تعمل في الجديد، وكل المسارات في فضاء عناوين واحد.",
+   "narration": "كلمة go تُطلق مسار تنفيذ خفيفًا يشغّل الدالة. الوسائط تُقيَّم في المسار الحالي، والدالة تعمل في الجديد، وكل المسارات في فضاء عناوين واحد. فلا نسخ لفضاء الذاكرة، بل مسارات تتشارك فيه.",
    "reveal_at": "auto",
-   "duration": 13.4
+   "duration": 17.2
   },
   {
    "id": "go-tour-concurrency-p03",
@@ -166,9 +166,9 @@
    "title_px": 88,
    "code": "type SafeCounter struct {\n\tmu sync.Mutex\n\tv  map[string]int\n}\n\nfunc (c *SafeCounter) Inc(key string) {\n\tc.mu.Lock()\n\tc.v[key]++\n\tc.mu.Unlock()\n}",
    "code_caption": "من الصفحة: القفل يمنع تعديلين متزامنين للخريطة",
-   "narration": "المسارات تتشارك الذاكرة، فتحتاج إلى مزامنة. هنا قفل sync.Mutex يحمي خريطة: يُقفل قبل التعديل ويُفتح بعده، فلا يدخل مساران معًا.",
+   "narration": "المسارات تتشارك الذاكرة، فتحتاج إلى مزامنة. هنا قفل sync.Mutex يحمي خريطة: يُقفل قبل التعديل ويُفتح بعده، فلا يدخل مساران معًا. ونسيان الفتح يترك الآخرين منتظرين إلى الأبد.",
    "reveal_at": "auto",
-   "duration": 12.6
+   "duration": 16.3
   },
   {
    "id": "go-tour-concurrency-p09",
