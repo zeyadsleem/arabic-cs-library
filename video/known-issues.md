@@ -163,3 +163,28 @@ frame pulled at an arbitrary second can show a bare card that is complete in the
 video. mit-6100l/lecture-09's list card is still pre-reveal at 95s. Sampling for
 review should use the reveal moment (the pipeline's own probes render both states
 and the gate checks both), not a fixed interval.
+
+## kinney/react-performance, seven cues read faster than the 12 chars/second design
+
+`/book/kinney/react-performance/index/` ships captions where seven of its 22 cues
+run above 12 characters a second, the worst at 15.0, against a median of 11.0.
+All are under the gate's 24 ceiling, so the build passes them; the design target
+is 12, and these cues read ahead of the voice.
+
+| cue | at | seconds | chars/sec | text |
+| --- | --- | --- | --- | --- |
+| 2 | 00:00:05.916 | 4.73 | 12.7 | القاعدة الأولى فيها أن الأداء يُقاس، ولا يُخمَّن من الإحساس. |
+| 6 | 00:00:29.510 | 2.26 | 15.0 | ولكل واحد منها هدف واضح تسعى إليه. |
+| 7 | 00:00:31.770 | 6.02 | 13.1 | المكوّن يعيد التصيير لثلاثة أسباب: تغيّرت حالته، أو صيّر أبوه، أو تغيّر السياق. |
+| 11 | 00:00:54.170 | 8.02 | 12.3 | React تفرز العمل في مسارات، فما جاء من إدخال المستخدم عاجل، وما تعلنه أنت انتقالًا يستطيع الانتظار. |
+| 13 | 00:01:05.210 | 5.99 | 13.2 | ثلاث أدوات للحفظ: مكوّن يتخطّى التصيير، وقيمة مكلفة تُخزَّن، ودالة يثبت مرجعها. |
+| 15 | 00:01:14.690 | 5.40 | 14.3 | مُصرِّف React يطبّق معظم هذا الحفظ تلقائيًا، ويترك التحسين إذا شكّ في سلامته. |
+| 20 | 00:01:40.445 | 3.17 | 12.0 | وأولوية واضحة لما يراه المستخدم أولًا. |
+
+Cue 6 is the shape the pipeline's own notes describe: a short sentence given the
+1.1 s floor plus whatever the neighbouring pause allowed, so it is squeezed. The
+fix is a re-voice of the two scenes those cues sit in, with an audible beat at the
+sentence boundary, not a reword: the words are right and the cards match them.
+Nobody is spending a re-voice on it now, so it is recorded here for the next pass
+over kinney. Measured 2026-12-13 on the delivered file, the same way the hono and
+crafting-interpreters entries above were measured.
