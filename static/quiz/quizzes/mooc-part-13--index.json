@@ -1,0 +1,55 @@
+{
+  "id": "mooc/part-13/index",
+  "title": "Part 13 (الجزء 13)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pages-count",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كم صفحة يضمّها هذا القسم؟",
+      "options": [
+        "أربع صفحات",
+        "ثلاث صفحات",
+        "ست صفحات",
+        "خمس صفحات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "قائمة «صفحات هذا القسم» تعدّ أربع صفحات، آخرها «تقنيات pygame إضافية»."
+    },
+    {
+      "id": "first-page",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صفحة تُذكر أولًا في قائمة صفحات القسم؟",
+      "options": [
+        "التحريك",
+        "تقنيات pygame إضافية",
+        "الأحداث",
+        "مكتبة pygame"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«Pygame (مكتبة pygame)» هو أول بند في قائمة صفحات القسم."
+    },
+    {
+      "id": "last-exercise",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي تمرين يُذكر أخيرًا في قائمة تمارين القسم؟",
+      "options": [
+        "الكويكبات",
+        "روبوتان",
+        "مئة روبوت",
+        "حركة رأسية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الكويكبات» هو آخر بند في قائمة تمارين القسم."
+    }
+  ]
+}
