@@ -1074,6 +1074,16 @@
       "sha256": "25e81d4bfe53cccb9020e7fa69635298df560ab8971bcc52c08593a36fd0f2e7",
       "added": "2026-12-13"
     },
+    "/book/mit-6100l/lecture-18/index/": {
+      "label": "الفيديو الثامن عشر · المحاضرة 18: المزيد من طرائق الأصناف في بايثون",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-18--index.mp4",
+      "poster": "/media/mit-6100l/lecture-18--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-18--index.ar.vtt",
+      "duration": "2:14",
+      "bytes": 3974056,
+      "sha256": "77a2f77674e7a2425362be7f0a357e9614005e107cd4358706a7aba8ecd78a75",
+      "added": "2026-12-13"
+    },
     "/book/mooc/part-1/1-getting-started/": {
       "label": "الفيديو الأول · البدء",
       "src": "https://archive.org/download/arabic-cs-library-videos/mooc--part-1--1-getting-started.mp4",
