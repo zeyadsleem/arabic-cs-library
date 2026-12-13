@@ -34,6 +34,38 @@
         "2"
       ],
       "explanation": "«The Crux: How To Create And Control Threads (جوهر المسألة: كيف ننشئ الخيوط ونتحكم بها)**»"
+    },
+    {
+      "id": "attr-argument",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي وسيط في pthread_create يحدّد سمات الخيط؟",
+      "options": [
+        "attr",
+        "start_routine",
+        "thread",
+        "arg"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«أما الوسيط الثاني، أي attr، فيُستخدم لتحديد أي سمات قد تكون لهذا الخيط»."
+    },
+    {
+      "id": "start-routine-argument",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يحدّد الوسيط الثالث في pthread_create؟",
+      "options": [
+        "سمات الخيط",
+        "الدالة التي يبدأ الخيط تنفيذها",
+        "عدد الخيوط المطلوب إنشاؤها",
+        "قيمة إرجاع الخيط"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«والوسيط الثالث هو الأعقد، لكنه في حقيقته يسأل سؤالًا واحدًا: أي دالة ينبغي أن يبدأ هذا الخيط تنفيذها؟»."
     }
   ]
 }
