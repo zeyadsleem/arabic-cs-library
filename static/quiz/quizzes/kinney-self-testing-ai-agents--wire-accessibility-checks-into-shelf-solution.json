@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«قد يكون `@axe-core/playwright` موجودًا بالفعل في `devDependencies`. إن لم يكن، فأضفه:»"
+    },
+    {
+      "id": "checklist-items",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم بندًا في قائمة التحقق اليدوية؟",
+      "options": [
+        "سبعة",
+        "خمسة",
+        "عشرة",
+        "ثلاثة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أن المختبر يشحن مواصفة تشغّل axe-core و«قائمة تحقق markdown من خمسة بنود» للامور التي لا يستطيع الماسح إثباتها."
     }
   ]
 }

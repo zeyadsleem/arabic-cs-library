@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«هناك ثلاث أدوات في هذا المجال ينبغي أن تعرفها، وهي مختلفة بما يكفي لأن الاختيار بينها مهم.»"
+    },
+    {
+      "id": "cdp-tool",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ أداة تعرض بروتوكول Chrome DevTools كأدوات؟",
+      "options": [
+        "Chrome DevTools MCP",
+        "Puppeteer MCP",
+        "Browserbase",
+        "Playwright MCP"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعدد الصفحة ثلاث أدوات في هذا المجال، وتذكر أن «Chrome DevTools MCP — يعرض بروتوكول Chrome DevTools كأدوات»، إلى جانب Playwright MCP."
     }
   ]
 }

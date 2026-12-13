@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«توقّف عن فعل ذلك. لدى Playwright مُشغّل اختبارات مرئي يتيح لك أن *ترى* الصفحة»"
+    },
+    {
+      "id": "ui-mode-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم المشغّل المرئي الذي يقدمه الدرس؟",
+      "options": [
+        "Inspector",
+        "Codegen",
+        "UI Mode",
+        "Trace Viewer"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تذكر الصفحة «اسمه UI Mode»، وأنه يتيح لك أن ترى الصفحة في كل خطوة من خطوات الاختبار، فتبدو حفريات console.log بعده كشيء من العصور الوسطى."
     }
   ]
 }

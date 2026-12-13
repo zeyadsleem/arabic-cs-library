@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«افتح `eslint.config.js`. بعد كتل إعداد Svelte/TypeScript/Prettier القياسية، توجد كتلتان من `no-restricted-syntax`.»"
+    },
+    {
+      "id": "solution-part1",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الجزء الأول في الحل؟",
+      "options": [
+        "قواعد ESLint المخصصة",
+        "إعداد Lefthook",
+        "إعداد gitleaks",
+        "إعداد knip"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يبدأ الحل بقسم «Part 1: custom ESLint rules (الجزء 1: قواعد ESLint المخصصة)»، ثم يستعرض بقية الطبقة الساكنة جزءًا جزءًا."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«أنت لا تملك DOM الخاص بـGoogle. ولا تتحكّم بحدود معدّل طلباته، ولا بكشفه للبوتات، ولا بشاشة تحدٍّ إضافية»"
+    },
+    {
+      "id": "providers",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مزوّدي مصادقة يذكرهم الدرس؟",
+      "options": [
+        "Google OAuth وOkta وAuth0 وMicrosoft",
+        "Firebase وSupabase وClerk",
+        "GitHub وGitLab وBitbucket",
+        "Keycloak وLDAP وSAML فقط"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة أن التطبيق قد يسجل الدخول «عبر Google OAuth أو Okta أو Auth0 أو Microsoft»، وأن معاملة واجهة المزود كجزء من مجموعتك هو الحد الخاطئ."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«تأتي الآثار من ثلاث مواصفات في `tests/labs/broken-traces/`. وكل واحدة من تلك المواصفات تبدأ حاليًا بـ`test.skip()` كبوابة أمان»"
+    },
+    {
+      "id": "future-project",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مشروع Playwright غير معرّف بعد في الإعداد؟",
+      "options": [
+        "labs-fixtures",
+        "labs-broken-traces",
+        "labs-static",
+        "labs-visual"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أن «مشروع labs-broken-traces المستقبلي غير معرف بعد في playwright.config.ts»، وكل مواصفة تبدأ بـtest.skip() كبوابة أمان."
     }
   ]
 }
