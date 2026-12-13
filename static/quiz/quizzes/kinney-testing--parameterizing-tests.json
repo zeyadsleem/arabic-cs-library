@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«ربما نريد اختبار أننا نحصل على الاسم الصحيح حسب عدد الأضلاع.»"
+    },
+    {
+      "id": "parameter-example-class",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الصنف المستخدم في مثال توليد الاختبارات برمجيًّا؟",
+      "options": [
+        "Rectangle",
+        "Polygon",
+        "Circle",
+        "Shape"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعرض الشيفرة «export class Polygon»، ثم تستخدم test.each وdescribe.each لتوليد الاختبارات والمجموعات."
     }
   ]
 }
