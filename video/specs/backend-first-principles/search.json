@@ -1,0 +1,224 @@
+{
+ "id": "backend-first-principles/search",
+ "book": "backend-first-principles",
+ "title": "Why a database query is not search (البحث النصّي الكامل)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter fifteen · Full-text search (الفصل الخامس عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/search--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-search-p01",
+   "eyebrow": "الفصل الخامس عشر · البحث",
+   "eyebrow_en": "Chapter fifteen · Search",
+   "title": "البحث النصّي الكامل",
+   "title_en": "Why a database query is not search",
+   "title_px": 96,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "لماذا يعود الاستعلام نفسه في ثلاثين ثانية، وكيف يقلب الفهرس المشكلة.",
+   "stats": [
+    {
+     "value": "50ms",
+     "label": "استعلام متجر صغير"
+    },
+    {
+     "value": "30s",
+     "label": "الاستعلام نفسه بعد النمو"
+    },
+    {
+     "value": "1",
+     "label": "فهرس مقلوب يحلّها"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "استعلام واحد في متجر صغير يعود في خمسين ملّي ثانية، ثم يستغرق ثلاثين ثانية حين تصير المنتجات ملايين. وفي هذا الفصل نفهم لماذا، وكيف يقلب الفهرس المقلوب المشكلة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-p02",
+   "kicker": "الحكاية",
+   "kicker_en": "The story",
+   "title": "من خمسة آلاف إلى ملايين",
+   "title_en": "From five thousand to millions",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "استعلام واحد: الاسم أو الوصف يحتوي الكلمة",
+    "خمسون ملّي ثانية، والجميع راضٍ",
+    "ثم ينمو المتجر فيصير الاستعلام ثلاثين ثانية",
+    "ويُطلب معه أن يكون أذكى ويحتمل الأخطاء"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "تبدأ الحكاية بمتجر فيه خمسة آلاف منتج، واستعلام واحد يعود في خمسين ملّي ثانية. ثم تصير المنتجات ملايين، فيصير الاستعلام ثلاثين ثانية، ويُطلب معه أن يكون أذكى."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-p03",
+   "kicker": "المكتبة والأمين",
+   "kicker_en": "The library and the clerk",
+   "title": "ما تفعله المطابقة النمطية",
+   "title_en": "What pattern matching does",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "أمين يعرف مكان كل كتاب ولا يملك فهرسًا",
+    "فيبدأ من الرفّ الأول حتى يجد",
+    "وهذا ما يفعله البحث داخل النصّ: يمرّ على كل صفّ"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "قاعدة البيانات هنا كأمين مكتبة يعرف مكان كل كتاب لكنه لا يملك فهرسًا، فيبدأ من الرفّ الأول. وهذا ما يفعله البحث داخل النصّ: يمرّ على كل صفّ ويفحص كل حقل نصّي."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-p04",
+   "kicker": "المشكلة الثانية",
+   "kicker_en": "The second problem",
+   "title": "لا صلة ولا ترتيب",
+   "title_en": "No relevance, no order",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "تعيد ما يطابق، لا ما يناسب",
+    "وقد يعود كتاب ذُكر فيه المصطلح في صفحته الأخيرة أولًا",
+    "وبترتيب لا معنى له من جهة الصلة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "السرعة ليست العيب الوحيد: القاعدة تعيد ما يطابق لا ما يناسب. فقد يعود كتاب يُذكر فيه المصطلح في صفحته الأخيرة قبل كتاب عنوانه هو المصطلح."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-p05",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "اقلب المشكلة",
+   "title_en": "Turn the problem around",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "بدل أن نبحث في المستندات عن الكلمة",
+    "نبني عند الحفظ جدولًا: لكل كلمة مستنداتها ومواضعها",
+    "فتصير الكلمة مدخلًا وقائمتها هي المخرج"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الحل أن نقلب المشكلة: بدل أن نبحث في المستندات عن الكلمة، نبني عند الحفظ جدولًا لكل كلمة. فتصير الكلمة مدخلًا، وقائمتها من المستندات هي المخرج."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-p06",
+   "kicker": "الفهرس المقلوب",
+   "kicker_en": "The inverted index",
+   "title": "ومن هنا جاء الاسم",
+   "title_en": "Where the name comes from",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "بطاقة لكل كلمة تحتها مستنداتها وأرقام صفحاتها",
+    "وعليه يقوم Elasticsearch فوق محرّك لوسين",
+    "وحتى قواعد البيانات الحديثة صار فيها بحث نصّي"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "هذا هو الفهرس المقلوب، ومنه جاء اسمه: بحثنا في الاتجاه المعاكس. وعليه يقوم Elasticsearch فوق لوسين، وصار في قواعد البيانات الحديثة نوع من البحث النصّي أيضًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-p07",
+   "kicker": "ما يضيفه",
+   "kicker_en": "What it adds",
+   "title": "أربعة أشياء فوق الفهرس",
+   "title_en": "Four things on top",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "سرعة: قراءة مدخل لا مسح لكل المستندات",
+    "صلة: ترتيب مثل BM25 يزن التكرار والندرة والموضع",
+    "تحمّل: تصحيح الأخطاء المطبعية بالمقاربة",
+    "وحالات أخرى: إدارة السجلات والبحث فيها"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "فوق الفهرس أربعة أشياء: سرعة القراءة، وصلة يرتّبها وزن مثل BM25، وتحمّل للأخطاء المطبعية. ومعها حالات أخرى للأداة نفسها، كإدارة السجلات والبحث فيها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-search-p08",
+   "kicker": "التجربة",
+   "kicker_en": "The experiment",
+   "title": "خمسون ألف مراجعة في نظامين",
+   "title_en": "Fifty thousand reviews, two systems",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الملف نفسه في جدول وفي فهرس",
+    "المنطقة والشرط والمطابقة نفسها",
+    "نصف ثانية في محرّك البحث، وثلاث في القاعدة",
+    "العدد نفسه من النتائج، والفرق في الطريق"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "لتقيس الفرق بنفسك، أدخل خمسين ألف مراجعة في جدول وفي فهرس، واجعل الشرط والمطابقة نفسيهما. الكلمة نفسها تعود في نصف ثانية من محرّك البحث، وفي ثلاث ثوانٍ من قاعدة البيانات."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-search-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "أي أداة لأي حاجة",
+   "title_en": "Which tool for which need",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "حاجة بحث أو إكمال تلقائي: بحث نصّي كامل",
+    "في قاعدتك إن كفى، أو محرّك مستقل إن احتجت الصلة",
+    "وأما إتقان القاعدة وفهارسها فلا بدّ منه"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "إن كانت لديك حاجة بحث أو إكمال تلقائي فالأداة بحث نصّي كامل، في قاعدتك أو في محرّك مستقل. وأما إتقان قاعدة البيانات وفهارسها فأمر لا بدّ منه لكل مهندس خلفية."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-search-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "An inverted index in practice",
+   "title": "الفهرس المقلوب عمليًا",
+   "title_px": 96,
+   "byline": "القسم التالي: بناء الفهرس وقياس الفرق",
+   "url": "/book/backend-first-principles/search/indexing-and-querying/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى بنية الفهرس ونوعي الحقول، ثم تجربة تقيس الفرق بالعين قبل الأرقام."
+  }
+ ]
+}
