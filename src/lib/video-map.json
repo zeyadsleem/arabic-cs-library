@@ -70,6 +70,16 @@
       "sha256": "49492229381fef38e39a9c31a70d28ef86957433aab225b9f4b695301fd0ce43",
       "added": "2026-12-12"
     },
+    "/book/backend-first-principles/caching/invalidation-and-tradeoffs/": {
+      "label": "الفيديو الثالث عشر · الصلاحية والتخلّص من القديم",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--caching--invalidation-and-tradeoffs.mp4",
+      "poster": "/media/backend-first-principles/caching--invalidation-and-tradeoffs-poster.jpg",
+      "captions": "/media/backend-first-principles/caching--invalidation-and-tradeoffs.ar.vtt",
+      "duration": "2:57",
+      "bytes": 4635680,
+      "sha256": "a63a345b3bfaf4444c7a8a4cd7d59f5f47505ad4ef2896f96ab3fd05c2ad9c9d",
+      "added": "2026-12-13"
+    },
     "/book/backend-first-principles/databases/index/": {
       "label": "الفيديو الثاني عشر · قواعد البيانات",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--databases--index.mp4",
@@ -972,6 +982,16 @@
       "duration": "2:41",
       "bytes": 4445517,
       "sha256": "a08bcb2378d6652ee56dfd807b0fd1cdf07f125f1314166cbb6bfd6d171423e6",
+      "added": "2026-12-13"
+    },
+    "/book/mit-6100l/lecture-15/index/": {
+      "label": "الفيديو الخامس عشر · المحاضرة 15: الاستدعاء الذاتي (Recursion)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-15--index.mp4",
+      "poster": "/media/mit-6100l/lecture-15--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-15--index.ar.vtt",
+      "duration": "2:51",
+      "bytes": 4431713,
+      "sha256": "294205b1ec452a2179c056e32afb98313b854b81bd7b8001e24f598b22dac5dd",
       "added": "2026-12-13"
     },
     "/book/mooc/part-1/1-getting-started/": {
