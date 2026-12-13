@@ -10,8 +10,8 @@
       "prompt": "ما الذي يحدّ تشغيلة واحدة في نمط الطباعة؟",
       "options": [
         "`--max-output-tokens`",
+        "`--max-turns` فقط",
         "`--timeout-seconds`",
-        "`--max-turns` فقط أيضًا",
         "`--max-budget-usd`"
       ],
       "answer": [

@@ -42,9 +42,9 @@
       "prompt": "ماذا يخبر tsconfig.json في مشروع React بحسب الصفحة؟",
       "options": [
         "كيف يفحص TypeScript أنواع الشيفرة لا كيف يترجمها",
-        "كيف يختار TypeScript إصدار JavaScript الناتج أيضًا",
-        "كيف يترجم TypeScript الشيفرة لا كيف يفحصها أيضًا",
-        "كيف يفحص TypeScript أنواع الحزم الخارجية أيضًا تمامًا"
+        "كيف يترجم TypeScript الشيفرة لا كيف يفحصها",
+        "كيف يختار TypeScript إصدار JavaScript الناتج",
+        "كيف يفحص TypeScript أنواع الحزم الخارجية أيضًا"
       ],
       "answer": [
         "0"

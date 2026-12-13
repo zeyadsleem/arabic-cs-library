@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف يُوصف أداء WebAssembly؟",
       "options": [
-        "مساوٍ لـJavaScript تمامًا",
         "غير قابل للقياس",
         "قريب من الأصلي في المتصفح",
-        "أبطأ من JavaScript"
+        "أبطأ من JavaScript",
+        "مساوٍ لـJavaScript"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«هنا يأتي WebAssembly — أداء قريب من الأصلي في المتصفح.»"
     },

@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما مسار التثبيت الأساسي الحالي لـ Claude Code بحسب الصفحة؟",
       "options": [
-        "صورة Docker الرسمية للطرفية أيضًا",
-        "سكربت التثبيت عبر Homebrew أيضًا تمامًا",
-        "حزمة npm العامة (npm package) أيضًا",
-        "المثبّت الأصلي (native installer)"
+        "المثبّت الأصلي (native installer)",
+        "سكربت التثبيت عبر Homebrew أيضًا",
+        "حزمة npm العامة (npm package)",
+        "صورة Docker الرسمية للطرفية"
       ],
       "answer": [
-        "3"
+        "0"
       ],
       "explanation": "تقول الصفحة إنّ «مسار التثبيت الأساسي الحالي هو المثبّت الأصلي (native installer)»، ولا تُعلَّم npm كمسار افتراضي."
     }

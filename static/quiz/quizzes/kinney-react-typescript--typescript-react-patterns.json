@@ -10,7 +10,7 @@
       "prompt": "ماذا يغطي هذا الدليل؟",
       "options": [
         "الأنماط المتقدّمة لـ TypeScript الخاصة بـ React",
-        "الأنماط الأساسية لـ TypeScript في Node.js أيضًا",
+        "الأنماط الأساسية لـ TypeScript في Node.js",
         "الأنماط الأساسية لـ JavaScript الخاصة بـ React",
         "الأنماط الأساسية لـ TypeScript الخاصة بـ React"
       ],
