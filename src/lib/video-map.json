@@ -303,6 +303,16 @@
       "sha256": "be646c66a819ff0ec3214b0a66e3e3870455157927119542e51b711ec694d0bc",
       "added": "2026-12-12"
     },
+    "/book/database-foundations/sql-limit/index/": {
+      "label": "الفيديو الثاني عشر · بند LIMIT",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-limit--index.mp4",
+      "poster": "/media/database-foundations/sql-limit--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-limit--index.ar.vtt",
+      "duration": "2:31",
+      "bytes": 3779573,
+      "sha256": "7e53fb78e09bbd1764847d3afbd249f6d3990b65acc31e4291ff5169d4d54237",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-orderby/index/": {
       "label": "الفيديو الحادي عشر · بند ORDER BY بالتفصيل",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-orderby--index.mp4",
@@ -691,6 +701,16 @@
       "duration": "2:22",
       "bytes": 3646897,
       "sha256": "69da44e8807d9da22df498c5d8c9e04f150af5b25f09f00630a54cb013c86367",
+      "added": "2026-12-13"
+    },
+    "/book/kinney/openclaw/index/": {
+      "label": "الفيديو السابع · مساعدك الشخصي على جهازك",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--openclaw--index.mp4",
+      "poster": "/media/kinney/openclaw--index-poster.jpg",
+      "captions": "/media/kinney/openclaw--index.ar.vtt",
+      "duration": "2:01",
+      "bytes": 3257172,
+      "sha256": "3d4892eb3349e285ee9a531987db60158be40c0dc1d7642bafa2e7e3159020cf",
       "added": "2026-12-13"
     },
     "/book/learn-ocaml/working-environment/index/": {
@@ -1352,6 +1372,16 @@
       "duration": "3:21",
       "bytes": 5463765,
       "sha256": "20cdb9a722845a9c09d1b99b7e23ab42f79544d039b044a6543df97b49c61487",
+      "added": "2026-12-13"
+    },
+    "/book/ostep/cpu-sched-lottery/index/": {
+      "label": "الفيديو التاسع · الجدولة: الحصة التناسبية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-lottery--index.mp4",
+      "poster": "/media/ostep/cpu-sched-lottery--index-poster.jpg",
+      "captions": "/media/ostep/cpu-sched-lottery--index.ar.vtt",
+      "duration": "2:50",
+      "bytes": 4706955,
+      "sha256": "23cf92d98282ea4fd2b37c9dada9d49b34bb42171308b12e6d6ea36b3254f5b5",
       "added": "2026-12-13"
     },
     "/book/ostep/cpu-sched-mlfq/index/": {
