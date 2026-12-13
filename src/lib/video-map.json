@@ -1334,6 +1334,16 @@
       "sha256": "20cdb9a722845a9c09d1b99b7e23ab42f79544d039b044a6543df97b49c61487",
       "added": "2026-12-13"
     },
+    "/book/ostep/cpu-sched-mlfq/index/": {
+      "label": "الفيديو الثامن · قائمة الانتظار متعددة المستويات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-mlfq--index.mp4",
+      "poster": "/media/ostep/cpu-sched-mlfq--index-poster.jpg",
+      "captions": "/media/ostep/cpu-sched-mlfq--index.ar.vtt",
+      "duration": "3:16",
+      "bytes": 5357897,
+      "sha256": "4b1033290e7cfdf015af92790d483249267c75294416f778a4bf93c3709f67b9",
+      "added": "2026-12-13"
+    },
     "/book/ostep/cpu-sched/index/": {
       "label": "الفيديو السابع · الجدولة: مقدمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched--index.mp4",
