@@ -633,6 +633,16 @@
       "sha256": "d836b5a5e33bdcc6431cfae903b3dfe4dcc1636ac3f6a60c26326ec525bb7f0f",
       "added": "2026-12-12"
     },
+    "/book/hono/middleware-third-party/index/": {
+      "label": "الفيديو الرابع · الوسائط الخارجية",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/hono--middleware-third-party--index.mp4",
+      "poster": "/media/hono/middleware-third-party--index-poster.jpg",
+      "captions": "/media/hono/middleware-third-party--index.ar.vtt",
+      "duration": "2:42",
+      "bytes": 4170104,
+      "sha256": "141413611358952fc34a9437fab5954d1eb9f371541060be55a41a4f0060f95b",
+      "added": "2026-12-13"
+    },
     "/book/how-to-write-go-code/code-organization/index/": {
       "label": "الفيديو الأول · تنظيم الشيفرة",
       "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code--code-organization--index.mp4",
@@ -1815,8 +1825,88 @@
       "sha256": "508c3bf41eb514abfd37469d39f1c84725d3c027cb34eb80d25182d9a8b4f611",
       "added": "2026-12-13"
     },
+    "/book/use-the-index-luke/sql-where-clause-bind-parameters/index/": {
+      "label": "الفيديو الخامس عشر · الاستعلامات ذات المعاملات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-bind-parameters.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-bind-parameters--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-bind-parameters--index.ar.vtt",
+      "duration": "3:24",
+      "bytes": 5061502,
+      "sha256": "ba36b62aff4426329d1623bb82b4e5d370814f67dbc51774cd846cfb3d7467c7",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index/": {
+      "label": "الفيديو الثاني عشر · البحث غير الحسّاس لحالة الأحرف",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-functions-case-insensitive-search.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index.ar.vtt",
+      "duration": "2:49",
+      "bytes": 4364116,
+      "sha256": "171aabee422c789fdcec243d8fbf4c1c2e3e1bfe321e45cefa37f5fb97e98fda",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-functions-over-indexing/index/": {
+      "label": "الفيديو الرابع عشر · الإفراط في الفهرسة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-functions-over-indexing.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-functions-over-indexing--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-functions-over-indexing--index.ar.vtt",
+      "duration": "1:51",
+      "bytes": 2882188,
+      "sha256": "6f877b0d582c78d73d2b14bbc6341cdd394d11ab59c719ae85095f35dc2f17c0",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index/": {
+      "label": "الفيديو الثالث عشر · الدوال المعرّفة من المستخدم",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-functions-user-defined-functions.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-functions-user-defined-functions--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-functions-user-defined-functions--index.ar.vtt",
+      "duration": "1:54",
+      "bytes": 3000421,
+      "sha256": "d6322e6ec6bed3d64a0df23cdee8008d9614a70d26a2794c249d5f379f11de3a",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-functions/index/": {
+      "label": "الفيديو الحادي عشر · الدوال",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-functions.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-functions--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-functions--index.ar.vtt",
+      "duration": "2:00",
+      "bytes": 3099443,
+      "sha256": "014790ffee90a3f89e480437fbf3352f55157267cfb2a2f4e2a5621b47e19397",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index/": {
+      "label": "الفيديو السابع عشر · أكبر وأصغر و BETWEEN",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index.ar.vtt",
+      "duration": "2:41",
+      "bytes": 4107439,
+      "sha256": "d835b9cc16f4f3c7e332d0587596ddae9d693e06e3bc733b7b586941f8515b97",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning/index/": {
+      "label": "الفيديو الثامن عشر · فهرسة مرشّحات LIKE",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-like-performance-tuning.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index.ar.vtt",
+      "duration": "2:24",
+      "bytes": 3684116,
+      "sha256": "ff4a6df76516dcab6cfb71d141cbf5c84693dfbe6e0e11cb644a3c5a792f5fd8",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-searching-for-ranges/index/": {
+      "label": "الفيديو السادس عشر · البحث عن النطاقات",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges--index.ar.vtt",
+      "duration": "1:58",
+      "bytes": 3036500,
+      "sha256": "41eacf0586e251bb4585a725085802c53bc937095a8974acd2eced4522627d7d",
+      "added": "2026-12-13"
+    },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/": {
-      "label": "الفيديو السابع · المفاتيح المُسلسلة",
+      "label": "الفيديو التاسع · المفاتيح المُسلسلة",
       "src": "https://archive.org/download/arabic-cs-library-videos/utl--cc.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index.ar.vtt",
@@ -1826,7 +1916,7 @@
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/index/": {
-      "label": "الفيديو السادس · المفاتيح الأساسية",
+      "label": "الفيديو الثامن · المفاتيح الأساسية",
       "src": "https://archive.org/download/arabic-cs-library-videos/utl--pk.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index.ar.vtt",
@@ -1836,13 +1926,33 @@
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/": {
-      "label": "الفيديو الثامن · الفهارس البطيئة، الجزء الثاني",
+      "label": "الفيديو العاشر · الفهارس البطيئة، الجزء الثاني",
       "src": "https://archive.org/download/arabic-cs-library-videos/utl--si2.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.ar.vtt",
       "duration": "3:32",
       "bytes": 5848386,
       "sha256": "ab14549bc16abc919934f6088362af9f7318a3ad04720c5ba845991b4eda49d9",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-the-equals-operator/index/": {
+      "label": "الفيديو السابع · معامل التساوي",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-the-equals-operator.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator--index.ar.vtt",
+      "duration": "1:40",
+      "bytes": 2554048,
+      "sha256": "348966c28f49861ee14fd33bd7a87d814178ed40d793af26e661413d841361c7",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause/index/": {
+      "label": "الفيديو السادس · بند الشرط",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause--index.ar.vtt",
+      "duration": "2:33",
+      "bytes": 3861170,
+      "sha256": "7ee01acfe9849887517af1b56d7184596a7775830e13b8f7ad9ceaf22cd6ae9c",
       "added": "2026-12-13"
     },
     "/book/xv6/unix/index/": {
