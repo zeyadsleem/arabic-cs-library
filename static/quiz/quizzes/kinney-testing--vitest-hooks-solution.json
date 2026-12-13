@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«character = new Character('Ada»"
+    },
+    {
+      "id": "hooks-person-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ صنف يُستورد مع Character في شيفرة الحل؟",
+      "options": [
+        "Shape",
+        "Polygon",
+        "Person",
+        "PolygonTest"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الشيفرة «import { Character } from './character.js'; import { Person } from './person.js';»، ثم تنشئ Character داخل beforeEach."
     }
   ]
 }

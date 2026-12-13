@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«لاستخدام [JSDOM](https://www.npmjs.com/package/jsdom)، يمكنك ضبطها كـ**environment (بيئة)** لاختباراتك.»"
+    },
+    {
+      "id": "dom-library-section",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عنوان القسم الذي يشرح استخدام مكتبة DOM مع Vitest؟",
+      "options": [
+        "محاكاة الطلبات",
+        "مقدّمة في البدائل",
+        "قياس التغطية",
+        "استخدام مكتبة DOM مع Vitest"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "يخصّص الدرس قسمًا بعنوان «Using a DOM Library with Vitest (استخدام مكتبة DOM مع Vitest)»، لأنّ Node يفتقد ما يجده المتصفّح."
     }
   ]
 }

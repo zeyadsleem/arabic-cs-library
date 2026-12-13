@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«سنركّز على كتابة **pure functions (دوال خالصة)** لعمليات الحساب ونستخدم Vitest لكتابة **unit tests (اختبارات الوحدة)**»"
+    },
+    {
+      "id": "next-function",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ دالة كُتبت بالفعل ويبدأ العمل بعدها؟",
+      "options": [
+        "divide",
+        "add",
+        "multiply",
+        "subtract"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة «لقد كتبنا دالة add بالفعل. لذا سنبدأ من دالة subtract»، ثم تطلب تنفيذ بقية دوال الآلة الحاسبة."
     }
   ]
 }

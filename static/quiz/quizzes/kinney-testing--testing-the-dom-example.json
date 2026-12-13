@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«وعندما تنقر عليه يتغيّر إلى «Clicked!»"
+    },
+    {
+      "id": "button-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الملف الذي تعرضه الصفحة في هذا المثال؟",
+      "options": [
+        "examples/characters/src/person.js",
+        "examples/logjam/src/log.js",
+        "examples/element-factory/src/button.js",
+        "examples/counter/src/counter.js"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الصفحة تعليقًا بالمسار «// examples/element-factory/src/button.js»، ثم تعدّ اختبارًا أساسيًّا للنقر على الزر."
     }
   ]
 }

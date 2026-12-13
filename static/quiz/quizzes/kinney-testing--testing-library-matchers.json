@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«يمكننا توسيع التوابع التي يوفّرها `expect` بجلب `@testing-library/jest-dom/vitest`.»"
+    },
+    {
+      "id": "matchers-example-dir",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى أيّ مثال ينتقل الدرس بعد الحديث عن المُطابِقات؟",
+      "options": [
+        "examples/basic-math",
+        "examples/logjam",
+        "examples/characters",
+        "examples/accident-counter"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تقول الصفحة «لننتقل إلى examples/accident-counter»، بعد أن تبيّن أنّ Testing Library تضمّن مُطابِقات لعناصر DOM."
     }
   ]
 }

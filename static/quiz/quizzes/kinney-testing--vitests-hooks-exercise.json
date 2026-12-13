@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«expect(() => new Person('Grace')).toThrow»"
+    },
+    {
+      "id": "exercise-person-names",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ اسمين تُنشأ الشخصية في مثال Person؟",
+      "options": [
+        "Ada Lovelace",
+        "Grace Byron",
+        "Ada Hopper",
+        "Grace Hopper"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الشيفرة «person = new Person('Grace', 'Hopper')» داخل beforeEach، ثم تتحقق من أنّ fullName يساوي Grace Hopper."
     }
   ]
 }

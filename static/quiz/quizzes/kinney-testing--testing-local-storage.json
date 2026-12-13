@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«يمكنك العثور على هذا المثال في `examples/element-factory/src/secret-input.js`.»"
+    },
+    {
+      "id": "where-tests-run",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تعمل اختباراتنا عادةً بحسب الصفحة؟",
+      "options": [
+        "في بيئة سطح المكتب",
+        "في عامل خدمة",
+        "في المتصفّح مباشرة",
+        "في Node"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة أنّ اختباراتنا «عادةً تعمل اختباراتنا في Node»، وlocalStorage ليست في Node، ولهذا تحتاج ضبطًا خاصًّا."
     }
   ]
 }
