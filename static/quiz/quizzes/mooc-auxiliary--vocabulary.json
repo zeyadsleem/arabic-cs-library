@@ -1,0 +1,71 @@
+{
+  "id": "mooc/auxiliary/vocabulary",
+  "title": "Vocabulary (المفردات)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "ordering",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا تُرتَّب المفردات في هذه الصفحة؟",
+      "options": [
+        "بحسب الجزء الذي تظهر فيه",
+        "أبجديًّا بحسب المصطلح العربي",
+        "أبجديًّا بحسب المصطلح الإنجليزي",
+        "بحسب طول المصطلح"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "الصفحة تقول إنها «مرتّبة أبجدياً بحسب المصطلح الإنجليزي»."
+    },
+    {
+      "id": "dependency-injection",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المقابل الإنجليزي للمصطلح «حقن التبعيات»؟",
+      "options": [
+        "file handling",
+        "Boolean expression",
+        "conditional statement",
+        "dependency injection"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "جدول المصطلحات يضع «حقن التبعيات» مقابل «dependency injection»، وأول ظهوره الجزء 10."
+    },
+    {
+      "id": "first-appearance-column",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يسجّل عمود «أول ظهور»؟",
+      "options": [
+        "الجزء الأخير الذي يظهر فيه المصطلح",
+        "رقم الصفحة التي ورد فيها المصطلح",
+        "الجزء الذي يظهر فيه المصطلح أول مرة",
+        "عدد مرات ورود المصطلح في الدورة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "العمود الثالث في الجدول عنوانه «أول ظهور»، ومثاله «الجزء 1 · الجمل الشرطية» عند مصطلح condition."
+    },
+    {
+      "id": "terms-source",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "من أين أُخذت المفردات حسب الصفحة؟",
+      "options": [
+        "من مفردات الدورة نفسها",
+        "من ترجمات منشورة لدورات أخرى",
+        "من معجم خارجي عن البرمجة",
+        "من كتب مرجعية في علوم الحاسوب"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الصفحة تنصّ على أنها «مأخوذة من مفردات الدورة نفسها»، فلا مصطلح فيها من خارج الدورة."
+    }
+  ]
+}

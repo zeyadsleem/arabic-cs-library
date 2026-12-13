@@ -1,0 +1,55 @@
+{
+  "id": "mooc/part-10/index",
+  "title": "Part 10 (الجزء 10)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "exercises-count",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم تمرينًا يعدّها القسم؟",
+      "options": [
+        "13 تمرينًا",
+        "16 تمرينًا",
+        "14 تمرينًا",
+        "11 تمرينًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "قائمة «تمارين هذا القسم» تنتهي ببند «CourseRecords»، وبها 11 تمرينًا."
+    },
+    {
+      "id": "last-page",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صفحة تُذكر أخيرًا في قائمة صفحات القسم؟",
+      "options": [
+        "مُعدِّلات الوصول",
+        "تطوير تطبيق أكبر",
+        "تراكيب الأصناف",
+        "تقنيات البرمجة الكائنية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«Application Development (تطوير تطبيق أكبر)» هو آخر بند في قائمة صفحات القسم."
+    },
+    {
+      "id": "first-exercise",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي تمرين يُذكر أولًا في قائمة تمارين القسم؟",
+      "options": [
+        "حاسوب محمول",
+        "تاريخ بسيط",
+        "متحف الألعاب",
+        "لعبة الكلمات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«حاسوب محمول» هو أول بند في قائمة تمارين القسم."
+    }
+  ]
+}
