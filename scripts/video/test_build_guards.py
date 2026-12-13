@@ -88,26 +88,55 @@ class ClipPassStagesItsSource(unittest.TestCase):
         self.assertTrue(os.path.exists(os.path.join(self.work, "narration.wav")))
 
 
-class ClosingCardOnThePixels(unittest.TestCase):
-    """The gate must read the rendered card, not the spec field."""
+class EnglishLineOnTheCard(unittest.TestCase):
+    """Every card that draws the English title line: presence, then placement."""
 
-    def spec(self, title_en="State and sessions"):
-        return {"scenes": [{"id": "p09", "template": "closing",
+    def spec(self, template="closing", title_en="State and sessions"):
+        return {"scenes": [{"id": "p09", "template": template,
                             "title": "الحالة والجلسات", "title_en": title_en}]}
 
+    def probe(self, right, text="State and sessions", h1_right=1826, field="titleEn"):
+        return {"p09-A": {field: [{"text": text, "left": 98, "right": right}],
+                          "h1Box": {"left": 1204, "right": h1_right}}}
+
     def test_a_card_without_the_line_fails_even_though_the_spec_has_it(self):
-        found = qc.gate_closing_render(self.spec(), {"p09-A": {"titleEn": []}})
+        found = qc.gate_english_line(self.spec(), {"p09-A": {"titleEn": [], "h1Box": {}}})
         self.assertEqual(len(found), 1)
-        self.assertIn("no .title-en line", found[0])
+        self.assertIn("no English line at all", found[0])
 
     def test_a_probe_that_never_recorded_the_field_fails(self):
-        found = qc.gate_closing_render(self.spec(), {"p09-A": {}})
+        found = qc.gate_english_line(self.spec(), {"p09-A": {}})
         self.assertEqual(len(found), 1)
 
-    def test_a_card_with_the_line_passes(self):
-        probes = {"p09-A": {"titleEn": ["State and sessions"]}}
-        self.assertEqual(qc.gate_closing_render(self.spec(), probes), [])
+    def test_a_line_on_the_left_edge_fails_on_its_position(self):
+        found = qc.gate_english_line(self.spec(), self.probe(right=516))
+        self.assertEqual(len(found), 1)
+        self.assertIn("x=516", found[0])
+        self.assertIn("x=1826", found[0])
+
+    def test_a_line_flush_right_passes(self):
+        self.assertEqual(qc.gate_english_line(self.spec(), self.probe(right=1826)), [])
+
+    def test_a_few_pixels_short_of_the_title_still_passes(self):
+        self.assertEqual(qc.gate_english_line(self.spec(), self.probe(right=1800)), [])
+
+    def test_a_record_with_no_position_cannot_vouch_for_placement(self):
+        found = qc.gate_english_line(self.spec(), {"p09-A": {"titleEn": ["State and sessions"]}})
+        self.assertEqual(len(found), 1)
+        self.assertIn("placement was never checked", found[0])
+
+    def test_every_card_type_that_draws_the_line_is_checked(self):
+        for template in ("title", "section", "takeaway", "closing"):
+            with self.subTest(template=template):
+                found = qc.gate_english_line(self.spec(template), self.probe(right=516))
+                self.assertEqual(len(found), 1)
+                self.assertIn(template, found[0])
+
+    def test_the_title_card_draws_it_on_its_own_element(self):
+        probes = self.probe(right=1824, field="enLine")
+        self.assertEqual(qc.gate_english_line(self.spec("title"), probes), [])
 
     def test_the_comparison_ignores_whitespace(self):
-        probes = {"p09-A": {"titleEn": ["State  and   sessions "]}}
-        self.assertEqual(qc.gate_closing_render(self.spec(), probes), [])
+        self.assertEqual(
+            qc.gate_english_line(self.spec(), self.probe(right=1826, text="State  and   sessions ")),
+            [])

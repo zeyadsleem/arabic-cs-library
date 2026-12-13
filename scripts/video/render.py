@@ -23,7 +23,7 @@ STAGE = (1920, 1080)
 # older probe is rendered again instead of passing on a check it never ran.
 # 3: painted boxes and vertical clipping, after a card shipped with its code
 # block's background cut by the bottom edge while the probe reported nothing.
-PROBE_VERSION = 4
+PROBE_VERSION = 6
 
 PROBE_JS = r"""
 <script>
@@ -74,8 +74,24 @@ window.addEventListener('load', async () => {
   // pass while the template drops the line: that is how every closing card
   // shipped Arabic-only with the English sitting in its spec, so the probe
   // records what actually rendered.
-  const titleEn = [...document.querySelectorAll('.title-en')]
-    .map((el) => (el.textContent || '').trim());
+  const textBox = (el) => {
+    const r = document.createRange();
+    r.selectNodeContents(el);
+    const b = r.getBoundingClientRect();
+    return {left: Math.round(b.left), right: Math.round(b.right)};
+  };
+  const titleEn = [...document.querySelectorAll('.title-en')].map((el) => ({
+    text: (el.textContent || '').trim(), ...textBox(el),
+  }));
+  // The title card draws its English on a different element (.en), so the record
+  // covers both and a gate can ask any card the same question.
+  const enLine = [...document.querySelectorAll('.en')].map((el) => ({
+    text: (el.textContent || '').trim(), ...textBox(el),
+  }));
+  // Where the card's own title sits, so a line that is present but on the wrong
+  // edge can be measured instead of assumed.
+  const h1El = document.querySelector('h1');
+  const h1Box = h1El ? textBox(h1El) : null;
   const leaks = ((document.body.innerText || '').match(/&(gt|lt|amp|quot|#\d+);/g) || []).slice(0, 4);
   // A code block clips sideways as well as downwards: a line wider than its box
   // leaves the element's bottom edge well inside the frame, so a check that only
@@ -154,7 +170,7 @@ window.addEventListener('load', async () => {
       });
     }
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, painted, clippedY, titleEn }));
+  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, painted, clippedY, titleEn, enLine, h1Box }));
 });
 </script>
 """

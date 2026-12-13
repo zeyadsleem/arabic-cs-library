@@ -324,32 +324,54 @@ def gate_closing_bilingual(spec):
     return problems
 
 
-def gate_closing_render(spec, probes):
-    """The closing card must show its English line on the pixels, not in the spec.
+def gate_english_line(spec, probes):
+    """Every card that draws an English title line must draw it, flush right.
 
-    gate_closing_bilingual reads the spec, and a spec can carry title_en while the
-    template drops it: every closing card shipped Arabic-only that way, with the
-    English sitting in its spec and a spec-level gate would have passed all 102 of
-    them. So this one asks the rendered card what it drew, through the probe's own
-    record of the .title-en lines, and fails when the line the spec asks for is not
-    on the card.
+    Two failures this catches, both of which shipped:
+
+    - The field is in the spec and the template never draws it. Every closing card
+      read Arabic-only that way, and a gate that reads the spec passes all of them.
+    - The line is drawn on the wrong edge. `.title-en` is direction:ltr inside a
+      stretched flex column, so its text-align defaulted to the left while the
+      Arabic title, the byline and the url are flush right; the line read as
+      detached from the column it belongs to.
+
+    So the question is asked of the rendered card, through the probe's own record
+    of where each line's text sits and where the h1 sits. The title card draws its
+    English on `.en`, the others on `.title-en`, and both are checked the same way.
     """
     problems = []
     for scene in spec.get("scenes") or []:
-        if scene.get("template") != "closing":
-            continue
         wanted = " ".join(str(scene.get("title_en") or "").split())
         if not wanted:
             continue
         sid = scene.get("id", "?")
+        template = scene.get("template", "?")
         probe = probes.get(f"{sid}-A") or {}
-        drawn = [" ".join(str(line).split()) for line in (probe.get("titleEn") or [])]
-        if wanted in drawn:
+        lines = list(probe.get("titleEn") or []) + list(probe.get("enLine") or [])
+        drawn = [" ".join(str(line.get("text") if isinstance(line, dict) else line).split())
+                 for line in lines]
+        if wanted not in drawn:
+            problems.append(
+                f"{sid}: the {template} card should draw its English line {wanted!r} but "
+                f"the rendered card carries {drawn or 'no English line at all'}. The spec "
+                f"having the field is not the card showing it.")
             continue
-        problems.append(
-            f"{sid}: the closing card should draw its English line {wanted!r} but the "
-            f"rendered card carries {drawn or 'no .title-en line at all'}. The spec "
-            f"having the field is not the card showing it.")
+        line = lines[drawn.index(wanted)]
+        if not isinstance(line, dict) or "right" not in line:
+            problems.append(
+                f"{sid}: the probe on this card recorded no position for its English "
+                f"line, so its placement was never checked. Re-render the card.")
+            continue
+        h1 = probe.get("h1Box") or {}
+        if not h1.get("right"):
+            continue
+        if line["right"] < h1["right"] - 40:
+            problems.append(
+                f"{sid}: the {template} card draws {wanted!r} ending at x={line['right']} "
+                f"while the Arabic title ends at x={h1['right']}, so the English line sits "
+                f"on the wrong edge and reads as detached from the column it belongs to. "
+                f"Right-align it with the title.")
     return problems
 
 
