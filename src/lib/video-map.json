@@ -1094,6 +1094,16 @@
       "sha256": "77a2f77674e7a2425362be7f0a357e9614005e107cd4358706a7aba8ecd78a75",
       "added": "2026-12-13"
     },
+    "/book/mit-6100l/lecture-19/index/": {
+      "label": "الفيديو التاسع عشر · المحاضرة 19: الوراثة (Inheritance)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-19--index.mp4",
+      "poster": "/media/mit-6100l/lecture-19--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-19--index.ar.vtt",
+      "duration": "2:20",
+      "bytes": 4001121,
+      "sha256": "5ef0fac0b0d9c9fba2c87bf904c329658ab0544b48e07d8891b5727c625d919e",
+      "added": "2026-12-13"
+    },
     "/book/mooc/part-1/1-getting-started/": {
       "label": "الفيديو الأول · البدء",
       "src": "https://archive.org/download/arabic-cs-library-videos/mooc--part-1--1-getting-started.mp4",
@@ -1414,6 +1424,16 @@
       "sha256": "4b1033290e7cfdf015af92790d483249267c75294416f778a4bf93c3709f67b9",
       "added": "2026-12-13"
     },
+    "/book/ostep/cpu-sched-multi/index/": {
+      "label": "الفيديو العاشر · الجدولة على معالجات متعددة، متقدّم",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-multi--index.mp4",
+      "poster": "/media/ostep/cpu-sched-multi--index-poster.jpg",
+      "captions": "/media/ostep/cpu-sched-multi--index.ar.vtt",
+      "duration": "2:53",
+      "bytes": 4797215,
+      "sha256": "dcdbd0f3527b6555e8bb7c5be4adad71435cfde3a4ac1909231e7e818c83ddb1",
+      "added": "2026-12-13"
+    },
     "/book/ostep/cpu-sched/index/": {
       "label": "الفيديو السابع · الجدولة: مقدمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched--index.mp4",
@@ -1422,6 +1442,16 @@
       "duration": "3:21",
       "bytes": 5534236,
       "sha256": "132584f4e2a02e4e3d06b1717c74fa440dc55556e3526a3ea3096ee1c9273cca",
+      "added": "2026-12-13"
+    },
+    "/book/ostep/vm-intro/index/": {
+      "label": "الفيديو الثالث عشر · التجريد: فضاءات العناوين",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-intro--index.mp4",
+      "poster": "/media/ostep/vm-intro--index-poster.jpg",
+      "captions": "/media/ostep/vm-intro--index.ar.vtt",
+      "duration": "2:43",
+      "bytes": 4631083,
+      "sha256": "0e1cfdfaf110e7a7b63cb406282b1745ba34e75d8ec603483c5dc8d6be835b99",
       "added": "2026-12-13"
     },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
@@ -1653,6 +1683,16 @@
       "duration": "2:06",
       "bytes": 3324494,
       "sha256": "508c3bf41eb514abfd37469d39f1c84725d3c027cb34eb80d25182d9a8b4f611",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/": {
+      "label": "الفيديو السابع · المفاتيح المُسلسلة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--cc.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index.ar.vtt",
+      "duration": "2:47",
+      "bytes": 4572813,
+      "sha256": "05556455b083a636a999bc3338340abaea554637a20e7f7bff1b55690ff161a6",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/index/": {
