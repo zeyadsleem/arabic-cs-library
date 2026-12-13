@@ -975,7 +975,7 @@
     },
     "/book/kinney/tailwind/index/": {
       "label": "الفيديو الثالث عشر · Tailwind CSS",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--tailwind--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--tailwind--index.mp4",
       "poster": "/media/kinney/tailwind--index-poster.jpg",
       "captions": "/media/kinney/tailwind--index.ar.vtt",
       "duration": "2:29",
@@ -985,7 +985,7 @@
     },
     "/book/kinney/testing/index/": {
       "label": "الفيديو الرابع عشر · مدخل إلى الاختبارات",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--testing--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--testing--index.mp4",
       "poster": "/media/kinney/testing--index-poster.jpg",
       "captions": "/media/kinney/testing--index.ar.vtt",
       "duration": "2:43",
@@ -995,7 +995,7 @@
     },
     "/book/kinney/visual-studio-code/index/": {
       "label": "الفيديو الخامس عشر · Visual Studio Code",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/kinney--visual-studio-code--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--visual-studio-code--index.mp4",
       "poster": "/media/kinney/visual-studio-code--index-poster.jpg",
       "captions": "/media/kinney/visual-studio-code--index.ar.vtt",
       "duration": "2:32",
