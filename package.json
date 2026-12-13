@@ -42,7 +42,8 @@
     "build:go-tasker": "node scripts/build-go-tasker.mjs",
     "check:go-tasker": "node scripts/check-go-tasker.mjs",
     "import:go-tasker": "node scripts/import-go-tasker.mjs",
-    "check:titles": "node scripts/check-duplicate-titles.mjs"
+    "check:titles": "node scripts/check-duplicate-titles.mjs",
+    "check:assets": "node scripts/check-release-assets.mjs --allow-absent"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
