@@ -117,36 +117,38 @@ class CodeCardDwell(unittest.TestCase):
         self.assertEqual(qc.gate_code_dwell(spec, [4.0]), [])
 
 
-class CodeCardDwellCap(unittest.TestCase):
-    """The dwell floor yields to the dead-air gate, and says so."""
+class CodeCardDwellFix(unittest.TestCase):
+    """The floor is fixed, so padding can reach it; a clip too short cannot."""
 
-    def gate(self, dur, clip):
+    def gate(self, dur, clip, narration=None):
         from scripts.video import qc
-        spec = {"scenes": [{"id": "p01", "code": "print(1)"}]}
+        scene = {"id": "p01", "code": "print(1)"}
+        if narration:
+            scene["narration"] = narration
         notes = []
-        found = qc.gate_code_dwell(spec, [dur], {"p01": clip}, notes)
+        found = qc.gate_code_dwell({"scenes": [scene]}, [dur], {"p01": clip}, notes)
         return found, notes
 
-    def test_an_unpadded_short_card_still_fails(self):
+    def test_a_short_card_asks_for_narration_not_padding(self):
+        # 11.56s plus the 3s the dead-air gate allows is 14.56s, still short
         found, notes = self.gate(11.56, 11.56)
         self.assertEqual(len(found), 1)
-        self.assertIn("was not padded", found[0])
+        self.assertIn("more narration", found[0])
+        self.assertIn("only reaches 14.56s", found[0])
         self.assertEqual(notes, [])
 
-    def test_a_card_at_the_cap_passes_with_a_note(self):
-        # an 11.56s clip can reach 14.56s of card before the audio gate objects
-        found, notes = self.gate(14.0, 11.56)
-        self.assertEqual(found, [])
-        self.assertEqual(len(notes), 1)
-        self.assertIn("14.00s", notes[0])
-        self.assertIn("14.56s", notes[0])
+    def test_a_card_whose_clip_can_be_padded_is_told_to_pad(self):
+        # 13.0s plus 3s reaches 16s, so the pad is the fix here
+        found, _ = self.gate(13.6, 13.0)
+        self.assertEqual(len(found), 1)
+        self.assertIn("Pad up to 3s of silence into the clip's tail", found[0])
+
+    def test_the_word_estimate_uses_the_scenes_own_rate(self):
+        # 25 words in 10s is 2.5 words a second, so 5s short is about 13 words
+        found, _ = self.gate(10.0, 10.0, " ".join(["كلمة"] * 25))
+        self.assertIn("more words", found[0])
+        self.assertIn("2.5 words a second", found[0])
 
     def test_a_card_that_reaches_the_floor_passes_silently(self):
         found, notes = self.gate(15.0, 13.0)
         self.assertEqual((found, notes), ([], []))
-
-    def test_a_padded_card_still_under_its_cap_fails(self):
-        # a 13.0s clip allows 15.0s, so 13.6s means padding was left unused
-        found, notes = self.gate(13.6, 13.0)
-        self.assertEqual(len(found), 1)
-        self.assertIn("15.00s", found[0])

@@ -415,58 +415,58 @@ def gate_provenance(spec):
 
 
 CODE_DWELL = 15.0
-# The dead-air gate refuses a silence span over SILENCE_MAX, so a card whose clip
-# is short cannot be padded all the way to the dwell floor. A card that reaches
-# what its clip allows passes with a note; this is the room left for the lead and
-# tail bookkeeping when deciding whether it got there.
-DWELL_SLACK = 0.6
+# What the build gives a card: LEAD of silence before the first scene, TAIL after
+# the last, and nothing in between. A short card is lengthened by writing silence
+# into the clip itself, which is why the floor below is fixed and not a function
+# of the clip: a cap that moved with the clip could never be reached by padding
+# it, since padding raises both sides of the comparison by the same amount.
+LEAD = 0.45
+TAIL = 1.10
 
 
 def gate_code_dwell(spec, durations, clip_durations=None, notes=None):
     """A card carrying code has to stay up long enough to read it.
 
-    A scene's length is its clip plus the lead and tail, never the spec's
-    `duration`, which is a staging estimate the timeline ignores. A card whose
-    narration runs 12.7s is therefore on screen for 12.7s however long the spec
-    claims, and a reader still working through the code sees it cut away.
+    A scene's length is its clip plus the lead on the first scene or the tail on
+    the last, never the spec's `duration`, which is a staging estimate the
+    timeline ignores. A card whose narration runs 12.7s is therefore on screen
+    for 12.7s however long the spec claims.
 
-    The floor is fifteen seconds, but it yields to the dead-air gate. Padding the
-    tail is silence, and gate_audio refuses any silence span over SILENCE_MAX, so
-    a card whose clip is 11.6s can reach at most 14.6s without failing the audio
-    gate. Reaching that cap passes with a note; falling short of it means nobody
-    padded the card, and that still fails. The dead-air gate protects a reader
-    from a stalled track, the floor is a reading-time heuristic, and where they
-    conflict the floor gives way.
+    The floor is fifteen seconds and it does not move. Silence written into the
+    clip's tail is the documented way to reach it, and gate_audio caps any one
+    silence span at SILENCE_MAX, so a clip of 12s or more can reach the floor
+    that way. Below that the pad cannot get there and the scene needs more
+    narration; the gate says which of the two it is asking for.
     """
     problems = []
-    for scene, dur in zip(spec.get("scenes") or [], durations):
+    scenes = spec.get("scenes") or []
+    for scene, dur in zip(scenes, durations):
         if not (scene.get("code") or "").strip():
             continue
         sid = scene.get("id", "?")
         if dur + 1e-6 >= CODE_DWELL:
             continue
+        deficit = CODE_DWELL - dur
         clip = (clip_durations or {}).get(scene.get("id"))
-        if clip is None:
-            problems.append(
-                f"{sid}: a code card is on screen for {dur:.2f}s, under the "
-                f"{CODE_DWELL:.0f}s floor. The scene runs for its clip plus the "
-                f"lead and tail, so pad the clip's tail with silence; the "
-                f"narration stays as it is.")
-            continue
-        cap = min(CODE_DWELL, clip + SILENCE_MAX)
-        if dur + 1e-6 >= cap - DWELL_SLACK:
-            if notes is not None:
-                notes.append(
-                    f"{sid}: a code card runs {dur:.2f}s, under the "
-                    f"{CODE_DWELL:.0f}s floor, and that is as far as it can go: its "
-                    f"clip is {clip:.2f}s and the dead-air gate allows {SILENCE_MAX:.0f}s "
-                    f"of padding, so the cap is {cap:.2f}s. Passes with the note.")
-            continue
+        if clip is not None and clip + SILENCE_MAX < CODE_DWELL:
+            more = f" It needs about {deficit:.1f}s more narration"
+            words = (scene.get("narration") or "").split()
+            if clip and words:
+                rate = len(words) / clip
+                if rate > 0:
+                    more += (f", roughly {int(deficit * rate) + 1} more words at this "
+                             f"scene's own {rate:.1f} words a second")
+            more += ("; the narration is the only lever at this length, because even "
+                     f"{SILENCE_MAX:.0f}s of padding only reaches {clip + SILENCE_MAX:.2f}s.")
+        else:
+            more = (f" Pad up to {SILENCE_MAX:.0f}s of silence into the clip's tail, which "
+                    f"is the dead-air gate's limit, to reach {CODE_DWELL:.0f}s; the "
+                    "narration itself is not slowed down or cut.")
         problems.append(
             f"{sid}: a code card is on screen for {dur:.2f}s, under the "
-            f"{CODE_DWELL:.0f}s floor and short of the {cap:.2f}s its {clip:.2f}s clip "
-            f"allows, so it was not padded. Pad the clip's tail with silence; the "
-            f"narration stays as it is.")
+            f"{CODE_DWELL:.0f}s floor. A card's length is its narration clip plus "
+            f"{LEAD:.2f}s of lead on the first scene or {TAIL:.2f}s of tail on the last."
+            + more)
     return problems
 
 

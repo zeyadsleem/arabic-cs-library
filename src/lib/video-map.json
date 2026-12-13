@@ -303,6 +303,16 @@
       "sha256": "be646c66a819ff0ec3214b0a66e3e3870455157927119542e51b711ec694d0bc",
       "added": "2026-12-12"
     },
+    "/book/database-foundations/sql-limit/index/": {
+      "label": "الفيديو الثاني عشر · بند LIMIT",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-limit--index.mp4",
+      "poster": "/media/database-foundations/sql-limit--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-limit--index.ar.vtt",
+      "duration": "2:31",
+      "bytes": 3779573,
+      "sha256": "7e53fb78e09bbd1764847d3afbd249f6d3990b65acc31e4291ff5169d4d54237",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-orderby/index/": {
       "label": "الفيديو الحادي عشر · بند ORDER BY بالتفصيل",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-orderby--index.mp4",
@@ -331,6 +341,16 @@
       "duration": "3:38",
       "bytes": 5522207,
       "sha256": "499101df01eaf3fb15880e6a20b36679878f3e1f30e88d37d89233e4d06a0bd7",
+      "added": "2026-12-13"
+    },
+    "/book/database-foundations/sql-where/index/": {
+      "label": "الفيديو التاسع · بند WHERE بالتفصيل",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-where--index.mp4",
+      "poster": "/media/database-foundations/sql-where--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-where--index.ar.vtt",
+      "duration": "3:31",
+      "bytes": 5181969,
+      "sha256": "437f2902769932949eda8a37389c1922d6b9b6fed3765945f4bbc73f5c184aa7",
       "added": "2026-12-13"
     },
     "/book/db-design/chapter-1/index/": {
@@ -663,6 +683,16 @@
       "sha256": "56729b6e5bfd293257268f1339ff0d1f3b34ba039b1c82d87c11266bb7d2f1f9",
       "added": "2026-12-12"
     },
+    "/book/kinney/figma/index/": {
+      "label": "الفيديو الخامس · Figma للمطوّرين",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--figma--index.mp4",
+      "poster": "/media/kinney/figma--index-poster.jpg",
+      "captions": "/media/kinney/figma--index.ar.vtt",
+      "duration": "2:32",
+      "bytes": 3669888,
+      "sha256": "709ce5b6eddaed66159f63ed2169355821b6695ed1bc8923445339992e3a9421",
+      "added": "2026-12-13"
+    },
     "/book/kinney/full-stack-typescript/index/": {
       "label": "الفيديو السادس · TypeScript للويب الكامل",
       "src": "https://archive.org/download/arabic-cs-library-videos/kinney--full-stack-typescript--index.mp4",
@@ -671,6 +701,16 @@
       "duration": "2:22",
       "bytes": 3646897,
       "sha256": "69da44e8807d9da22df498c5d8c9e04f150af5b25f09f00630a54cb013c86367",
+      "added": "2026-12-13"
+    },
+    "/book/kinney/openclaw/index/": {
+      "label": "الفيديو السابع · مساعدك الشخصي على جهازك",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--openclaw--index.mp4",
+      "poster": "/media/kinney/openclaw--index-poster.jpg",
+      "captions": "/media/kinney/openclaw--index.ar.vtt",
+      "duration": "2:01",
+      "bytes": 3257172,
+      "sha256": "3d4892eb3349e285ee9a531987db60158be40c0dc1d7642bafa2e7e3159020cf",
       "added": "2026-12-13"
     },
     "/book/learn-ocaml/working-environment/index/": {
@@ -1014,6 +1054,36 @@
       "sha256": "294205b1ec452a2179c056e32afb98313b854b81bd7b8001e24f598b22dac5dd",
       "added": "2026-12-13"
     },
+    "/book/mit-6100l/lecture-16/index/": {
+      "label": "الفيديو السادس عشر · المحاضرة 16: الاستدعاء الذاتي على غير الأعداد",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-16--index.mp4",
+      "poster": "/media/mit-6100l/lecture-16--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-16--index.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3851840,
+      "sha256": "69528b0b77a1092a8267e9c6fcfc9c215599e1e6f27cfc2059182258376c52db",
+      "added": "2026-12-13"
+    },
+    "/book/mit-6100l/lecture-17/index/": {
+      "label": "الفيديو السابع عشر · المحاضرة 17: الأصناف في بايثون",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-17--index.mp4",
+      "poster": "/media/mit-6100l/lecture-17--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-17--index.ar.vtt",
+      "duration": "2:01",
+      "bytes": 3479279,
+      "sha256": "25e81d4bfe53cccb9020e7fa69635298df560ab8971bcc52c08593a36fd0f2e7",
+      "added": "2026-12-13"
+    },
+    "/book/mit-6100l/lecture-18/index/": {
+      "label": "الفيديو الثامن عشر · المحاضرة 18: المزيد من طرائق الأصناف في بايثون",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-18--index.mp4",
+      "poster": "/media/mit-6100l/lecture-18--index-poster.jpg",
+      "captions": "/media/mit-6100l/lecture-18--index.ar.vtt",
+      "duration": "2:14",
+      "bytes": 3974056,
+      "sha256": "77a2f77674e7a2425362be7f0a357e9614005e107cd4358706a7aba8ecd78a75",
+      "added": "2026-12-13"
+    },
     "/book/mooc/part-1/1-getting-started/": {
       "label": "الفيديو الأول · البدء",
       "src": "https://archive.org/download/arabic-cs-library-videos/mooc--part-1--1-getting-started.mp4",
@@ -1314,6 +1384,26 @@
       "sha256": "20cdb9a722845a9c09d1b99b7e23ab42f79544d039b044a6543df97b49c61487",
       "added": "2026-12-13"
     },
+    "/book/ostep/cpu-sched-lottery/index/": {
+      "label": "الفيديو التاسع · الجدولة: الحصة التناسبية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-lottery--index.mp4",
+      "poster": "/media/ostep/cpu-sched-lottery--index-poster.jpg",
+      "captions": "/media/ostep/cpu-sched-lottery--index.ar.vtt",
+      "duration": "2:50",
+      "bytes": 4706955,
+      "sha256": "23cf92d98282ea4fd2b37c9dada9d49b34bb42171308b12e6d6ea36b3254f5b5",
+      "added": "2026-12-13"
+    },
+    "/book/ostep/cpu-sched-mlfq/index/": {
+      "label": "الفيديو الثامن · قائمة الانتظار متعددة المستويات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-mlfq--index.mp4",
+      "poster": "/media/ostep/cpu-sched-mlfq--index-poster.jpg",
+      "captions": "/media/ostep/cpu-sched-mlfq--index.ar.vtt",
+      "duration": "3:16",
+      "bytes": 5357897,
+      "sha256": "4b1033290e7cfdf015af92790d483249267c75294416f778a4bf93c3709f67b9",
+      "added": "2026-12-13"
+    },
     "/book/ostep/cpu-sched/index/": {
       "label": "الفيديو السابع · الجدولة: مقدمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched--index.mp4",
@@ -1505,8 +1595,38 @@
       "sha256": "da7bb1d9eacf99fdb7306cb01d6c91f72254da55bb5f43a3382a7730549c07e1",
       "added": "2026-12-12"
     },
+    "/book/use-the-index-luke/sql-anatomy-slow-indexes/index/": {
+      "label": "الفيديو الخامس · الفهارس البطيئة، الجزء الأول",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--slow.mp4",
+      "poster": "/media/use-the-index-luke/sql-anatomy-slow-indexes--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-anatomy-slow-indexes--index.ar.vtt",
+      "duration": "2:24",
+      "bytes": 3615009,
+      "sha256": "ac391e5a4ed1459b21fe249c98d350c521cec562a71f9858f736325b12a11b2f",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/": {
+      "label": "الفيديو الثالث · العقد الورقية للفهرس",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--leaf.mp4",
+      "poster": "/media/use-the-index-luke/sql-anatomy-the-leaf-nodes--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-anatomy-the-leaf-nodes--index.ar.vtt",
+      "duration": "2:34",
+      "bytes": 3881908,
+      "sha256": "2aac3ff78e6700720c95bfdde5938217125c73cca24349d2672b17273c443263",
+      "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-anatomy-the-tree/index/": {
+      "label": "الفيديو الرابع · شجرة البحث (B-Tree) تجعل الفهرس سريعًا",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--tree.mp4",
+      "poster": "/media/use-the-index-luke/sql-anatomy-the-tree--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-anatomy-the-tree--index.ar.vtt",
+      "duration": "2:37",
+      "bytes": 3905106,
+      "sha256": "80d4a6aefd045ff1453daa3fe7d6a2da95284a110b1aadfbb0175873d9c66c58",
+      "added": "2026-12-13"
+    },
     "/book/use-the-index-luke/sql-anatomy/index/": {
-      "label": "الفيديو الأول · تشريح فهرس SQL",
+      "label": "الفيديو الثاني · تشريح فهرس SQL",
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-anatomy--index.mp4",
       "poster": "/media/use-the-index-luke/sql-anatomy--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-anatomy--index.ar.vtt",
@@ -1514,6 +1634,16 @@
       "bytes": 5176587,
       "added": "2026-12-12",
       "sha256": "96920765cc118e48e01083a07aa56e42d934dd1778dd28a0f79c7b5e326473c5"
+    },
+    "/book/use-the-index-luke/sql-preface/index/": {
+      "label": "الفيديو الأول · المطوّرون بحاجة إلى الفهرسة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--pref.mp4",
+      "poster": "/media/use-the-index-luke/sql-preface--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-preface--index.ar.vtt",
+      "duration": "2:06",
+      "bytes": 3324494,
+      "sha256": "508c3bf41eb514abfd37469d39f1c84725d3c027cb34eb80d25182d9a8b4f611",
+      "added": "2026-12-13"
     },
     "/book/xv6/unix/index/": {
       "label": "الفيديو الأول · واجهات نظام التشغيل",

@@ -182,15 +182,14 @@ clip's tail with silence; the narration is not slowed down or cut. The media gat
 reports a code card under that floor, and items-only cards follow their narration.
 
 That floor yields to the dead-air gate, and the gate says so rather than leaving it
-to whoever reads this. Padding the tail is silence, and `gate_audio` refuses any
-silence span over 3s, so a card whose clip is 11.56s can reach at most 14.56s
-without failing the audio check. A card that reaches what its clip allows passes,
-with a note in `clearance_notes` recording the measured dwell and the cap; a card
-that is short of its own cap was not padded, and that still fails. The principle:
-the dead-air gate protects a reader from a stalled track, the dwell floor is a
-reading-time heuristic, and where the two conflict the floor gives way. The first
-row to exercise it was pgexercises date, whose code cards land at 14.0s and 14.8s
-because their clips are 11.56s and 11.8s.
+to whoever reads this. The floor itself is fixed, and that is what makes the pad
+work at all: `gate_audio` refuses any one silence span over 3s, so a clip of 12s
+or more reaches fifteen with a pad and a shorter clip cannot. Below 12s the gate
+asks for more narration instead, with an estimate in words taken from that scene's
+own speaking rate. Until 2026-12-13 the cap was `min(15, clip + 3)`, which no pad
+could ever satisfy, because every second of padding raised the cap by a second too
+and the card stayed 2.4s short however it was padded. Do not reintroduce a cap
+that depends on the clip: it makes the gate's own advice impossible to follow.
 
 Each exists because a real defect got through once: a narration track at half
 length, a poster gate reading a statistic this ffmpeg does not emit, a title that
