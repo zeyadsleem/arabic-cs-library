@@ -1,0 +1,71 @@
+{
+  "id": "ahastack/other-resources/index",
+  "title": "Other resources (مصادر أخرى)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "complete-not-excerpts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تصف المقدّمة الأمثلة في هذه الصفحة؟",
+      "options": [
+        "أمثلة تحتاج إعدادًا معقّدًا",
+        "مقتطفات قصيرة من تطبيقات كبيرة",
+        "أمثلة لا تُنشر شيفرتها",
+        "أمثلة كاملة بالحزمة لا مقتطفات منها"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "المقدّمة تنصّ على أنّ «هذه أمثلة كاملة بالحزمة، لا مقتطفات منها»، وكل واحدة تطبيق صغير تقرأ شيفرته أو تشاهده يُبنى خطوة خطوة."
+    },
+    {
+      "id": "trellix-stack",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأي تقنيات بُني example-trellix؟",
+      "options": [
+        "Alpine و htmx و hyperscript",
+        "Astro و Alpine و htmx",
+        "Astro و htmx و hyperscript",
+        "Astro و Alpine و hyperscript"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«نسخة جزئية من لوحة Trello مبنية بـ Astro و Alpine و htmx»، وهي تركيبة تختلف عن تركيبة todomvc في البند التالي."
+    },
+    {
+      "id": "todomvc-hyperscript",
+      "type": "multiple-choice",
+      "difficulty": 3,
+      "prompt": "أي تقنية ترد مع todomvc-astro-htmx ولا ترد مع example-trellix؟",
+      "options": [
+        "Alpine",
+        "hyperscript",
+        "Astro",
+        "htmx"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«تطبيق TodoMVC مبنيّ بـ Astro و htmx و hyperscript»: الثلاثة الأولى يشترك فيها المثالان، وhyperscript ينفرد به todomvc."
+    },
+    {
+      "id": "wordle-source",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا ينشر Jack Herrington في المثال الأول؟",
+      "options": [
+        "نسخة جزئية من اللوحة",
+        "شيفرة اللعبة كاملة كما بناها",
+        "اختبارات أداء اللعبة",
+        "شرحًا مكتوبًا بلا شيفرة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«يبني Jack Herrington لعبة Wordle بالحزمة، وينشر شيفرتها كاملة» في فيديو المثال الأول."
+    }
+  ]
+}

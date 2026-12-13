@@ -1,0 +1,71 @@
+{
+  "id": "hono/guides/examples",
+  "title": "Examples (أمثلة)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "third-party-membership",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي مثال يرد في قسم «البرمجيات الوسيطة من أطراف ثالثة»؟",
+      "options": [
+        "Prisma على Cloudflare",
+        "Better Auth على Cloudflare",
+        "كائنات Cloudflare الدائمة",
+        "InferDI (حقن التبعيات)"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "قسم «3rd-party middleware (البرمجيات الوسيطة من أطراف ثالثة)» يضمّ «InferDI (حقن التبعيات)»، وأمثلة مثل Better Auth وStripe في قسم التكاملات."
+    },
+    {
+      "id": "applications-count",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم مثالًا يضمّه قسم التطبيقات؟",
+      "options": [
+        "9 أمثلة",
+        "6 أمثلة",
+        "5 أمثلة",
+        "7 أمثلة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "قسم «Applications (التطبيقات)» يبدأ بـ«واجهة برمجة تطبيقات ويب» وينتهي بـ«CBOR»، وفيه سبعة أمثلة."
+    },
+    {
+      "id": "inferdi-gloss",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بماذا يُعرَّف InferDI بين قوسين في القائمة؟",
+      "options": [
+        "مولّد توثيق",
+        "الاختبار",
+        "الرصد",
+        "حقن التبعيات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«InferDI (حقن التبعيات)» هو البند الذي يحمل هذا التفسير، مقابل «الرصد» عند Apitally و«مولّد توثيق Hono» في القائمة نفسها."
+    },
+    {
+      "id": "repository-relation",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يقول القسم الأخير عن علاقة الأمثلة بالمستودع؟",
+      "options": [
+        "المستودع للأمثلة غير المنشورة",
+        "كل مثال موجود في المستودع أيضًا",
+        "المستودع نسخة من التوثيق",
+        "المستودع للبرمجيات الوسيطة وحدها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«كل مثال موجود في المستودع أيضًا» مع رابط «أمثلة Hono» إلى مستودع honojs."
+    }
+  ]
+}
