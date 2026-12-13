@@ -1,0 +1,222 @@
+{
+ "id": "backend-first-principles/security",
+ "book": "backend-first-principles",
+ "title": "Security as a way of thinking, not a checklist (أمن الخلفية)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty · Security (الفصل العشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/security--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-security-p01",
+   "eyebrow": "الفصل العشرون · الأمن",
+   "eyebrow_en": "Chapter twenty · Security",
+   "title": "أمن الخلفية",
+   "title_en": "Security as a way of thinking, not a checklist",
+   "title_px": 104,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "سؤال واحد يتكرّر: أين انكسر الافتراض؟",
+   "stats": [
+    {
+     "value": "20",
+     "label": "ثغرة في قائمة لا تحميك"
+    },
+    {
+     "value": "1",
+     "label": "سؤال يتكرّر دائمًا"
+    },
+    {
+     "value": "4",
+     "label": "طبقات يمسّها الأمن"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "قائمة من عشرين ثغرة لا تحمي شيفرة الغد، لأن الثغرات تُولد مع كل مكتبة وكل إصدار. ولهذا يبدأ المؤلف بسؤال واحد يتكرّر: أين انكسر الافتراض؟"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-p02",
+   "kicker": "لماذا لا تكفي القائمة",
+   "kicker_en": "Why the list fails",
+   "title": "قائمة اليوم لا تحمي الغد",
+   "title_en": "Today's list, tomorrow's code",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "قائمة من عشرين ثغرة تُحفظ ثم تُنسى",
+    "والثغرات تُولد مع كل مكتبة وكل إصدار",
+    "والمستغلّ غالبًا افتراض في رأس المطوّر"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "يمكن أن تعطيك مقالة قائمة من عشرين ثغرة فتحفظها وتظنّ أنك انتهيت. لكن المستغلّ في معظم التطبيقات لم يكن خطأً في الأدوات، بل افتراضًا في رأس المطوّر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-p03",
+   "kicker": "الافتراضات",
+   "kicker_en": "The assumptions",
+   "title": "ثلاثة افتراضات تُستغلّ كلها",
+   "title_en": "Three assumptions, all exploited",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "المستخدم سيملأ النموذج كما ينبغي",
+    "لن يعدّل أحد الطلب قبل وصوله",
+    "ولن يفتح أحد أدوات المتصفّح"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "ثلاثة افتراضات تُستغلّ كلها: أن المستخدم سيملأ النموذج كما ينبغي. وأن أحدًا لن يعدّل الطلب قبل وصوله، ولن يفتح أدوات المتصفّح."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-p04",
+   "kicker": "أين يبدأ المهاجم",
+   "kicker_en": "Where the attacker starts",
+   "title": "من الجهة الأخرى من افتراضك",
+   "title_en": "The other side of your assumption",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "يُرسل ما لم تتوقّعه",
+    "ويعدّل ما ظننت أنه محمي",
+    "ويطلب ما ليس له"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "المهاجم لا يفعل شيئًا آخر سوى الوقوف على الجهة الأخرى من افتراضك. يُرسل ما لم تتوقّعه، ويعدّل ما ظننت أنه محمي، ويطلب ما ليس له."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-p05",
+   "kicker": "عادة لا قواعد",
+   "kicker_en": "A habit, not rules",
+   "title": "ماذا لو جاء هذا من عدوّ؟",
+   "title_en": "What if an enemy sent this?",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "اسأل عند كل سطر: ماذا لو جاء هذا من عدوّ؟",
+    "العادة تبقى معك في أي لغة وأي إطار",
+    "والقواعد تُنسى مع أول إصدار جديد"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "ما تحتاجه ليس قواعد تُحفظ، بل عادة ذهنية: أن تسأل عند كل سطر ماذا لو جاء هذا من عدوّ. وهذه العادة تبقى معك في أي لغة وأي إطار عمل."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-p06",
+   "kicker": "نطاق الحديث",
+   "kicker_en": "The scope",
+   "title": "طبقات كثيرة",
+   "title_en": "Many layers",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "ما يجري داخل المتصفّح",
+    "وما يجري على الشبكة من تشفير وبروتوكولات",
+    "وما يجري في العملية على الخادم",
+    "وما يفعله كودك بمدخلات لا تثق بها"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الأمن يشمل طبقات كثيرة: ما يجري داخل المتصفّح، وما يجري على الشبكة، وما يجري في العملية على الخادم. وما يفعله كودك بمدخلات لا تثق بها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-p07",
+   "kicker": "ما يتركه الفيديو",
+   "kicker_en": "What it leaves out",
+   "title": "ما يقع على عاتقك",
+   "title_en": "What falls on you",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "يترك إعدادات الشبكة والبنية",
+    "ويركّز على الشيفرة والمدخلات",
+    "والهوية والصلاحيات"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "يترك الفيديو ما هو خارج نطاق الخلفية من إعدادات الشبكة والبنية. ويركّز على ما يقع على عاتقك: الشيفرة، والمدخلات، والهوية، والصلاحيات."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-security-p08",
+   "kicker": "ما تخرج به",
+   "kicker_en": "What you leave with",
+   "title": "ثلاث عادات",
+   "title_en": "Three habits",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "تشكّ في المدخل",
+    "وتحصر الصلاحية في أضيق نطاق",
+    "ولا تفترض أن ما في الطلب صحيح لأنه وصل"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "لا تخرج بحفظ أسماء الثغرات، بل بعقلية: تشكّ في المدخل، وتحصر الصلاحية في أضيق نطاق. ولا تفترض أن ما في الطلب صحيح لأنه وصل."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-security-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "العقلية قبل القائمة",
+   "title_en": "Mindset before list",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الثغرات تتغيّر والسؤال يبقى واحدًا",
+    "وكل درس بعده قرار تفهمه",
+    "لا وصفة تنسخها"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الثغرات تتغيّر والسؤال يبقى واحدًا، وبه تصير بقية الدروس قرارات تفهمها لا وصفات تنسخها."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-security-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "When input becomes code: injection",
+   "title": "حين يصير المدخل شيفرة",
+   "title_px": 84,
+   "byline": "القسم التالي: الحقن، حين يصير المدخل شيفرة",
+   "url": "/book/backend-first-principles/security/injection/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نبدأ بأشهرها: الحقن، حين يتحوّل المدخل إلى شيفرة تُنفّذ."
+  }
+ ]
+}
