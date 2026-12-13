@@ -318,6 +318,24 @@ export function dropRepeatedLeadingTitle(html, title) {
   return anchors + html.slice(match[0].length).replace(/^\s+/, '');
 }
 
+/** Some pages open with an <h1> of their own that does not repeat the title
+ * word for word, yet still prints a second h1 under the title the reader puts
+ * above the body: the sheet's own <h1> is the page's one top-level heading, and
+ * this one arrives as a peer of it. Drop that opening heading and keep the id a
+ * `{#label}` in the source put on it as an anchor, so prose links and the table
+ * of contents still resolve. Everything below keeps its level, so the outline
+ * the reader sees is unchanged apart from the missing duplicate.
+ * @param {string} html @returns {string}
+ */
+export function dropLeadingHeading(html) {
+  const match = html.match(/^\s*<h1[^>]*>([\s\S]*?)<\/h1>/);
+  if (!match) return html;
+  const anchors = [...match[0].matchAll(/\sid="([^"]+)"/g)]
+    .map(([, id]) => `<span class="content-anchor" id="${id}"></span>`)
+    .join('');
+  return anchors + html.slice(match[0].length).replace(/^\s+/, '');
+}
+
 /** Some imported pages kept a second frontmatter block at the top of the body
  * (`---\ntitle: ...\ntitleTemplate: ':title'\n---`). gray-matter strips only the
  * first, so the second reached markdown-it, where the closing `---` made a setext
