@@ -6,7 +6,7 @@ import MarkdownIt from 'markdown-it';
 import footnotes from 'markdown-it-footnote';
 import hljs from 'highlight.js';
 import { installContentMath } from './lib/content-math.mjs';
-import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, demoteBodyHeadings, stripLeadingFrontmatterBlock, stripTitleAnchors, keepLatinParentheticals } from './lib/content-markup.mjs';
+import { normalizeSourceMarkup, installSourceAttributes, outsideCode, readCallout, readCodeBlockCallout, readHeadingCallout, slugifyHeading, isolateBilingualHeadings, decodeHtmlEntities, dropRepeatedLeadingTitle, dropLeadingHeading, demoteBodyHeadings, stripLeadingFrontmatterBlock, stripTitleAnchors, keepLatinParentheticals } from './lib/content-markup.mjs';
 import { titleHeadingLines } from './lib/duplicate-title.mjs';
 import { createImageResolver } from './lib/content-images.mjs';
 import { linkAcrossSections, resolveBookReferences } from './lib/content-references.mjs';
@@ -357,6 +357,11 @@ const run = () => {
       };
 
       let first = true;
+      // A lecture's notes page carries the chapter page's title, so one lecture
+      // has one name across the site instead of two translations of it. The
+      // chapter page is the first section of the chapter and is written before
+      // any notes page is read.
+      let chapterIndexTitle = chapterEntry.title;
       for (const section of chapter.sections) {
         const slug = first ? 'index' : section.slug;
         first = false;
@@ -376,6 +381,8 @@ const run = () => {
         // The title is what the reader prints above the body, so an anchor
         // marker the source wrote into it (`{#chaprepres}`) stays out of it.
         const title = stripTitleAnchors(data.title || section.title);
+        if (slug === 'index') chapterIndexTitle = title;
+        const pageTitle = slug === 'notes' ? chapterIndexTitle : title;
         if (data.lang && data.lang !== 'ar') {
           // A book still in progress publishes only the pages already
           // translated; the remaining source pages stay out of the build so
@@ -396,7 +403,12 @@ const run = () => {
           duplicateTitles.push(`${book.id}/${chapter.key}--${slug}`);
         }
         let html = markdown.render(content, { book: book.id });
-        html = dropRepeatedLeadingTitle(html, title);
+        html = dropRepeatedLeadingTitle(html, pageTitle);
+        // A notes page whose markdown opens with its own `# ...` heading would
+        // print that heading as a second h1 under the title. Its text repeats
+        // the lecture the title already names, so the heading goes and the
+        // sections below it keep the levels they had.
+        if (slug === 'notes') html = dropLeadingHeading(html);
         html = addHeadingIds(html);
         html = isolateBilingualHeadings(html);
         html = keepLatinParentheticals(html);
@@ -404,7 +416,7 @@ const run = () => {
         html = dedupeIds(html);
         html = withBasePath(html);
 
-        emitSection(book, chapterEntry, slug, title, html);
+        emitSection(book, chapterEntry, slug, pageTitle, html);
         count += 1;
       }
 
