@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«نظام أنواع TypeScript كامل (Turing complete)، مما يعني أنه يمكنك نظريًا حساب أي شيء على مستوى الأنواع — ضمن حدود التكرار (recursion limits)، بالطبع.»"
+    },
+    {
+      "id": "types-as-language",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ عنوان يصف الدرس نظام الأنواع في TypeScript؟",
+      "options": [
+        "نظام الأنواع كأداة اختبار",
+        "نظام الأنواع كلغة برمجة",
+        "نظام الأنواع كحزمة",
+        "نظام الأنواع كوثيقة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يبدأ الدرس بقسم «The type system as a language (نظام الأنواع كلغة برمجة)»، ثم يبني عليه بقية الأنماط."
     }
   ]
 }
