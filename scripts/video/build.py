@@ -678,7 +678,8 @@ def main(argv=None):
                     + qc.gate_english_line(spec, probes)
                     + qc.gate_render(probes) + painted_problems)
         if name == "media":
-            return (qc.gate_media(video_path, total, total if has_audio else None,
+            return (qc.gate_timeline(spec, built, total)
+                    + qc.gate_media(video_path, total, total if has_audio else None,
                                   segments=len(built))
                     + qc.gate_code_dwell(spec, durations, clip_durations,
                                          clearance_notes))

@@ -725,3 +725,31 @@ def gate_closing_last(spec, fetch=None):
     if status != 200:
         return [f"{sid}: closing url {url} answered {status} at {target}."]
     return []
+
+
+def gate_timeline(spec, built, video_duration, tolerance=0.15):
+    """The muxed timeline must be the spec's timeline.
+
+    A spec that gained a scene while built.json still held the old cards muxed a
+    five-scene video and reported PASS at 81.35 s: every gate agreed with the
+    file it was given, and only a familiar sha256 caught it. Two halves, because
+    either alone can miss: the scene count catches a spec that grew even when the
+    durations happen to add up, and the duration catches a stale built.json whose
+    cards were re-rendered but whose timeline was not.
+    """
+    problems = []
+    scenes = spec.get("scenes") or []
+    if len(built) != len(scenes):
+        problems.append(
+            f"built.json holds {len(built)} scenes but the spec has {len(scenes)}. "
+            f"The muxed video is a stale timeline; run the cards stage without "
+            f"--resume and mux again.")
+    plan = sum(float(b.get("duration") or 0) for b in built)
+    if video_duration is None:
+        problems.append("no muxed duration to compare against the plan")
+    elif abs(float(video_duration) - plan) > tolerance:
+        problems.append(
+            f"the muxed video is {float(video_duration):.2f}s but the built scenes "
+            f"add up to {plan:.2f}s. The file on disk is not the timeline the "
+            f"cards describe.")
+    return problems
