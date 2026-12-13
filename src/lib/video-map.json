@@ -80,6 +80,26 @@
       "sha256": "a63a345b3bfaf4444c7a8a4cd7d59f5f47505ad4ef2896f96ab3fd05c2ad9c9d",
       "added": "2026-12-13"
     },
+    "/book/backend-first-principles/concurrency/index/": {
+      "label": "الفيديو الثالث والعشرون · التزامن والتوازي",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--concurrency--index.mp4",
+      "poster": "/media/backend-first-principles/concurrency--index-poster.jpg",
+      "captions": "/media/backend-first-principles/concurrency--index.ar.vtt",
+      "duration": "1:47",
+      "bytes": 2954646,
+      "sha256": "e333e5508ae317d72b174d5a29b0d75c987d99afe4fd8994e71fa6df9a208fff",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/configuration/index/": {
+      "label": "الفيديو السابع عشر · إدارة الإعدادات بمستوى الإنتاج",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--configuration--index.mp4",
+      "poster": "/media/backend-first-principles/configuration--index-poster.jpg",
+      "captions": "/media/backend-first-principles/configuration--index.ar.vtt",
+      "duration": "2:07",
+      "bytes": 3518461,
+      "sha256": "af84963966101f1f563d425e25fa46e2424a3f5a57820189b5051db683fa9c00",
+      "added": "2026-12-13"
+    },
     "/book/backend-first-principles/databases/index/": {
       "label": "الفيديو الثاني عشر · قواعد البيانات",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--databases--index.mp4",
@@ -89,6 +109,36 @@
       "bytes": 2963747,
       "sha256": "71524510e48e6d5bc3aeed278d8de0dba4720ce756a46ecb596a4d9b33775ee3",
       "added": "2026-12-12"
+    },
+    "/book/backend-first-principles/devops/index/": {
+      "label": "الفيديو الحادي والثلاثون · ديف أوبس لمهندسي الخلفية",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--devops--index.mp4",
+      "poster": "/media/backend-first-principles/devops--index-poster.jpg",
+      "captions": "/media/backend-first-principles/devops--index.ar.vtt",
+      "duration": "2:12",
+      "bytes": 3465628,
+      "sha256": "39151b50f500cf0370542036951357945ff8603bca4ee097f80d08d374c9984c",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/error-handling/index/": {
+      "label": "الفيديو السادس عشر · معالجة الأخطاء وبناء أنظمة تصمد للفشل",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--error-handling--index.mp4",
+      "poster": "/media/backend-first-principles/error-handling--index-poster.jpg",
+      "captions": "/media/backend-first-principles/error-handling--index.ar.vtt",
+      "duration": "2:32",
+      "bytes": 4051464,
+      "sha256": "30078e88b8d8969a893ba394fb47e81ddd6344405f970bde0512cf642aa6fd3f",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/graceful-shutdown/index/": {
+      "label": "الفيديو التاسع عشر · الإيقاف اللطيف للخادم",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--graceful-shutdown--index.mp4",
+      "poster": "/media/backend-first-principles/graceful-shutdown--index-poster.jpg",
+      "captions": "/media/backend-first-principles/graceful-shutdown--index.ar.vtt",
+      "duration": "2:03",
+      "bytes": 3200511,
+      "sha256": "1ef44926606a17e26191fba7675146cb23366f1a9e93d4d51ec3c292c8f3bd0c",
+      "added": "2026-12-13"
     },
     "/book/backend-first-principles/http/index/": {
       "label": "الفيديو الخامس · فهم HTTP",
@@ -110,6 +160,46 @@
       "sha256": "d739b8194e00427340405f98bd6ad0e424b62c151bef00bdfa38f0f45bc73318",
       "added": "2026-12-12"
     },
+    "/book/backend-first-principles/object-storage-part-2/index/": {
+      "label": "الفيديو الخامس والعشرون · تخزين الكائنات: ما تحتاج معرفته، الجزء الثاني",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--object-storage-part-2--index.mp4",
+      "poster": "/media/backend-first-principles/object-storage-part-2--index-poster.jpg",
+      "captions": "/media/backend-first-principles/object-storage-part-2--index.ar.vtt",
+      "duration": "1:46",
+      "bytes": 2872391,
+      "sha256": "e7fc2b36f63b80a0f0a8f2b74e7d14860839f3c039cf96c27662d20f1ac4015c",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/object-storage/index/": {
+      "label": "الفيديو الرابع والعشرون · تخزين الكائنات: ما تحتاج معرفته، الجزء الأول",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--object-storage--index.mp4",
+      "poster": "/media/backend-first-principles/object-storage--index-poster.jpg",
+      "captions": "/media/backend-first-principles/object-storage--index.ar.vtt",
+      "duration": "2:15",
+      "bytes": 3670739,
+      "sha256": "2a8a786c14b6a7c13d5d319ee4399affd4ad0520c9c51f4e42893efa7cb29c24",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/observability/index/": {
+      "label": "الفيديو الثامن عشر · السجلات والمراقبة وقابلية فهم النظام",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--observability--index.mp4",
+      "poster": "/media/backend-first-principles/observability--index-poster.jpg",
+      "captions": "/media/backend-first-principles/observability--index.ar.vtt",
+      "duration": "2:14",
+      "bytes": 3550153,
+      "sha256": "415d66dc38b4bec8a6b0020b4d639b15fe6545547631e64f221edd20e768b06f",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/openapi/index/": {
+      "label": "الفيديو التاسع والعشرون · عقد يفتح للجميع: توصيف الواجهة",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--openapi--index.mp4",
+      "poster": "/media/backend-first-principles/openapi--index-poster.jpg",
+      "captions": "/media/backend-first-principles/openapi--index.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3742625,
+      "sha256": "73e5e1a92eaaaefeb2bebddce744da591560be7f9ea2bb6f0990cb38d27b563f",
+      "added": "2026-12-13"
+    },
     "/book/backend-first-principles/path/index/": {
       "label": "الفيديو الثاني · طريق المهندس: ثلاث مراحل",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--path--index.mp4",
@@ -119,6 +209,16 @@
       "bytes": 4005710,
       "sha256": "84d9584717b2ecff356bb267300ed8c47749932f6bcc8ca684940611237a1973",
       "added": "2026-12-12"
+    },
+    "/book/backend-first-principles/real-time/index/": {
+      "label": "الفيديو السادس والعشرون · الخلفية في الزمن الحقيقي",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--real-time--index.mp4",
+      "poster": "/media/backend-first-principles/real-time--index-poster.jpg",
+      "captions": "/media/backend-first-principles/real-time--index.ar.vtt",
+      "duration": "1:41",
+      "bytes": 2700603,
+      "sha256": "86b04f9f17ce47faca7728dc5fa7cbee134fa3a52162ee1bbebc02dce6bfe561",
+      "added": "2026-12-13"
     },
     "/book/backend-first-principles/rest-design/index/": {
       "label": "الفيديو الحادي عشر · تصميم REST",
@@ -151,6 +251,46 @@
       "sha256": "432cf0a5d87631866c09e8b6b95a337442bf6c8b4bf2a30da4ab1a118a5b7f55",
       "added": "2026-12-12"
     },
+    "/book/backend-first-principles/scaling-part-2/index/": {
+      "label": "الفيديو الثاني والعشرون · توسيع الخلفية وهندسة الأداء: الجزء الثاني",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--scaling-part-2--index.mp4",
+      "poster": "/media/backend-first-principles/scaling-part-2--index-poster.jpg",
+      "captions": "/media/backend-first-principles/scaling-part-2--index.ar.vtt",
+      "duration": "1:57",
+      "bytes": 3194861,
+      "sha256": "de992cd1bc2c4d08cf573a6ce1ed21e23b9e850158554abe7e49c3a12471610d",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/scaling/index/": {
+      "label": "الفيديو الحادي والعشرون · توسيع الخلفية وهندسة الأداء: الجزء الأول",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--scaling--index.mp4",
+      "poster": "/media/backend-first-principles/scaling--index-poster.jpg",
+      "captions": "/media/backend-first-principles/scaling--index.ar.vtt",
+      "duration": "2:06",
+      "bytes": 3465554,
+      "sha256": "0397672cf66af5371891b966dcd0c78fbd65e952493d7dd4c762e4a7d94b76c2",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/search/index/": {
+      "label": "الفيديو الخامس عشر · البحث النصّي الكامل باستخدام Elasticsearch",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--search--index.mp4",
+      "poster": "/media/backend-first-principles/search--index-poster.jpg",
+      "captions": "/media/backend-first-principles/search--index.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3833843,
+      "sha256": "0b2b80d6d0ed87b11043968cdb2b51b2917fab2dc9df4e2b158660c9f6d972c2",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/security/index/": {
+      "label": "الفيديو العشرون · أمن الخلفية: ما تحتاج معرفته كله",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--security--index.mp4",
+      "poster": "/media/backend-first-principles/security--index-poster.jpg",
+      "captions": "/media/backend-first-principles/security--index.ar.vtt",
+      "duration": "1:57",
+      "bytes": 3202718,
+      "sha256": "9ee20bc7ef7302b030781a41eec3ef750b4f22349de7921171318c7d39100058",
+      "added": "2026-12-13"
+    },
     "/book/backend-first-principles/serialization/index/": {
       "label": "الفيديو السابع · التسلسل وإعادة التسلسل",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--serialization--index.mp4",
@@ -161,6 +301,36 @@
       "sha256": "580e53e54b6b4d6df1500611331b967525feae6f22de203e57fd405eba9ebe74",
       "added": "2026-12-12"
     },
+    "/book/backend-first-principles/task-queues/index/": {
+      "label": "الفيديو الرابع عشر · طوابير المهام والأعمال الخلفية",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--task-queues--index.mp4",
+      "poster": "/media/backend-first-principles/task-queues--index-poster.jpg",
+      "captions": "/media/backend-first-principles/task-queues--index.ar.vtt",
+      "duration": "2:32",
+      "bytes": 4131534,
+      "sha256": "9263f531be5ba5f2f1362c7eae637877ffb0a2b3eaea0cfcb12fd1ec104166d8",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/testing/index/": {
+      "label": "الفيديو السابع والعشرون · الاختبار لمهندسي الخلفية",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--testing--index.mp4",
+      "poster": "/media/backend-first-principles/testing--index-poster.jpg",
+      "captions": "/media/backend-first-principles/testing--index.ar.vtt",
+      "duration": "1:50",
+      "bytes": 2958882,
+      "sha256": "3374bed89a0d492f389c57cd49dc03341e8257e546e68629f93a88b6cca192c9",
+      "added": "2026-12-13"
+    },
+    "/book/backend-first-principles/twelve-factor/index/": {
+      "label": "الفيديو الثامن والعشرون · منهجية التطبيقات ذات الاثني عشر عاملًا",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--twelve-factor--index.mp4",
+      "poster": "/media/backend-first-principles/twelve-factor--index-poster.jpg",
+      "captions": "/media/backend-first-principles/twelve-factor--index.ar.vtt",
+      "duration": "2:02",
+      "bytes": 3309256,
+      "sha256": "4b3d3b8f3284da5167d8e5976c3c70dc55d960f3191c3f542927dcaf0816b3d0",
+      "added": "2026-12-13"
+    },
     "/book/backend-first-principles/validation/index/": {
       "label": "الفيديو التاسع · أين يقع التحقق",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--validation--index.mp4",
@@ -170,6 +340,16 @@
       "bytes": 3704434,
       "sha256": "d7f8d50c5cd031e7bd83f41b97400265588504032fea142a940e26cfd4388a12",
       "added": "2026-12-12"
+    },
+    "/book/backend-first-principles/webhooks/index/": {
+      "label": "الفيديو الثلاثون · الويب هوكس: حين ينادي الخادم خادمك",
+      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--webhooks--index.mp4",
+      "poster": "/media/backend-first-principles/webhooks--index-poster.jpg",
+      "captions": "/media/backend-first-principles/webhooks--index.ar.vtt",
+      "duration": "2:12",
+      "bytes": 3395865,
+      "sha256": "55971d57cd0de7cb342bb637c9fef2bec6ae77bdb9ccc6844071512ec33108fe",
+      "added": "2026-12-13"
     },
     "/book/backend-first-principles/what-is-backend/index/": {
       "label": "الفيديو الثالث · ما الخلفية وكيف يصل إليها الطلب",
