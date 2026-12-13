@@ -663,6 +663,16 @@
       "sha256": "56729b6e5bfd293257268f1339ff0d1f3b34ba039b1c82d87c11266bb7d2f1f9",
       "added": "2026-12-12"
     },
+    "/book/kinney/full-stack-typescript/index/": {
+      "label": "الفيديو السادس · TypeScript للويب الكامل",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--full-stack-typescript--index.mp4",
+      "poster": "/media/kinney/full-stack-typescript--index-poster.jpg",
+      "captions": "/media/kinney/full-stack-typescript--index.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3646897,
+      "sha256": "69da44e8807d9da22df498c5d8c9e04f150af5b25f09f00630a54cb013c86367",
+      "added": "2026-12-13"
+    },
     "/book/learn-ocaml/working-environment/index/": {
       "label": "الفيديو الأول · بيئة العمل: الأدوات وأول برنامج",
       "src": "https://archive.org/download/arabic-cs-library-videos/learn-ocaml--working-environment--index.mp4",
