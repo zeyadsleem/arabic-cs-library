@@ -97,6 +97,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-2-2-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحليل إلى عوامل أوّلية",
+   "title_en": "Factoring into Primes",
+   "title_px": 100,
+   "byline": "القسم 2.3",
+   "url": "/book/mathematics-for-cs/ch02-well-ordering/sec-factoring-into-primes/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى التحليل إلى عوامل أوّلية."
   }
  ],
  "provenance": {

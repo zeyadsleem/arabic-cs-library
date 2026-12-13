@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 4.174
  },
  "scenes": [
   {
@@ -94,6 +94,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-1-2-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المنهج المسلَّماتي",
+   "title_en": "The Axiomatic Method",
+   "title_px": 100,
+   "byline": "القسم 1.3",
+   "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى المنهج المسلَّماتي."
   }
  ],
  "provenance": {

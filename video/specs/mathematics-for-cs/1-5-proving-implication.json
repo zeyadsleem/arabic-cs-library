@@ -94,6 +94,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-1-5-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إثبات «إذا وفقط إذا»",
+   "title_en": "Proving an If and Only If",
+   "title_px": 100,
+   "byline": "القسم 1.6",
+   "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-iff/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى إثبات «إذا وفقط إذا»."
   }
  ],
  "provenance": {

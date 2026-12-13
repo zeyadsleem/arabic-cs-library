@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 5.843
  },
  "scenes": [
   {
@@ -113,6 +113,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-1-4-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إثبات الاستلزام",
+   "title_en": "Proving an Implication",
+   "title_px": 100,
+   "byline": "القسم 1.5",
+   "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-implication/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى إثبات الاستلزام."
   }
  ],
  "provenance": {

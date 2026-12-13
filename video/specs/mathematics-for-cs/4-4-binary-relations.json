@@ -111,6 +111,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-4-4-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العددية المنتهية",
+   "title_en": "Finite Cardinality",
+   "title_px": 100,
+   "byline": "القسم 4.5",
+   "url": "/book/mathematics-for-cs/ch04-math-data-types/sec-finite-cardinality/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى العددية المنتهية."
   }
  ],
  "provenance": {

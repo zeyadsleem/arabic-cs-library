@@ -111,6 +111,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-3-3-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "جبر المقولات",
+   "title_en": "The Algebra of Propositions",
+   "title_px": 100,
+   "byline": "القسم 3.4",
+   "url": "/book/mathematics-for-cs/ch03-logical-formulas/sec-algebra-of-propositions/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى جبر المقولات."
   }
  ],
  "provenance": {

@@ -111,6 +111,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-1-9-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مبدأ الترتيب الجيّد",
+   "title_en": "Chapter 2 Overview",
+   "title_px": 100,
+   "byline": "القسم 2.0",
+   "url": "/book/mathematics-for-cs/ch02-well-ordering/index/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى مبدأ الترتيب الجيّد."
   }
  ],
  "provenance": {

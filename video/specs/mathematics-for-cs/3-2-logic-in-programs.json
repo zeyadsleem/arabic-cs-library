@@ -94,6 +94,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-3-2-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التكافؤ والصلاحية",
+   "title_en": "Equivalence and Validity",
+   "title_px": 100,
+   "byline": "القسم 3.3",
+   "url": "/book/mathematics-for-cs/ch03-logical-formulas/sec-equivalence-and-validity/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى التكافؤ والصلاحية."
   }
  ],
  "provenance": {
