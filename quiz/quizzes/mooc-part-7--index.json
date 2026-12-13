@@ -1,0 +1,55 @@
+{
+  "id": "mooc/part-7/index",
+  "title": "Part 7 (الجزء 7)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pages-count",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كم صفحة يضمّها هذا القسم؟",
+      "options": [
+        "سبع صفحات",
+        "ثماني صفحات",
+        "ست صفحات",
+        "خمس صفحات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "قائمة «صفحات هذا القسم» تعدّ ست صفحات، آخرها «المزيد من ميزات Python»."
+    },
+    {
+      "id": "last-page",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صفحة تُذكر أخيرًا في قائمة صفحات القسم؟",
+      "options": [
+        "إنشاء وحداتك الخاصة",
+        "الأوقات والتواريخ",
+        "المزيد من ميزات Python",
+        "معالجة البيانات"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "«More Features (المزيد من ميزات Python)» هو آخر بند في قائمة صفحات القسم."
+    },
+    {
+      "id": "first-exercise",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي تمرين يُذكر أولًا في قائمة تمارين القسم؟",
+      "options": [
+        "الوتر",
+        "من غشّ",
+        "الكسور",
+        "كم العمر"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«الوتر» هو أول بند في قائمة تمارين القسم."
+    }
+  ]
+}
