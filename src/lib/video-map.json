@@ -583,6 +583,16 @@
       "sha256": "db08b9aafb5809555e56204e1cee306967345e6ad5c7151a2797930ca98fa35a",
       "added": "2026-12-12"
     },
+    "/book/devops-roadmap/foundations/module-01/": {
+      "label": "الفيديو الثاني · مرحبًا بك في عالم DevOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-01.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-01-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-01.ar.vtt",
+      "duration": "2:51",
+      "bytes": 4388523,
+      "sha256": "d05e6a061834e45a9b9427761b56ace1600fcc737cd82c5d053e0ba194d92bef",
+      "added": "2026-12-13"
+    },
     "/book/discrete-math/ch_intro/secintro-intro/": {
       "label": "الفيديو الأول · ما هي الرياضيات المتقطعة؟",
       "src": "https://archive.org/download/arabic-cs-library-videos/discrete-math--ch_intro--secintro-intro.mp4",
