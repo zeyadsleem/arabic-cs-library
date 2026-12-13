@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/projects/container-best-practices
 ---
 
-# Use-Case Project: Apply Docker Containers Best Practices (مشروع حالة استخدام: تطبيق أفضل ممارسات حاويات Docker)
-
 ## Situation (الحالة)
 
 لديك [تطبيق JavaScript نموذجي](https://github.com/docker/getting-started-app)، وهو مدير قوائم مهام بسيط يعمل على Node.js، ومع ذلك لا حاجة إلى خبرة حقيقية في JavaScript. سنشغّله فقط.

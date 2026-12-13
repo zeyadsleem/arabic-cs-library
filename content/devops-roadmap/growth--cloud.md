@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/growth/cloud
 ---
 
-# Cloud Engineering - Advanced (هندسة السحابة - متقدّم)
-
 سيغطّي هذا القسم مواضيع هندسة السحابة المتقدّمة مثل السحابة المتعدّدة (Multi Cloud)، والحياد السحابي (Cloud Agnosticism)، والحوسبة الطرفية (Edge Computing).
 
 ::: {.note}

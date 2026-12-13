@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/getting-started
 ---
 
-# Getting Started (البدء)
-
 ## Before you start (قبل أن تبدأ) {#before-you-start}
 
 إليك قائمة تحقّق ما قبل البدء:

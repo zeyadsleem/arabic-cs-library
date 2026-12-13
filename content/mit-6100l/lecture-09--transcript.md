@@ -6,8 +6,6 @@ lang: ar
 title: "Full transcript of lecture 9: Lambda Functions, Tuples, and Lists (التفريغ الكامل للمحاضرة 9: دوال لامبدا والصفوف والقوائم)"
 ---
 
-# Full transcript of lecture 9: Lambda Functions, Tuples, and Lists (التفريغ الكامل للمحاضرة 9: دوال لامبدا والصفوف والقوائم)
-
 **المصدر الأصلي:** [التفريغ الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1lMet5GPIW1ZhnesX_FN2udiX7bcr0mJd_transcript.pdf)، المرتبط بـ[صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-9-lambda-functions-tuples-and-lists/) و[صفحة الفيديو](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/resources/6100l-lecture-9-version-2_mp4/).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare. هذه ترجمة عربية غير رسمية، ولا تعني تأييد MIT أو اعتماده لها. المواد الأصلية المشمولة وهذه الترجمة تحت رخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)، مع النسبة إلى أصحابها، والاستخدام غير التجاري، ومشاركة التكييفات بالرخصة نفسها.

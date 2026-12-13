@@ -6,8 +6,6 @@ lang: ar
 title: "Complexity Classes Examples (المحاضرة 23: أمثلة على أصناف التعقيد)"
 ---
 
-# Complexity Classes Examples (المحاضرة 23: أمثلة على أصناف التعقيد)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 > Ana Bell. 6.100L Introduction to CS and Programming using Python, Fall 2022. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/. License: CC BY-NC-SA 4.0.

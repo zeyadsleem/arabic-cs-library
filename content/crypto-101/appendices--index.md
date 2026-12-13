@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-# Appendices (الملاحق)
-
    \appendix
 
 ## Modular arithmetic (الحساب المعياريّ)

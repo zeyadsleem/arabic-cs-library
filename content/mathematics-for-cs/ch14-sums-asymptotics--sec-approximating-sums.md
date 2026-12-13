@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 14.3 Approximating Sums (تقريب المجاميع)
-
 لسوء الحظ، ليس من الممكن دائمًا إيجاد تعبير مغلق لمجموع. فمثلًا، لا تُعرف صيغة مغلقة لـ
 
 \[

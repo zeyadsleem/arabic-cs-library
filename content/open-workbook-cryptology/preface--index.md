@@ -4,8 +4,6 @@ lang: ar
 source: https://www.poritz.net/jonathan/share/owoc/
 ---
 
-# Preface (تصدير)
-
 **Jonathan A. Poritz**
 
 كثير من الأطفال يريدون أن يحتفظوا بالأسرار.

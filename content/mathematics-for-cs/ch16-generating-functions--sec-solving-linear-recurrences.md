@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 16.4 Solving Linear Recurrences (حلّ التعاودات الخطية)
-
 ## 16.4.1 A Generating Function for the Fibonacci Numbers (١٦.٤.١ دالة مولِّدة لأعداد فيبوناتشي)
 
 تُعرّف أعداد فيبوناتشي \(f_0, f_1, \ldots, f_n, \ldots\) تعاوديًّا كما يلي:

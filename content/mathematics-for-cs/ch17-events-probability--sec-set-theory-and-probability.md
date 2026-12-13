@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 17.5 Set Theory and Probability (نظرية المجموعات والاحتمال)
-
 لنجرّد ما فعلناه للتوّ في تعريف رياضي عامّ لفضاءات العيّنة والاحتمال.
 
 ## 17.5.1 Probability Spaces (١٧.٥.١ فضاءات الاحتمال)

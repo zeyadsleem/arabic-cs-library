@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 7.2 Strings of Matched Brackets (سلاسل الأقواس المتوافقة)
-
 لتكن \(\{\texttt{]}, \texttt{[}\}^{*}\) مجموعة كل السلاسل المكوّنة من أقواس مربّعة. فمثلًا السلسلتان الآتيتان تنتميان إلى \(\{\texttt{]}, \texttt{[}\}^{*}\):
 
 \[

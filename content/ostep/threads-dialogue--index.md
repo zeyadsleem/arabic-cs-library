@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 34 Summary Dialogue on Concurrency (الفصل 34: حوار ختامي حول التزامن)
-
 ## Summary Dialogue On Concurrency (حوار ختامي حول التزامن)
 
 **الأستاذ:** إذن، هل صار رأسك يؤلمك الآن؟

@@ -13,6 +13,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { HONO_CHAPTERS } from './lib/hono-chapters.mjs';
+import { stripTitleHeadings } from './lib/duplicate-title.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const sourceDir = path.join(root, 'content-src', 'hono');
@@ -219,11 +220,15 @@ const run = () => {
     const title = language === 'ar' && arabicTitle !== page.title && ARABIC.test(arabicTitle)
       ? composeGloss(page.title, arabicTitle)
       : arabicTitle;
+    // The upstream page opens with an h1 carrying its own title, and the sheet
+    // prints the title again above the body. Keep the body's anchor, drop the
+    // repeated heading.
+    const { content: pageBody } = stripTitleHeadings(translated, title);
     fs.writeFileSync(
       path.join(outputDir, `${page.key}--${page.slug}.md`),
       `---\n${head
         .replace(/^title: .*$/m, `title: ${JSON.stringify(title)}`)
-        .replace(/^lang: .*$/m, `lang: ${language}`)}\n---\n\n${localizeImages(translated).trim()}\n`
+        .replace(/^lang: .*$/m, `lang: ${language}`)}\n---\n\n${localizeImages(pageBody).trim()}\n`
     );
     chapter.sections.push({ slug: page.slug, title, order: page.order });
   }

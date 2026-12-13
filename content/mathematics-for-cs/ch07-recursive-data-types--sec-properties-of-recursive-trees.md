@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 7.6.3 Properties of Recursive Trees (خصائص الأشجار العودية)
-
 بالتعريف العودي للأشجار، نستطيع أن نعرّف عوديًّا بعض الدوال الأساسية المهمة على الأشجار. ونبدأ بتعريف عودي للحجم.
 
 **تعريف ٧.٦.١٢.** نعرّف دالة \(\mathrm{recsize} : \mathrm{RecTr} \to \Z^{+}\): بالاستقراء على تعريف \(\mathrm{RecTr}\):

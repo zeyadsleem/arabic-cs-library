@@ -4,8 +4,6 @@ lang: ar
 source: https://ocaml.org/manual/5.5/
 ---
 
-# Foreword (تصدير)
-
 - الاصطلاحات
 
 - الرخصة

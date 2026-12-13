@@ -6,8 +6,6 @@ lang: ar
 title: "Big Oh and Theta (المحاضرة 22: الصنف O الكبير والصنف ثيتا)"
 ---
 
-# Big Oh and Theta (المحاضرة 22: الصنف O الكبير والصنف ثيتا)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 هذه ترجمة عربية لمادة مقرّرة من MIT OpenCourseWare:

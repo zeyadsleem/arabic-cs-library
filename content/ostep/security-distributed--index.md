@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 57 Distributed Systems (الفصل 57: الأنظمة الموزّعة)
-
 ## Distributed System Security (أمن الأنظمة الموزّعة)
 
 ## Chapter by Peter Reiher (UCLA) (بقلم بيتر رايير، UCLA)

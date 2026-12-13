@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-## Signature algorithms (خوارزميات التوقيع)
-
 #### Description (الوصف)
 
 خوارزمية التوقيع (signature algorithm) هي نظير خوارزمية مصادقة الرسائل بالمفتاح

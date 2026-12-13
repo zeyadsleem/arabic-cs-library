@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 35 A Dialogue on Persistence (الفصل 35: حوار حول الاستمرارية)
-
 ## A Dialogue On Persistence (حوار حول الاستمرارية)
 
 **الأستاذ:** وهكذا نصل إلى الثالث من أعمدة أنظمة التشغيل الأربعة... عفوًا... الثلاثة: الاستمرارية.

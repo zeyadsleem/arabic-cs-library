@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 10.10 Equivalence Relations (علاقات التكافؤ)
-
 **تعريف ١٠.١٠.١.** تكون العلاقة \(R\) على مجموعة \(A\) **متماثلة** (symmetric) عندما يكون \(\forall x, y \in A:\ x\,R\,y \Rightarrow y\,R\,x\).
 
 وتكون العلاقة **علاقة تكافؤ** (equivalence relation) إذا وفقط إذا كانت انعكاسية ومتماثلة ومتعدّية.

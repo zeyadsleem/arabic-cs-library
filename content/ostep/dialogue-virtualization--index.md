@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 3 Dialogue: Virtualization (الفصل 3: حوار: الافتراضية)
-
 ## Part I (الجزء الأول)
 
 ## Virtualization (الافتراضية)

@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 55 Access Control (الفصل 55: التحكّم في الوصول)
-
 ## Chapter by Peter Reiher (UCLA) (بقلم بيتر رايير، UCLA)
 
 ## 55.1 Introduction (مقدمة)

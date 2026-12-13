@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-## Stream ciphers (شيفرات التيار)
-
 #### Description (الوصف)
 
 شيفرة التيار (stream cipher) هي خوارزمية تشفير بمفتاح متماثل (`symmetric-key

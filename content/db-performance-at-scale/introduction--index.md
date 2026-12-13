@@ -4,8 +4,6 @@ lang: ar
 source: https://link.springer.com/book/10.1007/978-1-4842-9711-7
 ---
 
-# Introduction (مقدّمة الكتاب)
-
 **Felipe Cardeneti Mendes, Piotr Sarna, Pavel Emelyanov, Cynthia Dunlop**
 
 ## Why Read/Write a Book on Database Performance? (لماذا نكتب كتابًا عن أداء قواعد البيانات؟)

@@ -3,7 +3,7 @@ title: "5.5 Compilation (التصريف)"
 lang: ar
 ---
 
-### 5.5 Compilation (التصريف) {#sec-5-5}
+<span class="content-anchor" id="sec-5-5"></span>
 
 إنّ المقيّم ذا المتحكّم الصريح الوارد في [5.4](https://sarabander.github.io/sicp/html/5_002e4.xhtml#g_t5_002e4) آلةُ مسجّلاتٍ متحكّمها يفسّر برامج Scheme. وفي هذا القسم سنرى كيف نشغّل برامج Scheme على آلة مسجّلاتٍ متحكّمها ليس مفسّر Scheme.
 

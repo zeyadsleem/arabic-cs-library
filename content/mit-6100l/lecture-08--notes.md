@@ -6,8 +6,6 @@ lang: ar
 title: "Functions as Objects (المحاضرة 8: الدوال ككائنات)"
 ---
 
-# Functions as objects (المحاضرة 8: الدوال ككائنات)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 المادة الأصلية: **آنا بيل (Ana Bell)**، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.

@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/growth/platform
 ---
 
-# Platform Engineering - Advanced (هندسة المنصّات - متقدّم)
-
 ::: {.note}
 **قيد الإنجاز.**
 :::

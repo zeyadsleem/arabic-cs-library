@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-## Random number generators (مولّدات الأعداد العشوائية)
-
    توليد الأعداد العشوائيّة مهمٌّ إلى حدٍّ لا يحتمل أن يُترك للصدفة.
 
        *Robert R. Coveyou*

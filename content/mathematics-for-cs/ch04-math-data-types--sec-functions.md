@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 4.3 Functions (الدوال)
-
 ## 4.3.1 Domains and Images (٤.٣.١ المجالات والصور)
 
 **الدالة** (function) تُسند إلى كل عنصر من عناصر مجموعة، تُسمّى **المجال** (domain)، عنصرًا واحدًا من مجموعة أخرى تُسمّى **المجال المقابل** (codomain). والترميز

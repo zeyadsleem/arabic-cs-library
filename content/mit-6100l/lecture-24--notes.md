@@ -6,8 +6,6 @@ lang: ar
 title: "Sorting Algorithms (المحاضرة 24: خوارزميات الترتيب)"
 ---
 
-# Sorting Algorithms (المحاضرة 24: خوارزميات الترتيب)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 > Ana Bell. 6.100L Introduction to CS and Programming using Python, Fall 2022. Massachusetts Institute of Technology: MIT OpenCourseWare, https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/. License: CC BY-NC-SA 4.0.

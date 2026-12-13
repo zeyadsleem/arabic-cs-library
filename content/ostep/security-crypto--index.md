@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 56 Cryptography (الفصل 56: التعمية)
-
 ## Protecting Information With Cryptography (حماية المعلومات بالتعمية)
 
 ## Chapter by Peter Reiher (UCLA) (بقلم بيتر رايير، UCLA)

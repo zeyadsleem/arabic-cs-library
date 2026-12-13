@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 15.6 Sequences with Repetitions (المتتاليات مع التكرار)
-
 ## 15.6 Sequences with Repetitions 667 (١٥.٦ المتتاليات مع التكرار)
 
 ### 15.6.1 Sequences of Subsets (١٥.٦.١ متتاليات من مجموعات جزئية)

@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 54 Authentication (الفصل 54: المصادقة)
-
 ## Chapter by Peter Reiher (UCLA) (بقلم بيتر رايير، UCLA)
 
 ## 54.1 Introduction (مقدمة)

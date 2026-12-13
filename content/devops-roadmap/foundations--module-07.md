@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/foundations/module-07
 ---
 
-# Module 7: Capstone Project (مشروع التخرّج)
-
 ## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 إن وصلت إلى هذه النقطة وأكملت جميع الوحدات السابقة، فتهانينا! لقد أنجزت عملًا رائعًا بالفعل! فقد مررت بأجزاء كثيرة من منظومة DevOps، بل أكملت المشروع العملي الموجّه من البداية إلى النهاية، [HiveBox](/book/devops-roadmap/projects/hivebox) (وإن لم تفعل، فينبغي أن تكمله أولًا).

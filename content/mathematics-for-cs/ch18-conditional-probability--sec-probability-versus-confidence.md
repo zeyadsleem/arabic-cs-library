@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 18.9 Probability versus Confidence (الاحتمال مقابل الثقة)
-
 لننظر في مسائل أخرى من نوع اختبار سرطان الثدي في القسم ١٨.٤.٢، لكننا هذه المرة سنستعمل أعدادًا أكثر تطرفًا لإبراز بعض المسائل الأساسية.
 
 ## 18.9.1 Testing for Tuberculosis (١٨.٩.١ الاختبار على السلّ)

@@ -4,8 +4,6 @@ lang: ar
 source: https://www.crypto101.io/
 ---
 
-## Key exchange (تبادل المفاتيح)
-
 #### Description (الوصف)
 
 تسعى بروتوكولات `تبادل المفاتيح` (key exchange) إلى حلّ مشكلة تبدو للوهلة الأولى

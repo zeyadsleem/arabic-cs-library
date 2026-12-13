@@ -4,8 +4,6 @@ lang: ar
 source: https://discrete.openmathbooks.org/dmoi4/backmatter.html
 ---
 
-# Backmatter (ملاحق)
-
 موضوعات إضافية تكمّل ما سبق في الكتاب.
 
 ## Chapter Contents (محتوى الفصل)

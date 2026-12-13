@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/foundations/module-02
 ---
 
-# Module 2: Basics - DevOps Core (الأساسيات - جوهر DevOps)
-
 ## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - تعلّم أساسيات Python وأدوات التطوير الشائعة وأساسيات Git.

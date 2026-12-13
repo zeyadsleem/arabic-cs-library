@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/foundations/module-06
 ---
 
-# Module 6: Optimize - Keep Improving (التحسين - واصل التحسّن)
-
 ## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - إجراء مراجعات رشيقة (Agile retrospectives) لتحليل مجالات التحسين.

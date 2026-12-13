@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/foundations/module-03
 ---
 
-# Module 3: Start - Laying the Base (الانطلاق - إرساء القاعدة)
-
 ## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - حدّد الأهداف، ورتّب المتطلبات حسب الأولوية، واستكشف وحدات الشيفرة (modularity)، ثم انتقل إلى الاختبار وضمان الجودة.

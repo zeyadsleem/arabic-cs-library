@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 9.2.4 Properties of the Greatest Common Divisor (خواص القاسم المشترك الأكبر)
-
 قد يفيد أن تكون لدينا بعض حقائق القاسم المشترك الأكبر الأساسية في المتناول:
 
 **لمّة ٩.٢.٦.**

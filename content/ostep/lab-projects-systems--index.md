@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Laboratory: Projects (Systems) (المعمل: مشاريع الأنظمة)
-
 ## G
 
 ## Laboratory: Systems Projects (المعمل: مشاريع الأنظمة)

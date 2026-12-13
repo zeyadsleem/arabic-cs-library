@@ -3,7 +3,7 @@ title: "4.3 Variations on a Scheme — Nondeterministic Computing (تنويعا�
 lang: ar
 ---
 
-### 4.3 Variations on a Scheme — Nondeterministic Computing (تنويعات على Scheme — الحوسبة غير الحتميّة) {#sec-4-3}
+<span class="content-anchor" id="sec-4-3"></span>
 
 في هذا القسم، نوسّع مقيّم Scheme لدعم نموذج برمجةٍ يُسمّى *الحوسبة غير الحتميّة (nondeterministic computing)*، وذلك ببناء تسهيلٍ داخل المقيّم لدعم البحث الآليّ. وهذا تغييرٌ في اللغة أعمقُ بكثيرٍ من إدخال التقييم الكسول في [4.2](https://sarabander.github.io/sicp/html/4_002e2.xhtml#g_t4_002e2).
 

@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 9.9 Multiplicative Inverses and Cancelling (النظائر الضربية والاختصار)
-
 **النظير الضربي** (multiplicative inverse) للعدد \(x\) هو عدد آخر \(x^{-1}\) بحيث
 
 \[

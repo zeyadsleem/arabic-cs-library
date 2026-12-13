@@ -6,8 +6,6 @@ lang: ar
 title: "Finger exercises, lecture 3 (المحاضرة 3: التمرين القصير وحلّه والشيفرة الأصلية)"
 ---
 
-# Finger exercises, lecture 3 (المحاضرة 3: التمرين القصير وحلّه والشيفرة الأصلية)
-
 ## Sources, attribution and license (المصادر والنسبة والترخيص)
 
 المادة الأصلية: **آنا بيل (Ana Bell)**، **MIT OpenCourseWare (MIT OCW)**، معهد ماساتشوستس للتكنولوجيا، مقرر **6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python**، **خريف 2022 (Fall 2022)**.

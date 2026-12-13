@@ -4,8 +4,6 @@ lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# Part I: Searching and Sorting (الجزء الأول: البحث والترتيب)
-
 ## Overview (نظرة عامة)
 
 **Martin Dietzfelbinger وChristian Scheideler**

@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 53 Introduction to Security (الفصل 53: مقدمة في الأمن)
-
 ## Introduction to Operating System Security (مقدمة في أمن نظام التشغيل)
 
 ## Chapter by Peter Reiher (UCLA) (بقلم بيتر رايير، UCLA)

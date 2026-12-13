@@ -4,8 +4,6 @@ lang: ar
 source: https://link.springer.com/book/10.1007/978-3-642-15328-0
 ---
 
-# Algorithms Unplugged (الخوارزميات بدون حاسوب)
-
 **Algorithms Unplugged — إحدى وأربعون مقالة في أفكار الخوارزميات**
 
 المحرّرون: Berthold Vöcking، Helmut Alt، Martin Dietzfelbinger، Rüdiger Reischuk، Christian Scheideler، Heribert Vollmer، Dorothea Wagner

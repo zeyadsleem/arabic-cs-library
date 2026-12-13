@@ -3,7 +3,6 @@ title: "Use-Case Project: Build Multi-Environment Setup (مشروع حالة ا�
 lang: ar
 source: https://devopsroadmap.io/projects/multi-environment-setup
 ---
-# Use-Case Project: Build Multi-Environment Setup (مشروع حالة استخدام: بناء إعداد متعدّد البيئات)
 
 هذا المشروع تطبيق عملي لما يشرحه [البنية التحتية - معمارية متعدّدة البيئات](/book/devops-roadmap/foundations/module-06#64-infrastructure---multi-environment-architecture).
 

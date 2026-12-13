@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 11 Dialogue: Scheduling (الفصل 11: حوار: الجدولة)
-
 ## Summary Dialogue on CPU Virtualization (حوار ختامي حول افتراضية المعالج)
 
 **الأستاذ:** إذًا، أيها الطالب، هل تعلّمت شيئًا؟

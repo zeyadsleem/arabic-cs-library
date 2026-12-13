@@ -4,8 +4,6 @@ lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
 
-# Chapter 52 Dialogue: Security (الفصل 52: حوار: الأمن)
-
 ## A Dialogue on Security (حوار حول الأمن)
 
 ## Chapter by Peter Reiher (UCLA) (بقلم بيتر رايير، UCLA)

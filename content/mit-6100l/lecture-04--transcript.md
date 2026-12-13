@@ -6,8 +6,6 @@ lang: ar
 title: "Full transcript of lecture 4: Loops over strings, guess-and-check, binary (التفريغ الكامل للمحاضرة 4: الحلقات على السلاسل النصية والتخمين والتحقق والنظام الثنائي)"
 ---
 
-# Full transcript of lecture 4: Loops over Strings, Guess-and-Check, Binary (التفريغ الكامل للمحاضرة 4: الحلقات على السلاسل النصية والتخمين والتحقق والنظام الثنائي)
-
 **المصدر الأصلي:** [التفريغ الإنجليزي الرسمي بصيغة PDF](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/1SVVezlb4h8tA4fKRJ41pWjsyaqdGdXvs_transcript.pdf)، المرتبط بـ[صفحة المحاضرة](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-4-loops-over-strings-guess-and-check-binary/) و[الفيديو الرسمي](https://www.youtube.com/watch?v=fWNZAw5Bmco).
 
 **النسبة والترخيص:** آنا بيل (Ana Bell)، مقرر 6.100L: مقدمة في علوم الحاسوب والبرمجة باستخدام Python، خريف 2022، معهد ماساتشوستس للتكنولوجيا، MIT OpenCourseWare. هذه ترجمة وتكييف عربي غير رسمي، ولا تعني تأييد MIT أو اعتماده. الأصل المشمول والترجمة تحت رخصة [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/): الاستخدام غير التجاري، مع النسبة ومشاركة التكييفات بالمثل. لا تشمل الرخصة تلقائيًا المواد الخارجية أو المستثناة من ترخيص المصدر، ولا تُعاد هنا صور الروبوتات الخارجية المذكورة في الكلام.

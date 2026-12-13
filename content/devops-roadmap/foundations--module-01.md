@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/foundations/module-01
 ---
 
-# Module 1: Welcome to the DevOps World (مرحبًا بك في عالم DevOps)
-
 ## Module Overview (نظرة عامة على الوحدة) {#module-overview}
 
 - مقدمة عن نموذج DevOps ومجالات التركيز.

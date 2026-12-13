@@ -4,8 +4,6 @@ lang: ar
 source: https://devopsroadmap.io/growth/sre
 ---
 
-# Site Reliability Engineering (SRE) - Advanced (هندسة موثوقية الموقع - متقدّم)
-
 سيغطّي هذا القسم مواضيع هندسة موثوقية الموقع (SRE) المتقدّمة مثل تحوّل SRE (SRE Transformation)، ومقاييس الخدمة (SLA و SLO و SLI)، وتخطيط السعة (Capacity Planning).
 
 ::: {.note}

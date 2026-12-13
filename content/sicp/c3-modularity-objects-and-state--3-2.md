@@ -3,7 +3,7 @@ title: "3.2 The Environment Model of Evaluation (نموذج البيئة للت�
 lang: ar
 ---
 
-### 3.2 The Environment Model of Evaluation (نموذج البيئة للتقييم) {#sec-3-2}
+<span class="content-anchor" id="sec-3-2"></span>
 
 حين قدّمنا الإجراءات المركّبة في [الفصل 1](https://sarabander.github.io/sicp/html/Chapter-1.xhtml#Chapter-1)، استخدمنا نموذج الاستبدال للتقييم ([1.1.5](https://sarabander.github.io/sicp/html/1_002e1.xhtml#g_t1_002e1_002e5)) لتحديد معنى تطبيق إجراءٍ على معطيات:
 

@@ -3,7 +3,6 @@ title: "General (عام)"
 lang: ar
 source: https://devopsroadmap.io/general/
 ---
-# General (عام)
 
 هذا الجزء يجمع ما ينبغي أن تعرفه قبل أن تبدأ «خارطة طريق DevOps الديناميكية» (Dynamic DevOps Roadmap)، لا ما تتعلّمه أثناءها. وهو قصير، لكنه يوفّر عليك وقتًا كثيرًا بعد ذلك.
 

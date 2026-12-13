@@ -4,8 +4,6 @@ lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
 
-# 16.1 Infinite Series (المتسلسلات اللانهائية)
-
 بصورة غير صورية، الدالة المولِّدة \(F(x)\) هي متسلسلة لانهائية
 
 \[
