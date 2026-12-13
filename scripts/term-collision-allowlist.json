@@ -2,13 +2,172 @@
   {
     "course": "use-the-index-luke",
     "ar": "توسع أفقي",
-    "en": ["horizontal scalability", "scale-out"],
+    "en": [
+      "horizontal scalability",
+      "scale-out"
+    ],
     "reason": "the source uses both English terms for the one concept of adding machines; neither Arabic name is ambiguous to a reader"
   },
   {
     "course": "use-the-index-luke",
     "ar": "ذاكرة مؤقتة لخطط التنفيذ",
-    "en": ["execution plan cache", "plan cache"],
+    "en": [
+      "execution plan cache",
+      "plan cache"
+    ],
     "reason": "the source's short form plan cache and its full form name the same cache; the Arabic name is not ambiguous"
+  },
+  {
+    "course": "kinney",
+    "ar": "تحويل",
+    "en": [
+      "transform",
+      "transformation"
+    ],
+    "reason": "the source names the same change transform in a codemod pipeline and transformation in derived state, and both pages gloss it التحويل; one concept in two English spellings"
+  },
+  {
+    "course": "kinney",
+    "ar": "تحويلات",
+    "en": [
+      "transformations",
+      "transforms"
+    ],
+    "reason": "the VS Code snippet chapter writes transformations and the Zod chapter transforms for the same act of changing a value on its way through, and both gloss it التحويلات"
+  },
+  {
+    "course": "kinney",
+    "ar": "خصائص",
+    "en": [
+      "properties",
+      "props"
+    ],
+    "reason": "props is the short form of properties and the book glosses both الخصائص; the Figma page's component properties and the React pages' props are the same idea of a component's declared inputs"
+  },
+  {
+    "course": "kinney",
+    "ar": "تصيير",
+    "en": [
+      "render",
+      "rendering"
+    ],
+    "reason": "render and rendering name the same act, the testing chapter writing render and the enterprise-UI chapters rendering, and both gloss it تصيير"
+  },
+  {
+    "course": "kinney",
+    "ar": "تساوي المراجع",
+    "en": [
+      "reference equality",
+      "reference equality issues"
+    ],
+    "reason": "reference equality and the page's own heading Reference equality issues name one problem and both gloss it تساوي المراجع; the second row was corrected to the English its page writes"
+  },
+  {
+    "course": "kinney",
+    "ar": "اسم العرض",
+    "en": [
+      "display name",
+      "displayName"
+    ],
+    "reason": "display name and displayName are the concept and its React property spelling, and both pages gloss it اسم العرض"
+  },
+  {
+    "course": "aosabook",
+    "ar": "جدول تجزئة",
+    "en": [
+      "hash table",
+      "hashtable"
+    ],
+    "reason": "hashtable is hash table written as one word, and the Mercurial page glosses it جدول تجزئة beside the Graphite page's hash table; one concept in two spellings"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "تتبّع المكدّس",
+    "en": [
+      "stack trace",
+      "stack traces"
+    ],
+    "reason": "stack trace and stack traces are one term in two numbers and both are glossed تتبّع المكدّس; the plural strip splits the second spelling, not the name"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "تحليل معجمي",
+    "en": [
+      "lexing",
+      "scanning"
+    ],
+    "reason": "a-map-of-the-territory says in one sentence that scanning is also called lexing and picks one for itself, and both are glossed التحليل المعجمي; one act, two English names"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "شجرة تحليل",
+    "en": [
+      "parse tree",
+      "syntax tree"
+    ],
+    "reason": "parse tree and syntax tree name the same tree, and representing-code glosses both شجرة التحليل in the same section; the book uses them interchangeably"
+  },
+  {
+    "course": "crypto-101",
+    "ar": "متجه التهيئة",
+    "en": [
+      "initialization vector",
+      "IV"
+    ],
+    "reason": "IV is the acronym of initialization vector, and the stream-ciphers page writes متجه التهيئة for both the acronym and the expansion; one concept"
+  },
+  {
+    "course": "kinney",
+    "ar": "خوادم الأسماء",
+    "en": [
+      "name servers",
+      "nameservers"
+    ],
+    "reason": "nameservers is name servers written as one word, and the two Route 53 pages gloss both خوادم الأسماء; one concept in two spellings"
+  },
+  {
+    "course": "kinney",
+    "ar": "هياكل التحميل",
+    "en": [
+      "skeleton loaders",
+      "skeleton screens"
+    ],
+    "reason": "skeleton loaders and skeleton screens name the same placeholder preview, glossed هياكل التحميل on both pages; two names for one pattern"
+  },
+  {
+    "course": "postgres-internals",
+    "ar": "المسح التسلسلي",
+    "en": [
+      "SeqScan",
+      "sequential scan"
+    ],
+    "reason": "SeqScan is the plan node's own name for a sequential scan, and both are glossed المسح التسلسلي in the planner and concurrency chapters; the code name and its expansion"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "محلِّل معجمي",
+    "en": [
+      "lexer",
+      "scanner"
+    ],
+    "reason": "a-map-of-the-territory says in one sentence that scanning is also called lexing and picks one for itself, and both are glossed محلِّل معجمي; one act, two English names"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "آلة افتراضية",
+    "en": [
+      "VM",
+      "virtual machine"
+    ],
+    "reason": "VM is the acronym of virtual machine, and classes-and-instances and introduction gloss both آلة افتراضية; one concept, the short form and its expansion"
+  },
+  {
+    "course": "crafting-interpreters",
+    "ar": "جامع القمامة الدقيق",
+    "en": [
+      "precise garbage collector",
+      "precise GC"
+    ],
+    "reason": "precise GC is the short form of precise garbage collector, and superclasses:577 and garbage-collection:58 gloss both جامع القمامة الدقيق; one collector, two English names"
   }
 ]

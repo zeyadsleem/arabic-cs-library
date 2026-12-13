@@ -1,5 +1,10 @@
 <script>
-  import { books, bookPath, sectionPath } from '$lib/content.js';
+  import {
+    books,
+    bookPath,
+    sectionPath,
+    readsOnOwnSite
+  } from '$lib/content.js';
   import { countedNoun, formatCount, pageForms } from '$lib/arabic-count.js';
   import { readPosition } from '$lib/reading.js';
   import VideoPlayer from '$lib/VideoPlayer.svelte';
@@ -168,7 +173,7 @@
         {/if}
         {#if book.siteUrl}
           <a
-            class="button button--quiet"
+            class="button {readsOnOwnSite(book) ? '' : 'button--quiet'}"
             href={book.siteUrl}
             target="_blank"
             rel="noopener noreferrer"
@@ -192,6 +197,12 @@
         <VideoPlayer video={book.video} title={book.title} />
       {/if}
 
+      {#if readsOnOwnSite(book)}
+        <p class="sheet-note">
+          هذا الكتاب منشور على موقعه المستقل: دروسه كاملة هناك، ولا تُقرأ صفحاته
+          داخل المكتبة. زر «الموقع المستقل» يفتحه.
+        </p>
+      {/if}
       {#if book.note}
         <p class="sheet-note">{book.note}</p>
       {/if}

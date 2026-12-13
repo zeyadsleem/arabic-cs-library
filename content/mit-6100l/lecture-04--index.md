@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**iteration (التكرار)** و**simple programs (البرامج البسيطة)**: **guess and check (تخمين وتحقّق)**، و**binary (النظام الثنائي)**، و**fractions (الكسر)**.
+**iteration (التكرار)** و**simple programs (البرامج البسيطة)**: **guess and check (تخمين وتحقّق)**، و**binary (النظام الثنائي)**، و**fractions (الكسور)**.
 
 ## Lecture materials (مواد المحاضرة)
 

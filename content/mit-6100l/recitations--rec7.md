@@ -22,7 +22,7 @@ title: "Recitation 7 (الجلسة التطبيقية 7: الاستثناءات 
 
 ## Related lecture (المحاضرة المرتبطة)
 
-تُرافق هذه الجلسة التطبيقية [المحاضرة 14: **Dictionaries (القواميس)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-14-dictionaries/). ويعرض ملخّصها **Exception Handling (معالجة الاستثناءات)** **Assertions (والتأكيدات)** في المحاضرة 13، **Dictionaries (ثم القواميس)** في المحاضرة 14.
+تُرافق هذه الجلسة التطبيقية [المحاضرة 14: **Dictionaries (القواميس)**](https://ocw.mit.edu/courses/6-100l-introduction-to-cs-and-programming-using-python-fall-2022/pages/lecture-14-dictionaries/). ويعرض ملخّصها **Exception Handling (معالجة الاستثناءات)** **Assertions (والتأكيدات)** في المحاضرة 13، ثم **Dictionaries (القواميس)** في المحاضرة 14.
 
 ## Reminders (تذكيرات)
 

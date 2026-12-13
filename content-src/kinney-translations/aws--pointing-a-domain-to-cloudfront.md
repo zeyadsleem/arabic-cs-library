@@ -11,7 +11,7 @@ title: "Pointing a Domain to CloudFront (توجيه نطاق إلى CloudFront)"
 قبل أن تنشئ الـ DNS records، تحتاج إلى ثلاثة أشياء جاهزة:
 
 1. الـ distribution في CloudFront مُدرج فيه الـ domain name الخاص بك كـ**alternate domain name (اسم نطاق بديل، CNAME)**. هيّأت الـ distribution في [إنشاء توزيع CloudFront](https://stevekinney.com/courses/aws/creating-a-cloudfront-distribution) وأضفت الأسماء المستعارة في [إرفاق شهادة SSL](https://stevekinney.com/courses/aws/attaching-an-ssl-certificate). إذا لم يُدرج الـ distribution الخاص بك `example.com` (واختياريًا `www.example.com`) كـ alternate domain name، فسترفض Route 53 إنشاء **alias record (سجل alias)** يشير إليه.
-2. **شهادة ACM** تغطّي الـ domain name الخاص بك، ومرفقة بـ الـ distribution. طلبتها في [طلب شهادة في ACM](https://stevekinney.com/courses/aws/requesting-a-certificate-in-acm)، وتحقّقت منها في [التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني](https://stevekinney.com/courses/aws/dns-validation-vs-email-validation)، وأرفقتها في [إرفاق شهادة SSL](https://stevekinney.com/courses/aws/attaching-an-ssl-certificate). يجب أن تكون الـ certificate في `us-east-1`.
+2. **شهادة ACM** تغطّي الـ domain name الخاص بك، ومرفقة بالـ distribution. طلبتها في [طلب شهادة في ACM](https://stevekinney.com/courses/aws/requesting-a-certificate-in-acm)، وتحقّقت منها في [التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني](https://stevekinney.com/courses/aws/dns-validation-vs-email-validation)، وأرفقتها في [إرفاق شهادة SSL](https://stevekinney.com/courses/aws/attaching-an-ssl-certificate). يجب أن تكون الـ certificate في `us-east-1`.
 3. **hosted zone (منطقة مستضافة)** في Route 53 للـ domain name الخاص بك، مع **nameservers (خوادم أسماء)** مهيّأة عند الـ registrar لديك. أعددت ذلك في دروس أساس النطاقات وDNS.
 
 ## Creating an A alias record for the apex domain (إنشاء سجل A Alias للنطاق الجذري)
@@ -255,7 +255,7 @@ dig example.com A @ns-1234.awsdns-56.org +short
 
 إذا أعاد هذا عناوين IP الصحيحة لكن `dig example.com A +short` لم يفعل، فالـ records صحيحة عند الـ source وأنت تنتظر انتهاء صلاحية الـ caches.
 
-يمكنك أيضًا التحقق في المتصفح. انتقل إلى `https://example.com`. إذا كانت ACM certificate مرفقة بـ الـ distribution والـ alternate domain name مهيأ، فينبغي أن ترى موقعك يُخدَم عبر HTTPS بشهادة صالحة. افحص شريط عنوان المتصفح بحثًا عن أيقونة القفل.
+يمكنك أيضًا التحقق في المتصفح. انتقل إلى `https://example.com`. إذا كانت ACM certificate مرفقة بالـ distribution والـ alternate domain name مهيأ، فينبغي أن ترى موقعك يُخدَم عبر HTTPS بشهادة صالحة. افحص شريط عنوان المتصفح بحثًا عن أيقونة القفل.
 
 > **تحذير**
 >

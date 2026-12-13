@@ -1,0 +1,32 @@
+# Merging another agent's work
+
+Whoever holds the merge queue runs these three checks before applying a bundle or a patch. Each one exists because it failed once, and the failure cost a pass.
+
+## 1. Is the bundle already in main?
+
+```bash
+git fetch /path/to/incoming.bundle 'refs/heads/*:refs/remotes/incoming/*'
+git merge-base --is-ancestor <bundle-tip> origin/main && echo "already landed" || echo "new work"
+```
+
+If the tip is an ancestor of main, the work is in main and there is nothing to apply. Say so and stop. Do not rebase it onto main to see what happens: the rebase drops every commit as already upstream and leaves a branch with no commits on it, which reads like a clean merge and costs a full verification pass to disprove.
+
+On 13 December a bundle cut the day before was forwarded as new work. All seven of its commits had been merged at 07:20 the previous morning. The ancestry check answers this in one command.
+
+`git diff --stat <bundle-tip> origin/main` is the second opinion, not the first. It lists every later change on main, so it cannot tell you whether the bundle's own work landed, and a large diff reads as new work when it is mostly main moving on.
+
+## 2. Does the bundle write the generated file or its source?
+
+Run `git show --name-only <commit>` on each commit. For a course that has a generator, the edit belongs in `content-src/`, and an edit to `content/<course>/` alone is reverted by the next `pnpm content`. `docs/glossary-format.md` names the four generated glossaries; `tests/generated-content.test.mjs` covers every generator-owned course.
+
+On 12 December three kinney bundles touched only `content/kinney/glossary.json`. The counts they reported were gone after one build, and the trees they were cut from had never been built.
+
+## 3. Did the build reproduce the tree?
+
+After applying anything: run `pnpm content`, confirm `git status --porcelain` is empty, then count. A number quoted before the build describes a tree that no longer exists. `pnpm check:generated` runs the check for every generator-owned course in about three seconds.
+
+A bundle whose committed generated files already match a build is the normal case, not a lucky one: the author ran the build before committing. When a file under `content/` or `src/lib/generated/` changes under `pnpm content` after a merge, the merge brought a stale copy of a generated file, and the fix is to regenerate and commit that, never to hand-resolve it.
+
+## When a patch does not apply
+
+A patch cut against an older base usually applies anyway. If it does not, do not hand-resolve it into shape: ask the author for a patch cut against the current main, or apply it with `git am` and report the hunk that failed. A hand resolution of someone else's diff is a claim about their intent that you cannot check.

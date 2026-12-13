@@ -57,7 +57,10 @@ Differences that are spelling, not naming, are folded before anything is compare
 | Arabic article and the clitics that carry it | `التخزين المؤقت` / `تخزين مؤقت` |
 | Arabic sound plurals (`-ات`, `-ون`, `-ين`) | `سجلات` / `سجل` |
 | A trailing alif case ending | `أصولاً` / `أصول` |
+| A pronoun clitic on a preposition | `معامَل عليها` / `المُعامَلين عليهما` / `المعامَل عليه` |
 | A pronoun suffix, when the word without it is another name for the same term in the same run | `أصولك` folds onto `أصول`, but `فرعي` keeps its ي |
+| A conjunction و on a word that is not the first, when the name without it is another name for the same term in the same run | `قاعدة وحدود` folds onto `قاعدة حدود`, and `التقسيم والتغلب` onto `تقسيم تغلب`; `الوحدات` keeps its و |
+| A slash between two halves of one name | `قاعدة/حدود` and `القاعدة/الحدود` are the same two words, and the article folds on each half |
 
 The plural is folded in two places only, and this is the one asymmetry worth knowing:
 
@@ -86,6 +89,15 @@ sense appears on that page.
 | scale | المقياس | a graduated set of sizes or values | المقياس | the sentence is about a scale a utility reads from, such as "a comprehensive scale of font size utilities"; kinney's text-styles page is the reference |
 | spacing | التباعد | the spacing scale a design system defines, its tokens and the utility family | التباعد | the sentence names the scale, a spacing token or variable, or the utilities as a family |
 | spacing | المسافة | a concrete distance between two things in a sentence | المسافة | the sentence says how far apart two things are, or what a space-* or gap-* utility sets |
+| mac | التحكّم في الوصول إلى الوسيط | Media Access Control: the protocol that arbitrates a shared link | التحكّم في الوصول إلى الوسيط | the sentence is about Ethernet, collisions, or who may transmit on a shared link |
+| mac | رمز مصادقة رسائل | Message Authentication Code: the integrity tag a key produces | رمز مصادقة رسائل | the sentence is about authentication, a tag, or a key rather than about a link |
+
+**One name per term across grammatical number.** A dual, a plural and a
+singular are the same name: `معامَل عليها`, `المُعامَلين عليهما` and `المعامَل عليه`
+are one term, and the number the sentence needs is the sentence's business, not a
+second name. The checker folds a pronoun clitic hanging off a preposition for this
+reason, and a pass that finds such a pair folds the sentence it sits in only when
+the sentence is wrong, never to satisfy a count.
 
 A term belongs here only when both senses are settled and a reviewer can tell
 them apart from the page. A word the library has not decided on stays a variant
@@ -96,15 +108,18 @@ and stays red: this table is a decision, not a way to silence one.
 - **Broken plurals.** `أدوات` / `أداة` and `وكلاء` / `وكيل` are different words to the matcher. Only the sound plurals fold.
 - **Senses the table does not list.** One English word with two genuinely different meanings (`wildcard` as a certificate and as a pattern) reads as one term with two names. A pair the library has settled goes in Senses that split, above, and is reported apart; everything else is a variant, because the tool cannot tell two meanings apart and the reviewer's answer is often "both are right".
 - **Heading chrome with a clause.** A section title is a translated title, not a term: `Common pitfalls (المزالق الشائعة وكيف تتجنّبها)` is the settled name plus a clause the English heading does not carry. The clause is the page's own phrasing rather than a second name, but the tool cannot tell a clause from a different name and reports the pair. In kinney this is 64 sites across four families (common mistakes 24, common pitfalls 20, common patterns 11, advanced patterns 9). Accepted as heading style: do not shorten the Arabic to clear the count, because the clause is what makes the title read like a title.
-- **Two English terms sharing one Arabic name.** The reverse question is not asked by either checker, and a pair of English near-synonyms sharing a name is usually not a defect; see the standard's note on additional reading and further reading. It is a defect when a reader can be misled inside one sentence, which is the collision gate's job.
+- **Two English terms sharing one Arabic name.** The reverse question is not asked by either checker, and a pair of English near-synonyms sharing a name is usually not a defect; see the standard's note on additional reading and further reading. It is a defect when a reader can be misled inside one sentence, which is the collision gate's job. A pair the library has decided goes in `scripts/term-collision-homonyms.json`, which `check-term-collisions` reads and prints under its `hom` mark with the reason; the standard's section on recording a homonym says what a record has to carry.
 - **A file name, a link, or a bracketed index entry.** A candidate has to be a pair in parentheses on both sides, and neither half may be a bracket, a markdown link, a file name or longer than the word limit. A bolded image alt text and a bolded index link are the two that showed up in the field.
 - **Order.** A gloss written Arabic-first is counted, but its order is not reported as a defect. Fixing gloss order is a separate pass.
 - **Terms missing from the glossary.** They are listed as a gap under NOT IN THE GLOSSARY, never as a conflict: a course that has not settled a term yet has not contradicted itself.
+- **A dual beside a plural or a singular.** `خوارزميتين` against `الخوارزميات`, `الدالتين المساعدتين` against `الدوال المساعدة`: the same name in another grammatical number, which the standard treats as one name. A name every one of whose sites writes the dual is listed apart under DUAL FORMS with its own sites, and it neither counts as a variant nor as drift. It is read before the plural strip, which would otherwise eat the dual's own ending. `بيتا` is four letters and is not a dual.
 - **A page that writes the entry's term in the other number.** `query strings` glossed `سلاسل الاستعلام` against the entry `query string = سلسلة استعلام` is the same name in another number, so it is listed apart under NUMBER FORMS and never fails the run.
 
 ## Reading the result
 
 The first five lines are the numbers to put in a report: pages, gloss sites, and then the three counts.
+
+Every distinct spelling inside a group prints on its own line with its own count and its own sites. A name that folds several spellings together (diacritics, a hamza form, a pronoun suffix) used to print one of them with the group's total, so a stray site read as a repetition of the majority and the difference it carried was invisible. If a count is above one, the sites under it are the evidence, and each spelling now has its own.
 
 Exit codes:
 

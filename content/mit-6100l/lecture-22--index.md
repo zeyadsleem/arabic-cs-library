@@ -7,7 +7,7 @@ lang: ar
 
 ## Topics (الموضوعات)
 
-**complexity (التعقيد)**: **big-Oh notation (ترميز O الكبير)**، و**big-Theta notation (ترميز ثيتا الكبير)**، و**complexity relations and classes (العلاقات وأصناف التعقيد)**، و**calc-complexity (حاسبة التعقيد)**.
+**complexity (التعقيد)**: **big-Oh notation (ترميز O الكبير)**، و**big-Theta notation (ترميز ثيتا الكبير)**، و**complexity relations and classes (علاقات التعقيد وأصنافه)**، و**calc-complexity (حاسبة التعقيد)**.
 
 ## Lecture materials (مواد المحاضرة)
 

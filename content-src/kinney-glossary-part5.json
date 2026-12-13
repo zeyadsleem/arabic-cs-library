@@ -47,13 +47,13 @@
     },
     {
       "en": "arbitrary value",
-      "ar": "القيمة التعسّفية",
+      "ar": "قيمة تعسّفية",
       "firstPage": "tailwind--caret-and-accent-color",
       "firstSection": "tailwind"
     },
     {
       "en": "arbitrary values",
-      "ar": "القيم التعسّفية",
+      "ar": "قيم تعسّفية",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -65,7 +65,7 @@
     },
     {
       "en": "assertion",
-      "ar": "التأكيد",
+      "ar": "تأكيد",
       "firstPage": "testing--testing-asynchronous-code",
       "firstSection": "testing"
     },
@@ -77,25 +77,25 @@
     },
     {
       "en": "asymmetric matchers",
-      "ar": "المطابقات غير المتماثلة",
+      "ar": "مطابقات غير متماثلة",
       "firstPage": "testing--asymmetric-matchers",
       "firstSection": "testing"
     },
     {
       "en": "async handling",
-      "ar": "التعامل غير المتزامن",
+      "ar": "تعامل غير متزامن",
       "firstPage": "testing--accident-counter-with-user-event",
       "firstSection": "testing"
     },
     {
       "en": "asynchronous code",
-      "ar": "الشيفرة غير المتزامنة",
+      "ar": "شيفرة غير متزامنة",
       "firstPage": "testing--testing-asynchronous-code",
       "firstSection": "testing"
     },
     {
       "en": "asynchrony",
-      "ar": "اللاتزامن",
+      "ar": "لاتزامن",
       "firstPage": "testing--how-tests-work",
       "firstSection": "testing"
     },
@@ -125,7 +125,7 @@
     },
     {
       "en": "benefit",
-      "ar": "الفائدة",
+      "ar": "فائدة",
       "firstPage": "testing--snapshot-testing",
       "firstSection": "testing"
     },
@@ -173,7 +173,7 @@
     },
     {
       "en": "built-in snippets",
-      "ar": "المقتطفات المدمجة",
+      "ar": "مقتطفات مدمجة",
       "firstPage": "visual-studio-code--snippets-libraries-and-extensions",
       "firstSection": "visual-studio-code"
     },
@@ -197,7 +197,7 @@
     },
     {
       "en": "clarity",
-      "ar": "الوضوح",
+      "ar": "وضوح",
       "firstPage": "testing--structure-of-a-unit-test",
       "firstSection": "testing"
     },
@@ -209,13 +209,13 @@
     },
     {
       "en": "cleanup",
-      "ar": "التنظيف",
+      "ar": "تنظيف",
       "firstPage": "testing--spies",
       "firstSection": "testing"
     },
     {
       "en": "clearing",
-      "ar": "المسح",
+      "ar": "مسح",
       "firstPage": "testing--clearing-restoring-and-resetting-mocks",
       "firstSection": "testing"
     },
@@ -233,7 +233,7 @@
     },
     {
       "en": "columns",
-      "ar": "الأعمدة",
+      "ar": "أعمدة",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -251,13 +251,13 @@
     },
     {
       "en": "components",
-      "ar": "المكوّنات",
+      "ar": "مكوّنات",
       "firstPage": "tailwind--building-a-blog-layout",
       "firstSection": "tailwind"
     },
     {
       "en": "compound tasks",
-      "ar": "المهام المركّبة",
+      "ar": "مهام مركّبة",
       "firstPage": "visual-studio-code--compound-tasks-vscode",
       "firstSection": "visual-studio-code"
     },
@@ -275,7 +275,7 @@
     },
     {
       "en": "consistency",
-      "ar": "الاتساق",
+      "ar": "اتساق",
       "firstPage": "testing--testing-with-mock-service-worker",
       "firstSection": "testing"
     },
@@ -299,19 +299,19 @@
     },
     {
       "en": "context",
-      "ar": "السياق",
+      "ar": "سياق",
       "firstPage": "testing--spies",
       "firstSection": "testing"
     },
     {
       "en": "control",
-      "ar": "التحكم",
+      "ar": "تحكم",
       "firstPage": "testing--mocking-dependencies",
       "firstSection": "testing"
     },
     {
       "en": "CSS Anchor Positioning",
-      "ar": "التموضع بالمرساة",
+      "ar": "تموضع بالمرساة",
       "firstPage": "tailwind--building-a-popover",
       "firstSection": "tailwind"
     },
@@ -329,7 +329,7 @@
     },
     {
       "en": "custom properties",
-      "ar": "الخصائص المخصّصة",
+      "ar": "خصائص مخصّصة",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -401,25 +401,25 @@
     },
     {
       "en": "discrete properties",
-      "ar": "الخصائص المتقطّعة",
+      "ar": "خصائص متقطّعة",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "dynamic properties",
-      "ar": "الخصائص الديناميكية",
+      "ar": "خصائص ديناميكية",
       "firstPage": "testing--overriding-object-properties",
       "firstSection": "testing"
     },
     {
       "en": "edge case",
-      "ar": "الحالة الحدّية",
+      "ar": "حالة حدّية",
       "firstPage": "testing--strategies-for-testing-conditional-logic",
       "firstSection": "testing"
     },
     {
       "en": "edge cases",
-      "ar": "الحالات الحدّية",
+      "ar": "حالات حدّية",
       "firstPage": "testing--the-basics",
       "firstSection": "testing"
     },
@@ -503,7 +503,7 @@
     },
     {
       "en": "extensions",
-      "ar": "الإضافات",
+      "ar": "إضافات",
       "firstPage": "visual-studio-code--index",
       "firstSection": "visual-studio-code"
     },
@@ -515,19 +515,19 @@
     },
     {
       "en": "filter",
-      "ar": "الفلتر",
+      "ar": "فلتر",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "filters",
-      "ar": "الفلاتر",
+      "ar": "فلاتر",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "flaky tests",
-      "ar": "الاختبارات المتذبذبة",
+      "ar": "اختبارات متذبذبة",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
@@ -563,7 +563,7 @@
     },
     {
       "en": "future-proofing",
-      "ar": "الاستعداد للمستقبل",
+      "ar": "استعداد للمستقبل",
       "firstPage": "testing--accident-counter-with-user-event",
       "firstSection": "testing"
     },
@@ -575,19 +575,19 @@
     },
     {
       "en": "gap",
-      "ar": "الفجوة",
+      "ar": "فجوة",
       "firstPage": "tailwind--grid-multi-column-layouts-columns-utility",
       "firstSection": "tailwind"
     },
     {
       "en": "gaps",
-      "ar": "الفجوات",
+      "ar": "فجوات",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
     {
       "en": "global objects",
-      "ar": "الكائنات العامة",
+      "ar": "كائنات عامة",
       "firstPage": "testing--overriding-object-properties",
       "firstSection": "testing"
     },
@@ -599,7 +599,7 @@
     },
     {
       "en": "grid",
-      "ar": "الشبكة",
+      "ar": "شبكة",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -629,7 +629,7 @@
     },
     {
       "en": "happy path",
-      "ar": "المسار السعيد",
+      "ar": "مسار سعيد",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
@@ -641,7 +641,7 @@
     },
     {
       "en": "hooks",
-      "ar": "الخُطّافات",
+      "ar": "خُطّافات",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
@@ -653,7 +653,7 @@
     },
     {
       "en": "ID",
-      "ar": "المعرّف",
+      "ar": "معرّف",
       "firstPage": "tailwind--building-a-popover",
       "firstSection": "tailwind"
     },
@@ -671,7 +671,7 @@
     },
     {
       "en": "in-source testing",
-      "ar": "الاختبار داخل المصدر",
+      "ar": "اختبار داخل المصدر",
       "firstPage": "testing--in-source-testing",
       "firstSection": "testing"
     },
@@ -683,7 +683,7 @@
     },
     {
       "en": "initial value",
-      "ar": "القيمة الأولية",
+      "ar": "قيمة أولية",
       "firstPage": "tailwind--at-property",
       "firstSection": "tailwind"
     },
@@ -695,7 +695,7 @@
     },
     {
       "en": "isolation",
-      "ar": "العزل",
+      "ar": "عزل",
       "firstPage": "testing--mocking-dependencies",
       "firstSection": "testing"
     },
@@ -743,19 +743,19 @@
     },
     {
       "en": "maintainability",
-      "ar": "القابلية للصيانة",
+      "ar": "قابلية للصيانة",
       "firstPage": "testing--structure-of-a-unit-test",
       "firstSection": "testing"
     },
     {
       "en": "markup",
-      "ar": "الترميز",
+      "ar": "ترميز",
       "firstPage": "tailwind--in-utility",
       "firstSection": "tailwind"
     },
     {
       "en": "matchers",
-      "ar": "المُطابِقات",
+      "ar": "مُطابِقات",
       "firstPage": "testing--testing-library-matchers",
       "firstSection": "testing"
     },
@@ -779,7 +779,7 @@
     },
     {
       "en": "mock",
-      "ar": "البديل المُحاكى",
+      "ar": "بديل مُحاكى",
       "firstPage": "testing--stubs",
       "firstSection": "testing"
     },
@@ -791,7 +791,7 @@
     },
     {
       "en": "mocking",
-      "ar": "المحاكاة",
+      "ar": "محاكاة",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
@@ -803,7 +803,7 @@
     },
     {
       "en": "mocks",
-      "ar": "البدائل المُحاكاة",
+      "ar": "بدائل مُحاكاة",
       "firstPage": "testing--testing-local-storage",
       "firstSection": "testing"
     },
@@ -815,7 +815,7 @@
     },
     {
       "en": "multi-column layouts",
-      "ar": "التخطيطات متعددة الأعمدة",
+      "ar": "تخطيطات متعددة الأعمدة",
       "firstPage": "tailwind--grid-multi-column-layouts-columns-utility",
       "firstSection": "tailwind"
     },
@@ -851,7 +851,7 @@
     },
     {
       "en": "nested snippets",
-      "ar": "المقتطفات المتداخلة",
+      "ar": "مقتطفات متداخلة",
       "firstPage": "visual-studio-code--advanced-snippet-techniques-vscode",
       "firstSection": "visual-studio-code"
     },
@@ -863,7 +863,7 @@
     },
     {
       "en": "network-level mocking",
-      "ar": "المحاكاة على مستوى الشبكة",
+      "ar": "محاكاة على مستوى الشبكة",
       "firstPage": "testing--testing-with-mock-service-worker",
       "firstSection": "testing"
     },
@@ -893,7 +893,7 @@
     },
     {
       "en": "performance",
-      "ar": "الأداء",
+      "ar": "أداء",
       "firstPage": "testing--mocking-dependencies",
       "firstSection": "testing"
     },
@@ -911,7 +911,7 @@
     },
     {
       "en": "prefix",
-      "ar": "البادئة",
+      "ar": "بادئة",
       "firstPage": "tailwind--has-solutions",
       "firstSection": "tailwind"
     },
@@ -935,7 +935,7 @@
     },
     {
       "en": "promises",
-      "ar": "الوعود",
+      "ar": "وعود",
       "firstPage": "testing--testing-asynchronous-code",
       "firstSection": "testing"
     },
@@ -971,7 +971,7 @@
     },
     {
       "en": "realism",
-      "ar": "الواقعية",
+      "ar": "واقعية",
       "firstPage": "testing--accident-counter-with-user-event",
       "firstSection": "testing"
     },
@@ -995,7 +995,7 @@
     },
     {
       "en": "reference",
-      "ar": "المرجع",
+      "ar": "مرجع",
       "firstPage": "testing--beyond-strict-equality",
       "firstSection": "testing"
     },
@@ -1007,7 +1007,7 @@
     },
     {
       "en": "regular expressions",
-      "ar": "التعبيرات النمطية",
+      "ar": "تعبيرات نمطية",
       "firstPage": "testing--asymmetric-matchers",
       "firstSection": "testing"
     },
@@ -1025,7 +1025,7 @@
     },
     {
       "en": "reporters",
-      "ar": "المُبلِّغون",
+      "ar": "مُبلِّغون",
       "firstPage": "testing--vitest-reporters",
       "firstSection": "testing"
     },
@@ -1049,25 +1049,25 @@
     },
     {
       "en": "restoring",
-      "ar": "الاستعادة",
+      "ar": "استعادة",
       "firstPage": "testing--clearing-restoring-and-resetting-mocks",
       "firstSection": "testing"
     },
     {
       "en": "robustness",
-      "ar": "المتانة",
+      "ar": "متانة",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
     {
       "en": "rotate",
-      "ar": "الدوران",
+      "ar": "دوران",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "rows",
-      "ar": "الصفوف",
+      "ar": "صفوف",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
@@ -1079,13 +1079,13 @@
     },
     {
       "en": "scale",
-      "ar": "التحجيم",
+      "ar": "تحجيم",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "security",
-      "ar": "الأمان",
+      "ar": "أمان",
       "firstPage": "testing--unhappy-path",
       "firstSection": "testing"
     },
@@ -1103,13 +1103,13 @@
     },
     {
       "en": "setup",
-      "ar": "التهيئة",
+      "ar": "تهيئة",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
     {
       "en": "setup and teardown",
-      "ar": "التهيئة والتفكيك",
+      "ar": "تهيئة وتفكيك",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
@@ -1127,7 +1127,7 @@
     },
     {
       "en": "single responsibility",
-      "ar": "المسؤولية الواحدة",
+      "ar": "مسؤولية واحدة",
       "firstPage": "testing--structure-of-a-unit-test",
       "firstSection": "testing"
     },
@@ -1145,25 +1145,25 @@
     },
     {
       "en": "snippet",
-      "ar": "المقتطف",
+      "ar": "مقتطف",
       "firstPage": "visual-studio-code--snippets-regex",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "snippets",
-      "ar": "المقتطفات",
+      "ar": "مقتطفات",
       "firstPage": "visual-studio-code--index",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "source control",
-      "ar": "التحكّم في الإصدارات",
+      "ar": "تحكّم في الإصدارات",
       "firstPage": "visual-studio-code--index",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "spy",
-      "ar": "الجاسوس",
+      "ar": "جاسوس",
       "firstPage": "testing--spies",
       "firstSection": "testing"
     },
@@ -1187,49 +1187,49 @@
     },
     {
       "en": "strict equality",
-      "ar": "المساواة الصارمة",
+      "ar": "مساواة صارمة",
       "firstPage": "testing--beyond-strict-equality",
       "firstSection": "testing"
     },
     {
       "en": "stub",
-      "ar": "البديل",
+      "ar": "بديل",
       "firstPage": "testing--stubs",
       "firstSection": "testing"
     },
     {
       "en": "stubs",
-      "ar": "البدائل",
+      "ar": "بدائل",
       "firstPage": "testing--testing-local-storage",
       "firstSection": "testing"
     },
     {
       "en": "subgrids",
-      "ar": "الشبكات الفرعية",
+      "ar": "شبكات فرعية",
       "firstPage": "tailwind--complex-grid-templates",
       "firstSection": "tailwind"
     },
     {
       "en": "tasks",
-      "ar": "المهام المخصّصة",
+      "ar": "مهام مخصّصة",
       "firstPage": "visual-studio-code--keybindings-for-snippets-vscode",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "TDD",
-      "ar": "التطوير الموجّه بالاختبارات",
+      "ar": "تطوير موجّه بالاختبارات",
       "firstPage": "testing--authentication-example",
       "firstSection": "testing"
     },
     {
       "en": "teardown",
-      "ar": "التفكيك",
+      "ar": "تفكيك",
       "firstPage": "testing--setting-up-and-tearing-down-with-hooks",
       "firstSection": "testing"
     },
     {
       "en": "template literals",
-      "ar": "القوالب النصية",
+      "ar": "قوالب نصية",
       "firstPage": "tailwind--clsx-and-tailwind-merge",
       "firstSection": "tailwind"
     },
@@ -1241,7 +1241,7 @@
     },
     {
       "en": "test doubles",
-      "ar": "البدائل الاختبارية",
+      "ar": "بدائل اختبارية",
       "firstPage": "testing--stubs",
       "firstSection": "testing"
     },
@@ -1283,7 +1283,7 @@
     },
     {
       "en": "top layer",
-      "ar": "الطبقة العلوية",
+      "ar": "طبقة علوية",
       "firstPage": "tailwind--building-a-popover",
       "firstSection": "tailwind"
     },
@@ -1295,37 +1295,37 @@
     },
     {
       "en": "transform",
-      "ar": "التحويل",
+      "ar": "تحويل",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "transformations",
-      "ar": "التحويلات",
+      "ar": "تحويلات",
       "firstPage": "visual-studio-code--placeholders-and-variables-in-vscode-snippets",
       "firstSection": "visual-studio-code"
     },
     {
       "en": "transforms",
-      "ar": "التحويلات",
+      "ar": "تحويلات",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "transitions",
-      "ar": "الانتقالات",
+      "ar": "انتقالات",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "translate",
-      "ar": "الإزاحة",
+      "ar": "إزاحة",
       "firstPage": "tailwind--tailwind-transition",
       "firstSection": "tailwind"
     },
     {
       "en": "truncation",
-      "ar": "البتر",
+      "ar": "بتر",
       "firstPage": "tailwind--truncation-and-wrapping",
       "firstSection": "tailwind"
     },
@@ -1343,7 +1343,7 @@
     },
     {
       "en": "typography",
-      "ar": "الطباعة",
+      "ar": "طباعة",
       "firstPage": "tailwind--dark-mode",
       "firstSection": "tailwind"
     },
@@ -1403,19 +1403,19 @@
     },
     {
       "en": "variant",
-      "ar": "المُبدّل",
+      "ar": "مُبدّل",
       "firstPage": "tailwind--starting-style",
       "firstSection": "tailwind"
     },
     {
       "en": "variants",
-      "ar": "المُبدّلات",
+      "ar": "مُبدّلات",
       "firstPage": "tailwind--inert-utility",
       "firstSection": "tailwind"
     },
     {
       "en": "verifying correct data flow",
-      "ar": "التحقق من تدفق البيانات الصحيح",
+      "ar": "تحقق من تدفق البيانات الصحيح",
       "firstPage": "testing--testing-function-arguments",
       "firstSection": "testing"
     },
@@ -1427,7 +1427,7 @@
     },
     {
       "en": "views",
-      "ar": "العروض",
+      "ar": "عروض",
       "firstPage": "visual-studio-code--vscode-editor-layout",
       "firstSection": "visual-studio-code"
     },

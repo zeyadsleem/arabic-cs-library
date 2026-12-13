@@ -29,6 +29,36 @@ instead of translating it. `ocaml-cs3110` is the case that made this clear: its
 pages are authored Arabic prose, and a pass that replaces later mentions ends up
 rewriting sentences the author wrote correctly.
 
+## The library's own headings
+
+Every course shares a set of structural sections. Their English is the same in
+every book, so it is fixed here rather than left to each page's own vocabulary:
+a concept heading earns its English from the source, and these do not need one.
+
+| Arabic | English |
+| --- | --- |
+| مقدمة | Introduction |
+| مناقشة | Discussion |
+| الخلاصة | Conclusion |
+| المراجع | References |
+| قراءات إضافية | Further Reading |
+| شكر وتقدير | Acknowledgments |
+| ملاحظات | Notes |
+| الأسئلة الشائعة | FAQ |
+| تمارين | Exercises |
+
+The rule is the same one as for any heading, `English (عربي)`, and the English
+comes from this table rather than from the page's source: `## References
+(المراجع)`. A numbering prefix or trailing punctuation does not change the
+heading's identity (`## 3. المراجع` is References too).
+
+`check-headings` treats these as a class rather than as exceptions. A bare
+المراجع is reported as `structural`, with the English the table gives, and it
+fails the course the way any other missing English half does. That is on purpose:
+a course that translated ninety-nine headings and left المراجع bare has a visible
+seam on every page, and the mapping was never written down, so nothing caught it
+before `go-production` showed 37 of them.
+
 ## How الـ attaches
 
 Arabic marks definiteness with the article. Attach it to the English word with a tatweel, no space:
@@ -640,6 +670,109 @@ The defect is one Arabic name for two terms a reader has to keep apart in one
 sentence: operator and operand, statement and instruction. The test is whether a
 reader can be misled, not whether the strings differ.
 
+**introtcs, four pairs the headword pass collapsed.** Folding the definite article
+off 224 introtcs headwords made Arabic names identical where only the article had
+separated them. Four of the eight new collisions are homonyms and stay as they
+are, recorded here so a later pass does not split them to satisfy a count.
+
+- `BFS` and `breadth first search` share بحث بالعرض أولا. The acronym and its
+expansion are one term; the course never sets them against each other.
+- `onto` and `surjective` share مغطية. The two English words are synonyms, and the
+course uses them interchangeably in the same lecture.
+- `heads` and `image` share صورة. The face of a coin in the probability lecture and
+the image of a function in the mathematics background are two senses of one Arabic
+word, and no sentence carries both.
+- `arrays` and `matrices` share مصفوفات. Arabic calls both مصفوفة; the course
+distinguishes them by dimension in the sentence, not by name.
+
+### Recording a homonym
+
+A collision is not automatically a defect, and it is not automatically fine
+either. The question that decides it is testable: **does the book's own pages
+already write a distinct Arabic name for one of the two terms?** If they do, that
+row takes the name the pages write, the gloss sites on those pages stop drifting,
+and the collision is resolved by the row. If they do not, it is a homonym: two
+different English terms that legitimately share one Arabic name in this book, and
+the pair is recorded rather than renamed. Inventing an Arabic name for a row no
+page uses is the one answer that is always wrong, because it turns a glossary
+ambiguity into a drift site and sends a reader from the glossary to a page that
+does not say the word.
+
+The record is `scripts/term-collision-homonyms.json`, one entry per pair:
+
+```json
+{
+  "course": "kinney",
+  "ar": "شبكة",
+  "en": ["grid", "network"],
+  "reason": "a CSS grid and a network are both شبكة; the Tailwind chapter is about layout and the MSW chapter about requests, and neither writes a second name"
+}
+```
+
+`check-term-collisions` reads that file, prints the pair under its own `hom` mark
+with the reason, and stops failing the course on it. An unrecorded collision still
+fails. Three things about the record are deliberate:
+
+- **It is the only place the decision can live.** A reason in a commit message is
+  read by nothing, so the next agent meets the same collision with no evidence
+  that it was settled.
+- **It describes one collision, not one name.** Every English term under that
+  Arabic name has to be in the record. A third term arriving later is a new
+  question, and the collision comes back rather than hiding under the old record.
+- **The reason says why both renderings are defensible in that book**, in one
+  line: what the two things are, and where the book keeps them apart. A record
+  with no reason is not read at all.
+
+A pair that is one concept the source names two ways is not a homonym and does
+not belong in that file: it goes in `scripts/term-collision-allowlist.json`,
+which already holds the pairs where both English terms name the same thing. Both
+records are printed, never silent, and neither is a way to clear a count: the
+page check above comes first, and a pair whose pages write a distinct name is a
+row correction instead.
+
+**Should a duplicate row be merged? No.** The two rows stay and the pair is
+recorded. A merge deletes an English name from the glossary, and the glossary
+page renders only `en`, `ar` and `firstPage`, so the note that was supposed to
+carry the dropped name is invisible to the reader: someone who meets the term on
+a page and looks it up finds nothing, and the page's own gloss is stranded in
+NOT IN THE GLOSSARY. Restoring a row and recording its pair keeps both English
+names findable, and the reason lives where the gate reads it. Four rows merged on
+2026-12-12 were restored for this reason, and it is the pattern for any further
+duplicate.
+
+### The same question asked of one row: a leading ال that is not the article
+
+Before a row is read as carrying a definite article, read it aloud as a
+dictionary entry and ask whether the ال is doing article work. التزام and
+التزام على مرحلتين open with the ا and ل of the form-VIII masdar of لزم, so
+stripping them leaves «لتزام», which is not a word. التقاط الاستثناء in mit-6100l
+is the same shape. Those rows are already in the form the rule asks for, and the
+counter that flags them is counting letters: leave the row alone and do not chase
+the count. The test is the question, not a list of exceptions, and it is not a
+licence to leave articles on anything that merely looks odd.
+
+## One Arabic name for two terms: introtcs permutation, parity, invariants, substring
+
+**Decided 2026-12-12, not yet applied.** These four are the collisions that can
+mislead, because both English terms live in the same course and a reader meets them
+close together. The names are settled:
+
+- `permutation` is التقليب, against `commutativity`'s التبديل.
+- `parity` is الزوجية, against `equivalence`'s التكافؤ.
+- `invariants` are شروط ثابتة, against `constants`' ثوابت, and it matches the
+  course's existing row for `invariant`, الشرط الثابت.
+- `substring` is سلسلة جزئية, against `partial`'s جزئية.
+
+They are not applied yet, and the reason is worth keeping: تبديل، تكافؤ، ثوابت and
+جزئية each carry their ordinary senses across dozens of sites. التكافؤ alone appears
+on seventeen pages, most of them meaning equivalence, and تبديل covers permutation,
+commutativity and a plain swap. Which English term an occurrence renders can only be
+told by reading it, so the fan-out is a pass of its own, one occurrence at a time.
+A blind replace would rename equivalence wherever parity was meant and the reverse,
+which is the defect this section exists to prevent. Until that pass lands,
+`check-term-collisions` keeps reporting these four pairs, and that is the correct
+state rather than a green bought with a substitution.
+
 ## Build rules that fail silently
 
 These bit agents the hard way. Every course's builder probably behaves the same, and none of the failures announce themselves.
@@ -717,3 +850,34 @@ And the sentence that defines evaluation, before and after:
 ## Scope and size
 
 2,735 Arabic pages across 53 courses, about 5.8M words. SICP alone is 31 pages, about 208,000 words, with at least 744 gloss points. The reading is the cost, not the insertions: a page takes as long as it takes to read it against its source.
+
+## parameter and argument are two terms
+
+`parameter` is **معامل** and `argument` is **وسيط**. A course that has both
+English terms has both Arabic names, and a gloss that collapses them is wrong
+even when the sentence still reads: the reader loses the distinction the book
+is making. `crafting-interpreters` had `**parameters (وسائطه)**` on
+`resolving-and-binding`, which is the argument's name on the parameter's English
+term, and it is fixed there.
+
+This is a rule, not a one-off. A translator who merges the pair once merges it
+again in the next course, so a pass that finds one of the two glossed with the
+other's name fixes it and says so in the pull request.
+
+## What is not a naming difference: number and gender
+
+A name written in another grammatical number, or with the gender the sentence's
+own noun demands, is the same name. The lemma is what the glossary holds; the
+sentence decides the inflection.
+
+- Number: `**query strings (سلاسل الاستعلام)**` against the row
+  `query string = سلسلة استعلام`, and `**strings (سلسلتان نصيتان)**` for two of
+  them. Both are reported apart as number forms and never fail a run.
+- Gender: `dive-into-systems` glosses `binary` as **ثنائية** in the row and
+  writes `النظام الثنائي` on the page, because النظام is masculine. That is
+  agreement with a noun outside the gloss, not a second name for the term, and
+  it is not drift.
+
+`check-term-variants` folds the dual and the sound plurals. It cannot see the
+gender of a noun outside the gloss, so a site that differs only in agreement is
+left alone by hand and noted here rather than "fixed" on the page.

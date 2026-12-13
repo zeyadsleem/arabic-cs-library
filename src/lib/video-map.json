@@ -723,6 +723,14 @@
       "sha256": "07c86ac162df705f3278e554387aa8e819565964a615800e7e129c4412d2c3dd",
       "added": "2026-12-12"
     },
+    "/book/missing-semester/potpourri/index/": {
+      "label": "الفيديو الحادي عشر · خليط من المواضيع",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--potpourri--index.mp4",
+      "duration": "4:04",
+      "bytes": 6466338,
+      "sha256": "6c97bdbaa84346332d86645c0353c35ce76379010eb1d15289eaeface8d4a412",
+      "added": "2026-12-13"
+    },
     "/book/missing-semester/shipping-code/index/": {
       "label": "الفيديو السادس · تغليف الشيفرة ونشرها",
       "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--shipping-code--index.mp4",

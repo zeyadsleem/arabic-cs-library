@@ -399,6 +399,7 @@ function checkCourse(course) {
         file: `content/${course}/${rel}`,
         line: heading.line,
         text: heading.text,
+        ...(structural ? { note: `the library's ${structural}` } : {}),
         ...(heading.html ? { note: 'html heading' } : {}),
       });
     }

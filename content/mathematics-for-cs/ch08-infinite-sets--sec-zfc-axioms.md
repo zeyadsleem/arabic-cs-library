@@ -76,7 +76,7 @@ x = y \iff (\forall z\,: x \in z \iff y \in z).
 
 حيث \(\varphi(z)\) صيغة من نظرية المجموعات.[^comprehension]
 
-**مسلّمة مجموعة القوى (Power Set).** كل المجموعات الجزئية من مجموعة تشكّل مجموعة أخرى:
+**مسلّمة مجموعة القوى (Power Set Axiom).** كل المجموعات الجزئية من مجموعة تشكّل مجموعة أخرى:
 
 \[
 \forall x\, \exists p\, \forall u\,: u \subseteq x \iff u \in p.

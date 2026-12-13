@@ -102,7 +102,7 @@ expect(strongestAvenger).toEqual(
 
 > **تمرين**
 >
-> هل يمكنك **refactor (أعد هيكلة)** اختبار منشئ الشخص للتأكد فقط من أن لديه الاسم الأول والأخير الصحيحين باستخدام `expect.objectContaining`؟
+> هل يمكنك **refactor (إعادة الهيكلة)** اختبار منشئ الشخص للتأكد فقط من أن لديه الاسم الأول والأخير الصحيحين باستخدام `expect.objectContaining`؟
 
 ## Let’s Not Sweat Every Item: `expect.arrayContaining` (لا نقلق على كل عنصر: `expect.arrayContaining`)
 
