@@ -14,7 +14,8 @@
   1080
  ],
  "poster": {
-  "scene": 0
+  "scene": 0,
+  "at": 6.01
  },
  "provenance": {
   "page": "content/backend-first-principles/configuration--index.md",
