@@ -182,9 +182,22 @@ is 12, and these cues read ahead of the voice.
 | 20 | 00:01:40.445 | 3.17 | 12.0 | وأولوية واضحة لما يراه المستخدم أولًا. |
 
 Cue 6 is the shape the pipeline's own notes describe: a short sentence given the
-1.1 s floor plus whatever the neighbouring pause allowed, so it is squeezed. The
-fix is a re-voice of the two scenes those cues sit in, with an audible beat at the
-sentence boundary, not a reword: the words are right and the cards match them.
-Nobody is spending a re-voice on it now, so it is recorded here for the next pass
-over kinney. Measured 2026-12-13 on the delivered file, the same way the hono and
+1.1 s floor plus whatever the neighbouring pause allowed, so it is squeezed.
+
+**Retimed 2026-12-13, at the owner's request, without touching the narration or
+the picture.** The captions were rebuilt from the delivered audio with the
+splitter's own rate ceiling lowered to 12 chars/second, so every boundary was
+pulled as far as the measured pauses allow. The mp4 is byte-identical to the file
+that shipped (same sha256, 3,018,278 bytes), the six gates were re-run on the new
+sidecars, and the splitter reports no boundary outside a measured pause.
+
+Result: 3 of the 7 are fixed (cue 2 12.7 -> 12.0, cue 6 15.0 -> 12.0, cue 20
+stays 12.0) and the worst cue in the file falls from 15.0 to 14.3. Four remain
+above 12 and no retiming can move them: cues 7, 11, 13 and 15 read at 13.1, 12.3,
+13.2 and 14.3 characters a second because the voice speaks those sentences with
+contiguous speech on both sides, so a cue can neither start earlier nor end later
+without running into words it does not carry. For those the only fix is the
+re-voice, with an audible beat at the sentence boundary, of the scenes holding
+cues 7, 13 and 15 (11 is a neighbour of 13). Still open for the final pass over
+kinney. Measured 2026-12-13 on the delivered file, the same way the hono and
 crafting-interpreters entries above were measured.
