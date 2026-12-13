@@ -89,14 +89,18 @@ class ClipPassStagesItsSource(unittest.TestCase):
 
 
 class ClosingCardOnThePixels(unittest.TestCase):
-    """The gate must read the rendered card, not the spec field."""
+    """The gate must read the rendered card: presence and placement."""
 
     def spec(self, title_en="State and sessions"):
         return {"scenes": [{"id": "p09", "template": "closing",
                             "title": "الحالة والجلسات", "title_en": title_en}]}
 
+    def probe(self, right, text="State and sessions", h1_right=1826):
+        return {"p09-A": {"titleEn": [{"text": text, "left": 98, "right": right}],
+                          "h1Box": {"left": 1204, "right": h1_right}}}
+
     def test_a_card_without_the_line_fails_even_though_the_spec_has_it(self):
-        found = qc.gate_closing_render(self.spec(), {"p09-A": {"titleEn": []}})
+        found = qc.gate_closing_render(self.spec(), {"p09-A": {"titleEn": [], "h1Box": {}}})
         self.assertEqual(len(found), 1)
         self.assertIn("no .title-en line", found[0])
 
@@ -104,10 +108,22 @@ class ClosingCardOnThePixels(unittest.TestCase):
         found = qc.gate_closing_render(self.spec(), {"p09-A": {}})
         self.assertEqual(len(found), 1)
 
-    def test_a_card_with_the_line_passes(self):
-        probes = {"p09-A": {"titleEn": ["State and sessions"]}}
-        self.assertEqual(qc.gate_closing_render(self.spec(), probes), [])
+    def test_a_line_on_the_left_edge_fails_on_its_position(self):
+        found = qc.gate_closing_render(self.spec(), self.probe(right=516))
+        self.assertEqual(len(found), 1)
+        self.assertIn("x=516", found[0])
+        self.assertIn("x=1826", found[0])
+
+    def test_a_line_flush_right_passes(self):
+        self.assertEqual(qc.gate_closing_render(self.spec(), self.probe(right=1826)), [])
+
+    def test_a_few_pixels_short_of_the_title_still_passes(self):
+        self.assertEqual(qc.gate_closing_render(self.spec(), self.probe(right=1800)), [])
+
+    def test_a_record_with_no_position_cannot_vouch_for_placement(self):
+        found = qc.gate_closing_render(self.spec(), {"p09-A": {"titleEn": ["State and sessions"]}})
+        self.assertEqual(len(found), 1)
+        self.assertIn("placement was never checked", found[0])
 
     def test_the_comparison_ignores_whitespace(self):
-        probes = {"p09-A": {"titleEn": ["State  and   sessions "]}}
-        self.assertEqual(qc.gate_closing_render(self.spec(), probes), [])
+        self.assertEqual(qc.gate_closing_render(self.spec(), self.probe(right=1826, text="State  and   sessions ")), [])

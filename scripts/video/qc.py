@@ -343,13 +343,33 @@ def gate_closing_render(spec, probes):
             continue
         sid = scene.get("id", "?")
         probe = probes.get(f"{sid}-A") or {}
-        drawn = [" ".join(str(line).split()) for line in (probe.get("titleEn") or [])]
-        if wanted in drawn:
+        lines = probe.get("titleEn") or []
+        drawn = [" ".join(str(line.get("text") if isinstance(line, dict) else line).split())
+                 for line in lines]
+        if wanted not in drawn:
+            problems.append(
+                f"{sid}: the closing card should draw its English line {wanted!r} but the "
+                f"rendered card carries {drawn or 'no .title-en line at all'}. The spec "
+                f"having the field is not the card showing it.")
             continue
-        problems.append(
-            f"{sid}: the closing card should draw its English line {wanted!r} but the "
-            f"rendered card carries {drawn or 'no .title-en line at all'}. The spec "
-            f"having the field is not the card showing it.")
+        # Present is not the same as placed: the line is direction:ltr inside a
+        # stretched flex column, so it defaults to the left margin while the title,
+        # the byline and the url are flush right. Measure where it ended.
+        line = lines[drawn.index(wanted)]
+        if not isinstance(line, dict) or "right" not in line:
+            problems.append(
+                f"{sid}: the probe on this card recorded no position for its English "
+                f"line, so its placement was never checked. Re-render the card.")
+            continue
+        h1 = probe.get("h1Box") or {}
+        if not h1.get("right"):
+            continue
+        if line["right"] < h1["right"] - 40:
+            problems.append(
+                f"{sid}: the closing card draws {wanted!r} ending at x={line['right']} "
+                f"while the Arabic title ends at x={h1['right']}, so the English line "
+                f"sits on the wrong edge and reads as detached from the column it "
+                f"belongs to. Right-align it with the title.")
     return problems
 
 
