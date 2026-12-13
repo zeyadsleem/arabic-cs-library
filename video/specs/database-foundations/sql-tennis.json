@@ -1,0 +1,245 @@
+{
+ "id": "database-foundations/sql-tennis",
+ "book": "database-foundations",
+ "title": "SQL Exercises on tennis club database (تمارين SQL على قاعدة بيانات نادي التنس)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 16 · SQL exercises (الفصل السادس عشر: تمارين SQL)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.447
+ },
+ "provenance": {
+  "page": "content/database-foundations/sql-tennis--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-16-1-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "تمارين على قاعدة نادي التنس",
+   "title_en": "SQL exercises on the tennis club database",
+   "title_px": 80,
+   "byline": "الفصل السادس عشر",
+   "lede": "مخطط أكبر من كل ما سبق، وفيه خمسة جداول مترابطة. نقرأ المخطط أولًا، ثم نمارس عليه أنواع الوصل كلها.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "جداول مترابطة"
+    },
+    {
+     "value": "1970",
+     "label": "سنة تأسيس النادي"
+    },
+    {
+     "value": "4",
+     "label": "مناصب في المجلس"
+    }
+   ],
+   "narration": "نبدأ الفصل السادس عشر: تمارين على قاعدة بيانات نادي التنس. المخطط هنا أكبر، خمسة جداول مترابطة، والتمارين تبني على كل ما تعلّمناه.",
+   "duration": 18.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "dbf-16-1-p02",
+   "kicker": "المخطط",
+   "kicker_en": "The schema",
+   "title": "خمسة جداول",
+   "title_en": "Five tables",
+   "title_px": 88,
+   "item_px": 31,
+   "item_pad": 17,
+   "items": [
+    "اللاعبون والفرق والمباريات",
+    "والغرامات وأعضاء المجلس",
+    "كل جدول يصف شيئًا واحدًا",
+    "والعلاقات تربطها ببعضها"
+   ],
+   "narration": "قاعدة البيانات خمسة جداول: اللاعبون والفرق والمباريات، والغرامات وأعضاء المجلس. كل جدول يصف شيئًا واحدًا، والعلاقات تربطها ببعضها.",
+   "duration": 15.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "dbf-16-1-p03",
+   "kicker": "اللاعبون",
+   "kicker_en": "Players",
+   "title": "لا تاريخ محفوظ",
+   "title_en": "No history kept",
+   "title_px": 84,
+   "item_px": 31,
+   "item_pad": 17,
+   "items": [
+    "اللاعب الذي يترك النادي يختفي من الجدول",
+    "والعنوان الجديد يستبدل القديم",
+    "فلا تجد فيه إلا الحاضر",
+    "وهذا يغيّر شكل الأسئلة الممكنة"
+   ],
+   "narration": "جدول اللاعبين لا يحفظ تاريخًا: من يترك النادي يختفي، والعنوان الجديد يستبدل القديم. فلا تجد فيه إلا الحاضر، وهذا يغيّر شكل الأسئلة التي تستطيع طرحها.",
+   "duration": 20.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "dbf-16-1-p04",
+   "kicker": "نوعا الأعضاء",
+   "kicker_en": "Two kinds of member",
+   "title": "ترفيهي ومنافسات",
+   "title_en": "Recreational and competitive",
+   "title_px": 80,
+   "item_px": 31,
+   "item_pad": 17,
+   "items": [
+    "الترفيهي يلعب داخل النادي فقط",
+    "والمنافسات يلعب في فرق ضد أندية أخرى",
+    "ولكل منافس رقم اتحاد فريد",
+    "والترفيهي لا رقم اتحاد له"
+   ],
+   "narration": "وللنادي نوعان من الأعضاء: ترفيهي يلعب داخل النادي فقط، ومنافسات يلعب في فرق ضد أندية أخرى. ولكل منافس رقم اتحاد فريد، أما الترفيهي فلا رقم اتحاد له.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "dbf-16-1-p05",
+   "kicker": "الفرق",
+   "kicker_en": "Teams",
+   "title": "قائد وقسم",
+   "title_en": "A captain and a division",
+   "title_px": 88,
+   "item_px": 31,
+   "item_pad": 17,
+   "items": [
+    "لكل فريق قائد وقسم يتنافس فيه",
+    "ولا يلزم أن يكون القائد قد لعب له",
+    "ولا تاريخ في هذا الجدول أيضًا",
+    "فالترقية تستبدل القسم المسجّل"
+   ],
+   "narration": "لكل فريق قائد وقسم يتنافس فيه، ولا يلزم أن يكون القائد قد لعب للفريق. ولا تاريخ في هذا الجدول أيضًا، فالترقية تستبدل القسم المسجّل.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "dbf-16-1-p06",
+   "kicker": "المباريات",
+   "kicker_en": "Matches",
+   "title": "مجموعات لا نقاط",
+   "title_en": "Sets, not points",
+   "title_px": 86,
+   "item_px": 31,
+   "item_pad": 17,
+   "items": [
+    "النتيجة عدد مجموعات فائزة وخاسرة",
+    "ولا تعادل في التنس",
+    "وعدد المجموعات يُحدَّد قبل المباراة",
+    "ومن الفرق نعرف من لعب لمن"
+   ],
+   "narration": "تُسجَّل المباراة بعدد المجموعات الفائزة والخاسرة، ولا تعادل في التنس. وعدد المجموعات يُحدَّد قبل المباراة، ومن جدول الفرق نعرف من لعب لمن.",
+   "duration": 18.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "dbf-16-1-p07",
+   "kicker": "الغرامات",
+   "kicker_en": "Fines",
+   "title": "من يدفع",
+   "title_en": "Who pays",
+   "title_px": 88,
+   "item_px": 31,
+   "item_pad": 17,
+   "items": [
+    "الاتحاد يفرض الغرامة على اللاعب",
+    "والنادي هو من يدفعها",
+    "ويُسجَّل المبلغ والتاريخ بعد الدفع",
+    "وتبقى في الملف ما دام يلعب"
+   ],
+   "narration": "الغرامة يفرضها الاتحاد على اللاعب، والنادي هو من يدفعها. ويُسجَّل المبلغ والتاريخ بعد الدفع، وتبقى الغرامة في الملف ما دام اللاعب يلعب.",
+   "duration": 18.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "dbf-16-1-p08",
+   "kicker": "القيود",
+   "kicker_en": "The constraints",
+   "title": "قيود تمنع الخطأ",
+   "title_en": "Constraints that block bad data",
+   "title_px": 82,
+   "item_px": 31,
+   "item_pad": 17,
+   "code": "CONSTRAINT players_postal_code_check\n  CHECK (postal_code LIKE '______'),\nCONSTRAINT players_year_of_entry_check\n  CHECK (year_of_entry > 1969),\nCONSTRAINT players_sex_check\n  CHECK (sex IN ('M', 'F'))",
+   "code_caption": "من جدول اللاعبين في المخطط",
+   "narration": "وفي آخر كل جدول قيود تحقق ترفض القيمة غير المعقولة. فهنا يجب أن يكون تاريخ الانضمام بعد عام ألف وتسع مئة وتسعة وستين، وأن يكون الجنس أحد حرفين فقط. والرمز البريدي ست خانات بالضبط.",
+   "duration": 25.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "dbf-16-1-p09",
+   "kicker": "المجلس",
+   "kicker_en": "The board",
+   "title": "أربعة مناصب",
+   "title_en": "Four seats",
+   "title_px": 88,
+   "item_px": 31,
+   "item_pad": 17,
+   "items": [
+    "الرئيس وأمين الصندوق والأمين والعضو العام",
+    "ومجلس جديد كل أول يناير",
+    "ويُسجَّل تاريخ البداية والنهاية",
+    "ومن لا يزال نشطًا بلا تاريخ نهاية"
+   ],
+   "narration": "وللمجلس أربعة مناصب: الرئيس وأمين الصندوق والأمين والعضو العام، ويُنتخب مجلس جديد كل أول يناير. ويُسجَّل تاريخ البداية والنهاية، ومن لا يزال نشطًا يبقى بلا تاريخ نهاية.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "dbf-16-1-p10",
+   "eyebrow": "ما تحمله معك",
+   "eyebrow_en": "What you keep",
+   "title": "اقرأ المخطط أولًا",
+   "title_en": "Read the schema first",
+   "title_px": 84,
+   "item_px": 35,
+   "item_pad": 18,
+   "items": [
+    "اعرف أي جدول يحمل أي معلومة",
+    "واعرف ما لا يُحفظ من تاريخ",
+    "فالاستعلام يبدأ من المخطط",
+    "والتمرين يختبر فهمك له"
+   ],
+   "narration": "خلاصة الفصل: اقرأ المخطط قبل أن تكتب سطرًا. اعرف أي جدول يحمل أي معلومة، وما لا يُحفظ من تاريخ، فالتمرين كله يختبر فهمك للمخطط.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "dbf-16-1-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النموذج المنطقي للبيانات",
+   "title_en": "The logical data model",
+   "byline": "الفصل السابع عشر",
+   "url": "/book/database-foundations/model-logisch/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+   "narration": "وفي الفصل السابع عشر ننتقل من التمارين إلى النموذج المنطقي للبيانات، وكيف يبنى من النموذج المفاهيمي.",
+   "duration": 14.3,
+   "reveal_at": "auto"
+  }
+ ]
+}
