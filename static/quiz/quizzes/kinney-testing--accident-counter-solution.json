@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«يمكننا أيضًا إلقاء نظرة على مقاربة أخرى باستخدام [استخدام user event](https://stevekinney.com/courses/testing/accident-counter-with-user-event).»"
+    },
+    {
+      "id": "render-library",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أيّ مكتبة تُستورد render وscreen في حلّ التمرين؟",
+      "options": [
+        "react-dom/client",
+        "@testing-library/react",
+        "@testing-library/user-event",
+        "vitest نفسها"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يبدأ الحلّ بالاستيراد من «@testing-library/react» للحصول على render وscreen، ثم يستخدم fireEvent أو userEvent للنقر."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«حين يكون ممكنًا، غالبًا ما تكون كتابة الاختبارات باستخدام التنفيذ الفعلي هي الطريق الصحيح.»"
+    },
+    {
+      "id": "test-doubles-kinds",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ بدائل الاختبار تسمّيها الصفحة؟",
+      "options": [
+        "stubs وmocks وspies",
+        "fixtures وfactories وseeds",
+        "hooks وspies وstubs فقط",
+        "mocks وfixtures وsnapshots"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة «تلك البدائل (stubs) والبدائل المحاكاة (mocks) والجواسيس (spies)»، ثم تعرض بدائل لاستخدامها."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«مجالات التركيز في الاختبار اختبارات الوحدات: التحقق من النماذج وطرق التشفير»"
+    },
+    {
+      "id": "auth-example-title",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما التقنية التي يبني بها المثال نظام المصادقة إلى جانب Express؟",
+      "options": [
+        "Playwright",
+        "Mocha وChai",
+        "التطوير الموجَّه بالاختبارات مع Vitest",
+        "Jest وSupertest"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يحمل المثال عنوان «Test-Driven Development with Express and Vitest»، ويبدأ بجدول محتويات مرقّم."
     }
   ]
 }
