@@ -1596,7 +1596,7 @@
       "added": "2026-12-12"
     },
     "/book/use-the-index-luke/sql-anatomy-slow-indexes/index/": {
-      "label": "الفيديو الرابع · الفهارس البطيئة، الجزء الأول",
+      "label": "الفيديو الخامس · الفهارس البطيئة، الجزء الأول",
       "src": "https://archive.org/download/arabic-cs-library-videos/utl--slow.mp4",
       "poster": "/media/use-the-index-luke/sql-anatomy-slow-indexes--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-anatomy-slow-indexes--index.ar.vtt",
@@ -1606,7 +1606,7 @@
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/": {
-      "label": "الفيديو الثاني · العقد الورقية للفهرس",
+      "label": "الفيديو الثالث · العقد الورقية للفهرس",
       "src": "https://archive.org/download/arabic-cs-library-videos/utl--leaf.mp4",
       "poster": "/media/use-the-index-luke/sql-anatomy-the-leaf-nodes--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-anatomy-the-leaf-nodes--index.ar.vtt",
@@ -1616,7 +1616,7 @@
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-anatomy-the-tree/index/": {
-      "label": "الفيديو الثالث · شجرة البحث (B-Tree) تجعل الفهرس سريعًا",
+      "label": "الفيديو الرابع · شجرة البحث (B-Tree) تجعل الفهرس سريعًا",
       "src": "https://archive.org/download/arabic-cs-library-videos/utl--tree.mp4",
       "poster": "/media/use-the-index-luke/sql-anatomy-the-tree--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-anatomy-the-tree--index.ar.vtt",
@@ -1626,7 +1626,7 @@
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-anatomy/index/": {
-      "label": "الفيديو الأول · تشريح فهرس SQL",
+      "label": "الفيديو الثاني · تشريح فهرس SQL",
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-anatomy--index.mp4",
       "poster": "/media/use-the-index-luke/sql-anatomy--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-anatomy--index.ar.vtt",
@@ -1634,6 +1634,16 @@
       "bytes": 5176587,
       "added": "2026-12-12",
       "sha256": "96920765cc118e48e01083a07aa56e42d934dd1778dd28a0f79c7b5e326473c5"
+    },
+    "/book/use-the-index-luke/sql-preface/index/": {
+      "label": "الفيديو الأول · المطوّرون بحاجة إلى الفهرسة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/utl--pref.mp4",
+      "poster": "/media/use-the-index-luke/sql-preface--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-preface--index.ar.vtt",
+      "duration": "2:06",
+      "bytes": 3324494,
+      "sha256": "508c3bf41eb514abfd37469d39f1c84725d3c027cb34eb80d25182d9a8b4f611",
+      "added": "2026-12-13"
     },
     "/book/xv6/unix/index/": {
       "label": "الفيديو الأول · واجهات نظام التشغيل",
