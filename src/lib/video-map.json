@@ -1295,7 +1295,7 @@
       "added": "2026-12-12"
     },
     "/book/ostep/cpu-intro/index/": {
-      "label": "الفيديو الأول · التجريد: العملية",
+      "label": "الفيديو الرابع · التجريد: العملية",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-intro--index.mp4",
       "poster": "/media/ostep/cpu-intro--index-poster.jpg",
       "captions": "/media/ostep/cpu-intro--index.ar.vtt",
@@ -1303,6 +1303,16 @@
       "bytes": 7786338,
       "sha256": "5128186f66b51cc12e172ac0973785345cb23f4aeed134a7dcf283237aa8904a",
       "added": "2026-12-12"
+    },
+    "/book/ostep/cpu-mechanisms/index/": {
+      "label": "الفيديو السادس · الآلية: التنفيذ المباشر المحدود",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-mechanisms--index.mp4",
+      "poster": "/media/ostep/cpu-mechanisms--index-poster.jpg",
+      "captions": "/media/ostep/cpu-mechanisms--index.ar.vtt",
+      "duration": "3:21",
+      "bytes": 5463765,
+      "sha256": "20cdb9a722845a9c09d1b99b7e23ab42f79544d039b044a6543df97b49c61487",
+      "added": "2026-12-13"
     },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
