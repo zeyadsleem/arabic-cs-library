@@ -1,0 +1,55 @@
+{
+  "id": "mooc/part-9/index",
+  "title": "Part 9 (الجزء 9)",
+  "version": 1,
+  "questions": [
+    {
+      "id": "pages-count",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "كم صفحة يضمّها هذا القسم؟",
+      "options": [
+        "سبع صفحات",
+        "ثماني صفحات",
+        "خمس صفحات",
+        "ست صفحات"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "قائمة «صفحات هذا القسم» تعدّ ست صفحات، آخرها «مزيد من الأمثلة على الأصناف»."
+    },
+    {
+      "id": "first-page",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي صفحة تُذكر أولًا في قائمة صفحات القسم؟",
+      "options": [
+        "الكائنات كخصائص",
+        "الكائنات والمراجع",
+        "نطاق الطرق",
+        "خصائص الصنف"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«Objects and References (الكائنات والمراجع)» هو أول بند في قائمة صفحات القسم."
+    },
+    {
+      "id": "last-exercise",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي تمرين يُذكر أخيرًا في قائمة تمارين القسم؟",
+      "options": [
+        "الحيوانات الأليفة",
+        "الإرسالات الناجحة",
+        "LunchCard وPaymentTerminal",
+        "العنصر والحقيبة وعنبر الشحن"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "«العنصر والحقيبة وعنبر الشحن» هو آخر بند في قائمة تمارين القسم."
+    }
+  ]
+}

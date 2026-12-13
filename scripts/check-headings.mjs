@@ -26,6 +26,16 @@
 // Latin run in it, or that a line matches a source heading but is not marked as
 // one. Whether the English is the right English is still the reviewer's call.
 //
+
+// Courses the owner has taken out of this pass, with the instruction that did it.
+// A course listed here is reported as EXCLUDED and its violations do not count
+// toward the exit code, because the alternative is a count that reads like
+// unfinished work when it is a decision. Nothing is hidden: the row still prints
+// its numbers, and naming the course prints every line.
+const DECLARED_EXCEPTIONS = {
+  'algorithms-unplugged':
+    'the owner took this course out of the pass on 12 December (سيبك منه تجاهله خالص), so its headings stay as they are until he says otherwise',
+};
 // Usage:
 //   node scripts/check-headings.mjs                  # every course, per-course counts
 //   node scripts/check-headings.mjs kinney mooc      # named courses, every line listed
@@ -553,8 +563,17 @@ if (unaudited.length) {
   );
 }
 
-const failing = results.filter((r) => r.violations.length);
-const total = results.reduce((sum, r) => sum + r.violations.length, 0);
+const excluded = results.filter((r) => DECLARED_EXCEPTIONS[r.course]);
+const counted = results.filter((r) => !DECLARED_EXCEPTIONS[r.course]);
+const failing = counted.filter((r) => r.violations.length);
+const total = counted.reduce((sum, r) => sum + r.violations.length, 0);
+if (excluded.length) {
+  console.error(
+    `excluded (${excluded.length} course(s), declared by the owner): ${excluded
+      .map((r) => `${r.course}, ${DECLARED_EXCEPTIONS[r.course]}`)
+      .join('; ')}`,
+  );
+}
 
 if (json) {
   console.log(
@@ -567,6 +586,7 @@ if (json) {
           titles: r.titles,
           sourced: r.sourced,
           unaudited: !r.sourced,
+          excluded: Boolean(DECLARED_EXCEPTIONS[r.course]),
           violations: r.violations.length,
           noLatin: r.violations.filter((v) => v.kind === 'no-latin').length,
           noLatinTitles: r.violations.filter((v) => v.kind === 'no-latin-title').length,
@@ -591,7 +611,8 @@ if (json) {
     const lost = result.violations.filter((v) => v.kind === 'lost-marker').length;
     const clipped = result.violations.filter((v) => v.kind === 'clipped-arabic').length;
     const structural = result.violations.filter((v) => v.kind === 'structural').length;
-    const flag = result.violations.length ? 'FAIL' : 'ok  ';
+    const declared = Boolean(DECLARED_EXCEPTIONS[result.course]);
+    const flag = declared ? 'EXCL' : result.violations.length ? 'FAIL' : 'ok  ';
     console.log(
       `${flag} ${result.course.padEnd(28)} ${String(result.files).padStart(4)} pages ${String(
         result.headings,
@@ -617,9 +638,9 @@ if (json) {
     }
   }
   console.log(
-    `\n${results.length} course(s): ${results.length - failing.length} clean, ${
+    `\n${results.length} course(s): ${counted.length - failing.length} clean, ${
       failing.length
-    } with violations, ${total} violation(s)`,
+    } with violations, ${excluded.length} excluded, ${total} violation(s)`,
   );
   if (failing.length && !single) {
     console.log('name a course, or pass --verbose, to list every line');
