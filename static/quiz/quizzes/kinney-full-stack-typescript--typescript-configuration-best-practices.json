@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«فإن إعلانه صراحةً يساعد على الوضوح — ويضمن بقاء إعداداتك في مكانها إن فعّلت `\"strict\"` أو عطّلته في المستقبل.»"
+    },
+    {
+      "id": "property-init-flag",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ علم يتحقق من تهيئة خصائص الأصناف قبل استخدامها؟",
+      "options": [
+        "strictNullChecks",
+        "noImplicitAny",
+        "strictPropertyInitialization",
+        "exactOptionalPropertyTypes"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يعدد ملف tsconfig في الصفحة «\"strictPropertyInitialization\": true» بين الأعلام المعلنة صراحةً رغم تفعيل strict."
     }
   ]
 }

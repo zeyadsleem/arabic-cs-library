@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«await this.database.prepare('SELECT * FROM tasks WHERE completed = 1') : await this.database.prepare('SELECT * FROM tasks WHERE completed = 0'); return TasksSchema.parse(await query.all()); } async getTask(id: number) { const query = await this.database.prepare('SELECT * FROM tasks WHERE id = ?'); return TaskSchema.or(z.undefined()).parse(await query.get([id])); } async createTask({ task }: { task: NewTask }) { const query = await this.database.prepare( 'INSERT INTO tasks (title, description) VALUES (?, ?)', ); await query.run([task.title, task.description]); } async updateTask(id: number, task: NewTask) { const previous = TaskSchema.parse(await this.getTask(id)); const updated = { ...previous, ...task }; const query = await this.database.prepare( `UPDATE tasks SET title»"
+    },
+    {
+      "id": "data-layer-class",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الصنف الذي يغلّف قاعدة البيانات في الصفحة؟",
+      "options": [
+        "DatabaseClient",
+        "TaskRepository",
+        "TaskService",
+        "TaskClient"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الصفحة تعريف «class TaskClient» الذي يستقبل Database في الباني، وتتحقق من نتائج الاستعلامات بـTasksSchema.parse وTaskSchema.parse."
     }
   ]
 }

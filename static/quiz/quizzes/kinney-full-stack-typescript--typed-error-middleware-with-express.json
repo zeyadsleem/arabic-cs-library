@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«class NotFoundError extends Error implements AppError»"
+    },
+    {
+      "id": "app-error-interface",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الواجهة التي تصف خطأ التطبيق في الشيفرة؟",
+      "options": [
+        "AppError",
+        "ErrorResponse",
+        "HttpError",
+        "AppException"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعرض الصفحة «interface AppError extends Error { statusCode: number; code: string; details?: unknown; }»، ثم تصنع أصناف أخطاء تنفذها."
     }
   ]
 }

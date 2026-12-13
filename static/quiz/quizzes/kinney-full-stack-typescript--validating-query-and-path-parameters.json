@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«يمكننا إنشاء وسيط مشابه للتحقق من الاستعلامات والمسارات.»"
+    },
+    {
+      "id": "validate-params-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم وسيط التحقق من معاملات المسار في الشيفرة؟",
+      "options": [
+        "validateParams",
+        "checkParams",
+        "validateRoute",
+        "validateBody"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعرض الصفحة تعريف «const validateParams =» الذي يعين نتيجة parse إلى request.params ثم ينادي next، ويليه وسيط validateQuery."
     }
   ]
 }

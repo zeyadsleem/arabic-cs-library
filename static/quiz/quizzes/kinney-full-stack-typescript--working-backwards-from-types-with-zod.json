@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«وقد تغيّر type العام `z.ZodType` من ثلاثة وسائط إلى اثنين (حُذف وسيط `Def`)، لكن `satisfies z.ZodType<Task>` ما زال يعمل لأنه يستخدم الوسيط الأول فقط.»"
+    },
+    {
+      "id": "infer-function",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ دالة تتيح إنشاء أنواع من مخططات Zod؟",
+      "options": [
+        "z.shape()",
+        "z.infer()",
+        "z.type()",
+        "z.output()"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة «نعلم أننا نستطيع إنشاء أنواع من مخططات Zod باستخدام z.infer()»، ثم تعرض الحالة المعاكسة حيث النوع جاهز ونريد مطابقته بـsatisfies."
     }
   ]
 }

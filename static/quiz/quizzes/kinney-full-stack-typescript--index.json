@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«وهذا يضمن أن كل مسار يعمل فعلًا بالشكل البياني للبيانات الذي وعدت به — لا مزيد من «مفاجأة، هذا الحقل في الواقع غير معرّف».»"
+    },
+    {
+      "id": "forms-library",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مكتبة نماذج تُقرن بـZod على العميل بحسب الصفحة؟",
+      "options": [
+        "TanStack Form",
+        "Formik",
+        "React Final Form",
+        "React Hook Form"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة أن مكتبات مثل «Zod وReact Hook Form وtRPC» تأتي للإنقاذ، وتشرح كيف تتحقق مخططات النماذج على العميل ثم تنتقل إلى الخادم."
     }
   ]
 }

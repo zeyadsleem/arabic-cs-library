@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«يضمن هذا النمط تمرير أي أخطاء في المعالجات غير المتزامنة تمريرًا سليمًا إلى وسيط معالجة الأخطاء في Express.»"
+    },
+    {
+      "id": "async-wrapper-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الغلاف الذي يلفّ المعالجات غير المتزامنة؟",
+      "options": [
+        "promiseHandler",
+        "asyncHandler",
+        "asyncWrap",
+        "catchAsync"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعرض الصفحة تعريف asyncHandler الذي يمرر أي رفض إلى next عبر Promise.resolve(handler(req, res, next)).catch(next)."
     }
   ]
 }

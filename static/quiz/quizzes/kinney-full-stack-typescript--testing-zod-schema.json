@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«اختبر دوالك `.refine()` و`.superRefine()` و`.transform()` اختبارًا شاملًا للتأكد من أن منطق validation والتحويل المخصّص لديك يعمل كما هو متوقع.»"
+    },
+    {
+      "id": "test-lib-in-examples",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مكتبة اختبار تستخدمها أمثلة الصفحة؟",
+      "options": [
+        "Mocha",
+        "node:test",
+        "Jest",
+        "Vitest"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الشيفرة «import { describe, it, expect } from 'vitest';» مع تعليق «// Example using Vitest» قبل اختبار userSchema."
     }
   ]
 }

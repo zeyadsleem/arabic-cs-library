@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«أضف `onError` إلى وسيط tRPC أو استخدم وسيطًا للتسجيل.»"
+    },
+    {
+      "id": "test-db",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما قاعدة البيانات المستخدمة في اختبار الخادم؟",
+      "options": [
+        "SQLite عبر knex",
+        "SQLite في الذاكرة عبر better-sqlite3",
+        "PostgreSQL عبر Prisma",
+        "MongoDB"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تنشئ الشيفرة «db = new Database(':memory:')» من better-sqlite3 قبل كل اختبار، ثم تنادي الإجراءات عبر createCaller."
     }
   ]
 }

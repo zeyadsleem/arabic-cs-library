@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«(التحقق) من جسم الطلب باستخدام مخطط Zod.»"
+    },
+    {
+      "id": "body-parse-call",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ نداء يتحقق الوسيط من جسم الطلب؟",
+      "options": [
+        "schema.parse(request.body)",
+        "schema.parse(request.params)",
+        "schema.safeParse(request.query)",
+        "JSON.parse(request.body)"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعرض الصفحة «schema.parse(request.body); next();» داخل try، ثم تنسخته العامة التي تحفظ النوع في RequestHandler."
     }
   ]
 }

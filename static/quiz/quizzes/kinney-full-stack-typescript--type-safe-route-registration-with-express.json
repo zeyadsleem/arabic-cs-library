@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«ومع أن هذا لا يتحقق من أن `:id` في المسار يقابل `id` في نوع معاملاتك، فإنه يضمن أن تستقبل المعالجات طلبات محدّدة الأنواع تحديدًا سليمًا.»"
+    },
+    {
+      "id": "route-builder-return",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يعيده الباني route في الشيفرة؟",
+      "options": [
+        "كائن فيه path وhandlers",
+        "مصفوفة مسارات",
+        "كائن Router من Express",
+        "دالة RequestHandler"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعرض الصفحة «return { path, handlers };» داخل الباني route، ثم تسجل المسارات بتكرار المصفوفة واستدعاء app.get لكل مسار."
     }
   ]
 }

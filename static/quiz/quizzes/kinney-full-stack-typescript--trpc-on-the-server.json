@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«أنشئ ملف `trpc-context.ts` لتزويد كل إجراءات tRPC بـ **context (السياق)** اللازم:»"
+    },
+    {
+      "id": "validation-companion",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ حزمة توصف بأنها الرفيق الذي لا يكل في التحقق من المدخلات؟",
+      "options": [
+        "joi",
+        "zod",
+        "yup",
+        "superstruct"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعدد الصفحة الحزم المثبتة وتقول عن zod إنها «مكتبة للتحقق من المخططات (الرفيق الذي لا يكل في التحقق من المدخلات)»."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«return userSchema.parse(data);»"
+    },
+    {
+      "id": "shape-guard-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم حارس النوع في مثال الأشكال؟",
+      "options": [
+        "isSquare",
+        "isShape",
+        "isKind",
+        "isCircle"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الصفحة «function isCircle(shape: Shape): shape is Circle { return shape.kind === 'circle'; }»، ثم تستخدمه في calculateArea."
     }
   ]
 }

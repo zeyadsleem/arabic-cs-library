@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«لنضف بعض **validation (التحقق)** من **schema (المخطط)** إلى تطبيق Express لدينا.»"
+    },
+    {
+      "id": "new-task-schema",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُشتق NewTaskSchema من TaskSchema؟",
+      "options": [
+        "TaskSchema.omit({ id: true, completed: true })",
+        "TaskSchema.omit({ title: true })",
+        "TaskSchema.pick({ title: true })",
+        "TaskSchema.partial().omit({ id: true })"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعرض الصفحة «const NewTaskSchema = TaskSchema.omit({ id: true, completed: true });» بعد TaskSchema، ثم UpdateTaskSchema بالشكل partial().omit."
     }
   ]
 }

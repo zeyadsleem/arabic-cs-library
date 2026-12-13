@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«فيمكنك استخدام `.transform()` عدة مرات، بشرط أن يطابق نوع مخرَج كل تحويل نوع مُدخَل transform التالي.»"
+    },
+    {
+      "id": "date-refine-check",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الشرط الذي يتحقق منه المخطط قبل تحويل النص إلى Date؟",
+      "options": [
+        "أن الحقل غير فارغ",
+        "أن النص UUID صالح",
+        "أن الطول أقل من عشرة",
+        "أن النص يمثل تاريخًا صالحًا"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تستدعي الشيفرة refine على النص ثم transform إلى Date، ورسالة الفشل «Invalid date string»، أي أن التحقق يسبق التحويل."
     }
   ]
 }
