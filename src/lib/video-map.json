@@ -673,6 +673,16 @@
       "sha256": "56729b6e5bfd293257268f1339ff0d1f3b34ba039b1c82d87c11266bb7d2f1f9",
       "added": "2026-12-12"
     },
+    "/book/kinney/figma/index/": {
+      "label": "الفيديو الخامس · Figma للمطوّرين",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--figma--index.mp4",
+      "poster": "/media/kinney/figma--index-poster.jpg",
+      "captions": "/media/kinney/figma--index.ar.vtt",
+      "duration": "2:32",
+      "bytes": 3669888,
+      "sha256": "709ce5b6eddaed66159f63ed2169355821b6695ed1bc8923445339992e3a9421",
+      "added": "2026-12-13"
+    },
     "/book/kinney/full-stack-typescript/index/": {
       "label": "الفيديو السادس · TypeScript للويب الكامل",
       "src": "https://archive.org/download/arabic-cs-library-videos/kinney--full-stack-typescript--index.mp4",
