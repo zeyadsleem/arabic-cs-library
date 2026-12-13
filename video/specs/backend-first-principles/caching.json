@@ -236,6 +236,7 @@
    "id": "backend-first-principles-caching-p12",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
+   "title_en": "Where the cache lives",
    "title": "أين يعيش التخزين المؤقت",
    "title_px": 84,
    "byline": "القسم التالي: DNS والـCDN والمتصفح ونظام التشغيل",

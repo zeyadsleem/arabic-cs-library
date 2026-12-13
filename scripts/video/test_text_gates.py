@@ -152,3 +152,39 @@ class CodeCardDwellFix(unittest.TestCase):
     def test_a_card_that_reaches_the_floor_passes_silently(self):
         found, notes = self.gate(15.0, 13.0)
         self.assertEqual((found, notes), ([], []))
+
+
+class ClosingCardBilingual(unittest.TestCase):
+    """The closing card drew no title_en line, so it read Arabic-only."""
+
+    def spec(self, closing_en=None, lesson_en=True):
+        scenes_ = [
+            {"id": "p01", "template": "title", "title": "الوراثة"},
+            {"id": "p02", "template": "closing", "title": "من الواجهة إلى الآلية",
+             "eyebrow": "التالي", "eyebrow_en": "Next"},
+        ]
+        if lesson_en:
+            scenes_[0]["title_en"] = "Inheritance"
+        if closing_en is not None:
+            scenes_[1]["title_en"] = closing_en
+        return {"scenes": scenes_}
+
+    def test_a_bilingual_lesson_without_the_line_is_reported(self):
+        found = qc.gate_closing_bilingual(self.spec())
+        self.assertEqual(len(found), 1)
+        self.assertIn("title_en", found[0])
+
+    def test_the_line_passes(self):
+        self.assertEqual(qc.gate_closing_bilingual(self.spec("From API to mechanism")), [])
+
+    def test_an_arabic_only_lesson_is_left_alone(self):
+        self.assertEqual(qc.gate_closing_bilingual(self.spec(lesson_en=False)), [])
+
+    def test_the_card_renders_the_english_line(self):
+        html = scenes.closing(self.spec("From API to mechanism")["scenes"][1])
+        self.assertIn('class="title-en"', html)
+        self.assertIn("From API to mechanism", html)
+
+    def test_the_card_without_the_line_renders_no_english_div(self):
+        html = scenes.closing(self.spec()["scenes"][1])
+        self.assertNotIn('class="title-en"', html)

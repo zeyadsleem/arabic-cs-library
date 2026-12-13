@@ -295,6 +295,35 @@ def gate_text(spec):
     return problems
 
 
+def gate_closing_bilingual(spec):
+    """A closing card must carry its English title when its siblings do.
+
+    The closing template rendered the eyebrow in both languages (التالي · Next)
+    but had no line for title_en at all, so every closing card in the library
+    read Arabic-only while the takeaway and section cards above it carried the
+    English. The template now draws the line; this gate makes sure the spec
+    supplies it, so the card cannot go back to a missing line.
+
+    A lesson with no English anywhere is left alone: an Arabic-only course is a
+    choice, a half-bilingual card is a defect.
+    """
+    scenes = spec.get("scenes") or []
+    bilingual = any((scene.get("title_en") or "").strip() for scene in scenes)
+    if not bilingual:
+        return []
+    problems = []
+    for scene in scenes:
+        if scene.get("template") != "closing":
+            continue
+        if (scene.get("title_en") or "").strip():
+            continue
+        problems.append(
+            f"{scene.get('id', '?')}: closing card {scene.get('title')!r} has no "
+            f"title_en while the lesson's other cards carry one, so the last card "
+            f"reads Arabic-only. Add the English for the line the card prints.")
+    return problems
+
+
 def gate_render(probes):
     problems = []
     for name, probe_result in probes.items():

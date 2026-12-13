@@ -216,6 +216,7 @@
    "id": "backend-first-principles-layers-p10",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
+   "title_en": "Middleware and the request context",
    "title": "الوسائط وسياق الطلب",
    "title_px": 84,
    "byline": "القسم التالي: ما يُنفَّذ في كل حدّ، وما يحمله الطلب معه",
