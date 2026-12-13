@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«على macOS، يعطيك `date -v-1H +%s` «قبل ساعة» كطابع زمني بنظام epoch.»"
+    },
+    {
+      "id": "logs-already-there",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي كان يصل إلى CloudWatch Logs منذ نشر الدالة واختبارها؟",
+      "options": [
+        "مقاييس Lambda مجمّعة كل دقيقة",
+        "كل console.log كتبته في دوال Lambda",
+        "تقارير الأخطاء من CloudWatch Alarms فقط",
+        "سجلّات توزيع CloudFront"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكّر الصفحة أنّ «كل console.log كتبته في دوال Lambda لديك كان يصل إلى CloudWatch Logs منذ نشر دالة Lambda واختبارها»."
     }
   ]
 }

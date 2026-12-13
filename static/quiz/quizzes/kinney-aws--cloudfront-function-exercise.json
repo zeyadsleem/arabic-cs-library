@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«**`legacy-redirect`**—دالة **viewer request (طلب مشاهد)** تعيد توجيه الطلبات إلى `/old-path` نحو `/new-path` برمز حالة 301.»"
+    },
+    {
+      "id": "headers-on-vercel",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تهيّئ رؤوس الأمان على Vercel أو Netlify بحسب الصفحة؟",
+      "options": [
+        "في ملف vercel.json أو _headers",
+        "في سياسة رؤوس استجابة CloudFront",
+        "في سياسة حاوية S3",
+        "في دالة CloudFront من نوع viewer-response"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تقارن الصفحة المنصّات: «على Vercel أو Netlify، تهيّئ رؤوس الأمان في ملف vercel.json أو _headers»، بخلاف سياسة CloudFront على AWS."
     }
   ]
 }

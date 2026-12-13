@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«احفظ معرّف التوزيع (`E1A2B3C4D5E6F7`) واسم النطاق (`d1234abcdef.cloudfront.net`).»"
+    },
+    {
+      "id": "oac-effect",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تُبقيه Origin Access Control على الحاوية؟",
+      "options": [
+        "حاوية منسوخة إلى منطقة ثانية",
+        "حاوية S3 خاصة مع السماح لـ CloudFront بقراءة الملفات",
+        "حاوية خاصة يقرأها المستخدمون مباشرة",
+        "حاوية عامة يقرأها الجميع عبر رابط S3"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تشرح الصفحة لماذا ينجح الحل: «تُبقي Origin Access Control (OAC) حاوية S3 خاصة مع السماح لـ CloudFront بقراءة الملفات»."
     }
   ]
 }
