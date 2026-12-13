@@ -273,22 +273,64 @@ def normalise_clip(src, out, sr=48000):
     6 dB of peak headroom keeps the crest near 13 dB and costs nothing audible,
     so the whole track reaches the mux with room to work.
     """
+    if os.path.abspath(src) == os.path.abspath(out):
+        # ffmpeg refuses a source that is also its destination, and a build that
+        # swallowed that refusal would go on to reuse whatever processed clip was
+        # already on disk: the gates then pass on audio nobody recorded. Stage the
+        # raw clip somewhere else instead.
+        raise SystemExit(
+            f"normalise_clip: {src} is both the source and the destination. The "
+            f"raw clip has to live outside the processed clip directory, because "
+            f"ffmpeg cannot read and write the same file and the previous "
+            f"processed clip would be reused silently.")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", src, "-ac", "1",
                     "-ar", str(sr), "-af", "loudnorm=I=-16:TP=-6:LRA=11",
                     "-c:a", "pcm_s16le", out], check=True)
     return out
 
 
+def require_reveal_audio(scene, has_audio):
+    """A card whose reveal is timed from the voice cannot be built without it.
+
+    reveal_at "auto" is resolved from the pause in the scene's narration clip. Run
+    the cards stage without --audio-dir and the reveal silently becomes 0: no B
+    state is rendered, nothing animates, and every gate still passes, because a
+    card that never reveals is a card with nothing wrong in it. It reached a
+    delivered video that way, so the build refuses instead.
+    """
+    reveal = scene.get("reveal_at", 0)
+    if reveal == "auto" and not has_audio:
+        raise SystemExit(
+            f"{scene.get('id', '?')}: reveal_at is 'auto', which is timed from the "
+            f"narration clip, and no --audio-dir was given. Built without its clip "
+            f"the card comes out with reveal_at 0, so nothing reveals and every gate "
+            f"still passes. Run the cards stage with --audio-dir.")
+
+
 def narration_track(clips, scene_list, durations, workdir):
     clip_dir = os.path.join(workdir, "clips")
+    raw_dir = os.path.join(workdir, "raw-clips")
     os.makedirs(clip_dir, exist_ok=True)
+    os.makedirs(raw_dir, exist_ok=True)
     parts = []
     lead = silence(LEAD, os.path.join(workdir, "lead.wav"))
     tail = silence(TAIL, os.path.join(workdir, "tail.wav"))
     parts.append(lead)
     for scene in scene_list:
-        parts.append(normalise_clip(clips[scene["id"]],
-                                    os.path.join(clip_dir, f"{scene['id']}.wav")))
+        sid = scene["id"]
+        # The raw clip is staged into the work directory first, so a replacement
+        # copied over the previous raw file can never also be the destination. The
+        # processed clip is then deleted before it is rebuilt: a normalise pass that
+        # fails must not leave the previous clip for the mux to reuse, because the
+        # audio gates would pass on audio nobody recorded.
+        staged = os.path.join(raw_dir, f"{sid}.wav")
+        if os.path.exists(staged):
+            os.remove(staged)
+        shutil.copyfile(clips[sid], staged)
+        out = os.path.join(clip_dir, f"{sid}.wav")
+        if os.path.exists(out):
+            os.remove(out)
+        parts.append(normalise_clip(staged, out))
     parts.append(tail)
     return concat_audio(parts, os.path.join(workdir, "narration.wav"), workdir)
 
@@ -440,8 +482,14 @@ def main(argv=None):
         # stale card in the mux and a stale verdict on disk.
         for i, scene in enumerate(scene_list):
             scene = dict(scene)
+            require_reveal_audio(scene, has_audio)
             scene["duration"] = durations[i]
+            spec_reveal = scene.get("reveal_at", 0)
             scene["reveal_at"] = built[i].get("reveal_at") or 0
+            # A card recorded with reveal_at 0 while the spec asks for an automatic
+            # reveal is the stale copy of a build that ran without its clips.
+            if spec_reveal == "auto" and not built[i].get("reveal_at"):
+                stale = True
             body = scene_lib.build(scene)
             page_a = theme.page(body, "A", scene.get("extra_css", ""), head_right, head_left)
             stale = render.card_is_stale(built[i]["a_png"], page_a)
@@ -462,6 +510,7 @@ def main(argv=None):
             scene["duration"] = durations[i]
             body = scene_lib.build(scene)
             a_png = os.path.join(png_dir, f"{scene['id']}-A.png")
+            require_reveal_audio(scene, has_audio)
             reveal = scene.get("reveal_at", 0)
             if reveal == "auto" and has_audio:
                 # The card completes on the first real pause after the voice starts.

@@ -1,0 +1,88 @@
+"""The two build hazards that let a wrong video pass every gate.
+
+1. A clip replaced by copying it over the raw audio, then a re-run of the clip
+   pass: ffmpeg refuses a source that is also its destination, the previous
+   processed clip stays on disk, and the build reuses it. The audio gates then
+   pass on audio nobody recorded, which is the worst failure mode because it
+   looks like success.
+2. The cards stage run without the clips: every reveal_at "auto" resolves to 0,
+   no card ever reveals, and every gate passes because a card that never reveals
+   has nothing wrong in it.
+
+Run from the repo root: python3 -m unittest scripts.video.test_build_guards
+"""
+
+import os
+import shutil
+import subprocess
+import tempfile
+import unittest
+
+from scripts.video import build
+
+
+def a_wav(path, seconds=0.4, freq=220):
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+                    f"sine=frequency={freq}:duration={seconds}", "-ac", "1",
+                    "-ar", "48000", path], check=True)
+    return path
+
+
+class RevealNeedsItsClip(unittest.TestCase):
+    def test_an_auto_reveal_without_clips_is_refused(self):
+        with self.assertRaises(SystemExit) as caught:
+            build.require_reveal_audio({"id": "p03", "reveal_at": "auto"}, False)
+        self.assertIn("reveal_at", str(caught.exception))
+        self.assertIn("--audio-dir", str(caught.exception))
+
+    def test_an_auto_reveal_with_clips_is_fine(self):
+        build.require_reveal_audio({"id": "p03", "reveal_at": "auto"}, True)
+
+    def test_an_explicit_reveal_needs_no_clip(self):
+        build.require_reveal_audio({"id": "p03", "reveal_at": 2.5}, False)
+
+    def test_a_card_with_no_reveal_needs_no_clip(self):
+        build.require_reveal_audio({"id": "p03"}, False)
+
+
+class ClipPassStagesItsSource(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp(prefix="clip-pass-")
+        self.raw = os.path.join(self.tmp, "raw")
+        os.makedirs(self.raw)
+        self.work = os.path.join(self.tmp, "work")
+        os.makedirs(self.work)
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def test_the_same_file_is_refused_before_ffmpeg_runs(self):
+        path = a_wav(os.path.join(self.raw, "p01.wav"))
+        with self.assertRaises(SystemExit) as caught:
+            build.normalise_clip(path, path)
+        self.assertIn("both the source and the destination", str(caught.exception))
+
+    def test_the_raw_clip_is_copied_out_and_the_processed_one_is_rebuilt(self):
+        clips = {"p01": a_wav(os.path.join(self.raw, "p01.wav"), 0.4, 220),
+                 "p02": a_wav(os.path.join(self.raw, "p02.wav"), 0.5, 330)}
+        scenes = [{"id": "p01"}, {"id": "p02"}]
+        # A leftover processed clip from an earlier run, with the wrong audio in it.
+        processed = os.path.join(self.work, "clips")
+        os.makedirs(processed)
+        a_wav(os.path.join(processed, "p01.wav"), 1.5, 880)
+        before = os.path.getsize(os.path.join(processed, "p01.wav"))
+
+        build.narration_track(clips, scenes, [0.4, 0.5], self.work)
+
+        self.assertTrue(os.path.exists(os.path.join(self.work, "raw-clips", "p01.wav")))
+        self.assertNotEqual(os.path.getsize(os.path.join(processed, "p01.wav")), before)
+        self.assertTrue(os.path.exists(os.path.join(self.work, "narration.wav")))
+
+    def test_a_replacement_copied_over_the_raw_clip_still_builds(self):
+        # This is the shape that failed: the new clip lands on the old raw path.
+        path = a_wav(os.path.join(self.raw, "p01.wav"), 0.4, 220)
+        scenes = [{"id": "p01"}]
+        build.narration_track({"p01": path}, scenes, [0.4], self.work)
+        a_wav(path, 0.6, 440)
+        build.narration_track({"p01": path}, scenes, [0.6], self.work)
+        self.assertTrue(os.path.exists(os.path.join(self.work, "narration.wav")))
