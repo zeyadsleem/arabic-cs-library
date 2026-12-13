@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«وتستطيع استئناف الجلسات، ومتابعة أحدث جلسة، وتسليم العمل إلى السحابة عندما تسبق طلب الوكيل بـ `&`:»"
+    },
+    {
+      "id": "cli-modes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ أوضاع تدعمها واجهة الطرفية في Cursor؟",
+      "options": [
+        "أوضاع Agent و Plan و Ask",
+        "أوضاع Chat و Edit و Fix",
+        "أوضاع Review و Merge و Deploy",
+        "وضعان فقط: Agent و Plan دون Ask"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تقول الصفحة إنّ واجهة الطرفية «تدعم واجهة الطرفية أوضاع Agent و Plan و Ask»، وتستطيع استئناف الجلسات وتسليم العمل إلى السحابة."
     }
   ]
 }
