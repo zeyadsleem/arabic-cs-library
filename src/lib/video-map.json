@@ -4125,6 +4125,56 @@
       "bytes": 2175117,
       "sha256": "fdfec48eaaa9080c9838c65179cfe893349c70779b7ef1ad6aab0b1b706e1510",
       "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch12-simple-graphs/index/": {
+      "label": "الفصل الثاني عشر · الجزء الأول · الرسوم البيانية البسيطة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch12-simple-graphs--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch12-simple-graphs--index.ar.vtt",
+      "duration": "2:54",
+      "bytes": 4490993,
+      "sha256": "cbe6966cef5fa9a1b0687783d261745144b7b514664def3b47f64f19a85dffc2",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch12-simple-graphs/sec-coloring/": {
+      "label": "الفصل الثاني عشر · الجزء الثاني · التلوين",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--sec-coloring.mp4",
+      "poster": "/media/mathematics-for-cs/ch12-simple-graphs--sec-coloring-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch12-simple-graphs--sec-coloring.ar.vtt",
+      "duration": "2:50",
+      "bytes": 4538193,
+      "sha256": "56936d456b00fb2478081874999efeb5b25f75f21fc900ebae6348d223681ab2",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch12-simple-graphs/sec-forests-and-trees/": {
+      "label": "الفصل الثاني عشر · الجزء الثالث · الغابات والأشجار",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--sec-forests-and-trees.mp4",
+      "poster": "/media/mathematics-for-cs/ch12-simple-graphs--sec-forests-and-trees-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch12-simple-graphs--sec-forests-and-trees.ar.vtt",
+      "duration": "2:36",
+      "bytes": 4167931,
+      "sha256": "feb2f78d56f18f1729f067e7628161eaf2d48f6799fe70b8af964edebe3eb013",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch15-cardinality-rules/index/": {
+      "label": "الفصل الخامس عشر · الجزء الأول · قواعد العدّ",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch15-cardinality-rules--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch15-cardinality-rules--index.ar.vtt",
+      "duration": "2:42",
+      "bytes": 4235604,
+      "sha256": "3a791e94fd3d66f6f9b6b54a93bc74a839b8f23a976304172e16ce5020f1a7b7",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch15-cardinality-rules/sec-combinatorial-proofs/": {
+      "label": "الفصل الخامس عشر · الجزء الثاني · البراهين التوافقية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--sec-combinatorial-proofs.mp4",
+      "poster": "/media/mathematics-for-cs/ch15-cardinality-rules--sec-combinatorial-proofs-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch15-cardinality-rules--sec-combinatorial-proofs.ar.vtt",
+      "duration": "2:43",
+      "bytes": 4371551,
+      "sha256": "a9593676e92e72c84c2be2ebb00237fa3638ef42c538008cbe74b2f5d9535662",
+      "added": "2026-12-14"
     }
   }
 }
