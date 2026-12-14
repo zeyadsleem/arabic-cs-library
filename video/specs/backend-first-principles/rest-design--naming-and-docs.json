@@ -1,0 +1,139 @@
+{
+  "id": "backend-first-principles/rest-design--naming-and-docs",
+  "book": "backend-first-principles",
+  "title": "Naming, consistency and documentation (الاتساق: أهم صفة في واجهتك)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter eleven · REST design (الفصل الحادي عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "Chapter eleven · REST design (الفصل الحادي عشر · تصميم الواجهة)",
+      "title": "الاتساق: أهم صفة في واجهتك",
+      "title_en": "Naming, consistency and documentation",
+      "title_px": 72,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "الواجهة المتسقة تُتعلَّم مرة واحدة",
+      "stats": [
+        {
+          "value": "1",
+          "label": "نسق واحد لكل المسارات"
+        },
+        {
+          "value": "0",
+          "label": "حقل يُسمّى باسمين"
+        },
+        {
+          "value": "2",
+          "label": "ما يُحفظ كما هو: الأسماء والشكل"
+        }
+      ],
+      "id": "bfp-bnam-p01",
+      "reveal_at": "auto",
+      "narration": "حين تنتهي من المورد الأول وتنتقل إلى الثاني، تجده يسير على النسق نفسه. وهذا التشابه ليس كسلًا في التصميم، بل هو ما يجعل الواجهة تُتعلَّم مرة واحدة.",
+      "duration": 14.2
+    },
+    {
+      "template": "section",
+      "kicker": "مسارات تتشابه لأن المعنى يتشابه",
+      "kicker_en": "Paths that look alike because the meaning is alike",
+      "title": "نسق واحد يتكرّر",
+      "title_en": "One pattern, repeated",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "اسم المجموعة جمعًا بحروف صغيرة",
+        "ثم المعرّف للمورد الواحد",
+        "ثم الأفعال نفسها على الأشكال نفسها"
+      ],
+      "id": "bfp-bnam-p02",
+      "reveal_at": 3.6,
+      "narration": "فاسم المجموعة جمعًا بحروف صغيرة، ثم المعرّف للمورد الواحد، ثم نفس الأفعال على نفس الأشكال.",
+      "duration": 11.3,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "section",
+      "kicker": "لا تُغيّر أسماء الحقول",
+      "kicker_en": "Do not change field names",
+      "title": "الحقل باسمه في كل مورد",
+      "title_en": "One name for one field",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "من يقرأ التوثيق مرة يعرف الاسم",
+        "تغيير الاسم يُفاجئه في الخطأ التالي",
+        "ورتّب الطلب والاستجابة بالشكل نفسه"
+      ],
+      "id": "bfp-bnam-p03",
+      "reveal_at": 2.7,
+      "narration": "والخطأ الذي يحذر منه المؤلف أن تسمّي الحقل في مورد وصفًا، وفي آخر اختصارًا له. فالقاعدة أن تبقى أسماء الحقول كما هي عبر الموارد كلها.",
+      "duration": 12.7,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "رتّب أدواتك كواجهتك",
+      "title_en": "Arrange your tools as your interface",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "مجلد لكل مورد في أداة الاستدعاء",
+        "فيصير المجلد خريطة للواجهة",
+        "واستدعاء طلب بعد شهور يصير سهلًا"
+      ],
+      "id": "bfp-bnam-p04",
+      "reveal_at": 3.0,
+      "narration": "ورتّب طلبات كل مورد في مجلد داخل أداة استدعاء الواجهة. فيصير المجلد نفسه خريطة للواجهة، ويصير استدعاء أي طلب بعد شهور أمرًا سهلًا.",
+      "duration": 13.0,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قواعد البيانات",
+      "title_en": "Why backends lean on databases",
+      "title_px": 96,
+      "byline": "الفصل التالي: قواعد البيانات",
+      "url": "/book/backend-first-principles/databases/index/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+      "id": "bfp-bnam-p05",
+      "reveal_at": "auto",
+      "narration": "وبهذا نغادر تصميم الواجهة إلى قواعد البيانات نفسها.",
+      "duration": 6.91
+    }
+  ],
+  "provenance": {
+    "page": "content/backend-first-principles/rest-design--naming-and-docs.md",
+    "narration_source": "Taken from the delivered .vtt (static/media/backend-first-principles/rest-design--naming-and-docs.ar.vtt): each scene's narration is the cues that fall inside that scene",
+    "durations_source": "measured from the delivered mp4 in archive.org item arabic-cs-library-videos-2 (backend-first-principles--rest-design--naming-and-docs.mp4, 1584017 bytes, 58.110 s): scene boundaries read off the file's own cuts",
+    "observed_card_text": "Five scenes: a title card, two section cards, a takeaway and a closing card. The running head prints 'Chapter eleven · REST design (الفصل الحادي عشر)' on the left and 'Backend from First Principles (هندسة الخلفية من المبادئ الأولى)' on the right. The title card prints the eyebrow 'Chapter eleven · REST design (الفصل الحادي عشر · تصميم الواجهة)', the title 'الاتساق: أهم صفة في واجهتك', the English line 'Naming, consistency and documentation', the byline 'المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب', the lede 'الواجهة المتسقة تُتعلَّم مرة واحدة' and three stats: 1 'نسق واحد لكل المسارات', 0 'حقل يُسمّى باسمين', 2 'ما يُحفظ كما هو: الأسماء والشكل'. p02 prints 'Paths that look alike because the meaning is alike (مسارات تتشابه لأن المعنى يتشابه)' over 'One pattern, repeated' and 'نسق واحد يتكرّر' with three lines: اسم المجموعة جمعًا بحروف صغيرة · ثم المعرّف للمورد الواحد · ثم الأفعال نفسها على الأشكال نفسها. p03 prints 'Do not change field names (لا تُغيّر أسماء الحقول)' over 'One name for one field' and 'الحقل باسمه في كل مورد' with three lines: من يقرأ التوثيق مرة يعرف الاسم · تغيير الاسم يُفاجئه في الخطأ التالي · ورتّب الطلب والاستجابة بالشكل نفسه. p04 is the takeaway: 'The takeaway (الخلاصة)' over 'Arrange your tools as your interface' and 'رتّب أدواتك كواجهتك' with three lines. p05 closes on 'Next (التالي)' with 'Why backends lean on databases' above 'قواعد البيانات', the byline 'الفصل التالي: قواعد البيانات', the url /book/backend-first-principles/databases/index/ and the note 'هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية'. The English line sits at the left margin of the text column on every card that carries one.",
+    "card_means": {
+      "p01_title": 4.01,
+      "p02_section": 3.34,
+      "p03_section": 4.45,
+      "p04_takeaway": 4.95,
+      "p05_closing": 2.04
+    },
+    "card_means_note": "Mean absolute pixel difference per card against the delivered frame at the end of each scene, on a 480x250 grey reduction. The words, their order, the type scale and the row pitch match; the cards do not reach the floor this comparison hits on identical text (1.05 to 1.25 on the hono clips). The residual sits on the kicker and title rows, where a two-pixel vertical difference over 88 px type dominates the mean, and a top-offset sweep of the card body (190 to 198 px) and a type sweep (68 to 104 px titles, 28 to 36 px items, 12 to 24 px padding) do not close it. Left measured, not nudged with a hand-placed offset."
+  },
+  "version": 1
+}
