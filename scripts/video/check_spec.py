@@ -130,6 +130,30 @@ def _own_page_key(path, spec, structure):
     return (spec.get("book"), chapter, slug)
 
 
+_BOOK_NUMBERS = {}
+
+
+def _book_prints_numbers(book, titles):
+    """Does any page in this book print a chapter number in its own h1?"""
+    if book in _BOOK_NUMBERS:
+        return _BOOK_NUMBERS[book]
+    answer = bool(qc.book_nav_numbers(book))
+    sections = "src/lib/generated/sections"
+    if not answer and os.path.isdir(sections):
+        prefix = book + "__"
+        for name in os.listdir(sections):
+            if not name.startswith(prefix):
+                continue
+            chapter, _, rest = name[len(prefix):].partition("--")
+            slug = rest[:-5] if rest.endswith(".json") else rest
+            title = titles.get((book, chapter, slug))
+            if title and qc._title_number(title) is not None:
+                answer = True
+                break
+    _BOOK_NUMBERS[book] = answer
+    return answer
+
+
 def _load_numbering(path):
     """book_slug -> state, from the per-book table. Comment lines are not rows."""
     import csv as _csv
@@ -343,9 +367,14 @@ def main(argv=None):
         for note in qc.head_chapter_notes(spec, numbering.get(spec.get("book") or "")):
             lead_notes.append(f"{os.path.basename(path)}: {note}")
         own = _own_page_key(path, spec, _structure(spec.get("book") or ""))
-        for note in qc.card_ordinal_notes(spec, _structure(spec.get("book") or ""), own, titles,
-                                        qc.book_nav_numbers(spec.get("book") or "")):
-            lead_notes.append(f"{os.path.basename(path)}: {note}")
+        book = spec.get("book") or ""
+        nav = qc.book_nav_numbers(book)
+        class_a, class_b, _unjudged = qc.card_ordinal_classes(
+            spec, _structure(book), own, titles, nav, _book_prints_numbers(book, titles))
+        for note in class_a:
+            lead_notes.append(f"CLASS A {os.path.basename(path)}: {note}")
+        for note in class_b:
+            lead_notes.append(f"CLASS B {os.path.basename(path)}: {note}")
 
     floor, floor_specs = _coverage_floor()
     partial = floor_specs is not None and checked < floor_specs

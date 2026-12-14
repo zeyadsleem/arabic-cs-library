@@ -127,44 +127,71 @@ class HeadChapterInvention(unittest.TestCase):
 
 
 class CardOrdinalAgainstItsPage(unittest.TestCase):
-    """The card is judged against its own referent: head and eyebrow the clip's page,
-    the closing byline and title the destination."""
+    """Class A contradicts a number the book prints; class B prints one where it prints none."""
 
     structure = {"chapters": [{"key": "a"}, {"key": "b"}, {"key": "c"}, {"key": "d"}]}
 
-    def test_a_head_matching_the_clips_own_page_is_clean(self):
-        spec = {"book": "x", "head_right": "Chapter three", "scenes": [
-            {"id": "s1", "template": "closing", "byline": "الفصل الرابع", "url": "/book/x/d/index/"}]}
-        self.assertEqual(qc.card_ordinal_notes(spec, self.structure, ("x", "c", "index")), [])
+    def classes(self, spec, titles=None, nav=None, numbers=False):
+        return qc.card_ordinal_classes(spec, self.structure, ("x", "c", "index"), titles, nav, numbers)
 
-    def test_a_head_disagreeing_with_the_clips_page_is_a_finding(self):
-        spec = {"book": "x", "head_right": "Chapter one", "scenes": []}
-        notes = qc.card_ordinal_notes(spec, self.structure, ("x", "c", "index"))
-        self.assertEqual(len(notes), 1)
-        self.assertIn("head", notes[0])
+    def test_a_head_agreeing_with_its_page_is_clean(self):
+        class Titles:
+            def get(self, key):
+                return "Chapter 3 Something" if key else None
+        spec = {"book": "x", "head_right": "Chapter three", "scenes": []}
+        a, b, u = self.classes(spec, Titles())
+        self.assertEqual((a, b), ([], []))
 
-    def test_a_closing_byline_naming_the_destination_position_is_clean(self):
-        spec = {"book": "x", "scenes": [
-            {"id": "s1", "template": "closing", "byline": "الفصل الرابع", "url": "/book/x/d/index/"}]}
-        self.assertEqual(qc.card_ordinal_notes(spec, self.structure, ("x", "c", "index")), [])
-
-    def test_a_closing_byline_disagreeing_with_the_destination_is_a_finding(self):
-        spec = {"book": "x", "scenes": [
-            {"id": "s1", "template": "closing", "byline": "الفصل الثاني", "url": "/book/x/d/index/"}]}
-        notes = qc.card_ordinal_notes(spec, self.structure, ("x", "c", "index"))
-        self.assertEqual(len(notes), 1)
-        self.assertIn("destination", notes[0])
-
-    def test_the_page_title_wins_over_the_structure_position(self):
+    def test_a_head_contradicting_its_page_is_class_a(self):
         class Titles:
             def get(self, key):
                 return "Chapter 9 Something" if key else None
-        spec = {"book": "x", "head_right": "Chapter nine", "scenes": []}
-        self.assertEqual(qc.card_ordinal_notes(spec, self.structure, ("x", "c", "index"), Titles()), [])
+        spec = {"book": "x", "head_right": "Chapter three", "scenes": []}
+        a, b, u = self.classes(spec, Titles())
+        self.assertEqual(len(a), 1)
+        self.assertIn("should print 9", a[0])
+
+    def test_a_closing_byline_naming_the_destination_number_is_clean(self):
+        class Titles:
+            def get(self, key):
+                return "Chapter 4 Destination" if key else None
+        spec = {"book": "x", "scenes": [
+            {"id": "s1", "template": "closing", "byline": "الفصل الرابع", "url": "/book/x/d/index/"}]}
+        a, b, u = self.classes(spec, Titles())
+        self.assertEqual((a, b), ([], []))
+
+    def test_a_closing_byline_contradicting_the_destination_is_class_a(self):
+        class Titles:
+            def get(self, key):
+                return "Chapter 4 Destination" if key else None
+        spec = {"book": "x", "scenes": [
+            {"id": "s1", "template": "closing", "byline": "الفصل الثاني", "url": "/book/x/d/index/"}]}
+        a, b, u = self.classes(spec, Titles())
+        self.assertEqual(len(a), 1)
+        self.assertIn("should print 4", a[0])
+
+    def test_an_ordinal_on_a_book_that_numbers_nothing_is_class_b(self):
+        spec = {"book": "x", "head_right": "Chapter three", "scenes": []}
+        a, b, u = self.classes(spec, None, None, False)
+        self.assertEqual(a, [])
+        self.assertEqual(len(b), 1)
+        self.assertIn("numbers nothing", b[0])
+
+    def test_a_page_without_a_number_in_a_numbered_book_is_unjudged(self):
+        spec = {"book": "x", "head_right": "Chapter three", "scenes": []}
+        a, b, u = self.classes(spec, None, None, True)
+        self.assertEqual((a, b), ([], []))
+        self.assertEqual(len(u), 1)
+
+    def test_the_book_nav_decides_before_the_page_title(self):
+        spec = {"book": "x", "head_right": "Chapter 0", "scenes": []}
+        a, b, u = self.classes(spec, None, {"c": 0}, True)
+        self.assertEqual((a, b), ([], []))
 
     def test_an_unresolved_referent_is_skipped_not_guessed(self):
         spec = {"book": "x", "head_right": "Chapter one", "scenes": []}
-        self.assertEqual(qc.card_ordinal_notes(spec, self.structure, None), [])
+        a, b, u = qc.card_ordinal_classes(spec, self.structure, None, None, None, False)
+        self.assertEqual((a, b, u), ([], [], []))
 
 
 if __name__ == "__main__":

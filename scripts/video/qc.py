@@ -1456,26 +1456,26 @@ def _referent_position(structure, key, titles, nav=None):
     return _title_number(title), (title or "")
 
 
-def card_ordinal_notes(spec, structure, own_key, titles=None, nav=None):
-    """A card's chapter ordinal must equal the number its own referent shows.
+def card_ordinal_classes(spec, structure, own_key, titles=None, nav=None, book_prints_numbers=False):
+    """Split a card ordinal into class A and class B, which are different defects.
 
-    Two referents, and getting them backwards turns every correct card in the library
-    into a finding: the running head and the eyebrow name the clip's own page, the
-    closing byline and title name the destination.
+    Class A: the card contradicts a number its book actually prints. The destination
+    page's h1, or the book's own nav, prints a number and the card prints another. These
+    are wrong today and they are the priority.
 
-    The referent decides through its own title first and the position the reader prints
-    second. ostep prints Chapter 5 on a page whose title is Chapter 5 and sits seventh
-    in our structure: the card is right and our count is the odd one out. hello-algo's
-    titles carry no number, so its cards are judged against the reader's 1 / 19 and 6 /
-    19, and the two-too-high cards are findings. hono's bylines agree with 7 / 8 and
-    8 / 8 and are clean; the one card that titled itself الفصل الخامس: فهم HTTP on a
-    third-party middleware page was wrong on the subject, not the number.
+    Class B: the card prints an ordinal on a book that numbers nothing at all. There is
+    nothing to contradict, because the book never gives a chapter number; the card is
+    our sequence position dressed as the book's. A defect of presentation, not of fact,
+    and it is fixed book by book as each book is next opened for real work.
 
-    Report-only. One finding per card, naming the referent, the number on the card and
-    the number the referent shows. A card whose referent cannot be resolved is skipped
-    rather than guessed at.
+    Where the page prints no number but the book does number its chapters somewhere we do
+    not hold, the card is left unjudged rather than guessed at: that is the third bucket
+    and it is reported as a count, not as a finding.
+
+    The two referents never change: the running head and the eyebrow name the clip's own
+    page, the closing byline and title name the destination.
     """
-    notes = []
+    class_a, class_b, unjudged = [], [], []
     scenes = spec.get("scenes") or []
     own = _referent_position(structure, own_key, titles, nav)
 
@@ -1484,11 +1484,16 @@ def card_ordinal_notes(spec, structure, own_key, titles=None, nav=None):
             return
         shown, source = position
         if shown is None:
-            notes.append(f"{where} prints {phrase!r} but {referent} prints no chapter number "
-                         f"(h1 {source!r}), so the card should print none")
-        elif value != shown:
-            notes.append(f"{where} prints {phrase!r} but {referent} prints {shown} (h1 {source!r}), "
-                         f"so the card should print {shown}")
+            if book_prints_numbers:
+                unjudged.append(f"{where} prints {phrase!r}; {referent} prints no number but the book "
+                                f"numbers its chapters elsewhere")
+            else:
+                class_b.append(f"{where} prints {phrase!r} on {referent}, which prints no chapter number, "
+                               f"and {spec.get('book')} numbers nothing anywhere")
+            return
+        if value != shown:
+            class_a.append(f"{where} prints {phrase!r} but {referent} prints {shown} (h1 {source!r}), "
+                           f"so the card should print {shown}")
 
     for field in ("head_left", "head_right"):
         value, phrase = chapter_ordinal(spec.get(field))
@@ -1512,7 +1517,7 @@ def card_ordinal_notes(spec, structure, own_key, titles=None, nav=None):
             else:
                 position, referent = own, "the clip's own page"
             judge(f"{scene.get('id', '?')} {field}", value, phrase, position, referent)
-    return notes
+    return class_a, class_b, unjudged
 
 
 def head_notes(spec):
