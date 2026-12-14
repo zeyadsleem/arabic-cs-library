@@ -1413,8 +1413,25 @@ def gate_label_disagrees(spec, page_titles, page_labels):
     belongs here, against the label, and never against the card.
 
     Report only what the label says that the page's Arabic title does not.
+
+    A Latin gloss is not a name. Where the label and the page carry identical Arabic and
+    the label adds a gloss the page does not, the two name the same thing and the gloss
+    explains it, which the pages themselves do in places. Only differing ARABIC is a
+    defect. (main, 14 Dec 16:12)
+    """
+    problems, _glosses = gate_label_disagrees_split(spec, page_titles, page_labels)
+    return problems
+
+
+def gate_label_disagrees_split(spec, page_titles, page_labels):
+    """(labels whose Arabic names something the page does not, labels that only gloss).
+
+    The second list is report-only and is counted apart, so a policy call stays visible
+    without turning a gate red: a gate that cries wolf on a gloss costs us the real
+    mismatches it catches.
     """
     problems = []
+    glosses = []
     for scene in spec.get("scenes") or []:
         if scene.get("template") != "closing":
             continue
@@ -1440,14 +1457,24 @@ def gate_label_disagrees(spec, page_titles, page_labels):
         page_tokens = _title_tokens(arabic, arabic=True)
         extra = [t for t in _title_tokens(name, arabic=True)
                  if not any(_stem_match(t, page) for page in page_tokens)]
-        if extra:
+        if not extra:
+            continue
+        arabic_extra = [t for t in extra if not any("a" <= ch.lower() <= "z" for ch in t)]
+        gloss_extra = [t for t in extra if any("a" <= ch.lower() <= "z" for ch in t)]
+        if arabic_extra:
             problems.append((
                 key, label,
                 "%s: the video label on this page reads %r but the page's own title reads %r; "
                 "%s appears nowhere in the title, so the label is the artefact to fix. The "
                 "closing byline follows the label, so the card is not at fault here."
-                % (scene.get("id", "?"), name, arabic, ", ".join(extra))))
-    return problems
+                % (scene.get("id", "?"), name, arabic, ", ".join(arabic_extra))))
+        elif gloss_extra:
+            glosses.append((
+                key, label,
+                "%s: the label carries the page's Arabic and adds the gloss %s that the page "
+                "does not print; same name, not a defect, listed so the count stays visible"
+                % (scene.get("id", "?"), ", ".join(gloss_extra))))
+    return problems, glosses
 
 
 def gate_closing_number(spec, page_titles):

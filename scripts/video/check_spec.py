@@ -571,6 +571,8 @@ def main(argv=None):
     closing_rebuilds, closing_rebuilds_bad = qc.load_closing_rebuilds()
     bilingual_counts = [0, 0]
     closing_leads = {}
+    label_gloss_count = [0]
+    label_gloss_leads = {}
     qc.CLOSING_KNOWN_SEEN.clear()
     references = ClosingReferences(titles, PageLabels())
     licences = {}
@@ -622,7 +624,12 @@ def main(argv=None):
                         "title read and kept (%s): %s" % (reason, problem))
                 else:
                     found.append(problem)
-            for key, label, message in qc.gate_label_disagrees(spec, titles, PageLabels()):
+            label_problems, label_glosses = qc.gate_label_disagrees_split(
+                spec, titles, PageLabels())
+            label_gloss_count[0] += len(label_glosses)
+            for key, label, message in label_glosses:
+                label_gloss_leads.setdefault(path, []).append(message)
+            for key, label, message in label_problems:
                 if ("/book/%s/%s/%s/" % key, label) in reviewed_labels():
                     label_leads.setdefault(path, []).append("reviewed and kept: %s" % message)
                 else:
@@ -755,6 +762,8 @@ def main(argv=None):
         for line in found:
             print(f"  - {line}")
     print(f"{checked} spec(s) checked, {len(problems)} with problems")
+    print(f"label-gloss: {label_gloss_count[0]} label(s) carry a Latin gloss their page does "
+          f"not print; same Arabic name, so not a defect")
     print(f"closing-bilingual: {bilingual_counts[0]} spec defect(s), "
           f"{bilingual_counts[1]} card rebuild(s) queued in {qc.CLOSING_CARD_REBUILDS}")
     for row in closing_rebuilds_bad:

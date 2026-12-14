@@ -120,6 +120,29 @@ class ClosingLines(unittest.TestCase):
         self.assertEqual(len(bad), 1)
 
 
+    def _label_case(self, label, page_title):
+        titles = {("b", "c", "s"): page_title}
+        labels = {("b", "c", "s"): label}
+        spec = {"scenes": [{"id": "close", "template": "closing",
+                            "title": "x", "title_en": "x",
+                            "url": "/book/b/c/s/"}]}
+        return qc.gate_label_disagrees_split(spec, titles, labels)
+
+    def test_a_label_that_adds_a_latin_gloss_is_not_a_defect(self):
+        problems, glosses = self._label_case(
+            "الفيديو الثالث عشر · الاستثناءات (Exceptions) والتأكيدات (Assertions)",
+            "Exceptions and assertions (الاستثناءات (Exceptions) والتأكيدات)")
+        self.assertEqual(problems, [])
+        self.assertEqual(len(glosses), 1)
+        self.assertIn("not a defect", glosses[0][2])
+
+    def test_a_label_with_different_arabic_is_a_defect(self):
+        problems, glosses = self._label_case(
+            "الفيديو السادس · بند الشرط", "The where clause (بند where)")
+        self.assertEqual(len(problems), 1)
+        self.assertEqual(glosses, [])
+
+
 
 if __name__ == "__main__":
     unittest.main()
