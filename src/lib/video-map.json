@@ -1227,10 +1227,11 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/agents-robots-us--index.mp4",
       "poster": "/media/mckinsey-ar/agents-robots-us--index-poster.jpg",
       "captions": "/media/mckinsey-ar/agents-robots-us--index.ar.vtt",
-      "duration": "2:44",
-      "bytes": 4500665,
-      "sha256": "5bfad808a7ec4a8740b33c932021128669eb50158d7a848b315bf22a79789e85",
-      "added": "2026-12-12"
+      "duration": "2:57",
+      "bytes": 4965083,
+      "sha256": "3a146214329afb43190669599b7d0d0567191ee5a864eee5d66377330bcc7ddf",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/missing-semester/agentic-coding/index/": {
       "label": "الفيديو السابع · البرمجة بالوكلاء",
