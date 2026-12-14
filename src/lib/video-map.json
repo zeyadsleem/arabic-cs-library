@@ -749,32 +749,32 @@
     },
     "/book/devops-roadmap/growth/cloud/": {
       "label": "الفيديو العشرون · هندسة السحابة و FinOps",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--cloud.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--cloud-cc.mp4",
       "poster": "/media/devops-roadmap/growth--cloud-poster.jpg",
       "captions": "/media/devops-roadmap/growth--cloud.ar.vtt",
-      "duration": "1:07",
-      "bytes": 1725733,
-      "sha256": "a7e07ee5fb0fd2a524429bdb250f6c9ec402c2b513c8dd4360d3215acdcf5157",
+      "duration": "1:08",
+      "bytes": 1727412,
+      "sha256": "1353e48f2a385e28648d3bb227c56393b787b3986ea38d165a50ab14e7b64504",
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/growth/devsecops/": {
       "label": "الفيديو الثامن عشر · DevSecOps",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--devsecops.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--devsecops-cc.mp4",
       "poster": "/media/devops-roadmap/growth--devsecops-poster.jpg",
       "captions": "/media/devops-roadmap/growth--devsecops.ar.vtt",
       "duration": "1:42",
-      "bytes": 2491752,
-      "sha256": "78a22e82a524d7c75b76b07bfd80521346fc503c89b0654dbae94a6507518319",
+      "bytes": 2497768,
+      "sha256": "0ce38c18cb04fd844079239712f334b6f38ed79ccf6ed089dd397bf9c6ce5301",
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/growth/platform/": {
       "label": "الفيديو التاسع عشر · هندسة المنصّات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--platform.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--platform-cc.mp4",
       "poster": "/media/devops-roadmap/growth--platform-poster.jpg",
       "captions": "/media/devops-roadmap/growth--platform.ar.vtt",
-      "duration": "1:13",
-      "bytes": 1764075,
-      "sha256": "3b1df7d2313e1438c4fc60c0ab042fcbc6c3b14a87e9f71e669ea635db331522",
+      "duration": "1:14",
+      "bytes": 1770613,
+      "sha256": "cae496d431d9a8b28c9bb21c5df08cbe44ffbe93962b6fe449e61e1bc8abba3d",
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/interview/best-practices/": {
@@ -789,12 +789,12 @@
     },
     "/book/devops-roadmap/interview/common-questions/": {
       "label": "الفيديو السابع عشر · أسئلة المقابلات الشائعة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--interview--common-questions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--interview--common-questions-cc.mp4",
       "poster": "/media/devops-roadmap/interview--common-questions-poster.jpg",
       "captions": "/media/devops-roadmap/interview--common-questions.ar.vtt",
       "duration": "1:29",
-      "bytes": 2214857,
-      "sha256": "dbd32aac81add73210247c6f731fe16fc68eaaff70468ad2c92a8416c955b33a",
+      "bytes": 2232158,
+      "sha256": "addb8dd9080eef30d08e1c5cbce701ff9cab85219026db87892e88532f093660",
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/projects/container-best-practices/": {
@@ -1212,7 +1212,7 @@
       "added": "2026-12-13"
     },
     "/book/kinney/openclaw/index/": {
-      "label": "الفيديو السابع · مساعدك الشخصي على جهازك",
+      "label": "الفيديو السابع · مساعدك الذكي الشخصي",
       "src": "https://archive.org/download/arabic-cs-library-videos/kinney--openclaw--index.mp4",
       "poster": "/media/kinney/openclaw--index-poster.jpg",
       "captions": "/media/kinney/openclaw--index.ar.vtt",
@@ -3377,7 +3377,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/api/index/": {
-      "label": "الفيديو السابع · API",
+      "label": "الفيديو الحادي عشر · API",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--index.mp4",
       "poster": "/media/hono/api--index-poster.jpg",
       "captions": "/media/hono/api--index.ar.vtt",
@@ -3394,6 +3394,176 @@
       "duration": "1:22",
       "bytes": 2144457,
       "sha256": "1bb30894c90728b82d2bfb7e9a315c4179ba61cd89b0c58c211cb3845471e05b",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/validation/client-vs-server/": {
+      "label": "الفيديو التاسع · تحقق الواجهة لطيف، وتحقق الخادم أمان",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--validation--client-vs-server.mp4",
+      "poster": "/media/backend-first-principles/validation--client-vs-server-poster.jpg",
+      "captions": "/media/backend-first-principles/validation--client-vs-server.ar.vtt",
+      "duration": "1:04",
+      "bytes": 1800008,
+      "sha256": "bb4d7973cd1b90dc8fbc37b94ca5c0a95c1d6fffb574928cfc0ac9fb0a79ddd9",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/databases/schema-and-constraints/": {
+      "label": "الفيديو الثاني عشر · الترحيلات والقيود والمشغّلات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--schema-and-constraints.mp4",
+      "poster": "/media/backend-first-principles/databases--schema-and-constraints-poster.jpg",
+      "captions": "/media/backend-first-principles/databases--schema-and-constraints.ar.vtt",
+      "duration": "1:06",
+      "bytes": 1759083,
+      "sha256": "8ab3eb8e07bf74b911ef4575ed2bb3241e239a84ca1be964cfbf134a151ad349",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/rest-design/resources-and-paths/": {
+      "label": "الفيديو الحادي عشر · الموارد والمسارات والقدرة على التكرار",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--rest-design--resources-and-paths.mp4",
+      "poster": "/media/backend-first-principles/rest-design--resources-and-paths-poster.jpg",
+      "captions": "/media/backend-first-principles/rest-design--resources-and-paths.ar.vtt",
+      "duration": "1:04",
+      "bytes": 1739216,
+      "sha256": "66f226e49c47191f32593a513aca9fcaaffeb5e6a00228395d6f6678245166f8",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/pretty-json/": {
+      "label": "الفيديو التاسع · البرمجية الوسيطة Pretty JSON",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--pretty-json.mp4",
+      "poster": "/media/hono/middleware-builtin--pretty-json-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--pretty-json.ar.vtt",
+      "duration": "0:41",
+      "bytes": 1082959,
+      "sha256": "8196e02f30ee3adfe501825305b92a58ac4a3f61f8a77b33584a689aa47ffd77",
+      "added": "2026-12-14"
+    },
+    "/book/hono/guides/examples/": {
+      "label": "الفيديو العاشر · أمثلة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--examples.mp4",
+      "poster": "/media/hono/guides--examples-poster.jpg",
+      "captions": "/media/hono/guides--examples.ar.vtt",
+      "duration": "0:39",
+      "bytes": 926085,
+      "sha256": "8d8daa2b6cd258eed713c4c65b2dd49fcd91f60af502f70ad762eff8e05146c8",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-recursive-functions-on-nonnegative-integers/": {
+      "label": "الفصل السابع · الجزء الثاني · الدوال العودية على الأعداد الصحيحة غير السالبة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers.ar.vtt",
+      "duration": "0:37",
+      "bytes": 1201937,
+      "sha256": "798333495acaa85eb69b53784e14e2de38bb13a201d64788aa62c74dc7696ec9",
+      "added": "2026-12-14"
+    },
+    "/book/hono/helpers/dev/": {
+      "label": "الفيديو الثاني عشر · مساعد التطوير",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--dev.mp4",
+      "poster": "/media/hono/helpers--dev-poster.jpg",
+      "captions": "/media/hono/helpers--dev.ar.vtt",
+      "duration": "0:28",
+      "bytes": 685810,
+      "sha256": "70106e0f12f1b7be560484929ac2f7c9e9ebb2b076ddf61f9343a14b8426f0c6",
+      "added": "2026-12-14"
+    },
+    "/book/hono/guides/others/": {
+      "label": "الفيديو الثالث عشر · متفرقات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--others.mp4",
+      "poster": "/media/hono/guides--others-poster.jpg",
+      "captions": "/media/hono/guides--others.ar.vtt",
+      "duration": "0:37",
+      "bytes": 958126,
+      "sha256": "c5cc24ffc4caba1ea246d7d048afcb081ec8292eede4e99640e2b2d69c52fe19",
+      "added": "2026-12-14"
+    },
+    "/book/kinney/storybook/importing-fontsource-fonts/": {
+      "label": "الفيديو السادس عشر · استيراد الخطوط من Fontsource",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--storybook--importing-fontsource-fonts.mp4",
+      "poster": "/media/kinney/storybook--importing-fontsource-fonts-poster.jpg",
+      "captions": "/media/kinney/storybook--importing-fontsource-fonts.ar.vtt",
+      "duration": "1:54",
+      "bytes": 2798394,
+      "sha256": "2861d234595554ffbea83c583f21c66cbf90fe21eb8574aebcb4daab4d4d2198",
+      "added": "2026-12-14"
+    },
+    "/book/kinney/visual-studio-code/debugging-running-node-processes/": {
+      "label": "الفيديو السابع عشر · تنقيح عمليات Node قيد التشغيل",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--visual-studio-code--debugging-running-node-processes.mp4",
+      "poster": "/media/kinney/visual-studio-code--debugging-running-node-processes-poster.jpg",
+      "captions": "/media/kinney/visual-studio-code--debugging-running-node-processes.ar.vtt",
+      "duration": "2:09",
+      "bytes": 3239738,
+      "sha256": "56d3692f33aef8d0615ecf7e50f93a77ef3de53f94146a01d6df521577926577",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/validation/transformation/": {
+      "label": "الفيديو التاسع · التحويل: من نصّ الطلب إلى نوع العمل",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--validation--transformation.mp4",
+      "poster": "/media/backend-first-principles/validation--transformation-poster.jpg",
+      "captions": "/media/backend-first-principles/validation--transformation.ar.vtt",
+      "duration": "0:56",
+      "bytes": 1574302,
+      "sha256": "65b21345b1f2689c0bad638e15b8701995b2a0d21d00170255459257a7971c77",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/databases/indexes-and-performance/": {
+      "label": "الفيديو الثاني عشر · الفهارس وثمن القراءة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--indexes-and-performance.mp4",
+      "poster": "/media/backend-first-principles/databases--indexes-and-performance-poster.jpg",
+      "captions": "/media/backend-first-principles/databases--indexes-and-performance.ar.vtt",
+      "duration": "1:02",
+      "bytes": 1627655,
+      "sha256": "1f5c8689f05eb032cb732070f76c5a35d4460c5e4fe453f807bc89ef6ea08ecd",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/rest-design/pagination-and-filtering/": {
+      "label": "الفيديو الحادي عشر · الترقيم والترتيب والتصفية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--rest-design--pagination-and-filtering.mp4",
+      "poster": "/media/backend-first-principles/rest-design--pagination-and-filtering-poster.jpg",
+      "captions": "/media/backend-first-principles/rest-design--pagination-and-filtering.ar.vtt",
+      "duration": "0:58",
+      "bytes": 1614096,
+      "sha256": "9e4e98f9f66c82c1370b764d1741c09a6cd52d80224af882cf1a7d03c0d50463",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch03-logical-formulas/sec-algebra-of-propositions/": {
+      "label": "الفيديو الثالث · جبر المقولات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-algebra-of-propositions.mp4",
+      "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-algebra-of-propositions-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-algebra-of-propositions.ar.vtt",
+      "duration": "1:24",
+      "bytes": 2081268,
+      "sha256": "9756cfd226e30bc3bc71b01de3ed9990e99732f8550c9415b6a3be4fab4f216a",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch03-logical-formulas/sec-sat-problem/": {
+      "label": "الفيديو الثالث · مسألة SAT",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-sat-problem.mp4",
+      "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-sat-problem-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-sat-problem.ar.vtt",
+      "duration": "1:19",
+      "bytes": 1983625,
+      "sha256": "9668e70660a0ba73b280eebfa905a9351313003d6f0b8148200bcff61f9ec140",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch03-logical-formulas/sec-predicate-formulas/": {
+      "label": "الفيديو الثالث · الصيغ المحمولية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-predicate-formulas.mp4",
+      "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-predicate-formulas-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-predicate-formulas.ar.vtt",
+      "duration": "1:15",
+      "bytes": 1865469,
+      "sha256": "c3ea1d4a3c16b016c59822c4bbfd13c68c546bb27e43920f87c52188d5d7d9a4",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dialogue-labs/index/": {
+      "label": "حوار: المعامل",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--dialogue-labs--index.mp4",
+      "poster": "/media/ostep/dialogue-labs--index-poster.jpg",
+      "captions": "/media/ostep/dialogue-labs--index.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3505366,
+      "sha256": "4302293843f83c05bb88b0532ea6ee1d569cf5612740dc91b04b7ad341a254de",
       "added": "2026-12-14"
     }
   }
