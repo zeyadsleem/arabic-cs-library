@@ -19,3 +19,8 @@ it lives.
 
 `pipeline/` holds two forwarders (`build.py`, `provenance.py`) so a command line
 written before the move still runs. New work should call `scripts/video/`.
+
+A spec for a clip that already serves is read off the delivered file, not
+off the page or the label: see
+[`reconstructing-a-spec.md`](reconstructing-a-spec.md) for the method and the
+number that counts as a match.

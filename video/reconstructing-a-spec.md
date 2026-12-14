@@ -1,0 +1,82 @@
+# Reconstructing a spec from a clip that already serves
+
+When a row serves an MP4 and has no spec, the spec is read off the delivered
+file, not off the page and not off the label. A spec written from the label
+cannot disagree with the label, so a gate that compares them can never fail.
+
+## 1. Fetch the file the row points at
+
+Take the name from `src/lib/video-map.json`, never from a batch upload name:
+
+```
+https://archive.org/download/arabic-cs-library-videos/<stem>.mp4
+```
+
+Record the byte count and sha256 from
+`https://archive.org/metadata/arabic-cs-library-videos`, and the length from
+`ffprobe -show_entries format=duration`. The mp4's length is the truth; the
+spec's duration fields are staging estimates and must agree with it.
+
+## 2. Find the cuts
+
+```sh
+ffmpeg -v error -i CLIP.mp4 -vf "fps=10,scale=96:54,format=gray" -f rawvideo -
+```
+
+In numpy: mean absolute difference between consecutive frames. A cut is a frame
+whose difference is above 0.9; merge cuts closer than 0.6 s apart. Boundaries
+are 0, the merged cuts, and the file's duration, so the segment lengths sum to
+the file's length. `check_spec` reports a declared set that does not.
+
+Cross-check: the delivered `.vtt` cue starts land within 0.1 s of a cut. If a
+cue start sits far from any cut, the cut detection is wrong, not the caption.
+
+## 3. Transcribe each card from its frame
+
+```sh
+ffmpeg -v error -ss <mid-scene> -i CLIP.mp4 -frames:v 1 -vf scale=960:540 frame.png
+```
+
+Read the image and copy the card's own words: the kicker, the English title
+line, the Arabic title, every item, the code caption and the code. The page
+tells you what the lesson is about; the frame tells you what the card says, and
+the two are not always the same. Where they differ, the frame wins and the
+difference goes in the report.
+
+## 4. Narration
+
+If the clip carries delivered captions, each scene's narration is the cues whose
+start falls inside that scene, joined in order. If it carries none, write the
+narration and say so in `provenance.narration_source`, naming who wrote it. A
+spec that pretends to be a transcript is worse than one that says it is a
+reconstruction.
+
+## 5. Re-render and compare
+
+Build the card with `scenes.build(scene)`, wrap it in
+`theme.page(body, "B", head_left=..., head_right=...)` (state `B` is the
+revealed card), render it with `render.render`, and extract the delivered frame
+at the same mid-scene time. Downscale both to 480x270, crop the bottom 20 px
+(the delivered clip carries a progress bar there), and compare grayscale.
+
+**A match is a mean absolute difference at or below 2.0 with no pixel differing
+by more than 8.**
+
+That number was measured, not chosen. A card rebuilt from its own spec against
+its delivered frame reads 1.88 mean with zero pixels over 8. A card whose words
+match but which was rendered by an older theme reads 6.5 to 8.0 and does not
+improve for any item size or padding, so a mean above about 3 means either the
+words differ or the theme did. Check the words first, then the theme.
+
+## 6. When the file cannot be reproduced
+
+Leave the spec describing the delivered file, record the drift in `provenance`
+with both numbers (the control card's mean and this card's), and do not rebuild
+that clip to chase pixel identity. A theme that no longer exists cannot be
+matched by tuning a field.
+
+## 7. What the gates will and will not tell you
+
+`check_spec --bylines` checks the duration lead, the bylines and the closing
+card against its destination page. It does not compare a card to the delivered
+frame. That comparison is yours to take, and the number belongs in your report.
