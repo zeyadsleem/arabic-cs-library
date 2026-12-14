@@ -792,6 +792,53 @@ def gate_closing_narration(spec):
     return problems
 
 
+def gate_label_disagrees(spec, page_titles, page_labels):
+    """A page's video label must not name something other than the page's own title.
+
+    A closing card is judged against the destination page's title. When that page
+    carries a video, the label under that video is a second name for the same page,
+    and the two can drift apart: the use-the-index-luke where-clause page is titled
+    "The Where Clause (بند where)" while its label reads "الفيديو السادس · بند الشرط".
+    A card that matches the page then looks wrong against the label, so the finding
+    belongs here, against the label, and never against the card.
+
+    Report only what the label says that the page's Arabic title does not.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        key = page_key(scene.get("url"))
+        if not key:
+            continue
+        title = page_titles.get(key) if page_titles is not None else None
+        label = page_labels.get(key) if page_labels is not None else None
+        if not title or not label:
+            continue
+        _latin, arabic = split_page_title(title)
+        if not arabic:
+            continue
+        # The label's own chrome is not a name: "الفيديو السادس · بند الشرط" names the
+        # page "بند الشرط" under a running ordinal, so the ordinal prefix is dropped
+        # before the two are compared, or every page in the book would be reported.
+        # The label's chrome is not a name. Every label is built as chrome and then
+        # the name: "الفيديو السادس · بند الشرط", "الفصل الأول · الجزء الثاني · المقولات",
+        # "فيديو الفصل · الفحص (التحليل المعجمي)". The name is the last segment, so the
+        # ordinal, the chapter and the part are dropped before the comparison or every
+        # page in the book would be reported.
+        name = label.split("·")[-1].strip() or label
+        page_tokens = _title_tokens(arabic, arabic=True)
+        extra = [t for t in _title_tokens(name, arabic=True)
+                 if not any(_stem_match(t, page) for page in page_tokens)]
+        if extra:
+            problems.append(
+                "%s: the video label on this page reads %r but the page's own title reads %r; "
+                "%s appears nowhere in the title, so the label is the artefact to fix and the "
+                "closing card that matches the title is right."
+                % (scene.get("id", "?"), name, arabic, ", ".join(extra)))
+    return problems
+
+
 def gate_closing_number(spec, page_titles):
     """A number printed on a closing card must be the destination page's number.
 

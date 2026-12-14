@@ -408,7 +408,12 @@ def main(argv=None):
         if args.closings:
             found += qc.gate_closing_chapter(spec, titles)
             found += qc.gate_closing_part(spec)
-            found += qc.gate_closing_title(spec, references)
+            # The card is judged against the destination page's own title, never against
+            # its video label: when the two disagree the label is the artefact at fault,
+            # and blaming the card sends the fix to the wrong file. gate_label_disagrees
+            # reports that disagreement under its own name.
+            found += qc.gate_closing_title(spec, titles)
+            found += qc.gate_label_disagrees(spec, titles, PageLabels())
             found += qc.gate_closing_number(spec, titles)
         if args.closings or args.narration:
             # A lead, never a failure: a closing card names the destination page, so by
