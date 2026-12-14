@@ -409,7 +409,7 @@ $$
 \mathrm{det}(A) = \sum_{\pi \in S_n} \mathrm{sign}(\pi)\prod_{i\in [n]}A_{i,\pi(i)} \label{determinanteq}
 $$
 
-حيث $S_n$ هي مجموعة كل التبديلات من $[n]$ إلى $[n]$، و[إشارة التبديل](https://en.wikipedia.org/wiki/Parity_of_a_permutation) (_sign of a permutation_) $\pi$ تساوي $-1$ أسّ عدد _الانقلابات_ (_inversions_) في $\pi$ (أي الأزواج $i,j$ بحيث $i>j$ لكن $\pi(i)<\pi(j)$).
+حيث $S_n$ هي مجموعة كل التقليبات من $[n]$ إلى $[n]$، و[إشارة التقليب](https://en.wikipedia.org/wiki/Parity_of_a_permutation) (_sign of a permutation_) $\pi$ تساوي $-1$ أسّ عدد _الانقلابات_ (_inversions_) في $\pi$ (أي الأزواج $i,j$ بحيث $i>j$ لكن $\pi(i)<\pi(j)$).
 
 ويوحي هذا التعريف بأنّ حساب $\mathrm{det}(A)$ قد يتطلّب الجمع على $|S_n|$ حدًّا، وهو ما سيستغرق زمنًا أسّيًا لأنّ $|S_n| = n! > 2^n$.
 لكنّ هناك طرائق أخرى لحساب المُحدِّد.
