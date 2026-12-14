@@ -234,7 +234,7 @@
    "title": "الفصل الثاني: الترتيب بالإدراج",
    "title_en": "Chapter two: Insertion sort",
    "title_px": 96,
-   "byline": "الجزء الأول: البحث والترتيب · من الكتاب نفسه",
+   "byline": "الفيديو الأول · البحث الثنائي",
    "url": "/book/algorithms-unplugged/ch01_binary_search/index/",
    "note": "الترتيب هو الذي جعل البحث سريعًا، والفصل الثاني يعلّمك كيف رُتّب الرفّ أصلًا.",
    "reveal_at": "auto",
