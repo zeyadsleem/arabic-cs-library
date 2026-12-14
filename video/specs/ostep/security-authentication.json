@@ -1,0 +1,209 @@
+{
+  "id": "ostep/security-authentication--index",
+  "book": "ostep",
+  "title": "Authentication (المصادقة)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 54 · Authentication (المصادقة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.307
+  },
+  "provenance": {
+    "page": "content/ostep/security-authentication--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-54-p01",
+      "template": "title",
+      "eyebrow": "الفصل الرابع والخمسون",
+      "eyebrow_en": "Chapter 54",
+      "title": "المصادقة",
+      "title_en": "Authentication",
+      "title_px": 88,
+      "byline": "بقلم بيتر رايير",
+      "lede": "قبل أن يُسمح لطلب بالمرور، لا بدّ من جواب عن سؤال واحد: من الذي يطلب؟ الفصل يعرض ثلاث طرق للجواب، وأخطاءها، وحال من ليس بشرًا.",
+      "stats": [
+        {
+          "value": "من؟",
+          "label": "السؤال كله"
+        },
+        {
+          "value": "ثلاث",
+          "label": "طرق للجواب"
+        },
+        {
+          "value": "أخطاء",
+          "label": "ثمن كل طريقة"
+        }
+      ],
+      "narration": "قبل أن يُسمح لطلب بالمرور، لا بدّ من جواب عن سؤال واحد: من الذي يطلب؟ ويعرض الفصل ثلاث طرق للجواب، وأخطاء كل طريقة، وحال من ليس بشرًا في نظام ينتظر مستخدمًا.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-54-p02",
+      "template": "section",
+      "kicker": "القسمان 54.1 و54.2",
+      "kicker_en": "Sections 54.1 and 54.2",
+      "title": "السياق هو كل شيء",
+      "title_en": "Context is everything",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطلب من شريكك ليس كطلب غريب",
+        "والطرف الأصلي هو من يطلب",
+        "والوكيل عملية تنفّذ عنه",
+        "والموضوع هو المورد المطلوب"
+      ],
+      "narration": "السياق هو كل شيء في قرار الخدمة: طلب من شريكك ليس كطلب من غريب في الشارع. فالطرف الأصلي هو من يطلب، والوكيل هو العملية التي تنفّذ عنه، والموضوع هو المورد الذي يريد الوصول إليه.",
+      "reveal_at": "auto",
+      "duration": 20
+    },
+    {
+      "id": "ostep-54-p03",
+      "template": "section",
+      "kicker": "القسم 54.2",
+      "kicker_en": "Section 54.2",
+      "title": "الهوية تُلحق بالعملية",
+      "title_en": "Identity attached to the process",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "نداء النظام يقفز إلى النواة",
+        "فيفحص بنية العملية ويعرفها",
+        "ولهوية المستخدم والمجموعة",
+        "ولبيانات الاعتماد التي تُثبت القرار"
+      ],
+      "narration": "كيف يعرف النظام من يطلب؟ عند نداء النظام تنتقل السيطرة إلى النواة، فتفحص بنية العملية التي تصفها وتحدّد هويتها. والهوية قد تكون مستخدمًا أو مجموعة، وبيانات الاعتماد تسجّل قرارات الوصول السابقة ليعود إليها.",
+      "reveal_at": "auto",
+      "duration": 21
+    },
+    {
+      "id": "ostep-54-p04",
+      "template": "section",
+      "kicker": "القسم 54.4 · ما تعرفه",
+      "kicker_en": "Section 54.4 · What you know",
+      "title": "كلمة المرور",
+      "title_en": "The password",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "سرّ يعرفه الطرف وحده",
+        "ويفشل إن عرفه غيره أو خمّنه",
+        "فلا يُحفظ نصًّا بل مجزّأً",
+        "مع ملح يمنع جدولًا واحدًا للجميع"
+      ],
+      "narration": "المصادقة بما تعرفه تعني كلمة المرور: سرّ يعرفه الطرف وحده. وتفشل إن عرفه غيره أو خمّنه، فالنظام لا يحفظه نصًّا بل مجزّأً مع ملح عشوائي، حتى لا ينفع جدول واحد في كسر كلمات كثيرة.",
+      "reveal_at": "auto",
+      "duration": 21
+    },
+    {
+      "id": "ostep-54-p05",
+      "template": "section",
+      "kicker": "القسم 54.5 · ما تملكه",
+      "kicker_en": "Section 54.5 · What you have",
+      "title": "شيء في يدك",
+      "title_en": "Something you hold",
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "بطاقة أو تذكرة أو رمز",
+        "وماكينة الصرف تقرأ بطاقتك",
+        "والحاسوب المكتبي لا قارئ فيه",
+        "فيسأل عن كلمة المرور بدلًا منها"
+      ],
+      "narration": "المصادقة بما تملكه تعني بطاقة أو تذكرة أو رمزًا تحمله. وماكينة الصرف تقرأ بطاقتك بجهاز مخصّص، أما الحاسوب المكتبي فلا قارئ فيه، فيسأل عن كلمة المرور ويعتمد عليها وحدها.",
+      "reveal_at": "auto",
+      "duration": 20
+    },
+    {
+      "id": "ostep-54-p06",
+      "template": "section",
+      "kicker": "القسم 54.6 · ما أنت عليه",
+      "kicker_en": "Section 54.6 · What you are",
+      "title": "الجسم نفسه",
+      "title_en": "The body itself",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "وجه أو بصمة أو سلوك",
+        "يُقاس فيُقارن بقياس محفوظ",
+        "لكنه يقيس لا يطابق تمامًا",
+        "فاختر أي خطأ تحتمل أكثر"
+      ],
+      "narration": "المصادقة بما أنت عليه تقيس خاصّة جسدية أو سلوكية وتقارنها بقياس محفوظ. لكن القياس لا يطابق تمامًا، فلكل نظام حدّان للخطأ: أن يرفض صاحبه، أو أن يقبل منتحلًا، وعليك أن تختار أي الخطأين تحتمل أكثر.",
+      "reveal_at": "auto",
+      "duration": 21
+    },
+    {
+      "id": "ostep-54-p07",
+      "template": "section",
+      "kicker": "القسم 54.7",
+      "kicker_en": "Section 54.7",
+      "title": "من ليس بشرًا",
+      "title_en": "Those who are not human",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "خادم ويب بلا مستخدم بشري",
+        "ومصباح ذكي بلا من يسجّل الدخول",
+        "فتُنشأ هوية باسم الخدمة",
+        "وتُحفظ لها كلمة مرور تُستخدم عند الحاجة"
+      ],
+      "narration": "ليس كل ما يعمل على الحاسوب بشرًا: خادم الويب ومصباح المنزل لا أحد يسجّل الدخول إليهما. فيُنشئ النظام هوية باسم الخدمة، ويحفظ لها كلمة مرور تُستخدم حين يلزم إنشاء عملية تحمل تلك الهوية.",
+      "reveal_at": "auto",
+      "duration": 21
+    },
+    {
+      "id": "ostep-54-p08",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "لا قرار أمني بلا معرفة الطالب",
+        "وكل طريقة مصادقة لها ثمن خطأ",
+        "ولا تُحفظ الأسرار كما هي"
+      ],
+      "note": "التالي: بعد معرفة من أنت، ماذا يُسمح لك؟",
+      "narration": "ثلاث قواعد تبقى: لا قرار أمني بلا معرفة من يطلب، وكل طريقة مصادقة لها ثمنها من الخطأ، والأسرار لا تُحفظ كما هي بل مجزّأة أو مشفّرة.",
+      "reveal_at": "auto",
+      "duration": 19
+    },
+    {
+      "id": "ostep-54-p09",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحكّم في الوصول",
+      "title_en": "Access control",
+      "title_px": 96,
+      "byline": "الفصل الخامس والخمسون · التحكّم في الوصول",
+      "url": "/book/ostep/security-access/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا عرفنا كيف يُثبت الطالب هويته. ويبدأ الفصل التالي بالسؤال الذي يليه: بعد أن عرفنا من أنت، ماذا يُسمح لك أن تفعل، وكيف يُكتب ذلك في النظام؟",
+      "reveal_at": "auto",
+      "duration": 18
+    }
+  ]
+}

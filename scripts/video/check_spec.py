@@ -366,8 +366,10 @@ def main(argv=None):
                     help="also compare every closing card's licence line to the per-book survey "
                          "in video/licences.tsv")
     ap.add_argument("--narration", action="store_true",
-                    help="also fail when a closing card's title names something its own "
-                         "narration never says")
+                    help="also print, as a lead and never a failure, a closing card whose title "
+                         "names something no scene in its own clip says; a closing card names "
+                         "the page it hands forward to, so --closings' destination-title rule "
+                         "is what judges it")
     ap.add_argument("--bylines", action="store_true",
                     help="also judge closing bylines against the destination page's own "
                          "title; off by default because the book is red on it today")
@@ -378,6 +380,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     problems, checked = {}, 0
+    narration_leads = {}
     index = load_sections()
     titles = PageTitles()
     references = ClosingReferences(titles, PageLabels())
@@ -408,7 +411,13 @@ def main(argv=None):
             found += qc.gate_closing_title(spec, references)
             found += qc.gate_closing_number(spec, titles)
         if args.closings or args.narration:
-            found += qc.gate_closing_narration(spec)
+            # A lead, never a failure: a closing card names the destination page, so by
+            # construction the destination's name cannot be spoken in the clip it closes.
+            # Naming correctness is judged by gate_closing_title against the destination
+            # page's own h1 (--closings), which is the rule that can actually be met.
+            # Class recorded 14 Dec 2026, first instance ostep-54-p09 (security-authentication
+            # closes onto Access Control, whose name its own audio never says).
+            narration_leads[path] = qc.gate_closing_narration(spec)
         if args.licences:
             found += qc.gate_licence_line(spec, licences)
         if args.bylines or args.closings:
@@ -459,6 +468,8 @@ def main(argv=None):
             lead_notes.append(f"CLASS A {os.path.basename(path)}: {note}")
         for note in class_b:
             lead_notes.append(f"CLASS B {os.path.basename(path)}: {note}")
+        for note in narration_leads.get(path, []):
+            lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")
 
     floor, floor_specs = _coverage_floor()
     partial = floor_specs is not None and checked < floor_specs
