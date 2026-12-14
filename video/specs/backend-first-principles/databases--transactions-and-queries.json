@@ -1,0 +1,139 @@
+{
+  "id": "backend-first-principles/databases--transactions-and-queries",
+  "book": "backend-first-principles",
+  "title": "Transactions, joins, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter twelve · Databases (الفصل الثاني عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "Chapter twelve · Databases (الفصل الثاني عشر · قواعد البيانات)",
+      "title": "بيانات تجريبية واستعلامات تُكتب ببارامترات",
+      "title_en": "Transactions, joins, pagination and filtering",
+      "title_px": 72,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "املأ القاعدة قبل أن تبني عليها",
+      "stats": [
+        {
+          "value": "1",
+          "label": "ترحيل للبيانات التجريبية"
+        },
+        {
+          "value": "0",
+          "label": "قيمة عميل تُلصق في نصّ الاستعلام"
+        },
+        {
+          "value": "3",
+          "label": "ما تحتاجه كل قائمة: تصفية وترتيب وتقطيع"
+        }
+      ],
+      "id": "bfp-btrx-p01",
+      "reveal_at": "auto",
+      "narration": "قبل أن تكتب واجهة، تحتاج بيانات تُجرّب عليها. والطريقة التي يعرضها المؤلف: ترحيل خاص بالبيانات التجريبية، لا إدخال يدوي في أداة رسومية.",
+      "duration": 13.4
+    },
+    {
+      "template": "section",
+      "kicker": "املأ القاعدة قبل أن تبني عليها",
+      "kicker_en": "Fill the database before you build on it",
+      "title": "الترحيل، لا الإدخال اليدوي",
+      "title_en": "A migration, not a hand-typed row",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "extra_css": ".title-en{text-align:left!important}",
+      "items": [
+        "ترحيل يزرع صفوفًا تُجرّب عليها",
+        "ويُعيد المعرّفات بعد الإدخال",
+        "فتبني بها صفوفًا في الخطوة التالية"
+      ],
+      "id": "bfp-btrx-p02",
+      "reveal_at": 2.5,
+      "narration": "فالترحيل يزرع الصفوف، ويُعيد المعرّفات والبريد بعد الإدخال. فتستطيع أن تبني بها صفوفًا في جدول آخر، بدلًا من البحث عنها مرة أخرى.",
+      "duration": 11.6
+    },
+    {
+      "template": "section",
+      "kicker": "البارامترات لا النصوص",
+      "kicker_en": "Parameters, not strings",
+      "title": "لا تلصق قيمة العميل",
+      "title_en": "Never paste the client's value",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "extra_css": ".title-en{text-align:left!important}",
+      "items": [
+        "اللصق هو طريق الحقن",
+        "فمرّر القيمة بارامتر",
+        "ودع المكتبة تقبل التهريب"
+      ],
+      "id": "bfp-btrx-p03",
+      "reveal_at": "auto",
+      "narration": "وفي بناء الاستعلامات قاعدة تحمي من الحقن: لا تلصق قيمة العميل في نصّ الاستعلام. مرّرها بارامتر، ودع المكتبة تتولى التهريب.",
+      "duration": 11.9
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "The takeaway",
+      "title": "القائمة كما ستُستعمل",
+      "title_en": "The list as it will be used",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "extra_css": ".title-en{text-align:left!important}",
+      "items": [
+        "تصفية بحرف البداية",
+        "وترتيب على عمود",
+        "وتقطيع إلى صفحات"
+      ],
+      "id": "bfp-btrx-p04",
+      "reveal_at": "auto",
+      "narration": "والاستعلام نفسه فيه تصفية بحرف البداية، وترتيب، وتقطيع إلى صفحات. وهي الأشياء الثلاثة التي تحتاجها كل واجهة قائمة.",
+      "duration": 10.0
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الفهارس وثمن القراءة",
+      "title_en": "Indexes and the cost of reading",
+      "title_px": 72,
+      "byline": "القسم التالي: الفهارس وثمن القراءة",
+      "url": "/book/backend-first-principles/databases/indexes-and-performance/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+      "id": "bfp-btrx-p05",
+      "reveal_at": 8.3,
+      "narration": "وفي القسم التالي نسأل: ماذا حين تكثر الصفوف وتصير القراءة هي المشكلة؟",
+      "duration": 8.533
+    }
+  ],
+  "provenance": {
+    "page": "content/backend-first-principles/databases--transactions-and-queries.md",
+    "narration_source": "Taken from the delivered .vtt (static/media/backend-first-principles/databases--transactions-and-queries.ar.vtt): each scene's narration is the cues that fall inside that scene",
+    "durations_source": "measured from the delivered mp4 in archive.org item arabic-cs-library-videos-2 (backend-first-principles--databases--transactions-and-queries.mp4, 1521568 bytes, 55.433 s): scene boundaries read off the file's own cuts",
+    "observed_card_text": "Five scenes: a title card, two section cards, a takeaway and a closing card. The running head prints 'Chapter twelve · Databases (الفصل الثاني عشر)' on the left and 'Backend from First Principles (هندسة الخلفية من المبادئ الأولى)' on the right. The title card prints the eyebrow 'Chapter twelve · Databases (الفصل الثاني عشر · قواعد البيانات)', the title 'بيانات تجريبية واستعلامات تُكتب ببارامترات', the English line 'Transactions, joins, pagination and filtering', the byline 'المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب', the lede 'املأ القاعدة قبل أن تبني عليها' and three stats: 1 'ترحيل للبيانات التجريبية', 0 'قيمة عميل تُلصق في نصّ الاستعلام', 3 'ما تحتاجه كل قائمة: تصفية وترتيب وتقطيع'. p02 prints 'Fill the database before you build on it (املأ القاعدة قبل أن تبني عليها)' over 'A migration, not a hand-typed row' and 'الترحيل، لا الإدخال اليدوي' with three lines: ترحيل يزرع صفوفًا تُجرّب عليها · ويُعيد المعرّفات بعد الإدخال · فتبني بها صفوفًا في الخطوة التالية. p03 prints 'Parameters, not strings (البارامترات لا النصوص)' over 'Never paste the client's value' and 'لا تلصق قيمة العميل' with three lines: اللصق هو طريق الحقن · فمرّر القيمة بارامتر · ودع المكتبة تقبل التهريب. p04 is the takeaway: 'The takeaway (الخلاصة)' over 'The list as it will be used' and 'القائمة كما ستُستعمل' with three lines: تصفية بحرف البداية · وترتيب على عمود · وتقطيع إلى صفحات. p05 closes on 'Next (التالي)' with 'Indexes and the cost of reading' above 'الفهارس وثمن القراءة', the byline 'القسم التالي: الفهارس وثمن القراءة', the url /book/backend-first-principles/databases/indexes-and-performance/ and the note 'هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية'.",
+    "card_means": {
+      "p01_title": 4.27,
+      "p02_section": 4.74,
+      "p03_section": 3.8,
+      "p04_takeaway": 4.23,
+      "p05_closing": 2.03
+    },
+    "card_means_note": "Mean absolute pixel difference per card against the delivered frame at the end of each scene, on a 480x250 grey reduction. Same behaviour as the other two pages of this deck: the words, order, type scale and row pitch match and the cards sit at 3.80 to 4.74 rather than the 1.05 to 1.25 the hono clips reach, with the residual on the kicker and title rows. Measured and left, not nudged with a hand-placed offset."
+  },
+  "version": 1
+}
