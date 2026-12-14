@@ -1,0 +1,248 @@
+{
+  "id": "ostep/cpu-sched-lottery--index",
+  "book": "ostep",
+  "title": "Scheduling: Proportional Share (الفصل 9: الجدولة: الحصة التناسبية)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 9 · Scheduling: Proportional Share (الفصل التاسع · الجدولة: الحصة التناسبية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.59
+  },
+  "provenance": {
+    "page": "content/ostep/cpu-sched-lottery--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/cpu-sched-lottery--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--cpu-sched-lottery--index.mp4, 4706955 bytes, 170.15 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Two section cards register one, p04 at 2.0 s when the schedule line under the tickets arrives, and p07 at 2.2 s when the currency rows arrive; the takeaway registers one at 1.7 s when its note arrives.",
+    "observed_card_text": "The delivered cards print their Arabic lines as the theme expects, with the English line at the left margin of a section card and under the title on the title card; the two cards that carry a listing put the page's own caption line above the box, not below it. The closing card carries its chapter line and a (CC BY) marker that the book's own statement does not grant, and its own line reads 'من معالج واحد إلى عدة' where the destination page is titled 'Chapter 10 Multiprocessor Scheduling (Advanced) (الفصل 10: الجدولة على معالجات متعددة، متقدّم)'. The note here carries the source and authors only, and the closing title is the destination page's own name.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 5.82, p02 7.34, p03 6.91, p04 4.94, p05 7.67, p06 6.90, p07 5.97, p08 6.85, p09 6.87, p10 6.66, p11 6.89. Swept for a scale and it does not close them: the title card's mean falls from 5.92 at 92 px to 5.03 at 60 px, and a section card from 7.34 at 88/33/18 to 5.31 at 72/27/15, so type size moves the mean by a point or two and stops well above the threshold. The residual is structural, the same shape the vm-intro and vm-mechanism specs measure: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, both fixed pixel differences on every card. Recorded here, not tuned away."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل التاسع",
+      "eyebrow_en": "Chapter 9",
+      "title": "الجدولة: الحصة التناسبية",
+      "title_en": "Scheduling: Proportional Share",
+      "title_px": 88,
+      "lede": "مجدول لا يقلّل زمنًا ولا استجابة، بل يضمن لكل عمل نسبته من المعالج، بالقرعة أو بالخطوة.",
+      "stats": [
+        {
+          "value": "lottery",
+          "label": "قرعة"
+        },
+        {
+          "value": "stride",
+          "label": "خطوة"
+        },
+        {
+          "value": "CFS",
+          "label": "عادل تمامًا"
+        }
+      ],
+      "id": "ostep-cpu-sched-lottery-p01",
+      "narration": "الفصل التاسع: الحصة التناسبية. هذا المجدول لا يقلّل زمن الاستدارة ولا الاستجابة، بل يضمن لكل عمل نسبته المعلومة من المعالج، ووسيلته الأولى تذكرة.",
+      "reveal_at": "auto",
+      "duration": 15.3
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الأول · التذاكر",
+      "kicker_en": "Section 1 · Tickets",
+      "title": "التذكرة تمثّل حصتك",
+      "title_en": "A ticket is your share",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "نسبة تذاكر العملية تمثّل حصتها من المعالج",
+        "فمن يملك خمسة وسبعين من مئة يحصل على خمسة وسبعين بالمئة",
+        "والقرعة تُجرى كل شريحة زمنية",
+        "والفائز هو من يعمل في الشريحة التالية"
+      ],
+      "id": "ostep-cpu-sched-lottery-p02",
+      "narration": "التذكرة تمثّل الحصة، فنسبة تذاكر العملية من المجموع هي نسبتها من المعالج. والقرعة تُجرى كل شريحة زمنية، فالفائز هو من يعمل في الشريحة التالية.",
+      "reveal_at": "auto",
+      "duration": 14.1
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثاني · التنفيذ",
+      "kicker_en": "Section 2 · Implementation",
+      "title": "قرعة بسيطة التنفيذ",
+      "title_en": "A simple lottery",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تحتاج مولّد أرقام عشوائية وقائمة وعددًا كليًا",
+        "يُسحب رقم من صفر إلى العدد الكلي ناقص واحد",
+        "ثم يمرّ عدّاد على القائمة حتى يتجاوز الرقم",
+        "والعملية عنده هي الفائزة"
+      ],
+      "id": "ostep-cpu-sched-lottery-p03",
+      "narration": "وتنفيذها بسيط: مولّد أرقام عشوائية، وقائمة بالعمليات، وعدد كلي للتذاكر. يُسحب رقم من صفر إلى العدد الكلي، ثم يمرّ عدّاد على القائمة حتى يتجاوز الرقم، فالعملية عنده هي الفائزة.",
+      "reveal_at": "auto",
+      "duration": 16.9
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثالث · مثال",
+      "kicker_en": "Section 3 · Example",
+      "title": "تذاكر فائزة وجدول",
+      "title_en": "Winners and a schedule",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [],
+      "code": "63 85 70 39 76 17 29 41 36 39 10 99 68 83 63 62 43 0 49 12\nA A A A A A A A A A A A A A A A A A B B B B",
+      "code_caption": "من الصفحة: التذاكر الفائزة، ثم الجدول الناتج عنها",
+      "id": "ostep-cpu-sched-lottery-p04",
+      "narration": "مثال من الصفحة: عشرون تذكرة فائزة، والجدول الناتج عنها. العملية الأولى فازت ست عشرة مرة، والثانية أربعًا، أي عشرين بالمئة بدلًا من خمسة وعشرين المرجوّة.",
+      "reveal_at": 2.0,
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الرابع · الصحة",
+      "kicker_en": "Section 4 · Correctness",
+      "title": "صحة احتمالية لا ضمان",
+      "title_en": "Probabilistic correctness",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "النسبة تُبلغ بالاحتمال، لا بالحتم",
+        "فقد تأخذ العملية أقلّ من حصتها في تجربة",
+        "وكلما طال التنافس اقتربت النسب من المرجوّ",
+        "والعدالة تُقاس بنسبة زمنيّ الإكمال، وتقترب من واحد"
+      ],
+      "id": "ostep-cpu-sched-lottery-p05",
+      "narration": "لكن الصحة احتمالية لا حتمية، فقد تأخذ العملية أقلّ من حصتها في تجربة واحدة. وكلما طال التنافس اقتربت النسب من المرجوّ، وتُقاس العدالة بنسبة زمنَي الإكمال، وتقترب من واحد.",
+      "reveal_at": "auto",
+      "duration": 17.2
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الخامس · لماذا العشوائية",
+      "kicker_en": "Section 5 · Why randomness",
+      "title": "ثلاث ميزات للعشوائية",
+      "title_en": "Three virtues of randomness",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "لا حالة حدّية سيئة تُحار بها الخوارزمية",
+        "وحالتها خفيفة: عدد التذاكر يكفي",
+        "وقرارها سريع، فما دام الرقم سريعًا",
+        "فالعشوائية متينة وبسيطة معًا"
+      ],
+      "id": "ostep-cpu-sched-lottery-p06",
+      "narration": "ولماذا العشوائية؟ لأنها لا تصطدم بحالة حدّية سيئة تُحار بها الخوارزمية، ولأن حالتها خفيفة: عدد التذاكر يكفي، وقرارها سريع ما دام الرقم العشوائي سريعًا.",
+      "reveal_at": "auto",
+      "duration": 14.1
+    },
+    {
+      "template": "section",
+      "kicker": "القسم السادس · آلة العملة",
+      "kicker_en": "Section 6 · Currency",
+      "title": "تذاكر بعملات مختلفة",
+      "title_en": "Tickets in currencies",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [],
+      "code": "User A -> 500 (A's currency) to A1 -> 50 (global currency)\n        -> 500 (A's currency) to A2 -> 50 (global currency)\nUser B -> 10 (B's currency) to B1 -> 100 (global currency)",
+      "code_caption": "من الصفحة: تحويل تذاكر المستخدمين إلى عملة عامة",
+      "id": "ostep-cpu-sched-lottery-p07",
+      "narration": "وللتذاكر آليات: عملة يوزّع بها المستخدم حصته على أعماله، ثم يحوّل النظام المجموع إلى عملة عامة. ومعها النقل لخدمة عميل، والتضخّم بين عمليات تثق بعضها ببعض.",
+      "reveal_at": 2.2,
+      "duration": 15.6
+    },
+    {
+      "template": "section",
+      "kicker": "القسم السابع · التوزيع",
+      "kicker_en": "Section 7 · Assignment",
+      "title": "من يوزّع التذاكر؟",
+      "title_en": "Who hands out tickets",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "سلوك النظام يعتمد على التوزيع اعتمادًا قويًا",
+        "وإحدى المقاربات أن المستخدمين أعلم فيوزّعونها",
+        "لكن ذلك لا يجيب عن السؤال، بل يؤجّله",
+        "فمسألة التوزيع تبقى مفتوحة"
+      ],
+      "id": "ostep-cpu-sched-lottery-p08",
+      "narration": "وبقي سؤال: من يوزّع التذاكر؟ سلوك النظام يعتمد على التوزيع اعتمادًا قويًا، وإحدى المقاربات أن المستخدمين أعلم فيوزّعونها، لكن ذلك يؤجّل السؤال ولا يجيب عنه.",
+      "reveal_at": "auto",
+      "duration": 15.8
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثامن · الخطوة",
+      "kicker_en": "Section 8 · Stride",
+      "title": "حتمية بلا قرعة",
+      "title_en": "Deterministic instead",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الخطوة تتناسب عكسيًا مع عدد التذاكر",
+        "وكل تشغيل يزيد قيمة المرور بمقدار الخطوة",
+        "فنختار دائمًا صاحب أدنى قيمة مرور",
+        "والمجدول العادل تمامًا يقيس الزمن الافتراضي ويختار الأدنى"
+      ],
+      "id": "ostep-cpu-sched-lottery-p09",
+      "narration": "وبدل القرعة، جدولة بالخطوة حتمية: الخطوة تتناسب عكسيًا مع عدد التذاكر، وكل تشغيل يزيد قيمة المرور بمقدار الخطوة. فنختار دائمًا صاحب أدنى قيمة مرور، والمجدول العادل تمامًا يقيس الزمن الافتراضي كذلك.",
+      "reveal_at": "auto",
+      "duration": 17.6
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "أربع قواعد تبقى",
+      "title_en": "Four rules that stay",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "التذكرة آلة عامة لتمثيل حصة من مورد",
+        "والقرعة تعطي النسبة بالاحتمال لا بالحتم",
+        "والخطوة تعطيها بحتمية وبنفس الفكرة",
+        "وتوزيع التذاكر قرار بشري لا يحلّه المجدول"
+      ],
+      "note": "بقية الفصل: دراسة عدالة القرعة، وشيفرة اختيار الفائز، والمجدول العادل تمامًا في لينكس.",
+      "id": "ostep-cpu-sched-lottery-p10",
+      "narration": "أربع قواعد تبقى: التذكرة آلية عامة لتمثيل حصة من مورد، والقرعة تعطيها بالاحتمال، والخطوة تعطيها بحتمية. وتوزيع التذاكر قرار بشري لا يحلّه المجدول.",
+      "reveal_at": 1.7,
+      "duration": 16.5
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجدولة على معالجات متعددة",
+      "title_en": "Multiprocessor scheduling",
+      "title_px": 96,
+      "byline": "الفصل العاشر · الجدولة على معالجات متعددة",
+      "url": "/book/ostep/cpu-sched-multi/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-cpu-sched-lottery-p11",
+      "narration": "كل ما سبق كان على معالج واحد. في الفصل التالي نواجه تعدد المعالجات: ما يبقى من هذه السياسات، وما ينكسر عليها.",
+      "reveal_at": "auto",
+      "duration": 11.15
+    }
+  ]
+}
