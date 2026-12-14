@@ -2,8 +2,8 @@
  "id": "500-lines/blockcode--index",
  "book": "500-lines",
  "title": "Blockcode: A visual programming toolkit (بلوك كود: أدوات برمجة بصرية)",
- "head_left": "Lines or Less (٥٠٠ سطر أو أقل)",
- "head_right": "Chapter 1 · Blockcode (الفصل الأول · بلوك كود)",
+ "head_left": "Lines or Less",
+ "head_right": "Blockcode (⁧بلوك كود⁩)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -13,10 +13,7 @@
   1920,
   1080
  ],
- "poster": {
-  "scene": 0,
-  "at": 3.4
- },
+ "poster": {"scene": 0, "at": 2.144},
  "provenance": {
   "page": "content-src/500-lines/blockcode.md",
   "page_commit": "5964f7d82a56a3e1718757e96bdc4bf43c4ac849",
@@ -176,9 +173,9 @@
    "title": "نظام تكامل مستمر",
    "title_en": "A continuous integration system",
    "title_px": 96,
-   "byline": "الفصل الثاني · خمسمئة سطر أو أقل",
+   "byline": "",
    "url": "/book/500-lines/ci/index/",
-   "note": "Lines or Less — Amy Brown & Greg Wilson",
+   "note": "500 Lines or Less — Michael DiBernardo (CC BY)",
    "reveal_at": "auto",
    "narration": "بهذا صار عندنا إطار كتل، ولغة سلحفاة تعمل عليه. وفي الفصل التالي ننتقل إلى نظام تكامل مستمر يبني الشيفرة ويختبرها مع كل دفعة."
   }
