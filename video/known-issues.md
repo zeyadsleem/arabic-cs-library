@@ -213,6 +213,37 @@ page not yet wired, against the name the video map gives it. The repo-side
 counter that matters is the other one, whether every asset the map points at is
 an asset the archive actually serves.
 
+### An overwrite is silent when the replacement teaches the same lesson
+
+mit-6100l lecture-01 is the case that makes this concrete, read 2026-12-14. Three
+scripts for that one lecture exist on paper and none of them agree: the spec in the
+tree carries eleven scenes and 556 words; the page's own captions describe a shorter
+eight-scene cut that folds types, expressions and variables into one summary line and
+ends at 4:07.67; and the 6:01 file that landed over the 4:08 at 12:15 measures twelve
+scenes by its own dips. An overwrite that swaps a 4:08 file for a 6:01 file of the same
+lecture still plays that lecture, still closes on a card pointing at lecture-02, and
+still passes every gate, so nothing flagged it. What catches it is comparing the
+served bytes with the row: the row said 7,986,728 bytes and sha 39f62dc0, the item
+served 8,681,939 bytes with no sha recorded, and the item's own history would not
+restore the older file. A caption file is the other tell, because it belongs to the
+build that made it: these ended at 4:07.67 while the served picture ran 6:01.
+
+The rebuild that follows has to start from the voice, not from the served file, since
+the audio of the recorded build is what was lost. Keep each delivered video's per-scene
+clips beside its mp4, named by spec id and scene id, so the next rebuild of a delivered
+video costs one clip rather than a whole re-voice.
+
+The recovery that works when a delivered video's clips are gone: its timeline is 0.45 s
+of lead, then the clips back to back, then 1.10 s of tail, with no silence inserted
+between scenes, so the scene boundaries are exactly the cumulative clip lengths and each
+one shows in the picture as a dip to the paper colour. Cut the audio at the dip centres,
+trim the lead off the first clip and the tail off the last, then check the recovered
+clips against the spec's declared total before muxing; that check is what caught
+lecture-06's recovered set summing to 158.32 s against 158.45 s expected, a 0.13 s
+difference that comes from the first and last dip centres. When a spec declares no
+durations the total is the only check there is, so report the difference in the build's
+note rather than nudging the dip centres until the numbers agree.
+
 ## A card prints the licence its book's own front matter grants, nothing else
 
 The marker on a closing card is the licence the source itself states, not what
