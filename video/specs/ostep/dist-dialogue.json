@@ -1,0 +1,173 @@
+{
+  "id": "ostep/dist-dialogue--index",
+  "book": "ostep",
+  "title": "Summary Dialogue on Distribution (حوار خلاصة حول الأنظمة الموزّعة)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 51 · Summary Dialogue on Distribution (حوار خلاصة حول الأنظمة الموزّعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.795
+  },
+  "provenance": {
+    "page": "content/ostep/dist-dialogue--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent",
+    "authored_notes": [
+      "every turn change names the speaker in the narration itself, so one voice carries both speakers"
+    ]
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-51-p01",
+      "template": "title",
+      "eyebrow": "الفصل الحادي والخمسون",
+      "eyebrow_en": "Chapter 51",
+      "title": "خلاصة التوزيع",
+      "title_en": "Wrapping up distribution",
+      "title_px": 88,
+      "byline": "حوار أخير قبل أن يخرج أحدهما",
+      "lede": "الطالب يريد المزيد، والأستاذ يقول إن الكتاب لا يحتمل أكثر. فيعدّ الطالب ما تعلّمه في أربع جمل، ثم يقف الاثنان عند الباب.",
+      "stats": [
+        {
+          "value": "الفشل",
+          "label": "كل شيء يفشل"
+        },
+        {
+          "value": "البروتوكول",
+          "label": "يقرّر كل شيء"
+        },
+        {
+          "value": "الباب",
+          "label": "لا يخرج منه أحد"
+        }
+      ],
+      "narration": "يصل الطالب والأستاذ إلى حوار الخلاصة في الأنظمة الموزّعة. فيريد الطالب المزيد، ويقول الأستاذ إن الكتاب لا يحتمل أكثر من هذا.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-51-p02",
+      "template": "section",
+      "kicker": "الطالب يفتتح الحوار",
+      "kicker_en": "The student opens",
+      "title": "كان ذلك سريعًا",
+      "title_en": "That went fast",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطالب يرى الفصل سريعًا جدًا",
+        "والأستاذ يوافقه في ذلك",
+        "فالموضوع معقّد ويستحق مقرّرًا",
+        "لكن ليس في هذا الكتاب"
+      ],
+      "narration": "يقول الطالب إن الأمر كان سريعًا جدًا، ويوافقه الأستاذ: الأنظمة الموزّعة معقّدة وتستحق دراسة كاملة، لكن ليس في هذا الكتاب ولا في هذه الدورة.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-51-p03",
+      "template": "section",
+      "kicker": "ما تعلّمه الطالب",
+      "kicker_en": "What the student learned",
+      "title": "كل شيء يمكن أن يفشل",
+      "title_en": "Everything can fail",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "كل شيء يمكن أن يفشل",
+        "وكثرة المكوّنات تخفي الفشل",
+        "وإعادة المحاولة تقنية أساسية",
+        "فيجيب الأستاذ: بداية جيدة"
+      ],
+      "narration": "يعدّد الطالب ما تعلّمه: كل شيء يمكن أن يفشل، وكثرة المكوّنات تخفي كثيرًا من الفشل، وإعادة المحاولة تقنية أساسية نافعة. فيجيب الأستاذ أن هذه بداية جيدة، ويطلب منه أن يتابع.",
+      "reveal_at": "auto",
+      "duration": 20
+    },
+    {
+      "id": "ostep-51-p04",
+      "template": "section",
+      "kicker": "ما أضافه الطالب",
+      "kicker_en": "What the student adds",
+      "title": "البروتوكول يقرّر كل شيء",
+      "title_en": "The protocol decides",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "البتّات المتبادلة هي البروتوكول",
+        "وهي تحدّد مواجهة الفشل",
+        "وتحدّد قابلية التوسّع",
+        "فيمدحه الأستاذ على تعلّمه"
+      ],
+      "narration": "ثم يضيف الطالب أن البروتوكول هو ما يقرّر كل شيء: البتّات المتبادلة بين الآلات تحدّد كيف يواجه النظام الفشل وكم يتوسّع. فيقول الأستاذ إنه يتحسّن حقًا في هذا الأمر.",
+      "reveal_at": "auto",
+      "duration": 19
+    },
+    {
+      "id": "ostep-51-p05",
+      "template": "section",
+      "kicker": "الطالب والأستاذ عند الباب",
+      "kicker_en": "The student and the professor at the door",
+      "title": "هل هذه النهاية؟",
+      "title_en": "Is this the end?",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "يسأل الطالب: هل انتهى الكتاب؟",
+        "والأستاذ لا يعرف ولا أحد يخبره",
+        "ثم يتبادلان التقدّم في الباب",
+        "فلا يخرج منه أحد"
+      ],
+      "narration": "يسأل الطالب: هل هذه نهاية الكتاب؟ فيجيب الأستاذ أنه لا يعرف، ولا أحد يخبره. ثم يتبادلان التقدّم في الباب فلا يغادر أحدهما، لأن كل ما يستطيعانه هو هذا الحوار.",
+      "reveal_at": "auto",
+      "duration": 21
+    },
+    {
+      "id": "ostep-51-p06",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "كل شيء يمكن أن يفشل",
+        "وكثرة المكوّنات تخفي الفشل",
+        "والبروتوكول يقرّر التوسّع والفشل"
+      ],
+      "note": "التالي: باب جديد تمامًا، الأمن.",
+      "narration": "ثلاث قواعد تبقى: كل شيء يمكن أن يفشل، وكثرة المكوّنات تخفي كثيرًا من الفشل، والبروتوكول هو ما يقرّر كيف يواجه النظام الفشل وكم يتوسّع.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-51-p07",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حوار: الأمن",
+      "title_en": "A dialogue on security",
+      "title_px": 96,
+      "byline": "الفصل الثاني والخمسون · حوار: الأمن",
+      "url": "/book/ostep/dialogue-security/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا يُغلق باب التوزيع، ويُفتح باب جديد: الأمن. ويبدأ الفصل التالي بحوار يسأل سؤالًا أبسط وأصعب: من أنت، وكيف أثق بك؟",
+      "reveal_at": "auto",
+      "duration": 17
+    }
+  ]
+}
