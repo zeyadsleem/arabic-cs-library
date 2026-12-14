@@ -1,0 +1,152 @@
+{
+  "id": "devops-roadmap/growth--aiops",
+  "book": "devops-roadmap",
+  "title": "AIOps - متقدّم",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Growth · AIOps (النموّ المهني · AIOps)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "النموّ المهني · متقدّم",
+      "eyebrow_en": "Growth, advanced",
+      "title": "AIOps",
+      "title_en": "AIOps",
+      "title_px": 84,
+      "byline": "النموّ المهني · AIOps · خارطة طريق DevOps",
+      "lede": "التنبيهات أكثر من العيون. الذكاء الاصطناعي يرتّبها: يجمع، ويربط، ويشخّص، ثم يقترح إجراءً.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "طبقات: الإشارة والسياق والإجراء"
+        },
+        {
+          "value": "2",
+          "label": "هدفان: تقليل الضجيج وسبب الجذر"
+        },
+        {
+          "value": "1",
+          "label": "حلقة تبدأ من التنبيه"
+        }
+      ],
+      "narration": "هذا الدرس عن AIOps، وعن LLMOps معه: كيف تُدار العمليات حين تصير الإشارات أكثر من العيون. الفكرة أن الذكاء الاصطناعي لا يحلّ محلّ الفريق، بل يرتّب ما يصله: يجمع، ويربط، ويشخّص، ثم يقترح إجراءً يبقى القرار فيه لبشر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-aiops-p01",
+      "duration": 25.45
+    },
+    {
+      "template": "section",
+      "kicker": "الفرق",
+      "kicker_en": "What changes",
+      "title": "ضجيج أكثر من إشارة",
+      "title_en": "More noise than signal",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "سبب واحد يولّد عشرات التنبيهات في دقائق",
+        "ولا أحد يقرأ كل ما يصل، فيُقرأ ما يصرخ فقط",
+        "والتنبيه المتأخر يكلّف أكثر من غيابه",
+        "والقرار السريع يحتاج سياقًا لا رقمًا"
+      ],
+      "narration": "ما الذي يختلف حين تكبر الخدمة؟ سبب واحد يولّد عشرات التنبيهات في دقائق. ولا أحد يقرأ كل ما يصل، فيُقرأ ما يصرخ فقط. والتنبيه المتأخر يكلّف أكثر من غيابه. والقرار السريع يحتاج سياقًا، لا رقمًا واحدًا على لوحة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-aiops-p02",
+      "duration": 23.2
+    },
+    {
+      "template": "section",
+      "kicker": "من الإشارة إلى الإجراء",
+      "kicker_en": "From signal to action",
+      "title": "الحلقة في خمس مراحل",
+      "title_en": "The loop in five stages",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "١. اجمع الإشارات: مقاييس وسجلات وتتبّع",
+        "٢. جمّع التنبيهات المتشابهة في حادثة واحدة",
+        "٣. أثرِ الحادثة بالسياق: آخر نشر، وآخر تغيير، ومن يملكها",
+        "٤. شخّص واقترح: السبب المرجّح والخطوة التالية",
+        "٥. نفّذ ثم تعلّم: سجّل ما نفع لتعود الحلقة أدقّ"
+      ],
+      "narration": "الحلقة خمس مراحل. أولًا اجمع الإشارات: المقاييس والسجلات والتتبّع. ثانيًا جمّع التنبيهات المتشابهة في حادثة واحدة. ثالثًا أثرِ الحادثة بالسياق: آخر نشر، وآخر تغيير، ومن يملك الخدمة. رابعًا شخّص واقترح السبب المرجّح والخطوة التالية. وخامسًا نفّذ ثم تعلّم: سجّل ما نفع، لتعود الحلقة أدقّ في المرة القادمة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-aiops-p03",
+      "duration": 35.88
+    },
+    {
+      "template": "section",
+      "kicker": "الحدود",
+      "kicker_en": "Where the line is",
+      "title": "ما يُؤتمت وما لا",
+      "title_en": "What to automate",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "آمن: التجميع، والإثراء، والتشخيص المساعد",
+        "حذر: إجراء تلقائي في الإنتاج، وفقط بتراجع مضمون",
+        "ممنوع: أتمتة بلا سجلّ ولا مسار رجوع",
+        "والبشر يبقون أصحاب القرار في ما يمسّ المستخدمين"
+      ],
+      "narration": "أين الحدّ؟ الآمن هو التجميع والإثراء والتشخيص المساعد. والحذر هو الإجراء التلقائي في الإنتاج، وفقط حين يكون التراجع مضمونًا. والممنوع أتمتة بلا سجلّ ولا مسار رجوع. والبشر يبقون أصحاب القرار في كل ما يمسّ المستخدمين مباشرة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-aiops-p04",
+      "duration": 24.68
+    },
+    {
+      "template": "section",
+      "kicker": "النماذج اللغوية",
+      "kicker_en": "Language models",
+      "title": "LLMOps",
+      "title_en": "LLMOps",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "النموذج خدمة تُنشر بنسخة معروفة، لا ملف يُنسخ",
+        "سجّل ما دخل وما خرج، فالتصحيح يحتاج الحالتين",
+        "اضبط الكلفة والتأخير قبل أن تضيف ميزة",
+        "وقيّم على أسئلة حقيقية من عملك لا على أمثلة لامعة"
+      ],
+      "narration": "والنماذج اللغوية تُدار بالمبدأ نفسه. النموذج خدمة تُنشر بنسخة معروفة، لا ملف يُنسخ بين الأجهزة. وسجّل ما دخل وما خرج، فالتصحيح يحتاج الحالتين. واضبط الكلفة والتأخير قبل أن تضيف ميزة. وقيّم على أسئلة حقيقية من عملك، لا على أمثلة لامعة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-aiops-p05",
+      "duration": 24.44
+    },
+    {
+      "template": "closing",
+      "eyebrow": "الختام",
+      "eyebrow_en": "Closing",
+      "title": "بهذا تنتهي المقاطع",
+      "title_en": "End of the series",
+      "title_px": 84,
+      "byline": "خارطة طريق DevOps الديناميكية",
+      "url": "/book/devops-roadmap/",
+      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
+      "narration": "بهذا تُغلق سلسلة النموّ المهني: من DevOps إلى DevSecOps والسحابة والموثوقية والمنصّات، ثم البيانات والنماذج والعمليات الذكية. المسار الكامل في صفحة الخارطة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-aiops-p06",
+      "duration": 19.02
+    }
+  ],
+  "provenance": {
+    "page": "content/devops-roadmap/growth--aiops.md",
+    "page_commit": "50518ce38294f436775f514b353c42b3e1b1a979",
+    "page_state": "committed at origin/main",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

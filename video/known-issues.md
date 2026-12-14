@@ -702,3 +702,65 @@ Before writing a label, find out which kind the book is by reading the rows alre
 the existing numbers match the book's own chapter numbers, they are facts. If they run 1, 2, 3
 without a gap, they are positions.
 (main, 14 Dec 10:44)
+
+## devops-roadmap, one word printed two ways, and how to read a card, 2026-12-14
+
+Two failures of the same kind turned up on the SRE title card today, so both are
+written here together.
+
+The shadda. The chapter kicker is النموّ المهني, with the shadda on the waw; that
+is the book's own form and the correct spelling. Strings written by hand this week
+dropped it in some fields and kept it in others, which printed النموّ in the eyebrow
+and النمو in the byline on the same card. The pipeline hardcodes no Arabic, so a
+card prints exactly what the spec gives it: the drift was in the spec strings, not
+the template, and the fix is in the strings. Standardised on النموّ.
+
+Where the tree stands on it, read out of main at 7db5bdfdd: growth--cloud,
+growth--devsecops, growth--platform, growth--mlops and growth--sre carry the shadda
+in head_right and in their closing bylines, and growth--sre's own patch adds the two
+strings its spec was still missing. growth--devops does not. Its delivered video
+prints النموّ in head_right and in the title byline, but its spec on main prints
+النمو in head_right and in the closing byline. That file was left exactly as main
+holds it, on purpose: it also carries a later fix to the closing card's title, the
+destination's own name, DevSecOps - متقدّم, and swapping in the older cut would have
+undone it. The consequence is worth knowing before the next rebuild: growth--devops's
+spec is behind its delivered video on those two strings, so the shadda should be
+taken from the delivered frames rather than from the spec.
+
+Reading a card. هندسة موثوقية الموقع and هندسة موثوقية السوق are four strokes
+apart at the width these cards are looked at, and two of us read السوق off the
+same 1429-pixel frame and called a defect on a card that had always been correct.
+The rebuild that followed could only return the same bytes, and did. So: a claim
+about a letter, a diacritic or a single word on a card is made from a 3x crop of
+the delivered frame, never from the full-width render, and the crop is quoted or
+attached with the claim. The same rule covers the shadda above: at full width it
+is easy to see the word and miss the mark.
+
+Ordinals in this book. The map's rows are the authority for a label, read out of
+the map and never derived from content/devops-roadmap-structure.json; a derivation
+from the structure file put platform after cloud and was wrong on three rows at
+once. What the rows also show is that the book's twenty-one existing ordinals are
+in publication order, not reading order. That was easy to miss while the growth
+section was half built and is plain now that it is complete: the numbers run from
+الأول to الحادي والعشرون with no gap and no duplicate, and they do not follow the
+sequence the pages are read in.
+
+The seven pages that now carry a video and had no row therefore take no ordinal at
+all. Each takes the page's own printed name, which is the shape hono's
+getting-started row uses, so the label a reader sees names the thing the video is
+about. Appending seven fresh numbers in page order was the obvious move and it is
+the wrong one: it would leave the book printing two systems at once, a run of
+numbers in reading order bolted onto a run in publication order, and no reader
+could tell which was which.
+
+general/faq takes no label and stays that way, because it is a reference page
+rather than a step in the sequence, and a card that points at it names the page
+instead of a video. No spec in this book carries an ordinal; the number lives in
+the row, so a renumbering never touches a spec.
+
+A renumber pass that puts the whole book in reading order is a decision for the
+owner, not a cleanup to be done quietly while a batch of rows is being written. If
+it happens it should happen once, over every row, with the labels read out of the
+map afterwards rather than reconstructed.
+
+Reported by the worker that built the growth and interview lessons, 2026-12-14.

@@ -1,0 +1,153 @@
+{
+  "id": "devops-roadmap/general--learning-plan",
+  "book": "devops-roadmap",
+  "title": "Learning Plan (خطّة التعلّم)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "General · Learning plan (عام · خطّة التعلّم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "عام",
+      "eyebrow_en": "General",
+      "title": "خطّة التعلّم",
+      "title_en": "Learning plan",
+      "title_px": 86,
+      "byline": "عام · خطّة التعلّم · خارطة طريق DevOps",
+      "lede": "دورات قصيرة تُراجَع، لا منهج واحد يُفرض على الجميع.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "هدف واحد لكل دورة"
+        },
+        {
+          "value": "2",
+          "label": "أسبوعان طول الدورة"
+        },
+        {
+          "value": "0",
+          "label": "منهج واحد يصلح للجميع"
+        }
+      ],
+      "narration": "هذه الصفحة عن خطّة التعلّم. الفكرة أن الخطّة تختلف بحسب خلفيتك، والمقاربة المقترحة فيها هي التعلّم الرشيق: دورات قصيرة تُراجَع وتُعدَّل، لا منهج واحد يُفرض على الجميع.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-learning-plan-p01",
+      "duration": 18.57
+    },
+    {
+      "template": "section",
+      "kicker": "المقاربة",
+      "kicker_en": "The approach",
+      "title": "تعلّم رشيق",
+      "title_en": "Agile learning",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "تعلّم تكرارى ومرن، بدورات قصيرة لا بمسار واحد طويل",
+        "الأفكار نفسها المستمدّة من تطوير البرمجيات الرشيق",
+        "كل دورة تُنتج شيئًا يعمل، ولو صغيرًا",
+        "ومراجعة في نهاية كل دورة تعدّل الدورة التالية"
+      ],
+      "narration": "المقاربة المقترحة هي التعلّم الرشيق: تعلّم تكرارى ومرن، يقوم على دورات قصيرة لا على مسار واحد طويل. وهو يستخدم الأفكار نفسها المستمدّة من تطوير البرمجيات الرشيق، لكنه يوظّفها في التعلّم: كل دورة تُنتج شيئًا يعمل ولو صغيرًا، ومراجعة في نهايتها تعدّل الدورة التالية.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-learning-plan-p02",
+      "duration": 28.92
+    },
+    {
+      "template": "section",
+      "kicker": "دورة واحدة",
+      "kicker_en": "One cycle",
+      "title": "كيف تبني دورتك",
+      "title_en": "How to build a cycle",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "اختر هدفًا واحدًا قابلًا للقياس في الدورة",
+        "اقسمه إلى مهامّ تُنجز في أسبوع أو أسبوعين",
+        "ابدأ بما تستخدمه في عملك اليوم",
+        "راجع في النهاية: ما نفع، وما أخذ وقتًا بلا فائدة",
+        "وثّق ما تعلّمته، فالتوثيق هو ما يبقى"
+      ],
+      "narration": "كيف تبني دورة؟ اختر هدفًا واحدًا قابلًا للقياس. واقسمه إلى مهامّ تُنجز في أسبوع أو أسبوعين. وابدأ بما تستخدمه في عملك اليوم. ثم راجع في النهاية: ما نفع، وما أخذ وقتًا بلا فائدة. ووثّق ما تعلّمته، فالتوثيق هو ما يبقى بعد أن يُنسى التفصيل.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-learning-plan-p03",
+      "duration": 25.8
+    },
+    {
+      "template": "section",
+      "kicker": "نقطة البداية",
+      "kicker_en": "Where to begin",
+      "title": "بحسب خلفيتك",
+      "title_en": "By your background",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "مطوّر: ابدأ من الأساسيات ثم التحويل إلى DevOps",
+        "عمليات أو إدارة: ابدأ من الأتمتة والقياس",
+        "قادم من الشبكات: ابدأ من الحاويات والنشر",
+        "مبتدئ تمامًا: ابدأ بالوحدة الأولى ولا تقفز",
+        "والصفحة التي تشرح الجمهور المستهدف في الأسئلة الشائعة"
+      ],
+      "narration": "نقطة البداية تختلف بحسب خلفيتك. المطوّر يبدأ من الأساسيات ثم التحوّل إلى DevOps. ومن يأتي من العمليات أو الإدارة يبدأ من الأتمتة والقياس. ومن يأتي من الشبكات يبدأ من الحاويات والنشر. والمبتدئ تمامًا يبدأ بالوحدة الأولى ولا يقفز. والصفحة التي تشرح الجمهور المستهدف هي الأسئلة الشائعة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-learning-plan-p04",
+      "duration": 30.6
+    },
+    {
+      "template": "section",
+      "kicker": "حال الصفحة",
+      "kicker_en": "Page status",
+      "title": "قيد الإنجاز",
+      "title_en": "Still being written",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "الخطّة الكاملة لم تُنشر بعد، والمقاربة منشورة",
+        "التحديثات تصلك عبر النشرة المجتمعية المجانية",
+        "ولا تنتظرها لتبدأ: الوحدات منشورة الآن",
+        "وما يُنشر يُترجم هنا في المكتبة"
+      ],
+      "narration": "هذه الصفحة نفسها قيد الإنجاز: المقاربة منشورة، والخطّة الكاملة لم تُنشر بعد. والتحديثات تصلك عبر النشرة المجتمعية المجانية. ولا داعي أن تنتظرها لتبدأ، فالوحدات منشورة الآن، وما يُنشر يُترجم هنا في المكتبة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-learning-plan-p05",
+      "duration": 21.12
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقدّمة خارطة الطريق",
+      "title_en": "Introduction",
+      "title_px": 84,
+      "byline": "عام · مقدّمة خارطة الطريق",
+      "url": "/book/devops-roadmap/foundations/introduction/",
+      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
+      "narration": "بعد الخطّة يأتي التنفيذ. الدرس التالي مقدّمة إلى خارطة طريق DevOps: ما هي، وكيف تُقرأ، ومن أين تبدأ فيها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-learning-plan-p06",
+      "duration": 14.18
+    }
+  ],
+  "provenance": {
+    "page": "content/devops-roadmap/general--learning-plan.md",
+    "page_commit": "0f7f6a137512e94b953bcd74ea802dd60f8744d2",
+    "page_state": "committed at origin/main",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

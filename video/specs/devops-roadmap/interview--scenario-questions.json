@@ -1,0 +1,154 @@
+{
+  "id": "devops-roadmap/interview--scenario-questions",
+  "book": "devops-roadmap",
+  "title": "DevOps Scenario Based Interview Questions (أسئلة المقابلات القائمة على السيناريو في DevOps)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Interview · Scenario questions (التحضير للمقابلات · أسئلة السيناريو)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "التحضير للمقابلات",
+      "eyebrow_en": "Interview preparation",
+      "title": "أسئلة السيناريو",
+      "title_en": "Scenario questions",
+      "title_px": 82,
+      "byline": "التحضير للمقابلات · أسئلة السيناريو · خارطة طريق DevOps",
+      "lede": "سؤال السيناريو لا يقيس ما تحفظه، بل يقيس ترتيبك: كيف تقرأ العرض، وتضيّق الاحتمالات، وتختار إجراءً ثم تقيس أثره.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "خطوات في كل إجابة"
+        },
+        {
+          "value": "1",
+          "label": "عرض واحد تتعلّق به الإجابة"
+        },
+        {
+          "value": "0",
+          "label": "إجابة صحيحة وحيدة"
+        }
+      ],
+      "narration": "في هذا الدرس نتدرّب على أسئلة المقابلات القائمة على السيناريو. هذه الأسئلة لا تسألك عن تعريف، بل تضعك أمام عرض من الإنتاج وتنتظر أن تسمع كيف تفكّر. سنأخذ شكل السؤال، ثم خطوات الإجابة، ثم مثالًا محلولًا، وننتهي بما يُقيَّم فعلًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-scenario-questions-p01",
+      "duration": 23.21
+    },
+    {
+      "template": "section",
+      "kicker": "شكل السؤال",
+      "kicker_en": "The question shape",
+      "title": "عرض لا تعريف",
+      "title_en": "A situation, not a definition",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "عرض من الإنتاج: ما تراه، وما تغيّر، وما يشتكي منه المستخدمون",
+        "سؤال مفتوح: ماذا تفعل؟ ولا خيارات تُختار منها",
+        "مُقابل يقيس ترتيبك في التفكير، لا سرعة الجواب",
+        "والغالب أن العرض ناقص عمدًا، فالسؤال الأول لك هو سؤال توضيح"
+      ],
+      "narration": "السؤال يبدأ دائمًا بعرض من الإنتاج: خدمة بطيئة، أو نشر فشل، أو تنبيه لا ينام. ثم سؤال مفتوح: ماذا تفعل؟ لا خيارات تُختار منها. والمُقابل لا يقيس حفظك، بل يقيس ترتيبك. والعرض ناقص عمدًا في الغالب، فسؤالك الأول توضيح لا إجابة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-scenario-questions-p02",
+      "duration": 25.68
+    },
+    {
+      "template": "section",
+      "kicker": "منهج الإجابة",
+      "kicker_en": "How to answer",
+      "title": "خمس خطوات",
+      "title_en": "Five steps",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "١. اسأل عن النطاق: من المتأثّر، ومنذ متى، وما الذي تغيّر",
+        "٢. اقرأ الإشارة: ماذا تقول المقاييس والسجلات قبل أن تلمس شيئًا",
+        "٣. ضيّق الاحتمالات: ابدأ بالطبقة التي تغيّرت آخر مرة",
+        "٤. اختر إجراءً واحدًا واشرح أثره المتوقّع قبل تنفيذه",
+        "٥. اذكر الوقاية: ما الذي يمنع تكرار الأمر بعد الإصلاح"
+      ],
+      "narration": "أي إجابة جيدة تمشي على خمس خطوات. أولًا اسأل عن النطاق: من المتأثّر، ومنذ متى، وما الذي تغيّر. ثانيًا اقرأ الإشارة من المقاييس والسجلات قبل أن تلمس شيئًا. ثالثًا ضيّق الاحتمالات، وابدأ بالطبقة التي تغيّرت آخر مرة. رابعًا اختر إجراءً واحدًا واشرح أثره المتوقّع قبل تنفيذه. وخامسًا اذكر الوقاية: ما يمنع تكرار الأمر بعد أن يُصلح.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-scenario-questions-p03",
+      "duration": 33.68
+    },
+    {
+      "template": "section",
+      "kicker": "مثال محلول",
+      "kicker_en": "A worked example",
+      "title": "الخدمة بطيئة",
+      "title_en": "The service is slow",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "ابدأ بما تراه: زمن استجابة صاعد، والأخطاء لم تتغيّر بعد",
+        "اعزل الطبقة: الخدمة، أم قاعدة البيانات، أم الشبكة",
+        "تحقّق من آخر تغيير: نشر، أو إعداد، أو ارتفاع حمل",
+        "قِس قبل وبعد كل خطوة، ولا تخلط خطوتين في قياس واحد",
+        "ثم اكتب ما يمنع التكرار: تنبيه، أو حدّ، أو اختبار حمل"
+      ],
+      "narration": "مثال: يقول المُقابل إن الخدمة صارت بطيئة. ابدأ بما تراه: زمن الاستجابة يصعد والأخطاء لم تتغيّر. ثم اعزل الطبقة: الخدمة نفسها، أم قاعدة البيانات، أم الشبكة. ثم تحقّق من آخر تغيير: نشر، أو إعداد، أو ارتفاع حمل. وقِس قبل كل خطوة وبعدها، ولا تخلط خطوتين في قياس واحد. واختم بما يمنع التكرار.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-scenario-questions-p04",
+      "duration": 33.24
+    },
+    {
+      "template": "section",
+      "kicker": "المعايير",
+      "title": "ما يُقيَّم فعلًا",
+      "title_en": "What gets scored",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "بنية الإجابة: خطوات مسموعة، لا سرد طويل",
+        "الافتراضات معلنة: تقول ما تفترضه وتترك مجالًا للتصحيح",
+        "الموازنات: تشرح ما تخسره مقابل ما تكسبه",
+        "الصدق عند الحدّ: تقول لا أعرف، ثم تشرح كيف تعرف",
+        "التواصل: تشرح لمن ليس في رأسك"
+      ],
+      "narration": "ما يُقيَّم خمسة أشياء. بنية الإجابة: خطوات مسموعة لا سرد طويل. والافتراضات معلنة: تقول ما تفترضه وتترك مجالًا للتصحيح. والموازنات: تشرح ما تخسره مقابل ما تكسبه. والصدق عند الحدّ: تقول لا أعرف، ثم تشرح كيف تعرف. والتواصل: أن تشرح لمن ليس في رأسك.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-scenario-questions-p05",
+      "kicker_en": "The criteria",
+      "duration": 27.72
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "DevOps",
+      "title_en": "DevOps",
+      "title_px": 84,
+      "byline": "النمو المهني · DevOps",
+      "url": "/book/devops-roadmap/growth/devops/",
+      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
+      "narration": "بهذا يكتمل التحضير للمقابلات. بعد الأسئلة يأتي النمو المهني: الدرس التالي عن DevOps في المستوى المتقدّم، وما يتغيّر في العمل حين تكبر الخدمة والفريق معًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-scenario-questions-p06",
+      "duration": 17.7
+    }
+  ],
+  "provenance": {
+    "page": "content/devops-roadmap/interview--scenario-questions.md",
+    "page_commit": "1e6039460630bd47b1f097d805c5d4219c2cd7bd",
+    "page_state": "committed at origin/main",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

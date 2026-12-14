@@ -3,7 +3,7 @@
   "book": "devops-roadmap",
   "title": "Site Reliability Engineering (SRE) - Advanced (هندسة موثوقية الموقع - متقدّم)",
   "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
-  "head_right": "Growth · SRE (النمو المهني · هندسة موثوقية الموقع)",
+  "head_right": "Growth · SRE (النموّ المهني · هندسة موثوقية الموقع)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -131,7 +131,7 @@
       "title": "هندسة المنصّات",
       "title_en": "Platform Engineering",
       "title_px": 84,
-      "byline": "النمو المهني · هندسة المنصّات",
+      "byline": "النموّ المهني · هندسة المنصّات",
       "url": "/book/devops-roadmap/growth/platform/",
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
       "narration": "بعد الموثوقية تأتي المنصّات. الدرس التالي عن هندسة المنصّات: كيف تُقدَّم المنصّة إلى المستخدمين كمنتج، لا كأدوات تُجمَّع.",

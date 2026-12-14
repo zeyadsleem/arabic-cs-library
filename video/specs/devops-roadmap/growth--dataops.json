@@ -1,0 +1,153 @@
+{
+  "id": "devops-roadmap/growth--dataops",
+  "book": "devops-roadmap",
+  "title": "DataOps - متقدّم",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Growth · DataOps (النموّ المهني · DataOps)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "النموّ المهني · متقدّم",
+      "eyebrow_en": "Growth, advanced",
+      "title": "DataOps",
+      "title_en": "DataOps",
+      "title_px": 84,
+      "byline": "النموّ المهني · DataOps · خارطة طريق DevOps",
+      "lede": "البيانات تُسلَّم كالكود: تُختبر، وتُصدَر بنسخة، وتُراقَب بعد النشر.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "طبقات: المصادر والتحويل والخدمة"
+        },
+        {
+          "value": "2",
+          "label": "خطان: دفعي وتدفّقي"
+        },
+        {
+          "value": "1",
+          "label": "عقد بيانات لكل جدول"
+        }
+      ],
+      "narration": "هذا الدرس عن DataOps، أي كيف تصبح مهندس عمليات البيانات. الفكرة أن البيانات تُسلَّم كما يُسلَّم الكود: تُختبر قبل النشر، وتُصدَر بنسخة معروفة، وتُراقَب بعد أن تصل إلى من يستخدمها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-dataops-p01",
+      "duration": 19.85
+    },
+    {
+      "template": "section",
+      "kicker": "الفرق",
+      "kicker_en": "What changes",
+      "title": "ما يختلف",
+      "title_en": "What is different",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "الكود يُنشر مرة ويبقى، والبيانات تتدفّق كل ساعة",
+        "الجودة تُقاس بالاكتمال والتوقيت، لا بنجاح الاختبار وحده",
+        "المستهلكون كثر ولا يعرف بعضهم بعضًا",
+        "وتغيير في المصدر يصل إلى كل تقرير بُني عليه"
+      ],
+      "narration": "ما الذي يختلف عن تسليم البرمجيات؟ الكود يُنشر مرة ويبقى، والبيانات تتدفّق كل ساعة. والجودة تُقاس بالاكتمال والتوقيت، لا بنجاح الاختبار وحده. والمستهلكون كثر ولا يعرف بعضهم بعضًا. وتغيير واحد في المصدر يصل إلى كل تقرير بُني عليه.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-dataops-p02",
+      "duration": 24.6
+    },
+    {
+      "template": "section",
+      "kicker": "من المصدر إلى المستهلك",
+      "kicker_en": "From source to consumer",
+      "title": "خط الأنابيب",
+      "title_en": "The pipeline",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "استيعاب من المصدر، ودفعي أو تدفّقي بحسب الحاجة",
+        "تحقّق من المخطط والعقد قبل التحويل",
+        "تحويل بنسخة مثبّتة من الكود والبيانات",
+        "اختبار جودة: اكتمال، تفرّد، نطاق، وتوقيت",
+        "نشر بنسخة معروفة، ثم مراقبة ما وصل"
+      ],
+      "narration": "خط الأنابيب يمشي على خمس مراحل. استيعاب من المصدر، دفعي أو تدفّقي بحسب الحاجة. ثم تحقّق من المخطط والعقد قبل أي تحويل. ثم تحويل بنسخة مثبّتة من الكود والبيانات. ثم اختبار جودة يقيس الاكتمال والتفرّد والنطاق والتوقيت. ثم نشر بنسخة معروفة، ومراقبة ما وصل فعلًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-dataops-p03",
+      "duration": 31.16
+    },
+    {
+      "template": "section",
+      "kicker": "الاتفاق",
+      "kicker_en": "The agreement",
+      "title": "عقود البيانات",
+      "title_en": "Data contracts",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "من يملك الجدول، ومن يُبلَّغ حين يتغيّر",
+        "معنى كل عمود ووحدته، لا اسمه فقط",
+        "حدود القيم المقبولة وما يُعدّ خطأً",
+        "وإصدار للعقد: تغيير يكسر أحدًا لا يمرّ صامتًا"
+      ],
+      "narration": "عقد البيانات هو ما يمنع المفاجأة. يحدّد من يملك الجدول ومن يُبلَّغ حين يتغيّر. ويحدّد معنى كل عمود ووحدته، لا اسمه فقط. ويحدّد حدود القيم المقبولة وما يُعدّ خطأً. وله إصدار، فتغيير يكسر مستهلكًا لا يمرّ صامتًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-dataops-p04",
+      "duration": 23.76
+    },
+    {
+      "template": "section",
+      "kicker": "بعد النشر",
+      "kicker_en": "After the load",
+      "title": "ما يُراقب",
+      "title_en": "What to watch",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "اكتمال التحميل: هل وصل كل ما يجب أن يصل",
+        "تأخّر البيانات: كم عمر أحدث صف",
+        "انحراف المخطط: عمود ظهر أو اختفى",
+        "تكرار السجلات، وقيم خارج النطاق",
+        "كلفة الاستعلامات ومن يستهلكها"
+      ],
+      "narration": "بعد التحميل لا يكفي أن ينجح. راقب اكتمال التحميل: هل وصل كل ما يجب أن يصل. وراقب تأخّر البيانات: كم عمر أحدث صف. وانحراف المخطط: عمود ظهر أو اختفى. وتكرار السجلات والقيم خارج النطاق. وأخيرًا كلفة الاستعلامات ومن يستهلكها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-dataops-p05",
+      "duration": 28.4
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "MLOps",
+      "title_en": "MLOps",
+      "title_px": 84,
+      "byline": "النموّ المهني · عمليات التعلّم الآلي",
+      "url": "/book/devops-roadmap/growth/mlops/",
+      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
+      "narration": "بعد البيانات تأتي النماذج. الدرس التالي عن MLOps: كيف يُسلَّم النموذج كخدمة، ومن أي بيانات جاء، وكيف يُراقَب بعد النشر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-dataops-p06",
+      "duration": 14.62
+    }
+  ],
+  "provenance": {
+    "page": "content/devops-roadmap/growth--dataops.md",
+    "page_commit": "50518ce38294f436775f514b353c42b3e1b1a979",
+    "page_state": "committed at origin/main",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}
