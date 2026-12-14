@@ -1110,13 +1110,13 @@
       "added": "2026-12-12"
     },
     "/book/hono/middleware-third-party/index/": {
-      "label": "الفيديو الرابع · الوسائط الخارجية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-third-party--index-v2.mp4",
+      "label": "الفيديو الرابع · برمجيات وسيطة من طرف ثالث",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-third-party--index-v3.mp4",
       "poster": "/media/hono/middleware-third-party--index-poster.jpg",
       "captions": "/media/hono/middleware-third-party--index.ar.vtt",
       "duration": "2:42",
-      "bytes": 4190417,
-      "sha256": "a9593747e5c5db40387b00403db378c40945f06687009953e53ca139fa00f994",
+      "bytes": 4207543,
+      "sha256": "ec155658174d22fc166dcb1b492668f97759b15f5979fcfe9966fe5bf2593ea5",
       "added": "2026-12-13"
     },
     "/book/how-to-write-go-code/code-organization/index/": {
@@ -3698,12 +3698,12 @@
     },
     "/book/backend-first-principles/rest-design/naming-and-docs/": {
       "label": "الفيديو الحادي عشر · الاتساق: أهم صفة في واجهتك",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--rest-design--naming-and-docs.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--rest-design--naming-and-docs-v2.mp4",
       "poster": "/media/backend-first-principles/rest-design--naming-and-docs-poster.jpg",
       "captions": "/media/backend-first-principles/rest-design--naming-and-docs.ar.vtt",
       "duration": "0:58",
-      "bytes": 1584017,
-      "sha256": "b3e5a641cfc03f82ee83f0705788b912d108240d6decfa5a777d12fa69a8bbd0",
+      "bytes": 1600702,
+      "sha256": "91aa9e75f881e90a1abedafed36ecaa12f89dba31a2092f15ca365393c22b3e0",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/rest-design/building-endpoints/": {
