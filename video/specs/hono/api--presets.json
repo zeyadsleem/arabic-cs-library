@@ -1,0 +1,89 @@
+{
+  "id": "hono/api--presets",
+  "book": "hono",
+  "title": "Presets (الإعدادات المسبقة)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Presets (فصلًا فصلًا · الإعدادات المسبقة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.943
+  },
+  "provenance": {
+    "page": "content-src/hono/api--presets.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-presets-p01",
+      "eyebrow": "API",
+      "eyebrow_en": "API",
+      "title": "الإعدادات المسبقة",
+      "title_en": "Presets",
+      "title_px": 110,
+      "byline": "موجّه جاهز لكل حالة شائعة",
+      "reveal_at": "auto",
+      "narration": "لهونو عدة موجّهات، كل واحد لغرض، والإعدادات المسبقة تغنيك عن تحديد الموجّه كل مرة."
+    },
+    {
+      "template": "section",
+      "id": "hono-presets-p02",
+      "kicker": "الموجّهات",
+      "kicker_en": "The routers",
+      "title": "موجّه لكل غرض",
+      "title_en": "A router for each purpose",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "هونو فيها عدة موجّهات",
+        "كل واحد مصمم لغرض محدد",
+        "ويُحدَّد في باني الكائن"
+      ],
+      "reveal_at": "auto",
+      "narration": "الموجّه يُحدَّد في باني كائن هونو، وكل موجّه مصمم لغرض محدد."
+    },
+    {
+      "template": "section",
+      "id": "hono-presets-p03",
+      "kicker": "التبادل",
+      "kicker_en": "Interchangeable",
+      "title": "الصنف نفسه",
+      "title_en": "The same class",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "الصنف المستورد من كل إعداد هو نفسه",
+        "والفرق في الموجّه وحده",
+        "لذلك يمكن تبديلها"
+      ],
+      "reveal_at": "auto",
+      "narration": "الصنف المستورد من كل الإعدادات هو نفسه، والفرق في الموجّه وحده، لذلك يمكن تبديلها."
+    },
+    {
+      "template": "closing",
+      "id": "hono-presets-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "هونو لوكلاء البرمجة",
+      "title_en": "Hono for Coding Agents",
+      "title_px": 96,
+      "byline": "الفيديو الثامن · هونو لوكلاء البرمجة",
+      "url": "/book/hono/agents/index/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الفصل التالي ننتقل إلى هونو مع وكلاء البرمجة."
+    }
+  ]
+}

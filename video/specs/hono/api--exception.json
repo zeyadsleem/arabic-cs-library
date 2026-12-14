@@ -1,0 +1,89 @@
+{
+  "id": "hono/api--exception",
+  "book": "hono",
+  "title": "HTTPException",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · HTTPException (فصلًا فصلًا · HTTPException)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.364
+  },
+  "provenance": {
+    "page": "content-src/hono/api--exception.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-ex-p01",
+      "eyebrow": "API",
+      "eyebrow_en": "API",
+      "title": "HTTPException",
+      "title_en": "",
+      "title_px": 110,
+      "byline": "خطأ له استجابة",
+      "reveal_at": "auto",
+      "narration": "عند خطأ قاتل قد ترمي هونو أو وسائطها استثناء HTTPException، وهو صنف خطأ خاص بها."
+    },
+    {
+      "template": "section",
+      "id": "hono-ex-p02",
+      "kicker": "ما هو",
+      "kicker_en": "What it is",
+      "title": "صنف خطأ خاص",
+      "title_en": "A Hono error class",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "خطأ قاتل يرمي HTTPException",
+        "يبسّط إرجاع استجابات الخطأ",
+        "ويُستخدم في الوسائط أيضًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "الاستثناء صنف خطأ خاص بهونو، ويبسّط إرجاع استجابات الخطأ."
+    },
+    {
+      "template": "section",
+      "id": "hono-ex-p03",
+      "kicker": "كيف ترميه",
+      "kicker_en": "Throwing one",
+      "title": "رمز ورسالة",
+      "title_en": "A status and a message",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "ترمي خطأك برمز حالة",
+        "ومعه رسالة نصية",
+        "أو استجابة مخصصة"
+      ],
+      "reveal_at": "auto",
+      "narration": "ترمي خطأك برمز حالة، ومعه رسالة نصية أو استجابة مخصصة."
+    },
+    {
+      "template": "closing",
+      "id": "hono-ex-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الإعدادات المسبقة",
+      "title_en": "Presets",
+      "title_px": 96,
+      "byline": "الصفحة التالية · الإعدادات المسبقة",
+      "url": "/book/hono/api/presets/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى الإعدادات المسبقة."
+    }
+  ]
+}

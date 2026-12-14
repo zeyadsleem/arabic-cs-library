@@ -1,0 +1,88 @@
+{
+  "id": "hono/middleware-builtin--mount",
+  "book": "hono",
+  "title": "Mount Middleware (تركيب البرمجية الوسيطة)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Mount (فصلًا فصلًا · التركيب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--mount.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-mount-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "تركيب البرمجية الوسيطة",
+      "title_en": "Mount Middleware",
+      "title_px": 104,
+      "byline": "تطبيق إطار آخر داخل هونو",
+      "reveal_at": "auto",
+      "narration": "وسيطة Mount تتيح تركيب تطبيق مبني بإطار آخر داخل تطبيق هونو."
+    },
+    {
+      "template": "section",
+      "id": "hono-mount-p02",
+      "kicker": "كيف تُستخدم",
+      "kicker_en": "How to use it",
+      "title": "على مسار بعلامة",
+      "title_en": "On a wildcard path",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "تُسجَّل على مسار ينتهي بعلامة النجمة",
+        "باستخدام app.all",
+        "فتُمرَّر الطلبات إلى التطبيق المركّب"
+      ],
+      "reveal_at": "auto",
+      "narration": "تُسجَّل على مسار ينتهي بعلامة النجمة باستخدام app.all، فتُمرَّر الطلبات إلى التطبيق المركّب."
+    },
+    {
+      "template": "section",
+      "id": "hono-mount-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "استيراد",
+      "title_en": "Import",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد mount من hono/mount",
+        "وأحضر تطبيق الإطار الآخر",
+        "ثم ركّبه على المسار"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستورد mount من حزمة هونو، وتُحضر تطبيق الإطار الآخر، وتركّبه على المسار."
+    },
+    {
+      "template": "closing",
+      "id": "hono-mount-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "Pretty JSON",
+      "title_en": "Pretty JSON",
+      "title_px": 96,
+      "byline": "الصفحة التالية · Pretty JSON",
+      "url": "/book/hono/middleware-builtin/pretty-json/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيطة تنسيق JSON."
+    }
+  ]
+}

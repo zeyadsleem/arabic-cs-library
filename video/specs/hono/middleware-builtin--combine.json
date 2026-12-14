@@ -1,0 +1,88 @@
+{
+  "id": "hono/middleware-builtin--combine",
+  "book": "hono",
+  "title": "Combine Middleware (دمج البرمجيات الوسيطة)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Combine (فصلًا فصلًا · الدمج)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--combine.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-combine-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "دمج البرمجيات الوسيطة",
+      "title_en": "Combine Middleware",
+      "title_px": 104,
+      "byline": "ثلاث دوال لدمج الوسائط",
+      "reveal_at": "auto",
+      "narration": "وسيطة Combine تدمج عدة دوال وسيطة في وسيطة واحدة، وتقدّم ثلاث دوال."
+    },
+    {
+      "template": "section",
+      "id": "hono-combine-p02",
+      "kicker": "الدوال الثلاث",
+      "kicker_en": "The three functions",
+      "title": "some و every و except",
+      "title_en": "some, every, except",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "some تشغّل واحدة فقط",
+        "و every تشغّلها كلها",
+        "و except تشغّلها إن لم يتحقق شرط"
+      ],
+      "reveal_at": "auto",
+      "narration": "الدالة some تشغّل واحدة من الوسائط، و every تشغّلها كلها، و except تشغّلها إن لم يتحقق شرط."
+    },
+    {
+      "template": "section",
+      "id": "hono-combine-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "استيراد",
+      "title_en": "Import",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد الدوال من hono/combine",
+        "واستخدمها في التطبيق",
+        "بما يناسب حالتك"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستورد الدوال الثلاث من hono/combine، وتستخدمها بما يناسب حالتك."
+    },
+    {
+      "template": "closing",
+      "id": "hono-combine-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الضغط",
+      "title_en": "Compress",
+      "title_px": 96,
+      "byline": "الصفحة التالية · الضغط",
+      "url": "/book/hono/middleware-builtin/compress/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط الضغط."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "hono/middleware-builtin--body-limit",
+  "book": "hono",
+  "title": "Body Limit Middleware (البرمجية الوسيطة Body Limit)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Body Limit (فصلًا فصلًا · Body Limit)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--body-limit.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-bodylimit-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "البرمجية الوسيطة Body Limit",
+      "title_en": "Body limit middleware",
+      "title_px": 92,
+      "byline": "حدّ لحجم الجسم",
+      "reveal_at": "auto",
+      "narration": "هذه الوسيطة تحدّ حجم ملف جسم الطلب."
+    },
+    {
+      "template": "section",
+      "id": "hono-bodylimit-p02",
+      "kicker": "كيف تتحقق",
+      "kicker_en": "How it checks",
+      "title": "أولًا الترويسة",
+      "title_en": "The header first",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "تقرأ Content-Length إن وُجد",
+        "وإلا تقرأ التدفق",
+        "وتخطئ إن تجاوز الحجم"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستخدم ترويسة الطول إن وُجدت، وإلا قرأت التدفق وأطلقت الخطأ إن تجاوز الحجم."
+    },
+    {
+      "template": "section",
+      "id": "hono-bodylimit-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "استيراد وتطبيق",
+      "title_en": "Import and apply",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد bodyLimit",
+        "وطبّقها على المسار",
+        "وحدّد الحدّ الأقصى"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستورد bodyLimit، وتطبّقها على المسار، وتحدّد الحدّ الأقصى."
+    },
+    {
+      "template": "closing",
+      "id": "hono-bodylimit-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التخزين المؤقت",
+      "title_en": "Cache",
+      "title_px": 96,
+      "byline": "الصفحة التالية · Cache",
+      "url": "/book/hono/middleware-builtin/cache/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط التخزين المؤقت."
+    }
+  ]
+}

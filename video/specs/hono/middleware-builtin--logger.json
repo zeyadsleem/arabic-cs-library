@@ -1,0 +1,88 @@
+{
+  "id": "hono/middleware-builtin--logger",
+  "book": "hono",
+  "title": "Logger Middleware (برمجية وسيطة للتسجيل)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Logger (فصلًا فصلًا · التسجيل)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--logger.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-logger-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "برمجية وسيطة للتسجيل",
+      "title_en": "Logger middleware",
+      "title_px": 104,
+      "byline": "تسجيل بسيط",
+      "reveal_at": "auto",
+      "narration": "هذه وسيطة تسجيل بسيطة تُظهر الطلبات في الطرفية."
+    },
+    {
+      "template": "section",
+      "id": "hono-logger-p02",
+      "kicker": "ما تفعله",
+      "kicker_en": "What it does",
+      "title": "تسجيل الطلبات",
+      "title_en": "Logging requests",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "تسجّل الطلبات والاستجابات",
+        "وتظهر في الطرفية",
+        "بلا إعداد معقّد"
+      ],
+      "reveal_at": "auto",
+      "narration": "تسجّل الطلبات واستجاباتها في الطرفية، وبلا إعداد معقّد."
+    },
+    {
+      "template": "section",
+      "id": "hono-logger-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "استيراد وتطبيق",
+      "title_en": "Import and apply",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد logger من hono/logger",
+        "وطبّقها على التطبيق",
+        "فتظهر السجلات عند التشغيل"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستورد logger من حزمة هونو، وتطبّقها، فتظهر السجلات عند التشغيل."
+    },
+    {
+      "template": "closing",
+      "id": "hono-logger-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "اللغة",
+      "title_en": "Language",
+      "title_px": 96,
+      "byline": "الصفحة التالية · اللغة",
+      "url": "/book/hono/middleware-builtin/language/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط اللغة."
+    }
+  ]
+}

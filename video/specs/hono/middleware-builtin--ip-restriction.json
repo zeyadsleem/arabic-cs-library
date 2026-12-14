@@ -1,0 +1,89 @@
+{
+  "id": "hono/middleware-builtin--ip-restriction",
+  "book": "hono",
+  "title": "IP Restriction Middleware (وسيط تقييد IP)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · IP Restriction (فصلًا فصلًا · تقييد IP)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.57
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--ip-restriction.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-ipr-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "وسيط تقييد IP",
+      "title_en": "IP restriction middleware",
+      "title_px": 96,
+      "byline": "الوصول بحسب عنوان المستخدم",
+      "reveal_at": "auto",
+      "narration": "هذا الوسيط يحدّ الوصول إلى الموارد بحسب عنوان IP الخاص بالمستخدم."
+    },
+    {
+      "template": "section",
+      "id": "hono-ipr-p02",
+      "kicker": "القواعد",
+      "kicker_en": "The rules",
+      "title": "منع وسماح",
+      "title_en": "Deny and allow",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "قواعد المنع في denyList",
+        "وقواعد السماح في allowList",
+        "مثال: السماح من المحلي فقط"
+      ],
+      "reveal_at": "auto",
+      "narration": "تحدّد ما تمنعه في قائمة المنع، وما تسمح به في قائمة السماح، كأن تسمح من المحلي فقط."
+    },
+    {
+      "template": "section",
+      "id": "hono-ipr-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "تمرير المعلومات",
+      "title_en": "Pass the connection info",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد ipRestriction",
+        "ومرّر دالة معلومات الاتصال",
+        "ثم حدّد القائمتين"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستورد الوسيط، وتمرّر دالة معلومات الاتصال، ثم تحدّد القائمتين."
+    },
+    {
+      "template": "closing",
+      "id": "hono-ipr-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "عارض JSX",
+      "title_en": "JSX Renderer",
+      "title_px": 96,
+      "byline": "الصفحة التالية · عارض JSX",
+      "url": "/book/hono/middleware-builtin/jsx-renderer/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى عارض JSX."
+    }
+  ]
+}

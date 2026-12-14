@@ -1,0 +1,89 @@
+{
+  "id": "hono/middleware-builtin--trailing-slash",
+  "book": "hono",
+  "title": "Trailing Slash Middleware (وسيط الشرطة المائلة الزائدة)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Trailing Slash (فصلًا فصلًا · الشرطة الزائدة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.123
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--trailing-slash.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-ts-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "وسيط الشرطة الزائدة",
+      "title_en": "Trailing slash",
+      "title_px": 96,
+      "byline": "على طلبات GET",
+      "reveal_at": "auto",
+      "narration": "هذا الوسيط يتعامل مع الشرطة المائلة الزائدة في العنوان على طلبات GET."
+    },
+    {
+      "template": "section",
+      "id": "hono-ts-p02",
+      "kicker": "دالتان",
+      "kicker_en": "Two functions",
+      "title": "إضافة وحذف",
+      "title_en": "Append and trim",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "appendTrailingSlash تضيفها وتعيد التوجيه",
+        "و trimTrailingSlash تحذفها",
+        "كلتاهما من hono/trailing-slash"
+      ],
+      "reveal_at": "auto",
+      "narration": "الدالة الأولى تضيف الشرطة وتعيد التوجيه إن لم يوجد المحتوى، والثانية تحذفها."
+    },
+    {
+      "template": "section",
+      "id": "hono-ts-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "استيراد وتطبيق",
+      "title_en": "Import and apply",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استوردهما من hono/trailing-slash",
+        "وطبّقهما على المسار",
+        "فتُعالَج الطلبات بالشكل المطلوب"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستوردهما من مسار الحزمة، وتطبّقهما على المسارات التي تريد."
+    },
+    {
+      "template": "closing",
+      "id": "hono-ts-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الوسائط الخارجية",
+      "title_en": "Third-party middleware",
+      "title_px": 96,
+      "byline": "الفيديو الرابع · الوسائط الخارجية",
+      "url": "/book/hono/middleware-third-party/index/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الفصل التالي ننتقل إلى الوسائط التي تنشرها مشاريع أخرى."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "hono/middleware-builtin--method-override",
+  "book": "hono",
+  "title": "Method Override Middleware (وسيط تجاوز الطريقة)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Method Override (فصلًا فصلًا · تجاوز الطريقة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.216
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--method-override.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-mo-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "وسيط تجاوز الطريقة",
+      "title_en": "Method override",
+      "title_px": 110,
+      "byline": "طريقة أخرى غير المطلوبة",
+      "reveal_at": "auto",
+      "narration": "هذا الوسيط ينفّذ معالج طريقة تختلف عن طريقة الطلب الفعلية، بحسب قيمة في النموذج أو الترويسة أو الاستعلام."
+    },
+    {
+      "template": "section",
+      "id": "hono-mo-p02",
+      "kicker": "كيف يعمل",
+      "kicker_en": "How it works",
+      "title": "من أين تأتي القيمة",
+      "title_en": "Where the value comes from",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "من نموذج أو ترويسة أو استعلام",
+        "والافتراضي _method في النموذج",
+        "فينفّذ معالج تلك الطريقة"
+      ],
+      "reveal_at": "auto",
+      "narration": "تأتي القيمة من نموذج أو ترويسة أو استعلام، والافتراضي حقل _method في النموذج."
+    },
+    {
+      "template": "section",
+      "id": "hono-mo-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "استيراد وتطبيق",
+      "title_en": "Import and apply",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد methodOverride",
+        "وطبّقها على المسارات",
+        "ولها خيارات للترويسة والاستعلام"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستورد methodOverride وتطبّقها، ولها خيارات لتحديد مصدر القيمة."
+    },
+    {
+      "template": "closing",
+      "id": "hono-mo-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "Mount",
+      "title_en": "Mount",
+      "title_px": 96,
+      "byline": "الصفحة التالية · Mount",
+      "url": "/book/hono/middleware-builtin/mount/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط التركيب."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "hono/helpers--conninfo",
+  "book": "hono",
+  "title": "ConnInfo Helper (مُساعد ConnInfo)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · ConnInfo (فصلًا فصلًا · ConnInfo)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.167
+  },
+  "provenance": {
+    "page": "content-src/hono/helpers--conninfo.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-conninfo-p01",
+      "eyebrow": "المساعدات",
+      "eyebrow_en": "Helpers",
+      "title": "مُساعد ConnInfo",
+      "title_en": "ConnInfo Helper",
+      "title_px": 110,
+      "byline": "معلومات الاتصال بسهولة",
+      "reveal_at": "auto",
+      "narration": "مساعد ConnInfo يعطيك معلومات الاتصال، ومنها عنوان العميل البعيد بسهولة."
+    },
+    {
+      "template": "section",
+      "id": "hono-conninfo-p02",
+      "kicker": "ما يعطيه",
+      "kicker_en": "What it gives",
+      "title": "معلومات الاتصال",
+      "title_en": "Connection information",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "عنوان العميل البعيد",
+        "ومعلومات الاتصال الأخرى",
+        "عبر getConnInfo"
+      ],
+      "reveal_at": "auto",
+      "narration": "تحصل على معلومات الاتصال، ومنها عنوان العميل البعيد، عبر دالة getConnInfo."
+    },
+    {
+      "template": "section",
+      "id": "hono-conninfo-p03",
+      "kicker": "المحوّلات",
+      "kicker_en": "Adapters",
+      "title": "حزمة لكل بيئة",
+      "title_en": "A package per runtime",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "لكل بيئة حزمة محوّل",
+        "مثل منصة Cloudflare",
+        "و Deno و Bun"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكل بيئة حزمة محوّل خاصة بها، فثبّت الحزمة التي تناسب بيئتك."
+    },
+    {
+      "template": "closing",
+      "id": "hono-conninfo-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مساعد Cookie",
+      "title_en": "The Cookie helper",
+      "title_px": 96,
+      "byline": "الصفحة التالية · Cookie",
+      "url": "/book/hono/helpers/cookie/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى مساعد الكوكي."
+    }
+  ]
+}

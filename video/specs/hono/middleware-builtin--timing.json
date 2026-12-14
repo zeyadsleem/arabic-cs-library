@@ -1,0 +1,88 @@
+{
+  "id": "hono/middleware-builtin--timing",
+  "book": "hono",
+  "title": "Server-Timing Middleware (البرمجية الوسيطة Server-Timing)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Server-Timing (فصلًا فصلًا · Server-Timing)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--timing.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-timing-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "البرمجية الوسيطة Server-Timing",
+      "title_en": "Server-Timing middleware",
+      "title_px": 92,
+      "byline": "مقاييس الأداء في الترويسات",
+      "reveal_at": "auto",
+      "narration": "وسيطة Server-Timing تقدّم مقاييس الأداء في ترويسات الاستجابة."
+    },
+    {
+      "template": "section",
+      "id": "hono-timing-p02",
+      "kicker": "كيف تعمل",
+      "kicker_en": "How it works",
+      "title": "مقاييس وقياس",
+      "title_en": "Metrics and timing",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "تضيف مقاييس الأداء إلى الترويسات",
+        "مع setMetric و startTime",
+        "وعلى Cloudflare قد لا تكون دقيقة"
+      ],
+      "reveal_at": "auto",
+      "narration": "تضيف المقاييس إلى الترويسات عبر دوال مثل setMetric، وعلى Cloudflare قد لا تكون دقيقة لأن المؤقت يقيس آخر إدخال فقط."
+    },
+    {
+      "template": "section",
+      "id": "hono-timing-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "استيراد وتطبيق",
+      "title_en": "Import and apply",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد timing من hono/timing",
+        "وطبّقها على التطبيق",
+        "وسجّل مقاييسك بنفسك"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستورد الوسيطة من حزمة هونو، وتطبّقها، ثم تسجّل مقاييسك."
+    },
+    {
+      "template": "closing",
+      "id": "hono-timing-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "وسيط الشرطة المائلة الزائدة",
+      "title_en": "Trailing Slash",
+      "title_px": 96,
+      "byline": "الصفحة التالية · وسيط الشرطة المائلة الزائدة",
+      "url": "/book/hono/middleware-builtin/trailing-slash/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط الشرطة المائلة الزائدة."
+    }
+  ]
+}

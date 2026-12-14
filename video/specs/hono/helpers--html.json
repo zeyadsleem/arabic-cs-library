@@ -1,0 +1,89 @@
+{
+  "id": "hono/helpers--html",
+  "book": "hono",
+  "title": "html Helper (مساعد html)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · html Helper (فصلًا فصلًا · مساعد html)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.823
+  },
+  "provenance": {
+    "page": "content-src/hono/helpers--html.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-ht-p01",
+      "eyebrow": "المساعدات",
+      "eyebrow_en": "Helpers",
+      "title": "مساعد html",
+      "title_en": "The html helper",
+      "title_px": 110,
+      "byline": "HTML داخل JavaScript",
+      "reveal_at": "auto",
+      "narration": "مساعد html يتيح كتابة HTML داخل قالب نصي في JavaScript بوسم اسمه html."
+    },
+    {
+      "template": "section",
+      "id": "hono-ht-p02",
+      "kicker": "الوسم",
+      "kicker_en": "The tag",
+      "title": "html و raw",
+      "title_en": "html and raw",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "وسم html لكتابة HTML",
+        "و raw تعرض المحتوى كما هو",
+        "والتنقية عليك أنت"
+      ],
+      "reveal_at": "auto",
+      "narration": "بوسم html تكتب HTML، وبالدالة raw يخرج المحتوى كما هو، والتنقية مسؤوليتك."
+    },
+    {
+      "template": "section",
+      "id": "hono-ht-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "استيراد",
+      "title_en": "Import",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد html و raw",
+        "من hono/html",
+        "واستخدمهما داخل المسار"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستوردهما من hono/html، وتستخدمهما داخل المسار."
+    },
+    {
+      "template": "closing",
+      "id": "hono-ht-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مساعد JWT",
+      "title_en": "The JWT helper",
+      "title_px": 96,
+      "byline": "الصفحة التالية · JWT",
+      "url": "/book/hono/helpers/jwt/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى مساعد JWT."
+    }
+  ]
+}

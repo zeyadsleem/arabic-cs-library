@@ -1,0 +1,89 @@
+{
+  "id": "hono/getting-started--vercel",
+  "book": "hono",
+  "title": "Vercel",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Vercel (فصلًا فصلًا · Vercel)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.881
+  },
+  "provenance": {
+    "page": "content-src/hono/getting-started--vercel.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-vercel-p01",
+      "eyebrow": "البدء",
+      "eyebrow_en": "Getting started",
+      "title": "Vercel",
+      "title_en": "",
+      "title_px": 110,
+      "byline": "نشر بلا إعداد",
+      "reveal_at": "auto",
+      "narration": "Vercel سحابة تقدّم أدوات وبنية تحتية لبناء تطبيقات أسرع، وهونو تُنشر عليها بلا إعداد."
+    },
+    {
+      "template": "section",
+      "id": "hono-vercel-p02",
+      "kicker": "بلا إعداد",
+      "kicker_en": "Zero configuration",
+      "title": "جاهزة للنشر",
+      "title_en": "Ready to deploy",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "سحابة للمطورين والبنية التحتية",
+        "هونو تُنشر على Vercel بلا إعداد",
+        "والقالب جاهز في أمر الإنشاء"
+      ],
+      "reveal_at": "auto",
+      "narration": "النشر على Vercel لا يحتاج إعدادًا، والقالب جاهز في أمر إنشاء المشروع."
+    },
+    {
+      "template": "section",
+      "id": "hono-vercel-p03",
+      "kicker": "البداية",
+      "kicker_en": "Setup",
+      "title": "قالب جاهز",
+      "title_en": "A ready template",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "ابدأ بأمر إنشاء مشروع هونو",
+        "واختر قالب vercel",
+        "ثم ثبّت الحزم"
+      ],
+      "reveal_at": "auto",
+      "narration": "تبدأ المشروع بأمر إنشاء هونو، وتختار قالب vercel، ثم تثبّت الحزم."
+    },
+    {
+      "template": "closing",
+      "id": "hono-vercel-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "Next.js",
+      "title_en": "Next.js",
+      "title_px": 96,
+      "byline": "الصفحة التالية · Next.js",
+      "url": "/book/hono/getting-started/nextjs/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى استخدام هونو مع Next.js."
+    }
+  ]
+}

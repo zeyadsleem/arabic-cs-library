@@ -1,0 +1,89 @@
+{
+  "id": "hono/getting-started--netlify",
+  "book": "hono",
+  "title": "Netlify",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Netlify (فصلًا فصلًا · Netlify)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.79
+  },
+  "provenance": {
+    "page": "content-src/hono/getting-started--netlify.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-netlify-p01",
+      "eyebrow": "البدء",
+      "eyebrow_en": "Getting started",
+      "title": "Netlify",
+      "title_en": "",
+      "title_px": 110,
+      "byline": "استضافة ثابتة ودوال حافة",
+      "reveal_at": "auto",
+      "narration": "Netlify تقدّم استضافة للمواقع الثابتة وخدمات خلفية بلا خادم، ودوال الحافة تجعل الصفحات حيّة."
+    },
+    {
+      "template": "section",
+      "id": "hono-netlify-p02",
+      "kicker": "لماذا",
+      "kicker_en": "Why it fits",
+      "title": "دوال الحافة",
+      "title_en": "Edge Functions",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استضافة ثابتة وخدمات بلا خادم",
+        "دوال الحافة بـ Deno و TypeScript",
+        "والنشر بأداة Netlify"
+      ],
+      "reveal_at": "auto",
+      "narration": "دوال الحافة تُكتب بـ Deno، والنشر يسهل عبر أداة Netlify، ومع هونو تبني التطبيق لها."
+    },
+    {
+      "template": "section",
+      "id": "hono-netlify-p03",
+      "kicker": "البداية",
+      "kicker_en": "Setup",
+      "title": "قالب جاهز",
+      "title_en": "A ready template",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "ابدأ بأمر إنشاء مشروع هونو",
+        "واختر قالب netlify",
+        "ثم ثبّت الحزم"
+      ],
+      "reveal_at": "auto",
+      "narration": "تبدأ المشروع بأمر إنشاء هونو، وتختار قالب netlify، ثم تثبّت الحزم."
+    },
+    {
+      "template": "closing",
+      "id": "hono-netlify-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "AWS Lambda",
+      "title_en": "AWS Lambda",
+      "title_px": 96,
+      "byline": "الصفحة التالية · AWS Lambda",
+      "url": "/book/hono/getting-started/aws-lambda/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى النشر على AWS Lambda."
+    }
+  ]
+}

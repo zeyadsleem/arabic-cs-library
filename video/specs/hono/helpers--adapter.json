@@ -1,0 +1,88 @@
+{
+  "id": "hono/helpers--adapter",
+  "book": "hono",
+  "title": "Adapter Helper (مساعد Adapter)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Adapter Helper (فصلًا فصلًا · مساعد Adapter)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/hono/helpers--adapter.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-adapter-p01",
+      "eyebrow": "المساعدات",
+      "eyebrow_en": "Helpers",
+      "title": "مساعد Adapter",
+      "title_en": "Adapter Helper",
+      "title_px": 104,
+      "byline": "واجهة موحّدة بين المنصات",
+      "reveal_at": "auto",
+      "narration": "مساعد Adapter يعطيك واجهة موحّدة للتعامل مع منصات مختلفة."
+    },
+    {
+      "template": "section",
+      "id": "hono-adapter-p02",
+      "kicker": "ما يقدّمه",
+      "kicker_en": "What it gives",
+      "title": "دالتان",
+      "title_en": "Two functions",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "env تقرأ متغيرات البيئة",
+        "و getRuntimeKey تعيد اسم البيئة",
+        "والقيمة قد تختلف بحسب البيئة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الدالة env تقرأ متغيرات البيئة، و getRuntimeKey تعيد اسم البيئة، والقيمة قد تختلف بينها."
+    },
+    {
+      "template": "section",
+      "id": "hono-adapter-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "استيراد",
+      "title_en": "Import",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد env و getRuntimeKey",
+        "من hono/adapter",
+        "واستخدمهما داخل المعالج"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستوردهما من hono/adapter، وتستخدمهما داخل المعالج."
+    },
+    {
+      "template": "closing",
+      "id": "hono-adapter-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مُساعد ConnInfo",
+      "title_en": "ConnInfo Helper",
+      "title_px": 96,
+      "byline": "الصفحة التالية · مُساعد ConnInfo",
+      "url": "/book/hono/helpers/conninfo/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى مساعد ConnInfo."
+    }
+  ]
+}

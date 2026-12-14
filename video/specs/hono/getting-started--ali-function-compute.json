@@ -1,0 +1,88 @@
+{
+  "id": "hono/getting-started--ali-function-compute",
+  "book": "hono",
+  "title": "Alibaba Cloud Function Compute",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Function Compute (فصلًا فصلًا · Function Compute)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/hono/getting-started--ali-function-compute.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-ali-p01",
+      "eyebrow": "البدء",
+      "eyebrow_en": "Getting started",
+      "title": "Alibaba Cloud Function Compute",
+      "title_en": "",
+      "title_px": 84,
+      "byline": "حوسبة مُدارة بالكامل ومدفوعة بالأحداث",
+      "reveal_at": "auto",
+      "narration": "Alibaba Cloud Function Compute خدمة حوسبة مُدارة بالكامل ومدفوعة بالأحداث، تكتب الشيفرة وترفعها بلا إدارة خوادم."
+    },
+    {
+      "template": "section",
+      "id": "hono-ali-p02",
+      "kicker": "كيف تعمل هونو",
+      "kicker_en": "How Hono runs",
+      "title": "محوّل من طرف ثالث",
+      "title_en": "A third-party adapter",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "المحوّل من طرف ثالث",
+        "يُثبَّت مع حزمة هونو",
+        "ويشغّل التطبيق على الخدمة"
+      ],
+      "reveal_at": "auto",
+      "narration": "لتشغيل هونو على الخدمة يُستخدم محوّل من طرف ثالث، يُثبَّت مع حزمة هونو."
+    },
+    {
+      "template": "section",
+      "id": "hono-ali-p03",
+      "kicker": "البداية",
+      "kicker_en": "Setup",
+      "title": "أوامر التثبيت",
+      "title_en": "Install commands",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "أنشئ المجلد وادخله",
+        "ثم ثبّت حزمة هونو والمحوّل",
+        "وأدوات النشر"
+      ],
+      "reveal_at": "auto",
+      "narration": "تبدأ بإنشاء مجلد المشروع، ثم تثبّت حزمة هونو والمحوّل وأدوات النشر."
+    },
+    {
+      "template": "closing",
+      "id": "hono-ali-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "Tencent CloudBase",
+      "title_en": "Tencent CloudBase",
+      "title_px": 96,
+      "byline": "الصفحة التالية · Tencent CloudBase",
+      "url": "/book/hono/getting-started/cloudbase/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى النشر على Tencent CloudBase."
+    }
+  ]
+}
