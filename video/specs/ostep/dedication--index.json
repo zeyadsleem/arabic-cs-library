@@ -1,0 +1,88 @@
+{
+  "id": "ostep/dedication--index",
+  "book": "ostep",
+  "title": "Dedication (الإهداء)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Dedication (الإهداء)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "قبل أن يبدأ الكتاب",
+      "eyebrow_en": "Before the book begins",
+      "title": "الإهداء",
+      "title_en": "Dedication",
+      "title_px": 88,
+      "byline": "سطر واحد قبل كل شيء",
+      "lede": "قبل التمهيد وقبل أول فصل، سطر واحد وحده يقف على صفحة كاملة.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "سطر"
+        },
+        {
+          "value": "قبل",
+          "label": "التمهيد والفصول"
+        }
+      ],
+      "id": "ostep-dedication-p01",
+      "narration": "قبل التمهيد وقبل أول فصل، يقف سطر واحد وحده على صفحة كاملة.",
+      "duration": 9.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "kicker": "نص الإهداء كما هو",
+      "kicker_en": "The dedication itself",
+      "title": "إلى ڤيدات س. أرپاتشي",
+      "title_en": "To Vedat S. Arpaci-Dusseau",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "إلى ڤيدات س. أرپاتشي",
+        "مصدر إلهام لا ينضب"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "ostep-dedication-p02",
+      "narration": "ونصّ الإهداء كما هو: إلى ڤيدات س. أرپاتشي، مصدر إلهام لا ينضب. لا شرح بعده ولا حاشية، فالصفحة تكتفي بالسطر.",
+      "duration": 15.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تمهيد",
+      "title_en": "Preface",
+      "title_px": 96,
+      "byline": "تمهيد",
+      "url": "/book/ostep/preface/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-dedication-p03",
+      "narration": "ومن الإهداء إلى التمهيد، حيث يشرح المؤلفان لمن كُتب الكتاب، وكيف يُقرأ، وما الذي يفترضانه في القارئ قبل أن يبدأ.",
+      "duration": 15.033,
+      "reveal_at": "auto"
+    }
+  ],
+  "provenance": {
+    "page": "content/ostep/dedication--index.md",
+    "narration_source": "the delivered captions (static/media/ostep/ostep--dedication--index.ar.vtt, 5 cues, the last ending at 39.63 s against a 39.633 s file), each scene taking its cues in order and split at the file's own cuts",
+    "durations_source": "the served file's own cuts, measured on ostep--dedication--index.mp4 (890164 bytes, 39.633 s) from archive.org item arabic-cs-library-videos-2: three scenes summing to the file's length",
+    "card_means": "per card, mean absolute pixel difference against the delivered frame at the end of its own scene: p01 1.11, p02 1.62, p03 1.04. p02 keeps a small residual after sweeping item_px 33-40 against item_pad 16-22; the words and the rows match and what is left is a few pixels of the item column, recorded and left for the per-card pass.",
+    "observed_card_text": "The title card prints eyebrow 'Before the book begins (قبل أن يبدأ الكتاب)', title 'الإهداء' with 'Dedication' under it, the byline 'سطر واحد قبل كل شيء', the lede 'قبل التمهيد وقبل أول فصل، سطر واحد وحده يقف على صفحة كاملة.', and two figures in a left column: 1 سطر, and قبل التمهيد والفصول. The section card prints 'The dedication itself (نص الإهداء كما هو)' with 'To Vedat S. Arpaci-Dusseau' at the left margin and the two lines of the dedication itself. The closing card points at /book/ostep/preface/index/ with 'Preface' over 'تمهيد'."
+  },
+  "version": 1
+}
