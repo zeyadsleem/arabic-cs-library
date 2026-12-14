@@ -1,5 +1,15 @@
 {
   "videos": {
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-good-proofs/": {
+      "label": "الفصل الأول · الجزء العاشر · البرهان الجيّد في الممارسة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-good-proofs.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-good-proofs-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-good-proofs.ar.vtt",
+      "duration": "1:20",
+      "bytes": 1973371,
+      "sha256": "3f9f5d022f9aad68f67e5c21dc2fd220047524d6f20762b93b408bd8cff3f2ff",
+      "added": "2026-12-14"
+    },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/index/": {
       "label": "الفصل الأول · الجزء الأول · ما هو البرهان؟",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--index.mp4",
