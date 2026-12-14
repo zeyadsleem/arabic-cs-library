@@ -1,0 +1,219 @@
+{
+  "id": "mit-6100l/lecture-12",
+  "book": "mit-6100l",
+  "title": "List comprehension and testing (المحاضرة 12: قوائم الفهم والاختبار)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 12 of 26 (المحاضرة 12 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "قوائم الفهم والاختبار",
+      "title_en": "List comprehension and testing",
+      "title_px": 84,
+      "byline": "المحاضرة 12 · د. آنا بيل",
+      "lede": "حلقة في سطر، وقيم افتراضية، ودالة تعيد دالة، ثم كيف نختبر ما كتبناه.",
+      "stats": [
+        {
+          "value": "47",
+          "label": "شرحة في المحاضرة"
+        },
+        {
+          "value": "[ ]",
+          "label": "قائمة فهم"
+        }
+      ],
+      "id": "mit-6100l-l12-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الثانية عشرة تجمع أربعة مواضيع: قوائم الفهم، والمعاملات الافتراضية، والدوال التي تعيد دوالًا، ثم الاختبار وتصحيح الأخطاء.",
+      "duration": 13.2
+    },
+    {
+      "template": "section",
+      "kicker": "قائمة الفهم",
+      "kicker_en": "List comprehension",
+      "title": "الحلقة داخل قوسين",
+      "title_en": "The loop inside brackets",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "التعبير أولًا ثم for ثم المصدر",
+        "النتيجة قائمة جديدة"
+      ],
+      "code": "def f(L):\n    Lnew = []\n    for e in L:\n        Lnew.append(e**2)\n    return Lnew\n\nLnew = [e**2 for e in L]",
+      "code_caption": "من الشريحة 4",
+      "id": "mit-6100l-l12-p02",
+      "reveal_at": 1.4,
+      "narration": "قائمة الفهم تكتب الحلقة في سطر: بدل بناء قائمة فارغة وإلحاق في كل دورة، نكتب التعبير ثم for ثم المصدر بين قوسين معقوفين. والنتيجة قائمة جديدة، لا تعديل في الأصل.",
+      "duration": 17.2
+    },
+    {
+      "template": "section",
+      "kicker": "الشرط",
+      "kicker_en": "The test",
+      "title": "if في نهاية السطر",
+      "title_en": "if at the end of the line",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الشرط بعد المصدر لا قبله",
+        "الترتيب يطابق الحلقة"
+      ],
+      "code": "def f(L):\n    Lnew = []\n    for e in L:\n        if e%2==0:\n            Lnew.append(e**2)\n    return Lnew\n\nLnew = [e**2 for e in L if e%2==0]",
+      "code_caption": "من الشريحة 6",
+      "id": "mit-6100l-l12-p03",
+      "reveal_at": 4.4,
+      "narration": "ويمكن إضافة الشرط في النهاية: if بعد المصدر. والترتيب مهم: التعبير أولًا، ثم for، ثم if. وهذا يطابق الحلقة التي فيها if قبل الإلحاق.",
+      "duration": 14.2
+    },
+    {
+      "template": "section",
+      "kicker": "قيمة افتراضية",
+      "kicker_en": "A default value",
+      "title": "توقيع أوسع بنفس النداء",
+      "title_en": "A wider signature, the same call",
+      "title_px": 80,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "def bisection_root(x, epsilon=0.01):\n    low = 0\n    high = x\n    guess = (high + low)/2.0\n    while abs(guess**2 - x) >= epsilon:\n        if guess**2 < x:\n            low = guess\n        else:\n            high = guess\n        guess = (high + low)/2.0",
+      "code_caption": "من الشريحة 15",
+      "id": "mit-6100l-l12-p04",
+      "reveal_at": 2.7,
+      "narration": "وللمعاملات قيم افتراضية: epsilon يساوي 0.01 في التوقيع يعني أن المستدعي يستطيع حذفه. فتغيّر الافتراضي دون أن تكتبه، أو تمرّره صراحة حين تحتاج دقة أعلى.",
+      "duration": 15.7
+    },
+    {
+      "template": "section",
+      "kicker": "قواعد التسمية",
+      "kicker_en": "The rules",
+      "title": "ما بعد المسقى مسقى",
+      "title_en": "After a keyword, a keyword",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "bisection_root_new(123)\nbisection_root_new(123, 0.001)\nbisection_root_new(123, epsilon=0.001)\nbisection_root_new(x=123, epsilon=0.1)\nbisection_root_new(epsilon=0.1, x=123)\nbisection_root_new(epsilon=0.001, 123)  # خطأ\nbisection_root_new(0.001, 123)          # لا خطأ نحوي، لكنه خاطئ",
+      "code_caption": "من الشريحة 16",
+      "id": "mit-6100l-l12-p05",
+      "reveal_at": 2.7,
+      "narration": "وقواعد المعاملات المسمّاة: ما جاء بعد أول معامل مسمّى يجب أن يكون مسمّى، والترتيب لا يهم بين المسمّاة. والخطأ الشائع أن تمرّر القيم بالترتيب الخطأ، فيصمت البرنامج ويعطي نتيجة خاطئة.",
+      "duration": 19.6
+    },
+    {
+      "template": "section",
+      "kicker": "دالة تعيد دالة",
+      "kicker_en": "A function that returns a function",
+      "title": "make_prod تعيد g",
+      "title_en": "make_prod hands back g",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "def make_prod(a):\n    def g(b):\n        return a*b\n    return g\n\nval = make_prod(2)(3)\n\ndoubler = make_prod(2)\n\nprint(val)",
+      "code_caption": "من الشريحة 19",
+      "id": "mit-6100l-l12-p06",
+      "reveal_at": 3.2,
+      "narration": "والدالة يمكن أن تعيد دالة: make_prod من a تعيد g التي تضرب في a. فاستدعاء make_prod لاثنين يعطي دالة، ونستدعيها بثلاثة فنحصل على ستة. الدالة صارت قيمة تُحفظ في اسم.",
+      "duration": 21.3
+    },
+    {
+      "template": "section",
+      "kicker": "صنفا الاختبار",
+      "kicker_en": "Two classes of test",
+      "title": "الصندوق الأسود والزجاجي",
+      "title_en": "Black box and glass box",
+      "title_px": 80,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الأسود من التوقيع والحالات الحدّية",
+        "الزجاجي يمرّ على كل مسار",
+        "لا يكفي أحدهما وحده"
+      ],
+      "code": "def sqrt(x, eps):\n    \"\"\" Assumes x, eps floats, x >= 0, eps > 0\n        Returns res such that x-eps <= res*res <= x+eps \"\"\"",
+      "code_caption": "من الشريحة 38",
+      "id": "mit-6100l-l12-p07",
+      "reveal_at": 2.0,
+      "narration": "وللاختبار صنفان: الصندوق الأسود يختبر من التوقيع والحالات الحدّية دون النظر في الشيفرة، والصندوق الزجاجي يمرّ على كل مسار. ولا أحدهما يكفي وحده.",
+      "duration": 15.6
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "قبل الاختبار",
+      "eyebrow_en": "Before you test",
+      "title": "ثلاثة أعمدة",
+      "title_en": "Three pillars",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "برمجة دفاعية تفحص الشروط",
+        "اختبار يغطي الحالات الحدّية",
+        "تصحيح يبدأ من رسالة الخطأ"
+      ],
+      "id": "mit-6100l-l12-p08",
+      "reveal_at": "auto",
+      "narration": "ثلاثة أعمدة قبل أن تختبر: برمجة دفاعية تفحص الشروط، واختبار يغطي الحالات الحدّية، وتصحيح منهجي يقرأ رسالة الخطأ أولًا.",
+      "duration": 15.0
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What today added",
+      "title": "ما يبقى معك",
+      "title_en": "What stays with you",
+      "title_px": 84,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "قائمة الفهم حلقة مختصرة",
+        "القيمة الافتراضية توسّع التوقيع",
+        "الدوال قيم تُعاد وتُمَرَّر"
+      ],
+      "id": "mit-6100l-l12-p09",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: قائمة الفهم حلقة مختصرة، والقيم الافتراضية توسّع التوقيع، والدوال قيم تُعاد وتُمرَّر، والاختبار جزء من الكتابة لا خطوة بعدها.",
+      "duration": 15.4
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستثناءات والتأكيدات",
+      "title_px": 84,
+      "byline": "المحاضرة 13 · الاستثناءات والتأكيدات",
+      "url": "/book/mit-6100l/lecture-13/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
+      "id": "mit-6100l-l12-p10",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة: الاستثناءات والتأكيدات، أي كيف نتعامل مع الأخطاء التي لا نستطيع منعها، وكيف نحمي الدوال بفرض شروطها.",
+      "duration": 13.0
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-12--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-12--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-12--index.mp4, 4377117 bytes, 160.200 s): scene boundaries read off the file's own cuts, so the durations sum to its length",
+    "reveal_at": "measured from the file: a reveal is a moment the .late band changes while the title band holds still, to 0.1 s",
+    "observed_card_text": "The delivered closing card prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending. The book grants CC BY-NC-SA 4.0 and the current card form ends الترجمة العربية, so this spec's note is that current form and the frame's own text is recorded here only.",
+    "byline_form": "The delivered closing byline prints the older 'المحاضرة 13 · …' form; bylines are being normalised to 'الفيديو N · name', and this spec keeps the form the frame prints.",
+    "open_cards": "Five of ten cards reproduce the delivered frame under the method's threshold: p03 1.98, p04 1.55, p06 1.54, p08 1.34, p10 1.26. Five are recorded open with their measured means rather than closed by a tuned value: p01 3.49, p02 2.13, p05 2.32, p07 2.70, p09 3.76. Title size is per card and measured, not one house value: 84 for p01, p02, p03, p05, p09 and the closing card, 80 for p04, p06 and p07, 88 for p08. The code-bearing cards (p05, p07) resist the same way lecture-11's did under the same probes: coordinate descent over title_px 78-88, item_px 31-38 and item_pad 18-22 leaves them over the threshold, and a global scale fit between frame and render lands on 1.00. The likeliest reading, matching lecture-11, is that these decks predate the current template's code-block geometry. The frame is the authority: nothing here was tuned to a value the frame does not show."
+  }
+}

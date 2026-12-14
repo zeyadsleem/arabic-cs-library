@@ -1,0 +1,237 @@
+{
+  "id": "mit-6100l/lecture-21",
+  "book": "mit-6100l",
+  "title": "Timing and counting (المحاضرة 21: قياس زمن البرامج وعدّ العمليات)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 21 of 26 (المحاضرة 21 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "قياس الزمن وعدّ العمليات",
+      "title_en": "Timing and counting",
+      "title_px": 92,
+      "byline": "المحاضرة 21 · د. آنا بيل",
+      "lede": "كيف نقيس كلفة برنامج، ولماذا لا يكفي أن نشغّله ونحسب ثوانيه.",
+      "stats": [
+        {
+          "value": "19",
+          "label": "شريحة في المحاضرة"
+        },
+        {
+          "value": "time",
+          "label": "وحدة القياس"
+        }
+      ],
+      "id": "mit-6100l-l21-p01",
+      "reveal_at": 13.3,
+      "narration": "المحاضرة الحادية والعشرون عن قياس كلفة البرامج. سنقيس الزمن أولًا، ثم نعدّ العمليات بدلًا منه.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "kicker": "الوحدات",
+      "kicker_en": "Modules",
+      "title": "نستورد ما نحتاج",
+      "title_en": "Import what we need",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الوحدة ملف فيه تعريفات",
+        "والنقطة تصل إلى دوالها"
+      ],
+      "code": "import time\nimport random\nimport dateutil\nimport math",
+      "code_caption": "من الشريحة 5",
+      "id": "mit-6100l-l21-p02",
+      "reveal_at": "auto",
+      "narration": "نحتاج أولًا وحدة time لقياس الزمن. الوحدة ملف فيه تعريفات، نستوردها ثم نصل إلى دوالها بترميز النقطة.",
+      "duration": 11.6
+    },
+    {
+      "template": "section",
+      "kicker": "التوقيت",
+      "kicker_en": "Timing",
+      "title": "الثواني تُقرأ صفرًا",
+      "title_en": "The clock reads zero",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "دالة صغيرة لا تُقاس",
+        "ودالة الجمع تنمو مع المدخل"
+      ],
+      "id": "mit-6100l-l21-p03",
+      "reveal_at": "auto",
+      "narration": "دالة تحويل صغيرة تعطي صفرًا في كل قياس، لأنها أسرع من دقة الساعة. ودالة الجمع تنمو: جزء من الألف، ثم خمس ثوان عند مئة مليون.",
+      "duration": 15.3
+    },
+    {
+      "template": "section",
+      "kicker": "مشكلة التوقيت",
+      "kicker_en": "Why timing fails",
+      "title": "الزمن لا يصلح للمقارنة",
+      "title_en": "Time will not compare algorithms",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "يجب أن يختلف بين الخوارزميات",
+        "ولا يختلف بين التنفيذات",
+        "ولا بين الحواسيب ولا اللغات"
+      ],
+      "id": "mit-6100l-l21-p04",
+      "reveal_at": "auto",
+      "narration": "نريد زمنًا يختلف بين الخوارزميات وحدها، لا بين تنفيذين للحاسوب نفسه. لكن الزمن يتغير بالآلة واللغة وحالة الجهاز، فلا يصلح للحكم.",
+      "duration": 14.2
+    },
+    {
+      "template": "section",
+      "kicker": "العدّ",
+      "kicker_en": "Counting",
+      "title": "نعدّ الخطوات بدل الثواني",
+      "title_en": "Count steps instead of seconds",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "العمليات الرياضية زمن ثابت",
+        "والمقارنات كذلك"
+      ],
+      "id": "mit-6100l-l21-p05",
+      "reveal_at": "auto",
+      "narration": "فننتقل إلى العدّ بدل الساعة. نفترض أن العملية الرياضية تستغرق زمنًا ثابتًا، وكذلك المقارنة، ثم نعدّ كم عملية ينفّذ البرنامج فعليًا.",
+      "duration": 13.6
+    },
+    {
+      "template": "section",
+      "kicker": "عدّ ثابت",
+      "kicker_en": "A constant count",
+      "title": "ثلاث عمليات مهما كان المدخل",
+      "title_en": "Three operations whatever the input",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "c_to_f تعطي ثلاثة دائمًا",
+        "من مئة إلى عشرة ملايين"
+      ],
+      "id": "mit-6100l-l21-p06",
+      "reveal_at": "auto",
+      "narration": "تحويل الحرارة يعطي ثلاث عمليات في كل مرة، مهما كان الرقم الذي ندخله. من مئة إلى عشرة ملايين، يبقى العدد ثلاثة، والنسبة بين كل سطرين واحد صحيح.",
+      "duration": 16.3
+    },
+    {
+      "template": "section",
+      "kicker": "نمو خطي",
+      "kicker_en": "Linear growth",
+      "title": "عشرة أضعاف بعشرة أضعاف",
+      "title_en": "Ten times in, ten times the work",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "mysum مع المدخل عشرة أضعاف",
+        "والعمليات عشرة أضعاف",
+        "والنسبة تقرب من عشرة"
+      ],
+      "id": "mit-6100l-l21-p07",
+      "reveal_at": "auto",
+      "narration": "دالة الجمع تنمو خطًّا: كلما صار المدخل عشرة أضعاف، صارت العمليات عشرة أضعاف. والنسبة تقترب من عشرة كلما كبر المدخل.",
+      "duration": 13.1
+    },
+    {
+      "template": "section",
+      "kicker": "نمو تربيعي",
+      "kicker_en": "Quadratic growth",
+      "title": "عشرة أضعاف بمئة ضعف",
+      "title_en": "Ten times in, a hundred times the work",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "square مع المدخل عشرة أضعاف",
+        "والعمليات مئة ضعف"
+      ],
+      "id": "mit-6100l-l21-p08",
+      "reveal_at": "auto",
+      "narration": "وفي الدالة التربيعية يقفز العمل قفزة أخرى. المدخل عشرة أضعاف، والعمليات مئة ضعف، وهذا فرق يظهر سريعًا في البرامج الكبيرة.",
+      "duration": 14.1
+    },
+    {
+      "template": "section",
+      "kicker": "ما زلنا نحتاج",
+      "kicker_en": "Still not enough",
+      "title": "نريد تقييم الخوارزمية",
+      "title_en": "We want to judge the algorithm",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "التوقيت والعدّ يقيمان التنفيذ",
+        "ونحن نريد قابلية التوسع",
+        "بدلالة حجم المدخل"
+      ],
+      "id": "mit-6100l-l21-p09",
+      "reveal_at": "auto",
+      "narration": "لكن العدّ أيضًا لا يكفي، فهو يقيّم تنفيذًا بعينه على آلة بعينها. نريد تقييم الخوارزمية نفسها وقابلية توسّعها بدلالة حجم المدخل، لا بدلالة الزمن.",
+      "duration": 16.1
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What we gained",
+      "title": "من الثواني إلى الخطوات",
+      "title_en": "From seconds to steps",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "الزمن يتغير بالآلة",
+        "والعدّ يثبت أكثر",
+        "ونحتاج مقياسًا للتوسع"
+      ],
+      "id": "mit-6100l-l21-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: الزمن يتغير بالآلة، والعدّ أثبت منه، لكن كليهما لا يقيس التوسّع. والخطوة التالية مقياس يصف النمو نفسه.",
+      "duration": 14.5
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 22",
+      "title_px": 88,
+      "byline": "المحاضرة 22",
+      "url": "/book/mit-6100l/lecture-22/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
+      "id": "mit-6100l-l21-p11",
+      "reveal_at": "auto",
+      "narration": "وفي المحاضرة القادمة نأخذ هذا السؤال إلى نهايته، ونصف نمو البرنامج بمعادلة.",
+      "duration": 9.61
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-21--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-21--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-21--index.mp4, 3550291 bytes, 147.91 s): boundaries read off the file's own cuts, so the durations sum to its length. A whole-frame gate found ten boundaries; the title band's own move at 9.4 s is the eleventh, where the first section card arrives inside what the whole-frame gate read as the title card's scene, so the cut is taken at 9.5 s and the clip has eleven scenes. The first scene is 9.5 s and carries the title card alone. A fade check across lectures 18 to 21 found only low-amplitude in-scene ramps and no crossfade between two distinct cards.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Only the title card registers one, at 13.3 s, when its two stats come in; every other card shows its body from the cut.",
+    "observed_card_text": "The delivered title card prints 'قياس الزمن وعدّ العمليات' where the page prints 'قياس زمن البرامج وعدّ العمليات': the card drops 'البرامج' and keeps the rest, which is the short form a title card is allowed to carry and not the concept swap recorded for lecture-18, so the spec reproduces the card's words. Every section card prints its own words. The delivered closing card prints only the ordinal, 'المحاضرة 22', as its title line and again as its byline, with no subject; that is the fourth clip in a row built this way. The credit line prints 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل' with no licence marker and no الترجمة العربية ending; the note carries the current form from the book's own terms.",
+    "byline_form": "The title card's byline reads 'المحاضرة 21 · د. آنا بيل'; the closing card's byline is the ordinal alone, 'المحاضرة 22', with the credit line below the URL.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 5.10, p02 4.78, p03 4.17, p04 5.61, p05 5.11, p06 5.63, p07 5.99, p08 5.21, p09 5.33, p10 5.79, p11 3.08. The spread (3.08 to 5.99) is this book's card generation rather than a transcription error on any one card. Swept for a scale: the title card's mean falls from 5.10 at 92 px to 2.36 at 64 px and no closer, and a section card's from 4.89 at 84/31 to 3.68 at 64/23, so the delivered type is about a quarter smaller than the house values in an unchanged column and no single scale closes the cards. Recorded here, not tuned away."
+  }
+}

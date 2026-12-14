@@ -1,0 +1,253 @@
+{
+  "id": "ostep/vm-mechanism--index",
+  "book": "ostep",
+  "title": "Mechanism: Address Translation (الفصل 15: الآلية: ترجمة العناوين)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 15 · Mechanism: Address Translation (الفصل الخامس عشر · ترجمة العناوين)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.5
+  },
+  "provenance": {
+    "page": "content/ostep/vm-mechanism--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/vm-mechanism--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--vm-mechanism--index.mp4, 4439210 bytes, 169.833 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Only the takeaway registers one, at 2.3 s, when its note line arrives; every other card shows its body from the cut.",
+    "observed_card_text": "The delivered cards print their Arabic lines as the theme expects, with the English line at the left margin of a section card and under the title on the title card. The closing card carries a (CC BY) marker that the book's own statement does not grant, and the closing card's own line reads 'من الاتصال إلى التقطيع' with no English, a signpost to a page titled 'Chapter 16 Segmentation (الفصل 16: التقطيع)'. The spec reproduces the card as delivered; the card goes on the rebuild list, where the page's own name is what it should say. The note here carries the source and authors only.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 5.55, p02 6.38, p03 6.28, p04 5.73, p05 6.37, p06 5.79, p07 6.69, p08 6.89, p09 5.20, p10 6.69, p11 5.73. Swept for a scale and it does not close them: the title card's mean falls from 5.69 at 92 px to 4.96 at 60 px, and a section card from 6.38 at 88/33/18 to 4.40 at 64/24/13, so type size moves the mean by about a point and stops well above the threshold. The residual is structural, the same shape the vm-intro spec measures: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, both fixed pixel differences on every card. Recorded here, not tuned away."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل الخامس عشر",
+      "eyebrow_en": "Chapter 15",
+      "title": "الآلية: ترجمة العناوين",
+      "title_en": "Mechanism: Address Translation",
+      "title_px": 88,
+      "lede": "بين كل عنوان يطلبه البرنامج وبين العتاد تقف آلية واحدة صغيرة: تحويل عند كل نفاذ، لا استثناء.",
+      "stats": [
+        {
+          "value": "base",
+          "label": "القاعدة"
+        },
+        {
+          "value": "bounds",
+          "label": "الحدود"
+        },
+        {
+          "value": "MMU",
+          "label": "الوحدة"
+        }
+      ],
+      "id": "ostep-vm-mechanism-p01",
+      "narration": "الفصل الخامس عشر: الآلية، ترجمة العناوين. بعد أن رأينا صورة الذاكرة التي يراها البرنامج، ننظر الآن إلى الآلية التي تصنع هذه الصورة عند كل نفاذ.",
+      "reveal_at": "auto",
+      "duration": 15.0
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الأول · التوسط",
+      "kicker_en": "Section 1 · Interposition",
+      "title": "العتاد يتوسط",
+      "title_en": "Interposition",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "العتاد يتوسّط عند كل نفاذ إلى الذاكرة",
+        "ويحوّل العنوان الافتراضي إلى عنوان مادي",
+        "فتبقى العملية غافلة عن الترجمة كلها",
+        "ولا يتدخل نظام التشغيل إلا في نقاط قليلة"
+      ],
+      "id": "ostep-vm-mechanism-p02",
+      "narration": "الفكرة توسّط العتاد: فكل نفاذ إلى الذاكرة يمرّ بترجمة تحوّل العنوان الافتراضي إلى عنوان مادي. فيبقى نظام التشغيل بعيدًا عن طريق البرنامج، ويتدخل في نقاط قليلة فقط.",
+      "reveal_at": "auto",
+      "duration": 16.4
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثاني · الافتراضات",
+      "kicker_en": "Section 2 · Assumptions",
+      "title": "افتراضات سخية",
+      "title_en": "Generous assumptions",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "فضاء العناوين متصل في الذاكرة المادية",
+        "وأصغر من الذاكرة المادية كلها",
+        "ولكل فضاء الحجم نفسه بالضبط",
+        "وسنخفّف هذه الافتراضات واحدة واحدة"
+      ],
+      "id": "ostep-vm-mechanism-p03",
+      "narration": "وللبداية نفترض افتراضات سخية: فضاء العناوين متصل في الذاكرة المادية، وأصغر منها، وله الحجم نفسه في كل عملية. وهي افتراضات سنخففها لاحقًا.",
+      "reveal_at": "auto",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثالث · مثال",
+      "kicker_en": "Section 3 · An example",
+      "title": "مثال صغير",
+      "title_en": "A small example",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "شيفرة تحمّل قيمة، وتزيدها ثلاثة، ثم تخزّنها",
+        "والعنوان في الشيفرة افتراضي لا مادي",
+        "والسجل ebx يحمل عنوان المتغيّر",
+        "وثلاث تعليمات تكفي لرؤية المسألة"
+      ],
+      "id": "ostep-vm-mechanism-p04",
+      "narration": "خذ مثالًا بسيطًا: شيفرة تحمّل قيمة من الذاكرة، وتزيدها ثلاثة، ثم تعيدها. العناوين التي تراها الشيفرة ليست هي التي تصل إلى العتاد.",
+      "reveal_at": "auto",
+      "duration": 12.9
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الرابع · الآلية",
+      "kicker_en": "Section 4 · The mechanism",
+      "title": "القاعدة والحدود",
+      "title_en": "Base and bounds",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "سجل القاعدة يُضاف إلى كل عنوان افتراضي",
+        "وسجل الحدود يحدّ الفضاء المسموح",
+        "فالترجمة جمع، والتحقق مقارنة",
+        "ولا يعدّلها إلا نظام التشغيل"
+      ],
+      "id": "ostep-vm-mechanism-p05",
+      "narration": "والآلية الأولى هي القاعدة والحدود: سجلّان في المعالج، أحدهما يضاف إلى كل عنوان، والآخر يحدّ الفضاء. فالترجمة جمع، والتحقق مقارنة.",
+      "reveal_at": "auto",
+      "duration": 15.6
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الخامس · الترجمات",
+      "kicker_en": "Section 5 · Translations",
+      "title": "أربع ترجمات",
+      "title_en": "Four translations",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "القاعدة 16 ك.ب، فالعنوان صغير يصير 16 ك.ب",
+        "والعنوان 1 ك.ب يصير 17 ك.ب",
+        "والعنوان 3000 يصير 19384",
+        "أما 4400 فيخرج عن الحدود فاستثناء"
+      ],
+      "id": "ostep-vm-mechanism-p06",
+      "narration": "ولنترجم: العملية في القاعدة 16 ك.ب، فالعنوان صفر يصير 16، والعنوان 3000 ينتقل إلى 19384 في الذاكرة المادية. أما 4400 فيخرج عن الحدود، فيُرفع استثناء بدل الترجمة.",
+      "reveal_at": "auto",
+      "duration": 24.5
+    },
+    {
+      "template": "section",
+      "kicker": "القسم السادس · العتاد",
+      "kicker_en": "Section 6 · Hardware",
+      "title": "ما يحتاجه العتاد",
+      "title_en": "What the hardware needs",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "نمطان للمعالج: نواة ومستخدم",
+        "ووحدة إدارة الذاكرة تحمل سجلّي القاعدة والحدود",
+        "وتعليمات مميّزة لتعديلهما في وضع النواة",
+        "وعند المقاطعة يبدّل المعالج النمط"
+      ],
+      "id": "ostep-vm-mechanism-p07",
+      "narration": "وكل هذا يحتاج عتادًا: نمطان للمعالج، وتعليمات مميّزة لا تعمل إلا في وضع النواة، وسجلّا القاعدة والحدود داخل وحدة إدارة الذاكرة.",
+      "reveal_at": "auto",
+      "duration": 13.7
+    },
+    {
+      "template": "section",
+      "kicker": "القسم السابع · النظام",
+      "kicker_en": "Section 7 · The OS",
+      "title": "ما يحتاجه النظام",
+      "title_en": "What the OS must do",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "عند الإنشاء يبحث النظام عن مكان في القائمة الحرة",
+        "وعند الانتهاء يعيد ذاكرة العملية إليها",
+        "وعند التبديل يحفظ السجلين ويستعيد غيرهما",
+        "والاستثناءات تعود إلى النواة لتعالجها"
+      ],
+      "id": "ostep-vm-mechanism-p08",
+      "narration": "وعلى نظام التشغيل أن يجد مكانًا عند إنشاء العملية، وأن يعيد ذاكرتها عند انتهائها، وأن يبدّل السجلين عند كل تبديل.",
+      "reveal_at": "auto",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثامن · الثمن",
+      "kicker_en": "Section 8 · The cost",
+      "title": "الثمن: هدر",
+      "title_en": "The cost: waste",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الفضاء كله يُحجز ولو كان أكثره فارغًا",
+        "فما بين المكدّس والكومة يهدر",
+        "وتُسمّى هذه التجزئة الداخلية",
+        "وهو ما يفتح باب الفصل التالي"
+      ],
+      "id": "ostep-vm-mechanism-p09",
+      "narration": "والثمن أن الفضاء كله يُحجز، فما بين المكدّس والكومة يهدر. وهذا ما يُسمّى التجزئة الداخلية، وسنعالجه في الفصل القادم.",
+      "reveal_at": "auto",
+      "duration": 13.4
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "أربع قواعد تبقى",
+      "title_en": "Four rules that stay",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "كل نفاذ إلى الذاكرة يُترجم قبل وصوله",
+        "والترجمة جمع، والتحقق مقارنة بالحدود",
+        "والحماية تأتي من سجل واحد صغير",
+        "والثمن هدر في المساحة يفتح ما بعده"
+      ],
+      "note": "بقية الفصل: تفاصيل دعم العتاد، وقضايا نظام التشغيل عند الإنشاء والتبديل، ومحاكاة القاعدة والحدود.",
+      "id": "ostep-vm-mechanism-p10",
+      "narration": "أربع قواعد تبقى: كل نفاذ يُترجم، والترجمة جمع والتحقق مقارنة بالحدود، والحماية من سجل واحد صغير. والثمن هدر في المساحة، وسنعالجه في الفصل التالي.",
+      "reveal_at": 2.3,
+      "duration": 16.8
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "من الاتصال إلى التقطيع",
+      "title_px": 96,
+      "byline": "الفصل السادس عشر · التقطيع",
+      "url": "/book/ostep/vm-segmentation/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-vm-mechanism-p11",
+      "narration": "بهذا عرفنا كيف تصل العناوين من البرنامج إلى العتاد. في الفصل التالي نرى كيف نتخلص من شرط الاتصال، فنقطّع فضاء العناوين إلى أجزاء.",
+      "reveal_at": "auto",
+      "duration": 13.533
+    }
+  ]
+}
