@@ -224,7 +224,7 @@ def takeaway(scene: dict) -> str:
   <h1 style="font-size:{scene.get("title_px", 92)}px;margin-top:{6 if scene.get("title_en") else 22}px;margin-bottom:40px">{esc(scene["title"])}</h1>
   <div class="late">
     {items_html(scene.get("items", []), scene.get("item_px", 38), scene.get("item_pad", 17))}
-    {f'<div class="naskh" style="font-size:30px;margin-top:40px;width:1400px;color:#5f646d">{esc(scene["note"])}</div>' if scene.get("note") else ""}
+    {f'<div class="naskh" dir="auto" style="font-size:30px;margin-top:40px;width:1400px;color:#5f646d;text-align:right">{esc(scene["note"])}</div>' if scene.get("note") else ""}
   </div>
 </div>"""
 
@@ -270,7 +270,7 @@ def closing(scene: dict) -> str:
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div style="font-size:34px;font-weight:500">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:12px;text-align:right">{esc(scene.get("url", ""))}</div>
-  <div style="font-size:20px;color:#5f646d;margin-top:34px">{esc(scene.get("note", ""))}</div>
+  <div dir="auto" style="font-size:20px;color:#5f646d;margin-top:34px;text-align:right">{esc(scene.get("note", ""))}</div>
 </div>"""
 
 

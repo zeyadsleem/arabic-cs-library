@@ -281,3 +281,44 @@ and half of `static/media`, because the ref is simply older than the work on
 main. Nothing is wrong with the branch. Compare a branch against `HEAD`, or
 fetch origin first and use the refreshed ref, and treat a diff that deletes the
 gates as a stale ref until proven otherwise.
+## kinney/react-performance, seven cues read faster than the 12 chars/second design
+
+`/book/kinney/react-performance/index/` ships captions where seven of its 22 cues
+run above 12 characters a second, the worst at 15.0, against a median of 11.0.
+All are under the gate's 24 ceiling, so the build passes them; the design target
+is 12, and these cues read ahead of the voice.
+
+| cue | at | seconds | chars/sec | text |
+| --- | --- | --- | --- | --- |
+| 2 | 00:00:05.916 | 4.73 | 12.7 | القاعدة الأولى فيها أن الأداء يُقاس، ولا يُخمَّن من الإحساس. |
+| 6 | 00:00:29.510 | 2.26 | 15.0 | ولكل واحد منها هدف واضح تسعى إليه. |
+| 7 | 00:00:31.770 | 6.02 | 13.1 | المكوّن يعيد التصيير لثلاثة أسباب: تغيّرت حالته، أو صيّر أبوه، أو تغيّر السياق. |
+| 11 | 00:00:54.170 | 8.02 | 12.3 | React تفرز العمل في مسارات، فما جاء من إدخال المستخدم عاجل، وما تعلنه أنت انتقالًا يستطيع الانتظار. |
+| 13 | 00:01:05.210 | 5.99 | 13.2 | ثلاث أدوات للحفظ: مكوّن يتخطّى التصيير، وقيمة مكلفة تُخزَّن، ودالة يثبت مرجعها. |
+| 15 | 00:01:14.690 | 5.40 | 14.3 | مُصرِّف React يطبّق معظم هذا الحفظ تلقائيًا، ويترك التحسين إذا شكّ في سلامته. |
+| 20 | 00:01:40.445 | 3.17 | 12.0 | وأولوية واضحة لما يراه المستخدم أولًا. |
+
+Cue 6 is the shape the pipeline's own notes describe: a short sentence given the
+1.1 s floor plus whatever the neighbouring pause allowed, so it is squeezed.
+
+**Retimed 2026-12-13, at the owner's request, without touching the narration or
+the picture.** The captions were rebuilt from the delivered audio with the
+splitter's own rate ceiling lowered from 24 to 12 chars/second, so every boundary
+was pulled as far as the measured pauses allow. The mp4 is byte-identical to the
+file that shipped (same sha256, 3,018,278 bytes) and the five gates that read the
+video were re-run against it; the captions gate was then run on the rebuilt
+sidecars, which is the order that matters, because the gates stage regenerates
+captions and would otherwise overwrite them. The rebuilt cues carry one note the
+original did not: cue 5 now ends 0.58 s away from any measured pause, which is the
+cost of pulling cue 6 back to a readable rate.
+
+Result: 3 of the 7 are fixed (cue 2 12.7 -> 12.0, cue 6 15.0 -> 12.0, cue 20
+stays 12.0) and the worst cue in the file falls from 15.0 to 14.3. Four remain
+above 12 and no retiming can move them: cues 7, 11, 13 and 15 read at 13.1, 12.3,
+13.2 and 14.3 characters a second because the voice speaks those sentences with
+contiguous speech on both sides, so a cue can neither start earlier nor end later
+without running into words it does not carry. For those the only fix is the
+re-voice, with an audible beat at the sentence boundary, of the scenes holding
+cues 7, 13 and 15 (11 is a neighbour of 13). Still open for the final pass over
+kinney. Measured 2026-12-13 on the delivered file, the same way the hono and
+crafting-interpreters entries above were measured.
