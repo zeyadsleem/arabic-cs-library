@@ -846,3 +846,38 @@ was built before the card-dwell arithmetic at db488611a (2026-12-13 14:49:45).
 Measured 13.88 s against a 15.00 s threshold, accepted by the same ruling main gave
 for api--hono on 2026-12-14: timing untouched, no pad, no re-voice, closing card
 rebuilt around it. A future re-voice of p05 must clear 15 s.
+
+## The whole-frame cut gate cannot see a card that moves only its title band (2026-12-14)
+
+A card change that moves the title band but barely moves the whole frame is not a cut to
+the whole-frame gate, so the two cards are counted as one scene and the first card's
+seconds are given to the second. The gate takes the larger of the whole-frame move and the
+title-band move for exactly this reason; these are the two files where the earlier
+whole-frame-only reading cost a boundary.
+
+- `/book/mit-6100l/lecture-22/index/`: the first 21.6 s read as one scene. The title band
+  moves at 10.7 s and the frames either side of it are two different cards, a title card
+  and the first section card. The clip is eleven scenes, not ten.
+- `/book/mit-6100l/lecture-21/index/`: same pattern, boundary at 9.4 s.
+
+Both found by the spec agent while writing the specs for those pages, 2026-12-14. The way
+to see it without a frame: a missed title-card boundary sits inside the FIRST scene and the
+declared card after it is a section card, whereas a merged pair of section cards can hide
+anywhere and both sides are the same kind of card.
+
+## A bilingual gloss fading in is read as a cut (2026-12-14)
+
+The English gloss on a closing card fades in a second or two after the Arabic, which moves
+the title band, so the detector takes a cut inside one card and reports one scene too many.
+The shape is a +1 with a short final segment, which is the opposite of the blind spot above
+and is worth checking first when a count comes back one high.
+
+- `/book/database-foundations/sql-intro/index/`: segments 11 and 12 are the same closing
+  teaser card. The gloss "From question to data" fades in at about 157 s. Frames at 154.5 s
+  and 162.0 s show one card. Declared 11, detected 12.
+- `/book/mit-6100l/lecture-09/index/`: declared ten scenes, detected eleven. Frames at
+  143.1 s and 149.9 s are the same teaser card for lecture-10, with the gloss "Lists and
+  mutability" fading in between them. The clip is right and the detector over-counts.
+
+Sample the frames either side of the last boundary before calling a +1 a defect. On both
+files the card was correct.
