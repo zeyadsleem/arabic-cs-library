@@ -3073,6 +3073,16 @@
       "bytes": 4768045,
       "sha256": "9367440508f0c7819d07c694e434b94b487d2d49096abd95c5e40342f495774a",
       "added": "2026-12-14"
+    },
+    "/book/ostep/threads-intro/index/": {
+      "label": "الفصل السادس والعشرون · التزامن: مقدمة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--threads-intro--index-71cb214d.mp4",
+      "poster": "/media/ostep/threads-intro--index-poster.jpg",
+      "captions": "/media/ostep/threads-intro--index.ar.vtt",
+      "duration": "3:01",
+      "bytes": 4730986,
+      "sha256": "71cb214d9c79cac155c14edea31a7c46940de22df6aa28f470d0ca4b1472f740",
+      "added": "2026-12-14"
     }
   }
 }
