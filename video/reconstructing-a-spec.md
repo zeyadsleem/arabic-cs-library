@@ -43,6 +43,28 @@ tells you what the lesson is about; the frame tells you what the card says, and
 the two are not always the same. Where they differ, the frame wins and the
 difference goes in the report.
 
+### The one line a frame may not authorise
+
+A licence line is the exception to "the frame wins". Older builds sometimes print
+a marker the book's own terms do not grant: several served ostep clips end on
+"(CC BY)", while ostep's preface says the book is copyrighted with the usual
+protections and is not open source. Transcribing that faithfully preserves a
+record, but it also hands a false claim to whoever rebuilds the clip.
+
+So for a licence line the two jobs are split:
+
+- `scenes[n].note` carries the correct current form, taken from the book's own
+  terms (`video/licences.tsv` and the evidence URL behind the row), because that
+  field is what a rebuild reads.
+- `provenance.observed_card_text` carries one sentence saying what the delivered
+  frame actually printed, which scene it was on, and that the spec's note is not
+  that text. Example shape: "The delivered closing card prints (CC BY) for
+  ostep; the book grants no licence, so this spec's closing note is the credit
+  alone and the marker in the frame is recorded here only."
+
+A rebuild reads `note`. Nothing reads `observed_card_text`, and nothing should
+copy it into a card.
+
 ## 4. Narration
 
 If the clip carries delivered captions, each scene's narration is the cues whose
@@ -72,7 +94,9 @@ words differ or the theme did. Check the words first, then the theme.
 
 Leave the spec describing the delivered file, record the drift in `provenance`
 with both numbers (the control card's mean and this card's), and do not rebuild
-that clip to chase pixel identity. A theme that no longer exists cannot be
+that clip to chase pixel identity. A false licence claim in a frame is not drift:
+that one goes in `provenance.observed_card_text` and the note carries the correct
+form, as above. A theme that no longer exists cannot be
 matched by tuning a field.
 
 ## 7. What the gates will and will not tell you
