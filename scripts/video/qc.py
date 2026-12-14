@@ -712,7 +712,7 @@ def gate_closing_title(spec, page_titles):
 
 _ARABIC_INDIC = str.maketrans("٠١٢٣٤٥٦٧٨٩",
                               "0123456789")
-_DIGITS = re.compile(r"\d+(?:[.\u066b]\d+)?")
+_DIGITS = re.compile(r"\d+(?:[.\u066b]\d+)*")
 
 
 def _ascii_digits(text):
