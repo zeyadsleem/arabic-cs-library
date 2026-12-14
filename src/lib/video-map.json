@@ -2477,12 +2477,12 @@
     },
     "/book/ostep/threads-locks-usage/index/": {
       "label": "الفيديو التاسع والعشرون · استخدام الأقفال",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-locks-usage--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--threads-locks-usage--index-v2.mp4",
       "poster": "/media/ostep/threads-locks-usage--index-poster.jpg",
       "captions": "/media/ostep/threads-locks-usage--index.ar.vtt",
-      "duration": "2:26",
-      "bytes": 3764874,
-      "sha256": "ab03886c24ec676174a56e36a3f46d7a902e5b25a0fc0e7b9dee43bd00a2b99b",
+      "duration": "2:27",
+      "bytes": 3754304,
+      "sha256": "7e9547afad0b425127aecc323398996a3d0344ea81b17a189bcce057acc84aed",
       "added": "2026-12-14"
     },
     "/book/ostep/threads-sema/index/": {
@@ -2680,12 +2680,12 @@
     },
     "/book/select-star-sql/frontmatter/index/": {
       "label": "مقدمة الكتاب · تعلّم SQL بالقراءة والتمرين",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--frontmatter--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--frontmatter--index-v2.mp4",
       "poster": "/media/select-star-sql/frontmatter--index-poster.jpg",
       "captions": "/media/select-star-sql/frontmatter--index.ar.vtt",
-      "duration": "3:05",
-      "bytes": 4472187,
-      "sha256": "19438bd979a8c9dcef87e2fa8c58f3f69c20ff164fa934cfd18b79d7006bab05",
+      "duration": "3:06",
+      "bytes": 4469149,
+      "sha256": "35ef750a06f09402c4e33029429bc4863d48320be0b15535f7722978ffcfb15f",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/hiatuses/index/": {
@@ -2771,12 +2771,12 @@
     },
     "/book/use-the-index-luke/sql-anatomy-slow-indexes/index/": {
       "label": "الفيديو الخامس · الفهارس البطيئة، الجزء الأول",
-      "src": "https://archive.org/download/arabic-cs-library-videos/utl--slow.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/use-the-index-luke--sql-anatomy-slow-indexes.mp4",
       "poster": "/media/use-the-index-luke/sql-anatomy-slow-indexes--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-anatomy-slow-indexes--index.ar.vtt",
-      "duration": "2:24",
-      "bytes": 3615009,
-      "sha256": "ac391e5a4ed1459b21fe249c98d350c521cec562a71f9858f736325b12a11b2f",
+      "duration": "2:22",
+      "bytes": 3362910,
+      "sha256": "83cf02c93808f9635613160df1ec91d5cc16136684595320d66c42533395f3cb",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/": {
@@ -3007,12 +3007,12 @@
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/index/": {
       "label": "الفيديو الثامن · المفاتيح الأساسية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/utl--pk.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/use-the-index-luke--sql-where-clause-the-equals-operator-primary-keys.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index.ar.vtt",
-      "duration": "2:13",
-      "bytes": 3669635,
-      "sha256": "3e51b09e5d2c24a694303f1e3a8033d91fc23e449e61a9960c8c4c1d68f13b42",
+      "duration": "1:51",
+      "bytes": 2824925,
+      "sha256": "6a69da1b48464b57bcf02617c7109329cf3d5a386694f0a0ba9e1c5ad9e140f6",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/": {
@@ -3113,6 +3113,16 @@
       "duration": "2:57",
       "bytes": 4918946,
       "sha256": "4ac2a0663978e2a5f25436ca11cdd0f54a62c5e232a202447ec2af5cd88fc393",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/threads-locks/index/": {
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--threads-locks--index-v2.mp4",
+      "bytes": 4848187,
+      "sha256": "10f245f15026c041b0b89d61e0538b0b66d945f707b2db65aba2320664255a16",
+      "duration": "3:12",
+      "poster": "/media/ostep/threads-locks--index-poster.jpg",
+      "captions": "/media/ostep/threads-locks--index.ar.vtt",
+      "label": "الفيديو الثامن والعشرون · الأقفال",
       "added": "2026-12-14"
     }
   }

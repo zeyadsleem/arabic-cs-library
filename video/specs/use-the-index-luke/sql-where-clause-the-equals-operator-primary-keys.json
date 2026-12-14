@@ -1,25 +1,162 @@
 {
- "id": "use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys",
- "book": "use-the-index-luke",
- "title": "sql-where-clause-the-equals-operator-primary-keys",
- "provenance": {
-  "page": "content-src/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys.md",
-  "reconstructed": "closing-card only",
-  "read_from": "use-the-index-luke--sql-where-clause-the-equals-operator-primary-keys.mp4 at 132.8 s, the clip's last frame",
-  "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
- },
- "scenes": [
-  {
-   "template": "closing",
-   "id": "utl-sql-where-clause-the-equals-operator-primary-keys-card",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المفاتيح المُسلسلة",
-   "title_en": "",
-   "byline": "بند where · فهارس متعددة الأعمدة",
-   "url": "/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "narration": ""
-  }
- ]
+  "id": "use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index",
+  "book": "use-the-index-luke",
+  "title": "Primary Keys (المفاتيح الأساسية)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Chapter by chapter · The where clause (فصلًا فصلًا · بند الشرط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p01",
+      "eyebrow": "أبسط الحالات",
+      "eyebrow_en": "The simplest case",
+      "title": "البحث بالمفتاح الأساسي",
+      "title_en": "Primary Key Lookup",
+      "title_px": 72,
+      "byline": "هنا يبدأ بند الشرط",
+      "lede": "وأسرع بحث في الكتاب.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "صفّ مطابق"
+        },
+        {
+          "value": "0",
+          "label": "عقد أوراق إضافية"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "نبدأ بأبسط بنود الشرط وأكثرها شيوعًا: البحث بالمفتاح الأساسي. وهو أسرع بحث في هذا الكتاب، لأن قاعدة البيانات تعرف سلفًا أنه يطابق صفًا واحدًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p02",
+      "kicker": "جدول الأمثلة",
+      "kicker_en": "The example table",
+      "title": "جدول الموظفين",
+      "title_en": "The employees table",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "أعمدة خمسة، كلها إلزامية",
+        "وقيد تفرّد على المعرّف",
+        "وهو ما سنبحث به"
+      ],
+      "code": "CREATE TABLE employees (\n  employee_id NUMBER NOT NULL,\n  first_name  VARCHAR(1000) NOT NULL,\n  last_name   VARCHAR(1000) NOT NULL,\n  ...\n  CONSTRAINT employees_pk PRIMARY KEY (employee_id)\n)",
+      "code_caption": "المعرّف هو المفتاح الأساسي، وبقية الأعمدة بيانات",
+      "extra_css": ".code pre{font-size:20px}",
+      "reveal_at": "auto",
+      "narration": "في أمثلة هذا الفصل نستخدم جدول الموظفين: خمسة أعمدة كلها إلزامية، وقيد تفرّد على عمود المعرّف. لاحظ أن المعرّف وحده هو المفتاح، وبقية الأعمدة بيانات عادية."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p03",
+      "kicker": "فهرس مجاني",
+      "kicker_en": "An index for free",
+      "title": "الفهرس يُنشأ تلقائيًا",
+      "title_en": "Created for you",
+      "title_px": 72,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "لا جملة إنشاء فهرس في المثال",
+        "ومع ذلك يوجد فهرس على المعرّف",
+        "لأن القيد نفسه ينشئه"
+      ],
+      "reveal_at": "auto",
+      "narration": "تُنشئ قاعدة البيانات فهرسًا للمفتاح الأساسي تلقائيًا. فمع أن المثال لا يحوي جملة إنشاء فهرس، يوجد فهرس على عمود المعرّف."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p04",
+      "kicker": "الاستعلام",
+      "kicker_en": "The query",
+      "title": "اسم موظف واحد",
+      "title_en": "One employee",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "شرط واحد على المفتاح",
+        "والنتيجة اسمان",
+        "من جدول فيه ألف صف"
+      ],
+      "code": "SELECT first_name, last_name\n  FROM employees\n WHERE employee_id = 123",
+      "code_caption": "شرط على المفتاح الأساسي، لا على عمود عادي",
+      "extra_css": ".code pre{font-size:22px}",
+      "reveal_at": "auto",
+      "narration": "ويستخدم الاستعلام المفتاح الأساسي لاسترجاع اسم موظف واحد من جدول فيه ألف صف. والشرط هنا على المفتاح، لا على عمود عادي."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p05",
+      "kicker": "لماذا صفّ واحد",
+      "kicker_en": "Why only one row",
+      "title": "اجتياز بلا سلسلة",
+      "title_en": "Tree, no chain",
+      "title_px": 76,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "قيد المفتاح يضمن التفرّد",
+        "فلا حاجة لتتبّع عقد الأوراق",
+        "ويكفي اجتياز الشجرة"
+      ],
+      "reveal_at": "auto",
+      "narration": "لا يمكن للشرط أن يطابق عدة صفوف، لأن قيد المفتاح الأساسي يضمن تفرّد القيم. فلا تحتاج قاعدة البيانات إلى تتبّع سلسلة عقد الأوراق، ويكفيها اجتياز الشجرة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p06",
+      "kicker": "خطة التنفيذ",
+      "kicker_en": "The execution plan",
+      "title": "ما تقوله الخطة",
+      "title_en": "What the plan says",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "مسح على فهرس المفتاح",
+        "ثم جلب الصف",
+        "وفي MySQL يُسمّى ذلك ثابتًا"
+      ],
+      "code": "ID | Operation             | Rows\n 3 |   IXSCAN EMPLOYEES_PK | 1 of 1000\n 2 |  FETCH EMPLOYEES      | 1 of 1",
+      "code_caption": "IXSCAN ثم FETCH: خطوة للفهرس وخطوة للجدول",
+      "extra_css": ".code pre{font-size:22px}",
+      "reveal_at": "auto",
+      "narration": "ويمكننا التحقق من ذلك بخطة التنفيذ: مسح على فهرس المفتاح، ثم جلب الصف من الجدول. وفي MySQL يظهر النوع ثابتًا، وهو مقابل المسح الفريد في Oracle."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المفاتيح المُسلسلة",
+      "title_en": "Concatenated Indexes",
+      "title_px": 72,
+      "byline": "الفيديو التاسع · المفاتيح المُسلسلة",
+      "url": "/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى المفاتيح المُسلسلة: فهرس واحد على أكثر من عمود. وترتيب الأعمدة فيه يغيّر كل شيء."
+    }
+  ]
 }

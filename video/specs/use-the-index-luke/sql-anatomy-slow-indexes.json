@@ -1,25 +1,199 @@
 {
- "id": "use-the-index-luke/sql-anatomy-slow-indexes",
- "book": "use-the-index-luke",
- "title": "sql-anatomy-slow-indexes",
- "provenance": {
-  "page": "content-src/use-the-index-luke/sql-anatomy-slow-indexes.md",
-  "reconstructed": "closing-card only",
-  "read_from": "use-the-index-luke--sql-anatomy-slow-indexes.mp4 at 144.6 s, the clip's last frame",
-  "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
- },
- "scenes": [
-  {
-   "template": "closing",
-   "id": "utl-sql-anatomy-slow-indexes-card",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "بند where",
-   "title_en": "",
-   "byline": "الفصل الثاني · بند where",
-   "url": "/book/use-the-index-luke/sql-where-clause/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "narration": ""
-  }
- ]
+  "id": "use-the-index-luke/sql-anatomy-slow-indexes--index",
+  "book": "use-the-index-luke",
+  "title": "Slow Indexes, Part I (الفهارس البطيئة، الجزء الأول)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Chapter by chapter · Anatomy (فصلًا فصلًا · تشريح الفهرس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.175
+  },
+  "provenance": {
+    "page": "content-src/use-the-index-luke/sql-anatomy-slow-indexes.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "use-the-index-luke-sql-anatomy-slow-indexes-p01",
+      "eyebrow": "أسطورة قديمة",
+      "eyebrow_en": "An old myth",
+      "title": "الفهارس البطيئة",
+      "title_en": "Slow Indexes",
+      "title_px": 80,
+      "byline": "الفهرس ليس دائمًا هو السبب",
+      "lede": "والحلّ ليس إعادة البناء.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "مكوّنان للبطء"
+        },
+        {
+          "value": "3",
+          "label": "خطوات للبحث"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "اجتياز الشجرة سريع، ومع ذلك توجد حالات لا يعمل فيها البحث بالفهرس بالسرعة المتوقعة. وهذا التناقض هو أصل الأسطورة التي نبدأ بها."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-anatomy-slow-indexes-p02",
+      "kicker": "الأسطورة",
+      "kicker_en": "The myth",
+      "title": "الفهرس المتدهور",
+      "title_en": "The degenerated index",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أسطورة تقول: الفهرس تدهور",
+        "والحلّ المعجزة: أعِد بناءه",
+        "وإعادة البناء لا تُحسّن الأداء طويلًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "غذّى هذا التناقض أسطورة الفهرس المتدهور، وتزعم أن إعادة بناء الفهرس هي الحل المعجزة. ويمكنك أن تعتبر من المسلّم به أن إعادة البناء لا تحسّن الأداء على المدى الطويل."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-anatomy-slow-indexes-p03",
+      "kicker": "المكوّن الأول",
+      "kicker_en": "The first component",
+      "title": "سلسلة عقد الأوراق",
+      "title_en": "The leaf node chain",
+      "title_px": 72,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مدخلان متطابقان قد يتوزّعان على عقدتين",
+        "فلا بدّ من قراءة العقدة التالية",
+        "فتتبّع السلسلة خطوة إضافية"
+      ],
+      "reveal_at": "auto",
+      "narration": "المكوّن الأول هو سلسلة عقد الأوراق. فحين تتكرّر القيمة نفسها، قد تحمل العقدة التالية مدخلات أخرى لها، ولا بدّ من قراءتها لتُعرف كل المطابقات."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-anatomy-slow-indexes-p04",
+      "kicker": "المكوّن الثاني",
+      "kicker_en": "The second component",
+      "title": "الوصول إلى الجدول",
+      "title_en": "Reaching the table",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عقدة واحدة قد تحمل مئات الإصابات",
+        "وبيانات الجدول مبعثرة في كتل كثيرة",
+        "فمقابل كل إصابة وصول إضافي"
+      ],
+      "reveal_at": "auto",
+      "narration": "والمكوّن الثاني هو الوصول إلى الجدول. فعقدة ورقة واحدة قد تحمل مئات الإصابات، لكن صفوفها مبعثرة على كتل جدول كثيرة، فمقابل كل إصابة وصول إضافي."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-anatomy-slow-indexes-p05",
+      "kicker": "الخطوات",
+      "kicker_en": "The steps",
+      "title": "ثلاث خطوات لا واحدة",
+      "title_en": "Three steps, not one",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجتياز الشجرة",
+        "تتبّع سلسلة عقد الأوراق",
+        "جلب بيانات الجدول"
+      ],
+      "reveal_at": "auto",
+      "narration": "فالبحث بالفهرس ثلاث خطوات: اجتياز الشجرة، ثم تتبّع سلسلة عقد الأوراق، ثم جلب بيانات الجدول. والخطوة الأولى وحدها لها حدّ أعلى معروف."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-anatomy-slow-indexes-p06",
+      "kicker": "العملية الأولى",
+      "kicker_en": "The first operation",
+      "title": "اجتياز الشجرة وحده",
+      "title_en": "Tree only",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "العملية في Oracle",
+        "حين يضمن قيد التفرّد مطابقة واحدة",
+        "فهي الحالة السريعة"
+      ],
+      "reveal_at": "auto",
+      "narration": "وتسمّي Oracle العملية الأولى INDEX UNIQUE SCAN، وهي اجتياز الشجرة فقط. وتُستخدم حين يضمن قيد التفرّد ألّا يطابق البحث أكثر من مدخل واحد.",
+      "code": "INDEX UNIQUE SCAN",
+      "code_caption": "اجتياز الشجرة فقط",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-anatomy-slow-indexes-p07",
+      "kicker": "العملية الثانية",
+      "kicker_en": "The second operation",
+      "title": "الشجرة والسلسلة معًا",
+      "title_en": "Tree and chain",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "العملية في Oracle",
+        "حين يُحتمل مطابقة عدة مدخلات",
+        "وقد تقرأ جزءًا كبيرًا من الفهرس"
+      ],
+      "reveal_at": "auto",
+      "narration": "أما INDEX RANGE SCAN فتجري اجتياز الشجرة وتتبّع سلسلة الأوراق معًا، للعثور على كل المدخلات المطابقة. وقد تقرأ جزءًا كبيرًا من الفهرس.",
+      "code": "INDEX RANGE SCAN",
+      "code_caption": "الشجرة والسلسلة معًا",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-anatomy-slow-indexes-p08",
+      "kicker": "العملية الثالثة",
+      "kicker_en": "The third operation",
+      "title": "جلب الصف من الجدول",
+      "title_en": "Fetch the row",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "العملية في Oracle",
+        "وتُنفَّذ مقابل كل سجل مطابق",
+        "وهنا يصبح الاستعلام بطيئًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "ثم تسترجع TABLE ACCESS BY INDEX ROWID الصف من الجدول، مقابل كل سجل مطابق. وحين تكثر هذه العمليات يصبح الاستعلام بطيئًا حتى مع فهرس.",
+      "code": "TABLE ACCESS BY INDEX ROWID",
+      "code_caption": "جلب الصف من الجدول",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-anatomy-slow-indexes-p09",
+      "eyebrow": "الفصل التالي",
+      "eyebrow_en": "Next chapter",
+      "title": "بند الشرط",
+      "title_en": "The Where Clause",
+      "title_px": 76,
+      "byline": "الفيديو السادس · بند الشرط",
+      "url": "/book/use-the-index-luke/sql-where-clause/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وبهذا ينتهي فصل تشريح الفهرس. وفي الفصل التالي ندخل بند الشرط، من البحث البسيط بعمود واحد إلى النطاقات والحالات الخاصة."
+    }
+  ]
 }
