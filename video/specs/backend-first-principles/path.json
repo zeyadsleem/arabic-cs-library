@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 3.2
+  "at": 3.0
  },
  "provenance": {
   "page": "content/backend-first-principles/path--index.md",
@@ -192,7 +192,7 @@
    "title_en": "What a backend is, and how a request reaches it",
    "title": "ما الخلفية وكيف يصل إليها الطلب",
    "title_px": 96,
-   "byline": "الفصل الثالث: ما الخلفية وكيف تعمل ولماذا نحتاجها",
+   "byline": "الفيديو الثالث · ما الخلفية وكيف يصل إليها الطلب",
    "url": "/book/backend-first-principles/what-is-backend/index/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
    "reveal_at": 0,

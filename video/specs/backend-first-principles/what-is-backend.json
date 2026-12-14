@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 3.2
+  "at": 3.0
  },
  "provenance": {
   "page": "content/backend-first-principles/what-is-backend--index.md",
@@ -215,7 +215,7 @@
    "title_en": "Why a backend at all",
    "title": "لماذا نحتاج الخلفية أصلًا",
    "title_px": 96,
-   "byline": "الفصل الرابع: لماذا نتعلّم هندسة الخلفية من المبادئ الأولى",
+   "byline": "الفيديو الرابع · ما تكسبه من المبادئ الأولى",
    "url": "/book/backend-first-principles/benefits/index/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
    "reveal_at": 0,
