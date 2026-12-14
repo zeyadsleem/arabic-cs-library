@@ -14,7 +14,8 @@
   1080
  ],
  "poster": {
-  "scene": 0
+  "scene": 0,
+  "at": 2.223
  },
  "scenes": [
   {
@@ -212,13 +213,13 @@
    "id": "mcs-9-5-p11",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "المخطّطات الموجّهة",
+   "title": "الرسوم الموجّهة",
    "title_en": "Directed graphs",
    "title_px": 92,
    "byline": "الفصل العاشر",
    "url": "/book/mathematics-for-cs/ch10-directed-graphs/index/",
    "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
-   "narration": "بهذا يُختم الفصل، وقد رأيت علم أعداد بلا نفع يصير حصنًا للتجارة كلها. والفصل التالي ينتقل من الأعداد إلى علاقات على مجموعات: المخطّطات الموجّهة.",
+   "narration": "بهذا يُختم الفصل، وقد رأيت علم أعداد بلا نفع يصير حصنًا للتجارة كلها. والفصل التالي ينتقل من الأعداد إلى علاقات على مجموعات: الرسوم الموجّهة.",
    "reveal_at": "auto",
    "duration": 14
   }
