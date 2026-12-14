@@ -92,13 +92,14 @@
     },
     "/book/ahastack/astro/index/": {
       "label": "الفيديو الأول · Astro",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ahastack--astro--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ahastack-astro--index.mp4",
       "poster": "/media/ahastack/astro--index-poster.jpg",
       "captions": "/media/ahastack/astro--index.ar.vtt",
-      "duration": "3:08",
-      "bytes": 4435891,
-      "sha256": "a76ca0dff497f5c7dd87e9c7316145f12fa858568d0143ede13e22049cae63e8",
-      "added": "2026-12-12"
+      "duration": "3:14",
+      "bytes": 4593665,
+      "sha256": "3837fc91a3a46c929c3ad0aedd20ebcd0c562f8ae27fb3a21822a903b9f5c14e",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/algorithms-unplugged/ch01_binary_search/index/": {
       "label": "الفيديو الأول · البحث الثنائي",
@@ -474,23 +475,25 @@
     },
     "/book/crypto-101/exclusive-or/index/": {
       "label": "الفيديو الأول · الأو الحصري (XOR)",
-      "src": "https://archive.org/download/arabic-cs-library-videos/crypto-101--exclusive-or--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/crypto-101-exclusive-or.mp4",
       "poster": "/media/crypto-101/exclusive-or--index-poster.jpg",
       "captions": "/media/crypto-101/exclusive-or--index.ar.vtt",
-      "duration": "3:04",
-      "bytes": 4220363,
-      "sha256": "024f4b03dbee6b0c1528914a09b71ced558edccd1a5f803239240a0222781fcd",
-      "added": "2026-12-12"
+      "duration": "3:11",
+      "bytes": 4397218,
+      "sha256": "5569a24853ca9539ba265902326d322fc4e62789dda675167ca2c7af7212e1c9",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/cryptopals/set-1/index/": {
       "label": "الفيديو الأول · المجموعة التأهيلية: من الست عشري إلى كسر XOR",
-      "src": "https://archive.org/download/arabic-cs-library-videos/cryptopals--set-1--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/cryptopals-set-1.mp4",
       "poster": "/media/cryptopals/set-1--index-poster.jpg",
       "captions": "/media/cryptopals/set-1--index.ar.vtt",
-      "duration": "3:46",
-      "bytes": 5584930,
-      "sha256": "8f90ce4fe6ede75a84a99db130dd2c3666204bccd980bfd5da1f9390e55b7ae9",
-      "added": "2026-12-12"
+      "duration": "3:52",
+      "bytes": 5772531,
+      "sha256": "82ff6d9a530b618b7419275c701177884ca1567fad5b4d3f2afb7d2d03b4cd65",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/database-foundations/model-conceptueel-oefeningen/index/": {
       "label": "الفيديو السادس · تمارين النموذج المفاهيمي للبيانات",
@@ -635,23 +638,25 @@
     },
     "/book/db-design/chapter-1/index/": {
       "label": "الفيديو الأول · قبل ظهور أنظمة قواعد البيانات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/db-design--chapter-1--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/db-design-chapter-1.mp4",
       "poster": "/media/db-design/chapter-1--index-poster.jpg",
       "captions": "/media/db-design/chapter-1--index.ar.vtt",
-      "duration": "3:16",
-      "bytes": 4880775,
-      "sha256": "eae9e8afc972e644cff5cf51743ed01cc2ab2595cc4a1b049fc3309f714cd26c",
-      "added": "2026-12-12"
+      "duration": "3:23",
+      "bytes": 5086426,
+      "sha256": "f8a1a6d76897e016b2c62618d61e7cd60d3101a128823ba74d3f6ebb6ff2842a",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/db-performance-at-scale/ch01/index/": {
       "label": "الفيديو الأول · حكايتان عن الأداء",
-      "src": "https://archive.org/download/arabic-cs-library-videos/db-performance-at-scale--ch01--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/db-performance-at-scale-ch01.mp4",
       "poster": "/media/db-performance-at-scale/ch01--index-poster.jpg",
       "captions": "/media/db-performance-at-scale/ch01--index.ar.vtt",
-      "duration": "3:12",
-      "bytes": 4747900,
-      "sha256": "840a3d3591a88e0d64434cd45a0678e834b03ff1fd2cfce9e3351fe88b1b1ad4",
-      "added": "2026-12-12"
+      "duration": "3:21",
+      "bytes": 5027930,
+      "sha256": "76e29a0c4576b72ab816e5cd7e1f11ca31a8e565d59f10bdd2abe0a59e779ab1",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/devops-roadmap/foundations/introduction/": {
       "label": "الفيديو الأول · مقدّمة إلى خارطة طريق DevOps",
@@ -715,13 +720,14 @@
     },
     "/book/game-programming-patterns/command/index/": {
       "label": "الفيديو الأول · الأمر: ضبط الإدخال",
-      "src": "https://archive.org/download/arabic-cs-library-videos/game-programming-patterns--command--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/game-programming-patterns-command.mp4",
       "poster": "/media/game-programming-patterns/command--index-poster.jpg",
       "captions": "/media/game-programming-patterns/command--index.ar.vtt",
-      "duration": "2:37",
-      "bytes": 3909001,
-      "sha256": "977c6861dda76ec215b8157aa41bff4d373162ba7e1e9c01c7c688bb21747855",
-      "added": "2026-12-12"
+      "duration": "2:44",
+      "bytes": 4111649,
+      "sha256": "82e71779d313576b9189296ac5fdb7dbd2494abea4996072a64e7119f8eab6fa",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/go-faq/faq/index/": {
       "label": "الفيديو الأول · الأسئلة الشائعة: من النشأة إلى الواجهات",
@@ -825,13 +831,14 @@
     },
     "/book/hello-algo/chapter_introduction/algorithms_are_everywhere/": {
       "label": "الفيديو الثالث · الخوارزميات في كل مكان",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--algorithms-are-everywhere.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo-algorithms-are-everywhere.mp4",
       "poster": "/media/hello-algo/chapter_introduction--algorithms_are_everywhere-poster.jpg",
       "captions": "/media/hello-algo/chapter_introduction--algorithms_are_everywhere.ar.vtt",
-      "duration": "3:24",
-      "bytes": 5108923,
+      "duration": "3:30",
+      "bytes": 5295088,
       "added": "2026-12-12",
-      "sha256": "bf011daafc970968f9f9ae345b3b8aba41d0fff38ba4a2ee531807847c2adca7"
+      "sha256": "0679fb1d08c81bf23cfd833934930746c32faadd5263dbec726aab882b4ee134",
+      "appended": "2026-12-14"
     },
     "/book/hello-algo/chapter_preface/about_the_book/": {
       "label": "الفيديو الثاني · عن هذا الكتاب",
@@ -925,13 +932,14 @@
     },
     "/book/how-to-write-go-code/code-organization/index/": {
       "label": "الفيديو الأول · تنظيم الشيفرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code--code-organization--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code-code-organization.mp4",
       "poster": "/media/how-to-write-go-code/code-organization--index-poster.jpg",
       "captions": "/media/how-to-write-go-code/code-organization--index.ar.vtt",
-      "duration": "3:20",
-      "bytes": 4809928,
-      "sha256": "7fc7aa2494595bc43f3ced4e93f72c0cf98193c906ee3e84642fcf9db8c1cf0b",
-      "added": "2026-12-12"
+      "duration": "3:27",
+      "bytes": 5011228,
+      "sha256": "dad738327eafffad3947db45b2a440a763a8161909d5b7c056a33997809fb1d7",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/hpbn/primer-on-latency-and-bandwidth/index/": {
       "label": "الفيديو الأول · زمن الانتقال وعرض النطاق",
@@ -945,13 +953,14 @@
     },
     "/book/introtcs/lec_01_introduction/index/": {
       "label": "الفيديو الأول · مقدمة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/introtcs--lec_01_introduction--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/introtcs-lec_01_introduction--index.mp4",
       "poster": "/media/introtcs/lec_01_introduction--index-poster.jpg",
       "captions": "/media/introtcs/lec_01_introduction--index.ar.vtt",
-      "duration": "3:26",
-      "bytes": 5145542,
-      "sha256": "e5a8dd55c278088d5f9ade0b5905e0d3a4b811dcb112cfa9dde9f296d31c7d5b",
-      "added": "2026-12-12"
+      "duration": "3:32",
+      "bytes": 5342164,
+      "sha256": "88fe557ff7c26c5ab7ce5e35a283f3cfd16f9f7d4feebd9f5f22d7fa386816ba",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/kinney/ai-development-setup/index/": {
       "label": "الفيديو الثاني · تهيئة بيئة التطوير بالذكاء الاصطناعي",
@@ -1796,43 +1805,47 @@
     },
     "/book/nand2tetris-2/project07/index/": {
       "label": "الفيديو الأول · المشروع 7: الحساب على المكدس",
-      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-2--project07--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-2-project07.mp4",
       "poster": "/media/nand2tetris-2/project07--index-poster.jpg",
       "captions": "/media/nand2tetris-2/project07--index.ar.vtt",
-      "duration": "3:12",
-      "bytes": 4886698,
-      "sha256": "d909b3fc161ba660c6345e6c5eabb96e819622af26b5c497cc848e3af539e00c",
-      "added": "2026-12-12"
+      "duration": "3:23",
+      "bytes": 5237194,
+      "sha256": "143d57b74493688e87d15fd3fd12ae144619e7b419473899e93d394d88c8497c",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/network-security/principles/index/": {
       "label": "الفيديو الأول · مبادئ تصميم الشبكات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/network-security--principles--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/network-security-principles.mp4",
       "poster": "/media/network-security/principles--index-poster.jpg",
       "captions": "/media/network-security/principles--index.ar.vtt",
-      "duration": "3:17",
-      "bytes": 4919962,
-      "sha256": "13c7860c48d730ccda5c0ace1a8d24386e01963ad70930607ffecbc9f017e0c0",
-      "added": "2026-12-12"
+      "duration": "3:25",
+      "bytes": 5162413,
+      "sha256": "814e454a752bb4cabd07de5de0a3b338dce4f7bed17cf7332b52b3c915a962ec",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/networks-systems-approach/ch01/index/": {
       "label": "الفيديو الأول · الأساس",
-      "src": "https://archive.org/download/arabic-cs-library-videos/networks-systems-approach--ch01--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/networks-systems-approach-ch01.mp4",
       "poster": "/media/networks-systems-approach/ch01--index-poster.jpg",
       "captions": "/media/networks-systems-approach/ch01--index.ar.vtt",
-      "duration": "3:23",
-      "bytes": 5340499,
-      "sha256": "4d44fea4b5d043a536a0d61d8d6d381977847edc590422d620c57d77e0332a08",
-      "added": "2026-12-12"
+      "duration": "3:30",
+      "bytes": 5540077,
+      "sha256": "8c47651c4978539e4757df5af35da7d38067017f4eb93c499d1aa2a7d7825a05",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/ocaml-cs3110/intro/index/": {
       "label": "الفيديو الأول · مقدّمة: برمجة أفضل بلغة OCaml",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ocaml-cs3110--intro--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ocaml-cs3110-intro.mp4",
       "poster": "/media/ocaml-cs3110/intro--index-poster.jpg",
       "captions": "/media/ocaml-cs3110/intro--index.ar.vtt",
-      "duration": "3:42",
-      "bytes": 5233405,
-      "sha256": "a3ceb8c61be90eb69785f9cc568aacdbda49064bc919b4bb7a308fcb9e1f8e49",
-      "added": "2026-12-12"
+      "duration": "3:50",
+      "bytes": 5445332,
+      "sha256": "d0019a66dc77ddf32167afd12b309b3b95b5ba3348d64030cdf6c8b4bb5451fa",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/ocaml-manual/ch01/index/": {
       "label": "الفيديو الأول · اللغة الأساسية",
@@ -1856,23 +1869,25 @@
     },
     "/book/open-workbook-cryptology/ch01/index/": {
       "label": "الفيديو الأول · مقدّمات: من شيفرة قيصر إلى القرص الواحد",
-      "src": "https://archive.org/download/arabic-cs-library-videos/open-workbook-cryptology--ch01--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/open-workbook-cryptology-ch01.mp4",
       "poster": "/media/open-workbook-cryptology/ch01--index-poster.jpg",
       "captions": "/media/open-workbook-cryptology/ch01--index.ar.vtt",
-      "duration": "3:18",
-      "bytes": 5033535,
-      "sha256": "cc7bc3d5609ba294ff93043ba8bbce4fd55202180ce625cad12d99a2e18dd8d8",
-      "added": "2026-12-12"
+      "duration": "3:24",
+      "bytes": 5227280,
+      "sha256": "92095de8c3accb2e2d469806501d62bf226e64ff1b4ad6c3dbf8b6fbfd89761a",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/ostep/cpu-intro/index/": {
       "label": "الفيديو الرابع · التجريد: العملية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-intro--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep-cpu-intro.mp4",
       "poster": "/media/ostep/cpu-intro--index-poster.jpg",
       "captions": "/media/ostep/cpu-intro--index.ar.vtt",
-      "duration": "6:14",
-      "bytes": 7786338,
-      "sha256": "5128186f66b51cc12e172ac0973785345cb23f4aeed134a7dcf283237aa8904a",
-      "added": "2026-12-12"
+      "duration": "6:24",
+      "bytes": 8124111,
+      "sha256": "3f68361c3d3a001081a01f073da34fcf2b775dad052967cbecd0b23ecbc1184a",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/ostep/cpu-mechanisms/index/": {
       "label": "الفيديو السادس · الآلية: التنفيذ المباشر المحدود",
@@ -1986,13 +2001,14 @@
     },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/patterns-dev--vanilla--bundle-splitting.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/patterns-dev-vanilla--bundle-splitting.mp4",
       "poster": "/media/patterns-dev/vanilla--bundle-splitting-poster.jpg",
       "captions": "/media/patterns-dev/vanilla--bundle-splitting.ar.vtt",
-      "duration": "3:13",
-      "bytes": 4765622,
+      "duration": "3:20",
+      "bytes": 4969674,
       "added": "2026-12-12",
-      "sha256": "b96170e7ab4de4e04e23186e594abd0b5f68e65fddfae201c0ae594886392be6"
+      "sha256": "9b661188687686b0b2d0d78e768598b1049c44a6e595eef885a1d089c141448a",
+      "appended": "2026-12-14"
     },
     "/book/pgexercises/aggregates/index/": {
       "label": "الفيديو الثالث · التجميع",
@@ -2057,13 +2073,14 @@
     },
     "/book/postgres-internals/pgsql01/index/": {
       "label": "الفيديو الأول · عنقود قواعد البيانات والجداول",
-      "src": "https://archive.org/download/arabic-cs-library-videos/postgres-internals--pgsql01--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/postgres-internals-pgsql01--index.mp4",
       "poster": "/media/postgres-internals/pgsql01--index-poster.jpg",
       "captions": "/media/postgres-internals/pgsql01--index.ar.vtt",
-      "duration": "3:28",
-      "bytes": 5809704,
-      "sha256": "b8975d3043f47780e86444eee561c43da79aa813edb3e94342cc2c4a5466a2f3",
-      "added": "2026-12-12"
+      "duration": "3:35",
+      "bytes": 6030262,
+      "sha256": "c9e7ea69959f095ea6442a422502bd080d7a5a91055e0bd80e94a684e1522b8d",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/select-star-sql/beazley/index/": {
       "label": "الفصل الثاني · التصريح الأخير لبيزلي",
@@ -2127,13 +2144,14 @@
     },
     "/book/sicp/c1-building-abstractions-with-procedures/index/": {
       "label": "الفيديو الأول · عناصر البرمجة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c1-building-abstractions-with-procedures--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp-c1-building-abstractions-with-procedures--index.mp4",
       "poster": "/media/sicp/c1-building-abstractions-with-procedures--index-poster.jpg",
       "captions": "/media/sicp/c1-building-abstractions-with-procedures--index.ar.vtt",
-      "duration": "5:05",
-      "bytes": 9835860,
-      "sha256": "3deaddcdaf2662bb29ab6a8eb03123b7a46c21c28e5ab3d20afe37fb8499f3e0",
-      "added": "2026-12-12"
+      "duration": "5:13",
+      "bytes": 10058802,
+      "sha256": "3f08521aba2d31571b85d78562630e617e46f0b006a5d5731a0e33c758191552",
+      "added": "2026-12-12",
+      "appended": "2026-12-14"
     },
     "/book/sql-mystery/walkthrough/index/": {
       "label": "الفيديو الأول · شرح تفصيلي للمبتدئين",
