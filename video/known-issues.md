@@ -213,3 +213,14 @@ viewer meets the wrong one first because it sits on the card that sends them
 there. Check the chapter number in the byline against the destination page's
 own title too, since the numbers drift: `dialogue-persistence` is Chapter 35,
 and Chapter 34 is the concurrency summary dialogue.
+
+A closing card's destination and the chapter number printed on it must agree,
+and that is checkable from the spec alone, without a browser: read the `url`,
+find the destination page's own title in `content/<book>/<chapter>--<slug>.md`
+frontmatter, and compare its chapter number and its Arabic name with the
+byline. The render and the gates cannot see this defect. A card that skips a
+chapter is internally consistent, points at a real page, and is simply about
+the wrong one, which is how a card sending viewers to `dialogue-persistence`
+called حوار في الحفظ passed every check while chapter 34 was the concurrency
+summary dialogue. Run that comparison over the whole spec whenever a closing
+card is added or its destination changes.
