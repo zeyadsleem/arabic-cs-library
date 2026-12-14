@@ -857,7 +857,7 @@
       "id": "pgexercises",
       "title": "تمارين PostgreSQL التفاعلية",
       "titleEn": "PGExercises",
-      "author": "Alvaro Herrera",
+      "author": "Alisdair Owens",
       "description": "تمارين PostgreSQL التفاعلية كاملاً: 7 مجموعات تغطي الاستعلامات والربط والتجميع والتعديل والاستعلامات التعاودية والتواريخ والمصفوفات.",
       "sourceUrl": "https://pgexercises.com/",
       "license": "CC BY-SA 3.0",
