@@ -125,7 +125,13 @@
         {#if book.license}
           <div>
             <span class="book-fact__label">الترخيص</span>
-            <span class="book-fact__value">{book.license}</span>
+            <span class="book-fact__value">
+              {#if book.licenseUrl}
+                <a href={book.licenseUrl} target="_blank" rel="noopener noreferrer">{book.license}</a>
+              {:else}
+                {book.license}
+              {/if}
+            </span>
           </div>
         {/if}
         {#if book.languages?.length}

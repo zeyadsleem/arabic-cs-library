@@ -294,6 +294,11 @@
            the book landing page already carries, reused rather than rewritten. -->
       <section class="attribution" aria-label="الإسناد والترخيص">
         <p>{book.author} — {book.license}</p>
+        {#if book.licenseUrl}
+          <!-- main, 14 Dec: the URI is part of the attribution, and printing it here is
+               additive - the card carries it too, because a clip travels and a page does not. -->
+          <p><a href={book.licenseUrl} target="_blank" rel="noopener noreferrer">{book.licenseUrl}</a></p>
+        {/if}
         <p>ترجمة عربية غير رسمية وغير تجارية.</p>
         {#if book.sourceUrl}
           <p><a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">{book.sourceUrl}</a></p>
