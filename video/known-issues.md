@@ -563,3 +563,29 @@ and a rebuild reads the spec. The fix belongs to the rebuild: the closing card's
 title and byline take the destination page's own name, `دوال`, and the page's
 video label is corrected to match at the same time. `check_spec --closings`
 reports both halves; it is right about the card and about the label.
+
+
+## mit-6100l lecture-01's caption track stops at 4:07 of a 6:01 clip
+
+The delivered caption file `static/media/mit-6100l/lecture-01--index.ar.vtt` has
+35 cues and its last one ends at 00:04:07.670. The mp4 it belongs to runs
+361.599 s, so the final 113.9 s carry no cues at all. Measured against the
+file's own scene cuts, scene 8 is uncovered from 247.7 s and scenes 9 to 12 have
+no cues whatever.
+
+This is not a silent tail. Volume over 250-361 s reads a mean of -16.2 dB and a
+max of -2.8 dB, and the last twenty seconds read -16.9 dB mean: the narration
+runs under all four scenes and only the captions stop. A reader who turns on
+captions gets four minutes of them and then silence while the voice continues,
+which is worse than a file that never offered a track.
+
+The spec records the gap in `provenance.narration_source` and takes the four
+scenes' narration off the delivered audio, so the words are the file's own.
+
+The fix is a caption file regenerated from the delivered audio, swapped on its
+own: no video rebuild, no re-voice. It is the pipeline owner's work and queues
+behind the licence batch.
+
+Scope: checked across all 23 served mit-6100l lectures, last cue end against mp4
+length. This is the only one. Every other lecture's last cue lands within 0.1 s
+of its file's duration.
