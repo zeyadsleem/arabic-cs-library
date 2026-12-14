@@ -1,0 +1,154 @@
+{
+  "id": "ostep/dialogue-virtualization--index",
+  "book": "ostep",
+  "title": "حوار: الافتراضية",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 3 · Dialogue: Virtualization (الفصل الثالث · حوار: الافتراضية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.59
+  },
+  "provenance": {
+    "page": "content/ostep/dialogue-virtualization--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/ostep--dialogue-virtualization--index.ar.vtt, the path this row names in the map), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--dialogue-virtualization--index.mp4, 2658633 bytes, 101.27 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Four register on this clip: the second card at 1.6 s, the third at 1.7 s, the fourth at 3.3 s and the takeaway at 2.2 s. The title card stays auto, and so does the closing card: the change the detector reports at 15.7 s sits in the last quarter second of a 15.97 s scene, which is the clip's fade rather than a card being set.",
+    "observed_card_text": "The delivered cards print the kicker with its English line first and the Arabic gloss in parentheses after it, and the English title line at the left margin of the right-aligned column, which is this book's theme. The title card sets three figures in a left-hand column: 1 labelled مورد مادّي, كثير labelled ما يراه كل برنامج, and وهم labelled مقصود ومحكم. This is a dialogue chapter, so the section cards carry the two speakers in their kickers rather than a section number, الأستاذ and الطالب in turn, and the takeaway card prints ثلاث قواعد and closes with a grey line pointing at the next chapter. The closing card prints the Latin title The abstraction: the process above the Arabic h1 التجريد: العملية, its byline names the video's place in the series rather than a chapter number (الفيديو الرابع · التجريد: العملية), and that wording disagrees with its destination: the page it points at is titled الفصل 4: التجريد: العملية, so the card calls the fourth chapter the fourth video. The spec reproduces the card as delivered and leaves the disagreement here for the label surface rather than correcting a card, and it points at /book/ostep/cpu-intro/index/, which is the next page in the book and no jump.",
+    "open_cards": "All six cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 1.07, p02 1.56, p03 1.39, p04 1.56, p05 1.48, p06 1.05. The residual is the same structural one the rest of this book carries, a warmer ground than the current theme renders, fixed on every card. Recorded here as generation, not tuned away."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل الثالث",
+      "eyebrow_en": "Chapter 3",
+      "title": "حوار: الافتراضية",
+      "title_en": "Dialogue: virtualization",
+      "title_px": 88,
+      "byline": "الجزء الأول يبدأ هنا",
+      "lede": "تصل الحوارات إلى أولى القطع الثلاث. والسؤال الذي يفتحها سؤال طفل: ما الافتراضية؟ والجواب خوخة واحدة يتقاسمها كثيرون.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "مورد مادّي"
+        },
+        {
+          "value": "كثير",
+          "label": "ما يراه كل برنامج"
+        },
+        {
+          "value": "وهم",
+          "label": "مقصود ومحكم"
+        }
+      ],
+      "id": "ostep-dialogue-virtualization-p01",
+      "narration": "نصل إلى أولى القطع الثلاث: الافتراضية. ويسأل الطالب ما هي، فيبدأ الأستاذ بمثال الخوخة الواحدة التي يتقاسمها كثيرون.",
+      "reveal_at": "auto",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "kicker": "الأستاذ يشرح، والطالب غير مصدّق",
+      "kicker_en": "The professor explains",
+      "title": "خوخة واحدة، آكلون كثيرون",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "خوخة مادية واحدة",
+        "وآكلون كثيرون يريدونها",
+        "فنعطي كل واحد خوخته الافتراضية",
+        "ويظن كلٌّ أنه يملك المادية"
+      ],
+      "title_en": "One peach, many eaters",
+      "id": "ostep-dialogue-virtualization-p02",
+      "narration": "يشرح الأستاذ: خوخة مادية واحدة يريدها آكلون كثيرون، فنعطي كل واحد منهم خوخة افتراضية، ويظنّ كل واحد أنه يملك الخوخة المادية، وهو لا يملكها.",
+      "reveal_at": 1.6,
+      "duration": 16.8
+    },
+    {
+      "template": "section",
+      "kicker": "الطالب يعترض، والأستاذ يجيب",
+      "kicker_en": "The student objects",
+      "title": "لكنني سألاحظ",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطالب: لو تشاركنا خوخة لاحظت ذلك",
+        "الأستاذ: الآكلون في غفوة أو منشغلون",
+        "فيمكن خطف الخوخة لحظة",
+        "ونعطيها لغيرك"
+      ],
+      "title_en": "I would notice",
+      "id": "ostep-dialogue-virtualization-p03",
+      "narration": "يعترض الطالب بأنه سيلاحظ لو تشارك خوخة مع غيره، فيجيب الأستاذ أن الآكلين معظم الوقت في غفوة أو منشغلون، فيمكن خطف الخوخة لحظة وإعطاؤها لشخص آخر.",
+      "reveal_at": 1.7,
+      "duration": 17.4
+    },
+    {
+      "template": "section",
+      "kicker": "الأستاذ ينتقل إلى المعالج",
+      "kicker_en": "From peaches to the CPU",
+      "title": "المعالج مورد واحد",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "افترض معالجًا ماديًا واحدًا",
+        "والافتراضية تجعله يبدو معالجات كثيرة",
+        "لكل تطبيق معالجه الخاص",
+        "وفي الحقيقة معالج واحد"
+      ],
+      "title_en": "The CPU is the resource",
+      "id": "ostep-dialogue-virtualization-p04",
+      "narration": "ينتقل الأستاذ إلى المثال الحقيقي: معالج مادي واحد، والافتراضية تجعله يبدو معالجات كثيرة، فيظنّ كل تطبيق أن له معالجه الخاص، وفي الحقيقة لا يوجد إلا معالج واحد.",
+      "reveal_at": 3.3,
+      "duration": 19.3
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الافتراضية وهم مقصود لا خدعة عرضية",
+        "وتبدأ من مورد واحد يُعطى لكثيرين",
+        "وكل مستخدم يظن أنه يملك المورد وحده"
+      ],
+      "note": "التالي: العملية، أول تجريد يبني نظام التشغيل على هذا الوهم.",
+      "id": "ostep-dialogue-virtualization-p05",
+      "narration": "ثلاث قواعد تبقى: الافتراضية وهم مقصود لا خدعة عرضية، وتبدأ من مورد واحد يعطى لكثيرين، وكل مستخدم يظنّ أنه يملك المورد وحده.",
+      "reveal_at": 2.2,
+      "duration": 17.2
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التجريد: العملية",
+      "title_en": "The abstraction: the process",
+      "title_px": 96,
+      "byline": "الفيديو الرابع · التجريد: العملية",
+      "url": "/book/ostep/cpu-intro/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-dialogue-virtualization-p06",
+      "narration": "بهذا تنتهي أولى القطع. ويبدأ الفصل التالي بأول تجريد يبنيه نظام التشغيل: العملية، أي البرنامج وهو يعمل، بمعالجه الوهمي وذاكرته الخاصة.",
+      "reveal_at": "auto",
+      "duration": 15.97
+    }
+  ]
+}
