@@ -1,0 +1,198 @@
+{
+  "book": "select-star-sql",
+  "fps": 30,
+  "head_left": "Select Star SQL (SELECT النجمة)",
+  "head_right": "Frontmatter (مقدمات الكتاب)",
+  "id": "select-star-sql/frontmatter--index",
+  "poster": {
+    "scene": 0,
+    "at": 2.93
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "title": "Impetus (مقدمات الكتاب)",
+  "version": 1,
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "sss-fm-p01",
+      "eyebrow": "من مقدمات الكتاب",
+      "eyebrow_en": "From the frontmatter",
+      "title": "تعلّم SQL بالقراءة والتمرين",
+      "title_px": 84,
+      "title_en": "Learn SQL by reading and practising",
+      "byline": "كتاب SELECT النجمة · Kao",
+      "lede": "مصدر مجاني بلا تسجيل، يعلّم SQL بالممارسة على بيانات حقيقية. هذه مقدمته: لماذا كُتب، وكيف يعلّم.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "فصول في الكتاب"
+        },
+        {
+          "value": "1976",
+          "label": "بداية سجل الأحكام المنفَّذة"
+        },
+        {
+          "value": "SQLite",
+          "label": "قاعدة بيانات تعمل في متصفحك"
+        }
+      ],
+      "reveal_at": 2.43,
+      "duration": 19.93,
+      "narration": "هذا الكتاب مجاني بالكامل، ولا يطلب منك تسجيلًا. اسمه SELECT النجمة، وهو يعلّم SQL بالقراءة والتمرين على بيانات حقيقية. في هذه المقدمة تعرف لماذا كُتب، وكيف يعلّم، وعلى أي بيانات ستكتب استعلامك الأول."
+    },
+    {
+      "template": "section",
+      "id": "sss-fm-p02",
+      "kicker": "الدافع",
+      "kicker_en": "The impetus",
+      "title": "لماذا وُجد هذا الكتاب",
+      "title_px": 84,
+      "title_en": "Why this book exists",
+      "items": [
+        "المؤلف عالم بيانات في Quora",
+        "وتكرّر سؤاله: من أين أتعلّم SQL؟",
+        "ولم يجد مصدرًا يستطيع أن يؤيده بثقة",
+        "فبنى هو المصدر الذي كان يتمنّاه"
+      ],
+      "reveal_at": 2.93,
+      "duration": 14.84,
+      "narration": "حين كان المؤلف عالم بيانات في Quora، تكرّر عليه سؤال القرّاء عن مصادر لتعلّم SQL. بحث طويلًا ولم يجد ما يستطيع أن يؤيده بثقة، فقرّر أن يبني المصدر الذي كان يتمنّاه."
+    },
+    {
+      "template": "section",
+      "id": "sss-fm-p03",
+      "kicker": "ثلاث صفات",
+      "kicker_en": "Three qualities",
+      "title": "ما يجعل المصدر جيدًا",
+      "title_px": 84,
+      "title_en": "What makes a source good",
+      "items": [
+        "مجاني، ولا يفرض التسجيل",
+        "ويهتم فعلًا بمنهجية التعليم",
+        "ويهتم بمستخدميه اهتمامًا حقيقيًا"
+      ],
+      "reveal_at": 2.1,
+      "duration": 15.5,
+      "narration": "وما الصفات التي كان يبحث عنها؟ أن يكون المصدر مجانيًا، وألا يفرض التسجيل، وأن يهتم فعلًا بمنهجية التعليم، أي بالطريقة التي يتعلّم بها الإنسان، لا بجمع المعلومات وحدها."
+    },
+    {
+      "template": "section",
+      "id": "sss-fm-p04",
+      "kicker": "المبدأ الأول",
+      "kicker_en": "Principle one",
+      "title": "أفضل تعلّم هو الممارسة",
+      "title_px": 84,
+      "title_en": "Learning by practice",
+      "items": [
+        "التمارين نسبة عالية من مادة الكتاب",
+        "والتفكير فيها يستغرق معظم وقتك",
+        "لأن البرمجة تُتعلَّم باليد، لا بالقراءة"
+      ],
+      "reveal_at": 1.5,
+      "duration": 15.7,
+      "narration": "المبدأ الأول: أفضل طريقة لتعلّم البرمجة هي الممارسة. لذلك تشكّل التمارين نسبة عالية من مادة الكتاب، وينبغي أن يستغرق التفكير فيها معظم وقتك. المبدأ الثاني: أن تكون التمارين واقعية وجوهرية."
+    },
+    {
+      "template": "section",
+      "id": "sss-fm-p05",
+      "kicker": "المبدأ الثاني",
+      "kicker_en": "Principle two",
+      "title": "تمارين واقعية وجوهرية",
+      "title_px": 84,
+      "title_en": "Real, substantive exercises",
+      "items": [
+        "لا تدع المتعلّم يفعل شيئًا ليس الشيء الحقيقي",
+        "ضُمّنت التمارين لتدربك في تقنيات SQL",
+        "وتستكشف البيانات بطرق تهمّ الناس فعلًا"
+      ],
+      "reveal_at": 0.93,
+      "duration": 17.16,
+      "narration": "يقول Alan Kay: لا تدع المتعلّم يفعل شيئًا ليس الشيء الحقيقي. لذلك تتدرّج التمارين في تقنيات SQL، وتستكشف البيانات بطرق تهمّ الناس فعلًا."
+    },
+    {
+      "template": "section",
+      "id": "sss-fm-p06",
+      "kicker": "المبدأ الثالث",
+      "kicker_en": "Principle three",
+      "title": "تعلّم نموذجًا ذهنيًا",
+      "title_px": 84,
+      "title_en": "Build a mental model",
+      "items": [
+        "الهدف ليس حفظ قواعد التجميع في SQL",
+        "ولا متى تختار الوصلة اليسرى بدل الوصلة الداخلية",
+        "بل أن تتخيّل ما سيفعله الحاسوب وما الناتج"
+      ],
+      "reveal_at": 1.53,
+      "duration": 22.94,
+      "narration": "المبدأ الثالث: تعلّم البرمجة هو تعلّم نموذج ذهني. الهدف ليس حفظ قواعد التجميع GROUP BY، ولا حفظ متى تختار LEFT JOIN بدل INNER JOIN، بل أن تغمض عينيك بعد كتابة الاستعلام فتتخيّل ما سيفعله الحاسوب وما الناتج الذي سيعطيه."
+    },
+    {
+      "template": "section",
+      "id": "sss-fm-p07",
+      "kicker": "مجموعة البيانات",
+      "kicker_en": "The dataset",
+      "title": "سجلات الإعدام في تكساس",
+      "title_px": 84,
+      "title_en": "Executions in Texas",
+      "items": [
+        "حالات نزلاء نُفِّذ فيهم الحكم منذ عام 1976",
+        "مصدرها إدارة العدالة الجنائية في تكساس",
+        "وما قبل 1995 صور ورقية استُخرجت يدويًا",
+        "والبيانات الخام متاحة بصيغة csv"
+      ],
+      "reveal_at": 5.0,
+      "duration": 24.93,
+      "narration": "وأما البيانات فهي سجلات نزلاء محكوم عليهم بالإعدام في تكساس، ونُفّذ فيهم الحكم منذ عام 1976. استُخرجت آليًا من موقع إدارة العدالة الجنائية في تكساس، وما قبل عام 1995 كان صورًا لوثائق ورقية استُخرجت يدويًا. والبيانات الخام متاحة لك بصيغة csv."
+    },
+    {
+      "template": "section",
+      "id": "sss-fm-p08",
+      "kicker": "خلاصة المقدمة",
+      "kicker_en": "What the frontmatter leaves you with",
+      "title": "قاعدة بيانات حقيقية",
+      "title_px": 84,
+      "title_en": "A real dataset",
+      "items": [
+        "قاعدة بيانات حقيقية، لا أمثلة مصطنعة",
+        "وثلاثة مبادئ: ممارسة، وواقعية، ونموذج ذهني",
+        "وقبل كل استعلام، تذكّر أن الصفوف أرواح"
+      ],
+      "note": "كل صف معاناة، وبعضها خلاص وتقتل.",
+      "reveal_at": 1.47,
+      "duration": 19.8,
+      "narration": "خلاصة المقدمة: قاعدة بيانات حقيقية بدل الأمثلة المصطنعة، وثلاثة مبادئ تحكم الكتاب: الممارسة، والواقعية، وبناء نموذج ذهني. وقبل أن تكتب أول استعلام، تذكّر أن كل صف هنا يمثّل حياة إنسان."
+    },
+    {
+      "template": "closing",
+      "id": "sss-fm-p09",
+      "kicker": "التالي",
+      "kicker_en": "Next",
+      "title": "قضية بيزلي",
+      "title_px": 84,
+      "title_en": "The Beazley Case",
+      "byline": "الفصل الثاني · قضية بيزلي",
+      "url": "/book/select-star-sql/beazley/index/",
+      "note": "Select Star SQL — Kao",
+      "reveal_at": 0.0,
+      "duration": 13.83,
+      "narration": "في الفصل التالي تبدأ بقضية بيزلي: تصريحه الأخير محفوظ في قاعدة البيانات، ومهمتك أن تسترجعه بأول استعلام تكتبه. تابع معنا."
+    }
+  ],
+  "provenance": {
+    "page": "content/select-star-sql/frontmatter--index.md",
+    "recovered_from": "static/media/select-star-sql/frontmatter--index.mp4 (164.63 s, 4,939 frames), its -poster.jpg and its .ar.vtt, 2026-12-14",
+    "measured": "scene boundaries 19.93 / 34.77 / 50.27 / 65.97 / 83.13 / 106.07 / 131.00 / 150.80 s (frame differencing at 96x54, every candidate confirmed by eye on frames 1.2 s either side); reveal_at 2.43 / 2.93 / 2.10 / 1.50 / 0.93 / 1.53 / 5.00 / 1.47 / 0.00 s (the frame the card starts its final state change, walked back from the settled frame); poster.at 2.93 s (the delivered poster matches frames from 2.93 s on at L1 0.07 on 96x54 gray); all narration text is the delivered caption track verbatim",
+    "inferred": "font sizes (title_px, item_px), template names and card geometry",
+    "note": "The delivered file is authoritative for appearance, the spec is authoritative for words and cards, and a rebuild from it is expected to match both and may still differ in presentation.",
+    "narration_source": "The delivered caption track of the same page",
+    "head_slots": "head_right is the page's own running head and head_left is the book name; under the theme's dir=rtl the head_left slot renders on the right, so the page head goes in head_right to match the delivered files, where the page head sits left. The book name is the delivered form Select Star SQL (SELECT النجمة), with SELECT inside the parens; the first recovery had it as (النجمة) alone. Corrected 2026-12-14.",
+    "closing_byline": "The closing card's destination byline names the video the reader is going to, not the destination page's heading. beazley's page carries both: its heading is التصريح الأخير لبيزلي, its video label is الفصل الثاني · قضية بيزلي. Corrected from the heading to the label 2026-12-14 on main's ruling, so every closing byline is checked against the destination's own video label: frontmatter مقدمة الكتاب · تعلّم SQL بالقراءة والتمرين, beazley الفصل الثاني · قضية بيزلي, innocence الفصل الثالث · ادّعاءات البراءة, hiatuses الفصل الرابع · انقطاعات التنفيذ, longtail الفصل الخامس · الذيل الطويل, questions الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ."
+  }
+}
