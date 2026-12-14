@@ -117,6 +117,21 @@ record. So check the item the name belongs to before reading a 404 as a defect, 
 downloaded sha256 against the row before touching it.
 (main, 14 Dec 14:43)
 
+## A name built from a pattern is a guess, and it can answer with a web page
+
+The item listing is the only authority for a name. A name assembled from a pattern sometimes returns
+the 137,966-byte HTML error page instead of a 404, so a guessed name looks like a broken object
+rather than a name that never existed.
+
+Both traps in one day came from this. A survey built `ostep--threads-sema--index-v2.mp4` against
+item 1 and read the HTML page as a missing file; the file was on item 2. And
+`use-the-index-luke--sql-clustering--index.mp4` was guessed for a clip whose real name is
+`use-the-index-luke--sql-clustering-15384f69.mp4`, hash suffix and all, also on item 2.
+
+So: find the name in the item listing, never build it. Then fetch it and check you got video bytes
+with a duration before reading anything into a failure.
+(main, 14 Dec 16:02)
+
 ## Sources
 
 - Internet Archive Help Center, Uploading – Tips: https://help.archive.org/help/uploading-tips/
