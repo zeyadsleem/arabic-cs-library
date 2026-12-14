@@ -14,9 +14,11 @@ spec instead of on a rendered card that then has to be thrown away:
   links   a closing card that points at a page the site does not build. Read
           from src/lib/generated/manifest.json, so it needs a full clone; a spec
           checked against a bare pipeline clone skips it.
-  --heads a running head that wraps to a second line. This one needs a browser,
-          because wrapping depends on the fonts and the width, so it is opt-in
-          and costs one Chrome run per spec.
+  heads   a running head that wraps to a second line. On by default: wrapping
+          depends on the fonts and the width, so only a render can answer it.
+          It costs one Chrome run per spec, run in parallel, and --no-heads
+          skips it. A machine with no Chrome exits 2 rather than reporting a
+          clean run it never made.
 
 Exit status is 1 when anything is wrong, so a worker can gate on it.
 """
@@ -24,6 +26,8 @@ Exit status is 1 when anything is wrong, so a worker can gate on it.
 from __future__ import annotations
 
 import argparse
+import concurrent.futures
+import hashlib
 import json
 import os
 import re
@@ -132,17 +136,32 @@ def check_heads(spec, workdir, name):
             for h in probe.get("headLines") or []]
 
 
+def _head_name(path):
+    """A per-spec work name that cannot collide across books."""
+    digest = hashlib.sha1(path.encode("utf-8")).hexdigest()[:10]
+    return f"{digest}-{os.path.basename(path)[:-5]}"
+
+
+def _head_problem(spec, workdir, path):
+    try:
+        return check_heads(spec, workdir, _head_name(path))
+    except Exception as exc:  # a probe that cannot run must not read as clean
+        return [f"the running-head probe could not run: {exc}"]
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("specs", nargs="+", help="one or more spec files")
     ap.add_argument("--heads", action="store_true",
-                    help="also render the running head and fail if it wraps (needs Chrome)")
+                    help="kept for compatibility: the head render is on by default")
+    ap.add_argument("--no-heads", action="store_true",
+                    help="skip the running-head render (no browser needed)")
     args = ap.parse_args(argv)
 
     problems, checked = {}, 0
     index = load_sections()
-    workdir = None
+    loaded = []
     for path in args.specs:
         try:
             spec = json.load(open(path, encoding="utf-8"))
@@ -151,10 +170,28 @@ def main(argv=None):
             continue
         found = (list(qc.gate_text(spec)) + qc.gate_closing_bilingual(spec)
                  + qc.gate_closing_distinct(spec) + check_links(spec, index))
-        if args.heads:
-            workdir = workdir or tempfile.mkdtemp(prefix="check-spec-")
-            found += check_heads(spec, workdir, os.path.basename(path).replace(".json", ""))
         checked += 1
+        loaded.append((path, spec, found))
+
+    if not args.no_heads and loaded:
+        workdir = tempfile.mkdtemp(prefix="check-spec-")
+        jobs = max(1, min(8, os.cpu_count() or 4))
+        with concurrent.futures.ThreadPoolExecutor(max_workers=jobs) as pool:
+            results = pool.map(lambda item: _head_problem(item[1], workdir, item[0]),
+                               [(path, spec) for path, spec, _ in loaded])
+            head_problems = list(results)
+        for (path, spec, found), head_found in zip(loaded, head_problems):
+            found.extend(head_found)
+        if loaded and all(
+            any("probe could not run" in line for line in head_found)
+            for head_found in head_problems
+        ):
+            print("the running-head probe needs a browser and none answered; "
+                  "no spec was checked for a wrapped head. Set CHROME or pass "
+                  "--no-heads.")
+            return 2
+
+    for path, spec, found in loaded:
         if found:
             problems[path] = found
 
