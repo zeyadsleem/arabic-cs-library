@@ -3,7 +3,7 @@
   "book": "ostep",
   "title": "Lock-based Concurrent Data Structures (بنى بيانات متزامنة بالأقفال)",
   "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
-  "head_right": "Chapter 29 · Lock-based Data Structures (الفصل التاسع والعشرون · استخدام الأقفال)",
+  "head_right": "Chapter 29 · Lock-based Data Structures (بنى بيانات متزامنة بالأقفال)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"

@@ -182,3 +182,21 @@ What worked: a light peak limiter on the source clips before the build
 needed no correction pass and delivered -16.5 LUFS at -2.4 dBTP on the same content.
 Do that for any chapter that comes in hot, and keep the voice as the only thing
 touched: cards, spec and captions do not change.
+
+## The running head names the chapter, the h1 names the card
+
+The head's Arabic line and the row label both carry the chapter's Arabic
+title; the h1 carries the card's own subject line. They must never disagree
+about which chapter the frame belongs to, even when both are short enough to
+fit. A head that reads `Chapter 29 · Lock-based Data Structures` on the Latin
+side and `استخدام الأقفال` on the Arabic side tells an Arabic reader the
+chapter is called something else than the Latin side does, and nothing on the
+frame flags it. Closing cards already work this way: the teaser line and the
+chapter title under it are separate fields.
+
+The head is 23px and sits in a flex row with the book head, so a long chapter
+title steals width from the Latin side and wraps both. Measure a candidate with
+`check_spec.py --heads` before rendering cards; shortening the Latin side is
+the usual fix, and dropping the repeated chapter number from the Arabic
+parenthetical buys about 18 characters when the Latin side already says
+`Chapter NN`.
