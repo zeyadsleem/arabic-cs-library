@@ -4205,6 +4205,16 @@
       "bytes": 2349245,
       "sha256": "bf5d528fc245a5fb3b472cf6d317c7fb240ea0e99142839b11233834ea9ef0ca",
       "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-number-labels/": {
+      "label": "الفصل السابع · الجزء الثالث · العلامات العددية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-number-labels.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels.ar.vtt",
+      "duration": "1:23",
+      "bytes": 2114347,
+      "sha256": "05dde811b2bf28419de9e141c8705ae129d14a9ae7dc9b3de6e0ce4e6fa86593",
+      "added": "2026-12-14"
     }
   }
 }
