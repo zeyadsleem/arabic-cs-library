@@ -1040,13 +1040,13 @@
       "added": "2026-12-12"
     },
     "/book/hono/agents/index/": {
-      "label": "الفيديو الثامن · هونو لوكلاء البرمجة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hono--agents--index.mp4",
+      "label": "الفيديو الثامن · Hono لوكلاء البرمجة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--agents--index-cc.mp4",
       "poster": "/media/hono/agents--index-poster.jpg",
       "captions": "/media/hono/agents--index.ar.vtt",
-      "duration": "2:36",
-      "bytes": 4351761,
-      "sha256": "1db71c48d7af3f4954e2013cb24345caf6d11a31b46089828165af11aa0b7d84",
+      "duration": "2:37",
+      "bytes": 4356773,
+      "sha256": "d4fd846af3da706f7c9a75006670513506b63e621aa2e638a474edcbce323551",
       "added": "2026-12-12"
     },
     "/book/hono/api/hono/": {
