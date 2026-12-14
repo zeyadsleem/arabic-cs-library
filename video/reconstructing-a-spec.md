@@ -123,3 +123,40 @@ matched by tuning a field.
 `check_spec --bylines` checks the duration lead, the bylines and the closing
 card against its destination page. It does not compare a card to the delivered
 frame. That comparison is yours to take, and the number belongs in your report.
+
+## 8. The drift is book-level, not per card
+
+Six mit-6100l lectures have now been reconstructed from their delivered files and
+measured against them. The count of cards that do not reproduce under the
+threshold grows with each lecture, and where the residual sits is the same
+every time.
+
+| lecture | cards | open | open cards' means | band the residual peaks in |
+| --- | --- | --- | --- | --- |
+| 03 | 9 | 5 | 2.69 to 6.96 | item rows (4 of 5), item rows 2 (1) |
+| 10 | 10 | 5 | 2.09 to 2.65 | title band (5 of 5) |
+| 11 | 10 | 3 | 2.34 to 5.21 | title (1), item rows (2) |
+| 12 | 10 | 5 | 2.13 to 3.76 | title (2), item rows (3) |
+| 13 | 9 | 5 | 2.23 to 4.33 | title (3), code block (1), item rows (1) |
+| 14 | 11 | 8 | 2.07 to 5.13 | item rows (4), title (3), lower band (1) |
+
+Lecture 03 and 10 predate the open-card paragraph, so their numbers were taken
+again today from the committed specs against the delivered frames with the
+current template; 11 through 14 carry the numbers recorded when they landed.
+
+Two bands carry almost all of it. In the title band the mean sits at 5 to 7,
+which is a few pixels of vertical offset on the title, and a card lands just
+over the threshold at 2.0 to 2.4 when that is the only band that differs. In
+the item band the mean runs 8 to 22, and those cards read 3.6 to 5.2 overall.
+No field the template still carries moves either band: coordinate descent over
+`title_px`, `item_px` and `item_pad` leaves them where they are, and probes of
+the code block's font size, line height and top margin make every trial worse.
+A card with no code block (lecture-14 p10) fails in the same item band, so the
+code block is not the cause on its own.
+
+The reading is that the delivered clips were drawn by a theme that no longer
+exists, and the specs describe the delivered cards rather than the theme. So
+from lecture-15 on the method is: transcribe the frame, measure once, record
+every open card with its number, and move on. A title-size search is worth one
+card only when that card stands out from its own lecture's pattern. Tuning each
+card against a drifted template measures the drift again, not the card.
