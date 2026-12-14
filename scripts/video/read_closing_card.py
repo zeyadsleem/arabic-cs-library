@@ -15,6 +15,12 @@ grazes the top of the line: it still returns a plausible-looking frame and no
 marker, so a reader who does not check a known positive reads "no marker" on a
 card that has one. CREDIT_BAND_Y is the window that reads the line whole, and
 it is deliberately generous at the top.
+
+AND THE READER HAD THE SAME FAULT AS THE SCAN IT WAS WRITTEN TO CORRECT: the scan
+counted a tree and called it the world, the reader looked at one band and called a
+miss an absence, and both were a measurement answering a question it was not asked.
+So this reader never reports a bare absence: it names the band that produced the
+line, and a frame no band can read is an error, not a clean row.
 """
 import argparse
 import json
@@ -27,6 +33,7 @@ import sys
 # height. The line's baseline is at about 0.71; 0.680 catches the top of the
 # glyphs and 0.748 the descenders. Do not raise the lower bound past 0.70
 # without re-reading a frame that is known to print a marker.
+#
 # MEASURED, and it does not hold on every card. 0.680-0.748 reads the credit line on
 # the older closing card (the "In summary" build that the eight marked ostep files
 # belong to) and returns garbage on the newer forward "Next" card, where the credit
@@ -40,19 +47,39 @@ import sys
 # So a "-" out of read_credit_line() is not evidence that a card carries no marker: it
 # is this band missing the line, and a garbled read and a genuine absence look the same
 # in the output. The scan's no-marker rows were counted only after re-reading with the
-# text band found from the frame itself, and that path is not in this file yet; adding
-# it changes what a checker reads, so it is left open rather than written here.
+# text band found from the frame itself.
 CREDIT_BAND_Y = (0.680, 0.748)
+# The forward "Next" card of the newer build, where the credit line sits under the
+# page-url line instead of above it. Read the same two frames the other way round:
+# vm-api returns "Tn" here and cpu-intro returns its credit line whole.
+FORWARD_CARD_CREDIT_BAND_Y = (0.795, 0.825)
+# Every band a closing card is known to put its credit line in, with the name that
+# goes into the output so a row says which read produced it.
+BANDS = (
+    ('summary-card', CREDIT_BAND_Y),
+    ('forward-card', FORWARD_CARD_CREDIT_BAND_Y),
+)
 # Upscale before OCR: the line is set small and light, and tesseract needs about
 # three times the frame's own size to hold the tail of the line.
 SCALE = 3
 # Everything lighter than this becomes white, which is what makes the grey line
 # legible without also pulling in the card's paper texture.
 BINARIZE_BELOW = 185
+# A read counts as a line only if it looks like one: at least four words of three
+# letters or more, and mostly letters. This is what separates "no marker on this
+# card" from "this band cropped something that is not text" - measured on the four
+# frames above, where the garbage reads carry two such words and the lines carry
+# seven or more.
+MIN_WORDS = 4
+MIN_LETTER_SHARE = 0.5
 
 MARKER = re.compile(r'\((CC[^)]{0,40}|MIT[^)]{0,20}|BSD[^)]{0,30}|CC0[^)]{0,30})\)')
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+
+
+class Unread(Exception):
+    """No band found a text line. The frame is unread, which is not the same as clean."""
 
 
 def served_pages(repo=REPO, prefix='/book/'):
@@ -68,16 +95,28 @@ def last_frame(mp4, out_png, offset='-0.6'):
     return out_png
 
 
+def looks_like_a_line(text):
+    """True when the OCR output is a line of words rather than a crop of noise."""
+    letters = sum(1 for c in text if c.isalpha())
+    if not text or letters / len(text) < MIN_LETTER_SHARE:
+        return False
+    return len([w for w in text.split() if len(w.strip('.,;:')) >= 3]) >= MIN_WORDS
+
+
 def read_credit_line(png_path, tail=True):
-    """Return (line, marker) for the credit line in a closing-card frame."""
+    """Return (line, marker, band) for the credit line in a closing-card frame.
+
+    Tries every band a closing card is known to use and returns the first one that
+    reads a line of words. Raises Unread when none does, because a frame this reader
+    cannot read must not come back looking like a card with no marker.
+    """
     from PIL import Image
     im = Image.open(png_path).convert('L')
     W, H = im.size
-    box = (0, int(H * CREDIT_BAND_Y[0]), W, int(H * CREDIT_BAND_Y[1]))
 
-    def ocr(crop_box, scale):
-        b = im.crop(crop_box).resize(((crop_box[2] - crop_box[0]) * scale,
-                                      (crop_box[3] - crop_box[1]) * scale), Image.LANCZOS)
+    def ocr(box, scale):
+        b = im.crop(box).resize(((box[2] - box[0]) * scale,
+                                  (box[3] - box[1]) * scale), Image.LANCZOS)
         b = b.point(lambda p: 0 if p < BINARIZE_BELOW else 255)
         tmp = png_path + '.ocr.png'
         b.save(tmp)
@@ -88,12 +127,18 @@ def read_credit_line(png_path, tail=True):
             os.remove(tmp)
         return ' '.join(out.split())
 
-    line = ocr(box, SCALE)
-    # The marker is the last thing on the line, so a long-line OCR drops it
-    # first. Read the right-hand end on its own rather than trusting one pass.
-    end = ocr((int(W * 0.45), box[1], W, box[3]), SCALE + 2) if tail else ''
-    m = MARKER.search(line + ' ' + end)
-    return line, (m.group(0) if m else None)
+    tried = []
+    for name, band in BANDS:
+        box = (0, int(H * band[0]), W, int(H * band[1]))
+        line = ocr(box, SCALE)
+        # The marker is the last thing on the line, so a long-line OCR drops it
+        # first. Read the right-hand end on its own rather than trusting one pass.
+        end = ocr((int(W * 0.45), box[1], W, box[3]), SCALE + 2) if tail else ''
+        tried.append(name)
+        if looks_like_a_line(line) or looks_like_a_line(end):
+            m = MARKER.search(line + ' ' + end)
+            return line, (m.group(0) if m else None), name
+    raise Unread('no band read a line of words (tried %s)' % ', '.join(tried))
 
 
 def main():
@@ -101,8 +146,14 @@ def main():
     ap.add_argument('frames', nargs='+', help='PNG frames to read')
     args = ap.parse_args()
     for png in args.frames:
-        line, marker = read_credit_line(png)
-        print(f'{os.path.basename(png)}\t{marker or "-"}\t{line[-160:]}')
+        try:
+            line, marker, band = read_credit_line(png)
+        except Unread as exc:
+            # Loud in the table, in the column the marker lives in, so a row that
+            # could not be read cannot be counted as a card with no marker.
+            print(f'{os.path.basename(png)}\tUNREAD\t-\t{exc}')
+            continue
+        print(f'{os.path.basename(png)}\t{marker or "-"}\t{band}\t{line[-160:]}')
     return 0
 
 
