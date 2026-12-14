@@ -2902,6 +2902,16 @@
       "bytes": 2928685,
       "sha256": "51bdfedd85e68cf0a01946f2c52ab545a1f2abac5aac2a1a1ef4e43e9bed4ca5",
       "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/getting-started/index/": {
+      "label": "الفيديو الحادي والعشرون · البدء",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--getting-started--index.mp4",
+      "poster": "/media/devops-roadmap/getting-started--index-poster.jpg",
+      "captions": "/media/devops-roadmap/getting-started--index.ar.vtt",
+      "duration": "1:32",
+      "bytes": 2317900,
+      "sha256": "a0b62b8c56f6efcc62979fea92a790d4a0f53735319ca2abb6de3eb19f441c28",
+      "added": "2026-12-14"
     }
   }
 }

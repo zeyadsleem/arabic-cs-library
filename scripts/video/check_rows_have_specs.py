@@ -69,25 +69,46 @@ def spec_claims():
         for suffix in (".md", ".xml", ".json"):
             if base.endswith(suffix):
                 base = base[: -len(suffix)]
+        spec_id = (spec.get("id") or "").strip()
+        stem = os.path.basename(path)[:-5]
+        book = spec_book(spec, spec_id, rel)
         if base:
             claims[base].append(rel)
-        spec_id = (spec.get("id") or "").strip()
         if spec_id:
             claims[spec_id].append(rel)
             tail = spec_id.split("/")[-1]
             if tail:
                 claims[tail].append(rel)
-        claims[os.path.basename(path)[:-5]].append(rel)
+        claims[stem].append(rel)
+        # A page is identified by its book and its path, never by its bare name: two
+        # books having a page called getting-started is legitimate, and keying on the
+        # name alone made devops-roadmap's spec claim better-auth's page.
+        if book:
+            for name in (base, spec_id.split("/")[-1] if spec_id else "", stem):
+                if name:
+                    claims["%s/%s" % (book, name)].append(rel)
     return claims
 
 
+def spec_book(spec, spec_id, rel):
+    """The book a spec belongs to: its own field, then its id, then its directory."""
+    book = (spec.get("book") or "").strip()
+    if book:
+        return book
+    if "/" in spec_id:
+        return spec_id.split("/")[0].strip()
+    parts = rel.split(os.sep)
+    if len(parts) > 2 and parts[0] == "video" and parts[1] == "specs":
+        return parts[2]
+    return ""
+
+
 def keys_for(book, chapter, slug):
-    exact = {"%s--%s" % (chapter, slug)}
+    """The keys that identify this page, every one of them qualified by its book."""
     ids = {"%s/%s--%s" % (book, chapter, slug), "%s/%s/%s" % (book, chapter, slug)}
     if slug == "index":
-        exact.add(chapter)
         ids.add("%s/%s" % (book, chapter))
-    return exact | ids
+    return ids
 
 
 def find(claims, book, chapter, slug):

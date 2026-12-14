@@ -1,0 +1,195 @@
+{
+  "id": "devops-roadmap/getting-started--index",
+  "book": "devops-roadmap",
+  "title": "Getting Started (البدء)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Getting Started (البدء)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.693
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/getting-started--index.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "قبل أن تبدأ",
+      "eyebrow_en": "Before you start",
+      "title": "البدء",
+      "title_en": "Getting Started",
+      "title_px": 96,
+      "byline": "خارطة طريق DevOps · صفحة البدء",
+      "lede": "قائمة تحقّق، ثم ثلاثة أوضاع تختار بينها.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أوضاع: وتيرة ذاتية ومشروع وإرشاد"
+        },
+        {
+          "value": "2",
+          "label": "قسمان في كل وحدة: المعرفة ثم المصادر"
+        },
+        {
+          "value": "1",
+          "label": "مشروع جامع: HiveBox"
+        }
+      ],
+      "narration": "قبل أن تبدأ في الخارطة، هذه الصفحة تشرح كيف تستخدمها. قائمة تحقّق قصيرة، ثم ثلاثة أوضاع تختار بينها بحسب خبرتك.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-getting-started-index-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "قائمة التحقّق",
+      "kicker_en": "Checklist",
+      "title": "قبل أن تبدأ",
+      "title_en": "Before you start",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "نجمة على مستودع المشروع",
+        "وانضمام إلى المجتمع والنشرة",
+        "ومجموعة Telegram للتواصل"
+      ],
+      "narration": "ابدأ بقائمة تحقّق قصيرة: نجمة على المستودع، وانضمام إلى المجتمع. ثم مجموعة Telegram للتواصل التفاعلي، واقرأ صفحة الأسئلة الشائعة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-getting-started-index-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "الأوضاع",
+      "kicker_en": "The modes",
+      "title": "كيف تستخدم الخارطة",
+      "title_en": "How to use it",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "الخارطة متعددة الأنماط",
+        "تعمل بأوضاع بحسب سرعتك",
+        "ولا وضع واحد صحيح للجميع"
+      ],
+      "narration": "الخارطة متعددة الأنماط، أي أنها تعمل بأوضاع مختلفة. فتختار الوضع بحسب سرعتك وخبرتك، لا وضع واحد صحيح.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-getting-started-index-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "الوضع الأول",
+      "kicker_en": "Mode one",
+      "title": "وتيرة ذاتية",
+      "title_en": "Self-paced",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "الوضع الافتراضي، ومتاح للجميع",
+        "اقرأ كل وحدة بالترتيب نفسه",
+        "كل وحدة: ما تحتاج معرفته، ثم المصادر"
+      ],
+      "narration": "الوضع الافتراضي وتيرة ذاتية، من الصفر إلى الاحتراف. تقرأ كل وحدة بالترتيب، وفيها قسمان: ما تحتاج معرفته ثم المصادر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-getting-started-index-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "الوضع الثاني",
+      "kicker_en": "Mode two",
+      "title": "مشروع تطبيقي",
+      "title_en": "Project-based",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "لمن لديه سنة أو سنتان من الخبرة",
+        "تعلّم بالممارسة على مراحل",
+        "يغطّي دورة DevOps كاملة"
+      ],
+      "narration": "الوضع الثاني مشروع تطبيقي، لمن لديه خبرة سنة أو سنتين. تتعلّم بالممارسة على مراحل متكرّرة، وتغطّي دورة DevOps كاملة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-getting-started-index-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "الوضع الثالث",
+      "kicker_en": "Mode three",
+      "title": "برنامج الإرشاد",
+      "title_en": "Mentorship",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "يغطّي الوضعين مع موجّه",
+        "لوحة خارطة بممارسات أجايل",
+        "وسيناريوهات من العمل الحقيقي"
+      ],
+      "narration": "الوضع الثالث برنامج إرشاد يغطّي السابقين بدعم موجّه. وتحصل فيه على لوحة بممارسات أجايل، وسيناريوهات من العمل الحقيقي.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-getting-started-index-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "الفهرس",
+      "kicker_en": "The index",
+      "title": "الفهرس",
+      "title_en": "The index",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "مشروع HiveBox إن أردت المشروع وحده",
+        "أو الفهرس التفصيلي للخارطة كاملة",
+        "وكلاهما يبدأ من هنا"
+      ],
+      "narration": "إن أردت المشروع فقط فاذهب إلى HiveBox. وإن أردت الخارطة كاملة، فالفهرس التفصيلي يعرض كل وحدة في مكانها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-getting-started-index-p07"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "ثلاثة أوضاع، وبداية واحدة",
+      "title_en": "Three modes, one start",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "تحقّق، ثم اقرأ الأسئلة الشائعة",
+        "واختر وضعًا واحدًا وابدأ",
+        "وكل وحدة: معرفة ثم مصادر"
+      ],
+      "narration": "خلاصة الصفحة: تحقّق من القائمة، واقرأ الأسئلة الشائعة. ثم اختر وضعًا واحدًا وابدأ، وكل وحدة تعطيك المعرفة ثم المصادر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-getting-started-index-p08"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الوحدة الأولى",
+      "title_en": "Module one",
+      "title_px": 90,
+      "byline": "الأساسيات · الوحدة الأولى · مرحبًا بك في عالم DevOps",
+      "url": "/book/devops-roadmap/foundations/module-01/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "الخطوة التالية الوحدة الأولى من الأساسيات. وهي تشرح ما DevOps، والمشكلة التي جاءت لتحلّها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-getting-started-index-p09"
+    }
+  ]
+}
