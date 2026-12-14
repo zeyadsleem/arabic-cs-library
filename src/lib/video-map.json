@@ -364,12 +364,12 @@
     },
     "/book/better-auth/getting-started/index/": {
       "label": "الفيديو الأول · مقدمة إلى Better Auth",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--getting-started--index-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--getting-started--index-v4.mp4",
       "poster": "/media/better-auth/getting-started--index-poster.jpg",
       "captions": "/media/better-auth/getting-started--index.ar.vtt",
       "duration": "1:53",
-      "bytes": 2645760,
-      "sha256": "66a4bff5f628bbc4becc9ea6a87d814e6dc1c9a8e000bdd9a8ab1581fa72a3fc",
+      "bytes": 2639422,
+      "sha256": "94017489a272b560c5bac2212ced16f04ce14271ba5530cfd4abfcbeb5342e21",
       "added": "2026-12-12"
     },
     "/book/crafting-interpreters/scanning/index/": {
