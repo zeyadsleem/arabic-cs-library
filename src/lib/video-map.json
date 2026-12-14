@@ -3448,12 +3448,12 @@
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-recursive-functions-on-nonnegative-integers/": {
       "label": "الفصل السابع · الجزء الثاني · الدوال العودية على الأعداد الصحيحة غير السالبة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers.ar.vtt",
-      "duration": "0:37",
-      "bytes": 1201937,
-      "sha256": "798333495acaa85eb69b53784e14e2de38bb13a201d64788aa62c74dc7696ec9",
+      "duration": "0:38",
+      "bytes": 1321680,
+      "sha256": "dbf4341f6d4fc9351b96f75989e44d84b7824ebe4c75a2af5d7d4261bf52fb54",
       "added": "2026-12-14"
     },
     "/book/hono/helpers/dev/": {
@@ -3748,12 +3748,12 @@
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-some-standard-recursive-functions/": {
       "label": "الفصل السابع · الجزء الثاني · بعض الدوال العودية القياسية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-some-standard-recursive-functions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-some-standard-recursive-functions-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-some-standard-recursive-functions-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-some-standard-recursive-functions.ar.vtt",
       "duration": "0:54",
-      "bytes": 1369890,
-      "sha256": "dc79c54717adb2af642dc20c3671c642c4b9af818f082754abf7efdedb418df5",
+      "bytes": 1466783,
+      "sha256": "d667a922476e2dddb39959086d38c79b950210dc8faf8bdde6a1255c9ef4bce5",
       "added": "2026-12-14"
     },
     "/book/kinney/storybook/typeset/": {
@@ -3888,12 +3888,12 @@
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-game-strategies/": {
       "label": "الفصل السابع · الجزء الثالث · استراتيجيات اللعب",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-game-strategies.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-game-strategies-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-game-strategies-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-game-strategies.ar.vtt",
       "duration": "1:14",
-      "bytes": 1901286,
-      "sha256": "414f71a1d56e455a5f9569eb05b27a2cfdf1fa3031b478629e1389ed21641404",
+      "bytes": 1994043,
+      "sha256": "b22ce9f7a955784e159d183c9219f12ce03893968d9241190cf63b05c6fce7a8",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/timing/": {
@@ -4098,12 +4098,12 @@
     },
     "/book/mathematics-for-cs/ch06-state-machines/sec-there-is-a-marriage-day/": {
       "label": "الفصل السادس · الجزء الثالث · يوم الزواج",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch06-state-machines--sec-there-is-a-marriage-day.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch06-state-machines--sec-there-is-a-marriage-day-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch06-state-machines--sec-there-is-a-marriage-day-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch06-state-machines--sec-there-is-a-marriage-day.ar.vtt",
       "duration": "1:34",
-      "bytes": 2284069,
-      "sha256": "3ecde1c3d5efa330c9d0feee0f49ee2a9485618a45e4130af1ad09afa5d9d303",
+      "bytes": 2398640,
+      "sha256": "51d8b6fc6cb14fe393b40c1950adb1c3bb6f3df7be2161d7fe6e700f0c9ed895",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch08-infinite-sets/sec-more-countable-and-uncountable-sets/": {
@@ -4178,12 +4178,12 @@
     },
     "/book/mathematics-for-cs/ch06-state-machines/sec-termination-with-well-ordered-sets/": {
       "label": "الفصل السادس · الجزء الثاني · الانتهاء بالمجموعات المرتّبة جيّدًا (اختياري)",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch06-state-machines--sec-termination-with-well-ordered-sets-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch06-state-machines--sec-termination-with-well-ordered-sets-v3.mp4",
       "poster": "/media/mathematics-for-cs/ch06-state-machines--sec-termination-with-well-ordered-sets-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch06-state-machines--sec-termination-with-well-ordered-sets.ar.vtt",
       "duration": "1:38",
-      "bytes": 2458782,
-      "sha256": "a1a6e6058f3e39b4168ee7e2b83cffe1d445095002620b3a539f6abd2084e065",
+      "bytes": 2571190,
+      "sha256": "8522d9fa7d2540b11b4db97da2a32f6b4582cfce2d73d37021a82b903c730e20",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch06-state-machines/sec-states-and-transitions/": {
@@ -4198,12 +4198,12 @@
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-binary-branching/": {
       "label": "الفصل السابع · الجزء الثالث · التفريع الثنائي",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-binary-branching.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-binary-branching-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-binary-branching-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-binary-branching.ar.vtt",
       "duration": "1:37",
-      "bytes": 2349245,
-      "sha256": "bf5d528fc245a5fb3b472cf6d317c7fb240ea0e99142839b11233834ea9ef0ca",
+      "bytes": 2456561,
+      "sha256": "c13138a3fc116358fb3c9b1807066024f0815784a5199583655852e6e9172c7b",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-number-labels/": {
