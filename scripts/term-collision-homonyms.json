@@ -144,5 +144,158 @@
       "scales"
     ],
     "reason": "observability metrics and the scales of a U-Net's feature pyramid are both مقاييس; one is a measurement over time and the other a level of resolution, and they stay in different chapters"
+  },
+  {
+    "course": "aosabook",
+    "ar": "آلة افتراضية",
+    "en": [
+      "virtual machine",
+      "VM"
+    ],
+    "reason": "VM is the abbreviation the book uses for the virtual machine on its own page, and both pages gloss آلة افتراضية: one thing in two English forms"
+  },
+  {
+    "course": "aosabook",
+    "ar": "أغلفة",
+    "en": [
+      "C wrappers",
+      "wrappers"
+    ],
+    "reason": "a C wrapper is a wrapper for C; the LLVM page glosses the C-specific one and the Asterisk page the general one, and both are أغلفة"
+  },
+  {
+    "course": "aosabook",
+    "ar": "أقفال",
+    "en": [
+      "locking",
+      "locks"
+    ],
+    "reason": "locking is the act and locks are the objects; the book names both أقفال and neither page writes a second word"
+  },
+  {
+    "course": "aosabook",
+    "ar": "إزالة الشيفرة الميّتة",
+    "en": [
+      "dead code elimination",
+      "dead code removal"
+    ],
+    "reason": "LLVM calls the pass elimination and PyPy calls it removal; the two pages gloss the same phrase"
+  },
+  {
+    "course": "aosabook",
+    "ar": "إعادة الدخول",
+    "en": [
+      "reentrancy",
+      "reentrant"
+    ],
+    "reason": "the noun and the adjective for one property; Twisted glosses the noun and Git the adjective, both إعادة الدخول"
+  },
+  {
+    "course": "aosabook",
+    "ar": "اختبارات الانحدار",
+    "en": [
+      "regression testing",
+      "regression tests"
+    ],
+    "reason": "the activity and the tests that carry it; bash glosses the activity and CMake the tests"
+  },
+  {
+    "course": "aosabook",
+    "ar": "تسلسل",
+    "en": [
+      "serialization",
+      "serializing"
+    ],
+    "reason": "the noun and the gerund for one operation; LLVM and VTK each gloss their own form"
+  },
+  {
+    "course": "aosabook",
+    "ar": "تطبيق قاتل",
+    "en": [
+      "killer app",
+      "killer application"
+    ],
+    "reason": "the short and the long form of one thing, each on its own page"
+  },
+  {
+    "course": "aosabook",
+    "ar": "توزيعات",
+    "en": [
+      "distributions",
+      "distro"
+    ],
+    "reason": "the full word and the colloquial short form, both on Yocto's pages"
+  },
+  {
+    "course": "aosabook",
+    "ar": "جمع القمامة",
+    "en": [
+      "garbage collection",
+      "GC"
+    ],
+    "reason": "GC is the abbreviation the PyPy page uses for the garbage collection VTK's page names"
+  },
+  {
+    "course": "aosabook",
+    "ar": "خصائص",
+    "en": [
+      "properties",
+      "traits"
+    ],
+    "reason": "Puppet's properties and Wesnoth's traits are both an attribute a thing carries, and the book calls both خصائص"
+  },
+  {
+    "course": "aosabook",
+    "ar": "ذرّية",
+    "en": [
+      "atomic",
+      "atomicity"
+    ],
+    "reason": "the adjective and the noun for one property; Mercurial glosses the adjective and Puppet the noun"
+  },
+  {
+    "course": "aosabook",
+    "ar": "روابط صلبة",
+    "en": [
+      "hard links",
+      "hardlinked"
+    ],
+    "reason": "the objects and the state of being one; HDFS glosses the noun and Mercurial the adjective form"
+  },
+  {
+    "course": "aosabook",
+    "ar": "ضمنية",
+    "en": [
+      "implicit",
+      "implicit typing"
+    ],
+    "reason": "the adjective alone on Mercurial's page and the noun phrase on PyPy's; both are ضمنية"
+  },
+  {
+    "course": "aosabook",
+    "ar": "عقد",
+    "en": [
+      "contract",
+      "nodes"
+    ],
+    "reason": "a contract is عقد and nodes is عُقد, the same three letters with a different vowel; the book writes both and Arabic has no other word for either here"
+  },
+  {
+    "course": "aosabook",
+    "ar": "نموذج أولي",
+    "en": [
+      "prototype",
+      "prototype pattern"
+    ],
+    "reason": "Asterisk's prototype is the object and Violet's is the pattern built from it; the book names both نموذج أولي"
+  },
+  {
+    "course": "aosabook",
+    "ar": "واجهة الخلفية",
+    "en": [
+      "back end",
+      "backend"
+    ],
+    "reason": "the same component written as two words on the LLVM page and as one on the GDB page"
   }
 ]
