@@ -53,22 +53,22 @@
     },
     "/book/backend-first-principles/benefits/index/": {
       "label": "الفيديو الرابع · ما تكسبه من المبادئ الأولى",
-      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--benefits--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--benefits--index-v2.mp4",
       "poster": "/media/backend-first-principles/benefits--index-poster.jpg",
       "captions": "/media/backend-first-principles/benefits--index.ar.vtt",
       "duration": "3:03",
-      "bytes": 4796676,
-      "sha256": "5555517d54a48c26d9f749265db1a334f0e6ae607a7706888f68da7a461d41d9",
+      "bytes": 4890886,
+      "sha256": "e061f429ca3b43da389dcce71f58c8764b42095256fa86bbf9dda0cc2da84d88",
       "added": "2026-12-12"
     },
     "/book/backend-first-principles/caching/index/": {
       "label": "الفيديو الثالث عشر · التخزين المؤقت",
-      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--caching--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--caching--index-v2.mp4",
       "poster": "/media/backend-first-principles/caching--index-poster.jpg",
       "captions": "/media/backend-first-principles/caching--index.ar.vtt",
       "duration": "3:38",
-      "bytes": 5012626,
-      "sha256": "49492229381fef38e39a9c31a70d28ef86957433aab225b9f4b695301fd0ce43",
+      "bytes": 5151323,
+      "sha256": "849be39d66aa5b47af80f61f25296730df129ef7bc5d6ece2b11d71bc925128d",
       "added": "2026-12-12"
     },
     "/book/backend-first-principles/caching/invalidation-and-tradeoffs/": {
@@ -1403,12 +1403,12 @@
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-implication/": {
       "label": "الفصل الأول · الجزء السادس · إثبات الاستلزام",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proving-implication.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proving-implication-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication.ar.vtt",
       "duration": "1:13",
-      "bytes": 1886530,
-      "sha256": "707e312f78cf4d3674be9c63e7012b737e6ffa5b483d5eb1ca1786aa1ff1cfdd",
+      "bytes": 2017224,
+      "sha256": "b2299d647fce5cfad44e36f0b40b8d2046c27b78e3a8728421b4929ae93b424e",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch02-well-ordering/index/": {
@@ -4423,6 +4423,36 @@
       "bytes": 2228837,
       "sha256": "95a0df474d8574e953796568882215cc7bf149128eb414615780992a229cc8d2",
       "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/concurrency/event-loops/": {
+      "label": "حلقة الأحداث: خيط واحد لا ينتظر",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--concurrency--event-loops.mp4",
+      "poster": "/media/backend-first-principles/concurrency--event-loops-poster.jpg",
+      "captions": "/media/backend-first-principles/concurrency--event-loops.ar.vtt",
+      "duration": "0:46",
+      "bytes": 1326888,
+      "sha256": "c556e03616644bb055124130d3a34116812e0e8b9ef20d80470d1bab6f47314f",
+      "added": "2026-12-15"
+    },
+    "/book/backend-first-principles/concurrency/green-threads/": {
+      "label": "الخيوط الخضراء: مخطِّط اللغة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--concurrency--green-threads.mp4",
+      "poster": "/media/backend-first-principles/concurrency--green-threads-poster.jpg",
+      "captions": "/media/backend-first-principles/concurrency--green-threads.ar.vtt",
+      "duration": "0:47",
+      "bytes": 1431631,
+      "sha256": "b6795d90cb78e32bcfe50ef7f4a2bcea99db77cdd0606c17320d0a2e08ab69c8",
+      "added": "2026-12-15"
+    },
+    "/book/backend-first-principles/object-storage-part-2/browser-uploads/": {
+      "label": "رفع الملفات الكبيرة من المتصفّح",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--object-storage-part-2--browser-uploads.mp4",
+      "poster": "/media/backend-first-principles/object-storage-part-2--browser-uploads-poster.jpg",
+      "captions": "/media/backend-first-principles/object-storage-part-2--browser-uploads.ar.vtt",
+      "duration": "0:43",
+      "bytes": 1340429,
+      "sha256": "6b123e19f461d764e9d0c8dabac0a271b233137a08de43c1adb8fae520cdfe9e",
+      "added": "2026-12-15"
     }
   }
 }
