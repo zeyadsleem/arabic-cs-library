@@ -3395,6 +3395,66 @@
       "bytes": 2144457,
       "sha256": "1bb30894c90728b82d2bfb7e9a315c4179ba61cd89b0c58c211cb3845471e05b",
       "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/validation/client-vs-server/": {
+      "label": "الفيديو التاسع · تحقق الواجهة لطيف، وتحقق الخادم أمان",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--validation--client-vs-server.mp4",
+      "poster": "/media/backend-first-principles/validation--client-vs-server-poster.jpg",
+      "captions": "/media/backend-first-principles/validation--client-vs-server.ar.vtt",
+      "duration": "1:04",
+      "bytes": 1800008,
+      "sha256": "bb4d7973cd1b90dc8fbc37b94ca5c0a95c1d6fffb574928cfc0ac9fb0a79ddd9",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/databases/schema-and-constraints/": {
+      "label": "الفيديو الثاني عشر · الترحيلات والقيود والمشغّلات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--schema-and-constraints.mp4",
+      "poster": "/media/backend-first-principles/databases--schema-and-constraints-poster.jpg",
+      "captions": "/media/backend-first-principles/databases--schema-and-constraints.ar.vtt",
+      "duration": "1:06",
+      "bytes": 1759083,
+      "sha256": "8ab3eb8e07bf74b911ef4575ed2bb3241e239a84ca1be964cfbf134a151ad349",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/rest-design/resources-and-paths/": {
+      "label": "الفيديو الحادي عشر · الموارد والمسارات والقدرة على التكرار",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--rest-design--resources-and-paths.mp4",
+      "poster": "/media/backend-first-principles/rest-design--resources-and-paths-poster.jpg",
+      "captions": "/media/backend-first-principles/rest-design--resources-and-paths.ar.vtt",
+      "duration": "1:04",
+      "bytes": 1739216,
+      "sha256": "66f226e49c47191f32593a513aca9fcaaffeb5e6a00228395d6f6678245166f8",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/pretty-json/": {
+      "label": "الفيديو التاسع · البرمجية الوسيطة Pretty JSON",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--pretty-json.mp4",
+      "poster": "/media/hono/middleware-builtin--pretty-json-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--pretty-json.ar.vtt",
+      "duration": "0:41",
+      "bytes": 1082959,
+      "sha256": "8196e02f30ee3adfe501825305b92a58ac4a3f61f8a77b33584a689aa47ffd77",
+      "added": "2026-12-14"
+    },
+    "/book/hono/guides/examples/": {
+      "label": "الفيديو العاشر · أمثلة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--examples.mp4",
+      "poster": "/media/hono/guides--examples-poster.jpg",
+      "captions": "/media/hono/guides--examples.ar.vtt",
+      "duration": "0:39",
+      "bytes": 926085,
+      "sha256": "8d8daa2b6cd258eed713c4c65b2dd49fcd91f60af502f70ad762eff8e05146c8",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-recursive-functions-on-nonnegative-integers/": {
+      "label": "الفصل السابع · الجزء الثاني · الدوال العودية على الأعداد الصحيحة غير السالبة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers.ar.vtt",
+      "duration": "0:37",
+      "bytes": 1201937,
+      "sha256": "798333495acaa85eb69b53784e14e2de38bb13a201d64788aa62c74dc7696ec9",
+      "added": "2026-12-14"
     }
   }
 }
