@@ -1,0 +1,173 @@
+#!/usr/bin/env python3
+"""Fail when a page carries a video that no spec under video/specs claims.
+
+A row in src/lib/video-map.json is a video block on a page. If no spec claims
+that page, no gate has ever read that clip's closing card, its byline, its
+licence line or its headings: the row is published and unchecked. This check
+makes that state visible and stops it growing.
+
+A spec claims a page when any of these equals the page's <chapter>--<slug> (or
+just <chapter> when the page's slug is index):
+
+  * the basename of the spec's provenance.page, without .md/.xml/.json
+  * the spec's id, as <book>/<chapter>--<slug> or <book>/<chapter>/<slug>
+    (or <book>/<chapter> for an index page)
+  * the spec file's own stem
+
+The tree has no artifact that records which spec built which row, so the claim
+is by name. video/rows-without-specs.tsv records the pages already known to be
+in the hole. The check fails when a page without a spec is not in that file (the
+hole grew) and when a page in the file now has a spec (the file is stale and the
+number would quietly lie). Both directions, so the recorded count can only be
+made true, never merely kept green.
+
+Usage:
+  python3 scripts/video/check_rows_have_specs.py            # gate
+  python3 scripts/video/check_rows_have_specs.py --strict    # no baseline
+  python3 scripts/video/check_rows_have_specs.py --write-baseline
+"""
+import argparse
+import collections
+import glob
+import json
+import os
+import sys
+
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+MANIFEST = os.path.join(REPO, "src", "lib", "generated", "manifest.json")
+VIDEO_MAP = os.path.join(REPO, "src", "lib", "video-map.json")
+SPECS = os.path.join(REPO, "video", "specs")
+BASELINE = os.path.join(REPO, "video", "rows-without-specs.tsv")
+
+
+def pages_by_site():
+    man = json.load(open(MANIFEST, encoding="utf-8"))
+    pages = {}
+    for book in man["books"]:
+        for chapter in book.get("chapters", []):
+            for section in chapter.get("sections", []):
+                site = "/book/%s/%s/%s/" % (book["id"], chapter.get("key"), section.get("slug"))
+                pages[site] = (book["id"], chapter.get("key"), section.get("slug"))
+    return pages
+
+
+def spec_claims():
+    claims = collections.defaultdict(list)
+    for path in sorted(glob.glob(os.path.join(SPECS, "**", "*.json"), recursive=True)):
+        try:
+            spec = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        rel = os.path.relpath(path, REPO)
+        prov = ((spec.get("provenance") or {}).get("page") or "").strip()
+        base = os.path.basename(prov)
+        for suffix in (".md", ".xml", ".json"):
+            if base.endswith(suffix):
+                base = base[: -len(suffix)]
+        if base:
+            claims[base].append(rel)
+        spec_id = (spec.get("id") or "").strip()
+        if spec_id:
+            claims[spec_id].append(rel)
+            tail = spec_id.split("/")[-1]
+            if tail:
+                claims[tail].append(rel)
+        claims[os.path.basename(path)[:-5]].append(rel)
+    return claims
+
+
+def keys_for(book, chapter, slug):
+    exact = {"%s--%s" % (chapter, slug)}
+    ids = {"%s/%s--%s" % (book, chapter, slug), "%s/%s/%s" % (book, chapter, slug)}
+    if slug == "index":
+        exact.add(chapter)
+        ids.add("%s/%s" % (book, chapter))
+    return exact | ids
+
+
+def find(claims, book, chapter, slug):
+    hits = []
+    for key in keys_for(book, chapter, slug):
+        hits.extend(claims.get(key, []))
+    return sorted(set(hits))
+
+
+def read_baseline():
+    if not os.path.exists(BASELINE):
+        return []
+    rows = []
+    for line in open(BASELINE, encoding="utf-8"):
+        line = line.strip()
+        if line and not line.startswith("#"):
+            rows.append(line)
+    return rows
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__,
+                                 formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--strict", action="store_true",
+                    help="ignore the recorded baseline and fail on every row without a spec")
+    ap.add_argument("--write-baseline", action="store_true",
+                    help="rewrite video/rows-without-specs.tsv from the tree as it stands")
+    args = ap.parse_args(argv)
+
+    pages = pages_by_site()
+    claims = spec_claims()
+    rows = json.load(open(VIDEO_MAP, encoding="utf-8"))["videos"]
+
+    unclaimed, stray = [], []
+    for site in sorted(rows):
+        if site not in pages:
+            stray.append(site)
+            continue
+        book, chapter, slug = pages[site]
+        if not find(claims, book, chapter, slug):
+            unclaimed.append(site)
+
+    if args.write_baseline:
+        with open(BASELINE, "w", encoding="utf-8") as fh:
+            fh.write("# pages that carry a video and have no spec under video/specs.\n")
+            fh.write("# This list may only shrink: the gate fails on an entry that gains a spec,\n")
+            fh.write("# and on a page without a spec that is missing from it.\n")
+            for site in unclaimed:
+                fh.write(site + "\n")
+        print("wrote %s with %d page(s)" % (os.path.relpath(BASELINE, REPO), len(unclaimed)))
+
+    baseline = read_baseline()
+    known = set(baseline)
+    unclaimed_set = set(unclaimed)
+
+    by_book = collections.Counter(s.split("/")[2] for s in unclaimed)
+    print("rows: %d | pages: %d | rows without a spec: %d" % (len(rows), len(pages), len(unclaimed)))
+    for book, count in by_book.most_common():
+        print("  %-28s %d" % (book, count))
+
+    problems = []
+    for site in stray:
+        problems.append("row points at a page the manifest does not build: %s" % site)
+    if args.strict:
+        for site in unclaimed:
+            problems.append("no spec claims this row: %s" % site)
+    else:
+        for site in unclaimed:
+            if site not in known:
+                problems.append("no spec claims this row and it is not in %s: %s"
+                                % (os.path.relpath(BASELINE, REPO), site))
+        for site in baseline:
+            if site not in unclaimed_set:
+                problems.append("recorded as having no spec, but a spec claims it now; drop it "
+                                "from %s: %s" % (os.path.relpath(BASELINE, REPO), site))
+
+    for line in problems:
+        print(line)
+    if problems:
+        print("%d problem(s)" % len(problems))
+        return 1
+    print("0 problems (%d row(s) known without a spec, recorded in %s)"
+          % (len(unclaimed), os.path.relpath(BASELINE, REPO)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

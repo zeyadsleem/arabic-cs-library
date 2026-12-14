@@ -217,6 +217,15 @@ node scripts/check-foreign-tokens.mjs --self-test
 echo "==> foreign tokens on the staged pages (a welded fragment fails the push)"
 node scripts/check-foreign-tokens.mjs --staged
 
+echo "==> every video row resolves to a spec, so a gate has read its cards"
+# A row in src/lib/video-map.json is a published video block. If no spec under
+# video/specs claims that page, no gate has ever read the clip's closing card,
+# byline, licence line or headings, and the library's "all specs clean" numbers
+# quietly stop being statements about the site. Fatal, library-wide: a new row
+# with no spec fails the push, and so does a stale entry in the recorded list,
+# so the count can only be made true and never merely kept green.
+python3 scripts/video/check_rows_have_specs.py || exit 1
+
 cat <<'MSG'
 
 Stopped before committing. Read the staged list above, commit it with your own
