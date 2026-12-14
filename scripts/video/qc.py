@@ -780,10 +780,13 @@ def gate_closing_number(spec, page_titles):
         except ValueError:
             continue
         for n in printed:
+            # A card may name the section a subsection belongs to: 9.2 for a page
+            # titled 9.2.1 is a signpost that lands the reader in the right place,
+            # while 8.2 for 8.1.4 is a different section and fails.
             try:
-                same = abs(float(n) - want_value) < 1e-9
+                same = abs(float(n) - want_value) < 1e-9 or want.startswith(n + ".")
             except ValueError:
-                same = (n == want)
+                same = (n == want or want.startswith(n + "."))
             if not same:
                 problems.append(
                     f"{scene.get('id', '?')}: the card prints the number {n}, but the destination "
@@ -811,6 +814,11 @@ def gate_licence_line(spec, licences):
 
     A book marked unverified is not judged either way, so an unknown stays visible
     as an unknown rather than passing as clean.
+
+    The weakness to know about: this compares the card against our table, so a
+    wrong row passes clean. The table's rows are second-hand. Every builder must
+    read its own book's licence source before rendering; this gate is the backstop,
+    not the authority.
     """
     book = spec.get("book")
     row = (licences or {}).get(book)
