@@ -1,85 +1,5 @@
 {
   "videos": {
-    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-good-proofs/": {
-      "label": "الفصل الأول · الجزء العاشر · البرهان الجيّد في الممارسة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-good-proofs.mp4",
-      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-good-proofs-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-good-proofs.ar.vtt",
-      "duration": "1:20",
-      "bytes": 1973371,
-      "sha256": "3f9f5d022f9aad68f67e5c21dc2fd220047524d6f20762b93b408bd8cff3f2ff",
-      "added": "2026-12-14"
-    },
-    "/book/mathematics-for-cs/ch01-what-is-a-proof/index/": {
-      "label": "الفصل الأول · الجزء الأول · ما هو البرهان؟",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--index.mp4",
-      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--index-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--index.ar.vtt",
-      "duration": "1:01",
-      "bytes": 1539848,
-      "sha256": "0e1135a22f32bf93bc3e8fe598ce7c4dc2a4105d4a91384e6eda5eaaa5099f27",
-      "added": "2026-12-14"
-    },
-    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/": {
-      "label": "الفصل الأول · الجزء الثالث · المحمولات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-predicates.mp4",
-      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.ar.vtt",
-      "duration": "1:12",
-      "bytes": 1863421,
-      "sha256": "9ab1b34d704961cfe2e759225f2888903215c1a1beb7237d93f5878303a7b383",
-      "added": "2026-12-14"
-    },
-    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/": {
-      "label": "الفصل الأول · الجزء الرابع · المنهج المسلَّماتي",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-axiomatic-method.mp4",
-      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-axiomatic-method-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-axiomatic-method.ar.vtt",
-      "duration": "1:20",
-      "bytes": 2123690,
-      "sha256": "70219b25da01b95e8eda243bf17df9d3d8924e41a5c80eecf34281631de0f64e",
-      "added": "2026-12-14"
-    },
-    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-our-axioms/": {
-      "label": "الفصل الأول · الجزء الخامس · مسلَّماتنا",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-our-axioms.mp4",
-      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-our-axioms-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-our-axioms.ar.vtt",
-      "duration": "1:29",
-      "bytes": 2323107,
-      "sha256": "363988b3045722b2e97cbe78bb481c73d53cb1a98a99916f74de4af310077ed3",
-      "added": "2026-12-14"
-    },
-    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-implication/": {
-      "label": "الفصل الأول · الجزء السادس · إثبات الاستلزام",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proving-implication.mp4",
-      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication.ar.vtt",
-      "duration": "1:13",
-      "bytes": 1886530,
-      "sha256": "707e312f78cf4d3674be9c63e7012b737e6ffa5b483d5eb1ca1786aa1ff1cfdd",
-      "added": "2026-12-14"
-    },
-    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-cases/": {
-      "label": "الفصل الأول · الجزء الثامن · البرهان بالحالات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proof-by-cases.mp4",
-      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases.ar.vtt",
-      "duration": "1:31",
-      "bytes": 2388277,
-      "sha256": "14fd5ddc0c5242b05e8bad7a090e4eb30cfe09821ffbc19b0b64b41a0333f143",
-      "added": "2026-12-14"
-    },
-    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-contradiction/": {
-      "label": "الفصل الأول · الجزء التاسع · البرهان بالتناقض",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proof-by-contradiction.mp4",
-      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction.ar.vtt",
-      "duration": "1:17",
-      "bytes": 2033996,
-      "sha256": "b1b52b4a1397779519c54fd7509e9182bf443c9253deae7afb977d699df3c270",
-      "added": "2026-12-14"
-    },
     "/book/500-lines/blockcode/index/": {
       "label": "الفيديو الأول · بلوك كود: أدوات برمجة بصرية",
       "src": "https://archive.org/download/arabic-cs-library-videos/500-lines--blockcode--index.mp4",
@@ -526,6 +446,24 @@
       "sha256": "c54d36c7fc8a2a495525222f8ad794370f44aea7ec42949beb6ac94b5f882766",
       "added": "2026-12-12"
     },
+    "/book/database-foundations/model-drawio/index/": {
+      "label": "الفيديو الثامن عشر · رسم النماذج باستخدام draw.io",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-drawio--index.mp4",
+      "poster": "/media/database-foundations/model-drawio--index-poster.jpg",
+      "duration": "1:43",
+      "bytes": 2726722,
+      "sha256": "c7a1fc6193f320e75e0f2aef8e28ad6c708e5d5401a515f56f5035f3586b013b",
+      "added": "2026-12-14"
+    },
+    "/book/database-foundations/model-logisch-oefeningen/index/": {
+      "label": "الفيديو السابع عشر · نموذج البيانات المنطقي: تمارين",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-logisch-oefeningen--index.mp4",
+      "poster": "/media/database-foundations/model-logisch-oefeningen--index-poster.jpg",
+      "duration": "2:05",
+      "bytes": 3720588,
+      "sha256": "e1a59f0644cd2f15fd6d32f115f5e7351c48daa36c1b13f89e4208261cf27f74",
+      "added": "2026-12-14"
+    },
     "/book/database-foundations/model-vraag-naar-data/index/": {
       "label": "الفيديو الرابع · من السؤال إلى البيانات",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-vraag-naar-data--index.mp4",
@@ -606,6 +544,16 @@
       "sha256": "b5cb1116526a389b1d4bb62ff4e5637b585e296b2db8f51a6168b5a260064364",
       "added": "2026-12-13"
     },
+    "/book/database-foundations/sql-outerjoin/index/": {
+      "label": "الفيديو الخامس عشر · وصل الجداول باستخدام OUTER JOIN",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-outerjoin--index.mp4",
+      "poster": "/media/database-foundations/sql-outerjoin--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-outerjoin--index.ar.vtt",
+      "duration": "2:35",
+      "bytes": 4159175,
+      "sha256": "7b05d948455944eb9c4d1297aa085a6cd0e5579df31a04a619b9530eb79ff2c3",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-pgadmin/index/": {
       "label": "الفيديو الثاني · تثبيت pgAdmin",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-pgadmin--index.mp4",
@@ -624,6 +572,16 @@
       "duration": "3:38",
       "bytes": 5522207,
       "sha256": "499101df01eaf3fb15880e6a20b36679878f3e1f30e88d37d89233e4d06a0bd7",
+      "added": "2026-12-13"
+    },
+    "/book/database-foundations/sql-tennis/index/": {
+      "label": "الفيديو السادس عشر · تمارين SQL على قاعدة بيانات نادي التنس",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-tennis--index.mp4",
+      "poster": "/media/database-foundations/sql-tennis--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-tennis--index.ar.vtt",
+      "duration": "2:26",
+      "bytes": 3929509,
+      "sha256": "9f1142e92b71def490c79728319223f003440190f017019c926fcec7eb5a5ce4",
       "added": "2026-12-13"
     },
     "/book/database-foundations/sql-where/index/": {
@@ -677,6 +635,206 @@
       "bytes": 4388523,
       "sha256": "d05e6a061834e45a9b9427761b56ace1600fcc737cd82c5d053e0ba194d92bef",
       "added": "2026-12-13"
+    },
+    "/book/devops-roadmap/foundations/module-02/": {
+      "label": "الفيديو الثالث · الأساسيات: جوهر DevOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-02.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-02-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-02.ar.vtt",
+      "duration": "2:58",
+      "bytes": 4337067,
+      "sha256": "6c73eb71b141c75cfbc6602885f32779d34455747245b0d14c0fe43895956052",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/module-03/": {
+      "label": "الفيديو الرابع · الانطلاق: إرساء القاعدة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-03.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-03-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-03.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3467824,
+      "sha256": "99610e3156b4c896f14caf176079c5b8870f166bbd75e3df4504faf243863165",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/module-04/": {
+      "label": "الفيديو الخامس · التوسّع: بناء القشرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-04.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-04-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-04.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3462353,
+      "sha256": "d9f1745e16dfc881ef3433af2a5b02e92ef74de3498dd088c608c24781b20daa",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/module-05/": {
+      "label": "الفيديو السادس · التحوّل: إتمام البنية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-05.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-05-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-05.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3516557,
+      "sha256": "a5279238ec19af0ef372e70ce34a3bdb1b70e67533a646d4c61dd1f6b4566bf7",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/module-06/": {
+      "label": "الفيديو السابع · التحسين: واصل التحسّن",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-06.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-06-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-06.ar.vtt",
+      "duration": "2:17",
+      "bytes": 3366474,
+      "sha256": "3030e0757f3e84f95af70543667d36e461ada47b08b5bd2b8ca0067e00a18bca",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/module-07/": {
+      "label": "الفيديو الثامن · مشروع التخرّج",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-07.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-07-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-07.ar.vtt",
+      "duration": "1:19",
+      "bytes": 2020274,
+      "sha256": "816c3ca387ce857eee001d12ccea228c1158f5ee054451f46ea973e788bdac22",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/next-steps/": {
+      "label": "الفيديو التاسع · الخطوات التالية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--next-steps.mp4",
+      "poster": "/media/devops-roadmap/foundations--next-steps-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--next-steps.ar.vtt",
+      "duration": "1:16",
+      "bytes": 1958006,
+      "sha256": "57bd2ce0f65f653d70e2d889f813dfedbe1e5eff5825075f28e21e6cb0c2e89d",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/general/faq/": {
+      "label": "",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--general--faq.mp4",
+      "poster": "/media/devops-roadmap/general--faq-poster.jpg",
+      "captions": "/media/devops-roadmap/general--faq.ar.vtt",
+      "duration": "2:01",
+      "bytes": 2928685,
+      "sha256": "51bdfedd85e68cf0a01946f2c52ab545a1f2abac5aac2a1a1ef4e43e9bed4ca5",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/getting-started/index/": {
+      "label": "الفيديو الحادي والعشرون · البدء",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--getting-started--index.mp4",
+      "poster": "/media/devops-roadmap/getting-started--index-poster.jpg",
+      "captions": "/media/devops-roadmap/getting-started--index.ar.vtt",
+      "duration": "1:32",
+      "bytes": 2317900,
+      "sha256": "a0b62b8c56f6efcc62979fea92a790d4a0f53735319ca2abb6de3eb19f441c28",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/cloud/": {
+      "label": "الفيديو العشرون · هندسة السحابة و FinOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--cloud.mp4",
+      "poster": "/media/devops-roadmap/growth--cloud-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--cloud.ar.vtt",
+      "duration": "1:04",
+      "bytes": 1665096,
+      "sha256": "191306afe03bd8e5b39424bf89d3f0e6cd154805aa5cf679e4d9636f5a38b69c",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/devsecops/": {
+      "label": "الفيديو الثامن عشر · DevSecOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--devsecops.mp4",
+      "poster": "/media/devops-roadmap/growth--devsecops-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--devsecops.ar.vtt",
+      "duration": "1:38",
+      "bytes": 2437287,
+      "sha256": "066ad45a94b1e7f0e4852787acc535aa43ada9177b5327e043a2f953270fbe05",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/platform/": {
+      "label": "الفيديو التاسع عشر · هندسة المنصّات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--platform.mp4",
+      "poster": "/media/devops-roadmap/growth--platform-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--platform.ar.vtt",
+      "duration": "1:08",
+      "bytes": 1664048,
+      "sha256": "65a82148b261f2b16dc9474f0b1472772ea10fc6275ca3a31755b9d66f0365d8",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/interview/best-practices/": {
+      "label": "الفيديو السادس عشر · أفضل ممارسات المقابلات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--interview--best-practices.mp4",
+      "poster": "/media/devops-roadmap/interview--best-practices-poster.jpg",
+      "captions": "/media/devops-roadmap/interview--best-practices.ar.vtt",
+      "duration": "1:46",
+      "bytes": 2664553,
+      "sha256": "1a24c6cb2957c98073d46a2aa8d458ac0b651973b5960ecd6fc20c2380aa9b80",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/interview/common-questions/": {
+      "label": "الفيديو السابع عشر · أسئلة المقابلات الشائعة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--interview--common-questions.mp4",
+      "poster": "/media/devops-roadmap/interview--common-questions-poster.jpg",
+      "captions": "/media/devops-roadmap/interview--common-questions.ar.vtt",
+      "duration": "1:22",
+      "bytes": 2108572,
+      "sha256": "0f5ce4fac46ba4b0808d060a3fc100e63b5fa3d462b15e498326f74cdb941979",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/container-best-practices/": {
+      "label": "الفيديو الحادي عشر · أفضل ممارسات حاويات Docker",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--container-best-practices.mp4",
+      "poster": "/media/devops-roadmap/projects--container-best-practices-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--container-best-practices.ar.vtt",
+      "duration": "1:24",
+      "bytes": 2107597,
+      "sha256": "8b72d0202dd086ecd43702c89513bee57dd8325ba68d090effb833f6fa435a7c",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/deployment-automation/": {
+      "label": "الفيديو الثاني عشر · أتمتة النشر بـ GitOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--deployment-automation.mp4",
+      "poster": "/media/devops-roadmap/projects--deployment-automation-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--deployment-automation.ar.vtt",
+      "duration": "1:01",
+      "bytes": 1553391,
+      "sha256": "0d757340c443cdf9b32b48e31afdb57f81a074f918d6af2b81350f887dd7a384",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/hivebox/": {
+      "label": "الفيديو العاشر · مشروع HiveBox من البداية إلى النهاية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--hivebox.mp4",
+      "poster": "/media/devops-roadmap/projects--hivebox-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--hivebox.ar.vtt",
+      "duration": "1:36",
+      "bytes": 2297815,
+      "sha256": "5deff0fcc3021d20a9585684931b057a53d28b1fb7ed502bd4821f0e714b6ae0",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/kubernetes-operator/": {
+      "label": "الفيديو الثالث عشر · تطوير مشغّل Kubernetes",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--kubernetes-operator.mp4",
+      "poster": "/media/devops-roadmap/projects--kubernetes-operator-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--kubernetes-operator.ar.vtt",
+      "duration": "1:08",
+      "bytes": 1699051,
+      "sha256": "68923e22abc8ac2487b319f45a62696f90a4c61f7c660bda054334626dbd0a1e",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/multi-environment-setup/": {
+      "label": "الفيديو الرابع عشر · إعداد متعدّد البيئات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--multi-environment-setup.mp4",
+      "poster": "/media/devops-roadmap/projects--multi-environment-setup-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--multi-environment-setup.ar.vtt",
+      "duration": "1:10",
+      "bytes": 1702151,
+      "sha256": "7e42f69e4ae9f10d01bde46c7bf4f80b256ea4ad7bbf08cfc01961fabea41c91",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/release-automation/": {
+      "label": "الفيديو الخامس عشر · أتمتة إصدار المخارج",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--release-automation.mp4",
+      "poster": "/media/devops-roadmap/projects--release-automation-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--release-automation.ar.vtt",
+      "duration": "1:08",
+      "bytes": 1637252,
+      "sha256": "baedd6a86a15e501498780fd971a862a29af833f37d0ae340e0b29935bc28db1",
+      "added": "2026-12-14"
     },
     "/book/discrete-math/ch_intro/secintro-intro/": {
       "label": "الفيديو الأول · ما هي الرياضيات المتقطعة؟",
@@ -769,6 +927,15 @@
       "added": "2026-12-12",
       "sha256": "686b0816a6eb5a2aa1aa9fb8d944a9626848c5bc380784864644385ae785b7b4"
     },
+    "/book/go-tour/basics/index/": {
+      "label": "الفيديو الثاني · الحزم",
+      "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--basics--index.mp4",
+      "poster": "/media/go-tour/basics--index-poster.jpg",
+      "duration": "2:45",
+      "bytes": 4554435,
+      "sha256": "c9555d39bcf24c4c8191f29ca19c6003053fc627e7fec43b7f23e7a32ccd2766",
+      "added": "2026-12-14"
+    },
     "/book/go-tour/flowcontrol/index/": {
       "label": "الفيديو الثالث · حلقة for",
       "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--flowcontrol--index.mp4",
@@ -777,16 +944,6 @@
       "duration": "2:39",
       "bytes": 4506212,
       "sha256": "a63aea324857b50a319b5a7eab6922e389cc4cb1c5c86fa856b25073c635dce4",
-      "added": "2026-12-12"
-    },
-    "/book/go-tour/moretypes/index/": {
-      "label": "الفيديو الرابع · المؤشرات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--moretypes--index.mp4",
-      "poster": "/media/go-tour/moretypes--index-poster.jpg",
-      "captions": "/media/go-tour/moretypes--index.ar.vtt",
-      "duration": "2:37",
-      "bytes": 4337364,
-      "sha256": "87044905db364a2f9d323ecf1ce9125621c51d969f32ca9fbba22889cec09ab9",
       "added": "2026-12-12"
     },
     "/book/go-tour/methods/index/": {
@@ -798,6 +955,16 @@
       "bytes": 5294169,
       "sha256": "fc8e4c9a14ecc59b7ecf09209731dbcb839292f31281ddef03de2580e1d40ef4",
       "added": "2026-12-13"
+    },
+    "/book/go-tour/moretypes/index/": {
+      "label": "الفيديو الرابع · المؤشرات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--moretypes--index.mp4",
+      "poster": "/media/go-tour/moretypes--index-poster.jpg",
+      "captions": "/media/go-tour/moretypes--index.ar.vtt",
+      "duration": "2:37",
+      "bytes": 4337364,
+      "sha256": "87044905db364a2f9d323ecf1ce9125621c51d969f32ca9fbba22889cec09ab9",
+      "added": "2026-12-12"
     },
     "/book/go-tour/welcome/index/": {
       "label": "الفيديو الأول · مرحبًا، أيها العالم",
@@ -1122,6 +1289,76 @@
       "sha256": "15e3a1f677cdea93113fe38208aba2dc96accce45799543bb53e03f9e833bb2c",
       "added": "2026-12-12"
     },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/index/": {
+      "label": "الفصل الأول · الجزء الأول · ما هو البرهان؟",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--index.ar.vtt",
+      "duration": "1:01",
+      "bytes": 1539848,
+      "sha256": "0e1135a22f32bf93bc3e8fe598ce7c4dc2a4105d4a91384e6eda5eaaa5099f27",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/": {
+      "label": "الفصل الأول · الجزء الرابع · المنهج المسلَّماتي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-axiomatic-method.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-axiomatic-method-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-axiomatic-method.ar.vtt",
+      "duration": "1:20",
+      "bytes": 2123690,
+      "sha256": "70219b25da01b95e8eda243bf17df9d3d8924e41a5c80eecf34281631de0f64e",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-good-proofs/": {
+      "label": "الفصل الأول · الجزء العاشر · البرهان الجيّد في الممارسة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-good-proofs.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-good-proofs-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-good-proofs.ar.vtt",
+      "duration": "1:20",
+      "bytes": 1973371,
+      "sha256": "3f9f5d022f9aad68f67e5c21dc2fd220047524d6f20762b93b408bd8cff3f2ff",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-our-axioms/": {
+      "label": "الفصل الأول · الجزء الخامس · مسلَّماتنا",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-our-axioms.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-our-axioms-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-our-axioms.ar.vtt",
+      "duration": "1:29",
+      "bytes": 2323107,
+      "sha256": "363988b3045722b2e97cbe78bb481c73d53cb1a98a99916f74de4af310077ed3",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/": {
+      "label": "الفصل الأول · الجزء الثالث · المحمولات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-predicates.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.ar.vtt",
+      "duration": "1:12",
+      "bytes": 1863421,
+      "sha256": "9ab1b34d704961cfe2e759225f2888903215c1a1beb7237d93f5878303a7b383",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-cases/": {
+      "label": "الفصل الأول · الجزء الثامن · البرهان بالحالات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proof-by-cases.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases.ar.vtt",
+      "duration": "1:31",
+      "bytes": 2388277,
+      "sha256": "14fd5ddc0c5242b05e8bad7a090e4eb30cfe09821ffbc19b0b64b41a0333f143",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-contradiction/": {
+      "label": "الفصل الأول · الجزء التاسع · البرهان بالتناقض",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proof-by-contradiction.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction.ar.vtt",
+      "duration": "1:17",
+      "bytes": 2033996,
+      "sha256": "b1b52b4a1397779519c54fd7509e9182bf443c9253deae7afb977d699df3c270",
+      "added": "2026-12-14"
+    },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-propositions/": {
       "label": "الفصل الأول · الجزء الثاني · المقولات",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-propositions.mp4",
@@ -1142,6 +1379,26 @@
       "sha256": "7c2a1e701b96bc56d4e0af985231662a87f371b7a7b60f0b4ed52414fae3d50b",
       "added": "2026-12-14"
     },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-implication/": {
+      "label": "الفصل الأول · الجزء السادس · إثبات الاستلزام",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proving-implication.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication.ar.vtt",
+      "duration": "1:13",
+      "bytes": 1886530,
+      "sha256": "707e312f78cf4d3674be9c63e7012b737e6ffa5b483d5eb1ca1786aa1ff1cfdd",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch02-well-ordering/index/": {
+      "label": "الفصل الثاني · الجزء الأول · مبدأ الترتيب الجيّد",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch02-well-ordering--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch02-well-ordering--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch02-well-ordering--index.ar.vtt",
+      "duration": "1:04",
+      "bytes": 1642677,
+      "sha256": "33f681ce756e875f2e4cbe131ad0008b73b20b6dec22969707b2ee268fc1c14d",
+      "added": "2026-12-14"
+    },
     "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/": {
       "label": "الفيديو الثاني · براهين مبدأ الترتيب الجيّد",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch02-well-ordering--sec-well-ordering-proofs.mp4",
@@ -1152,6 +1409,16 @@
       "sha256": "4e1d5397346b56ee617c2e9167d46b6780224f7034cc657aa54ca278d2f0203c",
       "added": "2026-12-13"
     },
+    "/book/mathematics-for-cs/ch03-logical-formulas/index/": {
+      "label": "الفصل الثالث · الجزء الأول · الصيغ المنطقية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch03-logical-formulas--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch03-logical-formulas--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch03-logical-formulas--index.ar.vtt",
+      "duration": "0:55",
+      "bytes": 1504203,
+      "sha256": "863fdb2dc414f2f37934759aca2b9f67c7e1081132d558d1fcd1afc921733b3a",
+      "added": "2026-12-14"
+    },
     "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions/": {
       "label": "الفيديو الثالث · مقولات من مقولات",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch03-logical-formulas--sec-propositions-from-propositions.mp4",
@@ -1161,6 +1428,16 @@
       "bytes": 4825916,
       "sha256": "b46ffc98434cc5cecd49b1c7bc7bf8598f0848b3049e839ab4d30d28adcc2aea",
       "added": "2026-12-12"
+    },
+    "/book/mathematics-for-cs/ch04-math-data-types/index/": {
+      "label": "الفصل الرابع · الجزء الأول · أنواع البيانات الرياضية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch04-math-data-types--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch04-math-data-types--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch04-math-data-types--index.ar.vtt",
+      "duration": "1:05",
+      "bytes": 1657916,
+      "sha256": "c6145babf0f66b7d1d753c40b74fb1e107f2a7b1afcb239cad7965fdf293f025",
+      "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch04-math-data-types/sec-sets/": {
       "label": "الفيديو الرابع · المجموعات",
@@ -1220,6 +1497,15 @@
       "duration": "3:45",
       "bytes": 6255286,
       "sha256": "fa34c68315aa2b7df13fb7007114493d53abe213f051e65f9e335df016982b4c",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch15-cardinality-rules/sec-sequences-with-repetitions/": {
+      "label": "الفيديو الخامس عشر · المتتاليات مع التكرار",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--sec-sequences-with-repetitions.mp4",
+      "poster": "/media/mathematics-for-cs/ch15-cardinality-rules--sec-sequences-with-repetitions-poster.jpg",
+      "duration": "2:07",
+      "bytes": 3310027,
+      "sha256": "491192f8e9034a30c904362112a83a9ab680f97f97b33cb64bd214e576e87b1b",
       "added": "2026-12-14"
     },
     "/book/mckinsey-ar/agents-robots-us/index/": {
@@ -1879,6 +2165,15 @@
       "added": "2026-12-12",
       "appended": "2026-12-14"
     },
+    "/book/ostep/cpu-api/index/": {
+      "label": "الفيديو الخامس · استراحة: واجهة برمجة العمليات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-api--index.mp4",
+      "poster": "/media/ostep/cpu-api--index-poster.jpg",
+      "duration": "3:27",
+      "bytes": 4869780,
+      "sha256": "f1eb130633661fc5a83445fb00424babd314d5b66e7911a8432d2e4855ed04bd",
+      "added": "2026-12-14"
+    },
     "/book/ostep/cpu-intro/index/": {
       "label": "الفيديو الرابع · التجريد: العملية",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep-cpu-intro.mp4",
@@ -1940,6 +2235,214 @@
       "sha256": "132584f4e2a02e4e3d06b1717c74fa440dc55556e3526a3ea3096ee1c9273cca",
       "added": "2026-12-13"
     },
+    "/book/ostep/dialogue-concurrency/index/": {
+      "label": "الفيديو الخامس والعشرون · حوار: التزامن",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dialogue-concurrency--index.mp4",
+      "poster": "/media/ostep/dialogue-concurrency--index-poster.jpg",
+      "captions": "/media/ostep/dialogue-concurrency--index.ar.vtt",
+      "duration": "1:59",
+      "bytes": 3112577,
+      "sha256": "16f86caa39eb688f0ac73ef656e86ade4bc14be9a7938e679d4e39aefb8e4130",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dialogue-distribution/index/": {
+      "label": "الفيديو السابع والأربعون · حوار حول الأنظمة الموزّعة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dialogue-distribution--index.mp4",
+      "poster": "/media/ostep/dialogue-distribution--index-poster.jpg",
+      "captions": "/media/ostep/dialogue-distribution--index.ar.vtt",
+      "duration": "1:59",
+      "bytes": 3073979,
+      "sha256": "6fc978d252acaca669d78c7b7b57db9e694126fed477407b58dbfe46f9cda4c1",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dialogue-security/index/": {
+      "label": "الفيديو الثاني والخمسون · حوار: الأمن",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dialogue-security--index.mp4",
+      "poster": "/media/ostep/dialogue-security--index-poster.jpg",
+      "captions": "/media/ostep/dialogue-security--index.ar.vtt",
+      "duration": "2:13",
+      "bytes": 3362637,
+      "sha256": "c3d1b00d74dc151d46e88df14e3e180ed741c93084f1099ecec9b40fca977fd3",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dist-afs/index/": {
+      "label": "الفيديو الخمسون · نظام ملفات أندرو (AFS)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dist-afs--index.mp4",
+      "poster": "/media/ostep/dist-afs--index-poster.jpg",
+      "captions": "/media/ostep/dist-afs--index.ar.vtt",
+      "duration": "3:03",
+      "bytes": 4694686,
+      "sha256": "101b6cabef08c8f70a4a7b36d7a419394918677236f4ad196903532191932601",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dist-dialogue/index/": {
+      "label": "الفيديو الحادي والخمسون · حوار: الأنظمة الموزّعة، خلاصة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dist-dialogue--index.mp4",
+      "poster": "/media/ostep/dist-dialogue--index-poster.jpg",
+      "captions": "/media/ostep/dist-dialogue--index.ar.vtt",
+      "duration": "1:54",
+      "bytes": 2986810,
+      "sha256": "84f3a1008e15601261d924d3ed1d0b1635f103c3c0d38554d4361d63feccb56c",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dist-nfs/index/": {
+      "label": "الفيديو التاسع والأربعون · نظام ملفات الشبكة (NFS)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dist-nfs--index.mp4",
+      "poster": "/media/ostep/dist-nfs--index-poster.jpg",
+      "captions": "/media/ostep/dist-nfs--index.ar.vtt",
+      "duration": "3:27",
+      "bytes": 5207177,
+      "sha256": "cde207371cb7db8c7d6358f6206f5fbc2f4a6ea68fbda116ae3cad0666a66aff",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-devices/index/": {
+      "label": "الفيديو السادس والثلاثون · أجهزة الإدخال والإخراج",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-devices--index.mp4",
+      "poster": "/media/ostep/file-devices--index-poster.jpg",
+      "duration": "2:27",
+      "bytes": 3671934,
+      "sha256": "0c6864ca723118fd053fd49e1111becd678494455eedaf9bd651ee89ef7d526a",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-dialogue/index/": {
+      "label": "الفيديو السادس والأربعون · حوار ختامي حول الاستمرارية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-dialogue--index.mp4",
+      "poster": "/media/ostep/file-dialogue--index-poster.jpg",
+      "captions": "/media/ostep/file-dialogue--index.ar.vtt",
+      "duration": "2:07",
+      "bytes": 3278623,
+      "sha256": "90a40f815afb0caf6ae109d2fe72a4fed09823a25633fa924f9237c04e3c6c5e",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-disks/index/": {
+      "label": "الفيديو السابع والثلاثون · محرّكات الأقراص الصلبة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-disks--index.mp4",
+      "poster": "/media/ostep/file-disks--index-poster.jpg",
+      "captions": "/media/ostep/file-disks--index.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3543554,
+      "sha256": "845cf2be3b190ef8d13872cf673a957ec828b131dce577945d97684ebb07eb71",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-ffs/index/": {
+      "label": "الفيديو الحادي والأربعون · المحلّية ونظام الملفات السريع",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-ffs--index.mp4",
+      "poster": "/media/ostep/file-ffs--index-poster.jpg",
+      "captions": "/media/ostep/file-ffs--index.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3504226,
+      "sha256": "bcc16061030b1ca1aa99690ed4d2d7f2708f3d5476341110644a5bc424cb046e",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-implementation/index/": {
+      "label": "الفيديو الأربعون · تنفيذ نظم الملفات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-implementation--index.mp4",
+      "poster": "/media/ostep/file-implementation--index-poster.jpg",
+      "captions": "/media/ostep/file-implementation--index.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3593308,
+      "sha256": "59c4e176e37bb117954eee549106f0fa300263d7c612faaae2b4453ced226301",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-intro/index/": {
+      "label": "الفيديو التاسع والثلاثون · استراحة: الملفات والأدلّة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-intro--index.mp4",
+      "poster": "/media/ostep/file-intro--index-poster.jpg",
+      "captions": "/media/ostep/file-intro--index.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3527268,
+      "sha256": "3aa9730d92cbb596f5036e7cd2cd80b49fa7ae26d82c971616bf2f8ebb501c35",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-raid/index/": {
+      "label": "الفيديو الثامن والثلاثون · المصفوفات المتكرّرة من الأقراص الرخيصة، RAID",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-raid--index.mp4",
+      "poster": "/media/ostep/file-raid--index-poster.jpg",
+      "captions": "/media/ostep/file-raid--index.ar.vtt",
+      "duration": "2:29",
+      "bytes": 3744799,
+      "sha256": "abe9113d6f4d4fc291ba677ebe0038cc88a2faf36721e04b19240acf194f8559",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-ssd/index/": {
+      "label": "الفيديو الرابع والأربعون · أقراص الحالة الصلبة القائمة على الذاكرة الوميضية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-ssd--index.mp4",
+      "poster": "/media/ostep/file-ssd--index-poster.jpg",
+      "captions": "/media/ostep/file-ssd--index.ar.vtt",
+      "duration": "3:41",
+      "bytes": 5574555,
+      "sha256": "033030adef0759a3557ca37ea8d2b802e1b6fa0d5a00e0d9ed39286dcfc338e5",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/security-authentication/index/": {
+      "label": "الفيديو الرابع والخمسون · المصادقة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-authentication--index.mp4",
+      "poster": "/media/ostep/security-authentication--index-poster.jpg",
+      "duration": "2:50",
+      "bytes": 4244817,
+      "sha256": "b617461669c046e92a2cfbbbf91785ba96d47222503788ebbf1b374228fb2181",
+      "added": "2026-12-14",
+      "captions": "/media/ostep/security-authentication--index.ar.vtt"
+    },
+    "/book/ostep/security-crypto/index/": {
+      "label": "الفيديو السادس والخمسون · التعمية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-crypto--index.mp4",
+      "poster": "/media/ostep/security-crypto--index-poster.jpg",
+      "captions": "/media/ostep/security-crypto--index.ar.vtt",
+      "duration": "3:17",
+      "bytes": 4874155,
+      "sha256": "36480634cd3c9f13e51836a3c8170eb9d437374e5e74cd57e74892d24b551984",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/security-distributed/index/": {
+      "label": "الفيديو السابع والخمسون · أمن الأنظمة الموزّعة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-distributed--index.mp4",
+      "poster": "/media/ostep/security-distributed--index-poster.jpg",
+      "duration": "2:52",
+      "bytes": 4375062,
+      "sha256": "b2f084834c1e1b2678ca1ab25d111359fbfcc52e18e51efd2b82562c02efa4d8",
+      "added": "2026-12-14",
+      "captions": "/media/ostep/security-distributed--index.ar.vtt"
+    },
+    "/book/ostep/security-intro/index/": {
+      "label": "الفيديو الثالث والخمسون · مقدمة في الأمن",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-intro--index.mp4",
+      "poster": "/media/ostep/security-intro--index-poster.jpg",
+      "captions": "/media/ostep/security-intro--index.ar.vtt",
+      "duration": "3:02",
+      "bytes": 4563327,
+      "sha256": "edb8246bbe9405cd41cef6f879469e7e539f8847766b8f7f3eca0b0cfe4ff393",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/threads-api/index/": {
+      "label": "الفيديو السابع والعشرون · استراحة: واجهة برمجة الخيوط",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-api--index.mp4",
+      "poster": "/media/ostep/threads-api--index-poster.jpg",
+      "captions": "/media/ostep/threads-api--index.ar.vtt",
+      "duration": "2:10",
+      "bytes": 3395805,
+      "sha256": "ee282c8c206071cad75dec10af2a08f83ca6cccf011f5c256e25ba98af025b00",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/threads-events/index/": {
+      "label": "الفيديو الثالث والثلاثون · التزامن القائم على الأحداث، متقدّم",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-events--index.mp4",
+      "poster": "/media/ostep/threads-events--index-poster.jpg",
+      "captions": "/media/ostep/threads-events--index.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3461341,
+      "sha256": "3c1bcba8895228c7258c8759aeb70a88c2ebb5c0ab65e7daf23e13be385bcc34",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/threads-sema/index/": {
+      "label": "الفيديو الحادي والثلاثون · الإشارات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-sema--index.mp4",
+      "poster": "/media/ostep/threads-sema--index-poster.jpg",
+      "duration": "2:28",
+      "bytes": 3712002,
+      "sha256": "9a1c9aff5237a8d24c40612c77201dab07d20558005cd8c231ad5f8b44122e17",
+      "added": "2026-12-14"
+    },
     "/book/ostep/vm-api/index/": {
       "label": "الفيديو الرابع عشر · استراحة: واجهة برمجة الذاكرة",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-api--index.mp4",
@@ -1948,6 +2451,16 @@
       "duration": "2:50",
       "bytes": 4599219,
       "sha256": "ebad08a74baa026d005c47acc943340520de40196813833797c1e19639336b30",
+      "added": "2026-12-13"
+    },
+    "/book/ostep/vm-freespace/index/": {
+      "label": "الفيديو السابع عشر · إدارة المساحة الحرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-freespace--index.mp4",
+      "poster": "/media/ostep/vm-freespace--index-poster.jpg",
+      "captions": "/media/ostep/vm-freespace--index.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3991497,
+      "sha256": "7bb55293f5dcecb6cb0a89762a21f08c71bd8acd0303c69a3cb6059455d00ba1",
       "added": "2026-12-13"
     },
     "/book/ostep/vm-intro/index/": {
@@ -1970,15 +2483,15 @@
       "sha256": "4c663f0ec01a14eebdac844e7592ca4a029bc688c46c7fa150f05eee99896561",
       "added": "2026-12-13"
     },
-    "/book/ostep/vm-freespace/index/": {
-      "label": "الفيديو السابع عشر · إدارة المساحة الحرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-freespace--index.mp4",
-      "poster": "/media/ostep/vm-freespace--index-poster.jpg",
-      "captions": "/media/ostep/vm-freespace--index.ar.vtt",
-      "duration": "2:21",
-      "bytes": 3991497,
-      "sha256": "7bb55293f5dcecb6cb0a89762a21f08c71bd8acd0303c69a3cb6059455d00ba1",
-      "added": "2026-12-13"
+    "/book/ostep/vm-paging/index/": {
+      "label": "الفيديو الثامن عشر · مقدمة في الترقيم الصفحي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-paging--index.mp4",
+      "poster": "/media/ostep/vm-paging--index-poster.jpg",
+      "captions": "/media/ostep/vm-paging--index.ar.vtt",
+      "duration": "3:00",
+      "bytes": 4687526,
+      "sha256": "fb89716b66161b8d6cc7b834c2c3ccd3741de967d25a452e344c97941de7a20f",
+      "added": "2026-12-14"
     },
     "/book/ostep/vm-segmentation/index/": {
       "label": "الفيديو السادس عشر · التقطيع",
@@ -1989,16 +2502,6 @@
       "bytes": 3890448,
       "sha256": "37eb7dc3d83bebb96feff0c96259f830645eb741f4a572be2700d298268ff823",
       "added": "2026-12-13"
-    },
-    "/book/ostep/dist-nfs/index/": {
-      "label": "الفيديو التاسع والأربعون · نظام ملفات الشبكة (NFS)",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dist-nfs--index.mp4",
-      "poster": "/media/ostep/dist-nfs--index-poster.jpg",
-      "captions": "/media/ostep/dist-nfs--index.ar.vtt",
-      "duration": "3:27",
-      "bytes": 5207177,
-      "sha256": "cde207371cb7db8c7d6358f6206f5fbc2f4a6ea68fbda116ae3cad0666a66aff",
-      "added": "2026-12-14"
     },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
@@ -2224,6 +2727,26 @@
       "added": "2026-12-12",
       "sha256": "96920765cc118e48e01083a07aa56e42d934dd1778dd28a0f79c7b5e326473c5"
     },
+    "/book/use-the-index-luke/sql-join-hash-join-partial-objects/index/": {
+      "label": "الفيديو السابع والثلاثون · الربط بالتجزئة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-join-hash-join-partial-objects--index.mp4",
+      "poster": "/media/use-the-index-luke/sql-join-hash-join-partial-objects--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-join-hash-join-partial-objects--index.ar.vtt",
+      "duration": "3:00",
+      "bytes": 4288734,
+      "sha256": "e0a34fd699f7b1023efc11bb4a7a8cd3866a728746f0508667cf273e3f5a944b",
+      "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-join-sort-merge-join/index/": {
+      "label": "الفيديو الثامن والثلاثون · دمج الترتيب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-join-sort-merge-join--index.mp4",
+      "poster": "/media/use-the-index-luke/sql-join-sort-merge-join--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-join-sort-merge-join--index.ar.vtt",
+      "duration": "1:54",
+      "bytes": 2693193,
+      "sha256": "0d1d3a365e4ee599476ed0d973c48b91d7ae9cb505b7655fde838d7b2d1b7b9d",
+      "added": "2026-12-14"
+    },
     "/book/use-the-index-luke/sql-preface/index/": {
       "label": "الفيديو الأول · المطوّرون بحاجة إلى الفهرسة",
       "src": "https://archive.org/download/arabic-cs-library-videos/utl--pref.mp4",
@@ -2233,6 +2756,15 @@
       "bytes": 3324494,
       "sha256": "508c3bf41eb514abfd37469d39f1c84725d3c027cb34eb80d25182d9a8b4f611",
       "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-testing-scalability/index/": {
+      "label": "الأداء وقابلية التوسع",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-testing-scalability.mp4",
+      "poster": "/media/use-the-index-luke/sql-testing-scalability-poster.jpg",
+      "duration": "1:44",
+      "bytes": 2629569,
+      "sha256": "4ff2fa537819fc4aa9214a0f73e51d17da90b9f78e328b256b2dc996f4cfa2e6",
+      "added": "2026-12-14"
     },
     "/book/use-the-index-luke/sql-where-clause-bind-parameters/index/": {
       "label": "الفيديو الخامس عشر · الاستعلامات ذات المعاملات",
@@ -2284,6 +2816,54 @@
       "sha256": "014790ffee90a3f89e480437fbf3352f55157267cfb2a2f4e2a5621b47e19397",
       "added": "2026-12-13"
     },
+    "/book/use-the-index-luke/sql-where-clause-null-index/index/": {
+      "label": "فهرسة NULL",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-null-index.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-null-index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-null-index.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3531518,
+      "sha256": "fb06744ebba779685d74352bef03630c67cbb9e5cd9db6d40bf06bef459d814d",
+      "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-where-clause-null-partial-index/index/": {
+      "label": "الفيديو الرابع والعشرون · محاكاة الفهارس الجزئية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-null-partial-index--index.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-null-partial-index--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-null-partial-index--index.ar.vtt",
+      "duration": "2:13",
+      "bytes": 3365991,
+      "sha256": "cf0b17fac723058962a1c4bc2660a6a70a5be2f655f245aed4b3f4dfaac2b8cd",
+      "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-where-clause-null/index/": {
+      "label": "NULL في قاعدة بيانات Oracle",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-null.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-null-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-null.ar.vtt",
+      "duration": "1:59",
+      "bytes": 2998520,
+      "sha256": "d255f69d59ff9bb9923132ef7e90ddbf0cd88c6502971d643818f9229c5a5704",
+      "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-where-clause-obfuscation-math/index/": {
+      "label": "الرياضيات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-obfuscation-math.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-obfuscation-math-poster.jpg",
+      "duration": "1:53",
+      "bytes": 2792648,
+      "sha256": "08b90ff458f85c64812fb32b02a15f01a1df3ad231662f2c21c3c8eaa6a14bec",
+      "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-where-clause-obfuscation/index/": {
+      "label": "الشروط المُعتَّمة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-obfuscation.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-obfuscation-poster.jpg",
+      "duration": "1:45",
+      "bytes": 2601847,
+      "sha256": "4a29bb26f247d548042ce6ef528f5a2bd17d18a6d1ceb454150ab936796416c5",
+      "added": "2026-12-14"
+    },
     "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index/": {
       "label": "الفيديو السابع عشر · أكبر وأصغر و BETWEEN",
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates.mp4",
@@ -2293,6 +2873,15 @@
       "bytes": 4107439,
       "sha256": "d835b9cc16f4f3c7e332d0587596ddae9d693e06e3bc733b7b586941f8515b97",
       "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index/": {
+      "label": "دمج الفهارس",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-index-merge-performance.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance-poster.jpg",
+      "duration": "2:07",
+      "bytes": 3178488,
+      "sha256": "8fb52f8050ddf143d31a718fa97a6b7d6c9d4b93dae943957c86cbf4f6c7201f",
+      "added": "2026-12-14"
     },
     "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning/index/": {
       "label": "الفيديو الثامن عشر · فهرسة مرشّحات LIKE",
@@ -2373,585 +2962,6 @@
       "bytes": 5844918,
       "sha256": "570b3fe9080fbcdb9a29f5d1a044a9f8030d195177a7ca09b5bb0b70101db9bb",
       "added": "2026-12-12"
-    },
-    "/book/database-foundations/sql-outerjoin/index/": {
-      "label": "الفيديو الخامس عشر · وصل الجداول باستخدام OUTER JOIN",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-outerjoin--index.mp4",
-      "poster": "/media/database-foundations/sql-outerjoin--index-poster.jpg",
-      "captions": "/media/database-foundations/sql-outerjoin--index.ar.vtt",
-      "duration": "2:35",
-      "bytes": 4159175,
-      "sha256": "7b05d948455944eb9c4d1297aa085a6cd0e5579df31a04a619b9530eb79ff2c3",
-      "added": "2026-12-13"
-    },
-    "/book/database-foundations/sql-tennis/index/": {
-      "label": "الفيديو السادس عشر · تمارين SQL على قاعدة بيانات نادي التنس",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-tennis--index.mp4",
-      "poster": "/media/database-foundations/sql-tennis--index-poster.jpg",
-      "captions": "/media/database-foundations/sql-tennis--index.ar.vtt",
-      "duration": "2:26",
-      "bytes": 3929509,
-      "sha256": "9f1142e92b71def490c79728319223f003440190f017019c926fcec7eb5a5ce4",
-      "added": "2026-12-13"
-    },
-    "/book/mathematics-for-cs/ch02-well-ordering/index/": {
-      "label": "الفصل الثاني · الجزء الأول · مبدأ الترتيب الجيّد",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch02-well-ordering--index.mp4",
-      "poster": "/media/mathematics-for-cs/ch02-well-ordering--index-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch02-well-ordering--index.ar.vtt",
-      "duration": "1:04",
-      "bytes": 1642677,
-      "sha256": "33f681ce756e875f2e4cbe131ad0008b73b20b6dec22969707b2ee268fc1c14d",
-      "added": "2026-12-14"
-    },
-    "/book/mathematics-for-cs/ch03-logical-formulas/index/": {
-      "label": "الفصل الثالث · الجزء الأول · الصيغ المنطقية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch03-logical-formulas--index.mp4",
-      "poster": "/media/mathematics-for-cs/ch03-logical-formulas--index-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch03-logical-formulas--index.ar.vtt",
-      "duration": "0:55",
-      "bytes": 1504203,
-      "sha256": "863fdb2dc414f2f37934759aca2b9f67c7e1081132d558d1fcd1afc921733b3a",
-      "added": "2026-12-14"
-    },
-    "/book/mathematics-for-cs/ch04-math-data-types/index/": {
-      "label": "الفصل الرابع · الجزء الأول · أنواع البيانات الرياضية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch04-math-data-types--index.mp4",
-      "poster": "/media/mathematics-for-cs/ch04-math-data-types--index-poster.jpg",
-      "captions": "/media/mathematics-for-cs/ch04-math-data-types--index.ar.vtt",
-      "duration": "1:05",
-      "bytes": 1657916,
-      "sha256": "c6145babf0f66b7d1d753c40b74fb1e107f2a7b1afcb239cad7965fdf293f025",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/dist-afs/index/": {
-      "label": "الفيديو الخمسون · نظام ملفات أندرو (AFS)",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dist-afs--index.mp4",
-      "poster": "/media/ostep/dist-afs--index-poster.jpg",
-      "captions": "/media/ostep/dist-afs--index.ar.vtt",
-      "duration": "3:03",
-      "bytes": 4694686,
-      "sha256": "101b6cabef08c8f70a4a7b36d7a419394918677236f4ad196903532191932601",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/dist-dialogue/index/": {
-      "label": "الفيديو الحادي والخمسون · حوار: الأنظمة الموزّعة، خلاصة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dist-dialogue--index.mp4",
-      "poster": "/media/ostep/dist-dialogue--index-poster.jpg",
-      "captions": "/media/ostep/dist-dialogue--index.ar.vtt",
-      "duration": "1:54",
-      "bytes": 2986810,
-      "sha256": "84f3a1008e15601261d924d3ed1d0b1635f103c3c0d38554d4361d63feccb56c",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/vm-paging/index/": {
-      "label": "الفيديو الثامن عشر · مقدمة في الترقيم الصفحي",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-paging--index.mp4",
-      "poster": "/media/ostep/vm-paging--index-poster.jpg",
-      "captions": "/media/ostep/vm-paging--index.ar.vtt",
-      "duration": "3:00",
-      "bytes": 4687526,
-      "sha256": "fb89716b66161b8d6cc7b834c2c3ccd3741de967d25a452e344c97941de7a20f",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/dialogue-concurrency/index/": {
-      "label": "الفيديو الخامس والعشرون · حوار: التزامن",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dialogue-concurrency--index.mp4",
-      "poster": "/media/ostep/dialogue-concurrency--index-poster.jpg",
-      "captions": "/media/ostep/dialogue-concurrency--index.ar.vtt",
-      "duration": "1:59",
-      "bytes": 3112577,
-      "sha256": "16f86caa39eb688f0ac73ef656e86ade4bc14be9a7938e679d4e39aefb8e4130",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/dialogue-distribution/index/": {
-      "label": "الفيديو السابع والأربعون · حوار حول الأنظمة الموزّعة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dialogue-distribution--index.mp4",
-      "poster": "/media/ostep/dialogue-distribution--index-poster.jpg",
-      "captions": "/media/ostep/dialogue-distribution--index.ar.vtt",
-      "duration": "1:59",
-      "bytes": 3073979,
-      "sha256": "6fc978d252acaca669d78c7b7b57db9e694126fed477407b58dbfe46f9cda4c1",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/file-dialogue/index/": {
-      "label": "الفيديو السادس والأربعون · حوار ختامي حول الاستمرارية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-dialogue--index.mp4",
-      "poster": "/media/ostep/file-dialogue--index-poster.jpg",
-      "captions": "/media/ostep/file-dialogue--index.ar.vtt",
-      "duration": "2:07",
-      "bytes": 3278623,
-      "sha256": "90a40f815afb0caf6ae109d2fe72a4fed09823a25633fa924f9237c04e3c6c5e",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/security-intro/index/": {
-      "label": "الفيديو الثالث والخمسون · مقدمة في الأمن",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-intro--index.mp4",
-      "poster": "/media/ostep/security-intro--index-poster.jpg",
-      "captions": "/media/ostep/security-intro--index.ar.vtt",
-      "duration": "3:02",
-      "bytes": 4563327,
-      "sha256": "edb8246bbe9405cd41cef6f879469e7e539f8847766b8f7f3eca0b0cfe4ff393",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/dialogue-security/index/": {
-      "label": "الفيديو الثاني والخمسون · حوار: الأمن",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dialogue-security--index.mp4",
-      "poster": "/media/ostep/dialogue-security--index-poster.jpg",
-      "captions": "/media/ostep/dialogue-security--index.ar.vtt",
-      "duration": "2:13",
-      "bytes": 3362637,
-      "sha256": "c3d1b00d74dc151d46e88df14e3e180ed741c93084f1099ecec9b40fca977fd3",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/threads-api/index/": {
-      "label": "الفيديو السابع والعشرون · استراحة: واجهة برمجة الخيوط",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-api--index.mp4",
-      "poster": "/media/ostep/threads-api--index-poster.jpg",
-      "captions": "/media/ostep/threads-api--index.ar.vtt",
-      "duration": "2:10",
-      "bytes": 3395805,
-      "sha256": "ee282c8c206071cad75dec10af2a08f83ca6cccf011f5c256e25ba98af025b00",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/threads-events/index/": {
-      "label": "الفيديو الثالث والثلاثون · التزامن القائم على الأحداث، متقدّم",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-events--index.mp4",
-      "poster": "/media/ostep/threads-events--index-poster.jpg",
-      "captions": "/media/ostep/threads-events--index.ar.vtt",
-      "duration": "2:18",
-      "bytes": 3461341,
-      "sha256": "3c1bcba8895228c7258c8759aeb70a88c2ebb5c0ab65e7daf23e13be385bcc34",
-      "added": "2026-12-14"
-    },
-    "/book/use-the-index-luke/sql-where-clause-obfuscation/index/": {
-      "label": "الشروط المُعتَّمة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-obfuscation.mp4",
-      "poster": "/media/use-the-index-luke/sql-where-clause-obfuscation-poster.jpg",
-      "duration": "1:45",
-      "bytes": 2601847,
-      "sha256": "4a29bb26f247d548042ce6ef528f5a2bd17d18a6d1ceb454150ab936796416c5",
-      "added": "2026-12-14"
-    },
-    "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index/": {
-      "label": "دمج الفهارس",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-index-merge-performance.mp4",
-      "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance-poster.jpg",
-      "duration": "2:07",
-      "bytes": 3178488,
-      "sha256": "8fb52f8050ddf143d31a718fa97a6b7d6c9d4b93dae943957c86cbf4f6c7201f",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/file-disks/index/": {
-      "label": "الفيديو السابع والثلاثون · محرّكات الأقراص الصلبة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-disks--index.mp4",
-      "poster": "/media/ostep/file-disks--index-poster.jpg",
-      "captions": "/media/ostep/file-disks--index.ar.vtt",
-      "duration": "2:21",
-      "bytes": 3543554,
-      "sha256": "845cf2be3b190ef8d13872cf673a957ec828b131dce577945d97684ebb07eb71",
-      "added": "2026-12-14"
-    },
-    "/book/use-the-index-luke/sql-where-clause-null/index/": {
-      "label": "NULL في قاعدة بيانات Oracle",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-null.mp4",
-      "poster": "/media/use-the-index-luke/sql-where-clause-null-poster.jpg",
-      "captions": "/media/use-the-index-luke/sql-where-clause-null.ar.vtt",
-      "duration": "1:59",
-      "bytes": 2998520,
-      "sha256": "d255f69d59ff9bb9923132ef7e90ddbf0cd88c6502971d643818f9229c5a5704",
-      "added": "2026-12-14"
-    },
-    "/book/use-the-index-luke/sql-where-clause-null-index/index/": {
-      "label": "فهرسة NULL",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-null-index.mp4",
-      "poster": "/media/use-the-index-luke/sql-where-clause-null-index-poster.jpg",
-      "captions": "/media/use-the-index-luke/sql-where-clause-null-index.ar.vtt",
-      "duration": "2:19",
-      "bytes": 3531518,
-      "sha256": "fb06744ebba779685d74352bef03630c67cbb9e5cd9db6d40bf06bef459d814d",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/file-raid/index/": {
-      "label": "الفيديو الثامن والثلاثون · المصفوفات المتكرّرة من الأقراص الرخيصة، RAID",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-raid--index.mp4",
-      "poster": "/media/ostep/file-raid--index-poster.jpg",
-      "captions": "/media/ostep/file-raid--index.ar.vtt",
-      "duration": "2:29",
-      "bytes": 3744799,
-      "sha256": "abe9113d6f4d4fc291ba677ebe0038cc88a2faf36721e04b19240acf194f8559",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/file-intro/index/": {
-      "label": "الفيديو التاسع والثلاثون · استراحة: الملفات والأدلّة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-intro--index.mp4",
-      "poster": "/media/ostep/file-intro--index-poster.jpg",
-      "captions": "/media/ostep/file-intro--index.ar.vtt",
-      "duration": "2:18",
-      "bytes": 3527268,
-      "sha256": "3aa9730d92cbb596f5036e7cd2cd80b49fa7ae26d82c971616bf2f8ebb501c35",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/file-implementation/index/": {
-      "label": "الفيديو الأربعون · تنفيذ نظم الملفات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-implementation--index.mp4",
-      "poster": "/media/ostep/file-implementation--index-poster.jpg",
-      "captions": "/media/ostep/file-implementation--index.ar.vtt",
-      "duration": "2:22",
-      "bytes": 3593308,
-      "sha256": "59c4e176e37bb117954eee549106f0fa300263d7c612faaae2b4453ced226301",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/file-ffs/index/": {
-      "label": "الفيديو الحادي والأربعون · المحلّية ونظام الملفات السريع",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-ffs--index.mp4",
-      "poster": "/media/ostep/file-ffs--index-poster.jpg",
-      "captions": "/media/ostep/file-ffs--index.ar.vtt",
-      "duration": "2:18",
-      "bytes": 3504226,
-      "sha256": "bcc16061030b1ca1aa99690ed4d2d7f2708f3d5476341110644a5bc424cb046e",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/file-ssd/index/": {
-      "label": "الفيديو الرابع والأربعون · أقراص الحالة الصلبة القائمة على الذاكرة الوميضية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-ssd--index.mp4",
-      "poster": "/media/ostep/file-ssd--index-poster.jpg",
-      "captions": "/media/ostep/file-ssd--index.ar.vtt",
-      "duration": "3:41",
-      "bytes": 5574555,
-      "sha256": "033030adef0759a3557ca37ea8d2b802e1b6fa0d5a00e0d9ed39286dcfc338e5",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/cpu-api/index/": {
-      "label": "الفيديو الخامس · استراحة: واجهة برمجة العمليات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-api--index.mp4",
-      "poster": "/media/ostep/cpu-api--index-poster.jpg",
-      "duration": "3:27",
-      "bytes": 4869780,
-      "sha256": "f1eb130633661fc5a83445fb00424babd314d5b66e7911a8432d2e4855ed04bd",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/file-devices/index/": {
-      "label": "الفيديو السادس والثلاثون · أجهزة الإدخال والإخراج",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-devices--index.mp4",
-      "poster": "/media/ostep/file-devices--index-poster.jpg",
-      "duration": "2:27",
-      "bytes": 3671934,
-      "sha256": "0c6864ca723118fd053fd49e1111becd678494455eedaf9bd651ee89ef7d526a",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/threads-sema/index/": {
-      "label": "الفيديو الحادي والثلاثون · الإشارات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-sema--index.mp4",
-      "poster": "/media/ostep/threads-sema--index-poster.jpg",
-      "duration": "2:28",
-      "bytes": 3712002,
-      "sha256": "9a1c9aff5237a8d24c40612c77201dab07d20558005cd8c231ad5f8b44122e17",
-      "added": "2026-12-14"
-    },
-    "/book/go-tour/basics/index/": {
-      "label": "الفيديو الثاني · الحزم",
-      "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--basics--index.mp4",
-      "poster": "/media/go-tour/basics--index-poster.jpg",
-      "duration": "2:45",
-      "bytes": 4554435,
-      "sha256": "c9555d39bcf24c4c8191f29ca19c6003053fc627e7fec43b7f23e7a32ccd2766",
-      "added": "2026-12-14"
-    },
-    "/book/mathematics-for-cs/ch15-cardinality-rules/sec-sequences-with-repetitions/": {
-      "label": "الفيديو الخامس عشر · المتتاليات مع التكرار",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--sec-sequences-with-repetitions.mp4",
-      "poster": "/media/mathematics-for-cs/ch15-cardinality-rules--sec-sequences-with-repetitions-poster.jpg",
-      "duration": "2:07",
-      "bytes": 3310027,
-      "sha256": "491192f8e9034a30c904362112a83a9ab680f97f97b33cb64bd214e576e87b1b",
-      "added": "2026-12-14"
-    },
-    "/book/use-the-index-luke/sql-testing-scalability/index/": {
-      "label": "الأداء وقابلية التوسع",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-testing-scalability.mp4",
-      "poster": "/media/use-the-index-luke/sql-testing-scalability-poster.jpg",
-      "duration": "1:44",
-      "bytes": 2629569,
-      "sha256": "4ff2fa537819fc4aa9214a0f73e51d17da90b9f78e328b256b2dc996f4cfa2e6",
-      "added": "2026-12-14"
-    },
-    "/book/use-the-index-luke/sql-where-clause-obfuscation-math/index/": {
-      "label": "الرياضيات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-obfuscation-math.mp4",
-      "poster": "/media/use-the-index-luke/sql-where-clause-obfuscation-math-poster.jpg",
-      "duration": "1:53",
-      "bytes": 2792648,
-      "sha256": "08b90ff458f85c64812fb32b02a15f01a1df3ad231662f2c21c3c8eaa6a14bec",
-      "added": "2026-12-14"
-    },
-    "/book/database-foundations/model-logisch-oefeningen/index/": {
-      "label": "الفيديو السابع عشر · نموذج البيانات المنطقي: تمارين",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-logisch-oefeningen--index.mp4",
-      "poster": "/media/database-foundations/model-logisch-oefeningen--index-poster.jpg",
-      "duration": "2:05",
-      "bytes": 3720588,
-      "sha256": "e1a59f0644cd2f15fd6d32f115f5e7351c48daa36c1b13f89e4208261cf27f74",
-      "added": "2026-12-14"
-    },
-    "/book/database-foundations/model-drawio/index/": {
-      "label": "الفيديو الثامن عشر · رسم النماذج باستخدام draw.io",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-drawio--index.mp4",
-      "poster": "/media/database-foundations/model-drawio--index-poster.jpg",
-      "duration": "1:43",
-      "bytes": 2726722,
-      "sha256": "c7a1fc6193f320e75e0f2aef8e28ad6c708e5d5401a515f56f5035f3586b013b",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/security-authentication/index/": {
-      "label": "الفيديو الرابع والخمسون · المصادقة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-authentication--index.mp4",
-      "poster": "/media/ostep/security-authentication--index-poster.jpg",
-      "duration": "2:50",
-      "bytes": 4244817,
-      "sha256": "b617461669c046e92a2cfbbbf91785ba96d47222503788ebbf1b374228fb2181",
-      "added": "2026-12-14",
-      "captions": "/media/ostep/security-authentication--index.ar.vtt"
-    },
-    "/book/devops-roadmap/foundations/module-02/": {
-      "label": "الفيديو الثالث · الأساسيات: جوهر DevOps",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-02.mp4",
-      "poster": "/media/devops-roadmap/foundations--module-02-poster.jpg",
-      "captions": "/media/devops-roadmap/foundations--module-02.ar.vtt",
-      "duration": "2:58",
-      "bytes": 4337067,
-      "sha256": "6c73eb71b141c75cfbc6602885f32779d34455747245b0d14c0fe43895956052",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/foundations/module-03/": {
-      "label": "الفيديو الرابع · الانطلاق: إرساء القاعدة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-03.mp4",
-      "poster": "/media/devops-roadmap/foundations--module-03-poster.jpg",
-      "captions": "/media/devops-roadmap/foundations--module-03.ar.vtt",
-      "duration": "2:21",
-      "bytes": 3467824,
-      "sha256": "99610e3156b4c896f14caf176079c5b8870f166bbd75e3df4504faf243863165",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/foundations/module-04/": {
-      "label": "الفيديو الخامس · التوسّع: بناء القشرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-04.mp4",
-      "poster": "/media/devops-roadmap/foundations--module-04-poster.jpg",
-      "captions": "/media/devops-roadmap/foundations--module-04.ar.vtt",
-      "duration": "2:21",
-      "bytes": 3462353,
-      "sha256": "d9f1745e16dfc881ef3433af2a5b02e92ef74de3498dd088c608c24781b20daa",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/foundations/module-05/": {
-      "label": "الفيديو السادس · التحوّل: إتمام البنية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-05.mp4",
-      "poster": "/media/devops-roadmap/foundations--module-05-poster.jpg",
-      "captions": "/media/devops-roadmap/foundations--module-05.ar.vtt",
-      "duration": "2:21",
-      "bytes": 3516557,
-      "sha256": "a5279238ec19af0ef372e70ce34a3bdb1b70e67533a646d4c61dd1f6b4566bf7",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/foundations/module-06/": {
-      "label": "الفيديو السابع · التحسين: واصل التحسّن",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-06.mp4",
-      "poster": "/media/devops-roadmap/foundations--module-06-poster.jpg",
-      "captions": "/media/devops-roadmap/foundations--module-06.ar.vtt",
-      "duration": "2:17",
-      "bytes": 3366474,
-      "sha256": "3030e0757f3e84f95af70543667d36e461ada47b08b5bd2b8ca0067e00a18bca",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/foundations/module-07/": {
-      "label": "الفيديو الثامن · مشروع التخرّج",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-07.mp4",
-      "poster": "/media/devops-roadmap/foundations--module-07-poster.jpg",
-      "captions": "/media/devops-roadmap/foundations--module-07.ar.vtt",
-      "duration": "1:19",
-      "bytes": 2020274,
-      "sha256": "816c3ca387ce857eee001d12ccea228c1158f5ee054451f46ea973e788bdac22",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/foundations/next-steps/": {
-      "label": "الفيديو التاسع · الخطوات التالية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--next-steps.mp4",
-      "poster": "/media/devops-roadmap/foundations--next-steps-poster.jpg",
-      "captions": "/media/devops-roadmap/foundations--next-steps.ar.vtt",
-      "duration": "1:16",
-      "bytes": 1958006,
-      "sha256": "57bd2ce0f65f653d70e2d889f813dfedbe1e5eff5825075f28e21e6cb0c2e89d",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/projects/hivebox/": {
-      "label": "الفيديو العاشر · مشروع HiveBox من البداية إلى النهاية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--hivebox.mp4",
-      "poster": "/media/devops-roadmap/projects--hivebox-poster.jpg",
-      "captions": "/media/devops-roadmap/projects--hivebox.ar.vtt",
-      "duration": "1:36",
-      "bytes": 2297815,
-      "sha256": "5deff0fcc3021d20a9585684931b057a53d28b1fb7ed502bd4821f0e714b6ae0",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/projects/container-best-practices/": {
-      "label": "الفيديو الحادي عشر · أفضل ممارسات حاويات Docker",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--container-best-practices.mp4",
-      "poster": "/media/devops-roadmap/projects--container-best-practices-poster.jpg",
-      "captions": "/media/devops-roadmap/projects--container-best-practices.ar.vtt",
-      "duration": "1:24",
-      "bytes": 2107597,
-      "sha256": "8b72d0202dd086ecd43702c89513bee57dd8325ba68d090effb833f6fa435a7c",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/projects/deployment-automation/": {
-      "label": "الفيديو الثاني عشر · أتمتة النشر بـ GitOps",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--deployment-automation.mp4",
-      "poster": "/media/devops-roadmap/projects--deployment-automation-poster.jpg",
-      "captions": "/media/devops-roadmap/projects--deployment-automation.ar.vtt",
-      "duration": "1:01",
-      "bytes": 1553391,
-      "sha256": "0d757340c443cdf9b32b48e31afdb57f81a074f918d6af2b81350f887dd7a384",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/projects/kubernetes-operator/": {
-      "label": "الفيديو الثالث عشر · تطوير مشغّل Kubernetes",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--kubernetes-operator.mp4",
-      "poster": "/media/devops-roadmap/projects--kubernetes-operator-poster.jpg",
-      "captions": "/media/devops-roadmap/projects--kubernetes-operator.ar.vtt",
-      "duration": "1:08",
-      "bytes": 1699051,
-      "sha256": "68923e22abc8ac2487b319f45a62696f90a4c61f7c660bda054334626dbd0a1e",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/projects/multi-environment-setup/": {
-      "label": "الفيديو الرابع عشر · إعداد متعدّد البيئات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--multi-environment-setup.mp4",
-      "poster": "/media/devops-roadmap/projects--multi-environment-setup-poster.jpg",
-      "captions": "/media/devops-roadmap/projects--multi-environment-setup.ar.vtt",
-      "duration": "1:10",
-      "bytes": 1702151,
-      "sha256": "7e42f69e4ae9f10d01bde46c7bf4f80b256ea4ad7bbf08cfc01961fabea41c91",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/projects/release-automation/": {
-      "label": "الفيديو الخامس عشر · أتمتة إصدار المخارج",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--release-automation.mp4",
-      "poster": "/media/devops-roadmap/projects--release-automation-poster.jpg",
-      "captions": "/media/devops-roadmap/projects--release-automation.ar.vtt",
-      "duration": "1:08",
-      "bytes": 1637252,
-      "sha256": "baedd6a86a15e501498780fd971a862a29af833f37d0ae340e0b29935bc28db1",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/interview/best-practices/": {
-      "label": "الفيديو السادس عشر · أفضل ممارسات المقابلات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--interview--best-practices.mp4",
-      "poster": "/media/devops-roadmap/interview--best-practices-poster.jpg",
-      "captions": "/media/devops-roadmap/interview--best-practices.ar.vtt",
-      "duration": "1:46",
-      "bytes": 2664553,
-      "sha256": "1a24c6cb2957c98073d46a2aa8d458ac0b651973b5960ecd6fc20c2380aa9b80",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/interview/common-questions/": {
-      "label": "الفيديو السابع عشر · أسئلة المقابلات الشائعة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--interview--common-questions.mp4",
-      "poster": "/media/devops-roadmap/interview--common-questions-poster.jpg",
-      "captions": "/media/devops-roadmap/interview--common-questions.ar.vtt",
-      "duration": "1:22",
-      "bytes": 2108572,
-      "sha256": "0f5ce4fac46ba4b0808d060a3fc100e63b5fa3d462b15e498326f74cdb941979",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/growth/devsecops/": {
-      "label": "الفيديو الثامن عشر · DevSecOps",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--devsecops.mp4",
-      "poster": "/media/devops-roadmap/growth--devsecops-poster.jpg",
-      "captions": "/media/devops-roadmap/growth--devsecops.ar.vtt",
-      "duration": "1:38",
-      "bytes": 2437287,
-      "sha256": "066ad45a94b1e7f0e4852787acc535aa43ada9177b5327e043a2f953270fbe05",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/growth/platform/": {
-      "label": "الفيديو التاسع عشر · هندسة المنصّات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--platform.mp4",
-      "poster": "/media/devops-roadmap/growth--platform-poster.jpg",
-      "captions": "/media/devops-roadmap/growth--platform.ar.vtt",
-      "duration": "1:08",
-      "bytes": 1664048,
-      "sha256": "65a82148b261f2b16dc9474f0b1472772ea10fc6275ca3a31755b9d66f0365d8",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/growth/cloud/": {
-      "label": "الفيديو العشرون · هندسة السحابة و FinOps",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--cloud.mp4",
-      "poster": "/media/devops-roadmap/growth--cloud-poster.jpg",
-      "captions": "/media/devops-roadmap/growth--cloud.ar.vtt",
-      "duration": "1:04",
-      "bytes": 1665096,
-      "sha256": "191306afe03bd8e5b39424bf89d3f0e6cd154805aa5cf679e4d9636f5a38b69c",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/general/faq/": {
-      "label": "",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--general--faq.mp4",
-      "poster": "/media/devops-roadmap/general--faq-poster.jpg",
-      "captions": "/media/devops-roadmap/general--faq.ar.vtt",
-      "duration": "2:01",
-      "bytes": 2928685,
-      "sha256": "51bdfedd85e68cf0a01946f2c52ab545a1f2abac5aac2a1a1ef4e43e9bed4ca5",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/getting-started/index/": {
-      "label": "الفيديو الحادي والعشرون · البدء",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--getting-started--index.mp4",
-      "poster": "/media/devops-roadmap/getting-started--index-poster.jpg",
-      "captions": "/media/devops-roadmap/getting-started--index.ar.vtt",
-      "duration": "1:32",
-      "bytes": 2317900,
-      "sha256": "a0b62b8c56f6efcc62979fea92a790d4a0f53735319ca2abb6de3eb19f441c28",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/security-distributed/index/": {
-      "label": "الفيديو السابع والخمسون · أمن الأنظمة الموزّعة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-distributed--index.mp4",
-      "poster": "/media/ostep/security-distributed--index-poster.jpg",
-      "duration": "2:52",
-      "bytes": 4375062,
-      "sha256": "b2f084834c1e1b2678ca1ab25d111359fbfcc52e18e51efd2b82562c02efa4d8",
-      "added": "2026-12-14",
-      "captions": "/media/ostep/security-distributed--index.ar.vtt"
-    },
-    "/book/use-the-index-luke/sql-join-hash-join-partial-objects/index/": {
-      "label": "الفيديو السابع والثلاثون · الربط بالتجزئة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-join-hash-join-partial-objects--index.mp4",
-      "poster": "/media/use-the-index-luke/sql-join-hash-join-partial-objects--index-poster.jpg",
-      "captions": "/media/use-the-index-luke/sql-join-hash-join-partial-objects--index.ar.vtt",
-      "duration": "3:00",
-      "bytes": 4288734,
-      "sha256": "e0a34fd699f7b1023efc11bb4a7a8cd3866a728746f0508667cf273e3f5a944b",
-      "added": "2026-12-14"
-    },
-    "/book/use-the-index-luke/sql-join-sort-merge-join/index/": {
-      "label": "الفيديو الثامن والثلاثون · دمج الترتيب",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-join-sort-merge-join--index.mp4",
-      "poster": "/media/use-the-index-luke/sql-join-sort-merge-join--index-poster.jpg",
-      "captions": "/media/use-the-index-luke/sql-join-sort-merge-join--index.ar.vtt",
-      "duration": "1:54",
-      "bytes": 2693193,
-      "sha256": "0d1d3a365e4ee599476ed0d973c48b91d7ae9cb505b7655fde838d7b2d1b7b9d",
-      "added": "2026-12-14"
-    },
-    "/book/use-the-index-luke/sql-where-clause-null-partial-index/index/": {
-      "label": "الفيديو الرابع والعشرون · محاكاة الفهارس الجزئية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-null-partial-index--index.mp4",
-      "poster": "/media/use-the-index-luke/sql-where-clause-null-partial-index--index-poster.jpg",
-      "captions": "/media/use-the-index-luke/sql-where-clause-null-partial-index--index.ar.vtt",
-      "duration": "2:13",
-      "bytes": 3365991,
-      "sha256": "cf0b17fac723058962a1c4bc2660a6a70a5be2f655f245aed4b3f4dfaac2b8cd",
-      "added": "2026-12-14"
     }
   }
 }
