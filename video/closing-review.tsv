@@ -10,3 +10,19 @@ page	spec	closing card	destination page title	finding
 /book/mit-6100l/lecture-07/index/	lecture-07.json	الدوال ككائنات / Functions as objects	Functions as Objects (المحاضرة 8: الدوال ككائنات)	clear. The destination page's own Latin title carries no lecture number.
 /book/mit-6100l/lecture-08/index/	lecture-08.json	لامبدا والقوائم / Lambda, tuples, and lists	Lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم)	MISMATCH, both lines: Latin 'Lambda, tuples, and lists' against a page whose Latin title is only 'Lists'; Arabic لامبدا against the page's Lambda. The card names more than the page does.
 /book/mit-6100l/lecture-09/index/	lecture-09.json	القوائم وقابلية التغيير / Lists and mutability	Mutability (المحاضرة 10: القوائم وقابلية التغيير)	MISMATCH, Latin line only: 'Lists and mutability' against a page titled 'Mutability'. The Arabic line matches the page's Arabic name.
+
+# batch 3: database-foundations, 13 specs. Read against each destination page's own title.
+page	spec	closing card	destination page title	finding
+/book/database-foundations/model-drawio/index/	model-drawio.json	أتممت الكتاب / You finished the book		spec only: no mp4 on the archive and no map row, so the page renders nothing. LEAD: the card says أتممت الكتاب and no scene says اتممت.
+/book/database-foundations/model-fysiek/index/	model-fysiek.json	عميل DBSchema / The DBSchema client	DBSchema PostgreSQL client (عميل DBSchema لـ PostgreSQL)	spec only: no mp4, no row. LEAD: the card says عميل DBSchema and no scene says dbschema.
+/book/database-foundations/model-logisch-oefeningen/index/	model-logisch-oefeningen.json	النموذج المادي / The physical model	Physical data model (نموذج البيانات الفيزيائي)	MISMATCH, Arabic line: the card reads النموذج المادي against a page titled نموذج البيانات الفيزيائي; مادي appears nowhere on that page.
+/book/database-foundations/model-logisch/index/	model-logisch.json	خمسة تمارين / Exercises	Logical data model: exercises (نموذج البيانات المنطقي: تمارين)	MISMATCH, Arabic line: the card reads خمسة تمارين against a page titled نموذج البيانات المنطقي: تمارين; خمس appears nowhere on that page.
+/book/database-foundations/model-vraag-naar-data/index/	model-vraag-naar-data.json	النموذج المفاهيمي / Conceptual data model	Conceptual data model (نموذج البيانات المفاهيمي)	clear.
+/book/database-foundations/sql-pgadmin/index/	pgadmin.json	مقدمة في SQL / Intro SQL	Intro SQL (مقدمة إلى SQL)	card clear. The spec id database-foundations/pgadmin names no page; its provenance.page is sql-pgadmin, which is the row it serves.
+/book/database-foundations/sql-dbschema/index/	sql-dbschema.json	الصلاحيات / Privileges	Allocation of PRIVILEGES (منح الصلاحيات)	spec only: no mp4, no row.
+/book/database-foundations/sql-intro/index/	sql-intro.json	من السؤال إلى البيانات / From question to data	From question to data (من السؤال إلى البيانات)	clear.
+/book/database-foundations/sql-kookclub/index/	sql-kookclub.json	رسم النماذج / Drawing the models	Draw models with draw.io (رسم النماذج باستخدام draw.io)	spec only: no mp4, no row.
+/book/database-foundations/sql-outerjoin/index/	sql-outerjoin.json	تمارين SQL على قاعدة بيانات نادي التنس / SQL exercises on the tennis club database	SQL Exercises on tennis club database (تمارين SQL على قاعدة بيانات نادي التنس)	card clear. LEAD: the card says تمارين SQL على قاعدة بيانات نادي التنس and no scene says sql.
+/book/database-foundations/sql-privileges/index/	sql-privileges.json	الاستعلامات الفرعية / Subqueries	Subqueries (الاستعلامات الفرعية)	spec only: no mp4, no row.
+/book/database-foundations/sql-subquery/index/	sql-subquery.json	نادي الطبخ / The cooking club	Exercises SQL on database for a cooking club (تمارين SQL على قاعدة بيانات نادٍ للطبخ)	spec only: no mp4, no row. LEAD: the card says نادي الطبخ and no scene says طبخ.
+/book/database-foundations/sql-tennis/index/	sql-tennis.json	النموذج المنطقي للبيانات / The logical data model	Logical data model (نموذج البيانات المنطقي)	clear.
