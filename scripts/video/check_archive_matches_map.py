@@ -1,0 +1,180 @@
+#!/usr/bin/env python3
+"""Compare what the archive serves for every row against what the map records.
+
+Every other check in this repository reads the tree or a delivered file. None of
+them looks at the bytes a reader actually downloads. On 14 Dec a rebuilt
+use-the-index-luke clip was byte-identical to the delivered one while the archive
+kept serving an older build under the same name, and every gate was green.
+
+For each row in src/lib/video-map.json this asks the archive's own metadata for
+that file's recorded size, sha1, md5 and duration, and compares them against the
+size and duration the row records. Three classes come out:
+
+  differ    the archive's size or duration disagrees with the row
+  missing   the item exists but has no record of that file
+  no item   the row's identifier is not an archive item at all
+
+The map records sha256 and the archive records sha1/md5, so a hash comparison
+needs the bytes themselves; this check compares size and duration, which is what
+catches a different build under the same name.
+
+Report only. Usage: python3 scripts/video/check_archive_matches_map.py [--rows]
+"""
+import argparse
+import collections
+import json
+import os
+import sys
+import urllib.request
+
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+VIDEO_MAP = os.path.join(REPO, "src", "lib", "video-map.json")
+CACHE = "/tmp/ia-metadata-cache.json"
+
+
+def metadata(identifier, cache):
+    if identifier in cache:
+        return cache[identifier]
+    url = "https://archive.org/metadata/%s" % identifier
+    try:
+        with urllib.request.urlopen(url, timeout=60) as fh:
+            data = json.load(fh)
+    except Exception:
+        data = None
+    cache[identifier] = data
+    return data
+
+
+def files_by_name(data):
+    out = {}
+    for f in (data or {}).get("files", []):
+        if f.get("name", "").endswith(".mp4"):
+            out[f["name"]] = f
+    return out
+
+
+def seconds(text):
+    """"3:11" -> 191, "1:02:03" -> 3723, "191.15" -> 191.15, None when unreadable."""
+    if text is None:
+        return None
+    text = str(text).strip()
+    try:
+        if ":" in text:
+            total = 0.0
+            for part in text.split(":"):
+                total = total * 60 + float(part)
+            return total
+        return float(text)
+    except ValueError:
+        return None
+
+
+GITHUB_RELEASES = "https://api.github.com/repos/zeyadsleem/arabic-cs-library/releases?per_page=20"
+
+
+def release_assets():
+    """{asset name: asset} across the repository's releases, or {} if unavailable."""
+    try:
+        with urllib.request.urlopen(GITHUB_RELEASES, timeout=60) as fh:
+            data = json.load(fh)
+    except Exception:
+        return {}
+    out = {}
+    for release in data if isinstance(data, list) else []:
+        for asset in release.get("assets") or []:
+            out[asset.get("name")] = asset
+    return out
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--rows", action="store_true", help="print one line per row that disagrees")
+    args = ap.parse_args(argv)
+
+    rows = json.load(open(VIDEO_MAP, encoding="utf-8"))["videos"]
+    cache = {}
+    if os.path.exists(CACHE):
+        try:
+            cache = json.load(open(CACHE, encoding="utf-8"))
+        except ValueError:
+            cache = {}
+
+    counts = collections.Counter()
+    differ, missing, no_item = [], [], []
+    gh = {}
+    for page, row in sorted(rows.items()):
+        src = (row.get("src") or "").strip()
+        if "github.com" in src and "/releases/download/" in src:
+            # A row served from a release asset is a row the archive check cannot
+            # see, and it is exactly the class that hid a stale build all morning:
+            # the release publishes a sha256 digest per asset, so compare that.
+            if not gh:
+                gh = release_assets()
+            name = src.rsplit("/", 1)[-1]
+            asset = gh.get(name)
+            if not asset:
+                no_item.append((page, src, "no such release asset"))
+                continue
+            want = str(row.get("sha256") or "")
+            digest = (asset.get("digest") or "").replace("sha256:", "")
+            if int(asset.get("size") or 0) != int(row.get("bytes") or 0) or digest != want:
+                differ.append((page, "github", name,
+                               ["size: map %s, asset %s" % (row.get("bytes"), asset.get("size")),
+                                "sha256: map %s, asset %s" % (want[:12], digest[:12])],
+                               digest, None))
+            else:
+                counts["agree"] += 1
+            continue
+        if "/download/" not in src:
+            no_item.append((page, src, "no archive download URL"))
+            continue
+        tail = src.split("/download/", 1)[1]
+        parts = tail.split("/")
+        identifier = parts[0]
+        name = parts[-1]
+        data = metadata(identifier, cache)
+        if data is None or "files" not in data:
+            no_item.append((page, src, "the archive has no such item"))
+            continue
+        found = files_by_name(data).get(name)
+        if not found:
+            missing.append((page, identifier, name))
+            continue
+        size = int(found.get("size") or 0)
+        want = int(row.get("bytes") or 0)
+        dur = seconds(found.get("length"))
+        row_dur = seconds(row.get("duration"))
+        bad = []
+        if want and size != want:
+            bad.append("size: map %d, archive %d" % (want, size))
+        if dur is not None and row_dur is not None and abs(dur - row_dur) > 1.5:
+            bad.append("duration: map %ss, archive %.2fs" % (row_dur, dur))
+        if bad:
+            differ.append((page, identifier, name, bad, found.get("sha1"), found.get("md5")))
+        else:
+            counts["agree"] += 1
+    counts["differ"] = len(differ)
+    counts["missing"] = len(missing)
+    counts["no item"] = len(no_item)
+
+    for page, ident, name, bad, sha1, md5 in differ:
+        print("%s\n  - %s/%s: %s" % (page, ident, name, "; ".join(bad)))
+    print()
+    print("check_archive_matches_map: %d row(s) checked, %d agree, %d differ, "
+          "%d have no record on the archive, %d point at no archive item."
+          % (sum(counts.values()), counts["agree"], counts["differ"],
+             counts["missing"], counts["no item"]))
+    if args.rows:
+        for page, ident, name in missing:
+            print("MISSING %s -> %s/%s" % (page, ident, name))
+        for page, src, why in no_item:
+            print("NO ITEM %s -> %r (%s)" % (page, src, why))
+    try:
+        json.dump(cache, open(CACHE, "w", encoding="utf-8"))
+    except OSError:
+        pass
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
