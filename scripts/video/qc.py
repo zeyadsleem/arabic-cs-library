@@ -757,6 +757,14 @@ def gate_closing_number(spec, page_titles):
     exists, so it is cheap and exact. Numbers are read from the byline and the
     title line, in either script, with the Arabic decimal separator folded to a
     dot. A card with no number in it is not judged here.
+
+    A number on a card is not one thing. It can be an ordinal, a total ("lesson 3
+    of 38"), a version ("v5"), or part of a title, and a reporter that takes any
+    digit reports the wrong ones. That cost a whole report bucket once: nine cards
+    looked ungrounded and every one of them was the reporter reading a total, a
+    version or a contents position instead of the ordinal. So a reporter built on
+    this must name which field a digit came from, and whoever reads a finding must
+    be able to see whether the card prints an ordinal at all.
     """
     problems = []
     for scene in spec.get("scenes") or []:
