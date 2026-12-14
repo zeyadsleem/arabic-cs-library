@@ -51,6 +51,12 @@ const SEPARATORS = /[·:،]/;
  *  matches an Arabic letter run and the class silently never fires. */
 const CHROME = /^(الفيديو|الفصل|الوحدة|الجزء|الدرس|المحاضرة|فيديو الفصل)(?:\s+(.+))?$/;
 
+
+/** Whether a card opens on a running ordinal, which is what makes it a video's name. */
+function text_opened_on_ordinal(byline) {
+  return CHROME.test(String(byline || '').trim());
+}
+
 /**
  * What a closing card is naming, decided from its own text alone.
  *
@@ -161,6 +167,7 @@ const pageFindings = [];
 const third = [];
 let compared = 0;
 let matched = 0;
+const shapes = { video: { match: 0, bad: 0 }, page: { match: 0, bad: 0 } };
 let unlabelled = 0;
 
 for (const spec of specs) {
@@ -184,9 +191,13 @@ for (const spec of specs) {
     const pageHeading = heading(key);
     const where = { spec: spec.id, scene: scene.id || '?', key, byline, label, heading: pageHeading };
     const verdict = classifyCard(byline, label, pageHeading);
-    if (verdict.kind === 'match') matched += 1;
-    else if (verdict.kind === 'video') videoFindings.push({ ...where, why: verdict.why });
-    else if (verdict.kind === 'page') pageFindings.push({ ...where, why: verdict.why });
+    if (verdict.kind === 'match') {
+      matched += 1;
+      const shape = text_opened_on_ordinal(byline) ? 'video' : 'page';
+      shapes[shape].match += 1;
+    }
+    else if (verdict.kind === 'video') { shapes.video.bad += 1; videoFindings.push({ ...where, why: verdict.why }); }
+    else if (verdict.kind === 'page') { shapes.page.bad += 1; pageFindings.push({ ...where, why: verdict.why }); }
     else third.push({ ...where, why: 'matches neither shape' });
   }
 }
@@ -209,6 +220,8 @@ console.log(`labels: ${compared} closing card(s) read; ${matched} name their des
 console.log(`  ${videoFindings.length} - cards naming a video, judged against the row's label`);
 console.log(`  ${pageFindings.length} - cards naming a page, judged against the page's own title`);
 console.log(`  ${third.length} - cards matching neither shape, for a person to read`);
+console.log(`  of the video-shaped cards: ${shapes.video.match} name their video correctly, ${shapes.video.bad} do not`);
+console.log(`  of the page-shaped cards: ${shapes.page.match} name their page correctly, ${shapes.page.bad} do not`);
 if (unlabelled) console.log(`  (${unlabelled} more cards point at a page whose row carries no label, so nothing can be compared)`);
 
 const dump = (title, list) => {
