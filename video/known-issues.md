@@ -476,3 +476,10 @@ line because it is the takeaway ending ruled deliberate. Its five siblings from 
 carry the credit and the book's page carries the source, so the marker's absence there is
 structural rather than unfinished. Ruled three times by main, the third and last at 06:27 on
 14 Dec. Do not count it as outstanding licence work.
+## A number may ride with a name only where the destination's label shows that number
+
+pgexercises' closing card says الفصل الثالث and the page it points at prints الفيديو الثالث, so
+the three is corroborated by the page and stays. The four cards in the section above pointed at
+pages whose contents print 01 while the cards said two, three and one, so those numbers had
+nothing behind them and went. The test is the destination's own label, not the card's internal
+consistency: a card can be consistent with itself and still name a number the page contradicts.

@@ -1980,9 +1980,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--beazley--index.mp4",
       "poster": "/media/select-star-sql/beazley--index-poster.jpg",
       "captions": "/media/select-star-sql/beazley--index.ar.vtt",
-      "duration": "3:26",
-      "bytes": 7296692,
-      "sha256": "5f250b5d4f3ebcbc81aecc250dd511cd7af31034283c4022675785b6c537b5cc",
+      "duration": "3:17",
+      "bytes": 4615267,
+      "sha256": "55158bd60cd29994bb1fa7448f37ce192cd83949a866debed92765e66b867eef",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/frontmatter/index/": {
@@ -1990,9 +1990,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--frontmatter--index.mp4",
       "poster": "/media/select-star-sql/frontmatter--index-poster.jpg",
       "captions": "/media/select-star-sql/frontmatter--index.ar.vtt",
-      "duration": "3:05",
-      "bytes": 4463327,
-      "sha256": "dc130cc651ddb5d6e26210f66bc964e2cffc50aaff80d7234c73672187241d13",
+      "duration": "2:44",
+      "bytes": 4048760,
+      "sha256": "1211f14825e100625eb4c3037b32d245b0de936e5a987cf2278ec76467d6b1a4",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/hiatuses/index/": {
