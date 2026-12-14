@@ -1,0 +1,87 @@
+{
+  "id": "hono/middleware-builtin--ip-restriction",
+  "book": "hono",
+  "title": "IP Restriction Middleware (وسيط تقييد IP)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · IP Restriction (فصلًا فصلًا · تقييد IP)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "القواعد",
+      "kicker_en": "The rules",
+      "title": "منع وسماح",
+      "title_en": "Deny and allow",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "قواعد المنع في denyList",
+        "وقواعد السماح في allowList",
+        "مثال: السماح من المحلي فقط"
+      ],
+      "id": "hono-hip-p01",
+      "reveal_at": 6.7,
+      "narration": "هذا الوسيط يحدّ الوصول إلى الموارد بحسب عنوان IP الخاص بالمستخدم. تحدّد ما تمنعه في قائمة المنع، وما تسمح به في قائمة السماح، كأن تسمح من المحلي فقط.",
+      "duration": 15.5
+    },
+    {
+      "template": "section",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "تمرير المعلومات",
+      "title_en": "Pass the connection info",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد ipRestriction",
+        "ومرّر دالة معلومات الاتصال",
+        "ثم حدّد القائمتين"
+      ],
+      "id": "hono-hip-p02",
+      "reveal_at": "auto",
+      "narration": "تستورد الوسيط، وتمرّر دالة معلومات الاتصال، ثم تحدّد القائمتين.",
+      "duration": 7.7
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "عارض JSX",
+      "title_en": "JSX Renderer",
+      "title_px": 96,
+      "byline": "الصفحة التالية · عارض JSX",
+      "url": "/book/hono/middleware-builtin/jsx-renderer/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) — الترجمة العربية",
+      "id": "hono-hip-p03",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى عارض JSX.",
+      "duration": 6.31
+    }
+  ],
+  "provenance": {
+    "page": "content/hono/middleware-builtin--ip-restriction.md",
+    "narration_source": "Taken from the delivered .vtt (static/media/hono/middleware-builtin--ip-restriction.ar.vtt): each scene's narration is the cues that fall inside that scene",
+    "durations_source": "measured from the delivered mp4 in archive.org item arabic-cs-library-videos-2 (hono--middleware-builtin--ip-restriction.mp4, 765237 bytes, 29.510 s): scene boundaries read off the file's own cuts",
+    "observed_card_text": "Three cards: two section cards and a closing card. The running head prints 'Chapter by chapter · IP Restriction (فصلًا فصلًا · تقييد IP)' on the left and 'Hono Documentation (التوثيق الكامل)' on the right. p01 prints 'The rules (القواعد)' over the English line 'Deny and allow' at the left margin, the title 'منع وسماح' and three lines: قواعد المنع في denyList · وقواعد السماح في allowList · مثال: السماح من المحلي فقط. p02 prints 'Usage (الاستخدام)' over 'Pass the connection info' and 'تمرير المعلومات' with three lines: استورد ipRestriction · ومرّر دالة معلومات الاتصال · ثم حدّد القائمتين. p03 closes on 'Next (التالي)' with the English line 'JSX Renderer' above the Arabic title 'عارض JSX', the byline 'الصفحة التالية · عارض JSX', the url /book/hono/middleware-builtin/jsx-renderer/ and the note 'Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) — الترجمة العربية'. The closing card is not latin_title_only: it carries both an English line and an Arabic title.",
+    "card_means": {
+      "p01_section": 1.05,
+      "p02_section": 1.05,
+      "p03_closing": 1.23
+    }
+  },
+  "version": 1
+}
