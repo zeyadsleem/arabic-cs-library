@@ -2562,6 +2562,46 @@
       "bytes": 3744799,
       "sha256": "abe9113d6f4d4fc291ba677ebe0038cc88a2faf36721e04b19240acf194f8559",
       "added": "2026-12-14"
+    },
+    "/book/ostep/file-intro/index/": {
+      "label": "الفيديو التاسع والثلاثون · استراحة: الملفات والأدلّة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-intro--index.mp4",
+      "poster": "/media/ostep/file-intro--index-poster.jpg",
+      "captions": "/media/ostep/file-intro--index.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3527268,
+      "sha256": "3aa9730d92cbb596f5036e7cd2cd80b49fa7ae26d82c971616bf2f8ebb501c35",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-implementation/index/": {
+      "label": "الفيديو الأربعون · تنفيذ نظم الملفات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-implementation--index.mp4",
+      "poster": "/media/ostep/file-implementation--index-poster.jpg",
+      "captions": "/media/ostep/file-implementation--index.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3593308,
+      "sha256": "59c4e176e37bb117954eee549106f0fa300263d7c612faaae2b4453ced226301",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-ffs/index/": {
+      "label": "الفيديو الحادي والأربعون · المحلّية ونظام الملفات السريع",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-ffs--index.mp4",
+      "poster": "/media/ostep/file-ffs--index-poster.jpg",
+      "captions": "/media/ostep/file-ffs--index.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3504226,
+      "sha256": "bcc16061030b1ca1aa99690ed4d2d7f2708f3d5476341110644a5bc424cb046e",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-ssd/index/": {
+      "label": "الفيديو الرابع والأربعون · أقراص الحالة الصلبة القائمة على الذاكرة الوميضية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-ssd--index.mp4",
+      "poster": "/media/ostep/file-ssd--index-poster.jpg",
+      "captions": "/media/ostep/file-ssd--index.ar.vtt",
+      "duration": "3:41",
+      "bytes": 5574555,
+      "sha256": "033030adef0759a3557ca37ea8d2b802e1b6fa0d5a00e0d9ed39286dcfc338e5",
+      "added": "2026-12-14"
     }
   }
 }

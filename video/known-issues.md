@@ -510,3 +510,13 @@ invented for a page that is not a video in the sequence.
 
 Read the numbering from the book before wiring either. If the book ever prints a
 number for these pages, the label takes it and the row is a one-line change.
+## A book-level video is not a map row
+
+The SICP overview is wired through `content/library.json` (`book.video`), not through
+`src/lib/video-map.json`, and the landing page has rendered it from there all along.
+`scripts/check-video.mjs` says so in a comment; nothing else does, so on 14 Dec I read
+`sicp--overview.mp4` as an unmatched clip, wrote a `/book/sicp/` row, and taught the landing
+template to render a book-root row before discovering the card was already on the page. Both
+changes were reverted: a map row for a book root duplicates `book.video` and trips
+`check_rows_have_specs.py`, which resolves every row through the section manifest.
+Before wiring a clip to a book root, check `content/library.json` first.
