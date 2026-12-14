@@ -1553,32 +1553,32 @@
     },
     "/book/missing-semester/beyond-code/index/": {
       "label": "الفيديو الثامن · ما وراء الشيفرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--beyond-code--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--beyond-code--index-v3.mp4",
       "poster": "/media/missing-semester/beyond-code--index-poster.jpg",
       "captions": "/media/missing-semester/beyond-code--index.ar.vtt",
       "duration": "3:04",
-      "bytes": 5056520,
-      "sha256": "00b390461d47eb34dd8b9af06025b43e159a087351ac558e0b8c62b5a2b3d390",
+      "bytes": 5082496,
+      "sha256": "5c0cc1f8984ac2347c5426057d49c7e0f8e5930cbb6f988c7458cbb12ccefc98",
       "added": "2026-12-12"
     },
     "/book/missing-semester/code-quality/index/": {
       "label": "الفيديو التاسع · جودة الشيفرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--code-quality--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--code-quality--index-v2.mp4",
       "poster": "/media/missing-semester/code-quality--index-poster.jpg",
       "captions": "/media/missing-semester/code-quality--index.ar.vtt",
       "duration": "3:03",
-      "bytes": 5166816,
-      "sha256": "c69378b33511fbf909c9e1f91fa87b2b989d85a35119690c29d88d74fcb4780e",
+      "bytes": 5193835,
+      "sha256": "5db9e5c42090debb5020b8bb3dad18c0a8b1d9a1bd1ce6fb9bef0fa520e5f99e",
       "added": "2026-12-12"
     },
     "/book/missing-semester/command-line-environment/index/": {
       "label": "الفيديو الثاني · بيئة سطر الأوامر",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--command-line-environment--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--command-line-environment--index-v2.mp4",
       "poster": "/media/missing-semester/command-line-environment--index-poster.jpg",
       "captions": "/media/missing-semester/command-line-environment--index.ar.vtt",
       "duration": "3:02",
-      "bytes": 5558342,
-      "sha256": "997ba96c0094270f0535c6d1146e7c7174704da8037ed7c5f8fce9353aeb705d",
+      "bytes": 5596356,
+      "sha256": "336563890600c5c21fef7a7b22ea35abb1dad79beca42dbfb231a1d094b0bd19",
       "added": "2026-12-12"
     },
     "/book/missing-semester/course-shell/index/": {
@@ -1593,22 +1593,22 @@
     },
     "/book/missing-semester/data-wrangling/index/": {
       "label": "الفيديو العاشر · معالجة وصقل البيانات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--data-wrangling--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--data-wrangling--index-v2.mp4",
       "poster": "/media/missing-semester/data-wrangling--index-poster.jpg",
       "captions": "/media/missing-semester/data-wrangling--index.ar.vtt",
       "duration": "3:40",
-      "bytes": 5693557,
-      "sha256": "a2f9b465723d470ca04f249cc96e0c25827cdef3eedc22b779f99e6c459f1595",
+      "bytes": 5721040,
+      "sha256": "09b749b490c889d6e85897c90ae8984d9dda11cf6e2189508ea8d796c3e6e9ec",
       "added": "2026-12-12"
     },
     "/book/missing-semester/debugging-profiling/index/": {
       "label": "الفيديو الرابع · تصفّي الأخطاء والقياس",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--debugging-profiling--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--debugging-profiling--index-v2.mp4",
       "poster": "/media/missing-semester/debugging-profiling--index-poster.jpg",
       "captions": "/media/missing-semester/debugging-profiling--index.ar.vtt",
       "duration": "2:50",
-      "bytes": 4806921,
-      "sha256": "8d6b96268c8accc9439ee964c2cc37f6451ee3d9d0af51858863e3ff777dabd4",
+      "bytes": 4843415,
+      "sha256": "b29e6aed86ae93bd56ef792b15cd83db289878f55a6d23582b65002e9db611fa",
       "added": "2026-12-12"
     },
     "/book/missing-semester/development-environment/index/": {
@@ -1653,12 +1653,12 @@
     },
     "/book/missing-semester/shipping-code/index/": {
       "label": "الفيديو السادس · تغليف الشيفرة ونشرها",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--shipping-code--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--shipping-code--index-v2.mp4",
       "poster": "/media/missing-semester/shipping-code--index-poster.jpg",
       "captions": "/media/missing-semester/shipping-code--index.ar.vtt",
-      "duration": "2:49",
-      "bytes": 5175959,
-      "sha256": "acb2478fcf78e0d3ff6e5f6407d85a7ba0d53fffeab8e8b744ceff94c07efda6",
+      "duration": "2:50",
+      "bytes": 5201490,
+      "sha256": "86bf622edce6f907375b4ec4734749bf606e3568b0f6179632e6e22c0b468394",
       "added": "2026-12-12"
     },
     "/book/missing-semester/version-control/index/": {
