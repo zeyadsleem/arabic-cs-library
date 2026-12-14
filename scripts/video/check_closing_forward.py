@@ -1,0 +1,197 @@
+#!/usr/bin/env python3
+"""Report any closing card that points backward through its own book.
+
+A closing card names the page a reader goes to next. "Next" is not a matter of
+taste: the chapter index lists its sections in reading order, and the book lists
+its chapters in reading order. A card that points to a page the reader has
+already passed is a card that sends them backwards, and the video's ending is
+wrong. Both pages are real pages with real titles, so the title check passes it:
+this is the only check that looks at direction rather than wording.
+
+The order is read from the chapter index's own contents list, in the order the
+links appear. The spec's own page comes from its provenance.page. Spec file
+names are opaque here on purpose: in mathematics ch15 the part numbers in the
+file names do not follow the reading order, so a check that inferred a part from
+a name would be wrong in exactly the book that produced this defect.
+
+Usage: python3 scripts/video/check_closing_forward.py [--strict]
+Report only, exit 0, unless --strict is given.
+"""
+import argparse
+import glob
+import json
+import os
+import re
+import sys
+
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+SPECS = os.path.join(REPO, "video", "specs")
+MANIFEST = os.path.join(REPO, "src", "lib", "generated", "manifest.json")
+
+LINK = re.compile(r"\]\(/book/([^/)]+)/([^/)]+)/([^/)]+)/?\)")
+ROUTE = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/?$")
+PAGE = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)--([^/]+)\.md$")
+# content-src books keep one file per page with no chapter separator; the page's
+# own route is then the chapter and its slug is the chapter index.
+PAGE_FLAT = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)\.md$")
+
+
+def page_parts(spec):
+    page = ((spec.get("provenance") or {}).get("page") or "").strip()
+    if not page:
+        return None
+    m = PAGE.match(page)
+    if m:
+        return m.group(1), m.group(2), m.group(3)
+    m = PAGE_FLAT.match(page)
+    if m:
+        return m.group(1), m.group(2), "index"
+    return None
+
+
+def chapter_order_from_index(book, chapter):
+    """Section slugs in the order the chapter index links them."""
+    path = os.path.join(REPO, "content", book, "%s--index.md" % chapter)
+    if not os.path.exists(path):
+        for root in ("content-src",):
+            alt = os.path.join(REPO, root, book, "%s--index.md" % chapter)
+            if os.path.exists(alt):
+                path = alt
+                break
+        else:
+            return None
+    text = open(path, encoding="utf-8").read()
+    seen = []
+    for m in LINK.finditer(text):
+        b, c, slug = m.group(1), m.group(2), m.group(3)
+        if b == book and c == chapter and slug not in seen:
+            seen.append(slug)
+    if seen:
+        return seen
+    # Some books' chapter indexes carry no list of their sections at all. The
+    # manifest's section order is generated from those same pages, so it is the
+    # same order the site renders, and it is the only order such a chapter has.
+    return chapter_orders(book)[1].get(chapter) or []
+
+
+def chapter_orders(book):
+    """(order of chapter keys, {chapter: [section slugs]}) from the manifest."""
+    manifest = json.load(open(MANIFEST, encoding="utf-8"))
+    for b in manifest.get("books", []):
+        if b.get("id") != book:
+            continue
+        keys = [c.get("key") for c in b.get("chapters", [])]
+        sections = {c.get("key"): [s.get("slug") for s in c.get("sections", [])]
+                    for c in b.get("chapters", [])}
+        return keys, sections
+    return [], {}
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--strict", action="store_true")
+    args = ap.parse_args(argv)
+
+    files = sorted(glob.glob(os.path.join(SPECS, "**", "*.json"), recursive=True))
+    backward = []
+    no_url = []
+    no_page = []
+    unlisted = []
+    cross_book = []
+    checked = 0
+    cache = {}
+
+    for path in files:
+        try:
+            spec = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        rel = os.path.relpath(path, REPO)
+        cards = [s for s in spec.get("scenes", []) if s.get("template") == "closing"]
+        if not cards:
+            continue
+        card = cards[0]
+        dest = card.get("url") or ""
+        dm = ROUTE.match(dest)
+        if not dm:
+            no_url.append((rel, card.get("id", "?"), dest))
+            continue
+        db, dc, ds = dm.group(1), dm.group(2), dm.group(3)
+
+        parts = page_parts(spec)
+        if not parts:
+            no_page.append(rel)
+            continue
+        book, chapter, slug = parts
+        if (book, chapter) not in cache:
+            order = chapter_order_from_index(book, chapter)
+            if order is None:
+                order = chapter_orders(book)[1].get(chapter)
+            cache[(book, chapter)] = order
+        order = cache[(book, chapter)]
+
+        if db != book:
+            cross_book.append((rel, card.get("id", "?"), "%s/%s/%s" % (db, dc, ds)))
+            continue
+        checked += 1
+
+        if order is None:
+            unlisted.append((rel, "%s/%s" % (book, chapter), "no chapter index to read an order from"))
+            continue
+        here = -1 if slug == "index" else (order.index(slug) if slug in order else None)
+        if here is None:
+            unlisted.append((rel, "%s/%s/%s" % (book, chapter, slug),
+                             "the page is not listed in its own chapter index"))
+            continue
+
+        if dc == chapter:
+            if ds == "index":
+                backward.append((rel, card.get("id", "?"),
+                                 "points at its own chapter's index (%s)" % dest))
+                continue
+            there = order.index(ds) if ds in order else None
+            if there is None:
+                unlisted.append((rel, dest, "the destination is not listed in the chapter index"))
+                continue
+            if there <= here:
+                backward.append((rel, card.get("id", "?"),
+                                 "closes %s/%s (position %d of %d) onto %s (position %d)"
+                                 % (chapter, slug, here + 1, len(order), ds, there + 1)))
+            continue
+
+        keys = chapter_orders(book)[0]
+        if chapter not in keys or dc not in keys:
+            unlisted.append((rel, dest, "chapter not in the book's chapter order"))
+            continue
+        if keys.index(dc) <= keys.index(chapter):
+            backward.append((rel, card.get("id", "?"),
+                             "closes %s onto the earlier chapter %s (%s)" % (chapter, dc, dest)))
+
+    for rel, sid, why in backward:
+        print("%s\n  - %s: %s" % (rel, sid, why))
+    print()
+    print("check_closing_forward: %d closing card(s) checked, %d pointing backward."
+          % (checked, len(backward)))
+    if cross_book:
+        print("outside the check: %d card(s) point into another book." % len(cross_book))
+        for rel, sid, dest in cross_book:
+            print("    %s: %s -> %s" % (rel, sid, dest))
+    if unlisted:
+        print("order not checkable: %d card(s)." % len(unlisted))
+        for rel, where, why in unlisted:
+            print("    %s: %s: %s" % (rel, where, why))
+    if no_url:
+        print("no destination page: %d card(s) name no page in the library." % len(no_url))
+        for rel, sid, dest in no_url:
+            print("    %s: %s -> %r" % (rel, sid, dest))
+    if no_page:
+        print("no provenance page: %d spec(s), order not checkable." % len(no_page))
+        for rel in no_page:
+            print("    %s" % rel)
+    if args.strict and backward:
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
