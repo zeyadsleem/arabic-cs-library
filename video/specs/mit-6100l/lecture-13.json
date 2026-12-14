@@ -60,7 +60,8 @@
       "id": "mit-6100l-l13-p02",
       "reveal_at": 4.4,
       "narration": "الاستثناء حدث غير متوقّع يقطع التنفيذ. نضع الشيفرة الخطرية في try، ونكتب في except ما نفعله عند الفشل، فيصير الفشل حالة نتوقعها لا انهيارًا.",
-      "duration": 14.5
+      "duration": 14.5,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -77,7 +78,8 @@
       "id": "mit-6100l-l13-p03",
       "reveal_at": 2.3,
       "narration": "والأفضل أن نسمّي الاستثناء: ValueError لتحويل فاشل، و ZeroDivisionError لقسمة على صفر. والتسمية تجعل المعالجة دقيقة، وتترك ما لا نعرفه يظهر بدل أن يُخفيه except عام.",
-      "duration": 16.7
+      "duration": 16.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -97,7 +99,8 @@
       "id": "mit-6100l-l13-p04",
       "reveal_at": 2.2,
       "narration": "وفي مثال جمع الأرقام نرى الاثنين معًا: تأكيد في أول الدالة أن النص غير فارغ، ثم try حول التحويل داخل الحلقة، فنكمل على المحارف التي ليست أرقامًا بدل أن نتوقف عندها.",
-      "duration": 16.9
+      "duration": 16.9,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -118,7 +121,8 @@
       "id": "mit-6100l-l13-p05",
       "reveal_at": 2.9,
       "narration": "وإن أردنا رفض قيمة بأنفسنا، نرفع استثناءً: raise مع رسالة. فالرسالة تصف الخطأ لمن سيقرأه لاحقًا، وهي جزء من العقد لا زينة.",
-      "duration": 13.7
+      "duration": 13.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -139,7 +143,8 @@
       "id": "mit-6100l-l13-p06",
       "reveal_at": 3.6,
       "narration": "والتأكيد أداة برمجة دفاعية: assert شرطًا ورسالة. إن لم يتحقّق الشرط يتوقف البرنامج، وهذا مقصود: نريد أن نكتشف الخطأ عند حده لا بعد مراحل.",
-      "duration": 15.6
+      "duration": 15.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -160,7 +165,8 @@
       "id": "mit-6100l-l13-p07",
       "reveal_at": 3.6,
       "narration": "وعند قيمة ناقصة ثلاثة خيارات: نطبع تحذيرًا ونكمل، أو نغيّر السياسة ونعيد صفرًا، أو نتوقف بتأكيد. والخيار قرار عن معنى الغياب، لا عن الشيفرة.",
-      "duration": 16.1
+      "duration": 16.1,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -179,7 +185,8 @@
       "id": "mit-6100l-l13-p08",
       "reveal_at": 1.5,
       "narration": "الخلاصة: التأكيد يوقف التنفيذ عند شرط يجب أن يكون صحيحًا، والاستثناء يعالج ما نتوقّعه من فشل، والبرمجة الدفاعية تفحص المدخلات قبل أن تثق بها.",
-      "duration": 15.5
+      "duration": 15.5,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",

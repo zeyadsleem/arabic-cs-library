@@ -61,7 +61,8 @@
       "id": "mit-6100l-l03-p02",
       "reveal_at": 1.3,
       "narration": "في مثال الغابة نقرأ اتجاه المستخدم، وما دام اختار اليمين نسأله من جديد، فلا تخرج الحلقة إلا حين يختار اليسار.",
-      "duration": 14.7
+      "duration": 14.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -82,7 +83,8 @@
       "id": "mit-6100l-l03-p03",
       "reveal_at": 2.5,
       "narration": "لنعدّ من صفر إلى أربعة: عدّاد يبدأ بصفر، ونطبع ونزيد واحدًا ما دام أصغر من خمسة. الحلقة تنتهي حين يصبح الشرط كاذبًا، وشرط لا يصير كاذبًا يعطي حلقة لا نهائية.",
-      "duration": 15.7
+      "duration": 15.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -102,7 +104,8 @@
       "id": "mit-6100l-l03-p04",
       "reveal_at": 4.4,
       "narration": "النمط الشائع هو المراكم: نبدأ بقيمة أولية، ثم تحدّثها الحلقة في كل دورة. هنا نحسب مضروب أربعة: نضرب المراكم في العدّاد، ونزيد العدّاد، ثم نطبع الناتج بعد الحلقة.",
-      "duration": 15.1
+      "duration": 15.1,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -123,7 +126,8 @@
       "id": "mit-6100l-l03-p05",
       "reveal_at": 2.8,
       "narration": "حلقة for تختصر هذا كله حين نعرف تسلسل القيم: نكتب for، ثم اسم متغيّر، ثم in، ثم التسلسل. الأسطر التي كتبناها بـ while تصير سطرين، والحلقة تتولّى العدّ والتوقّف.",
-      "duration": 18.2
+      "duration": 18.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -144,7 +148,8 @@
       "id": "mit-6100l-l03-p06",
       "reveal_at": 3.3,
       "narration": "الدالة range تولّد تسلسل الأعداد. بقيمة واحدة تبدأ من الصفر وتقف قبلها، وبثلاث قيم نحدّد البداية والنهاية والخطوة. والخطوة السالبة تعدّ تنازليًا، فتطبع النجوم من أربعة إلى واحد.",
-      "duration": 18.2
+      "duration": 18.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -165,7 +170,8 @@
       "id": "mit-6100l-l03-p07",
       "reveal_at": 1.8,
       "narration": "المجموع التراكمي تطبيق مباشر للمراكم: نبدأ بصفر، ونجمع كل قيمة في الدورة، ثم نطبع المجموع بعد انتهاء الحلقة. النتيجة مجموع الأعداد من صفر إلى تسعة.",
-      "duration": 14.5
+      "duration": 14.5,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -184,7 +190,8 @@
       "id": "mit-6100l-l03-p08",
       "reveal_at": "auto",
       "narration": "متى نختار أيّ حلقة؟ while حين لا نعرف عدد الدورات مسبقًا، كما في سؤال المستخدم حتى يجيب. وfor حين نعرف التسلسل، كما في المرور على قيم range. وكلتاهما تحتاج طريقًا للتوقّف.",
-      "duration": 16.7
+      "duration": 16.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -203,7 +210,8 @@
       "id": "mit-6100l-l03-p09",
       "reveal_at": 1.5,
       "narration": "خلاصة المحاضرة: الحلقة تكرّر كتلة ما دام شرطها صادقًا، والمراكم يبني النتيجة دورة بعد دورة. وrange تولّد التسلسل الذي تمرّ عليه for، وهذه الأدوات تكفي لمعظم ما ستكتبه.",
-      "duration": 17.1
+      "duration": 17.1,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",

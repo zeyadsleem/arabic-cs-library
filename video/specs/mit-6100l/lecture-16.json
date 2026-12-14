@@ -60,7 +60,8 @@
       "id": "mit-6100l-l16-p02",
       "reveal_at": 10.8,
       "narration": "فيبوناتشي تُكتب عوديًا بسطرين: حالتا أساس عند الواحد والاثنين، ثم استدعاءان في الخطوة العودية. لكن هذا الشكل يعيد حساب القيم نفسها مرات كثيرة.",
-      "duration": 11.8
+      "duration": 11.8,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -81,7 +82,8 @@
       "id": "mit-6100l-l16-p03",
       "reveal_at": 3.2,
       "narration": "والحل قاموس نمرّره مع الاستدعاء: نبحث فيه أولًا، وإن لم نجد نحسب ونخزّن. فينزل عدد الاستدعاءات من الملايين إلى العشرات، وهذا ما يسمّى الحفظ المؤقت.",
-      "duration": 16.0
+      "duration": 16.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -101,7 +103,8 @@
       "id": "mit-6100l-l16-p04",
       "reveal_at": 3.1,
       "narration": "ومجموع قائمة نحسبه بحلقة، وهذا يعمل تمامًا. لكن القائمة نفسها بنية عودية، فالعنصر الأول وبقية القائمة هما المسألة نفسها.",
-      "duration": 13.2
+      "duration": 13.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -121,7 +124,8 @@
       "id": "mit-6100l-l16-p05",
       "reveal_at": 1.7,
       "narration": "في النسخة العودية نبدأ بحالة الأساس: القائمة الفارغة مجموعها صفر. وهناك خيار آخر هو قائمة من عنصر واحد، مجموعها ذلك العنصر.",
-      "duration": 12.9
+      "duration": 12.9,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -141,7 +145,8 @@
       "id": "mit-6100l-l16-p06",
       "reveal_at": 1.5,
       "narration": "وفي التسطيح تظهر الخطوة العودية بوضوح: العنصر الأول زائد تسطيح بقية القائمة. وهكذا تنتقل الدالة من مستوى واحد إلى مستويات كثيرة.",
-      "duration": 12.8
+      "duration": 12.8,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -162,7 +167,8 @@
       "id": "mit-6100l-l16-p07",
       "reveal_at": 3.4,
       "narration": "والبحث عن عنصر يكشف خطأً شائعًا: نسخة تفحص العنصر الأخير وحده فتعطي نتيجة خاطئة. النسخة الصحيحة تفحص الأول، وتضيف حالة القائمة الفارغة.",
-      "duration": 13.3
+      "duration": 13.3,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -181,7 +187,8 @@
       "id": "mit-6100l-l16-p08",
       "reveal_at": "auto",
       "narration": "والفكرة الكبرى أن كل حالة في الدالة يجب أن تعيد النوع نفسه من الكائن. فإن أعادت حالة أساس قيمة منطقية وأعادت الخطوة عددًا صحيحًا، حصلت على خطأ عدم تطابق.",
-      "duration": 15.2
+      "duration": 15.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -200,7 +207,8 @@
       "id": "mit-6100l-l16-p09",
       "reveal_at": "auto",
       "narration": "وهنا يظهر فضل العودية: قائمة قد تحتوي قوائم بداخلها إلى ما لا نهاية، وحلقات متداخلة لا تكفي لها. أما حيث نعرف العمق، فالتكرار أبسط.",
-      "duration": 13.6
+      "duration": 13.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -219,7 +227,8 @@
       "id": "mit-6100l-l16-p10",
       "reveal_at": "auto",
       "narration": "الخلاصة: حالة أساس تعيد النوع نفسه، وخطوة عودية تعمل على الباقي، وثقة بأن الاستدعاء سيؤدي العمل الصحيح.",
-      "duration": 10.9
+      "duration": 10.9,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",

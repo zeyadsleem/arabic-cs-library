@@ -52,7 +52,8 @@
       "id": "mit-6100l-l14-p02",
       "reveal_at": 7.3,
       "narration": "لو خزّنّا الأسماء في قائمة والدرجات في قائمة أخرى، احتجنا إلى الفهرس نفسه في القوائم كلها، وإلى تذكّر تعديلها معًا عند كل إضافة. وبعد قائمتين تصير الشيفرة فوضى.",
-      "duration": 14.2
+      "duration": 14.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -73,7 +74,8 @@
       "id": "mit-6100l-l14-p03",
       "reveal_at": 3.5,
       "narration": "القاموس بنية واحدة فيها مُدخَلات، كل مُدخَل يربط مفتاحًا بقيمة. المفتاح أي كائن غير قابل للتغيير، والقيمة أي كائن، فلا نحتاج إلى قائمة لكل نوع من المعلومات.",
-      "duration": 15.9
+      "duration": 15.9,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -94,7 +96,8 @@
       "id": "mit-6100l-l14-p04",
       "reveal_at": 2.6,
       "narration": "والوصول فهرسة بمفتاح: نكتب اسم المفتاح فتُعاد قيمته، بلا حلقة. وإن لم يكن المفتاح موجودًا حصلنا على KeyError، وهذا خبر مفيد لا عيب فيه.",
-      "duration": 13.7
+      "duration": 13.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -115,7 +118,8 @@
       "id": "mit-6100l-l14-p05",
       "reveal_at": 2.9,
       "narration": "والإضافة والتغيير بالصيغة نفسها: مفتاح جديد يُضاف، ومفتاح موجود تُبدَّل قيمته. والحذف بـ del. وللسؤال هل المفتاح موجود نستخدم in، وهي تعيد False إن كانت الكلمة قيمة لا مفتاحًا.",
-      "duration": 17.7
+      "duration": 17.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -136,7 +140,8 @@
       "id": "mit-6100l-l14-p06",
       "reveal_at": 2.2,
       "narration": "وللمرور على القاموس keys و values، وأنفعها items لأنها تعطي المفتاح والقيمة معًا في كل دورة. وتذكّر: لا يوجد ترتيب مضمون، فلا تعتمد على ترتيب المفاتيح.",
-      "duration": 14.4
+      "duration": 14.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -157,7 +162,8 @@
       "id": "mit-6100l-l14-p07",
       "reveal_at": 4.4,
       "narration": "المفتاح يجب أن يكون فريدًا وغير قابل للتغيير، لأن القاموس يحسب له hash يحدّد موضعه في الذاكرة. فإن تغيّر المفتاح تغيّر موضعه فضاعت قيمته. والقيم قد تتكرّر بحرّية.",
-      "duration": 15.4
+      "duration": 15.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -178,7 +184,8 @@
       "id": "mit-6100l-l14-p08",
       "reveal_at": 1.7,
       "narration": "وبما أن القيمة أي كائن، يمكن أن تكون قاموسًا. فقاموس الدرجات يربط اسم الطالب بقاموس فيه mq و ps و fin، والوصول خطوة خطوة: الطالب ثم المادة ثم الفهرس.",
-      "duration": 16.8
+      "duration": 16.8,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -192,7 +199,8 @@
       "id": "mit-6100l-l14-p09",
       "reveal_at": 2.3,
       "narration": "والمثال الذي يجمع الفصل: قاموس يربط كل كلمة في الأغنية بعدد تكرارها. نبني القاموس بكلمة واحدة في كل دورة، ثم نبحث عن أعلى قيمة، ثم نحذف الكلمة ونكرّر.",
-      "duration": 15.2
+      "duration": 15.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -211,7 +219,8 @@
       "id": "mit-6100l-l14-p10",
       "reveal_at": "auto",
       "narration": "الخلاصة: القاموس يبحث بالمفتاح لا بالموضع، ومفاتيحه فريدة وغير قابلة للتغيير، وقيمه أي شيء حتى قاموس آخر. وبهذا تصير البيانات قابلة للبحث بالاسم.",
-      "duration": 17.0
+      "duration": 17.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",

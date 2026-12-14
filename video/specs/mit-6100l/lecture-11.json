@@ -61,7 +61,8 @@
       "id": "mit-6100l-l11-p02",
       "reveal_at": 1.8,
       "narration": "القطعة الكاملة تنسخ: Loriginal مع قوسين فارغين تبني قائمة جديدة بالعناصر نفسها. والتعديل في إحداهما لا يظهر في الأخرى، لأن كل اسم يشير إلى كائن مختلف.",
-      "duration": 17.4
+      "duration": 17.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -78,7 +79,8 @@
       "id": "mit-6100l-l11-p03",
       "reveal_at": 4.7,
       "narration": "أما L1_copy يساوي L1 فلا ينسخ شيئًا: يجعل الاسمين يشيران إلى القائمة نفسها. وهذا هو الاسم المستعار. والحلقة هنا تمرّ على قائمة تتغيّر تحتها، فتقفز عن عناصر.",
-      "duration": 16.8
+      "duration": 16.8,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -95,7 +97,8 @@
       "id": "mit-6100l-l11-p04",
       "reveal_at": 3.2,
       "narration": "ولهذا نكتب الحذف بحلقة while: ما دام العنصر موجودًا فأزله. والحلقة for على قائمة نحذف منها تقفز، لأن الحذف يزحزح ما بعد العنصر إلى موضعه.",
-      "duration": 15.3
+      "duration": 15.3,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -115,7 +118,8 @@
       "id": "mit-6100l-l11-p05",
       "reveal_at": 3.7,
       "narration": "وللقوائم المتداخلة نسخٌ درجات: copy.copy تنسخ السطح فقط، فتبقى البنى الفرعية مشتركة. أضف عنصرًا جديدًا فلا يظهر في النسخة، لكن عدّل داخل بنية فرعية فيظهر في الاثنين.",
-      "duration": 17.0
+      "duration": 17.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -132,7 +136,8 @@
       "id": "mit-6100l-l11-p06",
       "reveal_at": 3.7,
       "narration": "وفي هذا المثال: بعد النسخة السطحية، تعديل القائمة القديمة في الموضع واحد وواحد يظهر في الجديدة أيضًا، لأن الصف الداخلي كائن واحد يشير إليه الاسم في القائمتين.",
-      "duration": 15.3
+      "duration": 15.3,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -149,7 +154,8 @@
       "id": "mit-6100l-l11-p07",
       "reveal_at": 4.0,
       "narration": "و copy.deepcopy تنسخ كل شيء: كل بنية فرعية تصير كائنًا جديدًا، فلا يتسرّب أي تعديل بين القائمتين. والثمن أن النسخ أبطأ وأثقل.",
-      "duration": 14.5
+      "duration": 14.5,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -168,7 +174,8 @@
       "id": "mit-6100l-l11-p08",
       "reveal_at": "auto",
       "narration": "الخلاصة: الاسم ليس الكائن، والقطعة الكاملة تنسخ السطح، و copy.deepcopy تفصل كل مستوى.",
-      "duration": 10.4
+      "duration": 10.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -187,7 +194,8 @@
       "id": "mit-6100l-l11-p09",
       "reveal_at": 1.7,
       "narration": "ثلاث قواعد: الاسم المستعار يعني كائنًا واحدًا باسمين، والتعديل أثناء المرور يحتاج نسخة أو حلقة while، والبنية المتداخلة تحتاج نسخًا عميقًا.",
-      "duration": 15.2
+      "duration": 15.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",

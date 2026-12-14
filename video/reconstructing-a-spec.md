@@ -258,3 +258,15 @@ Two deck-generation shapes found this way, both from the same era:
   ground, with a small progress bar at the bottom left. On ostep that keeps a body
   card above the threshold at any type scale, so the card cannot be made to match and
   the divergence is recorded rather than chased.
+
+## Take the frame at the end of the scene, not the middle
+
+A section card builds up: kicker and title first, then the items, then the code block,
+each on its own reveal. A frame taken at the scene's midpoint catches whichever state
+the reveal had reached, so comparing it against a fully rendered card reports a
+difference that is only timing. On mit-6100l lecture-16 that alone read 6.10 for a
+card whose words and type were right.
+
+Compare at the scene's end, a few tenths of a second before the cut, and render the
+card with every reveal done. The same card then reads what the delivered card reads.
+A card that still differs after that has a real difference in it.

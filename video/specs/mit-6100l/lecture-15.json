@@ -61,7 +61,8 @@
       "id": "mit-6100l-l15-p02",
       "reveal_at": 1.3,
       "narration": "انظر إلى الضرب: خمسة في أربعة هي خمسة زائد خمسة زائد خمسة زائد خمسة. وكل خطوة نختزل فيها b بواحد، ونترك الباقي مسألة من النوع نفسه، حتى نصل إلى شيء نعرفه مباشرة.",
-      "duration": 16.0
+      "duration": 16.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -82,7 +83,8 @@
       "id": "mit-6100l-l15-p03",
       "reveal_at": 1.5,
       "narration": "الحل الذي نعرفه حلقة: نضيف a إلى النتيجة وننقص b حتى تصل إلى صفر. وهذا يعمل، لكنه يصف الطريقة خطوة خطوة، لا بنية المسألة نفسها.",
-      "duration": 12.6
+      "duration": 12.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -102,7 +104,8 @@
       "id": "mit-6100l-l15-p04",
       "reveal_at": 3.0,
       "narration": "وكل حل عودي فيه خطوتان. الخطوة العودية تختزل المسألة إلى نسخة أصغر منها: a مضروب في b يساوي a زائد a مضروب في b ناقص واحد. والحالة الأساسية هي آخر ما نصل إليه: عند b يساوي واحدًا تكون النتيجة a.",
-      "duration": 20.7
+      "duration": 20.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -122,7 +125,8 @@
       "id": "mit-6100l-l15-p05",
       "reveal_at": 3.2,
       "narration": "وفي الكود تظهر الخطوتان صريحتين: إن كان b يساوي واحدًا نعيد a، وإلا نعيد a زائد استدعاء الدالة نفسها على b ناقص واحد. الحالة الأساسية أولًا، ثم الاستدعاء.",
-      "duration": 16.4
+      "duration": 16.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -142,7 +146,8 @@
       "id": "mit-6100l-l15-p06",
       "reveal_at": "auto",
       "narration": "فالاستدعاء الذاتي أسلوب لتصميم الحلول: اختزل المسألة إلى نسخ أبسط منها. وتحتاج دائمًا إلى حالة أساسية يسهل حلها مباشرة، وإلا صار الاستدعاء لا نهائيًا وتوقف البرنامج بخطأ.",
-      "duration": 17.0
+      "duration": 17.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -162,7 +167,8 @@
       "id": "mit-6100l-l15-p07",
       "reveal_at": 2.7,
       "narration": "والمضروب مثال أنظف: n! هي n مضروب في (n-1)!، والحالة الأساسية عند n يساوي واحدًا. هنا نكون ترجمنا معادلة رياضية إلى كود، بدل أن نخترع خطوات.",
-      "duration": 17.8
+      "duration": 17.8,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -183,7 +189,8 @@
       "id": "mit-6100l-l15-p08",
       "reveal_at": 4.5,
       "narration": "ومع ذلك: الاستدعاء الذاتي قد يكون أوضح للمبرمج، وأقرب إلى أسلوب Python، لكنه ليس أخف على الحاسوب، فكل استدعاء يستهلك نطاقًا جديدًا. ومعظم المسائل لا تحتاج إليه أصلًا.",
-      "duration": 14.6
+      "duration": 14.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -202,7 +209,8 @@
       "id": "mit-6100l-l15-p09",
       "reveal_at": "auto",
       "narration": "فمتى نستخدمه؟ حين تكون البنية نفسها متداخلة: مجلد داخل مجلد نبحث فيه عن ملف، أو تعبير رياضي بأقواس تحدد ترتيب العمليات. أما حيث تكفي حلقة، فالحلقة أبسط.",
-      "duration": 16.3
+      "duration": 16.3,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -221,7 +229,8 @@
       "id": "mit-6100l-l15-p10",
       "reveal_at": "auto",
       "narration": "الخلاصة: كل دالة عودية تحتاج حالة أساسية تتوقف عندها، وخطوة عودية تصغّر المسألة نحوها. وكل استدعاء ينشئ نطاقه الخاص، ويعود التحكم إلى ما قبله عند الإرجاع.",
-      "duration": 15.4
+      "duration": 15.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",

@@ -60,7 +60,8 @@
       "id": "mit-6100l-l21-p02",
       "reveal_at": "auto",
       "narration": "نحتاج أولًا وحدة time لقياس الزمن. الوحدة ملف فيه تعريفات، نستوردها ثم نصل إلى دوالها بترميز النقطة.",
-      "duration": 11.6
+      "duration": 11.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -78,7 +79,8 @@
       "id": "mit-6100l-l21-p03",
       "reveal_at": "auto",
       "narration": "دالة تحويل صغيرة تعطي صفرًا في كل قياس، لأنها أسرع من دقة الساعة. ودالة الجمع تنمو: جزء من الألف، ثم خمس ثوان عند مئة مليون.",
-      "duration": 15.3
+      "duration": 15.3,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -97,7 +99,8 @@
       "id": "mit-6100l-l21-p04",
       "reveal_at": "auto",
       "narration": "نريد زمنًا يختلف بين الخوارزميات وحدها، لا بين تنفيذين للحاسوب نفسه. لكن الزمن يتغير بالآلة واللغة وحالة الجهاز، فلا يصلح للحكم.",
-      "duration": 14.2
+      "duration": 14.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -115,7 +118,8 @@
       "id": "mit-6100l-l21-p05",
       "reveal_at": "auto",
       "narration": "فننتقل إلى العدّ بدل الساعة. نفترض أن العملية الرياضية تستغرق زمنًا ثابتًا، وكذلك المقارنة، ثم نعدّ كم عملية ينفّذ البرنامج فعليًا.",
-      "duration": 13.6
+      "duration": 13.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -133,7 +137,8 @@
       "id": "mit-6100l-l21-p06",
       "reveal_at": "auto",
       "narration": "تحويل الحرارة يعطي ثلاث عمليات في كل مرة، مهما كان الرقم الذي ندخله. من مئة إلى عشرة ملايين، يبقى العدد ثلاثة، والنسبة بين كل سطرين واحد صحيح.",
-      "duration": 16.3
+      "duration": 16.3,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -152,7 +157,8 @@
       "id": "mit-6100l-l21-p07",
       "reveal_at": "auto",
       "narration": "دالة الجمع تنمو خطًّا: كلما صار المدخل عشرة أضعاف، صارت العمليات عشرة أضعاف. والنسبة تقترب من عشرة كلما كبر المدخل.",
-      "duration": 13.1
+      "duration": 13.1,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -170,7 +176,8 @@
       "id": "mit-6100l-l21-p08",
       "reveal_at": "auto",
       "narration": "وفي الدالة التربيعية يقفز العمل قفزة أخرى. المدخل عشرة أضعاف، والعمليات مئة ضعف، وهذا فرق يظهر سريعًا في البرامج الكبيرة.",
-      "duration": 14.1
+      "duration": 14.1,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -189,7 +196,8 @@
       "id": "mit-6100l-l21-p09",
       "reveal_at": "auto",
       "narration": "لكن العدّ أيضًا لا يكفي، فهو يقيّم تنفيذًا بعينه على آلة بعينها. نريد تقييم الخوارزمية نفسها وقابلية توسّعها بدلالة حجم المدخل، لا بدلالة الزمن.",
-      "duration": 16.1
+      "duration": 16.1,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -208,7 +216,8 @@
       "id": "mit-6100l-l21-p10",
       "reveal_at": "auto",
       "narration": "الخلاصة: الزمن يتغير بالآلة، والعدّ أثبت منه، لكن كليهما لا يقيس التوسّع. والخطوة التالية مقياس يصف النمو نفسه.",
-      "duration": 14.5
+      "duration": 14.5,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",

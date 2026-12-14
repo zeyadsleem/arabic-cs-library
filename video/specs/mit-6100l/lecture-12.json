@@ -60,7 +60,8 @@
       "id": "mit-6100l-l12-p02",
       "reveal_at": 1.4,
       "narration": "قائمة الفهم تكتب الحلقة في سطر: بدل بناء قائمة فارغة وإلحاق في كل دورة، نكتب التعبير ثم for ثم المصدر بين قوسين معقوفين. والنتيجة قائمة جديدة، لا تعديل في الأصل.",
-      "duration": 17.2
+      "duration": 17.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -80,7 +81,8 @@
       "id": "mit-6100l-l12-p03",
       "reveal_at": 4.4,
       "narration": "ويمكن إضافة الشرط في النهاية: if بعد المصدر. والترتيب مهم: التعبير أولًا، ثم for، ثم if. وهذا يطابق الحلقة التي فيها if قبل الإلحاق.",
-      "duration": 14.2
+      "duration": 14.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -97,7 +99,8 @@
       "id": "mit-6100l-l12-p04",
       "reveal_at": 2.7,
       "narration": "وللمعاملات قيم افتراضية: epsilon يساوي 0.01 في التوقيع يعني أن المستدعي يستطيع حذفه. فتغيّر الافتراضي دون أن تكتبه، أو تمرّره صراحة حين تحتاج دقة أعلى.",
-      "duration": 15.7
+      "duration": 15.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -114,7 +117,8 @@
       "id": "mit-6100l-l12-p05",
       "reveal_at": 2.7,
       "narration": "وقواعد المعاملات المسمّاة: ما جاء بعد أول معامل مسمّى يجب أن يكون مسمّى، والترتيب لا يهم بين المسمّاة. والخطأ الشائع أن تمرّر القيم بالترتيب الخطأ، فيصمت البرنامج ويعطي نتيجة خاطئة.",
-      "duration": 19.6
+      "duration": 19.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -131,7 +135,8 @@
       "id": "mit-6100l-l12-p06",
       "reveal_at": 3.2,
       "narration": "والدالة يمكن أن تعيد دالة: make_prod من a تعيد g التي تضرب في a. فاستدعاء make_prod لاثنين يعطي دالة، ونستدعيها بثلاثة فنحصل على ستة. الدالة صارت قيمة تُحفظ في اسم.",
-      "duration": 21.3
+      "duration": 21.3,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -152,7 +157,8 @@
       "id": "mit-6100l-l12-p07",
       "reveal_at": 2.0,
       "narration": "وللاختبار صنفان: الصندوق الأسود يختبر من التوقيع والحالات الحدّية دون النظر في الشيفرة، والصندوق الزجاجي يمرّ على كل مسار. ولا أحدهما يكفي وحده.",
-      "duration": 15.6
+      "duration": 15.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -171,7 +177,8 @@
       "id": "mit-6100l-l12-p08",
       "reveal_at": "auto",
       "narration": "ثلاثة أعمدة قبل أن تختبر: برمجة دفاعية تفحص الشروط، واختبار يغطي الحالات الحدّية، وتصحيح منهجي يقرأ رسالة الخطأ أولًا.",
-      "duration": 15.0
+      "duration": 15.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -190,7 +197,8 @@
       "id": "mit-6100l-l12-p09",
       "reveal_at": "auto",
       "narration": "الخلاصة: قائمة الفهم حلقة مختصرة، والقيم الافتراضية توسّع التوقيع، والدوال قيم تُعاد وتُمرَّر، والاختبار جزء من الكتابة لا خطوة بعدها.",
-      "duration": 15.4
+      "duration": 15.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",
