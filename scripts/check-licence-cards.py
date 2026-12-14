@@ -1,132 +1,147 @@
 #!/usr/bin/env python3
-"""Drift check for the closing-card licence work order.
+# -*- coding: utf-8 -*-
+"""Do the closing cards carry the attribution their source requires?
 
-Compares the delivered table (117 rows, 14 books) against the live tree and
-classifies every card:
+This replaces the exact-string drift comparison that came before it. That one could
+only be green when a card and a table happened to agree on wording, which is not what
+a licence line is required to do: main's rule of 14 Dec is that a card saying the same
+things in different words passes, and a card missing the licence URI fails however
+exactly it matches.
 
-  APPLIED   card now prints exactly the corrected line
-  PENDING   card still prints the line we surveyed
-  CHANGED   card prints neither - someone edited it to a third value
-  ADDED     a closing card exists in the tree that the table does not cover
-  REMOVED   a card in the table no longer exists in the tree
+So the question is structural, and the per-book rule lives in video/licences.tsv:
 
-Exit status 0 when nothing needs a human, 1 when drift is present.
+  required_credit   the credit line that book's cards must print, whitespace-normalised.
+                    Empty is a HOLE in the table and is reported as one, never as a pass.
+  the licence URI   the manifest's licenseUrl with the scheme dropped, because the card
+                    travels with the clip and a reader forwarding a video cannot follow a
+                    page: creativecommons.org/licenses/by-sa/4.0, opensource.org/licenses/MIT.
+                    The check accepts the URI anywhere in the card's credit line.
+  translation       for the six NoDerivatives books only, an explicit statement that this
+                    is a translation, because ND makes the Arabic text a derivative.
 
-It reads the checkout it is given and never moves it. That is a correction: sync()
-used to fetch and reset the directory to FETCH_HEAD on every run, which threw away
-whatever was checked out there and, in a fresh clone, failed outright because a
-clone has no FETCH_HEAD - so the check could not run at all and a gate that cannot
-run is not a gate (main, 14 Dec). --sync asks for the fetch and reset by name.
+A book whose source states no licence is not exempt from attribution: its credit line must
+still name the source, and where a licence name would go it says the source states none.
 
-Usage: python3 check-licence-cards.py [--repo DIR] [--table PATH] [--out PATH] [--sync]
+Exit 1 when any card fails or any book is a hole, so this can be a gate.
+Usage: python3 check-licence-cards.py [--repo DIR] [--out PATH]
 """
-import csv, json, glob, os, subprocess, sys
+import csv
+import json
+import glob
+import os
+import re
+import subprocess
+import sys
 
-REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # the checkout this script lives in
-REMOTE = 'https://github.com/zeyadsleem/arabic-cs-library.git'
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
-DELIVERED = os.path.join(REPO, 'video', 'licence-lines-baseline.tsv')
-OUT = os.path.join(HERE, 'drift.tsv')
+TABLE = os.path.join(REPO, 'video', 'licences.tsv')
+OUT = os.path.join(HERE, 'licence-cards.tsv')
+MANIFEST = os.path.join(REPO, 'src', 'lib', 'generated', 'manifest.json')
 
-# Cards deliberately outside the work order: ruled an accepted gap by main.
-EXCLUDED = {('select-star-sql', 'sss-bz-p06')}
+ND = {'crafting-interpreters', 'hpbn', 'game-programming-patterns', 'introtcs',
+      'network-security', 'ocaml-cs3110'}
+TRANSLATION = ('ترجمة عربية', 'الترجمة العربية', 'مترجمة إلى العربية')
 
-if '--repo' in sys.argv:
-    REPO = sys.argv[sys.argv.index('--repo') + 1]
-if '--table' in sys.argv:
-    DELIVERED = sys.argv[sys.argv.index('--table') + 1]
-if '--out' in sys.argv:
-    OUT = sys.argv[sys.argv.index('--out') + 1]
-
-
-def sync(want_sync=False):
-    """The checkout to read, and the head it is at. Never moves it unless asked.
-
-    --sync is the only thing that fetches and resets, because resetting the
-    directory under a worker throws away whatever that worker had checked out.
-    Without it the head printed in the verdict is the head the caller is standing
-    on, which is what makes the number reproducible.
-    """
-    if not os.path.isdir(os.path.join(REPO, '.git')):
-        os.makedirs(os.path.dirname(REPO) or '.', exist_ok=True)
-        subprocess.run(['git', 'clone', '--depth', '1', REMOTE, REPO], check=True,
-                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        want_sync = False
-    if want_sync:
-        subprocess.run(['git', 'fetch', '--depth', '1', 'origin'], cwd=REPO, check=True,
-                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-        subprocess.run(['git', 'reset', '--hard', 'FETCH_HEAD'], cwd=REPO, check=True,
-                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    return subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=REPO,
-                          capture_output=True, text=True).stdout.strip()
+for flag in ('--repo', '--out'):
+    if flag in sys.argv:
+        value = sys.argv[sys.argv.index(flag) + 1]
+        if flag == '--repo':
+            REPO = value
+            TABLE = os.path.join(REPO, 'video', 'licences.tsv')
+            MANIFEST = os.path.join(REPO, 'src', 'lib', 'generated', 'manifest.json')
+        else:
+            OUT = value
 
 
-def live_cards():
-    cards = {}
-    for f in sorted(glob.glob(os.path.join(REPO, 'video/specs/**/*.json'), recursive=True)):
-        d = json.load(open(f))
-        for s in d['scenes']:
-            if s.get('template') != 'closing':
-                continue
-            note = s.get('note') or '(no note — card prints no attribution)'
-            cards.setdefault((d.get('book'), s.get('id')), []).append(note)
-    return cards
+def norm(text):
+    return ' '.join((text or '').split())
+
+
+def short_uri(url):
+    return re.sub(r'^https?://', '', (url or '').strip()).rstrip('/')
+
+
+def head():
+    try:
+        return subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=REPO,
+                              capture_output=True, text=True).stdout.strip()
+    except OSError:
+        return '?'
 
 
 def main():
-    head = sync('--sync' in sys.argv)
-    delivered = {}
-    order = []
-    with open(DELIVERED, encoding='utf-8') as fh:
-        for r in csv.DictReader(fh, delimiter='\t'):
-            delivered[(r['book'], r['card_id'])] = r
-            order.append((r['book'], r['card_id']))
+    manifest = json.load(open(MANIFEST, encoding='utf-8'))
+    uris = {b['id']: short_uri(b.get('licenseUrl')) for b in manifest.get('books') or []}
 
-    live = live_cards()
-    rows, counts = [], {'APPLIED': 0, 'PENDING': 0, 'CHANGED': 0, 'ADDED': 0, 'REMOVED': 0, 'DUPLICATE': 0}
-    dup_ids = {k for k, v in live.items() if len(v) > 1}
+    rules = {}
+    for row in csv.DictReader(open(TABLE, encoding='utf-8'), delimiter='\t'):
+        rules[row['book_slug']] = row
 
-    for key in order:
-        r = delivered[key]
-        if key not in live:
-            counts['REMOVED'] += 1
-            rows.append([key[0], key[1], 'REMOVED', r['current_line'], '', r['corrected_line'], r['evidence_url']])
+    cards = []
+    for path in sorted(glob.glob(os.path.join(REPO, 'video/specs/**/*.json'), recursive=True)):
+        spec = json.load(open(path, encoding='utf-8'))
+        book = spec.get('book')
+        for scene in spec.get('scenes') or []:
+            if scene.get('template') != 'closing':
+                continue
+            cards.append((book, scene.get('id') or '?', norm(scene.get('note')), path))
+
+    problems = []
+    holes = []
+    by_book = {}
+    for book, scene_id, note, path in cards:
+        rule = rules.get(book)
+        state = by_book.setdefault(book, {'cards': 0, 'no_credit': 0, 'no_uri': 0, 'no_translation': 0})
+        state['cards'] += 1
+        if not rule:
+            problems.append([book, scene_id, 'NO-RULE', 'the book has no row in video/licences.tsv'])
             continue
-        if key in dup_ids:
-            counts['DUPLICATE'] += 1
-            rows.append([key[0], key[1], 'DUPLICATE-ID', r['current_line'],
-                         ' | '.join(live[key]), r['corrected_line'], r['evidence_url']])
+        required = norm(rule.get('required_credit'))
+        if not required:
+            state['no_credit'] += 1
+            holes.append((book, scene_id))
             continue
-        cur = live[key][0]
-        if cur == r['corrected_line']:
-            counts['APPLIED'] += 1
-        elif cur == r['current_line']:
-            counts['PENDING'] += 1
-        else:
-            counts['CHANGED'] += 1
-            rows.append([key[0], key[1], 'CHANGED', r['current_line'], cur, r['corrected_line'], r['evidence_url']])
+        if required not in note:
+            state['no_credit'] += 1
+            problems.append([book, scene_id, 'NO-CREDIT',
+                             'credit line does not carry the required credit %r' % required])
+        uri = uris.get(book) or ''
+        if not uri:
+            problems.append([book, scene_id, 'NO-URI-IN-MANIFEST',
+                             'the manifest carries no licenseUrl for this book'])
+        elif uri not in note:
+            state['no_uri'] += 1
+            problems.append([book, scene_id, 'NO-URI',
+                             'credit line does not carry the licence URI %r' % uri])
+        if book in ND and not any(word in note for word in TRANSLATION):
+            state['no_translation'] += 1
+            problems.append([book, scene_id, 'NO-TRANSLATION',
+                             'an ND book whose card does not say it is a translation'])
 
-    for key, cur in live.items():
-        if key in delivered or key in EXCLUDED:
-            continue
-        # a new closing card in one of the 14 books is drift; other books are out of scope
-        if key[0] in {b for b, _ in order}:
-            counts['ADDED'] += 1
-            rows.append([key[0], key[1], 'ADDED', '', ' | '.join(cur), '(no ruled line — needs a row)', ''])
-
-    with open(OUT, 'w', newline='', encoding='utf-8') as fh:
+    with open(OUT, 'w', encoding='utf-8', newline='') as fh:
         w = csv.writer(fh, delimiter='\t', quoting=csv.QUOTE_MINIMAL, lineterminator='\n')
-        w.writerow(['book', 'card_id', 'state', 'delivered_current', 'live_current', 'corrected_line', 'evidence_url'])
-        for row in rows:
-            w.writerow([str(c).replace('\t', ' ').replace('\n', ' ') for c in row])
+        w.writerow(['book', 'card_id', 'state', 'detail'])
+        for row in problems:
+            w.writerow(row)
 
-    drift = counts['CHANGED'] + counts['ADDED'] + counts['REMOVED']
-    print(f'head {head} | applied {counts["APPLIED"]} pending {counts["PENDING"]} '
-          f'changed {counts["CHANGED"]} added {counts["ADDED"]} removed {counts["REMOVED"]} '
-          f'duplicate-id {counts["DUPLICATE"]} | {"DRIFT" if drift else "no drift"}')
-    if drift:
-        print(f'see {OUT}')
-    return 1 if drift else 0
+    hole_books = sorted({b for b, _ in holes})
+    print('head %s | %d closing card(s) over %d book(s)' % (head(), len(cards), len(by_book)))
+    print('books with no required_credit (a hole in the table, not a pass): %d %s'
+          % (len(hole_books), ', '.join(hole_books) if hole_books else ''))
+    failing = sorted(by_book.items(), key=lambda kv: -(kv[1]['no_credit'] + kv[1]['no_uri'] + kv[1]['no_translation']))
+    print('books whose cards need work, by count:')
+    for book, s in failing:
+        bad = s['no_credit'] + s['no_uri'] + s['no_translation']
+        if not bad:
+            continue
+        print('  %-28s cards %3d  no-credit %3d  no-uri %3d  no-translation %d'
+              % (book, s['cards'], s['no_credit'], s['no_uri'], s['no_translation']))
+    clean = [b for b, s in by_book.items()
+             if not (s['no_credit'] + s['no_uri'] + s['no_translation'])]
+    print('books whose cards are complete: %d %s' % (len(clean), ', '.join(sorted(clean))))
+    print('cards failing: %d | see %s' % (len(problems), OUT))
+    return 1 if (problems or holes) else 0
 
 
 if __name__ == '__main__':
