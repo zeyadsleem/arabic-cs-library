@@ -2239,12 +2239,12 @@
     },
     "/book/ostep/cpu-sched-multi/index/": {
       "label": "الفيديو العاشر · الجدولة على معالجات متعددة، متقدّم",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-multi--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--cpu-sched-multi--index-v3.mp4",
       "poster": "/media/ostep/cpu-sched-multi--index-poster.jpg",
       "captions": "/media/ostep/cpu-sched-multi--index.ar.vtt",
-      "duration": "2:53",
-      "bytes": 4797215,
-      "sha256": "dcdbd0f3527b6555e8bb7c5be4adad71435cfde3a4ac1909231e7e818c83ddb1",
+      "duration": "2:54",
+      "bytes": 4830660,
+      "sha256": "7f97e99103cddd946e98bfc408fa4b58a9fe3252e50db79cf8f1385eebb42cf0",
       "added": "2026-12-13"
     },
     "/book/ostep/cpu-sched/index/": {
