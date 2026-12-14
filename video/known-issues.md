@@ -921,3 +921,45 @@ site is broken rather than the card. So check a closing card's url against the p
 the clip before reading its wording. A match is a defect, never a deliberate loop.
 
 Found by the pipeline owner during the closing-label sweep, 2026-12-14.
+
+## No check compares a delivered card to its own narration (2026-12-14)
+
+`gate_closing_narration` reads the spec's closing card against the spec's narration, and on
+four devops-roadmap clips both of those agree while the delivered card disagrees with both.
+So the gate stays green and the defect is invisible until somebody reads pixels.
+
+The four, with the destination the voice names and the destination the card prints:
+
+| clip | the voice says | the card prints |
+| --- | --- | --- |
+| growth/cloud p06 | back to the FAQ, `general/faq` | Platform Engineering, `growth/platform` |
+| growth/devsecops p09 | an internal platform the developers use every day, `growth/platform` | Cloud Engineering, `growth/cloud` |
+| growth/platform p06 | a next track that costs the cloud (FinOps), `growth/cloud` | Closing, End of the series, `/book/devops-roadmap/` |
+| interview/common-questions p08 | the scenario questions follow, `interview/scenario-questions` | DevSecOps, `growth/devsecops` |
+
+Three cards name a page further along than the voice does and one closes the series where the
+voice promises a next page, so this is not an off-by-one and not a renderer that adds one. The
+card's destination is being resolved from something other than the scene.
+
+The specs are deliberately unchanged and the four scenes are queued in
+`video/closing-card-rebuilds.tsv`. Correcting a spec to match its card would make the record
+say the card is right, and the spec is the only evidence that the audio and the card disagree.
+
+The check that would catch the next one does not need to read Arabic. The card prints its
+destination as a URL on one line of Latin above the credit line, and the spec declares its
+`url`: two strings, both machine-readable. `read_closing_card.py` already lands on that line
+on this card generation, because its fixed credit band (0.680-0.748) crops the URL line on a
+forward Next card, where the credit sits at 0.795-0.825. What is missing is a return value,
+not a crop: `read_credit_line` deliberately skips that line to hunt the credit below it, so
+the work is a sibling that returns the URL line from the same bands and compares it to the
+spec's `url`.
+
+Two rules for whoever builds it. The printed path is the full path, the same shape as the
+spec's `url` on these cards, so no normalisation is needed for devops-roadmap; the `/index/`
+segment that ostep needs is that book's own form and must not be assumed elsewhere. And a
+frame where no band reads a URL is UNREAD, never a mismatch, because a garbled read and a
+card that carries no URL look the same and the reader's rule is that an unread frame is an
+error rather than a clean row.
+
+Frames: `/downloads/card-cloud-bottom.png` and `/downloads/card-platform-bottom.png` carry
+the two URL strings above at 2x, read 2026-12-14.
