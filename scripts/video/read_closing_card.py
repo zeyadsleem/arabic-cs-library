@@ -55,16 +55,18 @@ CREDIT_BAND_Y = (0.680, 0.748)
 # page-url line instead of above it. Read the same two frames the other way round:
 # vm-api returns "Tn" here and cpu-intro returns its credit line whole.
 FORWARD_CARD_CREDIT_BAND_Y = (0.795, 0.825)
-# Neither fixed band is the whole story. On most of the newer ostep cards the credit
-# line sits a few thousandths LOWER than CREDIT_BAND_Y's bottom edge, so that band
-# clips the line's lower half: the OCR keeps "Operating Systems: Three" and turns the
-# authors and the marker into noise. Measured on 2026-12-14 at e279bb9d over seven
-# served ostep files (dedication, dialogue-security, file-lfs, lab-tutorial,
-# dist-intro, security-crypto, cpu-mechanisms): the fixed band returned
-# "Operating Systems: Three espe ; vectanamen pees" and the auto band below returned
-# the credit line whole at 0.725-0.748. That is why AUTO_WINDOW exists and is tried
-# last: the fixed bands are cheap and known, and the auto band is what actually reads
-# the line when they clip it.
+# Neither fixed band is the whole story, and the reason is not two card generations.
+# On 50 of the 62 served ostep pages the credit line sits a few thousandths BELOW
+# CREDIT_BAND_Y's bottom edge: the band clips the line's lower half, the OCR keeps
+# "Operating Systems: Three" and turns the authors and the marker into noise, and the
+# fixed bands both come back with something that is not the line. Measured 2026-12-14
+# at e279bb9d: the fixed band returned "Operating Systems: Three espe ; vectanamen
+# pees" on dist-intro and the auto band below returned the line whole at 0.725-0.748.
+# cpu-intro is the one served file whose line really does sit at 0.81, which is what
+# FORWARD_CARD_CREDIT_BAND_Y is for. So: one band drawn a few pixels too high, one card
+# that puts the line lower still, and a word-count test that called noise a line. Three
+# faults in one reader, and they compounded, which is why it read clean and reported
+# fifty cards as marker-less.
 AUTO_WINDOW = (0.60, 0.92)
 BANDS = (
     ('summary-card', CREDIT_BAND_Y),
@@ -73,10 +75,11 @@ BANDS = (
 # Upscale before OCR: the line is set small and light, and tesseract needs about
 # three times the frame's own size to hold the tail of the line.
 SCALE = 3
-# The second pass, at a different scale. A real line reads the same at both; a crop of
-# noise does not. This is the test that separates "this card carries no marker" from
-# "this crop is not a line", and it replaces an earlier word-count test that let
-# "Operating Systems: Three . _ ceetentsea . \"scp" through as a clean read.
+# The second pass, at a different scale. A read counts when the same line comes back
+# twice, not when it comes back once convincingly: a real line reads the same at both
+# scales, a crop of noise does not. This replaces an earlier word-count test that let
+# "Operating Systems: Three . _ ceetentsea . \"scp" through as a clean read, which is
+# how fifty clipped lines would have been reported as cards carrying no marker.
 SECOND_SCALE = 5
 # Everything lighter than this becomes white, which is what makes the grey line
 # legible without also pulling in the card's paper texture.
