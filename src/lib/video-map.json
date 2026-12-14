@@ -481,8 +481,8 @@
       "poster": "/media/database-foundations/model-vraag-naar-data--index-poster.jpg",
       "captions": "/media/database-foundations/model-vraag-naar-data--index.ar.vtt",
       "duration": "3:40",
-      "bytes": 6076269,
-      "sha256": "8ad2813fc52d67c19af8c15276c013cfb4c0622645feca8b9ea1a7e48e9ffd9e",
+      "bytes": 5559806,
+      "sha256": "b13349b208aec30cb321bd27782a0425331de918be33e26e35d1a514107a90aa",
       "added": "2026-12-12"
     },
     "/book/database-foundations/sql-csv/index/": {
@@ -531,8 +531,8 @@
       "poster": "/media/database-foundations/sql-intro--index-poster.jpg",
       "captions": "/media/database-foundations/sql-intro--index.ar.vtt",
       "duration": "2:47",
-      "bytes": 5345518,
-      "sha256": "692c0fb37df61040181a5527162038fbc7659db694b94a164f8ecffbaa0cdaa9",
+      "bytes": 4721552,
+      "sha256": "1dc0c06f89f2acca9ee079693e018e5ea3224453c8673eb9d2ae315504dc0cad",
       "added": "2026-12-12"
     },
     "/book/database-foundations/sql-limit/index/": {
@@ -571,8 +571,8 @@
       "poster": "/media/database-foundations/sql-pgadmin--index-poster.jpg",
       "captions": "/media/database-foundations/sql-pgadmin--index.ar.vtt",
       "duration": "2:50",
-      "bytes": 4692851,
-      "sha256": "86e741ddc0e39d2c4e13f8b848fe9bbadb538b6b3c211c34fd403b2122bbaec4",
+      "bytes": 4292832,
+      "sha256": "bf5b10a7539546f4bd9d26f2c40c29c4a9a6b71708163e215dabb89c711dad00",
       "added": "2026-12-12"
     },
     "/book/database-foundations/sql-select/index/": {
