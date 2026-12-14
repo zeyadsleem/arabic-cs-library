@@ -1,170 +1,170 @@
 {
- "id": "ostep/dialogue-concurrency--index",
- "book": "ostep",
- "title": "Dialogue: Concurrency (حوار: التزامن)",
- "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
- "head_right": "Chapter 25 · Dialogue: Concurrency (الفصل الخامس والعشرون · حوار التزامن)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.859
- },
- "scenes": [
-  {
-   "id": "ostep-25-p01",
-   "template": "title",
-   "eyebrow": "الفصل الخامس والعشرون",
-   "eyebrow_en": "Chapter 25",
-   "title": "حوار: التزامن",
-   "title_en": "Dialogue: concurrency",
-   "title_px": 96,
-   "byline": "فصل حواري يفتح العمود الثاني",
-   "lede": "بعد المعالج والذاكرة، يأتي العمود الثالث: التزامن. وهذا الفصل حوار بين أستاذ وطالب يفتح الباب إليه.",
-   "stats": [
+  "id": "ostep/dialogue-concurrency--index",
+  "book": "ostep",
+  "title": "Dialogue: Concurrency (حوار: التزامن)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 25 · Dialogue: Concurrency (الفصل الخامس والعشرون · حوار التزامن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.859
+  },
+  "scenes": [
     {
-     "value": "3",
-     "label": "أعمدة لا أربعة"
+      "id": "ostep-25-p01",
+      "template": "title",
+      "eyebrow": "الفصل الخامس والعشرون",
+      "eyebrow_en": "Chapter 25",
+      "title": "حوار: التزامن",
+      "title_en": "Dialogue: concurrency",
+      "title_px": 96,
+      "byline": "فصل حواري يفتح العمود الثاني",
+      "lede": "بعد المعالج والذاكرة، يأتي العمود الثالث: التزامن. وهذا الفصل حوار بين أستاذ وطالب يفتح الباب إليه.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أعمدة لا أربعة"
+        },
+        {
+          "value": "خيط",
+          "label": "ما سيدور عليه الحوار"
+        },
+        {
+          "value": "حوار",
+          "label": "طريقة الفصل لا محاضرته"
+        }
+      ],
+      "narration": "بعد المعالج والذاكرة يأتي العمود الثالث: التزامن. وهذا الفصل ليس محاضرة بل حوار بين أستاذ وطالب، يبدأ بسؤال بسيط وينتهي إلى ما سنبنيه في الفصول التالية.",
+      "reveal_at": "auto",
+      "duration": 14.7
     },
     {
-     "value": "خيط",
-     "label": "ما سيدور عليه الحوار"
+      "id": "ostep-25-p02",
+      "template": "section",
+      "kicker": "الحوار · السؤال الأول",
+      "kicker_en": "The dialogue · first question",
+      "title": "ما التزامن؟",
+      "title_en": "What is concurrency?",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطالب يسأل عن معنى التزامن",
+        "والأستاذ يبدأ بمثال لا بتعريف",
+        "فالمثال يفتح السؤال",
+        "ثم يأتي التعريف بعده"
+      ],
+      "narration": "يسأل الطالب ما التزامن، فيبدأ الأستاذ بمثال بدل أن يبدأ بتعريف. وهذا اختيار مقصود في الفصل: المثال يفتح السؤال، والتعريف يأتي بعده وقد صار له معنى.",
+      "reveal_at": "auto",
+      "duration": 14.2
     },
     {
-     "value": "حوار",
-     "label": "طريقة الفصل لا محاضرته"
+      "id": "ostep-25-p03",
+      "template": "section",
+      "kicker": "الحوار · الخيوط",
+      "kicker_en": "The dialogue · threads",
+      "title": "أكثر من مسار في برنامج واحد",
+      "title_en": "More than one path in one program",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الخيط مسار تنفيذ داخل العملية",
+        "وله مكدّسه وسجلاته",
+        "ويتشارك بقية الذاكرة مع غيره",
+        "فمن هنا يأتي التعقيد"
+      ],
+      "narration": "الخيط مسار تنفيذ داخل العملية الواحدة، له مكدّسه وسجلاته، ويتشارك بقية الذاكرة مع غيره من الخيوط. هذا التشارك هو مصدر القوة، وهو نفسه مصدر التعقيد.",
+      "reveal_at": "auto",
+      "duration": 14.2
+    },
+    {
+      "id": "ostep-25-p04",
+      "template": "section",
+      "kicker": "الحوار · الأعمدة",
+      "kicker_en": "The dialogue · the pillars",
+      "title": "ثلاثة لا أربعة",
+      "title_en": "Three, not four",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطالب ظنّ الأعمدة أربعة",
+        "والأستاذ يصحّح: ثلاثة",
+        "والتزامن هو الثاني بعد المحاكاة الافتراضية",
+        "وهذا الكتاب يبنيها واحدًا بعد آخر"
+      ],
+      "narration": "يظنّ الطالب أن أعمدة الكتاب أربعة، فيصحّح الأستاذ أنها ثلاثة، والتزامن هو العمود الثاني. وترتيب الكتاب مقصود: كل عمود يُبنى على ما سبقه، حتى يصير التزامن مفهومًا بعد المعالج والذاكرة.",
+      "reveal_at": "auto",
+      "duration": 17.2
+    },
+    {
+      "id": "ostep-25-p05",
+      "template": "section",
+      "kicker": "الحوار · لماذا الآن",
+      "kicker_en": "The dialogue · why now",
+      "title": "لماذا بعد الذاكرة",
+      "title_en": "Why after memory",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الأعمدة السابقة علّمتنا الوهم",
+        "والتزامن يعلّمنا ما يحدث داخل الوهم",
+        "حين تتشارك المسارات الحالة",
+        "فتظهر المسائل التي لا تحلّها الأعمدة السابقة"
+      ],
+      "narration": "الأعمدة السابقة علّمتنا كيف نصنع الوهم: معالجًا لكل برنامج وذاكرة لكل عملية. والتزامن يعلّمنا ما يحدث داخل هذا الوهم حين تتشارك مسارات التنفيذ الحالة نفسها، فتظهر مسائل جديدة.",
+      "reveal_at": "auto",
+      "duration": 16.6
+    },
+    {
+      "id": "ostep-25-p06",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الفصل حوار، لا محاضرة",
+        "والعمود الثالث هو التزامن",
+        "والخيط مسار داخل العملية يتشارك ذاكرتها"
+      ],
+      "note": "التالي: مقدمة التزامن، حيث تبدأ المسائل الحقيقية.",
+      "narration": "ثلاث قواعد تبقى: الفصل حوار لا محاضرة، والعمود الثالث هو التزامن. والخيط مسار تنفيذ داخل العملية يتشارك ذاكرتها مع غيره.",
+      "reveal_at": "auto",
+      "duration": 12.0
+    },
+    {
+      "id": "ostep-25-p07",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقدمة التزامن",
+      "title_en": "An introduction to concurrency",
+      "title_px": 96,
+      "byline": "الفصل السادس والعشرون · التزامن: مقدمة",
+      "url": "/book/ostep/threads-intro/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا ينتهي الحوار ويفتح الباب. في الفصل التالي نبدأ العمل: لماذا نحتاج الخيوط، وكيف ننشئها، وأين تنكسر الأمور.",
+      "reveal_at": "auto",
+      "duration": 11.2
     }
-   ],
-   "narration": "بعد المعالج والذاكرة يأتي العمود الثالث: التزامن. وهذا الفصل ليس محاضرة بل حوار بين أستاذ وطالب، يبدأ بسؤال بسيط وينتهي إلى ما سنبنيه في الفصول التالية.",
-   "reveal_at": "auto",
-   "duration": 14.7
+  ],
+  "provenance": {
+    "page": "content/ostep/dialogue-concurrency--index.md",
+    "narration_source": "Written for this lesson from the chapter's own dialogue; voiced by Achird through the main agent"
   },
-  {
-   "id": "ostep-25-p02",
-   "template": "section",
-   "kicker": "الحوار · السؤال الأول",
-   "kicker_en": "The dialogue · first question",
-   "title": "ما التزامن؟",
-   "title_en": "What is concurrency?",
-   "title_px": 88,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "الطالب يسأل عن معنى التزامن",
-    "والأستاذ يبدأ بمثال لا بتعريف",
-    "فالمثال يفتح السؤال",
-    "ثم يأتي التعريف بعده"
-   ],
-   "narration": "يسأل الطالب ما التزامن، فيبدأ الأستاذ بمثال بدل أن يبدأ بتعريف. وهذا اختيار مقصود في الفصل: المثال يفتح السؤال، والتعريف يأتي بعده وقد صار له معنى.",
-   "reveal_at": "auto",
-   "duration": 14.2
-  },
-  {
-   "id": "ostep-25-p03",
-   "template": "section",
-   "kicker": "الحوار · الخيوط",
-   "kicker_en": "The dialogue · threads",
-   "title": "أكثر من مسار في برنامج واحد",
-   "title_en": "More than one path in one program",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "الخيط مسار تنفيذ داخل العملية",
-    "وله مكدّسه وسجلاته",
-    "ويتشارك بقية الذاكرة مع غيره",
-    "فمن هنا يأتي التعقيد"
-   ],
-   "narration": "الخيط مسار تنفيذ داخل العملية الواحدة، له مكدّسه وسجلاته، ويتشارك بقية الذاكرة مع غيره من الخيوط. هذا التشارك هو مصدر القوة، وهو نفسه مصدر التعقيد.",
-   "reveal_at": "auto",
-   "duration": 14.2
-  },
-  {
-   "id": "ostep-25-p04",
-   "template": "section",
-   "kicker": "الحوار · الأعمدة",
-   "kicker_en": "The dialogue · the pillars",
-   "title": "ثلاثة لا أربعة",
-   "title_en": "Three, not four",
-   "title_px": 88,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "الطالب ظنّ الأعمدة أربعة",
-    "والأستاذ يصحّح: ثلاثة",
-    "والتزامن هو الثاني بعد المحاكاة الافتراضية",
-    "وهذا الكتاب يبنيها واحدًا بعد آخر"
-   ],
-   "narration": "يظنّ الطالب أن أعمدة الكتاب أربعة، فيصحّح الأستاذ أنها ثلاثة، والتزامن هو العمود الثاني. وترتيب الكتاب مقصود: كل عمود يُبنى على ما سبقه، حتى يصير التزامن مفهومًا بعد المعالج والذاكرة.",
-   "reveal_at": "auto",
-   "duration": 17.2
-  },
-  {
-   "id": "ostep-25-p05",
-   "template": "section",
-   "kicker": "الحوار · لماذا الآن",
-   "kicker_en": "The dialogue · why now",
-   "title": "لماذا بعد الذاكرة",
-   "title_en": "Why after memory",
-   "title_px": 88,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "الأعمدة السابقة علّمتنا الوهم",
-    "والتزامن يعلّمنا ما يحدث داخل الوهم",
-    "حين تتشارك المسارات الحالة",
-    "فتظهر المسائل التي لا تحلّها الأعمدة السابقة"
-   ],
-   "narration": "الأعمدة السابقة علّمتنا كيف نصنع الوهم: معالجًا لكل برنامج وذاكرة لكل عملية. والتزامن يعلّمنا ما يحدث داخل هذا الوهم حين تتشارك مسارات التنفيذ الحالة نفسها، فتظهر مسائل جديدة.",
-   "reveal_at": "auto",
-   "duration": 16.6
-  },
-  {
-   "id": "ostep-25-p06",
-   "template": "takeaway",
-   "eyebrow": "ما يبقى",
-   "eyebrow_en": "What stays",
-   "title": "ثلاث قواعد",
-   "title_en": "Three rules",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 18,
-   "items": [
-    "الفصل حوار، لا محاضرة",
-    "والعمود الثالث هو التزامن",
-    "والخيط مسار داخل العملية يتشارك ذاكرتها"
-   ],
-   "note": "التالي: مقدمة التزامن، حيث تبدأ المسائل الحقيقية.",
-   "narration": "ثلاث قواعد تبقى: الفصل حوار لا محاضرة، والعمود الثالث هو التزامن. والخيط مسار تنفيذ داخل العملية يتشارك ذاكرتها مع غيره.",
-   "reveal_at": "auto",
-   "duration": 12.0
-  },
-  {
-   "id": "ostep-25-p07",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مقدمة التزامن",
-   "title_en": "An introduction to concurrency",
-   "title_px": 96,
-   "byline": "الفصل السادس والعشرون · التزامن: مقدمة",
-   "url": "/book/ostep/threads-intro/index/",
-   "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
-   "narration": "بهذا ينتهي الحوار ويفتح الباب. في الفصل التالي نبدأ العمل: لماذا نحتاج الخيوط، وكيف ننشئها، وأين تنكسر الأمور.",
-   "reveal_at": "auto",
-   "duration": 11.2
-  }
- ],
- "provenance": {
-  "page": "content/ostep/dialogue-concurrency--index.md",
-  "narration_source": "Written for this lesson from the chapter's own dialogue; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

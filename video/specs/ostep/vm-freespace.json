@@ -1,243 +1,243 @@
 {
- "id": "ostep/vm-freespace--index",
- "book": "ostep",
- "chapter": null,
- "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
- "head_right": "Chapter 17 · Free-Space Management (الفصل السابع عشر · إدارة المساحة الحرة)",
- "poster": {
-  "scene": 0,
-  "at": 2.446
- },
- "provenance": {
-  "page": "content/ostep/vm-freespace--index.md",
-  "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "next": null,
- "scenes": [
-  {
-   "id": "ostep-vm-freespace-p01",
-   "template": "title",
-   "eyebrow": "الفصل السابع عشر",
-   "eyebrow_en": "Chapter 17",
-   "title": "إدارة المساحة الحرة",
-   "title_en": "Free Space Management",
-   "title_px": 64,
-   "byline": "تقسيم · التئام · سياسات",
-   "lede": "بعد أن تقطّع الفضاء، يبقى سؤال عملي: من يتتبّع ما بقي حرًا، وكيف يختار منه؟",
-   "stats": [
+  "id": "ostep/vm-freespace--index",
+  "book": "ostep",
+  "chapter": null,
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 17 · Free-Space Management (الفصل السابع عشر · إدارة المساحة الحرة)",
+  "poster": {
+    "scene": 0,
+    "at": 2.446
+  },
+  "provenance": {
+    "page": "content/ostep/vm-freespace--index.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "next": null,
+  "scenes": [
     {
-     "value": "split",
-     "label": "التقسيم"
+      "id": "ostep-vm-freespace-p01",
+      "template": "title",
+      "eyebrow": "الفصل السابع عشر",
+      "eyebrow_en": "Chapter 17",
+      "title": "إدارة المساحة الحرة",
+      "title_en": "Free Space Management",
+      "title_px": 64,
+      "byline": "تقسيم · التئام · سياسات",
+      "lede": "بعد أن تقطّع الفضاء، يبقى سؤال عملي: من يتتبّع ما بقي حرًا، وكيف يختار منه؟",
+      "stats": [
+        {
+          "value": "split",
+          "label": "التقسيم"
+        },
+        {
+          "value": "coalesce",
+          "label": "الالتئام"
+        },
+        {
+          "value": "header",
+          "label": "الترويسة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "الفصل السابع عشر: إدارة المساحة الحرة. بعد أن قطّعنا فضاء العناوين، صارت إدارة ما يبقى منه عملًا قائمًا بذاته، ولهذا الفصل كله.",
+      "duration": 11.68
     },
     {
-     "value": "coalesce",
-     "label": "الالتئام"
+      "id": "ostep-vm-freespace-p02",
+      "template": "section",
+      "kicker": "القسم الأول · المسألة",
+      "kicker_en": "Section 1 · The problem",
+      "title": "الحجم المتغيّر يعقّد الأمر",
+      "title_en": "Variable size makes it hard",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "الوحدات الثابتة الحجم تجعل الإدارة سهلة",
+        "فالقائمة تُعطي أول وحدة حرة",
+        "لكن الكتل هنا متغيّرة الحجم",
+        "فتصير المسألة أصعب وأكثر تشويقًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "حين تكون الوحدات ثابتة الحجم، إدارة المساحة الحرة سهلة: قائمة تُعطي أول عنصر. لكن الوحدات هنا متغيّرة الحجم، فالمسألة تصير أصعب وأكثر تشويقًا.",
+      "duration": 13.84
     },
     {
-     "value": "header",
-     "label": "الترويسة"
+      "id": "ostep-vm-freespace-p03",
+      "template": "section",
+      "kicker": "القسم الثاني · آليتان",
+      "kicker_en": "Section 2 · Two mechanisms",
+      "title": "قسّم والئم",
+      "title_en": "Split and coalesce",
+      "title_px": 74,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "التقسيم يقتطع من كتلة كبيرة ما يطلبه العميل",
+        "ويبقى الباقي حرًا في القائمة",
+        "والالتئام يضمّ الكتل الحرة المتجاورة",
+        "فتعود كتلة واحدة كبيرة"
+      ],
+      "reveal_at": "auto",
+      "narration": "أول آليتين: التقسيم، فتُقتطع من كتلة كبيرة ما يطلبه العميل ويبقى الباقي حرًا. والالتئام، فتُضمّ الكتل المتجاورة الحرة إلى كتلة واحدة كبيرة.",
+      "duration": 13.84
+    },
+    {
+      "id": "ostep-vm-freespace-p04",
+      "template": "section",
+      "kicker": "القسم الثالث · الحجم",
+      "kicker_en": "Section 3 · The size",
+      "title": "ترويسة قبل كل كتلة",
+      "title_en": "A header before each block",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "التحرير لا يأخذ حجمًا، يأخذ مؤشرًا فقط",
+        "فتخزّن المكتبة ترويسة قبل كل كتلة",
+        "والترويسة تقول حجم الكتلة",
+        "وعند التحرير تُقرأ ويعود الحجم للقائمة"
+      ],
+      "reveal_at": "auto",
+      "narration": "وواجهة التحرير لا تأخذ حجمًا، فكيف تعرف المكتبة كم تُحرّر؟ تخزّن ترويسة قبل كل كتلة تقول حجمها، وتقرأها عند التحرير.",
+      "duration": 12.28
+    },
+    {
+      "id": "ostep-vm-freespace-p05",
+      "template": "section",
+      "kicker": "القسم الرابع · القائمة",
+      "kicker_en": "Section 4 · The list",
+      "title": "قائمة داخل الفراغ",
+      "title_en": "The list inside the free space",
+      "title_px": 74,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "القائمة الحرة تصف كتل الكومة الحرة",
+        "ولا يمكن بناء عُقدها باستدعاء التخصيص",
+        "فتُبنى العُقد داخل المساحة الحرة نفسها",
+        "ويُحفظ الحجم والمؤشر التالي في العقدة"
+      ],
+      "reveal_at": "auto",
+      "narration": "وأين تُحفظ القائمة الحرة نفسها؟ لا تستطيع استدعاء التخصيص لبناء عُقدها، فتُبنى العُقد داخل المساحة الحرة نفسها.",
+      "duration": 9.52
+    },
+    {
+      "id": "ostep-vm-freespace-p06",
+      "template": "section",
+      "kicker": "القسم الخامس · النفاد",
+      "kicker_en": "Section 5 · Running out",
+      "title": "تنمية الكومة",
+      "title_en": "Growing the heap",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "إذا نفدت المساحة فأبسط جواب إخفاق",
+        "وإعادة مؤشر فارغ مقاربة كريمة",
+        "لكن معظم المخصِّصات تطلب مزيدًا من النظام",
+        "فتنمّي الكومة وتخصّص من الجديد"
+      ],
+      "reveal_at": "auto",
+      "narration": "وإذا نفدت الكومة، فأبسط جواب أن تُعيد إخفاقًا. ومعظم المخصِّصات تطلب من نظام التشغيل مزيدًا من الصفحات وتنمّي الكومة.",
+      "duration": 10.76
+    },
+    {
+      "id": "ostep-vm-freespace-p07",
+      "template": "section",
+      "kicker": "القسم السادس · الأفضل والأسوأ",
+      "kicker_en": "Section 6 · Best and worst",
+      "title": "أصغر تكفي وأكبرها",
+      "title_en": "Smallest and largest",
+      "title_px": 68,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "الملاءمة الأفضل تختار أصغر كتلة تكفي",
+        "والملاءمة الأسوأ تختار أكبرها وتترك بقية كبيرة",
+        "وكلتاهما تحتاج بحثًا شاملًا في القائمة",
+        "والأسوأ أداؤها سيئ في معظم الدراسات"
+      ],
+      "reveal_at": "auto",
+      "narration": "وللسياسات وجوه: الملاءمة الأفضل تختار أصغر كتلة تكفي، والملاءمة الأسوأ تختار أكبرها. وكلتاهما تحتاج بحثًا شاملًا، والأسوأ أداؤها سيئ في الدراسات.",
+      "duration": 15.84
+    },
+    {
+      "id": "ostep-vm-freespace-p08",
+      "template": "section",
+      "kicker": "القسم السابع · الأولى والتالية",
+      "kicker_en": "Section 7 · First and next",
+      "title": "أول ما يكفي",
+      "title_en": "First that fits",
+      "title_px": 74,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "الملاءمة الأولى تأخذ أول كتلة تكفي",
+        "فهي سريعة ولا تبحث في القائمة كلها",
+        "لكنها تُلوّث بداية القائمة بأجسام صغيرة",
+        "والتالية تحفظ موضع البحث فتوزّعه"
+      ],
+      "reveal_at": "auto",
+      "narration": "والملاءمة الأولى تأخذ أول كتلة تكفي، فهي سريعة لكنها تُلوّث بداية القائمة. والملاءمة التالية تحفظ موضع البحث فتوزّعه على القائمة.",
+      "duration": 12.8
+    },
+    {
+      "id": "ostep-vm-freespace-p09",
+      "template": "section",
+      "kicker": "القسم الثامن · مقاربات",
+      "kicker_en": "Section 8 · Other approaches",
+      "title": "قوائم منفصلة ورفيق",
+      "title_en": "Segregated and buddy",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "قائمة منفصلة لحجم شائع تُسرّع الطلب",
+        "وتقلّل التجزئة عند تكرار الحجم نفسه",
+        "والتخصيص الرفيقي يقسّم الكتل بالتنصيف",
+        "فيسهل الالتئام، وثمنه تعقيد إضافي"
+      ],
+      "reveal_at": "auto",
+      "narration": "وثمّة مقاربات أخرى: قوائم منفصلة لحجم شائع، وتخصيص رفيقي يقسّم الكتل بالتنصيف فيسهل الالتئام. ولكل منها ثمنه في التعقيد.",
+      "duration": 12.24
+    },
+    {
+      "id": "ostep-vm-freespace-p10",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "أربع قواعد تبقى",
+      "title_en": "Four rules that stay",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اقتطع عند الطلب والئم عند التحرير",
+        "واحفظ الحجم في ترويسة قبل الكتلة",
+        "وابنِ القائمة داخل المساحة الحرة",
+        "ولا سياسة تفوز على كل الأحمال"
+      ],
+      "note": "بقية الفصل: تتبّع الحجم، وبناء القائمة، والسياسات الأساسية، والتخصيص الرفيقي.",
+      "reveal_at": "auto",
+      "narration": "أربع قواعد تبقى: اقتطع عند الطلب والئم عند التحرير، واحفظ الحجم في ترويسة، وابنِ القائمة داخل المساحة الحرة. ولا سياسة تفوز على كل الأحمال.",
+      "duration": 13.52
+    },
+    {
+      "id": "ostep-vm-freespace-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "من الفراغ إلى الصفحات",
+      "title_en": "From free space to pages",
+      "title_px": 70,
+      "byline": "الفصل الثامن عشر · مقدمة في الترقيم الصفحي",
+      "url": "/book/ostep/vm-paging/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "reveal_at": "auto",
+      "narration": "بهذا عرفنا كيف تُدار المساحة الحرة، ومن يختار منها وماذا يختار. في الفصل التالي نرى كيف تُقسَّم الذاكرة إلى وحدات ثابتة، فيصير هذا العناء كله أبسط.",
+      "duration": 12.96
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "الفصل السابع عشر: إدارة المساحة الحرة. بعد أن قطّعنا فضاء العناوين، صارت إدارة ما يبقى منه عملًا قائمًا بذاته، ولهذا الفصل كله.",
-   "duration": 11.68
-  },
-  {
-   "id": "ostep-vm-freespace-p02",
-   "template": "section",
-   "kicker": "القسم الأول · المسألة",
-   "kicker_en": "Section 1 · The problem",
-   "title": "الحجم المتغيّر يعقّد الأمر",
-   "title_en": "Variable size makes it hard",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "الوحدات الثابتة الحجم تجعل الإدارة سهلة",
-    "فالقائمة تُعطي أول وحدة حرة",
-    "لكن الكتل هنا متغيّرة الحجم",
-    "فتصير المسألة أصعب وأكثر تشويقًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "حين تكون الوحدات ثابتة الحجم، إدارة المساحة الحرة سهلة: قائمة تُعطي أول عنصر. لكن الوحدات هنا متغيّرة الحجم، فالمسألة تصير أصعب وأكثر تشويقًا.",
-   "duration": 13.84
-  },
-  {
-   "id": "ostep-vm-freespace-p03",
-   "template": "section",
-   "kicker": "القسم الثاني · آليتان",
-   "kicker_en": "Section 2 · Two mechanisms",
-   "title": "قسّم والئم",
-   "title_en": "Split and coalesce",
-   "title_px": 74,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "التقسيم يقتطع من كتلة كبيرة ما يطلبه العميل",
-    "ويبقى الباقي حرًا في القائمة",
-    "والالتئام يضمّ الكتل الحرة المتجاورة",
-    "فتعود كتلة واحدة كبيرة"
-   ],
-   "reveal_at": "auto",
-   "narration": "أول آليتين: التقسيم، فتُقتطع من كتلة كبيرة ما يطلبه العميل ويبقى الباقي حرًا. والالتئام، فتُضمّ الكتل المتجاورة الحرة إلى كتلة واحدة كبيرة.",
-   "duration": 13.84
-  },
-  {
-   "id": "ostep-vm-freespace-p04",
-   "template": "section",
-   "kicker": "القسم الثالث · الحجم",
-   "kicker_en": "Section 3 · The size",
-   "title": "ترويسة قبل كل كتلة",
-   "title_en": "A header before each block",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "التحرير لا يأخذ حجمًا، يأخذ مؤشرًا فقط",
-    "فتخزّن المكتبة ترويسة قبل كل كتلة",
-    "والترويسة تقول حجم الكتلة",
-    "وعند التحرير تُقرأ ويعود الحجم للقائمة"
-   ],
-   "reveal_at": "auto",
-   "narration": "وواجهة التحرير لا تأخذ حجمًا، فكيف تعرف المكتبة كم تُحرّر؟ تخزّن ترويسة قبل كل كتلة تقول حجمها، وتقرأها عند التحرير.",
-   "duration": 12.28
-  },
-  {
-   "id": "ostep-vm-freespace-p05",
-   "template": "section",
-   "kicker": "القسم الرابع · القائمة",
-   "kicker_en": "Section 4 · The list",
-   "title": "قائمة داخل الفراغ",
-   "title_en": "The list inside the free space",
-   "title_px": 74,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "القائمة الحرة تصف كتل الكومة الحرة",
-    "ولا يمكن بناء عُقدها باستدعاء التخصيص",
-    "فتُبنى العُقد داخل المساحة الحرة نفسها",
-    "ويُحفظ الحجم والمؤشر التالي في العقدة"
-   ],
-   "reveal_at": "auto",
-   "narration": "وأين تُحفظ القائمة الحرة نفسها؟ لا تستطيع استدعاء التخصيص لبناء عُقدها، فتُبنى العُقد داخل المساحة الحرة نفسها.",
-   "duration": 9.52
-  },
-  {
-   "id": "ostep-vm-freespace-p06",
-   "template": "section",
-   "kicker": "القسم الخامس · النفاد",
-   "kicker_en": "Section 5 · Running out",
-   "title": "تنمية الكومة",
-   "title_en": "Growing the heap",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "إذا نفدت المساحة فأبسط جواب إخفاق",
-    "وإعادة مؤشر فارغ مقاربة كريمة",
-    "لكن معظم المخصِّصات تطلب مزيدًا من النظام",
-    "فتنمّي الكومة وتخصّص من الجديد"
-   ],
-   "reveal_at": "auto",
-   "narration": "وإذا نفدت الكومة، فأبسط جواب أن تُعيد إخفاقًا. ومعظم المخصِّصات تطلب من نظام التشغيل مزيدًا من الصفحات وتنمّي الكومة.",
-   "duration": 10.76
-  },
-  {
-   "id": "ostep-vm-freespace-p07",
-   "template": "section",
-   "kicker": "القسم السادس · الأفضل والأسوأ",
-   "kicker_en": "Section 6 · Best and worst",
-   "title": "أصغر تكفي وأكبرها",
-   "title_en": "Smallest and largest",
-   "title_px": 68,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "الملاءمة الأفضل تختار أصغر كتلة تكفي",
-    "والملاءمة الأسوأ تختار أكبرها وتترك بقية كبيرة",
-    "وكلتاهما تحتاج بحثًا شاملًا في القائمة",
-    "والأسوأ أداؤها سيئ في معظم الدراسات"
-   ],
-   "reveal_at": "auto",
-   "narration": "وللسياسات وجوه: الملاءمة الأفضل تختار أصغر كتلة تكفي، والملاءمة الأسوأ تختار أكبرها. وكلتاهما تحتاج بحثًا شاملًا، والأسوأ أداؤها سيئ في الدراسات.",
-   "duration": 15.84
-  },
-  {
-   "id": "ostep-vm-freespace-p08",
-   "template": "section",
-   "kicker": "القسم السابع · الأولى والتالية",
-   "kicker_en": "Section 7 · First and next",
-   "title": "أول ما يكفي",
-   "title_en": "First that fits",
-   "title_px": 74,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "الملاءمة الأولى تأخذ أول كتلة تكفي",
-    "فهي سريعة ولا تبحث في القائمة كلها",
-    "لكنها تُلوّث بداية القائمة بأجسام صغيرة",
-    "والتالية تحفظ موضع البحث فتوزّعه"
-   ],
-   "reveal_at": "auto",
-   "narration": "والملاءمة الأولى تأخذ أول كتلة تكفي، فهي سريعة لكنها تُلوّث بداية القائمة. والملاءمة التالية تحفظ موضع البحث فتوزّعه على القائمة.",
-   "duration": 12.8
-  },
-  {
-   "id": "ostep-vm-freespace-p09",
-   "template": "section",
-   "kicker": "القسم الثامن · مقاربات",
-   "kicker_en": "Section 8 · Other approaches",
-   "title": "قوائم منفصلة ورفيق",
-   "title_en": "Segregated and buddy",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "قائمة منفصلة لحجم شائع تُسرّع الطلب",
-    "وتقلّل التجزئة عند تكرار الحجم نفسه",
-    "والتخصيص الرفيقي يقسّم الكتل بالتنصيف",
-    "فيسهل الالتئام، وثمنه تعقيد إضافي"
-   ],
-   "reveal_at": "auto",
-   "narration": "وثمّة مقاربات أخرى: قوائم منفصلة لحجم شائع، وتخصيص رفيقي يقسّم الكتل بالتنصيف فيسهل الالتئام. ولكل منها ثمنه في التعقيد.",
-   "duration": 12.24
-  },
-  {
-   "id": "ostep-vm-freespace-p10",
-   "template": "takeaway",
-   "eyebrow": "ما يبقى",
-   "eyebrow_en": "What stays",
-   "title": "أربع قواعد تبقى",
-   "title_en": "Four rules that stay",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "اقتطع عند الطلب والئم عند التحرير",
-    "واحفظ الحجم في ترويسة قبل الكتلة",
-    "وابنِ القائمة داخل المساحة الحرة",
-    "ولا سياسة تفوز على كل الأحمال"
-   ],
-   "note": "بقية الفصل: تتبّع الحجم، وبناء القائمة، والسياسات الأساسية، والتخصيص الرفيقي.",
-   "reveal_at": "auto",
-   "narration": "أربع قواعد تبقى: اقتطع عند الطلب والئم عند التحرير، واحفظ الحجم في ترويسة، وابنِ القائمة داخل المساحة الحرة. ولا سياسة تفوز على كل الأحمال.",
-   "duration": 13.52
-  },
-  {
-   "id": "ostep-vm-freespace-p11",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "من الفراغ إلى الصفحات",
-   "title_en": "From free space to pages",
-   "title_px": 70,
-   "byline": "الفصل الثامن عشر · مقدمة في الترقيم الصفحي",
-   "url": "/book/ostep/vm-paging/index/",
-   "note": "Operating Systems: Three Easy Pieces — Remzi & Andrea Arpaci-Dusseau (CC BY)",
-   "reveal_at": "auto",
-   "narration": "بهذا عرفنا كيف تُدار المساحة الحرة، ومن يختار منها وماذا يختار. في الفصل التالي نرى كيف تُقسَّم الذاكرة إلى وحدات ثابتة، فيصير هذا العناء كله أبسط.",
-   "duration": 12.96
-  }
- ]
+  ]
 }

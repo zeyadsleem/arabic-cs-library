@@ -1,243 +1,243 @@
 {
- "id": "ostep/vm-segmentation--index",
- "book": "ostep",
- "chapter": null,
- "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
- "head_right": "Chapter 16 · Segmentation (الفصل السادس عشر · التقطيع)",
- "poster": {
-  "scene": 0,
-  "at": 2.441
- },
- "provenance": {
-  "page": "content/ostep/vm-segmentation--index.md",
-  "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "next": null,
- "scenes": [
-  {
-   "id": "ostep-vm-segmentation-p01",
-   "template": "title",
-   "eyebrow": "الفصل السادس عشر",
-   "eyebrow_en": "Chapter 16",
-   "title": "التقطيع",
-   "title_en": "Segmentation",
-   "title_px": 72,
-   "byline": "مقاطع · إزاحة · حماية",
-   "lede": "بدل زوج واحد للقاعدة والحدود، زوج لكل مقطع: فضاء العناوين المتناثر يصير قابلًا للسكن.",
-   "stats": [
+  "id": "ostep/vm-segmentation--index",
+  "book": "ostep",
+  "chapter": null,
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 16 · Segmentation (الفصل السادس عشر · التقطيع)",
+  "poster": {
+    "scene": 0,
+    "at": 2.441
+  },
+  "provenance": {
+    "page": "content/ostep/vm-segmentation--index.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "next": null,
+  "scenes": [
     {
-     "value": "offset",
-     "label": "الإزاحة"
+      "id": "ostep-vm-segmentation-p01",
+      "template": "title",
+      "eyebrow": "الفصل السادس عشر",
+      "eyebrow_en": "Chapter 16",
+      "title": "التقطيع",
+      "title_en": "Segmentation",
+      "title_px": 72,
+      "byline": "مقاطع · إزاحة · حماية",
+      "lede": "بدل زوج واحد للقاعدة والحدود، زوج لكل مقطع: فضاء العناوين المتناثر يصير قابلًا للسكن.",
+      "stats": [
+        {
+          "value": "offset",
+          "label": "الإزاحة"
+        },
+        {
+          "value": "segment",
+          "label": "المقطع"
+        },
+        {
+          "value": "bits",
+          "label": "البتّان"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "الفصل السادس عشر: التقطيع. رأينا أن زوج القاعدة والحدود يترك بين المكدّس والكومة فراغًا يدفع ثمنه العتاد، فكيف نتخلص من هذا الشرط.",
+      "duration": 12.28
     },
     {
-     "value": "segment",
-     "label": "المقطع"
+      "id": "ostep-vm-segmentation-p02",
+      "template": "section",
+      "kicker": "القسم الأول · الهدر",
+      "kicker_en": "Section 1 · The waste",
+      "title": "فراغ يدفع ثمنه العتاد",
+      "title_en": "Space that costs",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "بين المكدّس والكومة كتلة كبيرة فارغة",
+        "ومع ذلك تستهلك ذاكرة مادية حين ننقل الفضاء",
+        "فالقاعدة والحدود مهدِرة وغير مرنة",
+        "ومن هنا جاءت فكرة التقطيع"
+      ],
+      "reveal_at": "auto",
+      "narration": "بين المكدّس والكومة كتلة كبيرة لا يستعملها البرنامج، ومع ذلك تستهلك ذاكرة مادية حين ننقل الفضاء كله. فالقاعدة والحدود مهدِرة، ولا تتيح فضاءً أكبر من الذاكرة.",
+      "duration": 15.8
     },
     {
-     "value": "bits",
-     "label": "البتّان"
+      "id": "ostep-vm-segmentation-p03",
+      "template": "section",
+      "kicker": "القسم الثاني · الفكرة",
+      "kicker_en": "Section 2 · The idea",
+      "title": "زوج لكل مقطع",
+      "title_en": "One pair per segment",
+      "title_px": 74,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "لكل مقطع منطقي زوج قاعدة وحدود",
+        "والمقطع جزء متصل بطول معيّن",
+        "فنضع الشيفرة والمكدّس والكومة متفرقة",
+        "ونوفّر الذاكرة الفارغة بينها"
+      ],
+      "reveal_at": "auto",
+      "narration": "الحل أن نعطي كل مقطع منطقي زوجًا خاصًا من القاعدة والحدود. فنضع الشيفرة والمكدّس والكومة في مواضع متفرقة، ونوفّر ما بينها من فراغ.",
+      "duration": 14.44
+    },
+    {
+      "id": "ostep-vm-segmentation-p04",
+      "template": "section",
+      "kicker": "القسم الثالث · الاختيار",
+      "kicker_en": "Section 3 · Which segment",
+      "title": "البتّان العليان",
+      "title_en": "The top bits",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "البتّان العليان يختاران المقطع",
+        "وثلاثة مقاطع تحتاج بتين فقط",
+        "والعنوان 4200 يقع في مقطع الكومة",
+        "والباقي إزاحة داخل المقطع"
+      ],
+      "reveal_at": "auto",
+      "narration": "ولنعرف أي مقطع نشير إليه، نأخذ البتّين العليين من العنوان. فثلاثة مقاطع تحتاج بتين، والباقي إزاحة داخل المقطع المختار.",
+      "duration": 12.2
+    },
+    {
+      "id": "ostep-vm-segmentation-p05",
+      "template": "section",
+      "kicker": "القسم الرابع · المكدّس",
+      "kicker_en": "Section 4 · The stack",
+      "title": "ينمو في الاتجاه المعاكس",
+      "title_en": "Growing backwards",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "المكدّس ينمو نحو العناوين الأدنى",
+        "فللعتاد بتّة تقول اتجاه النمو",
+        "والترجمة تصير القاعدة ناقص الإزاحة",
+        "وإلا خرج العنوان عن المقطع"
+      ],
+      "reveal_at": "auto",
+      "narration": "والمكدّس ينمو في الاتجاه المعاكس، فللعتاد بتّة تقول اتجاه النمو. وعندها تصير الترجمة القاعدة ناقص الإزاحة بدل الجمع.",
+      "duration": 11.12
+    },
+    {
+      "id": "ostep-vm-segmentation-p06",
+      "template": "section",
+      "kicker": "القسم الخامس · المشاركة",
+      "kicker_en": "Section 5 · Sharing",
+      "title": "بتات الحماية",
+      "title_en": "Protection bits",
+      "title_px": 74,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "بتات الحماية تقول: قراءة أو كتابة أو تنفيذ",
+        "فمقطع الشيفرة للقراءة والتنفيذ",
+        "وتُشارك الشيفرة نفسها بين عمليات",
+        "دون أن ينقض ذلك العزل"
+      ],
+      "reveal_at": "auto",
+      "narration": "وبتات الحماية تقول أي مقطع يُقرأ أو يُكتب أو يُنفَّذ. فمقطع الشيفرة للقراءة والتنفيذ، فيُشارك نفسه بين عمليات كثيرة دون أن ينقض العزل.",
+      "duration": 12.32
+    },
+    {
+      "id": "ostep-vm-segmentation-p07",
+      "template": "section",
+      "kicker": "القسم السادس · الناعم والخشن",
+      "kicker_en": "Section 6 · Fine and coarse",
+      "title": "ناعم وخشن",
+      "title_en": "Fine and coarse",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "التقطيع الخشن: بضعة مقاطع كبيرة",
+        "والناعم: مقاطع كثيرة صغيرة",
+        "ويحتاج الناعم جدول مقاطع في الذاكرة",
+        "وآلات مبكرة دعمت آلاف المقاطع"
+      ],
+      "reveal_at": "auto",
+      "narration": "والتقطيع الخشن بضعة مقاطع كبيرة، والناعم مقاطع كثيرة صغيرة تحتاج جدولًا في الذاكرة. وآلات مبكرة دعمت آلاف المقاطع بهذه الطريقة.",
+      "duration": 12.76
+    },
+    {
+      "id": "ostep-vm-segmentation-p08",
+      "template": "section",
+      "kicker": "القسم السابع · النظام",
+      "kicker_en": "Section 7 · The OS",
+      "title": "ما يعود إلى نظام التشغيل",
+      "title_en": "What the OS must do",
+      "title_px": 74,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "عند التبديل تُحفظ سجلات المقاطع وتُستعاد",
+        "وعند النمو يبحث النظام عن مساحة",
+        "وإدارة الذاكرة الحرة تصير أصعب",
+        "فالمقاطع متغيّرة الحجم"
+      ],
+      "reveal_at": "auto",
+      "narration": "وعلى نظام التشغيل أن يحفظ سجلات المقاطع ويستعيدها عند كل تبديل، وأن يجد مساحة حين ينمو مقطع. وإدارة الذاكرة الحرة تصير أصعب.",
+      "duration": 11.52
+    },
+    {
+      "id": "ostep-vm-segmentation-p09",
+      "template": "section",
+      "kicker": "القسم الثامن · الثمن",
+      "kicker_en": "Section 8 · The cost",
+      "title": "تجزئة خارجية",
+      "title_en": "External fragmentation",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "المقاطع متغيّرة الحجم فتُقطّع الذاكرة الحرة",
+        "فتصير تلبية الطلب صعبة",
+        "ويُسمّى هذا التجزئة الخارجية",
+        "والدمج الدوري حلّ مكلّف"
+      ],
+      "reveal_at": "auto",
+      "narration": "والمقاطع متغيّرة الحجم، فتُقطّع الذاكرة الحرة إلى قطع غريبة، ويصير تلبية الطلب صعبًا. وهذا ما يُسمّى التجزئة الخارجية، وثمنه دمج دوري مكلّف.",
+      "duration": 14.68
+    },
+    {
+      "id": "ostep-vm-segmentation-p10",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "أربع قواعد تبقى",
+      "title_en": "Four rules that stay",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "لكل مقطع زوج قاعدة وحدود خاص",
+        "والبتّان العليان يختاران المقطع",
+        "والمشاركة تحتاج بتات حماية",
+        "والتجزئة الخارجية ثمن التقطيع"
+      ],
+      "note": "بقية الفصل: ترجمة المكدّس، ودعم المشاركة، والتقطيع الناعم، ودعم نظام التشغيل.",
+      "reveal_at": "auto",
+      "narration": "أربع قواعد تبقى: لكل مقطع قاعدته وحدوده، والبتّان العليان يختاران المقطع، والمشاركة تحتاج بتات حماية. والتجزئة الخارجية هي الثمن.",
+      "duration": 13.84
+    },
+    {
+      "id": "ostep-vm-segmentation-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "من المقاطع إلى الفراغ",
+      "title_en": "From segments to free space",
+      "title_px": 70,
+      "byline": "الفصل السابع عشر · إدارة المساحة الحرة",
+      "url": "/book/ostep/vm-freespace/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "reveal_at": "auto",
+      "narration": "بهذا عرفنا كيف نكسر شرط الاتصال، ونضع أجزاء الفضاء حيث نشاء. في الفصل التالي ننظر في إدارة المساحة الحرة التي صارت أصعب بهذا التقطيع.",
+      "duration": 12.52
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "الفصل السادس عشر: التقطيع. رأينا أن زوج القاعدة والحدود يترك بين المكدّس والكومة فراغًا يدفع ثمنه العتاد، فكيف نتخلص من هذا الشرط.",
-   "duration": 12.28
-  },
-  {
-   "id": "ostep-vm-segmentation-p02",
-   "template": "section",
-   "kicker": "القسم الأول · الهدر",
-   "kicker_en": "Section 1 · The waste",
-   "title": "فراغ يدفع ثمنه العتاد",
-   "title_en": "Space that costs",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "بين المكدّس والكومة كتلة كبيرة فارغة",
-    "ومع ذلك تستهلك ذاكرة مادية حين ننقل الفضاء",
-    "فالقاعدة والحدود مهدِرة وغير مرنة",
-    "ومن هنا جاءت فكرة التقطيع"
-   ],
-   "reveal_at": "auto",
-   "narration": "بين المكدّس والكومة كتلة كبيرة لا يستعملها البرنامج، ومع ذلك تستهلك ذاكرة مادية حين ننقل الفضاء كله. فالقاعدة والحدود مهدِرة، ولا تتيح فضاءً أكبر من الذاكرة.",
-   "duration": 15.8
-  },
-  {
-   "id": "ostep-vm-segmentation-p03",
-   "template": "section",
-   "kicker": "القسم الثاني · الفكرة",
-   "kicker_en": "Section 2 · The idea",
-   "title": "زوج لكل مقطع",
-   "title_en": "One pair per segment",
-   "title_px": 74,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "لكل مقطع منطقي زوج قاعدة وحدود",
-    "والمقطع جزء متصل بطول معيّن",
-    "فنضع الشيفرة والمكدّس والكومة متفرقة",
-    "ونوفّر الذاكرة الفارغة بينها"
-   ],
-   "reveal_at": "auto",
-   "narration": "الحل أن نعطي كل مقطع منطقي زوجًا خاصًا من القاعدة والحدود. فنضع الشيفرة والمكدّس والكومة في مواضع متفرقة، ونوفّر ما بينها من فراغ.",
-   "duration": 14.44
-  },
-  {
-   "id": "ostep-vm-segmentation-p04",
-   "template": "section",
-   "kicker": "القسم الثالث · الاختيار",
-   "kicker_en": "Section 3 · Which segment",
-   "title": "البتّان العليان",
-   "title_en": "The top bits",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "البتّان العليان يختاران المقطع",
-    "وثلاثة مقاطع تحتاج بتين فقط",
-    "والعنوان 4200 يقع في مقطع الكومة",
-    "والباقي إزاحة داخل المقطع"
-   ],
-   "reveal_at": "auto",
-   "narration": "ولنعرف أي مقطع نشير إليه، نأخذ البتّين العليين من العنوان. فثلاثة مقاطع تحتاج بتين، والباقي إزاحة داخل المقطع المختار.",
-   "duration": 12.2
-  },
-  {
-   "id": "ostep-vm-segmentation-p05",
-   "template": "section",
-   "kicker": "القسم الرابع · المكدّس",
-   "kicker_en": "Section 4 · The stack",
-   "title": "ينمو في الاتجاه المعاكس",
-   "title_en": "Growing backwards",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "المكدّس ينمو نحو العناوين الأدنى",
-    "فللعتاد بتّة تقول اتجاه النمو",
-    "والترجمة تصير القاعدة ناقص الإزاحة",
-    "وإلا خرج العنوان عن المقطع"
-   ],
-   "reveal_at": "auto",
-   "narration": "والمكدّس ينمو في الاتجاه المعاكس، فللعتاد بتّة تقول اتجاه النمو. وعندها تصير الترجمة القاعدة ناقص الإزاحة بدل الجمع.",
-   "duration": 11.12
-  },
-  {
-   "id": "ostep-vm-segmentation-p06",
-   "template": "section",
-   "kicker": "القسم الخامس · المشاركة",
-   "kicker_en": "Section 5 · Sharing",
-   "title": "بتات الحماية",
-   "title_en": "Protection bits",
-   "title_px": 74,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "بتات الحماية تقول: قراءة أو كتابة أو تنفيذ",
-    "فمقطع الشيفرة للقراءة والتنفيذ",
-    "وتُشارك الشيفرة نفسها بين عمليات",
-    "دون أن ينقض ذلك العزل"
-   ],
-   "reveal_at": "auto",
-   "narration": "وبتات الحماية تقول أي مقطع يُقرأ أو يُكتب أو يُنفَّذ. فمقطع الشيفرة للقراءة والتنفيذ، فيُشارك نفسه بين عمليات كثيرة دون أن ينقض العزل.",
-   "duration": 12.32
-  },
-  {
-   "id": "ostep-vm-segmentation-p07",
-   "template": "section",
-   "kicker": "القسم السادس · الناعم والخشن",
-   "kicker_en": "Section 6 · Fine and coarse",
-   "title": "ناعم وخشن",
-   "title_en": "Fine and coarse",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "التقطيع الخشن: بضعة مقاطع كبيرة",
-    "والناعم: مقاطع كثيرة صغيرة",
-    "ويحتاج الناعم جدول مقاطع في الذاكرة",
-    "وآلات مبكرة دعمت آلاف المقاطع"
-   ],
-   "reveal_at": "auto",
-   "narration": "والتقطيع الخشن بضعة مقاطع كبيرة، والناعم مقاطع كثيرة صغيرة تحتاج جدولًا في الذاكرة. وآلات مبكرة دعمت آلاف المقاطع بهذه الطريقة.",
-   "duration": 12.76
-  },
-  {
-   "id": "ostep-vm-segmentation-p08",
-   "template": "section",
-   "kicker": "القسم السابع · النظام",
-   "kicker_en": "Section 7 · The OS",
-   "title": "ما يعود إلى نظام التشغيل",
-   "title_en": "What the OS must do",
-   "title_px": 74,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "عند التبديل تُحفظ سجلات المقاطع وتُستعاد",
-    "وعند النمو يبحث النظام عن مساحة",
-    "وإدارة الذاكرة الحرة تصير أصعب",
-    "فالمقاطع متغيّرة الحجم"
-   ],
-   "reveal_at": "auto",
-   "narration": "وعلى نظام التشغيل أن يحفظ سجلات المقاطع ويستعيدها عند كل تبديل، وأن يجد مساحة حين ينمو مقطع. وإدارة الذاكرة الحرة تصير أصعب.",
-   "duration": 11.52
-  },
-  {
-   "id": "ostep-vm-segmentation-p09",
-   "template": "section",
-   "kicker": "القسم الثامن · الثمن",
-   "kicker_en": "Section 8 · The cost",
-   "title": "تجزئة خارجية",
-   "title_en": "External fragmentation",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "المقاطع متغيّرة الحجم فتُقطّع الذاكرة الحرة",
-    "فتصير تلبية الطلب صعبة",
-    "ويُسمّى هذا التجزئة الخارجية",
-    "والدمج الدوري حلّ مكلّف"
-   ],
-   "reveal_at": "auto",
-   "narration": "والمقاطع متغيّرة الحجم، فتُقطّع الذاكرة الحرة إلى قطع غريبة، ويصير تلبية الطلب صعبًا. وهذا ما يُسمّى التجزئة الخارجية، وثمنه دمج دوري مكلّف.",
-   "duration": 14.68
-  },
-  {
-   "id": "ostep-vm-segmentation-p10",
-   "template": "takeaway",
-   "eyebrow": "ما يبقى",
-   "eyebrow_en": "What stays",
-   "title": "أربع قواعد تبقى",
-   "title_en": "Four rules that stay",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "لكل مقطع زوج قاعدة وحدود خاص",
-    "والبتّان العليان يختاران المقطع",
-    "والمشاركة تحتاج بتات حماية",
-    "والتجزئة الخارجية ثمن التقطيع"
-   ],
-   "note": "بقية الفصل: ترجمة المكدّس، ودعم المشاركة، والتقطيع الناعم، ودعم نظام التشغيل.",
-   "reveal_at": "auto",
-   "narration": "أربع قواعد تبقى: لكل مقطع قاعدته وحدوده، والبتّان العليان يختاران المقطع، والمشاركة تحتاج بتات حماية. والتجزئة الخارجية هي الثمن.",
-   "duration": 13.84
-  },
-  {
-   "id": "ostep-vm-segmentation-p11",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "من المقاطع إلى الفراغ",
-   "title_en": "From segments to free space",
-   "title_px": 70,
-   "byline": "الفصل السابع عشر · إدارة المساحة الحرة",
-   "url": "/book/ostep/vm-freespace/index/",
-   "note": "Operating Systems: Three Easy Pieces — Remzi & Andrea Arpaci-Dusseau (CC BY)",
-   "reveal_at": "auto",
-   "narration": "بهذا عرفنا كيف نكسر شرط الاتصال، ونضع أجزاء الفضاء حيث نشاء. في الفصل التالي ننظر في إدارة المساحة الحرة التي صارت أصعب بهذا التقطيع.",
-   "duration": 12.52
-  }
- ]
+  ]
 }
