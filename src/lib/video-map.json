@@ -4215,6 +4215,16 @@
       "bytes": 2114347,
       "sha256": "05dde811b2bf28419de9e141c8705ae129d14a9ae7dc9b3de6e0ce4e6fa86593",
       "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-insertions-into-avl-trees/": {
+      "label": "الفصل السابع · الجزء الرابع · الإدراج في أشجار AVL",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-insertions-into-avl-trees.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-insertions-into-avl-trees-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-insertions-into-avl-trees.ar.vtt",
+      "duration": "1:33",
+      "bytes": 2233174,
+      "sha256": "1e9090307faed17b028be27d173361741a66ed7e4b8a2ae6eaa18022f70dca6b",
+      "added": "2026-12-14"
     }
   }
 }
