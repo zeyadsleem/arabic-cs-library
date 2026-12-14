@@ -1,0 +1,190 @@
+{
+  "id": "ostep/file-raid--index",
+  "book": "ostep",
+  "title": "RAIDs (مصفوفات الأقراص)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 38 · RAIDs (مصفوفات الأقراص)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.4
+  },
+  "provenance": {
+    "page": "content/ostep/file-raid--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-38-p01",
+      "template": "title",
+      "eyebrow": "الفصل الثامن والثلاثون",
+      "eyebrow_en": "Chapter 38",
+      "title": "مصفوفات الأقراص",
+      "title_en": "RAID",
+      "title_px": 88,
+      "byline": "أكبر وأسرع وأكثر أمانًا",
+      "lede": "قرص واحد بطيء وصغير ومعرّض للعطب. فماذا لو جمعنا أقراصًا كثيرة ونسّقنا بينها؟ الفصل يعرض المقايضات: التخطيط والنسخ والتكافؤ، وثمن كل واحد منها.",
+      "stats": [
+        {
+          "value": "0",
+          "label": "تخطيط بلا حماية"
+        },
+        {
+          "value": "1",
+          "label": "نسخ معكوس"
+        },
+        {
+          "value": "5",
+          "label": "تكافؤ دوّار"
+        }
+      ],
+      "narration": "القرص الواحد بطيء وصغير ومعرّض للعطب، فماذا لو جمعنا أقراصًا كثيرة ونسّقنا بينها؟ الفصل يعرض المقايضات: التخطيط والنسخ والتكافؤ، وثمن كل واحد منها في المساحة والأداء والأمان.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-38-p02",
+      "template": "section",
+      "kicker": "القسمان 38.1 و38.2",
+      "kicker_en": "Sections 38.1 and 38.2",
+      "title": "مصفوفة ونموذج عطل",
+      "title_en": "An array and a fault model",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "المصفوفة تبدو قرصًا واحدًا",
+        "والتفاصيل مخفية فوقها",
+        "ونموذج العطل: قرص كامل يسقط",
+        "لا قطاع واحد في اللحظة"
+      ],
+      "narration": "المصفوفة تبدو للمستخدم قرصًا واحدًا كبيرًا، وكل التفاصيل مخفية فوقه. ونموذج العطل الذي نبني عليه بسيط ومتشائم: قرص كامل يسقط دفعة واحدة، لا قطاع واحد في لحظة واحدة.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-38-p03",
+      "template": "section",
+      "kicker": "القسم 38.3 · التقييم",
+      "kicker_en": "Section 38.3 · Evaluation",
+      "title": "ثلاثة مقاييس",
+      "title_en": "Three measures",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "السعة والموثوقية والأداء",
+        "والأداء يُقاس على حملين",
+        "تسلسلي وكثيف",
+        "والنتيجة تختلف بينهما"
+      ],
+      "narration": "نقيس أي مصفوفة بثلاثة مقاييس: السعة والموثوقية والأداء. والأداء لا يُقاس مرة واحدة، بل على حملين مختلفين، تسلسلي وكثيف، لأن النتيجة تختلف بينهما اختلافًا كبيرًا.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-38-p04",
+      "template": "section",
+      "kicker": "القسم 38.4 · التخطيط",
+      "kicker_en": "Section 38.4 · Striping",
+      "title": "تخطيط بلا حماية",
+      "title_en": "Striping without protection",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "البيانات توزّع على الأقراص",
+        "فتضاعف السرعة والسعة",
+        "لكن أي قرص يسقط يذهب كل شيء",
+        "فهو سرعة بلا أمان"
+      ],
+      "narration": "في المستوى صفر تُوزّع البيانات على الأقراص قطعًا متتابعة، فتتضاعف السرعة والسعة معًا. لكن أي قرص يسقط يذهب بكل شيء، فهو أسرع وأكبر، وأقل أمانًا من قرص واحد.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-38-p05",
+      "template": "section",
+      "kicker": "القسم 38.5 · النسخ",
+      "kicker_en": "Section 38.5 · Mirroring",
+      "title": "نسخة معكوسة",
+      "title_en": "Mirroring",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "كل كتلة تُكتب مرتين",
+        "فيقرأ من أي نسخة",
+        "ويسقط قرص فيبقى الآخر",
+        "والثمن نصف السعة"
+      ],
+      "narration": "في المستوى واحد تُكتب كل كتلة مرتين على قرصين، فيمكن القراءة من أي نسخة، ويسقط قرص فيبقى الآخر. والثمن أنك تدفع ضعف المساحة لتحصل على نصفها، وهذه أوضح مقايضة في الفصل.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-38-p06",
+      "template": "section",
+      "kicker": "القسمان 38.6 و38.7",
+      "kicker_en": "Sections 38.6 and 38.7",
+      "title": "تكافؤ يوفّر المساحة",
+      "title_en": "Parity saves space",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "قطعة تكافؤ تعوّض قرصًا",
+        "فتنال الحماية بسعة أقل",
+        "لكن الكتابة الصغيرة تكلف",
+        "والتكافؤ الدوّار يوزّع العبء"
+      ],
+      "narration": "في المستوى أربعة تُخصّص قطعة تكافؤ تعوّض أي قرص يسقط، فتنال الحماية بسعة أقل من النسخ. لكن كل كتابة صغيرة تلمس أكثر من قرص، والمستوى الخامس يوزّع التكافؤ ليتوزّع العبء معه.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-38-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "التخطيط سرعة بلا حماية",
+        "والنسخ حماية بضعف السعة",
+        "والتكافؤ حماية بثمن في الكتابة"
+      ],
+      "note": "التالي: الملفات والأدلّة، حيث تبدأ الحكاية من المستخدم.",
+      "narration": "ثلاث قواعد تبقى: التخطيط سرعة بلا حماية، والنسخ حماية بضعف السعة، والتكافؤ حماية بسعة أقل وثمن في الكتابة. وكل مستوى يجيب جوابًا مختلفًا عن السؤال نفسه.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-38-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الملفات والأدلّة",
+      "title_en": "Files and directories",
+      "title_px": 96,
+      "byline": "الفصل التاسع والثلاثون · استراحة: الملفات والأدلّة",
+      "url": "/book/ostep/file-intro/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا عرفنا كيف نجمع أقراصًا لنكسب سعة وسرعة وأمانًا. ومن هنا نرتفع طبقة إلى ما يراه المستخدم فعلًا: الملفات والأدلّة، وكيف يخزّنها نظام التشغيل.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}
