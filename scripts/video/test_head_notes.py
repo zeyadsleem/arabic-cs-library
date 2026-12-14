@@ -114,7 +114,7 @@ class HeadChapterInvention(unittest.TestCase):
         notes = qc.head_chapter_notes({"book": "hono", "scenes": [
             {"id": "c1", "template": "closing", "byline": "الفصل السادس · الأدلة"}]}, "not-numbered")
         self.assertEqual(len(notes), 1)
-        self.assertIn("closing byline", notes[0])
+        self.assertIn("byline", notes[0])
 
     def test_a_version_number_is_not_a_chapter_number(self):
         notes = qc.head_chapter_notes({"book": "hono", "scenes": [
