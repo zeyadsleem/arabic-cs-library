@@ -193,7 +193,7 @@
    "title_px": 96,
    "byline": "الصفحة التالية · Hono CLI",
    "url": "/book/hono/agents/cli/",
-   "note": "Hono Docs — Yusuke Wada and Hono contributors (MIT)",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "reveal_at": "auto",
    "narration": "وفي القسم التالي نفتح أداة سطر الأوامر نفسها: ما تفعله بكل أمر، وكيف تبني عليها اختبارًا يعمل في كل مرة."
   }

@@ -166,7 +166,7 @@
    "title_px": 96,
    "byline": "الصفحة التالية · البرمجية الوسيطة Basic Auth",
    "url": "/book/hono/middleware-builtin/index/",
-   "note": "Hono Docs — Yusuke Wada and Hono contributors (MIT)",
+   "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
    "reveal_at": "auto",
    "narration": "وفي الفصل التالي نرى أول ما يبنيه المجتمع عمليًا: وسيط المصادقة الأساسية، وكيف يحمي مسارًا كاملًا ببضعة أسطر."
   }

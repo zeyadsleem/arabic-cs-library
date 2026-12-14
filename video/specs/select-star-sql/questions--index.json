@@ -218,7 +218,7 @@
       "title_px": 72,
       "byline": "الفيديو الأول · استعلامات SQL بسيطة",
       "url": "/book/pgexercises/basic/index",
-      "note": "Select Star SQL — Zi Chong Kao (CC BY-SA 4.0)",
+      "note": "SELECT النجمة: تعلّم SQL بالقراءة والتمرين — Zi Chong Kao (CC BY-SA 4.0) · الترجمة العربية",
       "reveal_at": "auto",
       "duration": 19,
       "narration": "بهذا ينتهي كتاب SELECT النجمة. إن أردت أن تصبح فعّالًا في مشكلات العالم الحقيقي فما زلت تحتاج كثيرًا من التدريب. كتاب تمارين PostgreSQL هو وجهتك التالية."
