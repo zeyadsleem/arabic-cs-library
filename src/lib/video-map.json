@@ -2209,52 +2209,52 @@
     },
     "/book/ostep/cpu-mechanisms/index/": {
       "label": "الفيديو السادس · الآلية: التنفيذ المباشر المحدود",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-mechanisms--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--cpu-mechanisms--index-v2.mp4",
       "poster": "/media/ostep/cpu-mechanisms--index-poster.jpg",
       "captions": "/media/ostep/cpu-mechanisms--index.ar.vtt",
       "duration": "3:21",
-      "bytes": 5463765,
-      "sha256": "20cdb9a722845a9c09d1b99b7e23ab42f79544d039b044a6543df97b49c61487",
+      "bytes": 5462986,
+      "sha256": "eab46ece739e005cf87c34a4aca54d23881e038ad7283684e8ec2acda27392bd",
       "added": "2026-12-13"
     },
     "/book/ostep/cpu-sched-lottery/index/": {
       "label": "الفيديو التاسع · الجدولة: الحصة التناسبية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-lottery--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--cpu-sched-lottery--index-v2.mp4",
       "poster": "/media/ostep/cpu-sched-lottery--index-poster.jpg",
       "captions": "/media/ostep/cpu-sched-lottery--index.ar.vtt",
       "duration": "2:50",
-      "bytes": 4706955,
-      "sha256": "23cf92d98282ea4fd2b37c9dada9d49b34bb42171308b12e6d6ea36b3254f5b5",
+      "bytes": 4701244,
+      "sha256": "4be920e984923dc59ed75eb11f0e0e5b8db288b613fa46383a7af6f2270b4808",
       "added": "2026-12-13"
     },
     "/book/ostep/cpu-sched-mlfq/index/": {
       "label": "الفيديو الثامن · قائمة الانتظار متعددة المستويات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-mlfq--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--cpu-sched-mlfq--index-v2.mp4",
       "poster": "/media/ostep/cpu-sched-mlfq--index-poster.jpg",
       "captions": "/media/ostep/cpu-sched-mlfq--index.ar.vtt",
       "duration": "3:16",
-      "bytes": 5357897,
-      "sha256": "4b1033290e7cfdf015af92790d483249267c75294416f778a4bf93c3709f67b9",
+      "bytes": 5352658,
+      "sha256": "9c7a8c0897380b48cd7365f37ffd095b5fbdc1efd4e46784d5e8a2739a02bd6d",
       "added": "2026-12-13"
     },
     "/book/ostep/cpu-sched-multi/index/": {
       "label": "الفيديو العاشر · الجدولة على معالجات متعددة، متقدّم",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-multi--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--cpu-sched-multi--index-v3.mp4",
       "poster": "/media/ostep/cpu-sched-multi--index-poster.jpg",
       "captions": "/media/ostep/cpu-sched-multi--index.ar.vtt",
-      "duration": "2:53",
-      "bytes": 4797215,
-      "sha256": "dcdbd0f3527b6555e8bb7c5be4adad71435cfde3a4ac1909231e7e818c83ddb1",
+      "duration": "2:54",
+      "bytes": 4830660,
+      "sha256": "7f97e99103cddd946e98bfc408fa4b58a9fe3252e50db79cf8f1385eebb42cf0",
       "added": "2026-12-13"
     },
     "/book/ostep/cpu-sched/index/": {
       "label": "الفيديو السابع · الجدولة: مقدمة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--cpu-sched--index-v2.mp4",
       "poster": "/media/ostep/cpu-sched--index-poster.jpg",
       "captions": "/media/ostep/cpu-sched--index.ar.vtt",
       "duration": "3:21",
-      "bytes": 5534236,
-      "sha256": "132584f4e2a02e4e3d06b1717c74fa440dc55556e3526a3ea3096ee1c9273cca",
+      "bytes": 5529377,
+      "sha256": "9da4a6d350dc61db4b6dec1ceb675b7cd5cb372fc91ab4f570b95a50fb098171",
       "added": "2026-12-13"
     },
     "/book/ostep/dialogue-concurrency/index/": {
@@ -2498,12 +2498,12 @@
     },
     "/book/ostep/vm-api/index/": {
       "label": "الفيديو الرابع عشر · استراحة: واجهة برمجة الذاكرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-api--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-api--index-v2.mp4",
       "poster": "/media/ostep/vm-api--index-poster.jpg",
       "captions": "/media/ostep/vm-api--index.ar.vtt",
       "duration": "2:50",
-      "bytes": 4599219,
-      "sha256": "ebad08a74baa026d005c47acc943340520de40196813833797c1e19639336b30",
+      "bytes": 4602680,
+      "sha256": "09ecb01040fc98ab17687d9794b51bc54d1c74952f8f3652c0e3dd8365347826",
       "added": "2026-12-13"
     },
     "/book/ostep/vm-beyondphys/index/": {
@@ -2538,22 +2538,22 @@
     },
     "/book/ostep/vm-intro/index/": {
       "label": "الفيديو الثالث عشر · التجريد: فضاءات العناوين",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-intro--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-intro--index-v2.mp4",
       "poster": "/media/ostep/vm-intro--index-poster.jpg",
       "captions": "/media/ostep/vm-intro--index.ar.vtt",
       "duration": "2:43",
-      "bytes": 4631083,
-      "sha256": "0e1cfdfaf110e7a7b63cb406282b1745ba34e75d8ec603483c5dc8d6be835b99",
+      "bytes": 4633172,
+      "sha256": "7a7f332cc104ccb0d560ceccc1604f8652e3a62fa99fcaded84dd426dfdc8f67",
       "added": "2026-12-13"
     },
     "/book/ostep/vm-mechanism/index/": {
       "label": "الفيديو الخامس عشر · الآلية: ترجمة العناوين",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-mechanism--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-mechanism--index-v2.mp4",
       "poster": "/media/ostep/vm-mechanism--index-poster.jpg",
       "captions": "/media/ostep/vm-mechanism--index.ar.vtt",
       "duration": "2:49",
-      "bytes": 4439210,
-      "sha256": "4c663f0ec01a14eebdac844e7592ca4a029bc688c46c7fa150f05eee99896561",
+      "bytes": 4399170,
+      "sha256": "201746c4bb6ac1d900dc0576c3d6385dc43b7e28c2f290151c4c45d51bba8a4c",
       "added": "2026-12-13"
     },
     "/book/ostep/vm-paging/index/": {

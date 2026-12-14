@@ -132,6 +132,17 @@ So: find the name in the item listing, never build it. Then fetch it and check y
 with a duration before reading anything into a failure.
 (main, 14 Dec 16:02)
 
+## A name burned by a file that was held
+
+`ostep--cpu-sched-multi--index-v2.mp4` sits on item 2 and no row may ever point at it. The upload
+went out at 16:47:34; the hold arrived at 16:48:18, so it had already landed. The file is bad: its
+closing card says Chapter 11 while its closing narration still says Chapter 13, so it contradicts
+itself where the file it replaces was at least consistently wrong.
+
+Item 2 is append-only, so the name is spent. The replacement must carry a different name, and the
+check before every upload is now two-part: does this name appear in either item's listing, and does
+any row point at it? A name that exists with no row behind it is not free.
+
 ## Sources
 
 - Internet Archive Help Center, Uploading – Tips: https://help.archive.org/help/uploading-tips/
