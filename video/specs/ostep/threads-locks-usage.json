@@ -1,0 +1,191 @@
+{
+  "id": "ostep/threads-locks-usage--index",
+  "book": "ostep",
+  "title": "Lock-based Concurrent Data Structures (بنى بيانات متزامنة بالأقفال)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 29 · Lock-based Data Structures (بنى بيانات متزامنة بالأقفال)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.202
+  },
+  "scenes": [
+    {
+      "id": "ostep-29-p01",
+      "template": "title",
+      "eyebrow": "الفصل التاسع والعشرون",
+      "eyebrow_en": "Chapter 29",
+      "title": "استخدام الأقفال",
+      "title_en": "Using locks",
+      "title_px": 96,
+      "byline": "بين الإفراط والتفريط",
+      "lede": "القفل يعمل، لكن أين نضعه وكيف نختار حجمه؟ قفل ضيق يترك خطأً، وقفل واسع يقتل التوازي، وقفلان بترتيب خاطئ يجمّدان البرنامج.",
+      "stats": [
+        {
+          "value": "ضيق",
+          "label": "يترك الخطأ يمر"
+        },
+        {
+          "value": "واسع",
+          "label": "يقتل التوازي"
+        },
+        {
+          "value": "ترتيب",
+          "label": "ما يمنع الجمود"
+        }
+      ],
+      "narration": "القفل يعمل، لكن السؤال العملي كيف نستخدمه. قفل ضيّق جدًا يترك الخطأ يمر، وقفل واسع جدًا يقتل التوازي. وقفلان يُؤخذان بترتيب مختلف بين خيطين يجمّدان البرنامج. وهذا الفصل عن هذا كله.",
+      "reveal_at": "auto",
+      "duration": 17.0
+    },
+    {
+      "id": "ostep-29-p02",
+      "template": "section",
+      "kicker": "القسم 29.1 · الحجم",
+      "kicker_en": "Section 29.1 · Granularity",
+      "title": "ضيق أم واسع؟",
+      "title_en": "Fine or coarse?",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "القفل الضيق يحمي أقل ما يمكن",
+        "فيترك توازيًا أكبر",
+        "والواسع يحمي أكثر",
+        "فيأمن لكن يقلّل التوازي"
+      ],
+      "narration": "القفل الضيق يحمي أقل ما يمكن، فيترك أكبر قدر من التوازي، لكنه يحتاج دقة. والقفل الواسع يحمي أكثر فيأمن من الخطأ، لكنه يقلّل التوازي وقد يجعل الخيوط تنتظر بلا داع.",
+      "reveal_at": "auto",
+      "duration": 15.5
+    },
+    {
+      "id": "ostep-29-p03",
+      "template": "section",
+      "kicker": "القسم 29.2 · العدّاد",
+      "kicker_en": "Section 29.2 · The counter",
+      "title": "قفل واحد لعدّاد واحد",
+      "title_en": "One lock for one counter",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "القفل حول الزيادة وحدها",
+        "وهو المكان الصحيح",
+        "لكن قفلًا واحدًا لبنية كبيرة",
+        "يجعل كل خيط ينتظر كل خيط"
+      ],
+      "narration": "في مثال العدّاد القفل حول الزيادة وحدها، وهو المكان الصحيح. لكن لو حمى القفل بنية كبيرة فيها عدّادات كثيرة، لصار كل خيط ينتظر كل خيط آخر، وضاع التوازي الذي من أجله جئنا.",
+      "reveal_at": "auto",
+      "duration": 16.1
+    },
+    {
+      "id": "ostep-29-p04",
+      "template": "section",
+      "kicker": "القسم 29.3 · الجمود",
+      "kicker_en": "Section 29.3 · Deadlock",
+      "title": "ترتيب خاطئ يجمّد",
+      "title_en": "Wrong order deadlocks",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "خيط يأخذ القفل الأول ثم الثاني",
+        "وآخر يأخذ الثاني ثم الأول",
+        "فكل ينتظر ما في يد الآخر",
+        "ولا أحد يتقدم"
+      ],
+      "narration": "الجمود يحدث حين يأخذ خيط القفل الأول ثم الثاني، ويأخذ آخر الثاني ثم الأول. فكل منهما ينتظر ما في يد الآخر، ولا أحد يتقدم أبدًا. وهذا ليس خطأ في القفل بل في الترتيب.",
+      "reveal_at": "auto",
+      "duration": 15.7
+    },
+    {
+      "id": "ostep-29-p05",
+      "template": "section",
+      "kicker": "القسم 29.3 · الوقاية",
+      "kicker_en": "Section 29.3 · Prevention",
+      "title": "ترتيب واحد للجميع",
+      "title_en": "One order for everyone",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "رتّب الأقفال بعنوانها",
+        "وخذها بالترتيب نفسه دائمًا",
+        "أو خذ قفلًا واحدًا كبيرًا",
+        "فلا ينتظر أحدٌ ما في يد آخر"
+      ],
+      "narration": "الوقاية أن نتفق على ترتيب واحد. نرتّب الأقفال بعنوانها ونأخذها بالترتيب نفسه دائمًا، أو نستبدلها بقفل واحد كبير.",
+      "reveal_at": "auto",
+      "duration": 11.3
+    },
+    {
+      "id": "ostep-29-p06",
+      "template": "section",
+      "kicker": "القسم 29.4 · الإبلاغ",
+      "kicker_en": "Section 29.4 · Reporting",
+      "title": "الجمود يظهر متأخرًا",
+      "title_en": "Deadlock shows up late",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "قد يعمل البرنامج سنوات",
+        "ثم يتوقف في يوم ما",
+        "لأن الترتيب الخاطئ نادر",
+        "ولذلك تُبنى أدوات تكتشفه"
+      ],
+      "narration": "المشكلة أن الجمود قد لا يظهر في الاختبار: يعمل البرنامج سنوات ثم يتوقف في يوم ما، لأن الترتيب الخاطئ نادر. ولهذا تُبنى أدوات تحلّل الأقفال وتكتشف الدورات قبل أن تصل إلى المستخدم.",
+      "reveal_at": "auto",
+      "duration": 16.8
+    },
+    {
+      "id": "ostep-29-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "أربع قواعد",
+      "title_en": "Four rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "القفل الضيق يحمي أقل",
+        "والواسع يقلّل التوازي",
+        "والترتيب الثابت يمنع الجمود",
+        "والجمود يظهر متأخرًا فاختبره"
+      ],
+      "note": "التالي: متغيّرات الشرط، حيث لا يكفي القفل.",
+      "narration": "أربع قواعد تبقى: القفل الضيق يحمي أقل، والواسع يقلّل التوازي. والترتيب الثابت يمنع الجمود، والجمود يظهر متأخرًا فاختبره قبل أن يظهر.",
+      "reveal_at": "auto",
+      "duration": 13.0
+    },
+    {
+      "id": "ostep-29-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الانتظار بشرط",
+      "title_en": "Waiting on a condition",
+      "title_px": 96,
+      "byline": "الفصل الثلاثون · متغيّرات الشرط",
+      "url": "/book/ostep/threads-cv/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
+      "narration": "بهذا عرفنا كيف نستخدم القفل بلا أن نقتل التوازي أو نجمّد البرنامج. لكن القفل لا يكفي حين ينتظر خيط نتيجة غيره، ومن هنا متغيّرات الشرط.",
+      "reveal_at": "auto",
+      "duration": 13.2
+    }
+  ],
+  "provenance": {
+    "page": "content/ostep/threads-locks-usage--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

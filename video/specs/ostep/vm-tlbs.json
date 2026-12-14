@@ -1,0 +1,246 @@
+{
+ "id": "ostep/vm-tlbs--index",
+ "book": "ostep",
+ "title": "Paging: Faster Translations (TLBs) (ترجمات أسرع عبر مخازن الترجمة المؤقتة)",
+ "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+ "head_right": "Chapter 19 · Faster Translations (TLBs) (الفصل التاسع عشر · ترجمات أسرع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.292
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل التاسع عشر",
+   "eyebrow_en": "Chapter 19",
+   "title": "ترجمات أسرع",
+   "title_en": "Faster translations",
+   "title_px": 96,
+   "byline": "مخزن صغير على الشريحة يحفظ آخر الترجمات",
+   "lede": "الترقيم الصفحي جعل كل نفاذ يحتاج قراءة من الجدول، وهذا ما يبطئ الآلة؛ فكيف نجعل الترجمة سريعة في الحالة الشائعة؟",
+   "stats": [
+    {
+     "value": "19",
+     "label": "رقم الفصل"
+    },
+    {
+     "value": "TLB",
+     "label": "مخزن الترجمة المؤقت"
+    },
+    {
+     "value": "1",
+     "label": "نفاذ إلى الذاكرة عند الإصابة"
+    }
+   ],
+   "id": "ostep-vm-tlbs-p01",
+   "narration": "الفصل التاسع عشر: مخازن الترجمة المؤقتة. جعل الترقيم الصفحي كل نفاذ يحتاج قراءة من الجدول، وهذا بطيء، فما الحل؟",
+   "reveal_at": "auto",
+   "duration": 11.2
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الأول · البطء",
+   "kicker_en": "Part 1 · The slowness",
+   "title": "المقابلة في الذاكرة",
+   "title_en": "The mapping lives in memory",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "معلومات المقابلة تسكن في الذاكرة المادية",
+    "فالذهاب إليها قبل كل جلب أو تخزين بطيء",
+    "وإلى حد يحول دون الاستمرار",
+    "والحل مخزن صغير على الشريحة"
+   ],
+   "id": "ostep-vm-tlbs-p02",
+   "narration": "معلومات المقابلة تسكن في الذاكرة المادية، فالذهاب إليها قبل كل جلب أو تخزين بطيء إلى حد يحول دون الاستمرار. والحل مخزن صغير على الشريحة يحفظ آخر الترجمات.",
+   "reveal_at": "auto",
+   "duration": 14.8
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الثاني · الخوارزمية",
+   "kicker_en": "Part 2 · The algorithm",
+   "title": "إصابة أو إخفاق",
+   "title_en": "A hit or a miss",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "استخرج رقم الصفحة وافحص المخزن",
+    "الإصابة تصل إلى الإطار مباشرة",
+    "والإخفاق يذهب إلى الجدول",
+    "ثم يُثبّت المدخل في المخزن"
+   ],
+   "id": "ostep-vm-tlbs-p03",
+   "narration": "الخوارزمية بسيطة: استخرج رقم الصفحة، وافحص المخزن. فإن وجدت الترجمة فهي إصابة تصل بك إلى الإطار مباشرة، وإلا فإخفاق يذهب إلى الجدول ثم يُثبّت المدخل.",
+   "reveal_at": "auto",
+   "duration": 14.4
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الثالث · المثال",
+   "kicker_en": "Part 3 · The example",
+   "title": "مصفوفة عشرة أعداد",
+   "title_en": "An array of ten numbers",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "أول نفاذ يخفق ويجلب الترجمة",
+    "وبقية عناصر الصفحة تصيب",
+    "فيحوّل المخزن سلسلة إخفاقات إلى إصابة واحدة"
+   ],
+   "id": "ostep-vm-tlbs-p04",
+   "narration": "ولنرَ ذلك في مصفوفة عشرة أعداد: أول نفاذ يخفق ويجلب الترجمة، وبقية عناصر الصفحة تصيب. فالمخزن يحوّل سلسلة إخفاقات إلى إصابة واحدة.",
+   "reveal_at": "auto",
+   "duration": 12.8
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الرابع · المسؤول",
+   "kicker_en": "Part 4 · Who handles it",
+   "title": "من يعالج الإخفاق؟",
+   "title_en": "Who handles the miss?",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "في الآلات القديمة كان العتاد يتولاه",
+    "ويعرف شكل الجدول",
+    "وفي غيرها ينشأ استثناء يذهب إلى نظام التشغيل"
+   ],
+   "id": "ostep-vm-tlbs-p05",
+   "narration": "ومن يعالج الإخفاق؟ في الآلات القديمة كان العتاد يتولاه ويعرف شكل الجدول. وفي غيرها ينشأ استثناء يذهب إلى نظام التشغيل ليعالجه.",
+   "reveal_at": "auto",
+   "duration": 12.5
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الخامس · المحتويات",
+   "kicker_en": "Part 5 · Contents",
+   "title": "ماذا داخل المخزن؟",
+   "title_en": "What is inside the TLB?",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "بضع عشرات من المداخل",
+    "وترابط تام، فأي ترجمة قد تسكن أي موضع",
+    "والمدخل يحمل الرقمين معًا",
+    "ومعها بتات الصلاحية والقذارة"
+   ],
+   "id": "ostep-vm-tlbs-p06",
+   "narration": "والمخزن المعتاد يحوي بضع عشرات من المداخل، ويعمل بترابط تام، فأي ترجمة قد تسكن أي موضع. والمدخل يحمل الرقمين معًا، ومعها بتات الصلاحية والقذارة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  },
+  {
+   "template": "section",
+   "kicker": "القسم السادس · التبديل",
+   "kicker_en": "Part 6 · Context switch",
+   "title": "ترجمات بلا معنى",
+   "title_en": "Translations that no longer mean anything",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "عند تبديل العملية تصير الترجمات القديمة بلا معنى",
+    "فإما يُفرَّغ المخزن كله",
+    "وإما يحمل كل مدخل معرّفًا لفضاء عناوينه"
+   ],
+   "id": "ostep-vm-tlbs-p07",
+   "narration": "وعند تبديل العملية تصير الترجمات القديمة بلا معنى. فإما يُفرَّغ المخزن كله، وإما يحمل كل مدخل معرّفًا لفضاء عناوينه.",
+   "reveal_at": "auto",
+   "duration": 11.7
+  },
+  {
+   "template": "section",
+   "kicker": "القسم السابع · الإحلال",
+   "kicker_en": "Part 7 · Replacement",
+   "title": "أي مدخل نستبدل؟",
+   "title_en": "Which entry do we replace?",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "المخزن يمتلئ، فلا بد من استبدال",
+    "سياسة كالأقل استعمالًا حديثًا تقلّل الإخفاقات",
+    "وغيرها يختار عشوائيًا"
+   ],
+   "id": "ostep-vm-tlbs-p08",
+   "narration": "وإذا امتلأ المخزن وأردنا إدخال ترجمة جديدة، فأي مدخل نستبدل؟ سياسة كالأقل استعمالًا حديثًا تحاول تقليل الإخفاقات، وغيرها يختار عشوائيًا.",
+   "reveal_at": "auto",
+   "duration": 13.3
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الثامن · مدخل حقيقي",
+   "kicker_en": "Part 8 · A real entry",
+   "title": "مدخل من معالج قديم",
+   "title_en": "An entry from an old processor",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "عشرون بتًا للعنوان الافتراضي",
+    "وتسعة عشر فقط، لأن نصف الفضاء للمستخدم",
+    "وأربعة وعشرون بتًا للإطار"
+   ],
+   "id": "ostep-vm-tlbs-p09",
+   "narration": "وخذ مدخلًا حقيقيًا من معالج قديم شهير: عشرون بتًا للعنوان الافتراضي، لكن تسعة عشر فقط لأن نصف الفضاء للمستخدم، وأربعة وعشرون بتًا للإطار.",
+   "reveal_at": "auto",
+   "duration": 13.4
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "أربع قواعد",
+   "title_en": "Four rules",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "المخزن يحفظ آخر الترجمات",
+    "والإصابة تتجاوز الجدول",
+    "والتبديل يفرض تفريغه أو وسمه",
+    "والسياسة تحدّد أي مدخل يبقى"
+   ],
+   "note": "الفصل التالي: كيف نصغّر الجداول نفسها.",
+   "id": "ostep-vm-tlbs-p10",
+   "narration": "أربع قواعد تبقى: المخزن يحفظ آخر الترجمات، والإصابة تتجاوز الجدول، والتبديل يفرض تفريغه أو وسمه. والسياسة تحدّد أي مدخل يبقى.",
+   "reveal_at": "auto",
+   "duration": 12.4
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "جداول أصغر",
+   "title_en": "Smaller tables",
+   "title_px": 96,
+   "byline": "الفصل العشرون · جداول صفحات أصغر",
+   "url": "/book/ostep/vm-smalltables/index/",
+   "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+   "id": "ostep-vm-tlbs-p11",
+   "narration": "بهذا صارت الترجمة سريعة في الحالة الشائعة. في الفصل التالي نعود إلى الجداول نفسها: كيف نصغّرها بعد أن كبرت؟",
+   "reveal_at": "auto",
+   "duration": 10.9
+  }
+ ],
+ "provenance": {
+  "page": "content/ostep/vm-tlbs--index.md",
+  "narration_source": "Written for this lesson from the chapter pages and voiced by Achird through the main agent; the spec keeps the voiced words verbatim"
+ },
+ "version": 1
+}

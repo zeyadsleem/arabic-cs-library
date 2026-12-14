@@ -163,3 +163,40 @@ frame pulled at an arbitrary second can show a bare card that is complete in the
 video. mit-6100l/lecture-09's list card is still pre-reveal at 95s. Sampling for
 review should use the reveal moment (the pipeline's own probes render both states
 and the gate checks both), not a fixed interval.
+
+## A hot chapter is fixed upstream, not with pre-gain
+
+A chapter whose source clips sit near full scale lands over the -2.0 dBTP true-peak
+standard, and the mux's limiter then runs correction passes that pull the delivered
+loudness below target. Measured on ostep/threads-intro, 2026-12-14: first delivery
+was -17.0 LUFS at -2.4 dBTP after three limiter passes, a full LU under every other
+chapter in the same book.
+
+Attenuating the source clips by 1 dB changed nothing: loudnorm renormalises to its
+target, so the mux still measured -1.77 dBTP on pass one and -1.82 on pass two. A
+pre-gain moves level, not crest factor, and the crest factor is what pushes the peaks
+into the limiter.
+
+What worked: a light peak limiter on the source clips before the build
+(`alimiter=level_in=1:limit=0.63`, about -4 dBFS), then the normal build. The mux
+needed no correction pass and delivered -16.5 LUFS at -2.4 dBTP on the same content.
+Do that for any chapter that comes in hot, and keep the voice as the only thing
+touched: cards, spec and captions do not change.
+
+## The running head names the chapter, the h1 names the card
+
+The head's Arabic line and the row label both carry the chapter's Arabic
+title; the h1 carries the card's own subject line. They must never disagree
+about which chapter the frame belongs to, even when both are short enough to
+fit. A head that reads `Chapter 29 · Lock-based Data Structures` on the Latin
+side and `استخدام الأقفال` on the Arabic side tells an Arabic reader the
+chapter is called something else than the Latin side does, and nothing on the
+frame flags it. Closing cards already work this way: the teaser line and the
+chapter title under it are separate fields.
+
+The head is 23px and sits in a flex row with the book head, so a long chapter
+title steals width from the Latin side and wraps both. Measure a candidate with
+`check_spec.py --heads` before rendering cards; shortening the Latin side is
+the usual fix, and dropping the repeated chapter number from the Arabic
+parenthetical buys about 18 characters when the Latin side already says
+`Chapter NN`.

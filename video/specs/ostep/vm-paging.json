@@ -1,0 +1,246 @@
+{
+ "id": "ostep/vm-paging--index",
+ "book": "ostep",
+ "title": "Paging: Introduction (مقدمة في الترقيم الصفحي)",
+ "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+ "head_right": "Chapter 18 · Paging: Introduction (الفصل الثامن عشر · مقدمة في الترقيم الصفحي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.406
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "الفصل الثامن عشر",
+   "eyebrow_en": "Chapter 18",
+   "title": "مقدمة في الترقيم الصفحي",
+   "title_en": "Paging: introduction",
+   "title_px": 88,
+   "byline": "وحدات ثابتة الحجم بدل القطع المتغيرة",
+   "lede": "النهج الثاني لمحاكاة الذاكرة: صفحات وإطارات ثابتة الحجم، وجدول لكل عملية، وثمن يُدفع في كل نفاذ.",
+   "stats": [
+    {
+     "value": "18",
+     "label": "رقم الفصل"
+    },
+    {
+     "value": "16",
+     "label": "بايت في الصفحة في المثال"
+    },
+    {
+     "value": "4",
+     "label": "مدخلات الجدول في المثال"
+    }
+   ],
+   "id": "ostep-vm-paging-p01",
+   "narration": "الفصل الثامن عشر: مقدمة في الترقيم الصفحي. رأينا أن المقاطع متغيّرة الحجم تُجزّئ الذاكرة، فنجرّب الآن النهج الثاني: وحدات ثابتة الحجم.",
+   "reveal_at": "auto",
+   "duration": 13.2
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الأول · النهجان",
+   "kicker_en": "Part 1 · Two approaches",
+   "title": "من القطع إلى الوحدات",
+   "title_en": "From segments to fixed units",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "النهج الأول قطع متغيّرة الحجم",
+    "وهي التي تُجزّئ المساحة وتصعّب التخصيص",
+    "والنهج الثاني وحدات ثابتة الحجم",
+    "فتزول الصعوبة من أصلها"
+   ],
+   "id": "ostep-vm-paging-p02",
+   "narration": "النهج الأول كان قطعًا متغيّرة الحجم، وهي التي تُجزّئ المساحة وتصعّب التخصيص. والنهج الثاني يقسّم المساحة إلى وحدات ثابتة، فتزول هذه الصعوبة من أصلها.",
+   "reveal_at": "auto",
+   "duration": 14.4
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الثاني · المثال",
+   "kicker_en": "Part 2 · The example",
+   "title": "فضاء صغير بأربع صفحات",
+   "title_en": "A tiny address space",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "فضاء العناوين 64 بايت",
+    "وأربع صفحات حجم كل واحدة 16 بايت",
+    "والذاكرة المادية ثمانية أطر",
+    "فتوضع كل صفحة في أي إطار حر"
+   ],
+   "id": "ostep-vm-paging-p03",
+   "narration": "ولنأخذ مثالًا صغيرًا: فضاء عناوين حجمه 64 بايت، مقسوم إلى أربع صفحات حجم كل واحدة 16 بايت. والذاكرة المادية ثمانية أطر بالحجم نفسه، فتوضع كل صفحة في أي إطار حر.",
+   "reveal_at": "auto",
+   "duration": 15.3
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الثالث · الترجمة",
+   "kicker_en": "Part 3 · Translation",
+   "title": "رقم صفحة وإزاحة",
+   "title_en": "Page number and offset",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "العنوان ينقسم إلى رقم صفحة وإزاحة",
+    "والجدول يقابل رقم الصفحة برقم إطار",
+    "وتبقى الإزاحة كما هي داخل الإطار"
+   ],
+   "id": "ostep-vm-paging-p04",
+   "narration": "والعنوان الافتراضي ينقسم إلى رقم صفحة وإزاحة. والجدول يقابل رقم الصفحة برقم إطار مادي، وتبقى الإزاحة كما هي داخل الإطار.",
+   "reveal_at": "auto",
+   "duration": 12.0
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الرابع · الحجم",
+   "kicker_en": "Part 4 · Size",
+   "title": "جدول ضخم",
+   "title_en": "The table gets big",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "فضاء 32 بت بصفحات 4 ك.ب",
+    "يعطي نحو مليون مدخل لكل عملية",
+    "وبأربعة بايتات للمدخل يصير الجدول أربعة ميغابايت"
+   ],
+   "id": "ostep-vm-paging-p05",
+   "narration": "ولكن الجدول نفسه يصير ضخمًا: فضاء 32 بت بصفحات 4 ك.ب يعطي نحو مليون مدخل لكل عملية. وبأربعة بايتات للمدخل، يصير الجدول أربعة ميغابايت.",
+   "reveal_at": "auto",
+   "duration": 13.2
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الخامس · المدخل",
+   "kicker_en": "Part 5 · The entry",
+   "title": "ماذا في المدخل؟",
+   "title_en": "What is in an entry?",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الجدول مصفوفة تُفهرس برقم الصفحة",
+    "ومدخلها يحمل رقم الإطار المادي",
+    "ومعه بتات: صالحة، وحماية، ومُسّت"
+   ],
+   "id": "ostep-vm-paging-p06",
+   "narration": "وأبسط صورة للجدول مصفوفة تُفهرس برقم الصفحة، ومدخلها يحمل رقم الإطار المادي. ومعه بتات تقول أهي صالحة، ومن يقرأها أو يكتب فيها، وهل مُسّت.",
+   "reveal_at": "auto",
+   "duration": 13.5
+  },
+  {
+   "template": "section",
+   "kicker": "القسم السادس · الثمن",
+   "kicker_en": "Part 6 · The cost",
+   "title": "نفاذان بدل واحد",
+   "title_en": "Two accesses instead of one",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "كل نفاذ يحتاج قراءة إضافية من الجدول",
+    "والعتاد يحتاج سجلًا يقول أين الجدول",
+    "فالنفاذ الواحد يصير نفاذين"
+   ],
+   "id": "ostep-vm-paging-p07",
+   "narration": "وللترقيم الصفحي ثمن: كل نفاذ إلى الذاكرة يحتاج قراءة إضافية من الجدول. والعتاد يحتاج سجلًا يقول أين جدول الصفحات، فالنفاذ الواحد يصير نفاذين.",
+   "reveal_at": "auto",
+   "duration": 13.8
+  },
+  {
+   "template": "section",
+   "kicker": "القسم السابع · التتبّع",
+   "kicker_en": "Part 7 · The trace",
+   "title": "حلقة على مصفوفة",
+   "title_en": "A loop over an array",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "حلقة تهيّئ مصفوفة",
+    "كل تحميل وكل تخزين يحتاج ترجمة",
+    "فتتضاعف نفاذات الذاكرة",
+    "قبل حساب جلب التعليمة نفسها"
+   ],
+   "id": "ostep-vm-paging-p08",
+   "narration": "ولنتبّع ذلك في حلقة بسيطة تهيّئ مصفوفة: كل تحميل وكل تخزين يحتاج ترجمة. فتتضاعف نفاذات الذاكرة في التتبّع، وذلك قبل أن نحسب جلب التعليمة نفسها.",
+   "reveal_at": "auto",
+   "duration": 13.9
+  },
+  {
+   "template": "section",
+   "kicker": "القسم الثامن · الحساب",
+   "kicker_en": "Part 8 · The balance",
+   "title": "ماذا كسبنا وماذا دفعنا",
+   "title_en": "What we gained and what we paid",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "كسبنا: لا تجزئة خارجية ومرونة في فضاء متناثر",
+    "ودفعنا: ذاكرة تمتلئ بالجداول",
+    "وآلة أبطأ إن لم نتعامل معها بعناية"
+   ],
+   "id": "ostep-vm-paging-p09",
+   "narration": "فماذا كسبنا؟ لا تجزئة خارجية، ومرونة في استخدام فضاء متناثر. وماذا دفعنا؟ ذاكرة تمتلئ بالجداول، وآلة أبطأ إن لم نتعامل معها بعناية.",
+   "reveal_at": "auto",
+   "duration": 12.9
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "أربع قواعد",
+   "title_en": "Four rules",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "الوحدات الثابتة تُلغي التجزئة الخارجية",
+    "والعنوان رقم صفحة وإزاحة",
+    "والجدول يقابل الصفحة بإطار",
+    "وثمنه بطء وذاكرة للجداول"
+   ],
+   "note": "الفصل التالي: كيف نجعل الترجمة سريعة.",
+   "id": "ostep-vm-paging-p10",
+   "narration": "أربع قواعد تبقى: الوحدات الثابتة تُلغي التجزئة الخارجية، والعنوان رقم صفحة وإزاحة، والجدول يقابل الصفحة بإطار. وثمنه بطء وذاكرة للجداول.",
+   "reveal_at": "auto",
+   "duration": 13.3
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الترجمة السريعة",
+   "title_en": "Faster translations",
+   "title_px": 96,
+   "byline": "الفصل التاسع عشر · مخزن الترجمة المؤقت",
+   "url": "/book/ostep/vm-tlbs/index/",
+   "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+   "id": "ostep-vm-paging-p11",
+   "narration": "بهذا صار عندنا ترقيم صفحي يعمل، لكنه بطيء ويكلّف ذاكرة. في الفصل التالي نرى كيف نجعل الترجمة سريعة بلا أن ندفع هذا الثمن في كل نفاذ.",
+   "reveal_at": "auto",
+   "duration": 13.0
+  }
+ ],
+ "provenance": {
+  "page": "content/ostep/vm-paging--index.md",
+  "narration_source": "Written for this lesson from the chapter pages and voiced by Achird through the main agent; the spec keeps the voiced words verbatim"
+ },
+ "version": 1
+}

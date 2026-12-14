@@ -1,0 +1,259 @@
+{
+ "id": "go-tour/methods--index",
+ "book": "go-tour",
+ "title": "Methods and interfaces (الطرق والواجهات)",
+ "head_left": "A Tour of Go (جولة Go التفاعلية)",
+ "head_right": "Chapter 5 · Methods and interfaces (الفصل الخامس · الطرق والواجهات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.526
+ },
+ "scenes": [
+  {
+   "id": "go-tour-methods-p01",
+   "template": "title",
+   "eyebrow": "الوحدة الخامسة في الجولة",
+   "eyebrow_en": "The tour's fifth module",
+   "title": "الطرق والواجهات",
+   "title_en": "Methods and interfaces",
+   "title_px": 96,
+   "byline": "ستة وعشرون درسًا · من المستقبِل إلى الواجهة",
+   "lede": "من الطريقة التي تُعرَّف على نوع، إلى المستقبِل المؤشري، ثم الواجهة التي تُنفَّذ ضمنيًا وقيمها المعدومة والأخطاء والقرّاء.",
+   "stats": [
+    {
+     "value": "26",
+     "label": "درسًا في الوحدة"
+    },
+    {
+     "value": "0",
+     "label": "أصناف في Go"
+    },
+    {
+     "value": "*T",
+     "label": "المستقبِل المؤشري"
+    }
+   ],
+   "narration": "نصل إلى الوحدة الخامسة: الطرق والواجهات. لا أصناف في Go، لكن لكل نوع أن يحمل طرقه، ولكل واجهة أن تُنفَّذ ضمنيًا. ستة وعشرون درسًا، تبدأ بمستقبِل صغير وتنتهي بقارئ للأخطاء والصور.",
+   "reveal_at": "auto",
+   "duration": 16.8
+  },
+  {
+   "id": "go-tour-methods-p02",
+   "template": "section",
+   "kicker": "الدرس الأول · الطرق",
+   "kicker_en": "Lesson 1 · Methods",
+   "title": "لا أصناف، بل طرق على الأنواع",
+   "title_en": "No classes, only methods on types",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الطريقة دالة لها وسيط خاص يسمّى المستقبِل",
+    "المستقبِل يُكتب بين func واسم الطريقة",
+    "لكل نوع أن يحمل طرقه، ولو لم يكن بنية",
+    "والطريقة ليست سوى دالة، والاستدعاء يخفي المستقبِل"
+   ],
+   "narration": "لا توجد أصناف في Go، لكن يمكنك تعريف طرق على الأنواع. الطريقة دالة لها وسيط خاص يسمّى المستقبِل، ويُكتب بين func واسم الطريقة. في المثال طريقة Abs على النوع Vertex، ومستقبِلها اسمه v.",
+   "reveal_at": "auto",
+   "duration": 17.2
+  },
+  {
+   "id": "go-tour-methods-p03",
+   "template": "section",
+   "kicker": "الدرس الأول · المثال",
+   "kicker_en": "Lesson 1 · The example",
+   "title": "طريقة على بنية",
+   "title_en": "A method on a struct",
+   "title_px": 96,
+   "code": "type Vertex struct {\n\tX, Y float64\n}\n\nfunc (v Vertex) Abs() float64 {\n\treturn math.Sqrt(v.X*v.X + v.Y*v.Y)\n}\n\nfunc main() {\n\tv := Vertex{3, 4}\n\tfmt.Println(v.Abs())\n}",
+   "code_caption": "من الصفحة: Abs بمستقبِل قيمي من النوع Vertex",
+   "narration": "هذه طريقة Abs على النوع Vertex، ومستقبِلُها قيمة لا مؤشر. تحسب طول المتجه من إحداثييه، ثم تُستدعى في main كأنها دالة عادية. والوسيط الذي بين func واسم الطريقة هو المستقبِل.",
+   "reveal_at": "auto",
+   "duration": 16.3
+  },
+  {
+   "id": "go-tour-methods-p04",
+   "template": "section",
+   "kicker": "الدرس الثاني · أي نوع",
+   "kicker_en": "Lesson 2 · Any type",
+   "title": "الطريقة على نوع من حزمتك",
+   "title_en": "A method on a type of your own package",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "يمكن أن تحمل الأنواع العددية طرقًا أيضًا",
+    "MyFloat نوع عددي له طريقة Abs",
+    "لا تُعرَّف الطريقة إلا على نوع في الحزمة نفسها",
+    "والأنواع المدمجة مثل int لا تُضاف إليها طرق"
+   ],
+   "narration": "ويمكن للأنواع التي ليست بنى أن تحمل طرقًا، مثل MyFloat في المثال. والشرط أن يكون نوع المستقبِل معرَّفًا في الحزمة نفسها، فلا تُضاف طريقة إلى int.",
+   "reveal_at": "auto",
+   "duration": 14.1
+  },
+  {
+   "id": "go-tour-methods-p05",
+   "template": "section",
+   "kicker": "الدرس الثالث · المستقبِل المؤشري",
+   "kicker_en": "Lesson 3 · Pointer receivers",
+   "title": "مستقبِل يشير، فيعدّل",
+   "title_en": "A pointer receiver can modify",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "المستقبِل المؤشري يُكتب بالصيغة *T",
+    "والنوع T نفسه لا يكون مؤشرًا مثل *int",
+    "الطريقة على *Vertex تعدّل القيمة الأصلية",
+    "والمستقبِل القيمي يعمل على نسخة"
+   ],
+   "narration": "المستقبِل المؤشري يُكتب بالصيغة *T، وهو ما يجعل الطريقة قادرة على تعديل القيمة التي يشير إليها المستقبِل. والمستقبِل القيمي يعمل على نسخة، فلا يغيّر الأصل.",
+   "reveal_at": "auto",
+   "duration": 14.9
+  },
+  {
+   "id": "go-tour-methods-p06",
+   "template": "section",
+   "kicker": "الدرس الثالث · المثال",
+   "kicker_en": "Lesson 3 · The example",
+   "title": "Scale تعدّل البنية",
+   "title_en": "Scale modifies the struct",
+   "title_px": 96,
+   "code": "func (v *Vertex) Scale(f float64) {\n\tv.X = v.X * f\n\tv.Y = v.Y * f\n}\n\nfunc main() {\n\tv := Vertex{3, 4}\n\tv.Scale(10)\n\tfmt.Println(v.Abs())\n}",
+   "code_caption": "من الصفحة: Scale على *Vertex، فالتعديل يصل إلى البنية نفسها",
+   "narration": "هنا طريقة Scale معرَّفة على النوع *Vertex، أي بمستقبِل مؤشري. تضرب الإحداثيين في معامل واحد فتتغيّر البنية نفسها، ولو حُذفت النجمة لعملت على نسخة.",
+   "reveal_at": "auto",
+   "duration": 14.2
+  },
+  {
+   "id": "go-tour-methods-p07",
+   "template": "section",
+   "kicker": "الدرس الرابع · الوصول غير المباشر",
+   "kicker_en": "Lesson 4 · Indirection",
+   "title": "v.Scale تعني (&v).Scale",
+   "title_en": "v.Scale means (&v).Scale",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الدالة ذات الوسيط المؤشري تطلب مؤشرًا صريحًا",
+    "والطريقة تقبل قيمة أو مؤشرًا عند الاستدعاء",
+    "v.Scale(5) تُفسَّر على أنها (&v).Scale(5)",
+    "وفي الاتجاه المعاكس p.Abs() تعني (*p).Abs()"
+   ],
+   "narration": "الدالة التي تأخذ مؤشرًا تطلب مؤشرًا صريحًا، أما الطريقة فتقبل قيمة أو مؤشرًا عند الاستدعاء. لذلك تُفسَّر v.Scale على أنها (&v).Scale، وتُفسَّر p.Abs على أنها (*p).Abs.",
+   "reveal_at": "auto",
+   "duration": 15.9
+  },
+  {
+   "id": "go-tour-methods-p08",
+   "template": "section",
+   "kicker": "الدرس الخامس · الواجهات",
+   "kicker_en": "Lesson 5 · Interfaces",
+   "title": "مجموعة من التواقيع",
+   "title_en": "A set of method signatures",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "نوع الواجهة مجموعة من تواقيع الطرق",
+    "وقيمة الواجهة تحمل أي قيمة تنفّذ تلك الطرق",
+    "التنفيذ ضمني، بلا كلمة محجوزة",
+    "ولذلك يمكن أن يكون التنفيذ في أي حزمة"
+   ],
+   "narration": "نوع الواجهة مجموعة من تواقيع الطرق، وقيمة الواجهة تحمل أي قيمة تنفّذها. والتنفيذ ضمني: لا تصريح بنيّة التنفيذ ولا كلمة محجوزة، فيمكن أن يكون في أي حزمة.",
+   "reveal_at": "auto",
+   "duration": 14.7
+  },
+  {
+   "id": "go-tour-methods-p09",
+   "template": "section",
+   "kicker": "الدرس السادس · قيم الواجهات",
+   "kicker_en": "Lesson 6 · Interface values",
+   "title": "زوج من قيمة ونوع",
+   "title_en": "A pair of value and type",
+   "title_px": 88,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "قيمة الواجهة زوج من قيمة ونوع فعلي",
+    "والطريقة المستدعاة هي طريقة النوع الكامن",
+    "قيمة كامنة معدومة تعني مستقبِلًا معدومًا",
+    "وواجهة معدومة كلها تؤدي إلى panic عند الاستدعاء"
+   ],
+   "narration": "داخليًا قيمة الواجهة زوج من قيمة ونوع فعلي، والطريقة التي تُستدعى هي طريقة النوع الكامن. وإن كانت القيمة الكامنة معدومة استُدعيت الطريقة بمستقبِل معدوم، أما الواجهة المعدومة كلها فتؤدي إلى panic.",
+   "reveal_at": "auto",
+   "duration": 18.2
+  },
+  {
+   "id": "go-tour-methods-p10",
+   "template": "section",
+   "kicker": "الدرس السابع · الواجهة الفارغة",
+   "kicker_en": "Lesson 7 · The empty interface",
+   "title": "أي قيمة، ثم نؤكّد نوعها",
+   "title_en": "Any value, then assert its type",
+   "title_px": 84,
+   "item_px": 33,
+   "item_pad": 18,
+   "items": [
+    "الواجهة الفارغة interface{} تقبل كل نوع",
+    "و any اسم بديل لها",
+    "الصيغة t := i.(T) تأخذ القيمة الكامنة أو تُحدث panic",
+    "والصيغة t, ok := i.(T) تختبر النوع بلا panic"
+   ],
+   "narration": "الواجهة الفارغة تقبل قيمًا من أي نوع، و any اسم بديل لها. والتأكيد t := i.(T) يستخرج القيمة الكامنة، والصيغة بقيمتين t, ok تختبر النوع بلا panic.",
+   "reveal_at": "auto",
+   "duration": 14.1
+  },
+  {
+   "id": "go-tour-methods-p11",
+   "template": "takeaway",
+   "eyebrow": "ما يبقى",
+   "eyebrow_en": "What stays",
+   "title": "أربع أدوات",
+   "title_en": "Four tools",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 18,
+   "items": [
+    "الطريقة دالة لها مستقبِل",
+    "المستقبِل المؤشري يعدّل، والقيمي ينسخ",
+    "الواجهة تُنفَّذ ضمنيًا بمجموعة طرق",
+    "التأكيد والتبديل يصلان إلى النوع الفعلي"
+   ],
+   "note": "بقية الوحدة: Stringer والأخطاء والقرّاء والصور.",
+   "narration": "أربع أدوات تبقى: الطريقة دالة لها مستقبِل، والمستقبِل المؤشري يعدّل بينما القيمي ينسخ. والواجهة تُنفَّذ ضمنيًا بمجموعة طرق، ثم يأتي التأكيد والتبديل للوصول إلى النوع الفعلي.",
+   "reveal_at": "auto",
+   "duration": 16.4
+  },
+  {
+   "id": "go-tour-methods-p12",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "من الواجهات إلى البرمجة العامة",
+   "title_en": "From interfaces to generics",
+   "title_px": 96,
+   "byline": "الوحدة السادسة · البرمجة العامة",
+   "url": "/book/go-tour/generics/index/",
+   "note": "A Tour of Go — The Go Authors (BSD-3-Clause)",
+   "narration": "بهذا تنتهي الوحدة الخامسة. في التالية ننتقل إلى البرمجة العامة: معاملات الأنواع والأنواع العامة.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "src/lib/tour/translations/methods.json",
+  "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
