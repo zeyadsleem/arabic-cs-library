@@ -1,0 +1,190 @@
+{
+  "id": "ostep/threads-sema--index",
+  "book": "ostep",
+  "title": "Semaphores (الإشارات)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 31 · Semaphores (الفصل الحادي والثلاثون · الإشارات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.4
+  },
+  "provenance": {
+    "page": "content/ostep/threads-sema--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-31-p01",
+      "template": "title",
+      "eyebrow": "الفصل الحادي والثلاثون",
+      "eyebrow_en": "Chapter 31",
+      "title": "الإشارات",
+      "title_en": "Semaphores",
+      "title_px": 96,
+      "byline": "قفل وشرط في عدّاد",
+      "lede": "بدائية واحدة تحمل قيمة صحيحة، ويقوم سلوكها كله على قيمتها الابتدائية. بها تبني قفلًا، وبها ترتّب حدثين، وبها تحلّ المخزن المحدود.",
+      "stats": [
+        {
+          "value": "sem_wait",
+          "label": "تنقص وتنتظر"
+        },
+        {
+          "value": "sem_post",
+          "label": "تزيد وتوقظ"
+        },
+        {
+          "value": "0",
+          "label": "قيمة القفل الحر"
+        }
+      ],
+      "narration": "الإشارة كائن يحمل قيمة صحيحة، وسلوكها كله يتحدد بقيمتها الابتدائية. بها تبني قفلًا، وبها ترتّب حدثين، وبها تحل مشكلة المخزن المحدود. وهذا الفصل عن هذه البدائية الواحدة.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-31-p02",
+      "template": "section",
+      "kicker": "القسم 31.1 · التعريف",
+      "kicker_en": "Section 31.1 · Definition",
+      "title": "انقص وانتظر",
+      "title_en": "Wait and post",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "sem_wait تنقص القيمة أو تنتظر",
+        "sem_post تزيد وتوقظ واحدًا",
+        "والقيمة السالبة عدد المنتظرين",
+        "وكل ذلك يحدث ذرّيًا"
+      ],
+      "narration": "الدالة sem_wait تنقص قيمة الإشارة، فإن صارت سالبة نام المستدعي في الطابور. والدالة sem_post تزيد القيمة وتوقظ واحدًا إن كان ثمة منتظر، وقيمة الإشارة السالبة تساوي عدد المنتظرين.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-31-p03",
+      "template": "section",
+      "kicker": "القسم 31.2 · قفل",
+      "kicker_en": "Section 31.2 · As a lock",
+      "title": "إشارة ثنائية",
+      "title_en": "Binary semaphore",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "قيمتها الابتدائية واحد",
+        "فتعمل قفلًا كاملًا",
+        "الأول يدخل والثاني ينام",
+        "sem_post يوقظه بعدها"
+      ],
+      "narration": "اجعل القيمة الابتدائية واحدًا فتصير الإشارة قفلًا كاملًا. الخيط الأول ينقصها إلى صفر فيدخل، والثاني ينقصها إلى سالب واحد فينام حتى يستدعي الأول sem_post.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-31-p04",
+      "template": "section",
+      "kicker": "القسم 31.3 · ترتيب",
+      "kicker_en": "Section 31.3 · Ordering",
+      "title": "انتظار الحدث",
+      "title_en": "Waiting for an event",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "قيمتها الابتدائية صفر",
+        "فالأب ينتظر والابن ينفّذ",
+        "ثم sem_post يوقظ الأب",
+        "هكذا ترتّب الأحداث"
+      ],
+      "narration": "أما في الترتيب فاجعل القيمة الابتدائية صفرًا، فينتظر الأب عند sem_wait حتى ينفّذ الابن. ثم يستدعي الابن sem_post فيزيد القيمة ويوقظ أباه، فترتّب الإشارة الأحداث لا الوصول فقط.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-31-p05",
+      "template": "section",
+      "kicker": "القسم 31.4 · المخزن",
+      "kicker_en": "Section 31.4 · The buffer",
+      "title": "إشارتان وقفل",
+      "title_en": "Two semaphores and a lock",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "واحدة للامتلاء وأخرى للفراغ",
+        "وقفل للاستبعاد المتبادل",
+        "ترتيب النداءات يمنع الجمود",
+        "وحده لا يكفي"
+      ],
+      "narration": "في المخزن المحدود تحتاج إشارتين، واحدة تعدّ الفراغ وأخرى تعدّ الامتلاء، وقفلًا للاستبعاد المتبادل. وترتيب النداءات هو ما يمنع الجمود، فإن عكسته نام المنتج والمستهلك معًا إلى الأبد.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-31-p06",
+      "template": "section",
+      "kicker": "القسم 31.5 و31.6",
+      "kicker_en": "Sections 31.5 and 31.6",
+      "title": "قارئ وكاتب وفلاسفة",
+      "title_en": "Readers, writers, philosophers",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أقفال القارئ والكاتب تسمح بقارئين",
+        "والفلاسفة يتقاسمون خمس أطباق",
+        "كل واحد يمسك شوكة وينتظر",
+        "فالاعتماد الدائري هو الجمود"
+      ],
+      "narration": "في أقفال القارئ والكاتب يسمح القفل لعدة قراء معًا ويمنع الكاتب وحده. وفي فلاسفة المائدة يمسك كل فيلسوف شوكة وينتظر الثانية، فينشأ اعتماد دائري لا ينكسر إلا بكسر الاعتماد نفسه.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-31-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "القيمة الابتدائية تحدّد الدور",
+        "والسالب عدد المنتظرين",
+        "والترتيب يمنع الجمود"
+      ],
+      "note": "التالي: أخطاء التزامن، حين يعمل كل شيء ويظهر العيب متأخرًا.",
+      "narration": "ثلاث قواعد تبقى: القيمة الابتدائية هي التي تحدد دور الإشارة، والقيمة السالبة تخبرك بعدد المنتظرين، وترتيب النداءات هو ما يمنع الجمود.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "id": "ostep-31-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حين يظهر العيب متأخرًا",
+      "title_en": "When the bug shows up late",
+      "title_px": 96,
+      "byline": "الفصل الثاني والثلاثون · أخطاء التزامن",
+      "url": "/book/ostep/threads-bugs/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
+      "narration": "بهذا صارت الأقفال والمتغيّرات الشرطية والإشارات أدوات في يدك. لكن البرامج المتزامنة تُخفي عيوبها حتى تعمل تحت حمل لم تتوقعه، وهذا ما نراه بعد قليل.",
+      "reveal_at": "auto",
+      "duration": 15
+    }
+  ]
+}
