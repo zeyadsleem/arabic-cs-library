@@ -1,0 +1,75 @@
+"""Tests for qc.head_notes: figures and ordinals at the start of a card line.
+
+The fault these cover is the one no string gate can see: the spec is right and the
+rendered line is not. A head or a closing note that opens with a figure reorders in
+the RTL container, so the check reports rather than fails.
+"""
+import os
+import sys
+import unittest
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import qc  # noqa: E402
+
+
+def spec(**kw):
+    base = {"book": "500-lines", "head_left": "500 Lines or Less (خمسمئة سطر أو أقل)",
+            "head_right": "Chapter 1", "scenes": []}
+    base.update(kw)
+    return base
+
+
+def closing(note):
+    return [{"id": "s9", "template": "closing", "title": "x", "url": "/a/", "note": note}]
+
+
+class HeadNotes(unittest.TestCase):
+    def test_clean_spec_has_no_notes(self):
+        self.assertEqual(qc.head_notes({"head_left": "Mathematics for Computer Science",
+                                        "head_right": "Chapter 13 · Planar graphs",
+                                        "scenes": closing("Hello Algo — krahets (CC BY-NC-SA 4.0)")}), [])
+
+    def test_bilingual_head_opening_with_a_numeral(self):
+        notes = qc.head_notes(spec())
+        self.assertEqual(len(notes), 1)
+        self.assertIn("head_left", notes[0])
+
+    def test_arabic_only_head_opening_with_a_numeral_is_quiet(self):
+        # A bare numeral in an Arabic-only line is the ordinary numeral case and
+        # renders in place; only the bilingual head reorders.
+        self.assertEqual(qc.head_notes({"head_left": "500 سطر أو أقل"}), [])
+
+    def test_head_opening_with_a_figure_and_no_arabic(self):
+        self.assertEqual(qc.head_notes({"head_right": "500 Lines or Less"}), [])
+
+    def test_head_opening_with_a_figure_ordinal(self):
+        notes = qc.head_notes({"head_right": "13th chapter"})
+        self.assertEqual(len(notes), 1)
+        self.assertIn("ordinal", notes[0])
+
+    def test_head_opening_with_a_word_ordinal(self):
+        notes = qc.head_notes({"head_left": "Third try"})
+        self.assertEqual(len(notes), 1)
+        self.assertIn("ordinal", notes[0])
+
+    def test_arabic_ordinal_word_is_quiet(self):
+        self.assertEqual(qc.head_notes({"head_right": "الفصل الثالث عشر: الرسوم المستوية"}), [])
+
+    def test_closing_note_opening_with_a_digit(self):
+        notes = qc.head_notes({"scenes": closing("500 Lines or Less — Michael DiBernardo (CC BY)")})
+        self.assertEqual(len(notes), 1)
+        self.assertIn("closing note", notes[0])
+
+    def test_closing_note_with_a_digit_inside_is_quiet(self):
+        self.assertEqual(qc.head_notes({"scenes": closing("CC BY-NC-SA 4.0 — krahets")}), [])
+
+    def test_closing_note_without_a_note_is_quiet(self):
+        self.assertEqual(qc.head_notes({"scenes": closing("")}), [])
+
+    def test_only_the_closing_scene_is_read(self):
+        scenes = [{"id": "s1", "template": "takeaway", "note": "500 things"}]
+        self.assertEqual(qc.head_notes({"scenes": scenes}), [])
+
+
+if __name__ == "__main__":
+    unittest.main()

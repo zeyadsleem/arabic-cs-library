@@ -284,6 +284,14 @@ def main(argv=None):
         if found:
             problems[path] = found
 
+    # Reported on every run, never a failure: the head and the closing note are
+    # drawn plain-escaped, so a numeral at the start of either reorders on screen
+    # while the spec string stays right. A note is the only thing that sees it.
+    lead_notes = []
+    for path, spec, _found in loaded:
+        for note in qc.head_notes(spec):
+            lead_notes.append(f"{os.path.basename(path)}: {note}")
+
     floor, floor_specs = _coverage_floor()
     partial = floor_specs is not None and checked < floor_specs
     coverage_problem = None if partial else qc.coverage_floor_problem(drift_checked, floor)
@@ -298,6 +306,10 @@ def main(argv=None):
     print(f"closing cards: {drift_checked} checked against the destination page's "
           f"chapter number, {drift_unchecked} unchecked (no Latin chapter number on "
           f"the card, or no number in the destination page's title)")
+    if lead_notes:
+        print(f"lead notes: {len(lead_notes)} card line(s) open with a figure or an ordinal")
+        for note in lead_notes:
+            print(f"  note: {note}")
     if floor is not None and drift_checked > floor:
         print(f"closing-card coverage rose to {drift_checked} from {floor}; raise the "
               f"floor in {COVERAGE_FLOOR}.")

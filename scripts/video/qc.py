@@ -1166,23 +1166,64 @@ def gate_captions(problems):
     return list(problems)
 
 
-def head_notes(spec):
-    """Running heads likely to reorder, reported and never enforced.
+_ORDINAL_WORDS = {
+    "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth",
+    "ninth", "tenth", "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth",
+    "sixteenth", "seventeenth", "eighteenth", "nineteenth", "twentieth", "thirtieth",
+    "fortieth", "fiftieth",
+}
 
-    A bilingual head that opens with a numeral flips it to the far end in RTL:
-    "500 Lines or Less (خمسمئة سطر أو أقل)" renders as "Lines or Less 500". The
-    head is plain-escaped by design, so no gate can see it; a note puts it in
-    front of whoever reads the build output instead of leaving it to an eye.
+
+def _opens_with_ordinal(text):
+    """True when the line starts with an ordinal, figure or word: 13th, 3rd, Third."""
+    text = (text or "").strip()
+    if re.match(r"^\d+(?:st|nd|rd|th)\b", text, re.IGNORECASE):
+        return True
+    word = re.match(r"^([A-Za-z]+)", text)
+    return bool(word) and word.group(1).lower() in _ORDINAL_WORDS
+
+
+def head_notes(spec):
+    """Lines that open with a figure or an ordinal, reported and never enforced.
+
+    Three shapes, all the same fault: the spec string is right and the rendered
+    line is not, so no gate that reads the string can catch it.
+
+    - A head that opens with a numeral inside a bilingual line flips it to the far
+      end in RTL: "500 Lines or Less (خمسمئة سطر أو أقل)" renders as "Lines or Less 500".
+    - A head that opens with an ordinal invents a count in a place that is a label.
+    - A closing note that opens with a digit does the same as the first: the note
+      "500 Lines or Less - Michael DiBernardo (CC BY)" rendered as "Lines or Less -
+      Michael DiBernardo (CC BY) 500", with the number thrown to the far end of the
+      line. That one shipped: the card was right in the spec and wrong on screen.
+
+    The head and the note are drawn plain-escaped by design, so no gate can see the
+    reorder; a note puts it in front of whoever reads the build output instead of
+    leaving it to an eye. It costs nothing, so it runs on every build.
     """
     notes = []
     for key in ("head_left", "head_right"):
         text = (spec.get(key) or "").strip()
-        if not text or not any(_is_arabic(ch) for ch in text):
+        if not text:
             continue
-        if re.match(r"^\d", text) and re.search(r"[A-Za-z]", text):
+        if _opens_with_ordinal(text):
+            notes.append(f"{key} opens with an ordinal: {text!r} - a running head is a "
+                         f"label, not a count, and an ordinal at the start of an RTL "
+                         f"line either invents a number or moves it")
+        if re.match(r"^\d", text) and any(_is_arabic(ch) for ch in text) \
+                and re.search(r"[A-Za-z]", text):
             notes.append(f"{key} opens with a numeral inside a bilingual head: "
                          f"{text!r} - RTL can flip the numeral to the far end, so put "
                          f"it inside the Arabic parenthetical")
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        note = (scene.get("note") or "").strip()
+        if re.match(r"^\d", note):
+            notes.append(f"{scene.get('id', '?')}: the closing note opens with a digit: "
+                         f"{note!r} - in the RTL container the numeral is thrown to the "
+                         f"far end of the line, so the card renders as '... (CC BY) 500' "
+                         f"while the spec reads correctly")
     return notes
 
 
