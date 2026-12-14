@@ -146,6 +146,11 @@ getting-started clip is the case that settled it: the book already gives its `ba
 and an invented ordinal is a false claim about the book's structure while a missing one is
 merely incomplete. Its label is البدء مع هونو.
 
+One row in that book carries no label on purpose: `/book/devops-roadmap/general/faq/`. It is a
+reference page rather than a step in the course, so an ordinal would tell a reader it sits in
+the sequence when it does not, and its title is not ours to invent. A closing card that needs
+to send a reader there names the page instead. (main, 14 Dec 14:07)
+
 ## A pre-raise mp4 left at the final path passes every gate
 
 The mux normalises the narration in two passes: it encodes the picture with the
