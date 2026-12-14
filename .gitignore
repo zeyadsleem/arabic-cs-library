@@ -39,3 +39,8 @@ content-src/learn-ocaml/mimetype
 
 # Generated static lesson payloads, copied from the content build.
 /static/lesson-payload/
+
+# check-licence-cards writes its per-card report into the checkout; it is a run
+# artefact, not a record. Named rather than a scripts/*.tsv glob so a real table
+# added under scripts/ is never silently ignored.
+scripts/licence-cards.tsv
