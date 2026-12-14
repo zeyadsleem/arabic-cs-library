@@ -344,7 +344,14 @@ def printed_arabic_half(title):
     return (arabic or "").strip()
 
 
-_LABEL_CHROME = re.compile(r"^(?:الفيديو|الفصل|الجزء)\b")
+# The words a label may open with as chrome. A closed list on purpose: an open-ended
+# strip will eventually eat a real word, and a gate that goes green on a card it did not
+# really match is worse than one that is noisy.
+LABEL_CHROME_WORDS = ("الفيديو", "المحاضرة", "الحلقة", "الفصل", "الجزء", "الباب")
+
+
+def label_parts(label):
+    return [p.strip() for p in " ".join((label or "").split()).split("·")]
 
 
 def label_name(label):
@@ -355,11 +362,33 @@ def label_name(label):
     on 14 Dec that forcing a title to be label-form would flatten the cards into the
     bylines. The chrome can run to more than one segment: mathematics-for-cs labels read
     "الفصل الأول · الجزء الثاني · المقولات", where both leading segments are chrome.
+
+    Only the words in LABEL_CHROME_WORDS count as chrome. A title that legitimately
+    begins with one of them keeps it, because the strip never reaches a segment that is
+    the name.
     """
-    parts = [p.strip() for p in " ".join((label or "").split()).split("·")]
-    while len(parts) > 1 and _LABEL_CHROME.match(parts[0]):
+    parts = label_parts(label)
+    while len(parts) > 1 and parts[0].split(" ")[0] in LABEL_CHROME_WORDS:
         parts.pop(0)
     return " · ".join(p for p in parts if p).strip()
+
+
+def label_chrome_unknown(label):
+    """The first word of a label that opens with a single word that is not known chrome.
+
+    "الدرس الأول · المجموعات" is the case: if الدرس is chrome the list needs it, and if it
+    is part of the name the card should print it. Either way a person has to look, so the
+    gate says the word rather than guessing which it is.
+    """
+    parts = label_parts(label)
+    if len(parts) < 2:
+        return ""
+    first = parts[0].split(" ")[0]
+    if first in LABEL_CHROME_WORDS:
+        return ""
+    if len(parts[0].split(" ")) > 2:
+        return ""
+    return first
 
 
 _ARABIC_ANYWHERE = re.compile("[\u0621-\u064a]")
@@ -413,6 +442,12 @@ def _closing_distinct_case(card_title, card_title_en, page_title, label=None):
         return _closing_line_key(str(t or "").replace("`", ""))
 
     if label:
+        unknown = label_chrome_unknown(label)
+        if unknown and _k(arabic) != _k(label_name(label)):
+            return False, (
+                f"opens its destination's label with {unknown!r}, which is not one of the known "
+                f"chrome words ({', '.join(LABEL_CHROME_WORDS)}); if it is chrome the list needs "
+                f"it, and if it is part of the name the card should print it")
         label = label_name(label)
         if _k(arabic) != _k(label):
             return False, (
@@ -474,6 +509,10 @@ _CLOSING_DISTINCT_FIXTURES = [
      "no label, a shortening of the name still fails"),
     ("من السؤال إلى البيانات", "From the question to the data", "", "الفيديو الرابع · من السؤال إلى البيانات", True,
      "a label's ordinal is chrome and the title prints the name"),
+    ("الحلقة المفقودة", "The missing loop", "", "الفيديو الثالث · الحلقة المفقودة", True,
+     "a title that legitimately begins with a chrome word keeps it"),
+    ("المجموعات", "Sets", "", "الدرس الأول · المجموعات", False,
+     "a label opening with a word outside the chrome list fails and names the word"),
     ("API", "API", "API", None, True, "no label, a destination that prints no Arabic at all"),
     ("التشغيل الآلي", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", None, False,
      "no label, Arabic line invented"),
