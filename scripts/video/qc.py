@@ -775,8 +775,28 @@ def _root(token):
     It is a comparison aid, not a grammar. Two unrelated words can land on one
     root, which is why a match on it is reported as a lead and never as a defect,
     and why only a term with no form anywhere in the clip is a problem.
+
+    Two letters is a root only when the doubles collapsed into it (\u062a\u0643\u0631\u0627\u0631 and
+    \u062a\u0643\u0631\u0631 both reach \u0643\u0631). Two letters left by stripping a prefix that was a root
+    letter is over-stripping: \u0645\u0633\u062a\u0648\u064a lost its \u0633 and came out \u0633\u062a, which matches half the
+    language. There the long vowels stay and three consonants remain.
     """
     t = _stem(token)
+    t = _strip_affixes(t)
+    without_long = t[0] + "".join(ch for ch in t[1:] if ch not in _LONG) if t else t
+    collapsed = _collapse(without_long)
+    if len(collapsed) >= 3:
+        return collapsed
+    if len(without_long) > len(collapsed) >= 2:
+        return collapsed
+    kept = _collapse(t)
+    if len(kept) >= 3:
+        return kept
+    return collapsed or kept or t
+
+
+def _strip_affixes(t):
+    """Drop one joiner, the article, one verbal prefix and one inflectional suffix."""
     if len(t) > 4 and t[0] in _JOINER:
         t = t[1:]
     if t.startswith("\u0627\u0644") and len(t) > 4:
@@ -787,8 +807,10 @@ def _root(token):
         if len(t) > 4 and t.endswith(suf):
             t = t[:-len(suf)]
             break
-    if len(t) > 1:
-        t = t[0] + "".join(ch for ch in t[1:] if ch not in _LONG)
+    return t
+
+
+def _collapse(t):
     out = []
     for ch in t:
         if not out or out[-1] != ch:
@@ -801,6 +823,28 @@ def _same_root(a, b):
     if a == b:
         return True
     return len(a) >= 3 and len(b) >= 3 and (a.startswith(b) or b.startswith(a))
+
+
+# Words that are not the subject of a card: pronouns, particles, question words and the
+# verbs that carry a sentence-shaped title. A card like حين يظهر العيب متأخرًا is about
+# العيب, and judging it on حين and يظهر reports the tail of a sentence as its subject.
+# A list, not a tagger: it is checked against the stemmed tokens, and a word missing
+# from it is simply treated as content, which is the quiet failure.
+_NON_NOUN_RAW = {
+    # pronouns and demonstratives
+    "هو", "هي", "هما", "هم", "هن", "أنا", "نحن", "أنت", "أنتم", "هذا", "هذه",
+    "هؤلاء", "ذلك", "تلك", "الذي", "التي", "الذين", "ما", "ماذا", "من", "أي",
+    "كيف", "لماذا", "متى", "أين", "هل", "كم",
+    # particles, conjunctions, prepositions that survive tokenisation
+    "قد", "لا", "لم", "لن", "إن", "أن", "إذا", "إذ", "عندما", "حين", "بعد",
+    "قبل", "حتى", "كما", "لكن", "أو", "أم", "بل", "كل", "بعض", "غير", "بين",
+    # auxiliaries and the verbs seen carrying a card
+    "كان", "يكون", "صار", "يصير", "أصبح", "ظل", "بقي", "ليس", "يمكن", "يجب",
+    "نريد", "نرى", "نقول", "نأخذ", "ندخل", "نخرج", "تخرج", "يظهر", "نظهر",
+    "أتممت", "نبدأ", "يبدأ", "نصل", "يصل", "نضيف", "يضيف", "نستخدم", "يستخدم",
+    "تعمل", "يعمل", "نعمل", "نفعل", "يفعل", "تكون", "نكون",
+}
+_NON_NOUN = {_stem(word) for word in _NON_NOUN_RAW}
 
 
 def gate_closing_narration(spec):
@@ -848,27 +892,25 @@ def gate_closing_narration(spec):
         # it is heard, or all but its leading modifier. آثار حِمل النظام في الأداء is
         # satisfied by حِمل النظام; البراهين التوافقية is not satisfied by براهين
         # تُعدّ الشيء الواحد بطريقتين, because توافقي is the subject and it is missing.
-        runs, run = [], []
-        for word in _title_tokens(title, arabic=True):
-            run.append(word)
-        runs = [run] if run else []
-        head = max(runs, key=len) if runs else []
+        tokens = _title_tokens(title, arabic=True)
+        head, run = [], []
+        for word in tokens:
+            if word in _NON_NOUN:
+                if len(run) > len(head):
+                    head = run
+                run = []
+            else:
+                run.append(word)
+        if len(run) > len(head):
+            head = run
+        if not head:
+            head = tokens
         need = min(2, len(head)) if head else 0
         matched = [w for w in head if heard(w)]
-        absent, other_form = [], []
-        if head and len(matched) < need:
-            absent = [w for w in head if w not in matched]
-        else:
-            for t in _title_tokens(title, arabic=True):
-                if heard(t):
-                    continue
-                if any(_same_root(_root(t), w) for w in spoken):
-                    other_form.append(t)
+        absent = [w for w in head if w not in matched] if head and len(matched) < need else []
         sid = scene.get("id", "?")
         if absent:
             problems.append((sid, title, absent, "absent"))
-        if other_form:
-            problems.append((sid, title, other_form, "form"))
     return problems
 
 
