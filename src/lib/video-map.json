@@ -2498,12 +2498,12 @@
     },
     "/book/ostep/vm-api/index/": {
       "label": "الفيديو الرابع عشر · استراحة: واجهة برمجة الذاكرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-api--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-api--index-v2.mp4",
       "poster": "/media/ostep/vm-api--index-poster.jpg",
       "captions": "/media/ostep/vm-api--index.ar.vtt",
       "duration": "2:50",
-      "bytes": 4599219,
-      "sha256": "ebad08a74baa026d005c47acc943340520de40196813833797c1e19639336b30",
+      "bytes": 4602680,
+      "sha256": "09ecb01040fc98ab17687d9794b51bc54d1c74952f8f3652c0e3dd8365347826",
       "added": "2026-12-13"
     },
     "/book/ostep/vm-beyondphys/index/": {
