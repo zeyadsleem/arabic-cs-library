@@ -75,10 +75,6 @@ video/specs/missing-semester/debugging-profiling.json	missing-semester-debugging
 video/specs/missing-semester/development-environment.json	missing-semester-development-environment-p11	accept	the card names the same page in fewer or different words; the page prints: تصحيح الأخطاء وتوصيف الأداء
 video/specs/missing-semester/shipping-code.json	missing-semester-shipping-code-p11	accept	the card names the same page in fewer or different words; the page prints: البرمجة بالوكلاء
 video/specs/missing-semester/version-control.json	missing-semester-version-control-p11	accept	the card names the same page in fewer or different words; the page prints: تغليف الشيفرة ونشرها
-video/specs/mit-6100l/lecture-01-introduction.json	mit-6100l-l01-p12	fix	the card names the same page in fewer or different words; the page prints: المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع
-video/specs/mit-6100l/lecture-08.json	mit-6100l-l08-p10	accept	the card names the same page in fewer or different words; the page prints: المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم
-video/specs/mit-6100l/lecture-22-big-oh-and-theta.json	mit-6100l-l22-p11	accept	the card names the destination in different or fewer words than its label; the label prints: الفيديو الثالث والعشرون · المحاضرة 23: أمثلة على أصناف التعقيد (Complexity Classes)
-video/specs/mit-6100l/lecture-23-complexity-classes.json	mit-6100l-l23-p11	accept	the destination has no video yet, so there is no label and the card carries the page's printed Arabic
 video/specs/mooc/part-1--1-getting-started.json	mooc-part-1-1-p09	accept	the card names the same page in fewer or different words; the page prints: المعلومات من المستخدم
 video/specs/mooc/part-10--1-class-hierarchies.json	mooc-part-10-1-p09	accept	the card names the same page in fewer or different words; the page prints: مُعدِّلات الوصول
 video/specs/mooc/part-11--1-list-comprehensions.json	mooc-part-11-1-p09	accept	the card names the same page in fewer or different words; the page prints: المزيد من الإدراكات
