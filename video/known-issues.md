@@ -908,3 +908,24 @@ site is broken rather than the card. So check a closing card's url against the p
 the clip before reading its wording. A match is a defect, never a deliberate loop.
 
 Found by the pipeline owner during the closing-label sweep, 2026-12-14.
+
+## mit-6100l lectures 03, 14 to 21: body cards sit a few pixels out
+
+Eight of the mit-6100l lectures specced on 14 December have body cards that are the
+same card as delivered but not pixel-identical. The kicker, the English line at the
+left margin, the Arabic title, the items and the code block are all present and the
+type scale is right; the gaps between them are a few pixels out.
+
+Measured on lecture-16's second card, at the end of the scene with every reveal done:
+mean 3.12 at best. Sliding the render against the frame from -16 to +16 px does not
+improve it, so it is not a shift. A type-scale sweep does not reach the threshold
+either: 0.80 of the spec's sizes reads 3.22 and 1.00 reads 6.19.
+
+Lectures 10, 11, 12 and 13 reproduce within the threshold once
+`.title-en{text-align:left!important}` is on the card, which every section and
+takeaway card of these lectures now carries.
+
+The repair is a per-card pass that sets `item_pad` and `item_px` from the frame, one
+card at a time, not a sweep. Main parked it on 14 December until the seven missing
+specs are written, so these eight are deferred rather than forgotten. Nothing in the
+specs is wrong about what the cards say; what is out is the spacing between the parts.
