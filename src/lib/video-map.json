@@ -3398,12 +3398,12 @@
     },
     "/book/backend-first-principles/validation/client-vs-server/": {
       "label": "الفيديو التاسع · تحقق الواجهة لطيف، وتحقق الخادم أمان",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--validation--client-vs-server.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--validation--client-vs-server-v2.mp4",
       "poster": "/media/backend-first-principles/validation--client-vs-server-poster.jpg",
       "captions": "/media/backend-first-principles/validation--client-vs-server.ar.vtt",
-      "duration": "1:04",
-      "bytes": 1800008,
-      "sha256": "bb4d7973cd1b90dc8fbc37b94ca5c0a95c1d6fffb574928cfc0ac9fb0a79ddd9",
+      "duration": "1:05",
+      "bytes": 1895600,
+      "sha256": "23be3fab88ac6758e97cb2d37232a27953c311bb25b3d02a227f45647a2d475f",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/databases/schema-and-constraints/": {
@@ -3508,12 +3508,12 @@
     },
     "/book/backend-first-principles/databases/indexes-and-performance/": {
       "label": "الفيديو الثاني عشر · الفهارس وثمن القراءة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--indexes-and-performance.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--indexes-and-performance-v2.mp4",
       "poster": "/media/backend-first-principles/databases--indexes-and-performance-poster.jpg",
       "captions": "/media/backend-first-principles/databases--indexes-and-performance.ar.vtt",
       "duration": "1:02",
-      "bytes": 1627655,
-      "sha256": "1f5c8689f05eb032cb732070f76c5a35d4460c5e4fe453f807bc89ef6ea08ecd",
+      "bytes": 1732806,
+      "sha256": "ee0baf98aa71f089f70f2c22915cf7876de943348d431807595b3aeadced24a2",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/rest-design/pagination-and-filtering/": {
@@ -3618,12 +3618,12 @@
     },
     "/book/backend-first-principles/layers/middlewares/": {
       "label": "الفيديو العاشر · البرمجيات الوسيطة: دوالّ بين المراحل",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--layers--middlewares.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--layers--middlewares-v2.mp4",
       "poster": "/media/backend-first-principles/layers--middlewares-poster.jpg",
       "captions": "/media/backend-first-principles/layers--middlewares.ar.vtt",
       "duration": "0:56",
-      "bytes": 1553282,
-      "sha256": "e946d7e5f2681f62b53e4c7b25191a1d6093a31afff590f1691c019b937d1e39",
+      "bytes": 1629170,
+      "sha256": "1c82361b8b27695b8bffad34039a08acd9a0573f15a700c80ed9b330b0daa87d",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/layers/request-context/": {
@@ -3638,12 +3638,12 @@
     },
     "/book/backend-first-principles/rest-design/design-first/": {
       "label": "الفيديو الحادي عشر · صمّم العقد قبل أن تكتب الشيفرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--rest-design--design-first.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--rest-design--design-first-v2.mp4",
       "poster": "/media/backend-first-principles/rest-design--design-first-poster.jpg",
       "captions": "/media/backend-first-principles/rest-design--design-first.ar.vtt",
       "duration": "0:56",
-      "bytes": 1581600,
-      "sha256": "ff5675431d7eb939d257e2a7d5b44e5edd8d12f6eb20a8b6a2641e04f6df6e3d",
+      "bytes": 1649713,
+      "sha256": "29888bc7a7535209c2a69b4d570118c35ab1fa56d0223fcb3de863dbd624ea1a",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch04-math-data-types/sec-sequences/": {
@@ -3948,22 +3948,22 @@
     },
     "/book/backend-first-principles/serialization/formats/": {
       "label": "الفيديو السابع · الصيغ النصية والثنائية، وقواعد JSON",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--serialization--formats.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--serialization--formats-v2.mp4",
       "poster": "/media/backend-first-principles/serialization--formats-poster.jpg",
       "captions": "/media/backend-first-principles/serialization--formats.ar.vtt",
       "duration": "1:02",
-      "bytes": 1633082,
-      "sha256": "c50262f7a2fe8f7bd4e5ae1e64f501d56a4adbe8e769607184d19aaffb10ef2f",
+      "bytes": 1747925,
+      "sha256": "755c0dcfe8849983afef6f6e876e60be0be99ee229a1646fab274df3609c07cc",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/auth/stateful-and-stateless/": {
       "label": "الفيديو الثامن · ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--auth--stateful-and-stateless.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--auth--stateful-and-stateless-v2.mp4",
       "poster": "/media/backend-first-principles/auth--stateful-and-stateless-poster.jpg",
       "captions": "/media/backend-first-principles/auth--stateful-and-stateless.ar.vtt",
-      "duration": "0:57",
-      "bytes": 1579864,
-      "sha256": "a2f0bc57bf8557e4961eac6af717e7e3b84c6fdb2e007993609553d5902aee26",
+      "duration": "0:58",
+      "bytes": 1703068,
+      "sha256": "f1f4c7cd899d2de301db61e44980ef2459039307645d5339516712b1029fd3b1",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/object-storage-part-2/ranges-and-streaming/": {
