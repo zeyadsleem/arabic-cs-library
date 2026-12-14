@@ -61,13 +61,47 @@ pattern-built links would have shipped dead)
 
 ## devops-roadmap's ordinals are not in book order
 
-The book's labels were assigned as videos were published, not as the book reads: getting-started
-carries الحادي والعشرون on the book's first page, devsecops is الثامن عشر, platform التاسع عشر
-and cloud العشرون, though the book runs devops, devsecops, cloud, sre, platform. New pages
-appended in page order today (learning-plan 22, scenario-questions 23, devops 24, sre 25,
-dataops 26, mlops 27, aiops 28) make that visible rather than causing it. The book needs either
-one renumber pass in reading order or its ordinals dropped from the labels; that is the owner's
-decision, recorded here so the next person does not read the sequence as a rule. (main, 14 Dec 14:17)
+Its labels were assigned as videos were published, not as the book reads: getting-started carries
+الحادي والعشرون on the book's first page, devsecops is الثامن عشر, platform التاسع عشر and cloud
+العشرون, though the book runs devops, devsecops, cloud, sre, platform. Seven pages arrived in one
+afternoon, which would have printed two numbering systems at once, so those seven carry their
+page's own printed name with no ordinal, and the older labels stay untouched. The book needs either
+one renumber pass in reading order or its ordinals dropped; that is the owner's decision.
+(main, 14 Dec 14:20)
+
+## use-the-index-luke is held, so one page carries a video and no row
+
+The whole book is parked until its owner answers the licence question: the site grants no reuse
+licence, so an Arabic translation of it may not be publishable at all. That is why
+`/book/use-the-index-luke/sql-clustering/index/` has a served, hash-verified clip and no row. The
+omission is deliberate, not an oversight, and nothing about that page is broken. Do not wire it,
+do not re-upload it, and do not read a missing row there as a fault until the book is released.
+(main, 14 Dec 14:19)
+
+## A page's own printed name is the authority for its label
+
+Where a page prints its own name, that string wins over anyone's memory of it and over a tidier
+spelling: learning-plan's title line reads خطّة التعلّم, so the row carries that and not خطة.
+(main, 14 Dec 14:20)
+
+## A name on item 1 with no row pointing at it is not a free name
+
+A plain name that already exists on item 1 is taken even when no row points at it. Reusing it
+overwrites a stored object that the item history will not bring back, and it leaves a future
+reader with a file that looks like the served one and is not. Check both items for the exact name
+before every upload, and treat "no row points at it" as no evidence that the name is free.
+
+Five names are in exactly that state today, from the morning ingest that ran before this rule:
+`ostep--threads-dialogue--index.mp4`, `ostep--dialogue-persistence--index.mp4`,
+`ostep--file-journaling--index.mp4`, `ostep--file-lfs--index.mp4`, `ostep--dist-intro--index.mp4`.
+All five sit on item 1 with no row pointing at them. The served files for those pages are the
+`-v2` pair uploaded beside them, and the rows name the `-v2` names. Leave the item-1 objects
+alone; they are evidence of what was ingested, not the served file.
+
+The state is not rare: of the 347 mp4 names on item 1, 79 have no row pointing at them, because
+most of those pages are now served from item 2 under a `-v2` name. Read the map, never the item
+listing, to learn what a page serves.
+(main, 14 Dec 14:27; item counts read from the item-1 and item-2 metadata the same minute)
 
 ## Sources
 
