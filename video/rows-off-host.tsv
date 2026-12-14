@@ -1,7 +1,3 @@
 # rows whose video is not served from the archive, with the reason each is still out.
 # A row here is a row waiting on a decision or an upload; the list can only go down.
 # page	reason
-/book/hono/middleware-third-party/index/	archive copy is a different build; closing frame differs from the served one, with main for a per-row pick
-/book/use-the-index-luke/sql-where-clause-bind-parameters/index/	archive copy differs only in container: frames at 30 s and 90 s identical, durations equal; awaiting main's go-ahead to repoint
-/book/use-the-index-luke/sql-where-clause-functions-over-indexing/index/	archive copy differs only in container: frames at 30 s and 90 s identical, durations equal; awaiting main's go-ahead to repoint
-/book/use-the-index-luke/sql-where-clause-searching-for-ranges/index/	archive copy differs only in container: frames at 30 s and 90 s identical, durations equal; awaiting main's go-ahead to repoint
