@@ -1,5 +1,75 @@
 {
   "videos": {
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/index/": {
+      "label": "الفصل الأول · الجزء الأول · ما هو البرهان؟",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--index.ar.vtt",
+      "duration": "1:01",
+      "bytes": 1539848,
+      "sha256": "0e1135a22f32bf93bc3e8fe598ce7c4dc2a4105d4a91384e6eda5eaaa5099f27",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/": {
+      "label": "الفصل الأول · الجزء الثالث · المحمولات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-predicates.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.ar.vtt",
+      "duration": "1:12",
+      "bytes": 1863421,
+      "sha256": "9ab1b34d704961cfe2e759225f2888903215c1a1beb7237d93f5878303a7b383",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/": {
+      "label": "الفصل الأول · الجزء الرابع · المنهج المسلَّماتي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-axiomatic-method.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-axiomatic-method-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-axiomatic-method.ar.vtt",
+      "duration": "1:20",
+      "bytes": 2123690,
+      "sha256": "70219b25da01b95e8eda243bf17df9d3d8924e41a5c80eecf34281631de0f64e",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-our-axioms/": {
+      "label": "الفصل الأول · الجزء الخامس · مسلَّماتنا",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-our-axioms.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-our-axioms-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-our-axioms.ar.vtt",
+      "duration": "1:29",
+      "bytes": 2323107,
+      "sha256": "363988b3045722b2e97cbe78bb481c73d53cb1a98a99916f74de4af310077ed3",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-implication/": {
+      "label": "الفصل الأول · الجزء السادس · إثبات الاستلزام",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proving-implication.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication.ar.vtt",
+      "duration": "1:13",
+      "bytes": 1886530,
+      "sha256": "707e312f78cf4d3674be9c63e7012b737e6ffa5b483d5eb1ca1786aa1ff1cfdd",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-cases/": {
+      "label": "الفصل الأول · الجزء الثامن · البرهان بالحالات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proof-by-cases.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases.ar.vtt",
+      "duration": "1:31",
+      "bytes": 2388277,
+      "sha256": "14fd5ddc0c5242b05e8bad7a090e4eb30cfe09821ffbc19b0b64b41a0333f143",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-contradiction/": {
+      "label": "الفصل الأول · الجزء التاسع · البرهان بالتناقض",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proof-by-contradiction.mp4",
+      "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction.ar.vtt",
+      "duration": "1:17",
+      "bytes": 2033996,
+      "sha256": "b1b52b4a1397779519c54fd7509e9182bf443c9253deae7afb977d699df3c270",
+      "added": "2026-12-14"
+    },
     "/book/500-lines/blockcode/index/": {
       "label": "الفيديو الأول · بلوك كود: أدوات برمجة بصرية",
       "src": "https://archive.org/download/arabic-cs-library-videos/500-lines--blockcode--index.mp4",
@@ -1038,9 +1108,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-propositions.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions.ar.vtt",
-      "duration": "2:31",
-      "bytes": 3326014,
-      "sha256": "e16f2f294aa82860c38b6e95925f2c729e92f744b83583e91be51a999e0d1f07",
+      "duration": "1:25",
+      "bytes": 2314503,
+      "sha256": "974f13f8a75d7183ec1edbc411ff1d3bf0d2d2990b60f80b279f93810ce4a477",
       "added": "2026-12-12"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-iff/": {
@@ -1049,8 +1119,8 @@
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-iff-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-iff.ar.vtt",
       "duration": "1:31",
-      "bytes": 2250174,
-      "sha256": "2c89c981cf81978158312c99bb3e41368824faf47fc5c4e2c5f123b3addbb1e6",
+      "bytes": 2252275,
+      "sha256": "7c2a1e701b96bc56d4e0af985231662a87f371b7a7b60f0b4ed52414fae3d50b",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/": {
