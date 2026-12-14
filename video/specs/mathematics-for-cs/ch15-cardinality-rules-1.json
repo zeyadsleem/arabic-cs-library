@@ -195,13 +195,13 @@
    "id": "mcs-15-1-p10",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "البراهين التوافقية",
-   "title_en": "Combinatorial Proofs",
+   "title": "المتتاليات مع التكرار",
+   "title_en": "Sequences with Repetitions",
    "title_px": 84,
-   "byline": "القسم ١٥٫١",
-   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-combinatorial-proofs/",
+   "byline": "القسم ١٥٫٦",
+   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-sequences-with-repetitions/",
    "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
-   "narration": "صار عندك خمس قواعد: تقابل، وجداء، وجمع، وقسمة، ومعامل ذي الحدّين. والجزء التالي يستعملها في براهين تُعدّ الشيء الواحد بطريقتين.",
+   "narration": "صار عندك خمس قواعد: تقابل، وجداء، وجمع، وقسمة، ومعامل ذي الحدّين. والجزء التالي يسأل: ماذا لو تكرّر العنصر في الاختيار؟",
    "reveal_at": "auto",
    "duration": 13
   }
