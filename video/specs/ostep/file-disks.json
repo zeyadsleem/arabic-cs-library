@@ -1,0 +1,190 @@
+{
+  "id": "ostep/file-disks--index",
+  "book": "ostep",
+  "title": "Hard Disk Drives (محرّكات الأقراص الصلبة)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 37 · Hard Disk Drives (محرّكات الأقراص الصلبة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.4
+  },
+  "provenance": {
+    "page": "content/ostep/file-disks--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-37-p01",
+      "template": "title",
+      "eyebrow": "الفصل السابع والثلاثون",
+      "eyebrow_en": "Chapter 37",
+      "title": "محرّكات الأقراص الصلبة",
+      "title_en": "Hard disk drives",
+      "title_px": 88,
+      "byline": "مصفوفة قطاعات تدور",
+      "lede": "قرص صلب بسيط: أسطوانات ومسارات وقطاعات تدور تحت رأس. ومن هذه الهندسة تُحسب الأزمنة الثلاثة التي بُني عليها كل نظام ملفات بعده.",
+      "stats": [
+        {
+          "value": "512",
+          "label": "بايت في القطاع"
+        },
+        {
+          "value": "بحث",
+          "label": "أغلى الأزمنة"
+        },
+        {
+          "value": "مصعد",
+          "label": "جدولة تشبه المصعد"
+        }
+      ],
+      "narration": "القرص الصلب مصفوفة قطاعات، لكنها مصفوفة تدور تحت رأس يتحرك. ومن هذه الهندسة البسيطة تُحسب أزمنة البحث والدوران والنقل، وبها بُني كل نظام ملفات بعده.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-37-p02",
+      "template": "section",
+      "kicker": "القسم 37.1 · الواجهة",
+      "kicker_en": "Section 37.1 · The interface",
+      "title": "مصفوفة قطاعات",
+      "title_en": "An array of sectors",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "القطاع وحدة من 512 بايت",
+        "مرقّمة من صفر إلى n-1",
+        "والقرص كله مصفوفة واحدة",
+        "والواجهة بهذه البساطة"
+      ],
+      "narration": "الواجهة بسيطة: القرص مصفوفة من القطاعات، والقطاع وحدة من خمسمئة واثني عشر بايت، مرقّمة من صفر إلى n ناقص واحد. وكل تعقيد القرص مخفي وراء هذه الواجهة البسيطة.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-37-p03",
+      "template": "section",
+      "kicker": "القسم 37.2 · الهندسة",
+      "kicker_en": "Section 37.2 · Geometry",
+      "title": "أسطوانات ومسارات",
+      "title_en": "Platters and tracks",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أقراص متراكبة تدور معًا",
+        "وكل سطح مقسّم إلى مسارات",
+        "والمسار مقسّم إلى قطاعات",
+        "ورأس واحد لكل سطح"
+      ],
+      "narration": "القرص أقراص متراكبة تدور معًا، وكل سطح منها مقسّم إلى مسارات دائرية، وكل مسار مقسّم إلى قطاعات. ولكل سطح رأس يقرأ ويكتب، وكل الأرؤس تتحرك معًا على ذراع واحدة.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-37-p04",
+      "template": "section",
+      "kicker": "القسم 37.3 · الأزمنة",
+      "kicker_en": "Section 37.3 · The times",
+      "title": "بحث ودوران ونقل",
+      "title_en": "Seek, rotate, transfer",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "البحث ينقل الرأس إلى المسار",
+        "والدوران ينتظر القطاع",
+        "والنقل يقرأ البايتات",
+        "والبحث أغلاها بكثير"
+      ],
+      "narration": "زمن القراءة ثلاثة أجزاء: البحث الذي ينقل الرأس إلى المسار، والدوران الذي ينتظر وصول القطاع، والنقل الذي يقرأ البايتات. والبحث أغلى الثلاثة بكثير، فيُبنى عليه معظم التفكير.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-37-p05",
+      "template": "section",
+      "kicker": "القسم 37.4 · الحساب",
+      "kicker_en": "Section 37.4 · The math",
+      "title": "زمن الإدخال والإخراج",
+      "title_en": "I/O time",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "اجمع البحث والدوران والنقل",
+        "واقسم على الزمن الكلي",
+        "فترى نسبة ما يضيع في الانتظار",
+        "والأرقام تصدمك"
+      ],
+      "narration": "إذا جمعت البحث والدوران والنقل حصلت على زمن العملية الواحدة. وإذا قسمته على الزمن الكلي رأيت كم يضيع في الانتظار، والنتيجة تصدمك: القرص يقضي معظم وقته لا ينقل بيانات أصلًا.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-37-p06",
+      "template": "section",
+      "kicker": "القسم 37.5 · الجدولة",
+      "kicker_en": "Section 37.5 · Scheduling",
+      "title": "مصعد القرص",
+      "title_en": "The elevator",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أقصر بحث أولًا يختار الأقرب",
+        "والمصعد يمسح في اتجاه واحد",
+        "ثم يعود في الاتجاه الآخر",
+        "فتقل الحركة الكلية"
+      ],
+      "narration": "أقصر بحث أولًا يخدم الطلب الأقرب، فيجوّع البعيد. والمصعد يمسح القرص في اتجاه واحد ثم يعود، فتقل الحركة الكلية وتصير الخدمة أعدل، وهو ما يشبه مصعد المبنى.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-37-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "القرص مصفوفة تدور",
+        "والبحث أغلى من النقل",
+        "والجدولة تقلّل الحركة"
+      ],
+      "note": "التالي: RAID، حين نجمع أقراصًا لنكسب السرعة والأمان.",
+      "narration": "ثلاث قواعد تبقى: القرص مصفوفة قطاعات تدور، والبحث أغلى أجزاء الزمن، والجدولة الجيدة تقلّل حركة الرأس. وبها صار ممكنًا أن نفكر في جمع عدة أقراص معًا.",
+      "reveal_at": "auto",
+      "duration": 15.5
+    },
+    {
+      "id": "ostep-37-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مصفوفات الأقراص",
+      "title_en": "RAIDs",
+      "title_px": 96,
+      "byline": "الفصل الثامن والثلاثون · المصفوفات المتكرّرة من الأقراص الرخيصة",
+      "url": "/book/ostep/file-raid/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا صار القرص الواحد مفهومًا بزمنه وجدولته. والسؤال التالي طبيعي: ماذا لو جمعنا عدة أقراص معًا لنكسب سرعة أكبر أو أمانًا ضد العطل؟",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}
