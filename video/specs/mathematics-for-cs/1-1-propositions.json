@@ -1,138 +1,138 @@
 {
- "id": "mathematics-for-cs/1-1-propositions",
- "book": "mathematics-for-cs",
- "title": "Propositions (المقولات)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.931
- },
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-1-1-p01",
-   "kicker": "القسم 1.1 · الفصل 1",
-   "title": "المقولات",
-   "title_en": "Propositions",
-   "title_px": 104,
-   "item_px": 40,
-   "item_pad": 26,
-   "items": [
-    "عبارة صادقة أو كاذبة، ولا ثالث",
-    "السؤال والأمر خارج الحدّ",
-    "و«الساعة الآن الخامسة» ليست مقولة"
-   ],
-   "reveal_at": "auto",
-   "duration": 17.01,
-   "narration": "نبدأ من أصغر وحدة: المقولة، وهي عبارة صادقة أو كاذبة، ولا ثالث. وهذا الشرط يستبعد الأسئلة والأوامر، ويستبعد «الساعة الآن الخامسة» لأن صدقها يتغيّر."
+  "id": "mathematics-for-cs/1-1-propositions",
+  "book": "mathematics-for-cs",
+  "title": "Propositions (المقولات)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "mcs-1-1-p02",
-   "kicker": "مثال يخدع",
-   "kicker_en": "A claim that looks true",
-   "title": "أربعون قيمة صادقة",
-   "title_en": "The counterexample at n = 40",
-   "title_px": 96,
-   "item_px": 32,
-   "item_pad": 14,
-   "code": "p(n) = n^2 + n + 41\n\np(39) = 1601   (prime)\np(40) = 41 * 41  (not prime)",
-   "code_caption": "من صفر إلى ٣٩ كل القيم أولية، وعند ٤٠ تنكسر",
-   "items": [
-    "الادعاء: p(n) أوليّ من أجل كل n",
-    "الحساب حتى ٣٩ يوافق الادعاء",
-    "ثم تسقط القيمة الأربعون"
-   ],
-   "reveal_at": "auto",
-   "duration": 16.6,
-   "narration": "خذ ادعاءً: من أجل كل عدد صحيح غير سالب n، القيمة n تربيع زائد n زائد واحد وأربعين عدد أوّلي. يصدق من صفر إلى تسعة وثلاثين، ثم يكذب عند الأربعين."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.931
   },
-  {
-   "template": "section",
-   "id": "mcs-1-1-p03",
-   "kicker": "الدرس العام",
-   "kicker_en": "Why a sample proves nothing",
-   "title": "العيّنة لا تبرهن",
-   "title_en": "Finite checks, infinite claims",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "لا يُتحقّق من ادعاء لا نهائي بعيّنة منتهية",
-    "حدسية أويلر صمدت ٢١٨ سنة ثم دُحضت",
-    "وفيرما الأخيرة انتظرت من نحو ١٦٣٠ إلى ١٩٩٤"
-   ],
-   "reveal_at": "auto",
-   "duration": 17.08,
-   "narration": "لا يمكن التحقّق من ادعاء يخصّ مجموعة لا نهائية بفحص عيّنة منتهية، مهما كبرت. وحدسية أويلر صمدت مئتين وثمانية عشر عامًا ثم دحضها إلكيز بحساب واحد."
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-1-1-p01",
+      "kicker": "القسم 1.1 · الفصل 1",
+      "title": "المقولات",
+      "title_en": "Propositions",
+      "title_px": 104,
+      "item_px": 40,
+      "item_pad": 26,
+      "items": [
+        "عبارة صادقة أو كاذبة، ولا ثالث",
+        "السؤال والأمر خارج الحدّ",
+        "و«الساعة الآن الخامسة» ليست مقولة"
+      ],
+      "reveal_at": "auto",
+      "duration": 17.01,
+      "narration": "نبدأ من أصغر وحدة: المقولة، وهي عبارة صادقة أو كاذبة، ولا ثالث. وهذا الشرط يستبعد الأسئلة والأوامر، ويستبعد «الساعة الآن الخامسة» لأن صدقها يتغيّر."
+    },
+    {
+      "template": "section",
+      "id": "mcs-1-1-p02",
+      "kicker": "مثال يخدع",
+      "kicker_en": "A claim that looks true",
+      "title": "أربعون قيمة صادقة",
+      "title_en": "The counterexample at n = 40",
+      "title_px": 96,
+      "item_px": 32,
+      "item_pad": 14,
+      "code": "p(n) = n^2 + n + 41\n\np(39) = 1601   (prime)\np(40) = 41 * 41  (not prime)",
+      "code_caption": "من صفر إلى ٣٩ كل القيم أولية، وعند ٤٠ تنكسر",
+      "items": [
+        "الادعاء: p(n) أوليّ من أجل كل n",
+        "الحساب حتى ٣٩ يوافق الادعاء",
+        "ثم تسقط القيمة الأربعون"
+      ],
+      "reveal_at": "auto",
+      "duration": 16.6,
+      "narration": "خذ ادعاءً: من أجل كل عدد صحيح غير سالب n، القيمة n تربيع زائد n زائد واحد وأربعين عدد أوّلي. يصدق من صفر إلى تسعة وثلاثين، ثم يكذب عند الأربعين."
+    },
+    {
+      "template": "section",
+      "id": "mcs-1-1-p03",
+      "kicker": "الدرس العام",
+      "kicker_en": "Why a sample proves nothing",
+      "title": "العيّنة لا تبرهن",
+      "title_en": "Finite checks, infinite claims",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "لا يُتحقّق من ادعاء لا نهائي بعيّنة منتهية",
+        "حدسية أويلر صمدت ٢١٨ سنة ثم دُحضت",
+        "وفيرما الأخيرة انتظرت من نحو ١٦٣٠ إلى ١٩٩٤"
+      ],
+      "reveal_at": "auto",
+      "duration": 17.08,
+      "narration": "لا يمكن التحقّق من ادعاء يخصّ مجموعة لا نهائية بفحص عيّنة منتهية، مهما كبرت. وحدسية أويلر صمدت مئتين وثمانية عشر عامًا ثم دحضها إلكيز بحساب واحد."
+    },
+    {
+      "template": "section",
+      "id": "mcs-1-1-p04",
+      "kicker": "لماذا يهمّ عالِم الحاسوب",
+      "kicker_en": "Why a computer scientist cares",
+      "title": "إثبات صحة البرامج",
+      "title_en": "Programs and chips",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "هل يفعل البرنامج ما يُفترض به؟",
+        "مصنّعو الشرائح يستخدمون البراهين روتينيًّا",
+        "طرائق رياضية للتحقّق: الفصل الخامس"
+      ],
+      "reveal_at": "auto",
+      "duration": 13.76,
+      "narration": "ويهمّ هذا عالِم الحاسوب لأن أهمّ ما يحتاج إثباته صحة البرامج: هل تفعل ما يُفترض بها؟ وكبار مصنّعي الشرائح يستخدمون البراهين اليوم روتينيًّا."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-1-1-p05",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "صادقة أو كاذبة، ولا ثالث",
+      "title_en": "A proposition is true or false",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المقولة: صادقة أو كاذبة، ولا ثالث",
+        "الفحص لا يبرهن، والبرهان وحده يفعل",
+        "«من أجل كل» لها رمز سنستخدمه كثيرًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 15.8,
+      "narration": "خلاصة القسم: المقولة صادقة أو كاذبة، ولا ثالث، والفحص لا يبرهن. وللادعاءات التي تتحدّث عن كل العناصر رمز واحد سنستخدمه كثيرًا."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-1-1-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحمولات",
+      "title_en": "Predicates",
+      "title_px": 100,
+      "byline": "الفصل الأول · الجزء الثالث · المحمولات",
+      "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/",
+      "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
+      "duration": 4.34,
+      "reveal_at": "auto",
+      "narration": "ننتقل الآن إلى المحمولات."
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-1-1-p04",
-   "kicker": "لماذا يهمّ عالِم الحاسوب",
-   "kicker_en": "Why a computer scientist cares",
-   "title": "إثبات صحة البرامج",
-   "title_en": "Programs and chips",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 22,
-   "items": [
-    "هل يفعل البرنامج ما يُفترض به؟",
-    "مصنّعو الشرائح يستخدمون البراهين روتينيًّا",
-    "طرائق رياضية للتحقّق: الفصل الخامس"
-   ],
-   "reveal_at": "auto",
-   "duration": 13.76,
-   "narration": "ويهمّ هذا عالِم الحاسوب لأن أهمّ ما يحتاج إثباته صحة البرامج: هل تفعل ما يُفترض بها؟ وكبار مصنّعي الشرائح يستخدمون البراهين اليوم روتينيًّا."
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-1-1-p05",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "صادقة أو كاذبة، ولا ثالث",
-   "title_en": "A proposition is true or false",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "المقولة: صادقة أو كاذبة، ولا ثالث",
-    "الفحص لا يبرهن، والبرهان وحده يفعل",
-    "«من أجل كل» لها رمز سنستخدمه كثيرًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 15.8,
-   "narration": "خلاصة القسم: المقولة صادقة أو كاذبة، ولا ثالث، والفحص لا يبرهن. وللادعاءات التي تتحدّث عن كل العناصر رمز واحد سنستخدمه كثيرًا."
-  },
-  {
-   "template": "closing",
-   "id": "mcs-1-1-p06",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحمولات",
-   "title_en": "Predicates",
-   "title_px": 100,
-   "byline": "القسم ١٫٢",
-   "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
-   "duration": 4.34,
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى المحمولات."
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

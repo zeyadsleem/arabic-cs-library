@@ -1,245 +1,245 @@
 {
- "id": "database-foundations/sql-outerjoin",
- "book": "database-foundations",
- "title": "Joining tables with OUTER JOIN (وصل الجداول باستخدام OUTER JOIN)",
- "head_left": "Database Foundations (أسس قواعد البيانات)",
- "head_right": "Chapter 15 · OUTER JOIN (الفصل الخامس عشر: الوصل الخارجي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.397
- },
- "provenance": {
-  "page": "content/database-foundations/sql-outerjoin--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "dbf-15-1-p01",
-   "eyebrow": "Database Foundations",
-   "eyebrow_en": "",
-   "title": "وصل الجداول الخارجي",
-   "title_en": "Joining tables with OUTER JOIN",
-   "title_px": 84,
-   "byline": "الفصل الخامس عشر",
-   "lede": "في الفصل السابق خرج من القائمة من لا ينسّق مقررًا. اليوم نعيده إليها، ونتعلّم وصلًا لا يُسقط صفًا بلا قرين.",
-   "stats": [
+  "id": "database-foundations/sql-outerjoin",
+  "book": "database-foundations",
+  "title": "Joining tables with OUTER JOIN (وصل الجداول باستخدام OUTER JOIN)",
+  "head_left": "Database Foundations (أسس قواعد البيانات)",
+  "head_right": "Chapter 15 · OUTER JOIN (الفصل الخامس عشر: الوصل الخارجي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.397
+  },
+  "provenance": {
+    "page": "content/database-foundations/sql-outerjoin--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "18",
-     "label": "صفًا في جدول المحاضرين"
+      "template": "title",
+      "id": "dbf-15-1-p01",
+      "eyebrow": "Database Foundations",
+      "eyebrow_en": "",
+      "title": "وصل الجداول الخارجي",
+      "title_en": "Joining tables with OUTER JOIN",
+      "title_px": 84,
+      "byline": "الفصل الخامس عشر",
+      "lede": "في الفصل السابق خرج من القائمة من لا ينسّق مقررًا. اليوم نعيده إليها، ونتعلّم وصلًا لا يُسقط صفًا بلا قرين.",
+      "stats": [
+        {
+          "value": "18",
+          "label": "صفًا في جدول المحاضرين"
+        },
+        {
+          "value": "21",
+          "label": "صفًا في جدول المقررات"
+        },
+        {
+          "value": "4",
+          "label": "محاضرين بلا أي مقرر"
+        }
+      ],
+      "narration": "نبدأ الفصل الخامس عشر: الوصل الخارجي. في الفصل السابق خرج من القائمة من لا ينسّق مقررًا، واليوم نعيده إليها.",
+      "duration": 11.12,
+      "reveal_at": "auto"
     },
     {
-     "value": "21",
-     "label": "صفًا في جدول المقررات"
+      "template": "section",
+      "id": "dbf-15-1-p02",
+      "kicker": "الحاجة",
+      "kicker_en": "The need",
+      "title": "من يسقط من القائمة",
+      "title_en": "Who goes missing",
+      "title_px": 82,
+      "item_px": 31,
+      "item_pad": 17,
+      "items": [
+        "الوصل الداخلي يبقي من يظهر في الجدولين معًا",
+        "ومن لا مقرر له لا يظهر فيهما معًا",
+        "والمدير يريد القائمة كاملة",
+        "فنجمع الناقصين إلى النتيجة"
+      ],
+      "narration": "الوصل الداخلي يبقي من يظهر في الجدولين معًا وحده، فيسقط من لا ينسّق أي مقرر. والمدير يريد القائمة كاملة، فنجمع الناقصين إلى نتيجة الوصل.",
+      "duration": 14.12,
+      "reveal_at": "auto"
     },
     {
-     "value": "4",
-     "label": "محاضرين بلا أي مقرر"
+      "template": "section",
+      "id": "dbf-15-1-p03",
+      "kicker": "البديل",
+      "kicker_en": "The replacement",
+      "title": "كلمة واحدة تفصل بينهما",
+      "title_en": "One word apart",
+      "title_px": 78,
+      "item_px": 31,
+      "item_pad": 17,
+      "items": [
+        "كلمة الوصل الداخلي تُستبدل بوصل خارجي",
+        "إلى اليسار أو إلى اليمين",
+        "ونتيجة الوصل الداخلي تبقى كما هي",
+        "ثم تُضاف الصفوف الناقصة من ذلك الجانب"
+      ],
+      "narration": "الفرق كلمة واحدة: نستبدل الوصل الداخلي بوصل خارجي إلى اليسار. فتبقى نتيجة الوصل الداخلي كما هي، ثم تُضاف الصفوف الناقصة من الجانب الذي اخترناه.",
+      "duration": 14.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "dbf-15-1-p04",
+      "kicker": "لماذا اليسار",
+      "kicker_en": "Why left",
+      "title": "أي جدول على اليسار",
+      "title_en": "Which table is left",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 17,
+      "items": [
+        "اليسار هو الجدول المذكور قبل كلمة الوصل",
+        "واليمين هو المذكور بعدها",
+        "والناقصون من جدول المحاضرين",
+        "وهو يسار الكلمة، فالوصل يساري"
+      ],
+      "narration": "الجدول الأيسر هو المذكور قبل كلمة الوصل، والأيمن هو المذكور بعدها. والناقصون من جدول المحاضرين، وهو يسار الكلمة، فالوصل يساري.",
+      "duration": 11.76,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "dbf-15-1-p05",
+      "kicker": "الصيغتان",
+      "kicker_en": "The two forms",
+      "title": "الترتيب لا يغيّر النتيجة",
+      "title_en": "Order does not change the result",
+      "title_px": 76,
+      "item_px": 31,
+      "item_pad": 17,
+      "items": [
+        "اقلب الجدولين فتنقلب الكلمة معهما",
+        "يمين مكان يسار",
+        "والنتيجة نفسها بالضبط",
+        "فاختر الترتيب الذي يُقرأ أسهل"
+      ],
+      "narration": "وإن قلبت الجدولين فاقلب الكلمة معهما: وصل خارجي إلى اليمين يعطي النتيجة نفسها بالضبط. فاختر الترتيب الذي يُقرأ أسهل.",
+      "duration": 11.92,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "dbf-15-1-p06",
+      "kicker": "ما تراه",
+      "kicker_en": "What you see",
+      "title": "خانة بلا قيمة",
+      "title_en": "A cell with no value",
+      "title_px": 86,
+      "item_px": 31,
+      "item_pad": 17,
+      "items": [
+        "المحاضرة التي لا تنسّق شيئًا تدخل القائمة",
+        "وخانة اسم المقرر عندها فارغة",
+        "لا صفر ولا نص فارغ",
+        "بل قيمة غائبة تعني لا شيء"
+      ],
+      "narration": "المحاضرة التي لا تنسّق شيئًا تدخل القائمة الآن، وتصير خانة اسم المقرر عندها قيمة غائبة، لا صفر ولا نص فارغ. وهذه الخانة هي علامة الصف المضاف.",
+      "duration": 15.56,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "dbf-15-1-p07",
+      "kicker": "مع التجميع",
+      "kicker_en": "With grouping",
+      "title": "عدّ لا يخدع",
+      "title_en": "A count that does not lie",
+      "title_px": 88,
+      "item_px": 31,
+      "item_pad": 17,
+      "code": "SELECT lecturer_id, L.first_name,\n       L.last_name, COUNT(c.name)\nFROM course c\n  RIGHT OUTER JOIN lecturer L\n  ON L.lecturer_id = c.coordinator\nGROUP BY lecturer_id\nORDER BY 3;",
+      "code_caption": "العدّ على عمود يتجاهل القيمة الغائبة",
+      "narration": "وبعد الوصل قد نريد عدد المقررات لكل محاضر. والعدّ بالنجمة يعدّ الصف المضاف أيضًا، فيمنح من لا مقرر لها واحدًا. أما العدّ على عمود اسم المقرر فيتجاهل القيمة الغائبة، فيعطي صفرًا صحيحًا.",
+      "duration": 17.84,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "dbf-15-1-p08",
+      "kicker": "التصفية",
+      "kicker_en": "Filtering",
+      "title": "اختيار ما لا يتحقق",
+      "title_en": "Selecting what does not match",
+      "title_px": 80,
+      "item_px": 31,
+      "item_pad": 17,
+      "items": [
+        "نريد من ليس منسّقًا لأي مقرر",
+        "وعلامته الخانة الغائبة",
+        "والمقارنة بكلمة IS لا بعلامة يساوي",
+        "لأن القيمة الغائبة لا تساوي شيئًا"
+      ],
+      "narration": "ولاختيار من ليس منسّقًا لأي مقرر، نبحث في بند الشرط عن الخانة الغائبة. والمقارنة هنا بكلمة IS لا بعلامة يساوي، لأن القيمة الغائبة لا تساوي شيئًا.",
+      "duration": 14.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "dbf-15-1-p09",
+      "kicker": "الصيغة الأبعد",
+      "kicker_en": "The full form",
+      "title": "الناقص من الجهتين",
+      "title_en": "Missing from both sides",
+      "title_px": 82,
+      "item_px": 31,
+      "item_pad": 17,
+      "items": [
+        "وصل خارجي كامل يجمع الناقصين",
+        "من اليمين ومن اليسار معًا",
+        "وفي مثالنا لا معنى له",
+        "لكنه يفيد حين يغيب الصف من الجهتين"
+      ],
+      "narration": "وهناك وصل خارجي كامل يجمع الناقصين من الجدولين معًا. وفي مثال المحاضرين والمقررات لا معنى له، لكنه يفيد حين يمكن أن يغيب الصف من الجهتين.",
+      "duration": 15.04,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "takeaway",
+      "id": "dbf-15-1-p10",
+      "eyebrow": "ما تحمله معك",
+      "eyebrow_en": "What you keep",
+      "title": "ما يحتفظ به الوصل الخارجي",
+      "title_en": "What the outer join keeps",
+      "title_px": 74,
+      "item_px": 35,
+      "item_pad": 18,
+      "items": [
+        "الداخلي يبقي المتطابق وحده",
+        "والخارجي يضيف من لا قرين له",
+        "والخانة الغائبة تكشف الصف المضاف",
+        "ومنها يبدأ العدّ الصحيح والتصفية"
+      ],
+      "narration": "خلاصة الفصل: الوصل الداخلي يبقي المتطابق وحده، والخارجي يضيف من لا قرين له. والخانة الغائبة تكشف الصف المضاف، ومنها يبدأ العدّ الصحيح والتصفية.",
+      "duration": 14.76,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "dbf-15-1-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تمارين SQL على قاعدة بيانات نادي التنس",
+      "title_en": "SQL exercises on the tennis club database",
+      "byline": "الفيديو السادس عشر · تمارين SQL على قاعدة بيانات نادي التنس",
+      "url": "/book/database-foundations/sql-tennis/index/",
+      "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+      "narration": "وفي الفصل السادس عشر نطبّق ما تعلّمناه على قاعدة بيانات نادي التنس، في تمارين تجمع كل أنواع الوصل.",
+      "duration": 9.24,
+      "reveal_at": "auto"
     }
-   ],
-   "narration": "نبدأ الفصل الخامس عشر: الوصل الخارجي. في الفصل السابق خرج من القائمة من لا ينسّق مقررًا، واليوم نعيده إليها.",
-   "duration": 11.12,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "dbf-15-1-p02",
-   "kicker": "الحاجة",
-   "kicker_en": "The need",
-   "title": "من يسقط من القائمة",
-   "title_en": "Who goes missing",
-   "title_px": 82,
-   "item_px": 31,
-   "item_pad": 17,
-   "items": [
-    "الوصل الداخلي يبقي من يظهر في الجدولين معًا",
-    "ومن لا مقرر له لا يظهر فيهما معًا",
-    "والمدير يريد القائمة كاملة",
-    "فنجمع الناقصين إلى النتيجة"
-   ],
-   "narration": "الوصل الداخلي يبقي من يظهر في الجدولين معًا وحده، فيسقط من لا ينسّق أي مقرر. والمدير يريد القائمة كاملة، فنجمع الناقصين إلى نتيجة الوصل.",
-   "duration": 14.12,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "dbf-15-1-p03",
-   "kicker": "البديل",
-   "kicker_en": "The replacement",
-   "title": "كلمة واحدة تفصل بينهما",
-   "title_en": "One word apart",
-   "title_px": 78,
-   "item_px": 31,
-   "item_pad": 17,
-   "items": [
-    "كلمة الوصل الداخلي تُستبدل بوصل خارجي",
-    "إلى اليسار أو إلى اليمين",
-    "ونتيجة الوصل الداخلي تبقى كما هي",
-    "ثم تُضاف الصفوف الناقصة من ذلك الجانب"
-   ],
-   "narration": "الفرق كلمة واحدة: نستبدل الوصل الداخلي بوصل خارجي إلى اليسار. فتبقى نتيجة الوصل الداخلي كما هي، ثم تُضاف الصفوف الناقصة من الجانب الذي اخترناه.",
-   "duration": 14.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "dbf-15-1-p04",
-   "kicker": "لماذا اليسار",
-   "kicker_en": "Why left",
-   "title": "أي جدول على اليسار",
-   "title_en": "Which table is left",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 17,
-   "items": [
-    "اليسار هو الجدول المذكور قبل كلمة الوصل",
-    "واليمين هو المذكور بعدها",
-    "والناقصون من جدول المحاضرين",
-    "وهو يسار الكلمة، فالوصل يساري"
-   ],
-   "narration": "الجدول الأيسر هو المذكور قبل كلمة الوصل، والأيمن هو المذكور بعدها. والناقصون من جدول المحاضرين، وهو يسار الكلمة، فالوصل يساري.",
-   "duration": 11.76,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "dbf-15-1-p05",
-   "kicker": "الصيغتان",
-   "kicker_en": "The two forms",
-   "title": "الترتيب لا يغيّر النتيجة",
-   "title_en": "Order does not change the result",
-   "title_px": 76,
-   "item_px": 31,
-   "item_pad": 17,
-   "items": [
-    "اقلب الجدولين فتنقلب الكلمة معهما",
-    "يمين مكان يسار",
-    "والنتيجة نفسها بالضبط",
-    "فاختر الترتيب الذي يُقرأ أسهل"
-   ],
-   "narration": "وإن قلبت الجدولين فاقلب الكلمة معهما: وصل خارجي إلى اليمين يعطي النتيجة نفسها بالضبط. فاختر الترتيب الذي يُقرأ أسهل.",
-   "duration": 11.92,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "dbf-15-1-p06",
-   "kicker": "ما تراه",
-   "kicker_en": "What you see",
-   "title": "خانة بلا قيمة",
-   "title_en": "A cell with no value",
-   "title_px": 86,
-   "item_px": 31,
-   "item_pad": 17,
-   "items": [
-    "المحاضرة التي لا تنسّق شيئًا تدخل القائمة",
-    "وخانة اسم المقرر عندها فارغة",
-    "لا صفر ولا نص فارغ",
-    "بل قيمة غائبة تعني لا شيء"
-   ],
-   "narration": "المحاضرة التي لا تنسّق شيئًا تدخل القائمة الآن، وتصير خانة اسم المقرر عندها قيمة غائبة، لا صفر ولا نص فارغ. وهذه الخانة هي علامة الصف المضاف.",
-   "duration": 15.56,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "dbf-15-1-p07",
-   "kicker": "مع التجميع",
-   "kicker_en": "With grouping",
-   "title": "عدّ لا يخدع",
-   "title_en": "A count that does not lie",
-   "title_px": 88,
-   "item_px": 31,
-   "item_pad": 17,
-   "code": "SELECT lecturer_id, L.first_name,\n       L.last_name, COUNT(c.name)\nFROM course c\n  RIGHT OUTER JOIN lecturer L\n  ON L.lecturer_id = c.coordinator\nGROUP BY lecturer_id\nORDER BY 3;",
-   "code_caption": "العدّ على عمود يتجاهل القيمة الغائبة",
-   "narration": "وبعد الوصل قد نريد عدد المقررات لكل محاضر. والعدّ بالنجمة يعدّ الصف المضاف أيضًا، فيمنح من لا مقرر لها واحدًا. أما العدّ على عمود اسم المقرر فيتجاهل القيمة الغائبة، فيعطي صفرًا صحيحًا.",
-   "duration": 17.84,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "dbf-15-1-p08",
-   "kicker": "التصفية",
-   "kicker_en": "Filtering",
-   "title": "اختيار ما لا يتحقق",
-   "title_en": "Selecting what does not match",
-   "title_px": 80,
-   "item_px": 31,
-   "item_pad": 17,
-   "items": [
-    "نريد من ليس منسّقًا لأي مقرر",
-    "وعلامته الخانة الغائبة",
-    "والمقارنة بكلمة IS لا بعلامة يساوي",
-    "لأن القيمة الغائبة لا تساوي شيئًا"
-   ],
-   "narration": "ولاختيار من ليس منسّقًا لأي مقرر، نبحث في بند الشرط عن الخانة الغائبة. والمقارنة هنا بكلمة IS لا بعلامة يساوي، لأن القيمة الغائبة لا تساوي شيئًا.",
-   "duration": 14.6,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "section",
-   "id": "dbf-15-1-p09",
-   "kicker": "الصيغة الأبعد",
-   "kicker_en": "The full form",
-   "title": "الناقص من الجهتين",
-   "title_en": "Missing from both sides",
-   "title_px": 82,
-   "item_px": 31,
-   "item_pad": 17,
-   "items": [
-    "وصل خارجي كامل يجمع الناقصين",
-    "من اليمين ومن اليسار معًا",
-    "وفي مثالنا لا معنى له",
-    "لكنه يفيد حين يغيب الصف من الجهتين"
-   ],
-   "narration": "وهناك وصل خارجي كامل يجمع الناقصين من الجدولين معًا. وفي مثال المحاضرين والمقررات لا معنى له، لكنه يفيد حين يمكن أن يغيب الصف من الجهتين.",
-   "duration": 15.04,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "takeaway",
-   "id": "dbf-15-1-p10",
-   "eyebrow": "ما تحمله معك",
-   "eyebrow_en": "What you keep",
-   "title": "ما يحتفظ به الوصل الخارجي",
-   "title_en": "What the outer join keeps",
-   "title_px": 74,
-   "item_px": 35,
-   "item_pad": 18,
-   "items": [
-    "الداخلي يبقي المتطابق وحده",
-    "والخارجي يضيف من لا قرين له",
-    "والخانة الغائبة تكشف الصف المضاف",
-    "ومنها يبدأ العدّ الصحيح والتصفية"
-   ],
-   "narration": "خلاصة الفصل: الوصل الداخلي يبقي المتطابق وحده، والخارجي يضيف من لا قرين له. والخانة الغائبة تكشف الصف المضاف، ومنها يبدأ العدّ الصحيح والتصفية.",
-   "duration": 14.76,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "dbf-15-1-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تمارين SQL على قاعدة بيانات نادي التنس",
-   "title_en": "SQL exercises on the tennis club database",
-   "byline": "الفصل السادس عشر",
-   "url": "/book/database-foundations/sql-tennis/index/",
-   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
-   "narration": "وفي الفصل السادس عشر نطبّق ما تعلّمناه على قاعدة بيانات نادي التنس، في تمارين تجمع كل أنواع الوصل.",
-   "duration": 9.24,
-   "reveal_at": "auto"
-  }
- ]
+  ]
 }

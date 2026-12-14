@@ -1,119 +1,119 @@
 {
- "id": "mathematics-for-cs/1-5-proving-implication",
- "book": "mathematics-for-cs",
- "title": "Proving an Implication (إثبات الاستلزام)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.74
- },
- "scenes": [
-  {
-   "kicker": "القسم 1.5 · الفصل 1",
-   "title": "إثبات الاستلزام",
-   "title_en": "Proving an Implication",
-   "title_px": 104,
-   "item_px": 38,
-   "item_pad": 24,
-   "duration": 22,
-   "items": [
-    "«إذا كان P فإن Q»",
-    "وتُصاغ أيضًا: P تستلزم Q",
-    "القانون التربيعي، وغولدباخ، ومتراجحة صغيرة"
-   ],
-   "narration": "المقولات على صورة «إذا كان P فإن Q» تُسمّى استلزامات. ومن أمثلتها متراجحة بسيطة: إذا كان x بين صفر واثنين، فإن x تكعيب زائد أربعة x زائد واحد أكبر من صفر.",
-   "id": "mcs-1-5-proving-implication-p01",
-   "template": "section",
-   "reveal_at": "auto"
+  "id": "mathematics-for-cs/1-5-proving-implication",
+  "book": "mathematics-for-cs",
+  "title": "Proving an Implication (إثبات الاستلزام)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "kicker": "الطريقة الأولى",
-   "kicker_en": "Method one",
-   "title": "افترض P",
-   "title_en": "Assume P, show Q",
-   "duration": 20,
-   "items": [
-    "اكتب: افترض P",
-    "بيّن أن Q تتبع منطقيًّا",
-    "خطوتان لا أكثر"
-   ],
-   "narration": "لإثبات استلزام طريقتان قياسيتان، ونبدأ بالأولى: اكتب «افترض P»، ثم بيّن أن Q تتبع منطقيًا. لا شيء آخر: تفترض المقدمة، وتصل إلى النتيجة.",
-   "id": "mcs-1-5-proving-implication-p02",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.74
   },
-  {
-   "kicker": "مسوّدة قبل البرهان",
-   "kicker_en": "Draft before you prove",
-   "title": "لماذا تصدق؟",
-   "title_en": "Why the claim holds",
-   "duration": 26,
-   "items": [
-    "عند x = 0 الطرف الأيسر يساوي ١",
-    "الحد 4x يغلب x³ في البداية",
-    "و x³ لا يتغلّب حتى يتجاوز x الاثنين"
-   ],
-   "code": "x = 0 :  1 > 0\nx = 1 :  4 > 1\nx^3 wins only past x = 2",
-   "code_caption": "مبرهنة ١.٥.١: إذا كان 0 <= x <= 2 فإن x^3 + 4x + 1 > 0",
-   "narration": "قبل البرهان نعمل مسودة لنفهم لماذا العبارة صادقة: عند صفر الطرف الأيسر واحد. ويبدو أن الحد الموجب أربعة x يتغلب على x تكعيب حتى يتجاوز x الاثنين، فالمجموع غير سالب.",
-   "id": "mcs-1-5-proving-implication-p03",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "scenes": [
+    {
+      "kicker": "القسم 1.5 · الفصل 1",
+      "title": "إثبات الاستلزام",
+      "title_en": "Proving an Implication",
+      "title_px": 104,
+      "item_px": 38,
+      "item_pad": 24,
+      "duration": 22,
+      "items": [
+        "«إذا كان P فإن Q»",
+        "وتُصاغ أيضًا: P تستلزم Q",
+        "القانون التربيعي، وغولدباخ، ومتراجحة صغيرة"
+      ],
+      "narration": "المقولات على صورة «إذا كان P فإن Q» تُسمّى استلزامات. ومن أمثلتها متراجحة بسيطة: إذا كان x بين صفر واثنين، فإن x تكعيب زائد أربعة x زائد واحد أكبر من صفر.",
+      "id": "mcs-1-5-proving-implication-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الطريقة الأولى",
+      "kicker_en": "Method one",
+      "title": "افترض P",
+      "title_en": "Assume P, show Q",
+      "duration": 20,
+      "items": [
+        "اكتب: افترض P",
+        "بيّن أن Q تتبع منطقيًّا",
+        "خطوتان لا أكثر"
+      ],
+      "narration": "لإثبات استلزام طريقتان قياسيتان، ونبدأ بالأولى: اكتب «افترض P»، ثم بيّن أن Q تتبع منطقيًا. لا شيء آخر: تفترض المقدمة، وتصل إلى النتيجة.",
+      "id": "mcs-1-5-proving-implication-p02",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "kicker": "مسوّدة قبل البرهان",
+      "kicker_en": "Draft before you prove",
+      "title": "لماذا تصدق؟",
+      "title_en": "Why the claim holds",
+      "duration": 26,
+      "items": [
+        "عند x = 0 الطرف الأيسر يساوي ١",
+        "الحد 4x يغلب x³ في البداية",
+        "و x³ لا يتغلّب حتى يتجاوز x الاثنين"
+      ],
+      "code": "x = 0 :  1 > 0\nx = 1 :  4 > 1\nx^3 wins only past x = 2",
+      "code_caption": "مبرهنة ١.٥.١: إذا كان 0 <= x <= 2 فإن x^3 + 4x + 1 > 0",
+      "narration": "قبل البرهان نعمل مسودة لنفهم لماذا العبارة صادقة: عند صفر الطرف الأيسر واحد. ويبدو أن الحد الموجب أربعة x يتغلب على x تكعيب حتى يتجاوز x الاثنين، فالمجموع غير سالب.",
+      "id": "mcs-1-5-proving-implication-p03",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "الافتراض ثم الاستنتاج",
+      "title_en": "Assume, then conclude",
+      "duration": 18,
+      "items": [
+        "افترض المقدّمة صريحًا",
+        "استنتج النتيجة خطوة خطوة",
+        "واكتب المسوّدة أولًا: لماذا تصدق العبارة؟"
+      ],
+      "narration": "الاستلزام يُبرهن بالافتراض: اكتب افترض المقدمة، ثم استنتج النتيجة خطوة خطوة. وقبل ذلك اكتب مسودة تجيب عن سؤال واحد: لماذا تصدق هذه العبارة؟",
+      "id": "mcs-1-5-proving-implication-p04",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "closing",
+      "id": "mcs-1-5-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إثبات «إذا وفقط إذا»",
+      "title_en": "Proving an If and Only If",
+      "title_px": 100,
+      "byline": "الفصل الأول · الجزء السابع · إذا وفقط إذا",
+      "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-iff/",
+      "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
+      "duration": 10,
+      "reveal_at": "auto",
+      "narration": "ننتقل الآن إلى إثبات «إذا وفقط إذا»."
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "الافتراض ثم الاستنتاج",
-   "title_en": "Assume, then conclude",
-   "duration": 18,
-   "items": [
-    "افترض المقدّمة صريحًا",
-    "استنتج النتيجة خطوة خطوة",
-    "واكتب المسوّدة أولًا: لماذا تصدق العبارة؟"
-   ],
-   "narration": "الاستلزام يُبرهن بالافتراض: اكتب افترض المقدمة، ثم استنتج النتيجة خطوة خطوة. وقبل ذلك اكتب مسودة تجيب عن سؤال واحد: لماذا تصدق هذه العبارة؟",
-   "id": "mcs-1-5-proving-implication-p04",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
-  },
-  {
-   "template": "closing",
-   "id": "mcs-1-5-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "إثبات «إذا وفقط إذا»",
-   "title_en": "Proving an If and Only If",
-   "title_px": 100,
-   "byline": "القسم ١٫٦",
-   "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-iff/",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
-   "duration": 10,
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى إثبات «إذا وفقط إذا»."
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-implication.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

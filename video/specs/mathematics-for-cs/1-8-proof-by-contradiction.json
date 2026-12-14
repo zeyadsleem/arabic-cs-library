@@ -1,120 +1,120 @@
 {
- "id": "mathematics-for-cs/1-8-proof-by-contradiction",
- "book": "mathematics-for-cs",
- "title": "Proof by Contradiction (البرهان بالتناقض)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.706
- },
- "scenes": [
-  {
-   "kicker": "القسم 1.8 · الفصل 1",
-   "title": "البرهان بالتناقض",
-   "title_en": "Proof by Contradiction",
-   "title_px": 104,
-   "item_px": 38,
-   "item_pad": 24,
-   "duration": 20,
-   "items": [
-    "افترض أن المقولة كاذبة",
-    "استنتج أمرًا كذبه معلوم",
-    "إذن المقولة صادقة"
-   ],
-   "narration": "في البرهان بالتناقض، أو البرهان غير المباشر، تبيّن أن المقولة لو كانت كاذبة لصحّ منها أمر كاذب. وبما أن الأمر الكاذب لا يمكن أن يصحّ بحكم التعريف، فلا بد أن تكون المقولة صادقة.",
-   "id": "mcs-1-8-proof-by-contradiction-p01",
-   "template": "section",
-   "reveal_at": "auto"
+  "id": "mathematics-for-cs/1-8-proof-by-contradiction",
+  "book": "mathematics-for-cs",
+  "title": "Proof by Contradiction (البرهان بالتناقض)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "kicker": "الطريقة",
-   "kicker_en": "The method",
-   "title": "أربع خطوات",
-   "title_en": "Four steps",
-   "duration": 22,
-   "items": [
-    "اكتب: نستخدم البرهان بالتناقض",
-    "افترض أن P كاذبة",
-    "استنتج تناقضًا منطقيًّا",
-    "ثم اكتب: إذن P صادقة"
-   ],
-   "narration": "والطريقة أربع خطوات: اكتب أنك تستخدم البرهان بالتناقض، ثم افترض أن المقولة كاذبة. ثم استنتج أمرًا كذبه معلوم، واكتب أن هذا تناقض، إذن المقولة صادقة.",
-   "id": "mcs-1-8-proof-by-contradiction-p02",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.706
   },
-  {
-   "kicker": "المثال الأشهر",
-   "kicker_en": "The classic example",
-   "title": "جذر ٢ ليس جذريًّا",
-   "title_en": "The square root of 2 is irrational",
-   "duration": 26,
-   "items": [
-    "الجذري: نسبة بين عددين صحيحين",
-    "افترض أنه كسر في أبسط صورة",
-    "فيظهر عامل مشترك هو ٢: تناقض"
-   ],
-   "code": "sqrt(2) = n / d   (lowest terms)\n2 * d^2 = n^2\n=> n even, d even\n=> contradiction",
-   "code_caption": "مبرهنة ١.٨.١: جذر ٢ عدد غير جذري",
-   "narration": "المثال الأشهر: جذر اثنين عدد غير جذري. افترض أنه كسر في أبسط صورة، وربّع الطرفين، فتجد البسط والمقام يشتركان في العامل اثنين، وهذا تناقض.",
-   "id": "mcs-1-8-proof-by-contradiction-p03",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "scenes": [
+    {
+      "kicker": "القسم 1.8 · الفصل 1",
+      "title": "البرهان بالتناقض",
+      "title_en": "Proof by Contradiction",
+      "title_px": 104,
+      "item_px": 38,
+      "item_pad": 24,
+      "duration": 20,
+      "items": [
+        "افترض أن المقولة كاذبة",
+        "استنتج أمرًا كذبه معلوم",
+        "إذن المقولة صادقة"
+      ],
+      "narration": "في البرهان بالتناقض، أو البرهان غير المباشر، تبيّن أن المقولة لو كانت كاذبة لصحّ منها أمر كاذب. وبما أن الأمر الكاذب لا يمكن أن يصحّ بحكم التعريف، فلا بد أن تكون المقولة صادقة.",
+      "id": "mcs-1-8-proof-by-contradiction-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الطريقة",
+      "kicker_en": "The method",
+      "title": "أربع خطوات",
+      "title_en": "Four steps",
+      "duration": 22,
+      "items": [
+        "اكتب: نستخدم البرهان بالتناقض",
+        "افترض أن P كاذبة",
+        "استنتج تناقضًا منطقيًّا",
+        "ثم اكتب: إذن P صادقة"
+      ],
+      "narration": "والطريقة أربع خطوات: اكتب أنك تستخدم البرهان بالتناقض، ثم افترض أن المقولة كاذبة. ثم استنتج أمرًا كذبه معلوم، واكتب أن هذا تناقض، إذن المقولة صادقة.",
+      "id": "mcs-1-8-proof-by-contradiction-p02",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "kicker": "المثال الأشهر",
+      "kicker_en": "The classic example",
+      "title": "جذر ٢ ليس جذريًّا",
+      "title_en": "The square root of 2 is irrational",
+      "duration": 26,
+      "items": [
+        "الجذري: نسبة بين عددين صحيحين",
+        "افترض أنه كسر في أبسط صورة",
+        "فيظهر عامل مشترك هو ٢: تناقض"
+      ],
+      "code": "sqrt(2) = n / d   (lowest terms)\n2 * d^2 = n^2\n=> n even, d even\n=> contradiction",
+      "code_caption": "مبرهنة ١.٨.١: جذر ٢ عدد غير جذري",
+      "narration": "المثال الأشهر: جذر اثنين عدد غير جذري. افترض أنه كسر في أبسط صورة، وربّع الطرفين، فتجد البسط والمقام يشتركان في العامل اثنين، وهذا تناقض.",
+      "id": "mcs-1-8-proof-by-contradiction-p03",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "طريق صالح دائمًا",
+      "title_en": "Always valid, not always first",
+      "duration": 20,
+      "items": [
+        "غير مباشر: التناقض يُبطل الفرض",
+        "يُفضَّل المباشر متى أمكن",
+        "استخدمه حين يستعصي الطريق المباشر"
+      ],
+      "narration": "خلاصة: البرهان بالتناقض طريق صالح دائمًا، لكنه قد يكون ملتفًّا بعض الشيء، فيُفضّل البرهان المباشر متى أمكن. واستخدمه حين يستعصي الطريق المباشر، كما في حالة الجذور.",
+      "id": "mcs-1-8-proof-by-contradiction-p04",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "closing",
+      "id": "mcs-1-8-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البرهان الجيّد في الممارسة",
+      "title_en": "Good Proofs in Practice",
+      "title_px": 100,
+      "byline": "الفصل الأول · الجزء العاشر · البرهان الجيّد في الممارسة",
+      "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-good-proofs/",
+      "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
+      "duration": 10,
+      "reveal_at": "auto",
+      "narration": "ننتقل الآن إلى البرهان الجيّد في الممارسة."
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "طريق صالح دائمًا",
-   "title_en": "Always valid, not always first",
-   "duration": 20,
-   "items": [
-    "غير مباشر: التناقض يُبطل الفرض",
-    "يُفضَّل المباشر متى أمكن",
-    "استخدمه حين يستعصي الطريق المباشر"
-   ],
-   "narration": "خلاصة: البرهان بالتناقض طريق صالح دائمًا، لكنه قد يكون ملتفًّا بعض الشيء، فيُفضّل البرهان المباشر متى أمكن. واستخدمه حين يستعصي الطريق المباشر، كما في حالة الجذور.",
-   "id": "mcs-1-8-proof-by-contradiction-p04",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
-  },
-  {
-   "template": "closing",
-   "id": "mcs-1-8-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البرهان الجيّد في الممارسة",
-   "title_en": "Good Proofs in Practice",
-   "title_px": 100,
-   "byline": "القسم ١٫٩",
-   "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-good-proofs/",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
-   "duration": 10,
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى البرهان الجيّد في الممارسة."
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

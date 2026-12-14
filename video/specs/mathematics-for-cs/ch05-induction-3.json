@@ -1,196 +1,196 @@
 {
- "id": "mathematics-for-cs/ch05-induction-3",
- "book": "mathematics-for-cs",
- "title": "أي الطرق تختار (Which method to choose)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 5 · Induction, part 3 (الفصل الخامس: الاستقراء، الجزء الثالث)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.462
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-5-3-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "أي الطرق تختار",
-   "title_en": "Which method to choose",
-   "title_px": 96,
-   "byline": "الفصل الخامس · الجزء الثالث",
-   "lede": "ثلاث صيغ تبدو مختلفة وتثبت الشيء نفسه. والاختيار بينها ليس في القوة، بل في الوضوح: أيّها يجعل برهانك أقصر وأصدق قراءة.",
-   "stats": [
+  "id": "mathematics-for-cs/ch05-induction-3",
+  "book": "mathematics-for-cs",
+  "title": "أي الطرق تختار (Which method to choose)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 5 · Induction, part 3 (الفصل الخامس: الاستقراء، الجزء الثالث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.462
+  },
+  "scenes": [
     {
-     "value": "3",
-     "label": "صيغ لمبدأ واحد"
+      "template": "title",
+      "id": "mcs-5-3-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "أي الطرق تختار",
+      "title_en": "Which method to choose",
+      "title_px": 96,
+      "byline": "الفصل الخامس · الجزء الثالث",
+      "lede": "ثلاث صيغ تبدو مختلفة وتثبت الشيء نفسه. والاختيار بينها ليس في القوة، بل في الوضوح: أيّها يجعل برهانك أقصر وأصدق قراءة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "صيغ لمبدأ واحد"
+        },
+        {
+          "value": "1",
+          "label": "حجم ما يمكن إثباته"
+        },
+        {
+          "value": "0",
+          "label": "فرق في القوة"
+        }
+      ],
+      "narration": "الفصل الخامس، الجزء الثالث: أي الطرق تختار؟ ثلاث صيغ تبدو مختلفة وتثبت الشيء نفسه، والاختيار بينها في الوضوح لا في القوة.",
+      "reveal_at": "auto",
+      "duration": 12
     },
     {
-     "value": "1",
-     "label": "حجم ما يمكن إثباته"
+      "template": "section",
+      "id": "mcs-5-3-p02",
+      "kicker": "المفاجأة",
+      "kicker_en": "The surprise",
+      "title": "القوي ليس أقوى",
+      "title_en": "Strong is not stronger",
+      "title_px": 92,
+      "items": [
+        "يبدو القوي أقوى لأنك تفترض أكثر",
+        "والعادي حالة خاصة منه",
+        "لكن كل ما يُبرهن بالقوي يُبرهن بالعادي",
+        "بنفس الحجة في جوهرها"
+      ],
+      "narration": "يبدو الاستقراء القوي أقوى لأنك تفترض أكثر، والعادي حالة خاصة منه. لكن كل ما يُبرهن بالقوي يُبرهن بالعادي بنفس الحجة في جوهرها.",
+      "reveal_at": "auto",
+      "duration": 12
     },
     {
-     "value": "0",
-     "label": "فرق في القوة"
+      "template": "section",
+      "id": "mcs-5-3-p03",
+      "kicker": "التحويل",
+      "kicker_en": "The conversion",
+      "title": "استبدل الفرضية",
+      "title_en": "Replace the hypothesis",
+      "title_px": 92,
+      "items": [
+        "خذ محمولًا جديدًا: أن تصدق الخاصية عند كل قيمة حتى n",
+        "وبرهن هذا المحمول الجديد بالاستقراء العادي",
+        "فتحصل على النتيجة نفسها",
+        "والتحويل آلي، ولا يحتاج فهمًا"
+      ],
+      "narration": "التحويل بسيط: عرّف محمولًا جديدًا يقول إن الخاصية صادقة عند كل قيمة حتى n. وبرهنه بالاستقراء العادي، فتحصل على النتيجة نفسها.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-5-3-p04",
+      "kicker": "الاختيار",
+      "kicker_en": "The choice",
+      "title": "بحسب وضوح البرهان",
+      "title_en": "By what reads clearly",
+      "title_px": 88,
+      "items": [
+        "حين تكفي الخطوة السابقة فالعادي أوضح",
+        "وحين تحتاج قيمًا متعددة فالقوي أوضح",
+        "وحين تبدأ من أصغر مضاد فالترتيب الجيد أوضح",
+        "فاختر ما يجعل برهانك مقروءًا"
+      ],
+      "narration": "حين تكفي الخطوة السابقة فالعادي أوضح، وحين تحتاج قيمًا متعددة فالقوي أوضح. وحين تبدأ من أصغر مضاد فالترتيب الجيد أوضح، فاختر ما يجعل برهانك مقروءًا.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-5-3-p05",
+      "kicker": "الصيغة الثالثة",
+      "kicker_en": "The third form",
+      "title": "مبدأ الترتيب الجيد",
+      "title_en": "Well ordering",
+      "title_px": 92,
+      "items": [
+        "كل مجموعة غير خالية من الأعداد غير السالبة لها أصغر عنصر",
+        "وبرهانه يبدأ بأصغر مضاد للخاصية",
+        "ويستنتج تناقضًا فيكون البرهان تامًا",
+        "وهو المبدأ الذي برهنّا به في الفصل الثاني"
+      ],
+      "narration": "الصيغة الثالثة مبدأ الترتيب الجيد: لكل مجموعة غير خالية من الأعداد غير السالبة أصغر عنصر. وبرهانه يبدأ بأصغر مضاد للخاصية ثم يستنتج تناقضًا.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-5-3-p06",
+      "kicker": "التكافؤ",
+      "kicker_en": "The equivalence",
+      "title": "ثلاث صيغ لحقيقة واحدة",
+      "title_en": "Three forms of one truth",
+      "title_px": 88,
+      "items": [
+        "الصيغ الثلاث متكافئة منطقيًا",
+        "فما تثبته واحدة تثبته الأخرى",
+        "والفرق في الطريق لا في النتيجة",
+        "ومعرفة الثلاث تجعل الاختيار بيدك"
+      ],
+      "narration": "الصيغ الثلاث متكافئة منطقيًا، فما تثبته واحدة تثبته الأخرى. والفرق في الطريق لا في النتيجة، ومعرفة الثلاث تجعل الاختيار بيدك.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-5-3-p07",
+      "eyebrow": "قاعدة عملية",
+      "eyebrow_en": "A practical rule",
+      "title": "كيف تقرر في ثانية",
+      "title_en": "Decide in a second",
+      "title_px": 92,
+      "items": [
+        "تحتاج الخطوة سابقتها وحدها: استقراء عادي",
+        "تحتاج قيمًا أصغر متعددة: استقراء قوي",
+        "تبدأ من أصغر حالة فاشلة: ترتيب جيد",
+        "وإن لم يظهر الطريق، فجرّب الثلاثة بالترتيب"
+      ],
+      "narration": "قاعدة عملية: إن احتاجت الخطوة سابقتها وحدها فالاستقراء العادي. وإن احتاجت قيمًا أصغر متعددة فالقوي، وإن بدأت من أصغر حالة فاشلة فالترتيب الجيد.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-5-3-p08",
+      "kicker": "خلاصة الفصل",
+      "kicker_en": "The chapter",
+      "title": "ما صار عندك",
+      "title_en": "What you now have",
+      "title_px": 92,
+      "items": [
+        "قالب البرهان الاستقرائي بخمسة عناصر",
+        "ونسختاه العادية والقوية",
+        "وأمثلة: فيبوناتشي، والأعداد الأولية، وصرف النقود، والأكوام",
+        "والثابت الذي يحفظ مقدارًا عبر الخطوات"
+      ],
+      "narration": "صار عندك قالب البرهان الاستقرائي بخمسة عناصر، ونسختاه العادية والقوية. وأمثلة عليها من فيبوناتشي إلى الأكوام، والثابت الذي يحفظ مقدارًا.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "closing",
+      "id": "mcs-5-3-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "آلات الحالة",
+      "title_en": "State machines",
+      "title_px": 100,
+      "byline": "الفصل السادس · الجزء الأول · آلات الحالة",
+      "url": "/book/mathematics-for-cs/ch06-state-machines/index/",
+      "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
+      "narration": "بهذا يغلق الاستقراء. والفصل التالي يفتح آلات الحالة: أنظمة تتغير خطوة بعد خطوة، حيث يعمل الثابت الذي تعلّمته الآن.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل الخامس، الجزء الثالث: أي الطرق تختار؟ ثلاث صيغ تبدو مختلفة وتثبت الشيء نفسه، والاختيار بينها في الوضوح لا في القوة.",
-   "reveal_at": "auto",
-   "duration": 12
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch05-induction--sec-strong-vs-induction-vs-well-ordering.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-5-3-p02",
-   "kicker": "المفاجأة",
-   "kicker_en": "The surprise",
-   "title": "القوي ليس أقوى",
-   "title_en": "Strong is not stronger",
-   "title_px": 92,
-   "items": [
-    "يبدو القوي أقوى لأنك تفترض أكثر",
-    "والعادي حالة خاصة منه",
-    "لكن كل ما يُبرهن بالقوي يُبرهن بالعادي",
-    "بنفس الحجة في جوهرها"
-   ],
-   "narration": "يبدو الاستقراء القوي أقوى لأنك تفترض أكثر، والعادي حالة خاصة منه. لكن كل ما يُبرهن بالقوي يُبرهن بالعادي بنفس الحجة في جوهرها.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-5-3-p03",
-   "kicker": "التحويل",
-   "kicker_en": "The conversion",
-   "title": "استبدل الفرضية",
-   "title_en": "Replace the hypothesis",
-   "title_px": 92,
-   "items": [
-    "خذ محمولًا جديدًا: أن تصدق الخاصية عند كل قيمة حتى n",
-    "وبرهن هذا المحمول الجديد بالاستقراء العادي",
-    "فتحصل على النتيجة نفسها",
-    "والتحويل آلي، ولا يحتاج فهمًا"
-   ],
-   "narration": "التحويل بسيط: عرّف محمولًا جديدًا يقول إن الخاصية صادقة عند كل قيمة حتى n. وبرهنه بالاستقراء العادي، فتحصل على النتيجة نفسها.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-5-3-p04",
-   "kicker": "الاختيار",
-   "kicker_en": "The choice",
-   "title": "بحسب وضوح البرهان",
-   "title_en": "By what reads clearly",
-   "title_px": 88,
-   "items": [
-    "حين تكفي الخطوة السابقة فالعادي أوضح",
-    "وحين تحتاج قيمًا متعددة فالقوي أوضح",
-    "وحين تبدأ من أصغر مضاد فالترتيب الجيد أوضح",
-    "فاختر ما يجعل برهانك مقروءًا"
-   ],
-   "narration": "حين تكفي الخطوة السابقة فالعادي أوضح، وحين تحتاج قيمًا متعددة فالقوي أوضح. وحين تبدأ من أصغر مضاد فالترتيب الجيد أوضح، فاختر ما يجعل برهانك مقروءًا.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-5-3-p05",
-   "kicker": "الصيغة الثالثة",
-   "kicker_en": "The third form",
-   "title": "مبدأ الترتيب الجيد",
-   "title_en": "Well ordering",
-   "title_px": 92,
-   "items": [
-    "كل مجموعة غير خالية من الأعداد غير السالبة لها أصغر عنصر",
-    "وبرهانه يبدأ بأصغر مضاد للخاصية",
-    "ويستنتج تناقضًا فيكون البرهان تامًا",
-    "وهو المبدأ الذي برهنّا به في الفصل الثاني"
-   ],
-   "narration": "الصيغة الثالثة مبدأ الترتيب الجيد: لكل مجموعة غير خالية من الأعداد غير السالبة أصغر عنصر. وبرهانه يبدأ بأصغر مضاد للخاصية ثم يستنتج تناقضًا.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-5-3-p06",
-   "kicker": "التكافؤ",
-   "kicker_en": "The equivalence",
-   "title": "ثلاث صيغ لحقيقة واحدة",
-   "title_en": "Three forms of one truth",
-   "title_px": 88,
-   "items": [
-    "الصيغ الثلاث متكافئة منطقيًا",
-    "فما تثبته واحدة تثبته الأخرى",
-    "والفرق في الطريق لا في النتيجة",
-    "ومعرفة الثلاث تجعل الاختيار بيدك"
-   ],
-   "narration": "الصيغ الثلاث متكافئة منطقيًا، فما تثبته واحدة تثبته الأخرى. والفرق في الطريق لا في النتيجة، ومعرفة الثلاث تجعل الاختيار بيدك.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-5-3-p07",
-   "eyebrow": "قاعدة عملية",
-   "eyebrow_en": "A practical rule",
-   "title": "كيف تقرر في ثانية",
-   "title_en": "Decide in a second",
-   "title_px": 92,
-   "items": [
-    "تحتاج الخطوة سابقتها وحدها: استقراء عادي",
-    "تحتاج قيمًا أصغر متعددة: استقراء قوي",
-    "تبدأ من أصغر حالة فاشلة: ترتيب جيد",
-    "وإن لم يظهر الطريق، فجرّب الثلاثة بالترتيب"
-   ],
-   "narration": "قاعدة عملية: إن احتاجت الخطوة سابقتها وحدها فالاستقراء العادي. وإن احتاجت قيمًا أصغر متعددة فالقوي، وإن بدأت من أصغر حالة فاشلة فالترتيب الجيد.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-5-3-p08",
-   "kicker": "خلاصة الفصل",
-   "kicker_en": "The chapter",
-   "title": "ما صار عندك",
-   "title_en": "What you now have",
-   "title_px": 92,
-   "items": [
-    "قالب البرهان الاستقرائي بخمسة عناصر",
-    "ونسختاه العادية والقوية",
-    "وأمثلة: فيبوناتشي، والأعداد الأولية، وصرف النقود، والأكوام",
-    "والثابت الذي يحفظ مقدارًا عبر الخطوات"
-   ],
-   "narration": "صار عندك قالب البرهان الاستقرائي بخمسة عناصر، ونسختاه العادية والقوية. وأمثلة عليها من فيبوناتشي إلى الأكوام، والثابت الذي يحفظ مقدارًا.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "closing",
-   "id": "mcs-5-3-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "آلات الحالة",
-   "title_en": "State machines",
-   "title_px": 100,
-   "byline": "الفصل السادس",
-   "url": "/book/mathematics-for-cs/ch06-state-machines/index/",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
-   "narration": "بهذا يغلق الاستقراء. والفصل التالي يفتح آلات الحالة: أنظمة تتغير خطوة بعد خطوة، حيث يعمل الثابت الذي تعلّمته الآن.",
-   "reveal_at": "auto",
-   "duration": 12
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch05-induction--sec-strong-vs-induction-vs-well-ordering.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

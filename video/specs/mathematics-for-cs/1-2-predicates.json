@@ -1,119 +1,119 @@
 {
- "id": "mathematics-for-cs/1-2-predicates",
- "book": "mathematics-for-cs",
- "title": "Predicates (المحمولات)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.174
- },
- "scenes": [
-  {
-   "kicker": "القسم 1.2 · الفصل 1",
-   "title": "المحمولات",
-   "title_en": "Predicates",
-   "title_px": 104,
-   "item_px": 40,
-   "item_pad": 26,
-   "duration": 20,
-   "items": [
-    "«n مربّع كامل» ليست صادقة ولا كاذبة بعد",
-    "المتغيّر هو ما ينقصها",
-    "P(4) صادقة، و P(5) كاذبة"
-   ],
-   "narration": "المقولة صادقة أو كاذبة دون شرط، والمحمول مقولة يعتمد صدقها على قيمة متغيّر. فجملة «n مربّع كامل» لا تُحكم قبل معرفة n: أربعة تصدقها، وخمسة تكذبها.",
-   "id": "mcs-1-2-predicates-p01",
-   "template": "section",
-   "reveal_at": "auto"
+  "id": "mathematics-for-cs/1-2-predicates",
+  "book": "mathematics-for-cs",
+  "title": "Predicates (المحمولات)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 1 · What Is a Proof (الفصل الأول: ما هو البرهان)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "kicker": "الترميز",
-   "kicker_en": "Notation",
-   "title": "حرف ومُعطى",
-   "title_en": "Naming a predicate",
-   "duration": 18,
-   "items": [
-    "نسمّي المحمول P",
-    "P(n) تعني: n مربّع كامل",
-    "الشكل يشبه الدالة، والمعنى مختلف"
-   ],
-   "narration": "نسمّي المحمول بحرف كما نسمّي المقولة، فتصبح P(n) تعني أن n مربّع كامل. والترميز هنا شبيه بشكل مضلّل بترميز الدوال العادية.",
-   "id": "mcs-1-2-predicates-p02",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.174
   },
-  {
-   "kicker": "الفرق الذي يُخلط",
-   "kicker_en": "The trap",
-   "title": "محمول أم دالة؟",
-   "title_en": "Predicate or function",
-   "duration": 20,
-   "items": [
-    "P(n): قيمة منطقية",
-    "p(n) = n^2 + 1: كمية عددية",
-    "الشكل واحد، والناتج مختلف"
-   ],
-   "code": "P(n)      ->  true or false\np(n)=n^2+1 ->  a number",
-   "code_caption": "الشكل واحد، والناتج مختلف",
-   "narration": "هنا يقع الخلط: إذا كانت P محمولًا فإن P(n) صادقة أو كاذبة بحسب n. وإذا كانت p دالة مثل n تربيع زائد واحد، فإن p(n) كمية عددية.",
-   "id": "mcs-1-2-predicates-p03",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "scenes": [
+    {
+      "kicker": "القسم 1.2 · الفصل 1",
+      "title": "المحمولات",
+      "title_en": "Predicates",
+      "title_px": 104,
+      "item_px": 40,
+      "item_pad": 26,
+      "duration": 20,
+      "items": [
+        "«n مربّع كامل» ليست صادقة ولا كاذبة بعد",
+        "المتغيّر هو ما ينقصها",
+        "P(4) صادقة، و P(5) كاذبة"
+      ],
+      "narration": "المقولة صادقة أو كاذبة دون شرط، والمحمول مقولة يعتمد صدقها على قيمة متغيّر. فجملة «n مربّع كامل» لا تُحكم قبل معرفة n: أربعة تصدقها، وخمسة تكذبها.",
+      "id": "mcs-1-2-predicates-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الترميز",
+      "kicker_en": "Notation",
+      "title": "حرف ومُعطى",
+      "title_en": "Naming a predicate",
+      "duration": 18,
+      "items": [
+        "نسمّي المحمول P",
+        "P(n) تعني: n مربّع كامل",
+        "الشكل يشبه الدالة، والمعنى مختلف"
+      ],
+      "narration": "نسمّي المحمول بحرف كما نسمّي المقولة، فتصبح P(n) تعني أن n مربّع كامل. والترميز هنا شبيه بشكل مضلّل بترميز الدوال العادية.",
+      "id": "mcs-1-2-predicates-p02",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "kicker": "الفرق الذي يُخلط",
+      "kicker_en": "The trap",
+      "title": "محمول أم دالة؟",
+      "title_en": "Predicate or function",
+      "duration": 20,
+      "items": [
+        "P(n): قيمة منطقية",
+        "p(n) = n^2 + 1: كمية عددية",
+        "الشكل واحد، والناتج مختلف"
+      ],
+      "code": "P(n)      ->  true or false\np(n)=n^2+1 ->  a number",
+      "code_caption": "الشكل واحد، والناتج مختلف",
+      "narration": "هنا يقع الخلط: إذا كانت P محمولًا فإن P(n) صادقة أو كاذبة بحسب n. وإذا كانت p دالة مثل n تربيع زائد واحد، فإن p(n) كمية عددية.",
+      "id": "mcs-1-2-predicates-p03",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "المتغيّر يصنع المقولة",
+      "title_en": "Bind the variable, get a proposition",
+      "duration": 16,
+      "items": [
+        "محمول + قيمة = مقولة",
+        "لا تحكم على محمول قبل أن تُعطى المتغيّر",
+        "P(n) منطقية، و p(n) عددية"
+      ],
+      "narration": "خلاصة: المحمول يصبح مقولة عندما تعطي متغيّره قيمة، وقبل ذلك لا يصحّ أن تسأل أصادق هو أم كاذب. وتذكّر الفرق: P(n) قيمة منطقية، وp(n) عدد.",
+      "id": "mcs-1-2-predicates-p04",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "closing",
+      "id": "mcs-1-2-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المنهج المسلَّماتي",
+      "title_en": "The Axiomatic Method",
+      "title_px": 100,
+      "byline": "الفصل الأول · الجزء الرابع · المنهج المسلَّماتي",
+      "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/",
+      "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
+      "duration": 10,
+      "reveal_at": "auto",
+      "narration": "ننتقل الآن إلى المنهج المسلَّماتي."
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "المتغيّر يصنع المقولة",
-   "title_en": "Bind the variable, get a proposition",
-   "duration": 16,
-   "items": [
-    "محمول + قيمة = مقولة",
-    "لا تحكم على محمول قبل أن تُعطى المتغيّر",
-    "P(n) منطقية، و p(n) عددية"
-   ],
-   "narration": "خلاصة: المحمول يصبح مقولة عندما تعطي متغيّره قيمة، وقبل ذلك لا يصحّ أن تسأل أصادق هو أم كاذب. وتذكّر الفرق: P(n) قيمة منطقية، وp(n) عدد.",
-   "id": "mcs-1-2-predicates-p04",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
-  },
-  {
-   "template": "closing",
-   "id": "mcs-1-2-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المنهج المسلَّماتي",
-   "title_en": "The Axiomatic Method",
-   "title_px": 100,
-   "byline": "القسم ١٫٣",
-   "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
-   "duration": 10,
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى المنهج المسلَّماتي."
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }
