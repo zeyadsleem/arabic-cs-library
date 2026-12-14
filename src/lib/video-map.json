@@ -3825,6 +3825,126 @@
       "bytes": 703799,
       "sha256": "2632ec34e5ca47b986ed367f65808e8699100668ab38b57d618db532eb7c6dba",
       "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordered-sets/": {
+      "label": "الفيديو الثاني · المجموعات المرتّبة جيّدًا",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch02-well-ordering--sec-well-ordered-sets.mp4",
+      "poster": "/media/mathematics-for-cs/ch02-well-ordering--sec-well-ordered-sets-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch02-well-ordering--sec-well-ordered-sets.ar.vtt",
+      "duration": "1:10",
+      "bytes": 1870208,
+      "sha256": "8f4e2d6c7f1ec64e59df3d2d45fd3201b7f6a300cee86d900ec510459545261d",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/validation/kinds/": {
+      "label": "الفيديو التاسع · قيد قاعدة البيانات وحده لا يكفي",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--validation--kinds.mp4",
+      "poster": "/media/backend-first-principles/validation--kinds-poster.jpg",
+      "captions": "/media/backend-first-principles/validation--kinds.ar.vtt",
+      "duration": "1:03",
+      "bytes": 1713457,
+      "sha256": "d74b64b30b699a6d49d5b20e3e83965a1c8ca697c55d5cb8b79a7bee59a3be72",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/databases/postgres-and-types/": {
+      "label": "الفيديو الثاني عشر · الجداول والأنواع: اختيار الحقل الصحيح",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--postgres-and-types.mp4",
+      "poster": "/media/backend-first-principles/databases--postgres-and-types-poster.jpg",
+      "captions": "/media/backend-first-principles/databases--postgres-and-types.ar.vtt",
+      "duration": "1:00",
+      "bytes": 1649414,
+      "sha256": "935ddb1c95a194ab4682b5469da4a7d37d7b4ed9aa3be1a45c0dced0b6e01617",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/databases/relations-and-integrity/": {
+      "label": "الفيديو الثاني عشر · العلاقات وسلامة المراجع",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--relations-and-integrity.mp4",
+      "poster": "/media/backend-first-principles/databases--relations-and-integrity-poster.jpg",
+      "captions": "/media/backend-first-principles/databases--relations-and-integrity.ar.vtt",
+      "duration": "0:57",
+      "bytes": 1720825,
+      "sha256": "07a7ec1e7674fea47f8d4383095cc02a5fb4e3801ee73f013ff3269a3ed6dad5",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch02-well-ordering/sec-factoring-into-primes/": {
+      "label": "الفيديو الثاني · التحليل إلى عوامل أوّلية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch02-well-ordering--sec-factoring-into-primes.mp4",
+      "poster": "/media/mathematics-for-cs/ch02-well-ordering--sec-factoring-into-primes-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch02-well-ordering--sec-factoring-into-primes.ar.vtt",
+      "duration": "1:08",
+      "bytes": 1895293,
+      "sha256": "bf7a3618116c0c42250497ec886cd5d746ab295ef01ce901be73385c64b4a959",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-the-stacking-game/": {
+      "label": "الفصل الخامس · الجزء الثالث · لعبة الأكوام",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-the-stacking-game.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-the-stacking-game-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-the-stacking-game.ar.vtt",
+      "duration": "1:20",
+      "bytes": 1931787,
+      "sha256": "01bdfb4a7a6d7f2fdda9dafe278d986f9e157dca7549727f0daf8e3c1d558580",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-game-strategies/": {
+      "label": "الفصل السابع · الجزء الثالث · استراتيجيات اللعب",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-game-strategies.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-game-strategies-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-game-strategies.ar.vtt",
+      "duration": "1:14",
+      "bytes": 1901286,
+      "sha256": "414f71a1d56e455a5f9569eb05b27a2cfdf1fa3031b478629e1389ed21641404",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/timing/": {
+      "label": "الفيديو التاسع والعشرون · البرمجية الوسيطة Server-Timing",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--timing.mp4",
+      "poster": "/media/hono/middleware-builtin--timing-poster.png",
+      "captions": "/media/hono/middleware-builtin--timing.ar.vtt",
+      "duration": "0:37",
+      "bytes": 971557,
+      "sha256": "bf9d2366601e792f4ea6cab683cd4637f1f8eb7b66631a2577785e61cfdb61d4",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/logger/": {
+      "label": "الفيديو الثلاثون · برمجية وسيطة للتسجيل",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--logger.mp4",
+      "poster": "/media/hono/middleware-builtin--logger-poster.png",
+      "captions": "/media/hono/middleware-builtin--logger.ar.vtt",
+      "duration": "0:27",
+      "bytes": 689250,
+      "sha256": "1f5fb3da5e65954ea23eb241f2cefd394447271fc0ed48fb5c3f924e9d5aaf0e",
+      "added": "2026-12-14"
+    },
+    "/book/hono/helpers/adapter/": {
+      "label": "الفيديو الحادي والثلاثون · مساعد Adapter",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--adapter.mp4",
+      "poster": "/media/hono/helpers--adapter-poster.png",
+      "captions": "/media/hono/helpers--adapter.ar.vtt",
+      "duration": "0:34",
+      "bytes": 836154,
+      "sha256": "58fa16e2a44691cd9c5b7325e588b55ae6932ebda41dd2430367b9a0e159f11d",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/body-limit/": {
+      "label": "الفيديو الثاني والثلاثون · البرمجية الوسيطة Body Limit",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--body-limit.mp4",
+      "poster": "/media/hono/middleware-builtin--body-limit-poster.png",
+      "captions": "/media/hono/middleware-builtin--body-limit.ar.vtt",
+      "duration": "0:30",
+      "bytes": 769985,
+      "sha256": "31fd1a2a3c7774ea3df4d80bc66690c25f8ddbb415ff1d5f1c73b31036d48b74",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/timeout/": {
+      "label": "الفيديو الثالث والثلاثون · برمجية وسيطة للمهلة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--timeout.mp4",
+      "poster": "/media/hono/middleware-builtin--timeout-poster.png",
+      "captions": "/media/hono/middleware-builtin--timeout.ar.vtt",
+      "duration": "0:35",
+      "bytes": 897263,
+      "sha256": "042323c59efa5960834745bdc9780133df9676f45a12e620914820976faee97a",
+      "added": "2026-12-14"
     }
   }
 }
