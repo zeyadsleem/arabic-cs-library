@@ -1438,23 +1438,22 @@ def _title_number(title):
 
 
 def _referent_position(structure, key, titles, nav=None):
-    """What the reader shows for a page: its own title's number first, then the index.
+    """What the page itself prints for its chapter: (number or None, where it came from).
 
-    The authority order is the page's own title, then the position the reader prints,
-    then nothing. A book that numbers its own pages is judged by those numbers, so
-    ostep's Chapter 5 on the page whose title reads Chapter 5 is clean even though our
-    structure counts it seventh; a book whose titles carry no number is judged by the
-    position the reader prints.
+    The page's own h1 decides, which is the title our section files carry. Where the h1
+    prints no chapter number, the answer is None and the card must print none: a card
+    may not invent an ordinal the page does not show. Our reader's N/M is our structure
+    order rendered and proves nothing about the book, so it is no longer a reference.
+
+    The book's own nav is consulted first where we hold it, because a book can number
+    its chapters in its nav and print nothing on the page (hello-algo, 第 0 章 前言).
     """
     if not key:
         return None
     if nav and key[1] in nav:
         return nav[key[1]], "the book's own nav"
     title = titles.get(key) if titles is not None else None
-    number = _title_number(title)
-    if number is not None:
-        return number, title
-    return reader_position(structure, key[1])
+    return _title_number(title), (title or "")
 
 
 def card_ordinal_notes(spec, structure, own_key, titles=None, nav=None):
@@ -1480,11 +1479,21 @@ def card_ordinal_notes(spec, structure, own_key, titles=None, nav=None):
     scenes = spec.get("scenes") or []
     own = _referent_position(structure, own_key, titles, nav)
 
+    def judge(where, value, phrase, position, referent):
+        if position is None:
+            return
+        shown, source = position
+        if shown is None:
+            notes.append(f"{where} prints {phrase!r} but {referent} prints no chapter number "
+                         f"(h1 {source!r}), so the card should print none")
+        elif value != shown:
+            notes.append(f"{where} prints {phrase!r} but {referent} prints {shown} (h1 {source!r}), "
+                         f"so the card should print {shown}")
+
     for field in ("head_left", "head_right"):
         value, phrase = chapter_ordinal(spec.get(field))
-        if value is not None and own and value != own[0]:
-            notes.append(f"{field} prints {phrase!r} but the clip's own page shows {own[0]}; the head "
-                         f"disagrees with the page it names")
+        if value is not None:
+            judge(field, value, phrase, own, "the clip's own page")
     for scene in scenes:
         places = []
         value, phrase = chapter_ordinal(scene.get("eyebrow"))
@@ -1502,11 +1511,7 @@ def card_ordinal_notes(spec, structure, own_key, titles=None, nav=None):
                 referent = "the destination " + (key[1] if key else "?")
             else:
                 position, referent = own, "the clip's own page"
-            if position is None:
-                continue
-            if value != position[0]:
-                notes.append(f"{scene.get('id', '?')}: the {field} prints {phrase!r} but {referent} shows "
-                             f"{position[0]}; the card disagrees with the page it refers to")
+            judge(f"{scene.get('id', '?')} {field}", value, phrase, position, referent)
     return notes
 
 
