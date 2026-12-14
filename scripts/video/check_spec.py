@@ -49,6 +49,8 @@ LICENCES = os.path.join("video", "licences.tsv")
 NUMBERING = os.path.join("video", "chapter-numbering.tsv")
 PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/$")
 VIDEO_MAP = os.path.join("src", "lib", "video-map.json")
+# [specs that declare durations, specs that declare none] for the duration line
+_DURATION_SCOPE = [0, 0]
 _PAGE_MD = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)--([^/]+)\.md$")
 _PAGE_FLAT = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)\.md$")
 
@@ -597,6 +599,13 @@ def main(argv=None):
         globals()["_VIDEO_ROWS"] = {}
     lead_notes = []
     duration_leads = []
+    _declaring = sum(1 for _p, _s, _f in loaded
+                     if any((sc.get("duration") or 0) for sc in (_s.get("scenes") or [])))
+    _silent = sum(1 for _p, _s, _f in loaded
+                  if (_s.get("scenes") or []) and not any((sc.get("duration") or 0)
+                                                          for sc in (_s.get("scenes") or [])))
+    _DURATION_SCOPE[0] = _declaring
+    _DURATION_SCOPE[1] = _silent
     for path, spec, _found in loaded:
         _dnote = duration_lead(spec)
         if _dnote:
@@ -634,8 +643,10 @@ def main(argv=None):
           f"chapter number, {drift_unchecked} unchecked (no Latin chapter number on "
           f"the card, or no number in the destination page's title)")
     if duration_leads:
-        print(f"duration leads: {len(duration_leads)} spec(s) whose declared durations do not "
-              f"describe the file their row serves; a rebuild from them would not reproduce it")
+        print(f"duration lead {len(duration_leads)} of {_DURATION_SCOPE[0]} specs that declare "
+              f"durations; {_DURATION_SCOPE[1]} declare none and cannot be checked. A stale set "
+              f"changes no frame a reader sees; it means a rebuild from that spec would not "
+              f"reproduce the file that shipped")
         for note in duration_leads:
             print(f"  duration: {note}")
     if lead_notes:
