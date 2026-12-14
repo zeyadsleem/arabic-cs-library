@@ -96,7 +96,6 @@
     "إطارات الإشارات تحمل أحداث المكالمة",
     "ولكل إطار نوع فرعي مُرمَّز رقميًّا"
    ],
-
    "duration": 22,
    "id": "aosabook-v1-asterisk-p04",
    "reveal_at": "auto",
@@ -209,7 +208,7 @@
    "title_en": "Audacity",
    "byline": "المجلد الأول · الفصل الثاني",
    "url": "/book/aosabook/v1-audacity/index",
-   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية",
+   "note": "معمارية تطبيقات المصادر المفتوحة — Amy Brown and Greg Wilson (CC BY 3.0) · الترجمة العربية · creativecommons.org/licenses/by/3.0",
    "duration": 14,
    "id": "aosabook-v1-asterisk-p10",
    "reveal_at": "auto",
