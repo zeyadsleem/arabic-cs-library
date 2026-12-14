@@ -307,9 +307,9 @@
    "title": "الاستقراء العادي",
    "title_en": "Ordinary induction",
    "title_px": 100,
-   "byline": "القسم 5.2",
+   "byline": "القسم ٥٫١",
    "url": "/book/mathematics-for-cs/ch05-induction/sec-ordinary-induction/",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
    "narration": "بهذا صار عندك القالب كاملًا. والجزء التالي يطبّقه على الاستقراء العادي وأمثلته: فيبوناتشي، وحواصل ضرب الأعداد الأولية، وصرف النقود.",
    "reveal_at": "auto",
    "duration": 13
