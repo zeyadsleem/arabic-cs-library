@@ -1,0 +1,253 @@
+{
+  "id": "ostep/cpu-sched-multi--index",
+  "book": "ostep",
+  "title": "Multiprocessor Scheduling (Advanced) (الفصل 10: الجدولة على معالجات متعددة، متقدّم)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 10 · Multiprocessor Scheduling (الفصل العاشر · الجدولة على معالجات متعددة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.99
+  },
+  "provenance": {
+    "page": "content/ostep/cpu-sched-multi--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/cpu-sched-multi--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--cpu-sched-multi--index.mp4, 4797215 bytes, 173.233 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Two register: p02 at 3.3 s, the longest in this batch, and the takeaway at 1.9 s when its note line arrives.",
+    "observed_card_text": "The delivered cards print their Arabic lines as the theme expects, with the English line at the left margin of a section card, under the title on the title card, and a grey line under the English on the title card reading 'ذاكرة مخبئية · وألفة تُفقد'. The title card carries its three figures in a left-hand column (SQMS/قائمة واحدة, MQMS/قوائم متعددة, CFS/في لينكس). Section 4, 'التماسك لا يكفي', is the one card in the clip with no English line at all. The closing card prints the signpost 'من المعالجات إلى الذاكرة' with no English, pointing at Chapter 13 'التجريد: فضاءات العناوين', and carries a (CC BY) marker that the book's own statement does not grant. The card also jumps three chapters: it hands a Chapter 10 viewer to Chapter 13, past chapters 11 and 12. The spec reproduces it as delivered and the card goes on the rebuild list. The note here carries the source and authors only; the marker is recorded, not repeated.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 5.96, p02 7.59, p03 7.58, p04 7.40, p05 6.72, p06 7.54, p07 6.42, p08 6.78, p09 6.60, p10 7.41, p11 5.66. Same shape as the rest of this batch: a scale sweep on the earlier ostep clips moved the mean by a point or two and left it far above the threshold, so the residual is not type size. It is structural: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, both fixed pixel differences on every card. Recorded here as generation, not tuned away."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل العاشر",
+      "eyebrow_en": "Chapter 10",
+      "title": "الجدولة على معالجات متعددة",
+      "title_en": "Multiprocessor Scheduling",
+      "title_px": 88,
+      "byline": "ذاكرة مخبئية · وألفة تُفقد",
+      "lede": "عدة أنوية على شريحة واحدة، وسياسات الجدولة القديمة تنكسر عليها: التماسك والأقفال وألفة الذاكرة المخبئية.",
+      "stats": [
+        {
+          "value": "SQMS",
+          "label": "قائمة واحدة"
+        },
+        {
+          "value": "MQMS",
+          "label": "قوائم متعددة"
+        },
+        {
+          "value": "CFS",
+          "label": "في لينكس"
+        }
+      ],
+      "id": "ostep-cpu-sched-multi-p01",
+      "narration": "الفصل العاشر: الجدولة على معالجات متعددة. صارت الأنوية المتعددة شائعة، فكيف نجدول عليها، وما الذي ينكسر من سياسات المعالج الواحد؟",
+      "reveal_at": "auto",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الأول · الخلفية",
+      "kicker_en": "Section 1 · Background",
+      "title": "ذاكرة مخبئية قريبة",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الذاكرة المخبئية صغيرة وسريعة، تحتفظ بنسخ من البيانات الشائعة",
+        "وتقوم على المحلية: الزمنية والمكانية",
+        "فما يُقرأ الآن يُقرأ قريبًا، وما يُقرأ يُقرأ ما جاوره",
+        "ولهذا تخزّن العتاد ما يضعه في المخبأ فتسرع البرامج"
+      ],
+      "title_en": "A small fast cache",
+      "id": "ostep-cpu-sched-multi-p02",
+      "narration": "الذاكرة المخبئية صغيرة وسريعة، تحتفظ بنسخ من البيانات الشائعة، وتقوم على المحلية الزمنية والمكانية. ولهذا تخمّن العتاد ما يضعه فيها، فتسرع البرامج.",
+      "reveal_at": 3.3,
+      "duration": 14.3
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثاني · التماسك",
+      "kicker_en": "Section 2 · Coherence",
+      "title": "نسختان لقيمة واحدة",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "المعالج يقرأ قيمة ويعدّلها في مخبئه وحده",
+        "ثم تنتقل العملية إلى معالج آخر، فيقرأ القيمة القديمة",
+        "فتظهر نسختان متعارضتان من قيمة واحدة",
+        "وتُسمّى هذه مشكلة تماسك الذاكرة المخبئية"
+      ],
+      "title_en": "Two copies of one value",
+      "id": "ostep-cpu-sched-multi-p03",
+      "narration": "والمشكلة الأولى التماسك: المعالج يعدّل قيمة في مخبئه وحده، ثم تنتقل العملية إلى معالج آخر فيقرأ القيمة القديمة. فتظهر نسختان متعارضتان من قيمة واحدة.",
+      "reveal_at": "auto",
+      "duration": 15.7
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثالث · الحل العتادي",
+      "kicker_en": "Section 3 · The fix",
+      "title": "العتاد يراقب الناقل",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "العتاد يرصد وصولات الذاكرة ويحفظ صورة واحدة مشتركة",
+        "وكل مخبأ يراقب الناقل بحثًا عن تحديث",
+        "فإما يُبطل نسخته أو يحدّثها بالقيمة الجديدة",
+        "وأنماط الكتابة المرجأة تجعل هذا أعقد"
+      ],
+      "title_en": "The hardware snoops",
+      "id": "ostep-cpu-sched-multi-p04",
+      "narration": "والحل يأتي من العتاد، يرصد وصولات الذاكرة ويحفظ صورة واحدة مشتركة، وكل مخبأ يراقب الناقل فإما يُبطل نسخته أو يحدّثها. وأنماط الكتابة المرجأة تجعل هذا أعقد.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الرابع · المزامنة",
+      "kicker_en": "Section 4 · Synchronization",
+      "title": "التماسك لا يكفي",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "خطان يحذفان من رأس قائمة واحدة في اللحظة نفسها",
+        "فكلاهما يزيل العنصر نفسه، ويحاول تحريره مرتين",
+        "فالتحديث الذرّي يحتاج قفلًا لا مجرد تماسك",
+        "وكلما زادت المعالجات صار التنازع على القفل أبطأ"
+      ],
+      "id": "ostep-cpu-sched-multi-p05",
+      "narration": "لكن التماسك لا يكفي: خيطان يحذفان من رأس قائمة واحدة في اللحظة نفسها، فكلاهما يزيل العنصر نفسه. فالتحديث الذرّي يحتاج قفلًا، وكلما زادت المعالجات صار التنازع عليه أبطأ.",
+      "reveal_at": "auto",
+      "duration": 17.3
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الخامس · الألفة",
+      "kicker_en": "Section 5 · Affinity",
+      "title": "ألفة الذاكرة المخبئية",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "العملية تبني حالة في مخبأ المعالج الذي عملت عليه",
+        "فإن عادت إليه وجدت حالته، وعملت أسرع",
+        "وإن تنقّلت بين المعالجات أعادت التحميل كل مرة",
+        "فالمجدول يفضّل إبقاءها على معالجها"
+      ],
+      "title_en": "Cache affinity",
+      "id": "ostep-cpu-sched-multi-p06",
+      "narration": "وثمة مسألة أخيرة: ألفة الذاكرة المخبئية، فالعملية تبني حالة في مخبأ معالجها، فإن عادت إليه وجدتها وعملت أسرع. وإن تنقّلت أعادت التحميل كل مرة، فالمجدول يفضّل إبقاءها.",
+      "reveal_at": "auto",
+      "duration": 16.7
+    },
+    {
+      "template": "section",
+      "kicker": "القسم السادس · قائمة واحدة",
+      "kicker_en": "Section 6 · Single queue",
+      "title": "أبسط مقاربة",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "كل المهام في قائمة واحدة، والمعالجات تختار منها",
+        "بسيطة، فلا تحتاج سياسة جديدة",
+        "لكن القفل الواحد يصير عنق زجاجة مع كل معالج",
+        "والمهام تتنقّل بين المعالجات، فتُفقد الألفة"
+      ],
+      "title_en": "The simplest approach",
+      "id": "ostep-cpu-sched-multi-p07",
+      "narration": "أبسط مقاربة: قائمة واحدة لكل المهام، والمعالجات تختار منها، فلا تحتاج سياسة جديدة. لكن القفل الواحد يصير عنق زجاجة، والمهام تتنقّل فتُفقد الألفة.",
+      "reveal_at": "auto",
+      "duration": 14.9
+    },
+    {
+      "template": "section",
+      "kicker": "القسم السابع · قوائم متعددة",
+      "kicker_en": "Section 7 · Multi queue",
+      "title": "قائمة لكل معالج",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "لكل معالج قائمته، فلا تنازع على قفل واحد",
+        "فتحسن الألفة، لكن الحمل قد يختلّ",
+        "فيبقى معالج عاطل وآخر مثقل",
+        "والحل سرقة العمل: طابور فارغ يختلس من ممتلئ"
+      ],
+      "title_en": "A queue per CPU",
+      "id": "ostep-cpu-sched-multi-p08",
+      "narration": "ثم قائمة لكل معالج، فلا تنازع على قفل واحد، فتحسن الألفة. لكن الحمل قد يختلّ فيبقى معالج عاطل، والحل سرقة العمل: طابور فارغ يختلس مهامًا من ممتلئ.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثامن · لينكس",
+      "kicker_en": "Section 8 · Linux",
+      "title": "ثلاثة مجدولات",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "لم يبرز في لينكس حلّ واحد للمعالجات المتعددة",
+        "فنشأت ثلاثة: الأول قائم على الأولوية",
+        "والثاني حتمي للتقاسم النسبي، والثالث أحادي القائمة",
+        "والثالثة نجحوا، فالمقاربتان تعملان"
+      ],
+      "title_en": "Three schedulers",
+      "id": "ostep-cpu-sched-multi-p09",
+      "narration": "ولم يبرز في لينكس حلّ واحد، فنشأت ثلاثة مجدولات: الأول قائم على الأولوية، والثاني حتمي للتقاسم النسبي، والثالث أحادي القائمة. والثلاثة نجحوا، فالمقاربتان تعملان.",
+      "reveal_at": "auto",
+      "duration": 16.2
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "أربع قواعد تبقى",
+      "title_en": "Four rules that stay",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "التماسك مشكلة عتاد، والذرّية مشكلة قفل",
+        "والألفة تُقاس بالحالة التي بناها العمل في المخبأ",
+        "والقائمة الواحدة أبسط وأبطأ، والمتعددة أسرع وأعقد",
+        "وسرقة العمل تعيد التوازن دون فقدان الألفة كلها"
+      ],
+      "note": "بقية الفصل: شيفرة الحذف من قائمة مترابطة، وتفاصيل المجدولات الثلاثة، والقراءة الموسعة.",
+      "id": "ostep-cpu-sched-multi-p10",
+      "narration": "أربع قواعد تبقى: التماسك مشكلة عتاد، والذرّية مشكلة قفل، والألفة تُقاس بالحالة التي بناها العمل. والقائمة الواحدة أبسط وأبطأ، والمتعددة أسرع وأعقد، وسرقة العمل تعيد التوازن.",
+      "reveal_at": 1.9,
+      "duration": 20.2
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "من المعالجات إلى الذاكرة",
+      "title_px": 96,
+      "byline": "الفصل الثالث عشر · التجريد: فضاءات العناوين",
+      "url": "/book/ostep/vm-intro/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-cpu-sched-multi-p11",
+      "narration": "بهذا ينتهي كلامنا في جدولة المعالج. في الفصل التالي ننتقل إلى القطاع الثاني: الذاكرة، ونبدأ بفضاء العناوين.",
+      "reveal_at": "auto",
+      "duration": 11.633
+    }
+  ]
+}

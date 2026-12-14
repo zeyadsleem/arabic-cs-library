@@ -241,6 +241,10 @@ have said:
   at Chapter 16, whose own title is `التقطيع`.
 - `ostep/cpu-sched-lottery`, closing card prints `من معالج واحد إلى عدة`,
   pointing at Chapter 10, whose own title is `الجدولة على معالجات متعددة، متقدّم`.
+- `ostep/cpu-sched-multi`, closing card prints `من المعالجات إلى الذاكرة` and
+  sends a Chapter 10 viewer to Chapter 13 `التجريد: فضاءات العناوين`, past
+  chapters 11 and 12. This one is the skip-a-chapter defect the byline entry
+  above describes, not just a signpost.
 
 `vm-intro` prints `من الصورة إلى الواجهة` against Chapter 14, `استراحة: واجهة
 برمجة الذاكرة`, which is the same subject in shorter words, so it needs the
