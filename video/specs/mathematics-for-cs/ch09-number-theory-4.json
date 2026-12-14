@@ -14,7 +14,8 @@
   1080
  ],
  "poster": {
-  "scene": 0
+  "scene": 0,
+  "at": 2.231
  },
  "scenes": [
   {
@@ -212,12 +213,12 @@
    "id": "mcs-9-4-p11",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "تورنغ ثم SAT",
-   "title_en": "Turing and SAT",
+   "title": "ما علاقة SAT بهذا؟",
+   "title_en": "What has SAT got to do with it?",
    "title_px": 88,
    "byline": "القسم ٩٫١٢",
    "url": "/book/mathematics-for-cs/ch09-number-theory/sec-what-has-sat-got-to-do-with-it/",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
    "narration": "صار عندك شفرة صمدت أربعين عامًا، وسبب صمودها افتراض واحد. والجزء الأخير يسأل ماذا لو انهار هذا الافتراض، وما علاقة ذلك بمسألة SAT.",
    "reveal_at": "auto",
    "duration": 13

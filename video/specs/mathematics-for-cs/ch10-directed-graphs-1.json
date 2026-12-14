@@ -14,7 +14,8 @@
   1080
  ],
  "poster": {
-  "scene": 0
+  "scene": 0,
+  "at": 2.252
  },
  "scenes": [
   {
@@ -212,12 +213,12 @@
    "id": "mcs-10-1-p11",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "الرسوم بلا دورات",
-   "title_en": "Graphs without cycles",
-   "title_px": 88,
+   "title": "الرسوم البيانية الموجّهة اللادورية والجدولة",
+   "title_en": "Directed Acyclic Graphs & Scheduling",
+   "title_px": 72,
    "byline": "القسم ١٠٫٥",
    "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-dags-and-scheduling/",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
    "narration": "صار عندك رسمًا، ومشيًا، وسؤال بلوغ. والجزء التالي يقيّد الرسوم بما لا يعود إلى الوراء: بلا دورات، فتصير جداول أعمال.",
    "reveal_at": "auto",
    "duration": 12
