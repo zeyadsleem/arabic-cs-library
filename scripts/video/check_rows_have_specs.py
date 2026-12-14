@@ -52,6 +52,8 @@ def pages_by_site():
 
 
 CARD_ONLY = {}
+# Specs whose provenance.page cannot claim anything, reported as problems by main().
+SPEC_ERRORS = []
 
 
 def spec_claims():
@@ -76,15 +78,25 @@ def spec_claims():
         # predicate scripts/check-video.mjs applies, and the two must agree or a page is
         # ordered onto video/rows-without-specs.tsv by one and off it by the other with no
         # state green on both. (main, 14 Dec 20:28)
-        if rel in CARD_ONLY or not base:
+        # ONE PREDICATE, shared with scripts/check-video.mjs. A spec claims a page by the
+        # basename of the file its provenance.page names, and only when that file exists
+        # on main. Matching by spec id and by spec file stem is gone: one spec, one named
+        # file, so a spec that names nothing is not coverage. A bare "index" basename is a
+        # hard error and matches nothing, because it would claim every --index page in the
+        # book at once. (main, 14 Dec 21:03)
+        if base == "index":
+            SPEC_ERRORS.append(
+                (rel, "provenance.page names a bare index file (%s); name the real file, "
+                      "page--index.md style, because a basename of index matches nothing" % prov))
+            continue
+        if rel in CARD_ONLY or not prov or not os.path.exists(os.path.join(REPO, prov)):
             continue
         spec_id = (spec.get("id") or "").strip()
         book = spec_book(spec, spec_id, rel)
         claims[base].append(rel)
         # A page is identified by its book and its path, never by its bare name: two
         # books having a page called getting-started is legitimate, and keying on the
-        # name alone made devops-roadmap's spec claim better-auth's page. The qualified
-        # key carries the same source-only predicate as the bare one.
+        # name alone made devops-roadmap's spec claim better-auth's page.
         if book:
             claims["%s/%s" % (book, base)].append(rel)
     return claims
@@ -178,7 +190,7 @@ def main(argv=None):
     for book, count in by_book.most_common():
         print("  %-28s %d" % (book, count))
 
-    problems = []
+    problems = ["%s: %s" % (rel, msg) for rel, msg in SPEC_ERRORS]
     for site in stray:
         problems.append("row points at a page the manifest does not build: %s" % site)
     if args.strict:

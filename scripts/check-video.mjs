@@ -181,11 +181,26 @@ export function checkVideo({ mapPath = 'src/lib/video-map.json', manifestPath = 
       listed.add(entry.endsWith('/') ? entry : `${entry}/`);
     }
   }
+  // ONE PREDICATE, shared with scripts/video/check_rows_have_specs.py. A spec claims a
+  // page by the basename of the file its provenance.page names, and only when that file
+  // exists on main. Matching by spec id and by spec file stem is gone on the Python side
+  // and is not reintroduced here: one spec, one named file. A bare "index" basename is a
+  // hard error and matches nothing, because it would claim every --index page in the book
+  // at once. The two checkers must answer "is this page covered" identically or a page is
+  // ordered onto the shared list by one and off it by the other. (main, 14 Dec 21:03)
   const specStems = new Set();
-  for (const { spec } of specs) {
-    const source = normalisePage(spec.provenance?.page);
-    const name = source.split('/').pop() || '';
-    if (name) specStems.add(name.replace(/\.[a-z0-9]+$/i, ''));
+  for (const { path: specPath, spec } of specs) {
+    const raw = String(spec.provenance?.page || '').trim();
+    const name = raw.split('/').pop() || '';
+    const stem = name.replace(/\.[a-z0-9]+$/i, '');
+    if (!stem) continue;
+    if (stem === 'index') {
+      add('spec-names-index', specPath,
+        `provenance.page names a bare index file (${raw}); name the real file, page--index.md style, because a basename of index matches nothing`);
+      continue;
+    }
+    if (!existsSync(raw) && !existsSync(normalisePage(raw))) continue;
+    specStems.add(stem);
   }
   for (const [pagePath] of entries) {
     const parts = pagePath.split('/').filter(Boolean);
