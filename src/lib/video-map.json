@@ -1426,7 +1426,7 @@
     },
     "/book/mit-6100l/lecture-22/index/": {
       "label": "الفيديو الثاني والعشرون · المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ثيتا (Theta)",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mit-6100l--lecture-22--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-22--index.mp4",
       "poster": "/media/mit-6100l/lecture-22--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-22--index.ar.vtt",
       "duration": "2:12",
@@ -1436,7 +1436,7 @@
     },
     "/book/mit-6100l/lecture-23/index/": {
       "label": "الفيديو الثالث والعشرون · المحاضرة 23: أمثلة على أصناف التعقيد (Complexity Classes)",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mit-6100l--lecture-23--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-23--index.mp4",
       "poster": "/media/mit-6100l/lecture-23--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-23--index.ar.vtt",
       "duration": "2:17",
@@ -2097,7 +2097,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index/": {
       "label": "الفيديو الثاني عشر · البحث غير الحسّاس لحالة الأحرف",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-functions-case-insensitive-search.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-functions-case-insensitive-search.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index.ar.vtt",
       "duration": "2:49",
@@ -2127,7 +2127,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause-functions/index/": {
       "label": "الفيديو الحادي عشر · الدوال",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-functions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-functions.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-functions--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions--index.ar.vtt",
       "duration": "2:00",
@@ -2217,7 +2217,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator/index/": {
       "label": "الفيديو السابع · معامل التساوي",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-the-equals-operator.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-the-equals-operator.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator--index.ar.vtt",
       "duration": "1:40",
@@ -2227,7 +2227,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause/index/": {
       "label": "الفيديو السادس · بند الشرط",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause--index.ar.vtt",
       "duration": "2:33",
