@@ -14,8 +14,7 @@
     1080
   ],
   "poster": {
-    "scene": 0,
-    "at": 3.397
+    "scene": 0
   },
   "provenance": {
     "page": "content/database-foundations/sql-outerjoin--index.md",
