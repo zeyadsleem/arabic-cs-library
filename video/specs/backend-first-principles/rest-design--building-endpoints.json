@@ -1,0 +1,139 @@
+{
+  "id": "backend-first-principles/rest-design--building-endpoints",
+  "book": "backend-first-principles",
+  "title": "Building endpoints and their responses (بناء المسارات وشكل الاستجابة)",
+  "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+  "head_right": "Chapter eleven · REST design (الفصل الحادي عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "Chapter eleven · REST design (الفصل الحادي عشر · تصميم الواجهة)",
+      "title": "بناء المسارات وشكل الاستجابة",
+      "title_en": "Building endpoints and their responses",
+      "title_px": 72,
+      "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+      "lede": "العقد الذي يتعامل به غيرك، لا طريقة تنفيذك",
+      "stats": [
+        {
+          "value": "5",
+          "label": "أفعال تُسرد قبل كتابة أي مسار"
+        },
+        {
+          "value": "2",
+          "label": "فعلان على مسار المجموعة"
+        },
+        {
+          "value": "4",
+          "label": "ما يحمله غلاف القائمة"
+        }
+      ],
+      "id": "bfp-bben-p01",
+      "reveal_at": "auto",
+      "narration": "قبل أن تكتب مسارًا، اسرد الأفعال التي يحتاجها الناس على المورد. وليكن واضحًا أنك تصمّم العقد الذي سيتعامل به غيرك، لا طريقة تنفيذك الداخلية.",
+      "duration": 12.0
+    },
+    {
+      "template": "section",
+      "kicker": "احصر الأفعال أولًا",
+      "kicker_en": "Bound the actions first",
+      "title": "الفعل قبل المسار",
+      "title_en": "The verb before the path",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "extra_css": ".title-en{text-align:left!important}",
+      "items": [
+        "إنشاء وجلب الكل وجلب واحد",
+        "وتعديل وحذف",
+        "ولكل فعل مساره المكتوب"
+      ],
+      "id": "bfp-bben-p02",
+      "reveal_at": "auto",
+      "narration": "فالأفعال خمسة: إنشاء، وجلب الكل، وجلب واحد، وتعديل، وحذف. ثم تكتب لكل فعل مساره.",
+      "duration": 10.3
+    },
+    {
+      "template": "section",
+      "kicker": "نفس المسار، أفعال مختلفة",
+      "kicker_en": "The same path, different actions",
+      "title": "الفرق في الفعل لا في المسار",
+      "title_en": "The difference is the verb",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "extra_css": ".title-en{text-align:left!important}",
+      "items": [
+        "مسار المجموعة يحمل فعلين",
+        "وفعل الجلب يعيد القائمة",
+        "وفعل الإنشاء ينشئ موردًا"
+      ],
+      "id": "bfp-bben-p03",
+      "reveal_at": "auto",
+      "narration": "ومسار المجموعة نفسه يحمل فعلين: أحدهما يعيد القائمة، والآخر ينشئ موردًا. والفرق في الفعل، لا في المسار.",
+      "duration": 10.9
+    },
+    {
+      "template": "section",
+      "kicker": "شكل الاستجابة",
+      "kicker_en": "The shape of the response",
+      "title": "غلاف لا مصفوفة عارية",
+      "title_en": "An envelope, not a bare array",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "extra_css": ".title-en{text-align:left!important}",
+      "items": [
+        "الإنشاء الناجح يعيد المورد كما صار",
+        "والقائمة تعيد البيانات وعددها الكلي",
+        "ومعها الصفحة وعدد الصفحات"
+      ],
+      "id": "bfp-bben-p04",
+      "reveal_at": 3.4,
+      "narration": "والقائمة لا تعيد مصفوفة عارية، بل غلافًا فيه البيانات وعددها الكلي والصفحة وعدد الصفحات. وهذا الغلاف ليس تزيّنًا، فالعميل يحتاج أن يعرف كم بقي قبل أن يرسم شاشة الترقيم.",
+      "duration": 16.7
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترقيم والترتيب والتصفية",
+      "title_en": "Pagination, sorting, filtering and custom actions",
+      "title_px": 72,
+      "byline": "القسم التالي: الترقيم والترتيب والتصفية",
+      "url": "/book/backend-first-principles/rest-design/pagination-and-filtering/",
+      "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+      "id": "bfp-bben-p05",
+      "reveal_at": "auto",
+      "narration": "وفي القسم التالي نأخذ هذا الغلاف ونملأه بالترقيم والترتيب والتصفية.",
+      "duration": 8.01
+    }
+  ],
+  "provenance": {
+    "page": "content/backend-first-principles/rest-design--building-endpoints.md",
+    "narration_source": "Taken from the delivered .vtt (static/media/backend-first-principles/rest-design--building-endpoints.ar.vtt): each scene's narration is the cues that fall inside that scene",
+    "durations_source": "measured from the delivered mp4 in archive.org item arabic-cs-library-videos-2 (backend-first-principles--rest-design--building-endpoints.mp4, 1585844 bytes, 57.910 s): scene boundaries read off the file's own cuts",
+    "observed_card_text": "Five scenes: a title card, three section cards and a closing card. The running head prints 'Chapter eleven · REST design (الفصل الحادي عشر)' on the left and 'Backend from First Principles (هندسة الخلفية من المبادئ الأولى)' on the right. The title card prints the eyebrow 'Chapter eleven · REST design (الفصل الحادي عشر · تصميم الواجهة)', the title 'بناء المسارات وشكل الاستجابة', the English line 'Building endpoints and their responses', the byline 'المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب', the lede 'العقد الذي يتعامل به غيرك، لا طريقة تنفيذك' and three stats: 5 'أفعال تُسرد قبل كتابة أي مسار', 2 'فعلان على مسار المجموعة', 4 'ما يحمله غلاف القائمة'. p02 prints 'Bound the actions first (احصر الأفعال أولًا)' over 'The verb before the path' and 'الفعل قبل المسار' with three lines: إنشاء وجلب الكل وجلب واحد · وتعديل وحذف · ولكل فعل مساره المكتوب. p03 prints 'The same path, different actions (نفس المسار، أفعال مختلفة)' over 'The difference is the verb' and 'الفرق في الفعل لا في المسار' with three lines: مسار المجموعة يحمل فعلين · وفعل الجلب يعيد القائمة · وفعل الإنشاء ينشئ موردًا. p04 prints 'The shape of the response (شكل الاستجابة)' over 'An envelope, not a bare array' and 'غلاف لا مصفوفة عارية' with three lines: الإنشاء الناجح يعيد المورد كما صار · والقائمة تعيد البيانات وعددها الكلي · ومعها الصفحة وعدد الصفحات. p05 closes on 'Next (التالي)' with 'Pagination, sorting, filtering and custom actions' above 'الترقيم والترتيب والتصفية', the byline 'القسم التالي: الترقيم والترتيب والتصفية', the url /book/backend-first-principles/rest-design/pagination-and-filtering/ and the note 'هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية'. The closing card's long English line and its Arabic title are set smaller than the body cards', at 72 px, which is what the delivered card does.",
+    "card_means": {
+      "p01_title": 3.88,
+      "p02_section": 3.4,
+      "p03_section": 4.52,
+      "p04_section": 4.09,
+      "p05_closing": 2.03
+    },
+    "card_means_note": "Mean absolute pixel difference per card against the delivered frame at the end of each scene, on a 480x250 grey reduction. As on the naming-and-docs page of this deck, the words, order, type scale and row pitch match and the cards do not reach the floor this comparison hits on identical text (1.05 to 1.25 on the hono clips); the residual sits on the kicker and title rows and does not close on a type sweep (68 to 104 px titles, 28 to 36 px items). Measured and left, not nudged with a hand-placed offset."
+  },
+  "version": 1
+}
