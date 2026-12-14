@@ -224,6 +224,25 @@ marker. Sixteen of them printed "(CC BY)" and overstated a licence the authors
 disclaim. A book's own front matter, with the URL it was read from, is the
 reference; a survey of every book is being assembled and replaces the manifest.
 
+## A new card prints the ordinal the way its destination prints it
+
+ostep's cards spell numbers out while the pages print digits: الفصل السادس والعشرون
+on a card closing onto a page titled الفصل 26, الفصل الخمسون onto الفصل 50. Both say
+the same thing and neither misleads a reader, so the 38 cards that do it stay as they
+are and the check reports the class as a LEAD.
+
+The rule for cards built from here: the ordinal on a card is copied in the form the
+destination page prints it. A card that says الفصل 26 where the page says الفصل 26
+can never be read as a different number, which is what the drift looked like before
+anyone opened the page.
+
+A card that claims an ordinal its destination page does not carry at all is not
+reported either, and the reason is not leniency: the number in that case belongs to
+the book's chapter sequence, not to the page, and content/<book>-structure.json
+carries chapter keys and titles but no numbers. There is nothing in the tree to check
+it against, so a gate that fired on it would be inventing a fact. Where a page had
+lost its own number, the fix belongs to that page's title.
+
 ## A new closing card names the destination's subject, not only its position
 
 Some books write a closing byline as a position and nothing else: mooc's

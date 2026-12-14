@@ -502,6 +502,7 @@ def main(argv=None):
     narration_leads = {}
     label_leads = {}
     byline_leads = {}
+    ordinal_leads = {}
     index = load_sections()
     titles = PageTitles()
     references = ClosingReferences(titles, PageLabels())
@@ -578,9 +579,12 @@ def main(argv=None):
         if getattr(args, "bylines_exact", False):
             found += qc.gate_closing_byline_exact(spec, PageTitleArabic(titles))
             found += qc.gate_closing_heading(spec, PageTitleArabic(titles))
-        # A card may not claim an ordinal the page prints differently. Live: both
-        # drifts it was built for were real, and it leaves composed bylines alone.
-        found += qc.gate_closing_ordinal_drift(spec, PageTitleArabic(titles))
+        # A card claiming an ordinal the page prints differently. A lead, not a
+        # failure: الفصل السادس والعشرون against a page titled الفصل 26 says the same
+        # thing in another form, and nothing here misleads a reader. The rule for
+        # cards built from here is that a new card prints the ordinal the way its
+        # destination prints it; see video/known-issues.md.
+        ordinal_leads[path] = qc.gate_closing_ordinal_drift(spec, PageTitleArabic(titles))
         got_checked, got_unchecked = qc.closing_chapter_coverage(spec, titles)
         drift_checked += got_checked
         drift_unchecked += got_unchecked
@@ -645,6 +649,8 @@ def main(argv=None):
         for note in narration_leads.get(path, []):
             lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")
         for note in byline_leads.get(path, []):
+            lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")
+        for note in ordinal_leads.get(path, []):
             lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")
         for note in label_leads.get(path, []):
             lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")

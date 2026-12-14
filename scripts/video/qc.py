@@ -523,9 +523,11 @@ def gate_closing_ordinal_drift(spec, page_titles):
     * a card with no ordinal in its byline is never checked, so every القسم التالي
       byline and every composed heading is left alone.
 
-    What is left is the drift that was real: ostep/dialogue-concurrency's card saying
+    What is left is a numeral form difference: ostep/dialogue-concurrency's card saying
     الفصل السادس والعشرون for a page titled الفصل 26, and ostep/dist-nfs saying
-    الفصل الخمسون for الفصل 50.
+    الفصل الخمسون for الفصل 50. Both say the same thing, so this is a lead and never a
+    failure; the rule for new cards is that a card prints the ordinal the way its
+    destination prints it.
     """
     problems = []
     for scene in spec.get("scenes") or []:
