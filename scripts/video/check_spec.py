@@ -488,6 +488,10 @@ def main(argv=None):
     ap.add_argument("--bylines", action="store_true",
                     help="also judge closing bylines against the destination page's own "
                          "title; off by default because the book is red on it today")
+    ap.add_argument("--bylines-exact", dest="bylines_exact", action="store_true",
+                    help="also require a closing byline to equal the destination page's "
+                         "name and a closing heading to equal that name without its "
+                         "ordinal; off by default, the library composes both today")
     ap.add_argument("--closings", action="store_true",
                     help="also fail on a closing card that hands forward to a chapter "
                          "its own number does not name; off by default because one "
@@ -557,11 +561,17 @@ def main(argv=None):
                 narration_leads[path] = ["ABSENT " + m for m in _absent] + _forms
         if args.licences:
             found += qc.gate_licence_line(spec, licences)
-        if args.bylines or args.closings:
+        if args.bylines or args.closings or getattr(args, "bylines_exact", False):
             # The page's own title is the authority for every string on the card, the
             # byline included. A byline that matches the page and not the label is the
             # label's problem, and gate_label_disagrees reports it against the label.
             found += qc.gate_closing_byline(spec, PageTitleArabic(titles))
+        if getattr(args, "bylines_exact", False):
+            found += qc.gate_closing_byline_exact(spec, PageTitleArabic(titles))
+            found += qc.gate_closing_heading(spec, PageTitleArabic(titles))
+        # A card may not claim an ordinal the page prints differently. Live: both
+        # drifts it was built for were real, and it leaves composed bylines alone.
+        found += qc.gate_closing_ordinal_drift(spec, PageTitleArabic(titles))
         got_checked, got_unchecked = qc.closing_chapter_coverage(spec, titles)
         drift_checked += got_checked
         drift_unchecked += got_unchecked

@@ -441,10 +441,12 @@ def gate_closing_byline(spec, page_titles):
     stem and in order rather than by equality: متغيّرات الشرط is a fair short form
     of المتغيّرات الشرطية, and استخدام الأقفال is not a form of it at all.
 
-    Only a byline that presents itself as a chapter byline is judged: a leading
-    chapter or video phrase, then a middle dot, then the name. Cards that put a
-    sentence in the field ("القسم التالي: ...") are left alone, because they are
-    not claiming to carry the destination's name.
+    Every closing byline with a name after a middle dot is judged, whatever its lead
+    says. Judging only bylines that open with الفصل or الفيديو left the commonest form
+    in the library, الصفحة التالية · <name>, unexamined: run over the tree, the
+    widened gate reports 42 bylines that do not name the page they hand forward to,
+    and a dozen of those never name its subject at all. A byline with no middle dot
+    is still left alone, because it is not presenting a name.
     """
     problems = []
     for scene in spec.get("scenes") or []:
@@ -452,10 +454,6 @@ def gate_closing_byline(spec, page_titles):
             continue
         byline = (scene.get("byline") or "").strip()
         if "\u00b7" not in byline:
-            continue
-        lead = byline.split("\u00b7")[0].strip()
-        if not (lead.startswith("\u0627\u0644\u0641\u0635\u0644")
-                or lead.startswith("\u0627\u0644\u0641\u064a\u062f\u064a\u0648")):
             continue
         key = page_key(scene.get("url"))
         title = page_titles.get(key) if key else None
@@ -470,6 +468,162 @@ def gate_closing_byline(spec, page_titles):
                 f"{scene.get('id', '?')}: the closing byline {byline.strip()!r} is not a "
                 f"shortening of the destination page's own title {title!r}. The byline "
                 f"names the chapter the card hands forward to, in that page's words.")
+    return problems
+
+
+_ORDINAL_IN_LINE = re.compile(
+    r"(?:\u0627\u0644\u0641\u0635\u0644|\u0627\u0644\u0641\u064a\u062f\u064a\u0648|"
+    r"\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629|\u0627\u0644\u062c\u0632\u0621|"
+    r"\u0627\u0644\u0642\u0633\u0645)\s+"
+    r"(?P<value>[0-9\u0660-\u0669]+|[\u0621-\u064a]+(?:[\s-]?[\u0621-\u064a]+)*)")
+
+_ARABIC_DIGITS = str.maketrans("\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669",
+                               "0123456789")
+
+# A word that follows الفصل or القسم but names a relation rather than a number:
+# القسم التالي is not claiming an ordinal, so it is not checked.
+_RELATION_WORDS = {"\u0627\u0644\u062a\u0627\u0644\u064a", "\u0627\u0644\u062a\u0627\u0644\u064a\u0629",
+                   "\u0627\u0644\u0633\u0627\u0628\u0642", "\u0627\u0644\u0633\u0627\u0628\u0642\u0629",
+                   "\u0646\u0641\u0633\u0647", "\u0646\u0641\u0633\u0647\u0627",
+                   "\u0627\u0644\u062d\u0627\u0644\u064a", "\u0627\u0644\u062d\u0627\u0644\u064a\u0629"}
+
+
+def ordinals_in(text):
+    """Every chapter/video ordinal a line claims, as (noun, value) pairs.
+
+    A relation word is not an ordinal: القسم التالي names the next section, it does
+    not claim a number, so it is dropped here rather than becoming a false finding.
+    """
+    out = []
+    for m in _ORDINAL_IN_LINE.finditer(text or ""):
+        value = m.group("value").strip()
+        if not value or value in _RELATION_WORDS:
+            continue
+        out.append((m.group(0).split()[0], value))
+    return out
+
+
+def _same_ordinal(a, b):
+    """One number written two ways: 57 and ٥٧, or the same string twice."""
+    return a == b or a.translate(_ARABIC_DIGITS) == b.translate(_ARABIC_DIGITS)
+
+
+def gate_closing_ordinal_drift(spec, page_titles):
+    """A card may not claim an ordinal its destination page prints differently.
+
+    Narrower than comparing the byline to the page title, which would have failed
+    most of the library for composing a byline rather than copying one. Two rules
+    keep it honest:
+
+    * a card that claims an ordinal for a page whose own title prints none is not
+      reported. That number is the book's chapter number, not the page's, and there
+      is nowhere in the tree to check it against: content/<book>-structure.json
+      carries chapter keys and titles but no numbers. 146 findings came from
+      pretending otherwise.
+    * a card with no ordinal in its byline is never checked, so every القسم التالي
+      byline and every composed heading is left alone.
+
+    What is left is the drift that was real: ostep/dialogue-concurrency's card saying
+    الفصل السادس والعشرون for a page titled الفصل 26, and ostep/dist-nfs saying
+    الفصل الخمسون for الفصل 50.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        byline = (scene.get("byline") or "").strip()
+        claimed = ordinals_in(byline)
+        if not claimed:
+            continue
+        key = page_key(scene.get("url"))
+        title = page_titles.get(key) if key else None
+        if not title:
+            continue
+        printed = ordinals_in(title)
+        if not printed:
+            continue
+        for noun, value in claimed:
+            if any(_same_ordinal(value, seen) for _, seen in printed):
+                continue
+            problems.append(
+                f"{scene.get('id', '?')}: the closing byline claims {noun} {value} but the "
+                f"destination page prints {', '.join(v for _, v in printed)} ({title!r}). "
+                f"The card uses the page's own number, in the page's own form.")
+    return problems
+
+
+def _flat_arabic(text):
+    """A title with its diacritics and spare spacing gone, for an equality test."""
+    t = _STEM_MARKS.sub("", text or "")
+    t = t.replace("\u0640", "")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def gate_closing_byline_exact(spec, page_titles):
+    """A closing byline is the destination page's own name, copied, not composed.
+
+    Off by default, because the library composes most of its bylines. Kept because
+    the rule is the destination for the cards that are rewritten anyway, and because
+    a count over the tree is how the size of that job stays visible.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        byline = (scene.get("byline") or "").strip()
+        if not byline:
+            continue
+        key = page_key(scene.get("url"))
+        title = page_titles.get(key) if key else None
+        if not title:
+            continue
+        name = byline.split("\u00b7")[-1] if "\u00b7" in byline else byline
+        if _flat_arabic(name) != _flat_arabic(title):
+            problems.append(
+                f"{scene.get('id', '?')}: the closing byline reads {name.strip()!r} but the "
+                f"destination page is titled {title!r}. The byline is that title copied, "
+                f"optionally behind its relation, never composed.")
+    return problems
+
+
+_ORDINAL_PHRASE = re.compile(
+    r"^(?P<ordinal>[^:]{0,40}?[0-9\u0660-\u0669][^:]{0,40}?)\s*:\s*(?P<rest>.+)$")
+
+
+def heading_of_page_title(title):
+    """The page title without its ordinal phrase, which is what a card's heading carries.
+
+    المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع -> النصوص، والإدخال/الإخراج، والتفرّع
+    A title with no ordinal comes back unchanged, so a book that spells its numbers
+    differently, or not at all, needs no special case.
+    """
+    m = _ORDINAL_PHRASE.match((title or "").strip())
+    return (m.group("rest") if m else (title or "")).strip()
+
+
+def gate_closing_heading(spec, page_titles):
+    """A closing heading is the destination's title without its ordinal.
+
+    Off by default with the exact byline gate: most of the library keeps the ordinal
+    in its heading today, and that is a display choice rather than a defect. The rule
+    is recorded here so a rewritten card lands on it.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        heading = (scene.get("title") or "").strip()
+        if not heading:
+            continue
+        key = page_key(scene.get("url"))
+        title = page_titles.get(key) if key else None
+        if not title:
+            continue
+        wanted = heading_of_page_title(title)
+        if _flat_arabic(heading) != _flat_arabic(wanted):
+            problems.append(
+                f"{scene.get('id', '?')}: the closing heading reads {heading!r} but the "
+                f"destination page's title without its ordinal is {wanted!r}.")
     return problems
 
 
