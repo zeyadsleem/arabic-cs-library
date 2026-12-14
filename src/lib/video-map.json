@@ -2229,12 +2229,12 @@
     },
     "/book/ostep/cpu-sched-mlfq/index/": {
       "label": "الفيديو الثامن · قائمة الانتظار متعددة المستويات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-mlfq--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--cpu-sched-mlfq--index-v2.mp4",
       "poster": "/media/ostep/cpu-sched-mlfq--index-poster.jpg",
       "captions": "/media/ostep/cpu-sched-mlfq--index.ar.vtt",
       "duration": "3:16",
-      "bytes": 5357897,
-      "sha256": "4b1033290e7cfdf015af92790d483249267c75294416f778a4bf93c3709f67b9",
+      "bytes": 5352658,
+      "sha256": "9c7a8c0897380b48cd7365f37ffd095b5fbdc1efd4e46784d5e8a2739a02bd6d",
       "added": "2026-12-13"
     },
     "/book/ostep/cpu-sched-multi/index/": {
