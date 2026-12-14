@@ -539,6 +539,22 @@ def closing_chapter_coverage(spec, page_titles):
     return checked, unchecked
 
 
+def coverage_floor_problem(checked, floor):
+    """The problem a coverage drop is, or None.
+
+    A reader that stops recognising a title shape fails nothing: the cards it can
+    no longer read simply stop being checked and the run stays green. That is how
+    sixty cards go unexamined without a word. The floor is the last run's checked
+    count, so a drop is loud and carries both numbers.
+    """
+    if floor is None or checked >= floor:
+        return None
+    return (f"closing-card coverage dropped to {checked} cards checked against the "
+            f"destination page's chapter number, from {floor} last time. A card the "
+            f"reader no longer recognises is not checked, and an unchecked card is "
+            f"not a clean one.")
+
+
 def gate_english_line(spec, probes):
     """Every card that draws an English title line must draw it, flush right.
 

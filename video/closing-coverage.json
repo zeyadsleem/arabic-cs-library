@@ -1,0 +1,5 @@
+{
+ "checked": 77,
+ "specs": 308,
+ "note": "The floor check_spec holds closing-card chapter coverage to on a full run. Raise it when a run reports a higher count; a full run that drops below it fails, because cards the reader no longer recognises would otherwise go unexamined in silence. A run over fewer specs than this is a worker run and is exempt."
+}

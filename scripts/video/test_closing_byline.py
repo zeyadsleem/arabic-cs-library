@@ -152,5 +152,22 @@ class RealSpecs(unittest.TestCase):
         self.assertIn('chapter 25', found[0])
 
 
+class CoverageFloor(unittest.TestCase):
+    def test_a_drop_fails_and_names_both_numbers(self):
+        found = qc.coverage_floor_problem(17, 77)
+        self.assertIsNotNone(found)
+        self.assertIn('17', found)
+        self.assertIn('77', found)
+
+    def test_the_same_count_passes(self):
+        self.assertIsNone(qc.coverage_floor_problem(77, 77))
+
+    def test_a_rise_passes(self):
+        self.assertIsNone(qc.coverage_floor_problem(80, 77))
+
+    def test_no_recorded_floor_passes(self):
+        self.assertIsNone(qc.coverage_floor_problem(17, None))
+
+
 if __name__ == "__main__":
     unittest.main()

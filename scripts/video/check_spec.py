@@ -43,6 +43,7 @@ import theme     # noqa: E402
 
 MANIFEST = os.path.join("src", "lib", "generated", "manifest.json")
 SECTIONS = os.path.join("src", "lib", "generated", "sections")
+COVERAGE_FLOOR = os.path.join("video", "closing-coverage.json")
 PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/$")
 PART_URL = re.compile(r"^/book/([^/]+)/([^/]+)/$")
 BOOK_URL = re.compile(r"^/book/([^/]+)/$")
@@ -94,6 +95,22 @@ class PageTitles(dict):
         title = data.get("title") or ""
         self[key] = title
         return title
+
+
+def _coverage_floor(root="."):
+    """The last full run's (cards checked, specs checked), or (None, None).
+
+    The spec count is kept beside the card count so a run over a handful of
+    specs, which a worker makes all day, is not held to the whole book's floor.
+    """
+    try:
+        data = json.load(open(os.path.join(root, COVERAGE_FLOOR), encoding="utf-8"))
+    except (OSError, ValueError):
+        return None, None
+    checked, specs = data.get("checked"), data.get("specs")
+    if isinstance(checked, int) and isinstance(specs, int):
+        return checked, specs
+    return None, None
 
 
 def _suggest(url, pages):
@@ -243,6 +260,12 @@ def main(argv=None):
         if found:
             problems[path] = found
 
+    floor, floor_specs = _coverage_floor()
+    partial = floor_specs is not None and checked < floor_specs
+    coverage_problem = None if partial else qc.coverage_floor_problem(drift_checked, floor)
+    if coverage_problem:
+        problems[COVERAGE_FLOOR] = [coverage_problem]
+
     for path, found in problems.items():
         print(f"{path}")
         for line in found:
@@ -251,6 +274,9 @@ def main(argv=None):
     print(f"closing cards: {drift_checked} checked against the destination page's "
           f"chapter number, {drift_unchecked} unchecked (no Latin chapter number on "
           f"the card, or no number in the destination page's title)")
+    if floor is not None and drift_checked > floor:
+        print(f"closing-card coverage rose to {drift_checked} from {floor}; raise the "
+              f"floor in {COVERAGE_FLOOR}.")
     return 1 if problems else 0
 
 
