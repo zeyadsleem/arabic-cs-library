@@ -1201,6 +1201,31 @@ def _opens_with_ordinal(text):
     return bool(word) and word.group(1).lower() in _ORDINAL_WORDS
 
 
+def note_element(scene):
+    """The rendered element that carries a closing note, as HTML, or ''."""
+    try:
+        import scenes
+        build = getattr(scenes, "closing", None)
+        html = build(scene) if build else ""
+    except Exception:
+        return ""
+    note = (scene.get("note") or "").strip()
+    if not note or note not in html:
+        return ""
+    start = html.rfind("<", 0, html.index(note))
+    return html[start:html.index(note)]
+
+
+def note_isolates_direction(scene):
+    """Does the element that draws the note set its own direction?
+
+    A note that opens with a digit only reorders when its container has no
+    direction isolation. With dir="auto" on the element, or on a span around the
+    text, "500 Lines or Less" draws as written and there is nothing to report.
+    """
+    return bool(re.search(r'dir\s*=\s*"(?:auto|rtl|ltr)"', note_element(scene)))
+
+
 def head_notes(spec):
     """Lines that open with a figure or an ordinal, reported and never enforced.
 
@@ -1237,11 +1262,11 @@ def head_notes(spec):
         if scene.get("template") != "closing":
             continue
         note = (scene.get("note") or "").strip()
-        if re.match(r"^\d", note):
-            notes.append(f"{scene.get('id', '?')}: the closing note opens with a digit: "
-                         f"{note!r} - in the RTL container the numeral is thrown to the "
-                         f"far end of the line, so the card renders as '... (CC BY) 500' "
-                         f"while the spec reads correctly")
+        if re.match(r"^\d", note) and not note_isolates_direction(scene):
+            notes.append(f"{scene.get('id', '?')}: the closing note opens with a digit and its "
+                         f"element carries no dir=\"auto\": {note!r} - in the RTL container the "
+                         f"numeral is thrown to the far end of the line, so the card renders as "
+                         f"'... (CC BY) 500' while the spec reads correctly")
     return notes
 
 

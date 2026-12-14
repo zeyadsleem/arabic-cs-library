@@ -23,6 +23,25 @@ def closing(note):
     return [{"id": "s9", "template": "closing", "title": "x", "url": "/a/", "note": note}]
 
 
+class NoteDirectionIsolation(unittest.TestCase):
+    """A note that opens with a digit is only a defect when nothing isolates it."""
+
+    def _with_element(self, element):
+        original = qc.note_element
+        qc.note_element = lambda scene: element
+        self.addCleanup(setattr, qc, "note_element", original)
+
+    def test_a_plain_note_element_is_reported(self):
+        self._with_element('<div style="font-size:20px">')
+        notes = qc.head_notes({"scenes": closing("500 Lines or Less — Michael DiBernardo (CC BY)")})
+        self.assertEqual(len(notes), 1)
+
+    def test_a_note_element_with_dir_auto_is_quiet(self):
+        self._with_element('<div dir="auto" style="font-size:20px">')
+        notes = qc.head_notes({"scenes": closing("500 Lines or Less — Michael DiBernardo (CC BY)")})
+        self.assertEqual(notes, [])
+
+
 class HeadNotes(unittest.TestCase):
     def test_clean_spec_has_no_notes(self):
         self.assertEqual(qc.head_notes({"head_left": "Mathematics for Computer Science",
