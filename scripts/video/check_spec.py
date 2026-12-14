@@ -343,7 +343,8 @@ def main(argv=None):
         for note in qc.head_chapter_notes(spec, numbering.get(spec.get("book") or "")):
             lead_notes.append(f"{os.path.basename(path)}: {note}")
         own = _own_page_key(path, spec, _structure(spec.get("book") or ""))
-        for note in qc.card_ordinal_notes(spec, _structure(spec.get("book") or ""), own, titles):
+        for note in qc.card_ordinal_notes(spec, _structure(spec.get("book") or ""), own, titles,
+                                        qc.book_nav_numbers(spec.get("book") or "")):
             lead_notes.append(f"{os.path.basename(path)}: {note}")
 
     floor, floor_specs = _coverage_floor()

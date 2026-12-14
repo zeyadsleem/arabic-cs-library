@@ -1362,16 +1362,44 @@ def chapter_ordinal(text):
             return int(_ascii_digits(digits[0])), "الفصل " + phrase
         value = None
         for word in phrase.split():
-            core = word[1:] if word.startswith("و") else word
+            core = word.strip(":،,.").lstrip("و")
             if core in _AR_UNITS and value is None:
                 value = _AR_UNITS[core]
             elif core in _AR_TENS:
                 value = (value or 0) + _AR_TENS[core]
             elif core == "عشر":
                 value = (value or 0) + 10
+            else:
+                break        # the ordinal phrase ended; the rest is the subject
         if value is not None:
             return value, "الفصل " + phrase
     return None, ""
+
+
+def book_nav_numbers(book):
+    """The chapter numbers the book's own nav gives, from sources/<book>/mkdocs.yml.
+
+    hello-algo's nav reads 第 0 章 前言, 第 1 章 初识算法, 第 2 章 复杂度分析 and its page
+    titles carry no number at all, so the nav is the only place its numbering exists.
+    A book with no nav file returns {} and the reader position is the reference.
+    """
+    path = os.path.join("sources", book, "mkdocs.yml")
+    out = {}
+    try:
+        with open(path, encoding="utf-8") as fh:
+            lines = fh.readlines()
+    except OSError:
+        return out
+    pending = None
+    for line in lines:
+        m = re.search(r"第\s*([\u0660-\u0669\d]+)\s*章|\bChapter\s+(\d+)", line)
+        if m:
+            pending = int(_ascii_digits(m.group(1) or m.group(2)))
+        m = re.search(r"([a-z0-9_]+)/index\.md", line)
+        if m and pending is not None:
+            out.setdefault(m.group(1), pending)
+            pending = None
+    return out
 
 
 def reader_position(structure, chapter_key):
@@ -1402,7 +1430,7 @@ def _title_number(title):
     return int(head) if head.isdigit() else None
 
 
-def _referent_position(structure, key, titles):
+def _referent_position(structure, key, titles, nav=None):
     """What the reader shows for a page: its own title's number first, then the index.
 
     The authority order is the page's own title, then the position the reader prints,
@@ -1413,6 +1441,8 @@ def _referent_position(structure, key, titles):
     """
     if not key:
         return None
+    if nav and key[1] in nav:
+        return nav[key[1]], "the book's own nav"
     title = titles.get(key) if titles is not None else None
     number = _title_number(title)
     if number is not None:
@@ -1420,7 +1450,7 @@ def _referent_position(structure, key, titles):
     return reader_position(structure, key[1])
 
 
-def card_ordinal_notes(spec, structure, own_key, titles=None):
+def card_ordinal_notes(spec, structure, own_key, titles=None, nav=None):
     """A card's chapter ordinal must equal the number its own referent shows.
 
     Two referents, and getting them backwards turns every correct card in the library
@@ -1441,7 +1471,7 @@ def card_ordinal_notes(spec, structure, own_key, titles=None):
     """
     notes = []
     scenes = spec.get("scenes") or []
-    own = _referent_position(structure, own_key, titles)
+    own = _referent_position(structure, own_key, titles, nav)
 
     for field in ("head_left", "head_right"):
         value, phrase = chapter_ordinal(spec.get(field))
@@ -1461,7 +1491,7 @@ def card_ordinal_notes(spec, structure, own_key, titles=None):
         for field, value, phrase in places:
             if scene.get("template") == "closing":
                 key = page_key(scene.get("url"))
-                position = _referent_position(structure, key, titles)
+                position = _referent_position(structure, key, titles, nav)
                 referent = "the destination " + (key[1] if key else "?")
             else:
                 position, referent = own, "the clip's own page"

@@ -9,6 +9,13 @@
 #   that numbers nothing is an invented ordinal.
 # proposed is the survey reading, never a verdict. evidence says what it rests on.
 #
+# cards_fixed is a HISTORICAL tally, never folded into the live finding count: every card the
+# check or a builder caught and that has since been rebuilt. It never goes down, even if a fix
+# is reverted or a rebuild rejected. A live count of zero says the library is right now; a
+# found-and-fixed count says we looked. Conflating them lets a book that was badly wrong and is
+# now correct look like a book that was never wrong, and lets a still-wrong book hide behind a
+# large historical number.
+#
 # Three ways to get this wrong, all tried and all failed, so nobody tries again:
 #   1. Contents keys are names, not numbers. database-foundations keys are sql-intro,
 #      model-logisch; its chapters are still numbered and its heads say Chapter 24.
@@ -21,57 +28,57 @@
 #   3. A digit inside a title numbers nothing. 500 Lines or Less has a chapter
 #      called "A 3D Modeller" and that 3 is not a chapter number.
 #
-book_slug	book_title	state	source	confirmed_by	proposed	evidence
-500-lines	500-lines	not-numbered	content/500-lines-structure.json: 23 chapters, all named, none numbered; the book itself numbers nothing	main, 14 Dec 04:21: "the head carried a Chapter 1 for a book that numbers nothing"; NOT SETTLED: this is main's sentence, not a builder's read of the book, so if that book's builder reads its contents and disagrees, the builder's read outranks this row and the row changes	not-numbered	no numbering found in keys, titles, pages or heads
-ahastack	ahastack	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (2)
-algorithms-unplugged	algorithms-unplugged	unknown			numbered	45 chapter key(s) numbered, e.g. part1
-aosabook	aosabook	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-backend-first-principles	backend-first-principles	numbered	the reader prints a chapter position on every page of the chapter: auth 8/31, benefits 4/31, http 5/31, layers 10/31, task-queues 14/31, plus roadmap 1/31, path 2/31, what-is-backend 3/31, routing 6/31, serialization 7/31, databases 12/31, caching 13/31, observability 18/31. One position per chapter, same denominator, numerator equal to the chapter order.	main, 14 Dec 04:28, after testing the rule against four books	numbered	PROSE IS NOT THE INDEX: the book never prints "Chapter 6" in a sentence across its 134 content pages, and it is still numbered because its reader numbers it. An earlier row called this book not-numbered from its prose alone and was wrong; every ordinal its cards print is correct.
-better-auth	better-auth	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-crafting-interpreters	crafting-interpreters	unknown			unknown	1 spec head(s) print a chapter number (3)
-crypto-101	crypto-101	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-cryptopals	cryptopals	unknown			numbered	page titles carry numbers
-database-foundations	database-foundations	numbered	the reader prints a chapter position on its pages; the cards print 24, 19, 18, 17, 4 scattered across 13 specs, so they cannot all agree with it.	main, 14 Dec 04:28, after testing the rule against four books	numbered	FINDINGS STAND, for a different reason than before: the ordinals are not the book refusing to number, they contradict the position the reader shows. The 13 heads and 12 closing bylines are one render per clip.
-db-design	db-design	unknown			numbered	14 chapter key(s) numbered, e.g. chapter-1; 1 spec head(s) print a chapter number (1)
-db-performance-at-scale	db-performance-at-scale	unknown			numbered	11 chapter key(s) numbered, e.g. ch01; 1 spec head(s) print a chapter number (1)
-devops-roadmap	devops-roadmap	unknown			numbered	page titles carry numbers
-discrete-math	discrete-math	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (0)
-dive-into-systems	dive-into-systems	unknown			numbered	contents title numbered: '0. Introduction'; page titles carry numbers
-effective-go	effective-go	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-frontend-architecture	frontend-architecture	unknown			numbered	page titles carry numbers
-game-programming-patterns	game-programming-patterns	unknown			unknown	1 spec head(s) print a chapter number (3)
-go-faq	go-faq	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-go-production	go-production	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-go-style	go-style	unknown			numbered	page titles carry numbers
-go-tasker	go-tasker	unknown			numbered	4 chapter key(s) numbered, e.g. part1; page titles carry numbers
-hello-algo	hello-algo	numbered	the book own mkdocs.yml nav: 序, 第 0 章 前言, 第 1 章 初识算法, 第 2 章 复杂度分析, 第 3 章 数据结构. Page titles carry no number at all, which is why a title-based reading finds nothing. The nav starts at chapter zero.	kinney/pgexercises builder, relayed by main 14 Dec 04:28	numbered	THE OFFSET IS EXACTLY TWO, and it is ours: our structure lists chapter_hello_algo first (1/19), then chapter_preface (2/19), chapter_introduction (3/19), chapter_computational_complexity (4/19). The book calls preface chapter 0, introduction 1, complexity 2. So book number = structure index minus 2, the cards print the book number, and the reader shows the index. Findings stand on the reader comparison; the cards are not wrong by one.
-hono	hono	numbered	the reader prints a chapter position: agents reads 8/8, api/hono reads 7/8, and two closing bylines point at exactly those pages and say chapter eight and chapter seven. Our structure order is what the reader shows, so it grounds the ordinal.	main, 14 Dec 04:28, after testing the rule against four books	numbered	ONE CARD IS A DEFECT: the live middleware-third-party byline titled itself الفصل الخامس: فهم HTTP on a page about third-party middleware, wrong on the subject, not the number. The other five rebuilds are NOT a loudness fix and not defects: the builder measured concepts -16.64 LUFS, agents -16.60, middleware-third-party -19.37, so only the wrong-title one was materially quiet. They go up so one book does not carry two card styles side by side once two of its six are replaced. That is style unification, a different kind of change, and it must not inflate a defect count.
-how-to-write-go-code	how-to-write-go-code	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-hpbn	hpbn	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (1)
-introtcs	introtcs	unknown			numbered	26 chapter key(s) numbered, e.g. lec_00_0_preface; page titles carry numbers
-kinney	kinney	not-numbered	the builder read it: frontmatter carries only title, lang and source across 864 pages, with no chapter or order field; its contents are courses from stevekinney.com/courses/<slug> and the course page it read has an h1 and h2 sections (Notebooks, NLP, Images) with no lesson or chapter numbering.	kinney/pgexercises builder, relayed by main 14 Dec 04:28	not-numbered	A DIGIT IN A TITLE IS NOT A CHAPTER NUMBER: 23 of 864 page titles carry digits and every one is a product name or an exercise number, "What is S3?", "Certificate Renewal and the us-east-1 Requirement", "Exercise 6: Architectural Linting". A title-digit reading calls this book numbered and is wrong about what the digits count.
-learn-ocaml	learn-ocaml	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-mathematics-for-cs	mathematics-for-cs	numbered	the book itself: page titles carry the numbers, chapter keys run ch01 to ch22, and the book's own translation notes state 22 chapters.	that book's builder, relayed by main 14 Dec 04:24	numbered	confirmed from the book itself, not from our contents file
-mckinsey-ar	mckinsey-ar	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-missing-semester	missing-semester	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-mit-6100l	mit-6100l	unknown			numbered	26 chapter key(s) numbered, e.g. lecture-01; page titles carry numbers
-mooc	mooc	unknown			numbered	14 chapter key(s) numbered, e.g. part-1; page titles carry numbers
-nand2tetris-1	nand2tetris-1	unknown			numbered	page titles carry numbers
-nand2tetris-2	nand2tetris-2	unknown			numbered	page titles carry numbers
-network-security	network-security	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (2)
-networks-systems-approach	networks-systems-approach	unknown			numbered	9 chapter key(s) numbered, e.g. ch01; 1 spec head(s) print a chapter number (1)
-ocaml-cs3110	ocaml-cs3110	unknown			unknown	1 spec head(s) print a chapter number (1)
-ocaml-manual	ocaml-manual	unknown			numbered	37 chapter key(s) numbered, e.g. ch01; page titles carry numbers; 1 spec head(s) print a chapter number (1)
-open-data-structures	open-data-structures	unknown			numbered	14 chapter key(s) numbered, e.g. 1_Introduction; contents title numbered: '1. Introduction'; page titles carry numbers
-open-workbook-cryptology	open-workbook-cryptology	unknown			numbered	3 chapter key(s) numbered, e.g. ch01
-ostep	ostep	unknown			numbered	page titles carry numbers; 21 spec head(s) print a chapter number (5,4,25,27,32)
-patterns-dev	patterns-dev	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-pgexercises	pgexercises	not-numbered	main, 14 Dec 04:28: the page carries no "chapter" string anywhere	main, 14 Dec 04:28	not-numbered	no chapter string on the page; the cards name their destination instead
-postgres-internals	postgres-internals	unknown			unknown	1 spec head(s) print a chapter number (1)
-select-star-sql	select-star-sql	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-sicp	sicp	unknown			numbered	page titles carry numbers
-sql-mystery	sql-mystery	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-tanstack-form	tanstack-form	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-tanstack-router	tanstack-router	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-use-the-index-luke	use-the-index-luke	numbered	the book own prose, which prints chapter numbers beside chapter titles: "الفصل 1، «تشريح فهرس SQL»", "الفصل 3، «الأداء وقابلية التوسع»", "الفصل 8، «تعديل البيانات»"; the figure numbers agree and pin which chapter is which ("الشكل 3.2" in scalability, "الشكل 4.1" in sort-merge), and the preface is deliberately not counted.	that book's builder, relayed by main 14 Dec 04:24	numbered	the strongest confirmation in the table: the book states its own structure in words, not in a key or a page title
-xv6	xv6	unknown			unknown	1 spec head(s) print a chapter number (1)
+book_slug	book_title	state	source	confirmed_by	proposed	evidence	cards_fixed
+500-lines	500-lines	not-numbered	content/500-lines-structure.json: 23 chapters, all named, none numbered; the book itself numbers nothing	main, 14 Dec 04:21: "the head carried a Chapter 1 for a book that numbers nothing"; NOT SETTLED: this is main's sentence, not a builder's read of the book, so if that book's builder reads its contents and disagrees, the builder's read outranks this row and the row changes	not-numbered	no numbering found in keys, titles, pages or heads	1
+ahastack	ahastack	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (2)	0
+algorithms-unplugged	algorithms-unplugged	unknown			numbered	45 chapter key(s) numbered, e.g. part1	0
+aosabook	aosabook	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+backend-first-principles	backend-first-principles	numbered	the reader prints a chapter position on every page of the chapter: auth 8/31, benefits 4/31, http 5/31, layers 10/31, task-queues 14/31, plus roadmap 1/31, path 2/31, what-is-backend 3/31, routing 6/31, serialization 7/31, databases 12/31, caching 13/31, observability 18/31. One position per chapter, same denominator, numerator equal to the chapter order.	main, 14 Dec 04:28, after testing the rule against four books	numbered	PROSE IS NOT THE INDEX: the book never prints "Chapter 6" in a sentence across its 134 content pages, and it is still numbered because its reader numbers it. An earlier row called this book not-numbered from its prose alone and was wrong; every ordinal its cards print is correct.	0
+better-auth	better-auth	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+crafting-interpreters	crafting-interpreters	unknown			unknown	1 spec head(s) print a chapter number (3)	0
+crypto-101	crypto-101	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+cryptopals	cryptopals	unknown			numbered	page titles carry numbers	0
+database-foundations	database-foundations	numbered	the reader prints a chapter position on its pages; the cards print 24, 19, 18, 17, 4 scattered across 13 specs, so they cannot all agree with it.	main, 14 Dec 04:28, after testing the rule against four books	numbered	FINDINGS STAND, for a different reason than before: the ordinals are not the book refusing to number, they contradict the position the reader shows. The 13 heads and 12 closing bylines are one render per clip.	0
+db-design	db-design	unknown			numbered	14 chapter key(s) numbered, e.g. chapter-1; 1 spec head(s) print a chapter number (1)	0
+db-performance-at-scale	db-performance-at-scale	unknown			numbered	11 chapter key(s) numbered, e.g. ch01; 1 spec head(s) print a chapter number (1)	0
+devops-roadmap	devops-roadmap	unknown			numbered	page titles carry numbers	0
+discrete-math	discrete-math	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (0)	0
+dive-into-systems	dive-into-systems	unknown			numbered	contents title numbered: '0. Introduction'; page titles carry numbers	0
+effective-go	effective-go	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+frontend-architecture	frontend-architecture	unknown			numbered	page titles carry numbers	0
+game-programming-patterns	game-programming-patterns	unknown			unknown	1 spec head(s) print a chapter number (3)	0
+go-faq	go-faq	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+go-production	go-production	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+go-style	go-style	unknown			numbered	page titles carry numbers	0
+go-tasker	go-tasker	unknown			numbered	4 chapter key(s) numbered, e.g. part1; page titles carry numbers	0
+hello-algo	hello-algo	numbered	the book own mkdocs.yml nav: 序, 第 0 章 前言, 第 1 章 初识算法, 第 2 章 复杂度分析, 第 3 章 数据结构. Page titles carry no number at all, which is why a title-based reading finds nothing. The nav starts at chapter zero.	kinney/pgexercises builder, relayed by main 14 Dec 04:28	numbered	THE OFFSET IS EXACTLY TWO, and it is ours: our structure lists chapter_hello_algo first (1/19), then chapter_preface (2/19), chapter_introduction (3/19), chapter_computational_complexity (4/19). The book calls preface chapter 0, introduction 1, complexity 2. So book number = structure index minus 2, the cards print the book number, and the reader shows the index. Findings stand on the reader comparison; the cards are not wrong by one.	0
+hono	hono	numbered	the reader prints a chapter position: agents reads 8/8, api/hono reads 7/8, and two closing bylines point at exactly those pages and say chapter eight and chapter seven. Our structure order is what the reader shows, so it grounds the ordinal.	main, 14 Dec 04:28, after testing the rule against four books	numbered	ONE CARD IS A DEFECT: the live middleware-third-party byline titled itself الفصل الخامس: فهم HTTP on a page about third-party middleware, wrong on the subject, not the number. The other five rebuilds are NOT a loudness fix and not defects: the builder measured concepts -16.64 LUFS, agents -16.60, middleware-third-party -19.37, so only the wrong-title one was materially quiet. They go up so one book does not carry two card styles side by side once two of its six are replaced. That is style unification, a different kind of change, and it must not inflate a defect count.	1
+how-to-write-go-code	how-to-write-go-code	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+hpbn	hpbn	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (1)	0
+introtcs	introtcs	unknown			numbered	26 chapter key(s) numbered, e.g. lec_00_0_preface; page titles carry numbers	0
+kinney	kinney	not-numbered	the builder read it: frontmatter carries only title, lang and source across 864 pages, with no chapter or order field; its contents are courses from stevekinney.com/courses/<slug> and the course page it read has an h1 and h2 sections (Notebooks, NLP, Images) with no lesson or chapter numbering.	kinney/pgexercises builder, relayed by main 14 Dec 04:28	not-numbered	A DIGIT IN A TITLE IS NOT A CHAPTER NUMBER: 23 of 864 page titles carry digits and every one is a product name or an exercise number, "What is S3?", "Certificate Renewal and the us-east-1 Requirement", "Exercise 6: Architectural Linting". A title-digit reading calls this book numbered and is wrong about what the digits count.	0
+learn-ocaml	learn-ocaml	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+mathematics-for-cs	mathematics-for-cs	numbered	the book itself: page titles carry the numbers, chapter keys run ch01 to ch22, and the book's own translation notes state 22 chapters.	that book's builder, relayed by main 14 Dec 04:24	numbered	confirmed from the book itself, not from our contents file	0
+mckinsey-ar	mckinsey-ar	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+missing-semester	missing-semester	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+mit-6100l	mit-6100l	unknown			numbered	26 chapter key(s) numbered, e.g. lecture-01; page titles carry numbers	0
+mooc	mooc	unknown			numbered	14 chapter key(s) numbered, e.g. part-1; page titles carry numbers	0
+nand2tetris-1	nand2tetris-1	unknown			numbered	page titles carry numbers	0
+nand2tetris-2	nand2tetris-2	unknown			numbered	page titles carry numbers	0
+network-security	network-security	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (2)	0
+networks-systems-approach	networks-systems-approach	unknown			numbered	9 chapter key(s) numbered, e.g. ch01; 1 spec head(s) print a chapter number (1)	0
+ocaml-cs3110	ocaml-cs3110	unknown			unknown	1 spec head(s) print a chapter number (1)	0
+ocaml-manual	ocaml-manual	unknown			numbered	37 chapter key(s) numbered, e.g. ch01; page titles carry numbers; 1 spec head(s) print a chapter number (1)	0
+open-data-structures	open-data-structures	unknown			numbered	14 chapter key(s) numbered, e.g. 1_Introduction; contents title numbered: '1. Introduction'; page titles carry numbers	0
+open-workbook-cryptology	open-workbook-cryptology	unknown			numbered	3 chapter key(s) numbered, e.g. ch01	0
+ostep	ostep	unknown			numbered	page titles carry numbers; 21 spec head(s) print a chapter number (5,4,25,27,32)	0
+patterns-dev	patterns-dev	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+pgexercises	pgexercises	not-numbered	main, 14 Dec 04:28: the page carries no "chapter" string anywhere	main, 14 Dec 04:28	not-numbered	no chapter string on the page; the cards name their destination instead	0
+postgres-internals	postgres-internals	unknown			unknown	1 spec head(s) print a chapter number (1)	0
+select-star-sql	select-star-sql	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+sicp	sicp	unknown			numbered	page titles carry numbers	0
+sql-mystery	sql-mystery	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+tanstack-form	tanstack-form	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+tanstack-router	tanstack-router	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+use-the-index-luke	use-the-index-luke	numbered	the book own prose, which prints chapter numbers beside chapter titles: "الفصل 1، «تشريح فهرس SQL»", "الفصل 3، «الأداء وقابلية التوسع»", "الفصل 8، «تعديل البيانات»"; the figure numbers agree and pin which chapter is which ("الشكل 3.2" in scalability, "الشكل 4.1" in sort-merge), and the preface is deliberately not counted.	that book's builder, relayed by main 14 Dec 04:24	numbered	the strongest confirmation in the table: the book states its own structure in words, not in a key or a page title	0
+xv6	xv6	unknown			unknown	1 spec head(s) print a chapter number (1)	0
