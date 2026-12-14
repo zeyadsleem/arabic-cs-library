@@ -425,3 +425,18 @@ is not the name they were given.
 Nothing is re-scanned for this tonight. When a book's spec is next opened, its closing bylines
 check against the destination page's video label, which is the `label` field of that page's row
 in src/lib/video-map.json.
+
+## A dialogue chapter's cards put the speaker in the kicker, and ostep 46 is the case
+
+A chapter written as a dialogue carries the speaker in each content card's kicker, with the
+headline left as the content name: أول ما تعلّمه الطالب, ما عدّه الطالب رائعًا, ما أعجبه من
+الأنظمة, سؤال الطالب وجواب الأستاذ. The takeaway card carries neither, because by then the
+argument is the chapter's rather than one speaker's. ostep chapter 46 is the worked case.
+
+## A closing card that ends on its own takeaway is deliberate, and beazley is the case
+
+select-star-sql's beazley clip ends on its own takeaway, صفًا صفًا, which is the argument the
+clip has just made. Its closing card carries neither a byline nor a url and that is the
+delivered design, ruled twice by main: adding a destination would mean writing new Arabic
+narration for a page that is already correct, and the page's own chrome carries the navigation
+for a reader on the site. Do not re-open it, and do not raise it as a missing destination.

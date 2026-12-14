@@ -75,7 +75,7 @@ ostep	ostep	unknown			numbered	page titles carry numbers; 21 spec head(s) print 
 patterns-dev	patterns-dev	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
 pgexercises	pgexercises	not-numbered	main, 14 Dec 04:28: the page carries no "chapter" string anywhere	main, 14 Dec 04:28	not-numbered	no chapter string on the page; the cards name their destination instead	0
 postgres-internals	postgres-internals	numbered	its own headings are numbered: "# 1.1. Logical Structure of Database Cluster", "# 1.2. Physical Structure"	main, 14 Dec 04:36, and the book own headings	unknown	1 spec head(s) print a chapter number (1)	0
-select-star-sql	select-star-sql	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
+select-star-sql	select-star-sql	numbered	the book's own video labels on its live pages: frontmatter مقدمة الكتاب carries no number as the first chapter, then الفصل الثاني · قضية بيزلي, الفصل الثالث · ادّعاءات البراءة, الفصل الرابع · انقطاعات التنفيذ, الفصل الخامس · الذيل الطويل, الفصل السادس والأخير — one ascending chain, no gap, no repeat, every label on the page it names	main, 14 Dec 06:17	numbered	the number lives in the label each page prints under its own video, not in the page heading. Front matter counts as the first chapter and prints no number. The five class B findings on this book close with this row, with the reason recorded here rather than deleted.	0
 sicp	sicp	unknown			numbered	page titles carry numbers	0
 sql-mystery	sql-mystery	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
 tanstack-form	tanstack-form	unknown			not-numbered	no numbering found in keys, titles, pages or heads	0
