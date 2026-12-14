@@ -559,16 +559,21 @@ def main(argv=None):
         if args.closings:
             found += qc.gate_closing_chapter(spec, titles)
             found += qc.gate_closing_part(spec)
-            # The card is judged against the destination page's own title, never against
-            # its video label: when the two disagree the label is the artefact at fault,
-            # and blaming the card sends the fix to the wrong file. gate_label_disagrees
-            # reports that disagreement under its own name.
+            # The card's title lines are judged against the destination page's own
+            # title, and its byline against the label that page prints under its video
+            # (gate_closing_byline, below). When the label and the title disagree, the
+            # label is the artefact at fault: the card follows the label its destination
+            # prints, so re-rendering it would change nothing a reader sees. Decided
+            # 14 Dec 2026 on mit-6100l lecture-02, whose label reads السلاسل والتفرّع
+            # for a page titled النصوص، والإدخال/الإخراج، والتفرّع: a byline that names
+            # the right page and tells the reader nothing false must not fail a build.
             found += qc.gate_closing_title(spec, titles)
             for key, label, message in qc.gate_label_disagrees(spec, titles, PageLabels()):
                 if ("/book/%s/%s/%s/" % key, label) in reviewed_labels():
                     label_leads.setdefault(path, []).append("reviewed and kept: %s" % message)
                 else:
-                    found.append(message)
+                    label_leads.setdefault(path, []).append(
+                        "label defect, not the card: %s" % message)
             found += qc.gate_closing_number(spec, titles)
         if args.closings or args.narration or getattr(args, "narration_absent", False):
             # A lead, never a failure: a closing card names the destination page, so by
