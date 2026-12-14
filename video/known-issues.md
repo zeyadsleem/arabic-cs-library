@@ -224,6 +224,34 @@ marker. Sixteen of them printed "(CC BY)" and overstated a licence the authors
 disclaim. A book's own front matter, with the URL it was read from, is the
 reference; a survey of every book is being assembled and replaces the manifest.
 
+## Two ostep closing cards to re-render, and three that print "(CC BY)"
+
+The spec backfill read three ostep closing cards off the served mp4s frame by
+frame (`vm-intro`, `vm-mechanism`, `cpu-sched-lottery`). All three print the
+source and authors followed by `(CC BY)`, which is the marker this book's own
+front matter does not grant, so all three go on the licence rebuild batch.
+
+Two of them also print a signpost line that is not the destination chapter's
+name. The spec reproduces the frame, because a spec that prints a name the
+delivered card does not carry describes a video that was never made. The card
+goes on the rebuild list, with the page's own name beside it as what it should
+have said:
+
+- `ostep/vm-mechanism`, closing card prints `من الاتصال إلى التقطيع`, pointing
+  at Chapter 16, whose own title is `التقطيع`.
+- `ostep/cpu-sched-lottery`, closing card prints `من معالج واحد إلى عدة`,
+  pointing at Chapter 10, whose own title is `الجدولة على معالجات متعددة، متقدّم`.
+
+`vm-intro` prints `من الصورة إلى الواجهة` against Chapter 14, `استراحة: واجهة
+برمجة الذاكرة`, which is the same subject in shorter words, so it needs the
+licence marker removed and nothing else.
+
+`check_spec --closings` reports both of the first two and passes `vm-intro`
+with the same shape, because it compares the closing title against the
+destination page's title and wants an English line. That comparison is the one
+the signpost entry above says flags signposts as defects, so a rebuild should
+not be driven by it.
+
 ## A closing card's title line is a signpost, not a copy of the page title
 
 A shorter or plainer name than the page's own title is fine, and re-rendering
