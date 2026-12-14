@@ -142,10 +142,17 @@ class RealSpecs(unittest.TestCase):
         titles = self.titles(('ostep', 'threads-events', 'index'))
         self.assertEqual(qc.gate_closing_chapter(spec, titles), [])
 
-    @unittest.skipUnless(os.path.isdir(qc_sections()), 'no generated sections here')
-    def test_the_policy_card_skips_two_chapters(self):
-        spec = json.load(open('video/specs/ostep/vm-beyondphys-policy.json', encoding='utf-8'))
-        titles = self.titles(('ostep', 'dialogue-concurrency', 'index'))
+    def test_the_policy_card_shape_skips_two_chapters(self):
+        # The live spec carried this: a chapter 22 head pointing at the chapter 25
+        # dialogue, skipping vm-complete and vm-dialogue. Its 14 Dec rebuild repoints
+        # it to chapter 23, so the failing pair is reconstructed here rather than read
+        # from the file. A test that loaded the live spec would go green the moment the
+        # bug left that file, which is not the same as the check working.
+        spec = closing_card("\u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u062e\u0627\u0645\u0633 \u0648\u0627\u0644\u0639\u0634\u0631\u0648\u0646 \u00b7 \u062d\u0648\u0627\u0631: \u0627\u0644\u062a\u0632\u0627\u0645\u0646",
+                            "/book/ostep/dialogue-concurrency/index/",
+                            "Chapter 22 \u00b7 Beyond Physical Memory: Policies")
+        titles = {qc.page_key("/book/ostep/dialogue-concurrency/index/"):
+                  "Chapter 25 Dialogue: Concurrency (\u0627\u0644\u0641\u0635\u0644 25: \u062d\u0648\u0627\u0631: \u0627\u0644\u062a\u0632\u0627\u0645\u0646)"}
         found = qc.gate_closing_chapter(spec, titles)
         self.assertEqual(len(found), 1)
         self.assertIn('chapter 22', found[0])
