@@ -74,10 +74,11 @@ class HeadNotes(unittest.TestCase):
     def test_arabic_ordinal_word_is_quiet(self):
         self.assertEqual(qc.head_notes({"head_right": "الفصل الثالث عشر: الرسوم المستوية"}), [])
 
-    def test_closing_note_opening_with_a_digit(self):
-        notes = qc.head_notes({"scenes": closing("500 Lines or Less — Michael DiBernardo (CC BY)")})
-        self.assertEqual(len(notes), 1)
-        self.assertIn("closing note", notes[0])
+    def test_closing_note_opening_with_a_digit_is_quiet_on_the_shipped_template(self):
+        # scenes.closing puts dir="auto" on the note element, so the shipped template
+        # isolates the note and the fault is gone from every card it draws. The fault
+        # is still reported for an element without it: see NoteDirectionIsolation.
+        self.assertEqual(qc.head_notes({"scenes": closing("500 Lines or Less — Michael DiBernardo (CC BY)")}), [])
 
     def test_closing_note_with_a_digit_inside_is_quiet(self):
         self.assertEqual(qc.head_notes({"scenes": closing("CC BY-NC-SA 4.0 — krahets")}), [])
