@@ -23,7 +23,8 @@
     "head": "head_left and head_right are the chapter video's own.",
     "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
     "media_gate": "Code-card narration is written long enough for the 15 s floor, so no card needs tail silence.",
-    "closing": "points at the next section in the chapter's manifest order, named by its own title."
+    "closing": "points at the next section in the chapter's manifest order, named by its own title.",
+    "scene_merge": "The import line and the <Meta> line were two cards and are one: each voiced at 9.1 s and 10.1 s against a 15 s floor that a tail pad can only reach from 12 s. They are one code block on the page, so the card carries both lines and the two voiced sentences were joined into one clip with the seam silence trimmed. The delivered clip reads 7 scenes over 84.53 s, not the 8 first authored; measured from the served mp4 on 2026-12-14 with find_merged_scenes.py, which reports segments 9.2, 10.6, 18.3, 15.1, 15.0, 9.4, 6.93 s."
   },
   "scenes": [
     {
