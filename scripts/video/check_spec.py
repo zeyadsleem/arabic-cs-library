@@ -571,11 +571,14 @@ def main(argv=None):
     titles = PageTitles()
     known_failures, known_rows_bad = qc.load_closing_known()
     closing_rebuilds, closing_rebuilds_bad = qc.load_closing_rebuilds()
+    label_defects, label_defects_bad = qc.load_label_defects()
+    qc.LABEL_DEFECTS_SEEN.clear()
     bilingual_counts = [0, 0]
     closing_leads = {}
     label_gloss_count = [0]
     label_gloss_leads = {}
     qc.CLOSING_KNOWN_SEEN.clear()
+    processed = []
     references = ClosingReferences(titles, PageLabels())
     licences = {}
     try:
@@ -626,17 +629,22 @@ def main(argv=None):
                         "title read and kept (%s): %s" % (reason, problem))
                 else:
                     found.append(problem)
-            label_problems, label_glosses = qc.gate_label_disagrees_split(
-                spec, titles, PageLabels())
+            # The label is its own surface and fails under its own check name. A card
+            # follows the label it was built from, so charging a label's disagreement
+            # with its page to the card would fail the one artefact that cannot be
+            # re-cut without the other being fixed first. (main, 14 Dec 2026)
+            label_problems, label_glosses = qc.gate_label_defects(
+                spec, titles, PageLabels(), spec_path=path, recorded=label_defects,
+                reviewed=reviewed_labels())
             label_gloss_count[0] += len(label_glosses)
             for key, label, message in label_glosses:
                 label_gloss_leads.setdefault(path, []).append(message)
-            for key, label, message in label_problems:
-                if ("/book/%s/%s/%s/" % key, label) in reviewed_labels():
-                    label_leads.setdefault(path, []).append("reviewed and kept: %s" % message)
-                else:
-                    label_leads.setdefault(path, []).append(
-                        "label defect, not the card: %s" % message)
+            for message in label_problems:
+                found.append(message)
+            recorded_here = [k for k in label_defects if k[0] == path]
+            if recorded_here:
+                label_leads.setdefault(path, []).append(
+                    "%d label defect(s) recorded in %s" % (len(recorded_here), qc.LABEL_DEFECTS))
             found += qc.gate_closing_number(spec, titles)
         if args.closings or args.narration or getattr(args, "narration_absent", False):
             # A lead, never a failure: a closing card names the destination page, so by
@@ -687,7 +695,20 @@ def main(argv=None):
         drift_checked += got_checked
         drift_unchecked += got_unchecked
         checked += 1
+        processed.append(path)
         loaded.append((path, spec, found))
+
+    # A recorded label defect whose label now agrees with its page is STALE: the list is
+    # the backlog and it shrinks with the fix, in the same commit.
+    if args.closings:
+        seen = set(qc.LABEL_DEFECTS_SEEN)
+        for (spec_path, scene_id) in sorted(label_defects):
+            if spec_path in processed and (spec_path, scene_id) not in seen:
+                problems.setdefault(spec_path, []).append(
+                    f"{scene_id}: STALE ROW in {qc.LABEL_DEFECTS} - this label agrees with its "
+                    f"page now, so delete its line.")
+        for row in label_defects_bad:
+            problems.setdefault(qc.LABEL_DEFECTS, []).append(row)
 
     if not args.no_heads and loaded:
         workdir = tempfile.mkdtemp(prefix="check-spec-")

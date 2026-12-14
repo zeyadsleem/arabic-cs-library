@@ -15,7 +15,6 @@ video/specs/backend-first-principles/auth.json	backend-first-principles-auth-p09
 video/specs/backend-first-principles/benefits.json	backend-first-principles-benefits-p10	accept	the card names the same page in fewer or different words; the page prints: ما HTTP، وكيف تطوّر، وكيف تبدو رسائله
 video/specs/backend-first-principles/caching.json	backend-first-principles-caching-p12	accept	the card names the same page in fewer or different words; the page prints: أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد
 video/specs/backend-first-principles/concurrency.json	backend-first-principles-concurrency-p09	accept	the card names the same page in fewer or different words; the page prints: الخيوط: ما تدفعه مقابل التزامن
-video/specs/backend-first-principles/configuration.json	backend-first-principles-configuration-p10	accept	the card names the same page in fewer or different words; the page prints: أعلام الميزات وقواعد العمل وإعدادات كل منطقة
 video/specs/backend-first-principles/databases.json	backend-first-principles-databases-p08	fix	the card says data modelling and the page asks why a text file is not enough, which is a different question, so the card misnames where it sends the reader
 video/specs/backend-first-principles/devops.json	backend-first-principles-devops-p10	fix	the card says continuous integration and the page is the pipeline inside the repository; the page is narrower than the name the card gives it
 video/specs/backend-first-principles/error-handling.json	backend-first-principles-error-handling-p11	accept	the card names the same page in fewer or different words; the page prints: أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ
@@ -24,9 +23,7 @@ video/specs/backend-first-principles/http.json	backend-first-principles-http-p10
 video/specs/backend-first-principles/layers.json	backend-first-principles-layers-p10	accept	the card names the same page in fewer or different words; the page prints: البرمجيات الوسيطة: دوالّ بين المراحل
 video/specs/backend-first-principles/object-storage-part-2.json	backend-first-principles-object-storage-part-2-p09	accept	the card names the same page in fewer or different words; the page prints: رفع الملفات الكبيرة من المتصفّح
 video/specs/backend-first-principles/object-storage.json	backend-first-principles-object-storage-p10	accept	the card names the same page in fewer or different words; the page prints: ثلاثة أنواع من التخزين
-video/specs/backend-first-principles/observability.json	backend-first-principles-observability-p10	accept	the card names the same page in fewer or different words; the page prints: لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا
 video/specs/backend-first-principles/openapi.json	backend-first-principles-openapi-p11	accept	the card names the same page in fewer or different words; the page prints: وصف المسارات والـ schemas والحقول المطلوبة
-video/specs/backend-first-principles/real-time.json	backend-first-principles-real-time-p08	accept	the card names the same page in fewer or different words; the page prints: بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم
 video/specs/backend-first-principles/rest-design.json	backend-first-principles-rest-design-p08	accept	the card names the same page in fewer or different words; the page prints: الموارد والمسارات والقدرة على التكرار
 video/specs/backend-first-principles/scaling-part-2.json	backend-first-principles-scaling-part-2-p10	accept	the card names the same page in fewer or different words; the page prints: موازن الحِمل: من يستلم الطلب التالي
 video/specs/backend-first-principles/search.json	backend-first-principles-search-p10	accept	the card names the same page in fewer or different words; the page prints: الفهرس المقلوب عمليًا: البناء والقياس
@@ -38,10 +35,8 @@ video/specs/backend-first-principles/validation.json	backend-first-principles-va
 video/specs/backend-first-principles/webhooks.json	backend-first-principles-webhooks-p10	accept	the card names the same page in fewer or different words; the page prints: التسليم والرؤوس والتوقيع
 video/specs/backend-first-principles/what-is-backend.json	backend-first-principles-what-is-backend-p10	accept	the card names the same page in fewer or different words; the page prints: ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى
 video/specs/crafting-interpreters/the-lox-language.json	crafting-interpreters-the-lox-language-p11	accept	the card names the same page in fewer or different words; the page prints: التحليل المعجمي
-video/specs/database-foundations/model-fysiek.json	dbf-19-1-p12	accept	the card names the same page in fewer or different words; the page prints: عميل DBSchema لـ PostgreSQL
 video/specs/database-foundations/model-logisch.json	dbf-17-1-p15	accept	the card names the same page in fewer or different words; the page prints: نموذج البيانات المنطقي: تمارين
 video/specs/database-foundations/pgadmin.json	dbf-2-1-p09	accept	the card names the same page in fewer or different words; the page prints: مقدمة إلى SQL
-video/specs/database-foundations/sql-dbschema.json	dbf-20-1-p14	accept	the card names the same page in fewer or different words; the page prints: منح الصلاحيات
 video/specs/database-foundations/sql-tennis.json	dbf-16-1-p11	accept	the card names the same page in fewer or different words; the page prints: نموذج البيانات المنطقي
 video/specs/devops-roadmap/foundations--module-01.json	devops-roadmap-foundations-module-01-p10	accept	the card names the same page in fewer or different words; the page prints: الأساسيات - جوهر DevOps
 video/specs/devops-roadmap/foundations--module-02.json	devops-roadmap-foundations-module-02-p11	accept	the card names the same page in fewer or different words; the page prints: الانطلاق - إرساء القاعدة
@@ -57,24 +52,15 @@ video/specs/go-production/index.json	go-production-index-p07	accept	the card nam
 video/specs/go-tour/basics.json	go-tour-basics-p11	accept	the card names the same page in fewer or different words; the page prints: حلقة for
 video/specs/go-tour/generics.json	go-tour-generics-p07	accept	the card names the same page in fewer or different words; the page prints: مسارات التنفيذ الخفيفة
 video/specs/go-tour/methods.json	go-tour-methods-p12	accept	the card names the same page in fewer or different words; the page prints: معاملات الأنواع
-video/specs/hello-algo/chapter_computational_complexity--performance_evaluation.json	hello-algo-pe-p10	accept	the card names the same page in fewer or different words; the page prints: تصنيف بنى البيانات
 video/specs/hello-algo/chapter_preface--about_the_book.json	hello-algo-atb-p09	accept	the card names the same page in fewer or different words; the page prints: الخوارزميات في كل مكان
 video/specs/hono/agents.json	hono-agents-p09	accept	the destination prints no Arabic name of its own, so this card's Arabic is the only Arabic it can carry and it does not misname the page
 video/specs/hono/concepts.json	hono-concepts-p08	accept	the card names the same page in fewer or different words; the page prints: البرمجية الوسيطة Basic Auth
-video/specs/hono/getting-started.json	hono-getting-started-p06	accept	the card names the destination in different or fewer words than its label; the label prints: الفيديو الثاني · الفلسفة: لماذا وُجد هونو
 video/specs/hono/guides.json	hono-guides-p09	accept	the destination prints no Arabic name of its own, so this card's Arabic is the only Arabic it can carry and it does not misname the page
 video/specs/hono/helpers.json	hono-helpers-p09	accept	the card names the same page in fewer or different words; the page prints: الترحيل إلى v5
 video/specs/hono/middleware-builtin.json	hono-middleware-builtin-p09	accept	the card names the same page in fewer or different words; the page prints: برمجيات وسيطة من طرف ثالث
 video/specs/kinney/react-typescript--index.json	kinney-rt-p09	accept	the card names the same page in fewer or different words; the page prints: وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم
-video/specs/kinney/storybook--index.json	kinney-sb-p11	accept	the card names the destination in different or fewer words than its label; the label prints: الفيديو الثالث عشر · Tailwind CSS
-video/specs/kinney/testing--index.json	kinney-testing-p11	accept	the card names the destination in different or fewer words than its label; the label prints: الفيديو الخامس عشر · Visual Studio Code
-video/specs/mathematics-for-cs/1-5-proving-implication.json	mcs-1-5-p05	accept	the card names the destination in different or fewer words than its label; the label prints: الفصل الأول · الجزء السابع · إذا وفقط إذا
 video/specs/mathematics-for-cs/2-0-overview.json	mcs-2-0-overview-p04	accept	the card names the same page in fewer or different words; the page prints: براهين مبدأ الترتيب الجيّد
-video/specs/mathematics-for-cs/4-5-finite-cardinality.json	mcs-4-5-p05	accept	the card names the destination in different or fewer words than its label; the label prints: الفصل الخامس · الجزء الأول · الاستقراء: الفكرة
 video/specs/mathematics-for-cs/ch04-math-data-types--sec-sets.json	mcs-4-1-p10	accept	the card names the same page in fewer or different words; the page prints: الاستقراء العادي
-video/specs/mathematics-for-cs/ch06-state-machines-1.json	mcs-6-1-p13	accept	the card names the destination in different or fewer words than its label; the label prints: الفصل السادس · الجزء الثاني · الصحة والانتهاء
-video/specs/mathematics-for-cs/ch06-state-machines-2.json	mcs-6-2-p13	accept	the card names the destination in different or fewer words than its label; the label prints: الفصل السادس · الجزء الثالث · الزواج المستقرّ
-video/specs/mathematics-for-cs/ch07-recursive-data-types-3.json	mcs-7-3-p13	accept	the card names the same page in fewer or different words; the page prints: خصائص الأشجار العودية
 video/specs/mathematics-for-cs/ch09-number-theory-5.json	mcs-9-5-p11	accept	the card names the same page in fewer or different words; the page prints: الرسوم البيانية الموجّهة والعلاقات الجزئية
 video/specs/mathematics-for-cs/ch11-communication-networks-1.json	mcs-11-1-p11	accept	the card names the same page in fewer or different words; the page prints: الرسوم البيانية البسيطة
 video/specs/mathematics-for-cs/ch12-simple-graphs-3.json	mcs-12-3-p10	accept	the card names the same page in fewer or different words; the page prints: الرسوم البيانية المستوية
@@ -98,7 +84,6 @@ video/specs/mooc/part-10--1-class-hierarchies.json	mooc-part-10-1-p09	accept	the
 video/specs/mooc/part-11--1-list-comprehensions.json	mooc-part-11-1-p09	accept	the card names the same page in fewer or different words; the page prints: المزيد من الإدراكات
 video/specs/mooc/part-13--1-pygame.json	mooc-part-13-1-p09	accept	the card names the same page in fewer or different words; the page prints: التحريك
 video/specs/mooc/part-13--3-events.json	mooc-part-13-3-p10	accept	the card names the same page in fewer or different words; the page prints: تقنيات pygame إضافية
-video/specs/ostep/cpu-intro.json	ostep/cpu-intro-closing	accept	the card names the destination in different or fewer words than its label; the label prints: الفيديو الخامس · استراحة: واجهة برمجة العمليات
 video/specs/ostep/dialogue-concurrency.json	ostep-25-p07	accept	the card names the same page in fewer or different words; the page prints: الفصل 26: التزامن: مقدمة
 video/specs/ostep/dist-afs.json	ostep-50-p10	accept	the card names the same page in fewer or different words; the page prints: الفصل 51: حوار: الأنظمة الموزّعة، خلاصة
 video/specs/ostep/file-dialogue.json	ostep-46-p07	accept	the card names the same page in fewer or different words; the page prints: الفصل 47: حوار حول الأنظمة الموزّعة
@@ -115,16 +100,13 @@ video/specs/ostep/threads-intro.json	ostep-26-p09	accept	the card names the same
 video/specs/ostep/threads-sema.json	ostep-31-p08	accept	the card names the same page in fewer or different words; the page prints: الفصل 32: أخطاء التزامن الشائعة
 video/specs/ostep/vm-beyondphys.json	ostep-21-p09	accept	the card names the same page in fewer or different words; the page prints: الفصل 22: تجاوز الذاكرة المادية: السياسات
 video/specs/ostep/vm-complete.json	ostep-23-p10	accept	the card names the same page in fewer or different words; the page prints: الفصل 24: حوار: الذاكرة الافتراضية، خلاصة
-video/specs/ostep/vm-dialogue.json	ostep-24-p08	accept	the card names the same page in fewer or different words; the page prints: الفصل 25: حوار: التزامن
 video/specs/ostep/vm-freespace.json	ostep-vm-freespace-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 18: مقدمة في الترقيم الصفحي
 video/specs/ostep/vm-segmentation.json	ostep-vm-segmentation-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 17: إدارة المساحة الحرة
 video/specs/ostep/vm-smalltables.json	ostep-20-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 21: تجاوز الذاكرة المادية: الآليات
 video/specs/tanstack-form/index.json	tanstack-form-index-p11	accept	the card names the same page in fewer or different words; the page prints: تثبيت TanStack Form وإعداد أدوات التطوير
-video/specs/tanstack-router/index.json	tanstack-router-index-p08	accept	the card names the same page in fewer or different words; the page prints: التثبيت (Installation)
 video/specs/use-the-index-luke/sql-testing-scalability-system-load.json	use-the-index-luke-sql-testing-scalability-system-load-p09	accept	the card names the same page in fewer or different words; the page prints: زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي
 video/specs/use-the-index-luke/sql-where-clause-functions.json	use-the-index-luke-sql-where-clause-functions-p08	accept	the card names the same page in fewer or different words; the page prints: البحث غير الحساس لحالة الأحرف باستخدام `UPPER` أو `LOWER`
 video/specs/use-the-index-luke/sql-where-clause-obfuscation-math.json	use-the-index-luke-sql-where-clause-obfuscation-math-p07	accept	the card names the same page in fewer or different words; the page prints: الأداء وقابلية التوسع
-video/specs/mit-6100l/lecture-01.json	mit-6100l-l01-p12	fix	closing card prints 'النصوص، والإدخال/الإخراج، والتفرّع' where the destination's video label is 'السلاسل والتفرّع'; the Arabic line carries the label verbatim, because the label is what a reader carries from the card to the page. This card is not in video/closing-card-known-failures.tsv; fix the card, or add the row with a reason saying why it has to wait. The card is the artefact and it names a different thing from the page it points at: the card says texts where the destination label says strings, so it needs a rebuild rather than an acceptance.
 video/specs/hono/middleware-builtin--context-storage.json	hono-cs-p04	accept	the card prints 'CORS' where the destination page's own printed Arabic half is 'برمجية وسيطة CORS'; the card names the same thing in fewer words and carries the page's own term, so it is accepted rather than rebuilt until the card is re-rendered with the full name.
 video/specs/hono/middleware-builtin--etag.json	hono-etag-p04	accept	the card prints 'تقييد العناوين' where the destination page's own printed Arabic half is 'وسيط تقييد IP'; the card names the same middleware in different words and nothing invented, so it is accepted rather than rebuilt.
 video/specs/hono/helpers--html.json	hono-ht-p04	accept	closing card prints 'مساعد JWT' where the destination page's own printed Arabic half is 'مساعد مصادقة JWT'; the Arabic line carries that half verbatim, nothing invented and nothing tidied. This card is not in video/closing-card-known-failures.tsv; fix the card, or add the row with a reason saying why it has to wait. The card is the artefact and it carries a shortened form of the destination's own name, nothing invented, so it is accepted rather than rebuilt until the card is re-rendered with the full name.

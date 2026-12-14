@@ -394,6 +394,50 @@ def printed_arabic_half(title):
     _latin, arabic = split_page_title(title or "")
     return (arabic or "").strip()
 
+# Punctuation inside a name is not the name: a page printing "التوسّع - بناء القشرة"
+# and a card printing "التوسّع: بناء القشرة" say the same thing, and a page printing
+# "ما الخلفية، وكيف يصل إليها الطلب" is not a different page from a card that drops
+# the comma. Folded to space before the page comparison, so this check fails on words
+# and never on punctuation.
+_NAME_PUNCT = re.compile("[\u060c\u061b\u061f:\-\",()\[\]\u2013\u2014\u00b7.,]+")
+
+# The ordinal a page prints in front of its own name. It is the page's own chrome, not
+# part of the name a card carries: ostep titles read "الفصل 30: المتغيّرات الشرطية" and
+# the card handing forward to it prints المتغيّرات الشرطية. Dropped before the page
+# comparison, so a correct card is not failed for leaving out a chapter number.
+_PAGE_ORDINAL = re.compile(
+    "^\s*(?:الفصل|المحاضرة|الدرس|الجزء|القسم|الوحدة|الباب)\s*[\d\u0660-\u0669]+\s*[:\uff1a.\u060c,\-]?\s*")
+
+
+def _fold_name(text):
+    """A name with its punctuation folded away, for comparing two printings of it."""
+    t = _closing_line_key(str(text or "").replace("`", ""))
+    return " ".join(_NAME_PUNCT.sub(" ", t).split())
+
+
+def _page_name_forms(page_title):
+    """Every form of the page's own printed Arabic that a card may legitimately print.
+
+    The whole printed half, the Arabic name inside a bracket that repeats the Latin
+    first, and either of those with the page's own leading ordinal dropped.
+    """
+    half = printed_arabic_half(page_title)
+    if not half:
+        return [], ""
+    forms = [half]
+    name = arabic_name_in_half(half)
+    if name:
+        forms.append(name)
+    m = _PAGE_ORDINAL.match(half)
+    if m:
+        rest = half[m.end():].strip()
+        if rest:
+            forms.append(rest)
+            inner = arabic_name_in_half(rest)
+            if inner:
+                forms.append(inner)
+    return forms, half
+
 
 # The words a label may open with as chrome. A closed list on purpose: an open-ended
 # strip will eventually eat a real word, and a gate that goes green on a card it did not
@@ -500,13 +544,16 @@ def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
                             book_names=None, book="", single_line=False):
     """Whether one card passes, from its two lines and its destination's own name.
 
-    The chain main ruled on 14 Dec: the page prints its own name, the row's label
-    carries that name verbatim, and a closing card prints the label verbatim. So where
-    the destination has a video and therefore a label, the label is what the card is
-    judged against - it is what a reader carries from the card to the page. The page's
-    own printed Arabic is the fallback for a destination with no video yet, which is
-    most of the library, and there the card carries the page's printed Arabic whole or
-    as the Arabic name inside its bracket.
+    Main's rule of 14 Dec 2026, and the one this gate runs on: the destination PAGE is
+    the card's only source of truth. The card makes a claim about a page, so it is
+    judged against that page's own printed Arabic - the whole half, the Arabic name
+    inside its bracket, either of those with the page's leading ordinal dropped, or a
+    contiguous run of one of them. The row's video label has no authority over the
+    card: where a label disagrees with its page, the label is the artefact at fault and
+    is failed under its own check name (gate_label_defects), never the card.
+
+    The label is still read as a fallback, for a card whose destination page is not on
+    disk to judge it by.
 
     A destination that prints no Arabic at all has no name to carry, so the card prints
     that name in both lines, which is the one case where the two lines may match.
@@ -524,6 +571,36 @@ def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
     # that does not: the backticks are markup, not part of the name.
     def _k(t):
         return _closing_line_key(str(t or "").replace("`", ""))
+
+    # The page first: a card that prints its destination's own Arabic passes whatever
+    # its row's label says, because the page is the authority.
+    forms, _half = _page_name_forms(printed)
+    if forms:
+        folded = _fold_name(arabic)
+        if any(folded == _fold_name(f) for f in forms):
+            if not single_line and _k(latin) == _k(arabic) and _has_arabic(half):
+                return False, (
+                    f"prints the same text in both lines ({arabic!r}) and its destination page "
+                    f"prints Arabic of its own")
+            return True, ""
+        for f in forms:
+            if _is_contiguous_run(arabic, f):
+                rivals = _shorter_string_rivals(arabic, book_names)
+                if rivals:
+                    shown = ", ".join(repr(r) for r in sorted(rivals)[:3])
+                    return False, (
+                        f"prints {arabic!r}, which is a contiguous run of its destination page's "
+                        f"own name, but {len(rivals)} other page(s) in {book or 'this book'} carry "
+                        f"that same string ({shown}), so the shortening is ambiguous within the book")
+                if not single_line and _k(latin) == _k(arabic) and _has_arabic(half):
+                    return False, (
+                        f"prints the same text in both lines ({arabic!r}) and its destination page "
+                        f"prints Arabic of its own")
+                return True, ""
+        if not label:
+            return False, (
+                f"prints {arabic!r} where its destination page prints {half!r}; the Arabic line "
+                f"carries the page's own Arabic, whole or as a contiguous run of it")
 
     if label:
         unknown = label_chrome_unknown(label)
@@ -588,8 +665,11 @@ _CLOSING_DISTINCT_FIXTURES = [
     # a label exists: the label is the authority
     ("DevOps - متقدّم", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", "DevOps - متقدّم", True,
      "the destination's video label, verbatim"),
-    ("DevOps - متقدّم", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", "DevOps", False,
-     "a label exists and the card prints the page's name instead"),
+    # main's ruling of 14 Dec 2026: the page is the authority, so a card printing the
+    # page's own name passes even where the row's label reads differently. The label is
+    # failed under its own check name instead (gate_label_defects).
+    ("DevOps - متقدّم", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", "DevOps", True,
+     "a label exists and the card prints the page's name, which is now the authority"),
     # no label: the page's printed Arabic is the fallback
     ("DevOps - متقدّم", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", None, True,
      "no label, so the page's printed half is the fallback"),
@@ -599,8 +679,12 @@ _CLOSING_DISTINCT_FIXTURES = [
      "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", None, True,
      "no label, the Arabic NAME inside the bracket"),
     ("محرّر", "Visual Studio Code",
+     "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", None, True,
+     "no label, a contiguous run of the page's own name is a legal shortening"),
+    ("محرّر", "Visual Studio Code",
      "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", None, False,
-     "no label, a shortening of the name still fails"),
+     "a page-side shortening that two pages of the book could answer fails as ambiguous",
+     ["محرّر الشيفرة", "محرّر النصوص"]),
     ("من السؤال إلى البيانات", "From the question to the data", "", "الفيديو الرابع · من السؤال إلى البيانات", True,
      "a label's ordinal is chrome and the title prints the name"),
     ("الحلقة المفقودة", "The missing loop", "", "الفيديو الثالث · الحلقة المفقودة", True,
@@ -1563,14 +1647,77 @@ def gate_label_disagrees_split(spec, page_titles, page_labels):
                 "%s: the video label on this page reads %r but the page's own title reads %r; "
                 "%s appears nowhere in the title, so the label is the artefact to fix. The "
                 "closing byline follows the label, so the card is not at fault here."
-                % (scene.get("id", "?"), name, arabic, ", ".join(arabic_extra))))
+                % (scene.get("id", "?"), name, arabic, ", ".join(arabic_extra)),
+                scene.get("id", "?")))
         elif gloss_extra:
             glosses.append((
                 key, label,
                 "%s: the label carries the page's Arabic and adds the gloss %s that the page "
                 "does not print; same name, not a defect, listed so the count stays visible"
-                % (scene.get("id", "?"), ", ".join(gloss_extra))))
+                % (scene.get("id", "?"), ", ".join(gloss_extra)),
+                scene.get("id", "?")))
     return problems, glosses
+
+
+LABEL_DEFECTS = "video/label-defects.tsv"
+# Every recorded label defect this run actually saw, so the number main watches moves
+# as the list shrinks instead of the gate only saying "pass".
+LABEL_DEFECTS_SEEN = []
+
+
+def load_label_defects(path=LABEL_DEFECTS):
+    """The recorded label defects: {(spec path, scene id): reason}, and malformed rows.
+
+    Same shape as the closing-card backlog, and for the same reason: a gate that fails
+    on fourteen books at once is a gate somebody switches off. A row carries the label
+    it read, the page title it read and why the label is the artefact at fault, so the
+    line is evidence and not a wish. The list shrinks: a recorded row whose label now
+    agrees with its page is reported STALE and must be deleted in the same commit.
+    """
+    recorded, bad = {}, []
+    try:
+        rows = open(path, encoding="utf-8").read().split("\n")
+    except OSError:
+        return recorded, bad
+    for n, row in enumerate(rows, 1):
+        if not row.strip() or row.lstrip().startswith("#"):
+            continue
+        cols = row.split("\t")
+        if len(cols) < 4:
+            bad.append(f"{path}:{n}: a row needs spec path, scene, the label it read and a reason")
+            continue
+        spec_path, scene_id, label, reason = (c.strip() for c in (cols[0], cols[1], cols[2], cols[-1]))
+        if not reason or not label:
+            bad.append(f"{path}:{n}: {spec_path} {scene_id} is listed with no label or no reason")
+            continue
+        recorded[(spec_path, scene_id)] = reason
+    return recorded, bad
+
+
+def gate_label_defects(spec, page_titles, page_labels, spec_path=None, recorded=None, reviewed=None):
+    """A row's video label must name what its page prints, and the card is not at fault.
+
+    main's ruling of 14 Dec 2026: the destination page is the card's only source of
+    truth. Where a label disagrees with its page, the label is the artefact to fix, and
+    it fails here under its own check name instead of being charged to the card. The
+    closing card follows the label it was built from, so a card can be right about the
+    page and still be failed by a label that names something else; that was the shape
+    on mit-6100l lecture-02, whose label reads السلاسل والتفرّع for a page titled
+    النصوص، والإدخال/الإخراج، والتفرّع.
+
+    A defect on the recorded list passes and is counted as seen; a defect not on it
+    fails. Glosses stay report-only and are returned separately.
+    """
+    problems, glosses = gate_label_disagrees_split(spec, page_titles, page_labels)
+    out = []
+    for key, label, message, scene_id in problems:
+        if reviewed is not None and ("/book/%s/%s/%s/" % key, label) in reviewed:
+            continue
+        if recorded is not None and (spec_path, scene_id) in recorded:
+            LABEL_DEFECTS_SEEN.append((spec_path, scene_id))
+            continue
+        out.append("label-disagrees-with-page: " + message)
+    return out, [(key, label, message) for key, label, message, _scene in glosses]
 
 
 def gate_closing_number(spec, page_titles):
