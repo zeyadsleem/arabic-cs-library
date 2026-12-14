@@ -1784,6 +1784,16 @@
       "sha256": "132584f4e2a02e4e3d06b1717c74fa440dc55556e3526a3ea3096ee1c9273cca",
       "added": "2026-12-13"
     },
+    "/book/ostep/security-crypto/index/": {
+      "label": "الفيديو السادس والخمسون · التعمية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-crypto--index.mp4",
+      "poster": "/media/ostep/security-crypto--index-poster.jpg",
+      "captions": "/media/ostep/security-crypto--index.ar.vtt",
+      "duration": "3:17",
+      "bytes": 4874155,
+      "sha256": "36480634cd3c9f13e51836a3c8170eb9d437374e5e74cd57e74892d24b551984",
+      "added": "2026-12-14"
+    },
     "/book/ostep/security-distributed/index/": {
       "label": "الفيديو السابع والخمسون · أمن الأنظمة الموزّعة",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-distributed--index.mp4",
