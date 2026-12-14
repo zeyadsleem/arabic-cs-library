@@ -98,3 +98,30 @@ class ClosingLinks(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ChapterOrdinalWords(unittest.TestCase):
+    """Words are numbers, including the compound the forties and up need.
+
+    ostep chapter 46's cards print الفصل السادس والأربعون and the parser read that
+    as 6, so two correct cards were reported as class A contradictions. The tens
+    table stopped at الثلاثون and every compound from 41 up lost its second half.
+    """
+
+    def test_forties_compounds(self):
+        import qc
+        self.assertEqual(qc.chapter_ordinal("الفصل السادس والأربعون")[0], 46)
+        self.assertEqual(qc.chapter_ordinal("الفصل السابع والأربعون")[0], 47)
+        self.assertEqual(qc.chapter_ordinal("الفصل الحادي والأربعون")[0], 41)
+        self.assertEqual(qc.chapter_ordinal("الفصل الرابع والأربعين")[0], 44)
+
+    def test_fifties_to_nineties(self):
+        import qc
+        self.assertEqual(qc.chapter_ordinal("الفصل الخامس والأربعون")[0], 45)
+        self.assertEqual(qc.chapter_ordinal("الفصل الثالث والخمسون")[0], 53)
+        self.assertEqual(qc.chapter_ordinal("الفصل التاسع والتسعون")[0], 99)
+
+    def test_low_compounds_still_parse(self):
+        import qc
+        self.assertEqual(qc.chapter_ordinal("الفصل الثاني والثلاثون")[0], 32)
+        self.assertEqual(qc.chapter_ordinal("الفصل الثالث والعشرون")[0], 23)
