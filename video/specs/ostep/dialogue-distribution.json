@@ -1,0 +1,173 @@
+{
+  "id": "ostep/dialogue-distribution--index",
+  "book": "ostep",
+  "title": "A Dialogue on Distribution (حوار حول الأنظمة الموزّعة)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 47 · A Dialogue on Distribution (حوار حول الأنظمة الموزّعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.894
+  },
+  "provenance": {
+    "page": "content/ostep/dialogue-distribution--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent",
+    "authored_notes": [
+      "every turn change names the speaker in the narration itself, so one voice carries both speakers"
+    ]
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-47-p01",
+      "template": "title",
+      "eyebrow": "الفصل السابع والأربعون",
+      "eyebrow_en": "Chapter 47",
+      "title": "حوار حول التوزيع",
+      "title_en": "A dialogue on distribution",
+      "title_px": 88,
+      "byline": "آخر قطعة في عالم أنظمة التشغيل",
+      "lede": "بعد الاستمرارية كلها، يفتح الأستاذ بابًا صغيرًا على الأنظمة الموزّعة، ويطلب من الطالب أن يتماشى مع تشبيه أخير: خوخات كثيرة، بعيدة، وبعضها فاسد.",
+      "stats": [
+        {
+          "value": "بعيدة",
+          "label": "الخوخات"
+        },
+        {
+          "value": "تفشل",
+          "label": "الأشياء كلها"
+        },
+        {
+          "value": "تعمل",
+          "label": "رغم ذلك"
+        }
+      ],
+      "narration": "بعد الاستمرارية كلها، يفتح الأستاذ بابًا صغيرًا على الأنظمة الموزّعة. ويطلب من الطالب أن يتماشى مع تشبيه أخير: خوخات كثيرة، بعيدة، وبعضها فاسد.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-47-p02",
+      "template": "section",
+      "kicker": "سؤال الطالب",
+      "kicker_en": "The student asks",
+      "title": "ما النظام الموزّع؟",
+      "title_en": "What is a distributed system?",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "يسأل الطالب عن التعريف",
+        "فلا يجيب الأستاذ بتعريف",
+        "بل يعود إلى الخوخة",
+        "لكنها هذه المرة بعيدة"
+      ],
+      "narration": "يسأل الطالب: ما النظام الموزّع بالضبط؟ فلا يجيب الأستاذ بتعريف، بل يقول إن الخوخة عادت، وإنها هذه المرة بعيدة عنه، وقد يستغرق الوصول إليها بعض الوقت.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-47-p03",
+      "template": "section",
+      "kicker": "تشبيه الأستاذ، وتذمّر الطالب",
+      "kicker_en": "The professor's analogy, and the student's groan",
+      "title": "خوخات كثيرة بعيدة",
+      "title_en": "Many peaches, far away",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الخوخة بعيدة والوصول يستغرق وقتًا",
+        "وهي كثيرة جدًا لا واحدة",
+        "وبعضها فاسد",
+        "والمطلوب لقمة صالحة لكل آكل"
+      ],
+      "narration": "يعرض الأستاذ التشبيه: الخوخة بعيدة والوصول إليها يستغرق وقتًا، وهي كثيرة جدًا، وبعضها فاسد، والمطلوب أن ينال كل من يعضّ خوخة لقمة صالحة. فيتذمّر الطالب من أن التشبيه يضعف، فيطلب منه الأستاذ أن يتماشى معه لأنه الأخير.",
+      "reveal_at": "auto",
+      "duration": 22
+    },
+    {
+      "id": "ostep-47-p04",
+      "template": "section",
+      "kicker": "تشخيص الأستاذ",
+      "kicker_en": "The professor's diagnosis",
+      "title": "كل شيء يفشل",
+      "title_en": "Everything fails",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الرسائل تضيع في الطريق",
+        "والأجهزة تسقط",
+        "والأقراص تفسد البيانات",
+        "فكأن العالم كله ضدّك"
+      ],
+      "narration": "ثم يطرح الأستاذ المشكلة: بناء الأنظمة الموزّعة صعب لأن الأشياء تفشل طوال الوقت. فالرسائل تضيع، والأجهزة تسقط، والأقراص تفسد البيانات، وكأن العالم كله يعمل ضدّك.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-47-p05",
+      "template": "section",
+      "kicker": "اعتراض الطالب وجواب الأستاذ",
+      "kicker_en": "The student objects, the professor answers",
+      "title": "لكنها تعمل",
+      "title_en": "Yet it works",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطالب يستخدمها كل يوم",
+        "والبحث يعود في لمح البصر",
+        "والسبب تكرار وإعادة محاولة",
+        "وكشف للأعطال وتعافٍ منها"
+      ],
+      "narration": "يعترض الطالب: لكنني أستخدم هذه الأنظمة كل يوم، وهي تعمل في الأغلب. فيجيب الأستاذ أن الشركات تبني آليات هائلة للتكرار وإعادة المحاولة وكشف الأعطال، حتى يصمد النظام كله حين تفشل بعض أجهزته.",
+      "reveal_at": "auto",
+      "duration": 20
+    },
+    {
+      "id": "ostep-47-p06",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "البعد يضيف وقتًا وأعطالًا",
+        "وكل عطل يُتوقَّع لا يُستبعد",
+        "والتكرار وإعادة المحاولة الجواب"
+      ],
+      "note": "التالي: نبدأ المقدمة الحقيقية للأنظمة الموزّعة.",
+      "narration": "ثلاث قواعد تبقى: البعد يضيف وقتًا وأعطالًا، وكل عطل يُتوقَّع ولا يُستبعد، والتكرار وإعادة المحاولة هما الجواب الأول عن كل ذلك.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-47-p07",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأنظمة الموزّعة",
+      "title_en": "Distributed systems",
+      "title_px": 96,
+      "byline": "الفصل الثامن والأربعون · الأنظمة الموزّعة",
+      "url": "/book/ostep/dist-intro/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا يُفتح الباب على الأنظمة الموزّعة. ويبدأ الفصل التالي بالسؤال الأول: ما الذي يجعل جهازًا بعيدًا مختلفًا عن جهاز على مكتبك؟",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}
