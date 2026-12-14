@@ -1,0 +1,139 @@
+{
+  "id": "hono/getting-started--index",
+  "book": "hono",
+  "title": "Hono (البدء)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Getting started (فصلًا فصلًا · مقدمات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.094
+  },
+  "provenance": {
+    "page": "content-src/hono/getting-started--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-getting-started-p01",
+      "eyebrow": "نقطة البداية",
+      "eyebrow_en": "Where to start",
+      "title": "البدء مع هونو",
+      "title_en": "Getting Started",
+      "title_px": 80,
+      "byline": "إطار صغير على معايير الويب",
+      "lede": "ويعمل حيث يعمل JavaScript.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "أمر للبدء"
+        },
+        {
+          "value": "20",
+          "label": "وصفة منصّة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذا الفصل هو نقطة البداية في هونو. وفكرته واحدة: إطار صغير مبني على معايير الويب، يعمل حيث يعمل JavaScript."
+    },
+    {
+      "template": "section",
+      "id": "hono-getting-started-p02",
+      "kicker": "ما هو",
+      "kicker_en": "What it is",
+      "title": "اللهب، والصغر، والسرعة",
+      "title_en": "Small, and fast",
+      "title_px": 68,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "هونو تعني اللهب باليابانية",
+        "إطار صغير وسريع",
+        "مبني على معايير الويب"
+      ],
+      "reveal_at": "auto",
+      "narration": "هونو تعني اللهب باليابانية، وهو إطار ويب صغير وسريع. ويُبنى على معايير الويب نفسها، لا على واجهات خاصة بمنصة واحدة."
+    },
+    {
+      "template": "section",
+      "id": "hono-getting-started-p03",
+      "kicker": "أين يعمل",
+      "kicker_en": "Where it runs",
+      "title": "أي وقت تشغيل",
+      "title_en": "Any runtime",
+      "title_px": 76,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "أي وقت تشغيل JavaScript",
+        "من Cloudflare إلى Node",
+        "والكود نفسه ينتقل بينها"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويعمل على أي وقت تشغيل JavaScript: من Cloudflare Workers إلى Deno وBun وNode.js. والفكرة أن الكود نفسه ينتقل بين هذه البيئات."
+    },
+    {
+      "template": "section",
+      "id": "hono-getting-started-p04",
+      "kicker": "البدء السريع",
+      "kicker_en": "Quick start",
+      "title": "أمر واحد",
+      "title_en": "One command",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 16,
+      "items": [
+        "ينشئ لك مشروعًا جاهزًا",
+        "ثم تختار بنيتك",
+        "ولا إعداد يدوي"
+      ],
+      "code": "npm create hono@latest",
+      "code_caption": "أمر واحد، ثم اختر بنية المشروع",
+      "extra_css": ".code pre{font-size:24px}",
+      "reveal_at": "auto",
+      "narration": "والبدء أمر واحد: npm create hono@latest. ينشئ لك مشروعًا جاهزًا، ثم تختار بنية المشروع من القائمة، فلا إعداد يدوي. والقائمة تضمّ أشهر المنصات والأطر، فتختار ما تعرف، وتجد مشروعًا يعمل من أول أمر."
+    },
+    {
+      "template": "section",
+      "id": "hono-getting-started-p05",
+      "kicker": "كيف تقرأ الفصل",
+      "kicker_en": "How to read it",
+      "title": "صفحة لكل منصّة",
+      "title_en": "One page per platform",
+      "title_px": 72,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "كل صفحة أدناه وصفة لمنصّة",
+        "اقرأ وصفة منصّتك وحدها",
+        "لا الوصفات كلها"
+      ],
+      "reveal_at": "auto",
+      "narration": "وكل صفحة تحت هذا الفصل وصفة لمنصة واحدة. اقرأ وصفة منصتك وحدها، ولا تقرأ العشرين، فكل واحدة تكرّر الخطوات نفسها بأوامر مختلفة."
+    },
+    {
+      "template": "closing",
+      "id": "hono-getting-started-p06",
+      "eyebrow": "الفصل التالي",
+      "eyebrow_en": "Next chapter",
+      "title": "الفلسفة",
+      "title_en": "Philosophy",
+      "title_px": 84,
+      "byline": "الفيديو الثاني · الفلسفة",
+      "url": "/book/hono/concepts/index/",
+      "note": "Hono Docs — hono.dev",
+      "reveal_at": "auto",
+      "narration": "وفي الفصل التالي نعرف لماذا وُجد هونو: الفلسفة التي بُني عليها، وما ترفضه عمدًا."
+    }
+  ]
+}

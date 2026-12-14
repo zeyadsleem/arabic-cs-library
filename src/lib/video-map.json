@@ -950,12 +950,13 @@
     },
     "/book/go-tour/basics/index/": {
       "label": "الفيديو الثاني · الحزم",
-      "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--basics--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--basics--index-v3.mp4",
       "poster": "/media/go-tour/basics--index-poster.jpg",
-      "duration": "2:45",
-      "bytes": 4554435,
-      "sha256": "c9555d39bcf24c4c8191f29ca19c6003053fc627e7fec43b7f23e7a32ccd2766",
-      "added": "2026-12-14"
+      "duration": "2:46",
+      "bytes": 4547969,
+      "sha256": "3efb2bd8c92ef33950839e8c120a5c0983bb5eca3106f383a3e57368d4f056f8",
+      "added": "2026-12-14",
+      "captions": "/media/go-tour/basics--index.ar.vtt"
     },
     "/book/go-tour/flowcontrol/index/": {
       "label": "الفيديو الثالث · تعليمات التحكم في التدفق",
@@ -1232,12 +1233,12 @@
     },
     "/book/kinney/react-performance/index/": {
       "label": "الفيديو التاسع · أداء React",
-      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--react-performance--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--react-performance--index-v2.mp4",
       "poster": "/media/kinney/react-performance--index-poster.jpg",
       "captions": "/media/kinney/react-performance--index.ar.vtt",
       "duration": "1:51",
-      "bytes": 3018278,
-      "sha256": "9307b5c22e0aa6b2c4e450dfff95afac98dc159b77a13e90e0f4721debf071ca",
+      "bytes": 3021022,
+      "sha256": "199e427aa594c89754e61bde7850ac3c8a7bdb3e5811c8e3918c17dd7b13766c",
       "added": "2026-12-13"
     },
     "/book/kinney/react-typescript/index/": {
@@ -3123,6 +3124,26 @@
       "poster": "/media/ostep/threads-locks--index-poster.jpg",
       "captions": "/media/ostep/threads-locks--index.ar.vtt",
       "label": "الفيديو الثامن والعشرون · الأقفال",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/vm-complete/index/": {
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-complete--index-v2.mp4",
+      "bytes": 5137653,
+      "sha256": "aca5b84164fda899714f3403abf7280c5f33de6d3b0779e3a740285ef3bea41b",
+      "duration": "3:21",
+      "poster": "/media/ostep/vm-complete--index-poster.jpg",
+      "captions": "/media/ostep/vm-complete--index.ar.vtt",
+      "label": "الفيديو الثالث والعشرون · نظام كامل",
+      "added": "2026-12-14"
+    },
+    "/book/hono/getting-started/index/": {
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--index.mp4",
+      "bytes": 2025150,
+      "sha256": "8e11c48a07bb65efff713a0f2409b4497534fdb46bd4b0fdef8be021ab8b9e6e",
+      "duration": "1:30",
+      "poster": "/media/hono/getting-started--index-poster.jpg",
+      "captions": "/media/hono/getting-started--index.ar.vtt",
+      "label": "البدء مع هونو",
       "added": "2026-12-14"
     }
   }
