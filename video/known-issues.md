@@ -483,3 +483,11 @@ the three is corroborated by the page and stays. The four cards in the section a
 pages whose contents print 01 while the cards said two, three and one, so those numbers had
 nothing behind them and went. The test is the destination's own label, not the card's internal
 consistency: a card can be consistent with itself and still name a number the page contradicts.
+
+## A link form is judged by requesting it, not by matching another page's form
+
+A chapter index answers 200 at both /book/<book>/<chapter>/index and
+/book/<book>/<chapter>/index/; only the bare /book/<book>/<chapter> 404s. select-star-sql
+questions' closing card carries the first form and was reported as a dead link because it
+did not match the form other pages use. It answers. Request the path before calling it dead:
+two forms can both answer, and a 404 on a third tells you nothing about the other two.
