@@ -157,7 +157,7 @@
    "title": "من الشكل إلى الكلام",
    "title_px": 104,
    "byline": "Effective Go · The Go Authors",
-   "url": "go.dev/doc/effective_go",
+   "url": "https://go.dev/doc/effective_go",
    "note": "الفصل الثالث: التعليقات — ما يجعل التعليق توثيقًا نافعًا، لا تكرارًا للشيفرة.",
    "id": "effective-go-formatting-p08",
    "reveal_at": "auto",

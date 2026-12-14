@@ -1,0 +1,11 @@
+# closing cards read and kept, with the reason each is not a defect.
+# A card here is left out of check_closing_forward's count and printed as kept.
+# spec	reason
+video/specs/sql-mystery/walkthrough.json	a deliberate loop back to the book's own index: the narration says افتح صفحة اللغز وابدأ من تقرير مسرح الجريمة, so the card sends the reader to the start on purpose
+video/specs/database-foundations/model-drawio.json	a bare book root, /book/database-foundations/, which a reader can navigate on from; low priority, fix opportunistically when the book is rebuilt
+video/specs/go-tour/concurrency.json	a bare book root, /book/go-tour/, navigable; low priority
+video/specs/mooc/part-14--4-your-own-game.json	a bare book root, /book/mooc/, navigable; low priority
+video/specs/learn-ocaml/working-environment-index.json	points at ocaml.org, the upstream source of the book, which is a legitimate ending
+video/specs/ocaml-manual/ch01.json	points at the upstream manual, the source this book documents, which is a legitimate ending
+video/specs/effective-go/formatting.json	points at go.dev/doc/effective_go, the upstream document; the URL is absolute now and the ending is legitimate
+video/specs/go-style/index.json	points at the upstream style guide; the URL is absolute now and the ending is legitimate

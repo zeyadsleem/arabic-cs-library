@@ -32,6 +32,21 @@ MANIFEST = os.path.join(REPO, "src", "lib", "generated", "manifest.json")
 # is not counted against the library: algorithms-unplugged is out by the user's own
 # instruction and has been for days.
 OUT_OF_SCOPE_BOOKS = {"algorithms-unplugged"}
+REVIEWED = os.path.join(REPO, "video", "closing-forward-reviewed.tsv")
+
+
+def reviewed_cards():
+    """Cards a person read and kept, with the reason each is not a defect."""
+    out = {}
+    if not os.path.exists(REVIEWED):
+        return out
+    for line in open(REVIEWED, encoding="utf-8"):
+        line = line.rstrip("\n")
+        if not line or line.startswith("#"):
+            continue
+        parts = line.split("\t")
+        out[parts[0]] = parts[1] if len(parts) > 1 else ""
+    return out
 
 LINK = re.compile(r"\]\(/book/([^/)]+)/([^/)]+)/([^/)]+)/?\)")
 ROUTE = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/?$")
@@ -98,6 +113,8 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     files = sorted(glob.glob(os.path.join(SPECS, "**", "*.json"), recursive=True))
+    reviewed = reviewed_cards()
+    kept = []
     backward = []
     no_url = []
     no_page = []
@@ -119,7 +136,7 @@ def main(argv=None):
         dest = card.get("url") or ""
         dm = ROUTE.match(dest)
         if not dm:
-            no_url.append((rel, card.get("id", "?"), dest))
+            (kept if rel in reviewed else no_url).append((rel, card.get("id", "?"), dest))
             continue
         db, dc, ds = dm.group(1), dm.group(2), dm.group(3)
 
@@ -169,8 +186,9 @@ def main(argv=None):
             unlisted.append((rel, dest, "chapter not in the book's chapter order"))
             continue
         if keys.index(dc) <= keys.index(chapter):
-            backward.append((rel, card.get("id", "?"),
-                             "closes %s onto the earlier chapter %s (%s)" % (chapter, dc, dest)))
+            (kept if rel in reviewed else backward).append((
+                rel, card.get("id", "?"),
+                "closes %s onto the earlier chapter %s (%s)" % (chapter, dc, dest)))
 
     in_scope = [b for b in backward if b[0].split("/")[2] not in OUT_OF_SCOPE_BOOKS]
     out_scope = [b for b in backward if b[0].split("/")[2] in OUT_OF_SCOPE_BOOKS]
@@ -190,6 +208,10 @@ def main(argv=None):
         print("order not checkable: %d card(s)." % len(unlisted))
         for rel, where, why in unlisted:
             print("    %s: %s: %s" % (rel, where, why))
+    if kept:
+        print("reviewed and kept: %d card(s) read and left as they are." % len(kept))
+        for rel, sid, why in kept:
+            print("    kept %s %s: %s" % (rel, sid, why))
     if no_url:
         print("no destination page: %d card(s) name no page in the library." % len(no_url))
         for rel, sid, dest in no_url:

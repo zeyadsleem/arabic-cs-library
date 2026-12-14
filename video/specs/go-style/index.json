@@ -201,7 +201,7 @@
    "title": "التالي: دليل الأسلوب",
    "title_px": 104,
    "byline": "دليل أسلوب Go من Google",
-   "url": "google.github.io/styleguide/go",
+   "url": "https://google.github.io/styleguide/go",
    "note": "المصدر مرخّص بموجب CC BY 3.0، والترجمة العربية داخل هذه المكتبة.",
    "reveal_at": "auto",
    "narration": "بهذا تنتهي النظرة العامة. الخط الأساسي المشترك هو كتاب Effective Go، والتفاصيل في الفصول التالية: الدليل، والقرارات، وأفضل الممارسات."

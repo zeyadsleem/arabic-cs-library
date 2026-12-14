@@ -33,3 +33,8 @@ page	spec	closing card	destination page title	finding
 page	spec	closing card	destination page title	finding
 /book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/	sql-anatomy-the-leaf-nodes.json	الشجرة التي تسرّع الفهرس	شجرة البحث (شجرة B) تجعل الفهرس سريعاً	MISMATCH, Arabic line: the card describes the same thing in its own words (a tree that speeds the index) where the page says a search tree makes the index fast. تي and تسرع appear nowhere on the page.
 /book/use-the-index-luke/sql-where-clause-functions/index/	sql-where-clause-the-equals-operator-slow-indexes-part-ii.json	الدوال في بند البحث	الدوال	MISMATCH, Arabic line: the card names more than the page does. The destination page's own title is الدوال alone, and بند and بحث appear nowhere on it.
+
+# batch 5: the two defects main's rulings named, recorded rather than fixed.
+page	spec	closing card	destination page title	finding
+/book/go-faq/faq/index/	go-faq/faq.json	بقية الأسئلة / The rest of the FAQ	its own page, /book/go-faq/faq/index/	DEFECT, pending rebuild: the book is one chapter with one section, so the clip ends pointing at itself. Replace the card with a takeaway and no url, the convention already used on the first-and-only rows. Not urgent and not a dead link.
+/book/select-star-sql/beazley/index/	select-star-sql/beazley--index.json	صفًا صفًا / Row by row	(empty URL)	DEFECT: the only real dead end in the eight. The closing card carries no url at all. Give it a destination when that book is next rebuilt.
