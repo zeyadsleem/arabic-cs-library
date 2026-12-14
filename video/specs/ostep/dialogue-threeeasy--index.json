@@ -1,0 +1,172 @@
+{
+  "id": "ostep/dialogue-threeeasy--index",
+  "book": "ostep",
+  "title": "حوار: القطع الثلاث السهلة",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Dialogue: The Three Easy Pieces (حوار: القطع الثلاث السهلة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.89
+  },
+  "provenance": {
+    "page": "content/ostep/dialogue-threeeasy--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/ostep--dialogue-threeeasy--index.ar.vtt, the path this row names in the map), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos-2 (ostep--dialogue-threeeasy--index.mp4, 3365073 bytes, 128.51 s): boundaries read off the file's own cuts, so the durations sum to its length. Seven cards: title, four section cards, takeaway, closing.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. The title card's three figures fade in together at about 2.3 s, which is why the detector reported none for that card: absent at 2.2 s, partly set at 2.5 s, full by 2.8 s. The section cards set their lists at 2.4, 3.4, 3.4 and 3.4 s into their cards and the takeaway at 2.2 s. The closing card stays auto.",
+    "observed_card_text": "The delivered cards print the kicker with its English line first and the Arabic gloss in parentheses after it, and the English title line right-aligned on the same edge as the eyebrow, which is this book's theme. This is the chapter-one opening rather than a bare title: the kicker reads الفصل الأول, the h1 is حوار: القطع الثلاث السهلة with the English line below the rule, the byline repeats the chapter and the dialogue's name, and the left-hand column carries 3 labelled أفكار يقوم عليها الكتاب, حوار labelled لا محاضرة, and من هنا labelled يبدأ كل شيء. The fourth section card is the quotation card, whose h1 is the first half of the saying and whose list carries the whole of it. The takeaway card's grey line points at the introduction, and the closing card points at /book/ostep/intro/index/, which is the next page in the book. One label disagreement is recorded rather than fixed: the closing card's byline prints الفصل الثاني in words, while the destination page's own title prints الفصل 2 in figures, so check_spec raises a lead note against it. The card is kept as delivered, since a backfill describes what serves.",
+    "open_cards": "OPEN - measured this run: each card rendered from this spec and compared with the delivered frame at the end of its scene, at full size, over the whole frame above the shared progress bar. Per-card means: p01 1.06, p02 1.06, p03 1.06, p04 1.07, p05 1.06, p06 1.06, p07 1.05. One residual, not closed by hand: on p01 the lede's ستُبنى carries one damma in the spec, and the delivered card draws that mark alone while the render also sets a second mark beside it - 48 pixels in two slivers at x 1454-1505, y 768-808. The string holds no second mark, so this is a mark-positioning residual of the same kind as the preface's, and it is left for the single per-card pass. One layout note a later reader should not re-open: the English line above each Arabic title is right-aligned, ending on the same edge as the eyebrow, which is what the delivered cards do and what the plain theme does - this book does not take the left-margin English line that the kinney and mit decks use."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل الأول",
+      "eyebrow_en": "Chapter 1",
+      "title": "حوار: القطع الثلاث السهلة",
+      "title_en": "Dialogue: the three easy pieces",
+      "title_px": 88,
+      "byline": "الفصل الأول · حوار: القطع الثلاث السهلة",
+      "lede": "أول ما في الكتاب ليس فصلًا عن أنظمة التشغيل، بل حوار يعرّفك بالكتاب وباسمه وبالقطع الثلاث التي ستُبنى عليها كل ما بعده.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أفكار يقوم عليها الكتاب"
+        },
+        {
+          "value": "حوار",
+          "label": "لا محاضرة"
+        },
+        {
+          "value": "من هنا",
+          "label": "يبدأ كل شيء"
+        }
+      ],
+      "id": "ostep-dialogue-threeeasy-p01",
+      "narration": "يبدأ الكتاب بحوار لا بمحاضرة: الأستاذ يرحّب بالطالب ويعرّفه بالكتاب وباسمه، ويسأله إن كانت لديه أسئلة، فيبدأ الطالب بالسؤال الأول: لماذا هذا الاسم؟",
+      "reveal_at": 2.3,
+      "duration": 17.3
+    },
+    {
+      "template": "section",
+      "kicker": "الطالب يسأل، والأستاذ يشرح",
+      "kicker_en": "The student asks",
+      "title": "لماذا هذا الاسم؟",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "من محاضرات فاينمان في الفيزياء",
+        "ومن كتاب «القطع الست السهلة»",
+        "وهنا ثلاث قطع في أنظمة التشغيل",
+        "بنصف صعوبة الفيزياء تقريبًا"
+      ],
+      "title_en": "Why this name",
+      "id": "ostep-dialogue-threeeasy-p02",
+      "narration": "يسأل الطالب عن الاسم، فيشرح الأستاذ أنه مأخوذ من محاضرات فاينمان في الفيزياء ومن كتاب «القطع الست السهلة»، وأن هذا الكتاب يقدّم ثلاث قطع في أنظمة التشغيل، وهي بنصف صعوبة الفيزياء تقريبًا.",
+      "reveal_at": 2.4,
+      "duration": 20.1
+    },
+    {
+      "template": "section",
+      "kicker": "الأستاذ يعدّها، والطالب لا يفهم بعد",
+      "kicker_en": "The three pieces",
+      "title": "القطع الثلاث",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الافتراضية: كيف يبدو لكل برنامج معالج وذاكرة",
+        "التزامن: كيف تتشارك الخيوط الحالة نفسها",
+        "الاستمرارية: كيف تبقى البيانات بعد انقطاع الكهرباء"
+      ],
+      "title_en": "The three pieces",
+      "id": "ostep-dialogue-threeeasy-p03",
+      "narration": "يعدّ الأستاذ القطع الثلاث: الافتراضية، والتزامن، والاستمرارية. ويقول الطالب إنه لا يفهم شيئًا منها، فيجيبه الأستاذ أن هذا يعني أنه في الصفّ الصحيح.",
+      "reveal_at": 3.4,
+      "duration": 17.9
+    },
+    {
+      "template": "section",
+      "kicker": "الطالب يسأل عن الطريقة",
+      "kicker_en": "How to learn",
+      "title": "أفضل طريقة للتعلّم",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "احضر المحاضرة أولًا",
+        "واقرأ الملاحظات في نهاية كل أسبوع",
+        "ثم اقرأها مرة أخرى قبل الامتحان",
+        "وأنجز المشاريع التي تكتب فيها شيفرة"
+      ],
+      "title_en": "The best way to learn",
+      "id": "ostep-dialogue-threeeasy-p04",
+      "narration": "يسأل الطالب عن أفضل طريقة للتعلّم، فيجيب الأستاذ: احضر المحاضرة، واقرأ الملاحظات في نهاية كل أسبوع، ثم اقرأها مرة أخرى قبل الامتحان، وأنجز المشاريع، فكتابة شيفرة حقيقية لحلّ مشكلات حقيقية هي أفضل طريق.",
+      "reveal_at": 3.4,
+      "duration": 22.0
+    },
+    {
+      "template": "section",
+      "kicker": "الطالب يكمل الاقتباس",
+      "kicker_en": "The student finishes the quote",
+      "title": "أسمع فأنسى",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "يبدأ الأستاذ اقتباسًا عن التعلّم",
+        "فيسبقه الطالب: أسمع فأنسى، أرى فأتذكّر، أفعل فأفهم",
+        "ويعرف أن مصدره زيانزي لا كونفوشيوس"
+      ],
+      "title_en": "I hear and I forget",
+      "id": "ostep-dialogue-threeeasy-p05",
+      "narration": "يبدأ الأستاذ اقتباسًا عن التعلّم، فيسبقه الطالب: أسمع فأنسى، أرى فأتذكّر، أفعل فأفهم. والأستاذ مندهش، والطالب يضيف أن المصدر الحقيقي زيانزي لا كونفوشيوس.",
+      "reveal_at": 3.4,
+      "duration": 18.5
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الكتاب ثلاثة أفكار لا قائمة مواضيع",
+        "والتعلّم بالممارسة لا بالقراءة وحدها",
+        "والحوارات مواضع تفكير لا حشو"
+      ],
+      "note": "التالي: ما نظام التشغيل، وما الشيء الذي يجعل كل هذا ممكنًا.",
+      "id": "ostep-dialogue-threeeasy-p06",
+      "narration": "ثلاث قواعد تبقى: الكتاب ثلاثة أفكار لا قائمة مواضيع، والتعلّم بالممارسة لا بالقراءة وحدها، والحوارات مواضع تفكير لا حشو.",
+      "reveal_at": 2.2,
+      "duration": 15.6
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقدمة في أنظمة التشغيل",
+      "title_en": "Introduction to operating systems",
+      "title_px": 96,
+      "byline": "الفصل الثاني · مقدمة في أنظمة التشغيل",
+      "url": "/book/ostep/intro/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-dialogue-threeeasy-p07",
+      "narration": "بهذا ينتهي الحوار الأول.",
+      "reveal_at": "auto",
+      "duration": 17.11
+    }
+  ]
+}

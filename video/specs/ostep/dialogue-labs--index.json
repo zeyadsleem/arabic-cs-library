@@ -1,0 +1,174 @@
+{
+  "id": "ostep/dialogue-labs--index",
+  "book": "ostep",
+  "title": "حوار المعامل",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Dialogue: Labs (حوار: المعامل)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.89
+  },
+  "provenance": {
+    "page": "content/ostep/dialogue-labs--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/dialogue-labs--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos-2 (ostep--dialogue-labs--index.mp4, 3505366 bytes, 141.71 s): boundaries read off the file's own cuts, so the durations sum to its length. Seven cards: title, five section cards, closing.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. The title card's three figures fade in together at about 2.6 s, which is why the detector reported none for that card: absent at 2.5 s, partly set at 2.8 s, full by 3.1 s. The five section cards set their lists at 1.6, 2.7, 3.1, 4.2 and 2.7 s into their cards. The closing card stays auto.",
+    "observed_card_text": "The delivered cards print the kicker with its English line first and the Arabic gloss in parentheses after it, and the English title line right-aligned on the same edge as the eyebrow, which is this book's theme. The title card is the appendix opening: the kicker reads الملحق هـ, the h1 is حوار المعامل with the English line A dialogue on labs below the rule, the byline is البرمجة الفعلية لا القراءة, and the left-hand column carries نوعان labelled أنظمة أو نواة, XV6 labelled نواة تعليمية من MIT, and الأخير labelled حوار في الكتاب. Each section card's kicker names the exchange it covers rather than a section number, and the lists are the dialogue's own turns. There is no takeaway card here: the file goes from the last section card to the closing card, which points at /book/ostep/lab-tutorial/index/, the next page in the book. Two strings were read off the frames rather than assumed and are worth keeping: the title card's second figure prints xv6 in lower case, not XV6, and the fifth section card's third line reads يمزج between the two kinds, which is what the narration says too.",
+    "open_cards": "OPEN - measured this run: each card rendered from this spec and compared with the delivered frame at the end of its scene, at full size, over the whole frame above the shared progress bar. Per-card means: p01 1.06, p02 1.06, p03 1.06, p04 1.07, p05 1.09, p06 1.07, p07 1.04. No residual is left open on any card: every band of difference above the threshold closed once the two strings this pass had misread were corrected from the frame (the title card's xv6 in lower case and يمزج on p05). One layout note a later reader should not re-open: the English line above each Arabic title is right-aligned, ending on the same edge as the eyebrow, which is what the delivered cards do and what the plain theme does - this book does not take the left-margin English line that the kinney and mit decks use."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الملحق هـ",
+      "eyebrow_en": "Appendix E",
+      "title": "حوار المعامل",
+      "title_en": "A dialogue on labs",
+      "title_px": 88,
+      "byline": "البرمجة الفعلية لا القراءة",
+      "lede": "آخر حوار في الكتاب: أين تُتعلَّم المادة فعلًا، وما نوعا المشاريع التي يطلبها الصف، ولماذا يُنصح بالبدء بها مبكرًا.",
+      "stats": [
+        {
+          "value": "نوعان",
+          "label": "أنظمة أو نواة"
+        },
+        {
+          "value": "xv6",
+          "label": "نواة تعليمية من MIT"
+        },
+        {
+          "value": "الأخير",
+          "label": "حوار في الكتاب"
+        }
+      ],
+      "id": "ostep-dialogue-labs-p01",
+      "narration": "آخر حوار في الكتاب: أين تُتعلَّم المادة فعلًا، وما نوعا المشاريع التي يطلبها الصف، ولماذا يُنصح بالبدء بها مبكرًا.",
+      "reveal_at": 2.6,
+      "duration": 13.0
+    },
+    {
+      "template": "section",
+      "kicker": "الطالب يسأل، والأستاذ يأمل",
+      "kicker_en": "The student asks, the professor hopes",
+      "title": "الحوار الأخير",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطالب: هل هذا حوارنا الأخير؟",
+        "الأستاذ: آمل ذلك، فقد صرت مصدر إزعاج",
+        "الطالب: استمتعت بمحادثاتنا أيضًا",
+        "ثم ينتقل الأستاذ إلى المشاريع"
+      ],
+      "title_en": "The last dialogue",
+      "id": "ostep-dialogue-labs-p02",
+      "narration": "يسأل الطالب إن كان هذا آخر حوار، فيجيب الأستاذ أنه يأمل ذلك وأن الطالب صار مصدر إزعاج كبير، فيقول الطالب إنه استمتع بالمحادثات أيضًا، ثم ينتقل الأستاذ إلى المشاريع.",
+      "reveal_at": 1.6,
+      "duration": 19.8
+    },
+    {
+      "template": "section",
+      "kicker": "الأستاذ يشرح الغاية",
+      "kicker_en": "The professor explains the point",
+      "title": "لماذا المشاريع؟",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "برمجة فعلية بدل الكلام والقراءة",
+        "وهي الطريقة الحقيقية للتعلّم",
+        "ويفوّتها من يؤجّل هذا الجزء",
+        "فالأفضل النظر إليها مبكرًا"
+      ],
+      "title_en": "Why the projects",
+      "id": "ostep-dialogue-labs-p03",
+      "narration": "الغاية أن تُبرمج فعلًا بدل الكلام والقراءة المتواصلين، فهذه هي الطريقة الحقيقية للتعلّم، ومن يؤجّل هذا الجزء من الكتاب يفوّت شيئًا مهمًا، فالأفضل النظر إليه مبكرًا طوال الدورة.",
+      "reveal_at": 2.7,
+      "duration": 18.3
+    },
+    {
+      "template": "section",
+      "kicker": "الأستاذ يعدّ النوعين",
+      "kicker_en": "The professor counts the two kinds",
+      "title": "نوعان من المشاريع",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الأول: برمجة أنظمة على Linux بلغة C",
+        "والثاني: عمل داخل نواة حقيقية",
+        "xv6 نواة تعليمية صغيرة من MIT",
+        "وهي نقل ليونكس القديم إلى معمارية إنتل x86"
+      ],
+      "title_en": "Two kinds of projects",
+      "id": "ostep-dialogue-labs-p04",
+      "narration": "ثمة نوعان من المشاريع: الأول برمجة أنظمة على آلات تعمل بنظام Linux وفي بيئة لغة C، والثاني عمل داخل نواة حقيقية، هي xv6، نواة تعليمية صغيرة طوّرتها MIT، نقل لنسخة قديمة من يونكس إلى معمارية إنتل x86.",
+      "reveal_at": 3.1,
+      "duration": 28.4
+    },
+    {
+      "template": "section",
+      "kicker": "الطالب يسأل عن الصف",
+      "kicker_en": "The student asks about the class",
+      "title": "ماذا يفعل الصف؟",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "بعض الصفوف تكتفي ببرمجة الأنظمة",
+        "وبعضها يعمل كله على xv6",
+        "وبعضها يمزج بين الأمرين",
+        "والقرار متروك لأستاذ الصف"
+      ],
+      "title_en": "What the class does",
+      "id": "ostep-dialogue-labs-p05",
+      "narration": "يسأل الطالب عمّا يُفعل في فصل دراسي، فيوضّح الأستاذ أن المرونة كبيرة: بعض الصفوف تكتفي ببرمجة الأنظمة، وبعضها يعمل كله على xv6، وبعضها يمزج بينهما، والقرار متروك لأستاذ الصف بعينه.",
+      "reveal_at": 4.2,
+      "duration": 22.2
+    },
+    {
+      "template": "section",
+      "kicker": "الطالب يتنهّد، والأستاذ يرد",
+      "kicker_en": "The student sighs, the professor answers",
+      "title": "من يملك التحكّم؟",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطالب: الأساتذة يملكون كل التحكّم",
+        "الأستاذ: لا على الإطلاق",
+        "لكن ذلك القليل من أمتع جوانب المهنة",
+        "وقرار الواجبات ليس أمرًا يُستخف به"
+      ],
+      "title_en": "Who holds the control",
+      "id": "ostep-dialogue-labs-p06",
+      "narration": "يتنهّد الطالب قائلًا إن الأساتذة يملكون كل التحكّم، فيردّ الأستاذ بأن ذلك غير صحيح على الإطلاق، لكن هذا القليل من التحكّم من أمتع جوانب المهنة، فاختيار الواجبات أمر مهم لا يستخف به أستاذ.",
+      "reveal_at": 2.7,
+      "duration": 24.9
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دليل تمهيدي",
+      "title_en": "Laboratory: Tutorial",
+      "title_px": 96,
+      "byline": "المعمل: دليل تمهيدي",
+      "url": "/book/ostep/lab-tutorial/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-dialogue-labs-p07",
+      "narration": "بهذا يُغلق الحوار الأخير في الكتاب.",
+      "reveal_at": "auto",
+      "duration": 15.11
+    }
+  ]
+}
