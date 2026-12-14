@@ -1,0 +1,170 @@
+{
+  "id": "ostep/file-dialogue--index",
+  "book": "ostep",
+  "title": "Summary Dialogue on Persistence (حوار ختامي حول الاستمرارية)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 46 · Summary Dialogue on Persistence (حوار ختامي حول الاستمرارية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.029
+  },
+  "provenance": {
+    "page": "content/ostep/file-dialogue--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-46-p01",
+      "template": "title",
+      "eyebrow": "الفصل السادس والأربعون",
+      "eyebrow_en": "Chapter 46",
+      "title": "حوار ختامي",
+      "title_en": "A closing dialogue",
+      "title_px": 88,
+      "byline": "طالب وأستاذ يجمعان الخيوط",
+      "lede": "بعد ثمانية عشر فصلًا في الاستمرارية، يعود الطالب والأستاذ إلى السؤال الأول: ما الذي يجعل حفظ البيانات أصعب من حفظ ما في الذاكرة؟",
+      "stats": [
+        {
+          "value": "الأبد",
+          "label": "وقت طويل"
+        },
+        {
+          "value": "التعافي",
+          "label": "ما لم يخطر ببال"
+        },
+        {
+          "value": "الأفكار",
+          "label": "تبقى بعد التقنية"
+        }
+      ],
+      "narration": "بعد ثمانية عشر فصلًا في الاستمرارية، يعود الطالب والأستاذ إلى السؤال الأول: ما الذي يجعل حفظ البيانات أصعب من حفظ ما في الذاكرة؟",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-46-p02",
+      "template": "section",
+      "kicker": "أول ما تعلّمه الطالب",
+      "kicker_en": "The student's first lesson",
+      "title": "الأبد وقت طويل",
+      "title_en": "Forever is a long time",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الذاكرة تختفي بانقطاع الكهرباء",
+        "والملفات يجب أن تعيش",
+        "فالتحديث البسيط يصير مسألة",
+        "والتعافي يصير جزءًا من التصميم"
+      ],
+      "narration": "الذاكرة تختفي بانقطاع الكهرباء، أما ما في نظام الملفات فيجب أن يعيش طويلًا. ولهذا يصير أبسط تحديث لجهاز دائم مسألة معقّدة، ويصير التعافي جزءًا من التصميم لا ملحقًا به.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-46-p03",
+      "template": "section",
+      "kicker": "ما عدّه الطالب رائعًا",
+      "kicker_en": "What the student found remarkable",
+      "title": "ثلاث حصائل",
+      "title_en": "Three harvests",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "جدولة القرص تقلّل حركة الرأس",
+        "و RAID يشتري الموثوقية بالمساحة",
+        "والمجاميع الاختبارية تكشف التلف",
+        "والسجلّ يجعل التعافي قصيرًا"
+      ],
+      "narration": "حصائل الفصول أربع: جدولة القرص تقلّل حركة الرأس، وRAID يشتري الموثوقية بمساحة إضافية، والمجاميع الاختبارية تكشف التلف الصامت، والسجلّ يجعل التعافي قصيرًا لا يتوقف على حجم القرص.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-46-p04",
+      "template": "section",
+      "kicker": "ما أعجبه من الأنظمة",
+      "kicker_en": "Systems he admired",
+      "title": "أنظمة تعرف جهازها",
+      "title_en": "Systems that know their disk",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "FFS يرتّب الكتل على الأسطوانة",
+        "و LFS يكتب كل شيء سجلًا",
+        "وكلاهما بُني على فهم الجهاز",
+        "لا على تجاهله"
+      ],
+      "narration": "أنظمة مثل FFS وLFS بُنيت على فهم الجهاز نفسه: FFS يرتّب الكتل على الأسطوانة، وLFS يكتب كل شيء سجلًا متصلًا. ولم يكن نجاحهما من التجرّد من الجهاز، بل من معرفته حق المعرفة.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-46-p05",
+      "template": "section",
+      "kicker": "سؤال الطالب وجواب الأستاذ",
+      "kicker_en": "The student asks, the professor answers",
+      "title": "هل ما زال ينفع؟",
+      "title_en": "Does it still hold?",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الوميض غيّر الجهاز",
+        "لكن طبقة ترجمته سجلية",
+        "والمحلّية ما زالت تهمّ",
+        "فالأفكار تعيش أطول من الأجهزة"
+      ],
+      "narration": "يسأل الطالب: هل يبقى هذا كله مهمًا مع الوميض؟ والجواب نعم، فطبقات ترجمة الوميض نفسها ذات بنية سجلية، والمحلّية ما زالت تهمّ. فالأفكار تعيش أطول من الأجهزة التي وُلدت فيها.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-46-p06",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الدوام أصعب من الذاكرة",
+        "فالتعافي جزء من التصميم",
+        "والفهم للجهاز يبقى نافعًا"
+      ],
+      "note": "التالي: نخرج من الجهاز الواحد إلى الشبكة.",
+      "narration": "ثلاث قواعد تبقى: الدوام أصعب من الذاكرة لأن ما يُكتب يجب أن يعيش، والتعافي جزء من التصميم لا إصلاح بعده، وفهم الجهاز يبقى نافعًا حتى حين يتغيّر الجهاز نفسه.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-46-p07",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حوار حول التوزيع",
+      "title_en": "A dialogue on distribution",
+      "title_px": 96,
+      "byline": "الفصل السابع والأربعون · حوار حول الأنظمة الموزّعة",
+      "url": "/book/ostep/dialogue-distribution/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا تُغلق الاستمرارية على جهاز واحد. ويبدأ سؤال جديد: ماذا يحدث حين يصير العمل على أجهزة كثيرة تتخاطب عبر شبكة قد تفقد رسائلها؟",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}
