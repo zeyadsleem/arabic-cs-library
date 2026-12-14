@@ -2219,12 +2219,12 @@
     },
     "/book/ostep/cpu-sched-lottery/index/": {
       "label": "الفيديو التاسع · الجدولة: الحصة التناسبية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-sched-lottery--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--cpu-sched-lottery--index-v2.mp4",
       "poster": "/media/ostep/cpu-sched-lottery--index-poster.jpg",
       "captions": "/media/ostep/cpu-sched-lottery--index.ar.vtt",
       "duration": "2:50",
-      "bytes": 4706955,
-      "sha256": "23cf92d98282ea4fd2b37c9dada9d49b34bb42171308b12e6d6ea36b3254f5b5",
+      "bytes": 4701244,
+      "sha256": "4be920e984923dc59ed75eb11f0e0e5b8db288b613fa46383a7af6f2270b4808",
       "added": "2026-12-13"
     },
     "/book/ostep/cpu-sched-mlfq/index/": {
