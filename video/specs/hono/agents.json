@@ -1,7 +1,7 @@
 {
   "id": "hono/agents--index",
   "book": "hono",
-  "title": "Hono for Coding Agents (هونو لوكلاء البرمجة)",
+  "title": "Hono لوكلاء البرمجة",
   "head_left": "Hono Documentation (التوثيق الكامل)",
   "head_right": "Chapter by chapter · Hono for Coding Agents (فصلًا فصلًا · الوكلاء)",
   "voice": {
@@ -28,7 +28,7 @@
       "id": "hono-agents-p01",
       "eyebrow": "الوكلاء",
       "eyebrow_en": "Agents",
-      "title": "هونو لوكلاء البرمجة",
+      "title": "Hono لوكلاء البرمجة",
       "title_en": "Hono for Coding Agents",
       "title_px": 104,
       "byline": "إطار صغير تعرفه الآلة قبل أن تقرأه",
