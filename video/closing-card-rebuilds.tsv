@@ -7,4 +7,15 @@
 #
 # A row here needs the evidence that the card is old, not the wish that it were new: say
 # which delivered build was read and what it prints. Removing a row is what closes it.
+#
+# A card defect is not only an old build. A delivered card can be current and still be
+# wrong: four devops-roadmap cards print a destination their own narration does not say
+# (main, 14 Dec 19:18 - the card is the artefact, and the spec stays as it is because it
+# is the only record that the audio and the card disagree). The rows below carry that
+# kind too: the reason names the card's printed destination and the destination the voice
+# in the same clip names.
 # columns: spec path, scene id, reason - tab separated
+video/specs/devops-roadmap/growth--cloud.json	devops-roadmap-growth-cloud-p06	the delivered card prints Next / هندسة المنصّات / Platform Engineering and points at growth/platform, while the narration in the same clip says the reader returns to the FAQ (وبعد المسارات المتقدّمة، تعود إلى الأسئلة الشائعة) and the spec records general/faq. The card is the artefact: it prints a destination its own voice does not say. Frame read from the served mp4 at 5 s before the end.
+video/specs/devops-roadmap/growth--devsecops.json	devops-roadmap-growth-devsecops-p09	the delivered card prints Next / هندسة السحابة / Cloud Engineering and points at growth/cloud, while the narration in the same clip says the next track goes from running infrastructure to delivering it as a product, an internal platform the developers use every day (منصّة داخلية يستخدمها المطوّرون كل يوم), which is growth/platform and is what the spec records. The card is the artefact: it prints a destination its own voice does not say. Frame read from the served mp4 at 5 s before the end.
+video/specs/devops-roadmap/growth--platform.json	devops-roadmap-growth-platform-p06	the delivered card prints Closing / بهذا تنتهي المقاطع / End of the series and points at /book/devops-roadmap/, while the narration in the same clip promises a next track that learns to cost the cloud before it surprises you, FinOps (في المسار التالي نتعلّم أن نحسب كلفة السحابة), which is growth/cloud and is what the spec records. This one runs the other way from the other three: the card closes the series where the voice says there is a next page. The card is the artefact: it prints a destination its own voice does not say. Frame read from the served mp4 at 5 s before the end.
+video/specs/devops-roadmap/interview--common-questions.json	devops-roadmap-interview-common-questions-p08	the delivered card prints Next / DevSecOps, in Latin only with no Arabic, and points at growth/devsecops, while the narration in the same clip says the scenario questions come after the direct ones (وبعد الأسئلة المباشرة تأتي الأسئلة السيناريوية), which is interview/scenario-questions and is what the spec records. The card is the artefact: it prints a destination its own voice does not say. Frame read from the served mp4 at 5 s before the end.
