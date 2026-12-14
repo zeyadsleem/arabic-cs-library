@@ -1061,12 +1061,12 @@
     },
     "/book/hono/concepts/index/": {
       "label": "الفيديو الثاني · الفلسفة: لماذا وُجد هونو",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--index-v4.mp4",
       "poster": "/media/hono/concepts--index-poster.jpg",
       "captions": "/media/hono/concepts--index.ar.vtt",
       "duration": "2:30",
-      "bytes": 3740093,
-      "sha256": "7fd921c1bdd4f03b922e6b79810caf6041e854b940821c3becd49e1bd6f022c3",
+      "bytes": 3673553,
+      "sha256": "74a40c88243045b65f407cb1f7f4d0af10eb27cc3ad84d451e890c33f3f3669c",
       "added": "2026-12-12"
     },
     "/book/hono/getting-started/basic/": {
@@ -2681,12 +2681,12 @@
     },
     "/book/select-star-sql/frontmatter/index/": {
       "label": "مقدمة الكتاب · تعلّم SQL بالقراءة والتمرين",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--frontmatter--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--frontmatter--index-v3.mp4",
       "poster": "/media/select-star-sql/frontmatter--index-poster.jpg",
       "captions": "/media/select-star-sql/frontmatter--index.ar.vtt",
       "duration": "3:06",
-      "bytes": 4469149,
-      "sha256": "35ef750a06f09402c4e33029429bc4863d48320be0b15535f7722978ffcfb15f",
+      "bytes": 4496870,
+      "sha256": "4b430a4d27e6bd3cfe4ff1ae79e3db028dad041498f0a5ea8bcced66718e3766",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/hiatuses/index/": {
