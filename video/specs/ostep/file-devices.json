@@ -1,0 +1,190 @@
+{
+  "id": "ostep/file-devices--index",
+  "book": "ostep",
+  "title": "I/O Devices (أجهزة الإدخال والإخراج)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 36 · I/O Devices (أجهزة الإدخال والإخراج)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.634
+  },
+  "provenance": {
+    "page": "content/ostep/file-devices--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-36-p01",
+      "template": "title",
+      "eyebrow": "الفصل السادس والثلاثون",
+      "eyebrow_en": "Chapter 36",
+      "title": "أجهزة الإدخال والإخراج",
+      "title_en": "I/O devices",
+      "title_px": 88,
+      "byline": "كيف يكلّم النظامُ الجهاز",
+      "lede": "قبل الملفات والأقراص، لا بد من فهم الطرف الآخر: جهاز له سجلات وأوامر وحالة. هنا نرى البنية والبروتوكول والانقطاع وDMA والسائق، ثم سائق قرص حقيقي.",
+      "stats": [
+        {
+          "value": "سجلات",
+          "label": "ما يقرأه النظام"
+        },
+        {
+          "value": "انقطاع",
+          "label": "ما يبلغه بالانتهاء"
+        },
+        {
+          "value": "DMA",
+          "label": "ما يريح المعالج"
+        }
+      ],
+      "narration": "قبل أن نتكلم عن الملفات والأقراص، لا بد أن نفهم الطرف الآخر: جهاز له سجلات وأوامر وحالة. وهنا نرى البنية والبروتوكول والانقطاع و DMA وسائق الجهاز، ثم سائق قرص حقيقي.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-36-p02",
+      "template": "section",
+      "kicker": "القسم 36.1 · البنية",
+      "kicker_en": "Section 36.1 · Architecture",
+      "title": "لماذا هرمية",
+      "title_en": "Why a hierarchy",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "ناقل ذاكرة سريع للمعالج",
+        "وناقل عام للأجهزة السريعة",
+        "وناقل طرفي للبطيئة",
+        "والسبب الفيزياء والكلفة"
+      ],
+      "narration": "النظام مبني هرميًا: ناقل ذاكرة سريع للمعالج، وناقل عام للأجهزة السريعة، وناقل طرفي للأقراص والفئران. والسبب بسيط: الفيزياء والكلفة، فالناقل الأسرع أغلى وأقصر.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-36-p03",
+      "template": "section",
+      "kicker": "القسم 36.2 · جهاز نمطي",
+      "kicker_en": "Section 36.2 · A canonical device",
+      "title": "ثلاثة سجلات",
+      "title_en": "Three registers",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "سجل حالة يقرأه النظام",
+        "وسجل أمر يكتب فيه",
+        "وسجل بيانات يمرّ منه",
+        "وهذا كل ما تحتاجه"
+      ],
+      "narration": "الجهاز النمطي ثلاثة سجلات: سجل حالة يقرأ منه النظام، وسجل أمر يكتب فيه، وسجل بيانات تمرّ منه البيانات. وهذا كل ما تحتاجه لفهم أي جهاز تقريبًا قبل أن تدخل في تفاصيله.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-36-p04",
+      "template": "section",
+      "kicker": "القسم 36.3 · البروتوكول",
+      "kicker_en": "Section 36.3 · The protocol",
+      "title": "انتظر ثم اقرأ",
+      "title_en": "Poll and read",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "النظام ينتظر حتى يفرغ الجهاز",
+        "ثم يكتب الأمر والبيانات",
+        "ثم ينتظر الانتهاء",
+        "والانتظار هنا مكلف"
+      ],
+      "narration": "البروتوكول النمطي أن ينتظر النظام حتى يفرغ الجهاز، ثم يكتب الأمر والبيانات، ثم ينتظر انتهاء العمل. والانتظار هو المشكلة، لأن المعالج يقف عاطلًا وهو ينتظر جهازًا أبطأ منه بملايين المرات.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-36-p05",
+      "template": "section",
+      "kicker": "القسمان 36.4 و36.5",
+      "kicker_en": "Sections 36.4 and 36.5",
+      "title": "انقطاع و DMA",
+      "title_en": "Interrupts and DMA",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الانقطاع يريح المعالج من الانتظار",
+        "و DMA تنقل البيانات بدلًا عنه",
+        "فلا يلمس المعالج كل بايت",
+        "والجهاز يعمل وحده"
+      ],
+      "narration": "الانقطاع يعفي المعالج من الانتظار: ينام حتى يبلغه الجهاز أنه انتهى. و DMA تنقل البيانات نيابة عن المعالج، فلا يلمس كل بايت، ويعمل الجهاز وحده حتى ينتهي.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-36-p06",
+      "template": "section",
+      "kicker": "القسمان 36.6 و36.7",
+      "kicker_en": "Sections 36.6 and 36.7",
+      "title": "كيف نكلّمه",
+      "title_en": "How to talk to it",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أوامر صريحة عبر منافذ",
+        "أو خرائط ذاكرة للجهاز",
+        "والنظام يخفي الاثنين وراء سائق",
+        "فالتفاصيل لا تصل إلى الملفات"
+      ],
+      "narration": "يكلّم النظام الجهاز بأوامر صريحة عبر منافذ، أو بخرائط ذاكرة تجعل سجلاته تبدو كعناوين. والنظام يخفي الطريقتين وراء سائق جهاز، فتفاصيل الجهاز لا تصل إلى الملفات أبدًا.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-36-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الجهاز سجلات وأوامر وحالة",
+        "والانقطاع و DMA يريحان المعالج",
+        "والسائق يخفي التفاصيل"
+      ],
+      "note": "التالي: القرص الصلب نفسه، وكيف يقيس سرعته.",
+      "narration": "ثلاث قواعد تبقى: الجهاز سجلات وأوامر وحالة، والانقطاع و DMA يريحان المعالج من الانتظار والنقل، والسائق هو ما يخفي التفاصيل عن بقية النظام.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "id": "ostep-36-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "القرص الصلب",
+      "title_en": "Hard disk drives",
+      "title_px": 96,
+      "byline": "الفصل السابع والثلاثون · محرّكات الأقراص الصلبة",
+      "url": "/book/ostep/file-disks/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا صار عندنا جهاز نمطي وسائق يخفي تفاصيله. ومن هنا ننزل إلى الجهاز الذي يعني هذا القسم كله: القرص الصلب، وكيف يعمل وكيف نقيس زمنه.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}
