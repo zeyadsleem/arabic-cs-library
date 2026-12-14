@@ -11,7 +11,14 @@ classifies every card:
   REMOVED   a card in the table no longer exists in the tree
 
 Exit status 0 when nothing needs a human, 1 when drift is present.
-Usage: python3 check-licence-cards.py [--repo DIR] [--table PATH] [--out PATH]
+
+It reads the checkout it is given and never moves it. That is a correction: sync()
+used to fetch and reset the directory to FETCH_HEAD on every run, which threw away
+whatever was checked out there and, in a fresh clone, failed outright because a
+clone has no FETCH_HEAD - so the check could not run at all and a gate that cannot
+run is not a gate (main, 14 Dec). --sync asks for the fetch and reset by name.
+
+Usage: python3 check-licence-cards.py [--repo DIR] [--table PATH] [--out PATH] [--sync]
 """
 import csv, json, glob, os, subprocess, sys
 
@@ -32,16 +39,24 @@ if '--out' in sys.argv:
     OUT = sys.argv[sys.argv.index('--out') + 1]
 
 
-def sync():
+def sync(want_sync=False):
+    """The checkout to read, and the head it is at. Never moves it unless asked.
+
+    --sync is the only thing that fetches and resets, because resetting the
+    directory under a worker throws away whatever that worker had checked out.
+    Without it the head printed in the verdict is the head the caller is standing
+    on, which is what makes the number reproducible.
+    """
     if not os.path.isdir(os.path.join(REPO, '.git')):
         os.makedirs(os.path.dirname(REPO) or '.', exist_ok=True)
         subprocess.run(['git', 'clone', '--depth', '1', REMOTE, REPO], check=True,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    else:
+        want_sync = False
+    if want_sync:
         subprocess.run(['git', 'fetch', '--depth', '1', 'origin'], cwd=REPO, check=True,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    subprocess.run(['git', 'reset', '--hard', 'FETCH_HEAD'], cwd=REPO, check=True,
-                   stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        subprocess.run(['git', 'reset', '--hard', 'FETCH_HEAD'], cwd=REPO, check=True,
+                       stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     return subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=REPO,
                           capture_output=True, text=True).stdout.strip()
 
@@ -59,7 +74,7 @@ def live_cards():
 
 
 def main():
-    head = sync()
+    head = sync('--sync' in sys.argv)
     delivered = {}
     order = []
     with open(DELIVERED, encoding='utf-8') as fh:
