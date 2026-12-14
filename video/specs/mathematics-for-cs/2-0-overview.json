@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 5.871
  },
  "scenes": [
   {
@@ -91,9 +91,9 @@
    "eyebrow_en": "Next",
    "title": "براهين المبدأ",
    "title_en": "Well ordering proofs",
-   "byline": "القسم ٢.١",
-   "url": "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "byline": "القسم ٢٫١",
+   "url": "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
    "duration": 14,
    "narration": "وسنعرض قوته في هذا الفصل بأمثلة بسيطة، ثم نستعمله لاحقًا في إثبات أن عمليات كثيرة تنتهي. لنبدأ بأول برهان.",
    "id": "mcs-2-0-overview-p04",

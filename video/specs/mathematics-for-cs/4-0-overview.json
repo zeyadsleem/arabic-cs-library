@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 2.471
  },
  "scenes": [
   {
@@ -93,9 +93,9 @@
    "eyebrow_en": "Next",
    "title": "المجموعات",
    "title_en": "Sets",
-   "byline": "القسم ٤.١",
-   "url": "/book/mathematics-for-cs/ch04-math-data-types/sec-sets",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "byline": "القسم ٤٫١",
+   "url": "/book/mathematics-for-cs/ch04-math-data-types/sec-sets/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
    "duration": 14,
    "narration": "هذه المفردات كلها ستعود في الفصول التالية، ولا سيما في الفصل الثامن عن المجموعات اللانهائية. لنبدأ بالمجموعات.",
    "id": "mcs-4-0-overview-p04",

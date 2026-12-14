@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 2.496
  },
  "scenes": [
   {
@@ -93,9 +93,9 @@
    "eyebrow_en": "Next",
    "title": "مقولات من مقولات",
    "title_en": "Propositions from Propositions",
-   "byline": "القسم ٣.١",
-   "url": "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "byline": "القسم ٣٫١",
+   "url": "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
    "duration": 14,
    "narration": "لنبدأ بأول خطوة: كيف نبني مقولة من مقولات.",
    "id": "mcs-3-0-overview-p04",
