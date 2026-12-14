@@ -1,0 +1,25 @@
+{
+ "id": "use-the-index-luke/sql-anatomy-slow-indexes",
+ "book": "use-the-index-luke",
+ "title": "sql-anatomy-slow-indexes",
+ "provenance": {
+  "page": "content-src/use-the-index-luke/sql-anatomy-slow-indexes.md",
+  "reconstructed": "closing-card only",
+  "read_from": "use-the-index-luke--sql-anatomy-slow-indexes.mp4 at 144.6 s, the clip's last frame",
+  "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+ },
+ "scenes": [
+  {
+   "template": "closing",
+   "id": "utl-sql-anatomy-slow-indexes-card",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بند where",
+   "title_en": "",
+   "byline": "الفصل الثاني · بند where",
+   "url": "/book/use-the-index-luke/sql-where-clause/index/",
+   "note": "Use The Index, Luke — use-the-index-luke.com",
+   "narration": ""
+  }
+ ]
+}

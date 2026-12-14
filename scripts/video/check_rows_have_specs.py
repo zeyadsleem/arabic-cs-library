@@ -51,6 +51,9 @@ def pages_by_site():
     return pages
 
 
+CARD_ONLY = {}
+
+
 def spec_claims():
     claims = collections.defaultdict(list)
     for path in sorted(glob.glob(os.path.join(SPECS, "**", "*.json"), recursive=True)):
@@ -59,6 +62,8 @@ def spec_claims():
         except (OSError, ValueError):
             continue
         rel = os.path.relpath(path, REPO)
+        if (spec.get("provenance") or {}).get("reconstructed") == "closing-card only":
+            CARD_ONLY[rel] = True
         prov = ((spec.get("provenance") or {}).get("page") or "").strip()
         base = os.path.basename(prov)
         for suffix in (".md", ".xml", ".json"):
@@ -116,14 +121,21 @@ def main(argv=None):
     claims = spec_claims()
     rows = json.load(open(VIDEO_MAP, encoding="utf-8"))["videos"]
 
-    unclaimed, stray = [], []
+    unclaimed, stray, card_only = [], [], []
     for site in sorted(rows):
         if site not in pages:
             stray.append(site)
             continue
         book, chapter, slug = pages[site]
-        if not find(claims, book, chapter, slug):
+        hits = find(claims, book, chapter, slug)
+        readable = [h for h in hits if not CARD_ONLY.get(h)]
+        if not readable:
+            # A card-only spec does not cover a row: no gate can read it for narration,
+            # terminology or heads, so the row counts as having no spec and the report
+            # says how many of those are card-only rather than letting the number fall.
             unclaimed.append(site)
+            if hits:
+                card_only.append(site)
 
     if args.write_baseline:
         with open(BASELINE, "w", encoding="utf-8") as fh:
@@ -139,7 +151,9 @@ def main(argv=None):
     unclaimed_set = set(unclaimed)
 
     by_book = collections.Counter(s.split("/")[2] for s in unclaimed)
-    print("rows: %d | pages: %d | rows without a spec: %d" % (len(rows), len(pages), len(unclaimed)))
+    print("rows: %d | pages: %d | rows without a spec: %d (of which %d have a closing-card-only "
+          "spec, which no gate can read for narration)"
+          % (len(rows), len(pages), len(unclaimed), len(card_only)))
     for book, count in by_book.most_common():
         print("  %-28s %d" % (book, count))
 
