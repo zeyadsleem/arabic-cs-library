@@ -6,8 +6,8 @@
       "poster": "/media/500-lines/blockcode--index-poster.jpg",
       "captions": "/media/500-lines/blockcode--index.ar.vtt",
       "duration": "3:11",
-      "bytes": 4894244,
-      "sha256": "24efc42a8fd4cf5a6a1b63876d04be64d580e252db4f59c432822b4e9adb0b29",
+      "bytes": 4762001,
+      "sha256": "b8d0625a55fc64df399057e2ef7af45b809edf7f147407b9aca234ba2954d6d2",
       "added": "2026-12-12"
     },
     "/book/ahastack/astro/index/": {
@@ -246,9 +246,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--routing--index.mp4",
       "poster": "/media/backend-first-principles/routing--index-poster.jpg",
       "captions": "/media/backend-first-principles/routing--index.ar.vtt",
-      "duration": "2:47",
-      "bytes": 4232960,
-      "sha256": "432cf0a5d87631866c09e8b6b95a337442bf6c8b4bf2a30da4ab1a118a5b7f55",
+      "duration": "3:03",
+      "bytes": 4641976,
+      "sha256": "157a988710cc2ce33852e0daaa65d89cf43424c808bad08568572b48d21fff46",
       "added": "2026-12-12"
     },
     "/book/backend-first-principles/scaling-part-2/index/": {
@@ -729,8 +729,8 @@
       "poster": "/media/hello-algo/chapter_computational_complexity--performance_evaluation-poster.jpg",
       "captions": "/media/hello-algo/chapter_computational_complexity--performance_evaluation.ar.vtt",
       "duration": "3:09",
-      "bytes": 4590336,
-      "sha256": "44c04f1a43b143a551f1a50023edc1c8e40ea169745d8238a777eb604b0d3fbb",
+      "bytes": 4609165,
+      "sha256": "9f16ad269db762406bd6548a3927699cf34708190cd3571ae3d7a50d17b1b597",
       "added": "2026-12-12"
     },
     "/book/hello-algo/chapter_hello_algo/index/": {
@@ -758,9 +758,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/chapter_preface--about_the_book.mp4",
       "poster": "/media/hello-algo/chapter_preface--about_the_book-poster.jpg",
       "captions": "/media/hello-algo/chapter_preface--about_the_book.ar.vtt",
-      "duration": "3:09",
-      "bytes": 4517884,
-      "sha256": "af50a5759c51628340de9d15b27b13386baa8c7776e42ad782fa8c75f087e326",
+      "duration": "3:08",
+      "bytes": 4531129,
+      "sha256": "3d5524a3be96a8dd0753816a92fa2eca6fb6da18bc7518a94797a71d5733ae2c",
       "added": "2026-12-12"
     },
     "/book/hono/agents/index/": {
@@ -768,9 +768,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/hono--agents--index.mp4",
       "poster": "/media/hono/agents--index-poster.jpg",
       "captions": "/media/hono/agents--index.ar.vtt",
-      "duration": "2:37",
-      "bytes": 4335857,
-      "sha256": "053d315f3d7d7de6c527b89bdc4e30b7c8edc8fdb1321d257475c7a573ed7f9f",
+      "duration": "2:36",
+      "bytes": 4351761,
+      "sha256": "1db71c48d7af3f4954e2013cb24345caf6d11a31b46089828165af11aa0b7d84",
       "added": "2026-12-12"
     },
     "/book/hono/api/hono/": {
@@ -788,9 +788,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/hono--concepts--index.mp4",
       "poster": "/media/hono/concepts--index-poster.jpg",
       "captions": "/media/hono/concepts--index.ar.vtt",
-      "duration": "2:30",
-      "bytes": 3667534,
-      "sha256": "f14d6cf917ceb4f67e21d33c08c448631c028bd5611e8b560b7565599cce55da",
+      "duration": "2:29",
+      "bytes": 3719663,
+      "sha256": "ec6d2c6dc0f96efe064c650e0b5724e8f2efa5aa0c3217516fa4a5dda1b5d540",
       "added": "2026-12-12"
     },
     "/book/hono/getting-started/basic/": {
@@ -1098,9 +1098,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch05-induction--sec-strong-induction.mp4",
       "poster": "/media/mathematics-for-cs/ch05-induction--sec-strong-induction-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch05-induction--sec-strong-induction.ar.vtt",
-      "duration": "3:33",
-      "bytes": 5701626,
-      "sha256": "e6cc0e338abc3b19f525e052ff66968f1f2f543e9ecfddd7aade5312ad3fb2dc",
+      "duration": "3:32",
+      "bytes": 5744486,
+      "sha256": "bdfece35560120b8bfd3af206e9f78501a8ff699bdd4ca48626d5a79ed578289",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch06-state-machines/index/": {
@@ -1930,9 +1930,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--date--index.mp4",
       "poster": "/media/pgexercises/date--index-poster.jpg",
       "captions": "/media/pgexercises/date--index.ar.vtt",
-      "duration": "2:32",
-      "bytes": 4038274,
-      "sha256": "3e3b75b5c4df71abd4104375ef4b91464adecf205eea9d5a18842594ed43405f",
+      "duration": "2:42",
+      "bytes": 4356271,
+      "sha256": "03db45361fa13dfe7fccd0ca4f9beebae100223950a974bc13fd2be1c988fe5e",
       "added": "2026-12-12"
     },
     "/book/pgexercises/joins/index/": {
@@ -1951,8 +1951,8 @@
       "poster": "/media/pgexercises/recursive--index-poster.jpg",
       "captions": "/media/pgexercises/recursive--index.ar.vtt",
       "duration": "2:32",
-      "bytes": 4266509,
-      "sha256": "f2141a96cf6628320de1b4ae251529f9a41a5cfbaea56008210892981c3eed2d",
+      "bytes": 4267140,
+      "sha256": "2f8c8285d21e33869cfa123ccba95a4b34908c1dd2cc4c1e98a4f8c714269a48",
       "added": "2026-12-12"
     },
     "/book/pgexercises/updates/index/": {
