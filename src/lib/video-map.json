@@ -1894,6 +1894,16 @@
       "sha256": "ddc22aa32c1bcd92451203ec06bff055094cacbf0f9c048a4869ada9c7ad0113",
       "added": "2026-12-13"
     },
+    "/book/ostep/dist-nfs/index/": {
+      "label": "الفيديو التاسع والأربعون · نظام ملفات الشبكة (NFS)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dist-nfs--index.mp4",
+      "poster": "/media/ostep/dist-nfs--index-poster.jpg",
+      "captions": "/media/ostep/dist-nfs--index.ar.vtt",
+      "duration": "3:27",
+      "bytes": 5207177,
+      "sha256": "cde207371cb7db8c7d6358f6206f5fbc2f4a6ea68fbda116ae3cad0666a66aff",
+      "added": "2026-12-14"
+    },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/patterns-dev--vanilla--bundle-splitting.mp4",
@@ -2027,12 +2037,12 @@
     },
     "/book/select-star-sql/questions/index/": {
       "label": "الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ",
-      "src": "https://archive.org/download/arabic-cs-library-videos/questions--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--questions--index.mp4",
       "poster": "/media/select-star-sql/questions--index-poster.jpg",
       "captions": "/media/select-star-sql/questions--index.ar.vtt",
-      "duration": "3:02",
-      "bytes": 4679208,
-      "sha256": "728876dd0d4194f130fbe6ac50a7b1b9b7f14be9f9e78cf009c79b9be5364d1a",
+      "duration": "3:23",
+      "bytes": 5153722,
+      "sha256": "97d93b1b53f8d70bad1782ae78a6921af632d03e2000d958f50e94531949eccb",
       "added": "2026-12-12"
     },
     "/book/sicp/c1-building-abstractions-with-procedures/index/": {

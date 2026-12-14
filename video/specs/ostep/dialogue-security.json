@@ -1,0 +1,173 @@
+{
+  "id": "ostep/dialogue-security--index",
+  "book": "ostep",
+  "title": "A Dialogue on Security (حوار حول الأمن)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 52 · A Dialogue on Security (حوار حول الأمن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.484
+  },
+  "provenance": {
+    "page": "content/ostep/dialogue-security--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent",
+    "authored_notes": [
+      "every turn change names the speaker in the narration itself, so one voice carries both speakers"
+    ]
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-52-p01",
+      "template": "title",
+      "eyebrow": "الفصل الثاني والخمسون",
+      "eyebrow_en": "Chapter 52",
+      "title": "حوار: الأمن",
+      "title_en": "A dialogue on security",
+      "title_px": 88,
+      "byline": "بقلم بيتر رايير",
+      "lede": "الطالب يظن أن الكتاب انتهى، فيخبره الأستاذ أن الأمر يعتمد على من يكون، وأنه هو من النوع الذي يريد الكلام عن الأمن. ويبدأ التشبيه من خوخة.",
+      "stats": [
+        {
+          "value": "سرّية",
+          "label": "لا تُقرأ"
+        },
+        {
+          "value": "سلامة",
+          "label": "لا تُستبدل"
+        },
+        {
+          "value": "توفّر",
+          "label": "لا تُمنع"
+        }
+      ],
+      "narration": "يظن الطالب أن الكتاب انتهى، فيخبره الأستاذ أن الأمر يعتمد على من يكون، وأنه هو من النوع الذي يريد الكلام عن الأمن. ويبدأ التشبيه من خوخة، كما بدأ كل شيء.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-52-p02",
+      "template": "section",
+      "kicker": "الأستاذ يفتتح الحوار",
+      "kicker_en": "The professor opens",
+      "title": "لن نتوقف بعد",
+      "title_en": "Not done yet",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطالب يظن أن الركائز انتهت",
+        "والأستاذ يقول: يعتمد على من أكون",
+        "وبعض الأساتذة يريدون الأمن",
+        "ولحسن حظه السيئ هو منهم"
+      ],
+      "narration": "يقول الطالب إن الركائز الثلاث انتهت، فيجيبه الأستاذ أن هذا يعتمد على من يكون: بعض الأساتذة يريدون الحديث عن الأمن وبعضهم لا، ولحسن حظ الطالب السيئ هو من الأولين.",
+      "reveal_at": "auto",
+      "duration": 20
+    },
+    {
+      "id": "ostep-52-p03",
+      "template": "section",
+      "kicker": "تشبيه الأستاذ",
+      "kicker_en": "The professor's analogy",
+      "title": "خوختك وثلاث مخاوف",
+      "title_en": "Your peach, three fears",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "لا تريد أن تُسرق الخوخة",
+        "ولا أن تُستبدل بلفتة",
+        "ولا أن تُصفع يدك كلما مددتها",
+        "فالسرّية والسلامة والتوفّر"
+      ],
+      "narration": "يعرض الأستاذ ثلاث مخاوف على خوخة: أن تُسرق، وأن تُستبدل بلفتة، وأن تُصفع يدك كلما مددتها إليها. ويسمّي الطالب هذه الثلاثة سرّية وسلامة وتوفّرًا، ويشتكي من أن الخوخ عاد بعد أن ظنّ أنه انتهى.",
+      "reveal_at": "auto",
+      "duration": 23
+    },
+    {
+      "id": "ostep-52-p04",
+      "template": "section",
+      "kicker": "الأستاذ يعمّم",
+      "kicker_en": "The professor generalises",
+      "title": "ليس خوخة بل حاسوبك",
+      "title_en": "Not a peach, your computer",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "رسالة حبّ لا يجب أن تتسرّب",
+        "وحالة لعبة لا يجب أن تُصفَّر",
+        "ودخول لا يجب أن يُمنع ليلًا",
+        "وكل ذلك على كل موارد الحاسوب"
+      ],
+      "narration": "ثم يعمّم الأستاذ: الأمر نفسه على كل موارد حاسوبك. فأنت لا تريد أن تتسرّب رسالة الحب التي تكتبها، ولا أن يعيد أحد ضبط حالة لعبتك إلى البداية، ولا أن تُمنع من الدخول إلى حاسوبك في ليلة تسليم مشروعك.",
+      "reveal_at": "auto",
+      "duration": 22
+    },
+    {
+      "id": "ostep-52-p05",
+      "template": "section",
+      "kicker": "سؤال الطالب، وجواب الأستاذ",
+      "kicker_en": "The student asks, the professor answers",
+      "title": "أليس هذا كلام الموثوقية؟",
+      "title_en": "Isn't this reliability?",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الموثوقية تحتمل الحادث وسوء التخطيط",
+        "والأمن يضيف خصمًا حقيقيًا",
+        "ذكيًا ومثابرًا وماكرًا",
+        "يريد أن تجري الأمور ضدّك"
+      ],
+      "narration": "يسأل الطالب: أليس هذا شبيهًا بالموثوقية؟ فيجيب الأستاذ: نعم ولا. فالموثوقية تعالج ما يحدث بالصدفة أو بسوء التخطيط، أما الأمن فيضيف خصمًا حقيقيًا، ذكيًا وماكرًا ومثابرًا، يريد أن تجري الأمور ضدّك.",
+      "reveal_at": "auto",
+      "duration": 22
+    },
+    {
+      "id": "ostep-52-p06",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الأمن ثلاثة: سرّية وسلامة وتوفّر",
+        "وخصمه إنسان لا حادث",
+        "فالحماية تجري رغم محاولته"
+      ],
+      "note": "التالي: الأمن بابًا كاملًا، من أوله.",
+      "narration": "ثلاث قواعد تبقى: الأمن ثلاثة أهداف هي السرّية والسلامة والتوفّر، وخصمه إنسان لا حادث عارض، فالحماية تجري رغم من يحاول أن يجعلها تفشل.",
+      "reveal_at": "auto",
+      "duration": 19
+    },
+    {
+      "id": "ostep-52-p07",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقدمة في الأمن",
+      "title_en": "Introduction to security",
+      "title_px": 96,
+      "byline": "الفصل الثالث والخمسون · مقدمة في الأمن",
+      "url": "/book/ostep/security-intro/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا يُفتح باب الأمن على خصم حقيقي. ويبدأ الفصل التالي من أوله: ما الأصول التي نحميها، ومن الذي نهتم بأمره، وكيف نفكّر في الخصم قبل أن نفكّر في الحل.",
+      "reveal_at": "auto",
+      "duration": 18
+    }
+  ]
+}
