@@ -1053,6 +1053,29 @@ def load_licences(path=None):
         return {row.get("book_slug", ""): row for row in csv.DictReader(fh, delimiter="\t")}
 
 
+LICENCE_WORDS = ("cc ", "cc-by", "by-nc", "by-sa", "by-nd", "mit", "gpl", "apache",
+                "mpl", "bsd", "isc", "unlicense", "licen", "copyright", "\u00a9", "public domain")
+
+
+def _strip_licence_parens(text):
+    """Drop trailing bracketed groups that read as a licence, and only those.
+
+    A card's credit can itself end in brackets that are part of the title, as in
+    "The Little Schemer (Second Edition)"; stripping every trailing group would
+    eat it. So a group is removed only when it names a licence or a copyright.
+    """
+    text = text.rstrip()
+    while text.endswith(")"):
+        stripped = _strip_trailing_paren(text)
+        if stripped == text:
+            break
+        group = text[len(stripped):].strip().lower()
+        if not any(word in group for word in LICENCE_WORDS):
+            break
+        text = stripped.rstrip()
+    return text
+
+
 def _strip_trailing_paren(text):
     """Drop a trailing bracketed group, including one with brackets inside it.
 
@@ -1082,14 +1105,16 @@ def card_note(book, note, licences):
     whose field is descriptive.
     """
     credit = (note or "").strip()
-    while True:
-        stripped = _strip_trailing_paren(credit)
-        if stripped == credit:
-            break
-        credit = stripped
     row = (licences or {}).get(book) or {}
     marker = (row.get("marker_required") or "").strip()
-    if not marker or marker.lower() in ("none stated", "unverified"):
+    granted = bool(marker) and marker.lower() not in ("none stated", "unverified")
+    # A note that already carries the table's own marker passes through untouched.
+    # The spec-side pass now writes marker_required into the closing notes, so
+    # appending it again would print it twice on every one of those cards.
+    if granted and marker in credit:
+        return credit
+    credit = _strip_licence_parens(credit)
+    if not granted:
         return credit
     return f"{credit} {marker}"
 

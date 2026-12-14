@@ -42,6 +42,18 @@ class CardNote(unittest.TestCase):
         self.assertEqual(qc.card_note("cc", "A Book — Someone", self.licences),
                          "A Book — Someone (CC BY-NC-ND 4.0)")
 
+    def test_a_note_that_already_carries_the_marker_is_not_doubled(self):
+        self.assertEqual(qc.card_note("cc", "A Book — Someone (CC BY-NC-ND 4.0)", self.licences),
+                         "A Book — Someone (CC BY-NC-ND 4.0)")
+
+    def test_a_bracketed_part_of_the_credit_survives(self):
+        self.assertEqual(qc.card_note("plain", "The Little Schemer (Second Edition)", self.licences),
+                         "The Little Schemer (Second Edition)")
+
+    def test_a_licence_bracket_that_is_not_the_tables_is_replaced(self):
+        self.assertEqual(qc.card_note("cc", "A Book — Someone (CC BY)", self.licences),
+                         "A Book — Someone (CC BY-NC-ND 4.0)")
+
     def test_a_book_missing_from_the_table_keeps_only_its_credit(self):
         self.assertEqual(qc.card_note("absent", "A Book — Someone (CC BY)", self.licences),
                          "A Book — Someone")
