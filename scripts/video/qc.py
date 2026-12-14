@@ -344,6 +344,24 @@ def printed_arabic_half(title):
     return (arabic or "").strip()
 
 
+_LABEL_CHROME = re.compile(r"^(?:الفيديو|الفصل|الجزء)\b")
+
+
+def label_name(label):
+    """A video label without its ordinal chrome: "الفيديو الرابع · المجموعات" -> "المجموعات".
+
+    A label is chrome plus name, and the chrome is what the byline carries. A closing
+    card's title is a headline, so it prints the name and never the ordinal - main ruled
+    on 14 Dec that forcing a title to be label-form would flatten the cards into the
+    bylines. The chrome can run to more than one segment: mathematics-for-cs labels read
+    "الفصل الأول · الجزء الثاني · المقولات", where both leading segments are chrome.
+    """
+    parts = [p.strip() for p in " ".join((label or "").split()).split("·")]
+    while len(parts) > 1 and _LABEL_CHROME.match(parts[0]):
+        parts.pop(0)
+    return " · ".join(p for p in parts if p).strip()
+
+
 _ARABIC_ANYWHERE = re.compile("[\u0621-\u064a]")
 
 
@@ -368,30 +386,51 @@ def arabic_name_in_half(half):
     return name if name and name != text else ""
 
 
-def _closing_distinct_case(card_title, card_title_en, page_title):
-    """Whether one card passes, from its own two lines and its page's printed title.
+def _closing_distinct_case(card_title, card_title_en, page_title, label=None):
+    """Whether one card passes, from its two lines and its destination's own name.
 
-    The rule, ruled by main on 14 Dec: a closing card's Arabic line is the
-    destination page's own printed Arabic half, verbatim, and it must differ from
-    the card's Latin line. A destination whose printed title carries no Arabic
-    letter has no half to print, so the card's Arabic line is that printed title
-    verbatim - which is the one case where the two lines may match.
+    The chain main ruled on 14 Dec: the page prints its own name, the row's label
+    carries that name verbatim, and a closing card prints the label verbatim. So where
+    the destination has a video and therefore a label, the label is what the card is
+    judged against - it is what a reader carries from the card to the page. The page's
+    own printed Arabic is the fallback for a destination with no video yet, which is
+    most of the library, and there the card carries the page's printed Arabic whole or
+    as the Arabic name inside its bracket.
+
+    A destination that prints no Arabic at all has no name to carry, so the card prints
+    that name in both lines, which is the one case where the two lines may match.
     """
     latin, arabic = (card_title_en or "").strip(), (card_title or "").strip()
     if not latin or not arabic:
         return True, ""
     printed = (page_title or "").strip()
     half = printed_arabic_half(printed)
+    label = (label or "").strip()
+
+    # A name that carries a code identifier in backticks names the same page as one
+    # that does not: the backticks are markup, not part of the name.
+    def _k(t):
+        return _closing_line_key(str(t or "").replace("`", ""))
+
+    if label:
+        label = label_name(label)
+        if _k(arabic) != _k(label):
+            return False, (
+                f"prints {arabic!r} where the destination's video label is {label!r}; the "
+                f"Arabic line carries the label verbatim, because the label is what a reader "
+                f"carries from the card to the page")
+        if _k(latin) == _k(arabic) and _has_arabic(label):
+            return False, (
+                f"prints the same text in both lines ({arabic!r}) and this destination's label "
+                f"has Arabic to print")
+        return True, ""
+
     if not half:
-        if _closing_line_key(arabic) != _closing_line_key(printed):
+        if _k(arabic) != _k(printed):
             return False, (
                 f"prints {arabic!r} where the destination page prints {printed!r} and carries "
                 f"no Arabic of its own, so the Arabic line is invented")
         return True, ""
-    # A printed half that carries a code identifier in backticks names the same
-    # page as one that does not: the backticks are markup, not part of the name.
-    def _k(t):
-        return _closing_line_key(str(t or "").replace("`", ""))
 
     accepted = [half]
     name = arabic_name_in_half(half)
@@ -417,22 +456,27 @@ def _closing_distinct_case(card_title, card_title_en, page_title):
 # four come back right: a rule that lives only in a note is enforced nowhere, and
 # this one has cost four round trips in a day.
 _CLOSING_DISTINCT_FIXTURES = [
-    ("DevOps - متقدّم", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", True,
-     "the printed half, verbatim"),
+    # a label exists: the label is the authority
+    ("DevOps - متقدّم", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", "DevOps - متقدّم", True,
+     "the destination's video label, verbatim"),
+    ("DevOps - متقدّم", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", "DevOps", False,
+     "a label exists and the card prints the page's name instead"),
+    # no label: the page's printed Arabic is the fallback
+    ("DevOps - متقدّم", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", None, True,
+     "no label, so the page's printed half is the fallback"),
+    ("DevOps", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", None, False,
+     "no label, and the Arabic line merely repeats the Latin"),
     ("محرّر الشيفرة", "Visual Studio Code",
-     "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", True,
-     "the Arabic NAME inside the bracket, Latin run dropped"),
-    ("Visual Studio Code: محرّر الشيفرة", "Visual Studio Code",
-     "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", True,
-     "the whole bracket, Latin run included"),
+     "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", None, True,
+     "no label, the Arabic NAME inside the bracket"),
     ("محرّر", "Visual Studio Code",
-     "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", False,
-     "a shortening of the name still fails"),
-    ("DevOps", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", False,
-     "Arabic line merely repeats the Latin"),
-    ("التشغيل الآلي", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", False,
-     "Arabic line invented"),
-    ("API", "API", "API", True, "a destination that prints no Arabic at all"),
+     "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", None, False,
+     "no label, a shortening of the name still fails"),
+    ("من السؤال إلى البيانات", "From the question to the data", "", "الفيديو الرابع · من السؤال إلى البيانات", True,
+     "a label's ordinal is chrome and the title prints the name"),
+    ("API", "API", "API", None, True, "no label, a destination that prints no Arabic at all"),
+    ("التشغيل الآلي", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", None, False,
+     "no label, Arabic line invented"),
 ]
 
 
@@ -445,8 +489,8 @@ def _closing_distinct_self_test():
     announce = not _SELF_TEST_ANNOUNCED
     _SELF_TEST_ANNOUNCED.append(True)
     bad = []
-    for card, latin, page, want, what in _CLOSING_DISTINCT_FIXTURES:
-        got, why = _closing_distinct_case(card, latin, page)
+    for card, latin, page, label, want, what in _CLOSING_DISTINCT_FIXTURES:
+        got, why = _closing_distinct_case(card, latin, page, label)
         verdict = "pass" if want else "fail"
         if got != want:
             bad.append(f"{what}: wanted {verdict}, got {'pass' if got else 'fail'}")
@@ -495,7 +539,7 @@ def load_closing_known(path=CLOSING_KNOWN_FAILURES):
     return known, bad
 
 
-def gate_closing_distinct(spec, page_titles=None, known=None, spec_path=None):
+def gate_closing_distinct(spec, page_titles=None, known=None, spec_path=None, labels=None):
     """A closing card's Arabic line must be its destination's printed Arabic half.
 
     A closing card carries the next page's name twice: the Latin line keeps the
@@ -536,7 +580,9 @@ def gate_closing_distinct(spec, page_titles=None, known=None, spec_path=None):
                 f"prints the same text in both lines ({arabic!r}) and its destination page's "
                 f"title is not on disk to judge it by" if same else "")
         else:
-            ok, why = _closing_distinct_case(scene.get("title"), scene.get("title_en"), page_title)
+            ok, why = _closing_distinct_case(
+                scene.get("title"), scene.get("title_en"), page_title,
+                labels.get(key) if (labels is not None and key) else None)
         card_key = (spec_path, scene.get("id", "?"))
         if not ok:
             if known is not None and card_key in known:

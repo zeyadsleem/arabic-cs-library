@@ -590,7 +590,7 @@ def main(argv=None):
             problems[path] = [f"cannot read the spec: {exc}"]
             continue
         found = (list(qc.gate_text(spec)) + qc.gate_closing_bilingual(spec)
-                 + qc.gate_closing_distinct(spec, titles, known_failures, path)
+                 + qc.gate_closing_distinct(spec, titles, known_failures, path, PageLabels())
                  + check_links(spec, index))
         if args.closings:
             found += qc.gate_closing_chapter(spec, titles)
