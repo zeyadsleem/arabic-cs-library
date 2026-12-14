@@ -1,0 +1,191 @@
+{
+  "id": "ostep/file-ffs--index",
+  "book": "ostep",
+  "title": "Locality and The Fast File System (المحلّية ونظام الملفات السريع)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 41 · Locality and The Fast File System (المحلّية ونظام الملفات السريع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.702
+  },
+  "provenance": {
+    "page": "content/ostep/file-ffs--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--file-ffs--index.mp4, 138.350 s): scene boundaries read off the file's own cuts, so the durations sum to its length"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-41-p01",
+      "template": "title",
+      "eyebrow": "الفصل الحادي والأربعون",
+      "eyebrow_en": "Chapter 41",
+      "title": "المحلّية",
+      "title_en": "Locality",
+      "title_px": 88,
+      "byline": "لماذا صار النظام السريع أسرع",
+      "lede": "نظام الملفات القديم كان بسيطًا لكنه بطيء، لأنه يباعد بين ما يُقرأ معًا. الحل لم يكن عتادًا جديدًا بل وعيًا بالقرص: ضع الأشياء المتقاربة زمانًا متقاربة مكانًا.",
+      "stats": [
+        {
+          "value": "مجموعة",
+          "label": "أسطوانة كوحدة"
+        },
+        {
+          "value": "قرب",
+          "label": "ما يُقرأ معًا"
+        },
+        {
+          "value": "قياس",
+          "label": "قبل الحكم"
+        }
+      ],
+      "narration": "نظام الملفات القديم كان بسيطًا لكنه بطيء، لأنه يباعد بين ما يُقرأ معًا. والحل لم يكن عتادًا جديدًا بل وعيًا بالقرص: ضع الأشياء التي تُقرأ معًا في مكان قريب، فتصير الحركة أقل والزمن أقصر.",
+      "reveal_at": "auto",
+      "duration": 20.1
+    },
+    {
+      "id": "ostep-41-p02",
+      "template": "section",
+      "kicker": "القسم 41.1 · المشكلة",
+      "kicker_en": "Section 41.1 · The problem",
+      "title": "أداء رديء",
+      "title_en": "Poor performance",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الكتلة الفائقة ثم العقد ثم البيانات",
+        "كل منطقة في طرف",
+        "فالقراءة تتنقل بين أطراف القرص",
+        "والبحث يبتلع الزمن"
+      ],
+      "narration": "في النظام القديم كانت الكتلة الفائقة في طرف، والعقد في طرف، والبيانات في طرف ثالث. فكل قراءة تتنقل بين أطراف القرص، وزمن البحث يبتلع ما توفره البساطة.",
+      "reveal_at": "auto",
+      "duration": 15.8
+    },
+    {
+      "id": "ostep-41-p03",
+      "template": "section",
+      "kicker": "القسم 41.3 · المجموعة",
+      "kicker_en": "Section 41.3 · Cylinder groups",
+      "title": "مجموعة الأسطوانة",
+      "title_en": "The cylinder group",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "القرص يقسّم مجموعات",
+        "وفي كل مجموعة عقد وبيانات",
+        "فتسكن الأشياء المتقاربة معًا",
+        "ويقلّ التنقل"
+      ],
+      "narration": "يقسّم نظام الملفات السريع القرص مجموعات أسطوانة، وفي كل مجموعة عقد وبيانات معًا. فتسكن الأشياء التي تُقرأ معًا في مكان واحد، ويقلّ تنقل الرأس بين أطراف القرص.",
+      "reveal_at": "auto",
+      "duration": 17.2
+    },
+    {
+      "id": "ostep-41-p04",
+      "template": "section",
+      "kicker": "القسم 41.4 · السياسات",
+      "kicker_en": "Section 41.4 · Policies",
+      "title": "أين نضع الملف",
+      "title_en": "Where to put a file",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الدليل في مجموعة جديدة",
+        "والملف في مجموعة أبيه",
+        "وكتل البيانات قريبة منه",
+        "والسياسة هي الفرق كله"
+      ],
+      "narration": "السياسة أن يوضع الدليل في مجموعة جديدة، والملف في المجموعة نفسها التي فيها أبوه، وكتل البيانات قريبة من عقدته. والبنية وحدها لا تنفع، فالسياسة هي الفرق كله.",
+      "reveal_at": "auto",
+      "duration": 16.0
+    },
+    {
+      "id": "ostep-41-p05",
+      "template": "section",
+      "kicker": "القسم 41.5 · القياس",
+      "kicker_en": "Section 41.5 · Measuring",
+      "title": "نقيس أولًا",
+      "title_en": "Measure first",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "لا تحكم بالإحساس",
+        "بل بتتبّع المسارات",
+        "فترى نسبة القفزات بين المجموعات",
+        "والرقم يوجّه التصميم"
+      ],
+      "narration": "لا يُحكم على المحلّية بالإحساس بل بتتبّع المسارات وعدّ القفزات بين المجموعات. والرقم هو ما يوجّه التصميم، وهذا ما فعله مؤلفو النظام قبل أن يقترحوا تغييرًا.",
+      "reveal_at": "auto",
+      "duration": 15.8
+    },
+    {
+      "id": "ostep-41-p06",
+      "template": "section",
+      "kicker": "القسم 41.6 · الاستثناء",
+      "kicker_en": "Section 41.6 · The exception",
+      "title": "الملفات الكبيرة",
+      "title_en": "Large files",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الملف الكبير يملأ مجموعة",
+        "فيُقسّم على مجموعات متباعدة",
+        "بخطوات أكبر من كتلة",
+        "فتقلّ القفزات مع الحجم"
+      ],
+      "narration": "الملف الكبير يملأ مجموعة كاملة بسرعة، فيُقسّم على مجموعات متباعدة بخطوات أكبر من كتلة. فتقلّ القفزات مع كبر الملف، وهذا هو الاستثناء الوحيد على قاعدة القرب.",
+      "reveal_at": "auto",
+      "duration": 16.2
+    },
+    {
+      "id": "ostep-41-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الوعي بالقرص يغيّر التصميم",
+        "والمحلّية تُقاس لا تُفترض",
+        "والاستثناء للملفات الكبيرة"
+      ],
+      "note": "التالي: كيف يبقى نظام الملفات سليمًا بعد انقطاع الكهرباء.",
+      "narration": "ثلاث قواعد تبقى: الوعي بخصائص القرص يغيّر التصميم، والمحلّية تُقاس لا تُفترض، والاستثناء للملفات الكبيرة له منطقه. ومن هنا ينتقل الكتاب إلى سؤال الاتساق بعد الانهيار.",
+      "reveal_at": "auto",
+      "duration": 19.1
+    },
+    {
+      "id": "ostep-41-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بعد الانهيار",
+      "title_en": "After a crash",
+      "title_px": 96,
+      "byline": "الفصل الثاني والأربعون · الاتساق بعد الانهيار: FSCK والسجلّات",
+      "url": "/book/ostep/file-journaling/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا صار نظام الملفات أسرع لأنه يعرف شكل القرص الذي يسكنه. والسؤال التالي أصعب: ماذا يحدث إن انقطعت الكهرباء في منتصف الكتابة، وكيف يبقى النظام سليمًا بعدها؟",
+      "reveal_at": "auto",
+      "duration": 18.15
+    }
+  ]
+}
