@@ -1,0 +1,246 @@
+{
+  "id": "kinney/full-stack-typescript--index",
+  "book": "kinney",
+  "title": "Full Stack TypeScript (TypeScript للويب الكامل)",
+  "head_left": "Lecture 6 of 16 (المحاضرة 6 من 16)",
+  "head_right": "Full Stack TypeScript (TypeScript للويب الكامل)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "Full Stack TypeScript (TypeScript للويب الكامل)",
+      "title": "أنواع آمنة من الواجهة إلى الخادم",
+      "title_en": "Types that hold from the client to the server",
+      "title_px": 96,
+      "byline": "Steve Kinney · الدورة السادسة في هذا الكتاب",
+      "lede": "لماذا لا تكفي أنواع TypeScript وحدها حين تصل بيانات المستخدم الحقيقية.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "مكتبات في المسار"
+        },
+        {
+          "value": "1",
+          "label": "مواصفة توثيق"
+        },
+        {
+          "value": "1",
+          "label": "طبقة قاعدة بيانات"
+        }
+      ],
+      "id": "kinney-fst-p01",
+      "reveal_at": "auto",
+      "narration": "هذه دورة TypeScript للويب الكامل. محورها سؤال واحد. كيف تحفظ الأنواع أمانها من الواجهة إلى الخادم.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "ما بعد وقت الترجمة",
+      "title_en": "Beyond compile time",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 23,
+      "items": [
+        "الأنواع تحمي وقت الترجمة",
+        "المدخلات الحقيقية تصل في التشغيل",
+        "وهناك يبدأ الألم"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-fst-p02",
+      "reveal_at": 2.6,
+      "narration": "في تطبيقات TypeScript الحديثة، التحقق من البيانات ليس رفاهية. الأنواع تحمي وقت الترجمة. أما المدخلات الحقيقية فتصل في وقت التشغيل. وهناك يبدأ الألم. والسؤال كله: من يضمن أن الشكل الذي وعدت به هو ما يصل فعلًا.",
+      "duration": 19.4
+    },
+    {
+      "template": "section",
+      "kicker": "الحارس",
+      "kicker_en": "The runtime guard",
+      "title": "Zod يحرس التشغيل",
+      "title_en": "Zod guards the runtime",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 23,
+      "items": [
+        "ليس أداة تحقّق فقط",
+        "حارس كامل لوقت التشغيل",
+        "يمنع المدخلات المهملة"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-fst-p03",
+      "reveal_at": 2.4,
+      "narration": "هنا يأتي Zod. ليس أداة تحقّق فقط. بل حارس كامل لوقت التشغيل. يمنع أن تدخل بيانات المستخدم المهملة إلى شيفرتك.",
+      "duration": 13.2
+    },
+    {
+      "template": "section",
+      "kicker": "النماذج",
+      "kicker_en": "The forms",
+      "title": "مخطط واحد، وجهان",
+      "title_en": "One schema, two sides",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 23,
+      "items": [
+        "مخططات مُنمّطة للنماذج",
+        "تحقّق على العميل",
+        "ثم فحص نهائي على الخادم"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-fst-p04",
+      "reveal_at": "auto",
+      "narration": "بإقران Zod مع React Hook Form، تتحقّق المخططات المُنمّطة في العميل، ثم ينتقل الفحص للخادم ويُعاد قبل الكتابة.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "kicker": "الخادم",
+      "kicker_en": "The server",
+      "title": "Express آمن الأنواع",
+      "title_en": "A type-safe Express",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 23,
+      "items": [
+        "تواقيع عامة تُنمّط الطلب",
+        "استجابات API متسقة",
+        "وسيط أخطاء واحد"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "code": "Request<Params, ResBody, ReqBody, ReqQuery>",
+      "code_caption": "TypeScript و Express، من البداية إلى النهاية",
+      "id": "kinney-fst-p05",
+      "reveal_at": 4.8,
+      "narration": "على الخادم، يُعجن Express ليصير آمن الأنواع. عبر تواقيع عامة تُنمّط الطلب. وربط Zod للتحقق في وقت التشغيل. مع استجابات متسقة، ووسيط أخطاء واحد. وتبقى ملفات تعريف الارتباط تحت السيطرة.",
+      "duration": 19.7
+    },
+    {
+      "template": "section",
+      "kicker": "التوثيق",
+      "kicker_en": "The documentation",
+      "title": "توثيق من الشيفرة",
+      "title_en": "Docs generated from code",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 23,
+      "items": [
+        "OpenAPI من شيفرة TypeScript",
+        "التوثيق يبقى متزامنًا",
+        "خطوة آلية لا مرهقة يدوية"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-fst-p06",
+      "reveal_at": 3.2,
+      "narration": "ثم تأتي الخطوة التي يكرهها الجميع: التوثيق. هنا يُولَّد OpenAPI من شيفرة TypeScript، فيبقى متزامنًا مع التحقق.",
+      "duration": 12.0
+    },
+    {
+      "template": "section",
+      "kicker": "النداءات",
+      "kicker_en": "The calls",
+      "title": "tRPC بلا تعريفات منفصلة",
+      "title_en": "tRPC without separate definitions",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 23,
+      "items": [
+        "استدعاءات مفحوصة الأنواع",
+        "بلا تعريفات REST منفصلة",
+        "tRPC في الواجهة والخادم"
+      ],
+      "extra_css": ".title-en{text-align:left!important}\n.zone h1{text-align:right!important;direction:rtl!important}",
+      "id": "kinney-fst-p07",
+      "reveal_at": 6.7,
+      "narration": "وإن أردت التعمق في نقاط النهاية، فـ tRPC يلغي التعريفات المنفصلة. تستدعي الإجراءات من واجهتك مباشرة. وكل استدعاء مفحوص الأنواع.",
+      "duration": 13.6
+    },
+    {
+      "template": "section",
+      "kicker": "الاختبار",
+      "kicker_en": "The tests",
+      "title": "كل طبقة تُختبر",
+      "title_en": "Every layer gets tested",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 23,
+      "items": [
+        "مخططات Zod في الاختبارات",
+        "مسارات Express عبر supertest",
+        "استدعاءات tRPC وحديًا"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-fst-p08",
+      "reveal_at": 1.9,
+      "narration": "وللاختبار نصيب. تربط مخططات Zod بأطر الاختبار. تفحص مسارات Express عبر supertest. وتختبر استدعاءات tRPC وحديًا.",
+      "duration": 12.9
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "ما تحمله معك",
+      "title_en": "What you take away",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 20,
+      "items": [
+        "أنواع موحّدة من القاعدة إلى الواجهة",
+        "تحقّق في الترجمة والتشغيل",
+        "تطبيق لا يفاجئك بحقل غير معروف"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-fst-p09",
+      "reveal_at": 1.2,
+      "narration": "الخلاصة: أنواع موحّدة من قاعدة البيانات إلى الواجهة. هكذا يقلّ صداع عدم تطابق الواجهة البرمجية. ويبقى التطوير رشيقًا. وتخرج وأنت تعرف كيف تصنع تطبيقًا متينًا.",
+      "duration": 17.4
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "OpenClaw: مساعدك الشخصي",
+      "title_px": 88,
+      "byline": "الفصل التالي في هذا الكتاب",
+      "url": "/book/kinney/openclaw/index/",
+      "note": "Steve Kinney — Full Stack TypeScript، ترجمة عربية داخل هذه المكتبة.",
+      "extra_css": ".zone h1{text-align:right!important;direction:rtl!important}",
+      "id": "kinney-fst-p10",
+      "reveal_at": "auto",
+      "narration": "بهذا تنتهي النظرة العامة. الفصل التالي ينتقل إلى OpenClaw. مساعدك الذكي الشخصي، وكيف تبنيه وتشغّله.",
+      "duration": 12.032
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/full-stack-typescript--index.md",
+    "narration_source": "the delivered clip's own captions: 34 cues, the last ending at 00:02:21.830 against a 141.83 s file",
+    "durations_source": "the served file's own cuts, measured at 10 fps on archive.org item arabic-cs-library-videos, file kinney--full-stack-typescript--index.mp4 (3646897 bytes, 141.83 s)",
+    "card_means": {
+      "p01_title": 1.46,
+      "p02_section": 2.14,
+      "p03_section": 2.12,
+      "p04_section": 2.11,
+      "p05_section": 3.88,
+      "p06_section": 2.17,
+      "p07_section": 2.96,
+      "p08_section": 2.21,
+      "p09_takeaway": 6.44,
+      "p10_closing": 4.94
+    },
+    "card_means_note": "Mean absolute pixel difference per card against the delivered frame at the end of each scene, on a 480x250 grey reduction. The title card and the six plain section cards land at 1.46 to 2.21; p07, whose title opens with Latin, needs the same direction override as the closing card and lands at 2.96, and p05, the one section with a code block, at 3.88. Two cards are not reproduced: p09 and p10 read 6.44 and 4.94. The delivered takeaway sits about 40 px higher than the theme's takeaway layout puts the same block at any title or item size swept (88 to 120 px titles, 30 to 40 px items), and the delivered closing card's rows all sit 3 px above the render with the same sizes, so neither closes on size alone. Both are recorded here rather than normalised.",
+    "observed_card_text": "Ten scenes: a title card, seven section cards, a takeaway and a closing card. The running head prints the lecture on the left, 'Lecture 6 of 16 (المحاضرة 6 من 16)', and the book on the right, 'Full Stack TypeScript (TypeScript للويب الكامل)', as in the figma clip. The title card prints the eyebrow 'Full Stack TypeScript (TypeScript للويب الكامل)', the title 'أنواع آمنة من الواجهة إلى الخادم' with 'Types that hold from the client to the server' beneath it, the byline 'Steve Kinney · الدورة السادسة في هذا الكتاب', the lede 'لماذا لا تكفي أنواع TypeScript وحدها حين تصل بيانات المستخدم الحقيقية.', and three stats: 3 'مكتبات في المسار', 1 'مواصفة توثيق', 1 'طبقة قاعدة بيانات'. The section cards read: p02 'The problem (المشكلة)' / 'Beyond compile time' / 'ما بعد وقت الترجمة'; p03 'The runtime guard (الحارس)' / 'Zod guards the runtime' / 'Zod يحرس التشغيل'; p04 'The forms (النماذج)' / 'One schema, two sides' / 'مخطط واحد، وجهان'; p05 'The server (الخادم)' / 'A type-safe Express' / 'Express آمن الأنواع' with a code line 'Request<Params, ResBody, ReqBody, ReqQuery>'; p06 'The documentation (التوثيق)' / 'Docs generated from code' / 'توثيق من الشيفرة'; p07 'The calls (النداءات)' / 'tRPC without separate definitions' / 'tRPC بلا تعريفات منفصلة'; p08 'The tests (الاختبار)' / 'Every layer gets tested' / 'كل طبقة تُختبر'. Every section carries three item lines. p09 is the takeaway: 'In summary (الخلاصة)' over 'What you take away' and 'ما تحمله معك' with three lines. p10 closes on 'Next (التالي)', 'OpenClaw: مساعدك الشخصي', 'الفصل التالي في هذا الكتاب', the URL /book/kinney/openclaw/index/ and the note 'Steve Kinney — Full Stack TypeScript، ترجمة عربية داخل هذه المكتبة.' - no English line under the Arabic title, as in the figma clip, and its title opens with Latin, so it carries the direction override."
+  },
+  "version": 1
+}
