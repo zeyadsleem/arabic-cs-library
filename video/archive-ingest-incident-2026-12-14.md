@@ -103,6 +103,20 @@ most of those pages are now served from item 2 under a `-v2` name. Read the map,
 listing, to learn what a page serves.
 (main, 14 Dec 14:27; item counts read from the item-1 and item-2 metadata the same minute)
 
+## A row is not written until its own URL answers with video
+
+A row write is not finished when the JSON is saved. It is finished when a fetch of that row's own
+`src` comes back as video bytes with a readable duration. A name in the map is not evidence the
+object exists, and a 200 is not evidence either: archive.org answers a missing name with an HTML
+error page and a 200 status.
+
+The trap that caught a survey on 14 Dec: a `-v2` name lives on item 2, and fetching that same name
+against item 1 returns 404 with a 137,966-byte HTML page. Two rows were reported broken on that
+page and both were fine; their item-2 URLs answered with the exact bytes and sha256 their rows
+record. So check the item the name belongs to before reading a 404 as a defect, and compare the
+downloaded sha256 against the row before touching it.
+(main, 14 Dec 14:43)
+
 ## Sources
 
 - Internet Archive Help Center, Uploading – Tips: https://help.archive.org/help/uploading-tips/
