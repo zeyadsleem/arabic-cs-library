@@ -1717,6 +1717,24 @@ def _strip_trailing_paren(text):
     return text
 
 
+URL_RE = re.compile(r"(?:https?://)?(?:[a-z0-9-]+\.)+[a-z]{2,}(?:/[^\s·]*)?", re.I)
+
+
+def isolate_latin_urls(text):
+    """Wrap every Latin URL in a left-to-right isolate.
+
+    A closing card's licence line is set in an Arabic, right-to-left paragraph. A
+    bare URL inside it is a run of neutral and Latin characters, so the bidi
+    algorithm moves its punctuation to the wrong end: a URI ending in a slash
+    renders with the slash in front, which is a different and wrong address on the
+    card. Wrapping each URL in U+2066 ... U+2069 keeps it left-to-right whatever
+    surrounds it, and costs nothing when the line is already Latin.
+    """
+    if not text:
+        return text
+    return URL_RE.sub(lambda m: "\u2066" + m.group(0) + "\u2069", text)
+
+
 def card_note(book, note, licences):
     """The closing card's licence line: the credit, then the table's marker.
 
@@ -1733,11 +1751,11 @@ def card_note(book, note, licences):
     # The spec-side pass now writes marker_required into the closing notes, so
     # appending it again would print it twice on every one of those cards.
     if granted and marker in credit:
-        return credit
+        return isolate_latin_urls(credit)
     credit = _strip_licence_parens(credit)
     if not granted:
-        return credit
-    return f"{credit} {marker}"
+        return isolate_latin_urls(credit)
+    return isolate_latin_urls(f"{credit} {marker}")
 
 
 def gate_licence_line(spec, licences):
