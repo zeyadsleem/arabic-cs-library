@@ -364,12 +364,12 @@
     },
     "/book/better-auth/getting-started/index/": {
       "label": "الفيديو الأول · مقدمة إلى Better Auth",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--getting-started--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--getting-started--index-v3.mp4",
       "poster": "/media/better-auth/getting-started--index-poster.jpg",
       "captions": "/media/better-auth/getting-started--index.ar.vtt",
       "duration": "1:53",
-      "bytes": 2648505,
-      "sha256": "5607df8dc70345513821f13c89f34a66d9c5953a804e38338806867f4e6829a5",
+      "bytes": 2645760,
+      "sha256": "66a4bff5f628bbc4becc9ea6a87d814e6dc1c9a8e000bdd9a8ab1581fa72a3fc",
       "added": "2026-12-12"
     },
     "/book/crafting-interpreters/scanning/index/": {
@@ -1051,22 +1051,22 @@
     },
     "/book/hono/api/hono/": {
       "label": "الفيديو السابع · كائن التطبيق App",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hono--api--hono.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--hono-v2.mp4",
       "poster": "/media/hono/api--hono-poster.jpg",
       "captions": "/media/hono/api--hono.ar.vtt",
       "duration": "2:48",
-      "bytes": 4527652,
-      "sha256": "0b261fea9eda82264524ceebcb5c1f87b0fc4d637dd56c7d457301e06a6d04e4",
+      "bytes": 4576946,
+      "sha256": "6cf28dd30e226c80b7ff624c25ac5d662270897893b1908933b0637a62dc000e",
       "added": "2026-12-12"
     },
     "/book/hono/concepts/index/": {
       "label": "الفيديو الثاني · الفلسفة: لماذا وُجد هونو",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--index-v2.mp4",
       "poster": "/media/hono/concepts--index-poster.jpg",
       "captions": "/media/hono/concepts--index.ar.vtt",
-      "duration": "2:29",
-      "bytes": 3719460,
-      "sha256": "b8130e35f4bc19df728d6dd1258efcee151891827c6a5dde7ad15b8a68993681",
+      "duration": "2:30",
+      "bytes": 3740093,
+      "sha256": "7fd921c1bdd4f03b922e6b79810caf6041e854b940821c3becd49e1bd6f022c3",
       "added": "2026-12-12"
     },
     "/book/hono/getting-started/basic/": {
@@ -1081,42 +1081,42 @@
     },
     "/book/hono/guides/index/": {
       "label": "الفيديو السادس · الترحيل إلى v5",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--index-v2.mp4",
       "poster": "/media/hono/guides--index-poster.jpg",
       "captions": "/media/hono/guides--index.ar.vtt",
-      "duration": "2:34",
-      "bytes": 4245054,
-      "sha256": "27f4b1ac77923c28e7e22c3d766ad36aa73a532e02c7c09bf24ed080affab92a",
+      "duration": "2:35",
+      "bytes": 4262202,
+      "sha256": "9153791a46238fbd093e01964dadfec3a53c5ff4b991ae7dc07ff1d62d5b3148",
       "added": "2026-12-12"
     },
     "/book/hono/helpers/index/": {
       "label": "الفيديو الخامس · مساعد Accepts",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hono--helpers--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--index-v2.mp4",
       "poster": "/media/hono/helpers--index-poster.jpg",
       "captions": "/media/hono/helpers--index.ar.vtt",
-      "duration": "2:15",
-      "bytes": 3507081,
-      "sha256": "fe176c3b62a07431119785ddd889b86935f46c253831465874a2caffad43dea4",
+      "duration": "2:16",
+      "bytes": 3519276,
+      "sha256": "0ea7eae517e9863f1aa4d7b4b1c141b68dacb37a8195466b46dd340ef8723bd6",
       "added": "2026-12-12"
     },
     "/book/hono/middleware-builtin/index/": {
       "label": "الفيديو الثالث · البرمجية الوسيطة: Basic Auth",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--index-v2.mp4",
       "poster": "/media/hono/middleware-builtin--index-poster.jpg",
       "captions": "/media/hono/middleware-builtin--index.ar.vtt",
       "duration": "2:38",
-      "bytes": 4148345,
-      "sha256": "29400274d05456cbb3c71aebd48dea73f6daaa5f138f9a369fd5bc8f224409fb",
+      "bytes": 4162519,
+      "sha256": "d0bc3406ddce9968a67387fb39f74fafecd4f55433c5aed9902e33ef0206d815",
       "added": "2026-12-12"
     },
     "/book/hono/middleware-third-party/index/": {
       "label": "الفيديو الرابع · الوسائط الخارجية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hono--middleware-third-party--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-third-party--index-v2.mp4",
       "poster": "/media/hono/middleware-third-party--index-poster.jpg",
       "captions": "/media/hono/middleware-third-party--index.ar.vtt",
       "duration": "2:42",
-      "bytes": 4168591,
-      "sha256": "3a3361595e3296fa2ef37234c0d8f62bbcf46f99b8753251ffd59ae32b5564a2",
+      "bytes": 4190417,
+      "sha256": "a9593747e5c5db40387b00403db378c40945f06687009953e53ca139fa00f994",
       "added": "2026-12-13"
     },
     "/book/how-to-write-go-code/code-organization/index/": {
@@ -3137,9 +3137,9 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/index/": {
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--index.mp4",
-      "bytes": 2025150,
-      "sha256": "8e11c48a07bb65efff713a0f2409b4497534fdb46bd4b0fdef8be021ab8b9e6e",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--index-v2.mp4",
+      "bytes": 2035827,
+      "sha256": "0e331e03df7b5b658b140c34f07026882d46f08d1eca6bcd8f233369e8450fbd",
       "duration": "1:30",
       "poster": "/media/hono/getting-started--index-poster.jpg",
       "captions": "/media/hono/getting-started--index.ar.vtt",
@@ -3315,6 +3315,66 @@
       "bytes": 5612090,
       "sha256": "a4007b4ae6a7d410c0b0d33b43eba7c2caa91830b7e43adca72657af7f465e13",
       "label": "الفيديو العشرون · جداول أصغر"
+    },
+    "/book/ostep/preface/index/": {
+      "label": "تمهيد",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--preface--index.mp4",
+      "poster": "/media/ostep/ostep--preface--index-poster.jpg",
+      "captions": "/media/ostep/ostep--preface--index.ar.vtt",
+      "duration": "2:37",
+      "bytes": 3898007,
+      "sha256": "b18423cc4e2bdf7a224c0d879c0889207acafd00bce17c5c6825ea751fe06f58",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dedication/index/": {
+      "label": "الإهداء",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--dedication--index.mp4",
+      "poster": "/media/ostep/ostep--dedication--index-poster.jpg",
+      "captions": "/media/ostep/ostep--dedication--index.ar.vtt",
+      "duration": "0:40",
+      "bytes": 890164,
+      "sha256": "674d28f23d13cc17dbf4b5c675e80174f24b9e67c3c6b1434e5d4abead44441e",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dialogue-threeeasy/index/": {
+      "label": "الفصل 1: حوار: القطع الثلاث السهلة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--dialogue-threeeasy--index.mp4",
+      "poster": "/media/ostep/ostep--dialogue-threeeasy--index-poster.jpg",
+      "captions": "/media/ostep/ostep--dialogue-threeeasy--index.ar.vtt",
+      "duration": "2:09",
+      "bytes": 3365073,
+      "sha256": "f15731609750da1e962d12a426df23a22f4d9899a855fdea511e1f9a87882fcd",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dialogue-virtualization/index/": {
+      "label": "الفصل 3: حوار: الافتراضية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--dialogue-virtualization--index.mp4",
+      "poster": "/media/ostep/ostep--dialogue-virtualization--index-poster.jpg",
+      "captions": "/media/ostep/ostep--dialogue-virtualization--index.ar.vtt",
+      "duration": "1:41",
+      "bytes": 2658633,
+      "sha256": "e67654691490483a57a3794eb151603b8bdd296663bf26d9684da4204215c708",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/intro/index/": {
+      "label": "الفصل 2: مقدمة في أنظمة التشغيل",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--intro--index.mp4",
+      "poster": "/media/ostep/ostep--intro--index-poster.jpg",
+      "captions": "/media/ostep/ostep--intro--index.ar.vtt",
+      "duration": "2:29",
+      "bytes": 3814825,
+      "sha256": "e2c93b3e37726d1571e5b68fc000d704e0dc42d1a1699dec8f11fa95d854c153",
+      "added": "2026-12-14"
+    },
+    "/book/better-auth/concepts/index/": {
+      "label": "API",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--concepts--index.mp4",
+      "poster": "/media/better-auth/concepts--index-poster.jpg",
+      "captions": "/media/better-auth/concepts--index.ar.vtt",
+      "duration": "1:59",
+      "bytes": 2734175,
+      "sha256": "b07d1be31cf2f21d74dc4ef3af5466336eb1bdd9d16b49c440f5537b7e7333e0",
+      "added": "2026-12-14"
     }
   }
 }
