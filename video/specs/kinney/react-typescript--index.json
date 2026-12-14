@@ -20,7 +20,9 @@
   "provenance": {
     "page": "content/kinney/react-typescript--index.md",
     "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
-    "narration_source": "Achird reading of the narration text in this spec"
+    "narration_source": "Achird reading of the narration text in this spec",
+    "closing_byline": "The closing card names its destination by the label that page prints under its own video, not by that page's heading, and carries the label word for word: الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم. Read from the book's label table in video/specs/kinney/README.md, 2026-12-14. The byline previously read a bare 'الفصل التالي في هذا الكتاب', with no name at all.",
+    "title_byline": "The opening card carries a teaser headline, so nothing on it named the video: the eyebrow names the form and the byline named only the author and the ordinal. The byline now also names the subject, taken from the label الفيديو العاشر · React مع TypeScript, which is what the video teaches and what its lede describes. Headline and lede unchanged. Ordered 14 Dec; before: 'Steve Kinney · الدورة العاشرة في هذا الكتاب'."
   },
   "version": 1,
   "scenes": [
@@ -32,7 +34,7 @@
       "title": "الأنواع تمسك الخطأ مبكرًا",
       "title_en": "Types catch the error early",
       "title_px": 92,
-      "byline": "Steve Kinney · الدورة العاشرة في هذا الكتاب",
+      "byline": "Steve Kinney · الدورة العاشرة · React مع TypeScript",
       "lede": "من تهيئة المشروع إلى أنواع تحمي مكوّناتك.",
       "stats": [
         {
@@ -185,7 +187,7 @@
       "title": "وكلاء يختبرون أنفسهم",
       "title_en": "Self-Testing AI Agents",
       "title_px": 84,
-      "byline": "الفصل التالي · وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم (Self-Testing AI Agents)",
+      "byline": "الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم",
       "url": "/book/kinney/self-testing-ai-agents/index/",
       "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة.",
       "reveal_at": "auto",

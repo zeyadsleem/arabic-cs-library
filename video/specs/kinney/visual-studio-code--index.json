@@ -211,7 +211,7 @@
       "title": "أمن الويب",
       "title_en": "Web Security",
       "title_px": 104,
-      "byline": "الفصل التالي · أمن الويب (Web Security)",
+      "byline": "الصفحة التالية · أمن الويب",
       "url": "/book/kinney/web-security/index/",
       "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة.",
       "reveal_at": "auto",
@@ -221,7 +221,8 @@
   "provenance": {
     "page": "content/kinney/visual-studio-code--index.md",
     "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
-    "narration_source": "Achird reading of the narration text in this spec"
+    "narration_source": "Achird reading of the narration text in this spec",
+    "closing_byline": "The closing card names its destination: الصفحة التالية · أمن الويب. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page has no video (chapter 16 is deliberately uncovered), so the byline names the page from its own title and carries no ordinal - a page with no video label has no number to print. Before: 'الدورة التالية في هذا الكتاب'."
   },
   "version": 1,
   "poster": {

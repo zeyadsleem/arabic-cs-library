@@ -20,7 +20,9 @@
   "provenance": {
     "page": "content/kinney/react-performance--index.md",
     "page_commit": "4623ee1a85af6fbb25835f7a017e6917e83c3eb1",
-    "narration_source": "Achird reading of the narration text in this spec"
+    "narration_source": "Achird reading of the narration text in this spec",
+    "closing_byline": "The closing card names its destination: الفيديو العاشر · React مع TypeScript. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page prints a video label, so the byline carries it word for word rather than a bare 'الفصل التالي في هذا الكتاب'. Before: 'الفصل التالي في هذا الكتاب'.",
+    "title_byline": "The opening card carries a teaser headline, so nothing on it named the video: the eyebrow names the form and the byline named only the author and the ordinal. The byline now also names the subject, taken from the label الفيديو التاسع · أداء React, which is what the video teaches and what its lede describes. Headline and lede unchanged. Ordered 14 Dec; before: 'Steve Kinney · الدورة التاسعة في هذا الكتاب'."
   },
   "version": 1,
   "scenes": [
@@ -32,7 +34,7 @@
       "title": "الأداء يُقاس لا يُخمَّن",
       "title_en": "Performance is measured, not guessed",
       "title_px": 96,
-      "byline": "Steve Kinney · الدورة التاسعة في هذا الكتاب",
+      "byline": "Steve Kinney · الدورة التاسعة · أداء React",
       "lede": "من مؤشّرات الويب إلى Fiber، ثم الحفظ والانتقالات.",
       "stats": [
         {
@@ -221,7 +223,7 @@
       "title": "React مع TypeScript",
       "title_en": "React with TypeScript",
       "title_px": 84,
-      "byline": "الفصل التالي · React مع TypeScript (React with TypeScript)",
+      "byline": "الفيديو العاشر · React مع TypeScript",
       "url": "/book/kinney/react-typescript/index/",
       "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة.",
       "reveal_at": "auto",

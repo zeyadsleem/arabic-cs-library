@@ -1243,12 +1243,12 @@
     },
     "/book/kinney/react-typescript/index/": {
       "label": "الفيديو العاشر · React مع TypeScript",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--react-typescript--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--react-typescript--index-v2.mp4",
       "poster": "/media/kinney/react-typescript--index-poster.jpg",
       "captions": "/media/kinney/react-typescript--index.ar.vtt",
       "duration": "1:22",
-      "bytes": 2390318,
-      "sha256": "b3c453fae61bb69deaa275fdee9dc5ad593cf08f1c70f65f431854a38ac1fe8f",
+      "bytes": 2392572,
+      "sha256": "950a7721014d36d408fcbb95805c88443b8d9417e6a4bcb43fef06841deb880e",
       "added": "2026-12-13"
     },
     "/book/kinney/self-testing-ai-agents/index/": {
@@ -1263,12 +1263,12 @@
     },
     "/book/kinney/storybook/index/": {
       "label": "الفيديو الثاني عشر · بناء أنظمة التصميم في Storybook",
-      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--storybook--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--storybook--index-v2.mp4",
       "poster": "/media/kinney/storybook--index-poster.jpg",
       "captions": "/media/kinney/storybook--index.ar.vtt",
       "duration": "2:43",
-      "bytes": 4127888,
-      "sha256": "455f6a5f2d4951f7222ef45dd6056c374d7d0983d50344a93575749796e44d8b",
+      "bytes": 4118157,
+      "sha256": "333c8d79bf36e74278391cdfee6c27e971b41824ae3dfc105cfc6f25755f9bd6",
       "added": "2026-12-13"
     },
     "/book/kinney/tailwind/index/": {
@@ -1283,22 +1283,22 @@
     },
     "/book/kinney/testing/index/": {
       "label": "الفيديو الرابع عشر · مدخل إلى الاختبارات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--testing--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--testing--index-v2.mp4",
       "poster": "/media/kinney/testing--index-poster.jpg",
       "captions": "/media/kinney/testing--index.ar.vtt",
       "duration": "2:43",
-      "bytes": 4051355,
-      "sha256": "f35019b2c956c05609c46369f76608c97bce4c4c8aae334b3a10411acbef3d39",
+      "bytes": 4064089,
+      "sha256": "3ccb81ab6309069354ec568d360fc737cb632dbe87e3e0efd3f90279eb053f11",
       "added": "2026-12-13"
     },
     "/book/kinney/visual-studio-code/index/": {
       "label": "الفيديو الخامس عشر · Visual Studio Code",
-      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--visual-studio-code--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--visual-studio-code--index-v2.mp4",
       "poster": "/media/kinney/visual-studio-code--index-poster.jpg",
       "captions": "/media/kinney/visual-studio-code--index.ar.vtt",
       "duration": "2:32",
-      "bytes": 3747619,
-      "sha256": "a20840087a4e71a7f56eedc1cac002e1868542a6673d4bd24624b6f1da07aa53",
+      "bytes": 3746706,
+      "sha256": "a423f5403ebe78c8973c07968ff468485951478d727b44556d7af3341a484feb",
       "added": "2026-12-13"
     },
     "/book/learn-ocaml/working-environment/index/": {
