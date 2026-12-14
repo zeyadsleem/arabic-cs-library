@@ -4115,6 +4115,16 @@
       "bytes": 2251856,
       "sha256": "4513f604f5042000a3b3638e70e9788e76df262106bc9ac6335cd346ae8c6630",
       "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-search-trees/": {
+      "label": "الفصل السابع · الجزء الثالث · أشجار البحث",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-search-trees.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-search-trees-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-search-trees.ar.vtt",
+      "duration": "1:28",
+      "bytes": 2175117,
+      "sha256": "fdfec48eaaa9080c9838c65179cfe893349c70779b7ef1ad6aab0b1b706e1510",
+      "added": "2026-12-14"
     }
   }
 }
