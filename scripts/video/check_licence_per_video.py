@@ -56,17 +56,20 @@ def key_of_page(site):
 
 
 def claims(spec, path):
-    """Every page key this spec can claim, by the same rule check_rows_have_specs uses."""
+    """The page key this spec claims, by the same predicate check_rows_have_specs uses.
+
+    provenance.page is the claim; a spec id or a file stem is a label. A spec that
+    reconstructs only a closing card cannot render the clip, so it claims nothing,
+    and neither does one whose provenance names a file that is not on main.
+    """
     keys = set()
     prov = (spec.get("provenance") or {}).get("page") or ""
-    if prov:
+    if (spec.get("provenance") or {}).get("reconstructed") == "closing-card only":
+        return keys
+    if prov and os.path.exists(os.path.join(REPO, prov)):
         stem = os.path.basename(prov).rsplit(".", 1)[0]
-        keys.add(stem)
-    sid = spec.get("id") or ""
-    if sid:
-        tail = sid.split("/", 1)[1] if "/" in sid else sid
-        keys.add(tail.replace("/", "--"))
-    keys.add(os.path.basename(path)[:-5])
+        if stem != "index":
+            keys.add(stem)
     return keys
 
 
@@ -150,6 +153,18 @@ def main():
         if licence_id and licence_id != "none stated" and not URI.search(note):
             failures.append((site, "card prints no licence URI, the source states %s" % licence_id))
 
+    # A class, not a list: a spec whose scenes declare no durations cannot be gated
+    # for anything length-shaped, so no probe can say whether its clip is short by a
+    # closing card. That is an absence in our own record, not a fact about the source.
+    no_total = 0
+    for path in sorted(glob.glob(os.path.join(SPECS, "**", "*.json"), recursive=True)):
+        try:
+            spec = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        if not any(float(s.get("duration") or 0) for s in spec.get("scenes") or []):
+            no_total += 1
+    print("specs that declare no scene durations, so nothing length-shaped can be checked: %d" % no_total)
     print("checked %d of %d rows against their own spec" % (checked, len(videos)))
     if unverifiable:
         print("%d rows have no spec claiming them (unverifiable, see video/rows-without-specs.tsv):" % len(unverifiable))
