@@ -1,0 +1,15 @@
+# Closing cards whose byline is empty because their destination row has no ordinal yet.
+#
+# A closing card prints its destination row's own label and nothing else, so a row with
+# no ordinal leaves the byline empty rather than inventing a number. That is a pending
+# state, not a finished card: the card wants a byline once the row is numbered, and it
+# will not be rebuilt for that alone, so whoever adds the ordinal collects it in the
+# rebuild they are already doing.
+#
+# Same shape as rows-without-specs.tsv: a row here means known and waiting, absence
+# means nobody has looked. A row that gains its byline must be removed from this file,
+# and a card that goes empty without a row here is a defect.
+#
+# page	card	spec scene	what the byline becomes
+/book/better-auth/getting-started/index/	better-auth/getting-started	closing	الفيديو <ordinal> · API — once the concepts row is numbered; that row is labelled API with no ordinal today
+/book/better-auth/concepts/index/	better-auth/concepts	closing	the label of /book/better-auth/concepts/cli/ once that page carries a video row; it has no row at all today
