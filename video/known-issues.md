@@ -249,9 +249,14 @@ Some books write a closing byline as a position and nothing else: mooc's
 "الجزء 1 · القسم الثاني · برمجة بايثون 2026", aosabook's "المجلد الأول · الفصل الثاني",
 go-tasker's "الجزء الأول · الدرس الثاني", frontend-architecture's
 "الأساسيات · الدرس الثالث من ٣٨", go-faq's "الصفحة نفسها · ثمانون سؤالًا آخر". A reader
-knows where they are going and not what is there. It is a house style in those books
-rather than an error, and the existing cards stay as they are: re-rendering
-twenty-odd videos to change a byline is not worth it.
+knows where they are going and not what is there.
+
+That form is a defect, not a house style, and it applies to cards that already exist
+as much as to new ones. This entry used to grandfather the existing cards on the
+reading that re-rendering twenty-odd videos was not worth a byline change. Main
+corrected that on 14 Dec 12:49: the library sweep found eight of these cards and
+they are being fixed by the builders that own them, so the examples above are what
+was wrong, not a licence to leave the rest alone.
 
 Every card built from here names the destination's subject as well as its place.
 A card that names only a part and a section reads as a table of contents entry, and
@@ -465,6 +470,11 @@ is not the name they were given.
 Nothing is re-scanned for this tonight. When a book's spec is next opened, its closing bylines
 check against the destination page's video label, which is the `label` field of that page's row
 in src/lib/video-map.json.
+
+The label wins over the heading only when the label itself came from the page. beazley showed
+why: its label had been taken from a closing card, so the rule pointed the correction back at
+the card's own text and the fix went in a circle. Before treating a label as the authority,
+check where it came from; a label taken from a card is evidence of nothing. (main, 14 Dec 12:49)
 
 ## A dialogue chapter's cards put the speaker in the kicker, and ostep 46 is the case
 
