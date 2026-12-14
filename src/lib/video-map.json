@@ -1543,12 +1543,12 @@
     },
     "/book/missing-semester/agentic-coding/index/": {
       "label": "الفيديو السابع · البرمجة بالوكلاء",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--agentic-coding--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--agentic-coding--index-v3.mp4",
       "poster": "/media/missing-semester/agentic-coding--index-poster.jpg",
       "captions": "/media/missing-semester/agentic-coding--index.ar.vtt",
       "duration": "2:26",
-      "bytes": 4264901,
-      "sha256": "f0dade16e4e62d11c8cac625f7b872cd1c2fd2a6389efe7f72afd7c5a5aee4e7",
+      "bytes": 4286329,
+      "sha256": "a35b26b8cb85c9fd27d35d13c81796b117b521b682d9c9c7efa32f3ad8222aa8",
       "added": "2026-12-12"
     },
     "/book/missing-semester/beyond-code/index/": {
