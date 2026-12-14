@@ -324,6 +324,46 @@ def gate_closing_bilingual(spec):
     return problems
 
 
+def _closing_line_key(text):
+    """The comparison key for a closing card's two lines.
+
+    Surrounding space, runs of internal space and case are the ways a near-copy
+    sneaks past an exact match, so all three are normalised away before the two
+    lines are compared.
+    """
+    return " ".join((text or "").split()).casefold()
+
+
+def gate_closing_distinct(spec):
+    """A closing card's two lines must not say the same thing.
+
+    A closing card carries the next page's name twice: the Latin line keeps the
+    scheme or feature name, the Arabic line carries the Arabic title of the page
+    it points at. The RSA card shipped with both lines reading "RSA", because the
+    Latin name was pasted into the field the Arabic title belongs in, and every
+    gate passed: each line was individually present and individually correct.
+
+    Only closing cards are checked. Opening and body cards legitimately draw the
+    same title in both scripts. And only duplication is judged here; whether the
+    Arabic line is good Arabic stays a human read.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        latin = scene.get("title_en") or ""
+        arabic = scene.get("title") or ""
+        if not latin.strip() or not arabic.strip():
+            continue
+        if _closing_line_key(latin) != _closing_line_key(arabic):
+            continue
+        problems.append(
+            f"{scene.get('id', '?')}: closing card prints the same text in both "
+            f"lines ({arabic!r}). The Latin line keeps the scheme or feature name; "
+            f"the Arabic line carries the Arabic title of the page the card points at.")
+    return problems
+
+
 def gate_english_line(spec, probes):
     """Every card that draws an English title line must draw it, flush right.
 
