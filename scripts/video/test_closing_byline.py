@@ -243,28 +243,6 @@ class ClosingTitles(unittest.TestCase):
         self.assertEqual(qc.gate_closing_title(spec, titles), [])
 
 
-class AssetNames(unittest.TestCase):
-    def spec(self, page):
-        return {"provenance": {"page": page}}
-
-    def test_the_convention_name_passes(self):
-        spec = self.spec("content/ostep/threads-sema--index.md")
-        video_map = {"/book/ostep/threads-sema/index/": {"src": "https://x/ostep--threads-sema--index.mp4"}}
-        self.assertEqual(qc.gate_asset_name(spec, video_map), [])
-
-    def test_a_name_the_build_invented_fails(self):
-        spec = self.spec("content/hello-algo/chapter_hello_algo--index.md")
-        video_map = {"/book/hello-algo/chapter_hello_algo/index/":
-                     {"src": "https://x/hello-algo--chapter_hello_algo--index-110d0b05.mp4"}}
-        found = qc.gate_asset_name(spec, video_map)
-        self.assertEqual(len(found), 1)
-        self.assertIn("110d0b05", found[0])
-
-    def test_a_page_with_no_row_yet_passes(self):
-        spec = self.spec("content/ostep/vm-dialogue--index.md")
-        self.assertEqual(qc.gate_asset_name(spec, {}), [])
-
-
 class CoverageFloor(unittest.TestCase):
     def test_a_drop_fails_and_names_both_numbers(self):
         found = qc.coverage_floor_problem(17, 77)

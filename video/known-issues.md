@@ -201,6 +201,29 @@ the usual fix, and dropping the repeated chapter number from the Arabic
 parenthetical buys about 18 characters when the Latin side already says
 `Chapter NN`.
 
+## The page's own reference decides an asset's name, not the spec map
+
+A builder that writes a file under a name the live page does not reference has
+built a new asset, not a replacement, whatever its spec says. The hello-algo
+build emitted `hello-algo--chapter_hello_algo--index-110d0b05.mp4` while the
+page and the archive item both use `chapter_hello_algo--index.mp4`, and it
+reported a clean overwrite. The check lives where the file arrives: the
+delivered name is compared against the name the live page references, and for a
+page not yet wired, against the name the video map gives it. The repo-side
+counter that matters is the other one, whether every asset the map points at is
+an asset the archive actually serves.
+
+## A card prints the licence its book's own front matter grants, nothing else
+
+The marker on a closing card is the licence the source itself states, not what
+a manifest row or a majority of cards says. OSTEP is the case that settled it:
+its preface says free access "does not mean open source, and it does not mean
+the book is not copyrighted with the usual protections - it is", and its landing
+page states no licence, so its cards print the source and authors with no
+marker. Sixteen of them printed "(CC BY)" and overstated a licence the authors
+disclaim. A book's own front matter, with the URL it was read from, is the
+reference; a survey of every book is being assembled and replaces the manifest.
+
 ## A closing card's byline uses the destination chapter's own title
 
 A closing card sends the viewer to the next chapter, so its byline names that
