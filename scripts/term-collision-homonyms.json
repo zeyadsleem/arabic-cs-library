@@ -297,5 +297,41 @@
       "backend"
     ],
     "reason": "the same component written as two words on the LLVM page and as one on the GDB page"
+  },
+  {
+    "course": "introtcs",
+    "ar": "بحث بالعرض أولا",
+    "en": [
+      "BFS",
+      "breadth first search"
+    ],
+    "reason": "BFS is the book's own abbreviation of breadth first search: the models lecture writes the full phrase and the algorithm lectures the short form, one algorithm"
+  },
+  {
+    "course": "introtcs",
+    "ar": "صورة",
+    "en": [
+      "heads",
+      "image"
+    ],
+    "reason": "heads is a face of a coin and image is the set a function maps onto, and the book calls both صورة - the probability lecture for the coin, the math background for the function"
+  },
+  {
+    "course": "introtcs",
+    "ar": "مصفوفات",
+    "en": [
+      "arrays",
+      "matrices"
+    ],
+    "reason": "Arabic uses مصفوفات for both an array in code and a matrix in mathematics, and the loops lecture and the math background each gloss their own"
+  },
+  {
+    "course": "introtcs",
+    "ar": "مغطية",
+    "en": [
+      "onto",
+      "surjective"
+    ],
+    "reason": "onto and surjective are the same property of a function under two names, and the same math-background page glosses both مغطية"
   }
 ]
