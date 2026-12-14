@@ -859,6 +859,19 @@ whole-frame-only reading cost a boundary.
   moves at 10.7 s and the frames either side of it are two different cards, a title card
   and the first section card. The clip is eleven scenes, not ten.
 - `/book/mit-6100l/lecture-21/index/`: same pattern, boundary at 9.4 s.
+- `/book/devops-roadmap/projects/release-automation/index/`: declared six scenes, detected
+  five. The last detected segment runs 23.7 s against a median of about 11 s, and frames at
+  51 s and 62 s are two different cards, p05 and p06. Found by the boundary sweep.
+- `/book/devops-roadmap/growth/devsecops/index/`: declared nine, detected eight. Last segment
+  23.8 s against the same median; frames at 85 s and 95 s are two different cards, p08 and a
+  closing Next card. Found by the boundary sweep.
+
+The signal that needs no download: a final detected segment roughly twice the clip's median
+segment length is where this hides. Both sweep instances were found that way before a frame
+was pulled.
+
+Four instances now, two from the spec agent and two from the boundary sweep. The sweep's
+purpose was boundary defects and it found these, which is the argument for continuing it.
 
 Both found by the spec agent while writing the specs for those pages, 2026-12-14. The way
 to see it without a frame: a missed title-card boundary sits inside the FIRST scene and the
