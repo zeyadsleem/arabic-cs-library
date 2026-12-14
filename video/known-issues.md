@@ -452,3 +452,27 @@ Because the label is the name a page prints, `check_spec.py --closings` and `--b
 a destination's name from `src/lib/video-map.json` first and fall back to the page's own title
 only for a page that has no video. A card that names the heading of a page whose label reads
 something else is a finding.
+## A number can be true and still be wrong, when the page shows a different one
+
+The truth test says a chapter number is navigation when it equals the true position of its
+referent and is consistent with every other card in the book. Four cards passed nothing and
+failed this: ahastack astro, effective-go formatting, game-programming-patterns command and
+db-design chapter-1. Main read the four books' own contents pages: every entry in all four
+prints 01 as its chapter count (sixteen entries in effective-go, twenty-six in
+game-programming-patterns, twenty-four in ahastack, nineteen in db-design). None of the four
+numbers its chapters anywhere, and the chrome beside the destination prints 01.
+
+So a card printing الفصل الثاني there is not merely unsupported, it is contradicted by the page
+the reader lands on. The number is dropped rather than corrected, and the byline becomes the
+destination's own label with the number taken off: Astro; التنسيق: نترك الآلة تضبط الشكل;
+الأمر: ضبط الإدخال; قبل ظهور أنظمة قواعد البيانات. A separate headline may keep the chapter's
+argument as a teaser, because a teaser is allowed when the byline names the page; it is the
+byline that changes. This is card text, so it is a re-render and not a re-voice.
+
+## Beazley's card carries no licence line, and that is an accepted gap
+
+A licence line rides on the attribution line, and beazley's closing card has no attribution
+line because it is the takeaway ending ruled deliberate. Its five siblings from the same book
+carry the credit and the book's page carries the source, so the marker's absence there is
+structural rather than unfinished. Ruled three times by main, the third and last at 06:27 on
+14 Dec. Do not count it as outstanding licence work.
