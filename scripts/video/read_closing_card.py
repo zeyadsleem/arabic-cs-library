@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Read the licence line off a delivered closing-card frame.
 
-Two lessons are baked into this file because both cost a wrong answer once.
+Three lessons are baked into this file because each cost a wrong answer once.
 
 THE POPULATION COMES FROM THE SERVED SURFACE. A count of closing cards is a
 count of delivered files, and the files are the ones src/lib/video-map.json
@@ -29,6 +29,8 @@ import re
 import subprocess
 import sys
 
+from PIL import Image
+
 # The grey credit line under the closing card's byline, as fractions of frame
 # height. The line's baseline is at about 0.71; 0.680 catches the top of the
 # glyphs and 0.748 the descenders. Do not raise the lower bound past 0.70
@@ -53,8 +55,17 @@ CREDIT_BAND_Y = (0.680, 0.748)
 # page-url line instead of above it. Read the same two frames the other way round:
 # vm-api returns "Tn" here and cpu-intro returns its credit line whole.
 FORWARD_CARD_CREDIT_BAND_Y = (0.795, 0.825)
-# Every band a closing card is known to put its credit line in, with the name that
-# goes into the output so a row says which read produced it.
+# Neither fixed band is the whole story. On most of the newer ostep cards the credit
+# line sits a few thousandths LOWER than CREDIT_BAND_Y's bottom edge, so that band
+# clips the line's lower half: the OCR keeps "Operating Systems: Three" and turns the
+# authors and the marker into noise. Measured on 2026-12-14 at e279bb9d over seven
+# served ostep files (dedication, dialogue-security, file-lfs, lab-tutorial,
+# dist-intro, security-crypto, cpu-mechanisms): the fixed band returned
+# "Operating Systems: Three espe ; vectanamen pees" and the auto band below returned
+# the credit line whole at 0.725-0.748. That is why AUTO_WINDOW exists and is tried
+# last: the fixed bands are cheap and known, and the auto band is what actually reads
+# the line when they clip it.
+AUTO_WINDOW = (0.60, 0.92)
 BANDS = (
     ('summary-card', CREDIT_BAND_Y),
     ('forward-card', FORWARD_CARD_CREDIT_BAND_Y),
@@ -62,16 +73,16 @@ BANDS = (
 # Upscale before OCR: the line is set small and light, and tesseract needs about
 # three times the frame's own size to hold the tail of the line.
 SCALE = 3
+# The second pass, at a different scale. A real line reads the same at both; a crop of
+# noise does not. This is the test that separates "this card carries no marker" from
+# "this crop is not a line", and it replaces an earlier word-count test that let
+# "Operating Systems: Three . _ ceetentsea . \"scp" through as a clean read.
+SECOND_SCALE = 5
 # Everything lighter than this becomes white, which is what makes the grey line
 # legible without also pulling in the card's paper texture.
 BINARIZE_BELOW = 185
-# A read counts as a line only if it looks like one: at least four words of three
-# letters or more, and mostly letters. This is what separates "no marker on this
-# card" from "this band cropped something that is not text" - measured on the four
-# frames above, where the garbage reads carry two such words and the lines carry
-# seven or more.
-MIN_WORDS = 4
-MIN_LETTER_SHARE = 0.5
+# A pixel row counts as text when this many sampled columns are dark in it.
+ROW_DARK_COLUMNS = 8
 
 MARKER = re.compile(r'\((CC[^)]{0,40}|MIT[^)]{0,20}|BSD[^)]{0,30}|CC0[^)]{0,30})\)')
 
@@ -95,50 +106,82 @@ def last_frame(mp4, out_png, offset='-0.6'):
     return out_png
 
 
-def looks_like_a_line(text):
-    """True when the OCR output is a line of words rather than a crop of noise."""
-    letters = sum(1 for c in text if c.isalpha())
-    if not text or letters / len(text) < MIN_LETTER_SHARE:
-        return False
-    return len([w for w in text.split() if len(w.strip('.,;:')) >= 3]) >= MIN_WORDS
+def _ocr(im, box, scale):
+    b = im.crop(box).resize(((box[2] - box[0]) * scale, (box[3] - box[1]) * scale), Image.LANCZOS)
+    b = b.point(lambda p: 0 if p < BINARIZE_BELOW else 255)
+    tmp = '/tmp/.read_closing_card.ocr.png'
+    b.save(tmp)
+    out = subprocess.run(['tesseract', tmp, '-', '--psm', '7'],
+                         capture_output=True, text=True).stdout
+    return ' '.join(out.split())
+
+
+def _tail(text, n=2):
+    words = [w for w in text.split() if len(w.strip('.,;:')) >= 3]
+    return [w.lower() for w in words[-n:]]
+
+
+def _reads_the_same(a, b):
+    """A real line reads the same at two scales; a crop of noise does not."""
+    ta, tb = _tail(a), _tail(b)
+    return bool(ta) and ta == tb
+
+
+def find_text_band(im, W, H, window=AUTO_WINDOW):
+    """The lowest dense run of dark pixels in the window is the credit line."""
+    lo, hi = window
+    g = im.crop((0, int(H * lo), W, int(H * hi)))
+    px = g.load()
+    gw, gh = g.size
+    runs, start = [], None
+    for y in range(gh):
+        dark = sum(1 for x in range(0, gw, 4) if px[x, y] < 170)
+        if dark >= ROW_DARK_COLUMNS and start is None:
+            start = y
+        elif dark < ROW_DARK_COLUMNS and start is not None:
+            runs.append((start, y)); start = None
+    if start is not None:
+        runs.append((start, gh))
+    runs = [r for r in runs if 4 <= r[1] - r[0] <= 60]
+    if not runs:
+        return None
+    y0, y1 = runs[-1]
+    top = int(H * lo) + max(0, y0 - 6)
+    bot = int(H * lo) + min(gh, y1 + 6)
+    return (0, top, W, bot)
 
 
 def read_credit_line(png_path, tail=True):
     """Return (line, marker, band) for the credit line in a closing-card frame.
 
-    Tries every band a closing card is known to use and returns the first one that
-    reads a line of words. Raises Unread when none does, because a frame this reader
-    cannot read must not come back looking like a card with no marker.
+    Tries each fixed band, then a band found from the frame itself, and returns the
+    first read that holds up at two scales. Raises Unread when none does, because a
+    frame this reader cannot read must not come back looking like a card with no
+    marker.
     """
-    from PIL import Image
     im = Image.open(png_path).convert('L')
     W, H = im.size
-
-    def ocr(box, scale):
-        b = im.crop(box).resize(((box[2] - box[0]) * scale,
-                                  (box[3] - box[1]) * scale), Image.LANCZOS)
-        b = b.point(lambda p: 0 if p < BINARIZE_BELOW else 255)
-        tmp = png_path + '.ocr.png'
-        b.save(tmp)
-        try:
-            out = subprocess.run(['tesseract', tmp, '-', '--psm', '7'],
-                                 capture_output=True, text=True).stdout
-        finally:
-            os.remove(tmp)
-        return ' '.join(out.split())
-
     tried = []
-    for name, band in BANDS:
-        box = (0, int(H * band[0]), W, int(H * band[1]))
-        line = ocr(box, SCALE)
-        # The marker is the last thing on the line, so a long-line OCR drops it
-        # first. Read the right-hand end on its own rather than trusting one pass.
-        end = ocr((int(W * 0.45), box[1], W, box[3]), SCALE + 2) if tail else ''
+
+    def attempt(name, box):
         tried.append(name)
-        if looks_like_a_line(line) or looks_like_a_line(end):
-            m = MARKER.search(line + ' ' + end)
-            return line, (m.group(0) if m else None), name
-    raise Unread('no band read a line of words (tried %s)' % ', '.join(tried))
+        a = _ocr(im, box, SCALE)
+        b = _ocr(im, box, SECOND_SCALE) if tail else a
+        if _reads_the_same(a, b):
+            m = MARKER.search(a + ' ' + b)
+            return a, (m.group(0) if m else None), name
+        return None
+
+    for name, band in BANDS:
+        got = attempt(name, (0, int(H * band[0]), W, int(H * band[1])))
+        if got:
+            return got
+    box = find_text_band(im, W, H)
+    if box is not None:
+        got = attempt('auto', box)
+        if got:
+            return got
+    raise Unread('no band read the same line at two scales (tried %s)' % ', '.join(tried))
 
 
 def main():

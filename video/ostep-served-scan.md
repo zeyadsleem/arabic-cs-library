@@ -62,3 +62,28 @@ correct as they stand.
 The 43 ostep specs that do exist carry the credit with no marker on every one of their
 42 closing cards, and `cpu-intro` carries the Arabic rights note the requester ruled to
 keep. Those are not defects.
+
+## Regenerated from the files, 2026-12-14
+
+The table was re-read with a reader that names the band that produced each line. The
+counts did not move: 8 of the 61 closing cards print a marker, the same eight, and
+`cpu-api` still has no closing card. What changed is that every row now carries its
+band, so the number can be re-derived from the files by anyone instead of resting on
+this survey's ad hoc passes.
+
+Getting there took three corrections to the reader, and the first two are why the
+earlier passes read 51 rows by hand:
+
+- One band was not enough. The credit line sits at about 0.71 of height on the older
+  "In summary" card and at about 0.81 on the newer forward "Next" card.
+- Neither fixed band covers the newer cards either. On 50 of the 62 served pages the
+  line sits a few thousandths below the fixed band's bottom edge, so the band clips it
+  and the OCR keeps "Operating Systems: Three" while turning the authors and the marker
+  into noise. The reader now also finds the text band from the frame, which read those
+  50 rows whole.
+- A word count was not enough to call a read a line: "Operating Systems: Three . _
+  ceetentsea . scp" passed it. A read now has to hold up at two scales, and a frame no
+  band can read prints UNREAD in the marker column rather than none.
+
+The earlier count above (37 over the spec tree) stays in this note as history, and it is
+still wrong for the reason it gives.
