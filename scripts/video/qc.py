@@ -834,8 +834,8 @@ def gate_label_disagrees(spec, page_titles, page_labels):
             problems.append((
                 key, label,
                 "%s: the video label on this page reads %r but the page's own title reads %r; "
-                "%s appears nowhere in the title, so the label is the artefact to fix and the "
-                "closing card that matches the title is right."
+                "%s appears nowhere in the title, so the label is the artefact to fix; the "
+                "closing card is judged against the same title by its own check."
                 % (scene.get("id", "?"), name, arabic, ", ".join(extra))))
     return problems
 

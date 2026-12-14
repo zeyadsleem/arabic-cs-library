@@ -1,0 +1,12 @@
+# closing card review: mit-6100l, batch 2 of the 63-row review
+# read: every spec's closing card against the destination page's own title, its byline, and its Latin line.
+# nothing fixed. one line per spec, finding or clear.
+page	spec	closing card	destination page title	finding
+/book/mit-6100l/lecture-01/index/	lecture-01-introduction.json	(none)	Lecture 1: Introduction (المحاضرة 1: مقدمة)	ORPHAN SPEC: no provenance.page, id mit-6100l/lecture-01-introduction names no page in the tree (content/mit-6100l/lecture-01-introduction.md does not exist), 11 scenes with no closing card. The page it was built for is /book/mit-6100l/lecture-01/index/, which the row gate still counts among the 63 without a spec. This spec can never render.
+/book/mit-6100l/lecture-02/index/	lecture-02.json	التكرار / Iteration	Lecture 3: Iteration (المحاضرة 3: التكرار)	clear against the title. LEAD: the card names التكرار but no scene in the clip says تكرار.
+/book/mit-6100l/lecture-04/index/	lecture-04.json	الفاصلة العائمة / Floating point	Lecture 5: Floats and approximation methods (المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب)	MISMATCH, both lines: the card's Arabic and Latin name the subject in words the destination page never uses (فاصل appears nowhere; Floating point vs Floats and approximation methods).
+/book/mit-6100l/lecture-05/index/	lecture-05.json	البحث بالتنصيف / Bisection search	Lecture 6: Bisection search (المحاضرة 6: البحث بالتنصيف)	clear.
+/book/mit-6100l/lecture-06/index/	lecture-06.json	التفكيك والدوال / Decomposition and functions	Lecture 7: Decomposition, abstraction, functions (المحاضرة 7: التفكيك والتجريد والدوال)	passes, but the card drops والتجريد from the destination name. A shortening, not a mismatch.
+/book/mit-6100l/lecture-07/index/	lecture-07.json	الدوال ككائنات / Functions as objects	Functions as Objects (المحاضرة 8: الدوال ككائنات)	clear. The destination page's own Latin title carries no lecture number.
+/book/mit-6100l/lecture-08/index/	lecture-08.json	لامبدا والقوائم / Lambda, tuples, and lists	Lists (المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم)	MISMATCH, both lines: Latin 'Lambda, tuples, and lists' against a page whose Latin title is only 'Lists'; Arabic لامبدا against the page's Lambda. The card names more than the page does.
+/book/mit-6100l/lecture-09/index/	lecture-09.json	القوائم وقابلية التغيير / Lists and mutability	Mutability (المحاضرة 10: القوائم وقابلية التغيير)	MISMATCH, Latin line only: 'Lists and mutability' against a page titled 'Mutability'. The Arabic line matches the page's Arabic name.
