@@ -1,0 +1,189 @@
+{
+  "id": "ostep/threads-cv--index",
+  "book": "ostep",
+  "title": "Condition Variables (المتغيّرات الشرطية)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 30 · Condition Variables (الفصل الثلاثون · المتغيّرات الشرطية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.536
+  },
+  "provenance": {
+    "page": "content/ostep/threads-cv--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-30-p01",
+      "template": "title",
+      "eyebrow": "الفصل الثلاثون",
+      "eyebrow_en": "Chapter 30",
+      "title": "الانتظار بشرط",
+      "title_en": "Waiting on a condition",
+      "title_px": 96,
+      "byline": "ما لا يفعله القفل",
+      "lede": "القفل يمنع التزامن الخاطئ، لكنه لا يعرف كيف يُنيم خيطًا حتى يتحقق شرط. هنا تدخل المتغيّرة الشرطية: طابور انتظار صريح مع إشارة تُوقظه.",
+      "stats": [
+        {
+          "value": "wait",
+          "label": "ينام ويُطلق القفل"
+        },
+        {
+          "value": "signal",
+          "label": "يوقظ منتظرًا"
+        },
+        {
+          "value": "while",
+          "label": "لا if عند الانتظار"
+        }
+      ],
+      "narration": "القفل يمنع التزامن الخاطئ، لكنه لا يعرف كيف يُنيم خيطًا حتى يتحقق شرط. المتغيّرة الشرطية هي الطابور الصريح الذي ينتظر فيه الخيط، والإشارة هي ما يوقظه. وهذا الفصل عن الاثنين معًا.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-30-p02",
+      "template": "section",
+      "kicker": "القسم 30.1 · التعريف",
+      "kicker_en": "Section 30.1 · Definition",
+      "title": "النوم والإيقاظ",
+      "title_en": "Sleep and wake",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "wait تنام وتُطلق القفل ذرّيًا",
+        "وعند الاستيقاظ تعيد أخذه",
+        "signal توقظ منتظرًا واحدًا",
+        "والقفل يُحمل عند النداءين"
+      ],
+      "narration": "الدالة wait تُنيم الخيط وتُطلق القفل في خطوة واحدة ذرّية، وعند الاستيقاظ تعيد أخذ القفل قبل أن تعود. والدالة signal توقظ منتظرًا واحدًا على الشرط، ويُستحسن أن تحمل القفل عند النداءين.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-30-p03",
+      "template": "section",
+      "kicker": "مثال join",
+      "kicker_en": "The join example",
+      "title": "أب ينتظر ابنه",
+      "title_en": "A parent waits",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الأب يتحقق من done أولًا",
+        "فإن كانت صفرًا نام",
+        "والابن يضبطها ويشير",
+        "فإن سبق الأب لم يعلق"
+      ],
+      "narration": "في مثال الانتظار يتحقق الأب من المتغيّرة done قبل أن ينام، فإن كانت صفرًا استدعى wait. والابن يضبطها على واحد ثم يشير، فإن سبق أباه لم يعلق الأب في النوم أبدًا.",
+      "reveal_at": "auto",
+      "duration": 15.5
+    },
+    {
+      "id": "ostep-30-p04",
+      "template": "section",
+      "kicker": "لماذا نفشل",
+      "kicker_en": "Why it breaks",
+      "title": "حالتان معطوبتان",
+      "title_en": "Two broken variants",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "بلا done: إشارة تضيع فينام للأبد",
+        "بلا قفل: سباق بين الفحص والنوم",
+        "والحل: حالة وقفل وحلقة"
+      ],
+      "narration": "بلا متغيّرة حالة، قد يشير الابن قبل أن ينام الأب فتضيع الإشارة وينام للأبد. وبلا قفل، قد يُقاطَع الأب بين الفحص والنوم فيقع في السباق نفسه. والحل حالة محفوظة وقفل وحلقة انتظار.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-30-p05",
+      "template": "section",
+      "kicker": "القسم 30.2 · المخزن",
+      "kicker_en": "Section 30.2 · The buffer",
+      "title": "المنتج والمستهلك",
+      "title_en": "Producer and consumer",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "منتجون يضعون في مخزن محدود",
+        "ومستهلكون يأخذون منه",
+        "المخزن ممتلئ أو فارغ",
+        "فلا بد من انتظار متبادل"
+      ],
+      "narration": "في مشكلة المنتج والمستهلك يضع المنتجون عناصر في مخزن محدود، ويأخذ المستهلكون منها. فإذا امتلأ المخزن انتظر المنتج، وإذا فرغ انتظر المستهلك، وكلاهما يحتاج إشارة من الآخر.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-30-p06",
+      "template": "section",
+      "kicker": "الحل الصحيح",
+      "kicker_en": "The right answer",
+      "title": "while لا if",
+      "title_en": "While, not if",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الإشارة قد توقظ خيطًا لا يصلح",
+        "فالشرط يُعاد فحصه في حلقة",
+        "وإشارتان قد تصيبان خيطًا واحدًا",
+        "فانتظر داخل while دائمًا"
+      ],
+      "narration": "الإشارة لا تعِد بشيء عن أي خيط استيقظ، فقد يستيقظ خيط لا يناسبه الشرط بعد. ولذلك يُفحص الشرط داخل حلقة while لا داخل if، لأن إشارتين قد تصيبان الخيط نفسه.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-30-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "حالة محفوظة وقفل حولها",
+        "وانتظار داخل while",
+        "واحمل القفل عند الإشارة"
+      ],
+      "note": "التالي: السيمافور، حيث يعمل العدّاد مقام الشرط.",
+      "narration": "ثلاث قواعد تبقى: احفظ الحالة في متغيّرة وقفل حولها، وانتظر داخل while لا داخل if، واحمل القفل حين تشير. بها لا تضيع إشارة ولا يستيقظ خيط في غير دوره.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "id": "ostep-30-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "عدّاد بدل الشرط",
+      "title_en": "A counter instead",
+      "title_px": 96,
+      "byline": "الفصل الحادي والثلاثون · السيمافورات",
+      "url": "/book/ostep/threads-sema/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
+      "narration": "بهذا صار الانتظار على شرط ممكنًا بلا دوران ولا سباق. لكن المتغيّرة الشرطية تحتاج قفلًا وحلقة في كل مرة، والسيمافور يختصر ذلك كله في عدّاد واحد.",
+      "reveal_at": "auto",
+      "duration": 15
+    }
+  ]
+}
