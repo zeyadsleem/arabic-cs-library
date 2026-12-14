@@ -831,11 +831,12 @@ def gate_label_disagrees(spec, page_titles, page_labels):
         extra = [t for t in _title_tokens(name, arabic=True)
                  if not any(_stem_match(t, page) for page in page_tokens)]
         if extra:
-            problems.append(
+            problems.append((
+                key, label,
                 "%s: the video label on this page reads %r but the page's own title reads %r; "
                 "%s appears nowhere in the title, so the label is the artefact to fix and the "
                 "closing card that matches the title is right."
-                % (scene.get("id", "?"), name, arabic, ", ".join(extra)))
+                % (scene.get("id", "?"), name, arabic, ", ".join(extra))))
     return problems
 
 

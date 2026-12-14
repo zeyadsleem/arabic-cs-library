@@ -1,0 +1,23 @@
+# label drift reviewed and kept
+#
+# One row per page whose video label names the page in other words that a human has
+# read and kept: a shorter name, a transliteration, a translated keyword or an acronym
+# the title carries only in its Latin half. The label as reviewed is recorded, so a
+# label that later changes to name a different page no longer matches this row and is
+# reported again as a problem. check_spec prints a matching finding as a lead.
+#
+# page	label as reviewed	reason
+/book/backend-first-principles/http/index/	الفيديو الخامس · فهم HTTP	the label names the page's subject; the title asks the question in full
+/book/crafting-interpreters/scanning/index/	فيديو الفصل · الفحص (التحليل المعجمي)	the label carries the chapter's name for the page's التحليل المعجمي
+/book/go-faq/faq/index/	الفيديو الأول · الأسئلة الشائعة: من النشأة إلى الواجهات	the label names the page's subject in its own words
+/book/hono/agents/index/	الفيديو الثامن · هونو لوكلاء البرمجة	هونو transliterates Hono
+/book/hono/middleware-third-party/index/	الفيديو الرابع · الوسائط الخارجية	shorter name for برمجيات وسيطة من طرف ثالث
+/book/kinney/testing/index/	الفيديو الرابع عشر · مدخل إلى الاختبارات	مدخل and مقدمة are the same word here
+/book/mathematics-for-cs/ch05-induction/index/	الفصل الخامس · الجزء الأول · الاستقراء: الفكرة	the label adds the video's angle, الفكرة, to the page's الاستقراء
+/book/missing-semester/debugging-profiling/index/	الفيديو الرابع · تصفّي الأخطاء والقياس	shortens تصحيح الأخطاء وتوصيف الأداء
+/book/mit-6100l/lecture-05/index/	الفيديو الخامس · الفاصلة العائمة	the subject's common name; the title spells it out
+/book/mit-6100l/lecture-10/index/	الفيديو العاشر · المحاضرة 10: القوائم وقابلية التغيير (Mutability)	the label adds the English term the page prints in its body
+/book/ostep/dist-nfs/index/	الفيديو التاسع والأربعون · نظام ملفات الشبكة (NFS)	the label adds the acronym the title carries in its Latin half
+/book/pgexercises/date/index/	الفيديو السادس · العمل مع الطوابع الزمنية	العمل and التعامل are the same verb here
+/book/use-the-index-luke/sql-anatomy-the-tree/index/	الفيديو الرابع · شجرة البحث (B-Tree) تجعل الفهرس سريعًا	(B-Tree) and (شجرة B) are the same acronym
+/book/use-the-index-luke/sql-where-clause/index/	الفيديو السادس · بند الشرط	the label translates the page's بند where; same clause

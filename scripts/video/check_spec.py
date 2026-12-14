@@ -224,6 +224,34 @@ def _numbered_heading_count(book):
     return hits
 
 
+_REVIEWED_LABELS = None
+
+
+def reviewed_labels():
+    """(page, label) pairs a human has read and kept.
+
+    A label that names its page in shorter words, or translates its keyword, is a
+    label doing its job. Each entry records the label as it was reviewed, so a label
+    that later changes to name a different page falls out of the list and is reported
+    again as a problem.
+    """
+    global _REVIEWED_LABELS
+    if _REVIEWED_LABELS is None:
+        _REVIEWED_LABELS = set()
+        path = os.path.join("video", "label-drift-reviewed.tsv")
+        try:
+            with open(path, encoding="utf-8") as fh:
+                for line in fh:
+                    if not line.strip() or line.startswith("#"):
+                        continue
+                    parts = line.rstrip("\n").split("\t")
+                    if len(parts) >= 2:
+                        _REVIEWED_LABELS.add((parts[0], parts[1]))
+        except OSError:
+            pass
+    return _REVIEWED_LABELS
+
+
 def _book_prints_numbers(book, titles, numbering=None):
     """Does the book number its chapters itself?
 
@@ -403,6 +431,7 @@ def main(argv=None):
 
     problems, checked = {}, 0
     narration_leads = {}
+    label_leads = {}
     index = load_sections()
     titles = PageTitles()
     references = ClosingReferences(titles, PageLabels())
@@ -435,7 +464,11 @@ def main(argv=None):
             # and blaming the card sends the fix to the wrong file. gate_label_disagrees
             # reports that disagreement under its own name.
             found += qc.gate_closing_title(spec, titles)
-            found += qc.gate_label_disagrees(spec, titles, PageLabels())
+            for key, label, message in qc.gate_label_disagrees(spec, titles, PageLabels()):
+                if ("/book/%s/%s/%s/" % key, label) in reviewed_labels():
+                    label_leads.setdefault(path, []).append("reviewed and kept: %s" % message)
+                else:
+                    found.append(message)
             found += qc.gate_closing_number(spec, titles)
         if args.closings or args.narration:
             # A lead, never a failure: a closing card names the destination page, so by
@@ -499,6 +532,8 @@ def main(argv=None):
         for note in class_b:
             lead_notes.append(f"CLASS B {os.path.basename(path)}: {note}")
         for note in narration_leads.get(path, []):
+            lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")
+        for note in label_leads.get(path, []):
             lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")
 
     floor, floor_specs = _coverage_floor()

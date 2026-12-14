@@ -684,7 +684,7 @@
       "sha256": "686b0816a6eb5a2aa1aa9fb8d944a9626848c5bc380784864644385ae785b7b4"
     },
     "/book/go-tour/flowcontrol/index/": {
-      "label": "الفيديو الثالث · تعليمات التحكم في التدفق",
+      "label": "الفيديو الثالث · حلقة for",
       "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--flowcontrol--index.mp4",
       "poster": "/media/go-tour/flowcontrol--index-poster.jpg",
       "captions": "/media/go-tour/flowcontrol--index.ar.vtt",
@@ -694,7 +694,7 @@
       "added": "2026-12-12"
     },
     "/book/go-tour/moretypes/index/": {
-      "label": "الفيديو الرابع · مزيد من الأنواع",
+      "label": "الفيديو الرابع · المؤشرات",
       "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--moretypes--index.mp4",
       "poster": "/media/go-tour/moretypes--index-poster.jpg",
       "captions": "/media/go-tour/moretypes--index.ar.vtt",
@@ -704,7 +704,7 @@
       "added": "2026-12-12"
     },
     "/book/go-tour/methods/index/": {
-      "label": "الفيديو الخامس · الطرق والواجهات",
+      "label": "الفيديو الخامس · الطرق",
       "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--methods--index.mp4",
       "poster": "/media/go-tour/methods--index-poster.jpg",
       "captions": "/media/go-tour/methods--index.ar.vtt",
@@ -1986,7 +1986,7 @@
       "added": "2026-12-12"
     },
     "/book/select-star-sql/beazley/index/": {
-      "label": "الفصل الثاني · قضية بيزلي",
+      "label": "الفصل الثاني · التصريح الأخير لبيزلي",
       "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--beazley--index.mp4",
       "poster": "/media/select-star-sql/beazley--index-poster.jpg",
       "captions": "/media/select-star-sql/beazley--index.ar.vtt",
