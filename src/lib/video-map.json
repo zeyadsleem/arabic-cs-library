@@ -275,9 +275,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--openapi--index.mp4",
       "poster": "/media/backend-first-principles/openapi--index-poster.jpg",
       "captions": "/media/backend-first-principles/openapi--index.ar.vtt",
-      "duration": "2:21",
-      "bytes": 3742625,
-      "sha256": "73e5e1a92eaaaefeb2bebddce744da591560be7f9ea2bb6f0990cb38d27b563f",
+      "duration": "2:46",
+      "bytes": 4270420,
+      "sha256": "2f47f54ba0362e0bbdf2fd435cb336258a6ac2f05d7757041f85ae9f0756f05b",
       "added": "2026-12-13"
     },
     "/book/backend-first-principles/path/index/": {
@@ -2430,9 +2430,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-paging--index.mp4",
       "poster": "/media/ostep/vm-paging--index-poster.jpg",
       "captions": "/media/ostep/vm-paging--index.ar.vtt",
-      "duration": "2:32",
-      "bytes": 4148044,
-      "sha256": "0038efd69f188a6dd16fcefa55f6dd20581fbf8145e4aee31b0d3cab52590909",
+      "duration": "3:00",
+      "bytes": 4687526,
+      "sha256": "fb89716b66161b8d6cc7b834c2c3ccd3741de967d25a452e344c97941de7a20f",
       "added": "2026-12-14"
     },
     "/book/ostep/dialogue-concurrency/index/": {
