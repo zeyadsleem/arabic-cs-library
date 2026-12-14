@@ -19,7 +19,7 @@
 #      called "A 3D Modeller" and that 3 is not a chapter number.
 #
 book_slug	book_title	state	source	confirmed_by	proposed	evidence
-500-lines	500-lines	not-numbered	content/500-lines-structure.json: 23 chapters, all named, none numbered; the book itself numbers nothing	main, 14 Dec 04:21: "the head carried a Chapter 1 for a book that numbers nothing"	not-numbered	no numbering found in keys, titles, pages or heads
+500-lines	500-lines	not-numbered	content/500-lines-structure.json: 23 chapters, all named, none numbered; the book itself numbers nothing	main, 14 Dec 04:21: "the head carried a Chapter 1 for a book that numbers nothing"; NOT SETTLED: this is main's sentence, not a builder's read of the book, so if that book's builder reads its contents and disagrees, the builder's read outranks this row and the row changes	not-numbered	no numbering found in keys, titles, pages or heads
 ahastack	ahastack	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (2)
 algorithms-unplugged	algorithms-unplugged	unknown			numbered	45 chapter key(s) numbered, e.g. part1
 aosabook	aosabook	unknown			not-numbered	no numbering found in keys, titles, pages or heads
