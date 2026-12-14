@@ -202,9 +202,21 @@ def main(argv=None):
                 problems.append("no spec claims this row and it is not in %s: %s"
                                 % (os.path.relpath(BASELINE, REPO), site))
         for site in baseline:
-            if site not in unclaimed_set:
-                problems.append("recorded as having no spec, but a spec claims it now; drop it "
-                                "from %s: %s" % (os.path.relpath(BASELINE, REPO), site))
+            if site in unclaimed_set:
+                continue
+            # Two different problems share one line in the file and they need different
+            # fixes, so they get different messages. An entry is stale when the page IS a
+            # row and a spec claims it: drop the entry. When the page is not a row at all
+            # there is nothing to cover and nothing to drop - the row is missing - and that
+            # is reported without failing, because a list entry for an unrowed page is
+            # inert. Naming the wrong cause sent one reader to fix a spec that did not
+            # exist. (main, 14 Dec 21:17)
+            if site not in rows:
+                print("note: %s is on %s but the map has no row for it; nothing to cover"
+                      % (site, os.path.relpath(BASELINE, REPO)))
+                continue
+            problems.append("recorded as having no spec, but a spec claims it now; drop it "
+                            "from %s: %s" % (os.path.relpath(BASELINE, REPO), site))
 
     for line in problems:
         print(line)
