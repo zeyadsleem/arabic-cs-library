@@ -2,6 +2,8 @@
 title: "Evaluating Expressions (تقييم التعبيرات)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > أنت خالقي، لكنني سيّدك؛ أطع!

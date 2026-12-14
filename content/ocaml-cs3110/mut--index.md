@@ -2,6 +2,8 @@
 title: "Mutability (القابلية للتغيير)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/mut/intro.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## 6. Mutability (القابلية للتغيير) {#mutability}

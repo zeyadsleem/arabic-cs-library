@@ -2,6 +2,8 @@
 title: "Universality and uncomputability (الشمولية وغياب قابلية الحساب {#chapcomputable })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Universality and uncomputability {#chapcomputable } (الشمولية وغياب قابلية الحساب) {#chapcomputable }

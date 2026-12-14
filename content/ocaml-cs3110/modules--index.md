@@ -2,6 +2,8 @@
 title: "Modular Programming (البرمجة المعيارية)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/modules/intro.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## 5. Modular Programming (البرمجة المعيارية) {#modular-programming}

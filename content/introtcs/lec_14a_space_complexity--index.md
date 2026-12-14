@@ -2,6 +2,8 @@
 title: "Space bounded computation (الحساب المقيّد بالمساحة { #spacechap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Space bounded computation { #spacechap } (الحساب المقيّد بالمساحة { #spacechap })

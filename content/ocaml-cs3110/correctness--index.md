@@ -2,6 +2,8 @@
 title: "Correctness (الصحة)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/correctness/intro.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## 8. Correctness (الصحة) {#correctness}

@@ -2,6 +2,8 @@
 title: "Preface (تصدير)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/preface/about.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## About This Book (عن هذا الكتاب) {#about-this-book}

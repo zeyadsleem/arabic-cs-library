@@ -2,6 +2,8 @@
 title: "Introduction (مقدمة { #chapintro })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Introduction { #chapintro } (مقدمة { #chapintro })

@@ -2,6 +2,8 @@
 title: "Appendix I: Lox Grammar (الملحق الأول)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 هاهو ملحق كامل لقواعد لغة Lox النحوية. تضمّ الفصول التي تُقدّم كلّ جزء من

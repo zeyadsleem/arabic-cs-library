@@ -2,6 +2,8 @@
 title: "Probability theory 101 (نظرية الاحتمالات 101 {#probabilitychap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Probability Theory 101 {#probabilitychap } (نظرية الاحتمالات 101) {#probabilitychap }

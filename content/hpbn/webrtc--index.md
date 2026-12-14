@@ -2,6 +2,8 @@
 title: "WebRTC: الاتصال الفوري داخل المتصفح"
 lang: ar
 source: https://hpbn.co/webrtc
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

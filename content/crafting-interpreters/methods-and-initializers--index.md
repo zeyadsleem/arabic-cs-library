@@ -2,6 +2,8 @@
 title: "Methods and Initializers (الطرق والمُهيّئات)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > عندما تكون على أرض الرقص، لا شيء أمامك سوى الرقص.

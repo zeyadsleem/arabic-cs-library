@@ -2,6 +2,8 @@
 title: "Classes (الأصناف)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > لا يملك أحد الحق في أن يحبّ شيئًا أو يكرهه إن لم يكتسب معرفةً شاملة بطبيعته.

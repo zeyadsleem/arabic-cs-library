@@ -2,6 +2,8 @@
 title: "A Tree-Walk Interpreter (مفسّر تجوّل الشجرة)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 بهذا الجزء، نبدأ jlox، وهو أوّل **interpreter (المفسّر)** من بين الاثنين. لغات البرمجة موضوعٌ هائل يحتوي كمًّا

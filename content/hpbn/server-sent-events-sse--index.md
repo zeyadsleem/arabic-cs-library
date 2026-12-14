@@ -2,6 +2,8 @@
 title: "Server-Sent Events (SSE) (الأحداث المرسلة من الخادم)"
 lang: ar
 source: https://hpbn.co/server-sent-events-sse
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

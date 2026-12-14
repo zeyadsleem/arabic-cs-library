@@ -2,6 +2,8 @@
 title: "Welcome (ترحيب)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 قد تكون هذه بداية مغامرةٍ عظيمة. فـ**programming languages (اللّغات البرمجية)** تنصج بمساحةٍ هائلة للاستكشاف والعبث فيها.

@@ -2,6 +2,8 @@
 title: "Code as Data, Data as Code (الشيفرة بيانات والبيانات شيفرة { #codeanddatachap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Code as data, data as code { #codeanddatachap } (الشيفرة بيانات والبيانات شيفرة { #codeanddatachap })

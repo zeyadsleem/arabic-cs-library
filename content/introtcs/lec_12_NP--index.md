@@ -2,6 +2,8 @@
 title: "Polynomial time reductions (الاختزال في زمن متعدد الحدود {#reductionchap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Polynomial-time reductions {#reductionchap } (الاختزال في زمن متعدد الحدود) {#reductionchap }

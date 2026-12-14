@@ -2,6 +2,8 @@
 title: "Appendix II: Generated Syntax Tree Classes (الملحق الثاني)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 لمنفعة القارئ، هاهو الشيفرة التي يُنتجها [السكربت الصغير الذي بنيناه][generator]

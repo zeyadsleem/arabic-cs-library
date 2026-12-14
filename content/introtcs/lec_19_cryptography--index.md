@@ -2,6 +2,8 @@
 title: "Cryptography (التشفير { #chapcryptography  })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Cryptography (التشفير) { #chapcryptography  }

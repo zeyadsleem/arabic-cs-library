@@ -2,6 +2,8 @@
 title: "Types of Values (أنواع القيم)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > حين تكون دبّاً دماغه صغيرٌ جداً وتفكّر في الأشياء، تجد أحياناً

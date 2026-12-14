@@ -3,6 +3,8 @@ title: "Mathematical Background (الخلفية الرياضية)"
 lang: ar
 filename: "lec_00_1_math_background"
 chapternum: "1"
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Mathematical Background { #chapmath } (الخلفية الرياضية { #chapmath })

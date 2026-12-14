@@ -2,6 +2,8 @@
 title: "A Map of the Territory (خريطة الإقليم)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > عليك أن تملك خريطة، مهما كانت خشنة. وإلّا فقد تاهت في كلّ

@@ -2,6 +2,8 @@
 title: "Functions (الدوال)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > وبهذه الطريقة تعمل العقل البشري أيضاً -- بتراكم الأفكار القديمة في بنى جديدة

@@ -2,6 +2,8 @@
 title: "Interpreters (المفسّرات)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/interp/intro.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## 10. Interpreters (المفسّرات) {#interpreters}

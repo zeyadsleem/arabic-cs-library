@@ -2,6 +2,8 @@
 title: "Hash Tables (جداول التجزئة)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > هاش، س. لا يوجد تعريف لهذه الكلمة -- لا أحد يعرف ما هو الهاش.

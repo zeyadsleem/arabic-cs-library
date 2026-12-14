@@ -2,6 +2,8 @@
 title: "Chapter 3. Cryptographic Primitives (التشفير في الشبكات)"
 lang: ar
 source: https://security.systemsapproach.org/crypto.html
+author: "Larry Peterson and Bruce Davie"
+license: "CC BY-NC-ND 4.0"
 ---
 
 في الفصلين الأولين رأينا أنّ أمنَ الشبكات مسألةٌ متعدّدة الأوجه. ومن بين التهديدات (threats) الرئيسة التي يجب التصدّي لها أنّ البيانات المارّة عبر الشبكة عرضةٌ للقراءة أو للتعديل على يد مهاجم (attacker). أمّا التقنيةُ التأسيسية التي تُعالَج بها هذه التهديدات فهي علم التشفير (cryptography). ولهذا نبدأ دراستنا للمقاربات التقنية لأمن الشبكات بنظرةٍ عامّة على التشفير.

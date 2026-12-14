@@ -2,6 +2,8 @@
 title: "Strings (النصوص)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > «آه؟ كراهية بسيطة للعمل اليدوي؟» رفع الطبيب حاجبه.

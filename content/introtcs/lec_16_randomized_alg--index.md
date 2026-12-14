@@ -2,6 +2,8 @@
 title: "Probabilistic computation (الحساب الاحتمالي { #randomizedalgchap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Probabilistic computation { #randomizedalgchap } (الحساب الاحتمالي { #randomizedalgchap })

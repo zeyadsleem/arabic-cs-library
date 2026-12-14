@@ -2,6 +2,8 @@
 title: "Local Variables (المتغيّرات المحلّية)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > ومع أنّ الخيال يُجسّد<br />

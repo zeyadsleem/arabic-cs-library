@@ -2,6 +2,8 @@
 title: "Transport Layer Security (TLS) (أمان طبقة النقل)"
 lang: ar
 source: https://hpbn.co/transport-layer-security-tls
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

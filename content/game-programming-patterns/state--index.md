@@ -2,6 +2,8 @@
 title: "We've All Been There (الحالة)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ^title State

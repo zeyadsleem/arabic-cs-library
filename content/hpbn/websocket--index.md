@@ -2,6 +2,8 @@
 title: "WebSocket: اتصالات ثنائية الاتجاه"
 lang: ar
 source: https://hpbn.co/websocket
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

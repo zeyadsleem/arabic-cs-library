@@ -2,6 +2,8 @@
 title: "Building Blocks of TCP (الوحدات الأساسية لـ TCP)"
 lang: ar
 source: https://hpbn.co/building-blocks-of-tcp
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

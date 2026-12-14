@@ -2,6 +2,8 @@
 title: "Data Structures (بنى البيانات)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/ds/intro.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## 9. Data Structures (بنى البيانات) {#data-structures}

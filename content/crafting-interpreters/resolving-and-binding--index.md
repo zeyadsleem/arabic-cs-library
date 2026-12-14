@@ -2,6 +2,8 @@
 title: "Resolving and Binding (الحَلّ والربط)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > كلّ فترةٍ ما تجد نفسك في موقفٍ غريب. تدخله تدريجياً وعلى

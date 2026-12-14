@@ -2,6 +2,8 @@
 title: "Defining Computation (تعريف الحوسبة {#compchap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Defining computation {#compchap } (تعريف الحوسبة) {#compchap }

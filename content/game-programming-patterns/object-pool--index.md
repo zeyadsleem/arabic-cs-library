@@ -2,6 +2,8 @@
 title: "Intent (مجمّع الكائنات)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ^title مجمّع الكائنات

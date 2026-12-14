@@ -2,6 +2,8 @@
 title: "Primer on Browser Networking (مقدمة في شبكات المتصفح)"
 lang: ar
 source: https://hpbn.co/primer-on-browser-networking
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

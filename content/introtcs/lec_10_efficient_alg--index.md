@@ -2,6 +2,8 @@
 title: "Efficient computation (الحساب الكفؤ: مقدمة غير رسمية { #chapefficient })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Efficient computation: An informal introduction { #chapefficient } (الحساب الكفؤ: مقدمة غير رسمية { #chapefficient })

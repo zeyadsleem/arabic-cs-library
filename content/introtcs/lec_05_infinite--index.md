@@ -2,6 +2,8 @@
 title: "Functions with Infinite domains, Automata, and Regular expressions (دوال ذات مداخل لا نهائية، وآلات ذاتية، وتعبيرات نمطية { #chapinfinite })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Functions with Infinite domains, Automata, and Regular expressions { #chapinfinite } (دوال ذات مداخل لا نهائية، وآلات ذاتية، وتعبيرات نمطية { #chapinfinite })

@@ -2,6 +2,8 @@
 title: "The Prototype Design Pattern (النموذج الأولي)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ^title Prototype

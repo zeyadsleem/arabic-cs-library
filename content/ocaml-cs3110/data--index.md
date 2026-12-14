@@ -2,6 +2,8 @@
 title: "Data and Types (البيانات والأنواع)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/data/intro.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## 3. Data and Types (البيانات والأنواع) {#data-and-types}

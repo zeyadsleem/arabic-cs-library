@@ -2,6 +2,8 @@
 title: "Control Flow (التحكّم في المسار)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > المنطق، مثل الويسكي، يفقد أثره النافع إذا أُخذ

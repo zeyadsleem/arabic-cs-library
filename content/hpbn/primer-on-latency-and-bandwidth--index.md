@@ -2,6 +2,8 @@
 title: "Primer on Latency and Bandwidth (مقدمة في زمن الانتقال وعرض النطاق)"
 lang: ar
 source: https://hpbn.co/primer-on-latency-and-bandwidth
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Speed Is a Feature (السرعة ميزة)

@@ -2,6 +2,8 @@
 title: "Introduction (مقدمة)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > القصص الخيالية أكثر من صادقة: لا لأنها تخبرنا بأن التنانين موجودة،

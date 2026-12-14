@@ -2,6 +2,8 @@
 title: "XMLHttpRequest: طلبات الشبكة داخل المتصفح"
 lang: ar
 source: https://hpbn.co/xmlhttprequest
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

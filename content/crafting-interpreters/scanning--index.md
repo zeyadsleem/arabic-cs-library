@@ -2,6 +2,8 @@
 title: "Scanning (التحليل المعجمي)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > خذ لقماتٍ كبيرة. فكلّ ما يستحقّ فعله يستحقّ الإفراط فيه.

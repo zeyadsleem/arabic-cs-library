@@ -288,6 +288,19 @@
       <div class="aq-embed" data-quiz={quizFile}></div>
     {/if}
 
+    {#if book.license?.includes('BY-NC-ND')}
+      <!-- A reader who lands here from a search engine never sees the book's front
+           page, so the terms are printed on the page itself. The sentence is the one
+           the book landing page already carries, reused rather than rewritten. -->
+      <section class="attribution" aria-label="الإسناد والترخيص">
+        <p>{book.author} — {book.license}</p>
+        <p>ترجمة عربية غير رسمية وغير تجارية.</p>
+        {#if book.sourceUrl}
+          <p><a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">{book.sourceUrl}</a></p>
+        {/if}
+      </section>
+    {/if}
+
     <div class="prev-next">
       {#if prev}
         <a href={sectionPath(book.id, prev.chapter, prev.slug)}>
@@ -317,6 +330,8 @@
   .reader-aside[hidden] { display: none; }
   .tour-flyout { position: fixed; inset-inline-end: 1rem; top: 9rem; width: min(320px, calc(100vw - 2rem)); height: min(70dvh, 650px); overflow-y: auto; z-index: 50; padding: 1rem; background: var(--surface); border: 1px solid var(--rule-strong); box-shadow: 0 8px 24px #0002; }
   .reader-sheet--lab { max-width: none; }
+  .attribution { margin-block: 2rem 1rem; padding-block-start: .75rem; border-top: 1px solid var(--rule-strong); font-size: .9rem; color: var(--ink-soft); }
+  .attribution p { margin-block: .25rem; }
   .lesson-text :global(> h2:first-child) { display: none; }
   .lesson-split { display: grid; grid-template-columns: minmax(0, var(--text-track, 1fr)) 16px minmax(0, var(--code-track, 1fr)); gap: 1rem; align-items: stretch; min-width: 0; height: max(420px, calc(100dvh - 270px)); }
   .lesson-text { min-width: 0; overflow-y: auto; overscroll-behavior: contain; padding-inline-end: .75rem; font-size: 1.05rem; line-height: 1.9; }

@@ -2,6 +2,8 @@
 title: "Concurrency (التزامن)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/conc/intro.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## 7. Concurrency (التزامن) {#concurrency}

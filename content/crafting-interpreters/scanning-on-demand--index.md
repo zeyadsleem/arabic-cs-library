@@ -2,6 +2,8 @@
 title: "Scanning on Demand (التحليل المعجمي عند الطلب)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > الأدب ترتيباتٌ خاصةٌ في أسطرٍ أفقية، من ستةٍ وعشرين

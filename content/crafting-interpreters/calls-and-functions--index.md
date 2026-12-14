@@ -2,6 +2,8 @@
 title: "Calls and Functions (الاستدعاءات والدوال)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > يمكن حل أيّ مشكلة في علوم الحاسوب بمستوى آخر من الوصول غير المباشر. باستثناء مشكلة وجود

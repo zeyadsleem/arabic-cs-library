@@ -2,6 +2,8 @@
 title: "Compiling Expressions (ترجمة التعبيرات)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > في منتصف رحلة حياتي وجدتُ نفسي داخل غابة مظلمة

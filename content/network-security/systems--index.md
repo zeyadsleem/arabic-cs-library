@@ -2,6 +2,8 @@
 title: "Chapter 7. Subsystem Security (أمن الشبكات من منظور الأنظمة)"
 lang: ar
 source: https://security.systemsapproach.org/systems.html
+author: "Larry Peterson and Bruce Davie"
+license: "CC BY-NC-ND 4.0"
 ---
 
 بعد أن ركّزنا على كيفية استخدام لبنات التشفير والمصادقة (authentication) المتاحة لتأمين طبقة النقل بما ينفع جميع التطبيقات، نتحوّل الآن إلى أمثلة على كيفية تأمين الأنظمة الفرعية (subsystems) على حدة.

@@ -2,6 +2,8 @@
 title: "Chunks of Bytecode (قطع الشيفرة بايت)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > إن وجدتَ أنّك تصرف كلّ وقتك تقريبًا على النظرية، فابدأ توجيه بعض الانتباه إلى الأمور

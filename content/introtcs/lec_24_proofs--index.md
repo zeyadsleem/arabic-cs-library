@@ -2,6 +2,8 @@
 title: "Proofs and algorithms (البراهين والخوارزميات  { #chapproofs })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Proofs and algorithms { #chapproofs } (البراهين والخوارزميات  { #chapproofs })

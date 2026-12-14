@@ -2,6 +2,8 @@
 title: "Forest for the Trees (الوزن الخفيف)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ^title Flyweight

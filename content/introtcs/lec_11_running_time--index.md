@@ -2,6 +2,8 @@
 title: "Modeling running time (نمذجة زمن التنفيذ { #chapmodelruntime })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Modeling running time { #chapmodelruntime } (نمذجة زمن التنفيذ { #chapmodelruntime })

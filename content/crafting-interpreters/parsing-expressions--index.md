@@ -2,6 +2,8 @@
 title: "Parsing Expressions (تحليل التعبيرات)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > القواعد، التي تعرف كيف تتحكّم حتى في الملوك.

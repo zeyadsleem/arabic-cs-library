@@ -2,6 +2,8 @@
 title: "Global Variables (المتغيّرات العامة)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > لو فقط لاخترع اختراعٌ يعبّئ ذاكرةً في زجاجة، كما يحدث مع الرائحة. وهي لا تبهت أبدًا،

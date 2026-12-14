@@ -2,6 +2,8 @@
 title: "Representing Code (تمثيل الشيفرة)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > لسكان الغابة، لكلّ نوعٍ من أنواع الأشجار صوته إضافةً إلى

@@ -2,6 +2,8 @@
 title: "Mobile Networks (شبكات المحمول)"
 lang: ar
 source: https://hpbn.co/mobile-networks
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

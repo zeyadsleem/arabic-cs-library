@@ -2,6 +2,8 @@
 title: "Better Programming Through OCaml (برمجة أفضل بلغة OCaml)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/intro/intro.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## 1. Better Programming Through OCaml (برمجة أفضل بلغة OCaml) {#better-programming-through-ocaml}

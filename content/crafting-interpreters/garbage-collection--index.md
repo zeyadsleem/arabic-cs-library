@@ -2,6 +2,8 @@
 title: "Garbage Collection (جمع النفايات)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > أريد، أريد،<br />

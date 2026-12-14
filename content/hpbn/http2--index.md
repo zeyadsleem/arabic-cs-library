@@ -2,6 +2,8 @@
 title: "HTTP/2: بروتوكول HTTP الثاني"
 lang: ar
 source: https://hpbn.co/http2
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

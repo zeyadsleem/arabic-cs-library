@@ -2,6 +2,8 @@
 title: "A Virtual Machine (آلة افتراضية)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > السحرة يحمون أسرارهم لا لأنّها كبيرة ومهمّة، بل لأنّها صغيرة وتافهة إلى

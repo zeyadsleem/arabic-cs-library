@@ -2,6 +2,8 @@
 title: "Jumping Back and Forth (القفز ذهابًا وإيابًا)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > الترتيب الذي يتخيّله عقلنا أشبه بشبكة، أو بسُلّم، يُبنى لنيل شيء ما. لكن بعد ذلك عليك

@@ -2,6 +2,8 @@
 title: "Introduction to Wireless Networks (مقدمة في الشبكات اللاسلكية)"
 lang: ar
 source: https://hpbn.co/introduction-to-wireless-networks
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Ubiquitous Connectivity (الاتصال في كل مكان)

@@ -2,6 +2,8 @@
 title: "What is Software Architecture? (المعمارية والأداء والألعاب)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ^title المعمارية والأداء والألعاب

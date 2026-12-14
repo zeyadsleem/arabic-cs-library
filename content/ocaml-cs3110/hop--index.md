@@ -2,6 +2,8 @@
 title: "Higher-Order Programming (البرمجة من الرتبة العليا)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/hop/intro.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## 4. Higher-Order Programming (البرمجة من الرتبة العليا) {#higher-order-programming}

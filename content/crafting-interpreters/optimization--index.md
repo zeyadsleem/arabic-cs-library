@@ -2,6 +2,8 @@
 title: "Optimization (التحسين)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > أمسي المساء هو أفضل جزء في اليوم. لقد أدّيتَ عملك النهاري. والآن تستطيع أن

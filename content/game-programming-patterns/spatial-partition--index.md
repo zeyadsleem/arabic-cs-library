@@ -2,6 +2,8 @@
 title: "Intent (التقسيم المكاني)"
 lang: ar
 source: https://gameprogrammingpatterns.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ^title التقسيم المكاني

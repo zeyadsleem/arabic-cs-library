@@ -2,6 +2,8 @@
 title: "What if P equals NP? { #chappvsnp } (ماذا لو كان P=NP؟ { #chappvsnp })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # What if P equals NP? { #chappvsnp } (ماذا لو كان $\mathbf{P}=\mathbf{NP}$؟ { #chappvsnp })

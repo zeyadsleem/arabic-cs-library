@@ -2,6 +2,8 @@
 title: "Equivalent models of computation (نماذج حوسبة مكافئة { #chapequivalentmodels })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Equivalent models of computation { #chapequivalentmodels } (نماذج حوسبة مكافئة { #chapequivalentmodels })

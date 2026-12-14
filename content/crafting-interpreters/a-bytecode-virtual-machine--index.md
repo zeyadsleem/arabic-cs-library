@@ -2,6 +2,8 @@
 title: "A Bytecode Virtual Machine (آلة افتراضية لشيفرة البايت)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 علّمنا **interpreter (المفسّر)** المكتوب بلغة Java، وهو jlox، كثيرًا من أساسيات لغات البرمجة، لكنّ ما

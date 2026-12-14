@@ -2,6 +2,8 @@
 title: "HTTP/1.X: بروتوكول HTTP الأول"
 lang: ar
 source: https://hpbn.co/http1x
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

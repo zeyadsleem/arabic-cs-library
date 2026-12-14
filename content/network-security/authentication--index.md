@@ -2,6 +2,8 @@
 title: "Chapter 5. Authentication Protocols (المصادقة والتفويض)"
 lang: ar
 source: https://security.systemsapproach.org/authentication.html
+author: "Larry Peterson and Bruce Davie"
+license: "CC BY-NC-ND 4.0"
 ---
 
 لقد وصفنا حتى الآن كيف نشفّر الرسائل، وكيف نبني رموزَ مصادقة الرسائل، وكيف نوزّع المفاتيح. وقد يبدو أنّ كلّ ما عليك فعله لجعل بروتوكولٍ ما آمنًا هو إلحاقُ رمزِ مصادقةٍ بكلّ رسالة، وإذا أردت السرّية فتشفيرُ الرسالة.

@@ -2,6 +2,8 @@
 title: "Computation and Representation (الحوسبة والتمثيل {#chaprepres })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Computation and Representation {#chaprepres } (الحوسبة والتمثيل) {#chaprepres }

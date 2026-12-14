@@ -2,6 +2,8 @@
 title: "Superclasses (الأصناف الآباء)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > يمكنك اختيار أصدقائك لكنك لا تستطيع اختيار عائلتك، فهم يظلّون من دمك سواء

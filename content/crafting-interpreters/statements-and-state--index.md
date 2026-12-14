@@ -2,6 +2,8 @@
 title: "Statements and State (الجمل والحالة)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > طوال حياتي، اشتاق قلبي لأمرٍ لا أستطيع تسمّيته.

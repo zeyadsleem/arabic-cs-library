@@ -2,6 +2,8 @@
 title: "Primer on Web Performance (مقدمة في أداء الويب)"
 lang: ar
 source: https://hpbn.co/primer-on-web-performance
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

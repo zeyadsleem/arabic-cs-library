@@ -2,6 +2,8 @@
 title: "Optimizing Application Delivery (تحسين تسليم التطبيقات)"
 lang: ar
 source: https://hpbn.co/optimizing-application-delivery
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

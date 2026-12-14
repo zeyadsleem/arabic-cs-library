@@ -2,6 +2,8 @@
 title: "Quantum computing (الحساب الكمّي { #quantumchap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Quantum computing { #quantumchap } (الحساب الكمّي { #quantumchap })

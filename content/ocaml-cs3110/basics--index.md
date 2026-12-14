@@ -2,6 +2,8 @@
 title: "The Basics of OCaml (أساسيات OCaml)"
 lang: ar
 source: https://cs3110.github.io/textbook/chapters/basics/intro.html
+author: "Michael R. Clarkson et al."
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## 2. The Basics of OCaml (أساسيات OCaml) {#the-basics-of-ocaml}

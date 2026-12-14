@@ -2,6 +2,8 @@
 title: "Building Blocks of UDP (الوحدات الأساسية لـ UDP)"
 lang: ar
 source: https://hpbn.co/building-blocks-of-udp
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (مقدمة)

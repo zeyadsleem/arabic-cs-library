@@ -2,6 +2,8 @@
 title: "Closures (الإغلاقات)"
 lang: ar
 source: https://craftinginterpreters.com/
+author: "Robert Nystrom"
+license: "CC BY-NC-ND 4.0"
 ---
 
 > كما قال ذلك الرجل، لكل مسألة معقّدةٍ حلٌّ بسيط، وهو حلٌّ خاطئ.

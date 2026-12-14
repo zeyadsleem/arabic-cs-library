@@ -2,6 +2,8 @@
 title: "Modeling randomized computation (نمذجة الحساب الاحتمالي  { #chapmodelrand })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Modeling randomized computation { #chapmodelrand } (نمذجة الحساب الاحتمالي  { #chapmodelrand })

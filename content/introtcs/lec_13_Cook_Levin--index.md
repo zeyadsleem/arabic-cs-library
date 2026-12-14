@@ -2,6 +2,8 @@
 title: "NP, NP completeness, and the Cook-Levin Theorem (صنف NP والاكتمال في NP ومبرهنة كوك-ليفن {#cooklevinchap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # NP, NP completeness, and the Cook-Levin Theorem {#cooklevinchap } (صنف NP والاكتمال في NP ومبرهنة كوك-ليفن) {#cooklevinchap }

@@ -2,6 +2,8 @@
 title: "Brief History of HTTP (نبذة تاريخية عن HTTP)"
 lang: ar
 source: https://hpbn.co/brief-history-of-http
+author: "Ilya Grigorik"
+license: "CC BY-NC-ND 4.0"
 ---
 
 ## Introduction (المقدمة)

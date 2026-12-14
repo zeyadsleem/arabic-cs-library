@@ -2,6 +2,8 @@
 title: "Restricted computational models (نماذج الحوسبة المقيَّدة { #restrictedchap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Restricted computational models { #restrictedchap } (نماذج الحوسبة المقيَّدة { #restrictedchap })

@@ -2,6 +2,8 @@
 title: "Is every theorem provable? (هل كل مبرهنة قابلة للإثبات؟ { #godelchap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Is every theorem provable? { #godelchap } (هل كل مبرهنة قابلة للإثبات؟ { #godelchap })

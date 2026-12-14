@@ -2,6 +2,8 @@
 title: "Loops and infinity (الحلقات وما لا نهاية { #chaploops })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Loops and infinity { #chaploops } (الحلقات وما لا نهاية { #chaploops })

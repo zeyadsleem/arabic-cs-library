@@ -2,6 +2,8 @@
 title: "Syntactic sugar, and computing every function (السكر النحوي، وحساب كل دالة {#finiteuniversalchap })"
 lang: ar
 source: https://introtcs.org/
+author: "Boaz Barak"
+license: "CC BY-NC-ND 4.0"
 ---
 
 # Syntactic sugar, and computing every function {#finiteuniversalchap } (السكر النحوي، وحساب كل دالة) {#finiteuniversalchap }
