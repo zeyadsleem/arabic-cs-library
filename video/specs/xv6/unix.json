@@ -216,7 +216,7 @@
    "title_px": 96,
    "byline": "الفصل الثاني",
    "url": "/book/xv6/first/index/",
-   "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية",
+   "note": "xv6 — نظام يونكس تعليمي — Russ Cox, Frans Kaashoek and Robert Morris (MIT) · الترجمة العربية · opensource.org/licenses/MIT",
    "reveal_at": "auto",
    "narration": "وفي الفصل التالي ننزل درجة إلى الداخل: كيف ينظّم xv6 نفسه؟ النواة، والعزل، وأوّل عمليّة. تابع معنا.",
    "duration": 11.7
