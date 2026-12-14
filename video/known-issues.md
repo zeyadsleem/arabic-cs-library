@@ -236,3 +236,13 @@ and will call a correct card wrong, or a wrong one correct. The page's own
 title is the `title` field of `src/lib/generated/sections/<book>__<chapter>--<slug>.json`,
 which is the frontmatter title of the content file and carries the printed
 chapter number. The two are never compared.
+
+## origin/main is stale here, so never diff a branch against it
+
+Every push in this repo goes to an explicit URL, so the push never moves the
+`origin/main` tracking ref. A `git diff origin/main <branch>` then invents
+deletions: the branch appears to drop `scripts/video/qc.py`, the video tests
+and half of `static/media`, because the ref is simply older than the work on
+main. Nothing is wrong with the branch. Compare a branch against `HEAD`, or
+fetch origin first and use the refreshed ref, and treat a diff that deletes the
+gates as a stale ref until proven otherwise.
