@@ -1824,6 +1824,16 @@
       "sha256": "4c663f0ec01a14eebdac844e7592ca4a029bc688c46c7fa150f05eee99896561",
       "added": "2026-12-13"
     },
+    "/book/ostep/vm-tlbs/index/": {
+      "label": "الفيديو التاسع عشر · ترجمات أسرع عبر مخازن الترجمة المؤقتة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-tlbs--index.mp4",
+      "poster": "/media/ostep/vm-tlbs--index-poster.jpg",
+      "captions": "/media/ostep/vm-tlbs--index.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3905119,
+      "sha256": "f87f004e95722ea9f3f73eb64263799ee6404719fbbd11cf41c6c2da32729340",
+      "added": "2026-12-13"
+    },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/patterns-dev--vanilla--bundle-splitting.mp4",
@@ -2134,6 +2144,16 @@
       "bytes": 3365991,
       "sha256": "cf0b17fac723058962a1c4bc2660a6a70a5be2f655f245aed4b3f4dfaac2b8cd",
       "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index/": {
+      "label": "الفيديو العشرون · الفهارس الجزئية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-partial-and-filtered-indexes.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes--index.ar.vtt",
+      "duration": "2:24",
+      "bytes": 3682191,
+      "sha256": "2d64dcbec22dbec5c9cfa218ba8317d555c0f4980ad2b4e08b81ce412f004593",
+      "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index/": {
       "label": "الفيديو السابع عشر · أكبر وأصغر و BETWEEN",
