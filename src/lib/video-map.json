@@ -364,12 +364,12 @@
     },
     "/book/better-auth/getting-started/index/": {
       "label": "الفيديو الأول · مقدمة إلى Better Auth",
-      "src": "https://archive.org/download/arabic-cs-library-videos/better-auth--getting-started--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--getting-started--index-v2.mp4",
       "poster": "/media/better-auth/getting-started--index-poster.jpg",
       "captions": "/media/better-auth/getting-started--index.ar.vtt",
-      "duration": "2:58",
-      "bytes": 5847724,
-      "sha256": "47dcf15ad13d8e59f109fe7328950704888fcc6dd41b5db93044e1a9a13b1719",
+      "duration": "1:53",
+      "bytes": 2648505,
+      "sha256": "5607df8dc70345513821f13c89f34a66d9c5953a804e38338806867f4e6829a5",
       "added": "2026-12-12"
     },
     "/book/crafting-interpreters/scanning/index/": {
@@ -1724,12 +1724,12 @@
     },
     "/book/mit-6100l/lecture-06/index/": {
       "label": "الفيديو السادس · البحث بالتنصيف",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-06--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-06--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-06--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-06--index.ar.vtt",
       "duration": "2:40",
-      "bytes": 4221468,
-      "sha256": "90fabf7a41b14eb41fe88a9ebce6df8194ebfeaa2ff1759b7118979308feb5c9",
+      "bytes": 4262993,
+      "sha256": "7713afe78c28457e16fe55c15e7c41cd1e0c125eea7793fe423f4de49fa5a188",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-07/index/": {
@@ -1744,12 +1744,12 @@
     },
     "/book/mit-6100l/lecture-08/index/": {
       "label": "الفيديو الثامن · الدوال ككائنات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-08--index-v2-2a1d7169.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-08--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-08--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-08--index.ar.vtt",
       "duration": "2:39",
-      "bytes": 4079336,
-      "sha256": "583b700e74eef201aafabee8273222c356e23f9ff1f73a570fedf47bd9586776",
+      "bytes": 4093697,
+      "sha256": "4431587d7c1c9f488a1d82dfd8f929fb48f59b239dd9346027132848fe97ce15",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-09/index/": {
@@ -3305,6 +3305,16 @@
       "bytes": 4348058,
       "sha256": "0a3153a5695a4358c723503f34843ccca24aa7f7a090e21145efa3fb1ea25944",
       "added": "2026-12-14"
+    },
+    "/book/ostep/vm-smalltables/index/": {
+      "added": "2026-12-14",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-smalltables--index-v2.mp4",
+      "poster": "/media/ostep/vm-smalltables--index-poster.jpg",
+      "captions": "/media/ostep/vm-smalltables--index.ar.vtt",
+      "duration": "3:36",
+      "bytes": 5612090,
+      "sha256": "a4007b4ae6a7d410c0b0d33b43eba7c2caa91830b7e43adca72657af7f465e13",
+      "label": "الفيديو العشرون · جداول أصغر"
     }
   }
 }
