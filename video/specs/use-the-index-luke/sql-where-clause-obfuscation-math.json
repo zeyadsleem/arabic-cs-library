@@ -1,0 +1,156 @@
+{
+  "id": "use-the-index-luke/sql-where-clause-obfuscation-math--index",
+  "book": "use-the-index-luke",
+  "title": "Math (الرياضيات)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Chapter by chapter · Math in the where clause (فصلًا فصلًا · الرياضيات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.413
+  },
+  "provenance": {
+    "page": "content-src/use-the-index-luke/sql-where-clause-obfuscation-math.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-math-p01",
+      "eyebrow": "عملية حسابية في البند",
+      "eyebrow_en": "An operation in the clause",
+      "title": "الرياضيات",
+      "title_en": "Math",
+      "title_px": 108,
+      "byline": "قواعد البيانات لا تحلّ المعادلات",
+      "lede": "الحساب في التطبيق، لا في بند where.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "أمثلة على الحساب"
+        },
+        {
+          "value": "1",
+          "label": "نتيجة: لا فهرس"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هناك فئة أخرى من التعتيم ذكية، ولا تستخدم تعبيرات منطقية بل عملية حسابية. وهي تمنع الاستخدام السليم للفهرس بنفس الطريقة التي رأيناها."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-math-p02",
+      "kicker": "المثال الأول",
+      "kicker_en": "The first example",
+      "title": "عمود داخل طرح",
+      "title_en": "A column inside a subtraction",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "البحث على نتيجة الطرح لا على العمود"
+      ],
+      "code": "SELECT numeric_number\n  FROM table_name\n WHERE numeric_number - 1000 > ?",
+      "code_caption": "فلا يصلح الفهرس على العمود",
+      "reveal_at": "auto",
+      "narration": "خذ هذا الشرط: العمود ناقص ألف أكبر من قيمة. هل يمكنه استخدام فهرس على العمود؟ لا، لأن البحث على نتيجة الطرح لا على العمود. والنتيجة نفسها يمكن كتابتها دون طرح أصلًا.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-math-p03",
+      "kicker": "الحل",
+      "kicker_en": "Move the arithmetic",
+      "title": "انقل الحساب",
+      "title_en": "Move the arithmetic over",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "العمود أكبر من القيمة زائد ألف",
+        "فالمقارنة على العمود مباشرة",
+        "والنتيجة لا تتغيّر"
+      ],
+      "reveal_at": "auto",
+      "narration": "والحل أن تنقل الحساب إلى الطرف الآخر: العمود أكبر من القيمة زائد ألف. فالنتيجة لا تتغيّر، لكن المقارنة صارت على العمود مباشرة، فيصلح الشرط كمسند وصول."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-math-p04",
+      "kicker": "المثال الثاني",
+      "kicker_en": "The second example",
+      "title": "معادلة بين عمودين",
+      "title_en": "An equation between columns",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "الطرفان تعبيران، وأي ترتيب لن يخدمها"
+      ],
+      "code": "SELECT a, b\n  FROM table_name\n WHERE 3*a + 5 = b",
+      "code_caption": "لا مسند وصول، مهما اخترت من ترتيب",
+      "reveal_at": "auto",
+      "narration": "والمثال الثاني أعقد: ثلاثة في العمود الأول زائد خمسة يساوي العمود الثاني. وهذه معادلة لا يراها الفهرس، لأن الطرفين تعبيران لا عمودان، فأي ترتيب تختاره لن يخدمها.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-math-p05",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "العمود وحده في طرف",
+      "title_en": "The column alone on one side",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اترك العمود وحده في طرف",
+        "وانقل كل حساب إلى الطرف الآخر",
+        "فالمُحسِّن يقارن قيمًا لا معادلات"
+      ],
+      "reveal_at": "auto",
+      "narration": "والقاعدة واحدة: اترك العمود وحده في طرف، وانقل كل حساب إلى الطرف الآخر. فالمُحسِّن يقارن قيمًا لا معادلات، ولا يحلّ الجبر نيابة عنك."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-math-p06",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "الحساب خارج البند",
+      "title_en": "Do the maths outside",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الحساب مكانه التطبيق لا البند",
+        "والعمود المكشوف شرط في كل نمط",
+        "وإن لزم تعبير فافهرسه"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: الحساب مكانه التطبيق لا البند. والعمود المكشوف شرط في كل نمط رأيناه. وإن لزم تعبير، فافهرس التعبير نفسه واستخدمه دائمًا."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-math-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأداء وقابلية التوسّع",
+      "title_en": "Performance and Scalability",
+      "title_px": 76,
+      "byline": "الفصل التالي · الأداء وقابلية التوسع",
+      "url": "/book/use-the-index-luke/sql-testing-scalability/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وبهذا ينتهي قسم الشروط المُعتَّمة. وفي القسم التالي ننتقل من الشكل إلى القياس: كيف نختبر الأداء وقابلية التوسّع."
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "checked": 88,
- "specs": 348,
- "note": "The floor check_spec holds closing-card chapter coverage to on a full run. Raise it when a run reports a higher count; a full run that drops below it fails, because cards the reader no longer recognises would otherwise go unexamined in silence. A run over fewer specs than this is a worker run and is exempt."
+ "checked": 87,
+ "specs": 365,
+ "note": "The floor check_spec holds closing-card chapter coverage to on a full run. Raise it when a run reports a higher count; a full run that drops below it fails, because cards the reader no longer recognises would otherwise go unexamined in silence. A run over fewer specs than this is a worker run and is exempt. Corrected 14 Dec 2026: the previous 88 over 348 had never been produced by a run. At the commit that recorded it the same command reported 81 checked over 329 specs, and every run since was exempt as partial because 340 was still below 348. The first full run at 365 specs reports 87, so the recorded number was wrong in both halves and coverage has risen, not fallen."
 }

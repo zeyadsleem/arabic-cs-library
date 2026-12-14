@@ -1,0 +1,233 @@
+{
+ "id": "use-the-index-luke/sql-testing-scalability-data-volume--index",
+ "book": "use-the-index-luke",
+ "title": "Performance Impacts of Data Volume (آثار حجم البيانات في الأداء)",
+ "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+ "head_right": "Chapter by chapter · Testing scalability (فصلًا فصلًا · اختبار قابلية التوسّع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content-src/use-the-index-luke/sql-testing-scalability-data-volume.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p01",
+   "eyebrow": "قابلية التوسّع بالقياس",
+   "eyebrow_en": "Scalability, measured",
+   "title": "أثر حجم البيانات",
+   "title_en": "Performance Impacts of Data Volume",
+   "title_px": 80,
+   "byline": "البيانات تتضاعف، والزمن لا يتضاعف معها بالتساوي",
+   "lede": "والنسبة بينهما هي السؤال.",
+   "stats": [
+    {
+     "value": "100×",
+     "label": "حجم البيانات"
+    },
+    {
+     "value": "20×",
+     "label": "زمن الاستعلام الأبطأ"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "لحجم البيانات أثر كبير في الأداء. والسؤال المفتاحي هو: إذا تضاعف حجم البيانات، فما مقدار الأثر؟ وهل يمكن تحسين هذه النسبة؟"
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p02",
+   "kicker": "الاستعلام",
+   "kicker_en": "The query",
+   "title": "عدّ الصفوف بشرطين",
+   "title_en": "One count, two conditions",
+   "title_px": 80,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "استعلام واحد على جدول واحد",
+    "بشرطين على العمودين section و id2",
+    "وفهرسان مختلفان له"
+   ],
+   "reveal_at": "auto",
+   "narration": "المثال استعلام واحد يعدّ الصفوف في جدول واحد. له شرطان، على العمود section والعمود id2، وقد اختُبر بفهرسين مختلفين."
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p03",
+   "kicker": "عمود يتحكم بالحجم",
+   "kicker_en": "The column that sets the size",
+   "title": "قيمة section تحدّد النطاق",
+   "title_en": "Section sets the scale",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كلما كبر الرقم كبر عدد الصفوف",
+    "فنقيس الزمن عند أحجام متزايدة",
+    "لا عند حجم واحد"
+   ],
+   "reveal_at": "auto",
+   "narration": "وللعمود section غرض خاص هنا: قيمته تتحكم في عدد الصفوف التي يختارها الاستعلام. فكلما كبر الرقم كبر النطاق، ونقيس الزمن عند أحجام متزايدة."
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p04",
+   "kicker": "نقطة واحدة",
+   "kicker_en": "One data point",
+   "title": "كلا الفهرسين سريع هنا",
+   "title_en": "Both are fast here",
+   "title_px": 80,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "أقل من عُشر ثانية لكليهما",
+    "والفرق بينهما واضح",
+    "لكنها نقطة بيانات واحدة"
+   ],
+   "reveal_at": "auto",
+   "narration": "في الاختبار الأول كان كلا الفهرسين سريعًا، أقل من عُشر ثانية. لكن ذلك نقطة بيانات واحدة فقط، ولا تكفي للحكم على قابلية التوسّع."
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p05",
+   "kicker": "عند مئة ضعف",
+   "kicker_en": "At a hundred times",
+   "title": "مرتان مقابل عشرين",
+   "title_en": "Twice against twenty",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الاستعلام الأسرع تضاعف مرتين",
+    "والأبطأ تضاعف عشرين مرة",
+    "إلى أكثر من ثانية"
+   ],
+   "reveal_at": "auto",
+   "narration": "وعندما صار حجم البيانات مئة ضعف، احتاج الاستعلام الأسرع أكثر من ضعف زمنه الأصلي. أما الأبطأ فارتفع عشرين ضعفًا، إلى أكثر من ثانية."
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p06",
+   "kicker": "الاستعلام",
+   "kicker_en": "The query",
+   "title": "ما قسناه",
+   "title_en": "What we measured",
+   "title_px": 80,
+   "code_caption": "الاستعلام الذي قِيس بالفهرسين",
+   "code": "SELECT count(*)\n  FROM scale_data\n WHERE section = ?\n   AND id2 = ?",
+   "reveal_at": "auto",
+   "narration": "هذا هو الاستعلام الذي قسناه. لاحظ أن الشرطين على عمودين مختلفين، وأن ترتيب الأعمدة في تعريف الفهرس هو ما سيحدد أي الشرطين يصبح مُسند وصول، وأيهما يبقى ترشيحًا."
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p07",
+   "kicker": "الفهران",
+   "kicker_en": "The two indexes",
+   "title": "الفرق في موضع العمود",
+   "title_en": "Same size, different order",
+   "title_px": 80,
+   "code_caption": "الفهران المستخدمان في الاختبار",
+   "code": "CREATE INDEX scale_slow ON scale_data (section, id1, id2);\nCREATE INDEX scale_fast ON scale_data (section, id2, id1);",
+   "reveal_at": "auto",
+   "narration": "وهذان هما الفهرسان. كلاهما يبدأ بعمود section، وكلاهما بالحجم نفسه، والفرق كله في موضع العمود id2. في الأول يفصله العمود id1 عن الموضع الثاني، وفي الثاني هو الثاني مباشرة."
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p08",
+   "kicker": "المُسندان",
+   "kicker_en": "The two predicates",
+   "title": "وصول مقابل ترشيح",
+   "title_en": "Access against filter",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مُسند الوصول يضيّق النطاق قبل القراءة",
+    "ومُسند الترشيح يُفحص بعدها",
+    "وخطة التنفيذ تعرض الفرق"
+   ],
+   "reveal_at": "auto",
+   "narration": "مُسند الوصول يضيّق نطاق الفهرس قبل القراءة، ومُسند الترشيح يُفحص بعد أن تُقرأ الصفوف. وهذا الفرق هو كل الفرق بين الفهرسين، ويظهر في قسم المُسندات بخطة التنفيذ."
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p09",
+   "kicker": "سبب النمو",
+   "kicker_en": "Why it grows",
+   "title": "يُقرأ القسم كله",
+   "title_en": "The whole section is read",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "البطيء يقرأ كل صف في القسم",
+    "ثم يستبعد ما لا يطابق id2",
+    "والسريع يقرأ المطابق فقط"
+   ],
+   "reveal_at": "auto",
+   "narration": "بالفهرس البطيء تُقرأ كل صفوف القسم ثم يُستبعد ما لا يطابق id2. وبالسريع تُستخدم الشروط كلها كمُسندات وصول، فينمو الزمن مع عدد الصفوف المختارة."
+  },
+  {
+   "template": "section",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p10",
+   "kicker": "تحذير",
+   "kicker_en": "The warning",
+   "title": "ترشيح ينفجر لاحقًا",
+   "title_en": "A filter that blows up later",
+   "title_px": 78,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مُسند الترشيح كقنبلة موقوتة",
+    "ينفجر عند نمو البيانات",
+    "وبيانات قليلة تخفي أثره"
+   ],
+   "reveal_at": "auto",
+   "narration": "ومُسند الترشيح يشبه قنبلة موقوتة: قد ينفجر في أي وقت. والاختبار على بيانات قليلة يخفي هذا الأثر، لأن القسم صغير في الحالتين."
+  },
+  {
+   "template": "takeaway",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p11",
+   "eyebrow": "الدرس الباقي",
+   "eyebrow_en": "The lesson that stays",
+   "title": "قِس عند أحجام متزايدة",
+   "title_en": "Measure as it grows",
+   "title_px": 88,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "قيمة أداء واحدة لا تكفي",
+    "وموضع العمود يحدد النمو",
+    "والفرق يظهر عند الحجم لا قبله"
+   ],
+   "reveal_at": "auto",
+   "narration": "وما يستحق أن يبقى: قيمة أداء واحدة لا تكفي للحكم. قِس عند أحجام متزايدة، وانظر إلى موضع العمود في الفهرس، فهو الذي يحدد كيف ينمو الزمن."
+  },
+  {
+   "template": "closing",
+   "id": "use-the-index-luke-sql-testing-scalability-data-volume-p12",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حمل النظام",
+   "title_en": "System Load",
+   "title_px": 100,
+   "byline": "الصفحة التالية · حمل النظام",
+   "url": "/book/use-the-index-luke/sql-testing-scalability-system-load/index/",
+   "note": "Use The Index, Luke — use-the-index-luke.com",
+   "reveal_at": "auto",
+   "narration": "وفي الصفحة التالية نغيّر العامل: ليس حجم البيانات وحده، بل حمل النظام نفسه، وكيف يتغيّر الزمن حين يتقاسم الاستعلام الجهاز مع غيره."
+  }
+ ]
+}
