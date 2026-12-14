@@ -231,7 +231,7 @@
       "title_px": 96,
       "byline": "الفصل العشرون · الترقيم الصفحي: جداول أصغر",
       "url": "/book/ostep/vm-smalltables/index/",
-      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "note": "Operating Systems: Three Easy Pieces — Arpaci-Dusseau",
       "id": "ostep-vm-tlbs-p11",
       "narration": "بهذا صارت الترجمة سريعة في الحالة الشائعة. في الفصل التالي نعود إلى الجداول نفسها: كيف نصغّرها بعد أن كبرت؟",
       "reveal_at": "auto",

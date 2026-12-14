@@ -1,0 +1,190 @@
+{
+  "id": "ostep/threads-dialogue--index",
+  "book": "ostep",
+  "title": "Dialogue: Concurrency (حوار: التزامن)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 34 · Dialogue: Concurrency (حوار: التزامن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.955
+  },
+  "provenance": {
+    "page": "content/ostep/threads-dialogue--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-34-p01",
+      "template": "title",
+      "eyebrow": "الفصل الرابع والثلاثون",
+      "eyebrow_en": "Chapter 34",
+      "title": "حوار: التزامن",
+      "title_en": "Dialogue: concurrency",
+      "title_px": 88,
+      "byline": "خلاصة على لسان طالب وأستاذ",
+      "lede": "طالب أنهكه التفكير في كل طريقة تتشابك بها الخيوط، وأستاذ يعترف بأن الشيفرة المتزامنة صعبة حتى على من كتبها أولًا. الحوار ينتهي بثلاث نصائح عملية لا بحزمة تقنيات.",
+      "stats": [
+        {
+          "value": "بسيط",
+          "label": "أبقِه بسيطًا"
+        },
+        {
+          "value": "لازم",
+          "label": "لا تزامن بلا حاجة"
+        },
+        {
+          "value": "صيغ",
+          "label": "اطلب التوازي مبسّطًا"
+        }
+      ],
+      "narration": "طالب أنهكه التفكير في كل طريقة يمكن أن تتشابك بها الخيوط، وأستاذ يعترف بأن الشيفرة المتزامنة صعبة حتى على من كتبها أولًا. وينتهي الحوار بثلاث نصائح عملية لا بحزمة تقنيات.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-34-p02",
+      "template": "section",
+      "kicker": "الحوار · الصعوبة",
+      "kicker_en": "The dialogue · the difficulty",
+      "title": "خمسة أسطر",
+      "title_en": "Five lines",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "بضعة أسطر تصير عصيّة على الفهم",
+        "حين يدخل التنفيذ المتزامن",
+        "وحتى أوائل الأوراق كانت خاطئة",
+        "فالصعوبة في طبيعة المسألة"
+      ],
+      "narration": "بضعة أسطر من الشيفرة تصير شبه مستحيلة الفهم حين يكون التنفيذ المتزامن طرفًا في الأمر. وحتى أوائل الأوراق البحثية في الخوارزميات المتزامنة كانت خاطئة أحيانًا، فالصعوبة في طبيعة المسألة لا في كاتبها.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-34-p03",
+      "template": "section",
+      "kicker": "النصيحة الأولى",
+      "kicker_en": "First piece of advice",
+      "title": "أبقِه بسيطًا",
+      "title_en": "Keep it simple",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تجنّب التفاعلات المعقّدة",
+        "واستخدم أنماطًا معروفة ومجرّبة",
+        "قفل بسيط أو طابور منتج ومستهلك",
+        "فهذه تحفظ لك صحتك"
+      ],
+      "narration": "النصيحة الأولى أن تُبقي الأمر بسيطًا: تجنّب التفاعلات المعقّدة بين الخيوط، واستخدم أنماطًا معروفة ومجرّبة كالقفل البسيط وطابور المنتج والمستهلك. فهذه الأنماط تحفظ لك صحتك قبل أن تحفظ لك شيفرتك.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-34-p04",
+      "template": "section",
+      "kicker": "النصيحة الثانية",
+      "kicker_en": "Second piece of advice",
+      "title": "لا تزامن بلا حاجة",
+      "title_en": "No needless concurrency",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "لا تستخدم التزامن إلا حين يلزم",
+        "فتجنّبه إن أمكن أصلًا",
+        "ولا شيء أسوأ من التحسين المبكر",
+        "فلماذا نضيف خيوطًا لا نحتاجها؟"
+      ],
+      "narration": "النصيحة الثانية ألا تستخدم التزامن إلا حين يلزم استخدامًا مطلقًا، وأن تتجنّبه إن أمكن. فلا شيء أسوأ من التحسين المبكر، ولماذا نضيف خيوطًا إن كنا لا نحتاجها؟",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-34-p05",
+      "template": "section",
+      "kicker": "النصيحة الثالثة",
+      "kicker_en": "Third piece of advice",
+      "title": "اطلب التوازي مبسّطًا",
+      "title_en": "Ask for parallelism simply",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "إن احتجت التوازي فاطلبه بصيغة أبسط",
+        "كـ Map-Reduce في تحليل البيانات",
+        "فتنال التوازي بلا أقفال",
+        "وبلا متغيّرات شرط"
+      ],
+      "narration": "النصيحة الثالثة أن تطلب التوازي في صيغ مبسّطة إن كنت تحتاجه حقًا، مثل Map-Reduce في تحليل البيانات. فتنال التوازي دون أن تلمس الأقفال ومتغيّرات الشرط وما شابهها.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-34-p06",
+      "template": "section",
+      "kicker": "الحوار · الأمل",
+      "kicker_en": "The dialogue · the hope",
+      "title": "أدوات ثم نماذج",
+      "title_en": "Tools, then models",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الأدوات وحدها لا تكفي",
+        "فالنمط الذي تعرفه هو ما ينفع",
+        "والقارئ الجيد يقرأ الشيفرة بحثًا عن النمط",
+        "لا عن كل سطر على حدة"
+      ],
+      "narration": "الأدوات وحدها لا تكفي، فما ينفعك في العمل هو النمط الذي تعرفه ويُعرف. والقارئ الجيد يقرأ الشيفرة المتزامنة بحثًا عن النمط، لا باحثًا في كل سطر على حدة.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-34-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث نصائح",
+      "title_en": "Three pieces of advice",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "أبقِه بسيطًا وأنماطًا معروفة",
+        "ولا تزامن بلا حاجة",
+        "واطلب التوازي في صيغة مبسّطة"
+      ],
+      "note": "التالي: الحفظ، وأول محادثة عنه.",
+      "narration": "ثلاث نصائح تبقى: أبقِ التزامن بسيطًا على أنماط معروفة، ولا تستخدمه بلا حاجة، واطلب التوازي في صيغة مبسّطة إن احتجته. بها تكتب شيفرة متزامنة يمكنك أن تدافع عنها.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-34-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ندخل الحفظ",
+      "title_en": "Into persistence",
+      "title_px": 96,
+      "byline": "الفصل الخامس والثلاثون · حوار حول الاستمرارية",
+      "url": "/book/ostep/dialogue-persistence/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
+      "narration": "بهذا أُغلق قسم التزامن على نصائح لا على تقنيات. ومن هنا ننتقل إلى الحفظ، أي كيف تبقى البيانات بعد انقطاع الكهرباء، وأول ما نلقاه حوار حول الاستمرارية.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}
