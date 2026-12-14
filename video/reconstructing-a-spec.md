@@ -270,3 +270,15 @@ card whose words and type were right.
 Compare at the scene's end, a few tenths of a second before the cut, and render the
 card with every reveal done. The same card then reads what the delivered card reads.
 A card that still differs after that has a real difference in it.
+
+## A mixed-script title and the renderer's base direction
+
+A closing card whose title starts in Latin and continues in Arabic lays out in
+whatever base direction its renderer declares. The kinney theme declares none and
+relies on `dir="auto"`, so "TypeScript للويب الكامل" came out left to right and the
+card read 5.52; `direction:rtl` on the title brought it to 1.18.
+
+That is a property of the renderer, not of the card. The go-tour and ostep renderer
+emits `<html dir="rtl" lang="ar">` with no `auto` anywhere, so the same title lays
+out correctly there and needs no override. Check the base direction before adding
+one, and do not carry the override to a deck that already declares RTL.
