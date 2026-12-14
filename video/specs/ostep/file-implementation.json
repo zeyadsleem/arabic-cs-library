@@ -1,0 +1,191 @@
+{
+  "id": "ostep/file-implementation--index",
+  "book": "ostep",
+  "title": "File System Implementation (تنفيذ نظم الملفات)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 40 · File System Implementation (تنفيذ نظم الملفات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.304
+  },
+  "provenance": {
+    "page": "content/ostep/file-implementation--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--file-implementation--index.mp4, 142.632 s): scene boundaries read off the file's own cuts, so the durations sum to its length"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-40-p01",
+      "template": "title",
+      "eyebrow": "الفصل الأربعون",
+      "eyebrow_en": "Chapter 40",
+      "title": "تنفيذ نظم الملفات",
+      "title_en": "File system implementation",
+      "title_px": 88,
+      "byline": "نظام بسيط جدًا",
+      "lede": "نظام ملفات كامل مبني على قطاعات فقط: كتلة عظمى، وخريطة مساحة حرة، وعقد فهرسة، وأدلّة. وهنا نرى كيف يُترجَم اسم ملف إلى بايتات على القرص.",
+      "stats": [
+        {
+          "value": "عقدة",
+          "label": "ما يصف الملف"
+        },
+        {
+          "value": "كتلة",
+          "label": "وحدة القراءة"
+        },
+        {
+          "value": "مسار",
+          "label": "من الاسم إلى البايت"
+        }
+      ],
+      "narration": "نظام ملفات كامل مبني على قطاعات فقط: كتلة عظمى، وخريطة مساحة حرة، وعقد فهرسة، وأدلّة. وهذا الفصل يعرض كيف يُترجَم اسم ملف إلى بايتات على القرص، وكيف يُكتب ملف ويُقرأ.",
+      "reveal_at": "auto",
+      "duration": 19.8
+    },
+    {
+      "id": "ostep-40-p02",
+      "template": "section",
+      "kicker": "القسمان 40.1 و40.2",
+      "kicker_en": "Sections 40.1 and 40.2",
+      "title": "القرص مصفوفة",
+      "title_en": "The disk as an array",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "فكر في القرص كتلة بعد كتلة",
+        "والكتلة أربعة كيلوبايت",
+        "وفيها كتلة عظمى أولًا",
+        "ثم خريطة المساحة الحرة"
+      ],
+      "narration": "فكّر في القرص كتلة بعد كتلة، والكتلة أربعة كيلوبايت في هذا النظام. وفي أول القرص كتلة عظمى تصف النظام كله، ثم خريطة المساحة الحرة، ثم ما تبقى عقد فهرسة وبيانات.",
+      "reveal_at": "auto",
+      "duration": 19.15
+    },
+    {
+      "id": "ostep-40-p03",
+      "template": "section",
+      "kicker": "القسم 40.3 · العقدة",
+      "kicker_en": "Section 40.3 · The inode",
+      "title": "ما تعرفه العقدة",
+      "title_en": "What the inode knows",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "حجم الملف وملكه وأوقاته",
+        "وصلاحياته وعدد روابطه",
+        "وأين كتل بياناته",
+        "ولا تعرف اسمها"
+      ],
+      "narration": "العقدة الفهرسة تعرف حجم الملف ومالكه وأوقاته وصلاحياته وعدد روابطه، وتعرف أين كتل بياناته. لكنها لا تعرف اسم الملف، لأن الاسم يسكن في الدليل لا في العقدة.",
+      "reveal_at": "auto",
+      "duration": 17.75
+    },
+    {
+      "id": "ostep-40-p04",
+      "template": "section",
+      "kicker": "القسم 40.4 · الدليل",
+      "kicker_en": "Section 40.4 · Directories",
+      "title": "أسماء وعقد",
+      "title_en": "Names and numbers",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الدليل قائمة أزواج",
+        "اسم ورقم عقدة",
+        "والبحث يمر في القائمة",
+        "ثم يقرأ العقدة"
+      ],
+      "narration": "الدليل قائمة من أزواج: اسم ورقم عقدة. فالبحث عن ملف يمرّ على أسماء الدليل حتى يجد الاسم، ثم يقرأ العقدة التي يحمل رقمها، ومنها يصل إلى البيانات.",
+      "reveal_at": "auto",
+      "duration": 16.4
+    },
+    {
+      "id": "ostep-40-p05",
+      "template": "section",
+      "kicker": "القسم 40.6 · المسار",
+      "kicker_en": "Section 40.6 · The access path",
+      "title": "كم قراءة للفتح",
+      "title_en": "How many reads to open",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الدليل الجذر ثم دليل بعد دليل",
+        "ثم عقدة الملف",
+        "وكل خطوة قراءة من القرص",
+        "والذاكرة المؤقتة تخفف"
+      ],
+      "narration": "فتح ملف يعني قراءة الدليل الجذر، ثم دليل بعد دليل حتى الاسم، ثم قراءة عقدة الملف. وكل خطوة قراءة من القرص، ولهذا صار التخزين المؤقت في الذاكرة ضروريًا لا رفاهية.",
+      "reveal_at": "auto",
+      "duration": 18.4
+    },
+    {
+      "id": "ostep-40-p06",
+      "template": "section",
+      "kicker": "القسم 40.7 · الذاكرة",
+      "kicker_en": "Section 40.7 · Caching",
+      "title": "الكتابة المؤجلة",
+      "title_en": "Deferred writes",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الكتابة تبقى في الذاكرة أولًا",
+        "فتجمع وتُرتّب وتُقلّل",
+        "لكنها تعرّض البيانات للضياع",
+        "فالإفراغ الفوري هو الثمن"
+      ],
+      "narration": "الكتابة تبقى في الذاكرة أولًا، فتتجمع وتُرتّب ويقلّ عدد زيارات القرص. لكنها تعرّض البيانات للضياع عند الانقطاع، ولهذا وُجد الإفراغ الفوري لمن يحتاجه.",
+      "reveal_at": "auto",
+      "duration": 15.5
+    },
+    {
+      "id": "ostep-40-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "العقدة تصف والدليل يسمّي",
+        "والمسار سلسلة قراءات",
+        "والذاكرة المؤقتة هي ما يجعله محتملًا"
+      ],
+      "note": "التالي: لماذا صار نظام الملفات السريع أسرع، وما علاقة المحلّية بذلك.",
+      "narration": "ثلاث قواعد تبقى: العقدة تصف الملف والدليل يسمّيه، والمسار سلسلة قراءات من القرص، والذاكرة المؤقتة هي ما يجعل هذا المسار محتملًا. ومن هنا يأتي السؤال عن المحلّية.",
+      "reveal_at": "auto",
+      "duration": 17.4
+    },
+    {
+      "id": "ostep-40-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحلّية",
+      "title_en": "Locality",
+      "title_px": 96,
+      "byline": "الفصل الحادي والأربعون · المحلّية ونظام الملفات السريع",
+      "url": "/book/ostep/file-ffs/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا صار عندك نظام ملفات كاملًا على الورق: عقد وأدلّة ومساحة حرة ومسار وصول. والسؤال التالي كيف نجعله أسرع، والجواب يبدأ بكلمة واحدة: المحلّية.",
+      "reveal_at": "auto",
+      "duration": 18.232
+    }
+  ]
+}
