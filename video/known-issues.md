@@ -502,10 +502,26 @@ Nothing is re-scanned for this tonight. When a book's spec is next opened, its c
 check against the destination page's video label, which is the `label` field of that page's row
 in src/lib/video-map.json.
 
-The label wins over the heading only when the label itself came from the page. beazley showed
-why: its label had been taken from a closing card, so the rule pointed the correction back at
-the card's own text and the fix went in a circle. Before treating a label as the authority,
-check where it came from; a label taken from a card is evidence of nothing. (main, 14 Dec 12:49)
+A label is the site's own name for the video that page carries, and a page heading never
+overwrites it. A heading is what the page calls itself in its own navigation; the label is what a
+reader sees attached to the clip they are about to play. Where the two disagree the label stands,
+and a closing card prints the destination's label verbatim. (main, 14 Dec 13:31)
+
+`gate_label_disagrees` compares a label against a page title as a lead only, never as an error.
+It cannot tell a good label from a bad one: a label that names its page in shorter words, or
+translates its keyword, reads to the gate exactly like a label naming something else. Its output
+is a question to be answered from the video's own title card, never a verdict.
+
+The four rows changed by d6060abb81f are the worked example of getting this backwards. That
+commit read each label against the title of the page the video sits on and "corrected" the four
+that disagreed, on the premise that the page heading was the authority. All four were wrong: the
+frames at 2.0 s print الفصل الثاني · قضية بيزلي, تعليمات التحكم في التدفق, مزيد من الأنواع and
+الطرق والواجهات, which are the names that commit replaced. All four are reverted.
+
+This replaces a paragraph written at 12:49 that said a label wins over the heading only when the
+label itself came from the page, so that a label taken from a card was evidence of nothing. That
+test cannot be applied, since every label is written by us and where it came from settles
+nothing, and it was the premise the four wrong corrections rested on.
 
 ## A dialogue chapter's cards put the speaker in the kicker, and ostep 46 is the case
 
