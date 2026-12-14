@@ -19,10 +19,11 @@
   },
   "provenance": {
     "narration_source": "The delivered captions' own cues (static/media/ostep/cpu-sched--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
-    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--cpu-sched--index.mp4, 5534236 bytes, 201.31 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "durations_source": "the served file's own cuts, measured at 10 fps on archive.org item arabic-cs-library-videos-2, file ostep--cpu-sched--index-v2.mp4 (5529377 bytes, 201.310 s)",
     "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. One registers on this clip: the takeaway card at 2.0 s, where all four lines and the note line arrive together rather than line by line. I checked the frames either side (170.4 and 171.5): the card stands with only its title and English line, then the list appears complete. Every section card is fully set from its first frame, so the rest stay auto.",
     "observed_card_text": "The delivered cards print their Arabic lines as the theme expects, with the English line at the left margin of a section card and under the title on the title card. The title card carries a grey line reading 'سياسات · ومقياسان يتنازعان' and three figures in a left-hand column in Latin capitals (FIFO/الوارد أولًا, SJF/الأقصر أولًا, RR/الجولة). The takeaway card prints its kicker the other way round from every section card: 'What stays' first with the Arabic gloss in parentheses after it, no section number, and closes with a grey line pointing at the rest of the chapter. The closing card prints the signpost 'من البسيط إلى الواقعي' with no English line, pointing at Chapter 8 'الجدولة: قائمة الانتظار متعددة المستويات' at /book/ostep/cpu-sched-mlfq/index/, which is the next chapter and no jump, and its credit line prints the source and authors alone, with no licence marker (the earlier build printed a (CC BY) the book's terms do not grant; the served v2 file no longer does). The spec reproduces the card as delivered; the note here carries the source and authors only, which is what the frame prints.",
-    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 3.96, p02 6.42, p03 5.78, p04 7.50, p05 6.64, p06 7.63, p07 7.36, p08 7.79, p09 7.34, p10 7.32, p11 5.68. Same shape as the rest of this batch: a scale sweep on the earlier ostep clips moved the mean by a point or two and left it far above the threshold, so the residual is not type size. It is structural: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, both fixed pixel differences on every card. Recorded here as generation, not tuned away."
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 3.96, p02 6.42, p03 5.78, p04 7.50, p05 6.64, p06 7.63, p07 7.36, p08 7.79, p09 7.34, p10 7.32, p11 5.68. Same shape as the rest of this batch: a scale sweep on the earlier ostep clips moved the mean by a point or two and left it far above the threshold, so the residual is not type size. It is structural: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, both fixed pixel differences on every card. Recorded here as generation, not tuned away.",
+    "page": "content/ostep/cpu-sched--index.md"
   },
   "version": 1,
   "scenes": [
@@ -59,8 +60,8 @@
       "kicker": "القسم الأول · حمل العمل",
       "kicker_en": "Section 1 · Workload",
       "title": "افتراضات نبدأ بها",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "كل مهمة تعمل للمدة نفسها",
@@ -72,15 +73,16 @@
       "id": "ostep-cpu-sched-p02",
       "narration": "نبدأ بافتراضات مبسّطة. كل مهمة تعمل للمدة نفسها. وتصل جميعها في اللحظة نفسها. وكل مهمة تعمل حتى تنتهي، بلا إدخال وإخراج. وزمن تشغيل كل مهمة معلوم. ثم نخفّفها واحدًا واحدًا.",
       "reveal_at": "auto",
-      "duration": 20.8
+      "duration": 20.8,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الثاني · المقياس",
       "kicker_en": "Section 2 · The metric",
       "title": "زمن الاستدارة",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "زمن الاستدارة: زمن الإكمال ناقص زمن الوصول",
@@ -92,15 +94,16 @@
       "id": "ostep-cpu-sched-p03",
       "narration": "وللمقارنة نحتاج مقياسًا. زمن الاستدارة هو زمن الإكمال ناقص زمن الوصول. وهو مقياس الأداء. ومعه مقياس العدالة، ألا تُترك مهمة بلا دور. والاثنان كثيرًا ما يتعارضان.",
       "reveal_at": "auto",
-      "duration": 19.4
+      "duration": 19.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الثالث · الأبسط",
       "kicker_en": "Section 3 · Simplest",
       "title": "الوارد أولًا يخرج أولًا",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "ثلاث مهام متساوية: المتوسط عشرون ثانية",
@@ -112,15 +115,16 @@
       "id": "ostep-cpu-sched-p04",
       "narration": "أبسط سياسة: الوارد أولًا يخرج أولًا. ثلاث مهام متساوية تعطي متوسطًا عشرين ثانية. وإذا طالت الأولى مئة ثانية، صار المتوسط مئة وعشرًا. فتصطفّ القصيرة خلف ثقيل واحد، وهذا أثر الرتل.",
       "reveal_at": "auto",
-      "duration": 20.6
+      "duration": 20.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الرابع · الأقصر",
       "kicker_en": "Section 4 · Shortest first",
       "title": "الأقصر مهمة أولًا",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "تشغّل الأقصر ثم التالية في القصر",
@@ -132,15 +136,16 @@
       "id": "ostep-cpu-sched-p05",
       "narration": "والسياسة التالية: الأقصر مهمة أولًا. تشغّل الأقصر، ثم التالية في القِصَر. فيهبط المتوسط من مئة وعشر إلى خمسين. وهي مثلى ما دامت المهام تصل معًا، وتُطبَّق في طوابير المتاجر.",
       "reveal_at": "auto",
-      "duration": 17.6
+      "duration": 17.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الخامس · الوصول المتأخر",
       "kicker_en": "Section 5 · Late arrivals",
       "title": "حين تصل مهمة متأخرة",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "الافتراض الثاني يسقط: المهام تصل في أوقات مختلفة",
@@ -152,15 +157,16 @@
       "id": "ostep-cpu-sched-p06",
       "narration": "ثم نخفّف الافتراض الثاني: المهام تصل في أوقات مختلفة. المهمة الطويلة تبدأ، ثم تصل القصيرة بعدها. والسياسة غير الاستباقية لا توقفها. فيصير المتوسط مئة وثلاثة وثلاثين.",
       "reveal_at": "auto",
-      "duration": 17.9
+      "duration": 17.9,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم السادس · الاستباق",
       "kicker_en": "Section 6 · Preemption",
       "title": "الأقصر حتى الإكمال",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "تضيف الاستباق: عند وصول مهمة نعيد الحساب",
@@ -172,15 +178,16 @@
       "id": "ostep-cpu-sched-p07",
       "narration": "والحل إضافة الاستباق. عند وصول مهمة نعيد الحساب. فتوقف الطويلة وتشغّل الأقصر حتى تنتهي. ويحتاج ذلك المؤقّت وتبديل السياق. فيعود المتوسط إلى خمسين ثانية.",
       "reveal_at": "auto",
-      "duration": 17.7
+      "duration": 17.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم السابع · الاستجابة",
       "kicker_en": "Section 7 · Response",
       "title": "زمن الاستجابة والجولة",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "مقياس جديد: متى تعمل المهمة أول مرة",
@@ -192,15 +199,16 @@
       "id": "ostep-cpu-sched-p08",
       "narration": "ثم يظهر مقياس جديد: متى تعمل المهمة أول مرة. فالجولة المستديرة تعطي كل مهمة شريحة زمن. استجابتها أفضل، وزمن استدارتها أسوأ. فالمقياسان يتنازعان، ولا سياسة تُرضي كليهما.",
       "reveal_at": "auto",
-      "duration": 20.0
+      "duration": 20.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الثامن · الإدخال والإخراج",
       "kicker_en": "Section 8 · I/O",
       "title": "لا مهمة تعمل وحدها",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "المهام تنتظر القرص والشبكة، فيضيع المعالج",
@@ -212,7 +220,8 @@
       "id": "ostep-cpu-sched-p09",
       "narration": "والمهام الحقيقية تنتظر القرص والشبكة، فيضيع المعالج. فالجدولة الجيدة تُشغل غير المنتظرة أثناء الانتظار. فيتقاطع الإدخال والإخراج مع الحساب. ويبقى المجدول بلا معرفة مسبقة بالمدة.",
       "reveal_at": "auto",
-      "duration": 19.8
+      "duration": 19.8,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -220,8 +229,8 @@
       "eyebrow_en": "What stays",
       "title": "أربعة قواعد تبقى",
       "title_en": "Four rules that stay",
-      "title_px": 96,
-      "item_px": 36,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "الأقصر أولًا يقلّل زمن الاستدارة، والجولة تُحسّن الاستجابة",
@@ -233,7 +242,8 @@
       "id": "ostep-cpu-sched-p10",
       "narration": "أربع قواعد تبقى. الأقصر أولًا يقلّل زمن الاستدارة، والجولة تُحسّن الاستجابة. وكل تحسين لأحدهما ثمنه من الآخر. والتقاطع مع الإدخال والإخراج يُبقي المعالج مشغولًا. وبلا عرّاف، يبقى التوقّع من التاريخ.",
       "reveal_at": 2.0,
-      "duration": 20.2
+      "duration": 20.2,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",

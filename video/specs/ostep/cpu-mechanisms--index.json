@@ -19,10 +19,11 @@
   },
   "provenance": {
     "narration_source": "The delivered captions' own cues (static/media/ostep/cpu-mechanisms--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
-    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--cpu-mechanisms--index.mp4, 5463765 bytes, 201.233 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "durations_source": "the served file's own cuts, measured at 10 fps on archive.org item arabic-cs-library-videos-2, file ostep--cpu-mechanisms--index-v2.mp4 (5462986 bytes, 201.233 s)",
     "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Four register, and all four are whole-list reveals rather than line-by-line: p04 at 2.2 s, p05 at 4.0 s, p09 at 4.0 s, and the takeaway at 2.0 s where the four lines and the note line arrive together. I checked the frames either side of each (54.9/56.4, 76.0/77.5, 151.0/152.5, 171.6/172.8): the card stands with only its title and English line, then the list appears complete.",
     "observed_card_text": "The delivered cards print their Arabic lines as the theme expects, with the English line at the left margin of a section card and under the title on the title card. The title card carries a grey line reading 'أداء عالٍ، وتحكّم كامل' and its three figures in a left-hand column, in Latin lower case (trap/نداء النظام, timer/استعادة التحكّم, xv6/تبديل السياق). The takeaway card prints its kicker the other way round from every section card: 'What stays' first with the Arabic gloss in parentheses after it, no section number. The closing card prints the signpost 'من الآلية إلى السياسة' with no English line, pointing at Chapter 7 'الجدولة: مقدمة' at /book/ostep/cpu-sched/index/, which is the next chapter and no jump, and its credit line prints the source and authors alone, with no licence marker (the earlier build printed a (CC BY) the book's terms do not grant; the served v2 file no longer does). The spec reproduces the card as delivered; the note here carries the source and authors only, which is what the frame prints.",
-    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 5.84, p02 6.55, p03 7.98, p04 6.37, p05 6.63, p06 7.74, p07 7.12, p08 7.74, p09 8.30, p10 7.09, p11 4.91. Same shape as the rest of this batch: a scale sweep on the earlier ostep clips moved the mean by a point or two and left it far above the threshold, so the residual is not type size. It is structural: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, both fixed pixel differences on every card. Recorded here as generation, not tuned away."
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 5.84, p02 6.55, p03 7.98, p04 6.37, p05 6.63, p06 7.74, p07 7.12, p08 7.74, p09 8.30, p10 7.09, p11 4.91. Same shape as the rest of this batch: a scale sweep on the earlier ostep clips moved the mean by a point or two and left it far above the threshold, so the residual is not type size. It is structural: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, both fixed pixel differences on every card. Recorded here as generation, not tuned away.",
+    "page": "content/ostep/cpu-mechanisms--index.md"
   },
   "version": 1,
   "scenes": [
@@ -59,8 +60,8 @@
       "kicker": "القسم الأول · التحديان",
       "kicker_en": "Section 1 · Two challenges",
       "title": "الأداء والتحكّم",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "الأداء: محاكاة المعالج بلا نفقات عامة مفرطة",
@@ -72,15 +73,16 @@
       "id": "ostep-cpu-mechanisms-p02",
       "narration": "أمامنا تحديان. الأداء: محاكاة المعالج بلا نفقات مفرطة. والتحكّم: أن تبقى السلطة لنظام التشغيل. فبدون تحكّم تعمل عملية واحدة إلى الأبد، أو تصل إلى ما لا يُسمح لها به.",
       "reveal_at": "auto",
-      "duration": 19.0
+      "duration": 19.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الثاني · التقنية",
       "kicker_en": "Section 2 · Technique",
       "title": "شغّله مباشرة، بحدود",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "النواة تُنشئ مدخلًا في قائمة العمليات وتخصّص ذاكرة",
@@ -92,15 +94,16 @@
       "id": "ostep-cpu-mechanisms-p03",
       "narration": "التقنية اسمها التنفيذ المباشر المحدود. النواة تُنشئ مدخلًا في قائمة العمليات، وتخصّص ذاكرة، وتحمّل الشيفرة، وتقفز إلى نقطة الدخول. فيعمل البرنامج على المعالج نفسه. والحدود من تهيئة العتاد.",
       "reveal_at": "auto",
-      "duration": 19.7
+      "duration": 19.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الثالث · النمطان",
       "kicker_en": "Section 3 · Two modes",
       "title": "مستخدم ونواة",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "في نمط المستخدم لا تُصدر العملية طلبات إدخال وإخراج",
@@ -112,15 +115,16 @@
       "id": "ostep-cpu-mechanisms-p04",
       "narration": "وللتحكّم نمطان. في نمط المستخدم لا تُصدر العملية طلبات إدخال وإخراج. وفي نمط النواة تعمل الشيفرة بلا قيود. والمحاولة في النمط المقيَّد ترفع استثناءً، وينتهي الأمر بقتل المخالف غالبًا.",
       "reveal_at": 2.2,
-      "duration": 19.5
+      "duration": 19.5,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الرابع · الجسر",
       "kicker_en": "Section 4 · The bridge",
       "title": "الفخّ هو الجسر",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "النداء يبدو كنداء إجراء، وداخله تعليمة فخّ",
@@ -132,15 +136,16 @@
       "id": "ostep-cpu-mechanisms-p05",
       "narration": "والجسر بين النمطين هو الفخّ. النداء يبدو كنداء إجراء، وداخله تعليمة فخّ. تقفز إلى النواة وترفع الامتياز معًا. والنواة تفحص رقم النداء. وجدول الفخاخ يُهيّأ عند الإقلاع.",
       "reveal_at": 4.0,
-      "duration": 20.4
+      "duration": 20.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الخامس · الوسائط",
       "kicker_en": "Section 5 · Arguments",
       "title": "لا تثق بمدخلات المستخدم",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "على النواة أن تفحص ما يمرّره المستخدم",
@@ -152,15 +157,16 @@
       "id": "ostep-cpu-mechanisms-p06",
       "narration": "وعلى النواة أن تفحص ما يمرّره المستخدم. فعنوان سيئ في نداء كتابة يفتح ذاكرة النواة، وهي تضمّ ذاكرة كل العمليات. فالارتياب في المدخلات شرط النظام الآمن.",
       "reveal_at": "auto",
-      "duration": 16.0
+      "duration": 16.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم السادس · التعاون",
       "kicker_en": "Section 6 · Cooperative",
       "title": "انتظار نداءات النظام",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "الأنظمة المبكّرة وثقت بالعمليات أن تتخلّى",
@@ -172,15 +178,16 @@
       "id": "ostep-cpu-mechanisms-p07",
       "narration": "والمقاربة الأولى تعاونية. الأنظمة المبكّرة وثقت بالعمليات أن تتخلّى عن المعالج. فتنقل التحكّم بنداء نظام أو بخطأ. لكن حلقة لا نهائية تترك النظام عاجزًا، وملاذه إعادة الإقلاع.",
       "reveal_at": "auto",
-      "duration": 20.9
+      "duration": 20.9,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم السابع · المؤقت",
       "kicker_en": "Section 7 · Timer",
       "title": "استعادة التحكّم بقوة",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "جهاز المؤقّت يُبرمَج ليرفع مقاطعة دورية",
@@ -192,15 +199,16 @@
       "id": "ostep-cpu-mechanisms-p08",
       "narration": "والمقاربة الثانية غير تعاونية. جهاز المؤقّت يُبرمَج ليرفع مقاطعة دورية. فتتوقّف العملية الجارية ويعمل معالج المقاطعة. والنواة تبدأ المؤقّت عند الإقلاع بأمر امتياز.",
       "reveal_at": "auto",
-      "duration": 17.8
+      "duration": 17.8,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الثامن · التبديل",
       "kicker_en": "Section 8 · Context switch",
       "title": "حفظ السياق واستعادته",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "المجدول يقرّر: نكمل، أم نبدّل إلى عملية أخرى",
@@ -212,7 +220,8 @@
       "id": "ostep-cpu-mechanisms-p09",
       "narration": "وبعد استعادة التحكّم يقرّر المجدول: نكمل، أم نبدّل؟ وتبديل السياق يحفظ السجلات ويستعيد أخرى. العتاد يحفظ سجلات المستخدم، والبرمجيات سجلات النواة. وتعطيل المقاطعات أثناء المعالجة يحمي النواة.",
       "reveal_at": 4.0,
-      "duration": 22.4
+      "duration": 22.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -220,8 +229,8 @@
       "eyebrow_en": "What stays",
       "title": "أربعة قواعد تبقى",
       "title_en": "Four rules that stay",
-      "title_px": 96,
-      "item_px": 36,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "شغّل مباشرة، وقيّد ما تستطيع العملية فعله",
@@ -233,7 +242,8 @@
       "id": "ostep-cpu-mechanisms-p10",
       "narration": "أربع قواعد تبقى. شغّل مباشرة، وقيّد ما تستطيع العملية فعله. فكل امتياز يمرّ عبر فخّ. والمؤقّت يضمن عودة التحكّم. وتبديل السياق هو ما يجعل المشاركة ممكنة.",
       "reveal_at": 2.0,
-      "duration": 18.0
+      "duration": 18.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",

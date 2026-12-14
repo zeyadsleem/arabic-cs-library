@@ -948,3 +948,21 @@ Both need a look at the delivered build, not another sweep, and neither is worth
 top-offset override in the spec: a hand-placed offset would hide the next real
 misalignment behind it. Main's call, 14 December: leave them measured.
 
+
+## ostep v2 body cards: the deck-wide scale is fixed, five cards still out
+
+The three specs that had no `provenance.page` - cpu-mechanisms, cpu-sched and
+cpu-sched-mlfq - were written against the first served files and were still carrying
+that type scale. The v2 files serve titles at 78 px and items at 32 px where the specs
+said 88 and 33, and every section and takeaway card prints its English line at the left
+margin of the text column. Both are corrected in the specs as of 14 December, and
+`provenance.page` now names each page's source file.
+
+Verified per card against the served v2 files, end-of-scene: cpu-mechanisms p02 1.08,
+p05 1.87; cpu-sched-mlfq p02 1.24, p05 1.08. Five sampled cards do not close on the
+deck-wide scale - cpu-mechanisms p03 6.99, p08 5.91, p10 6.25; cpu-sched p02 4.02,
+p05 5.26, p10 6.51; cpu-sched-mlfq p10 5.95 - so their own sizes differ from the deck's
+and each needs its own sweep, the same per-card pass that is parked for eight mit-6100l
+lectures.
+
+Reported to main 14 December; the cards are measured, not normalised.

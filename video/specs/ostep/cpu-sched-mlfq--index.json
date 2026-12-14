@@ -19,10 +19,11 @@
   },
   "provenance": {
     "narration_source": "The delivered captions' own cues (static/media/ostep/cpu-sched-mlfq--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
-    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--cpu-sched-mlfq--index.mp4, 5357897 bytes, 196.632 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "durations_source": "the served file's own cuts, measured at 10 fps on archive.org item arabic-cs-library-videos-2, file ostep--cpu-sched-mlfq--index-v2.mp4 (5352658 bytes, 196.632 s)",
     "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Two register: p03 at 3.2 s, where the card stands with its title and English line only and then all four items arrive together, and the takeaway at 2.3 s when its note line arrives.",
     "observed_card_text": "The delivered cards print their Arabic lines as the theme expects, with the English line at the left margin of a section card and under the title on the title card, which also carries a grey line reading 'مجدول يتعلّم من السلوك' and its three figures in a left-hand column (1962/أول ظهور, MLFQ/الطوابير, SJF/الهدف). The takeaway card prints its kicker the other way round from every section card: 'What stays' first with the Arabic gloss in parentheses after it, no section number. The closing card prints the signpost 'من التعلّم إلى الحصة' with no English line, pointing at Chapter 9 'الجدولة: الحصة التناسبية' at /book/ostep/cpu-sched-lottery/index/, which is the next chapter and no jump, and its credit line prints the source and authors alone, with no licence marker (the earlier build printed a (CC BY) the book's terms do not grant; the served v2 file no longer does). The spec reproduces the card as delivered; the note here carries the source and authors only, which is what the frame prints.",
-    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 6.26, p02 6.48, p03 7.16, p04 6.28, p05 6.42, p06 6.95, p07 6.56, p08 7.05, p09 8.04, p10 6.77, p11 5.28. Same shape as the rest of this batch: a scale sweep on the earlier ostep clips moved the mean by a point or two and left it far above the threshold, so the residual is not type size. It is structural: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, both fixed pixel differences on every card. Recorded here as generation, not tuned away."
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 6.26, p02 6.48, p03 7.16, p04 6.28, p05 6.42, p06 6.95, p07 6.56, p08 7.05, p09 8.04, p10 6.77, p11 5.28. Same shape as the rest of this batch: a scale sweep on the earlier ostep clips moved the mean by a point or two and left it far above the threshold, so the residual is not type size. It is structural: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, both fixed pixel differences on every card. Recorded here as generation, not tuned away.",
+    "page": "content/ostep/cpu-sched-mlfq--index.md"
   },
   "version": 1,
   "scenes": [
@@ -59,8 +60,8 @@
       "kicker": "القسم الأول · المشكلة",
       "kicker_en": "Section 1 · The problem",
       "title": "هدفان متعارضان",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "نريد زمن استدارة قصيرًا، وهذا يحتاج الأقصر أولًا",
@@ -72,15 +73,16 @@
       "id": "ostep-cpu-sched-mlfq-p02",
       "narration": "أمامنا هدفان متعارضان. نريد زمن استدارة قصيرًا، وهذا يحتاج الأقصر أولًا. ونريد استجابة سريعة للمستخدم المنتظر. والنظام لا يعرف كم ستعمل المهمة. فكيف يتعلّم أثناء عمله؟",
       "reveal_at": "auto",
-      "duration": 18.0
+      "duration": 18.0,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الثاني · القاعدتان الأوليان",
       "kicker_en": "Section 2 · First two rules",
       "title": "طوابير وأولويات",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "للمجدول طوابير متمايزة، ولكل طابور أولوية",
@@ -92,15 +94,16 @@
       "id": "ostep-cpu-sched-mlfq-p03",
       "narration": "للمجدول طوابير متمايزة، ولكل طابور أولوية. والمهمة الجاهزة في طابور واحد. فالأولوية الأعلى تعمل، والأدنى تنتظر. ومتساويتا الأولوية تتعاقبان بالجولة المستديرة.",
       "reveal_at": 3.2,
-      "duration": 18.5
+      "duration": 18.5,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الثالث · تغيير الأولوية",
       "kicker_en": "Section 3 · Changing priority",
       "title": "المخصّص الزمني",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "المهمة الجديدة تبدأ من الطوابير الأعلى",
@@ -112,15 +115,16 @@
       "id": "ostep-cpu-sched-mlfq-p04",
       "narration": "والمهمة الجديدة تبدأ من الطابور الأعلى. فإن استنفدت مخصّصها نزلت طابورًا. وإن تخلّت عن المعالج قبل انتهائه بقيت مكانها. فالتخلّي علامة على عملية تفاعلية.",
       "reveal_at": "auto",
-      "duration": 17.7
+      "duration": 17.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الرابع · مثال",
       "kicker_en": "Section 4 · Example",
       "title": "مهمة واحدة طويلة",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "شريحة عشرة ميلي ثانية، وثلاثة طوابير",
@@ -132,15 +136,16 @@
       "id": "ostep-cpu-sched-mlfq-p05",
       "narration": "مثال أول: مهمة طويلة وحدها. شريحة عشرة ميلي ثانية، وثلاثة طوابير. تبدأ من الأعلى، ثم تنزل بعد شريحة. وبعد شريحة ثانية تبلغ القاع وتبقى فيه. فالمجدول عرف أنها مكثّفة.",
       "reveal_at": "auto",
-      "duration": 21.9
+      "duration": 21.9,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الخامس · مثال",
       "kicker_en": "Section 5 · Example",
       "title": "ثم تصل مهمة قصيرة",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "الطويلة تعمل في القاع، ثم تصل القصيرة",
@@ -152,15 +157,16 @@
       "id": "ostep-cpu-sched-mlfq-p06",
       "narration": "ثم تصل مهمة قصيرة. الطويلة تعمل في القاع. فتُدرَج القصيرة في الأعلى، وتنتهي في شريحتين. ثم تستأنف الطويلة. فالمجدول قارب سلوك الأقصر أولًا بلا أن يعرف الطول.",
       "reveal_at": "auto",
-      "duration": 16.1
+      "duration": 16.1,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم السادس · مثال",
       "kicker_en": "Section 6 · Example",
       "title": "وماذا عن الإدخال؟",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "المهمة التفاعلية تتخلّى كثيرًا قبل انتهاء مخصّصها",
@@ -172,15 +178,16 @@
       "id": "ostep-cpu-sched-mlfq-p07",
       "narration": "وماذا عن الإدخال والإخراج؟ المهمة التفاعلية تتخلّى كثيرًا قبل انتهاء مخصّصها. فتبقى في الطابور الأعلى، وتُخدَم أولًا. فتحصل على المعالج فور أن تطلبه. وهذا ما يجعل النظام يبدو متجاوبًا.",
       "reveal_at": "auto",
-      "duration": 18.7
+      "duration": 18.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم السابع · المشكلتان",
       "kicker_en": "Section 7 · Two problems",
       "title": "التجويع والتحايل",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "طوابير كثيرة تفاعلية قد تمنع الطويلة دهرًا",
@@ -192,15 +199,16 @@
       "id": "ostep-cpu-sched-mlfq-p08",
       "narration": "لكن للخوارزمية مشكلتين. طوابير كثيرة تفاعلية قد تمنع الطويلة دهرًا. والمهمة الذكية تتخلّى قبل انتهاء المخصّص، فتحتفظ بأولوية عالية. فالخوارزمية تحتاج حماية من الاثنين.",
       "reveal_at": "auto",
-      "duration": 18.8
+      "duration": 18.8,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
       "kicker": "القسم الثامن · الإصلاح",
       "kicker_en": "Section 8 · The fixes",
       "title": "رفع دوري ومحاسبة أدق",
-      "title_px": 88,
-      "item_px": 33,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "قاعدة جديدة: ارفع كل المهام إلى الأعلى دوريًا",
@@ -212,7 +220,8 @@
       "id": "ostep-cpu-sched-mlfq-p09",
       "narration": "والإصلاح بقاعدتين. ارفع كل المهام إلى الأعلى دوريًا، فتعود الطويلة إلى المنافسة. واحسب المخصّص على مجموع الزمن، لا على الشريحة الواحدة. فلا يفيد التحايل.",
       "reveal_at": "auto",
-      "duration": 17.1
+      "duration": 17.1,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -220,8 +229,8 @@
       "eyebrow_en": "What stays",
       "title": "أربعة قواعد تبقى",
       "title_en": "Four rules that stay",
-      "title_px": 96,
-      "item_px": 36,
+      "title_px": 78,
+      "item_px": 32,
       "item_pad": 18,
       "items": [
         "الأولوية تُمنح بالسلوك، لا تُثبَّت للمهمة",
@@ -233,7 +242,8 @@
       "id": "ostep-cpu-sched-mlfq-p10",
       "narration": "أربع قواعد تبقى. الأولوية تُمنح بالسلوك، لا تُثبَّت للمهمة. والنزول التدريجي يقرّبك من الأقصر أولًا. والرفع الدوري يمنع التجويع. والمحاسبة بمجموع الزمن تمنع التحايل.",
       "reveal_at": 2.3,
-      "duration": 19.3
+      "duration": 19.3,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",
