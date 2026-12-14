@@ -207,8 +207,8 @@
       "poster": "/media/backend-first-principles/path--index-poster.jpg",
       "captions": "/media/backend-first-principles/path--index.ar.vtt",
       "duration": "2:31",
-      "bytes": 4005710,
-      "sha256": "84d9584717b2ecff356bb267300ed8c47749932f6bcc8ca684940611237a1973",
+      "bytes": 4019268,
+      "sha256": "50e5e7643ee4861d49b17788f7d2cf5413a9a68d86034d4f96368ec2dab824d1",
       "added": "2026-12-12"
     },
     "/book/backend-first-principles/real-time/index/": {
@@ -358,8 +358,8 @@
       "poster": "/media/backend-first-principles/what-is-backend--index-poster.jpg",
       "captions": "/media/backend-first-principles/what-is-backend--index.ar.vtt",
       "duration": "3:16",
-      "bytes": 5173679,
-      "sha256": "430da21a13b2de0a9202423fc6e67e0d180ec7aa1bf10e90ebe08f8d18a47ca7",
+      "bytes": 5188664,
+      "sha256": "6bb45d09c7f2f7ff9f980bfa4f5f67482907c41dd27ba174775899a5bc33e401",
       "added": "2026-12-12"
     },
     "/book/better-auth/getting-started/index/": {
@@ -481,8 +481,8 @@
       "poster": "/media/database-foundations/model-vraag-naar-data--index-poster.jpg",
       "captions": "/media/database-foundations/model-vraag-naar-data--index.ar.vtt",
       "duration": "3:40",
-      "bytes": 5445201,
-      "sha256": "e92072bbbd1f40303714b2ebb734ca8b66e828e79af5773c39b7dc8ee788d61c",
+      "bytes": 6076269,
+      "sha256": "8ad2813fc52d67c19af8c15276c013cfb4c0622645feca8b9ea1a7e48e9ffd9e",
       "added": "2026-12-12"
     },
     "/book/database-foundations/sql-csv/index/": {
@@ -531,8 +531,8 @@
       "poster": "/media/database-foundations/sql-intro--index-poster.jpg",
       "captions": "/media/database-foundations/sql-intro--index.ar.vtt",
       "duration": "2:47",
-      "bytes": 4620993,
-      "sha256": "be646c66a819ff0ec3214b0a66e3e3870455157927119542e51b711ec694d0bc",
+      "bytes": 5345518,
+      "sha256": "692c0fb37df61040181a5527162038fbc7659db694b94a164f8ecffbaa0cdaa9",
       "added": "2026-12-12"
     },
     "/book/database-foundations/sql-limit/index/": {
@@ -571,8 +571,8 @@
       "poster": "/media/database-foundations/sql-pgadmin--index-poster.jpg",
       "captions": "/media/database-foundations/sql-pgadmin--index.ar.vtt",
       "duration": "2:50",
-      "bytes": 4202936,
-      "sha256": "c55bbd17ba98360c6f33a6ea6118dc39c5b44c3eada0d44badd430f1c238f461",
+      "bytes": 4692851,
+      "sha256": "86e741ddc0e39d2c4e13f8b848fe9bbadb538b6b3c211c34fd403b2122bbaec4",
       "added": "2026-12-12"
     },
     "/book/database-foundations/sql-select/index/": {
@@ -1064,8 +1064,8 @@
       "poster": "/media/hono/concepts--index-poster.jpg",
       "captions": "/media/hono/concepts--index.ar.vtt",
       "duration": "2:29",
-      "bytes": 3719663,
-      "sha256": "ec6d2c6dc0f96efe064c650e0b5724e8f2efa5aa0c3217516fa4a5dda1b5d540",
+      "bytes": 3719460,
+      "sha256": "b8130e35f4bc19df728d6dd1258efcee151891827c6a5dde7ad15b8a68993681",
       "added": "2026-12-12"
     },
     "/book/hono/getting-started/basic/": {
@@ -1084,8 +1084,8 @@
       "poster": "/media/hono/guides--index-poster.jpg",
       "captions": "/media/hono/guides--index.ar.vtt",
       "duration": "2:34",
-      "bytes": 4241932,
-      "sha256": "5cec76b89a204c5124662fe4e4831838b3c2017fecac77d9bae6febb0e00431a",
+      "bytes": 4245054,
+      "sha256": "27f4b1ac77923c28e7e22c3d766ad36aa73a532e02c7c09bf24ed080affab92a",
       "added": "2026-12-12"
     },
     "/book/hono/helpers/index/": {
@@ -1104,8 +1104,8 @@
       "poster": "/media/hono/middleware-builtin--index-poster.jpg",
       "captions": "/media/hono/middleware-builtin--index.ar.vtt",
       "duration": "2:38",
-      "bytes": 4176015,
-      "sha256": "cd5b9fdfefc28a4cf4675fa229fef4cf4b6984fe0482a6d2a4d42d6e469a8edc",
+      "bytes": 4148345,
+      "sha256": "29400274d05456cbb3c71aebd48dea73f6daaa5f138f9a369fd5bc8f224409fb",
       "added": "2026-12-12"
     },
     "/book/hono/middleware-third-party/index/": {
@@ -1246,8 +1246,8 @@
       "poster": "/media/kinney/react-typescript--index-poster.jpg",
       "captions": "/media/kinney/react-typescript--index.ar.vtt",
       "duration": "1:22",
-      "bytes": 2387175,
-      "sha256": "d6240b0feb01f84fd788905a0f2c514d225666ed5bb5420efaf4a9d4a62a3cf2",
+      "bytes": 2390318,
+      "sha256": "b3c453fae61bb69deaa275fdee9dc5ad593cf08f1c70f65f431854a38ac1fe8f",
       "added": "2026-12-13"
     },
     "/book/kinney/self-testing-ai-agents/index/": {
@@ -1276,8 +1276,8 @@
       "poster": "/media/kinney/tailwind--index-poster.jpg",
       "captions": "/media/kinney/tailwind--index.ar.vtt",
       "duration": "2:29",
-      "bytes": 3668325,
-      "sha256": "9eb5c1f6d8c8e7923e04d9ace219e365ad1c42adfebbfd804ecad7b956bb58b0",
+      "bytes": 3673771,
+      "sha256": "8c35317260c7b380006a1cde65965b6fbf59f903ef6e634750b8328f511b8234",
       "added": "2026-12-13"
     },
     "/book/kinney/testing/index/": {
@@ -2441,8 +2441,8 @@
       "poster": "/media/ostep/threads-api--index-poster.jpg",
       "captions": "/media/ostep/threads-api--index.ar.vtt",
       "duration": "2:10",
-      "bytes": 3395805,
-      "sha256": "ee282c8c206071cad75dec10af2a08f83ca6cccf011f5c256e25ba98af025b00",
+      "bytes": 4730986,
+      "sha256": "71cb214d9c79cac155c14edea31a7c46940de22df6aa28f470d0ca4b1472f740",
       "added": "2026-12-14"
     },
     "/book/ostep/threads-bugs/index/": {
@@ -2683,8 +2683,8 @@
       "poster": "/media/select-star-sql/frontmatter--index-poster.jpg",
       "captions": "/media/select-star-sql/frontmatter--index.ar.vtt",
       "duration": "3:05",
-      "bytes": 4463327,
-      "sha256": "dc130cc651ddb5d6e26210f66bc964e2cffc50aaff80d7234c73672187241d13",
+      "bytes": 4472187,
+      "sha256": "19438bd979a8c9dcef87e2fa8c58f3f69c20ff164fa934cfd18b79d7006bab05",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/hiatuses/index/": {
@@ -2893,8 +2893,8 @@
       "poster": "/media/use-the-index-luke/sql-where-clause-functions--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions--index.ar.vtt",
       "duration": "2:00",
-      "bytes": 3099443,
-      "sha256": "014790ffee90a3f89e480437fbf3352f55157267cfb2a2f4e2a5621b47e19397",
+      "bytes": 3107296,
+      "sha256": "0e7b4e750c9d8d8ed097bdccb79f5faaf54f31ad858922556c5a7c73ddae4ee2",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-null-index/index/": {
@@ -3072,6 +3072,26 @@
       "duration": "2:30",
       "bytes": 3572681,
       "sha256": "c4208524a042f878eee76045d9eb482275f165915b5870cc80c61f336d489829",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dialogue-vmm/index/": {
+      "label": "الفيديو الثامن والخمسون · حوار: مراقبات الآلات الافتراضية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--dialogue-vmm--index.mp4",
+      "poster": "/media/ostep/dialogue-vmm--index-poster.jpg",
+      "captions": "/media/ostep/dialogue-vmm--index.ar.vtt",
+      "duration": "2:06",
+      "bytes": 3288054,
+      "sha256": "f9106bd6ed0b337cf288c04d73653ce2d9308383c96afa61d0fd6f25cab1f3b8",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/vmm-intro/index/": {
+      "label": "الفيديو التاسع والخمسون · مراقبات الآلات الافتراضية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vmm-intro--index.mp4",
+      "poster": "/media/ostep/vmm-intro--index-poster.jpg",
+      "captions": "/media/ostep/vmm-intro--index.ar.vtt",
+      "duration": "3:18",
+      "bytes": 4768045,
+      "sha256": "9367440508f0c7819d07c694e434b94b487d2d49096abd95c5e40342f495774a",
       "added": "2026-12-14"
     }
   }
