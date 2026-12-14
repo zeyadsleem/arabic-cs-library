@@ -1279,8 +1279,16 @@ def head_chapter_notes(spec, numbering_state):
     about; numbered and partly-numbered produce nothing either. The table is the
     authority and this check is the backstop, so a wrong row passes clean.
 
-    Read the running heads and the closing card's byline, in digits or in words: a
-    chapter number spelled الفصل السادس is the same defect as Chapter 6.
+    One finding per card, listing every place on that card that prints the number:
+    the eyebrow, the closing byline, the closing title. A card that prints it in the
+    head and again in the eyebrow is one finding in two places, because a re-render
+    fixes the card. The running head is drawn on every card of the clip, so it is one
+    finding per clip rather than one per card.
+
+    A book can be numbered on the page and never in its prose: backend-first-principles
+    never prints "Chapter 6" in a sentence, and its reader prints 6/31 on every page
+    of the chapter. Prose is not the index, so the table's row is what decides, and
+    the row is only as good as the source it names.
 
     A finding count is not a work count. database-foundations reports 25 findings
     (13 heads, 12 closing bylines) and needs 10 renders, because a head and its
@@ -1292,20 +1300,23 @@ def head_chapter_notes(spec, numbering_state):
         return []
     book = spec.get("book")
     notes = []
-    for key in ("head_left", "head_right"):
-        found = chapter_number_in(spec.get(key))
-        if found:
-            notes.append(f"{key} prints {found!r} but {book} numbers nothing "
-                         f"(video/chapter-numbering.tsv), so that chapter number is invented")
+    heads = [(key, chapter_number_in(spec.get(key))) for key in ("head_left", "head_right")]
+    heads = [(k, v) for k, v in heads if v]
+    if heads:
+        notes.append("the running head prints " + ", ".join(repr(v) for _k, v in heads)
+                     + " on every card of the clip, but " + str(book)
+                     + " numbers nothing (video/chapter-numbering.tsv), so that chapter number is invented")
     for scene in spec.get("scenes") or []:
-        if scene.get("template") != "closing":
-            continue
-        for field in ("byline", "title"):
-            found = chapter_number_in(scene.get(field))
-            if found:
-                notes.append(f"{scene.get('id', '?')}: the closing {field} prints {found!r} but {book} "
-                             f"numbers nothing (video/chapter-numbering.tsv), so that chapter number is "
-                             f"invented")
+        places = []
+        for field in ("eyebrow", "byline", "title"):
+            if scene.get("template") == "closing" or field == "eyebrow":
+                found = chapter_number_in(scene.get(field))
+                if found:
+                    places.append(field + " " + repr(found))
+        if places:
+            notes.append(str(scene.get("id", "?")) + ": the card prints " + " and ".join(places)
+                         + ", but " + str(book) + " numbers nothing (video/chapter-numbering.tsv), "
+                         "so that chapter number is invented")
     return notes
 
 
