@@ -1,0 +1,175 @@
+{
+  "id": "use-the-index-luke/sql-preface--index",
+  "book": "use-the-index-luke",
+  "title": "Developers Need to Index (المطوّرون بحاجة إلى الفهرسة)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Chapter by chapter · Preface (فصلًا فصلًا · المقدمة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.008
+  },
+  "provenance": {
+    "page": "content-src/use-the-index-luke/sql-preface.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "use-the-index-luke-sql-preface-p01",
+      "eyebrow": "مقدمة الكتاب",
+      "eyebrow_en": "The preface",
+      "title": "المطوّرون بحاجة إلى الفهرسة",
+      "title_en": "Developers Need to Index",
+      "title_px": 68,
+      "byline": "الفهرسة مهمة تطويرية، لا مهمة إدارة",
+      "lede": "والكتاب يغطي فهرسًا واحدًا: شجرة B.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "نوع فهرس في الكتاب"
+        },
+        {
+          "value": "7",
+          "label": "فصول بعده"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذه مقدمة الكتاب. وفكرتها واحدة: أن الفهرسة مهمة تطويرية يقع معظمها على المطوّر لا على مدير قاعدة البيانات."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-preface-p02",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "SQL ليست بطيئة",
+      "title_en": "SQL is not slow",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كانت بطيئة في أيامها الأولى",
+        "ولم تعد كذلك اليوم",
+        "ومع ذلك تبقى مشكلات الأداء شائعة"
+      ],
+      "reveal_at": "auto",
+      "narration": "مشكلات أداء SQL قديمة قِدَم اللغة نفسها. وقد كانت بطيئة فعلًا في بداياتها، لكنها ليست كذلك اليوم. فلماذا تبقى المشكلات شائعة؟"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-preface-p03",
+      "kicker": "سبب النجاح",
+      "kicker_en": "Why it won",
+      "title": "ماذا، لا كيف",
+      "title_en": "What, not how",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جملة SQL تصف المطلوب وصفًا مباشرًا",
+        "دون تعليمات عن كيفية إنجازه",
+        "وهذا فصل بين مسؤوليتين"
+      ],
+      "reveal_at": "auto",
+      "narration": "لغة SQL من أنجح لغات الجيل الرابع، وميزتها فصل ماذا عن كيف. فالجملة تصف المطلوب، ولا تشرح كيف يُنفَّذ."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-preface-p04",
+      "kicker": "مثال",
+      "kicker_en": "An example",
+      "title": "استعلام يقرأ كجملة",
+      "title_en": "A sentence of SQL",
+      "title_px": 76,
+      "code": "SELECT date_of_birth\n  FROM employees\n WHERE last_name = 'WINAND'",
+      "code_caption": "لا نذكر ملفًا ولا قرصًا، ولا كيف تُوجد الصفوف",
+      "extra_css": ".code pre{font-size:24px}",
+      "reveal_at": "auto",
+      "narration": "انظر إلى هذا الاستعلام: يقرأ كجملة تشرح البيانات المطلوبة، ولا يذكر ملفًا ولا قرصًا ولا طريقة للبحث.",
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "وصف مباشر للمطلوب",
+        "بلا ملفات ولا أقراص",
+        "ولا طريقة للبحث"
+      ]
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-preface-p05",
+      "kicker": "حدّ التجريد",
+      "kicker_en": "Where it breaks",
+      "title": "الأداء استثناء",
+      "title_en": "Performance is the exception",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الكاتب لا يهمّه كيف تُنفَّذ الجملة",
+        "فهو غير مسؤول عن بطئها",
+        "والتجربة تثبت العكس"
+      ],
+      "reveal_at": "auto",
+      "narration": "هذا الفصل بين المسؤوليتين يعمل جيدًا، إلا عند الأداء. فمؤلف الجملة لا يهمّه كيف تُنفَّذ، وبالتالي لا يُحاسب على بطئها، مع أن التجربة تثبت أنه يجب أن يعرف."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-preface-p06",
+      "kicker": "الحل",
+      "kicker_en": "The answer",
+      "title": "ما يحتاجه المطوّر",
+      "title_en": "What a developer needs",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أن يتعلّم الفهرسة، لا أكثر",
+        "فأهم معلومة للفهرسة هي استعلامات التطبيق",
+        "وهي عند التطوير، لا عند الإدارة"
+      ],
+      "reveal_at": "auto",
+      "narration": "والشيء الوحيد الذي يحتاج المطوّر تعلّمه هو الفهرسة. فأهم معلومة فيها هي كيف يستعلم التطبيق البيانات، وهذه المعلومة يملكها التطوير أصلًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-preface-p07",
+      "kicker": "حدود الكتاب",
+      "kicker_en": "The scope",
+      "title": "فهرس شجرة B وحده",
+      "title_en": "The B-tree, only",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الكتاب يغطي ما يحتاجه المطوّر، ولا أكثر",
+        "ونوع فهرس واحد: شجرة B",
+        "ويعمل بها الجميع بالطريقة نفسها تقريبًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويغطي الكتاب كل ما يحتاج المطوّر معرفته عن الفهارس، ولا شيء أكثر. وبعبارة أدق: نوع واحد منها، هو فهرس شجرة B."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-preface-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تشريح فهرس SQL",
+      "title_en": "Anatomy of an SQL Index",
+      "title_px": 72,
+      "byline": "الفيديو الثاني · تشريح فهرس SQL",
+      "url": "/book/use-the-index-luke/sql-anatomy/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "ويبدأ الكتاب بالفصل الأول: تشريح فهرس SQL. وهو الفصل الوحيد الذي لا يتناول SQL، بل بنية الفهرس نفسها، ولا يصحّ تجاوزه."
+    }
+  ]
+}
