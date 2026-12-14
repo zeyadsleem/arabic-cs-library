@@ -881,3 +881,7 @@ and is worth checking first when a count comes back one high.
 
 Sample the frames either side of the last boundary before calling a +1 a defect. On both
 files the card was correct.
+
+This blind spot and the title-band one above live in the same detector and were both found
+on 2026-12-14. They are recorded as two sections because they fail in opposite directions,
+and a reader who knows only one of them will misdiagnose the other.
