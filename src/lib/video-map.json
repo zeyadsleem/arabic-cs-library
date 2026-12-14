@@ -4225,6 +4225,96 @@
       "bytes": 2233174,
       "sha256": "1e9090307faed17b028be27d173361741a66ed7e4b8a2ae6eaa18022f70dca6b",
       "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch02-well-ordering/sec-template-for-wop-proofs/": {
+      "label": "الفيديو الثاني · قالب براهين مبدأ الترتيب الجيّد",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch02-well-ordering--sec-template-for-wop-proofs-2f645d40.mp4",
+      "poster": "/media/mathematics-for-cs/ch02-well-ordering--sec-template-for-wop-proofs-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch02-well-ordering--sec-template-for-wop-proofs.ar.vtt",
+      "duration": "1:32",
+      "bytes": 2470041,
+      "sha256": "130a4b6abdff9e4ec961dfa7120527f2642865215cbf64c950b7778b9a042836",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch03-logical-formulas/sec-equivalence-and-validity/": {
+      "label": "الفيديو الثالث · التكافؤ والصلاحية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-equivalence-and-validity-37c03dd3.mp4",
+      "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-equivalence-and-validity-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-equivalence-and-validity.ar.vtt",
+      "duration": "1:38",
+      "bytes": 2437707,
+      "sha256": "bbe6928a476d2b8cc22f640da6d07b81c3ec6c39d4ed8a8c8c99de29ef0a9a58",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch04-math-data-types/sec-binary-relations/": {
+      "label": "الفيديو الرابع · العلاقات الثنائية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-binary-relations-795c45ac.mp4",
+      "poster": "/media/mathematics-for-cs/ch04-math-data-types--sec-binary-relations-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch04-math-data-types--sec-binary-relations.ar.vtt",
+      "duration": "1:34",
+      "bytes": 2393646,
+      "sha256": "56719e0140ed6da83c809bdaa61a9df26ee882caf2b999266b48ed4de7b1e18e",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-making-change/": {
+      "label": "الفصل الخامس · الجزء الثاني · صرف النقود",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-making-change-b6889714.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-making-change-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-making-change.ar.vtt",
+      "duration": "1:34",
+      "bytes": 2244795,
+      "sha256": "dde14a6773b94dd580e2fae8d6a61e975d67512b9ead37e648e69cf0e861d81e",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-a-template-for-induction-proofs/": {
+      "label": "الفصل الخامس · الجزء الأول · قالب براهين الاستقراء",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-a-template-for-induction-proofs-26b415ff.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-a-template-for-induction-proofs-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-a-template-for-induction-proofs.ar.vtt",
+      "duration": "1:36",
+      "bytes": 2315763,
+      "sha256": "916b9d2ffeb2c1310147cb2d01820a4b47f3b895f758916696cd88e56a1039d5",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch06-state-machines/sec-statement-of-the-invariant-principle/": {
+      "label": "الفصل السادس · الجزء الأول · صياغة مبدأ الثبات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch06-state-machines--sec-statement-of-the-invariant-principle-ee8879e5.mp4",
+      "poster": "/media/mathematics-for-cs/ch06-state-machines--sec-statement-of-the-invariant-principle-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch06-state-machines--sec-statement-of-the-invariant-principle.ar.vtt",
+      "duration": "1:36",
+      "bytes": 2269848,
+      "sha256": "a929cdaa36c264fbb703f7e28576b1d371a8f4b899e173c5c254a632fc8d9da1",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-structural-induction/": {
+      "label": "الفصل السابع · الجزء الأول · الاستقراء البنيوي",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-structural-induction-8e440ebe.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-structural-induction-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-structural-induction.ar.vtt",
+      "duration": "1:32",
+      "bytes": 2245982,
+      "sha256": "78530ad6e4826d69cadfcd9d279a1fd968745742650e70050599bc5fca923b62",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-binary-trees/": {
+      "label": "الفصل السابع · الجزء الثالث · الأشجار الثنائية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-binary-trees-84456cd3.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-binary-trees-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-binary-trees.ar.vtt",
+      "duration": "1:33",
+      "bytes": 2346942,
+      "sha256": "ac72a9289ed43b8236bdce9e8c51d2a40203937c5226d915bfaca0217d6c512c",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-evaluation-and-substitution/": {
+      "label": "الفصل السابع · الجزء الثاني · التقييم والتعويض في التعبيرات الحسابية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-evaluation-and-substitution-2870a043.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-evaluation-and-substitution-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-evaluation-and-substitution.ar.vtt",
+      "duration": "1:38",
+      "bytes": 2449414,
+      "sha256": "b7b54346522bb0cfe0e6729536bbd618b5742ce23ea8d663af5e4820ebe4909c",
+      "added": "2026-12-14"
     }
   }
 }
