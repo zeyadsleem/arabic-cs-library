@@ -11,14 +11,14 @@ classifies every card:
   REMOVED   a card in the table no longer exists in the tree
 
 Exit status 0 when nothing needs a human, 1 when drift is present.
-Usage: python3 check_drift.py [--repo DIR] [--table delivered.tsv] [--out drift.tsv]
+Usage: python3 check-licence-cards.py [--repo DIR] [--table PATH] [--out PATH]
 """
 import csv, json, glob, os, subprocess, sys
 
-REPO = '/tmp/acl'
+REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # the checkout this script lives in
 REMOTE = 'https://github.com/zeyadsleem/arabic-cs-library.git'
 HERE = os.path.dirname(os.path.abspath(__file__))
-DELIVERED = os.path.join(HERE, 'delivered.tsv')
+DELIVERED = os.path.join(REPO, 'video', 'licence-lines-baseline.tsv')
 OUT = os.path.join(HERE, 'drift.tsv')
 
 # Cards deliberately outside the work order: ruled an accepted gap by main.
@@ -40,7 +40,7 @@ def sync():
     else:
         subprocess.run(['git', 'fetch', '--depth', '1', 'origin'], cwd=REPO, check=True,
                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    subprocess.run(['git', 'reset', '--hard', 'origin/main'], cwd=REPO, check=True,
+    subprocess.run(['git', 'reset', '--hard', 'FETCH_HEAD'], cwd=REPO, check=True,
                    stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     return subprocess.run(['git', 'rev-parse', '--short', 'HEAD'], cwd=REPO,
                           capture_output=True, text=True).stdout.strip()
