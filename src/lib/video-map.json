@@ -1884,22 +1884,22 @@
     },
     "/book/mit-6100l/lecture-22/index/": {
       "label": "الفيديو الثاني والعشرون · المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ثيتا (Theta)",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-22--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-22--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-22--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-22--index.ar.vtt",
-      "duration": "2:12",
-      "bytes": 3369816,
-      "sha256": "7639971e6b363b91f0a8997e45fa68aa35ea573454352450b9c229609728e4f9",
+      "duration": "2:13",
+      "bytes": 3388970,
+      "sha256": "1f58aba08f17c34ca421c1d9b08b2813b21a784ef5835e5bc8246d7340a6182e",
       "added": "2026-12-13"
     },
     "/book/mit-6100l/lecture-23/index/": {
       "label": "الفيديو الثالث والعشرون · المحاضرة 23: أمثلة على أصناف التعقيد (Complexity Classes)",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-23--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-23--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-23--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-23--index.ar.vtt",
       "duration": "2:17",
-      "bytes": 3416494,
-      "sha256": "ed15b099dd5b20d2cf3192f03903088c2c7d8a040416357ce67ce30717cd7cb0",
+      "bytes": 3415165,
+      "sha256": "a2dfbad5a3b8b0451d16f93ac997b8e0838ae79158c6b3b9df90e201e9e8f0fe",
       "added": "2026-12-13"
     },
     "/book/mooc/part-1/1-getting-started/": {
