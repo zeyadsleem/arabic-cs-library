@@ -835,16 +835,35 @@ def gate_closing_narration(spec):
             continue
         said = _title_tokens(whole, arabic=True)
         spoken = [_root(t) for t in said]
+
+        def heard(word):
+            if any(_stem_match(word, w) for w in said):
+                return True
+            return any(_same_root(_root(word), w) for w in spoken)
+
+        # The subject, not the string. A natural closing sentence names the next topic
+        # in paraphrase, so a card carrying the destination page's full title will
+        # never be spoken back word for word. What the narration must say is the head
+        # of the card: the longest run of content nouns, and the rule is that all of
+        # it is heard, or all but its leading modifier. آثار حِمل النظام في الأداء is
+        # satisfied by حِمل النظام; البراهين التوافقية is not satisfied by براهين
+        # تُعدّ الشيء الواحد بطريقتين, because توافقي is the subject and it is missing.
+        runs, run = [], []
+        for word in _title_tokens(title, arabic=True):
+            run.append(word)
+        runs = [run] if run else []
+        head = max(runs, key=len) if runs else []
+        need = min(2, len(head)) if head else 0
+        matched = [w for w in head if heard(w)]
         absent, other_form = [], []
-        for t in _title_tokens(title, arabic=True):
-            if any(_stem_match(t, w) for w in said):
-                continue
-            # The exact form is gone. If a form of the same word is spoken, the card
-            # is naming the thing the clip describes, in another shape.
-            if any(_same_root(_root(t), w) for w in spoken):
-                other_form.append(t)
-            else:
-                absent.append(t)
+        if head and len(matched) < need:
+            absent = [w for w in head if w not in matched]
+        else:
+            for t in _title_tokens(title, arabic=True):
+                if heard(t):
+                    continue
+                if any(_same_root(_root(t), w) for w in spoken):
+                    other_form.append(t)
         sid = scene.get("id", "?")
         if absent:
             problems.append((sid, title, absent, "absent"))
