@@ -324,6 +324,20 @@ downloading the asset, finding the reveal, and verifying the new frame before it
 replaces the file. It exits non-zero on a pre-reveal poster, so it can gate a
 release. Nothing in it re-encodes a video: the poster is a sidecar in the repo.
 
+### A poster for a clip with no spec
+
+A row can be wired from the archive with no spec in `video/specs`, and then no
+poster instant is named anywhere. The instant is 3.0 s, and it is written here
+because it is a decision and not a derivation: `scripts/video/poster_for_specless.py`
+takes it, and a frame taken with it is looked at before it is committed.
+
+3.0 and not the 1.5 s fallback above, because the difference is visible. Sampled
+both ways on 14 Dec 2026 for the three mathematics chapter overviews: at 1.5 s
+each card is drawn and its statistics column is still empty, and at 3.0 s the
+column is there. That is the pre-reveal poster this pipeline already lost ten of,
+so a card whose statistics column arrives late cannot be sampled at the fallback.
+If a card is still arriving at 3.0 s, take it later and say why in the commit.
+
 The poster is taken a beat past the poster scene's own reveal (reveal + 0.6 s),
 and at 1.5 s when that scene reveals nothing. A fixed default catches a revealing
 title card before it completes and the poster shows an empty column where the
