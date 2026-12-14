@@ -520,3 +520,29 @@ template to render a book-root row before discovering the card was already on th
 changes were reverted: a map row for a book root duplicates `book.video` and trips
 `check_rows_have_specs.py`, which resolves every row through the section manifest.
 Before wiring a clip to a book root, check `content/library.json` first.
+## Two books can number their videos and mean opposite things
+
+A label's ordinal looks the same in both cases and is not. The question to ask is whether
+the number is a fact about the source book or a consequence of the order we list the rows in.
+
+`ostep` numbers by the book's own chapter: chapter 4 is cpu-intro and its label is الفيديو
+الرابع, chapter 50 is dist-afs and its label is الفيديو الخمسون. Those numbers are facts and
+they never move, no matter how many rows are added around them. Adding the four file chapters
+at 39, 40, 41 and 44 moved nothing, because a chapter's number does not depend on our list.
+
+`database-foundations` numbers by position in its own list: the first row is الفيديو الأول and
+they run without a gap to the last. Those numbers are a consequence and they must move when the
+order does. Inserting a row in the middle renumbers everything after it, and that is correct
+behaviour rather than a regression, because a position count that does not match the position
+is a number that lies about where the video sits.
+
+Same for `go-tour`, which numbers the tour's own sections rather than its videos: welcome is 1
+and flow control is 3, so the Packages page between them is 2 and fills a gap instead of moving
+anything. `mathematics-for-cs` uses الفيديو <chapter number> from chapter 2 onward, which makes
+it the first kind. `use-the-index-luke` numbers chapters and not videos, so its rows carry the
+page title and no ordinal at all.
+
+Before writing a label, find out which kind the book is by reading the rows already there. If
+the existing numbers match the book's own chapter numbers, they are facts. If they run 1, 2, 3
+without a gap, they are positions.
+(main, 14 Dec 10:44)

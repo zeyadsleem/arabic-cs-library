@@ -13,11 +13,18 @@ file listing rather than against a ledger. Usage:
 
     python3 scripts/video/coverage.py [--list] [--json]
 
-Exit status is 0 unless the archive listing cannot be fetched. This reports; it
-does not block a build, for the same reason map_vs_archive.py does not: the
-archive lags the pipeline's queue while a batch uploads.
+The second question this answers is where a row's bytes come from. The archive
+is the host and nothing new goes to a GitHub release asset, so the counter is
+printed on every run and any row not served from archive.org is a failure, not
+a note: a standing rule that only a person remembers is not a rule.
+
+Exit status is 0 unless the archive listing cannot be fetched, or a row serves
+its mp4 from a host that is not archive.org. The unwired count itself does not
+fail a build, for the same reason map_vs_archive.py does not: the archive lags
+the pipeline's queue while a batch uploads.
 """
 import argparse
+import collections
 import json
 import os
 import sys
@@ -89,21 +96,50 @@ def main():
     section_only = sum(1 for refs in wired.values() if all(k == "section" for k, _ in refs))
     book_only = sum(1 for refs in wired.values() if all(k == "book" for k, _ in refs))
 
+    # Where each row's bytes come from. The archive is the host; anything else is
+    # a row a reader reaches by a route the library does not keep.
+    hosts = collections.Counter()
+    off_archive = []
+    for page, row in json.load(open(MAP, encoding="utf-8")).get("videos", {}).items():
+        src = row.get("src") or ""
+        host = src.split("/")[2] if "//" in src else "(no host)"
+        hosts[host] += 1
+        if host != "archive.org":
+            off_archive.append((page, src))
+    for book in json.load(open(LIBRARY, encoding="utf-8")).get("books", []):
+        video = book.get("video")
+        if not isinstance(video, dict):
+            continue
+        src = video.get("src") or ""
+        host = src.split("/")[2] if "//" in src else "(no host)"
+        hosts[host] += 1
+        if host != "archive.org":
+            off_archive.append(("/book/%s/" % book.get("id"), src))
+
     if args.json:
         print(json.dumps({"archive_mp4": len(on_archive), "wired": len(wired),
                           "wired_section": section_only, "wired_book": book_only,
-                          "unwired": unwired, "named_but_absent": missing},
+                          "unwired": unwired, "named_but_absent": missing,
+                          "hosts": dict(hosts),
+                          "off_archive": [{"page": p, "src": s} for p, s in off_archive]},
                          ensure_ascii=False, indent=2))
-        return 0
+        return 1 if off_archive else 0
 
     print("archive: %d mp4(s) | wired: %d (%d by a section row, %d only by a book card) "
           "| unwired: %d | named by a page but absent: %d"
           % (len(on_archive), len(wired), section_only, book_only, len(unwired), len(missing)))
+    print("src hosts: " + ", ".join("%s %d" % (h, n) for h, n in hosts.most_common()))
     if args.list:
         for name in unwired:
             print("  unwired:", name)
     for name in missing:
         print("  named but not on the archive:", name, wired[name])
+    if off_archive:
+        print("FAIL: %d row(s) do not serve their mp4 from archive.org. The archive is the "
+              "host; nothing new goes to a release asset." % len(off_archive))
+        for page, src in off_archive:
+            print("  off-archive:", page, "->", src)
+        return 1
     return 0
 
 
