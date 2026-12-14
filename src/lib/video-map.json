@@ -1312,22 +1312,22 @@
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/index/": {
       "label": "الفصل الأول · الجزء الأول · ما هو البرهان؟",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch01-what-is-a-proof--index-de7104ab.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--index.ar.vtt",
       "duration": "1:01",
-      "bytes": 1539848,
-      "sha256": "0e1135a22f32bf93bc3e8fe598ce7c4dc2a4105d4a91384e6eda5eaaa5099f27",
+      "bytes": 1545433,
+      "sha256": "40d85cdb8783f61b4f3704eb88b321c5eedea372d34e4ea34610f5fa57a8cbe1",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/": {
       "label": "الفصل الأول · الجزء الرابع · المنهج المسلَّماتي",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-axiomatic-method.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch01-what-is-a-proof--sec-axiomatic-method-0569a9b1.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-axiomatic-method-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-axiomatic-method.ar.vtt",
       "duration": "1:20",
-      "bytes": 2123690,
-      "sha256": "70219b25da01b95e8eda243bf17df9d3d8924e41a5c80eecf34281631de0f64e",
+      "bytes": 2138806,
+      "sha256": "0bc90ff88de39dcbbcb3e4cab53017991ac14eccfb0712631c8313bf7226abfb",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-good-proofs/": {
@@ -1352,12 +1352,12 @@
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/": {
       "label": "الفصل الأول · الجزء الثالث · المحمولات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-predicates.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch01-what-is-a-proof--sec-predicates-2283ef53.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.ar.vtt",
       "duration": "1:12",
-      "bytes": 1863421,
-      "sha256": "9ab1b34d704961cfe2e759225f2888903215c1a1beb7237d93f5878303a7b383",
+      "bytes": 1875313,
+      "sha256": "4e7031779b58ddf122fdc6d57e96bb1246f6f5b098930dc684ccf476a5dffe8d",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-cases/": {
@@ -1382,12 +1382,12 @@
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-propositions/": {
       "label": "الفصل الأول · الجزء الثاني · المقولات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-propositions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch01-what-is-a-proof--sec-propositions-65267a9d.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions.ar.vtt",
       "duration": "1:25",
-      "bytes": 2314503,
-      "sha256": "974f13f8a75d7183ec1edbc411ff1d3bf0d2d2990b60f80b279f93810ce4a477",
+      "bytes": 2322038,
+      "sha256": "8080d0f661b2ba91a8dbe0141395592dfddcfbd70d1ba7b004163a97485b7144",
       "added": "2026-12-12"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-iff/": {
@@ -1743,12 +1743,12 @@
     },
     "/book/mit-6100l/lecture-08/index/": {
       "label": "الفيديو الثامن · الدوال ككائنات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-08--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-08--index-v2-2a1d7169.mp4",
       "poster": "/media/mit-6100l/lecture-08--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-08--index.ar.vtt",
       "duration": "2:39",
-      "bytes": 4063152,
-      "sha256": "006f8528e0ca39b05623ad93c0114976f7a136100fa0a15fe4345b098dc6520a",
+      "bytes": 4079336,
+      "sha256": "583b700e74eef201aafabee8273222c356e23f9ff1f73a570fedf47bd9586776",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-09/index/": {
