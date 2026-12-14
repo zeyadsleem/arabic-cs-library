@@ -134,3 +134,12 @@ gate's own plus or minus 1.5. A build outside the band is accepted only when the
 true peak ceiling is what stopped it, and then both numbers are reported with it. A build
 that lands outside the band with headroom left is a real reject and is reported as one
 rather than waved through on the gate's wider allowance.
+
+### The ceiling region, 2026-12-14
+
+A build may sit up to 0.3 LU below the band when its delivered true peak is within 0.3 dB of
+the -2.0 ceiling. At that point the ceiling region is what stopped it, whether the standard
+itself or the encode reserve did, and the difference is not audible. Chapter 45 is the case
+that settled it: -16.2 LUFS at -2.3 dBTP, which is 0.2 below the band and 0.3 from the
+ceiling, and accepted. Further out than that, or outside the band with more headroom than
+that, comes back as a reject.
