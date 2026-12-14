@@ -1,0 +1,194 @@
+{
+  "id": "ostep/preface--index",
+  "book": "ostep",
+  "title": "تمهيد",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Preface (تمهيد)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.59
+  },
+  "provenance": {
+    "page": "content/ostep/preface--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/ostep--preface--index.ar.vtt, the path this row names in the map), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--preface--index.mp4, 3898007 bytes, 157.31 s): boundaries read off the file's own cuts, so the durations sum to its length. Eight cards, not seven: the cut from the title card to تحية إلى فاينمان at about 16.1 s is a crossfade rather than a hard cut, so the title-band gate does not register it and a first pass counted one card where the file has two. I found it by reading frames either side of the fade, and the fade runs from 15.85 s to 16.4 s, which is why the boundary is given to a tenth of a second rather than to the frame.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Six register. The title card's three figures fade in together at about 1.8 s: absent at 1.5 s, faint but set at 1.8 s, fully opaque by 2.2 s, which is why the gate missed it, since a fade never crosses its threshold in one step. The فاينمان card sets its list at 8.3 s into the card, the جوهر card at 2.7 s, the شيفرة card at 3.4 s, the مقرر card at 1.7 s, the لماذا card at 2.0 s and the takeaway at 2.5 s. The closing card stays auto.",
+    "observed_card_text": "The delivered cards print the kicker with its English line first and the Arabic gloss in parentheses after it, and the English title line at the left margin of the right-aligned column, which is this book's theme. The title card is the plain opening rather than the chapter opening: the kicker reads قبل الفصول, the h1 is تمهيد with the English line Preface below the rule, and the three figures in the left-hand column are 3 labelled أقسام في التمهيد, 15 labelled أسبوعًا يقسم عليها, and مجاني labelled على الشبكة. The four section cards carry the preface's three audiences in their kickers, إلى الجميع then إلى المعلّمين then إلى الطلاب, with أدوات الكتاب between the first and the second, and each closes on a four-line list. The takeaway card prints ثلاث قواعد and its grey line points at the first dialogue of the book. The closing card prints the Latin title Dialogue: the three easy pieces above the Arabic h1, repeats the Arabic title as its byline, and points at /book/ostep/dialogue-threeeasy/index/, which is the next page in the book and no jump.",
+    "open_cards": "OPEN - measured this run: each card rendered from this spec and compared with the delivered frame at the end of its scene, at full size, over the whole frame above the shared progress bar. Per-card means: p01 1.05, p02 1.08, p03 1.09, p04 1.10, p05 1.09, p06 1.08, p07 1.09, p08 1.05. Three residuals, none closed by hand: (1) the lede's كُتبوه on p01 - the delivered card draws the damma over the ك alone and the render also sets a mark over the ت, 27 pixels at x 1284-1290, y 729-735; the spec's string carries one damma and no other mark, so this is a mark-positioning residual rather than a word, and it is left for the single per-card pass. (2) p04's second line and (3) p05's third line each sit about one pixel higher in the render than in the delivered card: an eight-pixel band along the tops of the marks on p04 and a four-pixel band on p05, with the glyph bodies agreeing. Not closed with a top-offset, per the standing rule. Two layout notes a later reader should not re-open: the English line above each Arabic title is right-aligned on every card here, ending on the same edge as the eyebrow, which is what the delivered cards do and what the plain theme does - this book does not take the left-margin English line that the kinney and mit decks use. And the title card's third figure is the word مجاني where the other two are numbers, so it prints at the smaller size the template gives a long value; the delivered card prints it that way too."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "قبل الفصول",
+      "eyebrow_en": "Before the chapters",
+      "title": "تمهيد",
+      "title_en": "Preface",
+      "title_px": 88,
+      "byline": "ثلاث رسائل: للجميع وللمعلّمين وللطلاب",
+      "lede": "قبل أن يبدأ الكتاب، يقول المؤلفان لمن كُتبوه، وكيف يُقرأ، ولماذا هو مجاني.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أقسام في التمهيد"
+        },
+        {
+          "value": "15",
+          "label": "أسبوعًا يقسم عليها المقرر"
+        },
+        {
+          "value": "مجاني",
+          "label": "على الشبكة"
+        }
+      ],
+      "id": "ostep-preface-p01",
+      "narration": "قبل أن تبدأ الفصول، تمهيد بثلاث رسائل: إلى الجميع، وإلى المعلّمين، وإلى الطلاب. وفيه يقول المؤلفان لمن كُتب الكتاب، وكيف يُقرأ، ولماذا هو مجاني.",
+      "reveal_at": 1.8,
+      "duration": 16.1
+    },
+    {
+      "template": "section",
+      "kicker": "إلى الجميع",
+      "kicker_en": "To everyone",
+      "title": "تحية إلى فاينمان",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "العنوان تحية لمحاضرات فاينمان في الفيزياء",
+        "والقطع الثلاث: الافتراضية والتزامن والاستمرارية",
+        "وكل قطعة تنقسم فصولًا قصيرة",
+        "يعرض كل منها مشكلة ثم حلّها"
+      ],
+      "title_en": "A nod to Feynman",
+      "id": "ostep-preface-p02",
+      "narration": "في القسم الأول يشرح المؤلفان أن العنوان تحية إلى محاضرات فاينمان في الفيزياء، وأن القطع الثلاث هي الافتراضية والتزامن والاستمرارية، وأن كل قطعة تنقسم فصولًا قصيرة، يعرض كل منها مشكلة بعينها ثم يبيّن كيف تُحلّ.",
+      "reveal_at": 8.3,
+      "duration": 24.5
+    },
+    {
+      "template": "section",
+      "kicker": "أدوات الكتاب",
+      "kicker_en": "The book's tools",
+      "title": "جوهر المسألة والمخطّطات",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "«جوهر المسألة» يحدّد أهم قضية في كل مشكلة",
+        "والمخطّطات الزمنية تعرض السلوك عبر الزمن",
+        "والاستطرادات والنصائح تضفي لونًا",
+        "والحوارات تعرض المادة في ضوء مختلف"
+      ],
+      "title_en": "Cruxes and timelines",
+      "id": "ostep-preface-p03",
+      "narration": "ثم يعرّفان بأدوات الكتاب: «جوهر المسألة» الذي يحدّد أهم قضية في كل مشكلة، والمخطّطات الزمنية التي تعرض سلوك النظام عبر الزمن، والاستطرادات والنصائح، والحوارات التي تعرض المادة في ضوء مختلف.",
+      "reveal_at": 2.7,
+      "duration": 19.4
+    },
+    {
+      "template": "section",
+      "kicker": "كيف يُقرأ الكتاب",
+      "kicker_en": "How to read it",
+      "title": "شيفرة حقيقية وواجبات محاكاة",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "شيفرة حقيقية لا زائفة حيث أمكن",
+        "وواجبات محاكاة تولّد مسائل بلا نهاية",
+        "وبذرة عشوائية تحلّ لك المسائل",
+        "فيمكنك اختبار نفسك حتى تفهم"
+      ],
+      "title_en": "Real code and simulations",
+      "id": "ostep-preface-p04",
+      "narration": "ويوصيان بتشغيل الشيفرة الحقيقية لا الزائفة، وبواجبات المحاكاة التي تولّد مسائل لا نهائية تقريبًا، وتستطيع أن تطلب منها حلّ المسائل عنك، فتختبر نفسك وتعيد الاختبار حتى تبلغ فهمًا جيدًا.",
+      "reveal_at": 3.4,
+      "duration": 21.9
+    },
+    {
+      "template": "section",
+      "kicker": "إلى المعلّمين",
+      "kicker_en": "To educators",
+      "title": "مقرر في خمسة عشر أسبوعًا",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الكتاب مجاني على الشبكة",
+        "ويقسم قسمة حسنة على خمسة عشر أسبوعًا",
+        "والتزامن مؤجَّل إلى ما بعد المعالج والذاكرة",
+        "لأن مشكلته لا تُفهَم قبل فضاء العناوين"
+      ],
+      "title_en": "A fifteen-week course",
+      "id": "ostep-preface-p05",
+      "narration": "وفي القسم الثاني، للمعلّمين: الكتاب مجاني على الشبكة، ويقسم قسمة حسنة على فصل دراسي من خمسة عشر أسبوعًا. والتزامن مؤجَّل فيه إلى ما بعد افتراضية المعالج والذاكرة، لأن الطالب لا يفهم كيف تنشأ مشكلته قبل أن يفهم فضاء العناوين والعملية.",
+      "reveal_at": 1.7,
+      "duration": 25.7
+    },
+    {
+      "template": "section",
+      "kicker": "إلى الطلاب",
+      "kicker_en": "To students",
+      "title": "لماذا هو مجاني",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الكتب الدراسية غالية جدًا",
+        "فأرادا موجة من المواد المجانية",
+        "ويردّان الأفكار إلى أصحابها الأصليين",
+        "فالأفكار لا تُنتزع من الهواء"
+      ],
+      "title_en": "Why it is free",
+      "id": "ostep-preface-p06",
+      "narration": "وفي القسم الثالث، للطلاب: الكتب الدراسية غالية جدًا، وأراد المؤلفان أن يكون هذا الكتاب موجة من المواد المجانية، وأن يردّ الأفكار إلى أصحابها الأصليين، فالأفكار لا تُنتزع من الهواء.",
+      "reveal_at": 2.0,
+      "duration": 20.8
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الكتاب ثلاث قطع لا قائمة مواضيع",
+        "ويُتعلَّم بالشيفرة الحقيقية لا بالقراءة وحدها",
+        "وأفكاره مردودة إلى أصحابها"
+      ],
+      "note": "التالي: أول حوار في الكتاب، عن الكتاب نفسه.",
+      "id": "ostep-preface-p07",
+      "narration": "ثلاث قواعد تبقى: الكتاب ثلاث قطع لا قائمة مواضيع، ويُتعلَّم بالشيفرة الحقيقية لا بالقراءة وحدها، وأفكاره مردودة إلى أصحابها.",
+      "reveal_at": 2.5,
+      "duration": 15.1
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حوار: القطع الثلاث السهلة",
+      "title_en": "Dialogue: the three easy pieces",
+      "title_px": 96,
+      "byline": "حوار: القطع الثلاث السهلة",
+      "url": "/book/ostep/dialogue-threeeasy/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-preface-p08",
+      "narration": "وبعد التمهيد يبدأ الكتاب بحوار لا بمحاضرة: الأستاذ والطالب يتعارفان، ويسأل الطالب عن الاسم وعن القطع الثلاث.",
+      "reveal_at": "auto",
+      "duration": 13.81
+    }
+  ]
+}
