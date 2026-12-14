@@ -393,3 +393,18 @@ This is the hosting-page rule above seen from the other side: the byline proves 
 and nothing else, so the destination has to be read rather than inferred. The title comes from
 src/lib/generated/sections/<book>__<chapter>--<slug>.json, whose `title` field carries the
 printed chapter number.
+
+## A head that has to be shortened shortens both halves the same way
+
+The render gate refuses a running head that wraps to a second line. When a page's full name
+will not fit, both halves are shortened to the same part of the name, never one half only.
+Chapter 42's page is "Crash Consistency: FSCK and Journaling (الفصل 42: الاتساق بعد الانهيار:
+FSCK والسجلّات)" and its head reads "Crash Consistency and Journaling (الاتساق بعد الانهيار
+والسجلّات)", with FSCK dropped from both; the full name stays on the page itself and on chapter
+41's closing card, so nothing is lost from the book.
+
+What stays forbidden is a head where the Latin names the whole chapter and the Arabic names
+part of it. An Arabic reader would be told the chapter is called something else than the Latin
+side says, and nothing on the frame flags it. The running head is 23px in a flex row with the
+book head, so measure a candidate with check_spec --heads before rendering; shortening the
+Latin side alone is the fix that creates this defect, not the fix for it.
