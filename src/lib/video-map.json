@@ -731,9 +731,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--cloud.mp4",
       "poster": "/media/devops-roadmap/growth--cloud-poster.jpg",
       "captions": "/media/devops-roadmap/growth--cloud.ar.vtt",
-      "duration": "1:04",
-      "bytes": 1665096,
-      "sha256": "191306afe03bd8e5b39424bf89d3f0e6cd154805aa5cf679e4d9636f5a38b69c",
+      "duration": "1:07",
+      "bytes": 1725733,
+      "sha256": "a7e07ee5fb0fd2a524429bdb250f6c9ec402c2b513c8dd4360d3215acdcf5157",
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/growth/devsecops/": {
@@ -741,9 +741,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--devsecops.mp4",
       "poster": "/media/devops-roadmap/growth--devsecops-poster.jpg",
       "captions": "/media/devops-roadmap/growth--devsecops.ar.vtt",
-      "duration": "1:38",
-      "bytes": 2437287,
-      "sha256": "066ad45a94b1e7f0e4852787acc535aa43ada9177b5327e043a2f953270fbe05",
+      "duration": "1:42",
+      "bytes": 2491752,
+      "sha256": "78a22e82a524d7c75b76b07bfd80521346fc503c89b0654dbae94a6507518319",
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/growth/platform/": {
@@ -751,9 +751,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--platform.mp4",
       "poster": "/media/devops-roadmap/growth--platform-poster.jpg",
       "captions": "/media/devops-roadmap/growth--platform.ar.vtt",
-      "duration": "1:08",
-      "bytes": 1664048,
-      "sha256": "65a82148b261f2b16dc9474f0b1472772ea10fc6275ca3a31755b9d66f0365d8",
+      "duration": "1:13",
+      "bytes": 1764075,
+      "sha256": "3b1df7d2313e1438c4fc60c0ab042fcbc6c3b14a87e9f71e669ea635db331522",
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/interview/best-practices/": {
@@ -771,9 +771,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--interview--common-questions.mp4",
       "poster": "/media/devops-roadmap/interview--common-questions-poster.jpg",
       "captions": "/media/devops-roadmap/interview--common-questions.ar.vtt",
-      "duration": "1:22",
-      "bytes": 2108572,
-      "sha256": "0f5ce4fac46ba4b0808d060a3fc100e63b5fa3d462b15e498326f74cdb941979",
+      "duration": "1:29",
+      "bytes": 2214857,
+      "sha256": "dbd32aac81add73210247c6f731fe16fc68eaaff70468ad2c92a8416c955b33a",
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/projects/container-best-practices/": {
@@ -1654,10 +1654,10 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-01--index.mp4",
       "poster": "/media/mit-6100l/lecture-01--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-01--index.ar.vtt",
-      "duration": "4:08",
+      "duration": "6:01",
       "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
-      "bytes": 7986728,
-      "sha256": "39f62dc03030feed2d8be682126f74096e6ac1828d9e2f8ba549aac7b0d8409e",
+      "bytes": 8681939,
+      "sha256": "7a71e25bb39272a1ee86e533afdb0083323f095baf4205b6319fbba0a0d1d8fa",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-02/index/": {
