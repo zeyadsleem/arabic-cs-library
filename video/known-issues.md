@@ -929,3 +929,22 @@ The repair is a per-card pass that sets `item_pad` and `item_px` from the frame,
 card at a time, not a sweep. Main parked it on 14 December until the seven missing
 specs are written, so these eight are deferred rather than forgotten. Nothing in the
 specs is wrong about what the cards say; what is out is the spacing between the parts.
+
+## kinney full-stack-typescript: two cards are offset, not resized
+
+Two of the ten cards in /book/kinney/full-stack-typescript/index/ reproduce their
+content and not their position. Measured on the delivered frames at the end of each
+scene, on the same 480x250 grey reduction as every other card: the takeaway reads
+6.44 and the closing card 4.94, while the title card and the six plain section cards
+read 1.46 to 2.21 and the two harder section cards 2.96 and 3.88.
+
+The takeaway (kinney-fst-p09) sits about 40 px higher in the delivered file than the
+theme's takeaway layout puts the same block. Sweeping titles from 88 to 120 px and
+items from 30 to 40 px does not close it; the words match at every size tried. The
+closing card (kinney-fst-p10) has every row 3 px above the render at the sizes that
+match its heights, which is an offset rather than a type-scale error.
+
+Both need a look at the delivered build, not another sweep, and neither is worth a
+top-offset override in the spec: a hand-placed offset would hide the next real
+misalignment behind it. Main's call, 14 December: leave them measured.
+
