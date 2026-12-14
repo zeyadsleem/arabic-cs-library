@@ -3745,6 +3745,86 @@
       "bytes": 2148471,
       "sha256": "ca9dc6d5d5bb15edf7d67d643f823b291e580b805973e0e2eebd9830bc3a07f3",
       "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-some-standard-recursive-functions/": {
+      "label": "الفصل السابع · الجزء الثاني · بعض الدوال العودية القياسية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-some-standard-recursive-functions.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-some-standard-recursive-functions-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-some-standard-recursive-functions.ar.vtt",
+      "duration": "0:54",
+      "bytes": 1369890,
+      "sha256": "dc79c54717adb2af642dc20c3671c642c4b9af818f082754abf7efdedb418df5",
+      "added": "2026-12-14"
+    },
+    "/book/kinney/storybook/typeset/": {
+      "label": "الفيديو الثامن عشر · مقياس التنضيد في مكوّن واحد",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--storybook--typeset.mp4",
+      "poster": "/media/kinney/storybook--typeset-poster.jpg",
+      "captions": "/media/kinney/storybook--typeset.ar.vtt",
+      "duration": "1:25",
+      "bytes": 2323610,
+      "sha256": "0e67392926e9191b6a24887b27e3aba1ff0d023f389fd7afd0e645102988716a",
+      "added": "2026-12-14"
+    },
+    "/book/kinney/react-typescript/typesafe-environment-variables/": {
+      "label": "الفيديو التاسع عشر · القيمة الغائبة تظهر قبل التشغيل",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--react-typescript--typesafe-environment-variables.mp4",
+      "poster": "/media/kinney/react-typescript--typesafe-environment-variables-poster.jpg",
+      "captions": "/media/kinney/react-typescript--typesafe-environment-variables.ar.vtt",
+      "duration": "1:41",
+      "bytes": 2798054,
+      "sha256": "2c62f346a081415339de1ee182a83ebbe2c3200766b15fa159b86174e8a6180b",
+      "added": "2026-12-14"
+    },
+    "/book/kinney/visual-studio-code/built-in-problem-matchers/": {
+      "label": "الفيديو العشرون · المخرجات تصبح أخطاء",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--visual-studio-code--built-in-problem-matchers.mp4",
+      "poster": "/media/kinney/visual-studio-code--built-in-problem-matchers-poster.jpg",
+      "captions": "/media/kinney/visual-studio-code--built-in-problem-matchers.ar.vtt",
+      "duration": "1:20",
+      "bytes": 2136967,
+      "sha256": "7782ca1429932ffb010735981d4d705ab6545d73e22357e6233e05a1d80b6244",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/method-override/": {
+      "label": "الفيديو الخامس والعشرون · وسيط تجاوز الطريقة (Method Override)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--method-override.mp4",
+      "poster": "/media/hono/middleware-builtin--method-override-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--method-override.ar.vtt",
+      "duration": "0:32",
+      "bytes": 843811,
+      "sha256": "99521369b463f6f410883b0e20efecb28c1de47ae740e1ca440f633ce34e4781",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/trailing-slash/": {
+      "label": "الفيديو السادس والعشرون · وسيط الشرطة المائلة الزائدة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--trailing-slash.mp4",
+      "poster": "/media/hono/middleware-builtin--trailing-slash-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--trailing-slash.ar.vtt",
+      "duration": "0:26",
+      "bytes": 708498,
+      "sha256": "7371ba916301b2567e3bbb08139c8b3fd577b95dfc8436a0d834ac3e2c6c56a2",
+      "added": "2026-12-14"
+    },
+    "/book/hono/helpers/html/": {
+      "label": "الفيديو السابع والعشرون · مساعد html",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--html.mp4",
+      "poster": "/media/hono/helpers--html-poster.jpg",
+      "captions": "/media/hono/helpers--html.ar.vtt",
+      "duration": "0:30",
+      "bytes": 716156,
+      "sha256": "27a55c4c5b47a9af04617b690b4783e3ecb257b85b79ead37b5750eceee99fef",
+      "added": "2026-12-14"
+    },
+    "/book/hono/api/exception/": {
+      "label": "الفيديو الثامن والعشرون · HTTPException",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--exception.mp4",
+      "poster": "/media/hono/api--exception-poster.jpg",
+      "captions": "/media/hono/api--exception.ar.vtt",
+      "duration": "0:27",
+      "bytes": 703799,
+      "sha256": "2632ec34e5ca47b986ed367f65808e8699100668ab38b57d618db532eb7c6dba",
+      "added": "2026-12-14"
     }
   }
 }

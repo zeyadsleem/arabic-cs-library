@@ -70,3 +70,7 @@
 /book/backend-first-principles/rest-design/naming-and-docs/
 /book/backend-first-principles/rest-design/building-endpoints/
 /book/backend-first-principles/databases/transactions-and-queries/
+/book/hono/middleware-builtin/method-override/
+/book/hono/middleware-builtin/trailing-slash/
+/book/hono/helpers/html/
+/book/hono/api/exception/
