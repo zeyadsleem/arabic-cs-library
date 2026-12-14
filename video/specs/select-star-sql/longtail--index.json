@@ -31,7 +31,7 @@
       "title": "الذيل الطويل",
       "title_px": 104,
       "title_en": "Long Tails",
-      "byline": "الفصل الخامس · الذيل الطويل",
+      "byline": "",
       "lede": "قليل من المقاطعات وراء كثير من التنفيذ. كيف نحسب النسبة لكل مقاطعة، ونقرأ الذيل؟",
       "stats": [
         {
@@ -203,10 +203,10 @@
       "id": "sss-lt-p10",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title_en": "Closing remarks and questions",
-      "title": "ملاحظات ختامية وأسئلة",
+      "title_en": "Closing Remarks",
+      "title": "ملاحظات ختامية وأسئلة تحدٍّ",
       "title_px": 64,
-      "byline": "الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ",
+      "byline": "",
       "url": "/book/select-star-sql/questions/index/",
       "note": "Select Star SQL — Kao",
       "reveal_at": "auto",
