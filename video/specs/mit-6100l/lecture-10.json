@@ -1,0 +1,226 @@
+{
+  "id": "mit-6100l/lecture-10",
+  "book": "mit-6100l",
+  "title": "Mutability (المحاضرة 10: القوائم وقابلية التغيير)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 10 of 26 (المحاضرة 10 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "القوائم وقابلية التغيير",
+      "title_en": "Lists and mutability",
+      "title_px": 92,
+      "byline": "المحاضرة 10 · د. آنا بيل",
+      "lede": "القائمة تتغيّر في مكانها، وبعض العمليات تعيد None، والاسم ليس الكائن.",
+      "stats": [
+        {
+          "value": "45",
+          "label": "شرحة في المحاضرة"
+        },
+        {
+          "value": "None",
+          "label": "ما يعيده append"
+        }
+      ],
+      "id": "mit-6100l-l10-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة العاشرة عن القوائم وقابلية التغيير: ما معنى أن نعدّل قائمة في مكانها، وكيف يتصرّف اسمان يشيران إلى القائمة نفسها.",
+      "duration": 13.1
+    },
+    {
+      "template": "section",
+      "kicker": "تعديل في المكان",
+      "kicker_en": "Changing it in place",
+      "title": "القائمة تقبل، والصف لا",
+      "title_en": "The list takes it, the tuple does not",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "العنصر يُستبدل في موضعه",
+        "الصف يبني صنفًا جديدًا"
+      ],
+      "code": "L = [2, 4, 3]\nL[1] = 5\n\nt = (2, 4, 3)\nt = (2, 5, 3)",
+      "code_caption": "من الشريحة 4",
+      "id": "mit-6100l-l10-p02",
+      "reveal_at": 2.9,
+      "narration": "القائمة تتغيّر في مكانها: L[1] يساوي خمسة يستبدل العنصر الثاني. والصف لا يقبل ذلك، فتعديله يعني بناء صف جديد. هذا الفرق بين نوع قابل للتغيير ونوع ثابت.",
+      "duration": 16.7
+    },
+    {
+      "template": "section",
+      "kicker": "append",
+      "kicker_en": "append",
+      "title": "تُعدّل وتعيد None",
+      "title_en": "It changes the list and returns None",
+      "title_px": 88,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "القائمة تغيّرت أولًا",
+        "الاسم يأخذ None",
+        "النتيجة تُهمل لا تُحفظ"
+      ],
+      "code": "L = [2,1,3]\nL.append(5)\nL = L.append(5)",
+      "code_caption": "من الشريحة 6",
+      "id": "mit-6100l-l10-p03",
+      "reveal_at": 4.0,
+      "narration": "وإلحاق عنصر يعيد None لا القائمة. فإن كتبت L يساوي L.append فأنت تمحو القائمة الأصلية وتضع None مكانها. الاسم وحده يتغيّر، والقائمة كانت قد تغيّرت قبل ذلك.",
+      "duration": 17.4
+    },
+    {
+      "template": "section",
+      "kicker": "sort مقابل sorted",
+      "kicker_en": "sort against sorted",
+      "title": "أثر جانبي أو نسخة",
+      "title_en": "A side effect or a copy",
+      "title_px": 88,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "L=[9,6,0,3]\nL.append(5)\n\na = sorted(L) # returns a new sorted list, does not mutate L\n\nb = L.sort() # mutates L to be [0,3,5,6,9] and returns None\n\nL.reverse()  # mutates L to be [9,6,5,3,0] and returns None",
+      "code_caption": "من الشريحة 19",
+      "id": "mit-6100l-l10-p04",
+      "reveal_at": 3.0,
+      "narration": "وفرّق بين sort وsorted: sort تعدّل القائمة وتعيد None، وsorted تبني قائمة جديدة وتترك الأصلية كما هي. ونفس الشيء في reverse. فالاختيار بينهما قرار عن أثر جانبي، لا عن ترتيب.",
+      "duration": 17.1
+    },
+    {
+      "template": "section",
+      "kicker": "المروّر بالفهرس",
+      "kicker_en": "Iterating by index",
+      "title": "نحتاج الموضع لا القيمة",
+      "title_en": "We need the position, not the value",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "العنصر في الحلقة قيمة منسوخة",
+        "range(len(L)) يعطي المواضع",
+        "الكتابة تكون في L[i]"
+      ],
+      "code": "def square_list(L):\n    for i in range(len(L)):\n        L[i] = L[i]**2",
+      "code_caption": "من الشريحة 26",
+      "id": "mit-6100l-l10-p05",
+      "reveal_at": 4.8,
+      "narration": "وللتعديل داخل حلقة نحتاج الفهرس لا العنصر. range من len من L يعطينا المواضع، فنكتب L من i يساوي مربع L من i. المرور على العناصر يعطي قيمًا منسوخة، لا مواضع.",
+      "duration": 18.4
+    },
+    {
+      "template": "section",
+      "kicker": "المثال الصعب",
+      "kicker_en": "The tricky example",
+      "title": "حلقة تُطيل قائمتها",
+      "title_en": "A loop that lengthens its own list",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الطول يُقاس في كل دورة",
+        "الحلقة لا تنتهي"
+      ],
+      "code": "L = [1,2,3,4]\n\nfor i in range(len(L)):\n    L.append(i)\n\nprint(L)",
+      "code_caption": "من الشريحة 32",
+      "id": "mit-6100l-l10-p06",
+      "reveal_at": 3.0,
+      "narration": "وهذا المثال الصعب يبيّن الفخ: حلقة على قائمة نلحق فيها عناصر لا تنتهي، لأن الطول يُقاس في كل دورة. ولو ربطنا الاسم بقائمة جديدة داخل الحلقة لتضاعف الطول كل مرة.",
+      "duration": 16.6
+    },
+    {
+      "template": "section",
+      "kicker": "قائمة داخل قائمة",
+      "kicker_en": "A list inside a list",
+      "title": "الداخلي كائن يُشار إليه",
+      "title_en": "The inner one is a shared object",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "extend يضيف العناصر",
+        "التعديل من الخارج يظهر في الداخل"
+      ],
+      "code": "L1.extend([0,6])\nL2.extend([[1,2],[3,4]])",
+      "code_caption": "من الشريحة 37",
+      "id": "mit-6100l-l10-p07",
+      "reveal_at": 2.5,
+      "narration": "والقائمة داخل قائمة ليست نسخة: العنصر الداخلي كائن يُشار إليه. وتعديله من الخارج يظهر في الداخل، لأن الاسمين يشيران إلى الكائن نفسه.",
+      "duration": 14.8
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "What to watch",
+      "title": "العملية والاسم",
+      "title_en": "The operation and the name",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "التعديل في المكان يعيد None",
+        "البناء الجديد يعيد قائمة",
+        "الاسم ليس الكائن"
+      ],
+      "id": "mit-6100l-l10-p08",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: العملية التي تُعدّل في المكان تعيد None، والعملية التي تبني جديدًا تعيد القائمة، والاسم ليس الكائن.",
+      "duration": 12.1
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ثلاث قواعد",
+      "eyebrow_en": "Three rules",
+      "title": "ما تبقّى",
+      "title_en": "What stays with you",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "append و sort و reverse تعيد None",
+        "sorted والجمع ينشئان جديدًا",
+        "اسمان قد يشيران إلى كائن واحد"
+      ],
+      "id": "mit-6100l-l10-p09",
+      "reveal_at": 2.4,
+      "narration": "ثلاث قواعد تبقى: append وsort وreverse تُعدّل وتعيد None، وsorted والجمع ينشئان قائمة جديدة، والاسم يشير إلى الكائن وقد يشير إليه اسمان.",
+      "duration": 16.7
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأسماء المستعارة والاستنساخ",
+      "title_px": 80,
+      "byline": "المحاضرة 11 · الأسماء المستعارة والاستنساخ",
+      "url": "/book/mit-6100l/lecture-11/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
+      "id": "mit-6100l-l10-p10",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نتابع هذا الخيط: الأسماء المستعارة والاستنساخ، أي ماذا يحدث حين يشير اسمان إلى القائمة نفسها، وكيف ننسخها فعلًا.",
+      "duration": 12.61
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-10--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-10--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-10--index.mp4, 4126398 bytes, 155.510 s): scene boundaries read off the file's own cuts, so the durations sum to its length",
+    "reveal_at": "measured from the file: a reveal is a moment the .late band changes while the title band holds still, to 0.1 s",
+    "observed_card_text": "The delivered closing card prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending. The book grants CC BY-NC-SA 4.0 and the current card form ends الترجمة العربية, so this spec's note is that current form and the frame's own text is recorded here only.",
+    "byline_form": "The delivered closing byline prints the older 'المحاضرة 11 · …' form; bylines are being normalised to 'الفيديو N · name', and this spec keeps the form the frame prints.",
+    "known_drift": "The delivered clip sets each card's type size per card rather than the house 96/100/104: measured off the frames it is 92 on the title card, 84 to 88 on the section cards and 80 on the closing card, and the spec carries the size each card measures. With those sizes the cards read, at 480x270 with the bottom 20 px cropped: p01 1.09, p04 1.54, p09 1.48, p08 1.70, p10 1.27, p06 2.09, p02 2.10, p07 2.26, p03 2.32, p05 2.65. The words match on all ten; the residual on the five above 2.0 is a few pixels of vertical placement in the body, not text. The control card in the method note reads 1.88. Unlike lecture-03 this clip draws its English title line in the current position, so only the type size drifted here."
+  }
+}
