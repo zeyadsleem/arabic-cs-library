@@ -8,6 +8,15 @@ own paraphrase of what the page is about. Two cards did exactly that tonight —
 called الدوال المعرّفة من المستخدم — and both were caught by reading a frame, not
 by a check.
 
+This is a report for a human to read, NOT a gate, and it should stay that way. Its first
+run found 101 of 222 cards differing, and most of those are teasers the library allows:
+a headline that says what the chapter argues, over a byline that names the page. The two
+failures that mattered were not separable by this comparison either, because in both the
+byline was correct and only the headline was a paraphrase sitting where the page's name
+belongs. That is a judgement about whether a line is name-shaped or claim-shaped, and the
+protection that actually works is the builder reading the closing frame off the delivered
+file before it is routed.
+
 This reads the spec's closing scene (title and title_en) and the destination
 page's own name from the generated section file, and reports three lists:
 agree, differ, destination not found. No network, no frames, report only.

@@ -3,7 +3,7 @@
  "book": "mathematics-for-cs",
  "title": "التكرار وقاعدة القسمة (Repetition and the division rule)",
  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 15 · part 3 of 3 (الفصل الخامس عشر · الجزء الثالث)",
+ "head_right": "Chapter 15 · part 2 of 3 (الفصل الخامس عشر · الجزء الثاني)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 2.575
+  "at": 2.534
  },
  "scenes": [
   {
@@ -26,7 +26,7 @@
    "title": "التكرار والقسمة",
    "title_en": "Repetition and division",
    "title_px": 84,
-   "byline": "الفصل الخامس عشر · الجزء الثالث",
+   "byline": "الفصل الخامس عشر · الجزء الثاني",
    "lede": "حين يُسمح بالتكرار يتغيّر العدّ، وحين تتكرّر كل نتيجة بعدد ثابت من الطرق نقسم. ثم نلخّص الترسانة كلها.",
    "stats": [
     {
@@ -42,7 +42,7 @@
      "label": "قواعد في الترسانة"
     }
    ],
-   "narration": "الفصل الخامس عشر، الجزء الثالث: التكرار والقسمة. حين يُسمح بالتكرار يتغيّر العدّ، وحين تتكرّر كل نتيجة بعدد ثابت من الطرق نقسم، ثم نلخّص الترسانة كلها.",
+   "narration": "الفصل الخامس عشر، الجزء الثاني: التكرار والقسمة. حين يُسمح بالتكرار يتغيّر العدّ، وحين تتكرّر كل نتيجة بعدد ثابت من الطرق نقسم، ثم نلخّص الترسانة كلها.",
    "reveal_at": "auto",
    "duration": 15
   },
@@ -159,13 +159,13 @@
    "id": "mcs-15-3-p08",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "الدوال المولّدة",
-   "title_en": "Generating functions",
+   "title": "البراهين التوافقية",
+   "title_en": "Combinatorial Proofs",
    "title_px": 88,
-   "byline": "الفصل السادس عشر",
-   "url": "/book/mathematics-for-cs/ch16-generating-functions/index/",
+   "byline": "القسم ١٥٫١٠",
+   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-combinatorial-proofs/",
    "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
-   "narration": "بهذا تُختم قواعد العدّ. والفصل التالي يغلّف المتتاليات في صورة دوال: الدوال المولّدة، حيث يصير العدّ جبرًا.",
+   "narration": "بهذا تكتمل الأدوات: تكرار، وقسمة، وترسانة من سبع قواعد. والجزء التالي يستعملها في براهين تُعدّ الشيء الواحد بطريقتين.",
    "reveal_at": "auto",
    "duration": 11
   }

@@ -3,7 +3,7 @@
  "book": "mathematics-for-cs",
  "title": "العدّ بطريقتين وبرج الحمام (Counting two ways and pigeonhole)",
  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 15 · part 2 of 3 (الفصل الخامس عشر · الجزء الثاني)",
+ "head_right": "Chapter 15 · part 3 of 3 (الفصل الخامس عشر · الجزء الثالث)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 2.664
+  "at": 2.675
  },
  "scenes": [
   {
@@ -26,7 +26,7 @@
    "title": "العدّ بطريقتين",
    "title_en": "Counting two ways",
    "title_px": 84,
-   "byline": "الفصل الخامس عشر · الجزء الثاني",
+   "byline": "الفصل الخامس عشر · الجزء الثالث",
    "lede": "إن عددت الشيء نفسه بطريقتين صحيحتين، فما تحصل عليه متساوٍ. ومن هذا المبدأ تخرج براهين ومتطابقات وأعداد أيدي البوكر.",
    "stats": [
     {
@@ -42,7 +42,7 @@
      "label": "جوارب تكفي"
     }
    ],
-   "narration": "الفصل الخامس عشر، الجزء الثاني: العدّ بطريقتين. إن عددت الشيء نفسه بطريقتين صحيحتين فما تحصل عليه متساوٍ، ومن هذا المبدأ تخرج براهين ومتطابقات وأعداد أيدي البوكر.",
+   "narration": "الفصل الخامس عشر، الجزء الثالث: العدّ بطريقتين. إن عددت الشيء نفسه بطريقتين صحيحتين فما تحصل عليه متساوٍ، ومن هذا المبدأ تخرج براهين ومتطابقات وأعداد أيدي البوكر.",
    "reveal_at": "auto",
    "duration": 16
   },
@@ -195,13 +195,13 @@
    "id": "mcs-15-2-p10",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "المتتاليات مع التكرار",
-   "title_en": "Sequences with Repetitions",
-   "title_px": 84,
-   "byline": "القسم ١٥٫٦",
-   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-sequences-with-repetitions/",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
-   "narration": "صار عندك ترسانة عدّ كاملة. والسؤال التالي: ماذا لو تكرّر العنصر أو غاب الترتيب؟ المتتاليات مع التكرار.",
+   "title": "الدوال المولِّدة",
+   "title_en": "Generating Functions",
+   "title_px": 92,
+   "byline": "الفصل السادس عشر",
+   "url": "/book/mathematics-for-cs/ch16-generating-functions/index/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
+   "narration": "بهذا تُختم قواعد العدّ. والفصل التالي يغلّف المتتاليات في صورة دوال: الدوال المولّدة، حيث يصير العدّ جبرًا.",
    "reveal_at": "auto",
    "duration": 11
   }
