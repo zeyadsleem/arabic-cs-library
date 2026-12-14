@@ -406,6 +406,25 @@ def assert_mux_outputs(video_path, poster_path):
         + f"\n  rm {files}\n  then --stage mux --resume  (the segments are already built)")
 
 
+def apply_licence_line(spec):
+    """Set the closing card's licence line from video/licences.tsv, not from the spec.
+
+    The spec's note is written from library.json, whose licence field is prose for
+    several books. Printed verbatim it claims licences nobody established: sixteen
+    OSTEP cards printed "(CC BY)" for a book whose preface reserves copyright, and
+    the game-programming card printed an MIT half the table does not carry.
+    qc.card_note reduces the prose to its credit and appends the table's marker, or
+    nothing where the row says none stated. Doing it here, before any card is
+    rendered or reused, means a rebuild cannot reprint the prose and undo a card
+    that was corrected on the append path.
+    """
+    licences = qc.load_licences()
+    for scene in spec.get("scenes", []):
+        if scene.get("template") == "closing":
+            scene["note"] = qc.card_note(spec.get("book"), scene.get("note"), licences)
+    return spec
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -441,6 +460,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     spec = json.load(open(args.spec, encoding="utf-8"))
+    apply_licence_line(spec)
     check_clips(spec, args.audio_dir)
     out_dir = os.path.abspath(args.out)
     work = os.path.abspath(args.work or os.path.join(out_dir, "work"))
