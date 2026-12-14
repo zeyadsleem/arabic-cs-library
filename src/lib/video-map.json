@@ -2464,6 +2464,46 @@
       "bytes": 3197888,
       "sha256": "c843800179e8f2c21ba6e6bd576910233435e5dcce1e116b4b27107fbfd13ed0",
       "added": "2026-12-14"
+    },
+    "/book/ostep/security-intro/index/": {
+      "label": "الفيديو الثالث والخمسون · مقدمة في الأمن",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-intro--index.mp4",
+      "poster": "/media/ostep/security-intro--index-poster.jpg",
+      "captions": "/media/ostep/security-intro--index.ar.vtt",
+      "duration": "3:02",
+      "bytes": 4563327,
+      "sha256": "edb8246bbe9405cd41cef6f879469e7e539f8847766b8f7f3eca0b0cfe4ff393",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dialogue-security/index/": {
+      "label": "الفيديو الثاني والخمسون · حوار: الأمن",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dialogue-security--index.mp4",
+      "poster": "/media/ostep/dialogue-security--index-poster.jpg",
+      "captions": "/media/ostep/dialogue-security--index.ar.vtt",
+      "duration": "2:10",
+      "bytes": 3293623,
+      "sha256": "d62585232f0e429bb79d8700627b2c3fea84dbe4faa1b21223d90bb6b30fab49",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/threads-api/index/": {
+      "label": "الفيديو السابع والعشرون · استراحة: واجهة برمجة الخيوط",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-api--index.mp4",
+      "poster": "/media/ostep/threads-api--index-poster.jpg",
+      "captions": "/media/ostep/threads-api--index.ar.vtt",
+      "duration": "2:10",
+      "bytes": 3395805,
+      "sha256": "ee282c8c206071cad75dec10af2a08f83ca6cccf011f5c256e25ba98af025b00",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/threads-events/index/": {
+      "label": "الفيديو الثالث والثلاثون · التزامن القائم على الأحداث، متقدّم",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-events--index.mp4",
+      "poster": "/media/ostep/threads-events--index-poster.jpg",
+      "captions": "/media/ostep/threads-events--index.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3461341,
+      "sha256": "3c1bcba8895228c7258c8759aeb70a88c2ebb5c0ab65e7daf23e13be385bcc34",
+      "added": "2026-12-14"
     }
   }
 }
