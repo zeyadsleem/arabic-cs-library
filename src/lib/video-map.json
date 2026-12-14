@@ -1684,12 +1684,12 @@
     },
     "/book/mit-6100l/lecture-02/index/": {
       "label": "الفيديو الثاني · السلاسل والتفرّع",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-02--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-02--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-02--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-02--index.ar.vtt",
-      "duration": "2:58",
-      "bytes": 4812205,
-      "sha256": "c29a720337948892d97dee08fa9a2d931229acae1d8d73bcc0ebc987230751aa",
+      "duration": "2:59",
+      "bytes": 4896688,
+      "sha256": "8175b713c97f0f46e7436cb6c5723fca064fa235f4cbfe09705bd03245176f25",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-03/index/": {
@@ -1704,22 +1704,22 @@
     },
     "/book/mit-6100l/lecture-04/index/": {
       "label": "الفيديو الرابع · الحلقات والتخمين",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-04--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-04--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-04--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-04--index.ar.vtt",
       "duration": "2:40",
-      "bytes": 4522398,
-      "sha256": "0274ca2f739981f38b52441a487b281e9f66d18e2f25952e89726e4343deb36d",
+      "bytes": 4580059,
+      "sha256": "78455efcc03a9f441dfc397414829175edb1281b07cc50bab04ac6b3e9fdb870",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-05/index/": {
       "label": "الفيديو الخامس · الفاصلة العائمة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-05--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-05--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-05--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-05--index.ar.vtt",
-      "duration": "2:45",
-      "bytes": 4486649,
-      "sha256": "8f3dd04172c05ffa058454644fd2544c16e830bccaad82aa768ee0f3cc0356d9",
+      "duration": "2:46",
+      "bytes": 4576263,
+      "sha256": "dd6c665a720ba878f1faa7ad2b3f874e86acee74e080b07329dce9da1084fe85",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-06/index/": {
@@ -1734,12 +1734,12 @@
     },
     "/book/mit-6100l/lecture-07/index/": {
       "label": "الفيديو السابع · التفكيك والدوال",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-07--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-07--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-07--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-07--index.ar.vtt",
-      "duration": "2:34",
-      "bytes": 4115112,
-      "sha256": "3bd383d0041612c6f2526e57429da861417c032cbcd002f2afecce99d1c07346",
+      "duration": "2:35",
+      "bytes": 4208193,
+      "sha256": "e903772ba9997afa982d6c144c7deb23ec4ea5895dc0fbe42075240c0cbc51f0",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-08/index/": {
@@ -1754,12 +1754,12 @@
     },
     "/book/mit-6100l/lecture-09/index/": {
       "label": "الفيديو التاسع · دوال Lambda والصفوف والقوائم",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-09--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-09--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-09--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-09--index.ar.vtt",
       "duration": "2:33",
-      "bytes": 3946068,
-      "sha256": "3cbfb1e2364d97d36d022b985c18cbeacc7f0e5ff0df9cdaa912bb68fb36e18c",
+      "bytes": 4032064,
+      "sha256": "af562052b212f3db2d20c4922fd77073ce2b88585619bdde480290ca12e03352",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-10/index/": {
