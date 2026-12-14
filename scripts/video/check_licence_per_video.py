@@ -38,13 +38,17 @@ VIDEO_MAP = os.path.join(REPO, "src", "lib", "video-map.json")
 SPECS = os.path.join(REPO, "video", "specs")
 TABLE = os.path.join(REPO, "video", "licences.tsv")
 
-# Rows that fail for a reason already decided, with the reason attached. They are
-# printed apart from the failures so the number stops reading as an unknown, and they
-# stay listed until the decision that put them there changes.
+# Rows that fail for a reason already decided, each with the reason and the condition
+# that removes it. One exact page path per entry: a glob, a class, or a rule like
+# "cardless rows are exempt" would stop being an exception and become a hole, and a
+# second page that wants the same treatment comes to main for a ruling first. The
+# count is printed on every run, zero included, so an exception that stopped being
+# counted cannot quietly become one that stopped being seen.
 KNOWN_EXCEPTIONS = {
     "/book/ostep/cpu-api/index/":
-        "ostep is frozen pending the user's rights decision; this clip is cardless as "
-        "well as frozen, so a closing card for it may be work spent on a file that leaves",
+        "cardless and frozen pending the user's rights decision "
+        "(todo-01M9VDNE61HH8M3EF84RK8TGMF); comes out when that decision lands, whether "
+        "the answer is publish with a card or pull the row",
 }
 
 bad_provenance = []
@@ -205,10 +209,9 @@ def main():
         print("%d specs name a bare index file and claim nothing:" % len(bad_provenance))
         for rel, prov in bad_provenance:
             print("  SPEC-ERROR %s - provenance.page is %s" % (rel, prov))
-    if exceptions:
-        print("%d known exceptions, not failures:" % len(exceptions))
-        for site, why in exceptions:
-            print("  KNOWN %s - %s" % (site, why))
+    print("%d known exception(s), not failures:" % len(exceptions))
+    for site, why in exceptions:
+        print("  KNOWN %s - %s" % (site, why))
     if no_card:
         print("%d rows whose spec carries no closing card at all:" % len(no_card))
         for site, spec_name in no_card:
