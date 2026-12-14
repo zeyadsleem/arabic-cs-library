@@ -1,0 +1,254 @@
+{
+  "id": "ostep/vm-api--index",
+  "book": "ostep",
+  "title": "Interlude: Memory API (الفصل 14: استراحة: واجهة برمجة الذاكرة)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 14 · Memory API (الفصل الرابع عشر · واجهة برمجة الذاكرة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.95
+  },
+  "provenance": {
+    "page": "content/ostep/vm-api--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/vm-api--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--vm-api--index.mp4, 4599219 bytes, 170.95 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Only the takeaway registers one, at 2.2 s, when its note line arrives; every other card shows its body from the cut.",
+    "observed_card_text": "The delivered cards print their Arabic lines as the theme expects, with the English line at the left margin of a section card, under the title on the title card, and a grey line under the English on the title card reading 'تخصيص · تحرير · أخطاء'. The title card carries its three figures in a left-hand column (malloc/الطلب, free/التحرير, brk/النمو). The closing card prints the signpost 'من الواجهة إلى الآلية' with no English, pointing at Chapter 15 'الآلية: ترجمة العناوين', and carries a (CC BY) marker that the book's own statement does not grant. The note here carries the source and authors only; the marker is recorded, not repeated.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 5.77, p02 5.87, p03 6.92, p04 7.17, p05 6.24, p06 6.61, p07 5.89, p08 7.32, p09 6.73, p10 6.54, p11 5.38. Same shape as the other ostep clips in this batch: a scale sweep on vm-intro, vm-mechanism and cpu-sched-lottery moved the mean by a point or two and left it far above the threshold, so the residual is not type size. It is structural: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, both fixed pixel differences on every card. Recorded here as generation, not tuned away."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل الرابع عشر",
+      "eyebrow_en": "Chapter 14",
+      "title": "استراحة: واجهة برمجة الذاكرة",
+      "title_en": "Interlude: Memory API",
+      "title_px": 88,
+      "byline": "تخصيص · تحرير · أخطاء",
+      "lede": "كل ما يفعله برنامج سي بالذاكرة يمرّ عبر واجهات قليلة، بسيطة في ظاهرها، كثيرة الأخطاء في الاستعمال.",
+      "stats": [
+        {
+          "value": "malloc",
+          "label": "الطلب"
+        },
+        {
+          "value": "free",
+          "label": "التحرير"
+        },
+        {
+          "value": "brk",
+          "label": "النمو"
+        }
+      ],
+      "id": "ostep-vm-api-p01",
+      "narration": "الفصل الرابع عشر: استراحة، واجهة برمجة الذاكرة. نتوقف هنا عند الواجهات التي يطلب بها برنامج سي الذاكرة ويعيدها، وهي قليلة وبسيطة في ظاهرها.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الأول · النوعان",
+      "kicker_en": "Section 1 · Two kinds",
+      "title": "مكدّس وكومة",
+      "title_en": "Stack and heap",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "ذاكرة المكدّس يديرها المترجم نيابةً عنك",
+        "تُخصّص عند الاستدعاء وتُحرَّر عند العودة",
+        "وذاكرة الكومة تديرها أنت صراحةً",
+        "فتخصّصها وتحرّرها بيدك"
+      ],
+      "id": "ostep-vm-api-p02",
+      "narration": "في برنامج سي نوعان من الذاكرة: المكدّس، ويتولى المترجم إدارته فتتحرر تلقائيًا عند العودة من الدالة. والكومة، حيث تتولى أنت التخصيص والتحرير صراحةً.",
+      "reveal_at": "auto",
+      "duration": 17.3
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثاني · الطلب",
+      "kicker_en": "Section 2 · Allocating",
+      "title": "تأخذ عددًا من البايتات",
+      "title_en": "One size argument",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تأخذ malloc عددًا من البايتات من نوع size_t",
+        "والأفضل أن تحسبه بـ sizeof لا برقم صريح",
+        "وللسلاسل أضف واحدًا لمحرف النهاية",
+        "وما تعيده مؤشر إلى void"
+      ],
+      "id": "ostep-vm-api-p03",
+      "narration": "ولطلب ذاكرة من الكومة تستدعي malloc بعدد البايتات، والأفضل أن تحسبه بـ sizeof لا برقم صريح. وللسلاسل أضف واحدًا لمحرف النهاية.",
+      "reveal_at": "auto",
+      "duration": 15.6
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثالث · فخّ الحجم",
+      "kicker_en": "Section 3 · The sizeof trap",
+      "title": "ما لا يعرفه المترجم",
+      "title_en": "What the compiler cannot know",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "sizeof على المؤشر يعيد حجم المؤشر لا المصفوفة",
+        "والمصفوفة الساكنة يعرف المترجم حجمها",
+        "أما المخصّصة ديناميكيًا فلا يعرفها",
+        "ولهذا يكثر الخطأ عند السلاسل النصية"
+      ],
+      "id": "ostep-vm-api-p04",
+      "narration": "وثمّة فخّ في sizeof: فالمؤشر يعيد حجم المؤشر لا حجم ما تشير إليه. أما المصفوفة الساكنة فيعرف المترجم حجمها، ولهذا يكثر الخطأ عند السلاسل.",
+      "reveal_at": "auto",
+      "duration": 15.5
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الرابع · التحرير",
+      "kicker_en": "Section 4 · Freeing",
+      "title": "المؤشر وحده يكفي",
+      "title_en": "The pointer is enough",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تأخذ free مؤشرًا أعادته malloc",
+        "ولا تمرّر الحجم، فالمكتبة تتتبعه",
+        "والتخصيص سهل، وأما متى تحرّر فصعب",
+        "وهنا يقع معظم الخطأ"
+      ],
+      "id": "ostep-vm-api-p05",
+      "narration": "وتحرير الذاكرة يستدعي free، وهي تأخذ المؤشر الذي أعادته malloc ولا تأخذ حجمًا. فالتخصيص سهل، لكن معرفة متى تحرّر هي الجزء الصعب.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الخامس · نسيان التخصيص",
+      "kicker_en": "Section 5 · Forgetting to allocate",
+      "title": "نسيان التخصيص",
+      "title_en": "Unallocated destination",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تتوقع strcpy أن تكون الوجهة مخصّصة",
+        "ومؤشر غير مخصّص يمر من المترجم بسلام",
+        "ثم ينهار البرنامج بخطأ تقسيم الذاكرة",
+        "فالترجمة ليست برهانًا على الصحة"
+      ],
+      "id": "ostep-vm-api-p06",
+      "narration": "وأول الأخطاء الشائعة نسيان التخصيص، كأن تنسخ سلسلة إلى مؤشر غير مخصَّص. فيمرّ من المترجم بسلام ثم ينهار بخطأ تقسيم الذاكرة.",
+      "reveal_at": "auto",
+      "duration": 13.5
+    },
+    {
+      "template": "section",
+      "kicker": "القسم السادس · حجز ناقص",
+      "kicker_en": "Section 6 · Too small",
+      "title": "بايت واحد ناقص",
+      "title_en": "One byte short",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "خطأ قريب: حجز يكاد يكفي، ناقص بايت",
+        "فيكتب بايتًا واحدًا خارج الحدّ",
+        "وقد يعمل تارة ويخرب متغيّرًا تارة",
+        "وهو مصدر ثغرات أمنية معروفة"
+      ],
+      "id": "ostep-vm-api-p07",
+      "narration": "وخطأ قريب منه أن تخصّص حيّزًا يكاد يكفي، ناقص بايت واحد. فيكتب البرنامج خارج الحد، وقد يبدو سليمًا مرة ثم يخرب متغيّرًا أخرى.",
+      "reveal_at": "auto",
+      "duration": 15.8
+    },
+    {
+      "template": "section",
+      "kicker": "القسم السابع · التهيئة والتسرب",
+      "kicker_en": "Section 7 · Init and leaks",
+      "title": "قيمة مجهولة وتسربّ صامت",
+      "title_en": "Garbage and leaks",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "malloc لا تصفّر ما تعيده",
+        "فقراءة غير مهيأة تأخذ قيمة مجهولة",
+        "ونسيان free يُنشئ تسربًا يتراكم",
+        "وفي الخوادم الطويلة ينتهي بنفاد الذاكرة"
+      ],
+      "id": "ostep-vm-api-p08",
+      "narration": "وذاكرة malloc لا تُصفَّر، فقراءة غير مهيّأة تأخذ ما كان هناك. ونسيان free يُنشئ تسرّبًا يتراكم، وفي الخوادم الطويلة ينتهي بنفاد الذاكرة.",
+      "reveal_at": "auto",
+      "duration": 14.5
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثامن · تحرير خاطئ",
+      "kicker_en": "Section 8 · Bad frees",
+      "title": "تحرير في غير موضعه",
+      "title_en": "Freeing wrongly",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "التحرير قبل الفراغ يترك مؤشرًا معلّقًا",
+        "والتحرير مرتين نتيجته غير معرّفة",
+        "وتمرير مؤشر لم تعده malloc خطأ خطر",
+        "وكلّا تمرّ من المترجم دون صوت"
+      ],
+      "id": "ostep-vm-api-p09",
+      "narration": "والتحرير المبكر يترك مؤشرًا معلّقًا، والتحرير مرتين نتيجته غير معرَّفة. وتمرير مؤشر لم تعده malloc خطأ خطير، وكلها تمرّ من المترجم دون صوت.",
+      "reveal_at": "auto",
+      "duration": 17.7
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "أربع قواعد تبقى",
+      "title_en": "Four rules that stay",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "لكل تخصيص تحرير، وحجمه يُحسب لا يُخمّن",
+        "واملأ ما تخصّص قبل أن تقرأ منه",
+        "ولا تحرّر ما لم تخصّص، ولا مرتين",
+        "والأدوات تكشف ما يعجز عنه المترجم"
+      ],
+      "note": "بقية الفصل: دعم نظام التشغيل الأساسي، واستدعاءات أخرى للتخصيص، وتمارين عملية بأدوات كشف العلل.",
+      "id": "ostep-vm-api-p10",
+      "narration": "أربع قواعد تبقى: لكل تخصيص تحرير وحجمه يُحسب لا يُخمَّن، واملأ ما تخصّص قبل أن تقرأ منه. ولا تحرّر ما لم تخصّص ولا مرتين، والأدوات تكشف ما يعجز عنه المترجم.",
+      "reveal_at": 2.2,
+      "duration": 17.4
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "من الواجهة إلى الآلية",
+      "title_px": 96,
+      "byline": "الفصل الخامس عشر · الآلية: ترجمة العناوين",
+      "url": "/book/ostep/vm-mechanism/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-vm-api-p11",
+      "narration": "بهذا نكون قد مررنا بواجهة الذاكرة وأخطائها الشائعة. في الفصل التالي ننزل إلى الآلية: كيف يترجم نظام التشغيل العناوين.",
+      "reveal_at": "auto",
+      "duration": 13.15
+    }
+  ]
+}
