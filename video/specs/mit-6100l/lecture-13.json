@@ -1,0 +1,209 @@
+{
+  "id": "mit-6100l/lecture-13",
+  "book": "mit-6100l",
+  "title": "Assertions (المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 13 of 26 (المحاضرة 13 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "الاستثناءات والتأكيدات",
+      "title_en": "Exceptions and assertions",
+      "title_px": 92,
+      "byline": "المحاضرة 13 · د. آنا بيل",
+      "lede": "ما لا نستطيع منعه نلتقطه، وما يجب أن يكون صحيحًا نؤكده.",
+      "stats": [
+        {
+          "value": "24",
+          "label": "شرحة في المحاضرة"
+        },
+        {
+          "value": "assert",
+          "label": "أداة دفاعية"
+        }
+      ],
+      "id": "mit-6100l-l13-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الثالثة عشرة عن الاستثناءات والتأكيدات: كيف نتعامل مع ما لا نستطيع منعه، وكيف نحمي الدوال بفرض شروطها.",
+      "duration": 11.5
+    },
+    {
+      "template": "section",
+      "kicker": "except و try",
+      "kicker_en": "try and except",
+      "title": "الفشل حالة نتوقعها",
+      "title_en": "Failure as an expected case",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الشيفرة الخطرية في try",
+        "ماذا نفعل عند الفشل في except"
+      ],
+      "code": "try:\n    # do some potentially\n    # problematic code\nexcept:\n    # do something to\n    # handle the problem",
+      "code_caption": "من الشريحة 4",
+      "id": "mit-6100l-l13-p02",
+      "reveal_at": 4.4,
+      "narration": "الاستثناء حدث غير متوقّع يقطع التنفيذ. نضع الشيفرة الخطرية في try، ونكتب في except ما نفعله عند الفشل، فيصير الفشل حالة نتوقعها لا انهيارًا.",
+      "duration": 14.5
+    },
+    {
+      "template": "section",
+      "kicker": "استثناءات مسماة",
+      "kicker_en": "Named exceptions",
+      "title": "سمّ الخطأ الذي تعرفه",
+      "title_en": "Name the error you know",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "try:\n    a = int(input(\"Tell me one number: \"))\n    b = int(input(\"Tell me another number: \"))\n    print(\"a/b = \", a/b)\n    print(\"a+b = \", a+b)\nexcept ValueError:\n    print(\"Could not convert to a number.\")\nexcept ZeroDivisionError:\n    print(\"Can't divide by zero\")",
+      "code_caption": "من الشريحة 7",
+      "id": "mit-6100l-l13-p03",
+      "reveal_at": 2.3,
+      "narration": "والأفضل أن نسمّي الاستثناء: ValueError لتحويل فاشل، و ZeroDivisionError لقسمة على صفر. والتسمية تجعل المعالجة دقيقة، وتترك ما لا نعرفه يظهر بدل أن يُخفيه except عام.",
+      "duration": 16.7
+    },
+    {
+      "template": "section",
+      "kicker": "الاثنان معًا",
+      "kicker_en": "Both together",
+      "title": "تأكيد ثم try داخل الحلقة",
+      "title_en": "An assert, then a try inside the loop",
+      "title_px": 78,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "التأكيد على الشرط في أول الدالة",
+        "التجاهل محصور في التحويل"
+      ],
+      "code": "def sum_digits(s):\n    \"\"\" s is a non-empty string containing digits.\n        Returns sum of all chars that are digits \"\"\"\n    assert len(s) != 0, \"s is empty\"\n    total = 0\n    for char in s:\n        try:\n            val = int(char)\n            total += val",
+      "code_caption": "من الشريحة 14",
+      "id": "mit-6100l-l13-p04",
+      "reveal_at": 2.2,
+      "narration": "وفي مثال جمع الأرقام نرى الاثنين معًا: تأكيد في أول الدالة أن النص غير فارغ، ثم try حول التحويل داخل الحلقة، فنكمل على المحارف التي ليست أرقامًا بدل أن نتوقف عندها.",
+      "duration": 16.9
+    },
+    {
+      "template": "section",
+      "kicker": "الرفع",
+      "kicker_en": "raise",
+      "title": "نرفض القيمة بأنفسنا",
+      "title_en": "Rejecting a value ourselves",
+      "title_px": 88,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "نرفع استثناءً مع رسالة",
+        "الرسالة تصف الخطأ",
+        "الرفض جزء من العقد"
+      ],
+      "code": "raise ValueError(\"something is wrong\")",
+      "code_caption": "من الشريحة 9",
+      "id": "mit-6100l-l13-p05",
+      "reveal_at": 2.9,
+      "narration": "وإن أردنا رفض قيمة بأنفسنا، نرفع استثناءً: raise مع رسالة. فالرسالة تصف الخطأ لمن سيقرأه لاحقًا، وهي جزء من العقد لا زينة.",
+      "duration": 13.7
+    },
+    {
+      "template": "section",
+      "kicker": "التأكيد",
+      "kicker_en": "assert",
+      "title": "شرط يجب أن يكون صحيحًا",
+      "title_en": "A condition that must hold",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الشرط أولًا ثم الرسالة",
+        "إن لم يتحقّق يتوقف البرنامج",
+        "التوقف مقصود"
+      ],
+      "code": "assert <statement that should be true>, \"message if not true\"",
+      "code_caption": "من الشريحة 13",
+      "id": "mit-6100l-l13-p06",
+      "reveal_at": 3.6,
+      "narration": "والتأكيد أداة برمجة دفاعية: assert شرطًا ورسالة. إن لم يتحقّق الشرط يتوقف البرنامج، وهذا مقصود: نريد أن نكتشف الخطأ عند حده لا بعد مراحل.",
+      "duration": 15.6
+    },
+    {
+      "template": "section",
+      "kicker": "قيمة ناقصة",
+      "kicker_en": "A missing value",
+      "title": "ثلاثة خيارات",
+      "title_en": "Three options",
+      "title_px": 88,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "نطبع تحذيرًا ونكمل",
+        "نغيّر السياسة ونعيد صفرًا",
+        "نتوقف بتأكيد"
+      ],
+      "code": "def avg(grades):\n    assert len(grades) != 0, 'no grades data'\n    return sum(grades)/len(grades)",
+      "code_caption": "من الشريحة 22",
+      "id": "mit-6100l-l13-p07",
+      "reveal_at": 3.6,
+      "narration": "وعند قيمة ناقصة ثلاثة خيارات: نطبع تحذيرًا ونكمل، أو نغيّر السياسة ونعيد صفرًا، أو نتوقف بتأكيد. والخيار قرار عن معنى الغياب، لا عن الشيفرة.",
+      "duration": 16.1
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "Which one when",
+      "title": "أيهما ومتى",
+      "title_en": "Which one, and when",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "التأكيد يوقف عند شرط يجب أن يصحّ",
+        "الاستثناء يعالج فشلًا توقّعه",
+        "الدفاع يفحص المدخلات قبل الثقة بها"
+      ],
+      "id": "mit-6100l-l13-p08",
+      "reveal_at": 1.5,
+      "narration": "الخلاصة: التأكيد يوقف التنفيذ عند شرط يجب أن يكون صحيحًا، والاستثناء يعالج ما نتوقّعه من فشل، والبرمجة الدفاعية تفحص المدخلات قبل أن تثق بها.",
+      "duration": 15.5
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "القواميس",
+      "title_px": 92,
+      "byline": "المحاضرة 14 · القواميس",
+      "url": "/book/mit-6100l/lecture-14/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
+      "id": "mit-6100l-l13-p09",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة: القواميس، وكيف نبحث فيها بالمفتاح، وكيف نبني بها تمثيلات للبيانات.",
+      "duration": 9.532
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-13--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-13--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-13--index.mp4, 3637089 bytes, 130.032 s): scene boundaries read off the file's own cuts, so the durations sum to its length",
+    "reveal_at": "measured from the file: a reveal is a moment the .late band changes while the title band holds still, to 0.1 s",
+    "observed_card_text": "The delivered closing card prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending. The book grants CC BY-NC-SA 4.0 and the current card form ends الترجمة العربية, so this spec's note is that current form and the frame's own text is recorded here only.",
+    "byline_form": "The delivered closing byline prints the older 'المحاضرة 14 · …' form; bylines are being normalised to 'الفيديو N · name', and this spec keeps the form the frame prints.",
+    "code_block_p04": "The delivered frame's code block is cut by the card's bottom edge after 'total += val'; this spec transcribes what the frame shows and adds nothing below it.",
+    "open_cards": "Four of nine cards reproduce the delivered frame under the method's threshold: p01 1.09, p03 1.50, p08 1.57, p07 2.00. Five are recorded open with their measured means rather than closed by a tuned value: p05 2.23, p02 2.32, p06 2.37, p09 2.38, p04 4.33. All numbers here come from serial renders: a parallel tuning run was found to collide on a shared render directory and its numbers were discarded rather than recorded. Title size is per card and measured: 92 for the title and closing cards, 84 for p02, p03, p05, p06, 88 for p07 and p08, 78 for p04. p04 is the one card here whose frame is cut: its code block runs off the card's bottom edge after 'total += val', so no field setting reproduces it; it belongs on the closing-card rebuild list with the content loss noted, and the spec transcribes only what the frame shows."
+  }
+}
