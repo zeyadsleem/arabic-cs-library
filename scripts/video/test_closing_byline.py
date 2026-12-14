@@ -70,6 +70,14 @@ class ClosingBylines(unittest.TestCase):
                                      "Chapter 28 Locks (الفصل 28: الأقفال)")
         self.assertEqual(found, [])
 
+    def test_a_latin_byline_for_a_page_with_no_arabic_title_passes(self):
+        # /book/hono/agents/cli/ has no Arabic title in the book source, so the card
+        # carries the page's own Latin string. A byline that is exactly the
+        # destination's title, in whatever script, is correct.
+        found = self.byline_problems("\u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u062b\u0627\u0645\u0646 \u00b7 Hono CLI",
+                                     "/book/hono/agents/cli/", "Hono CLI")
+        self.assertEqual(found, [])
+
     def test_a_descriptive_byline_is_not_a_chapter_byline(self):
         # Cards in other books put a sentence in the field. They are not claiming
         # to carry the destination's name, so this gate leaves them alone.
