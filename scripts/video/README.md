@@ -764,3 +764,50 @@ page, so the count read both and is proved against the archive's own file listin
 
 It reports and never blocks, like `map_vs_archive.py`: the archive lags the pipeline's
 queue while a batch uploads.
+
+## Rebuilding one closing card on a served video
+
+Use this when the narration is right and only the words on the last card changed: a
+byline, the licence note, a forward pointer. The served MP4 already carries the audio
+that the new card belongs over, so nothing is narrated and no clips are needed.
+
+The tool is `replace_closing.py`. It renders the closing scene from the spec, copies
+the served audio through with `-c copy`, copies the served picture up to the last
+keyframe before the card, and re-encodes only that gap once. A card rebuilt ten times
+costs one generation of picture in a couple of seconds of film, not ten of the body.
+
+```
+python3 scripts/video/replace_closing.py \
+  --video /tmp/served/lecture-02--index.mp4 \
+  --spec  video/specs/mit-6100l/lecture-02.json \
+  --out   /tmp/out/l02/mit-6100l--lecture-02--index-v2.mp4 \
+  --work  /tmp/out/l02/work
+```
+
+What a person needs on disk:
+
+| thing | where it comes from |
+| --- | --- |
+| the served MP4 | `https://archive.org/download/arabic-cs-library-videos/<name>.mp4` |
+| the spec | `video/specs/<book>/<lesson>.json`, on main |
+| python3 + ffmpeg/ffprobe | the build's usual requirements, same as `build.py` |
+| the headless Chrome the renderer uses | same as `build.py`; `render.py` finds it |
+
+Order of work, and do not skip the fourth step:
+
+1. Correct the spec: the closing scene's `byline`, `note`, `title`, `url`. Commit it.
+2. Run `replace_closing.py` into a directory that holds no earlier build.
+3. Gate it: `python3 scripts/video/qc.py` on the new file, and
+   `python3 scripts/video/check_spec.py --spec ... --video ...` for the spec gates.
+   A build that fails a gate is not delivered; `--allow-fail` is for looking, not shipping.
+4. Read the delivered frame, do not trust the spec. Pull the last frames with
+   `ffmpeg -sseof -2 -i new.mp4 -frames:v 1 closing.png` and read the running head
+   left and right and the line beside each. The running head is what has been wrong
+   on past builds and no gate looks at it.
+5. Deliver under a name that has never been used: `--index-v2.mp4`, then `-v3`. Never
+   write over a name a row already serves, and never upload: the row owner uploads.
+
+Name the output `<book>--<lesson>--index-v<N>.mp4` and deliver the poster and the
+`ar.vtt` beside it with the same stem. Captions do not change when only the closing
+card does; re-emit them anyway so the three files share one stem, and check the last
+cue still ends before the new picture does.

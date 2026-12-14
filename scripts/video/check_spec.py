@@ -343,6 +343,39 @@ def reviewed_labels():
     return _REVIEWED_LABELS
 
 
+_REVIEWED_TITLES = None
+
+
+def reviewed_closing_titles():
+    """(spec stem, scene id) pairs a human has read and kept.
+
+    gate_closing_title is a failure on purpose: a closing card whose title names
+    something its destination does not could be a card pointing at the wrong page,
+    and that is the defect it exists to catch. Some cards are legitimate all the
+    same, and each one is recorded here with the reason it was read and kept, so
+    the gate keeps failing for the next card and this list stays short.
+
+    A record names the scene, not the spec alone, so a card that later changes its
+    title falls out of the list and is reported again.
+    """
+    global _REVIEWED_TITLES
+    if _REVIEWED_TITLES is None:
+        _REVIEWED_TITLES = {}
+        path = os.path.join("video", "closing-title-reviewed.tsv")
+        try:
+            with open(path, encoding="utf-8") as fh:
+                for line in fh:
+                    if not line.strip() or line.startswith("#"):
+                        continue
+                    parts = line.rstrip("\n").split("\t")
+                    if len(parts) >= 2:
+                        _REVIEWED_TITLES[(parts[0].strip(), parts[1].strip())] = (
+                            parts[2].strip() if len(parts) > 2 else "")
+        except OSError:
+            pass
+    return _REVIEWED_TITLES
+
+
 def _book_prints_numbers(book, titles, numbering=None):
     """Does the book number its chapters itself?
 
@@ -567,7 +600,16 @@ def main(argv=None):
             # 14 Dec 2026 on mit-6100l lecture-02, whose label reads السلاسل والتفرّع
             # for a page titled النصوص، والإدخال/الإخراج، والتفرّع: a byline that names
             # the right page and tells the reader nothing false must not fail a build.
-            found += qc.gate_closing_title(spec, titles)
+            reviewed = reviewed_closing_titles()
+            stem = os.path.basename(path)
+            for problem in qc.gate_closing_title(spec, titles):
+                scene = problem.split(":", 1)[0].strip()
+                reason = reviewed.get((stem, scene))
+                if reason:
+                    label_leads.setdefault(path, []).append(
+                        "title read and kept (%s): %s" % (reason, problem))
+                else:
+                    found.append(problem)
             for key, label, message in qc.gate_label_disagrees(spec, titles, PageLabels()):
                 if ("/book/%s/%s/%s/" % key, label) in reviewed_labels():
                     label_leads.setdefault(path, []).append("reviewed and kept: %s" % message)

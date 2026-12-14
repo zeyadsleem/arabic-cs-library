@@ -1,0 +1,10 @@
+# Closing cards whose title line was read against the destination page and kept.
+# gate_closing_title fails on purpose: a card naming a subject its destination does
+# not could be pointing at the wrong page. These are the cards where it is not, each
+# with the reason, so the gate keeps failing for the next one.
+# spec	scene	reason
+lecture-08.json	mit-6100l-l08-p10	title is a subset of the destination's own Arabic title (دوال Lambda، والصفوف (Tuples)، والقوائم); the page's Latin half is only "Lists", so the Latin comparison fires on words the Arabic half carries
+lecture-22-big-oh-and-theta.json	mit-6100l-l22-p11	"Next in the book" is a generic signpost, not a subject; the byline names the destination and its label
+lecture-23-complexity-classes.json	mit-6100l-l23-p11	"Next in the book" is a generic signpost, not a subject; the byline names the destination
+lecture-04.json	mit-6100l-l04-p10	title is the destination page own video label (الفاصلة العائمة / Floating point), which is the name the book shows for that video; the page title is the longer lecture title, and the byline follows the label
+lecture-09.json	mit-6100l-l09-p10	Arabic title matches the destination page exactly; the Latin line names the page own Latin word Mutability together with the subject it belongs to
