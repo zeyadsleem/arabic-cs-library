@@ -2573,6 +2573,16 @@
       "sha256": "37eb7dc3d83bebb96feff0c96259f830645eb741f4a572be2700d298268ff823",
       "added": "2026-12-13"
     },
+    "/book/ostep/vm-tlbs/index/": {
+      "label": "الفيديو التاسع عشر · ترجمات أسرع عبر مخازن الترجمة المؤقتة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-tlbs--index.mp4",
+      "poster": "/media/ostep/vm-tlbs--index-poster.jpg",
+      "captions": "/media/ostep/vm-tlbs--index.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3905119,
+      "sha256": "f87f004e95722ea9f3f73eb64263799ee6404719fbbd11cf41c6c2da32729340",
+      "added": "2026-12-14"
+    },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
       "label": "الفيديو الأول · تقسيم الحزمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/patterns-dev-vanilla--bundle-splitting.mp4",
@@ -2841,9 +2851,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-bind-parameters.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-bind-parameters--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-bind-parameters--index.ar.vtt",
-      "duration": "3:24",
-      "bytes": 5062836,
-      "sha256": "1805378321a65419a42ac75dd210275918cb55a3913265e1c67d24160f469326",
+      "duration": "3:23",
+      "bytes": 5061502,
+      "sha256": "ba36b62aff4426329d1623bb82b4e5d370814f67dbc51774cd846cfb3d7467c7",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index/": {
@@ -2861,9 +2871,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-functions-over-indexing.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-functions-over-indexing--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions-over-indexing--index.ar.vtt",
-      "duration": "1:51",
-      "bytes": 2895865,
-      "sha256": "9fc0613939c2c32801181b9e7673073e559500ee093a8d6c21da675b618b618d",
+      "duration": "1:50",
+      "bytes": 2882188,
+      "sha256": "6f877b0d582c78d73d2b14bbc6341cdd394d11ab59c719ae85095f35dc2f17c0",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index/": {
@@ -2934,6 +2944,16 @@
       "sha256": "4a29bb26f247d548042ce6ef528f5a2bd17d18a6d1ceb454150ab936796416c5",
       "added": "2026-12-14"
     },
+    "/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index/": {
+      "label": "الفيديو العشرون · الفهارس الجزئية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-partial-and-filtered-indexes.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes--index.ar.vtt",
+      "duration": "2:24",
+      "bytes": 3682191,
+      "sha256": "2d64dcbec22dbec5c9cfa218ba8317d555c0f4980ad2b4e08b81ce412f004593",
+      "added": "2026-12-14"
+    },
     "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index/": {
       "label": "الفيديو السابع عشر · أكبر وأصغر و BETWEEN",
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates.mp4",
@@ -2968,9 +2988,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges--index.ar.vtt",
-      "duration": "1:58",
-      "bytes": 3010016,
-      "sha256": "1b6bf4cd95a3ee91672ad2f7036bc1016406ca81ba95b2f07f942acbb5c280de",
+      "duration": "1:57",
+      "bytes": 3036500,
+      "sha256": "41eacf0586e251bb4585a725085802c53bc937095a8974acd2eced4522627d7d",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/": {
