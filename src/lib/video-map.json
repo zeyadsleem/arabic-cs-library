@@ -1051,12 +1051,12 @@
     },
     "/book/hono/api/hono/": {
       "label": "الفيديو السابع · كائن التطبيق App",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--hono-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--hono-v3.mp4",
       "poster": "/media/hono/api--hono-poster.jpg",
       "captions": "/media/hono/api--hono.ar.vtt",
       "duration": "2:48",
-      "bytes": 4576946,
-      "sha256": "6cf28dd30e226c80b7ff624c25ac5d662270897893b1908933b0637a62dc000e",
+      "bytes": 4593111,
+      "sha256": "c2ad8db4245fe02a176e0a684a3d3342eb8ee82429e690234b28cde1a75c4067",
       "added": "2026-12-12"
     },
     "/book/hono/concepts/index/": {
@@ -3428,12 +3428,12 @@
     },
     "/book/hono/middleware-builtin/pretty-json/": {
       "label": "الفيديو التاسع · البرمجية الوسيطة Pretty JSON",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--pretty-json.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--pretty-json-v2.mp4",
       "poster": "/media/hono/middleware-builtin--pretty-json-poster.jpg",
       "captions": "/media/hono/middleware-builtin--pretty-json.ar.vtt",
-      "duration": "0:41",
-      "bytes": 1082959,
-      "sha256": "8196e02f30ee3adfe501825305b92a58ac4a3f61f8a77b33584a689aa47ffd77",
+      "duration": "0:42",
+      "bytes": 1054103,
+      "sha256": "799603f50e39fa148ec0da3b9e4961ed81054371c4f7272660fbb36f131a73c8",
       "added": "2026-12-14"
     },
     "/book/hono/guides/examples/": {
@@ -3458,22 +3458,22 @@
     },
     "/book/hono/helpers/dev/": {
       "label": "الفيديو الثاني عشر · مساعد التطوير",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--dev.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--dev-v2.mp4",
       "poster": "/media/hono/helpers--dev-poster.jpg",
       "captions": "/media/hono/helpers--dev.ar.vtt",
       "duration": "0:28",
-      "bytes": 685810,
-      "sha256": "70106e0f12f1b7be560484929ac2f7c9e9ebb2b076ddf61f9343a14b8426f0c6",
+      "bytes": 689220,
+      "sha256": "0ea451832a34e7b7fecf126f8f3eedb62cd8a5b830124c6ddb56cf5f65f4df03",
       "added": "2026-12-14"
     },
     "/book/hono/guides/others/": {
       "label": "الفيديو الثالث عشر · متفرقات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--others.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--others-v2.mp4",
       "poster": "/media/hono/guides--others-poster.jpg",
       "captions": "/media/hono/guides--others.ar.vtt",
-      "duration": "0:37",
-      "bytes": 958126,
-      "sha256": "c5cc24ffc4caba1ea246d7d048afcb081ec8292eede4e99640e2b2d69c52fe19",
+      "duration": "0:36",
+      "bytes": 961066,
+      "sha256": "24aeabc0e428a38c3948c69481b0b1fc8dd5dabbfafcc3dc7e605bbdbf472762",
       "added": "2026-12-14"
     },
     "/book/kinney/storybook/importing-fontsource-fonts/": {
@@ -3578,12 +3578,12 @@
     },
     "/book/hono/middleware-builtin/method-not-allowed/": {
       "label": "الفيديو الخامس عشر · وسيط Method Not Allowed",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--method-not-allowed.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--method-not-allowed-v2.mp4",
       "poster": "/media/hono/middleware-builtin--method-not-allowed-poster.jpg",
       "captions": "/media/hono/middleware-builtin--method-not-allowed.ar.vtt",
-      "duration": "0:34",
-      "bytes": 926013,
-      "sha256": "430ea35f70333c44ec9629fc29a850f13df459caba439953f1f370a03bc52fac",
+      "duration": "0:33",
+      "bytes": 912240,
+      "sha256": "d3aaa992b7696bd6de76d05758402c3744c557777520038cc6763446fdc652b7",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/context-storage/": {
@@ -3598,12 +3598,12 @@
     },
     "/book/hono/middleware-builtin/etag/": {
       "label": "الفيديو السابع عشر · برمجية وسيطة ETag",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--etag.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--etag-v2.mp4",
       "poster": "/media/hono/middleware-builtin--etag-poster.jpg",
       "captions": "/media/hono/middleware-builtin--etag.ar.vtt",
-      "duration": "0:32",
-      "bytes": 856927,
-      "sha256": "585eb2097dba267cf25d8dafdca9b238b5d29d3aba23cb71ebc7b24311ea56da",
+      "duration": "0:31",
+      "bytes": 842939,
+      "sha256": "0b99a972340ef23b7d9a873c025b45953df3b61f8a31a8a57fbd080056a6591d",
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/cloudbase/": {
@@ -3678,12 +3678,12 @@
     },
     "/book/hono/getting-started/vercel/": {
       "label": "الفيديو الحادي والعشرون · Vercel",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--vercel.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--vercel-v2.mp4",
       "poster": "/media/hono/getting-started--vercel-poster.jpg",
       "captions": "/media/hono/getting-started--vercel.ar.vtt",
       "duration": "0:30",
-      "bytes": 716478,
-      "sha256": "fc4a46246d70abb807ea39994af9c579abd99b695df9e87277aaac542cd1d2f6",
+      "bytes": 704386,
+      "sha256": "2492dbddb2b43576f69c2dcbdab109601d70cf649baa6f48f1d28e04416dd8dd",
       "added": "2026-12-14"
     },
     "/book/hono/api/presets/": {
@@ -3898,12 +3898,12 @@
     },
     "/book/hono/middleware-builtin/timing/": {
       "label": "الفيديو التاسع والعشرون · البرمجية الوسيطة Server-Timing",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--timing.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--timing-v2.mp4",
       "poster": "/media/hono/middleware-builtin--timing-poster.png",
       "captions": "/media/hono/middleware-builtin--timing.ar.vtt",
       "duration": "0:37",
-      "bytes": 971557,
-      "sha256": "bf9d2366601e792f4ea6cab683cd4637f1f8eb7b66631a2577785e61cfdb61d4",
+      "bytes": 958472,
+      "sha256": "a23930ca57875520e46e0d3e63569fa4f064a61d48830aff437151398139f0a7",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/logger/": {
@@ -3928,12 +3928,12 @@
     },
     "/book/hono/middleware-builtin/body-limit/": {
       "label": "الفيديو الثاني والثلاثون · البرمجية الوسيطة Body Limit",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--body-limit.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--body-limit-v2.mp4",
       "poster": "/media/hono/middleware-builtin--body-limit-poster.png",
       "captions": "/media/hono/middleware-builtin--body-limit.ar.vtt",
-      "duration": "0:30",
-      "bytes": 769985,
-      "sha256": "31fd1a2a3c7774ea3df4d80bc66690c25f8ddbb415ff1d5f1c73b31036d48b74",
+      "duration": "0:29",
+      "bytes": 756462,
+      "sha256": "63d89d3ff2979327543e800edcdbf3d612288acb43d1eb54969db111b35bd16e",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/timeout/": {
@@ -3988,12 +3988,12 @@
     },
     "/book/hono/getting-started/ali-function-compute/": {
       "label": "الفيديو الخامس والثلاثون · Alibaba Cloud Function Compute",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--ali-function-compute.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--ali-function-compute-v2.mp4",
       "poster": "/media/hono/getting-started--ali-function-compute-poster.jpg",
       "captions": "/media/hono/getting-started--ali-function-compute.ar.vtt",
       "duration": "0:37",
-      "bytes": 963086,
-      "sha256": "09d792ad878d6eebf74d85877136eab42ba99a8c8a579deb78cce090172c15c6",
+      "bytes": 930815,
+      "sha256": "850f6f56ecead64d18f6019c8d30a7eeb8bd754d86dcce944661c0327de071dd",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/combine/": {
@@ -4028,12 +4028,12 @@
     },
     "/book/hono/helpers/conninfo/": {
       "label": "الفيديو الرابع والعشرون · مُساعد ConnInfo",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--conninfo-cc.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--conninfo-v2.mp4",
       "poster": "/media/hono/helpers--conninfo-poster.jpg",
       "captions": "/media/hono/helpers--conninfo.ar.vtt",
       "duration": "0:27",
-      "bytes": 689287,
-      "sha256": "5b9d579be1395a4175be2f42af6bd5d00b7bfbbe3eecea60cb78e29c04cf8a39",
+      "bytes": 675905,
+      "sha256": "331a18e0bdd229e49bbca11ecf1115158597fb6bf64833016458771feea43d5c",
       "added": "2026-12-14"
     },
     "/book/kinney/ai-development/claude-code-compaction/": {
