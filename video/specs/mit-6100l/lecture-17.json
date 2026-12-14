@@ -40,7 +40,7 @@
       "id": "mit-6100l-l17-p01",
       "reveal_at": "auto",
       "narration": "المحاضرة السابعة عشرة عن الأصناف: كيف نعرّف أنواعنا الخاصة بدل أن نكتفي بالأنواع الجاهزة. في بايثون كل قيمة كائن، والعدد والنص والقائمة والقاموس كلها كائنات.",
-      "duration": 11.1
+      "duration": 8.4
     },
     {
       "template": "section",
@@ -58,9 +58,9 @@
       "code": "1234\n3.14159\n\"Hello\"\n[1, 5, 7, 11, 13]\n{\"CA\": \"California\", \"MA\": \"Massachusetts\"}",
       "code_caption": "من الشريحة 2",
       "id": "mit-6100l-l17-p02",
-      "reveal_at": "auto",
+      "reveal_at": 2.4,
       "narration": "وكل كائن نسخة من نوع، وله بياناته وإجراءاته.",
-      "duration": 8.4
+      "duration": 11.1
     },
     {
       "template": "section",
@@ -233,10 +233,10 @@
   "provenance": {
     "page": "content/mit-6100l/lecture-17--index.md",
     "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-17--index.ar.vtt), each cue assigned to the card it describes; nothing here was written for this spec",
-    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-17--index.mp4, 3479279 bytes, 121.67 s). The title-band gate found nine cuts and missed the title card's change to the first section card, which the delivered clip makes as a slow crossfade over 10.75 to 11.4 s: the whole-frame change peaks at 1.21 across that fade and the title band barely moves because both cards print a large title in the same band. The cut was taken at 11.1 s from the frame diffs and the title card is a scene here, so the durations sum to the clip's length.",
-    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. The crossfade that starts the first section card shows up in the detector as a lower-band change at 10.8 s, which is that cut rather than a reveal, so the card carries 0.0. The title card's two stats fade in slowly and never register; the takeaway and the closing card carry 0.0 for the same reason.",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-17--index.mp4, 3479279 bytes, 121.67 s). The title card crossfades into the first section card over 8.3 to 8.9 s, and that crossfade is the boundary: the whole frame moves 1.14 at the peak and the title band 1.53, because both cards print a large title in the same band, so the cut is taken at 8.4 s, the first frame of the ramp. A first version of this spec put the boundary at 11.1 s instead, which is that section card's items and code arriving: there the lower band moves and the title band does not, so it is a reveal and not a cut, and that version gave the title card 11.1 s where the file gives it 8.4 and the first section card 8.4 where the file gives it 11.1. Scene count and total are the same either way; the two durations are not. Boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. The first section card's items and code arrive 2.4 s into it, and the middle cards register theirs between 1.7 and 2.7 s. The title card's two stats fade in slowly and never register, so it carries 0.0, and the takeaway and closing cards carry 0.0 for the same reason.",
     "observed_card_text": "The delivered closing card prints 'المزيد من طرائق الأصناف' and its byline 'المحاضرة 18 · المزيد من طرائق الأصناف في بايثون', while the destination page content/mit-6100l/lecture-18--index.md prints its own name as 'المزيد من دوال الأصناف في بايثون': the card says طرائق (methods) where the page says دوال (functions). This spec keeps the card's own words so it reproduces the frame, and records the difference here. The card also prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending; the book grants CC BY-NC-SA 4.0 and the current card form ends الترجمة العربية, so this spec's note is that current form.",
     "byline_form": "The title card's byline reads 'المحاضرة 17 · د. آنا بيل'; the closing card's byline names the next lecture and no author, with the credit line below the URL.",
-    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 3.25, p02 4.54, p03 4.54, p04 4.92, p05 4.58, p06 5.57, p07 6.05, p08 7.27, p09 6.55, p10 6.11, p11 5.77. None is under 2.0 and the spread is narrow (3.25 to 7.27), the same shape lecture-16 measures, so this is the same card generation rather than a transcription error on any single card: the words, order, colours and layout match, and the delivered cards print their type at roughly 0.78 of the current template size inside an unchanged column. Recorded here, not tuned per card."
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 3.28, p02 4.52, p03 3.62, p04 4.90, p05 4.58, p06 5.54, p07 6.05, p08 7.23, p09 6.55, p10 6.09, p11 5.77. None is under 2.0 and the spread is narrow (3.28 to 7.23), the same shape lecture-16 measures, so this is the same card generation rather than a transcription error on any single card: the words, order, colours and layout match, and the delivered cards print their type at roughly 0.78 of the current template size inside an unchanged column. Recorded here, not tuned away."
   }
 }
