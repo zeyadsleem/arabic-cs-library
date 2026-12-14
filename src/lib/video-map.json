@@ -82,7 +82,7 @@
     },
     "/book/backend-first-principles/concurrency/index/": {
       "label": "الفيديو الثالث والعشرون · التزامن والتوازي",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--concurrency--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--concurrency--index.mp4",
       "poster": "/media/backend-first-principles/concurrency--index-poster.jpg",
       "captions": "/media/backend-first-principles/concurrency--index.ar.vtt",
       "duration": "1:47",
@@ -92,7 +92,7 @@
     },
     "/book/backend-first-principles/configuration/index/": {
       "label": "الفيديو السابع عشر · إدارة الإعدادات بمستوى الإنتاج",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--configuration--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--configuration--index.mp4",
       "poster": "/media/backend-first-principles/configuration--index-poster.jpg",
       "captions": "/media/backend-first-principles/configuration--index.ar.vtt",
       "duration": "2:07",
@@ -112,7 +112,7 @@
     },
     "/book/backend-first-principles/devops/index/": {
       "label": "الفيديو الحادي والثلاثون · ديف أوبس لمهندسي الخلفية",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--devops--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--devops--index.mp4",
       "poster": "/media/backend-first-principles/devops--index-poster.jpg",
       "captions": "/media/backend-first-principles/devops--index.ar.vtt",
       "duration": "2:12",
@@ -122,7 +122,7 @@
     },
     "/book/backend-first-principles/error-handling/index/": {
       "label": "الفيديو السادس عشر · معالجة الأخطاء وبناء أنظمة تصمد للفشل",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--error-handling--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--error-handling--index.mp4",
       "poster": "/media/backend-first-principles/error-handling--index-poster.jpg",
       "captions": "/media/backend-first-principles/error-handling--index.ar.vtt",
       "duration": "2:32",
@@ -132,7 +132,7 @@
     },
     "/book/backend-first-principles/graceful-shutdown/index/": {
       "label": "الفيديو التاسع عشر · الإيقاف اللطيف للخادم",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--graceful-shutdown--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--graceful-shutdown--index.mp4",
       "poster": "/media/backend-first-principles/graceful-shutdown--index-poster.jpg",
       "captions": "/media/backend-first-principles/graceful-shutdown--index.ar.vtt",
       "duration": "2:03",
@@ -162,7 +162,7 @@
     },
     "/book/backend-first-principles/object-storage-part-2/index/": {
       "label": "الفيديو الخامس والعشرون · تخزين الكائنات: ما تحتاج معرفته، الجزء الثاني",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--object-storage-part-2--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--object-storage-part-2--index.mp4",
       "poster": "/media/backend-first-principles/object-storage-part-2--index-poster.jpg",
       "captions": "/media/backend-first-principles/object-storage-part-2--index.ar.vtt",
       "duration": "1:46",
@@ -172,7 +172,7 @@
     },
     "/book/backend-first-principles/object-storage/index/": {
       "label": "الفيديو الرابع والعشرون · تخزين الكائنات: ما تحتاج معرفته، الجزء الأول",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--object-storage--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--object-storage--index.mp4",
       "poster": "/media/backend-first-principles/object-storage--index-poster.jpg",
       "captions": "/media/backend-first-principles/object-storage--index.ar.vtt",
       "duration": "2:15",
@@ -182,7 +182,7 @@
     },
     "/book/backend-first-principles/observability/index/": {
       "label": "الفيديو الثامن عشر · السجلات والمراقبة وقابلية فهم النظام",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--observability--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--observability--index.mp4",
       "poster": "/media/backend-first-principles/observability--index-poster.jpg",
       "captions": "/media/backend-first-principles/observability--index.ar.vtt",
       "duration": "2:14",
@@ -192,7 +192,7 @@
     },
     "/book/backend-first-principles/openapi/index/": {
       "label": "الفيديو التاسع والعشرون · عقد يفتح للجميع: توصيف الواجهة",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--openapi--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--openapi--index.mp4",
       "poster": "/media/backend-first-principles/openapi--index-poster.jpg",
       "captions": "/media/backend-first-principles/openapi--index.ar.vtt",
       "duration": "2:21",
@@ -212,7 +212,7 @@
     },
     "/book/backend-first-principles/real-time/index/": {
       "label": "الفيديو السادس والعشرون · الخلفية في الزمن الحقيقي",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--real-time--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--real-time--index.mp4",
       "poster": "/media/backend-first-principles/real-time--index-poster.jpg",
       "captions": "/media/backend-first-principles/real-time--index.ar.vtt",
       "duration": "1:41",
@@ -253,7 +253,7 @@
     },
     "/book/backend-first-principles/scaling-part-2/index/": {
       "label": "الفيديو الثاني والعشرون · توسيع الخلفية وهندسة الأداء: الجزء الثاني",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--scaling-part-2--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--scaling-part-2--index.mp4",
       "poster": "/media/backend-first-principles/scaling-part-2--index-poster.jpg",
       "captions": "/media/backend-first-principles/scaling-part-2--index.ar.vtt",
       "duration": "1:57",
@@ -263,7 +263,7 @@
     },
     "/book/backend-first-principles/scaling/index/": {
       "label": "الفيديو الحادي والعشرون · توسيع الخلفية وهندسة الأداء: الجزء الأول",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--scaling--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--scaling--index.mp4",
       "poster": "/media/backend-first-principles/scaling--index-poster.jpg",
       "captions": "/media/backend-first-principles/scaling--index.ar.vtt",
       "duration": "2:06",
@@ -273,7 +273,7 @@
     },
     "/book/backend-first-principles/search/index/": {
       "label": "الفيديو الخامس عشر · البحث النصّي الكامل باستخدام Elasticsearch",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--search--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--search--index.mp4",
       "poster": "/media/backend-first-principles/search--index-poster.jpg",
       "captions": "/media/backend-first-principles/search--index.ar.vtt",
       "duration": "2:18",
@@ -283,7 +283,7 @@
     },
     "/book/backend-first-principles/security/index/": {
       "label": "الفيديو العشرون · أمن الخلفية: ما تحتاج معرفته كله",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--security--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--security--index.mp4",
       "poster": "/media/backend-first-principles/security--index-poster.jpg",
       "captions": "/media/backend-first-principles/security--index.ar.vtt",
       "duration": "1:57",
@@ -303,7 +303,7 @@
     },
     "/book/backend-first-principles/task-queues/index/": {
       "label": "الفيديو الرابع عشر · طوابير المهام والأعمال الخلفية",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--task-queues--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--task-queues--index.mp4",
       "poster": "/media/backend-first-principles/task-queues--index-poster.jpg",
       "captions": "/media/backend-first-principles/task-queues--index.ar.vtt",
       "duration": "2:32",
@@ -313,7 +313,7 @@
     },
     "/book/backend-first-principles/testing/index/": {
       "label": "الفيديو السابع والعشرون · الاختبار لمهندسي الخلفية",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--testing--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--testing--index.mp4",
       "poster": "/media/backend-first-principles/testing--index-poster.jpg",
       "captions": "/media/backend-first-principles/testing--index.ar.vtt",
       "duration": "1:50",
@@ -323,7 +323,7 @@
     },
     "/book/backend-first-principles/twelve-factor/index/": {
       "label": "الفيديو الثامن والعشرون · منهجية التطبيقات ذات الاثني عشر عاملًا",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--twelve-factor--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--twelve-factor--index.mp4",
       "poster": "/media/backend-first-principles/twelve-factor--index-poster.jpg",
       "captions": "/media/backend-first-principles/twelve-factor--index.ar.vtt",
       "duration": "2:02",
@@ -343,7 +343,7 @@
     },
     "/book/backend-first-principles/webhooks/index/": {
       "label": "الفيديو الثلاثون · الويب هوكس: حين ينادي الخادم خادمك",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/backend-first-principles--webhooks--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--webhooks--index.mp4",
       "poster": "/media/backend-first-principles/webhooks--index-poster.jpg",
       "captions": "/media/backend-first-principles/webhooks--index.ar.vtt",
       "duration": "2:12",
@@ -1486,7 +1486,7 @@
     },
     "/book/mit-6100l/lecture-22/index/": {
       "label": "الفيديو الثاني والعشرون · المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ثيتا (Theta)",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mit-6100l--lecture-22--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-22--index.mp4",
       "poster": "/media/mit-6100l/lecture-22--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-22--index.ar.vtt",
       "duration": "2:12",
@@ -1496,7 +1496,7 @@
     },
     "/book/mit-6100l/lecture-23/index/": {
       "label": "الفيديو الثالث والعشرون · المحاضرة 23: أمثلة على أصناف التعقيد (Complexity Classes)",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/mit-6100l--lecture-23--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-23--index.mp4",
       "poster": "/media/mit-6100l/lecture-23--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-23--index.ar.vtt",
       "duration": "2:17",
@@ -1880,8 +1880,8 @@
       "poster": "/media/ostep/vm-freespace--index-poster.jpg",
       "captions": "/media/ostep/vm-freespace--index.ar.vtt",
       "duration": "2:21",
-      "bytes": 3993772,
-      "sha256": "fbfbdedf7fc2773da29761cc101b1c6e4cab227c68e240c2dc9383f9ebbdcf66",
+      "bytes": 3991497,
+      "sha256": "7bb55293f5dcecb6cb0a89762a21f08c71bd8acd0303c69a3cb6059455d00ba1",
       "added": "2026-12-13"
     },
     "/book/ostep/vm-segmentation/index/": {
@@ -1890,8 +1890,8 @@
       "poster": "/media/ostep/vm-segmentation--index-poster.jpg",
       "captions": "/media/ostep/vm-segmentation--index.ar.vtt",
       "duration": "2:25",
-      "bytes": 3894338,
-      "sha256": "ddc22aa32c1bcd92451203ec06bff055094cacbf0f9c048a4869ada9c7ad0113",
+      "bytes": 3890448,
+      "sha256": "37eb7dc3d83bebb96feff0c96259f830645eb741f4a572be2700d298268ff823",
       "added": "2026-12-13"
     },
     "/book/ostep/dist-nfs/index/": {
@@ -2147,7 +2147,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index/": {
       "label": "الفيديو الثاني عشر · البحث غير الحسّاس لحالة الأحرف",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-functions-case-insensitive-search.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-functions-case-insensitive-search.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index.ar.vtt",
       "duration": "2:49",
@@ -2167,7 +2167,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index/": {
       "label": "الفيديو الثالث عشر · الدوال المعرّفة من المستخدم",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-functions-user-defined-functions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-functions-user-defined-functions.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-functions-user-defined-functions--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions-user-defined-functions--index.ar.vtt",
       "duration": "1:54",
@@ -2187,7 +2187,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index/": {
       "label": "الفيديو السابع عشر · أكبر وأصغر و BETWEEN",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index.ar.vtt",
       "duration": "2:41",
@@ -2197,7 +2197,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning/index/": {
       "label": "الفيديو الثامن عشر · فهرسة مرشّحات LIKE",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-like-performance-tuning.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-like-performance-tuning.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index.ar.vtt",
       "duration": "2:24",
@@ -2247,7 +2247,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator/index/": {
       "label": "الفيديو السابع · معامل التساوي",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause-the-equals-operator.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-the-equals-operator.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator--index.ar.vtt",
       "duration": "1:40",
@@ -2257,12 +2257,12 @@
     },
     "/book/use-the-index-luke/sql-where-clause/index/": {
       "label": "الفيديو السادس · بند الشرط",
-      "src": "https://github.com/zeyadsleem/arabic-cs-library/releases/download/library-videos/use-the-index-luke--sql-where-clause.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause--index.ar.vtt",
       "duration": "2:33",
-      "bytes": 3861170,
-      "sha256": "7ee01acfe9849887517af1b56d7184596a7775830e13b8f7ad9ceaf22cd6ae9c",
+      "bytes": 3862160,
+      "sha256": "3e3f44d86bdd79ab4a68aa13ad9571f0fc3acef0eabb6873bd9fb6eb436283d3",
       "added": "2026-12-13"
     },
     "/book/xv6/unix/index/": {
