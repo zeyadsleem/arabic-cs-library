@@ -15,9 +15,15 @@ are one stem at two lengths, while استخدام الأقفال shares no stem 
 Run from the repo root: python3 -m unittest scripts.video.test_closing_lines
 """
 
+import json
+import os
 import unittest
 
 from scripts.video import qc
+
+
+def qc_sections():
+    return os.path.join('src', 'lib', 'generated', 'sections')
 
 CV_TITLE = "Chapter 30 Condition Variables (الفصل 30: المتغيّرات الشرطية)"
 LOCKS_USAGE_TITLE = ("Chapter 29 Lock-based Concurrent Data Structures "
@@ -111,6 +117,39 @@ class ClosingChapterNumbers(unittest.TestCase):
         titles = {qc.page_key(url): CV_TITLE}
         self.assertEqual(qc.gate_closing_chapter(spec, titles), [])
         self.assertEqual(qc.closing_chapter_coverage(spec, titles), (0, 1))
+
+
+class RealSpecs(unittest.TestCase):
+    """The two cards the check was written against, as they sit in the repo.
+
+    threads-bugs prints chapter 32 and points at chapter 33: the shape that must
+    pass. vm-beyondphys-policy prints chapter 22 and points at chapter 25, two
+    chapters further on: the shape that must fail. A constructed pair proves the
+    code; these prove the corpus.
+    """
+
+    def titles(self, *keys):
+        out = {}
+        for key in keys:
+            p = os.path.join(qc_sections(), '%s__%s--%s.json' % key)
+            with open(p, encoding='utf-8') as fh:
+                out[key] = json.load(fh).get('title') or ''
+        return out
+
+    @unittest.skipUnless(os.path.isdir(qc_sections()), 'no generated sections here')
+    def test_the_bugs_card_hands_forward_one_chapter(self):
+        spec = json.load(open('video/specs/ostep/threads-bugs.json', encoding='utf-8'))
+        titles = self.titles(('ostep', 'threads-events', 'index'))
+        self.assertEqual(qc.gate_closing_chapter(spec, titles), [])
+
+    @unittest.skipUnless(os.path.isdir(qc_sections()), 'no generated sections here')
+    def test_the_policy_card_skips_two_chapters(self):
+        spec = json.load(open('video/specs/ostep/vm-beyondphys-policy.json', encoding='utf-8'))
+        titles = self.titles(('ostep', 'dialogue-concurrency', 'index'))
+        found = qc.gate_closing_chapter(spec, titles)
+        self.assertEqual(len(found), 1)
+        self.assertIn('chapter 22', found[0])
+        self.assertIn('chapter 25', found[0])
 
 
 if __name__ == "__main__":
