@@ -3945,6 +3945,96 @@
       "bytes": 897263,
       "sha256": "042323c59efa5960834745bdc9780133df9676f45a12e620914820976faee97a",
       "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/serialization/formats/": {
+      "label": "الفيديو السابع · الصيغ النصية والثنائية، وقواعد JSON",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--serialization--formats.mp4",
+      "poster": "/media/backend-first-principles/serialization--formats-poster.jpg",
+      "captions": "/media/backend-first-principles/serialization--formats.ar.vtt",
+      "duration": "1:02",
+      "bytes": 1633082,
+      "sha256": "c50262f7a2fe8f7bd4e5ae1e64f501d56a4adbe8e769607184d19aaffb10ef2f",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/auth/stateful-and-stateless/": {
+      "label": "الفيديو الثامن · ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--auth--stateful-and-stateless.mp4",
+      "poster": "/media/backend-first-principles/auth--stateful-and-stateless-poster.jpg",
+      "captions": "/media/backend-first-principles/auth--stateful-and-stateless.ar.vtt",
+      "duration": "0:57",
+      "bytes": 1579864,
+      "sha256": "a2f0bc57bf8557e4961eac6af717e7e3b84c6fdb2e007993609553d5902aee26",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/object-storage-part-2/ranges-and-streaming/": {
+      "label": "الفيديو الخامس والعشرون · الأجزاء والبثّ: الملف ليس كتلة واحدة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--object-storage-part-2--ranges-and-streaming.mp4",
+      "poster": "/media/backend-first-principles/object-storage-part-2--ranges-and-streaming-poster.jpg",
+      "captions": "/media/backend-first-principles/object-storage-part-2--ranges-and-streaming.ar.vtt",
+      "duration": "0:59",
+      "bytes": 1607839,
+      "sha256": "563eef23c0d7ab97d427be85bbe9e5e4bf725aba7a883c4cc55897c67af173b0",
+      "added": "2026-12-14"
+    },
+    "/book/hono/helpers/proxy/": {
+      "label": "الفيديو الرابع والثلاثون · مساعد Proxy",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--proxy.mp4",
+      "poster": "/media/hono/helpers--proxy-poster.jpg",
+      "captions": "/media/hono/helpers--proxy.ar.vtt",
+      "duration": "0:36",
+      "bytes": 899124,
+      "sha256": "ccf6d9ba2c8c8e5be891a11e8303ff2226b68bd9f59c7a54dd3fb78d82538146",
+      "added": "2026-12-14"
+    },
+    "/book/hono/getting-started/ali-function-compute/": {
+      "label": "الفيديو الخامس والثلاثون · Alibaba Cloud Function Compute",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--ali-function-compute.mp4",
+      "poster": "/media/hono/getting-started--ali-function-compute-poster.jpg",
+      "captions": "/media/hono/getting-started--ali-function-compute.ar.vtt",
+      "duration": "0:37",
+      "bytes": 963086,
+      "sha256": "09d792ad878d6eebf74d85877136eab42ba99a8c8a579deb78cce090172c15c6",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/combine/": {
+      "label": "الفيديو السادس والثلاثون · دمج البرمجيات الوسيطة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--combine.mp4",
+      "poster": "/media/hono/middleware-builtin--combine-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--combine.ar.vtt",
+      "duration": "0:37",
+      "bytes": 932146,
+      "sha256": "99c05442ccf96b12c0de41d90b6ad376b6e10a48bb14932a9e4e73801c1c3429",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/mount/": {
+      "label": "الفيديو السابع والثلاثون · تركيب البرمجية الوسيطة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--mount.mp4",
+      "poster": "/media/hono/middleware-builtin--mount-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--mount.ar.vtt",
+      "duration": "0:35",
+      "bytes": 912805,
+      "sha256": "67db199068bbe6e8a84fde3978c99bad7e0018fd846ba7fed6dcf47f8c0ab1ae",
+      "added": "2026-12-14"
+    },
+    "/book/hono/helpers/streaming/": {
+      "label": "الفيديو الثامن والثلاثون · مُساعد البث",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--streaming.mp4",
+      "poster": "/media/hono/helpers--streaming-poster.jpg",
+      "captions": "/media/hono/helpers--streaming.ar.vtt",
+      "duration": "0:39",
+      "bytes": 970739,
+      "sha256": "bae75a5ede66dd178f6737dbcf0c4470a36838feb4842a92e138ef82eea19e90",
+      "added": "2026-12-14"
+    },
+    "/book/hono/helpers/conninfo/": {
+      "label": "الفيديو الرابع والعشرون · مُساعد ConnInfo",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--conninfo-cc.mp4",
+      "poster": "/media/hono/helpers--conninfo-poster.jpg",
+      "captions": "/media/hono/helpers--conninfo.ar.vtt",
+      "duration": "0:27",
+      "bytes": 689287,
+      "sha256": "5b9d579be1395a4175be2f42af6bd5d00b7bfbbe3eecea60cb78e29c04cf8a39",
+      "added": "2026-12-14"
     }
   }
 }
