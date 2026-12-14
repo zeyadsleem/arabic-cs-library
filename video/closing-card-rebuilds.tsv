@@ -1,0 +1,10 @@
+# Closing cards whose delivered build is older than the template, queued for rebuild.
+#
+# gate_closing_bilingual reports two different things as one. A spec that disagrees with
+# the delivered card is a spec defect and belongs in the spec. A delivered card that lacks
+# a line the current template draws is a card defect: the spec is right and the card is
+# old, so it is a rebuild and it does not turn the gate red. (main, 14 Dec 15:52)
+#
+# A row here needs the evidence that the card is old, not the wish that it were new: say
+# which delivered build was read and what it prints. Removing a row is what closes it.
+# columns: spec path, scene id, reason - tab separated

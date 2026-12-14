@@ -93,6 +93,33 @@ class ClosingLines(unittest.TestCase):
         self.assertEqual(known[("video/specs/x/y.json", "close")],
                          "the page prints something longer")
 
+    def test_a_bilingual_closing_card_missing_its_english_line_is_a_spec_defect(self):
+        spec = {"scenes": [
+            {"id": "s1", "template": "section", "title": "أ", "title_en": "A"},
+            {"id": "close", "template": "closing", "title": "ب", "title_en": ""}]}
+        defects, queued = qc.gate_closing_bilingual_split(spec, "video/specs/x/y.json", {})
+        self.assertEqual(len(defects), 1)
+        self.assertEqual(queued, [])
+
+    def test_the_same_card_queued_for_rebuild_is_not_a_defect(self):
+        spec = {"scenes": [
+            {"id": "s1", "template": "section", "title": "أ", "title_en": "A"},
+            {"id": "close", "template": "closing", "title": "ب", "title_en": ""}]}
+        rebuilds = {("video/specs/x/y.json", "close"): "the delivered build prints no English line"}
+        defects, queued = qc.gate_closing_bilingual_split(spec, "video/specs/x/y.json", rebuilds)
+        self.assertEqual(defects, [])
+        self.assertEqual(len(queued), 1)
+        self.assertIn("queued for rebuild", queued[0])
+
+    def test_a_rebuild_row_without_a_reason_is_malformed(self):
+        import tempfile, os
+        path = os.path.join(tempfile.mkdtemp(), "q.tsv")
+        open(path, "w", encoding="utf-8").write("# c\nvideo/specs/x/y.json\tclose\t\n")
+        rows, bad = qc.load_closing_rebuilds(path)
+        self.assertEqual(rows, {})
+        self.assertEqual(len(bad), 1)
+
+
 
 if __name__ == "__main__":
     unittest.main()

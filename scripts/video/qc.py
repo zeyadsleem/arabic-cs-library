@@ -325,6 +325,51 @@ def gate_closing_bilingual(spec):
     return problems
 
 
+CLOSING_CARD_REBUILDS = "video/closing-card-rebuilds.tsv"
+
+
+def load_closing_rebuilds(path=CLOSING_CARD_REBUILDS):
+    """The card-side rebuild queue: {(spec path, scene id): reason}.
+
+    gate_closing_bilingual reports one thing that is really two. When a spec disagrees
+    with the card that was delivered, the spec is wrong and the fix belongs in the spec.
+    When the delivered card lacks a line the current template draws, the spec is right
+    and the card is old, and that is a rebuild rather than a defect in the tree - so it
+    is queued here and reported, not failed. A gate that goes red for something already
+    decided is the gate somebody switches off. (main, 14 Dec 15:52)
+    """
+    rows, bad = {}, []
+    try:
+        text = open(path, encoding="utf-8").read().split("\n")
+    except OSError:
+        return rows, bad
+    for n, row in enumerate(text, 1):
+        if not row.strip() or row.lstrip().startswith("#"):
+            continue
+        cols = row.split("\t")
+        if len(cols) < 3 or not cols[2].strip():
+            bad.append(f"{path}:{n}: a row needs a spec path, a scene id and a reason")
+            continue
+        rows[(cols[0].strip(), cols[1].strip())] = cols[2].strip()
+    return rows, bad
+
+
+def gate_closing_bilingual_split(spec, spec_path=None, rebuilds=None):
+    """(spec defects, queued card rebuilds) from the bilingual closing-card gate."""
+    problems = gate_closing_bilingual(spec)
+    if rebuilds is None:
+        return problems, []
+    defects, queued = [], []
+    for problem in problems:
+        scene = problem.split(":", 1)[0].strip()
+        reason = rebuilds.get((spec_path, scene))
+        if reason:
+            queued.append(f"{scene}: closing card queued for rebuild ({reason})")
+        else:
+            defects.append(problem)
+    return defects, queued
+
+
 def _closing_line_key(text):
     """The comparison key for a closing card's two lines.
 

@@ -568,6 +568,9 @@ def main(argv=None):
     index = load_sections()
     titles = PageTitles()
     known_failures, known_rows_bad = qc.load_closing_known()
+    closing_rebuilds, closing_rebuilds_bad = qc.load_closing_rebuilds()
+    bilingual_counts = [0, 0]
+    closing_leads = {}
     qc.CLOSING_KNOWN_SEEN.clear()
     references = ClosingReferences(titles, PageLabels())
     licences = {}
@@ -589,7 +592,13 @@ def main(argv=None):
         except (OSError, ValueError) as exc:
             problems[path] = [f"cannot read the spec: {exc}"]
             continue
-        found = (list(qc.gate_text(spec)) + qc.gate_closing_bilingual(spec)
+        bilingual_defects, bilingual_queued = qc.gate_closing_bilingual_split(
+            spec, path, closing_rebuilds)
+        bilingual_counts[0] += len(bilingual_defects)
+        bilingual_counts[1] += len(bilingual_queued)
+        for line in bilingual_queued:
+            closing_leads.setdefault(path, []).append(line)
+        found = (list(qc.gate_text(spec)) + bilingual_defects
                  + qc.gate_closing_distinct(spec, titles, known_failures, path, PageLabels())
                  + check_links(spec, index))
         if args.closings:
@@ -746,6 +755,10 @@ def main(argv=None):
         for line in found:
             print(f"  - {line}")
     print(f"{checked} spec(s) checked, {len(problems)} with problems")
+    print(f"closing-bilingual: {bilingual_counts[0]} spec defect(s), "
+          f"{bilingual_counts[1]} card rebuild(s) queued in {qc.CLOSING_CARD_REBUILDS}")
+    for row in closing_rebuilds_bad:
+        print(f"  {row}")
     if known_failures or qc.CLOSING_KNOWN_SEEN or known_rows_bad:
         print(f"closing cards: {len(qc.CLOSING_KNOWN_SEEN)} known failure(s) on this tree, "
               f"{len(known_failures) - len(qc.CLOSING_KNOWN_SEEN)} listed row(s) now stale, "
