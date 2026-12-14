@@ -201,7 +201,7 @@
    "title_px": 96,
    "byline": "المحاضرة 9 · دوال lambda، والصفوف، والقوائم",
    "url": "/book/mit-6100l/lecture-09/index/",
-   "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+   "note": "6.100L Introduction to CS and Programming Using Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0)",
    "id": "mit-6100l-l08-p10",
    "reveal_at": "auto",
    "narration": "في المحاضرة القادمة نوسّع الأدوات: دوال lambda، والصفوف، والقوائم، وكيف نتعامل مع تسلسلات من القيم.",

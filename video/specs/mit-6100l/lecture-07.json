@@ -202,7 +202,7 @@
    "title_px": 100,
    "byline": "المحاضرة 8 · الدوال ككائنات (Functions as Objects)",
    "url": "/book/mit-6100l/lecture-08/index/",
-   "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+   "note": "6.100L Introduction to CS and Programming Using Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0)",
    "id": "mit-6100l-l07-p10",
    "reveal_at": "auto",
    "narration": "في المحاضرة القادمة نأخذ الدوال أبعد: نتعامل معها ككائنات، نمرّرها كمعاملات ونعيدها من دوال أخرى."

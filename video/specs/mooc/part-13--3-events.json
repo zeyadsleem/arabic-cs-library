@@ -216,7 +216,7 @@
    "title_px": 84,
    "byline": "الجزء 13 · القسم الرابع · برمجة بايثون 2026",
    "url": "/book/mooc/part-13/4-more-pygame-techniques/",
-   "note": "Python Programming MOOC 2026 — University of Helsinki",
+   "note": "Python Programming MOOC 2026 — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0)",
    "narration": "الآن يستجيب برنامجك للمستخدم. في القسم التالي نضيف ما تبقّى من أدوات pygame: عنوان النافذة، ورسم الأشكال، ورسم النص على الشاشة.",
    "reveal_at": "auto",
    "duration": 13.76
