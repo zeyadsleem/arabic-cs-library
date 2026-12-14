@@ -1990,9 +1990,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--frontmatter--index.mp4",
       "poster": "/media/select-star-sql/frontmatter--index-poster.jpg",
       "captions": "/media/select-star-sql/frontmatter--index.ar.vtt",
-      "duration": "2:44",
-      "bytes": 4048760,
-      "sha256": "1211f14825e100625eb4c3037b32d245b0de936e5a987cf2278ec76467d6b1a4",
+      "duration": "3:05",
+      "bytes": 4463327,
+      "sha256": "dc130cc651ddb5d6e26210f66bc964e2cffc50aaff80d7234c73672187241d13",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/hiatuses/index/": {
@@ -2017,12 +2017,12 @@
     },
     "/book/select-star-sql/longtail/index/": {
       "label": "الفصل الخامس · الذيل الطويل",
-      "src": "https://archive.org/download/arabic-cs-library-videos/longtail--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--longtail--index.mp4",
       "poster": "/media/select-star-sql/longtail--index-poster.jpg",
       "captions": "/media/select-star-sql/longtail--index.ar.vtt",
-      "duration": "2:59",
-      "bytes": 4427358,
-      "sha256": "c369a02291adb0cbc14eb75b8dd2717135602a31f8cb6a8a2aed0bb3e78f105e",
+      "duration": "3:13",
+      "bytes": 4777834,
+      "sha256": "012ee303c18fc155acce2766d57d9fc885658b2e8314aaee0de9ce8cd723905f",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/questions/index/": {
