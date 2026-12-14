@@ -1051,12 +1051,12 @@
     },
     "/book/hono/api/hono/": {
       "label": "الفيديو السابع · كائن التطبيق App",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--hono-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--hono-v3.mp4",
       "poster": "/media/hono/api--hono-poster.jpg",
       "captions": "/media/hono/api--hono.ar.vtt",
       "duration": "2:48",
-      "bytes": 4576946,
-      "sha256": "6cf28dd30e226c80b7ff624c25ac5d662270897893b1908933b0637a62dc000e",
+      "bytes": 4593111,
+      "sha256": "c2ad8db4245fe02a176e0a684a3d3342eb8ee82429e690234b28cde1a75c4067",
       "added": "2026-12-12"
     },
     "/book/hono/concepts/index/": {
@@ -2691,42 +2691,42 @@
     },
     "/book/select-star-sql/hiatuses/index/": {
       "label": "الفصل الرابع · انقطاعات التنفيذ",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--hiatuses--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--hiatuses--index-v2.mp4",
       "poster": "/media/select-star-sql/hiatuses--index-poster.jpg",
       "captions": "/media/select-star-sql/hiatuses--index.ar.vtt",
       "duration": "3:24",
-      "bytes": 5204281,
-      "sha256": "19bede70350456c4e130dc494c0643083e2ea9c0d6304ecd5f3be5e14a0b02d3",
+      "bytes": 5231566,
+      "sha256": "def9c5f0200f23ffd9eef0b674da6a4d9bbfd539926238cd1f113b5fad050ad1",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/innocence/index/": {
       "label": "الفصل الثالث · ادّعاءات البراءة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--innocence--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--innocence--index-v2.mp4",
       "poster": "/media/select-star-sql/innocence--index-poster.jpg",
       "captions": "/media/select-star-sql/innocence--index.ar.vtt",
       "duration": "3:17",
-      "bytes": 4871841,
-      "sha256": "40d77cc49238445e562eae24b4bb517936c663609e9d533b87750c03db20d774",
+      "bytes": 4901004,
+      "sha256": "2d51a544ec21718af516586a44eaf88bf49104edf66ea1d66225f3327377c88b",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/longtail/index/": {
       "label": "الفصل الخامس · الذيل الطويل",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--longtail--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--longtail--index-v2.mp4",
       "poster": "/media/select-star-sql/longtail--index-poster.jpg",
       "captions": "/media/select-star-sql/longtail--index.ar.vtt",
       "duration": "3:13",
-      "bytes": 4777834,
-      "sha256": "012ee303c18fc155acce2766d57d9fc885658b2e8314aaee0de9ce8cd723905f",
+      "bytes": 4801371,
+      "sha256": "eb2c81c2f1071657457cebbc0dd5cc0aa4e7e42a7e7faf25a125dcf68cd559f4",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/questions/index/": {
       "label": "الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--questions--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--questions--index-v2.mp4",
       "poster": "/media/select-star-sql/questions--index-poster.jpg",
       "captions": "/media/select-star-sql/questions--index.ar.vtt",
       "duration": "3:23",
-      "bytes": 5153722,
-      "sha256": "97d93b1b53f8d70bad1782ae78a6921af632d03e2000d958f50e94531949eccb",
+      "bytes": 5189071,
+      "sha256": "e82fef353e85010d1d8789ca2e9480c212849234e53cb21e92e79cf05afad38f",
       "added": "2026-12-12"
     },
     "/book/sicp/c1-building-abstractions-with-procedures/index/": {
@@ -3428,12 +3428,12 @@
     },
     "/book/hono/middleware-builtin/pretty-json/": {
       "label": "الفيديو التاسع · البرمجية الوسيطة Pretty JSON",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--pretty-json.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--pretty-json-v2.mp4",
       "poster": "/media/hono/middleware-builtin--pretty-json-poster.jpg",
       "captions": "/media/hono/middleware-builtin--pretty-json.ar.vtt",
-      "duration": "0:41",
-      "bytes": 1082959,
-      "sha256": "8196e02f30ee3adfe501825305b92a58ac4a3f61f8a77b33584a689aa47ffd77",
+      "duration": "0:42",
+      "bytes": 1054103,
+      "sha256": "799603f50e39fa148ec0da3b9e4961ed81054371c4f7272660fbb36f131a73c8",
       "added": "2026-12-14"
     },
     "/book/hono/guides/examples/": {
@@ -3458,22 +3458,22 @@
     },
     "/book/hono/helpers/dev/": {
       "label": "الفيديو الثاني عشر · مساعد التطوير",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--dev.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--dev-v2.mp4",
       "poster": "/media/hono/helpers--dev-poster.jpg",
       "captions": "/media/hono/helpers--dev.ar.vtt",
       "duration": "0:28",
-      "bytes": 685810,
-      "sha256": "70106e0f12f1b7be560484929ac2f7c9e9ebb2b076ddf61f9343a14b8426f0c6",
+      "bytes": 689220,
+      "sha256": "0ea451832a34e7b7fecf126f8f3eedb62cd8a5b830124c6ddb56cf5f65f4df03",
       "added": "2026-12-14"
     },
     "/book/hono/guides/others/": {
       "label": "الفيديو الثالث عشر · متفرقات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--others.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--others-v2.mp4",
       "poster": "/media/hono/guides--others-poster.jpg",
       "captions": "/media/hono/guides--others.ar.vtt",
-      "duration": "0:37",
-      "bytes": 958126,
-      "sha256": "c5cc24ffc4caba1ea246d7d048afcb081ec8292eede4e99640e2b2d69c52fe19",
+      "duration": "0:36",
+      "bytes": 961066,
+      "sha256": "24aeabc0e428a38c3948c69481b0b1fc8dd5dabbfafcc3dc7e605bbdbf472762",
       "added": "2026-12-14"
     },
     "/book/kinney/storybook/importing-fontsource-fonts/": {
@@ -3578,12 +3578,12 @@
     },
     "/book/hono/middleware-builtin/method-not-allowed/": {
       "label": "الفيديو الخامس عشر · وسيط Method Not Allowed",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--method-not-allowed.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--method-not-allowed-v2.mp4",
       "poster": "/media/hono/middleware-builtin--method-not-allowed-poster.jpg",
       "captions": "/media/hono/middleware-builtin--method-not-allowed.ar.vtt",
-      "duration": "0:34",
-      "bytes": 926013,
-      "sha256": "430ea35f70333c44ec9629fc29a850f13df459caba439953f1f370a03bc52fac",
+      "duration": "0:33",
+      "bytes": 912240,
+      "sha256": "d3aaa992b7696bd6de76d05758402c3744c557777520038cc6763446fdc652b7",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/context-storage/": {
@@ -3598,12 +3598,12 @@
     },
     "/book/hono/middleware-builtin/etag/": {
       "label": "الفيديو السابع عشر · برمجية وسيطة ETag",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--etag.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--etag-v2.mp4",
       "poster": "/media/hono/middleware-builtin--etag-poster.jpg",
       "captions": "/media/hono/middleware-builtin--etag.ar.vtt",
-      "duration": "0:32",
-      "bytes": 856927,
-      "sha256": "585eb2097dba267cf25d8dafdca9b238b5d29d3aba23cb71ebc7b24311ea56da",
+      "duration": "0:31",
+      "bytes": 842939,
+      "sha256": "0b99a972340ef23b7d9a873c025b45953df3b61f8a31a8a57fbd080056a6591d",
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/cloudbase/": {
@@ -3678,12 +3678,12 @@
     },
     "/book/hono/getting-started/vercel/": {
       "label": "الفيديو الحادي والعشرون · Vercel",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--vercel.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--vercel-v2.mp4",
       "poster": "/media/hono/getting-started--vercel-poster.jpg",
       "captions": "/media/hono/getting-started--vercel.ar.vtt",
       "duration": "0:30",
-      "bytes": 716478,
-      "sha256": "fc4a46246d70abb807ea39994af9c579abd99b695df9e87277aaac542cd1d2f6",
+      "bytes": 704386,
+      "sha256": "2492dbddb2b43576f69c2dcbdab109601d70cf649baa6f48f1d28e04416dd8dd",
       "added": "2026-12-14"
     },
     "/book/hono/api/presets/": {
@@ -3877,7 +3877,7 @@
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch05-induction/sec-the-stacking-game/": {
-      "label": "الفصل الخامس · الجزء الثالث · لعبة الأكوام",
+      "label": "الفصل الخامس · الجزء الثاني · لعبة الأكوام",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-the-stacking-game.mp4",
       "poster": "/media/mathematics-for-cs/ch05-induction--sec-the-stacking-game-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch05-induction--sec-the-stacking-game.ar.vtt",
@@ -3898,12 +3898,12 @@
     },
     "/book/hono/middleware-builtin/timing/": {
       "label": "الفيديو التاسع والعشرون · البرمجية الوسيطة Server-Timing",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--timing.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--timing-v2.mp4",
       "poster": "/media/hono/middleware-builtin--timing-poster.png",
       "captions": "/media/hono/middleware-builtin--timing.ar.vtt",
       "duration": "0:37",
-      "bytes": 971557,
-      "sha256": "bf9d2366601e792f4ea6cab683cd4637f1f8eb7b66631a2577785e61cfdb61d4",
+      "bytes": 958472,
+      "sha256": "a23930ca57875520e46e0d3e63569fa4f064a61d48830aff437151398139f0a7",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/logger/": {
@@ -3928,12 +3928,12 @@
     },
     "/book/hono/middleware-builtin/body-limit/": {
       "label": "الفيديو الثاني والثلاثون · البرمجية الوسيطة Body Limit",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--body-limit.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--body-limit-v2.mp4",
       "poster": "/media/hono/middleware-builtin--body-limit-poster.png",
       "captions": "/media/hono/middleware-builtin--body-limit.ar.vtt",
-      "duration": "0:30",
-      "bytes": 769985,
-      "sha256": "31fd1a2a3c7774ea3df4d80bc66690c25f8ddbb415ff1d5f1c73b31036d48b74",
+      "duration": "0:29",
+      "bytes": 756462,
+      "sha256": "63d89d3ff2979327543e800edcdbf3d612288acb43d1eb54969db111b35bd16e",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/timeout/": {
@@ -3988,12 +3988,12 @@
     },
     "/book/hono/getting-started/ali-function-compute/": {
       "label": "الفيديو الخامس والثلاثون · Alibaba Cloud Function Compute",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--ali-function-compute.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--ali-function-compute-v2.mp4",
       "poster": "/media/hono/getting-started--ali-function-compute-poster.jpg",
       "captions": "/media/hono/getting-started--ali-function-compute.ar.vtt",
       "duration": "0:37",
-      "bytes": 963086,
-      "sha256": "09d792ad878d6eebf74d85877136eab42ba99a8c8a579deb78cce090172c15c6",
+      "bytes": 930815,
+      "sha256": "850f6f56ecead64d18f6019c8d30a7eeb8bd754d86dcce944661c0327de071dd",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/combine/": {
@@ -4028,12 +4028,12 @@
     },
     "/book/hono/helpers/conninfo/": {
       "label": "الفيديو الرابع والعشرون · مُساعد ConnInfo",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--conninfo-cc.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--conninfo-v2.mp4",
       "poster": "/media/hono/helpers--conninfo-poster.jpg",
       "captions": "/media/hono/helpers--conninfo.ar.vtt",
       "duration": "0:27",
-      "bytes": 689287,
-      "sha256": "5b9d579be1395a4175be2f42af6bd5d00b7bfbbe3eecea60cb78e29c04cf8a39",
+      "bytes": 675905,
+      "sha256": "331a18e0bdd229e49bbca11ecf1115158597fb6bf64833016458771feea43d5c",
       "added": "2026-12-14"
     },
     "/book/kinney/ai-development/claude-code-compaction/": {
@@ -4224,6 +4224,96 @@
       "duration": "1:33",
       "bytes": 2233174,
       "sha256": "1e9090307faed17b028be27d173361741a66ed7e4b8a2ae6eaa18022f70dca6b",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch02-well-ordering/sec-template-for-wop-proofs/": {
+      "label": "الفيديو الثاني · قالب براهين مبدأ الترتيب الجيّد",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch02-well-ordering--sec-template-for-wop-proofs-2f645d40.mp4",
+      "poster": "/media/mathematics-for-cs/ch02-well-ordering--sec-template-for-wop-proofs-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch02-well-ordering--sec-template-for-wop-proofs.ar.vtt",
+      "duration": "1:32",
+      "bytes": 2470041,
+      "sha256": "130a4b6abdff9e4ec961dfa7120527f2642865215cbf64c950b7778b9a042836",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch03-logical-formulas/sec-equivalence-and-validity/": {
+      "label": "الفيديو الثالث · التكافؤ والصلاحية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-equivalence-and-validity-37c03dd3.mp4",
+      "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-equivalence-and-validity-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-equivalence-and-validity.ar.vtt",
+      "duration": "1:38",
+      "bytes": 2437707,
+      "sha256": "bbe6928a476d2b8cc22f640da6d07b81c3ec6c39d4ed8a8c8c99de29ef0a9a58",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch04-math-data-types/sec-binary-relations/": {
+      "label": "الفيديو الرابع · العلاقات الثنائية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-binary-relations-795c45ac.mp4",
+      "poster": "/media/mathematics-for-cs/ch04-math-data-types--sec-binary-relations-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch04-math-data-types--sec-binary-relations.ar.vtt",
+      "duration": "1:34",
+      "bytes": 2393646,
+      "sha256": "56719e0140ed6da83c809bdaa61a9df26ee882caf2b999266b48ed4de7b1e18e",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-making-change/": {
+      "label": "الفصل الخامس · الجزء الثاني · صرف النقود",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-making-change-b6889714.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-making-change-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-making-change.ar.vtt",
+      "duration": "1:34",
+      "bytes": 2244795,
+      "sha256": "dde14a6773b94dd580e2fae8d6a61e975d67512b9ead37e648e69cf0e861d81e",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-a-template-for-induction-proofs/": {
+      "label": "الفصل الخامس · الجزء الأول · قالب براهين الاستقراء",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-a-template-for-induction-proofs-26b415ff.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-a-template-for-induction-proofs-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-a-template-for-induction-proofs.ar.vtt",
+      "duration": "1:36",
+      "bytes": 2315763,
+      "sha256": "916b9d2ffeb2c1310147cb2d01820a4b47f3b895f758916696cd88e56a1039d5",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch06-state-machines/sec-statement-of-the-invariant-principle/": {
+      "label": "الفصل السادس · الجزء الأول · صياغة مبدأ الثبات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch06-state-machines--sec-statement-of-the-invariant-principle-ee8879e5.mp4",
+      "poster": "/media/mathematics-for-cs/ch06-state-machines--sec-statement-of-the-invariant-principle-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch06-state-machines--sec-statement-of-the-invariant-principle.ar.vtt",
+      "duration": "1:36",
+      "bytes": 2269848,
+      "sha256": "a929cdaa36c264fbb703f7e28576b1d371a8f4b899e173c5c254a632fc8d9da1",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-structural-induction/": {
+      "label": "الفصل السابع · الجزء الأول · الاستقراء البنيوي",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-structural-induction-8e440ebe.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-structural-induction-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-structural-induction.ar.vtt",
+      "duration": "1:32",
+      "bytes": 2245982,
+      "sha256": "78530ad6e4826d69cadfcd9d279a1fd968745742650e70050599bc5fca923b62",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-binary-trees/": {
+      "label": "الفصل السابع · الجزء الثالث · الأشجار الثنائية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-binary-trees-84456cd3.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-binary-trees-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-binary-trees.ar.vtt",
+      "duration": "1:33",
+      "bytes": 2346942,
+      "sha256": "ac72a9289ed43b8236bdce9e8c51d2a40203937c5226d915bfaca0217d6c512c",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-evaluation-and-substitution/": {
+      "label": "الفصل السابع · الجزء الثاني · التقييم والتعويض في التعبيرات الحسابية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-evaluation-and-substitution-2870a043.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-evaluation-and-substitution-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-evaluation-and-substitution.ar.vtt",
+      "duration": "1:38",
+      "bytes": 2449414,
+      "sha256": "b7b54346522bb0cfe0e6729536bbd618b5742ce23ea8d663af5e4820ebe4909c",
       "added": "2026-12-14"
     }
   }
