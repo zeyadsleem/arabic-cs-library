@@ -4035,6 +4035,56 @@
       "bytes": 689287,
       "sha256": "5b9d579be1395a4175be2f42af6bd5d00b7bfbbe3eecea60cb78e29c04cf8a39",
       "added": "2026-12-14"
+    },
+    "/book/kinney/ai-development/claude-code-compaction/": {
+      "label": "الفيديو الحادي والعشرون · الضغط",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--ai-development--claude-code-compaction.mp4",
+      "poster": "/media/kinney/ai-development--claude-code-compaction-poster.jpg",
+      "captions": "/media/kinney/ai-development--claude-code-compaction.ar.vtt",
+      "duration": "2:38",
+      "bytes": 3842357,
+      "sha256": "cc4b8f34ef2be41ced5ad92d4302337f673fef819299c753d2c58934f9d025b3",
+      "added": "2026-12-14"
+    },
+    "/book/kinney/ai-development/claude-code-plan-mode/": {
+      "label": "الفيديو الثاني والعشرون · وضع الخطة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--ai-development--claude-code-plan-mode.mp4",
+      "poster": "/media/kinney/ai-development--claude-code-plan-mode-poster.jpg",
+      "captions": "/media/kinney/ai-development--claude-code-plan-mode.ar.vtt",
+      "duration": "2:42",
+      "bytes": 4034652,
+      "sha256": "4940f918a8b5264f78d7c4633b6ac4b704964ce931258207189e6933e920877a",
+      "added": "2026-12-14"
+    },
+    "/book/kinney/ai-development/claude-code-thinking/": {
+      "label": "الفيديو الثالث والعشرون · تشجيع التفكير",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--ai-development--claude-code-thinking.mp4",
+      "poster": "/media/kinney/ai-development--claude-code-thinking-poster.jpg",
+      "captions": "/media/kinney/ai-development--claude-code-thinking.ar.vtt",
+      "duration": "2:37",
+      "bytes": 3878151,
+      "sha256": "7263104b8427dd6c56bdcbd427682809565fec0e2e695d2f4b5f848a9c4e2b11",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch08-infinite-sets/sec-logic-of-sets/": {
+      "label": "الفصل الثامن · الجزء الثالث · منطق المجموعات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-logic-of-sets.mp4",
+      "poster": "/media/mathematics-for-cs/ch08-infinite-sets--sec-logic-of-sets-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch08-infinite-sets--sec-logic-of-sets.ar.vtt",
+      "duration": "3:14",
+      "bytes": 5329659,
+      "sha256": "c93296f0eb6aa86e506f15cba4518f7950db64988e0a615ca3c667c68865b3f2",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-what-has-sat-got-to-do-with-it/": {
+      "label": "الفصل التاسع · الجزء الخامس · ما علاقة SAT بهذا؟",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch09-number-theory--sec-what-has-sat-got-to-do-with-it.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-what-has-sat-got-to-do-with-it-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-what-has-sat-got-to-do-with-it.ar.vtt",
+      "duration": "3:08",
+      "bytes": 4897511,
+      "sha256": "e6bd0338e01a1553e1212775c34882f4aba6b25e041ce925b6165fd43c97bd73",
+      "added": "2026-12-14"
     }
   }
 }
