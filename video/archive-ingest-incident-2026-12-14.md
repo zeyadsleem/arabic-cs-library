@@ -10,6 +10,7 @@ Scope: `arabic-cs-library-videos` and the test item `arabic-cs-library-videos-2`
 - A second item, `arabic-cs-library-videos-2`, was created under the same account. The same 26-byte probe uploaded there with HTTP 200 in 1.72 seconds. At +2 seconds metadata omitted it and the public GET returned 404; at +22 seconds metadata still omitted it and the public GET returned 403 HTML; at +63 seconds metadata still omitted it, while the public GET returned HTTP 200 and all 26 bytes, with SHA-256 `a5e53fee98b2d6278a90f2381bb1ea98fec83d9286f082d6887abdb1805c8b5f`.
 - The second-item test proves that a successful public fetch can precede the metadata file listing. It does not establish that the first item's issue is a hard cap: the primary item remained unverified at the time of comparison, and both items have short observations only. Do not call an upload landed until the public GET returns 200 with the exact expected byte count and checksum, with the corresponding Range check when required.
 - One previously tested staged file, `use-the-index-luke--sql-where-clause-functions.mp4`, eventually appeared in primary-item metadata at 3,099,443 bytes and its public GET returned HTTP 200 with 3,099,443 bytes and the expected SHA-256. This is direct evidence that an accepted write can become visible after a delay. The throwaway probe on the second item provides another delayed-public-fetch example.
+- Replacement behavior was confirmed separately on `mit-6100l--lecture-01--index.mp4`: the pipeline reported uploading the 6:01 build at 12:15 EET, replacing the prior 4:08 build. Archive.org took about seven minutes to complete the replacement, and the public URL served an error page during that transition. The current name now serves the 6:01 file (8,681,939 bytes); the 4:08 copy was not recovered. This is evidence that a successful write to an existing key can replace its served bytes after a delayed, temporarily failing transition, not evidence that the old bytes remain recoverable.
 
 ## Limits and structure
 
@@ -22,11 +23,12 @@ No evidence from these tests supports “a metadata rewrite is required before v
 ## Process rule
 
 1. Before writing, read the exact destination item's metadata and confirm the key is absent or is an explicitly authorized replacement.
-2. Upload one file only.
-3. Do not infer success from the PUT response, a queued task, or metadata alone.
-4. Fetch the exact public URL back. Require HTTP 200 and exact byte count; compare SHA-256 to the local file. When applicable, also require a Range request to return HTTP 206 with the correct byte count.
-5. If the fetch-back fails, report “not landed” with the response, and do not retry blindly. For a 503 `total_tasks_queued exceeds global_limit`, respect a long cooldown.
-6. If GET succeeds while metadata is still absent, preserve that as distinct state: public bytes may be serving ahead of the catalog listing. Recheck metadata later without re-uploading the same key.
+2. A replacement must target only the exact filename already used by the existing row. Never change the filename or create a second/new target as part of a replacement. Do a replacement only when the archive owner has explicitly asked for it.
+3. Upload one file only.
+4. Do not infer success from the PUT response, a queued task, or metadata alone. Replacements may take about seven minutes to finish, and the public URL may return an error page during that transition; do not treat that interim response as proof the old or new bytes are final.
+5. Fetch the exact public URL back. Require HTTP 200 and exact byte count; compare SHA-256 to the local file. When applicable, also require a Range request to return HTTP 206 with the correct byte count.
+6. If the fetch-back fails, report “not landed” with the response, and do not retry blindly. For a 503 `total_tasks_queued exceeds global_limit`, respect a long cooldown.
+7. If GET succeeds while metadata is still absent, preserve that as distinct state: public bytes may be serving ahead of the catalog listing. Recheck metadata later without re-uploading the same key.
 
 ## Sources
 
