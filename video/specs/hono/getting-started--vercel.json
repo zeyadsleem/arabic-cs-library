@@ -1,0 +1,68 @@
+{
+  "id": "hono/getting-started--vercel",
+  "book": "hono",
+  "title": "Vercel",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Vercel (فصلًا فصلًا · Vercel)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 10.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "بلا إعداد",
+      "kicker_en": "Zero configuration",
+      "title": "جاهزة للنشر",
+      "title_en": "Ready to deploy",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "سحابة للمطورين والبنية التحتية",
+        "هونو تُنشر على Vercel بلا إعداد",
+        "والقالب جاهز في أمر الإنشاء"
+      ],
+      "id": "hono-hver-p01",
+      "reveal_at": 13.3,
+      "narration": "Vercel سحابة تقدّم أدوات وبنية تحتية لبناء تطبيقات أسرع، وهونو تُنشر عليها بلا إعداد. النشر على Vercel لا يحتاج إعدادًا، والقالب جاهز في أمر إنشاء المشروع.",
+      "duration": 16.7
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "Next.js",
+      "title_en": "Next.js",
+      "latin_title_only": true,
+      "title_px": 96,
+      "byline": "الصفحة التالية · Next.js",
+      "url": "/book/hono/getting-started/nextjs/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) — الترجمة العربية",
+      "id": "hono-hver-p02",
+      "reveal_at": "auto",
+      "narration": "تبدأ المشروع بأمر إنشاء هونو، وتختار قالب vercel، ثم تثبّت الحزم. وفي الصفحة التالية ننتقل إلى استخدام هونو مع Next.js.",
+      "duration": 13.533
+    }
+  ],
+  "provenance": {
+    "page": "content/hono/getting-started--vercel.md",
+    "narration_source": "Taken from the delivered .vtt (static/media/hono/getting-started--vercel.ar.vtt): each scene's narration is the cues that fall inside that scene",
+    "durations_source": "measured from the delivered mp4 in archive.org item arabic-cs-library-videos-2 (hono--getting-started--vercel.mp4, 716478 bytes, 30.233 s): scene boundaries read off the file's own cuts",
+    "observed_card_text": "Two cards, no title card and no takeaway. The running head prints 'Chapter by chapter · Vercel (فصلًا فصلًا · Vercel)' on the left and 'Hono Documentation (التوثيق الكامل)' on the right. p01 prints the kicker 'Zero configuration (بلا إعداد)', the English line 'Ready to deploy' at the left margin of the text column, the title 'جاهزة للنشر' and three lines: سحابة للمطورين والبنية التحتية · هونو تُنشر على Vercel بلا إعداد · والقالب جاهز في أمر الإنشاء. p02 closes on 'Next (التالي)' with the Latin title 'Next.js' alone in the headline slot (latin_title_only), the byline 'الصفحة التالية · Next.js', the url /book/hono/getting-started/nextjs/ and the note 'Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) — الترجمة العربية'.",
+    "card_means": {
+      "p01_section": 1.05,
+      "p02_closing": 1.22
+    }
+  },
+  "version": 1
+}
