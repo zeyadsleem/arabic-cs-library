@@ -54,7 +54,7 @@ def live_cards():
             if s.get('template') != 'closing':
                 continue
             note = s.get('note') or '(no note — card prints no attribution)'
-            cards[(d.get('book'), s.get('id'))] = note
+            cards.setdefault((d.get('book'), s.get('id')), []).append(note)
     return cards
 
 
@@ -68,7 +68,8 @@ def main():
             order.append((r['book'], r['card_id']))
 
     live = live_cards()
-    rows, counts = [], {'APPLIED': 0, 'PENDING': 0, 'CHANGED': 0, 'ADDED': 0, 'REMOVED': 0}
+    rows, counts = [], {'APPLIED': 0, 'PENDING': 0, 'CHANGED': 0, 'ADDED': 0, 'REMOVED': 0, 'DUPLICATE': 0}
+    dup_ids = {k for k, v in live.items() if len(v) > 1}
 
     for key in order:
         r = delivered[key]
@@ -76,7 +77,12 @@ def main():
             counts['REMOVED'] += 1
             rows.append([key[0], key[1], 'REMOVED', r['current_line'], '', r['corrected_line'], r['evidence_url']])
             continue
-        cur = live[key]
+        if key in dup_ids:
+            counts['DUPLICATE'] += 1
+            rows.append([key[0], key[1], 'DUPLICATE-ID', r['current_line'],
+                         ' | '.join(live[key]), r['corrected_line'], r['evidence_url']])
+            continue
+        cur = live[key][0]
         if cur == r['corrected_line']:
             counts['APPLIED'] += 1
         elif cur == r['current_line']:
@@ -91,7 +97,7 @@ def main():
         # a new closing card in one of the 14 books is drift; other books are out of scope
         if key[0] in {b for b, _ in order}:
             counts['ADDED'] += 1
-            rows.append([key[0], key[1], 'ADDED', '', cur, '(no ruled line — needs a row)', ''])
+            rows.append([key[0], key[1], 'ADDED', '', ' | '.join(cur), '(no ruled line — needs a row)', ''])
 
     with open(OUT, 'w', newline='', encoding='utf-8') as fh:
         w = csv.writer(fh, delimiter='\t', quoting=csv.QUOTE_MINIMAL, lineterminator='\n')
@@ -102,7 +108,7 @@ def main():
     drift = counts['CHANGED'] + counts['ADDED'] + counts['REMOVED']
     print(f'head {head} | applied {counts["APPLIED"]} pending {counts["PENDING"]} '
           f'changed {counts["CHANGED"]} added {counts["ADDED"]} removed {counts["REMOVED"]} '
-          f'| {"DRIFT" if drift else "no drift"}')
+          f'duplicate-id {counts["DUPLICATE"]} | {"DRIFT" if drift else "no drift"}')
     if drift:
         print(f'see {OUT}')
     return 1 if drift else 0
