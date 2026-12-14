@@ -91,6 +91,7 @@ def main():
 
     ok = mismatch = missing = unknown = 0
     bad = []
+    not_served = []
     for src, pages in sorted(srcs.items()):
         status, length = results[src]
         row = rows[pages[0]] or {}
@@ -103,11 +104,16 @@ def main():
                 bad.append((pages[0], want, length, row.get("sha256")))
         elif status in ("404", "403", "410"):
             missing += 1
-            bad.append((pages[0], want, "HTTP %s" % status, row.get("sha256")))
+            not_served.append((pages[0], want, status))
         else:
             unknown += 1
             bad.append((pages[0], want, "%s %s" % (status, length), row.get("sha256")))
 
+    if not_served:
+        print("rows whose src is not served (a row pointing at a file that is not there):")
+        for page, want, status in not_served:
+            print("  %-62s %12s  HTTP %s" % (page, want, status))
+        print()
     if bad:
         print("rows disagreeing with what the archive serves:")
         print("  %-62s %12s %12s %s" % ("page", "row bytes", "served", "row sha256"))
