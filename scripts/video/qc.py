@@ -1746,16 +1746,25 @@ def card_note(book, note, licences):
     credit = (note or "").strip()
     row = (licences or {}).get(book) or {}
     marker = (row.get("marker_required") or "").strip()
-    granted = bool(marker) and marker.lower() not in ("none stated", "unverified")
-    # A note that already carries the table's own marker passes through untouched.
-    # The spec-side pass now writes marker_required into the closing notes, so
-    # appending it again would print it twice on every one of those cards.
-    if granted and marker in credit:
+    licence_id = (row.get("licence_id") or "").strip()
+    granted = (bool(marker) and marker.lower() not in ("none stated", "unverified")
+               and licence_id.lower() != "none stated")
+    # A note that already names the licence passes through untouched. The test is the
+    # licence id appearing anywhere in the credit, not the exact bracketed marker: a
+    # credit can carry its licence inside a longer bracket, as Crafting Interpreters
+    # does with "(CC BY-NC-ND 4.0 for the text / MIT for the code)", and matching only
+    # the bracketed form appended the same licence a second time. Appending is for a
+    # credit that names no licence at all. (main, 14 Dec 23:12)
+    named = bool(licence_id) and licence_id.casefold() in credit.casefold()
+    if granted and (marker in credit or named):
         return isolate_latin_urls(credit)
     credit = _strip_licence_parens(credit)
     if not granted:
         return isolate_latin_urls(credit)
-    return isolate_latin_urls(f"{credit} {marker}")
+    # The marker is a Latin run inside a right-to-left line, so it takes the same
+    # left-to-right isolate as a URL; without it the bracket opens the line instead
+    # of closing the credit it belongs to.
+    return isolate_latin_urls(f"{credit} \u2066{marker}\u2069")
 
 
 def gate_licence_line(spec, licences):

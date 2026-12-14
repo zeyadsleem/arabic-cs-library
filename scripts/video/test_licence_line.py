@@ -36,11 +36,11 @@ class CardNote(unittest.TestCase):
 
     def test_a_marker_row_prints_the_table_marker_not_the_specs(self):
         self.assertEqual(qc.card_note("cc", "A Book — Someone (MIT)", self.licences),
-                         "A Book — Someone (CC BY-NC-ND 4.0)")
+                         "A Book — Someone \u2066(CC BY-NC-ND 4.0)\u2069")
 
     def test_a_marker_row_adds_the_marker_when_the_spec_has_none(self):
         self.assertEqual(qc.card_note("cc", "A Book — Someone", self.licences),
-                         "A Book — Someone (CC BY-NC-ND 4.0)")
+                         "A Book — Someone \u2066(CC BY-NC-ND 4.0)\u2069")
 
     def test_a_note_that_already_carries_the_marker_is_not_doubled(self):
         self.assertEqual(qc.card_note("cc", "A Book — Someone (CC BY-NC-ND 4.0)", self.licences),
@@ -52,7 +52,7 @@ class CardNote(unittest.TestCase):
 
     def test_a_licence_bracket_that_is_not_the_tables_is_replaced(self):
         self.assertEqual(qc.card_note("cc", "A Book — Someone (CC BY)", self.licences),
-                         "A Book — Someone (CC BY-NC-ND 4.0)")
+                         "A Book — Someone \u2066(CC BY-NC-ND 4.0)\u2069")
 
     def test_a_book_missing_from_the_table_keeps_only_its_credit(self):
         self.assertEqual(qc.card_note("absent", "A Book — Someone (CC BY)", self.licences),
