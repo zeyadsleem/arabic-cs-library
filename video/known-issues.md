@@ -345,3 +345,21 @@ stemmer failing on a broken plural rather than a genuinely foreign word. Do not 
 good card to satisfy the stemmer, and do not wave a real defect through as stemming noise.
 The singular-against-plural comparison between the Arabic and English headline is a human
 read; there is no lexicon here and there should not be one.
+
+## The spec committed is the spec the build used
+
+A spec in `video/specs` that no build was made from is a claim, not a record. Two of them
+were stale enough to matter tonight: pgexercises/date--index.json and
+sql-mystery/walkthrough.json both carried bylines and eyebrows the delivered cards do not
+print, and the pgexercises copy was missing all four card fixes of the render it sat next
+to. Every lint finding those two produced was a phantom, and the count of them was quoted
+to main as if it were live.
+
+So the rule, for builders and for the captain: the spec a builder hands the pipeline is
+the spec that gets committed, and the captain commits the delivered file rather than a
+hand-edited repo copy. The commit message carries the mp4 sha and duration so the spec can
+be traced to the build it produced. A repo spec with no matching delivered build is
+unverified, and a lint finding that comes only from an unverified spec is not a finding.
+
+This does not apply where no build exists: a book whose specs are being authored has no
+delivered video to compare against, and there the spec is the source of truth.
