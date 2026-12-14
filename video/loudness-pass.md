@@ -126,3 +126,11 @@ If step 1 or 2 fails on any file, the pass stops there and that file is reported
 rather than fixed. A picture that changes is out of scope for a loudness pass, and
 finding out why it changed is a separate job.
 
+
+## The acceptance band, restated 2026-12-14
+
+Target is -16.0 LUFS with a band of plus or minus 0.2, which is tighter than the audio
+gate's own plus or minus 1.5. A build outside the band is accepted only when the -2.0 dBTP
+true peak ceiling is what stopped it, and then both numbers are reported with it. A build
+that lands outside the band with headroom left is a real reject and is reported as one
+rather than waved through on the gate's wider allowance.

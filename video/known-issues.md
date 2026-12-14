@@ -363,3 +363,18 @@ unverified, and a lint finding that comes only from an unverified spec is not a 
 
 This does not apply where no build exists: a book whose specs are being authored has no
 delivered video to compare against, and there the spec is the source of truth.
+
+## A closing card's byline names the destination, never the page the clip lives on
+
+A closing card sends the reader forward, so its byline and its title name the page it points
+at. That means neither can tell you where the clip belongs. Two ostep rows went to the wrong
+pages tonight for exactly this reason: the chapter-18 clip's closing headline had been fixed
+to ترجمات أسرع, which is chapter 19's own word for the page it points at, and the clip was
+routed to chapter 19's page. The chapter-24 clip's closing card named chapter 25's subject
+and it was routed to chapter 25's page.
+
+The hosting page comes from two places and from nowhere else: the spec's provenance path,
+content/<book>/<page>--index.md, and the clip's own head card, whose running head names the
+chapter the clip is about. Checking the byline against the live destination title proves the
+destination is right; it says nothing about the routing, and it is the check that passes
+while the routing is wrong. Read the provenance path before a row is keyed, not after.
