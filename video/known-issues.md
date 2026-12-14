@@ -224,6 +224,27 @@ marker. Sixteen of them printed "(CC BY)" and overstated a licence the authors
 disclaim. A book's own front matter, with the URL it was read from, is the
 reference; a survey of every book is being assembled and replaces the manifest.
 
+## A new closing card names the destination's subject, not only its position
+
+Some books write a closing byline as a position and nothing else: mooc's
+"الجزء 1 · القسم الثاني · برمجة بايثون 2026", aosabook's "المجلد الأول · الفصل الثاني",
+go-tasker's "الجزء الأول · الدرس الثاني", frontend-architecture's
+"الأساسيات · الدرس الثالث من ٣٨", go-faq's "الصفحة نفسها · ثمانون سؤالًا آخر". A reader
+knows where they are going and not what is there. It is a house style in those books
+rather than an error, and the existing cards stay as they are: re-rendering
+twenty-odd videos to change a byline is not worth it.
+
+Every card built from here names the destination's subject as well as its place.
+A card that names only a part and a section reads as a table of contents entry, and
+the reader has to open the page to find out what it is about.
+
+`check_spec.py` reports the class as a LEAD rather than a problem, because the same
+gate cannot tell a byline that names the chapter instead of the chapter's landing
+page from one that names nothing. go-tour's "الوحدة الرابعة · البنى والشرائح والخرائط"
+for a page titled المؤشرات is correct: the card names the chapter, the page is that
+chapter's first topic. Judging that as a defect would be blaming the card for the
+gate reading the wrong name.
+
 ## A closing card's title line is a signpost, not a copy of the page title
 
 A shorter or plainer name than the page's own title is fine, and re-rendering

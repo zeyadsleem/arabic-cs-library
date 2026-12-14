@@ -501,6 +501,7 @@ def main(argv=None):
     problems, checked = {}, 0
     narration_leads = {}
     label_leads = {}
+    byline_leads = {}
     index = load_sections()
     titles = PageTitles()
     references = ClosingReferences(titles, PageLabels())
@@ -565,7 +566,15 @@ def main(argv=None):
             # The page's own title is the authority for every string on the card, the
             # byline included. A byline that matches the page and not the label is the
             # label's problem, and gate_label_disagrees reports it against the label.
-            found += qc.gate_closing_byline(spec, PageTitleArabic(titles))
+            #
+            # A lead, never a failure. A closing card may name the chapter it hands
+            # forward to rather than that chapter's landing page, which is what
+            # go-tour's cards do ("الوحدة الرابعة · البنى والشرائح والخرائط" for a page
+            # titled المؤشرات), and several books write a position and no topic at all.
+            # Both read correctly; neither is worth re-rendering a video over. The class
+            # is logged in video/known-issues.md, and the rule for new cards is that a
+            # closing card names the destination's subject, not only its place.
+            byline_leads[path] = qc.gate_closing_byline(spec, PageTitleArabic(titles))
         if getattr(args, "bylines_exact", False):
             found += qc.gate_closing_byline_exact(spec, PageTitleArabic(titles))
             found += qc.gate_closing_heading(spec, PageTitleArabic(titles))
@@ -634,6 +643,8 @@ def main(argv=None):
         for note in class_b:
             lead_notes.append(f"CLASS B {os.path.basename(path)}: {note}")
         for note in narration_leads.get(path, []):
+            lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")
+        for note in byline_leads.get(path, []):
             lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")
         for note in label_leads.get(path, []):
             lead_notes.append(f"LEAD {os.path.basename(path)}: {note}")
