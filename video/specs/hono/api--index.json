@@ -1,0 +1,90 @@
+{
+  "id": "hono/api--index",
+  "book": "hono",
+  "title": "API",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · API",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.287
+  },
+  "provenance": {
+    "page": "content-src/hono/api--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-api-index-p01",
+      "eyebrow": "",
+      "eyebrow_en": "",
+      "title": "API",
+      "title_en": "",
+      "title_px": 118,
+      "byline": "واجهة هونو كما يعرضها هذا القسم",
+      "reveal_at": "auto",
+      "narration": "يصف التوثيق واجهة هونو بأنها بسيطة، وأنها مؤلفة من كائنات موسّعة من معايير الويب."
+    },
+    {
+      "template": "section",
+      "id": "hono-api-index-p02",
+      "kicker": "لماذا هي بسيطة",
+      "kicker_en": "Why it is simple",
+      "title": "معايير الويب",
+      "title_en": "Extended Web Standard objects",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "الواجهة بسيطة",
+        "مؤلفة من كائنات موسّعة من معايير الويب",
+        "تُفهم بسرعة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الواجهة بسيطة لأنها مؤلفة من كائنات موسّعة من معايير الويب، ولهذا السبب تُفهم بسرعة."
+    },
+    {
+      "template": "section",
+      "id": "hono-api-index-p03",
+      "kicker": "ما يعرضه القسم",
+      "kicker_en": "What this section covers",
+      "title": "أربعة موضوعات",
+      "title_en": "Four topics",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "كائن هونو",
+        "التوجيه",
+        "كائن السياق Context",
+        "البرمجية الوسيطة"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويعرض هذا القسم أربعة موضوعات: كائن هونو، والتوجيه، وكائن السياق، والبرمجية الوسيطة."
+    },
+    {
+      "template": "closing",
+      "id": "hono-api-index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "كائن التطبيق App",
+      "title_en": "The app object",
+      "title_px": 96,
+      "byline": "الفيديو السابع · كائن التطبيق App",
+      "url": "/book/hono/api/hono/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية نبدأ بالموضوع الأول: كائن التطبيق نفسه."
+    }
+  ]
+}

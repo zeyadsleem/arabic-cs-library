@@ -1,0 +1,87 @@
+{
+  "id": "hono/guides--helpers",
+  "book": "hono",
+  "title": "Helpers (المساعدات)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Helpers (فصلًا فصلًا · المساعدات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/hono/guides--helpers.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-helpers-guide-p01",
+      "eyebrow": "الدلائل",
+      "eyebrow_en": "Guides",
+      "title": "المساعدات",
+      "title_en": "Helpers",
+      "title_px": 110,
+      "byline": "دوال تساعدك في بناء التطبيق",
+      "reveal_at": "auto",
+      "narration": "في هذا الدليل نتعرف على المساعدات: دوال تساعدك في تطوير تطبيقك، وتختلف عن الوسيط."
+    },
+    {
+      "template": "section",
+      "id": "hono-helpers-guide-p02",
+      "kicker": "ليست معالجات",
+      "kicker_en": "Not handlers",
+      "title": "دوال جاهزة",
+      "title_en": "Useful functions",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "تساعد في تطوير التطبيق",
+        "لا تعمل كمعالجات كما تفعل الوسيط",
+        "بل تقدّم دوالًا جاهزة"
+      ],
+      "reveal_at": "auto",
+      "narration": "المساعدات لا تعمل كمعالجات كما تفعل الوسيط، بل تقدّم دوالًا جاهزة تفيد في التطوير."
+    },
+    {
+      "template": "section",
+      "id": "hono-helpers-guide-p03",
+      "kicker": "أمثلة",
+      "kicker_en": "Examples",
+      "title": "الكوكي وغيرها",
+      "title_en": "Cookie and others",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "مثال: getCookie و setCookie",
+        "ومساعدات أخرى مثل JWT و SSG و Streaming"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومن أمثلتها قراءة الكوكي وكتابتها، ومنها أيضًا JWT وSSG وStreaming وغيرها."
+    },
+    {
+      "template": "closing",
+      "id": "hono-helpers-guide-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "JSX",
+      "title_en": "JSX",
+      "title_px": 96,
+      "byline": "الصفحة التالية · JSX",
+      "url": "/book/hono/guides/jsx/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى JSX."
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "hono/concepts--middleware",
+  "book": "hono",
+  "title": "Middleware (الوسيط)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Middleware (فصلًا فصلًا · الوسيط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/hono/concepts--middleware.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-mw-p01",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "الوسيط",
+      "title_en": "Middleware",
+      "title_px": 110,
+      "byline": "ما يعمل قبل المعالج وبعده",
+      "reveal_at": "auto",
+      "narration": "في هذا القسم نتعرف على الوسيط: ما يحدث قبل المعالج وبعده، وكيف يُبنى كما في البصلة."
+    },
+    {
+      "template": "section",
+      "id": "hono-mw-p02",
+      "kicker": "المعالج",
+      "kicker_en": "The handler",
+      "title": "ما يُعيد Response",
+      "title_en": "What returns a Response",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "البدائي الذي يُعيد Response يُسمّى Handler",
+        "الوسيط يُنفَّذ قبل المعالج وبعده",
+        "ويتعامل مع الطلب والاستجابة"
+      ],
+      "reveal_at": "auto",
+      "narration": "البدائي الذي يُعيد Response يُسمّى المعالج، والوسيط يُنفَّذ قبله وبعده، ويتعامل مع الطلب والاستجابة."
+    },
+    {
+      "template": "section",
+      "id": "hono-mw-p03",
+      "kicker": "بنية البصلة",
+      "kicker_en": "The onion",
+      "title": "طبقات تحيط بالمعالج",
+      "title_en": "Layers around the handler",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "بنية تشبه البصلة",
+        "مثال: إضافة ترويسة زمن الاستجابة",
+        "وسيطك الخاص أو المدمج أو وسيط طرف ثالث"
+      ],
+      "reveal_at": "auto",
+      "narration": "البنية تشبه البصلة، ويمكن كتابة وسيطك الخاص، أو استخدام الوسيط المدمج، أو وسيط من طرف ثالث."
+    },
+    {
+      "template": "closing",
+      "id": "hono-mw-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تجربة المطور",
+      "title_en": "Developer Experience",
+      "title_px": 96,
+      "byline": "الصفحة التالية · تجربة المطور",
+      "url": "/book/hono/concepts/developer-experience/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى تجربة المطور."
+    }
+  ]
+}

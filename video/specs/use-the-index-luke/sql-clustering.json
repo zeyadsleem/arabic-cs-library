@@ -1,0 +1,190 @@
+{
+  "id": "use-the-index-luke/sql-clustering--index",
+  "book": "use-the-index-luke",
+  "title": "Clustering Data (تجميع البيانات)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Chapter by chapter · Clustering (فصلًا فصلًا · التجميع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.009
+  },
+  "provenance": {
+    "page": "content-src/use-the-index-luke/sql-clustering.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "use-the-index-luke-sql-clustering-p01",
+      "eyebrow": "كلمة واحدة، معانٍ كثيرة",
+      "eyebrow_en": "One word, many things",
+      "title": "تجميع البيانات",
+      "title_en": "Clustering Data",
+      "title_px": 76,
+      "byline": "القوة الثانية للفهرسة",
+      "lede": "والعنقود قد يعني أشياء أخرى.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "معانٍ للعنقود"
+        },
+        {
+          "value": "2",
+          "label": "قوّتان للفهرسة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "يُستخدم مصطلح التجميع في مجالات كثيرة. وفي قواعد البيانات يعني شيئًا محدّدًا، وهو ما أسمّيه القوة الثانية للفهرسة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-clustering-p02",
+      "kicker": "الالتباس",
+      "kicker_en": "The confusion",
+      "title": "عنقود نجوم، وعنقود حواسيب",
+      "title_en": "Stars, and computers",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عنقود النجوم: نجوم تظهر معًا",
+        "عنقود الحواسيب: آلات تعمل معًا",
+        "وليس أي منهما عنقود بيانات"
+      ],
+      "reveal_at": "auto",
+      "narration": "العنقود في اللغة أشياء مترابطة تظهر معًا: نجوم في السماء، أو حواسيب تعمل معًا. وليس أي منهما ما يعنيه هذا الفصل."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-clustering-p03",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "بيانات تُقرأ تتابعيًا",
+      "title_en": "Read one after another",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تخزين ما يُقرأ تتابعيًا قريبًا بعضه من بعض",
+        "فتقلّ عمليات الإدخال والإخراج",
+        "وهذا هو عنقود البيانات"
+      ],
+      "reveal_at": "auto",
+      "narration": "عنقود البيانات: تخزين البيانات التي نصل إليها تتابعيًا قريبةً بعضها من بعض. وبذلك تحتاج قراءتها عمليات إدخال وإخراج أقلّ."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-clustering-p04",
+      "kicker": "في هذا الفصل",
+      "kicker_en": "In this chapter",
+      "title": "العنقود يعني البيانات",
+      "title_en": "Cluster means data",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عبارة «لنستخدم عنقودًا» ملتبسة",
+        "قد تعني حواسيب، وقد تعني بيانات",
+        "وهنا تعني البيانات دائمًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "لهذا صار المصطلح ملتبسًا: عبارة واحدة قد تعني حواسيب، وقد تعني بيانات. وفي هذا الفصل يعني العنقود عناقيد البيانات."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-clustering-p05",
+      "kicker": "أبسط عنقود",
+      "kicker_en": "The simplest cluster",
+      "title": "الصف نفسه",
+      "title_en": "The row itself",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل أعمدة الصف في كتلة واحدة",
+        "إن اتّسعت لها الكتلة",
+        "وإلا قُسّمت، كما في أنواع LOB"
+      ],
+      "reveal_at": "auto",
+      "narration": "أبسط عنقود بيانات هو الصف: تخزّن قاعدة البيانات أعمدة الصف كلها في الكتلة نفسها إن أمكن. وتُقسَّم الصفوف الطويلة على أكثر من كتلة، كما في أنواع LOB."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-clustering-p06",
+      "kicker": "اتجاه آخر",
+      "kicker_en": "Another direction",
+      "title": "مخازن الأعمدة",
+      "title_en": "Column stores",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الجداول منظَّمة عموديًا",
+        "صفوف كثيرة، وأعمدة قليلة",
+        "نمط مستودعات البيانات"
+      ],
+      "reveal_at": "auto",
+      "narration": "وقواعد البيانات الموجّهة بالأعمدة تنظّم الجداول عموديًا. وهذا مفيد حين نقرأ صفوفًا كثيرة مع أعمدة قليلة، وهو النمط الشائع في مستودعات البيانات."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-clustering-p07",
+      "kicker": "القوة الثانية",
+      "kicker_en": "The second power",
+      "title": "الفهرس يعنقد البيانات",
+      "title_en": "An index clusters",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "العقد الورقية تخزّن القيم مرتّبة",
+        "فيقترب المتشابه من المتشابه",
+        "فتبني الفهارس عناقيد من الصفوف"
+      ],
+      "reveal_at": "auto",
+      "narration": "والفهارس تعنقد البيانات: عقدها الورقية تخزّن القيم المفهرسة مرتّبة، فيقترب المتشابه من المتشابه. ولهذا أسمّي هذه القدرة القوة الثانية للفهرسة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-clustering-p08",
+      "kicker": "القوة الأولى",
+      "kicker_en": "The first power",
+      "title": "اجتياز شجرة B",
+      "title_en": "Walking the B-tree",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجتياز الشجرة يصل إلى صف واحد بسرعة",
+        "والعنقدة تجمع المتشابه",
+        "ولا تُفهم إحداهما دون الأخرى"
+      ],
+      "reveal_at": "auto",
+      "narration": "والقوة الأولى هي اجتياز شجرة B للوصول إلى صف واحد بسرعة. أما العنقدة فهي الثانية، وهي موضوع هذا الفصل."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-clustering-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مُسندات ترشيح الفهرس المستخدمة عمداً",
+      "title_en": "Index Filter Predicates Used Intentionally",
+      "title_px": 64,
+      "byline": "الصفحة التالية · مُسندات ترشيح الفهرس المستخدمة عمداً",
+      "url": "/book/use-the-index-luke/sql-clustering-index-filter-predicates/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية نبدأ بأول استخدام للعنقود: مُسندات ترشيح تُستخدم عمدًا لتقليل ما يقرأه الفهرس."
+    }
+  ]
+}

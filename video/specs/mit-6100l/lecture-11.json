@@ -1,0 +1,216 @@
+{
+  "id": "mit-6100l/lecture-11",
+  "book": "mit-6100l",
+  "title": "Cloning (المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 11 of 26 (المحاضرة 11 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "الأسماء المستعارة والاستنساخ",
+      "title_en": "Aliasing and cloning",
+      "title_px": 84,
+      "byline": "المحاضرة 11 · د. آنا بيل",
+      "lede": "اسمان لكائن واحد، ونسخة سطحية، ونسخة عميقة. الفرق يظهر عند التعديل.",
+      "stats": [
+        {
+          "value": "54",
+          "label": "شرحة في المحاضرة"
+        },
+        {
+          "value": "[ : ]",
+          "label": "قطعة كاملة تنسخ"
+        }
+      ],
+      "id": "mit-6100l-l11-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الحادية عشرة عن الأسماء المستعارة والاستنساخ: ماذا يحدث حين يشير اسمان إلى القائمة نفسها، وكيف ننسخ نسخة حقيقية.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "kicker": "النسخة بالقطعة",
+      "kicker_en": "Copying with a full slice",
+      "title": "قائمة جديدة بالعناصر نفسها",
+      "title_en": "A new list with the same elements",
+      "title_px": 80,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "القطعة الكاملة تنسخ",
+        "كل اسم يشير إلى كائن مختلف",
+        "التعديل لا يتسرّب"
+      ],
+      "code": "Loriginal = [4,5,6]\nLnew = Loriginal[:]",
+      "code_caption": "من الشريحة 2",
+      "id": "mit-6100l-l11-p02",
+      "reveal_at": 1.8,
+      "narration": "القطعة الكاملة تنسخ: Loriginal مع قوسين فارغين تبني قائمة جديدة بالعناصر نفسها. والتعديل في إحداهما لا يظهر في الأخرى، لأن كل اسم يشير إلى كائن مختلف.",
+      "duration": 17.4
+    },
+    {
+      "template": "section",
+      "kicker": "الاسم المستعار",
+      "kicker_en": "The alias",
+      "title": "اسم ثانٍ للكائن نفسه",
+      "title_en": "A second name for the same object",
+      "title_px": 80,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "def remove_dups(L1, L2):\n    L1_copy = L1\n    for e in L1_copy:\n        if e in L2:\n            L1.remove(e)\n\nLa = [10, 20, 30, 40]\nLb = [10, 20, 50, 60]\nremove_dups(La, Lb)\nprint(La)",
+      "code_caption": "من الشريحة 29",
+      "id": "mit-6100l-l11-p03",
+      "reveal_at": 4.7,
+      "narration": "أما L1_copy يساوي L1 فلا ينسخ شيئًا: يجعل الاسمين يشيران إلى القائمة نفسها. وهذا هو الاسم المستعار. والحلقة هنا تمرّ على قائمة تتغيّر تحتها، فتقفز عن عناصر.",
+      "duration": 16.8
+    },
+    {
+      "template": "section",
+      "kicker": "الحذف داخل الحلقة",
+      "kicker_en": "Removing while iterating",
+      "title": "لماذا نقفز عن عنصر",
+      "title_en": "Why an element gets skipped",
+      "title_px": 80,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "def remove_all(L, e):\n    \"\"\"\n    L is a list\n    Mutates L to remove all elements in L that are equal to e\n    Returns None.\n    \"\"\"\n    for elem in L:\n        if elem == e:\n            L.remove(e)\n\nL = [1,2,2,2]\nremove_all(L, 2)",
+      "code_caption": "من الشريحة 6",
+      "id": "mit-6100l-l11-p04",
+      "reveal_at": 3.2,
+      "narration": "ولهذا نكتب الحذف بحلقة while: ما دام العنصر موجودًا فأزله. والحلقة for على قائمة نحذف منها تقفز، لأن الحذف يزحزح ما بعد العنصر إلى موضعه.",
+      "duration": 15.3
+    },
+    {
+      "template": "section",
+      "kicker": "نسخة سطحية",
+      "kicker_en": "A shallow copy",
+      "title": "السطح يُنسخ والداخل يُشارك",
+      "title_en": "The surface copies, the inside is shared",
+      "title_px": 80,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "copy.copy تنسخ السطح",
+        "البنى الفرعية تبقى مشتركة"
+      ],
+      "code": "old_list = [[1,2],[3,4],[5,6]]\nnew_list = copy.copy(old_list)\nprint(\"New list:\", new_list)  # New list: [[1,2],[3,4],[5,6]]\nprint(\"Old list:\", old_list)  # Old list: [[1,2],[3,4],[5,6]]",
+      "code_caption": "من الشريحة 33",
+      "id": "mit-6100l-l11-p05",
+      "reveal_at": 3.7,
+      "narration": "وللقوائم المتداخلة نسخٌ درجات: copy.copy تنسخ السطح فقط، فتبقى البنى الفرعية مشتركة. أضف عنصرًا جديدًا فلا يظهر في النسخة، لكن عدّل داخل بنية فرعية فيظهر في الاثنين.",
+      "duration": 17.0
+    },
+    {
+      "template": "section",
+      "kicker": "تعديل الداخل",
+      "kicker_en": "Changing the inside",
+      "title": "التسرّب من البنية الفرعية",
+      "title_en": "The leak through a substructure",
+      "title_px": 80,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "old_list = [[1,2],[3,4],[5,6]]\nnew_list = copy.copy(old_list)\nold_list.append([7,8])\nold_list[1][1] = 9\n\nprint(\"New list:\", new_list)  # New list: [[1,2],[3,9],[5,6]]\nprint(\"Old list:\", old_list)  # Old list: [[1,2],[3,9],[5,6],[7,8]]",
+      "code_caption": "من الشريحة 37",
+      "id": "mit-6100l-l11-p06",
+      "reveal_at": 3.7,
+      "narration": "وفي هذا المثال: بعد النسخة السطحية، تعديل القائمة القديمة في الموضع واحد وواحد يظهر في الجديدة أيضًا، لأن الصف الداخلي كائن واحد يشير إليه الاسم في القائمتين.",
+      "duration": 15.3
+    },
+    {
+      "template": "section",
+      "kicker": "نسخة عميقة",
+      "kicker_en": "A deep copy",
+      "title": "كل مستوى يُنسخ",
+      "title_en": "Every level is copied",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "old_list = [[1,2],[3,4],[5,6]]\n\nnew_list = copy.deepcopy(old_list)\nold_list.append([7,8])\nold_list[1][1] = 9\n\nprint(\"New list:\", new_list)  # New list: [[1,2],[3,4],[5,6]]\nprint(\"Old list:\", old_list)  # Old list: [[1,2],[3,9],[5,6],[7,8]]",
+      "code_caption": "من الشريحة 39",
+      "id": "mit-6100l-l11-p07",
+      "reveal_at": 4.0,
+      "narration": "و copy.deepcopy تنسخ كل شيء: كل بنية فرعية تصير كائنًا جديدًا، فلا يتسرّب أي تعديل بين القائمتين. والثمن أن النسخ أبطأ وأثقل.",
+      "duration": 14.5
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What to remember",
+      "title": "الاسم ليس الكائن",
+      "title_en": "The name is not the object",
+      "title_px": 84,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "القطعة الكاملة تنسخ السطح",
+        "copy.copy تشارك الداخل",
+        "copy.deepcopy تفصل كل مستوى"
+      ],
+      "id": "mit-6100l-l11-p08",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: الاسم ليس الكائن، والقطعة الكاملة تنسخ السطح، و copy.deepcopy تفصل كل مستوى.",
+      "duration": 10.4
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ثلاث قواعد",
+      "eyebrow_en": "Three rules",
+      "title": "ما يبقى معك",
+      "title_en": "What stays with you",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "الاسم المستعار كائن واحد باسمين",
+        "التعديل أثناء المرور يحتاج نسخة أو while",
+        "البنية المتداخلة تحتاج نسخًا عميقًا"
+      ],
+      "id": "mit-6100l-l11-p09",
+      "reveal_at": 1.7,
+      "narration": "ثلاث قواعد: الاسم المستعار يعني كائنًا واحدًا باسمين، والتعديل أثناء المرور يحتاج نسخة أو حلقة while، والبنية المتداخلة تحتاج نسخًا عميقًا.",
+      "duration": 15.2
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قوائم الفهم والاختبار",
+      "title_px": 84,
+      "byline": "المحاضرة 12 · قوائم الفهم، والاختبار، وتصحيح الأخطاء",
+      "url": "/book/mit-6100l/lecture-12/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
+      "id": "mit-6100l-l11-p10",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نوسّع الأدوات مرة أخرى: قوائم الفهم، واختبار الدوال، وتصحيح الأخطاء.",
+      "duration": 10.632
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-11--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-11--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-11--index.mp4, 4196911 bytes, 145.832 s): scene boundaries read off the file's own cuts, so the durations sum to its length",
+    "reveal_at": "measured from the file: a reveal is a moment the .late band changes while the title band holds still, to 0.1 s",
+    "observed_card_text": "The delivered closing card prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending. The book grants CC BY-NC-SA 4.0 and the current card form ends الترجمة العربية, so this spec's note is that current form and the frame's own text is recorded here only.",
+    "byline_form": "The delivered closing byline prints the older 'المحاضرة 12 · …' form; bylines are being normalised to 'الفيديو N · name', and this spec keeps the form the frame prints.",
+    "open_cards": "Eight of ten cards reproduce the delivered frame under the method's threshold: p01 1.35, p03 1.55, p04 1.57, p07 1.47, p08 1.54, p09 1.47, p10 1.27, and p02 at 2.34 just over. p05 reads 5.21 and p06 4.30 and are recorded open rather than closed: coordinate descent over title_px 64-100, item_px 28-34 and item_pad 16-26 does not move them, and probes of the code block's own font size, line-height and top margin made every trial worse (5.8 to 6.6). A global scale between frame and render was tested over 0.78-1.00 and the best fit is 1.00 on every card, so the residual is not a measurement scale; the render is 1920x1080 and the delivered frames are 960x540, exactly half. The likeliest reading is that this deck predates the current template's code-block geometry, the way its closing card predates the English title line. The frame remains the authority: nothing here was tuned to a value the frame does not show, and the spec carries the per-card title size the frame measures (80 to 88 across the ten cards, not one house value)."
+  }
+}

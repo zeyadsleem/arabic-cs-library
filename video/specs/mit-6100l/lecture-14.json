@@ -1,0 +1,240 @@
+{
+  "id": "mit-6100l/lecture-14",
+  "book": "mit-6100l",
+  "title": "Dictionaries (المحاضرة 14: القواميس)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 14 of 26 (المحاضرة 14 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "القواميس",
+      "title_en": "Dictionaries",
+      "title_px": 92,
+      "byline": "المحاضرة 14 · د. آنا بيل",
+      "lede": "بنية واحدة تربط كل مفتاح بقيمته، فتصير البيانات قابلة للبحث بالاسم لا بالموضع.",
+      "stats": [
+        {
+          "value": "40",
+          "label": "شرحة في المحاضرة"
+        },
+        {
+          "value": "key",
+          "label": "بدل الفهرس"
+        }
+      ],
+      "id": "mit-6100l-l14-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الرابعة عشرة عن القواميس: كيف نخزّن معلومات مترابطة في بنية واحدة، وكيف نصل إليها بالمفتاح بدل الفهرس.",
+      "duration": 11.1
+    },
+    {
+      "template": "section",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "قوائم متوازية تتعب",
+      "title_en": "Parallel lists get messy",
+      "title_px": 84,
+      "id": "mit-6100l-l14-p02",
+      "reveal_at": 7.3,
+      "narration": "لو خزّنّا الأسماء في قائمة والدرجات في قائمة أخرى، احتجنا إلى الفهرس نفسه في القوائم كلها، وإلى تذكّر تعديلها معًا عند كل إضافة. وبعد قائمتين تصير الشيفرة فوضى.",
+      "duration": 14.2
+    },
+    {
+      "template": "section",
+      "kicker": "المفتاح والقيمة",
+      "kicker_en": "Key and value",
+      "title": "بنية واحدة تربط",
+      "title_en": "One structure that maps",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "المفتاح: أي كائن غير قابل للتغيير",
+        "القيمة: أي كائن",
+        "مُدخَل واحد لكل زوج"
+      ],
+      "code": "grades = {'Ana':'B', 'Matt':'A', 'John':'B', 'Katy':'A'}",
+      "code_caption": "من الشريحة 7",
+      "id": "mit-6100l-l14-p03",
+      "reveal_at": 3.5,
+      "narration": "القاموس بنية واحدة فيها مُدخَلات، كل مُدخَل يربط مفتاحًا بقيمة. المفتاح أي كائن غير قابل للتغيير، والقيمة أي كائن، فلا نحتاج إلى قائمة لكل نوع من المعلومات.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "kicker": "البحث",
+      "kicker_en": "Lookup",
+      "title": "ابحث بالمفتاح لا بالموضع",
+      "title_en": "Look up by key, not position",
+      "title_px": 76,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "المفتاح موجود: تُعاد قيمته",
+        "المفتاح غائب: KeyError",
+        "بلا حلقة ولا بحث"
+      ],
+      "code": "grades['John']   # → 'B'\ngrades['Grace']  # → KeyError",
+      "code_caption": "من الشريحة 8",
+      "id": "mit-6100l-l14-p04",
+      "reveal_at": 2.6,
+      "narration": "والوصول فهرسة بمفتاح: نكتب اسم المفتاح فتُعاد قيمته، بلا حلقة. وإن لم يكن المفتاح موجودًا حصلنا على KeyError، وهذا خبر مفيد لا عيب فيه.",
+      "duration": 13.7
+    },
+    {
+      "template": "section",
+      "kicker": "العمليات",
+      "kicker_en": "Operations",
+      "title": "أضف وبدّل واحذف",
+      "title_en": "Add, change, delete",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الإضافة بمفتاح جديد",
+        "التغيير بمفتاح موجود",
+        "الحذف بـ del"
+      ],
+      "code": "grades['Grace'] = 'A'\ngrades['Grace'] = 'C'\ndel(grades['Ana'])",
+      "code_caption": "من الشريحة 11",
+      "id": "mit-6100l-l14-p05",
+      "reveal_at": 2.9,
+      "narration": "والإضافة والتغيير بالصيغة نفسها: مفتاح جديد يُضاف، ومفتاح موجود تُبدَّل قيمته. والحذف بـ del. وللسؤال هل المفتاح موجود نستخدم in، وهي تعيد False إن كانت الكلمة قيمة لا مفتاحًا.",
+      "duration": 17.7
+    },
+    {
+      "template": "section",
+      "kicker": "المرور",
+      "kicker_en": "Iterating",
+      "title": "المفاتيح والقيم معًا",
+      "title_en": "Keys and values together",
+      "title_px": 76,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "keys و values للمفاتيح والقيم",
+        "items للزوج كاملًا",
+        "لا ترتيب مضمون"
+      ],
+      "code": "for k,v in grades.items():\n    print(f\"key {k} has value {v}\")",
+      "code_caption": "من الشريحة 15",
+      "id": "mit-6100l-l14-p06",
+      "reveal_at": 2.2,
+      "narration": "وللمرور على القاموس keys و values، وأنفعها items لأنها تعطي المفتاح والقيمة معًا في كل دورة. وتذكّر: لا يوجد ترتيب مضمون، فلا تعتمد على ترتيب المفاتيح.",
+      "duration": 14.4
+    },
+    {
+      "template": "section",
+      "kicker": "المفاتيح",
+      "kicker_en": "Keys",
+      "title": "المفتاح لا يتغيّر",
+      "title_en": "A key must not change",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "المفتاح فريد وغير قابل للتغيير",
+        "القيم قد تتكرّر",
+        "احذر float مفتاحًا"
+      ],
+      "code": "my_dict = {}\nd = {4:16}",
+      "code_caption": "من الشريحة 7",
+      "id": "mit-6100l-l14-p07",
+      "reveal_at": 4.4,
+      "narration": "المفتاح يجب أن يكون فريدًا وغير قابل للتغيير، لأن القاموس يحسب له hash يحدّد موضعه في الذاكرة. فإن تغيّر المفتاح تغيّر موضعه فضاعت قيمته. والقيم قد تتكرّر بحرّية.",
+      "duration": 15.4
+    },
+    {
+      "template": "section",
+      "kicker": "التداخل",
+      "kicker_en": "Nesting",
+      "title": "قاموس داخل قاموس",
+      "title_en": "A dict inside a dict",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "قيمة يمكن أن تكون قاموسًا",
+        "الوصول خطوة خطوة",
+        "القائمة داخل القاموس بالفهرس"
+      ],
+      "code": "grades = {'Ana':{'mq':[5,4,4], 'ps': [10,9,9], 'fin': 'B'},\n'Bob':{'mq':[6,7,8], 'ps': [8,9,10], 'fin': 'A'}}\n\ngrades['Ana']['mq'][0]  # 5 تُعد",
+      "code_caption": "من الشريحة 24",
+      "id": "mit-6100l-l14-p08",
+      "reveal_at": 1.7,
+      "narration": "وبما أن القيمة أي كائن، يمكن أن تكون قاموسًا. فقاموس الدرجات يربط اسم الطالب بقاموس فيه mq و ps و fin، والوصول خطوة خطوة: الطالب ثم المادة ثم الفهرس.",
+      "duration": 16.8
+    },
+    {
+      "template": "section",
+      "kicker": "مثال",
+      "kicker_en": "Example",
+      "title": "الكلمات الأكثر تكرارًا",
+      "title_en": "The most frequent words",
+      "title_px": 80,
+      "code": "def generate_word_dict(song):\n    song_words = song.lower()\n    words_list = song_words.split()\n    word_dict = {}\n    for w in words_list:\n        if w in word_dict:\n            word_dict[w] += 1\n        else:\n            word_dict[w] = 1\n    return word_dict",
+      "code_caption": "من الشريحة 28",
+      "id": "mit-6100l-l14-p09",
+      "reveal_at": 2.3,
+      "narration": "والمثال الذي يجمع الفصل: قاموس يربط كل كلمة في الأغنية بعدد تكرارها. نبني القاموس بكلمة واحدة في كل دورة، ثم نبحث عن أعلى قيمة، ثم نحذف الكلمة ونكرّر.",
+      "duration": 15.2
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What a dict gives you",
+      "title": "ماذا يعطينا القاموس",
+      "title_en": "What a dictionary gives you",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "بحث بالمفتاح لا بالموضع",
+        "مفاتيح فريدة وغير قابلة للتغيير",
+        "القيم أي شيء، حتى قاموس آخر"
+      ],
+      "id": "mit-6100l-l14-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: القاموس يبحث بالمفتاح لا بالموضع، ومفاتيحه فريدة وغير قابلة للتغيير، وقيمه أي شيء حتى قاموس آخر. وبهذا تصير البيانات قابلة للبحث بالاسم.",
+      "duration": 17.0
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستدعاء الذاتي",
+      "title_px": 88,
+      "byline": "المحاضرة 15 · الاستدعاء الذاتي",
+      "url": "/book/mit-6100l/lecture-15/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
+      "id": "mit-6100l-l14-p11",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة: الاستدعاء الذاتي، وكيف تحلّ الدالة مسألتها باستدعاء نفسها على نسخة أصغر.",
+      "duration": 10.47
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-14--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-14--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-14--index.mp4, 4445517 bytes, 161.87 s): scene boundaries read off the file's own cuts, so the durations sum to its length",
+    "reveal_at": "measured from the file: a reveal is a moment the .late band changes while the title band holds still, to 0.1 s",
+    "observed_card_text": "The delivered closing card prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending. The book grants CC BY-NC-SA 4.0 and the current card form ends الترجمة العربية, so this spec's note is that current form and the frame's own text is recorded here only.",
+    "byline_form": "The delivered closing byline prints the older 'المحاضرة 15 · …' form; bylines are being normalised to 'الفيديو N · name', and this spec keeps the form the frame prints.",
+    "open_cards": "Three of eleven cards reproduce the delivered frame under the method's threshold: p01 1.08, p11 1.26, p02 1.53. Eight are recorded open with their measured means rather than closed by a tuned value: p05 2.07, p07 2.16, p03 2.40, p09 3.83, p08 4.61, p06 4.68, p10 4.87, p04 5.13. Title size is per card and measured, not a house value: 92 on the title card, 88 on the closing card and the takeaway, 84 on p03, p05, p07 and p08, 80 on p09, 76 on p04 and p06; item text is 31 px on a 20 px pad on every card that has items. Every number here comes from a serial render of the card from this spec against the delivered frame. What the residual is, measured rather than guessed: on the eight open cards the difference sits in the band the item rows and the code block occupy, and making the code font larger (29, 31 and 33 px probes), the item padding wider (22, 26, 30) or the item text larger (34, 36) each moved the match away from the frame, so the gap is not one of the fields this template still carries; p10 carries no code block and its residual is in the same item band."
+  }
+}

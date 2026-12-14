@@ -1,0 +1,88 @@
+{
+  "id": "hono/helpers--dev",
+  "book": "hono",
+  "title": "Dev Helper (مساعد التطوير)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Dev Helper (فصلًا فصلًا · مساعد التطوير)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.266
+  },
+  "provenance": {
+    "page": "content-src/hono/helpers--dev.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-dev-p01",
+      "eyebrow": "المساعدات",
+      "eyebrow_en": "Helpers",
+      "title": "مساعد التطوير",
+      "title_en": "Dev Helper",
+      "title_px": 110,
+      "byline": "دوال تفيدك وأنت تطوّر",
+      "reveal_at": "auto",
+      "narration": "مساعد التطوير يقدّم دوالًا تفيدك أثناء التطوير، ومنها اثنتان هنا."
+    },
+    {
+      "template": "section",
+      "id": "hono-dev-p02",
+      "kicker": "الأولى",
+      "kicker_en": "The first",
+      "title": "اسم الموجّه",
+      "title_en": "The router name",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "getRouterName تعيد اسم الموجّه المستخدم",
+        "تُستدعى على كائن التطبيق"
+      ],
+      "reveal_at": "auto",
+      "narration": "الأولى getRouterName، وتعطيك اسم الموجّه المستخدم حاليًا في التطبيق."
+    },
+    {
+      "template": "section",
+      "id": "hono-dev-p03",
+      "kicker": "الثانية",
+      "kicker_en": "The second",
+      "title": "عرض المسارات",
+      "title_en": "Show the routes",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "showRoutes تعرض المسارات المسجّلة",
+        "تظهر في الطرفية عند التشغيل",
+        "مثل GET /v1/posts"
+      ],
+      "reveal_at": "auto",
+      "narration": "والثانية showRoutes، تعرض المسارات المسجّلة في الطرفية عند تشغيل التطبيق."
+    },
+    {
+      "template": "closing",
+      "id": "hono-dev-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مساعد Factory",
+      "title_en": "Factory Helper",
+      "title_px": 96,
+      "byline": "الصفحة التالية · مساعد Factory",
+      "url": "/book/hono/helpers/factory/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى مساعد المصنع."
+    }
+  ]
+}

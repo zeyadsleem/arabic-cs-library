@@ -1,0 +1,88 @@
+{
+  "id": "hono/guides--examples",
+  "book": "hono",
+  "title": "Examples (أمثلة)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Examples (فصلًا فصلًا · أمثلة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.306
+  },
+  "provenance": {
+    "page": "content-src/hono/guides--examples.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-examples-p01",
+      "eyebrow": "الدلائل",
+      "eyebrow_en": "Guides",
+      "title": "أمثلة",
+      "title_en": "Examples",
+      "title_px": 110,
+      "byline": "تطبيقات صغيرة تقرأها أو تنسخها",
+      "reveal_at": "auto",
+      "narration": "موقع هونو يحتفظ بمجموعة أمثلة إلى جانب التوثيق، كل واحد منها تطبيق صغير تقرأه أو تنسخه."
+    },
+    {
+      "template": "section",
+      "id": "hono-examples-p02",
+      "kicker": "التجميع",
+      "kicker_en": "How they are grouped",
+      "title": "ثلاث مجموعات",
+      "title_en": "Three groups",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "تطبيقات مكتوبة بهونو نفسه",
+        "وسيط تنشره مشاريع أخرى",
+        "تكاملات مع خدمات وأطر"
+      ],
+      "reveal_at": "auto",
+      "narration": "الأمثلة مجمّعة بحسب ما تعرضه: تطبيقات بهونو، ووسيط من مشاريع أخرى، وتكاملات مع خدمات وأطر."
+    },
+    {
+      "template": "section",
+      "id": "hono-examples-p03",
+      "kicker": "المصدر",
+      "kicker_en": "The repository",
+      "title": "في المستودع أيضًا",
+      "title_en": "Also in the repository",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "كل مثال موجود في المستودع",
+        "مستودع الأمثلة: honojs/examples"
+      ],
+      "reveal_at": "auto",
+      "narration": "وكل مثال موجود في المستودع أيضًا، في مستودع الأمثلة الخاص بهونو."
+    },
+    {
+      "template": "closing",
+      "id": "hono-examples-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الوسيط",
+      "title_en": "Middleware",
+      "title_px": 96,
+      "byline": "الصفحة التالية · الوسيط",
+      "url": "/book/hono/guides/middleware/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى الوسيط داخل الدلائل."
+    }
+  ]
+}

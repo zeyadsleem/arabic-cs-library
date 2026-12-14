@@ -1,0 +1,91 @@
+{
+  "id": "hono/guides--others",
+  "book": "hono",
+  "title": "Miscellaneous (متفرقات)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Miscellaneous (فصلًا فصلًا · متفرقات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.97
+  },
+  "provenance": {
+    "page": "content-src/hono/guides--others.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-others-p01",
+      "eyebrow": "الدلائل",
+      "eyebrow_en": "Guides",
+      "title": "متفرقات",
+      "title_en": "Miscellaneous",
+      "title_px": 110,
+      "byline": "المساهمة والرعاية ومصادر أخرى",
+      "reveal_at": "auto",
+      "narration": "هذه الصفحة تجمع ما لا يقع في دليل آخر: المساهمة، والرعاية، ومصادر أخرى."
+    },
+    {
+      "template": "section",
+      "id": "hono-others-p02",
+      "kicker": "المساهمة",
+      "kicker_en": "Contributing",
+      "title": "كيف تساهم",
+      "title_en": "How to contribute",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "بلّغ عن خطأ أو اقترح ميزة",
+        "أرسل طلب دمج يصلح خطأً",
+        "ابنِ وسيطة من طرف ثالث",
+        "شارك تطبيقك"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستطيع أن تساهم ببلاغ عن خطأ، أو طلب دمج، أو وسيطة من طرف ثالث، أو بمشاركة تطبيقك."
+    },
+    {
+      "template": "section",
+      "id": "hono-others-p03",
+      "kicker": "الرعاية والمصادر",
+      "kicker_en": "Sponsoring and resources",
+      "title": "الرعاية والمصادر",
+      "title_en": "Sponsoring, resources",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "رعاية المؤلفين عبر GitHub",
+        "المستودع على GitHub",
+        "الحزمة على npm",
+        "والحزمة على JSR"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويمكنك رعاية مؤلفي هونو عبر GitHub Sponsors، والمصادر في المستودع وعلى npm وJSR."
+    },
+    {
+      "template": "closing",
+      "id": "hono-others-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأسئلة الشائعة",
+      "title_en": "Frequently Asked Questions",
+      "title_px": 96,
+      "byline": "الصفحة التالية · الأسئلة الشائعة",
+      "url": "/book/hono/guides/faq/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى الأسئلة الشائعة."
+    }
+  ]
+}

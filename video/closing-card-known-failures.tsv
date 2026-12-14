@@ -8,6 +8,7 @@
 # list shrinks with the fixes. Adding a row, or moving one from fix to accept, needs a
 # reason in the last column and shows in the diff.
 # columns: spec path, scene id, disposition, reason - tab separated
+
 video/specs/algorithms-unplugged/ch01_binary_search.json	algorithms-unplugged-ch01-p11	fix	the card announces the insertion-sort chapter and the page is binary search: a reader who follows it is sent to a different lesson
 video/specs/aosabook/v1-asterisk.json	aosabook-v1-asterisk-p10	accept	the destination prints no Arabic name of its own, so this card's Arabic is the only Arabic it can carry and it does not misname the page
 video/specs/backend-first-principles/auth.json	backend-first-principles-auth-p09	accept	the card names the same page in fewer or different words; the page prints: ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة
@@ -95,7 +96,7 @@ video/specs/missing-semester/debugging-profiling.json	missing-semester-debugging
 video/specs/missing-semester/development-environment.json	missing-semester-development-environment-p11	accept	the card names the same page in fewer or different words; the page prints: تصحيح الأخطاء وتوصيف الأداء
 video/specs/missing-semester/shipping-code.json	missing-semester-shipping-code-p11	accept	the card names the same page in fewer or different words; the page prints: البرمجة بالوكلاء
 video/specs/missing-semester/version-control.json	missing-semester-version-control-p11	accept	the card names the same page in fewer or different words; the page prints: تغليف الشيفرة ونشرها
-video/specs/mit-6100l/lecture-01-introduction.json	mit-6100l-l01-p12	accept	the card names the same page in fewer or different words; the page prints: المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع
+video/specs/mit-6100l/lecture-01-introduction.json	mit-6100l-l01-p12	fix	the card names the same page in fewer or different words; the page prints: المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع
 video/specs/mit-6100l/lecture-08.json	mit-6100l-l08-p10	accept	the card names the same page in fewer or different words; the page prints: المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم
 video/specs/mit-6100l/lecture-09.json	mit-6100l-l09-p10	accept	the card names the same page in fewer or different words; the page prints: المحاضرة 10: القوائم وقابلية التغيير
 video/specs/mit-6100l/lecture-22-big-oh-and-theta.json	mit-6100l-l22-p11	accept	the card names the destination in different or fewer words than its label; the label prints: الفيديو الثالث والعشرون · المحاضرة 23: أمثلة على أصناف التعقيد (Complexity Classes)
@@ -138,3 +139,4 @@ video/specs/tanstack-router/index.json	tanstack-router-index-p08	accept	the card
 video/specs/use-the-index-luke/sql-testing-scalability-system-load.json	use-the-index-luke-sql-testing-scalability-system-load-p09	accept	the card names the same page in fewer or different words; the page prints: زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي
 video/specs/use-the-index-luke/sql-where-clause-functions.json	use-the-index-luke-sql-where-clause-functions-p08	accept	the card names the same page in fewer or different words; the page prints: البحث غير الحساس لحالة الأحرف باستخدام `UPPER` أو `LOWER`
 video/specs/use-the-index-luke/sql-where-clause-obfuscation-math.json	use-the-index-luke-sql-where-clause-obfuscation-math-p07	accept	the card names the same page in fewer or different words; the page prints: الأداء وقابلية التوسع
+video/specs/mit-6100l/lecture-01.json	mit-6100l-l01-p12	fix	closing card prints 'النصوص، والإدخال/الإخراج، والتفرّع' where the destination's video label is 'السلاسل والتفرّع'; the Arabic line carries the label verbatim, because the label is what a reader carries from the card to the page. This card is not in video/closing-card-known-failures.tsv; fix the card, or add the row with a reason saying why it has to wait. The card is the artefact and it names a different thing from the page it points at: the card says texts where the destination label says strings, so it needs a rebuild rather than an acceptance.

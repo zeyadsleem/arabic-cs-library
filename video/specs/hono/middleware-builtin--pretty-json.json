@@ -1,0 +1,89 @@
+{
+  "id": "hono/middleware-builtin--pretty-json",
+  "book": "hono",
+  "title": "Pretty JSON Middleware (البرمجية الوسيطة Pretty JSON)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Pretty JSON (فصلًا فصلًا · Pretty JSON)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.341
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--pretty-json.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-pretty-json-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "Pretty JSON",
+      "title_en": "Pretty JSON",
+      "title_px": 110,
+      "byline": "تنسيق جميل لجسم JSON",
+      "reveal_at": "auto",
+      "narration": "هذه الوسيطة تنسّق جسم استجابة JSON تنسيقًا جميلًا، وتفعيلها بسيط."
+    },
+    {
+      "template": "section",
+      "id": "hono-pretty-json-p02",
+      "kicker": "كيف تعمل",
+      "kicker_en": "How it works",
+      "title": "معامل في العنوان",
+      "title_en": "A query parameter",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "تنسّق جسم JSON القادم من المسار",
+        "أضف ?pretty إلى عنوان الطلب",
+        "فيعود منسّقًا بمسافات وإزاحات"
+      ],
+      "reveal_at": "auto",
+      "narration": "تضيف ?pretty إلى عنوان الطلب، فيعود جسم JSON منسّقًا بمسافات وإزاحات بدل سطر واحد."
+    },
+    {
+      "template": "section",
+      "id": "hono-pretty-json-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "سطران",
+      "title_en": "Two lines",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد prettyJSON من hono/pretty-json",
+        "ثم app.use(prettyJSON())",
+        "ولها خيارات مثل space و query و force"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستورد prettyJSON من hono/pretty-json، ثم تستدعيها في app.use، ولها خيارات مثل المسافة والاستعلام."
+    },
+    {
+      "template": "closing",
+      "id": "hono-pretty-json-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البرمجية الوسيطة Request ID",
+      "title_en": "Request ID Middleware",
+      "title_px": 96,
+      "byline": "الصفحة التالية · البرمجية الوسيطة Request ID",
+      "url": "/book/hono/middleware-builtin/request-id/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيطة معرّف الطلب."
+    }
+  ]
+}

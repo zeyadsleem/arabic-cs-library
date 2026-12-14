@@ -1,0 +1,88 @@
+{
+  "id": "hono/concepts--developer-experience",
+  "book": "hono",
+  "title": "Developer Experience (تجربة المطور)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Developer Experience (فصلًا فصلًا · تجربة المطور)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/hono/concepts--developer-experience.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-devexp-p01",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "تجربة المطور",
+      "title_en": "Developer Experience",
+      "title_px": 110,
+      "byline": "تطبيق عظيم يبدأ بتجربة تطوير عظيمة",
+      "reveal_at": "auto",
+      "narration": "لصناعة تطبيق عظيم نحتاج تجربة تطوير عظيمة، وهذا ما يبدأ به هذا القسم."
+    },
+    {
+      "template": "section",
+      "id": "hono-devexp-p02",
+      "kicker": "بلا تحويل",
+      "kicker_en": "No transpiling",
+      "title": "TypeScript كما هو",
+      "title_en": "TypeScript, not JavaScript",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "Workers من Cloudflare",
+        "Deno",
+        "Bun",
+        "تُكتب بـ TypeScript بلا تحويل إلى JavaScript"
+      ],
+      "reveal_at": "auto",
+      "narration": "نكتب تطبيقات Cloudflare Workers وDeno وBun بـ TypeScript، من دون حاجة إلى تحويلها إلى JavaScript."
+    },
+    {
+      "template": "section",
+      "id": "hono-devexp-p03",
+      "kicker": "آمنة الأنواع",
+      "kicker_en": "Type-safe",
+      "title": "مكتوب بـ TypeScript",
+      "title_en": "Written in TypeScript",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "هونو نفسه مكتوب بـ TypeScript",
+        "ويجعل التطبيقات آمنة الأنواع"
+      ],
+      "reveal_at": "auto",
+      "narration": "وهونو نفسه مكتوب بـ TypeScript، ويستطيع أن يجعل التطبيقات آمنة الأنواع."
+    },
+    {
+      "template": "closing",
+      "id": "hono-devexp-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "Hono Stacks",
+      "title_en": "Hono Stacks",
+      "title_px": 96,
+      "byline": "الصفحة التالية · Hono Stacks",
+      "url": "/book/hono/concepts/stacks/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى صفحات هونو المتراكمة."
+    }
+  ]
+}
