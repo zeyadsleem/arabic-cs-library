@@ -1,0 +1,191 @@
+{
+  "id": "ostep/file-intro--index",
+  "book": "ostep",
+  "title": "Files and Directories (الملفات والأدلّة)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 39 · Interlude: Files and Directories (استراحة: الملفات والأدلّة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.289
+  },
+  "provenance": {
+    "page": "content/ostep/file-intro--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--file-intro--index.mp4, 138.433 s): scene boundaries read off the file's own cuts, so the durations sum to its length"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-39-p01",
+      "template": "title",
+      "eyebrow": "الفصل التاسع والثلاثون",
+      "eyebrow_en": "Chapter 39",
+      "title": "الملفات والأدلّة",
+      "title_en": "Files and directories",
+      "title_px": 88,
+      "byline": "ما يراه المستخدم من التخزين",
+      "lede": "العملية وفضاء العنوان صنعا وهماً للمعالج والذاكرة. وهنا التجريد الثالث: ملف باسم، ومجلّد يجمع أسماء، وواصف يفتح الطريق بينهما.",
+      "stats": [
+        {
+          "value": "ملف",
+          "label": "بايتات باسم"
+        },
+        {
+          "value": "دليل",
+          "label": "أسماء لا بيانات"
+        },
+        {
+          "value": "واصف",
+          "label": "ما يُفتح ويُقرأ"
+        }
+      ],
+      "narration": "العملية وفضاء العنوان صنعا وهمًا للمعالج والذاكرة، وهنا التجريد الثالث: ملف باسم، ومجلّد يجمع أسماء، وواصف يفتح الطريق بينهما. وهذا الفصل عن الواجهة التي تراها أنت، لا عن تنفيذها.",
+      "reveal_at": "auto",
+      "duration": 20.6
+    },
+    {
+      "id": "ostep-39-p02",
+      "template": "section",
+      "kicker": "القسم 39.1 · التجريدان",
+      "kicker_en": "Section 39.1 · Two abstractions",
+      "title": "ملف ودليل",
+      "title_en": "A file and a directory",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الملف مصفوفة بايتات باسم",
+        "والدليل ملف بأسماء فقط",
+        "وفيه مدخلات تشير إلى ملفات",
+        "والشجرة تُبنى من هذا"
+      ],
+      "narration": "الملف مصفوفة بايتات لها اسم، والدليل ملف لكنه يحمل أسماء لا بيانات، وكل مدخل فيه يشير إلى ملف أو دليل. ومن هذا كله تُبنى شجرة الأدلّة التي تعرفها.",
+      "reveal_at": "auto",
+      "duration": 17.4
+    },
+    {
+      "id": "ostep-39-p03",
+      "template": "section",
+      "kicker": "القسمان 39.2 و39.3",
+      "kicker_en": "Sections 39.2 and 39.3",
+      "title": "الفتح والإنشاء",
+      "title_en": "Open and create",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "المسار يبدأ من الجذر",
+        "أو من دليل العمل الحالي",
+        "والفتح يعيد واصفًا",
+        "وكل ما بعده يستخدمه"
+      ],
+      "narration": "المسار يبدأ من الجذر أو من دليل العمل الحالي، والفتح يعيد واصفًا هو ما تستخدمه في كل ما بعده. والإنشاء يحتاج صلاحية في الدليل لا في الملف، لأن الدليل هو ما يتغيّر.",
+      "reveal_at": "auto",
+      "duration": 14.8
+    },
+    {
+      "id": "ostep-39-p04",
+      "template": "section",
+      "kicker": "القسمان 39.4 و39.5",
+      "kicker_en": "Sections 39.4 and 39.5",
+      "title": "إزاحة الملف",
+      "title_en": "The file offset",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "القراءة تبدأ من الإزاحة",
+        "وتقدّمها بمقدار ما قرأت",
+        "والإزاحة لكل واصف",
+        "لا لكل ملف"
+      ],
+      "narration": "القراءة تبدأ من إزاحة وتقدّمها بمقدار ما قُرئ، والكتابة تفعل مثلها. والإزاحة تخصّ الواصف لا الملف نفسه، فإذا فُتح الملف مرتين صار لكل فتح موضعه.",
+      "reveal_at": "auto",
+      "duration": 16.2
+    },
+    {
+      "id": "ostep-39-p05",
+      "template": "section",
+      "kicker": "القسمان 39.6 و39.7",
+      "kicker_en": "Sections 39.6 and 39.7",
+      "title": "مشاركة وإفراغ",
+      "title_en": "Sharing and flushing",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "fork و dup يتشاركان الإزاحة",
+        "فيقرأ الابن ما بقي",
+        "و fsync تُنزل البيانات إلى القرص",
+        "فلا تضيع عند الانقطاع"
+      ],
+      "narration": "الدالتان fork و dup تتشاركان الإزاحة نفسها، فيقرأ الابن من حيث توقّف الأب لا من البداية. و fsync تُنزل البيانات إلى القرص فورًا، فلا تعتمد على ذاكرة النظام في بقائها.",
+      "reveal_at": "auto",
+      "duration": 17.75
+    },
+    {
+      "id": "ostep-39-p06",
+      "template": "section",
+      "kicker": "القسمان 39.10 و39.11",
+      "kicker_en": "Sections 39.10 and 39.11",
+      "title": "إزالة وإنشاء دليل",
+      "title_en": "Removing and making",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الإزالة تحذف الاسم لا الملف",
+        "فتبقى البيانات حتى يُغلق آخر واصف",
+        "ولا يُزال دليل غير فارغ",
+        "وهذا يحمي الشجرة"
+      ],
+      "narration": "الإزالة تحذف الاسم من الدليل ولا تحذف البيانات، فتبقى حتى يُغلق آخر واصف مفتوح. ولا يمكن إزالة دليل غير فارغ، وهذا القيد هو ما يحمي شجرة الأدلّة من الفوضى.",
+      "reveal_at": "auto",
+      "duration": 15.95
+    },
+    {
+      "id": "ostep-39-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الملف بايتات والدليل أسماء",
+        "والإزاحة للواصف لا للملف",
+        "والإزالة تحذف الاسم"
+      ],
+      "note": "التالي: كيف يُنفَّذ كل هذا داخل القرص.",
+      "narration": "ثلاث قواعد تبقى: الملف بايتات والدليل أسماء، والإزاحة تخصّ الواصف لا الملف، والإزالة تحذف الاسم لا البيانات. وبها صار عندك نموذج ذهني لواجهة تعرفها من سنوات.",
+      "reveal_at": "auto",
+      "duration": 18.5
+    },
+    {
+      "id": "ostep-39-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "كيف تُنفَّذ",
+      "title_en": "How it is implemented",
+      "title_px": 96,
+      "byline": "الفصل الأربعون · تنفيذ نظم الملفات",
+      "url": "/book/ostep/file-implementation/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا صارت الواجهة واضحة: ملفات وأدلّة وواصفات وإزاحات. والسؤال التالي هو كيف يبني نظام التشغيل هذا كله فوق قطاعات القرص، وهو موضوع الفصل التالي.",
+      "reveal_at": "auto",
+      "duration": 17.233
+    }
+  ]
+}
