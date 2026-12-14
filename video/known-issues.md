@@ -949,20 +949,23 @@ top-offset override in the spec: a hand-placed offset would hide the next real
 misalignment behind it. Main's call, 14 December: leave them measured.
 
 
-## ostep v2 body cards: the deck-wide scale is fixed, five cards still out
+## A spec can pass every duration check and still be written against a file that is gone
 
-The three specs that had no `provenance.page` - cpu-mechanisms, cpu-sched and
-cpu-sched-mlfq - were written against the first served files and were still carrying
-that type scale. The v2 files serve titles at 78 px and items at 32 px where the specs
-said 88 and 33, and every section and takeaway card prints its English line at the left
-margin of the text column. Both are corrected in the specs as of 14 December, and
-`provenance.page` now names each page's source file.
+Three ostep specs - cpu-mechanisms, cpu-sched and cpu-sched-mlfq - were written against
+the first served files while the pages now serve the v2 ones. Their durations were right
+to within 0.1 s per scene against the v2 files, so every duration check passed, and their
+type scale was stale: 88 px titles and 33 px items where the v2 files draw 78 and 32, and
+no English line at the left margin of the text column.
 
-Verified per card against the served v2 files, end-of-scene: cpu-mechanisms p02 1.08,
-p05 1.87; cpu-sched-mlfq p02 1.24, p05 1.08. Five sampled cards do not close on the
-deck-wide scale - cpu-mechanisms p03 6.99, p08 5.91, p10 6.25; cpu-sched p02 4.02,
-p05 5.26, p10 6.51; cpu-sched-mlfq p10 5.95 - so their own sizes differ from the deck's
-and each needs its own sweep, the same per-card pass that is parked for eight mit-6100l
-lectures.
+That is the class of defect the duration check cannot catch. A re-cut that keeps the
+timing - a type change, a moved line, a different colour - leaves a spec that matches the
+clip's clock and not its picture, and the only check that sees it is rendering each card
+and comparing it with the delivered frame at the end of its scene.
 
-Reported to main 14 December; the cards are measured, not normalised.
+The three are corrected as of 14 December (page named, v2 scale, left-margin English line)
+and verified per card against the served files: cpu-mechanisms p02 1.08, p05 1.87;
+cpu-sched-mlfq p02 1.24, p05 1.08. Five sampled cards keep their own sizes and do not close
+on the deck scale - cpu-mechanisms p03 6.99, p08 5.91, p10 6.25; cpu-sched p02 4.02,
+p05 5.26, p10 6.51; cpu-sched-mlfq p10 5.95 - so they join the per-card pass parked for the
+eight mit-6100l lectures, to be run once across both decks rather than piecemeal.
+

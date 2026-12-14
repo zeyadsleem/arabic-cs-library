@@ -35,7 +35,7 @@
       "narration": "في هذا الدرس نبدأ من أول قسم حقيقي في الكتاب. لن نكتب برنامجًا كبيرًا بعد، بل نتعلّم العناصر التي بُنيت منها كل البرامج التي ستأتي. ولكل لغة قوية ثلاث آليات: تعابير أولية، ووسيلة لتركيبها، ووسيلة لتجريد التركيب. سنأخذها واحدة واحدة.",
       "title_en": "The Elements of Programming",
       "kicker_en": "Section 1.1 · Chapter 1",
-      "duration": 26.1
+      "duration": 25.9
     },
     {
       "template": "section",
@@ -75,7 +75,7 @@
       "reveal_at": "auto",
       "narration": "الآلية الثانية: الأسماء. السطر (define size 2) يربط الاسم size بالقيمة اثنان، وبعدها تستخدم الاسم كما تستخدم الرقم. هذا يحرّرك من تكرار القيم، ويجعل البرنامج مقروءًا. والمفسّر يحفظ هذه الروابط في ما يسمى البيئة.",
       "kicker_en": "The second mechanism",
-      "duration": 24.3
+      "duration": 24.4
     },
     {
       "template": "takeaway",
@@ -147,7 +147,7 @@
       "reveal_at": "auto",
       "narration": "لكن هناك أكثر من طريقة للتقييم. الطريقة التي وصفناها تسمى الترتيب التطبيقي: قيّم المعاملات أولًا. وفي الترتيب الاعتيادي لا تُقيّم المعاملات إلا عند الحاجة. والفرق ليس أكاديميًّا. التعريف (define (p) (p)) يصف إجراءً يستدعي نفسه بلا توقف. في الترتيب التطبيقي لن يعود الاختبار أبدًا، لأن المفسّر سيحاول تقييم (p) قبل أن يبدأ. وفي الترتيب الاعتيادي يعود بالجواب صفر، لأن (p) لا يُحتاج إليه أصلًا.",
       "eyebrow_en": "Two ways to evaluate",
-      "duration": 37.7
+      "duration": 37.8
     },
     {
       "template": "section",
@@ -166,7 +166,7 @@
       "reveal_at": "auto",
       "narration": "حتى الآن لا نستطيع أن نقرّر شيئًا. لذلك نضيف التعابير الشرطية: cond تختبر مسندات بالترتيب وتنفّذ أول تعبير يصدق، و if حالة خاصة بفرعين. بها نكتب القيمة المطلقة: إن كان العدد أكبر من صفر فهو، وإن كان أصغر فهو سالبه، وإلا فهو صفر. ونضيف and و or و not لترك المسندات.",
       "kicker_en": "Controlling the path",
-      "duration": 29.0
+      "duration": 28.9
     },
     {
       "template": "section",
@@ -202,7 +202,7 @@
       "reveal_at": "auto",
       "narration": "وهنا درس أخير: الصندوق الأسود. المستخدم لا يحتاج أن يعرف improve ولا good-enough?. لذلك نضع التعريفات المساعدة داخل جسم sqrt نفسه، فتصبح محلية ولا تُرى من الخارج. هذا ما يسميه الكتاب البنية الكتلية. وبه ينتهي القسم الأول: لدينا تعابير، وأسماء، وإجراءات مركّبة، وقرارات، وتجريد يخفي التفاصيل.",
       "eyebrow_en": "A last lesson",
-      "duration": 35.41
+      "duration": 35.3
     },
     {
       "id": "sicp/c1-building-abstractions-with-procedures--index-closing",
@@ -217,14 +217,13 @@
       "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0)",
       "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى بناء التجريدات بالبيانات.",
       "reveal_at": "auto",
-      "duration": 16
+      "duration": 8.431
     }
   ],
   "provenance": {
-    "page": "content-src/sicp/c1-building-abstractions-with-procedures/index.md",
-    "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
+    "page": "content/sicp/c1-building-abstractions-with-procedures--index.md",
     "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription",
-    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (sicp--c1-building-abstractions-with-procedures--index.mp4, 305.310 s): scene boundaries read off the file's own cuts, so the durations sum to its length"
+    "durations_source": "the served file's own cuts, measured at 10 fps on archive.org item arabic-cs-library-videos, file sicp-c1-building-abstractions-with-procedures--index.mp4 (10058802 bytes, 313.531 s): scene boundaries read off the file's own cuts, so the durations sum to its length. The closing scene was re-measured on 14 December at 8.431 s; the spec had carried 16 s from an earlier 305.310 s cut."
   },
   "version": 2
 }
