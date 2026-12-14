@@ -24746,7 +24746,7 @@
       },
       {
         "en": "invariants",
-        "ar": "ثوابت",
+        "ar": "شروط ثابتة",
         "firstPage": "lec_08_uncomputability--index",
         "firstSection": "Is software verification doomed?"
       },
@@ -25268,7 +25268,7 @@
       },
       {
         "en": "parity",
-        "ar": "تكافؤ",
+        "ar": "الزوجية",
         "firstPage": "lec_08_uncomputability--index",
         "firstSection": "Rice's Theorem"
       },
@@ -25310,7 +25310,7 @@
       },
       {
         "en": "permutation",
-        "ar": "تبديل",
+        "ar": "التقليب",
         "firstPage": "lec_00_1_math_background--index",
         "firstSection": "Functions"
       },
@@ -26114,7 +26114,7 @@
       },
       {
         "en": "substring",
-        "ar": "جزئية",
+        "ar": "سلسلة جزئية",
         "firstPage": "lec_09_godel--index",
         "firstSection": "Step 1: Quantified mixed statements and computation histories"
       },
