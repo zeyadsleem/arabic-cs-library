@@ -9,10 +9,7 @@
   1920,
   1080
  ],
- "poster": {
-  "scene": 0,
-  "at": 6.0
- },
+ "poster": {"scene": 0, "at": 2.518},
  "provenance": {
   "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
   "page": "content/hello-algo/chapter_preface--about_the_book.md"
@@ -26,8 +23,8 @@
   {
    "template": "title",
    "id": "hello-algo-atb-p01",
-   "eyebrow": "الفصل الثاني",
-   "eyebrow_en": "Chapter two",
+   "eyebrow": "الفصل 0 · عن هذا الكتاب",
+   "eyebrow_en": "Chapter 0",
    "title": "عن هذا الكتاب",
    "title_px": 96,
    "title_en": "About This Book",
@@ -195,9 +192,9 @@
    "title_en": "Meeting algorithms",
    "title": "لقاء مع الخوارزميات",
    "title_px": 88,
-   "byline": "الفصل الثالث · الخوارزميات في كل مكان",
+   "byline": "الفصل الأول · الخوارزميات في كل مكان",
    "url": "/book/hello-algo/chapter_introduction/algorithms_are_everywhere/",
-   "note": "Hello Algo — krahets",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0)",
    "reveal_at": "auto",
    "duration": 26,
    "narration": "وبعد أن عرفنا الكتاب، ندخل موضوعه. في الفصل التالي نلتقي بالخوارزميات في يومك: قاموس تبحث فيه، وورق ترتّبه، وباقٍ تصرفه. ثم نصل إلى تعريف الخوارزمية وبنية البيانات. تابع معنا."

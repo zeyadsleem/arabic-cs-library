@@ -9,10 +9,7 @@
   1920,
   1080
  ],
- "poster": {
-  "scene": 0,
-  "at": 6.0
- },
+ "poster": {"scene": 0, "at": 2.739},
  "provenance": {
   "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
   "page": "content/hello-algo/chapter_computational_complexity--performance_evaluation.md"
@@ -26,8 +23,8 @@
   {
    "template": "title",
    "id": "hello-algo-pe-p01",
-   "eyebrow": "الفصل الرابع · تحليل التعقيد",
-   "eyebrow_en": "Chapter four · Complexity analysis",
+   "eyebrow": "الفصل الثاني · تحليل التعقيد",
+   "eyebrow_en": "Chapter two · Complexity analysis",
    "title": "تقييم كفاءة الخوارزمية",
    "title_px": 88,
    "title_en": "Algorithm Efficiency Evaluation",
@@ -213,9 +210,9 @@
    "title_en": "Data structures",
    "title": "بنى البيانات",
    "title_px": 104,
-   "byline": "الفصل الخامس · بنى البيانات",
+   "byline": "الفصل الثالث · بنى البيانات",
    "url": "/book/hello-algo/chapter_data_structure/classification_of_data_structure/",
-   "note": "Hello Algo — krahets",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0)",
    "reveal_at": "auto",
    "duration": 26,
    "narration": "وفي الفصل التالي ننتقل إلى بنى البيانات: نصنّفها من بُعدين، البنية المنطقية والبنية الفيزيائية، ونرى كيف تُنفَّذ كلها بالمصفوفات والقوائم المترابطة. تابع معنا."
