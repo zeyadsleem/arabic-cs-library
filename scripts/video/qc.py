@@ -689,6 +689,9 @@ _STOPWORDS = {"the", "a", "an", "of", "for", "on", "and", "in", "to", "with", "b
 def _title_tokens(text, arabic=False):
     """Title words that carry meaning: numbering and stopwords removed, stems kept."""
     t = _plain(text, arabic=arabic)
+    # Arabic punctuation sits inside the Arabic block, so it survives a split on
+    # "not Arabic": a question mark left on a word hides it from every comparison.
+    t = re.sub(r"[\u060c\u061b\u061f\u066a\u066b\u066c\u066d\u06d4\u00ab\u00bb]", " ", t)
     out = []
     for word in re.split(r"[^\w\u0600-\u06ff]+", t):
         if not word or word in _STOPWORDS:
@@ -752,6 +755,54 @@ def _ascii_digits(text):
     return (text or "").translate(_ARABIC_INDIC).replace("\u066b", ".")
 
 
+_FORM_PREFIX = ("\u062a", "\u064a", "\u0646", "\u0645", "\u0627", "\u0633")
+_JOINER = ("\u0648", "\u0641", "\u0628", "\u0643", "\u0644")
+_FORM_SUFFIX = ("\u0627\u062a", "\u0648\u0646", "\u064a\u0646", "\u0627\u0646",
+                "\u0647\u0627", "\u0647\u0645", "\u064a\u0629")
+_LONG = ("\u0627", "\u0648", "\u064a")
+
+
+def _root(token):
+    """A rough root: the letters two forms of one word keep when the pattern goes.
+
+    Arabic wraps a root in a pattern and an affix, so exact forms almost never
+    match between a written card and spoken narration: \u0627\u0644\u062a\u0643\u0631\u0627\u0631 and
+    \u062a\u0643\u0631\u0651\u0631 are one word in two shapes, and an exact-form check calls the
+    second one absent. This strips what the pattern adds: a conjunction, the
+    article, one verbal prefix, one inflectional suffix, the long vowels that
+    carry the pattern, and a doubled root letter.
+
+    It is a comparison aid, not a grammar. Two unrelated words can land on one
+    root, which is why a match on it is reported as a lead and never as a defect,
+    and why only a term with no form anywhere in the clip is a problem.
+    """
+    t = _stem(token)
+    if len(t) > 4 and t[0] in _JOINER:
+        t = t[1:]
+    if t.startswith("\u0627\u0644") and len(t) > 4:
+        t = t[2:]
+    if len(t) > 3 and t[0] in _FORM_PREFIX:
+        t = t[1:]
+    for suf in _FORM_SUFFIX:
+        if len(t) > 4 and t.endswith(suf):
+            t = t[:-len(suf)]
+            break
+    if len(t) > 1:
+        t = t[0] + "".join(ch for ch in t[1:] if ch not in _LONG)
+    out = []
+    for ch in t:
+        if not out or out[-1] != ch:
+            out.append(ch)
+    return "".join(out)
+
+
+def _same_root(a, b):
+    """True when two roots are one word, or one carries the other."""
+    if a == b:
+        return True
+    return len(a) >= 3 and len(b) >= 3 and (a.startswith(b) or b.startswith(a))
+
+
 def gate_closing_narration(spec):
     """A closing card's title must not name a subject the clip never says.
 
@@ -782,14 +833,34 @@ def gate_closing_narration(spec):
         narration = scene.get("narration") or ""
         if not title or not whole.strip():
             continue
-        spoken = _title_tokens(whole, arabic=True)
-        extra = [t for t in _title_tokens(title, arabic=True)
-                 if not any(_stem_match(t, w) for w in spoken)]
-        if extra:
-            problems.append(
-                f"{scene.get('id', '?')}: the closing title reads {title!r} but no scene in the clip "
-                f"says {', '.join(extra)}. The card names a subject the audio does not.")
+        said = _title_tokens(whole, arabic=True)
+        spoken = [_root(t) for t in said]
+        absent, other_form = [], []
+        for t in _title_tokens(title, arabic=True):
+            if any(_stem_match(t, w) for w in said):
+                continue
+            # The exact form is gone. If a form of the same word is spoken, the card
+            # is naming the thing the clip describes, in another shape.
+            if any(_same_root(_root(t), w) for w in spoken):
+                other_form.append(t)
+            else:
+                absent.append(t)
+        sid = scene.get("id", "?")
+        if absent:
+            problems.append((sid, title, absent, "absent"))
+        if other_form:
+            problems.append((sid, title, other_form, "form"))
     return problems
+
+
+def narration_message(finding):
+    """The printed line for one gate_closing_narration finding."""
+    sid, title, terms, kind = finding
+    if kind == "absent":
+        return ("%s: the closing title reads %r but no scene in the clip says %s in any form. "
+                "The card names a subject the audio does not." % (sid, title, ", ".join(terms)))
+    return ("%s: the closing title reads %r and no scene says %s in that exact form; the clip "
+            "says a form of the same word." % (sid, title, ", ".join(terms)))
 
 
 def gate_label_disagrees(spec, page_titles, page_labels):

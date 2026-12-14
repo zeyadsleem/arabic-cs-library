@@ -36,7 +36,19 @@ class NarrationReadsTheWholeClip(unittest.TestCase):
         )
         found = qc.gate_closing_narration(clip)
         self.assertEqual(len(found), 1)
-        self.assertIn("no scene in the clip", found[0])
+        self.assertEqual(found[0][3], "absent")
+        self.assertIn("no scene in the clip", qc.narration_message(found[0]))
+
+    def test_a_form_of_the_same_word_is_a_lead_and_not_an_absent(self):
+        # The class that fired on correct ch15 clips: the card says التكرار and the
+        # clip says تكرّر, one word in two shapes.
+        clip = spec(
+            scene("s1", "section", "ثم نتساءل: ماذا لو تكرّر العنصر في المتتالية؟"),
+            scene("s2", "closing", "وهذا يقودنا إلى ما بعده.", "المتتاليات مع التكرار"),
+        )
+        found = qc.gate_closing_narration(clip)
+        self.assertEqual([f[3] for f in found], ["form"])
+        self.assertIn("same word", qc.narration_message(found[0]))
 
     def test_a_shorter_card_passes(self):
         clip = spec(scene("s1", "closing", "أي صفحة نُخرج حين يضيق المكان؟", "أي صفحة"))

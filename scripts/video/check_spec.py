@@ -420,6 +420,9 @@ def main(argv=None):
                          "names something no scene in its own clip says; a closing card names "
                          "the page it hands forward to, so --closings' destination-title rule "
                          "is what judges it")
+    ap.add_argument("--narration-absent", dest="narration_absent", action="store_true",
+                    help="count a closing card naming a subject no scene says in any form as a "
+                         "problem, instead of printing it as an ABSENT lead")
     ap.add_argument("--bylines", action="store_true",
                     help="also judge closing bylines against the destination page's own "
                          "title; off by default because the book is red on it today")
@@ -477,7 +480,19 @@ def main(argv=None):
             # page's own h1 (--closings), which is the rule that can actually be met.
             # Class recorded 14 Dec 2026, first instance ostep-54-p09 (security-authentication
             # closes onto Access Control, whose name its own audio never says).
-            narration_leads[path] = qc.gate_closing_narration(spec)
+            # Two classes, because they are two different things. A term no scene
+            # says in any form is a card naming a subject the clip never describes:
+            # a real defect. A term the clip says in another form is Arabic doing
+            # what Arabic does, and a lead. Until main rules on whether the first
+            # class may fail a push, it prints as ABSENT here and only counts as a
+            # problem under --narration-absent.
+            _absent, _forms = [], []
+            for _finding in qc.gate_closing_narration(spec):
+                (_absent if _finding[3] == "absent" else _forms).append(qc.narration_message(_finding))
+            if getattr(args, "narration_absent", False):
+                found += _absent
+            else:
+                narration_leads[path] = ["ABSENT " + m for m in _absent] + _forms
         if args.licences:
             found += qc.gate_licence_line(spec, licences)
         if args.bylines or args.closings:
