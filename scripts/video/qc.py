@@ -1281,6 +1281,12 @@ def head_chapter_notes(spec, numbering_state):
 
     Read the running heads and the closing card's byline, in digits or in words: a
     chapter number spelled الفصل السادس is the same defect as Chapter 6.
+
+    A finding count is not a work count. database-foundations reports 25 findings
+    (13 heads, 12 closing bylines) and needs 10 renders, because a head and its
+    byline are drawn in the same pass: 10 built videos carry 10 heads plus all 12
+    bylines, and the other 3 heads belong to specs never built, so they are fixed at
+    authoring time. Count findings for the report and renders for the queue.
     """
     if (numbering_state or "").strip().lower() != "not-numbered":
         return []
