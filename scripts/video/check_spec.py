@@ -206,6 +206,9 @@ def main(argv=None):
                     help="kept for compatibility: the head render is on by default")
     ap.add_argument("--no-heads", action="store_true",
                     help="skip the running-head render (no browser needed)")
+    ap.add_argument("--names", action="store_true",
+                    help="also fail when a spec's video-map row points at an asset name the "
+                         "convention does not give for its page")
     ap.add_argument("--bylines", action="store_true",
                     help="also judge closing bylines against the destination page's own "
                          "title; off by default because the book is red on it today")
@@ -218,6 +221,11 @@ def main(argv=None):
     problems, checked = {}, 0
     index = load_sections()
     titles = PageTitles()
+    video_map = {}
+    try:
+        video_map = json.load(open(os.path.join("src", "lib", "video-map.json"), encoding="utf-8")).get("videos") or {}
+    except (OSError, ValueError):
+        video_map = {}
     drift_checked = drift_unchecked = 0
     loaded = []
     for path in args.specs:
@@ -231,8 +239,11 @@ def main(argv=None):
         if args.closings:
             found += qc.gate_closing_chapter(spec, titles)
             found += qc.gate_closing_part(spec)
+            found += qc.gate_closing_title(spec, titles)
         if args.bylines or args.closings:
             found += qc.gate_closing_byline(spec, titles)
+        if args.names:
+            found += qc.gate_asset_name(spec, video_map)
         got_checked, got_unchecked = qc.closing_chapter_coverage(spec, titles)
         drift_checked += got_checked
         drift_unchecked += got_unchecked

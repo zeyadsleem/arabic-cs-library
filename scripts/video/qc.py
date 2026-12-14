@@ -608,6 +608,109 @@ def gate_closing_part(spec, page_titles=None):
     return problems
 
 
+_TITLE_PARENS = re.compile(r"^(.*?)\s*\(([^()]*)\)\s*$")
+_LATIN_CHAPTER_HEAD = re.compile(r"^Chapter\s+\d+\s*[:.]?\s*", re.IGNORECASE)
+_ARABIC_CHAPTER_HEAD = re.compile("^\\u0627\\u0644\\u0641\\u0635\\u0644\\s+\\d+\\s*[:.]?\\s*")
+_LEADING_SECTION_NUMBER = re.compile(r"^\d+(?:\.\d+)*\s*")
+
+
+def _has_arabic(text):
+    return any("\u0600" <= ch <= "\u06ff" for ch in text or "")
+
+
+def split_page_title(title):
+    """(Latin, Arabic) from a page title written "<Latin> (<Arabic>)".
+
+    A page whose parenthetical is Latin has no Arabic title of its own, and a page
+    with no parenthetical is Latin-only. The Arabic half of an ostep title carries
+    the printed chapter number as a prefix; the Latin half likewise.
+    """
+    m = _TITLE_PARENS.match(title or "")
+    if not m:
+        return (title or "").strip(), ""
+    head, inside = m.group(1).strip(), m.group(2).strip()
+    if not _has_arabic(inside):
+        return (title or "").strip(), ""
+    return head, inside
+
+
+def _plain(text, arabic=False):
+    """A title reduced to what the card is judged on: words, no numbering, no marks."""
+    t = (text or "").strip()
+    t = _LATIN_CHAPTER_HEAD.sub("", t)
+    t = _ARABIC_CHAPTER_HEAD.sub("", t)
+    t = _LEADING_SECTION_NUMBER.sub("", t)
+    if arabic:
+        t = _STEM_MARKS.sub("", t)
+        for alif in ("\u0623", "\u0625", "\u0622"):
+            t = t.replace(alif, "\u0627")
+        t = t.replace("\u0649", "\u064a")
+    return " ".join(t.split()).casefold()
+
+
+def gate_closing_title(spec, page_titles):
+    """A closing card's two title lines must be the destination page's own titles.
+
+    The part and byline checks can both pass while the title lines name something
+    else: chapter 15 part 2 closed inside its own chapter onto the right section and
+    printed "Repetition and division / التكرار والقسمة" for a page titled
+    "15.6 Sequences with Repetitions (المتتاليات مع التكرار)".
+
+    The Latin line is compared to the page's Latin title, and the Arabic line to its
+    Arabic title where the page has one. Numbering prefixes (Chapter 27, 15.6,
+    الفصل 27:) are stripped before comparing, since a card does not repeat them.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        key = page_key(scene.get("url"))
+        title = page_titles.get(key) if key else None
+        if not title:
+            continue
+        latin, arabic = split_page_title(title)
+        card_latin = scene.get("title_en") or ""
+        card_arabic = scene.get("title") or ""
+        if card_latin.strip() and latin and _plain(card_latin) != _plain(latin):
+            problems.append(
+                f"{scene.get('id', '?')}: the closing card's Latin line reads {card_latin.strip()!r} "
+                f"but the destination page is titled {latin!r}.")
+        if card_arabic.strip() and arabic and _plain(card_arabic, arabic=True) != _plain(arabic, arabic=True):
+            problems.append(
+                f"{scene.get('id', '?')}: the closing card's Arabic line reads {card_arabic.strip()!r} "
+                f"but the destination page is titled {arabic!r}.")
+    return problems
+
+
+def gate_asset_name(spec, video_map):
+    """A spec's row in the video map must point at the asset name the convention gives.
+
+    The name is <book>--<chapter>--<slug>.mp4 for the spec's own page. The
+    hello-algo build produced hello-algo--chapter_hello_algo--index-110d0b05.mp4
+    while the page and the item both use chapter_hello_algo--index.mp4, so a
+    reported clean overwrite would have added a second asset and left the old video
+    serving. Nothing else compares the two names.
+    """
+    own = _spec_page(spec)
+    if not own:
+        return []
+    book, chapter, slug = own
+    url = "/book/%s/%s/%s/" % (book, chapter, slug)
+    row = (video_map or {}).get(url)
+    if not row:
+        return []
+    src = row.get("src") or ""
+    if not src:
+        return []
+    name = src.rsplit("/", 1)[-1]
+    expected = "%s--%s--%s.mp4" % (book, chapter, slug)
+    if name != expected:
+        return [f"{url}: the video map points at {name!r}, but the convention name for "
+                f"this page is {expected!r}. A build that writes the second name adds an "
+                f"asset instead of replacing the first."]
+    return []
+
+
 def gate_english_line(spec, probes):
     """Every card that draws an English title line must draw it, flush right.
 

@@ -217,6 +217,54 @@ class ClosingParts(unittest.TestCase):
         self.assertEqual(qc.gate_closing_part(spec), [])
 
 
+class ClosingTitles(unittest.TestCase):
+    def card(self, title, title_en, url):
+        return {"scenes": [{"id": "close", "template": "closing", "title": title,
+                            "title_en": title_en, "url": url}]}
+
+    def test_a_title_that_matches_the_page_passes(self):
+        url = "/book/ostep/threads-sema/index/"
+        spec = self.card("\u0627\u0644\u0625\u0634\u0627\u0631\u0627\u062a", "Semaphores", url)
+        titles = {qc.page_key(url): "Chapter 31 Semaphores (\u0627\u0644\u0641\u0635\u0644 31: \u0627\u0644\u0625\u0634\u0627\u0631\u0627\u062a)"}
+        self.assertEqual(qc.gate_closing_title(spec, titles), [])
+
+    def test_a_title_naming_something_else_fails_on_both_lines(self):
+        url = "/book/mathematics-for-cs/ch12-simple-graphs/sec-forests-and-trees/"
+        spec = self.card("\u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0648\u0627\u0644\u0642\u0633\u0645\u0629",
+                         "Repetition and division", url)
+        titles = {qc.page_key(url): "15.6 Sequences with Repetitions (\u0627\u0644\u0645\u062a\u062a\u0627\u0644\u064a\u0627\u062a \u0645\u0639 \u0627\u0644\u062a\u0643\u0631\u0627\u0631)"}
+        found = qc.gate_closing_title(spec, titles)
+        self.assertEqual(len(found), 2)
+
+    def test_a_page_with_no_arabic_title_is_judged_on_latin_only(self):
+        url = "/book/hono/api/hono/"
+        spec = self.card("\u0627\u0644\u062a\u0637\u0628\u064a\u0642", "App - Hono", url)
+        titles = {qc.page_key(url): "App - Hono"}
+        self.assertEqual(qc.gate_closing_title(spec, titles), [])
+
+
+class AssetNames(unittest.TestCase):
+    def spec(self, page):
+        return {"provenance": {"page": page}}
+
+    def test_the_convention_name_passes(self):
+        spec = self.spec("content/ostep/threads-sema--index.md")
+        video_map = {"/book/ostep/threads-sema/index/": {"src": "https://x/ostep--threads-sema--index.mp4"}}
+        self.assertEqual(qc.gate_asset_name(spec, video_map), [])
+
+    def test_a_name_the_build_invented_fails(self):
+        spec = self.spec("content/hello-algo/chapter_hello_algo--index.md")
+        video_map = {"/book/hello-algo/chapter_hello_algo/index/":
+                     {"src": "https://x/hello-algo--chapter_hello_algo--index-110d0b05.mp4"}}
+        found = qc.gate_asset_name(spec, video_map)
+        self.assertEqual(len(found), 1)
+        self.assertIn("110d0b05", found[0])
+
+    def test_a_page_with_no_row_yet_passes(self):
+        spec = self.spec("content/ostep/vm-dialogue--index.md")
+        self.assertEqual(qc.gate_asset_name(spec, {}), [])
+
+
 class CoverageFloor(unittest.TestCase):
     def test_a_drop_fails_and_names_both_numbers(self):
         found = qc.coverage_floor_problem(17, 77)
