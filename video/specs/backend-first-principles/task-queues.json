@@ -1,0 +1,243 @@
+{
+ "id": "backend-first-principles/task-queues",
+ "book": "backend-first-principles",
+ "title": "Why a request should not wait for work it does not own (طوابير المهام)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter fourteen · Task queues (الفصل الرابع عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.566
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/task-queues--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-task-queues-p01",
+   "eyebrow": "الفصل الرابع عشر · الأعمال الخلفية",
+   "eyebrow_en": "Chapter fourteen · Background work",
+   "title": "طوابير المهام",
+   "title_en": "Why a request should not wait for the work",
+   "title_px": 104,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "لماذا يخرج بعض العمل من دورة الطلب، وكيف يعود إليه جوابه.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "أعمال تخرج من الطلب"
+    },
+    {
+     "value": "3",
+     "label": "أطراف: منتج ووسيط ومستهلك"
+    },
+    {
+     "value": "2",
+     "label": "ضمانتان: تأكيد وإعادة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "كل طلب له دورة حياة واحدة، وأي شيفرة تعمل خارجها تُسمّى عملًا خلفيًا. وفي هذا الفصل نفصل ما لا يخصّ الردّ عن الطلب، ثم نعيده إليه عبر طابور."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-p02",
+   "kicker": "ما العمل الخلفي",
+   "kicker_en": "What background work is",
+   "title": "ما يخرج من دورة الطلب",
+   "title_en": "Out of the request's lifecycle",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل شيفرة تعمل خارج دورة الطلب تُسمّى عملًا خلفيًا",
+    "لا يعتمد عليه الردّ، ولا يلزم أن ينتهي قبله",
+    "والسؤال ليس تقنيًا: هل الردّ صحيح بلا هذا العمل؟"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "العمل الخلفي هو كل شيفرة تعمل خارج دورة الطلب، لا يعتمد عليها الردّ ولا يلزم أن تنتهي قبله. والشرط ليس تقنيًا بل شرطي: هل هذا العمل ضروري لصحّة الردّ؟"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-p03",
+   "kicker": "قصة التسجيل",
+   "kicker_en": "The signup story",
+   "title": "بريد تحقّق في منتصف الطريق",
+   "title_en": "A verification email halfway through",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "المستخدم يكتب اسمه وبريده وكلمة مروره",
+    "الخادم يتحقق ويخزّن ويولّد رمز تحقّق",
+    "ثم يريد أن يرسل إليه بريد التحقّق",
+    "وهنا يستدعي مزوّدًا خارجيًا وينتظر جوابه"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "في التسجيل يتحقق الخادم من البيانات ويخزّنها ويولّد رمز تحقّق، ثم يريد أن يرسل البريد. وإرسال البريد ليس عملًا داخليًا: الخادم يستدعي مزوّدًا خارجيًا وينتظر جوابه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-p04",
+   "kicker": "داخل الطلب",
+   "kicker_en": "Inside the request",
+   "title": "حالتان، وكلتاهما سيئة",
+   "title_en": "Two outcomes, both bad",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "بلا معالجة: يفشل التسجيل بسبب خدمة لا تخصّه",
+    "وبمعالجة: تردّ بالنجاح ولا يصل بريد أبدًا",
+    "فالمستخدم ينتظر أمام شاشة بريدًا لن يأتي"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "إن أرسلت البريد داخل الطلب فلك حالتان، وكلتاهما سيئة. إمّا يفشل التسجيل بسبب خدمة لا علاقة لها به، وإمّا تردّ بالنجاح ولا يصل بريد أبدًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-p05",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "مهمة في طابور وردٌّ فوري",
+   "title_en": "A job in a queue, an instant reply",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "يجمع الخادم كل ما يحتاجه الإرسال ويحوّله إلى بيانات",
+    "يدفعه إلى طابور ثم يردّ فورًا بـ200 أو 201",
+    "وعملية أخرى تسحب المهمة وتستدعي المزوّد فعلًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الحل أن يجمع الخادم كل ما يحتاجه الإرسال، ويدفعه إلى طابور، ثم يردّ فورًا. وفي الجهة الأخرى عامل يسحب المهمة ويستدعي المزوّد، فإن فشل عادت المهمة إلى الطابور."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-p06",
+   "kicker": "ثلاثة أطراف",
+   "kicker_en": "Three parties",
+   "title": "المنتج والوسيط والمستهلك",
+   "title_en": "Producer, broker, consumer",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "المنتج: شيفرة تطبيقك تبني المهمة وتدفعها",
+    "الوسيط: الطابور الذي يحتفظ بها",
+    "المستهلك: عملية منفصلة تسحبها وتنفّذها"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "في الطريق ثلاثة أطراف: المنتج وهو شيفرة تطبيقك، والوسيط وهو الطابور، والمستهلك وهو عملية منفصلة. ولهذا يعبر العمل من عملية إلى أخرى، وطابور لكل نوع من المهام."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-p07",
+   "kicker": "التأكيد",
+   "kicker_en": "Acknowledgement",
+   "title": "مهلة الظهور",
+   "title_en": "The visibility timeout",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "المستهلك يؤكّد بعد النجاح فيحذف الوسيط المهمة",
+    "وإن سكت لا يعرف: أسقط العامل أم ما زال يعمل؟",
+    "فإن انقضت المهلة بلا تأكيد عادت المهمة لعامل آخر"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "حين يُتمّ المستهلك المهمة يرسل تأكيدًا فيحذفها الوسيط. وإن سكت فمهلة الظهور تنقضي بلا تأكيد، فتعود المهمة إلى الطابور ليأخذها عامل آخر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-p08",
+   "kicker": "أنواع المهام",
+   "kicker_en": "Kinds of jobs",
+   "title": "أربعة أشكال للعمل",
+   "title_en": "Four shapes of work",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "مهمة واحدة: بريد ترحيب بعد التحقّق",
+    "متسلسلة: ناتج مهمة مدخل للتالية",
+    "متكرّرة: تقرير أسبوعي كل أحد",
+    "دفعية: مجموعة كبيرة في تشغيل واحد"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "وللمهام أشكال أربعة: واحدة كبريد ترحيب بعد التحقّق، ومتسلسلة ناتجها مدخل للتالية. ومتكرّرة على جدول كتقرير أسبوعي، ودفعية تعالج مجموعة كبيرة في تشغيل واحد."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-task-queues-p09",
+   "kicker": "أمان التكرار",
+   "kicker_en": "Repeat safety",
+   "title": "قد تُنفَّذ المهمة مرتين",
+   "title_en": "A job may run twice",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "العامل قد يسقط قبل التأكيد فتعود المهمة",
+    "فلا خصم مكرّر ولا بريد ثانٍ ولا صفّ يُحذف مرتين",
+    "معاملة واحدة، أو بوابة على الحالة قبل العمل"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "قد تُنفَّذ المهمة أكثر من مرة، لأن العامل قد يسقط قبل أن يؤكّد. فصمّمها بحيث لا يُنتج تنفيذها مرتين أثرًا مضاعفًا، بمعاملة واحدة أو بوابة على الحالة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-task-queues-p10",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يجلبه الطابور",
+   "title_en": "What the queue buys you",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 22,
+   "items": [
+    "سرعة الردّ: لا انتظار لخدمة خارجية",
+    "الصمود: إعادة محاولة بفواصل متزايدة",
+    "وضوح المسؤولية: مكان يعيد العمل ويحاسبه"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الطابور يجلِب سرعة الردّ، وصمودًا لأن للمهام الفاشلة إعادة محاولة، ووضوحًا في المسؤولية. فالعمل الذي يجب أن ينجح له مكان يعيده ويحاسبه."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-task-queues-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Producers, consumers and acknowledgement",
+   "title": "المنتج والمستهلك والتأكيد",
+   "title_px": 96,
+   "byline": "القسم التالي: المنتج والمستهلك والتأكيد",
+   "url": "/book/backend-first-principles/task-queues/producer-and-consumer/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى الأطراف الثلاثة في الكود، وكيف يُبنى التأكيد على نجاح الدالة."
+  }
+ ]
+}

@@ -1,0 +1,223 @@
+{
+ "id": "backend-first-principles/scaling-part-2",
+ "book": "backend-first-principles",
+ "title": "Statelessness: what makes horizontal scaling work (لا شيء يعيش في نسخة واحدة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-two · Scaling, part two (الفصل الثاني والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.352
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/scaling-part-2--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-scaling-part-2-p01",
+   "eyebrow": "الفصل الثاني والعشرون · التوسيع",
+   "eyebrow_en": "Chapter twenty-two · Scaling",
+   "title": "لا شيء يعيش في نسخة واحدة",
+   "title_en": "Statelessness: what makes horizontal scaling work",
+   "title_px": 76,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "التوسيع الأفقي مسألة مكان، لا مسألة عدد.",
+   "stats": [
+    {
+     "value": "10",
+     "label": "نسخ بدل جهاز واحد"
+    },
+    {
+     "value": "1",
+     "label": "مخزن مشترك للجلسة"
+    },
+    {
+     "value": "0",
+     "label": "معلومة في مكان واحد"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "في الجزء الأول أضفنا أجهزة ووزّعنا الطلبات بينها، فبدا الأمر مسألة عدد. لكنه في الحقيقة مسألة مكان: كل ما كان في جهاز واحد صار في جهاز من عشرة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-part-2-p02",
+   "kicker": "ما يكسره التوسيع",
+   "kicker_en": "What scaling breaks",
+   "title": "الطلب التالي على جهاز آخر",
+   "title_en": "The next request lands elsewhere",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الطلب التالي قد يصل إلى جهاز آخر",
+    "لا يعرف شيئًا عمّا فعله سابقه",
+    "والمسألة ليست العدد بل المكان"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "التوسيع الأفقي يبدو مسألة عدد، وهو في الحقيقة مسألة مكان. فالطلب التالي قد يصل إلى جهاز لا يعرف شيئًا عمّا فعله سابقه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-part-2-p03",
+   "kicker": "الجلسة التي ضاعت",
+   "kicker_en": "The lost session",
+   "title": "نتيجة تعيش في نسخة واحدة",
+   "title_en": "A result living on one copy",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الخادم يتحقق ويحفظ النتيجة في ذاكرته",
+    "والنتيجة تعيش في النسخة الأولى وحدها",
+    "والطلب التالي يذهب إلى نسخة لا تعرفها"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "تتبّع مسار الدخول: الخادم يتحقق من البريد وكلمة المرور، ويحفظ نتيجة التحقّق في ذاكرته. وهذه النتيجة تعيش في النسخة الأولى وحدها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-part-2-p04",
+   "kicker": "خروج بلا سبب",
+   "kicker_en": "Logged out for no reason",
+   "title": "النسخة الثانية تراه زائرًا",
+   "title_en": "The second copy sees a stranger",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "النسخة الثانية لا تعرف شيئًا عن التحقّق",
+    "فيرى المستخدم نفسه خرج من الحساب",
+    "وقد يتكرّر ذلك مع كل نقرة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الطلب التالي يذهب إلى نسخة ثانية لا تعرف شيئًا عن ذلك التحقّق، فتعامله كزائر. عندها يرى المستخدم نفسه خرج من الحساب بلا سبب، وقد يتكرّر ذلك مع كل نقرة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-part-2-p05",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "تخرج الجلسة من الجهاز",
+   "title_en": "The session leaves the machine",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "لا يُخبر الموازن كل نسخة بما فعلت الأخرى",
+    "بل تخرج الجلسة من الجهاز",
+    "إلى مخزن مشترك تقرأ منه كل النسخ"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الحل ليس أن يُخبر الموازن كل نسخة بما فعلته الأخرى. بل أن تخرج الجلسة من الجهاز إلى مخزن مشترك تقرأ منه كل النسخ."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-part-2-p06",
+   "kicker": "الملف على قرص واحد",
+   "kicker_en": "A file on one disk",
+   "title": "صفحة مفقودة",
+   "title_en": "A missing page",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "صورة تُكتب على القرص المحلّي",
+    "والطلب التالي يذهب إلى نسخة أخرى",
+    "فلا يجد الملف ويعيد صفحة مفقودة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "المشكلة نفسها تظهر مع الملفات: صورة تُكتب على القرص المحلّي للنسخة التي استقبلت الطلب. والطلب التالي يذهب إلى نسخة أخرى فلا يجد الملف، ويعيد صفحة مفقودة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-part-2-p07",
+   "kicker": "الملفات أيضًا تخرج",
+   "kicker_en": "Files leave too",
+   "title": "مسار لا بايتات",
+   "title_en": "A path, not the bytes",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "إلى تخزين كائنات مشترك",
+    "ويبقى في القاعدة مسار الملف",
+    "ومعرّف من يملكه، لا بايتاته"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "فالملفات أيضًا تُخرج من الجهاز إلى تخزين كائنات مشترك. ويبقى في قاعدة البيانات مسار الملف ومعرّف من يملكه، لا بايتاته."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-part-2-p08",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "لا معلومة في مكان واحد",
+   "title_en": "No fact in one place",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الجلسة في مخزن مشترك",
+    "والملف في تخزين كائنات",
+    "والإعدادات في متغيّرات البيئة",
+    "والنسخة تُحذف وتُستبدل بلا خسارة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "القاعدة واحدة: لا تجعل أي معلومة تحتاجها الطلبات القادمة محفوظة في نسخة واحدة. الجلسة في مخزن مشترك، والملف في تخزين كائنات، والإعدادات في متغيّرات البيئة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-scaling-part-2-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "العدمية بالمعنى العملي",
+   "title_en": "Statelessness in practice",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "ليست غياب الحالة",
+    "بل غياب الحالة التي لا يستطيع غيرك رؤيتها",
+    "فتصير النسخ متشابهة في نظر المستخدم"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "هذه هي العدمية بالمعنى العملي: ليست غياب الحالة، بل غياب الحالة التي لا يستطيع غيرك رؤيتها. فتصير النسخ متشابهة تمامًا في نظر المستخدم."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-scaling-part-2-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Load balancer algorithms and health checks",
+   "title": "موازن الحِمل",
+   "title_px": 104,
+   "byline": "القسم التالي: من يستلم الطلب التالي",
+   "url": "/book/backend-first-principles/scaling-part-2/load-balancing/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى من يستلم الطلب التالي، وكيف يعرف الموازن أن نسخة تعطّلت."
+  }
+ ]
+}

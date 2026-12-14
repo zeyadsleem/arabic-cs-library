@@ -1,0 +1,185 @@
+{
+ "id": "backend-first-principles/real-time",
+ "book": "backend-first-principles",
+ "title": "Polling, then long polling (التحديث في الوقت الحقيقي)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-six · Real time (الفصل السادس والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.859
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/real-time--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-real-time-p01",
+   "eyebrow": "الفصل السادس والعشرون · الزمن الحقيقي",
+   "eyebrow_en": "Chapter twenty-six · Real time",
+   "title": "لماذا لا يكفي السؤال المتكرّر",
+   "title_en": "Polling, then long polling",
+   "title_px": 76,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "أن يرى المستخدم التغيير لحظة حدوثه، لا بعد ثانية.",
+   "stats": [
+    {
+     "value": "24",
+     "label": "طلبًا في ثلاث ثوانٍ"
+    },
+    {
+     "value": "8%",
+     "label": "منها حملت تغييرًا"
+    },
+    {
+     "value": "1s",
+     "label": "تأخير بدل الزمن الحقيقي"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "تريد أن يرى المستخدم التغيير لحظة حدوثه: مهمّة انتقلت إلى عمود آخر، أو رسالة وصلت. وأبسط ما يخطر في البال أن يسأل المتصفّح الخادم كل ثانية: هل تغيّر شيء؟"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-real-time-p02",
+   "kicker": "ما يعرفه كل من بنى لوحة",
+   "kicker_en": "What every dashboard builder knows",
+   "title": "يعمل عند ثلاثة مستخدمين",
+   "title_en": "It works for three users",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "كل ثانية طلب لكل مستخدم",
+    "وأكثرها يعود بجواب واحد: لا شيء جديد",
+    "ويبدو مقبولًا حتى يبدأ الحساب"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "السؤال المتكرّر يعمل ويبدو مقبولًا عند ثلاثة مستخدمين. ثم يبدأ الحساب: كل ثانية طلب لكل مستخدم، وأكثرها يعود بجواب واحد، لا شيء جديد."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-real-time-p03",
+   "kicker": "الحساب على السبورة",
+   "kicker_en": "The arithmetic",
+   "title": "ثمانية بالمئة فقط",
+   "title_en": "Only eight percent",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "متصفّحان يسألان على مدى ثلاث ثوانٍ",
+    "أربعة وعشرون طلبًا",
+    "واثنان فقط حملا تغييرًا فعليًّا"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "في الفيديو مثال صريح: متصفّحان يسألان على مدى ثلاث ثوانٍ، فأُرسل أربعة وعشرون طلبًا. واثنان فقط حملا تغييرًا فعليًّا، أي ثمانية بالمئة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-real-time-p04",
+   "kicker": "لماذا لا يصحّ",
+   "kicker_en": "Why it does not scale",
+   "title": "خادم يعمل ليقول لا جديد",
+   "title_en": "A server working to say nothing",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "الخادم يعمل بلا توقّف ليقول «لا جديد»",
+    "وقاعدة البيانات تُستجوب بلا داعٍ",
+    "والزمن الحقيقي تأخير ثانية كاملة",
+    "والطريقة تصلح لعدد صغير لا لمنتج بآلاف الجلسات"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "النتيجة أن الطريقة صالحة لعدد صغير من المستخدمين، وغير صالحة لمنتج فيه آلاف الجلسات. فالخادم يعمل بلا توقّف ليقول لا جديد، وقاعدة البيانات تُستجوب بلا داعٍ."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-real-time-p05",
+   "kicker": "ما يعنيه الزمن الحقيقي",
+   "kicker_en": "What real time means",
+   "title": "أن ينقلب السؤال",
+   "title_en": "The question turns around",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "لا يلزم أن يصير كل شيء فوريًّا",
+    "بل أن ينتقل التغيير دون أن يسأل المتصفّح",
+    "فبدل أن يسأل العميل، يخبره الخادم"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "ليس المطلوب أن يصير كل شيء فوريًّا، بل أن ينتقل التغيير من الخادم إلى المتصفّح دون أن يسأل المتصفّح. أي أن العلاقة تنقلب: بدل أن يسأل العميل، يخبره الخادم."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-real-time-p06",
+   "kicker": "ثلاثة أشكال",
+   "kicker_en": "Three shapes",
+   "title": "اتجاه واحد واتجاهان",
+   "title_en": "One direction, then two",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "طلب مفتوح يستقبل بثًّا في اتجاه واحد",
+    "أو قناة ذات اتجاهين",
+    "ثم كلفة إبقاء ملايين الاتصالات مفتوحة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "وهذا يفتح ثلاثة أشكال للاتصال: طلب مفتوح يستقبل بثًّا في اتجاه واحد، أو قناة ذات اتجاهين. ثم ما يترتّب على إبقاء ملايين الاتصالات مفتوحة من كلفة وتنسيق."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-real-time-p07",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "السؤال المتكرّر ميزانية",
+   "title_en": "Polling is a budget",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "كل سؤال يكلّف خادمًا واستعلامًا",
+    "وأكثره يعود بلا جديد",
+    "فاسأل عن التغيير، أو دع الخادم يخبرك"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "كل سؤال يكلّف خادمًا واستعلامًا، وأكثره يعود بلا جديد. فإمّا أن تسأل عن التغيير وحده، وإمّا أن تدع الخادم يخبرك."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-real-time-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Server-sent events",
+   "title": "الأحداث المُرسَلة من الخادم",
+   "title_px": 84,
+   "byline": "القسم التالي: بثّ في اتجاه واحد",
+   "url": "/book/backend-first-principles/real-time/server-sent-events/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى الشكل الأول: الأحداث المُرسَلة من الخادم، وكيف يبقى الطلب مفتوحًا."
+  }
+ ]
+}

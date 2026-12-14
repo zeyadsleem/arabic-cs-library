@@ -1,0 +1,222 @@
+{
+ "id": "backend-first-principles/twelve-factor",
+ "book": "backend-first-principles",
+ "title": "The contract your backend already signed (التطبيق ذو الاثني عشر عاملاً)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-eight · Twelve-factor (الفصل الثامن والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.226
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/twelve-factor--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-twelve-factor-p01",
+   "eyebrow": "الفصل الثامن والعشرون · الاثنا عشر عاملاً",
+   "eyebrow_en": "Chapter twenty-eight · Twelve-factor",
+   "title": "الاثنا عشر عاملاً",
+   "title_en": "The contract your backend already signed",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "اثنا عشر حكمًا كتبها فريق هيروكو سنة ٢٠١١.",
+   "stats": [
+    {
+     "value": "12",
+     "label": "عاملاً في العقد"
+    },
+    {
+     "value": "2011",
+     "label": "سنة نشره"
+    },
+    {
+     "value": "1",
+     "label": "عقد بين تطبيقك والمنصّة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "اتخذت هذه السلسلة قرارات كثيرة دون أن تدافع عنها: التهيئة في متغيّرات البيئة، والسجلّات إلى المخرجات. وجاء وقت تسمية المصدر الذي جاءت منه كلها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-p02",
+   "kicker": "المصدر",
+   "kicker_en": "The source",
+   "title": "اثنا عشر حكمًا من ٢٠١١",
+   "title_en": "Twelve rules from 2011",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "اسمه التطبيق ذو الاثني عشر عاملاً",
+    "اثنا عشر حكمًا من فريق هيروكو سنة ٢٠١١",
+    "وملخّصها عقد بين تطبيقك والمنصّة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "اسمه التطبيق ذو الاثني عشر عاملاً: اثنا عشر حكمًا كتبها فريق هيروكو سنة ألفين وأحد عشر. وملخّصها في سطرين: عقد بين تطبيقك والمنصّة التي تشغّله."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-p03",
+   "kicker": "ما يقوله العقد",
+   "kicker_en": "What the contract says",
+   "title": "أي آلة وأي منصّة وأي زميل",
+   "title_en": "Any machine, any platform, any colleague",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "ما يجب أن يكون صحيحًا في تطبيقك",
+    "حتى تشغّله أي آلة وأي منصّة",
+    "وزميل جديد دون مفاجآت"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "العقد يقول ما يجب أن يكون صحيحًا في تطبيقك، حتى تشغّله أي آلة وأي منصّة. وأي زميل جديد دون مفاجآت."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-p04",
+   "kicker": "المشكلة التي كُتب لها",
+   "kicker_en": "The problem it answers",
+   "title": "كل شيء باليد",
+   "title_en": "Everything by hand",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "استئجار خادم ثم تنصيب نظام التشغيل واللغة والقاعدة",
+    "ثم نسخ الشيفرة وتحرير الإعدادات عليه",
+    "فكل خادم فريد لا يُعاد إنتاجه"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "قبل ذلك التاريخ كان النشر يعني استئجار خادم، ثم تنصيب كل شيء باليد. ثم نسخ الشيفرة وتحرير الإعدادات على الخادم نفسه، فكان كل خادم فريدًا لا يُعاد إنتاجه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-p05",
+   "kicker": "خادم ندفة ثلج",
+   "kicker_en": "A snowflake server",
+   "title": "فريد ومستحيل الإعادة",
+   "title_en": "Unique, impossible to rebuild",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "كل خطوة فيه مرّت بيد إنسان",
+    "وإن مات الجهاز أعدت العمل من الذاكرة",
+    "وإن انضمّ مطوّر قال: تعمل على جهازي"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "كل خادم بُني بهذه الطريقة خادم ندفة ثلج: فريد، ومستحيل إعادة إنتاجه لأن كل خطوة فيه مرّت بيد إنسان. وإن مات الجهاز أعدت العمل من الذاكرة، وإن انضمّ مطوّر جديد قال: تعمل على جهازي."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-p06",
+   "kicker": "الانجراف",
+   "kicker_en": "Erosion",
+   "title": "تتوقف بلا تغيير في الشيفرة",
+   "title_en": "It stops with no code change",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "لا أحد يغيّر الشيفرة",
+    "ومع ذلك تتوقف عن العمل بعد شهور",
+    "لأن النظام حُدّث أو من بناها غادر"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "ولهذا الانهيار البطيء اسم في الوثيقة: انجراف البرمجيات. لا أحد يغيّر الشيفرة، ومع ذلك تتوقف عن العمل بعد شهور، لأن النظام حُدّث أو لأن من بنى كل ذلك غادر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-p07",
+   "kicker": "من يحترمها اليوم",
+   "kicker_en": "Who follows it now",
+   "title": "عرف لا يُذكر مصدره",
+   "title_en": "A convention nobody names",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "دوكر يفترضها وكوبرنيتس يفترضها",
+    "والمنصّات المُدارة كذلك",
+    "وصارت عرفًا لا يحتاج ذكر المصدر"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "كل منصّة تنشر عليها اليوم تفترض هذه القواعد، مباشرة أو بالواسطة: دوكر وكوبرنيتس والمنصّات المُدارة. صارت عرفًا لدرجة أن أحدًا لم يعد يحتاج إلى ذكر المصدر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-twelve-factor-p08",
+   "kicker": "ما ليست هي",
+   "kicker_en": "What it is not",
+   "title": "ليست قائمة بكل ما هو جيّد",
+   "title_en": "Not a list of everything good",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "لا تدور حول عدم التكرار والبساطة",
+    "بل حول ما تحتاجه المنصّة لتشغيلك",
+    "وتوسّعك وتحديثك"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "وهي ليست قائمة بكل ما هو جيّد في البرمجيات، ولا تدور حول مبادئ مثل عدم تكرار نفسك. بل حول ما تحتاجه المنصّة لتشغّلك وتوسّعك."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-twelve-factor-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "عقد وقّعته مسبقًا",
+   "title_en": "A contract you already signed",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "قرارات السلسلة كلها من هذا العقد",
+    "والمنصّة تفترضه من تحت",
+    "فاعرفه بدل أن تكتشفه في الإنتاج"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "قرارات هذه السلسلة كلها من هذا العقد، والمنصّة تفترضه من تحت. فاعرفه بدل أن تكتشفه في الإنتاج."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-twelve-factor-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "One codebase and its dependencies",
+   "title": "قاعدة كود واحدة والاعتماديات",
+   "title_px": 76,
+   "byline": "القسم التالي: قاعدة كود واحدة والاعتماديات",
+   "url": "/book/backend-first-principles/twelve-factor/codebase-and-dependencies/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نبدأ بالعامل الأول: قاعدة كود واحدة، ثم الاعتماديات المعلنة."
+  }
+ ]
+}

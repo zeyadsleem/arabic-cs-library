@@ -1,0 +1,203 @@
+{
+ "id": "backend-first-principles/testing",
+ "book": "backend-first-principles",
+ "title": "The point of a test: catching regressions (غاية الاختبار)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-seven · Testing (الفصل السابع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.413
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/testing--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-testing-p01",
+   "eyebrow": "الفصل السابع والعشرون · الاختبار",
+   "eyebrow_en": "Chapter twenty-seven · Testing",
+   "title": "غاية الاختبار",
+   "title_en": "The point of a test: catching regressions",
+   "title_px": 104,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "برنامج آخر يشغّل برنامجك، ويقول ما حدث.",
+   "stats": [
+    {
+     "value": "0",
+     "label": "اختبار في خمسة وعشرين فيديو"
+    },
+    {
+     "value": "1",
+     "label": "غاية: منع الارتداد"
+    },
+    {
+     "value": "2",
+     "label": "ثقة زائفة من اختبار ناقص"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "لم يُكتب اختبار واحد في السلسلة حتى هذه الحلقة، وكان ذلك اختيارًا لا سهوًا. والسبب أن الاختبار المتعجَّل أو الناقص أضرّ من غيابه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-p02",
+   "kicker": "لماذا لا اختبار",
+   "kicker_en": "Why none was written",
+   "title": "ثقة زائفة",
+   "title_en": "False confidence",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الاختبار الناقص يعطي ثقة زائفة في كودك",
+    "فتظنّ ما لم تُثبته",
+    "والغياب أصدق من ثقة كاذبة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الاختبار المتعجَّل أو الناقص يعطيك ثقة زائفة في كودك، فتظنّ ما لم تُثبته. ولهذا كان الغياب أصدق من ثقة كاذبة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-p03",
+   "kicker": "ما هو الاختبار",
+   "kicker_en": "What a test is",
+   "title": "برنامج يشغّل برنامجك",
+   "title_en": "A program that runs your program",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "يعطي مدخلات قرّرتها سابقًا",
+    "وينظر في المخرجات",
+    "فإن خالفت ما تتوقّعه صرخ"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الاختبار في أبسط تعريفه برنامج آخر يشغّل برنامجك ويقول ما حدث. يُعطي مدخلات قرّرتها سابقًا، وينظر في المخرجات، فإن خالفت ما تتوقّعه صرخ."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-p04",
+   "kicker": "الحدّ الأدنى",
+   "kicker_en": "The minimum",
+   "title": "دالّة وشرط",
+   "title_en": "A function and a condition",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "دالّة تُنادي جزءًا من خدمتك",
+    "وشرط يقول: إن لم يكن الناتج كذا فارجع خطأً",
+    "هذا اختبار بلا مكتبة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "لو لم تكن هناك أي مكتبة، لكفى أن تكتب دالّة تُنادي جزءًا من خدمتك. ثم شرطًا يقول: إن لم يكن الناتج كذا فارجع خطأً، وهذا اختبار."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-p05",
+   "kicker": "ما جاءت به المكتبات",
+   "kicker_en": "What libraries add",
+   "title": "تحلّ المشكلة مرّة",
+   "title_en": "Solved once, for everyone",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "كتابة الشروط والأدوات يدويًّا لا تتوسّع",
+    "فالمكتبة تحلّ المشكلة مرّة",
+    "وتترك لك مشكلتك"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "ما جاءت المكتبات إلا لأن كتابة الشروط وأدوات التشغيل والبدائل يدويًّا في كل مرّة لا تتوسّع. فالمكتبة تحلّ المشكلة مرّة، وتترك لك مشكلتك."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-p06",
+   "kicker": "ما يعطيه المشغّل",
+   "kicker_en": "What the runner gives",
+   "title": "الملف والسطر والفرق",
+   "title_en": "File, line, and the difference",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "يجد ملفات الاختبار في المستودع كله",
+    "ويبني منها برنامجًا له دالّة رئيسية",
+    "وعند الفشل يطبع الملف والسطر وما أراده وما وجده"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "المشغّل يجد ملفات الاختبار في المستودع كله، ويبني منها برنامجًا له دالّة رئيسية، ثم يشغّله ويجمع النتائج. ولذلك يطبع لك عند الفشل اسم الملف والسطر، وما أراده وما وجده."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-testing-p07",
+   "kicker": "الغاية الحقيقية",
+   "kicker_en": "The real purpose",
+   "title": "منع الارتداد",
+   "title_en": "Catching regressions",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "شيء أصلحته سابقًا يعود فيكسر بصمت",
+    "ومجموعة تعمل في التكامل المستمر تكشفه",
+    "لحظة فتح التغيير لا حين يشكو مستخدم"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "كل ما سيأتي في هذا الفصل تفريع على غاية واحدة: منع الارتداد، أي أن شيئًا أصلحته سابقًا يعود فيكسر بصمت. ومع مجموعة اختبارات تعمل في التكامل المستمر، تعرف لحظة فتح التغيير أنه يكسر ما كان سليمًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-testing-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "برنامج لا طقس",
+   "title_en": "A program, not a ritual",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الاختبار برنامج يشغّل برنامجك",
+    "وغايته منع الارتداد لا رفع رقم في تقرير",
+    "والثقة بلا إثبات أغلى من الغياب"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الاختبار برنامج لا طقس، وغايته منع الارتداد لا رفع رقم في تقرير. والثقة بلا إثبات أغلى من الغياب."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-testing-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Unit and integration tests",
+   "title": "اختبارات الوحدة والتكامل",
+   "title_px": 84,
+   "byline": "القسم التالي: أين يقف الاختبار وأين يبدأ التكامل",
+   "url": "/book/backend-first-principles/testing/unit-and-integration/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نفرّق بين اختبار الوحدة والتكامل، وأين يقف كل منهما."
+  }
+ ]
+}

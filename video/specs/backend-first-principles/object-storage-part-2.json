@@ -1,0 +1,205 @@
+{
+ "id": "backend-first-principles/object-storage-part-2",
+ "book": "backend-first-principles",
+ "title": "Multipart uploads: why one PUT is not enough (معرّف الرفع)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-five · Object storage, part two (الفصل الخامس والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.958
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/object-storage-part-2--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-object-storage-part-2-p01",
+   "eyebrow": "الفصل الخامس والعشرون · الرفع",
+   "eyebrow_en": "Chapter twenty-five · Uploads",
+   "title": "خطوتان بدل خطوة",
+   "title_en": "Multipart uploads: why one PUT is not enough",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "مكان يُحجز فيه الملف، ثم إعلان أن الرفع تمّ.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "خطوتان لكل رفع"
+    },
+    {
+     "value": "3",
+     "label": "حالات للملف"
+    },
+    {
+     "value": "1",
+     "label": "صفّ معلّق يفصلها"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "بقي سؤال من الجزء الأول: ماذا يحدث بين أن يبدأ المستخدم الرفع وأن ينتهي؟ الجواب ليس خطوة واحدة، بل خطوتان: مكان يُحجز فيه الملف، ثم إعلان أن الرفع تمّ."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-part-2-p02",
+   "kicker": "ما بقي",
+   "kicker_en": "What was left",
+   "title": "من البداية إلى النهاية",
+   "title_en": "Between start and finish",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "لماذا يخرج الملف من خادمك",
+    "وكيف يُوقّع رابط رفع مباشر",
+    "وكيف تُمنع الكتابة الصامتة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "في الجزء الأول عرفنا لماذا يخرج الملف من خادمك، وكيف يُوقّع رابط رفع مباشر، وكيف تُمنع الكتابة الصامتة. وبقي السؤال: ما بين البداية والنهاية."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-part-2-p03",
+   "kicker": "لماذا خطوتان",
+   "kicker_en": "Why two steps",
+   "title": "انقطاع قابل للتعامل",
+   "title_en": "An interruption you can handle",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الفصل بين الخطوتين يجعل الانقطاع قابلًا للتعامل",
+    "فتعرف ما لم يكتمل",
+    "وتنظّفه لاحقًا بلا تخمين"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الفصل بين الخطوتين هو ما يجعل الانقطاع في المنتصف قابلًا للتعامل. فتعرف ما لم يكتمل، وتنظّفه لاحقًا بلا تخمين."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-part-2-p04",
+   "kicker": "تشبيه إدارة النسخ",
+   "kicker_en": "Version control, again",
+   "title": "مجلّد ثم تجهيز ثم تثبيت",
+   "title_en": "Work, stage, commit",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "شغل في المجلّد",
+    "ثم منطقة التجهيز",
+    "ثم التثبيت",
+    "والملف بين المرحلتين موجود لكنه ليس نهائيًّا"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "يشبّه المؤلف الأمر بإدارة النسخ: عندك شغل في المجلّد، ثم تُضيفه إلى منطقة التجهيز، ثم تُثبّته. والملف بين المرحلتين موجود، لكنه ليس نهائيًّا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-part-2-p05",
+   "kicker": "الصفّ المعلّق",
+   "kicker_en": "The pending row",
+   "title": "موجود ولا يُعرض",
+   "title_en": "There, but not shown",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الملف في الحاوية",
+    "والصفّ في قاعدة البيانات معلّق",
+    "فلا تعتمده ولا تعرضه"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "كذلك الملف المرفوع: هو في الحاوية، لكن الصفّ في قاعدة البيانات ما يزال معلّقًا. والصفّ المعلّق يعني أن الرفع لم يكتمل، فلا تعتمده ولا تعرضه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-part-2-p06",
+   "kicker": "لماذا الفصل ضروري",
+   "kicker_en": "Why the split matters",
+   "title": "ثلاثة أشياء تنقطع",
+   "title_en": "Three ways it breaks",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الرفع قد ينقطع بعد أول جزء",
+    "والمتصفّح قد يُغلق",
+    "وقد ينجح التخزين ويفشل الإعلان عندك"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "هذا الفصل ضروري لأن الرفع قد ينقطع بعد أول جزء، ولأن المتصفّح قد يُغلق. ولأن العملية قد تنجح عند التخزين ويفشل الإعلان عندك."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-part-2-p07",
+   "kicker": "لو كان خطوة واحدة",
+   "kicker_en": "If it were one step",
+   "title": "لا تمييز بين حالتين",
+   "title_en": "No way to tell two states apart",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "صفّ بلا ملف أو ملف بلا صفّ",
+    "ولا طريقة للتمييز",
+    "بين «لم يبدأ» و«بدأ ولم ينته»"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "ولو كان الرفع خطوة واحدة، لكان كل انقطاع يعني إمّا صفًّا بلا ملف أو ملفًّا بلا صفّ. ولا طريقة للتمييز بين لم يبدأ، وبدأ ولم ينته."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-object-storage-part-2-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ثلاث حالات لا أكثر",
+   "title_en": "Three states, no more",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "شغل قائم",
+    "ثم مجهّز",
+    "ثم مثبَّت",
+    "والتغييرات المجهّزة ليست مثبَّتة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "ثلاث حالات لا أكثر: شغل قائم، ثم مجهّز، ثم مثبَّت. والتغييرات المجهّزة ليست مثبَّتة، وهذا هو الفرق الذي يحمي بياناتك."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-object-storage-part-2-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Uploads straight from the browser",
+   "title": "الرفع من المتصفّح مباشرةً",
+   "title_px": 76,
+   "byline": "القسم التالي: الرفع من المتصفّح إلى التخزين",
+   "url": "/book/backend-first-principles/object-storage-part-2/browser-uploads/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى كيف يرفع المتصفّح إلى التخزين مباشرةً، وما يبقى على خادمك."
+  }
+ ]
+}

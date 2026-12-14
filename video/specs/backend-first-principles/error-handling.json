@@ -1,0 +1,243 @@
+{
+ "id": "backend-first-principles/error-handling",
+ "book": "backend-first-principles",
+ "title": "The kinds of errors a backend meets (معالجة الأخطاء)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter sixteen · Error handling (الفصل السادس عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.171
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/error-handling--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-error-handling-p01",
+   "eyebrow": "الفصل السادس عشر · معالجة الأخطاء",
+   "eyebrow_en": "Chapter sixteen · Error handling",
+   "title": "معالجة الأخطاء",
+   "title_en": "The kinds of errors a backend meets",
+   "title_px": 104,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "السؤال ليس هل سيقع خطأ، بل ما ستفعله حين يقع.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أنواع للأخطاء"
+    },
+    {
+     "value": "1",
+     "label": "معالج أخير يراها كلها"
+    },
+    {
+     "value": "500",
+     "label": "لما لا تعرف تصنيفه"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "السؤال في الخلفية ليس هل سيقع خطأ، بل ما ستفعله حين يقع. وفي هذا الفصل نعرف أنواع الأخطاء، ثم نجمعها في مكان واحد يترجمها إلى ردود."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-handling-p02",
+   "kicker": "العقلية قبل الأدوات",
+   "kicker_en": "Mindset before tools",
+   "title": "انتظر الأسوأ",
+   "title_en": "Expect the worst",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "استعلامات ستفشل وخدمات ستتأخّر",
+    "ومستخدمون سيرسلون ما لا تتوقّعه",
+    "ومنطق عمل سيقابل حالات حافة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "لا يبدأ هذا الدرس بأداة ولا بمكتبة، بل بعقلية: أن تنتظر الأسوأ وتعرف كيف يبدو. فالاستعلامات ستفشل، والخدمات ستتأخّر، والمستخدمون سيرسلون ما لا تتوقّعه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-handling-p03",
+   "kicker": "الأخطر",
+   "kicker_en": "The most dangerous",
+   "title": "خطأ لا يُسقط شيئًا",
+   "title_en": "An error that crashes nothing",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "التطبيق لا يسقط والشيفرة تعمل والنتيجة خاطئة",
+    "خصم يُطبَّق مرتين فيصير الشحن بالسالب",
+    "وقد يعيش أسابيع بلا أن يلاحظه أحد"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "أخطر الأنواع هو الخطأ المنطقي: التطبيق لا يسقط، والشيفرة تعمل، والنتيجة خاطئة. خصم يُطبَّق مرتين فيصير الشحن بالسالب، والمتجر يخسر في كل عملية بيع."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-handling-p04",
+   "kicker": "قاعدة البيانات",
+   "kicker_en": "Database errors",
+   "title": "من الانقطاع إلى القيد",
+   "title_en": "From outage to constraint",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "اتصال مقطوع أو خادم مثقل أو مجمّع مستنفد",
+    "انتهاك قيد تفرّد أو مفتاح أجنبي",
+    "واستعلام خاطئ أو ثقيل ينتهي بمهلة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "أخطاء قاعدة البيانات قادرة على إسقاط النظام كله، وأولها خطأ الاتصال فيردّ التطبيق خمسمئة. ثم انتهاك القيد: بريد موجود أو مفتاح أجنبي، ثم خطأ الاستعلام أو مهلته."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-handling-p05",
+   "kicker": "ما لا تملكه",
+   "kicker_en": "What you do not own",
+   "title": "نقاط فشل خارج حدودك",
+   "title_en": "Failure points beyond your walls",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الشبكة والمهل وفشل تحويل الأسماء",
+    "بيانات اعتماد أو صلاحيات مرفوضة",
+    "تجاوز حدّ الاستخدام أو توقّف الخدمة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "كل مزوّد خارجي تعتمد عليه نقطة فشل لا تتحكّم فيها، ولا يمكنك أن تستغني عنها. والأسباب تتكرّر: الشبكة والمهل، والصلاحيات، وتجاوز حدّ الاستخدام، وتوقّف الخدمة نفسها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-handling-p06",
+   "kicker": "خط الدفاع الأول",
+   "kicker_en": "The first line of defence",
+   "title": "ما تملك أنت قواعده",
+   "title_en": "The rules you own",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "المستخدم يرسل ما لا يطابق قواعدك",
+    "فتفرضها عند المدخل: صيغة وحدود وحقول إلزامية",
+    "وكل ما لا يطابق يعود بـ400 ورسالة تصلحه"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "أسهل الأنواع خطأ الإدخال، لأنك أنت من يملك القواعد فتفرضها عند المدخل. وكل ما لا يطابق يعود بأربعمئة ورسالة تقول ما يجب إصلاحه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-handling-p07",
+   "kicker": "حدود الخطأ",
+   "kicker_en": "Error boundaries",
+   "title": "لا كل خطأ يُعالج حيث يقع",
+   "title_en": "Not every error is handled where it happens",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "بعض الأخطاء تحتاج سياقًا أكبر: أي طلب وأي مستخدم",
+    "عملية ومهلة وطابور يحمي كل خدمة جيرانها",
+    "فعطل في واحدة لا يمرّ إلى الأخرى"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "لا كل خطأ يُعالج في مكان وقوعه، فبعضه يحتاج سياقًا أكبر: أي طلب وأي مستخدم. والعملية المنفصلة والمهلة والطابور تحمي جيرانها، فعطل في خدمة لا يمرّ إلى أخرى."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-handling-p08",
+   "kicker": "المصيدة الأخيرة",
+   "kicker_en": "The last trap",
+   "title": "طبقة واحدة ترى كل شيء",
+   "title_en": "One layer that sees everything",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "المسار: توجيه ثم معالج ثم خدمة ثم مستودع",
+    "والخطأ قد يظهر في أي واحدة منها",
+    "فتُرفع كلها إلى برمجية وسيطة واحدة",
+    "تُصنَّف فيها وتُبنى الردود في مكان واحد"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "المسار يبدأ بالتوجيه، ثم المعالج، ثم خدمة تنسّق، ثم مستودع ينفّذ استعلامًا. وكل خطأ في هذه الطبقات يُرفع إلى برمجية وسيطة واحدة تصنّفه وتبني الردّ."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-error-handling-p09",
+   "kicker": "مثال واحد",
+   "kicker_en": "One example",
+   "title": "ثلاثة أخطاء من ثلاث طبقات",
+   "title_en": "Three errors from three layers",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "اسم من سبع مئة حرف: التحقق يرفضه",
+    "اسم مطابق لكتاب موجود: خطأ تفرّد",
+    "معرّف غير موجود: لا صفوف",
+    "والثلاثة تخرج من المكان نفسه بثلاثة ردود"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "في طلب واحد لإنشاء كتاب يمكن أن تقع ثلاثة أخطاء: اسم أطول من الحد، واسم موجود، ومعرّف غير موجود. والثلاثة تصعد إلى المكان نفسه، وتخرج منه بثلاثة ردود مختلفة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-error-handling-p10",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "لا مسار يفلت",
+   "title_en": "No path escapes",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "خطأ الإدخال 400 برسائل الحقول",
+    "التفرّد 400، والمورد غير الموجود 404",
+    "وما لا تعرف تصنيفه يبقى 500 برسالة عامة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "خطأ الإدخال يعود بأربعمئة مع رسائل الحقول، والتفرّد بأربعمئة، والمورد غير الموجود بأربعمئة وأربعة. وما لا تعرف كيف تصنّفه يبقى خمسمئة برسالة عامة، وهذه هي القيمة: لا مسار يفلت."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-error-handling-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Preventing errors and catching them early",
+   "title": "منع الأخطاء وكشفها مبكرًا",
+   "title_px": 84,
+   "byline": "القسم التالي: أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ",
+   "url": "/book/backend-first-principles/error-handling/preventing-and-detecting/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نبدأ من أخطاء الإعدادات، ثم كيف يُكشف الخطأ قبل أن ينتشر."
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "id": "backend-first-principles/configuration",
+ "book": "backend-first-principles",
+ "title": "What configuration is, and what it is not (إدارة الإعدادات)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter seventeen · Configuration (الفصل السابع عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 6.01
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/configuration--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-configuration-p01",
+   "eyebrow": "الفصل السابع عشر · الإعدادات",
+   "eyebrow_en": "Chapter seventeen · Configuration",
+   "title": "إدارة الإعدادات",
+   "title_en": "What configuration is, and what it is not",
+   "title_px": 104,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "كل ما يغيّر سلوك الخلفية دون أن يتغيّر الكود.",
+   "stats": [
+    {
+     "value": "6",
+     "label": "أنواع من الإعدادات"
+    },
+    {
+     "value": "3",
+     "label": "أسئلة لكل نوع"
+    },
+    {
+     "value": "1",
+     "label": "مسار واضح يكفي"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "الإعدادات هي كل ما يغيّر سلوك الخلفية دون أن يتغيّر الكود، وهي أوسع مما تظنّ. وفي هذا الفصل نرى أنواعها، ولماذا صارت إدارتها جزءًا من هندسة الخلفية."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-p02",
+   "kicker": "أوسع من رابط",
+   "kicker_en": "Wider than a URL",
+   "title": "ليست رابط القاعدة ومفاتيحها",
+   "title_en": "Not just the database URL",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 16,
+   "items": [
+    "مهل الاتصال وعلى أي منفذ يعمل التطبيق",
+    "بأي مفاتيح يتحدّث إلى مزوّد الدفع",
+    "أي ميزة جديدة تُفتح لأي مستخدم",
+    "وكم يستمرّ الجلسة قبل أن تنتهي"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "كثير من الفرق تظنّ الإعدادات رابط قاعدة البيانات ومفاتيح الخدمات، ثم تكتشف أنها أوسع. فمنها المنفذ والمهل، وأعلام الميزات، ومدة الجلسة، وحدود العمل."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-p03",
+   "kicker": "مثال المتجر",
+   "kicker_en": "A shop's settings",
+   "title": "ما تحمله إعدادات متجر",
+   "title_en": "What a shop carries",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "اتصال القاعدة: المضيف والمنفذ والمستخدم والمهل",
+    "مفاتيح مزوّد الدفع",
+    "أعلام الميزات: صفحة الشراء الجديدة ولمن",
+    "حجم مجمّع الاتصالات ومدّة الجلسة",
+    "والحدّ الأقصى لقيمة الطلب للمستخدم"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "خذ متجرًا إلكترونيًّا: إعداداته اتصال القاعدة ومهلها، ومفاتيح الدفع، وأعلام الميزات ولمن تُفتح. ومعها حجم مجمّع الاتصالات، ومدة الجلسة، والحدّ الأقصى لقيمة الطلب."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-p04",
+   "kicker": "ليست من نوع واحد",
+   "kicker_en": "Not one kind",
+   "title": "أنواع تختلف في طبيعتها",
+   "title_en": "Kinds that differ in nature",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "سرّي، وتسريبه يكلّف مالًا أو بيانات",
+    "غير سرّي لكنه يتحكّم في السلوك أثناء العمل",
+    "يتغيّر كل يوم أو مرّة في الشهر",
+    "واحد في كل البيئات، أو يجب أن يختلف بينها"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "وليست كل الإعدادات من نوع واحد: بعضها سرّي، وبعضها يتحكّم في السلوك أثناء العمل. وبعضها يتغيّر كل يوم، وبعضها واحد في كل البيئات وبعضها يجب أن يختلف."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-p05",
+   "kicker": "أسئلة التصميم",
+   "kicker_en": "The design questions",
+   "title": "ثلاثة أسئلة قبل التخزين",
+   "title_en": "Three questions first",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كيف تخزّن كل نوع",
+    "من يملك حقّ قراءته",
+    "وأي بيئة تراه"
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "ومن هنا يبدأ التصميم الحقيقي بثلاثة أسئلة: كيف تخزّن كل نوع، ومن يملك قراءته، وأي بيئة تراه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-p06",
+   "kicker": "لماذا الآن",
+   "kicker_en": "Why now",
+   "title": "الأنظمة الموزّعة",
+   "title_en": "Distributed systems",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "خلفية اليوم خدمة داخل نظام لا برنامج وحيد",
+    "قواعد وكاشات وطوابير وتكاملات ومصادقة وبريد",
+    "وكل نقطة اتصال تحتاج إعدادًا وفشلًا يُعالج"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "صارت الإدارة مهمّة الآن لأن الأنظمة موزّعة: خدمة في نظام فيه قواعد وكاشات وطوابير وتكاملات. وكل نقطة اتصال تحتاج إعدادًا، وفشلًا يُعالج، وأداءً يُحسّن، وأمنًا يُحفظ."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-p07",
+   "kicker": "فوضى الإعدادات",
+   "kicker_en": "Configuration chaos",
+   "title": "ما ينتهي إليه من لا يملك مسارًا",
+   "title_en": "What no path leads to",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "قيم مكتوبة باليد ومتناثرة في الكود",
+    "وسلوك مختلف بين البيئات",
+    "وأسرار مكشوفة",
+    "وتصحيح أخطاء بلا معرفة أي قيمة سبّبت العطل"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "ومن لا يملك مسارًا واضحًا ينتهي إلى فوضى الإعدادات: قيم باليد في الكود، وسلوك مختلف بين البيئات. ومعها أسرار مكشوفة، وتصحيح خطأ لا تعرف فيه أي قيمة سبّبت العطل."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-configuration-p08",
+   "kicker": "الثمن",
+   "kicker_en": "The cost",
+   "title": "خطأ الواجهة وخطأ الخلفية",
+   "title_en": "Front end versus back end",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "خطأ الواجهة يعرض ميزة في غير موضعها",
+    "وخطأ الخلفية قد يكشف بيانات العملاء",
+    "أو ينفّذ دفعًا بمبلغ خاطئ أو يُسقط المنصّة",
+    "فالإدارة جزء من الهندسة لا ملحق إداري"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الثمن مختلف: خطأ الواجهة يعرض ميزة في غير موضعها. وخطأ الخلفية قد يكشف بيانات العملاء أو يُسقط المنصّة، فالإدارة جزء من الهندسة لا ملحق إداري."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-configuration-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يستحقّ التذكّر",
+   "title_en": "What is worth remembering",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الإعدادات سلوك لا كود",
+    "وأنواعها مختلفة ولكل نوع أسئلة",
+    "والفوضى أغلى من مسار واضح يُقرأ في كل بيئة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الإعدادات سلوك لا كود، وأنواعها مختلفة ولكل نوع أسئلة. والفوضى أغلى من مسار واضح يُكتب مرّة ويُقرأ في كل بيئة."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-configuration-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Feature flags, business rules and per-region settings",
+   "title": "أعلام الميزات وقواعد العمل",
+   "title_px": 84,
+   "byline": "القسم التالي: أعلام الميزات وإعدادات كل منطقة",
+   "url": "/book/backend-first-principles/configuration/flags-rules-and-regions/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى أعلام الميزات، وقواعد العمل، وإعدادات كل منطقة."
+  }
+ ]
+}

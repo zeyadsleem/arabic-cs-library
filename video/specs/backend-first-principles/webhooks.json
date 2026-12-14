@@ -1,0 +1,224 @@
+{
+ "id": "backend-first-principles/webhooks",
+ "book": "backend-first-principles",
+ "title": "When polling is not the answer (الويب هوكس)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter thirty · Webhooks (الفصل الثلاثون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.004
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/webhooks--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-webhooks-p01",
+   "eyebrow": "الفصل الثلاثون · الويب هوكس",
+   "eyebrow_en": "Chapter thirty · Webhooks",
+   "title": "حين ينادي الخادم خادمك",
+   "title_en": "When polling is not the answer",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "فرضية واحدة تُخرق: من يبدأ الاتصال.",
+   "stats": [
+    {
+     "value": "2007",
+     "label": "أول اقتراح للفكرة"
+    },
+    {
+     "value": "1",
+     "label": "طلب POST لكل حدث"
+    },
+    {
+     "value": "5",
+     "label": "كلمات تحمل الفصل"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "في كل ما سبق كان العميل هو من يبدأ الاتصال، حتى في أنظمة الزمن الحقيقي. وهذا الفصل يخرق الفرضية، لكن ليس بين متصفّح وخادم، بل بين خدمتين."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-p02",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "النجاح يقع في نظام غيره",
+   "title_en": "Success happens in another system",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "صفحة أسعار ودفع عبر مزوّد مدفوعات",
+    "والنجاح حدث في نظامه لا في نظامك",
+    "وتريد أن تعرف به لتفتح الخطة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "المثال: صفحة أسعار، ودفع يمرّ عبر مزوّد مدفوعات. النجاح حدث في نظامه لا في نظامك، وتريد أن تعرف به لتفتح الخطة للمستخدم."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-p03",
+   "kicker": "لماذا لا المتصفّح",
+   "kicker_en": "Why not the browser",
+   "title": "جهة يمكن التلاعب بها",
+   "title_en": "A side that can be tampered with",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "شبكة المستخدم قد تنقطع",
+    "أو يغلق التبويب أو ينهار جهازه",
+    "وإشارة بهذه الحساسية لا تُؤتمن على المتصفّح"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "لا يصلح أن تصل الإشارة إلى المتصفّح: شبكة المستخدم قد تنقطع، أو يغلق التبويب. ثم إن إشارة بهذه الحساسية لا تُؤتمن على جهة يمكن التلاعب بها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-p04",
+   "kicker": "الاستقصاء وثمنه",
+   "kicker_en": "Polling and its price",
+   "title": "سؤال كل ثانية",
+   "title_en": "Asking every second",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "خادمك يسأل المزوّد كل ثانية عن حال العملية",
+    "وكل ردّ «قيد الانتظار» طلب ضائع",
+    "والتأخير الحقيقي نصف ثانية"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "أبسط حلّ أن يسأل خادمك مزوّد الدفع كل ثانية عن حال العملية. والحساب واضح: متوسط التأخير نصف ثانية، وكل ردّ قيد الانتظار طلب ضائع."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-p05",
+   "kicker": "ثمن جماعي",
+   "kicker_en": "A collective price",
+   "title": "عشرة آلاف تاجر",
+   "title_en": "Ten thousand merchants",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "المزوّد له عشرة آلاف تاجر يفعلون الشيء نفسه",
+    "فيصير عنده عشرة آلاف طلب في الثانية",
+    "فيحدّ من الجميع ويعود التأخير إلى ثلاثين ثانية"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "والأثقل أن المزوّد له عشرة آلاف تاجر يفعلون الشيء نفسه، فيصير عنده عشرة آلاف طلب في الثانية. فيحدّ من الجميع، ويعود التأخير إلى ثلاثين ثانية مع فاصل دقيقة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-p06",
+   "kicker": "اقلب الاتجاه",
+   "kicker_en": "Turn the direction around",
+   "title": "نداء معاكس",
+   "title_en": "A call in reverse",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "لا تسأل أنت، بل يخبرك المزوّد حين يقع الحدث",
+    "طلب POST إلى عنوان تفتحه أنت وتُسجّله عنده",
+    "ولهذا يسمّى نداءً معاكسًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الحلّ أن تنقلب الجهة: لا تسأل أنت، بل يخبرك المزوّد حين يقع الحدث. والآلية طلب POST عادي يرسله المزوّد إلى عنوان تفتحه أنت وتُسجّله عنده، ولهذا يسمّى نداءً معاكسًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-p07",
+   "kicker": "الفكرة ليست جديدة",
+   "kicker_en": "Not a new idea",
+   "title": "ما يعادل أنبوب يونكس",
+   "title_en": "The equivalent of a Unix pipe",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "سنة ٢٠٠٧ اقترح جيف ليندسي الفكرة",
+    "طريقًا يدفع به خدمةٌ خرجَها إلى خدمة أخرى",
+    "ثم بُني عليها بروتوكول للتغذيات بعد سنتين"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الفكرة ليست جديدة: سنة ألفين وسبعة اقترح جيف ليندسي أن تحتاج بنية الويب ما يعادل أنبوب يونكس. طريقًا يدفع به خدمةٌ خرجَها إلى خدمة أخرى عند حدث معيّن، وسمّاها ويب هوكس."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-webhooks-p08",
+   "kicker": "خمس كلمات",
+   "kicker_en": "Five words",
+   "title": "ما تحمله الكلمات",
+   "title_en": "What the words carry",
+   "title_px": 84,
+   "item_px": 28,
+   "item_pad": 14,
+   "items": [
+    "المزوّد: النظام الذي يقع فيه الحدث",
+    "والمستهلك: أنت",
+    "والعنوان الذي تفتحه",
+    "والحدث الذي تعرّفه مسبقًا",
+    "والتسليم: محاولة واحدة، وقد تتعدّد"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "خمس كلمات تحمل الفصل: المزوّد وهو النظام الذي يقع فيه الحدث، والمستهلك وهو أنت، والعنوان الذي تفتحه، والحدث. والتسليم محاولة واحدة، وحدث واحد قد تكون له محاولات كثيرة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-webhooks-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "لا تسأل، بل استقبل",
+   "title_en": "Do not ask, receive",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "التسليم قد يتكرّر فلا تفترض مرة واحدة",
+    "والتسجيل يقول أي الأحداث تنتظر",
+    "والعنوان هو مدخلك الذي تحميه"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "لا تسأل، بل استقبل. والتسليم قد يتكرّر فلا تفترض أنه يقع مرّة واحدة، والتسجيل يقول أي الأحداث تنتظر."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-webhooks-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Delivery and verification",
+   "title": "التسليم والتحقّق",
+   "title_px": 84,
+   "byline": "القسم التالي: كيف تتحقّق أن الطلب من المزوّد",
+   "url": "/book/backend-first-principles/webhooks/delivery-and-verification/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى كيف تتحقّق أن الطلب من المزوّد فعلًا، وكيف تردّ عليه."
+  }
+ ]
+}

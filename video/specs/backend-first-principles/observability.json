@@ -1,0 +1,223 @@
+{
+ "id": "backend-first-principles/observability",
+ "book": "backend-first-principles",
+ "title": "Logs, metrics and traces answer different questions (السجلات والمراقبة)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter eighteen · Observability (الفصل الثامن عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.783
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/observability--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-observability-p01",
+   "eyebrow": "الفصل الثامن عشر · المراقبة",
+   "eyebrow_en": "Chapter eighteen · Observability",
+   "title": "السجلات والمراقبة",
+   "title_en": "Logs, metrics and traces answer different questions",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ثلاث ممارسات لا قاعدة واحدة، ولكل واحدة سؤال تجيب عنه.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "ممارسات لا قاعدة"
+    },
+    {
+     "value": "15s",
+     "label": "تأخير بيانات المراقبة"
+    },
+    {
+     "value": "1",
+     "label": "سؤال لكل ممارسة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "السجلات والمراقبة وقابلية الفهم ثلاث ممارسات، لا قاعدة واحدة تُحفظ. ولكل واحدة سؤال تجيب عنه، ولا تُغني واحدة عن أختها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-p02",
+   "kicker": "لماذا الآن",
+   "kicker_en": "Why now",
+   "title": "نظام متشتّت يحتاج طريقة",
+   "title_en": "A spread-out system needs a method",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "خلفية موزّعة على خوادم ومناطق متعدّدة",
+    "ومستخدمون في كل أنحاء العالم",
+    "وبلا طريقة لمعرفة ما يجري تعمل بالحدس"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الحاجة إليها جاءت من شكل الأنظمة اليوم: خلفية موزّعة على خوادم ومناطق، ومستخدمون في كل أنحاء العالم. ومع هذا التشتّت تحتاج طريقة لمعرفة ما يجري، وإلا صرت تعمل بالحدس."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-p03",
+   "kicker": "السجل",
+   "kicker_en": "Logs",
+   "title": "مفكّرة التطبيق",
+   "title_en": "The application's notebook",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "من دخل، وأي استعلام نُفّذ، وما الذي فشل",
+    "والقيمة ليست في السطر بل في سياقه",
+    "الوقت ومعرّف المستخدم والاستعلام"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "التسجيل أن تدوّن الأحداث المهمّة في حياة التطبيق: من دخل، وأي استعلام نُفّذ، وما الذي فشل. والقيمة ليست في السطر نفسه بل في سياقه: الوقت، ومعرّف المستخدم، والاستعلام."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-p04",
+   "kicker": "المراقبة",
+   "kicker_en": "Monitoring",
+   "title": "صورة الآن",
+   "title_en": "A picture of now",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "حالة النظام وأدائه باستمرار",
+    "بيانات شبه لحظية بتأخير عشر ثوانٍ أو خمس عشرة",
+    "معالجات وذاكرة وطلبات واتصالات مفتوحة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "المراقبة تعني متابعة حالة النظام وأدائه باستمرار، ببيانات شبه لحظية لا تُغرق النظام نفسه. تسأل: كم معالجًا يعمل، وكم ذاكرة تُستهلك، وكم طلبًا في الثانية، وكم اتصالًا مفتوحًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-p05",
+   "kicker": "النمط لا اللحظة",
+   "kicker_en": "Pattern, not moment",
+   "title": "الصورة عبر الزمن",
+   "title_en": "The picture over time",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "تجمع الصورة عبر الزمن لا لحظة واحدة",
+    "هذا ما كان أداء النظام عليه أمس",
+    "وهذا ما هو عليه الآن"
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "والمراقبة تجمع الصورة عبر الزمن فتُظهر النمط لا اللحظة: هذا ما كان أداء النظام عليه أمس، وهذا ما هو عليه الآن."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-p06",
+   "kicker": "قابلية الفهم",
+   "kicker_en": "Understandability",
+   "title": "الحالة الداخلية من المخارج",
+   "title_en": "Inside state from outside signals",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "تعرف الحالة الداخلية من السجلات والمقاييس",
+    "والتتبّع يتابع الطلب من نشوئه إلى نهايته",
+    "الوسيط ثم المتحكّم ثم الخدمة ثم القاعدة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "النظام يصير قابلًا للفهم حين تعرف حالته الداخلية من مخارجه: السجلات والمقاييس والتتبّعات. والتتبّع يتابع الطلب من نشوئه إلى نهايته، عبر الوسيط ثم المتحكّم ثم الخدمة ثم المستودع ثم القاعدة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-p07",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "أنّ هناك مشكلة، وما هي",
+   "title_en": "That there is a problem, and what it is",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "المراقبة تخبرك أن هناك مشكلة",
+    "وقابلية الفهم تخبرك ما هي المشكلة",
+    "ولهذا توجد الممارسات الثلاث معًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الفرق جوهري: المراقبة تخبرك أن هناك مشكلة، وقابلية الفهم تخبرك ما هي المشكلة. ولهذا توجد الممارسات الثلاث معًا، لا واحدة بدل الأخرى."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-observability-p08",
+   "kicker": "كيف تعمل معًا",
+   "kicker_en": "How they work together",
+   "title": "من التنبيه إلى المكوّن",
+   "title_en": "From the alert to the component",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 14,
+   "items": [
+    "تنبيه: تجاوزت نسبة الأخطاء حدًّا",
+    "ثم المقاييس: كم فشل وفي أي نافذة",
+    "ثم السجلات: السطور التي تشرح الفشل",
+    "ثم التتبّع: أي مكوّن أبطأ أو انهار"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "في نظام ناضج يبدأ الأمر بتنبيه، ثم تنتقل إلى المقاييس لترى كم طلبًا فشل وفي أي نافذة. ومنها إلى السجلات لترى السطور التي تشرح الفشل، ثم إلى التتبّع لترى أي مكوّن أبطأ أو انهار."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-observability-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "سؤال لكل ممارسة",
+   "title_en": "One question each",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "السجل يقول ماذا حدث",
+    "المقاييس تقول كم وبأي وتيرة",
+    "والتتبّع يقول أين تعطّل الطريق"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "السجل يقول ماذا حدث، والمقاييس تقول كم وبأي وتيرة، والتتبّع يقول أين تعطّل الطريق. ومن يجمع الثلاثة يعرف الحادثة من أول دقيقة."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-observability-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Dashboards, alerts and what deserves a page",
+   "title": "لوحات المراقبة والتنبيهات",
+   "title_px": 84,
+   "byline": "القسم التالي: لوحات المراقبة وما يستحقّ أن يوقظ أحدًا",
+   "url": "/book/backend-first-principles/observability/monitoring-and-alerting/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى اللوحات والتنبيهات، وما يستحقّ منها أن يوقظ أحدًا في الليل."
+  }
+ ]
+}

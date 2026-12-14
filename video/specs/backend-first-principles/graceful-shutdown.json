@@ -1,0 +1,222 @@
+{
+ "id": "backend-first-principles/graceful-shutdown",
+ "book": "backend-first-principles",
+ "title": "What really happens when you stop a server (الإيقاف اللطيف)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter nineteen · Graceful shutdown (الفصل التاسع عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.625
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/graceful-shutdown--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-graceful-shutdown-p01",
+   "eyebrow": "الفصل التاسع عشر · التوقّف",
+   "eyebrow_en": "Chapter nineteen · Stopping",
+   "title": "الإيقاف اللطيف",
+   "title_en": "What really happens when you stop a server",
+   "title_px": 104,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ماذا يحدث للطلب الذي كان في يد الخادم القديم؟",
+   "stats": [
+    {
+     "value": "3",
+     "label": "صور للثمن"
+    },
+    {
+     "value": "1",
+     "label": "طلب في الطريق"
+    },
+    {
+     "value": "0",
+     "label": "دفعة تُقطع في منتصفها"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "أنت في منتصف عملية دفع، وفجأة يحتاج الخادم أن يعيد التشغيل لأن أحدهم نشر تغييرًا. والسؤال: ماذا يحدث للطلب الذي كان في يد الخادم القديم؟"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-graceful-shutdown-p02",
+   "kicker": "مشهد يتكرّر",
+   "kicker_en": "A daily scene",
+   "title": "لحظة الانسحاب",
+   "title_en": "The moment of withdrawal",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "النشر بلا توقّف يجهّز الجديد قبل انسحاب القديم",
+    "لكن لحظة الانسحاب نفسها تبقى سؤالًا",
+    "هل تضيع العملية في الهواء؟"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "النشر بلا توقّف يضمن أن الخادم الجديد جاهز قبل أن ينسحب القديم، لكن لحظة الانسحاب نفسها تبقى سؤالًا. هل تضيع العملية في الهواء؟"
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-graceful-shutdown-p03",
+   "kicker": "الخطر",
+   "kicker_en": "The danger",
+   "title": "خصم مرتين",
+   "title_en": "Charged twice",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "هل يُخصم المبلغ مرتين؟",
+    "العميل أعاد المحاولة والقديم كان يعمل",
+    "وهذا النوع من الأخطاء هو التوقّف اللطيف"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "والخطر أن يُخصم المبلغ مرتين، لأن العميل أعاد المحاولة والخادم القديم كان لا يزال يعمل. وهذا النوع من الأخطاء هو ما يسمّى بالتوقّف اللطيف."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-graceful-shutdown-p04",
+   "kicker": "الأدب الحسن",
+   "kicker_en": "Good manners",
+   "title": "لا يصفق الباب في وجه أحد",
+   "title_en": "No door slammed in anyone's face",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "لا يقطع ما في يده",
+    "يُكمل ما بدأه ويودّع من يتحدّث إليه",
+    "ويرتّب ما بعثره ثم يغلق الباب بهدوء"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الفكرة أن تعلّم خادمك ألّا يصفق الباب في وجه أحد. يُكمل ما بدأه، ويودّع من كان يتحدّث إليه، ويرتّب ما بعثره، ثم يغلق بهدوء."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-graceful-shutdown-p05",
+   "kicker": "تشبيه الضيوف",
+   "kicker_en": "The guests",
+   "title": "دقائق يُنهون ما هم فيه",
+   "title_en": "A few minutes to finish",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الساعة صارت متأخّرة",
+    "تقول لهم إن الوقت حان",
+    "وتترك لهم دقائق يُنهون ما هم فيه"
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "التشبيه ضيوف في بيتك: لا تدفعهم إلى الخارج وتصفق الباب. بل تقول لهم إن الوقت حان، وتترك لهم دقائق يُنهون ما هم فيه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-graceful-shutdown-p06",
+   "kicker": "دورة حياة",
+   "kicker_en": "A lifecycle",
+   "title": "كل شيء عملية",
+   "title_en": "Everything is a process",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "العملية تُولد حين تبدأ وتعيش وتموت",
+    "وفهم الدورة شرط لفهم التوقّف",
+    "والنظام لا يقطع الكهرباء عنها"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "خلفيتك عملية داخل نظام تشغيل، ولكل عملية دورة حياة: تُولد حين تبدأ، وتعيش وهي تعمل، وتموت حين تُنهى. وفهم هذه الدورة شرط لفهم التوقّف اللطيف."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-graceful-shutdown-p07",
+   "kicker": "حوار لا قطع",
+   "kicker_en": "A conversation, not a cut",
+   "title": "حان وقت التوقّف",
+   "title_en": "Time to stop",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "النظام يرسل رسالة: حان وقت التوقّف",
+    "والعملية تجيب: أمهلني لحظات",
+    "ولهذا الحوار أدوات وأسماء"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "النظام لا يقطع الكهرباء عن العملية حين يريد إيقافها، بل يرسل رسالة تقول حان وقت التوقّف. فتجيبه العملية: أمهلني لحظات أُنهِ ما في يدي."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-graceful-shutdown-p08",
+   "kicker": "الثمن",
+   "kicker_en": "The price",
+   "title": "ثلاث صور للخطأ",
+   "title_en": "Three shapes of damage",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "طلب يُقطع بعد أن دفع المستخدم",
+    "أو معاملة تُنفّذ مرتين فتُخصم مرتين",
+    "أو بيانات تُكتب نصفها فتفسد"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الثمن إن تجاهلته يظهر في ثلاث صور: طلب يُقطع في منتصفه فيرى المستخدم خطأً بعد أن دفع. أو معاملة تُنفّذ مرتين فتخصم المبلغ مرتين، أو بيانات تُكتب نصفها فتفسد."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-graceful-shutdown-p09",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "أعلِم ثم أمهل ثم أغلق",
+   "title_en": "Tell it, wait, then close",
+   "title_px": 84,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "أعلِم الخادم قبل أن تسحبه",
+    "وامهله حتى يُنهي ما في يده",
+    "ثم أغلقه بهدوء"
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "أعلِم الخادم قبل أن تسحبه، وامهله حتى يُنهي ما في يده، ثم أغلقه بهدوء. هذه هي الفكرة كلها، وما بقي تفاصيل أدواتها."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-graceful-shutdown-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Signals: how the system asks a process to stop",
+   "title": "الإشارات",
+   "title_px": 104,
+   "byline": "القسم التالي: الإشارات وكيف يطلب النظام التوقّف",
+   "url": "/book/backend-first-principles/graceful-shutdown/signals/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى الإشارات نفسها: أيّها يعني التوقّف، وكيف تصل إلى العملية."
+  }
+ ]
+}

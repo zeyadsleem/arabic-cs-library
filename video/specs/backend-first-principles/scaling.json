@@ -1,0 +1,241 @@
+{
+ "id": "backend-first-principles/scaling",
+ "book": "backend-first-principles",
+ "title": "Latency, throughput and percentiles (الزمن والتدفّق)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-one · Scaling (الفصل الحادي والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.504
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/scaling--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-scaling-p01",
+   "eyebrow": "الفصل الحادي والعشرون · الأداء",
+   "eyebrow_en": "Chapter twenty-one · Performance",
+   "title": "الزمن والتدفّق",
+   "title_en": "Latency, throughput and percentiles",
+   "title_px": 96,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الزمن الذي يهمّ هو ما بين الضغط وظهور النتيجة.",
+   "stats": [
+    {
+     "value": "100ms",
+     "label": "متوسط يخفي الحقيقة"
+    },
+    {
+     "value": "99%",
+     "label": "النسبة التي تكشف الذيل"
+    },
+    {
+     "value": "1",
+     "label": "حدّ يقف عنده النظام"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "الزمن الذي يهمّ هو ما بين الضغط وظهور النتيجة، لا ما بين وصول الطلب وخروج الاستجابة. وهذا التمييز يغيّر ما تُحسّنه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-p02",
+   "kicker": "رحلة الطلب",
+   "kicker_en": "A request's journey",
+   "title": "من الضغط إلى الرسم",
+   "title_en": "From the click to the paint",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "المستخدم يضغط فيسافر الطلب عبر الشبكة",
+    "الخادم يقرأ بيانات ويعود بالاستجابة",
+    "والمتصفّح يرسم النتيجة"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "مستخدم يضغط زرًّا، فيسافر الطلب عبر الشبكة إلى خادمك، فيقرأ بيانات ثم يعود بالاستجابة ويرسمها المتصفّح. والزمن الذي يهمّ هو الرحلة كلها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-p03",
+   "kicker": "من يقيس طرفًا",
+   "kicker_en": "Measuring one side",
+   "title": "تصلح ما ليس معطلًا",
+   "title_en": "Fixing what is not broken",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "قد يكون خادمك سريعًا والشبكة بطيئة",
+    "أو الخادم بطيئًا والمتصفّح ينتظر",
+    "ومن يقيس طرفًا واحدًا يصلح ما ليس معطلًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "قد يكون خادمك سريعًا والشبكة بطيئة، أو الخادم بطيئًا والمتصفّح ينتظر. ومن يقيس طرفًا واحدًا يصلح ما ليس معطلًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-p04",
+   "kicker": "الزمن ليس رقمًا",
+   "kicker_en": "One time, not one number",
+   "title": "الطلب نفسه لا يستغرق نفسه",
+   "title_en": "The same request, never the same time",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "مرة يُصيب الكاش فيعود في أجزاء من الثانية",
+    "ومرة يُخطئه فيذهب إلى القرص",
+    "ومرة يجد الخادم مشغولًا بخمسين طلبًا آخر"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "الطلب نفسه لا يستغرق الزمن نفسه في كل مرة: مرة يُصيب الكاش، ومرة يُخطئه فيذهب إلى القرص. ومرة يجد الخادم مشغولًا بخمسين طلبًا آخر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-p05",
+   "kicker": "المتوسط المخادع",
+   "kicker_en": "The deceptive average",
+   "title": "رقم يخفي من ينتظر",
+   "title_en": "A number that hides the wait",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "مئة مللي ثانية متوسط",
+    "ونصف المستخدمين انتظروا أقل من خمسين",
+    "وواحد من كل مئة انتظر ثواني"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "المتوسط رقم مخادع: يمكن أن يكون مئة مللي ثانية ويخفي أن نصف المستخدمين انتظروا أقل من خمسين. وأن واحدًا من كل مئة انتظر ثواني، وهو من يكتب شكوى."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-p06",
+   "kicker": "النسب المئوية",
+   "kicker_en": "Percentiles",
+   "title": "اقرأ الذيل لا الوسط",
+   "title_en": "Read the tail, not the middle",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "تسعون بالمئة أُنجزت تحت حدّ",
+    "وتسعة وتسعون تحت حدّ أعلى",
+    "والنسبة الأخيرة تكشف الذيل"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "من هنا تأتي النسب المئوية: أن تقول إن تسعين بالمئة من الطلبات أُنجزت تحت حدّ، وتسعة وتسعين تحت حدّ أعلى. والنسبة الأخيرة هي التي تكشف الذيل."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-p07",
+   "kicker": "الذيل ليس نادرًا",
+   "kicker_en": "The tail is not rare",
+   "title": "من يشتكي هو أفضل عميل",
+   "title_en": "The complainer is your best customer",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "من يقع في الذيل أصحاب العمليات الأثقل",
+    "وهم غالبًا أفضل عملائك",
+    "وتحسين المتوسط وحده لا يُحسّن تجربة أحد"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "والذيل ليس حالة نادرة: من يقع فيه هم أصحاب العمليات الأثقل، وهم غالبًا أفضل عملائك. ولهذا فتحسين المتوسط وحده لا يُحسّن تجربة أحد."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-p08",
+   "kicker": "التدفّق",
+   "kicker_en": "Throughput",
+   "title": "كم طلبًا في الثانية",
+   "title_en": "How many per second",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الزمن يجيب: كم استغرق طلب واحد",
+    "والتدفّق يجيب: كم طلبًا تنجز في الثانية",
+    "وكلما زاد الحمل زاد الزمن حتى الحدّ"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الزمن يجيب كم استغرق طلب واحد، والتدفّق يجيب كم طلبًا تنجز في الثانية. وكلما زاد الحمل زاد الزمن، إلى أن يصل النظام إلى حدّه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-scaling-p09",
+   "kicker": "محلّ الآيس كريم",
+   "kicker_en": "The ice-cream stand",
+   "title": "الصنع لم يبطؤ، الانتظار طال",
+   "title_en": "Same pace, longer queue",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "في مساء هادئ تحصل على طلبك فورًا",
+    "وفي مزدحم يُصنع كل قطعة في الثانيتين نفسيهما",
+    "لكنك تقف في الطابور"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "تشبيه المؤلف محلّ بيع آيس كريم: في مساء هادئ تحصل على طلبك فورًا. وفي مساء مزدحم يصنع البائع كل قطعة في الثانيتين نفسيهما، لكنك تقف في الطابور."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-scaling-p10",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "اقرأ الذيل لا الوسط",
+   "title_en": "Read the tail, not the middle",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الزمن رحلة كاملة لا نصفها",
+    "والنسب المئوية تكشف من ينتظر",
+    "والتدفّق يحدّد أين يقف النظام"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "اقرأ الذيل لا الوسط: الزمن رحلة كاملة، والنسب المئوية تكشف من ينتظر، والتدفّق يحدّد أين يقف النظام."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-scaling-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Measuring before optimising",
+   "title": "قِس قبل أن تُحسّن",
+   "title_px": 96,
+   "byline": "القسم التالي: القياس قبل التحسين",
+   "url": "/book/backend-first-principles/scaling/measuring/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى كيف تقيس قبل أن تُحسّن، وبأي أرقام تحكم."
+  }
+ ]
+}

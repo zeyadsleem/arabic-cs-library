@@ -1,0 +1,245 @@
+{
+ "id": "backend-first-principles/openapi",
+ "book": "backend-first-principles",
+ "title": "Two sides drifting apart (عقد يفتح للجميع)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-nine · OpenAPI (الفصل التاسع والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.182
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/openapi--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-openapi-p01",
+   "eyebrow": "الفصل التاسع والعشرون · التوصيف",
+   "eyebrow_en": "Chapter twenty-nine · The description",
+   "title": "عقد يفتح للجميع",
+   "title_en": "Two sides drifting apart",
+   "title_px": 96,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "أن نمنح النداء البعيد توقيعًا.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "نسخ من المعرفة نفسها"
+    },
+    {
+     "value": "1",
+     "label": "ملف يقرأه الإنسان والحاسوب"
+    },
+    {
+     "value": "2016",
+     "label": "الاسم الجديد للمعيار"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "في تطبيق المهام نقطة نهاية تقبل ثلاثة حقول وتردّ بأربعة رموز، والواجهة تعرف ذلك كله. وهذه المعرفة تسكن في ثلاثة أماكن: المعالج، ونداء الجلب، والوثيقة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-p02",
+   "kicker": "ثلاث نسخ",
+   "kicker_en": "Three copies",
+   "title": "أين تسكن المعرفة",
+   "title_en": "Where the knowledge lives",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "في معالج الخلفية",
+    "وفي نداء الجلب في الواجهة",
+    "وفي وثيقة يحتفظ بها أحدهم"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "المعرفة نفسها تعيش في ثلاثة أماكن: معالج الخلفية، ونداء الجلب في الواجهة، ووثيقة يحتفظ بها أحدهم. والمشكلة ليست في النسخ بل في مزامنتها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-p03",
+   "kicker": "حين تختلف",
+   "kicker_en": "When they drift",
+   "title": "الوثيقة تصير مصدرًا كاذبًا",
+   "title_en": "The document becomes a false source",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "زميل يغيّر اسم حقل وينسى الوثيقة",
+    "ومهندس بعد أسابيع يقرأ الوثيقة لأنها المصدر",
+    "فيرسل الاسم القديم ويأخذ خطأ تحقّق"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "يغيّر زميل اسم حقل ويحدّث الواجهة وينسى الوثيقة. فيأتي مهندس بعد أسابيع ويقرأ الوثيقة لأنها المصدر، فيرسل الاسم القديم ويأخذ خطأ تحقّق."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-p04",
+   "kicker": "داخل الشيفرة",
+   "kicker_en": "Inside the code",
+   "title": "للدالة توقيع",
+   "title_en": "A function has a signature",
+   "title_px": 96,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "أنواع الوسائط وقيمة الإرجاع",
+    "ومن يغيّره يرى كل مواضع النداء تفشل عند التصريف",
+    "أي أثناء التطوير لا في الإنتاج"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "داخل مستودعك للدالة توقيع، فمن يغيّره يرى كل مواضع النداء تفشل عند التصريف، أي أثناء التطوير لا في الإنتاج."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-p05",
+   "kicker": "عبر الشبكة",
+   "kicker_en": "Across the network",
+   "title": "لا توقيع",
+   "title_en": "No signature",
+   "title_px": 104,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "طلب HTTP لا يحمل أنواعًا",
+    "فتغيير اسم حقل لا يظهر إلا وقت التشغيل",
+    "أي عند المستخدم"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "وعبر حدود الشبكة لا توقيع: طلب HTTP لا يحمل أنواعًا. فأي تغيير في اسم حقل أو نوعه لا يظهر إلا وقت التشغيل، أي عند المستخدم."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-p06",
+   "kicker": "ما هو الوصف",
+   "kicker_en": "What the description is",
+   "title": "ملف واحد يصف كل شيء",
+   "title_en": "One file that describes it all",
+   "title_px": 76,
+   "item_px": 28,
+   "item_pad": 14,
+   "items": [
+    "بصيغة JSON أو YAML",
+    "المسارات والوسائط والطلب وأنواع حقوله",
+    "وكل ردّ محتمل برمزه وشكله",
+    "ويخدم الإنسان والحاسوب"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "الوصف ملف واحد بصيغة JSON أو YAML يصف كل نقاط النهاية: المسارات والوسائط والطلب وكل ردّ. وهو لا يعتمد على لغة، ويخدم الإنسان والحاسوب."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-p07",
+   "kicker": "من أين جاء",
+   "kicker_en": "Where it came from",
+   "title": "شركة صغيرة سنة ٢٠١٠",
+   "title_en": "A small company in 2010",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "عملاء احتاجوا مكتبات بعدّة لغات ووثائق لكل لغة",
+    "فكتبوا وصفًا ثم بنوا صفحة تقرأه",
+    "ثم صار معيارًا وانتقل إلى لينكس"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "نشأ من مشكلة عملية: شركة صغيرة سنة ألفين وعشرة احتاج عملاؤها مكتبات بعدّة لغات ووثائق لكل لغة. فكتبوا وصفًا ثم بنوا صفحة تقرأ الملف وترسم منه واجهة توثيق."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-p08",
+   "kicker": "أربعة أسماء",
+   "kicker_en": "Four names",
+   "title": "ما يختلط دائمًا",
+   "title_en": "What always gets mixed up",
+   "title_px": 84,
+   "item_px": 28,
+   "item_pad": 14,
+   "items": [
+    "المواصفة: قواعد ما يجوز أن يوجد",
+    "والوصف: ملفك الذي يتبعها",
+    "والمبادرة: المنظّمة التي تنشرها",
+    "وسواغر: أدوات أهمها واجهة التوثيق"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "أربعة أسماء تختلط دائمًا: المواصفة وهي القواعد، والوصف وهو ملفك، والمبادرة وهي المنظّمة. وسواغر وهي أدوات أهمها واجهة التوثيق."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-openapi-p09",
+   "kicker": "ما يشتغل على الملف",
+   "kicker_en": "What works off one file",
+   "title": "خمسة أشياء بشرط واحد",
+   "title_en": "Five things, one condition",
+   "title_px": 76,
+   "item_px": 28,
+   "item_pad": 14,
+   "items": [
+    "وثيقة تفاعلية تجرّب النداءات",
+    "ومكتبات عميل بلغات مختلفة",
+    "وقواعد تحقّق من الطلبات",
+    "ونسخ وهمية للاختبار",
+    "بشرط أن يقول الملف الحقّ"
+   ],
+   "reveal_at": "auto",
+   "duration": 24,
+   "narration": "من الملف نفسه تُرسم وثيقة تفاعلية تجرّب النداءات، وتُولَّد مكتبات عميل بلغات، وتُشتقّ قواعد تحقّق ونسخ وهمية. كل ذلك بشرط واحد: أن يقول الملف الحقّ عن خدمتك."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-openapi-p10",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "توقيع للنداء البعيد",
+   "title_en": "A signature for the remote call",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "عقد واحد يقرأه الإنسان والحاسوب",
+    "وغيابه يعني ثلاث نسخ تتباعد",
+    "والحلّ أن تمنح النداء البعيد توقيعًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "عقد واحد يقرأه الإنسان والحاسوب، وغيابه يعني ثلاث نسخ تتباعد حتى تختلف. والحلّ أن تمنح النداء البعيد توقيعًا."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-openapi-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Schema basics: paths and operations",
+   "title": "أساسيات المخطّط",
+   "title_px": 84,
+   "byline": "القسم التالي: المسارات والعمليات في المخطّط",
+   "url": "/book/backend-first-principles/openapi/schema-basics/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نبدأ بالمخطّط نفسه: المسارات والعمليات والأنواع."
+  }
+ ]
+}

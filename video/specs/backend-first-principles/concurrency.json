@@ -1,0 +1,203 @@
+{
+ "id": "backend-first-principles/concurrency",
+ "book": "backend-first-principles",
+ "title": "Concurrency versus parallelism, IO bound versus CPU bound (التزامن ليس التوازي)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twenty-three · Concurrency (الفصل الثالث والعشرون)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.572
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/concurrency--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-concurrency-p01",
+   "eyebrow": "الفصل الثالث والعشرون · التزامن",
+   "eyebrow_en": "Chapter twenty-three · Concurrency",
+   "title": "التزامن ليس التوازي",
+   "title_en": "Concurrency versus parallelism",
+   "title_px": 88,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "أكثر من سبعين بالمئة من الزمن انتظار، لا حساب.",
+   "stats": [
+    {
+     "value": "70%",
+     "label": "من الزمن في الانتظار"
+    },
+    {
+     "value": "2",
+     "label": "مفهومان يختلطان"
+    },
+    {
+     "value": "0",
+     "label": "نوى تُغني عن التزامن"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "في تطبيق خلفي عادي يذهب أكثر من سبعين بالمئة من الزمن في انتظار المدخلات والمخرجات، لا في حساب. وهذا الرقم يغيّر السؤال كلّه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-p02",
+   "kicker": "الانتظار هو الغالب",
+   "kicker_en": "Waiting dominates",
+   "title": "النواة الفارغة تنتظر أيضًا",
+   "title_en": "An idle core waits too",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "انتظار الشبكة والقرص وقاعدة البيانات",
+    "والمعالج يقف منتظرًا معظم الوقت",
+    "فالنواة الفارغة تنتظر أيضًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "أكثر من سبعين بالمئة من الزمن يذهب في انتظار الشبكة أو القرص أو قاعدة البيانات. فإذا كان المعالج يقف منتظرًا معظم الوقت، فإضافة نوى أكثر لا تحلّ شيئًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-p03",
+   "kicker": "معنى التزامن",
+   "kicker_en": "What concurrency means",
+   "title": "طلب يبدأ قبل أن يعود الأول",
+   "title_en": "One request starts before the first returns",
+   "title_px": 76,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "الطلب «أ» يبدأ استعلامًا في القاعدة",
+    "وقبل أن يعود يبدأ «ب» عملًا آخر",
+    "ثم يعود إلى «أ» حين تجهز نتيجته"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "التزامن أن يبدأ الطلب «أ» استعلامًا في قاعدة البيانات، وقبل أن يعود الاستعلام يبدأ الطلب «ب» عملًا آخر. ثم يعود إلى «أ» حين تجهز نتيجته."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-p04",
+   "kicker": "إدارة الانتظار",
+   "kicker_en": "Managing the wait",
+   "title": "تتقاطع بدل أن تتراصف",
+   "title_en": "Interleaved, not stacked",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "لا شيء ينتظر بلا عمل",
+    "والخيط الواحد يتنقّل بين مهامّ تنتظر",
+    "فتتقاطع المهامّ بدل أن تتراصف"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "التزامن لا يعني أن أمرين يُنفَّذان في اللحظة نفسها. يعني أن إدارة الانتظار ذكية، فتتقاطع المهامّ بدل أن تتراصف."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-p05",
+   "kicker": "معنى التوازي",
+   "kicker_en": "What parallelism means",
+   "title": "نواتان في اللحظة نفسها",
+   "title_en": "Two cores at the same instant",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "نواتان تنفّذان تعليمتين في اللحظة نفسها",
+    "وهذا يحتاج عتادًا لا تنظيمًا",
+    "فكل توازٍ تزامن، وليس كل تزامن توازيًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "التوازي شيء آخر: نواتان تنفّذان تعليمتين في اللحظة نفسها، وهذا يحتاج عتادًا لا تنظيمًا. فالتوازي شكل من أشكال التزامن، لكن ليس كل تزامن توازيًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-p06",
+   "kicker": "التمييز العملي",
+   "kicker_en": "The practical split",
+   "title": "أي عمل يحتاج أي شيء",
+   "title_en": "Which work needs what",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "محظور بالمدخلات والمخرجات: التزامن يكفي",
+    "محظور بالمعالج: لا بدّ من نوى",
+    "كالترميز والتشفير ومعالجة الصور"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "التمييز عملي: إن كان العمل محظورًا بالمدخلات والمخرجات فالتزامن وحده يكفي ويُضاعف الإنتاج بلا نوى إضافية. وإن كان محظورًا بالمعالج فلا بدّ من نوى حقيقية."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-concurrency-p07",
+   "kicker": "أين يظهر",
+   "kicker_en": "Where it shows up",
+   "title": "نموذجان لكل خادم ويب",
+   "title_en": "Two models for every web server",
+   "title_px": 84,
+   "item_px": 30,
+   "item_pad": 16,
+   "items": [
+    "خيوط كثيرة يتولّاها نظام التشغيل",
+    "أو حلقة أحداث واحدة تنتظر الأحداث",
+    "والفرق يجعل عدد النسخ قرارًا بسبب لا عادة"
+   ],
+   "reveal_at": "auto",
+   "duration": 22,
+   "narration": "كل خادم ويب تبنيه اليوم يعتمد على أحد نموذجين: خيوط كثيرة يتولّاها نظام التشغيل، أو حلقة أحداث تنتظر الأحداث. وفهم الفرق يجعل عدد النسخ قرارًا بسبب لا عادة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-concurrency-p08",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "لا تشتر عتادًا لا تحتاجه",
+   "title_en": "Do not buy hardware you do not need",
+   "title_px": 76,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الانتظار هو العمل الغالب",
+    "فالتزامن يشغل وقت الانتظار بعمل آخر",
+    "والتوازي يشتري نوى للحساب"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الانتظار هو العمل الغالب، فالتزامن يشغل وقت الانتظار بعمل آخر، والتوازي يشتري نوى للحساب. ومن خلط بينهما اشترى عتادًا لا يحتاجه."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-concurrency-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Threads: what the OS does for you",
+   "title": "الخيوط",
+   "title_px": 104,
+   "byline": "القسم التالي: الخيوط وما يفعله نظام التشغيل نيابةً عنك",
+   "url": "/book/backend-first-principles/concurrency/threads/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 14,
+   "narration": "وفي القسم التالي نرى الخيوط، وما يفعله نظام التشغيل نيابةً عنك في كل تبديل."
+  }
+ ]
+}
