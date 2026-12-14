@@ -2599,12 +2599,12 @@
     },
     "/book/pgexercises/aggregates/index/": {
       "label": "الفيديو الثالث · التجميع",
-      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--aggregates--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--aggregates--index-v2.mp4",
       "poster": "/media/pgexercises/aggregates--index-poster.jpg",
       "captions": "/media/pgexercises/aggregates--index.ar.vtt",
       "duration": "3:00",
-      "bytes": 5041090,
-      "sha256": "f7ec7f8cbc9095147322fc8d35288eb597e2503bf121ac774c5f2307f86455a5",
+      "bytes": 5076535,
+      "sha256": "575e6078ba094e7c07189725fe7d010a310c9dd60532ac5d8ca29541d43a2784",
       "added": "2026-12-12"
     },
     "/book/pgexercises/basic/index/": {
@@ -2620,42 +2620,42 @@
     },
     "/book/pgexercises/date/index/": {
       "label": "الفيديو السادس · العمل مع الطوابع الزمنية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--date--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--date--index-v3.mp4",
       "poster": "/media/pgexercises/date--index-poster.jpg",
       "captions": "/media/pgexercises/date--index.ar.vtt",
       "duration": "2:43",
-      "bytes": 4419093,
-      "sha256": "73bb4cb5713d16c0ce781840d1fc4ee1c6a9bb464ae700aa06d2ae17015d4c4d",
+      "bytes": 4447401,
+      "sha256": "06d44fb56ab22189c3b916f86f3098d0bd2780f65ae11e228aa883f760ae56fe",
       "added": "2026-12-12"
     },
     "/book/pgexercises/joins/index/": {
       "label": "الفيديو الثاني · الربط بين الجداول",
-      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--joins--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--joins--index-v2.mp4",
       "poster": "/media/pgexercises/joins--index-poster.jpg",
       "captions": "/media/pgexercises/joins--index.ar.vtt",
       "duration": "2:46",
-      "bytes": 4298433,
-      "sha256": "b37095666acd2a3ae642d58da7a3889276c4019a5dd091d24b139fdb6ab2d7c1",
+      "bytes": 4342374,
+      "sha256": "c5470464e67a21102183a02a187ceb6fae5d1a28ff64c7cbb08f40f4ebd07cbc",
       "added": "2026-12-12"
     },
     "/book/pgexercises/recursive/index/": {
       "label": "الفيديو الخامس · الاستعلامات التعاودية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--recursive--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--recursive--index-v3.mp4",
       "poster": "/media/pgexercises/recursive--index-poster.jpg",
       "captions": "/media/pgexercises/recursive--index.ar.vtt",
       "duration": "2:32",
-      "bytes": 4288928,
-      "sha256": "1fb59eb21d3fd6566903f6f6274221bd647a8cb2046cb531fadc40c557bd8c2d",
+      "bytes": 4333417,
+      "sha256": "2b1b8fa300cf68fafbca4d0d4522453dda00cc9b013a4928276e478b3ddc879b",
       "added": "2026-12-12"
     },
     "/book/pgexercises/updates/index/": {
       "label": "الفيديو الرابع · تعديل البيانات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--updates--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--updates--index-v2.mp4",
       "poster": "/media/pgexercises/updates--index-poster.jpg",
       "captions": "/media/pgexercises/updates--index.ar.vtt",
       "duration": "2:39",
-      "bytes": 4057559,
-      "sha256": "ae07c5aebf0ca7c9feea0bf3abb3a8d156947ce9163ffaca8dd2e5ca39e18ced",
+      "bytes": 4097884,
+      "sha256": "7e1365d1d0bf153c77736c4a34763cdb848595221fa55675b837597bd0bea7d4",
       "added": "2026-12-12"
     },
     "/book/postgres-internals/pgsql01/index/": {
