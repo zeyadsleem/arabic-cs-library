@@ -1,23 +1,26 @@
 #!/usr/bin/env node
 // Every closing card's byline against the name its destination actually carries.
 //
-// A closing card names what the reader is being sent to, and there are two shapes
-// of that name in this library:
+// A closing card names one of two things, and they are judged against different
+// strings:
 //
 //   a VIDEO   "الفيديو الثالث · تعليمات التحكم في التدفق"   -> the row's label
 //   a PAGE    "النموّ المهني · هندسة السحابة"                -> the page's own title
 //
-// The shapes are not interchangeable and they are not judged against the same
-// string. A card naming a video must match the destination row's label character
-// for character, chrome included, because the class this check exists to catch is
-// a card printing a different scheme for the same video ("الوحدة الثالثة" where
-// the label reads "الفيديو الثالث"). A card naming a page must match that page's
-// own title as the site prints it; judging those against a video label is what
-// made a first run of this check report sixty-five chrome lines and twenty-four
-// headings that were all legitimate cards (main, 14 Dec 14:02).
+// A card naming a video must match the destination row's label character for
+// character, chrome included: the class this check exists to catch is a card
+// printing a different scheme for the same video ("الوحدة الثالثة" where the label
+// reads "الفيديو الثالث"). A card naming a page must match the page's own printed
+// title; judging those against a video label is what made the first version of
+// this check report sixty-five chrome lines and twenty-four headings that were all
+// legitimate cards (main, 14 Dec 14:02).
 //
-// A card that matches neither shape is not guessed at: it goes in a third list
-// for a person to read.
+// A card that matches neither shape is not guessed at: it goes in a third list for
+// a person to read.
+//
+// `--self-test` runs the six hand-known examples before anything else and exits
+// non-zero if any of them classifies wrongly. A check that cannot pass its own six
+// should not be trusted with the library. `--tsv` prints one row per finding.
 //
 // Report mode: exit status is 0 whatever it finds.
 import fs from 'node:fs';
@@ -35,18 +38,86 @@ function rowKey(url) {
   return '/' + parts.slice(at, at + 4).join('/') + '/';
 }
 
-/** The name a label or a byline carries, with whatever sits in front of the dot dropped. */
+/** The name a label or a byline carries, with whatever sits in front of the last dot dropped. */
 function nameOf(text) {
   const parts = String(text || '').split('·');
   return parts[parts.length - 1].trim();
 }
 
-/** Whether a card opens on a running ordinal, which is what makes it a video's name. */
-// A card with no dot carries no name at all: whatever ordinal it opens on is all it says.
-const ORDINAL_ONLY = (byline) => !String(byline).includes('·') && /^(الفيديو|الفصل|الوحدة|الجزء|الدرس|المحاضرة|فيديو الفصل)(\s|$)/.test(String(byline).trim());
-// \b is not used on the Arabic alternation: JS word boundaries are ASCII-only, so
-// /^الفصل\b/ never matches an Arabic letter run and the class silently never fires.
-const ORDINAL_PREFIX = /^(الفيديو|الفصل|الوحدة|الجزء|الدرس|المحاضرة|فيديو الفصل)(\s|$)/;
+/** The separator set that gives a card a subject: the middle dot, the colon, the Arabic comma. */
+const SEPARATORS = /[·:،]/;
+/** A running ordinal in front of a name. JS word boundaries are ASCII-only, so the
+ *  alternation is followed by an explicit space-or-end, never by \\b: /^الفصل\\b/ never
+ *  matches an Arabic letter run and the class silently never fires. */
+const CHROME = /^(الفيديو|الفصل|الوحدة|الجزء|الدرس|المحاضرة|فيديو الفصل)(?:\s+(.+))?$/;
+
+/**
+ * What a closing card is naming, decided from its own text alone.
+ *
+ * The order is the design. A card whose name segment equals the destination's label
+ * name is naming that video, whatever its chrome says, so it is judged against the
+ * label before any page comparison. A card that opens on a running ordinal and
+ * carries no subject at all (no dot, no colon, no comma, and nothing beyond the
+ * ordinal) names nothing. Any other ordinal-led card names some other video. A card
+ * with no ordinal in front names a page and is judged against that page's own title.
+ *
+ * @returns {{kind: 'match'|'video'|'page'|'neither', why?: string}}
+ */
+export function classifyCard(byline, label, pageHeading) {
+  const text = String(byline || '').trim();
+  if (text === label) return { kind: 'match' };
+  const name = nameOf(text);
+  const chrome = text.match(CHROME);
+  if (chrome) {
+    const rest = (chrome[2] || '').trim();
+    const hasSubject = SEPARATORS.test(rest) || rest.split(/\s+/).filter(Boolean).length > 2;
+    if (!hasSubject) return { kind: 'video', why: 'names the destination by an ordinal alone, with no subject' };
+    if (name === nameOf(label)) return { kind: 'video', why: 'names the right video with the wrong chrome or ordinal in front of it' };
+    if (pageHeading && name === pageHeading) return { kind: 'match' };
+    if (pageHeading && (pageHeading.includes(name) || name.includes(pageHeading))) {
+      return { kind: 'page', why: 'names the destination page, but not in the words that page prints' };
+    }
+    return { kind: 'video', why: 'opens on an ordinal, so it names a video, but not the video that page carries' };
+  }
+  if (pageHeading && name === pageHeading) return { kind: 'match' };
+  if (pageHeading && (pageHeading.includes(name) || name.includes(pageHeading))) {
+    return { kind: 'page', why: 'names the destination page, but not in the words that page prints' };
+  }
+  return { kind: 'neither' };
+}
+
+// Six cards whose classification is known by hand. Each is (card, label, page title)
+// and the kind it must come back as. Nothing is counted until these six pass.
+const FIXTURE = [
+  ['الفيديو الثالث · تعليمات التحكم في التدفق', 'الفيديو الثالث · تعليمات التحكم في التدفق', 'تعليمات التحكم في التدفق', 'match', 'a clean card'],
+  ['الوحدة الثالثة · تعليمات التحكم في التدفق', 'الفيديو الثالث · تعليمات التحكم في التدفق', 'تعليمات التحكم في التدفق', 'video', 'right video, wrong chrome'],
+  ['الفيديو الحادي عشر · أفضل ممارسات المقابلات', 'الفيديو السادس عشر · أفضل ممارسات المقابلات', 'أفضل ممارسات المقابلات', 'video', 'right subject, wrong ordinal'],
+  ['الفصل الثالث · التجميع', 'الفيديو الثالث · تعديل البيانات', 'تعديل البيانات', 'video', 'wrong subject'],
+  ['الفصل الثالث والعشرون', 'الفصل الثالث والعشرون · تمارين نادي الطبخ', 'تمارين SQL على قاعدة بيانات نادٍ للطبخ', 'video', 'ordinal alone, no subject'],
+  ['النموّ المهني · هندسة السحابة', 'الفيديو العشرون · هندسة السحابة و FinOps', 'هندسة السحابة', 'match', 'names the page, correctly'],
+  ['النموّ المهني · هندسة السحابة و FinOps', 'الفيديو العشرون · هندسة السحابة و FinOps', 'هندسة السحابة', 'page', 'names the page, in other words than the page prints'],
+];
+
+function selfTest(quiet) {
+  const say = quiet ? (m) => console.error(m) : (m) => console.log(m);
+  let bad = 0;
+  for (const [card, label, heading, want, what] of FIXTURE) {
+    const got = classifyCard(card, label, heading);
+    const ok = got.kind === want;
+    if (!ok) bad += 1;
+    say(`${ok ? 'ok  ' : 'FAIL'} ${what}: want ${want}, got ${got.kind}${got.why ? ` (${got.why})` : ''}`);
+  }
+  say(bad ? `self-test: ${bad} of ${FIXTURE.length} WRONG` : `self-test: ${FIXTURE.length} of ${FIXTURE.length} correct`);
+  return bad === 0;
+}
+
+if (process.argv.includes('--self-test')) {
+  process.exit(selfTest() ? 0 : 1);
+}
+if (!selfTest(true)) {
+  console.error('check:labels refused to run: its own six examples do not classify correctly.');
+  process.exit(2);
+}
 
 const map = readJson(path.join(root, 'src', 'lib', 'video-map.json')).videos || {};
 const labels = new Map();
@@ -66,7 +137,10 @@ function heading(key) {
     } catch {
       title = '';
     }
-    const groups = [...title.matchAll(/[([\u0600-\u06FF][^)\]]*[)\]]/g)].map((m) => m[0].slice(1, -1).trim());
+    // A title that prints `NULL` names the same page as one that prints NULL: the
+    // backticks are markup around a code identifier, not part of the name, and they
+    // were enough to put five correct cards in the neither-shape list.
+    const groups = [...title.matchAll(/[([\u0600-\u06FF][^)\]]*[)\]]/g)].map((m) => m[0].slice(1, -1).replace(/`/g, '').trim());
     headingCache.set(key, groups[0] || '');
   }
   return headingCache.get(key);
@@ -102,43 +176,28 @@ for (const spec of specs) {
     if (!key) continue;
     const label = labels.get(key);
     if (!label) {
-      unlabelled += 1; // the destination carries no label, so no name to compare
+      unlabelled += 1; // the destination carries no label, so there is no name to compare
       continue;
     }
     compared += 1;
     const byline = typeof scene.byline === 'string' ? scene.byline.trim() : '';
-    const where = { spec: spec.id, scene: scene.id || '?', key, byline, label };
-    if (byline === label) {
-      matched += 1;
-      continue;
-    }
-    const name = nameOf(byline);
     const pageHeading = heading(key);
-
-    if (ORDINAL_ONLY(byline)) {
-      videoFindings.push({ ...where, why: 'names the destination by an ordinal alone, with no subject' });
-    } else if (name === nameOf(label)) {
-      videoFindings.push({ ...where, why: 'names the right video with the wrong chrome or ordinal in front of it' });
-    } else if (pageHeading && (pageHeading.includes(name) || name.includes(pageHeading))) {
-      if (name === pageHeading) matched += 1;
-      else pageFindings.push({ ...where, heading: pageHeading, why: 'names the destination page, but not in the words that page prints' });
-    } else if (ORDINAL_PREFIX.test(byline)) {
-      videoFindings.push({ ...where, why: 'opens on an ordinal, so it names a video, but not the video that page carries' });
-    } else {
-      third.push({ ...where, heading: pageHeading, why: 'matches neither shape' });
-    }
+    const where = { spec: spec.id, scene: scene.id || '?', key, byline, label, heading: pageHeading };
+    const verdict = classifyCard(byline, label, pageHeading);
+    if (verdict.kind === 'match') matched += 1;
+    else if (verdict.kind === 'video') videoFindings.push({ ...where, why: verdict.why });
+    else if (verdict.kind === 'page') pageFindings.push({ ...where, why: verdict.why });
+    else third.push({ ...where, why: 'matches neither shape' });
   }
 }
 
+const findings = videoFindings.length + pageFindings.length + third.length;
+
 if (process.argv.includes('--tsv')) {
   // One row per finding, for handing a group to a builder without re-deriving it.
-  console.log('group\tpage_path\tcard\tcard_byline\trow_label\tpage_heading\twhy');
-  const rows = [
-    ['video', videoFindings],
-    ['page', pageFindings],
-    ['neither', third],
-  ];
-  for (const [group, list] of rows) {
+  const cols = ['group', 'page_path', 'card_scene', 'card_byline', 'row_label', 'page_heading', 'why'];
+  console.log(cols.join('\t'));
+  for (const [group, list] of [['video', videoFindings], ['page', pageFindings], ['neither', third]]) {
     for (const f of list) {
       console.log([group, f.key, `${f.spec}#${f.scene}`, f.byline, f.label, f.heading || '', f.why].join('\t'));
     }
@@ -146,27 +205,24 @@ if (process.argv.includes('--tsv')) {
   process.exit(0);
 }
 
-const findings = videoFindings.length + pageFindings.length + third.length;
-console.log(
-  `labels: ${compared} closing card(s) read; ${matched} name their destination correctly, ${findings} do not`
-);
+console.log(`labels: ${compared} closing card(s) read; ${matched} name their destination correctly, ${findings} do not`);
 console.log(`  ${videoFindings.length} - cards naming a video, judged against the row's label`);
 console.log(`  ${pageFindings.length} - cards naming a page, judged against the page's own title`);
 console.log(`  ${third.length} - cards matching neither shape, for a person to read`);
 if (unlabelled) console.log(`  (${unlabelled} more cards point at a page whose row carries no label, so nothing can be compared)`);
 
-const dump = (title, list, extra) => {
+const dump = (title, list) => {
   if (!list.length) return;
   console.log(`\n${title}`);
   for (const f of list) {
     console.log(`  - ${f.scene} (${f.spec}) -> ${f.key}`);
     console.log(`      card:  ${JSON.stringify(f.byline)}`);
     console.log(`      label: ${JSON.stringify(f.label)}`);
-    if (extra && f.heading !== undefined) console.log(`      page:  ${JSON.stringify(f.heading)}`);
+    console.log(`      page:  ${JSON.stringify(f.heading || '')}`);
     console.log(`      ${f.why}`);
   }
 };
-dump('VIDEO-NAMING CARDS', videoFindings, false);
-dump('PAGE-NAMING CARDS', pageFindings, true);
-dump('NEITHER SHAPE', third, true);
+dump('VIDEO-NAMING CARDS', videoFindings);
+dump('PAGE-NAMING CARDS', pageFindings);
+dump('NEITHER SHAPE', third);
 console.log(`\nlabels: report only, exit 0. ${findings} finding(s).`);
