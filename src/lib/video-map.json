@@ -203,7 +203,7 @@
     },
     "/book/backend-first-principles/path/index/": {
       "label": "الفيديو الثاني · طريق المهندس: ثلاث مراحل",
-      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--path--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--path--index.mp4",
       "poster": "/media/backend-first-principles/path--index-poster.jpg",
       "captions": "/media/backend-first-principles/path--index.ar.vtt",
       "duration": "2:31",
@@ -477,7 +477,7 @@
     },
     "/book/database-foundations/model-vraag-naar-data/index/": {
       "label": "الفيديو الرابع · من السؤال إلى البيانات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-vraag-naar-data--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--model-vraag-naar-data--index.mp4",
       "poster": "/media/database-foundations/model-vraag-naar-data--index-poster.jpg",
       "captions": "/media/database-foundations/model-vraag-naar-data--index.ar.vtt",
       "duration": "3:40",
@@ -1060,7 +1060,7 @@
     },
     "/book/hono/concepts/index/": {
       "label": "الفيديو الثاني · الفلسفة: لماذا وُجد هونو",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hono--concepts--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--index.mp4",
       "poster": "/media/hono/concepts--index-poster.jpg",
       "captions": "/media/hono/concepts--index.ar.vtt",
       "duration": "2:29",
@@ -1080,7 +1080,7 @@
     },
     "/book/hono/guides/index/": {
       "label": "الفيديو السادس · الترحيل إلى v5",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hono--guides--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--index.mp4",
       "poster": "/media/hono/guides--index-poster.jpg",
       "captions": "/media/hono/guides--index.ar.vtt",
       "duration": "2:34",
@@ -1100,7 +1100,7 @@
     },
     "/book/hono/middleware-builtin/index/": {
       "label": "الفيديو الثالث · البرمجية الوسيطة: Basic Auth",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hono--middleware-builtin--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--index.mp4",
       "poster": "/media/hono/middleware-builtin--index-poster.jpg",
       "captions": "/media/hono/middleware-builtin--index.ar.vtt",
       "duration": "2:38",
@@ -1242,7 +1242,7 @@
     },
     "/book/kinney/react-typescript/index/": {
       "label": "الفيديو العاشر · React مع TypeScript",
-      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--react-typescript--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--react-typescript--index.mp4",
       "poster": "/media/kinney/react-typescript--index-poster.jpg",
       "captions": "/media/kinney/react-typescript--index.ar.vtt",
       "duration": "1:22",
@@ -1272,7 +1272,7 @@
     },
     "/book/kinney/tailwind/index/": {
       "label": "الفيديو الثالث عشر · Tailwind CSS",
-      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--tailwind--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--tailwind--index.mp4",
       "poster": "/media/kinney/tailwind--index-poster.jpg",
       "captions": "/media/kinney/tailwind--index.ar.vtt",
       "duration": "2:29",
@@ -2889,7 +2889,7 @@
     },
     "/book/use-the-index-luke/sql-where-clause-functions/index/": {
       "label": "الفيديو الحادي عشر · الدوال",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-functions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/use-the-index-luke--sql-where-clause-functions.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-functions--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions--index.ar.vtt",
       "duration": "2:00",
