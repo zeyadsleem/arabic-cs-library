@@ -473,7 +473,7 @@ def main(argv=None):
                 else:
                     found.append(message)
             found += qc.gate_closing_number(spec, titles)
-        if args.closings or args.narration:
+        if args.closings or args.narration or getattr(args, "narration_absent", False):
             # A lead, never a failure: a closing card names the destination page, so by
             # construction the destination's name cannot be spoken in the clip it closes.
             # Naming correctness is judged by gate_closing_title against the destination
