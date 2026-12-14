@@ -2374,6 +2374,66 @@
       "bytes": 3929509,
       "sha256": "9f1142e92b71def490c79728319223f003440190f017019c926fcec7eb5a5ce4",
       "added": "2026-12-13"
+    },
+    "/book/mathematics-for-cs/ch02-well-ordering/index/": {
+      "label": "الفصل الثاني · الجزء الأول · مبدأ الترتيب الجيّد",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch02-well-ordering--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch02-well-ordering--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch02-well-ordering--index.ar.vtt",
+      "duration": "1:04",
+      "bytes": 1642677,
+      "sha256": "33f681ce756e875f2e4cbe131ad0008b73b20b6dec22969707b2ee268fc1c14d",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch03-logical-formulas/index/": {
+      "label": "الفصل الثالث · الجزء الأول · الصيغ المنطقية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch03-logical-formulas--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch03-logical-formulas--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch03-logical-formulas--index.ar.vtt",
+      "duration": "0:55",
+      "bytes": 1504203,
+      "sha256": "863fdb2dc414f2f37934759aca2b9f67c7e1081132d558d1fcd1afc921733b3a",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch04-math-data-types/index/": {
+      "label": "الفصل الرابع · الجزء الأول · أنواع البيانات الرياضية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch04-math-data-types--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch04-math-data-types--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch04-math-data-types--index.ar.vtt",
+      "duration": "1:05",
+      "bytes": 1657916,
+      "sha256": "c6145babf0f66b7d1d753c40b74fb1e107f2a7b1afcb239cad7965fdf293f025",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dist-afs/index/": {
+      "label": "الفيديو الخمسون · نظام ملفات أندرو (AFS)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dist-afs--index.mp4",
+      "poster": "/media/ostep/dist-afs--index-poster.jpg",
+      "captions": "/media/ostep/dist-afs--index.ar.vtt",
+      "duration": "3:04",
+      "bytes": 4677783,
+      "sha256": "9edc339095ac3e80bbe90aa81499079ecf3f338796b9f33fc1a5fe346ed20cb2",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dist-dialogue/index/": {
+      "label": "الفيديو الحادي والخمسون · حوار: الأنظمة الموزّعة، خلاصة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--dist-dialogue--index.mp4",
+      "poster": "/media/ostep/dist-dialogue--index-poster.jpg",
+      "captions": "/media/ostep/dist-dialogue--index.ar.vtt",
+      "duration": "1:54",
+      "bytes": 2986810,
+      "sha256": "84f3a1008e15601261d924d3ed1d0b1635f103c3c0d38554d4361d63feccb56c",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/vm-paging/index/": {
+      "label": "الفيديو الثامن عشر · مقدمة في الترقيم الصفحي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-paging--index.mp4",
+      "poster": "/media/ostep/vm-paging--index-poster.jpg",
+      "captions": "/media/ostep/vm-paging--index.ar.vtt",
+      "duration": "2:32",
+      "bytes": 4148044,
+      "sha256": "0038efd69f188a6dd16fcefa55f6dd20581fbf8145e4aee31b0d3cab52590909",
+      "added": "2026-12-14"
     }
   }
 }
