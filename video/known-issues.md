@@ -322,3 +322,26 @@ re-voice, with an audible beat at the sentence boundary, of the scenes holding
 cues 7, 13 and 15 (11 is a neighbour of 13). Still open for the final pass over
 kinney. Measured 2026-12-13 on the delivered file, the same way the hono and
 crafting-interpreters entries above were measured.
+
+## --closings reports a card whose Arabic is a different form of the page's word
+
+`check_spec.py --closings` runs `gate_closing_title`, which asks whether a closing card's
+two title lines name anything the destination page does not, comparing words by stem. It
+is opt-in because over the whole library it reports about 136 lines and many of them are
+signposts a card is entitled to print: "State and sessions" for a page called "Cookies,
+stateful and stateless auth, and API keys" is a signpost, not a defect. A builder should
+run it on its own batch, where the output is a handful of lines, and read each one.
+
+The stemmer does not know Arabic broken plurals. Chapter 36's closing card printed
+القرص الصلب against a page titled الفصل 37: محرّكات الأقراص الصلبة, and the gate reported
+that قرص appears nowhere on the page. The conclusion was right, the reason was not:
+أقراص is the broken plural of قرص, so the word is there in another number. The defect was
+that the card's Arabic was singular where the page's is plural, and a reader who trusted
+the reason would have learned the wrong lesson from a true finding.
+
+So read each line by asking whether the card's Arabic is the page's own word in the page's
+own number, not by asking whether the gate fired. A "nowhere on that page" line may be the
+stemmer failing on a broken plural rather than a genuinely foreign word. Do not rewrite a
+good card to satisfy the stemmer, and do not wave a real defect through as stemming noise.
+The singular-against-plural comparison between the Arabic and English headline is a human
+read; there is no lexicon here and there should not be one.
