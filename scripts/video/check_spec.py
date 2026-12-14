@@ -100,6 +100,55 @@ class PageTitles(dict):
         return title
 
 
+class PageLabels(PageTitles):
+    """The video label a page's clip prints, from src/lib/video-map.json, on demand.
+
+    A closing card names the page it hands forward to in that page's own words, and
+    the words a page prints are its video's label: the byline's reference is the
+    label, not the page's h1. A page with no video has no label, and get() falls
+    back to the caller's default.
+    """
+
+    def __init__(self, root="."):
+        super().__init__(root)
+        self.labels = None
+
+    def get(self, key, default=None):
+        if self.labels is None:
+            try:
+                with open(os.path.join(self.root, "src/lib/video-map.json"), encoding="utf-8") as fh:
+                    rows = json.load(fh).get("videos") or {}
+            except (OSError, ValueError):
+                rows = {}
+            self.labels = {}
+            for url, row in rows.items():
+                parts = [p for p in str(url).split("/") if p]
+                if len(parts) == 4 and parts[0] == "book" and row.get("label"):
+                    self.labels[(parts[1], parts[2], parts[3])] = row["label"]
+        return self.labels.get(key) or default
+
+
+class ClosingReferences(dict):
+    """The name a closing card must use for a page: its video label when it has one,
+    and the page's own title when it does not."""
+
+    def __init__(self, headings, labels):
+        super().__init__()
+        self.headings, self.labels = headings, labels
+
+    def get(self, key, default=None):
+        heading = self.headings.get(key)
+        label = self.labels.get(key)
+        if not label:
+            return heading if heading is not None else default
+        if not heading:
+            return label
+        latin, _ = qc.split_page_title(heading)
+        if not latin or latin == heading:
+            return label
+        return "%s (%s)" % (latin, label)
+
+
 _STRUCTURES = {}
 
 
@@ -331,6 +380,7 @@ def main(argv=None):
     problems, checked = {}, 0
     index = load_sections()
     titles = PageTitles()
+    references = ClosingReferences(titles, PageLabels())
     licences = {}
     try:
         import csv as _csv
@@ -355,14 +405,14 @@ def main(argv=None):
         if args.closings:
             found += qc.gate_closing_chapter(spec, titles)
             found += qc.gate_closing_part(spec)
-            found += qc.gate_closing_title(spec, titles)
+            found += qc.gate_closing_title(spec, references)
             found += qc.gate_closing_number(spec, titles)
         if args.closings or args.narration:
             found += qc.gate_closing_narration(spec)
         if args.licences:
             found += qc.gate_licence_line(spec, licences)
         if args.bylines or args.closings:
-            found += qc.gate_closing_byline(spec, titles)
+            found += qc.gate_closing_byline(spec, references)
         got_checked, got_unchecked = qc.closing_chapter_coverage(spec, titles)
         drift_checked += got_checked
         drift_unchecked += got_unchecked

@@ -440,3 +440,15 @@ clip has just made. Its closing card carries neither a byline nor a url and that
 delivered design, ruled twice by main: adding a destination would mean writing new Arabic
 narration for a page that is already correct, and the page's own chrome carries the navigation
 for a reader on the site. Do not re-open it, and do not raise it as a missing destination.
+## A label's prefix word is chrome, and the closing checks read the label
+
+A page's video label opens الفيديو <ordinal> wherever the label generator has run, and the card
+inside the same video spells that ordinal with الفصل. Two pieces of text doing two different
+jobs, so a label saying الفيديو where its own card says الفصل is not a mismatch. What is a
+defect is a label whose name does not match its page, or an ordinal that is not that book's own.
+(main, 14 Dec 06:23)
+
+Because the label is the name a page prints, `check_spec.py --closings` and `--bylines` resolve
+a destination's name from `src/lib/video-map.json` first and fall back to the page's own title
+only for a page that has no video. A card that names the heading of a page whose label reads
+something else is a finding.
