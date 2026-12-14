@@ -555,6 +555,59 @@ def coverage_floor_problem(checked, floor):
             f"not a clean one.")
 
 
+_PART_COUNT = re.compile(r"part\s+(\d+)\s+of\s+(\d+)", re.IGNORECASE)
+_PROVENANCE_PAGE = re.compile(r"^content/([^/]+)/([^/]+)--([^.]+)\.md$")
+
+
+def _spec_page(spec):
+    """The (book, chapter, slug) of the page the spec builds, from its provenance."""
+    page = ((spec.get("provenance") or {}).get("page") or "").strip()
+    m = _PROVENANCE_PAGE.match(page)
+    return tuple(m.groups()) if m else None
+
+
+def gate_closing_part(spec, page_titles=None):
+    """A part that is not the last one must close inside its own chapter.
+
+    mathematics chapter 15 is three parts. Part 2's closing card announced chapter
+    16 and its narration said the chapter was over, while part 3 was still to come.
+    The destination existed, and the byline matched its title, so the byline and
+    chapter checks both passed: the card was simply the wrong page in the arc.
+
+    The running head carries the part count, so the rule is mechanical. A part k of
+    n where k is less than n closes onto a section of the same chapter; the last
+    part closes onto the next chapter. A head with no part count is exempt, because
+    a single-video chapter closes onto the next chapter by design.
+    """
+    m = _PART_COUNT.search(spec.get("head_right") or "")
+    if not m:
+        return []
+    part, of = int(m.group(1)), int(m.group(2))
+    own = _spec_page(spec)
+    if not own:
+        return []
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        key = page_key(scene.get("url"))
+        if not key:
+            continue
+        inside = key[0] == own[0] and key[1] == own[1]
+        url = scene.get("url")
+        if part < of and not inside:
+            problems.append(
+                f"{scene.get('id', '?')}: the running head says part {part} of {of}, so the "
+                f"chapter is not finished, but the closing card points outside it at {url}. "
+                f"A part that is not the last one closes onto a section of its own chapter.")
+        elif part == of and inside:
+            problems.append(
+                f"{scene.get('id', '?')}: the running head says part {part} of {of}, the last "
+                f"part, but the closing card points inside the same chapter at {url}. "
+                f"The last part closes onto the next chapter.")
+    return problems
+
+
 def gate_english_line(spec, probes):
     """Every card that draws an English title line must draw it, flush right.
 

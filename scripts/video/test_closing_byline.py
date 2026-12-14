@@ -167,6 +167,56 @@ class RealSpecs(unittest.TestCase):
         self.assertIn('chapter 25', found[0])
 
 
+class ClosingParts(unittest.TestCase):
+    """A part that is not the last one closes inside its own chapter.
+
+    mathematics chapter 15 is three parts. Part 2's card announced chapter 16 and its
+    narration said the chapter was over, two minutes before part 3 arrived. The
+    destination existed and the byline matched its title, so nothing else saw it.
+    """
+
+    def spec(self, head, url, page='content/mathematics-for-cs/ch12-simple-graphs--index.md'):
+        return {"head_right": head,
+                "provenance": {"page": page},
+                "scenes": [{"id": "close", "template": "closing", "url": url}]}
+
+    def test_a_middle_part_closing_onto_its_own_section_passes(self):
+        spec = self.spec("Chapter 12 \u00b7 part 1 of 3",
+                         "/book/mathematics-for-cs/ch12-simple-graphs/sec-partial-orders/")
+        self.assertEqual(qc.gate_closing_part(spec), [])
+
+    def test_a_second_part_closing_onto_its_own_section_passes(self):
+        spec = self.spec("Chapter 12 \u00b7 part 2 of 3",
+                         "/book/mathematics-for-cs/ch12-simple-graphs/sec-forests-and-trees/")
+        self.assertEqual(qc.gate_closing_part(spec), [])
+
+    def test_the_last_part_closing_onto_the_next_chapter_passes(self):
+        spec = self.spec("Chapter 12 \u00b7 part 3 of 3",
+                         "/book/mathematics-for-cs/ch13-planar-graphs/index/")
+        self.assertEqual(qc.gate_closing_part(spec), [])
+
+    def test_a_middle_part_closing_onto_the_next_chapter_fails(self):
+        spec = self.spec("Chapter 15 \u00b7 part 2 of 3",
+                         "/book/mathematics-for-cs/ch16-generating-functions/index/",
+                         'content/mathematics-for-cs/ch15-cardinality-rules--index.md')
+        found = qc.gate_closing_part(spec)
+        self.assertEqual(len(found), 1)
+        self.assertIn('part 2 of 3', found[0])
+
+    def test_the_last_part_closing_inside_its_chapter_fails(self):
+        spec = self.spec("Chapter 15 \u00b7 part 3 of 3",
+                         "/book/mathematics-for-cs/ch15-cardinality-rules/sec-sums/",
+                         'content/mathematics-for-cs/ch15-cardinality-rules--index.md')
+        found = qc.gate_closing_part(spec)
+        self.assertEqual(len(found), 1)
+
+    def test_a_head_with_no_part_count_is_exempt(self):
+        spec = self.spec("Chapter 22 \u00b7 Beyond Physical Memory: Policies",
+                         "/book/ostep/vm-complete/index/",
+                         'content/ostep/vm-beyondphys-policy--index.md')
+        self.assertEqual(qc.gate_closing_part(spec), [])
+
+
 class CoverageFloor(unittest.TestCase):
     def test_a_drop_fails_and_names_both_numbers(self):
         found = qc.coverage_floor_problem(17, 77)

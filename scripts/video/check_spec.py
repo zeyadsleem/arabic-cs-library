@@ -230,6 +230,7 @@ def main(argv=None):
                  + qc.gate_closing_distinct(spec) + check_links(spec, index))
         if args.closings:
             found += qc.gate_closing_chapter(spec, titles)
+            found += qc.gate_closing_part(spec)
         if args.bylines or args.closings:
             found += qc.gate_closing_byline(spec, titles)
         got_checked, got_unchecked = qc.closing_chapter_coverage(spec, titles)
