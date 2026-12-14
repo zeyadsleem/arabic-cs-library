@@ -1,0 +1,253 @@
+{
+  "id": "ostep/vm-intro--index",
+  "book": "ostep",
+  "title": "The Abstraction: Address Spaces (الفصل 13: التجريد: فضاءات العناوين)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 13 · The Abstraction: Address Spaces (الفصل الثالث عشر · التجريد: فضاءات العناوين)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.72
+  },
+  "provenance": {
+    "page": "content/ostep/vm-intro--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/vm-intro--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--vm-intro--index.mp4, 4631083 bytes, 163.199 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still. The fourth section card, the one on protection, shows its title first and its four lines arrive 8.1 s in, which is the only reveal in the clip; every other card shows its body from the cut.",
+    "observed_card_text": "The delivered cards print the Arabic lines the theme expects, with the English line at the left margin of a section card and under the title on the title card, and the closing card carries its chapter line and the licence marker (CC BY). The delivered frames also carry a small progress bar at the bottom left that the current theme does not render, and the cards sit on a warmer ground, so a rebuilt card cannot reach the match threshold on this book even at the right type scale. The delivered closing card prints the credit line with a (CC BY) marker that the book's own statement does not grant, so the note here carries the source and authors only; what the frame printed is recorded above and nowhere else.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 6.35, p02 8.14, p03 7.65, p04 8.46, p05 6.56, p06 6.79, p07 6.44, p08 6.34, p09 6.61, p10 7.30, p11 5.94. Swept for a scale and it does not help: the title card's mean falls from 6.44 at 92 px only to 5.56 at 60 px, and a section card from 8.14 at 88/33/18 to 5.99 at 72/27/15, so type size moves the mean by under a point. The residual is structural rather than typographic: the delivered frames carry a progress bar at the bottom left and a warmer ground than the current theme renders, and both are fixed pixel differences on every card. Recorded here, not tuned away."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الفصل الثالث عشر",
+      "eyebrow_en": "Chapter 13",
+      "title": "التجريد: فضاءات العناوين",
+      "title_en": "The Abstraction: Address Spaces",
+      "title_px": 88,
+      "lede": "الذاكرة كما يراها البرنامج، لا كما هي في العتاد: تجريد صغير يخفي وراءه كل العمل.",
+      "stats": [
+        {
+          "value": "code",
+          "label": "الشيفرة"
+        },
+        {
+          "value": "stack",
+          "label": "المكدّس"
+        },
+        {
+          "value": "heap",
+          "label": "الكومة"
+        }
+      ],
+      "id": "ostep-vm-intro-p01",
+      "narration": "الفصل الثالث عشر: التجريد، فضاءات العناوين. ننتقل الآن إلى القطعة الثانية من الكتاب، ونبدأ بالصورة التي يراها البرنامج لا بالعتاد.",
+      "reveal_at": "auto",
+      "duration": 12.4
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الأول · الأيام المبكرة",
+      "kicker_en": "Section 1 · Early systems",
+      "title": "نظام التشغيل مكتبية",
+      "title_en": "The OS as a library",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "في البداية كانت الذاكرة المادية مكشوفة بلا تجريد",
+        "نظام التشغيل روتينات تشغل حيًّا من الذاكرة",
+        "وبرنامج واحد يعمل ويستعمل بقية الذاكرة",
+        "ولم يكن المستخدم يتوقع كثيرًا، فكانت الحياة يسيرة"
+      ],
+      "id": "ostep-vm-intro-p02",
+      "narration": "في البداية كانت الذاكرة المادية مكشوفة بلا تجريد: نظام التشغيل روتينات في حيّز منها، وبرنامج واحد يعمل ويستعمل البقية. ولم يكن المستخدم يتوقع كثيرًا.",
+      "reveal_at": "auto",
+      "duration": 13.5
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثاني · البرمجة المتعددة",
+      "kicker_en": "Section 2 · Multiprogramming",
+      "title": "عمليات كثيرة جاهزة",
+      "title_en": "Many ready processes",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الآلات كانت باهظة، فبدأ الناس يتقاسمونها",
+        "فتعدة عمليات جاهزة، والنظام يتنقل بينها",
+        "وينتقل خصوصًا حين تنتظر إحداها إدخالًا أو إخراجًا",
+        "فترتفع الاستفادة من المعالجات"
+      ],
+      "id": "ostep-vm-intro-p03",
+      "narration": "ثم جاء عصر البرمجة المتعددة، فبدأ الناس يقتسمون الآلات الباهظة، وتعدة عمليات جاهزة يتنقل النظام بينها. وينتقل خصوصًا حين تنتظر إحداها إدخالًا أو إخراجًا، فترتفع الاستفادة من المعالج.",
+      "reveal_at": "auto",
+      "duration": 16.8
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثالث · مشاركة الزمن",
+      "kicker_en": "Section 3 · Time sharing",
+      "title": "التفاعلية تصير مطلبًا",
+      "title_en": "Interactivity arrives",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "سئم المبرمجون دورات التصحيح الطويلة",
+        "فصارت التفاعلية مطلبًا: مستخدمون كثيرون، وآلة واحدة",
+        "وأول حل: احفظ الذاكرة كلها في القرص عند التبديل",
+        "لكنه بطيء جدًا، فالأفضل إبقاء العمليات في الذاكرة"
+      ],
+      "id": "ostep-vm-intro-p04",
+      "narration": "ثم صارت التفاعلية مطلبًا بعد أن سئم المبرمجون دورات التصحيح الطويلة. وأول حل كان حفظ الذاكرة كلها في القرص عند التبديل، لكنه بطيء، فالأفضل إبقاء العمليات في الذاكرة.",
+      "reveal_at": 2.6,
+      "duration": 14.4
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الرابع · الحماية",
+      "kicker_en": "Section 4 · Protection",
+      "title": "برامج كثيرة في ذاكرة واحدة",
+      "title_en": "Many programs, one memory",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "إتاحة برامج متعددة في الذاكرة تطرح سؤالًا جديدًا",
+        "فلا تريد عملية أن تقرأ ذاكرة أخرى",
+        "والأسوأ أن تكتب فيها",
+        "فالحماية صارت مسألة لا خيارًا"
+      ],
+      "id": "ostep-vm-intro-p05",
+      "narration": "وبرامج كثيرة في ذاكرة واحدة تطرح سؤالًا جديدًا، فلا تريد عملية أن تقرأ ذاكرة أخرى أو تكتب فيها. فالحماية صارت مسألة لا خيارًا.",
+      "reveal_at": 8.1,
+      "duration": 12.4
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الخامس · التجريد",
+      "kicker_en": "Section 5 · The abstraction",
+      "title": "ما يراه البرنامج",
+      "title_en": "What the program sees",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "فضاء العناوين هو رؤية البرنامج للذاكرة",
+        "ويضمّ كل حالة ذاكرته، لا عنوانًا واحدًا",
+        "فهو تجريد يخفي تعدّد المستخدمين خلفه",
+        "وفهمه مفتاح فهم محاكاة الذاكرة"
+      ],
+      "id": "ostep-vm-intro-p06",
+      "narration": "وهنا يظهر التجريد: فضاء العناوين، وهو رؤية البرنامج للذاكرة، ويضمّ كل حالة ذاكرته. فهو تجريد يخفي تعدّد المستخدمين خلفه، وفهمه مفتاح فهم محاكاة الذاكرة.",
+      "reveal_at": "auto",
+      "duration": 14.7
+    },
+    {
+      "template": "section",
+      "kicker": "القسم السادس · المكوّنات",
+      "kicker_en": "Section 6 · Parts",
+      "title": "ثلاثة أجزاء",
+      "title_en": "Three parts",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الشيفرة: تعليمات البرنامج، وهي ساكنة لا تنمو",
+        "والمكدّس: موضع التنفيذ والمتغيّرات المحلية",
+        "والكومة: ذاكرة تُخصَّص ديناميكيًا في أثناء العمل",
+        "وهذه الثلاثة تكفي لفهم الصورة الآن"
+      ],
+      "id": "ostep-vm-intro-p07",
+      "narration": "ولفضاء العناوين ثلاثة أجزاء: الشيفرة، وهي تعليمات البرنامج الساكنة، والمكدّس، وهو موضع التنفيذ والمتغيّرات المحلية. والثالث الكومة، وهي ذاكرة تُخصَّص ديناميكيًا في أثناء العمل.",
+      "reveal_at": 3.2,
+      "duration": 17.1
+    },
+    {
+      "template": "section",
+      "kicker": "القسم السابع · الترتيب",
+      "kicker_en": "Section 7 · Layout",
+      "title": "طرفان يتقابلان",
+      "title_en": "Two ends facing",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الشيفرة في الأعلى لأنها لا تنمو",
+        "والكومة بعدها مباشرة تنمو نزولًا",
+        "والمكدّس في الأسفل ينمو صعودًا",
+        "فيتقابلان في الوسط، ولكل منهما مجال"
+      ],
+      "id": "ostep-vm-intro-p08",
+      "narration": "والترتيب مقصود: الشيفرة في الأعلى لأنها لا تنمو، والكومة بعدها تنمو نزولًا، والمكدّس في الأسفل ينمو صعودًا. فيتقابلان في الوسط، ولكل منهما مجال.",
+      "reveal_at": "auto",
+      "duration": 13.2
+    },
+    {
+      "template": "section",
+      "kicker": "القسم الثامن · الأهداف",
+      "kicker_en": "Section 8 · Goals",
+      "title": "ثلاثة أهداف",
+      "title_en": "Three goals",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الشفافية: يعمل البرنامج كأن له ذاكرة خاصة",
+        "والكفاءة: زمنًا ومساحة، فلا يبطؤ ولا يستهلك كثيرًا",
+        "والحماية: كل عملية في شرنتها المعزولة",
+        "ولا تصل إلى ذاكرة غيرها ولا ذاكرة النواة"
+      ],
+      "id": "ostep-vm-intro-p09",
+      "narration": "ولمحاكاة الذاكرة ثلاثة أهداف: الشفافية، فيعمل البرنامج كأن له ذاكرة خاصة، والكفاءة زمنًا ومساحة. والثالث الحماية، فكل عملية في شرنقتها، لا تصل إلى ذاكرة غيرها.",
+      "reveal_at": 3.1,
+      "duration": 17.2
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "أربع قواعد تبقى",
+      "title_en": "Four rules that stay",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "فضاء العناوين تجريد، لا خريطة للعتاد",
+        "والشيفرة والمكدّس والكومة أجزاؤه الثلاثة",
+        "والمكدّس والكومة ينموان نحو بعضهما",
+        "وكل محاكاة تُقاس بالشفافية والكفاءة والحماية"
+      ],
+      "note": "بقية الفصل: أمثلة على فضاء العناوين، ومناقشة الأهداف، وتمارين الشيفرة.",
+      "id": "ostep-vm-intro-p10",
+      "narration": "أربع قواعد تبقى: فضاء العناوين تجريد لا خريطة للعتاد، والشيفرة والمكدّس والكومة أجزاؤه. والمكدّس والكومة ينموان نحو بعضهما، وكل محاكاة تُقاس بالشفافية والكفاءة والحماية.",
+      "reveal_at": 2.1,
+      "duration": 19.1
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "من الصورة إلى الواجهة",
+      "title_px": 96,
+      "byline": "الفصل الرابع عشر · استراحة: واجهة برمجة الذاكرة",
+      "url": "/book/ostep/vm-api/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-vm-intro-p11",
+      "narration": "بهذا صارت لدينا صورة الذاكرة كما يراها البرنامج. في الفصل التالي ننزل إلى الواجهة: كيف يطلب البرنامج ذاكرة، وكيف يعيدها.",
+      "reveal_at": "auto",
+      "duration": 12.399
+    }
+  ]
+}
