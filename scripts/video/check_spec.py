@@ -128,6 +128,28 @@ class PageLabels(PageTitles):
         return self.labels.get(key) or default
 
 
+class PageTitleArabic(dict):
+    """The destination page title's Arabic half, for the byline check.
+
+    The byline carries the destination chapter's NAME after its middle dot; the
+    ordinal in front of that dot is gate_closing_chapter's business, and the English
+    half is not the byline's business at all. Comparing the whole title made a card
+    that spells the number out ("الفصل التاسع والأربعون") fail against a page that
+    prints it in digits, which is a numeral form and not a naming defect.
+    """
+
+    def __init__(self, headings):
+        super().__init__()
+        self.headings = headings
+
+    def get(self, key, default=None):
+        heading = self.headings.get(key)
+        if not heading:
+            return default
+        _latin, arabic = qc.split_page_title(heading)
+        return arabic or heading
+
+
 class ClosingReferences(dict):
     """The name a closing card must use for a page: its video label when it has one,
     and the page's own title when it does not."""
@@ -426,7 +448,10 @@ def main(argv=None):
         if args.licences:
             found += qc.gate_licence_line(spec, licences)
         if args.bylines or args.closings:
-            found += qc.gate_closing_byline(spec, references)
+            # The page's own title is the authority for every string on the card, the
+            # byline included. A byline that matches the page and not the label is the
+            # label's problem, and gate_label_disagrees reports it against the label.
+            found += qc.gate_closing_byline(spec, PageTitleArabic(titles))
         got_checked, got_unchecked = qc.closing_chapter_coverage(spec, titles)
         drift_checked += got_checked
         drift_unchecked += got_unchecked
