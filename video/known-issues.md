@@ -1009,3 +1009,29 @@ sections read الفيديو الثالث while the ch07 inner page reads الف
 This is a decision, not a defect: the nearest precedent in the same chapter decides, and the
 book is not being relabelled to one shape. A later sweep that reads the two forms as drift
 should stop at this note.
+
+## Video labels versus page h1: chapter rows are expected to differ
+
+A label check that compares every row's label to its page's own h1 will flag a
+large minority of the map and almost none of it is a defect. Chapter-level rows
+name the chapter's subject, not the page's title: backend-first-principles
+`databases/index` reads `الفيديو الثاني عشر · قواعد البيانات` against the h1
+`لماذا تحتاج الخلفية إلى قاعدة بيانات`, ostep chapter rows do the same, go-tour
+`flowcontrol` reads `تعليمات التحكم في التدفق` against `For حلقة for`, and hono
+`getting-started/basic` reads `أول تطبيق بـ Hono` against `Getting Started`. That
+is the older convention for rows that introduce a chapter, not drift.
+
+A label is a defect only when it claims a phrase that appears nowhere in the
+page's own name, which means the label was written from a different source than
+the page. Measured 2026-12-14 over 355 rows and 355 built pages: 113 labels are
+not verbatim in their h1, and 101 of those share under a third of their words
+with it. All but one are the chapter convention above.
+
+The one real case, fixed the same day: `/book/kinney/openclaw/index/` carried
+`الفيديو السابع · مساعدك الشخصي على جهازك` against an h1 of
+`OpenClaw (OpenClaw: مساعدك الذكي الشخصي)`. The phrase `على جهازك` is in no part
+of the page name. It now reads `الفيديو السابع · مساعدك الذكي الشخصي`. Its
+closing card follows the label and needed no separate change.
+
+When this check runs again, start from the rows whose label shares almost no
+vocabulary with the h1, not from the full mismatch count.

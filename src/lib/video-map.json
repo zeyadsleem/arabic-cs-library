@@ -3565,6 +3565,96 @@
       "bytes": 3505366,
       "sha256": "4302293843f83c05bb88b0532ea6ee1d569cf5612740dc91b04b7ad341a254de",
       "added": "2026-12-14"
+    },
+    "/book/hono/concepts/web-standard/": {
+      "label": "الفيديو الرابع عشر · معايير الويب",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--web-standard.mp4",
+      "poster": "/media/hono/concepts--web-standard-poster.jpg",
+      "captions": "/media/hono/concepts--web-standard.ar.vtt",
+      "duration": "0:32",
+      "bytes": 825410,
+      "sha256": "192615b293e0eed95b397e59d703e6c174234d148b3f43af5efb6e93e0fb59f8",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/method-not-allowed/": {
+      "label": "الفيديو الخامس عشر · وسيط Method Not Allowed",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--method-not-allowed.mp4",
+      "poster": "/media/hono/middleware-builtin--method-not-allowed-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--method-not-allowed.ar.vtt",
+      "duration": "0:34",
+      "bytes": 926013,
+      "sha256": "430ea35f70333c44ec9629fc29a850f13df459caba439953f1f370a03bc52fac",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/context-storage/": {
+      "label": "الفيديو السادس عشر · وسيط تخزين السياق",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--context-storage.mp4",
+      "poster": "/media/hono/middleware-builtin--context-storage-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--context-storage.ar.vtt",
+      "duration": "0:29",
+      "bytes": 780133,
+      "sha256": "18586f7d819ae485561e93701821becff02d09208f5107d4793a16a2631ec4a9",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/etag/": {
+      "label": "الفيديو السابع عشر · برمجية وسيطة ETag",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--etag.mp4",
+      "poster": "/media/hono/middleware-builtin--etag-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--etag.ar.vtt",
+      "duration": "0:32",
+      "bytes": 856927,
+      "sha256": "585eb2097dba267cf25d8dafdca9b238b5d29d3aba23cb71ebc7b24311ea56da",
+      "added": "2026-12-14"
+    },
+    "/book/hono/getting-started/cloudbase/": {
+      "label": "الفيديو الثامن عشر · Tencent CloudBase",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--cloudbase.mp4",
+      "poster": "/media/hono/getting-started--cloudbase-poster.jpg",
+      "captions": "/media/hono/getting-started--cloudbase.ar.vtt",
+      "duration": "0:33",
+      "bytes": 865259,
+      "sha256": "9e6fa70327e1890b02731945f6c6a52469e6a1e17e26a0dcb51e7a953243e253",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/layers/middlewares/": {
+      "label": "الفيديو العاشر · البرمجيات الوسيطة: دوالّ بين المراحل",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--layers--middlewares.mp4",
+      "poster": "/media/backend-first-principles/layers--middlewares-poster.jpg",
+      "captions": "/media/backend-first-principles/layers--middlewares.ar.vtt",
+      "duration": "0:56",
+      "bytes": 1553282,
+      "sha256": "e946d7e5f2681f62b53e4c7b25191a1d6093a31afff590f1691c019b937d1e39",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/layers/request-context/": {
+      "label": "الفيديو العاشر · سياق الطلب: ذاكرة تعيش بقدر الطلب",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--layers--request-context.mp4",
+      "poster": "/media/backend-first-principles/layers--request-context-poster.jpg",
+      "captions": "/media/backend-first-principles/layers--request-context.ar.vtt",
+      "duration": "0:52",
+      "bytes": 1453438,
+      "sha256": "1c15e6c6ede25c73354c9cbf965537d8b6e385e3e094f4c2818a1cbfa804ef4f",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/rest-design/design-first/": {
+      "label": "الفيديو الحادي عشر · صمّم العقد قبل أن تكتب الشيفرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--rest-design--design-first.mp4",
+      "poster": "/media/backend-first-principles/rest-design--design-first-poster.jpg",
+      "captions": "/media/backend-first-principles/rest-design--design-first.ar.vtt",
+      "duration": "0:56",
+      "bytes": 1581600,
+      "sha256": "ff5675431d7eb939d257e2a7d5b44e5edd8d12f6eb20a8b6a2641e04f6df6e3d",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch04-math-data-types/sec-sequences/": {
+      "label": "الفيديو الرابع · المتتاليات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-sequences.mp4",
+      "poster": "/media/mathematics-for-cs/ch04-math-data-types--sec-sequences-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch04-math-data-types--sec-sequences.ar.vtt",
+      "duration": "1:19",
+      "bytes": 2022834,
+      "sha256": "8e54c4425d8f7668ef11fa9d8249ed660f00533648ab4404d060e05684d7dd14",
+      "added": "2026-12-14"
     }
   }
 }
