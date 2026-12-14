@@ -203,12 +203,12 @@
     },
     "/book/backend-first-principles/path/index/": {
       "label": "الفيديو الثاني · طريق المهندس: ثلاث مراحل",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--path--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--path--index.mp4",
       "poster": "/media/backend-first-principles/path--index-poster.jpg",
       "captions": "/media/backend-first-principles/path--index.ar.vtt",
       "duration": "2:31",
-      "bytes": 4019268,
-      "sha256": "50e5e7643ee4861d49b17788f7d2cf5413a9a68d86034d4f96368ec2dab824d1",
+      "bytes": 4005710,
+      "sha256": "84d9584717b2ecff356bb267300ed8c47749932f6bcc8ca684940611237a1973",
       "added": "2026-12-12"
     },
     "/book/backend-first-principles/real-time/index/": {
@@ -358,8 +358,8 @@
       "poster": "/media/backend-first-principles/what-is-backend--index-poster.jpg",
       "captions": "/media/backend-first-principles/what-is-backend--index.ar.vtt",
       "duration": "3:16",
-      "bytes": 5188664,
-      "sha256": "6bb45d09c7f2f7ff9f980bfa4f5f67482907c41dd27ba174775899a5bc33e401",
+      "bytes": 5173679,
+      "sha256": "430da21a13b2de0a9202423fc6e67e0d180ec7aa1bf10e90ebe08f8d18a47ca7",
       "added": "2026-12-12"
     },
     "/book/better-auth/getting-started/index/": {
@@ -527,7 +527,7 @@
     },
     "/book/database-foundations/sql-intro/index/": {
       "label": "الفيديو الثالث · مقدمة إلى SQL",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-intro--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-intro--index.mp4",
       "poster": "/media/database-foundations/sql-intro--index-poster.jpg",
       "captions": "/media/database-foundations/sql-intro--index.ar.vtt",
       "duration": "2:47",
@@ -557,17 +557,17 @@
     },
     "/book/database-foundations/sql-outerjoin/index/": {
       "label": "الفيديو الخامس عشر · وصل الجداول باستخدام OUTER JOIN",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-outerjoin--index-b998ee04.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-outerjoin--index.mp4",
       "poster": "/media/database-foundations/sql-outerjoin--index-poster.jpg",
       "captions": "/media/database-foundations/sql-outerjoin--index.ar.vtt",
       "duration": "2:35",
-      "bytes": 4084327,
-      "sha256": "b998ee0485d892072ddea6c046a70fc0eed6c4faa24d7969852cb95589f06433",
+      "bytes": 4159175,
+      "sha256": "7b05d948455944eb9c4d1297aa085a6cd0e5579df31a04a619b9530eb79ff2c3",
       "added": "2026-12-13"
     },
     "/book/database-foundations/sql-pgadmin/index/": {
       "label": "الفيديو الثاني · تثبيت pgAdmin",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-pgadmin--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-pgadmin--index.mp4",
       "poster": "/media/database-foundations/sql-pgadmin--index-poster.jpg",
       "captions": "/media/database-foundations/sql-pgadmin--index.ar.vtt",
       "duration": "2:50",
@@ -2441,8 +2441,8 @@
       "poster": "/media/ostep/threads-api--index-poster.jpg",
       "captions": "/media/ostep/threads-api--index.ar.vtt",
       "duration": "2:10",
-      "bytes": 4730986,
-      "sha256": "71cb214d9c79cac155c14edea31a7c46940de22df6aa28f470d0ca4b1472f740",
+      "bytes": 3395805,
+      "sha256": "ee282c8c206071cad75dec10af2a08f83ca6cccf011f5c256e25ba98af025b00",
       "added": "2026-12-14"
     },
     "/book/ostep/threads-bugs/index/": {
@@ -2679,7 +2679,7 @@
     },
     "/book/select-star-sql/frontmatter/index/": {
       "label": "مقدمة الكتاب · تعلّم SQL بالقراءة والتمرين",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--frontmatter--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--frontmatter--index.mp4",
       "poster": "/media/select-star-sql/frontmatter--index-poster.jpg",
       "captions": "/media/select-star-sql/frontmatter--index.ar.vtt",
       "duration": "3:05",
@@ -3053,46 +3053,6 @@
       "bytes": 5844918,
       "sha256": "570b3fe9080fbcdb9a29f5d1a044a9f8030d195177a7ca09b5bb0b70101db9bb",
       "added": "2026-12-12"
-    },
-    "/book/devops-roadmap/growth/devops/": {
-      "label": "الفيديو الثامن عشر · تحوّل DevOps",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--devops-byline-0819d768.mp4",
-      "poster": "/media/devops-roadmap/growth--devops-poster.jpg",
-      "captions": "/media/devops-roadmap/growth--devops.ar.vtt",
-      "duration": "2:51",
-      "bytes": 4070462,
-      "sha256": "0819d768ef07ceac35417e48822a1a547c4ebe638023c251414fdf3c6436cb46",
-      "added": "2026-12-14"
-    },
-    "/book/devops-roadmap/growth/sre/": {
-      "label": "الفيديو الحادي والعشرون · هندسة موثوقية الموقع",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--sre-cc-c4208524.mp4",
-      "poster": "/media/devops-roadmap/growth--sre-poster.jpg",
-      "captions": "/media/devops-roadmap/growth--sre.ar.vtt",
-      "duration": "2:30",
-      "bytes": 3572681,
-      "sha256": "c4208524a042f878eee76045d9eb482275f165915b5870cc80c61f336d489829",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/dialogue-vmm/index/": {
-      "label": "الفيديو الثامن والخمسون · حوار: مراقبات الآلات الافتراضية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--dialogue-vmm--index.mp4",
-      "poster": "/media/ostep/dialogue-vmm--index-poster.jpg",
-      "captions": "/media/ostep/dialogue-vmm--index.ar.vtt",
-      "duration": "2:06",
-      "bytes": 3288054,
-      "sha256": "f9106bd6ed0b337cf288c04d73653ce2d9308383c96afa61d0fd6f25cab1f3b8",
-      "added": "2026-12-14"
-    },
-    "/book/ostep/vmm-intro/index/": {
-      "label": "الفيديو التاسع والخمسون · مراقبات الآلات الافتراضية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vmm-intro--index.mp4",
-      "poster": "/media/ostep/vmm-intro--index-poster.jpg",
-      "captions": "/media/ostep/vmm-intro--index.ar.vtt",
-      "duration": "3:18",
-      "bytes": 4768045,
-      "sha256": "9367440508f0c7819d07c694e434b94b487d2d49096abd95c5e40342f495774a",
-      "added": "2026-12-14"
     }
   }
 }
