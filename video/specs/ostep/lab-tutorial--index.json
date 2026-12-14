@@ -1,0 +1,134 @@
+{
+  "id": "ostep/lab-tutorial--index",
+  "book": "ostep",
+  "title": "المعمل: دليل تمهيدي",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Laboratory: tutorial (المعمل: دليل تمهيدي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.59
+  },
+  "provenance": {
+    "page": "content/ostep/lab-tutorial--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/lab-tutorial--index.ar.vtt), one cue per scene in file order; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--lab-tutorial--index.mp4, 1986676 bytes, 74.999 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Three register on this clip: the second section card at 1.5 s, the third at 3.5 s, and the takeaway at 2.6 s, each where its list arrives under a title already set. The title and closing cards stay auto.",
+    "observed_card_text": "The delivered cards print the kicker with its English line first and the Arabic gloss in parentheses after it, and the English title line at the left margin of the right-aligned column, which is this book's theme. The title card sets three figures in a left-hand column: gcc, libc, قبل. The first figure's label continues its own heading, so the figure reads as one sentence, gcc وgdb، وربما ld, and the card sets the first word as the big mono line and the rest as the label; the spec records the label exactly as printed, وgdb، وربما ld, leading conjunction included, and the leading و is not a typo to be cleaned up later. The second reads مربوطة افتراضيًا and the third أول مشروع. The takeaway card prints ثلاث قواعد and closes with a grey line pointing at the next page; the closing card prints the Latin title Systems projects above the Arabic h1 and repeats مشاريع الأنظمة as its byline, pointing at /book/ostep/lab-projects-systems/index/, which is the next page in the book and no jump. The label line is right-to-left like the rest of the card, so the logical string starts at its right edge with the conjunction and ends at ld; the delivered frame and the theme agree on that, and the spec records the string in logical order as printed.",
+    "open_cards": "All five cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 1.29, p02 1.66, p03 1.88, p04 1.56, p05 1.24. These are the lowest means in this book so far and they are not a match claim: the residual is the same structural one the rest of the batch carries, a warmer ground than the current theme renders, fixed on every card. Recorded here as generation, not tuned away."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المعمل",
+      "eyebrow_en": "Lab F",
+      "title": "المعمل: دليل تمهيدي",
+      "title_en": "Laboratory: tutorial",
+      "title_px": 88,
+      "byline": "بيئة C على UNIX، تكفي للانطلاق",
+      "lede": "صفحة لا تشرح أنظمة التشغيل، بل تعطيك الأدوات التي ستُنجز بها مشاريع الكتاب: المترجم، والمنقّح، وصفحات الدليل.",
+      "stats": [
+        {
+          "value": "gcc",
+          "label": "وgdb، وربما ld"
+        },
+        {
+          "value": "libc",
+          "label": "مربوطة افتراضيًا"
+        },
+        {
+          "value": "قبل",
+          "label": "أول مشروع"
+        }
+      ],
+      "id": "ostep-lab-tutorial-p01",
+      "narration": "هذا الدرس عن البيئة التي تُبنى بها مشاريع أنظمة التشغيل: أدوات C على UNIX، لا نظرية النواة.",
+      "reveal_at": "auto",
+      "duration": 10.4
+    },
+    {
+      "template": "section",
+      "kicker": "الأستاذ يعرّف الغرض",
+      "kicker_en": "What the page is for",
+      "title": "ما هذه الصفحة؟",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "ليست فصلًا في أنظمة التشغيل",
+        "بل تعريفًا ببيئة C على UNIX",
+        "ويكفي للانطلاق لا للشمول",
+        "والوقت المنقّق فيها يستحق"
+      ],
+      "title_en": "What this page is",
+      "id": "ostep-lab-tutorial-p02",
+      "narration": "هذه الصفحة ليست فصلًا في أنظمة التشغيل، بل تعريف موجز ببيئة برمجة C على أنظمة UNIX، يكفي للانطلاق ولا يزعم الشمول. والوقت المنفَق في تعلّم البيئة يستحق الجهد.",
+      "reveal_at": 1.5,
+      "duration": 17.6
+    },
+    {
+      "template": "section",
+      "kicker": "والطالب يسأل عمّا يبنيه",
+      "kicker_en": "What you build",
+      "title": "أول برنامج ثم منقّح",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "برنامج C بسيط يُترجم ويُشغّل",
+        "ثم منقّح تتبّع به الأخطاء",
+        "والمكتبات ومعظمها في libc",
+        "وصفحات الدليل لتجد ما تحتاجه"
+      ],
+      "title_en": "First a program, then a debugger",
+      "id": "ostep-lab-tutorial-p03",
+      "narration": "يبدأ الطالب ببرنامج C بسيط يترجمه ويشغّله، ثم يتعلّم المنقّح ليتتبّع الأخطاء، ثم المكتبات التي معظمها في libc، وأخيرًا كيف يجد ما يحتاجه في صفحات الدليل.",
+      "reveal_at": 3.5,
+      "duration": 18.9
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الأدوات تُتعلَّم قبل المشروع لا بعده",
+        "و libc تغطي معظم ما تحتاجه",
+        "وصفحات الدليل مهارة لا حاشية"
+      ],
+      "note": "التالي: مشاريع الأنظمة، حيث تُستعمل هذه الأدوات.",
+      "id": "ostep-lab-tutorial-p04",
+      "narration": "ثلاث قواعد تبقى: الأدوات تُتعلَّم قبل المشروع لا بعده، و libc تغطي معظم ما تحتاجه، وصفحات الدليل مهارة لا حاشية.",
+      "reveal_at": 2.6,
+      "duration": 14.8
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مشاريع الأنظمة",
+      "title_en": "Systems projects",
+      "title_px": 96,
+      "byline": "مشاريع الأنظمة",
+      "url": "/book/ostep/lab-projects-systems/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-lab-tutorial-p05",
+      "narration": "بهذا تكون الأدوات جاهزة. ويأتي بعدها فصل يعرض المشاريع نفسها: ما يُبنى في كل واحد، وبأي ترتيب.",
+      "reveal_at": "auto",
+      "duration": 13.299
+    }
+  ]
+}
