@@ -488,10 +488,29 @@ jobs, so a label saying الفيديو where its own card says الفصل is not
 defect is a label whose name does not match its page, or an ordinal that is not that book's own.
 (main, 14 Dec 06:23)
 
+The rule, stated as the test to apply: the NAME a closing byline prints must be the name in the
+destination page's own video label, and the leading chrome word may differ freely among الفصل,
+الفيديو and الصفحة التالية when the name and the number are the same. Chrome alone is not a
+defect and never justifies a rebuild. A byline that prints only an ordinal and no name is not
+chrome: it names nothing, so it is a finding, and it is the largest single class in the library.
+(main, 14 Dec 12:31, after the library-wide sweep)
+
+The sweep that settled it, 14 Dec 12:31, read-only: 308 closing cards across 51 books, 99 of
+them disagreeing with the label of the page they point at. 26 were form only (chrome word, or a
+shortened tail on the same name) and are not defects. 73 named something the label does not
+say, and those went to the builders that own each book. 149 of the destinations have no video
+yet, print no label, and so cannot be checked at all: that is the honest edge of the sweep, not
+a clean result. 34 books came back clean.
+
 Because the label is the name a page prints, `check_spec.py --closings` and `--bylines` resolve
 a destination's name from `src/lib/video-map.json` first and fall back to the page's own title
 only for a page that has no video. A card that names the heading of a page whose label reads
 something else is a finding.
+
+The gate does not yet encode the chrome exemption: it compares the byline to the page's name as
+one string, so a card that is right on the name still shows up when only its chrome word
+differs. Read its output with this rule in hand, and do not rebuild a card on a chrome-only
+line.
 ## A number can be true and still be wrong, when the page shows a different one
 
 The truth test says a chapter number is navigation when it equals the true position of its
