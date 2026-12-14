@@ -1,0 +1,177 @@
+{
+  "id": "devops-roadmap/projects--container-best-practices",
+  "book": "devops-roadmap",
+  "title": "Use-Case Project: Apply Docker Containers Best Practices (مشروع حالة استخدام: تطبيق أفضل ممارسات حاويات Docker)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Projects (المشاريع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.757
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/projects--container-best-practices.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "مشروع حالة استخدام",
+      "eyebrow_en": "Use-case project",
+      "title": "أفضل ممارسات الحاويات",
+      "title_en": "Container best practices",
+      "title_px": 80,
+      "byline": "المشاريع · تطبيق عملي · خارطة طريق DevOps",
+      "lede": "تطبيق صغير، وDockerfile واحد، وخط أنابيب يفحص الممارسات.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "فئات: أساسية وصورة وأمان ومتنوّعة"
+        },
+        {
+          "value": "1",
+          "label": "تطبيق واحد لكل صورة، لا أكثر"
+        },
+        {
+          "value": "3000",
+          "label": "منفذ التطبيق بعد التشغيل"
+        }
+      ],
+      "narration": "هذا المشروع يأخذ تطبيقًا صغيرًا ويغلّفه في حاوية. والهدف ليس أن يعمل فقط، بل أن يتبع أفضل ممارسات Docker.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-container-best-practices-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "المشروع",
+      "kicker_en": "The project",
+      "title": "الحالة",
+      "title_en": "Situation",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "تطبيق مدير مهام على Node",
+        "لا تحتاج خبرة في JavaScript",
+        "التركيز على الحاوية لا الشيفرة"
+      ],
+      "narration": "لديك تطبيق JavaScript نموذجي، مدير قوائم مهام بسيط يعمل على Node. لا تحتاج خبرة حقيقية فيه، سنشغّله فقط ونركّز على الحاوية.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-container-best-practices-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "المشروع",
+      "kicker_en": "The project",
+      "title": "المهمة",
+      "title_en": "Task",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "Dockerfile يغلّف المشروع",
+        "طبّق قواعد افعل ولا تفعل",
+        "وخط أنابيب يؤتمت الفحص"
+      ],
+      "narration": "مهمتك أن تكتب Dockerfile يغلّف المشروع. ثم تطبّق أفضل الممارسات، وتنشئ خط أنابيب يؤتمت فحصها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-container-best-practices-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "المتطلّبات",
+      "kicker_en": "Requirements",
+      "title": "الأساسيات والصورة",
+      "title_en": "Basics and image",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "مدقّق Dockerfile، وتطبيق واحد لكل صورة",
+        "صورة أساس مناسبة وإصدارات مثبّتة",
+        "مراحل متعددة وحجم أصغر"
+      ],
+      "narration": "الممارسات الأساسية تبدأ بمدقّق، وتطبيق واحد لكل صورة. وفي الصورة: أساس مناسب، وإصدارات مثبّتة، ومراحل متعددة، وحجم أصغر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-container-best-practices-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "المتطلّبات",
+      "kicker_en": "Requirements",
+      "title": "الأمان",
+      "title_en": "Security",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "صور موثوقة، ولا مصادر مجهولة",
+        "لا بيانات حسّاسة داخل الصورة",
+        "مستخدم غير جذري، وفحص للثغرات"
+      ],
+      "narration": "أما الأمان فقواعده واضحة: صور موثوقة، ولا بيانات حسّاسة داخل الصورة. وشغّل بمستخدم غير جذري، وافحص الثغرات قبل النشر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-container-best-practices-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "الإضافات",
+      "kicker_en": "Extras",
+      "title": "البناء والتشغيل",
+      "title_en": "Build and run",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "ذاكرة بناء مؤقّتة، وصورة موحّدة للبيئات",
+        "ENTRYPOINT مع CMD",
+        "بناء ثم تشغيل على المنفذ"
+      ],
+      "narration": "استفد من ذاكرة البناء المؤقّتة، وابنِ صورة واحدة موحّدة للبيئات. ثم ابنِ وشغّل، وافتح التطبيق على المنفذ ثلاثة آلاف.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-container-best-practices-p06"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "حاوية نظيفة من أول مرة",
+      "title_en": "Clean on the first try",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "حاوية واحدة، وإصدارات مثبّتة",
+        "أمان بالتصميم لا بعده",
+        "وخط أنابيب يفحص كل دفع"
+      ],
+      "narration": "خلاصة المشروع: حاوية واحدة، وإصدارات مثبّتة، وأمان بالتصميم. وخط أنابيب يفحص كل دفع، فلا تبقى الممارسة وعدًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-container-best-practices-p07"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أتمتة النشر بـ GitOps",
+      "title_en": "GitOps deployment automation",
+      "title_px": 88,
+      "byline": "المشروع التالي · أتمتة النشر المستمر",
+      "url": "/book/devops-roadmap/projects/deployment-automation/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "في المشروع التالي ننتقل من بناء الصورة إلى نشرها. مستودع Git يقود النشر، وأداة تراقبه وتوائم الحالة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-container-best-practices-p08"
+    }
+  ]
+}

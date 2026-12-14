@@ -2710,6 +2710,197 @@
       "duration": "2:50",
       "bytes": 4244817,
       "sha256": "b617461669c046e92a2cfbbbf91785ba96d47222503788ebbf1b374228fb2181",
+      "added": "2026-12-14",
+      "captions": "/media/ostep/security-authentication--index.ar.vtt"
+    },
+    "/book/devops-roadmap/foundations/module-02/": {
+      "label": "الفيديو الثالث · الأساسيات: جوهر DevOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-02.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-02-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-02.ar.vtt",
+      "duration": "2:58",
+      "bytes": 4337067,
+      "sha256": "6c73eb71b141c75cfbc6602885f32779d34455747245b0d14c0fe43895956052",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/module-03/": {
+      "label": "الفيديو الرابع · الانطلاق: إرساء القاعدة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-03.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-03-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-03.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3467824,
+      "sha256": "99610e3156b4c896f14caf176079c5b8870f166bbd75e3df4504faf243863165",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/module-04/": {
+      "label": "الفيديو الخامس · التوسّع: بناء القشرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-04.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-04-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-04.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3462353,
+      "sha256": "d9f1745e16dfc881ef3433af2a5b02e92ef74de3498dd088c608c24781b20daa",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/module-05/": {
+      "label": "الفيديو السادس · التحوّل: إتمام البنية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-05.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-05-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-05.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3516557,
+      "sha256": "a5279238ec19af0ef372e70ce34a3bdb1b70e67533a646d4c61dd1f6b4566bf7",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/module-06/": {
+      "label": "الفيديو السابع · التحسين: واصل التحسّن",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-06.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-06-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-06.ar.vtt",
+      "duration": "2:17",
+      "bytes": 3366474,
+      "sha256": "3030e0757f3e84f95af70543667d36e461ada47b08b5bd2b8ca0067e00a18bca",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/module-07/": {
+      "label": "الفيديو الثامن · مشروع التخرّج",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--module-07.mp4",
+      "poster": "/media/devops-roadmap/foundations--module-07-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--module-07.ar.vtt",
+      "duration": "1:19",
+      "bytes": 2020274,
+      "sha256": "816c3ca387ce857eee001d12ccea228c1158f5ee054451f46ea973e788bdac22",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/foundations/next-steps/": {
+      "label": "الفيديو التاسع · الخطوات التالية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--next-steps.mp4",
+      "poster": "/media/devops-roadmap/foundations--next-steps-poster.jpg",
+      "captions": "/media/devops-roadmap/foundations--next-steps.ar.vtt",
+      "duration": "1:16",
+      "bytes": 1958006,
+      "sha256": "57bd2ce0f65f653d70e2d889f813dfedbe1e5eff5825075f28e21e6cb0c2e89d",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/hivebox/": {
+      "label": "الفيديو العاشر · مشروع HiveBox من البداية إلى النهاية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--hivebox.mp4",
+      "poster": "/media/devops-roadmap/projects--hivebox-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--hivebox.ar.vtt",
+      "duration": "1:36",
+      "bytes": 2297815,
+      "sha256": "5deff0fcc3021d20a9585684931b057a53d28b1fb7ed502bd4821f0e714b6ae0",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/container-best-practices/": {
+      "label": "الفيديو الحادي عشر · أفضل ممارسات حاويات Docker",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--container-best-practices.mp4",
+      "poster": "/media/devops-roadmap/projects--container-best-practices-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--container-best-practices.ar.vtt",
+      "duration": "1:24",
+      "bytes": 2107597,
+      "sha256": "8b72d0202dd086ecd43702c89513bee57dd8325ba68d090effb833f6fa435a7c",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/deployment-automation/": {
+      "label": "الفيديو الثاني عشر · أتمتة النشر بـ GitOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--deployment-automation.mp4",
+      "poster": "/media/devops-roadmap/projects--deployment-automation-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--deployment-automation.ar.vtt",
+      "duration": "1:01",
+      "bytes": 1553391,
+      "sha256": "0d757340c443cdf9b32b48e31afdb57f81a074f918d6af2b81350f887dd7a384",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/kubernetes-operator/": {
+      "label": "الفيديو الثالث عشر · تطوير مشغّل Kubernetes",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--kubernetes-operator.mp4",
+      "poster": "/media/devops-roadmap/projects--kubernetes-operator-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--kubernetes-operator.ar.vtt",
+      "duration": "1:08",
+      "bytes": 1699051,
+      "sha256": "68923e22abc8ac2487b319f45a62696f90a4c61f7c660bda054334626dbd0a1e",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/multi-environment-setup/": {
+      "label": "الفيديو الرابع عشر · إعداد متعدّد البيئات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--multi-environment-setup.mp4",
+      "poster": "/media/devops-roadmap/projects--multi-environment-setup-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--multi-environment-setup.ar.vtt",
+      "duration": "1:10",
+      "bytes": 1702151,
+      "sha256": "7e42f69e4ae9f10d01bde46c7bf4f80b256ea4ad7bbf08cfc01961fabea41c91",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/projects/release-automation/": {
+      "label": "الفيديو الخامس عشر · أتمتة إصدار المخارج",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--projects--release-automation.mp4",
+      "poster": "/media/devops-roadmap/projects--release-automation-poster.jpg",
+      "captions": "/media/devops-roadmap/projects--release-automation.ar.vtt",
+      "duration": "1:08",
+      "bytes": 1637252,
+      "sha256": "baedd6a86a15e501498780fd971a862a29af833f37d0ae340e0b29935bc28db1",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/interview/best-practices/": {
+      "label": "الفيديو السادس عشر · أفضل ممارسات المقابلات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--interview--best-practices.mp4",
+      "poster": "/media/devops-roadmap/interview--best-practices-poster.jpg",
+      "captions": "/media/devops-roadmap/interview--best-practices.ar.vtt",
+      "duration": "1:46",
+      "bytes": 2664553,
+      "sha256": "1a24c6cb2957c98073d46a2aa8d458ac0b651973b5960ecd6fc20c2380aa9b80",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/interview/common-questions/": {
+      "label": "الفيديو السابع عشر · أسئلة المقابلات الشائعة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--interview--common-questions.mp4",
+      "poster": "/media/devops-roadmap/interview--common-questions-poster.jpg",
+      "captions": "/media/devops-roadmap/interview--common-questions.ar.vtt",
+      "duration": "1:22",
+      "bytes": 2108572,
+      "sha256": "0f5ce4fac46ba4b0808d060a3fc100e63b5fa3d462b15e498326f74cdb941979",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/devsecops/": {
+      "label": "الفيديو الثامن عشر · DevSecOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--devsecops.mp4",
+      "poster": "/media/devops-roadmap/growth--devsecops-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--devsecops.ar.vtt",
+      "duration": "1:38",
+      "bytes": 2437287,
+      "sha256": "066ad45a94b1e7f0e4852787acc535aa43ada9177b5327e043a2f953270fbe05",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/platform/": {
+      "label": "الفيديو التاسع عشر · هندسة المنصّات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--platform.mp4",
+      "poster": "/media/devops-roadmap/growth--platform-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--platform.ar.vtt",
+      "duration": "1:08",
+      "bytes": 1664048,
+      "sha256": "65a82148b261f2b16dc9474f0b1472772ea10fc6275ca3a31755b9d66f0365d8",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/cloud/": {
+      "label": "الفيديو العشرون · هندسة السحابة و FinOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--growth--cloud.mp4",
+      "poster": "/media/devops-roadmap/growth--cloud-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--cloud.ar.vtt",
+      "duration": "1:04",
+      "bytes": 1665096,
+      "sha256": "191306afe03bd8e5b39424bf89d3f0e6cd154805aa5cf679e4d9636f5a38b69c",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/general/faq/": {
+      "label": "",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--general--faq.mp4",
+      "poster": "/media/devops-roadmap/general--faq-poster.jpg",
+      "captions": "/media/devops-roadmap/general--faq.ar.vtt",
+      "duration": "2:01",
+      "bytes": 2928685,
+      "sha256": "51bdfedd85e68cf0a01946f2c52ab545a1f2abac5aac2a1a1ef4e43e9bed4ca5",
       "added": "2026-12-14"
     }
   }

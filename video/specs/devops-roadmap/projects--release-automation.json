@@ -1,0 +1,141 @@
+{
+  "id": "devops-roadmap/projects--release-automation",
+  "book": "devops-roadmap",
+  "title": "Use-Case Project: Artifact Release Automation (مشروع حالة استخدام: أتمتة إصدار المخارج)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Projects (المشاريع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.241
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/projects--release-automation.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "مشروع حالة استخدام",
+      "eyebrow_en": "Use-case project",
+      "title": "أتمتة إصدار المخارج",
+      "title_en": "Artifact release automation",
+      "title_px": 80,
+      "byline": "المشاريع · تطبيق عملي · خارطة طريق DevOps",
+      "lede": "خط أنابيب ينتج مخرجات موقّعة وسجلّ تغييرات.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "نوعا إصدار: مُرقَّم ومتدحرج"
+        },
+        {
+          "value": "1",
+          "label": "حزمة تُبنى مرّة وتُرقّى"
+        },
+        {
+          "value": "OCI",
+          "label": "صيغة حديثة للمخرجات"
+        }
+      ],
+      "narration": "هذا المشروع تطبيق عملي لدرس أتمتة الإصدار. تبني فيه خط أنابيب ينتج مخرجات جاهزة للنشر، وموثوقة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-release-automation-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ما المشروع",
+      "title_en": "What it is",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "الإصدار المُرقَّم يحمل رقمًا مثل واحد فاصلة صفر",
+        "والمتدحرج يحمل علامة مثل تجزئة Git",
+        "والمستخدم يرقّي عن قصد أو يأخذ الأحدث"
+      ],
+      "narration": "أتمتة الإصدار هي عملية إنتاج مخارج جاهزة للنشر. وللإصدار نوعان: مُرقَّم يحمل رقمًا، ومتدحرج يحمل علامة تتحرّك.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-release-automation-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "البناء",
+      "kicker_en": "What you build",
+      "title": "ما تبنيه",
+      "title_en": "What you build",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "خط أنابيب ببوابات الجودة القياسية",
+        "إدارة إصدارات كلها داخل Git",
+        "سجلّ تغييرات ومخرجات موقّعة"
+      ],
+      "narration": "تبني خط أنابيب يصدر المُخرَج آليًّا بجودة خط التكامل نفسه. وإدارة إصدارات كلها في Git، وسجلّ تغييرات مولَّدًا، ومخرجات موقّعة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-release-automation-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "التحضير",
+      "kicker_en": "Preparation",
+      "title": "قبل أن تبدأ",
+      "title_en": "Before you start",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "اقرأ درس الإصدار كاملًا",
+        "والمُخرَج في بيئة واحدة قبل الإطلاق",
+        "واعرف التراجع والتقدّم قبل أن تحتاجهما"
+      ],
+      "narration": "اقرأ الدرس كاملًا، وتذكّر ما يشدّد عليه. المُخرَج في بيئة واحدة على الأقل قبل الإطلاق، والتراجع والتقدّم معروفان قبل أن تحتاجهما.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-release-automation-p04"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "إصدار تعيد إنتاجه",
+      "title_en": "A release you can repeat",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "إصدار يقوده المستودع كله",
+        "حزمة واحدة تُرقّى لا تُبنى ثانية",
+        "وتوقيع وصيغة حديثة"
+      ],
+      "narration": "خلاصة المشروع: إصدار يقوده المستودع كله. وحزمة واحدة تُرقّى لا تُبنى ثانية، وتوقيع وصيغة حديثة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-release-automation-p05"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أفضل ممارسات المقابلات",
+      "title_en": "Interview best practices",
+      "title_px": 88,
+      "byline": "التحضير للمقابلات · أفضل الممارسات",
+      "url": "/book/devops-roadmap/interview/best-practices/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "بعد أن يكتمل مشروعك، يبقى أن تحكي عنه جيدًا. الصفحة التالية في أفضل ممارسات المقابلات.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-release-automation-p06"
+    }
+  ]
+}

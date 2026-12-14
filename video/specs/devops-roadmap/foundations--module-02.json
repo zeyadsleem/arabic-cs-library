@@ -1,0 +1,243 @@
+{
+  "id": "devops-roadmap/foundations--module-02",
+  "book": "devops-roadmap",
+  "title": "Module 2: Basics - DevOps Core (الأساسيات - جوهر DevOps)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Foundations · Module 2 (الأساسيات · الوحدة الثانية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.173
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "devops-roadmap-foundations-module-02-p01",
+      "eyebrow": "الوحدة الثانية: الأساس العملي",
+      "eyebrow_en": "Module 2: the practical base",
+      "title": "الأساسيات: جوهر DevOps",
+      "title_en": "Basics: DevOps Core",
+      "title_px": 80,
+      "byline": "الأساسيات · الوحدة الثانية · خارطة طريق DevOps",
+      "lede": "لغة برمجة، وأدوات تطوير، و Git، و Linux، و Bash، و Docker.",
+      "stats": [
+        {
+          "value": "40%",
+          "label": "للبرمجة، و40% لنظام التشغيل، و20% للحاويات"
+        },
+        {
+          "value": "8",
+          "label": "مواضيع من لغة البرمجة إلى واجهة أوامر الحاويات"
+        },
+        {
+          "value": "2013",
+          "label": "العام الذي ظهر فيه Docker، ومنه بدأت ثورة الحاويات"
+        }
+      ],
+      "narration": "الوحدة الثانية تبني الأساس العملي. نبدأ بأساسيات Python وأدوات التطوير، ثم Git. وبعدها Linux وأوامره والبرمجة النصية بـ Bash، وأخيرًا أساسيات Docker والحاويات.",
+      "reveal_at": "auto",
+      "duration": 19.0
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-02-p02",
+      "kicker": "الأساسيات · الوحدة الثانية",
+      "kicker_en": "Foundations · Module 2",
+      "title": "أساسيات Python",
+      "title_en": "Python fundamentals",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "ابدأ بلغة برمجة حقيقية، و Python بداية جيدة",
+        "أنواع البيانات والتحكّم في التدفّق والحلقات والدوال",
+        "والأهم عقلية المطوّر، لا صياغة النصوص"
+      ],
+      "narration": "ابدأ بلغة برمجة حقيقية، و Python بداية جيدة وهي من أشهر اللغات اليوم. تعلّم أنواع البيانات والتحكّم في التدفّق والحلقات والدوال. والأهم أن تتبنّى عقلية المطوّر، فلا تكتب شيفرة Python كنصوص طرفية.",
+      "reveal_at": "auto",
+      "duration": 20.0
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-02-p03",
+      "kicker": "الأساسيات · الوحدة الثانية",
+      "kicker_en": "Foundations · Module 2",
+      "title": "أدوات التطوير",
+      "title_en": "Common development tools",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "محرّر شيفرة أو بيئة تطوير، لا محرّر نصوص",
+        "تمييز الصياغة وإكمال الشيفرة والتنقّل",
+        "وتصحيح الأخطاء يوفّر وقتك"
+      ],
+      "narration": "حين تكتب الشيفرة فأنت تحتاج محرّر شيفرة لا محرّر نصوص. وأدوات التطوير ترفع الإنتاجية وتبسّط العمل. وهي ترفع جودة الشيفرة بميزات مثل تمييز الصياغة وإكمال الشيفرة والتنقّل وتصحيح الأخطاء.",
+      "reveal_at": "auto",
+      "duration": 19.0
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-02-p04",
+      "kicker": "الأساسيات · الوحدة الثانية",
+      "kicker_en": "Foundations · Module 2",
+      "title": "أساسيات Git",
+      "title_en": "Git basics",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "نظام إدارة الشيفرة المصدرية يحفظ عملك",
+        "المستودع والفرع والسحب والدفع والالتزام",
+        "وتعتمد عليه مسارات مثل GitOps"
+      ],
+      "narration": "تحتاج إلى مكان آمن تحفظ فيه شيفرتك، وهو نظام إدارة الشيفرة المصدرية، و Git أشهرها اليوم. تعلّم المستودع والفرع والسحب والدفع والالتزام، فستستخدمها كل يوم. وتعتمد عليها مسارات مثل GitOps كمصدر حقيقة وحيد.",
+      "reveal_at": "auto",
+      "duration": 21.0
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-02-p05",
+      "kicker": "الأساسيات · الوحدة الثانية",
+      "kicker_en": "Foundations · Module 2",
+      "title": "أساسيات Linux",
+      "title_en": "Linux fundamentals",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "Linux يسيطر على عالم الخوادم",
+        "عائلتان: Debian، ثم توزيعات ريد هات",
+        "بنية الأدلّة والأذونات، والطرفية صديقتك"
+      ],
+      "narration": "في عالم الخوادم يسيطر Linux على السوق. ويصعب أن تنجح كمهندس DevOps دون معرفة جيدة به. له عائلتان رئيستان، فالتزم واحدة في البداية على Ubuntu مثلًا. وتذكّر أنّ الطرفية صديقتك، فاعرف بنية الأدلّة والأذونات.",
+      "reveal_at": "auto",
+      "duration": 21.0
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-02-p06",
+      "kicker": "الأساسيات · الوحدة الثانية",
+      "kicker_en": "Foundations · Module 2",
+      "title": "الأوامر الشائعة",
+      "title_en": "Common tools and commands",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "echo و grep و find و top و sort و uniq",
+        "لا تحفظ كل المعاملات، بل اعرف ما تبحث عنه",
+        "واقرأ التوثيق عند الحاجة"
+      ],
+      "narration": "قوة Linux في الطرفية، فاعتدها يوميًّا. وأدوات قليلة تحتاج إلى إتقانها مثل echo و grep و find و top و sort. لست بحاجة إلى حفظ كل الأدوات ومعاملاتها. اسأل دائمًا أي أداة تساعدني في هذا، ثم اقرأ توثيقها.",
+      "reveal_at": "auto",
+      "duration": 20.0
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-02-p07",
+      "kicker": "الأساسيات · الوحدة الثانية",
+      "kicker_en": "Foundations · Module 2",
+      "title": "البرمجة النصية بـ Bash",
+      "title_en": "Bash scripting basics",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "اربط سلسلة من الأوامر فأتمت المهام",
+        "شروط وحلقات داخل نصوص الصدفة",
+        "وستحتاج إليها حتى لو كنت تعرف Python"
+      ],
+      "narration": "بعد أن تعرف الأوامر المفردة، تتيح لك نصوص الصدفة ربط سلسلة منها وأتمتة المهام. وفيها شروط وحلقات كأي لغة برمجة. وحتى لو كنت تعرف Python فستحتاج إليها كثيرًا، و Bash أكثر الصدفات شيوعًا.",
+      "reveal_at": "auto",
+      "duration": 21.0
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-02-p08",
+      "kicker": "الأساسيات · الوحدة الثانية",
+      "kicker_en": "Foundations · Module 2",
+      "title": "أساسيات Docker",
+      "title_en": "Docker fundamentals",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "ثورة الحاويات بدأت مع Docker في 2013",
+        "الحاويات هي القاعدة الجديدة، لا خيارًا",
+        "افهم الفرق بين الملف والصورة والحاوية"
+      ],
+      "narration": "ثورة الحاويات بدأت مع Docker عام ألفين وثلاثة عشر، والحاويات صارت القاعدة الجديدة. فتحويل تطبيقك إلى حاوية ضرورة من اليوم الأول. افهم لماذا وُجدت وما تحلّه، والفرق بين الملف والصورة والحاوية.",
+      "reveal_at": "auto",
+      "duration": 21.0
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-02-p09",
+      "kicker": "الأساسيات · الوحدة الثانية",
+      "kicker_en": "Foundations · Module 2",
+      "title": "واجهة أوامر الحاويات",
+      "title_en": "Container command line",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "واجهات Docker الرسومية قليلة، فاعتده على الطرفية",
+        "أنشئ الحاويات وشغّلها وأوقفها واحذفها",
+        "ولن نغطّي أداة التركيب لأنّ Kubernetes محورنا"
+      ],
+      "narration": "لـ Docker واجهات رسومية قليلة، لكنك مهندس DevOps فاعتده على واجهة الأوامر. تحتاج إلى إنشاء الحاويات وتشغيلها وإيقافها وحذفها من الطرفية. ولن نغطّي أداة التركيب لأنّ Kubernetes سيكون محور التركيز.",
+      "reveal_at": "auto",
+      "duration": 20.0
+    },
+    {
+      "template": "takeaway",
+      "id": "devops-roadmap-foundations-module-02-p10",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "خمس أدوات للحقيبة",
+      "title_en": "Five tools for the bag",
+      "title_px": 76,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "Python للمنطق، ومحرّر شيفرة للأدوات",
+        "Git لحفظ الشيفرة وتتبّعها",
+        "Linux وأوامره، ثم Bash للأتمتة",
+        "و Docker لتغليف التطبيق في حاوية"
+      ],
+      "narration": "خلاصة الوحدة خمس أدوات. Python للمنطق، ومحرّر شيفرة لأدوات التطوير. و Git لحفظ الشيفرة وتتبّعها. و Linux وأوامره ونصوص Bash للأتمتة. و Docker لتغليف التطبيق في حاوية.",
+      "reveal_at": "auto",
+      "duration": 18.0
+    },
+    {
+      "template": "closing",
+      "id": "devops-roadmap-foundations-module-02-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "من الأساسيات إلى البناء",
+      "title_en": "From basics to building",
+      "title_px": 76,
+      "byline": "الأساسيات · الوحدة الثالثة · خارطة طريق DevOps",
+      "url": "/book/devops-roadmap/foundations/module-03/",
+      "note": "DevOps Roadmap — خارطة طريق DevOps",
+      "narration": "في الوحدة التالية ننتقل إلى البناء. التخطيط للأهداف والمتطلّبات، والوحدات وإعادة الاستخدام. والاختبار وكتابة اختبارات الوحدة، وأفضل ممارسات الحاويات، ثم التكامل المستمر.",
+      "reveal_at": "auto",
+      "duration": 16.0
+    }
+  ],
+  "provenance": {
+    "page": "content/devops-roadmap/foundations--module-02.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

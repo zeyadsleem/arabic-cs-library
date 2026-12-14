@@ -1,0 +1,159 @@
+{
+  "id": "devops-roadmap/foundations--module-07",
+  "book": "devops-roadmap",
+  "title": "Module 7: Capstone Project (مشروع التخرّج)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Foundations · Module 7 (الأساسيات · الوحدة السابعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.19
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/foundations--module-07.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الوحدة السابعة من الأساسيات",
+      "eyebrow_en": "Module 7 of Foundations",
+      "title": "مشروع التخرّج",
+      "title_en": "Capstone Project",
+      "title_px": 88,
+      "byline": "الأساسيات · الوحدة السابعة · خارطة طريق DevOps",
+      "lede": "فكرة تختارها، ثم متطلبات وخطة وتنفيذ ومراجعة.",
+      "stats": [
+        {
+          "value": "40%",
+          "label": "للتنفيذ، وهو أكبر مجالات التركيز"
+        },
+        {
+          "value": "4",
+          "label": "مراحل: متطلبات وخطة وتنفيذ ومراجعة"
+        },
+        {
+          "value": "25%",
+          "label": "للمراجعة، وهي ليست خطوة شكلية"
+        }
+      ],
+      "narration": "الوحدة السابعة مشروع التخرّج، وفيه تفعل كل شيء من الألف إلى الياء. تأتي بفكرة، وتحدّد المتطلبات، وتخطّط، وتنفّذ، ثم تراجع.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-07-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "المرحلة الأولى",
+      "kicker_en": "Phase one",
+      "title": "المتطلّبات",
+      "title_en": "Requirements",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "فكرة مشروع تغطّي معظم ما تعلّمته",
+        "نطاق وأهداف واضحة",
+        "متطلبات وظيفية وغير وظيفية، ومقاييس نجاح"
+      ],
+      "narration": "ابدأ بعصف ذهني لفكرة مشروع يغطّي معظم ما تعلّمته. ثم حدّد النطاق والأهداف، والمتطلبات الوظيفية وغير الوظيفية، ومقاييس النجاح.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-07-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "المرحلة الثانية",
+      "kicker_en": "Phase two",
+      "title": "الخطة",
+      "title_en": "Plan",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "منهجية تخطيط رشيقة تختارها",
+        "خارطة طريق عالية المستوى وحزمة تقنية",
+        "جدول زمني، وتقييم مخاطر بسيط"
+      ],
+      "narration": "اختر منهجية التخطيط، وارسم خارطة طريق عالية المستوى. وحدّد الحزمة التقنية والجدول الزمني، وأجرِ تقييم مخاطر بسيطًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-07-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "المرحلة الثالثة",
+      "kicker_en": "Phase three",
+      "title": "التنفيذ",
+      "title_en": "Implementation",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "توثيق كامل يعيد غيرك تشغيله",
+        "تغطية مجالات الوحدات السابقة",
+        "و GitOps قدر الإمكان، بلا عمل سحري خارج Git"
+      ],
+      "narration": "نفّذ الجوانب التقنية، ووثّق كل شيء حتى يعيد غيرك تشغيله بسهولة. واتّبع GitOps قدر الإمكان، فلا عمل سحري خارج المستودع.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-07-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "المرحلة الرابعة",
+      "kicker_en": "Phase four",
+      "title": "المراجعة",
+      "title_en": "Review",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "صادق على كل مرحلة وقارنها بالتنفيذ",
+        "قيّم المشروع مقابل الهدف الأصلي",
+        "وأعمال مستقبلية ودروس مستفادة"
+      ],
+      "narration": "راجع النتيجة، وصادق على كل مرحلة من الخطة وقارنها بالتنفيذ. ثم قيّم المشروع، وحدّد الأعمال المستقبلية، واكتب الدروس المستفادة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-07-p05"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "أربع مراحل بيدك",
+      "title_en": "Four phases, all yours",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "فكرة، ثم نطاق ومتطلبات ومقاييس",
+        "خطة وحزمة تقنية ومخاطر",
+        "تنفيذ موثّق بـ GitOps، ثم مراجعة بدروسها"
+      ],
+      "narration": "خلاصة الوحدة: فكرة، ثم متطلبات ونطاق، ثم خطة ومخاطر. ثم تنفيذ موثّق بـ GitOps، ومراجعة تكتب دروسها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-07-p06"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الخطوات التالية",
+      "title_en": "Next steps",
+      "title_px": 90,
+      "byline": "الأساسيات · الخطوات التالية",
+      "url": "/book/devops-roadmap/foundations/next-steps/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "بهذا تكتمل الأساسيات. في الصفحة التالية ننظر إلى ما بعد الخارطة: مخطط مهاراتك، والشهادات، وسيرتك الذاتية.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-07-p07"
+    }
+  ]
+}

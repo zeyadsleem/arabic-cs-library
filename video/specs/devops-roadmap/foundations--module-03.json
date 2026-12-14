@@ -1,0 +1,231 @@
+{
+  "id": "devops-roadmap/foundations--module-03",
+  "book": "devops-roadmap",
+  "title": "Module 3: Start - Laying the Base (الانطلاق - إرساء القاعدة)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Foundations · Module 3 (الأساسيات · الوحدة الثالثة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.261
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/foundations--module-03.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الوحدة الثالثة من الأساسيات",
+      "eyebrow_en": "Module 3 of Foundations",
+      "title": "الانطلاق: إرساء القاعدة",
+      "title_en": "Start: Laying the Base",
+      "title_px": 84,
+      "byline": "الأساسيات · الوحدة الثالثة · خارطة طريق DevOps",
+      "lede": "تخطيط، ثم وحدات، ثم اختبارات، ثم Docker، ثم تكامل مستمر.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "مجالات: التخطيط والبرمجة والحاويات والتكامل المستمر"
+        },
+        {
+          "value": "37.5%",
+          "label": "للبرمجة، ومثلها للتكامل المستمر"
+        },
+        {
+          "value": "7",
+          "label": "أنواع اختبار، لكل نوع غرضه"
+        }
+      ],
+      "narration": "الوحدة الثالثة تبدأ البناء الحقيقي بعد الأساسيات. نخطّط، ثم نقسّم الشيفرة إلى وحدات، ونختبرها، ونصل إلى Docker والتكامل المستمر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "التخطيط",
+      "kicker_en": "Planning",
+      "title": "الأهداف أولًا",
+      "title_en": "Goals first",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "حدّد الأهداف والمتطلبات قبل أي شيفرة",
+        "اختر منهجية أجايل والتزم بواحدة، مثل Kanban",
+        "وثّق أثناء العمل، وتجنّب تضخّم النطاق"
+      ],
+      "narration": "التخطيط أول خطوة في أي عمل، فيبدأ بتحديد الأهداف والمتطلبات. واختر منهجية أجايل والتزم بواحدة، ووثّق أثناء العمل، وتجنّب تضخّم النطاق.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "البرمجة",
+      "kicker_en": "Code",
+      "title": "وحدات صغيرة",
+      "title_en": "Small modules",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "وحدات قائمة بذاتها: فصل اهتمامات وتغليف",
+        "وازن، وتجنّب الهندسة المفرطة",
+        "فكّر في القارئ التالي، وهو نسخة مستقبلية منك"
+      ],
+      "narration": "قسّم الشيفرة إلى وحدات أصغر قائمة بذاتها، فذلك فصل للاهتمامات وتغليف وإعادة استخدام. لكن وازن ولا تفرط في الهندسة، فالشيفرة الصغيرة لا تحتاج تقسيمًا دقيقًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "ضمان الجودة",
+      "kicker_en": "Quality assurance",
+      "title": "الاختبار وضمان الجودة",
+      "title_en": "Testing and quality",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "الوحدة والتكامل ومن البداية إلى النهاية",
+        "القبول والانحدار والأداء والأمان",
+        "واختبار A/B غرضه غير الجودة"
+      ],
+      "narration": "الاختبار وضمان الجودة يتأكّدان من أن البرمجيات تلبّي المتطلبات. ولهما أنواع: الوحدة والتكامل، ومن البداية إلى النهاية، والقبول والانحدار والأداء والأمان.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "البرمجة",
+      "kicker_en": "Code",
+      "title": "اختبارات الوحدة",
+      "title_en": "Unit tests",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "إطار عمل، لا شيفرة يدوية",
+        "غطِّ معظم الشيفرة، لا 100% منها",
+        "أفضل مدخل لفهم شيفرة جديدة"
+      ],
+      "narration": "اختبار الوحدة يفحص دالة أو مكوّنًا واحدًا بمعزل عن غيره. اكتبه بإطار عمل، وغطِّ معظم الشيفرة لا كلها، فهو أفضل مدخل لفهم شيفرة جديدة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "الحاويات",
+      "kicker_en": "Containers",
+      "title": "ممارسات Docker",
+      "title_en": "Docker best practices",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "لا تحفظها، بل استخدم مدقّقًا مثل Hadolint",
+        "فئات: الشائعة والأمان وملف الحاوية وصورتها",
+        "وبيئة تشغيل الحاوية آخرها"
+      ],
+      "narration": "في هذه المرحلة تبدأ بتطبيق أفضل ممارسات Docker. لا تحفظها، بل استخدم مدقّقًا مثل Hadolint، وراجع فئات الأمان وملف الحاوية وصورتها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "التكامل المستمر",
+      "kicker_en": "Continuous integration",
+      "title": "التكامل المستمر",
+      "title_en": "Continuous integration",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "دمج التغييرات بانتظام في مستودع مشترك",
+        "وكل دمج يشغّل بناءً واختبارات",
+        "ولا تبدأ بـ Jenkins، بل بأداة مدمجة ومباشرة"
+      ],
+      "narration": "التكامل المستمر ممارسة تُدمج فيها التغييرات بانتظام في مستودع مشترك. وكل دمج يشغّل بناءً واختبارات، فلا تبدأ بـ Jenkins، بل بـ GitHub Actions.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p07"
+    },
+    {
+      "template": "section",
+      "kicker": "التكامل المستمر",
+      "kicker_en": "Continuous integration",
+      "title": "أساسيات Actions في GitHub",
+      "title_en": "GitHub Actions essentials",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "Workflows و Jobs و Steps",
+        "Actions قطع قابلة لإعادة الاستخدام",
+        "Steps متسلسلة، و Jobs متوازية افتراضيًّا"
+      ],
+      "narration": "في GitHub Actions خمسة مفاهيم: مسار العمل، والمهمة، والخطوة، والإجراء، والمُشغّل. الخطوات تتسلسل داخل المهمة، والمهام تتوازى افتراضيًّا، والمُشغّل خادم ينفّذها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p08"
+    },
+    {
+      "template": "section",
+      "kicker": "خطوط الأنابيب",
+      "kicker_en": "Pipelines",
+      "title": "بوابات الجودة",
+      "title_en": "Quality gates",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "إجراءات مفروضة قبل الدمج",
+        "linting ونمط الشيفرة في كل مشروع",
+        "وشغّل الجوهري منها محليًّا قبل الدفع"
+      ],
+      "narration": "بوابات الجودة إجراءات مفروضة تتحقّق من التغييرات قبل الدمج أو الانتقال. وشغّل الجوهري منها محليًّا قبل الدفع، ليكون نظام التكامل مُشغّلًا لا مصدرًا للقواعد.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p09"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "أربع خطوات في وحدة",
+      "title_en": "Four steps in one module",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 14,
+      "items": [
+        "خطّط ووثّق قبل الشيفرة",
+        "قسّم إلى وحدات، واختبر كل وحدة",
+        "ممارسات Docker وبوابات الجودة عادات، لا حفظ"
+      ],
+      "narration": "خلاصة الوحدة: خطّط ووثّق، وقسّم الشيفرة إلى وحدات، واختبر كل وحدة. وطبّق ممارسات Docker، وأضف خطّ أنابيب وبوابات جودة تبدأ محليًّا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p10"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التوسّع: بناء القشرة",
+      "title_en": "Expand: constructing a shell",
+      "title_px": 88,
+      "byline": "الوحدة الرابعة · التوسّع - بناء القشرة",
+      "url": "/book/devops-roadmap/foundations/module-04/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "في الوحدة التالية نتوسّع: منهجية العوامل الاثني عشر، وKubernetes، والرصد، والسحابة. ونبني القشرة التي تحمل ما تعلّمناه حتى الآن.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-03-p11"
+    }
+  ]
+}

@@ -1,0 +1,141 @@
+{
+  "id": "devops-roadmap/growth--platform",
+  "book": "devops-roadmap",
+  "title": "Platform Engineering - Advanced (هندسة المنصّات - متقدّم)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Growth · Platform (النموّ المهني · هندسة المنصّات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.18
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/growth--platform.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "النموّ المهني · متقدّم",
+      "eyebrow_en": "Growth, advanced",
+      "title": "هندسة المنصّات",
+      "title_en": "Platform engineering",
+      "title_px": 84,
+      "byline": "النموّ المهني · هندسة المنصّات · خارطة طريق DevOps",
+      "lede": "منصّة داخلية تُقدَّم كمنتج، لا كبنية تحتية تُدار.",
+      "stats": [
+        {
+          "value": "8",
+          "label": "مهارات أساسية من البرمجة إلى الأمان"
+        },
+        {
+          "value": "1",
+          "label": "منصّة مطوّرين داخلية: IDP"
+        },
+        {
+          "value": "0",
+          "label": "بنية تحتية يديرها المطوّر بنفسه"
+        }
+      ],
+      "narration": "هندسة المنصّات تقدّم المنصّة إلى المطوّرين كمنتج. فتُخرج إدارة البنية التحتية من يد المطوّر، وتعطيه ما يجهّزه للعمل.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-platform-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ما هي",
+      "title_en": "What it is",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "منصّات تُقدَّم كمنتجات لمستخدمين",
+        "ومستخدموها مطوّرون يحتاجون أدواتهم",
+        "ومنصّة مطوّرين داخلية تُبنى وتُصان"
+      ],
+      "narration": "هندسة المنصّات تتمحور حول تقديم المنصّات إلى مستخدميها كمنتجات. وهؤلاء غالبًا مطوّرون، ويبنى لهم مهندسو المنصّات منصّة داخلية جاهزة للاستخدام.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-platform-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "المهارات",
+      "kicker_en": "Skillset",
+      "title": "المهارات",
+      "title_en": "The skillset",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "برمجة وسحابة وشبكات",
+        "وخطوط CI/CD وحاويات و IaC",
+        "ورصد وأمان"
+      ],
+      "narration": "المهارات تجمع الخبرة التقنية والتفكير الاستراتيجي. برمجة وسحابة وشبكات، وخطوط CI/CD وحاويات و IaC، ورصد وأمان.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-platform-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "العقلية",
+      "kicker_en": "Mindset",
+      "title": "العقلية",
+      "title_en": "The mindset",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "عقلية إدارة المنتج",
+        "شخصيات المطوّرين وسير عملهم",
+        "وحلقات تغذية راجعة وتطوير بالمقاييس"
+      ],
+      "narration": "العقلية هي الفرق الحقيقي: إدارة منتج لا إدارة خوادم. تبني شخصيات المطوّرين، وتفتح حلقات تغذية راجعة، وتطوّر بالمقاييس.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-platform-p04"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "منصّة يريدها المطوّر",
+      "title_en": "A platform developers want",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "منصّة منتج، لا مشروع بنية",
+        "مستخدمها مطوّر، فاسأله دائمًا",
+        "وقِس ما تضيفه لا ما تبنيه"
+      ],
+      "narration": "خلاصة المسار: منصّة منتج لا مشروع بنية. مستخدمها مطوّر فاسأله دائمًا، وقِس ما تضيفه لا ما تبنيه.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-platform-p05"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "هندسة السحابة",
+      "title_en": "Cloud engineering",
+      "title_px": 88,
+      "byline": "النموّ المهني · هندسة السحابة",
+      "url": "/book/devops-roadmap/growth/cloud/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "في المسار التالي نتعلّم أن نحسب كلفة السحابة قبل أن نفاجئ بها. FinOps يبدأ بالميزانية وينتهي بحجم النسخة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-platform-p06"
+    }
+  ]
+}

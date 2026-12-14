@@ -1,0 +1,159 @@
+{
+  "id": "devops-roadmap/foundations--next-steps",
+  "book": "devops-roadmap",
+  "title": "Next Steps (الخطوات التالية)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Foundations · Next Steps (الأساسيات · الخطوات التالية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.197
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/foundations--next-steps.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "بعد الأساسيات",
+      "eyebrow_en": "After the foundations",
+      "title": "الخطوات التالية",
+      "title_en": "Next Steps",
+      "title_px": 92,
+      "byline": "الأساسيات · الخطوات التالية · خارطة طريق DevOps",
+      "lede": "مخطط مهاراتك، ثم شهاداتك، ثم سيرتك ومقابلتك ومسارك.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أنواع من الشهادات يحتاجها مهندس DevOps"
+        },
+        {
+          "value": "6",
+          "label": "أشهر، أقصى مدّة لتحديث مخطط مهاراتك"
+        },
+        {
+          "value": "5",
+          "label": "مستويات في المخطط الراداري"
+        }
+      ],
+      "narration": "أنهيت الخارطة، والخبر السار أن فرصك في السوق تزيد. والسيئ أن التقنية لا تتوقّف، فابقَ في حالة تعلّم دائم.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-next-steps-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "مهاراتك",
+      "kicker_en": "Your skills",
+      "title": "مخطط مهاراتك",
+      "title_en": "Your skills chart",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "اعرف قوّتك وضعفك قبل أن تخطّط",
+        "مخطط راداري بخمسة مستويات: الحالي والمستهدف",
+        "وحدّثه كل ستة أشهر، مع شخص مقرّب"
+      ],
+      "narration": "اعرف نقاط قوتك وضعفك، وارسمها في مخطط راداري بخمسة مستويات. وحدّثه كل ستة أشهر، ويفضّل مع شخص مقرّب، وكن صادقًا مع نفسك.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-next-steps-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "الشهادات",
+      "kicker_en": "Certificates",
+      "title": "شهادات DevOps",
+      "title_en": "Certificates",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "الشهادة وسيلة لا غاية",
+        "سحابة، ثم Kubernetes، ثم مهارات ناعمة",
+        "وقيمتها بقدر ما تفهمه فيها"
+      ],
+      "narration": "الشهادة وسيلة لا غاية، وقيمتها بقدر الجهد الذي تبذله فيها. تحتاج ثلاثًا: سحابة، وKubernetes، ومهارات ناعمة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-next-steps-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "التحضير",
+      "kicker_en": "Preparation",
+      "title": "سيرتك وملفك",
+      "title_en": "CV and profile",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "سيرة وخطاب تقديم وملف LinkedIn لائق",
+        "تجنّب الأخطاء الشائعة قبل المقابلة",
+        "واتبع أفضل الممارسات في التحضير"
+      ],
+      "narration": "اجعل سيرتك وخطاب التقديم وملفك على LinkedIn لائقين. واتّبع أفضل الممارسات قبل المقابلة، ثم اقرأ قسم التحضير كاملًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-next-steps-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "النموّ",
+      "kicker_en": "Growth",
+      "title": "النموّ المهني",
+      "title_en": "Career growth",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "أدوار متقدّمة ومواضيع متخصّصة",
+        "مسار واحد يبني على ما تعرفه",
+        "ثم تخصّص واعمّق"
+      ],
+      "narration": "بعد الأساسيات يأتي النموّ: الأدوار المتقدّمة والمواضيع المتخصّصة. اقرأ قسم النموّ، واختر مسارًا واحدًا يبني على ما تعرفه.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-next-steps-p05"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "ما بعد الخارطة",
+      "title_en": "After the roadmap",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "مخطط مهارات صادق، يُحدَّث دوريًّا",
+        "شهادات تُفهم، لا تُجمع",
+        "سيرة جاهزة، وتحضير مقابلة، ومسار نموّ"
+      ],
+      "narration": "خلاصة الصفحة: مخطط مهارات صادق، وشهادات تُفهم لا تُجمع. وسيرة جاهزة، وتحضير مقابلة، ثم مسار نموّ تختاره.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-next-steps-p06"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التطبيق",
+      "eyebrow_en": "Hands-on",
+      "title": "ابنِ ثم انشر",
+      "title_en": "Build, then ship",
+      "title_px": 90,
+      "byline": "مشاريع عملية · HiveBox من البداية إلى النهاية",
+      "url": "/book/devops-roadmap/projects/hivebox/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "هنا تنتهي الأساسيات في خارطة طريق DevOps. والخطوة التالية عملية: ابنِ المشروع، وانشر، وتعلّم من كل دورة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-next-steps-p07"
+    }
+  ]
+}

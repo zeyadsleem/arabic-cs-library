@@ -1,0 +1,141 @@
+{
+  "id": "devops-roadmap/projects--multi-environment-setup",
+  "book": "devops-roadmap",
+  "title": "Use-Case Project: Build Multi-Environment Setup (مشروع حالة استخدام: بناء إعداد متعدّد البيئات)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Projects (المشاريع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.094
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/projects--multi-environment-setup.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "مشروع حالة استخدام",
+      "eyebrow_en": "Use-case project",
+      "title": "إعداد متعدّد البيئات",
+      "title_en": "A multi-environment setup",
+      "title_px": 80,
+      "byline": "المشاريع · تطبيق عملي · خارطة طريق DevOps",
+      "lede": "بيئات متشابهة ومعزولة، دون أن تلتهم الميزانية.",
+      "stats": [
+        {
+          "value": "2-4",
+          "label": "بيئات في الحالة الشائعة"
+        },
+        {
+          "value": "0",
+          "label": "فروع لشيفرة البنية التحتية"
+        },
+        {
+          "value": "1",
+          "label": "أساس مشترك تُوسّعه البيئات"
+        }
+      ],
+      "narration": "هذا المشروع تطبيق عملي لدرس معمارية متعددة البيئات. والتحدّي فيه ليس إنشاء البيئات، بل إبقاؤها متشابهة ومعزولة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-multi-environment-setup-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ما المشروع",
+      "title_en": "What it is",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "تطوير واختبار وتهيئة وإنتاج",
+        "والتحدّي: تشابه وعزل بتكلفة معقولة",
+        "لا مجرّد إنشاء بيئات"
+      ],
+      "narration": "بناء بيئات متعددة مهمة شائعة لمهندس DevOps، وعادة بين بيئتين وأربع. والتحدّي ليس إنشاء البيئات، بل إبقاؤها متشابهة ومعزولة بدرجة تكفي دون أن تلتهم الميزانية.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-multi-environment-setup-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "البناء",
+      "kicker_en": "What you build",
+      "title": "ما تبنيه",
+      "title_en": "What you build",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "بنية مسطّحة: أدلّة لا فروع",
+        "أساس مشترك توسّعه البيئات",
+        "وبنية تحتية كشيفرة تديرها"
+      ],
+      "narration": "تبني بنية مسطّحة تُمثَّل فيها البيئات أدلّةً لا فروعًا. وأساسًا مشتركًا توسّعه البيئات، وبنية تحتية كشيفرة تدير كل ذلك.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-multi-environment-setup-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "التحضير",
+      "kicker_en": "Preparation",
+      "title": "قبل أن تبدأ",
+      "title_en": "Before you start",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "اقرأ درس المعمارية كاملًا",
+        "وانتبه إلى انحراف البيئات",
+        "والتهيئة نسخة مصغّرة من الإنتاج"
+      ],
+      "narration": "اقرأ الدرس كاملًا، وانتبه إلى نقطتين فيه. انحراف البيئات يُقلَّل ببقائها متقاربة، والتهيئة ينبغي أن تكون نسخة مصغّرة من الإنتاج.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-multi-environment-setup-p04"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "بيئات متقاربة بلا انحراف",
+      "title_en": "Close, without drift",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "أدلّة لا فروع في البنية التحتية",
+        "وأساس مشترك لا بيئة إنتاج",
+        "وعزل يوازن التكلفة"
+      ],
+      "narration": "خلاصة المشروع: أدلّة لا فروع، وأساس مشترك لا بيئة إنتاج. وعزل يوازن بين الأمان والتكلفة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-multi-environment-setup-p05"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أتمتة الإصدار",
+      "title_en": "Release automation",
+      "title_px": 88,
+      "byline": "المشروع التالي · أتمتة إصدار المخارج",
+      "url": "/book/devops-roadmap/projects/release-automation/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "في المشروع التالي نؤتمت الإصدار. خط أنابيب ينتج مخرجات موقّعة وسجلّ تغييرات، كلها من المستودع.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-multi-environment-setup-p06"
+    }
+  ]
+}

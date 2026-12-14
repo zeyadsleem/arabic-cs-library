@@ -1,0 +1,226 @@
+{
+  "id": "devops-roadmap/foundations--module-01",
+  "book": "devops-roadmap",
+  "title": "Module 1: Welcome to the DevOps World (مرحبًا بك في عالم DevOps)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Foundations · Module 1 (الأساسيات · الوحدة الأولى)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.161
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "devops-roadmap-foundations-module-01-p01",
+      "eyebrow": "الوحدة الأولى من الأساسيات",
+      "eyebrow_en": "Module 1 of Foundations",
+      "title": "مرحبًا بك في عالم DevOps",
+      "title_en": "Welcome to the DevOps World",
+      "title_px": 84,
+      "byline": "الأساسيات · الوحدة الأولى · خارطة طريق DevOps",
+      "lede": "ما DevOps، وما المشكلة التي حلّها، وما يلزمك قبل أول وظيفة.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "ركائز: ممارسات وأدوات وثقافة وعقلية"
+        },
+        {
+          "value": "3",
+          "label": "عناصر يمسّها أي تغيير: أشخاص وعمليات وتقنية"
+        },
+        {
+          "value": "90%",
+          "label": "من المهارات تتشاركها أدوار DevOps وSRE والسحابة والمنصّات"
+        }
+      ],
+      "narration": "هذه أول وحدة في الأساسيات. سنرى ما منهجية DevOps، وما المشكلة التي جاءت لتحلّها. ثم كيف ترتبط بدورة حياة تطوير البرمجيات وبأجايل، وركائزها وأدوارها القريبة.",
+      "reveal_at": "auto",
+      "duration": 13.92
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-01-p02",
+      "kicker": "الأساسيات · الوحدة الأولى",
+      "kicker_en": "Foundations · Module 1",
+      "title": "ما DevOps ولماذا",
+      "title_en": "What and why DevOps",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "منهجية لا أداة: ممارسات وأدوات وثقافة وعقلية",
+        "تفكيك الصوامع بين فريق التطوير وفريق العمليات",
+        "تعاون ومؤتمتة وحلقات تغذية راجعة قصيرة"
+      ],
+      "narration": "منهجية DevOps ممارسات وأدوات وثقافة، والأهم العقلية. هدفها تفكيك الصوامع بين فريق التطوير وفريق العمليات. وتبنّيها يسرّع التسليم، ويرفع الجودة والموثوقية. والأهم أنه يوفّق بين الأهداف التقنية وأهداف العمل.",
+      "reveal_at": "auto",
+      "duration": 18.44
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-01-p03",
+      "kicker": "الأساسيات · الوحدة الأولى",
+      "kicker_en": "Foundations · Module 1",
+      "title": "المشكلة التي حلّها",
+      "title_en": "The problem it solved",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "دورة حياة خطّية: المطوّر يكتب، ومسؤول النظام يشغّل",
+        "الشيفرة لا تعمل كما هو متوقّع، فيتبادل الفريقان اللوم",
+        "والحلّ ليس تبادل الأدوار، بل تحوّل في النموذج"
+      ],
+      "narration": "في البداية كانت دورة الحياة خطّية. يكتب المطوّر الشيفرة ويرسلها إلى مسؤول النظام. فلا تعمل كما هو متوقّع، فيتبادل الفريقان اللوم. وDevOps ليس تبادل أدوار، بل تحوّل في النموذج.",
+      "reveal_at": "auto",
+      "duration": 15.92
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-01-p04",
+      "kicker": "الأساسيات · الوحدة الأولى",
+      "kicker_en": "Foundations · Module 1",
+      "title": "دورة حياة تطوير البرمجيات",
+      "title_en": "Software development life cycle",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "عملية توجّه التطوير من التخطيط إلى الصيانة",
+        "المثلث الحديدي: الوقت والنطاق والتكلفة",
+        "نماذج: الشلّال وأجايل والحلزوني والتكراري",
+        "ومهمّتك تحسين العملية استباقيًّا لا تفاعليًّا"
+      ],
+      "narration": "دورة حياة تطوير البرمجيات توجّه العمل من التخطيط إلى الصيانة، ويحكمها المثلث الحديدي: الوقت والنطاق والتكلفة. ومن نماذجها الشلّال وأجايل والحلزوني، وفهمها يجعلك تحسّن العملية استباقيًّا.",
+      "reveal_at": "auto",
+      "duration": 15.4
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-01-p05",
+      "kicker": "الأساسيات · الوحدة الأولى",
+      "kicker_en": "Foundations · Module 1",
+      "title": "أجايل والإزاحة",
+      "title_en": "Agile, shift-left and shift-right",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "أجايل تكراري، وهو الشائع اليوم، ولا حلّ سحري",
+        "أطر: سكرم وكانبان والبرمجة القصوى",
+        "الإزاحة إلى اليسار: اكتشاف مبكّر واختبار أوّلي",
+        "والإزاحة إلى اليمين: أنشطة بعد الإنتاج، وهما متكاملان"
+      ],
+      "narration": "أجايل تكراري، وهو الشائع اليوم وليس حلًّا سحريًّا، ومن أطره سكرم وكانبان. ومعه الإزاحة إلى اليسار، أي الاختبار المبكّر. والإزاحة إلى اليمين، أي أنشطة بعد الإنتاج كفحوص الأمان وقت التشغيل. وهما متكاملان لا متناقضان.",
+      "reveal_at": "auto",
+      "duration": 19.32
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-01-p06",
+      "kicker": "الأساسيات · الوحدة الأولى",
+      "kicker_en": "Foundations · Module 1",
+      "title": "إدارة التغيير",
+      "title_en": "Change management",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "كل ميزة جديدة تحمل مخاطرة تُحسب وتُخفَّف",
+        "أي تغيير يمسّ الأشخاص والعمليات والتقنية",
+        "منحنى J: تدهور قبل التحسّن، والمنتج الأدنى يخفّفه"
+      ],
+      "narration": "إنتاج البرمجيات كلّه إدارة تغيير. وكل ميزة تحمل مخاطرة تُحسب وتُخفَّف، وأي تغيير يمسّ الأشخاص والعمليات والتقنية. ومع كل تغيير تدهور مؤقّت قبل التحسّن، وهو منحنى J، ويخفّفه المنتج الأدنى.",
+      "reveal_at": "auto",
+      "duration": 18.64
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-01-p07",
+      "kicker": "الأساسيات · الوحدة الأولى",
+      "kicker_en": "Foundations · Module 1",
+      "title": "الركائز والمبادئ",
+      "title_en": "Core pillars and principles",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "الركائز: ممارسات وأدوات وثقافة وعقلية",
+        "المبادئ: أتمتة وتعاون وتحسين مستمر وحلقات قصيرة",
+        "والأمان مضمّن افتراضيًّا، فنتعامل معه كـ DevSecOps"
+      ],
+      "narration": "لـ DevOps أربع ركائز. الممارسات كالبنية التحتية كشيفرة والتكامل والتسليم المستمر. والأدوات كـ Git و Kubernetes، ثم الثقافة والعقلية. ومبادئه الأتمتة والتعاون والتحسين المستمر، والأمان مضمّن افتراضيًّا.",
+      "reveal_at": "auto",
+      "duration": 19.36
+    },
+    {
+      "template": "section",
+      "id": "devops-roadmap-foundations-module-01-p08",
+      "kicker": "الأساسيات · الوحدة الأولى",
+      "kicker_en": "Foundations · Module 1",
+      "title": "الأدوار والمهارات",
+      "title_en": "Roles and T-shaped skills",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "أدوار DevOps و SRE والسحابة والمنصّات: 90% مهارات مشتركة",
+        "لا تعتمد على المسمّى بل على الوظيفة الفعلية",
+        "ومهارات على شكل T: عرض واسع وعمق في مجال واحد"
+      ],
+      "narration": "مسمّى مهندس DevOps قد يعني أشياء كثيرة. وثمّة أدوار قريبة منه: SRE والسحابة والمنصّات. وتتشارك جميعها تسعين بالمئة من المهارات. ولا تعتمد على المسمّى بل على الوظيفة، واستهدف مهارات على شكل T.",
+      "reveal_at": "auto",
+      "duration": 18.12
+    },
+    {
+      "template": "takeaway",
+      "id": "devops-roadmap-foundations-module-01-p09",
+      "eyebrow": "ما يبقى معك",
+      "eyebrow_en": "What stays with you",
+      "title": "أربع أفكار للبداية",
+      "title_en": "Four ideas to start with",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "DevOps منهجية وعقلية، لا أداة تشتريها",
+        "المشكلة كانت صوامع بين التطوير والعمليات",
+        "أجايل والإزاحة إلى اليسار واليمين أدوات جودة",
+        "وكل تغيير يمسّ الأشخاص والعمليات والتقنية"
+      ],
+      "narration": "خلاصة الوحدة أربع أفكار. DevOps منهجية وعقلية قبل الأدوات. والمشكلة التي حلّها هي الصوامع بين التطوير والعمليات. وأجايل والإزاحة أدوات جودة متكاملة. وكل تغيير يمسّ الأشخاص والعمليات والتقنية.",
+      "reveal_at": "auto",
+      "duration": 19.12
+    },
+    {
+      "template": "closing",
+      "id": "devops-roadmap-foundations-module-01-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أساسيات البرمجة ونظام التشغيل",
+      "title_en": "Code and operating system basics",
+      "title_px": 76,
+      "byline": "الأساسيات · الوحدة الثانية · خارطة طريق DevOps",
+      "url": "/book/devops-roadmap/foundations/module-02/",
+      "note": "DevOps Roadmap — خارطة طريق DevOps",
+      "narration": "في الوحدة التالية ننتقل إلى الأساسيات العملية: Python وأدوات التطوير، ثم Git. وبعدها Linux والبرمجة النصية بـ Bash، وأساسيات Docker.",
+      "reveal_at": "auto",
+      "duration": 11.08
+    }
+  ],
+  "provenance": {
+    "page": "content/devops-roadmap/foundations--module-01.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

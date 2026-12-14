@@ -1,0 +1,141 @@
+{
+  "id": "devops-roadmap/projects--kubernetes-operator",
+  "book": "devops-roadmap",
+  "title": "Use-Case Project: Develop Kubernetes Operator (مشروع حالة استخدام: تطوير Kubernetes Operator)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Projects (المشاريع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.65
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/projects--kubernetes-operator.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "مشروع حالة استخدام",
+      "eyebrow_en": "Use-case project",
+      "title": "مشغّل Kubernetes",
+      "title_en": "A Kubernetes operator",
+      "title_px": 80,
+      "byline": "المشاريع · تطبيق عملي · خارطة طريق DevOps",
+      "lede": "امتداد يضيف منطقًا مجاليًّا إلى العنقود.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "مستويات نضج للمشغّل"
+        },
+        {
+          "value": "1",
+          "label": "وحدة تحكّم تراقب موردًا مخصّصًا"
+        },
+        {
+          "value": "350+",
+          "label": "مشغّلًا جاهزًا في سجلّ المشغّلات"
+        }
+      ],
+      "narration": "هذا المشروع تطبيق عملي لدرس مشغّلات Kubernetes. تبني فيه امتدادًا يعرف كيف يدير تطبيقك بنفسه.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-kubernetes-operator-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ما المشروع",
+      "title_en": "What it is",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "أوليات مدمجة لا تكفي تطبيقات الحالة",
+        "والمشغّل امتداد برمجي للعنقود",
+        "يجسّد المعرفة المجالية في شيفرة"
+      ],
+      "narration": "يأتي Kubernetes بأوليات مدمجة، لكن دعمه للحالة عام فيصعب تشغيل التطبيقات المعقّدة. والمشغّل امتداد يستخدم موارد مخصّصة، فيجسّد المعرفة المجالية في البرمجيات.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-kubernetes-operator-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "البناء",
+      "kicker_en": "What you build",
+      "title": "ما تبنيه",
+      "title_en": "What you build",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "تعريفات موارد مخصّصة توسّع الواجهة",
+        "منطق يراقب الأحداث ويتصرّف",
+        "وعمليات اليوم الثاني: نسخ احتياطي وترقية"
+      ],
+      "narration": "تبني تعريفات موارد مخصّصة توسّع واجهة Kubernetes. ثم منطقًا يراقب أحداثها ويتصرّف، لا في الإعداد فقط بل في عمليات اليوم الثاني.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-kubernetes-operator-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "التحضير",
+      "kicker_en": "Preparation",
+      "title": "قبل أن تبدأ",
+      "title_en": "Before you start",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "اقرأ درس المشغّلات كاملًا",
+        "واعرف مستويات النضج الخمسة",
+        "فمستواك المستهدف يحدّد ما تبنيه"
+      ],
+      "narration": "اقرأ الدرس كاملًا، وتأمّل مستويات النضج الخمسة. فمستواك المستهدف يحدّد ما تبنيه، من التثبيت إلى الطيار الآلي.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-kubernetes-operator-p04"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "منطقك داخل العنقود",
+      "title_en": "Your logic inside the cluster",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "مورد مخصّص ومنطق يراقبه",
+        "وعمليات يوم ثانٍ لا تثبيت فقط",
+        "ومستوى نضج تختاره بوضوح"
+      ],
+      "narration": "خلاصة المشروع: مورد مخصّص ومنطق يراقبه. وعمليات يوم ثانٍ لا تثبيت فقط، ومستوى نضج تختاره بوضوح.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-kubernetes-operator-p05"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إعداد متعدّد البيئات",
+      "title_en": "A multi-environment setup",
+      "title_px": 88,
+      "byline": "المشروع التالي · بناء إعداد متعدّد البيئات",
+      "url": "/book/devops-roadmap/projects/multi-environment-setup/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "في المشروع التالي نبني بيئات متعددة. نتعلّم كيف تبقى متشابهة ومعزولة دون أن تلتهم الميزانية.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-kubernetes-operator-p06"
+    }
+  ]
+}

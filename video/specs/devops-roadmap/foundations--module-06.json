@@ -1,0 +1,231 @@
+{
+  "id": "devops-roadmap/foundations--module-06",
+  "book": "devops-roadmap",
+  "title": "Module 6: Optimize - Keep Improving (التحسين - واصل التحسّن)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Foundations · Module 6 (الأساسيات · الوحدة السادسة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.218
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/foundations--module-06.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الوحدة السادسة من الأساسيات",
+      "eyebrow_en": "Module 6 of Foundations",
+      "title": "التحسين: واصل التحسّن",
+      "title_en": "Optimize: Keep Improving",
+      "title_px": 82,
+      "byline": "الأساسيات · الوحدة السادسة · خارطة طريق DevOps",
+      "lede": "مراجعة، ثم أمن سلسلة التوريد، ثم النشر المستمر بـ GitOps.",
+      "stats": [
+        {
+          "value": "25%",
+          "label": "للنشر المستمر، وهو أكبر نصيب في الوحدة"
+        },
+        {
+          "value": "5",
+          "label": "مستويات نضج لمشغّل Kubernetes"
+        },
+        {
+          "value": "2",
+          "label": "نموذجا نشر: الدفع والسحب"
+        }
+      ],
+      "narration": "الوحدة السادسة تُغلق الحلقة بالتحسين المستمر. مراجعة رشيقة، وأداء، وأمن سلسلة التوريد، ثم GitOps والنشر المستمر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "التخطيط",
+      "kicker_en": "Planning",
+      "title": "المراجعة الرشيقة",
+      "title_en": "Agile retrospective",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "أجايل تكراري بحكم تصميمه",
+        "بلا لوم، ومدفوعة بالبيانات",
+        "وتنتهي بنتائج قابلة للتنفيذ"
+      ],
+      "narration": "أجايل تكراري بحكم تصميمه، فبعد كل تكرار تأتي المراجعة. اجعلها بلا لوم ومدفوعة بالبيانات، وانتهِ بنتائج قابلة للتنفيذ.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "البرمجة",
+      "kicker_en": "Code",
+      "title": "تحسين الأداء",
+      "title_en": "Performance",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "تجنّب التحسين المبكّر",
+        "التخزين المؤقّت، وأقلّ نداءات ممكنة",
+        "وأدوات التحليل أفضل صديق"
+      ],
+      "narration": "تجنّب التحسين المبكّر، فهو يورثك حلولًا معقّدة بلا داع. وابدأ بالتخزين المؤقّت، وقلّل نداءات الواجهات، واستخدم أدوات التحليل عند الحاجة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "التكامل المستمر",
+      "kicker_en": "Continuous integration",
+      "title": "أمن سلسلة التوريد",
+      "title_en": "Supply chain security",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "وقّع كل التزام Git، وافحص الأسرار",
+        "قائمة مكوّنات، واعتماديات محدّثة ومثبّتة",
+        "ووقّع الصور، وافحص البنية التحتية كشيفرة"
+      ],
+      "narration": "الأمان مدمج في كل قسم من خارطة الطريق، وسلسلة التوريد من أكبر تهديداته. وقّع الالتزامات، وافحص الأسرار، وأعدّ قائمة مكوّنات، ووقّع الصور قبل النشر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "البنية التحتية",
+      "kicker_en": "Infrastructure",
+      "title": "معمارية متعددة البيئات",
+      "title_en": "Multi-environment",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "بيئتان إلى أربع، ولا تختبر في الإنتاج",
+        "أدلّة لا فروع، وعزل يوازن التكلفة",
+        "وأساس مشترك يُوسّع، لا بيئة إنتاج تُستنسخ"
+      ],
+      "narration": "تحتاج عادة بين بيئتين وأربع بيئات، والإنتاج ليس إحداها للاختبار. اعزل البيئات، وقلّل انحرافها، وأنشئ تنبيه تكلفة لدى مزوّد السحابة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "الحاويات",
+      "kicker_en": "Containers",
+      "title": "مشغّلات Kubernetes",
+      "title_en": "Kubernetes operators",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "مورد مخصّص يوسّع واجهة Kubernetes",
+        "وحدة تحكّم تراقب وتتصرّف",
+        "وخمسة مستويات نضج، آخرها الطيار الآلي"
+      ],
+      "narration": "Kubernetes يوسّع نفسه بالموارد المخصّصة، وبها تُبنى المشغّلات. المشغّل وحدة تحكّم تراقب موردًا مخصّصًا وتتصرّف، وله خمسة مستويات نضج.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "التسليم المستمر",
+      "kicker_en": "Continuous delivery",
+      "title": "أتمتة الإصدار",
+      "title_en": "Release automation",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "إصدار مُرقَّم، أو متدحرج بعلامة",
+        "كل شيء في Git، وسجلّ تغييرات مولَّد",
+        "ووقّع المُخرَجات، واعرف كيف تتراجع"
+      ],
+      "narration": "الإصدار نوعان: مُرقَّم بإصدار محدد، ومتدحرج بعلامة تتحرّك. أتمته بالكامل في Git، وولّد سجلّ التغييرات، ووقّع المُخرَجات، واعرف كيف تتراجع.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p07"
+    },
+    {
+      "template": "section",
+      "kicker": "النشر المستمر",
+      "kicker_en": "Continuous deployment",
+      "title": "النشر المستمر",
+      "title_en": "Continuous deployment",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "المُخرَج يُنشر آليًّا إلى البيئات",
+        "نموذجا الدفع والسحب",
+        "ومتدحرج وأزرق-أخضر وكناري"
+      ],
+      "narration": "النشر المستمر آخر خطوة في الخط، وينشر المُخرَج آليًّا. له نموذجا دفع وسحب، وأنواع متدحرجة وأزرق-أخضر وكناري، وأداة ArgoCD أشهر أدواته.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p08"
+    },
+    {
+      "template": "section",
+      "kicker": "النشر المستمر",
+      "kicker_en": "Continuous deployment",
+      "title": "GitOps و ArgoCD",
+      "title_en": "GitOps and Argo CD",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "Git مصدر الحقيقة الوحيد",
+        "نمط تصريحي، والنظام يوائم الحالة",
+        "و ArgoCD يراقب المستودع ويكتشف الانحراف"
+      ],
+      "narration": "GitOps يدير البنية والنشر تصريحيًّا، وGit مصدر الحقيقة الوحيد. وArgoCD يراقب المستودع ويكتشف الانحراف ويوائم الحالة مع المرغوب.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p09"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "حلقة تُغلق وتُعاد",
+      "title_en": "A loop that closes",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 14,
+      "items": [
+        "راجع بلا لوم، وحسّن عند الحاجة",
+        "أمّن سلسلة التوريد، واعزل البيئات",
+        "وأتمت الإصدار، وانشر بـ GitOps"
+      ],
+      "narration": "خلاصة الوحدة: راجع بلا لوم، وحسّن الأداء عند الحاجة، وأمّن سلسلة التوريد. واعزل بيئاتك، وأتمت الإصدار، وانشر بـ GitOps وArgoCD.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p10"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مشروع التخرّج",
+      "title_en": "The capstone project",
+      "title_px": 90,
+      "byline": "الوحدة السابعة · مشروع التخرّج",
+      "url": "/book/devops-roadmap/foundations/module-07/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "في الوحدة الأخيرة من الأساسيات نبني المشروع الجامع. نأخذ HiveBox من البداية إلى النهاية، ونربط كل ما تعلّمناه في مسار واحد.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-06-p11"
+    }
+  ]
+}

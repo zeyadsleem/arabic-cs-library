@@ -1,0 +1,141 @@
+{
+  "id": "devops-roadmap/projects--deployment-automation",
+  "book": "devops-roadmap",
+  "title": "Use-Case Project: GitOps Continuous Deployment Automation (مشروع حالة استخدام: أتمتة النشر المستمر بـ GitOps)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Projects (المشاريع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.912
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/projects--deployment-automation.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "مشروع حالة استخدام",
+      "eyebrow_en": "Use-case project",
+      "title": "أتمتة النشر بـ GitOps",
+      "title_en": "GitOps continuous deployment",
+      "title_px": 80,
+      "byline": "المشاريع · تطبيق عملي · خارطة طريق DevOps",
+      "lede": "مستودع يقود النشر، وأداة تراقبه وتوائم الحالة.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "مصدر حقيقة وحيد، وهو Git"
+        },
+        {
+          "value": "0",
+          "label": "عمل يدوي غير متتبَّع خارج المستودع"
+        },
+        {
+          "value": "3",
+          "label": "أشياء تصلها: مستودع ومراقب وكائن تطبيق"
+        }
+      ],
+      "narration": "هذا المشروع تطبيق عملي لما يشرحه درس GitOps. ومقاربة GitOps فيه هي الموضوع، لا تفصيلًا جانبيًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-deployment-automation-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ما المشروع",
+      "title_en": "What it is",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "إدارة تصريحية للبنية والنشر",
+        "Git مصدر الحقيقة الوحيد",
+        "والنظام يوائم الحالة الفعلية بالمرغوبة"
+      ],
+      "narration": "GitOps مقاربة حديثة لإدارة البنية ونشر التطبيقات تصريحيًّا. وGit فيها مصدر الحقيقة الوحيد، فلا عمل يدوي غير متتبَّع خارجها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-deployment-automation-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "البناء",
+      "kicker_en": "What you build",
+      "title": "ما تبنيه",
+      "title_en": "What you build",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "مستودع يحمل التهيئة التصريحية",
+        "مراقب يكتشف الانحراف ويوائم",
+        "وكائن تطبيق يصل المستودع بالعنقود"
+      ],
+      "narration": "تبني مستودع Git يحمل التهيئة التصريحية التي تُنشر منها التغييرات. وأداة تراقبه، وتكتشف الانحراف، وتوائم الحالة مع المرغوب.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-deployment-automation-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "التحضير",
+      "kicker_en": "Preparation",
+      "title": "قبل أن تبدأ",
+      "title_en": "Before you start",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "اقرأ درس GitOps كاملًا",
+        "افهم نموذج السحب الذي تعمل به",
+        "واعرف إدارة تهيئة Kubernetes"
+      ],
+      "narration": "قبل أن تبدأ اقرأ الدرس كاملًا، ومعه مقدّمة النشر المستمر. تحتاج أيضًا إلى فهم نموذج السحب، وإلى إدارة تهيئة Kubernetes.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-deployment-automation-p04"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "النشر يقوده المستودع",
+      "title_en": "The repo drives deployment",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "ما ليس في المستودع لا يُنشر",
+        "انحراف يُكتشف ويُصحَّح تلقائيًّا",
+        "وكائن تطبيق يربط الطرفين"
+      ],
+      "narration": "خلاصة المشروع: ما ليس في المستودع لا يُنشر. والانحراف يُكتشف ويُصحَّح تلقائيًّا، وكائن تطبيق يربط المستودع بالعنقود.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-deployment-automation-p05"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مشغّل Kubernetes",
+      "title_en": "A Kubernetes operator",
+      "title_px": 88,
+      "byline": "المشروع التالي · تطوير مشغّل Kubernetes",
+      "url": "/book/devops-roadmap/projects/kubernetes-operator/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "في المشروع التالي ننتقل إلى داخل العنقود. نبني مشغّلًا يوسّع Kubernetes بمنطق مجالي خاص بتطبيقك.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-projects-deployment-automation-p06"
+    }
+  ]
+}

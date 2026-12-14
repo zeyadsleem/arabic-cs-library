@@ -1,0 +1,195 @@
+{
+  "id": "devops-roadmap/growth--devsecops",
+  "book": "devops-roadmap",
+  "title": "DevSecOps - متقدّم",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Growth · DevSecOps (النموّ المهني · DevSecOps)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.036
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/growth--devsecops.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "النموّ المهني · متقدّم",
+      "eyebrow_en": "Growth, advanced",
+      "title": "DevSecOps",
+      "title_en": "DevSecOps",
+      "title_px": 96,
+      "byline": "النموّ المهني · DevSecOps · خارطة طريق DevOps",
+      "lede": "الأمان بالوتيرة نفسها التي تتحرّك بها DevOps.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "خطوات: عرّف، ثم تحقّق، ثم وسّع"
+        },
+        {
+          "value": "4",
+          "label": "عوائق أبقت الأمان خارج DevOps"
+        },
+        {
+          "value": "4",
+          "label": "أسئلة في نمذجة التهديدات"
+        }
+      ],
+      "narration": "DevSecOps يعني أن يتحرّك الأمان بالوتيرة نفسها التي تتحرّك بها DevOps. لا فريق أمان منفصل، بل أمان مدمج في العمل اليومي.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devsecops-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "لماذا تأخّر الأمان",
+      "title_en": "Why security lagged",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "صومعة الأمان بقيت بعد كسر صومعة التطوير والعمليات",
+        "والطبيعة البشرية تميل إلى المسار السعيد",
+        "ومشكلات الأمان نادرة الأثر كبير"
+      ],
+      "narration": "كسرت DevOps الصومعة بين التطوير والعمليات، لكن صومعة الأمان بقيت. والطبيعة البشرية تميل إلى المسار السعيد، ومشكلات الأمان نادرة لكن أثرها كبير وتبقى سنوات.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devsecops-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "إضافة Sec",
+      "title_en": "Adding security",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "دمج الأمان في أدوات DevOps وعملياته",
+        "لا فريق منفصل يقرّر بعد التنفيذ",
+        "وبالوتيرة نفسها لا أبطأ"
+      ],
+      "narration": "الحل أن يُدمج الأمان في أدوات DevOps وعملياته. فيتحرّك بالوتيرة نفسها، لا كمرحلة تقرير متأخّرة في النهاية.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devsecops-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "التعريف",
+      "kicker_en": "Defining",
+      "title": "تحديد التهديدات",
+      "title_en": "Threat modeling",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "ما نطاق ما نعمل عليه",
+        "وما الذي قد يخطئ",
+        "وما التخفيفات، وهل نجحت"
+      ],
+      "narration": "قبل أن تحمي تحتاج أن تعرّف ما معنى آمن لتطبيقك. ونمذجة التهديدات تجيب عن أربعة أسئلة: النطاق، والتهديدات، والتخفيفات، وهل نجحت.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devsecops-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "العمليات",
+      "kicker_en": "Processes",
+      "title": "التحقّق",
+      "title_en": "Verifying",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "اختبارات وحدة وتكامل للمصادقة والتخويل",
+        "ثم فحص الشيفرة الساكن",
+        "وفحص التطبيق العامل ديناميكيًّا"
+      ],
+      "narration": "التحقّق يبدأ باختبارات وحدة وتكامل تغطّي المصادقة والتخويل. ثم فحص ساكن للشيفرة، وفحص ديناميكي للتطبيق العامل، وكلاهما يكمل الآخر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devsecops-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "أدوات",
+      "kicker_en": "Tools",
+      "title": "الفحص الساكن",
+      "title_en": "Static analysis",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "إيجابيات كاذبة كثيرة، فلا تحجب بها كل شيء",
+        "فحص يومي كامل، وتزايدي على طلبات الدمج",
+        "والحجب للنتائج عالية الأثر فقط"
+      ],
+      "narration": "أدوات الفحص الساكن تولّد إيجابيات كاذبة كثيرة. فاجعل الفحص اليومي كاملًا، والتزايدي على طلبات الدمج، واحجب النتائج عالية الأثر فقط.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devsecops-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "الطبقات",
+      "kicker_en": "Layers",
+      "title": "الطبقات الكامنة",
+      "title_en": "Underlying layers",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "الأسرار في الشيفرة، والاعتماديات المفتوحة",
+        "وصور الحاويات وضبط السحابة",
+        "وحماية الفروع وإعداد CI"
+      ],
+      "narration": "لا يعتمد أمانك على شيفرتك وحدها. بل على الأسرار، والاعتماديات، والصور، وضبط السحابة، وإعداد المستودع وخط الأنابيب.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devsecops-p07"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "أمان بلا صومعة",
+      "title_en": "Security without a silo",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "عرّف الأمان بنمذجة التهديدات",
+        "ثم تحقّق بأدوات في كل طبقة",
+        "ولا تحجب إلا ما يهمّ فعلًا"
+      ],
+      "narration": "خلاصة المسار: عرّف الأمان بنمذجة التهديدات. ثم تحقّق بأدوات في كل طبقة، ولا تحجب إلا ما يهمّ فعلًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devsecops-p08"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "هندسة المنصّات",
+      "title_en": "Platform engineering",
+      "title_px": 88,
+      "byline": "النموّ المهني · هندسة المنصّات",
+      "url": "/book/devops-roadmap/growth/platform/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "في المسار التالي ننتقل من تشغيل البنية إلى تقديمها كمنتج. منصّة داخلية يستخدمها المطوّرون كل يوم.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devsecops-p09"
+    }
+  ]
+}

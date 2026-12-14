@@ -1,0 +1,177 @@
+{
+  "id": "devops-roadmap/interview--common-questions",
+  "book": "devops-roadmap",
+  "title": "DevOps Common Interview Questions (أسئلة المقابلات الشائعة في DevOps)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Interview · Common questions (التحضير للمقابلات · الأسئلة الشائعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.154
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/interview--common-questions.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "التحضير للمقابلات",
+      "eyebrow_en": "Interview preparation",
+      "title": "أسئلة المقابلات",
+      "title_en": "Common interview questions",
+      "title_px": 80,
+      "byline": "التحضير للمقابلات · الأسئلة الشائعة · خارطة طريق DevOps",
+      "lede": "أسئلة مرتّبة بحسب الوحدة، لا كومة واحدة.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "وحدات لها قوائم أسئلة"
+        },
+        {
+          "value": "12",
+          "label": "سؤالًا في الوحدة الأولى وحدها"
+        },
+        {
+          "value": "0",
+          "label": "أجوبة جاهزة، بل مراجعة تفهمها"
+        }
+      ],
+      "narration": "هذه الصفحة تجمع أسئلة المقابلات الشائعة مرتّبة بحسب الوحدات. ولكل وحدة قائمتها ومصادرها، فتكون المراجعة على مقاس ما أنهيته.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-common-questions-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الطريقة",
+      "kicker_en": "Approach",
+      "title": "المقاربة",
+      "title_en": "Approach",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "الأسئلة مقسّمة بحسب الوحدات",
+        "ولكل وحدة مصادرها",
+        "فتراجع الوحدة بعد إتمامها"
+      ],
+      "narration": "الصفحة تجمع الأسئلة مرتّبة بحسب الوحدات، ولكل وحدة مصادرها. وهي مادة مراجعة بعد إتمام الوحدة، لا بديلًا عن المشروع.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-common-questions-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "الوحدات",
+      "kicker_en": "The modules",
+      "title": "الوحدة الأولى",
+      "title_en": "Module one",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "ما DevOps والحاجة إليه",
+        "والفرق بينه وبين أجايل",
+        "والفرق بين مهندس DevOps و SRE و Platform"
+      ],
+      "narration": "أسئلة الوحدة الأولى تدور حول المفاهيم. ما DevOps والحاجة إليه، والفرق بينه وبين أجايل، والفرق بين أدوار DevOps و SRE و Platform.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-common-questions-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "الوحدات",
+      "kicker_en": "The modules",
+      "title": "الوحدة الثالثة",
+      "title_en": "Module three",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "اختبار الأتمتة و CI/CD",
+        "خط الأنابيب وجودة الشيفرة",
+        "وأساسيات Actions في GitHub"
+      ],
+      "narration": "أسئلة الوحدة الثالثة عن التكامل المستمر. اختبار الأتمتة و CI/CD، وخط الأنابيب وجودة الشيفرة، وأساسيات Actions في GitHub.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-common-questions-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "الوحدات",
+      "kicker_en": "The modules",
+      "title": "الوحدة الخامسة",
+      "title_en": "Module five",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "تكامل الأنظمة وواجهات REST",
+        "البنية التحتية كشيفرة و Terraform",
+        "و Helm و Kustomize والرصد"
+      ],
+      "narration": "أسئلة الوحدة الخامسة أوسع. تكامل الأنظمة وواجهات REST، والبنية التحتية كشيفرة و Terraform، وإعدادات Kubernetes والرصد.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-common-questions-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "الوحدات",
+      "kicker_en": "The modules",
+      "title": "الوحدة السابعة",
+      "title_en": "Module seven",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "أسئلة مشروع التخرّج",
+        "وكيف تحكي قراراتك",
+        "وما تعلّمته من المراجعة"
+      ],
+      "narration": "أسئلة الوحدة السابعة عن مشروعك أنت. كيف اتّخذت قراراتك، وما تعلّمته من المراجعة، وكيف تعيد بناء ما بنيته.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-common-questions-p06"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "مراجعة على مقاسك",
+      "title_en": "Review that fits you",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "راجع الوحدة بعد إتمامها",
+        "وافهم الجواب لا تحفظه",
+        "واربطه بمشروعك أنت"
+      ],
+      "narration": "خلاصة الصفحة: راجع الوحدة بعد إتمامها، وافهم الجواب لا تحفظه. واربط كل جواب بمشروعك أنت.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-common-questions-p07"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأسئلة السيناريوية",
+      "title_en": "Scenario questions",
+      "title_px": 88,
+      "byline": "التحضير للمقابلات · أسئلة سيناريوية",
+      "url": "/book/devops-roadmap/interview/scenario-questions/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "وبعد الأسئلة المباشرة تأتي الأسئلة السيناريوية. مواقف تحتاج قرارًا، لا تعريفًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-common-questions-p08"
+    }
+  ]
+}

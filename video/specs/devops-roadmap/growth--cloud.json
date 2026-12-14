@@ -1,0 +1,141 @@
+{
+  "id": "devops-roadmap/growth--cloud",
+  "book": "devops-roadmap",
+  "title": "Cloud Engineering - Advanced (هندسة السحابة - متقدّم)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Growth · Cloud (النموّ المهني · هندسة السحابة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.519
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/growth--cloud.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "النموّ المهني · متقدّم",
+      "eyebrow_en": "Growth, advanced",
+      "title": "هندسة السحابة: FinOps",
+      "title_en": "Cloud engineering and FinOps",
+      "title_px": 78,
+      "byline": "النموّ المهني · هندسة السحابة · خارطة طريق DevOps",
+      "lede": "التكلفة بندًا أولًا، لا مفاجأة آخر الشهر.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "مجموعات: الشبكات والحوسبة والتخزين"
+        },
+        {
+          "value": "20%",
+          "label": "توفير في EBS عند الانتقال إلى GP3"
+        },
+        {
+          "value": "90%",
+          "label": "توفير ممكن بنسخ Spot للعُقد"
+        }
+      ],
+      "narration": "هندسة السحابة ليست تشغيل موارد فقط، بل معرفة كلفتها. و FinOps هو النهج الذي يجعل الكلفة مرئية ومُدارة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-cloud-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ما FinOps",
+      "title_en": "What FinOps is",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "نهج لتحسين تكاليف السحابة",
+        "مساءلة مالية وكفاءة في الموارد",
+        "ولكل مزوّد خدمات مدمجة له"
+      ],
+      "narration": "FinOps نهج لتحسين تكاليف السحابة، يضمن المساءلة المالية والكفاءة. ولكل مزوّد سحابي خدمات مدمجة له، مثل مستكشف التكاليف والميزانيات.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-cloud-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "التحسين",
+      "kicker_en": "Optimising",
+      "title": "الشبكات والحوسبة",
+      "title_en": "Network and compute",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "بوّابات NAT مكلّفة، ونقاط النهاية أرخص",
+        "توسّع تلقائي بنسخ Spot ونسخ محجوزة",
+        "وضبط الحجم والإجراءات المجدولة"
+      ],
+      "narration": "في الشبكات تكلّف بوّابات NAT، ونقاط النهاية أرخص. وفي الحوسبة: توسّع تلقائي بنسخ Spot، ونسخ محجوزة، وضبط حجم، وإجراءات مجدولة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-cloud-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "التحسين",
+      "kicker_en": "Optimising",
+      "title": "التخزين والبيانات",
+      "title_en": "Storage and data",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "سياسات دورة حياة لـ S3 وفئة تخزين مناسبة",
+        "و GP3 أوفر من GP2 بخمس الكلفة",
+        "واحذف الأحجام واللقطات غير المستخدمة"
+      ],
+      "narration": "في التخزين اضبط سياسات دورة الحياة واختر الفئة المناسبة. واستخدم GP3 فهو أوفر من GP2، واحذف الأحجام واللقطات غير المستخدمة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-cloud-p04"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "الكلفة قرار هندسي",
+      "title_en": "Cost is a design decision",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "اجعل الكلفة مرئية قبل أن تُفاجئك",
+        "اضبط الحجم قبل أن تضيف نسخًا",
+        "واحذف ما لم يعد يُستخدم"
+      ],
+      "narration": "خلاصة المسار: اجعل الكلفة مرئية قبل أن تُفاجئك. واضبط الحجم قبل أن تضيف نسخًا، واحذف ما لم يعد يُستخدم.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-cloud-p05"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأسئلة الشائعة",
+      "title_en": "Frequently asked questions",
+      "title_px": 88,
+      "byline": "عام · الأسئلة الشائعة",
+      "url": "/book/devops-roadmap/general/faq/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "وبعد المسارات المتقدّمة، تعود إلى الأسئلة الشائعة. فيها أجوبة عن الأسئلة التي تتكرّر قبل أن تبدأ.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-cloud-p06"
+    }
+  ]
+}

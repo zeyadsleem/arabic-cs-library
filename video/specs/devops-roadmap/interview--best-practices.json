@@ -1,0 +1,213 @@
+{
+  "id": "devops-roadmap/interview--best-practices",
+  "book": "devops-roadmap",
+  "title": "⭐ Interview Best Practices (أفضل ممارسات المقابلات)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Interview · Best practices (التحضير للمقابلات · أفضل الممارسات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.667
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/interview--best-practices.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "التحضير للمقابلات",
+      "eyebrow_en": "Interview preparation",
+      "title": "أفضل ممارسات المقابلات",
+      "title_en": "Interview best practices",
+      "title_px": 76,
+      "byline": "التحضير للمقابلات · أفضل الممارسات · خارطة طريق DevOps",
+      "lede": "من السيرة إلى خطاب الشكر، بالترتيب.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "مراحل: أساسيات ثم قبل وأثناء وبعد"
+        },
+        {
+          "value": "3",
+          "label": "أقسام في خطاب التقدّم"
+        },
+        {
+          "value": "3-5",
+          "label": "قصص مميّزة تجهّزها"
+        }
+      ],
+      "narration": "الانطباع الأول يدوم، فالمقابلة تبدأ قبل أن تدخل الغرفة. هذه الصفحة ترتّب التحضير من السيرة إلى ما بعد المقابلة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-best-practices-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "الأساسيات",
+      "kicker_en": "Essentials",
+      "title": "السيرة الذاتية",
+      "title_en": "CV and resume",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "قالب جاهز، وتخطيط عمود واحد",
+        "ملخّص ثم مهارات ثم خبرة",
+        "ونقاط تُبرز الأثر لا المهام"
+      ],
+      "narration": "ابدأ بقالب جاهز، وتجنّب التخطيط ذا العمودين لأنه صعب على البشر والآلات. واكتب ملخّصًا ثم مهاراتك ثم خبرتك، بنقاط تُبرز الأثر لا المهام.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-best-practices-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "الأساسيات",
+      "kicker_en": "Essentials",
+      "title": "خطاب التقدّم",
+      "title_en": "Cover letter",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "مخصّص لكل طلب، لا منسوخ",
+        "مسمّى الوظيفة والفريق في السطر الأول",
+        "وثلاثة أقسام فقط"
+      ],
+      "narration": "خطاب التقدّم يُخصَّص لكل طلب، ولا يُنسخ. اذكر مسمّى الوظيفة والفريق في السطر الأول، واكتبه في ثلاثة أقسام فقط.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-best-practices-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "الأساسيات",
+      "kicker_en": "Essentials",
+      "title": "ملف LinkedIn",
+      "title_en": "LinkedIn profile",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "رابط مخصّص واسم مكتوب صحيحًا",
+        "صورة احترافية حديثة ونبذة",
+        "وتفقّده أسبوعيًّا"
+      ],
+      "narration": "ملف LinkedIn يتبع القواعد نفسها، مع فروق صغيرة. خصّص الرابط، واكتب اسمك صحيحًا، وضع صورة حديثة ونبذة، وتفقّده أسبوعيًّا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-best-practices-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "ما قبل",
+      "kicker_en": "Pre-interview",
+      "title": "قبل المقابلة",
+      "title_en": "Before the interview",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "اقرأ الوصف الوظيفي واعرف الشركة",
+        "تعرّف على من سيقابلك",
+        "وجهّز أسئلتك أنت أيضًا"
+      ],
+      "narration": "قبل المقابلة اقرأ الوصف الوظيفي واعرف الشركة، ولا تتقدّم أعمى. وتعرّف على من سيقابلك، وجهّز أسئلتك أنت أيضًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-best-practices-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "ما قبل",
+      "kicker_en": "Pre-interview",
+      "title": "التقديم",
+      "title_en": "Applying",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "لا تقديم سريع، بل عبر نظام الشركة",
+        "وعنوان بريد بالصيغة المطلوبة",
+        "وسطور تعريف ومرفق PDF"
+      ],
+      "narration": "عند التقديم تجنّب التقديم السريع، وقدّم مباشرة إلى نظام الشركة. وأرسل مرفقك بصيغة PDF ما لم يُطلب خلاف ذلك.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-best-practices-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "أثناء",
+      "kicker_en": "In-interview",
+      "title": "أثناء المقابلة",
+      "title_en": "During the interview",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "في الموعد أو أبكر قليلًا",
+        "أنصت، ولا تتسرّع في الإجابة",
+        "وتوازن بين القصير والطويل"
+      ],
+      "narration": "أثناء المقابلة كن في الموعد، والأفضل أن تصل أبكر قليلًا. وأنصت، ولا تتسرّع، ووازن بين الإجابة القصيرة جدًّا والطويلة جدًّا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-best-practices-p07"
+    },
+    {
+      "template": "section",
+      "kicker": "بعد",
+      "kicker_en": "Post-interview",
+      "title": "بعد المقابلة",
+      "title_en": "After the interview",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "راجع أداءك بصدق",
+        "اطلب ملاحظات وحسّن",
+        "وأبقِ ثلاث إلى خمس مقابلات نشطة"
+      ],
+      "narration": "بعد المقابلة راجع أداءك بصدق، واطلب ملاحظات. وأبقِ ثلاث إلى خمس مقابلات نشطة حتى لا تكرّر الخطأ نفسه.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-best-practices-p08"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "التحضير قبل الحظ",
+      "title_en": "Preparation before luck",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "سيرة وخطاب وملف تصلح للقراءة الآلية",
+        "وقصص تُحكى لا تُسرد",
+        "ومراجعة بعد كل مقابلة"
+      ],
+      "narration": "خلاصة الصفحة: سيرة وخطاب وملف تصلح للبشر والآلات. وقصص تُحكى، ومراجعة بعد كل مقابلة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-best-practices-p09"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أسئلة المقابلات",
+      "title_en": "Common interview questions",
+      "title_px": 88,
+      "byline": "التحضير للمقابلات · الأسئلة الشائعة",
+      "url": "/book/devops-roadmap/interview/common-questions/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "وبعد الممارسات تأتي الأسئلة نفسها. الصفحة التالية تجمعها مرتّبة بحسب الوحدات.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-interview-best-practices-p10"
+    }
+  ]
+}

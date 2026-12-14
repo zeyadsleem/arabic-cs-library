@@ -1,0 +1,231 @@
+{
+  "id": "devops-roadmap/foundations--module-04",
+  "book": "devops-roadmap",
+  "title": "Module 4: Expand - Constructing a Shell (التوسّع - بناء القشرة)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Foundations · Module 4 (الأساسيات · الوحدة الرابعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.89
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/foundations--module-04.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "الوحدة الرابعة من الأساسيات",
+      "eyebrow_en": "Module 4 of Foundations",
+      "title": "التوسّع: بناء القشرة",
+      "title_en": "Expand: Constructing a Shell",
+      "title_px": 82,
+      "byline": "الأساسيات · الوحدة الرابعة · خارطة طريق DevOps",
+      "lede": "مراجعة الخطة، ثم اثنا عشر عاملًا، ثم Kubernetes والرصد والسحابة.",
+      "stats": [
+        {
+          "value": "12",
+          "label": "عاملًا في منهجية التطبيق السحابي"
+        },
+        {
+          "value": "3",
+          "label": "ركائز للرصد: سجلات ومقاييس وتتبّعات"
+        },
+        {
+          "value": "25%",
+          "label": "للتكامل والتسليم المستمر معًا"
+        }
+      ],
+      "narration": "الوحدة الرابعة توسّع ما بنيته في الوحدة الثالثة. نراجع الأهداف، ونأخذ اثني عشر عاملًا وواجهات REST، ثم Kubernetes والرصد والسحابة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "التخطيط",
+      "kicker_en": "Planning",
+      "title": "مراجعة الأهداف",
+      "title_en": "Reviewing the goals",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "ما تحقّق وما تريد تحقيقه في هذه المرحلة",
+        "حدّد النطاق وجدولًا زمنيًّا واقعيًّا",
+        "واكتب الخطة في منصّة إدارة مشروعك"
+      ],
+      "narration": "في هذه المرحلة تراجع أهدافك ومتطلباتك: ما تحقّق وما تريد تحقيقه. حدّد النطاق وجدولًا زمنيًّا واقعيًّا، ثم اكتب الخطة في منصّة إدارة مشروعك.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "البرمجة",
+      "kicker_en": "Code",
+      "title": "العوامل الاثنا عشر",
+      "title_en": "Twelve-factor app",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "قاعدة شيفرة واحدة، وعمليات نشر كثيرة",
+        "الإعدادات في البيئة، والاعتماديات معلنة",
+        "افصل البناء عن التشغيل، وعامل السجلات كتدفّق"
+      ],
+      "narration": "منهجية التطبيق ذي العوامل الاثني عشر ظهرت عام ألفين وأحد عشر كأفضل ممارسات لتطبيقات الويب. توحّد طريقة التطوير للاستفادة من السحابة، وهي اليوم الحدّ الأدنى، لا القائمة الكاملة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "البرمجة",
+      "kicker_en": "Code",
+      "title": "الواجهات البرمجية",
+      "title_en": "APIs first",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "كل شيء واجهة برمجية، كما كان كل شيء ملفًّا",
+        "فهم الواجهات يفيدك حتى لو لم تكتب شيفرة يوميًّا",
+        "والواجهة أولًا: عرّفها ثم طوّر تنفيذها"
+      ],
+      "narration": "في Linux كل شيء ملفّ، وفي Kubernetes كل شيء واجهة برمجية. لن تكتب الشيفرة يوميًّا، لكن فهم الواجهات وعرّف الواجهة أولًا يجعل شيفرتك أفضل.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "التكامل المستمر",
+      "kicker_en": "Continuous integration",
+      "title": "أفضل ممارسات CI",
+      "title_en": "CI best practices",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "آلي بلا إجراءات يدوية",
+        "سريع: تخزين مؤقّت وتوازٍ، وتكلفة تحت السيطرة",
+        "الفرع الرئيسي قابل للنشر دائمًا"
+      ],
+      "narration": "أفضل ممارسات التكامل المستمر تبدأ بخطّ أساسي ثم يتوسّع بحسب الحاجة. اجعله آليًّا وسريعًا، وشغّله عند كل التزام، وأبقِ الفرع الرئيسي قابلًا للنشر دائمًا.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "الحاويات",
+      "kicker_en": "Containers",
+      "title": "Kubernetes",
+      "title_en": "Kubernetes overview",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "المشكلة: كيف ندير الحاويات في الإنتاج",
+        "العنقود والعقدة والحاضنة",
+        "مفتوح المصدر، بلا ارتباط بمورّد واحد"
+      ],
+      "narration": "Kubernetes وُلد ليجيب سؤالًا واحدًا: كيف ندير الحاويات في الإنتاج. صار المعيار الفعلي لتنسيق الحاويات، وأصغر وحدة فيه الحاضنة، وتضمّ حاوية أو أكثر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "الرصد",
+      "kicker_en": "Observability",
+      "title": "الرصد",
+      "title_en": "Observability",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "لا يمكنك إدارة ما لا تقيسه",
+        "ثلاث ركائز: السجلات والمقاييس والتتبّعات",
+        "ابدأ بالمقاييس والتنبيهات البسيطة"
+      ],
+      "narration": "لا يمكنك إدارة ما لا تقيسه، فمن دون رصد تسير في الظلام. ركائزه ثلاث: السجلات والمقاييس والتتبّعات، وابدأ صغيرًا ثم أضف المكوّنات.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p07"
+    },
+    {
+      "template": "section",
+      "kicker": "التسليم المستمر",
+      "kicker_en": "Continuous delivery",
+      "title": "التسليم المستمر",
+      "title_en": "Continuous delivery",
+      "title_px": 76,
+      "item_px": 24,
+      "item_pad": 10,
+      "items": [
+        "تجهيز التغييرات آليًّا للنشر",
+        "التسليم ليس النشر، وهما مرحلتان",
+        "وابدأ بحلّ التكامل المستمر نفسه"
+      ],
+      "narration": "التسليم المستمر يجهّز تغييرات الشيفرة آليًّا للنشر إلى بيئات متعددة. وانتبه: CD قد تعني التسليم أو النشر المستمر، وهما مرحلتان مختلفتان.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p08"
+    },
+    {
+      "template": "section",
+      "kicker": "البنية التحتية",
+      "kicker_en": "Infrastructure",
+      "title": "الحوسبة السحابية",
+      "title_en": "Cloud computing",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "حوسبة وتخزين عند الطلب عبر الإنترنت",
+        "عامة وخاصة وهجينة",
+        "وأنماط: IaaS و PaaS و SaaS"
+      ],
+      "narration": "الحوسبة السحابية تقدّم الحوسبة والتخزين عبر الإنترنت عند الطلب. وهي عامة وخاصة وهجينة، وبأنماط IaaS و PaaS و SaaS، ولها تطبيقات سحابية أصلية.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p09"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "من أدوات إلى نظام",
+      "title_en": "From tools to a system",
+      "title_px": 86,
+      "item_px": 34,
+      "item_pad": 14,
+      "items": [
+        "راجع نطاقك وخطتك قبل التوسّع",
+        "فكّر بواجهة أولًا، وبعوامل التطبيق الاثني عشر",
+        "واستخدم Kubernetes والرصد والسحابة بحجم الحاجة"
+      ],
+      "narration": "خلاصة الوحدة: راجع نطاقك وخطتك، واعرف العوامل الاثني عشر، وفكّر بواجهة أولًا. وأضف Kubernetes والرصد والسحابة إلى أدواتك، وابدأ صغيرًا في كل منها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p10"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحوّل: إتمام البنية",
+      "title_en": "Transform: finishing the structure",
+      "title_px": 88,
+      "byline": "الوحدة الخامسة · التحوّل - إتمام البنية",
+      "url": "/book/devops-roadmap/foundations/module-05/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "في الوحدة التالية نُتمّ البنية: البنية التحتية كشيفرة، وTerraform، وإعدادات Kubernetes، واختبارات التكامل.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-foundations-module-04-p11"
+    }
+  ]
+}

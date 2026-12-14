@@ -1,0 +1,231 @@
+{
+  "id": "devops-roadmap/general--faq",
+  "book": "devops-roadmap",
+  "title": "Frequently Asked Questions (الأسئلة الشائعة)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "General · FAQ (عام · الأسئلة الشائعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.569
+  },
+  "provenance": {
+    "page": "content/devops-roadmap/general--faq.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "عام",
+      "eyebrow_en": "General",
+      "title": "الأسئلة الشائعة",
+      "title_en": "Frequently asked questions",
+      "title_px": 86,
+      "byline": "عام · الأسئلة الشائعة · خارطة طريق DevOps",
+      "lede": "ما يُسأل قبل البدء، في صفحة واحدة.",
+      "stats": [
+        {
+          "value": "4.0",
+          "label": "رخصة مشاع إبداعي مفتوحة"
+        },
+        {
+          "value": "3",
+          "label": "مبادئ: تدرّجية وغير خطّية وعلى شكل T"
+        },
+        {
+          "value": "9",
+          "label": "أشهر، أطول جدول زمني متوقّع"
+        }
+      ],
+      "narration": "هذه أكثر الأسئلة شيوعًا حول الخارطة، ويوصى بقراءتها قبل البدء. وهي تختصر ما تحتاج معرفته قبل أول وحدة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p01"
+    },
+    {
+      "template": "section",
+      "kicker": "السؤال الأول",
+      "kicker_en": "Question one",
+      "title": "هل هي مجانية",
+      "title_en": "Is it free",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "نعم، تحت رخصة مشاع إبداعي مفتوحة",
+        "والمصادر القرائية أفضل ما يراه المؤلف",
+        "ولك أن تستخدم ما يناسبك"
+      ],
+      "narration": "نعم، الخارطة منشورة تحت ترخيص مشاع إبداعي مفتوح. والمصادر القرائية فيها أفضل ما يراه المؤلف، ولك أن تستخدم ما يناسبك.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p02"
+    },
+    {
+      "template": "section",
+      "kicker": "السؤال الثاني",
+      "kicker_en": "Question two",
+      "title": "هل هي دورة",
+      "title_en": "Is it a course",
+      "title_px": 78,
+      "item_px": 26,
+      "item_pad": 12,
+      "items": [
+        "لا، بل خارطة طريق ترشدك",
+        "بنموذج التعلّم الموجّه",
+        "ويمكن استخدامها في معسكر مع موجّه"
+      ],
+      "narration": "لا، بل خارطة طريق ترشدك على مستوى عالٍ بنموذج التعلّم الموجّه. ويمكن استخدامها في وضع دورة أو معسكر حين تُدمج مع موجّه ومصادر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p03"
+    },
+    {
+      "template": "section",
+      "kicker": "السؤال الثالث",
+      "kicker_en": "Question three",
+      "title": "هل هناك مجتمع",
+      "title_en": "Is there a community",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "نشرة بأنشطة المجتمع",
+        "إرشاد وورش ونصائح مسيرة",
+        "ومجموعة على تلغرام"
+      ],
+      "narration": "نعم، هناك مجتمع بنشرة تشمل الإرشاد والورش ونصائح المسيرة. ومجموعة على تلغرام للتواصل المباشر.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p04"
+    },
+    {
+      "template": "section",
+      "kicker": "السؤال الرابع",
+      "kicker_en": "Question four",
+      "title": "لمن هذه الخارطة",
+      "title_en": "Who it is for",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "مساري DevOps و DevSecOps أولًا",
+        "وتغطّي أساسًا لبقية مسارات XOps",
+        "وتفيد الواجهات والخوادم وضمان الجودة"
+      ],
+      "narration": "تركّز الخارطة على مساري DevOps و DevSecOps، وتغطّي أساسًا لبقية مسارات XOps. وتفيد أيضًا مهندسي الواجهات والخوادم وضمان الجودة في عملهم اليومي.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p05"
+    },
+    {
+      "template": "section",
+      "kicker": "السؤال الخامس",
+      "kicker_en": "Question five",
+      "title": "المشكلة",
+      "title_en": "The problem",
+      "title_px": 78,
+      "item_px": 28,
+      "item_pad": 12,
+      "items": [
+        "بدء مسيرة DevOps صعب فعلًا",
+        "ولا تبدأه بتعلّم الأدوات",
+        "والمشهد يتوسّع كل يوم"
+      ],
+      "narration": "المشكلة أن بدء مسيرة DevOps صعب، ولا تبدأه بتعلّم الأدوات. والمشهد يتوسّع كل يوم، والخرائط الخطّية لا تنفع في ذلك.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p06"
+    },
+    {
+      "template": "section",
+      "kicker": "السؤال الخامس",
+      "kicker_en": "Question five",
+      "title": "الحل",
+      "title_en": "The solution",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "خارطة ديناميكية بأسلوب MVP",
+        "تدرّجية وغير خطّية وعلى شكل T",
+        "فكل دورة تغطّي معظم مجالات العمل"
+      ],
+      "narration": "الحل خارطة ديناميكية بأسلوب MVP على ثلاثة مبادئ: تدرّجية وغير خطّية وعلى شكل T. فتفهم المشكلة أولًا، وتغطّي كل دورة معظم مجالات العمل.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p07"
+    },
+    {
+      "template": "section",
+      "kicker": "السؤال السادس",
+      "kicker_en": "Question six",
+      "title": "الجمهور والزمن",
+      "title_en": "Audience and timeline",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "خمس مجموعات بحسب الجهد والمخاطرة",
+        "من تجديد المعلومات إلى أول وظيفة",
+        "ومن شهر إلى تسعة أشهر"
+      ],
+      "narration": "الجمهور خمس مجموعات، من مهندس يجدّد معلوماته إلى شخص من خلفية غير تقنية. والمدة من شهر إلى تسعة أشهر بحسب المجموعة والوقت المتاح.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p08"
+    },
+    {
+      "template": "section",
+      "kicker": "السؤال السابع",
+      "kicker_en": "Question seven",
+      "title": "لماذا لا منفردًا",
+      "title_en": "Why not alone",
+      "title_px": 78,
+      "item_px": 24,
+      "item_pad": 12,
+      "items": [
+        "التعلّم الموجّه يعمل أفضل في مجموعة",
+        "مع موجّه أو مع أقران",
+        "وبدون ذلك تُفقد مهارات تواصل لازمة"
+      ],
+      "narration": "التعلّم الموجّه يعمل أفضل في مجموعة، مع موجّه أو مع أقران. وبدون ذلك تُفقد مهارات تواصل لازمة للدور، وتنتهي بنتيجة لا تناسب السوق.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p09"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The shape of it",
+      "title": "قبل أن تبدأ",
+      "title_en": "Before you start",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 16,
+      "items": [
+        "مجانية، وليست دورة، ولها مجتمع",
+        "لثلاثة مسارات وأكثر، لا لمسار واحد",
+        "وتبدأها مع موجّه أو مجموعة"
+      ],
+      "narration": "خلاصة الصفحة: الخارطة مجانية، وليست دورة، ولها مجتمع. وتخدم أكثر من مسار، والأفضل أن تبدأها مع موجّه أو مجموعة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p10"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البدء",
+      "title_en": "Getting started",
+      "title_px": 88,
+      "byline": "عام · البدء في الخارطة",
+      "url": "/book/devops-roadmap/getting-started/index/",
+      "note": "خارطة طريق DevOps الديناميكية · DevOps Hive، الترجمة العربية",
+      "narration": "بعد الأسئلة تنتقل إلى صفحة البدء. فيها قائمة تحقّق، وثلاثة أوضاع تختار بينها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-general-faq-p11"
+    }
+  ]
+}
