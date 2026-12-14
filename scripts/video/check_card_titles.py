@@ -21,6 +21,9 @@ This reads the spec's closing scene (title and title_en) and the destination
 page's own name from the generated section file, and reports three lists:
 agree, differ, destination not found. No network, no frames, report only.
 
+The Arabic half of a page title comes from qc.split_page_title, the same function the
+closing checks use, so this report cannot drift from them on what a page is called.
+
 Usage: python3 scripts/video/check_card_titles.py [--specs DIR] [--sections DIR]
 """
 import argparse
@@ -31,38 +34,14 @@ import re
 import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-ARABIC = re.compile(r"[\u0600-\u06FF]")
-def split_title(title):
-    """(latin, arabic) from a page title written "<Latin> (<Arabic>)".
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import qc  # noqa: E402
 
-    The Arabic half is the LAST parenthetical, not the first. A Latin title may carry
-    its own brackets — "Chapter 24 Dialogue: Virtual Memory (Summary) (الفصل 24: ...)",
-    "The Search Tree (B-Tree) Makes the Index Fast (شجرة البحث ...)" — and taking the
-    first "(" reads the Latin bracket as the Arabic half. 81 of the library's titles
-    carry more than one parenthetical, and none of them is malformed: the pages print
-    them correctly. An earlier version of this report split on the first bracket and
-    reported vm-dialogue's page title as broken. It was not; the report was.
-    """
-    text = (title or "").strip()
-    if not text.endswith(")"):
-        return text, ""
-    depth = 0
-    start = None
-    for i in range(len(text) - 1, -1, -1):
-        ch = text[i]
-        if ch == ")":
-            depth += 1
-        elif ch == "(":
-            depth -= 1
-            if depth == 0:
-                start = i
-                break
-    if start is None:
-        return text, ""
-    head, inside = text[:start].strip(), text[start + 1:-1].strip()
-    if not ARABIC.search(inside):
-        return text, ""
-    return head, inside
+# One rule for the whole library: the Arabic half is the first top-level group containing
+# Arabic, in round or square brackets. This report used to carry its own copy of the older
+# "last parenthetical" rule, which read a bracket nested inside the Arabic half as if it
+# were the whole of it.
+split_title = qc.split_page_title
 
 
 def plain(text):

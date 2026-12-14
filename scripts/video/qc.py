@@ -609,6 +609,8 @@ def gate_closing_part(spec, page_titles=None):
 
 
 _TITLE_PARENS = re.compile(r"^(.*?)\s*\(([^()]*)\)\s*$")
+_GROUP_OPEN = {"(": ")", "[": "]"}
+_GROUP_CLOSE = {")", "]"}
 _LATIN_CHAPTER_HEAD = re.compile(r"^Chapter\s+\d+\s*[:.]?\s*", re.IGNORECASE)
 _ARABIC_CHAPTER_HEAD = re.compile("^\\u0627\\u0644\\u0641\\u0635\\u0644\\s+\\d+\\s*[:.]?\\s*")
 _LEADING_SECTION_NUMBER = re.compile(r"^\d+(?:\.\d+)*\s*")
@@ -621,17 +623,48 @@ def _has_arabic(text):
 def split_page_title(title):
     """(Latin, Arabic) from a page title written "<Latin> (<Arabic>)".
 
-    A page whose parenthetical is Latin has no Arabic title of its own, and a page
-    with no parenthetical is Latin-only. The Arabic half of an ostep title carries
-    the printed chapter number as a prefix; the Latin half likewise.
+    The Arabic half is the first parenthetical group that actually contains Arabic, read
+    left to right at the top level. Neither "the first bracket" nor "the last bracket" is
+    right on its own, because both shapes occur in this library:
+
+      "Chapter 24 Dialogue: Virtual Memory (Summary) (الفصل 24: ...)"   the Latin bracket
+      comes first and the Arabic half is the second group;
+
+      "Scanning (فيديو الفصل · الفحص (التحليل المعجمي))"                the Arabic half is the
+      first group and carries a bracket of its own inside it.
+
+    Reading the first bracket regardless reads a Latin bracket as the Arabic half; reading
+    the last one reads a bracket nested inside the Arabic half as if it were the whole of
+    it. Either way every comparison against the Arabic half is meaningless, which is how a
+    report once called a healthy page title malformed.
+
+    Round brackets and square brackets both delimit a group, because part of the library
+    writes the Arabic half in square brackets ("Exclusive or [الأو الحصري (XOR)]") and one
+    title carries a square-bracket group on the Latin side before an Arabic one
+    ("Asymmetric [Public-Key] Cryptosystems (أنظمة ... [المفتاح العام])"). A bracket inside
+    a group belongs to that group, so the scanner matches delimiters as a stack instead of
+    counting round brackets alone.
+
+    A page whose parentheticals are all Latin has no Arabic title of its own, and a page
+    with no parenthetical is Latin-only. The Arabic half of an ostep title carries the
+    printed chapter number as a prefix; the Latin half likewise.
     """
-    m = _TITLE_PARENS.match(title or "")
-    if not m:
-        return (title or "").strip(), ""
-    head, inside = m.group(1).strip(), m.group(2).strip()
-    if not _has_arabic(inside):
-        return (title or "").strip(), ""
-    return head, inside
+    text = (title or "").strip()
+    stack = []
+    start = None
+    for i, ch in enumerate(text):
+        if ch in _GROUP_OPEN:
+            if not stack:
+                start = i
+            stack.append(_GROUP_OPEN[ch])
+        elif ch in _GROUP_CLOSE and stack:
+            stack.pop()
+            if not stack and start is not None:
+                inside = text[start + 1:i].strip()
+                if _has_arabic(inside):
+                    return text[:start].strip(), inside
+                start = None
+    return text, ""
 
 
 def _plain(text, arabic=False):
