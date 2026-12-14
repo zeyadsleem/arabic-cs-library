@@ -126,5 +126,46 @@ class HeadChapterInvention(unittest.TestCase):
                                                "partly-numbered"), [])
 
 
+class CardOrdinalAgainstItsPage(unittest.TestCase):
+    """The card is judged against its own referent: head and eyebrow the clip's page,
+    the closing byline and title the destination."""
+
+    structure = {"chapters": [{"key": "a"}, {"key": "b"}, {"key": "c"}, {"key": "d"}]}
+
+    def test_a_head_matching_the_clips_own_page_is_clean(self):
+        spec = {"book": "x", "head_right": "Chapter three", "scenes": [
+            {"id": "s1", "template": "closing", "byline": "الفصل الرابع", "url": "/book/x/d/index/"}]}
+        self.assertEqual(qc.card_ordinal_notes(spec, self.structure, ("x", "c", "index")), [])
+
+    def test_a_head_disagreeing_with_the_clips_page_is_a_finding(self):
+        spec = {"book": "x", "head_right": "Chapter one", "scenes": []}
+        notes = qc.card_ordinal_notes(spec, self.structure, ("x", "c", "index"))
+        self.assertEqual(len(notes), 1)
+        self.assertIn("head", notes[0])
+
+    def test_a_closing_byline_naming_the_destination_position_is_clean(self):
+        spec = {"book": "x", "scenes": [
+            {"id": "s1", "template": "closing", "byline": "الفصل الرابع", "url": "/book/x/d/index/"}]}
+        self.assertEqual(qc.card_ordinal_notes(spec, self.structure, ("x", "c", "index")), [])
+
+    def test_a_closing_byline_disagreeing_with_the_destination_is_a_finding(self):
+        spec = {"book": "x", "scenes": [
+            {"id": "s1", "template": "closing", "byline": "الفصل الثاني", "url": "/book/x/d/index/"}]}
+        notes = qc.card_ordinal_notes(spec, self.structure, ("x", "c", "index"))
+        self.assertEqual(len(notes), 1)
+        self.assertIn("destination", notes[0])
+
+    def test_the_page_title_wins_over_the_structure_position(self):
+        class Titles:
+            def get(self, key):
+                return "Chapter 9 Something" if key else None
+        spec = {"book": "x", "head_right": "Chapter nine", "scenes": []}
+        self.assertEqual(qc.card_ordinal_notes(spec, self.structure, ("x", "c", "index"), Titles()), [])
+
+    def test_an_unresolved_referent_is_skipped_not_guessed(self):
+        spec = {"book": "x", "head_right": "Chapter one", "scenes": []}
+        self.assertEqual(qc.card_ordinal_notes(spec, self.structure, None), [])
+
+
 if __name__ == "__main__":
     unittest.main()

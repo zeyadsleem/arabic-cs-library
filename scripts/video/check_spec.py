@@ -99,6 +99,37 @@ class PageTitles(dict):
         return title
 
 
+_STRUCTURES = {}
+
+
+def _structure(book):
+    """content/<book>-structure.json, cached. {} when the book has no contents file."""
+    if book not in _STRUCTURES:
+        try:
+            with open(os.path.join("content", "%s-structure.json" % book), encoding="utf-8") as fh:
+                _STRUCTURES[book] = json.load(fh)
+        except (OSError, ValueError):
+            _STRUCTURES[book] = {}
+    return _STRUCTURES[book]
+
+
+def _own_page_key(path, spec, structure):
+    """The page the clip itself sits on: (book, chapter, slug), or None.
+
+    The spec's file name carries it: <chapter>--<slug>.json for a section video and
+    <chapter>.json for a chapter index. A name whose first token is not a chapter key
+    resolves to None, and the head comparison is skipped rather than guessed at.
+    """
+    name = os.path.basename(path)[:-5]
+    parts = name.split("--")
+    chapter = parts[0]
+    slug = parts[1] if len(parts) > 1 else "index"
+    keys = [c.get("key") for c in (structure or {}).get("chapters") or []]
+    if chapter not in keys:
+        return None
+    return (spec.get("book"), chapter, slug)
+
+
 def _load_numbering(path):
     """book_slug -> state, from the per-book table. Comment lines are not rows."""
     import csv as _csv
@@ -310,6 +341,9 @@ def main(argv=None):
         for note in qc.head_notes(spec):
             lead_notes.append(f"{os.path.basename(path)}: {note}")
         for note in qc.head_chapter_notes(spec, numbering.get(spec.get("book") or "")):
+            lead_notes.append(f"{os.path.basename(path)}: {note}")
+        own = _own_page_key(path, spec, _structure(spec.get("book") or ""))
+        for note in qc.card_ordinal_notes(spec, _structure(spec.get("book") or ""), own, titles):
             lead_notes.append(f"{os.path.basename(path)}: {note}")
 
     floor, floor_specs = _coverage_floor()
