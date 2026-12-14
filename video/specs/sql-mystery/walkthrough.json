@@ -13,7 +13,10 @@
   1920,
   1080
  ],
- "poster": {"scene": 0, "at": 5.428},
+ "poster": {
+  "scene": 0,
+  "at": 5.428
+ },
  "scenes": [
   {
    "template": "title",
@@ -198,7 +201,7 @@
    "title_en": "New to SQL?",
    "byline": "",
    "url": "/book/sql-mystery/index/index/",
-   "note": "لغز جريمة SQL — Northwestern University Knight Lab (CC BY-SA 4.0) · الترجمة العربية",
+   "note": "لغز جريمة SQL — Northwestern University Knight Lab (CC BY-SA 4.0) · الترجمة العربية · github.com/NUKnightLab/sql-mysteries/blob/master/LICENSE",
    "title_px": 104,
    "reveal_at": "auto",
    "duration": 20,
