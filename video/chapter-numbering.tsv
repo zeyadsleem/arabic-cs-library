@@ -31,7 +31,7 @@ better-auth	better-auth	unknown			not-numbered	no numbering found in keys, title
 crafting-interpreters	crafting-interpreters	unknown			unknown	1 spec head(s) print a chapter number (3)
 crypto-101	crypto-101	unknown			not-numbered	no numbering found in keys, titles, pages or heads
 cryptopals	cryptopals	unknown			numbered	page titles carry numbers
-database-foundations	database-foundations	unknown			unknown	13 spec head(s) print a chapter number (24,19,18,17,4)
+database-foundations	database-foundations	not-numbered	three sources that agree and none of them a page title: its units are named modules (model-conceptueel, sql-intro, sql-dbdesign); its module page titles carry no numbers; and our own library.json calls them 24 وحدات, units, not chapters.	that book's builder, relayed by main 14 Dec 04:24	not-numbered	KNOWN DEFECT, EXPECTED FINDINGS: 13 of its spec heads print chapter numbers (24, 19, 18, 17, 4 ...) which are our build order and nothing else. The builder is fixing them in the same render as those videos closing cards, heads to read the module name alone. Findings on those 13 are expected and are not new.
 db-design	db-design	unknown			numbered	14 chapter key(s) numbered, e.g. chapter-1; 1 spec head(s) print a chapter number (1)
 db-performance-at-scale	db-performance-at-scale	unknown			numbered	11 chapter key(s) numbered, e.g. ch01; 1 spec head(s) print a chapter number (1)
 devops-roadmap	devops-roadmap	unknown			numbered	page titles carry numbers
@@ -51,7 +51,7 @@ hpbn	hpbn	unknown			numbered	page titles carry numbers; 1 spec head(s) print a c
 introtcs	introtcs	unknown			numbered	26 chapter key(s) numbered, e.g. lec_00_0_preface; page titles carry numbers
 kinney	kinney	unknown			numbered	page titles carry numbers
 learn-ocaml	learn-ocaml	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-mathematics-for-cs	mathematics-for-cs	unknown			numbered	22 chapter key(s) numbered, e.g. ch01-what-is-a-proof; page titles carry numbers; 145 spec head(s) print a chapter number (1,1,1,1,1)
+mathematics-for-cs	mathematics-for-cs	numbered	the book itself: page titles carry the numbers, chapter keys run ch01 to ch22, and the book's own translation notes state 22 chapters.	that book's builder, relayed by main 14 Dec 04:24	numbered	confirmed from the book itself, not from our contents file
 mckinsey-ar	mckinsey-ar	unknown			not-numbered	no numbering found in keys, titles, pages or heads
 missing-semester	missing-semester	unknown			not-numbered	no numbering found in keys, titles, pages or heads
 mit-6100l	mit-6100l	unknown			numbered	26 chapter key(s) numbered, e.g. lecture-01; page titles carry numbers
