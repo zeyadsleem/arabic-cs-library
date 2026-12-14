@@ -1,0 +1,134 @@
+{
+  "id": "ostep/lab-projects-systems--index",
+  "book": "ostep",
+  "title": "المعمل: مشاريع الأنظمة",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Laboratory: systems projects (المعمل: مشاريع الأنظمة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.59
+  },
+  "provenance": {
+    "page": "content/ostep/lab-projects-systems--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/lab-projects-systems--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--lab-projects-systems--index.mp4, 2096615 bytes, 79.433 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Three register on this clip: the second section card at 1.5 s, the third at 6.0 s, and the takeaway at 2.4 s, each where its list arrives under a title already set. The title and closing cards stay auto.",
+    "observed_card_text": "The delivered cards print the kicker with its English line first and the Arabic gloss in parentheses after it, and the English title line at the left margin of the right-aligned column, which is this book's theme. The title card sets three figures in a left-hand column: the range 6-7 labelled مشاريع في فصل, printed with the six at the left of the hyphen; the spec records it in that order because that is what the card prints, and a later reader should not reorder it to 7-6 on the assumption that a range must run the other way, C labelled لغة المشاريع كلها, and أرواح labelled في المشاريع الأخيرة. The takeaway card prints ثلاث قواعد and closes with a grey line pointing at the next page. The closing card prints the Latin title xv6 projects above a mixed-script h1, مشاريع xv6, repeats مشاريع xv6 as its byline, and points at /book/ostep/lab-projects-xv6/index/, which is the next page in the book and no jump.",
+    "open_cards": "All five cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 1.28, p02 1.67, p03 1.82, p04 1.59, p05 1.25. The residual is the same structural one the rest of this book carries, a warmer ground than the current theme renders, fixed on every card. Recorded here as generation, not tuned away."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المعمل",
+      "eyebrow_en": "Lab G",
+      "title": "المعمل: مشاريع الأنظمة",
+      "title_en": "Laboratory: systems projects",
+      "title_px": 88,
+      "byline": "ستة أو سبعة مشاريع في فصل دراسي",
+      "lede": "صفحة تعرض المشاريع التي تُبنى بها المادة: صدقة، ومكتبة تخصيص، وخادم ويب متزامن، ومدقّق نظام ملفات.",
+      "stats": [
+        {
+          "value": "6-7",
+          "label": "مشاريع في فصل"
+        },
+        {
+          "value": "C",
+          "label": "لغة المشاريع كلها"
+        },
+        {
+          "value": "أرواح",
+          "label": "في المشاريع الأخيرة"
+        }
+      ],
+      "id": "ostep-lab-projects-systems-p01",
+      "narration": "هذا الدرس عن مشاريع الأنظمة التي تُنجز بها المادة: ما يُبنى، وبأي ترتيب، وبأي قواعد.",
+      "reveal_at": "auto",
+      "duration": 11.3
+    },
+    {
+      "template": "section",
+      "kicker": "الأستاذ يعدّ المشاريع",
+      "kicker_en": "What the page is for",
+      "title": "ما هذه الصفحة؟",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أفكار مشاريع أنظمة لا شرح نظريًا",
+        "تُنجز نحو ستة أو سبعة في فصل",
+        "الأولى فردية والأخيرة في أرواح",
+        "والأوصاف وإطار الاختبار في مستودع الكتاب"
+      ],
+      "title_en": "What this page is",
+      "id": "ostep-lab-projects-systems-p02",
+      "narration": "هذه الصفحة لا تشرح نظرية، بل تعرض أفكار مشاريع أنظمة تُنجز بها المادة: نحو ستة أو سبعة في فصل دراسي، الأولى فردية والأخيرة في أزواج، وأوصافها وإطار اختبارها في مستودع الكتاب.",
+      "reveal_at": 1.5,
+      "duration": 19.1
+    },
+    {
+      "template": "section",
+      "kicker": "الطالب يسأل: ماذا أبني؟",
+      "kicker_en": "What you build",
+      "title": "من الصدفة إلى نظام الملفات",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "صدقة UNIX: أنابيب وإعادة توجيه",
+        "مكتبة تخصيص ذاكرة بديلة لـ malloc",
+        "خادم ويب متزامن بمجموعة خيوط",
+        "ومدقّق نظام ملفات يفحص صورة قرص"
+      ],
+      "title_en": "From a shell to a file system",
+      "id": "ostep-lab-projects-systems-p03",
+      "narration": "يبدأ الطالب بصدفة UNIX يبني فيها الأنابيب وإعادة التوجيه، ثم مكتبة تخصيص ذاكرة بديلة لـ malloc، ثم خادم ويب متزامن بمجموعة خيوط، ثم مدقق نظام ملفات يفحص صورة قرص ويصلح ما يجد.",
+      "reveal_at": 6.0,
+      "duration": 19.9
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "المشروع يعلّم ما لا تعلّمه القراءة",
+        "والترتيب مقصود: من البسيط إلى المركّب",
+        "والاختبار الآلي جزء من العمل"
+      ],
+      "note": "التالي: مشاريع النواة، لمن يريد أعمق.",
+      "id": "ostep-lab-projects-systems-p04",
+      "narration": "ثلاث قواعد تبقى: المشروع يُعلّم ما لا تُعلّمه القراءة، والترتيب مقصود من البسيط إلى المركّب، والاختبار الآلي جزء من العمل لا إضافة عليه.",
+      "reveal_at": 2.4,
+      "duration": 16.3
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مشاريع xv6",
+      "title_en": "xv6 projects",
+      "title_px": 96,
+      "byline": "مشاريع xv6",
+      "url": "/book/ostep/lab-projects-xv6/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-lab-projects-systems-p05",
+      "narration": "بهذا تُعرف مشاريع الأنظمة. ويأتي بعدها النوع الثاني: مشاريع داخل نواة حقيقية، نواة xv6.",
+      "reveal_at": "auto",
+      "duration": 12.833
+    }
+  ]
+}
