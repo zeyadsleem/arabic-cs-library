@@ -158,7 +158,7 @@
    "title_px": 104,
    "byline": "Effective Go · The Go Authors",
    "url": "https://go.dev/doc/effective_go",
-   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية",
+   "note": "Go الفعّالة — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
    "id": "effective-go-formatting-p08",
    "reveal_at": "auto",
    "narration": "بهذا ينتهي الفصل الثاني: التنسيق لم يبقَ مسألة ذوق، بل أداة واحدة تعمل على كل حزمة. وفي الفصل التالي ننتقل من الشكل إلى الكلام: التعليقات، وما يجعل التعليق توثيقًا نافعًا لا تكرارًا للشيفرة."
