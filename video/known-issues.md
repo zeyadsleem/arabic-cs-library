@@ -523,6 +523,17 @@ label itself came from the page, so that a label taken from a card was evidence 
 test cannot be applied, since every label is written by us and where it came from settles
 nothing, and it was the premise the four wrong corrections rested on.
 
+## A teaser headline is allowed, a byline that names only an ordinal is not
+
+A title card may carry a teaser headline instead of the page's name, and that is deliberate: the
+headline makes the argument the clip will make, and the byline underneath it does the naming. The
+allowance covers the headline only. A byline that names only an ordinal - "Steve Kinney · الدورة
+الثامنة في هذا الكتاب" - names nothing a reader can use, because someone who lands on the video
+cannot tell what it is about, and the ordinal is the one part of the line that is not the video's
+subject. The byline names the page's own label; the headline is free. Read the teaser allowance as
+permission to move the subject, never as permission to drop it. (main, 14 Dec 13:37, after the
+kinney rows python-ai, react-performance and react-typescript showed the shape)
+
 ## A dialogue chapter's cards put the speaker in the kicker, and ostep 46 is the case
 
 A chapter written as a dialogue carries the speaker in each content card's kicker, with the
