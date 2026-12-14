@@ -1333,12 +1333,12 @@
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-good-proofs/": {
       "label": "الفصل الأول · الجزء العاشر · البرهان الجيّد في الممارسة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-good-proofs.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-good-proofs-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-good-proofs-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-good-proofs.ar.vtt",
-      "duration": "1:20",
-      "bytes": 1973371,
-      "sha256": "3f9f5d022f9aad68f67e5c21dc2fd220047524d6f20762b93b408bd8cff3f2ff",
+      "duration": "1:19",
+      "bytes": 2067988,
+      "sha256": "8a758c99706975f2d7f58a3172808ce5a09b547a7658c321a9a7ea4c10795df9",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-our-axioms/": {
@@ -1363,22 +1363,22 @@
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-cases/": {
       "label": "الفصل الأول · الجزء الثامن · البرهان بالحالات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proof-by-cases.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proof-by-cases-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases.ar.vtt",
-      "duration": "1:31",
-      "bytes": 2388277,
-      "sha256": "14fd5ddc0c5242b05e8bad7a090e4eb30cfe09821ffbc19b0b64b41a0333f143",
+      "duration": "1:30",
+      "bytes": 2510569,
+      "sha256": "7e0e17883c65c0b352b5dfd55ca5bcf4dc2d3827d8f1e4fab21bb5578a81f1f8",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-contradiction/": {
       "label": "الفصل الأول · الجزء التاسع · البرهان بالتناقض",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proof-by-contradiction.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proof-by-contradiction-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-contradiction.ar.vtt",
-      "duration": "1:17",
-      "bytes": 2033996,
-      "sha256": "b1b52b4a1397779519c54fd7509e9182bf443c9253deae7afb977d699df3c270",
+      "duration": "1:16",
+      "bytes": 2086030,
+      "sha256": "0047753d87de9747c30afb844cdf4ff2e0886b770590d25dadd44e5360db15d0",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-propositions/": {
@@ -1393,12 +1393,12 @@
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-iff/": {
       "label": "الفصل الأول · الجزء السابع · إذا وفقط إذا",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proving-iff.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-proving-iff-v3.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-iff-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-iff.ar.vtt",
       "duration": "1:31",
-      "bytes": 2252275,
-      "sha256": "7c2a1e701b96bc56d4e0af985231662a87f371b7a7b60f0b4ed52414fae3d50b",
+      "bytes": 2338329,
+      "sha256": "f5ffafffbb53c32596ea2bb4de9f53566401f67f05054a6af32e3d0a8940e570",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-implication/": {
@@ -1413,12 +1413,12 @@
     },
     "/book/mathematics-for-cs/ch02-well-ordering/index/": {
       "label": "الفصل الثاني · الجزء الأول · مبدأ الترتيب الجيّد",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch02-well-ordering--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch02-well-ordering--index-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch02-well-ordering--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch02-well-ordering--index.ar.vtt",
       "duration": "1:04",
-      "bytes": 1642677,
-      "sha256": "33f681ce756e875f2e4cbe131ad0008b73b20b6dec22969707b2ee268fc1c14d",
+      "bytes": 1755908,
+      "sha256": "9e54d225b1946281d89ecc8cd05277294b5ee20dab5c656522ab41edb87e37d8",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/": {
@@ -1433,12 +1433,12 @@
     },
     "/book/mathematics-for-cs/ch03-logical-formulas/index/": {
       "label": "الفصل الثالث · الجزء الأول · الصيغ المنطقية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch03-logical-formulas--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch03-logical-formulas--index-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch03-logical-formulas--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch03-logical-formulas--index.ar.vtt",
-      "duration": "0:55",
-      "bytes": 1504203,
-      "sha256": "863fdb2dc414f2f37934759aca2b9f67c7e1081132d558d1fcd1afc921733b3a",
+      "duration": "0:56",
+      "bytes": 1581697,
+      "sha256": "8b80db2c8f75695c1548d72daee746747f37f9f161986b92ecdd0d5543081918",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions/": {
@@ -1453,12 +1453,12 @@
     },
     "/book/mathematics-for-cs/ch04-math-data-types/index/": {
       "label": "الفصل الرابع · الجزء الأول · أنواع البيانات الرياضية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch04-math-data-types--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch04-math-data-types--index-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch04-math-data-types--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch04-math-data-types--index.ar.vtt",
       "duration": "1:05",
-      "bytes": 1657916,
-      "sha256": "c6145babf0f66b7d1d753c40b74fb1e107f2a7b1afcb239cad7965fdf293f025",
+      "bytes": 1750236,
+      "sha256": "26e036fe297e04ffa3fd8dcfc775d27cd11ab90584eff4588fbc29f553d3142b",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch04-math-data-types/sec-sets/": {
@@ -1503,31 +1503,31 @@
     },
     "/book/mathematics-for-cs/ch06-state-machines/sec-partial-correctness-and-termination/": {
       "label": "الفصل السادس · الجزء الثاني · الصحة والانتهاء",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch06-state-machines--sec-partial-correctness-and-termination.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch06-state-machines--sec-partial-correctness-and-termination-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch06-state-machines--sec-partial-correctness-and-termination-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch06-state-machines--sec-partial-correctness-and-termination.ar.vtt",
       "duration": "3:43",
-      "bytes": 5984602,
-      "sha256": "12bb35434ce95c9ab35bacc955210d7c37fc4314421adaaeb3384865832682b1",
+      "bytes": 6070804,
+      "sha256": "7cf99cb6a3d1e10584f396396b459d57d29a7bd173320b159beb9e7f56e28298",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch06-state-machines/sec-the-stable-marriage-problem/": {
       "label": "الفصل السادس · الجزء الثالث · الزواج المستقرّ",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch06-state-machines--sec-the-stable-marriage-problem.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch06-state-machines--sec-the-stable-marriage-problem-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch06-state-machines--sec-the-stable-marriage-problem-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch06-state-machines--sec-the-stable-marriage-problem.ar.vtt",
       "duration": "3:45",
-      "bytes": 6255286,
-      "sha256": "fa34c68315aa2b7df13fb7007114493d53abe213f051e65f9e335df016982b4c",
+      "bytes": 6363544,
+      "sha256": "bb0b225de81887056535d37d96a7728faabd6acf158ecbe37fcfa9e4986cbcd4",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch15-cardinality-rules/sec-sequences-with-repetitions/": {
       "label": "الفصل الخامس عشر · الجزء الثاني · المتتاليات مع التكرار",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--sec-sequences-with-repetitions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--sec-sequences-with-repetitions-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch15-cardinality-rules--sec-sequences-with-repetitions-poster.jpg",
-      "duration": "2:07",
-      "bytes": 3310027,
-      "sha256": "491192f8e9034a30c904362112a83a9ab680f97f97b33cb64bd214e576e87b1b",
+      "duration": "2:08",
+      "bytes": 3426064,
+      "sha256": "e309efeeff7a5ce19a1455f7426a82ad4e1e41e08edce4665e4a0d8dbe9fd677",
       "added": "2026-12-14"
     },
     "/book/mckinsey-ar/agents-robots-us/index/": {
@@ -3528,32 +3528,32 @@
     },
     "/book/mathematics-for-cs/ch03-logical-formulas/sec-algebra-of-propositions/": {
       "label": "الفيديو الثالث · جبر المقولات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-algebra-of-propositions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-algebra-of-propositions-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-algebra-of-propositions-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-algebra-of-propositions.ar.vtt",
       "duration": "1:24",
-      "bytes": 2081268,
-      "sha256": "9756cfd226e30bc3bc71b01de3ed9990e99732f8550c9415b6a3be4fab4f216a",
+      "bytes": 2078061,
+      "sha256": "57b28d8b95c5c1a360669054a350a98890639c99f68872df76517f74f142e325",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch03-logical-formulas/sec-sat-problem/": {
       "label": "الفيديو الثالث · مسألة SAT",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-sat-problem.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-sat-problem-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-sat-problem-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-sat-problem.ar.vtt",
       "duration": "1:19",
-      "bytes": 1983625,
-      "sha256": "9668e70660a0ba73b280eebfa905a9351313003d6f0b8148200bcff61f9ec140",
+      "bytes": 2062512,
+      "sha256": "68471ef40ba94337f91555adfdd7800d6fa2eb68c885b63415b67b65dd6cccf5",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch03-logical-formulas/sec-predicate-formulas/": {
       "label": "الفيديو الثالث · الصيغ المحمولية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-predicate-formulas.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-predicate-formulas-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-predicate-formulas-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-predicate-formulas.ar.vtt",
-      "duration": "1:15",
-      "bytes": 1865469,
-      "sha256": "c3ea1d4a3c16b016c59822c4bbfd13c68c546bb27e43920f87c52188d5d7d9a4",
+      "duration": "1:14",
+      "bytes": 1945865,
+      "sha256": "f328505082fedf55a9afd8042c4967f3116dc48b5dbb85e805371e280a0d4076",
       "added": "2026-12-14"
     },
     "/book/ostep/dialogue-labs/index/": {
@@ -3648,12 +3648,12 @@
     },
     "/book/mathematics-for-cs/ch04-math-data-types/sec-sequences/": {
       "label": "الفيديو الرابع · المتتاليات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-sequences.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-sequences-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch04-math-data-types--sec-sequences-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch04-math-data-types--sec-sequences.ar.vtt",
       "duration": "1:19",
-      "bytes": 2022834,
-      "sha256": "8e54c4425d8f7668ef11fa9d8249ed660f00533648ab4404d060e05684d7dd14",
+      "bytes": 2052384,
+      "sha256": "5fe9cb3bf0f3a09e5bb4cbf90115172f729e69f7a5025f5ca43a383892e89d88",
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/netlify/": {
@@ -3728,22 +3728,22 @@
     },
     "/book/mathematics-for-cs/ch04-math-data-types/sec-functions/": {
       "label": "الفيديو الرابع · الدوال",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-functions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-functions-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch04-math-data-types--sec-functions-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch04-math-data-types--sec-functions.ar.vtt",
-      "duration": "1:11",
-      "bytes": 1774015,
-      "sha256": "54374c893c0e15be27eb17cacef253482a355dcc2998f5b0aa58b708decc1321",
+      "duration": "1:10",
+      "bytes": 1844666,
+      "sha256": "c8906037b39bbd7136df75db0ebb93391ccc690ae1d3de39bc159a8b1d630ef4",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch04-math-data-types/sec-finite-cardinality/": {
       "label": "الفيديو الرابع · العددية المنتهية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-finite-cardinality.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-finite-cardinality-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch04-math-data-types--sec-finite-cardinality-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch04-math-data-types--sec-finite-cardinality.ar.vtt",
       "duration": "1:24",
-      "bytes": 2148471,
-      "sha256": "ca9dc6d5d5bb15edf7d67d643f823b291e580b805973e0e2eebd9830bc3a07f3",
+      "bytes": 2185536,
+      "sha256": "680107f55c748d1ddfd25ddf6802758e3bb0010ec6ae47794c4d3824741183c7",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-some-standard-recursive-functions/": {
@@ -3828,12 +3828,12 @@
     },
     "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordered-sets/": {
       "label": "الفيديو الثاني · المجموعات المرتّبة جيّدًا",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch02-well-ordering--sec-well-ordered-sets.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch02-well-ordering--sec-well-ordered-sets-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch02-well-ordering--sec-well-ordered-sets-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch02-well-ordering--sec-well-ordered-sets.ar.vtt",
-      "duration": "1:10",
-      "bytes": 1870208,
-      "sha256": "8f4e2d6c7f1ec64e59df3d2d45fd3201b7f6a300cee86d900ec510459545261d",
+      "duration": "1:09",
+      "bytes": 1913775,
+      "sha256": "04e6cb54c0cd0b487b5d56a898e857a54cb84abaa14c12fb49080dcb3fa70b6a",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/validation/kinds/": {
@@ -3868,22 +3868,22 @@
     },
     "/book/mathematics-for-cs/ch02-well-ordering/sec-factoring-into-primes/": {
       "label": "الفيديو الثاني · التحليل إلى عوامل أوّلية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch02-well-ordering--sec-factoring-into-primes.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch02-well-ordering--sec-factoring-into-primes-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch02-well-ordering--sec-factoring-into-primes-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch02-well-ordering--sec-factoring-into-primes.ar.vtt",
       "duration": "1:08",
-      "bytes": 1895293,
-      "sha256": "bf7a3618116c0c42250497ec886cd5d746ab295ef01ce901be73385c64b4a959",
+      "bytes": 1975876,
+      "sha256": "01970e88b37f857e3b349591662aa296a49a9bddabd3dc4496e6a2653b69ca13",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch05-induction/sec-the-stacking-game/": {
       "label": "الفصل الخامس · الجزء الثاني · لعبة الأكوام",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-the-stacking-game.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-the-stacking-game-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch05-induction--sec-the-stacking-game-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch05-induction--sec-the-stacking-game.ar.vtt",
-      "duration": "1:20",
-      "bytes": 1931787,
-      "sha256": "01bdfb4a7a6d7f2fdda9dafe278d986f9e157dca7549727f0daf8e3c1d558580",
+      "duration": "1:19",
+      "bytes": 2002914,
+      "sha256": "8384fbd8a27ef48447032c7107c28014b3331e4f500e83443af988d677aa98c9",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-game-strategies/": {
@@ -4088,12 +4088,12 @@
     },
     "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositional-logic-in-programs/": {
       "label": "الفيديو الثالث · منطق المقولات في برامج الحاسوب",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-propositional-logic-in-programs.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch03-logical-formulas--sec-propositional-logic-in-programs-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositional-logic-in-programs-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositional-logic-in-programs.ar.vtt",
-      "duration": "1:33",
-      "bytes": 2309493,
-      "sha256": "6d1ac227aa361cd4ac2f878fc08d44bd8f474dd837eb8163897329b78837a24c",
+      "duration": "1:32",
+      "bytes": 2411817,
+      "sha256": "62151bb030aea964d0515865c1988d151523343667799f0349b8acdf5f239fd9",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch06-state-machines/sec-there-is-a-marriage-day/": {
@@ -4138,22 +4138,22 @@
     },
     "/book/mathematics-for-cs/ch12-simple-graphs/sec-coloring/": {
       "label": "الفصل الثاني عشر · الجزء الثاني · التلوين",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--sec-coloring.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--sec-coloring-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch12-simple-graphs--sec-coloring-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch12-simple-graphs--sec-coloring.ar.vtt",
-      "duration": "2:50",
-      "bytes": 4538193,
-      "sha256": "56936d456b00fb2478081874999efeb5b25f75f21fc900ebae6348d223681ab2",
+      "duration": "2:51",
+      "bytes": 4644467,
+      "sha256": "1477775e05b9d9ae7b2ea251afbee04d61ff9b2ace9d4074b134f1a377b0e3e9",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch12-simple-graphs/sec-forests-and-trees/": {
       "label": "الفصل الثاني عشر · الجزء الثالث · الغابات والأشجار",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--sec-forests-and-trees.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--sec-forests-and-trees-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch12-simple-graphs--sec-forests-and-trees-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch12-simple-graphs--sec-forests-and-trees.ar.vtt",
       "duration": "2:36",
-      "bytes": 4167931,
-      "sha256": "feb2f78d56f18f1729f067e7628161eaf2d48f6799fe70b8af964edebe3eb013",
+      "bytes": 4261314,
+      "sha256": "8e420dc77a6a26329379abb3a63e52eef786d7d4d88fc1a02acc9db5a33a47ac",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch15-cardinality-rules/index/": {
@@ -4168,12 +4168,12 @@
     },
     "/book/mathematics-for-cs/ch15-cardinality-rules/sec-combinatorial-proofs/": {
       "label": "الفصل الخامس عشر · الجزء الثاني · البراهين التوافقية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--sec-combinatorial-proofs.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--sec-combinatorial-proofs-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch15-cardinality-rules--sec-combinatorial-proofs-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch15-cardinality-rules--sec-combinatorial-proofs.ar.vtt",
       "duration": "2:43",
-      "bytes": 4371551,
-      "sha256": "a9593676e92e72c84c2be2ebb00237fa3638ef42c538008cbe74b2f5d9535662",
+      "bytes": 4444800,
+      "sha256": "223f32b06dc55abc35230df21536bbf93c84e12327876eb1b2fd65b3a7c649e9",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch06-state-machines/sec-termination-with-well-ordered-sets/": {
@@ -4188,12 +4188,12 @@
     },
     "/book/mathematics-for-cs/ch06-state-machines/sec-states-and-transitions/": {
       "label": "الفصل السادس · الجزء الأول · الحالات والانتقالات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch06-state-machines--sec-states-and-transitions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch06-state-machines--sec-states-and-transitions-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch06-state-machines--sec-states-and-transitions-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch06-state-machines--sec-states-and-transitions.ar.vtt",
-      "duration": "1:38",
-      "bytes": 2323902,
-      "sha256": "281236b5dc84ee7940c49853792eb0f7c3d915d6297a96778e5e21ca5822e52d",
+      "duration": "1:37",
+      "bytes": 2429911,
+      "sha256": "f47b9f934f3ffe9436bfdfd32e28becd4bcb2fb08b45d0ac0d4b327f671fde45",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-binary-branching/": {
