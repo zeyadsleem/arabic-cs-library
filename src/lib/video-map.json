@@ -808,9 +808,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/hono--guides--index.mp4",
       "poster": "/media/hono/guides--index-poster.jpg",
       "captions": "/media/hono/guides--index.ar.vtt",
-      "duration": "2:35",
-      "bytes": 4231967,
-      "sha256": "561a044a212b01e737892fb9d2982a9bf6f43a79075e381d7ff14f779ccf0474",
+      "duration": "2:34",
+      "bytes": 4241932,
+      "sha256": "5cec76b89a204c5124662fe4e4831838b3c2017fecac77d9bae6febb0e00431a",
       "added": "2026-12-12"
     },
     "/book/hono/helpers/index/": {
@@ -818,9 +818,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/hono--helpers--index.mp4",
       "poster": "/media/hono/helpers--index-poster.jpg",
       "captions": "/media/hono/helpers--index.ar.vtt",
-      "duration": "2:16",
-      "bytes": 3508903,
-      "sha256": "79e092df278b3429962359f1e8906add29182e150bf2e3e410945206322bd937",
+      "duration": "2:15",
+      "bytes": 3507081,
+      "sha256": "fe176c3b62a07431119785ddd889b86935f46c253831465874a2caffad43dea4",
       "added": "2026-12-12"
     },
     "/book/hono/middleware-builtin/index/": {
@@ -829,8 +829,8 @@
       "poster": "/media/hono/middleware-builtin--index-poster.jpg",
       "captions": "/media/hono/middleware-builtin--index.ar.vtt",
       "duration": "2:38",
-      "bytes": 4167502,
-      "sha256": "d836b5a5e33bdcc6431cfae903b3dfe4dcc1636ac3f6a60c26326ec525bb7f0f",
+      "bytes": 4176015,
+      "sha256": "cd5b9fdfefc28a4cf4675fa229fef4cf4b6984fe0482a6d2a4d42d6e469a8edc",
       "added": "2026-12-12"
     },
     "/book/hono/middleware-third-party/index/": {
