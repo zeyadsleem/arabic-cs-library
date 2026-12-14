@@ -1612,10 +1612,10 @@
     },
     "/book/missing-semester/development-environment/index/": {
       "label": "الفيديو الثالث · بيئة التطوير",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/missing-semester--development-environment--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/missing-semester--development-environment--index-v2.mp4",
       "poster": "/media/missing-semester/development-environment--index-poster.jpg",
       "captions": "/media/missing-semester/development-environment--index.ar.vtt",
-      "duration": "3:15",
+      "duration": "3:16",
       "bytes": 5558047,
       "sha256": "89c7bd1b3a6adbfad0ff5723e24f7859696a54776ff31304cafc598c1fa36e99",
       "added": "2026-12-12"
@@ -1662,7 +1662,7 @@
     },
     "/book/missing-semester/version-control/index/": {
       "label": "الفيديو الخامس · التحكم في الإصدارات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/missing-semester--version-control--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/missing-semester--version-control--index-v2.mp4",
       "poster": "/media/missing-semester/version-control--index-poster.jpg",
       "captions": "/media/missing-semester/version-control--index.ar.vtt",
       "duration": "2:50",
@@ -1943,17 +1943,17 @@
     },
     "/book/mooc/part-13/1-pygame/": {
       "label": "الفيديو الثالث عشر · مكتبة pygame",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-13--1-pygame.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-13--1-pygame-v2.mp4",
       "poster": "/media/mooc/part-13--1-pygame-poster.jpg",
       "captions": "/media/mooc/part-13--1-pygame.ar.vtt",
-      "duration": "3:53",
+      "duration": "3:54",
       "bytes": 5868748,
       "sha256": "d4bc578920fa5b881f6fedf9776fb68bc4a0ae8899346f3d5034f57fde41e77e",
       "added": "2026-12-12"
     },
     "/book/mooc/part-13/2-animation/": {
       "label": "الفيديو الثالث عشر · التحريك",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-13--2-animation.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-13--2-animation-v2.mp4",
       "poster": "/media/mooc/part-13--2-animation-poster.jpg",
       "captions": "/media/mooc/part-13--2-animation.ar.vtt",
       "duration": "3:00",
@@ -1963,27 +1963,27 @@
     },
     "/book/mooc/part-13/3-events/": {
       "label": "الفيديو الثالث عشر · الأحداث",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-13--3-events.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-13--3-events-v2.mp4",
       "poster": "/media/mooc/part-13--3-events-poster.jpg",
       "captions": "/media/mooc/part-13--3-events.ar.vtt",
-      "duration": "3:08",
+      "duration": "3:09",
       "bytes": 4990092,
       "sha256": "0d8c99f31445f65af3425a649075b5eb86c7c373c14f165bd5a7e03c368f6375",
       "added": "2026-12-12"
     },
     "/book/mooc/part-13/4-more-pygame-techniques/": {
       "label": "الفيديو الثالث عشر · تقنيات pygame إضافية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-13--4-more-pygame-techniques.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-13--4-more-pygame-techniques-v2.mp4",
       "poster": "/media/mooc/part-13--4-more-pygame-techniques-poster.jpg",
       "captions": "/media/mooc/part-13--4-more-pygame-techniques.ar.vtt",
-      "duration": "2:42",
+      "duration": "2:43",
       "bytes": 4292164,
       "sha256": "0764252331ef22174d469e9d1dd26f56014c9e484af216e6deaf44c67f509eb1",
       "added": "2026-12-12"
     },
     "/book/mooc/part-14/1-game-project/": {
       "label": "الفيديو الرابع عشر · مشروع اللعبة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-14--1-game-project.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-14--1-game-project-v2.mp4",
       "poster": "/media/mooc/part-14--1-game-project-poster.jpg",
       "captions": "/media/mooc/part-14--1-game-project.ar.vtt",
       "duration": "3:07",
@@ -1993,17 +1993,17 @@
     },
     "/book/mooc/part-14/2-robot-and-boxes/": {
       "label": "الفيديو الرابع عشر · الروبوت والصناديق",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-14--2-robot-and-boxes.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-14--2-robot-and-boxes-v2.mp4",
       "poster": "/media/mooc/part-14--2-robot-and-boxes-poster.jpg",
       "captions": "/media/mooc/part-14--2-robot-and-boxes.ar.vtt",
-      "duration": "3:28",
+      "duration": "3:29",
       "bytes": 5564563,
       "sha256": "36be9605faad6b9e5e2a0b07d4404995560adb431e35aa28e0678b757e8cce60",
       "added": "2026-12-12"
     },
     "/book/mooc/part-14/3-finishing-the-game/": {
       "label": "الفيديو الرابع عشر · إنهاء اللعبة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-14--3-finishing-the-game.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-14--3-finishing-the-game-v2.mp4",
       "poster": "/media/mooc/part-14--3-finishing-the-game-poster.jpg",
       "captions": "/media/mooc/part-14--3-finishing-the-game.ar.vtt",
       "duration": "3:07",
@@ -2639,7 +2639,7 @@
     },
     "/book/pgexercises/recursive/index/": {
       "label": "الفيديو الخامس · الاستعلامات التعاودية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--recursive--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--recursive--index-v2.mp4",
       "poster": "/media/pgexercises/recursive--index-poster.jpg",
       "captions": "/media/pgexercises/recursive--index.ar.vtt",
       "duration": "2:32",
