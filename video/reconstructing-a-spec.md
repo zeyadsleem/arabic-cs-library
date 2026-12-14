@@ -34,16 +34,23 @@ cue start sits far from any cut, the cut detection is wrong, not the caption.
 **A gate result is evidence about the frames it sampled, nothing more.** Three
 mit-6100l clips have now lost a card to a detector that was working exactly as
 written: lectures 03 and 15 changed cards without moving the whole frame enough
-(the title band moved 1.85 where the frame moved 0.82), and lecture-17 changed
-from its title card to its first section card as a slow crossfade over 10.75 to
-11.4 s, which peaks at 1.21 on the whole frame and barely moves the title band
-because both cards print a large title in the same band. So a detector needs
-both bands, and it still cannot see a fade. The signal that a scene needs
-looking at is its length: a scene that runs unusually long for its lecture is a
-scene to sample frames inside, at a quarter and a half of the way through, and
-compare them. Check for a fade, not only for a cut. A boundary the detector
-found is a claim about the frames it read, and the frames it skipped are where
-the missing card is.
+(the title band moved 1.85 where the frame moved 0.82), and lecture-17 changed from
+its title card to its first section card as a slow crossfade over 8.3 to 8.9 s,
+which moves the whole frame 1.14 and the title band 1.53 because both cards print a
+large title in the same band. So a detector needs both bands, and it still cannot
+see a fade. A fade and a reveal are told apart by where they sit relative to the
+boundary, not by their shape: both are a ramp, and what separates them is whether
+the card on the far side of it is the same card, which only the frames either side
+can settle. Lecture-17 shows the cost of getting that wrong the other way round: one
+scene there holds a fade at 8.3 s and a reveal at 11.4 s, and a reading that took
+the reveal for the cut gave the title card 11.1 s where the file gives it 8.4.
+Check for a fade, not only for a cut. The signal that a scene needs looking at is
+its length: a scene that runs unusually long for its lecture is a scene to sample
+frames inside, at a quarter and a half of the way through, and compare them. A
+boundary the detector found is a claim about the frames it read, and the frames it
+skipped are where the missing card is. The detector this section describes is
+`scripts/video/find_merged_scenes.py`, and `video/finding-merged-scenes.md` carries
+its thresholds and what a duration prefilter would miss.
 
 ## 3. Transcribe each card from its frame
 
