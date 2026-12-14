@@ -523,6 +523,16 @@
       "sha256": "b5cb1116526a389b1d4bb62ff4e5637b585e296b2db8f51a6168b5a260064364",
       "added": "2026-12-13"
     },
+    "/book/database-foundations/sql-outerjoin/index/": {
+      "label": "الفيديو الخامس عشر · وصل الجداول باستخدام OUTER JOIN",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-outerjoin--index.mp4",
+      "poster": "/media/database-foundations/sql-outerjoin--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-outerjoin--index.ar.vtt",
+      "duration": "2:35",
+      "bytes": 4159175,
+      "sha256": "7b05d948455944eb9c4d1297aa085a6cd0e5579df31a04a619b9530eb79ff2c3",
+      "added": "2026-12-13"
+    },
     "/book/database-foundations/sql-pgadmin/index/": {
       "label": "الفيديو الثاني · تثبيت pgAdmin",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-pgadmin--index.mp4",
@@ -541,6 +551,16 @@
       "duration": "3:38",
       "bytes": 5522207,
       "sha256": "499101df01eaf3fb15880e6a20b36679878f3e1f30e88d37d89233e4d06a0bd7",
+      "added": "2026-12-13"
+    },
+    "/book/database-foundations/sql-tennis/index/": {
+      "label": "الفيديو السادس عشر · تمارين SQL على قاعدة بيانات نادي التنس",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-tennis--index.mp4",
+      "poster": "/media/database-foundations/sql-tennis--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-tennis--index.ar.vtt",
+      "duration": "2:26",
+      "bytes": 3929509,
+      "sha256": "9f1142e92b71def490c79728319223f003440190f017019c926fcec7eb5a5ce4",
       "added": "2026-12-13"
     },
     "/book/database-foundations/sql-where/index/": {
@@ -1764,6 +1784,16 @@
       "sha256": "132584f4e2a02e4e3d06b1717c74fa440dc55556e3526a3ea3096ee1c9273cca",
       "added": "2026-12-13"
     },
+    "/book/ostep/security-distributed/index/": {
+      "label": "الفيديو السابع والخمسون · أمن الأنظمة الموزّعة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-distributed--index.mp4",
+      "poster": "/media/ostep/security-distributed--index-poster.jpg",
+      "captions": "/media/ostep/security-distributed--index.ar.vtt",
+      "duration": "2:52",
+      "bytes": 4375062,
+      "sha256": "b2f084834c1e1b2678ca1ab25d111359fbfcc52e18e51efd2b82562c02efa4d8",
+      "added": "2026-12-14"
+    },
     "/book/ostep/vm-api/index/": {
       "label": "الفيديو الرابع عشر · استراحة: واجهة برمجة الذاكرة",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-api--index.mp4",
@@ -2164,26 +2194,6 @@
       "bytes": 5844918,
       "sha256": "570b3fe9080fbcdb9a29f5d1a044a9f8030d195177a7ca09b5bb0b70101db9bb",
       "added": "2026-12-12"
-    },
-    "/book/database-foundations/sql-outerjoin/index/": {
-      "label": "الفيديو الخامس عشر · وصل الجداول باستخدام OUTER JOIN",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-outerjoin--index.mp4",
-      "poster": "/media/database-foundations/sql-outerjoin--index-poster.jpg",
-      "captions": "/media/database-foundations/sql-outerjoin--index.ar.vtt",
-      "duration": "2:35",
-      "bytes": 4159175,
-      "sha256": "7b05d948455944eb9c4d1297aa085a6cd0e5579df31a04a619b9530eb79ff2c3",
-      "added": "2026-12-13"
-    },
-    "/book/database-foundations/sql-tennis/index/": {
-      "label": "الفيديو السادس عشر · تمارين SQL على قاعدة بيانات نادي التنس",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-tennis--index.mp4",
-      "poster": "/media/database-foundations/sql-tennis--index-poster.jpg",
-      "captions": "/media/database-foundations/sql-tennis--index.ar.vtt",
-      "duration": "2:26",
-      "bytes": 3929509,
-      "sha256": "9f1142e92b71def490c79728319223f003440190f017019c926fcec7eb5a5ce4",
-      "added": "2026-12-13"
     }
   }
 }
