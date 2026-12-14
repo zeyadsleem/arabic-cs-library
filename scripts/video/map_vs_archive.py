@@ -16,6 +16,12 @@ and hashed, because that is the case where someone needs to know which file is a
 there. A length that matches is not proof of identity, but a length that disagrees is
 proof the row is wrong, and that is the finding this reports.
 
+A row moves on a hash, never on a length and never on a ledger's claim. The first full
+run said fourteen rows disagreed and the run after the wiring pass said six; each of the
+eight that moved was wired only after downloading the served file and hashing it. That is
+why the pass is slow, and it should stay slow: a matching length is not proof of
+identity, and a sha written in a ledger is a claim about a file rather than the file.
+
 Usage: python3 scripts/video/map_vs_archive.py [--map PATH] [--jobs N] [--only SUBSTR]
 """
 import argparse
