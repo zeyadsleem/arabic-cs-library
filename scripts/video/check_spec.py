@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import argparse
 import concurrent.futures
+import glob
 import hashlib
 import json
 import os
@@ -131,25 +132,58 @@ def _own_page_key(path, spec, structure):
 
 
 _BOOK_NUMBERS = {}
+_NUMBERED_HEADING = None
 
 
-def _book_prints_numbers(book, titles):
-    """Does any page in this book print a chapter number in its own h1?"""
+def _numbered_heading_count(book):
+    """How many numbered headings the book's own text carries."""
+    global _NUMBERED_HEADING
+    if _NUMBERED_HEADING is None:
+        import re as _re
+        _NUMBERED_HEADING = _re.compile(r"^#+\s*(?:Chapter\s+)?\d+(?:\.\d+)*\.?\s+\S", _re.MULTILINE)
+    hits = 0
+    for path in glob.glob(os.path.join("content", book, "*.md")):
+        try:
+            with open(path, encoding="utf-8", errors="replace") as fh:
+                hits += len(_NUMBERED_HEADING.findall(fh.read()))
+        except OSError:
+            continue
+        if hits >= 3:
+            return hits
+    return hits
+
+
+def _book_prints_numbers(book, titles, numbering=None):
+    """Does the book number its chapters itself?
+
+    Three sources, in order: the per-book table's confirmed state, the book's own nav
+    (mkdocs.yml), the numbers its page titles carry, and finally the numbered headings in
+    the book's own text. The table wins where a builder has confirmed it, because a book
+    can number itself in a place none of the other three can see.
+    """
     if book in _BOOK_NUMBERS:
         return _BOOK_NUMBERS[book]
-    answer = bool(qc.book_nav_numbers(book))
-    sections = "src/lib/generated/sections"
-    if not answer and os.path.isdir(sections):
-        prefix = book + "__"
-        for name in os.listdir(sections):
-            if not name.startswith(prefix):
-                continue
-            chapter, _, rest = name[len(prefix):].partition("--")
-            slug = rest[:-5] if rest.endswith(".json") else rest
-            title = titles.get((book, chapter, slug))
-            if title and qc._title_number(title) is not None:
-                answer = True
-                break
+    state = ((numbering or {}).get(book) or "").strip().lower()
+    if state in ("numbered", "partly-numbered"):
+        answer = True
+    elif state == "not-numbered":
+        answer = False
+    else:
+        answer = bool(qc.book_nav_numbers(book))
+        sections = "src/lib/generated/sections"
+        if not answer and os.path.isdir(sections):
+            prefix = book + "__"
+            for name in os.listdir(sections):
+                if not name.startswith(prefix):
+                    continue
+                chapter, _, rest = name[len(prefix):].partition("--")
+                slug = rest[:-5] if rest.endswith(".json") else rest
+                title = titles.get((book, chapter, slug))
+                if title and qc._title_number(title) is not None:
+                    answer = True
+                    break
+        if not answer:
+            answer = _numbered_heading_count(book) >= 3
     _BOOK_NUMBERS[book] = answer
     return answer
 
@@ -370,7 +404,7 @@ def main(argv=None):
         book = spec.get("book") or ""
         nav = qc.book_nav_numbers(book)
         class_a, class_b, _unjudged = qc.card_ordinal_classes(
-            spec, _structure(book), own, titles, nav, _book_prints_numbers(book, titles))
+            spec, _structure(book), own, titles, nav, _book_prints_numbers(book, titles, numbering))
         for note in class_a:
             lead_notes.append(f"CLASS A {os.path.basename(path)}: {note}")
         for note in class_b:
