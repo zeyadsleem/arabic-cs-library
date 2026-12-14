@@ -908,3 +908,19 @@ site is broken rather than the card. So check a closing card's url against the p
 the clip before reading its wording. A match is a defect, never a deliberate loop.
 
 Found by the pipeline owner during the closing-label sweep, 2026-12-14.
+
+## better-auth getting-started's closing card predates the bilingual closing line
+
+The served clip's closing card prints `التثبيت` with no English line under it, while
+every other card in the same clip carries one. That is the pre-bilingual closing
+template. The spec prints the card as delivered, Arabic alone, and the card is on the
+rebuild list in `video/closing-card-rebuilds.tsv`.
+
+An earlier version of this note had the spec supply `title_en: "Installation"`, on the
+reasoning that the current template draws that line. That was the wrong direction. A
+spec is a record of the file that serves, so a spec that prints a line the clip does
+not carry hides the defect from the next reader, and the same mistake is what the
+sweep of 14 December found across the mit-6100l and ostep closing cards.
+
+One re-render when this book's videos are next built; nothing else on the clip is
+wrong.
