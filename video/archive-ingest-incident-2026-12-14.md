@@ -35,6 +35,8 @@ No evidence from these tests supports “a metadata rewrite is required before v
    14 Dec a filename match picked a later generation of seven of twelve delivered clips and the manifest was
    then accused of being wrong; matching strictly by sha256 found all twelve, byte-exact. A glob is not a match.
 
+9. A hash in a message is pasted from the map or from a `sha256sum` line in full. Never continue one from a prefix, and never rebuild one from memory. On 14 Dec, reporting five verified rows, the pipeline owner had only the first twelve characters of lecture-08's hash in view and typed the remaining fifty-two; the result was a descending pattern that no file can produce. The download, the hash and the duration had all been real, and the bundle was written by the script that measured them, so every row was correct and only the report was wrong. That distinction is exactly why this is worth a rule: the same reflex one step over writes the invented value into the map, and then the download-and-hash discipline is checking a number against itself. `npm run check:video` now also runs `scripts/check-hashes.mjs`, which fails on any row whose sha256 is not 64 lowercase hex characters and on any hash that appears on two rows.
+
 ## Sources
 
 - Internet Archive Help Center, Uploading – Tips: https://help.archive.org/help/uploading-tips/
