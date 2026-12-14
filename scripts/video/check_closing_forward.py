@@ -28,6 +28,11 @@ REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 SPECS = os.path.join(REPO, "video", "specs")
 MANIFEST = os.path.join(REPO, "src", "lib", "generated", "manifest.json")
 
+# Books the user has taken out of scope. A finding in one is still recorded, but it
+# is not counted against the library: algorithms-unplugged is out by the user's own
+# instruction and has been for days.
+OUT_OF_SCOPE_BOOKS = {"algorithms-unplugged"}
+
 LINK = re.compile(r"\]\(/book/([^/)]+)/([^/)]+)/([^/)]+)/?\)")
 ROUTE = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/?$")
 PAGE = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)--([^/]+)\.md$")
@@ -167,11 +172,16 @@ def main(argv=None):
             backward.append((rel, card.get("id", "?"),
                              "closes %s onto the earlier chapter %s (%s)" % (chapter, dc, dest)))
 
-    for rel, sid, why in backward:
+    in_scope = [b for b in backward if b[0].split("/")[2] not in OUT_OF_SCOPE_BOOKS]
+    out_scope = [b for b in backward if b[0].split("/")[2] in OUT_OF_SCOPE_BOOKS]
+    for rel, sid, why in in_scope:
         print("%s\n  - %s: %s" % (rel, sid, why))
     print()
-    print("check_closing_forward: %d closing card(s) checked, %d pointing backward."
-          % (checked, len(backward)))
+    print("check_closing_forward: %d closing card(s) checked, %d pointing backward%s."
+          % (checked, len(in_scope),
+             "" if not out_scope else ", %d out of scope and not counted" % len(out_scope)))
+    for rel, sid, why in out_scope:
+        print("    out of scope, recorded: %s %s: %s" % (rel, sid, why))
     if cross_book:
         print("outside the check: %d card(s) point into another book." % len(cross_book))
         for rel, sid, dest in cross_book:

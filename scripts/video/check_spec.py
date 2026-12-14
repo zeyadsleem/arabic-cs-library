@@ -48,6 +48,66 @@ COVERAGE_FLOOR = os.path.join("video", "closing-coverage.json")
 LICENCES = os.path.join("video", "licences.tsv")
 NUMBERING = os.path.join("video", "chapter-numbering.tsv")
 PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/$")
+VIDEO_MAP = os.path.join("src", "lib", "video-map.json")
+_PAGE_MD = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)--([^/]+)\.md$")
+_PAGE_FLAT = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)\.md$")
+
+
+def _row_for_page(page):
+    """The video-map row the spec's own page carries, or None."""
+    rows = globals().get("_VIDEO_ROWS") or {}
+    m = _PAGE_MD.match(page or "")
+    if m:
+        key = "/book/%s/%s/%s/" % (m.group(1), m.group(2), m.group(3))
+    else:
+        m = _PAGE_FLAT.match(page or "")
+        if not m:
+            return None
+        key = "/book/%s/%s/index/" % (m.group(1), m.group(2))
+    return rows.get(key)
+
+
+def _clock_seconds(text):
+    try:
+        total = 0.0
+        for part in str(text).split(":"):
+            total = total * 60 + float(part)
+        return total
+    except (TypeError, ValueError):
+        return None
+
+
+def duration_lead(spec):
+    """A lead when a spec's declared durations do not describe its own file.
+
+    Each scene's duration is the measured length of that scene's audio, so the
+    sum belongs inside the file's length, less the mux's gaps between scenes.
+    Most of the tree predates that reading: its durations are estimates, which
+    changes no frame a reader sees and only means a rebuild from the spec would
+    produce a different clip from the one that shipped. It is a debt against
+    future rebuilds, not a defect on the site, so it prints as a lead and the
+    count can only come down as books are rebuilt.
+
+    Tolerance is a quarter second per scene with a one-second floor: the gaps
+    grow with scene count, and a strict second would refuse good builds.
+    """
+    scenes = spec.get("scenes") or []
+    total = sum((s.get("duration") or 0) for s in scenes)
+    if not total:
+        return None
+    row = _row_for_page((spec.get("provenance") or {}).get("page"))
+    if not row:
+        return None
+    have = _clock_seconds(row.get("duration"))
+    if have is None:
+        return None
+    tolerance = max(1.0, 0.25 * len(scenes))
+    gap = total - have
+    if abs(gap) <= tolerance:
+        return None
+    return ("the declared durations sum to %.2f s and the row's file runs %.2f s "
+            "(gap %+.2f s, tolerance %.2f s over %d scenes)"
+            % (total, have, gap, tolerance, len(scenes)))
 PART_URL = re.compile(r"^/book/([^/]+)/([^/]+)/$")
 BOOK_URL = re.compile(r"^/book/([^/]+)/$")
 
@@ -531,8 +591,16 @@ def main(argv=None):
     # Reported on every run, never a failure: the head and the closing note are
     # drawn plain-escaped, so a numeral at the start of either reorders on screen
     # while the spec string stays right. A note is the only thing that sees it.
+    try:
+        globals()["_VIDEO_ROWS"] = json.load(open(VIDEO_MAP, encoding="utf-8"))["videos"]
+    except (OSError, ValueError, KeyError):
+        globals()["_VIDEO_ROWS"] = {}
     lead_notes = []
+    duration_leads = []
     for path, spec, _found in loaded:
+        _dnote = duration_lead(spec)
+        if _dnote:
+            duration_leads.append("%s: %s" % (os.path.basename(path), _dnote))
         for note in qc.head_notes(spec):
             lead_notes.append(f"{os.path.basename(path)}: {note}")
         for note in qc.head_chapter_notes(spec, numbering.get(spec.get("book") or "")):
@@ -565,6 +633,11 @@ def main(argv=None):
     print(f"closing cards: {drift_checked} checked against the destination page's "
           f"chapter number, {drift_unchecked} unchecked (no Latin chapter number on "
           f"the card, or no number in the destination page's title)")
+    if duration_leads:
+        print(f"duration leads: {len(duration_leads)} spec(s) whose declared durations do not "
+              f"describe the file their row serves; a rebuild from them would not reproduce it")
+        for note in duration_leads:
+            print(f"  duration: {note}")
     if lead_notes:
         print(f"lead notes: {len(lead_notes)} card line(s) open with a figure or an ordinal")
         for note in lead_notes:
