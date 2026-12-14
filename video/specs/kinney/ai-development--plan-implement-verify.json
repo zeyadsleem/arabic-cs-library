@@ -1,0 +1,207 @@
+{
+  "id": "kinney/ai-development--plan-implement-verify",
+  "book": "kinney",
+  "title": "AI Development · Plan, Implement, Verify (خطّط، نفّذ، تحقّق)",
+  "head_left": "Steve Kinney's Courses (دورات ستيف كيني)",
+  "head_right": "AI Development · Plan, Implement, Verify (خطّط، نفّذ، تحقّق)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 8.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "النمط",
+      "kicker_en": "The pattern",
+      "title": "خطّط، نفّذ، تحقّق",
+      "title_en": "Plan, Implement, Verify",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 22,
+      "items": [
+        "أبسط سير عمل موثوق للوكيل",
+        "خطّط: أظهر الفهم قبل تغيير الملفات",
+        "نفّذ: أصغر تغيير يكفي",
+        "تحقّق: فحص آلي لا «يبدو جيدًا»"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-ai-plan-p01",
+      "reveal_at": 3.4,
+      "narration": "أبسط سير عمل موثوق للوكيل ثلاث خطوات: خطّط، ثم نفّذ، ثم تحقّق. والمقصود ليس الشكليات، بل شيئان: أن يُظهر الوكيل فهمه قبل أن يغيّر الملفات، وأن يكون النجاح قابلًا للفحص آليًا بعد ذلك.",
+      "duration": 23.4
+    },
+    {
+      "template": "section",
+      "kicker": "الطلب",
+      "kicker_en": "The prompt",
+      "title": "النمط كما تكتبه",
+      "title_en": "The pattern prompt",
+      "title_px": 72,
+      "item_px": 27.5,
+      "item_pad": 9,
+      "items": [
+        "هدف، خطة، تنفيذ، تحقّق، ثم شرط توقّف",
+        "الخطة تسبق أي تعديل على الملفات"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "code": "Goal: validate expired invite tokens.\n\nPlan: read the token path and its closest tests.\n\nImplement: failing regression test first, then the\nsmallest production change that passes it.\n\nVerify: run bun test:unit and bun run lint.\n\nStop: on an unrelated failure, stop and report.",
+      "id": "kinney-ai-plan-p02",
+      "reveal_at": 2.8,
+      "narration": "والنمط يُكتب في الطلب نفسه: هدف صريح، ثم خطة تقرأ المسار المعني وأقرب الاختبارات وتلخّص أقصر طريق للتنفيذ. ثم تنفيذ يبدأ باختبار انحدار فاشل، فأصغر تغيير إنتاجي ينجح فيه. ثم تحقّق بأمرين: اختبارات الوحدة والتحقق من الشيفرة. وينتهي النمط بشرط توقف: إن فشل أمر لسبب غير متعلّق، توقّف وأبلغ بالأمر والمخرجات والسبب المحتمل، بدل تعديل ملفات لا تخصّ المهمة.",
+      "duration": 39.1
+    },
+    {
+      "template": "section",
+      "kicker": "المنصّات",
+      "kicker_en": "Where it runs",
+      "title": "أين يعمل النمط",
+      "title_en": "Where it works",
+      "title_px": 84,
+      "item_px": 28,
+      "item_pad": 17,
+      "items": [
+        "وضع الوكيل داخل المحرّر",
+        "الوكلاء السحابيون",
+        "سطر الأوامر والطرفية",
+        "أي سياق مؤتمت"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "code": "Cursor · agent mode\nCursor · cloud agents\nClaude Code",
+      "code_caption": "الأدوات كما تسمّيها المستندات",
+      "id": "kinney-ai-plan-p03",
+      "reveal_at": 2.0,
+      "narration": "ويعمل هذا النمط في وضع الوكيل في Cursor، وفي وكلاء Cursor السحابيين، وفي Claude Code، ومعظم سير عمل وكلاء سطر الأوامر.",
+      "duration": 13.4
+    },
+    {
+      "template": "section",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "لماذا ينجح",
+      "title_en": "Why it works",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 24,
+      "items": [
+        "التخطيط يكشف سوء الفهم بكلفة منخفضة",
+        "التنفيذ يُبقي الوكيل داخل المهمة",
+        "التحقق يحوّل الرأي إلى فحص ثنائي"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-ai-plan-p04",
+      "reveal_at": 3.1,
+      "narration": "التخطيط يكشف سوء الفهم بينما تكون الكلفة منخفضة. والتنفيذ يُبقي الوكيل داخل المهمة. والتحقق يحوّل عبارة «يبدو جيدًا» إلى فحص ثنائي: ينجح أو يفشل.",
+      "duration": 18.1
+    },
+    {
+      "template": "section",
+      "kicker": "النصف الآخر",
+      "kicker_en": "The other half",
+      "title": "شرط التوقف",
+      "title_en": "The stop condition",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 24,
+      "items": [
+        "لا يقل أهمية عن شرط النجاح",
+        "بدونه يلتفّ الوكيل حول الإخفاق",
+        "بتعديل شيفرة مجاورة أو إضعاف اختبار",
+        "أو بادّعاء نجاح جزئي"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-ai-plan-p05",
+      "reveal_at": 5.2,
+      "narration": "وشرط التوقف لا يقل أهمية عن شرط النجاح. فبدونه كثيرًا ما يلتفّ الوكلاء حول الإخفاقات: يعدّلون شيفرة مجاورة، أو يضعفون الاختبارات، أو يدّعون نجاحًا جزئيًا.",
+      "duration": 17.5
+    },
+    {
+      "template": "section",
+      "kicker": "النطاق",
+      "kicker_en": "The scope",
+      "title": "متى تتجاوزه",
+      "title_en": "When to skip the full pattern",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 22,
+      "items": [
+        "تعديل مضمّن صغير جدًا: الخطة الكاملة مبالغة",
+        "سطر أو سطران في ملف واحد",
+        "استخدم التعديل المضمّن مباشرة"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-ai-plan-p06",
+      "reveal_at": 3.0,
+      "narration": "في التعديل المضمّن الصغير جدًا تكون الخطة الكاملة مبالغة. فإذا كان التغيير سطرًا أو سطرين في ملف واحد، فاستخدم التعديل المضمّن مباشرة، واحفظ النمط لما هو أكبر.",
+      "duration": 16.6
+    },
+    {
+      "template": "section",
+      "kicker": "خمس علامات",
+      "kicker_en": "Five signs",
+      "title": "علامات المهمة",
+      "title_en": "Five signs it is worth it",
+      "title_px": 84,
+      "item_px": 28,
+      "item_pad": 17,
+      "items": [
+        "أكثر من ملف واحد",
+        "خطر أمني أو متعلّق بالبيانات أو مواجه للمستخدم",
+        "اختبارات أو مخرجات مولَّدة",
+        "أكثر من حل معقول",
+        "سياق سحابي أو سطر أوامر أو مؤتمت"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-ai-plan-p07",
+      "reveal_at": 4.3,
+      "narration": "استخدم النمط حين تمسّ المهمة أكثر من ملف، أو تحمل خطرًا أمنيًا أو متعلّقًا بالبيانات أو مواجهًا للمستخدم، أو تتطلّب اختبارات أو مخرجات مولَّدة، أو يمكن حلّها بأكثر من طريقة معقولة، أو ستُشغَّل في سياق سحابي أو في سطر الأوامر أو في سياق مؤتمت.",
+      "duration": 26.4
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "خطّط، نفّذ، تحقّق",
+      "title_en": "Plan, Implement, Verify",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "شرط التوقف يُكتب مع شرط النجاح",
+        "تعديل سطر واحد لا يحتاج النمط كاملًا",
+        "إن لم تسمّ أمر التحقق فالمهمة ناقصة"
+      ],
+      "extra_css": ".title-en{text-align:left!important}",
+      "id": "kinney-ai-plan-p08",
+      "reveal_at": 1.3,
+      "narration": "الخلاصة: خطّط ونفّذ وتحقّق، واكتب شرط التوقف مع شرط النجاح. وإذا لم تستطع تسمية أمر التحقق، فالأرجح أنك لا تملك مهمة مكتملة بعد.",
+      "duration": 18.1
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/ai-development--plan-implement-verify.md",
+    "narration_source": "the delivered clip's own captions: 23 cues, the last ending at 00:02:52.590 against a 172.60 s file",
+    "durations_source": "the served file's own cuts, measured at 10 fps on archive.org item arabic-cs-library-videos, file kinney--ai-development--plan-implement-verify.mp4 (5997231 bytes, 172.60 s)",
+    "observed_card_text": "The clip opens on a section card and ends on a takeaway: there is no title card and no closing card, so eight scenes cover the whole 172.60 s. The running head prints the course on the left, 'AI Development · Plan, Implement, Verify (خطّط، نفّذ، تحقّق)', and the series on the right, 'Steve Kinney's Courses (دورات ستيف كيني)' - the reverse of the figma clip, where the book sat on the right. The text is set smaller than in the figma deck: Arabic titles run 72 to 92 px and item lines 27.5 to 34 px, and the prompt card is the smallest of them, 72 px over 27.5 px items at 9 px row padding, because it has to clear a six-paragraph code block. Every card prints its English line at the left margin of the text column, which the spec reproduces with extra_css. The cards read: p01 'The pattern (النمط)' / 'خطّط، نفّذ، تحقّق' / 'Plan, Implement, Verify' over four lines (أبسط سير عمل موثوق للوكيل · خطّط: أظهر الفهم قبل تغيير الملفات · نفّذ: أصغر تغيير يكفي · تحقّق: فحص آلي لا «يبدو جيدًا»); p02 'The prompt (الطلب)' / 'النمط كما تكتبه' / 'The pattern prompt' over two lines and the Goal/Plan/Implement/Verify/Stop code block; p03 'Where it runs (المنصّات)' / 'أين يعمل النمط' / 'Where it works' over four lines, with the caption 'الأدوات كما تسمّيها المستندات' above a three-line Cursor · agent mode / Cursor · cloud agents / Claude Code block; p04 'The effect (الأثر)' / 'لماذا ينجح' / 'Why it works' over three lines; p05 'The other half (النصف الآخر)' / 'شرط التوقف' / 'The stop condition' over four lines; p06 'The scope (النطاق)' / 'متى تتجاوزه' / 'When to skip the full pattern' over three lines; p07 'Five signs (خمس علامات)' / 'علامات المهمة' / 'Five signs it is worth it' over five lines; p08 the takeaway, 'What stays with you (خلاصة الدرس)' / 'خطّط، نفّذ، تحقّق' / 'Plan, Implement, Verify' over three lines. The delivered file also carries a red progress bar along its bottom six pixels, from 254 px wide at 22.8 s to 1880 px at 168.9 s, which is the elapsed share of the clip: that is an encode-time overlay, not something the theme draws, so the spec does not draw it.",
+    "card_means": {
+      "p01_section": 1.07,
+      "p02_section": 1.53,
+      "p03_section": 2.09,
+      "p04_section": 1.06,
+      "p05_section": 1.06,
+      "p06_section": 1.06,
+      "p07_section": 2.38,
+      "p08_takeaway": 2.99
+    },
+    "card_means_note": "Mean absolute pixel difference per card against the delivered frame at the end of each scene, on a 480x250 grey reduction. Five cards land at 1.06 to 1.53, which is the floor this comparison reaches on identical text. p03, p07 and p08 sit at 2.09 to 2.99 on the same content: the words match and the rows land within a pixel or two, but the item lines are drawn a shade wider than the delivered file at their reduced sizes and the takeaway title a shade larger, which the sweep could not close without a per-card sub-pixel pass."
+  },
+  "version": 1
+}
