@@ -1,0 +1,109 @@
+#!/usr/bin/env python3
+"""Report whether each closing card's headline is the destination page's own name.
+
+A card can pass every other check and still name its destination in words the page
+does not use: the byline can be right while the headline drifts into the builder's
+own paraphrase of what the page is about. Two cards did exactly that tonight —
+النصوص الرقمية for a page called السلاسل الرقمية, and دوال تكتبها بنفسك for one
+called الدوال المعرّفة من المستخدم — and both were caught by reading a frame, not
+by a check.
+
+This reads the spec's closing scene (title and title_en) and the destination
+page's own name from the generated section file, and reports three lists:
+agree, differ, destination not found. No network, no frames, report only.
+
+Usage: python3 scripts/video/check_card_titles.py [--specs DIR] [--sections DIR]
+"""
+import argparse
+import glob
+import json
+import os
+import re
+import sys
+
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+ARABIC = re.compile(r"[\u0600-\u06FF]")
+PARENS = re.compile(r"^(.*?)\s*\((.*)\)\s*$")
+
+
+def split_title(title):
+    """(latin, arabic) from a page title written "<Latin> (<Arabic>)"."""
+    m = PARENS.match((title or "").strip())
+    if not m:
+        return (title or "").strip(), ""
+    head, inside = m.group(1).strip(), m.group(2).strip()
+    if not ARABIC.search(inside):
+        return (title or "").strip(), ""
+    return head, inside
+
+
+def plain(text):
+    t = (text or "").strip()
+    t = re.sub(r"^(?:Chapter|الفصل)\s*\d+\s*[:.\-]?\s*", "", t, flags=re.I)
+    return t.strip(" .·،:-")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--specs", default=os.path.join(REPO, "video", "specs"))
+    ap.add_argument("--sections", default=os.path.join(REPO, "src", "lib", "generated", "sections"))
+    args = ap.parse_args()
+
+    agree, differ, missing = [], [], []
+    cards = 0
+    for path in sorted(glob.glob(os.path.join(args.specs, "*", "*.json"))):
+        try:
+            spec = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for scene in spec.get("scenes") or []:
+            if scene.get("template") != "closing":
+                continue
+            url = (scene.get("url") or "").strip()
+            if not url:
+                continue
+            cards += 1
+            parts = [p for p in url.split("/") if p]
+            if len(parts) < 4 or parts[0] != "book":
+                missing.append((spec.get("id"), scene.get("id"), url, "url not a page path"))
+                continue
+            _, book, chapter, slug = parts[:4]
+            sec = os.path.join(args.sections, "%s__%s--%s.json" % (book, chapter, slug))
+            if not os.path.exists(sec):
+                missing.append((spec.get("id"), scene.get("id"), url, "no section file"))
+                continue
+            page_title = json.load(open(sec, encoding="utf-8")).get("title") or ""
+            page_latin, page_arabic = split_title(page_title)
+            card_ar = plain(scene.get("title"))
+            card_en = plain(scene.get("title_en"))
+            bad = []
+            if card_ar and page_arabic and card_ar != plain(page_arabic):
+                if card_ar not in plain(page_arabic) and plain(page_arabic) not in card_ar:
+                    bad.append(("ar", card_ar, plain(page_arabic)))
+            if card_en and page_latin and card_en.lower() != plain(page_latin).lower():
+                if card_en.lower() not in plain(page_latin).lower() and plain(page_latin).lower() not in card_en.lower():
+                    bad.append(("en", card_en, plain(page_latin)))
+            if bad:
+                differ.append((spec.get("id"), scene.get("id"), url, bad))
+            else:
+                agree.append((spec.get("id"), scene.get("id"), url))
+
+    if differ:
+        print("closing cards whose headline is not the destination page's own name:")
+        for sid, card, url, bad in differ:
+            print("  %s %s -> %s" % (sid, card, url))
+            for lang, printed, page in bad:
+                print("      %s: card=%r page=%r" % (lang, printed, page))
+        print()
+    if missing:
+        print("closing cards whose destination could not be read:")
+        for sid, card, url, why in missing:
+            print("  %s %s -> %s (%s)" % (sid, card, url, why))
+        print()
+    print("check_card_titles: %d closing cards with a destination: %d agree, %d differ, %d unreadable."
+          % (cards, len(agree), len(differ), len(missing)))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
