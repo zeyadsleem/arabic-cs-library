@@ -963,3 +963,16 @@ error rather than a clean row.
 
 Frames: `/downloads/card-cloud-bottom.png` and `/downloads/card-platform-bottom.png` carry
 the two URL strings above at 2x, read 2026-12-14.
+
+## mathematics-for-cs carries two label shapes, and that is decided (2026-12-14)
+
+Its chapter landing pages and most inner pages read الفصل <n> · الجزء <m> · <title>, while
+several section rows read الفيديو <chapter> · <title>: ch02's sec-well-ordering-proofs,
+ch03's sec-propositions-from-propositions, ch04's sec-sets and ch15's
+sec-sequences-with-repetitions all use the second form. The chapter-section videos added on
+2026-12-14 continue whichever form their own chapter already prints, so ch03's three new
+sections read الفيديو الثالث while the ch07 inner page reads الفصل السابع · الجزء الثاني.
+
+This is a decision, not a defect: the nearest precedent in the same chapter decides, and the
+book is not being relabelled to one shape. A later sweep that reads the two forms as drift
+should stop at this note.
