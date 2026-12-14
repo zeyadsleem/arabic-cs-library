@@ -203,12 +203,12 @@
     },
     "/book/backend-first-principles/path/index/": {
       "label": "الفيديو الثاني · طريق المهندس: ثلاث مراحل",
-      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--path--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--path--index.mp4",
       "poster": "/media/backend-first-principles/path--index-poster.jpg",
       "captions": "/media/backend-first-principles/path--index.ar.vtt",
-      "duration": "2:31",
-      "bytes": 4005710,
-      "sha256": "84d9584717b2ecff356bb267300ed8c47749932f6bcc8ca684940611237a1973",
+      "duration": "2:33",
+      "bytes": 4019268,
+      "sha256": "50e5e7643ee4861d49b17788f7d2cf5413a9a68d86034d4f96368ec2dab824d1",
       "added": "2026-12-12"
     },
     "/book/backend-first-principles/real-time/index/": {
@@ -354,12 +354,12 @@
     },
     "/book/backend-first-principles/what-is-backend/index/": {
       "label": "الفيديو الثالث · ما الخلفية وكيف يصل إليها الطلب",
-      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--what-is-backend--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--what-is-backend--index-v2-6bb45d09.mp4",
       "poster": "/media/backend-first-principles/what-is-backend--index-poster.jpg",
       "captions": "/media/backend-first-principles/what-is-backend--index.ar.vtt",
-      "duration": "3:16",
-      "bytes": 5173679,
-      "sha256": "430da21a13b2de0a9202423fc6e67e0d180ec7aa1bf10e90ebe08f8d18a47ca7",
+      "duration": "3:18",
+      "bytes": 5188664,
+      "sha256": "6bb45d09c7f2f7ff9f980bfa4f5f67482907c41dd27ba174775899a5bc33e401",
       "added": "2026-12-12"
     },
     "/book/better-auth/getting-started/index/": {
@@ -557,12 +557,12 @@
     },
     "/book/database-foundations/sql-outerjoin/index/": {
       "label": "الفيديو الخامس عشر · وصل الجداول باستخدام OUTER JOIN",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-outerjoin--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-outerjoin--index-b998ee04.mp4",
       "poster": "/media/database-foundations/sql-outerjoin--index-poster.jpg",
       "captions": "/media/database-foundations/sql-outerjoin--index.ar.vtt",
-      "duration": "2:35",
-      "bytes": 4159175,
-      "sha256": "7b05d948455944eb9c4d1297aa085a6cd0e5579df31a04a619b9530eb79ff2c3",
+      "duration": "2:33",
+      "bytes": 4084327,
+      "sha256": "b998ee0485d892072ddea6c046a70fc0eed6c4faa24d7969852cb95589f06433",
       "added": "2026-12-13"
     },
     "/book/database-foundations/sql-pgadmin/index/": {
