@@ -1,0 +1,174 @@
+#!/usr/bin/env python3
+"""Fail on the video, not on the total: every served video's own closing card.
+
+video/licences.tsv counts specs and closing cards per book, and a count can be
+right while one video carries no card at all and another carries a spare. That is
+how /book/pgexercises/basic/index/ served for months with no attribution surface:
+five specs, five cards, six videos.
+
+So this walks the rows the site actually serves, finds the spec that claims each
+page, and reads that page's own closing card:
+
+  * no spec claiming the page          -> UNVERIFIABLE, named (the row is unchecked,
+                                          and video/rows-without-specs.tsv should say so)
+  * a spec with no closing scene        -> FAIL, no closing card
+  * a card whose note carries no credit -> FAIL, no credit line
+  * a card with no licence marker where the book's licence requires one -> FAIL
+  * a card with no licence URI where the source states a licence         -> FAIL
+
+The licence itself is not judged here: video/licences.tsv is the survey, and its
+evidence_url is where the source's own words live. This only asks whether the
+card a viewer sees carries what that table says the source requires.
+
+Usage:
+  python3 scripts/video/check_licence_per_video.py            # gate, exit 1 on any FAIL
+  python3 scripts/video/check_licence_per_video.py --report    # exit 0, list only
+"""
+import argparse
+import collections
+import csv
+import glob
+import json
+import os
+import re
+import sys
+
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+VIDEO_MAP = os.path.join(REPO, "src", "lib", "video-map.json")
+SPECS = os.path.join(REPO, "video", "specs")
+TABLE = os.path.join(REPO, "video", "licences.tsv")
+
+MARKER = re.compile(r"\((CC[^)]{0,60}|MIT|BSD[^)]{0,30}|CC0[^)]{0,30}|Apache[^)]{0,20})\)")
+URI = re.compile(r"(creativecommons\.org/licenses/|opensource\.org/licenses/)")
+
+
+def norm(text):
+    return " ".join((text or "").split())
+
+
+def key_of_page(site):
+    """/book/<book>/<chapter>/<slug>/ -> (<book>, '<chapter>--<slug>' or '<chapter>')"""
+    parts = [p for p in site.split("/") if p]
+    if len(parts) < 4 or parts[0] != "book":
+        return None, None, None
+    book, chapter, slug = parts[1], parts[2], parts[3]
+    return book, chapter, slug
+
+
+def claims(spec, path):
+    """Every page key this spec can claim, by the same rule check_rows_have_specs uses."""
+    keys = set()
+    prov = (spec.get("provenance") or {}).get("page") or ""
+    if prov:
+        stem = os.path.basename(prov).rsplit(".", 1)[0]
+        keys.add(stem)
+    sid = spec.get("id") or ""
+    if sid:
+        tail = sid.split("/", 1)[1] if "/" in sid else sid
+        keys.add(tail.replace("/", "--"))
+    keys.add(os.path.basename(path)[:-5])
+    return keys
+
+
+def specs_by_key():
+    out = collections.defaultdict(list)
+    for path in sorted(glob.glob(os.path.join(SPECS, "**", "*.json"), recursive=True)):
+        with open(path, encoding="utf-8") as fh:
+            spec = json.load(fh)
+        for key in claims(spec, path):
+            out[(spec.get("book"), key)].append((path, spec))
+    return out
+
+
+def licence_rows():
+    rows = {}
+    with open(TABLE, encoding="utf-8") as fh:
+        for row in csv.DictReader(fh, delimiter="\t"):
+            rows[row["book_slug"]] = row
+    return rows
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--report", action="store_true", help="list findings, always exit 0")
+    args = ap.parse_args()
+
+    with open(VIDEO_MAP, encoding="utf-8") as fh:
+        videos = json.load(fh)["videos"]
+    index = specs_by_key()
+    licences = licence_rows()
+
+    failures = []
+    no_card = []
+    unverifiable = []
+    checked = 0
+
+    for site in sorted(videos):
+        book, chapter, slug = key_of_page(site)
+        if book is None:
+            continue
+        keys = ["%s--%s" % (chapter, slug)]
+        if slug == "index":
+            keys.append(chapter)
+        found = []
+        for key in keys:
+            found = index.get((book, key), [])
+            if found:
+                break
+        if not found:
+            unverifiable.append(site)
+            continue
+        checked += 1
+        # A page claimed by more than one spec is its own defect, reported by
+        # check_spec_pages.py. Here the page is judged by the claiming spec that
+        # carries a closing card, because that is the one whose card ships; the
+        # page has no card only when none of its specs has one.
+        path, spec, closing = None, None, []
+        for cand_path, cand_spec in found:
+            cand = [s for s in cand_spec.get("scenes", []) if s.get("template") == "closing"]
+            if cand:
+                path, spec, closing = cand_path, cand_spec, cand
+                break
+        if not closing:
+            names = ", ".join(os.path.basename(p) for p, _ in found)
+            no_card.append((site, names))
+            continue
+        note = norm(closing[-1].get("note") or "")
+        row = licences.get(book) or {}
+        required = norm(row.get("required_credit") or "")
+        marker_required = (row.get("marker_required") or "").strip()
+        licence_id = (row.get("licence_id") or "").strip()
+        if not required:
+            failures.append((site, "video/licences.tsv has no required_credit for %s" % book))
+            continue
+        if required and required not in note:
+            failures.append((site, "card does not print the book's credit line"))
+            continue
+        if marker_required and not MARKER.search(note):
+            failures.append((site, "card prints no licence marker, %s requires one" % book))
+            continue
+        if licence_id and licence_id != "none stated" and not URI.search(note):
+            failures.append((site, "card prints no licence URI, the source states %s" % licence_id))
+
+    print("checked %d of %d rows against their own spec" % (checked, len(videos)))
+    if unverifiable:
+        print("%d rows have no spec claiming them (unverifiable, see video/rows-without-specs.tsv):" % len(unverifiable))
+        for site in unverifiable:
+            print("  UNVERIFIABLE %s" % site)
+    if no_card:
+        print("%d rows whose spec carries no closing card at all:" % len(no_card))
+        for site, spec_name in no_card:
+            print("  NO-CARD %s (spec %s)" % (site, spec_name))
+    if failures:
+        print("%d rows fail their own closing card:" % len(failures))
+        for site, why in failures:
+            print("  FAIL %s - %s" % (site, why))
+    else:
+        print("no row fails its own closing card")
+    if args.report:
+        return 0
+    return 1 if (failures or no_card) else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

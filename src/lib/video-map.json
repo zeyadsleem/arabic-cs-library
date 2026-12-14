@@ -1061,12 +1061,12 @@
     },
     "/book/hono/concepts/index/": {
       "label": "الفيديو الثاني · الفلسفة: لماذا وُجد هونو",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--index-v4.mp4",
       "poster": "/media/hono/concepts--index-poster.jpg",
       "captions": "/media/hono/concepts--index.ar.vtt",
       "duration": "2:30",
-      "bytes": 3740093,
-      "sha256": "7fd921c1bdd4f03b922e6b79810caf6041e854b940821c3becd49e1bd6f022c3",
+      "bytes": 3673553,
+      "sha256": "74a40c88243045b65f407cb1f7f4d0af10eb27cc3ad84d451e890c33f3f3669c",
       "added": "2026-12-12"
     },
     "/book/hono/getting-started/basic/": {
@@ -1343,12 +1343,12 @@
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-our-axioms/": {
       "label": "الفصل الأول · الجزء الخامس · مسلَّماتنا",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-our-axioms.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch01-what-is-a-proof--sec-our-axioms-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-our-axioms-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch01-what-is-a-proof--sec-our-axioms.ar.vtt",
-      "duration": "1:29",
-      "bytes": 2323107,
-      "sha256": "363988b3045722b2e97cbe78bb481c73d53cb1a98a99916f74de4af310077ed3",
+      "duration": "1:28",
+      "bytes": 2434972,
+      "sha256": "4094a5a05cc127a46e03befb6a6d364733e9cf17e0626e0fa252a163e8c6d1a6",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/": {
@@ -1583,12 +1583,12 @@
     },
     "/book/missing-semester/course-shell/index/": {
       "label": "الفيديو الأول · نظرة عامة على المقرر والصدفة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--course-shell--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--course-shell--index-v2.mp4",
       "poster": "/media/missing-semester/course-shell--index-poster.jpg",
       "captions": "/media/missing-semester/course-shell--index.ar.vtt",
       "duration": "4:04",
-      "bytes": 8782497,
-      "sha256": "92db33f2f15dbe968e6304a5ff21761c12a8354b0971e5504f76ffa391436462",
+      "bytes": 8544724,
+      "sha256": "6d3973fa327c6eb7fcf5e6bbb59fa83ef25b15c4c86014553061b9d8d5f1a8fa",
       "added": "2026-12-12"
     },
     "/book/missing-semester/data-wrangling/index/": {
@@ -1623,12 +1623,12 @@
     },
     "/book/missing-semester/potpourri/index/": {
       "label": "الفيديو الحادي عشر · خليط من المواضيع",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--potpourri--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--potpourri--index-v2.mp4",
       "poster": "/media/missing-semester/potpourri--index-poster.jpg",
       "captions": "/media/missing-semester/potpourri--index.ar.vtt",
       "duration": "4:04",
-      "bytes": 6466338,
-      "sha256": "6c97bdbaa84346332d86645c0353c35ce76379010eb1d15289eaeface8d4a412",
+      "bytes": 6481581,
+      "sha256": "8d28601b3e891eef2eee44b8b6e3b4b81e900d975581ced683a9659c141493e6",
       "added": "2026-12-13"
     },
     "/book/missing-semester/qa/index/": {
@@ -2681,32 +2681,32 @@
     },
     "/book/select-star-sql/frontmatter/index/": {
       "label": "مقدمة الكتاب · تعلّم SQL بالقراءة والتمرين",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--frontmatter--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--frontmatter--index-v3.mp4",
       "poster": "/media/select-star-sql/frontmatter--index-poster.jpg",
       "captions": "/media/select-star-sql/frontmatter--index.ar.vtt",
       "duration": "3:06",
-      "bytes": 4469149,
-      "sha256": "35ef750a06f09402c4e33029429bc4863d48320be0b15535f7722978ffcfb15f",
+      "bytes": 4496870,
+      "sha256": "4b430a4d27e6bd3cfe4ff1ae79e3db028dad041498f0a5ea8bcced66718e3766",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/hiatuses/index/": {
       "label": "الفصل الرابع · انقطاعات التنفيذ",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--hiatuses--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--hiatuses--index-v3.mp4",
       "poster": "/media/select-star-sql/hiatuses--index-poster.jpg",
       "captions": "/media/select-star-sql/hiatuses--index.ar.vtt",
-      "duration": "3:24",
-      "bytes": 5231566,
-      "sha256": "def9c5f0200f23ffd9eef0b674da6a4d9bbfd539926238cd1f113b5fad050ad1",
+      "duration": "3:25",
+      "bytes": 5240049,
+      "sha256": "a4af1f865560170c99de3caff263840a6576c6c51e0751d6bd9f2f7bf09c1db5",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/innocence/index/": {
       "label": "الفصل الثالث · ادّعاءات البراءة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--innocence--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--innocence--index-v3.mp4",
       "poster": "/media/select-star-sql/innocence--index-poster.jpg",
       "captions": "/media/select-star-sql/innocence--index.ar.vtt",
-      "duration": "3:17",
-      "bytes": 4901004,
-      "sha256": "2d51a544ec21718af516586a44eaf88bf49104edf66ea1d66225f3327377c88b",
+      "duration": "3:18",
+      "bytes": 4903307,
+      "sha256": "233528b74ba380f374a38a524023fbfb4ff00a8cd69838c6cfbe9616c83b9d91",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/longtail/index/": {

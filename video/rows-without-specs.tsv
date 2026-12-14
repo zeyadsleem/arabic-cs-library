@@ -23,9 +23,6 @@
 /book/kinney/figma/index/
 /book/kinney/full-stack-typescript/index/
 /book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/
-/book/missing-semester/course-shell/index/
-/book/missing-semester/potpourri/index/
-/book/missing-semester/qa/index/
 /book/missing-semester/security/index/
 /book/nand2tetris-1/project01/index/
 /book/ostep/security-distributed/index/
@@ -42,3 +39,4 @@
 /book/backend-first-principles/concurrency/event-loops/
 /book/backend-first-principles/concurrency/green-threads/
 /book/backend-first-principles/object-storage-part-2/browser-uploads/
+/book/missing-semester/qa/index/
