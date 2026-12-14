@@ -1,197 +1,197 @@
 {
- "id": "hono/middleware-third-party--index",
- "book": "hono",
- "title": "Third-party Middleware (البرمجيات الوسيطة من طرف ثالث)",
- "head_left": "Hono Documentation (التوثيق الكامل)",
- "head_right": "Chapter by chapter · Third-party middleware (فصلًا فصلًا · الوسائط الخارجية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.859
- },
- "provenance": {
-  "page": "content-src/hono/middleware-third-party--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "hono-middleware-third-party-p01",
-   "eyebrow": "الوسائط الخارجية",
-   "eyebrow_en": "Third-party middleware",
-   "title": "ما يبنيه الآخرون",
-   "title_en": "Third-party Middleware",
-   "title_px": 118,
-   "byline": "فهرس كامل لما لا تشحنه هونو معها",
-   "lede": "أحد عشر قسمًا، وستة وستون حزمة، وكلها اختيارية.",
-   "stats": [
+  "id": "hono/middleware-third-party--index",
+  "book": "hono",
+  "title": "Third-party Middleware (البرمجيات الوسيطة من طرف ثالث)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Third-party middleware (فصلًا فصلًا · الوسائط الخارجية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.859
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-third-party--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "11",
-     "label": "قسمًا في الصفحة"
+      "template": "title",
+      "id": "hono-middleware-third-party-p01",
+      "eyebrow": "الوسائط الخارجية",
+      "eyebrow_en": "Third-party middleware",
+      "title": "ما يبنيه الآخرون",
+      "title_en": "Third-party Middleware",
+      "title_px": 118,
+      "byline": "فهرس كامل لما لا تشحنه هونو معها",
+      "lede": "أحد عشر قسمًا، وستة وستون حزمة، وكلها اختيارية.",
+      "stats": [
+        {
+          "value": "11",
+          "label": "قسمًا في الصفحة"
+        },
+        {
+          "value": "66",
+          "label": "حزمة خارجية"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "في هذا الفصل نخرج من الوسائط المدمجة إلى ما يبنيه الآخرون. والصفحة نفسها أقرب إلى فهرس منه إلى درس: أحد عشر قسمًا، وستة وستون حزمة، كلها اختيارية. والقاعدة واحدة: ما لا تشحنه هونو معها، تجده هنا."
     },
     {
-     "value": "66",
-     "label": "حزمة خارجية"
+      "template": "section",
+      "id": "hono-middleware-third-party-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "داخل الحزمة أم خارجها",
+      "title_en": "In the box, or out of it",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 22,
+      "items": [
+        "الوسيط المدمج يأتي داخل حزمة هونو نفسها",
+        "والخارجي حزمة منفصلة تعتمد على مكتبات أخرى",
+        "معظمها مجموع في مستودع honojs/middleware",
+        "وتثبيتها اختياري تمامًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "الوسيط المدمج يأتي داخل الحزمة نفسها. أما الوسيط الخارجي فحزمة منفصلة، يعتمد معظمها على مكتبات أخرى. ومعظم هذه الحزم مجموع في مستودع واحد اسمه honojs/middleware. وتثبيتها اختياري تمامًا، فلا تدفع ثمن ما لا تستخدمه."
+    },
+    {
+      "template": "section",
+      "id": "hono-middleware-third-party-p03",
+      "kicker": "القسم الأول",
+      "kicker_en": "Authentication",
+      "title": "المصادقة",
+      "title_en": "Authentication, eleven ways",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "Clerk و Auth.js للجلسات الجاهزة",
+        "ومزوّدو OAuth و OIDC",
+        "و خدمة Access من Cloudflare للشبكات الخاصة",
+        "و Stytch و Firebase و SSOJet",
+        "أحد عشر خيارًا في قسم واحد"
+      ],
+      "reveal_at": "auto",
+      "narration": "قسم المصادقة أكبر ما في الصفحة تقريبًا: أحد عشر خيارًا. فيه Clerk و Auth.js للجلسات الجاهزة، ومزوّدو OAuth و OIDC. و Cloudflare Access للشبكات الخاصة، ثم Stytch و Firebase و SSOJet. اختر واحدًا يناسب منصّتك، ولا تجمع اثنين على المسار نفسه."
+    },
+    {
+      "template": "section",
+      "id": "hono-middleware-third-party-p04",
+      "kicker": "القسم الثاني",
+      "kicker_en": "Validators",
+      "title": "المدقّقات",
+      "title_en": "Validators, and one standard",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "Zod أشهرها، وبجانبه Valibot و TypeBox",
+        "و ArkType و Typia و Ajv",
+        "ومعظمها يتكلّم معيارًا موحّدًا للتحقّق",
+        "فالمدقّق تفصيل يمكن تبديله"
+      ],
+      "reveal_at": "auto",
+      "narration": "وقسم المدقّقات أحد عشر خيارًا أيضًا. Zod أشهرها، وبجانبه Valibot و TypeBox و ArkType و Typia. والأهم أن معظمها صار يتكلّم Standard Schema، فالمدقّق يصير تفصيلًا يمكنك تبديله بلا أن تعيد كتابة الوسيط."
+    },
+    {
+      "template": "section",
+      "id": "hono-middleware-third-party-p05",
+      "kicker": "القسم الثالث",
+      "kicker_en": "OpenAPI",
+      "title": "من المخطّط إلى المستند",
+      "title_en": "OpenAPI, six pieces",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 22,
+      "items": [
+        "Zod يبني مستند OpenAPI من مخطّطاتك",
+        "و Scalar يعرضه للقارئ في صفحة واحدة",
+        "ومعه محرّر Swagger",
+        "ستة خيارات فقط"
+      ],
+      "reveal_at": "auto",
+      "narration": "قسم OpenAPI أصغر: ستة خيارات. Zod OpenAPI و Hono OpenAPI يبنيان المستند من المخطّطات التي كتبتها أصلًا. و Scalar و Swagger UI يعرضان ذلك المستند للقارئ، ومعهما محرّر Swagger."
+    },
+    {
+      "template": "section",
+      "id": "hono-middleware-third-party-p06",
+      "kicker": "القسم الرابع",
+      "kicker_en": "Monitoring and tracing",
+      "title": "من يرى الطلب",
+      "title_en": "Monitoring, from inside",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "Sentry للأخطاء، و OpenTelemetry للتتبع",
+        "و Prometheus للمقاييس",
+        "و Pino و LogTape للسجلات",
+        "كلها ترى الطلب من داخل الوسيط"
+      ],
+      "reveal_at": "auto",
+      "narration": "ثم المراقبة والتتبع: سبعة خيارات. Sentry للأخطاء، و OpenTelemetry للتتبع، و Prometheus للمقاييس، و Pino و LogTape للسجلات. وكلها ترى الطلب من داخل الوسيط، فلا تحتاج أن تلوّث معالجك بسطور القياس."
+    },
+    {
+      "template": "section",
+      "id": "hono-middleware-third-party-p07",
+      "kicker": "الباقي",
+      "kicker_en": "The rest",
+      "title": "أقسام صغيرة",
+      "title_en": "The smaller shelves",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "خوادم GraphQL و tRPC و oRPC",
+        "ومحوّلان: Bun و esbuild",
+        "وعارضات: Qwik و React",
+        "وطابور وتدويل، ثم الأدوات: سبعة عشر خيارًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "والباقي أقسام صغيرة. خوادم GraphQL و tRPC و oRPC، ومحوّلان لـ Bun و esbuild، ومسار لعارضات React و Qwik City. ثم الطابور والتدويل، وأخيرًا قسم الأدوات، وهو أكبر من قسم المصادقة. فيه سبعة عشر خيارًا، من الجلسة إلى تحديد المعدّل."
+    },
+    {
+      "template": "takeaway",
+      "id": "hono-middleware-third-party-p08",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "نواة صغيرة عن قصد",
+      "title_en": "A small core, by design",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "ما تحتاجه يُبنى خارج النواة",
+        "فلا تُثبّت حزمة قبل أن تحتاجها",
+        "والخارجي يركّب مثل المدمج، بالقواعد نفسها"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: نواة هونو صغيرة عن قصد، وما تحتاجه يُبنى خارجها. فلا تُثبّت حزمة قبل أن تحتاجها، وتذكّر أن الوسيط الخارجي يركّب مثل المدمج تمامًا، ويخضع للقواعد نفسها."
+    },
+    {
+      "template": "closing",
+      "id": "hono-middleware-third-party-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مساعد Accepts",
+      "title_en": "The Accepts helper",
+      "title_px": 104,
+      "byline": "الصفحة التالية · مساعد Accepts",
+      "url": "/book/hono/helpers/index/",
+      "note": "Hono Docs — hono.dev (MIT)",
+      "reveal_at": "auto",
+      "narration": "وفي الفصل التالي نعود إلى ما تشحنه هونو معها: المساعدات. ونبدأ بواحد يقرأ ترويسة Accept ويختار منها شكل الردّ."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "في هذا الفصل نخرج من الوسائط المدمجة إلى ما يبنيه الآخرون. والصفحة نفسها أقرب إلى فهرس منه إلى درس: أحد عشر قسمًا، وستة وستون حزمة، كلها اختيارية. والقاعدة واحدة: ما لا تشحنه هونو معها، تجده هنا."
-  },
-  {
-   "template": "section",
-   "id": "hono-middleware-third-party-p02",
-   "kicker": "التعريف",
-   "kicker_en": "The definition",
-   "title": "داخل الحزمة أم خارجها",
-   "title_en": "In the box, or out of it",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 22,
-   "items": [
-    "الوسيط المدمج يأتي داخل حزمة هونو نفسها",
-    "والخارجي حزمة منفصلة تعتمد على مكتبات أخرى",
-    "معظمها مجموع في مستودع honojs/middleware",
-    "وتثبيتها اختياري تمامًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "الوسيط المدمج يأتي داخل الحزمة نفسها. أما الوسيط الخارجي فحزمة منفصلة، يعتمد معظمها على مكتبات أخرى. ومعظم هذه الحزم مجموع في مستودع واحد اسمه honojs/middleware. وتثبيتها اختياري تمامًا، فلا تدفع ثمن ما لا تستخدمه."
-  },
-  {
-   "template": "section",
-   "id": "hono-middleware-third-party-p03",
-   "kicker": "القسم الأول",
-   "kicker_en": "Authentication",
-   "title": "المصادقة",
-   "title_en": "Authentication, eleven ways",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "Clerk و Auth.js للجلسات الجاهزة",
-    "ومزوّدو OAuth و OIDC",
-    "و خدمة Access من Cloudflare للشبكات الخاصة",
-    "و Stytch و Firebase و SSOJet",
-    "أحد عشر خيارًا في قسم واحد"
-   ],
-   "reveal_at": "auto",
-   "narration": "قسم المصادقة أكبر ما في الصفحة تقريبًا: أحد عشر خيارًا. فيه Clerk و Auth.js للجلسات الجاهزة، ومزوّدو OAuth و OIDC. و Cloudflare Access للشبكات الخاصة، ثم Stytch و Firebase و SSOJet. اختر واحدًا يناسب منصّتك، ولا تجمع اثنين على المسار نفسه."
-  },
-  {
-   "template": "section",
-   "id": "hono-middleware-third-party-p04",
-   "kicker": "القسم الثاني",
-   "kicker_en": "Validators",
-   "title": "المدقّقات",
-   "title_en": "Validators, and one standard",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "Zod أشهرها، وبجانبه Valibot و TypeBox",
-    "و ArkType و Typia و Ajv",
-    "ومعظمها يتكلّم معيارًا موحّدًا للتحقّق",
-    "فالمدقّق تفصيل يمكن تبديله"
-   ],
-   "reveal_at": "auto",
-   "narration": "وقسم المدقّقات أحد عشر خيارًا أيضًا. Zod أشهرها، وبجانبه Valibot و TypeBox و ArkType و Typia. والأهم أن معظمها صار يتكلّم Standard Schema، فالمدقّق يصير تفصيلًا يمكنك تبديله بلا أن تعيد كتابة الوسيط."
-  },
-  {
-   "template": "section",
-   "id": "hono-middleware-third-party-p05",
-   "kicker": "القسم الثالث",
-   "kicker_en": "OpenAPI",
-   "title": "من المخطّط إلى المستند",
-   "title_en": "OpenAPI, six pieces",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 22,
-   "items": [
-    "Zod يبني مستند OpenAPI من مخطّطاتك",
-    "و Scalar يعرضه للقارئ في صفحة واحدة",
-    "ومعه محرّر Swagger",
-    "ستة خيارات فقط"
-   ],
-   "reveal_at": "auto",
-   "narration": "قسم OpenAPI أصغر: ستة خيارات. Zod OpenAPI و Hono OpenAPI يبنيان المستند من المخطّطات التي كتبتها أصلًا. و Scalar و Swagger UI يعرضان ذلك المستند للقارئ، ومعهما محرّر Swagger."
-  },
-  {
-   "template": "section",
-   "id": "hono-middleware-third-party-p06",
-   "kicker": "القسم الرابع",
-   "kicker_en": "Monitoring and tracing",
-   "title": "من يرى الطلب",
-   "title_en": "Monitoring, from inside",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "Sentry للأخطاء، و OpenTelemetry للتتبع",
-    "و Prometheus للمقاييس",
-    "و Pino و LogTape للسجلات",
-    "كلها ترى الطلب من داخل الوسيط"
-   ],
-   "reveal_at": "auto",
-   "narration": "ثم المراقبة والتتبع: سبعة خيارات. Sentry للأخطاء، و OpenTelemetry للتتبع، و Prometheus للمقاييس، و Pino و LogTape للسجلات. وكلها ترى الطلب من داخل الوسيط، فلا تحتاج أن تلوّث معالجك بسطور القياس."
-  },
-  {
-   "template": "section",
-   "id": "hono-middleware-third-party-p07",
-   "kicker": "الباقي",
-   "kicker_en": "The rest",
-   "title": "أقسام صغيرة",
-   "title_en": "The smaller shelves",
-   "title_px": 88,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "خوادم GraphQL و tRPC و oRPC",
-    "ومحوّلان: Bun و esbuild",
-    "وعارضات: Qwik و React",
-    "وطابور وتدويل، ثم الأدوات: سبعة عشر خيارًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "والباقي أقسام صغيرة. خوادم GraphQL و tRPC و oRPC، ومحوّلان لـ Bun و esbuild، ومسار لعارضات React و Qwik City. ثم الطابور والتدويل، وأخيرًا قسم الأدوات، وهو أكبر من قسم المصادقة. فيه سبعة عشر خيارًا، من الجلسة إلى تحديد المعدّل."
-  },
-  {
-   "template": "takeaway",
-   "id": "hono-middleware-third-party-p08",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "نواة صغيرة عن قصد",
-   "title_en": "A small core, by design",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "ما تحتاجه يُبنى خارج النواة",
-    "فلا تُثبّت حزمة قبل أن تحتاجها",
-    "والخارجي يركّب مثل المدمج، بالقواعد نفسها"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: نواة هونو صغيرة عن قصد، وما تحتاجه يُبنى خارجها. فلا تُثبّت حزمة قبل أن تحتاجها، وتذكّر أن الوسيط الخارجي يركّب مثل المدمج تمامًا، ويخضع للقواعد نفسها."
-  },
-  {
-   "template": "closing",
-   "id": "hono-middleware-third-party-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مساعد Accepts",
-   "title_en": "The Accepts helper",
-   "title_px": 104,
-   "byline": "الصفحة التالية · مساعد Accepts",
-   "url": "/book/hono/helpers/index/",
-   "note": "Hono Docs — hono.dev",
-   "reveal_at": "auto",
-   "narration": "وفي الفصل التالي نعود إلى ما تشحنه هونو معها: المساعدات. ونبدأ بواحد يقرأ ترويسة Accept ويختار منها شكل الردّ."
-  }
- ]
+  ]
 }

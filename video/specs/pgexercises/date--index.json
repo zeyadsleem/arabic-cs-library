@@ -13,7 +13,10 @@
     1920,
     1080
   ],
-  "poster": {"scene": 0, "at": 2.015},
+  "poster": {
+    "scene": 0,
+    "at": 2.015
+  },
   "provenance": {
     "page": "content/pgexercises/date--index.md",
     "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
@@ -213,7 +216,7 @@
       "title_px": 88,
       "byline": "",
       "url": "/book/sql-mystery/index/index/",
-      "note": "pgexercises",
+      "note": "pgexercises (CC BY-SA 3.0)",
       "reveal_at": "auto",
       "duration": 19,
       "narration": "بهذا ينتهي كتاب تمارين PostgreSQL. وإن أردت أن تختبر ما تعلمته، فلغز جريمة SQL قضية تحلها باستعلاماتك. تابع معنا."

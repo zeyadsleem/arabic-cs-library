@@ -235,7 +235,7 @@
       "title": "نظام الوحدات",
       "byline": "Chapter 2: The module system (الفصل 2: نظام الوحدات)",
       "url": "https://ocaml.org/manual/5.5/",
-      "note": "دليل لغة OCaml · INRIA ومساهمو OCaml",
+      "note": "دليل لغة OCaml · INRIA ومساهمو OCaml (CC BY-SA 4.0)",
       "duration": 20.0,
       "reveal_at": "auto",
       "narration": "هذا الفصل يفتح الكتاب كله. في الفصل الثاني ننتقل إلى نظام الوحدات، وهو ما يبني به OCaml البرامج الكبيرة من أجزاء صغيرة. والدليل كامل على موقع ocaml.org."
