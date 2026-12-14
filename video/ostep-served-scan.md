@@ -36,6 +36,11 @@ band found automatically, and eleven of the twelve read cleanly there. The eight
 positive and four negatives were read by eye on the frame itself, and the two pages
 whose last frame is not a closing card were read by eye as well.
 
+A no-marker row was only counted once its line had been re-read with the text band
+found automatically. The fixed band alone is not sufficient: 51 of the 53 no-marker rows
+read as garbage at the fixed band, and a garbled read and a genuine absence look identical
+in a table. All 51 were re-read, and all 51 returned the credit line with no marker.
+
 ## The eight
 
 | page | archive file | item |
