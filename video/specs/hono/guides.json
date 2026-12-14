@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 4.2
+  "at": 1.952
  },
  "provenance": {
   "page": "content-src/hono/guides--index.md",
@@ -192,7 +192,7 @@
    "title": "واجهة البرمجة: التطبيق",
    "title_en": "The API: the app",
    "title_px": 92,
-   "byline": "الفصل السابع · واجهة البرمجة",
+   "byline": "الصفحة التالية · App - Hono",
    "url": "/book/hono/api/hono/",
    "note": "Hono Docs — hono.dev",
    "reveal_at": "auto",

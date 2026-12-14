@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 4.2
+  "at": 2.094
  },
  "provenance": {
   "page": "content-src/hono/helpers--index.md",
@@ -183,7 +183,7 @@
    "title": "الترحيل إلى الإصدار الخامس",
    "title_en": "Migrating to v5",
    "title_px": 88,
-   "byline": "الفصل السادس · الأدلة",
+   "byline": "الصفحة التالية · الترحيل إلى v5",
    "url": "/book/hono/guides/index/",
    "note": "Hono Docs — hono.dev",
    "reveal_at": "auto",

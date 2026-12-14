@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 4.2
+  "at": 3.376
  },
  "provenance": {
   "page": "content-src/hono/agents--index.md",
@@ -191,7 +191,7 @@
    "title": "سطر أوامر هونو",
    "title_en": "Hono CLI",
    "title_px": 96,
-   "byline": "الفصل الثامن · القسم الثاني",
+   "byline": "الصفحة التالية · Hono CLI",
    "url": "/book/hono/agents/cli/",
    "note": "Hono Docs — hono.dev",
    "reveal_at": "auto",

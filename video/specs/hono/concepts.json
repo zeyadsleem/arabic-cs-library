@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 4.2
+  "at": 3.876
  },
  "provenance": {
   "page": "content-src/hono/concepts--index.md",
@@ -164,7 +164,7 @@
    "title": "وسيط المصادقة الأساسية",
    "title_en": "The Basic Auth middleware",
    "title_px": 96,
-   "byline": "الفصل الثالث · الوسائط المدمجة",
+   "byline": "الصفحة التالية · البرمجية الوسيطة Basic Auth",
    "url": "/book/hono/middleware-builtin/index/",
    "note": "Hono Docs — hono.dev",
    "reveal_at": "auto",

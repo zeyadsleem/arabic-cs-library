@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 4.2
+  "at": 4.235
  },
  "provenance": {
   "page": "content-src/hono/middleware-builtin--index.md",
@@ -189,7 +189,7 @@
    "title": "وسائط من طرف ثالث",
    "title_en": "Third-party middleware",
    "title_px": 96,
-   "byline": "الفصل الرابع · الوسائط الخارجية",
+   "byline": "الصفحة التالية · برمجيات وسيطة من طرف ثالث",
    "url": "/book/hono/middleware-third-party/index/",
    "note": "Hono Docs — hono.dev",
    "reveal_at": "auto",
