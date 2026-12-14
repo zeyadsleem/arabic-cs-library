@@ -2620,12 +2620,12 @@
     },
     "/book/pgexercises/date/index/": {
       "label": "الفيديو السادس · العمل مع الطوابع الزمنية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--date--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--date--index-v2.mp4",
       "poster": "/media/pgexercises/date--index-poster.jpg",
       "captions": "/media/pgexercises/date--index.ar.vtt",
-      "duration": "2:42",
-      "bytes": 4356271,
-      "sha256": "03db45361fa13dfe7fccd0ca4f9beebae100223950a974bc13fd2be1c988fe5e",
+      "duration": "2:43",
+      "bytes": 4419093,
+      "sha256": "73bb4cb5713d16c0ce781840d1fc4ee1c6a9bb464ae700aa06d2ae17015d4c4d",
       "added": "2026-12-12"
     },
     "/book/pgexercises/joins/index/": {
@@ -2742,12 +2742,12 @@
     },
     "/book/sql-mystery/walkthrough/index/": {
       "label": "الفيديو الأول · شرح تفصيلي للمبتدئين",
-      "src": "https://archive.org/download/arabic-cs-library-videos/sql-mystery--walkthrough--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sql-mystery--walkthrough--index-v2.mp4",
       "poster": "/media/sql-mystery/walkthrough--index-poster.jpg",
       "captions": "/media/sql-mystery/walkthrough--index.ar.vtt",
-      "duration": "2:36",
-      "bytes": 4195466,
-      "sha256": "e47d64c6603a4d9a376b4425be327026846d06067cc3b232444ca02e6448f986",
+      "duration": "2:37",
+      "bytes": 4287122,
+      "sha256": "9549a4359810b97d5296fd417b36143f14ad3e3d521dd29ad1c92e11d7bf47d8",
       "added": "2026-12-12"
     },
     "/book/tanstack-form/form/index/": {
