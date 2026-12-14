@@ -963,3 +963,29 @@ error rather than a clean row.
 
 Frames: `/downloads/card-cloud-bottom.png` and `/downloads/card-platform-bottom.png` carry
 the two URL strings above at 2x, read 2026-12-14.
+
+## The mathematics-for-cs and mit-6100l spec sets arrive twice, and the second copy is not wanted (2026-12-14)
+
+Three branches sent specs for pages main already covers under another filename. They were
+refused, and a later agent must not re-import them:
+
+- `video/specs/mathematics-for-cs/5-0-overview.json` and its seventeen siblings (`5-2`,
+  `5-3`, `6-0`, `6-3`, `6-4`, `7-0`, `7-3`, `7-5`, `7-6-3`, `8-0`, `8-1-4`, `8-3`, `9-0`,
+  `9-2-1`, `9-6`, `9-11`, `9-12`) duplicate the `ch05-induction-1`, `ch06-state-machines-1`,
+  `ch07-recursive-data-types-2`, `ch08-infinite-sets-1` and `ch09-number-theory-1` families
+  that are already here.
+- `video/specs/mit-6100l/lecture-22.json` and `lecture-23.json` duplicate
+  `lecture-22-big-oh-and-theta.json` and `lecture-23-complexity-classes.json`;
+  `lecture-02-strings-io-branching.json` carries the same spec id as `lecture-02.json`.
+- `video/specs/use-the-index-luke/sql-anatomy-slow-indexes--index.json` and
+  `sql-where-clause-the-equals-operator-primary-keys--index.json` duplicate the same names
+  without the `--index` suffix.
+
+The rule that settles it: the spec that stays is the one a live row already points at, and a
+duplicate arriving from a branch has no row behind it. Replacing a spec a row points at is a
+deliberate act with its own gate run, never something that rides in on an additions-only patch.
+
+`check_spec_pages` is the check that sees it: applying those 26 files took the tree from 1 page
+claimed twice to 23, and dropping them put it back. A future bundle from these branches will
+carry them again, because the branches still have them; refuse them the same way rather than
+resolving which copy is newer.
