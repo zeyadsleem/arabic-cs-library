@@ -1226,13 +1226,51 @@ def note_isolates_direction(scene):
     return bool(re.search(r'dir\s*=\s*"(?:auto|rtl|ltr)"', note_element(scene)))
 
 
-def head_chapter_notes(spec, numbering_state):
-    """A head must not print a chapter number for a book that numbers nothing.
+_AR_ORDINALS = {
+    "الأول", "الاول", "الأولى", "الحادي", "الحادية", "الثاني", "الثانية", "الثالث", "الثالثة",
+    "الرابع", "الرابعة", "الخامس", "الخامسة", "السادس", "السادسة", "السابع", "السابعة",
+    "الثامن", "الثامنة", "التاسع", "التاسعة", "العاشر", "العاشرة", "العشرون", "العشرين",
+}
+_EN_ORDINALS = {
+    "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
+    "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen",
+    "eighteen", "nineteen", "twenty", "first", "second", "third", "fourth", "fifth",
+    "sixth", "seventh", "eighth", "ninth", "tenth",
+}
 
-    500 Lines or Less named its chapters and numbered nothing, and a head drew
-    "Chapter 1" for it: an ordinal the book never gives, which no reader can check
-    against anything, and which passed every gate there was because it was invented
-    rather than wrong.
+
+def chapter_number_in(text):
+    """The chapter number a line prints, in digits or as a word, or ''.
+
+    Arabic prints chapter numbers as words far more often than as digits: hono's
+    cards read الفصل السادس, and a check that only looked for digits saw nothing.
+    """
+    text = (text or "").strip()
+    if not text:
+        return ""
+    words = "|".join(sorted(_EN_ORDINALS, key=len, reverse=True))
+    m = re.search(r"\bChapter\s+(\d+|" + words + r")\b", text, re.IGNORECASE)
+    if m:
+        return m.group(0)
+    m = re.search(r"الفصل\s+([\u0660-\u0669\d]+|[^\s·،,]+)", text)
+    if m:
+        token = m.group(1)
+        if token.isdigit() or re.match(r"^[\u0660-\u0669]+$", token) or token in _AR_ORDINALS:
+            return "الفصل " + token
+    return ""
+
+
+def head_chapter_notes(spec, numbering_state):
+    """A card must not print a chapter number for a book that numbers nothing.
+
+    Two books gave this check its shape. 500 Lines or Less named its chapters and
+    numbered nothing, and a head drew "Chapter 1" for it. hono numbers nothing at
+    all: its builder found zero occurrences of الفصل and zero "Chapter N" anywhere in
+    the book, and the numbers its cards printed came from the order of chapters in
+    our own content/hono-structure.json, which is our ordering and not the book's.
+
+    Three books, three builders, one habit: numbering from our structure because the
+    book offered no number. That is why this reads a table rather than inferring.
 
     The state comes from video/chapter-numbering.tsv, one row per book, confirmed by
     that book's own builder from that book's own contents. Only not-numbered
@@ -1240,19 +1278,28 @@ def head_chapter_notes(spec, numbering_state):
     produces nothing at all, so the lint cannot go red on a book we have not asked
     about; numbered and partly-numbered produce nothing either. The table is the
     authority and this check is the backstop, so a wrong row passes clean.
+
+    Read the running heads and the closing card's byline, in digits or in words: a
+    chapter number spelled الفصل السادس is the same defect as Chapter 6.
     """
     if (numbering_state or "").strip().lower() != "not-numbered":
         return []
     book = spec.get("book")
     notes = []
     for key in ("head_left", "head_right"):
-        text = (spec.get(key) or "").strip()
-        if not text:
-            continue
-        m = re.search(r"\bChapter\s+\d+|الفصل\s+[\u0660-\u0669\d]+", text)
-        if m:
-            notes.append(f"{key} prints {m.group(0)!r} but {book} numbers nothing "
+        found = chapter_number_in(spec.get(key))
+        if found:
+            notes.append(f"{key} prints {found!r} but {book} numbers nothing "
                          f"(video/chapter-numbering.tsv), so that chapter number is invented")
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        for field in ("byline", "title"):
+            found = chapter_number_in(scene.get(field))
+            if found:
+                notes.append(f"{scene.get('id', '?')}: the closing {field} prints {found!r} but {book} "
+                             f"numbers nothing (video/chapter-numbering.tsv), so that chapter number is "
+                             f"invented")
     return notes
 
 

@@ -45,7 +45,7 @@ go-production	go-production	unknown			not-numbered	no numbering found in keys, t
 go-style	go-style	unknown			numbered	page titles carry numbers
 go-tasker	go-tasker	unknown			numbered	4 chapter key(s) numbered, e.g. part1; page titles carry numbers
 hello-algo	hello-algo	numbered	sources/hello-algo/mkdocs.yml nav: "Chapter 0. Preface", "Chapter 1. Encounter with Algorithms", sections 0.1, 1.1 ... The opening page "Before Starting" is left unnumbered by design.	main, 14 Dec 04:23, from fetching two of that book's own pages	numbered	THE HELLO-ALGO CASE: its page titles carry no numbers at all (fetched: "Classification of Data Structures (تصنيف بنى البيانات)" and "Algorithm Efficiency Evaluation (تقييم كفاءة الخوارزمية)"), while its nav numbers every chapter. A survey that reads page titles calls this book unnumbered, which is how a builder filled the gap with its own count.
-hono	hono	unknown			numbered	page titles carry numbers
+hono	hono	not-numbered	the builder checked the whole corpus: zero occurrences of الفصل, zero "Chapter N", and every page unnumbered. The earlier survey reading of numbered rested on the version number in "Migrating to v5" and nothing else.	that book's builder, relayed by main 14 Dec 04:24	not-numbered	EXPENSIVE CASE: the numbers its cards printed came from the order of chapters in our own content/hono-structure.json, which is our ordering and not the book's. Seven cards print a chapter number; six were replacements sent to the pipeline an hour ago and have been pulled out of its queue with their staged copies deleted, so none goes up. The builder is rebuilding all seven with the ordinal dropped and the destination named instead.
 how-to-write-go-code	how-to-write-go-code	unknown			not-numbered	no numbering found in keys, titles, pages or heads
 hpbn	hpbn	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (1)
 introtcs	introtcs	unknown			numbered	26 chapter key(s) numbered, e.g. lec_00_0_preface; page titles carry numbers
@@ -73,5 +73,5 @@ sicp	sicp	unknown			numbered	page titles carry numbers
 sql-mystery	sql-mystery	unknown			not-numbered	no numbering found in keys, titles, pages or heads
 tanstack-form	tanstack-form	unknown			not-numbered	no numbering found in keys, titles, pages or heads
 tanstack-router	tanstack-router	unknown			not-numbered	no numbering found in keys, titles, pages or heads
-use-the-index-luke	use-the-index-luke	unknown			numbered	page titles carry numbers
+use-the-index-luke	use-the-index-luke	numbered	the book own prose, which prints chapter numbers beside chapter titles: "الفصل 1، «تشريح فهرس SQL»", "الفصل 3، «الأداء وقابلية التوسع»", "الفصل 8، «تعديل البيانات»"; the figure numbers agree and pin which chapter is which ("الشكل 3.2" in scalability, "الشكل 4.1" in sort-merge), and the preface is deliberately not counted.	that book's builder, relayed by main 14 Dec 04:24	numbered	the strongest confirmation in the table: the book states its own structure in words, not in a key or a page title
 xv6	xv6	unknown			unknown	1 spec head(s) print a chapter number (1)

@@ -110,6 +110,17 @@ class HeadChapterInvention(unittest.TestCase):
     def test_a_book_with_no_row_is_quiet(self):
         self.assertEqual(qc.head_chapter_notes({"book": "somewhere", "head_right": "Chapter 4 · X"}, ""), [])
 
+    def test_an_arabic_ordinal_in_a_closing_byline_is_flagged(self):
+        notes = qc.head_chapter_notes({"book": "hono", "scenes": [
+            {"id": "c1", "template": "closing", "byline": "الفصل السادس · الأدلة"}]}, "not-numbered")
+        self.assertEqual(len(notes), 1)
+        self.assertIn("closing byline", notes[0])
+
+    def test_a_version_number_is_not_a_chapter_number(self):
+        notes = qc.head_chapter_notes({"book": "hono", "scenes": [
+            {"id": "c1", "template": "closing", "byline": "الإصدار الخامس · الأدلة"}]}, "not-numbered")
+        self.assertEqual(notes, [])
+
     def test_partly_numbered_is_quiet(self):
         self.assertEqual(qc.head_chapter_notes({"book": "somewhere", "head_right": "Chapter 4 · X"},
                                                "partly-numbered"), [])
