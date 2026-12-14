@@ -197,10 +197,10 @@
    "eyebrow_en": "Next",
    "title": "التلوين",
    "title_en": "Coloring",
-   "title_px": 92,
+   "title_px": 96,
    "byline": "القسم ١٢٫٦",
    "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-coloring/",
-   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
    "narration": "صار عندك رسمًا بلا اتجاه، ودرجات، ومشيًا، ومسألة تشابه. والجزء التالي يقلب الحافة من تآلف إلى تعارض: جدولة الامتحانات وتلوين الرؤوس.",
    "reveal_at": "auto",
    "duration": 13
