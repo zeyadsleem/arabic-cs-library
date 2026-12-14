@@ -2209,12 +2209,12 @@
     },
     "/book/ostep/cpu-mechanisms/index/": {
       "label": "الفيديو السادس · الآلية: التنفيذ المباشر المحدود",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-mechanisms--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--cpu-mechanisms--index-v2.mp4",
       "poster": "/media/ostep/cpu-mechanisms--index-poster.jpg",
       "captions": "/media/ostep/cpu-mechanisms--index.ar.vtt",
       "duration": "3:21",
-      "bytes": 5463765,
-      "sha256": "20cdb9a722845a9c09d1b99b7e23ab42f79544d039b044a6543df97b49c61487",
+      "bytes": 5462986,
+      "sha256": "eab46ece739e005cf87c34a4aca54d23881e038ad7283684e8ec2acda27392bd",
       "added": "2026-12-13"
     },
     "/book/ostep/cpu-sched-lottery/index/": {
