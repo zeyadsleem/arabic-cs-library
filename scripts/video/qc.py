@@ -1629,9 +1629,29 @@ def gate_closing_number(spec, page_titles):
 
 _LICENCE_MARKER = re.compile(r"CC BY|CC-BY|MIT|BSD|GPL|Apache|CC0|licen|\u062a\u0631\u062e\u064a\u0635|\u0645\u0631\u062e", re.IGNORECASE)
 
+# The ruled ways of saying a source grants no licence. They contain the same Arabic stem
+# as a licence marker (\u062a\u0631\u062e\u064a\u0635), so they are stripped before the marker search:
+# a phrase saying there is no licence is the opposite of a claim. Stripping the exact
+# phrases rather than loosening the regex keeps a real marker visible, so a card that
+# prints "no licence" and also prints CC BY-NC-ND still fails, which is the case worth
+# catching. Only these exact strings, so a false claim cannot hide behind the word \u0644\u0627.
+_NO_LICENCE_PHRASES = ("\u0627\u0644\u0645\u0635\u062f\u0631 \u0644\u0627 \u064a\u0630\u0643\u0631 \u062a\u0631\u062e\u064a\u0635\u064b\u0627", "\u0628\u0644\u0627 \u062a\u0631\u062e\u064a\u0635")
+
 
 def _licence_norm(text):
     return re.sub(r"[\s\-]+", " ", (text or "")).strip().casefold()
+
+
+def _strip_no_licence(text):
+    """Remove the ruled no-licence phrases, leaving any real licence marker in place."""
+    out = text or ""
+    for phrase in _NO_LICENCE_PHRASES:
+        out = out.replace(phrase, " ")
+    return out
+
+
+def _says_no_licence(text):
+    return any(phrase in (text or "") for phrase in _NO_LICENCE_PHRASES)
 
 
 LICENCES_TSV = os.path.normpath(os.path.join(
@@ -1750,15 +1770,21 @@ def gate_licence_line(spec, licences):
         if scene.get("template") != "closing":
             continue
         note = (scene.get("note") or "").strip()
+        claim = _strip_no_licence(note)
         if not note:
             problems.append(
                 f"{scene.get('id', '?')}: the closing card carries no licence line. {book} grants "
                 f"{marker or 'no licence'} and the card must name the source and its licence.")
-        elif marker and _licence_norm(marker) not in _licence_norm(note):
+        elif marker and _says_no_licence(note):
+            problems.append(
+                f"{scene.get('id', '?')}: the closing card says there is no licence and also "
+                f"carries a licence marker. {book}'s own statement grants {marker}, so the "
+                f"no-licence line does not belong on the card.")
+        elif marker and _licence_norm(marker) not in _licence_norm(claim):
             problems.append(
                 f"{scene.get('id', '?')}: the closing card prints {note!r} but {book}'s own statement "
                 f"grants {marker}, so the marker {marker} belongs on the card.")
-        elif not marker and _LICENCE_MARKER.search(note):
+        elif not marker and _LICENCE_MARKER.search(claim):
             problems.append(
                 f"{scene.get('id', '?')}: the closing card prints {note!r}, which claims a licence. "
                 f"{book}'s own statement grants none, so the card prints the source and authors only.")

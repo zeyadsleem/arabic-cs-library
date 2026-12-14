@@ -188,3 +188,41 @@ class ClosingCardBilingual(unittest.TestCase):
     def test_the_card_without_the_line_renders_no_english_div(self):
         html = scenes.closing(self.spec()["scenes"][1])
         self.assertNotIn('class="title-en"', html)
+
+
+class NoLicenceLine(unittest.TestCase):
+    """A phrase saying there is no licence is the opposite of a claim."""
+
+    LICENCES = {"nolic": {"marker": "", "status": "source states nothing"},
+                "licensed": {"marker": "(CC BY 3.0)", "status": "agrees"}}
+
+    def closing(self, book, note):
+        return {"book": book,
+                "scenes": [{"id": "s1", "template": "closing", "note": note}]}
+
+    def test_ruled_no_licence_line_passes(self):
+        found = qc.gate_licence_line(
+            self.closing("nolic", "Steve Kinney — \u0627\u0644\u0645\u0635\u062f\u0631 \u0644\u0627 \u064a\u0630\u0643\u0631 \u062a\u0631\u062e\u064a\u0635\u064b\u0627 \u00b7 \u062a\u0631\u062c\u0645\u0629"), self.LICENCES)
+        self.assertEqual(found, [])
+
+    def test_short_no_licence_form_passes(self):
+        found = qc.gate_licence_line(
+            self.closing("nolic", "Cryptopals \u2014 \u0628\u0644\u0627 \u062a\u0631\u062e\u064a\u0635"), self.LICENCES)
+        self.assertEqual(found, [])
+
+    def test_no_licence_line_beside_a_real_marker_still_fails(self):
+        found = qc.gate_licence_line(
+            self.closing("nolic", "\u0627\u0644\u0645\u0635\u062f\u0631 \u0644\u0627 \u064a\u0630\u0643\u0631 \u062a\u0631\u062e\u064a\u0635\u064b\u0627 \u00b7 CC BY-NC-ND 4.0"), self.LICENCES)
+        self.assertEqual(len(found), 1)
+        self.assertIn("claims a licence", found[0])
+
+    def test_a_licensed_book_cannot_print_the_no_licence_line(self):
+        found = qc.gate_licence_line(
+            self.closing("licensed", "\u0627\u0644\u0645\u0635\u062f\u0631 \u0644\u0627 \u064a\u0630\u0643\u0631 \u062a\u0631\u062e\u064a\u0635\u064b\u0627 \u00b7 (CC BY 3.0)"), self.LICENCES)
+        self.assertEqual(len(found), 1)
+        self.assertIn("no-licence line does not belong", found[0])
+
+    def test_a_licensed_book_still_needs_its_marker(self):
+        found = qc.gate_licence_line(self.closing("licensed", "Michael DiBernardo"), self.LICENCES)
+        self.assertEqual(len(found), 1)
+        self.assertIn("belongs on the card", found[0])
