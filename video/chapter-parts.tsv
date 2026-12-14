@@ -1,0 +1,45 @@
+# Chapter parts: which pages of a chapter each numbered clip covers.
+# Derived, never hand-kept, from three things in the tree: the spec's own provenance.page
+# (the page the clip sits on, which is its part's first page), the closing card's url, and the
+# chapter's page order in src/lib/generated/manifest.json. Rerun the derivation whenever a spec
+# is added or its closing changes; a range here that no longer matches the tree is the bug.
+#
+# The four tests main set for a part card: (1) the count a card prints equals the number of
+# specs that exist for the chapter; (2) the parts tile the chapter with no gap and no overlap;
+# (3) the card sits on the first page of its own part; (4) the narration names the part the
+# card prints. This file carries the evidence for 1-3. Test 4 is a read of the narration.
+#
+# boundary: ok when a part's closing destination is the next part's own page, which is what makes
+# the tiling follow without choosing anything; gap or backward when it is not, and the columns
+# own_pos and closes_pos say by how far.
+book	chapter	part	of	spec	own_page	own_pos	last_page_in_part	closes_to	closes_pos	next_part_own_page	boundary
+mathematics-for-cs	ch05-induction	1		video/specs/mathematics-for-cs/ch05-induction-1.json	index	1	sec-a-faulty-induction-proof	sec-ordinary-induction	2	sec-strong-induction	gap
+mathematics-for-cs	ch05-induction	2		video/specs/mathematics-for-cs/ch05-induction-2.json	sec-strong-induction	8	sec-the-stacking-game	sec-strong-vs-induction-vs-well-ordering	13	sec-strong-vs-induction-vs-well-ordering	ok
+mathematics-for-cs	ch05-induction	3		video/specs/mathematics-for-cs/ch05-induction-3.json	sec-strong-vs-induction-vs-well-ordering	13	sec-strong-vs-induction-vs-well-ordering	index	1		ok
+mathematics-for-cs	ch06-state-machines	1		video/specs/mathematics-for-cs/ch06-state-machines-1.json	index	1	sec-the-die-hard-example	sec-partial-correctness-and-termination	6	sec-partial-correctness-and-termination	ok
+mathematics-for-cs	ch06-state-machines	2		video/specs/mathematics-for-cs/ch06-state-machines-2.json	sec-partial-correctness-and-termination	6	sec-a-southeast-jumping-robot	sec-the-stable-marriage-problem	10	sec-the-stable-marriage-problem	ok
+mathematics-for-cs	ch06-state-machines	3		video/specs/mathematics-for-cs/ch06-state-machines-3.json	sec-the-stable-marriage-problem	10	sec-applications	index	1		ok
+mathematics-for-cs	ch07-recursive-data-types	1	4	video/specs/mathematics-for-cs/ch07-recursive-data-types-1.json	index	1	sec-strings-of-matched-brackets	sec-recursive-functions-on-nonnegative-integers	5	sec-recursive-functions-on-nonnegative-integers	ok
+mathematics-for-cs	ch07-recursive-data-types	2	4	video/specs/mathematics-for-cs/ch07-recursive-data-types-2.json	sec-recursive-functions-on-nonnegative-integers	5	sec-evaluation-and-substitution	sec-games-as-a-recursive-data-type	10	sec-games-as-a-recursive-data-type	ok
+mathematics-for-cs	ch07-recursive-data-types	3	4	video/specs/mathematics-for-cs/ch07-recursive-data-types-3.json	sec-games-as-a-recursive-data-type	10	sec-binary-trees	sec-properties-of-recursive-trees	16	sec-properties-of-recursive-trees	ok
+mathematics-for-cs	ch07-recursive-data-types	4	4	video/specs/mathematics-for-cs/ch07-recursive-data-types-4.json	sec-properties-of-recursive-trees	16	sec-induction-in-computer-science	index	1		ok
+mathematics-for-cs	ch08-infinite-sets	1	3	video/specs/mathematics-for-cs/ch08-infinite-sets-1.json	index	1	sec-more-countable-and-uncountable-sets	sec-diagonal-argument	7	sec-diagonal-argument	ok
+mathematics-for-cs	ch08-infinite-sets	2	3	video/specs/mathematics-for-cs/ch08-infinite-sets-2.json	sec-diagonal-argument	7	sec-the-halting-problem	sec-logic-of-sets	9	sec-logic-of-sets	ok
+mathematics-for-cs	ch08-infinite-sets	3	3	video/specs/mathematics-for-cs/ch08-infinite-sets-3.json	sec-logic-of-sets	9	sec-large-infinities-in-computer-science	index	1		ok
+mathematics-for-cs	ch09-number-theory	1	5	video/specs/mathematics-for-cs/ch09-number-theory-1.json	index	1	sec-die-hard	sec-euclids-algorithm	4	sec-euclids-algorithm	ok
+mathematics-for-cs	ch09-number-theory	2	5	video/specs/mathematics-for-cs/ch09-number-theory-2.json	sec-euclids-algorithm	4	sec-breaking-turings-code-version-1	sec-modular-arithmetic	14	sec-modular-arithmetic	ok
+mathematics-for-cs	ch09-number-theory	3	5	video/specs/mathematics-for-cs/ch09-number-theory-3.json	sec-modular-arithmetic	14	sec-computing-eulers-function	sec-rsa-public-key-encryption	24	sec-rsa-public-key-encryption	ok
+mathematics-for-cs	ch09-number-theory	4	5	video/specs/mathematics-for-cs/ch09-number-theory-4.json	sec-rsa-public-key-encryption	24	sec-rsa-public-key-encryption	sec-what-has-sat-got-to-do-with-it	25	sec-what-has-sat-got-to-do-with-it	ok
+mathematics-for-cs	ch09-number-theory	5	5	video/specs/mathematics-for-cs/ch09-number-theory-5.json	sec-what-has-sat-got-to-do-with-it	25	sec-what-has-sat-got-to-do-with-it	index	1		ok
+mathematics-for-cs	ch10-directed-graphs	1	3	video/specs/mathematics-for-cs/ch10-directed-graphs-1.json	index	1	sec-dags-and-scheduling	sec-dags-and-scheduling	6	sec-partial-orders	gap
+mathematics-for-cs	ch10-directed-graphs	2	3	video/specs/mathematics-for-cs/ch10-directed-graphs-2.json	sec-partial-orders	7	sec-product-orders	sec-equivalence-relations	11	sec-equivalence-relations	ok
+mathematics-for-cs	ch10-directed-graphs	3	3	video/specs/mathematics-for-cs/ch10-directed-graphs-3.json	sec-equivalence-relations	11	sec-references	index	1		ok
+mathematics-for-cs	ch11-communication-networks	1		video/specs/mathematics-for-cs/ch11-communication-networks-1.json	index	1	sec-network-designs	index	1		ok
+mathematics-for-cs	ch12-simple-graphs	1	3	video/specs/mathematics-for-cs/ch12-simple-graphs-1.json	index	1	sec-bipartite-graphs-and-matchings	sec-coloring	7	sec-coloring	ok
+mathematics-for-cs	ch12-simple-graphs	2	3	video/specs/mathematics-for-cs/ch12-simple-graphs-2.json	sec-coloring	7	sec-k-connected-graphs	sec-forests-and-trees	12	sec-forests-and-trees	ok
+mathematics-for-cs	ch12-simple-graphs	3	3	video/specs/mathematics-for-cs/ch12-simple-graphs-3.json	sec-forests-and-trees	12	sec-references	index	1		ok
+mathematics-for-cs	ch13-planar-graphs	1		video/specs/mathematics-for-cs/ch13-planar-graphs-1.json	index	1	sec-another-characterization	index	1		ok
+mathematics-for-cs	ch14-sums-asymptotics	1		video/specs/mathematics-for-cs/ch14-sums-asymptotics-1.json	index	1	sec-asymptotic-notation	index	1		ok
+mathematics-for-cs	ch15-cardinality-rules	1	3	video/specs/mathematics-for-cs/ch15-cardinality-rules-1.json	index	1	sec-inclusion-exclusion	sec-combinatorial-proofs	11	sec-combinatorial-proofs	parts-out-of-order
+mathematics-for-cs	ch15-cardinality-rules	2	3	video/specs/mathematics-for-cs/ch15-cardinality-rules-2.json	sec-combinatorial-proofs	11	sec-counting-subsets	sec-sequences-with-repetitions	7	sec-sequences-with-repetitions	parts-out-of-order
+mathematics-for-cs	ch15-cardinality-rules	3	3	video/specs/mathematics-for-cs/ch15-cardinality-rules-3.json	sec-sequences-with-repetitions	7	sec-references	index	1		parts-out-of-order
