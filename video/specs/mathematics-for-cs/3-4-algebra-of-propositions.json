@@ -47,7 +47,7 @@
     "لكل صف: عبارة عطف",
     "ثم اربطها بـ«أو»"
    ],
-   "narration": "ويمكنك أن تقرأ DNF لأي صيغة مقولية مباشرة من جدول صدقها: خذ الصفوف التي تكون فيها الصيغة صادقة، واكتب لكل صف عبارة عطف، ثم اربط العبارات بـ«أو». فتحصل على صيغة مكافئة بلا تفكير كثير.",
+   "narration": "وتقرأ DNF لأي صيغة من جدول صدقها: خذ الصفوف التي تكون فيها صادقة، واكتب لكل صف عبارة عطف. ثم اربط العبارات بـ«أو»، فتحصل على صيغة مكافئة.",
    "id": "mcs-3-4-algebra-of-propositions-p02",
    "template": "section",
    "reveal_at": "auto",
@@ -92,6 +92,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-3-4-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مسألة SAT",
+   "title_en": "The SAT Problem",
+   "title_px": 100,
+   "byline": "القسم 3.5",
+   "url": "/book/mathematics-for-cs/ch03-logical-formulas/sec-sat-problem/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى مسألة SAT."
   }
  ],
  "provenance": {

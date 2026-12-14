@@ -1,0 +1,233 @@
+{
+ "id": "database-foundations/model-logisch-oefeningen",
+ "book": "database-foundations",
+ "title": "تمارين النموذج المنطقي (Logical model exercises)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 18 · Exercises (الفصل الثامن عشر: تمارين النموذج المنطقي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.191
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-18-1-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "تمارين النموذج المنطقي",
+   "title_en": "Logical model exercises",
+   "title_px": 100,
+   "byline": "الفصل الثامن عشر",
+   "lede": "خمسة تكليفات، وفي كل واحد نموذج مفاهيمي جاهز تريد تحويله إلى نموذج منطقي. وللخمسة جميعًا حلول منشورة، فقارن قبل أن تنتقل.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "تكليفات"
+    },
+    {
+     "value": "5",
+     "label": "خطوات لكل تكليف"
+    },
+    {
+     "value": "1",
+     "label": "أداة: draw.io"
+    },
+    {
+     "value": "5",
+     "label": "حلول منشورة"
+    }
+   ],
+   "narration": "الفصل الثامن عشر: تمارين النموذج المنطقي. أمامك خمسة تكليفات، ولكل واحد نموذج مفاهيمي جاهز تريد تحويله.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "section",
+   "id": "dbf-18-1-p02",
+   "kicker": "المطلوب",
+   "kicker_en": "The task",
+   "title": "حوّل ثم ارسم",
+   "title_en": "Convert, then draw",
+   "title_px": 96,
+   "items": [
+    "حوّل النموذج المفاهيمي إلى منطقي وفق النموذج العلائقي",
+    "وارسم الناتج في draw.io",
+    "ثم قارن رسمك بالحل المنشور بعد كل تكليف",
+    "والنموذج المفاهيمي في التكليف كامل، فلا تخترع كيانات"
+   ],
+   "narration": "المطلوب في كل تكليف واحد: حوّل النموذج المفاهيمي إلى منطقي وفق النموذج العلائقي. وارسم الناتج في draw.io، ثم قارن بالحل المنشور.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-18-1-p03",
+   "kicker": "الإجراء",
+   "kicker_en": "The procedure",
+   "title": "الخطوات الخمس",
+   "title_en": "The five steps",
+   "title_px": 96,
+   "items": [
+    "جدول لكل نوع كيان، وعمود لكل خاصية",
+    "ثم مفتاح أساسي لكل جدول",
+    "وعلاقة واحد إلى متعدد تنقل مفتاحًا أجنبيًا",
+    "وعلاقة متعدد إلى متعدد تحتاج جدولًا وسيطًا",
+    "ثم الحالات الخاصة: الأحادية والثلاثية والأنواع الفرعية"
+   ],
+   "narration": "طبّق الخطوات الخمس بالترتيب نفسه. جداول، ثم مفاتيح، ثم المفاتيح الأجنبية، ثم الجداول الوسيطة، وأخيرًا الحالات الخاصة.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-18-1-p04",
+   "kicker": "قبل أن تبدأ",
+   "kicker_en": "Before you start",
+   "title": "عدّ أولًا",
+   "title_en": "Count first",
+   "title_px": 96,
+   "items": [
+    "عدّ أنواع الكيانات: العدد نفسه من الجداول",
+    "وعدّ الخواص: كل خاصية عمود، عدا متعددة القيم والمشتقة",
+    "وابحث عن العلاقات، وحدّد طرفي كل واحدة",
+    "فالعدّ يكشف النقص قبل أن ترسم"
+   ],
+   "narration": "قبل أن ترسم، عُدّ أنواع الكيانات والخواص والعلاقات. فالعدد يخبرك بعدد الجداول والأعمدة، ويكشف النقص مبكرًا.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "section",
+   "id": "dbf-18-1-p05",
+   "kicker": "تمرين 1",
+   "kicker_en": "Exercise 1",
+   "title": "تأجير السيارات",
+   "title_en": "Car rental",
+   "title_px": 96,
+   "items": [
+    "ابدأ بأنواع الكيانات كما هي في التكليف",
+    "وابحث عن علاقة واحد إلى متعدد، وانقل المفتاح إلى جهة المتعدد",
+    "ثم ضع المفتاح الأساسي لكل جدول قبل أن تنتقل"
+   ],
+   "narration": "التمرين الأول: تأجير السيارات. ابدأ بالكيانات، ثم ابحث عن علاقة واحد إلى متعدد وانقل مفتاحها إلى جهة المتعدد.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "section",
+   "id": "dbf-18-1-p06",
+   "kicker": "تمرين 2",
+   "kicker_en": "Exercise 2",
+   "title": "جمعية الشباب",
+   "title_en": "Youth association",
+   "title_px": 96,
+   "items": [
+    "ابحث عن الخواص متعددة القيم، فالعضو قد يحمل أكثر من قيمة",
+    "ولكل خاصية كهذه جدول جديد باسمها",
+    "وأضف إليها مفتاح الكيان مفتاحًا أجنبيًا"
+   ],
+   "narration": "التمرين الثاني: جمعية الشباب. ابحث عن الخواص متعددة القيم، فلكل واحدة منها جدول جديد يحمل مفتاح الكيان مفتاحًا أجنبيًا.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-18-1-p07",
+   "kicker": "تمرين 3",
+   "kicker_en": "Exercise 3",
+   "title": "جمعية ألعاب الطاولة",
+   "title_en": "Board game association",
+   "title_px": 92,
+   "items": [
+    "تحقّق من العلاقات متعدد إلى متعدد",
+    "فكل واحدة تحتاج جدولًا وسيطًا يجمع مفتاحين أجنبيين",
+    "وتركيبهما هو المفتاح الأساسي للجدول الوسيط"
+   ],
+   "narration": "التمرين الثالث: جمعية ألعاب الطاولة. تحقّق من العلاقات متعدد إلى متعدد، فكل واحدة تحتاج جدولًا وسيطًا ومفتاحًا أساسيًا مركّبًا.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-18-1-p08",
+   "kicker": "تمرين 4",
+   "kicker_en": "Exercise 4",
+   "title": "الصيانة والإصلاح",
+   "title_en": "Maintenance and repair",
+   "title_px": 92,
+   "items": [
+    "راجع الحالات الخاصة قبل الرسم",
+    "فالعلاقة التي تربط ثلاثة أنواع كيانات تصبح جدولًا وسيطًا",
+    "وخواص العلاقة تصبح أعمدة في ذلك الجدول"
+   ],
+   "narration": "التمرين الرابع: الصيانة والإصلاح. راجع الحالات الخاصة، فالعلاقة التي تربط ثلاثة أنواع كيانات تصبح جدولًا وسيطًا يحمل خواصها.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-18-1-p09",
+   "kicker": "تمرين 5",
+   "kicker_en": "Exercise 5",
+   "title": "المكتبة",
+   "title_en": "Library",
+   "title_px": 96,
+   "items": [
+    "انظر إلى الأنواع الفرعية والنوع الفائق",
+    "فلك أن تختار جدولًا واحدًا أو جدولًا لكل نوع",
+    "والاختيار يُقاس بعدد الخواص في كل جهة"
+   ],
+   "narration": "التمرين الخامس: المكتبة. انظر إلى الأنواع الفرعية: جدول واحد يجمعها، أو جدول لكل نوع، والاختيار بحسب عدد الخواص.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "takeaway",
+   "id": "dbf-18-1-p10",
+   "eyebrow": "قائمة تحقق",
+   "eyebrow_en": "Checklist",
+   "title": "قبل أن تسلّم",
+   "title_en": "Before you hand it in",
+   "title_px": 92,
+   "items": [
+    "كل نوع كيان له جدول",
+    "وكل جدول له مفتاح أساسي",
+    "وكل علاقة واحد إلى متعدد نقلت مفتاحها",
+    "وكل علاقة متعدد إلى متعدد لها جدول وسيط",
+    "وكل خاصية متعددة القيم صارت جدولًا"
+   ],
+   "narration": "قبل أن تسلّم، مرّ على القائمة: جدول لكل كيان، ومفتاح لكل جدول. ونقل لكل علاقة، وجدول وسيط لكل متعدد، وجدول لكل خاصية متعددة القيم.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "closing",
+   "id": "dbf-18-1-p11",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النموذج المادي",
+   "title_en": "The physical model",
+   "title_px": 104,
+   "byline": "الفصل التاسع عشر",
+   "url": "/book/database-foundations/model-fysiek/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+   "narration": "بعد أن صار النموذج المنطقي جاهزًا، يبقى أن ننزله إلى قاعدة البيانات نفسها. الفصل التالي يأخذك إلى النموذج المادي.",
+   "reveal_at": "auto",
+   "duration": 11
+  }
+ ],
+ "provenance": {
+  "page": "content/database-foundations/model-logisch-oefeningen--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

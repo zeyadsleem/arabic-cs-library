@@ -1,0 +1,254 @@
+{
+ "id": "database-foundations/model-fysiek",
+ "book": "database-foundations",
+ "title": "النموذج المادي للبيانات (Physical data model)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 19 · Physical data model (الفصل التاسع عشر: النموذج المادي للبيانات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.269
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-19-1-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "النموذج المادي للبيانات",
+   "title_en": "Physical data model",
+   "title_px": 96,
+   "byline": "الفصل التاسع عشر",
+   "lede": "الخطوة الأخيرة قبل التنفيذ: كيف ينزل النموذج المنطقي إلى نظام إدارة قواعد البيانات، بأسماء وأنواع أعمدة وقرارات عن القيم الفارغة.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "قرارات تُضاف"
+    },
+    {
+     "value": "3",
+     "label": "نصائح للتسمية"
+    },
+    {
+     "value": "2",
+     "label": "معنيان للفراغ"
+    },
+    {
+     "value": "1",
+     "label": "نظام: PostgreSQL"
+    }
+   ],
+   "narration": "الفصل التاسع عشر: النموذج المادي للبيانات. هي الخطوة الأخيرة، التي تحوّل النموذج المنطقي إلى بنية ينفّذها نظام إدارة قواعد البيانات.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-19-1-p02",
+   "kicker": "الطبقة الأخيرة",
+   "kicker_en": "The last layer",
+   "title": "ماذا تضيف هنا",
+   "title_en": "What this layer adds",
+   "title_px": 92,
+   "items": [
+    "نوع البيانات لكل عمود، وطوله",
+    "وهل تقبل القيمة أن تكون فارغة",
+    "والقيود والفهرسة والعروض والإجراءات",
+    "وكل ما سبق يُغطّى في دورات لاحقة إلا الأول"
+   ],
+   "narration": "الطبقة المادية تكمل النموذج بأربعة أشياء: نوع البيانات وطوله. وهل يقبل العمود قيمة فارغة، ثم القيود التي نفرضها على الجدول.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-19-1-p03",
+   "kicker": "لماذا طبقة منفصلة",
+   "kicker_en": "Why separate",
+   "title": "لأنها تقنية",
+   "title_en": "Because it is technical",
+   "title_px": 96,
+   "items": [
+    "نموذج البيانات المادي يختلف من نظام إدارة إلى آخر",
+    "لكن الفروق صغيرة في القواعد العلائقية",
+    "لأن معيار ANSI لـ SQL يوحّدها",
+    "ونحن نلتزم بـ PostgreSQL في هذه الدورة"
+   ],
+   "narration": "الطبقة منفصلة لأن هذه الجوانب تقنية وتختلف من نظام إدارة إلى آخر. والفروق صغيرة لأن معيار SQL يوحّدها، ونحن نلتزم بـ PostgreSQL.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-19-1-p04",
+   "kicker": "التحويل",
+   "kicker_en": "The translation",
+   "title": "أربعة قرارات",
+   "title_en": "Four decisions",
+   "title_px": 96,
+   "items": [
+    "سمّ الجداول والأعمدة وفق اصطلاح متفق عليه",
+    "وحدّد نوع بيانات وطولًا لكل عمود",
+    "وبيّن ما إذا كان يقبل الفراغ",
+    "ثم افرض القيود على الجدول"
+   ],
+   "narration": "في التحويل نتخذ أربعة قرارات بالترتيب: التسمية أولًا، ثم نوع البيانات وطوله. ثم الفراغ، وأخيرًا القيود على الجدول.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-19-1-p05",
+   "kicker": "التسمية",
+   "kicker_en": "Naming",
+   "title": "اصطلاحات التسمية",
+   "title_en": "Naming conventions",
+   "title_px": 92,
+   "items": [
+    "تريد أسماء قابلة للقراءة وواضحة ومتسقة",
+    "فبعض الأنظمة تحدّ عدد المحارف، فتُضطر إلى الإيجاز",
+    "ولا مسافات ولا محارف أجنبية",
+    "ولا كلمات محجوزة في SQL أو في النظام"
+   ],
+   "narration": "اصطلاحات التسمية تُقرأ وتُفهم وتُتّبع باستمرار. وبعض الأنظمة تحدّ عدد المحارف، فتُضطر إلى الإيجاز من غير أن تغمض المعنى.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-19-1-p06",
+   "kicker": "قواعدنا",
+   "kicker_en": "Our rules",
+   "title": "اصطلاح واحد نلتزم به",
+   "title_en": "One convention we follow",
+   "title_px": 88,
+   "items": [
+    "اسم الجدول مفرد بحروف صغيرة، والكلمات بشرطة سفلية",
+    "واسم العمود قصير بحروف صغيرة كذلك",
+    "والمفتاح الأساسي يُسمّى id إن أمكن",
+    "والمفتاح الأجنبي يحمل اسم جدوله الأصلي"
+   ],
+   "narration": "نلتزم باصطلاح واحد: الجدول مفرد بحروف صغيرة، والكلمات بشرطة سفلية. والمفتاح الأساسي يُسمّى id، والمفتاح الأجنبي يحمل اسم جدوله الأصلي.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-19-1-p07",
+   "kicker": "نوع البيانات",
+   "kicker_en": "The datatype",
+   "title": "لكل عمود نوع",
+   "title_en": "A type for every column",
+   "title_px": 96,
+   "items": [
+    "تعرّفت عليها في فصل مقدمة SQL",
+    "أنواع مثل char و varchar و integer و date",
+    "ولكل نوع دوره، ودواله التي تضيف قدرات",
+    "و PostgreSQL يقدّم أنواعًا أوسع من هذه"
+   ],
+   "narration": "لكل عمود نوع بيانات، وقد تعرّفت على أشهرها في فصل مقدمة SQL. ولكل نوع دوره ودواله، و PostgreSQL يقدّم مجموعة أوسع منها.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-19-1-p08",
+   "kicker": "الطول",
+   "kicker_en": "The length",
+   "title": "ثابت أو متغيّر",
+   "title_en": "Fixed or variable",
+   "title_px": 96,
+   "items": [
+    "بعض الأنواع طولها ثابت، مثل integer",
+    "وبعضها متغيّر، مثل varchar",
+    "وحدّد الطول الأقصى الواقعي للقيمة",
+    "فالطول المتغيّر لا يستهلك المساحة كلها كل مرة"
+   ],
+   "narration": "بعض الأنواع طولها ثابت مثل integer، وبعضها متغيّر مثل varchar. وحين تحدّد الطول، اجعله واقعيًا حتى لا تُهدر مساحة.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-19-1-p09",
+   "kicker": "الفراغ",
+   "kicker_en": "Emptiness",
+   "title": "فارغ أو غير فارغ",
+   "title_en": "NULL or NOT NULL",
+   "title_px": 96,
+   "items": [
+    "الأعمدة التي لا يجوز أن تفرغ نضع لها شرط عدم الفراغ",
+    "وما لم نحدده يقبل الفراغ",
+    "والقرار يأتي من النموذج المنطقي",
+    "لا من ذوق من يصمّم الجدول"
+   ],
+   "narration": "في التصميم المادي نقرر ما إذا كان العمود يقبل الفراغ. فما لا يجوز أن يفرغ نضع له NOT NULL، وما لم نحدده يقبل الفراغ.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "takeaway",
+   "id": "dbf-19-1-p10",
+   "eyebrow": "عنصران",
+   "eyebrow_en": "Two inputs",
+   "title": "كيف تقرر الفراغ",
+   "title_en": "How to decide",
+   "title_px": 92,
+   "items": [
+    "المفاتيح الأجنبية: انظر إلى التعددية الدنيا",
+    "فإن كانت العلاقة مفروضة، فالمفتاح الأجنبي لا يقبل الفراغ",
+    "وبقية الأعمدة: هل من المنطقي أن تفرغ",
+    "اسم الموظف لا يصلح مفتاحًا، لكن تركه فارغًا لا يفيد"
+   ],
+   "narration": "القرار يُبنى على عنصرين: التعددية الدنيا للمفتاح الأجنبي، ومنطق العميل في بقية الأعمدة. فاسم الموظف لا يصلح مفتاحًا، لكن تركه فارغًا لا يفيد.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "section",
+   "id": "dbf-19-1-p11",
+   "kicker": "تحذير",
+   "kicker_en": "The catch",
+   "title": "معنيان للفراغ",
+   "title_en": "Two meanings of NULL",
+   "title_px": 92,
+   "items": [
+    "قد تكون القيمة موجودة لكننا لا نعرفها بعد",
+    "وقد لا تكون هناك قيمة ممكنة لهذا الكيان",
+    "والمقارنة مع قيمة فارغة تعطي فارغة",
+    "لأن المقارنة مع مجهول تبقى مجهولة"
+   ],
+   "narration": "للقيمة الفارغة معنيان: قيمة موجودة لا نعرفها، أو لا قيمة ممكنة لهذا الكيان. والمقارنة مع المجهول تعطي مجهولًا، لا صحيحًا ولا خطأ.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "closing",
+   "id": "dbf-19-1-p12",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عميل DBSchema",
+   "title_en": "The DBSchema client",
+   "title_px": 100,
+   "byline": "الفصل العشرون",
+   "url": "/book/database-foundations/sql-dbschema/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+   "narration": "صار النموذج المادي جاهزًا على الورق. والفصل التالي ينقله إلى أداة تعمل على PostgreSQL، فيرسم الجداول وينفّذها.",
+   "reveal_at": "auto",
+   "duration": 11
+  }
+ ],
+ "provenance": {
+  "page": "content/database-foundations/model-fysiek--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

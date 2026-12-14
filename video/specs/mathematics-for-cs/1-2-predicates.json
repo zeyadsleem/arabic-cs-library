@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 4.174
  },
  "scenes": [
   {
@@ -31,7 +31,7 @@
     "المتغيّر هو ما ينقصها",
     "P(4) صادقة، و P(5) كاذبة"
    ],
-   "narration": "المقولة كانت صادقة أو كاذبة دون شرط. المحمول مقولة يعتمد صدقها على قيمة متغيّر أو أكثر. جملة «n مربّع كامل» لا يمكنك أن تحكم عليها قبل أن تعرف قيمة n: إن كانت أربعة صارت صادقة، وإن كانت خمسة صارت كاذبة.",
+   "narration": "المقولة صادقة أو كاذبة دون شرط، والمحمول مقولة يعتمد صدقها على قيمة متغيّر. فجملة «n مربّع كامل» لا تُحكم قبل معرفة n: أربعة تصدقها، وخمسة تكذبها.",
    "id": "mcs-1-2-predicates-p01",
    "template": "section",
    "reveal_at": "auto"
@@ -68,7 +68,7 @@
    ],
    "code": "P(n)      ->  true or false\np(n)=n^2+1 ->  a number",
    "code_caption": "الشكل واحد، والناتج مختلف",
-   "narration": "هنا يقع الخلط. إذا كانت P محمولًا فإن P(n) إمّا صادقة وإمّا كاذبة بحسب قيمة n. وإذا كانت p دالة عادية مثل n تربيع زائد واحد، فإن p(n) كمية عددية. الشكل واحد، والناتج مختلف: قيمة منطقية في حالة، وعدد في الأخرى.",
+   "narration": "هنا يقع الخلط: إذا كانت P محمولًا فإن P(n) صادقة أو كاذبة بحسب n. وإذا كانت p دالة مثل n تربيع زائد واحد، فإن p(n) كمية عددية.",
    "id": "mcs-1-2-predicates-p03",
    "template": "section",
    "reveal_at": "auto",
@@ -94,6 +94,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-1-2-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المنهج المسلَّماتي",
+   "title_en": "The Axiomatic Method",
+   "title_px": 100,
+   "byline": "القسم 1.3",
+   "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-axiomatic-method/",
+   "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى المنهج المسلَّماتي."
   }
  ],
  "provenance": {

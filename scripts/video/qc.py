@@ -715,3 +715,81 @@ def gate_fonts(probes):
             if not ok:
                 notes.append(f"{name}: font {family!r} reported not loaded")
     return notes
+
+
+SITE_BASE = os.environ.get("SITE_BASE", "https://zeyadsleem.github.io/arabic-cs-library")
+
+
+def gate_closing_last(spec, fetch=None):
+    """The last card must be a closing card that points somewhere real.
+
+    Three faults in this class have shipped past every other gate: a closing card
+    pointing at the wrong page, a url that wrapped off the card, and a spec with
+    no closing card at all, so the player stopped on the takeaway and the reader
+    had nowhere to go. The other gates read cards, not the end of the video, so
+    this one asks the spec's last scene and then asks the site.
+
+    The url is fetched exactly as the card draws it. A section page is a
+    directory and answers only with its trailing slash; a chapter page answers
+    only with /index/ appended. Normalising either form here would fail every
+    section card and pass nothing, so the gate never rewrites the url.
+
+    `fetch` is injectable so the tests do not need the network.
+    """
+    scenes = spec.get("scenes") or []
+    if not scenes:
+        return ["spec has no scenes"]
+    last = scenes[-1]
+    sid = last.get("id", "?")
+    if last.get("template") != "closing":
+        return [f"{sid}: the last card is {last.get('template')!r}, not a closing card. "
+                f"A video that stops on a takeaway leaves the reader with no way "
+                f"forward from the player."]
+    url = (last.get("url") or "").strip()
+    if not url:
+        return [f"{sid}: the closing card carries no url, so it points nowhere."]
+    if url.startswith("http"):
+        return []
+    target = SITE_BASE.rstrip("/") + url
+    if fetch is None:
+        import urllib.request
+        def fetch(u):
+            req = urllib.request.Request(u, method="HEAD",
+                                         headers={"User-Agent": "arabic-cs-library/video-gate"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                return r.status
+    try:
+        status = fetch(target)
+    except Exception as exc:                     # unreachable is a failure, not a pass
+        return [f"{sid}: closing url {url} did not answer ({exc})."]
+    if status != 200:
+        return [f"{sid}: closing url {url} answered {status} at {target}."]
+    return []
+
+
+def gate_timeline(spec, built, video_duration, tolerance=0.15):
+    """The muxed timeline must be the spec's timeline.
+
+    A spec that gained a scene while built.json still held the old cards muxed a
+    five-scene video and reported PASS at 81.35 s: every gate agreed with the
+    file it was given, and only a familiar sha256 caught it. Two halves, because
+    either alone can miss: the scene count catches a spec that grew even when the
+    durations happen to add up, and the duration catches a stale built.json whose
+    cards were re-rendered but whose timeline was not.
+    """
+    problems = []
+    scenes = spec.get("scenes") or []
+    if len(built) != len(scenes):
+        problems.append(
+            f"built.json holds {len(built)} scenes but the spec has {len(scenes)}. "
+            f"The muxed video is a stale timeline; run the cards stage without "
+            f"--resume and mux again.")
+    plan = sum(float(b.get("duration") or 0) for b in built)
+    if video_duration is None:
+        problems.append("no muxed duration to compare against the plan")
+    elif abs(float(video_duration) - plan) > tolerance:
+        problems.append(
+            f"the muxed video is {float(video_duration):.2f}s but the built scenes "
+            f"add up to {plan:.2f}s. The file on disk is not the timeline the "
+            f"cards describe.")
+    return problems

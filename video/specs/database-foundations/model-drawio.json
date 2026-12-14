@@ -1,0 +1,177 @@
+{
+ "id": "database-foundations/model-drawio",
+ "book": "database-foundations",
+ "title": "رسم النماذج (Drawing models)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 24 · Drawing models (الفصل الرابع والعشرون: رسم النماذج)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-24-1-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "رسم النماذج",
+   "title_en": "Drawing the models",
+   "title_px": 104,
+   "byline": "الفصل الرابع والعشرون",
+   "lede": "النموذج الذي لا تراه لا تناقشه. وهذا الفصل عن الأداة التي ترسم بها النموذج المفاهيمي والمنطقي، لا عن قواعد النمذجة نفسها.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "طريقتان: محلي وويب"
+    },
+    {
+     "value": "3",
+     "label": "أفلام قصيرة"
+    },
+    {
+     "value": "1",
+     "label": "أداة واحدة"
+    }
+   ],
+   "narration": "الفصل الرابع والعشرون: رسم النماذج. أداة واحدة ترسم بها المفاهيمي والمنطقي، لأن النموذج الذي لا تراه لا تناقشه.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "section",
+   "id": "dbf-24-1-p02",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "draw.io",
+   "title_en": "draw.io",
+   "title_px": 96,
+   "items": [
+    "اسمها الآخر diagrams.net",
+    "وتعمل بعد التثبيت على جهازك",
+    "وتعمل تطبيقًا في المتصفح بلا تثبيت",
+    "والأدوات كثيرة، وهذه اختيار الدورة"
+   ],
+   "narration": "الأداة draw.io، وتعرف أيضًا باسم diagrams.net. تعمل مثبّتة على جهازك، وتعمل تطبيقًا في المتصفح، والأدوات كثيرة وهذه اختيار الدورة.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-24-1-p03",
+   "kicker": "المفاهيمي",
+   "kicker_en": "Conceptual",
+   "title": "ما ترسمه أولًا",
+   "title_en": "What you draw first",
+   "title_px": 92,
+   "items": [
+    "أنواع الكيانات والعلاقات",
+    "والخواص داخل كل نوع",
+    "والتعدديات على طرفي العلاقة",
+    "والرسم يكشف النقص أسرع من القراءة"
+   ],
+   "narration": "في النموذج المفاهيمي ترسم أنواع الكيانات والعلاقات، والخواص، والتعدديات. والرسم يكشف النقص أسرع مما تكشفه قراءة النص.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-24-1-p04",
+   "kicker": "التحرير",
+   "kicker_en": "Editing",
+   "title": "أربع مهارات تكفي",
+   "title_en": "Four skills are enough",
+   "title_px": 92,
+   "items": [
+    "التحديد، ثم النسخ واللصق",
+    "والتراجع عن آخر خطوة",
+    "وربط العناصر بعضها ببعض",
+    "فالربط هو ما يجعل الرسم نموذجًا لا صورة"
+   ],
+   "narration": "أربع مهارات تكفي: التحديد والنسخ واللصق، والتراجع، وربط العناصر. والربط هو ما يجعل الرسم نموذجًا لا صورة.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "section",
+   "id": "dbf-24-1-p05",
+   "kicker": "الشكل",
+   "kicker_en": "The look",
+   "title": "تخطيط وألوان وخطوط",
+   "title_en": "Layout, colour, lines",
+   "title_px": 88,
+   "items": [
+    "رتّب العناصر فتصير العلاقات واضحة",
+    "واللون يميّز نوعًا عن نوع",
+    "والخط والخط الطباعي للقراءة",
+    "والرسم المقروء يُناقش، والمزدحم يُتجاهل"
+   ],
+   "narration": "التخطيط واللون والخطوط ليست زينة. فالرسم المرتّب الواضح يُناقش، والمزدحم يُتجاهل مهما كان صحيحًا.",
+   "reveal_at": "auto",
+   "duration": 10
+  },
+  {
+   "template": "section",
+   "id": "dbf-24-1-p06",
+   "kicker": "المنطقي",
+   "kicker_en": "Logical",
+   "title": "من الكيان إلى الجدول",
+   "title_en": "From entity to table",
+   "title_px": 92,
+   "items": [
+    "في المنطقي ترسم الجداول والأعمدة",
+    "والمفاتيح الأساسية والأجنبية",
+    "وعلاقات واحد إلى متعدد ومتعدد إلى متعدد",
+    "والفيلم يزيد تفصيلًا في آخره، فلا تشاهد إلا ما يخصّك"
+   ],
+   "narration": "في النموذج المنطقي ترسم الجداول والأعمدة والمفاتيح. والفيلم يزيد تفصيلًا في آخر دقيقة عن نوع لا تغطيه الدورة، فلا تشاهد إلا ما يخصّك.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-24-1-p07",
+   "kicker": "التحويل",
+   "kicker_en": "The conversion",
+   "title": "من المفاهيمي إلى المنطقي",
+   "title_en": "Conceptual into logical",
+   "title_px": 84,
+   "items": [
+    "فيلم إضافي يبدأ من نموذج مفاهيمي",
+    "ويحوّله خطوة بخطوة إلى منطقي",
+    "فترى الخطوات الخمس وهي تُنفَّذ أمامك",
+    "وهو أفضل مراجعة قبل التمارين"
+   ],
+   "narration": "وفيلم إضافي يبدأ من نموذج مفاهيمي ويحوّله خطوة بخطوة إلى منطقي. فترى الخطوات الخمس تُنفَّذ أمامك، وهي أفضل مراجعة قبل التمارين.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "closing",
+   "id": "dbf-24-1-p08",
+   "eyebrow": "الخاتمة",
+   "eyebrow_en": "The end",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "title_px": 100,
+   "byline": "من النموذج إلى الاستعلام",
+   "url": "/book/database-foundations/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+   "narration": "بهذا ينتهي الكتاب: من فكرة البيانات إلى نموذج، ثم إلى جداول واستعلامات وصلاحيات. والخطوة الباقية عليك: ارسم نموذجك، وابنِه، واسأله.",
+   "reveal_at": "auto",
+   "duration": 13
+  }
+ ],
+ "provenance": {
+  "page": "content/database-foundations/model-drawio--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

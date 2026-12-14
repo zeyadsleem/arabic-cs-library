@@ -1,0 +1,290 @@
+{
+ "id": "database-foundations/sql-dbschema",
+ "book": "database-foundations",
+ "title": "عميل DBSchema (The DBSchema client)",
+ "head_left": "Database Foundations (أسس قواعد البيانات)",
+ "head_right": "Chapter 20 · The DBSchema client (الفصل العشرون: عميل DBSchema)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "dbf-20-1-p01",
+   "eyebrow": "Database Foundations",
+   "eyebrow_en": "",
+   "title": "عميل DBSchema",
+   "title_en": "The DBSchema client",
+   "title_px": 100,
+   "byline": "الفصل العشرون",
+   "lede": "أداة جديدة ترسم النموذج الفيزيائي وتولّد شيفرة SQL لبنائه على الخادم. ونتعلّمها على مثال واحد كامل: قاعدة بيانات أفلام.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "إصداران: مجاني واحترافي"
+    },
+    {
+     "value": "5",
+     "label": "جداول في المثال"
+    },
+    {
+     "value": "14",
+     "label": "يومًا من النسخة الكاملة"
+    }
+   ],
+   "narration": "الفصل العشرون: عميل DBSchema. أداة ترسم بها النموذج الفيزيائي، فتبني الجداول على الخادم من غير أن تكتب الشيفرة بيدك.",
+   "reveal_at": "auto",
+   "duration": 12
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p02",
+   "kicker": "قاعدة أولى",
+   "kicker_en": "The first rule",
+   "title": "لا تخاطب الخادم مباشرة",
+   "title_en": "Never talk to the server",
+   "title_px": 88,
+   "items": [
+    "كل التواصل يجري عبر عميل",
+    "استعملنا pgAdmin حتى الآن، وهو مفتوح المصدر ومجاني",
+    "ومن البدائل المفتوحة DBeaver وغيره",
+    "ومن المغلقة DataGrip و Navicat و DBSchema"
+   ],
+   "narration": "قاعدة أولى: لا تخاطب خادم قاعدة البيانات مباشرة، فكل التواصل يجري عبر عميل. واستعملنا pgAdmin حتى الآن، وهناك بدائل كثيرة مفتوحة ومغلقة.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p03",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "ما DBSchema",
+   "title_en": "What DBSchema is",
+   "title_px": 96,
+   "items": [
+    "أداة متقدمة لإدارة قواعد البيانات",
+    "تتعامل مع PostgreSQL و MySQL و Oracle وغيرها",
+    "وفيها نسخة مجانية وأخرى احترافية",
+    "والاحترافية مجانية أسبوعين بعد التثبيت، فأخّر التثبيت"
+   ],
+   "narration": "DBSchema أداة متقدمة لإدارة قواعد البيانات، تتعامل مع كثير من الأنظمة. وفيها نسخة مجانية وأخرى احترافية مجانية أسبوعين، فأخّر التثبيت إلى بداية مشروعك.",
+   "reveal_at": "auto",
+   "duration": 15
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p04",
+   "kicker": "الاستخدام المعتاد",
+   "kicker_en": "The usual direction",
+   "title": "من الرسم إلى الشيفرة",
+   "title_en": "From drawing to SQL",
+   "title_px": 92,
+   "items": [
+    "ترسم النموذج الفيزيائي في الأداة",
+    "وتولّد الأداة شيفرة SQL لبنائه",
+    "ثم تنفّذها على الخادم",
+    "فالجداول والمفاتيح تُبنى دون كتابة يد"
+   ],
+   "narration": "الاستخدام المعتاد أن ترسم النموذج الفيزيائي في الأداة. فتولّد لك شيفرة SQL لبنائه على الخادم، وتنفّذها بضغطة.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p05",
+   "kicker": "الاتجاه المعاكس",
+   "kicker_en": "The reverse direction",
+   "title": "الهندسة العكسية",
+   "title_en": "Reverse engineering",
+   "title_px": 92,
+   "items": [
+    "تتصل الأداة بمخطط موجود على الخادم",
+    "وتعيد بناء نموذج فيزيائي منه",
+    "والمثال: مخططك الذي فيه جدولا Course و Lecturer",
+    "وتحقّق أولًا في pgAdmin أنه ما زال موجودًا"
+   ],
+   "narration": "ويمكن العكس أيضًا: تتصل الأداة بمخطط موجود على الخادم، فتعيد بناء نموذج فيزيائي منه. والمثال مخططك الذي بنيت فيه جدولي المقرر والمحاضر.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p06",
+   "kicker": "الاتصال",
+   "kicker_en": "Connecting",
+   "title": "ستة حقول تكفي",
+   "title_en": "Six fields are enough",
+   "title_px": 92,
+   "items": [
+    "مشروع جديد، ثم اتصال بقاعدة بيانات",
+    "واختر PostgreSQL من القائمة",
+    "وفي رابط JDBC اختر النمط القياسي",
+    "ثم مستخدم اتصال التجميع وكلمته، والمنفذ الصحيح",
+    "واكتب اسم قاعدة بيانات صفك",
+    "وأضف prepareThreshold في الإعدادات"
+   ],
+   "narration": "للوصول إلى ذلك مشروع جديد، ثم اتصال بقاعدة بيانات. واختر PostgreSQL، واملأ بيانات اتصال التجميع، وأضف الإعداد الذي يمنع تعليق الاتصال.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p07",
+   "kicker": "بعد الاتصال",
+   "kicker_en": "After connecting",
+   "title": "نظّف الرسم",
+   "title_en": "Clean the diagram",
+   "title_px": 96,
+   "items": [
+    "اختر المخطط الذي تريد هندسته فقط",
+    "فالمخططات كلها تظهر افتراضيًا",
+    "وأسقط مربع التعليق والمستطيل الزائد",
+    "فالرسم النظيف أسهل في القراءة"
+   ],
+   "narration": "بعد الاتصال اختر المخطط الذي تريده وحده، فالمخططات كلها تظهر افتراضيًا. ثم أسقط مربع التعليق والمستطيل الزائد حتى يبقى الرسم نظيفًا.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p08",
+   "kicker": "البناء",
+   "kicker_en": "Building",
+   "title": "خمس خطوات كاملة",
+   "title_en": "Five steps end to end",
+   "title_px": 88,
+   "items": [
+    "وصف المسألة",
+    "ثم النموذج المفاهيمي",
+    "ثم النموذج المنطقي",
+    "ثم النموذج الفيزيائي",
+    "وأخيرًا إضافة البيانات"
+   ],
+   "narration": "ونبني نموذجًا كاملًا في خمس خطوات: وصف المسألة، ثم المفاهيمي، ثم المنطقي، ثم الفيزيائي. وأخيرًا نضيف البيانات.",
+   "reveal_at": "auto",
+   "duration": 11
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p09",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "قاعدة بيانات أفلام",
+   "title_en": "A movie database",
+   "title_px": 96,
+   "items": [
+    "لكل فيلم عنوان وسنة إصدار وطول بالدقائق وتقييم",
+    "ولكل فيلم مخرج واحد، ولكل مخرج عدة أفلام",
+    "وللممثل اسم وجنسية وتاريخ ميلاد وجنس",
+    "وإذا مثّل في فيلم نتتبع اسم الشخصية"
+   ],
+   "narration": "مثالنا قاعدة بيانات أفلام: عنوان وسنة وطول وتقييم، ومخرج واحد لكل فيلم. وللممثل اسم وتاريخ ميلاد، ونتتبع اسم الشخصية التي أداها.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p10",
+   "kicker": "المنطقي",
+   "kicker_en": "The logical model",
+   "title": "علاقتان مختلفتان",
+   "title_en": "Two different relationships",
+   "title_px": 88,
+   "items": [
+    "الفيلم والمخرج: واحد إلى متعدد، فينتقل المفتاح",
+    "والفيلم والممثل: متعدد إلى متعدد، فيحتاج جدولًا وسيطًا",
+    "واسم الشخصية خاصية للعلاقة لا للممثل",
+    "فلو صار خاصية للممثل، لأدى دورًا واحدًا فقط"
+   ],
+   "narration": "الفيلم والمخرج علاقة واحد إلى متعدد، والفيلم والممثل علاقة متعدد إلى متعدد تحتاج جدولًا وسيطًا. واسم الشخصية خاصية للعلاقة، لا للممثل.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p11",
+   "kicker": "الفيزيائي",
+   "kicker_en": "The physical model",
+   "title": "مخطط ثم رسم",
+   "title_en": "A schema, then a drawing",
+   "title_px": 92,
+   "items": [
+    "اختر PostgreSQL، فيصير النموذج فيزيائيًا",
+    "وأنشئ مخططًا في قاعدة بيانات صفك",
+    "وسمّه برقمك ثم اسم الفيلم، وبعلامات اقتباس",
+    "فالشرطة في الاسم تُلزمك بها",
+    "ثم اتصل وارسم الجداول والمفاتيح"
+   ],
+   "narration": "في الخطوة الفيزيائية اختر PostgreSQL. وأنشئ مخططًا في قاعدة بيانات صفك، وسمّه برقمك، ثم اتصل وارسم الجداول والمفاتيح في الأداة.",
+   "reveal_at": "auto",
+   "duration": 13
+  },
+  {
+   "template": "section",
+   "id": "dbf-20-1-p12",
+   "kicker": "البيانات",
+   "kicker_en": "The data",
+   "title": "ثلاث طرق للملء",
+   "title_en": "Three ways to fill it",
+   "title_px": 92,
+   "items": [
+    "يدويًا بجمل الإدراج، وهي بطيئة لكنها تعلّمك الترتيب",
+    "أو باستيراد ملف CSV صغير أعددته في جدول بيانات",
+    "أو بمولّد بيانات يعطيك ألف صف مجانًا",
+    "والجداول التي فيها مفاتيح أجنبية هي الأصعب"
+   ],
+   "narration": "لملء الجداول ثلاث طرق: الإدخال اليدوي البطيء الذي يعلّمك الترتيب، أو ملف CSV، أو مولّد بيانات. والجداول التي تحمل مفاتيح أجنبية هي الأصعب.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "takeaway",
+   "id": "dbf-20-1-p13",
+   "eyebrow": "تحذير",
+   "eyebrow_en": "The warning",
+   "title": "المفتاح المركّب لا يتكرر",
+   "title_en": "A composite key must stay unique",
+   "title_px": 88,
+   "items": [
+    "في الجدول الوسيط المفتاح مركّب من مفتاحين",
+    "فتركيب القيمتين يجب أن يكون فريدًا",
+    "والمولّد قد يكرر التركيب نفسه",
+    "وحينها تفشل الجملة كلها، ولا يُدخل شيء",
+    "ومولّد الأداة يعرف المفاتيح ويتخطى المكرر"
+   ],
+   "narration": "في الجدول الوسيط المفتاح مركّب، فتركيب القيمتين يجب أن يكون فريدًا. والمولّد الخارجي قد يكرره، فتفشل الجملة كلها، أما مولّد الأداة فيتخطى المكرر.",
+   "reveal_at": "auto",
+   "duration": 14
+  },
+  {
+   "template": "closing",
+   "id": "dbf-20-1-p14",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الصلاحيات",
+   "title_en": "Privileges",
+   "title_px": 104,
+   "byline": "الفصل الحادي والعشرون",
+   "url": "/book/database-foundations/sql-privileges/index/",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+   "narration": "صار عندك مخطط وجداول وبيانات، ويبقى سؤال واحد: من يحق له أن يقرأ ويعدّل؟ الفصل التالي في الصلاحيات، ومن يملك ومن يُمنح.",
+   "reveal_at": "auto",
+   "duration": 12
+  }
+ ],
+ "provenance": {
+  "page": "content/database-foundations/sql-dbschema--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
