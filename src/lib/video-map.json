@@ -2504,6 +2504,24 @@
       "bytes": 3461341,
       "sha256": "3c1bcba8895228c7258c8759aeb70a88c2ebb5c0ab65e7daf23e13be385bcc34",
       "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-where-clause-obfuscation/index/": {
+      "label": "الشروط المُعتَّمة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-obfuscation.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-obfuscation-poster.jpg",
+      "duration": "1:45",
+      "bytes": 2601847,
+      "sha256": "4a29bb26f247d548042ce6ef528f5a2bd17d18a6d1ceb454150ab936796416c5",
+      "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index/": {
+      "label": "دمج الفهارس",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges-index-merge-performance.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance-poster.jpg",
+      "duration": "2:07",
+      "bytes": 3178488,
+      "sha256": "8fb52f8050ddf143d31a718fa97a6b7d6c9d4b93dae943957c86cbf4f6c7201f",
+      "added": "2026-12-14"
     }
   }
 }
