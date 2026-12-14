@@ -586,6 +586,23 @@ The gate does not yet encode the chrome exemption: it compares the byline to the
 one string, so a card that is right on the name still shows up when only its chrome word
 differs. Read its output with this rule in hand, and do not rebuild a card on a chrome-only
 line.
+
+Two exemptions belong beside that one, both ruled on 14 Dec and both about a card that is right
+rather than a gate that is wrong:
+
+A card may use a different unit noun in front of the ordinal - فصل, محاضرة, وحدة, الجزء or
+الفصل التالي where the label says فيديو. The card tells a reader where in the book the next
+lesson sits; the label tells them which video the page carries. Two true statements, not one
+wrong one. A card may also drop a trailing qualifier the label adds (RAID on file-raid,
+متقدّم on threads-events, استراحة on threads-api), because narrowing a name does not mislead
+about which item arrives.
+
+A destination that prints a Latin-only name has nothing for the card's Arabic line to differ
+from, so a card naming it may print that name in both lines. kinney's visual-studio-code and
+tailwind pages are the case: their own titles are Latin-only, so الفيديو الخامس عشر ·
+Visual Studio Code is the whole of what the card can honestly say. Do not invent Arabic for a
+page that has none, and do not fail a build on the two lines matching when the destination
+gave the card only one name to print.
 ## A number can be true and still be wrong, when the page shows a different one
 
 The truth test says a chapter number is navigation when it equals the true position of its

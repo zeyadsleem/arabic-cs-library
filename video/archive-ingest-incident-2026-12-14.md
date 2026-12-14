@@ -46,6 +46,19 @@ an upload failed. On 14 Dec a kinney clip's first fetch-back returned 403; the r
 later downloaded, hashed and measured clean. Read a 403 as "not yet", re-read after a few
 minutes, and keep the rule that a first 404 or 403 is never a reason to re-upload.
 
+## A page's url is that page's own slug, and index is only a chapter landing page
+
+A page's address is /book/<book>/<chapter>/<slug>/ where the slug is the page's own, and
+index is the slug of a chapter's landing page only. Of the 2,860 sections in the manifest,
+1,911 are not index, so /index/ is the exception rather than the form. The two shapes sit
+side by side inside one book, which is what makes a pattern-built link dangerous: mooc
+part-13 carries both 1-pygame/ and index/, so a link built from the chapter pattern lands
+on the landing page instead of the lesson, and /book/mooc/part-13/1-pygame/index/ answers
+404 because the page's slug is 1-pygame. Read the slug from
+src/lib/generated/sections/<book>__<chapter>--<slug>.json, which is where it is recorded,
+and never assemble a page url from a pattern. (main, 14 Dec 14:11, after two days of
+pattern-built links would have shipped dead)
+
 ## Sources
 
 - Internet Archive Help Center, Uploading – Tips: https://help.archive.org/help/uploading-tips/
