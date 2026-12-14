@@ -1583,12 +1583,12 @@
     },
     "/book/missing-semester/course-shell/index/": {
       "label": "الفيديو الأول · نظرة عامة على المقرر والصدفة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--course-shell--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--course-shell--index-v2.mp4",
       "poster": "/media/missing-semester/course-shell--index-poster.jpg",
       "captions": "/media/missing-semester/course-shell--index.ar.vtt",
       "duration": "4:04",
-      "bytes": 8782497,
-      "sha256": "92db33f2f15dbe968e6304a5ff21761c12a8354b0971e5504f76ffa391436462",
+      "bytes": 8544724,
+      "sha256": "6d3973fa327c6eb7fcf5e6bbb59fa83ef25b15c4c86014553061b9d8d5f1a8fa",
       "added": "2026-12-12"
     },
     "/book/missing-semester/data-wrangling/index/": {
@@ -2691,22 +2691,22 @@
     },
     "/book/select-star-sql/hiatuses/index/": {
       "label": "الفصل الرابع · انقطاعات التنفيذ",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--hiatuses--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--hiatuses--index-v3.mp4",
       "poster": "/media/select-star-sql/hiatuses--index-poster.jpg",
       "captions": "/media/select-star-sql/hiatuses--index.ar.vtt",
-      "duration": "3:24",
-      "bytes": 5231566,
-      "sha256": "def9c5f0200f23ffd9eef0b674da6a4d9bbfd539926238cd1f113b5fad050ad1",
+      "duration": "3:25",
+      "bytes": 5240049,
+      "sha256": "a4af1f865560170c99de3caff263840a6576c6c51e0751d6bd9f2f7bf09c1db5",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/innocence/index/": {
       "label": "الفصل الثالث · ادّعاءات البراءة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--innocence--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--innocence--index-v3.mp4",
       "poster": "/media/select-star-sql/innocence--index-poster.jpg",
       "captions": "/media/select-star-sql/innocence--index.ar.vtt",
-      "duration": "3:17",
-      "bytes": 4901004,
-      "sha256": "2d51a544ec21718af516586a44eaf88bf49104edf66ea1d66225f3327377c88b",
+      "duration": "3:18",
+      "bytes": 4903307,
+      "sha256": "233528b74ba380f374a38a524023fbfb4ff00a8cd69838c6cfbe9616c83b9d91",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/longtail/index/": {
