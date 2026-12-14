@@ -960,12 +960,12 @@
     },
     "/book/go-tour/flowcontrol/index/": {
       "label": "الفيديو الثالث · تعليمات التحكم في التدفق",
-      "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--flowcontrol--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--flowcontrol--index.mp4",
       "poster": "/media/go-tour/flowcontrol--index-poster.jpg",
       "captions": "/media/go-tour/flowcontrol--index.ar.vtt",
-      "duration": "2:39",
-      "bytes": 4506212,
-      "sha256": "a63aea324857b50a319b5a7eab6922e389cc4cb1c5c86fa856b25073c635dce4",
+      "duration": "3:08",
+      "bytes": 5186623,
+      "sha256": "6be6804f96de1fed8c8779fd781e36385d54f98f8244b917177c8c43bfc750b1",
       "added": "2026-12-12"
     },
     "/book/go-tour/methods/index/": {
@@ -980,12 +980,12 @@
     },
     "/book/go-tour/moretypes/index/": {
       "label": "الفيديو الرابع · مزيد من الأنواع",
-      "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--moretypes--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--moretypes--index.mp4",
       "poster": "/media/go-tour/moretypes--index-poster.jpg",
       "captions": "/media/go-tour/moretypes--index.ar.vtt",
-      "duration": "2:37",
-      "bytes": 4337364,
-      "sha256": "87044905db364a2f9d323ecf1ce9125621c51d969f32ca9fbba22889cec09ab9",
+      "duration": "3:08",
+      "bytes": 5139296,
+      "sha256": "597dc8eabecfa3a80ddf997ff00022dae5c887e463af024f6f56cb9c8275c1ae",
       "added": "2026-12-12"
     },
     "/book/go-tour/welcome/index/": {
@@ -3144,6 +3144,26 @@
       "poster": "/media/hono/getting-started--index-poster.jpg",
       "captions": "/media/hono/getting-started--index.ar.vtt",
       "label": "البدء مع هونو",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/general/learning-plan/": {
+      "label": "الفيديو الثاني والعشرون · خطّة التعلّم",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--general--learning-plan.mp4",
+      "poster": "/media/devops-roadmap/general--learning-plan-poster.jpg",
+      "captions": "/media/devops-roadmap/general--learning-plan.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3396584,
+      "sha256": "ee463bc5d626ede427d32cac7cf91329917d07a01dde521085873456acb67d60",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/dataops/": {
+      "label": "الفيديو السادس والعشرون · DataOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--dataops.mp4",
+      "poster": "/media/devops-roadmap/growth--dataops-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--dataops.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3327272,
+      "sha256": "3a487610ea6d04961bf139e74f21bff64c5c8472a4919f1b07c7eaf7d14e315e",
       "added": "2026-12-14"
     }
   }

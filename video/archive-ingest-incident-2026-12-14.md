@@ -59,6 +59,16 @@ src/lib/generated/sections/<book>__<chapter>--<slug>.json, which is where it is 
 and never assemble a page url from a pattern. (main, 14 Dec 14:11, after two days of
 pattern-built links would have shipped dead)
 
+## devops-roadmap's ordinals are not in book order
+
+The book's labels were assigned as videos were published, not as the book reads: getting-started
+carries الحادي والعشرون on the book's first page, devsecops is الثامن عشر, platform التاسع عشر
+and cloud العشرون, though the book runs devops, devsecops, cloud, sre, platform. New pages
+appended in page order today (learning-plan 22, scenario-questions 23, devops 24, sre 25,
+dataops 26, mlops 27, aiops 28) make that visible rather than causing it. The book needs either
+one renumber pass in reading order or its ordinals dropped from the labels; that is the owner's
+decision, recorded here so the next person does not read the sequence as a rule. (main, 14 Dec 14:17)
+
 ## Sources
 
 - Internet Archive Help Center, Uploading – Tips: https://help.archive.org/help/uploading-tips/
