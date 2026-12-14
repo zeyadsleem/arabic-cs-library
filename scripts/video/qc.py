@@ -792,6 +792,53 @@ def gate_closing_number(spec, page_titles):
     return problems
 
 
+_LICENCE_MARKER = re.compile(r"CC BY|CC-BY|MIT|BSD|GPL|Apache|CC0|licen|\u062a\u0631\u062e\u064a\u0635|\u0645\u0631\u062e", re.IGNORECASE)
+
+
+def _licence_norm(text):
+    return re.sub(r"[\s\-]+", " ", (text or "")).strip().casefold()
+
+
+def gate_licence_line(spec, licences):
+    """A closing card prints the licence its book's own statement grants, and no other.
+
+    The reference is the per-book survey, one row per book, each licence read from
+    the source with the URL it was read from. A book whose source grants a licence
+    that needs a notice on redistribution must print that marker; a book whose
+    source states no licence prints the source and authors only. OSTEP is the case
+    that settled it: sixteen cards printed "(CC BY)" for a book whose preface says
+    the usual copyright protections apply.
+
+    A book marked unverified is not judged either way, so an unknown stays visible
+    as an unknown rather than passing as clean.
+    """
+    book = spec.get("book")
+    row = (licences or {}).get(book)
+    if not row:
+        return []
+    if "unverified" in (row.get("status") or "").lower() or (row.get("marker") or "").lower() == "unverified":
+        return []
+    marker = (row.get("marker") or "").strip()
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        note = (scene.get("note") or "").strip()
+        if not note:
+            problems.append(
+                f"{scene.get('id', '?')}: the closing card carries no licence line. {book} grants "
+                f"{marker or 'no licence'} and the card must name the source and its licence.")
+        elif marker and _licence_norm(marker) not in _licence_norm(note):
+            problems.append(
+                f"{scene.get('id', '?')}: the closing card prints {note!r} but {book}'s own statement "
+                f"grants {marker}, so the marker {marker} belongs on the card.")
+        elif not marker and _LICENCE_MARKER.search(note):
+            problems.append(
+                f"{scene.get('id', '?')}: the closing card prints {note!r}, which claims a licence. "
+                f"{book}'s own statement grants none, so the card prints the source and authors only.")
+    return problems
+
+
 def gate_english_line(spec, probes):
     """Every card that draws an English title line must draw it, flush right.
 

@@ -44,6 +44,7 @@ import theme     # noqa: E402
 MANIFEST = os.path.join("src", "lib", "generated", "manifest.json")
 SECTIONS = os.path.join("src", "lib", "generated", "sections")
 COVERAGE_FLOOR = os.path.join("video", "closing-coverage.json")
+LICENCES = os.path.join("video", "licences.tsv")
 PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/$")
 PART_URL = re.compile(r"^/book/([^/]+)/([^/]+)/$")
 BOOK_URL = re.compile(r"^/book/([^/]+)/$")
@@ -206,6 +207,9 @@ def main(argv=None):
                     help="kept for compatibility: the head render is on by default")
     ap.add_argument("--no-heads", action="store_true",
                     help="skip the running-head render (no browser needed)")
+    ap.add_argument("--licences", action="store_true",
+                    help="also compare every closing card's licence line to the per-book survey "
+                         "in video/licences.tsv")
     ap.add_argument("--narration", action="store_true",
                     help="also fail when a closing card's title names something its own "
                          "narration never says")
@@ -221,6 +225,16 @@ def main(argv=None):
     problems, checked = {}, 0
     index = load_sections()
     titles = PageTitles()
+    licences = {}
+    try:
+        import csv as _csv
+        for row in _csv.DictReader(open(LICENCES, encoding="utf-8"), delimiter="\t"):
+            licences[row.get("book_slug", "")] = {
+                "marker": row.get("marker_required") or "",
+                "status": row.get("status") or "",
+            }
+    except (OSError, ValueError, KeyError):
+        licences = {}
     drift_checked = drift_unchecked = 0
     loaded = []
     for path in args.specs:
@@ -238,6 +252,8 @@ def main(argv=None):
             found += qc.gate_closing_number(spec, titles)
         if args.closings or args.narration:
             found += qc.gate_closing_narration(spec)
+        if args.licences:
+            found += qc.gate_licence_line(spec, licences)
         if args.bylines or args.closings:
             found += qc.gate_closing_byline(spec, titles)
         got_checked, got_unchecked = qc.closing_chapter_coverage(spec, titles)

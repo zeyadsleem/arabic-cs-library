@@ -243,6 +243,35 @@ class ClosingTitles(unittest.TestCase):
         self.assertEqual(qc.gate_closing_title(spec, titles), [])
 
 
+class LicenceLines(unittest.TestCase):
+    def card(self, note):
+        return {"book": "ostep", "scenes": [{"id": "close", "template": "closing", "note": note}]}
+
+    def test_a_missing_marker_fails_when_the_source_grants_one(self):
+        licences = {"ostep": {"marker": "(CC BY-SA 3.0)", "status": "missing marker"}}
+        found = qc.gate_licence_line(self.card("Mathematics for Computer Science - Lehman"), licences)
+        self.assertEqual(len(found), 1)
+        self.assertIn("(CC BY-SA 3.0)", found[0])
+
+    def test_a_marker_the_source_does_not_grant_fails(self):
+        licences = {"ostep": {"marker": "", "status": "prints ungranted marker"}}
+        found = qc.gate_licence_line(
+            self.card("Operating Systems: Three Easy Pieces - Remzi and Andrea Arpaci-Dusseau (CC BY)"),
+            licences)
+        self.assertEqual(len(found), 1)
+        self.assertIn("claims a licence", found[0])
+
+    def test_the_settled_string_passes_for_a_book_with_no_licence(self):
+        licences = {"ostep": {"marker": "", "status": "prints ungranted marker"}}
+        found = qc.gate_licence_line(
+            self.card("Operating Systems: Three Easy Pieces - Remzi and Andrea Arpaci-Dusseau"), licences)
+        self.assertEqual(found, [])
+
+    def test_an_unverified_book_is_not_judged(self):
+        licences = {"ostep": {"marker": "UNVERIFIED", "status": "licence unverified"}}
+        self.assertEqual(qc.gate_licence_line(self.card("whatever"), licences), [])
+
+
 class CoverageFloor(unittest.TestCase):
     def test_a_drop_fails_and_names_both_numbers(self):
         found = qc.coverage_floor_problem(17, 77)
