@@ -2851,9 +2851,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-bind-parameters.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-bind-parameters--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-bind-parameters--index.ar.vtt",
-      "duration": "3:23",
-      "bytes": 5061502,
-      "sha256": "ba36b62aff4426329d1623bb82b4e5d370814f67dbc51774cd846cfb3d7467c7",
+      "duration": "3:24",
+      "bytes": 5062836,
+      "sha256": "1805378321a65419a42ac75dd210275918cb55a3913265e1c67d24160f469326",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index/": {
@@ -2871,9 +2871,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-functions-over-indexing.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-functions-over-indexing--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions-over-indexing--index.ar.vtt",
-      "duration": "1:50",
-      "bytes": 2882188,
-      "sha256": "6f877b0d582c78d73d2b14bbc6341cdd394d11ab59c719ae85095f35dc2f17c0",
+      "duration": "1:51",
+      "bytes": 2895865,
+      "sha256": "9fc0613939c2c32801181b9e7673073e559500ee093a8d6c21da675b618b618d",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index/": {
@@ -2988,9 +2988,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-searching-for-ranges.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-searching-for-ranges--index.ar.vtt",
-      "duration": "1:57",
-      "bytes": 3036500,
-      "sha256": "41eacf0586e251bb4585a725085802c53bc937095a8974acd2eced4522627d7d",
+      "duration": "1:58",
+      "bytes": 3010016,
+      "sha256": "1b6bf4cd95a3ee91672ad2f7036bc1016406ca81ba95b2f07f942acbb5c280de",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/": {
