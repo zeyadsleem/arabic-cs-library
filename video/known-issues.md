@@ -139,6 +139,13 @@ arrived. The cost is that inserting a video earlier in a book renumbers the ones
 after it: 95 of 949 chapters have videos, so this will happen. When it does, fix
 it with one relabel pass in manifest order, not with a second convention.
 
+The exception, ruled 14 Dec: a chapter-level video on a book that has no ordinal to inherit
+takes its card's title with no ordinal, and nothing invents one. hono's chapter-level
+getting-started clip is the case that settled it: the book already gives its `basic/` page
+الفيديو الأول, so the index could only take an ordinal by duplicating one or inventing one,
+and an invented ordinal is a false claim about the book's structure while a missing one is
+merely incomplete. Its label is البدء مع هونو.
+
 ## A pre-raise mp4 left at the final path passes every gate
 
 The mux normalises the narration in two passes: it encodes the picture with the

@@ -37,6 +37,15 @@ No evidence from these tests supports “a metadata rewrite is required before v
 
 9. A hash in a message is pasted from the map or from a `sha256sum` line in full. Never continue one from a prefix, and never rebuild one from memory. On 14 Dec, reporting five verified rows, the pipeline owner had only the first twelve characters of lecture-08's hash in view and typed the remaining fifty-two; the result was a descending pattern that no file can produce. The download, the hash and the duration had all been real, and the bundle was written by the script that measured them, so every row was correct and only the report was wrong. That distinction is exactly why this is worth a rule: the same reflex one step over writes the invented value into the map, and then the download-and-hash discipline is checking a number against itself. `npm run check:video` now also runs `scripts/check-hashes.mjs`, which fails on any row whose sha256 is not 64 lowercase hex characters and on any hash that appears on two rows.
 
+## The 403 and the missing metadata line are the same window
+
+A name can be listed in the item's metadata and still return 403 to a plain GET while the
+item is being modified, and a name can serve before it is listed. Both are the ingest window
+seen from two directions, and the next person hits the 403 first, so neither is evidence that
+an upload failed. On 14 Dec a kinney clip's first fetch-back returned 403; the retry a minute
+later downloaded, hashed and measured clean. Read a 403 as "not yet", re-read after a few
+minutes, and keep the rule that a first 404 or 403 is never a reason to re-upload.
+
 ## Sources
 
 - Internet Archive Help Center, Uploading – Tips: https://help.archive.org/help/uploading-tips/
