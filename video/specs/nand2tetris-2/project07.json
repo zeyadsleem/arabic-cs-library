@@ -217,6 +217,21 @@
       "id": "nand2tetris-2-project07-p10",
       "reveal_at": "auto",
       "narration": "خلاصة: الآلة الافتراضية طبقة وسيطة بين اللغة والآلة، والحساب كله يدور على المكدس، والمقاطع الثمانية خريطة الذاكرة. وهذا المترجم أساس المشروع الثامن."
+    },
+    {
+      "id": "nand2tetris-2/project07-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المشروع 8: الآلة الافتراضية II: التحكم في البرنامج",
+      "title_en": "Project 8: Virtual Machine II - Program Control",
+      "title_px": 104,
+      "byline": "المشروع 8: الآلة الافتراضية II: التحكم في البرنامج",
+      "url": "/book/nand2tetris-2/project08/index/",
+      "note": "Nand2Tetris Part II — Nisan & Schocken (CC BY-NC-SA 3.0)",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى المشروع 8: الآلة الافتراضية II: التحكم في البرنامج.",
+      "reveal_at": "auto",
+      "duration": 16
     }
   ]
 }

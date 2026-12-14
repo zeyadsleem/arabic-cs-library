@@ -203,6 +203,21 @@
       "narration": "وهنا درس أخير: الصندوق الأسود. المستخدم لا يحتاج أن يعرف improve ولا good-enough?. لذلك نضع التعريفات المساعدة داخل جسم sqrt نفسه، فتصبح محلية ولا تُرى من الخارج. هذا ما يسميه الكتاب البنية الكتلية. وبه ينتهي القسم الأول: لدينا تعابير، وأسماء، وإجراءات مركّبة، وقرارات، وتجريد يخفي التفاصيل.",
       "eyebrow_en": "A last lesson",
       "duration": 35.41
+    },
+    {
+      "id": "sicp/c1-building-abstractions-with-procedures--index-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء التجريدات بالبيانات",
+      "title_en": "Chapter 2",
+      "title_px": 104,
+      "byline": "الفصل الثاني · بناء التجريدات بالبيانات",
+      "url": "/book/sicp/c2-building-abstractions-with-data/index/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0)",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى بناء التجريدات بالبيانات.",
+      "reveal_at": "auto",
+      "duration": 16
     }
   ],
   "provenance": {
