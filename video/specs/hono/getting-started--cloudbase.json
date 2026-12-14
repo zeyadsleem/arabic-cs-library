@@ -1,0 +1,89 @@
+{
+  "id": "hono/getting-started--cloudbase",
+  "book": "hono",
+  "title": "Tencent CloudBase",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · CloudBase (فصلًا فصلًا · CloudBase)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.229
+  },
+  "provenance": {
+    "page": "content-src/hono/getting-started--cloudbase.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-cloudbase-p01",
+      "eyebrow": "البدء",
+      "eyebrow_en": "Getting started",
+      "title": "Tencent CloudBase",
+      "title_en": "",
+      "title_px": 96,
+      "byline": "منصة خادم بلا خادم من تنسنت",
+      "reveal_at": "auto",
+      "narration": "Tencent CloudBase منصة خادم بلا خادم من تنسنت، ودوال HTTP فيها تعمل كعملية Node.js عادية."
+    },
+    {
+      "template": "section",
+      "id": "hono-cloudbase-p02",
+      "kicker": "كيف يعمل",
+      "kicker_en": "How it runs",
+      "title": "منفذ وبرنامج إقلاع",
+      "title_en": "A port and a bootstrap",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "تستمع على المنفذ 9000",
+        "و CloudBase تشغّلها عبر scf_bootstrap",
+        "و node-server يعمل كما هو"
+      ],
+      "reveal_at": "auto",
+      "narration": "يستمع تطبيقك على المنفذ 9000، وCloudBase تشغّله عبر برنامج الإقلاع، ولا حاجة إلى محوّل خاص."
+    },
+    {
+      "template": "section",
+      "id": "hono-cloudbase-p03",
+      "kicker": "البداية",
+      "kicker_en": "Setup",
+      "title": "اختر nodejs",
+      "title_en": "Choose nodejs",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "ابدأ بأمر إنشاء مشروع هونو",
+        "واختر nodejs",
+        "ثم ثبّت الحزم"
+      ],
+      "reveal_at": "auto",
+      "narration": "تبدأ المشروع بأمر إنشاء هونو، وتختار nodejs، ثم تثبّت الحزم."
+    },
+    {
+      "template": "closing",
+      "id": "hono-cloudbase-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "Netlify",
+      "title_en": "Netlify",
+      "title_px": 96,
+      "byline": "الصفحة التالية · Netlify",
+      "url": "/book/hono/getting-started/netlify/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى النشر على Netlify."
+    }
+  ]
+}

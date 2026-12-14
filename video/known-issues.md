@@ -989,3 +989,10 @@ deliberate act with its own gate run, never something that rides in on an additi
 claimed twice to 23, and dropping them put it back. A future bundle from these branches will
 carry them again, because the branches still have them; refuse them the same way rather than
 resolving which copy is newer.
+
+A second bundle from the same branch the same night (`3dfe15df6`, sha256
+`479c999f9bcf4872aff107f45dfdce84a7a558bacc71bc68023a41a2064b7ca9`) carried the same 24
+duplicates again plus five new hono specs. The five were taken
+(`concepts--web-standard`, `getting-started--cloudbase`, `middleware-builtin--context-storage`,
+`middleware-builtin--etag`, `middleware-builtin--method-not-allowed`); the 24 were refused a
+second time by the same rule. Expect the third bundle to do the same, and refuse them again.

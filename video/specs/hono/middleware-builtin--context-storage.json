@@ -1,0 +1,89 @@
+{
+  "id": "hono/middleware-builtin--context-storage",
+  "book": "hono",
+  "title": "Context Storage Middleware (وسيط تخزين السياق)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Context Storage (فصلًا فصلًا · تخزين السياق)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.135
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--context-storage.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-cs-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "تخزين السياق",
+      "title_en": "Context storage",
+      "title_px": 110,
+      "byline": "السياق متاح في كل مكان",
+      "reveal_at": "auto",
+      "narration": "هذا الوسيط يخزّن كائن السياق في AsyncLocalStorage ليكون متاحًا في كل مكان."
+    },
+    {
+      "template": "section",
+      "id": "hono-cs-p02",
+      "kicker": "ما يفعله",
+      "kicker_en": "What it does",
+      "title": "السياق عالميًا",
+      "title_en": "The context, globally",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "يخزّن Context في AsyncLocalStorage",
+        "فيصبح الوصول إليه ممكنًا من أي مكان",
+        "و getContext تعيده"
+      ],
+      "reveal_at": "auto",
+      "narration": "بعد تطبيقه، تعيد getContext كائن السياق الحالي من أي مكان في شيفرتك."
+    },
+    {
+      "template": "section",
+      "id": "hono-cs-p03",
+      "kicker": "شرط التشغيل",
+      "kicker_en": "A runtime requirement",
+      "title": "دعم AsyncLocalStorage",
+      "title_en": "AsyncLocalStorage support",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "البيئة يجب أن تدعم AsyncLocalStorage",
+        "وعلى Cloudflare أضف nodejs_als",
+        "أو nodejs_compat في ملف الإعداد"
+      ],
+      "reveal_at": "auto",
+      "narration": "تشترط البيئة دعم AsyncLocalStorage، وعلى Cloudflare تضيف علم توافق Node في ملف الإعداد."
+    },
+    {
+      "template": "closing",
+      "id": "hono-cs-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "CORS",
+      "title_en": "CORS",
+      "title_px": 96,
+      "byline": "الصفحة التالية · CORS",
+      "url": "/book/hono/middleware-builtin/cors/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط CORS."
+    }
+  ]
+}

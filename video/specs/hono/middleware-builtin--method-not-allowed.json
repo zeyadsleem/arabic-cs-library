@@ -1,0 +1,89 @@
+{
+  "id": "hono/middleware-builtin--method-not-allowed",
+  "book": "hono",
+  "title": "Method Not Allowed Middleware (وسيط Method Not Allowed)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Method Not Allowed (فصلًا فصلًا · Method Not Allowed)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.992
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--method-not-allowed.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-mna-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "وسيط Method Not Allowed",
+      "title_en": "Method Not Allowed middleware",
+      "title_px": 96,
+      "byline": "405 بدل 404 حين لا تدعم الطريقة",
+      "reveal_at": "auto",
+      "narration": "هذا الوسيط يعيد 405 حين يطابق المسار ولا تدعم الطريقة، وبدونه تعيد هونو 404."
+    },
+    {
+      "template": "section",
+      "id": "hono-mna-p02",
+      "kicker": "ما يفعله",
+      "kicker_en": "What it does",
+      "title": "405 مع Allow",
+      "title_en": "405 with an Allow header",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "يطابق المسار ولا تدعم الطريقة",
+        "فيعيد الرمز 405 بدل 404",
+        "مع ترويسة Allow بالطرق المتاحة"
+      ],
+      "reveal_at": "auto",
+      "narration": "حين يطابق المسار ولا تدعم الطريقة، يعيد الوسيط 405 مع ترويسة Allow تسمّي الطرق المتاحة."
+    },
+    {
+      "template": "section",
+      "id": "hono-mna-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "تمرير التطبيق",
+      "title_en": "Pass the app",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد methodNotAllowed",
+        "ومرّر التطبيق إليه في app.use",
+        "ولها خيار onMethodNotAllowed لتخصيص الرد"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستورد methodNotAllowed وتمرّر التطبيق إليها، ولها خيار لتخصيص الرد كما تريد."
+    },
+    {
+      "template": "closing",
+      "id": "hono-mna-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تجاوز الطريقة",
+      "title_en": "Method Override",
+      "title_px": 96,
+      "byline": "الصفحة التالية · تجاوز الطريقة",
+      "url": "/book/hono/middleware-builtin/method-override/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط تجاوز الطريقة."
+    }
+  ]
+}

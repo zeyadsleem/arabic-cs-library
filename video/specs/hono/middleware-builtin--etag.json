@@ -1,0 +1,89 @@
+{
+  "id": "hono/middleware-builtin--etag",
+  "book": "hono",
+  "title": "ETag Middleware (برمجية وسيطة ETag)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · ETag (فصلًا فصلًا · ETag)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.032
+  },
+  "provenance": {
+    "page": "content-src/hono/middleware-builtin--etag.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-etag-p01",
+      "eyebrow": "الوسائط المدمجة",
+      "eyebrow_en": "Built-in middleware",
+      "title": "برمجية وسيطة ETag",
+      "title_en": "ETag middleware",
+      "title_px": 96,
+      "byline": "ترويسة ETag بسهولة",
+      "reveal_at": "auto",
+      "narration": "بهذه الوسيطة تضيف ترويسة ETag بسهولة إلى استجاباتك."
+    },
+    {
+      "template": "section",
+      "id": "hono-etag-p02",
+      "kicker": "الاستخدام",
+      "kicker_en": "Usage",
+      "title": "على مسار",
+      "title_en": "On a route",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استورد etag من hono/etag",
+        "ثم app.use('/etag/*', etag())",
+        "فتُضاف الترويسة إلى الاستجابة"
+      ],
+      "reveal_at": "auto",
+      "narration": "تستورد etag من hono/etag، وتطبّقها على مسار في app.use، فتُضاف الترويسة إلى الاستجابة."
+    },
+    {
+      "template": "section",
+      "id": "hono-etag-p03",
+      "kicker": "الترويسات المحفوظة",
+      "kicker_en": "Retained headers",
+      "title": "استجابة 304",
+      "title_en": "The 304 response",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استجابة 304 تحمل ترويسات 200 نفسها",
+        "مثل Cache-Control و Date و ETag و Vary",
+        "ويمكن توسيعها بـ retainedHeaders"
+      ],
+      "reveal_at": "auto",
+      "narration": "استجابة 304 يجب أن تحمل الترويسات التي كانت ستُرسل في 200، ويمكن توسيعها بخيار retainedHeaders."
+    },
+    {
+      "template": "closing",
+      "id": "hono-etag-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تقييد العناوين",
+      "title_en": "IP Restriction",
+      "title_px": 96,
+      "byline": "الصفحة التالية · تقييد العناوين",
+      "url": "/book/hono/middleware-builtin/ip-restriction/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط تقييد العناوين."
+    }
+  ]
+}

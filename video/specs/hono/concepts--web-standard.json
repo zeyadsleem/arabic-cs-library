@@ -1,0 +1,91 @@
+{
+  "id": "hono/concepts--web-standard",
+  "book": "hono",
+  "title": "Web Standards (معايير الويب)",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Web Standards (فصلًا فصلًا · معايير الويب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.211
+  },
+  "provenance": {
+    "page": "content-src/hono/concepts--web-standard.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "hono-ws-p01",
+      "eyebrow": "المفاهيم",
+      "eyebrow_en": "Concepts",
+      "title": "معايير الويب",
+      "title_en": "Web Standards",
+      "title_px": 110,
+      "byline": "هونو لا تستخدم إلا معايير الويب",
+      "reveal_at": "auto",
+      "narration": "هونو لا تستخدم إلا معايير الويب، مثل Fetch، وهي كائنات أساسية تتعامل مع طلبات HTTP واستجاباتها."
+    },
+    {
+      "template": "section",
+      "id": "hono-ws-p02",
+      "kicker": "الكائنات",
+      "kicker_en": "The objects",
+      "title": "ما تتكوّن منه",
+      "title_en": "What they are made of",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "كائنات أساسية لطلبات HTTP",
+        "Request و Response و URL",
+        "و Headers و URLSearchParam"
+      ],
+      "reveal_at": "auto",
+      "narration": "إلى جانب الطلب والاستجابة، هناك كائنات أخرى مثل العنوان والترويسات ومعاملات البحث."
+    },
+    {
+      "template": "section",
+      "id": "hono-ws-p03",
+      "kicker": "أين تعمل",
+      "kicker_en": "Where it runs",
+      "title": "أي بيئة تدعمها",
+      "title_en": "Any runtime that supports them",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "منصة Cloudflare",
+        "و Deno",
+        "و Bun",
+        "و Fastly",
+        "و Node.js و Vercel"
+      ],
+      "reveal_at": "auto",
+      "narration": "لأنها معايير ويب فقط، تعمل هونو على أي بيئة تدعمها، والشيفرة نفسها تعمل عليها جميعًا."
+    },
+    {
+      "template": "closing",
+      "id": "hono-ws-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الوسيط",
+      "title_en": "Middleware",
+      "title_px": 96,
+      "byline": "الصفحة التالية · الوسيط",
+      "url": "/book/hono/concepts/middleware/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى الوسيط في المفاهيم."
+    }
+  ]
+}
