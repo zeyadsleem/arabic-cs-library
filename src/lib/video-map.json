@@ -455,6 +455,16 @@
       "sha256": "c7a1fc6193f320e75e0f2aef8e28ad6c708e5d5401a515f56f5035f3586b013b",
       "added": "2026-12-14"
     },
+    "/book/database-foundations/model-fysiek/index/": {
+      "label": "الفيديو التاسع عشر · النموذج المادي للبيانات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-fysiek--index.mp4",
+      "poster": "/media/database-foundations/model-fysiek--index-poster.jpg",
+      "captions": "/media/database-foundations/model-fysiek--index.ar.vtt",
+      "duration": "2:22",
+      "bytes": 4255000,
+      "sha256": "96a9563b6464b872c9008a50e18b476bcf50a30e8683b95878ff1f2c54e3a640",
+      "added": "2026-12-14"
+    },
     "/book/database-foundations/model-logisch-oefeningen/index/": {
       "label": "الفيديو السابع عشر · نموذج البيانات المنطقي: تمارين",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-logisch-oefeningen--index.mp4",
@@ -573,6 +583,16 @@
       "bytes": 5522207,
       "sha256": "499101df01eaf3fb15880e6a20b36679878f3e1f30e88d37d89233e4d06a0bd7",
       "added": "2026-12-13"
+    },
+    "/book/database-foundations/sql-subquery/index/": {
+      "label": "الفيديو الثاني والعشرون · الاستعلامات الفرعية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-subquery--index.mp4",
+      "poster": "/media/database-foundations/sql-subquery--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-subquery--index.ar.vtt",
+      "duration": "2:44",
+      "bytes": 4556390,
+      "sha256": "1f0201b67559f7ca4f25eae4654e20e8a5f7ee0836229d55a0924e624283c09c",
+      "added": "2026-12-14"
     },
     "/book/database-foundations/sql-tennis/index/": {
       "label": "الفيديو السادس عشر · تمارين SQL على قاعدة بيانات نادي التنس",
@@ -2424,6 +2444,26 @@
       "sha256": "ee282c8c206071cad75dec10af2a08f83ca6cccf011f5c256e25ba98af025b00",
       "added": "2026-12-14"
     },
+    "/book/ostep/threads-bugs/index/": {
+      "label": "الفيديو الثاني والثلاثون · أخطاء التزامن",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-bugs--index.mp4",
+      "poster": "/media/ostep/threads-bugs--index-poster.jpg",
+      "captions": "/media/ostep/threads-bugs--index.ar.vtt",
+      "duration": "2:30",
+      "bytes": 3725987,
+      "sha256": "64b334aa2bdce98c904ce10fb48a7a797d1046102bf83c52b31c3dd77163acad",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/threads-cv/index/": {
+      "label": "الفيديو الثلاثون · الانتظار بشرط",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-cv--index.mp4",
+      "poster": "/media/ostep/threads-cv--index-poster.jpg",
+      "captions": "/media/ostep/threads-cv--index.ar.vtt",
+      "duration": "2:31",
+      "bytes": 3806299,
+      "sha256": "c31079c954f90e6622ad52aa286875f2066c1a27b99d51683748853f7cd008af",
+      "added": "2026-12-14"
+    },
     "/book/ostep/threads-events/index/": {
       "label": "الفيديو الثالث والثلاثون · التزامن القائم على الأحداث، متقدّم",
       "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-events--index.mp4",
@@ -2432,6 +2472,16 @@
       "duration": "2:18",
       "bytes": 3461341,
       "sha256": "3c1bcba8895228c7258c8759aeb70a88c2ebb5c0ab65e7daf23e13be385bcc34",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/threads-locks-usage/index/": {
+      "label": "الفيديو التاسع والعشرون · استخدام الأقفال",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-locks-usage--index.mp4",
+      "poster": "/media/ostep/threads-locks-usage--index-poster.jpg",
+      "captions": "/media/ostep/threads-locks-usage--index.ar.vtt",
+      "duration": "2:26",
+      "bytes": 3764874,
+      "sha256": "ab03886c24ec676174a56e36a3f46d7a902e5b25a0fc0e7b9dee43bd00a2b99b",
       "added": "2026-12-14"
     },
     "/book/ostep/threads-sema/index/": {
@@ -2452,6 +2502,26 @@
       "bytes": 4599219,
       "sha256": "ebad08a74baa026d005c47acc943340520de40196813833797c1e19639336b30",
       "added": "2026-12-13"
+    },
+    "/book/ostep/vm-beyondphys/index/": {
+      "label": "الفيديو الحادي والعشرون · تجاوز الذاكرة المادية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-beyondphys--index.mp4",
+      "poster": "/media/ostep/vm-beyondphys--index-poster.jpg",
+      "captions": "/media/ostep/vm-beyondphys--index.ar.vtt",
+      "duration": "2:52",
+      "bytes": 4529628,
+      "sha256": "46bdfccae93692500e99a5e5e575a40c935f25fb90c075d9364d9c6a4488aada",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/vm-dialogue/index/": {
+      "label": "الفيديو الرابع والعشرون · حوار: الذاكرة الافتراضية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-dialogue--index.mp4",
+      "poster": "/media/ostep/vm-dialogue--index-poster.jpg",
+      "captions": "/media/ostep/vm-dialogue--index.ar.vtt",
+      "duration": "2:33",
+      "bytes": 3897757,
+      "sha256": "6d6f8df4004a184d35af2c0a86e01ead50079fd7f036b98fda8f598b6368d5dd",
+      "added": "2026-12-14"
     },
     "/book/ostep/vm-freespace/index/": {
       "label": "الفيديو السابع عشر · إدارة المساحة الحرة",
