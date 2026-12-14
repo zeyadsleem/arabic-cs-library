@@ -2602,6 +2602,69 @@
       "bytes": 5574555,
       "sha256": "033030adef0759a3557ca37ea8d2b802e1b6fa0d5a00e0d9ed39286dcfc338e5",
       "added": "2026-12-14"
+    },
+    "/book/ostep/cpu-api/index/": {
+      "label": "الفيديو الخامس · استراحة: واجهة برمجة العمليات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-api--index.mp4",
+      "poster": "/media/ostep/cpu-api--index-poster.jpg",
+      "duration": "3:27",
+      "bytes": 4869780,
+      "sha256": "f1eb130633661fc5a83445fb00424babd314d5b66e7911a8432d2e4855ed04bd",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-devices/index/": {
+      "label": "الفيديو السادس والثلاثون · أجهزة الإدخال والإخراج",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-devices--index.mp4",
+      "poster": "/media/ostep/file-devices--index-poster.jpg",
+      "duration": "2:27",
+      "bytes": 3671934,
+      "sha256": "0c6864ca723118fd053fd49e1111becd678494455eedaf9bd651ee89ef7d526a",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/threads-sema/index/": {
+      "label": "الفيديو الحادي والثلاثون · الإشارات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--threads-sema--index.mp4",
+      "poster": "/media/ostep/threads-sema--index-poster.jpg",
+      "duration": "2:28",
+      "bytes": 3712002,
+      "sha256": "9a1c9aff5237a8d24c40612c77201dab07d20558005cd8c231ad5f8b44122e17",
+      "added": "2026-12-14"
+    },
+    "/book/go-tour/basics/index/": {
+      "label": "الفيديو الثاني · الحزم",
+      "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--basics--index.mp4",
+      "poster": "/media/go-tour/basics--index-poster.jpg",
+      "duration": "2:45",
+      "bytes": 4554435,
+      "sha256": "c9555d39bcf24c4c8191f29ca19c6003053fc627e7fec43b7f23e7a32ccd2766",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch15-cardinality-rules/sec-sequences-with-repetitions/": {
+      "label": "الفيديو الخامس عشر · المتتاليات مع التكرار",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--sec-sequences-with-repetitions.mp4",
+      "poster": "/media/mathematics-for-cs/ch15-cardinality-rules--sec-sequences-with-repetitions-poster.jpg",
+      "duration": "2:07",
+      "bytes": 3310027,
+      "sha256": "491192f8e9034a30c904362112a83a9ab680f97f97b33cb64bd214e576e87b1b",
+      "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-testing-scalability/index/": {
+      "label": "الأداء وقابلية التوسع",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-testing-scalability.mp4",
+      "poster": "/media/use-the-index-luke/sql-testing-scalability-poster.jpg",
+      "duration": "1:44",
+      "bytes": 2629569,
+      "sha256": "4ff2fa537819fc4aa9214a0f73e51d17da90b9f78e328b256b2dc996f4cfa2e6",
+      "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-where-clause-obfuscation-math/index/": {
+      "label": "الرياضيات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-obfuscation-math.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-obfuscation-math-poster.jpg",
+      "duration": "1:53",
+      "bytes": 2792648,
+      "sha256": "08b90ff458f85c64812fb32b02a15f01a1df3ad231662f2c21c3c8eaa6a14bec",
+      "added": "2026-12-14"
     }
   }
 }
