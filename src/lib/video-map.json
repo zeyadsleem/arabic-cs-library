@@ -3375,6 +3375,26 @@
       "bytes": 2704625,
       "sha256": "4de12190e90a8b5f49b11f38234ec76a203a1f716c0cf88449a31fc5535bebd6",
       "added": "2026-12-14"
+    },
+    "/book/hono/api/index/": {
+      "label": "الفيديو السابع · API",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--index.mp4",
+      "poster": "/media/hono/api--index-poster.jpg",
+      "captions": "/media/hono/api--index.ar.vtt",
+      "duration": "0:39",
+      "bytes": 910875,
+      "sha256": "41ec4aec009b96f4820da8aa617dcd34aa89338ae773f360e98a2d9299da1c9b",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/databases/data-modeling/": {
+      "label": "الفيديو الثاني عشر · لماذا لا يكفي ملف نصّي",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--data-modeling.mp4",
+      "poster": "/media/backend-first-principles/databases--data-modeling-poster.jpg",
+      "captions": "/media/backend-first-principles/databases--data-modeling.ar.vtt",
+      "duration": "1:22",
+      "bytes": 2144457,
+      "sha256": "1bb30894c90728b82d2bfb7e9a315c4179ba61cd89b0c58c211cb3845471e05b",
+      "added": "2026-12-14"
     }
   }
 }
