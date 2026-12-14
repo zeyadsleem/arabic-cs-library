@@ -743,3 +743,16 @@ the player takes any URL in `video.src`, so it is a one-line change per book.
 Editing the theme or a spec and re-running reuses the old cards and segments, so
 the video comes out byte-identical while every gate still passes. Delete the
 cache (above) and re-run to see the change.
+
+## Counting what is wired
+
+`coverage.py` answers "how many videos on the archive does no page serve". It reads both
+places a video can be wired: `src/lib/video-map.json` for a section page, and
+`content/library.json` under a book's `video` for a book-level card. Reading only the map
+reported the SICP overview as unwired for as long as it had been playing on its landing
+page, so the count read both and is proved against the archive's own file listing:
+
+    python3 scripts/video/coverage.py [--list] [--json]
+
+It reports and never blocks, like `map_vs_archive.py`: the archive lags the pipeline's
+queue while a batch uploads.
