@@ -1,0 +1,134 @@
+{
+  "id": "ostep/lab-projects-xv6--index",
+  "book": "ostep",
+  "title": "المعمل: مشاريع xv6",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Laboratory: xv6 projects (المعمل: مشاريع xv6)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.59
+  },
+  "provenance": {
+    "page": "content/ostep/lab-projects-xv6--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/ostep/lab-projects-xv6--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--lab-projects-xv6--index.mp4, 2039415 bytes, 79.11 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Three register on this clip: the second section card at 1.5 s, the third at 4.8 s, and the takeaway at 2.2 s, each where its list arrives under a title already set. The title and closing cards stay auto.",
+    "observed_card_text": "The delivered cards print the kicker with its English line first and the Arabic gloss in parentheses after it, and the English title line at the left margin of the right-aligned column, which is this book's theme. The title card sets three figures in a left-hand column: xv6 labelled نواة من MIT, أرواح labelled في كل المشاريع تقريبًا, and C labelled لغة النواة. The takeaway card prints ثلاث قواعد and closes with a grey line pointing at the index, since this is the last laboratory in the book. The closing card prints the Latin title xv6 projects above a mixed-script h1, مشاريع xv6, repeats مشاريع xv6 as its byline, and its signpost reads إلى هنا rather than التالي. Its URL is the page the clip sits on, /book/ostep/lab-projects-xv6/index/, so the card points at itself rather than at a next page; the spec reproduces it as delivered, and the self-reference is recorded here rather than corrected.",
+    "open_cards": "All five cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 1.25, p02 1.66, p03 1.83, p04 1.57, p05 1.25. The residual is the same structural one the rest of this book carries, a warmer ground than the current theme renders, fixed on every card. Recorded here as generation, not tuned away."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "المعمل",
+      "eyebrow_en": "Lab H",
+      "title": "المعمل: مشاريع xv6",
+      "title_en": "Laboratory: xv6 projects",
+      "title_px": 88,
+      "byline": "داخل نواة حقيقية",
+      "lede": "النوع الثاني من مشاريع الكتاب: تعديل نواة xv6 نفسها، من نداء نظام بسيط إلى مجدول وذاكرة افتراضية.",
+      "stats": [
+        {
+          "value": "xv6",
+          "label": "نواة من MIT"
+        },
+        {
+          "value": "أرواح",
+          "label": "في كل المشاريع تقريبًا"
+        },
+        {
+          "value": "C",
+          "label": "لغة النواة"
+        }
+      ],
+      "id": "ostep-lab-projects-xv6-p01",
+      "narration": "هذا الدرس عن النوع الثاني من المشاريع: العمل داخل نواة xv6 نفسها.",
+      "reveal_at": "auto",
+      "duration": 8.7
+    },
+    {
+      "template": "section",
+      "kicker": "الأستاذ يعرّف النواة",
+      "kicker_en": "What the page is for",
+      "title": "ما هذه الصفحة؟",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أفكار مشاريع داخل نواة xv6",
+        "والنواة متاحة من معهد ماساتشوستس",
+        "والعمل فيها يجعل المادة أقرب",
+        "ومعظمها يُنجز في أزواج"
+      ],
+      "title_en": "What this page is",
+      "id": "ostep-lab-projects-xv6-p02",
+      "narration": "هذه الصفحة تعرض أفكار مشاريع داخل نواة xv6 المتاحة من معهد ماساتشوستس للتقنية. والعمل في النواة يجعل مادة الصف أقرب إلى اليد، ومعظم المشاريع يُنجز في أزواج لأن التحديق في النواة شاقّ.",
+      "reveal_at": 1.5,
+      "duration": 20.6
+    },
+    {
+      "template": "section",
+      "kicker": "الطالب يسأل: من أين أبدأ؟",
+      "kicker_en": "What you build",
+      "title": "نداء نظام، ثم مجدول",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "أول مشروع: نداء نظام جديد يعدّ النداءات",
+        "ثم مجدول أعقد من الجولة المستديرة",
+        "ثم نداء يعيد العنوان الفيزيائي لعنوان افتراضي",
+        "وكلها تعلّمك كيف يعمل النداء فعلًا"
+      ],
+      "title_en": "A system call, then a scheduler",
+      "id": "ostep-lab-projects-xv6-p03",
+      "narration": "يبدأ الطالب بنداء نظام جديد يعدّ النداءات، ثم يبني مجدولًا أعقد من الجولة المستديرة، مثل الجدولة بالقرعة أو قائمة الانتظار متعددة المستويات، ثم نداءً يعيد العنوان الفيزيائي لعنوان افتراضي.",
+      "reveal_at": 4.8,
+      "duration": 20.3
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "النواة تُقرأ بالتشغيل لا بالتأمل",
+        "وكل مشروع يضيف نداءً أو مسارًا واحدًا",
+        "والمادة تصبح ملموسة بعد أول تعديل"
+      ],
+      "note": "التالي: العودة إلى الفهرس، فالمعمل اكتمل.",
+      "id": "ostep-lab-projects-xv6-p04",
+      "narration": "ثلاث قواعد تبقى: النواة تُقرأ بالتشغيل لا بالتأمل، وكل مشروع يضيف نداءً أو مسارًا واحدًا، والمادة تصبح ملموسة بعد أول تعديل.",
+      "reveal_at": 2.2,
+      "duration": 16.0
+    },
+    {
+      "template": "closing",
+      "eyebrow": "إلى هنا",
+      "eyebrow_en": "Until here",
+      "title": "مشاريع xv6",
+      "title_en": "xv6 projects",
+      "title_px": 96,
+      "byline": "مشاريع xv6",
+      "url": "/book/ostep/lab-projects-xv6/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "id": "ostep-lab-projects-xv6-p05",
+      "narration": "بهذا يكتمل المعمل. ويعود القارئ إلى الفهرس وقد رأى الطريق كاملًا: الأفكار في الفصول، والتطبيق في المشاريع.",
+      "reveal_at": "auto",
+      "duration": 13.51
+    }
+  ]
+}
