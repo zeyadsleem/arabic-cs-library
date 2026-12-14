@@ -1,0 +1,250 @@
+{
+  "id": "mit-6100l/lecture-15",
+  "book": "mit-6100l",
+  "title": "Recursion (المحاضرة 15: الاستدعاء الذاتي)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 15 of 26 (المحاضرة 15 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "الاستدعاء الذاتي",
+      "title_en": "Recursion",
+      "title_px": 92,
+      "byline": "المحاضرة 15 · د. آنا بيل",
+      "lede": "دالة تعيد المسألة أصغر من نفسها حتى تصل إلى حالة تعرفها.",
+      "stats": [
+        {
+          "value": "29",
+          "label": "شريحة في المحاضرة"
+        },
+        {
+          "value": "base",
+          "label": "حالة توقف"
+        }
+      ],
+      "id": "mit-6100l-l15-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الخامسة عشرة عن الاستدعاء الذاتي: كيف تحلّ الدالة مسألتها باستدعاء نفسها على نسخة أصغر، وكيف تعرف متى تتوقف.",
+      "duration": 12.2
+    },
+    {
+      "template": "section",
+      "kicker": "النمط",
+      "kicker_en": "The pattern",
+      "title": "المسألة نفسها، أصغر",
+      "title_en": "The same problem, smaller",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الضرب جمع متكرّر",
+        "كل خطوة تختزل b بواحد",
+        "حتى نصل إلى ما نعرفه"
+      ],
+      "code": "5*4\n= 5+(    5*3    )\n= 5+(5+( 5*2 ))\n= 5+(5+(5+(5*1)))",
+      "code_caption": "من الشريحة 7",
+      "id": "mit-6100l-l15-p02",
+      "reveal_at": 1.3,
+      "narration": "انظر إلى الضرب: خمسة في أربعة هي خمسة زائد خمسة زائد خمسة زائد خمسة. وكل خطوة نختزل فيها b بواحد، ونترك الباقي مسألة من النوع نفسه، حتى نصل إلى شيء نعرفه مباشرة.",
+      "duration": 16.0
+    },
+    {
+      "template": "section",
+      "kicker": "التكرار",
+      "kicker_en": "Iteration",
+      "title": "نفس الجمع بحلقة",
+      "title_en": "The same sum as a loop",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "حلقة تجمع a في كل دورة",
+        "b ينقص حتى الصفر",
+        "هذا ما نعرفه الآن"
+      ],
+      "code": "def mult_iter(a, b):\n    result = 0\n    while b > 0:\n        result += a\n        b -= 1\n    return result",
+      "code_caption": "من الشريحة 5",
+      "id": "mit-6100l-l15-p03",
+      "reveal_at": 1.5,
+      "narration": "الحل الذي نعرفه حلقة: نضيف a إلى النتيجة وننقص b حتى تصل إلى صفر. وهذا يعمل، لكنه يصف الطريقة خطوة خطوة، لا بنية المسألة نفسها.",
+      "duration": 12.6
+    },
+    {
+      "template": "section",
+      "kicker": "خطوتان",
+      "kicker_en": "Two steps",
+      "title": "الخطوة العودية والحالة الأساسية",
+      "title_en": "The recursive step and the base case",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الخطوة العودية: اختزل إلى a*(b-1)",
+        "الحالة الأساسية: عند b=1 يكون a*b=a"
+      ],
+      "code": "a*b = a + a + a + a + ... + a\n    = a + (a + a + a + ... + a)\n    = a + a * (b-1)",
+      "code_caption": "من الشريحتين 14 و15",
+      "id": "mit-6100l-l15-p04",
+      "reveal_at": 3.0,
+      "narration": "وكل حل عودي فيه خطوتان. الخطوة العودية تختزل المسألة إلى نسخة أصغر منها: a مضروب في b يساوي a زائد a مضروب في b ناقص واحد. والحالة الأساسية هي آخر ما نصل إليه: عند b يساوي واحدًا تكون النتيجة a.",
+      "duration": 20.7
+    },
+    {
+      "template": "section",
+      "kicker": "الكود",
+      "kicker_en": "The code",
+      "title": "الدالة تستدعي نفسها",
+      "title_en": "The function calls itself",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الحالة الأساسية أولًا",
+        "ثم الاستدعاء على b-1"
+      ],
+      "code": "def mult_recur(a, b):\n    if b == 1:\n        return a\n    else:\n        return a + mult_recur(a, b-1)",
+      "code_caption": "من الشريحة 16",
+      "id": "mit-6100l-l15-p05",
+      "reveal_at": 3.2,
+      "narration": "وفي الكود تظهر الخطوتان صريحتين: إن كان b يساوي واحدًا نعيد a، وإلا نعيد a زائد استدعاء الدالة نفسها على b ناقص واحد. الحالة الأساسية أولًا، ثم الاستدعاء.",
+      "duration": 16.4
+    },
+    {
+      "template": "section",
+      "kicker": "التعريف",
+      "kicker_en": "What it is",
+      "title": "قلّص وتغلّب",
+      "title_en": "Decrease and conquer",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "أسلوب لتصميم الحلول",
+        "حالة أساسية يسهل حلها مباشرة",
+        "استدعاء على مدخل أصغر",
+        "بلا حالة أساسية: استدعاء لا نهائي"
+      ],
+      "id": "mit-6100l-l15-p06",
+      "reveal_at": "auto",
+      "narration": "فالاستدعاء الذاتي أسلوب لتصميم الحلول: اختزل المسألة إلى نسخ أبسط منها. وتحتاج دائمًا إلى حالة أساسية يسهل حلها مباشرة، وإلا صار الاستدعاء لا نهائيًا وتوقف البرنامج بخطأ.",
+      "duration": 17.0
+    },
+    {
+      "template": "section",
+      "kicker": "المضروب",
+      "kicker_en": "Factorial",
+      "title": "المضروب يُختزل إلى حالة أصغر",
+      "title_en": "Factorial reduces to a smaller case",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الحالة الأساسية عند n=1",
+        "الخطوة: اضرب n في المضروب الأصغر"
+      ],
+      "code": "def fact_recur(n):\n    if n == 1:\n        return 1\n    else:\n        return n*fact_recur(n-1)",
+      "code_caption": "من الشريحة 26",
+      "id": "mit-6100l-l15-p07",
+      "reveal_at": 2.7,
+      "narration": "والمضروب مثال أنظف: n! هي n مضروب في (n-1)!، والحالة الأساسية عند n يساوي واحدًا. هنا نكون ترجمنا معادلة رياضية إلى كود، بدل أن نخترع خطوات.",
+      "duration": 17.8
+    },
+    {
+      "template": "section",
+      "kicker": "مقارنة",
+      "kicker_en": "Comparison",
+      "title": "أقرب للرياضيات لا للحاسوب",
+      "title_en": "Closer to the maths than the machine",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "العودية أوضح للمبرمج",
+        "الحلقة أخف على الحاسوب",
+        "معظم المسائل لا تحتاج عودية"
+      ],
+      "code": "def factorial_iter(n):\n    prod = 1\n    for i in range(1,n+1):\n        prod *= i\n    return prod",
+      "code_caption": "من الشريحة 26",
+      "id": "mit-6100l-l15-p08",
+      "reveal_at": 4.5,
+      "narration": "ومع ذلك: الاستدعاء الذاتي قد يكون أوضح للمبرمج، وأقرب إلى أسلوب Python، لكنه ليس أخف على الحاسوب، فكل استدعاء يستهلك نطاقًا جديدًا. ومعظم المسائل لا تحتاج إليه أصلًا.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "kicker": "متى نستخدمه",
+      "kicker_en": "When to use it",
+      "title": "حين تكون البنية متداخلة",
+      "title_en": "When the structure nests",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "البحث عن ملف في مجلدات متداخلة",
+        "تقييم تعبير فيه أقواس",
+        "وإلا فالحلقة أبسط"
+      ],
+      "id": "mit-6100l-l15-p09",
+      "reveal_at": "auto",
+      "narration": "فمتى نستخدمه؟ حين تكون البنية نفسها متداخلة: مجلد داخل مجلد نبحث فيه عن ملف، أو تعبير رياضي بأقواس تحدد ترتيب العمليات. أما حيث تكفي حلقة، فالحلقة أبسط.",
+      "duration": 16.3
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "The two parts",
+      "title": "حالتان في كل دالة عودية",
+      "title_en": "Two parts in every recursive function",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "حالة أساسية تتوقف عندها",
+        "خطوة عودية تصغّر المسألة",
+        "كل استدعاء له نطاقه الخاص"
+      ],
+      "id": "mit-6100l-l15-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: كل دالة عودية تحتاج حالة أساسية تتوقف عندها، وخطوة عودية تصغّر المسألة نحوها. وكل استدعاء ينشئ نطاقه الخاص، ويعود التحكم إلى ما قبله عند الإرجاع.",
+      "duration": 15.4
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستدعاء الذاتي على غير الأعداد",
+      "title_px": 88,
+      "byline": "المحاضرة 16 · الاستدعاء الذاتي على غير الأعداد",
+      "url": "/book/mit-6100l/lecture-16/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
+      "id": "mit-6100l-l15-p11",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة: الاستدعاء الذاتي على غير الأعداد، على النصوص والقوائم، حيث تكون البنية المتداخلة هي المسألة نفسها.",
+      "duration": 12.71
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-15--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-15--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-15--index.mp4, 4431713 bytes, 171.71 s): scene boundaries read off the file's own cuts, so the durations sum to its length. The cut from the title card to the first section card at 12.5 s moves the title band 1.85 while the whole frame moves only 0.82, under the whole-frame gate the earlier lectures were cut with, so this clip's cuts were taken from the title band's own peaks and the title card is a scene here.",
+    "reveal_at": "measured from the file: a reveal is a moment the .late band changes while the title band holds still, to 0.1 s. The title card's two stats fade in slowly over several seconds and never move either band enough to register, so that scene carries 0.0",
+    "observed_card_text": "The delivered closing card prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending. The book grants CC BY-NC-SA 4.0 and the current card form ends الترجمة العربية, so this spec's note is that current form and the frame's own text is recorded here only.",
+    "byline_form": "The delivered closing byline prints the older 'المحاضرة 16 · …' form; bylines are being normalised to 'الفيديو N · name', and this spec keeps the form the frame prints.",
+    "open_cards": "One of eleven cards reproduces the delivered frame under the method's threshold: p01 1.46. Ten are recorded open with their measured means rather than closed by a tuned value: p06 2.61, p03 3.36, p05 5.31, p09 5.46, p02 5.53, p11 6.06, p10 6.60, p07 7.23, p08 7.59, p04 7.66. This clip's cards do not sit where lecture-14's did. Its English subtitle is set at the card's left margin instead of under the kicker, its titles run smaller than the template's 84 px and its item rows tighter, and the delivered code panel sits about 28 px higher than the template renders it with smaller type, which the template's code block has no field to carry. The six cards that carry a code block are not the only ones far off (p10 and p11 carry none and sit at 6.60 and 6.06), so the gap is not one band. A single lecture-wide value does not close it: on p02, a 78 px title with a 16 px item pad takes 5.53 to 2.40, and the same values take p06 from 2.61 to 4.82, so every card here keeps the house values the earlier lectures were measured with (84 px section titles, 88 on the takeaway and closing, 31 px item text on a 20 px pad) and its own number rather than a tuned one."
+  }
+}
