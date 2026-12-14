@@ -149,6 +149,22 @@
       "id": "ahastack-astro-p07",
       "reveal_at": "auto",
       "narration": "خلاصة الدرس: Astro تعطيك الأساسيات جاهزة، توجيهًا معتمدًا على الملفات، وعرض Markdown، ولغة قوالب. ولغة واحدة من الخادم إلى المتصفّح، فلا تحمل نموذجين في رأسك. والخادم يبقى خيارك، والمكوّن وسم تكتبه في صفحتك. على هذا الأساس نبني htmx ثم Alpine."
+    },
+    {
+      "id": "ahastack-astro--index-closing",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "",
+      "title_en": "htmx",
+      "latin_title_only": true,
+      "title_px": 104,
+      "byline": "htmx",
+      "url": "/book/ahastack/htmx/index/",
+      "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى htmx.",
+      "reveal_at": "auto",
+      "duration": 16
     }
   ]
 }
