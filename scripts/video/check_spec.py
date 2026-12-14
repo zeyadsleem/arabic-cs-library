@@ -212,6 +212,35 @@ class PageTitleArabic(dict):
         return arabic or heading
 
 
+class BylineTargets(dict):
+    """What a closing byline must name: the destination's video label, then its title.
+
+    The card points at a video, and the label under that video is what the reader
+    sees printed on the page they land on, so the label is the authority. The page's
+    own title is the fallback for a destination that carries no label at all.
+    backend-first-principles' benefits page settled it: its title is ما الذي تكسبه
+    من تعلّم الخلفية من المبادئ الأولى and its label is ما تكسبه من المبادئ الأولى,
+    and the cards built to the label are right.
+    """
+
+    def __init__(self, headings, labels):
+        super().__init__()
+        self.headings, self.labels = headings, labels
+
+    def get(self, key, default=None):
+        if key in self:
+            return self[key]
+        if not key:
+            return default
+        label = self.labels.get(key)
+        if label:
+            self[key] = label
+            return label
+        name = self.headings.get(key)
+        self[key] = name
+        return name if name is not None else default
+
+
 class ClosingReferences(dict):
     """The name a closing card must use for a page: its video label when it has one,
     and the page's own title when it does not."""
@@ -564,9 +593,9 @@ def main(argv=None):
         if args.licences:
             found += qc.gate_licence_line(spec, licences)
         if args.bylines or args.closings or getattr(args, "bylines_exact", False):
-            # The page's own title is the authority for every string on the card, the
-            # byline included. A byline that matches the page and not the label is the
-            # label's problem, and gate_label_disagrees reports it against the label.
+            # The label is the authority for the byline: the card points at a video,
+            # and the label is what the reader sees printed under it. The page's own
+            # title is the fallback for a destination that carries no label.
             #
             # A lead, never a failure. A closing card may name the chapter it hands
             # forward to rather than that chapter's landing page, which is what
@@ -575,7 +604,8 @@ def main(argv=None):
             # Both read correctly; neither is worth re-rendering a video over. The class
             # is logged in video/known-issues.md, and the rule for new cards is that a
             # closing card names the destination's subject, not only its place.
-            byline_leads[path] = qc.gate_closing_byline(spec, PageTitleArabic(titles))
+            byline_leads[path] = qc.gate_closing_byline(
+                spec, BylineTargets(PageTitleArabic(titles), PageLabels()))
         if getattr(args, "bylines_exact", False):
             found += qc.gate_closing_byline_exact(spec, PageTitleArabic(titles))
             found += qc.gate_closing_heading(spec, PageTitleArabic(titles))
