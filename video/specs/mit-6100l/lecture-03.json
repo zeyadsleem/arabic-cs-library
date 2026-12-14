@@ -1,5 +1,5 @@
 {
-  "id": "mit-6100l/lecture-03-iteration",
+  "id": "mit-6100l/lecture-03",
   "book": "mit-6100l",
   "title": "Lecture 3: Iteration (المحاضرة 3: التكرار)",
   "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
@@ -39,8 +39,29 @@
       ],
       "id": "mit-6100l-l03-p01",
       "reveal_at": "auto",
-      "narration": "المحاضرة الثالثة عن التكرار: كيف نكرّر عملًا بدل أن نكتبه مرارًا. نبدأ بحلقة while، ثم نمرّ إلى حلقة for، وننتهي إلى نمط المراكم الذي يتكرّر في كل برنامج تقريبًا. حلقة while تكرّر كتلة ما دام شرطها صادقًا. في مثال الغابة نقرأ اتجاه المستخدم، وما دام اختار اليمين نسأله من جديد، فلا تخرج الحلقة إلا حين يختار اليسار.",
-      "duration": 31.6
+      "narration": "المحاضرة الثالثة عن التكرار: كيف نكرّر عملًا بدل أن نكتبه مرارًا. نبدأ بحلقة while، ثم نمرّ إلى حلقة for، وننتهي إلى نمط المراكم الذي يتكرّر في كل برنامج تقريبًا. حلقة while تكرّر كتلة ما دام شرطها صادقًا.",
+      "duration": 16.9
+    },
+    {
+      "template": "section",
+      "kicker": "حلقة while",
+      "kicker_en": "The while loop",
+      "title": "حلقة while",
+      "title_en": "The while loop",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "تكرّر كتلتها ما دام الشرط صادقًا",
+        "تفحص الشرط قبل كل دورة",
+        "تخرج حين يصبح الشرط كاذبًا"
+      ],
+      "code": "where = input(\"You're in the Lost Forest. Go left or right? \")\nwhile where == \"right\":\n    where = input(\"You're in the Lost Forest. Go left or right? \")\nprint(\"You got out of the Lost Forest!\")",
+      "code_caption": "من الشريحة 9",
+      "id": "mit-6100l-l03-p02",
+      "reveal_at": 1.3,
+      "narration": "في مثال الغابة نقرأ اتجاه المستخدم، وما دام اختار اليمين نسأله من جديد، فلا تخرج الحلقة إلا حين يختار اليسار.",
+      "duration": 14.7
     },
     {
       "template": "section",
@@ -58,8 +79,8 @@
       ],
       "code": "n = 0\nwhile n < 5:\n    print(n)\n    n = n+1",
       "code_caption": "من الشريحة 16",
-      "id": "mit-6100l-l03-p02",
-      "reveal_at": "auto",
+      "id": "mit-6100l-l03-p03",
+      "reveal_at": 2.5,
       "narration": "لنعدّ من صفر إلى أربعة: عدّاد يبدأ بصفر، ونطبع ونزيد واحدًا ما دام أصغر من خمسة. الحلقة تنتهي حين يصبح الشرط كاذبًا، وشرط لا يصير كاذبًا يعطي حلقة لا نهائية.",
       "duration": 15.7
     },
@@ -78,8 +99,8 @@
       ],
       "code": "x = 4\ni = 1\nfactorial = 1\nwhile i <= x:\n    factorial *= i\n    i += 1\nprint(f'{x}! factorial is {factorial}')",
       "code_caption": "من الشريحة 17",
-      "id": "mit-6100l-l03-p03",
-      "reveal_at": "auto",
+      "id": "mit-6100l-l03-p04",
+      "reveal_at": 4.4,
       "narration": "النمط الشائع هو المراكم: نبدأ بقيمة أولية، ثم تحدّثها الحلقة في كل دورة. هنا نحسب مضروب أربعة: نضرب المراكم في العدّاد، ونزيد العدّاد، ثم نطبع الناتج بعد الحلقة.",
       "duration": 15.1
     },
@@ -99,8 +120,8 @@
       ],
       "code": "# shortcut with for loop\nfor n in range(5):\n    print(n)",
       "code_caption": "من الشريحة 20",
-      "id": "mit-6100l-l03-p04",
-      "reveal_at": "auto",
+      "id": "mit-6100l-l03-p05",
+      "reveal_at": 2.8,
       "narration": "حلقة for تختصر هذا كله حين نعرف تسلسل القيم: نكتب for، ثم اسم متغيّر، ثم in، ثم التسلسل. الأسطر التي كتبناها بـ while تصير سطرين، والحلقة تتولّى العدّ والتوقّف.",
       "duration": 18.2
     },
@@ -120,8 +141,8 @@
       ],
       "code": "for i in range(1,4,1):\n    print(i)\nfor me in range(4,0,-1):\n    print(\"$\"*me)",
       "code_caption": "من الشريحة 25",
-      "id": "mit-6100l-l03-p05",
-      "reveal_at": "auto",
+      "id": "mit-6100l-l03-p06",
+      "reveal_at": 3.3,
       "narration": "الدالة range تولّد تسلسل الأعداد. بقيمة واحدة تبدأ من الصفر وتقف قبلها، وبثلاث قيم نحدّد البداية والنهاية والخطوة. والخطوة السالبة تعدّ تنازليًا، فتطبع النجوم من أربعة إلى واحد.",
       "duration": 18.2
     },
@@ -141,8 +162,8 @@
       ],
       "code": "mysum = 0\nfor i in range(10):\n    mysum += i\nprint(mysum)",
       "code_caption": "من الشريحة 26",
-      "id": "mit-6100l-l03-p06",
-      "reveal_at": "auto",
+      "id": "mit-6100l-l03-p07",
+      "reveal_at": 1.8,
       "narration": "المجموع التراكمي تطبيق مباشر للمراكم: نبدأ بصفر، ونجمع كل قيمة في الدورة، ثم نطبع المجموع بعد انتهاء الحلقة. النتيجة مجموع الأعداد من صفر إلى تسعة.",
       "duration": 14.5
     },
@@ -160,10 +181,10 @@
         "for حين نعرف التسلسل مسبقًا",
         "وكلتاهما تحتاج طريقًا للتوقّف"
       ],
-      "id": "mit-6100l-l03-p07",
+      "id": "mit-6100l-l03-p08",
       "reveal_at": "auto",
       "narration": "متى نختار أيّ حلقة؟ while حين لا نعرف عدد الدورات مسبقًا، كما في سؤال المستخدم حتى يجيب. وfor حين نعرف التسلسل، كما في المرور على قيم range. وكلتاهما تحتاج طريقًا للتوقّف.",
-      "duration": 16.8
+      "duration": 16.7
     },
     {
       "template": "takeaway",
@@ -179,10 +200,10 @@
         "المراكم يبني النتيجة دورة بعد دورة",
         "range تولّد التسلسل الذي تمرّ عليه for"
       ],
-      "id": "mit-6100l-l03-p08",
-      "reveal_at": "auto",
+      "id": "mit-6100l-l03-p09",
+      "reveal_at": 1.5,
       "narration": "خلاصة المحاضرة: الحلقة تكرّر كتلة ما دام شرطها صادقًا، والمراكم يبني النتيجة دورة بعد دورة. وrange تولّد التسلسل الذي تمرّ عليه for، وهذه الأدوات تكفي لمعظم ما ستكتبه.",
-      "duration": 17.0
+      "duration": 17.1
     },
     {
       "template": "closing",
@@ -193,7 +214,7 @@
       "byline": "المحاضرة 4 · التكرارات على النصوص، والتخمين والتحقّق",
       "url": "/book/mit-6100l/lecture-04/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
-      "id": "mit-6100l-l03-p09",
+      "id": "mit-6100l-l03-p10",
       "reveal_at": "auto",
       "narration": "في المحاضرة القادمة نطبّق الحلقات على النصوص، ونتعلّم التخمين والتحقّق، ثم ننزل إلى الأعداد الثنائية.",
       "duration": 11.533
@@ -202,9 +223,11 @@
   "provenance": {
     "page": "content/mit-6100l/lecture-03--index.md",
     "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-03--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
-    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-03--index.mp4, 4190245 bytes, 158.633 s): scene boundaries read off the file's own cuts, so the durations sum to its length",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-03--index.mp4, 158.63 s): scene boundaries read off the file's own cuts, so the durations sum to its length. The first version of this spec cut the file into nine scenes; the cut from the title card to the while-loop card at 16.9 s moves the title band while the whole frame moves less, so a whole-frame gate missed it and the title card was given the while-loop card's seconds. This version is cut from the title band's own peaks and carries that card as its own scene.",
     "observed_card_text": "The delivered closing card prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending. The book grants CC BY-NC-SA 4.0 and the current card form ends الترجمة العربية, so this spec's note is that current form and the frame's own text is recorded here only.",
     "byline_form": "The delivered closing byline prints the older 'المحاضرة 4 · …' form; bylines are being normalised to 'الفيديو N · name', and this spec keeps the form the frame prints.",
-    "known_drift": "The delivered frames come from an older theme: on every section card the English title line sits at the left margin and is set larger than the current .title-en (0.4 x title_px), and p07's block is centred in the frame instead of anchored at .cbody top:196px. Mean absolute difference against the delivered frames at 480x270 with the bottom 20 px cropped: p02 1.58, p06 1.37, p08 1.57, p09 1.25 (words match, drift small); p01 2.69, p03 3.61, p04 4.47, p05 5.16, p07 6.94 (words match; the mean is the English line and the block position). No field reproduces it: p07 reads 6.90/6.94/6.93 at title_px 88/96/104 and rises to 7.43 at 112. The control card in the method note reads 1.88."
+    "known_drift": "The delivered frames come from an older theme: on every section card the English title line sits at the left margin and is set larger than the current .title-en (0.4 x title_px), and on p08 the block is centred in the frame instead of anchored at .cbody top:196px. Mean absolute difference at 480x270 with the bottom 20 px cropped, in this spec's scene order: p03 1.60, p07 1.40, p09 1.58, p10 1.27 (words match, drift small); p01 2.69, p04 3.63, p05 4.48, p06 5.17, p08 6.99, p02 7.73 (words match; the mean is the English line and the block position). No field reproduces it: the centred card reads 6.90/6.94/6.93 at title_px 88/96/104 and rises to 7.43 at 112. The control card in the method note reads 1.88.",
+    "open_cards": "Four of ten cards reproduce the delivered frame under the method's threshold: p10 1.27, p07 1.40, p09 1.58, p03 1.60. Six are open with their measured means: p01 2.69, p04 3.63, p05 4.48, p06 5.17, p08 6.99, p02 7.73. The title card's mean did not move when the cut was corrected, and the reason matters: the old merged scene ran 0-31.6 s, so its midpoint fell at 15.8 s, which is inside the title card. That number was measured against the right card by luck; what was wrong was the duration, 31.6 s against the file's 16.9 s, and the missing card. p02 is the card that was missing, the while loop, transcribed from its own frame and measured against it for the first time; its 7.73 is the same generation drift the rest of this lecture shows (the delivered card sets its English subtitle at the left margin and sits higher than the template renders it), not a transcription difference, and its text was read off the frame at 1860 px wide to be sure. Every other card's number reproduced to within 0.03 of the first version's, which is what a re-cut that only inserts a scene should do.",
+    "closing_card_text": "The delivered closing card prints its heading as 'التكرار على النصوص' where the destination page's own title reads 'التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية': the heading is singular where the page is plural and carries neither of the page's two later clauses, and the byline under it repeats the plural form and drops the last clause. The card is recorded here as the frame prints it, because a spec describes the delivered card; the mismatch with the page is reported, not fixed in the spec. check_spec also finds the page's own video label reading 'الحلقات والتخمين', which appears nowhere in that title; that is a page artefact and not this spec's to change."
   }
 }
