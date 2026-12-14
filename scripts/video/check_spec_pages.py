@@ -37,7 +37,11 @@ def main():
 
     pages = collections.defaultdict(list)
     ids = collections.defaultdict(list)
-    files = sorted(glob.glob(os.path.join(args.specs, "*", "*.json")))
+    # Recursive, not one level: video/specs/mooc/part-4/1-vscode.json sits a directory
+    # deeper than every other spec, and a spec the pages check never sees is a spec whose
+    # duplicate page or duplicate id can never be reported. Depth is not a reason to skip
+    # a spec, and moving the file to fit the glob was not an option.
+    files = sorted(glob.glob(os.path.join(args.specs, "**", "*.json"), recursive=True))
     for path in files:
         try:
             spec = json.load(open(path, encoding="utf-8"))
