@@ -1320,6 +1320,159 @@ def head_chapter_notes(spec, numbering_state):
     return notes
 
 
+_AR_UNITS = {
+    "الأول": 1, "الاول": 1, "الحادي": 1, "الأولى": 1, "الحادية": 1,
+    "الثاني": 2, "الثانية": 2, "الثالث": 3, "الثالثة": 3, "الرابع": 4, "الرابعة": 4,
+    "الخامس": 5, "الخامسة": 5, "السادس": 6, "السادسة": 6, "السابع": 7, "السابعة": 7,
+    "الثامن": 8, "الثامنة": 8, "التاسع": 9, "التاسعة": 9, "العاشر": 10, "العاشرة": 10,
+}
+_AR_TENS = {"العشرون": 20, "العشرين": 20, "الثلاثون": 30, "الثلاثين": 30}
+_EN_WORDS = {
+    "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8,
+    "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14,
+    "fifteen": 15, "sixteen": 16, "seventeen": 17, "eighteen": 18, "nineteen": 19,
+    "twenty": 20, "first": 1, "second": 2, "third": 3, "fourth": 4, "fifth": 5, "sixth": 6,
+    "seventh": 7, "eighth": 8, "ninth": 9, "tenth": 10,
+}
+
+
+def chapter_ordinal(text):
+    """(value, phrase) for the chapter number a line prints, or (None, '').
+
+    Words count as numbers: Arabic prints الفصل الثامن and English prints Chapter
+    eight far more often than either prints digits, and a reader that only extracts
+    digits scores every one of those as a mismatch.
+    """
+    text = (text or "").strip()
+    if not text:
+        return None, ""
+    m = re.search(r"\bChapter\s+([A-Za-z]+|\d+)", text, re.IGNORECASE)
+    if m:
+        token = m.group(1)
+        if token.isdigit():
+            return int(token), m.group(0)
+        value = _EN_WORDS.get(token.lower())
+        if value:
+            return value, m.group(0)
+    m = re.search(r"الفصل\s+([^·،,()]+)", text)
+    if m:
+        phrase = m.group(1).strip()
+        digits = re.findall(r"[\u0660-\u0669\d]+", phrase)
+        if digits:
+            return int(_ascii_digits(digits[0])), "الفصل " + phrase
+        value = None
+        for word in phrase.split():
+            core = word[1:] if word.startswith("و") else word
+            if core in _AR_UNITS and value is None:
+                value = _AR_UNITS[core]
+            elif core in _AR_TENS:
+                value = (value or 0) + _AR_TENS[core]
+            elif core == "عشر":
+                value = (value or 0) + 10
+        if value is not None:
+            return value, "الفصل " + phrase
+    return None, ""
+
+
+def reader_position(structure, chapter_key):
+    """The position the site's reader prints for a chapter: (index, count) or None."""
+    chapters = (structure or {}).get("chapters") or []
+    keys = [c.get("key") for c in chapters]
+    if chapter_key not in keys:
+        return None
+    return keys.index(chapter_key) + 1, len(chapters)
+
+
+def _title_number(title):
+    """The chapter or section number a page title carries, or None.
+
+    "Chapter 5 Interlude: Process API" and "5.2 Cost Analysis" are both the page's own
+    number, and the first one is what ostep prints, so the chapter form is read too.
+    """
+    value, _phrase = chapter_ordinal(title)
+    if value is not None:
+        return value
+    m = _LEADING_SECTION_NUMBER.match((title or "").strip())
+    if not m:
+        return None
+    digits = _DIGITS.findall(_ascii_digits(m.group(0)))
+    if not digits:
+        return None
+    head = digits[0].split(".")[0]
+    return int(head) if head.isdigit() else None
+
+
+def _referent_position(structure, key, titles):
+    """What the reader shows for a page: its own title's number first, then the index.
+
+    The authority order is the page's own title, then the position the reader prints,
+    then nothing. A book that numbers its own pages is judged by those numbers, so
+    ostep's Chapter 5 on the page whose title reads Chapter 5 is clean even though our
+    structure counts it seventh; a book whose titles carry no number is judged by the
+    position the reader prints.
+    """
+    if not key:
+        return None
+    title = titles.get(key) if titles is not None else None
+    number = _title_number(title)
+    if number is not None:
+        return number, title
+    return reader_position(structure, key[1])
+
+
+def card_ordinal_notes(spec, structure, own_key, titles=None):
+    """A card's chapter ordinal must equal the number its own referent shows.
+
+    Two referents, and getting them backwards turns every correct card in the library
+    into a finding: the running head and the eyebrow name the clip's own page, the
+    closing byline and title name the destination.
+
+    The referent decides through its own title first and the position the reader prints
+    second. ostep prints Chapter 5 on a page whose title is Chapter 5 and sits seventh
+    in our structure: the card is right and our count is the odd one out. hello-algo's
+    titles carry no number, so its cards are judged against the reader's 1 / 19 and 6 /
+    19, and the two-too-high cards are findings. hono's bylines agree with 7 / 8 and
+    8 / 8 and are clean; the one card that titled itself الفصل الخامس: فهم HTTP on a
+    third-party middleware page was wrong on the subject, not the number.
+
+    Report-only. One finding per card, naming the referent, the number on the card and
+    the number the referent shows. A card whose referent cannot be resolved is skipped
+    rather than guessed at.
+    """
+    notes = []
+    scenes = spec.get("scenes") or []
+    own = _referent_position(structure, own_key, titles)
+
+    for field in ("head_left", "head_right"):
+        value, phrase = chapter_ordinal(spec.get(field))
+        if value is not None and own and value != own[0]:
+            notes.append(f"{field} prints {phrase!r} but the clip's own page shows {own[0]}; the head "
+                         f"disagrees with the page it names")
+    for scene in scenes:
+        places = []
+        value, phrase = chapter_ordinal(scene.get("eyebrow"))
+        if value is not None:
+            places.append(("eyebrow", value, phrase))
+        if scene.get("template") == "closing":
+            for field in ("byline", "title"):
+                value, phrase = chapter_ordinal(scene.get(field))
+                if value is not None:
+                    places.append((field, value, phrase))
+        for field, value, phrase in places:
+            if scene.get("template") == "closing":
+                key = page_key(scene.get("url"))
+                position = _referent_position(structure, key, titles)
+                referent = "the destination " + (key[1] if key else "?")
+            else:
+                position, referent = own, "the clip's own page"
+            if position is None:
+                continue
+            if value != position[0]:
+                notes.append(f"{scene.get('id', '?')}: the {field} prints {phrase!r} but {referent} shows "
+                             f"{position[0]}; the card disagrees with the page it refers to")
+    return notes
+
+
 def head_notes(spec):
     """Lines that open with a figure or an ordinal, reported and never enforced.
 
