@@ -57,3 +57,9 @@ page	spec	closing card	destination page title	finding
 /book/kinney/figma/index/	(none)	TypeScript للويب الكامل | الفصل التالي في هذا الكتاب | /book/kinney/full-stack-typescript/index/	(destination page's own title)	BYLINE IS GENERIC: it reads الفصل التالي في هذا الكتاب instead of naming the destination page. Element order correct (headline, rule, byline, url, licence).
 /book/kinney/full-stack-typescript/index/	(none)	OpenClaw: مساعدك الشخصي | الفصل التالي في هذا الكتاب | /book/kinney/openclaw/index/	(destination page's own title)	BYLINE IS GENERIC: same as figma. Element order correct.
 /book/kinney/openclaw/index/	(none)	الذكاء الاصطناعي بلغة Python | الفصل التالي في هذا الكتاب | /book/kinney/python-ai/index/	(destination page's own title)	BYLINE IS GENERIC: same as figma. Element order correct.
+
+# batch 8: missing-semester, the three rows without a spec, closing frame read off each served clip.
+page	spec	closing card	destination page title	finding
+/book/missing-semester/course-shell/index/	(none)	من الأوامر إلى البرامج | الدرس الثاني · بيئة سطر الأوامر | /book/missing-semester/command-line-environment/index	Command Line Environment	CLOSING URL WITHOUT THE TRAILING SLASH: the card prints /book/missing-semester/command-line-environment/index with no slash, the only one of this book's three. Element order correct, byline names the destination's own lesson number and name.
+/book/missing-semester/potpourri/index/	(none)	من الخليط إلى الأسئلة | المحاضرة الثانية عشرة · أسئلة وأجوبة | /book/missing-semester/qa/index/	Q&A	clear: byline names the destination by its own number and name, url has the slash, element order correct.
+/book/missing-semester/qa/index/	(none)	من الأسئلة إلى الأمان | المحاضرة الثالثة عشرة · الأمان والتشفير | /book/missing-semester/security/index/	Security and Cryptography	clear: same, element order correct.
