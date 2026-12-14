@@ -4333,6 +4333,76 @@
       "bytes": 887396,
       "sha256": "8b17a9e6104d766fb40040b262c1b4ef307569999ea30dcd706804d9c5dd51bf",
       "added": "2026-12-15"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-computing-eulers-function/": {
+      "label": "الفصل التاسع · الجزء الثالث · حساب دالة أويلر",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch09-number-theory--sec-computing-eulers-function-68cf559c.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-computing-eulers-function-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-computing-eulers-function.ar.vtt",
+      "duration": "1:44",
+      "bytes": 2468226,
+      "sha256": "8262d24c8b683a22da54a09b623a67ea9867c4328d01ff835deb84f01b4f98f7",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch08-infinite-sets/sec-zfc-axioms/": {
+      "label": "الفصل الثامن · الجزء الثالث · مسلّمات ZFC للمجموعات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-zfc-axioms-aa03ae4d.mp4",
+      "poster": "/media/mathematics-for-cs/ch08-infinite-sets--sec-zfc-axioms-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch08-infinite-sets--sec-zfc-axioms.ar.vtt",
+      "duration": "1:32",
+      "bytes": 2202849,
+      "sha256": "773bb2ce301b2f2d7183b028df27d86eeeb347c8da494ce155cb5d995e814c07",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch08-infinite-sets/sec-avoiding-russells-paradox/": {
+      "label": "الفصل الثامن · الجزء الثالث · تجنّب مفارقة راسل",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-avoiding-russells-paradox-4f746a42.mp4",
+      "poster": "/media/mathematics-for-cs/ch08-infinite-sets--sec-avoiding-russells-paradox-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch08-infinite-sets--sec-avoiding-russells-paradox.ar.vtt",
+      "duration": "1:38",
+      "bytes": 2522490,
+      "sha256": "07d13a75a44a9b6e48ef062320a5c3644a99ee9467d3257055fbdbb3d397b3d3",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-a-clean-writeup/": {
+      "label": "الفصل الخامس · الجزء الأول · كتابة نظيفة للبرهان",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-a-clean-writeup-3dd45565.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-a-clean-writeup-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-a-clean-writeup.ar.vtt",
+      "duration": "1:30",
+      "bytes": 2136336,
+      "sha256": "6ea6f42064386650bc8416a797d106059d447c682024c62ccc36db42acb3ee45",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-ill-formed-function-definitions/": {
+      "label": "الفصل السابع · الجزء الثاني · تعريفات دوال غير سليمة الصياغة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-ill-formed-function-definitions-93d9dc00.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-ill-formed-function-definitions-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-ill-formed-function-definitions.ar.vtt",
+      "duration": "1:33",
+      "bytes": 2242698,
+      "sha256": "a41d87bf4f24bd5f14b0b9b366bc7844b99daefbfd0085de69df4da77e91127d",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-arithmetic-expressions/": {
+      "label": "الفصل السابع · الجزء الثاني · التعبيرات الحسابية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-arithmetic-expressions-f1ab36f4.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-arithmetic-expressions-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-arithmetic-expressions.ar.vtt",
+      "duration": "1:42",
+      "bytes": 2477692,
+      "sha256": "4f740de07a6aae9e037b0fe37a7c87d00e394952fcc2efaf7dc8d02fc35241be",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch08-infinite-sets/sec-countable-sets/": {
+      "label": "الفصل الثامن · الجزء الأول · المجموعات القابلة للعدّ",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-countable-sets-af99794f.mp4",
+      "poster": "/media/mathematics-for-cs/ch08-infinite-sets--sec-countable-sets-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch08-infinite-sets--sec-countable-sets.ar.vtt",
+      "duration": "1:42",
+      "bytes": 2471972,
+      "sha256": "baf2e984b161d4bffe42bb29218cbf5f84116258d60c29334f05de86bea03af5",
+      "added": "2026-12-14"
     }
   }
 }
