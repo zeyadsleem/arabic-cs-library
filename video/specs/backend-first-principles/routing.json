@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 3.2
+  "at": 3.0
  },
  "provenance": {
   "page": "content/backend-first-principles/routing--index.md",
@@ -193,10 +193,10 @@
    "id": "backend-first-principles-routing-p09",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title_en": "Parameters, nesting and versioning",
-   "title": "المعاملات والتداخل والنسخ",
-   "title_px": 88,
-   "byline": "القسم التالي: معاملات الاستعلام والمسارات المتداخلة وتعدّد النسخ",
+   "title_en": "Query parameters and nested routes",
+   "title": "معاملات الاستعلام والمسارات المتداخلة",
+   "title_px": 76,
+   "byline": "القسم التالي: معاملات الاستعلام والمسارات المتداخلة",
    "url": "/book/backend-first-principles/routing/query-and-nesting/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
    "reveal_at": 0,
