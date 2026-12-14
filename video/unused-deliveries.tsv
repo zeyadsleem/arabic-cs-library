@@ -1,0 +1,14 @@
+# Deliveries and numbers that are deliberately not rows.
+#
+# src/lib/video-map.json carries rows and nothing else: every entry in it is a
+# video a page serves, so every gate that walks the map is walking rows. A record
+# that is not a row lives here instead, because a checker that skips a key it does
+# not recognise is how a real row goes unchecked later. (main, 14 Dec 21:00)
+#
+# One entry per line. A delivery here was uploaded and is NOT served: nothing may
+# point at it, and its archive name is spent, so it must never be reused for
+# different bytes.
+#
+# columns: kind, page or topic, archive file, bytes, sha256, duration, reason
+delivery	/book/hono/middleware-third-party/index/	hono--middleware-third-party--index-cc.mp4	773855	cb97fab68d8d3a06f7137f9aaaa5bda27bb4f368ffdbb97e8d3de87d8cf92c82	0:30	delivered and uploaded but never rowed: the page keeps its longer verified 2:42 video, so nothing may point at this file and the name may not be reused
+numbering	hono ordinal 23		0			the number went to that same unrowed re-cut, so it is not reassigned: renumbering would shift labels that are already live. conninfo is 24 and batch six runs 29 to 33. Do not "fix" the gap.
