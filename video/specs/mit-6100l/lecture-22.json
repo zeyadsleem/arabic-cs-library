@@ -1,0 +1,238 @@
+{
+  "id": "mit-6100l/lecture-22",
+  "book": "mit-6100l",
+  "title": "Lecture 22: Big Oh and Theta (المحاضرة 22: الصنف O الكبير والصنف ثيتا)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 22 of 26 (المحاضرة 22 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "title": "الصنف O الكبير وثيتا",
+      "title_en": "Big Oh and Theta",
+      "title_px": 92,
+      "byline": "المحاضرة 22 · د. آنا بيل",
+      "lede": "مقياس يصف كيف ينمو البرنامج مع حجم المدخل، لا كم ثانية استغرق.",
+      "stats": [
+        {
+          "value": "60",
+          "label": "شريحة في المحاضرة"
+        },
+        {
+          "value": "Theta",
+          "label": "رمز الرتبة"
+        }
+      ],
+      "id": "mit-6100l-l22-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الثانية والعشرون عن الصنف O الكبير وثيتا. سنصل إلى مقياس يصف النمو وحده، لا الزمن ولا الآلة.",
+      "duration": 10.7
+    },
+    {
+      "template": "section",
+      "kicker": "آلتان",
+      "kicker_en": "Two machines",
+      "title": "الشيفرة نفسها، زمن مختلف",
+      "title_en": "Same code, different clock",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الحاسوب القديم أبطأ بالضعفين",
+        "لكن شكل النمو واحد"
+      ],
+      "id": "mit-6100l-l22-p02",
+      "reveal_at": "auto",
+      "narration": "الشيفرة نفسها على حاسوبين تعطي زمنين مختلفين، والأقدم أبطأ بالضعفين تقريبًا. لكن شكل النمو واحد، والزيادة النسبية تتشابه.",
+      "duration": 10.9
+    },
+    {
+      "template": "section",
+      "kicker": "لماذا مقياس آخر",
+      "kicker_en": "Why another measure",
+      "title": "قياس قبل التشغيل",
+      "title_en": "Measure before you run it",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "التعقيد التقاري يعمل قبل الكتابة",
+        "ويقيّم الخوارزمية بمعزل عن الآلة",
+        "ويعين على تصميم برامج كفؤة"
+      ],
+      "id": "mit-6100l-l22-p03",
+      "reveal_at": "auto",
+      "narration": "التوقيت أداة حاسمة، لكنه لا يُستبدل به في الحكم على الخوارزمية. فالتعقيد التقاربي يقيّم الخوارزمية قبل أن تُكتب، وبمعزل عن الآلة.",
+      "duration": 12.8
+    },
+    {
+      "template": "section",
+      "kicker": "مشكلتان",
+      "kicker_en": "Two problems",
+      "title": "ما لا يقوله أيٌّ منهما",
+      "title_en": "What neither measure tells you",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الزمن يعتمد على الآلة والتنفيذ",
+        "والمدخلات الصغيرة تخفي النمو",
+        "وعدّ الخطوات الدقيق يعطي صيغة"
+      ],
+      "id": "mit-6100l-l22-p04",
+      "reveal_at": "auto",
+      "narration": "قياس الزمن يعتمد على الآلة والتنفيذ، والمدخلات الصغيرة لا تُظهر النمو. وعدّ الخطوات الدقيق يعطينا صيغة، لكن ثوابتها لا تهمّ عند المدخلات الكبيرة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "kicker": "التقريب",
+      "kicker_en": "Approximation",
+      "title": "ركّز على الحد الغالب",
+      "title_en": "Keep the dominant term",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الثوابت لا تغيّر الرتبة",
+        "ولا الحدود الصغيرة أمام الحد الغالب",
+        "فتُكتب الرتبة بالنسبة إلى حجم المدخل"
+      ],
+      "id": "mit-6100l-l22-p05",
+      "reveal_at": "auto",
+      "narration": "فنقرب: عندما يكبر المدخل تصير ثلاثة في المدخل زائد أربعة قريبة من ثلاثة في المدخل، ثم من المدخل وحده. نحتفظ بالحد الغالب ونكتب الرتبة بالنسبة إلى حجم المدخل.",
+      "duration": 14.7
+    },
+    {
+      "template": "section",
+      "kicker": "أي مدخل",
+      "kicker_en": "Which input",
+      "title": "أنت تختار ما تقيسه",
+      "title_en": "You choose what you measure",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "عدد صحيح في دالة تحويل",
+        "أو طول قائمة في دالة جمع",
+        "أو أحد المعاملين حين يكونان اثنين"
+      ],
+      "id": "mit-6100l-l22-p06",
+      "reveal_at": "auto",
+      "narration": "قبل أن تقيس، قرّر ما هو المدخل. قد يكون عددًا صحيحًا، أو طول قائمة، أو أحد معاملين في دالة، والرتبة تتغير بحسب اختيارك.",
+      "duration": 11.2
+    },
+    {
+      "template": "section",
+      "kicker": "مقارنة",
+      "kicker_en": "A comparison",
+      "title": "بحث خطي وبحث ثنائي",
+      "title_en": "Linear search and binary search",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "عدّ nـا يزيد عشرة أضعاف",
+        "والبحث الثنائي ينمو ببطء شديد"
+      ],
+      "id": "mit-6100l-l22-p07",
+      "reveal_at": "auto",
+      "narration": "لنقارن بحثًا خطيًّا ببحث ثنائي. عدّ الأول يزيد عشرة أضعاف كلما زاد الحجم عشرة أضعاف، أما الثاني فينمو ببطء شديد، ولا يكاد يتغير.",
+      "duration": 13.2
+    },
+    {
+      "template": "section",
+      "kicker": "قواعد الدمج",
+      "kicker_en": "Combining",
+      "title": "جمع على التوالي وضرب على التداخل",
+      "title_en": "Add in series, multiply when nested",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الحلقات المتتابعة تُجمع رتبها",
+        "والمتداخلة تُضرب رتبها",
+        "وتبقى الرتبة الأكبر"
+      ],
+      "id": "mit-6100l-l22-p08",
+      "reveal_at": "auto",
+      "narration": "ولدمج الرتب: الحلقات المتتابعة تُجمع، فتبقى الرتبة الأكبر. والحلقات المتداخلة تُضرب، فحلقتان كل منهما خطية تعطيان رتبة تربيعية.",
+      "duration": 12.9
+    },
+    {
+      "template": "section",
+      "kicker": "أصناف التعقيد",
+      "kicker_en": "Complexity classes",
+      "title": "سلّم الرتب",
+      "title_en": "The ladder of growth",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "ثابت ثم لوغاريتمي ثم خطي",
+        "ثم لوغاريتمي-خطي فمتعدّد الحدود",
+        "والأُسّي في أسفل السلّم"
+      ],
+      "id": "mit-6100l-l22-p09",
+      "reveal_at": "auto",
+      "narration": "وهذه أصناف التعقيد مرتبة: ثابت، فلوغاريتمي، فخطي، فلوغاريتمي-خطي، فمتعدد الحدود، والأُسّي في الأسفل. وكل ما نصعد في السلّم يزداد العمل أسرع.",
+      "duration": 12.9
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What we gained",
+      "title": "رتبة تعتمد على الخوارزمية وحدها",
+      "title_en": "An order that depends on the algorithm alone",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "التوقيت يعتمد على الآلة",
+        "وعدّ العمليات على التنفيذ",
+        "ورتبة النمو على الخوارزمية"
+      ],
+      "id": "mit-6100l-l22-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: التوقيت يعتمد على الآلة، وعدّ العمليات يعتمد على التنفيذ، ورتبة النمو تعتمد على الخوارزمية وحدها. والرتبة الأقل أفضل.",
+      "duration": 12.5
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 23",
+      "title_en": "Next in the book",
+      "title_px": 88,
+      "byline": "المحاضرة 23",
+      "url": "/book/mit-6100l/lecture-23/index/",
+      "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+      "id": "mit-6100l-l22-p11",
+      "reveal_at": "auto",
+      "narration": "وبهذا يصير عندنا مقياس واضح للمقارنة، والمحاضرة القادمة تبدأ الاختبار على هذه الشيفرة.",
+      "duration": 8.41
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-22--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-22--index.ar.vtt), twenty-one of them, joined in order and split at the file's own cuts; nothing here was written for this spec. The track's last cue ends at 00:02:12.900 against an mp4 of 132.91 s, so the captions cover the clip and no scene is uncovered.",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-22--index.mp4, 3369816 bytes, 132.91 s): boundaries read off the file's own cuts, so the eleven durations sum to its length. The whole-frame gate found nine boundaries; the title band's own move at 10.7 s is the tenth, where the first section card replaces the title card inside what the whole-frame gate read as a single 21.6 s scene, so the clip has eleven scenes and the title card carries 10.7 s alone. A ten-per-second fade check over the first twenty-two seconds shows the opening ramp and that one top-band move, and no other crossfade between two distinct cards.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still. No card in this clip registers one. The title card's two stats come in with the card itself during the opening fade, and every other card shows its whole body from the cut, so all eleven scenes stay on auto.",
+    "observed_card_text": "The title card prints 'الصنف O الكبير وثيتا' against the page's 'المحاضرة 22: الصنف O الكبير والصنف ثيتا', the same short form lecture 21's card takes and not a concept swap, so the spec reproduces the card's words. Its two stats print '60' over 'شريحة في المحاضرة' and 'Theta' over 'رمز الرتبة'. The closing card prints 'المحاضرة 23' as its title line and again as its byline, with the URL /book/mit-6100l/lecture-23/index/ and the credit line 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل' with no licence marker, the fifth clip in a row built this way.",
+    "byline_form": "The title card's byline reads 'المحاضرة 22 · د. آنا بيل'; the closing card's byline is the ordinal alone, 'المحاضرة 23', with the credit line below the URL.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 4.48, p02 4.53, p03 5.23, p04 5.53, p05 5.17, p06 4.88, p07 4.77, p08 6.78, p09 4.12, p10 6.88, p11 3.30. The spread (3.30 to 6.88) is this book's card generation rather than a transcription error on any one card, the same band lecture 21 records at 3.08 to 5.99 after its scale sweep found no single type size that closes them. Recorded here, not tuned away."
+  }
+}
