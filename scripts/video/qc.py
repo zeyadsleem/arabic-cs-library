@@ -1033,6 +1033,92 @@ def _licence_norm(text):
     return re.sub(r"[\s\-]+", " ", (text or "")).strip().casefold()
 
 
+LICENCES_TSV = os.path.normpath(os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "..", "..", "video", "licences.tsv"))
+
+
+def load_licences(path=None):
+    """The per-book survey as a dict, keyed by book slug.
+
+    One row per book, each licence read from the source with the URL it came from.
+    This is the only place a card's licence marker may come from: library.json's
+    licence field is prose for several books, and prose printed on a card reads as
+    a licence claim we did not establish.
+    """
+    import csv
+    path = path or LICENCES_TSV
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as fh:
+        return {row.get("book_slug", ""): row for row in csv.DictReader(fh, delimiter="\t")}
+
+
+LICENCE_WORDS = ("cc ", "cc-by", "by-nc", "by-sa", "by-nd", "mit", "gpl", "apache",
+                "mpl", "bsd", "isc", "unlicense", "licen", "copyright", "\u00a9", "public domain")
+
+
+def _strip_licence_parens(text):
+    """Drop trailing bracketed groups that read as a licence, and only those.
+
+    A card's credit can itself end in brackets that are part of the title, as in
+    "The Little Schemer (Second Edition)"; stripping every trailing group would
+    eat it. So a group is removed only when it names a licence or a copyright.
+    """
+    text = text.rstrip()
+    while text.endswith(")"):
+        stripped = _strip_trailing_paren(text)
+        if stripped == text:
+            break
+        group = text[len(stripped):].strip().lower()
+        if not any(word in group for word in LICENCE_WORDS):
+            break
+        text = stripped.rstrip()
+    return text
+
+
+def _strip_trailing_paren(text):
+    """Drop a trailing bracketed group, including one with brackets inside it.
+
+    The game-programming card read "(CC BY-NC-ND 4.0 (النص) / MIT (الشيفرة))" and a
+    regex that stopped at the first closing bracket left the inner text behind.
+    """
+    text = text.rstrip()
+    if not text.endswith(")"):
+        return text
+    depth = 0
+    for i in range(len(text) - 1, -1, -1):
+        if text[i] == ")":
+            depth += 1
+        elif text[i] == "(":
+            depth -= 1
+            if depth == 0:
+                return text[:i].rstrip()
+    return text
+
+
+def card_note(book, note, licences):
+    """The closing card's licence line: the credit, then the table's marker.
+
+    A book whose row states no licence, or whose licence is unverified, prints the
+    credit alone. A book whose row carries a marker prints exactly that marker,
+    whatever the spec's own prose said: the spec is written from library.json,
+    whose field is descriptive.
+    """
+    credit = (note or "").strip()
+    row = (licences or {}).get(book) or {}
+    marker = (row.get("marker_required") or "").strip()
+    granted = bool(marker) and marker.lower() not in ("none stated", "unverified")
+    # A note that already carries the table's own marker passes through untouched.
+    # The spec-side pass now writes marker_required into the closing notes, so
+    # appending it again would print it twice on every one of those cards.
+    if granted and marker in credit:
+        return credit
+    credit = _strip_licence_parens(credit)
+    if not granted:
+        return credit
+    return f"{credit} {marker}"
+
+
 def gate_licence_line(spec, licences):
     """A closing card prints the licence its book's own statement grants, and no other.
 
