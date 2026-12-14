@@ -969,3 +969,20 @@ on the deck scale - cpu-mechanisms p03 6.99, p08 5.91, p10 6.25; cpu-sched p02 4
 p05 5.26, p10 6.51; cpu-sched-mlfq p10 5.95 - so they join the per-card pass parked for the
 eight mit-6100l lectures, to be run once across both decks rather than piecemeal.
 
+## Two spec conventions settled on 14 December
+
+**Running-head field order.** `head_left` is the field that prints on the right, and
+`head_right` the one that prints on the left. The names read the other way round, so
+it is worth stating once rather than rediscovering it per book. The hono clips print
+the chapter line on the left and the book line on the right, so the spec carries the
+book in `head_left` and the chapter in `head_right`; the kinney clips print the lecture
+on the left and the book on the right, so the same rule puts the book in `head_left`
+there too. The full-stack-typescript spec had it backwards and read 2.14 on a card that
+reads 1.75 with the fields the right way round, which is how the rule was caught.
+
+**Closing cards that print a Latin title alone.** When the delivered closing card puts a
+single Latin title in the headline slot with no English line under it, the spec uses
+`latin_title_only: true` *and* carries `title_en` with the same string. The template
+reads `scene["title_en"]` in that branch, so the key has to exist even though no separate
+line is drawn; leaving it out raises on render rather than drawing nothing. Hono's
+netlify card (`AWS Lambda`) is the worked example.

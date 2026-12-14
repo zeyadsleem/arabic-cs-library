@@ -2,8 +2,8 @@
   "id": "kinney/full-stack-typescript--index",
   "book": "kinney",
   "title": "Full Stack TypeScript (TypeScript للويب الكامل)",
-  "head_left": "Lecture 6 of 16 (المحاضرة 6 من 16)",
-  "head_right": "Full Stack TypeScript (TypeScript للويب الكامل)",
+  "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+  "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -228,16 +228,16 @@
     "narration_source": "the delivered clip's own captions: 34 cues, the last ending at 00:02:21.830 against a 141.83 s file",
     "durations_source": "the served file's own cuts, measured at 10 fps on archive.org item arabic-cs-library-videos, file kinney--full-stack-typescript--index.mp4 (3646897 bytes, 141.83 s)",
     "card_means": {
-      "p01_title": 1.46,
-      "p02_section": 2.14,
-      "p03_section": 2.12,
-      "p04_section": 2.11,
-      "p05_section": 3.88,
-      "p06_section": 2.17,
-      "p07_section": 2.96,
-      "p08_section": 2.21,
-      "p09_takeaway": 6.44,
-      "p10_closing": 4.94
+      "p01_title": 1.07,
+      "p02_section": 1.75,
+      "p03_section": 1.73,
+      "p04_section": 1.72,
+      "p05_section": 3.49,
+      "p06_section": 1.78,
+      "p07_section": 2.56,
+      "p08_section": 1.81,
+      "p09_takeaway": 6.05,
+      "p10_closing": 4.54
     },
     "card_means_note": "Mean absolute pixel difference per card against the delivered frame at the end of each scene, on a 480x250 grey reduction. The title card and the six plain section cards land at 1.46 to 2.21; p07, whose title opens with Latin, needs the same direction override as the closing card and lands at 2.96, and p05, the one section with a code block, at 3.88. Two cards are not reproduced: p09 and p10 read 6.44 and 4.94. The delivered takeaway sits about 40 px higher than the theme's takeaway layout puts the same block at any title or item size swept (88 to 120 px titles, 30 to 40 px items), and the delivered closing card's rows all sit 3 px above the render with the same sizes, so neither closes on size alone. Both are recorded here rather than normalised.",
     "observed_card_text": "Ten scenes: a title card, seven section cards, a takeaway and a closing card. The running head prints the lecture on the left, 'Lecture 6 of 16 (المحاضرة 6 من 16)', and the book on the right, 'Full Stack TypeScript (TypeScript للويب الكامل)', as in the figma clip. The title card prints the eyebrow 'Full Stack TypeScript (TypeScript للويب الكامل)', the title 'أنواع آمنة من الواجهة إلى الخادم' with 'Types that hold from the client to the server' beneath it, the byline 'Steve Kinney · الدورة السادسة في هذا الكتاب', the lede 'لماذا لا تكفي أنواع TypeScript وحدها حين تصل بيانات المستخدم الحقيقية.', and three stats: 3 'مكتبات في المسار', 1 'مواصفة توثيق', 1 'طبقة قاعدة بيانات'. The section cards read: p02 'The problem (المشكلة)' / 'Beyond compile time' / 'ما بعد وقت الترجمة'; p03 'The runtime guard (الحارس)' / 'Zod guards the runtime' / 'Zod يحرس التشغيل'; p04 'The forms (النماذج)' / 'One schema, two sides' / 'مخطط واحد، وجهان'; p05 'The server (الخادم)' / 'A type-safe Express' / 'Express آمن الأنواع' with a code line 'Request<Params, ResBody, ReqBody, ReqQuery>'; p06 'The documentation (التوثيق)' / 'Docs generated from code' / 'توثيق من الشيفرة'; p07 'The calls (النداءات)' / 'tRPC without separate definitions' / 'tRPC بلا تعريفات منفصلة'; p08 'The tests (الاختبار)' / 'Every layer gets tested' / 'كل طبقة تُختبر'. Every section carries three item lines. p09 is the takeaway: 'In summary (الخلاصة)' over 'What you take away' and 'ما تحمله معك' with three lines. p10 closes on 'Next (التالي)', 'OpenClaw: مساعدك الشخصي', 'الفصل التالي في هذا الكتاب', the URL /book/kinney/openclaw/index/ and the note 'Steve Kinney — Full Stack TypeScript، ترجمة عربية داخل هذه المكتبة.' - no English line under the Arabic title, as in the figma clip, and its title opens with Latin, so it carries the direction override."
