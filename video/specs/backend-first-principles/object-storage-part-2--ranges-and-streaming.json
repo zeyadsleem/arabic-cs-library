@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.432
+ },
+ "version": 1,
+ "id": "backend-first-principles/object-storage-part-2/ranges-and-streaming",
+ "title": "Range requests, resumable downloads and video (الأجزاء والبثّ: الملف ليس كتلة واحدة)",
+ "head_right": "Chapter twenty-five · Object storage, part two (الفصل الخامس والعشرون)",
+ "provenance": {
+  "page": "content/backend-first-principles/object-storage-part-2--ranges-and-streaming.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-object-storage-part-2-ranges-and-streaming-p01",
+   "eyebrow": "الفصل الخامس والعشرون · تخزين الكائنات",
+   "eyebrow_en": "Chapter twenty-five · Object storage",
+   "title": "الأجزاء والبثّ: الملف ليس كتلة واحدة",
+   "title_en": "Range requests, resumable downloads and video",
+   "title_px": 80,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "اطلب جزءًا لا الملف كله",
+   "stats": [
+    {
+     "value": "1",
+     "label": "بايت أول إلى المليون"
+    },
+    {
+     "value": "2",
+     "label": "مقطعان مستقلان"
+    },
+    {
+     "value": "0",
+     "label": "حاجة لتنزيل الفيلم كله"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "بروتوكول النقل يسمح للعميل أن يطلب مدى محدّدًا من البايتات لا الملف كله. وهذا ما يجعل المشاهدة تبدأ قبل انتهاء التنزيل."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-part-2-ranges-and-streaming-p02",
+   "kicker": "طلب جزء من الملف",
+   "kicker_en": "Requesting part of a file",
+   "title": "مدى من البايتات",
+   "title_en": "A range of bytes",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "من البايت الأول إلى المليون",
+    "ثم من المليون إلى الثاني",
+    "والاستئناف بعد الانقطاع ممكن"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "يطلب العميل من البايت الأول إلى المليون، ثم من المليون إلى الثاني. وهذا يجعل الاستئناف ممكنًا بعد انقطاع."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-object-storage-part-2-ranges-and-streaming-p03",
+   "kicker": "كل جزء كائن مستقل",
+   "kicker_en": "Every part is its own object",
+   "title": "مقاطع وفهرس",
+   "title_en": "Segments and an index",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "فيديو مقسّم إلى مقاطع بدقّات مختلفة",
+    "وملف فهرس يسمّى الدليل",
+    "وكل مقطع كائن عادي في التخزين"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "ملف الفيديو يُقسَّم إلى مقاطع، ومعها ملف فهرس. ولا شيء يتغيّر في التخزين، فكل مقطع كائن عادي."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-object-storage-part-2-ranges-and-streaming-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يعنيه لتصميمك",
+   "title_en": "What it means for your design",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "يمكن تقسيم الملف عند الرفع",
+    "والحذف يصير على مجموعة مفاتيح",
+    "فسمِّ مفاتيحك بمبادئة واضحة لكل ملف"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "فالملف الكبير ليس شيئًا واحدًا في نظر نظامك. والحذف يصير على مجموعة مفاتيح، فسمِّها بمبادئة واضحة."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-object-storage-part-2-ranges-and-streaming-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Cost, durability and the recap",
+   "title": "الكلفة وخلاصة الجزء الثاني",
+   "title_px": 76,
+   "byline": "القسم التالي: الكلفة وخلاصة الجزء الثاني",
+   "url": "/book/backend-first-principles/object-storage-part-2/cost-and-recap/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نحسب الكلفة، ونختم الجزء الثاني."
+  }
+ ]
+}

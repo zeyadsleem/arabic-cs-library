@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.655
+ },
+ "version": 1,
+ "id": "backend-first-principles/validation/kinds",
+ "title": "Syntactic, semantic and type validation (قيد قاعدة البيانات وحده لا يكفي)",
+ "head_right": "Chapter nine · Validation (الفصل التاسع)",
+ "provenance": {
+  "page": "content/backend-first-principles/validation--kinds.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-validation-kinds-p01",
+   "eyebrow": "الفصل التاسع · التحقق",
+   "eyebrow_en": "Chapter nine · Validation",
+   "title": "قيد قاعدة البيانات وحده لا يكفي",
+   "title_en": "Syntactic, semantic and type validation",
+   "title_px": 80,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "رفض صحيح أفضل من خطأ غامض",
+   "stats": [
+    {
+     "value": "400",
+     "label": "رمز الرفض الصحيح"
+    },
+    {
+     "value": "3",
+     "label": "درجات للتحقق"
+    },
+    {
+     "value": "1",
+     "label": "قيد في القاعدة لا يكفي"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "العميل يرسل رقمًا حيث ينتظر الخادم اسمًا، فترفض القاعدة الإدخال. ويعود إلى المستخدم خطأ غامض: حدث شيء غير متوقع."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-kinds-p02",
+   "kicker": "ما يحدث بلا تحقق",
+   "kicker_en": "What happens without validation",
+   "title": "القاعدة ترفض والمستخدم لا يفهم",
+   "title_en": "The database refuses, the user is lost",
+   "title_px": 74,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "عمود الاسم نصّي لا يقبل الفراغ",
+    "فإن وصل رقم رفضت القاعدة الإدخال",
+    "وعاد خطأ من الخادم بلا تفسير"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "عمود الاسم في القاعدة نصّي لا يقبل الفراغ. فإن أرسل العميل رقمًا، رفضت القاعدة الإدخال، وعاد خطأ من الخادم."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-kinds-p03",
+   "kicker": "الفرق بين الرفض والخطأ",
+   "kicker_en": "The difference between a rejection and an error",
+   "title": "رفض يُعلِّم، وخطأ يُربك",
+   "title_en": "A rejection teaches, an error confuses",
+   "title_px": 80,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الخطأ يعني أننا لم نتوقّع ما حدث",
+    "والرفض يقول: أعد الإرسال بالصيغة الصحيحة",
+    "ورمز الحالة للرفض أربعمائة"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "الخطأ من الخادم يعني أننا لم نتوقّع ما حدث. أما الرفض الصحيح فيقول: أعد الإرسال بالصيغة الصحيحة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-validation-kinds-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ثلاث درجات للتحقق",
+   "title_en": "Three degrees of validation",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "بنيوي: الحقول المطلوبة موجودة والشكل صحيح",
+    "ونوعي: القيمة من النوع المتوقع",
+    "ودلالي: القيمة معقولة في سياقها"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "التحقق ثلاث درجات: بنيوي، ونوعي، ودلالي، كتاريخ لا يقع في المستقبل. وكل درجة تحتاج فحصًا في مكانها."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-validation-kinds-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Transforming the data before the service",
+   "title": "التحويل: من نصّ الطلب إلى نوع العمل",
+   "title_px": 72,
+   "byline": "القسم التالي: التحويل، من نصّ الطلب إلى نوع العمل",
+   "url": "/book/backend-first-principles/validation/transformation/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نرى كيف يتحوّل نصّ الطلب إلى نوع يصلح للعمل."
+  }
+ ]
+}

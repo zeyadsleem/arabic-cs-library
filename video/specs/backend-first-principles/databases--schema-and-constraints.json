@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.53
+ },
+ "version": 1,
+ "id": "backend-first-principles/databases/schema-and-constraints",
+ "title": "Migrations, constraints and triggers (الترحيلات والقيود والمشغّلات)",
+ "head_right": "Chapter twelve · Databases (الفصل الثاني عشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/databases--schema-and-constraints.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-databases-schema-and-constraints-p01",
+   "eyebrow": "الفصل الثاني عشر · قواعد البيانات",
+   "eyebrow_en": "Chapter twelve · Databases",
+   "title": "الترحيلات والقيود والمشغّلات",
+   "title_en": "Migrations, constraints and triggers",
+   "title_px": 96,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "لا تعدّل الجدول بيدك",
+   "stats": [
+    {
+     "value": "1",
+     "label": "ملف مرقّم لكل تغيير"
+    },
+    {
+     "value": "2",
+     "label": "قسمان في كل ملف: صاعد وهابط"
+    },
+    {
+     "value": "3",
+     "label": "ما تحمله القاعدة: قيود وفهارس ومشغّلات"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "الخطأ الشائع أن تفتح أداة رسومية وتنفّذ التغيير مباشرة. فلا يبقى أثر لما فعلت، ولا يعرف زميلك لماذا تغيّر الجدول."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-schema-and-constraints-p02",
+   "kicker": "لا تعدّل الجدول بيدك",
+   "kicker_en": "Do not change the table by hand",
+   "title": "الترحيل بدل الأداة الرسومية",
+   "title_en": "A migration instead of a click",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "ملفات مرقّمة تُطبَّق بالترتيب",
+    "ولكل ملف قسم صاعد يطبّق التغيير",
+    "وقسم هابط يرجعه إن احتجت"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "والعلاج هو الترحيل: ملفات مرقّمة تُطبَّق بالترتيب. ولكل ملف قسم صاعد يطبّق، وقسم هابط يرجعه إن احتجت."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-schema-and-constraints-p03",
+   "kicker": "ما تحمله القاعدة عنك",
+   "kicker_en": "What the database carries for you",
+   "title": "قيود وفهارس ومشغّلات",
+   "title_en": "Constraints, indexes and triggers",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "قيود تمنع الفارغ والمكرّر",
+    "وفهارس تسرّع القراءة",
+    "ومشغّلات تعمل عند الإدخال أو التعديل"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "وتحمل القاعدة عنك ما كنت ستكتبه في شيفرتك. قيود تمنع الفارغ والمكرّر، وفهارس تسرّع القراءة، ومشغّلات تعمل عند التعديل."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-databases-schema-and-constraints-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "الترحيلات مع الشيفرة",
+   "title_en": "Migrations live with the code",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "تُحفظ في المستودع نفسه",
+    "فتصير تاريخًا للقاعدة يُقرأ ويُراجع",
+    "لا خطوات في ذاكرة أحدهم"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "والقاعدة الأخيرة: أن تُحفظ الترحيلات مع الشيفرة في المستودع نفسه. فتصير تاريخًا للقاعدة يُقرأ ويُراجع، لا خطوات في ذاكرة أحدهم."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-databases-schema-and-constraints-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Normalization, enums and referential integrity",
+   "title": "العلاقات وسلامة المراجع",
+   "title_px": 84,
+   "byline": "القسم التالي: العلاقات وسلامة المراجع",
+   "url": "/book/backend-first-principles/databases/relations-and-integrity/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نصل العلاقات: التطبيع وسلامة المراجع."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.904
+ },
+ "version": 1,
+ "id": "backend-first-principles/databases/postgres-and-types",
+ "title": "Postgres and the types that fit (الجداول والأنواع: اختيار الحقل الصحيح)",
+ "head_right": "Chapter twelve · Databases (الفصل الثاني عشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/databases--postgres-and-types.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-databases-postgres-and-types-p01",
+   "eyebrow": "الفصل الثاني عشر · قواعد البيانات",
+   "eyebrow_en": "Chapter twelve · Databases",
+   "title": "الجداول والأنواع: اختيار الحقل الصحيح",
+   "title_en": "Postgres and the types that fit",
+   "title_px": 72,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "كل عمود له نوع، والنوع قرار تصميم",
+   "stats": [
+    {
+     "value": "1",
+     "label": "جدول يبدأ منه كل شيء"
+    },
+    {
+     "value": "2",
+     "label": "نوعان للعدد: صحيح وعشري"
+    },
+    {
+     "value": "0",
+     "label": "تقريب يصلح لحساب المال"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "كل قاعدة علائقية تبدأ من الجدول: أعمدة لكل منها نوع، وصفوف تُدخل فيها القيم. وعمود المعرّف يتولّد تلقائيًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-postgres-and-types-p02",
+   "kicker": "الجدول أولًا",
+   "kicker_en": "The table first",
+   "title": "أعمدة بأنواعها، وصفوف بقيمها",
+   "title_en": "Columns with types, rows with values",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "كل عمود له نوع",
+    "والصفوف تُدخل فيها القيم",
+    "والمعرّف يتولّد فتكبر كل قيمة عن سابقتها"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "المعرّف يتولّد تلقائيًا، فتصير كل قيمة فيه أكبر من سابقتها بلا تدخّل منك."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-postgres-and-types-p03",
+   "kicker": "الأنواع ليست تفصيلًا",
+   "kicker_en": "Types are not a detail",
+   "title": "للمال نوع عشري مضبوط",
+   "title_en": "Exact decimals for money",
+   "title_px": 80,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الأعداد الصحيحة تتفاوت في السعة لا في السلوك",
+    "والنوع العائم يمثّل الكسور تقريبًا",
+    "والتقريب لا يصلح لحساب المال"
+   ],
+   "reveal_at": "auto",
+   "duration": 17,
+   "narration": "حين تكون الدقة مهمة، كسعر أو مبلغ مالي، فاستعمل النوع العشري المضبوط. فالنوع العائم يمثّل الكسور تقريبًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-databases-postgres-and-types-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "النصّ أيضًا له أنواع",
+   "title_en": "Text has types too",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "نصّ محدود الطول",
+    "ونصّ غير محدود",
+    "والاختيار بينها قرار تصميم لا ذوق"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "وللنصوص أنواع: محدود الطول، وغير محدود. والاختيار بينها قرار تصميم لا ذوق، لأن كل نوع يحمل ما يقبله وما يرفضه."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-databases-postgres-and-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Migrations, constraints and triggers",
+   "title": "الترحيلات والقيود والمشغّلات",
+   "title_px": 76,
+   "byline": "القسم التالي: الترحيلات والقيود والمشغّلات",
+   "url": "/book/backend-first-principles/databases/schema-and-constraints/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نتعلّم كيف نغيّر الجدول بالترحيلات لا باليد."
+  }
+ ]
+}

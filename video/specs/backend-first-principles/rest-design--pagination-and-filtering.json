@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.794
+ },
+ "version": 1,
+ "id": "backend-first-principles/rest-design/pagination-and-filtering",
+ "title": "Pagination, sorting, filtering and custom actions (الترقيم والترتيب والتصفية)",
+ "head_right": "Chapter eleven · REST design (الفصل الحادي عشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/rest-design--pagination-and-filtering.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-rest-design-pagination-and-filtering-p01",
+   "eyebrow": "الفصل الحادي عشر · تصميم الواجهة",
+   "eyebrow_en": "Chapter eleven · REST design",
+   "title": "الترقيم والترتيب والتصفية",
+   "title_en": "Pagination, sorting, filtering and custom actions",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "لا تعيد كل شيء في كل مرة",
+   "stats": [
+    {
+     "value": "20",
+     "label": "حدّ افتراضي إن لم يطلب العميل"
+    },
+    {
+     "value": "1",
+     "label": "ترتيب طبيعي دائمًا"
+    },
+    {
+     "value": "2",
+     "label": "معاملان: الحقل والاتجاه"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 17,
+   "narration": "كل واجهة قائمة تُرقّم، إلا أن يكون لديك سبب وجيه. فإن لم يمرّر العميل حدًّا، فاجعل للخادم حدًّا افتراضيًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-pagination-and-filtering-p02",
+   "kicker": "الترتيب أيضًا له افتراضي",
+   "kicker_en": "Ordering has a default too",
+   "title": "ترتيب طبيعي، ثم معاملان",
+   "title_en": "A default order, then two parameters",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الأحدث أولًا إن لم يطلب العميل",
+    "ثم الحقل الذي يرتّب عليه",
+    "والاتجاه صاعدًا أو هابطًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "كذلك الترتيب: إن لم يطلب العميل ترتيبًا، فليكن للخادم ترتيبه الطبيعي. ثم تفتح له معاملين: الحقل والاتجاه."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-pagination-and-filtering-p03",
+   "kicker": "التصفية والتعديل الجزئي",
+   "kicker_en": "Filtering and partial updates",
+   "title": "معاملات على القائمة نفسها",
+   "title_en": "Parameters on the same list",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الحالات النشطة أو النشطة والمعلّقة",
+    "معاملات إضافية لا مسار جديد",
+    "وتعديل حقلين يظهر في الفعل"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "ثم تأتي التصفية: الحالات النشطة فقط، أو النشطة والمعلّقة. وهي معاملات على القائمة نفسها، لا مسار جديد."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-rest-design-pagination-and-filtering-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "الخادم يقرّر الافتراضي",
+   "title_en": "The server owns the default",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "حدّ افتراضي وترتيب طبيعي",
+    "والتعديل الجزئي فعل مختلف",
+    "يظهر في الفعل لا في نيّة العميل"
+   ],
+   "reveal_at": "auto",
+   "duration": 14,
+   "narration": "فالخادم يقرّر الافتراضي، والعميل يطلب ما يريد فوقه. والتعديل الجزئي فعل مختلف يجب أن يظهر في الفعل."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-rest-design-pagination-and-filtering-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Naming, consistency and documentation",
+   "title": "الاتساق أهم صفة",
+   "title_px": 96,
+   "byline": "القسم التالي: الاتساق، أهم صفة في واجهتك",
+   "url": "/book/backend-first-principles/rest-design/naming-and-docs/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي: الاتساق، أهم صفة في واجهتك."
+  }
+ ]
+}

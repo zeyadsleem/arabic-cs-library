@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.065
+ },
+ "version": 1,
+ "id": "backend-first-principles/databases/indexes-and-performance",
+ "title": "Indexes and the cost of reading (الفهارس وثمن القراءة)",
+ "head_right": "Chapter twelve · Databases (الفصل الثاني عشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/databases--indexes-and-performance.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-databases-indexes-and-performance-p01",
+   "eyebrow": "الفصل الثاني عشر · قواعد البيانات",
+   "eyebrow_en": "Chapter twelve · Databases",
+   "title": "الفهارس وثمن القراءة",
+   "title_en": "Indexes and the cost of reading",
+   "title_px": 92,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "حين تكثر الصفوف لا يكفي أن يكون الاستعلام صحيحًا",
+   "stats": [
+    {
+     "value": "1",
+     "label": "فهرس على عمود واحد"
+    },
+    {
+     "value": "2",
+     "label": "ثمنان: كتابة أثقل ومساحة"
+    },
+    {
+     "value": "0",
+     "label": "ما يُفهرس بلا قياس"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "كل ما بنيته حتى الآن يعمل على بيانات قليلة، وماذا حين تكثر الصفوف؟ عندها لا يكفي أن يكون الاستعلام صحيحًا، بل سريعًا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-indexes-and-performance-p02",
+   "kicker": "ما يفعله الفهرس",
+   "kicker_en": "What the index does",
+   "title": "ترتيب يختصر القراءة",
+   "title_en": "An order that saves a scan",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "بنية إضافية تحفظ ترتيبًا على عمود",
+    "فتجد الصفوف دون قراءة الجدول كله",
+    "وثمنه كتابة أثقل ومساحة"
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "الفهرس بنية إضافية تحفظ للقاعدة ترتيبًا على عمود، فتجد الصفوف دون أن تقرأ الجدول كله. وثمنه أن الكتابة تصير أثقل قليلًا، وأن الفهرس يشغل مساحة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-indexes-and-performance-p03",
+   "kicker": "قِس قبل أن تضيف",
+   "kicker_en": "Measure before you add",
+   "title": "الفهرس بلا قياس يبطّئ",
+   "title_en": "An index without a measure slows you",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "راقب أي استعلام يتأخر",
+    "وعلى أي عمود يبحث",
+    "وخطة التنفيذ تقول: قرأ الجدول أم استعمل فهرسًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "ونصيحة المؤلف أن تراقب الأداء قبل أن تضيف فهرسًا. فالفهرس الذي يُضاف بلا قياس يبطّئ الكتابة ولا يحلّ شيئًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-databases-indexes-and-performance-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "لا تُفهرس كل شيء",
+   "title_en": "Do not index everything",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "فهرس ما تبحث به فعلًا",
+    "وقِس قبل أن تضيف",
+    "واقرأ خطة التنفيذ"
+   ],
+   "reveal_at": "auto",
+   "duration": 13,
+   "narration": "فلا تُفهرس كل شيء، بل ما تبحث به فعلًا. وقِس قبل أن تضيف، واقرأ خطة التنفيذ."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-databases-indexes-and-performance-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Caching",
+   "title": "التخزين المؤقت",
+   "title_px": 96,
+   "byline": "القسم التالي: التخزين المؤقت",
+   "url": "/book/backend-first-principles/caching/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي الفصل التالي ننتقل إلى التخزين المؤقت: كيف نتجنّب القراءة أصلًا."
+  }
+ ]
+}

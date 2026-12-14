@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.612
+ },
+ "version": 1,
+ "id": "backend-first-principles/rest-design/naming-and-docs",
+ "title": "Naming, consistency and documentation (الاتساق: أهم صفة في واجهتك)",
+ "head_right": "Chapter eleven · REST design (الفصل الحادي عشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/rest-design--naming-and-docs.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-rest-design-naming-and-docs-p01",
+   "eyebrow": "الفصل الحادي عشر · تصميم الواجهة",
+   "eyebrow_en": "Chapter eleven · REST design",
+   "title": "الاتساق: أهم صفة في واجهتك",
+   "title_en": "Naming, consistency and documentation",
+   "title_px": 76,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الواجهة المتّسقة تُتعلَّم مرة واحدة",
+   "stats": [
+    {
+     "value": "1",
+     "label": "نسق واحد لكل المسارات"
+    },
+    {
+     "value": "0",
+     "label": "حقل يُسمّى باسمين"
+    },
+    {
+     "value": "2",
+     "label": "ما يُحفظ كما هو: الأسماء والشكل"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 19,
+   "narration": "حين تنتهي من المورد الأول وتنتقل إلى الثاني، تجده يسير على النسق نفسه. وهذا التشابه ليس كسلًا في التصميم، بل هو ما يجعل الواجهة تُتعلَّم مرة واحدة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-naming-and-docs-p02",
+   "kicker": "مسارات تتشابه لأن المعنى يتشابه",
+   "kicker_en": "Paths that look alike because the meaning is alike",
+   "title": "نسق واحد يتكرّر",
+   "title_en": "One pattern, repeated",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "اسم المجموعة جمعًا بحروف صغيرة",
+    "ثم المعرّف للمورد الواحد",
+    "ثم الأفعال نفسها على الأشكال نفسها"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "فاسم المجموعة جمعًا بحروف صغيرة، ثم المعرّف للمورد الواحد، ثم نفس الأفعال على نفس الأشكال."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-naming-and-docs-p03",
+   "kicker": "لا تُغيّر أسماء الحقول",
+   "kicker_en": "Do not change field names",
+   "title": "الحقل باسمه في كل مورد",
+   "title_en": "One name for one field",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "من يقرأ التوثيق مرة يعرف الاسم",
+    "فتغيير الاسم يُفاجئه في الخطأ التالي",
+    "ورتّب الطلب والاستجابة بالشكل نفسه"
+   ],
+   "reveal_at": "auto",
+   "duration": 17,
+   "narration": "والخطأ الذي يحذر منه المؤلف أن تسمّي الحقل في مورد وصفًا، وفي آخر اختصارًا له. فالقاعدة أن تبقى أسماء الحقول كما هي عبر الموارد كلها."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-rest-design-naming-and-docs-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "رتّب أدواتك كواجهتك",
+   "title_en": "Arrange your tools as your interface",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "مجلد لكل مورد في أداة الاستدعاء",
+    "فيصير المجلد خريطة للواجهة",
+    "واستدعاء طلب بعد شهور يصير سهلًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "ورتّب طلبات كل مورد في مجلد داخل أداة استدعاء الواجهة. فيصير المجلد نفسه خريطة للواجهة، ويصير استدعاء أي طلب بعد شهور أمرًا سهلًا."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-rest-design-naming-and-docs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Why backends lean on databases",
+   "title": "قواعد البيانات",
+   "title_px": 96,
+   "byline": "الفصل التالي: قواعد البيانات",
+   "url": "/book/backend-first-principles/databases/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وبهذا نغادر تصميم الواجهة إلى قواعد البيانات نفسها."
+  }
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.525
+ },
+ "version": 1,
+ "id": "backend-first-principles/layers/request-context",
+ "title": "Request context (سياق الطلب: ذاكرة تعيش بقدر الطلب)",
+ "head_right": "Chapter ten · Inside the server (الفصل العاشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/layers--request-context.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-layers-request-context-p01",
+   "eyebrow": "الفصل العاشر · ما يحدث داخل الخادم",
+   "eyebrow_en": "Chapter ten · Inside the server",
+   "title": "سياق الطلب: ذاكرة تعيش بقدر الطلب",
+   "title_en": "Request context",
+   "title_px": 76,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "مخزن صغير يذهب مع الطلب حين يذهب",
+   "stats": [
+    {
+     "value": "1",
+     "label": "سياق لكل طلب"
+    },
+    {
+     "value": "0",
+     "label": "ما يبقى منه بعد الاستجابة"
+    },
+    {
+     "value": "5",
+     "label": "ما يوضع فيه: مستخدم ودور وتتبّع ومهلة واتصال"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "الخادم يستقبل آلاف الطلبات من آلاف العملاء في اللحظة نفسها. ولكل طلب سياقه: مخزن صغير يعيش مع الطلب ثم يذهب."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-request-context-p02",
+   "kicker": "تخزين محدود بطلب واحد",
+   "kicker_en": "Storage scoped to one request",
+   "title": "المعلومة تعبر الحدود",
+   "title_en": "The fact crosses the boundary",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "وسيطة المصادقة تعرف من المستخدم",
+    "والمعالج يحتاج هذه المعرفة",
+    "فبدل تمريرها في كل دالّة توضع في السياق"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "والغرض منه أن تعبر المعلومة الحدود. فبدل أن تمرّر كل ذلك في وسائط كل دالّة، تضعه في السياق."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-request-context-p03",
+   "kicker": "ما يوضع فيه",
+   "kicker_en": "What goes in it",
+   "title": "خمسة أشياء لا أكثر",
+   "title_en": "Five things, no more",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "معرّف المستخدم ودوره وصلاحياته",
+    "ومعرّف تتبّع يربط سجلات الطلب",
+    "ومهلة زمنية وربما اتصال بالقاعدة"
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "يوضع فيه معرّف المستخدم ودوره وصلاحياته، ومعرّف تتبّع يربط سجلات الطلب الواحد. ومهلة زمنية، وربما اتصال بقاعدة البيانات."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-layers-request-context-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "السياق ليس ذاكرة عامة",
+   "title_en": "Context is not global memory",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "ما يخصّ الطلب يعيش معه",
+    "وما يخصّ النظام يعيش في موضعه",
+    "والخطأ يظهر تحت الحمل فقط"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "والسياق ليس ذاكرة عامة. فما يخصّ الطلب يعيش معه، وما يخصّ النظام يعيش في موضعه."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-layers-request-context-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "REST, resources and the uniform interface",
+   "title": "تصميم REST",
+   "title_px": 96,
+   "byline": "الفصل التالي: تصميم REST",
+   "url": "/book/backend-first-principles/rest-design/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وبهذا نغادر داخل الخادم إلى تصميم الواجهة نفسها."
+  }
+ ]
+}

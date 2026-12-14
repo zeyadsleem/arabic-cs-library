@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.431
+ },
+ "version": 1,
+ "id": "backend-first-principles/serialization/formats",
+ "title": "Text and binary formats, and the rules of JSON (الصيغ النصية والثنائية، وقواعد JSON)",
+ "head_right": "Chapter seven · Serialization (الفصل السابع)",
+ "provenance": {
+  "page": "content/backend-first-principles/serialization--formats.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-serialization-formats-p01",
+   "eyebrow": "الفصل السابع · التسلسل",
+   "eyebrow_en": "Chapter seven · Serialization",
+   "title": "الصيغ النصية والثنائية، وقواعد JSON",
+   "title_en": "Text and binary formats, and the rules of JSON",
+   "title_px": 72,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "صيغة واحدة تكفي معظم الحالات",
+   "stats": [
+    {
+     "value": "2",
+     "label": "عائلتان من الصيغ"
+    },
+    {
+     "value": "3",
+     "label": "صيغ نصية: جيسون وياميل وإكس إم إل"
+    },
+    {
+     "value": "1",
+     "label": "صيغة يقف عندها الدرس"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "كما اختار المؤلف قاعدة بيانات واحدة، اختار صيغة تسلسل واحدة تكفي معظم الحالات. وهي صيغة جيسون."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-serialization-formats-p02",
+   "kicker": "عائلتان من الصيغ",
+   "kicker_en": "Two families of formats",
+   "title": "نصية وثنائية",
+   "title_en": "Text and binary",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الصيغ النصية يقرؤها الإنسان، وتُستعمل غالبًا عبر الشبكة",
+    "والصيغ الثنائية أشهرها بروتوبف",
+    "والدرس يقف عند جيسون لأنها الأشهر في التواصل"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "الصيغ عائلتان: نصية تُستعمل غالبًا في التواصل عبر الشبكة، وثنائية أشهرها بروتوبف. والدرس يقف عند جيسون لأنها الأشهر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-serialization-formats-p03",
+   "kicker": "ما هي جيسون",
+   "kicker_en": "What JSON is",
+   "title": "مقروءة للإنسان، وقواعدها قليلة",
+   "title_en": "Readable, with few rules",
+   "title_px": 80,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "مفاتيحها بين علامتي تنصيص دائمًا",
+    "ولا تكون إلا سلاسل نصية",
+    "وقيمتها سلسلة أو رقم أو منطقية أو مصفوفة أو كائن"
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "اسمها اختصار لترميز كائنات جافاسكربت، لكنها ليست حصرًا لها. وقواعدها قليلة: المفاتيح بين علامتي تنصيص، وقيمها من أنواع أساسية."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-serialization-formats-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يُحفظ من الدرس",
+   "title_en": "What to keep",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "صيغتان عائلتان: نصية وثنائية",
+    "وجيسون هي الأشهر عبر الشبكة",
+    "وقواعدها: مفاتيح نصية وقيم أساسية"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "فتذكّر أن الصيغ عائلتان، وأن جيسون هي الأشهر عبر الشبكة. ومفاتيحها نصوص، وقيمها من أنواع أساسية."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-serialization-formats-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Serialization on the wire",
+   "title": "التسلسل على الشبكة",
+   "title_px": 84,
+   "byline": "القسم التالي: التسلسل على الشبكة",
+   "url": "/book/backend-first-principles/serialization/on-the-wire/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نرى كيف يسافر التسلسل على الشبكة."
+  }
+ ]
+}

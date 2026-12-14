@@ -1,0 +1,128 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.564
+ },
+ "version": 1,
+ "id": "backend-first-principles/auth/stateful-and-stateless",
+ "title": "Cookies, stateful and stateless auth, and API keys (ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة)",
+ "head_right": "Chapter eight · Authentication (الفصل الثامن)",
+ "provenance": {
+  "page": "content/backend-first-principles/auth--stateful-and-stateless.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-auth-stateful-and-stateless-p01",
+   "eyebrow": "الفصل الثامن · المصادقة",
+   "eyebrow_en": "Chapter eight · Authentication",
+   "title": "ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة",
+   "title_en": "Cookies, stateful and stateless auth, and API keys",
+   "title_px": 52,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ثلاث طرق، وكل واحدة لها موضعها",
+   "stats": [
+    {
+     "value": "2",
+     "label": "نوعان للمصادقة"
+    },
+    {
+     "value": "1",
+     "label": "وعاء يسافر فيه المعرّف"
+    },
+    {
+     "value": "1",
+     "label": "مفتاح للأنظمة لا للناس"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "يقسم المؤلف المصادقة إلى نوعين. ذات حالة يحتفظ فيها الخادم بالجلسة، وبلا حالة يتحقق فيها من رمز موقّع."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-stateful-and-stateless-p02",
+   "kicker": "أين تقف كل واحدة",
+   "kicker_en": "Where each one stands",
+   "title": "تحكم كامل، أم توسّع أرخص",
+   "title_en": "Full control, or cheaper scale",
+   "title_px": 80,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "ذات الحالة: تملك الجلسة وتُنهيها متى شئت",
+    "وبلا حالة: أرخص في التوسّع",
+    "لكنها أصعب في الإبطال الفوري"
+   ],
+   "reveal_at": "auto",
+   "duration": 17,
+   "narration": "ذات الحالة تمنحك تحكمًا كاملًا، فتُنهي الجلسة متى شئت. وبلا حالة أرخص في التوسّع، لكنها أصعب في الإبطال الفوري."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-auth-stateful-and-stateless-p03",
+   "kicker": "مفاتيح الواجهة",
+   "kicker_en": "The interface keys",
+   "title": "سلسلة عشوائية بضغطة",
+   "title_en": "A random string, one click",
+   "title_px": 80,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "يولّدها المستخدم من واجهة الموقع",
+    "ويضعها في طلباته فيعرف الخادم من يتكلم",
+    "وموضعها أنظمة تتكلم مع أنظمة"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "ثم مفتاح الواجهة البرمجية: سلسلة عشوائية يولّدها المستخدم بضغطة. وموضعها الحقيقي أنظمة تتكلم مع أنظمة."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-auth-stateful-and-stateless-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "لكل نوع موضعه",
+   "title_en": "Each has its place",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "ذات الحالة حيث تشترط جلسات صارمة",
+    "وبلا حالة حيث يكبر التوسّع",
+    "ومفتاح الواجهة بين الأنظمة"
+   ],
+   "reveal_at": "auto",
+   "duration": 14,
+   "narration": "فاختر بحسب الحاجة: ذات الحالة للتحكم، وبلا حالة للتوسّع، ومفتاح الواجهة للأنظمة."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-auth-stateful-and-stateless-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "OAuth 2.0 and authorization",
+   "title": "OAuth 2.0 والتصريح",
+   "title_px": 84,
+   "byline": "القسم التالي: OAuth 2.0 والتصريح",
+   "url": "/book/backend-first-principles/auth/oauth/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نصل إلى التصريح، ومن يأذن لمن.",
+   "extra_css": "h1,.title-en{direction:rtl}"
+  }
+ ]
+}

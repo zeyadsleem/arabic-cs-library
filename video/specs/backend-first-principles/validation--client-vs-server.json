@@ -1,0 +1,127 @@
+{
+ "id": "backend-first-principles/validation/client-vs-server",
+ "book": "backend-first-principles",
+ "title": "Client validation for people, server validation for integrity (تحقق الواجهة لطيف، وتحقق الخادم أمان)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter nine · Validation (الفصل التاسع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.792
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/validation--client-vs-server.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-validation-client-vs-server-p01",
+   "eyebrow": "الفصل التاسع · التحقق",
+   "eyebrow_en": "Chapter nine · Validation",
+   "title": "تحقق الواجهة لطيف، وتحقق الخادم أمان",
+   "title_en": "Client validation for people, server validation for integrity",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "وظيفتان مختلفتان في مكانين مختلفين",
+   "stats": [
+    {
+     "value": "2",
+     "label": "وظيفتان لا وظيفة واحدة"
+    },
+    {
+     "value": "0",
+     "label": "ما يحميه تحقق الواجهة وحده"
+    },
+    {
+     "value": "1",
+     "label": "قاعدة: الخادم لا يثق بالعميل"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "التحقق في الواجهة ليس أمانًا، بل تجربة استخدام. والتحقق في الخادم هو الأمان وسلامة البيانات، ولا يغني أحدهما عن الآخر."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-client-vs-server-p02",
+   "kicker": "وظيفتان لا وظيفة واحدة",
+   "kicker_en": "Two jobs, not one",
+   "title": "الواجهة تجربة، والخادم أمان",
+   "title_en": "Experience up front, safety behind",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الواجهة تُخبر المستخدم بما لا يصلح",
+    "والخادم يمنع ما لا يصلح أن يصل",
+    "وواحدة لا تُغني عن الأخرى"
+   ],
+   "reveal_at": "auto",
+   "duration": 14,
+   "narration": "الواجهة تخبر المستخدم فورًا أن ما كتبه لا يصلح. والخادم يمنع ما لا يصلح أن يصل إلى البيانات."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-client-vs-server-p03",
+   "kicker": "لا تعتمد على عميل لا تملكه",
+   "kicker_en": "Do not trust a client you do not own",
+   "title": "عملاء كثيرون، وأحدهم بلا واجهة",
+   "title_en": "Many clients, one with no screen",
+   "title_px": 76,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "ويب وهاتف وأداة تستدعي الواجهة",
+    "وأداة كهذه لا تحقق في العميل إطلاقًا",
+    "فتغيّر العميل لا يجوز أن يُسقط الخادم"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "لو علّق الخادم أمنه على تحقق الواجهة، لانهار حين يتغيّر العميل. فلواجهتك عملاء كثيرون، وأداة تستدعيها مباشرة بلا واجهة أصلًا."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-validation-client-vs-server-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "الصرامة في الخادم، واللطف في الرسالة",
+   "title_en": "Strict on the server, kind in the message",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "تحقق الخادم صارم بلا نظر إلى العميل",
+    "والصرامة الزائدة تُتعب المستخدم",
+    "فصُغ الرفض بلغة تفهمها الواجهة"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "اجعل تحقق الخادم صارمًا بلا نظر إلى ما سيفعله العميل. وصُغ رسائل الرفض بلغة تفهمها الواجهة فتعرضها كما هي."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-validation-client-vs-server-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "The handler, the service and the repository",
+   "title": "ما يحدث داخل الخادم",
+   "title_px": 92,
+   "byline": "القسم التالي: ما يحدث داخل الخادم",
+   "url": "/book/backend-first-principles/layers/index/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي ندخل الخادم نفسه: أي طبقة تفعل ماذا في مسار الطلب."
+  }
+ ]
+}

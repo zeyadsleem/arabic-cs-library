@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.136
+ },
+ "version": 1,
+ "id": "backend-first-principles/layers/middlewares",
+ "title": "Middlewares and why their order matters (البرمجيات الوسيطة: دوالّ بين المراحل)",
+ "head_right": "Chapter ten · Inside the server (الفصل العاشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/layers--middlewares.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-layers-middlewares-p01",
+   "eyebrow": "الفصل العاشر · ما يحدث داخل الخادم",
+   "eyebrow_en": "Chapter ten · Inside the server",
+   "title": "البرمجيات الوسيطة: دوالّ بين المراحل",
+   "title_en": "Middlewares and why their order matters",
+   "title_px": 76,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "دوالّ تقف في المنتصف وتقرّر: تمرّر أو توقف",
+   "stats": [
+    {
+     "value": "2",
+     "label": "قدرتان: تمرير أو إيقاف"
+    },
+    {
+     "value": "1",
+     "label": "سلسلة لا خطوة واحدة"
+    },
+    {
+     "value": "4",
+     "label": "أعمال تتكرّر: تسجيل وحدّ ورمز ورأس"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "بين نقطة الدخول والمعالج، وبين المعالج والاستجابة، تقف دوالّ تُنفّذ في المنتصف. ومن هنا اسمها: وسيطة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-middlewares-p02",
+   "kicker": "دوالّ في المنتصف",
+   "kicker_en": "Functions in the middle",
+   "title": "قدرة إضافية: تمرير أو إيقاف",
+   "title_en": "It can pass the request on, or stop it",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "تستقبل الطلب والاستجابة كالمعالج",
+    "وتملك أن تُمرّر إلى ما بعدها",
+    "أو توقف وتعيد استجابة بنفسها"
+   ],
+   "reveal_at": "auto",
+   "duration": 17,
+   "narration": "وهي دالّة كالمعالج، تستقبل الطلب والاستجابة، لكنها تملك قدرة إضافية. أن تُمرّر الطلب إلى ما بعدها، أو توقفه وتعيد استجابة بنفسها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-layers-middlewares-p03",
+   "kicker": "سلسلة لا خطوة",
+   "kicker_en": "A chain, not a step",
+   "title": "كل واحدة تستدعي التالية",
+   "title_en": "Each one calls the next",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "التسجيل في أولها والمصادقة في وسطها",
+    "والصلاحيات قرب النهاية",
+    "والاستجابة تعود مارّة بهم بالعكس"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "الوسائط سلسلة لا خطوة واحدة: كل واحدة تستدعي التالية، ويمكنها أن تعمل قبل الاستدعاء وبعده. فيصير التسجيل في أولها، والمصادقة في وسطها، والصلاحيات قرب النهاية."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-layers-middlewares-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "متى تكتب وسيطة",
+   "title_en": "When to write middleware",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "حين يتكرّر عمل في أكثر من مسار",
+    "تسجيل أو حدّ للطلبات أو قراءة رمز",
+    "وما يخصّ مسارًا واحدًا يبقى في معالجه"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "اكتب وسيطة حين يتكرّر عمل واحد في أكثر من مسار. أما ما يخصّ مسارًا واحدًا فيبقى في معالجه."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-layers-middlewares-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Request context",
+   "title": "سياق الطلب",
+   "title_px": 96,
+   "byline": "القسم التالي: سياق الطلب، ذاكرة تعيش بقدر الطلب",
+   "url": "/book/backend-first-principles/layers/request-context/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي: سياق الطلب، ذاكرة تعيش بقدر الطلب."
+  }
+ ]
+}

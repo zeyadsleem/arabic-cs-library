@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 5.745
+ },
+ "version": 1,
+ "id": "backend-first-principles/rest-design/design-first",
+ "title": "Design the contract before the code (صمّم العقد قبل أن تكتب الشيفرة)",
+ "head_right": "Chapter eleven · REST design (الفصل الحادي عشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/rest-design--design-first.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-rest-design-design-first-p01",
+   "eyebrow": "الفصل الحادي عشر · تصميم الواجهة",
+   "eyebrow_en": "Chapter eleven · REST design",
+   "title": "صمّم العقد قبل أن تكتب الشيفرة",
+   "title_en": "Design the contract before the code",
+   "title_px": 80,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "الواجهة عقد، لا مجموعة مسارات",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أسماء تتكرّر: مشروع ومهمة ووسم"
+    },
+    {
+     "value": "4",
+     "label": "أفعال أساسية على كل مورد"
+    },
+    {
+     "value": "0",
+     "label": "مسارات تُكتب قبل معرفة سببها"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 19,
+   "narration": "الواجهة التي تصمّمها يجب أن تكون بديهية ومتّسقة، ولا تترك مجالًا للتخمين. ومن يخرّب العقد يترك لمن يستهلكه أن يقرأ شيفرتك أو يجرّب الطلبات."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-design-first-p02",
+   "kicker": "ابدأ من الشاشات لا من الجداول",
+   "kicker_en": "Start from the screens, not the tables",
+   "title": "الشاشة قبل الجدول",
+   "title_en": "The screen before the table",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "ابدأ من الشاشات ومتطلبات الناس",
+    "ثم استخرج الأسماء التي تتكرّر",
+    "وكل اسم منها مورد محتمل"
+   ],
+   "reveal_at": "auto",
+   "duration": 17,
+   "narration": "ابدأ من تصميم الشاشات التي يستعملها الناس، أو من متطلباتهم، لا من قاعدة البيانات. ثم استخرج الأسماء التي تتكرّر، وكل اسم منها مورد محتمل."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-design-first-p03",
+   "kicker": "من الأسماء إلى الأفعال",
+   "kicker_en": "From nouns to verbs",
+   "title": "ثم أفعال كل مورد",
+   "title_en": "Then the verbs of each resource",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "إنشاء وقراءة وتعديل وحذف",
+    "وأحيانًا فعل خامس لا يدخل فيها",
+    "وحينها تكتب المسارات وأنت تعرف سببها"
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "بعد أن تجمع الأسماء، تسأل عن كل مورد: ما الأفعال التي يحتاجها الناس عليه؟ وحينها فقط تبدأ في كتابة المسارات، وأنت تعرف لماذا كل مسار موجود."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-rest-design-design-first-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "العقد قبل الشيفرة",
+   "title_en": "The contract first",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الواجهة عقد بديهي ومتّسق",
+    "والأسماء من الشاشات لا من الجداول",
+    "والمسار يُكتب وهو معروف السبب"
+   ],
+   "reveal_at": "auto",
+   "duration": 14,
+   "narration": "فالعقد يُصمَّم قبل الشيفرة. والأسماء تأتي من الشاشات، والمسارات تُكتب وهي معروفة السبب."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-rest-design-design-first-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Building endpoints and their responses",
+   "title": "بناء المسارات وشكل الاستجابة",
+   "title_px": 76,
+   "byline": "القسم التالي: بناء المسارات وشكل الاستجابة",
+   "url": "/book/backend-first-principles/rest-design/building-endpoints/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نبني المسارات ونصمّم شكل الاستجابة."
+  }
+ ]
+}

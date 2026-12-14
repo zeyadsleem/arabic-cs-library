@@ -1,0 +1,145 @@
+{
+ "id": "backend-first-principles/databases/data-modeling",
+ "book": "backend-first-principles",
+ "title": "Modeling data and choosing a database (لماذا لا يكفي ملف نصّي)",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "head_right": "Chapter twelve · Databases (الفصل الثاني عشر)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.028
+ },
+ "provenance": {
+  "page": "content/backend-first-principles/databases--data-modeling.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-databases-data-modeling-p01",
+   "eyebrow": "الفصل الثاني عشر · قواعد البيانات",
+   "eyebrow_en": "Chapter twelve · Databases",
+   "title": "لماذا لا يكفي ملف نصّي",
+   "title_en": "Modeling data and choosing a database",
+   "title_px": 104,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "ثلاثة وجوه ينهار بها الملف النصّي",
+   "stats": [
+    {
+     "value": "3",
+     "label": "انهيارات تُنهي فكرة الملف"
+    },
+    {
+     "value": "0",
+     "label": "أنواع وقيود فيه"
+    },
+    {
+     "value": "2",
+     "label": "كاتبان يضيع تعديل أحدهما"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "لو كان كل ما تحتاجه هو الحفظ، لكتبت صفوفك في ملف نصّي وفصلت الحقول بفاصلة. لكن هذا الحل ينهار عمليًا من ثلاثة وجوه، وهذا ما نراه الآن."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-data-modeling-p02",
+   "kicker": "الفكرة التي تبدو بسيطة",
+   "kicker_en": "The simple-looking idea",
+   "title": "ملف نصّي يكفي للحفظ",
+   "title_en": "A text file holds the rows",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "قراءة سجل واحد تمرّ على الملف كله",
+    "وتفصل الأسطر وتقارن الحقول في كل مرة",
+    "فالملف يصير أبطأ بقدر ما يكبر"
+   ],
+   "reveal_at": "auto",
+   "duration": 14,
+   "narration": "لقراءة سجل واحد عليك أن تمرّ على الملف كله، وتفصل الأسطر، وتقارن الحقول. وهذا بطيء بقدر ما يكبر الملف."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-data-modeling-p03",
+   "kicker": "ما لا يستطيع الملف منعه",
+   "kicker_en": "What a file cannot stop",
+   "title": "لا أنواع ولا قيود",
+   "title_en": "No types, no constraints",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "كل حقل نصّ، فحقل المبلغ يقبل أي شيء",
+    "ولا شيء يمنع قيمة لا معنى لها"
+   ],
+   "reveal_at": "auto",
+   "duration": 14,
+   "narration": "ثم المشكلة الأخطر: لا أنواع ولا قيود. كل شيء نص، فالملف يقبل في حقل المبلغ أي شيء، ولا يمنع قيمة لا معنى لها."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-data-modeling-p04",
+   "kicker": "حين يكتب اثنان",
+   "kicker_en": "Two writers at once",
+   "title": "تعديل يضيع بلا صوت",
+   "title_en": "A lost update",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "قرأ الاثنان الملف ليعدّلا حقلًا",
+    "وكل واحد كتب نسخته كاملة",
+    "فذهبت تعديلات الآخر"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "والانهيار الثالث يظهر تحت التزامن. شخصان قرآ الملف ليعدّلا حقلًا، وكل واحد كتب نسخته كاملة، فذهبت تعديلات الآخر."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-databases-data-modeling-p05",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما تتولاه برمجية القواعد",
+   "title_en": "What the database takes over",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الأنواع والقيود والصلاحيات",
+    "والمستخدمون والأدوار",
+    "والتزامن بدلًا منك"
+   ],
+   "reveal_at": "auto",
+   "duration": 14,
+   "narration": "ولهذا وُجدت برمجيات إدارة القواعد. تتولى الأنواع والقيود والصلاحيات والمستخدمين والأدوار، وتتولى التزامن بدلًا منك."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-databases-data-modeling-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Postgres and the types that fit",
+   "title": "الجداول والأنواع",
+   "title_px": 96,
+   "byline": "القسم التالي: الجداول والأنواع، اختيار الحقل الصحيح",
+   "url": "/book/backend-first-principles/databases/postgres-and-types/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي ننتقل من الفكرة إلى الجداول: أي أنواع تختار لكل حقل."
+  }
+ ]
+}

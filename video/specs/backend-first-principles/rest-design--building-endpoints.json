@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.51
+ },
+ "version": 1,
+ "id": "backend-first-principles/rest-design/building-endpoints",
+ "title": "Building endpoints and their responses (بناء المسارات وشكل الاستجابة)",
+ "head_right": "Chapter eleven · REST design (الفصل الحادي عشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/rest-design--building-endpoints.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-rest-design-building-endpoints-p01",
+   "eyebrow": "الفصل الحادي عشر · تصميم الواجهة",
+   "eyebrow_en": "Chapter eleven · REST design",
+   "title": "بناء المسارات وشكل الاستجابة",
+   "title_en": "Building endpoints and their responses",
+   "title_px": 76,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "العقد الذي يتعامل به غيرك، لا طريقة تنفيذك",
+   "stats": [
+    {
+     "value": "5",
+     "label": "أفعال تُسرد قبل كتابة أي مسار"
+    },
+    {
+     "value": "2",
+     "label": "فعلان على مسار المجموعة"
+    },
+    {
+     "value": "4",
+     "label": "ما يحمله غلاف القائمة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 19,
+   "narration": "قبل أن تكتب مسارًا، اسرد الأفعال التي يحتاجها الناس على المورد. وليكن واضحًا أنك تصمّم العقد الذي سيتعامل به غيرك، لا طريقة تنفيذك الداخلية."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-building-endpoints-p02",
+   "kicker": "احصر الأفعال أولًا",
+   "kicker_en": "Bound the actions first",
+   "title": "الفعل قبل المسار",
+   "title_en": "The verb before the path",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "إنشاء وجلب الكل وجلب واحد",
+    "وتعديل وحذف",
+    "ولكل فعل مساره المكتوب"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "فالأفعال خمسة: إنشاء، وجلب الكل، وجلب واحد، وتعديل، وحذف. ثم تكتب لكل فعل مساره."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-building-endpoints-p03",
+   "kicker": "نفس المسار، أفعال مختلفة",
+   "kicker_en": "The same path, different actions",
+   "title": "الفرق في الفعل لا في المسار",
+   "title_en": "The difference is the verb",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "مسار المجموعة يحمل فعلين",
+    "وفعل الجلب يعيد القائمة",
+    "وفعل الإنشاء ينشئ موردًا"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "ومسار المجموعة نفسه يحمل فعلين: أحدهما يعيد القائمة، والآخر ينشئ موردًا. والفرق في الفعل، لا في المسار."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-building-endpoints-p04",
+   "kicker": "شكل الاستجابة",
+   "kicker_en": "The shape of the response",
+   "title": "غلاف لا مصفوفة عارية",
+   "title_en": "An envelope, not a bare array",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "الإنشاء الناجح يعيد المورد كما صار",
+    "والقائمة تعيد البيانات وعددها الكلي",
+    "ومعها الصفحة وعدد الصفحات"
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "والقائمة لا تعيد مصفوفة عارية، بل غلافًا فيه البيانات وعددها الكلي والصفحة وعدد الصفحات. وهذا الغلاف ليس تزيّنًا، فالعميل يحتاج أن يعرف كم بقي قبل أن يرسم شاشة الترقيم."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-rest-design-building-endpoints-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Pagination, sorting, filtering and custom actions",
+   "title": "الترقيم والترتيب والتصفية",
+   "title_px": 72,
+   "byline": "القسم التالي: الترقيم والترتيب والتصفية",
+   "url": "/book/backend-first-principles/rest-design/pagination-and-filtering/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نأخذ هذا الغلاف ونملأه بالترقيم والترتيب والتصفية."
+  }
+ ]
+}

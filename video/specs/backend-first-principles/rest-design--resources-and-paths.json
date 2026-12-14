@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.357
+ },
+ "version": 1,
+ "id": "backend-first-principles/rest-design/resources-and-paths",
+ "title": "Designing resources and their paths (الموارد والمسارات والقدرة على التكرار)",
+ "head_right": "Chapter eleven · REST design (الفصل الحادي عشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/rest-design--resources-and-paths.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-rest-design-resources-and-paths-p01",
+   "eyebrow": "الفصل الحادي عشر · تصميم الواجهة",
+   "eyebrow_en": "Chapter eleven · REST design",
+   "title": "الموارد والمسارات والقدرة على التكرار",
+   "title_en": "Designing resources and their paths",
+   "title_px": 84,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "من الاسم إلى المسار، ومن الفعل إلى معناه",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مورد واحد لا مجموعة"
+    },
+    {
+     "value": "2",
+     "label": "مستويان للمسار"
+    },
+    {
+     "value": "4",
+     "label": "أفعال ولكل منها معناه"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 18,
+   "narration": "يبدأ التصميم من المورد: كتاب، لا كتب. ثم يُصاغ اسمه في المسار بحروف صغيرة، لأنه يسافر بين بيئات كثيرة."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-resources-and-paths-p02",
+   "kicker": "من الاسم إلى المسار",
+   "kicker_en": "From the name to the path",
+   "title": "المجموعة، ثم المورد",
+   "title_en": "The collection, then the item",
+   "title_px": 88,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "اسم المورد بحروف صغيرة دائمًا",
+    "ثم مجموعة الموارد بعد اسم الكتاب",
+    "ثم مورد واحد منها بمعرّفه"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "وللمسار مستويان: مجموعة الموارد، ثم مورد واحد منها بمعرّفه. وهذا التدرّج هو ما يجعل المسار مقروءًا بلا شرح."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-rest-design-resources-and-paths-p03",
+   "kicker": "القدرة على التكرار",
+   "kicker_en": "The ability to repeat",
+   "title": "التكرار لا يغيّر النتيجة",
+   "title_en": "Repeating changes nothing",
+   "title_px": 84,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "أن تفعله مرة أو ألف مرة",
+    "وتبقى الحالة كما هي",
+    "وهذا ما يجعل إعادة المحاولة آمنة"
+   ],
+   "reveal_at": "auto",
+   "duration": 14,
+   "narration": "ثم مفهوم مهم: القدرة على التكرار. أن تفعل الفعل مرة أو ألف مرة، تبقى الحالة كما هي."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-rest-design-resources-and-paths-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "لكل فعل معناه",
+   "title_en": "Every verb means what it does",
+   "title_px": 96,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "فعل القراءة لا يغيّر، فتكراره آمن",
+    "وفعل التعديل يغيّر حقولًا بعينها",
+    "وفعل الاستبدال يستبدل المورد كله"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "وهنا يفترق سلوك الأفعال: فعل القراءة لا يغيّر شيئًا، فتكراره آمن. وفعل التعديل يغيّر حقولًا بعينها، وفعل الاستبدال يستبدل المورد كله."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-rest-design-resources-and-paths-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Design the contract before the code",
+   "title": "صمّم العقد قبل أن تكتب الشيفرة",
+   "title_px": 76,
+   "byline": "القسم التالي: صمّم العقد قبل أن تكتب الشيفرة",
+   "url": "/book/backend-first-principles/rest-design/design-first/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نصمّم العقد قبل أن نكتب الشيفرة."
+  }
+ ]
+}

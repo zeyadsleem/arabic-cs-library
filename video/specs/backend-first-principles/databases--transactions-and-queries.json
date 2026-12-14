@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 2.428
+ },
+ "version": 1,
+ "id": "backend-first-principles/databases/transactions-and-queries",
+ "title": "Transactions, joins, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات)",
+ "head_right": "Chapter twelve · Databases (الفصل الثاني عشر)",
+ "provenance": {
+  "page": "content/backend-first-principles/databases--transactions-and-queries.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-databases-transactions-and-queries-p01",
+   "eyebrow": "الفصل الثاني عشر · قواعد البيانات",
+   "eyebrow_en": "Chapter twelve · Databases",
+   "title": "بيانات تجريبية واستعلامات تُكتب ببارامترات",
+   "title_en": "Transactions, joins, pagination and filtering",
+   "title_px": 68,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "املأ القاعدة قبل أن تبني عليها",
+   "stats": [
+    {
+     "value": "1",
+     "label": "ترحيل للبيانات التجريبية"
+    },
+    {
+     "value": "0",
+     "label": "قيمة عميل تُلصق في نصّ الاستعلام"
+    },
+    {
+     "value": "3",
+     "label": "ما تحتاجه كل قائمة: تصفية وترتيب وتقطيع"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 20,
+   "narration": "قبل أن تكتب واجهة، تحتاج بيانات تُجرّب عليها. والطريقة التي يعرضها المؤلف: ترحيل خاص بالبيانات التجريبية، لا إدخال يدوي في أداة رسومية."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-transactions-and-queries-p02",
+   "kicker": "املأ القاعدة قبل أن تبني عليها",
+   "kicker_en": "Fill the database before you build on it",
+   "title": "الترحيل، لا الإدخال اليدوي",
+   "title_en": "A migration, not a hand-typed row",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "ترحيل يزرع صفوفًا تُجرّب عليها",
+    "ويُعيد المعرّفات بعد الإدخال",
+    "فتبني بها صفوفًا في الخطوة التالية"
+   ],
+   "reveal_at": "auto",
+   "duration": 17,
+   "narration": "فالترحيل يزرع الصفوف، ويُعيد المعرّفات والبريد بعد الإدخال. فتستطيع أن تبني بها صفوفًا في جدول آخر، بدلًا من البحث عنها مرة أخرى."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-databases-transactions-and-queries-p03",
+   "kicker": "البارامترات لا النصوص",
+   "kicker_en": "Parameters, not strings",
+   "title": "لا تلصق قيمة العميل",
+   "title_en": "Never paste the client's value",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "اللصق هو طريق الحقن",
+    "فمرّر القيمة بارامتر",
+    "ودع المكتبة تتولى التهريب"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "وفي بناء الاستعلامات قاعدة تحمي من الحقن: لا تلصق قيمة العميل في نصّ الاستعلام. مرّرها بارامتر، ودع المكتبة تتولى التهريب."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-databases-transactions-and-queries-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "القائمة كما ستُستعمل",
+   "title_en": "The list as it will be used",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "تصفية بحرف البداية",
+    "وترتيب على عمود",
+    "وتقطيع إلى صفحات"
+   ],
+   "reveal_at": "auto",
+   "duration": 15,
+   "narration": "والاستعلام نفسه فيه تصفية بحرف البداية، وترتيب، وتقطيع إلى صفحات. وهي الأشياء الثلاثة التي تحتاجها كل واجهة قائمة."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-databases-transactions-and-queries-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Indexes and the cost of reading",
+   "title": "الفهارس وثمن القراءة",
+   "title_px": 72,
+   "byline": "القسم التالي: الفهارس وثمن القراءة",
+   "url": "/book/backend-first-principles/databases/indexes-and-performance/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نسأل: ماذا حين تكثر الصفوف وتصير القراءة هي المشكلة؟"
+  }
+ ]
+}

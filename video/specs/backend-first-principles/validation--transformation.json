@@ -1,0 +1,127 @@
+{
+ "book": "backend-first-principles",
+ "head_left": "Backend from First Principles (هندسة الخلفية من المبادئ الأولى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.768
+ },
+ "version": 1,
+ "id": "backend-first-principles/validation/transformation",
+ "title": "Transforming the data before the service (التحويل: من نصّ الطلب إلى نوع العمل)",
+ "head_right": "Chapter nine · Validation (الفصل التاسع)",
+ "provenance": {
+  "page": "content/backend-first-principles/validation--transformation.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "backend-first-principles-validation-transformation-p01",
+   "eyebrow": "الفصل التاسع · التحقق",
+   "eyebrow_en": "Chapter nine · Validation",
+   "title": "التحويل: من نصّ الطلب إلى نوع العمل",
+   "title_en": "Transforming the data before the service",
+   "title_px": 80,
+   "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
+   "lede": "البروتوكول ينقل نصوصًا لا أنواعًا",
+   "stats": [
+    {
+     "value": "2",
+     "label": "معاملان: الصفحة والحدّ"
+    },
+    {
+     "value": "0",
+     "label": "أنواع تنقلها معاملات الاستعلام"
+    },
+    {
+     "value": "500",
+     "label": "أعلى صفحة يسمح بها الحدّ"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 17,
+   "narration": "كل ما يصل في معاملات الاستعلام نصوص، لأن البروتوكول لا ينقل أنواعًا. ونحن نريد الصفحة والحدّ عددين، لا نصًّا."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-transformation-p02",
+   "kicker": "معاملات الاستعلام نصوص دائمًا",
+   "kicker_en": "Query parameters are always text",
+   "title": "حوّل، ثم افحص",
+   "title_en": "Convert, then check",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "النص ليس عددًا، فالفحص قبله يرفض كل طلب",
+    "نحوّل النص إلى عدد أولًا",
+    "ثم نفحص الناتج ونرفض ما لا يصلح"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "فإن تحققنا قبل التحويل، رفضنا كل طلب، لأن النص ليس عددًا. ولهذا يأتي التحويل قبل التحقق أو معه: نحوّل، ثم نفحص الناتج."
+  },
+  {
+   "template": "section",
+   "id": "backend-first-principles-validation-transformation-p03",
+   "kicker": "حدود ذات معنى",
+   "kicker_en": "Meaningful bounds",
+   "title": "الحدود ليست زخرفًا",
+   "title_en": "Bounds are not decoration",
+   "title_px": 86,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "حدّ أعلى للصفحة يمنع طلبًا يجرّ الجدول كله",
+    "وحدّ أعلى للحدّ يمنع إغراق الخادم",
+    "وأرقامها تُختار من قدرة النظام"
+   ],
+   "reveal_at": "auto",
+   "duration": 16,
+   "narration": "والحدود ليست زخرفًا. حدّ أعلى للصفحة يمنع طلبًا يجرّ الجدول كله، وحدّ أعلى للحدّ يمنع إغراق الخادم."
+  },
+  {
+   "template": "takeaway",
+   "id": "backend-first-principles-validation-transformation-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "تحويل، ثم فحص",
+   "title_en": "Convert, then validate",
+   "title_px": 90,
+   "item_px": 32,
+   "item_pad": 18,
+   "items": [
+    "البروتوكول ينقل نصوصًا لا أنواعًا",
+    "فالتحويل قبل الفحص",
+    "والحدود من قدرة النظام لا من فراغ"
+   ],
+   "reveal_at": "auto",
+   "duration": 13,
+   "narration": "فالترتيب إذن: تحويل ثم فحص. والحدود تُختار من قدرة النظام، لا من فراغ."
+  },
+  {
+   "template": "closing",
+   "id": "backend-first-principles-validation-transformation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "Client validation and server validation",
+   "title": "تحقق الواجهة وتحقق الخادم",
+   "title_px": 76,
+   "byline": "القسم التالي: تحقق الواجهة لطيف، وتحقق الخادم أمان",
+   "url": "/book/backend-first-principles/validation/client-vs-server/",
+   "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية",
+   "reveal_at": 0,
+   "duration": 12,
+   "narration": "وفي القسم التالي نفرّق بين تحقق الواجهة وتحقق الخادم."
+  }
+ ]
+}
