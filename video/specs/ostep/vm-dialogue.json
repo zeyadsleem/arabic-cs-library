@@ -1,0 +1,190 @@
+{
+  "id": "ostep/vm-dialogue--index",
+  "book": "ostep",
+  "title": "Dialogue: Virtual Memory (حوار: الذاكرة الافتراضية)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 24 · Dialogue: Virtual Memory (حوار: الذاكرة الافتراضية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.4
+  },
+  "provenance": {
+    "page": "content/ostep/vm-dialogue--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-24-p01",
+      "template": "title",
+      "eyebrow": "الفصل الرابع والعشرون",
+      "eyebrow_en": "Chapter 24",
+      "title": "حوار: الذاكرة الافتراضية",
+      "title_en": "Dialogue: virtual memory",
+      "title_px": 88,
+      "byline": "خلاصة على لسان طالب وأستاذ",
+      "lede": "طالب يراجع ما تعلّمه، وأستاذ يسأله أسئلة تفتح ما بقي مغلقًا. الحوار هنا ليس تلخيصًا للفصول، بل محاولة لبناء نموذج ذهني يعمل حين تكون وحدك في الميدان.",
+      "stats": [
+        {
+          "value": "نموذج",
+          "label": "لا قائمة تُحفظ"
+        },
+        {
+          "value": "TLB",
+          "label": "ما يجعلها ممكنة"
+        },
+        {
+          "value": "جدول",
+          "label": "بنية كأي بنية"
+        }
+      ],
+      "narration": "طالب يراجع ما تعلّمه، وأستاذ يسأله أسئلة تفتح ما بقي مغلقًا. والغرض ليس حفظ قائمة، بل بناء نموذج ذهني يجعلك تتوقع سلوك النظام قبل أن تراه.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-24-p02",
+      "template": "section",
+      "kicker": "الحوار · لماذا نتعلّم",
+      "kicker_en": "The dialogue · why learn it",
+      "title": "لا للامتحان",
+      "title_en": "Not for the exam",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطالب يريد أن يتذكّر للامتحان",
+        "والأستاذ يرفض هذا الدافع",
+        "فالتعلّم لتفهم النظام لا لتجتازه",
+        "والنموذج الذهني هو الغاية"
+      ],
+      "narration": "يسأل الطالب كيف يتذكّر كل هذه المادة للامتحان، فيرفض الأستاذ الدافع نفسه. فالتعلّم هنا لتفهم كيف يعمل النظام، ولتبني نموذجًا ذهنيًا يخدمك خارج قاعة الدرس.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-24-p03",
+      "template": "section",
+      "kicker": "الحوار · قصة TLB",
+      "kicker_en": "The dialogue · the TLB story",
+      "title": "سؤال أستاذ",
+      "title_en": "Ask a professor",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "قياسات جاءت أبطأ من المتوقع",
+        "ولا أحد فهم السبب",
+        "فقال الأستاذ كلمة واحدة: TLB",
+        "فالنموذج شخّص المشكلة"
+      ],
+      "narration": "يحكي الأستاذ عن قياسات جاءت أبطأ بكثير مما توقعوا، وعن أستاذ نظر إلى الرسم وقال كلمة واحدة: TLB. فالنموذج الجيد لا يفسّر بعد الوقوع، بل يشخّص وأنت تنظر إلى رقم غريب.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-24-p04",
+      "template": "section",
+      "kicker": "الحوار · العناوين",
+      "kicker_en": "The dialogue · addresses",
+      "title": "كل عنوان افتراضي",
+      "title_en": "Every address is virtual",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "ما تراه في برنامجك وهم",
+        "ولا ترى العنوان المادي أبدًا",
+        "ونظام التشغيل يخفي ذلك عنك",
+        "وهذا هو المقصود بالافتراضية"
+      ],
+      "narration": "كل عنوان تراه داخل برنامجك عنوان افتراضي، ولا ترى العنوان المادي الذي تقيم فيه البيانات. ونظام التشغيل يخفي ذلك عنك تمامًا، وهذا بالضبط معنى أن الذاكرة افتراضية.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-24-p05",
+      "template": "section",
+      "kicker": "الحوار · البنى",
+      "kicker_en": "The dialogue · structures",
+      "title": "جدول الصفحات بنية",
+      "title_en": "A page table is a structure",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "مصفوفة ثم شجرة ثم أغرب",
+        "وكلها بنى بيانات لا أكثر",
+        "فاختر البنية بحسب كلفتها",
+        "لا بحسب اسمها"
+      ],
+      "narration": "جدول الصفحات مجرد بنية بيانات، بدأ مصفوفة ثم صار شجرة ثم بلغ أشكالًا أغرب. وحين تدرك ذلك تختار البنية بحسب كلفتها ومساحتها، لا بحسب الاسم الذي تحمله.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-24-p06",
+      "template": "section",
+      "kicker": "الحوار · السياسات",
+      "kicker_en": "The dialogue · policies",
+      "title": "متى نُخرج صفحة",
+      "title_en": "When to evict",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الذاكرة المادية تنفد",
+        "فلا بد من إخراج صفحة",
+        "والاختيار سياسة لا آلية",
+        "والأمثل مقياس لا يُنفَّذ"
+      ],
+      "narration": "حين تنفد الذاكرة المادية لا بد من إخراج صفحة، والاختيار هنا سياسة لا آلية. والأمثل مقياس نحكم به على السياسات لا خطة ننفّذها، والساعة تقاربه ببت واحد.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-24-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "ابنِ نموذجًا لا قائمة",
+        "وكل عنوان تراه افتراضي",
+        "وكل جدول بنية تُختار بكلفتها"
+      ],
+      "note": "التالي: العودة إلى التزامن بحوار ختامي.",
+      "narration": "ثلاث قواعد تبقى: ابنِ نموذجًا لا قائمة تحفظها، وتذكّر أن كل عنوان تراه افتراضي، وأن كل جدول صفحات بنية تُختار بكلفتها. بها يمكنك تشخيص نظام لم تره من قبل.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-24-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حوار ختامي",
+      "title_en": "A closing dialogue",
+      "title_px": 96,
+      "byline": "الفصل الخامس والعشرون · حوار: التزامن",
+      "url": "/book/ostep/dialogue-concurrency/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
+      "narration": "بهذا أُغلق قسم الذاكرة الافتراضية على نموذج لا على قائمة. ثم يعود الكتاب إلى التزامن، بحوار ختامي يجمع ما قيل فيه قبل أن ننتقل إلى الحفظ.",
+      "reveal_at": "auto",
+      "duration": 15
+    }
+  ]
+}
