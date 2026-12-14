@@ -1,0 +1,171 @@
+{
+  "id": "devops-roadmap/growth--devops",
+  "book": "devops-roadmap",
+  "title": "DevOps - Advanced (DevOps - متقدّم)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Growth · DevOps (النمو المهني · DevOps)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "النموّ المهني · متقدّم",
+      "eyebrow_en": "Growth, advanced",
+      "title": "تحوّل DevOps",
+      "title_en": "DevOps Transformation",
+      "title_px": 96,
+      "byline": "النموّ المهني · تحوّل DevOps · خارطة طريق DevOps",
+      "lede": "من المفهوم إلى النتائج: كيف يُقاس التحوّل، وما القدرات التي تحرّكه، وبأي ترتيب.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "مقاييس DORA لأداء التسليم"
+        },
+        {
+          "value": "3",
+          "label": "مجموعات قدرات: تقنية وعملية وثقافية"
+        },
+        {
+          "value": "1",
+          "label": "خدمة في النطاق الأول"
+        }
+      ],
+      "narration": "في هذا الدرس ننتقل من الأدوات إلى التحوّل: كيف تنتقل مؤسسة قائمة، بثقافتها وعملياتها، إلى DevOps؟ نبدأ بالقياس، ثم القدرات، ثم ترتيب العمل.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devops-p01",
+      "duration": 16.77
+    },
+    {
+      "template": "section",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "ما الذي يتحوّل",
+      "title_en": "What changes",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 20,
+      "items": [
+        "نقل DevOps إلى مؤسسة قائمة، لا بناؤها من الصفر",
+        "ثقافة وعمليات وأدوات، لا أدوات وحدها",
+        "المفهوم يُوصف في سطر، والتحوّل يُقاس بالنتائج"
+      ],
+      "narration": "تحوّل DevOps هو نقل مزيج DevOps إلى مؤسسة قائمة: ثقافتها وعملياتها وأدواتها. و DevOps مزيج من الفلسفات الثقافية والممارسات والأدوات التي ترفع قدرة المؤسسة على تقديم الخدمات بسرعة عالية. المفهوم يُوصف في سطر، والتحوّل يُقاس بالنتائج.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devops-p02",
+      "duration": 27.92
+    },
+    {
+      "template": "section",
+      "kicker": "نقطة البداية",
+      "kicker_en": "The starting point",
+      "title": "خمسة مقاييس",
+      "title_en": "Five metrics",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "الإنتاجية: زمن التغيير، وتكرار النشر، وزمن التعافي",
+        "عدم الاستقرار: نسبة فشل التغيير، ونسبة إعادة العمل",
+        "تُقاس لكل خدمة على حدة",
+        "السرعة والاستقرار ليسا مقايضة"
+      ],
+      "narration": "ابدأ بقياس الوضع الحالي. يقيس برنامج DORA أداء تسليم البرمجيات بخمسة مقاييس: ثلاثة للإنتاجية، هي زمن التغيير وتكرار النشر وزمن التعافي من نشر فاشل، واثنان لعدم الاستقرار: نسبة فشل التغيير ونسبة إعادة العمل. وتُقاس لكل خدمة على حدة، والسرعة والاستقرار ليسا مقايضة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devops-p03",
+      "duration": 29.08
+    },
+    {
+      "template": "section",
+      "kicker": "القدرات",
+      "kicker_en": "Capabilities",
+      "title": "ثلاث مجموعات",
+      "title_en": "Three groups",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "تقنية: تكامل وتسليم مستمر، ومراقبة، وأمن من اليسار",
+        "عملية: تدفّق القيمة، وحدود العمل الجاري، ودفعات صغيرة",
+        "ثقافية: ثقافة تعلّم، وقيادة تحويلية",
+        "القدرات لا تقوم فرادى"
+      ],
+      "narration": "القدرات التي تحرّك هذه المقاييس ثلاث مجموعات: تقنية، مثل التكامل والتسليم المستمر والمراقبة وإزاحة الأمن إلى اليسار، وعملية، مثل رؤية العمل في تدفّق القيمة وحدود العمل الجاري والعمل بدفعات صغيرة، وثقافية، مثل ثقافة التعلّم والقيادة التحويلية. ولا تقوم القدرات فرادى.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devops-p04",
+      "duration": 27.76
+    },
+    {
+      "template": "section",
+      "kicker": "الترتيب",
+      "kicker_en": "Sequencing",
+      "title": "من أين تبدأ",
+      "title_en": "Where to start",
+      "title_px": 88,
+      "item_px": 28,
+      "item_pad": 16,
+      "items": [
+        "ارسم تدفّق القيمة، فما لا يُرى لا يُقاس",
+        "اختر خدمة أو تدفّق قيمة واحد نطاقًا أوّلًا",
+        "دفعات أصغر، وحدود للعمل الجاري",
+        "موافقات التغيير إلى مراجعة أقران",
+        "وسّع بعد أن تثبت المقاييس"
+      ],
+      "narration": "رتّب العمل: ارسم تدفّق القيمة أوّلًا، فما لا يُرى لا يُقاس. ثم اختر خدمة واحدة أو تدفّق قيمة واحد نطاقًا أوّلًا. قصّر زمن التسليم بدفعات أصغر وحدود للعمل الجاري، وخفّف موافقات التغيير إلى مراجعة أقران، ثم وسّع إلى بقية الفرق بعد أن تثبت المقاييس.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devops-p05",
+      "duration": 28.36
+    },
+    {
+      "template": "section",
+      "kicker": "الثقافة والقيادة",
+      "kicker_en": "Culture and leadership",
+      "title": "ليست ملحقًا",
+      "title_en": "Not an afterthought",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "ثقافة توليدية عالية الثقة ترفع الأداء",
+        "القيادة تدفع تبنّي القدرات التقنية",
+        "بلا ثقافة تعلّم، الأتمتة تُسرّع الأخطاء نفسها"
+      ],
+      "narration": "الثقافة ليست ملحقًا بالتقنية. فالثقافة التوليدية عالية الثقة تُحسّن الأداء التنظيمي وأداء تسليم البرمجيات، والقيادة الفعّالة تدفع تبنّي القدرات التقنية. وبلا ذلك تصبح الأتمتة أداة تُعيد إنتاج الأخطاء نفسها بوتيرة أعلى.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devops-p06",
+      "duration": 25.8
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "DevSecOps",
+      "title_en": "DevSecOps",
+      "title_px": 88,
+      "byline": "النمو المهني · DevSecOps",
+      "url": "/book/devops-roadmap/growth/devsecops/",
+      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
+      "narration": "بعد تحوّل DevOps يأتي الأمن. الدرس التالي عن DevSecOps: كيف يُبنى الأمن في كل مرحلة من دورة حياة البرمجيات، لا يُضاف في آخرها.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-devops-p07",
+      "duration": 15.42
+    }
+  ],
+  "provenance": {
+    "page": "content/devops-roadmap/growth--devops.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "page_state": "working tree: the page body was rewritten on 2026-12-14 and is not committed yet",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

@@ -1,0 +1,150 @@
+{
+  "id": "devops-roadmap/growth--sre",
+  "book": "devops-roadmap",
+  "title": "Site Reliability Engineering (SRE) - Advanced (هندسة موثوقية الموقع - متقدّم)",
+  "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
+  "head_right": "Growth · SRE (النمو المهني · هندسة موثوقية الموقع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.0
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "النموّ المهني · متقدّم",
+      "eyebrow_en": "Growth, advanced",
+      "title": "هندسة موثوقية الموقع",
+      "title_en": "Site Reliability Engineering",
+      "title_px": 82,
+      "byline": "النموّ المهني · هندسة موثوقية الموقع · خارطة طريق DevOps",
+      "lede": "الموثوقية كخاصية تُدار بمقاييس: مقاييس الخدمة، وميزانية الخطأ، والسعة، ثم كيف تدخل SRE مؤسسة قائمة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "مقاييس خدمة: SLI و SLO و SLA"
+        },
+        {
+          "value": "100%",
+          "label": "سقف لا يُستهدف"
+        },
+        {
+          "value": "1",
+          "label": "نقطة تركيز تبدأ بها الفرقة"
+        }
+      ],
+      "narration": "في هذا الدرس ننتقل إلى الموثوقية كخاصية تُدار بمقاييس، لا كنيّة تُتمنّى. نبدأ بمقاييس الخدمة، ثم ميزانية الخطأ، ثم السعة والحمل، وننتهي بكيف تدخل SRE مؤسسة قائمة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-sre-p01",
+      "duration": 17.89
+    },
+    {
+      "template": "section",
+      "kicker": "مقاييس الخدمة",
+      "kicker_en": "Service metrics",
+      "title": "ثلاثة أسماء",
+      "title_en": "Three names",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "المؤشّر SLI: قياس كمّي لجانب من مستوى الخدمة",
+        "الهدف SLO: قيمة أو مدى لمستوى يقيسه المؤشّر",
+        "الاتفاق SLA: عقد بنتائج صريحة عند الإخفاق",
+        "والفرق: ماذا يحدث إن لم يتحقّق الهدف"
+      ],
+      "narration": "ثلاثة أسماء يخلط بينها كثيرون. مؤشّر مستوى الخدمة قياس كمّي لجانب من الخدمة، مثل زمن الاستجابة ونسبة الأخطاء. وهدف مستوى الخدمة قيمة أو مدى لمستوى يقيسه المؤشّر. واتفاق مستوى الخدمة عقد يتضمّن نتائج صريحة عند الإخفاق. والفرق العملي سؤال واحد: ماذا يحدث إن لم يتحقّق الهدف؟ فإن لم يكن هناك أثر صريح، فالغالب أنّه هدف لا اتفاق.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-sre-p02",
+      "duration": 36.4
+    },
+    {
+      "template": "section",
+      "kicker": "ميزانية الخطأ",
+      "kicker_en": "Error budget",
+      "title": "لماذا أقلّ من 100%",
+      "title_en": "Why below 100%",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "وقت المهندسين مورد نادر",
+        "أثر كل مشروع يُقاس على ميزانية الخطأ",
+        "الموثوقية موضوع مشترك بين التطوير و SRE"
+      ],
+      "narration": "لماذا هدف أقلّ من مئة في المئة؟ لأنّ وقت المهندسين مورد نادر، والاختيار بين الميزات والموثوقية يحتاج بيانات. بميزانية الخطأ يُقدَّر أثر كل مشروع موثوقية ويُقارن بغيره، فتصبح الموثوقية موضوعًا مشتركًا بين فريق التطوير وفريق SRE بدل مقياسين متعارضين.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-sre-p03",
+      "duration": 26.6
+    },
+    {
+      "template": "section",
+      "kicker": "السعة والحمل",
+      "kicker_en": "Capacity and load",
+      "title": "قبل أن يُطلب",
+      "title_en": "Before it is needed",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 18,
+      "items": [
+        "التوسّع التلقائي بحدّين أدنى وأعلى",
+        "تحليل تبعيات الخدمات الخلفية أوّلًا",
+        "مفتاح إيقاف موثّق وسريع"
+      ],
+      "narration": "لا خدمة متاحة مئة في المئة من الوقت. فاضبط التوسّع التلقائي بحدّين أدنى وأعلى، واحرص على أنّ الحصّة تكفي للوصول إلى الحدّ الأعلى. وحلّل تبعيات الخدمات الخلفية قبل تشغيله، فقاعدة البيانات يجب أن تتحمّل الحمل الإضافي. وضع مفتاح إيقاف موثّقًا يعرفه مهندس المناوبة.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-sre-p04",
+      "duration": 29.04
+    },
+    {
+      "template": "section",
+      "kicker": "التحوّل",
+      "kicker_en": "Transformation",
+      "title": "أين تركّز الفرقة",
+      "title_en": "Where the team focuses",
+      "title_px": 84,
+      "item_px": 28,
+      "item_pad": 16,
+      "items": [
+        "مراجعات جاهزية الإنتاج",
+        "المشاركة المبكرة في التصميم",
+        "التحسين المستمرّ",
+        "تحديد الدور وإدارة التواصل"
+      ],
+      "narration": "وتحوّل SRE يبدأ بسؤال أين تركّز الفرقة جهدها، لا بتغطية كل خدمة. وله أدوات: مراجعات جاهزية الإنتاج، والمشاركة المبكرة في التصميم، والتحسين المستمرّ. والمشاركة أوسع من الخدمات: فهم أهداف فريق المنتج، وتحديد دور SRE صراحةً.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-sre-p05",
+      "duration": 25.72
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "هندسة المنصّات",
+      "title_en": "Platform Engineering",
+      "title_px": 84,
+      "byline": "النمو المهني · هندسة المنصّات",
+      "url": "/book/devops-roadmap/growth/platform/",
+      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
+      "narration": "بعد الموثوقية تأتي المنصّات. الدرس التالي عن هندسة المنصّات: كيف تُقدَّم المنصّة إلى المستخدمين كمنتج، لا كأدوات تُجمَّع.",
+      "reveal_at": "auto",
+      "id": "devops-roadmap-growth-sre-p06",
+      "duration": 14.18
+    }
+  ],
+  "provenance": {
+    "page": "content/devops-roadmap/growth--sre.md",
+    "page_commit": "0538999a559879d81003e1d598e1e33982cb15c7",
+    "page_state": "working tree: the page body was rewritten on 2026-12-14 and is not committed yet",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}
