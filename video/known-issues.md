@@ -510,3 +510,24 @@ invented for a page that is not a video in the sequence.
 
 Read the numbering from the book before wiring either. If the book ever prints a
 number for these pages, the label takes it and the row is a one-line change.
+
+## mit-6100l lecture-17's closing card names a different concept from the page
+
+The clip's closing card prints `المزيد من طرائق الأصناف` and its byline repeats
+`طرائق`, while the destination page `content/mit-6100l/lecture-18--index.md`
+prints its own name as `المزيد من دوال الأصناف في بايثون`. The page's video label
+carries `طرائق` too, so the label and the card agree with each other and both
+disagree with the page's own title.
+
+This is not a wording variant to be waved through. `طرائق` is methods and `دوال`
+is functions, and in a Python lecture those are different concepts: a method is
+a function bound to an instance and takes `self`, a function need not. A closing
+card that says the next lecture is about methods when its page says functions is
+teaching something else, which makes it the first card in this book where the
+difference changes the claim rather than the phrasing.
+
+The spec keeps the card's own words, because a spec describes the delivered file
+and a rebuild reads the spec. The fix belongs to the rebuild: the closing card's
+title and byline take the destination page's own name, `دوال`, and the page's
+video label is corrected to match at the same time. `check_spec --closings`
+reports both halves; it is right about the card and about the label.
