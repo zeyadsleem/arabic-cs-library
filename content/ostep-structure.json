@@ -756,13 +756,13 @@
     },
     {
       "key": "security-distributed",
-      "title": "Distributed Systems",
-      "titleAr": "الأنظمة الموزّعة",
+      "title": "Distributed System Security",
+      "titleAr": "أمن الأنظمة الموزّعة",
       "sections": [
         {
           "slug": "index",
-          "title": "Distributed Systems",
-          "titleAr": "الأنظمة الموزّعة",
+          "title": "Distributed System Security",
+          "titleAr": "أمن الأنظمة الموزّعة",
           "order": 0
         }
       ]
