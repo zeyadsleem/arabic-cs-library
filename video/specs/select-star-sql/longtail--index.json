@@ -19,7 +19,8 @@
   },
   "provenance": {
     "page": "content/select-star-sql/longtail--index.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+    "closing_byline": "The closing card points at questions, which is in this book, so its byline takes that page's own video label with its ordinal: الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ. Set 2026-12-14; the card previously had no byline at all."
   },
   "version": 1,
   "scenes": [
@@ -206,7 +207,7 @@
       "title_en": "Closing Remarks",
       "title": "ملاحظات ختامية وأسئلة تحدٍّ",
       "title_px": 64,
-      "byline": "",
+      "byline": "الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ",
       "url": "/book/select-star-sql/questions/index/",
       "note": "Select Star SQL — Kao",
       "reveal_at": "auto",
