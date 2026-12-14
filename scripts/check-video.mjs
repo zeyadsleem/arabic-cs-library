@@ -136,7 +136,11 @@ export function checkVideo({ mapPath = 'src/lib/video-map.json', manifestPath = 
   // A page with a spec is a queue; a page with neither is a promise nobody has
   // started. The spec names the content file it came from, and a page path maps
   // back to one: /book/<book>/<chapter>/<slug>/ is content/<book>/<chapter>--<slug>.md.
-  const specPages = new Set(specs.map(({ spec }) => String(spec.provenance?.page || '')));
+  // A spec names the file it came from, and older specs say content-src/ where
+  // newer ones say content/. Both name the same page, so normalise before the
+  // set is used to answer "does this page have a spec".
+  const normalisePage = (value) => String(value || '').replace(/^content-src\//, 'content/');
+  const specPages = new Set(specs.map(({ spec }) => normalisePage(spec.provenance?.page)));
   for (const { path: specPath, spec } of specs) {
     for (const scene of spec.scenes || []) {
       const url = String(scene.url || '').trim();
@@ -155,6 +159,45 @@ export function checkVideo({ mapPath = 'src/lib/video-map.json', manifestPath = 
         hasSpec: specPages.has(contentPath),
       });
     }
+  }
+
+  // Every page that serves a video and has no spec belongs on the shared list.
+  // The list's own header promises this check; without it the file is a false
+  // green, and a page nobody has planned a spec for disappears from view.
+  //
+  // "Has a spec" cannot be an equality on a content path: books name their
+  // sources differently. use-the-index-luke writes sql-anatomy-slow-indexes.md
+  // for the page whose slug is sql-anatomy-slow-indexes and chapter is empty,
+  // ostep points at content-src/ostep/xml/cpu-api.xml, and the hono specs say
+  // content-src/ where the newer ones say content/. So a spec covers a page when
+  // its own source file name is one of the names that page could have: the
+  // chapter and slug joined, the slug with an index suffix, or the slug alone.
+  const withoutSpecsPath = 'video/rows-without-specs.tsv';
+  const listed = new Set();
+  if (existsSync(withoutSpecsPath)) {
+    for (const line of readFileSync(withoutSpecsPath, 'utf8').split('\n')) {
+      const entry = line.trim();
+      if (!entry || entry.startsWith('#')) continue;
+      listed.add(entry.endsWith('/') ? entry : `${entry}/`);
+    }
+  }
+  const specStems = new Set();
+  for (const { spec } of specs) {
+    const source = normalisePage(spec.provenance?.page);
+    const name = source.split('/').pop() || '';
+    if (name) specStems.add(name.replace(/\.[a-z0-9]+$/i, ''));
+  }
+  for (const [pagePath] of entries) {
+    const parts = pagePath.split('/').filter(Boolean);
+    if (parts.length !== 4 || parts[0] !== 'book') continue;
+    const [, book, chapter, slug] = parts;
+    // A bare "index" is not a name: it would match every spec whose source file
+    // ends in --index. The index page of a chapter is named by its chapter.
+    const stems = slug === 'index' ? [`${chapter}--index`, chapter] : [`${chapter}--${slug}`, slug];
+    if (stems.some((stem) => specStems.has(stem))) continue;
+    if (listed.has(pagePath)) continue;
+    add('video-row-without-spec', pagePath,
+      `no spec names this page's source and the page is not listed in ${withoutSpecsPath}`);
   }
 
   return { problems, warnings, awaiting, entries: entries.length, bytes };

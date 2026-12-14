@@ -69,24 +69,24 @@ def spec_claims():
         for suffix in (".md", ".xml", ".json"):
             if base.endswith(suffix):
                 base = base[: -len(suffix)]
+        # Coverage is the spec that renders the page's video, so a page is claimed by the
+        # spec's own declared source and by nothing else. A spec with no provenance.page,
+        # and a closing-card-only spec, claim nothing: they cannot render the clip, so a
+        # page whose only spec is one of those is a page without a spec. This is the same
+        # predicate scripts/check-video.mjs applies, and the two must agree or a page is
+        # ordered onto video/rows-without-specs.tsv by one and off it by the other with no
+        # state green on both. (main, 14 Dec 20:28)
+        if rel in CARD_ONLY or not base:
+            continue
         spec_id = (spec.get("id") or "").strip()
-        stem = os.path.basename(path)[:-5]
         book = spec_book(spec, spec_id, rel)
-        if base:
-            claims[base].append(rel)
-        if spec_id:
-            claims[spec_id].append(rel)
-            tail = spec_id.split("/")[-1]
-            if tail:
-                claims[tail].append(rel)
-        claims[stem].append(rel)
+        claims[base].append(rel)
         # A page is identified by its book and its path, never by its bare name: two
         # books having a page called getting-started is legitimate, and keying on the
-        # name alone made devops-roadmap's spec claim better-auth's page.
+        # name alone made devops-roadmap's spec claim better-auth's page. The qualified
+        # key carries the same source-only predicate as the bare one.
         if book:
-            for name in (base, spec_id.split("/")[-1] if spec_id else "", stem):
-                if name:
-                    claims["%s/%s" % (book, name)].append(rel)
+            claims["%s/%s" % (book, base)].append(rel)
     return claims
 
 
