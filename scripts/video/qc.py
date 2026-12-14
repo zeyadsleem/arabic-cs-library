@@ -720,7 +720,7 @@ def _ascii_digits(text):
 
 
 def gate_closing_narration(spec):
-    """A closing card's title must not name something its own narration never says.
+    """A closing card's title must not name a subject the clip never says.
 
     chapter 15 part 2 printed التكرار والقسمة while the narration over that
     card said المتتاليات مع التكرار: the card named a subject the
@@ -729,23 +729,33 @@ def gate_closing_narration(spec):
 
     Stopwords and numbering are dropped and the rest is compared by stem, the same
     way the byline is, so a card that shortens what the narration says passes.
+
+    Read every scene of the clip, never the closing scene alone. Reading one scene
+    produced a finding that was half true: a routing card printed المعاملات
+    والتداخل والنسخ, the closing scene named only the query parameters, and the
+    word for versions was in the previous scene, where the narration did list all
+    three. The card was right and the check was reading one paragraph of it.
+
+    A lead generator, never a verdict. The false-positive rate is high (a card is a
+    signpost and speech never matches it word for word) and the false-negative rate
+    is unknown, so a finding is a place to look and not a defect to fix.
     """
     problems = []
+    whole = " ".join((sc.get("narration") or "") for sc in spec.get("scenes") or [])
     for scene in spec.get("scenes") or []:
         if scene.get("template") != "closing":
             continue
         title = (scene.get("title") or "").strip()
         narration = scene.get("narration") or ""
-        if not title or not narration.strip():
+        if not title or not whole.strip():
             continue
-        spoken = _title_tokens(narration, arabic=True)
+        spoken = _title_tokens(whole, arabic=True)
         extra = [t for t in _title_tokens(title, arabic=True)
                  if not any(_stem_match(t, w) for w in spoken)]
         if extra:
             problems.append(
-                f"{scene.get('id', '?')}: the closing title reads {title!r} but the narration over "
-                f"that card never says {', '.join(extra)}. The card names a subject the audio does "
-                f"not.")
+                f"{scene.get('id', '?')}: the closing title reads {title!r} but no scene in the clip "
+                f"says {', '.join(extra)}. The card names a subject the audio does not.")
     return problems
 
 
