@@ -1493,12 +1493,12 @@
     },
     "/book/mathematics-for-cs/ch06-state-machines/index/": {
       "label": "الفصل السادس · الجزء الأول · آلات الحالة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch06-state-machines--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch06-state-machines--index-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch06-state-machines--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch06-state-machines--index.ar.vtt",
       "duration": "3:55",
-      "bytes": 6311563,
-      "sha256": "7ea4b3a89cecea410ec0e8063bb46ff1b2a5a7f258712d5800dc78ff36668d9c",
+      "bytes": 6445654,
+      "sha256": "b0390371a36f7e463b67818f2a60f3a9c814e6a6012fc74c3405b64d94b24623",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch06-state-machines/sec-partial-correctness-and-termination/": {
@@ -1633,12 +1633,12 @@
     },
     "/book/missing-semester/qa/index/": {
       "label": "الفيديو الثاني عشر · أسئلة وأجوبة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--qa--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/missing-semester--qa--index-v2.mp4",
       "poster": "/media/missing-semester/qa--index-poster.jpg",
       "captions": "/media/missing-semester/qa--index.ar.vtt",
-      "duration": "3:28",
-      "bytes": 5521781,
-      "sha256": "81d4b8559ea5d18778823d8320de8de7103252bf1df56bc1d0ec0ef2b39a3e50",
+      "duration": "3:29",
+      "bytes": 5540478,
+      "sha256": "08271bda02430633fad450f78b9f00b468193fc85ad86f6ba2d2962297317bb5",
       "added": "2026-12-13"
     },
     "/book/missing-semester/security/index/": {
@@ -4068,12 +4068,12 @@
     },
     "/book/mathematics-for-cs/ch08-infinite-sets/sec-logic-of-sets/": {
       "label": "الفصل الثامن · الجزء الثالث · منطق المجموعات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-logic-of-sets.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-logic-of-sets-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch08-infinite-sets--sec-logic-of-sets-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch08-infinite-sets--sec-logic-of-sets.ar.vtt",
       "duration": "3:14",
-      "bytes": 5329659,
-      "sha256": "c93296f0eb6aa86e506f15cba4518f7950db64988e0a615ca3c667c68865b3f2",
+      "bytes": 5430357,
+      "sha256": "2c9df2ab9bd1c9b29e1f78c3f0c6a5d87d93cf31e1d1d9c80951fb4f212ea928",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch09-number-theory/sec-what-has-sat-got-to-do-with-it/": {
@@ -4128,12 +4128,12 @@
     },
     "/book/mathematics-for-cs/ch12-simple-graphs/index/": {
       "label": "الفصل الثاني عشر · الجزء الأول · الرسوم البيانية البسيطة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--index-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch12-simple-graphs--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch12-simple-graphs--index.ar.vtt",
-      "duration": "2:54",
-      "bytes": 4490993,
-      "sha256": "cbe6966cef5fa9a1b0687783d261745144b7b514664def3b47f64f19a85dffc2",
+      "duration": "2:55",
+      "bytes": 4587703,
+      "sha256": "df368e01f9a28a580278498a8315af5eb0b8f2041477106940c100aed746cabd",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch12-simple-graphs/sec-coloring/": {
@@ -4158,12 +4158,12 @@
     },
     "/book/mathematics-for-cs/ch15-cardinality-rules/index/": {
       "label": "الفصل الخامس عشر · الجزء الأول · قواعد العدّ",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--index-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch15-cardinality-rules--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch15-cardinality-rules--index.ar.vtt",
-      "duration": "2:42",
-      "bytes": 4235604,
-      "sha256": "3a791e94fd3d66f6f9b6b54a93bc74a839b8f23a976304172e16ce5020f1a7b7",
+      "duration": "2:43",
+      "bytes": 4353641,
+      "sha256": "2b3d09e636ed5363cbef8433290910908d43a33f9db8f071c4e78b133bc022f5",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch15-cardinality-rules/sec-combinatorial-proofs/": {
