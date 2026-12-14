@@ -710,6 +710,88 @@ def gate_closing_title(spec, page_titles):
     return problems
 
 
+_ARABIC_INDIC = str.maketrans("٠١٢٣٤٥٦٧٨٩",
+                              "0123456789")
+_DIGITS = re.compile(r"\d+(?:[.\u066b]\d+)?")
+
+
+def _ascii_digits(text):
+    return (text or "").translate(_ARABIC_INDIC).replace("\u066b", ".")
+
+
+def gate_closing_narration(spec):
+    """A closing card's title must not name something its own narration never says.
+
+    chapter 15 part 2 printed التكرار والقسمة while the narration over that
+    card said المتتاليات مع التكرار: the card named a subject the
+    audio never mentions, which is the inconsistency a viewer hears. No page fetch
+    is needed, so this runs anywhere.
+
+    Stopwords and numbering are dropped and the rest is compared by stem, the same
+    way the byline is, so a card that shortens what the narration says passes.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        title = (scene.get("title") or "").strip()
+        narration = scene.get("narration") or ""
+        if not title or not narration.strip():
+            continue
+        spoken = _title_tokens(narration, arabic=True)
+        extra = [t for t in _title_tokens(title, arabic=True)
+                 if not any(_stem_match(t, w) for w in spoken)]
+        if extra:
+            problems.append(
+                f"{scene.get('id', '?')}: the closing title reads {title!r} but the narration over "
+                f"that card never says {', '.join(extra)}. The card names a subject the audio does "
+                f"not.")
+    return problems
+
+
+def gate_closing_number(spec, page_titles):
+    """A number printed on a closing card must be the destination page's number.
+
+    "Chapter two: Insertion sort" on a card that points at chapter 1's binary
+    search page is the shape: the number is checkable and no paraphrase problem
+    exists, so it is cheap and exact. Numbers are read from the byline and the
+    title line, in either script, with the Arabic decimal separator folded to a
+    dot. A card with no number in it is not judged here.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        key = page_key(scene.get("url"))
+        title = page_titles.get(key) if key else None
+        if not title:
+            continue
+        printed = []
+        for field in ("byline", "title", "title_en"):
+            printed += [n for n in _DIGITS.findall(_ascii_digits(scene.get(field) or ""))]
+        if not printed:
+            continue
+        page_number = _LEADING_SECTION_NUMBER.match(title.strip())
+        if not page_number:
+            continue
+        want = page_number.group(0).strip().rstrip(".")
+        try:
+            want_value = float(want)
+        except ValueError:
+            continue
+        for n in printed:
+            try:
+                same = abs(float(n) - want_value) < 1e-9
+            except ValueError:
+                same = (n == want)
+            if not same:
+                problems.append(
+                    f"{scene.get('id', '?')}: the card prints the number {n}, but the destination "
+                    f"page is numbered {want} ({title!r}).")
+                break
+    return problems
+
+
 def gate_english_line(spec, probes):
     """Every card that draws an English title line must draw it, flush right.
 

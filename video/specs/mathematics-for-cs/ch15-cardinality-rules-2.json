@@ -14,7 +14,8 @@
   1080
  ],
  "poster": {
-  "scene": 0
+  "scene": 0,
+  "at": 2.664
  },
  "scenes": [
   {
@@ -194,13 +195,13 @@
    "id": "mcs-15-2-p10",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title": "الدوال المولّدة",
-   "title_en": "Generating functions",
-   "title_px": 92,
-   "byline": "القسم ١٦",
-   "url": "/book/mathematics-for-cs/ch16-generating-functions/index/",
+   "title": "المتتاليات مع التكرار",
+   "title_en": "Sequences with Repetitions",
+   "title_px": 84,
+   "byline": "القسم ١٥٫٦",
+   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-sequences-with-repetitions/",
    "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer",
-   "narration": "صار عندك ترسانة عدّ كاملة. والفصل التالي يغلّف المتتاليات في صورة دوال: الدوال المولّدة، حيث يصير العدّ جبرًا.",
+   "narration": "صار عندك ترسانة عدّ كاملة. والسؤال التالي: ماذا لو تكرّر العنصر أو غاب الترتيب؟ المتتاليات مع التكرار.",
    "reveal_at": "auto",
    "duration": 11
   }

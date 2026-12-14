@@ -206,6 +206,9 @@ def main(argv=None):
                     help="kept for compatibility: the head render is on by default")
     ap.add_argument("--no-heads", action="store_true",
                     help="skip the running-head render (no browser needed)")
+    ap.add_argument("--narration", action="store_true",
+                    help="also fail when a closing card's title names something its own "
+                         "narration never says")
     ap.add_argument("--bylines", action="store_true",
                     help="also judge closing bylines against the destination page's own "
                          "title; off by default because the book is red on it today")
@@ -232,6 +235,9 @@ def main(argv=None):
             found += qc.gate_closing_chapter(spec, titles)
             found += qc.gate_closing_part(spec)
             found += qc.gate_closing_title(spec, titles)
+            found += qc.gate_closing_number(spec, titles)
+        if args.closings or args.narration:
+            found += qc.gate_closing_narration(spec)
         if args.bylines or args.closings:
             found += qc.gate_closing_byline(spec, titles)
         got_checked, got_unchecked = qc.closing_chapter_coverage(spec, titles)

@@ -224,6 +224,18 @@ marker. Sixteen of them printed "(CC BY)" and overstated a licence the authors
 disclaim. A book's own front matter, with the URL it was read from, is the
 reference; a survey of every book is being assembled and replaces the manifest.
 
+## A closing card's title line is a signpost, not a copy of the page title
+
+A shorter or plainer name than the page's own title is fine, and re-rendering
+those cards makes the library worse: "From types to flow control" pointing at a
+page called "For" is doing its job. What is not fine is naming a different
+subject, or contradicting the words spoken over the card. Chapter 15 part 2
+printed "Repetition and division / التكرار والقسمة" over narration that said
+المتتاليات مع التكرار, so the card named a subject the audio never mentions.
+The mechanical checks are the narration check and the printed-number check, not
+a comparison of the card's title against the page's title, which flags signposts
+as defects.
+
 ## A closing card's byline uses the destination chapter's own title
 
 A closing card sends the viewer to the next chapter, so its byline names that
