@@ -369,6 +369,11 @@ def gate_closing_distinct(spec):
 _STEM_MARKS = re.compile("[\u0617-\u061a\u064b-\u0652\u0670\u0640]")
 _PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/?$")
 _CHAPTER_IN_TITLE = re.compile(r"Chapter\s+(\d+)")
+# Not every book prints the word. mathematics-for-cs titles lead with the number
+# ("12 Simple Graphs"), and a within-chapter handoff names a section ("12.6 ..."),
+# which belongs to chapter 12.
+_LEADING_NUMBER = re.compile(r"^\s*(\d+)(?:\.\d+)?\s+\S")
+_ARABIC_CHAPTER = re.compile("\u0627\u0644\u0641\u0635\u0644\\s+(\\d+)")
 
 
 def page_key(url):
@@ -506,8 +511,14 @@ def gate_closing_chapter(spec, page_titles):
 
 
 def _page_chapter(title):
-    m = _CHAPTER_IN_TITLE.search(title or "")
-    return int(m.group(1)) if m else None
+    """The chapter number a page prints in its own title, or None."""
+    if not title:
+        return None
+    for pattern in (_CHAPTER_IN_TITLE, _LEADING_NUMBER, _ARABIC_CHAPTER):
+        m = pattern.search(title)
+        if m:
+            return int(m.group(1))
+    return None
 
 
 def closing_chapter_coverage(spec, page_titles):
