@@ -1,0 +1,154 @@
+{
+  "book": "select-star-sql",
+  "fps": 30,
+  "head_left": "Select Star SQL (SELECT النجمة)",
+  "head_right": "The Beazley Case (قضية بيزلي)",
+  "id": "select-star-sql/beazley--index",
+  "poster": {
+    "scene": 0
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "title": "The Beazley Case (التصريح الأخير لبيزلي)",
+  "version": 1,
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "sss-bz-p01",
+      "eyebrow": "من الفصل الثاني",
+      "eyebrow_en": "From chapter two",
+      "title": "قضية بيزلي",
+      "title_px": 96,
+      "title_en": "The Beazley Case",
+      "byline": "الفصل الثاني · قضية بيزلي",
+      "lede": "من قضية واحدة إلى أول استعلام: ثلاث كتل نركّها معًا، ثم نقرأ أول تصريحًا أخيرًا من قاعدة البيانات.",
+      "stats": [
+        {
+          "value": "1994",
+          "label": "سنة الجريمة"
+        },
+        {
+          "value": "3",
+          "label": "كتل في الاستعلام الأول"
+        },
+        {
+          "value": "25",
+          "label": "سنة على الإعدام"
+        }
+      ],
+      "reveal_at": 3.55,
+      "duration": 38.25,
+      "narration": "نبدأ الكتاب من قضية حقيقية. في عام ألف وتسعمائة وأربعة وتسعين، أطلق نابليون بيزلي النار على رجل أعمال في مرآب سيارته أثناء محاولته سرقة سيارة العائلة، وكان قد ناهز الثامنة عشرة بقليل. أشعلت القضية جدلًا حول عقوبة الإعدام، وأدلى بيزلي بتصريح أخير وهو في الخامسة والعشرين. ومهمتنا في هذا الفصل أن نستخرج ذلك التصريح من قاعدة البيانات بأول استعلام نكتبه."
+    },
+    {
+      "template": "section",
+      "id": "sss-bz-p02",
+      "kicker": "الكتل الثلاث",
+      "kicker_en": "The three blocks",
+      "title": "استعلام من ثلاث قطع",
+      "title_px": 84,
+      "title_en": "Three blocks that fit together",
+      "items": [
+        "SELECT: الأعمدة التي نريد إخراجها",
+        "FROM: الجدول الذي نقرأ منه",
+        "LIMIT: عدد الصفوف التي نعرضها"
+      ],
+      "code": "SELECT *\nFROM executions\nLIMIT 3",
+      "code_caption": "الاستعلام الأول: ثلاث كتل، ولكل كتلة صيغة ثابتة",
+      "reveal_at": 2.75,
+      "duration": 30.25,
+      "narration": "قد يبدو الاستعلام جملة عادية، لكنه في الحقيقة ثلاث قطع من مكعبات الليغو: كتلة SELECT، وكتلة FROM، وكتلة LIMIT. ولكل قطعة صيغة ثابتة، وعلى القطع أن تتلاءم بترتيب معيّن. هذه الصورة الذهنية سترافقك في الكتاب كله: لسنا نكتب جملة إنجليزية، بل نركّب قطعًا محدودة الشكل."
+    },
+    {
+      "template": "section",
+      "id": "sss-bz-p03",
+      "kicker": "كتلة SELECT",
+      "kicker_en": "The SELECT block",
+      "title": "النجمة تعني كل الأعمدة",
+      "title_px": 84,
+      "title_en": "The star means every column",
+      "items": [
+        "كل عمود يُفصل عن الذي يليه بفاصلة",
+        "النجمة * تعني كل الأعمدة",
+        "ما بين /* و */ تعليق لا يُنفَّذ"
+      ],
+      "code": "SELECT ex_number, first_name\nFROM executions",
+      "code_caption": "صيغة الكتلة: SELECT ثم الأعمدة مفصولة بفواصل.",
+      "reveal_at": 1.5,
+      "duration": 33.25,
+      "narration": "كتلة SELECT تحدد الأعمدة التي تريد إخراجها. صيغتها: SELECT ثم الأعمدة، يفصل كل عمود عن الذي يليه بفاصلة. والنجمة محرف خاص يعني أننا نريد كل الأعمدة في الجدول. ولاحظ أن الحل يظهر أحيانًا مسبوقًا بعلامة تعليق، وما بينها وبين ما يقابلها لا يُنفَّذ كشيفرة، وهذا مفيد لإخفاء سطر مؤقتًا ثم إعادته."
+    },
+    {
+      "template": "section",
+      "id": "sss-bz-p04",
+      "kicker": "كتلة FROM",
+      "kicker_en": "The FROM block",
+      "title": "من أي جدول نقرأ",
+      "title_px": 84,
+      "title_en": "Which table we read from",
+      "items": [
+        "FROM تحدد الجدول، وتأتي بعد SELECT",
+        "بلا جدول لا حاجة إلى FROM",
+        "القسمة الصحيحة تُسقط الكسر: 51 على 2 تعطي 25"
+      ],
+      "reveal_at": 1.5,
+      "duration": 29.25,
+      "narration": "كتلة FROM تحدد الجدول الذي نستعلم منه، وتأتي دائمًا بعد SELECT. وإن لم نكن نستخدم شيئًا من أي جدول، فلا حاجة إليها أصلًا. ولاحظ هنا أمرًا غريبًا: واحد وخمسون على اثنين تعطي خمسة وعشرين لا خمسة وعشرين فاصل خمسة، لأن SQL تجري قسمة صحيحة. وللقسمة العشرية يكفي أن يكون أحد العددين عشريًا."
+    },
+    {
+      "template": "section",
+      "id": "sss-bz-p05",
+      "kicker": "كتلة WHERE",
+      "kicker_en": "The WHERE block",
+      "title": "الصفوف التي يصدق شرطها",
+      "title_px": 84,
+      "title_en": "The rows whose clause is true",
+      "items": [
+        "WHERE جملة شرطية تُقيّم صوابًا أو خطأ",
+        "الحاسوب يمرّ على كل صف ويحتفظ بما يصدق",
+        "NOT ثم AND ثم OR: هنا ترتيب الأسبقية"
+      ],
+      "code": "SELECT *\nFROM executions\nWHERE first_name LIKE '%roy'",
+      "code_caption": "LIKE مع المحرف البديل: %roy يطابق Troy و roy و Derooy",
+      "reveal_at": 1.5,
+      "duration": 43.0,
+      "narration": "أما كتلة WHERE فتصفي الجدول: جملة شرطية يمكن للحاسوب أن يقيّمها صوابًا أو خطأ. تخيّل أنه يمرّ على كل صف، فإن صدق الشرط احتفظ بالصف. ويمكن بناء الشروط من معاملات حسابية ومن معاملات نصوص، وأقواها LIKE مع محارف بديلة: النسبة المئوية تطابق أي عدد من المحارف، والشرطة السفلية محرف واحد فقط. وترتيب الأسبقية في المعاملات المنطقية: NOT أولًا، ثم AND، ثم OR. وإن لم تحفظ الترتيب فاستخدم الأقواس."
+    },
+    {
+      "template": "closing",
+      "id": "sss-bz-p06",
+      "kicker": "خلاصة الفصل",
+      "kicker_en": "What stays with you",
+      "title": "صفًا صفًا",
+      "title_px": 84,
+      "title_en": "Row by row",
+      "items": [
+        "SELECT للأعمدة، FROM للجدول، و WHERE للشرط",
+        "الحاسوب يمرّ صفًا صفًا ويحتفظ بما يصدق شرطه",
+        "الفصل التالي: من الصف إلى مستوى النظام"
+      ],
+      "reveal_at": 1.75,
+      "duration": 32.2,
+      "narration": "خلاصة الفصل: SELECT للأعمدة، وFROM للجدول، وWHERE للشرط، بهذا الترتيب. بهذه الصيغة القوية يمرّ الحاسوب على الجدول صفًا صفًا ويختار ما يصدق شرطه، وقد بنينا بها شروطًا معقدة على النصوص والأعداد. لكننا بقينا عند الصف الواحد، وفي الفصل التالي نصعد من الصف إلى النظام كله بدوال التجميع."
+    }
+  ],
+  "provenance": {
+    "page": "content/select-star-sql/beazley--index.md",
+    "recovered_from": "static/media/select-star-sql/beazley--index.mp4 (206.20 s, 6,186 frames), its -poster.jpg and its .ar.vtt, 2026-12-14",
+    "measured": "scene boundaries 38.25 / 68.50 / 101.75 / 131.00 / 174.00 s (frame differencing at 4 fps, each confirmed by eye on frames either side); reveal_at 3.55 / 2.75 / 1.50 / 1.50 / 1.50 / 1.75 s (the A->B reveal inside each card); poster.at 0.3 s (the delivered poster matches frames from 0.3 s on at SSIM 0.9989); all narration text is the delivered caption track verbatim",
+    "inferred": "font sizes (title_px, item_px), template names, card geometry and the split of card text into kicker/items/code_caption; the head_left string is the delivered running head with the RTL parenthetical in its intended order (the delivered frame renders the closing paren on the wrong side)",
+    "normalised": "the closing card's first item reads وWHERE in the delivered frame; one space was added (و WHERE) to satisfy the spec checker's Arabic/Latin glue rule",
+    "note": "The delivered file is authoritative for appearance, the spec is authoritative for words and cards, and a rebuild from it is expected to match both and may still differ in presentation.",
+    "narration_source": "The delivered caption track of the same page",
+    "head_slots": "head_right is the page's own running head and head_left is the book name; under the theme's dir=rtl the head_left slot renders on the right, so the page head goes in head_right to match the delivered files, where the page head sits left. The book name is the delivered form Select Star SQL (SELECT النجمة), with SELECT inside the parens; the first recovery had it as (النجمة) alone. Corrected 2026-12-14.",
+    "identity": "Identity fields corrected against the page 2026-12-14. The delivered file's running head, title-card eyebrow and byline were built from a page that does not exist in this book: the head read 'Chapter 1 · SELECT and WHERE' and the eyebrow 'الفصل الأول: كل الاستعلام'. There is no SELECT-and-WHERE chapter among the six pages (Impetus, Beazley, Innocence, Hiatuses, Long Tails, Closing Remarks), so all three were replaced with the page's own name and number. The head now carries the page name only, with no chapter number, matching the three delivered sibling heads, which carry no number either. The number 2 is the book's own, not our sequence: the frontmatter's closing card byline reads الفصل الثاني · التصريح الأخير لبيزلي, hiatuses opens من الفصل الرابع, innocence من الفصل الثالث and questions من الفصل السادس والأخير - four independent statements inside the book, all consistent with the book index order and with the frontmatter page being unnumbered. The head's Arabic half is قضية بيزلي, the faithful Arabic of 'The Beazley Case' and the wording the title card carries, rather than the page's title-pair Arabic التصريح الأخير لبيزلي, which says something the Latin does not.",
+    "reveal_note": "Scene 1's reveal was re-measured 2026-12-14 and corrected from 0.00 to 3.55 s. The title card's stats column sits in .late, so a 0.00 reveal would have dropped the three numbers from a rebuild entirely, while the delivered frame shows them from about 4.0 s. Region scan of the stats column at 20 fps: unchanged to 3.50 s, first change 3.55 s, settled 4.00 s, a 0.45 s fade like the other cards. The delivered poster was taken at 0.3 s, before this reveal, so the delivered poster is the bare title card without the numbers.",
+    "poster": "poster.at dropped rather than set: the delivered poster was sampled at 0.3 s, before scene 0's reveal at 3.55 s, so it is the bare title card with its stats still hidden - the same bad reading that produced reveal_at 0.00. The build now derives the sample from the reveal, which lands at 0.30 s and shows the card settled. Main's call, 2026-12-14: the rebuild replaces the poster."
+  }
+}

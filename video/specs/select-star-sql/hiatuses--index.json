@@ -1,0 +1,216 @@
+{
+  "book": "select-star-sql",
+  "fps": 30,
+  "head_left": "Select Star SQL (SELECT النجمة)",
+  "head_right": "Hiatuses (انقطاعات التنفيذ)",
+  "id": "select-star-sql/hiatuses--index",
+  "poster": {
+    "scene": 0,
+    "at": 3.33
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "title": "Hiatuses (انقطاعات التنفيذ)",
+  "version": 1,
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "sss-hi-p01",
+      "eyebrow": "من الفصل الرابع",
+      "eyebrow_en": "From chapter four",
+      "title": "انقطاعات التنفيذ",
+      "title_px": 84,
+      "title_en": "Hiatuses",
+      "byline": "الفصل الرابع · انقطاعات التنفيذ",
+      "lede": "فترات ممتدة بلا تنفيذ في سجل تكساس. كيف نجدها بالاستعلام، ولماذا توقف التنفيذ؟",
+      "stats": [
+        {
+          "value": "JOIN",
+          "label": "أداة الفصل"
+        },
+        {
+          "value": "1993",
+          "label": "ما بعدها انقطاعان كبيران"
+        },
+        {
+          "value": "10",
+          "label": "أطول الفجوات في الكتاب"
+        }
+      ],
+      "reveal_at": 2.83,
+      "duration": 17.2,
+      "narration": "في هذا الفصل نبحث عن الفجوات. الرسم البياني يوضح حالات التنفيذ عبر الزمن، وفيه فترات ممتدة لم تحدث فيها أي عملية تنفيذ. هدفنا أن نحدد متى كانت بالضبط، ثم نبحث في أسبابها."
+    },
+    {
+      "template": "section",
+      "id": "sss-hi-p02",
+      "kicker": "الخطة",
+      "kicker_en": "The plan",
+      "title": "لكل صف تاريخ سابقه",
+      "title_px": 84,
+      "title_en": "Every row, its predecessor",
+      "items": [
+        "الرسم يوضح التنفيذ عبر الزمن",
+        "وفيه فترات ممتدة بلا أي تنفيذ",
+        "والخطة: تاريخ سابق في كل صف، ثم الفارق",
+        "ونرتّب الفوارق تنازليًا لنقرأ الأطول"
+      ],
+      "reveal_at": 7.3,
+      "duration": 17.0,
+      "narration": "الخطة أن نصل بالجدول إلى حالة يحمل فيها كل صف تاريخ التنفيذ الذي سبقه أيضًا. بعد ذلك نحسب الفارق الزمني بين التاريخين، ونرتّب الفوارق تنازليًا، فنقرأ أطول الانقطاعات أولًا."
+    },
+    {
+      "template": "section",
+      "id": "sss-hi-p03",
+      "kicker": "لماذا JOIN",
+      "kicker_en": "Why a join",
+      "title": "معلومة خارج الصف",
+      "title_px": 84,
+      "title_en": "Data outside the row",
+      "items": [
+        "الدوال التجميعية تُنتج جدولًا أصغر",
+        "وعمليات مستوى الصف تحصرنا في الصف نفسه",
+        "وتاريخ التنفيذ السابق خارج الصف",
+        "فالحل أن نجلب المعلومة بكتلة JOIN"
+      ],
+      "reveal_at": 3.47,
+      "duration": 17.77,
+      "narration": "لكن لا تكفي هنا أي تقنية تعلمناها. فالدوال التجميعية تصغّر الجدول، وعمليات مستوى الصف تحصرنا في معلومات موجودة أصلًا في الصف. وتاريخ التنفيذ السابق خارج الصف، فما الحل؟ الحل هو JOIN."
+    },
+    {
+      "template": "section",
+      "id": "sss-hi-p04",
+      "kicker": "الاستعلام القالبي",
+      "kicker_en": "The template query",
+      "title": "ربط التنفيذات بجدول سابق",
+      "title_px": 72,
+      "title_en": "Joining to a previous table",
+      "items": [
+        "جدول previous فيه رقم التنفيذ وتاريخه السابق"
+      ],
+      "code": "SELECT\n  last_ex_date AS start,\n  ex_date AS end,\n  ex_date - last_ex_date AS day_difference\nFROM executions\nJOIN previous\n  ON executions.ex_number = previous.ex_number\nORDER BY day_difference DESC\nLIMIT 10",
+      "code_caption": "الاستعلام القالبي كما في الصفحة",
+      "reveal_at": 4.03,
+      "duration": 16.63,
+      "narration": "تخيّل أن لدينا جدولًا اسمه previous فيه عمودان: رقم التنفيذ وتاريخ التنفيذ السابق. حينها نصل جدول التنفيذات به، ونطلب الفارق بين التاريخين، ونرتّب تنازليًا."
+    },
+    {
+      "template": "section",
+      "id": "sss-hi-p05",
+      "kicker": "كيف يعمل الربط",
+      "kicker_en": "How a join works",
+      "title": "جدول مدمج يُغذّي FROM",
+      "title_px": 72,
+      "title_en": "A merged table feeds FROM",
+      "items": [
+        "JOIN يبني جدولًا مدموجًا كبيرًا",
+        "ويُغذّى بعد ذلك إلى كتلة FROM كأي جدول",
+        "والصيغة: جدول، ثم JOIN، ثم شرط ON",
+        "والشرط يعمل كما يعمل شرط WHERE"
+      ],
+      "reveal_at": 2.6,
+      "duration": 18.83,
+      "narration": "كتلة JOIN هي محور القسم. من المفيد ألا نراها سطرًا قائمًا بذاته، بل عملية تبني جدولًا مدموجًا كبيرًا يُغذّى بعد ذلك إلى كتلة FROM كأي جدول آخر. ولهذا تُكتب الصيغة على شكل جدول أول، ثم JOIN، ثم شرط ON."
+    },
+    {
+      "template": "section",
+      "id": "sss-hi-p06",
+      "kicker": "أنواع الربط",
+      "kicker_en": "Types of joins",
+      "title": "ما يحدث للصفوف بلا نظير",
+      "title_px": 84,
+      "title_en": "Rows without a partner",
+      "items": [
+        "الربط الافتراضي داخلي، يُسقط غير المتطابق",
+        "ووصلة LEFT تحفظ كل صفوف الجدول الأيسر",
+        "ووصلة RIGHT تحفظ صفوف الجدول الأيمن",
+        "ووصلة OUTER تحفظ غير المتطابق في كليهما"
+      ],
+      "reveal_at": 2.57,
+      "duration": 19.07,
+      "narration": "وماذا عن الصفوف التي لا نظير لها؟ أمر JOIN الافتراضي هو ربط داخلي يُسقط الصفوف غير المتطابقة. وللحفاظ على صفوف الجدول الأيسر نستخدم وصلة اليسار، ووصلة اليمين تحفظ صفوف اليمين، ووصلة OUTER تحفظ غير المتطابق في كليهما."
+    },
+    {
+      "template": "section",
+      "id": "sss-hi-p07",
+      "kicker": "التواريخ",
+      "kicker_en": "Dates",
+      "title": "طرح تاريخ من تاريخ",
+      "title_px": 84,
+      "title_en": "Subtracting dates",
+      "items": [
+        "SQLite بلا أنواع للتاريخ: الأعمدة نصوص",
+        "وطرح تاريخين يحتاج دالة تفهم أنهما تاريخان",
+        "ودالة JULIANDAY تحوّل التاريخ إلى رقم"
+      ],
+      "reveal_at": 1.9,
+      "duration": 21.03,
+      "narration": "ثم نأتي إلى التواريخ. تخيّل أنك الحاسوب وتستقبل طرح تاريخين: هل تعيد أيامًا أم ساعات؟ والأصعب أن SQLite لا تملك أنواعًا للتاريخ، فالأعمدة نصوص عادية، وأنت مطالب بطرح نص من نص. هنا تأتي دالة JULIANDAY لتحوّل التاريخ إلى رقم."
+    },
+    {
+      "template": "section",
+      "id": "sss-hi-p08",
+      "kicker": "التصحيح",
+      "kicker_en": "The correction",
+      "title": "الربط الذاتي",
+      "title_px": 84,
+      "title_en": "A self join",
+      "items": [
+        "نطرح JULIANDAY للتاريخين فيخرج عدد الأيام"
+      ],
+      "code": "SELECT\n  last_ex_date AS start,\n  ex_date AS end,\n  JULIANDAY(ex_date) - JULIANDAY(last_ex_date)\n    AS day_difference\nFROM executions\nJOIN previous\n  ON executions.ex_number = previous.ex_number\nORDER BY day_difference DESC\nLIMIT 5",
+      "code_caption": "الاستعلام المصحح كما في الصفحة",
+      "reveal_at": 2.77,
+      "duration": 16.54,
+      "narration": "بهذا يمكننا تصحيح الاستعلام القالبي: نطرح JULIANDAY للتاريخين، فيخرج عدد الأيام بينهما. وجدول previous مشتق من جدول التنفيذات نفسه، فنحن نربط الجدول بنفسه، وهذا ما يسمى ربطًا ذاتيًا."
+    },
+    {
+      "template": "section",
+      "id": "sss-hi-p09",
+      "kicker": "خلاصة الفصل",
+      "kicker_en": "What this chapter leaves you with",
+      "title": "جدول أوسع مما لديك",
+      "title_px": 84,
+      "title_en": "A wider table",
+      "items": [
+        "JOIN يبني جدولًا موسّعًا حين ينقص الجدول شيء",
+        "والربط الذاتي يعطي الصف معلومات من صف آخر",
+        "والانقطاعان: قانون 1996، ووقف المحكمة العليا"
+      ],
+      "note": "التنظيم يصبح أهم: أسماء مستعارة، وإعادة تسمية، وشروط ربط جيدة.",
+      "reveal_at": 1.33,
+      "duration": 24.46,
+      "narration": "خلاصة الفصل: الفكرة الكبرى أن JOIN يبني جدولًا موسّعًا لأن الجدول الأصلي لم يكن يحمل ما نحتاج. وبعد عام 1993 بقي انقطاعان كبيران: قانون مكافحة الإرهاب عام 1996، ووقف نفّذه المحكمة العليا في قضية تتعلق بالحقنة القاتلة."
+    },
+    {
+      "template": "closing",
+      "id": "sss-hi-p10",
+      "kicker": "التالي",
+      "kicker_en": "Next",
+      "title": "الذيل الطويل",
+      "title_px": 84,
+      "title_en": "The Long Tail",
+      "byline": "الفصل الخامس · الذيل الطويل",
+      "url": "/book/select-star-sql/longtail/index/",
+      "note": "Select Star SQL — Kao",
+      "reveal_at": 0.0,
+      "duration": 12.78,
+      "narration": "في الفصل التالي ننتقل إلى الذيل الطويل، ونستخدم التجميع على مجموعات فرعية متعددة لنرى شكل التوزيع، لا مجموعه فقط. تابع معنا."
+    }
+  ],
+  "provenance": {
+    "page": "content/select-star-sql/hiatuses--index.md",
+    "recovered_from": "static/media/select-star-sql/hiatuses--index.mp4 (181.31 s, 5,439 frames), its -poster.jpg and its .ar.vtt, 2026-12-14",
+    "measured": "scene boundaries 17.20 / 34.20 / 51.97 / 68.60 / 87.43 / 106.50 / 127.53 / 144.07 / 168.53 s (frame differencing at 96x54; every candidate confirmed by eye on frames 1.2 s either side, which rejected the 56.17 and 130.63 peaks as in-card reveals rather than card changes); reveal_at 2.83 / 7.30 / 3.47 / 4.03 / 2.60 / 2.57 / 1.90 / 2.77 / 1.33 / 0.00 s; poster.at 3.33 s (the delivered poster matches frames from 3.33 s on at L1 0.08 on 96x54 gray); all narration text is the delivered caption track verbatim",
+    "inferred": "font sizes (title_px, item_px), template names and card geometry",
+    "note": "The delivered file is authoritative for appearance, the spec is authoritative for words and cards, and a rebuild from it is expected to match both and may still differ in presentation.",
+    "narration_source": "The delivered caption track of the same page",
+    "head_slots": "head_right is the page's own running head and head_left is the book name; under the theme's dir=rtl the head_left slot renders on the right, so the page head goes in head_right to match the delivered files, where the page head sits left. The book name is the delivered form Select Star SQL (SELECT النجمة), with SELECT inside the parens; the first recovery had it as (النجمة) alone. Corrected 2026-12-14."
+  }
+}

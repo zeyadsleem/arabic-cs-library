@@ -1,0 +1,219 @@
+{
+  "book": "select-star-sql",
+  "fps": 30,
+  "head_left": "Select Star SQL (SELECT النجمة)",
+  "head_right": "Possible Innocence (ادّعاءات البراءة)",
+  "id": "select-star-sql/innocence--index",
+  "poster": {
+    "scene": 0,
+    "at": 3.17
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "title": "Possible Innocence (ادّعاءات البراءة)",
+  "version": 1,
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "id": "sss-in-p01",
+      "eyebrow": "من الفصل الثالث",
+      "eyebrow_en": "From chapter three",
+      "title": "ادّعاءات البراءة",
+      "title_px": 84,
+      "title_en": "Possible Innocence",
+      "byline": "الفصل الثالث · ادّعاءات البراءة",
+      "lede": "كم بريئًا ربما أُعدم؟ الفصل يقدّر النسبة، ويدربك على الدوال التجميعية في الطريق.",
+      "stats": [
+        {
+          "value": "COUNT",
+          "label": "أول دالة تجميعية في الكتاب"
+        },
+        {
+          "value": "2",
+          "label": "عددان: بسط ومقام"
+        },
+        {
+          "value": "5%",
+          "label": "الاحتمال الذي يطرحه الفصل"
+        }
+      ],
+      "reveal_at": 2.67,
+      "duration": 19.3,
+      "narration": "كم شخصًا ربما أُعدم بريئًا؟ سؤال يطرحه معارضو عقوبة الإعدام، ويحاول هذا الفصل تقديره بدل الجدل حوله. وللإجابة تحتاج أداة جديدة: دالة تجميعية تأخذ صفوفًا كثيرة وتعيد رقمًا واحدًا."
+    },
+    {
+      "template": "section",
+      "id": "sss-in-p02",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "كم بريئًا أُعدم؟",
+      "title_px": 84,
+      "title_en": "How many innocents?",
+      "items": [
+        "معارضو الإعدام: الخطر أكبر من أن يُحتمل",
+        "والفصل يقدّر عدد الأبرياء الذين أُعدموا",
+        "والادّعاء حتى فراش الموت لا يشكّل براءة"
+      ],
+      "reveal_at": 1.9,
+      "duration": 17.1,
+      "narration": "معارضو الإعدام يرون أن خطر إعدام بريء عن طريق الخطأ تكلفة أكبر من أن تُحتمل. فالفصل يحاول تقدير عدد الأبرياء الذين ربما أُعدموا، بالبحث عن ادّعاءات البراءة في التصريحات الأخيرة."
+    },
+    {
+      "template": "section",
+      "id": "sss-in-p03",
+      "kicker": "لماذا الادّعاء لا يكفي",
+      "kicker_en": "Why a claim is not innocence",
+      "title": "براءة بالمعنى الضيق",
+      "title_px": 84,
+      "title_en": "Guilt in the narrow sense",
+      "items": [
+        "قد يكون بريئًا من قتل واحد ومتهمًا بآخر",
+        "أو قتل المارّة ولم يقتل الشرطي",
+        "وتكساس لا تعاقب بالإعدام إلا على جريمة موجبة له",
+        "فقد يكون بريئًا قضائيًا لا أخلاقيًا"
+      ],
+      "reveal_at": 1.9,
+      "duration": 18.63,
+      "narration": "لكن التحفّظ الرئيسي أن ادّعاء البراءة، حتى على فراش الموت، ليس براءة. فقد يكون النزيل متهمًا بقتل شخصين وهو بريء من أحدهما، أو قتل المارّة ولم يقتل الشرطي. وتكساس لا تعاقب بالإعدام إلا على جريمة موجبة له."
+    },
+    {
+      "template": "section",
+      "id": "sss-in-p04",
+      "kicker": "ما نحتاجه",
+      "kicker_en": "What we need",
+      "title": "بسط ومقام",
+      "title_px": 84,
+      "title_en": "A numerator and a denominator",
+      "items": [
+        "البسط: حالات فيها ادّعاء براءة",
+        "المقام: إجمالي حالات الإعدام",
+        "والنسبة تكشف كم يتكرر ذلك"
+      ],
+      "reveal_at": 2.47,
+      "duration": 16.3,
+      "narration": "لحساب النسبة نحتاج عددين: البسط هو عدد الحالات التي فيها ادّعاء براءة، والمقام هو إجمالي حالات الإعدام. وحتى الآن كان كل صف في الناتج نابعًا من صف إدخال واحد، وهذا لن يكفي هنا."
+    },
+    {
+      "template": "section",
+      "id": "sss-in-p05",
+      "kicker": "الدوال التجميعية",
+      "kicker_en": "Aggregate functions",
+      "title": "من صفوف إلى رقم واحد",
+      "title_px": 84,
+      "title_en": "Many rows, one number",
+      "items": [
+        "حتى الآن كل صف ناتج من صف إدخال واحد",
+        "وهنا نحتاج معلومات من عدة صفوف",
+        "فدالة تجميعية تدمج صفوفًا في رقم واحد"
+      ],
+      "reveal_at": 2.87,
+      "duration": 15.74,
+      "narration": "هنا نحتاج معلومات من عدة صفوف، فندخل إلى الدوال التجميعية. التجميع يعني دمج عناصر متعددة في كلّ واحد، والدالة التجميعية تأخذ صفوفًا متعددة وتدمجها في رقم واحد."
+    },
+    {
+      "template": "section",
+      "id": "sss-in-p06",
+      "kicker": "دالة COUNT",
+      "kicker_en": "The COUNT function",
+      "title": "عدّ الصفوف غير الفارغة",
+      "title_px": 84,
+      "title_en": "Counting non-null rows",
+      "items": [
+        "COUNT للعمود تعُدّ الصفوف غير الفارغة",
+        "وقيمة NULL ليست النص الفارغ ولا الصفر",
+        "وللفحص استخدم IS بدل علامة يساوي"
+      ],
+      "reveal_at": 1.07,
+      "duration": 17.33,
+      "narration": "أشهرها الدالة COUNT، وهي تعُدّ الصفوف غير الفارغة في العمود. وترتبط بها قيمة NULL، وهي المُدخل الفارغ، وتختلف عن النص الفارغ وعن الصفر. وللتحقق منها استخدم IS و IS NOT بدل علامة يساوي."
+    },
+    {
+      "template": "section",
+      "id": "sss-in-p07",
+      "kicker": "تنويعات على العدّ",
+      "kicker_en": "Variations on COUNT",
+      "title": "عدّ مجموعة فرعية",
+      "title_px": 74,
+      "title_en": "Counting a subset",
+      "items": [
+        "COUNT(*) تعدّ كل صف فيه عمود غير فارغ",
+        "وكتلة الشرط CASE تختار قيمة لكل صف",
+        "ولا تنسَ أمر END ولا شرط ELSE"
+      ],
+      "code": "CASE\n  WHEN <clause> THEN <result>\n  WHEN <clause> THEN <result>\n  ...\n  ELSE <result>\nEND",
+      "code_caption": "صيغة كتلة الشرط كما في الصفحة",
+      "reveal_at": 3.2,
+      "duration": 22.3,
+      "narration": "وماذا لو لم يكن أي عمود خاليًا من NULL؟ هنا يفيد COUNT(*) الذي يعُدّ كل صف فيه عمود غير فارغ. ولعدّ مجموعة فرعية كحالات مقاطعة بعينها، تُطبَّق كتلة الشرط CASE التي تعمل كعبارة if-else كبيرة، ولا تنسَ أمر END ولا شرط ELSE.",
+      "item_px": 30,
+      "item_pad": 14
+    },
+    {
+      "template": "section",
+      "id": "sss-in-p08",
+      "kicker": "الأداء",
+      "kicker_en": "Performance",
+      "title": "ثلاث طرق لسؤال واحد",
+      "title_px": 84,
+      "title_en": "Three ways, one answer",
+      "items": [
+        "نسخة WHERE تصفّي الجدول ثم تجمّع",
+        "ونسخة الشرط تمرّ على الجدول مرة واحدة",
+        "والنسخة المزدوجة تمرّ مرتين",
+        "والناتج واحد والأداء مختلف"
+      ],
+      "reveal_at": 2.57,
+      "duration": 21.4,
+      "narration": "قارن ثلاث طرق لسؤال واحد: نسخة WHERE تصفّي الجدول أولًا ثم تجمّع، ونسخة الشرط تمرّ على الجدول مرة واحدة، والنسخة المزدوجة تمرّ مرتين. الناتج واحد، لكن الأداء يختلف، وهذه أول مرة نرى فيها أثر النموذج الذهني على السرعة."
+    },
+    {
+      "template": "section",
+      "id": "sss-in-p09",
+      "kicker": "خلاصة الفصل",
+      "kicker_en": "What this chapter leaves you with",
+      "title": "خمسة في المئة",
+      "title_px": 84,
+      "title_en": "Five percent",
+      "items": [
+        "الدوال التجميعية تنقلنا من صف إلى مجموعة",
+        "وحتى التقدير الخام يضع السؤال أمامنا",
+        "والسؤال: هل نقبل أن يكون خمسة في المئة أبرياء؟"
+      ],
+      "note": "الادّعاء ليس براءة، لكنه يبقى مقلقًا حتى عتبة التنفيذ.",
+      "reveal_at": 1.57,
+      "duration": 18.63,
+      "narration": "خلاصة الفصل: الدوال التجميعية تنقلنا من العمل على صف واحد إلى العمل على مجموعة صفوف. وحتى هذا التقدير الخام يترك السؤال معلّقًا: هل نقبل أن يكون ما يصل إلى خمسة في المئة ممن نُعدمهم أبرياء فعلًا؟"
+    },
+    {
+      "template": "closing",
+      "id": "sss-in-p10",
+      "kicker": "التالي",
+      "kicker_en": "Next",
+      "title": "انقطاعات التنفيذ",
+      "title_px": 84,
+      "title_en": "Hiatuses",
+      "byline": "الفصل الرابع · انقطاعات التنفيذ",
+      "url": "/book/select-star-sql/hiatuses/index/",
+      "note": "Select Star SQL — Kao",
+      "reveal_at": 0.0,
+      "duration": 12.94,
+      "narration": "في الفصل التالي ننتقل إلى انقطاعات التنفيذ، ونطبّق التجميع على مجموعات فرعية متعددة، لنجيب عن أسئلة عن الزمن والاتجاه. تابع معنا."
+    }
+  ],
+  "provenance": {
+    "page": "content/select-star-sql/innocence--index.md",
+    "recovered_from": "static/media/select-star-sql/innocence--index.mp4 (179.67 s, 5,390 frames), its -poster.jpg and its .ar.vtt, 2026-12-14",
+    "measured": "scene boundaries 19.30 / 36.40 / 55.03 / 71.33 / 87.07 / 104.40 / 126.70 / 148.10 / 166.73 s (frame differencing at 96x54; every candidate confirmed by eye on frames 1.2 s either side, which rejected the 107.77 peak as an in-card reveal); reveal_at 2.67 / 1.90 / 1.90 / 2.47 / 2.87 / 1.07 / 3.20 / 2.57 / 1.57 / 0.00 s; poster.at 3.17 s (the delivered poster matches frames from 3.17 s on at L1 0.07 on 96x54 gray); all narration text is the delivered caption track verbatim",
+    "inferred": "font sizes (title_px, item_px), template names and card geometry",
+    "note": "The delivered file is authoritative for appearance, the spec is authoritative for words and cards, and a rebuild from it is expected to match both and may still differ in presentation.",
+    "narration_source": "The delivered caption track of the same page",
+    "head_slots": "head_right is the page's own running head and head_left is the book name; under the theme's dir=rtl the head_left slot renders on the right, so the page head goes in head_right to match the delivered files, where the page head sits left. The book name is the delivered form Select Star SQL (SELECT النجمة), with SELECT inside the parens; the first recovery had it as (النجمة) alone. Corrected 2026-12-14.",
+    "card_fit": "sss-in-p07 (B state) overflowed the frame: three items plus a six-line CASE block ran to the bottom edge with 0px clearance, caught by the render gate 2026-12-14. title_px 84 -> 74, item_px 34 -> 30, item_pad 22 -> 14. No line removed: the items and the code are the page's own."
+  }
+}
