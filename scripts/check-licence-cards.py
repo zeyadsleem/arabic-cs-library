@@ -15,7 +15,9 @@ So the question is structural, and the per-book rule lives in video/licences.tsv
   the licence URI   the manifest's licenseUrl with the scheme dropped, because the card
                     travels with the clip and a reader forwarding a video cannot follow a
                     page: creativecommons.org/licenses/by-sa/4.0, opensource.org/licenses/MIT.
-                    The check accepts the URI anywhere in the card's credit line.
+                    The check accepts the URI anywhere in the card's credit line. It is
+                    required only where the source states a licence: a book whose source
+                    states none has nothing to link, and its card says so instead.
   translation       for the six NoDerivatives books only, an explicit statement that this
                     is a translation, because ND makes the Arabic text a derivative.
 
@@ -106,14 +108,20 @@ def main():
             state['no_credit'] += 1
             problems.append([book, scene_id, 'NO-CREDIT',
                              'credit line does not carry the required credit %r' % required])
+        # A book whose source states no licence has no licence to link: main's
+        # ruling of 14 Dec is that its card says the true thing instead, and the
+        # source URL stays on the page where it already prints. So the URI is
+        # required only where a licence is stated.
+        licensed = (rule.get('source_states_no_licence') or '').strip().lower() != 'yes'
         uri = uris.get(book) or ''
-        if not uri:
-            problems.append([book, scene_id, 'NO-URI-IN-MANIFEST',
-                             'the manifest carries no licenseUrl for this book'])
-        elif uri not in note:
-            state['no_uri'] += 1
-            problems.append([book, scene_id, 'NO-URI',
-                             'credit line does not carry the licence URI %r' % uri])
+        if licensed:
+            if not uri:
+                problems.append([book, scene_id, 'NO-URI-IN-MANIFEST',
+                                 'the manifest carries no licenseUrl for this book'])
+            elif uri not in note:
+                state['no_uri'] += 1
+                problems.append([book, scene_id, 'NO-URI',
+                                 'credit line does not carry the licence URI %r' % uri])
         if book in ND and not any(word in note for word in TRANSLATION):
             state['no_translation'] += 1
             problems.append([book, scene_id, 'NO-TRANSLATION',
@@ -140,7 +148,9 @@ def main():
     clean = [b for b, s in by_book.items()
              if not (s['no_credit'] + s['no_uri'] + s['no_translation'])]
     print('books whose cards are complete: %d %s' % (len(clean), ', '.join(sorted(clean))))
-    print('cards failing: %d | see %s' % (len(problems), OUT))
+    failing_cards = {(row[0], row[1]) for row in problems}
+    print('cards failing: %d of %d (%d requirement(s) unmet) | see %s'
+          % (len(failing_cards), len(cards), len(problems), OUT))
     return 1 if (problems or holes) else 0
 
 
