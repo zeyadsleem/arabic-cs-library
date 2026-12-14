@@ -47,6 +47,8 @@ KNOWN_EXCEPTIONS = {
         "well as frozen, so a closing card for it may be work spent on a file that leaves",
 }
 
+bad_provenance = []
+
 MARKER = re.compile(r"\((CC[^)]{0,60}|MIT|BSD[^)]{0,30}|CC0[^)]{0,30}|Apache[^)]{0,20})\)")
 URI = re.compile(r"(creativecommons\.org/licenses/|opensource\.org/licenses/)")
 
@@ -77,8 +79,18 @@ def claims(spec, path):
         return keys
     if prov and os.path.exists(os.path.join(REPO, prov)):
         stem = os.path.basename(prov).rsplit(".", 1)[0]
-        if stem != "index":
-            keys.add(stem)
+        if stem == "index":
+            # Same hard problem check_rows_have_specs reports: a bare "index"
+            # basename would claim every --index page in the book at once, so it
+            # claims nothing and is a defect in the spec, not a silent pass here.
+            bad_provenance.append((os.path.relpath(path, REPO), prov))
+            return keys
+        keys.add(stem)
+        # Book-qualified as well as bare: a bare stem once let devops-roadmap's
+        # spec claim better-auth's page, so the guard lives in both checks.
+        book = (spec.get("book") or "").strip()
+        if book:
+            keys.add("%s/%s" % (book, stem))
     return keys
 
 
@@ -88,7 +100,7 @@ def specs_by_key():
         with open(path, encoding="utf-8") as fh:
             spec = json.load(fh)
         for key in claims(spec, path):
-            out[(spec.get("book"), key)].append((path, spec))
+            out[key].append((path, spec))
     return out
 
 
@@ -125,9 +137,15 @@ def main():
             keys.append(chapter)
         found = []
         for key in keys:
-            found = index.get((book, key), [])
+            found = list(index.get("%s/%s" % (book, key), []))
             if found:
                 break
+        if not found:
+            # A spec with no book field can only claim by its bare stem.
+            for key in keys:
+                found = [c for c in index.get(key, []) if not (c[1].get("book") or "").strip()]
+                if found:
+                    break
         if not found:
             unverifiable.append(site)
             continue
@@ -183,6 +201,10 @@ def main():
         print("%d rows have no spec claiming them (unverifiable, see video/rows-without-specs.tsv):" % len(unverifiable))
         for site in unverifiable:
             print("  UNVERIFIABLE %s" % site)
+    if bad_provenance:
+        print("%d specs name a bare index file and claim nothing:" % len(bad_provenance))
+        for rel, prov in bad_provenance:
+            print("  SPEC-ERROR %s - provenance.page is %s" % (rel, prov))
     if exceptions:
         print("%d known exceptions, not failures:" % len(exceptions))
         for site, why in exceptions:
