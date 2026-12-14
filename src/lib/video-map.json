@@ -4315,6 +4315,24 @@
       "bytes": 2449414,
       "sha256": "b7b54346522bb0cfe0e6729536bbd618b5742ce23ea8d663af5e4820ebe4909c",
       "added": "2026-12-14"
+    },
+    "/book/hono/concepts/middleware/": {
+      "label": "الوسيط",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--middleware.mp4",
+      "captions": "/media/hono/concepts--middleware.ar.vtt",
+      "duration": "0:39",
+      "bytes": 999725,
+      "sha256": "648a6b74e0676bc9e56e352623af51f585a891e36092c316c2e0992535ea297f",
+      "added": "2026-12-15"
+    },
+    "/book/hono/guides/helpers/": {
+      "label": "المساعدات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--helpers.mp4",
+      "captions": "/media/hono/guides--helpers.ar.vtt",
+      "duration": "0:36",
+      "bytes": 887396,
+      "sha256": "8b17a9e6104d766fb40040b262c1b4ef307569999ea30dcd706804d9c5dd51bf",
+      "added": "2026-12-15"
     }
   }
 }
