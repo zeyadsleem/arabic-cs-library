@@ -885,3 +885,26 @@ files the card was correct.
 This blind spot and the title-band one above live in the same detector and were both found
 on 2026-12-14. They are recorded as two sections because they fail in opposite directions,
 and a reader who knows only one of them will misdiagnose the other.
+
+## A closing card that points at its own page sends the reader nowhere (2026-12-14)
+
+`/book/algorithms-unplugged/ch01_binary_search/index/` closes on a card that says Next,
+الفصل الثاني: الترتيب بالإدراج (Chapter two: Insertion sort), and whose url is
+`/book/algorithms-unplugged/ch01_binary_search/index/`, the page the reader is already on.
+Its byline now names the clip's own label, الفيديو الأول · البحث الثنائي, so the card reads
+as a signpost to the next chapter and lands back on the one just watched.
+
+It is blocked rather than backlogged, and the reason is worth keeping. Chapter two does have
+a page, `content/algorithms-unplugged/ch02_insertion_sort--index.md`, headed Chapter 2:
+Insertion Sort (الفصل 2: الترتيب بالإدراج), but it carries no video row, and a closing
+byline names its destination by that destination row's own label. With no row there is no
+label to copy and no page for the card to point at. The unblocking condition is a row for
+chapter two, not a card edit.
+
+The general shape is the part to carry forward. A card that names the next chapter and points
+at its own page is worse than a card with a vague label: a vague label leaves the reader
+where they were, while a self-pointing one moves them and returns them, and they conclude the
+site is broken rather than the card. So check a closing card's url against the page hosting
+the clip before reading its wording. A match is a defect, never a deliberate loop.
+
+Found by the pipeline owner during the closing-label sweep, 2026-12-14.
