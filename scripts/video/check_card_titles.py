@@ -32,17 +32,36 @@ import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 ARABIC = re.compile(r"[\u0600-\u06FF]")
-PARENS = re.compile(r"^(.*?)\s*\((.*)\)\s*$")
-
-
 def split_title(title):
-    """(latin, arabic) from a page title written "<Latin> (<Arabic>)"."""
-    m = PARENS.match((title or "").strip())
-    if not m:
-        return (title or "").strip(), ""
-    head, inside = m.group(1).strip(), m.group(2).strip()
+    """(latin, arabic) from a page title written "<Latin> (<Arabic>)".
+
+    The Arabic half is the LAST parenthetical, not the first. A Latin title may carry
+    its own brackets — "Chapter 24 Dialogue: Virtual Memory (Summary) (الفصل 24: ...)",
+    "The Search Tree (B-Tree) Makes the Index Fast (شجرة البحث ...)" — and taking the
+    first "(" reads the Latin bracket as the Arabic half. 81 of the library's titles
+    carry more than one parenthetical, and none of them is malformed: the pages print
+    them correctly. An earlier version of this report split on the first bracket and
+    reported vm-dialogue's page title as broken. It was not; the report was.
+    """
+    text = (title or "").strip()
+    if not text.endswith(")"):
+        return text, ""
+    depth = 0
+    start = None
+    for i in range(len(text) - 1, -1, -1):
+        ch = text[i]
+        if ch == ")":
+            depth += 1
+        elif ch == "(":
+            depth -= 1
+            if depth == 0:
+                start = i
+                break
+    if start is None:
+        return text, ""
+    head, inside = text[:start].strip(), text[start + 1:-1].strip()
     if not ARABIC.search(inside):
-        return (title or "").strip(), ""
+        return text, ""
     return head, inside
 
 
@@ -109,8 +128,27 @@ def main():
         for sid, card, url, why in missing:
             print("  %s %s -> %s (%s)" % (sid, card, url, why))
         print()
-    print("check_card_titles: %d closing cards with a destination: %d agree, %d differ, %d unreadable."
-          % (cards, len(agree), len(differ), len(missing)))
+    # How many page titles carry more than one parenthetical. None of them is malformed —
+    # the pages print them as written — but a reader of such a title has to decide which
+    # bracket is the Arabic half, and that decision is where the report itself went wrong
+    # once. The count is here so the size of that surface is known rather than guessed.
+    multi = []
+    for path in sorted(glob.glob(os.path.join(args.sections, "*.json"))):
+        try:
+            title = json.load(open(path, encoding="utf-8")).get("title") or ""
+        except (OSError, ValueError):
+            continue
+        if title.count("(") > 1:
+            multi.append((os.path.basename(path)[:-5], title))
+    print("page titles carrying more than one parenthetical: %d" % len(multi))
+    for name, title in multi[:10]:
+        print("  %-56s %s" % (name, title))
+    if len(multi) > 10:
+        print("  ... and %d more" % (len(multi) - 10))
+    print()
+    print("check_card_titles: %d closing cards with a destination: %d agree, %d differ, %d unreadable;"
+          " %d title(s) with more than one parenthetical."
+          % (cards, len(agree), len(differ), len(missing), len(multi)))
     return 0
 
 
