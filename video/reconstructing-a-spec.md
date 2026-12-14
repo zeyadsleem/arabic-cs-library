@@ -235,3 +235,26 @@ Four cases on 14 December 2026 were settled this way: mit-6100l lecture-01, 22 a
 described the served file; in the fourth the served file was a per-chapter build
 made that day and the older spec described a two-day-old single-page clip that no
 longer serves.
+
+## Report the match per card, not per clip
+
+"The spec reproduces the file" is not one property. On the eight ostep rows the
+closing card compared at mean 1.03 while the ten cards before it read 5.9 to 7.6 on
+the same files, because the closing template is the current one and the body cards
+came from an older deck. A single number for the clip would have hidden that.
+
+So the comparison is per card, and the count that matters is how many cards are over
+the threshold, not the average: "10 of 10 match" and "1 of 11 matches, mean 3.2" are
+different claims about the same spec.
+
+Two deck-generation shapes found this way, both from the same era:
+
+- The English line on a section or takeaway card sits at the LEFT margin of the text
+  column, at roughly 0.4 x the title size, where the current theme draws it
+  right-aligned. One line of `extra_css` per such card fixes it:
+  `.title-en{text-align:left!important}`. On mit-6100l lecture-10 that took ten cards
+  from 2.1 to 2.7 down to 1.05 to 2.07.
+- An older theme also renders Arabic narrower at the same nominal size, on a warmer
+  ground, with a small progress bar at the bottom left. On ostep that keeps a body
+  card above the threshold at any type scale, so the card cannot be made to match and
+  the divergence is recorded rather than chased.

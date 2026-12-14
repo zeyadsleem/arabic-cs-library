@@ -60,7 +60,8 @@
       "id": "mit-6100l-l10-p02",
       "reveal_at": 2.9,
       "narration": "القائمة تتغيّر في مكانها: L[1] يساوي خمسة يستبدل العنصر الثاني. والصف لا يقبل ذلك، فتعديله يعني بناء صف جديد. هذا الفرق بين نوع قابل للتغيير ونوع ثابت.",
-      "duration": 16.7
+      "duration": 16.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -81,7 +82,8 @@
       "id": "mit-6100l-l10-p03",
       "reveal_at": 4.0,
       "narration": "وإلحاق عنصر يعيد None لا القائمة. فإن كتبت L يساوي L.append فأنت تمحو القائمة الأصلية وتضع None مكانها. الاسم وحده يتغيّر، والقائمة كانت قد تغيّرت قبل ذلك.",
-      "duration": 17.4
+      "duration": 17.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -98,7 +100,8 @@
       "id": "mit-6100l-l10-p04",
       "reveal_at": 3.0,
       "narration": "وفرّق بين sort وsorted: sort تعدّل القائمة وتعيد None، وsorted تبني قائمة جديدة وتترك الأصلية كما هي. ونفس الشيء في reverse. فالاختيار بينهما قرار عن أثر جانبي، لا عن ترتيب.",
-      "duration": 17.1
+      "duration": 17.1,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -119,7 +122,8 @@
       "id": "mit-6100l-l10-p05",
       "reveal_at": 4.8,
       "narration": "وللتعديل داخل حلقة نحتاج الفهرس لا العنصر. range من len من L يعطينا المواضع، فنكتب L من i يساوي مربع L من i. المرور على العناصر يعطي قيمًا منسوخة، لا مواضع.",
-      "duration": 18.4
+      "duration": 18.4,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -139,7 +143,8 @@
       "id": "mit-6100l-l10-p06",
       "reveal_at": 3.0,
       "narration": "وهذا المثال الصعب يبيّن الفخ: حلقة على قائمة نلحق فيها عناصر لا تنتهي، لأن الطول يُقاس في كل دورة. ولو ربطنا الاسم بقائمة جديدة داخل الحلقة لتضاعف الطول كل مرة.",
-      "duration": 16.6
+      "duration": 16.6,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "section",
@@ -159,7 +164,8 @@
       "id": "mit-6100l-l10-p07",
       "reveal_at": 2.5,
       "narration": "والقائمة داخل قائمة ليست نسخة: العنصر الداخلي كائن يُشار إليه. وتعديله من الخارج يظهر في الداخل، لأن الاسمين يشيران إلى الكائن نفسه.",
-      "duration": 14.8
+      "duration": 14.8,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -178,7 +184,8 @@
       "id": "mit-6100l-l10-p08",
       "reveal_at": "auto",
       "narration": "الخلاصة: العملية التي تُعدّل في المكان تعيد None، والعملية التي تبني جديدًا تعيد القائمة، والاسم ليس الكائن.",
-      "duration": 12.1
+      "duration": 12.1,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "takeaway",
@@ -197,7 +204,8 @@
       "id": "mit-6100l-l10-p09",
       "reveal_at": 2.4,
       "narration": "ثلاث قواعد تبقى: append وsort وreverse تُعدّل وتعيد None، وsorted والجمع ينشئان قائمة جديدة، والاسم يشير إلى الكائن وقد يشير إليه اسمان.",
-      "duration": 16.7
+      "duration": 16.7,
+      "extra_css": ".title-en{text-align:left!important}"
     },
     {
       "template": "closing",
