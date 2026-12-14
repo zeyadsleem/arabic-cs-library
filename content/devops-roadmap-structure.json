@@ -69,9 +69,9 @@
         { "slug": "index", "title": "Career Growth and Advanced Topics (النمو المهني والمواضيع المتقدّمة)", "order": 0 },
         { "slug": "devops", "title": "DevOps - متقدّم", "order": 1 },
         { "slug": "devsecops", "title": "DevSecOps - متقدّم", "order": 2 },
-        { "slug": "platform", "title": "Platform Engineering - Advanced (هندسة المنصّات - متقدّم)", "order": 3 },
+        { "slug": "cloud", "title": "Cloud Engineering - Advanced (هندسة السحابة - متقدّم)", "order": 3 },
         { "slug": "sre", "title": "Site Reliability Engineering (SRE) - Advanced (هندسة موثوقية الموقع (SRE) - متقدّم)", "order": 4 },
-        { "slug": "cloud", "title": "Cloud Engineering - Advanced (هندسة السحابة - متقدّم)", "order": 5 },
+        { "slug": "platform", "title": "Platform Engineering - Advanced (هندسة المنصّات - متقدّم)", "order": 5 },
         { "slug": "dataops", "title": "DataOps - متقدّم", "order": 6 },
         { "slug": "mlops", "title": "MLOps - متقدّم", "order": 7 },
         { "slug": "aiops", "title": "AIOps - متقدّم", "order": 8 }
