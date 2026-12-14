@@ -178,7 +178,7 @@
       "title": "عدّاد بدل الشرط",
       "title_en": "A counter instead",
       "title_px": 96,
-      "byline": "الفصل الحادي والثلاثون · السيمافورات",
+      "byline": "الفصل الحادي والثلاثون · الإشارات",
       "url": "/book/ostep/threads-sema/index/",
       "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
       "narration": "بهذا صار الانتظار على شرط ممكنًا بلا دوران ولا سباق. لكن المتغيّرة الشرطية تحتاج قفلًا وحلقة في كل مرة، والسيمافور يختصر ذلك كله في عدّاد واحد.",

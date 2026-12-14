@@ -200,3 +200,16 @@ title steals width from the Latin side and wraps both. Measure a candidate with
 the usual fix, and dropping the repeated chapter number from the Arabic
 parenthetical buys about 18 characters when the Latin side already says
 `Chapter NN`.
+
+## A closing card's byline uses the destination chapter's own title
+
+A closing card sends the viewer to the next chapter, so its byline names that
+chapter. Use the destination chapter's own Arabic title from its page
+(`content/<book>/<chapter>--<slug>.md` frontmatter, the Arabic half of the
+title string), not a synonym and not a transliteration. A shortening of the
+same name is fine: `متغيّرات الشرط` against `المتغيّرات الشرطية` is the same
+name shorter. `السيمافورات` against `الإشارات` is a different word, and the
+viewer meets the wrong one first because it sits on the card that sends them
+there. Check the chapter number in the byline against the destination page's
+own title too, since the numbers drift: `dialogue-persistence` is Chapter 35,
+and Chapter 34 is the concurrency summary dialogue.

@@ -1,0 +1,190 @@
+{
+  "id": "ostep/threads-events--index",
+  "book": "ostep",
+  "title": "Event-based Concurrency (التزامن القائم على الأحداث)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 33 · Event-based Concurrency (التزامن القائم على الأحداث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.4
+  },
+  "provenance": {
+    "page": "content/ostep/threads-events--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-33-p01",
+      "template": "title",
+      "eyebrow": "الفصل الثالث والثلاثون",
+      "eyebrow_en": "Chapter 33",
+      "title": "حلقة الأحداث",
+      "title_en": "The event loop",
+      "title_px": 96,
+      "byline": "خادم بلا خيوط",
+      "lede": "بدل أن تنشئ خيطًا لكل طلب وتترك الجدولة لنظام التشغيل، تنتظر حلقة واحدة حدثًا، ثم تعالجه إلى نهايته. هنا لا أقفال ولا سباقات، لكن ثمن ذلك يُدفع في مكان آخر.",
+      "stats": [
+        {
+          "value": "حدث",
+          "label": "ما تنتظره الحلقة"
+        },
+        {
+          "value": "select",
+          "label": "من يخبرك بالجاهز"
+        },
+        {
+          "value": "بلا أقفال",
+          "label": "لأن خيطًا واحدًا يعمل"
+        }
+      ],
+      "narration": "بدل أن ينشئ الخادم خيطًا لكل طلب ويترك الجدولة لنظام التشغيل، تنتظر حلقة واحدة حدثًا ثم تعالجه إلى نهايته. فلا أقفال ولا سباقات، لأن خيطًا واحدًا فقط يعمل في كل لحظة.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-33-p02",
+      "template": "section",
+      "kicker": "القسم 33.1 · الفكرة",
+      "kicker_en": "Section 33.1 · The idea",
+      "title": "انتظر ثم عالج",
+      "title_en": "Wait, then handle",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الحلقة تجلب الأحداث",
+        "وتعالج كل واحد حتى نهايته",
+        "والحدث الواحد هو النشاط الوحيد",
+        "فتحديد التالي هو الجدولة"
+      ],
+      "narration": "حلقة الأحداث تجلب ما حدث ثم تعالج كل حدث واحدًا في المرة. وأثناء معالجة الحدث يكون هو النشاط الوحيد في النظام، فتحديد الحدث التالي يصبح هو الجدولة نفسها.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-33-p03",
+      "template": "section",
+      "kicker": "القسم 33.2 و33.3",
+      "kicker_en": "Sections 33.2 and 33.3",
+      "title": "من أخبرك بالجاهز",
+      "title_en": "Who says ready",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "select تفحص مجموعة واصفات",
+        "وتعود بما صار جاهزًا",
+        "والحلقة تنام حتى يصل حدث",
+        "فلا دوران ولا انتظار"
+      ],
+      "narration": "الدالة select تفحص مجموعة من الواصفات وتعود بما صار جاهزًا للقراءة أو الكتابة. فتنام الحلقة حتى يصل حدث فعلًا، بلا دوران ولا انتظار يستهلك المعالج.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-33-p04",
+      "template": "section",
+      "kicker": "القسم 33.4 · لماذا أبسط",
+      "kicker_en": "Section 33.4 · Why simpler",
+      "title": "لا حاجة إلى قفل",
+      "title_en": "No locks needed",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "خيط واحد لا يقاطَع",
+        "فلا سباق ولا جمود",
+        "ولا حاجة إلى قفل أصلًا",
+        "وهذا أكبر مكسب"
+      ],
+      "narration": "لأن خيطًا واحدًا يعمل ولا يُقاطَع في منتصف الحدث، لا ينشأ سباق ولا جمود ولا حاجة إلى قفل أصلًا. وهذا أكبر مكسب للمقاربة القائمة على الأحداث.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-33-p05",
+      "template": "section",
+      "kicker": "القسم 33.5 و33.6",
+      "kicker_en": "Sections 33.5 and 33.6",
+      "title": "النداء الحاجز",
+      "title_en": "The blocking call",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "نداء حاجز يوقف الحلقة كلها",
+        "فيتجمّد كل العمل",
+        "والحل إدخال وإخراج لامتزامن",
+        "أو خيوط للعمل الحاجز وحده"
+      ],
+      "narration": "المشكلة أن نداء نظام حاجزًا واحدًا يوقف الحلقة كلها، فيتجمّد كل العمل خلفه. والحل إدخال وإخراج لامتزامن، أو حصر العمل الحاجز في خيوط منفصلة.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-33-p06",
+      "template": "section",
+      "kicker": "القسم 33.7 و33.8",
+      "kicker_en": "Sections 33.7 and 33.8",
+      "title": "الحالة وما يبقى صعبًا",
+      "title_en": "State and what stays hard",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الحالة تُحفظ يدويًا بين الأحداث",
+        "ومعالج واحد فقط يعمل",
+        "وصفحة غير موجودة توقف كل شيء",
+        "والأحداث لا تتوسّع وحدها"
+      ],
+      "narration": "إدارة الحالة تصير يدوية، فكل ما تحتاجه بين حدثين عليك حفظه بنفسك. ويبقى أن معالجًا واحدًا يعمل، وأن خطأ صفحة واحدة يوقف الحلقة كلها، وأن التوسّع على عدة معالجات لا يجيء مجانًا.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-33-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "حلقة واحدة تعالج حدثًا كاملًا",
+        "فلا أقفال ولا سباق",
+        "وثمنها نداء حاجز واحد"
+      ],
+      "note": "التالي: الانتقال إلى الحفظ، وأول محادثة عن الأقراص.",
+      "narration": "ثلاث قواعد تبقى: حلقة واحدة تعالج حدثًا كاملًا، فلا أقفال ولا سباق، وثمن ذلك أن نداءً حاجزًا واحدًا يوقف كل شيء. فاختر المقاربة بحسب ما تحتاجه.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "id": "ostep-33-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حوار ختامي",
+      "title_en": "A closing dialogue",
+      "title_px": 96,
+      "byline": "الفصل الرابع والثلاثون · حوار ختامي حول التزامن",
+      "url": "/book/ostep/threads-dialogue/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
+      "narration": "بهذا انتهى التزامن على الخيوط والأحداث معًا. وقبل أن ننتقل إلى الحفظ، نلتقي حوارًا ختاميًا يجمع ما قيل عن التزامن في هذا الجزء.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}
