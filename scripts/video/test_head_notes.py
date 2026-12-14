@@ -90,5 +90,30 @@ class HeadNotes(unittest.TestCase):
         self.assertEqual(qc.head_notes({"scenes": scenes}), [])
 
 
+class HeadChapterInvention(unittest.TestCase):
+    """Only a book the table says numbers nothing can have an invented chapter."""
+
+    def test_not_numbered_book_with_a_chapter_head_is_flagged(self):
+        notes = qc.head_chapter_notes({"book": "500-lines", "head_right": "Chapter 1 · Blockcode (الفصل الأول)"},
+                                      "not-numbered")
+        self.assertEqual(len(notes), 1)
+        self.assertIn("invented", notes[0])
+
+    def test_numbered_book_is_quiet(self):
+        self.assertEqual(qc.head_chapter_notes({"book": "mathematics-for-cs",
+                                                "head_right": "Chapter 13 · Planar graphs"},
+                                               "numbered"), [])
+
+    def test_unknown_book_is_quiet(self):
+        self.assertEqual(qc.head_chapter_notes({"book": "somewhere", "head_right": "Chapter 4 · X"}, "unknown"), [])
+
+    def test_a_book_with_no_row_is_quiet(self):
+        self.assertEqual(qc.head_chapter_notes({"book": "somewhere", "head_right": "Chapter 4 · X"}, ""), [])
+
+    def test_partly_numbered_is_quiet(self):
+        self.assertEqual(qc.head_chapter_notes({"book": "somewhere", "head_right": "Chapter 4 · X"},
+                                               "partly-numbered"), [])
+
+
 if __name__ == "__main__":
     unittest.main()

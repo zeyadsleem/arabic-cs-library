@@ -1,0 +1,74 @@
+# Does each book number its chapters? One row per book, confirmed by that book's
+# own builder from that book's own contents. The check is the backstop, never the
+# authority: a wrong row here passes clean, so the row is only as good as its source.
+#
+# state is one of: numbered, not-numbered, partly-numbered, unknown.
+#   unknown is the default for any book nobody has confirmed, and it produces no
+#   finding at all, so the lint cannot go red on a book we have not asked about.
+#   Only not-numbered produces a finding: a head that prints Chapter N for a book
+#   that numbers nothing is an invented ordinal.
+# proposed is the survey reading, never a verdict. evidence says what it rests on.
+#
+# Three ways to get this wrong, all tried and all failed, so nobody tries again:
+#   1. Contents keys are names, not numbers. database-foundations keys are sql-intro,
+#      model-logisch; its chapters are still numbered and its heads say Chapter 24.
+#   2. Page titles cannot tell the two cases apart. database-foundations numbers its
+#      chapters and its page titles carry no number; 500-lines numbers nothing and
+#      its page titles also carry none.
+#   3. A digit inside a title numbers nothing. 500 Lines or Less has a chapter
+#      called "A 3D Modeller" and that 3 is not a chapter number.
+#
+book_slug	book_title	state	source	confirmed_by	proposed	evidence
+500-lines	500-lines	not-numbered	content/500-lines-structure.json: 23 chapters, all named, none numbered; the book itself numbers nothing	main, 14 Dec 04:21: "the head carried a Chapter 1 for a book that numbers nothing"	not-numbered	no numbering found in keys, titles, pages or heads
+ahastack	ahastack	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (2)
+algorithms-unplugged	algorithms-unplugged	unknown			numbered	45 chapter key(s) numbered, e.g. part1
+aosabook	aosabook	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+backend-first-principles	backend-first-principles	unknown			numbered	page titles carry numbers
+better-auth	better-auth	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+crafting-interpreters	crafting-interpreters	unknown			unknown	1 spec head(s) print a chapter number (3)
+crypto-101	crypto-101	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+cryptopals	cryptopals	unknown			numbered	page titles carry numbers
+database-foundations	database-foundations	unknown			unknown	13 spec head(s) print a chapter number (24,19,18,17,4)
+db-design	db-design	unknown			numbered	14 chapter key(s) numbered, e.g. chapter-1; 1 spec head(s) print a chapter number (1)
+db-performance-at-scale	db-performance-at-scale	unknown			numbered	11 chapter key(s) numbered, e.g. ch01; 1 spec head(s) print a chapter number (1)
+devops-roadmap	devops-roadmap	unknown			numbered	page titles carry numbers
+discrete-math	discrete-math	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (0)
+dive-into-systems	dive-into-systems	unknown			numbered	contents title numbered: '0. Introduction'; page titles carry numbers
+effective-go	effective-go	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+frontend-architecture	frontend-architecture	unknown			numbered	page titles carry numbers
+game-programming-patterns	game-programming-patterns	unknown			unknown	1 spec head(s) print a chapter number (3)
+go-faq	go-faq	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+go-production	go-production	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+go-style	go-style	unknown			numbered	page titles carry numbers
+go-tasker	go-tasker	unknown			numbered	4 chapter key(s) numbered, e.g. part1; page titles carry numbers
+hello-algo	hello-algo	unknown			numbered	page titles carry numbers
+hono	hono	unknown			numbered	page titles carry numbers
+how-to-write-go-code	how-to-write-go-code	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+hpbn	hpbn	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (1)
+introtcs	introtcs	unknown			numbered	26 chapter key(s) numbered, e.g. lec_00_0_preface; page titles carry numbers
+kinney	kinney	unknown			numbered	page titles carry numbers
+learn-ocaml	learn-ocaml	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+mathematics-for-cs	mathematics-for-cs	unknown			numbered	22 chapter key(s) numbered, e.g. ch01-what-is-a-proof; page titles carry numbers; 145 spec head(s) print a chapter number (1,1,1,1,1)
+mckinsey-ar	mckinsey-ar	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+missing-semester	missing-semester	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+mit-6100l	mit-6100l	unknown			numbered	26 chapter key(s) numbered, e.g. lecture-01; page titles carry numbers
+mooc	mooc	unknown			numbered	14 chapter key(s) numbered, e.g. part-1; page titles carry numbers
+nand2tetris-1	nand2tetris-1	unknown			numbered	page titles carry numbers
+nand2tetris-2	nand2tetris-2	unknown			numbered	page titles carry numbers
+network-security	network-security	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (2)
+networks-systems-approach	networks-systems-approach	unknown			numbered	9 chapter key(s) numbered, e.g. ch01; 1 spec head(s) print a chapter number (1)
+ocaml-cs3110	ocaml-cs3110	unknown			unknown	1 spec head(s) print a chapter number (1)
+ocaml-manual	ocaml-manual	unknown			numbered	37 chapter key(s) numbered, e.g. ch01; page titles carry numbers; 1 spec head(s) print a chapter number (1)
+open-data-structures	open-data-structures	unknown			numbered	14 chapter key(s) numbered, e.g. 1_Introduction; contents title numbered: '1. Introduction'; page titles carry numbers
+open-workbook-cryptology	open-workbook-cryptology	unknown			numbered	3 chapter key(s) numbered, e.g. ch01
+ostep	ostep	unknown			numbered	page titles carry numbers; 21 spec head(s) print a chapter number (5,4,25,27,32)
+patterns-dev	patterns-dev	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+pgexercises	pgexercises	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+postgres-internals	postgres-internals	unknown			unknown	1 spec head(s) print a chapter number (1)
+select-star-sql	select-star-sql	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+sicp	sicp	unknown			numbered	page titles carry numbers
+sql-mystery	sql-mystery	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+tanstack-form	tanstack-form	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+tanstack-router	tanstack-router	unknown			not-numbered	no numbering found in keys, titles, pages or heads
+use-the-index-luke	use-the-index-luke	unknown			numbered	page titles carry numbers
+xv6	xv6	unknown			unknown	1 spec head(s) print a chapter number (1)

@@ -1226,6 +1226,36 @@ def note_isolates_direction(scene):
     return bool(re.search(r'dir\s*=\s*"(?:auto|rtl|ltr)"', note_element(scene)))
 
 
+def head_chapter_notes(spec, numbering_state):
+    """A head must not print a chapter number for a book that numbers nothing.
+
+    500 Lines or Less named its chapters and numbered nothing, and a head drew
+    "Chapter 1" for it: an ordinal the book never gives, which no reader can check
+    against anything, and which passed every gate there was because it was invented
+    rather than wrong.
+
+    The state comes from video/chapter-numbering.tsv, one row per book, confirmed by
+    that book's own builder from that book's own contents. Only not-numbered
+    produces a finding. unknown is the default for a book nobody has confirmed and
+    produces nothing at all, so the lint cannot go red on a book we have not asked
+    about; numbered and partly-numbered produce nothing either. The table is the
+    authority and this check is the backstop, so a wrong row passes clean.
+    """
+    if (numbering_state or "").strip().lower() != "not-numbered":
+        return []
+    book = spec.get("book")
+    notes = []
+    for key in ("head_left", "head_right"):
+        text = (spec.get(key) or "").strip()
+        if not text:
+            continue
+        m = re.search(r"\bChapter\s+\d+|الفصل\s+[\u0660-\u0669\d]+", text)
+        if m:
+            notes.append(f"{key} prints {m.group(0)!r} but {book} numbers nothing "
+                         f"(video/chapter-numbering.tsv), so that chapter number is invented")
+    return notes
+
+
 def head_notes(spec):
     """Lines that open with a figure or an ordinal, reported and never enforced.
 

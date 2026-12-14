@@ -45,6 +45,7 @@ MANIFEST = os.path.join("src", "lib", "generated", "manifest.json")
 SECTIONS = os.path.join("src", "lib", "generated", "sections")
 COVERAGE_FLOOR = os.path.join("video", "closing-coverage.json")
 LICENCES = os.path.join("video", "licences.tsv")
+NUMBERING = os.path.join("video", "chapter-numbering.tsv")
 PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/$")
 PART_URL = re.compile(r"^/book/([^/]+)/([^/]+)/$")
 BOOK_URL = re.compile(r"^/book/([^/]+)/$")
@@ -96,6 +97,22 @@ class PageTitles(dict):
         title = data.get("title") or ""
         self[key] = title
         return title
+
+
+def _load_numbering(path):
+    """book_slug -> state, from the per-book table. Comment lines are not rows."""
+    import csv as _csv
+    out = {}
+    try:
+        with open(path, encoding="utf-8") as fh:
+            rows = [line for line in fh if not line.startswith("#")]
+    except OSError:
+        return out
+    for row in _csv.DictReader(rows, delimiter="\t"):
+        book = (row.get("book_slug") or "").strip()
+        if book:
+            out[book] = (row.get("state") or "").strip()
+    return out
 
 
 def _coverage_floor(root="."):
@@ -235,6 +252,7 @@ def main(argv=None):
             }
     except (OSError, ValueError, KeyError):
         licences = {}
+    numbering = _load_numbering(NUMBERING)
     drift_checked = drift_unchecked = 0
     loaded = []
     for path in args.specs:
@@ -290,6 +308,8 @@ def main(argv=None):
     lead_notes = []
     for path, spec, _found in loaded:
         for note in qc.head_notes(spec):
+            lead_notes.append(f"{os.path.basename(path)}: {note}")
+        for note in qc.head_chapter_notes(spec, numbering.get(spec.get("book") or "")):
             lead_notes.append(f"{os.path.basename(path)}: {note}")
 
     floor, floor_specs = _coverage_floor()
