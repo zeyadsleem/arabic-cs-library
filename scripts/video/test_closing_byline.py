@@ -1,0 +1,117 @@
+"""A closing card must name the chapter it hands forward to, and hand forward to that chapter.
+
+Two defects the ostep cards carried, both invisible to every other gate:
+
+- The byline named the destination chapter with words that page does not use.
+  استخدام الأقفال reads fine on the card and points at a page titled
+  بنى بيانات متزامنة قائمة على الأقفال.
+- The card pointed at a chapter other than the one its running head names: the
+  events card printed chapter 33 and pointed at chapter 35.
+
+A shortening is allowed, so the byline is compared by stem and in order. The
+pairs below are the argument for that: شرط against شرطي and بالاقفال against اقفال
+are one stem at two lengths, while استخدام الأقفال shares no stem with the title.
+
+Run from the repo root: python3 -m unittest scripts.video.test_closing_lines
+"""
+
+import unittest
+
+from scripts.video import qc
+
+CV_TITLE = "Chapter 30 Condition Variables (الفصل 30: المتغيّرات الشرطية)"
+LOCKS_USAGE_TITLE = ("Chapter 29 Lock-based Concurrent Data Structures "
+                     "(الفصل 29: بنى بيانات متزامنة قائمة على الأقفال)")
+
+
+def closing_card(byline, url, head="Chapter 30 · Condition Variables"):
+    return {"head_right": head,
+            "scenes": [{"id": "close", "template": "closing",
+                        "title": "المتغيّرات الشرطية", "title_en": "Condition Variables",
+                        "byline": byline, "url": url}]}
+
+
+class ClosingBylines(unittest.TestCase):
+    def byline_problems(self, byline, url, title, head="Chapter 30 · Condition Variables"):
+        return qc.gate_closing_byline(closing_card(byline, url, head), {qc.page_key(url): title})
+
+    def test_a_shortened_byline_passes(self):
+        found = self.byline_problems("الفصل الحادي والثلاثون · متغيّرات الشرط",
+                                     "/book/ostep/threads-cv/index/", CV_TITLE)
+        self.assertEqual(found, [])
+
+    def test_a_byline_carrying_a_preposition_passes(self):
+        found = self.byline_problems("الفصل التاسع والعشرون · بنى بيانات متزامنة بالأقفال",
+                                     "/book/ostep/threads-locks-usage/index/", LOCKS_USAGE_TITLE)
+        self.assertEqual(found, [])
+
+    def test_a_byline_naming_something_else_fails(self):
+        found = self.byline_problems("الفصل التاسع والعشرون · استخدام الأقفال",
+                                     "/book/ostep/threads-locks-usage/index/", LOCKS_USAGE_TITLE)
+        self.assertEqual(len(found), 1)
+        self.assertIn("close", found[0])
+        self.assertIn("استخدام الأقفال", found[0])
+
+    def test_the_same_name_in_both_passes(self):
+        found = self.byline_problems("الفصل الحادي والثلاثون · الإشارات",
+                                     "/book/ostep/threads-sema/index/",
+                                     "Chapter 31 Semaphores (الفصل 31: الإشارات)")
+        self.assertEqual(found, [])
+
+    def test_a_title_that_carries_the_name_inside_latin_text_passes(self):
+        found = self.byline_problems("الفصل الثامن والعشرون · الأقفال",
+                                     "/book/ostep/threads-locks/index/",
+                                     "Chapter 28 Locks (الفصل 28: الأقفال)")
+        self.assertEqual(found, [])
+
+    def test_a_descriptive_byline_is_not_a_chapter_byline(self):
+        # Cards in other books put a sentence in the field. They are not claiming
+        # to carry the destination's name, so this gate leaves them alone.
+        found = self.byline_problems("القسم التالي: الحالة في الخادم",
+                                     "/book/backend-first-principles/auth/index/",
+                                     "Cookies, stateful and stateless auth (ملفات الارتباط)")
+        self.assertEqual(found, [])
+
+
+class ClosingChapterNumbers(unittest.TestCase):
+    def drift(self, head, url, title):
+        spec = closing_card("الفصل الخامس والثلاثون · حوار حول الاستمرارية", url, head)
+        return qc.gate_closing_chapter(spec, {qc.page_key(url): title})
+
+    def test_a_card_pointing_past_the_next_chapter_fails(self):
+        found = self.drift("Chapter 33 · Event-based Concurrency",
+                           "/book/ostep/dialogue-persistence/index/",
+                           "Chapter 35 A Dialogue on Persistence (الفصل 35: حوار حول الاستمرارية)")
+        self.assertEqual(len(found), 1)
+        self.assertIn("chapter 33", found[0])
+        self.assertIn("chapter 35", found[0])
+
+    def test_a_card_pointing_at_the_next_chapter_passes(self):
+        found = self.drift("Chapter 22 · Beyond Physical Memory: Policies",
+                           "/book/ostep/vm-complete/index/",
+                           "Chapter 23 Complete Virtual Memory Systems (الفصل 23: أنظمة ذاكرة)")
+        self.assertEqual(found, [])
+
+    def test_a_multi_video_chapter_closes_onto_its_own_next_part(self):
+        found = self.drift("Chapter 10 · part 1 of 3",
+                           "/book/mathematics-for-cs/ch10-directed-graphs/sec-partial-orders/",
+                           "Chapter 10 Partial orders (الفصل 10: الترتيبات)")
+        self.assertEqual(found, [])
+
+    def test_a_destination_with_no_number_is_unchecked_not_clean(self):
+        url = "/book/500-lines/ci/index/"
+        spec = closing_card("الفيديو الثاني · نظام تكامل مستمر", url, "Chapter 1 · Block code")
+        titles = {qc.page_key(url): "What is a Continuous Integration System? (نظام تكامل مستمر)"}
+        self.assertEqual(qc.gate_closing_chapter(spec, titles), [])
+        self.assertEqual(qc.closing_chapter_coverage(spec, titles), (0, 1))
+
+    def test_a_card_with_no_chapter_number_in_its_head_is_unchecked(self):
+        url = "/book/ostep/threads-cv/index/"
+        spec = closing_card("الفصل الثلاثون · المتغيّرات الشرطية", url, "Condition Variables")
+        titles = {qc.page_key(url): CV_TITLE}
+        self.assertEqual(qc.gate_closing_chapter(spec, titles), [])
+        self.assertEqual(qc.closing_chapter_coverage(spec, titles), (0, 1))
+
+
+if __name__ == "__main__":
+    unittest.main()

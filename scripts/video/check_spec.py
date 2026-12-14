@@ -42,6 +42,7 @@ import theme     # noqa: E402
 
 
 MANIFEST = os.path.join("src", "lib", "generated", "manifest.json")
+SECTIONS = os.path.join("src", "lib", "generated", "sections")
 PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/$")
 PART_URL = re.compile(r"^/book/([^/]+)/([^/]+)/$")
 BOOK_URL = re.compile(r"^/book/([^/]+)/$")
@@ -62,6 +63,37 @@ def load_sections(root="."):
              for s in manifest.get("sections") or []}
     books = {b.get("id") for b in manifest.get("books") or []}
     return pages, books
+
+
+class PageTitles(dict):
+    """A page's own title string, read from its generated section file on demand.
+
+    The section file's title is the page's h1, and it carries the chapter number
+    the page prints. The manifest's chapter titles come from the course's
+    structure file, which holds short forms, so the two are never interchangeable
+    and a check that reads the manifest is checking something else.
+    """
+
+    def __init__(self, root="."):
+        super().__init__()
+        self.root = root
+        self.absent = set()
+
+    def get(self, key, default=None):
+        if key in self:
+            return self[key]
+        if not key or key in self.absent:
+            return default
+        book, chapter, slug = key
+        path = os.path.join(self.root, SECTIONS, "%s__%s--%s.json" % (book, chapter, slug))
+        try:
+            data = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            self.absent.add(key)
+            return default
+        title = data.get("title") or ""
+        self[key] = title
+        return title
 
 
 def _suggest(url, pages):
@@ -157,10 +189,19 @@ def main(argv=None):
                     help="kept for compatibility: the head render is on by default")
     ap.add_argument("--no-heads", action="store_true",
                     help="skip the running-head render (no browser needed)")
+    ap.add_argument("--bylines", action="store_true",
+                    help="also judge closing bylines against the destination page's own "
+                         "title; off by default because the book is red on it today")
+    ap.add_argument("--closings", action="store_true",
+                    help="also fail on a closing card that hands forward to a chapter "
+                         "its own number does not name; off by default because one "
+                         "card in the book is red on it today")
     args = ap.parse_args(argv)
 
     problems, checked = {}, 0
     index = load_sections()
+    titles = PageTitles()
+    drift_checked = drift_unchecked = 0
     loaded = []
     for path in args.specs:
         try:
@@ -170,6 +211,13 @@ def main(argv=None):
             continue
         found = (list(qc.gate_text(spec)) + qc.gate_closing_bilingual(spec)
                  + qc.gate_closing_distinct(spec) + check_links(spec, index))
+        if args.closings:
+            found += qc.gate_closing_chapter(spec, titles)
+        if args.bylines or args.closings:
+            found += qc.gate_closing_byline(spec, titles)
+        got_checked, got_unchecked = qc.closing_chapter_coverage(spec, titles)
+        drift_checked += got_checked
+        drift_unchecked += got_unchecked
         checked += 1
         loaded.append((path, spec, found))
 
@@ -200,6 +248,9 @@ def main(argv=None):
         for line in found:
             print(f"  - {line}")
     print(f"{checked} spec(s) checked, {len(problems)} with problems")
+    print(f"closing cards: {drift_checked} checked against the destination page's "
+          f"chapter number, {drift_unchecked} unchecked (no Latin chapter number on "
+          f"the card, or no number in the destination page's title)")
     return 1 if problems else 0
 
 

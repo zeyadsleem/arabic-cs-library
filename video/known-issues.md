@@ -213,3 +213,15 @@ viewer meets the wrong one first because it sits on the card that sends them
 there. Check the chapter number in the byline against the destination page's
 own title too, since the numbers drift: `dialogue-persistence` is Chapter 35,
 and Chapter 34 is the concurrency summary dialogue.
+
+## A page's title comes from its section file, never from the structure file
+
+`src/lib/generated/manifest.json` carries each chapter's `titleAr` from the
+course's structure file (`content/<book>-structure.json`), and that file holds
+short forms. `threads-locks-usage` reads `بنى بيانات مقفلة` there, while the
+page itself is titled `الفصل 29: بنى بيانات متزامنة قائمة على الأقفال`. A check
+that compares a card against the manifest is comparing it against a short form
+and will call a correct card wrong, or a wrong one correct. The page's own
+title is the `title` field of `src/lib/generated/sections/<book>__<chapter>--<slug>.json`,
+which is the frontmatter title of the content file and carries the printed
+chapter number. The two are never compared.

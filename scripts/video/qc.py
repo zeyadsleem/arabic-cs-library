@@ -364,6 +364,170 @@ def gate_closing_distinct(spec):
     return problems
 
 
+# ------------------------------------------------------------- closing bylines
+
+_STEM_MARKS = re.compile("[\u0617-\u061a\u064b-\u0652\u0670\u0640]")
+_PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/?$")
+_CHAPTER_IN_TITLE = re.compile(r"Chapter\s+(\d+)")
+
+
+def page_key(url):
+    """The (book, chapter, slug) a card's url names, or None."""
+    m = _PAGE_URL.match((url or "").strip())
+    return tuple(m.groups()) if m else None
+
+
+def _stem(token):
+    """The stem two forms of one word share: shortened, or carrying a preposition.
+
+    Diacritics go, a leading ال goes, a trailing ة or ه goes, and the alif and ya
+    forms are folded together. What is left is a stem, not a word: شرط and شرطية
+    share one, and so do الأقفال and بالأقفال. That is deliberate. A byline is a
+    shortening of a page title, so the two are compared by stem, never by
+    equality, and nothing here should be read as a stricter test than it is.
+    """
+    t = _STEM_MARKS.sub("", token or "")
+    for alif in ("\u0623", "\u0625", "\u0622"):
+        t = t.replace(alif, "\u0627")
+    t = t.replace("\u0649", "\u064a")
+    if t.startswith("\u0627\u0644") and len(t) > 3:
+        t = t[2:]
+    if t[-1:] in ("\u0629", "\u0647"):
+        t = t[:-1]
+    return t
+
+
+def _stem_tokens(text):
+    out = []
+    for word in re.split(r"[\s()\[\]\u060c,:;.!?\u00ab\u00bb\"]+", text or ""):
+        word = word.strip("\u00b7-\u2013")
+        if not word:
+            continue
+        stem = _stem(word)
+        if stem:
+            out.append(stem)
+    return out
+
+
+def _stem_match(a, b):
+    """Two stems match when one is a prefix or a suffix of the other."""
+    return (a == b or a.startswith(b) or b.startswith(a)
+            or a.endswith(b) or b.endswith(a))
+
+
+def _stems_in_order(needles, haystack):
+    i = 0
+    for hay in haystack:
+        if i < len(needles) and _stem_match(needles[i], hay):
+            i += 1
+    return i == len(needles)
+
+
+def gate_closing_byline(spec, page_titles):
+    """A closing card's Arabic byline must name the page it points at, in its own words.
+
+    The byline carries the destination chapter's name, and the destination page
+    carries that name in its own title. A synonym, a transliteration or a name
+    belonging to a different chapter reads fine on the card and sends the viewer
+    to a chapter called something else. Two of the twenty ostep cards did exactly
+    that, and a third was borderline.
+
+    A shortening of the same name is allowed, which is why the comparison is by
+    stem and in order rather than by equality: متغيّرات الشرط is a fair short form
+    of المتغيّرات الشرطية, and استخدام الأقفال is not a form of it at all.
+
+    Only a byline that presents itself as a chapter byline is judged: a leading
+    chapter or video phrase, then a middle dot, then the name. Cards that put a
+    sentence in the field ("القسم التالي: ...") are left alone, because they are
+    not claiming to carry the destination's name.
+    """
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        byline = (scene.get("byline") or "").strip()
+        if "\u00b7" not in byline:
+            continue
+        lead = byline.split("\u00b7")[0].strip()
+        if not (lead.startswith("\u0627\u0644\u0641\u0635\u0644")
+                or lead.startswith("\u0627\u0644\u0641\u064a\u062f\u064a\u0648")):
+            continue
+        key = page_key(scene.get("url"))
+        title = page_titles.get(key) if key else None
+        if not byline or not title:
+            continue
+        arabic = byline.split("\u00b7")[-1]
+        needles = _stem_tokens(arabic)
+        if not needles:
+            continue
+        if not _stems_in_order(needles, _stem_tokens(title)):
+            problems.append(
+                f"{scene.get('id', '?')}: the closing byline {byline.strip()!r} is not a "
+                f"shortening of the destination page's own title {title!r}. The byline "
+                f"names the chapter the card hands forward to, in that page's words.")
+    return problems
+
+
+def gate_closing_chapter(spec, page_titles):
+    """A closing card must hand forward to the chapter its own number says it does.
+
+    The card prints the video's chapter number in its running head, and the
+    destination page prints its own number in its title. In a sequential book the
+    destination is that number or the next one, because a chapter built from more
+    than one video closes onto its own next part. Anything else is a card sending
+    viewers to a chapter the card does not name, which no wording check can see:
+    the events card called its destination chapter 34's name while pointing at
+    chapter 35.
+
+    A destination whose title carries no number is not checked here. It is counted
+    as unchecked and reported as such, because an unexamined card is not a clean
+    card.
+    """
+    m = _CHAPTER_IN_TITLE.search(spec.get("head_right") or "")
+    if not m:
+        return []
+    own = int(m.group(1))
+    problems = []
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing":
+            continue
+        key = page_key(scene.get("url"))
+        title = page_titles.get(key) if key else None
+        dest = _page_chapter(title)
+        if dest is None:
+            continue
+        if dest not in (own, own + 1):
+            problems.append(
+                f"{scene.get('id', '?')}: the running head says chapter {own}, but the "
+                f"card points at a page titled {title!r}, which is chapter {dest}. "
+                f"A closing card hands forward to its own chapter's next part or to "
+                f"the next chapter, nothing further.")
+    return problems
+
+
+def _page_chapter(title):
+    m = _CHAPTER_IN_TITLE.search(title or "")
+    return int(m.group(1)) if m else None
+
+
+def closing_chapter_coverage(spec, page_titles):
+    """(checked, unchecked) for the chapter-number check, so a thin run shows."""
+    if not _CHAPTER_IN_TITLE.search(spec.get("head_right") or ""):
+        return 0, sum(1 for s in spec.get("scenes") or []
+                      if s.get("template") == "closing" and s.get("url"))
+    checked = unchecked = 0
+    for scene in spec.get("scenes") or []:
+        if scene.get("template") != "closing" or not scene.get("url"):
+            continue
+        key = page_key(scene.get("url"))
+        title = page_titles.get(key) if key else None
+        if _page_chapter(title) is None:
+            unchecked += 1
+        else:
+            checked += 1
+    return checked, unchecked
+
+
 def gate_english_line(spec, probes):
     """Every card that draws an English title line must draw it, flush right.
 
