@@ -2701,6 +2701,15 @@
       "bytes": 2726722,
       "sha256": "c7a1fc6193f320e75e0f2aef8e28ad6c708e5d5401a515f56f5035f3586b013b",
       "added": "2026-12-14"
+    },
+    "/book/ostep/security-authentication/index/": {
+      "label": "الفيديو الرابع والخمسون · المصادقة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--security-authentication--index.mp4",
+      "poster": "/media/ostep/security-authentication--index-poster.jpg",
+      "duration": "2:50",
+      "bytes": 4244817,
+      "sha256": "b617461669c046e92a2cfbbbf91785ba96d47222503788ebbf1b374228fb2181",
+      "added": "2026-12-14"
     }
   }
 }
