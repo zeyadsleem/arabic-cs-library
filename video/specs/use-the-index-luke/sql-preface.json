@@ -1,25 +1,25 @@
 {
- "id": "use-the-index-luke/sql-preface",
- "book": "use-the-index-luke",
- "title": "sql-preface",
- "provenance": {
-  "page": "content-src/use-the-index-luke/sql-preface.md",
-  "reconstructed": "closing-card only",
-  "read_from": "use-the-index-luke--sql-preface.mp4 at 126.0 s, the clip's last frame",
-  "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
- },
- "scenes": [
-  {
-   "template": "closing",
-   "id": "utl-sql-preface-card",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تشريح فهرس SQL",
-   "title_en": "",
-   "byline": "الفصل الأول · تشريح الفهرس",
-   "url": "/book/use-the-index-luke/sql-anatomy/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "narration": ""
-  }
- ]
+  "id": "use-the-index-luke/sql-preface",
+  "book": "use-the-index-luke",
+  "title": "sql-preface",
+  "provenance": {
+    "page": "content-src/use-the-index-luke/sql-preface.md",
+    "reconstructed": "closing-card only",
+    "read_from": "use-the-index-luke--sql-preface.mp4 at 126.0 s, the clip's last frame",
+    "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+  },
+  "scenes": [
+    {
+      "template": "closing",
+      "id": "utl-sql-preface-card",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تشريح فهرس SQL",
+      "title_en": "",
+      "byline": "الفصل الأول · تشريح الفهرس",
+      "url": "/book/use-the-index-luke/sql-anatomy/index/",
+      "note": "Use The Index, Luke — Markus Winand",
+      "narration": ""
+    }
+  ]
 }
