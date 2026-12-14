@@ -12,9 +12,12 @@
 # Three ways to get this wrong, all tried and all failed, so nobody tries again:
 #   1. Contents keys are names, not numbers. database-foundations keys are sql-intro,
 #      model-logisch; its chapters are still numbered and its heads say Chapter 24.
-#   2. Page titles cannot tell the two cases apart. database-foundations numbers its
-#      chapters and its page titles carry no number; 500-lines numbers nothing and
-#      its page titles also carry none.
+#   2. Page titles cannot tell the two cases apart, and hello-algo against 500-lines is
+#      the pair that proves it: hello-algo page titles are "Classification of Data
+#      Structures" with no number anywhere, and its nav numbers every chapter; 500-lines
+#      page titles carry no number either, and the book numbers nothing. Same page
+#      evidence, opposite answer. database-foundations is the third shape: numbered
+#      chapters, no number in a page title.
 #   3. A digit inside a title numbers nothing. 500 Lines or Less has a chapter
 #      called "A 3D Modeller" and that 3 is not a chapter number.
 #
@@ -41,7 +44,7 @@ go-faq	go-faq	unknown			not-numbered	no numbering found in keys, titles, pages o
 go-production	go-production	unknown			not-numbered	no numbering found in keys, titles, pages or heads
 go-style	go-style	unknown			numbered	page titles carry numbers
 go-tasker	go-tasker	unknown			numbered	4 chapter key(s) numbered, e.g. part1; page titles carry numbers
-hello-algo	hello-algo	unknown			numbered	page titles carry numbers
+hello-algo	hello-algo	numbered	sources/hello-algo/mkdocs.yml nav: "Chapter 0. Preface", "Chapter 1. Encounter with Algorithms", sections 0.1, 1.1 ... The opening page "Before Starting" is left unnumbered by design.	main, 14 Dec 04:23, from fetching two of that book's own pages	numbered	THE HELLO-ALGO CASE: its page titles carry no numbers at all (fetched: "Classification of Data Structures (تصنيف بنى البيانات)" and "Algorithm Efficiency Evaluation (تقييم كفاءة الخوارزمية)"), while its nav numbers every chapter. A survey that reads page titles calls this book unnumbered, which is how a builder filled the gap with its own count.
 hono	hono	unknown			numbered	page titles carry numbers
 how-to-write-go-code	how-to-write-go-code	unknown			not-numbered	no numbering found in keys, titles, pages or heads
 hpbn	hpbn	unknown			numbered	page titles carry numbers; 1 spec head(s) print a chapter number (1)
