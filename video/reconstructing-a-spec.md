@@ -65,6 +65,25 @@ So for a licence line the two jobs are split:
 A rebuild reads `note`. Nothing reads `observed_card_text`, and nothing should
 copy it into a card.
 
+### A line the card does not carry
+
+The mit-6100l clips were built before the closing template drew an English
+title line above the Arabic title, so their closing cards print the Arabic
+alone. The frame wins here too: the spec leaves `title_en` off the closing
+card, because a spec that prints a line the delivered card does not carry
+describes a video nobody has watched, and the next rebuild from that spec
+would ship a different last card. That is a card defect, not a spec defect,
+and it belongs on the closing-card rebuild list rather than in the spec. It is
+recorded once here because it is a class: every mit-6100l clip of that era
+carries it, and thirteen provenance entries saying the same thing would be
+noise.
+
+`check_spec`'s closing-bilingual gate reports this as a spec problem. Same
+gate, two dispositions: a spec that disagrees with the delivered card is a
+spec defect and is fixed in the spec; a delivered card that lacks what the
+template now draws is a card defect and is fixed by a rebuild. Read which one
+the report describes before editing either.
+
 ## 4. Narration
 
 If the clip carries delivered captions, each scene's narration is the cues whose
