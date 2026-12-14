@@ -2492,7 +2492,8 @@
       "duration": "2:31",
       "bytes": 3789208,
       "sha256": "ed9328049ad1e1f617ddb6ceafc0f9a34202857c68660c0a645da1c4e2c1d8a0",
-      "added": "2026-12-14"
+      "added": "2026-12-14",
+      "captions": "/media/ostep/threads-sema--index.ar.vtt"
     },
     "/book/ostep/vm-api/index/": {
       "label": "الفيديو الرابع عشر · استراحة: واجهة برمجة الذاكرة",
