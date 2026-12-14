@@ -1,5 +1,5 @@
 ---
-title: "Chapter 57 Distributed Systems (الفصل 57: الأنظمة الموزّعة)"
+title: "Chapter 57 Distributed System Security (الفصل 57: أمن الأنظمة الموزّعة)"
 lang: ar
 source: https://pages.cs.wisc.edu/~remzi/OSTEP/
 ---
