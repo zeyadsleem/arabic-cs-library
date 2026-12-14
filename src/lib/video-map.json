@@ -1101,12 +1101,12 @@
     },
     "/book/hono/middleware-builtin/index/": {
       "label": "الفيديو الثالث · البرمجية الوسيطة: Basic Auth",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--index-v3.mp4",
       "poster": "/media/hono/middleware-builtin--index-poster.jpg",
       "captions": "/media/hono/middleware-builtin--index.ar.vtt",
       "duration": "2:38",
-      "bytes": 4162519,
-      "sha256": "d0bc3406ddce9968a67387fb39f74fafecd4f55433c5aed9902e33ef0206d815",
+      "bytes": 4229019,
+      "sha256": "10ce7a7f5d8100007530333be6aa99163382dd2da4f6fce9e8aa6f7d21a7dffd",
       "added": "2026-12-12"
     },
     "/book/hono/middleware-third-party/index/": {
