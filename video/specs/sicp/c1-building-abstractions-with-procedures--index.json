@@ -221,7 +221,7 @@
     }
   ],
   "provenance": {
-    "page": "content-src/sicp/c1-building-abstractions-with-procedures/index.md",
+    "page": "content/sicp/c1-building-abstractions-with-procedures--index.md",
     "page_commit": "19e30c6b0d095ee632da33f69ecfbefd3f19cd96",
     "narration_source": "Achird reading of the narration text in this spec; the parent supplied the words and checked the scene mapping by transcription",
     "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (sicp--c1-building-abstractions-with-procedures--index.mp4, 305.310 s): scene boundaries read off the file's own cuts, so the durations sum to its length"

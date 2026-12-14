@@ -18,6 +18,7 @@
     "at": 4.86
   },
   "provenance": {
+    "page": "content/ostep/cpu-sched-mlfq--index.md",
     "narration_source": "The delivered captions' own cues (static/media/ostep/cpu-sched-mlfq--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
     "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--cpu-sched-mlfq--index.mp4, 5357897 bytes, 196.632 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
     "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. Two register: p03 at 3.2 s, where the card stands with its title and English line only and then all four items arrive together, and the takeaway at 2.3 s when its note line arrives.",

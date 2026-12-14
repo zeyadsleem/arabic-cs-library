@@ -18,6 +18,7 @@
     "at": 4.59
   },
   "provenance": {
+    "page": "content/ostep/cpu-sched--index.md",
     "narration_source": "The delivered captions' own cues (static/media/ostep/cpu-sched--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
     "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (ostep--cpu-sched--index.mp4, 5534236 bytes, 201.31 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length.",
     "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. One registers on this clip: the takeaway card at 2.0 s, where all four lines and the note line arrive together rather than line by line. I checked the frames either side (170.4 and 171.5): the card stands with only its title and English line, then the list appears complete. Every section card is fully set from its first frame, so the rest stay auto.",
