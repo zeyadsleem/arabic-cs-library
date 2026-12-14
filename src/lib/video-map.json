@@ -2522,6 +2522,26 @@
       "bytes": 3178488,
       "sha256": "8fb52f8050ddf143d31a718fa97a6b7d6c9d4b93dae943957c86cbf4f6c7201f",
       "added": "2026-12-14"
+    },
+    "/book/ostep/file-disks/index/": {
+      "label": "الفيديو السابع والثلاثون · محرّكات الأقراص الصلبة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-disks--index.mp4",
+      "poster": "/media/ostep/file-disks--index-poster.jpg",
+      "captions": "/media/ostep/file-disks--index.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3543554,
+      "sha256": "845cf2be3b190ef8d13872cf673a957ec828b131dce577945d97684ebb07eb71",
+      "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-where-clause-null/index/": {
+      "label": "NULL في قاعدة بيانات Oracle",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-null.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-null-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-null.ar.vtt",
+      "duration": "1:59",
+      "bytes": 2998520,
+      "sha256": "d255f69d59ff9bb9923132ef7e90ddbf0cd88c6502971d643818f9229c5a5704",
+      "added": "2026-12-14"
     }
   }
 }
