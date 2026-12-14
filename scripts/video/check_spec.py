@@ -466,11 +466,13 @@ def check_links(spec, index):
     """Every card url must name a page the site actually builds.
 
     A closing card's url is written by hand or assembled from the manifest's
-    chapter and slug. When those two are equal ("index"/"index"), joining them
-    and dropping the repeat yields /book/sql-mystery/index/, one segment short of
-    the real /book/sql-mystery/index/index/. That path is a 404 on the live site,
-    and nothing else in the pipeline looks at a url: the card renders, the gates
-    pass, and the video ships with a dead link at the end.
+    chapter and slug. A repeated segment is not itself a fault: sql-mystery's only
+    chapter is named index, so /book/sql-mystery/index/index/ is that book's real
+    URL, it returns 200 live, and /book/sql-mystery/index/ is the 404. main, 14 Dec:
+    a destination is wrong when it does not resolve, not when it looks odd. So the
+    question asked here is the build's own page set, and nothing else in the
+    pipeline looks at a url: without this check the card renders, the gates pass,
+    and the video ships with a dead link at the end.
 
     Off-site links are left alone: they belong to someone else's server.
     """

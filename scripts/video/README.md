@@ -217,13 +217,20 @@ the offending text, so a defect costs a spec edit instead of a re-render.
 It also checks a closing card's `url` against `src/lib/generated/manifest.json`:
 the url has to name a book, or a book/chapter/slug triple, that the site builds.
 That check exists because the manifest's sections carry `chapter` and `slug` and
-no path, so a worker assembling one gets a 404 whenever the two are equal:
-chapter `index` plus slug `index` collapses to `/book/sql-mystery/index/`, one
-segment short of the real `/book/sql-mystery/index/index/`. Two of the 2860
-sections have that shape (sql-mystery and go-style), and nothing else in the
-pipeline looks at a url, so the card renders, every gate passes, and the dead
-link ships at the end of the video. Off-site links are left alone, and a spec
-checked outside a full clone skips the rule rather than failing.
+no path, so a worker assembling one can drop a segment. A repeated segment is not
+itself a fault: sql-mystery's only chapter is literally named `index`, so
+`/book/sql-mystery/index/index/` is that book's real URL, it returns 200 live, and
+`/book/sql-mystery/index/` is the 404 (main, 14 Dec). The question is therefore
+whether the path resolves in the build, never whether it looks odd. Two of the
+2860 sections have that shape (sql-mystery and go-style), and nothing else in the
+pipeline looks at a url, so the card renders, every gate passes, and a dead link
+ships at the end of the video. Off-site links are left alone, and a spec checked
+outside a full clone skips the rule rather than failing.
+
+`node scripts/check-video.mjs` asks the same question of every closing card's
+destination and prints the ones that do not resolve, as a list and never as a
+failure: 399 destinations carry an on-site url at this tip and none of them fails
+to resolve.
 
 The render gate also reads the spec's own text, before any pixels, because three
 shapes got past every visual check and were caught by eye on real specs: a tree

@@ -161,6 +161,49 @@ export function checkVideo({ mapPath = 'src/lib/video-map.json', manifestPath = 
     }
   }
 
+  // Every closing card's destination, resolved against the build instead of
+  // pattern-matched. main, 14 Dec: a destination is wrong when it does not
+  // resolve, not when it looks odd. /book/sql-mystery/index/index/ is that
+  // book's real URL because its only chapter is literally named index, and a
+  // rule about repeated segments called a correct card wrong. So this asks the
+  // build's own page set, prints the destinations that do not resolve, and
+  // judges nothing else: a path the build does not carry is a line for a person
+  // to read, not a rule invented here.
+  const builtPages = new Set();
+  const builtBooks = new Set();
+  let resolved = false;
+  try {
+    const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
+    for (const section of manifest.sections || []) {
+      builtPages.add(`${section.book}/${section.chapter}/${section.slug}`);
+    }
+    for (const book of manifest.books || []) builtBooks.add(book.id);
+    resolved = builtPages.size > 0;
+  } catch {
+    resolved = false;
+  }
+  const unresolved = [];
+  if (resolved) {
+    for (const { path: specPath, spec } of specs) {
+      for (const scene of spec.scenes || []) {
+        if (scene.template !== 'closing') continue;
+        const raw = String(scene.url || '').trim();
+        if (!raw.startsWith('/')) continue;
+        const url = raw.endsWith('/') ? raw : `${raw}/`;
+        const parts = url.split('/').filter(Boolean);
+        let ok = false;
+        if (parts[0] === 'book' && parts.length === 4) {
+          ok = builtPages.has(`${parts[1]}/${parts[2]}/${parts[3]}`);
+        } else if (parts[0] === 'book' && parts.length === 2) {
+          ok = builtBooks.has(parts[1]);
+        }
+        if (!ok) {
+          unresolved.push({ spec: spec.id || specPath, scene: scene.id || '?', target: raw });
+        }
+      }
+    }
+  }
+
   // Every page that serves a video and has no spec belongs on the shared list.
   // The list's own header promises this check; without it the file is a false
   // green, and a page nobody has planned a spec for disappears from view.
@@ -215,14 +258,14 @@ export function checkVideo({ mapPath = 'src/lib/video-map.json', manifestPath = 
       `no spec names this page's source and the page is not listed in ${withoutSpecsPath}`);
   }
 
-  return { problems, warnings, awaiting, entries: entries.length, bytes };
+  return { problems, warnings, awaiting, unresolved, resolved, entries: entries.length, bytes };
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
-  const { problems, warnings, awaiting = [], entries, bytes } = checkVideo();
+  const { problems, warnings, awaiting = [], unresolved = [], resolved = false, entries, bytes } = checkVideo();
   for (const warning of warnings) console.log(`note: ${warning}`);
   if (process.argv.includes('--json')) {
-    console.log(JSON.stringify({ problems, awaiting, entries, bytes, budget: VIDEO_BUDGET_BYTES }, null, 2));
+    console.log(JSON.stringify({ problems, awaiting, unresolved, resolved, entries, bytes, budget: VIDEO_BUDGET_BYTES }, null, 2));
   } else if (!problems.length) {
     console.log(`videos: ${entries} lesson video(s), ${mb(bytes)} of ${mb(VIDEO_BUDGET_BYTES)}`);
     if (awaiting.length) {
@@ -240,6 +283,14 @@ if (import.meta.url === `file://${process.argv[1]}`) {
       // section of its own book is the normal shape, and 46 lines of it would be
       // a wall nobody reads. --json carries every entry with its hasSpec flag.
       for (const item of across) console.log(`  ${item.spec} -> ${item.target}`);
+      // Resolved, not pattern-matched: a destination the build does not carry is
+      // printed for a person to read, and never fails the check on its own.
+      if (!resolved) {
+        console.log('closing destinations: the manifest is not in this checkout, so no destination could be resolved');
+      } else {
+        console.log(`closing destinations that do not resolve: ${unresolved.length}`);
+        for (const item of unresolved) console.log(`  ${item.spec} ${item.scene} -> ${item.target}`);
+      }
     }
   } else {
     for (const problem of problems) console.log(`${problem.kind}: ${problem.page} - ${problem.detail}`);
