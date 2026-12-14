@@ -2045,6 +2045,26 @@
       "added": "2026-12-12",
       "sha256": "96920765cc118e48e01083a07aa56e42d934dd1778dd28a0f79c7b5e326473c5"
     },
+    "/book/use-the-index-luke/sql-join-hash-join-partial-objects/index/": {
+      "label": "الفيديو السابع والثلاثون · الربط بالتجزئة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-join-hash-join-partial-objects--index.mp4",
+      "poster": "/media/use-the-index-luke/sql-join-hash-join-partial-objects--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-join-hash-join-partial-objects--index.ar.vtt",
+      "duration": "3:00",
+      "bytes": 4288734,
+      "sha256": "e0a34fd699f7b1023efc11bb4a7a8cd3866a728746f0508667cf273e3f5a944b",
+      "added": "2026-12-14"
+    },
+    "/book/use-the-index-luke/sql-join-sort-merge-join/index/": {
+      "label": "الفيديو الثامن والثلاثون · دمج الترتيب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-join-sort-merge-join--index.mp4",
+      "poster": "/media/use-the-index-luke/sql-join-sort-merge-join--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-join-sort-merge-join--index.ar.vtt",
+      "duration": "1:54",
+      "bytes": 2693193,
+      "sha256": "0d1d3a365e4ee599476ed0d973c48b91d7ae9cb505b7655fde838d7b2d1b7b9d",
+      "added": "2026-12-14"
+    },
     "/book/use-the-index-luke/sql-preface/index/": {
       "label": "الفيديو الأول · المطوّرون بحاجة إلى الفهرسة",
       "src": "https://archive.org/download/arabic-cs-library-videos/utl--pref.mp4",
@@ -2104,6 +2124,16 @@
       "bytes": 3099443,
       "sha256": "014790ffee90a3f89e480437fbf3352f55157267cfb2a2f4e2a5621b47e19397",
       "added": "2026-12-13"
+    },
+    "/book/use-the-index-luke/sql-where-clause-null-partial-index/index/": {
+      "label": "الفيديو الرابع والعشرون · محاكاة الفهارس الجزئية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-null-partial-index--index.mp4",
+      "poster": "/media/use-the-index-luke/sql-where-clause-null-partial-index--index-poster.jpg",
+      "captions": "/media/use-the-index-luke/sql-where-clause-null-partial-index--index.ar.vtt",
+      "duration": "2:13",
+      "bytes": 3365991,
+      "sha256": "cf0b17fac723058962a1c4bc2660a6a70a5be2f655f245aed4b3f4dfaac2b8cd",
+      "added": "2026-12-14"
     },
     "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index/": {
       "label": "الفيديو السابع عشر · أكبر وأصغر و BETWEEN",
