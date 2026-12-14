@@ -29,6 +29,7 @@ No evidence from these tests supports “a metadata rewrite is required before v
 5. Fetch the exact public URL back. Require HTTP 200 and exact byte count; compare SHA-256 to the local file. When applicable, also require a Range request to return HTTP 206 with the correct byte count.
 6. If the fetch-back fails, report “not landed” with the response, and do not retry blindly. For a 503 `total_tasks_queued exceeds global_limit`, respect a long cooldown.
 7. If GET succeeds while metadata is still absent, preserve that as distinct state: public bytes may be serving ahead of the catalog listing. Recheck metadata later without re-uploading the same key.
+8. A row is written by the tool that measured the file, never by hand. On 14 Dec a row's sha256 was typed into the map as twelve characters instead of sixty-four while a revert was being made by hand; it was caught before it landed, but a short hash either fails the archive gate or, worse, matches loosely on the one row where the hash was the whole question. The truncated hash entered the tree through a human retype, not a script, which is the argument for the tool writing the row it measured. Copy a hash, never retype it.
 
 ## Sources
 
