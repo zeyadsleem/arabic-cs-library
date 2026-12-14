@@ -3655,6 +3655,96 @@
       "bytes": 2022834,
       "sha256": "8e54c4425d8f7668ef11fa9d8249ed660f00533648ab4404d060e05684d7dd14",
       "added": "2026-12-14"
+    },
+    "/book/hono/getting-started/netlify/": {
+      "label": "الفيديو التاسع عشر · Netlify",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--netlify.mp4",
+      "poster": "/media/hono/getting-started--netlify-poster.jpg",
+      "captions": "/media/hono/getting-started--netlify.ar.vtt",
+      "duration": "0:32",
+      "bytes": 801618,
+      "sha256": "7a72754ae7ba7a9ae233db628001ebc5cd0b905b6f4077a1f2a9d245c09a10a7",
+      "added": "2026-12-14"
+    },
+    "/book/hono/middleware-builtin/ip-restriction/": {
+      "label": "الفيديو العشرون · وسيط تقييد IP",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--ip-restriction.mp4",
+      "poster": "/media/hono/middleware-builtin--ip-restriction-poster.jpg",
+      "captions": "/media/hono/middleware-builtin--ip-restriction.ar.vtt",
+      "duration": "0:30",
+      "bytes": 765237,
+      "sha256": "e430c560a811b1a5f074eae5d3150280afaee9379827906baa5a7fd8a5d523fe",
+      "added": "2026-12-14"
+    },
+    "/book/hono/getting-started/vercel/": {
+      "label": "الفيديو الحادي والعشرون · Vercel",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--vercel.mp4",
+      "poster": "/media/hono/getting-started--vercel-poster.jpg",
+      "captions": "/media/hono/getting-started--vercel.ar.vtt",
+      "duration": "0:30",
+      "bytes": 716478,
+      "sha256": "fc4a46246d70abb807ea39994af9c579abd99b695df9e87277aaac542cd1d2f6",
+      "added": "2026-12-14"
+    },
+    "/book/hono/api/presets/": {
+      "label": "الفيديو الثاني والعشرون · الإعدادات المسبقة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--presets.mp4",
+      "poster": "/media/hono/api--presets-poster.jpg",
+      "captions": "/media/hono/api--presets.ar.vtt",
+      "duration": "0:32",
+      "bytes": 848255,
+      "sha256": "7164df61470879d07390895c35633bdf5ba61e04e82f7bf9cdea3f6736230145",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/rest-design/naming-and-docs/": {
+      "label": "الفيديو الحادي عشر · الاتساق: أهم صفة في واجهتك",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--rest-design--naming-and-docs.mp4",
+      "poster": "/media/backend-first-principles/rest-design--naming-and-docs-poster.jpg",
+      "captions": "/media/backend-first-principles/rest-design--naming-and-docs.ar.vtt",
+      "duration": "0:58",
+      "bytes": 1584017,
+      "sha256": "b3e5a641cfc03f82ee83f0705788b912d108240d6decfa5a777d12fa69a8bbd0",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/rest-design/building-endpoints/": {
+      "label": "الفيديو الحادي عشر · بناء المسارات وشكل الاستجابة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--rest-design--building-endpoints.mp4",
+      "poster": "/media/backend-first-principles/rest-design--building-endpoints-poster.jpg",
+      "captions": "/media/backend-first-principles/rest-design--building-endpoints.ar.vtt",
+      "duration": "0:58",
+      "bytes": 1585844,
+      "sha256": "365d9e97eded85d4ad447bbd3829ded196e224b267f5195cc8a4a3cbc387f554",
+      "added": "2026-12-14"
+    },
+    "/book/backend-first-principles/databases/transactions-and-queries/": {
+      "label": "الفيديو الثاني عشر · بيانات تجريبية واستعلامات تُكتب ببارامترات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--transactions-and-queries.mp4",
+      "poster": "/media/backend-first-principles/databases--transactions-and-queries-poster.jpg",
+      "captions": "/media/backend-first-principles/databases--transactions-and-queries.ar.vtt",
+      "duration": "0:55",
+      "bytes": 1521568,
+      "sha256": "e9429a1f433788e5c17d486fdc904320123cced16fc7176bf3e2f63a6e82d6f7",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch04-math-data-types/sec-functions/": {
+      "label": "الفيديو الرابع · الدوال",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-functions.mp4",
+      "poster": "/media/mathematics-for-cs/ch04-math-data-types--sec-functions-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch04-math-data-types--sec-functions.ar.vtt",
+      "duration": "1:11",
+      "bytes": 1774015,
+      "sha256": "54374c893c0e15be27eb17cacef253482a355dcc2998f5b0aa58b708decc1321",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch04-math-data-types/sec-finite-cardinality/": {
+      "label": "الفيديو الرابع · العددية المنتهية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch04-math-data-types--sec-finite-cardinality.mp4",
+      "poster": "/media/mathematics-for-cs/ch04-math-data-types--sec-finite-cardinality-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch04-math-data-types--sec-finite-cardinality.ar.vtt",
+      "duration": "1:24",
+      "bytes": 2148471,
+      "sha256": "ca9dc6d5d5bb15edf7d67d643f823b291e580b805973e0e2eebd9830bc3a07f3",
+      "added": "2026-12-14"
     }
   }
 }
