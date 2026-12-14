@@ -1,0 +1,190 @@
+{
+  "id": "ostep/threads-bugs--index",
+  "book": "ostep",
+  "title": "Common Concurrency Bugs (أخطاء التزامن الشائعة)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 32 · Common Concurrency Bugs (الفصل الثاني والثلاثون · أخطاء التزامن الشائعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.4
+  },
+  "provenance": {
+    "page": "content/ostep/threads-bugs--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-32-p01",
+      "template": "title",
+      "eyebrow": "الفصل الثاني والثلاثون",
+      "eyebrow_en": "Chapter 32",
+      "title": "أخطاء التزامن",
+      "title_en": "Common concurrency bugs",
+      "title_px": 96,
+      "byline": "ما يظهر متأخرًا",
+      "lede": "درس لو وزملاؤه مئة وخمسة أخطاء في أربعة تطبيقات كبيرة، فوجدوا أن معظمها لم يكن جمودًا. هنا نرى الأنماط التي تتكرر، وكيف نمنع كلًّا منها.",
+      "stats": [
+        {
+          "value": "105",
+          "label": "خطأ مدروس"
+        },
+        {
+          "value": "74",
+          "label": "ليست جمودًا"
+        },
+        {
+          "value": "31",
+          "label": "جمود"
+        }
+      ],
+      "narration": "درس الباحثون مئة وخمسة أخطاء تزامن في أربعة تطبيقات كبيرة، فوجدوا أن أربعة وسبعين منها ليست جمودًا. وهذه نتيجة تهمنا، لأن الجمود هو ما نخافه دائمًا بينما أكثر الأخطاء يقع في مكان آخر.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-32-p02",
+      "template": "section",
+      "kicker": "القسم 32.1 · الأنواع",
+      "kicker_en": "Section 32.1 · The types",
+      "title": "أين تقع الأخطاء",
+      "title_en": "Where the bugs fall",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "معظمها انتهاك ذرّية أو ترتيب",
+        "وقليل منها جمود",
+        "والأنماط تتكرر في كل قاعدة شيفرة",
+        "فمعرفتها نصف الإصلاح"
+      ],
+      "narration": "معظم أخطاء التزامن التي وُجدت كانت انتهاكًا للذرّية أو للترتيب، وقليلًا منها كان جمودًا. والأنماط نفسها تتكرر في كل قاعدة شيفرة ناضجة، فمعرفة النمط نصف الإصلاح.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-32-p03",
+      "template": "section",
+      "kicker": "انتهاك الذرّية",
+      "kicker_en": "Atomicity violation",
+      "title": "فحص ثم إجراء",
+      "title_en": "Check then act",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "خيط يفحص شرطًا ثم يعمل عليه",
+        "وبين الخطوتين يتغيّر الشرط",
+        "فالقسم الحرّ ليس محميًا",
+        "والحل: قفل يضم الخطوتين"
+      ],
+      "narration": "في انتهاك الذرّية يفحص خيط شرطًا ثم يعمل بناءً على نتيجة الفحص. وبين الخطوتين يغيّر خيط آخر الشرط، فيصبح العمل على حالة لم تعد قائمة، والحل أن يضم القفل الخطوتين معًا.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-32-p04",
+      "template": "section",
+      "kicker": "انتهاك الترتيب",
+      "kicker_en": "Order violation",
+      "title": "ترتيب مفترض",
+      "title_en": "An assumed order",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "خيط يفترض أن غيره سبقه",
+        "والجدولة لا تضمن الترتيب",
+        "فالعمل يقع قبل ما يهيّئه",
+        "والحل: إشارة أو شرط ينتظر"
+      ],
+      "narration": "في انتهاك الترتيب يفترض خيط أن خيطًا آخر أنجز تهيئة ما قبله، والمجدول لا يضمن ذلك أبدًا. فيقع العمل قبل ما يهيّئه، والحل إشارة أو متغيّرة شرطية تجبر الترتيب.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-32-p05",
+      "template": "section",
+      "kicker": "القسم 32.3 · الجمود",
+      "kicker_en": "Section 32.3 · Deadlock",
+      "title": "أربعة شروط",
+      "title_en": "Four conditions",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "استبعاد متبادل",
+        "وحيازة وانتظار",
+        "ولا سلب للقفل",
+        "وانتظار دائري"
+      ],
+      "narration": "الجمود لا يقع إلا إذا اجتمعت أربعة شروط: استبعاد متبادل، وحيازة وانتظار، ومنع السلب، وانتظار دائري. وأسهل ما يُكسر منها هو الانتظار الدائري، بترتيب أقفال ثابت في كل الشيفرة.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-32-p06",
+      "template": "section",
+      "kicker": "ثلاث مقاربات",
+      "kicker_en": "Three approaches",
+      "title": "المنع والتجنّب والكشف",
+      "title_en": "Prevent, avoid, recover",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "المنع يكسر أحد الشروط",
+        "والتجنّب يجدول بحذر",
+        "والكشف يتعافى بعد الوقوع",
+        "والترتيب الثابت أرخصها"
+      ],
+      "narration": "أمام الجمود ثلاث مقاربات: المنع يكسر أحد الشروط الأربعة، والتجنّب يجدول الخيوط بحيث لا تلتقي الأقفال، والكشف يتعافى بعد أن يقع. والترتيب الثابت هو أرخصها وأكثرها استعمالًا.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-32-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "معظم الأخطاء ليست جمودًا",
+        "والذرّية والترتيب أولاها",
+        "والترتيب الثابت يمنع الدائري"
+      ],
+      "note": "التالي: بناء الخادم بحلقة أحداث بدل الخيوط.",
+      "narration": "ثلاث قواعد تبقى: أكثر الأخطاء ليست جمودًا، فابدأ بالذرّية والترتيب، ثم رتّب أقفالك ترتيبًا ثابتًا في كل مكان لتكسر الانتظار الدائري.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "id": "ostep-32-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بلا خيوط",
+      "title_en": "No threads at all",
+      "title_px": 96,
+      "byline": "الفصل الثالث والثلاثون · التزامن القائم على الأحداث",
+      "url": "/book/ostep/threads-events/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
+      "narration": "بهذا عرفنا أين تقع أخطاء التزامن وكيف نمنع أكثرها. لكن ثمة طريقًا آخر يقلّل هذه الأخطاء من أصلها، بأن يبني الخادم بحلقة أحداث واحدة بلا خيوط.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}
