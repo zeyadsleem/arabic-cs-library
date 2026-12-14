@@ -336,9 +336,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--scaling-part-2--index.mp4",
       "poster": "/media/backend-first-principles/scaling-part-2--index-poster.jpg",
       "captions": "/media/backend-first-principles/scaling-part-2--index.ar.vtt",
-      "duration": "1:57",
-      "bytes": 3194861,
-      "sha256": "de992cd1bc2c4d08cf573a6ce1ed21e23b9e850158554abe7e49c3a12471610d",
+      "duration": "2:16",
+      "bytes": 3560182,
+      "sha256": "d23603ea2a4c40c2fe6cf6028fb45bbe1fc7df0d2a6d1acbaf5e69687ccc194e",
       "added": "2026-12-13"
     },
     "/book/backend-first-principles/scaling/index/": {
@@ -2664,6 +2664,24 @@
       "duration": "1:53",
       "bytes": 2792648,
       "sha256": "08b90ff458f85c64812fb32b02a15f01a1df3ad231662f2c21c3c8eaa6a14bec",
+      "added": "2026-12-14"
+    },
+    "/book/database-foundations/model-logisch-oefeningen/index/": {
+      "label": "الفيديو السابع عشر · نموذج البيانات المنطقي: تمارين",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-logisch-oefeningen--index.mp4",
+      "poster": "/media/database-foundations/model-logisch-oefeningen--index-poster.jpg",
+      "duration": "2:05",
+      "bytes": 3720588,
+      "sha256": "e1a59f0644cd2f15fd6d32f115f5e7351c48daa36c1b13f89e4208261cf27f74",
+      "added": "2026-12-14"
+    },
+    "/book/database-foundations/model-drawio/index/": {
+      "label": "الفيديو الثامن عشر · رسم النماذج باستخدام draw.io",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-drawio--index.mp4",
+      "poster": "/media/database-foundations/model-drawio--index-poster.jpg",
+      "duration": "1:43",
+      "bytes": 2726722,
+      "sha256": "c7a1fc6193f320e75e0f2aef8e28ad6c708e5d5401a515f56f5035f3586b013b",
       "added": "2026-12-14"
     }
   }
