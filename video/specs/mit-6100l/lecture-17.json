@@ -1,0 +1,242 @@
+{
+  "id": "mit-6100l/lecture-17",
+  "book": "mit-6100l",
+  "title": "Python classes (المحاضرة 17: الأصناف في بايثون)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 17 of 26 (المحاضرة 17 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "الأصناف في بايثون",
+      "title_en": "Python classes",
+      "title_px": 92,
+      "byline": "المحاضرة 17 · د. آنا بيل",
+      "lede": "نكتب النوع بأنفسنا: بياناته وإجراءاته في تعريف واحد.",
+      "stats": [
+        {
+          "value": "30",
+          "label": "شريحة في المحاضرة"
+        },
+        {
+          "value": "class",
+          "label": "مخطط نوع"
+        }
+      ],
+      "id": "mit-6100l-l17-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة السابعة عشرة عن الأصناف: كيف نعرّف أنواعنا الخاصة بدل أن نكتفي بالأنواع الجاهزة. في بايثون كل قيمة كائن، والعدد والنص والقائمة والقاموس كلها كائنات.",
+      "duration": 11.1
+    },
+    {
+      "template": "section",
+      "kicker": "الكائنات",
+      "kicker_en": "Objects",
+      "title": "كل قيمة كائن",
+      "title_en": "Every value is an object",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "لكل كائن نوع ينتمي إليه",
+        "الكائن نسخة من نوعه"
+      ],
+      "code": "1234\n3.14159\n\"Hello\"\n[1, 5, 7, 11, 13]\n{\"CA\": \"California\", \"MA\": \"Massachusetts\"}",
+      "code_caption": "من الشريحة 2",
+      "id": "mit-6100l-l17-p02",
+      "reveal_at": "auto",
+      "narration": "وكل كائن نسخة من نوع، وله بياناته وإجراءاته.",
+      "duration": 8.4
+    },
+    {
+      "template": "section",
+      "kicker": "التجريد",
+      "kicker_en": "Abstraction",
+      "title": "بيانات وإجراءات معًا",
+      "title_en": "Data and procedures together",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "id": "mit-6100l-l17-p03",
+      "reveal_at": "auto",
+      "narration": "والكائن تجريد للبيانات يجمع تمثيلها الداخلي مع الإجراءات التي تعمل عليها. وهذا ما يجعل الواجهة واضحة، ويخفي التفاصيل عمّن يستخدم الكائن.",
+      "duration": 11.8
+    },
+    {
+      "template": "section",
+      "kicker": "لماذا",
+      "kicker_en": "Why it pays",
+      "title": "كل صنف يُختبر وحده",
+      "title_en": "Each class is tested on its own",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "بيانات وإجراءات في حزمة",
+        "تنميط يقلّل التعقيد",
+        "إعادة استخدام ووراثة"
+      ],
+      "id": "mit-6100l-l17-p04",
+      "reveal_at": "auto",
+      "narration": "وبهذا نقسّم البرنامج إلى أصناف، فننفّذ كل صنف ونختبره وحده. وهذا يقلّل التعقيد، ويفتح باب إعادة الاستخدام والوراثة.",
+      "duration": 11.6
+    },
+    {
+      "template": "section",
+      "kicker": "التعريف",
+      "kicker_en": "Defining",
+      "title": "نعلن نوعًا جديدًا",
+      "title_en": "Declaring a new type",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "class تعلن النوع الجديد",
+        "الإزاحة تحدّد ما ينتمي إليه"
+      ],
+      "code": "class Coordinate(object):\n    #define attributes here",
+      "code_caption": "من الشريحة 12",
+      "id": "mit-6100l-l17-p05",
+      "reveal_at": 2.2,
+      "narration": "نعرّف نوعًا بكلمة class، ونكتب داخله سماته. وتعريف الصنف مخطّط فقط، فلا يوجد بعدُ كائن ملموس.",
+      "duration": 9.8
+    },
+    {
+      "template": "section",
+      "kicker": "التهيئة",
+      "kicker_en": "Init",
+      "title": "كيف تُنشأ النسخة",
+      "title_en": "How an instance is built",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الدالة init تهيّئ السمات",
+        "self تنشئ متغيّرات الكائن"
+      ],
+      "code": "class Coordinate(object):\n    def __init__(self, xval, yval):\n        self.x = xval\n        self.y = yval",
+      "code_caption": "من الشريحة 14",
+      "id": "mit-6100l-l17-p06",
+      "reveal_at": 1.7,
+      "narration": "ولكي ننشئ نسخة نعرّف الدالة init التي تهيّئ سمات البيانات. وبلا self لا ننشئ إلا متغيّرات عادية، لا متغيّرات تنتمي إلى الكائن.",
+      "duration": 12.4
+    },
+    {
+      "template": "section",
+      "kicker": "النسخ",
+      "kicker_en": "Instances",
+      "title": "نسخ من المخطط نفسه",
+      "title_en": "Instances from the same blueprint",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "لا نمرّر self بأنفسنا",
+        "كل نسخة لها قيمها"
+      ],
+      "code": "c = Coordinate(3,4)\norigin = Coordinate(0,0)\nprint(c.x)\nprint(origin.x)",
+      "code_caption": "من الشريحة 17",
+      "id": "mit-6100l-l17-p07",
+      "reveal_at": 2.7,
+      "narration": "وعند الإنشاء لا نمرّر self، فبايثون تفعل ذلك تلقائيًا. وكل نسخة لها السمات نفسها، لكن بقيم مختلفة.",
+      "duration": 9.4
+    },
+    {
+      "template": "section",
+      "kicker": "الطرائق",
+      "kicker_en": "Methods",
+      "title": "دالة تعمل مع الصنف وحده",
+      "title_en": "A function that belongs to the class",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الطريقة دالة داخل الصنف",
+        "self أول مُدخل دائمًا"
+      ],
+      "code": "class Coordinate(object):\n    def __init__(self, xval, yval):\n        self.x = xval\n        self.y = yval\n\n    def distance(self, other):\n        x_diff_sq = (self.x-other.x)**2\n        y_diff_sq = (self.y-other.y)**2\n        return (x_diff_sq + y_diff_sq)**0.5",
+      "code_caption": "من الشريحة 22",
+      "id": "mit-6100l-l17-p08",
+      "reveal_at": 2.7,
+      "narration": "والطريقة سمة إجرائية، أي دالة معرّفة داخل الصنف، وتمرّر بايثون الكائن أول مُدخّل لها. وهذه طريقة distance التي تحسب المسافة بين إحداثيين.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "kicker": "النقطة",
+      "kicker_en": "Dot notation",
+      "title": "النقطة تصل إلى كل شيء",
+      "title_en": "The dot reaches everything",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "النقطة تصل إلى سمة أو دالة",
+        "self هي الكائن قبل النقطة"
+      ],
+      "code": "c = Coordinate(3,4)\norig = Coordinate(0,0)\nprint(c.distance(orig))",
+      "code_caption": "من الشريحة 24",
+      "id": "mit-6100l-l17-p09",
+      "reveal_at": 2.4,
+      "narration": "ونستدعي الطريقة بترميز النقطة، كما نفعل مع القوائم. والكائن الذي قبل النقطة هو الذي يصبح self داخل الدالة.",
+      "duration": 10.0
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "Two halves",
+      "title": "بيانات وإجراءات في نوع",
+      "title_en": "Data and procedures in one type",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "الصنف مخطط لا كائن",
+        "السمات تُعرَّف بـ self",
+        "النقطة تصل إلى البيانات والطرائق"
+      ],
+      "id": "mit-6100l-l17-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: الصنف مخطّط، والنسخ تُنشأ منه، وسمات البيانات تُعرَّف بـ self. والنقطة تصل إلى البيانات وإلى الطرائق على السواء.",
+      "duration": 13.6
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المزيد من طرائق الأصناف",
+      "title_px": 88,
+      "byline": "المحاضرة 18 · المزيد من طرائق الأصناف في بايثون",
+      "url": "/book/mit-6100l/lecture-18/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
+      "id": "mit-6100l-l17-p11",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة: المزيد من طرائق الأصناف، وكيف نتحكم في الطباعة والمقارنة بين الكائنات.",
+      "duration": 9.57
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-17--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-17--index.ar.vtt), each cue assigned to the card it describes; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-17--index.mp4, 3479279 bytes, 121.67 s). The title-band gate found nine cuts and missed the title card's change to the first section card, which the delivered clip makes as a slow crossfade over 10.75 to 11.4 s: the whole-frame change peaks at 1.21 across that fade and the title band barely moves because both cards print a large title in the same band. The cut was taken at 11.1 s from the frame diffs and the title card is a scene here, so the durations sum to the clip's length.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. The crossfade that starts the first section card shows up in the detector as a lower-band change at 10.8 s, which is that cut rather than a reveal, so the card carries 0.0. The title card's two stats fade in slowly and never register; the takeaway and the closing card carry 0.0 for the same reason.",
+    "observed_card_text": "The delivered closing card prints 'المزيد من طرائق الأصناف' and its byline 'المحاضرة 18 · المزيد من طرائق الأصناف في بايثون', while the destination page content/mit-6100l/lecture-18--index.md prints its own name as 'المزيد من دوال الأصناف في بايثون': the card says طرائق (methods) where the page says دوال (functions). This spec keeps the card's own words so it reproduces the frame, and records the difference here. The card also prints the credit alone, 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل', with no licence marker and no الترجمة العربية ending; the book grants CC BY-NC-SA 4.0 and the current card form ends الترجمة العربية, so this spec's note is that current form.",
+    "byline_form": "The title card's byline reads 'المحاضرة 17 · د. آنا بيل'; the closing card's byline names the next lecture and no author, with the credit line below the URL.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 3.25, p02 4.54, p03 4.54, p04 4.92, p05 4.58, p06 5.57, p07 6.05, p08 7.27, p09 6.55, p10 6.11, p11 5.77. None is under 2.0 and the spread is narrow (3.25 to 7.27), the same shape lecture-16 measures, so this is the same card generation rather than a transcription error on any single card: the words, order, colours and layout match, and the delivered cards print their type at roughly 0.78 of the current template size inside an unchanged column. Recorded here, not tuned per card."
+  }
+}
