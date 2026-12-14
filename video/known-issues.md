@@ -589,3 +589,14 @@ behind the licence batch.
 Scope: checked across all 23 served mit-6100l lectures, last cue end against mp4
 length. This is the only one. Every other lecture's last cue lands within 0.1 s
 of its file's duration.
+
+## better-auth getting-started's closing card predates the bilingual closing line
+
+The served clip's closing card prints `التثبيت` with no English line under it, while
+every other card in the same clip carries one. That is the pre-bilingual closing
+template: `gate_closing_bilingual` exists because the template once drew the eyebrow
+in both languages and had no line for `title_en`, so a closing card read Arabic-only.
+The spec carries `title_en: "Installation"`, which is what the current template draws,
+and `provenance.observed_card_text` records that the served frame prints the Arabic
+alone. One re-render when this book's videos are next built; nothing else on the clip
+is wrong, and the rest of its cards match the current theme.
