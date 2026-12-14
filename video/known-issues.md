@@ -408,3 +408,20 @@ part of it. An Arabic reader would be told the chapter is called something else 
 side says, and nothing on the frame flags it. The running head is 23px in a flex row with the
 book head, so measure a candidate with check_spec --heads before rendering; shortening the
 Latin side alone is the fix that creates this defect, not the fix for it.
+
+## A closing byline names the destination by its video label, not by its heading
+
+A page carries two names: its heading, which is the page's own title, and the label printed
+under the video on that page. They can disagree, and the closing byline takes the label.
+select-star-sql's beazley page is the worked case: the heading is التصريح الأخير لبيزلي and the
+video label is الفصل الثاني · قضية بيزلي. A card that sends the reader there must print the
+label.
+
+The label is what a reader sees attached to the video they are about to watch, so a card
+carrying the heading sends them to a video with a different name on it. It is the routing error
+from the entry above, one level down: the page is right and the name on the thing they land on
+is not the name they were given.
+
+Nothing is re-scanned for this tonight. When a book's spec is next opened, its closing bylines
+check against the destination page's video label, which is the `label` field of that page's row
+in src/lib/video-map.json.
