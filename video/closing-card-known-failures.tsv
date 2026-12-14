@@ -107,7 +107,6 @@ video/specs/mooc/part-13--1-pygame.json	mooc-part-13-1-p09	accept	the card names
 video/specs/mooc/part-13--3-events.json	mooc-part-13-3-p10	accept	the card names the same page in fewer or different words; the page prints: تقنيات pygame إضافية
 video/specs/ostep/cpu-intro.json	ostep/cpu-intro-closing	accept	the card names the destination in different or fewer words than its label; the label prints: الفيديو الخامس · استراحة: واجهة برمجة العمليات
 video/specs/ostep/dialogue-concurrency.json	ostep-25-p07	accept	the card names the same page in fewer or different words; the page prints: الفصل 26: التزامن: مقدمة
-video/specs/ostep/dialogue-distribution.json	ostep-47-p07	accept	the card names the same page in fewer or different words; the page prints: الفصل 48: الأنظمة الموزّعة
 video/specs/ostep/dist-afs.json	ostep-50-p10	accept	the card names the same page in fewer or different words; the page prints: الفصل 51: حوار: الأنظمة الموزّعة، خلاصة
 video/specs/ostep/dist-intro.json	ostep-48-p10	accept	the card names the same page in fewer or different words; the page prints: الفصل 49: نظام ملفات الشبكة
 video/specs/ostep/dist-nfs.json	ostep-49-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 50: نظام ملفات أندرو
@@ -134,7 +133,6 @@ video/specs/ostep/vm-freespace.json	ostep-vm-freespace-p11	accept	the card names
 video/specs/ostep/vm-paging.json	ostep-vm-paging-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 19: الترقيم الصفحي: ترجمات أسرع عبر مخازن الترجمة المؤقتة
 video/specs/ostep/vm-segmentation.json	ostep-vm-segmentation-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 17: إدارة المساحة الحرة
 video/specs/ostep/vm-smalltables.json	ostep-20-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 21: تجاوز الذاكرة المادية: الآليات
-video/specs/ostep/vm-tlbs.json	ostep-vm-tlbs-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 20: الترقيم الصفحي: جداول أصغر
 video/specs/tanstack-form/index.json	tanstack-form-index-p11	accept	the card names the same page in fewer or different words; the page prints: تثبيت TanStack Form وإعداد أدوات التطوير
 video/specs/tanstack-router/index.json	tanstack-router-index-p08	accept	the card names the same page in fewer or different words; the page prints: التثبيت (Installation)
 video/specs/use-the-index-luke/sql-testing-scalability-system-load.json	use-the-index-luke-sql-testing-scalability-system-load-p09	accept	the card names the same page in fewer or different words; the page prints: زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي
