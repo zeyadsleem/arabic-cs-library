@@ -185,15 +185,16 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "القواميس",
+      "title": "المحاضرة 14: القواميس",
       "title_px": 92,
-      "byline": "المحاضرة 14 · القواميس",
+      "byline": "المحاضرة 14",
       "url": "/book/mit-6100l/lecture-14/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
       "id": "mit-6100l-l13-p09",
       "reveal_at": "auto",
       "narration": "في المحاضرة القادمة: القواميس، وكيف نبحث فيها بالمفتاح، وكيف نبني بها تمثيلات للبيانات.",
-      "duration": 9.532
+      "duration": 9.532,
+      "title_en": "Dictionaries"
     }
   ],
   "provenance": {

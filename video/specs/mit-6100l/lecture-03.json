@@ -209,15 +209,16 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "التكرار على النصوص",
+      "title": "المحاضرة 4: التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية",
       "title_px": 100,
-      "byline": "المحاضرة 4 · التكرارات على النصوص، والتخمين والتحقّق",
+      "byline": "المحاضرة 4",
       "url": "/book/mit-6100l/lecture-04/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
       "id": "mit-6100l-l03-p10",
       "reveal_at": "auto",
       "narration": "في المحاضرة القادمة نطبّق الحلقات على النصوص، ونتعلّم التخمين والتحقّق، ثم ننزل إلى الأعداد الثنائية.",
-      "duration": 11.533
+      "duration": 11.533,
+      "title_en": "Lecture 4: Loops over strings, guess-and-check, binary"
     }
   ],
   "provenance": {

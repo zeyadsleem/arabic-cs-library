@@ -219,15 +219,16 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "المزيد من طرائق الأصناف",
+      "title": "المحاضرة 18: المزيد من دوال الأصناف في بايثون",
       "title_px": 88,
-      "byline": "المحاضرة 18 · المزيد من طرائق الأصناف في بايثون",
+      "byline": "المحاضرة 18",
       "url": "/book/mit-6100l/lecture-18/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
       "id": "mit-6100l-l17-p11",
       "reveal_at": "auto",
       "narration": "في المحاضرة القادمة: المزيد من طرائق الأصناف، وكيف نتحكم في الطباعة والمقارنة بين الكائنات.",
-      "duration": 9.57
+      "duration": 9.57,
+      "title_en": "Lecture 18: More Python Class Methods"
     }
   ],
   "provenance": {

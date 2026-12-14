@@ -193,15 +193,16 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "قوائم الفهم والاختبار",
+      "title": "المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء",
       "title_px": 84,
-      "byline": "المحاضرة 12 · قوائم الفهم، والاختبار، وتصحيح الأخطاء",
+      "byline": "المحاضرة 12",
       "url": "/book/mit-6100l/lecture-12/index/",
       "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية",
       "id": "mit-6100l-l11-p10",
       "reveal_at": "auto",
       "narration": "في المحاضرة القادمة نوسّع الأدوات مرة أخرى: قوائم الفهم، واختبار الدوال، وتصحيح الأخطاء.",
-      "duration": 10.632
+      "duration": 10.632,
+      "title_en": "List Comprehension, Functions as Objects, Testing, and Debugging"
     }
   ],
   "provenance": {
