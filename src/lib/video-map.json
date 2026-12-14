@@ -1673,13 +1673,13 @@
     },
     "/book/mit-6100l/lecture-01/index/": {
       "label": "الفيديو الأول · مقدمة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-01--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-01--index-v2.mp4",
       "poster": "/media/mit-6100l/lecture-01--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-01--index.ar.vtt",
-      "duration": "6:01",
+      "duration": "6:26",
       "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
-      "bytes": 8681939,
-      "sha256": "7a71e25bb39272a1ee86e533afdb0083323f095baf4205b6319fbba0a0d1d8fa",
+      "bytes": 9207158,
+      "sha256": "821928c46fb31bc5d60b534c17b604a799e8d1d879826356cbfc07d0c85532a8",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-02/index/": {
@@ -3147,7 +3147,7 @@
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/general/learning-plan/": {
-      "label": "الفيديو الثاني والعشرون · خطّة التعلّم",
+      "label": "خطّة التعلّم",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--general--learning-plan.mp4",
       "poster": "/media/devops-roadmap/general--learning-plan-poster.jpg",
       "captions": "/media/devops-roadmap/general--learning-plan.ar.vtt",
@@ -3157,13 +3157,153 @@
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/growth/dataops/": {
-      "label": "الفيديو السادس والعشرون · DataOps",
+      "label": "DataOps",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--dataops.mp4",
       "poster": "/media/devops-roadmap/growth--dataops-poster.jpg",
       "captions": "/media/devops-roadmap/growth--dataops.ar.vtt",
       "duration": "2:22",
       "bytes": 3327272,
       "sha256": "3a487610ea6d04961bf139e74f21bff64c5c8472a4919f1b07c7eaf7d14e315e",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/interview/scenario-questions/": {
+      "label": "أسئلة السيناريو",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--interview--scenario-questions.mp4",
+      "poster": "/media/devops-roadmap/interview--scenario-questions-poster.jpg",
+      "captions": "/media/devops-roadmap/interview--scenario-questions.ar.vtt",
+      "duration": "2:41",
+      "bytes": 4130691,
+      "sha256": "2ff8fd009b9d23ec3c232c684fda30a799ed4c04e233abd8c3919d384ae65a10",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/devops/": {
+      "label": "DevOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--devops-hdr2.mp4",
+      "poster": "/media/devops-roadmap/growth--devops-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--devops.ar.vtt",
+      "duration": "2:51",
+      "bytes": 3997770,
+      "sha256": "1f4475b453ad5d0ffc827ccdc09cf623afdb9b5ecc7dc010914fa0561b8652cb",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/sre/": {
+      "label": "هندسة موثوقية الموقع",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--sre-hdr4.mp4",
+      "poster": "/media/devops-roadmap/growth--sre-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--sre.ar.vtt",
+      "duration": "2:30",
+      "bytes": 3534860,
+      "sha256": "bfc84a9f0c1e2849a1bd503d45d50e791fa095bdfc61142b0de5450b876adb19",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/mlops/": {
+      "label": "MLOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--mlops.mp4",
+      "poster": "/media/devops-roadmap/growth--mlops-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--mlops.ar.vtt",
+      "duration": "2:39",
+      "bytes": 3748613,
+      "sha256": "735bf9f5df703295c9f1a17d71368b064463b9fc82d7604650fcb8cdb69e203b",
+      "added": "2026-12-14"
+    },
+    "/book/devops-roadmap/growth/aiops/": {
+      "label": "AIOps",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--aiops.mp4",
+      "poster": "/media/devops-roadmap/growth--aiops-poster.jpg",
+      "captions": "/media/devops-roadmap/growth--aiops.ar.vtt",
+      "duration": "2:33",
+      "bytes": 3711128,
+      "sha256": "fd6242107fd4919161d8ce20758849a4a628ad8dcf23b3679bdb865759134fca",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/lab-tutorial/index/": {
+      "label": "المعمل: دليل تمهيدي",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--lab-tutorial--index.mp4",
+      "poster": "/media/ostep/lab-tutorial--index-poster.jpg",
+      "captions": "/media/ostep/lab-tutorial--index.ar.vtt",
+      "duration": "1:15",
+      "bytes": 1986676,
+      "sha256": "18b23611d7951f1aa490f86f98e96bd3c40be7dfa6276f9b625612a156992488",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/lab-projects-systems/index/": {
+      "label": "المعمل: مشاريع الأنظمة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--lab-projects-systems--index.mp4",
+      "poster": "/media/ostep/lab-projects-systems--index-poster.jpg",
+      "captions": "/media/ostep/lab-projects-systems--index.ar.vtt",
+      "duration": "1:19",
+      "bytes": 2096615,
+      "sha256": "17fb46f098e534c550568e73ed5201b0dbab187dc3bc04f2f3d5d7fe7637d443",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/lab-projects-xv6/index/": {
+      "label": "المعمل: مشاريع xv6",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--lab-projects-xv6--index.mp4",
+      "poster": "/media/ostep/lab-projects-xv6--index-poster.jpg",
+      "captions": "/media/ostep/lab-projects-xv6--index.ar.vtt",
+      "duration": "1:19",
+      "bytes": 2039415,
+      "sha256": "9f9e94b253bc557f486dcb5ea9f05caf3bbc9dc8f183a598f866ce29e890af80",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/vm-beyondphys-policy/index/": {
+      "label": "الفيديو الثاني والعشرون · تجاوز الذاكرة المادية: السياسات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-beyondphys-policy--index.mp4",
+      "poster": "/media/ostep/vm-beyondphys-policy--index-poster.jpg",
+      "captions": "/media/ostep/vm-beyondphys-policy--index.ar.vtt",
+      "duration": "3:47",
+      "bytes": 6021842,
+      "sha256": "8e999ff52c08b8763e03384d1ae7bf254ec7657251c909399f58e9b166c15844",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/threads-dialogue/index/": {
+      "label": "الفيديو الرابع والثلاثون · حوار ختامي حول التزامن",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--threads-dialogue--index-v2.mp4",
+      "poster": "/media/ostep/threads-dialogue--index-poster.jpg",
+      "captions": "/media/ostep/threads-dialogue--index.ar.vtt",
+      "duration": "2:28",
+      "bytes": 3709257,
+      "sha256": "bf2436e9e4b4e11ce774803a39c62d7e0078325908c27dc85f5815059fae09c1",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dialogue-persistence/index/": {
+      "label": "الفيديو الخامس والثلاثون · حوار حول الاستمرارية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--dialogue-persistence--index-v2.mp4",
+      "poster": "/media/ostep/dialogue-persistence--index-poster.jpg",
+      "captions": "/media/ostep/dialogue-persistence--index.ar.vtt",
+      "duration": "2:29",
+      "bytes": 3715335,
+      "sha256": "71c3b5f5a2115b6b7bc786506f1d0a2be102c92d788e7dc7ecc4bc08fbcb2028",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-journaling/index/": {
+      "label": "الفيديو الثاني والأربعون · الاتساق بعد الانهيار: FSCK والسجلّات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--file-journaling--index-v2.mp4",
+      "poster": "/media/ostep/file-journaling--index-poster.jpg",
+      "captions": "/media/ostep/file-journaling--index.ar.vtt",
+      "duration": "2:29",
+      "bytes": 3782513,
+      "sha256": "37f63099ba40461f4aedea41899c42cdd93b832208149f1b66003e9280d00212",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/file-lfs/index/": {
+      "label": "الفيديو الثالث والأربعون · نظم الملفات ذات البنية السجلية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--file-lfs--index-v2.mp4",
+      "poster": "/media/ostep/file-lfs--index-poster.jpg",
+      "captions": "/media/ostep/file-lfs--index.ar.vtt",
+      "duration": "2:25",
+      "bytes": 3698005,
+      "sha256": "5d1777744f4180803d758677a9dd4d46b8eec830f91286cd5254384a8572154c",
+      "added": "2026-12-14"
+    },
+    "/book/ostep/dist-intro/index/": {
+      "label": "الفيديو الثامن والأربعون · الأنظمة الموزّعة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--dist-intro--index-v2.mp4",
+      "poster": "/media/ostep/dist-intro--index-poster.jpg",
+      "captions": "/media/ostep/dist-intro--index.ar.vtt",
+      "duration": "2:50",
+      "bytes": 4348058,
+      "sha256": "0a3153a5695a4358c723503f34843ccca24aa7f7a090e21145efa3fb1ea25944",
       "added": "2026-12-14"
     }
   }
