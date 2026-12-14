@@ -49,7 +49,7 @@
         }
       ],
       "reveal_at": "auto",
-      "duration": 16,
+      "duration": 12.667,
       "narration": "في هذا الفصل نكتب استعلامًا يستعلم عن نفسه، ونرى لماذا تصلح البيانات الشجرية والرسوم البيانية لهذا النوع من الأسئلة."
     },
     {
@@ -67,7 +67,7 @@
         "والمعدّل التعاودي يجعله يشير إلى نفسه"
       ],
       "reveal_at": "auto",
-      "duration": 21,
+      "duration": 18.466,
       "narration": "التعبير الجدولي الشائع جدول مؤقت تعطيه اسمًا فتستعمله بعده كأنه جدول، وهذا يسهّل قراءة الاستعلام الطويل. وبإضافة المعدّل التعاودي يصبح التعبير قادرًا على الإشارة إلى نفسه."
     },
     {
@@ -88,7 +88,7 @@
       "code": "with recursive recommenders(recommender) as (\n    select recommendedby from cd.members where memid = 27\n    union all\n    select mems.recommendedby\n        from recommenders recs\n        inner join cd.members mems\n            on mems.memid = recs.recommender\n)",
       "code_caption": "سؤال ١: الجزء التعاودي من الحل",
       "reveal_at": "auto",
-      "duration": 26,
+      "duration": 20.866,
       "narration": "الهيكل ثلاثة أجزاء: جزء أساس يبدأ الصف الأول، ثم اتحاد كامل، ثم جزء متكرر يقرأ من التعبير نفسه، فيصعد درجة واحدة في كل دورة. ثم يصل الناتج بجدول الأعضاء ليأتي بالأسماء."
     },
     {
@@ -106,7 +106,7 @@
         "والاتحاد وحده يحذفها"
       ],
       "reveal_at": "auto",
-      "duration": 20,
+      "duration": 17.1,
       "narration": "يتوقف التكرار عندما لا يعود الجزء المتكرر بصفوف جديدة، فالشرط هو ما يحدد العمق الذي تبلغه. والاتحاد الكامل يبقي التكرارات المتماثلة، والاتحاد وحده يحذفها."
     },
     {
@@ -127,7 +127,7 @@
       "code": "with recursive recommendeds(memid) as (\n    select memid from cd.members where recommendedby = 1\n    union all\n    select mems.memid\n        from recommendeds recs\n        inner join cd.members mems\n            on mems.recommendedby = recs.memid\n)",
       "code_caption": "سؤال ٢: الجزء التعاودي من الحل",
       "reveal_at": "auto",
-      "duration": 23,
+      "duration": 18.866,
       "narration": "وللاتجاه النازل نفس الهيكل: نبدأ من العضو ثم ننزل إلى من أوصى بهم، والجزء المتكرر يربط المُوصي بالعضو، ثم يصل النتيجة بالأسماء. فالهيكل واحد، والاتجاه هو المختلف."
     },
     {
@@ -145,7 +145,7 @@
         "بدل أن تكتب استعلامًا لكل عضو"
       ],
       "reveal_at": "auto",
-      "duration": 21,
+      "duration": 14.367,
       "narration": "ولنجعل التعبير يجيب عن أي عضو، نحمّل كل صف العضو والمُوصي معًا، فيصبح السؤال عن أي عضو استعلامًا واحدًا بدل استعلام لكل عضو."
     },
     {
@@ -162,7 +162,7 @@
         "ورسم بياني تريد استرجاع علاقاته"
       ],
       "reveal_at": "auto",
-      "duration": 18,
+      "duration": 12.533,
       "narration": "هذا النوع من الاستعلامات يفيد مع البيانات الشجرية: سلسلة توصيات، أو تسلسل إداري، أو شجرة تصنيفات مهما بلغ عمقها."
     },
     {
@@ -179,7 +179,7 @@
         "فافحص اتجاه العلاقة قبل أن تشغّل"
       ],
       "reveal_at": "auto",
-      "duration": 19,
+      "duration": 13.734,
       "narration": "وإن لم يتوقف الشرط فلن يتوقف الاستعلام، وبيانات فيها حلقة تُنتج صفوفًا بلا نهاية. فافحص اتجاه العلاقة قبل أن تشغّل."
     },
     {
@@ -199,7 +199,7 @@
       ],
       "note": "التعاود ليس سحرًا: هو تكرار منضبط بشرط.",
       "reveal_at": "auto",
-      "duration": 17,
+      "duration": 10.7,
       "narration": "خلاصة الفصل: ابدأ بالصف الذي تعرفه، واربط كل دورة بما أنتجته التي قبلها، واجعل الشرط يقرر متى تقف."
     },
     {
@@ -214,7 +214,7 @@
       "url": "/book/pgexercises/date/index/",
       "note": "PostgreSQL Exercises — Alisdair Owens (CC BY-SA 3.0)",
       "reveal_at": "auto",
-      "duration": 16,
+      "duration": 13.133,
       "narration": "في الفصل التالي نتعامل مع التواريخ والطوابع الزمنية: الحساب بينها، والتقريب، والفواصل الزمنية. تابع معنا."
     }
   ]
