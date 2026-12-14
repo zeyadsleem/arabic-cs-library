@@ -755,8 +755,8 @@ def _ascii_digits(text):
     return (text or "").translate(_ARABIC_INDIC).replace("\u066b", ".")
 
 
-_FORM_PREFIX = ("\u062a", "\u064a", "\u0646", "\u0645", "\u0627", "\u0633")
-_JOINER = ("\u0648", "\u0641", "\u0628", "\u0643", "\u0644")
+_FORM_PREFIX = ("\u062a", "\u064a", "\u0646", "\u0645", "\u0627")  # \u0633 is a root letter: \u0633\u0644\u0627\u0633\u0644 is not \u0644\u0633\u0644
+_JOINER = ("\u0648", "\u0641", "\u0643", "\u0644")  # \u0628 is a root letter: \u0628\u064a\u0627\u0646\u0627\u062a is not \u0627\u0646\u062a
 _FORM_SUFFIX = ("\u0627\u062a", "\u0648\u0646", "\u064a\u0646", "\u0627\u0646",
                 "\u0647\u0627", "\u0647\u0645", "\u064a\u0629")
 _LONG = ("\u0627", "\u0648", "\u064a")
