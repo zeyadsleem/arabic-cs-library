@@ -181,7 +181,7 @@
       "title_px": 96,
       "byline": "الفصل الثاني والثلاثون · أخطاء التزامن",
       "url": "/book/ostep/threads-bugs/index/",
-      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
       "narration": "بهذا صارت الأقفال والمتغيّرات الشرطية والإشارات أدوات في يدك. لكن البرامج المتزامنة تُخفي عيوبها حتى تعمل تحت حمل لم تتوقعه، وهذا ما نراه بعد قليل.",
       "reveal_at": "auto",
       "duration": 15

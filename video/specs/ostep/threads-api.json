@@ -1,171 +1,171 @@
 {
- "id": "ostep/threads-api--index",
- "book": "ostep",
- "title": "Interlude: Thread API (استراحة: واجهة برمجة الخيوط)",
- "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
- "head_right": "Chapter 27 · Thread API (الفصل السابع والعشرون · واجهة الخيوط)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.661
- },
- "scenes": [
-  {
-   "id": "ostep-27-p01",
-   "template": "title",
-   "eyebrow": "الفصل السابع والعشرون",
-   "eyebrow_en": "Chapter 27",
-   "title": "واجهة الخيوط",
-   "title_en": "The thread API",
-   "title_px": 96,
-   "byline": "ما ننشئ به الخيوط وننتظرها ونحميها",
-   "lede": "واجهة واحدة نستعملها في بقية الكتاب: إنشاء خيط، وانتظاره، وقفل يحمي الحالة المشتركة، ومتغيّر شرط يبلّغ بالتغيّر.",
-   "stats": [
+  "id": "ostep/threads-api--index",
+  "book": "ostep",
+  "title": "Interlude: Thread API (استراحة: واجهة برمجة الخيوط)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 27 · Thread API (الفصل السابع والعشرون · واجهة الخيوط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.661
+  },
+  "scenes": [
     {
-     "value": "4",
-     "label": "نداءات تكفي لكل ما يأتي"
+      "id": "ostep-27-p01",
+      "template": "title",
+      "eyebrow": "الفصل السابع والعشرون",
+      "eyebrow_en": "Chapter 27",
+      "title": "واجهة الخيوط",
+      "title_en": "The thread API",
+      "title_px": 96,
+      "byline": "ما ننشئ به الخيوط وننتظرها ونحميها",
+      "lede": "واجهة واحدة نستعملها في بقية الكتاب: إنشاء خيط، وانتظاره، وقفل يحمي الحالة المشتركة، ومتغيّر شرط يبلّغ بالتغيّر.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "نداءات تكفي لكل ما يأتي"
+        },
+        {
+          "value": "create",
+          "label": "بداية الخيط"
+        },
+        {
+          "value": "join",
+          "label": "نهايته"
+        }
+      ],
+      "narration": "هذا فصل استراحة، لكنه استراحة عملية: الواجهة التي سنستعملها في بقية الكتاب. أربعة عناصر تكفي: إنشاء خيط، وانتظار انتهائه، وقفل يحمي الحالة المشتركة، ومتغيّر شرط يبلّغ بأن الحالة تغيّرت.",
+      "reveal_at": "auto",
+      "duration": 17.4
     },
     {
-     "value": "create",
-     "label": "بداية الخيط"
+      "id": "ostep-27-p02",
+      "template": "section",
+      "kicker": "القسم 27.1 · الإنشاء",
+      "kicker_en": "Section 27.1 · Creation",
+      "title": "أربعة وسائط للبداية",
+      "title_en": "Four arguments to start",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "نداء إنشاء الخيط يأخذ مقبضًا",
+        "ودالة يبدأ بها الخيط",
+        "ووسيطًا واحدًا لها",
+        "وقيمة إرجاع تقول أنجح النداء"
+      ],
+      "narration": "نداء إنشاء الخيط يأخذ أربعة أشياء: مقبضًا يعود به إليك، ودالة يبدأ الخيط تنفيذها. ووسيطًا واحدًا يُمرَّر إليها، وقيمة إرجاع تقول هل نجح النداء. والوسيط واحد فقط، فإن أردت أكثر جمعته في بنية.",
+      "reveal_at": "auto",
+      "duration": 17.8
     },
     {
-     "value": "join",
-     "label": "نهايته"
+      "id": "ostep-27-p03",
+      "template": "section",
+      "kicker": "القسم 27.2 · الانتظار",
+      "kicker_en": "Section 27.2 · Completion",
+      "title": "الانتظار لا التخمين",
+      "title_en": "Wait, do not guess",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "النداء الثاني ينتظر خيطًا حتى ينتهي",
+        "ويعيد قيمة إرجاعه",
+        "وإن انتظرت خيطًا واحدًا مرتين فالخطأ",
+        "وإن لم تنتظر فقد تنتهي العملية قبله"
+      ],
+      "narration": "والنداء الثاني ينتظر خيطًا حتى ينتهي، ويعيد ما أرجع. فإن انتظرت الخيط نفسه مرتين فذلك خطأ. وإن لم تنتظر فقد تنتهي العملية قبل أن يُكمل خيطها، فتفقد عمله بلا إشارة.",
+      "reveal_at": "auto",
+      "duration": 15.6
+    },
+    {
+      "id": "ostep-27-p04",
+      "template": "section",
+      "kicker": "القسم 27.3 · الأقفال",
+      "kicker_en": "Section 27.3 · Locks",
+      "title": "قفل يحمي القسم الحرج",
+      "title_en": "A lock around the critical section",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "القفل يبدأ مفتوحًا",
+        "ويُقفل قبل الدخول ويُفتح بعده",
+        "ومن يجده مقفلًا ينتظر",
+        "ويُدمج القفل مع الحالة التي يحميها"
+      ],
+      "narration": "والقفل يبدأ مفتوحًا، يُقفل قبل الدخول إلى القسم الحرج ويُفتح بعده، ومن يجده مقفلًا ينتظر. وأفضل عادة أن يُدمج القفل مع البنية التي يحميها، فلا يُنسى في موضع من الشيفرة.",
+      "reveal_at": "auto",
+      "duration": 16.0
+    },
+    {
+      "id": "ostep-27-p05",
+      "template": "section",
+      "kicker": "القسم 27.4 · الشرط",
+      "kicker_en": "Section 27.4 · Condition variables",
+      "title": "الانتظار حتى يتغيّر شيء",
+      "title_en": "Waiting until something changes",
+      "title_px": 84,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "متغيّر الشرط ينتظر حدوث تغيّر",
+        "والمنتظر يترك القفل أثناء انتظاره",
+        "ومن يغيّر الحالة يُبلّغ",
+        "ويُعاد فحص الشرط بعد الاستيقاظ"
+      ],
+      "narration": "ومتغيّر الشرط يجعل خيطًا ينتظر حتى تتغيّر حالة. والمنتظر يترك القفل أثناء انتظاره ليتيح لغيره العمل، ومن يغيّر الحالة يُبلّغه فيستيقظ. وبعد الاستيقاظ يُعاد فحص الشرط، لا يُفترض.",
+      "reveal_at": "auto",
+      "duration": 16.8
+    },
+    {
+      "id": "ostep-27-p06",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "أربع قواعد",
+      "title_en": "Four rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "إنشاء الخيط يأخذ دالة ووسيطًا واحدًا",
+        "والانتظار يعيد النتيجة",
+        "والقفل يحمي القسم الحرج",
+        "ومتغيّر الشرط ينتظر تغيّرًا لا وقتًا"
+      ],
+      "note": "التالي: كيف نصنع القفل نفسه.",
+      "narration": "أربع قواعد تبقى: الإنشاء يأخذ دالة ووسيطًا واحدًا، والانتظار يعيد النتيجة. والقفل يحمي القسم الحرج، ومتغيّر الشرط ينتظر تغيّرًا لا وقتًا محددًا.",
+      "reveal_at": "auto",
+      "duration": 14.0
+    },
+    {
+      "id": "ostep-27-p07",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "كيف نصنع قفلًا؟",
+      "title_en": "How do we build a lock?",
+      "title_px": 96,
+      "byline": "الفصل الثامن والعشرون · الأقفال",
+      "url": "/book/ostep/threads-locks/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا صارت الواجهة معروفة. ويبقى السؤال الأعمق: كيف يُصنع القفل نفسه على العتاد؟ وهذا موضوع الفصل التالي.",
+      "reveal_at": "auto",
+      "duration": 10.7
     }
-   ],
-   "narration": "هذا فصل استراحة، لكنه استراحة عملية: الواجهة التي سنستعملها في بقية الكتاب. أربعة عناصر تكفي: إنشاء خيط، وانتظار انتهائه، وقفل يحمي الحالة المشتركة، ومتغيّر شرط يبلّغ بأن الحالة تغيّرت.",
-   "reveal_at": "auto",
-   "duration": 17.4
+  ],
+  "provenance": {
+    "page": "content/ostep/threads-api--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
   },
-  {
-   "id": "ostep-27-p02",
-   "template": "section",
-   "kicker": "القسم 27.1 · الإنشاء",
-   "kicker_en": "Section 27.1 · Creation",
-   "title": "أربعة وسائط للبداية",
-   "title_en": "Four arguments to start",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "نداء إنشاء الخيط يأخذ مقبضًا",
-    "ودالة يبدأ بها الخيط",
-    "ووسيطًا واحدًا لها",
-    "وقيمة إرجاع تقول أنجح النداء"
-   ],
-   "narration": "نداء إنشاء الخيط يأخذ أربعة أشياء: مقبضًا يعود به إليك، ودالة يبدأ الخيط تنفيذها. ووسيطًا واحدًا يُمرَّر إليها، وقيمة إرجاع تقول هل نجح النداء. والوسيط واحد فقط، فإن أردت أكثر جمعته في بنية.",
-   "reveal_at": "auto",
-   "duration": 17.8
-  },
-  {
-   "id": "ostep-27-p03",
-   "template": "section",
-   "kicker": "القسم 27.2 · الانتظار",
-   "kicker_en": "Section 27.2 · Completion",
-   "title": "الانتظار لا التخمين",
-   "title_en": "Wait, do not guess",
-   "title_px": 88,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "النداء الثاني ينتظر خيطًا حتى ينتهي",
-    "ويعيد قيمة إرجاعه",
-    "وإن انتظرت خيطًا واحدًا مرتين فالخطأ",
-    "وإن لم تنتظر فقد تنتهي العملية قبله"
-   ],
-   "narration": "والنداء الثاني ينتظر خيطًا حتى ينتهي، ويعيد ما أرجع. فإن انتظرت الخيط نفسه مرتين فذلك خطأ. وإن لم تنتظر فقد تنتهي العملية قبل أن يُكمل خيطها، فتفقد عمله بلا إشارة.",
-   "reveal_at": "auto",
-   "duration": 15.6
-  },
-  {
-   "id": "ostep-27-p04",
-   "template": "section",
-   "kicker": "القسم 27.3 · الأقفال",
-   "kicker_en": "Section 27.3 · Locks",
-   "title": "قفل يحمي القسم الحرج",
-   "title_en": "A lock around the critical section",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "القفل يبدأ مفتوحًا",
-    "ويُقفل قبل الدخول ويُفتح بعده",
-    "ومن يجده مقفلًا ينتظر",
-    "ويُدمج القفل مع الحالة التي يحميها"
-   ],
-   "narration": "والقفل يبدأ مفتوحًا، يُقفل قبل الدخول إلى القسم الحرج ويُفتح بعده، ومن يجده مقفلًا ينتظر. وأفضل عادة أن يُدمج القفل مع البنية التي يحميها، فلا يُنسى في موضع من الشيفرة.",
-   "reveal_at": "auto",
-   "duration": 16.0
-  },
-  {
-   "id": "ostep-27-p05",
-   "template": "section",
-   "kicker": "القسم 27.4 · الشرط",
-   "kicker_en": "Section 27.4 · Condition variables",
-   "title": "الانتظار حتى يتغيّر شيء",
-   "title_en": "Waiting until something changes",
-   "title_px": 84,
-   "item_px": 33,
-   "item_pad": 18,
-   "items": [
-    "متغيّر الشرط ينتظر حدوث تغيّر",
-    "والمنتظر يترك القفل أثناء انتظاره",
-    "ومن يغيّر الحالة يُبلّغ",
-    "ويُعاد فحص الشرط بعد الاستيقاظ"
-   ],
-   "narration": "ومتغيّر الشرط يجعل خيطًا ينتظر حتى تتغيّر حالة. والمنتظر يترك القفل أثناء انتظاره ليتيح لغيره العمل، ومن يغيّر الحالة يُبلّغه فيستيقظ. وبعد الاستيقاظ يُعاد فحص الشرط، لا يُفترض.",
-   "reveal_at": "auto",
-   "duration": 16.8
-  },
-  {
-   "id": "ostep-27-p06",
-   "template": "takeaway",
-   "eyebrow": "ما يبقى",
-   "eyebrow_en": "What stays",
-   "title": "أربع قواعد",
-   "title_en": "Four rules",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 18,
-   "items": [
-    "إنشاء الخيط يأخذ دالة ووسيطًا واحدًا",
-    "والانتظار يعيد النتيجة",
-    "والقفل يحمي القسم الحرج",
-    "ومتغيّر الشرط ينتظر تغيّرًا لا وقتًا"
-   ],
-   "note": "التالي: كيف نصنع القفل نفسه.",
-   "narration": "أربع قواعد تبقى: الإنشاء يأخذ دالة ووسيطًا واحدًا، والانتظار يعيد النتيجة. والقفل يحمي القسم الحرج، ومتغيّر الشرط ينتظر تغيّرًا لا وقتًا محددًا.",
-   "reveal_at": "auto",
-   "duration": 14.0
-  },
-  {
-   "id": "ostep-27-p07",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "كيف نصنع قفلًا؟",
-   "title_en": "How do we build a lock?",
-   "title_px": 96,
-   "byline": "الفصل الثامن والعشرون · الأقفال",
-   "url": "/book/ostep/threads-locks/index/",
-   "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau (CC BY)",
-   "narration": "بهذا صارت الواجهة معروفة. ويبقى السؤال الأعمق: كيف يُصنع القفل نفسه على العتاد؟ وهذا موضوع الفصل التالي.",
-   "reveal_at": "auto",
-   "duration": 10.7
-  }
- ],
- "provenance": {
-  "page": "content/ostep/threads-api--index.md",
-  "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

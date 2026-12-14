@@ -1,0 +1,190 @@
+{
+  "id": "ostep/dialogue-persistence--index",
+  "book": "ostep",
+  "title": "Dialogue: Persistence (حوار: الاستمرارية)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 35 · Dialogue: Persistence (حوار: الاستمرارية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.4
+  },
+  "provenance": {
+    "page": "content/ostep/dialogue-persistence--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-35-p01",
+      "template": "title",
+      "eyebrow": "الفصل الخامس والثلاثون",
+      "eyebrow_en": "Chapter 35",
+      "title": "حوار: الاستمرارية",
+      "title_en": "Dialogue: persistence",
+      "title_px": 88,
+      "byline": "خلاصة على لسان طالب وأستاذ",
+      "lede": "العمود الثالث من أعمدة أنظمة التشغيل: أن تبقى المعلومات بعد انقطاع الكهرباء. الحوار يفتح القسم بمثال الخوخ لا بتعريف، ثم يمهّد لأجهزة الإدخال والإخراج.",
+      "stats": [
+        {
+          "value": "ثلاثة",
+          "label": "أعمدة لا أربعة"
+        },
+        {
+          "value": "الخوخ",
+          "label": "مثال يفتح الفكرة"
+        },
+        {
+          "value": "القرص",
+          "label": "أول ما نلقاه"
+        }
+      ],
+      "narration": "هذا هو العمود الثالث من أعمدة أنظمة التشغيل: أن تبقى المعلومات بعد انقطاع الكهرباء وعطب الأقراص. ويفتح الحوار القسم بمثال الخوخ لا بتعريف، ثم يمهّد لأجهزة الإدخال والإخراج.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-35-p02",
+      "template": "section",
+      "kicker": "الحوار · العمود الثالث",
+      "kicker_en": "The dialogue · the third pillar",
+      "title": "ثلاثة لا أربعة",
+      "title_en": "Three, not four",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الطالب يعدّ أربعة أعمدة",
+        "والأستاذ يصرّ على ثلاثة",
+        "فالتبسيط مقصود هنا",
+        "لا نسيان"
+      ],
+      "narration": "يعدّ الطالب أربعة أعمدة، فيصرّ الأستاذ على ثلاثة ويقول إنه يحاول أن يبقي الأمر بسيطًا. والتبسيط هنا مقصود لا نسيان، وهو ما يجعل الحوار مدخلًا لا مراجعة.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-35-p03",
+      "template": "section",
+      "kicker": "الحوار · معنى الكلمة",
+      "kicker_en": "The dialogue · the word",
+      "title": "معنى آخر",
+      "title_en": "Another meaning",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "في المعجم: مثابرة عنيدة",
+        "وفي الأنظمة: أن تبقى البيانات",
+        "نفس الروح بمعنى مختلف",
+        "فالتشبيه يخدم الفكرة"
+      ],
+      "narration": "في المعجم تعني الكلمة مثابرة راسخة رغم الصعوبة، أما في الأنظمة فتعني أن تبقى البيانات بعد أن ينقطع ما يحملها. وهي روح واحدة بمعنى مختلف، والتشبيه هنا يخدم الفكرة لا يزينها.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-35-p04",
+      "template": "section",
+      "kicker": "الحوار · مثال الخوخ",
+      "kicker_en": "The dialogue · the peaches",
+      "title": "كيف يدوم الخوخ",
+      "title_en": "Making peaches last",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تقطف خوخًا كثيرًا",
+        "وتريد أن يدوم الشتاء كله",
+        "فتخلّله أو تخبزه أو تصنع مربّى",
+        "والعمل الأكبر هو ثمن الدوام"
+      ],
+      "narration": "تقطف خوخًا كثيرًا وتريد أن يدوم شتاءً كاملًا، فتخلّله أو تخبزه أو تصنع منه مربّى. والعمل الأكبر هو ثمن الدوام، وكذلك الأمر مع المعلومات: جعلها تدوم يكلّف أكثر من إنتاجها.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-35-p05",
+      "template": "section",
+      "kicker": "الحوار · لماذا يصعب",
+      "kicker_en": "The dialogue · why it is hard",
+      "title": "أعطال وانقطاعات",
+      "title_en": "Failures and outages",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الأقراص تعطب",
+        "والكهرباء تنقطع",
+        "والبرنامج ينهار في منتصف الكتابة",
+        "فلا بد من افتراض الأسوأ"
+      ],
+      "narration": "يصعب أن تدوم المعلومات لأن الأقراص تعطب، والكهرباء تنقطع، والبرنامج قد ينهار في منتصف الكتابة. فلا بد من افتراض الأسوأ في كل خطوة، وهذا ما يبني عليه القسم كله.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-35-p06",
+      "template": "section",
+      "kicker": "الحوار · من أين نبدأ",
+      "kicker_en": "The dialogue · where to start",
+      "title": "من الجهاز",
+      "title_en": "Start with the device",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "قبل الملفات والقرص",
+        "لا بد من فهم الجهاز نفسه",
+        "كيف يكلّم النظامُ القرصَ",
+        "ومن هنا يبدأ الفصل التالي"
+      ],
+      "narration": "قبل أن نتكلم عن الملفات أو عن جدولة القرص، لا بد من فهم الجهاز نفسه: كيف يكلّم النظام القرص، وكيف يعرف أن العمل انتهى. ومن هنا يبدأ الفصل التالي.",
+      "reveal_at": "auto",
+      "duration": 16.5
+    },
+    {
+      "id": "ostep-35-p07",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الاستمرارية عمود ثالث لا رابع",
+        "وثمنها عمل أكبر من الإنتاج",
+        "وافترض العطب في كل خطوة"
+      ],
+      "note": "التالي: أجهزة الإدخال والإخراج، حيث تبدأ الحكاية.",
+      "narration": "ثلاث قواعد تبقى: الاستمرارية عمود ثالث لا رابع، وثمنها عمل أكبر من عمل الإنتاج، وافترض العطب في كل خطوة تكتب فيها. بها يبدأ القسم الذي لا ينتهي إلا بنظام ملفات كامل.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-35-p08",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أجهزة الإدخال والإخراج",
+      "title_en": "I/O devices",
+      "title_px": 96,
+      "byline": "الفصل السادس والثلاثون · أجهزة الإدخال والإخراج",
+      "url": "/book/ostep/file-devices/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا فُتح قسم الاستمرارية على مثال وثلاث قواعد. ونبدأه من الأسفل، من الجهاز نفسه، أي من أجهزة الإدخال والإخراج وكيف يكلّمها نظام التشغيل.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}
