@@ -378,3 +378,18 @@ content/<book>/<page>--index.md, and the clip's own head card, whose running hea
 chapter the clip is about. Checking the byline against the live destination title proves the
 destination is right; it says nothing about the routing, and it is the check that passes
 while the routing is wrong. Read the provenance path before a row is keyed, not after.
+
+## The destination check reads the destination page's own title, including its number
+
+A closing card is verified against the page it points at, and against that page's own live
+title, never against the card's own wording or the map's label. A card that prints a chapter
+number carries a second claim that has to be checked the same way: a byline naming
+الفصل الأربعون is only verified when the page it points at, /book/ostep/file-implementation/,
+answers with chapter 40 in its own title, "Chapter 40 File System Implementation (الفصل 40:
+تنفيذ نظم الملفات)". A number that matches the neighbouring card's number is not evidence; the
+destination page's title is.
+
+This is the hosting-page rule above seen from the other side: the byline proves the destination
+and nothing else, so the destination has to be read rather than inferred. The title comes from
+src/lib/generated/sections/<book>__<chapter>--<slug>.json, whose `title` field carries the
+printed chapter number.
