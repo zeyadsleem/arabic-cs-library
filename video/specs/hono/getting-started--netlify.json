@@ -1,0 +1,88 @@
+{
+  "id": "hono/getting-started--netlify",
+  "book": "hono",
+  "title": "Netlify",
+  "head_left": "Hono Documentation (التوثيق الكامل)",
+  "head_right": "Chapter by chapter · Netlify (فصلًا فصلًا · Netlify)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 12.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "لماذا",
+      "kicker_en": "Why it fits",
+      "title": "دوال الحافة",
+      "title_en": "Edge Functions",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "استضافة ثابتة وخدمات بلا خادم",
+        "دوال الحافة بـ Deno و TypeScript",
+        "والنشر بأداة Netlify"
+      ],
+      "id": "hono-hnet-p01",
+      "reveal_at": 9.8,
+      "narration": "Netlify تقدّم استضافة للمواقع الثابتة وخدمات خلفية بلا خادم، ودوال الحافة تجعل الصفحات حيّة. دوال الحافة تُكتب بـ Deno، والنشر يسهل عبر أداة Netlify، ومع هونو تبني التطبيق لها.",
+      "duration": 18.5
+    },
+    {
+      "template": "section",
+      "kicker": "البداية",
+      "kicker_en": "Setup",
+      "title": "قالب جاهز",
+      "title_en": "A ready template",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "ابدأ بأمر إنشاء مشروع هونو",
+        "واختر قالب netlify",
+        "ثم ثبّت الحزم"
+      ],
+      "id": "hono-hnet-p02",
+      "reveal_at": "auto",
+      "narration": "تبدأ المشروع بأمر إنشاء هونو، وتختار قالب netlify، ثم تثبّت الحزم.",
+      "duration": 7.2
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "AWS Lambda",
+      "latin_title_only": true,
+      "title_px": 96,
+      "byline": "الصفحة التالية · AWS Lambda",
+      "url": "/book/hono/getting-started/aws-lambda/",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) — الترجمة العربية",
+      "id": "hono-hnet-p03",
+      "reveal_at": 6.0,
+      "narration": "وفي الصفحة التالية ننتقل إلى النشر على AWS Lambda.",
+      "duration": 6.25,
+      "title_en": "AWS Lambda"
+    }
+  ],
+  "provenance": {
+    "page": "content/hono/getting-started--netlify.md",
+    "narration_source": "Taken from the delivered .vtt (static/media/hono/getting-started--netlify.ar.vtt): each scene's narration is the cues that fall inside that scene",
+    "durations_source": "measured from the delivered mp4 in archive.org item arabic-cs-library-videos-2 (hono--getting-started--netlify.mp4, 801618 bytes, 31.950 s): scene boundaries read off the file's own cuts",
+    "observed_card_text": "Three cards, no title card and no takeaway: two section cards and a closing card. The running head prints the chapter line 'Chapter by chapter · Netlify (فصلًا فصلًا · Netlify)' on the left and 'Hono Documentation (التوثيق الكامل)' on the right. p01 prints the kicker 'Why it fits (لماذا)', the English line 'Edge Functions' at the left margin of the text column, the title 'دوال الحافة' and three lines: استضافة ثابتة وخدمات بلا خادم · دوال الحافة بـ Deno و TypeScript · والنشر بأداة Netlify. p02 prints 'Setup (البداية)' over 'A ready template' and 'قالب جاهز' with three lines: ابدأ بأمر إنشاء مشروع هونو · واختر قالب netlify · ثم ثبّت الحزم. p03 closes on 'Next (التالي)' with the Latin title 'AWS Lambda' alone in the headline slot, the byline 'الصفحة التالية · AWS Lambda', the url /book/hono/getting-started/aws-lambda/ and the note 'Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) — الترجمة العربية'. The closing card prints no English line under the Latin title, which is the latin_title_only shape the template already has.",
+    "card_means": {
+      "p01_section": 1.05,
+      "p02_section": 1.05,
+      "p03_closing": 1.22
+    }
+  },
+  "version": 1
+}
