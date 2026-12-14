@@ -138,12 +138,3 @@ video/specs/tanstack-router/index.json	tanstack-router-index-p08	accept	the card
 video/specs/use-the-index-luke/sql-testing-scalability-system-load.json	use-the-index-luke-sql-testing-scalability-system-load-p09	accept	the card names the same page in fewer or different words; the page prints: زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي
 video/specs/use-the-index-luke/sql-where-clause-functions.json	use-the-index-luke-sql-where-clause-functions-p08	accept	the card names the same page in fewer or different words; the page prints: البحث غير الحساس لحالة الأحرف باستخدام `UPPER` أو `LOWER`
 video/specs/use-the-index-luke/sql-where-clause-obfuscation-math.json	use-the-index-luke-sql-where-clause-obfuscation-math-p07	accept	the card names the same page in fewer or different words; the page prints: الأداء وقابلية التوسع
-video/specs/ostep/cpu-mechanisms--index.json	ostep-cpu-mechanisms-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 7: الجدولة: مقدمة
-video/specs/ostep/cpu-sched--index.json	ostep-cpu-sched-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 8: الجدولة: قائمة الانتظار متعددة المستويات
-video/specs/ostep/cpu-sched-lottery--index.json	ostep-cpu-sched-lottery-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 10: الجدولة على معالجات متعددة، متقدّم
-video/specs/ostep/cpu-sched-mlfq--index.json	ostep-cpu-sched-mlfq-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 9: الجدولة: الحصة التناسبية
-video/specs/ostep/cpu-sched-multi--index.json	ostep-cpu-sched-multi-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 13: التجريد: فضاءات العناوين
-video/specs/ostep/vm-api--index.json	ostep-vm-api-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 15: الآلية: ترجمة العناوين
-video/specs/ostep/vm-intro--index.json	ostep-vm-intro-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 14: استراحة: واجهة برمجة الذاكرة
-video/specs/ostep/vm-mechanism--index.json	ostep-vm-mechanism-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 16: التقطيع
-video/specs/mit-6100l/lecture-17.json	mit-6100l-l17-p11	accept	the card names the same page in fewer or different words; the destination's video label prints: المحاضرة 18: المزيد من طرائق الأصناف في بايثون
