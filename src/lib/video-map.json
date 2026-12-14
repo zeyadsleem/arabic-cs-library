@@ -467,11 +467,12 @@
     },
     "/book/database-foundations/model-logisch-oefeningen/index/": {
       "label": "الفيديو السابع عشر · نموذج البيانات المنطقي: تمارين",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-logisch-oefeningen--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--model-logisch-oefeningen--index-0d97448e.mp4",
       "poster": "/media/database-foundations/model-logisch-oefeningen--index-poster.jpg",
+      "captions": "/media/database-foundations/model-logisch-oefeningen--index.ar.vtt",
       "duration": "2:05",
-      "bytes": 3720588,
-      "sha256": "e1a59f0644cd2f15fd6d32f115f5e7351c48daa36c1b13f89e4208261cf27f74",
+      "bytes": 3716427,
+      "sha256": "0d97448e4d654c3772912b7336ac288580f0c34fc01a9d3475aa780ac870fbcd",
       "added": "2026-12-14"
     },
     "/book/database-foundations/model-vraag-naar-data/index/": {
@@ -556,12 +557,12 @@
     },
     "/book/database-foundations/sql-outerjoin/index/": {
       "label": "الفيديو الخامس عشر · وصل الجداول باستخدام OUTER JOIN",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-outerjoin--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-outerjoin--index-b998ee04.mp4",
       "poster": "/media/database-foundations/sql-outerjoin--index-poster.jpg",
       "captions": "/media/database-foundations/sql-outerjoin--index.ar.vtt",
       "duration": "2:35",
-      "bytes": 4159175,
-      "sha256": "7b05d948455944eb9c4d1297aa085a6cd0e5579df31a04a619b9530eb79ff2c3",
+      "bytes": 4084327,
+      "sha256": "b998ee0485d892072ddea6c046a70fc0eed6c4faa24d7969852cb95589f06433",
       "added": "2026-12-13"
     },
     "/book/database-foundations/sql-pgadmin/index/": {
