@@ -1223,12 +1223,12 @@
     },
     "/book/kinney/python-ai/index/": {
       "label": "الفيديو الثامن · أساسيات الذكاء الاصطناعي بلغة Python",
-      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--python-ai--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--python-ai--index-v2.mp4",
       "poster": "/media/kinney/python-ai--index-poster.jpg",
       "captions": "/media/kinney/python-ai--index.ar.vtt",
       "duration": "1:55",
-      "bytes": 3119827,
-      "sha256": "7c9ab8d4e4147f02d00bf6530a78ee87e4dee92edd0fef9dff0d4efc32e19d92",
+      "bytes": 3129758,
+      "sha256": "3460d6f6f7e244892dbe142dce16138fe913b2ba4ef350b4c4120e4c704ad9ef",
       "added": "2026-12-13"
     },
     "/book/kinney/react-performance/index/": {
