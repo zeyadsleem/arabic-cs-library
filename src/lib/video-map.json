@@ -1041,12 +1041,12 @@
     },
     "/book/hono/agents/index/": {
       "label": "الفيديو الثامن · Hono لوكلاء البرمجة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--agents--index-cc.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--agents--index-v2.mp4",
       "poster": "/media/hono/agents--index-poster.jpg",
       "captions": "/media/hono/agents--index.ar.vtt",
-      "duration": "2:37",
-      "bytes": 4356773,
-      "sha256": "d4fd846af3da706f7c9a75006670513506b63e621aa2e638a474edcbce323551",
+      "duration": "2:36",
+      "bytes": 4323905,
+      "sha256": "f189c027e1841af8076e171bccc8a054b7269fc7f352f20682921390569835b0",
       "added": "2026-12-12"
     },
     "/book/hono/api/hono/": {
@@ -1081,22 +1081,22 @@
     },
     "/book/hono/guides/index/": {
       "label": "الفيديو السادس · الترحيل إلى v5",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--index-v3.mp4",
       "poster": "/media/hono/guides--index-poster.jpg",
       "captions": "/media/hono/guides--index.ar.vtt",
-      "duration": "2:35",
-      "bytes": 4262202,
-      "sha256": "9153791a46238fbd093e01964dadfec3a53c5ff4b991ae7dc07ff1d62d5b3148",
+      "duration": "2:34",
+      "bytes": 4187213,
+      "sha256": "f2f4421e5fcc7bd7746722b8f7f8e9e6f7d04e18c2f79ea60ae49a985d765e47",
       "added": "2026-12-12"
     },
     "/book/hono/helpers/index/": {
       "label": "الفيديو الخامس · مساعد Accepts",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--index-v3.mp4",
       "poster": "/media/hono/helpers--index-poster.jpg",
       "captions": "/media/hono/helpers--index.ar.vtt",
       "duration": "2:16",
-      "bytes": 3519276,
-      "sha256": "0ea7eae517e9863f1aa4d7b4b1c141b68dacb37a8195466b46dd340ef8723bd6",
+      "bytes": 3480927,
+      "sha256": "bbc72952750e57e0a0e83873eadad6adb359519becebea08c60d7f24270f2c18",
       "added": "2026-12-12"
     },
     "/book/hono/middleware-builtin/index/": {
@@ -4412,6 +4412,16 @@
       "duration": "1:39",
       "bytes": 2354241,
       "sha256": "fb0588f981a540f0e09f94489406d8d5d9c0e34ccfe616750ed1e4a7a6165c11",
+      "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-breaking-turings-code-version-1/": {
+      "label": "الفصل التاسع · الجزء الثاني · كسر شفرة تورنغ (الإصدار ١٫٠)",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch09-number-theory--sec-breaking-turings-code-version-1-5447de43.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-breaking-turings-code-version-1-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-breaking-turings-code-version-1.ar.vtt",
+      "duration": "1:31",
+      "bytes": 2228837,
+      "sha256": "95a0df474d8574e953796568882215cc7bf149128eb414615780992a229cc8d2",
       "added": "2026-12-14"
     }
   }
