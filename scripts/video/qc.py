@@ -460,7 +460,38 @@ def arabic_name_in_half(half):
     return name if name and name != text else ""
 
 
-def _closing_distinct_case(card_title, card_title_en, page_title, label=None):
+def _is_contiguous_run(card, haystack):
+    """Whether the card's text is a contiguous run of whole words inside haystack.
+
+    Main's rule of 14 Dec: a closing card may print a contiguous run of its
+    destination's own name, not only the whole string, because a shorter name is
+    what the destination's own card would print. A run is whole words in order
+    with nothing skipped in the middle: the shorter name is a run of the longer
+    one, and a line that skips the words between is a run of nothing.
+    """
+    needle = _closing_line_key(card).split()
+    hay = _closing_line_key(haystack).split()
+    if not needle or not hay or len(needle) > len(hay):
+        return False
+    for i in range(len(hay) - len(needle) + 1):
+        if hay[i:i + len(needle)] == needle:
+            return True
+    return False
+
+
+def _shorter_string_rivals(card, book_names):
+    """The other pages in the same book whose own name carries this shorter string.
+
+    A shortening is only safe while it points at one page. The moment a second page
+    in the same book carries the same string, the card has two possible
+    destinations and the gate fails rather than guessing which one the reader will
+    land on.
+    """
+    return [name for name in (book_names or []) if name and _is_contiguous_run(card, name)]
+
+
+def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
+                            book_names=None, book=""):
     """Whether one card passes, from its two lines and its destination's own name.
 
     The chain main ruled on 14 Dec: the page prints its own name, the row's label
@@ -495,10 +526,20 @@ def _closing_distinct_case(card_title, card_title_en, page_title, label=None):
                 f"it, and if it is part of the name the card should print it")
         label = label_name(label)
         if _k(arabic) != _k(label):
-            return False, (
-                f"prints {arabic!r} where the destination's video label is {label!r}; the "
-                f"Arabic line carries the label verbatim, because the label is what a reader "
-                f"carries from the card to the page")
+            run = _is_contiguous_run(arabic, label)
+            if not run:
+                return False, (
+                    f"prints {arabic!r} where the destination's video label is {label!r}; the "
+                    f"Arabic line carries the label verbatim, because the label is what a reader "
+                    f"carries from the card to the page, and it is not a contiguous run of that "
+                    f"label either")
+            rivals = _shorter_string_rivals(arabic, book_names)
+            if rivals:
+                shown = ", ".join(repr(r) for r in sorted(rivals)[:3])
+                return False, (
+                    f"prints {arabic!r}, which is a contiguous run of its destination's own name, "
+                    f"but {len(rivals)} other page(s) in {book or 'this book'} carry that same "
+                    f"string ({shown}), so the shortening is ambiguous within the book")
         if _k(latin) == _k(arabic) and _has_arabic(label):
             return False, (
                 f"prints the same text in both lines ({arabic!r}) and this destination's label "
@@ -561,6 +602,23 @@ _CLOSING_DISTINCT_FIXTURES = [
     ("API", "API", "API", None, True, "no label, a destination that prints no Arabic at all"),
     ("التشغيل الآلي", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", None, False,
      "no label, Arabic line invented"),
+    # main's rule of 14 Dec: a contiguous run of the destination's own name is a
+    # legal shortening, and only while it points at one page in the book
+    ("\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python",
+     "AI Fundamentals with Python",
+     "AI Fundamentals with Python (\u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python)",
+     "\u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0627\u0644\u0633\u0627\u0628\u0639 \u00b7 \u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python",
+     True, "a contiguous run of the destination's label, unambiguous in its book", []),
+    ("\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python",
+     "AI Fundamentals with Python",
+     "AI Fundamentals with Python (\u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python)",
+     "\u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0627\u0644\u0633\u0627\u0628\u0639 \u00b7 \u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python",
+     False, "the same shorter string on another page of the book fails as ambiguous",
+     ["\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python"]),
+    ("\u0627\u0644\u062a\u0639\u0644\u0651\u0645 \u0627\u0644\u0639\u0645\u064a\u0642", "AI Fundamentals with Python",
+     "AI Fundamentals with Python (\u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python)",
+     "\u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0627\u0644\u0633\u0627\u0628\u0639 \u00b7 \u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python",
+     False, "words skipped in the middle are not a contiguous run", []),
 ]
 
 
@@ -573,8 +631,11 @@ def _closing_distinct_self_test():
     announce = not _SELF_TEST_ANNOUNCED
     _SELF_TEST_ANNOUNCED.append(True)
     bad = []
-    for card, latin, page, label, want, what in _CLOSING_DISTINCT_FIXTURES:
-        got, why = _closing_distinct_case(card, latin, page, label)
+    for fixture in _CLOSING_DISTINCT_FIXTURES:
+        card, latin, page, label, want, what = fixture[:6]
+        book_names = fixture[6] if len(fixture) > 6 else None
+        got, why = _closing_distinct_case(card, latin, page, label,
+                                         book_names=book_names, book="kinney")
         verdict = "pass" if want else "fail"
         if got != want:
             bad.append(f"{what}: wanted {verdict}, got {'pass' if got else 'fail'}")
@@ -664,9 +725,23 @@ def gate_closing_distinct(spec, page_titles=None, known=None, spec_path=None, la
                 f"prints the same text in both lines ({arabic!r}) and its destination page's "
                 f"title is not on disk to judge it by" if same else "")
         else:
+            book_names = []
+            book = ""
+            if key:
+                book = key[0]
+                for other_key, other_title in (page_titles or {}).items():
+                    if other_key == key or (isinstance(other_key, tuple) and other_key[0] != book):
+                        continue
+                    other_half = printed_arabic_half(other_title)
+                    if other_half:
+                        book_names.append(other_half)
+                    other_label = labels.get(other_key) if labels is not None else None
+                    if other_label:
+                        book_names.append(label_name(other_label))
             ok, why = _closing_distinct_case(
                 scene.get("title"), scene.get("title_en"), page_title,
-                labels.get(key) if (labels is not None and key) else None)
+                labels.get(key) if (labels is not None and key) else None,
+                book_names=book_names, book=book)
         card_key = (spec_path, scene.get("id", "?"))
         if not ok:
             if known is not None and card_key in known:
