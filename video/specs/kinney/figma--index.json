@@ -1,0 +1,243 @@
+{
+  "id": "kinney/figma--index",
+  "book": "kinney",
+  "title": "Figma for Developers (Figma للمطوّرين)",
+  "head_left": "Figma for Developers (Figma للمطوّرين)",
+  "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "Figma for Developers (Figma للمطوّرين)",
+      "title": "جسر بين التصميم والتطوير",
+      "title_en": "A bridge between design and code",
+      "title_px": 104,
+      "byline": "Steve Kinney · الدورة الخامسة في هذا الكتاب",
+      "lede": "لماذا ينظر مهندس الواجهة الأمامية إلى Figma بعين مختلفة.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "مهارات تخرج بها"
+        },
+        {
+          "value": "2",
+          "label": "متطلبان لا غير"
+        },
+        {
+          "value": "1",
+          "label": "ملف مشروع مشترك"
+        }
+      ],
+      "id": "kinney-figma-p01",
+      "reveal_at": "auto",
+      "narration": "هذه دورة Figma، لكنها ليست عن التصميم وحده. الفكرة أن نبني جسرًا بين التصميم والتطوير. جسرًا يجعل التعاون أسهل. ويجعل تنفيذ التصميم في الشيفرة أمرًا طبيعيًا.",
+      "duration": 18.0
+    },
+    {
+      "template": "section",
+      "kicker": "لماذا Figma",
+      "kicker_en": "Why Figma",
+      "title": "منظور المطوّر",
+      "title_en": "The developer's point of view",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 26,
+      "items": [
+        "كتبه مصممون وللمصممين",
+        "الزاوية هنا زاوية مهندس",
+        "الأسئلة تتغير قبل الأدوات"
+      ],
+      "id": "kinney-figma-p02",
+      "reveal_at": 3.0,
+      "narration": "معظم المحتوى المنتشر عن Figma كتبه مصممون وللمصممين. هذه الدورة تأخذ زاوية أخرى. زاوية مهندس الواجهة الأمامية، أو مهندس الويب الكامل. وإلى جانب استخدام الأداة، سنتعلم كيف يصل التصميم إلى التطبيق.",
+      "duration": 20.4,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "section",
+      "kicker": "ماذا نتعلم",
+      "kicker_en": "What you learn",
+      "title": "أكثر من أداة",
+      "title_en": "More than a tool",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 26,
+      "items": [
+        "استخدام Figma بثقة",
+        "تعاون أفضل عند التسليم",
+        "تنفيذ التصميم داخل مشروعك"
+      ],
+      "id": "kinney-figma-p03",
+      "reveal_at": 2.9,
+      "narration": "لن تتعلم استخدام Figma فحسب. الهدف أن تكون متعاونًا أفضل مع المصممين عند تسليم التصميم. وأن تملك المهارات التي تنقل تصميم Figma إلى تطبيقك. هذه هي الفائدة التي تبقى بعد الدورة.",
+      "duration": 17.4,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "section",
+      "kicker": "الترجمة إلى شيفرة",
+      "kicker_en": "Translation to code",
+      "title": "من التصميم إلى الشيفرة",
+      "title_en": "From design to code",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 26,
+      "items": [
+        "ترجمة التصميم إلى شيفرة",
+        "مساهمة في نظام تصميم",
+        "عمل فعّال مع المصممين"
+      ],
+      "id": "kinney-figma-p04",
+      "reveal_at": 1.6,
+      "narration": "بنهاية الدورة ستفهم كيف تترجم التصميمات إلى شيفرة. وكيف تساهم في نظام تصميم. وكيف تعمل مع المصممين بفعالية.",
+      "duration": 14.1,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "section",
+      "kicker": "وللمصممين",
+      "kicker_en": "For designers",
+      "title": "الدورة لك أيضًا",
+      "title_en": "This course is for you too",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 26,
+      "items": [
+        "نظّم تصميمك ليريح المطوّر",
+        "التسليم يبدأ من التصميم",
+        "الفريق كله يكسب"
+      ],
+      "id": "kinney-figma-p05",
+      "reveal_at": "auto",
+      "narration": "وإن كنت مصممًا فهذه الدورة لك أيضًا. ستتعلم كيف تنظم تصميماتك لتريح المطوّرين. تنظيمك للتصميم يوفّر على المطوّر وقتًا.",
+      "duration": 13.0,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "section",
+      "kicker": "المتطلبات",
+      "kicker_en": "Prerequisites",
+      "title": "ما تحتاجه",
+      "title_en": "What you need",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 26,
+      "items": [
+        "حساب Figma ومتصفح ويب",
+        "تطبيق سطح المكتب، اختياري",
+        "إضافة Figma للمحرّر، اختيارية"
+      ],
+      "id": "kinney-figma-p06",
+      "reveal_at": 2.3,
+      "narration": "المتطلبات قليلة. حساب Figma ومتصفح ويب، لا أكثر. واختياريًا تطبيق سطح المكتب، وإضافة Figma لمحرر VS Code. أي ترتيب يبدأ من هنا.",
+      "duration": 15.3,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "section",
+      "kicker": "الاشتراك المدفوع",
+      "kicker_en": "Paid accounts",
+      "title": "ما يحتاج اشتراكًا",
+      "title_en": "What needs a subscription",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 26,
+      "items": [
+        "وضع المطوّر يحتاج اشتراكًا",
+        "أوضاع المتغيّرات كذلك",
+        "لا يُتوقع منك اشتراك مدفوع"
+      ],
+      "id": "kinney-figma-p07",
+      "reveal_at": 7.2,
+      "narration": "بعض الميزات تحتاج اشتراكًا مدفوعًا، مثل Dev Mode وأوضاع المتغيّرات. لا يُتوقع منك اشتراك مدفوع. سنستكشفها حيث تسمح الخطة المجانية.",
+      "duration": 13.9,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "section",
+      "kicker": "ملف المشروع",
+      "kicker_en": "The project file",
+      "title": "ملف واحد نعمل عليه",
+      "title_en": "One shared project file",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 26,
+      "items": [
+        "ملف مشروع واحد للدورة",
+        "اصنع نسخة وتابع معنا",
+        "النسخة تحفظ تجاربك"
+      ],
+      "id": "kinney-figma-p08",
+      "reveal_at": "auto",
+      "narration": "سنعمل على ملف مشروع Figma واحد طوال الدورة. اصنع نسخة منه وتابع معنا. النسخة تحفظ تجاربك، وتبقيك قريبًا من الأصل.",
+      "duration": 11.7,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "ما تحمله معك",
+      "title_en": "What you take away",
+      "title_px": 104,
+      "item_px": 34,
+      "item_pad": 26,
+      "items": [
+        "جسر بين التصميم والتطوير",
+        "مهارة تنفيذ التصميم في الشيفرة",
+        "تعاون أوضح مع المصممين"
+      ],
+      "id": "kinney-figma-p09",
+      "reveal_at": 1.4,
+      "narration": "الخلاصة أن Figma للمطوّر جسر لا أداة رسم. تخرج منها بمهارة تنفيذ التصميم في الشيفرة. وبقدرة على التعاون مع المصممين بوضوح.",
+      "duration": 13.7,
+      "extra_css": ".title-en{text-align:left!important}"
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "TypeScript للويب الكامل",
+      "title_px": 88,
+      "byline": "الفصل التالي في هذا الكتاب",
+      "url": "/book/kinney/full-stack-typescript/index/",
+      "note": "Steve Kinney — Figma for Developers، ترجمة عربية داخل هذه المكتبة.",
+      "id": "kinney-figma-p10",
+      "reveal_at": "auto",
+      "narration": "بهذا تنتهي النظرة العامة على Figma. الفصل التالي ينتقل إلى TypeScript للويب الكامل. حيث تلتقي الواجهة بالخادم في مشروع واحد.",
+      "duration": 14.61,
+      "extra_css": ".zone h1{text-align:right!important;direction:rtl!important}"
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/figma--index.md",
+    "narration_source": "the delivered clip's own captions: 34 cues, the last ending at 00:02:26.217 against a 152.11 s file",
+    "durations_source": "the served file's own cuts, measured at 10 fps on archive.org item arabic-cs-library-videos, file kinney--figma--index.mp4 (3669888 bytes, 152.11 s)",
+    "observed_card_text": "The delivered cards put the book in the running head and the lecture in the other side, the reverse of the mit-6100l clips: the header prints 'Lecture 5 of 16 (المحاضرة 5 من 16)' on the left and 'Figma for Developers (Figma للمطوّرين)' on the right. Every section card prints its English title at the left margin of the text column, at roughly a third of the Arabic title's size, where the current theme draws it right-aligned above the title; the spec reproduces that with extra_css. The title card prints 'جسر بين التصميم والتطوير' with 'A bridge between design and code' beneath it, the byline 'Steve Kinney · الدورة الخامسة في هذا الكتاب', the lede, and three stats: 4 'مهارات تخرج بها', 2 'متطلبان لا غير', 1 'ملف مشروع مشترك'. The takeaway card prints 'الخلاصة (In summary)' as a green kicker with 'ما تحمله معك' and 'What you take away'. The closing card prints 'التالي (Next)', the Arabic title 'TypeScript للويب الكامل', the byline 'الفصل التالي في هذا الكتاب', the URL '/book/kinney/full-stack-typescript/index/' and the note 'Steve Kinney — Figma for Developers، ترجمة عربية داخل هذه المكتبة.' It carries no English line under the Arabic title, while every other card in the clip carries one, so the spec prints none there either and the card is on the rebuild list in video/closing-card-rebuilds.tsv.",
+    "card_means": {
+      "p01_title": 1.06,
+      "p02_section": 1.99,
+      "p03_section": 2.04,
+      "p04_section": 2.0,
+      "p05_section": 1.94,
+      "p06_section": 2.2,
+      "p07_section": 2.14,
+      "p08_section": 1.92,
+      "p09_takeaway": 2.99,
+      "p10_closing": 1.18,
+      "note": "mean absolute difference at 480x270 with the bottom 20 px cropped, rendered card against the delivered frame taken at the end of each scene with every reveal done. Threshold 2.0 with no pixel over 8 is the house rule; five cards sit between 2.0 and 3.0 with identical text, type and position and a few pixels of internal spacing out, which is the same residual class as the eight mit-6100l lectures and the same repair: a per-card item_pad and item_px pass, parked by main on 14 December."
+    }
+  }
+}
