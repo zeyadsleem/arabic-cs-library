@@ -1,153 +1,153 @@
 {
- "id": "use-the-index-luke/sql-testing-scalability--index",
- "book": "use-the-index-luke",
- "title": "Performance and Scalability (الأداء وقابلية التوسع)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Performance and scalability (فصلًا فصلًا · الأداء والتوسّع)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content-src/use-the-index-luke/sql-testing-scalability.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-testing-scalability-p01",
-   "eyebrow": "تعريفان لكلمة واحدة",
-   "eyebrow_en": "Two definitions",
-   "title": "الأداء وقابلية التوسّع",
-   "title_en": "Performance and Scalability",
-   "title_px": 76,
-   "byline": "التوسّع ليس دائمًا شراء عتاد",
-   "lede": "والتعريف الأشهر ليس الأدقّ.",
-   "stats": [
+  "id": "use-the-index-luke/sql-testing-scalability--index",
+  "book": "use-the-index-luke",
+  "title": "Performance and Scalability (الأداء وقابلية التوسع)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Chapter by chapter · Performance and scalability (فصلًا فصلًا · الأداء والتوسّع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content-src/use-the-index-luke/sql-testing-scalability.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "تعريفان للتوسّع"
+      "template": "title",
+      "id": "use-the-index-luke-sql-testing-scalability-p01",
+      "eyebrow": "تعريفان لكلمة واحدة",
+      "eyebrow_en": "Two definitions",
+      "title": "الأداء وقابلية التوسّع",
+      "title_en": "Performance and Scalability",
+      "title_px": 76,
+      "byline": "التوسّع ليس دائمًا شراء عتاد",
+      "lede": "والتعريف الأشهر ليس الأدقّ.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "تعريفان للتوسّع"
+        },
+        {
+          "value": "2",
+          "label": "اتجاهان للعتاد"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "يتناول هذا الفصل أداء قواعد البيانات وقابليتها للتوسّع. وسنبدأ بتعريف الكلمة نفسها، لأن لها تعريفين، ولكل واحد أثر مختلف على ما نبنيه."
     },
     {
-     "value": "2",
-     "label": "اتجاهان للعتاد"
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-p02",
+      "kicker": "التعريف الأول",
+      "kicker_en": "The first definition",
+      "title": "حمل متنامٍ بأداء مقبول",
+      "title_en": "Growing work, decent speed",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قدرة النظام على حمل عمل متنامٍ",
+        "بأداء مقبول",
+        "وهو التعريف الأقرب إلى الأداء"
+      ],
+      "reveal_at": "auto",
+      "narration": "التعريف الأول: قابلية التوسّع قدرة النظام على أن يحمل عملًا متناميًا بأداء مقبول. وهذا التعريف قريب من الأداء نفسه، ويسأل: ماذا يحدث حين يكبر الحمل؟"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-p03",
+      "kicker": "التعريف الثاني",
+      "kicker_en": "The second definition",
+      "title": "أن يُوسَّع ليستوعب",
+      "title_en": "Enlarged to absorb it",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قدرة النظام على أن يُوسَّع",
+        "ليستوعب النمو",
+        "وهو الأكثر شيوعًا في الحديث"
+      ],
+      "reveal_at": "auto",
+      "narration": "والتعريف الثاني: قدرة النظام على أن يُوسَّع ليستوعب ذلك النمو. وهو التعريف الأكثر شيوعًا بكثير، فحين يتحدّث أحدهم عن التوسّع فهو يعني عتادًا أكثر في الغالب."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-p04",
+      "kicker": "الكلمتان",
+      "kicker_en": "The two keywords",
+      "title": "رأسي وأفقي",
+      "title_en": "Up, and out",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التوسّع الرأسي: عتاد أقوى",
+        "والتوسّع الأفقي: عتاد أكثر",
+        "وكلاهما جواب على التعريف الثاني"
+      ],
+      "reveal_at": "auto",
+      "narration": "ولهذين المعنيين كلمتان مفتاحيتان: التوسّع الرأسي، أي عتاد أقوى للجهاز نفسه، والتوسّع الأفقي، أي أجهزة أكثر. وكلتاهما جواب على التعريف الثاني، لا على الأول."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-p05",
+      "kicker": "لماذا يهمّنا",
+      "kicker_en": "Why it matters here",
+      "title": "العتاد يؤجّل ولا يحلّ",
+      "title_en": "Hardware delays, it does not fix",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرس يشتري وقتًا",
+        "لكن التوسّع الحقيقي يبدأ من الاستعلام",
+        "فلا يحلّ العتاد مشكلة بند سيئ"
+      ],
+      "reveal_at": "auto",
+      "narration": "وهذا الفرق يهمّنا هنا: الفهرس يشتري وقتًا، لكن التوسّع الحقيقي يبدأ من الاستعلام نفسه. فلا يحلّ العتاد مشكلة بند سيئ، بل يؤجّل ظهورها."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-testing-scalability-p06",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "القياس هو الفاصل",
+      "title_en": "Measurement settles it",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تعريفان لكلمة واحدة",
+        "والأشهر ليس الأدقّ",
+        "والقياس هو الفاصل بينهما"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: لكلمة واحدة تعريفان، والأشهر ليس الأدقّ. والقياس هو الذي يفصل بينهما، وهو موضوع بقية هذا الفصل."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-testing-scalability-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "آثار حجم البيانات في الأداء",
+      "title_en": "Performance Impacts of Data Volume",
+      "title_px": 100,
+      "byline": "الصفحة التالية · آثار حجم البيانات في الأداء",
+      "url": "/book/use-the-index-luke/sql-testing-scalability-data-volume/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "ونبدأ بأكثر العوامل أثرًا: حجم البيانات، وكيف يتغيّر زمن الاستجابة حين يتضاعف."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "يتناول هذا الفصل أداء قواعد البيانات وقابليتها للتوسّع. وسنبدأ بتعريف الكلمة نفسها، لأن لها تعريفين، ولكل واحد أثر مختلف على ما نبنيه."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-p02",
-   "kicker": "التعريف الأول",
-   "kicker_en": "The first definition",
-   "title": "حمل متنامٍ بأداء مقبول",
-   "title_en": "Growing work, decent speed",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "قدرة النظام على حمل عمل متنامٍ",
-    "بأداء مقبول",
-    "وهو التعريف الأقرب إلى الأداء"
-   ],
-   "reveal_at": "auto",
-   "narration": "التعريف الأول: قابلية التوسّع قدرة النظام على أن يحمل عملًا متناميًا بأداء مقبول. وهذا التعريف قريب من الأداء نفسه، ويسأل: ماذا يحدث حين يكبر الحمل؟"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-p03",
-   "kicker": "التعريف الثاني",
-   "kicker_en": "The second definition",
-   "title": "أن يُوسَّع ليستوعب",
-   "title_en": "Enlarged to absorb it",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "قدرة النظام على أن يُوسَّع",
-    "ليستوعب النمو",
-    "وهو الأكثر شيوعًا في الحديث"
-   ],
-   "reveal_at": "auto",
-   "narration": "والتعريف الثاني: قدرة النظام على أن يُوسَّع ليستوعب ذلك النمو. وهو التعريف الأكثر شيوعًا بكثير، فحين يتحدّث أحدهم عن التوسّع فهو يعني عتادًا أكثر في الغالب."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-p04",
-   "kicker": "الكلمتان",
-   "kicker_en": "The two keywords",
-   "title": "رأسي وأفقي",
-   "title_en": "Up, and out",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "التوسّع الرأسي: عتاد أقوى",
-    "والتوسّع الأفقي: عتاد أكثر",
-    "وكلاهما جواب على التعريف الثاني"
-   ],
-   "reveal_at": "auto",
-   "narration": "ولهذين المعنيين كلمتان مفتاحيتان: التوسّع الرأسي، أي عتاد أقوى للجهاز نفسه، والتوسّع الأفقي، أي أجهزة أكثر. وكلتاهما جواب على التعريف الثاني، لا على الأول."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-p05",
-   "kicker": "لماذا يهمّنا",
-   "kicker_en": "Why it matters here",
-   "title": "العتاد يؤجّل ولا يحلّ",
-   "title_en": "Hardware delays, it does not fix",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الفهرس يشتري وقتًا",
-    "لكن التوسّع الحقيقي يبدأ من الاستعلام",
-    "فلا يحلّ العتاد مشكلة بند سيئ"
-   ],
-   "reveal_at": "auto",
-   "narration": "وهذا الفرق يهمّنا هنا: الفهرس يشتري وقتًا، لكن التوسّع الحقيقي يبدأ من الاستعلام نفسه. فلا يحلّ العتاد مشكلة بند سيئ، بل يؤجّل ظهورها."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-testing-scalability-p06",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "القياس هو الفاصل",
-   "title_en": "Measurement settles it",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "تعريفان لكلمة واحدة",
-    "والأشهر ليس الأدقّ",
-    "والقياس هو الفاصل بينهما"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: لكلمة واحدة تعريفان، والأشهر ليس الأدقّ. والقياس هو الذي يفصل بينهما، وهو موضوع بقية هذا الفصل."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-testing-scalability-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أثر حجم البيانات",
-   "title_en": "Data Volume",
-   "title_px": 100,
-   "byline": "الصفحة التالية · أثر حجم البيانات",
-   "url": "/book/use-the-index-luke/sql-testing-scalability-data-volume/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "ونبدأ بأكثر العوامل أثرًا: حجم البيانات، وكيف يتغيّر زمن الاستجابة حين يتضاعف."
-  }
- ]
+  ]
 }
