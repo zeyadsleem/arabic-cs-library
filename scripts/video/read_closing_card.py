@@ -27,6 +27,21 @@ import sys
 # height. The line's baseline is at about 0.71; 0.680 catches the top of the
 # glyphs and 0.748 the descenders. Do not raise the lower bound past 0.70
 # without re-reading a frame that is known to print a marker.
+# MEASURED, and it does not hold on every card. 0.680-0.748 reads the credit line on
+# the older closing card (the "In summary" build that the eight marked ostep files
+# belong to) and returns garbage on the newer forward "Next" card, where the credit
+# sits at 0.795-0.825 and this band crops the page-url line above it. Read at main
+# e279bb9d on 2026-12-14, last frame at -0.6 s:
+#   vm-api    here        -> "...Remzi & Andrea Arpaci-Dusseau (CC BY)"   clean, marker
+#   vm-api    0.795-0.825 -> "Tn"                                       nothing there
+#   cpu-intro here        -> "~ : ) ) > Fig ee fal ne -"                  garbage
+#   cpu-intro 0.795-0.825 -> "...Remzi and Andrea Arpaci-Dusseau"        clean, no marker
+# cpu-intro read the same garbage at -2 s and -4 s, so it is the band and not a fade.
+# So a "-" out of read_credit_line() is not evidence that a card carries no marker: it
+# is this band missing the line, and a garbled read and a genuine absence look the same
+# in the output. The scan's no-marker rows were counted only after re-reading with the
+# text band found from the frame itself, and that path is not in this file yet; adding
+# it changes what a checker reads, so it is left open rather than written here.
 CREDIT_BAND_Y = (0.680, 0.748)
 # Upscale before OCR: the line is set small and light, and tesseract needs about
 # three times the frame's own size to hold the tail of the line.
