@@ -191,6 +191,14 @@ could ever satisfy, because every second of padding raised the cap by a second t
 and the card stayed 2.4s short however it was padded. Do not reintroduce a cap
 that depends on the clip: it makes the gate's own advice impossible to follow.
 
+A card prints one name, once. When a scene's `title_en` is the same string as
+its `title` - a page called DevSecOps in both languages - the templates draw the
+big line only and skip the grey one, because two identical lines are the template
+repeating itself rather than a bilingual label. `qc.gate_english_line` skips that
+card for the same reason, so the absent line is not read as the defect that gate
+exists to catch. Do not invent an Arabic title for a page that has none: the book
+calls DevSecOps DevSecOps everywhere.
+
 Each exists because a real defect got through once: a narration track at half
 length, a poster gate reading a statistic this ffmpeg does not emit, a title that
 looked wrong at 100%.

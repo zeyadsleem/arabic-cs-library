@@ -1341,6 +1341,11 @@ def gate_english_line(spec, probes):
         wanted = " ".join(str(scene.get("title_en") or "").split())
         if not wanted:
             continue
+        # A card prints one name, once: when the English line is the same string as
+        # the title (a page called DevSecOps in both languages), the template draws
+        # the big line only, so there is no line to find and none to place.
+        if wanted == " ".join(str(scene.get("title") or "").split()):
+            continue
         sid = scene.get("id", "?")
         template = scene.get("template", "?")
         probe = probes.get(f"{sid}-A") or {}

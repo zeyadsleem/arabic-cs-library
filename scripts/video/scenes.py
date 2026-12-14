@@ -167,6 +167,28 @@ def _bilingual(ar, en, field, scene_id):
     return ar
 
 
+def _flat(value) -> str:
+    """One line of text with its spare spacing gone, for an equality test.
+
+    qc.gate_english_line compares the two lines this way, so the template and the
+    gate must answer the same question with the same normalisation; otherwise a
+    card can drop its grey line and still be reported as missing it.
+    """
+    return " ".join(str(value or "").split())
+
+
+def _repeats_title(scene: dict) -> bool:
+    """True when the English line would print the Arabic title a second time.
+
+    A card prints one name, once. When a page's title is the same string in both
+    languages - DevSecOps is DevSecOps - drawing it grey above and big below is
+    the template repeating itself, not a bilingual label. The templates ask this
+    before drawing the English line, and qc.gate_english_line asks the same
+    question so the missing line is not read as a defect.
+    """
+    return _flat(scene.get("title_en")) == _flat(scene.get("title"))
+
+
 def eyebrow_html(scene: dict) -> str:
     return _bilingual(scene.get("eyebrow"), scene.get("eyebrow_en"), "eyebrow",
                       scene.get("id", "?"))
@@ -205,7 +227,7 @@ def section(scene: dict) -> str:
     body += f"""
 <div class="cbody">
   <div class="kicker"><div class="eyebrow rubric">{esc(kicker_html(scene))}</div><div class="line"></div></div>
-  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
+  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") and not _repeats_title(scene) else ""}
   <h1 style="font-size:{title_px}px">{esc_mixed(scene["title"])}</h1>
   <div class="late">
     {items_html(scene.get("items", []), scene.get("item_px", 34), scene.get("item_pad", 22))}
@@ -220,8 +242,8 @@ def takeaway(scene: dict) -> str:
     return f"""
 <div class="zone">
   <div class="eyebrow jade">{esc(eyebrow_html(scene))}</div>
-  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], scene.get("title_px", 92))}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
-  <h1 style="font-size:{scene.get("title_px", 92)}px;margin-top:{6 if scene.get("title_en") else 22}px;margin-bottom:40px">{esc(scene["title"])}</h1>
+  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], scene.get("title_px", 92))}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") and not _repeats_title(scene) else ""}
+  <h1 style="font-size:{scene.get("title_px", 92)}px;margin-top:{6 if (scene.get("title_en") and not _repeats_title(scene)) else 22}px;margin-bottom:40px">{esc(scene["title"])}</h1>
   <div class="late">
     {items_html(scene.get("items", []), scene.get("item_px", 38), scene.get("item_pad", 17))}
     {f'<div class="naskh" dir="auto" style="font-size:30px;margin-top:40px;width:1400px;color:#5f646d;text-align:right">{esc(scene["note"])}</div>' if scene.get("note") else ""}
@@ -243,7 +265,7 @@ def title(scene: dict) -> str:
     <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
     <h1 style="font-size:{scene.get("title_px", 118)}px;margin-top:26px;line-height:1.16">{esc(scene["title"])}</h1>
     <div style="height:1px;background:#b9a98d;margin:38px 0 22px"></div>
-    <div class="en" style="font-size:27px;text-align:right">{esc(scene.get("title_en", ""))}</div>
+    {"" if _repeats_title(scene) else f'<div class="en" style="font-size:27px;text-align:right">{esc(scene.get("title_en", ""))}</div>'}
     <div style="font-size:32px;color:#4c525c;margin-top:14px;font-weight:500">{esc(scene.get("byline", ""))}</div>
     <div class="naskh" style="font-size:38px;margin-top:30px;width:1080px">{esc(scene.get("lede", ""))}</div>
   </div>
@@ -265,13 +287,19 @@ def closing(scene: dict) -> str:
     `latin_title_only`: the single Latin title then sits in the headline slot and
     the `.title-en` line is left out, so the card prints the name once instead of
     twice.
+
+    Two rules keep that line off, and they are composed here rather than left to
+    collide: the card is `latin_title_only`, or its English line is the same string
+    as its title (a page called DevSecOps in both languages). The grey line is drawn
+    only when there is a line to draw and neither rule applies, and the headline
+    takes the no-line gap in exactly those cases.
     """
     title_px = scene.get("title_px", 112)
     return f"""
 <div class="zone">
   <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
-  {"" if scene.get("latin_title_only") else (f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else "")}
-  <h1 dir="{'ltr' if scene.get("latin_title_only") else 'auto'}" style="{'text-align:right;' if scene.get("latin_title_only") else ''}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en")) else 6}px;width:1450px">{esc(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>
+  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if (scene.get("title_en") and not scene.get("latin_title_only") and not _repeats_title(scene)) else ""}
+  <h1 dir="{'ltr' if scene.get("latin_title_only") else 'auto'}" style="{'text-align:right;' if scene.get("latin_title_only") else ''}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div style="font-size:34px;font-weight:500">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:12px;text-align:right">{esc(scene.get("url", ""))}</div>
