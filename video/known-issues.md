@@ -491,3 +491,22 @@ A chapter index answers 200 at both /book/<book>/<chapter>/index and
 questions' closing card carries the first form and was reported as a dead link because it
 did not match the form other pages use. It answers. Request the path before calling it dead:
 two forms can both answer, and a 404 on a third tells you nothing about the other two.
+
+## use-the-index-luke numbers its chapters, not its videos
+
+Its labels read الفيديو الأول to الفيديو الثامن عشر with no gaps, and that
+sequence is ours: a running count over the clips we wired, not a number the book
+prints. What the book prints is chapter numbers beside chapter titles, recorded in
+video/chapter-numbering.tsv with the figure numbers agreeing.
+
+So a section landing page in this book has no ordinal to carry. Two of them serve
+and stay unwired for that reason: sql-where-clause-obfuscation--index and
+sql-where-clause-searching-for-ranges-index-merge-performance--index. Both sit
+inside chapter 2, «بند WHERE», by the book's own URL tree and the parent page's
+contents list, and the book numbers neither the page nor its section. Label them
+الفصل ٢ and the number is the parent chapter's, shared by two pages that the
+reader is meant to tell apart by name; label them الفيديو and the number is ours
+invented for a page that is not a video in the sequence.
+
+Read the numbering from the book before wiring either. If the book ever prints a
+number for these pages, the label takes it and the row is a one-line change.
