@@ -260,13 +260,18 @@ def closing(scene: dict) -> str:
     was added it defaulted to the left margin, because `.title-en` is
     `direction:ltr` inside a stretched flex column, which left it detached from
     the right-aligned column it belongs to.
+
+    A destination page with no Arabic name (htmx, for one) sets
+    `latin_title_only`: the single Latin title then sits in the headline slot and
+    the `.title-en` line is left out, so the card prints the name once instead of
+    twice.
     """
     title_px = scene.get("title_px", 112)
     return f"""
 <div class="zone">
   <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
-  {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else ""}
-  <h1 style="font-size:{title_px}px;margin-top:{6 if scene.get("title_en") else 30}px;width:1450px">{esc(scene["title"])}</h1>
+  {"" if scene.get("latin_title_only") else (f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") else "")}
+  <h1 dir="{'ltr' if scene.get("latin_title_only") else 'auto'}" style="{'text-align:right;' if scene.get("latin_title_only") else ''}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en")) else 6}px;width:1450px">{esc(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div style="font-size:34px;font-weight:500">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:12px;text-align:right">{esc(scene.get("url", ""))}</div>
