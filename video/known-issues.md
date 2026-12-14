@@ -764,3 +764,85 @@ it happens it should happen once, over every row, with the labels read out of th
 map afterwards rather than reconstructed.
 
 Reported by the worker that built the growth and interview lessons, 2026-12-14.
+
+## Closing cards name their destination (2026-12-14)
+
+A closing card must let a reader land on the page it names. The authority for the
+destination's Arabic name is that page's own h1, not a translation of its English heading
+and not a heading elsewhere on the page.
+
+The test is whether a reader who follows the card lands on the page, not whether the two
+strings match character for character. A missing diacritic, a backtick the card cannot
+render, or a shortening of the same name all pass. A different word does not.
+
+So: do not copy a page's missing shadda into a card, and do not rewrite a title to match a
+typo. Do not churn renders for backtick differences. Do fix a card whose headline names
+something the page does not call itself.
+
+Where the destination page already prints a video label, that label outranks the heading;
+where it prints none, the h1 is the only authority. Check which case you are in before
+composing the card.
+## A code card that reaches the bottom edge (2026-12-14)
+
+When a section card's code block is long enough that its last line reaches the bottom
+edge, the fix is the code type size in that scene's `extra_css`, stepped down until the
+render gate reports clearance. Do not trim the code to fit: the code is the lesson.
+
+Start a card of that shape at 19px rather than 22px. hono/middleware-builtin p04 was
+22px and ran into the edge; 19px clears it with room, and shrinking further was rejected
+on review because it costs legibility for no gain.
+## A closing card's URL must be opened before it ships (2026-12-14)
+
+A closing card's link is the one thing on it a reader acts on, and a 404 is worse than a
+wrong word. Do not assemble a destination path from a pattern: open it.
+
+better-auth's section pages do not take the `/index/` suffix that use-the-index-luke's do.
+`/book/better-auth/concepts/cli/` serves the CLI page; `/book/better-auth/concepts/cli/index/`
+returns 404. Both look correct written down, and only the live request tells them apart.
+
+So: fetch the destination URL while composing the card, and if the spec's link checker
+rejects a path, open both forms before changing the spec — the checker reads a manifest that
+can be stale for a book that has not been rebuilt in this checkout.
+
+## hono, `hono--api--hono.mp4`, a code card under the 15 s floor (accepted)
+
+`/book/hono/api/hono/`'s p07 code card is on screen for 14.48 s, under the
+pipeline's 15 s code-card floor (`CODE_DWELL = 15.0`, `scripts/video/qc.py`). The
+card's length is its narration clip, `hono-api-p07.wav` at 14.480 s exactly, so
+the card has no tail to give.
+
+The published file was built before the current arithmetic. The floor constant and
+the "is on screen for" check entered at 97274b35c (2026-12-12 19:26:30 +02), the
+card-dwell accounting was reworked at db488611a (2026-12-13 14:49:45), and the
+file reached the archive at 2026-12-12 20:20:47 +02. The served file measures
+168.033 s, the same timeline to the millisecond as a rebuild from the clip set on
+disk, so the published card has always been 14.48 s.
+
+Measured 14.48 s against a 15.00 s threshold, accepted as-is by main on
+2026-12-14: the timing is not padded and the clip is not re-voiced, and the
+closing card was rebuilt around it. A future re-voice of p07 must clear 15 s.
+
+## hono, `hono--agents--index.mp4`, a closing card with no byline (accepted)
+
+`/book/hono/agents/index/`'s closing card points at `/book/hono/agents/cli/`, a page
+that carries no video, so it has no row in `src/lib/video-map.json` and no label to
+print. Every other hono closing card's byline is the destination's own video number
+and name (getting-started prints الفيديو الثاني because it points at the second
+video), so an ordinal here would be the current video's number, not the
+destination's, and the page name alone would only repeat the headline.
+
+Accepted by main on 2026-12-14: the byline is empty, and the card still carries the
+eyebrow, the headline, the URL and the licence note. This closes by itself if
+`agents/cli` ever gets a video: the label then exists and the card takes it.
+
+## hono, `hono--helpers--index.mp4`, a code card under the 15 s floor (accepted)
+
+`/book/hono/helpers/index/`'s p05 code card is on screen for 13.88 s, under the same
+15 s floor as api--hono's p07. The card's length is its narration clip, so the card
+has no tail to give. The served file measures 135.510 s, the same timeline as a
+rebuild from the clip set on disk, so the published card has always been 13.88 s and
+was built before the card-dwell arithmetic at db488611a (2026-12-13 14:49:45).
+
+Measured 13.88 s against a 15.00 s threshold, accepted by the same ruling main gave
+for api--hono on 2026-12-14: timing untouched, no pad, no re-voice, closing card
+rebuilt around it. A future re-voice of p05 must clear 15 s.
