@@ -1,0 +1,243 @@
+{
+  "id": "mit-6100l/lecture-23",
+  "book": "mit-6100l",
+  "title": "Lecture 23: Complexity classes in practice (المحاضرة 23: أمثلة على أصناف التعقيد)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 23 of 26 (المحاضرة 23 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.8
+  },
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "title": "أمثلة على أصناف التعقيد",
+      "title_en": "Complexity classes in practice",
+      "title_px": 92,
+      "byline": "المحاضرة 23 · د. آنا بيل",
+      "lede": "نأخذ الثيتا إلى الشيفرة: ثابت، وخطي، وتربيعي، وأُسّي.",
+      "stats": [
+        {
+          "value": "69",
+          "label": "شريحة في المحاضرة"
+        },
+        {
+          "value": "Theta",
+          "label": "رمز الرتبة"
+        }
+      ],
+      "id": "mit-6100l-l23-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الثالثة والعشرون أمثلة على أصناف التعقيد. سنأخذ الرتبة إلى الشيفرة ونصنّف برامج حقيقية.",
+      "duration": 10.7
+    },
+    {
+      "template": "section",
+      "kicker": "من جديد",
+      "kicker_en": "Recall",
+      "title": "نُسقط ما لا يهيمن",
+      "title_en": "Drop what does not dominate",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "ننظر إلى الحد الذي يهيمن",
+        "ونُسقط الثوابت الجمعية والضربية",
+        "فتبقى أصناف قليلة"
+      ],
+      "id": "mit-6100l-l23-p02",
+      "reveal_at": "auto",
+      "narration": "نتذكّر أن التعقيد التقاربي ينظر إلى الحد الذي يهيمن على الدالة. نسقط الثوابت الجمعية والضربية، فينتهي الأمر إلى عدد قليل من الأصناف.",
+      "duration": 11.0
+    },
+    {
+      "template": "section",
+      "kicker": "ثابت",
+      "kicker_en": "Constant",
+      "title": "لا يعتمد على المدخل",
+      "title_en": "Independent of the input",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "عدد التكرارات ثابت",
+        "والفهرسة والإلحاق والبحث في قاموس",
+        "كلها زمن ثابت في بايثون"
+      ],
+      "id": "mit-6100l-l23-p03",
+      "reveal_at": "auto",
+      "narration": "التعقيد الثابت لا يعتمد على حجم المدخل. قد توجد فيه حلقة، لكن عدد تكراراتها ثابت، وكذلك الفهرسة في قائمة والبحث في قاموس.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "kicker": "مثال ثابت",
+      "kicker_en": "A constant example",
+      "title": "حلقة بمئة تكرار",
+      "title_en": "A loop that runs a hundred times",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "مئة لا علاقة لها بالمدخل",
+        "فالرتبة ثابتة"
+      ],
+      "code": "def loop(x):\n    y = 100\n    total = 0\n    for i in range(y):\n        total += x\n    return total",
+      "code_caption": "من الشريحة 10",
+      "id": "mit-6100l-l23-p04",
+      "reveal_at": 14.9,
+      "narration": "هذه الحلقة تدور مئة مرة مهما كان المدخل. العدد ثابت لا علاقة له بالمدخل، فالتعقيد بدلالة x ثابت. ولو كان المدخل سالبًا أو صفرًا، فالحلقة نفسها تدور مئة مرة. فالعدد مكتوب في الشيفرة.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "kicker": "خطي",
+      "kicker_en": "Linear",
+      "title": "حلقة واحدة على المدخل",
+      "title_en": "One loop over the input",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "مرور واحد على الخانات",
+        "فالرتبة بدلالة طول النص"
+      ],
+      "code": "def add_digits(s):\n    val = 0\n    for c in s:\n        val += int(c)\n    return val",
+      "code_caption": "من الشريحة 15",
+      "id": "mit-6100l-l23-p05",
+      "reveal_at": 8.9,
+      "narration": "وجمع خانات نص يمر على النص مرة واحدة، وكل خانة تكلّف عملًا ثابتًا. فالتعقيد بدلالة طول النص، خطي في حجم المدخل. فلو ضاعفنا طول النص، تضاعف عدد الخطوات مرة واحدة فقط.",
+      "duration": 16.0
+    },
+    {
+      "template": "section",
+      "kicker": "الفكرة الكبرى",
+      "kicker_en": "Big idea",
+      "title": "انتبه: ما هو المدخل؟",
+      "title_en": "Watch what counts as the input",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "نفس الشيفرة قد تعطي رتبتين",
+        "بحسب ما تختاره مدخلًا"
+      ],
+      "id": "mit-6100l-l23-p06",
+      "reveal_at": "auto",
+      "narration": "وهنا الفكرة الكبرى: انتبه إلى ما تعتبره مدخلًا. الشيفرة نفسها قد تعطي رتبتين مختلفتين بحسب المتغير الذي تقيس به.",
+      "duration": 10.4
+    },
+    {
+      "template": "section",
+      "kicker": "فائدة مركبة",
+      "kicker_en": "Compound interest",
+      "title": "عدد الأشهر هو المدخل",
+      "title_en": "The month count is the input",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الحلقة تدور بعدد الأشهر",
+        "وجسمها ثابت الزمن",
+        "فالرتبة بدلالة عدد الأشهر"
+      ],
+      "id": "mit-6100l-l23-p07",
+      "reveal_at": 6.2,
+      "narration": "في حساب الفائدة المركبة، الحلقة تدور بعدد الأشهر وجسمها ثابت الزمن. فالرتبة خطية بدلالة عدد الأشهر، لا بدلالة المال.",
+      "duration": 10.7
+    },
+    {
+      "template": "section",
+      "kicker": "تربيعي",
+      "kicker_en": "Quadratic",
+      "title": "حلقتان متداخلتان",
+      "title_en": "Two nested loops",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "كل حلقة تدور n مرة",
+        "والنتيجة n تربيع"
+      ],
+      "code": "def g(n):\n    \"\"\" assume n >= 0 \"\"\"\n    x = 0\n    for i in range(n):\n        for j in range(n):\n            x += 1\n    return x",
+      "code_caption": "من الشريحة 23",
+      "id": "mit-6100l-l23-p08",
+      "reveal_at": 2.3,
+      "narration": "وحلقتان متداخلتان كل منهما تدور n مرة تعطيان رتبة تربيعية. فالدالة تحسب مربّع n بطريقة بطيئة عن قصد، لأنها تنفّذ n في n عملية.",
+      "duration": 15.1
+    },
+    {
+      "template": "section",
+      "kicker": "أُسّي",
+      "kicker_en": "Exponential",
+      "title": "استدعاءان في كل مستوى",
+      "title_en": "Two calls at every level",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "فيبوناتشي الذاتي مثالها",
+        "وكلفتها تنفجر بسرعة",
+        "فلجأ إلى حلول تقريبية"
+      ],
+      "id": "mit-6100l-l23-p09",
+      "reveal_at": 12.2,
+      "narration": "وفي الأُسّي، الدالة الذاتية تستدعي نفسها أكثر من مرة في كل مستوى، وفيبوناتشي الذاتي مثالها. الكلفة تنفجر بسرعة، ولذلك نلجأ إلى حلول تقريبية أسرع.",
+      "duration": 13.0
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What we gained",
+      "title": "أربعة أصناف في الشيفرة",
+      "title_en": "Four classes in real code",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "ثابت لا يتحرك",
+        "وخطي يتبع حجم المدخل",
+        "وتربيعي يضاعف العمل",
+        "وأُسّي ينفجر"
+      ],
+      "id": "mit-6100l-l23-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: ثابت لا يتحرك مع المدخل، وخطي يتبعه، وتربيعي يضاعف العمل، وأُسّي ينفجر. وتصنيف الشيفرة يبدأ من سؤال: ما هو المدخل؟",
+      "duration": 15.5
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 24",
+      "title_en": "Next in the book",
+      "title_px": 88,
+      "byline": "المحاضرة 24",
+      "url": "/book/mit-6100l/lecture-24/index/",
+      "note": "MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل",
+      "id": "mit-6100l-l23-p11",
+      "reveal_at": "auto",
+      "narration": "وبهذا نكون قد صنّفنا شيفرة حقيقية، والمحاضرة القادمة تنتقل إلى موضوع جديد تمامًا.",
+      "duration": 8.3
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-23--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-23--index.ar.vtt), twenty-four of them, joined in order and split at the file's own cuts; nothing here was written for this spec. The track's last cue ends at 00:02:17.400 against an mp4 of 137.4 s, so the captions cover the clip and no scene is uncovered.",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-23--index.mp4, 3416494 bytes, 137.4 s): boundaries read off the file's own cuts, so the eleven durations sum to its length. Every boundary the whole-frame gate found also moves the title band, so no cut here needed the band to be found separately, and a ten-per-second fade check over the whole clip shows only the opening ramp and the card changes themselves.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still. Five cards have one: p04 at 14.9 s (its items and code), p05 at 8.9 s, p07 at 6.2 s, p08 at 2.3 s and p09 at 12.2 s. The last two sit at 0.19 on the 192x108 low-band measure, under the 0.35 the prep pass treats as a reveal, and were found by reading the frame at the end of each scene against the one at its middle: p07 shows its three lines by 84 s and none at 80.15 s, and p09 shows its three lines by 113.3 s and none at 107.1 s. Recorded because that threshold will miss the same shape again.",
+    "observed_card_text": "The title card prints 'أمثلة على أصناف التعقيد' against the page's 'المحاضرة 23: أمثلة على أصناف التعقيد', the same short form lectures 21 and 22 take, so the spec reproduces the card's words. Its two stats print '69' over 'شريحة في المحاضرة' and 'Theta' over 'رمز الرتبة'. Every section kicker prints the English first with the Arabic in parentheses, and the spec carries the Arabic in kicker and the English in kicker_en, which is the order the theme composes. Three cards carry code with the caption 'من الشريحة 10', 'من الشريحة 15' and 'من الشريحة 23'. The closing card prints 'المحاضرة 24' as its title line and again as its byline, with /book/mit-6100l/lecture-24/index/ and the credit line 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل' and no licence marker.",
+    "byline_form": "The title card's byline reads 'المحاضرة 23 · د. آنا بيل'; the closing card's byline is the ordinal alone, 'المحاضرة 24', with the credit line below the URL.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 5.06, p02 4.48, p03 4.89, p04 5.40, p05 6.09, p06 4.53, p07 4.38, p08 5.35, p09 4.42, p10 6.14, p11 3.31. The spread (3.31 to 6.14) is this book's card generation rather than a transcription error on any one card, the same band lectures 21 and 22 record. Recorded here, not tuned away."
+  }
+}
