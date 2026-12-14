@@ -1327,6 +1327,7 @@ _AR_UNITS = {
     "الثامن": 8, "الثامنة": 8, "التاسع": 9, "التاسعة": 9, "العاشر": 10, "العاشرة": 10,
 }
 _AR_TENS = {"العشرون": 20, "العشرين": 20, "الثلاثون": 30, "الثلاثين": 30}
+_EN_TENS = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60}
 _EN_WORDS = {
     "one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8,
     "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14,
@@ -1346,12 +1347,18 @@ def chapter_ordinal(text):
     text = (text or "").strip()
     if not text:
         return None, ""
-    m = re.search(r"\bChapter\s+([A-Za-z]+|\d+)", text, re.IGNORECASE)
+    m = re.search(r"\bChapter\s+(\d+|[A-Za-z]+(?:[\s-][A-Za-z]+)?)", text, re.IGNORECASE)
     if m:
-        token = m.group(1)
+        token = m.group(1).strip()
         if token.isdigit():
             return int(token), m.group(0)
-        value = _EN_WORDS.get(token.lower())
+        value = None
+        for word in [w for w in token.replace("-", " ").split() if w]:
+            word = word.lower()
+            if word in _EN_TENS and value is None:
+                value = _EN_TENS[word]
+            elif word in _EN_WORDS:
+                value = (value or 0) + _EN_WORDS[word] if value else _EN_WORDS[word]
         if value:
             return value, m.group(0)
     m = re.search(r"الفصل\s+([^·،,()]+)", text)
