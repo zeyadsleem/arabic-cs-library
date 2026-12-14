@@ -3,7 +3,7 @@
   "book": "devops-roadmap",
   "title": "DevOps - Advanced (DevOps - متقدّم)",
   "head_left": "DevOps Roadmap (خارطة طريق DevOps)",
-  "head_right": "Growth · DevOps (النمو المهني · DevOps)",
+  "head_right": "Growth · DevOps (النموّ المهني · DevOps)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -152,7 +152,7 @@
       "title": "DevSecOps - متقدّم",
       "title_en": "DevSecOps",
       "title_px": 88,
-      "byline": "النمو المهني · DevSecOps",
+      "byline": "النموّ المهني · DevSecOps",
       "url": "/book/devops-roadmap/growth/devsecops/",
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
       "narration": "بعد تحوّل DevOps يأتي الأمن. الدرس التالي عن DevSecOps: كيف يُبنى الأمن في كل مرحلة من دورة حياة البرمجيات، لا يُضاف في آخرها.",
