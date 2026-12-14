@@ -26,3 +26,10 @@ page	spec	closing card	destination page title	finding
 /book/database-foundations/sql-privileges/index/	sql-privileges.json	الاستعلامات الفرعية / Subqueries	Subqueries (الاستعلامات الفرعية)	spec only: no mp4, no row.
 /book/database-foundations/sql-subquery/index/	sql-subquery.json	نادي الطبخ / The cooking club	Exercises SQL on database for a cooking club (تمارين SQL على قاعدة بيانات نادٍ للطبخ)	spec only: no mp4, no row. LEAD: the card says نادي الطبخ and no scene says طبخ.
 /book/database-foundations/sql-tennis/index/	sql-tennis.json	النموذج المنطقي للبيانات / The logical data model	Logical data model (نموذج البيانات المنطقي)	clear.
+
+# batch 4: use-the-index-luke, all 37 specs swept (18 rows carry a video; the book has more
+# specs than rows because some pages' videos are not wired yet). Read against each
+# destination page's own title. Two cards disagree, both reported and neither fixed.
+page	spec	closing card	destination page title	finding
+/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/	sql-anatomy-the-leaf-nodes.json	الشجرة التي تسرّع الفهرس	شجرة البحث (شجرة B) تجعل الفهرس سريعاً	MISMATCH, Arabic line: the card describes the same thing in its own words (a tree that speeds the index) where the page says a search tree makes the index fast. تي and تسرع appear nowhere on the page.
+/book/use-the-index-luke/sql-where-clause-functions/index/	sql-where-clause-the-equals-operator-slow-indexes-part-ii.json	الدوال في بند البحث	الدوال	MISMATCH, Arabic line: the card names more than the page does. The destination page's own title is الدوال alone, and بند and بحث appear nowhere on it.
