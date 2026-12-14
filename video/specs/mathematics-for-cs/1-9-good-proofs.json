@@ -25,7 +25,7 @@
    "title_px": 104,
    "item_px": 38,
    "item_pad": 24,
-   "duration": 22,
+   "duration": 14.52,
    "items": [
     "الصحة وحدها لا تكفي",
     "الوضوح شرط ثانٍ",
@@ -41,7 +41,7 @@
    "kicker_en": "Writing rules",
    "title": "أعلن خطتك",
    "title_en": "Announce your plan",
-   "duration": 24,
+   "duration": 14.28,
    "items": [
     "«نستخدم التحليل إلى حالات»",
     "تدفّق خطّي، لا فسيفساء",
@@ -60,7 +60,7 @@
    "kicker_en": "Common traps",
    "title": "احذر «الواضح»",
    "title_en": "Beware of obvious",
-   "duration": 24,
+   "duration": 16.24,
    "items": [
     "لا تُرهب القارئ بـ«بجلاء»",
     "عرّف ترميزك قبل أن تستخدمه",
@@ -79,7 +79,7 @@
    "kicker_en": "Why it matters",
    "title": "من البرهان إلى النظام",
    "title_en": "From proof to system",
-   "duration": 24,
+   "duration": 14.92,
    "items": [
     "حجج ملوّحة باليد تُسقط أنظمة",
     "Therac 25: جرعات قاتلة بسبب حالة تسابق",
@@ -99,7 +99,7 @@
    "eyebrow_en": "What stays with you",
    "title": "يُفهم قبل أن يُقبل",
    "title_en": "Understood before accepted",
-   "duration": 18,
+   "duration": 14.0,
    "items": [
     "أعلن الخطة وحافظ على التدفّق",
     "الكلمات قبل الرموز",
@@ -123,7 +123,7 @@
    "byline": "الفصل الثاني",
    "url": "/book/mathematics-for-cs/ch02-well-ordering/index/",
    "note": "Mathematics for Computer Science — Lehman, Leighton & Meyer (CC BY-SA 3.0)",
-   "duration": 10,
+   "duration": 4.24,
    "reveal_at": "auto",
    "narration": "ننتقل الآن إلى مبدأ الترتيب الجيّد."
   }

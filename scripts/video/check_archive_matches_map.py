@@ -92,12 +92,12 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     rows = json.load(open(VIDEO_MAP, encoding="utf-8"))["videos"]
+    # No cache on disk. A stored listing is yesterday's archive: the first run after
+    # a fresh upload reported four rows with no record and five differences, all of
+    # them stale reads, and only a cleared cache showed 236 of 236 agreeing. A check
+    # that needs a human to remember something is the defect it is meant to catch,
+    # so the metadata is fetched once per run and never reused across runs.
     cache = {}
-    if os.path.exists(CACHE):
-        try:
-            cache = json.load(open(CACHE, encoding="utf-8"))
-        except ValueError:
-            cache = {}
 
     counts = collections.Counter()
     differ, missing, no_item = [], [], []
@@ -169,10 +169,6 @@ def main(argv=None):
             print("MISSING %s -> %s/%s" % (page, ident, name))
         for page, src, why in no_item:
             print("NO ITEM %s -> %r (%s)" % (page, src, why))
-    try:
-        json.dump(cache, open(CACHE, "w", encoding="utf-8"))
-    except OSError:
-        pass
     return 0
 
 
