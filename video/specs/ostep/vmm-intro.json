@@ -1,0 +1,213 @@
+{
+  "id": "ostep/vmm-intro--index",
+  "book": "ostep",
+  "title": "Virtual Machine Monitors (مراقبات الآلات الافتراضية)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Virtual Machine Monitors (مراقبات الآلات الافتراضية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.52
+  },
+  "scenes": [
+    {
+      "id": "ostep-59-p01",
+      "template": "title",
+      "eyebrow": "الملحق ب",
+      "eyebrow_en": "Appendix B",
+      "title": "مراقبات الآلات الافتراضية",
+      "title_en": "Virtual machine monitors",
+      "title_px": 88,
+      "byline": "نظام تشغيل للأنظمة",
+      "lede": "طبقة تجلس بين أنظمة التشغيل والعتاد، تمنح كل نظام وهمًا بأنه يملك الآلة وحدها. الفصل يعرض كيف يُخلق هذا الوهم، وثمنه.",
+      "stats": [
+        {
+          "value": "شفافية",
+          "label": "الوهم كامل"
+        },
+        {
+          "value": "تبديل",
+          "label": "الآلة كلها"
+        },
+        {
+          "value": "فجوة",
+          "label": "ما لا يعرفه"
+        }
+      ],
+      "narration": "طبقة تجلس بين أنظمة التشغيل والعتاد، تمنح كل نظام وهمًا بأنه يملك الآلة وحده. ويعرض الفصل كيف يُخلق هذا الوهم، وما يدفعه المراقب ثمنًا لجهله بما تريده الأنظمة فوقه.",
+      "reveal_at": "auto",
+      "duration": 21.85
+    },
+    {
+      "id": "ostep-59-p02",
+      "template": "section",
+      "kicker": "القسم ب.2",
+      "kicker_en": "Section B.2",
+      "title": "لماذا عادت؟",
+      "title_en": "Why they came back",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تجميع الخوادم في منصّات أقل",
+        "ونظامان على مكتب واحد",
+        "واختبار الشيفرة على منصات مختلفة",
+        "كلها أسباب عودتها"
+      ],
+      "narration": "لماذا عادت مراقبات الآلات الافتراضية إلى الانتشار؟ لتجميع خوادم قليلة الاستغلال في منصّات أقل، ولتشغيل نظامين على مكتب واحد، ولاختبار الشيفرة على منصات مختلفة دون أجهزة كثيرة.",
+      "reveal_at": "auto",
+      "duration": 19.72
+    },
+    {
+      "id": "ostep-59-p03",
+      "template": "section",
+      "kicker": "القسم ب.1",
+      "kicker_en": "Section B.1",
+      "title": "الوهم الكامل",
+      "title_en": "The complete illusion",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "المراقب يجلس بين الأنظمة والعتاد",
+        "فيظنّ كل نظام أنه يتحكّم",
+        "والمراقب وحده يوزّع الموارد",
+        "فالشفافية هدفه الأول"
+      ],
+      "narration": "المراقب يجلس بين نظام تشغيل أو أكثر وبين العتاد، فيمنح كل نظام وهمًا بأنه يتحكّم في الآلة، وهو في الحقيقة من يوزّع الموارد. فالمطلوب أن يبقى النظام على يقين أنه يخاطب عتادًا حقيقيًا، والشفافية هدفه الأول.",
+      "reveal_at": "auto",
+      "duration": 23.28
+    },
+    {
+      "id": "ostep-59-p04",
+      "template": "section",
+      "kicker": "القسم ب.3 · المعالج",
+      "kicker_en": "Section B.3 · The CPU",
+      "title": "تبديل آلة لا عملية",
+      "title_en": "A machine switch",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "التنفيذ المباشر المحدود نفسه",
+        "لكن التبديل بين آلات لا عمليات",
+        "فيُحفظ حال الآلة كلها",
+        "السجلات والعداد وحال العتاد"
+      ],
+      "narration": "لتشغيل آلة افتراضية يستخدم المراقب التنفيذ المباشر المحدود نفسه الذي يستخدمه نظام التشغيل. لكن التبديل هنا بين آلات لا بين عمليات، فيُحفظ حال الآلة كلها: السجلات وعداد البرنامج وكل حالة عتادية مميّزة.",
+      "reveal_at": "auto",
+      "duration": 24.56
+    },
+    {
+      "id": "ostep-59-p05",
+      "template": "section",
+      "kicker": "القسم ب.3 · العمليات المميّزة",
+      "kicker_en": "Section B.3 · Privileged work",
+      "title": "من ينفّذ المميّز؟",
+      "title_en": "Who runs the privileged bit",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "النظام فوق المراقب يظنّ أنه الأعلى",
+        "فيريد تعليمات مميّزة",
+        "وعليه أن يعترضها ويؤديها عنه",
+        "من دون أن يشعر"
+      ],
+      "narration": "المشكلة تظهر حين يحاول نظام تشغيل عامل تنفيذ عملية مميّزة، وهو يظنّ أنه صاحب السلطة على العتاد. فعلى المراقب أن يعترضها ويؤدّيها نيابة عنه، ثم يعيده إلى حاله دون أن يشعر بأن شيئًا حدث.",
+      "reveal_at": "auto",
+      "duration": 20.72
+    },
+    {
+      "id": "ostep-59-p06",
+      "template": "section",
+      "kicker": "القسم ب.4 · الذاكرة",
+      "kicker_en": "Section B.4 · Memory",
+      "title": "طبقة إحالة أخرى",
+      "title_en": "One more indirection",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "النظام يربط الافتراضي بالفيزيائي",
+        "والمراقب يربط الفيزيائي بذاكرة الآلة",
+        "فجدولان لا جدول واحد",
+        "والشفافية مطلوبة في الاثنين"
+      ],
+      "narration": "في الذاكرة تُضاف طبقة إحالة أخرى: نظام التشغيل يربط العناوين الافتراضية بعناوين يظنّها فيزيائية، والمراقب يربط تلك بعناوين ذاكرة الآلة الحقيقية. فصار جدولان لا جدول واحد، وكل ذلك يجب أن يجري بشفافية.",
+      "reveal_at": "auto",
+      "duration": 25.44
+    },
+    {
+      "id": "ostep-59-p07",
+      "template": "section",
+      "kicker": "القسم ب.5",
+      "kicker_en": "Section B.5",
+      "title": "فجوة المعلومات",
+      "title_en": "The information gap",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "المراقب لا يعرف ما يريده النظام",
+        "فنظام يدور في حلقة خمول",
+        "والآخر يشغّل عملًا مفيدًا",
+        "والصفحة تُصفَّر مرتين"
+      ],
+      "narration": "المراقب لا يعرف ما يريده نظام التشغيل فوقه، وهذه فجوة معلومات تُنتج إسرافًا. فنظام يدور في حلقة خمول والآخر يعمل، والمراقب لا يدري، والصفحة تُصفَّر مرتين: مرة عند تخصيصها للنظام ومرة عند تخصيصها لعملية.",
+      "reveal_at": "auto",
+      "duration": 23.36
+    },
+    {
+      "id": "ostep-59-p08",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الشفافية هي الوهم المطلوب",
+        "والتبديل يحفظ الآلة كلها",
+        "والجهل بالنظام يكلّف أداءً"
+      ],
+      "note": "التالي: حوار قصير يفتح باب المراقبات.",
+      "narration": "ثلاث قواعد تبقى: الشفافية هي الوهم الذي يقوم عليه كل شيء، والتبديل بين الآلات يحفظ الآلة كلها لا حالة عملية واحدة، وجهل المراقب بما يريده نظامه يكلّف أداءً حقيقيًا.",
+      "reveal_at": "auto",
+      "duration": 20.4
+    },
+    {
+      "id": "ostep-59-p09",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حوار: المراقبات",
+      "title_en": "A dialogue on monitors",
+      "title_px": 96,
+      "byline": "حوار: المراقبات",
+      "url": "/book/ostep/dialogue-monitors/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا عرفنا كيف يبني المراقب وهمه. ويأتي بعده حوار يعيد ترتيب الأفكار قبل أن ندخل في التفاصيل: لماذا يحتاج المراقب إلى نظام تشغيل يعرف أنه يعمل فوقه؟",
+      "reveal_at": "auto",
+      "duration": 19.38
+    }
+  ],
+  "provenance": {
+    "page": "content/ostep/vmm-intro--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent",
+    "authored_notes": [
+      "the page's title carries no chapter number, so the head and the closing byline copy it as it stands"
+    ]
+  },
+  "version": 1
+}

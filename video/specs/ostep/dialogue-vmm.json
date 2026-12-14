@@ -1,0 +1,174 @@
+{
+  "id": "ostep/dialogue-vmm--index",
+  "book": "ostep",
+  "title": "Dialogue: Virtual Machine Monitors (حوار: مراقبات الآلات الافتراضية)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Dialogue: Virtual Machine Monitors (حوار: مراقبات الآلات الافتراضية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.615
+  },
+  "scenes": [
+    {
+      "id": "ostep-58-p01",
+      "template": "title",
+      "eyebrow": "الملحق",
+      "eyebrow_en": "Appendix",
+      "title": "حوار المراقبات",
+      "title_en": "A dialogue on monitors",
+      "title_px": 88,
+      "byline": "طبقة افتراضية تحت النظام",
+      "lede": "بعد أن ظنّ الطالب أن الأمور لا يمكن أن تسوء أكثر، يجد نفسه في الملحق أمام موضوع قديم بُعث من جديد: مراقب الآلات الافتراضية.",
+      "stats": [
+        {
+          "value": "تحت",
+          "label": "نظام التشغيل"
+        },
+        {
+          "value": "قديم",
+          "label": "بُعث من جديد"
+        },
+        {
+          "value": "الملحق",
+          "label": "لأن المساحة ضاقت"
+        }
+      ],
+      "narration": "يصل الطالب والأستاذ إلى الملحق، ويقول الطالب إنهما عُلّقا فيه. فيوافقه الأستاذ ويقول إن ذلك حدث في اللحظة التي ظنّ فيها أن الأمور لا يمكن أن تسوء أكثر.",
+      "reveal_at": "auto",
+      "duration": 16.77
+    },
+    {
+      "id": "ostep-58-p02",
+      "template": "section",
+      "kicker": "الطالب يسأل، والأستاذ يجيب",
+      "kicker_en": "The student asks, the professor answers",
+      "title": "موضوع قديم بُعث",
+      "title_en": "An old idea revived",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "يسأل الطالب: عن ماذا سنتحدّث؟",
+        "فيجيب: عن مراقبات الآلات الافتراضية",
+        "وتُعرف أيضًا بالمراقبات الفائقة",
+        "فيذكر الطالب أنه استخدم مثلها"
+      ],
+      "narration": "يسأل الطالب عمّا سيتحدّثان عنه، فيجيب الأستاذ: موضوع قديم بُعث من جديد، هو مراقبات الآلات الافتراضية، وتُعرف أيضًا بالمراقبات الفائقة. فيقول الطالب إنه استخدم مثل هذه البرمجيات من قبل.",
+      "reveal_at": "auto",
+      "duration": 22.12
+    },
+    {
+      "id": "ostep-58-p03",
+      "template": "section",
+      "kicker": "شرح الأستاذ",
+      "kicker_en": "The professor explains",
+      "title": "طبقة تحت النظام",
+      "title_en": "A layer beneath",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "طبقة افتراضية أخرى",
+        "لكن هذه المرة تحت نظام التشغيل",
+        "فيقف المراقب بين النظام والعتاد",
+        "ويصف الطالب الفكرة بأنها أنيقة"
+      ],
+      "narration": "يشرح الأستاذ أن مراقب الآلات الافتراضية يضيف طبقة افتراضية أخرى، لكن هذه المرة تحت نظام التشغيل نفسه. فيقف المراقب بين النظام والعتاد، ويصف الطالب الفكرة بأنها أنيقة.",
+      "reveal_at": "auto",
+      "duration": 19.12
+    },
+    {
+      "id": "ostep-58-p04",
+      "template": "section",
+      "kicker": "سؤال الطالب",
+      "kicker_en": "The student asks",
+      "title": "لماذا الملحق؟",
+      "title_en": "Why the appendix?",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "ألا ينبغي أن تكون مع الافتراضية؟",
+        "فيجيب الأستاذ: هذا فوق صلاحياتي",
+        "ويخمّن أن السبب مساحة الكتاب",
+        "وأن أستاذًا قد يختار أو يتخطّى"
+      ],
+      "narration": "يسأل الطالب: ألا ينبغي أن تكون هذه المادة في جزء الافتراضية؟ فيجيب الأستاذ أن هذا فوق صلاحياته، ويخمّن أن السبب مساحة الكتاب، وأن أستاذًا بعينه قد يختار تضمينها أو تخطّيها.",
+      "reveal_at": "auto",
+      "duration": 18.08
+    },
+    {
+      "id": "ostep-58-p05",
+      "template": "section",
+      "kicker": "رأي الأستاذ",
+      "kicker_en": "The professor's view",
+      "title": "فهمها فهم للافتراضية",
+      "title_en": "Understanding the idea",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "يرى الأستاذ أنها ينبغي أن تُضمَّن",
+        "فمن فهم المراقب فهم الافتراضية",
+        "فيوافق الطالب ويقول: لنبدأ",
+        "وهنا يبدأ الفصل التالي"
+      ],
+      "narration": "ويضيف الأستاذ أنه يرى أنها ينبغي أن تُضمَّن، لأن من فهم كيف تعمل المراقبات فقد فهم الافتراضية فهمًا جيدًا حقًا. فيوافق الطالب ويقول: لنبدأ العمل.",
+      "reveal_at": "auto",
+      "duration": 17.48
+    },
+    {
+      "id": "ostep-58-p06",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "المراقب طبقة تحت نظام التشغيل",
+        "وفكرته قديمة عادت",
+        "وفهمه فهم للافتراضية كلها"
+      ],
+      "note": "التالي: كيف يعمل المراقب من الداخل؟",
+      "narration": "ثلاث قواعد تبقى: المراقب طبقة افتراضية تحت نظام التشغيل نفسه، وفكرته قديمة بُعثت من جديد، وفهم المراقب فهم للافتراضية كلها.",
+      "reveal_at": "auto",
+      "duration": 14.52
+    },
+    {
+      "id": "ostep-58-p07",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مراقبات الآلات الافتراضية",
+      "title_en": "Virtual machine monitors",
+      "title_px": 96,
+      "byline": "مراقبات الآلات الافتراضية",
+      "url": "/book/ostep/vmm-intro/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا يُفتح باب المراقبات. ويبدأ الفصل التالي من الداخل: كيف يقسّم المراقب العتاد، وكيف يظنّ كل نظام تشغيل فوقه أنه يملك الآلة وحده؟",
+      "reveal_at": "auto",
+      "duration": 18.66
+    }
+  ],
+  "provenance": {
+    "page": "content/ostep/dialogue-vmm--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent",
+    "authored_notes": [
+      "every turn change names the speaker in the narration itself, so one voice carries both speakers",
+      "the page's title carries no chapter number, so the head and the closing byline copy it as it stands"
+    ]
+  },
+  "version": 1
+}
