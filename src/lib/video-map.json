@@ -2538,12 +2538,12 @@
     },
     "/book/ostep/vm-intro/index/": {
       "label": "الفيديو الثالث عشر · التجريد: فضاءات العناوين",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-intro--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-intro--index-v2.mp4",
       "poster": "/media/ostep/vm-intro--index-poster.jpg",
       "captions": "/media/ostep/vm-intro--index.ar.vtt",
       "duration": "2:43",
-      "bytes": 4631083,
-      "sha256": "0e1cfdfaf110e7a7b63cb406282b1745ba34e75d8ec603483c5dc8d6be835b99",
+      "bytes": 4633172,
+      "sha256": "7a7f332cc104ccb0d560ceccc1604f8652e3a62fa99fcaded84dd426dfdc8f67",
       "added": "2026-12-13"
     },
     "/book/ostep/vm-mechanism/index/": {
