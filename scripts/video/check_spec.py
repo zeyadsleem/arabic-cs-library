@@ -567,6 +567,8 @@ def main(argv=None):
     ordinal_leads = {}
     index = load_sections()
     titles = PageTitles()
+    known_failures, known_rows_bad = qc.load_closing_known()
+    qc.CLOSING_KNOWN_SEEN.clear()
     references = ClosingReferences(titles, PageLabels())
     licences = {}
     try:
@@ -588,7 +590,8 @@ def main(argv=None):
             problems[path] = [f"cannot read the spec: {exc}"]
             continue
         found = (list(qc.gate_text(spec)) + qc.gate_closing_bilingual(spec)
-                 + qc.gate_closing_distinct(spec) + check_links(spec, index))
+                 + qc.gate_closing_distinct(spec, titles, known_failures, path)
+                 + check_links(spec, index))
         if args.closings:
             found += qc.gate_closing_chapter(spec, titles)
             found += qc.gate_closing_part(spec)
@@ -743,6 +746,12 @@ def main(argv=None):
         for line in found:
             print(f"  - {line}")
     print(f"{checked} spec(s) checked, {len(problems)} with problems")
+    if known_failures or qc.CLOSING_KNOWN_SEEN or known_rows_bad:
+        print(f"closing cards: {len(qc.CLOSING_KNOWN_SEEN)} known failure(s) on this tree, "
+              f"{len(known_failures) - len(qc.CLOSING_KNOWN_SEEN)} listed row(s) now stale, "
+              f"{len(known_rows_bad)} malformed row(s) in {qc.CLOSING_KNOWN_FAILURES}")
+        for row in known_rows_bad:
+            print(f"  {row}")
     print(f"closing cards: {drift_checked} checked against the destination page's "
           f"chapter number, {drift_unchecked} unchecked (no Latin chapter number on "
           f"the card, or no number in the destination page's title)")

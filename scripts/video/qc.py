@@ -14,6 +14,7 @@ import json
 import os
 import re
 import subprocess
+import sys
 from collections import Counter
 
 FPS_TOLERANCE = 0.05
@@ -334,8 +335,168 @@ def _closing_line_key(text):
     return " ".join((text or "").split()).casefold()
 
 
-def gate_closing_distinct(spec):
-    """A closing card's two lines must not say the same thing.
+_ARABIC_LETTER = re.compile("[\u0621-\u064a]")
+
+
+def printed_arabic_half(title):
+    """The Arabic half of a page's own printed title, or "" when it has none."""
+    _latin, arabic = split_page_title(title or "")
+    return (arabic or "").strip()
+
+
+_ARABIC_ANYWHERE = re.compile("[\u0621-\u064a]")
+
+
+def arabic_name_in_half(half):
+    """The Arabic NAME inside a printed half, with the Latin run in front of it dropped.
+
+    Part of the library prints the destination's name twice inside its own bracket:
+    "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", where the bracket repeats
+    the Latin name and then gives the Arabic one. A card naming that page prints the
+    Arabic name, not the whole bracket, and main ruled on 14 Dec that the name is what
+    it must print.
+
+    So a printed half that opens with a Latin run has two acceptable Arabic lines: the
+    whole half, and the name after the Latin run. A half that opens with Arabic has one,
+    because there is no Latin run to drop.
+    """
+    text = (half or "").strip()
+    m = _ARABIC_ANYWHERE.search(text)
+    if not m or m.start() == 0:
+        return ""
+    name = text[m.start():].strip()
+    return name if name and name != text else ""
+
+
+def _closing_distinct_case(card_title, card_title_en, page_title):
+    """Whether one card passes, from its own two lines and its page's printed title.
+
+    The rule, ruled by main on 14 Dec: a closing card's Arabic line is the
+    destination page's own printed Arabic half, verbatim, and it must differ from
+    the card's Latin line. A destination whose printed title carries no Arabic
+    letter has no half to print, so the card's Arabic line is that printed title
+    verbatim - which is the one case where the two lines may match.
+    """
+    latin, arabic = (card_title_en or "").strip(), (card_title or "").strip()
+    if not latin or not arabic:
+        return True, ""
+    printed = (page_title or "").strip()
+    half = printed_arabic_half(printed)
+    if not half:
+        if _closing_line_key(arabic) != _closing_line_key(printed):
+            return False, (
+                f"prints {arabic!r} where the destination page prints {printed!r} and carries "
+                f"no Arabic of its own, so the Arabic line is invented")
+        return True, ""
+    # A printed half that carries a code identifier in backticks names the same
+    # page as one that does not: the backticks are markup, not part of the name.
+    def _k(t):
+        return _closing_line_key(str(t or "").replace("`", ""))
+
+    accepted = [half]
+    name = arabic_name_in_half(half)
+    if name:
+        accepted.append(name)
+    if not any(_k(arabic) == _k(a) for a in accepted):
+        if name:
+            return False, (
+                f"prints {arabic!r} where the destination page's own printed Arabic is {name!r} "
+                f"(or the whole printed half {half!r}); the Arabic line carries one of them, "
+                f"nothing invented and nothing shortened")
+        return False, (
+            f"prints {arabic!r} where the destination page's own printed Arabic half is {half!r}; "
+            f"the Arabic line carries that half verbatim, nothing invented and nothing tidied")
+    if _k(latin) == _k(arabic):
+        return False, (
+            f"prints the same text in both lines ({arabic!r}) and this destination has an Arabic "
+            f"half to print")
+    return True, ""
+
+
+# Four cards whose verdict is known by hand. The checker refuses to run until all
+# four come back right: a rule that lives only in a note is enforced nowhere, and
+# this one has cost four round trips in a day.
+_CLOSING_DISTINCT_FIXTURES = [
+    ("DevOps - متقدّم", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", True,
+     "the printed half, verbatim"),
+    ("محرّر الشيفرة", "Visual Studio Code",
+     "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", True,
+     "the Arabic NAME inside the bracket, Latin run dropped"),
+    ("Visual Studio Code: محرّر الشيفرة", "Visual Studio Code",
+     "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", True,
+     "the whole bracket, Latin run included"),
+    ("محرّر", "Visual Studio Code",
+     "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)", False,
+     "a shortening of the name still fails"),
+    ("DevOps", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", False,
+     "Arabic line merely repeats the Latin"),
+    ("التشغيل الآلي", "DevOps", "DevOps - Advanced (DevOps - متقدّم)", False,
+     "Arabic line invented"),
+    ("API", "API", "API", True, "a destination that prints no Arabic at all"),
+]
+
+
+_SELF_TEST_ANNOUNCED = []
+
+
+def _closing_distinct_self_test():
+    # The gate is called once per spec, so the fixtures are announced once per run
+    # rather than once per spec; the check itself still runs every call.
+    announce = not _SELF_TEST_ANNOUNCED
+    _SELF_TEST_ANNOUNCED.append(True)
+    bad = []
+    for card, latin, page, want, what in _CLOSING_DISTINCT_FIXTURES:
+        got, why = _closing_distinct_case(card, latin, page)
+        verdict = "pass" if want else "fail"
+        if got != want:
+            bad.append(f"{what}: wanted {verdict}, got {'pass' if got else 'fail'}")
+        elif announce:
+            print(f"fixture ok   {verdict:4s}  {what}", file=sys.stderr)
+    if bad:
+        raise SystemExit(
+            "gate_closing_distinct refuses to run: its own fixtures disagree with it."
+            + "".join(chr(10) + "  " + b for b in bad))
+    return True
+
+
+CLOSING_KNOWN_FAILURES = "video/closing-card-known-failures.tsv"
+# Every listed failure this run actually saw. check_spec prints it, so the number
+# main watches moves (155, then 150) instead of the gate only saying "pass".
+CLOSING_KNOWN_SEEN = []
+
+
+def load_closing_known(path=CLOSING_KNOWN_FAILURES):
+    """The recorded backlog: {(spec path, scene id): reason}.
+
+    A gate that fails on a third of the library is a gate somebody switches off, so
+    this one ships with the cards it fails on today written down by path and scene,
+    green on the current tree and firing on anything that is not on the list. The
+    list is the backlog and it shrinks: a row whose card now passes is reported as
+    stale, so the fix and the row come out in the same commit. A row is added only
+    with a reason on it, so a new defect cannot be laundered in by appending a path.
+    """
+    known, bad = {}, []
+    try:
+        rows = open(path, encoding="utf-8").read().split("\n")
+    except OSError:
+        return known, bad
+    for n, row in enumerate(rows, 1):
+        if not row.strip() or row.lstrip().startswith("#"):
+            continue
+        cols = row.split("\t")
+        if len(cols) < 3:
+            bad.append(f"{path}:{n}: a row needs at least path, scene and a reason")
+            continue
+        spec_path, scene_id, reason = cols[0].strip(), cols[1].strip(), cols[-1].strip()
+        if not reason:
+            bad.append(f"{path}:{n}: {spec_path} {scene_id} is listed with no reason")
+            continue
+        known[(spec_path, scene_id)] = reason
+    return known, bad
+
+
+def gate_closing_distinct(spec, page_titles=None, known=None, spec_path=None):
+    """A closing card's Arabic line must be its destination's printed Arabic half.
 
     A closing card carries the next page's name twice: the Latin line keeps the
     scheme or feature name, the Arabic line carries the Arabic title of the page
@@ -343,24 +504,55 @@ def gate_closing_distinct(spec):
     Latin name was pasted into the field the Arabic title belongs in, and every
     gate passed: each line was individually present and individually correct.
 
-    Only closing cards are checked. Opening and body cards legitimately draw the
-    same title in both scripts. And only duplication is judged here; whether the
-    Arabic line is good Arabic stays a human read.
+    The rule is now the page's own words rather than merely "not the same": the
+    Arabic line is the destination's printed Arabic half verbatim, so a line that
+    is invented, or that only repeats the Latin, fails even though it is present
+    and well formed. A destination whose printed title has no Arabic in it has no
+    half to print, and there the card prints that title, which is the one case
+    where the two lines may match. (main, 14 Dec 14:26 and 14:27)
+
+    Only closing cards are checked; opening and body cards legitimately draw the
+    same title in both scripts. Whether the Arabic line is good Arabic stays a
+    human read.
     """
+    _closing_distinct_self_test()
     problems = []
     for scene in spec.get("scenes") or []:
         if scene.get("template") != "closing":
             continue
-        latin = scene.get("title_en") or ""
-        arabic = scene.get("title") or ""
-        if not latin.strip() or not arabic.strip():
-            continue
-        if _closing_line_key(latin) != _closing_line_key(arabic):
-            continue
-        problems.append(
-            f"{scene.get('id', '?')}: closing card prints the same text in both "
-            f"lines ({arabic!r}). The Latin line keeps the scheme or feature name; "
-            f"the Arabic line carries the Arabic title of the page the card points at.")
+        latin = (scene.get("title_en") or "").strip()
+        arabic = (scene.get("title") or "").strip()
+        key = page_key(scene.get("url"))
+        page_title = page_titles.get(key) if (page_titles is not None and key) else None
+        same = bool(latin and arabic and _closing_line_key(latin) == _closing_line_key(arabic))
+        if page_titles is None:
+            # No page evidence in hand: the only thing this gate can judge is that the
+            # two lines differ. The verbatim rule needs the destination's own printed
+            # title and stays silent without it.
+            ok, why = (not same), (
+                f"prints the same text in both lines ({arabic!r})" if same else "")
+        elif not page_title:
+            ok, why = (not same), (
+                f"prints the same text in both lines ({arabic!r}) and its destination page's "
+                f"title is not on disk to judge it by" if same else "")
+        else:
+            ok, why = _closing_distinct_case(scene.get("title"), scene.get("title_en"), page_title)
+        card_key = (spec_path, scene.get("id", "?"))
+        if not ok:
+            if known is not None and card_key in known:
+                CLOSING_KNOWN_SEEN.append(card_key)
+                continue
+            if known is not None:
+                problems.append(
+                    f"{scene.get('id', '?')}: closing card {why}. This card is not in "
+                    f"{CLOSING_KNOWN_FAILURES}; fix the card, or add the row with a reason "
+                    f"saying why it has to wait.")
+                continue
+            problems.append(f"{scene.get('id', '?')}: closing card {why}.")
+        elif known is not None and card_key in known:
+            problems.append(
+                f"{scene.get('id', '?')}: STALE ROW in {CLOSING_KNOWN_FAILURES} - this card "
+                f"passes now, so delete its line. The list is the backlog and it shrinks.")
     return problems
 
 

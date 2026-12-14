@@ -49,6 +49,50 @@ class ClosingLines(unittest.TestCase):
     def test_a_spec_with_no_scenes_passes(self):
         self.assertEqual(qc.gate_closing_distinct({}), [])
 
+    def test_a_listed_failure_is_suppressed_and_counted(self):
+        # The backlog file is not an exemption: the card is still a known failure, it
+        # is only not red, and the count is how main watches the list shrink.
+        known = {("video/specs/x/y.json", "close"): "shortens the page's printed Arabic"}
+        qc.CLOSING_KNOWN_SEEN.clear()
+        found = qc.gate_closing_distinct(
+            closing("RSA", "RSA"), None, known, "video/specs/x/y.json")
+        self.assertEqual(found, [])
+        self.assertEqual(qc.CLOSING_KNOWN_SEEN, [("video/specs/x/y.json", "close")])
+
+    def test_an_unlisted_failure_is_red_and_says_so(self):
+        known = {("video/specs/x/y.json", "other"): "some other card"}
+        found = qc.gate_closing_distinct(
+            closing("RSA", "RSA"), None, known, "video/specs/x/y.json")
+        self.assertEqual(len(found), 1)
+        self.assertIn("is not in video/closing-card-known-failures.tsv", found[0])
+
+    def test_a_listed_card_that_now_passes_is_a_stale_row(self):
+        known = {("video/specs/x/y.json", "close"): "shortens the page's printed Arabic"}
+        found = qc.gate_closing_distinct(
+            closing("آلات الحالة", "State machines"), None, known, "video/specs/x/y.json")
+        self.assertEqual(len(found), 1)
+        self.assertIn("STALE ROW", found[0])
+
+    def test_a_row_without_a_reason_is_malformed(self):
+        import tempfile, os
+        path = os.path.join(tempfile.mkdtemp(), "list.tsv")
+        open(path, "w", encoding="utf-8").write(
+            "# a comment\nvideo/specs/x/y.json\tclose\tshortens\t\n")
+        known, bad = qc.load_closing_known(path)
+        self.assertEqual(known, {})
+        self.assertEqual(len(bad), 1)
+        self.assertIn("no reason", bad[0])
+
+    def test_a_row_carrying_a_reason_is_read(self):
+        import tempfile, os
+        path = os.path.join(tempfile.mkdtemp(), "list.tsv")
+        open(path, "w", encoding="utf-8").write(
+            "video/specs/x/y.json\tclose\tshortens\tthe page prints something longer\n")
+        known, bad = qc.load_closing_known(path)
+        self.assertEqual(bad, [])
+        self.assertEqual(known[("video/specs/x/y.json", "close")],
+                         "the page prints something longer")
+
 
 if __name__ == "__main__":
     unittest.main()
