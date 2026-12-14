@@ -1,0 +1,230 @@
+{
+  "id": "ostep/dist-intro--index",
+  "book": "ostep",
+  "title": "Distributed Systems (الأنظمة الموزّعة)",
+  "head_left": "Operating Systems: Three Easy Pieces (أنظمة التشغيل)",
+  "head_right": "Chapter 48 · Distributed Systems (الأنظمة الموزّعة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.874
+  },
+  "provenance": {
+    "page": "content/ostep/dist-intro--index.md",
+    "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "id": "ostep-48-p01",
+      "template": "title",
+      "eyebrow": "الفصل الثامن والأربعون",
+      "eyebrow_en": "Chapter 48",
+      "title": "آلاف الآلات",
+      "title_en": "Thousands of machines",
+      "title_px": 88,
+      "byline": "خدمة واحدة خلف الكواليس",
+      "lede": "حين تفتح صفحة على الشبكة، فأنت لا تخاطب آلة واحدة. الفصل يبدأ بالاتصال: كيف تصل الرسالة إلى آلة بعيدة، وماذا تفعل حين لا تصل.",
+      "stats": [
+        {
+          "value": "الفشل",
+          "label": "هو التحدي"
+        },
+        {
+          "value": "الإشعار",
+          "label": "أول آلية"
+        },
+        {
+          "value": "الوكيل",
+          "label": "يخفي البعد"
+        }
+      ],
+      "narration": "خدمة واحدة قد تُبنى من آلاف الآلات تتعاون خلف الكواليس. ويبدأ الفصل بالسؤال الأول: كيف تصل رسالة إلى آلة بعيدة، وماذا نفعل حين لا تصل؟",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "id": "ostep-48-p02",
+      "template": "section",
+      "kicker": "جوهر الفصل",
+      "kicker_en": "The heart of the chapter",
+      "title": "الفشل هو التحدي",
+      "title_en": "Failure is the challenge",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الآلات والأقراص والشبكات تفشل",
+        "ولا نعرف كيف نبني مكوّنًا كاملًا",
+        "ومع ذلك نريد خدمة لا تفشل",
+        "فنجمع آلات كثيرة لتصمد"
+      ],
+      "narration": "المكوّنات كلها تفشل: الآلات والأقراص والشبكات والبرمجيات. ولا نعرف كيف نبني مكوّنًا كاملًا لا يفشل، ومع ذلك نريد خدمة تبدو للعميل كأنها لا تفشل أبدًا، وهذا هو التحدي المركزي.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-48-p03",
+      "template": "section",
+      "kicker": "القسم 48.1",
+      "kicker_en": "Section 48.1",
+      "title": "الاتصال غير موثوق",
+      "title_en": "Communication is unreliable",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "بتّات تنقلب في الطريق",
+        "ووصلات وأجهزة تتعطّل",
+        "وذاكرة الموجّه قد تمتلئ",
+        "فيسقط رزمًا لا يستطيع حملها"
+      ],
+      "narration": "الاتصال غير موثوق في جوهره: بتّات تنقلب، ووصلات تنقطع، وأجهزة تتوقف. وحتى لو عمل كل شيء، فإن مبدّلًا أو موجّهًا امتلأت ذاكرته يُسقط رزمًا، فيضيع ما لم يصل.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-48-p04",
+      "template": "section",
+      "kicker": "القسم 48.2",
+      "kicker_en": "Section 48.2",
+      "title": "طبقة لا تعالج الفقد",
+      "title_en": "A layer that ignores loss",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "بعض التطبيقات تحتمل الضياع",
+        "فتكفيها رزمة بسيطة",
+        "وهذا ما توفّره UDP",
+        "بلا كلفة طبقة أثقل"
+      ],
+      "narration": "أبسط معالجة للفقد ألّا تعالجه: طبقة ترسل رزمًا وتترك للتطبيق أمر الضياع، وهذا ما توفّره UDP. فبعض التطبيقات تحتمل رزمة ضائعة ولا تريد كلفة طبقة أثقل.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "id": "ostep-48-p05",
+      "template": "section",
+      "kicker": "القسم 48.3",
+      "kicker_en": "Section 48.3",
+      "title": "الإشعار والمهلة",
+      "title_en": "Acknowledgement and timeout",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "يرسل المرسل وينتظر إشعارًا",
+        "فإن لم يصل في المهلة أعاد",
+        "ويحتفظ بنسخة من الرسالة",
+        "وإلا لم يستطع الإعادة"
+      ],
+      "narration": "لطبقة موثوقة نحتاج إشعارًا: يرسل المرسل رسالته ثم ينتظر ردًّا قصيرًا يقول وصلت. فإن لم يصل الإشعار في المهلة أعاد الإرسال، محتفظًا بنسخة من الرسالة تحسّبًا لذلك.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-48-p06",
+      "template": "section",
+      "kicker": "القسم 48.3 · التكرار",
+      "kicker_en": "Section 48.3 · Duplicates",
+      "title": "مرة واحدة بالضبط",
+      "title_en": "Exactly once",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "قد يضيع الإشعار لا الرسالة",
+        "فيعيد المرسل ما وصل أصلًا",
+        "وعدّاد التسلسل يرقّم كل رسالة",
+        "فيعرف المستقبل المكرّر ويطرحه"
+      ],
+      "narration": "قد يضيع الإشعار نفسه، فيعيد المرسل رسالة وصلت أصلًا، فتصل مرتين. والحل عدّاد تسلسل: يرقّم كل رسالة، فيعرف المستقبل المكرّر ويشير به دون أن يمرّره إلى التطبيق.",
+      "reveal_at": "auto",
+      "duration": 19
+    },
+    {
+      "id": "ostep-48-p07",
+      "template": "section",
+      "kicker": "القسم 48.4",
+      "kicker_en": "Section 48.4",
+      "title": "ذاكرة متشاركة بعيدة",
+      "title_en": "A remote shared memory",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "جرّبوا تجريد الذاكرة المتشاركة",
+        "فتظهر الآلات كخيوط في برنامج",
+        "لكن فشل آلة يقطع فضاء العناوين",
+        "وخطأ الصفحة البعيد مكلف"
+      ],
+      "narration": "جرّب الباحثون تجريدات نظام التشغيل: ذاكرة متشاركة موزّعة تبدو كخيوط تعمل على آلات مختلفة. لكن فشل آلة يقطع أجزاء من فضاء العناوين، وخطأ الصفحة البعيد مكلف، فلم تُستخدم هذه المقاربة.",
+      "reveal_at": "auto",
+      "duration": 19
+    },
+    {
+      "id": "ostep-48-p08",
+      "template": "section",
+      "kicker": "القسم 48.5",
+      "kicker_en": "Section 48.5",
+      "title": "استدعاء الإجراء البعيد",
+      "title_en": "Remote procedure call",
+      "title_px": 88,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "تستدعي دالة فتُنفَّذ بعيدًا",
+        "والوكيل يسوّط الوسائط في رسالة",
+        "ومكتبة وقت التشغيل ترسل وتنتظر",
+        "وقد تعيد المحاولة عند الفشل"
+      ],
+      "narration": "التجريد الذي انتصر هو استدعاء الإجراء البعيد: تستدعي دالة فتُنفَّذ على آلة أخرى. ومولّد الوكلاء يسوّط الوسائط في رسالة، ومكتبة وقت التشغيل ترسل وتنتظر الجواب، وقد تعيد المحاولة.",
+      "reveal_at": "auto",
+      "duration": 19
+    },
+    {
+      "id": "ostep-48-p09",
+      "template": "takeaway",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "الاتصال غير موثوق فافترض الفقد",
+        "والإشعار والمهلة يعيدان ما ضاع",
+        "وعدّاد التسلسل يمنع التكرار"
+      ],
+      "note": "التالي: نظام ملفات كامل يعمل عبر الشبكة.",
+      "narration": "ثلاث قواعد تبقى: الاتصال غير موثوق فافترض الفقد، والإشعار مع المهلة يعيد ما ضاع لكنه قد يكرّره، وعدّاد التسلسل يجعله يصل مرة واحدة بالضبط.",
+      "reveal_at": "auto",
+      "duration": 18
+    },
+    {
+      "id": "ostep-48-p10",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نظام ملفات الشبكة",
+      "title_en": "A network file system",
+      "title_px": 96,
+      "byline": "الفصل التاسع والأربعون · نظام ملفات الشبكة (NFS)",
+      "url": "/book/ostep/dist-nfs/index/",
+      "note": "Operating Systems: Three Easy Pieces — Remzi and Andrea Arpaci-Dusseau",
+      "narration": "بهذا صار عندنا اتصال موثوق فوق شبكة غير موثوقة. ويبدأ الفصل التالي ببناء أكبر: نظام ملفات كامل يعمل عبر الشبكة.",
+      "reveal_at": "auto",
+      "duration": 16
+    }
+  ]
+}
