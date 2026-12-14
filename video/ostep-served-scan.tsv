@@ -1,0 +1,63 @@
+page	archive_item	archive_file	ends_on_closing_card	marker_in_frame	how_read
+/book/ostep/cpu-api/index/	arabic-cs-library-videos	ostep--cpu-api--index.mp4	no	n/a (no closing card)	read by eye
+/book/ostep/cpu-intro/index/	arabic-cs-library-videos	ostep-cpu-intro.mp4	yes	none	ocr
+/book/ostep/cpu-mechanisms/index/	arabic-cs-library-videos	ostep--cpu-mechanisms--index.mp4	yes	(CC BY)	read by eye
+/book/ostep/cpu-sched-lottery/index/	arabic-cs-library-videos	ostep--cpu-sched-lottery--index.mp4	yes	(CC BY)	read by eye
+/book/ostep/cpu-sched-mlfq/index/	arabic-cs-library-videos	ostep--cpu-sched-mlfq--index.mp4	yes	(CC BY)	read by eye
+/book/ostep/cpu-sched-multi/index/	arabic-cs-library-videos	ostep--cpu-sched-multi--index.mp4	yes	(CC BY)	read by eye
+/book/ostep/cpu-sched/index/	arabic-cs-library-videos	ostep--cpu-sched--index.mp4	yes	(CC BY)	read by eye
+/book/ostep/dedication/index/	arabic-cs-library-videos-2	ostep--dedication--index.mp4	yes	none	ocr
+/book/ostep/dialogue-concurrency/index/	arabic-cs-library-videos-2	ostep--dialogue-concurrency--index-v2.mp4	yes	none	ocr
+/book/ostep/dialogue-distribution/index/	arabic-cs-library-videos	ostep--dialogue-distribution--index.mp4	yes	none	ocr
+/book/ostep/dialogue-persistence/index/	arabic-cs-library-videos-2	ostep--dialogue-persistence--index-v2.mp4	yes	none	ocr
+/book/ostep/dialogue-security/index/	arabic-cs-library-videos-2	ostep--dialogue-security--index-v2.mp4	yes	none	ocr
+/book/ostep/dialogue-threeeasy/index/	arabic-cs-library-videos-2	ostep--dialogue-threeeasy--index.mp4	yes	none	ocr
+/book/ostep/dialogue-virtualization/index/	arabic-cs-library-videos-2	ostep--dialogue-virtualization--index.mp4	yes	none	ocr
+/book/ostep/dialogue-vmm/index/	arabic-cs-library-videos-2	ostep--dialogue-vmm--index.mp4	yes	none	ocr
+/book/ostep/dist-afs/index/	arabic-cs-library-videos-2	ostep--dist-afs--index-v2.mp4	yes	none	ocr
+/book/ostep/dist-dialogue/index/	arabic-cs-library-videos	ostep--dist-dialogue--index.mp4	yes	none	ocr
+/book/ostep/dist-intro/index/	arabic-cs-library-videos-2	ostep--dist-intro--index-v2.mp4	yes	none	ocr
+/book/ostep/dist-nfs/index/	arabic-cs-library-videos	ostep--dist-nfs--index.mp4	yes	none	ocr
+/book/ostep/file-devices/index/	arabic-cs-library-videos	ostep--file-devices--index.mp4	yes	none	ocr
+/book/ostep/file-dialogue/index/	arabic-cs-library-videos-2	ostep--file-dialogue--index-v2.mp4	yes	none	ocr
+/book/ostep/file-disks/index/	arabic-cs-library-videos	ostep--file-disks--index.mp4	yes	none	ocr
+/book/ostep/file-ffs/index/	arabic-cs-library-videos	ostep--file-ffs--index.mp4	yes	none	ocr
+/book/ostep/file-implementation/index/	arabic-cs-library-videos	ostep--file-implementation--index.mp4	yes	none	ocr
+/book/ostep/file-integrity/index/	arabic-cs-library-videos-2	ostep--file-integrity--index-v2.mp4	yes	none	ocr
+/book/ostep/file-intro/index/	arabic-cs-library-videos	ostep--file-intro--index.mp4	yes	none	ocr
+/book/ostep/file-journaling/index/	arabic-cs-library-videos-2	ostep--file-journaling--index-v2.mp4	yes	none	ocr
+/book/ostep/file-lfs/index/	arabic-cs-library-videos-2	ostep--file-lfs--index-v2.mp4	yes	none	ocr
+/book/ostep/file-raid/index/	arabic-cs-library-videos	ostep--file-raid--index.mp4	yes	none	ocr
+/book/ostep/file-ssd/index/	arabic-cs-library-videos	ostep--file-ssd--index.mp4	yes	none	ocr
+/book/ostep/intro/index/	arabic-cs-library-videos-2	ostep--intro--index.mp4	yes	none	ocr
+/book/ostep/lab-projects-systems/index/	arabic-cs-library-videos-2	ostep--lab-projects-systems--index.mp4	yes	none	ocr
+/book/ostep/lab-projects-xv6/index/	arabic-cs-library-videos-2	ostep--lab-projects-xv6--index.mp4	yes	none	ocr
+/book/ostep/lab-tutorial/index/	arabic-cs-library-videos-2	ostep--lab-tutorial--index.mp4	yes	none	ocr
+/book/ostep/preface/index/	arabic-cs-library-videos-2	ostep--preface--index.mp4	yes	none	ocr
+/book/ostep/security-access/index/	arabic-cs-library-videos-2	ostep--security-access--index-v2.mp4	yes	none	ocr
+/book/ostep/security-authentication/index/	arabic-cs-library-videos	ostep--security-authentication--index.mp4	yes	none	ocr
+/book/ostep/security-crypto/index/	arabic-cs-library-videos	ostep--security-crypto--index.mp4	yes	none	ocr
+/book/ostep/security-distributed/index/	arabic-cs-library-videos	ostep--security-distributed--index.mp4	yes	none	ocr
+/book/ostep/security-intro/index/	arabic-cs-library-videos	ostep--security-intro--index.mp4	yes	none	ocr
+/book/ostep/threads-api/index/	arabic-cs-library-videos	ostep--threads-api--index.mp4	yes	none	read by eye
+/book/ostep/threads-bugs/index/	arabic-cs-library-videos	ostep--threads-bugs--index.mp4	yes	none	ocr
+/book/ostep/threads-cv/index/	arabic-cs-library-videos	ostep--threads-cv--index.mp4	yes	none	ocr
+/book/ostep/threads-dialogue/index/	arabic-cs-library-videos-2	ostep--threads-dialogue--index-v2.mp4	yes	none	ocr
+/book/ostep/threads-events/index/	arabic-cs-library-videos	ostep--threads-events--index.mp4	yes	none	ocr
+/book/ostep/threads-intro/index/	arabic-cs-library-videos-2	ostep--threads-intro--index-71cb214d.mp4	yes	none	ocr
+/book/ostep/threads-locks-usage/index/	arabic-cs-library-videos-2	ostep--threads-locks-usage--index-v2.mp4	yes	none	ocr
+/book/ostep/threads-locks/index/	arabic-cs-library-videos-2	ostep--threads-locks--index-v2.mp4	yes	none	ocr
+/book/ostep/threads-sema/index/	arabic-cs-library-videos-2	ostep--threads-sema--index-v2.mp4	yes	none	ocr
+/book/ostep/vm-api/index/	arabic-cs-library-videos	ostep--vm-api--index.mp4	yes	(CC BY)	read by eye
+/book/ostep/vm-beyondphys-policy/index/	arabic-cs-library-videos-2	ostep--vm-beyondphys-policy--index.mp4	yes	none	ocr
+/book/ostep/vm-beyondphys/index/	arabic-cs-library-videos	ostep--vm-beyondphys--index.mp4	yes	none	ocr
+/book/ostep/vm-complete/index/	arabic-cs-library-videos-2	ostep--vm-complete--index-v2.mp4	yes	none	ocr
+/book/ostep/vm-dialogue/index/	arabic-cs-library-videos	ostep--vm-dialogue--index.mp4	yes	none	ocr
+/book/ostep/vm-freespace/index/	arabic-cs-library-videos	ostep--vm-freespace--index.mp4	yes	none	ocr
+/book/ostep/vm-intro/index/	arabic-cs-library-videos	ostep--vm-intro--index.mp4	yes	(CC BY)	read by eye
+/book/ostep/vm-mechanism/index/	arabic-cs-library-videos	ostep--vm-mechanism--index.mp4	yes	(CC BY)	read by eye
+/book/ostep/vm-paging/index/	arabic-cs-library-videos-2	ostep--vm-paging--index-v2.mp4	yes	none	read by eye
+/book/ostep/vm-segmentation/index/	arabic-cs-library-videos	ostep--vm-segmentation--index.mp4	yes	none	ocr
+/book/ostep/vm-smalltables/index/	arabic-cs-library-videos-2	ostep--vm-smalltables--index-v2.mp4	yes	none	ocr
+/book/ostep/vm-tlbs/index/	arabic-cs-library-videos	ostep--vm-tlbs--index.mp4	yes	none	ocr
+/book/ostep/vmm-intro/index/	arabic-cs-library-videos-2	ostep--vmm-intro--index.mp4	yes	none	ocr
