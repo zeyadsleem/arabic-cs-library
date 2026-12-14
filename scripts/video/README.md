@@ -327,16 +327,19 @@ release. Nothing in it re-encodes a video: the poster is a sidecar in the repo.
 ### A poster for a clip with no spec
 
 A row can be wired from the archive with no spec in `video/specs`, and then no
-poster instant is named anywhere. The instant is 3.0 s, and it is written here
-because it is a decision and not a derivation: `scripts/video/poster_for_specless.py`
-takes it, and a frame taken with it is looked at before it is committed.
+poster instant is named anywhere. The instant is not guessed once and remembered:
+it is taken and then checked, and the check names the truth.
 
-3.0 and not the 1.5 s fallback above, because the difference is visible. Sampled
-both ways on 14 Dec 2026 for the three mathematics chapter overviews: at 1.5 s
-each card is drawn and its statistics column is still empty, and at 3.0 s the
-column is there. That is the pre-reveal poster this pipeline already lost ten of,
-so a card whose statistics column arrives late cannot be sampled at the fallback.
-If a card is still arriving at 3.0 s, take it later and say why in the commit.
+Start at 3.0 s with `scripts/video/poster_for_specless.py`, then run
+`python3 scripts/video/check_posters.py --only <page>`. That gate prints the
+poster scene's own reveal, and a frame taken before reveal + 0.6 s is re-taken
+past it. Three mathematics chapter overviews on 14 Dec 2026 show both halves of
+the rule: chapter 3 (reveal 2.496) and chapter 4 (reveal 2.471) passed at 3.0 s,
+and chapter 2 failed there because its statistics column counts up and the
+revealed state is at 5.712, so its poster is taken at 6.4 s. The 1.5 s fallback
+used for a spec's own scene is not a safe default here: at 1.5 s every one of the
+three shows an empty statistics column, which is the pre-reveal poster this
+pipeline has already shipped ten of.
 
 The poster is taken a beat past the poster scene's own reveal (reveal + 0.6 s),
 and at 1.5 s when that scene reveals nothing. A fixed default catches a revealing

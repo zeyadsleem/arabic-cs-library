@@ -8,17 +8,17 @@ from the archive with no spec in video/specs has neither, so the instant has to
 be decided rather than read, and a decision that lives in someone's memory is not
 a rule.
 
-THE RULE: 3.0 s. Not 1.5 s, and the difference is visible. The three mathematics
-chapter overviews were sampled both ways on 14 Dec 2026: at 1.5 s each card is
-drawn but its statistics column is still empty (9 أقسام, 22 دقيقة, 1048 سطر for
-chapter 2; 6 أقسام, SAT, 2 مكاسب for chapter 3; 5 أقسام, 2^n, 22 قسيمة for
-chapter 4), and at 3.0 s the column is there. That is exactly the pre-reveal
-poster check_posters.py exists to catch, so the 1.5 s fallback in the pipeline's
-own note does not hold for a card whose statistics column arrives late.
+THE RULE: start at 3.0 s, then prove it. Run
+`python3 scripts/video/check_posters.py --only <page>`; that gate prints the poster
+scene's own reveal, and a frame taken before reveal + 0.6 s is re-taken past it.
+Not 1.5 s: the three mathematics chapter overviews sampled on 14 Dec 2026 all show
+an empty statistics column at 1.5 s, which is the pre-reveal poster this pipeline
+has already shipped ten of. And not 3.0 s as a promise either: chapter 3 (reveal
+2.496) and chapter 4 (reveal 2.471) passed at 3.0 s, chapter 2 did not, because its
+statistics column counts up and its revealed state is at 5.712, so its poster is
+taken at 6.4 s.
 
-The rule is a floor, not a promise: a frame taken by this script is looked at
-before it is committed. If a card is still arriving at 3.0 s, take it later and
-say in the commit why.
+A frame taken here is looked at before it is committed, whatever the gate says.
 
 Run from the repo root:
     python3 scripts/video/poster_for_specless.py --video a.mp4 --out static/media/<book>/<stem>-poster.jpg
