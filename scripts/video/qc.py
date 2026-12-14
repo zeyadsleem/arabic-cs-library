@@ -318,6 +318,12 @@ def gate_closing_bilingual(spec):
             continue
         if (scene.get("title_en") or "").strip():
             continue
+        if scene.get("single_line"):
+            # main, 14 Dec: the spec describes the artifact. A served card that
+            # prints one line sets single_line and an empty title_en, and this
+            # rule does not apply to it. Without the flag the rule stands, so a
+            # card that really lost its English line still fails.
+            continue
         problems.append(
             f"{scene.get('id', '?')}: closing card {scene.get('title')!r} has no "
             f"title_en while the lesson's other cards carry one, so the last card "
@@ -491,7 +497,7 @@ def _shorter_string_rivals(card, book_names):
 
 
 def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
-                            book_names=None, book=""):
+                            book_names=None, book="", single_line=False):
     """Whether one card passes, from its two lines and its destination's own name.
 
     The chain main ruled on 14 Dec: the page prints its own name, the row's label
@@ -506,7 +512,9 @@ def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
     that name in both lines, which is the one case where the two lines may match.
     """
     latin, arabic = (card_title_en or "").strip(), (card_title or "").strip()
-    if not latin or not arabic:
+    if not arabic:
+        return True, ""
+    if not latin and not single_line:
         return True, ""
     printed = (page_title or "").strip()
     half = printed_arabic_half(printed)
@@ -540,7 +548,7 @@ def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
                     f"prints {arabic!r}, which is a contiguous run of its destination's own name, "
                     f"but {len(rivals)} other page(s) in {book or 'this book'} carry that same "
                     f"string ({shown}), so the shortening is ambiguous within the book")
-        if _k(latin) == _k(arabic) and _has_arabic(label):
+        if not single_line and _k(latin) == _k(arabic) and _has_arabic(label):
             return False, (
                 f"prints the same text in both lines ({arabic!r}) and this destination's label "
                 f"has Arabic to print")
@@ -619,6 +627,16 @@ _CLOSING_DISTINCT_FIXTURES = [
      "AI Fundamentals with Python (\u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python)",
      "\u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0627\u0644\u0633\u0627\u0628\u0639 \u00b7 \u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python",
      False, "words skipped in the middle are not a contiguous run", []),
+    # a one-line card (main, 14 Dec): no Latin line, so the both-lines rule is
+    # exempt, and the Arabic line is still judged against the destination's label
+    ("\u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python", "",
+     "AI Fundamentals with Python (\u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python)",
+     "\u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0627\u0644\u0633\u0627\u0628\u0639 \u00b7 \u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python",
+     True, "a one-line card still passes on a legal shortening", [], True),
+    ("\u0627\u0644\u062a\u0639\u0644\u0651\u0645 \u0627\u0644\u0639\u0645\u064a\u0642", "",
+     "AI Fundamentals with Python (\u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python)",
+     "\u0627\u0644\u0641\u064a\u062f\u064a\u0648 \u0627\u0644\u0633\u0627\u0628\u0639 \u00b7 \u0623\u0633\u0627\u0633\u064a\u0627\u062a \u0627\u0644\u0630\u0643\u0627\u0621 \u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0628\u0644\u063a\u0629 Python",
+     False, "a one-line card is still judged, so an unrelated name fails", [], True),
 ]
 
 
@@ -634,8 +652,10 @@ def _closing_distinct_self_test():
     for fixture in _CLOSING_DISTINCT_FIXTURES:
         card, latin, page, label, want, what = fixture[:6]
         book_names = fixture[6] if len(fixture) > 6 else None
+        single_line = fixture[7] if len(fixture) > 7 else False
         got, why = _closing_distinct_case(card, latin, page, label,
-                                         book_names=book_names, book="kinney")
+                                         book_names=book_names, book="kinney",
+                                         single_line=single_line)
         verdict = "pass" if want else "fail"
         if got != want:
             bad.append(f"{what}: wanted {verdict}, got {'pass' if got else 'fail'}")
@@ -741,7 +761,8 @@ def gate_closing_distinct(spec, page_titles=None, known=None, spec_path=None, la
             ok, why = _closing_distinct_case(
                 scene.get("title"), scene.get("title_en"), page_title,
                 labels.get(key) if (labels is not None and key) else None,
-                book_names=book_names, book=book)
+                book_names=book_names, book=book,
+                single_line=bool(scene.get("single_line")))
         card_key = (spec_path, scene.get("id", "?"))
         if not ok:
             if known is not None and card_key in known:
