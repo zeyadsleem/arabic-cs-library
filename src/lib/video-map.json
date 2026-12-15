@@ -1443,12 +1443,12 @@
     },
     "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions/": {
       "label": "الفيديو الثالث · مقولات من مقولات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch03-logical-formulas--sec-propositions-from-propositions.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch03-logical-formulas--sec-propositions-from-propositions-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions.ar.vtt",
       "duration": "3:11",
-      "bytes": 4825916,
-      "sha256": "b46ffc98434cc5cecd49b1c7bc7bf8598f0848b3049e839ab4d30d28adcc2aea",
+      "bytes": 5016665,
+      "sha256": "e81f0fe8c8e4925a50d5ce77db519771a344d882151d723d52e2cdcb8da3dd2e",
       "added": "2026-12-12"
     },
     "/book/mathematics-for-cs/ch04-math-data-types/index/": {
@@ -1463,12 +1463,12 @@
     },
     "/book/mathematics-for-cs/ch04-math-data-types/sec-sets/": {
       "label": "الفيديو الرابع · المجموعات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch04-math-data-types--sec-sets.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch04-math-data-types--sec-sets-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch04-math-data-types--sec-sets-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch04-math-data-types--sec-sets.ar.vtt",
-      "duration": "3:09",
-      "bytes": 5088887,
-      "sha256": "c137136332a315487c1343c9c6ca1fec94460118e622fedbe350e2f5a9074927",
+      "duration": "3:10",
+      "bytes": 5198386,
+      "sha256": "10228714e76dfeaa2f2c234499c43a561f0bab77ce54bcf59b1880eb336f49c7",
       "added": "2026-12-12"
     },
     "/book/mathematics-for-cs/ch05-induction/index/": {
@@ -1483,12 +1483,12 @@
     },
     "/book/mathematics-for-cs/ch05-induction/sec-strong-induction/": {
       "label": "الفصل الخامس · الجزء الثاني · الاستقراء القوي",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch05-induction--sec-strong-induction.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch05-induction--sec-strong-induction-v3.mp4",
       "poster": "/media/mathematics-for-cs/ch05-induction--sec-strong-induction-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch05-induction--sec-strong-induction.ar.vtt",
-      "duration": "3:32",
-      "bytes": 5744486,
-      "sha256": "bdfece35560120b8bfd3af206e9f78501a8ff699bdd4ca48626d5a79ed578289",
+      "duration": "3:33",
+      "bytes": 5851053,
+      "sha256": "01d766baac4ba0b90481409163cea23a004707874c719d9db9ba918baf88a261",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch06-state-machines/index/": {
