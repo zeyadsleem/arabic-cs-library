@@ -8,7 +8,7 @@
     "dev": "pnpm content && vite dev",
     "build": "node scripts/import-frontend-architecture.mjs && node scripts/build-go-tour.mjs && node scripts/build-hono.mjs && node scripts/build-better-auth.mjs && node scripts/build-mooc.mjs && node scripts/build-kinney.mjs && node scripts/build-tanstack.mjs && node scripts/build-go-production.mjs && node scripts/build-go-tasker.mjs && node scripts/build-backend-first-principles.mjs && node scripts/build-content.mjs && node scripts/check-duplicate-titles.mjs && node --max-old-space-size=6144 node_modules/vite/bin/vite.js build",
     "preview": "vite preview",
-    "content": "node scripts/import-frontend-architecture.mjs && node scripts/build-go-tour.mjs && node scripts/build-hono.mjs && node scripts/build-better-auth.mjs && node scripts/build-mooc.mjs && node scripts/build-kinney.mjs && node scripts/build-tanstack.mjs && node scripts/build-go-production.mjs && node scripts/build-go-tasker.mjs && node scripts/build-backend-first-principles.mjs && node scripts/build-content.mjs && node scripts/check-duplicate-titles.mjs && node scripts/check-row-objects.mjs && node scripts/check-spent-names.mjs && npm run check:specs",
+    "content": "node scripts/import-frontend-architecture.mjs && node scripts/build-go-tour.mjs && node scripts/build-hono.mjs && node scripts/build-better-auth.mjs && node scripts/build-mooc.mjs && node scripts/build-kinney.mjs && node scripts/build-tanstack.mjs && node scripts/build-go-production.mjs && node scripts/build-go-tasker.mjs && node scripts/build-backend-first-principles.mjs && node scripts/build-content.mjs && node scripts/check-duplicate-titles.mjs && node scripts/check-row-objects.mjs && node scripts/check-spent-names.mjs && npm run check:specs && npm run check:library",
     "build:go-browser": "node scripts/build-go-browser.mjs",
     "build:kinney": "node scripts/build-kinney.mjs",
     "audit:content": "node scripts/audit-content.mjs --check",
@@ -48,7 +48,9 @@
     "check:hashes": "node scripts/check-hashes.mjs",
     "check:row-objects": "node scripts/check-row-objects.mjs",
     "check:path": "node scripts/check-study-path.mjs",
-    "check:specs": "python3 scripts/video/check_spec.py --no-heads --bylines video/specs/*/*.json"
+    "check:specs": "python3 scripts/video/check_spec.py --no-heads --bylines video/specs/*/*.json",
+    "check:library": "node scripts/audit-content.mjs && node scripts/check-anchors.mjs && node scripts/check-backend-first-principles.mjs && node scripts/check-conflict-markers.mjs && node scripts/check-glossary-slices.mjs && node scripts/check-go-production.mjs && node scripts/check-go-tasker.mjs && node scripts/check-hashes.mjs && node scripts/check-headings.mjs && node scripts/check-kinney.mjs && node scripts/check-links.mjs && node scripts/check-mooc.mjs && node scripts/check-quiz-order.mjs && node scripts/check-quiz-vocabulary.mjs && node scripts/check-quiz.mjs && node scripts/check-quizzes.mjs && node scripts/check-study-path.mjs && node scripts/check-tanstack.mjs && node scripts/check-term-variants.mjs --all && node scripts/check-video.mjs && node scripts/check-archive-objects.mjs && python3 scripts/video/check_archive_matches_map.py && python3 scripts/video/check_media_present.py && python3 scripts/video/check_rows_have_specs.py && python3 scripts/video/check_src_host.py",
+    "check:bundle": "python3 scripts/check-bundle.py"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",

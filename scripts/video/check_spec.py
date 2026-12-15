@@ -369,13 +369,55 @@ def strict_bylines(base=None):
     function. If that rule turns out to be forgotten, the fix is a deployed-sha file
     to diff against; it is deliberately not built yet.
     """
-    base = base or os.environ.get("SPEC_STRICT_BASE") or "origin/main"
+    base, why = strict_base(base)
     try:
         out = subprocess.run(["git", "diff", "--name-only", base, "HEAD", "--", "video/specs"],
                              capture_output=True, text=True, check=True).stdout
     except (OSError, subprocess.CalledProcessError):
         return set()
-    return {repo_path(x.strip()) for x in out.splitlines() if x.strip().endswith(".json")}
+    paths = {repo_path(x.strip()) for x in out.splitlines() if x.strip().endswith(".json")}
+    # Loud on purpose: a base that quietly resolves to nothing makes a clean tree
+    # and a stale ref look identical.
+    print(f"strict-bylines: base {base} ({why}); {len(paths)} spec(s) in the diff", file=sys.stderr)
+    return paths
+
+
+DEPLOY_RECORD = os.path.join("deploy", "last-deployed.json")
+
+
+def strict_base(explicit=None):
+    """The commit to diff against, and why: the last deployed source tip, else origin/main.
+
+    deploy/last-deployed.json is written by whoever deploys and holds the source tip
+    that shipped. Diffing against it asks the question the gate should ask - what
+    changed since the last thing that actually shipped - and it cannot go stale,
+    because a commit that shipped is in history forever. origin/main was the old
+    default and it is not safe on its own: the captain's checkout held an origin/main
+    from the previous day, so the diff listed 152 specs nobody had touched and the
+    gate would have gone strict on all of them (main, 15 Dec).
+    """
+    if explicit:
+        return explicit, "given on the command line"
+    env = os.environ.get("SPEC_STRICT_BASE")
+    if env:
+        return env, "SPEC_STRICT_BASE"
+    path = os.path.join(repo_root(), DEPLOY_RECORD)
+    try:
+        with open(path, encoding="utf-8") as f:
+            tip = (json.load(f) or {}).get("source_tip")
+        if tip:
+            return tip, f"{DEPLOY_RECORD} source_tip"
+    except (OSError, ValueError):
+        pass
+    return "origin/main", f"no {DEPLOY_RECORD}, fell back to origin/main"
+
+
+def repo_root():
+    try:
+        return subprocess.run(["git", "rev-parse", "--show-toplevel"],
+                              capture_output=True, text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        return os.getcwd()
 
 
 def repo_path(path):

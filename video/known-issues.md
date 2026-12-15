@@ -1174,3 +1174,52 @@ record describes the artefact, and a record can describe it perfectly while the 
 that generates it has drifted, so the next re-cut quietly loses a field. A spec that
 agrees with its delivered frame is the only version of the spec that is safe to
 rebuild from, and the delivered frame is what says so. (main, 15 Dec 06:54)
+
+## A check that measured nothing and reported success (15 Dec)
+
+`check_labels.py` exits 0 and prints `447 rows: 0 agree, 0 differ, 0 no block, 447 no
+page`. Every row found no page. It is not a pass and it is not a quiet failure: it is
+a checker that measured nothing, and it reads exactly like a green gate in a chain
+output. That is worse than a checker that does not exist, because a missing check is
+visible and this one is the thing people point at.
+
+It is not wired on any colour until someone has made it find a page it is supposed to
+find and a page it is not. The same rule applies to any gate whose output counts what
+it looked at: a zero is only evidence when the denominator is the thing you meant to
+measure. (main, 15 Dec 07:26)
+
+## Four of fifty-three: the gates were not in the build (15 Dec)
+
+53 scripts under `scripts/` present themselves as a check, a gate or a build failure.
+Four were reachable from `npm run content`, one from `npm run build`, one from
+`npm run deploy`. Twenty-two had an npm script nobody chained and twenty-six had
+nothing that ran them at all, including `check_licence_per_video.py` and
+`check-bundle.py`. Every green reported for the library that night was one of four.
+
+`video/gate-reachability.tsv` is the list, with reachability following imports as well
+as command lines - which is the only reason `check-deploy-size` appears under deploy,
+reached by import from `deploy-gh-pages.mjs`. `video/gate-colours.tsv` is the same set
+run at 7b2ef779: 30 green, 6 red, 5 report-only, one that measured nothing.
+
+Twenty-five of the green ones are wired into `npm run content` as `check:library` in
+the next commit. The red ones are not wired and not fixed: a gate that is red on 300
+rows is a report until the rows are worked down, and wiring it teaches everyone that
+the chain fails. Each red one is its own line with a number. (main, 15 Dec 07:26)
+
+## The strict base is the last deployed tip, not origin/main (15 Dec)
+
+`check:specs` decides which specs are judged strictly by diffing against a base. That
+base was `origin/main`, and the captain's checkout held an `origin/main` from the
+previous day: the diff listed 152 specs nobody had touched, so the gate would have
+gone strict on all of them, and on a refreshed ref it listed none. The same gate was
+too strict or too quiet depending on how stale the ref was.
+
+The base is now `deploy/last-deployed.json` -> `source_tip`, written by whoever
+deploys with `node scripts/write-deploy-record.mjs --source-tip <sha> --gh-pages <sha>`
+after the publishing push. It asks the question the gate should ask - what changed
+since the last thing that shipped - and it cannot go stale, because a commit that
+shipped is in history forever. It lags one deploy behind by construction.
+
+`origin/main` stays as the fallback when the file is absent, and the fallback is loud:
+the run prints the base it used and how many specs the diff held, so a silent empty
+diff never reads as a clean tree. (main, 15 Dec 07:27)
