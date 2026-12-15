@@ -212,7 +212,7 @@
    "title_px": 104,
    "byline": "معمارية العمليات والذاكرة",
    "url": "/book/postgres-internals/pgsql02/index/",
-   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة) (المصدر لا يذكر ترخيصًا)",
+   "note": "The Internals of PostgreSQL — Hironobu Suzuki (كل الحقوق محفوظة)",
    "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى معمارية العمليات والذاكرة.",
    "reveal_at": "auto",
    "duration": 16

@@ -2660,12 +2660,12 @@
     },
     "/book/postgres-internals/pgsql01/index/": {
       "label": "الفيديو الأول · عنقود قواعد البيانات والجداول",
-      "src": "https://archive.org/download/arabic-cs-library-videos/postgres-internals-pgsql01--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/postgres-internals-pgsql01--index-v3.mp4",
       "poster": "/media/postgres-internals/pgsql01--index-poster.jpg",
       "captions": "/media/postgres-internals/pgsql01--index.ar.vtt",
       "duration": "3:35",
-      "bytes": 6154291,
-      "sha256": "767a213bca3eaacb9ad01d25ccbf6b60e8c698d989e4f20cfebccfd3b90e5017",
+      "bytes": 6203498,
+      "sha256": "8e9e9e47f29222cafd206d9832c45163d8641f848b3f07354e32aa6b10662ca0",
       "added": "2026-12-12",
       "appended": "2026-12-14"
     },
