@@ -47,10 +47,14 @@ LEFT = 0.30         # the card's text is right-aligned, so the left third is emp
 
 
 def frame_gray(path, seek=None):
-    """One frame as raw 8-bit gray bytes, 1920x1080."""
+    """One frame as raw 8-bit gray bytes, 1920x1080.
+
+    `seek` is seconds from the end and is passed to ffmpeg as a negative -sseof,
+    which is the only form it accepts: -sseof 2 aborts with "must be negative".
+    """
     cmd = ["ffmpeg", "-v", "error"]
     if seek is not None:
-        cmd += ["-sseof", str(seek)]
+        cmd += ["-sseof", str(-abs(seek))]
     cmd += ["-i", path]
     if seek is not None:
         cmd += ["-frames:v", "1"]
