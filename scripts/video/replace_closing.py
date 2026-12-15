@@ -160,13 +160,20 @@ def main(argv=None):
     run(["ffmpeg", "-y", "-v", "error", "-i", os.path.abspath(args.video), "-t", f"{key:.3f}",
          "-an", "-c:v", "copy", head])
     gap = os.path.join(work, "gap.mp4")
-    run(["ffmpeg", "-y", "-v", "error", "-ss", f"{key:.3f}", "-to", f"{start:.3f}",
-         "-i", os.path.abspath(args.video), "-an", "-c:v", "libx264", "-crf", str(args.crf),
-         "-preset", "medium", "-pix_fmt", "yuv420p", "-r", fps, gap])
+    if start - key > 0.001:
+        run(["ffmpeg", "-y", "-v", "error", "-ss", f"{key:.3f}", "-to", f"{start:.3f}",
+             "-i", os.path.abspath(args.video), "-an", "-c:v", "libx264", "-crf", str(args.crf),
+             "-preset", "medium", "-pix_fmt", "yuv420p", "-r", fps, gap])
+    else:
+        # The closing scene starts on a keyframe, so there is no gap to re-encode and
+        # an empty -ss/-to range is an ffmpeg error rather than a no-op.
+        gap = None
+        print("the closing scene starts on a keyframe; no gap to re-encode")
     tail = os.path.join(work, "tail.mp4")
     glist = os.path.join(work, "gap.txt")
+    parts = ([os.path.abspath(gap)] if gap else []) + [os.path.abspath(seg)]
     open(glist, "w", encoding="utf-8").write(
-        "".join(f"file '{p}'\n" for p in (os.path.abspath(gap), os.path.abspath(seg))))
+        "".join(f"file '{p}'\n" for p in parts))
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", glist,
          "-map", "0:v:0", "-c:v", "copy", tail])
 

@@ -22,7 +22,7 @@ eight that moved was wired only after downloading the served file and hashing it
 why the pass is slow, and it should stay slow: a matching length is not proof of
 identity, and a sha written in a ledger is a claim about a file rather than the file.
 
-Usage: python3 scripts/video/map_vs_archive.py [--map PATH] [--jobs N] [--only SUBSTR]
+Usage: python3 -m scripts.video.map_vs_archive [--map PATH] [--jobs N] [--only SUBSTR]
 """
 import argparse
 import concurrent.futures
@@ -32,6 +32,11 @@ import os
 import subprocess
 import sys
 import tempfile
+
+if __package__ in (None, ""):
+    sys.exit("run as python3 -m scripts.video.map_vs_archive")
+
+from scripts.video.fetch import ShortDownload, fetch as fetch_clip
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 MAP = os.path.join(REPO, "src", "lib", "video-map.json")
@@ -59,14 +64,16 @@ def download_sha(url):
     with tempfile.NamedTemporaryFile(delete=False) as fh:
         path = fh.name
     try:
-        subprocess.run(["curl", "-sL", "--max-time", "600", "-o", path, url],
-                       capture_output=True, timeout=660, check=False)
+        # Hash only a file whose length the server agreed with: a short download
+        # hashed here would report a served clip's sha256 as wrong when the file
+        # on disk was never the whole clip.
+        fetch_clip(url, path, timeout=600)
         h = hashlib.sha256()
         with open(path, "rb") as fh:
             for chunk in iter(lambda: fh.read(1 << 20), b""):
                 h.update(chunk)
         return h.hexdigest()
-    except (subprocess.SubprocessError, OSError):
+    except (ShortDownload, subprocess.SubprocessError, OSError):
         return None
     finally:
         try:

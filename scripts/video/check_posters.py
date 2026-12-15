@@ -14,9 +14,9 @@ pre-reveal card by 150 to 800; a pre-reveal poster is the other way round. The
 gap is wide enough to call a defect rather than a judgement.
 
 Run from the repo root:
-    python3 scripts/video/check_posters.py                 # report
-    python3 scripts/video/check_posters.py --retake         # re-take what fails
-    python3 scripts/video/check_posters.py --only /book/aosabook/v1-asterisk/index/
+    python3 -m scripts.video.check_posters                 # report
+    python3 -m scripts.video.check_posters --retake         # re-take what fails
+    python3 -m scripts.video.check_posters --only /book/aosabook/v1-asterisk/index/
 
 Exit status: 1 when any poster is pre-reveal, 0 otherwise. Needs Chrome.
 """
@@ -30,6 +30,11 @@ import os
 import shutil
 import subprocess
 import sys
+
+if __package__ in (None, ""):
+    sys.exit("run as python3 -m scripts.video.check_posters")
+
+from scripts.video.fetch import ShortDownload, fetch as fetch_clip
 import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -152,9 +157,12 @@ def retake(entry, spec, poster, work, log):
     """
     url = entry["src"]
     video = os.path.join(work, "asset.mp4")
-    res = subprocess.run(["curl", "-sSL", "-o", video, url], capture_output=True)
-    if res.returncode != 0 or os.path.getsize(video) < 100000:
-        return "download failed", {}
+    try:
+        fetch_clip(url, video)
+    except ShortDownload as exc:
+        # A short file read as an artefact says "no reveal in the poster scene",
+        # which is a statement about the video and would be false.
+        return "download failed", {"short": str(exc)}
     A, B = states(spec, work)
     scene = (spec.get("scenes") or [{}])[(spec.get("poster") or {}).get("scene", 0)]
     window = max(4.0, min(float(scene.get("duration") or 9.0) - 0.5, 30.0))
