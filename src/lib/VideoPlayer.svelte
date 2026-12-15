@@ -1,16 +1,19 @@
 <script>
   import { withBasePath } from '$lib/html.js';
+  import { displayLabel } from '$lib/video-label.js';
 
   let { video, title } = $props();
 
+  // The stored label keeps the film's production number; the page prints the name.
+  const label = $derived(displayLabel(video.label));
   const src = $derived(withBasePath(video.src));
   const poster = $derived(video.poster ? withBasePath(video.poster) : undefined);
   const captions = $derived(video.captions ? withBasePath(video.captions) : null);
 </script>
 
 <figure class="video-block" dir="rtl">
-  {#if video.label}
-    <figcaption class="video-block__label">{video.label}</figcaption>
+  {#if label}
+    <figcaption class="video-block__label">{label}</figcaption>
   {/if}
 
   <div class="video-block__frame">
