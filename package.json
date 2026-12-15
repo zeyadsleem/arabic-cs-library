@@ -46,7 +46,8 @@
     "check:titles": "node scripts/check-duplicate-titles.mjs",
     "check:assets": "node scripts/check-release-assets.mjs --allow-absent",
     "check:hashes": "node scripts/check-hashes.mjs",
-    "check:row-objects": "node scripts/check-row-objects.mjs"
+    "check:row-objects": "node scripts/check-row-objects.mjs",
+    "check:path": "node scripts/check-study-path.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",

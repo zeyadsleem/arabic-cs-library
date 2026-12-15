@@ -1,0 +1,59 @@
+requirement,category,required,nice_to_have,total_of_84
+testing (any),test,53,1,54
+CI/CD,ops,44,3,47
+PostgreSQL,db,45,1,46
+AWS,cloud,36,7,43
+JavaScript,lang,39,2,41
+Python,lang,35,5,40
+REST,api,36,1,37
+microservices,api,35,2,37
+Azure,cloud,32,5,37
+Docker,ops,33,3,36
+React,fw,30,5,35
+problem solving,soft,33,0,33
+SQL (any),db,32,0,32
+TypeScript,lang,28,3,31
+Kubernetes,ops,28,1,29
+CS degree,cred,27,1,28
+monitoring/observability,ops,26,2,28
+Redis,db,27,0,27
+Agile/Scrum,soft,26,1,27
+Git,ops,24,3,27
+MySQL,db,25,0,25
+English,soft,22,2,24
+GCP,cloud,18,5,23
+Node.js,fw,18,3,21
+test automation,test,19,1,20
+Next.js,fw,16,3,19
+Java,lang,17,1,18
+Kafka/queues,api,14,2,16
+MongoDB,db,15,0,15
+C#/.NET,lang,14,1,15
+distributed systems,api,14,1,15
+Arabic,soft,12,3,15
+system design,api,14,0,14
+integration testing,test,13,0,13
+OOP,cs,13,0,13
+Elasticsearch,db,12,0,12
+FastAPI,fw,11,1,12
+design patterns,cs,11,0,11
+Django,fw,9,2,11
+Spring,fw,10,0,10
+Angular,fw,9,1,10
+Ruby,lang,9,0,9
+SQL Server,db,9,0,9
+GitHub Actions,ops,8,1,9
+GraphQL,api,8,1,9
+NestJS,fw,8,0,8
+Terraform,ops,8,0,8
+unit testing,test,8,0,8
+Jest/PyTest/JUnit,test,8,0,8
+Vue,fw,7,0,7
+data structures,cs,7,0,7
+Linux,ops,6,0,6
+algorithms,cs,6,0,6
+gRPC,api,5,0,5
+PHP,lang,3,2,5
+Laravel,fw,3,1,4
+Go,lang,3,0,3
+C/C++,lang,2,0,2
