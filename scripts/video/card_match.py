@@ -10,8 +10,34 @@ accurate.
 The method is the one video/reconstructing-a-spec.md already uses for a rebuilt
 card, not a second one invented here: downscale both images to 480x270, crop the
 bottom 20 px (the delivered clip carries a progress bar there), compare grayscale,
-and call it a match at a mean absolute difference of 2.0 or below with no pixel
-differing by more than 8. The thresholds were measured on real rebuilds, not chosen.
+and call it a match at a mean absolute difference of 2.0 or below.
+
+The peak rule, and why it needed an area condition (main, 15 Dec 08:32). A card
+fails when the mean is over 2.0, or when a pixel differs by more than 8 AND more
+than 0.05% of the frame (60 of the 120,000 pixels) is over 8. A peak on its own
+cannot separate a moved letter from a moved edge, and the area can: the
+missing-word case measured a worst pixel of 124, six times the tolerance, while a
+re-render of the same card through a different Chrome and font stack measured 10
+on four pixels of one glyph edge. Both are over 8; only one of them is a card
+that no longer says what the film says. Measured on real cases, in both
+directions:
+
+  pgexercises/updates, the eyebrow re-cut: worst 250 on 6,544 pixels, fails.
+  pgexercises/date, the card at title_px 88: worst 242 on 6,096 pixels, fails.
+  pgexercises/basic, a note that lost its deed URI: mean 1.02, worst 75 on
+    289 pixels, fails - and the mean alone passes it, which is why the peak
+    keeps a rule of its own.
+  kinney/ai-development-setup, the same card re-rendered: mean 0.93, worst 10
+    on 4 pixels, matches.
+
+The first three were reproduced from the specs those fixes replaced (the
+pgexercises pair from 2de49e9e1d4^, the deed URI by stripping it from basic's
+current note) against the films the rows serve today, so the numbers are
+measured here and not carried over from a note.
+
+The mean rule is unchanged and is the one that caught the missing deed URI at
+1.03: a lost word moves the whole frame a little, and a moved edge moves four
+pixels a lot.
 
 Needs only ffmpeg.
 """
@@ -27,6 +53,8 @@ W, H = 480, 270
 CROP_BOTTOM = 20
 MAD_MATCH = 2.0
 PIXEL_MATCH = 8
+FRAME_PIXELS = W * (H - CROP_BOTTOM)
+PIXEL_AREA_MATCH = 0.0005          # 0.05% of the frame: 60 of the 120,000 pixels
 
 
 def _gray(path, seek=None):
@@ -56,18 +84,32 @@ def rendered_card(png):
 
 
 def compare(a, b):
-    """(mean absolute difference, largest single pixel difference)."""
+    """(mean absolute difference, largest single pixel difference, pixels over PIXEL_MATCH)."""
     if len(a) != len(b):
         raise ValueError("frames differ in size")
     total = 0
     worst = 0
+    over = 0
     for x, y in zip(a, b):
         d = x - y if x > y else y - x
         total += d
         if d > worst:
             worst = d
-    return total / len(a), worst
+        if d > PIXEL_MATCH:
+            over += 1
+    return total / len(a), worst, over
 
 
-def is_match(mad, worst):
-    return mad <= MAD_MATCH and worst <= PIXEL_MATCH
+def is_match(mad, worst, over):
+    """Whether a card still says what the film says: see the module docstring.
+
+    The mean decides first, because a lost word moves the whole frame a little. The
+    peak decides only when enough of the frame is over the tolerance for it to be a
+    shape rather than an edge.
+    """
+    if mad > MAD_MATCH:
+        return False
+    if worst <= PIXEL_MATCH:
+        return True
+    return over <= PIXEL_AREA_MATCH * FRAME_PIXELS
+

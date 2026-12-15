@@ -262,15 +262,16 @@ def main(argv=None):
             frame = cm.film_card(film)
             best = None
             for png in card["pngs"]:
-                mad, worst = cm.compare(frame, cm.rendered_card(png))
+                mad, worst, over = cm.compare(frame, cm.rendered_card(png))
                 if best is None or mad < best[0]:
-                    best = (mad, worst, png)
-            mad, worst, png = best
-            if not cm.is_match(mad, worst):
+                    best = (mad, worst, over, png)
+            mad, worst, over, png = best
+            if not cm.is_match(mad, worst, over):
                 problems.append(
                     f"{key}: the card the spec renders is not the card the film serves - mean absolute "
-                    f"difference {mad:.2f} and worst pixel {worst}, against a match at {cm.MAD_MATCH} or "
-                    f"below with no pixel over {cm.PIXEL_MATCH}. title_px is {spec_px}. The spec and the "
+                    f"difference {mad:.2f}, worst pixel {worst}, and {over} pixel(s) over {cm.PIXEL_MATCH} "
+                    f"against a match at {cm.MAD_MATCH} or below with at most "
+                    f"{int(cm.PIXEL_AREA_MATCH * cm.FRAME_PIXELS)} over the peak. title_px is {spec_px}. The spec and the "
                     f"film disagree; establish which is right. Size, position and layout: the film is what "
                     f"a reader saw, so correct the spec to it. The words on the card: the destination page's "
                     f"own heading is the authority, and if the film disagrees with the page it is a re-cut, "
