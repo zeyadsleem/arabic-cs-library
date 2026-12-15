@@ -41,10 +41,10 @@
       "difficulty": 2,
       "prompt": "ما قاعدة البيانات المستخدمة في اختبار الخادم؟",
       "options": [
-        "SQLite عبر knex",
+        "MongoDB في ذاكرة الاختبار المحلي نفسه",
         "SQLite في الذاكرة عبر better-sqlite3",
-        "PostgreSQL عبر Prisma",
-        "MongoDB"
+        "SQLite عبر knex في ذاكرة الخادم نفسه",
+        "PostgreSQL عبر Prisma في حاوية الاختبار"
       ],
       "answer": [
         "1"

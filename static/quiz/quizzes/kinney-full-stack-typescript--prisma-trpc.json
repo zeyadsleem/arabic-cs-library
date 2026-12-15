@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أيّ مكتبة يستخدم الدرس لتوليد موجهات tRPC من Prisma؟",
       "options": [
-        "`zod-to-openapi`",
+        "`orval` لتوليد عميل من OpenAPI",
         "`prisma-trpc-generator`",
-        "`orval`",
-        "`superjson`"
+        "`superjson` لتحويل أنواع البيانات",
+        "`zod-to-openapi` لتحويل المخططات"
       ],
       "answer": [
         "1"

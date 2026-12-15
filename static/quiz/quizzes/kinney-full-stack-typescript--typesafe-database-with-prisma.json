@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ماذا ينشئ أمر Prisma التمهيدي؟",
       "options": [
-        "قاعدة بيانات SQLite جاهزة",
-        "ملف `.env`",
-        "مجلد `migrations/`",
+        "مجلد `migrations/` بكل هجرات المشروع",
+        "ملف `.env` كاملًا بالقيم الافتراضية",
+        "قاعدة بيانات SQLite جاهزة للعمل فورًا",
         "مجلد `prisma/` فيه `schema.prisma`"
       ],
       "answer": [

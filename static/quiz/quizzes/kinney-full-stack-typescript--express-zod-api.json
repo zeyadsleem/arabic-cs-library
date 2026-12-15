@@ -42,9 +42,9 @@
       "prompt": "ما الحزم التي يُثبّتها أمر التثبيت في الصفحة؟",
       "options": [
         "express-zod-api وzod وexpress",
-        "express وzod وsuperjson",
-        "zod فقط",
-        "zod وprisma"
+        "express وzod وsuperjson في التثبيت",
+        "zod وprisma معًا في مشروع الخادم",
+        "zod فقط دون أي حزمة أخرى إطلاقًا"
       ],
       "answer": [
         "0"

@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "بأيّ صيغة يصف OpenAPI النقاط والأجسام؟",
       "options": [
-        "XML",
+        "CSV مع ترويسة أعمدة",
         "YAML أو JSON",
-        "SQL",
-        "CSV"
+        "SQL عبر جداول العلاقات",
+        "XML مع مخطط XSD"
       ],
       "answer": [
         "1"

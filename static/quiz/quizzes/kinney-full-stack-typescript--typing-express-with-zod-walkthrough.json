@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "لماذا ينفجر الأمر تقنيًا مع SQLite؟",
       "options": [
-        "لأن SQLite لا يدعم JSON في أعمدتها أصلًا",
-        "لأن Zod لا يعمل معها",
+        "لأن Zod لا يعمل معها إطلاقًا في هذا الإصدار من SQLite",
+        "لأن Express يرفض طلبات PUT إطلاقًا في هذا المسار منه",
         "لأن SQLite تخزّن القيمة المنطقية إما كـ `1` أو `0`",
-        "لأن Express يرفض PUT"
+        "لأن SQLite لا تدعم JSON في أعمدتها أصلًا في أي إصدار"
       ],
       "answer": [
         "2"
@@ -42,9 +42,9 @@
       "prompt": "كيف يُشتق NewTaskSchema من TaskSchema؟",
       "options": [
         "TaskSchema.omit({ id: true, completed: true })",
-        "TaskSchema.omit({ title: true })",
-        "TaskSchema.pick({ title: true })",
-        "TaskSchema.partial().omit({ id: true })"
+        "TaskSchema.omit({ title: true, id: true, completed: true })",
+        "TaskSchema.partial().omit({ id: true, title: true })",
+        "TaskSchema.pick({ title: true, completed: true })"
       ],
       "answer": [
         "0"
