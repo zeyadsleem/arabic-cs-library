@@ -1,5 +1,5 @@
 ---
-title: "Tailwind (Tailwind CSS: التنسيق بأدوات مساعدة)"
+title: "Tailwind (إطار عمل للأنماط بأدوات مساعدة)"
 lang: ar
 source: "https://stevekinney.com/courses/tailwind"
 ---

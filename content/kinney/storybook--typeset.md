@@ -1,5 +1,5 @@
 ---
-title: "Type Set (عرض الخطوط باستخدام Typeset)"
+title: "Type Set (إضافة ضبط الخطوط)"
 lang: ar
 source: "https://stevekinney.com/courses/storybook/typeset"
 ---
