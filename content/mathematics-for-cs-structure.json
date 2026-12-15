@@ -11,7 +11,7 @@
         },
         {
           "slug": "sec-propositions",
-          "title": "القضايا",
+          "title": "المقولات",
           "order": 1
         },
         {
@@ -103,7 +103,7 @@
         },
         {
           "slug": "sec-propositional-logic-in-programs",
-          "title": "منطق القضايا في برامج الحاسوب",
+          "title": "منطق المقولات في برامج الحاسوب",
           "order": 2
         },
         {
@@ -113,7 +113,7 @@
         },
         {
           "slug": "sec-algebra-of-propositions",
-          "title": "جبر القضايا",
+          "title": "جبر المقولات",
           "order": 4
         },
         {
