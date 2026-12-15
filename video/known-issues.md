@@ -1253,31 +1253,44 @@ mathematics-for-cs (46, 36 and 1), select-star-sql (4, 1 and 1), ostep (57 and 1
 mit-6100l (23 and 1) print the same credit in two or three forms, which is a card-level
 inconsistency and a re-cut list rather than a data edit. (15 Dec)
 
-## The attribution gap is the deed URI, and it is narrower than the counts said (15 Dec)
+## The attribution gap is the deed URI, and it is wider than the six-book count (15 Dec)
 
 Measured by string checks over the printed note - what qc.card_note produces, which is
-what a card prints - across the six books whose cards do not agree on one form:
+what a card prints - across every book in the library whose source states a Creative
+Commons licence, plus hono and ostep for comparison:
 
-  book                    cards   names the credit   names the licence   carries a URI
-  hono (MIT)                 42         42                 42             17
-  mooc (CC BY-NC-SA 4.0)     19         19                 19              2
-  mathematics-for-cs         83         83                 83             37
-  mit-6100l (CC BY-NC-SA)    24         24                 24              0
-  select-star-sql            6          6                  6               1
-  ostep (reserved)           58         58            n/a by design      58 none, correct
+  book                          cards   names the credit   names the licence   carries a URI
+  hono (MIT)                       42         42                 42             17
+  mooc (CC BY-NC-SA 4.0)           20         20                 20              2
+  mathematics-for-cs (SA 3.0)      83         83                 83             37
+  mit-6100l (CC BY-NC-SA 4.0)      24         24                 24              0
+  select-star-sql (SA 4.0)          6          6                  6              1
+  devops-roadmap (SA 4.0)          28         28                 28              0
+  missing-semester (NC-SA 4.0)     12         12                 12              0
+  go-faq (BY 4.0)                   1          1                  1              0
+  ostep (reserved)                 58         58            n/a by design      58 none, correct
 
 No card in those books is missing the credit and no card is missing its licence. The
 only element unevenly present is the URI. So the library's attribution is in better
-shape than check-licence-cards' 358 and check_licence_per_video's 323 suggested: those
-two read the spec's note rather than the card, and neither distinguishes a missing
-element from a differently arranged one.
+shape than check-licence-cards' 358 at 7b2ef779 (257 at b21ccad6) and
+check_licence_per_video's 323 suggested: those two read the spec's note rather than the
+card, and neither distinguishes a missing element from a differently arranged one.
 
-The URI is required by the licence and not by house style, for the four CC books:
+The count is 134 Creative Commons cards across seven books, not 92 across four. The
+first pass took only the books whose cards disagree with each other, which finds a
+card-level inconsistency and misses a gap every card in a book shares: devops-roadmap's
+28, missing-semester's 12 and go-faq's 1 are uniform, so no card disagreed with another
+and the book never came up. mooc also moves from 17 of 19 to 18 of 20, because
+video/specs/mooc/part-4/1-vscode.json sits in a subdirectory that the first count did
+not reach. The per-card list, one row each with the note the card prints and the URI its
+licence requires, is video/cc-deed-uri-gap.tsv, written at b21ccad6.
+
+The URI is required by the licence and not by house style, for the seven CC books:
 CC BY-SA 4.0 Section 3(a)(1)(C) requires the sharer to "include the text of, or the URI
 or hyperlink to, this Public License". MIT is not that: it requires the copyright and
 permission notice, so hono's 25 cards without a link are correct and are on no list.
 
-The 92 CC cards without a URI are on the queue and are held, not re-cut. The same
+The 134 CC cards without a URI are on the queue and are held, not re-cut. The same
 licence's Section 3(b)(2) requires the adapter's licence to be stated with its own URI,
 and these cards are Arabic translations - Adapted Material - so a re-cut for the source
 URI now would be repeated the moment the share-alike statement is decided. (main, 15
@@ -1368,3 +1381,46 @@ no rebuild of this film should be taken as equivalent to what serves until the
 line's alignment is decided for both templates at once (see the entry above).
 
 Reported by the reconstruction worker, 15 Dec.
+
+## A PUT to archive.org can return 200 and store nothing (15 Dec)
+
+Twice tonight an upload reported success and left no object. `better-auth--getting-started--index-v6.mp4`
+did it first, and a second PUT landed. `postgres-internals-pgsql01--index-v3.mp4` did it at 08:15:45
+and again at 08:24:51 on 15 Dec: both PUTs returned http=200 from s3.us.archive.org, and the object
+was still absent minutes later - the item's own `_files.xml` listed 1804 files with no
+postgres-internals entry, and the node returned 404 for it while a known file on the same node
+returned 200.
+
+That on its own looks like item lag, which is ordinary. What ruled lag out was three 27-byte text
+probes put at 08:26:55, 08:27:46 and 08:28:58, two into `arabic-cs-library-videos-2` and one into
+`arabic-cs-library-videos`. All three returned http=200 with an ETag, and none of them was on its
+node minutes later either. For that window every PUT was accepted and dropped, on both items, for a
+27-byte file as readily as a 6 MB one. A 200 from the S3 endpoint is therefore not evidence that a
+file exists; the only check is a GET of the object itself, at the size that was delivered.
+
+The three probes may still land late. They are `probe-write-test-062655.txt`,
+`probe-write-test-1-062746.txt` and `probe-write-test-0830.txt`, and they are to be deleted from
+both items once the write path clears.
+
+Checked during the same window: all 447 rows in `src/lib/video-map.json` point at an object their
+item lists, and every row's `bytes` matches the listing (listings read at 08:26, 227 rows on
+`arabic-cs-library-videos` and 220 on `arabic-cs-library-videos-2`). The outage has not orphaned a
+row, so nothing in the library is broken for a reader today.
+
+## A scan scoped by the anomaly cannot see the uniform case (15 Dec)
+
+The deed-URI count moved from 92 to 134 because of the shape of the scan, not because the
+library changed. The first pass took the books whose cards disagree with each other -
+which is the right way to find a card-level inconsistency and the wrong way to find a gap
+that every card in a book shares. devops-roadmap's 28, missing-semester's 12 and
+go-faq's 1 are uniform, so no card disagreed with any other and none of the three ever
+appeared in the result.
+
+The same pass also counted mooc's cards by walking its directory, and mooc keeps one spec
+in a subdirectory, video/specs/mooc/part-4/1-vscode.json, so its card total was short by
+one.
+
+Both mistakes have the same cure: enumerate the whole population first - every closing
+card in every spec, recursively - and apply the test to all of it, rather than starting
+from the cases that already look wrong. video/cc-deed-uri-gap.tsv is the enumeration that
+was missing, and scripts/check-licence-cards.py now walks the whole tree the same way.

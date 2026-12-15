@@ -102,6 +102,12 @@ def main(argv=None):
     ap.add_argument("--out", required=True)
     ap.add_argument("--work", default=None)
     ap.add_argument("--crf", type=int, default=18)
+    ap.add_argument("--closing-start", type=float, default=None, metavar="SECONDS",
+                    help="force where the closing card starts, for a film whose closing "
+                         "narration does not begin at the pause this tool derives. It is a "
+                         "parameter and not a habit: without it the start is read from the "
+                         "served audio exactly as before, and with it the value must land on "
+                         "a keyframe so the body before it stays a copy.")
     args = ap.parse_args(argv)
 
     spec = json.load(open(args.spec, encoding="utf-8"))
@@ -115,7 +121,20 @@ def main(argv=None):
     os.makedirs(png_dir, exist_ok=True)
 
     dur = round(duration_of(args.video), 3)
-    start = closing_start(args.video)
+    if args.closing_start is None:
+        start = closing_start(args.video)
+        print("closing start read from the served audio")
+    else:
+        start = round(float(args.closing_start), 3)
+        if not 0.0 < start < dur - 0.5:
+            raise SystemExit(f"--closing-start {start:.3f}s is not inside {args.video} "
+                             f"({dur:.3f}s); refusing")
+        key_at_start = last_keyframe_before(args.video, start)
+        if abs(key_at_start - start) > 0.001:
+            raise SystemExit(f"--closing-start {start:.3f}s is not a keyframe (the nearest at or "
+                             f"before it is {key_at_start:.3f}s); a forced cut has to land on one, "
+                             f"or the body before it is re-encoded instead of copied")
+        print(f"closing start forced to {start:.3f}s, which is a keyframe")
     length = round(dur - start, 3)
     print(f"served {dur:.3f}s, closing scene starts {start:.3f}s, new card runs {length:.3f}s")
 
@@ -157,8 +176,19 @@ def main(argv=None):
     print(f"last keyframe before the closing scene: {key:.3f}s; "
           f"{start - key:.3f}s re-encoded between it and the card")
     head = os.path.join(work, "head.mp4")
-    run(["ffmpeg", "-y", "-v", "error", "-i", os.path.abspath(args.video), "-t", f"{key:.3f}",
-         "-an", "-c:v", "copy", head])
+    # The head is cut by frame count, not by -t. A copy cut at a timestamp keeps the
+    # frames that straddle it, and this film's keyframe sits between two of them: -t
+    # left three extra frames in the head, and three frames is 0.100 s of drift in a
+    # film whose whole point is that its length did not change.
+    num, den = (float(x) for x in fps.split("/"))
+    head_frames = max(1, int(round(key * num / den)))
+    run(["ffmpeg", "-y", "-v", "error", "-i", os.path.abspath(args.video),
+         "-frames:v", str(head_frames), "-an", "-c:v", "copy", head])
+    head_dur = round(duration_of(head), 3)
+    if abs(head_dur - key) > 0.04:
+        raise SystemExit(f"the copied head runs {head_dur:.3f}s where the keyframe is at "
+                         f"{key:.3f}s; the frame count and the keyframe disagree, so this "
+                         f"film would drift by {head_dur - key:+.3f}s")
     gap = os.path.join(work, "gap.mp4")
     if start - key > 0.001:
         run(["ffmpeg", "-y", "-v", "error", "-ss", f"{key:.3f}", "-to", f"{start:.3f}",
