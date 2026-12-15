@@ -41,9 +41,9 @@
       "difficulty": 2,
       "prompt": "ماذا تسمّى الكيانات التي يتحدّث عنها المثال؟",
       "options": [
-        "Snapshots وFixtures",
-        "Stubs وSpies",
-        "Persons وCharacters",
+        "Stubs وSpies وMocks في الاختبار",
+        "Snapshots وFixtures في المثال",
+        "Persons وCharacters في المثال",
         "Workflows ولها Event History"
       ],
       "answer": [

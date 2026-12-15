@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أي أطر تدمج مشغّل اختبارات مع مكتبة تحقّق؟",
       "options": [
-        "Mocha وChai",
-        "Playwright فقط",
+        "Mocha وChai وJasmine معًا",
+        "Playwright فقط لا غير",
         "Jasmine وJest وVitest",
-        "Cypress فقط"
+        "Cypress فقط لا غير في المشروع"
       ],
       "answer": [
         "2"
