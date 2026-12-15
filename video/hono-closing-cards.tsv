@@ -5,8 +5,8 @@ page	byline_as_printed	url_as_printed	verdict	note
 /book/hono/concepts/middleware/	الصفحة التالية · تجربة المطور	/book/hono/concepts/developer-experience/	pass	
 /book/hono/concepts/web-standard/	الصفحة التالية · الوسيط	/book/hono/concepts/middleware/	pass	
 /book/hono/getting-started/ali-function-compute/	الصفحة التالية · Tencent CloudBase	/book/hono/getting-started/cloudbase/	pass	
-/book/hono/getting-started/cloudbase/	الصفحة التالية · Netlify	/book/hono/getting-started/netlify/	fail	order puts webassembly-wasi next
-/book/hono/getting-started/index/	الفيديو الثاني · الفلسفة	/book/hono/concepts/index/	fail	order puts basic next; byline is an ordinal
+/book/hono/getting-started/cloudbase/	الصفحة التالية · Netlify	/book/hono/getting-started/netlify/	mismatch	order puts webassembly-wasi next
+/book/hono/getting-started/index/	الفيديو الثاني · الفلسفة	/book/hono/concepts/index/	mismatch	order puts basic next; byline is an ordinal
 /book/hono/getting-started/netlify/	الصفحة التالية · AWS Lambda	/book/hono/getting-started/aws-lambda/	pass	
 /book/hono/getting-started/vercel/	الصفحة التالية · Next.js	/book/hono/getting-started/nextjs/	pass	
 /book/hono/guides/examples/	الصفحة التالية · الوسيط	/book/hono/guides/middleware/	pass	
