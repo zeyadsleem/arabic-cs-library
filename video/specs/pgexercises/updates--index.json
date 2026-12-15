@@ -215,10 +215,10 @@
    "eyebrow_en": "Next",
    "title_en": "Recursive queries",
    "title": "الاستعلامات التعاودية",
-   "title_px": 88,
+   "title_px": 96,
    "byline": "الفصل الخامس · الاستعلامات التعاودية",
    "url": "/book/pgexercises/recursive/index/",
-   "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية",
+   "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
    "reveal_at": "auto",
    "duration": 12.536,
    "narration": "في الفصل التالي نعود إلى القراءة، لكن باستعلام يشير إلى نفسه: الاستعلامات التعاودية. تابع معنا."

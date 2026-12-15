@@ -237,7 +237,7 @@
    "title_px": 96,
    "byline": "الفصل الثالث · التجميع",
    "url": "/book/pgexercises/aggregates/index/",
-   "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية",
+   "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
    "reveal_at": "auto",
    "duration": 12.463,
    "narration": "في الفصل التالي ننتقل من الربط إلى التجميع: كيف نعدّ الصفوف ونحسب المجاميع والدوال التجميعية على مجموعات من الصفوف. تابع معنا."

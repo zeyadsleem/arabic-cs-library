@@ -1120,6 +1120,35 @@ for `/book/<book>/<chapter>/<slug>/` the object's filename must contain `<chapte
 adding to the gate as a name check, since the existing one cannot see this class at all. (main,
 15 Dec 03:10)
 
+## A closing card that leaves its book takes كتاب آخر, and names the destination by its heading (15 Dec)
+
+A closing card whose url leaves its book cannot use الفصل or الصفحة: the destination is a different
+book, not a position in this one. The relation word is كتاب آخر - the phrase the library's own pages
+use when they point at another book - and the subject is the destination page's own heading, because
+a page with no video has no video label to take: the label rule above needs a video, and
+/book/sql-mystery/index/index/ carries none.
+
+Worked case: pgexercises `date--index` points at that page and its served card printed an empty
+byline slot, which is what an unset field looks like on a live card. Its re-cut prints
+كتاب آخر · لغز جريمة SQL, read off the destination's own h1, "New to SQL? (لغز جريمة SQL)". The
+eyebrow already reads التالي · Next, so الكتاب التالي would say the series claim twice and claim an
+order the library does not make. A url to a site outside the library is a different case and takes
+no relation word at all. (main, 15 Dec 06:54)
+
+## pgexercises closing cards render at title_px 96, and a spec that says otherwise is the fault (15 Dec)
+
+Five closing cards were serving in pgexercises before tonight's cuts, all rendered at 96; three of
+their specs said 88, 88 and 80. The measurement is the headline glyph band on the delivered closing
+frame against the same band on a re-render from the spec: joins 101 against 101, aggregates 95
+against 95, updates 94 against 86, recursive 101 against 84, date 94 against 86. At 96 every one
+reproduces. The band differs by string, so the band is not the constant and 96 is.
+
+Two of five being right is why this survived: joins and aggregates reproduced their films exactly, so
+the book looked honest while the other three could only ever produce a smaller card than the one they
+replace. A re-cut therefore starts by measuring the served card's closing frame and rendering at the
+spec before cutting, and if the two disagree the spec is wrong and the cut waits until it says what
+the film says. (main, 15 Dec 06:56)
+
 ## The licence gate reads the film, not the spec (15 Dec)
 
 `check-licences-table` compares the served card's closing line against the tree, and a

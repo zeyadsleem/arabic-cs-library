@@ -213,10 +213,10 @@
    "eyebrow_en": "Next",
    "title_en": "New to SQL?",
    "title": "لغز جريمة SQL",
-   "title_px": 88,
-   "byline": "",
+   "title_px": 96,
+   "byline": "كتاب آخر · لغز جريمة SQL",
    "url": "/book/sql-mystery/index/index/",
-   "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية",
+   "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
    "reveal_at": "auto",
    "duration": 17.175,
    "narration": "بهذا ينتهي كتاب تمارين PostgreSQL. وإن أردت أن تختبر ما تعلمته، فلغز جريمة SQL قضية تحلها باستعلاماتك. تابع معنا."

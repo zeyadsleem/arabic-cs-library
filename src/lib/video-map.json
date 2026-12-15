@@ -2620,12 +2620,12 @@
     },
     "/book/pgexercises/date/index/": {
       "label": "الفيديو السادس · العمل مع الطوابع الزمنية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--date--index-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--date--index-v4.mp4",
       "poster": "/media/pgexercises/date--index-poster.jpg",
       "captions": "/media/pgexercises/date--index.ar.vtt",
       "duration": "2:43",
-      "bytes": 4447401,
-      "sha256": "06d44fb56ab22189c3b916f86f3098d0bd2780f65ae11e228aa883f760ae56fe",
+      "bytes": 4474426,
+      "sha256": "5c5ceed9f732f028d44b7f689f0c04b621a7c5f33d46bb7e9630e90e3512b1e3",
       "added": "2026-12-12"
     },
     "/book/pgexercises/joins/index/": {
@@ -2640,12 +2640,12 @@
     },
     "/book/pgexercises/recursive/index/": {
       "label": "الفيديو الخامس · الاستعلامات التعاودية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--recursive--index-v4.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--recursive--index-v5.mp4",
       "poster": "/media/pgexercises/recursive--index-poster.jpg",
       "captions": "/media/pgexercises/recursive--index.ar.vtt",
       "duration": "2:33",
-      "bytes": 4426309,
-      "sha256": "96eb9d4c09064bd914ebae8b2830656c718ade6f61abe433ecbd5b324d08b9ed",
+      "bytes": 4443671,
+      "sha256": "7dafe6fb076005e36b374148e27cc37196a8a1b55566abc71fea408a7e023b9d",
       "added": "2026-12-12"
     },
     "/book/pgexercises/updates/index/": {
