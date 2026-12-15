@@ -244,6 +244,29 @@ const wrapExercises = (html) => {
   return `${html.slice(0, index)}<div class="exercises">${html.slice(index)}</div>`;
 };
 
+// An exercise that prints its answer under the question answers for the reader,
+// so the question never gets tried. The answer keeps its bytes and its words
+// and moves behind a control the reader opens when they want it.
+const collapseAnswers = (html) =>
+  html.replace(
+    /<div class="note">\s*<p class="note__title">(?:Answer \(الإجابة\)|الإجابة)<\/p>([\s\S]*?)<\/div>/g,
+    (match, body) =>
+      '<details class="answer"><summary class="answer__summary">ورّيني الحل</summary>' +
+      `<div class="answer__body">${body}</div></details>`
+  );
+
+// A judged exercise is solved on the judge, not on the page. The bare link
+// becomes a button that opens the problem in its own tab, with the one line
+// the reader needs about where the finished code goes.
+const markJudgedExercises = (html) =>
+  html.replace(
+    /<p><a href="(https:\/\/leetcode\.com\/problems\/[^"]+)"[^>]*>LeetCode<\/a><\/p>/g,
+    (match, url) =>
+      '<div class="exercise-task">' +
+      `<a class="exercise-task__link" href="${url}" target="_blank" rel="noopener noreferrer">حلّها على LeetCode</a>` +
+      '<p class="exercise-task__note">لما تخلص، ابعت الكود في الشات للمراجعة.</p></div>'
+  );
+
 const extractHeadings = (html) => {
   // A heading whose id is a "suffix" duplicate (e.g. `الأسئلة-1` while another
   // heading already owns the base id `الأسئلة`) is a renderer-deduped artifact
@@ -416,6 +439,8 @@ const run = () => {
         html = isolateBilingualHeadings(html);
         html = keepLatinParentheticals(html);
         html = wrapExercises(html);
+        html = collapseAnswers(html);
+        html = markJudgedExercises(html);
         html = dedupeIds(html);
         html = withBasePath(html);
 
