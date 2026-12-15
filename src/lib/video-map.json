@@ -1673,13 +1673,13 @@
     },
     "/book/mit-6100l/lecture-01/index/": {
       "label": "الفيديو الأول · مقدمة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-01--index-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mit-6100l--lecture-01--index-v4.mp4",
       "poster": "/media/mit-6100l/lecture-01--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-01--index.ar.vtt",
       "duration": "6:27",
       "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
-      "bytes": 9296930,
-      "sha256": "a5fe4752df8d7c2afc9782640ce5ef5dd95ec5bc03bbc0b37343d484b1305d3e",
+      "bytes": 9264381,
+      "sha256": "3acf7ddf67b759263fc88376587a13f256b9fff92aa9fe20eb37184bf29ad844",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-02/index/": {
