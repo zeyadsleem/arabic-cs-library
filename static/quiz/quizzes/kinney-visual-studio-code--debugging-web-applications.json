@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما الملف الذي يُضاف إليه إعداد التنقيح؟",
       "options": [
-        "`tasks.json`",
         "`.vscode/launch.json`",
-        "`settings.json`",
-        "`package.json`"
+        "`settings.json` في مجلد .vscode",
+        "`package.json` في جذر المشروع",
+        "`tasks.json` في مجلد .vscode"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«**أضف إعداد تشغيل للتنقيح إلى `.vscode/launch.json`:** إن لم يكن مجلد `.vscode` موجودًا فأنشئه، ثم أنشئ ملف `launch.json`»"
     },

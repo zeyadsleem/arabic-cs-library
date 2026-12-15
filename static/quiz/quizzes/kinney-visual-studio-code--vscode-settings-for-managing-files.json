@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل النمط \"**/*.conf\": \"ini\"؟",
       "options": [
-        "يحذف ملفات .conf",
-        "ينشئ ملفات .conf",
-        "يمنع تعديل ملفات .conf",
-        "يعامل كل ملفات .conf كملفات INI"
+        "يحذف ملفات .conf من المشروع",
+        "يمنع تعديل ملفات .conf كلها",
+        "يعامل كل ملفات .conf كملفات INI",
+        "ينشئ ملفات .conf جديدة في المشروع"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«\"**/*.conf\": \"ini\" // Treat all .conf files as INI files»"
     }

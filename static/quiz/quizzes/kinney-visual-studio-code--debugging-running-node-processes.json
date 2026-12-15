@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف تشغّل Node لتمكين المفتّش؟",
       "options": [
+        "باستخدام `npm start` للتشغيل",
         "باستخدام `node --inspect-brk`",
-        "باستخدام `node -v`",
-        "باستخدام `npm start`",
-        "باستخدام `node --watch`"
+        "باستخدام `node --watch` للمراقبة",
+        "باستخدام `node -v` لطباعة الإصدار"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«شغّل برنامج Node مع تمكين المفتّش (مثل `node --inspect-brk»"
     },
