@@ -957,21 +957,21 @@ def gate_closing_byline(spec, page_titles):
     merely allowed. main ruled it on 15 Dec on pgexercises' timestamps card, the
     first card in the tree whose destination is in another book.
 
-    What this gate does with a finding, and what it is waiting for: it reports a
-    lead, and the build stays green. A card whose byline names the wrong page
-    therefore ships with a line in a report, and that is the honest description of
-    the gate today - do not read the paragraph above as "a wrong byline cannot
-    ship". It cannot become a failure yet, because the same widening reports 98
-    bylines at this tip that do not name the page they hand forward to (measured
-    15 Dec at c7a2c1ec with `check_spec --no-heads --bylines video/specs/*/*.json`;
-    it read 42 when the gate was widened and the number has grown as specs were
-    added). Failing the build on 98 would fail tomorrow morning and teach everyone
-    to bypass the gate, which is how a gate dies.
+    What this gate does with a finding: it depends on the diff. main ruled on
+    15 Dec that a byline finding fails for the specs a bundle touches and reports
+    for the rest of the tree. check_spec owns that decision (strict_bylines); this
+    function only returns the findings, and the caller decides whether they stop
+    the build.
 
-    The flip point is exact: when the count reaches zero, this lead becomes a
-    failure in the same commit that clears the last one. That commit is the end of
-    the closing-card work, because the gate then refuses the next bad byline
-    instead of reporting it.
+    So a card whose byline names the wrong page cannot ship if the bundle touches
+    its spec, and ships with a line in a report if it does not. That is deliberate.
+    Failing the build on the whole tree would fail on 98 bylines at c7a2c1ec
+    (measured with `check_spec --no-heads --bylines video/specs/*/*.json`) and
+    teach everyone to bypass the gate, and re-cutting 98 films to clear them would
+    cost weeks and most of the deploy headroom. The diff decides instead: the gate
+    bites where someone is already working and can fix it in the same commit, and
+    the standing count shrinks by attrition whenever one of those cards is re-cut
+    for any reason.
     """
     problems = []
     for scene in spec.get("scenes") or []:
