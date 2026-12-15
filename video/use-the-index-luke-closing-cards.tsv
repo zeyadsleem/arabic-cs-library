@@ -1,0 +1,28 @@
+page	byline_as_printed	url_as_printed	verdict	note
+/book/use-the-index-luke/sql-anatomy-slow-indexes/	الفيديو السادس · بند الشرط	/book/use-the-index-luke/sql-where-clause/	pass	ordinal byline
+/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/	التشريح · شجرة البحث	/book/use-the-index-luke/sql-anatomy-the-tree/	pass	
+/book/use-the-index-luke/sql-anatomy-the-tree/	التشريح · الفهارس البطيئة	/book/use-the-index-luke/sql-anatomy-slow-indexes/	pass	
+/book/use-the-index-luke/sql-join-hash-join-partial-objects/	الصفحة التالية · دمج الترتيب	/book/use-the-index-luke/sql-join-sort-merge-join/	pass	
+/book/use-the-index-luke/sql-join-sort-merge-join/	الفصل التالي · تجميع البيانات	/book/use-the-index-luke/sql-clustering/	pass	
+/book/use-the-index-luke/sql-preface/	الفيديو الثاني · تشريح فهرس SQL	/book/use-the-index-luke/sql-anatomy/	pass	ordinal byline
+/book/use-the-index-luke/sql-testing-scalability/	الصفحة التالية · أثار حجم البيانات في الأداء	/book/use-the-index-luke/sql-testing-scalability-data-volume/	pass	
+/book/use-the-index-luke/sql-where-clause-bind-parameters/	الصفحة التالية · البحث عن النطاقات	/book/use-the-index-luke/sql-where-clause-searching-for-ranges/	pass	
+/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/	الصفحة التالية · الدوال المعرّفة من المستخدم	/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/	pass	
+/book/use-the-index-luke/sql-where-clause-functions-over-indexing/	الصفحة التالية · الاستعلامات ذات المعاملات	/book/use-the-index-luke/sql-where-clause-bind-parameters/	pass	
+/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/	الصفحة التالية · الإفراط في الفهرسة	/book/use-the-index-luke/sql-where-clause-functions-over-indexing/	pass	
+/book/use-the-index-luke/sql-where-clause-functions/	الفيديو الثاني عشر · البحث غير الحساس لحالة الأحرف	/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/	pass	ordinal byline
+/book/use-the-index-luke/sql-where-clause-null-index/	الصفحة التالية · قيود NOT NULL	/book/use-the-index-luke/sql-where-clause-null-not-null-constraint/	pass	
+/book/use-the-index-luke/sql-where-clause-null-partial-index/	الصفحة التالية · الشروط المُعمَّمة	/book/use-the-index-luke/sql-where-clause-obfuscation/	pass	
+/book/use-the-index-luke/sql-where-clause-null/	الصفحة التالية · فهرسة NULL	/book/use-the-index-luke/sql-where-clause-null-index/	pass	
+/book/use-the-index-luke/sql-where-clause-obfuscation-math/	الفصل التالي · الأداء وقابلية التوسع	/book/use-the-index-luke/sql-testing-scalability/	pass	
+/book/use-the-index-luke/sql-where-clause-obfuscation/	الصفحة التالية · أنواع التاريخ	/book/use-the-index-luke/sql-where-clause-obfuscation-dates/	pass	
+/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/	القسم التالي · NULL في أوراكل	/book/use-the-index-luke/sql-where-clause-null/	pass	
+/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/	الصفحة التالية · مرشّحات LIKE	/book/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning/	pass	
+/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/	الصفحة التالية · الفهارس الجزئية	/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/	pass	
+/book/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning/	الصفحة التالية · دمج الفهارس	/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/	pass	
+/book/use-the-index-luke/sql-where-clause-searching-for-ranges/	الصفحة التالية · أكبر وأصغر	/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/	pass	
+/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/	بند الشرط · الفهارس البطيئة، الجزء الثاني	/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/	pass	byline printed small, below the url
+/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/	الفيديو التاسع · المفاتيح المتسلسلة	/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/	pass	ordinal byline
+/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/	بند الشرط · الدوال	/book/use-the-index-luke/sql-where-clause-functions/	pass	byline printed small, below the url
+/book/use-the-index-luke/sql-where-clause-the-equals-operator/	الصفحة التالية · المفاتيح الأساسية	/book/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys/	pass	
+/book/use-the-index-luke/sql-where-clause/	القسم الأول · معامل التساوي	/book/use-the-index-luke/sql-where-clause-the-equals-operator/	pass	
