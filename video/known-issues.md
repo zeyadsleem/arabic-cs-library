@@ -1035,3 +1035,25 @@ closing card follows the label and needed no separate change.
 
 When this check runs again, start from the rows whose label shares almost no
 vocabulary with the h1, not from the full mismatch count.
+
+## A cardless clip that needs a card built, not a spec corrected (15 Dec)
+
+`/book/hono/getting-started/basic/` has a row, a spec and no closing card, and it
+is the only row left in the per-video licence gate's "spec carries no closing
+card at all" class once the twenty mathematics specs were merged. It is not a
+hole of that kind. Read the last frame of the served clip,
+`hono--getting-started--basic.mp4`, 4:32, 9360311 bytes,
+d7d742c43ce17909e40b439e4a66e0f47925d35b117de12ee5f61fb26a144f51: it ends on a
+takeaway card, "What stays with you / خلاصة الدرس / قالب واحد، ملف واحد", with
+"التالي: صفحة المنصة التي تختارها" beneath it. There is no closing card and no
+attribution surface anywhere on the clip, so the spec has no closing scene
+because the clip has none. The spec is right and the delivered file is short a
+card.
+
+That makes it the pgexercises `basic` shape: a clip that ends on its takeaway,
+served uncredited. It needs a closing card written and the clip re-cut, and
+until that happens the row is genuinely uncredited on a book whose licence line
+is MIT. It is deliberately not a row in `video/closing-card-rebuilds.tsv`,
+because that table is keyed by spec path and scene id and there is no scene to
+key on - a row there would have to name a scene the spec does not contain. It is
+one page, so it is recorded here rather than in a new table with one row in it.
