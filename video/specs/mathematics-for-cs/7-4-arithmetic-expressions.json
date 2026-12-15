@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 6.436
  },
  "scenes": [
   {
@@ -93,6 +93,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "7-4-arithmetic-expressions-c01",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التقييم والتعويض في التعبيرات الحسابية",
+   "title_en": "Evaluation and Substitution with Aexp’s",
+   "title_px": 88,
+   "byline": "القسم 7.4.1",
+   "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-evaluation-and-substitution/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى التقييم والتعويض في التعبيرات الحسابية."
   }
  ],
  "provenance": {

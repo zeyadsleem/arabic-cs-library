@@ -15,14 +15,14 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 4.04
  },
  "scenes": [
   {
    "kicker": "القسم 8.1.2 · الفصل 8",
-   "title": "قابلة للعدّ",
+   "title": "المجموعات القابلة للعدّ",
    "title_en": "Countable Sets",
-   "title_px": 96,
+   "title_px": 72,
    "item_px": 36,
    "item_pad": 20,
    "duration": 22,
@@ -92,6 +92,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "8-1-2-countable-sets-c01",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مجموعات القوى أكبر تمامًا",
+   "title_en": "Power sets are strictly bigger",
+   "title_px": 100,
+   "byline": "القسم 8.1.3",
+   "url": "/book/mathematics-for-cs/ch08-infinite-sets/sec-power-sets-strictly-bigger/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى مجموعات القوى، وهي أكبر تمامًا."
   }
  ],
  "provenance": {

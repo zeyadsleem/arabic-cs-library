@@ -15,13 +15,13 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 4.774
  },
  "scenes": [
   {
    "kicker": "القسم 9.10.1 · الفصل 9",
-   "title": "حساب الدالة",
-   "title_en": "Computing phi",
+   "title": "حساب دالة أويلر",
+   "title_en": "Computing Euler’s Function",
    "title_px": 96,
    "item_px": 36,
    "item_pad": 20,
@@ -92,6 +92,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "9-10-1-computing-eulers-c01",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التشفير بالمفتاح العام RSA",
+   "title_en": "RSA Public Key Encryption",
+   "title_px": 100,
+   "byline": "القسم 9.11",
+   "url": "/book/mathematics-for-cs/ch09-number-theory/sec-rsa-public-key-encryption/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى التشفير بالمفتاح العام RSA."
   }
  ],
  "provenance": {

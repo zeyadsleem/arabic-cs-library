@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 2.821
  },
  "scenes": [
   {
@@ -92,6 +92,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "7-1-1-structural-induction-c01",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سلاسل الأقواس المتوافقة",
+   "title_en": "Strings of Matched Brackets",
+   "title_px": 100,
+   "byline": "القسم 7.2",
+   "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-strings-of-matched-brackets/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى سلاسل الأقواس المتوافقة."
   }
  ],
  "provenance": {

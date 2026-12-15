@@ -15,7 +15,7 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 1.899
  },
  "scenes": [
   {
@@ -92,6 +92,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "mcs-6-1-states-and-transitions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مبدأ الثبات",
+   "title_en": "The Invariant Principle",
+   "title_px": 100,
+   "byline": "القسم 6.2",
+   "url": "/book/mathematics-for-cs/ch06-state-machines/sec-the-invariant-principle/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى مبدأ الثبات، وهو الأداة التي نثبت بها خصائص آلات الحالة."
   }
  ],
  "provenance": {

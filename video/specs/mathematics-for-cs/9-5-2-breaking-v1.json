@@ -15,14 +15,14 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 5.597
  },
  "scenes": [
   {
    "kicker": "القسم 9.5.2 · الفصل 9",
-   "title": "كسر الشفرة ١٫٠",
-   "title_en": "Breaking the Code 1.0",
-   "title_px": 96,
+   "title": "كسر شفرة تورنغ (الإصدار ١٫٠)",
+   "title_en": "Breaking Turing’s Code (Version 1.0)",
+   "title_px": 59,
    "item_px": 36,
    "item_pad": 20,
    "duration": 20,
@@ -92,6 +92,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "9-5-2-breaking-v1-c01",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحساب النمطي",
+   "title_en": "Modular Arithmetic",
+   "title_px": 100,
+   "byline": "القسم 9.6",
+   "url": "/book/mathematics-for-cs/ch09-number-theory/sec-modular-arithmetic/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى الحساب النمطي."
   }
  ],
  "provenance": {

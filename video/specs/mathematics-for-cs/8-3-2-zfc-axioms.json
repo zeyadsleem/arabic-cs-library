@@ -15,14 +15,14 @@
  ],
  "poster": {
   "scene": 0,
-  "at": 1.6
+  "at": 2.558
  },
  "scenes": [
   {
    "kicker": "القسم 8.3.2 · الفصل 8",
-   "title": "مسلَّمات ZFC",
-   "title_en": "The ZFC Axioms",
-   "title_px": 104,
+   "title": "مسلّمات ZFC للمجموعات",
+   "title_en": "The ZFC Axioms for Sets",
+   "title_px": 79,
    "item_px": 36,
    "item_pad": 20,
    "duration": 22,
@@ -92,6 +92,21 @@
    "title_px": 96,
    "item_px": 34,
    "item_pad": 18
+  },
+  {
+   "template": "closing",
+   "id": "8-3-2-zfc-axioms-c01",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تجنّب مفارقة راسل",
+   "title_en": "Avoiding Russell’s Paradox",
+   "title_px": 100,
+   "byline": "القسم 8.3.3",
+   "url": "/book/mathematics-for-cs/ch08-infinite-sets/sec-avoiding-russells-paradox/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
+   "duration": 10,
+   "reveal_at": "auto",
+   "narration": "ننتقل الآن إلى تجنّب مفارقة راسل."
   }
  ],
  "provenance": {
