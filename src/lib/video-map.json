@@ -1051,12 +1051,12 @@
     },
     "/book/hono/api/hono/": {
       "label": "الفيديو السابع · كائن التطبيق App",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--hono-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--hono-v4.mp4",
       "poster": "/media/hono/api--hono-poster.jpg",
       "captions": "/media/hono/api--hono.ar.vtt",
-      "duration": "2:48",
-      "bytes": 4593111,
-      "sha256": "c2ad8db4245fe02a176e0a684a3d3342eb8ee82429e690234b28cde1a75c4067",
+      "duration": "2:49",
+      "bytes": 4460853,
+      "sha256": "f8d8b7f92ae3a7e4d9e4c4ba9f8898544aaa8c7674cd308cee38995989eaa1f1",
       "added": "2026-12-12"
     },
     "/book/hono/concepts/index/": {
@@ -1111,12 +1111,12 @@
     },
     "/book/hono/middleware-third-party/index/": {
       "label": "الفيديو الرابع · برمجيات وسيطة من طرف ثالث",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-third-party--index-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-third-party--index-v4.mp4",
       "poster": "/media/hono/middleware-third-party--index-poster.jpg",
       "captions": "/media/hono/middleware-third-party--index.ar.vtt",
-      "duration": "2:42",
-      "bytes": 4207543,
-      "sha256": "ec155658174d22fc166dcb1b492668f97759b15f5979fcfe9966fe5bf2593ea5",
+      "duration": "0:30",
+      "bytes": 782251,
+      "sha256": "abfb1b3520e3b721962e9d6a8ec91ff02b691d3a45abd1d722494763051b124d",
       "added": "2026-12-13"
     },
     "/book/how-to-write-go-code/code-organization/index/": {
@@ -3578,32 +3578,32 @@
     },
     "/book/hono/middleware-builtin/method-not-allowed/": {
       "label": "الفيديو الخامس عشر · وسيط Method Not Allowed",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--method-not-allowed-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--method-not-allowed-v3.mp4",
       "poster": "/media/hono/middleware-builtin--method-not-allowed-poster.jpg",
       "captions": "/media/hono/middleware-builtin--method-not-allowed.ar.vtt",
-      "duration": "0:33",
-      "bytes": 912240,
-      "sha256": "d3aaa992b7696bd6de76d05758402c3744c557777520038cc6763446fdc652b7",
+      "duration": "0:34",
+      "bytes": 935637,
+      "sha256": "0bc53636fd3e788ca150faa9f616a4eae43aa5b4d0277cfce0572f8eb790d4fc",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/context-storage/": {
       "label": "الفيديو السادس عشر · وسيط تخزين السياق",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--context-storage.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--context-storage-v2.mp4",
       "poster": "/media/hono/middleware-builtin--context-storage-poster.jpg",
       "captions": "/media/hono/middleware-builtin--context-storage.ar.vtt",
       "duration": "0:29",
-      "bytes": 780133,
-      "sha256": "18586f7d819ae485561e93701821becff02d09208f5107d4793a16a2631ec4a9",
+      "bytes": 799142,
+      "sha256": "4d83d95abead9a988391c73650951f6f0e88b571323e572a11d87f57659f578d",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/etag/": {
       "label": "الفيديو السابع عشر · برمجية وسيطة ETag",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--etag-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--etag-v3.mp4",
       "poster": "/media/hono/middleware-builtin--etag-poster.jpg",
       "captions": "/media/hono/middleware-builtin--etag.ar.vtt",
-      "duration": "0:31",
-      "bytes": 842939,
-      "sha256": "0b99a972340ef23b7d9a873c025b45953df3b61f8a31a8a57fbd080056a6591d",
+      "duration": "0:32",
+      "bytes": 872972,
+      "sha256": "886c724ef5f75094b751eda4ce59cd2ba0df20b17b791b5954141b2358055bc0",
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/cloudbase/": {
@@ -3668,12 +3668,12 @@
     },
     "/book/hono/middleware-builtin/ip-restriction/": {
       "label": "الفيديو العشرون · وسيط تقييد IP",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--ip-restriction.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--ip-restriction-v2.mp4",
       "poster": "/media/hono/middleware-builtin--ip-restriction-poster.jpg",
       "captions": "/media/hono/middleware-builtin--ip-restriction.ar.vtt",
-      "duration": "0:30",
-      "bytes": 765237,
-      "sha256": "e430c560a811b1a5f074eae5d3150280afaee9379827906baa5a7fd8a5d523fe",
+      "duration": "0:31",
+      "bytes": 813721,
+      "sha256": "cef20c0258de31c83eface37a88fecf613602413dd654a26380836a15c83f409",
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/vercel/": {
@@ -3788,12 +3788,12 @@
     },
     "/book/hono/middleware-builtin/method-override/": {
       "label": "الفيديو الخامس والعشرون · وسيط تجاوز الطريقة (Method Override)",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--method-override.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--method-override-v2.mp4",
       "poster": "/media/hono/middleware-builtin--method-override-poster.jpg",
       "captions": "/media/hono/middleware-builtin--method-override.ar.vtt",
       "duration": "0:32",
-      "bytes": 843811,
-      "sha256": "99521369b463f6f410883b0e20efecb28c1de47ae740e1ca440f633ce34e4781",
+      "bytes": 912234,
+      "sha256": "9e62a3cec14383ba76afa866c69c762770b0a9dacf7be214364d1a7f777ed4e9",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/trailing-slash/": {
@@ -3808,12 +3808,12 @@
     },
     "/book/hono/helpers/html/": {
       "label": "الفيديو السابع والعشرون · مساعد html",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--html.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--helpers--html-v2.mp4",
       "poster": "/media/hono/helpers--html-poster.jpg",
       "captions": "/media/hono/helpers--html.ar.vtt",
       "duration": "0:30",
-      "bytes": 716156,
-      "sha256": "27a55c4c5b47a9af04617b690b4783e3ecb257b85b79ead37b5750eceee99fef",
+      "bytes": 718667,
+      "sha256": "9c539b3eb012b640f3793927b66cc6c9b39a34bccbe928392417493f26c3f27f",
       "added": "2026-12-14"
     },
     "/book/hono/api/exception/": {
@@ -3878,12 +3878,12 @@
     },
     "/book/mathematics-for-cs/ch05-induction/sec-the-stacking-game/": {
       "label": "الفصل الخامس · الجزء الثاني · لعبة الأكوام",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-the-stacking-game-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-the-stacking-game-v3.mp4",
       "poster": "/media/mathematics-for-cs/ch05-induction--sec-the-stacking-game-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch05-induction--sec-the-stacking-game.ar.vtt",
-      "duration": "1:19",
-      "bytes": 2002914,
-      "sha256": "8384fbd8a27ef48447032c7107c28014b3331e4f500e83443af988d677aa98c9",
+      "duration": "1:26",
+      "bytes": 2250640,
+      "sha256": "91f8512138b66155d344a35ba9195b077f930a51e4fa362abe881e1d1d3a92e5",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-game-strategies/": {
@@ -3898,22 +3898,22 @@
     },
     "/book/hono/middleware-builtin/timing/": {
       "label": "الفيديو التاسع والعشرون · البرمجية الوسيطة Server-Timing",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--timing-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--timing-v3.mp4",
       "poster": "/media/hono/middleware-builtin--timing-poster.png",
       "captions": "/media/hono/middleware-builtin--timing.ar.vtt",
       "duration": "0:37",
-      "bytes": 958472,
-      "sha256": "a23930ca57875520e46e0d3e63569fa4f064a61d48830aff437151398139f0a7",
+      "bytes": 987798,
+      "sha256": "d612d38be5ae83ce3d60148c32c5161f8f7afc2ce33c66a7813644e302afb236",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/logger/": {
       "label": "الفيديو الثلاثون · برمجية وسيطة للتسجيل",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--logger.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--logger-v2.mp4",
       "poster": "/media/hono/middleware-builtin--logger-poster.png",
       "captions": "/media/hono/middleware-builtin--logger.ar.vtt",
       "duration": "0:27",
-      "bytes": 689250,
-      "sha256": "1f5fb3da5e65954ea23eb241f2cefd394447271fc0ed48fb5c3f924e9d5aaf0e",
+      "bytes": 707000,
+      "sha256": "e077f80cacee1432942eb063a265d2895a678d367b8ada91afa51f7f97770522",
       "added": "2026-12-14"
     },
     "/book/hono/helpers/adapter/": {
@@ -3928,22 +3928,22 @@
     },
     "/book/hono/middleware-builtin/body-limit/": {
       "label": "الفيديو الثاني والثلاثون · البرمجية الوسيطة Body Limit",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--body-limit-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--body-limit-v3.mp4",
       "poster": "/media/hono/middleware-builtin--body-limit-poster.png",
       "captions": "/media/hono/middleware-builtin--body-limit.ar.vtt",
-      "duration": "0:29",
-      "bytes": 756462,
-      "sha256": "63d89d3ff2979327543e800edcdbf3d612288acb43d1eb54969db111b35bd16e",
+      "duration": "0:30",
+      "bytes": 786142,
+      "sha256": "36fb1869428edae6c5f431730a9b6e08aa0dd7d546d5e4b9ec131fa20adb6831",
       "added": "2026-12-14"
     },
     "/book/hono/middleware-builtin/timeout/": {
       "label": "الفيديو الثالث والثلاثون · برمجية وسيطة للمهلة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--timeout.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--timeout-v2.mp4",
       "poster": "/media/hono/middleware-builtin--timeout-poster.png",
       "captions": "/media/hono/middleware-builtin--timeout.ar.vtt",
       "duration": "0:35",
-      "bytes": 897263,
-      "sha256": "042323c59efa5960834745bdc9780133df9676f45a12e620914820976faee97a",
+      "bytes": 925186,
+      "sha256": "5c63d88910797bec55643af43c60fdb0f5432258c982c06fd8980a6b1f2e1e56",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/serialization/formats/": {
@@ -4068,12 +4068,12 @@
     },
     "/book/mathematics-for-cs/ch08-infinite-sets/sec-logic-of-sets/": {
       "label": "الفصل الثامن · الجزء الثالث · منطق المجموعات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-logic-of-sets-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-logic-of-sets-v3.mp4",
       "poster": "/media/mathematics-for-cs/ch08-infinite-sets--sec-logic-of-sets-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch08-infinite-sets--sec-logic-of-sets.ar.vtt",
-      "duration": "3:14",
-      "bytes": 5430357,
-      "sha256": "2c9df2ab9bd1c9b29e1f78c3f0c6a5d87d93cf31e1d1d9c80951fb4f212ea928",
+      "duration": "3:22",
+      "bytes": 5614276,
+      "sha256": "252c436e5370870cf1170995d7a17f7d26321cd049d67775fbfbd12b44225b25",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch09-number-theory/sec-what-has-sat-got-to-do-with-it/": {
@@ -4108,12 +4108,12 @@
     },
     "/book/mathematics-for-cs/ch08-infinite-sets/sec-more-countable-and-uncountable-sets/": {
       "label": "الفصل الثامن · الجزء الأول · المزيد من المجموعات القابلة للعدّ وغير القابلة للعدّ",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-more-countable-and-uncountable-sets.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-more-countable-and-uncountable-sets-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch08-infinite-sets--sec-more-countable-and-uncountable-sets-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch08-infinite-sets--sec-more-countable-and-uncountable-sets.ar.vtt",
-      "duration": "1:32",
-      "bytes": 2251856,
-      "sha256": "4513f604f5042000a3b3638e70e9788e76df262106bc9ac6335cd346ae8c6630",
+      "duration": "1:36",
+      "bytes": 2425705,
+      "sha256": "aaa1a9ce2fbdfeb7aa0e425e794675180c2d8fd43457cfcc714594fb1a3b15ff",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-search-trees/": {
