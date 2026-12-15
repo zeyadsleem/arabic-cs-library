@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أيّ أذونات على الحاوية يحتاجها خط الأنابيب؟",
       "options": [
-        "`s3:GetObject` فقط للقراءة",
-        "`s3:*` على كل الموارد",
-        "`s3:DeleteBucket` و`s3:CreateBucket` معًا",
-        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket`"
+        "`s3:GetObject` و`s3:ListBucket` للقراءة فقط من الحاوية دائمًا",
+        "`s3:*` على كل الموارد في الحساب بلا أي تضييق على الحاوية",
+        "`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket`",
+        "`s3:DeleteBucket` و`s3:CreateBucket` معًا على الحاوية"
       ],
       "answer": [
-        "3"
+        "2"
       ],
       "explanation": "«`s3:PutObject` و`s3:DeleteObject` و`s3:ListBucket` على حاويتك.»"
     }

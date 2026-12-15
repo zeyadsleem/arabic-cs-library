@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "بأيّ أمر تفعّل حجب الوصول العام؟",
       "options": [
-        "`aws s3 mb`",
-        "`aws s3api get-bucket-policy`",
-        "`aws s3api put-bucket-policy`",
+        "`aws s3 mb` لإنشاء الحاوية بإعداداتها الافتراضية",
+        "`aws s3api put-bucket-policy` لرفع سياسة الحاوية",
+        "`aws s3api get-bucket-policy` لقراءة سياسة الحاوية",
         "`aws s3api put-public-access-block`"
       ],
       "answer": [

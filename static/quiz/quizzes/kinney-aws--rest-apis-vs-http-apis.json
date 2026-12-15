@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "أيّ أمر CLI تستخدمه REST APIs؟",
       "options": [
-        "`aws apigatewayv2`",
-        "`aws cloudfront`",
-        "`aws lambda`",
+        "`aws apigatewayv2` مع أن الأمر يخدم النوعين",
+        "`aws lambda` لأنه يستضيف منطق الـ API كله",
+        "`aws cloudfront` لأنه يوزّع كل أنواع الـ APIs",
         "`aws apigateway` بلا «v2»"
       ],
       "answer": [
