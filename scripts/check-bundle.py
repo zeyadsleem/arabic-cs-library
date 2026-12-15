@@ -12,8 +12,17 @@ exists - so it has one check:
   * every prerequisite it names resolves in this repository
   * every prerequisite is an ancestor of origin/main
   * the tip it carries is not already contained in origin/main
+  * the diff it carries deletes no content/**/*.md page that its own tree does not
+    list in a content-deletions*.txt file
 
-Exit 0 when all four hold, 1 otherwise, and the message names the sha that is
+The last one exists because a builder's chain run deleted 171 pages - 134
+backend-first-principles and 37 go-production - and the author, checking their own
+work, found the two books they expected the import scripts to touch and missed the
+two they did not. A person reading their own diff is not a check; a deletion that
+nobody wrote down is a refusal, the same shape as the row-objects rule where an
+exception has to be named to exist.
+
+Exit 0 when all five hold, 1 otherwise, and the message names the sha that is
 missing and the head to re-cut against. Run it before git fetch, on the file as
 it arrived.
 
@@ -40,6 +49,26 @@ def resolves(rev):
 
 def is_ancestor(a, b):
     return git("merge-base", "--is-ancestor", a, b).returncode == 0
+
+
+def deleted_content(base, tip):
+    """The content pages a bundle removes that the tree it carries does not name.
+
+    A content builder empties its output directory and republishes only what
+    validates, so a checkout without static/media deletes pages and `git add -A
+    content` commits the deletion. The list is the exception that has to be named.
+    """
+    out = git("diff", "--diff-filter=D", "--name-only", base, tip, "--", "content")
+    deleted = [line.strip() for line in out.stdout.splitlines() if line.strip()]
+    if not deleted:
+        return []
+    listed = set()
+    for path in git("ls-tree", "-r", "--name-only", tip).stdout.splitlines():
+        if re.match(r"^content-deletions.*\.txt$", os.path.basename(path)):
+            for line in git("show", "%s:%s" % (tip, path)).stdout.splitlines():
+                if line.strip():
+                    listed.add(line.strip())
+    return [d for d in deleted if d not in listed]
 
 
 def check(path, head):
@@ -71,8 +100,21 @@ def check(path, head):
             problems.append("prerequisite %s does not resolve in this repository" % rev)
         elif head and not is_ancestor(rev, head):
             problems.append("prerequisite %s is not an ancestor of %s" % (rev, head))
+    if tip is None:
+        problems.append("the bundle carries no HEAD or refs/heads/main ref, so there is no tip to "
+                        "apply: cut it with the branch tip as a ref, not as a bare range")
     if tip and head and resolves(tip) and is_ancestor(tip, head):
         problems.append("tip %s is already contained in %s: nothing to apply" % (tip, head))
+    if tip and resolves(tip):
+        base = next((rev for rev in required if resolves(rev)), None)
+        if base:
+            unlisted = deleted_content(base, tip)
+            if unlisted:
+                problems.append(
+                    "the diff deletes %d content page(s) and the commit lists none of them in a "
+                    "content-deletions*.txt: %s%s"
+                    % (len(unlisted), ", ".join(unlisted[:5]),
+                       " and %d more" % (len(unlisted) - 5) if len(unlisted) > 5 else ""))
     return tip, required, problems
 
 
