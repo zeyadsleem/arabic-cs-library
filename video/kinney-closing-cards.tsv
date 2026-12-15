@@ -1,3 +1,3 @@
 page	byline_as_printed	url_as_printed	verdict	note
-/book/kinney/figma/index/	الفصل التالي في هذا الكتاب	/book/kinney/full-stack-typescript/index/	pass	chapter-granularity card: next chapter's index, not the next page (figma/getting-started)
-/book/kinney/full-stack-typescript/index/	الفصل التالي في هذا الكتاب	/book/kinney/openclaw/index/	pass	chapter-granularity card: next chapter's index, not the next page
+/book/kinney/figma/index/	الفصل التالي في هذا الكتاب	/book/kinney/full-stack-typescript/index/	pass	lecture-level clip: its own opening card reads "Lecture 5 of 16 · Figma for Developers", so the next-lecture card is right; the generic wording is the only weakness
+/book/kinney/full-stack-typescript/index/	الفصل التالي في هذا الكتاب	/book/kinney/openclaw/index/	pass	lecture-level clip: its own opening card reads "Lecture 6 of 16 · Full Stack TypeScript", so the next-lecture card is right; the generic wording is the only weakness
