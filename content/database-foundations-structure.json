@@ -27,7 +27,7 @@
     {
       "key": "sql-intro",
       "title": "Intro SQL",
-      "titleAr": "مقدمة في SQL",
+      "titleAr": "مقدمة إلى SQL",
       "sections": [
         {
           "slug": "index",
@@ -51,7 +51,7 @@
     {
       "key": "model-conceptueel",
       "title": "Conceptual data model",
-      "titleAr": "النموذج المفاهيمي للبيانات",
+      "titleAr": "نموذج البيانات المفاهيمي",
       "sections": [
         {
           "slug": "index",
@@ -63,7 +63,7 @@
     {
       "key": "model-conceptueel-oefeningen",
       "title": "Conceptual data model: exercises",
-      "titleAr": "تمارين النموذج المفاهيمي للبيانات",
+      "titleAr": "نموذج البيانات المفاهيمي: تمارين",
       "sections": [
         {
           "slug": "index",
@@ -75,7 +75,7 @@
     {
       "key": "sql-csv",
       "title": "Fetching information from a data file via SQL",
-      "titleAr": "استخراج المعلومات من ملف بيانات باستخدام SQL",
+      "titleAr": "جلب المعلومات من ملف بيانات عبر SQL",
       "sections": [
         {
           "slug": "index",
@@ -111,7 +111,7 @@
     {
       "key": "sql-groupby-having",
       "title": "The GROUP BY and HAVING clauses in detail",
-      "titleAr": "بَندا GROUP BY و HAVING بالتفصيل",
+      "titleAr": "بنتا GROUP BY وHAVING بالتفصيل",
       "sections": [
         {
           "slug": "index",
@@ -147,7 +147,7 @@
     {
       "key": "sql-eenopveel",
       "title": "One-to-many relationships",
-      "titleAr": "العلاقات واحد-إلى-متعدد",
+      "titleAr": "علاقات واحد إلى متعدد",
       "sections": [
         {
           "slug": "index",
@@ -159,7 +159,7 @@
     {
       "key": "sql-innerjoin",
       "title": "Combining tables with INNER JOIN",
-      "titleAr": "وصل الجداول باستخدام INNER JOIN",
+      "titleAr": "ربط الجداول بواسطة INNER JOIN",
       "sections": [
         {
           "slug": "index",
@@ -171,7 +171,7 @@
     {
       "key": "sql-outerjoin",
       "title": "Combining tables with OUTER JOIN",
-      "titleAr": "وصل الجداول باستخدام OUTER JOIN",
+      "titleAr": "ربط الجداول بواسطة OUTER JOIN",
       "sections": [
         {
           "slug": "index",
@@ -207,7 +207,7 @@
     {
       "key": "model-logisch-oefeningen",
       "title": "Logical data model: exercises",
-      "titleAr": "تمارين النموذج المنطقي للبيانات",
+      "titleAr": "نموذج البيانات المنطقي: تمارين",
       "sections": [
         {
           "slug": "index",
@@ -219,7 +219,7 @@
     {
       "key": "model-fysiek",
       "title": "Physical data model",
-      "titleAr": "النموذج المادي للبيانات",
+      "titleAr": "نموذج البيانات الفيزيائي",
       "sections": [
         {
           "slug": "index",
@@ -267,7 +267,7 @@
     {
       "key": "sql-kookclub",
       "title": "Exercises SQL on database for a cooking club",
-      "titleAr": "تمارين SQL على قاعدة بيانات نادي الطبخ",
+      "titleAr": "تمارين SQL على قاعدة بيانات نادٍ للطبخ",
       "sections": [
         {
           "slug": "index",
@@ -279,7 +279,7 @@
     {
       "key": "model-drawio",
       "title": "Draw models with draw.io",
-      "titleAr": "رسم المخططات باستخدام draw.io",
+      "titleAr": "رسم النماذج باستخدام draw.io",
       "sections": [
         {
           "slug": "index",

@@ -27,7 +27,7 @@
     {
       "key": "path",
       "title": "Walk the path of a true backend engineer",
-      "titleAr": "طريق مهندس الخلفية الحقيقي",
+      "titleAr": "طريق المهندس: ثلاث مراحل",
       "order": 1,
       "sourceUrl": "https://www.youtube.com/watch?v=3qFjZbFRSAU",
       "sections": [
@@ -60,7 +60,7 @@
     {
       "key": "benefits",
       "title": "Benefits of learning backend engineering from first principles",
-      "titleAr": "لماذا نتعلّم هندسة الخلفية من المبادئ الأولى",
+      "titleAr": "ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى",
       "order": 3,
       "sourceUrl": "https://www.youtube.com/watch?v=6fqZs5Z3k9A",
       "sections": [

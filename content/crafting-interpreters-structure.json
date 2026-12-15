@@ -39,7 +39,7 @@
     {
       "key": "the-lox-language",
       "title": "The Lox Language",
-      "titleAr": "لغة Lox",
+      "titleAr": "اللّغة Lox",
       "sections": [
         {
           "slug": "index",
@@ -63,7 +63,7 @@
     {
       "key": "scanning",
       "title": "Scanning",
-      "titleAr": "الفحص",
+      "titleAr": "التحليل المعجمي",
       "sections": [
         {
           "slug": "index",

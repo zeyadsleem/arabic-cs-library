@@ -1,5 +1,5 @@
 ---
-title: "Concatenated Indexes (المفاتيح المُسلسلة)"
+title: "Concatenated Indexes (الفهارس المُسلسلة)"
 lang: ar
 source: https://use-the-index-luke.com/sql/where-clause/the-equals-operator/concatenated-keys
 ---

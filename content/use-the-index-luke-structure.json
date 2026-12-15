@@ -3,7 +3,7 @@
     {
       "key": "sql-preface",
       "title": "Developers Need to Index",
-      "titleAr": "المطوّرون يحتاجون الفهرسة",
+      "titleAr": "المطوّرون بحاجة إلى الفهرسة",
       "sections": [
         {
           "slug": "index",
@@ -39,7 +39,7 @@
     {
       "key": "sql-anatomy-the-tree",
       "title": "The Search Tree (B-Tree) Makes the Index Fast",
-      "titleAr": "شجرة البحث (B-Tree) تجعل الفهرس سريعًا",
+      "titleAr": "شجرة البحث (شجرة B) تجعل الفهرس سريعاً",
       "sections": [
         {
           "slug": "index",
@@ -63,7 +63,7 @@
     {
       "key": "sql-where-clause",
       "title": "The Where Clause",
-      "titleAr": "بَند WHERE",
+      "titleAr": "بند where",
       "sections": [
         {
           "slug": "index",
@@ -75,7 +75,7 @@
     {
       "key": "sql-where-clause-the-equals-operator",
       "title": "The Equality Operator",
-      "titleAr": "عامل التساوي",
+      "titleAr": "معامل التساوي",
       "sections": [
         {
           "slug": "index",
@@ -99,7 +99,7 @@
     {
       "key": "sql-where-clause-the-equals-operator-concatenated-keys",
       "title": "Concatenated Indexes",
-      "titleAr": "الفهارس المركّبة",
+      "titleAr": "المفاتيح المُسلسلة",
       "sections": [
         {
           "slug": "index",
@@ -147,7 +147,7 @@
     {
       "key": "sql-where-clause-functions-user-defined-functions",
       "title": "User-Defined Functions",
-      "titleAr": "دوال معرَّفة من المستخدم",
+      "titleAr": "الدوال المعرّفة من المستخدم",
       "sections": [
         {
           "slug": "index",
@@ -159,7 +159,7 @@
     {
       "key": "sql-where-clause-functions-over-indexing",
       "title": "Over-Indexing",
-      "titleAr": "فرط الفهرسة",
+      "titleAr": "الإفراط في الفهرسة",
       "sections": [
         {
           "slug": "index",
@@ -183,7 +183,7 @@
     {
       "key": "sql-where-clause-searching-for-ranges",
       "title": "Searching for Ranges",
-      "titleAr": "البحث عن المدىات",
+      "titleAr": "البحث عن النطاقات",
       "sections": [
         {
           "slug": "index",
@@ -219,7 +219,7 @@
     {
       "key": "sql-where-clause-searching-for-ranges-index-merge-performance",
       "title": "Index Merge",
-      "titleAr": "دمج الفهارس (Index Merge)",
+      "titleAr": "دمج الفهارس",
       "sections": [
         {
           "slug": "index",
@@ -279,7 +279,7 @@
     {
       "key": "sql-where-clause-null-partial-index",
       "title": "Emulating Partial Indexes in the Oracle Database",
-      "titleAr": "محاكاة الفهارس الجزئية في Oracle",
+      "titleAr": "محاكاة الفهارس الجزئية في قاعدة بيانات Oracle",
       "sections": [
         {
           "slug": "index",
@@ -291,7 +291,7 @@
     {
       "key": "sql-where-clause-obfuscation",
       "title": "Obfuscated Conditions",
-      "titleAr": "الشروط المُعمَّاة",
+      "titleAr": "الشروط المُعتَّمة",
       "sections": [
         {
           "slug": "index",
@@ -351,7 +351,7 @@
     {
       "key": "sql-where-clause-obfuscation-math",
       "title": "Math",
-      "titleAr": "الحساب",
+      "titleAr": "الرياضيات",
       "sections": [
         {
           "slug": "index",
@@ -435,7 +435,7 @@
     {
       "key": "sql-join-hash-join-partial-objects",
       "title": "Hash Join",
-      "titleAr": "الوصل بالتجزئة (Hash Join)",
+      "titleAr": "الربط بالتجزئة",
       "sections": [
         {
           "slug": "index",
@@ -447,7 +447,7 @@
     {
       "key": "sql-join-sort-merge-join",
       "title": "Sort Merge",
-      "titleAr": "الدمج بالترتيب (Sort Merge)",
+      "titleAr": "دمج الترتيب",
       "sections": [
         {
           "slug": "index",

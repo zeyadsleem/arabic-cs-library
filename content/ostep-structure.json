@@ -55,7 +55,7 @@
     {
       "key": "dialogue-virtualization",
       "title": "Dialogue: Virtualization",
-      "titleAr": "حوار: المحاكاة الافتراضية",
+      "titleAr": "الفصل 3: حوار: الافتراضية",
       "sections": [
         {
           "slug": "index",
@@ -146,7 +146,7 @@
     {
       "key": "cpu-sched-multi",
       "title": "Multiprocessor Scheduling (Advanced)",
-      "titleAr": "الجدولة على معالجات متعددة (متقدّم)",
+      "titleAr": "الفصل 10: الجدولة على معالجات متعددة، متقدّم",
       "sections": [
         {
           "slug": "index",
@@ -263,7 +263,7 @@
     {
       "key": "vm-tlbs",
       "title": "Translation Lookaside Buffers",
-      "titleAr": "مخازن الترجمة المؤقتة (TLB)",
+      "titleAr": "الفصل 19: الترقيم الصفحي: ترجمات أسرع عبر مخازن الترجمة المؤقتة",
       "sections": [
         {
           "slug": "index",
@@ -289,7 +289,7 @@
     {
       "key": "vm-beyondphys",
       "title": "Swapping: Mechanisms",
-      "titleAr": "التبديل: الآليات",
+      "titleAr": "الفصل 21: تجاوز الذاكرة المادية: الآليات",
       "sections": [
         {
           "slug": "index",
@@ -302,7 +302,7 @@
     {
       "key": "vm-beyondphys-policy",
       "title": "Swapping: Policies",
-      "titleAr": "التبديل: السياسات",
+      "titleAr": "الفصل 22: تجاوز الذاكرة المادية: السياسات",
       "sections": [
         {
           "slug": "index",
@@ -328,7 +328,7 @@
     {
       "key": "vm-dialogue",
       "title": "Dialogue: Virtual Memory (Summary)",
-      "titleAr": "حوار: الذاكرة الافتراضية (خلاصة)",
+      "titleAr": "الفصل 24: حوار: الذاكرة الافتراضية، خلاصة",
       "sections": [
         {
           "slug": "index",
@@ -393,7 +393,7 @@
     {
       "key": "threads-locks-usage",
       "title": "Locked Data Structures",
-      "titleAr": "بنى بيانات مقفلة",
+      "titleAr": "الفصل 29: بنى بيانات متزامنة قائمة على الأقفال",
       "sections": [
         {
           "slug": "index",
@@ -445,7 +445,7 @@
     {
       "key": "threads-events",
       "title": "Event-based Concurrency (Advanced)",
-      "titleAr": "التزامن القائم على الأحداث (متقدّم)",
+      "titleAr": "الفصل 33: التزامن القائم على الأحداث، متقدّم",
       "sections": [
         {
           "slug": "index",
@@ -458,7 +458,7 @@
     {
       "key": "threads-dialogue",
       "title": "Dialogue: Concurrency (Summary)",
-      "titleAr": "حوار: التزامن (خلاصة)",
+      "titleAr": "الفصل 34: حوار ختامي حول التزامن",
       "sections": [
         {
           "slug": "index",
@@ -471,7 +471,7 @@
     {
       "key": "dialogue-persistence",
       "title": "Dialogue: Persistence",
-      "titleAr": "حوار: الاستمرارية",
+      "titleAr": "الفصل 35: حوار حول الاستمرارية",
       "sections": [
         {
           "slug": "index",
@@ -510,7 +510,7 @@
     {
       "key": "file-raid",
       "title": "Redundant Arrays of Inexpensive Disks (RAID)",
-      "titleAr": "المصفوفات المتكرّرة من الأقراص الرخيصة (RAID)",
+      "titleAr": "الفصل 38: المصفوفات المتكرّرة من الأقراص الرخيصة، RAID",
       "sections": [
         {
           "slug": "index",
@@ -523,7 +523,7 @@
     {
       "key": "file-intro",
       "title": "Files and Directories",
-      "titleAr": "الملفات والأدلّة",
+      "titleAr": "الفصل 39: استراحة: الملفات والأدلّة",
       "sections": [
         {
           "slug": "index",
@@ -614,7 +614,7 @@
     {
       "key": "file-dialogue",
       "title": "Dialogue: Persistence (Summary)",
-      "titleAr": "حوار: الاستمرارية (خلاصة)",
+      "titleAr": "الفصل 46: حوار ختامي حول الاستمرارية",
       "sections": [
         {
           "slug": "index",
@@ -627,7 +627,7 @@
     {
       "key": "dialogue-distribution",
       "title": "Dialogue: Distributed Systems",
-      "titleAr": "حوار: الأنظمة الموزّعة",
+      "titleAr": "الفصل 47: حوار حول الأنظمة الموزّعة",
       "sections": [
         {
           "slug": "index",
@@ -653,7 +653,7 @@
     {
       "key": "dist-nfs",
       "title": "Network File System (NFS)",
-      "titleAr": "نظام ملفات الشبكة (NFS)",
+      "titleAr": "الفصل 49: نظام ملفات الشبكة",
       "sections": [
         {
           "slug": "index",
@@ -666,7 +666,7 @@
     {
       "key": "dist-afs",
       "title": "The Andrew File System (AFS)",
-      "titleAr": "نظام ملفات أندرو (AFS)",
+      "titleAr": "الفصل 50: نظام ملفات أندرو",
       "sections": [
         {
           "slug": "index",
@@ -679,7 +679,7 @@
     {
       "key": "dist-dialogue",
       "title": "Dialogue: Distributed Systems (Summary)",
-      "titleAr": "حوار: الأنظمة الموزّعة (خلاصة)",
+      "titleAr": "الفصل 51: حوار: الأنظمة الموزّعة، خلاصة",
       "sections": [
         {
           "slug": "index",
