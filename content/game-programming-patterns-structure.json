@@ -27,7 +27,7 @@
     {
       "key": "command",
       "title": "Command",
-      "titleAr": "الأمر (command)",
+      "titleAr": "الأمر",
       "sections": [
         {
           "slug": "index",

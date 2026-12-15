@@ -6,7 +6,7 @@ export const HONO_CHAPTERS = [
   { key: 'getting-started', title: 'Getting Started', titleAr: 'مقدمات' },
   { key: 'concepts', title: 'Concepts', titleAr: 'المفاهيم' },
   { key: 'middleware-builtin', title: 'Built-in Middleware', titleAr: 'الوسائط المدمجة' },
-  { key: 'middleware-third-party', title: 'Third-party Middleware', titleAr: 'الوسائط الخارجية' },
+  { key: 'middleware-third-party', title: 'Third-party Middleware', titleAr: 'برمجيات وسيطة من طرف ثالث' },
   { key: 'helpers', title: 'Helpers', titleAr: 'المساعدات' },
   { key: 'guides', title: 'Guides', titleAr: 'الأدلة' },
   { key: 'api', title: 'API', titleAr: 'مرجع الواجهة' },

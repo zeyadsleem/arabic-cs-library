@@ -15,7 +15,7 @@
     {
       "key": "joins",
       "title": "Joins and Subqueries",
-      "titleAr": "الوصلات والاستعلامات الفرعية",
+      "titleAr": "عمليات الربط والاستعلامات الفرعية",
       "sections": [
         {
           "slug": "index",
@@ -63,7 +63,7 @@
     {
       "key": "date",
       "title": "Working with Timestamps",
-      "titleAr": "العمل مع الطوابع الزمنية",
+      "titleAr": "التعامل مع الطوابع الزمنية",
       "sections": [
         {
           "slug": "index",

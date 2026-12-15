@@ -289,7 +289,7 @@
     {
       "key": "middleware-third-party",
       "title": "Third-party Middleware",
-      "titleAr": "الوسائط الخارجية",
+      "titleAr": "برمجيات وسيطة من طرف ثالث",
       "sections": [
         {
           "slug": "index",

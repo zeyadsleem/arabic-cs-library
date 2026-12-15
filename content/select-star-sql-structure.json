@@ -3,7 +3,7 @@
     {
       "key": "frontmatter",
       "title": "Front Matter",
-      "titleAr": "الصفحات التمهيدية",
+      "titleAr": "مقدمات الكتاب",
       "sections": [
         {
           "slug": "index",
@@ -15,7 +15,7 @@
     {
       "key": "beazley",
       "title": "Beazley's Last Statement",
-      "titleAr": "آخر عبارة لـ Beazley",
+      "titleAr": "التصريح الأخير لبيزلي",
       "sections": [
         {
           "slug": "index",
@@ -63,7 +63,7 @@
     {
       "key": "questions",
       "title": "Closing Remarks and Challenge Questions",
-      "titleAr": "خاتمة وأسئلة للتحدي",
+      "titleAr": "ملاحظات ختامية وأسئلة تحدٍّ",
       "sections": [
         {
           "slug": "index",

@@ -27,6 +27,20 @@ After applying anything: run `pnpm content`, confirm `git status --porcelain` is
 
 A bundle whose committed generated files already match a build is the normal case, not a lucky one: the author ran the build before committing. When a file under `content/` or `src/lib/generated/` changes under `pnpm content` after a merge, the merge brought a stale copy of a generated file, and the fix is to regenerate and commit that, never to hand-resolve it.
 
+## 4. Does the bundle delete a page nobody meant to delete?
+
+```bash
+git diff --diff-filter=D --name-only <base>..<bundle-tip>
+```
+
+Nothing under `content/` may appear there unless the bundle says which page it removes and why. A merge path should refuse a bundle that deletes a content page without that list.
+
+This is not a formality. On 15 December a bundle of ten chapter-label edits also deleted 171 pages: 134 under `content/backend-first-principles/` and 37 under `content/go-production/`. The cause was an environment fact, not an edit. Several builders in the `content` chain (`build-backend-first-principles`, `build-go-production`, `build-mooc`, `build-kinney`, `build-hono`, `build-tanstack`, and the importers) empty their output directory and then republish only the pages that pass validation, and validation needs the screenshots under `static/media`. A checkout that does not carry `static/media` republishes nothing, so the chain leaves those courses' pages deleted in the working tree, and `git add -A content` commits the deletions.
+
+The author of that bundle reverted the two courses they expected to break and committed the two they did not. A person cannot audit their own change for the damage they did not anticipate, which is why the check above is mechanical and belongs to the merge path, not to the author's judgement.
+
+If a checkout cannot have `static/media`, do not run the import or build scripts at all: edit the sources and generate only what the edit needs, then say in the commit that the rest of the chain was not run. `node scripts/build-content.mjs` alone reads `content/` and writes `src/lib/generated/`; it does not delete a page.
+
 ## When a patch does not apply
 
 A patch cut against an older base usually applies anyway. If it does not, do not hand-resolve it into shape: ask the author for a patch cut against the current main, or apply it with `git am` and report the hunk that failed. A hand resolution of someone else's diff is a claim about their intent that you cannot check.
