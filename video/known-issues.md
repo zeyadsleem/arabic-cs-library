@@ -1282,3 +1282,89 @@ licence's Section 3(b)(2) requires the adapter's licence to be stated with its o
 and these cards are Arabic translations - Adapted Material - so a re-cut for the source
 URI now would be repeated the moment the share-alike statement is decided. (main, 15
 Dec 08:20)
+the run prints the base it used and how many specs the diff held, so a silent empty
+diff never reads as a clean tree. (main, 15 Dec 07:27)
+
+## The two card templates disagree about where the English title line sits
+
+`scripts/video/scenes.py` puts the English title line (`.title-en`) on a section
+card where the flow puts it, which is the right edge of the card column: the
+section card renders it flush right, ending at the same edge as the h1 under it.
+The closing card was deliberately moved the other way and says so in its own
+docstring: "It used to have no line at all, so every closing card read
+Arabic-only; and when the line was added it defaulted to the left margin,
+because `.title-en` is `direction:ltr` inside a stretched flex column, which left
+it detached from the right-aligned column it belongs to."
+
+The films do not agree with either of them consistently. Measured on the served
+mp4s, 41 of 54 books (173 of 447 films) print that line flush to the column's
+left edge, and 13 books (274 films) print it flush right. A reader who sees a
+section card and then the closing card of the same film can see both alignments
+in one video. Which one is right is a design decision for both templates at once,
+not something to settle by editing one of them.
+
+Evidence, one card per book, film frame against the card rendered from its spec at
+state B, 480x270 less the bottom 20 px, grayscale, bands as rows 0-110 (title),
+110-180 (item rows), 180-250 (lower):
+
+    ahastack/astro, section card p03, 68.0 s of 194.851
+        mean 1.72, worst pixel 144 (row 69), title 2.57, items 1.06, lower 1.03
+    backend-first-principles/auth, section card p03, 52.5 s
+        mean 1.53, worst pixel 137, title 2.12, items 1.11, lower 1.03
+
+In both, the kicker, the words and the type size match, and the whole residual in
+the title band is that one line's anchor. The frame test over all 54 books reads
+the line's own ink span inside the 280 px card column: the left-printing films
+start at x 177-179 of the column, the right-printing films end at x 447-455.
+
+Whether that line's anchor can be used to sort a card by measurement: the title
+band's mean does not separate the two, and the line's own ink span does. Over the
+books measured for bands so far (five flush-left, four flush-right, one card each,
+best match against that book's spec):
+
+    flush-left title band   1.64, 1.86, 1.94, 2.12, 2.17   (largest 2.17)
+    flush-right title band  1.06, 1.09, 1.10, 1.82         (smallest 1.06)
+
+Those ranges overlap between 1.64 and 1.82 - one book, hono, whose code block sits
+3 px high - so a card cannot be sorted into the class by a title-band mean alone:
+the band also carries the header, the kicker and the h1, whose own rendering noise
+is 1.0 to 1.2 on a card that matches. What does separate them is the ink span of the
+title line inside the 280 px card column: flush-left films start at x 177-179,
+flush-right films end at x 447-455, a gap of 268 px that no rendering noise
+explains. Use the span as the test, not the mean.
+
+Three rules the measurement had to learn, and the third is the one that cost an
+hour. Compare at the film's own scene midpoints, not at a fixed fraction of its
+length. Choose the card by the overall mean, not by the band about to be scored.
+And refuse a page whose spec is ambiguous rather than taking the first: two specs
+claim /book/mit-6100l/lecture-01/index/, and `video/specs/mit-6100l/lecture-01.json`
+carries no `provenance.page` at all, so a page-to-spec map cannot reach it and the
+other candidate wins by default. A comparison that took that default compared the
+film against the wrong spec's cards and read 2.10 mean with a worst pixel of 218 on
+a card that was never on screen; the reading was withdrawn, and the page now needs
+an owner before either spec is trusted.
+
+One card fails with a clean title band and is not this class and not a class at all:
+use-the-index-luke `sql-anatomy-slow-indexes`, at 49.70 s of 2:22, is p04 by a wide
+margin (its title band 1.09 against 5.0 to 6.3 for the page's other seven cards) and
+still reads 2.27 overall with a worst pixel of 201, and the whole of it is in the item
+rows: title 1.09, item rows 5.37, lower band 1.00. One card is a failure, not a
+phenomenon.
+
+Reported by the reconstruction worker, 15 Dec, from the served films.
+
+## A pre-alignment film cannot be rebuilt without moving that line
+
+`/book/ahastack/astro/index/` serves a film (194.851 s) whose cards print the
+English title line flush left. Its spec, rebuilt to sum to the film exactly, now
+renders that line flush right, so the spec can describe the film but a rebuild
+from it would print a different card than the one a reader has seen. Nothing is
+wrong with the served card: the words, the size and the kicker are right, and the
+gate compares the closing frame, which reproduces at 1.04 mean with a worst pixel
+of 4.
+
+So this is the same shape as the byline debt, with one difference that matters:
+no rebuild of this film should be taken as equivalent to what serves until the
+line's alignment is decided for both templates at once (see the entry above).
+
+Reported by the reconstruction worker, 15 Dec.
