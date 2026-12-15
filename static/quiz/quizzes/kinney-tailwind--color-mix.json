@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ما `color-mix()`؟",
       "options": [
+        "دالة JavaScript للخلط",
+        "صنف Tailwind جاهز للخلط",
         "دالة CSS لخلط الألوان",
-        "متغيّر CSS",
-        "صنف Tailwind",
-        "دالة JavaScript"
+        "متغيّر CSS مخصّص للون"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«`color-mix()` هي دالة CSS لخلط الألوان. يستخدم Tailwind 4 داخليًا لكل **opacity modifiers (مُعدِّلات الشفافية)**.»"
     },

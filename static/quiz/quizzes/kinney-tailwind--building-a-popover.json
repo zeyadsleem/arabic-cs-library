@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أي واجهة أصلية يستخدم المثال؟",
       "options": [
-        "Fetch API",
-        "Dialog API",
+        "Dialog API لعرض النافذة",
+        "History API للتنقل بين الصفحات",
         "native Popover API",
-        "History API"
+        "Fetch API لجلب البيانات"
       ],
       "answer": [
         "2"
