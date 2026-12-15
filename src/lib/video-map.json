@@ -467,22 +467,22 @@
     },
     "/book/database-foundations/model-logisch-oefeningen/index/": {
       "label": "الفيديو السابع عشر · نموذج البيانات المنطقي: تمارين",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--model-logisch-oefeningen--index-0d97448e.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--model-logisch-oefeningen--index-v2.mp4",
       "poster": "/media/database-foundations/model-logisch-oefeningen--index-poster.jpg",
       "captions": "/media/database-foundations/model-logisch-oefeningen--index.ar.vtt",
-      "duration": "2:05",
-      "bytes": 3716427,
-      "sha256": "0d97448e4d654c3772912b7336ac288580f0c34fc01a9d3475aa780ac870fbcd",
+      "duration": "2:06",
+      "bytes": 3811576,
+      "sha256": "ba52d2dccfd55f0434999f560f7c9e5793469d73d75532a5d4b6c505620c2188",
       "added": "2026-12-14"
     },
     "/book/database-foundations/model-vraag-naar-data/index/": {
       "label": "الفيديو الرابع · من السؤال إلى البيانات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--model-vraag-naar-data--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--model-vraag-naar-data--index-v2.mp4",
       "poster": "/media/database-foundations/model-vraag-naar-data--index-poster.jpg",
       "captions": "/media/database-foundations/model-vraag-naar-data--index.ar.vtt",
       "duration": "3:40",
-      "bytes": 5559806,
-      "sha256": "b13349b208aec30cb321bd27782a0425331de918be33e26e35d1a514107a90aa",
+      "bytes": 5603728,
+      "sha256": "1b182f4520f038629529fd37cc459e6ec81aec2053cafb00bd91dfc61e9647fa",
       "added": "2026-12-12"
     },
     "/book/database-foundations/sql-csv/index/": {
@@ -527,12 +527,12 @@
     },
     "/book/database-foundations/sql-intro/index/": {
       "label": "الفيديو الثالث · مقدمة إلى SQL",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-intro--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-intro--index-v2.mp4",
       "poster": "/media/database-foundations/sql-intro--index-poster.jpg",
       "captions": "/media/database-foundations/sql-intro--index.ar.vtt",
       "duration": "2:47",
-      "bytes": 4721552,
-      "sha256": "1dc0c06f89f2acca9ee079693e018e5ea3224453c8673eb9d2ae315504dc0cad",
+      "bytes": 4775304,
+      "sha256": "f9a87f1cdbf9d30fdf76ea274eb9fd9883ef9aa5900922660a731f5cbca3705f",
       "added": "2026-12-12"
     },
     "/book/database-foundations/sql-limit/index/": {
@@ -557,22 +557,22 @@
     },
     "/book/database-foundations/sql-outerjoin/index/": {
       "label": "الفيديو الخامس عشر · وصل الجداول باستخدام OUTER JOIN",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-outerjoin--index-b998ee04.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-outerjoin--index-v2.mp4",
       "poster": "/media/database-foundations/sql-outerjoin--index-poster.jpg",
       "captions": "/media/database-foundations/sql-outerjoin--index.ar.vtt",
       "duration": "2:33",
-      "bytes": 4084327,
-      "sha256": "b998ee0485d892072ddea6c046a70fc0eed6c4faa24d7969852cb95589f06433",
+      "bytes": 4158017,
+      "sha256": "07f5fbe0a8ed502816d2bd2b728452dbfc503c31f1049760d20d0b32cada0a25",
       "added": "2026-12-13"
     },
     "/book/database-foundations/sql-pgadmin/index/": {
       "label": "الفيديو الثاني · تثبيت pgAdmin",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-pgadmin--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-pgadmin--index-v2.mp4",
       "poster": "/media/database-foundations/sql-pgadmin--index-poster.jpg",
       "captions": "/media/database-foundations/sql-pgadmin--index.ar.vtt",
       "duration": "2:50",
-      "bytes": 4292832,
-      "sha256": "bf5b10a7539546f4bd9d26f2c40c29c4a9a6b71708163e215dabb89c711dad00",
+      "bytes": 4345299,
+      "sha256": "ce17a80dee9f87e87449730764da938d71db880ce2535a9f80850de4efda67c6",
       "added": "2026-12-12"
     },
     "/book/database-foundations/sql-select/index/": {
@@ -3108,12 +3108,12 @@
     },
     "/book/database-foundations/sql-kookclub/index/": {
       "label": "الفصل الثالث والعشرون · تمارين نادي الطبخ",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-kookclub--index-4ac2a066.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-kookclub--index-v2.mp4",
       "poster": "/media/database-foundations/sql-kookclub--index-poster.jpg",
       "captions": "/media/database-foundations/sql-kookclub--index.ar.vtt",
       "duration": "2:57",
-      "bytes": 4918946,
-      "sha256": "4ac2a0663978e2a5f25436ca11cdd0f54a62c5e232a202447ec2af5cd88fc393",
+      "bytes": 4984315,
+      "sha256": "aebaedaa93e60b4304918a9ff052cf821165f4d74909e47e3a1aac736e1ddad4",
       "added": "2026-12-14"
     },
     "/book/ostep/threads-locks/index/": {
