@@ -1,0 +1,50 @@
+# The 48 gate scripts that no npm chain reaches, run at 7b2ef779 on 15 Dec.
+# red: exits non-zero. report: exits 0 and prints findings. green: exits 0 with none.
+# suspect: exits 0 but the output says it measured nothing. Counts are the script own.
+script	colour	count	example
+scripts/video/check_licence_per_video.py	red	323	FAIL /book/backend-first-principles/auth/index/ - card does not print the book's credit line
+scripts/check-licence-cards.py	red	358 of 446 cards	cards failing: 358 of 446 (374 requirement(s) unmet)
+scripts/check-mcs.mjs	red	160	FAIL ch01-what-is-a-proof--sec-axiomatic-method.md
+scripts/check-term-collisions.mjs --all	red	24 courses	24 course(s) give one Arabic name to more than one English term
+scripts/check-glossary-pointers.mjs --all	red	106+15+20	other number 106 (99 by skeleton), suspicious 15, headword absent 20, stub page 3
+scripts/check-glosses.mjs --all	red	see output	content/patterns-dev/vue--container-presentational.md:24 Arabic-first bold
+scripts/check-labels.mjs	report	181	- backend-first-principles-benefits-p10 -> /book/backend-first-principles/http/index/
+scripts/video/check_card_titles.py	report	153 of 443	443 closing cards with a destination: 280 agree, 153 differ, 10 unreadable
+scripts/video/check_closing_forward.py	report	5	- devops-roadmap-general-faq-p11: closes general onto the earlier chapter getting-started
+scripts/check-spans.mjs	report	32	53 course(s): 44 clean, 9 with hits, 32 hit(s)
+scripts/video/check_spec_pages.py	report	1 book	books affected: hono 1
+scripts/video/check_labels.py	suspect	447 no page	447 rows: 0 agree, 0 differ, 0 no block, 447 no page - it found no page for any row
+scripts/audit-content.mjs	green	0	Code fences with literal escape text: 0
+scripts/check-anchors.mjs	green	0	every in-page anchor resolves
+scripts/check-archive-objects.mjs	green	0	447 row(s), every named object is in its item
+scripts/check-backend-first-principles.mjs	green	0	134 lessons: 134 pass
+scripts/check-conflict-markers.mjs	green	0	0 file(s) with conflict markers
+scripts/check-glossary-slices.mjs	green	0	1 glossary file, nothing to compare
+scripts/check-go-production.mjs	green	0	37 lessons, 37 ready
+scripts/check-go-tasker.mjs	green	0	50 pages pass
+scripts/check-hashes.mjs	green	0	447 entries, all 64 lowercase hex
+scripts/check-headings.mjs	green	0	52 clean, 0 with violations
+scripts/check-kinney.mjs	green	0	864 page(s): 864 pass
+scripts/check-licences-table.py	green	0	53 rows agree with the tree (446 closing cards across 52 books)
+scripts/check-links.mjs	green	0	Unresolved internal references: 0
+scripts/check-mooc.mjs	green	0	89 page(s): 89 pass
+scripts/check-quiz-order.mjs	green	0	no position or per-page pattern to exploit
+scripts/check-quiz-vocabulary.mjs	green	0	report table only
+scripts/check-quiz.mjs	green	0 errors	warnings only, exits 0 on warnings
+scripts/check-quizzes.mjs	green	0	53 clean, 0 with errors
+scripts/check-study-path.mjs	green	0	8 stages, 25 steps, every unit in manifest.json
+scripts/check-tanstack.mjs	green	0	55 pages pass
+scripts/check-video.mjs	green	0	closing destinations that do not resolve: 0
+scripts/video/check_archive_matches_map.py	green	0	447 agree, 0 differ
+scripts/video/check_media_present.py	green	0	884 static path(s), 884 present
+scripts/video/check_rows_have_specs.py	green	0	0 problems (38 rows known without a spec)
+scripts/video/check_src_host.py	green	0	447 row(s), 0 off the archive
+scripts/video/check_spec_against_film.py	green	0	no changed spec in this diff, nothing to compare
+scripts/check-foreign-tokens.mjs --all	green	0	report only: glued tokens listed, exits 0
+scripts/check-term-coverage.mjs 500-lines	green	0	report only
+scripts/check-term-variants.mjs --all	green	0	drift 0, glossary 0
+scripts/check-token-damage.mjs kinney	green	0	1728 page(s), no damaged token
+scripts/check-bundle.py	works	refuses	REFUSE: tip already contained; it inspects and refuses as designed
+scripts/prepush.sh	sane, blocked here	-	fails at pnpm install --frozen-lockfile in this sandbox; the script itself is current
+scripts/check-release-assets.mjs	needs inputs	-	pass --tsv with column numbers, or --names-file
+scripts/video/check_posters.py	needs time	-	runs as python3 -m scripts.video.check_posters; did not finish in 120 s here
