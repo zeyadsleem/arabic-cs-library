@@ -42,9 +42,9 @@
       "prompt": "أيّ واجهات متصفح تُذكر كأمثلة في الصفحة؟",
       "options": [
         "matchMedia وnavigator.clipboard وNotification.permission",
-        "fetch وWebSocket وlocalStorage",
-        "IntersectionObserver وWebGL وAudio",
-        "geolocation وcrypto وBluetooth"
+        "IntersectionObserver وWebGL وAudio وCanvas وWebRTC",
+        "fetch وWebSocket وlocalStorage وIndexedDB وCookies",
+        "geolocation وcrypto وBluetooth وUSB وWebUSB في المتصفح"
       ],
       "answer": [
         "0"

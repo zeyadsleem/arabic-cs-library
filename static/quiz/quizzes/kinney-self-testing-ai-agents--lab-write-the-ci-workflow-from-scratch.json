@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما مسار ملف سير العمل المطلوب؟",
       "options": [
-        "`package.json`",
+        "`playwright.config.ts` في الجذر",
+        "`.gitlab-ci.yml` في جذر المستودع",
         "`.github/workflows/main.yml`",
-        "`playwright.config.ts`",
-        "`.gitlab-ci.yml`"
+        "`package.json` في جذر المستودع"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«أنشئ `.github/workflows/main.yml` في مستودع Shelf، وتنقّل في كل مهمة مع إبقاء هذا الدرس مفتوحًا بجانبك.»"
     },
