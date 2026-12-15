@@ -1,5 +1,5 @@
 ---
-title: "Class Hierarchies (تراكيب الأصناف)"
+title: "Class Hierarchies (هرميات الأصناف)"
 ---
 
 > **أهداف التعلّم**

@@ -3,7 +3,7 @@
     {
       "key": "frontmatter",
       "title": "Front Matter",
-      "titleAr": "مقدمات الكتاب",
+      "titleAr": "الدافع",
       "sections": [
         {
           "slug": "index",
@@ -15,7 +15,7 @@
     {
       "key": "beazley",
       "title": "Beazley's Last Statement",
-      "titleAr": "التصريح الأخير لبيزلي",
+      "titleAr": "قضية بيزلي",
       "sections": [
         {
           "slug": "index",
@@ -27,7 +27,7 @@
     {
       "key": "innocence",
       "title": "Claims of Innocence",
-      "titleAr": "ادّعاءات البراءة",
+      "titleAr": "براءة محتملة",
       "sections": [
         {
           "slug": "index",

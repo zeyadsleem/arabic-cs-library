@@ -1,10 +1,8 @@
 ---
-title: "The Beazley Case (التصريح الأخير لبيزلي)"
+title: "The Beazley Case (قضية بيزلي)"
 lang: ar
 source: https://selectstarsql.com/beazley.html
 ---
-
-## The Beazley Case (قضية بيزلي)
 
 في عام 1994، أطلق Napoleon Beazley النار على رجل الأعمال John Luttig، البالغ 63 عامًا، في مرآب سيارته أثناء محاولته سرقة سيارة العائلة. ولأنه كان قد ناهز الثامنة عشرة بقليل وقت القتل، أشعلت قضية بيزلي جدلًا حادًا حول عقوبة الإعدام بحق الأحداث. وبعد ثلاث سنوات من إعدام بيزلي، حظرت المحكمة العليا إعدام الجناة الذين كانوا دون الثامنة عشرة وقت ارتكاب جريرتهم ([Roper v Simmons, 2005](https://en.wikipedia.org/wiki/Roper_v._Simmons)).
 

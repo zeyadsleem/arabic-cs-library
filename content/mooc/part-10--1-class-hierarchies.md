@@ -1,5 +1,5 @@
 ---
-title: "Class Hierarchies (تراكيب الأصناف)"
+title: "Class Hierarchies (هرميات الأصناف)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-10/1-class-hierarchies"
 ---

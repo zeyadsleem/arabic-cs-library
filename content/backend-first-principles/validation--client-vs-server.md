@@ -1,5 +1,5 @@
 ---
-title: "Client validation for people, server validation for integrity (تحقق الواجهة لطيف، وتحقق الخادم أمان)"
+title: "Client validation for people, server validation for integrity (تحقق الواجهة للناس، وتحقق الخادم لسلامة البيانات)"
 lang: ar
 source: "https://www.youtube.com/watch?v=qedj_JjjL-U&t=2333s"
 ---

@@ -1,5 +1,5 @@
 ---
-title: "Invalidation, staleness and the tradeoffs (الصلاحية والتخلّص من القديم: مقايضات الذاكرة المؤقتة)"
+title: "Invalidation, staleness and the tradeoffs (الإبطال والتقادم: مقايضات التخزين المؤقت)"
 lang: ar
 source: "https://www.youtube.com/watch?v=estH64OkwxU&t=2280s"
 ---

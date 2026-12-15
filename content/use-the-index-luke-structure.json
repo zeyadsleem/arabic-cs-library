@@ -63,7 +63,7 @@
     {
       "key": "sql-where-clause",
       "title": "The Where Clause",
-      "titleAr": "بند where",
+      "titleAr": "بند WHERE",
       "sections": [
         {
           "slug": "index",

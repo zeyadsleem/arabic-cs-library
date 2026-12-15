@@ -1,5 +1,5 @@
 ---
-title: "Multipart uploads: why one PUT is not enough (معرّف الرفع: خطوتان بدل خطوة)"
+title: "Multipart uploads: why one PUT is not enough (الرفع متعدد الأجزاء: لماذا لا يكفي PUT واحد)"
 ---
 
 ## What remains from the first part (ما بقي من الجزء الأول)
