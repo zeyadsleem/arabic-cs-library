@@ -8,7 +8,7 @@
     "dev": "pnpm content && vite dev",
     "build": "node scripts/import-frontend-architecture.mjs && node scripts/build-go-tour.mjs && node scripts/build-hono.mjs && node scripts/build-better-auth.mjs && node scripts/build-mooc.mjs && node scripts/build-kinney.mjs && node scripts/build-tanstack.mjs && node scripts/build-go-production.mjs && node scripts/build-go-tasker.mjs && node scripts/build-backend-first-principles.mjs && node scripts/build-content.mjs && node scripts/check-duplicate-titles.mjs && node --max-old-space-size=6144 node_modules/vite/bin/vite.js build",
     "preview": "vite preview",
-    "content": "node scripts/import-frontend-architecture.mjs && node scripts/build-go-tour.mjs && node scripts/build-hono.mjs && node scripts/build-better-auth.mjs && node scripts/build-mooc.mjs && node scripts/build-kinney.mjs && node scripts/build-tanstack.mjs && node scripts/build-go-production.mjs && node scripts/build-go-tasker.mjs && node scripts/build-backend-first-principles.mjs && node scripts/build-content.mjs && node scripts/check-duplicate-titles.mjs && node scripts/check-row-objects.mjs && node scripts/check-spent-names.mjs",
+    "content": "node scripts/import-frontend-architecture.mjs && node scripts/build-go-tour.mjs && node scripts/build-hono.mjs && node scripts/build-better-auth.mjs && node scripts/build-mooc.mjs && node scripts/build-kinney.mjs && node scripts/build-tanstack.mjs && node scripts/build-go-production.mjs && node scripts/build-go-tasker.mjs && node scripts/build-backend-first-principles.mjs && node scripts/build-content.mjs && node scripts/check-duplicate-titles.mjs && node scripts/check-row-objects.mjs && node scripts/check-spent-names.mjs && npm run check:specs",
     "build:go-browser": "node scripts/build-go-browser.mjs",
     "build:kinney": "node scripts/build-kinney.mjs",
     "audit:content": "node scripts/audit-content.mjs --check",
@@ -47,7 +47,8 @@
     "check:assets": "node scripts/check-release-assets.mjs --allow-absent",
     "check:hashes": "node scripts/check-hashes.mjs",
     "check:row-objects": "node scripts/check-row-objects.mjs",
-    "check:path": "node scripts/check-study-path.mjs"
+    "check:path": "node scripts/check-study-path.mjs",
+    "check:specs": "python3 scripts/video/check_spec.py --no-heads --bylines video/specs/*/*.json"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",

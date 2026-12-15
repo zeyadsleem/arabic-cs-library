@@ -367,7 +367,22 @@ def strict_bylines(base=None):
                              capture_output=True, text=True, check=True).stdout
     except (OSError, subprocess.CalledProcessError):
         return set()
-    return {os.path.abspath(x.strip()) for x in out.splitlines() if x.strip().endswith(".json")}
+    return {repo_path(x.strip()) for x in out.splitlines() if x.strip().endswith(".json")}
+
+
+def repo_path(path):
+    """A path as git names it, resolved against the repository root, not the CWD.
+
+    Both sides of the comparison go through this. Resolving against the CWD would
+    match when the script runs from the repo root and silently stop matching when it
+    runs from anywhere else, which is the failure mode that looks like a green gate.
+    """
+    try:
+        top = subprocess.run(["git", "rev-parse", "--show-toplevel"],
+                             capture_output=True, text=True, check=True).stdout.strip()
+    except (OSError, subprocess.CalledProcessError):
+        top = os.getcwd()
+    return os.path.relpath(os.path.abspath(path), top).replace(os.sep, "/")
 
 
 def reviewed_closing_titles():
@@ -724,7 +739,7 @@ def main(argv=None):
             # closing card names the destination's subject, not only its place.
             byline_findings = qc.gate_closing_byline(
                 spec, BylineTargets(PageTitleArabic(titles), PageLabels()))
-            if os.path.abspath(path) in strict:
+            if repo_path(path) in strict:
                 # This spec is in the bundle's diff: a card that names the wrong page
                 # stops the build rather than waiting in a report.
                 found += byline_findings
