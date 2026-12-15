@@ -47,15 +47,15 @@
     }
   }
 
-  /** The last element of the exercise that starts at this heading. */
-  function groupEnd(heading) {
-    var last = heading;
+  /** The elements of the exercise that starts at this heading. */
+  function groupNodes(heading) {
+    var nodes = [];
     var node = heading.nextElementSibling;
     while (node && node.tagName !== 'H2' && node.tagName !== 'H3') {
-      last = node;
+      nodes.push(node);
       node = node.nextElementSibling;
     }
-    return last;
+    return nodes;
   }
 
   function copyBlock(heading, value) {
@@ -157,28 +157,43 @@
   }
 
   function place(heading) {
+    var nodes = groupNodes(heading);
+    var answer = null;
+    var last = null;
+    for (var index = 0; index < nodes.length; index += 1) {
+      var node = nodes[index];
+      last = node;
+      if (!answer && node.classList && node.classList.contains('answer')) answer = node;
+    }
+
     var block = build(heading);
     if (!block) return;
     // The draft sits under the question and above the answer, so the reader
     // writes before the page can tell them; on a judged exercise, which has no
     // answer, it sits at the end of the exercise.
-    var end = groupEnd(heading);
-    var answer = null;
-    for (var node = heading.nextElementSibling; node && node !== end.nextElementSibling; node = node.nextElementSibling) {
-      if (node.classList && node.classList.contains('answer')) {
-        answer = node;
-        break;
-      }
-    }
     if (answer) answer.parentNode.insertBefore(block, answer);
-    else end.parentNode.insertBefore(block, end.nextElementSibling);
+    else if (last) last.parentNode.insertBefore(block, last.nextElementSibling);
+    else heading.parentNode.insertBefore(block, heading.nextElementSibling);
     heading.dataset.practice = '1';
   }
 
+  /** Only a book page can carry an exercise; everywhere else this is a no-op. */
+  function onBookPage() {
+    return location.pathname.indexOf('/book/') !== -1;
+  }
+
+  /** An exercise page says so in its own title, which is what tells it apart
+   *  from a lesson that happens to carry a note. */
+  function isExercisePage() {
+    return /تمارين|exercises/i.test(document.title || '');
+  }
+
   function scan() {
+    if (!onBookPage()) return;
+    if (!isExercisePage()) return;
     var content = document.querySelector('.reader-content');
     if (!content) return;
-    if (!content.querySelector('.answer, .exercise-task')) return;
+    if (!content.querySelector('.answer, .exercise-task, .note')) return;
     var headings = content.querySelectorAll('h3');
     for (var index = 0; index < headings.length; index += 1) {
       var heading = headings[index];
@@ -191,6 +206,10 @@
     scan();
     var pending = null;
     var observer = new MutationObserver(function () {
+      // Outside a book page nothing is scheduled at all: the observer stays
+      // connected to catch a client-side navigation into a book, and costs one
+      // string test until then.
+      if (!onBookPage()) return;
       window.clearTimeout(pending);
       pending = window.setTimeout(scan, 200);
     });
