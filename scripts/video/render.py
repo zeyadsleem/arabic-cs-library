@@ -14,6 +14,7 @@ import hashlib
 import os
 import re
 import subprocess
+import time
 
 CHROME = os.environ.get("CHROME", "google-chrome")
 SCALE = 1.25          # render at 2400x1350, downscale to 1080p: keeps type crisp
@@ -182,10 +183,54 @@ def _inject(html: str) -> str:
                         + "</body>")
 
 
+_SUBREAPER_SET = False
+
+
+def _become_subreaper():
+    """Make this process the reaper of last resort for anything chrome orphans.
+
+    A zombie is not a process that outlived its parent; it is a dead child nobody has
+    called wait on. Chrome forks a zygote and a crashpad handler, and when the chrome
+    we started exits, those grandchildren are re-parented to PID 1 - which in this
+    container is runch-agent and does not reap - so they stay in the table forever.
+    PR_SET_CHILD_SUBREAPER makes orphans re-parent to us instead, and then the drain
+    below can wait on them. Killing the group does not help: killpg makes the zombies,
+    it does not reap them.
+    """
+    global _SUBREAPER_SET
+    if _SUBREAPER_SET:
+        return
+    try:
+        import ctypes
+        libc = ctypes.CDLL("libc.so.6", use_errno=True)
+        libc.prctl(36, 1, 0, 0, 0)   # PR_SET_CHILD_SUBREAPER
+    except OSError:
+        pass
+    _SUBREAPER_SET = True
+
+
+def _drain_orphans():
+    """Reap every dead child we are now the parent of, without blocking."""
+    while True:
+        try:
+            pid, _ = os.waitpid(-1, os.WNOHANG)
+        except ChildProcessError:
+            return
+        if pid == 0:
+            return
+
+
 def _chrome(args, timeout=90):
-    return subprocess.run(
+    _become_subreaper()
+    res = subprocess.run(
         [CHROME, "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
-         *args], capture_output=True, text=True, timeout=timeout)
+         "--disable-crashpad", *args], capture_output=True, text=True, timeout=timeout)
+    _drain_orphans()
+    # A handler that chrome forked can die a moment after the parent exits, so one
+    # drain can miss it. A second pass after a short pause catches the stragglers.
+    time.sleep(0.3)
+    _drain_orphans()
+    return res
 
 
 def card_hash(html: str) -> str:
