@@ -54,6 +54,41 @@ the committed structure file, which a full build reproduces:
 - mooc, kinney, tanstack, go-production, go-tasker, go-tour, better-auth,
   frontend-architecture: their own build scripts under `scripts/`
 
+## Who owns which field
+
+A structure file holds two kinds of title, and for a generated book they can have
+two different owners. A label edit that does not reach the owner is overwritten by
+the next build, silently, and the page and its label part company again.
+
+The list below is the `content` script in package.json, read line by line: a
+script is in the table when that chain runs it and it writes a structure file.
+`build-content` reads structure files and writes none; `build-go-tour` and
+`build-better-auth` are in the chain and write none. Eight scripts in the chain
+write one, and between them they cover nine books, because `build-tanstack.mjs`
+runs over two.
+
+| book | writes the chapter label (`titleAr`) | writes the section titles | a hand edit to the label |
+| --- | --- | --- | --- |
+| frontend-architecture | `import-frontend-architecture.mjs`, from its module labels | the same script | overwritten |
+| hono | `HONO_CHAPTERS` in `scripts/lib/hono-chapters.mjs`, via `build-hono.mjs` | the page translations | overwritten |
+| mooc | `MOOC_CHAPTERS` in `scripts/lib/mooc-translation.mjs`, via `build-mooc.mjs` | the page translations | overwritten |
+| backend-first-principles | `videos[].titleAr` in `content-src/backend-first-principles/plan.json`, via `build-backend-first-principles.mjs` | the page titles | overwritten |
+| kinney | nobody: hand-maintained | `build-kinney.mjs`, from the page translations | survives a build |
+| tanstack-router | nobody: hand-maintained | `build-tanstack.mjs` | survives a build |
+| tanstack-form | nobody: hand-maintained | `build-tanstack.mjs`, the same script | survives a build |
+| go-production | nobody: hand-maintained | `build-go-production.mjs` | survives a build |
+| go-tasker | nobody: hand-maintained | `build-go-tasker.mjs` | survives a build |
+
+A book not in this table has no builder in the `content` chain writing its
+structure file, so its structure file is hand-maintained whole.
+
+The row that bit us on 15 December was mooc: the label lived in a constant in a
+file nobody would think to open, so a page was renamed and its label was not, and
+both looked fixed. frontend-architecture was missed in the first draft of this
+table because nobody thought of its importer as a builder. Before editing a
+chapter label, find its owner here; if the owner is a script or a constant, edit
+that.
+
 ## A Latin name is a name
 
 A page whose name is a proper noun keeps that name. `Hono`, `API`,
