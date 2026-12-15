@@ -1057,3 +1057,24 @@ is MIT. It is deliberately not a row in `video/closing-card-rebuilds.tsv`,
 because that table is keyed by spec path and scene id and there is no scene to
 key on - a row there would have to name a scene the spec does not contain. It is
 one page, so it is recorded here rather than in a new table with one row in it.
+
+## One card names its subject in three fields, and nothing makes them agree (15 Dec)
+
+A closing card can name the same thing in its header band, its headline and its byline, and no
+check compares those three against each other. Two worked cases, both read from the delivered
+frames at f06a2eb3:
+
+kinney `figma--index` and `full-stack-typescript--index`. The header band prints
+المحاضرة 5 من 16 and المحاضرة 6 من 16; the byline prints Steve Kinney · الدورة الخامسة في هذا
+الكتاب and الدورة السادسة. One card calls the same unit a محاضرة and a دورة, two words for the
+same thing, in two fields. A reader is left to work out whether the book is organised in lectures
+or in courses.
+
+database-foundations `model-logisch-oefeningen`. The headline prints النموذج المادي and the byline
+prints الفيديو التاسع عشر · النموذج المادي للبيانات, so the page is named short in one field and
+long in another, and the destination's own spec title is a third form, النموذج المادي للبيانات
+(Physical data model).
+
+The pattern is a field-level gap rather than a card-level fault, so it is recorded here as
+mechanical-fields evidence and not put on the re-cut queue: a template that requires each field to
+be filled cannot notice two of them naming one thing differently. (main, 15 Dec 02:57)
