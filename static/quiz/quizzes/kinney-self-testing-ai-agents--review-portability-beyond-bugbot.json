@@ -41,9 +41,9 @@
       "difficulty": 2,
       "prompt": "أيّ أدوات مراجعة تُذكر كأمثلة على الهيكل نفسه؟",
       "options": [
-        "Greptile وGraphite وQodo",
-        "Sourcery وCodacy وSonar",
-        "Dependabot وRenovate وSnyk",
+        "Greptile وGraphite وQodo وSourcegraph",
+        "Dependabot وRenovate وSnyk وTrivy معًا",
+        "Sourcery وCodacy وSonar وCodeClimate",
         "Cursor Bugbot وGitHub Copilot وCodex"
       ],
       "answer": [

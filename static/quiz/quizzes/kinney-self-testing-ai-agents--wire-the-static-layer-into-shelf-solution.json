@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "ما الكتلتان الموجودتان في `eslint.config.js`؟",
       "options": [
-        "لا كتل مخصّصة",
-        "كتلة Prettier فقط",
+        "كتلتان من `no-unused-vars` في الملف",
+        "لا كتل مخصّصة إطلاقًا في الملف كله",
         "كتلتان من `no-restricted-syntax`",
-        "كتلتان من `no-unused-vars`"
+        "كتلة Prettier فقط لا غير في الملف"
       ],
       "answer": [
         "2"
@@ -41,13 +41,13 @@
       "difficulty": 2,
       "prompt": "ما الجزء الأول في الحل؟",
       "options": [
+        "إعداد gitleaks في المستودع",
         "قواعد ESLint المخصصة",
-        "إعداد Lefthook",
-        "إعداد gitleaks",
-        "إعداد knip"
+        "إعداد knip في المستودع",
+        "إعداد Lefthook في المستودع"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "يبدأ الحل بقسم «Part 1: custom ESLint rules (الجزء 1: قواعد ESLint المخصصة)»، ثم يستعرض بقية الطبقة الساكنة جزءًا جزءًا."
     }

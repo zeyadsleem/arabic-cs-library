@@ -42,9 +42,9 @@
       "prompt": "أيّ مزوّدي مصادقة يذكرهم الدرس؟",
       "options": [
         "Google OAuth وOkta وAuth0 وMicrosoft",
-        "Firebase وSupabase وClerk",
-        "GitHub وGitLab وBitbucket",
-        "Keycloak وLDAP وSAML فقط"
+        "GitHub وGitLab وBitbucket وGitea معًا",
+        "Firebase وSupabase وClerk وAuth0 معًا",
+        "Keycloak وLDAP وSAML فقط لا غير في المشروع"
       ],
       "answer": [
         "0"
