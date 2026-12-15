@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "App - Hono (التطبيق: Hono)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · App - Hono (فصلًا فصلًا · التطبيق)",
+  "head_right": "Chapter by chapter · App - Hono",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -15,7 +15,7 @@
   ],
   "poster": {
     "scene": 0,
-    "at": 4.2
+    "at": 3.864
   },
   "provenance": {
     "page": "content-src/hono/api--hono.md",
@@ -28,11 +28,9 @@
       "id": "hono-api-p01",
       "eyebrow": "واجهة البرمجة",
       "eyebrow_en": "API",
-      "title": "التطبيق: Hono",
-      "title_en": "App - Hono",
+      "title": "App - Hono",
+      "title_en": "",
       "title_px": 112,
-      "byline": "الكائن الأول الذي يُستورد ويُستخدم إلى آخر سطر",
-      "lede": "كل ما تبنيه في هونو يبدأ من كائن واحد، واثنتي عشرة دالة عليه.",
       "stats": [
         {
           "value": "12",
@@ -210,14 +208,15 @@
       "id": "hono-api-p10",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "هونو لوكلاء البرمجة",
+      "title": "Hono لوكلاء البرمجة",
       "title_en": "Hono for Coding Agents",
       "title_px": 88,
-      "byline": "الفيديو الثامن · هونو لوكلاء البرمجة",
+      "byline": "الصفحة التالية · Hono لوكلاء البرمجة",
       "url": "/book/hono/agents/index/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الفصل الأخير ننظر إلى هونو من الجهة الأخرى: كيف يُقرأ إطار صغير بواجهة معيارية، وما الذي أضافه الفريق ليجعل عمل الوكيل أدق."
+      "narration": "وفي الفصل الأخير ننظر إلى هونو من الجهة الأخرى: كيف يُقرأ إطار صغير بواجهة معيارية، وما الذي أضافه الفريق ليجعل عمل الوكيل أدق.",
+      "note_px": 16
     }
   ]
 }

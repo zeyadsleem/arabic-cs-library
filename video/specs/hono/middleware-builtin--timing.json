@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "Server-Timing Middleware (البرمجية الوسيطة Server-Timing)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · Server-Timing (فصلًا فصلًا · Server-Timing)",
+  "head_right": "Chapter by chapter · Server-Timing Middleware (فصلًا فصلًا · البرمجية الوسيطة ⁦Server-Timing⁩)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -14,7 +14,8 @@
     1080
   ],
   "poster": {
-    "scene": 0
+    "scene": 0,
+    "at": 3.395
   },
   "provenance": {
     "page": "content-src/hono/middleware-builtin--timing.md",
@@ -27,10 +28,9 @@
       "id": "hono-timing-p01",
       "eyebrow": "الوسائط المدمجة",
       "eyebrow_en": "Built-in middleware",
-      "title": "البرمجية الوسيطة Server-Timing",
-      "title_en": "Server-Timing middleware",
-      "title_px": 92,
-      "byline": "مقاييس الأداء في الترويسات",
+      "title": "البرمجية الوسيطة ⁦Server-Timing⁩",
+      "title_en": "Server-Timing Middleware",
+      "title_px": 72,
       "reveal_at": "auto",
       "narration": "وسيطة Server-Timing تقدّم مقاييس الأداء في ترويسات الاستجابة."
     },
@@ -80,9 +80,10 @@
       "title_px": 96,
       "byline": "الصفحة التالية · وسيط الشرطة المائلة الزائدة",
       "url": "/book/hono/middleware-builtin/trailing-slash/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى وسيط الشرطة المائلة الزائدة."
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط الشرطة المائلة الزائدة.",
+      "note_px": 16
     }
   ]
 }

@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "Method Override Middleware (وسيط تجاوز الطريقة)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · Method Override (فصلًا فصلًا · تجاوز الطريقة)",
+  "head_right": "Chapter by chapter · Method Override Middleware (فصلًا فصلًا · وسيط تجاوز الطريقة (Method Override))",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -28,10 +28,9 @@
       "id": "hono-mo-p01",
       "eyebrow": "الوسائط المدمجة",
       "eyebrow_en": "Built-in middleware",
-      "title": "وسيط تجاوز الطريقة",
-      "title_en": "Method override",
+      "title": "وسيط تجاوز الطريقة (Method Override)",
+      "title_en": "Method Override Middleware",
       "title_px": 110,
-      "byline": "طريقة أخرى غير المطلوبة",
       "reveal_at": "auto",
       "narration": "هذا الوسيط ينفّذ معالج طريقة تختلف عن طريقة الطلب الفعلية، بحسب قيمة في النموذج أو الترويسة أو الاستعلام."
     },
@@ -81,9 +80,10 @@
       "title_px": 96,
       "byline": "الصفحة التالية · Mount",
       "url": "/book/hono/middleware-builtin/mount/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى وسيط التركيب."
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط التركيب.",
+      "note_px": 16
     }
   ]
 }

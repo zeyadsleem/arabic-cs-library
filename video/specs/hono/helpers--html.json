@@ -29,9 +29,8 @@
       "eyebrow": "المساعدات",
       "eyebrow_en": "Helpers",
       "title": "مساعد html",
-      "title_en": "The html helper",
+      "title_en": "html Helper",
       "title_px": 110,
-      "byline": "HTML داخل JavaScript",
       "reveal_at": "auto",
       "narration": "مساعد html يتيح كتابة HTML داخل قالب نصي في JavaScript بوسم اسمه html."
     },
@@ -81,9 +80,10 @@
       "title_px": 96,
       "byline": "الصفحة التالية · JWT",
       "url": "/book/hono/helpers/jwt/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى مساعد JWT."
+      "narration": "وفي الصفحة التالية ننتقل إلى مساعد JWT.",
+      "note_px": 16
     }
   ]
 }

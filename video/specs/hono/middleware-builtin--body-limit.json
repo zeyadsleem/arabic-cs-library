@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "Body Limit Middleware (البرمجية الوسيطة Body Limit)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · Body Limit (فصلًا فصلًا · Body Limit)",
+  "head_right": "Chapter by chapter · Body Limit Middleware (فصلًا فصلًا · البرمجية الوسيطة Body Limit)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -14,7 +14,8 @@
     1080
   ],
   "poster": {
-    "scene": 0
+    "scene": 0,
+    "at": 2.383
   },
   "provenance": {
     "page": "content-src/hono/middleware-builtin--body-limit.md",
@@ -28,9 +29,8 @@
       "eyebrow": "الوسائط المدمجة",
       "eyebrow_en": "Built-in middleware",
       "title": "البرمجية الوسيطة Body Limit",
-      "title_en": "Body limit middleware",
+      "title_en": "Body Limit Middleware",
       "title_px": 92,
-      "byline": "حدّ لحجم الجسم",
       "reveal_at": "auto",
       "narration": "هذه الوسيطة تحدّ حجم ملف جسم الطلب."
     },
@@ -80,9 +80,10 @@
       "title_px": 96,
       "byline": "الصفحة التالية · Cache",
       "url": "/book/hono/middleware-builtin/cache/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى وسيط التخزين المؤقت."
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط التخزين المؤقت.",
+      "note_px": 16
     }
   ]
 }

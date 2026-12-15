@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "ETag Middleware (برمجية وسيطة ETag)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · ETag (فصلًا فصلًا · ETag)",
+  "head_right": "Chapter by chapter · ETag Middleware (فصلًا فصلًا · برمجية وسيطة ETag)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -29,9 +29,8 @@
       "eyebrow": "الوسائط المدمجة",
       "eyebrow_en": "Built-in middleware",
       "title": "برمجية وسيطة ETag",
-      "title_en": "ETag middleware",
+      "title_en": "ETag Middleware",
       "title_px": 96,
-      "byline": "ترويسة ETag بسهولة",
       "reveal_at": "auto",
       "narration": "بهذه الوسيطة تضيف ترويسة ETag بسهولة إلى استجاباتك."
     },
@@ -81,9 +80,10 @@
       "title_px": 96,
       "byline": "الصفحة التالية · تقييد العناوين",
       "url": "/book/hono/middleware-builtin/ip-restriction/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى وسيط تقييد العناوين."
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط تقييد العناوين.",
+      "note_px": 16
     }
   ]
 }

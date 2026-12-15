@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "Timeout Middleware (برمجية وسيطة للمهلة)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · Timeout (فصلًا فصلًا · المهلة)",
+  "head_right": "Chapter by chapter · Timeout Middleware (فصلًا فصلًا · برمجية وسيطة للمهلة)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -14,7 +14,8 @@
     1080
   ],
   "poster": {
-    "scene": 0
+    "scene": 0,
+    "at": 2.146
   },
   "provenance": {
     "page": "content-src/hono/middleware-builtin--timeout.md",
@@ -28,9 +29,8 @@
       "eyebrow": "الوسائط المدمجة",
       "eyebrow_en": "Built-in middleware",
       "title": "برمجية وسيطة للمهلة",
-      "title_en": "Timeout middleware",
+      "title_en": "Timeout Middleware",
       "title_px": 104,
-      "byline": "مهلة قصوى للطلب",
       "reveal_at": "auto",
       "narration": "هذه الوسيطة تدير مهل الطلبات: تحدّد مدة قصوى للطلب، ويمكنك تحديد رد خطأ مخصص إن تجاوزها."
     },
@@ -80,9 +80,10 @@
       "title_px": 96,
       "byline": "الصفحة التالية · البرمجية الوسيطة Server-Timing",
       "url": "/book/hono/middleware-builtin/timing/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى وسيطة Server-Timing."
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيطة Server-Timing.",
+      "note_px": 16
     }
   ]
 }
