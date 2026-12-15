@@ -956,6 +956,22 @@ def gate_closing_byline(spec, page_titles):
     after the dot is judged here like any other, so the form is checked and not
     merely allowed. main ruled it on 15 Dec on pgexercises' timestamps card, the
     first card in the tree whose destination is in another book.
+
+    What this gate does with a finding, and what it is waiting for: it reports a
+    lead, and the build stays green. A card whose byline names the wrong page
+    therefore ships with a line in a report, and that is the honest description of
+    the gate today - do not read the paragraph above as "a wrong byline cannot
+    ship". It cannot become a failure yet, because the same widening reports 98
+    bylines at this tip that do not name the page they hand forward to (measured
+    15 Dec at c7a2c1ec with `check_spec --no-heads --bylines video/specs/*/*.json`;
+    it read 42 when the gate was widened and the number has grown as specs were
+    added). Failing the build on 98 would fail tomorrow morning and teach everyone
+    to bypass the gate, which is how a gate dies.
+
+    The flip point is exact: when the count reaches zero, this lead becomes a
+    failure in the same commit that clears the last one. That commit is the end of
+    the closing-card work, because the gate then refuses the next bad byline
+    instead of reporting it.
     """
     problems = []
     for scene in spec.get("scenes") or []:
