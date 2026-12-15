@@ -18,6 +18,22 @@ deployed. Three lists, as the reader sees them:
 Report only, exit 0. It reads a checkout of the built site, never the network, so
 it is cheap enough to run on demand and cannot fail a build.
 
+WHAT ITS "differ" LIST MEANS NOW (main's ruling, 15 Dec). A page prints its label
+through src/lib/video-label.js, which drops a film's production number from the
+front of the label and prints the name, so the page and the map deliberately
+differ on those rows: 367 of 463 rows differ by the dropped number and nothing
+else, and 96 print the stored label whole (chapter and part coordinates, plain
+names). Those 367 are a display rule, not a defect, and this report cannot tell
+them apart from a real one. Read a row in the differ list by asking whether the
+page's text is the map's text without its "الفيديو <ordinal> · " prefix; if it
+is, the row is fine.
+
+This report also cannot validate a label independently: both sides come from
+src/lib/video-map.json, so it catches a stale build, not a wrong name. Comparing
+the page against the display form instead would only move the tautology. The
+check that judges a name against something outside the map is
+scripts/check-labels.mjs, which reads the closing cards.
+
 Usage:
   python3 scripts/video/check_labels.py --site /path/to/gh-pages-checkout
   python3 scripts/video/check_labels.py --ref refs/tmp/gh-pages   (uses git show)
