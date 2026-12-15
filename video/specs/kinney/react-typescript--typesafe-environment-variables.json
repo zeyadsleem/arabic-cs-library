@@ -1,158 +1,158 @@
 {
-  "id": "kinney/react-typescript--typesafe-environment-variables",
-  "book": "kinney",
-  "title": "Type-Safe Environment Variables (متغيّرات بيئة آمنة الأنواع)",
-  "head_left": "React with TypeScript (React مع TypeScript)",
-  "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  },
-  "size": [
-    1920,
-    1080
-  ],
-  "fps": 30,
-  "version": 1,
-  "poster": {
-    "scene": 0
-  },
-  "provenance": {
-    "page": "content/kinney/react-typescript--typesafe-environment-variables.md",
-    "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
-    "head": "head_left and head_right are the chapter video's own.",
-    "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
-    "media_gate": "Code-card narration is written long enough for the 15 s floor, so no card needs tail silence.",
-    "closing": "points at the next section in the chapter's manifest order, named by its own title."
-  },
-  "scenes": [
+ "id": "kinney/react-typescript--typesafe-environment-variables",
+ "book": "kinney",
+ "title": "Type-Safe Environment Variables (متغيّرات بيئة آمنة الأنواع)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "version": 1,
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typesafe-environment-variables.md",
+  "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
+  "head": "head_left and head_right are the chapter video's own.",
+  "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
+  "media_gate": "Code-card narration is written long enough for the 15 s floor, so no card needs tail silence.",
+  "closing": "points at the next section in the chapter's manifest order, named by its own title."
+ },
+ "scenes": [
+  {
+   "id": "kinney-rtenv-p01",
+   "template": "title",
+   "title_px": 72,
+   "eyebrow": "متغيّرات بيئة آمنة الأنواع",
+   "eyebrow_en": "Type-safe env vars",
+   "title": "القيمة الغائبة تظهر قبل التشغيل",
+   "title_en": "Catch a missing value early",
+   "byline": "Steve Kinney · الدورة العاشرة في هذا الكتاب",
+   "lede": "نمط يعالج متغيّرات البيئة فيجنّبك المفاجآت عند وقت التشغيل: واجهة، وقارئ يتحقّق، وكائن واحد يُصدَّر.",
+   "stats": [
     {
-      "id": "kinney-rtenv-p01",
-      "template": "title",
-      "title_px": 72,
-      "eyebrow": "متغيّرات بيئة آمنة الأنواع",
-      "eyebrow_en": "Type-safe env vars",
-      "title": "القيمة الغائبة تظهر قبل التشغيل",
-      "title_en": "Catch a missing value early",
-      "byline": "Steve Kinney · الدورة العاشرة في هذا الكتاب",
-      "lede": "نمط يعالج متغيّرات البيئة فيجنّبك المفاجآت عند وقت التشغيل: واجهة، وقارئ يتحقّق، وكائن واحد يُصدَّر.",
-      "stats": [
-        {
-          "value": "3",
-          "label": "متغيّرات في الواجهة"
-        },
-        {
-          "value": "2",
-          "label": "مصدران للقراءة"
-        },
-        {
-          "value": "1",
-          "label": "كائن يُصدَّر"
-        }
-      ],
-      "reveal_at": "auto",
-      "narration": "ثلاثة متغيّرات في واجهة واحدة، ومصدران للقراءة، وكائن واحد يُصدَّر إلى التطبيق، فلا تفاجئك قيمة غائبة عند التشغيل."
+     "value": "3",
+     "label": "متغيّرات في الواجهة"
     },
     {
-      "id": "kinney-rtenv-p02",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "المشكلة",
-      "kicker_en": "The problem",
-      "title": "نصوص بلا أنواع",
-      "title_en": "Strings with no types",
-      "items": [
-        "متغيّرات البيئة نصوص بلا أنواع",
-        "والقيمة الغائبة لا تظهر إلا وقت التشغيل",
-        "فنحتاج طبقة تقرأ وتتحقّق"
-      ],
-      "reveal_at": "auto",
-      "narration": "متغيّرات البيئة تصل كنصوص بلا أنواع، والقيمة الغائبة لا تظهر إلا عند وقت التشغيل. فالنمط هنا طبقة تقرأ وتتحقّق قبل ذلك."
+     "value": "2",
+     "label": "مصدران للقراءة"
     },
     {
-      "id": "kinney-rtenv-p03",
-      "template": "section",
-      "title_px": 88,
-      "kicker": "الواجهة",
-      "kicker_en": "The shape",
-      "title": "شكل ما تحتاجه",
-      "title_en": "The shape you need",
-      "code": "interface EnvConfig {\n  API_BASE_URL: string;\n  APP_NAME: string;\n  ENABLE_ANALYTICS: boolean;\n}",
-      "code_caption": "ثلاثة متغيّرات، ولكل منها نوعه",
-      "reveal_at": "auto",
-      "narration": "نبدأ بواجهة تصف ما يحتاجه التطبيق: رابط الواجهة البرمجية، واسم التطبيق، ومفتاح للتحليلات. ولكل واحد نوعه، والتحليلات منطقية لا نصّ."
-    },
-    {
-      "id": "kinney-rtenv-p04",
-      "template": "section",
-      "title_px": 88,
-      "kicker": "القارئ",
-      "kicker_en": "The reader",
-      "title": "دالة واحدة تقرأ وتتحقّق",
-      "title_en": "One function that reads and checks",
-      "code": "function getEnvVar(key: string, defaultValue?: string): string {\n  const value = import.meta.env[`VITE_${key}`] ?? process.env[key];\n  if (!value && !defaultValue) {\n    throw new Error(`Missing required environment variable: ${key}`);\n  }\n  return value ?? defaultValue!;\n}",
-      "code_caption": "من ملف src/lib/env.ts",
-      "reveal_at": "auto",
-      "narration": "ثم دالة واحدة تقرأ القيمة من import.meta.env أولًا، ثم من process.env، وترمي خطأً إن غابت ولم يكن لها بديل، وإلا أعادت القيمة أو البديل."
-    },
-    {
-      "id": "kinney-rtenv-p05",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "السلوك",
-      "kicker_en": "What it does",
-      "title": "قراءة ثم تحقّق",
-      "title_en": "Read, then check",
-      "items": [
-        "يقرأ من import.meta.env أولًا",
-        "ثم من process.env",
-        "ويرمي خطأً إن غابت القيمة بلا بديل"
-      ],
-      "reveal_at": "auto",
-      "narration": "لاحظ الترتيب: مصدر Vite أولًا، ثم بيئة التشغيل. وإن غابت القيمة ولم يكن لها بديل، يتوقّف التطبيق بخطأ واضح بدل أن يكمل بقيمة فارغة."
-    },
-    {
-      "id": "kinney-rtenv-p06",
-      "template": "section",
-      "title_px": 88,
-      "kicker": "التصدير",
-      "kicker_en": "The export",
-      "title": "كائن واحد للاستخدام",
-      "title_en": "One object to import",
-      "code": "export const env: EnvConfig = {\n  API_BASE_URL: getEnvVar('API_BASE_URL'),\n  APP_NAME: getEnvVar('APP_NAME', 'My App'),\n  ENABLE_ANALYTICS: getEnvVar('ENABLE_ANALYTICS', 'false') === 'true',\n};",
-      "code_caption": "التحليلات تُقارن بـ true فتصبح منطقية",
-      "reveal_at": "auto",
-      "narration": "وأخيرًا نصدّر كائنًا واحدًا من نوع الواجهة، يملأ كل حقل بدالّة القراءة، ويعطي اسم التطبيق بديلًا افتراضيًا، ويحوّل التحليلات إلى قيمة منطقية بمقارنتها بكلمة true."
-    },
-    {
-      "id": "kinney-rtenv-p07",
-      "template": "takeaway",
-      "title_px": 92,
-      "eyebrow": "الخلاصة",
-      "eyebrow_en": "In short",
-      "title": "ثلاثة أسطر",
-      "title_en": "Three lines",
-      "items": [
-        "صفّ ما تحتاجه في واجهة بأنواعه",
-        "واقرأ كل قيمة بدالّة تتحقّق وترمي خطأً",
-        "وصدّر كائنًا واحدًا يستخدمه التطبيق"
-      ],
-      "reveal_at": "auto",
-      "narration": "الخلاصة ثلاثة أسطر: صف المتغيّرات في واجهة، واقرأها بدالّة تتحقّق، وصدّر كائنًا واحدًا يستخدمه التطبيق."
-    },
-    {
-      "id": "kinney-rtenv-p08",
-      "template": "closing",
-      "title_px": 72,
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "الأنواع الشرطية والمُسقطة",
-      "title_en": "Conditional and Mapped Types",
-      "byline": "القسم التالي · الأنواع الشرطية والمُسقطة",
-      "url": "/book/kinney/react-typescript/typescript-conditional-mapped-types/",
-      "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة.",
-      "reveal_at": "auto",
-      "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: الأنواع الشرطية والمُسقطة."
+     "value": "1",
+     "label": "كائن يُصدَّر"
     }
-  ]
+   ],
+   "reveal_at": "auto",
+   "narration": "ثلاثة متغيّرات في واجهة واحدة، ومصدران للقراءة، وكائن واحد يُصدَّر إلى التطبيق، فلا تفاجئك قيمة غائبة عند التشغيل."
+  },
+  {
+   "id": "kinney-rtenv-p02",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "نصوص بلا أنواع",
+   "title_en": "Strings with no types",
+   "items": [
+    "متغيّرات البيئة نصوص بلا أنواع",
+    "والقيمة الغائبة لا تظهر إلا وقت التشغيل",
+    "فنحتاج طبقة تقرأ وتتحقّق"
+   ],
+   "reveal_at": "auto",
+   "narration": "متغيّرات البيئة تصل كنصوص بلا أنواع، والقيمة الغائبة لا تظهر إلا عند وقت التشغيل. فالنمط هنا طبقة تقرأ وتتحقّق قبل ذلك."
+  },
+  {
+   "id": "kinney-rtenv-p03",
+   "template": "section",
+   "title_px": 88,
+   "kicker": "الواجهة",
+   "kicker_en": "The shape",
+   "title": "شكل ما تحتاجه",
+   "title_en": "The shape you need",
+   "code": "interface EnvConfig {\n  API_BASE_URL: string;\n  APP_NAME: string;\n  ENABLE_ANALYTICS: boolean;\n}",
+   "code_caption": "ثلاثة متغيّرات، ولكل منها نوعه",
+   "reveal_at": "auto",
+   "narration": "نبدأ بواجهة تصف ما يحتاجه التطبيق: رابط الواجهة البرمجية، واسم التطبيق، ومفتاح للتحليلات. ولكل واحد نوعه، والتحليلات منطقية لا نصّ."
+  },
+  {
+   "id": "kinney-rtenv-p04",
+   "template": "section",
+   "title_px": 88,
+   "kicker": "القارئ",
+   "kicker_en": "The reader",
+   "title": "دالة واحدة تقرأ وتتحقّق",
+   "title_en": "One function that reads and checks",
+   "code": "function getEnvVar(key: string, defaultValue?: string): string {\n  const value = import.meta.env[`VITE_${key}`] ?? process.env[key];\n  if (!value && !defaultValue) {\n    throw new Error(`Missing required environment variable: ${key}`);\n  }\n  return value ?? defaultValue!;\n}",
+   "code_caption": "من ملف src/lib/env.ts",
+   "reveal_at": "auto",
+   "narration": "ثم دالة واحدة تقرأ القيمة من import.meta.env أولًا، ثم من process.env، وترمي خطأً إن غابت ولم يكن لها بديل، وإلا أعادت القيمة أو البديل."
+  },
+  {
+   "id": "kinney-rtenv-p05",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "السلوك",
+   "kicker_en": "What it does",
+   "title": "قراءة ثم تحقّق",
+   "title_en": "Read, then check",
+   "items": [
+    "يقرأ من import.meta.env أولًا",
+    "ثم من process.env",
+    "ويرمي خطأً إن غابت القيمة بلا بديل"
+   ],
+   "reveal_at": "auto",
+   "narration": "لاحظ الترتيب: مصدر Vite أولًا، ثم بيئة التشغيل. وإن غابت القيمة ولم يكن لها بديل، يتوقّف التطبيق بخطأ واضح بدل أن يكمل بقيمة فارغة."
+  },
+  {
+   "id": "kinney-rtenv-p06",
+   "template": "section",
+   "title_px": 88,
+   "kicker": "التصدير",
+   "kicker_en": "The export",
+   "title": "كائن واحد للاستخدام",
+   "title_en": "One object to import",
+   "code": "export const env: EnvConfig = {\n  API_BASE_URL: getEnvVar('API_BASE_URL'),\n  APP_NAME: getEnvVar('APP_NAME', 'My App'),\n  ENABLE_ANALYTICS: getEnvVar('ENABLE_ANALYTICS', 'false') === 'true',\n};",
+   "code_caption": "التحليلات تُقارن بـ true فتصبح منطقية",
+   "reveal_at": "auto",
+   "narration": "وأخيرًا نصدّر كائنًا واحدًا من نوع الواجهة، يملأ كل حقل بدالّة القراءة، ويعطي اسم التطبيق بديلًا افتراضيًا، ويحوّل التحليلات إلى قيمة منطقية بمقارنتها بكلمة true."
+  },
+  {
+   "id": "kinney-rtenv-p07",
+   "template": "takeaway",
+   "title_px": 92,
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In short",
+   "title": "ثلاثة أسطر",
+   "title_en": "Three lines",
+   "items": [
+    "صفّ ما تحتاجه في واجهة بأنواعه",
+    "واقرأ كل قيمة بدالّة تتحقّق وترمي خطأً",
+    "وصدّر كائنًا واحدًا يستخدمه التطبيق"
+   ],
+   "reveal_at": "auto",
+   "narration": "الخلاصة ثلاثة أسطر: صف المتغيّرات في واجهة، واقرأها بدالّة تتحقّق، وصدّر كائنًا واحدًا يستخدمه التطبيق."
+  },
+  {
+   "id": "kinney-rtenv-p08",
+   "template": "closing",
+   "title_px": 72,
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأنواع الشرطية والمُسقطة",
+   "title_en": "Conditional and Mapped Types",
+   "byline": "القسم التالي · الأنواع الشرطية والمُسقطة",
+   "url": "/book/kinney/react-typescript/typescript-conditional-mapped-types/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: الأنواع الشرطية والمُسقطة."
+  }
+ ]
 }

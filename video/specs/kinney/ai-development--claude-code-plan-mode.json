@@ -1,177 +1,177 @@
 {
-  "id": "kinney/ai-development--claude-code-plan-mode",
-  "book": "kinney",
-  "title": "Plan Mode (وضع الخطة)",
-  "head_left": "AI Development Setup (تهيئة البيئة)",
-  "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  },
-  "size": [
-    1920,
-    1080
-  ],
-  "fps": 30,
-  "version": 1,
-  "poster": {
-    "scene": 0
-  },
-  "provenance": {
-    "page": "content/kinney/ai-development--claude-code-plan-mode.md",
-    "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
-    "head": "head_left and head_right are the chapter video's own, copied from video/specs/kinney/ai-development-setup.json.",
-    "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
-    "media_gate": "Code-card narration is written long enough for the 15 s floor.",
-    "closing": "points at the next section in the chapter's manifest order, named by its own title."
-  },
-  "scenes": [
+ "id": "kinney/ai-development--claude-code-plan-mode",
+ "book": "kinney",
+ "title": "Plan Mode (وضع الخطة)",
+ "head_left": "AI Development Setup (تهيئة البيئة)",
+ "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "version": 1,
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--claude-code-plan-mode.md",
+  "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
+  "head": "head_left and head_right are the chapter video's own, copied from video/specs/kinney/ai-development-setup.json.",
+  "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
+  "media_gate": "Code-card narration is written long enough for the 15 s floor.",
+  "closing": "points at the next section in the chapter's manifest order, named by its own title."
+ },
+ "scenes": [
+  {
+   "id": "kinney-ccpm-p01",
+   "template": "title",
+   "title_px": 72,
+   "eyebrow": "وضع الخطة",
+   "eyebrow_en": "Plan mode",
+   "title": "حدّ صلاحيات لا محادثة",
+   "title_en": "A permission boundary, not a chat",
+   "byline": "Steve Kinney · الدورة الثانية في هذا الكتاب",
+   "lede": "وضع الخطة في Claude Code حدّ صلاحيات: يفحص ويستدل دون أن يعدّل الملفات فورًا، وتستخدمه حين تكون المهمة غير واضحة أو محفوفة بالمخاطر أو واسعة.",
+   "stats": [
     {
-      "id": "kinney-ccpm-p01",
-      "template": "title",
-      "title_px": 72,
-      "eyebrow": "وضع الخطة",
-      "eyebrow_en": "Plan mode",
-      "title": "حدّ صلاحيات لا محادثة",
-      "title_en": "A permission boundary, not a chat",
-      "byline": "Steve Kinney · الدورة الثانية في هذا الكتاب",
-      "lede": "وضع الخطة في Claude Code حدّ صلاحيات: يفحص ويستدل دون أن يعدّل الملفات فورًا، وتستخدمه حين تكون المهمة غير واضحة أو محفوفة بالمخاطر أو واسعة.",
-      "stats": [
-        {
-          "value": "2",
-          "label": "وضعان مختلفان"
-        },
-        {
-          "value": "6",
-          "label": "عناصر للخطة المفيدة"
-        },
-        {
-          "value": "1",
-          "label": "مسار مختار"
-        }
-      ],
-      "reveal_at": "auto",
-      "narration": "وضع الخطة في Claude Code حدّ صلاحيات: يفحص ويستدل دون أن يعدّل الملفات فورًا، وتستخدمه حين تكون المهمة غير واضحة أو محفوفة بالمخاطر أو واسعة."
+     "value": "2",
+     "label": "وضعان مختلفان"
     },
     {
-      "id": "kinney-ccpm-p02",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "متى",
-      "kicker_en": "When",
-      "title": "متى تبدأ بوضع الخطة",
-      "title_en": "When to start in plan mode",
-      "items": [
-        "المهمة غير واضحة",
-        "أو محفوفة بالمخاطر",
-        "أو واسعة النطاق"
-      ],
-      "reveal_at": "auto",
-      "narration": "استخدم وضع الخطة في ثلاث حالات: أن تكون المهمة غير واضحة، أو محفوفة بالمخاطر، أو واسعة. ففي كل واحدة منها يكون التعديل الفوري أغلى من الفحص أولًا."
+     "value": "6",
+     "label": "عناصر للخطة المفيدة"
     },
     {
-      "id": "kinney-ccpm-p03",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "الخطة",
-      "kicker_en": "The plan",
-      "title": "ما تصنعه الخطة المفيدة",
-      "title_en": "What a useful plan contains",
-      "items": [
-        "الملفات التي فحصها Claude",
-        "خيارات التنفيذ والمسار الأصغر وسببه",
-        "الملفات المتوقع تغيّرها وأوامر التحقق وشروط التوقف"
-      ],
-      "reveal_at": "auto",
-      "narration": "الخطة المفيدة تسمّي الملفات التي فُحصت، وخيارات التنفيذ، والمسار المختار وسبب كونه الأصغر، والملفات المتوقع تغيّرها، وأوامر التحقق، وشروط التوقف."
-    },
-    {
-      "id": "kinney-ccpm-p04",
-      "template": "section",
-      "title_px": 88,
-      "kicker": "الطلب",
-      "kicker_en": "The request",
-      "title": "طلب خطة لا تعديل",
-      "title_en": "Ask for a plan, not edits",
-      "code": "Enter plan mode. Research the smallest\nsafe way to add refresh-token rotation.\nCompare at most two implementation paths.\nDo not edit files.",
-      "code_caption": "طلب يدخل وضع الخطة ويحدّ المسارين",
-      "reveal_at": "auto",
-      "narration": "وهذا هو الطلب كما تكتبه: ادخل وضع الخطة، وابحث عن أصغر طريق آمن لإضافة تدوير رموز التحديث، وقارن مسارين على الأكثر، ولا تعدّل أي ملف. السطر الأخير هو ما يجعله وضع خطة."
-    },
-    {
-      "id": "kinney-ccpm-p05",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "الموافقة",
-      "kicker_en": "Approval",
-      "title": "قبل أن تنتقل إلى التنفيذ",
-      "title_en": "Before you move to implementation",
-      "items": [
-        "تحقّق من قائمة الملفات",
-        "وتحقّق من أمر التحقق",
-        "وإن غاب أحدهما فالخطة غير جاهزة"
-      ],
-      "reveal_at": "auto",
-      "narration": "قبل أن تنتقل من التخطيط إلى التنفيذ، تحقّق من قائمة الملفات ومن أمر التحقق. وإن غاب أحدهما فالخطة ليست جاهزة بعد، مهما بدت مقنعة في صياغتها."
-    },
-    {
-      "id": "kinney-ccpm-p06",
-      "template": "section",
-      "title_px": 88,
-      "kicker": "التسليم",
-      "kicker_en": "The handoff",
-      "title": "تسليم جيد للتنفيذ",
-      "title_en": "A good handoff",
-      "code": "Implement option B only.\nWrite the regression test first.\nRun the targeted test and bun run lint.\nStop on unrelated failures.",
-      "code_caption": "مسار واحد، واختبار أولًا، وشرط توقف",
-      "reveal_at": "auto",
-      "narration": "وهذا تسليم جيد: نفّذ الخيار باء وحده، واكتب اختبار الانحدار أولًا، ثم شغّل الاختبار الموجّه و bun run lint، وتوقّف عند أي فشل غير متعلق بالمهمة."
-    },
-    {
-      "id": "kinney-ccpm-p07",
-      "template": "section",
-      "title_px": 76,
-      "kicker": "الفرق",
-      "kicker_en": "The difference",
-      "title": "الفرق بين خطة Opus ووضع الخطة",
-      "title_en": "Plan mode against Opus plan",
-      "items": [
-        "وضع الخطة يتحكّم بالصلاحيات",
-        "و opusplan يتحكّم بتوجيه النموذج",
-        "وهما يجتمعان في المهام المعقّدة"
-      ],
-      "reveal_at": "auto",
-      "narration": "وهنا فرق يستحق التمييز: وضع الخطة يتحكّم بالصلاحيات، و opusplan يتحكّم بتوجيه النموذج. يجتمعان جيدًا في المهام المعقّدة، لكنهما يحلّان مشكلتين مختلفتين: الأول يقول لا تعدّل بعد، والثاني يقول استخدم نموذجًا أقوى للتخطيط."
-    },
-    {
-      "id": "kinney-ccpm-p08",
-      "template": "takeaway",
-      "title_px": 92,
-      "eyebrow": "الخلاصة",
-      "eyebrow_en": "In short",
-      "title": "ثلاثة أسطر",
-      "title_en": "Three lines",
-      "items": [
-        "ادخل وضع الخطة حين تكون المهمة غامضة أو خطرة أو واسعة",
-        "واطلب خطة تسمّي الملفات والمسار وأوامر التحقق وشروط التوقف",
-        "ولا تنتقل إلى التنفيذ قبل أن تراجع قائمة الملفات وأمر التحقق"
-      ],
-      "reveal_at": "auto",
-      "narration": "الخلاصة ثلاثة أسطر: ابدأ بوضع الخطة في المهمة الغامضة أو الخطرة أو الواسعة، واطلب خطة تسمّي الملفات والمسار وأوامر التحقق وشروط التوقف، ولا تنتقل إلى التنفيذ قبل مراجعة قائمة الملفات وأمر التحقق."
-    },
-    {
-      "id": "kinney-ccpm-p09",
-      "template": "closing",
-      "title_px": 72,
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "الوكلاء الفرعيون",
-      "title_en": "Subagents",
-      "byline": "القسم التالي · الوكلاء الفرعيون",
-      "url": "/book/kinney/ai-development/claude-code-sub-agents/",
-      "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة.",
-      "reveal_at": "auto",
-      "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: الوكلاء الفرعيون."
+     "value": "1",
+     "label": "مسار مختار"
     }
-  ]
+   ],
+   "reveal_at": "auto",
+   "narration": "وضع الخطة في Claude Code حدّ صلاحيات: يفحص ويستدل دون أن يعدّل الملفات فورًا، وتستخدمه حين تكون المهمة غير واضحة أو محفوفة بالمخاطر أو واسعة."
+  },
+  {
+   "id": "kinney-ccpm-p02",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "متى",
+   "kicker_en": "When",
+   "title": "متى تبدأ بوضع الخطة",
+   "title_en": "When to start in plan mode",
+   "items": [
+    "المهمة غير واضحة",
+    "أو محفوفة بالمخاطر",
+    "أو واسعة النطاق"
+   ],
+   "reveal_at": "auto",
+   "narration": "استخدم وضع الخطة في ثلاث حالات: أن تكون المهمة غير واضحة، أو محفوفة بالمخاطر، أو واسعة. ففي كل واحدة منها يكون التعديل الفوري أغلى من الفحص أولًا."
+  },
+  {
+   "id": "kinney-ccpm-p03",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "الخطة",
+   "kicker_en": "The plan",
+   "title": "ما تصنعه الخطة المفيدة",
+   "title_en": "What a useful plan contains",
+   "items": [
+    "الملفات التي فحصها Claude",
+    "خيارات التنفيذ والمسار الأصغر وسببه",
+    "الملفات المتوقع تغيّرها وأوامر التحقق وشروط التوقف"
+   ],
+   "reveal_at": "auto",
+   "narration": "الخطة المفيدة تسمّي الملفات التي فُحصت، وخيارات التنفيذ، والمسار المختار وسبب كونه الأصغر، والملفات المتوقع تغيّرها، وأوامر التحقق، وشروط التوقف."
+  },
+  {
+   "id": "kinney-ccpm-p04",
+   "template": "section",
+   "title_px": 88,
+   "kicker": "الطلب",
+   "kicker_en": "The request",
+   "title": "طلب خطة لا تعديل",
+   "title_en": "Ask for a plan, not edits",
+   "code": "Enter plan mode. Research the smallest\nsafe way to add refresh-token rotation.\nCompare at most two implementation paths.\nDo not edit files.",
+   "code_caption": "طلب يدخل وضع الخطة ويحدّ المسارين",
+   "reveal_at": "auto",
+   "narration": "وهذا هو الطلب كما تكتبه: ادخل وضع الخطة، وابحث عن أصغر طريق آمن لإضافة تدوير رموز التحديث، وقارن مسارين على الأكثر، ولا تعدّل أي ملف. السطر الأخير هو ما يجعله وضع خطة."
+  },
+  {
+   "id": "kinney-ccpm-p05",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "الموافقة",
+   "kicker_en": "Approval",
+   "title": "قبل أن تنتقل إلى التنفيذ",
+   "title_en": "Before you move to implementation",
+   "items": [
+    "تحقّق من قائمة الملفات",
+    "وتحقّق من أمر التحقق",
+    "وإن غاب أحدهما فالخطة غير جاهزة"
+   ],
+   "reveal_at": "auto",
+   "narration": "قبل أن تنتقل من التخطيط إلى التنفيذ، تحقّق من قائمة الملفات ومن أمر التحقق. وإن غاب أحدهما فالخطة ليست جاهزة بعد، مهما بدت مقنعة في صياغتها."
+  },
+  {
+   "id": "kinney-ccpm-p06",
+   "template": "section",
+   "title_px": 88,
+   "kicker": "التسليم",
+   "kicker_en": "The handoff",
+   "title": "تسليم جيد للتنفيذ",
+   "title_en": "A good handoff",
+   "code": "Implement option B only.\nWrite the regression test first.\nRun the targeted test and bun run lint.\nStop on unrelated failures.",
+   "code_caption": "مسار واحد، واختبار أولًا، وشرط توقف",
+   "reveal_at": "auto",
+   "narration": "وهذا تسليم جيد: نفّذ الخيار باء وحده، واكتب اختبار الانحدار أولًا، ثم شغّل الاختبار الموجّه و bun run lint، وتوقّف عند أي فشل غير متعلق بالمهمة."
+  },
+  {
+   "id": "kinney-ccpm-p07",
+   "template": "section",
+   "title_px": 76,
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "الفرق بين خطة Opus ووضع الخطة",
+   "title_en": "Plan mode against Opus plan",
+   "items": [
+    "وضع الخطة يتحكّم بالصلاحيات",
+    "و opusplan يتحكّم بتوجيه النموذج",
+    "وهما يجتمعان في المهام المعقّدة"
+   ],
+   "reveal_at": "auto",
+   "narration": "وهنا فرق يستحق التمييز: وضع الخطة يتحكّم بالصلاحيات، و opusplan يتحكّم بتوجيه النموذج. يجتمعان جيدًا في المهام المعقّدة، لكنهما يحلّان مشكلتين مختلفتين: الأول يقول لا تعدّل بعد، والثاني يقول استخدم نموذجًا أقوى للتخطيط."
+  },
+  {
+   "id": "kinney-ccpm-p08",
+   "template": "takeaway",
+   "title_px": 92,
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In short",
+   "title": "ثلاثة أسطر",
+   "title_en": "Three lines",
+   "items": [
+    "ادخل وضع الخطة حين تكون المهمة غامضة أو خطرة أو واسعة",
+    "واطلب خطة تسمّي الملفات والمسار وأوامر التحقق وشروط التوقف",
+    "ولا تنتقل إلى التنفيذ قبل أن تراجع قائمة الملفات وأمر التحقق"
+   ],
+   "reveal_at": "auto",
+   "narration": "الخلاصة ثلاثة أسطر: ابدأ بوضع الخطة في المهمة الغامضة أو الخطرة أو الواسعة، واطلب خطة تسمّي الملفات والمسار وأوامر التحقق وشروط التوقف، ولا تنتقل إلى التنفيذ قبل مراجعة قائمة الملفات وأمر التحقق."
+  },
+  {
+   "id": "kinney-ccpm-p09",
+   "template": "closing",
+   "title_px": 72,
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الوكلاء الفرعيون",
+   "title_en": "Subagents",
+   "byline": "القسم التالي · الوكلاء الفرعيون",
+   "url": "/book/kinney/ai-development/claude-code-sub-agents/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: الوكلاء الفرعيون."
+  }
+ ]
 }

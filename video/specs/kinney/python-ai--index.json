@@ -1,233 +1,233 @@
 {
-  "id": "kinney/python-ai--index",
-  "book": "kinney",
-  "title": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
-  "head_left": "Python والذكاء الاصطناعي (أساسيات عملية)",
-  "head_right": "Lecture 8 of 16 (المحاضرة 8 من 16)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  },
-  "fps": 30,
-  "size": [
-    1920,
-    1080
-  ],
-  "poster": {
-    "scene": 0,
-    "at": 4.751
-  },
-  "provenance": {
-    "page": "content/kinney/python-ai--index.md",
-    "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
-    "narration_source": "Achird reading of the narration text in this spec",
-    "closing_byline": "The closing card names its destination: الفيديو التاسع · أداء React. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page prints a video label, so the byline carries it word for word rather than a bare 'الفصل التالي في هذا الكتاب'. Before: 'الفصل التالي في هذا الكتاب'.",
-    "title_byline": "The opening card carries a teaser headline, so nothing on it named the video: the eyebrow names the form and the byline named only the author and the ordinal. The byline now also names the subject, taken from the label الفيديو الثامن · أساسيات الذكاء الاصطناعي بلغة Python, which is what the video teaches and what its lede describes. Headline and lede unchanged. Ordered 14 Dec; before: 'Steve Kinney · الدورة الثامنة في هذا الكتاب'."
-  },
-  "version": 1,
-  "scenes": [
+ "id": "kinney/python-ai--index",
+ "book": "kinney",
+ "title": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_left": "Python والذكاء الاصطناعي (أساسيات عملية)",
+ "head_right": "Lecture 8 of 16 (المحاضرة 8 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 4.751
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--index.md",
+  "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
+  "narration_source": "Achird reading of the narration text in this spec",
+  "closing_byline": "The closing card names its destination: الفيديو التاسع · أداء React. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page prints a video label, so the byline carries it word for word rather than a bare 'الفصل التالي في هذا الكتاب'. Before: 'الفصل التالي في هذا الكتاب'.",
+  "title_byline": "The opening card carries a teaser headline, so nothing on it named the video: the eyebrow names the form and the byline named only the author and the ordinal. The byline now also names the subject, taken from the label الفيديو الثامن · أساسيات الذكاء الاصطناعي بلغة Python, which is what the video teaches and what its lede describes. Headline and lede unchanged. Ordered 14 Dec; before: 'Steve Kinney · الدورة الثامنة في هذا الكتاب'."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "id": "kinney-py-ai-p01",
+   "template": "title",
+   "eyebrow": "بايثون والنماذج",
+   "eyebrow_en": "Python and models",
+   "title": "دفاتر تشرح كيف تعمل النماذج",
+   "title_en": "Notebooks that show how the models work",
+   "title_px": 96,
+   "byline": "Steve Kinney · الدورة الثامنة · أساسيات الذكاء الاصطناعي بلغة Python",
+   "lede": "مساران في دفاتر واحدة: معالجة اللغة، وتوليد الصور.",
+   "stats": [
     {
-      "id": "kinney-py-ai-p01",
-      "template": "title",
-      "eyebrow": "بايثون والنماذج",
-      "eyebrow_en": "Python and models",
-      "title": "دفاتر تشرح كيف تعمل النماذج",
-      "title_en": "Notebooks that show how the models work",
-      "title_px": 96,
-      "byline": "Steve Kinney · الدورة الثامنة · أساسيات الذكاء الاصطناعي بلغة Python",
-      "lede": "مساران في دفاتر واحدة: معالجة اللغة، وتوليد الصور.",
-      "stats": [
-        {
-          "value": "8",
-          "label": "دفاتر عملية"
-        },
-        {
-          "value": "2",
-          "label": "مساران متوازيان"
-        },
-        {
-          "value": "1",
-          "label": "مكتبة تجمعها"
-        }
-      ],
-      "reveal_at": "auto",
-      "narration": "هذه دورة في أساسيات الذكاء الاصطناعي بلغة بايثون، مساران في دفاتر واحدة."
+     "value": "8",
+     "label": "دفاتر عملية"
     },
     {
-      "id": "kinney-py-ai-p02",
-      "template": "section",
-      "kicker": "نقطة البداية",
-      "kicker_en": "The starting point",
-      "title": "كل شيء عبر مكتبة واحدة",
-      "title_en": "Everything through one library",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 26,
-      "items": [
-        "دفاتر جاهزة تعمل مباشرة",
-        "مبنية على مكتبة النماذج المفتوحة",
-        "مسار للنص ومسار للصور"
-      ],
-      "reveal_at": "auto",
-      "narration": "تبدأ من دفاتر جاهزة تعمل مباشرة، وكلها مبنية على مكتبة واحدة."
+     "value": "2",
+     "label": "مساران متوازيان"
     },
     {
-      "id": "kinney-py-ai-p03",
-      "template": "section",
-      "kicker": "معالجة اللغة",
-      "kicker_en": "Natural language",
-      "title": "خطوط الأنابيب",
-      "title_en": "Transformer pipelines",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 24,
-      "items": [
-        "تحليل المشاعر",
-        "توليد النصوص",
-        "التلخيص"
-      ],
-      "reveal_at": "auto",
-      "narration": "يبدأ مسار النص بخطوط أنابيب المحوّلات. وتجرّبها على تحليل المشاعر وتوليد النصوص والتلخيص."
-    },
-    {
-      "id": "kinney-py-ai-p04",
-      "template": "section",
-      "kicker": "الترميز",
-      "kicker_en": "Tokenization",
-      "title": "كيف يصير النص أرقامًا",
-      "title_en": "How text becomes numbers",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 26,
-      "items": [
-        "تقطيع النص إلى وحدات",
-        "تحويلها إلى صيغة رقمية",
-        "قبل أن يلمسها النموذج"
-      ],
-      "reveal_at": "auto",
-      "narration": "ثم تأتي خطوة الترميز الحاسمة، التي تحوّل النص إلى صيغة رقمية تفهمها النماذج."
-    },
-    {
-      "id": "kinney-py-ai-p05",
-      "template": "section",
-      "kicker": "الانتباه",
-      "kicker_en": "Attention",
-      "title": "موازنة أهمية الكلمات",
-      "title_en": "Weighing what matters in a sentence",
-      "title_px": 92,
-      "item_px": 36,
-      "item_pad": 26,
-      "items": [
-        "آلية الانتباه توزّع الأهمية",
-        "الكلمة تُقرأ في سياق جملتها",
-        "لا بمعزل عن غيرها"
-      ],
-      "reveal_at": "auto",
-      "narration": "وبعد الترميز تشرح الدفاتر آلية الانتباه، التي تتيح للنموذج موازنة أهمية الكلمات في الجملة."
-    },
-    {
-      "id": "kinney-py-ai-p06",
-      "template": "section",
-      "kicker": "المفكِّكات",
-      "kicker_en": "Decoders",
-      "title": "توليد النص كلمةً كلمة",
-      "title_en": "Generating text one token at a time",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 26,
-      "items": [
-        "انتباه سببي يمنع النظر إلى الأمام",
-        "كل كلمة تُبنى على ما سبقها",
-        "هكذا يتكوّن النص"
-      ],
-      "reveal_at": "auto",
-      "narration": "ثم تأتي معماريات المفكِّكات، التي تستخدم الانتباه السببي لتوليد النصوص كلمة بعد كلمة."
-    },
-    {
-      "id": "kinney-py-ai-p07",
-      "template": "section",
-      "kicker": "الضبط الدقيق",
-      "kicker_en": "Fine-tuning",
-      "title": "نموذج يتعلّم أسلوبك",
-      "title_en": "A model that learns your style",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 24,
-      "items": [
-        "ضبط نموذج مُدرَّب مسبقًا",
-        "على مجموعة بيانات مخصّصة",
-        "النتيجة مولّد اقتباسات"
-      ],
-      "reveal_at": "auto",
-      "narration": "ويتوّج مسار النص بدليل عملي لضبط نموذج مُدرَّب مسبقًا على بياناتك، ليبني مولّد اقتباسات."
-    },
-    {
-      "id": "kinney-py-ai-p08",
-      "template": "section",
-      "kicker": "توليد الصور",
-      "kicker_en": "Image generation",
-      "title": "من الوصف إلى الصورة",
-      "title_en": "From a description to an image",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 26,
-      "items": [
-        "توليد الصور من النصوص",
-        "وصف نصي يتحوّل إلى صورة",
-        "عبر مكتبة diffusers"
-      ],
-      "reveal_at": "auto",
-      "narration": "ثم ينتقل المسار الثاني إلى توليد الصور، حيث ينشئ النموذج صورًا من أوصاف نصية."
-    },
-    {
-      "id": "kinney-py-ai-p09",
-      "template": "section",
-      "kicker": "ما بعد التوليد",
-      "kicker_en": "Beyond text to image",
-      "title": "صورة كنقطة بداية",
-      "title_en": "An image as a starting point",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 24,
-      "items": [
-        "تحويلات من صورة إلى صورة",
-        "نفس الموضوع في أنماط متعدّدة",
-        "تخصيص ببضع صور مرجعية"
-      ],
-      "reveal_at": "auto",
-      "narration": "وتنتقل الدفاتر بعد ذلك إلى تحويلات الصور إلى صور، ثم إلى التخصيص ببضع صور مرجعية فقط."
-    },
-    {
-      "id": "kinney-py-ai-p10",
-      "template": "takeaway",
-      "eyebrow": "الخلاصة",
-      "eyebrow_en": "In summary",
-      "title": "ما تحمله معك",
-      "title_en": "What you take away",
-      "title_px": 104,
-      "item_px": 38,
-      "item_pad": 24,
-      "items": [
-        "خطوط أنابيب تعمل من أول سطر",
-        "فهم للترميز والانتباه",
-        "وضبط دقيق لموضوع تختاره"
-      ],
-      "reveal_at": "auto",
-      "narration": "تخرج بدفاتر تعمل من أول سطر، وفهم لما يجري داخل النموذج، وخبرة في ضبطه على موضوعك."
-    },
-    {
-      "id": "kinney-py-ai-p11",
-      "template": "closing",
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "أداء React",
-      "title_en": "React Performance",
-      "title_px": 88,
-      "byline": "الفيديو التاسع · أداء React",
-      "url": "/book/kinney/react-performance/index/",
-      "note": "AI Fundamentals with Python — Steve Kinney، ترجمة عربية داخل هذه المكتبة.",
-      "reveal_at": "auto",
-      "narration": "بهذا ينتهي هذا الفصل عن أساسيات الذكاء الاصطناعي بلغة بايثون. الفصل التالي ينتقل إلى أداء React."
+     "value": "1",
+     "label": "مكتبة تجمعها"
     }
-  ]
+   ],
+   "reveal_at": "auto",
+   "narration": "هذه دورة في أساسيات الذكاء الاصطناعي بلغة بايثون، مساران في دفاتر واحدة."
+  },
+  {
+   "id": "kinney-py-ai-p02",
+   "template": "section",
+   "kicker": "نقطة البداية",
+   "kicker_en": "The starting point",
+   "title": "كل شيء عبر مكتبة واحدة",
+   "title_en": "Everything through one library",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "دفاتر جاهزة تعمل مباشرة",
+    "مبنية على مكتبة النماذج المفتوحة",
+    "مسار للنص ومسار للصور"
+   ],
+   "reveal_at": "auto",
+   "narration": "تبدأ من دفاتر جاهزة تعمل مباشرة، وكلها مبنية على مكتبة واحدة."
+  },
+  {
+   "id": "kinney-py-ai-p03",
+   "template": "section",
+   "kicker": "معالجة اللغة",
+   "kicker_en": "Natural language",
+   "title": "خطوط الأنابيب",
+   "title_en": "Transformer pipelines",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "تحليل المشاعر",
+    "توليد النصوص",
+    "التلخيص"
+   ],
+   "reveal_at": "auto",
+   "narration": "يبدأ مسار النص بخطوط أنابيب المحوّلات. وتجرّبها على تحليل المشاعر وتوليد النصوص والتلخيص."
+  },
+  {
+   "id": "kinney-py-ai-p04",
+   "template": "section",
+   "kicker": "الترميز",
+   "kicker_en": "Tokenization",
+   "title": "كيف يصير النص أرقامًا",
+   "title_en": "How text becomes numbers",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "تقطيع النص إلى وحدات",
+    "تحويلها إلى صيغة رقمية",
+    "قبل أن يلمسها النموذج"
+   ],
+   "reveal_at": "auto",
+   "narration": "ثم تأتي خطوة الترميز الحاسمة، التي تحوّل النص إلى صيغة رقمية تفهمها النماذج."
+  },
+  {
+   "id": "kinney-py-ai-p05",
+   "template": "section",
+   "kicker": "الانتباه",
+   "kicker_en": "Attention",
+   "title": "موازنة أهمية الكلمات",
+   "title_en": "Weighing what matters in a sentence",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "آلية الانتباه توزّع الأهمية",
+    "الكلمة تُقرأ في سياق جملتها",
+    "لا بمعزل عن غيرها"
+   ],
+   "reveal_at": "auto",
+   "narration": "وبعد الترميز تشرح الدفاتر آلية الانتباه، التي تتيح للنموذج موازنة أهمية الكلمات في الجملة."
+  },
+  {
+   "id": "kinney-py-ai-p06",
+   "template": "section",
+   "kicker": "المفكِّكات",
+   "kicker_en": "Decoders",
+   "title": "توليد النص كلمةً كلمة",
+   "title_en": "Generating text one token at a time",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "انتباه سببي يمنع النظر إلى الأمام",
+    "كل كلمة تُبنى على ما سبقها",
+    "هكذا يتكوّن النص"
+   ],
+   "reveal_at": "auto",
+   "narration": "ثم تأتي معماريات المفكِّكات، التي تستخدم الانتباه السببي لتوليد النصوص كلمة بعد كلمة."
+  },
+  {
+   "id": "kinney-py-ai-p07",
+   "template": "section",
+   "kicker": "الضبط الدقيق",
+   "kicker_en": "Fine-tuning",
+   "title": "نموذج يتعلّم أسلوبك",
+   "title_en": "A model that learns your style",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "ضبط نموذج مُدرَّب مسبقًا",
+    "على مجموعة بيانات مخصّصة",
+    "النتيجة مولّد اقتباسات"
+   ],
+   "reveal_at": "auto",
+   "narration": "ويتوّج مسار النص بدليل عملي لضبط نموذج مُدرَّب مسبقًا على بياناتك، ليبني مولّد اقتباسات."
+  },
+  {
+   "id": "kinney-py-ai-p08",
+   "template": "section",
+   "kicker": "توليد الصور",
+   "kicker_en": "Image generation",
+   "title": "من الوصف إلى الصورة",
+   "title_en": "From a description to an image",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "توليد الصور من النصوص",
+    "وصف نصي يتحوّل إلى صورة",
+    "عبر مكتبة diffusers"
+   ],
+   "reveal_at": "auto",
+   "narration": "ثم ينتقل المسار الثاني إلى توليد الصور، حيث ينشئ النموذج صورًا من أوصاف نصية."
+  },
+  {
+   "id": "kinney-py-ai-p09",
+   "template": "section",
+   "kicker": "ما بعد التوليد",
+   "kicker_en": "Beyond text to image",
+   "title": "صورة كنقطة بداية",
+   "title_en": "An image as a starting point",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "تحويلات من صورة إلى صورة",
+    "نفس الموضوع في أنماط متعدّدة",
+    "تخصيص ببضع صور مرجعية"
+   ],
+   "reveal_at": "auto",
+   "narration": "وتنتقل الدفاتر بعد ذلك إلى تحويلات الصور إلى صور، ثم إلى التخصيص ببضع صور مرجعية فقط."
+  },
+  {
+   "id": "kinney-py-ai-p10",
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "ما تحمله معك",
+   "title_en": "What you take away",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "خطوط أنابيب تعمل من أول سطر",
+    "فهم للترميز والانتباه",
+    "وضبط دقيق لموضوع تختاره"
+   ],
+   "reveal_at": "auto",
+   "narration": "تخرج بدفاتر تعمل من أول سطر، وفهم لما يجري داخل النموذج، وخبرة في ضبطه على موضوعك."
+  },
+  {
+   "id": "kinney-py-ai-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أداء React",
+   "title_en": "React Performance",
+   "title_px": 88,
+   "byline": "الفيديو التاسع · أداء React",
+   "url": "/book/kinney/react-performance/index/",
+   "note": "AI Fundamentals with Python — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "narration": "بهذا ينتهي هذا الفصل عن أساسيات الذكاء الاصطناعي بلغة بايثون. الفصل التالي ينتقل إلى أداء React."
+  }
+ ]
 }

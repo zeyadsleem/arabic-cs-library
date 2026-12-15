@@ -1,167 +1,167 @@
 {
-  "id": "kinney/visual-studio-code--built-in-problem-matchers",
-  "book": "kinney",
-  "title": "Built-in Problem Matchers (مطابِقات المشكلات المدمجة)",
-  "head_left": "Visual Studio Code (محرّر الشيفرة)",
-  "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  },
-  "size": [
-    1920,
-    1080
-  ],
-  "fps": 30,
-  "version": 1,
-  "poster": {
-    "scene": 0
-  },
-  "provenance": {
-    "page": "content/kinney/visual-studio-code--built-in-problem-matchers.md",
-    "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
-    "head": "head_left and head_right are the chapter video's own.",
-    "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
-    "media_gate": "Code-card narration is written long enough for the 15 s floor, so no card needs tail silence.",
-    "closing": "points at the next section in the chapter's manifest order, named by its own title."
-  },
-  "scenes": [
+ "id": "kinney/visual-studio-code--built-in-problem-matchers",
+ "book": "kinney",
+ "title": "Built-in Problem Matchers (مطابِقات المشكلات المدمجة)",
+ "head_left": "Visual Studio Code (محرّر الشيفرة)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "version": 1,
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--built-in-problem-matchers.md",
+  "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
+  "head": "head_left and head_right are the chapter video's own.",
+  "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
+  "media_gate": "Code-card narration is written long enough for the 15 s floor, so no card needs tail silence.",
+  "closing": "points at the next section in the chapter's manifest order, named by its own title."
+ },
+ "scenes": [
+  {
+   "id": "kinney-vspm-p01",
+   "template": "title",
+   "title_px": 72,
+   "eyebrow": "مطابِقات المشكلات المدمجة",
+   "eyebrow_en": "Problem matchers",
+   "title": "المخرجات تصبح أخطاء",
+   "title_en": "Output becomes a problem",
+   "byline": "Steve Kinney · الدورة الخامسة عشرة في هذا الكتاب",
+   "lede": "مطابِقات جاهزة داخل المحرّر تحلّل مخرجات الأدوات والمصرّفات الشائعة، فتصل الأخطاء إلى لوحة المشكلات.",
+   "stats": [
     {
-      "id": "kinney-vspm-p01",
-      "template": "title",
-      "title_px": 72,
-      "eyebrow": "مطابِقات المشكلات المدمجة",
-      "eyebrow_en": "Problem matchers",
-      "title": "المخرجات تصبح أخطاء",
-      "title_en": "Output becomes a problem",
-      "byline": "Steve Kinney · الدورة الخامسة عشرة في هذا الكتاب",
-      "lede": "مطابِقات جاهزة داخل المحرّر تحلّل مخرجات الأدوات والمصرّفات الشائعة، فتصل الأخطاء إلى لوحة المشكلات.",
-      "stats": [
-        {
-          "value": "6",
-          "label": "مطابِقات مدمجة"
-        },
-        {
-          "value": "2",
-          "label": "للمصرّف TypeScript"
-        },
-        {
-          "value": "3",
-          "label": "لأدوات التحليل"
-        }
-      ],
-      "reveal_at": "auto",
-      "narration": "ستة مطابِقات مدمجة، اثنان للمصرّف وواحد منهما لوضع المراقبة، وثلاثة لأدوات التحليل، وواحد لمصرّفات Microsoft."
+     "value": "6",
+     "label": "مطابِقات مدمجة"
     },
     {
-      "id": "kinney-vspm-p02",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "الفكرة",
-      "kicker_en": "The idea",
-      "title": "تحليل لا كتابة",
-      "title_en": "Parsing, not writing",
-      "items": [
-        "تحلّل مخرجات الأدوات والمصرّفات",
-        "فتصل الأخطاء إلى لوحة المشكلات",
-        "وهي مدمجة جاهزة بلا إعداد"
-      ],
-      "reveal_at": "auto",
-      "narration": "يتضمّن المحرّر عدة مطابِقات مشكلات مدمجة جاهزة، مصمّمة لتحليل مخرجات الأدوات والمصرّفات الشائعة، فتظهر أخطاؤها في لوحة المشكلات."
+     "value": "2",
+     "label": "للمصرّف TypeScript"
     },
     {
-      "id": "kinney-vspm-p03",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "TypeScript",
-      "kicker_en": "TypeScript",
-      "title": "مطابِقان للمصرّف",
-      "title_en": "Two for the compiler",
-      "items": [
-        "$tsc لأخطاء المصرّف وتحذيراته",
-        "$tsc-watch مصمّم لوضع المراقبة",
-        "وكلاهما يعمل بلا إعداد"
-      ],
-      "reveal_at": "auto",
-      "narration": "لـ TypeScript مطابِقان: واحد لأخطاء المصرّف وتحذيراته، وآخر مصمّم خصيصًا لوضع المراقبة."
-    },
-    {
-      "id": "kinney-vspm-p04",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "Lint",
-      "kicker_en": "Lint",
-      "title": "ثلاثة لأدوات التحليل",
-      "title_en": "Three for linters",
-      "items": [
-        "$eslint لمخرجات ESLint",
-        "$eslint-compact للصيغة المضغوطة",
-        "$jshint لمعالجة أخطاء JSHint"
-      ],
-      "reveal_at": "auto",
-      "narration": "ولأدوات التحليل ثلاثة: واحد لمخرجات ESLint، وواحد لصيغته المضغوطة، وواحد لمعالجة مخرجات JSHint."
-    },
-    {
-      "id": "kinney-vspm-p05",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "Microsoft",
-      "kicker_en": "Microsoft",
-      "title": "مطابِق واحد للمصرّفات",
-      "title_en": "One for the Microsoft compilers",
-      "items": [
-        "$msCompile لمطابقة أخطاء MSBuild",
-        "والمصرّفات المتعلقة به من Microsoft",
-        "فتبقى الأخطاء في اللوحة نفسها"
-      ],
-      "reveal_at": "auto",
-      "narration": "ولمصرّفات Microsoft مطابِق واحد، يطابق الأخطاء من MSBuild والمصرّفات المتعلقة به."
-    },
-    {
-      "id": "kinney-vspm-p06",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "أكثر",
-      "kicker_en": "More",
-      "title": "القائمة تتوسّع",
-      "title_en": "The list grows",
-      "items": [
-        "الإضافات قد توفّر مطابِقات إضافية",
-        "فتتوسّع القائمة حسب أدواتك",
-        "وحسب اللغات المثبّتة عندك"
-      ],
-      "reveal_at": "auto",
-      "narration": "وضع في اعتبارك أن الإضافات قد توفّر مطابِقات إضافية أيضًا، فقد تتوسّع قائمتك المتاحة حسب أدواتك ولغاتك المثبّتة."
-    },
-    {
-      "id": "kinney-vspm-p07",
-      "template": "takeaway",
-      "title_px": 92,
-      "eyebrow": "الخلاصة",
-      "eyebrow_en": "In short",
-      "title": "ثلاثة أسطر",
-      "title_en": "Three lines",
-      "items": [
-        "ستة مطابِقات مدمجة تغطّي الأدوات الشائعة",
-        "و$tsc-watch لعملية المراقبة",
-        "والإضافات تضيف ما بعدها"
-      ],
-      "reveal_at": "auto",
-      "narration": "الخلاصة: ستة مطابِقات مدمجة تغطّي الأدوات الشائعة، وواحد منها لعملية المراقبة، وما بعدها تأتي به الإضافات."
-    },
-    {
-      "id": "kinney-vspm-p08",
-      "template": "closing",
-      "title_px": 72,
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "أساسيات التصحيح",
-      "title_en": "Debugging Basics",
-      "byline": "القسم التالي · أساسيات التصحيح",
-      "url": "/book/kinney/visual-studio-code/vscode-debugging-basics/",
-      "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة.",
-      "reveal_at": "auto",
-      "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: أساسيات التصحيح."
+     "value": "3",
+     "label": "لأدوات التحليل"
     }
-  ]
+   ],
+   "reveal_at": "auto",
+   "narration": "ستة مطابِقات مدمجة، اثنان للمصرّف وواحد منهما لوضع المراقبة، وثلاثة لأدوات التحليل، وواحد لمصرّفات Microsoft."
+  },
+  {
+   "id": "kinney-vspm-p02",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "تحليل لا كتابة",
+   "title_en": "Parsing, not writing",
+   "items": [
+    "تحلّل مخرجات الأدوات والمصرّفات",
+    "فتصل الأخطاء إلى لوحة المشكلات",
+    "وهي مدمجة جاهزة بلا إعداد"
+   ],
+   "reveal_at": "auto",
+   "narration": "يتضمّن المحرّر عدة مطابِقات مشكلات مدمجة جاهزة، مصمّمة لتحليل مخرجات الأدوات والمصرّفات الشائعة، فتظهر أخطاؤها في لوحة المشكلات."
+  },
+  {
+   "id": "kinney-vspm-p03",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "TypeScript",
+   "kicker_en": "TypeScript",
+   "title": "مطابِقان للمصرّف",
+   "title_en": "Two for the compiler",
+   "items": [
+    "$tsc لأخطاء المصرّف وتحذيراته",
+    "$tsc-watch مصمّم لوضع المراقبة",
+    "وكلاهما يعمل بلا إعداد"
+   ],
+   "reveal_at": "auto",
+   "narration": "لـ TypeScript مطابِقان: واحد لأخطاء المصرّف وتحذيراته، وآخر مصمّم خصيصًا لوضع المراقبة."
+  },
+  {
+   "id": "kinney-vspm-p04",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "Lint",
+   "kicker_en": "Lint",
+   "title": "ثلاثة لأدوات التحليل",
+   "title_en": "Three for linters",
+   "items": [
+    "$eslint لمخرجات ESLint",
+    "$eslint-compact للصيغة المضغوطة",
+    "$jshint لمعالجة أخطاء JSHint"
+   ],
+   "reveal_at": "auto",
+   "narration": "ولأدوات التحليل ثلاثة: واحد لمخرجات ESLint، وواحد لصيغته المضغوطة، وواحد لمعالجة مخرجات JSHint."
+  },
+  {
+   "id": "kinney-vspm-p05",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "Microsoft",
+   "kicker_en": "Microsoft",
+   "title": "مطابِق واحد للمصرّفات",
+   "title_en": "One for the Microsoft compilers",
+   "items": [
+    "$msCompile لمطابقة أخطاء MSBuild",
+    "والمصرّفات المتعلقة به من Microsoft",
+    "فتبقى الأخطاء في اللوحة نفسها"
+   ],
+   "reveal_at": "auto",
+   "narration": "ولمصرّفات Microsoft مطابِق واحد، يطابق الأخطاء من MSBuild والمصرّفات المتعلقة به."
+  },
+  {
+   "id": "kinney-vspm-p06",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "أكثر",
+   "kicker_en": "More",
+   "title": "القائمة تتوسّع",
+   "title_en": "The list grows",
+   "items": [
+    "الإضافات قد توفّر مطابِقات إضافية",
+    "فتتوسّع القائمة حسب أدواتك",
+    "وحسب اللغات المثبّتة عندك"
+   ],
+   "reveal_at": "auto",
+   "narration": "وضع في اعتبارك أن الإضافات قد توفّر مطابِقات إضافية أيضًا، فقد تتوسّع قائمتك المتاحة حسب أدواتك ولغاتك المثبّتة."
+  },
+  {
+   "id": "kinney-vspm-p07",
+   "template": "takeaway",
+   "title_px": 92,
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In short",
+   "title": "ثلاثة أسطر",
+   "title_en": "Three lines",
+   "items": [
+    "ستة مطابِقات مدمجة تغطّي الأدوات الشائعة",
+    "و$tsc-watch لعملية المراقبة",
+    "والإضافات تضيف ما بعدها"
+   ],
+   "reveal_at": "auto",
+   "narration": "الخلاصة: ستة مطابِقات مدمجة تغطّي الأدوات الشائعة، وواحد منها لعملية المراقبة، وما بعدها تأتي به الإضافات."
+  },
+  {
+   "id": "kinney-vspm-p08",
+   "template": "closing",
+   "title_px": 72,
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أساسيات التصحيح",
+   "title_en": "Debugging Basics",
+   "byline": "القسم التالي · أساسيات التصحيح",
+   "url": "/book/kinney/visual-studio-code/vscode-debugging-basics/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: أساسيات التصحيح."
+  }
+ ]
 }

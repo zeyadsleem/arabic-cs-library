@@ -1,180 +1,180 @@
 {
-  "id": "kinney/ai-development--claude-code-compaction",
-  "book": "kinney",
-  "title": "Compacting [الضغط (Compaction)]",
-  "head_left": "AI Development Setup (تهيئة البيئة)",
-  "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  },
-  "size": [
-    1920,
-    1080
-  ],
-  "fps": 30,
-  "version": 1,
-  "poster": {
-    "scene": 0
-  },
-  "provenance": {
-    "page": "content/kinney/ai-development--claude-code-compaction.md",
-    "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
-    "head": "head_left and head_right are the chapter video's own, copied from video/specs/kinney/ai-development-setup.json.",
-    "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
-    "media_gate": "Code-card narration is written long enough for the 15 s floor.",
-    "closing": "points at the next section in the chapter's manifest order, named by its own title."
-  },
-  "scenes": [
+ "id": "kinney/ai-development--claude-code-compaction",
+ "book": "kinney",
+ "title": "Compacting [الضغط (Compaction)]",
+ "head_left": "AI Development Setup (تهيئة البيئة)",
+ "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "version": 1,
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--claude-code-compaction.md",
+  "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
+  "head": "head_left and head_right are the chapter video's own, copied from video/specs/kinney/ai-development-setup.json.",
+  "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
+  "media_gate": "Code-card narration is written long enough for the 15 s floor.",
+  "closing": "points at the next section in the chapter's manifest order, named by its own title."
+ },
+ "scenes": [
+  {
+   "id": "kinney-cccp-p01",
+   "template": "title",
+   "title_px": 72,
+   "eyebrow": "الضغط",
+   "eyebrow_en": "Compaction",
+   "title": "لخّص، لكن التفاصيل قد تضيع",
+   "title_en": "Summarised, and detail can be lost",
+   "byline": "Steve Kinney · الدورة الثانية في هذا الكتاب",
+   "lede": "حين تطول الجلسة إلى حدّ لا يتذكّر فيه أحد أي قرار كان مهمًا، يلخّص الضغط الجلسة ليستمر العمل بسياق أقل. وهذا يساعد، لكنه يبقى ضغطًا، وقد تضيع التفاصيل.",
+   "stats": [
     {
-      "id": "kinney-cccp-p01",
-      "template": "title",
-      "title_px": 72,
-      "eyebrow": "الضغط",
-      "eyebrow_en": "Compaction",
-      "title": "لخّص، لكن التفاصيل قد تضيع",
-      "title_en": "Summarised, and detail can be lost",
-      "byline": "Steve Kinney · الدورة الثانية في هذا الكتاب",
-      "lede": "حين تطول الجلسة إلى حدّ لا يتذكّر فيه أحد أي قرار كان مهمًا، يلخّص الضغط الجلسة ليستمر العمل بسياق أقل. وهذا يساعد، لكنه يبقى ضغطًا، وقد تضيع التفاصيل.",
-      "stats": [
-        {
-          "value": "5",
-          "label": "أشياء تُحفظ قبل الضغط"
-        },
-        {
-          "value": "3",
-          "label": "أسئلة تُسأل بعده"
-        },
-        {
-          "value": "1",
-          "label": "قرار في ملف"
-        }
-      ],
-      "reveal_at": "auto",
-      "narration": "حين تطول الجلسة إلى حدّ لا يتذكّر فيه أحد أي قرار كان مهمًا، يلخّص الضغط الجلسة ليستمر العمل بسياق أقل. وهذا يساعد، لكنه يبقى ضغطًا، وقد تضيع التفاصيل."
+     "value": "5",
+     "label": "أشياء تُحفظ قبل الضغط"
     },
     {
-      "id": "kinney-cccp-p02",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "قبل",
-      "kicker_en": "Before",
-      "title": "ما تحفظه قبل الضغط",
-      "title_en": "What to preserve before compacting",
-      "items": [
-        "الخطة في ملف أو في الاختبارات",
-        "فرق الفرع متماسك وأوامر التحقق معروفة",
-        "العوائق موثّقة مع مخرَج الأوامر"
-      ],
-      "reveal_at": "auto",
-      "narration": "قبل أن تُضغط مهمة طويلة، تأكد أن الحالة المهمة موجودة في نظام الملفات: الخطة مكتوبة في ملف أو منعكسة في الاختبارات، وفرق الفرع متماسك، وأوامر التحقق معروفة، والعوائق موثّقة مع مخرَج الأوامر."
+     "value": "3",
+     "label": "أسئلة تُسأل بعده"
     },
     {
-      "id": "kinney-cccp-p03",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "الدائم",
-      "kicker_en": "The durable part",
-      "title": "القرارات التي تبقى",
-      "title_en": "The decisions that stay",
-      "items": [
-        "في CLAUDE.md أو القواعد",
-        "أو في المهارات",
-        "أو في توثيق المشروع"
-      ],
-      "reveal_at": "auto",
-      "narration": "والقرارات تُسجَّل في CLAUDE.md أو القواعد أو المهارات أو توثيق المشروع حين تحتاج إلى البقاء. وإذا احتاجت جلسة مستقبلية إلى تذكّر قرار دقيق، فضع ذلك القرار في ملف قبل الضغط، لا بعد الجلسة."
-    },
-    {
-      "id": "kinney-cccp-p04",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "اليدوي",
-      "kicker_en": "Manual",
-      "title": "الضغط اليدوي",
-      "title_en": "Manual compaction",
-      "items": [
-        "حين تبقى الجلسة على الهدف نفسه",
-        "ويصير السياق مشوّشًا",
-        "فالضغط يعيدها إلى الهدف بسياق أقل"
-      ],
-      "reveal_at": "auto",
-      "narration": "استخدم الضغط اليدوي حين تظل الجلسة على الهدف نفسه لكن السياق يصير مشوّشًا. فأنت لا تغيّر المهمة، بل تنظّف ما تحمله الجلسة من تفاصيل لم تعد تخدمها."
-    },
-    {
-      "id": "kinney-cccp-p05",
-      "template": "section",
-      "title_px": 88,
-      "kicker": "بعد الضغط",
-      "kicker_en": "After compacting",
-      "title": "اطلب إعادة البيان",
-      "title_en": "Ask for a restatement",
-      "code": "Restate the goal, files changed,\nremaining tasks, and verification commands.\nDo not edit files.",
-      "code_caption": "إعادة بيان الهدف والملفات والمهام وأوامر التحقق",
-      "reveal_at": "auto",
-      "narration": "وبعد الضغط، اطلب من Claude أن يعيد بيان الهدف والملفات التي تغيّرت والمهام الباقية وأوامر التحقق، وألا يعدّل ملفًا في هذه الخطوة. ثم قارن إجابته بـ git diff وبخطة المهمة قبل أن تتابع."
-    },
-    {
-      "id": "kinney-cccp-p06",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "الخطّافات",
-      "kicker_en": "Hooks",
-      "title": "الخطّافات حول الضغط",
-      "title_en": "Hooks around compaction",
-      "items": [
-        "تستخدمها للتدقيق أو لحفظ الحالة",
-        "باعتدال",
-        "لا لإخفاء حالة مشروع حسّاسة في أتمتة غير مرئية"
-      ],
-      "reveal_at": "auto",
-      "narration": "ويكشف Claude Code أحداث خطّافات حول الضغط. استخدمها باعتدال للتدقيق أو للحفاظ على الحالة، لا لإخفاء حالة مشروع حسّاسة في أتمتة غير مرئية."
-    },
-    {
-      "id": "kinney-cccp-p07",
-      "template": "section",
-      "title_px": 94,
-      "kicker": "السياق",
-      "kicker_en": "Context",
-      "title": "السياق الكبير ليس بديلًا",
-      "title_en": "A large context is not a replacement",
-      "items": [
-        "أسماء مثل sonnet[1m] و opus[1m] تقلّل الحاجة إلى الضغط",
-        "لكنها لا تلغي الحاجة إلى حالة نظيفة",
-        "فمليون رمز من محادثة غير واضحة يبقى غير واضح"
-      ],
-      "reveal_at": "auto",
-      "narration": "قد تقلّل النماذج ذات السياق الكبير مثل sonnet[1m] و opus[1m] الحاجة إلى الضغط، لكنها لا تلغي الحاجة إلى حالة مهمة نظيفة. فمليون رمز من محادثة غير واضحة يبقى غير واضح."
-    },
-    {
-      "id": "kinney-cccp-p08",
-      "template": "takeaway",
-      "title_px": 92,
-      "eyebrow": "الخلاصة",
-      "eyebrow_en": "In short",
-      "title": "ثلاثة أسطر",
-      "title_en": "Three lines",
-      "items": [
-        "ضع الخطة والقرارات والعوائق في نظام الملفات قبل الضغط",
-        "وبعده اطلب إعادة بيان الهدف والملفات والمهام وأوامر التحقق",
-        "وقارن البيان بخطة المهمة وفرق الفرع قبل المتابعة"
-      ],
-      "reveal_at": "auto",
-      "narration": "الخلاصة ثلاثة أسطر: ضع الخطة والقرارات والعوائق في نظام الملفات قبل الضغط، واطلب بعد الضغط إعادة بيان الهدف والملفات والمهام وأوامر التحقق، وقارن ذلك بـ git diff قبل المتابعة."
-    },
-    {
-      "id": "kinney-cccp-p09",
-      "template": "closing",
-      "title_px": 72,
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "تشجيع التفكير",
-      "title_en": "Encouraging Thinking",
-      "byline": "القسم التالي · تشجيع التفكير",
-      "url": "/book/kinney/ai-development/claude-code-thinking/",
-      "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة.",
-      "reveal_at": "auto",
-      "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: تشجيع التفكير."
+     "value": "1",
+     "label": "قرار في ملف"
     }
-  ]
+   ],
+   "reveal_at": "auto",
+   "narration": "حين تطول الجلسة إلى حدّ لا يتذكّر فيه أحد أي قرار كان مهمًا، يلخّص الضغط الجلسة ليستمر العمل بسياق أقل. وهذا يساعد، لكنه يبقى ضغطًا، وقد تضيع التفاصيل."
+  },
+  {
+   "id": "kinney-cccp-p02",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "قبل",
+   "kicker_en": "Before",
+   "title": "ما تحفظه قبل الضغط",
+   "title_en": "What to preserve before compacting",
+   "items": [
+    "الخطة في ملف أو في الاختبارات",
+    "فرق الفرع متماسك وأوامر التحقق معروفة",
+    "العوائق موثّقة مع مخرَج الأوامر"
+   ],
+   "reveal_at": "auto",
+   "narration": "قبل أن تُضغط مهمة طويلة، تأكد أن الحالة المهمة موجودة في نظام الملفات: الخطة مكتوبة في ملف أو منعكسة في الاختبارات، وفرق الفرع متماسك، وأوامر التحقق معروفة، والعوائق موثّقة مع مخرَج الأوامر."
+  },
+  {
+   "id": "kinney-cccp-p03",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "الدائم",
+   "kicker_en": "The durable part",
+   "title": "القرارات التي تبقى",
+   "title_en": "The decisions that stay",
+   "items": [
+    "في CLAUDE.md أو القواعد",
+    "أو في المهارات",
+    "أو في توثيق المشروع"
+   ],
+   "reveal_at": "auto",
+   "narration": "والقرارات تُسجَّل في CLAUDE.md أو القواعد أو المهارات أو توثيق المشروع حين تحتاج إلى البقاء. وإذا احتاجت جلسة مستقبلية إلى تذكّر قرار دقيق، فضع ذلك القرار في ملف قبل الضغط، لا بعد الجلسة."
+  },
+  {
+   "id": "kinney-cccp-p04",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "اليدوي",
+   "kicker_en": "Manual",
+   "title": "الضغط اليدوي",
+   "title_en": "Manual compaction",
+   "items": [
+    "حين تبقى الجلسة على الهدف نفسه",
+    "ويصير السياق مشوّشًا",
+    "فالضغط يعيدها إلى الهدف بسياق أقل"
+   ],
+   "reveal_at": "auto",
+   "narration": "استخدم الضغط اليدوي حين تظل الجلسة على الهدف نفسه لكن السياق يصير مشوّشًا. فأنت لا تغيّر المهمة، بل تنظّف ما تحمله الجلسة من تفاصيل لم تعد تخدمها."
+  },
+  {
+   "id": "kinney-cccp-p05",
+   "template": "section",
+   "title_px": 88,
+   "kicker": "بعد الضغط",
+   "kicker_en": "After compacting",
+   "title": "اطلب إعادة البيان",
+   "title_en": "Ask for a restatement",
+   "code": "Restate the goal, files changed,\nremaining tasks, and verification commands.\nDo not edit files.",
+   "code_caption": "إعادة بيان الهدف والملفات والمهام وأوامر التحقق",
+   "reveal_at": "auto",
+   "narration": "وبعد الضغط، اطلب من Claude أن يعيد بيان الهدف والملفات التي تغيّرت والمهام الباقية وأوامر التحقق، وألا يعدّل ملفًا في هذه الخطوة. ثم قارن إجابته بـ git diff وبخطة المهمة قبل أن تتابع."
+  },
+  {
+   "id": "kinney-cccp-p06",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "الخطّافات",
+   "kicker_en": "Hooks",
+   "title": "الخطّافات حول الضغط",
+   "title_en": "Hooks around compaction",
+   "items": [
+    "تستخدمها للتدقيق أو لحفظ الحالة",
+    "باعتدال",
+    "لا لإخفاء حالة مشروع حسّاسة في أتمتة غير مرئية"
+   ],
+   "reveal_at": "auto",
+   "narration": "ويكشف Claude Code أحداث خطّافات حول الضغط. استخدمها باعتدال للتدقيق أو للحفاظ على الحالة، لا لإخفاء حالة مشروع حسّاسة في أتمتة غير مرئية."
+  },
+  {
+   "id": "kinney-cccp-p07",
+   "template": "section",
+   "title_px": 94,
+   "kicker": "السياق",
+   "kicker_en": "Context",
+   "title": "السياق الكبير ليس بديلًا",
+   "title_en": "A large context is not a replacement",
+   "items": [
+    "أسماء مثل sonnet[1m] و opus[1m] تقلّل الحاجة إلى الضغط",
+    "لكنها لا تلغي الحاجة إلى حالة نظيفة",
+    "فمليون رمز من محادثة غير واضحة يبقى غير واضح"
+   ],
+   "reveal_at": "auto",
+   "narration": "قد تقلّل النماذج ذات السياق الكبير مثل sonnet[1m] و opus[1m] الحاجة إلى الضغط، لكنها لا تلغي الحاجة إلى حالة مهمة نظيفة. فمليون رمز من محادثة غير واضحة يبقى غير واضح."
+  },
+  {
+   "id": "kinney-cccp-p08",
+   "template": "takeaway",
+   "title_px": 92,
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In short",
+   "title": "ثلاثة أسطر",
+   "title_en": "Three lines",
+   "items": [
+    "ضع الخطة والقرارات والعوائق في نظام الملفات قبل الضغط",
+    "وبعده اطلب إعادة بيان الهدف والملفات والمهام وأوامر التحقق",
+    "وقارن البيان بخطة المهمة وفرق الفرع قبل المتابعة"
+   ],
+   "reveal_at": "auto",
+   "narration": "الخلاصة ثلاثة أسطر: ضع الخطة والقرارات والعوائق في نظام الملفات قبل الضغط، واطلب بعد الضغط إعادة بيان الهدف والملفات والمهام وأوامر التحقق، وقارن ذلك بـ git diff قبل المتابعة."
+  },
+  {
+   "id": "kinney-cccp-p09",
+   "template": "closing",
+   "title_px": 72,
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تشجيع التفكير",
+   "title_en": "Encouraging Thinking",
+   "byline": "القسم التالي · تشجيع التفكير",
+   "url": "/book/kinney/ai-development/claude-code-thinking/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: تشجيع التفكير."
+  }
+ ]
 }

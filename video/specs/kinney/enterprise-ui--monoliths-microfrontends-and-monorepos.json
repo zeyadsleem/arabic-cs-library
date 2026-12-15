@@ -218,7 +218,7 @@
    "title_px": 104,
    "byline": "القسم التالي · اتحاد الوحدات (Module Federation)",
    "url": "/book/kinney/enterprise-ui/module-federation/",
-   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة.",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
    "reveal_at": "auto",
    "narration": "بهذا ينتهي الدرس. والخطوة التالية أداة تتكرّر في هذا السياق: اتحاد الوحدات، وكيف يجعل التركيب وقت التشغيل ممكنًا في المتصفح."
   }

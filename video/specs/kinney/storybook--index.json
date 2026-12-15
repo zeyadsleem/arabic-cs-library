@@ -1,232 +1,232 @@
 {
-  "id": "kinney/storybook--index",
-  "book": "kinney",
-  "title": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
-  "head_left": "Design Systems in Storybook (أنظمة التصميم)",
-  "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  },
-  "fps": 30,
-  "size": [
-    1920,
-    1080
-  ],
-  "scenes": [
+ "id": "kinney/storybook--index",
+ "book": "kinney",
+ "title": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_left": "Design Systems in Storybook (أنظمة التصميم)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "scenes": [
+  {
+   "id": "kinney-sb-p01",
+   "template": "title",
+   "eyebrow": "دورة أنظمة التصميم",
+   "eyebrow_en": "Design Systems",
+   "title": "بناء أنظمة التصميم في Storybook",
+   "title_en": "Building Design Systems in Storybook",
+   "title_px": 76,
+   "byline": "Steve Kinney · الدورة الثانية عشرة في هذا الكتاب",
+   "lede": "مكتبة مكوّنات واحدة، موثّقة ومُختبرة، بدل إعادة اختراع العجلة.",
+   "stats": [
     {
-      "id": "kinney-sb-p01",
-      "template": "title",
-      "eyebrow": "دورة أنظمة التصميم",
-      "eyebrow_en": "Design Systems",
-      "title": "بناء أنظمة التصميم في Storybook",
-      "title_en": "Building Design Systems in Storybook",
-      "title_px": 76,
-      "byline": "Steve Kinney · الدورة الثانية عشرة في هذا الكتاب",
-      "lede": "مكتبة مكوّنات واحدة، موثّقة ومُختبرة، بدل إعادة اختراع العجلة.",
-      "stats": [
-        {
-          "value": "40",
-          "label": "قسمًا في الدورة"
-        },
-        {
-          "value": "4",
-          "label": "أدوات مساندة"
-        },
-        {
-          "value": "1",
-          "label": "مستودع انطلاقي"
-        }
-      ],
-      "reveal_at": "auto",
-      "narration": "هذه دورة بناء أنظمة التصميم في Storybook. الفكرة أن تصبح لديك مكتبة مكوّنات واحدة موثّقة ومُختبرة، بدل أن تعيد اختراع العجلة في كل ميزة."
+     "value": "40",
+     "label": "قسمًا في الدورة"
     },
     {
-      "id": "kinney-sb-p02",
-      "template": "section",
-      "kicker": "لماذا",
-      "kicker_en": "Why",
-      "title": "تغيير واحد، في كل مكان",
-      "title_en": "One change, everywhere",
-      "title_px": 100,
-      "item_px": 38,
-      "item_pad": 26,
-      "items": [
-        "مجموعة موحّدة من المكوّنات",
-        "تغيير واسع بلا تعديل يدوي",
-        "لغة واحدة للتصميم والكود"
-      ],
-      "reveal_at": "auto",
-      "narration": "نظام التصميم يوفّر مجموعة موحّدة من المكوّنات، فتتغيّر الواجهة كلها من مكان واحد. والأهم أنه يجعل التصميم والكود يتكلّمان بلغة واحدة."
+     "value": "4",
+     "label": "أدوات مساندة"
     },
     {
-      "id": "kinney-sb-p03",
-      "template": "section",
-      "kicker": "البداية",
-      "kicker_en": "Setup",
-      "title": "قصة أولى لمكوّن زرّ",
-      "title_en": "A first story for a button",
-      "title_px": 100,
-      "item_px": 38,
-      "item_pad": 26,
-      "items": [
-        "ملف جانبي يعرّف المكوّن",
-        "وقصة لكل حالة تريد رؤيتها",
-        "والعنوان يحدّد موضعه في الشريط"
-      ],
-      "reveal_at": "auto",
-      "narration": "البداية قصة أولى لمكوّن زرّ: ملف جانبي يعرّف المكوّن، وقصة لكل حالة تريد أن تراها. والعنوان هو ما يحدّد موضع المكوّن في الشريط الجانبي."
-    },
-    {
-      "id": "kinney-sb-p04",
-      "template": "section",
-      "kicker": "المتغيّرات",
-      "kicker_en": "Variants",
-      "title": "حالات كثيرة من مكوّن واحد",
-      "title_en": "Many states, one component",
-      "title_px": 96,
-      "item_px": 38,
-      "item_pad": 26,
-      "items": [
-        "متغيّر لكل حجم أو لون",
-        "وأدوات تحكّم تجرّب الخصائص حيًّا",
-        "ووسائط افتراضية تختصر التكرار"
-      ],
-      "reveal_at": "auto",
-      "narration": "ثم تتكاثر الحالات: متغيّر لكل حجم أو لون، وأدوات تحكّم تجرّب الخصائص حيًّا. والوسائط الافتراضية تختصر التكرار بدل أن تكتبه في كل قصة."
-    },
-    {
-      "id": "kinney-sb-p05",
-      "template": "section",
-      "kicker": "الأنماط",
-      "kicker_en": "Styling",
-      "title": "متغيّرات معرَّفة في مكان واحد",
-      "title_en": "Variants defined in one place",
-      "title_px": 92,
-      "item_px": 38,
-      "item_pad": 26,
-      "items": [
-        "أداة CVA تعرّف المتغيّرات",
-        "Tailwind يبني الأنماط",
-        "clsx يركّب الأصناف"
-      ],
-      "reveal_at": "auto",
-      "narration": "مع Class Variance Authority تصبح المتغيّرات معرَّفة في مكان واحد، ثم Tailwind يبني الأنماط، و clsx يركّب الأصناف. فيبقى الزرّ واحدًا بأنماط محسوبة."
-    },
-    {
-      "id": "kinney-sb-p06",
-      "template": "section",
-      "kicker": "السمات",
-      "kicker_en": "Theming",
-      "title": "وضع داكن من نفس المكوّن",
-      "title_en": "Dark mode from the same component",
-      "title_px": 96,
-      "item_px": 38,
-      "item_pad": 26,
-      "items": [
-        "سمة تُبدّل الألوان لا نسخة ثانية",
-        "وألوان مخصّصة من Tailwind",
-        "وخطوط مستوردة لا من الشبكة"
-      ],
-      "reveal_at": "auto",
-      "narration": "الوضع الداكن ليس نسخة ثانية من كل مكوّن، بل سمة تُبدّل الألوان. وتخصّص ألوان Tailwind، وتستورد الخطوط من حزمة بدل الشبكة."
-    },
-    {
-      "id": "kinney-sb-p07",
-      "template": "section",
-      "kicker": "التوثيق",
-      "kicker_en": "Documentation",
-      "title": "صفحات تُقرأ كدليل",
-      "title_en": "Pages that read like a guide",
-      "title_px": 104,
-      "item_px": 38,
-      "item_pad": 26,
-      "items": [
-        "MDX يمزج الشرح بالمكوّن الحيّ",
-        "ولوحة ألوان ومعرض أيقونات",
-        "وتنظيم هرمي يسهّل الوصول"
-      ],
-      "reveal_at": "auto",
-      "narration": "التوثيق جزء من العمل: MDX يمزج الشرح بالمكوّن الحيّ، ولوحة ألوان ومعرض أيقونات يُولَّدان من السمات. والتنظيم الهرمي يجعل الوصول إلى المكوّن سريعًا."
-    },
-    {
-      "id": "kinney-sb-p08",
-      "template": "section",
-      "kicker": "الاختبار",
-      "kicker_en": "Testing",
-      "title": "دوال تشغيل تختبر القصة",
-      "title_en": "Play functions test the story",
-      "title_px": 100,
-      "item_px": 38,
-      "item_pad": 26,
-      "items": [
-        "دالة تشغيل تنفّذ سيناريو",
-        "ومشغّل اختبارات يشغّلها",
-        "وانحدار بصري يرصد الفرق"
-      ],
-      "reveal_at": "auto",
-      "narration": "القصة يمكن أن تختبر نفسها: دالة تشغيل تنفّذ سيناريو، ومشغّل اختبارات يشغّلها. ثم يأتي الانحدار البصري ليقارن اللقطات عبر الإيداعات."
-    },
-    {
-      "id": "kinney-sb-p09",
-      "template": "section",
-      "kicker": "الإتاحة",
-      "kicker_en": "Accessibility",
-      "title": "فحص لا يُترك للعين",
-      "title_en": "A check you do not leave to the eye",
-      "title_px": 96,
-      "item_px": 38,
-      "item_pad": 26,
-      "items": [
-        "فحص آلي لكل قصة",
-        "وتباين ألوان مقروء",
-        "وتسميات لأدوات التحكّم"
-      ],
-      "reveal_at": "auto",
-      "narration": "فحص إتاحة الوصول لا يُترك للعين: كل قصة تُفحص آليًا، فيظهر ضعف التباين أو التسمية الناقصة قبل أن يصل المكوّن إلى المستخدم."
-    },
-    {
-      "id": "kinney-sb-p10",
-      "template": "takeaway",
-      "eyebrow": "الخلاصة",
-      "eyebrow_en": "In summary",
-      "title": "مكتبة، لا مجموعة ملفات",
-      "title_en": "A library, not a pile of files",
-      "title_px": 96,
-      "item_px": 38,
-      "item_pad": 24,
-      "items": [
-        "قصة لكل حالة",
-        "ومتغيّرات معرَّفة في مكان واحد",
-        "وتوثيق واختبار داخل الحلقة"
-      ],
-      "reveal_at": "auto",
-      "narration": "الخلاصة أن ما تبنيه مكتبة لا مجموعة ملفات: قصة لكل حالة، ومتغيّرات معرَّفة في مكان واحد، وتوثيق واختبار داخل الحلقة نفسها."
-    },
-    {
-      "id": "kinney-sb-p11",
-      "template": "closing",
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "التنسيق بأدوات مساعدة",
-      "title_en": "Tailwind CSS",
-      "title_px": 104,
-      "byline": "الفيديو الثالث عشر · Tailwind CSS",
-      "url": "/book/kinney/tailwind/index/",
-      "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة.",
-      "reveal_at": "auto",
-      "narration": "بهذا ينتهي فصل Storybook. الفصل التالي عن Tailwind CSS، حيث تُبنى الأنماط التي استخدمناها هنا."
+     "value": "1",
+     "label": "مستودع انطلاقي"
     }
-  ],
-  "provenance": {
-    "page": "content/kinney/storybook--index.md",
-    "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
-    "narration_source": "Achird reading of the narration text in this spec",
-    "closing_byline": "The closing card names its destination: الفيديو الثالث عشر · Tailwind CSS. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page prints a video label, so the byline carries it word for word rather than a bare 'الفصل التالي في هذا الكتاب'. Before: 'الدورة التالية في هذا الكتاب'."
+   ],
+   "reveal_at": "auto",
+   "narration": "هذه دورة بناء أنظمة التصميم في Storybook. الفكرة أن تصبح لديك مكتبة مكوّنات واحدة موثّقة ومُختبرة، بدل أن تعيد اختراع العجلة في كل ميزة."
   },
-  "version": 1,
-  "poster": {
-    "scene": 0,
-    "at": 4.672
+  {
+   "id": "kinney-sb-p02",
+   "template": "section",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "تغيير واحد، في كل مكان",
+   "title_en": "One change, everywhere",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "مجموعة موحّدة من المكوّنات",
+    "تغيير واسع بلا تعديل يدوي",
+    "لغة واحدة للتصميم والكود"
+   ],
+   "reveal_at": "auto",
+   "narration": "نظام التصميم يوفّر مجموعة موحّدة من المكوّنات، فتتغيّر الواجهة كلها من مكان واحد. والأهم أنه يجعل التصميم والكود يتكلّمان بلغة واحدة."
+  },
+  {
+   "id": "kinney-sb-p03",
+   "template": "section",
+   "kicker": "البداية",
+   "kicker_en": "Setup",
+   "title": "قصة أولى لمكوّن زرّ",
+   "title_en": "A first story for a button",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "ملف جانبي يعرّف المكوّن",
+    "وقصة لكل حالة تريد رؤيتها",
+    "والعنوان يحدّد موضعه في الشريط"
+   ],
+   "reveal_at": "auto",
+   "narration": "البداية قصة أولى لمكوّن زرّ: ملف جانبي يعرّف المكوّن، وقصة لكل حالة تريد أن تراها. والعنوان هو ما يحدّد موضع المكوّن في الشريط الجانبي."
+  },
+  {
+   "id": "kinney-sb-p04",
+   "template": "section",
+   "kicker": "المتغيّرات",
+   "kicker_en": "Variants",
+   "title": "حالات كثيرة من مكوّن واحد",
+   "title_en": "Many states, one component",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "متغيّر لكل حجم أو لون",
+    "وأدوات تحكّم تجرّب الخصائص حيًّا",
+    "ووسائط افتراضية تختصر التكرار"
+   ],
+   "reveal_at": "auto",
+   "narration": "ثم تتكاثر الحالات: متغيّر لكل حجم أو لون، وأدوات تحكّم تجرّب الخصائص حيًّا. والوسائط الافتراضية تختصر التكرار بدل أن تكتبه في كل قصة."
+  },
+  {
+   "id": "kinney-sb-p05",
+   "template": "section",
+   "kicker": "الأنماط",
+   "kicker_en": "Styling",
+   "title": "متغيّرات معرَّفة في مكان واحد",
+   "title_en": "Variants defined in one place",
+   "title_px": 92,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "أداة CVA تعرّف المتغيّرات",
+    "Tailwind يبني الأنماط",
+    "clsx يركّب الأصناف"
+   ],
+   "reveal_at": "auto",
+   "narration": "مع Class Variance Authority تصبح المتغيّرات معرَّفة في مكان واحد، ثم Tailwind يبني الأنماط، و clsx يركّب الأصناف. فيبقى الزرّ واحدًا بأنماط محسوبة."
+  },
+  {
+   "id": "kinney-sb-p06",
+   "template": "section",
+   "kicker": "السمات",
+   "kicker_en": "Theming",
+   "title": "وضع داكن من نفس المكوّن",
+   "title_en": "Dark mode from the same component",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "سمة تُبدّل الألوان لا نسخة ثانية",
+    "وألوان مخصّصة من Tailwind",
+    "وخطوط مستوردة لا من الشبكة"
+   ],
+   "reveal_at": "auto",
+   "narration": "الوضع الداكن ليس نسخة ثانية من كل مكوّن، بل سمة تُبدّل الألوان. وتخصّص ألوان Tailwind، وتستورد الخطوط من حزمة بدل الشبكة."
+  },
+  {
+   "id": "kinney-sb-p07",
+   "template": "section",
+   "kicker": "التوثيق",
+   "kicker_en": "Documentation",
+   "title": "صفحات تُقرأ كدليل",
+   "title_en": "Pages that read like a guide",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "MDX يمزج الشرح بالمكوّن الحيّ",
+    "ولوحة ألوان ومعرض أيقونات",
+    "وتنظيم هرمي يسهّل الوصول"
+   ],
+   "reveal_at": "auto",
+   "narration": "التوثيق جزء من العمل: MDX يمزج الشرح بالمكوّن الحيّ، ولوحة ألوان ومعرض أيقونات يُولَّدان من السمات. والتنظيم الهرمي يجعل الوصول إلى المكوّن سريعًا."
+  },
+  {
+   "id": "kinney-sb-p08",
+   "template": "section",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "دوال تشغيل تختبر القصة",
+   "title_en": "Play functions test the story",
+   "title_px": 100,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "دالة تشغيل تنفّذ سيناريو",
+    "ومشغّل اختبارات يشغّلها",
+    "وانحدار بصري يرصد الفرق"
+   ],
+   "reveal_at": "auto",
+   "narration": "القصة يمكن أن تختبر نفسها: دالة تشغيل تنفّذ سيناريو، ومشغّل اختبارات يشغّلها. ثم يأتي الانحدار البصري ليقارن اللقطات عبر الإيداعات."
+  },
+  {
+   "id": "kinney-sb-p09",
+   "template": "section",
+   "kicker": "الإتاحة",
+   "kicker_en": "Accessibility",
+   "title": "فحص لا يُترك للعين",
+   "title_en": "A check you do not leave to the eye",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 26,
+   "items": [
+    "فحص آلي لكل قصة",
+    "وتباين ألوان مقروء",
+    "وتسميات لأدوات التحكّم"
+   ],
+   "reveal_at": "auto",
+   "narration": "فحص إتاحة الوصول لا يُترك للعين: كل قصة تُفحص آليًا، فيظهر ضعف التباين أو التسمية الناقصة قبل أن يصل المكوّن إلى المستخدم."
+  },
+  {
+   "id": "kinney-sb-p10",
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "مكتبة، لا مجموعة ملفات",
+   "title_en": "A library, not a pile of files",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 24,
+   "items": [
+    "قصة لكل حالة",
+    "ومتغيّرات معرَّفة في مكان واحد",
+    "وتوثيق واختبار داخل الحلقة"
+   ],
+   "reveal_at": "auto",
+   "narration": "الخلاصة أن ما تبنيه مكتبة لا مجموعة ملفات: قصة لكل حالة، ومتغيّرات معرَّفة في مكان واحد، وتوثيق واختبار داخل الحلقة نفسها."
+  },
+  {
+   "id": "kinney-sb-p11",
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التنسيق بأدوات مساعدة",
+   "title_en": "Tailwind CSS",
+   "title_px": 104,
+   "byline": "الفيديو الثالث عشر · Tailwind CSS",
+   "url": "/book/kinney/tailwind/index/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "narration": "بهذا ينتهي فصل Storybook. الفصل التالي عن Tailwind CSS، حيث تُبنى الأنماط التي استخدمناها هنا."
   }
+ ],
+ "provenance": {
+  "page": "content/kinney/storybook--index.md",
+  "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
+  "narration_source": "Achird reading of the narration text in this spec",
+  "closing_byline": "The closing card names its destination: الفيديو الثالث عشر · Tailwind CSS. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page prints a video label, so the byline carries it word for word rather than a bare 'الفصل التالي في هذا الكتاب'. Before: 'الدورة التالية في هذا الكتاب'."
+ },
+ "version": 1,
+ "poster": {
+  "scene": 0,
+  "at": 4.672
+ }
 }

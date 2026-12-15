@@ -1,256 +1,256 @@
 {
-  "id": "kinney/openclaw--index",
-  "book": "kinney",
-  "title": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
-  "head_left": "OpenClaw (مساعدك الذكي الشخصي)",
-  "head_right": "Lecture 7 of 16 (المحاضرة 7 من 16)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  },
-  "fps": 30,
-  "size": [
-    1920,
-    1080
-  ],
-  "poster": {
-    "scene": 0,
-    "at": 6.0
-  },
-  "scenes": [
+ "id": "kinney/openclaw--index",
+ "book": "kinney",
+ "title": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_left": "OpenClaw (مساعدك الذكي الشخصي)",
+ "head_right": "Lecture 7 of 16 (المحاضرة 7 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 6.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "OpenClaw (مساعدك الشخصي)",
+   "title": "مساعد يعيش على جهازك",
+   "title_en": "An assistant that lives on your machine",
+   "title_px": 104,
+   "byline": "Steve Kinney · الدورة السابعة في هذا الكتاب",
+   "lede": "بوابة في الخلفية، ومزوّد نموذج تختاره، وقنوات دردشة تستخدمها أصلًا.",
+   "stats": [
     {
-      "template": "title",
-      "eyebrow": "OpenClaw (مساعدك الشخصي)",
-      "title": "مساعد يعيش على جهازك",
-      "title_en": "An assistant that lives on your machine",
-      "title_px": 104,
-      "byline": "Steve Kinney · الدورة السابعة في هذا الكتاب",
-      "lede": "بوابة في الخلفية، ومزوّد نموذج تختاره، وقنوات دردشة تستخدمها أصلًا.",
-      "stats": [
-        {
-          "value": "10",
-          "label": "محاور نمرّ عليها"
-        },
-        {
-          "value": "1",
-          "label": "بوابة في الخلفية"
-        },
-        {
-          "value": "2",
-          "label": "تكاملان: بريد وتقويم"
-        }
-      ],
-      "id": "kinney-koc-p01",
-      "reveal_at": "auto",
-      "narration": "هذا الفصل عن مساعد شخصي يعيش على جهازك، بوابة تعمل في الخلفية وتصلك عبر تطبيقات الدردشة التي تستخدمها.",
-      "duration": 11.8
+     "value": "10",
+     "label": "محاور نمرّ عليها"
     },
     {
-      "template": "section",
-      "kicker": "ما هو",
-      "kicker_en": "What it is",
-      "title": "مساعد على جهازك",
-      "title_en": "An assistant on your own machine",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 26,
-      "items": [
-        "بوابة تعمل في الخلفية على جهازك",
-        "تتصل بمزوّد النموذج الذي تختاره",
-        "ويصلك عبر تطبيقات الدردشة نفسها"
-      ],
-      "extra_css": ".title-en{text-align:left!important}",
-      "id": "kinney-koc-p02",
-      "reveal_at": 3.5,
-      "narration": "OpenClaw مساعد ذكاء اصطناعي شخصي، يعيش على الجهاز الذي تعمل عليه. يشغّل بوابة في الخلفية، ويتصل بمزوّد النموذج الذي تختاره أنت.",
-      "duration": 11.6
+     "value": "1",
+     "label": "بوابة في الخلفية"
     },
     {
-      "template": "section",
-      "kicker": "البداية",
-      "kicker_en": "Getting started",
-      "title": "التثبيت والتهيئة",
-      "title_en": "Install and configure",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 26,
-      "items": [
-        "تشغيله على جهازك",
-        "ربطه بمزوّد نموذج",
-        "ضبط الصلاحيات التي يحتاجها"
-      ],
-      "extra_css": ".title-en{text-align:left!important}",
-      "id": "kinney-koc-p03",
-      "reveal_at": "auto",
-      "narration": "تبدأ بتشغيله على جهازك وربطه بمزوّد نموذج تختاره. ثم تضبط الصلاحيات التي يحتاجها ليكون مفيدًا من دون أن يتجاوز حدّه.",
-      "duration": 10.5
-    },
-    {
-      "template": "section",
-      "kicker": "الوكيل والأمن",
-      "kicker_en": "Agent and approvals",
-      "title": "سلوكه وحدوده",
-      "title_en": "How it behaves, and what it may not do",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 24,
-      "items": [
-        "ملفات مساحة العمل تحدد كيف يعمل",
-        "وكيف يتذكر ما جرى",
-        "وما يجب أن يسألك عنه أولًا"
-      ],
-      "extra_css": ".title-en{text-align:left!important}",
-      "id": "kinney-koc-p04",
-      "reveal_at": 2.0,
-      "narration": "ملفات مساحة العمل تحدد كيف يعمل وكيف يتذكر ما جرى. وتحدد أيضًا ما يجوز له فعله، وما يجب أن يسألك عنه أولًا.",
-      "duration": 11.0
-    },
-    {
-      "template": "section",
-      "kicker": "القنوات",
-      "kicker_en": "Channels",
-      "title": "من تلغرام إلى الجدول",
-      "title_en": "From Telegram to a schedule",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 24,
-      "items": [
-        "التحدث معه من تلغرام",
-        "تحديد من يحق له ذلك غيرك",
-        "تشغيله على جدول زمني"
-      ],
-      "extra_css": ".title-en{text-align:left!important}",
-      "id": "kinney-koc-p05",
-      "reveal_at": 2.9,
-      "narration": "تتحدث مع وكيلك من تلغرام، وتحدد من يحق له ذلك غيرك. ثم تشغله على جدول زمني، مع قائمة أفكار جاهزة للاختيار منها.",
-      "duration": 11.8
-    },
-    {
-      "template": "section",
-      "kicker": "التكاملات",
-      "kicker_en": "Integrations",
-      "title": "بريدك وتقويمك",
-      "title_en": "Your mail and your calendar",
-      "title_px": 96,
-      "item_px": 36,
-      "item_pad": 26,
-      "items": [
-        "قراءة بريدك على Gmail",
-        "وقراءة تقويمك أيضًا",
-        "بعد منح الصلاحية"
-      ],
-      "extra_css": ".title-en{text-align:left!important}",
-      "id": "kinney-koc-p06",
-      "reveal_at": "auto",
-      "narration": "يمنحه الصلاحية ليقرأ بريدك على Gmail وتقويمك. هكذا تصبح التكاملات مفيدة في عملك اليومي، لا زينة في قائمة.",
-      "duration": 10.1
-    },
-    {
-      "template": "section",
-      "kicker": "الذاكرة والمتصفح",
-      "kicker_en": "Memory and the browser",
-      "title": "يتذكر ويعمل على الويب",
-      "title_en": "It remembers, and it browses",
-      "title_px": 92,
-      "item_px": 36,
-      "item_pad": 24,
-      "items": [
-        "إثبات أنه يتذكر فعلًا",
-        "تشغيل متصفحه",
-        "العمل على صفحات حقيقية"
-      ],
-      "extra_css": ".title-en{text-align:left!important}",
-      "id": "kinney-koc-p07",
-      "reveal_at": "auto",
-      "narration": "تثبت أن وكيلك يتذكر فعلًا الأشياء التي مرّت، لا أن يدّعي ذلك. وتشغل متصفّحه ليعمل على الويب، لا ليصف لك الصفحات.",
-      "duration": 10.7
-    },
-    {
-      "template": "section",
-      "kicker": "المهارات والتفويض",
-      "kicker_en": "Skills and delegation",
-      "title": "مهارات ووكلاء فرعيون",
-      "title_en": "Skills, and handing work off",
-      "title_px": 92,
-      "item_px": 36,
-      "item_pad": 24,
-      "items": [
-        "تعليمه مهارات جديدة",
-        "تسليم الأعمال لوكلاء فرعيين",
-        "توزيع العمل بدل الانتظار"
-      ],
-      "extra_css": ".title-en{text-align:left!important}",
-      "id": "kinney-koc-p08",
-      "reveal_at": 2.1,
-      "narration": "تعلّمه مهارات جديدة، وتسلّم الأعمال لوكلاء فرعيين. فيتوزّع العمل بينه وبينهم، وتعود إليك النتيجة مجموعة.",
-      "duration": 10.3
-    },
-    {
-      "template": "section",
-      "kicker": "الوصول والمسارات",
-      "kicker_en": "Remote access and pipelines",
-      "title": "بوابة دائمة ومسارات متعددة",
-      "title_en": "An always-on gateway, and pipelines",
-      "title_px": 92,
-      "item_px": 34,
-      "item_pad": 22,
-      "items": [
-        "نقل البوابة إلى خادم يعمل دائمًا",
-        "الوصول بخصوصية عبر Tailscale",
-        "نقاط تشغّل للموافقات",
-        "توزيع الأعمال على عدة وكلاء"
-      ],
-      "extra_css": ".title-en{text-align:left!important}",
-      "id": "kinney-koc-p09",
-      "reveal_at": 3.7,
-      "narration": "تنقل البوابة إلى خادم يعمل طوال الوقت، وتواصل إليها بخصوصية. ثم تشغّل مسارات متعددة الخطوات، بنقاط تفقّد للموافقات.",
-      "duration": 12.5
-    },
-    {
-      "template": "takeaway",
-      "eyebrow": "الخلاصة",
-      "eyebrow_en": "In summary",
-      "title": "ما تحمله معك",
-      "title_en": "What you take away",
-      "title_px": 104,
-      "item_px": 38,
-      "item_pad": 24,
-      "extra_css": ".title-en{text-align:left!important}",
-      "items": [
-        "مساعد على جهازك، بصلاحيات تحددها",
-        "قنوات وأتمتة وتكاملات",
-        "مهارات ومسارات تسلّمها له بثقة"
-      ],
-      "id": "kinney-koc-p10",
-      "reveal_at": 5.9,
-      "narration": "مساعد شخصي على جهازك، وبالصلاحيات التي تمنحها أنت لا غيرك. تبدأ صغيرًا، ثم توسّعه بثقة كلما جرّبته.",
-      "duration": 10.5
-    },
-    {
-      "template": "closing",
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "الذكاء الاصطناعي بلغة Python",
-      "title_px": 88,
-      "byline": "الفصل التالي في هذا الكتاب",
-      "url": "/book/kinney/python-ai/index/",
-      "note": "Steve Kinney — OpenClaw، ترجمة عربية داخل هذه المكتبة.",
-      "id": "kinney-koc-p11",
-      "reveal_at": "auto",
-      "narration": "بهذا ينتهي هذا الفصل عن مساعدك الشخصي على جهازك. الفصل التالي ينتقل إلى أساسيات الذكاء الاصطناعي بلغة بايثون.",
-      "duration": 10.79,
-      "title_en": "",
-      "single_line": true
+     "value": "2",
+     "label": "تكاملان: بريد وتقويم"
     }
-  ],
-  "provenance": {
-    "page": "content/kinney/openclaw--index.md",
-    "narration_source": "the delivered clip's own captions (21 cues, the last ending at 00:02:01.590 against a 121.59 s file), each scene taking its cues in order and split at the file's own cuts; nothing here was written for this spec",
-    "durations_source": "the served file's own cuts, measured on kinney--openclaw--index.mp4 (3257172 bytes, 121.59 s) from archive.org item arabic-cs-library-videos: eleven scenes, summing to the file's length",
-    "page_commit": "f32bc050717a502de220a10017cbaeee2dd7a371",
-    "observed_card_text": "The title card reads eyebrow 'OpenClaw (مساعدك الشخصي)', title 'مساعد يعيش على جهازك' with 'An assistant that lives on your machine' under it, byline 'Steve Kinney · الدورة السابعة في هذا الكتاب', the lede 'بوابة في الخلفية، ومزوّد نموذج تختاره، وقنوات دردشة تستخدمها أصلًا.' and three figures in a left column: 10 محاور نمرّ عليها, 1 بوابة في الخلفية, 2 تكاملان: بريد وتقويم. The running head prints 'OpenClaw (مساعدك الذكي الشخصي)' on the right and 'Lecture 7 of 16 (المحاضرة 7 من 16)' on the left. The section cards print the English line at the left margin, which is what .title-en{text-align:left} supplies. The closing card prints 'الذكاء الاصطناعي بلغة Python' with no English line under it (title_en carries the same string so the template prints the name once, as delivered), the byline 'الفصل التالي في هذا الكتاب' and the note 'Steve Kinney — OpenClaw، ترجمة عربية داخل هذه المكتبة.'",
-    "card_means": "per card, mean absolute pixel difference against the delivered frame at the end of its own scene, over the top 480x250 window: p01 1.06, p02 1.07, p03 1.07, p04 1.08, p05 1.08, p06 1.07, p07 1.92, p08 2.03, p09 1.30, p10 1.08, p11 1.15. Every card renders its text as delivered. p07 and p08 keep a residual of about 2: the title, the kicker and the English line close at title_px 92, and what remains is the item column sitting a few pixels to one side of where the delivered card puts it, with the row rules doubled in the difference. No spec parameter closes it - item_px 34 through 42 and item_pad 22 through 28 were swept and 36/24 is the floor - and it is left for the single per-card pass rather than closed with a hand-placed offset. p09 carries a smaller residual of the same shape at 1.30.",
-    "closing_note": "The delivered closing card prints 'الذكاء الاصطناعي بلغة Python' while the destination row's label is 'أساسيات الذكاء الاصطناعي بلغة Python': the card drops 'أساسيات'. That is a card defect, not a spec one, so the spec reproduces the card as delivered and the fix belongs to whoever re-cuts it. Not written into video/closing-card-known-failures.tsv, which is the captain's file."
+   ],
+   "id": "kinney-koc-p01",
+   "reveal_at": "auto",
+   "narration": "هذا الفصل عن مساعد شخصي يعيش على جهازك، بوابة تعمل في الخلفية وتصلك عبر تطبيقات الدردشة التي تستخدمها.",
+   "duration": 11.8
   },
-  "version": 1
+  {
+   "template": "section",
+   "kicker": "ما هو",
+   "kicker_en": "What it is",
+   "title": "مساعد على جهازك",
+   "title_en": "An assistant on your own machine",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "بوابة تعمل في الخلفية على جهازك",
+    "تتصل بمزوّد النموذج الذي تختاره",
+    "ويصلك عبر تطبيقات الدردشة نفسها"
+   ],
+   "extra_css": ".title-en{text-align:left!important}",
+   "id": "kinney-koc-p02",
+   "reveal_at": 3.5,
+   "narration": "OpenClaw مساعد ذكاء اصطناعي شخصي، يعيش على الجهاز الذي تعمل عليه. يشغّل بوابة في الخلفية، ويتصل بمزوّد النموذج الذي تختاره أنت.",
+   "duration": 11.6
+  },
+  {
+   "template": "section",
+   "kicker": "البداية",
+   "kicker_en": "Getting started",
+   "title": "التثبيت والتهيئة",
+   "title_en": "Install and configure",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "تشغيله على جهازك",
+    "ربطه بمزوّد نموذج",
+    "ضبط الصلاحيات التي يحتاجها"
+   ],
+   "extra_css": ".title-en{text-align:left!important}",
+   "id": "kinney-koc-p03",
+   "reveal_at": "auto",
+   "narration": "تبدأ بتشغيله على جهازك وربطه بمزوّد نموذج تختاره. ثم تضبط الصلاحيات التي يحتاجها ليكون مفيدًا من دون أن يتجاوز حدّه.",
+   "duration": 10.5
+  },
+  {
+   "template": "section",
+   "kicker": "الوكيل والأمن",
+   "kicker_en": "Agent and approvals",
+   "title": "سلوكه وحدوده",
+   "title_en": "How it behaves, and what it may not do",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "ملفات مساحة العمل تحدد كيف يعمل",
+    "وكيف يتذكر ما جرى",
+    "وما يجب أن يسألك عنه أولًا"
+   ],
+   "extra_css": ".title-en{text-align:left!important}",
+   "id": "kinney-koc-p04",
+   "reveal_at": 2.0,
+   "narration": "ملفات مساحة العمل تحدد كيف يعمل وكيف يتذكر ما جرى. وتحدد أيضًا ما يجوز له فعله، وما يجب أن يسألك عنه أولًا.",
+   "duration": 11.0
+  },
+  {
+   "template": "section",
+   "kicker": "القنوات",
+   "kicker_en": "Channels",
+   "title": "من تلغرام إلى الجدول",
+   "title_en": "From Telegram to a schedule",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "التحدث معه من تلغرام",
+    "تحديد من يحق له ذلك غيرك",
+    "تشغيله على جدول زمني"
+   ],
+   "extra_css": ".title-en{text-align:left!important}",
+   "id": "kinney-koc-p05",
+   "reveal_at": 2.9,
+   "narration": "تتحدث مع وكيلك من تلغرام، وتحدد من يحق له ذلك غيرك. ثم تشغله على جدول زمني، مع قائمة أفكار جاهزة للاختيار منها.",
+   "duration": 11.8
+  },
+  {
+   "template": "section",
+   "kicker": "التكاملات",
+   "kicker_en": "Integrations",
+   "title": "بريدك وتقويمك",
+   "title_en": "Your mail and your calendar",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 26,
+   "items": [
+    "قراءة بريدك على Gmail",
+    "وقراءة تقويمك أيضًا",
+    "بعد منح الصلاحية"
+   ],
+   "extra_css": ".title-en{text-align:left!important}",
+   "id": "kinney-koc-p06",
+   "reveal_at": "auto",
+   "narration": "يمنحه الصلاحية ليقرأ بريدك على Gmail وتقويمك. هكذا تصبح التكاملات مفيدة في عملك اليومي، لا زينة في قائمة.",
+   "duration": 10.1
+  },
+  {
+   "template": "section",
+   "kicker": "الذاكرة والمتصفح",
+   "kicker_en": "Memory and the browser",
+   "title": "يتذكر ويعمل على الويب",
+   "title_en": "It remembers, and it browses",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "إثبات أنه يتذكر فعلًا",
+    "تشغيل متصفحه",
+    "العمل على صفحات حقيقية"
+   ],
+   "extra_css": ".title-en{text-align:left!important}",
+   "id": "kinney-koc-p07",
+   "reveal_at": "auto",
+   "narration": "تثبت أن وكيلك يتذكر فعلًا الأشياء التي مرّت، لا أن يدّعي ذلك. وتشغل متصفّحه ليعمل على الويب، لا ليصف لك الصفحات.",
+   "duration": 10.7
+  },
+  {
+   "template": "section",
+   "kicker": "المهارات والتفويض",
+   "kicker_en": "Skills and delegation",
+   "title": "مهارات ووكلاء فرعيون",
+   "title_en": "Skills, and handing work off",
+   "title_px": 92,
+   "item_px": 36,
+   "item_pad": 24,
+   "items": [
+    "تعليمه مهارات جديدة",
+    "تسليم الأعمال لوكلاء فرعيين",
+    "توزيع العمل بدل الانتظار"
+   ],
+   "extra_css": ".title-en{text-align:left!important}",
+   "id": "kinney-koc-p08",
+   "reveal_at": 2.1,
+   "narration": "تعلّمه مهارات جديدة، وتسلّم الأعمال لوكلاء فرعيين. فيتوزّع العمل بينه وبينهم، وتعود إليك النتيجة مجموعة.",
+   "duration": 10.3
+  },
+  {
+   "template": "section",
+   "kicker": "الوصول والمسارات",
+   "kicker_en": "Remote access and pipelines",
+   "title": "بوابة دائمة ومسارات متعددة",
+   "title_en": "An always-on gateway, and pipelines",
+   "title_px": 92,
+   "item_px": 34,
+   "item_pad": 22,
+   "items": [
+    "نقل البوابة إلى خادم يعمل دائمًا",
+    "الوصول بخصوصية عبر Tailscale",
+    "نقاط تشغّل للموافقات",
+    "توزيع الأعمال على عدة وكلاء"
+   ],
+   "extra_css": ".title-en{text-align:left!important}",
+   "id": "kinney-koc-p09",
+   "reveal_at": 3.7,
+   "narration": "تنقل البوابة إلى خادم يعمل طوال الوقت، وتواصل إليها بخصوصية. ثم تشغّل مسارات متعددة الخطوات، بنقاط تفقّد للموافقات.",
+   "duration": 12.5
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "ما تحمله معك",
+   "title_en": "What you take away",
+   "title_px": 104,
+   "item_px": 38,
+   "item_pad": 24,
+   "extra_css": ".title-en{text-align:left!important}",
+   "items": [
+    "مساعد على جهازك، بصلاحيات تحددها",
+    "قنوات وأتمتة وتكاملات",
+    "مهارات ومسارات تسلّمها له بثقة"
+   ],
+   "id": "kinney-koc-p10",
+   "reveal_at": 5.9,
+   "narration": "مساعد شخصي على جهازك، وبالصلاحيات التي تمنحها أنت لا غيرك. تبدأ صغيرًا، ثم توسّعه بثقة كلما جرّبته.",
+   "duration": 10.5
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الذكاء الاصطناعي بلغة Python",
+   "title_px": 88,
+   "byline": "الفصل التالي في هذا الكتاب",
+   "url": "/book/kinney/python-ai/index/",
+   "note": "Steve Kinney — OpenClaw، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "id": "kinney-koc-p11",
+   "reveal_at": "auto",
+   "narration": "بهذا ينتهي هذا الفصل عن مساعدك الشخصي على جهازك. الفصل التالي ينتقل إلى أساسيات الذكاء الاصطناعي بلغة بايثون.",
+   "duration": 10.79,
+   "title_en": "",
+   "single_line": true
+  }
+ ],
+ "provenance": {
+  "page": "content/kinney/openclaw--index.md",
+  "narration_source": "the delivered clip's own captions (21 cues, the last ending at 00:02:01.590 against a 121.59 s file), each scene taking its cues in order and split at the file's own cuts; nothing here was written for this spec",
+  "durations_source": "the served file's own cuts, measured on kinney--openclaw--index.mp4 (3257172 bytes, 121.59 s) from archive.org item arabic-cs-library-videos: eleven scenes, summing to the file's length",
+  "page_commit": "f32bc050717a502de220a10017cbaeee2dd7a371",
+  "observed_card_text": "The title card reads eyebrow 'OpenClaw (مساعدك الشخصي)', title 'مساعد يعيش على جهازك' with 'An assistant that lives on your machine' under it, byline 'Steve Kinney · الدورة السابعة في هذا الكتاب', the lede 'بوابة في الخلفية، ومزوّد نموذج تختاره، وقنوات دردشة تستخدمها أصلًا.' and three figures in a left column: 10 محاور نمرّ عليها, 1 بوابة في الخلفية, 2 تكاملان: بريد وتقويم. The running head prints 'OpenClaw (مساعدك الذكي الشخصي)' on the right and 'Lecture 7 of 16 (المحاضرة 7 من 16)' on the left. The section cards print the English line at the left margin, which is what .title-en{text-align:left} supplies. The closing card prints 'الذكاء الاصطناعي بلغة Python' with no English line under it (title_en carries the same string so the template prints the name once, as delivered), the byline 'الفصل التالي في هذا الكتاب' and the note 'Steve Kinney — OpenClaw، ترجمة عربية داخل هذه المكتبة.'",
+  "card_means": "per card, mean absolute pixel difference against the delivered frame at the end of its own scene, over the top 480x250 window: p01 1.06, p02 1.07, p03 1.07, p04 1.08, p05 1.08, p06 1.07, p07 1.92, p08 2.03, p09 1.30, p10 1.08, p11 1.15. Every card renders its text as delivered. p07 and p08 keep a residual of about 2: the title, the kicker and the English line close at title_px 92, and what remains is the item column sitting a few pixels to one side of where the delivered card puts it, with the row rules doubled in the difference. No spec parameter closes it - item_px 34 through 42 and item_pad 22 through 28 were swept and 36/24 is the floor - and it is left for the single per-card pass rather than closed with a hand-placed offset. p09 carries a smaller residual of the same shape at 1.30.",
+  "closing_note": "The delivered closing card prints 'الذكاء الاصطناعي بلغة Python' while the destination row's label is 'أساسيات الذكاء الاصطناعي بلغة Python': the card drops 'أساسيات'. That is a card defect, not a spec one, so the spec reproduces the card as delivered and the fix belongs to whoever re-cuts it. Not written into video/closing-card-known-failures.tsv, which is the captain's file."
+ },
+ "version": 1
 }

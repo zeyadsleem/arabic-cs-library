@@ -1,162 +1,162 @@
 {
-  "id": "kinney/storybook--importing-fontsource-fonts",
-  "book": "kinney",
-  "title": "Importing Fonts from Fontsource (استيراد الخطوط من Fontsource)",
-  "head_left": "Design Systems in Storybook (أنظمة التصميم)",
-  "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
-  },
-  "size": [
-    1920,
-    1080
-  ],
-  "fps": 30,
-  "version": 1,
-  "poster": {
-    "scene": 0
-  },
-  "provenance": {
-    "page": "content/kinney/storybook--importing-fontsource-fonts.md",
-    "authored": "2026-12-14, from the page's own text: the four steps it prints (install from npm, import in the stylesheet, wire into Tailwind's fontFamily) and the two reasons it gives for Inter. No claim on a card is outside the page.",
-    "head": "head_left and head_right are the chapter video's own (video/specs/kinney/storybook--index.json), so a section video reads as the same course.",
-    "closing": "points at the next section in the chapter's manifest order, Using Storybook with MDX, and names it by its own title.",
-    "reveal": "Every scene, the title card included, carries reveal_at auto: the title card's three numbers sit in .late, so without a reveal they would never appear (the select-star-sql/beazley defect, 2026-12-14).",
-    "media_gate": [
-      "kinney-sbff-p04: narration lengthened for the 15 s code-card floor (more words, not tail silence). Before: أمر واحد يثبّت الحزمة المتغيّرة من Inter: npm install ثم اسم الحزمة fontsource-variable/inter.",
-      "kinney-sbff-p05: narration lengthened for the 15 s code-card floor (more words, not tail silence). Before: ثم في ملف الأنماط، index.css في حالتنا، استورد الاعتماد بسطر واحد. وهذا يفترض PostCSS، وهو يأتي مجانًا مع Vite.",
-      "kinney-sbff-p06: narration lengthened for the 15 s code-card floor (more words, not tail silence). Before: وبما أننا نستخدم Tailwind، نستبدل font-sans بخطنا الجديد داخل fontFamily في قسم theme."
-    ]
-  },
-  "scenes": [
-    {
-      "id": "kinney-sbff-p01",
-      "template": "title",
-      "title_px": 74,
-      "eyebrow": "استيراد الخطوط من Fontsource",
-      "eyebrow_en": "Fonts from npm",
-      "title": "الخط يُثبَّت من npm",
-      "title_en": "Install the font, do not link it",
-      "byline": "Steve Kinney · الدورة الثانية عشرة في هذا الكتاب",
-      "lede": "ثلاثة أسطر تنقل خطًا خارجيًا إلى اعتمادية في مشروعك: التثبيت، والاستيراد، وربطه بـ Tailwind.",
-      "stats": [
-        {
-          "value": "1",
-          "label": "حزمة من npm"
-        },
-        {
-          "value": "2",
-          "label": "سطران في الأنماط"
-        },
-        {
-          "value": "3",
-          "label": "خطوات حتى font-sans"
-        }
-      ],
-      "narration": "هناك طرق كثيرة لتضمين خطوط خارجية، لكن المفضّلة في هذه الدورة تثبيتها من npm عبر Fontsource.",
-      "reveal_at": "auto"
-    },
-    {
-      "id": "kinney-sbff-p02",
-      "template": "section",
-      "title_px": 96,
-      "kicker": "لماذا",
-      "kicker_en": "Why",
-      "title": "الخط اعتمادية كغيرها",
-      "title_en": "A font is a dependency",
-      "items": [
-        "طرق كثيرة لتضمين خط خارجي",
-        "والمفضّلة: التثبيت من npm عبر Fontsource",
-        "وإن كنت تستخدم المستودع المثال فقد أُنجز هذا لك"
-      ],
-      "reveal_at": "auto",
-      "narration": "يمكنك تضمين خط خارجي بطرق كثيرة، لكن المفضّلة أن تثبّته من npm عبر Fontsource. وإن كنت تستخدم المستودع المثال، فقد أُنجز هذا الجزء لك بالفعل."
-    },
-    {
-      "id": "kinney-sbff-p03",
-      "template": "section",
-      "title_px": 92,
-      "kicker": "الخط",
-      "kicker_en": "The font",
-      "title": "Inter في نظام التصميم",
-      "title_en": "Inter in the design system",
-      "items": [
-        "نظام التصميم لدينا يستخدم خط Inter",
-        "لأنه ما نستخدمه في العمل",
-        "وتثبيته بهذه السهولة"
-      ],
-      "reveal_at": "auto",
-      "narration": "سيستخدم نظام التصميم لدينا خط Inter، لأنه ما نستخدمه في مكان العمل. وتثبيته بهذه السهولة."
-    },
-    {
-      "id": "kinney-sbff-p04",
-      "template": "section",
-      "title_px": 92,
-      "kicker": "التثبيت",
-      "kicker_en": "Install",
-      "title": "حزمة واحدة من npm",
-      "title_en": "One package from npm",
-      "code": "npm install @fontsource-variable/inter",
-      "code_caption": "تثبيت الحزمة المتغيّرة من Inter",
-      "reveal_at": "auto",
-      "narration": "أمر واحد يثبّت الحزمة المتغيّرة من Inter: npm install ثم اسم الحزمة fontsource-variable/inter. وهذا هو التثبيت كله، وإن كنت تستخدم المستودع المثال فقد أُنجز لك."
-    },
-    {
-      "id": "kinney-sbff-p05",
-      "template": "section",
-      "title_px": 92,
-      "kicker": "الاستيراد",
-      "kicker_en": "Import",
-      "title": "سطر في ملف الأنماط",
-      "title_en": "One line in the stylesheet",
-      "code": "@import '@fontsource-variable/inter';",
-      "code_caption": "في index.css، مع PostCSS الذي يأتي مع Vite",
-      "reveal_at": "auto",
-      "narration": "ثم في ملف الأنماط، index.css في حالتنا، استورد الاعتماد بسطر واحد. وهذا يفترض PostCSS، وهو يأتي مجانًا مع Vite، فالسطر وحده يكفي."
-    },
-    {
-      "id": "kinney-sbff-p06",
-      "template": "section",
-      "title_px": 92,
-      "kicker": "Tailwind",
-      "kicker_en": "Tailwind",
-      "title": "استبدل font-sans",
-      "title_en": "Replace font-sans",
-      "code": "theme: {\n  extend: {\n    fontFamily: {\n      sans: ['Inter Variable', 'sans-serif'],\n    },\n  },\n}",
-      "code_caption": "داخل theme.extend في إعداد Tailwind",
-      "reveal_at": "auto",
-      "narration": "وبما أننا نستخدم Tailwind، نستبدل font-sans بخطنا الجديد داخل fontFamily في قسم theme. فيصبح الخط الجديد هو خط sans في المشروع كله."
-    },
-    {
-      "id": "kinney-sbff-p07",
-      "template": "takeaway",
-      "title_px": 92,
-      "eyebrow": "الخلاصة",
-      "eyebrow_en": "In short",
-      "title": "ثلاثة أسطر",
-      "title_en": "Three lines",
-      "items": [
-        "ثبّت الحزمة من npm",
-        "استوردها في ملف الأنماط",
-        "واربطها بـ font-sans في Tailwind"
-      ],
-      "reveal_at": "auto",
-      "narration": "الخلاصة ثلاثة أسطر: ثبّت الحزمة من npm، واستوردها في ملف الأنماط، واربطها بـ font-sans في Tailwind."
-    },
-    {
-      "id": "kinney-sbff-p08",
-      "template": "closing",
-      "title_px": 72,
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "استخدام Storybook مع MDX",
-      "title_en": "Using Storybook with MDX",
-      "byline": "القسم التالي · استخدام Storybook مع MDX",
-      "url": "/book/kinney/storybook/mdx/",
-      "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة.",
-      "reveal_at": "auto",
-      "narration": "وبهذا يصبح الخط جزءًا من نظام التصميم. والقسم التالي يستخدم Storybook مع MDX."
-    }
+ "id": "kinney/storybook--importing-fontsource-fonts",
+ "book": "kinney",
+ "title": "Importing Fonts from Fontsource (استيراد الخطوط من Fontsource)",
+ "head_left": "Design Systems in Storybook (أنظمة التصميم)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "version": 1,
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--importing-fontsource-fonts.md",
+  "authored": "2026-12-14, from the page's own text: the four steps it prints (install from npm, import in the stylesheet, wire into Tailwind's fontFamily) and the two reasons it gives for Inter. No claim on a card is outside the page.",
+  "head": "head_left and head_right are the chapter video's own (video/specs/kinney/storybook--index.json), so a section video reads as the same course.",
+  "closing": "points at the next section in the chapter's manifest order, Using Storybook with MDX, and names it by its own title.",
+  "reveal": "Every scene, the title card included, carries reveal_at auto: the title card's three numbers sit in .late, so without a reveal they would never appear (the select-star-sql/beazley defect, 2026-12-14).",
+  "media_gate": [
+   "kinney-sbff-p04: narration lengthened for the 15 s code-card floor (more words, not tail silence). Before: أمر واحد يثبّت الحزمة المتغيّرة من Inter: npm install ثم اسم الحزمة fontsource-variable/inter.",
+   "kinney-sbff-p05: narration lengthened for the 15 s code-card floor (more words, not tail silence). Before: ثم في ملف الأنماط، index.css في حالتنا، استورد الاعتماد بسطر واحد. وهذا يفترض PostCSS، وهو يأتي مجانًا مع Vite.",
+   "kinney-sbff-p06: narration lengthened for the 15 s code-card floor (more words, not tail silence). Before: وبما أننا نستخدم Tailwind، نستبدل font-sans بخطنا الجديد داخل fontFamily في قسم theme."
   ]
+ },
+ "scenes": [
+  {
+   "id": "kinney-sbff-p01",
+   "template": "title",
+   "title_px": 74,
+   "eyebrow": "استيراد الخطوط من Fontsource",
+   "eyebrow_en": "Fonts from npm",
+   "title": "الخط يُثبَّت من npm",
+   "title_en": "Install the font, do not link it",
+   "byline": "Steve Kinney · الدورة الثانية عشرة في هذا الكتاب",
+   "lede": "ثلاثة أسطر تنقل خطًا خارجيًا إلى اعتمادية في مشروعك: التثبيت، والاستيراد، وربطه بـ Tailwind.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "حزمة من npm"
+    },
+    {
+     "value": "2",
+     "label": "سطران في الأنماط"
+    },
+    {
+     "value": "3",
+     "label": "خطوات حتى font-sans"
+    }
+   ],
+   "narration": "هناك طرق كثيرة لتضمين خطوط خارجية، لكن المفضّلة في هذه الدورة تثبيتها من npm عبر Fontsource.",
+   "reveal_at": "auto"
+  },
+  {
+   "id": "kinney-sbff-p02",
+   "template": "section",
+   "title_px": 96,
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "الخط اعتمادية كغيرها",
+   "title_en": "A font is a dependency",
+   "items": [
+    "طرق كثيرة لتضمين خط خارجي",
+    "والمفضّلة: التثبيت من npm عبر Fontsource",
+    "وإن كنت تستخدم المستودع المثال فقد أُنجز هذا لك"
+   ],
+   "reveal_at": "auto",
+   "narration": "يمكنك تضمين خط خارجي بطرق كثيرة، لكن المفضّلة أن تثبّته من npm عبر Fontsource. وإن كنت تستخدم المستودع المثال، فقد أُنجز هذا الجزء لك بالفعل."
+  },
+  {
+   "id": "kinney-sbff-p03",
+   "template": "section",
+   "title_px": 92,
+   "kicker": "الخط",
+   "kicker_en": "The font",
+   "title": "Inter في نظام التصميم",
+   "title_en": "Inter in the design system",
+   "items": [
+    "نظام التصميم لدينا يستخدم خط Inter",
+    "لأنه ما نستخدمه في العمل",
+    "وتثبيته بهذه السهولة"
+   ],
+   "reveal_at": "auto",
+   "narration": "سيستخدم نظام التصميم لدينا خط Inter، لأنه ما نستخدمه في مكان العمل. وتثبيته بهذه السهولة."
+  },
+  {
+   "id": "kinney-sbff-p04",
+   "template": "section",
+   "title_px": 92,
+   "kicker": "التثبيت",
+   "kicker_en": "Install",
+   "title": "حزمة واحدة من npm",
+   "title_en": "One package from npm",
+   "code": "npm install @fontsource-variable/inter",
+   "code_caption": "تثبيت الحزمة المتغيّرة من Inter",
+   "reveal_at": "auto",
+   "narration": "أمر واحد يثبّت الحزمة المتغيّرة من Inter: npm install ثم اسم الحزمة fontsource-variable/inter. وهذا هو التثبيت كله، وإن كنت تستخدم المستودع المثال فقد أُنجز لك."
+  },
+  {
+   "id": "kinney-sbff-p05",
+   "template": "section",
+   "title_px": 92,
+   "kicker": "الاستيراد",
+   "kicker_en": "Import",
+   "title": "سطر في ملف الأنماط",
+   "title_en": "One line in the stylesheet",
+   "code": "@import '@fontsource-variable/inter';",
+   "code_caption": "في index.css، مع PostCSS الذي يأتي مع Vite",
+   "reveal_at": "auto",
+   "narration": "ثم في ملف الأنماط، index.css في حالتنا، استورد الاعتماد بسطر واحد. وهذا يفترض PostCSS، وهو يأتي مجانًا مع Vite، فالسطر وحده يكفي."
+  },
+  {
+   "id": "kinney-sbff-p06",
+   "template": "section",
+   "title_px": 92,
+   "kicker": "Tailwind",
+   "kicker_en": "Tailwind",
+   "title": "استبدل font-sans",
+   "title_en": "Replace font-sans",
+   "code": "theme: {\n  extend: {\n    fontFamily: {\n      sans: ['Inter Variable', 'sans-serif'],\n    },\n  },\n}",
+   "code_caption": "داخل theme.extend في إعداد Tailwind",
+   "reveal_at": "auto",
+   "narration": "وبما أننا نستخدم Tailwind، نستبدل font-sans بخطنا الجديد داخل fontFamily في قسم theme. فيصبح الخط الجديد هو خط sans في المشروع كله."
+  },
+  {
+   "id": "kinney-sbff-p07",
+   "template": "takeaway",
+   "title_px": 92,
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In short",
+   "title": "ثلاثة أسطر",
+   "title_en": "Three lines",
+   "items": [
+    "ثبّت الحزمة من npm",
+    "استوردها في ملف الأنماط",
+    "واربطها بـ font-sans في Tailwind"
+   ],
+   "reveal_at": "auto",
+   "narration": "الخلاصة ثلاثة أسطر: ثبّت الحزمة من npm، واستوردها في ملف الأنماط، واربطها بـ font-sans في Tailwind."
+  },
+  {
+   "id": "kinney-sbff-p08",
+   "template": "closing",
+   "title_px": 72,
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام Storybook مع MDX",
+   "title_en": "Using Storybook with MDX",
+   "byline": "القسم التالي · استخدام Storybook مع MDX",
+   "url": "/book/kinney/storybook/mdx/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "reveal_at": "auto",
+   "narration": "وبهذا يصبح الخط جزءًا من نظام التصميم. والقسم التالي يستخدم Storybook مع MDX."
+  }
+ ]
 }
