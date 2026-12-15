@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا يُوسَم ملف تعريف ارتباط الجلسة؟",
       "options": [
-        "`SameSite=None` فقط بلا HttpOnly",
-        "بلا أي وسوم إطلاقًا",
+        "`Secure` و`HttpOnly` فقط دون أي ضبط لـ SameSite",
         "`HttpOnly` و`Secure` و`SameSite=Strict`",
-        "`Secure` و`HttpOnly` فقط"
+        "`SameSite=None` فقط بلا HttpOnly ولا Secure",
+        "بلا أي وسوم إطلاقًا في ترويسة الاستجابة"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«يُوسَم ملف تعريف ارتباط **session (الجلسة)** بـ `HttpOnly` (لا تستطيع JavaScript قراءته)، و`Secure` (يُرسَل فقط عبر HTTPS)، و`SameSite=Strict` (لا يُرسَل في **requests (الطلبات)** عابرة الأصل).»"
     },

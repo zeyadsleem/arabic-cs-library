@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "ما الإضافة الأصلية المدمجة في webpack 5 لاتحاد الوحدات؟",
       "options": [
+        "`@module-federation/enhanced` الإضافة الرسمية الجديدة",
         "`webpack.container.ModuleFederationPlugin`",
-        "`federation-webpack`",
-        "`ModuleFederationPluginV2`",
-        "`@module-federation/enhanced`"
+        "`ModuleFederationPluginV2` المدمج في webpack 5",
+        "`federation-webpack` الإضافة القديمة من webpack 4"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«يملك webpack 5 الإضافة الأصلية المدمجة `webpack.container.ModuleFederationPlugin`.»"
     }
