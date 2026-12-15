@@ -1252,3 +1252,33 @@ each card names its own course - while hono (25 and 17), mooc (17 and 2),
 mathematics-for-cs (46, 36 and 1), select-star-sql (4, 1 and 1), ostep (57 and 1) and
 mit-6100l (23 and 1) print the same credit in two or three forms, which is a card-level
 inconsistency and a re-cut list rather than a data edit. (15 Dec)
+
+## The attribution gap is the deed URI, and it is narrower than the counts said (15 Dec)
+
+Measured by string checks over the printed note - what qc.card_note produces, which is
+what a card prints - across the six books whose cards do not agree on one form:
+
+  book                    cards   names the credit   names the licence   carries a URI
+  hono (MIT)                 42         42                 42             17
+  mooc (CC BY-NC-SA 4.0)     19         19                 19              2
+  mathematics-for-cs         83         83                 83             37
+  mit-6100l (CC BY-NC-SA)    24         24                 24              0
+  select-star-sql            6          6                  6               1
+  ostep (reserved)           58         58            n/a by design      58 none, correct
+
+No card in those books is missing the credit and no card is missing its licence. The
+only element unevenly present is the URI. So the library's attribution is in better
+shape than check-licence-cards' 358 and check_licence_per_video's 323 suggested: those
+two read the spec's note rather than the card, and neither distinguishes a missing
+element from a differently arranged one.
+
+The URI is required by the licence and not by house style, for the four CC books:
+CC BY-SA 4.0 Section 3(a)(1)(C) requires the sharer to "include the text of, or the URI
+or hyperlink to, this Public License". MIT is not that: it requires the copyright and
+permission notice, so hono's 25 cards without a link are correct and are on no list.
+
+The 92 CC cards without a URI are on the queue and are held, not re-cut. The same
+licence's Section 3(b)(2) requires the adapter's licence to be stated with its own URI,
+and these cards are Arabic translations - Adapted Material - so a re-cut for the source
+URI now would be repeated the moment the share-alike statement is decided. (main, 15
+Dec 08:20)
