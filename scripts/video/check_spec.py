@@ -31,6 +31,7 @@ import glob
 import hashlib
 import json
 import os
+import subprocess
 import re
 import sys
 import tempfile
@@ -346,6 +347,29 @@ def reviewed_labels():
 _REVIEWED_TITLES = None
 
 
+def strict_bylines(base=None):
+    """Spec paths whose byline finding is a failure rather than a lead.
+
+    main's ruling of 15 Dec: gate_closing_byline fails for the specs a bundle
+    touches and reports for the rest of the tree. The diff decides, so the gate
+    bites where someone is already working and can fix it in the same commit, and
+    the standing count of findings shrinks by attrition rather than by a campaign
+    of re-cuts that would cost weeks and most of the deploy headroom.
+
+    SPEC_STRICT_BASE names the commit to diff against (default origin/main). When
+    git cannot answer - a spec checked outside a clone - the set is empty and every
+    finding stays a lead, which is the safe direction: no build fails because the
+    diff was unreadable.
+    """
+    base = base or os.environ.get("SPEC_STRICT_BASE") or "origin/main"
+    try:
+        out = subprocess.run(["git", "diff", "--name-only", base, "HEAD", "--", "video/specs"],
+                             capture_output=True, text=True, check=True).stdout
+    except (OSError, subprocess.CalledProcessError):
+        return set()
+    return {os.path.abspath(x.strip()) for x in out.splitlines() if x.strip().endswith(".json")}
+
+
 def reviewed_closing_titles():
     """(spec stem, scene id) pairs a human has read and kept.
 
@@ -552,6 +576,8 @@ def main(argv=None):
     ap.add_argument("--bylines", action="store_true",
                     help="also judge closing bylines against the destination page's own "
                          "title; off by default because the book is red on it today")
+    ap.add_argument("--strict-base", dest="strict_base", default=None,
+                    help="commit to diff for the specs a bundle touches; a byline finding on one of those fails")
     ap.add_argument("--bylines-exact", dest="bylines_exact", action="store_true",
                     help="also require a closing byline to equal the destination page's "
                          "name and a closing heading to equal that name without its "
@@ -566,6 +592,7 @@ def main(argv=None):
     narration_leads = {}
     label_leads = {}
     byline_leads = {}
+    strict = strict_bylines(getattr(args, "strict_base", None))
     ordinal_leads = {}
     index = load_sections()
     titles = PageTitles()
@@ -695,8 +722,14 @@ def main(argv=None):
             # Both read correctly; neither is worth re-rendering a video over. The class
             # is logged in video/known-issues.md, and the rule for new cards is that a
             # closing card names the destination's subject, not only its place.
-            byline_leads[path] = qc.gate_closing_byline(
+            byline_findings = qc.gate_closing_byline(
                 spec, BylineTargets(PageTitleArabic(titles), PageLabels()))
+            if os.path.abspath(path) in strict:
+                # This spec is in the bundle's diff: a card that names the wrong page
+                # stops the build rather than waiting in a report.
+                found += byline_findings
+            else:
+                byline_leads[path] = byline_findings
         if getattr(args, "bylines_exact", False):
             found += qc.gate_closing_byline_exact(spec, PageTitleArabic(titles))
             found += qc.gate_closing_heading(spec, PageTitleArabic(titles))
