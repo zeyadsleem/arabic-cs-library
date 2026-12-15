@@ -369,6 +369,29 @@ and half of `static/media`, because the ref is simply older than the work on
 main. Nothing is wrong with the branch. Compare a branch against `HEAD`, or
 fetch origin first and use the refreshed ref, and treat a diff that deletes the
 gates as a stale ref until proven otherwise.
+
+## No push from this side can touch `.github/workflows/`
+
+Both tokens in the vault are refused by GitHub when a push carries a change to a
+workflow file:
+
+    ! [remote rejected] HEAD -> main (refusing to allow a Personal Access Token to
+    create or update workflow `.github/workflows/ci.yml` without `workflow` scope)
+
+The refusal is at the remote, not at anything held locally: the repo token and the
+agent-account PAT are refused identically, and no push from this side can carry such
+a change until someone mints a token with the Workflows permission. That permission
+is wider than this job needs, because it can rewrite any workflow in the repo,
+including the ones that decide what runs. Do not mint one to make a line of a build
+log easier to read. Put the check where CI already looks instead: `check:row-objects`
+sits at the end of the `content` chain, which CI runs twice per build, once in the
+rebuild step and again inside `pnpm build`, so a wrong-page row fails the run on
+every push and every pull request.
+
+A rejected push leaves nothing behind. The remote ref stays where it was and the
+rejected commit can be reset away locally, which is cheaper than carrying a commit
+that cannot be delivered.
+
 ## kinney/react-performance, seven cues read faster than the 12 chars/second design
 
 `/book/kinney/react-performance/index/` ships captions where seven of its 22 cues
