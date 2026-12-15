@@ -2671,12 +2671,12 @@
     },
     "/book/select-star-sql/beazley/index/": {
       "label": "الفصل الثاني · قضية بيزلي",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--beazley--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--beazley--index-v2.mp4",
       "poster": "/media/select-star-sql/beazley--index-poster.jpg",
       "captions": "/media/select-star-sql/beazley--index.ar.vtt",
       "duration": "3:17",
-      "bytes": 4615267,
-      "sha256": "55158bd60cd29994bb1fa7448f37ce192cd83949a866debed92765e66b867eef",
+      "bytes": 4650955,
+      "sha256": "035b11ab4d4d393c1bfcdfa96d133b8d53cc009da96145aa66dd469b47748a18",
       "added": "2026-12-12"
     },
     "/book/select-star-sql/frontmatter/index/": {
