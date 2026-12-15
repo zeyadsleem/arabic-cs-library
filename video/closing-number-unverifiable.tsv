@@ -1,0 +1,7 @@
+# Closing cards whose printed section number cannot be checked against the destination page.
+# Not known to be wrong: unverifiable from the source we have. If a numbering source
+# appears, the check is one line per entry: card number against the destination kicker.
+page	prints	destination	why it cannot be checked
+ch07 sec-binary-trees	7.6.3	/book/mathematics-for-cs/ch07-recursive-data-types/sec-properties-of-recursive-trees/	the destination spec numbers its cards by chapter and part (Chapter 7 · part 3 of 4) and carries no section kicker
+ch07 sec-evaluation-and-substitution	7.5	/book/mathematics-for-cs/ch07-recursive-data-types/sec-games-as-a-recursive-data-type/	the destination spec numbers its cards by chapter and part (Chapter 7 · part 4 of 4) and carries no section kicker
+ch09 sec-computing-eulers-function	9.11	/book/mathematics-for-cs/ch09-number-theory/sec-rsa-public-key-encryption/	the destination spec numbers its cards by chapter and part (Chapter 9 · part 4 of 5) and carries no section kicker

@@ -1,0 +1,23 @@
+page	byline_as_printed	url_as_printed	verdict	note
+/book/hono/api/exception/	الصفحة التالية · الإعدادات المسبقة	/book/hono/api/presets/	pass	
+/book/hono/api/index/	الفيديو السابع · كائن التطبيق App	/book/hono/api/hono/	pass	ordinal byline
+/book/hono/api/presets/	الفيديو الثامن · هونو لوكالء البرمجة	/book/hono/agents/index/	pass	ordinal byline
+/book/hono/concepts/middleware/	الصفحة التالية · تجربة المطور	/book/hono/concepts/developer-experience/	pass	
+/book/hono/concepts/web-standard/	الصفحة التالية · الوسيط	/book/hono/concepts/middleware/	pass	
+/book/hono/getting-started/ali-function-compute/	الصفحة التالية · Tencent CloudBase	/book/hono/getting-started/cloudbase/	pass	
+/book/hono/getting-started/cloudbase/	الصفحة التالية · Netlify	/book/hono/getting-started/netlify/	fail	order puts webassembly-wasi next
+/book/hono/getting-started/index/	الفيديو الثاني · الفلسفة	/book/hono/concepts/index/	fail	order puts basic next; byline is an ordinal
+/book/hono/getting-started/netlify/	الصفحة التالية · AWS Lambda	/book/hono/getting-started/aws-lambda/	pass	
+/book/hono/getting-started/vercel/	الصفحة التالية · Next.js	/book/hono/getting-started/nextjs/	pass	
+/book/hono/guides/examples/	الصفحة التالية · الوسيط	/book/hono/guides/middleware/	pass	
+/book/hono/guides/helpers/	الصفحة التالية · JSX	/book/hono/guides/jsx/	pass	
+/book/hono/guides/others/	الصفحة التالية · الأسئلة الشائعة	/book/hono/guides/faq/	pass	
+/book/hono/helpers/adapter/	الصفحة التالية · مساعد ConnInfo	/book/hono/helpers/conninfo/	pass	
+/book/hono/helpers/conninfo/	الصفحة التالية · Cookie	/book/hono/helpers/cookie/	pass	
+/book/hono/helpers/dev/	الصفحة التالية · مساعد Factory	/book/hono/helpers/factory/	pass	
+/book/hono/helpers/proxy/	الصفحة التالية · مساعد Route	/book/hono/helpers/route/	pass	
+/book/hono/helpers/streaming/	الصفحة التالية · مساعد Testing	/book/hono/helpers/testing/	pass	
+/book/hono/middleware-builtin/combine/	الصفحة التالية · الضغط	/book/hono/middleware-builtin/compress/	pass	
+/book/hono/middleware-builtin/mount/	الصفحة التالية · Pretty JSON	/book/hono/middleware-builtin/pretty-json/	pass	
+/book/hono/middleware-builtin/pretty-json/	الصفحة التالية · Request ID	/book/hono/middleware-builtin/request-id/	pass	
+/book/hono/middleware-builtin/trailing-slash/	الفيديو الرابع · الوسائط الخارجية	/book/hono/middleware-third-party/index/	pass	ordinal byline
