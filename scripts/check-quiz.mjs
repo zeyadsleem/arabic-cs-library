@@ -81,6 +81,23 @@ const checked = new Map();
 // of the four, and how far it sits from the mean distractor length.
 const shape = new Map();
 const expectedFiles = new Set();
+// A length tell that cannot be fixed without damaging the question: the key is
+// literal notation the reader types or reads, so any distractor long enough to
+// hide the length would have to be a token that does not exist. Those live in
+// scripts/quiz-length-allowlist.json, one exact question and key text per entry
+// with a one-line reason, and an entry excuses only that exact text: change the
+// key and the warning comes back. Excused entries are printed, never silent.
+const LENGTH_ALLOWLIST_PATH = path.join('scripts', 'quiz-length-allowlist.json');
+let lengthAllowlist = [];
+if (fs.existsSync(LENGTH_ALLOWLIST_PATH)) {
+  try {
+    lengthAllowlist = JSON.parse(fs.readFileSync(LENGTH_ALLOWLIST_PATH, 'utf8'));
+  } catch (e) {
+    console.error(`could not read ${LENGTH_ALLOWLIST_PATH}: ${e.message}`);
+    lengthAllowlist = [];
+  }
+}
+const excused = [];
 
 for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeCompare(b))) {
   const parts = key.replace(/^\/|\/$/g, '').split('/');
@@ -150,7 +167,11 @@ for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeComp
         // three-character option is a 100% margin nobody can use, so the
         // relative rule needs an absolute floor as well.
         const LENGTH_FLOOR = 5;
-        if (longest - Math.max(...others) > longest * LONGEST_MARGIN && longest - Math.max(...others) > LENGTH_FLOOR) {
+        const literal = lengthAllowlist.find(
+          (e) => e.book === book && e.chapter === chapter && e.slug === slug && e.id === q.id && e.option === options[a],
+        );
+        if (literal) excused.push(`${where}: ${literal.reason}`);
+        if (!literal && longest - Math.max(...others) > longest * LONGEST_MARGIN && longest - Math.max(...others) > LENGTH_FLOOR) {
           warnings.push(`${where}: correct option is ${Math.round(((longest - Math.max(...others)) / longest) * 100)}% longer than every distractor`);
         }
         // The mirror defect: a correct option that is clearly shorter than every
@@ -158,7 +179,7 @@ for (const [key, rel] of Object.entries(entries).sort(([a], [b]) => a.localeComp
         // A course can sit at zero warnings under the one-way rule and still have
         // the answer as the shortest option in a third of its questions.
         const shortestOther = Math.min(...others);
-        if (shortestOther - longest > shortestOther * LONGEST_MARGIN && shortestOther - longest > LENGTH_FLOOR) {
+        if (!literal && shortestOther - longest > shortestOther * LONGEST_MARGIN && shortestOther - longest > LENGTH_FLOOR) {
           warnings.push(`${where}: correct option is ${Math.round(((shortestOther - longest) / shortestOther) * 100)}% shorter than every distractor`);
         }
       }
@@ -231,5 +252,9 @@ console.log(`errors: ${errors.length}`);
 for (const e of errors) console.log(`  ERROR ${e}`);
 console.log(`warnings: ${warnings.length}`);
 for (const w of warnings) console.log(`  warn  ${w}`);
+if (excused.length) {
+  console.log(`excused: ${excused.length}`);
+  for (const e of excused) console.log(`  excused  ${e}`);
+}
 
 process.exit(errors.length ? 1 : 0);
