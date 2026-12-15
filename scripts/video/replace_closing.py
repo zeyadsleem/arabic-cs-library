@@ -11,7 +11,7 @@ What it keeps and what it re-encodes, stated plainly because it matters:
 
 - the audio is copied out of the served file and muxed back with -c copy, never
   re-encoded and never re-normalised;
-- the served picture is copied up to the last keyframe before the closing scene and
+- the served picture is copied up to the latest safe keyframe before the closing scene and
   only the gap between that keyframe and the card is re-encoded, once, at the build's
   own crf. A card that gets rebuilt ten times therefore costs one generation of
   picture, in a couple of seconds of film, and not ten generations of the whole body.
@@ -24,6 +24,8 @@ Usage:
       --out new.mp4 [--work DIR] [--crf 18]
 """
 import argparse
+from dataclasses import dataclass
+from fractions import Fraction
 import json
 import os
 import subprocess
@@ -34,7 +36,6 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 import assemble  # noqa: E402
-import build as build_mod  # noqa: E402
 import captions as caps  # noqa: E402
 import qc  # noqa: E402
 import render  # noqa: E402
@@ -75,24 +76,81 @@ def closing_start(video):
     return round(candidates[-1][1], 3)
 
 
-def last_keyframe_before(video, when):
-    """The last keyframe at or before `when`, so the cut can be a copy rather than a re-encode."""
-    out = subprocess.check_output([
-        "ffprobe", "-v", "error", "-select_streams", "v:0", "-skip_frame", "nokey",
-        "-show_entries", "frame=pts_time", "-of", "csv=p=0", video]).decode()
-    times = []
-    for line in out.splitlines():
-        line = line.strip().rstrip(",")
-        if not line:
-            continue
-        try:
-            times.append(float(line))
-        except ValueError:
-            continue
-    before = [t for t in times if t <= when]
-    if not before:
-        raise SystemExit(f"no keyframe at or before {when:.3f}s in {video}; refusing to cut blind")
-    return before[-1]
+@dataclass(frozen=True)
+class Splice:
+    head: int
+    bridge: int
+    card: int
+    start: Fraction
+    fps: Fraction
+
+    @property
+    def frames(self):
+        return self.head + self.bridge + self.card
+
+
+def video_timeline(path):
+    output = run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_packets",
+                  "-show_streams", "-show_entries", "packet=pts,flags:stream=nb_frames,r_frame_rate,time_base,codec_name",
+                  "-of", "json", path])
+    data = json.loads(output)
+    try:
+        stream, = data["streams"]
+        packets = [(int(p["pts"]), "K" in p["flags"]) for p in data["packets"]]
+        if stream["codec_name"] != "h264" or int(stream["nb_frames"]) != len(packets):
+            raise ValueError("expected H.264 MP4 with one counted sample per frame")
+        return packets, Fraction(stream["time_base"]), Fraction(stream["r_frame_rate"])
+    except (ValueError, TypeError, KeyError) as exc:
+        raise SystemExit(f"cannot read video frame timeline for {path}: {exc}") from exc
+
+
+def frame_count(path):
+    return len(video_timeline(path)[0])
+
+
+def assert_frames(path, expected):
+    count = frame_count(path)
+    if count != expected:
+        raise SystemExit(f"refusing {path}: {count} video frames, expected exactly {expected}")
+
+
+def plan_splice(packets, time_base, fps, requested, forced=False):
+    """One budget from the actual source timeline, in presentation order.
+
+    A packet index is a copy budget only if the packets on the left all present
+    before the right-hand keyframe. This rules out the open GOP that made a
+    decoded packet from before the key show after it in Beazley, and duplicate
+    boundary PTS such as postgres-internals. The bridge is trimmed by decoded
+    frame index, so neither -ss/-to rounding nor its encoder grows the budget.
+    """
+    pts = [p[0] for p in packets]
+    ordered = sorted(pts)
+    if not ordered or ordered[0] != 0 or fps.denominator != 1 or fps <= 0:
+        raise ValueError("expected a zero-based source with a supported integer frame rate")
+    target = min(range(len(ordered)), key=lambda i: (abs(ordered[i] * time_base - requested), i))
+    start = ordered[target] * time_base
+    if forced:
+        if abs(start - requested) > Fraction(1, 1000) or not any(
+                p == ordered[target] and key for p, key in packets):
+            raise ValueError("the forced closing start must identify a source keyframe")
+    if target <= 0 or len(pts) - target < fps / 2:
+        raise ValueError("the closing start must be inside the film with at least half a second left")
+    following_min = [0] * len(pts)
+    smallest = pts[-1]
+    for i in range(len(pts) - 1, -1, -1):
+        smallest = min(pts[i], smallest)
+        following_min[i] = smallest
+    head, largest = 0, -1
+    for i, (p, is_key) in enumerate(packets[:target + 1]):
+        if is_key and largest < p == following_min[i] and p <= ordered[target]:
+            head = i
+        largest = max(largest, p)
+    if not head and not packets[0][1]:
+        raise ValueError("could not find a keyframe from which to decode the bridge")
+    # A VFR or damaged timeline should not silently be changed to a different pace.
+    if abs((ordered[target] - ordered[head]) * time_base - (target - head) / fps) > 1 / fps:
+        raise ValueError("bridge timestamps do not agree with its source frame budget")
+    return Splice(head, target - head, len(pts) - target, start, fps)
 
 
 def main(argv=None):
@@ -120,23 +178,21 @@ def main(argv=None):
     png_dir = os.path.join(work, "png")
     os.makedirs(png_dir, exist_ok=True)
 
-    dur = round(duration_of(args.video), 3)
-    if args.closing_start is None:
-        start = closing_start(args.video)
-        print("closing start read from the served audio")
-    else:
-        start = round(float(args.closing_start), 3)
-        if not 0.0 < start < dur - 0.5:
-            raise SystemExit(f"--closing-start {start:.3f}s is not inside {args.video} "
-                             f"({dur:.3f}s); refusing")
-        key_at_start = last_keyframe_before(args.video, start)
-        if abs(key_at_start - start) > 0.001:
-            raise SystemExit(f"--closing-start {start:.3f}s is not a keyframe (the nearest at or "
-                             f"before it is {key_at_start:.3f}s); a forced cut has to land on one, "
-                             f"or the body before it is re-encoded instead of copied")
-        print(f"closing start forced to {start:.3f}s, which is a keyframe")
-    length = round(dur - start, 3)
-    print(f"served {dur:.3f}s, closing scene starts {start:.3f}s, new card runs {length:.3f}s")
+    dur = duration_of(args.video)
+    forced = args.closing_start is not None
+    requested = args.closing_start if forced else closing_start(args.video)
+    if not 0.0 < requested < dur - 0.5:
+        raise SystemExit(f"closing start {requested:.3f}s is not inside {args.video} ({dur:.3f}s)")
+    try:
+        packets, clock, fps = video_timeline(args.video)
+        plan = plan_splice(packets, clock, fps, Fraction(str(requested)), forced)
+    except ValueError as exc:
+        raise SystemExit(f"cannot splice {args.video}: {exc}") from exc
+    start = float(plan.start)
+    length = float(plan.card / fps)
+    mode = "forced" if forced else "audio-derived"
+    print(f"{mode} start {requested:.3f}s -> source frame at {start:.6f}s; "
+          f"frame budget {plan.frames}: {plan.head} copied + {plan.bridge} bridge + {plan.card} card")
 
     scene["duration"] = length
     reveal = scene.get("reveal_at", 0)
@@ -161,72 +217,67 @@ def main(argv=None):
 
     built_scene = {"id": scene["id"], "a_png": a_png, "b_png": b_png,
                    "duration": length, "reveal_at": scene["reveal_at"]}
-    seg = assemble.encode_segment(built_scene, work, dur, start, crf=args.crf)
+    seg = assemble.encode_segment(built_scene, work, dur, start, fps=int(fps),
+                                  frames=plan.card, crf=args.crf)
+    assert_frames(seg, plan.card)
 
-    info = json.loads(subprocess.check_output(
-        ["ffprobe", "-v", "error", "-print_format", "json", "-show_streams", args.video]).decode())
-    v = next(s for s in info["streams"] if s["codec_type"] == "video")
-    fps = v.get("r_frame_rate", "30/1")
+    parts = []
+    if plan.head:
+        head = os.path.join(work, "head.mp4")
+        run(["ffmpeg", "-y", "-v", "error", "-i", args.video,
+             "-frames:v", str(plan.head), "-an", "-c:v", "copy", head])
+        assert_frames(head, plan.head)
+        parts.append(head)
+    if plan.bridge:
+        gap = os.path.join(work, "gap.mp4")
+        target = plan.head + plan.bridge
+        # Keep the exact decoded frames, one output tick each. Passthrough on the
+        # source clock kept a missing timestamp tick in Beazley, then the concat
+        # demuxer faithfully added that tick to the total despite the correct count.
+        trim = (f"trim=start_frame={plan.head}:end_frame={target},"
+                f"settb=expr=1/{int(fps)},setpts=N")
+        run(["ffmpeg", "-y", "-v", "error", "-i", args.video, "-an", "-vf", trim,
+             "-frames:v", str(plan.bridge), "-fps_mode", "passthrough", "-c:v", "libx264",
+             "-crf", str(args.crf), "-preset", "medium", "-pix_fmt", "yuv420p", gap])
+        assert_frames(gap, plan.bridge)
+        parts.append(gap)
+    parts.append(seg)
 
-    # The head is copied, not re-encoded: these cards get rebuilt repeatedly, and every
-    # pass that re-encodes the whole body loses a generation of picture nobody gets
-    # back. A copy-cut can only land on a keyframe, so the few seconds between the last
-    # keyframe and the closing card are re-encoded on their own, once.
-    key = last_keyframe_before(args.video, start)
-    print(f"last keyframe before the closing scene: {key:.3f}s; "
-          f"{start - key:.3f}s re-encoded between it and the card")
-    head = os.path.join(work, "head.mp4")
-    # The head is cut by frame count, not by -t. A copy cut at a timestamp keeps the
-    # frames that straddle it, and this film's keyframe sits between two of them: -t
-    # left three extra frames in the head, and three frames is 0.100 s of drift in a
-    # film whose whole point is that its length did not change.
-    num, den = (float(x) for x in fps.split("/"))
-    head_frames = max(1, int(round(key * num / den)))
-    run(["ffmpeg", "-y", "-v", "error", "-i", os.path.abspath(args.video),
-         "-frames:v", str(head_frames), "-an", "-c:v", "copy", head])
-    head_dur = round(duration_of(head), 3)
-    if abs(head_dur - key) > 0.04:
-        raise SystemExit(f"the copied head runs {head_dur:.3f}s where the keyframe is at "
-                         f"{key:.3f}s; the frame count and the keyframe disagree, so this "
-                         f"film would drift by {head_dur - key:+.3f}s")
-    gap = os.path.join(work, "gap.mp4")
-    if start - key > 0.001:
-        run(["ffmpeg", "-y", "-v", "error", "-ss", f"{key:.3f}", "-to", f"{start:.3f}",
-             "-i", os.path.abspath(args.video), "-an", "-c:v", "libx264", "-crf", str(args.crf),
-             "-preset", "medium", "-pix_fmt", "yuv420p", "-r", fps, gap])
-    else:
-        # The closing scene starts on a keyframe, so there is no gap to re-encode and
-        # an empty -ss/-to range is an ffmpeg error rather than a no-op.
-        gap = None
-        print("the closing scene starts on a keyframe; no gap to re-encode")
-    tail = os.path.join(work, "tail.mp4")
-    glist = os.path.join(work, "gap.txt")
-    parts = ([os.path.abspath(gap)] if gap else []) + [os.path.abspath(seg)]
-    open(glist, "w", encoding="utf-8").write(
-        "".join(f"file '{p}'\n" for p in parts))
-    run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", glist,
-         "-map", "0:v:0", "-c:v", "copy", tail])
-
-    vlist = os.path.join(work, "video.txt")
-    open(vlist, "w", encoding="utf-8").write(
-        "".join(f"file '{p}'\n" for p in (os.path.abspath(head), os.path.abspath(tail))))
     joined = os.path.join(work, "video.mp4")
+    vlist = os.path.join(work, "video.txt")
+    with open(vlist, "w", encoding="utf-8") as f:
+        for part in parts:
+            # ffconcat quotes and backslashes are special; the apostrophe must be escaped
+            # outside the quoted span. Reject newlines rather than creating a directive.
+            if "\n" in part or "\r" in part:
+                raise SystemExit("newline in segment path")
+            escaped = os.path.abspath(part).replace("'", "'\\''")
+            f.write(f"file '{escaped}'\n")
     run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", vlist,
          "-map", "0:v:0", "-c:v", "copy", joined])
+    assert_frames(joined, plan.frames)
 
     audio = os.path.join(work, "audio.m4a")
     run(["ffmpeg", "-y", "-v", "error", "-i", os.path.abspath(args.video), "-map", "0:a:0",
          "-c:a", "copy", audio])
 
-    run(["ffmpeg", "-y", "-v", "error", "-i", joined, "-i", audio,
-         "-map", "0:v:0", "-map", "1:a:0", "-c", "copy", "-movflags", "+faststart", out])
-
-    new_dur = duration_of(out)
-    print(f"wrote {out}: {new_dur:.3f}s against the served {dur:.3f}s "
-          f"(difference {new_dur - dur:+.3f}s)")
-    if abs(new_dur - dur) > 0.2:
-        raise SystemExit(f"duration moved by {new_dur - dur:+.3f}s; the served audio and the "
-                         f"new frames do not line up, so this file is not shippable")
+    fd, staged = tempfile.mkstemp(prefix=".closing-", suffix=".mp4", dir=os.path.dirname(out))
+    os.close(fd)
+    try:
+        run(["ffmpeg", "-y", "-v", "error", "-i", joined, "-i", audio,
+             "-map", "0:v:0", "-map", "1:a:0", "-c", "copy", "-movflags", "+faststart", staged])
+        assert_frames(staged, plan.frames)
+        new_dur = duration_of(staged)
+        # Zero frames of tolerance above. Below, reject duration shifts too; half a
+        # frame allows container/time-base rounding, but not one extra frame of time.
+        if abs(new_dur - dur) >= float(1 / (2 * fps)):
+            raise SystemExit(f"refusing: same frame count but duration shifted {new_dur - dur:+.6f}s")
+        os.replace(staged, out)
+    finally:
+        if os.path.exists(staged):
+            os.unlink(staged)
+    print(f"wrote {out}: {plan.frames} frames (unchanged), {new_dur:.6f}s against the served "
+          f"{dur:.6f}s (difference {new_dur - dur:+.6f}s)")
     return 0
 
 

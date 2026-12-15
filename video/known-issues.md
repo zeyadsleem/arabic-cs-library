@@ -1472,3 +1472,24 @@ count, one-sentence description - with no licence, copyright or © line anywhere
 YouTube gives a channel no licence field to fill. That is evidenced silence, and the
 54 cards printing المصدر لا يذكر ترخيصًا rest on it. The other nine silent books have
 not had the same treatment.
+
+## Old closing splices grew by frames (15 Dec)
+
+Read the actual row objects and previous objects, not their rounded duration labels.
+At 398c052e the postgres-internals pgsql01 v3 file has 6,472 video frames, against
+6,467 in v2 (previous row at 242b0398), an extra five frames or about 0.166 s.
+Beazley v2 has 5,926 against 5,923 in its predecessor (previous row at 0085e2cc),
+three extra frames or 0.100 s. All four files were matched to their row hashes.
+These totals do not prove that each extra frame is a duplicate image. The current
+Postgres object does have duplicate packet PTS at 207.716667 s; Beazley has a
+packet before the chosen key packet in decode order that presents after the key.
+No re-cut is due for this alone.
+
+A second local run with the previous tool against those current files added three
+and two more frames respectively. The copy budget inferred from keyframe time
+could pick up frames on the wrong side of the boundary, and the bridge and card
+were rounded independently. The 0.2 s output guard allowed both. The replacement
+budgets the head, bridge and card from one source timeline, copies only to a
+keyframe with no presentation overlap, and refuses any change in frame count.
+If a timing gap survives a matching count, the duration check still refuses a
+shift of half a frame or more. The audio and copied head are stream copies.
