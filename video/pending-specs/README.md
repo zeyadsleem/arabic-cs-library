@@ -19,3 +19,20 @@ It has never been cut: neither item holds an object named
 
 Moved here on 15 Dec 2026 when `lecture-01.json` - the spec that actually reproduces the
 served film - took the page. Nothing in it has been edited.
+
+## hono-middleware-third-party.json
+
+A spec for `/book/hono/middleware-third-party/index/`, and it does not describe the film
+that page serves.
+
+Two specs claimed that page. Compared against the served film's closing card, band by
+band (480 wide, bottom 20 px dropped), `video/specs/hono/middleware-third-party--index.json`
+reads title 0.99 / items 0.95 / lower 1.64 / whole 1.10, while this one reads title 2.79 /
+items 10.26 / lower 2.41 / whole 4.84. The served film is `--index.json`'s film, so that
+spec keeps the page and this one is parked here.
+
+Its own card ids and scene list are untouched. Whether it was ever cut: the item holds
+`hono--middleware-third-party--index`, `-v2`, `-v3` and the served `-v4`, and nothing named
+after this spec, so it is a description of a film that was never made under that name.
+
+Moved here on 15 Dec 2026, unedited.
