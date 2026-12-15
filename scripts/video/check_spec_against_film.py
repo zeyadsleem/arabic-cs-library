@@ -34,6 +34,7 @@ from __future__ import annotations
 
 import argparse
 import copy
+import hashlib
 import json
 import os
 import subprocess
@@ -53,7 +54,23 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 MAP = os.path.join(ROOT, "src", "lib", "video-map.json")
 SPECS = os.path.join("video", "specs")
 TOLERANCE = 2          # px; see headline_band's calibration note
-CACHE = os.path.join(tempfile.gettempdir(), "spec-artefact")
+def cache_dir():
+    """Where fetched films live between runs.
+
+    A run over 49 films is killed by anything that ends the process - a sandbox
+    restart, a timeout, a closed laptop - and a cache in the system temp directory
+    is wiped by the same event that killed it, so the next run pays the whole price
+    again. This one sits under the user's cache directory, which outlives a
+    restart. SPEC_FILM_CACHE overrides it for a scratch run.
+    """
+    override = os.environ.get("SPEC_FILM_CACHE")
+    if override:
+        return override
+    base = os.environ.get("XDG_CACHE_HOME") or os.path.join(os.path.expanduser("~"), ".cache")
+    return os.path.join(base, "arabic-cs-library", "spec-artefact")
+
+
+CACHE = cache_dir()
 
 
 def git(*args):
@@ -99,18 +116,49 @@ def page_key(spec_path):
 FETCH_TIMEOUT = 60
 
 
-def served_film(url):
+def film_sha256(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            h.update(block)
+    return h.hexdigest()
+
+
+def cached_film_agrees(local, row):
+    """Whether a kept film is the object the row records.
+
+    A cache that survives a restart must be checked against something that is not
+    the cache: the row carries the size and sha256 of the object a reader downloads,
+    so a file kept under that name is only reused when it is that size and that
+    hash. Without this, an archive object re-uploaded under the same name would be
+    compared against the film it replaced, and the gate would certify the old one.
+    """
+    if not os.path.exists(local) or os.path.getsize(local) == 0:
+        return False
+    size = row.get("bytes")
+    if isinstance(size, int) and os.path.getsize(local) != size:
+        return False
+    recorded = (row.get("sha256") or "").lower()
+    if recorded and film_sha256(local) != recorded:
+        return False
+    return True
+
+
+def served_film(url, row=None):
     """The film the row serves, from a cache that is never trusted blind.
 
-    A film is fetched once and kept, so a second run over the same specs is local.
+    A film is fetched once and kept, so a second run over the same specs is local,
+    and the kept copy survives a restart because it is not in the temp directory.
+    A kept copy is reused only when it matches the row's recorded size and hash.
     The fetch is bounded: archive.org can hold a connection open for minutes, and an
     unbounded read turns a gate into a command that never returns, which reads as a
     pass when it is killed. A timeout is reported as a problem naming the url, never
     skipped quietly - a spec that could not be compared is not a spec that agrees.
     """
+    row = row or {}
     os.makedirs(CACHE, exist_ok=True)
     local = os.path.join(CACHE, os.path.basename(url))
-    if os.path.exists(local) and os.path.getsize(local) > 0:
+    if cached_film_agrees(local, row):
         return local
     last = None
     for attempt in (1, 2):
@@ -182,8 +230,12 @@ def main(argv=None):
     rows = json.load(open(MAP, encoding="utf-8")).get("videos") or {}
     problems, checked = [], 0
     with tempfile.TemporaryDirectory() as work:
-        for spec_path in specs:
+        for done, spec_path in enumerate(specs, 1):
             key = page_key(spec_path)
+            # One line per spec, so a killed run can say which spec it was on and how
+            # many it had finished, instead of looking like a gate that passed slowly.
+            print(f"spec-against-film: {done}/{len(specs)} {key or os.path.relpath(spec_path, ROOT)}",
+                  file=sys.stderr, flush=True)
             row = rows.get(key or "")
             if not row:
                 problems.append(f"{os.path.relpath(spec_path, ROOT)}: no row serves {key or 'an unknown page'}, "
@@ -199,7 +251,7 @@ def main(argv=None):
                 continue
             spec_band, spec_px = card["band"], card["title_px"]
             try:
-                film = served_film(row["src"])
+                film = served_film(row["src"], row)
             except Exception as e:                                    # noqa: BLE001
                 problems.append(f"{os.path.relpath(spec_path, ROOT)}: could not fetch the served film "
                                 f"{row['src']}: {e}")
