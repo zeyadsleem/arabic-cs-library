@@ -51,7 +51,6 @@ video/specs/go-production/index.json	go-production-index-p07	accept	the card nam
 video/specs/go-tour/basics.json	go-tour-basics-p11	accept	the card names the same page in fewer or different words; the page prints: حلقة for
 video/specs/go-tour/generics.json	go-tour-generics-p07	accept	the card names the same page in fewer or different words; the page prints: مسارات التنفيذ الخفيفة
 video/specs/go-tour/methods.json	go-tour-methods-p12	accept	the card names the same page in fewer or different words; the page prints: معاملات الأنواع
-video/specs/hello-algo/chapter_preface--about_the_book.json	hello-algo-atb-p09	accept	the card names the same page in fewer or different words; the page prints: الخوارزميات في كل مكان
 video/specs/hono/agents.json	hono-agents-p09	accept	the destination prints no Arabic name of its own, so this card's Arabic is the only Arabic it can carry and it does not misname the page
 video/specs/hono/concepts.json	hono-concepts-p08	accept	the card names the same page in fewer or different words; the page prints: البرمجية الوسيطة Basic Auth
 video/specs/hono/guides.json	hono-guides-p09	accept	the destination prints no Arabic name of its own, so this card's Arabic is the only Arabic it can carry and it does not misname the page

@@ -24,6 +24,11 @@
    "reveal_at": "auto"
   }
  ],
- "provenance": "Closing-card-only spec for a page that has a row in the video map and no spec anywhere in the tree (checked by provenance page, not by filename). The eyebrow, head strip, note and the fact that the card had no byline were read from the served clip's closing frame; the destination, its Arabic and English names, the byline and the corrected eyebrow التالي come from the manifest entry for getting-started/installation, because the previous destination (concepts/index) was a different chapter's index. fps, size and voice are renderer defaults. No narration, duration or audio reference is asserted: the splice copies the served audio untouched.",
+ "provenance": {
+  "page": "content-src/better-auth/getting-started--index.md",
+  "reconstructed": "closing-card only",
+  "read_from": "the served clip's closing frame",
+  "rebuild_guard": "Closing-card-only spec for a page that has a row in the video map and no spec anywhere in the tree (checked by provenance page, not by filename). The eyebrow, head strip, note and the fact that the card had no byline were read from the served clip's closing frame; the destination, its Arabic and English names, the byline and the corrected eyebrow التالي come from the manifest entry for getting-started/installation, because the previous destination (concepts/index) was a different chapter's index. fps, size and voice are renderer defaults. No narration, duration or audio reference is asserted: the splice copies the served audio untouched."
+ },
  "version": 1
 }

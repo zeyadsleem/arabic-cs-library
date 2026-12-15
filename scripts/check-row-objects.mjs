@@ -39,7 +39,7 @@ const MAP = 'src/lib/video-map.json';
 // which page it belongs to, and that is what this check exists to distrust, so these
 // stay listed and reviewed rather than inferred.
 const EXEMPT = new Map([
-  ['hello-algo-algorithms-are-everywhere-v2.mp4',
+  ['hello-algo-algorithms-are-everywhere-v3.mp4',
     'hand-made: drops the chapter segment (chapter_introduction) from the name'],
   ['utl--leaf.mp4', 'hand-made shorthand for use-the-index-luke sql-anatomy-the-leaf-nodes'],
   ['utl--tree.mp4', 'hand-made shorthand for use-the-index-luke sql-anatomy-the-tree'],
