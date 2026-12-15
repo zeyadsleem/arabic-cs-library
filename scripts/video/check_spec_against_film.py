@@ -1,0 +1,232 @@
+"""Fail when a spec that changed cannot rebuild the film its row serves.
+
+Every other gate reads the artefact and certifies it, or reads the spec and
+certifies it. None compares the two, so a spec can drift from its film for as long
+as nothing re-cuts it, and the first thing that notices is a re-cut arriving on a
+live page at the wrong size. That happened twice on 15 Dec: date's spec said
+title_px 88 against a card measuring 94, recursive's said 80 against 101, and
+neither was caught before the films shipped.
+
+This compares the one field that survived every existing gate: the height of the
+closing card's headline. It renders the closing card from the spec, measures the
+band, and measures the same band on the closing frame of the film the map row
+currently serves. More than TOLERANCE apart fails.
+
+The film is right and the spec is wrong. A re-cut starts by correcting the spec to
+what the film says, never the other way round; that order is how date produced a
+card smaller than the one it replaced.
+
+Only the specs the diff touches are checked - 447 re-renders is not a build step.
+
+    python3 scripts/video/check_spec_against_film.py --base origin/main
+    python3 scripts/video/check_spec_against_film.py --specs video/specs/x.json
+"""
+
+from __future__ import annotations
+
+import argparse
+import copy
+import json
+import os
+import subprocess
+import sys
+import tempfile
+import urllib.request
+
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
+
+from scripts.video import card_match as cm             # noqa: E402
+from scripts.video.check_spec import strict_base        # noqa: E402
+from scripts.video import headline_band as hb          # noqa: E402
+from scripts.video import render, scenes as scene_lib, theme  # noqa: E402
+
+ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+MAP = os.path.join(ROOT, "src", "lib", "video-map.json")
+SPECS = os.path.join("video", "specs")
+TOLERANCE = 2          # px; see headline_band's calibration note
+CACHE = os.path.join(tempfile.gettempdir(), "spec-artefact")
+
+
+def git(*args):
+    return subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, check=True).stdout
+
+
+def changed_specs(base):
+    try:
+        out = git("diff", "--name-only", base, "HEAD", "--", SPECS)
+    except subprocess.CalledProcessError:
+        print(f"cannot diff against {base}; pass --specs", file=sys.stderr)
+        return []
+    return [os.path.join(ROOT, p.strip()) for p in out.splitlines()
+            if p.strip().endswith(".json") and os.path.exists(os.path.join(ROOT, p.strip()))]
+
+
+def page_key(spec_path):
+    """The map key a spec's provenance.page names.
+
+    content/<book>/<chapter>--<slug>.md is the shape most books use;
+    content/<book>/<chapter>/<slug>.md is the shape the deeper ones use.
+    """
+    spec = json.load(open(spec_path, encoding="utf-8"))
+    page = (spec.get("provenance") or {}).get("page") or ""
+    parts = page.split("/")
+    if len(parts) == 3 and parts[0] == "content":
+        book, leaf = parts[1], parts[2]
+        chapter, slug = leaf.split("--", 1) if "--" in leaf else ("index", leaf)
+    elif len(parts) == 4 and parts[0] == "content":
+        book, chapter, leaf = parts[1], parts[2], parts[3]
+        slug = leaf
+        if "--" in slug:
+            chapter, slug = slug.split("--", 1)
+    else:
+        return None
+    slug = slug[:-3] if slug.endswith(".md") else slug
+    return f"/book/{book}/{chapter}/{slug}/"
+
+
+FETCH_TIMEOUT = 60
+
+
+def served_film(url):
+    """The film the row serves, from a cache that is never trusted blind.
+
+    A film is fetched once and kept, so a second run over the same specs is local.
+    The fetch is bounded: archive.org can hold a connection open for minutes, and an
+    unbounded read turns a gate into a command that never returns, which reads as a
+    pass when it is killed. A timeout is reported as a problem naming the url, never
+    skipped quietly - a spec that could not be compared is not a spec that agrees.
+    """
+    os.makedirs(CACHE, exist_ok=True)
+    local = os.path.join(CACHE, os.path.basename(url))
+    if os.path.exists(local) and os.path.getsize(local) > 0:
+        return local
+    last = None
+    for attempt in (1, 2):
+        try:
+            with urllib.request.urlopen(url, timeout=FETCH_TIMEOUT) as r, open(local + ".part", "wb") as f:
+                f.write(r.read())
+            os.replace(local + ".part", local)
+            return local
+        except Exception as e:                                        # noqa: BLE001
+            last = e
+            print(f"spec-against-film: fetch attempt {attempt} of {url} failed: {e}", file=sys.stderr)
+    raise RuntimeError(f"could not fetch {url} within {FETCH_TIMEOUT}s twice: {last}")
+
+
+def render_closing(spec_path, workdir):
+    """Render the closing card from the spec: its settled state, and its headline band.
+
+    A closing card reveals; the film ends on the settled state, so both the "A" and
+    the revealed "B" render are produced and the caller compares whichever the film
+    actually ends on. Returning one of them and calling it the card would decide the
+    answer before looking.
+    """
+    spec = json.load(open(spec_path, encoding="utf-8"))
+    scene = copy.deepcopy(next((s for s in spec["scenes"] if s.get("template") == "closing"), None) or {})
+    if not scene:
+        return None
+    body = scene_lib.build(scene)
+    pngs = []
+    for state in ("A", "B"):
+        if state == "B" and not scene.get("reveal_at"):
+            continue
+        out = os.path.join(workdir, f"{os.path.basename(spec_path)}-{state}.png")
+        render.render(theme.page(body, state, scene.get("extra_css", ""),
+                                 spec.get("head_right", theme.DEFAULT_HEAD_RIGHT),
+                                 spec.get("head_left", theme.DEFAULT_HEAD_LEFT)),
+                      out, workdir, f"card-{state}")
+        pngs.append(out)
+    b = hb.headline_band(hb.frame_gray(pngs[-1]))
+    return {"pngs": pngs, "band": b[2] if b else None, "title_px": scene.get("title_px")}
+
+
+def film_band(path):
+    b = hb.headline_band(hb.frame_gray(path, seek=2))
+    return b[2] if b else None
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--base", default=None,
+                    help="commit to diff for changed specs; defaults to the last deployed "
+                         "source tip, then origin/main - the same base check:specs uses")
+    ap.add_argument("--specs", nargs="*", default=None)
+    ap.add_argument("--allow-fail", action="store_true", help="report and exit 0")
+    args = ap.parse_args(argv)
+
+    base, why = strict_base(args.base)
+    specs = [os.path.abspath(p) for p in args.specs] if args.specs else changed_specs(base)
+    if not args.specs:
+        print(f"spec-against-film: base {base} ({why})", file=sys.stderr)
+    if not specs:
+        print("spec-against-film: no changed spec in this diff, nothing to compare")
+        return 0
+
+    rows = json.load(open(MAP, encoding="utf-8")).get("videos") or {}
+    problems, checked = [], 0
+    with tempfile.TemporaryDirectory() as work:
+        for spec_path in specs:
+            key = page_key(spec_path)
+            row = rows.get(key or "")
+            if not row:
+                problems.append(f"{os.path.relpath(spec_path, ROOT)}: no row serves {key or 'an unknown page'}, "
+                                f"so there is no film to compare the spec against")
+                continue
+            try:
+                card = render_closing(spec_path, work)
+            except Exception as e:                                    # noqa: BLE001
+                problems.append(f"{os.path.relpath(spec_path, ROOT)}: could not render the closing card: {e}")
+                continue
+            if card is None:
+                problems.append(f"{os.path.relpath(spec_path, ROOT)}: the spec has no closing scene")
+                continue
+            spec_band, spec_px = card["band"], card["title_px"]
+            try:
+                film = served_film(row["src"])
+            except Exception as e:                                    # noqa: BLE001
+                problems.append(f"{os.path.relpath(spec_path, ROOT)}: could not fetch the served film "
+                                f"{row['src']}: {e}")
+                continue
+            # The whole card, not one number from it: a spec that rebuilds its film
+            # has the film's note, its byline, its headline and its size, because a
+            # card that differs anywhere is not the card the film carries.
+            frame = cm.film_card(film)
+            best = None
+            for png in card["pngs"]:
+                mad, worst = cm.compare(frame, cm.rendered_card(png))
+                if best is None or mad < best[0]:
+                    best = (mad, worst, png)
+            mad, worst, png = best
+            if not cm.is_match(mad, worst):
+                problems.append(
+                    f"{key}: the card the spec renders is not the card the film serves - mean absolute "
+                    f"difference {mad:.2f} and worst pixel {worst}, against a match at {cm.MAD_MATCH} or "
+                    f"below with no pixel over {cm.PIXEL_MATCH}. title_px is {spec_px}. The film is right "
+                    f"and the spec is wrong: correct the spec to what the film says before any re-cut, and "
+                    f"never the other way round.")
+                continue
+            band = hb.headline_band(hb.frame_gray(png))
+            measured_film = band[2] if band else None
+            checked += 1
+            if spec_band is None or measured_film is None:
+                problems.append(f"{key}: no headline band measured (spec {spec_band}, film {measured_film})")
+                continue
+            if abs(spec_band - measured_film) > TOLERANCE:
+                problems.append(
+                    f"{key}: the spec renders its closing headline at {spec_band} px and the film the row "
+                    f"serves measures {measured_film} px, {abs(spec_band-measured_film)} px apart. title_px is "
+                    f"{spec_px}. The film is right and the spec is wrong: correct the spec to what the film "
+                    f"says before any re-cut, and never the other way round.")
+            else:
+                print(f"{key}: spec {spec_band} px, film {measured_film} px, agrees (title_px {spec_px})")
+
+    print(f"spec-against-film: {checked} spec(s) compared against their films, {len(problems)} problem(s)")
+    for p in problems:
+        print(f"  {p}")
+    if problems and not args.allow_fail:
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

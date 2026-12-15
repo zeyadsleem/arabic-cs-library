@@ -53,7 +53,8 @@
     "check:bundle": "python3 scripts/check-bundle.py",
     "check:bundle:cut": "git bundle verify",
     "check:network": "node scripts/check-archive-objects.mjs && python3 scripts/video/check_archive_matches_map.py",
-    "check:heavy": "node scripts/audit-content.mjs && node scripts/check-links.mjs && node scripts/check-quiz-vocabulary.mjs && node scripts/check-quiz.mjs && node scripts/check-quizzes.mjs && node scripts/check-term-variants.mjs --all && node scripts/check-archive-objects.mjs && python3 scripts/video/check_archive_matches_map.py"
+    "check:heavy": "node scripts/audit-content.mjs && node scripts/check-links.mjs && node scripts/check-quiz-vocabulary.mjs && node scripts/check-quiz.mjs && node scripts/check-quizzes.mjs && node scripts/check-term-variants.mjs --all && node scripts/check-archive-objects.mjs && python3 scripts/video/check_archive_matches_map.py && npm run check:spec-artefact",
+    "check:spec-artefact": "python3 scripts/video/check_spec_against_film.py"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
