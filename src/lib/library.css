@@ -1315,6 +1315,70 @@ html[dir='ltr'] .press-header__rule {
   font-size: 0.75em;
 }
 
+/* An exercise prints its question; the answer waits behind this control so the
+   page asks before it tells. */
+.reader-content .answer {
+  margin-block: var(--space-4) var(--space-5);
+  padding-inline: var(--space-4);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+}
+
+.reader-content .answer__summary {
+  padding-block: var(--space-3);
+  font-family: var(--font-ui);
+  font-size: var(--text-s);
+  font-weight: 600;
+  color: var(--accent-strong);
+  cursor: pointer;
+}
+
+.reader-content .answer[open] .answer__summary {
+  margin-block-end: var(--space-3);
+  border-block-end: 1px solid var(--line);
+}
+
+.reader-content .answer__body > :last-child {
+  margin-block-end: var(--space-3);
+}
+
+/* A judged exercise: the button opens the problem in its own tab, and the line
+   beside it says where the finished code goes. */
+.reader-content .exercise-task {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-2) var(--space-3);
+  margin-block: var(--space-3) var(--space-5);
+}
+
+.reader-content .exercise-task__link {
+  display: inline-block;
+  padding: var(--space-2) var(--space-4);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius-pill);
+  background: var(--accent-wash);
+  color: var(--accent-strong);
+  font-family: var(--font-ui);
+  font-size: var(--text-s);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.reader-content .exercise-task__link:hover,
+.reader-content .exercise-task__link:focus-visible {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.reader-content .exercise-task__note {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-s);
+  color: var(--ink-soft);
+}
+
 .content-anchor {
   scroll-margin-top: calc(var(--header-h) + 5rem);
 }
