@@ -219,6 +219,56 @@ def refresh_durations(built, durations):
     return built
 
 
+def write_durations(spec, spec_path, durations):
+    """Write each scene's measured duration back into the spec.
+
+    The durations are measured from the narration clips at layout time and then
+    thrown away except for the total in qc.json, so every caption track and every
+    row has to be re-derived afterwards from the file. That is the gap behind the
+    94 rows in the four books whose spec still carries an authored round number
+    the delivered clip never had, and behind a vtt having to be reconstructed from
+    a finished mp4.
+
+    The file is re-read here rather than written from the in-memory spec, so a
+    concurrent edit is not clobbered, and only a duration that actually differs is
+    touched. Indent and trailing newline are preserved because the tree is read by
+    people as well as by this program.
+    """
+    path = spec_path
+    if not path or not os.path.exists(path):
+        return 0
+    raw = open(path, encoding="utf-8").read()
+    fresh = json.loads(raw)
+    scenes = fresh.get("scenes") or []
+    if len(scenes) != len(durations):
+        return 0
+    changed = 0
+    for scene, dur in zip(scenes, durations):
+        try:
+            have = float(scene.get("duration"))
+        except (TypeError, ValueError):
+            have = None
+        if have is not None and abs(have - float(dur)) <= 0.001:
+            continue
+        scene["duration"] = round(float(dur), 3)
+        changed += 1
+    if not changed:
+        return 0
+    indent = 1
+    for line in raw.splitlines()[1:]:
+        stripped = len(line) - len(line.lstrip(" "))
+        if stripped:
+            indent = stripped
+            break
+    tmp = path + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as fh:
+        json.dump(fresh, fh, ensure_ascii=False, indent=indent)
+        if raw.endswith("\n"):
+            fh.write("\n")
+    os.replace(tmp, path)
+    return changed
+
+
 def plan(spec, audio_dir):
     """Scene durations, plus the narration track if the clips exist."""
     scene_list = spec["scenes"]
@@ -496,6 +546,8 @@ def main(argv=None):
                          "root with / written as --, which is what the map's src and the "
                          "release asset use). Pass the row's asset name minus .mp4 when a "
                          "delivered name was hand-made without the book prefix")
+    ap.add_argument("--no-write-durations", action="store_true",
+                    help="do not write the measured scene durations back into the spec")
     ap.add_argument("--resume", action="store_true",
                     help="reuse the cards and probes in <work>/built.json and "
                          "probes.json, the muxed file, and the gates already in qc.json")
@@ -513,6 +565,11 @@ def main(argv=None):
     scene_list = spec["scenes"]
     durations, clips, has_audio, clip_durations = plan(spec, args.audio_dir)
     total = round(sum(durations), 3)
+    if has_audio and not args.no_write_durations:
+        written = write_durations(spec, args.spec, durations)
+        if written:
+            print(f"spec: {written} scene duration(s) written back from the narration clips",
+                  flush=True)
 
     head_left = spec.get("head_left", theme.DEFAULT_HEAD_LEFT)
     head_right = spec.get("head_right", theme.DEFAULT_HEAD_RIGHT)
