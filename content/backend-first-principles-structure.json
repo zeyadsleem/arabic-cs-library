@@ -206,7 +206,7 @@
         },
         {
           "slug": "client-vs-server",
-          "title": "Client validation for people, server validation for integrity (تحقق الواجهة لطيف، وتحقق الخادم أمان)",
+          "title": "Client validation for people, server validation for integrity (تحقق الواجهة للناس، وتحقق الخادم لسلامة البيانات)",
           "order": 3
         }
       ]
@@ -293,7 +293,7 @@
         },
         {
           "slug": "postgres-and-types",
-          "title": "Postgres and the types that fit (الجداول والأنواع: اختيار الحقل الصحيح)",
+          "title": "Postgres and the types that fit (Postgres والأنواع التي تناسبها)",
           "order": 2
         },
         {
@@ -337,7 +337,7 @@
         },
         {
           "slug": "invalidation-and-tradeoffs",
-          "title": "Invalidation, staleness and the tradeoffs (الصلاحية والتخلّص من القديم: مقايضات الذاكرة المؤقتة)",
+          "title": "Invalidation, staleness and the tradeoffs (الإبطال والتقادم: مقايضات التخزين المؤقت)",
           "order": 2
         },
         {
@@ -705,7 +705,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "Multipart uploads: why one PUT is not enough (معرّف الرفع: خطوتان بدل خطوة)",
+          "title": "Multipart uploads: why one PUT is not enough (الرفع متعدد الأجزاء: لماذا لا يكفي PUT واحد)",
           "order": 0
         },
         {

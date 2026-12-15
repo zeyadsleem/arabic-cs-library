@@ -331,7 +331,7 @@
     {
       "key": "part-10",
       "title": "Part 10: Class Hierarchies",
-      "titleAr": "الجزء 10: تراكيب الأصناف",
+      "titleAr": "الجزء 10: هرميات الأصناف",
       "sections": [
         {
           "slug": "index",
@@ -340,7 +340,7 @@
         },
         {
           "slug": "1-class-hierarchies",
-          "title": "Class Hierarchies (تراكيب الأصناف)",
+          "title": "Class Hierarchies (هرميات الأصناف)",
           "order": 6
         },
         {

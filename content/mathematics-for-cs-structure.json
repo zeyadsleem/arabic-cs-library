@@ -11,7 +11,7 @@
         },
         {
           "slug": "sec-propositions",
-          "title": "المقولات",
+          "title": "القضايا",
           "order": 1
         },
         {
@@ -103,7 +103,7 @@
         },
         {
           "slug": "sec-propositional-logic-in-programs",
-          "title": "منطق المقولات في برامج الحاسوب",
+          "title": "منطق القضايا في برامج الحاسوب",
           "order": 2
         },
         {
@@ -113,7 +113,7 @@
         },
         {
           "slug": "sec-algebra-of-propositions",
-          "title": "جبر المقولات",
+          "title": "جبر القضايا",
           "order": 4
         },
         {
@@ -891,11 +891,11 @@
     },
     {
       "key": "ch15-cardinality-rules",
-      "title": "قواعد العدّ",
+      "title": "قواعد العددية",
       "sections": [
         {
           "slug": "index",
-          "title": "قواعد العدّ",
+          "title": "قواعد العددية",
           "order": 0
         },
         {
