@@ -599,6 +599,21 @@ def main(argv=None):
         except (OSError, ValueError) as exc:
             problems[path] = [f"cannot read the spec: {exc}"]
             continue
+        # A provenance written as a string is a well-formed JSON document that every
+        # reader of it crashes on, because they all call .get. The gate then dies with
+        # AttributeError and tells the next person nothing about their own file: it
+        # reads as a bug in the checker, and the whole run is lost rather than the one
+        # spec being named. One spec arrived that way on 15 Dec, written to a
+        # specification that said "a provenance line", so the shape is checked here and
+        # the file is named instead of the gate falling over. (main, 15 Dec 03:53)
+        prov = spec.get("provenance")
+        if prov is not None and not isinstance(prov, dict):
+            problems[path] = [(
+                "provenance is a %s, not an object: expected "
+                '{"page": "content/<book>/<page>.md", "reconstructed": ..., ...}. '
+                "Every reader of this field calls .get on it, so a string stops the "
+                "whole gate instead of failing this one spec" % type(prov).__name__)]
+            continue
         bilingual_defects, bilingual_queued = qc.gate_closing_bilingual_split(
             spec, path, closing_rebuilds)
         bilingual_counts[0] += len(bilingual_defects)

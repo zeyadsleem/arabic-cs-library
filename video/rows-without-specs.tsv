@@ -1,6 +1,10 @@
 # pages that carry a video and have no spec under video/specs.
-# This list may only shrink: the gate fails on an entry that gains a spec,
-# and on a page without a spec that is missing from it.
+# The gate fails on a page without a spec that is missing from here, and on an entry
+# that has gained a spec. The list moves in both directions, and every change names
+# its reason: an entry is added when a page loses its only spec, and an entry comes
+# back when it was removed on a premise the gate does not share. On 15 Dec
+# /book/better-auth/getting-started/index/ came back for exactly that reason - a
+# closing-card-only spec claims nothing, because it cannot render the clip.
 /book/backend-first-principles/caching/invalidation-and-tradeoffs/
 /book/backend-first-principles/roadmap/index/
 /book/better-auth/getting-started/index/
