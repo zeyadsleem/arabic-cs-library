@@ -1974,22 +1974,22 @@
     },
     "/book/mooc/part-13/4-more-pygame-techniques/": {
       "label": "الفيديو الثالث عشر · تقنيات pygame إضافية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-13--4-more-pygame-techniques-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-13--4-more-pygame-techniques-v4.mp4",
       "poster": "/media/mooc/part-13--4-more-pygame-techniques-poster.jpg",
       "captions": "/media/mooc/part-13--4-more-pygame-techniques.ar.vtt",
       "duration": "2:43",
-      "bytes": 4292164,
-      "sha256": "0764252331ef22174d469e9d1dd26f56014c9e484af216e6deaf44c67f509eb1",
+      "bytes": 4408630,
+      "sha256": "d2169e5b9b20b362bfaa72b0f85fb5be0d633c2aa31ed525daa41a80332b6b32",
       "added": "2026-12-12"
     },
     "/book/mooc/part-14/1-game-project/": {
       "label": "الفيديو الرابع عشر · مشروع اللعبة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-14--1-game-project-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mooc--part-14--1-game-project-v4.mp4",
       "poster": "/media/mooc/part-14--1-game-project-poster.jpg",
       "captions": "/media/mooc/part-14--1-game-project.ar.vtt",
       "duration": "3:07",
-      "bytes": 4964875,
-      "sha256": "c1a167b8f5fd0969b9f642341c1014af0c651bd0547d3a2cc0ee99e3d087ad8c",
+      "bytes": 5027287,
+      "sha256": "9b99897b091ed741cbd63c627d5c63298140b5dfc9b5fae2ea42acde3a244b65",
       "added": "2026-12-12"
     },
     "/book/mooc/part-14/2-robot-and-boxes/": {
