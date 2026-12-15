@@ -385,6 +385,48 @@ def check_clips(spec, audio_dir):
 GATE_NAMES = ("render", "media", "audio", "cuts", "poster", "captions")
 
 
+DELIVERED_TOLERANCE = 0.5
+
+
+def declared_total(spec):
+    """The total length the spec itself asks for, in seconds.
+
+    Not the sum of the clips: those are what the narration measures, and the
+    question this answers is what the spec says the lesson should run to.
+    """
+    return round(sum(float(scene.get("duration") or 0) for scene in spec.get("scenes", [])), 3)
+
+
+def guard_delivered_duration(video_path, spec, tolerance=DELIVERED_TOLERANCE):
+    """Measure a delivered clip against its spec before anything replaces it.
+
+    A delivered file is what serves, so a stage that finds one has two honest
+    moves: proceed with it when it already runs to the spec's declared total,
+    or stop and name both numbers when it does not. What it must never do is
+    quietly cut a replacement from the spec, because the spec is the half in
+    doubt: main's mathematics specs said no closing scene while every served
+    clip carried one, and a rebuild from that spec produced a cardless clip
+    that passes every gate, a check comparing a file to its spec being blind
+    to a scene neither of them has.
+
+    Returns the measured duration when the file matches, or None when there is
+    no delivered file to compare. Raises SystemExit on a mismatch.
+    """
+    if not os.path.exists(video_path):
+        return None
+    measured = ffprobe_duration(video_path)
+    declared = declared_total(spec)
+    if abs(measured - declared) <= tolerance:
+        return measured
+    raise SystemExit(
+        f"delivered duration does not match the spec: {video_path}\n"
+        f"  delivered: {measured:.3f}s\n"
+        f"  spec declares: {declared:.3f}s\n"
+        f"  difference: {measured - declared:+.3f}s, tolerance {tolerance:.1f}s\n"
+        f"  refusing to rebuild. One of these two is wrong and the file is the one "
+        f"that serves, so settle which before either is replaced.")
+
+
 def assert_mux_outputs(video_path, poster_path):
     """A mux that produced a video without its poster did not finish.
 
@@ -569,6 +611,13 @@ def main(argv=None):
         print(note, flush=True)
     version = spec.get("version")
     video_path = os.path.join(out_dir, f"{stem}.mp4")
+    # Before any card, segment or mux is touched: a delivered clip that already
+    # runs to the spec's declared total is what serves, and one that does not is
+    # a disagreement to settle, not a rebuild to run.
+    delivered = guard_delivered_duration(video_path, spec)
+    if delivered is not None:
+        print(f"delivered: {os.path.basename(video_path)} measures {delivered:.3f}s, "
+              f"the spec declares {declared_total(spec):.3f}s", flush=True)
     poster_cfg = spec.get("poster") or {}
     poster_index = poster_cfg.get("scene", 0)
     poster_scene = built[poster_index] if poster_index < len(built) else (built[0] if built else {})
@@ -626,7 +675,8 @@ def main(argv=None):
     if os.path.exists(mux_record):
         with open(mux_record, encoding="utf-8") as fh:
             cards_before = fh.read().strip()
-    muxed = (args.resume and reused and os.path.exists(video_path)
+    muxed = (((args.resume and reused) or delivered is not None)
+             and os.path.exists(video_path)
              and os.path.getsize(video_path) > 10000 and os.path.exists(poster_path)
              and cards_before == cards_now)
     if muxed:

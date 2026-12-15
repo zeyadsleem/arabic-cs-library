@@ -140,3 +140,51 @@ class EnglishLineOnTheCard(unittest.TestCase):
         self.assertEqual(
             qc.gate_english_line(self.spec(), self.probe(right=1826, text="State  and   sessions ")),
             [])
+
+
+class DeliveredDurationAgainstItsSpec(unittest.TestCase):
+    """A delivered clip is measured before anything replaces it.
+
+    The hazard this guards: a stage that finds a delivered file and rebuilds it
+    from the spec, when the spec is the half that is wrong. On the twenty
+    mathematics rows main's spec declared no closing scene while the served clip
+    carried one, so a rebuild would have produced a cardless clip that every gate
+    passes. Half a second of tolerance: a clip and its spec agree to the frame,
+    and a re-voiced tail is allowed to move by less than that.
+    """
+
+    def setUp(self):
+        self.tmp = tempfile.mkdtemp(prefix="delivered-")
+        self.video = os.path.join(self.tmp, "lesson.mp4")
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
+                        "color=c=black:s=64x64:d=2:r=10", "-c:v", "libx264",
+                        "-pix_fmt", "yuv420p", self.video], check=True)
+
+    def tearDown(self):
+        shutil.rmtree(self.tmp, ignore_errors=True)
+
+    def spec(self, *durations):
+        return {"id": "mathematics-for-cs/x",
+                "scenes": [{"id": "p%d" % i, "duration": d} for i, d in enumerate(durations)]}
+
+    def test_a_delivered_clip_that_matches_is_returned(self):
+        measured = build.guard_delivered_duration(self.video, self.spec(1.0, 1.0))
+        self.assertIsNotNone(measured)
+        self.assertAlmostEqual(measured, 2.0, delta=0.2)
+
+    def test_half_a_second_either_way_is_still_a_match(self):
+        build.guard_delivered_duration(self.video, self.spec(1.0, 1.4))
+        build.guard_delivered_duration(self.video, self.spec(1.0, 0.6))
+
+    def test_a_mismatch_refuses_and_names_the_file_and_both_numbers(self):
+        with self.assertRaises(SystemExit) as caught:
+            build.guard_delivered_duration(self.video, self.spec(1.0, 2.0))
+        message = str(caught.exception)
+        self.assertIn(self.video, message)
+        self.assertIn("spec declares: 3.000s", message)
+        self.assertIn("delivered: 2.", message)
+        self.assertIn("refusing to rebuild", message)
+
+    def test_no_delivered_file_has_nothing_to_compare(self):
+        missing = os.path.join(self.tmp, "not-built.mp4")
+        self.assertIsNone(build.guard_delivered_duration(missing, self.spec(1.0, 1.0)))
