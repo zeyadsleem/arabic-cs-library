@@ -40,8 +40,6 @@ const MAP = 'src/lib/video-map.json';
 // stay listed and reviewed rather than inferred.
 const EXEMPT = new Map([
   ['hello-algo-algorithms-are-everywhere-v3.mp4',
-    'hand-made: drops the chapter segment (chapter_introduction) from the name'],
-  ['hello-algo-algorithms-are-everywhere-v3.mp4',
     'hand-made: drops the chapter segment (chapter_introduction) from the name; same shape as the -v2 it replaces, renamed only by version'],
   ['utl--leaf.mp4', 'hand-made shorthand for use-the-index-luke sql-anatomy-the-leaf-nodes'],
   ['utl--tree.mp4', 'hand-made shorthand for use-the-index-luke sql-anatomy-the-tree'],
