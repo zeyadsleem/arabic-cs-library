@@ -50,7 +50,8 @@
     "check:path": "node scripts/check-study-path.mjs",
     "check:specs": "python3 scripts/video/check_spec.py --no-heads --bylines video/specs/*/*.json",
     "check:library": "node scripts/audit-content.mjs && node scripts/check-anchors.mjs && node scripts/check-backend-first-principles.mjs && node scripts/check-conflict-markers.mjs && node scripts/check-glossary-slices.mjs && node scripts/check-go-production.mjs && node scripts/check-go-tasker.mjs && node scripts/check-hashes.mjs && node scripts/check-headings.mjs && node scripts/check-kinney.mjs && node scripts/check-links.mjs && node scripts/check-mooc.mjs && node scripts/check-quiz-order.mjs && node scripts/check-quiz-vocabulary.mjs && node scripts/check-quiz.mjs && node scripts/check-quizzes.mjs && node scripts/check-study-path.mjs && node scripts/check-tanstack.mjs && node scripts/check-term-variants.mjs --all && node scripts/check-video.mjs && node scripts/check-archive-objects.mjs && python3 scripts/video/check_archive_matches_map.py && python3 scripts/video/check_media_present.py && python3 scripts/video/check_rows_have_specs.py && python3 scripts/video/check_src_host.py",
-    "check:bundle": "python3 scripts/check-bundle.py"
+    "check:bundle": "python3 scripts/check-bundle.py",
+    "check:bundle:cut": "git bundle verify"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
