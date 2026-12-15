@@ -81,6 +81,18 @@ lines.forEach((line, index) => {
   else problems.push(entry);
 });
 
+// An acceptance is a claim about a row. When no row points at the name any more the
+// claim is about nothing, and a gate that keeps passing on it is telling the reader
+// there is nothing to look at. So a dead acceptance is a failure, named.
+for (const name of ACCEPTED.keys()) {
+  if (!live.has(name)) {
+    problems.push({
+      page: '(no row)', name, kind: 'acceptance', line: 0,
+      reason: 'the acceptance has outlived its reason: no row points at this name any more, so remove it',
+    });
+  }
+}
+
 if (process.argv.includes('--json')) {
   console.log(JSON.stringify({ problems, accepted }, null, 1));
 } else {

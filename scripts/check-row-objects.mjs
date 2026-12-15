@@ -87,11 +87,20 @@ for (const [page, row] of Object.entries(rows)) {
   if (!nameCarriesPage(page, name)) problems.push({ page, name });
 }
 
+// An exemption is a claim about a row: this name is wrong for its page but the row
+// needs it. When no row names it any more, the exemption is dead, and an exception
+// that outlives its reason is a lie the gate tells. Fail, naming it.
+for (const name of EXEMPT.keys()) {
+  const named = Object.values(rows).some((row) => String(row?.src ?? '').split('/').pop() === name);
+  if (!named) problems.push({ page: '(no row)', name, stale: 'no row points at this exempt name any more; remove the exemption' });
+}
+
 if (process.argv.includes('--json')) {
   console.log(JSON.stringify({ checked, exempt, problems }, null, 1));
 } else {
   console.log(`check:row-objects: ${checked} row(s) checked, ${exempt} exempt, ${problems.length} problem(s)`);
   for (const p of problems) {
+    if (p.stale) { console.log(`  STALE EXEMPTION ${p.name}`); console.log(`    ${p.stale}`); continue; }
     console.log(`  WRONG PAGE ${p.page}`);
     console.log(`    object ${p.name}`);
   }
