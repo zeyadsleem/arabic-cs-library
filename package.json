@@ -45,7 +45,8 @@
     "import:go-tasker": "node scripts/import-go-tasker.mjs",
     "check:titles": "node scripts/check-duplicate-titles.mjs",
     "check:assets": "node scripts/check-release-assets.mjs --allow-absent",
-    "check:hashes": "node scripts/check-hashes.mjs"
+    "check:hashes": "node scripts/check-hashes.mjs",
+    "check:row-objects": "node scripts/check-row-objects.mjs"
   },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
