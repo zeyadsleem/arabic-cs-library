@@ -1282,3 +1282,28 @@ licence's Section 3(b)(2) requires the adapter's licence to be stated with its o
 and these cards are Arabic translations - Adapted Material - so a re-cut for the source
 URI now would be repeated the moment the share-alike statement is decided. (main, 15
 Dec 08:20)
+
+## A PUT to archive.org can return 200 and store nothing (15 Dec)
+
+Twice tonight an upload reported success and left no object. `better-auth--getting-started--index-v6.mp4`
+did it first, and a second PUT landed. `postgres-internals-pgsql01--index-v3.mp4` did it at 08:15:45
+and again at 08:24:51 on 15 Dec: both PUTs returned http=200 from s3.us.archive.org, and the object
+was still absent minutes later - the item's own `_files.xml` listed 1804 files with no
+postgres-internals entry, and the node returned 404 for it while a known file on the same node
+returned 200.
+
+That on its own looks like item lag, which is ordinary. What ruled lag out was three 27-byte text
+probes put at 08:26:55, 08:27:46 and 08:28:58, two into `arabic-cs-library-videos-2` and one into
+`arabic-cs-library-videos`. All three returned http=200 with an ETag, and none of them was on its
+node minutes later either. For that window every PUT was accepted and dropped, on both items, for a
+27-byte file as readily as a 6 MB one. A 200 from the S3 endpoint is therefore not evidence that a
+file exists; the only check is a GET of the object itself, at the size that was delivered.
+
+The three probes may still land late. They are `probe-write-test-062655.txt`,
+`probe-write-test-1-062746.txt` and `probe-write-test-0830.txt`, and they are to be deleted from
+both items once the write path clears.
+
+Checked during the same window: all 447 rows in `src/lib/video-map.json` point at an object their
+item lists, and every row's `bytes` matches the listing (listings read at 08:26, 227 rows on
+`arabic-cs-library-videos` and 220 on `arabic-cs-library-videos-2`). The outage has not orphaned a
+row, so nothing in the library is broken for a reader today.
