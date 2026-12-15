@@ -24,7 +24,10 @@ STAGE = (1920, 1080)
 # older probe is rendered again instead of passing on a check it never ran.
 # 3: painted boxes and vertical clipping, after a card shipped with its code
 # block's background cut by the bottom edge while the probe reported nothing.
-PROBE_VERSION = 7
+# 7: the running head's fit is measured on the page (main, fbd09505).
+# 8: an isolated Latin run's nowrap is decided on the page by measured width, and
+# the decision is recorded, so a card rendered before that has to be rendered again.
+PROBE_VERSION = 8
 
 PROBE_JS = r"""
 <script>
@@ -53,6 +56,27 @@ window.addEventListener('load', async () => {
       catch (e) { return false; }
     });
   }
+  // An isolated Latin run (U+2066 ... U+2069 in a spec) is marked data-keep-whole by
+  // the card builder and told nothing more: whether it can stay on one line is a
+  // question about the font that renders it, which is why it is asked here and not
+  // in Python. Set the nowrap, read the run's own width against the content box of
+  // the block it sits in, and put it back when it does not fit. A run whose fit is
+  // unproven stays breakable, so the choice is a split or a whole run, never a clip.
+  const kept = [];
+  document.querySelectorAll('bdi[data-keep-whole]').forEach((b) => {
+    const parent = b.parentElement;
+    if (!parent) return;
+    const cs = getComputedStyle(parent);
+    const avail = parent.clientWidth
+      - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0);
+    b.style.whiteSpace = 'nowrap';
+    const w = b.getBoundingClientRect().width;
+    const fits = w <= avail + 0.5;
+    if (!fits) b.style.whiteSpace = 'normal';
+    b.setAttribute('data-kept', fits ? 'yes' : 'no');
+    kept.push({ text: (b.textContent || '').trim().slice(0, 60), w: Math.round(w),
+                avail: Math.round(avail), fits });
+  });
   const overflow = [];
   const nodes = document.querySelectorAll('h1, .eyebrow, .it .t, .naskh, pre, .head div, .stat .v, .k, .cap, .label, .cbody');
   nodes.forEach((el) => {
@@ -191,7 +215,7 @@ window.addEventListener('load', async () => {
       });
     }
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, headFit, painted, clippedY, titleEn, enLine, h1Box }));
+  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, headFit, painted, clippedY, titleEn, enLine, h1Box, kept }));
 });
 </script>
 """

@@ -29,6 +29,44 @@ def esc(text: str) -> str:
     return _html.escape(text, quote=False)
 
 
+# A pair of bidi isolate controls around a Latin run fixes its direction but says
+# nothing about where a line may break: the run can still split at a hyphen, a
+# slash or a full stop, and "Server-Timing" then renders as "Server-" on one line
+# and "Timing" on the next with the Arabic between them. Direction and token
+# integrity are separate behaviours, so the control characters are turned into a
+# bdi that carries both: dir="ltr" for the order, and a marker the page resolves to
+# white-space:nowrap only where the run actually fits its column.
+# Measured on the hono timing card, 15 Dec: with and without the isolates the frame
+# is identical (the run has no edge neutral for the isolate to reorder), and at
+# title_px 104 the run splits at its hyphen.
+ISOLATE_PAIR = re.compile("\u2066(.*?)\u2069", re.S)
+
+
+def esc_isolated(text: str) -> str:
+    """Escape card text, marking each U+2066 ... U+2069 run to be kept whole.
+
+    The text between the controls is a Latin run a spec has already isolated for
+    direction; the bdi keeps that direction, and the marker asks the page to stop
+    the line breaking inside the run.
+
+    Whether the run can be kept whole is not decided here. A width worked out in
+    Python cannot answer it: the card face is not monospaced ('i' is 0.276 em
+    against 'W' 0.949 em on IBM Plex Sans Arabic 600), and every per-class table is
+    still an estimate that is wrong exactly at the column edge, where a run judged
+    to fit overflows and is clipped instead of split. The page measures the run in
+    the font that renders it, keeps the nowrap only when it fits, and leaves an
+    unproven fit breakable.
+    """
+    text = text or ""
+    out, pos = [], 0
+    for m in ISOLATE_PAIR.finditer(text):
+        out.append(esc(text[pos:m.start()]))
+        out.append(f'<bdi dir="ltr" data-keep-whole="1">{esc(m.group(1))}</bdi>')
+        pos = m.end()
+    out.append(esc(text[pos:]))
+    return "".join(out)
+
+
 # A Latin segment is the maximal stretch between Arabic characters. Isolating
 # the whole stretch, rather than each word or each token, is what keeps a card
 # in order:
@@ -251,7 +289,7 @@ def takeaway(scene: dict) -> str:
 <div class="zone">
   <div class="eyebrow jade">{esc(eyebrow_html(scene))}</div>
   {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], scene.get("title_px", 92))}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if scene.get("title_en") and not _repeats_title(scene) else ""}
-  <h1 style="font-size:{scene.get("title_px", 92)}px;margin-top:{6 if (scene.get("title_en") and not _repeats_title(scene)) else 22}px;margin-bottom:40px">{esc(scene["title"])}</h1>
+  <h1 style="font-size:{scene.get("title_px", 92)}px;margin-top:{6 if (scene.get("title_en") and not _repeats_title(scene)) else 22}px;margin-bottom:40px">{esc_isolated(scene["title"])}</h1>
   <div class="late">
     {items_html(scene.get("items", []), scene.get("item_px", 38), scene.get("item_pad", 17))}
     {f'<div class="naskh" dir="auto" style="font-size:30px;margin-top:40px;width:1400px;color:#5f646d;text-align:right">{esc(scene["note"])}</div>' if scene.get("note") else ""}
@@ -271,7 +309,7 @@ def title(scene: dict) -> str:
 <div class="zone" style="flex-direction:row;align-items:center">
   <div style="width:1200px">
     <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
-    <h1 style="font-size:{scene.get("title_px", 118)}px;margin-top:26px;line-height:1.16">{esc(scene["title"])}</h1>
+    <h1 style="font-size:{scene.get("title_px", 118)}px;margin-top:26px;line-height:1.16">{esc_isolated(scene["title"])}</h1>
     <div style="height:1px;background:#b9a98d;margin:38px 0 22px"></div>
     {"" if _repeats_title(scene) else f'<div class="en" style="font-size:27px;text-align:right">{esc(scene.get("title_en", ""))}</div>'}
     <div style="font-size:32px;color:#4c525c;margin-top:14px;font-weight:500">{esc(scene.get("byline", ""))}</div>
@@ -318,11 +356,11 @@ def closing(scene: dict) -> str:
 <div class="zone">
   <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
   {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if (scene.get("title_en") and not scene.get("latin_title_only") and not _repeats_title(scene)) else ""}
-  <h1 dir="{title_dir}" style="{title_align}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>
+  <h1 dir="{title_dir}" style="{title_align}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc_isolated(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div style="font-size:34px;font-weight:500">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:12px;text-align:right">{esc(scene.get("url", ""))}</div>
-  <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right">{esc(scene.get("note", ""))}</div>
+  <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right">{esc_isolated(scene.get("note", ""))}</div>
 </div>"""
 
 
