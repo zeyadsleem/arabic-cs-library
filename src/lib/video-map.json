@@ -364,12 +364,12 @@
     },
     "/book/better-auth/getting-started/index/": {
       "label": "الفيديو الأول · مقدمة إلى Better Auth",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--getting-started--index-v4.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--getting-started--index-v5.mp4",
       "poster": "/media/better-auth/getting-started--index-poster.jpg",
       "captions": "/media/better-auth/getting-started--index.ar.vtt",
       "duration": "1:53",
-      "bytes": 2639422,
-      "sha256": "94017489a272b560c5bac2212ced16f04ce14271ba5530cfd4abfcbeb5342e21",
+      "bytes": 2706937,
+      "sha256": "fbf38777ef8769dbc0b0d4979f3c539233ce045c374960f0bd9049e3525f04bc",
       "added": "2026-12-12"
     },
     "/book/crafting-interpreters/scanning/index/": {
@@ -1473,12 +1473,12 @@
     },
     "/book/mathematics-for-cs/ch05-induction/index/": {
       "label": "الفصل الخامس · الجزء الأول · الاستقراء: الفكرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch05-induction--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--index-v3.mp4",
       "poster": "/media/mathematics-for-cs/ch05-induction--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch05-induction--index.ar.vtt",
       "duration": "4:04",
-      "bytes": 6491038,
-      "sha256": "cd92048a825ee130e4a076748df8617fd819ea4021683f41cb0a9a60eab3cf16",
+      "bytes": 6602939,
+      "sha256": "adbf7ec47650be56347e3175971e614b1e62bf89b6535cf44770cb6b7b676aa0",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch05-induction/sec-strong-induction/": {
@@ -2721,12 +2721,12 @@
     },
     "/book/select-star-sql/questions/index/": {
       "label": "الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--questions--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--questions--index-v3.mp4",
       "poster": "/media/select-star-sql/questions--index-poster.jpg",
       "captions": "/media/select-star-sql/questions--index.ar.vtt",
-      "duration": "3:23",
-      "bytes": 5189071,
-      "sha256": "e82fef353e85010d1d8789ca2e9480c212849234e53cb21e92e79cf05afad38f",
+      "duration": "3:24",
+      "bytes": 5242025,
+      "sha256": "860ca0d2ff9c45467bb3737de405dfdc1ccdac1194ed84cf5c6d8adb267139a3",
       "added": "2026-12-12"
     },
     "/book/sicp/c1-building-abstractions-with-procedures/index/": {
