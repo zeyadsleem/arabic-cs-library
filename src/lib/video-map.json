@@ -950,42 +950,42 @@
     },
     "/book/go-tour/basics/index/": {
       "label": "الفيديو الثاني · الحزم",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--basics--index-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--basics--index-v4.mp4",
       "poster": "/media/go-tour/basics--index-poster.jpg",
       "duration": "2:46",
-      "bytes": 4547969,
-      "sha256": "3efb2bd8c92ef33950839e8c120a5c0983bb5eca3106f383a3e57368d4f056f8",
+      "bytes": 4541618,
+      "sha256": "e4f8083d83e98965a1aa7988551b96dad1da8097ee803a2754b58254e9256789",
       "added": "2026-12-14",
       "captions": "/media/go-tour/basics--index.ar.vtt"
     },
     "/book/go-tour/flowcontrol/index/": {
       "label": "الفيديو الثالث · تعليمات التحكم في التدفق",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--flowcontrol--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--flowcontrol--index-v3.mp4",
       "poster": "/media/go-tour/flowcontrol--index-poster.jpg",
       "captions": "/media/go-tour/flowcontrol--index.ar.vtt",
       "duration": "3:08",
-      "bytes": 5186623,
-      "sha256": "6be6804f96de1fed8c8779fd781e36385d54f98f8244b917177c8c43bfc750b1",
+      "bytes": 5164576,
+      "sha256": "8abe5954f8edec2b000ae6a2e33c1c450dcc24ed489623d9838d106cec245b76",
       "added": "2026-12-12"
     },
     "/book/go-tour/methods/index/": {
       "label": "الفيديو الخامس · الطرق والواجهات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/go-tour--methods--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--methods--index-v2.mp4",
       "poster": "/media/go-tour/methods--index-poster.jpg",
       "captions": "/media/go-tour/methods--index.ar.vtt",
-      "duration": "3:07",
-      "bytes": 5294169,
-      "sha256": "fc8e4c9a14ecc59b7ecf09209731dbcb839292f31281ddef03de2580e1d40ef4",
+      "duration": "3:25",
+      "bytes": 5757383,
+      "sha256": "5566e6477ab924bd6eb74e0b9b5ce27f8192dc7f36342d7bebe97e682bd80a5c",
       "added": "2026-12-13"
     },
     "/book/go-tour/moretypes/index/": {
       "label": "الفيديو الرابع · مزيد من الأنواع",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--moretypes--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--moretypes--index-v3.mp4",
       "poster": "/media/go-tour/moretypes--index-poster.jpg",
       "captions": "/media/go-tour/moretypes--index.ar.vtt",
       "duration": "3:08",
-      "bytes": 5139296,
-      "sha256": "597dc8eabecfa3a80ddf997ff00022dae5c887e463af024f6f56cb9c8275c1ae",
+      "bytes": 5124766,
+      "sha256": "dc2288882040030b5e0102d21a63c8753a2f930c6c910374eb61f92b667922dc",
       "added": "2026-12-12"
     },
     "/book/go-tour/welcome/index/": {
@@ -4452,6 +4452,26 @@
       "duration": "0:43",
       "bytes": 1340429,
       "sha256": "6b123e19f461d764e9d0c8dabac0a271b233137a08de43c1adb8fae520cdfe9e",
+      "added": "2026-12-15"
+    },
+    "/book/go-tour/concurrency/index/": {
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--concurrency--index-v2.mp4",
+      "poster": "/media/go-tour/concurrency--index-poster.jpg",
+      "captions": "/media/go-tour/concurrency--index.ar.vtt",
+      "duration": "2:27",
+      "bytes": 3885863,
+      "sha256": "3dc9e6c5e3276ef436d2bd34bfe5d73f5a58412af0739a677cecb8bc2b78f75b",
+      "label": "الفيديو السابع · التزامن",
+      "added": "2026-12-15"
+    },
+    "/book/go-tour/generics/index/": {
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/go-tour--generics--index-v2.mp4",
+      "poster": "/media/go-tour/generics--index-poster.jpg",
+      "captions": "/media/go-tour/generics--index.ar.vtt",
+      "duration": "1:52",
+      "bytes": 2973652,
+      "sha256": "138df9debcfd0616df4c55bdaaa9d8138835a26354de12f0b0a6a8f94160e705",
+      "label": "الفيديو السادس · البرمجة العامة",
       "added": "2026-12-15"
     }
   }
