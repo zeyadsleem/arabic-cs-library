@@ -1,0 +1,9 @@
+page	byline_as_printed	url_as_printed	verdict	note
+/book/missing-semester/agentic-coding/index/	المحاضرة الثامنة · ما وراء الشيفرة	/book/missing-semester/beyond-code/index/	pass	
+/book/missing-semester/beyond-code/index/	المحاضرة التاسعة · جودة الشيفرة	/book/missing-semester/code-quality/index/	pass	
+/book/missing-semester/code-quality/index/	المحاضرة العاشرة · معالجة وصل البيانات	/book/missing-semester/data-wrangling/index/	pass	
+/book/missing-semester/command-line-environment/index/	المحاضرة الثالثة · بيئة التطوير والأدوات	/book/missing-semester/development-environment/index/	pass	
+/book/missing-semester/data-wrangling/index/	المحاضرة الحادية عشرة · خليط من المواضيع	/book/missing-semester/potpourri/index/	pass	
+/book/missing-semester/debugging-profiling/index/	المحاضرة الخامسة · التحكم في الإصدارات	/book/missing-semester/version-control/index/	pass	
+/book/missing-semester/security/index/	ثلاث عشرة محاضرة · من الصدفة إلى الأمان	/book/missing-semester/	pass	terminal card pointing at the book root, which is where a reader finishing the book should land
+/book/missing-semester/shipping-code/index/	المحاضرة السابعة · البرمجة بالوكالة	/book/missing-semester/agentic-coding/index/	pass	
