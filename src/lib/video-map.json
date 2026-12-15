@@ -364,12 +364,12 @@
     },
     "/book/better-auth/getting-started/index/": {
       "label": "الفيديو الأول · مقدمة إلى Better Auth",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--getting-started--index-v4.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--getting-started--index-v5.mp4",
       "poster": "/media/better-auth/getting-started--index-poster.jpg",
       "captions": "/media/better-auth/getting-started--index.ar.vtt",
       "duration": "1:53",
-      "bytes": 2639422,
-      "sha256": "94017489a272b560c5bac2212ced16f04ce14271ba5530cfd4abfcbeb5342e21",
+      "bytes": 2706937,
+      "sha256": "fbf38777ef8769dbc0b0d4979f3c539233ce045c374960f0bd9049e3525f04bc",
       "added": "2026-12-12"
     },
     "/book/crafting-interpreters/scanning/index/": {
@@ -1000,43 +1000,43 @@
     },
     "/book/hello-algo/chapter_computational_complexity/performance_evaluation/": {
       "label": "الفيديو الرابع · تقييم كفاءة الخوارزمية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--performance_evaluation-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hello-algo--chapter_computational_complexity--performance_evaluation-v3.mp4",
       "poster": "/media/hello-algo/chapter_computational_complexity--performance_evaluation-poster.jpg",
       "captions": "/media/hello-algo/chapter_computational_complexity--performance_evaluation.ar.vtt",
-      "duration": "3:09",
-      "bytes": 4675089,
-      "sha256": "f80542f9fad2d9b6f49b058e4b7befcc03532e6777544549e624bab55a2217f0",
+      "duration": "3:10",
+      "bytes": 4701615,
+      "sha256": "48aa8237b737f3b617d07d506292043ecc954741395a7c12e8e9a7fa15426b46",
       "added": "2026-12-12"
     },
     "/book/hello-algo/chapter_hello_algo/index/": {
       "label": "الفيديو الأول · المقدمة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/chapter_hello_algo--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/chapter_hello_algo--index-v3.mp4",
       "poster": "/media/hello-algo/chapter_hello_algo--index-poster.jpg",
       "captions": "/media/hello-algo/chapter_hello_algo--index.ar.vtt",
-      "duration": "3:06",
-      "bytes": 4933375,
-      "sha256": "27b6882e7511617c2e14b1e443398fc81b45aef1985e0f7a1b7e066d161a7fc0",
+      "duration": "3:07",
+      "bytes": 4948372,
+      "sha256": "bddb9d531501d1c249fc320cb70ed1d5851a79131664feabe6beed486cd30ad2",
       "added": "2026-12-12"
     },
     "/book/hello-algo/chapter_introduction/algorithms_are_everywhere/": {
       "label": "الفيديو الثالث · الخوارزميات في كل مكان",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo-algorithms-are-everywhere-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hello-algo-algorithms-are-everywhere-v3.mp4",
       "poster": "/media/hello-algo/chapter_introduction--algorithms_are_everywhere-poster.jpg",
       "captions": "/media/hello-algo/chapter_introduction--algorithms_are_everywhere.ar.vtt",
       "duration": "3:31",
-      "bytes": 5387027,
+      "bytes": 5417771,
       "added": "2026-12-12",
-      "sha256": "090e79845830906a4727948125906498d75cfd433fd24133e50821fe178e06a1",
+      "sha256": "273919d0fb4af5821cc5493cd550d33f21d3b39d0535d5c929151782910b6570",
       "appended": "2026-12-14"
     },
     "/book/hello-algo/chapter_preface/about_the_book/": {
       "label": "الفيديو الثاني · عن هذا الكتاب",
-      "src": "https://archive.org/download/arabic-cs-library-videos/chapter_preface--about_the_book-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/chapter_preface--about_the_book-v3.mp4",
       "poster": "/media/hello-algo/chapter_preface--about_the_book-poster.jpg",
       "captions": "/media/hello-algo/chapter_preface--about_the_book.ar.vtt",
       "duration": "3:09",
-      "bytes": 4599363,
-      "sha256": "a2f22fd5b2966aedba5b3548ca01cb16ec04ef6ff3cbd0e8887a73600fb1c70e",
+      "bytes": 4627717,
+      "sha256": "2532ce54da3419734d24c0bc5ee557744b5db6c60afcb811bc9e2631bff7caef",
       "added": "2026-12-12"
     },
     "/book/hono/agents/index/": {
@@ -1423,12 +1423,12 @@
     },
     "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/": {
       "label": "الفيديو الثاني · براهين مبدأ الترتيب الجيّد",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch02-well-ordering--sec-well-ordering-proofs.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch02-well-ordering--sec-well-ordering-proofs-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch02-well-ordering--sec-well-ordering-proofs-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch02-well-ordering--sec-well-ordering-proofs.ar.vtt",
-      "duration": "2:53",
-      "bytes": 4595473,
-      "sha256": "4e1d5397346b56ee617c2e9167d46b6780224f7034cc657aa54ca278d2f0203c",
+      "duration": "2:54",
+      "bytes": 4757166,
+      "sha256": "20d2ea4a56acdafa79632bea23c2d9cc01dc2f41014bc3afad5f8209e56b09a6",
       "added": "2026-12-13"
     },
     "/book/mathematics-for-cs/ch03-logical-formulas/index/": {
@@ -1473,12 +1473,12 @@
     },
     "/book/mathematics-for-cs/ch05-induction/index/": {
       "label": "الفصل الخامس · الجزء الأول · الاستقراء: الفكرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch05-induction--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--index-v3.mp4",
       "poster": "/media/mathematics-for-cs/ch05-induction--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch05-induction--index.ar.vtt",
       "duration": "4:04",
-      "bytes": 6491038,
-      "sha256": "cd92048a825ee130e4a076748df8617fd819ea4021683f41cb0a9a60eab3cf16",
+      "bytes": 6602939,
+      "sha256": "adbf7ec47650be56347e3175971e614b1e62bf89b6535cf44770cb6b7b676aa0",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch05-induction/sec-strong-induction/": {
@@ -2721,12 +2721,12 @@
     },
     "/book/select-star-sql/questions/index/": {
       "label": "الفصل السادس · ملاحظات ختامية وأسئلة تحدٍّ",
-      "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--questions--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--questions--index-v3.mp4",
       "poster": "/media/select-star-sql/questions--index-poster.jpg",
       "captions": "/media/select-star-sql/questions--index.ar.vtt",
-      "duration": "3:23",
-      "bytes": 5189071,
-      "sha256": "e82fef353e85010d1d8789ca2e9480c212849234e53cb21e92e79cf05afad38f",
+      "duration": "3:24",
+      "bytes": 5242025,
+      "sha256": "860ca0d2ff9c45467bb3737de405dfdc1ccdac1194ed84cf5c6d8adb267139a3",
       "added": "2026-12-12"
     },
     "/book/sicp/c1-building-abstractions-with-procedures/index/": {

@@ -1101,3 +1101,21 @@ long in another, and the destination's own spec title is a third form, النم�
 The pattern is a field-level gap rather than a card-level fault, so it is recorded here as
 mechanical-fields evidence and not put on the re-cut queue: a template that requires each field to
 be filled cannot notice two of them naming one thing differently. (main, 15 Dec 02:57)
+
+## check:video asks whether a row's object exists, never whether it belongs to that page (15 Dec)
+
+`check:video` proves that the object a row names is in its item. A row that names another page's
+object passes that check perfectly, because the object exists and it is in the right item. Nothing
+in the gate compares the row's page against the object it points at, and a sha cannot do it - a sha
+carries bytes, not a page.
+
+The near miss: the captain's verification of the six database-foundations re-cuts came back with
+correct byte counts and shas paired against the wrong pages. Its script took the label from the
+second-to-last path segment, which is the literal word `index` for every page in that book, so it
+printed six true numbers with no page names attached and the names were typed in afterwards from
+another order. The rows were right throughout; the pairing was invented in a message.
+
+The check that would have caught it is one line, because a row's object name carries its page:
+for `/book/<book>/<chapter>/<slug>/` the object's filename must contain `<chapter>--<slug>`. Worth
+adding to the gate as a name check, since the existing one cannot see this class at all. (main,
+15 Dec 03:10)

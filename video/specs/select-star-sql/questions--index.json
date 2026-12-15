@@ -20,7 +20,7 @@
   "provenance": {
     "page": "content/select-star-sql/questions--index.md",
     "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
-    "closing_byline": "The closing card leaves this book for pgexercises' first chapter, so its byline carries that page's own video label word for word, الفيديو الأول · استعلامات SQL بسيطة, and no ordinal from this book: an ordinal here would be read as the destination book's chapter. The headline stays استعلامات SQL بسيطة / Simple SQL Queries, which is that page's own title pair, so the card names the specific thing and the byline names the page it lives on - the shape the go-style closing card uses. The repeated name is deliberate: the byline is the destination identifying itself, not a caption for the headline. Set 2026-12-14 on main's ruling. The card previously read byline 'pgexercises' (the URL slug, not a name) with url /book/pgexercises/basic/index/."
+    "closing_byline": "This card ends the book, so it lands on the book's own root /book/select-star-sql/ rather than on another book's first page. The byline carries a return phrase and the book's own Arabic name, with no unit number because the book is one unit; the headline is Arabic-led so it sits on the same right edge as the byline and the url. Changed 2026-12-15: the card previously pointed at /book/pgexercises/basic/index with the byline الفيديو الأول · استعلامات SQL بسيطة (set 2026-12-14), which counted another book's chapters and sent a reader out of this one at the end of it."
   },
   "version": 1,
   "scenes": [
@@ -213,12 +213,12 @@
       "id": "sss-q-p10",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title_en": "Simple SQL Queries",
-      "title": "استعلامات SQL بسيطة",
-      "title_px": 72,
-      "byline": "الفيديو الأول · استعلامات SQL بسيطة",
-      "url": "/book/pgexercises/basic/index",
-      "note": "SELECT النجمة: تعلّم SQL بالقراءة والتمرين — Zi Chong Kao (CC BY-SA 4.0) · الترجمة العربية",
+      "title_en": "Select Star SQL",
+      "title": "فهرس SELECT النجمة",
+      "title_px": 84,
+      "byline": "عد إلى فهرس SELECT النجمة",
+      "url": "/book/select-star-sql/",
+      "note": "SELECT النجمة: تعلّم SQL بالقراءة والتمرين — Zi Chong Kao (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "reveal_at": "auto",
       "duration": 19,
       "narration": "بهذا ينتهي كتاب SELECT النجمة. إن أردت أن تصبح فعّالًا في مشكلات العالم الحقيقي فما زلت تحتاج كثيرًا من التدريب. كتاب تمارين PostgreSQL هو وجهتك التالية."
