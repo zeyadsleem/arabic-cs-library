@@ -35,6 +35,25 @@ pgexercises pair from 2de49e9e1d4^, the deed URI by stripping it from basic's
 current note) against the films the rows serve today, so the numbers are
 measured here and not carried over from a note.
 
+What the four pixels are, measured rather than guessed. The eyebrow band starts on
+the same row in the film and in the re-render - 97/97 on kinney, 95/95 on the mcs
+card, 98/98 and 95/95 on two cards that agree - so it is not an offset. The four
+pixels are one vertical column, one pixel wide and four rows tall (rows 120-123 at
+x=404 on kinney, x=340 on the mcs card): a single stroke edge of a single glyph in
+the eyebrow, whose sub-pixel position falls the other way in today's render than it
+did in the film's. The band's mean difference is the same on cards that pass
+(pgexercises/basic measures 0.88 there with a worst of 2); only the peak separates
+them. That is a toolchain fact rather than a card fact, and it will land on a
+different card the next time the eyebrow's text changes.
+
+The cost of the area condition, stated because it is real and accepted (main, 15
+Dec 08:56): a difference confined to one small mark - a comma, a hamza, a diacritic
+- is now four or five pixels, the same measurement as a straddled edge, and it can
+pass. A changed word or a changed letter still fails loudly (worst 75 to 250 on
+hundreds or thousands of pixels), and the text-level gates compare the words against
+the destination page, so the gap is narrow. It is not zero: this rule cannot see a
+single small mark change, and the next person reading a green result should know it.
+
 The mean rule is unchanged and is the one that caught the missing deed URI at
 1.03: a lost word moves the whole frame a little, and a moved edge moves four
 pixels a lot.
