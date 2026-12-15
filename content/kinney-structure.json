@@ -3174,7 +3174,7 @@
         },
         {
           "slug": "typeset",
-          "title": "Type Set (Type Set)",
+          "title": "Type Set (عرض الخطوط باستخدام Typeset)",
           "order": 15
         },
         {
@@ -3306,7 +3306,7 @@
       "sections": [
         {
           "slug": "index",
-          "title": "Tailwind (Tailwind)",
+          "title": "Tailwind (Tailwind CSS: التنسيق بأدوات مساعدة)",
           "order": 0
         },
         {
