@@ -31,7 +31,6 @@ video/specs/backend-first-principles/security.json	backend-first-principles-secu
 video/specs/backend-first-principles/serialization.json	backend-first-principles-serialization-p09	accept	the card names the same page in fewer or different words; the page prints: الصيغ النصية والثنائية، وقواعد JSON
 video/specs/backend-first-principles/testing.json	backend-first-principles-testing-p09	accept	the card names the same page in fewer or different words; the page prints: الوحدة والتكامل والطرفان
 video/specs/backend-first-principles/twelve-factor.json	backend-first-principles-twelve-factor-p10	accept	the card names the same page in fewer or different words; the page prints: واحدة، وdependencies مُعلنة ومعزولة
-video/specs/backend-first-principles/validation.json	backend-first-principles-validation-p09	accept	the card names the same page in fewer or different words; the page prints: تحقق الواجهة لطيف، وتحقق الخادم أمان
 video/specs/backend-first-principles/webhooks.json	backend-first-principles-webhooks-p10	accept	the card names the same page in fewer or different words; the page prints: التسليم والرؤوس والتوقيع
 video/specs/backend-first-principles/what-is-backend.json	backend-first-principles-what-is-backend-p10	accept	the card names the same page in fewer or different words; the page prints: ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى
 video/specs/crafting-interpreters/the-lox-language.json	crafting-interpreters-the-lox-language-p11	accept	the card names the same page in fewer or different words; the page prints: التحليل المعجمي
