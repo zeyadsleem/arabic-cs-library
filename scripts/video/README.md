@@ -331,7 +331,7 @@ measures each line on its own and the gate quotes the one that does not fit.
 A poster must match the revealed state of its first card. Ten shipped posters
 did not: the reveal is decided by the audio, so a reasonable-looking `poster.at`
 still landed before it, and the thumbnails showed cards with their stats column
-or item list missing. `python3 scripts/video/check_posters.py` compares every
+or item list missing. `python3 -m scripts.video.check_posters` compares every
 wired poster with both rendered states of its poster scene and counts differing
 pixels; a post-reveal poster lands 8 to 20 pixels from the revealed card and 150
 to 800 from the pre-reveal one, and `--retake` fixes the ones that fail by
@@ -346,7 +346,7 @@ poster instant is named anywhere. The instant is not guessed once and remembered
 it is taken and then checked, and the check names the truth.
 
 Start at 3.0 s with `scripts/video/poster_for_specless.py`, then run
-`python3 scripts/video/check_posters.py --only <page>`. That gate prints the
+`python3 -m scripts.video.check_posters --only <page>`. That gate prints the
 poster scene's own reveal, and a frame taken before reveal + 0.6 s is re-taken
 past it. Three mathematics chapter overviews on 14 Dec 2026 show both halves of
 the rule: chapter 3 (reveal 2.496) and chapter 4 (reveal 2.471) passed at 3.0 s,
