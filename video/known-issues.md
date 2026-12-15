@@ -1320,3 +1320,21 @@ Checked during the same window: all 447 rows in `src/lib/video-map.json` point a
 item lists, and every row's `bytes` matches the listing (listings read at 08:26, 227 rows on
 `arabic-cs-library-videos` and 220 on `arabic-cs-library-videos-2`). The outage has not orphaned a
 row, so nothing in the library is broken for a reader today.
+
+## A scan scoped by the anomaly cannot see the uniform case (15 Dec)
+
+The deed-URI count moved from 92 to 134 because of the shape of the scan, not because the
+library changed. The first pass took the books whose cards disagree with each other -
+which is the right way to find a card-level inconsistency and the wrong way to find a gap
+that every card in a book shares. devops-roadmap's 28, missing-semester's 12 and
+go-faq's 1 are uniform, so no card disagreed with any other and none of the three ever
+appeared in the result.
+
+The same pass also counted mooc's cards by walking its directory, and mooc keeps one spec
+in a subdirectory, video/specs/mooc/part-4/1-vscode.json, so its card total was short by
+one.
+
+Both mistakes have the same cure: enumerate the whole population first - every closing
+card in every spec, recursively - and apply the test to all of it, rather than starting
+from the cases that already look wrong. video/cc-deed-uri-gap.tsv is the enumeration that
+was missing, and scripts/check-licence-cards.py now walks the whole tree the same way.
