@@ -4118,12 +4118,12 @@
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-search-trees/": {
       "label": "الفصل السابع · الجزء الثالث · أشجار البحث",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-search-trees.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-search-trees-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-search-trees-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-search-trees.ar.vtt",
       "duration": "1:28",
-      "bytes": 2175117,
-      "sha256": "fdfec48eaaa9080c9838c65179cfe893349c70779b7ef1ad6aab0b1b706e1510",
+      "bytes": 2258874,
+      "sha256": "cdb4a04ac1c6fb822e959bd2eb751489e5ccace7c6fc1fb5b3bc92fbae67d517",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch12-simple-graphs/index/": {
@@ -4208,22 +4208,22 @@
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-number-labels/": {
       "label": "الفصل السابع · الجزء الرابع · العلامات العددية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-number-labels.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-number-labels-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels.ar.vtt",
-      "duration": "1:23",
-      "bytes": 2114347,
-      "sha256": "05dde811b2bf28419de9e141c8705ae129d14a9ae7dc9b3de6e0ce4e6fa86593",
+      "duration": "1:24",
+      "bytes": 2198680,
+      "sha256": "e28d7a469af6031e93cf4190e230ec66c8b4566ed4d3dc7529d0ef37131a5f9c",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-insertions-into-avl-trees/": {
       "label": "الفصل السابع · الجزء الرابع · الإدراج في أشجار AVL",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-insertions-into-avl-trees.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-insertions-into-avl-trees-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-insertions-into-avl-trees-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-insertions-into-avl-trees.ar.vtt",
       "duration": "1:33",
-      "bytes": 2233174,
-      "sha256": "1e9090307faed17b028be27d173361741a66ed7e4b8a2ae6eaa18022f70dca6b",
+      "bytes": 2308353,
+      "sha256": "4385a88da13ad96333f535c6d49b80bd68d1b6fb5a379ac3c1779df68259a846",
       "added": "2026-12-14"
     },
     "/book/mathematics-for-cs/ch02-well-ordering/sec-template-for-wop-proofs/": {
