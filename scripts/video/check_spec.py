@@ -347,6 +347,23 @@ def reviewed_labels():
 _REVIEWED_TITLES = None
 
 
+def _byline_of(spec):
+    """The closing scene's byline in a parsed spec, or None."""
+    for scene in (spec.get("scenes") or []):
+        if scene.get("template") == "closing":
+            return scene.get("byline")
+    return None
+
+
+def closing_byline(spec_path):
+    """The closing scene's byline in a spec file on disk, or None."""
+    try:
+        with open(spec_path, encoding="utf-8") as f:
+            return _byline_of(json.load(f))
+    except (OSError, ValueError):
+        return None
+
+
 def strict_bylines(base=None):
     """Spec paths whose byline finding is a failure rather than a lead.
 
@@ -375,10 +392,29 @@ def strict_bylines(base=None):
                              capture_output=True, text=True, check=True).stdout
     except (OSError, subprocess.CalledProcessError):
         return set()
-    paths = {repo_path(x.strip()) for x in out.splitlines() if x.strip().endswith(".json")}
+    changed = [repo_path(x.strip()) for x in out.splitlines() if x.strip().endswith(".json")]
+    # Field-scoped, not file-scoped (main, 15 Dec 08:09): a byline finding is fatal
+    # only when the byline itself moved. Touching a spec's note must not make its
+    # pre-existing byline debt fatal, or every attribution fix would carry a re-cut
+    # with it and the cheapest answer to a red chain would be to stop fixing
+    # attribution. The comparison is by value, not by line: a spec rewritten with a
+    # different indent changes every line and moves no byline.
+    paths = set()
+    for path in changed:
+        head_byline = closing_byline(os.path.join(repo_root(), path))
+        try:
+            blob = subprocess.run(["git", "show", f"{base}:{path}"], capture_output=True,
+                                  text=True, check=True).stdout
+            base_byline = _byline_of(json.loads(blob))
+        except (OSError, subprocess.CalledProcessError, ValueError):
+            paths.add(path)          # new in the diff, or unreadable at the base
+            continue
+        if head_byline != base_byline:
+            paths.add(path)
     # Loud on purpose: a base that quietly resolves to nothing makes a clean tree
     # and a stale ref look identical.
-    print(f"strict-bylines: base {base} ({why}); {len(paths)} spec(s) in the diff", file=sys.stderr)
+    print(f"strict-bylines: base {base} ({why}); {len(changed)} spec(s) in the diff, "
+          f"{len(paths)} with the byline itself moved", file=sys.stderr)
     return paths
 
 
