@@ -25,13 +25,29 @@
 
 set -euo pipefail
 
-cd "$(dirname "$0")/.."
+# Run from the repository root, wherever this file was invoked from. As a git hook
+# it lives in .git/hooks, so `cd "$(dirname "$0")/.."` landed in .git and the script
+# died at its own staging step - after printing two successful steps, which reads as
+# a hook that ran. Ask git for the top of the work tree instead, and refuse loudly
+# when there is not one: a hook that cannot find the repository must not look like a
+# hook that passed.
+if ! root="$(git rev-parse --show-toplevel 2>/dev/null)" || [ -z "$root" ]; then
+  echo "prepush: not inside a git work tree (git rev-parse --show-toplevel failed); refusing to run" >&2
+  exit 1
+fi
+cd "$root"
 
 echo "==> pnpm install --frozen-lockfile"
 pnpm install --frozen-lockfile
 
 echo "==> npm run content (the full content build)"
 npm run content
+
+echo "==> npm run check:heavy (the slow and networked gates)"
+# The content chain carries the fast offline gates so that a dev start stays quick.
+# These are the ones that are slow or ask archive.org what it holds, and they belong
+# here and at deploy rather than in front of every dev server.
+npm run check:heavy
 
 echo "==> staging src/lib/generated, content and content-src"
 # content-src holds the authored side of every generated course. Staging only
