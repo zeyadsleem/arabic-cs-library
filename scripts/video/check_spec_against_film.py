@@ -78,10 +78,13 @@ def page_key(spec_path):
     spec = json.load(open(spec_path, encoding="utf-8"))
     page = (spec.get("provenance") or {}).get("page") or ""
     parts = page.split("/")
-    if len(parts) == 3 and parts[0] == "content":
+    if len(parts) == 3 and parts[0] in ("content", "content-src"):
         book, leaf = parts[1], parts[2]
-        chapter, slug = leaf.split("--", 1) if "--" in leaf else ("index", leaf)
-    elif len(parts) == 4 and parts[0] == "content":
+        leaf = leaf[:-3] if leaf.endswith(".md") else leaf
+        # content/<book>/<chapter>--<slug>.md, or content-src/<book>/<chapter>.md
+        # whose page is that chapter's index.
+        chapter, slug = leaf.split("--", 1) if "--" in leaf else (leaf, "index")
+    elif len(parts) == 4 and parts[0] in ("content", "content-src"):
         book, chapter, leaf = parts[1], parts[2], parts[3]
         slug = leaf
         if "--" in slug:
