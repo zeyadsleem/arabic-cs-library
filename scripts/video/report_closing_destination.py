@@ -45,21 +45,32 @@ def page_route(parts):
     return "/book/%s/%s/%s/" % parts
 
 
+ORDER_DISAGREEMENTS = []
+
+
 def order_for(parts, cache):
-    """(list of routes in reading order, index of this page in it, next route)."""
+    """(list of routes in reading order, index of this page in it, next route).
+
+    The site's own order is the manifest's: getPrevNext in src/lib/content.js walks
+    manifest.sections and takes the neighbour. So that is the order a card has to
+    match, and the markdown chapter index is only a second opinion. Where the two
+    disagree the disagreement is recorded and the manifest wins, because a card
+    that matches the manifest matches what a reader's next control does.
+    """
     book, chapter, slug = parts
     if book not in cache:
         keys, sections = forward.chapter_orders(book)
         order = []
         for key in keys:
-            slugs = forward.chapter_order_from_index(book, key) or sections.get(key) or []
-            # The chapter's own index page comes before its first section, and it
-            # is a page a reader lands on, so a card on it has a next page too.
+            slugs = sections.get(key) or []
             index_route = "/book/%s/%s/index/" % (book, key)
             if "index" not in slugs:
                 order.append(index_route)
             for s in slugs:
                 order.append("/book/%s/%s/%s/" % (book, key, s))
+            listed = forward.chapter_order_from_index(book, key)
+            if listed and listed != slugs:
+                ORDER_DISAGREEMENTS.append((book, key, listed, slugs))
         cache[book] = order
     order = cache[book]
     route = page_route(parts)
@@ -148,6 +159,13 @@ def main(argv=None):
         print("\nordinal bylines:")
         for r in ordinals:
             print("  %s\n      %s" % (r["page"], r["byline"]))
+    if ORDER_DISAGREEMENTS:
+        print("\nchapters where the markdown contents list and the manifest disagree "
+              "(the manifest is what the site's next control walks):")
+        for book, chapter, listed, manifest in ORDER_DISAGREEMENTS:
+            print("  %s/%s" % (book, chapter))
+            print("    markdown: %s" % ", ".join(listed))
+            print("    manifest: %s" % ", ".join(manifest))
     if args.strict and (counts.get("skips") or counts.get("backward") or counts.get("self")
                         or counts.get("no-destination")):
         return 1
