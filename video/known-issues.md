@@ -1223,3 +1223,32 @@ shipped is in history forever. It lags one deploy behind by construction.
 `origin/main` stays as the fallback when the file is absent, and the fallback is loud:
 the run prints the base it used and how many specs the diff held, so a silent empty
 diff never reads as a clean tree. (main, 15 Dec 07:27)
+
+## A row can contradict its own columns, and nothing reads both (15 Dec)
+
+While rewriting the six rows whose note read "the source states no licence, so no
+marker is due", one sentence was applied to all six. Three of the six are reserved
+books - mckinsey-ar, postgres-internals, use-the-index-luke - and the sentence said
+the no-licence statement is the required credit and every closing card must print it,
+which is false for a reserved book. A false statement about rights went into the
+table and sat there until someone went looking at the column for another reason.
+
+Nothing checks a row's prose against its own columns. The same shape was already in
+the table before that: all five reserved books carry
+`required_credit = المصدر لا يذكر ترخيصًا`, which is the statement their own notes say
+must never be printed on them. `check-licences-table` compares counts, not meanings,
+so both survived.
+
+What the column should mean, and does not yet (main, 15 Dec 08:13): `required_credit`
+is the exact string the closing card prints, one per book - the credit with its
+licence and deed URI for a named licence, the credit plus المصدر لا يذكر ترخيصًا for a
+silent source, the bare credit for a reserved one. Today it means "the statement about
+rights", which is why check_licence_per_video demands a statement on the five books
+that must not print one, and why its 323 was never a real number.
+
+Measured before changing anything: 45 of 52 books print one string across all their
+cards. Seven do not, and they split in two. kinney's thirteen variants are legitimate -
+each card names its own course - while hono (25 and 17), mooc (17 and 2),
+mathematics-for-cs (46, 36 and 1), select-star-sql (4, 1 and 1), ostep (57 and 1) and
+mit-6100l (23 and 1) print the same credit in two or three forms, which is a card-level
+inconsistency and a re-cut list rather than a data edit. (15 Dec)

@@ -44,6 +44,7 @@ import urllib.request
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 
 from scripts.video import card_match as cm             # noqa: E402
+from scripts.video import qc                            # noqa: E402
 from scripts.video.check_spec import strict_base        # noqa: E402
 from scripts.video import headline_band as hb          # noqa: E402
 from scripts.video import render, scenes as scene_lib, theme  # noqa: E402
@@ -136,6 +137,11 @@ def render_closing(spec_path, workdir):
     scene = copy.deepcopy(next((s for s in spec["scenes"] if s.get("template") == "closing"), None) or {})
     if not scene:
         return None
+    # The pipeline does not print the spec's note verbatim: qc.card_note adds the
+    # licence marker, or strips one that the row does not grant. A gate that rendered
+    # the raw note would report a difference on every card whose credit the pipeline
+    # completes, and call a correct card wrong.
+    scene["note"] = qc.card_note(spec.get("book"), scene.get("note"), qc.load_licences())
     body = scene_lib.build(scene)
     pngs = []
     for state in ("A", "B"):
