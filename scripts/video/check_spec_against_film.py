@@ -12,9 +12,17 @@ closing card's headline. It renders the closing card from the spec, measures the
 band, and measures the same band on the closing frame of the film the map row
 currently serves. More than TOLERANCE apart fails.
 
-The film is right and the spec is wrong. A re-cut starts by correcting the spec to
-what the film says, never the other way round; that order is how date produced a
-card smaller than the one it replaced.
+The spec and the film disagree; establish which is right. For size, position and
+layout the film is the record of what a reader saw, so the spec is corrected to it -
+that order is how date produced a card smaller than the one it replaced. For the
+words on the card the destination page's own heading is the authority, so whichever
+of the two disagrees with the page is the one that gets fixed, and if that is the
+film it is a re-cut and not a spec edit.
+
+Why the rule has two halves and not one: a missing deed URI moves the mean absolute
+difference by about a hundredth - measured at 1.03 with a worst pixel of 74 - and a
+single capital letter moves it to 0.12 with a worst pixel of 124. Both were found on
+15 Dec, one by the pass and one here, and a mean-only threshold passes both.
 
 Only the specs the diff touches are checked - 447 re-renders is not a build step.
 
@@ -201,9 +209,11 @@ def main(argv=None):
                 problems.append(
                     f"{key}: the card the spec renders is not the card the film serves - mean absolute "
                     f"difference {mad:.2f} and worst pixel {worst}, against a match at {cm.MAD_MATCH} or "
-                    f"below with no pixel over {cm.PIXEL_MATCH}. title_px is {spec_px}. The film is right "
-                    f"and the spec is wrong: correct the spec to what the film says before any re-cut, and "
-                    f"never the other way round.")
+                    f"below with no pixel over {cm.PIXEL_MATCH}. title_px is {spec_px}. The spec and the "
+                    f"film disagree; establish which is right. Size, position and layout: the film is what "
+                    f"a reader saw, so correct the spec to it. The words on the card: the destination page's "
+                    f"own heading is the authority, and if the film disagrees with the page it is a re-cut, "
+                    f"not a spec edit.")
                 continue
             band = hb.headline_band(hb.frame_gray(png))
             measured_film = band[2] if band else None
