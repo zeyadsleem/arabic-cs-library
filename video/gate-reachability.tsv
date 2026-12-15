@@ -1,0 +1,58 @@
+# Every script under scripts/ whose name or docstring presents it as a check, a gate or a build failure.
+# Read at 78afce46. Reachability follows npm script bodies and the import graph between scripts,
+# so a script reached only by an import counts as reached. A dash under npm_script means nothing
+# runs it: no chain, no script, no import.
+script	in_content	in_build	in_deploy	npm_script	claims
+scripts/audit-content.mjs	no	no	no	audit:content	import fs from 'node:fs';
+scripts/check-anchors.mjs	no	no	no	check:anchors	/
+scripts/check-archive-objects.mjs	no	no	no	check:video	!/usr/bin/env node
+scripts/check-backend-first-principles.mjs	no	no	no	check:backend-fp	rules it broke. Exits non-zero only when a lesson file exists and is invalid,
+scripts/check-bundle.py	no	no	no	-	Refuse a bundle that was cut against a tree this repository does not have.
+scripts/check-conflict-markers.mjs	no	no	no	check:markers,test:content	//   opener  a line starting with seven < and a space, outside a fenced code block.
+scripts/check-deploy-size.mjs	no	no	yes	deploy	import { lstatSync, readdirSync } from 'node:fs';
+scripts/check-duplicate-titles.mjs	yes	yes	no	build,check:titles,content	// Fails when a page's first block is a heading that repeats its front-matter
+scripts/check-foreign-tokens.mjs	no	no	no	-	!/usr/bin/env node
+scripts/check-glossary-pointers.mjs	no	no	no	-	!/usr/bin/env node
+scripts/check-glossary-slices.mjs	no	no	no	check:glossary-slices	!/usr/bin/env node
+scripts/check-glosses.mjs	no	no	no	check:glosses	!/usr/bin/env node
+scripts/check-go-production.mjs	no	no	no	check:go-production	Prints one line per lesson: ready, missing, or the problems that block it.
+scripts/check-go-tasker.mjs	no	no	no	check:go-tasker	Exits non-zero when anything is invalid, and when anything is pending unless
+scripts/check-hashes.mjs	no	no	no	check:hashes,check:video	!/usr/bin/env node
+scripts/check-headings.mjs	no	no	no	check:headings	!/usr/bin/env node
+scripts/check-joins.mjs	no	no	no	-	!/usr/bin/env node
+scripts/check-kinney.mjs	no	no	no	check:kinney	/** Verify Kinney translations without publishing them.
+scripts/check-labels.mjs	no	no	no	check:labels	!/usr/bin/env node
+scripts/check-licence-cards.py	no	no	no	-	Do the closing cards carry the attribution their source requires?
+scripts/check-licences-table.py	no	no	no	-	Gate over video/licences.tsv: the table against the tree it describes.
+scripts/check-links.mjs	no	no	no	check:links	!/usr/bin/env node
+scripts/check-mcs.mjs	no	no	no	-	!/usr/bin/env node
+scripts/check-mooc.mjs	no	no	no	check:mooc	/** Verify MOOC translations without publishing them.
+scripts/check-quiz-order.mjs	no	no	no	check:quiz-order	!/usr/bin/env node
+scripts/check-quiz-vocabulary.mjs	no	no	no	-	!/usr/bin/env node
+scripts/check-quiz.mjs	no	no	no	check:quiz	!/usr/bin/env node
+scripts/check-quizzes.mjs	no	no	no	check:quizzes,test:content	!/usr/bin/env node
+scripts/check-release-assets.mjs	no	no	no	check:assets	!/usr/bin/env node
+scripts/check-row-objects.mjs	yes	no	no	check:row-objects,content	!/usr/bin/env node
+scripts/check-spans.mjs	no	no	no	-	!/usr/bin/env node
+scripts/check-spent-names.mjs	yes	no	no	content	!/usr/bin/env node
+scripts/check-study-path.mjs	no	no	no	check:path	/
+scripts/check-tanstack.mjs	no	no	no	check:tanstack	Exits non-zero when anything is pending or invalid, so the same command is the
+scripts/check-term-collisions.mjs	no	no	no	-	!/usr/bin/env node
+scripts/check-term-coverage.mjs	no	no	no	-	// Report-only. It never edits, never fails the build, and exits 0 unless the
+scripts/check-term-variants.mjs	no	no	no	-	!/usr/bin/env node
+scripts/check-token-damage.mjs	no	no	no	-	!/usr/bin/env node
+scripts/check-video.mjs	no	no	no	check:video	!/usr/bin/env node
+scripts/premerge-check.sh	no	no	no	-	!/usr/bin/env bash
+scripts/prepush.sh	no	no	no	-	produce is a red build, and a red build on main blocks every course's deploy.
+scripts/video/check_archive_matches_map.py	no	no	no	-	Compare what the archive serves for every row against what the map records.
+scripts/video/check_card_titles.py	no	no	no	-	Report whether each closing card's headline is the destination page's own name.
+scripts/video/check_closing_forward.py	no	no	no	-	Report any closing card that points backward through its own book.
+scripts/video/check_labels.py	no	no	no	-	block straight out of video-map.json. So a row's label is true when the page
+scripts/video/check_licence_per_video.py	no	no	no	-	Fail on the video, not on the total: every served video's own closing card.
+scripts/video/check_media_present.py	no	no	no	-	Every static path the video map names must be a file this repo ships.
+scripts/video/check_posters.py	no	no	no	-	Check that every wired poster shows the revealed state of its first card.
+scripts/video/check_rows_have_specs.py	no	no	no	-	A row in src/lib/video-map.json is a video block on a page. If no spec claims
+scripts/video/check_spec.py	yes	no	no	check:specs,content	Check a spec's text before you render or mux anything.
+scripts/video/check_spec_against_film.py	no	no	no	-	Fail when a spec that changed cannot rebuild the film its row serves.
+scripts/video/check_spec_pages.py	no	no	no	-	Report any page that more than one spec claims.
+scripts/video/check_src_host.py	no	no	no	-	reason, and the gate fails only on a row that is not on that list. The list can

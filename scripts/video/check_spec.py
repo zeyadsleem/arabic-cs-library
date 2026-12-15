@@ -360,6 +360,14 @@ def strict_bylines(base=None):
     git cannot answer - a spec checked outside a clone - the set is empty and every
     finding stays a lead, which is the safe direction: no build fails because the
     diff was unreadable.
+
+    What this protects, said plainly: the bundle path, which is where specs are
+    made. A spec committed on a branch and checked there is in the diff and is
+    judged strictly; a build of main after the merge sees an empty diff and judges
+    nothing. The backstop for a spec merged without a chain run is the captain
+    running the full chain on the merge tip before pushing (main, 15 Dec), not this
+    function. If that rule turns out to be forgotten, the fix is a deployed-sha file
+    to diff against; it is deliberately not built yet.
     """
     base = base or os.environ.get("SPEC_STRICT_BASE") or "origin/main"
     try:
