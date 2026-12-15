@@ -949,6 +949,13 @@ def gate_closing_byline(spec, page_titles):
     widened gate reports 42 bylines that do not name the page they hand forward to,
     and a dozen of those never name its subject at all. A byline with no middle dot
     is still left alone, because it is not presenting a name.
+
+    A card that leaves its book prints كتاب آخر · <the destination page's own
+    heading>, never الكتاب التالي: the eyebrow already says التالي, and a byline
+    claiming a position in a series is the same claim an ordinal makes. The name
+    after the dot is judged here like any other, so the form is checked and not
+    merely allowed. main ruled it on 15 Dec on pgexercises' timestamps card, the
+    first card in the tree whose destination is in another book.
     """
     problems = []
     for scene in spec.get("scenes") or []:

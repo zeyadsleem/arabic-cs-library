@@ -232,6 +232,17 @@ destination and prints the ones that do not resolve, as a list and never as a
 failure: 399 destinations carry an on-site url at this tip and none of them fails
 to resolve.
 
+A closing card that leaves its book prints `كتاب آخر · <the destination page's own
+heading>`, and never `الكتاب التالي`. The eyebrow above the title already reads
+التالي in both languages, so a byline repeating it says nothing, and a byline
+claiming a position in a series is the same claim the ordinals made: a page is not
+"the next book" to a viewer who reached it from somewhere else. The name after the
+dot is still the destination page's own heading, so the byline gate reads this form
+exactly as it reads every other byline. pgexercises' timestamps card is the first
+card in the tree to leave its book - it hands forward to sql-mystery - and main
+ruled the form on 15 Dec. Copy this card's byline for the next one; do not invent a
+second way of saying it.
+
 The render gate also reads the spec's own text, before any pixels, because three
 shapes got past every visual check and were caught by eye on real specs: a tree
 diagram drawn with box-drawing characters (IBM Plex Mono has no glyph for them,

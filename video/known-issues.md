@@ -1119,3 +1119,29 @@ The check that would have caught it is one line, because a row's object name car
 for `/book/<book>/<chapter>/<slug>/` the object's filename must contain `<chapter>--<slug>`. Worth
 adding to the gate as a name check, since the existing one cannot see this class at all. (main,
 15 Dec 03:10)
+
+## The licence gate reads the film, not the spec (15 Dec)
+
+`check-licences-table` compares the served card's closing line against the tree, and a
+spec's `note` is not what it reads. So aggregates, joins and updates are green with the
+CC BY-SA deed URI printed on the film and missing from the spec: any re-cut of those
+three rebuilds the card from a spec that has no URI and drops the URI off a CC BY-SA
+card while the gate stays green. A pass is patching those three specs, spec only, no
+re-cut and no upload. The gap is worth knowing when the next licence cut is ordered:
+green on this gate is a claim about the bytes that serve, not about the source that
+would replace them. (main, 15 Dec 06:54)
+
+## A record that describes the artefact while its source has drifted (15 Dec)
+
+The class that pgexercises' timestamps card exposed twice tonight: the spec is the
+source, and a spec that cannot rebuild the film it belongs to makes the film the only
+copy of the truth. The served card's headline measures 94 px of glyph height and the
+spec said `title_px` 88, so the spec could never have produced the film that serves,
+and the first re-cut built at 88 came out visibly smaller than the card it replaces.
+The same shape as the byline: the card printed a line the spec did not carry.
+
+Watch this class in the duplicate and row-object checks. Those checks ask whether a
+record describes the artefact, and a record can describe it perfectly while the source
+that generates it has drifted, so the next re-cut quietly loses a field. A spec that
+agrees with its delivered frame is the only version of the spec that is safe to
+rebuild from, and the delivered frame is what says so. (main, 15 Dec 06:54)
