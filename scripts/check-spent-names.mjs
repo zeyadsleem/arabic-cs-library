@@ -39,9 +39,8 @@ const RECORDS = 'video/unused-deliveries.tsv';
 // adding one is a deliberate act, and a reason that does not name the clearing
 // condition is not a reason.
 const ACCEPTED = new Map([
-  ['pgexercises--basic--index.mp4',
-    'the only object for that page, and it ends on a content card with no credit line; ' +
-    'the page is on the queue as a licence cut. Cleared when the credited re-cut is rowed.'],
+  // empty: the pgexercises basic acceptance cleared when its credited re-cut was rowed
+  // on 15 Dec, which is the condition the entry named.
 ]);
 
 const NAME_CLAIM_KINDS = new Set(['superseded', 'delivery', 'orphan', 'misnamed']);

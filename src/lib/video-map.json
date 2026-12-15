@@ -2609,13 +2609,13 @@
     },
     "/book/pgexercises/basic/index/": {
       "label": "الفيديو الأول · استعلامات SQL بسيطة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--basic--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--basic--index-v2.mp4",
       "poster": "/media/pgexercises/basic--index-poster.jpg",
       "captions": "/media/pgexercises/basic--index.ar.vtt",
-      "duration": "4:10",
+      "duration": "4:15",
       "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
-      "bytes": 8831224,
-      "sha256": "50dc5b4252168c0bf957514685efe4d586fe4c55164f76017509e34fd1190653",
+      "bytes": 8905689,
+      "sha256": "a9997d1a03b2253fb2a9ff2e82b4544a6c74b8b13b5b563270684853e9488c20",
       "added": "2026-12-12"
     },
     "/book/pgexercises/date/index/": {
@@ -2640,12 +2640,12 @@
     },
     "/book/pgexercises/recursive/index/": {
       "label": "الفيديو الخامس · الاستعلامات التعاودية",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--recursive--index-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--recursive--index-v4.mp4",
       "poster": "/media/pgexercises/recursive--index-poster.jpg",
       "captions": "/media/pgexercises/recursive--index.ar.vtt",
-      "duration": "2:32",
-      "bytes": 4333417,
-      "sha256": "2b1b8fa300cf68fafbca4d0d4522453dda00cc9b013a4928276e478b3ddc879b",
+      "duration": "2:33",
+      "bytes": 4426309,
+      "sha256": "96eb9d4c09064bd914ebae8b2830656c718ade6f61abe433ecbd5b324d08b9ed",
       "added": "2026-12-12"
     },
     "/book/pgexercises/updates/index/": {

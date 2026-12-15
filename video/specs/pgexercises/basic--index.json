@@ -1,0 +1,38 @@
+{
+  "id": "pgexercises/basic--index",
+  "book": "pgexercises",
+  "title": "Simple SQL Queries (استعلامات SQL بسيطة)",
+  "head_left": "PGExercises (تمارين PostgreSQL التفاعلية)",
+  "head_right": "Category 1 · Simple SQL Queries (الفئة الأولى: استعلامات SQL بسيطة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "scenes": [
+    {
+      "template": "closing",
+      "id": "pgexercises-basic-closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "عمليات الربط والاستعلامات الفرعية",
+      "title_en": "Joins and Subqueries",
+      "title_px": 84,
+      "byline": "الفصل الثاني · عمليات الربط والاستعلامات الفرعية",
+      "url": "/book/pgexercises/joins/index/",
+      "note": "تمارين PostgreSQL التفاعلية — Alisdair Owens (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
+      "reveal_at": "auto"
+    }
+  ],
+  "provenance": {
+    "page": "content/pgexercises/basic--index.md",
+    "reconstructed": "closing-card only",
+    "read_from": "the closing card appended to the served pgexercises--basic--index.mp4 and delivered as pgexercises--basic--index-v2.mp4, read at stream duration minus 0.4 s (254.750 s of 255.150 s); frame frames-served/pg-basic-new.png",
+    "rebuild_guard": "Closing-card-only spec for a page whose card lived only inside its clip: the served film ended on its takeaway with no closing surface and no credit line on a CC BY-SA 3.0 book, so no gate could see it. Head strip, title, title_en, title_px, byline, url and note are what the delivered card prints, read off that frame. The destination's Arabic and English names are the ones its own page carries (content/pgexercises/joins--index.md title), and its chapter number is the book's own order, the same order the sibling closing cards print. fps, size and voice are the book's sibling values; no narration, duration or audio reference is asserted: the card was appended to the served audio, not re-rendered with it."
+  },
+  "version": 1
+}
