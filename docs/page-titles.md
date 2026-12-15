@@ -28,6 +28,20 @@ renames itself. Keep `titleAr` equal to the page's own Arabic name.
 Three tests assert `titleAr` is non-empty (`go-tasker`, `tanstack`,
 `backend-first-principles`), so a chapter label is replaced, never deleted.
 
+## Before you delete text from a title
+
+Say what that text is the only copy of. A parenthetical that repeats the title
+looks like decoration and may be the only Arabic on the page: on 15 December
+2026 two kinney pages were cut from `Tailwind (Tailwind CSS: التنسيق بأدوات مساعدة)`
+to `Tailwind`, which left a translated book with a Latin-only title and turned the
+chain red. The same question catches the other failures of that day - what is this
+the last copy of - the 171 pages a thin checkout deleted, and a generated file
+whose source was not edited with it.
+
+A count is a cheap check and a weak one. Counting Arabic letters in a title
+before and after catches the case where they reach zero; a title with three
+Arabic letters passes and can still be wrong. Read the pair.
+
 ## Generated books
 
 For a book with a generator, the label belongs in the generator's source and in
