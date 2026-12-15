@@ -1,0 +1,3 @@
+page	byline_as_printed	url_as_printed	verdict	note
+/book/kinney/figma/index/	الفصل التالي في هذا الكتاب	/book/kinney/full-stack-typescript/index/	pass	chapter-granularity card: next chapter's index, not the next page (figma/getting-started)
+/book/kinney/full-stack-typescript/index/	الفصل التالي في هذا الكتاب	/book/kinney/openclaw/index/	pass	chapter-granularity card: next chapter's index, not the next page

@@ -1,0 +1,3 @@
+page	byline_as_printed	url_as_printed	verdict	note
+/book/select-star-sql/longtail/index/	الفصل السادس · ملاحظات ختامية وأسئلة تحدّ	/book/select-star-sql/questions/index/	pass	
+/book/select-star-sql/questions/index/	الفيديو الأول · استعلامات SQL بسيطة	/book/pgexercises/basic/index	mismatch	terminal page: card points into another book, /book/pgexercises/basic/index
