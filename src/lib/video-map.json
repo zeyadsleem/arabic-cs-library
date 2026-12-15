@@ -3137,9 +3137,9 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/index/": {
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--index-v2.mp4",
-      "bytes": 2035827,
-      "sha256": "0e331e03df7b5b658b140c34f07026882d46f08d1eca6bcd8f233369e8450fbd",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--index-v4.mp4",
+      "bytes": 1957200,
+      "sha256": "977752f135d8c94ecf76e7c6112546d67edcf5997ee7600cf359e2f36fc54b91",
       "duration": "1:30",
       "poster": "/media/hono/getting-started--index-poster.jpg",
       "captions": "/media/hono/getting-started--index.ar.vtt",
@@ -3378,12 +3378,12 @@
     },
     "/book/hono/api/index/": {
       "label": "الفيديو الحادي عشر · API",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--index-v2.mp4",
       "poster": "/media/hono/api--index-poster.jpg",
       "captions": "/media/hono/api--index.ar.vtt",
-      "duration": "0:39",
-      "bytes": 910875,
-      "sha256": "41ec4aec009b96f4820da8aa617dcd34aa89338ae773f360e98a2d9299da1c9b",
+      "duration": "0:40",
+      "bytes": 902562,
+      "sha256": "b1c9a38d938a2fe8aa17afc05964a919c4b60f80e67e85c42de10fdde0011d56",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/databases/data-modeling/": {
@@ -3608,12 +3608,12 @@
     },
     "/book/hono/getting-started/cloudbase/": {
       "label": "الفيديو الثامن عشر · Tencent CloudBase",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--cloudbase.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--getting-started--cloudbase-v2.mp4",
       "poster": "/media/hono/getting-started--cloudbase-poster.jpg",
       "captions": "/media/hono/getting-started--cloudbase.ar.vtt",
       "duration": "0:33",
-      "bytes": 865259,
-      "sha256": "9e6fa70327e1890b02731945f6c6a52469e6a1e17e26a0dcb51e7a953243e253",
+      "bytes": 831641,
+      "sha256": "7790380d6de58b96e6dfd8c6d1339b3b66ac9aaa9db04b40d0cda714a1a8c991",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/layers/middlewares/": {
@@ -3688,12 +3688,12 @@
     },
     "/book/hono/api/presets/": {
       "label": "الفيديو الثاني والعشرون · الإعدادات المسبقة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--presets.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--api--presets-v2.mp4",
       "poster": "/media/hono/api--presets-poster.jpg",
       "captions": "/media/hono/api--presets.ar.vtt",
       "duration": "0:32",
-      "bytes": 848255,
-      "sha256": "7164df61470879d07390895c35633bdf5ba61e04e82f7bf9cdea3f6736230145",
+      "bytes": 837509,
+      "sha256": "ba932d5d3f2338c89f47da00cc236101c16c974663f1e2858b75f1762c9e5865",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/rest-design/naming-and-docs/": {
@@ -3798,12 +3798,12 @@
     },
     "/book/hono/middleware-builtin/trailing-slash/": {
       "label": "الفيديو السادس والعشرون · وسيط الشرطة المائلة الزائدة",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--trailing-slash.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--middleware-builtin--trailing-slash-v2.mp4",
       "poster": "/media/hono/middleware-builtin--trailing-slash-poster.jpg",
       "captions": "/media/hono/middleware-builtin--trailing-slash.ar.vtt",
       "duration": "0:26",
-      "bytes": 708498,
-      "sha256": "7371ba916301b2567e3bbb08139c8b3fd577b95dfc8436a0d834ac3e2c6c56a2",
+      "bytes": 748213,
+      "sha256": "8d6745a0cb3e25393330f1dc1648a124d347dbe80240b81f2736057d2dee78b3",
       "added": "2026-12-14"
     },
     "/book/hono/helpers/html/": {

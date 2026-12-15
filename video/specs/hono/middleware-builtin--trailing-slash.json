@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "Trailing Slash Middleware (وسيط الشرطة المائلة الزائدة)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · Trailing Slash (فصلًا فصلًا · الشرطة الزائدة)",
+  "head_right": "Chapter by chapter · Trailing Slash Middleware (فصلًا فصلًا · وسيط الشرطة المائلة الزائدة)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -28,10 +28,9 @@
       "id": "hono-ts-p01",
       "eyebrow": "الوسائط المدمجة",
       "eyebrow_en": "Built-in middleware",
-      "title": "وسيط الشرطة الزائدة",
-      "title_en": "Trailing slash",
+      "title": "وسيط الشرطة المائلة الزائدة",
+      "title_en": "Trailing Slash Middleware",
       "title_px": 96,
-      "byline": "على طلبات GET",
       "reveal_at": "auto",
       "narration": "هذا الوسيط يتعامل مع الشرطة المائلة الزائدة في العنوان على طلبات GET."
     },
@@ -79,11 +78,12 @@
       "title": "الوسائط الخارجية",
       "title_en": "Third-party middleware",
       "title_px": 96,
-      "byline": "الفيديو الرابع · الوسائط الخارجية",
+      "byline": "الصفحة التالية · الوسائط الخارجية",
       "url": "/book/hono/middleware-third-party/index/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الفصل التالي ننتقل إلى الوسائط التي تنشرها مشاريع أخرى."
+      "narration": "وفي الفصل التالي ننتقل إلى الوسائط التي تنشرها مشاريع أخرى.",
+      "note_px": 16
     }
   ]
 }

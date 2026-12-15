@@ -31,7 +31,6 @@
       "title": "API",
       "title_en": "",
       "title_px": 118,
-      "byline": "واجهة هونو كما يعرضها هذا القسم",
       "reveal_at": "auto",
       "narration": "يصف التوثيق واجهة هونو بأنها بسيطة، وأنها مؤلفة من كائنات موسّعة من معايير الويب."
     },
@@ -80,11 +79,12 @@
       "title": "كائن التطبيق App",
       "title_en": "The app object",
       "title_px": 96,
-      "byline": "الفيديو السابع · كائن التطبيق App",
+      "byline": "الصفحة التالية · كائن التطبيق App",
       "url": "/book/hono/api/hono/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية نبدأ بالموضوع الأول: كائن التطبيق نفسه."
+      "narration": "وفي الصفحة التالية نبدأ بالموضوع الأول: كائن التطبيق نفسه.",
+      "note_px": 16
     }
   ]
 }

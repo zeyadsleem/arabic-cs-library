@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "Tencent CloudBase",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · CloudBase (فصلًا فصلًا · CloudBase)",
+  "head_right": "Chapter by chapter · CloudBase",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"
@@ -31,7 +31,6 @@
       "title": "Tencent CloudBase",
       "title_en": "",
       "title_px": 96,
-      "byline": "منصة خادم بلا خادم من تنسنت",
       "reveal_at": "auto",
       "narration": "Tencent CloudBase منصة خادم بلا خادم من تنسنت، ودوال HTTP فيها تعمل كعملية Node.js عادية."
     },
@@ -81,9 +80,10 @@
       "title_px": 96,
       "byline": "الصفحة التالية · Netlify",
       "url": "/book/hono/getting-started/netlify/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى النشر على Netlify."
+      "narration": "وفي الصفحة التالية ننتقل إلى النشر على Netlify.",
+      "note_px": 16
     }
   ]
 }

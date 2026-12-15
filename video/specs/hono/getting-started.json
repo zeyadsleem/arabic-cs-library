@@ -3,10 +3,11 @@
   "book": "hono",
   "title": "Hono (البدء)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · Getting started (فصلًا فصلًا · مقدمات)",
+  "head_right": "Chapter by chapter · Hono",
   "voice": {
     "name": "Achird",
-    "register": "فصحى تعليمية هادئة"
+    "register": "فصحى تعليمية هادئة",
+    "style": "فصحى تعليمية هادئة، إيقاع متمهل وواضح، نطق سليم للمصطلحات التقنية واللاتينية، بلا انفعال."
   },
   "fps": 30,
   "size": [
@@ -28,11 +29,9 @@
       "id": "hono-getting-started-p01",
       "eyebrow": "نقطة البداية",
       "eyebrow_en": "Where to start",
-      "title": "البدء مع هونو",
-      "title_en": "Getting Started",
+      "title": "Hono",
+      "title_en": "",
       "title_px": 80,
-      "byline": "إطار صغير على معايير الويب",
-      "lede": "ويعمل حيث يعمل JavaScript.",
       "stats": [
         {
           "value": "1",
@@ -101,7 +100,7 @@
       "code_caption": "أمر واحد، ثم اختر بنية المشروع",
       "extra_css": ".code pre{font-size:24px}",
       "reveal_at": "auto",
-      "narration": "والبدء أمر واحد: npm create hono@latest. ينشئ لك مشروعًا جاهزًا، ثم تختار بنية المشروع من القائمة، فلا إعداد يدوي. والقائمة تضمّ أشهر المنصات والأطر، فتختار ما تعرف، وتجد مشروعًا يعمل من أول أمر."
+      "narration": "البدء أمر واحد: npm create hono@latest. يكتب في الطرفية فينشئ مشروعًا كاملًا بالملفات والمجلدات بلا إعداد يدوي، ثم تختار القالب من قائمة تظهر لك، فتحصل على مشروع يعمل من أول أمر."
     },
     {
       "template": "section",
@@ -129,11 +128,12 @@
       "title": "الفلسفة",
       "title_en": "Philosophy",
       "title_px": 84,
-      "byline": "الفيديو الثاني · الفلسفة",
+      "byline": "الصفحة التالية · الفلسفة: لماذا وُجد هونو",
       "url": "/book/hono/concepts/index/",
-      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
+      "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT · github.com/honojs/hono/blob/main/LICENSE) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الفصل التالي نعرف لماذا وُجد هونو: الفلسفة التي بُني عليها، وما ترفضه عمدًا."
+      "narration": "وفي الفصل التالي نعرف لماذا وُجد هونو: الفلسفة التي بُني عليها، وما ترفضه عمدًا.",
+      "note_px": 16
     }
   ]
 }
