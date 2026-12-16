@@ -53,30 +53,30 @@
     <!-- مسوّدة لكل تمرين: practice/arabic-practice.css و practice/arabic-practice.js -->
     <link rel="stylesheet" href="../../../../practice/arabic-practice.css" />
     <script src="../../../../practice/arabic-practice.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.C6WiMMsd.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/Bo5QFtTd.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.DYoQ2I9I.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Cv2dInuj.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DcdMUM34.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BWirF64u.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BkDU5CXd.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/lNhNUITf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.noC9VHqF.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.fNM2eb7S.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DCq2H_n-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CiV_7_sg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWKjh0YE.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.BJy4FcTQ.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.ByeZdRgv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cu5AQAKG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BDlRklM1.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BI6kO8yp.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DVqx_Qu7.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dy0qWICn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/VIrm6ajo.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/BKjZwTs6.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.DbMj6YvH.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/WvtPH0iM.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DF8Le-Lk.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/MbmkR8DV.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.fBmYcQEi.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BON3a6_P.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BUehK63x.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBWtpdJh.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Bx946Ctw.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DXlYWxoC.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/B43BoSyR.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C_kgKJOq.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Execution Roles and Permissions (أدوار التنفيذ والأذونات) — نشر تطبيقات الويب على AWS"/><!----><title>Execution Roles and Permissions (أدوار التنفيذ والأذونات) | دورات ستيف كيني التطبيقية</title>
@@ -323,13 +323,13 @@ aws iam attach-role-policy \
 <p><strong>إرفاق <code>AdministratorAccess</code> لجعل الأمور تعمل.</strong> هذا مغرٍ أثناء التطوير وكارثي في الإنتاج. دالة Lambda بوصول إداري يمكنها حذف موارد حساب AWS بأكمله. استخدم الأذونات الدنيا، حتى أثناء التطوير. إذا فشلت دالتك بخطأ رفض وصول، فستخبرك رسالة الخطأ بالضبط أي إجراء ومورد تحتاج إلى إضافته.</p>
 <p><strong>نسيان الانتظار حتى ينتشر الدور.</strong> تغييرات IAM متسقة نهائيًا. إذا أنشأت دورًا ثم أنشأت دالة Lambda به فورًا، فقد يفشل إنشاء الدالة لأن IAM لم ينشر الدور إلى كل نقاط نهاية AWS بعد. انتظر <span dir="ltr">10–15</span> ثانية—أو إذا كنت تكتب النشر كنص برمجي، فأضف منطق إعادة المحاولة مع تراجع على استدعاء <code>create-function</code> بدلًا من انتظار ثابت، لأن زمن الانتشار غير مضمون.</p>
 <p>أصبح لديك دور تنفيذ بأذونات تسجيل. في الدرس التالي، ستحزم معالج TypeScript الخاص بك في ملف zip للنشر وتستخدم <code>aws lambda create-function</code> لنشره بهذا الدور.</p>
-<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/kinney-aws--lambda-execution-roles-and-permissions.json"></div><!--]--> <!--[-1--><!--]--> <div class="prev-next"><!--[0--><a href="../../../../book/kinney/aws/writing-a-lambda-handler"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Writing a Lambda Handler in TypeScript (كتابة معالج Lambda في TypeScript)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/kinney/aws/deploying-and-testing-a-lambda-function"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Deploying and Testing a Lambda Function (نشر دالة Lambda واختبارها)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
+<!----> <!--[-1--><!--]--></div><!--]--> <!--[0--><div class="aq-embed" data-quiz="../../../../quiz/quizzes/kinney-aws--lambda-execution-roles-and-permissions.json"></div><!--]--> <section class="attribution svelte-1s55fxa" data-attribution="" aria-label="الإسناد والترخيص"><p class="svelte-1s55fxa">Steve Kinney — CC BY-NC-SA 4.0 — explicit written permission granted by Steve Kinney for Arabic translation</p> <!--[0--><p class="svelte-1s55fxa"><a href="https://stevekinney.com/courses" target="_blank" rel="noopener noreferrer">https://stevekinney.com/courses</a></p><!--]--> <p class="svelte-1s55fxa">ترجمة عربية غير رسمية وغير تجارية.</p> <!--[0--><p class="svelte-1s55fxa"><a href="https://stevekinney.com/courses" target="_blank" rel="noopener noreferrer">https://stevekinney.com/courses</a></p><!--]--></section> <div class="prev-next"><!--[0--><a href="../../../../book/kinney/aws/writing-a-lambda-handler"><span class="prev-next__label">السابق</span> <span class="prev-next__title"><bdi>Writing a Lambda Handler in TypeScript (كتابة معالج Lambda في TypeScript)</bdi></span></a><!--]--> <!--[0--><a href="../../../../book/kinney/aws/deploying-and-testing-a-lambda-function"><span class="prev-next__label">التالي</span> <span class="prev-next__title"><bdi>Deploying and Testing a Lambda Function (نشر دالة Lambda واختبارها)</bdi></span></a><!--]--></div></article></div><!--]--><!----></main> <footer class="press-footer"><div class="container press-footer__inner"><div><p>المكتبة العربية لعلوم الحاسوب — مشروع ترجمة عربية غير رسمي وغير تجاري. جميع الحقوق
         الفكرية للمؤلفين الأصليين، وكل كتاب يحتفظ بترخيصه الأصلي المذكور في
         صفحته.</p> <p>المحتوى الأصلي متاح على المواقع والمستودعات المذكورة في كل صفحة كتاب.</p></div> <nav class="press-footer__links" aria-label="روابط التذييل"><a href="../../../../">الكتب</a> <a href="../../../../path">خارطة التعلّم</a> <a href="../../../../path/study">المسار التعليمي</a> <a href="../../../../search">البحث</a> <a href="../../../../about">عن المكتبة</a></nav></div></footer><!--]--><!--]--> <!--[-1--><!--]--><!--]-->
 			
 			<script>
 				{
-					__sveltekit_l500kf = {
+					__sveltekit_raz18x = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -337,8 +337,8 @@ aws iam attach-role-policy \
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.C6WiMMsd.js"),
-						import("../../../../_app/immutable/entry/app.noC9VHqF.js")
+						import("../../../../_app/immutable/entry/start.DYoQ2I9I.js"),
+						import("../../../../_app/immutable/entry/app.fNM2eb7S.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
