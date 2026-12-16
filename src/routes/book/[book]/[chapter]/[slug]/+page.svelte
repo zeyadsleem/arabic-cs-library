@@ -288,23 +288,23 @@
       <div class="aq-embed" data-quiz={quizFile}></div>
     {/if}
 
-    {#if book.license?.includes('BY-NC-ND')}
-      <!-- A reader who lands here from a search engine never sees the book's front
-           page, so the terms are printed on the page itself. The sentence is the one
-           the book landing page already carries, reused rather than rewritten. -->
-      <section class="attribution" aria-label="الإسناد والترخيص">
-        <p>{book.author} — {book.license}</p>
-        {#if book.licenseUrl}
-          <!-- main, 14 Dec: the URI is part of the attribution, and printing it here is
-               additive - the card carries it too, because a clip travels and a page does not. -->
-          <p><a href={book.licenseUrl} target="_blank" rel="noopener noreferrer">{book.licenseUrl}</a></p>
-        {/if}
-        <p>ترجمة عربية غير رسمية وغير تجارية.</p>
-        {#if book.sourceUrl}
-          <p><a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">{book.sourceUrl}</a></p>
-        {/if}
-      </section>
-    {/if}
+    <!-- A reader who lands here from a search engine never sees the book's front
+         page, so the terms are printed on the page itself. The sentence is the one
+         the book landing page already carries, reused rather than rewritten.
+         Every book, not only the ND ones: a glossary page that printed the credit
+         while its own chapters printed none was the wrong way round. -->
+    <section class="attribution" data-attribution aria-label="الإسناد والترخيص">
+      <p>{book.author} — {book.license}</p>
+      {#if book.licenseUrl}
+        <!-- main, 14 Dec: the URI is part of the attribution, and printing it here is
+             additive - the card carries it too, because a clip travels and a page does not. -->
+        <p><a href={book.licenseUrl} target="_blank" rel="noopener noreferrer">{book.licenseUrl}</a></p>
+      {/if}
+      <p>ترجمة عربية غير رسمية وغير تجارية.</p>
+      {#if book.sourceUrl}
+        <p><a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">{book.sourceUrl}</a></p>
+      {/if}
+    </section>
 
     <div class="prev-next">
       {#if prev}

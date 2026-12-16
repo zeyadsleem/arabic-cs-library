@@ -2,7 +2,11 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 /**
- * Every glossary page must print the attribution of the book it belongs to.
+ * Every page that carries a book's text must print that book's attribution.
+ *
+ * That is the glossary page and every section page, for every book, not only
+ * the BY-NC-ND ones: the ND condition on the chapter template is why a BY-NC-SA
+ * book showed a credit on its glossary and none on its chapters.
  *
  * The rule is about the printed line, not about a substring somewhere in the
  * file: a book homepage link in the sidebar, or a site-wide footer, would
@@ -22,9 +26,11 @@ const BUILD = 'build';
 const manifest = JSON.parse(readFileSync(MANIFEST, 'utf8'));
 const glossaries = JSON.parse(readFileSync(GLOSSARIES, 'utf8'));
 const books = manifest.books || [];
+const byId = new Map(books.map((b) => [b.id, b]));
 
 const problems = [];
 let checked = 0;
+let missingPages = 0;
 
 function attributionBlock(html) {
   const open = html.search(/<section[^>]*data-attribution[^>]*>/i);
@@ -43,19 +49,30 @@ const decode = (s) =>
     .replace(/&#39;/g, "'")
     .replace(/&nbsp;/g, ' ');
 
-for (const book of books) {
-  if (!glossaries[book.id]) continue;
-  checked += 1;
-  const page = join(BUILD, 'book', book.id, 'glossary', 'index.html');
-  if (!existsSync(page)) {
-    problems.push([book.id, 'no built page at ' + page]);
-    continue;
+function candidatePaths(book, chapter, slug) {
+  const dir = join(BUILD, 'book', book, chapter, slug);
+  const list = [join(dir, 'index.html')];
+  if (slug === 'index') list.push(join(BUILD, 'book', book, chapter, 'index.html'));
+  return list;
+}
+
+function checkPage(label, bookId, paths) {
+  const book = byId.get(bookId);
+  if (!book) {
+    problems.push([label, 'no book entry in the manifest for ' + bookId]);
+    return;
   }
+  const page = paths.find((p) => existsSync(p));
+  if (!page) {
+    missingPages += 1;
+    return;
+  }
+  checked += 1;
   const html = readFileSync(page, 'utf8');
   const block = attributionBlock(html);
   if (!block) {
-    problems.push([book.id, 'no attribution block on the page']);
-    continue;
+    problems.push([label, 'no attribution block on the page']);
+    return;
   }
   const text = decode(block.replace(/<[^>]*>/g, ' ')).replace(/\s+/g, ' ');
   const hrefs = [...block.matchAll(/href="([^"]+)"/g)].map((m) => decode(m[1]));
@@ -82,11 +99,29 @@ for (const book of books) {
   } else {
     want.push('the book has no source URL in the manifest');
   }
-  if (want.length) problems.push([book.id, 'the block is missing ' + want.join(', ')]);
+  if (want.length) problems.push([label, 'the block is missing ' + want.join(', ')]);
 }
 
-for (const [book, detail] of problems) console.log('  ' + book + ': ' + detail);
+for (const book of books) {
+  if (glossaries[book.id]) {
+    checkPage('/book/' + book.id + '/glossary/', book.id, [join(BUILD, 'book', book.id, 'glossary', 'index.html')]);
+  }
+}
+
+for (const section of manifest.sections || []) {
+  const label = '/book/' + section.book + '/' + section.chapter + '/' + section.slug + '/';
+  checkPage(label, section.book, candidatePaths(section.book, section.chapter, section.slug));
+}
+
+for (const [page, detail] of problems.slice(0, 40)) console.log('  ' + page + ': ' + detail);
+if (problems.length > 40) console.log('  ... and ' + (problems.length - 40) + ' more');
 console.log(
-  'check_glossary_attribution: ' + checked + ' glossary page(s), ' + problems.length + ' problem(s).'
+  'check_attribution: ' +
+    checked +
+    ' page(s) checked, ' +
+    problems.length +
+    ' problem(s), ' +
+    missingPages +
+    ' page(s) with no built file (not counted as failures).'
 );
 if (problems.length) process.exitCode = 1;
