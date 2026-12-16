@@ -10,6 +10,8 @@
 # recorded rather than closed with a spec this agent did not write.
 # On 16 Dec the two mathematics films wired from the archive are named here too: they were
 # delivered by the producing agent and no spec for them is in this tree.
+# On 16 Dec the two rows wired with the re-cut map are named here for the same reason: the
+# films were delivered by the producing agent and no spec for them is in this tree.
 /book/backend-first-principles/caching/invalidation-and-tradeoffs/
 /book/backend-first-principles/concurrency/event-loops/
 /book/backend-first-principles/concurrency/green-threads/
@@ -51,7 +53,9 @@
 /book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/
 /book/mathematics-for-cs/ch16-generating-functions/sec-partial-fractions/
 /book/mathematics-for-cs/ch20-deviation/sec-estimation-by-random-sampling/
+/book/mathematics-for-cs/ch21-random-walks/index/
 /book/mathematics-for-cs/ch22-recurrences/index/
+/book/mathematics-for-cs/ch22-recurrences/sec-linear-recurrences/
 /book/missing-semester/security/index/
 /book/nand2tetris-1/project01/index/
 /book/ostep/file-journaling/index/
