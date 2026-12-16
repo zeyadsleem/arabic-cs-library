@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«حتى الآن، استخدمنا فقط `.toBe`، الذي يتحقّق من **strict equality (المساواة الصارمة)** (أي `===` أو `Object.is`).»"
+    },
+    {
+      "id": "identity-matcher",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مطابق يفحص الهوية لا البنية بحسب الصفحة؟",
+      "options": [
+        "toEqual",
+        "toMatchObject",
+        "toStrictEqual",
+        "toBe"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة أنّ الفرق بين مقارنة الكائنات ومقارنة القيم يظهر في المطابقات، وأنّ toBe يفحص الهوية لا البنية."
     }
   ]
 }

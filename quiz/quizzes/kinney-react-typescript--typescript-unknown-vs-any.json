@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«فهو كأنك تقول لـ TypeScript «ثق بي، أنا أعرف ما أفعله» — إلا أنك قد لا تعرف، وTypeScript لن يساعدك حين تخطئ.»"
+    },
+    {
+      "id": "which-is-risky",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ الطريقتين تصفها الصفحة بأنّها مخرج خطر يفقد أمان الأنواع؟",
+      "options": [
+        "void",
+        "unknown",
+        "never",
+        "any"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة الطريقتين any وunknown، وتصف إحداهما بأنّها «مخرجٌ خطر» يُفقد TypeScript فائدته."
     }
   ]
 }

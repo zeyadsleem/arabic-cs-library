@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«يأتي Vitest مع مجموعة من المُبلِّغين المدمجين مثل «مذيعي الأخبار» المعتادين، ولكل منهم أسلوب مختلف في الإبلاغ عن حالة الاختبار»"
+    },
+    {
+      "id": "reporters-example-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم ملف الاختبار في المثال المبسّط؟",
+      "options": [
+        "vitest.config.js",
+        "example.test.js",
+        "basic.test.js",
+        "math.test.js"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يطلب القسم «Create a Simple Test File (example.test.js)» ثم يعرض مخرجات npx vitest لاختبارين: واحد ينجح وآخر يفشل."
     }
   ]
 }

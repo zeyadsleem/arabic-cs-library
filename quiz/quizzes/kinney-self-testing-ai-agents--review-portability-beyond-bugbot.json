@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«تتغيّر الأسماء. أما الحلقة الكامنة فلا تتغيّر.»"
+    },
+    {
+      "id": "review-tools",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ أدوات مراجعة تُذكر كأمثلة على الهيكل نفسه؟",
+      "options": [
+        "Greptile وGraphite وQodo وSourcegraph",
+        "Dependabot وRenovate وSnyk وTrivy معًا",
+        "Sourcery وCodacy وSonar وCodeClimate",
+        "Cursor Bugbot وGitHub Copilot وCodex"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة أن Cursor Bugbot ومراجعة الشيفرة في GitHub Copilot والمراجعة التلقائية في Codex كلها تقوم على الهيكل نفسه: وكيل ثان يقرأ الفرق ويترك ملاحظات."
     }
   ]
 }

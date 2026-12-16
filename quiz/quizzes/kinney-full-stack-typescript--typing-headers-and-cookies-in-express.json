@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«if (!req.headers[headerName]) { return res.status(400).json({»"
+    },
+    {
+      "id": "auth-headers-interface",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الواجهة التي تحدد الترويسة المتوقعة في المثال؟",
+      "options": [
+        "RequestHeaders",
+        "AuthRequest",
+        "HeaderMap",
+        "AuthHeaders"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الصفحة «interface AuthHeaders { authorization?: string; }»، ثم تمررها كمعامل عام خامس في Request وتفحص req.headers.authorization."
     }
   ]
 }

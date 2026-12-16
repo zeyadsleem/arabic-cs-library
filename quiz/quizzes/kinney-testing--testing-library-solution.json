@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«سنستخدم `user-event` للنقر على الزر بدلًا من نداء تابع على العنصر.»"
+    },
+    {
+      "id": "dom-screen-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أيّ حزمة تُستورد screen في هذا الحل؟",
+      "options": [
+        "@testing-library/user-event",
+        "@testing-library/react",
+        "@testing-library/dom",
+        "vitest"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الشيفرة «import { screen } from '@testing-library/dom'»، ثم تنقر على الزر بدل نداء تابع على العنصر."
     }
   ]
 }

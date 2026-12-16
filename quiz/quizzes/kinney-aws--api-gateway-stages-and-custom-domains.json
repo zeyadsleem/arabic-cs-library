@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل التعيين بـ `--api-mapping-key v1`؟",
       "options": [
-        "يعطّل الشهادة حتى تجديدها القادم تلقائيًا",
-        "يحذف المرحلة الافتراضية من النطاق",
+        "يجعل واجهة API متاحة على `api.example.com/v1/` فقط",
+        "يجعل واجهة API متاحة على `v1.api.example.com/items`",
         "يجعل واجهة API متاحة على `api.example.com/v1/items`",
-        "ينشئ نطاقًا مخصّصًا جديدًا للـ API"
+        "يجعل واجهة API متاحة على `api.example.com/items` بلا بادئة"
       ],
       "answer": [
         "2"
@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "أين تُنشأ شهادة ACM لواجهة HTTP API؟",
       "options": [
-        "في منطقة Route 53",
-        "في منطقة CloudFront",
-        "في `us-east-1` دائمًا",
+        "في منطقة الحساب الرئيسية فقط",
+        "في المنطقة التي تعيش فيها الحاوية",
+        "في منطقة us-east-1 دائمًا",
         "في المنطقة التي تعيش فيها API"
       ],
       "answer": [
         "3"
       ],
       "explanation": "«تغطي النطاق — تُنشأ في المنطقة نفسها التي توجد فيها واجهة API (بالنسبة إلى HTTP APIs، هذه هي المنطقة التي تعيش فيها API، على خلاف CloudFront الذي يتطلّب `us-east-1`).»"
+    },
+    {
+      "id": "default-stage-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم المرحلة الافتراضية الوحيدة التي تكون لـ HTTP API قبل إنشاء غيرها؟",
+      "options": [
+        "$default",
+        "v1-default-stage",
+        "prod-stage-by-default",
+        "stage-default-one"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تقول الصفحة إنّ لدى HTTP API مرحلة واحدة «($default)» وعنوان URL واحد مولّد تلقائيًا، وهذا يكفي للتطوير لا للإنتاج."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«ابنِ الطبقة الثابتة الكاملة لـ Shelf وتحقّق من أن كل قطعة تنطلق عند مدخل سيئ مزروع.»"
+    },
+    {
+      "id": "missing-static-files",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ ملفات لا يشحنها البادئ الحالي؟",
+      "options": [
+        "playwright.config.ts وحده في جذر المشروع",
+        "package.json وREADME.md وtsconfig.json معًا",
+        "knip.json وlefthook.yml و.gitleaks.toml",
+        "ESLint وTypeScript وPrettier معًا في المشروع"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تذكر الصفحة أن البادئ لا يشحن knip.json ولا lefthook.yml ولا .gitleaks.toml ولا scripts/run-gitleaks-staged.ts، وهذا المختبر يضيفها ثم يختبر كل قطعة بمدخل سيئ مزروع."
     }
   ]
 }

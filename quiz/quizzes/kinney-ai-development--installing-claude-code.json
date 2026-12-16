@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«فتثبيت Homebrew و WinGet لا يستخدم مسار التحديث التلقائي المدمج في Claude Code، لذا يتولّى مدير الحزم مسؤولية التحديثات.»"
+    },
+    {
+      "id": "native-installer",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مسار التثبيت الأساسي الحالي لـ Claude Code بحسب الصفحة؟",
+      "options": [
+        "سكربت التثبيت عبر Homebrew",
+        "المثبّت الأصلي (native installer)",
+        "حزمة npm العامة (npm package)",
+        "صورة Docker الرسمية للطرفية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تقول الصفحة إنّ «مسار التثبيت الأساسي الحالي هو المثبّت الأصلي (native installer)»، ولا تُعلَّم npm كمسار افتراضي."
     }
   ]
 }

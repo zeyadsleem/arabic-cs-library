@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«ثلاثة أسطر من العمل الحقيقي. انتقل، وانتظر حتى تجهز الصفحة، والتقط لقطة الشاشة.»"
+    },
+    {
+      "id": "visual-spec-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ ملف يغطي الصفحات العامة التي لا تحتاج مصادقة؟",
+      "options": [
+        "tests/design.spec.ts",
+        "tests/visual.spec.ts",
+        "tests/smoke.spec.ts",
+        "tests/visual-auth.spec.ts"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أن «tests/visual.spec.ts يغطي هذا الملف الصفحات العامة التي لا تحتاج إلى مصادقة»، ثم تعرض السطور الثلاثة للعمل الحقيقي."
     }
   ]
 }

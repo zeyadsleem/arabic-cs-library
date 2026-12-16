@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«تدعم مكتبات التوجيه الحديثة في React كلٌّ من [React Router v6.4+](https://reactrouter.com/) و[TanStack Router](https://tanstack.com/router) و[Next.js 13+ App Router](https://nextjs.org/docs/app) شكلًا ما من التوجيه الآمن الأنواع.»"
+    },
+    {
+      "id": "urls-as-strings",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف تكون عناوين URL افتراضيًّا بحسب الصفحة؟",
+      "options": [
+        "مجرد سلاسل نصية",
+        "أنواعًا مولّدة من المسارات",
+        "مخططات تُفحص وقت التصريف",
+        "كائنات تحمل المعاملات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة أنّ عناوين URL واجهة برمجة الويب، «لكنها افتراضيًا مجرد سلاسل نصية»، ولهذا تحتاج إلى أنواع."
     }
   ]
 }

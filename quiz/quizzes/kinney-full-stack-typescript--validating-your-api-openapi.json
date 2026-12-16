@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "كيف يُستخدم وسيط التحقق؟",
       "options": [
-        "بحذف المواصفة كليًا",
+        "بحذف المواصفة كليًا من المشروع نهائيًا قبل النشر عليه مباشرة",
         "بـ`app.use(OpenApiValidator.middleware({...}))` مع المواصفة",
-        "بتعديل كل مسار يدويًا في كل ملف من ملفات المسارات",
-        "بـ`app.listen` فقط"
+        "بتعديل كل مسار يدويًا في كل ملف من ملفات المسارات في المشروع كله",
+        "بتعديل كل مسار يدويًا في كل ملف من ملفات المسارات في المشروع"
       ],
       "answer": [
         "1"
       ],
       "explanation": "«OpenApiValidator.middleware({ apiSpec: './openapi.json',»"
+    },
+    {
+      "id": "openapi-validator-package",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ حزمة توفّر الوسيط الذي يفرض مطابقة المواصفة؟",
+      "options": [
+        "@anatine/zod-openapi",
+        "openapi-fetch",
+        "swagger-ui-express",
+        "express-openapi-validator"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الصفحة «import OpenApiValidator from 'express-openapi-validator';» ثم تستخدم app.use مع apiSpec وvalidateRequests وvalidateResponses."
     }
   ]
 }

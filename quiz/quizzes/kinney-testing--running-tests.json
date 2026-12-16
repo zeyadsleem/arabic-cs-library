@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«في حالتنا هذه، لدينا الأمر معرّفًا في `package.json`. على سبيل المثال، قد يكون لديك السكربت التالي في `package.json`.»"
+    },
+    {
+      "id": "src-files",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تجد في مجلد src بحسب الصفحة؟",
+      "options": [
+        "مكوّنات React في هذا المجلد كله",
+        "ملفين: calculator.js وملف اختباره",
+        "ملفات إعداد فقط في هذا المجلد كله",
+        "ملف اختبار واحد فقط في المجلد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أنّك ستنتقل إلى examples/basic-math، و«ستجد أن لدينا ملفين في src»، أحدهما calculator.js."
     }
   ]
 }

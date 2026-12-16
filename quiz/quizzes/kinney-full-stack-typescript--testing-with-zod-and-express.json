@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«استخدم `superagent` لتوجيه طلبات HTTP إلى API الخاص بـ Express، و`zod-fixture` لتوليد بيانات **testing (الاختبار)**.»"
+    },
+    {
+      "id": "zod-fixture-role",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي يولّده zod-fixture بحسب الصفحة؟",
+      "options": [
+        "حالات اختبار vitest",
+        "مخططات من قاعدة البيانات",
+        "بيانات اختبار من مخططات Zod",
+        "عقود OpenAPI"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تذكر الصفحة أنها توضح «كيفية استخدام zod-fixture لتوليد بيانات اختبار واقعية انطلاقًا من مخططات Zod لديك، وsuperagent لتوجيه طلبات HTTP»."
     }
   ]
 }

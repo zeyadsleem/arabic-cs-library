@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«أضف اختبارات للدالة `subtract` في `examples/basic-math/src/arithmetic.test.js`:»"
+    },
+    {
+      "id": "walkthrough-first-section",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ دالة يبدأ الشرح في جولة التمرين؟",
+      "options": [
+        "دالة الجمع",
+        "دالة القسمة",
+        "دالة الطرح",
+        "دالة الضرب"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يبدأ الشرح بقسم «Subtraction Function (دالة الطرح)»، ثم يبيّن في أيّ ملف تُضاف اختباراتها."
     }
   ]
 }

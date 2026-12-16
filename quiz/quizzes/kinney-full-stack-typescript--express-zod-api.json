@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«يدور `express-zod-api` حول تعريف نقاط نهاية الواجهة البرمجية كائناتٍ تحدّد المسار والتابع (method) والتحقق من المدخلات (باستخدام Zod) ومخطط الخرج.»"
+    },
+    {
+      "id": "express-zod-api-install",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الحزم التي يُثبّتها أمر التثبيت في الصفحة؟",
+      "options": [
+        "express-zod-api وzod وexpress",
+        "express وzod وsuperjson في التثبيت",
+        "zod وprisma معًا في مشروع الخادم",
+        "zod فقط دون أي حزمة أخرى إطلاقًا"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يطلب القسم «npm install express-zod-api zod express» بعد أن يعرّف المكتبة بأنها تجمع أمان الأنواع في Zod مع مرونة Express."
     }
   ]
 }

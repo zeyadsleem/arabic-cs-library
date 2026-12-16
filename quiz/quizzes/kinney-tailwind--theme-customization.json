@@ -25,10 +25,10 @@
       "difficulty": 2,
       "prompt": "كيف تُعرَّف متغيّرات السمة؟",
       "options": [
-        "بـ`@layer`",
+        "بـ`@apply` داخل الصنف",
         "بالتوجيه `@theme`",
-        "بـ`@import`",
-        "بـ`@apply`"
+        "بـ`@import` في ملف CSS",
+        "بـ`@layer` في ملف CSS"
       ],
       "answer": [
         "1"

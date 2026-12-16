@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«لنبنِ أساسًا متينًا في نظام أنواع TypeScript. متى فهمت هذه المفاهيم الأساسية، كل نمط في React سيصبح أكثر وضوحًا، وكل رسالة خطأ ستكون أوضح»"
+    },
+    {
+      "id": "not-like-java",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ لغتين يقارن النصّ TypeScript في تصنيفه للأنواع؟",
+      "options": [
+        "Java وC#",
+        "Go وRust",
+        "Kotlin وSwift",
+        "Python وRuby"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة أنّ TypeScript لا يفكّر في الأنواع «كـ Java أو C#»، فقبل إتقان React معه تحتاج فهم هذا الأساس."
     }
   ]
 }

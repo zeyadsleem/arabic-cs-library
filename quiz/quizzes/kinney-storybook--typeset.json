@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "بماذا تُشبَّه كتلة Typeset؟",
       "options": [
-        "بالملحقات في Storybook",
         "بلوحات الألوان ومعارض الأيقونات",
-        "بالاختبارات في التكامل",
-        "بأدوات التحكّم في اللوحة"
+        "بالاختبارات في خط التكامل المستمر",
+        "بالملحقات داخل لوحة Storybook كلها",
+        "بأدوات التحكّم في لوحة القصص كلها"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«مثل [لوحات الألوان](https://stevekinney.com/courses/storybook/color-palette) و[معارض الأيقونات](https://stevekinney.com/courses/storybook/icon-gallery)، يوفّر Storybook أيضًا مجموعة مفيدة من المكوّنات»"
     },

@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«await userEvent.click»"
+    },
+    {
+      "id": "user-event-package",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ حزمة يجب تثبيتها لاستخدام userEvent بحسب الصفحة؟",
+      "options": [
+        "@testing-library/user-event",
+        "vitest-environment-jsdom",
+        "@testing-library/jest-dom",
+        "@testing-library/dom وحدها"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة الحزمة «@testing-library/user-event» بوصفها ما يُثبَّت لاستخدام userEvent في الاختبار."
     }
   ]
 }

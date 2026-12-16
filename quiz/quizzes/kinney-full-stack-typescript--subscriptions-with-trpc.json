@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "كيف يدعم tRPC التحديثات الفورية؟",
       "options": [
+        "عبر ملفات ساكنة تُحدَّث دوريًا في المتصفح",
+        "عبر البريد الإلكتروني عند كل تحديث من الخادم",
         "عبر الاشتراكات باستخدام SSE أو WebSockets",
-        "عبر البريد الإلكتروني",
-        "عبر التصيير على الخادم في كل طلب",
-        "عبر ملفات ساكنة"
+        "عبر التصيير على الخادم في كل طلب من العميل"
       ],
       "answer": [
-        "0"
+        "2"
       ],
       "explanation": "«إذا كنت بحاجة إلى تحديثات فورية (مثل الدردشة أو الإشعارات)، فإن tRPC يدعم الاشتراكات (عبر SSE أو WebSockets).»"
     },
@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«ستُعدّ رابطًا خاصًا على العميل وتُعرّف إجراءات `.subscription()` على الخادم.»"
+    },
+    {
+      "id": "subscription-example-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم إجراء الاشتراك في مثال الصفحة؟",
+      "options": [
+        "onUserCreated",
+        "onNewMessage",
+        "onNewUser",
+        "subscribeUser"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الصفحة إجراء اشتراك باسم onNewUser على الخادم، ثم يشترك العميل عبر client.user.onNewUser.subscribe مع معالج next."
     }
   ]
 }

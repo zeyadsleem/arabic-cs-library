@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«مُبلِّغ `json` هو ما يقرأه سكربت failure dossier. وبدونه لا يوجد تقرير قابل للقراءة آليًا لتلخيصه.»"
+    },
+    {
+      "id": "dossier-retention-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ ملف يضبط إعدادات حفظ المخرجات في هذا التمرين؟",
+      "options": [
+        ".github/workflows/ci.yml",
+        "package.json",
+        "vitest.config.ts",
+        "playwright.config.ts"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة تحت «What you add» أولًا «playwright.config.ts — retention settings»، ثم بديلًا يمرر ضجيج وحدة تحكم المتصفح وسكربتًا يقرأ تقرير JSON."
     }
   ]
 }

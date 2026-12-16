@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«ثم عندما نشغّل `npx orval --config orval.config.cjs`، سنحصل على المخرجات التالية.»"
+    },
+    {
+      "id": "orval-client-zod",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ عميل يُحدَّد في تهيئة orval لتوليد مخططات Zod؟",
+      "options": [
+        "client: 'react-query'",
+        "client: 'zod'",
+        "client: 'axios'",
+        "client: 'fetch'"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعرض التهيئة «client: 'zod', mode: 'single', target: './src/schemas.ts'», ثم ينتج orval ملفًا يستورد z من zod ويبني مخططات الطلبات والاستجابات."
     }
   ]
 }

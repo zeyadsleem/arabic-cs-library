@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تحلّ `z.uuid()` على المستوى الأعلى؟",
       "options": [
+        "محل `z.brand()` في المخططات الموسومة",
         "محل `z.string().uuid()`",
-        "محل `z.email()`",
-        "محل `z.brand()`",
-        "محل `z.guid()`"
+        "محل `z.guid()` في الإصدار v4",
+        "محل `z.email()` بعد الترقية إلى v4"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«وتحلّ `z.uuid()` على المستوى الأعلى محل `z.string().uuid()`، ويفرض `z.uuid()` في الإصدار الرابع تحققًا أكثر صرامة وفق RFC 9562.»"
     },
@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«z.uuid().brand<'UserId'>()»"
+    },
+    {
+      "id": "hello-zod-schema-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم المخطط في حل تمرين Hello Zod؟",
+      "options": [
+        "helloZodSchema",
+        "userSchema",
+        "basicSchema",
+        "basicUserSchema"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الصفحة تعريف «const basicUserSchema = z.object» بشرط min(0) على العمر، ثم تجرب ثلاث حالات: صحيحة وناقصة العمر وسالبة."
     }
   ]
 }

@@ -10,9 +10,9 @@
       "prompt": "ماذا يحسّن التحقق على جانب العميل؟",
       "options": [
         "تجربة المستخدم بالتقاط الأخطاء مبكرًا بدل انتظار رحلة إلى الخادم",
-        "أداء الخادم في أوقات الذروة بشكل ملموس في بيئة الإنتاج",
-        "أمان قاعدة البيانات",
-        "حجم الحزمة النهائية"
+        "حجم الحزمة النهائية التي تُحمَّل في المتصفح عند أول زيارة له مباشرة",
+        "أمان قاعدة البيانات في بيئة الإنتاج وفي كل استعلام من استعلاماتها",
+        "أداء الخادم في أوقات الذروة بشكل ملموس في بيئة الإنتاج كلها تقريبًا"
       ],
       "answer": [
         "0"
@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«يخبر `zodResolver(FormSchema)` مكتبة React Hook Form بأن تستخدم Zod للتحقق من قيم النموذج وفق `FormSchema`.»"
+    },
+    {
+      "id": "zod-resolver-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أين يُستورد zodResolver؟",
+      "options": [
+        "@hookform/resolvers",
+        "react-hook-form",
+        "@hookform/resolvers/zod",
+        "zod"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الشيفرة «import { zodResolver } from '@hookform/resolvers/zod';»، ثم تمرر zodResolver(FormSchema) إلى useForm."
     }
   ]
 }

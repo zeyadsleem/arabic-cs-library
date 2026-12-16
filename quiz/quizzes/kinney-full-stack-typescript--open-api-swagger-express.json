@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "بأيّ صيغة يصف OpenAPI النقاط والأجسام؟",
       "options": [
-        "XML",
+        "CSV مع ترويسة أعمدة",
         "YAML أو JSON",
-        "SQL",
-        "CSV"
+        "SQL عبر جداول العلاقات",
+        "XML مع مخطط XSD"
       ],
       "answer": [
         "1"
       ],
       "explanation": "«يستخدم OpenAPI صيغة YAML أو JSON لوصف نقاط نهاية API وأجسام الطلبات والاستجابات وتفاصيل أخرى.»"
+    },
+    {
+      "id": "openapi-former-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ اسم كان OpenAPI معروفًا سابقًا؟",
+      "options": [
+        "Swagger",
+        "JSON Schema",
+        "RAML",
+        "AsyncAPI"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تفتتح الصفحة بقولها «يوفر OpenAPI (المعروف سابقًا بـ Swagger) طريقة قوية لتعريف عقود API وتوثيقها»، ثم تنتقل إلى توليد أنواع TypeScript."
     }
   ]
 }

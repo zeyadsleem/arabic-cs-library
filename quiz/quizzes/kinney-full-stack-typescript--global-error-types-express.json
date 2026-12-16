@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«super(message, ErrorCode.NOT_FOUND, 404»"
+    },
+    {
+      "id": "notfound-inherits",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أيّ صنف يرث NotFoundError؟",
+      "options": [
+        "Error",
+        "AppException",
+        "AppError",
+        "ErrorResponse"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الصفحة «export class NotFoundError extends AppError»، وAppError بدوره يرث Error ويحمل statusCode وcode وdetails."
     }
   ]
 }

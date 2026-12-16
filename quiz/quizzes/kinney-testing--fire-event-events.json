@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«فقد بحثت عنها [في الشيفرة المصدرية نيابةً عنك](https://raw.githubusercontent.com/testing-library/dom-testing-library/main/src/event-map.js).»"
+    },
+    {
+      "id": "where-events-list",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين يقول المؤلف إنّه وجد قائمة الأحداث الكاملة؟",
+      "options": [
+        "في محرّك المتصفّح",
+        "في الشيفرة المصدرية",
+        "في توثيق testing-library",
+        "في ملف الإعداد"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أنّه «بحثت عنها في الشيفرة المصدرية نيابة» عنك، فأدرج قائمة الأحداث الكاملة."
     }
   ]
 }

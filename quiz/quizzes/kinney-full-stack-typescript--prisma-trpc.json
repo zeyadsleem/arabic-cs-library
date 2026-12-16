@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أيّ مكتبة يستخدم الدرس لتوليد موجهات tRPC من Prisma؟",
       "options": [
-        "`zod-to-openapi`",
+        "`orval` لتوليد عميل من OpenAPI",
         "`prisma-trpc-generator`",
-        "`orval`",
-        "`superjson`"
+        "`superjson` لتحويل أنواع البيانات",
+        "`zod-to-openapi` لتحويل المخططات"
       ],
       "answer": [
         "1"
@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "كتلة المولّد في مخطط Prisma تبدأ بالكلمة generator ويتبعها اسم المولّد، وهو هنا trpc، ثم إعداداته."
+    },
+    {
+      "id": "prisma-trpc-flags",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ خيار يُضبط على true في كتلة generator trpc؟",
+      "options": [
+        "withZod = true",
+        "withMiddleware = true",
+        "withShield = true",
+        "withShield وwithMiddleware = true"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تعرض الصفحة كتلة generator trpc بخيار withZod = true وخيارَي withMiddleware وwithShield على false، فالتوليد بالمخططات هو المُفعَّل."
     }
   ]
 }

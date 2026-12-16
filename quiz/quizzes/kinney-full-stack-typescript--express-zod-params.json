@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«لنتأكد فقط من أنها تُحوَّل قسريًا إلى أرقام.»"
+    },
+    {
+      "id": "params-schema-pick",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كيف يُشتق مخطط معاملات المسار من مخطط المهمة؟",
+      "options": [
+        "TaskSchema.omit({ id: true })",
+        "TaskSchema.pick({ id: true })",
+        "TaskSchema.partial()",
+        "TaskSchema.extend({ id: true })"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعرض الصفحة «const TaskParamsSchema = TaskSchema.pick({ id: true });»، ثم تستخدم parse على req.params بعد تحويل id قسريًا إلى رقم."
     }
   ]
 }

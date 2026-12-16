@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«دليل رسمي هو [Mock browser APIs](https://playwright.dev/docs/mock-browser-apis)، والفكرة الكبرى فيه بسيطة للغاية: إن كان Playwright يمنحك أصلًا **knob (المقبض)** من الدرجة الأولى»"
+    },
+    {
+      "id": "browser-api-examples",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ واجهات متصفح تُذكر كأمثلة في الصفحة؟",
+      "options": [
+        "matchMedia وnavigator.clipboard وNotification.permission",
+        "IntersectionObserver وWebGL وAudio وCanvas وWebRTC",
+        "fetch وWebSocket وlocalStorage وIndexedDB وCookies",
+        "geolocation وcrypto وBluetooth وUSB وWebUSB في المتصفح"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة أن التطبيق يقرأ «matchMedia أو navigator.clipboard أو Notification.permission أو ResizeObserver»، وتشير إلى دليل Playwright الرسمي Mock browser APIs."
     }
   ]
 }

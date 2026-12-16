@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«هناك الاختبارات التي أكتبها عندما أطوّر الشيفرة، والاختبارات التي أكتبها عندما أصون الشيفرة.»"
+    },
+    {
+      "id": "reducer-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أيّ ملف يُستورد reducer في الحلّ؟",
+      "options": [
+        "من ../store/items",
+        "./items-slice",
+        "من ./reducer.js",
+        "من @reduxjs/toolkit"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعرض الشيفرة استيرادًا من «from './items-slice'»، مع الإجراءات add وremove وtoggle وmarkAllAsUnpacked."
     }
   ]
 }

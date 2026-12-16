@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يجب أن يعيد `parse` أو `safeParse` مع بيانات صحيحة؟",
       "options": [
-        "قيمة منطقية فقط لا غير في كل مرة",
         "البيانات المتحقَّق منها المتوقعة دون أخطاء",
-        "`null` دائمًا",
-        "خطأ في التحقّق"
+        "خطأ في التحقّق دائمًا عند كل استدعاء من استدعاءات parse",
+        "قيمة منطقية فقط لا غير في كل مرة دون غيرها",
+        "`null` دائمًا في كل استدعاء من استدعاءات parse"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«وتأكد من أن `schema.parse()` أو `schema.safeParse()` يعيد البيانات المتحقَّق منها المتوقعة دون أخطاء.»"
     },
@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«اختبر دوالك `.refine()` و`.superRefine()` و`.transform()` اختبارًا شاملًا للتأكد من أن منطق validation والتحويل المخصّص لديك يعمل كما هو متوقع.»"
+    },
+    {
+      "id": "test-lib-in-examples",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مكتبة اختبار تستخدمها أمثلة الصفحة؟",
+      "options": [
+        "Mocha",
+        "node:test",
+        "Jest",
+        "Vitest"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الشيفرة «import { describe, it, expect } from 'vitest';» مع تعليق «// Example using Vitest» قبل اختبار userSchema."
     }
   ]
 }

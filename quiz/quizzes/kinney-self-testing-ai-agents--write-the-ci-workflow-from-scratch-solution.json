@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«افتح `.github/workflows/main.yml`. يعمل سير العمل عند كل `push` و`pull_request` ويطلب فقط `contents: read`.»"
+    },
+    {
+      "id": "pipeline-jobs",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم مهمة في خط الأنابيب الذي يبنيه الحل؟",
+      "options": [
+        "أربع مهام",
+        "ثلاث مهام",
+        "خمس مهام",
+        "مهمتان"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة «main.yml: the three-job pipeline (خط الأنابيب ثلاثي المهام)»، وتفصل بين ما يمكن تحليله محليًا وتشغيل CI الحقيقي."
     }
   ]
 }

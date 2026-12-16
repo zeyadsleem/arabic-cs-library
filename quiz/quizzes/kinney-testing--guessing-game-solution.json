@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«نريد أيضًا أن نتأكد من أننا نعيد كل شيء بعد كل اختبار. هذا احترازي في معظمه. لكنه ممارسة جيدة.»"
+    },
+    {
+      "id": "stub-random-hook",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ خُطّاف يُثبَّت Math.random في الحل؟",
+      "options": [
+        "afterAll",
+        "beforeAll",
+        "afterEach",
+        "beforeEach"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الشيفرة «beforeEach(() => {»، وفيها تُثبَّت القيمة المُعادة من Math.random كي يمكن الاختبار عليها."
     }
   ]
 }
