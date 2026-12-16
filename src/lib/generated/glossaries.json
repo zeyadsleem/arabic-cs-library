@@ -35303,7 +35303,7 @@
       },
       {
         "en": "corollary",
-        "ar": "نتيجة",
+        "ar": "اللازمة",
         "firstPage": "ch01-what-is-a-proof--sec-axiomatic-method",
         "firstSection": "1.3"
       },
@@ -50394,7 +50394,7 @@
       },
       {
         "en": "clause",
-        "ar": "جملة",
+        "ar": "عبارة",
         "firstPage": "basic",
         "firstSection": "1",
         "note": "shares the word with statement, told apart by the qualifier: جملة WHERE"
@@ -51978,7 +51978,7 @@
       },
       {
         "en": "clause",
-        "ar": "جملة",
+        "ar": "كتلة",
         "firstPage": "beazley--index",
         "firstSection": "The WHERE Block (كتلة WHERE)",
         "note": "shares the word with statement, told apart by the qualifier; the page's own gloss is (clause)"
@@ -52710,7 +52710,7 @@
       },
       {
         "en": "clause",
-        "ar": "جملة",
+        "ar": "بند",
         "firstPage": "walkthrough--index",
         "firstSection": "What elements does a SQL query have? (ما العناصر التي يتكوّن منها استعلام SQL؟)"
       },

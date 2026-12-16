@@ -486,5 +486,23 @@
       "fast file system (FFS)"
     ],
     "reason": "one term, written with and without its acronym in the English string"
+  },
+  {
+    "course": "500-lines",
+    "ar": "معاملات",
+    "en": [
+      "parameters",
+      "transactions"
+    ],
+    "reason": "the two never share a page - transactions on the dagoba and functionalDB chapters, parameters on the six that teach functions - so no reader meets the ambiguity inside one chapter, and the standard's parameter = معامل is what the plural follows"
+  },
+  {
+    "course": "db-design",
+    "ar": "صف",
+    "en": [
+      "row",
+      "tuple"
+    ],
+    "reason": "the book says they are one thing and cross-references itself: row (الصف) points at tuple, and tuple (الصف) is glossed as the technical name for the row or record"
   }
 ]
