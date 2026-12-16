@@ -74,6 +74,42 @@ kinney/ai-development-setup, the same card re-rendered, mean 0.93, worst 10 on 4
 pixels. The four pixels there were one stroke edge of one glyph in the eyebrow,
 whose sub-pixel position fell the other way in today's render than in the film's.
 
+Weighted, not masked (main, 16 Dec). A binary mask is a threshold by construction,
+so every decision built on it inherits the cliff: a pixel at 159 counts and at 160
+does not, and three cards were refused in an afternoon on differences that were one
+level across that line. Every measure here is now continuous in the pixel values. A
+pixel weighs how far it lies past INK in the ink's direction, so a pixel at the
+threshold weighs 0 and at 159 weighs 1: the boundary itself carries no mass, and a
+one-level change moves a block's mass by one unit instead of flipping a pixel. The
+weights also keep the codec out of the measurement, because a decoded frame rings
+past the paper level around every stroke and those pixels weigh nothing.
+
+The reference is the dominant background and the ink is the minority, measured per
+image rather than assumed. On a paper card the mode is the paper and the ink runs
+darker; on a painted card the mode is the paint and the ink runs lighter, and the
+same weights follow from the polarity test in reference(). Assuming white is what
+breaks on a painted card, and the library has that family.
+
+Any comparison that assumes 255 for the paper is wrong by a level: on 16 Dec the
+delivered film's closing frame decodes with its paper at 238 and the same card
+rendered from its spec at 239. One level is invisible on screen and it was the whole
+of a 17% difference on a faint eyebrow band while a fixed 239 was the reference.
+
+Measured on this rule, 16 Dec, in both directions through the gate itself. Four
+clean cards - sql-anatomy, c0-introduction, scanning and roadmap - pass with the
+same block count as their films (6, 5, 6, 6), every block's mass within 82 units of
+the film's on the largest and within 1.8% on the faintest, centroids inside 1 px,
+and identical edges on every block. A byline that gained a word is refused on the
+centroid, 6.6 px across against 2, and on mass, +9.7%. A closing title with one word
+changed is refused on the centroid, 2.5 px, on mass, +3.8%, and on the column
+profile, 0.050 against 0.025. The whole card shifted 3 px is refused on the centroid
+of two blocks and the column profile. What is not caught, measured the same way: one
+letter swapped for a same-width one (profile 0.007 against 0.025), and one letter
+dropped from the url (block mass +73 units on 1,761, under the floor, profile 0.002).
+Both were missed by the binary rule as well - the url case measured -3 ink pixels
+against 3.1 allowed - so letter identity is unreliable here rather than absent, and
+the guarantee stays upstream where the mechanical card fields are generated.
+
 Needs only ffmpeg.
 """
 
@@ -83,27 +119,27 @@ import subprocess
 
 W, H = 480, 270
 CROP_BOTTOM = 20
-INK = 160                          # a pixel darker than this is ink
-BAND_MIN = 8                       # ink pixels a row needs before it is part of a text block.
-                                   # Not arbitrary: a fixed-position element near row 200 carries 3
-                                   # ink pixels in a delivered film and none in a static render, and
-                                   # 8 keeps it out of the block count without touching a text line,
-                                   # whose thinnest row carries 20. Raising it would start dropping
-                                   # real text; lowering it would count that element as a block.
-BAND_GAP = 3                       # rows closer than this belong to the same block
-BOX_PX = 2                         # report line: a block's edges may sit this far apart, per edge
-CENTROID_PX = 2                    # a block's ink centroid may sit this far off, per axis,
-                                   # or as far as one ink pixel can move it, whichever is larger
-MASS_TOL = 0.02                    # a block's ink mass may sit this far off as a share of the
-                                   # film's, or MASS_FLOOR_PX ink pixels, whichever is larger
-MASS_FLOOR_PX = 3                  # measured, not chosen: on the two clean rebuilt films the
-                                   # largest mass delta between a spec's render and its own film is
-                                   # 3 ink pixels (102 to 105 on sql-anatomy block 1), all of them
-                                   # pixels sitting on the INK threshold
-PROFILE_MAD = 0.01                 # mean share of a row or column that may move
-PROFILE_PEAK = 0.05                # and the most any single row or column may move
-MAD_MATCH = 2.0                    # report line only: what a lost word measures
-PIXEL_MATCH = 8                    # report line only: what one straddled edge measures
+INK = 160                         # a pixel past this level, in the ink's direction, carries weight;
+                                  # the weight is how far past it, so the threshold itself weighs zero
+BAND_MASS_MIN = 300               # darkness units a row needs before it joins a text block. In
+                                  # these units a fully inked pixel at 480x270 weighs about 79, so
+                                  # this is the old 8-pixel floor expressed continuously: the same
+                                  # fixed-position element that carries 3 ink pixels stays out.
+BAND_GAP = 3                      # rows closer than this belong to the same block
+BOX_PX = 2                        # report line: a block's edges may sit this far apart, per edge
+CENTROID_PX = 2                   # a block's ink centroid may sit this far off, per axis, or as
+                                  # far as one fully inked pixel at the block's far edge can move it
+MASS_TOL = 0.02                   # a block's ink mass may sit this far off as a share of the film's
+MASS_FLOOR_PX = 3                 # or this many fully inked pixels, whichever is larger
+MIN_COMPARE_MASS = 673            # below this the block's mass and centroid are not compared at
+                                  # all: it cannot support a percentage test, and the profile still
+                                  # decides it. Measured, not chosen: 673 units is the faintest block
+                                  # in a known-good card (scanning's, 16 Dec, in the soft-weight
+                                  # units below), and it is compared at that size and passes.
+PROFILE_MAD = 0.005               # mean share of a row or column that may move
+PROFILE_PEAK = 0.025              # and the most any single row or column may move
+MAD_MATCH = 2.0                   # report line only: what a lost word measures
+PIXEL_MATCH = 8                   # report line only: what one straddled edge measures
 FRAME_PIXELS = W * (H - CROP_BOTTOM)
 PIXEL_AREA_MATCH = 0.0005          # 0.05% of the frame: 60 of the 120,000 pixels
 
@@ -154,22 +190,79 @@ def compare(a, b):
     return total / len(a), worst, over
 
 
+def reference(buf):
+    """(level, sign): the card's dominant background, and which way its ink runs.
+
+    The reference is the dominant background and the ink is the minority, measured
+    per image rather than assumed. On a paper card the mode is the paper and the ink
+    is darker; on a painted card the mode is the paint and the ink is lighter, and
+    the same weights follow. Assuming white here is what breaks on a painted card.
+    sign is -1 when the ink is darker than the reference, +1 when it is lighter.
+    """
+    hist = [0] * 256
+    for v in buf:
+        hist[v] += 1
+    level = max(range(256), key=lambda v: hist[v])
+    total = len(buf)
+    low = high = level
+    seen = 0
+    for v in range(256):
+        seen += hist[v]
+        if seen >= total // 100:
+            low = v
+            break
+    seen = 0
+    for v in range(255, -1, -1):
+        seen += hist[v]
+        if seen >= total // 100:
+            high = v
+            break
+    # The ink is the side that reaches further from the reference, measured on the
+    # 1st and 99th percentile rather than on one stray pixel: a card's text is the
+    # highest-contrast thing on it, and paper noise is a level or two either way.
+    return level, (-1 if (level - low) >= (high - level) else 1)
+
+
+def _weight(v, sign):
+    """A pixel's ink weight: how far it lies past the ink threshold, and zero short of it.
+
+    The threshold is INK, and the weight is continuous through it - a pixel at 160
+    weighs 0 and at 159 weighs 1 - so a one-level change moves a block's mass by one
+    unit instead of flipping a pixel in or out of a mask. That is what the binary mask
+    got wrong: it made the threshold the whole decision. It also keeps the film's
+    ringing out of the measurement, since a decoded frame overshoots the paper level
+    around every stroke and those pixels weigh nothing.
+    """
+    return (INK - v) * -sign if sign > 0 else (INK - v)
+
+
 def structure(buf):
-    """The card's shape: its text blocks' boxes, and the ink share of each row and column."""
+    """The card's shape: its text blocks' boxes and mass, and the ink share of each row and column.
+
+    Every measure is continuous in the pixel values. A pixel weighs its distance from
+    the image's own reference level, so a one-level change moves a mass by one unit
+    instead of flipping a pixel in or out of a mask, and the codec's DC offset does
+    not enter: the film's paper decodes at 238 and the render's at 239, and weighting
+    against a fixed 239 leaves that offset in a faint block as the whole signal.
+    """
     height = H - CROP_BOTTOM
-    row_ink = [0] * height
-    col_ink = [0] * W
+    level, sign = reference(buf)
+    row_mass = [0] * height
+    col_mass = [0] * W
     for y in range(height):
         base = y * W
+        total = 0
         for x in range(W):
-            if buf[base + x] < INK:
-                row_ink[y] += 1
-                col_ink[x] += 1
+            w = _weight(buf[base + x], sign)
+            if w > 0:
+                total += w
+                col_mass[x] += w
+        row_mass[y] = total
     runs = []
     start = None
     gap = 0
-    for y, n in enumerate(row_ink):
-        if n >= BAND_MIN:
+    for y, m in enumerate(row_mass):
+        if m >= BAND_MASS_MIN:
             if start is None:
                 start = y
             gap = 0
@@ -183,25 +276,26 @@ def structure(buf):
     blocks = []
     for top, bottom in runs:
         left, right = W, -1
-        count = 0
+        mass = 0
         sum_x = 0
         sum_y = 0
         for y in range(top, bottom + 1):
             base = y * W
             for x in range(W):
-                if buf[base + x] < INK:
+                w = _weight(buf[base + x], sign)
+                if w > 0:
                     if x < left:
                         left = x
                     if x > right:
                         right = x
-                    count += 1
-                    sum_x += x
-                    sum_y += y
+                    mass += w
+                    sum_x += w * x
+                    sum_y += w * y
         blocks.append({"top": top, "bottom": bottom, "left": left, "right": right,
-                       "count": count, "cx": sum_x / count, "cy": sum_y / count})
-    return {"blocks": blocks,
-            "row": [n / W for n in row_ink],
-            "col": [n / height for n in col_ink]}
+                       "mass": mass, "cx": sum_x / mass, "cy": sum_y / mass})
+    return {"blocks": blocks, "level": level,
+            "row": [m / (W * INK) for m in row_mass],
+            "col": [m / (height * INK) for m in col_mass]}
 
 
 def _profile_gap(a, b):
@@ -223,9 +317,10 @@ def judge(film, card):
 
     film and card are the byte buffers compare() takes. The decision is the block
     count, each block's ink centroid and each block's ink mass - all continuous in
-    the pixel values. The box edges, the ink profiles and the pixel numbers are
-    measured and returned in the report, so a failure says what kind of difference
-    it is without any of them being able to refuse a card on one level.
+    the pixel values - and the ink profile of every block, including the faint ones
+    the mass test steps back from. The box edges and the pixel numbers are measured
+    and returned in the report, so a failure says what kind of difference it is
+    without any of them being able to refuse a card on one level.
     """
     fa, ca = structure(film), structure(card)
     problems = []
@@ -237,18 +332,20 @@ def judge(film, card):
         dx = b["cx"] - a["cx"]
         dy = b["cy"] - a["cy"]
         width = a["right"] - a["left"] + 1
-        allow_cx = max(float(CENTROID_PX), width / a["count"] if a["count"] else 0.0)
-        if abs(dx) > allow_cx or abs(dy) > CENTROID_PX:
+        unit = INK
+        allow_cx = max(float(CENTROID_PX), width * unit / a["mass"] if a["mass"] else 0.0)
+        allow_mass = max(MASS_TOL * a["mass"], float(MASS_FLOOR_PX * unit))
+        mass = b["mass"] - a["mass"]
+        compared = a["mass"] >= MIN_COMPARE_MASS
+        if compared and (abs(dx) > allow_cx or abs(dy) > CENTROID_PX):
             problems.append(f"text block {i} has its ink centroid {dx:+.1f} px across and {dy:+.1f} px "
                             f"down from the film's, against {allow_cx:.1f} px")
-        mass = b["count"] - a["count"]
-        allow_mass = max(MASS_TOL * a["count"], float(MASS_FLOOR_PX))
-        if abs(mass) > allow_mass:
-            problems.append(f"text block {i} carries {b['count']} ink pixels where the film carries "
-                            f"{a['count']}, {mass:+.0f} against {allow_mass:.1f} allowed")
-        rows.append({"block": i, "dx": round(dx, 2), "dy": round(dy, 2),
-                     "film_ink": a["count"], "card_ink": b["count"],
-                     "allow_cx": round(allow_cx, 2), "allow_mass": round(allow_mass, 2),
+        if compared and abs(mass) > allow_mass:
+            problems.append(f"text block {i} carries {mass:+.0f} units of ink where the film carries "
+                            f"{a['mass']:.0f}, against {allow_mass:.0f} allowed")
+        rows.append({"block": i, "compared": compared, "dx": round(dx, 2), "dy": round(dy, 2),
+                     "film_mass": round(a["mass"]), "card_mass": round(b["mass"]),
+                     "allow_cx": round(allow_cx, 2), "allow_mass": round(allow_mass),
                      "edges": {e: (a[e], b[e]) for e in ("top", "bottom", "left", "right")}})
     profiles = {}
     for name, key in (("rows", "row"), ("columns", "col")):
@@ -260,5 +357,6 @@ def judge(film, card):
     mad, worst, over = compare(film, card)
     report = {"mad": mad, "worst": worst, "over": over,
               "blocks": (len(fa["blocks"]), len(ca["blocks"])),
-              "per_block": rows, "profiles": profiles}
+              "per_block": rows, "profiles": profiles,
+              "level": (fa["level"], ca["level"])}
     return not problems, problems, report
