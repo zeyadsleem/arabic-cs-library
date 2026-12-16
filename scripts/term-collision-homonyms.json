@@ -432,5 +432,59 @@
       "pset"
     ],
     "reason": "pset is the course's own abbreviation of problem set and both are glossed on the calendar"
+  },
+  {
+    "course": "ostep",
+    "ar": "سجلّات",
+    "en": [
+      "journaling",
+      "registers"
+    ],
+    "reason": "Arabic uses سجلّات for both a register in the CPU and a journal on disk, and the two chapters gloss their own; neither word has another form here"
+  },
+  {
+    "course": "ostep",
+    "ar": "فضاء عناوين",
+    "en": [
+      "address space",
+      "address spaces"
+    ],
+    "reason": "one term entered twice, singular and plural, and the same chapter writes both; the name is the same name"
+  },
+  {
+    "course": "ostep",
+    "ar": "قائمة الانتظار متعددة المستويات",
+    "en": [
+      "MLFQ",
+      "multi-level feedback queue"
+    ],
+    "reason": "MLFQ is the book's abbreviation of the multi-level feedback queue, written in full in the scheduling chapter and short in the MLFQ chapter"
+  },
+  {
+    "course": "ostep",
+    "ar": "مخزن الترجمة الجانبي",
+    "en": [
+      "TLB",
+      "translation-lookaside buffer (TLB)"
+    ],
+    "reason": "the abbreviation and the spelled-out buffer, each on its own page, and the spelled-out row carries the acronym inside its own English string"
+  },
+  {
+    "course": "ostep",
+    "ar": "مدقق نظام الملفات",
+    "en": [
+      "file system checker",
+      "file system checker (fsck)"
+    ],
+    "reason": "one term, written with and without the tool's name in the English string"
+  },
+  {
+    "course": "ostep",
+    "ar": "نظام الملفات السريع",
+    "en": [
+      "fast file system",
+      "fast file system (FFS)"
+    ],
+    "reason": "one term, written with and without its acronym in the English string"
   }
 ]
