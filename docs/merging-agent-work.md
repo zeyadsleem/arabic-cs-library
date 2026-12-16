@@ -103,3 +103,13 @@ clip; that is a separate comparison against the served bytes.
 ## When a patch does not apply
 
 A patch cut against an older base usually applies anyway. If it does not, do not hand-resolve it into shape: ask the author for a patch cut against the current main, or apply it with `git am` and report the hunk that failed. A hand resolution of someone else's diff is a claim about their intent that you cannot check.
+
+## Prove the local base before a rebase
+
+Before a rebase, a cherry-pick or a bundle fetch, run `git fetch` and compare your local
+pointer with `git ls-remote origin refs/heads/main`. Never act on a local pointer you have
+not compared: a stale `main` makes `git rebase main` answer "Current branch is up to date"
+and do nothing, which reads as a fact about the tree when it is a fact about your copy. On
+16 December a stale local main turned a rebase of a 480-file deletion into a no-op; the
+work landed only because the pointer was checked and the commit cherry-picked onto the
+verified base instead.
