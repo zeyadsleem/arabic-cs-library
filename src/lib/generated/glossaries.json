@@ -52712,7 +52712,8 @@
         "en": "clause",
         "ar": "بند",
         "firstPage": "walkthrough--index",
-        "firstSection": "What elements does a SQL query have? (ما العناصر التي يتكوّن منها استعلام SQL؟)"
+        "firstSection": "What elements does a SQL query have? (ما العناصر التي يتكوّن منها استعلام SQL؟)",
+        "note": "the book does not use this term in its prose yet; it takes the library word so the row and the pages cannot disagree when it does"
       },
       {
         "en": "clue",
