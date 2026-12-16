@@ -3,7 +3,7 @@
  "book": "use-the-index-luke",
  "title": "sql-anatomy-the-leaf-nodes",
  "provenance": {
-  "page": "content-src/use-the-index-luke/sql-anatomy-the-leaf-nodes.md",
+  "page": "content/use-the-index-luke/sql-anatomy-the-leaf-nodes--index.md",
   "reconstructed": "closing-card only",
   "read_from": "use-the-index-luke--sql-anatomy-the-leaf-nodes.mp4 at 154.4 s, the clip's last frame",
   "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."

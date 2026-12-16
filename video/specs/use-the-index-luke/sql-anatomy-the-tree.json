@@ -3,7 +3,7 @@
  "book": "use-the-index-luke",
  "title": "sql-anatomy-the-tree",
  "provenance": {
-  "page": "content-src/use-the-index-luke/sql-anatomy-the-tree.md",
+  "page": "content/use-the-index-luke/sql-anatomy-the-tree--index.md",
   "reconstructed": "closing-card only",
   "read_from": "use-the-index-luke--sql-anatomy-the-tree.mp4 at 157.5 s, the clip's last frame",
   "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."

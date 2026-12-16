@@ -165,7 +165,7 @@
   }
  ],
  "provenance": {
-  "page": "content-src/effective-go/formatting.md",
+  "page": "content/effective-go/formatting--index.md",
   "page_commit": "5964f7d82a56a3e1718757e96bdc4bf43c4ac849",
   "narration_source": "Achird reading of the narration text in this spec"
  },

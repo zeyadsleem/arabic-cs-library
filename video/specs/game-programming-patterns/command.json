@@ -163,7 +163,7 @@
     }
   ],
   "provenance": {
-    "page": "content-src/game-programming-patterns/command.md",
+    "page": "content/game-programming-patterns/command--index.md",
     "narration_source": "Achird reading of the narration text in this spec"
   },
   "version": 1
