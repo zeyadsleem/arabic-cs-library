@@ -63,6 +63,43 @@ The author of that bundle reverted the two courses they expected to break and co
 
 If a checkout cannot have `static/media`, do not run the import or build scripts at all: edit the sources and generate only what the edit needs, then say in the commit that the rest of the chain was not run. `node scripts/build-content.mjs` alone reads `content/` and writes `src/lib/generated/`; it does not delete a page.
 
+## Release states and video handoffs
+
+Name the state in each handoff. These four states are different:
+
+- **Committed:** the change has a commit in the builder's checkout or branch.
+- **Merged:** the change is in the intended integration tree; that tree may still be local.
+- **Pushed:** the intended remote branch has been checked and contains the change. A local branch named `main` is not proof.
+- **Deployed:** the published release has been checked and traced to the source commit. Do not call work live or done before that check unless the report explicitly says what remains.
+
+Three rules follow from that, and this repository has broken each of them.
+
+A clip is not handed over for rowing until the spec that reproduces its card is
+on `main`. The spec patch and the row patch travel together, or the row waits.
+Before handing a clip over, verify the spec at the verified remote tip,
+including the page it claims, and include that tip, spec path and page in the
+handoff. A commit on a builder's branch is not proof. If the spec is not on
+`main`, hand over its patch for the current main first and hold the clip.
+
+A builder hands a patch to the deploy agent and never describes a commit on
+their own branch as available. The deploy agent is the only pusher, so "it is on
+my branch" is the Committed state and nothing more. On 16 December the pipeline
+owner rebuilt four specs from films and every one of them reached `main` as a
+patch, which is the shape that works.
+
+A served row must have a spec on `main` claiming its page, or be listed in
+`video/rows-without-specs.tsv` with a reason. That list may only fall. It rises
+only if someone knowingly breaks the rule above, and that is a defect to fix
+rather than a state to record: if the spec is on `main` before a clip is handed
+over, no new entry has a legitimate reason to appear. The entries on it are the
+debt, and they fall as the specs are written. On 16 December four reconstructed
+specs took the list from 56 to 52, and the rise that preceded it - 52 to 56 as
+four films were wired ahead of their specs - is the thing the first rule now
+prevents.
+
+A passing row-to-spec check does not prove that the spec reproduces the served
+clip; that is a separate comparison against the served bytes.
+
 ## When a patch does not apply
 
 A patch cut against an older base usually applies anyway. If it does not, do not hand-resolve it into shape: ask the author for a patch cut against the current main, or apply it with `git am` and report the hunk that failed. A hand resolution of someone else's diff is a claim about their intent that you cannot check.

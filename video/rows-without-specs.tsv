@@ -1,17 +1,16 @@
 # pages that carry a video and have no spec under video/specs.
 # The gate fails on a page without a spec that is missing from here, and on an entry
-# that has gained a spec. The list moves in both directions, and every change names
-# its reason: an entry is added when a page loses its only spec, and an entry comes
-# back when it was removed on a premise the gate does not share. On 15 Dec
-# /book/better-auth/getting-started/index/ came back for exactly that reason - a
-# closing-card-only spec claims nothing, because it cannot render the clip.
-# On 16 Dec the fourteen rows wired from the upload list are named here: the films were
-# delivered by the producing agents and no spec for them is in this tree, so the hole is
-# recorded rather than closed with a spec this agent did not write.
-# On 16 Dec the two mathematics films wired from the archive are named here too: they were
-# delivered by the producing agent and no spec for them is in this tree.
-# On 16 Dec the two rows wired with the re-cut map are named here for the same reason: the
-# films were delivered by the producing agent and no spec for them is in this tree.
+# that has gained a spec. This list may only fall. An entry here is debt, and it is paid
+# down by writing the spec, not by adding another one: a clip is not wired before the
+# spec that reproduces its card is on main, so no new entry has a legitimate reason to
+# appear. An entry that would have to be added is a defect to fix, not a state to record.
+# On 15 Dec /book/better-auth/getting-started/index/ came back for exactly that reason - a
+# closing-card-only spec claims nothing, because it cannot render the clip - and it is
+# debt like the rest, not permission to add more.
+# The entries below were wired before their specs existed: fourteen from the upload list,
+# two mathematics films from the archive, two more with the re-cut map, all on 16 Dec.
+# They fall as the specs are written; on 16 Dec four reconstructed specs took this list
+# from 56 to 52, and the rise that preceded them is the thing the rule above prevents.
 /book/backend-first-principles/caching/invalidation-and-tradeoffs/
 /book/backend-first-principles/concurrency/event-loops/
 /book/backend-first-principles/concurrency/green-threads/

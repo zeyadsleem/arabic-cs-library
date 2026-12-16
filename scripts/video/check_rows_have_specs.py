@@ -173,8 +173,9 @@ def main(argv=None):
     if args.write_baseline:
         with open(BASELINE, "w", encoding="utf-8") as fh:
             fh.write("# pages that carry a video and have no spec under video/specs.\n")
-            fh.write("# This list may only shrink: the gate fails on an entry that gains a spec,\n")
-            fh.write("# and on a page without a spec that is missing from it.\n")
+            fh.write("# This list may only fall: the gate fails on an entry that gains a spec,\n")
+            fh.write("# and on a page without a spec that is missing from it. An entry here is\n")
+            fh.write("# debt paid down by writing the spec, never by adding another page.\n")
             for site in unclaimed:
                 fh.write(site + "\n")
         print("wrote %s with %d page(s)" % (os.path.relpath(BASELINE, REPO), len(unclaimed)))
