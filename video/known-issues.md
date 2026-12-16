@@ -1424,3 +1424,39 @@ Both mistakes have the same cure: enumerate the whole population first - every c
 card in every spec, recursively - and apply the test to all of it, rather than starting
 from the cases that already look wrong. video/cc-deed-uri-gap.tsv is the enumeration that
 was missing, and scripts/check-licence-cards.py now walks the whole tree the same way.
+
+## The licence version can live in the link rather than the sentence (15 Dec)
+
+Two books name their licence in words without naming its version, and carry the
+version in the URL beside it. 500-lines' LICENSE.md reads "Creative Commons
+Attribution license" and links `http://creativecommons.org/licenses/by/3.0/`;
+open-data-structures' COPYING reads "released under a Creative Commons Attribution
+license" and then gives `http://creativecommons.org/licenses/by/2.5/ca/`. Both were
+recorded as "version not established" by a reader who grepped the prose, and the
+next step from there is a card that prints no deed at all.
+
+A CC deed URL encodes the version and the port, so the link is the evidence, not a
+footnote to it. Read the sentence and the link before calling a version unknown. The
+reverse is also true: a deed cut from an unconfirmed version opens a licence the book
+was not published under, which is why the version has to come from the source rather
+than from the row's habit.
+
+## A fetcher's silence is not the source's silence (15 Dec)
+
+Six rows could not be read with a page fetcher. Two of them were ordinary pages that
+had the answer: a YouTube playlist whose text arrives only once the shell renders, and
+a Springer chapter behind a bot wall whose "Rights and permissions" section states
+CC BY 4.0 in plain sight. Read in a browser, both answered in a minute.
+
+So "the source says nothing about reuse" is a finding only when the reader could see
+the page. Where a fetcher returns a stub, a truncated body or a bot wall, the honest
+state is "not read yet", and the row's family cell stays empty. That distinction is
+the whole value of an empty cell: it counts what nobody has read instead of quietly
+treating an unread row as clean.
+
+backend-first-principles is the worked case in the other direction. Its playlist page
+was read in a browser and carries 3,138 characters of text - title, channel, view
+count, one-sentence description - with no licence, copyright or © line anywhere, and
+YouTube gives a channel no licence field to fill. That is evidenced silence, and the
+54 cards printing المصدر لا يذكر ترخيصًا rest on it. The other nine silent books have
+not had the same treatment.

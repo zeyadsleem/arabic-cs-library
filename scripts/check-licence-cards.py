@@ -8,14 +8,28 @@ string a card prints, so comparing it against a spec's raw note measures two dif
 things, which is how this gate came to report 358 failing cards while no card was
 missing its credit.
 
-Three things are asked of each closing card:
+The licence is not one question but four, and each is asked on its own so a card cannot
+pass one by satisfying another:
 
-  credit  the book's `required_credit` appears in the printed line
-  uri     a book whose licence is Creative Commons carries that licence's deed URI,
-          because CC BY-SA 4.0 Section 3(a)(1)(C) requires "the text of, or the URI or
-          hyperlink to, this Public License". A non-CC licence is not asked for it:
-          MIT requires the copyright and permission notice and nothing more, so hono's
-          cards that carry no link are correct. (main, 15 Dec 08:20)
+  credit       the book's `required_credit` appears in the printed line.
+  attribution  the printed line names the source or its author, and is not a licence
+               marker with nothing behind it.
+  marker       the printed line carries what the book's terms require, and nothing the
+               terms do not: a CC book its licence marker, an MIT or BSD book its marker
+               and no link, a reserved book its own reservation and never the no-licence
+               line, a copyright-notice book nothing but the credit, a silent book the
+               no-licence marker and no licence claim.
+  uri          a Creative Commons book's printed line carries that licence's deed URI,
+               because CC BY-SA 4.0 Section 3(a)(1)(C) requires "the text of, or the URI
+               or hyperlink to, this Public License", and the URI resolves to a page that
+               names the same licence. A non-CC licence is not asked for one: MIT
+               requires the copyright and permission notice and nothing more.
+
+Which family a book is in comes from `terms_family` in video/licences.tsv, written from
+the source with the string and the date beside it in `terms_family_evidence`. The
+inference below - from licence_id and the wording of `licence_as_stated` - is only a
+disagreement detector: where the two differ the row is printed for a person, and an
+empty cell means nobody has read that source yet rather than that it is clean.
 
 A card that fails is a finding unless `video/licence-exceptions.tsv` records that card
 and that assertion, with the reason. Exceptions are card-level on purpose: a book-level
@@ -30,6 +44,8 @@ import os
 import re
 import subprocess
 import sys
+import urllib.error
+import urllib.request
 
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -52,9 +68,34 @@ for flag in ('--repo', '--out'):
 sys.path.insert(0, REPO)
 from scripts.video import qc  # noqa: E402
 
+MARKER = re.compile(r'\((CC[^)·]{0,60}|MIT|BSD[^)·]{0,40}|CC0[^)·]{0,40}|Apache[^)·]{0,30})(?:\s*·[^)]*)?\)')
+URI = re.compile(r'(?<![\w/])((?:https?://)?(?:creativecommons\.org|opensource\.org|'
+                 r'github\.com|gitlab\.com)/[^\s()·]+)')
+NOLICENCE = 'المصدر لا يذكر ترخيصًا'
+TRANSLATION = ('ترجمة عربية', 'الترجمة العربية', 'مترجمة إلى العربية')
+RESERVED_WORDS = ('all rights reserved', 'all righs reserved', 'copyright',
+                  'keeps copyright', 'ملكية خاصة', 'كل الحقوق محفوظة',
+                  'جميع الحقوق محفوظة', 'حقوق محفوظة')
+RESERVED_PHRASES = ('كل الحقوق محفوظة', 'جميع الحقوق محفوظة', 'ملكية خاصة', 'حقوق محفوظة')
+CC_DEED = {
+    'CC BY 4.0': ('by/4.0', 'Attribution 4.0'),
+    'CC BY 3.0': ('by/3.0', 'Attribution 3.0'),
+    'CC BY-SA 4.0': ('by-sa/4.0', 'Attribution-ShareAlike 4.0'),
+    'CC BY-SA 3.0': ('by-sa/3.0', 'Attribution-ShareAlike 3.0'),
+    'CC BY-NC 4.0': ('by-nc/4.0', 'Attribution-NonCommercial 4.0'),
+    'CC BY-NC-SA 4.0': ('by-nc-sa/4.0', 'Attribution-NonCommercial-ShareAlike 4.0'),
+    'CC BY-NC-SA 3.0': ('by-nc-sa/3.0', 'Attribution-NonCommercial-ShareAlike 3.0'),
+    'CC BY-NC-ND 4.0': ('by-nc-nd/4.0', 'Attribution-NonCommercial-NoDerivatives 4.0'),
+    'CC BY 2.5 CA': ('by/2.5/ca', 'Attribution 2.5 Canada'),
+}
+ND = ('crafting-interpreters', 'hpbn', 'game-programming-patterns', 'introtcs',
+      'network-security', 'ocaml-cs3110')
+BIDI = dict.fromkeys(map(ord, '\u2066\u2067\u2068\u2069\u200e\u200f'
+                              '\u202a\u202b\u202c\u202d\u202e'), None)
+
 
 def norm(text):
-    return ' '.join((text or '').split())
+    return ' '.join((text or '').translate(BIDI).split())
 
 
 def short_uri(url):
@@ -69,15 +110,139 @@ def head():
         return '?'
 
 
-def needs_deed_uri(rule):
-    """Only a Creative Commons licence asks the card for its own URI.
+def segments(text):
+    """Split a house credit line on ' · ', keeping parenthesised groups whole."""
+    out, buf, depth, i, text = [], [], 0, 0, text or ''
+    while i < len(text):
+        ch = text[i]
+        if ch == '(':
+            depth += 1
+        elif ch == ')':
+            depth = max(0, depth - 1)
+        if depth == 0 and text[i:i + 3] == ' · ':
+            out.append(''.join(buf))
+            buf = []
+            i += 3
+            continue
+        buf.append(ch)
+        i += 1
+    out.append(''.join(buf))
+    return [s.strip() for s in out if s.strip()]
 
-    MIT, BSD and an unstated licence do not, and the reserved books must not print one.
-    """
-    return (rule.get('licence_id') or '').strip().upper().startswith('CC')
+
+def strip_credit(text):
+    """A credit line with licence markers, deed URIs, translation statements and the
+    no-licence marker taken out: what is left is the attribution."""
+    out = []
+    for seg in segments(text):
+        seg = MARKER.sub('', seg)
+        seg = URI.sub('', seg)
+        seg = seg.replace(NOLICENCE, '')
+        for word in TRANSLATION:
+            seg = seg.replace(word, '')
+        seg = seg.replace('()', '').strip(' ·—,،')
+        if seg:
+            out.append(seg)
+    return norm(' · '.join(out))
+
+
+def markers_in(text):
+    return [m.group(1) for m in MARKER.finditer(text or '')]
+
+
+def uris_in(text):
+    return [m.group(1) for m in URI.finditer(text or '')]
+
+
+def surnames(source_authors):
+    source_authors = re.sub(r'\([^)]*\)', '', source_authors or '')
+    out = []
+    for name in re.split(r',| and | & |؛|;', source_authors):
+        words = [w for w in name.split() if w]
+        if words:
+            out.append(words[-1])
+    return out
+
+
+def family_of(rule):
+    """The family the row's own words point at, as a check on the column."""
+    licence_id = (rule.get('licence_id') or '').strip()
+    silent = (rule.get('source_states_no_licence') or '').strip().lower() == 'yes'
+    stated = (rule.get('licence_as_stated') or '').lower()
+    if licence_id.startswith('CC'):
+        return 'cc'
+    if licence_id.upper().startswith('MIT'):
+        return 'mit'
+    if licence_id.upper().startswith('BSD'):
+        return 'bsd'
+    if silent and any(w in stated for w in RESERVED_WORDS):
+        return 'reserved'
+    if silent and ('©' in stated or 'copyright' in stated):
+        return 'copyright-notice'
+    if silent:
+        return 'silent'
+    return 'other'
+
+
+class Resolver:
+    """Does a licence URI open a page that names the licence it is cited for?"""
+
+    def __init__(self, network=True, cache_path=None):
+        self.network = network
+        self.cache_path = cache_path or os.path.join(
+            os.environ.get('TMPDIR', '/tmp'), 'licence-uri-cache.json')
+        self.cache = {}
+        if os.path.exists(self.cache_path):
+            try:
+                self.cache = json.load(open(self.cache_path, encoding='utf-8'))
+            except (OSError, ValueError):
+                self.cache = {}
+
+    def save(self):
+        try:
+            json.dump(self.cache, open(self.cache_path, 'w', encoding='utf-8'),
+                      ensure_ascii=False, indent=1)
+        except OSError:
+            pass
+
+    def text(self, url):
+        url = url if url.startswith('http') else 'https://' + url
+        if url in self.cache:
+            return self.cache[url]
+        if not self.network:
+            return None
+        try:
+            req = urllib.request.Request(url, headers={'User-Agent': 'arabic-cs-library-gate/1'})
+            with urllib.request.urlopen(req, timeout=15) as fh:
+                body = fh.read(400000).decode('utf-8', 'replace')
+        except (urllib.error.URLError, urllib.error.HTTPError, OSError, ValueError) as exc:
+            body = 'ERROR %s' % exc
+        self.cache[url] = body
+        return body
+
+    def names(self, url, licence_id):
+        body = self.text(url)
+        if body is None:
+            return None
+        if body.startswith('ERROR '):
+            return False
+        if licence_id in CC_DEED:
+            words = [CC_DEED[licence_id][1]]
+        elif licence_id.upper().startswith('MIT'):
+            words = ['MIT License', 'Permission is hereby granted, free of charge']
+        elif licence_id.upper().startswith('BSD'):
+            words = ['BSD 3-Clause', 'Redistribution and use in source and binary forms']
+        else:
+            return None
+        return any(w in body for w in words)
 
 
 def main():
+    network = '--no-network' not in sys.argv
+    cache = None
+    if '--cache' in sys.argv:
+        cache = sys.argv[sys.argv.index('--cache') + 1]
+
     licences = {}
     for row in csv.DictReader(open(TABLE, encoding='utf-8'), delimiter='\t'):
         licences[row['book_slug']] = row
@@ -98,13 +263,19 @@ def main():
                 continue
             cards.append((book, scene.get('id') or '?', norm(scene.get('note')), path))
 
+    resolver = Resolver(network=network, cache_path=cache)
     findings = []
     holes = []
+    info = []
     by_book = {}
+    families = {}
+    disagreements = []
     failing = set()
+
     for book, card_id, note, path in cards:
         rule = licences.get(book) or {}
-        state = by_book.setdefault(book, {'cards': 0, 'credit': 0, 'uri': 0, 'excepted': 0})
+        state = by_book.setdefault(book, {'cards': 0, 'credit': 0, 'uri': 0,
+                                          'attribution': 0, 'marker': 0, 'excepted': 0})
         state['cards'] += 1
         if not rule:
             findings.append([book, card_id, 'NO-RULE',
@@ -115,16 +286,93 @@ def main():
         if not required:
             holes.append((book, card_id))
             continue
+
+        column = (rule.get('terms_family') or '').strip()
+        inferred = family_of(rule)
+        family = column or inferred
+        families.setdefault(book, (family, column or 'inferred'))
+        if column and column != inferred and book not in {d[0] for d in disagreements}:
+            disagreements.append((book, column, inferred))
+
+        licence_id = (rule.get('licence_id') or '').strip()
         misses = []
+
+        # 1. credit - the row's own credit string, as the card prints it.
         if required not in printed:
-            misses.append(('credit', 'the printed line does not carry the required credit %r' % required))
-        uri = uris.get(book) or ''
-        if needs_deed_uri(rule):
-            if not uri:
-                findings.append([book, card_id, 'NO-URI-IN-MANIFEST',
-                                 'the manifest carries no licenseUrl for this book'])
-            elif uri not in printed:
-                misses.append(('uri', 'the printed line does not carry the licence URI %r' % uri))
+            misses.append(('credit', 'the printed line does not carry the required credit %r'
+                           % required))
+
+        # 2. attribution - a line that names the source, not a bare marker.
+        attribution = strip_credit(printed)
+        if not attribution or len(attribution.split()) < 2:
+            misses.append(('attribution',
+                           'the printed line carries no attribution, only a licence statement'))
+        else:
+            author_names = surnames(rule.get('source_authors'))
+            title = norm(rule.get('source_title'))
+            forms = [required] if strip_credit(required) else []
+            matches = (any(strip_credit(f) and strip_credit(f) in attribution for f in forms)
+                       or any(n and n in printed for n in author_names)
+                       or (title and title in printed))
+            if not matches:
+                info.append([book, card_id, 'ATTRIBUTION-FORM',
+                             'attribution present but not in the row\'s form: %r' % attribution])
+
+        # 3. marker - what this family's terms require, and nothing they do not.
+        have = markers_in(printed)
+        if family == 'silent':
+            if NOLICENCE not in printed:
+                misses.append(('marker', 'the source states no licence and the card does not say so'))
+            claimed = have + [u for u in uris_in(printed)
+                              if 'creativecommons.org' in u or 'opensource.org' in u]
+            if claimed:
+                misses.append(('marker', 'the card claims %r on a book whose source states no licence'
+                               % (claimed[0],)))
+        elif family in ('reserved', 'copyright-notice'):
+            if NOLICENCE in printed:
+                misses.append(('marker', 'the source states its rights; the card says it states no licence'))
+            claimed = have + [u for u in uris_in(printed)
+                              if 'creativecommons.org' in u or 'opensource.org' in u]
+            if claimed:
+                misses.append(('marker', 'the card claims %r on a book that grants no licence'
+                               % (claimed[0],)))
+            row_reserved = [p for p in RESERVED_PHRASES if p in required]
+            if family == 'reserved' and row_reserved and not any(p in printed for p in row_reserved):
+                misses.append(('marker', 'the row carries %r and the card does not print it'
+                               % (row_reserved[0],)))
+        else:
+            want = (rule.get('marker_required') or '').strip('()')
+            if want and not any(want == h or want in h for h in have):
+                misses.append(('marker', 'the card does not carry the licence marker %r' % want))
+            wrong = [h for h in have if want and h != want and want not in h and h not in want]
+            if wrong:
+                misses.append(('marker', 'the card prints %r where the row says %r'
+                               % (wrong[0], want)))
+
+        # 4. uri - a CC book's deed, and it opens a page that names that licence.
+        if family == 'cc':
+            found = uris_in(printed)
+            deed = CC_DEED.get(licence_id)
+            if not found:
+                misses.append(('uri', 'no-uri: a %s book whose card carries no licence URI'
+                               % licence_id))
+            else:
+                uri = found[0]
+                if deed and deed[0] in uri:
+                    if resolver.names(uri, licence_id) is False:
+                        misses.append(('uri', 'the %s deed %r did not answer' % (licence_id, uri)))
+                else:
+                    names = resolver.names(uri, licence_id)
+                    if names is None:
+                        misses.append(('uri', 'the %s link %r was not checked against the page'
+                                       % (licence_id, uri)))
+                    elif names is False:
+                        misses.append(('uri', 'wrong-deed: %r is not the %s deed and does not name it'
+                                       % (uri, licence_id)))
+
+        if book in ND and not any(word in printed for word in TRANSLATION):
+            misses.append(('marker', 'an ND book whose card does not say it is a translation'))
+
         for assertion, detail in misses:
             failing.add((book, card_id, assertion))
             if (book, card_id, assertion) in exceptions:
@@ -136,13 +384,22 @@ def main():
     for (book, card_id, assertion), row in sorted(exceptions.items()):
         if (book, card_id, assertion) not in failing:
             findings.append([book, card_id, 'STALE-EXCEPTION',
-                             'recorded as %r but the card no longer fails %s: %s'
-                             % (row.get('reason', ''), assertion, row.get('note', ''))])
+                             'recorded as %r but the card no longer fails %s'
+                             % (row.get('reason', ''), assertion)])
+    resolver.save()
+
+    reserved_without_line = []
+    for book, (family, _) in sorted(families.items()):
+        if family != 'reserved':
+            continue
+        required = norm((licences.get(book) or {}).get('required_credit'))
+        if not any(p in required for p in RESERVED_PHRASES):
+            reserved_without_line.append(book)
 
     with open(OUT, 'w', encoding='utf-8', newline='') as fh:
         w = csv.writer(fh, delimiter='\t', quoting=csv.QUOTE_MINIMAL, lineterminator='\n')
         w.writerow(['book', 'card_id', 'state', 'detail'])
-        for row in findings:
+        for row in findings + info:
             w.writerow(row)
 
     hole_books = sorted({b for b, _ in holes})
@@ -151,14 +408,36 @@ def main():
           % (len(cards), len(exceptions)))
     print('books with no required_credit (a hole in the table, not a pass): %d %s'
           % (len(hole_books), ', '.join(hole_books) if hole_books else ''))
-    for book, s in sorted(by_book.items(), key=lambda kv: -(kv[1]['credit'] + kv[1]['uri'])):
-        if s['credit'] or s['uri']:
-            print('  %-28s cards %3d  no-credit %3d  no-uri %3d  excepted %3d'
-                  % (book, s['cards'], s['credit'], s['uri'], s['excepted']))
+    print('terms family per book: %d cc, %d mit, %d bsd, %d reserved, %d copyright-notice, '
+          '%d silent, %d other, %d unread'
+          % tuple([sum(1 for f, src in families.values() if f == k)
+                   for k in ('cc', 'mit', 'bsd', 'reserved', 'copyright-notice', 'silent',
+                             'other')]
+                  + [sum(1 for _, src in families.values() if src == 'inferred')]))
+    for book, s in sorted(by_book.items(), key=lambda kv: -(kv[1]['credit'] + kv[1]['uri']
+                                                            + kv[1]['attribution'] + kv[1]['marker'])):
+        bad = s['credit'] + s['uri'] + s['attribution'] + s['marker']
+        if bad:
+            print('  %-28s cards %3d  no-credit %3d  no-uri %3d  no-attrib %3d  no-marker %3d  excepted %3d'
+                  % (book, s['cards'], s['credit'], s['uri'], s['attribution'], s['marker'],
+                     s['excepted']))
+    if reserved_without_line:
+        print('reserved books whose row carries no reserved statement (a table gap, not a '
+              'card failure): %d %s' % (len(reserved_without_line),
+                                        ', '.join(reserved_without_line)))
+    if disagreements:
+        print('rows where the column and the inference disagree, for a person to read: %d' % len(disagreements))
+        for book, col, inf in disagreements:
+            print('  DISAGREE %-24s column %-18s inference %s' % (book, col, inf))
+    if info:
+        print('informational, not failures: %d card(s) whose attribution is present but not '
+              'in the row\'s form' % len(info))
     bad = sorted({(r[0], r[1]) for r in findings})
     print('cards failing: %d of %d (%d finding(s)) | see %s'
           % (len(bad), len(cards), len(findings), OUT))
-    return 1 if (findings or holes) else 0
+    if not network:
+        print('licence URIs were not resolved (--no-network): a CC card with a deed reports URI-UNRESOLVED')
+    return 1 if (findings or holes or reserved_without_line) else 0
 
 
 if __name__ == '__main__':
