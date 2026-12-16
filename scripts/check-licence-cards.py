@@ -73,9 +73,9 @@ URI = re.compile(r'(?<![\w/])((?:https?://)?(?:creativecommons\.org|opensource\.
                  r'github\.com|gitlab\.com)/[^\s()·]+)')
 NOLICENCE = 'المصدر لا يذكر ترخيصًا'
 TRANSLATION = ('ترجمة عربية', 'الترجمة العربية', 'مترجمة إلى العربية')
-RESERVED_WORDS = ('all rights reserved', 'all righs reserved', 'copyright',
-                  'keeps copyright', 'ملكية خاصة', 'كل الحقوق محفوظة',
-                  'جميع الحقوق محفوظة', 'حقوق محفوظة')
+RESERVED_WORDS = ('all rights reserved', 'all righs reserved', 'keeps copyright',
+                  'rights not expressly granted', 'rights are reserved',
+                  'ملكية خاصة', 'كل الحقوق محفوظة', 'جميع الحقوق محفوظة', 'حقوق محفوظة')
 RESERVED_PHRASES = ('كل الحقوق محفوظة', 'جميع الحقوق محفوظة', 'ملكية خاصة', 'حقوق محفوظة')
 CC_DEED = {
     'CC BY 4.0': ('by/4.0', 'Attribution 4.0'),
