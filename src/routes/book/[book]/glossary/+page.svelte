@@ -38,6 +38,21 @@
         </tbody>
       </table>
     </div>
+
+    <section class="attribution" data-attribution aria-label="الإسناد والترخيص">
+      <!-- Every glossary page prints the attribution of the book it belongs to, from the
+           book's own data in the manifest, so a book that changes its licence cannot leave
+           its glossary stale. The chapter template still prints this only for ND books;
+           this page prints it for every book it serves. -->
+      <p>{book.author} — {book.license}</p>
+      {#if book.licenseUrl}
+        <p><a href={book.licenseUrl} target="_blank" rel="noopener noreferrer">{book.licenseUrl}</a></p>
+      {/if}
+      <p>ترجمة عربية غير رسمية وغير تجارية.</p>
+      {#if book.sourceUrl}
+        <p><a href={book.sourceUrl} target="_blank" rel="noopener noreferrer">{book.sourceUrl}</a></p>
+      {/if}
+    </section>
   </article>
 </div>
 
@@ -53,4 +68,7 @@
   .glossary .en { direction: ltr; text-align: left; font-family: var(--font-latin, inherit); }
   .glossary .ar { font-family: var(--font-arabic, inherit); text-align: right; }
   .glossary .where { white-space: nowrap; opacity: 0.75; }
+  .glossary .attribution { margin-top: var(--space-6); font-size: 0.9rem; opacity: 0.8; }
+  .glossary .attribution p { margin: 0.15rem 0; }
+  .glossary .attribution a { word-break: break-all; }
 </style>
