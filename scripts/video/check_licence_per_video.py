@@ -54,11 +54,77 @@ KNOWN_EXCEPTIONS = {
 bad_provenance = []
 
 MARKER = re.compile(r"\((CC[^)]{0,60}|MIT|BSD[^)]{0,30}|CC0[^)]{0,30}|Apache[^)]{0,20})\)")
-URI = re.compile(r"(creativecommons\.org/licenses/|opensource\.org/licenses/)")
+# Any URL is a URL. A card that links github.com/honojs/hono/blob/main/LICENSE has linked the
+# licence; a two-domain whitelist said otherwise and cost an hour of diagnosis per finding.
+URL = re.compile(r"(?:https?://)?[\w-]+(?:\.[\w-]+)+(?:/[\w./?=&#%~-]*)?")
+
+
+def licence_urls(text):
+    """The URLs in a card that are a licence link rather than the source's own address.
+
+    Any URL is a URL, but a book's own homepage is not a licence link: use-the-index-luke.com
+    sits in its own credit and says nothing about terms. A licence link is a
+    creativecommons.org licence page or a URL whose path names a licence - hono's cards link
+    github.com/honojs/hono/blob/main/LICENSE, which the old two-domain whitelist refused.
+    """
+    return [m.group(0) for m in URL.finditer(text or "")
+            if "creativecommons.org/licenses/" in m.group(0).lower() or "licen" in m.group(0).lower()]
+
+
+BIDI_CONTROLS = dict.fromkeys(map(ord, "\u2066\u2067\u2068\u2069\u200e\u200f"), None)
+
+
+PAREN = re.compile(r"\(([^)]*)\)")
+
+
+def credit_key(text):
+    """The credit with each parenthesis reduced to its first token.
+
+    A card may print the licence URL inside the marker parenthesis - "(MIT ·
+    github.com/honojs/hono/blob/main/LICENSE)" - which is more than the table asks
+    for and is not a defect. Comparing the raw strings made it one, on seventeen
+    hono cards, and a re-render would have changed nothing.
+    """
+    return PAREN.sub(lambda m: "(" + (m.group(1).split("·")[0].strip()) + ")", norm(text))
+
+
+LIBRARY = os.path.join(REPO, "content", "library.json")
+
+
+def page_licence(book):
+    """The licence URL the book's own page carries, or empty when it carries none."""
+    try:
+        data = json.load(open(LIBRARY, encoding="utf-8"))
+    except (OSError, ValueError):
+        return ""
+    def walk(node):
+        if isinstance(node, dict):
+            if node.get("id") == book:
+                return node
+            for value in node.values():
+                found = walk(value)
+                if found:
+                    return found
+        elif isinstance(node, list):
+            for value in node:
+                found = walk(value)
+                if found:
+                    return found
+        return None
+    entry = walk(data) or {}
+    return (entry.get("licenseUrl") or "").strip()
 
 
 def norm(text):
-    return " ".join((text or "").split())
+    """Collapse whitespace and drop bidi controls.
+
+    A card's licence line may carry U+2066/U+2069 around its URL to keep the run in
+    order, and video/licences.tsv records the credit as it appears on the card. The
+    renderer drops the controls from what it prints, so a comparison that keeps them
+    reports a mismatch on every card whose table entry has them - 76 failures that
+    were not failures, which is how the 145 that are get ignored.
+    """
+    return " ".join((text or "").translate(BIDI_CONTROLS).split())
 
 
 def key_of_page(site):
@@ -179,13 +245,21 @@ def main():
         if not required:
             failures.append((site, "video/licences.tsv has no required_credit for %s" % book))
             continue
-        if required and required not in note:
+        if required and credit_key(required) not in credit_key(note):
             failures.append((site, "card does not print the book's credit line"))
             continue
-        if marker_required and not MARKER.search(note):
+        if marker_required and not MARKER.search(credit_key(note)):
             failures.append((site, "card prints no licence marker, %s requires one" % book))
             continue
-        if licence_id and licence_id != "none stated" and not URI.search(note):
+        if licence_id.startswith(("MIT", "BSD")):
+            # MIT and BSD ask that the notice be retained when the work is redistributed. A
+            # film is not a redistribution of the software and a paragraph of notice text on a
+            # card is not something a reader can use, so the standard is the credit above plus
+            # a reachable licence on the page the film sits on.
+            if not page_licence(book):
+                failures.append((site, "the page carries no licence link for %s, and %s asks for the notice to stay reachable" % (book, licence_id)))
+            continue
+        if licence_id and licence_id != "none stated" and not licence_urls(note):
             failures.append((site, "card prints no licence URI, the source states %s" % licence_id))
 
     # A class, not a list: a spec whose scenes declare no durations cannot be gated

@@ -2,6 +2,9 @@ import { lstatSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
+// This reads build output (build/index.html and what it references), so it runs after the
+// build and never in the content chain: check:library runs before the build exists, and a
+// gate that lstats a file the build has not made yet fails every push for the wrong reason.
 export const WARN_BYTES = 900_000_000;
 export const BLOCK_BYTES = 980_000_000;
 const images = /\.(?:avif|gif|ico|jpe?g|png|svg|webp)$/i;
