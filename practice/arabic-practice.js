@@ -20,6 +20,7 @@
 
   var STORE = 'arabic-cs-library:practice:';
   var SAVE_DELAY = 400;
+  var COPY_TIMEOUT = 1200;
 
   function pagePath() {
     return location.pathname;
@@ -65,10 +66,9 @@
     return title + '\n' + id + '\n' + url + '\n\nإجابتي:\n' + (value.trim() || '(لم أكتب بعد)');
   }
 
-  function copy(text) {
-    if (navigator.clipboard && navigator.clipboard.writeText) {
-      return navigator.clipboard.writeText(text);
-    }
+  /** The textarea and execCommand path: what runs when the async API is absent,
+   *  refuses, or does not answer in time. Synchronous, so it always settles. */
+  function copyByCommand(text) {
     return new Promise(function (resolve, reject) {
       var area = document.createElement('textarea');
       area.value = text;
@@ -83,6 +83,43 @@
         reject(error);
       } finally {
         document.body.removeChild(area);
+      }
+    });
+  }
+
+  /** Copy, always settling. The async API gets COPY_TIMEOUT to answer; if it has
+   *  not answered by then, or it refuses or throws, the command path takes over.
+   *  A browser where writeText never settles - an undecided permission, a headless
+   *  session - must still leave the reader with an answer on the page, never a
+   *  click that appears to do nothing. */
+  function copy(text) {
+    if (!navigator.clipboard || typeof navigator.clipboard.writeText !== 'function') {
+      return copyByCommand(text);
+    }
+    return new Promise(function (resolve, reject) {
+      var settled = false;
+      var timer = window.setTimeout(function () {
+        if (settled) return;
+        settled = true;
+        copyByCommand(text).then(resolve, reject);
+      }, COPY_TIMEOUT);
+      function finish(ok) {
+        if (settled) return;
+        settled = true;
+        window.clearTimeout(timer);
+        if (ok) {
+          resolve();
+          return;
+        }
+        copyByCommand(text).then(resolve, reject);
+      }
+      try {
+        navigator.clipboard.writeText(text).then(
+          function () { finish(true); },
+          function () { finish(false); }
+        );
+      } catch (error) {
+        finish(false);
       }
     });
   }
