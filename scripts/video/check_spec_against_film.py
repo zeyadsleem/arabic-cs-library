@@ -228,7 +228,7 @@ def main(argv=None):
         return 0
 
     rows = json.load(open(MAP, encoding="utf-8")).get("videos") or {}
-    problems, checked = [], 0
+    problems, checked, unchecked = [], 0, []
     with tempfile.TemporaryDirectory() as work:
         for done, spec_path in enumerate(specs, 1):
             key = page_key(spec_path)
@@ -238,8 +238,13 @@ def main(argv=None):
                   file=sys.stderr, flush=True)
             row = rows.get(key or "")
             if not row:
-                problems.append(f"{os.path.relpath(spec_path, ROOT)}: no row serves {key or 'an unknown page'}, "
-                                f"so there is no film to compare the spec against")
+                # A spec whose page serves no film is a legitimate state: the spec
+                # exists and the film is not built yet. Main's ruling of 16 Dec: it
+                # is unchecked with the reason, never a card failure, or every later
+                # change to one of those specs fails a gate about a card no film
+                # carries and the gate teaches people to ignore it.
+                unchecked.append(f"{os.path.relpath(spec_path, ROOT)}: no film served for "
+                                 f"{key or 'an unknown page'} (no row in the map), so nothing to compare")
                 continue
             try:
                 card = render_closing(spec_path, work)
@@ -292,7 +297,10 @@ def main(argv=None):
             else:
                 print(f"{key}: spec {spec_band} px, film {measured_film} px, agrees (title_px {spec_px})")
 
-    print(f"spec-against-film: {checked} spec(s) compared against their films, {len(problems)} problem(s)")
+    print(f"spec-against-film: {checked} spec(s) compared against their films, "
+          f"{len(unchecked)} unchecked (no film served), {len(problems)} problem(s)")
+    for u in unchecked:
+        print(f"  unchecked: {u}")
     for p in problems:
         print(f"  {p}")
     if problems and not args.allow_fail:
