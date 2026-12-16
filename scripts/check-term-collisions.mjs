@@ -106,7 +106,12 @@ function arabicKey(value) {
     .replace(/\u0649/g, '\u064A')
     .replace(/\u0629/g, '\u0647')
     .split(/\s+/)
-    .map((word) => word.replace(/^(?:و|ف|ب|ك|ل)?(?:ال|لل)/, ''))
+    // The article only. A preposition is a different phrase, not a spelling of
+    // the same name: folding بالقيمة onto قيمة invented a collision between
+    // "by value" and "value" and made a real pair look like three terms. If a
+    // row ever reads بالمصفوفة where the term is المصفوفة, that row is wrong and
+    // the gate should say so rather than fold it away.
+    .map((word) => word.replace(/^(?:ال|لل)/, ''))
     .join(' ')
     .trim();
 }

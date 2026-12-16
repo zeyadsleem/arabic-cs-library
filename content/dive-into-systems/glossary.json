@@ -623,7 +623,7 @@
     },
     {
       "en": "displacement",
-      "ar": "إزاحة",
+      "ar": "مقدار الإزاحة",
       "firstPage": "c7-x86-64--index",
       "firstSection": "7.1.2. Advanced Register Notation (7.1.2. ترميز السجلات المتقدم)"
     },

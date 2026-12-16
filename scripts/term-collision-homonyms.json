@@ -333,5 +333,59 @@
       "surjective"
     ],
     "reason": "onto and surjective are the same property of a function under two names, and the same math-background page glosses both مغطية"
+  },
+  {
+    "course": "dive-into-systems",
+    "ar": "بالقيمة",
+    "en": [
+      "by value",
+      "passed by value"
+    ],
+    "reason": "the book glosses the phrase and its full form for one concept - a value passed by value - on the calling page and again in the C appendix"
+  },
+  {
+    "course": "dive-into-systems",
+    "ar": "زمن حائطي",
+    "en": [
+      "wall time",
+      "wall-clock time"
+    ],
+    "reason": "one measure written in two forms: wall time on the process-state page, wall-clock time where multicore is discussed"
+  },
+  {
+    "course": "dive-into-systems",
+    "ar": "عداد البرنامج",
+    "en": [
+      "PC",
+      "program counter, PC"
+    ],
+    "reason": "the abbreviation and the spelled-out counter, each glossed where it first appears"
+  },
+  {
+    "course": "dive-into-systems",
+    "ar": "معامل",
+    "en": [
+      "operand",
+      "parameters"
+    ],
+    "reason": "the standard settles parameter as معامل and argument as وسيط and accepts that operand also reads المعامل; docs/terminology-standard.md names the ambiguity knowingly rather than leaving it to chance"
+  },
+  {
+    "course": "dive-into-systems",
+    "ar": "معمارية مجموعة التعليمات",
+    "en": [
+      "instruction set architecture",
+      "ISA"
+    ],
+    "reason": "the abbreviation and the spelled-out architecture, glossed in the chapter that introduces it"
+  },
+  {
+    "course": "dive-into-systems",
+    "ar": "وحدة المعالجة المركزية",
+    "en": [
+      "central processing unit",
+      "CPU"
+    ],
+    "reason": "the abbreviation and the spelled-out unit, each glossed where it first appears"
   }
 ]

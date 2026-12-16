@@ -58,3 +58,14 @@ test('a name whose ال belongs to the word does not fold onto a shorter name', 
   // from its head word and the gate does not invent a collision here.
   assert.equal(run(glossary).status, 0);
 });
+
+test('a preposition is not an article: a prepositional phrase does not fold onto the bare noun', () => {
+  const { glossary } = fixture([
+    { en: 'value', ar: 'قيمة', firstPage: 'p1' },
+    { en: 'by value', ar: 'بالقيمة', firstPage: 'p2' },
+    { en: 'passed by value', ar: 'بالقيمة', firstPage: 'p3' },
+  ]);
+  const result = run(glossary);
+  assert.equal(result.status, 1, 'the two by-value rows are one name in two spellings');
+  assert.doesNotMatch(result.stdout, /قيمة \(/, 'the bare noun must not join them');
+});
