@@ -1493,3 +1493,20 @@ budgets the head, bridge and card from one source timeline, copies only to a
 keyframe with no presentation overlap, and refuses any change in frame count.
 If a timing gap survives a matching count, the duration check still refuses a
 shift of half a frame or more. The audio and copied head are stream copies.
+
+## video-map, `/book/ahastack/astro/index/`, a duration a second under its served object
+
+The map prints `"duration": "3:14"` for the film at
+`https://archive.org/download/arabic-cs-library-videos/ahastack-astro--index-v2.mp4`,
+whose body probes at 194.969987 s. The rule the map writes this field by is `mmss()` in
+`scripts/video/wire_map.py`: round the seconds to the nearest whole second, then print
+m:ss. That object would print 3:15. The stored value therefore came from a measurement
+about half a second shorter than the body, so this field has been fed by more than one
+source over time. Left as it stands rather than hand-corrected, so that a sweep against
+served objects finds this row and any siblings instead of one row being quietly fixed.
+
+    $ ffprobe -v error -show_entries format=duration -of csv=p=0 ahastack-astro--index-v2.mp4
+    194.969987
+
+Checked 2026-12-16 while repointing seven rows to their -v2 objects. The bytes agree with
+the map (4,646,612); only the duration disagrees.
