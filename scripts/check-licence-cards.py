@@ -237,6 +237,60 @@ class Resolver:
         return any(w in body for w in words)
 
 
+MAP = os.path.join(REPO, 'src', 'lib', 'video-map.json')
+
+
+def served_page_cards(licences):
+    """page path -> the note its closing card prints, for the card that ships there.
+
+    The reserved check needs the card a named page actually shows, so the page is
+    resolved the way the per-video gate resolves it: a spec claims a page through
+    provenance.page, by its own stem, book-qualified as well as bare, and a bare
+    "index" stem claims nothing.
+    """
+    try:
+        videos = json.load(open(MAP, encoding='utf-8'))['videos']
+    except (OSError, ValueError, KeyError):
+        return {}
+    claims = {}
+    for path in sorted(glob.glob(os.path.join(REPO, 'video/specs/**/*.json'), recursive=True)):
+        spec = json.load(open(path, encoding='utf-8'))
+        prov = spec.get('provenance') or {}
+        if prov.get('reconstructed') == 'closing-card only':
+            continue
+        page = prov.get('page') or ''
+        if not page:
+            continue
+        stem = os.path.basename(page).rsplit('.', 1)[0]
+        if stem == 'index':
+            continue
+        book = (spec.get('book') or '').strip()
+        for key in ([book + '/' + stem] if book else []) + [stem]:
+            claims.setdefault(key, []).append(spec)
+    out = {}
+    for site in videos:
+        parts = [p for p in site.split('/') if p]
+        if len(parts) < 4 or parts[0] != 'book':
+            continue
+        book, chapter, slug = parts[1], parts[2], parts[3]
+        keys = ['%s--%s' % (chapter, slug)] + ([chapter] if slug == 'index' else [])
+        spec = None
+        for key in keys:
+            cands = claims.get('%s/%s' % (book, key)) or [
+                c for c in claims.get(key, []) if not (c.get('book') or '').strip()]
+            for cand in cands:
+                if [x for x in cand.get('scenes') or [] if x.get('template') == 'closing']:
+                    spec = cand
+                    break
+            if spec:
+                break
+        if not spec:
+            continue
+        closing = [x for x in spec.get('scenes') or [] if x.get('template') == 'closing']
+        out[site] = norm(qc.card_note(book, closing[-1].get('note') or '', licences))
+    return out
+
+
 def main():
     network = '--no-network' not in sys.argv
     cache = None
@@ -388,13 +442,33 @@ def main():
                              % (row.get('reason', ''), assertion)])
     resolver.save()
 
-    reserved_without_line = []
+    # Where the reserved statement belongs is a column, not a rule of the gate: the row
+    # says either "every card" or the pages it is printed on, with the evidence beside it.
+    # The check asserts what the row says and nothing more, so a ruling that puts the
+    # statement on one page cannot be overruled by the check.
+    page_cards = served_page_cards(licences)
+    reserved_gaps = []
     for book, (family, _) in sorted(families.items()):
         if family != 'reserved':
             continue
-        required = norm((licences.get(book) or {}).get('required_credit'))
-        if not any(p in required for p in RESERVED_PHRASES):
-            reserved_without_line.append(book)
+        rule = licences.get(book) or {}
+        scope = (rule.get('reserved_scope') or '').strip()
+        required = norm(rule.get('required_credit'))
+        if not scope:
+            reserved_gaps.append((book, 'unscoped',
+                                  'the row does not say where the reserved statement belongs'))
+            continue
+        if scope.lower() == 'every card':
+            if not any(p in required for p in RESERVED_PHRASES):
+                reserved_gaps.append((book, 'every card',
+                                      'the row says every card prints it, and required_credit carries no reserved statement'))
+            continue
+        for page in [p.strip() for p in scope.split(',') if p.strip()]:
+            note = page_cards.get(page)
+            if note is None:
+                reserved_gaps.append((book, page, 'the row names this page but no closing card ships there'))
+            elif not any(p in note for p in RESERVED_PHRASES):
+                reserved_gaps.append((book, page, 'the card on this page prints no reserved statement'))
 
     with open(OUT, 'w', encoding='utf-8', newline='') as fh:
         w = csv.writer(fh, delimiter='\t', quoting=csv.QUOTE_MINIMAL, lineterminator='\n')
@@ -421,10 +495,11 @@ def main():
             print('  %-28s cards %3d  no-credit %3d  no-uri %3d  no-attrib %3d  no-marker %3d  excepted %3d'
                   % (book, s['cards'], s['credit'], s['uri'], s['attribution'], s['marker'],
                      s['excepted']))
-    if reserved_without_line:
-        print('reserved books whose row carries no reserved statement (a table gap, not a '
-              'card failure): %d %s' % (len(reserved_without_line),
-                                        ', '.join(reserved_without_line)))
+    if reserved_gaps:
+        print('reserved books whose reserved statement is missing where the table says it belongs '
+              '(a table gap, not a card failure): %d' % len(reserved_gaps))
+        for book, where, why in reserved_gaps:
+            print('  RESERVED-GAP %-22s %-34s %s' % (book, where, why))
     if disagreements:
         print('rows where the column and the inference disagree, for a person to read: %d' % len(disagreements))
         for book, col, inf in disagreements:
@@ -437,7 +512,7 @@ def main():
           % (len(bad), len(cards), len(findings), OUT))
     if not network:
         print('licence URIs were not resolved (--no-network): a CC card with a deed reports URI-UNRESOLVED')
-    return 1 if (findings or holes or reserved_without_line) else 0
+    return 1 if (findings or holes or reserved_gaps) else 0
 
 
 if __name__ == '__main__':
