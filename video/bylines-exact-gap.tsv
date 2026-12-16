@@ -1,0 +1,507 @@
+# Closing bylines and headings that do not equal their destination page's own name,
+# measured 2026-12-16 by running check_spec with --bylines-exact over video/specs:
+# 318 spec(s), 495 finding(s), 290 byline and 205 heading.
+#
+# Not a gate yet. check:specs runs with --bylines, which reports these cards as LEAD
+# notes and fails nothing; --bylines-exact is the switch that would fail them, and it
+# stays off until this file reaches zero. The work is folded into the re-cut waves
+# rather than run as a programme of its own: the licence wave and the head rule are
+# already re-cutting these films, and a film being re-cut can be cut with its
+# destination's own name on the card. This count may only fall; a new row needs a
+# re-cut that made it, not a re-measurement.
+book	spec	card_id	kind	prints	destination
+algorithms-unplugged	video/specs/algorithms-unplugged/ch01_binary_search.json	algorithms-unplugged-ch01-p11	heading	الفصل الثاني: الترتيب بالإدراج	البحث الثنائي
+aosabook	video/specs/aosabook/v1-asterisk.json	aosabook-v1-asterisk-p10	byline	الفصل الثاني	Audacity
+aosabook	video/specs/aosabook/v1-asterisk.json	aosabook-v1-asterisk-p10	heading	الفصل التالي: Audacity	Audacity
+backend-first-principles	video/specs/backend-first-principles/auth--stateful-and-stateless.json	backend-first-principles-auth-stateful-and-stateless-p05	byline	القسم التالي: OAuth 2.0 والتصريح	OAuth 2.0 والتصريح
+backend-first-principles	video/specs/backend-first-principles/auth.json	backend-first-principles-auth-p09	byline	القسم التالي: الحالة في الخادم، وما تعنيه لكل طلب	ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة
+backend-first-principles	video/specs/backend-first-principles/auth.json	backend-first-principles-auth-p09	heading	الحالة والجلسات	ملفات الارتباط، والمصادقة ذات الحالة وبلا حالة، ومفاتيح الواجهة
+backend-first-principles	video/specs/backend-first-principles/benefits.json	backend-first-principles-benefits-p10	byline	الفصل الخامس: فهم HTTP، الرسائل والرؤوس والأفعال	ما HTTP، وكيف تطوّر، وكيف تبدو رسائله
+backend-first-principles	video/specs/backend-first-principles/benefits.json	backend-first-principles-benefits-p10	heading	فهم HTTP: من هنا تبدأ هندسة الخلفية	ما HTTP، وكيف تطوّر، وكيف تبدو رسائله
+backend-first-principles	video/specs/backend-first-principles/caching.json	backend-first-principles-caching-p12	byline	القسم التالي: DNS والـCDN والمتصفح ونظام التشغيل	أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد
+backend-first-principles	video/specs/backend-first-principles/caching.json	backend-first-principles-caching-p12	heading	أين يعيش التخزين المؤقت	أين تسكن الذاكرة المؤقتة: الشبكة والنظام والعتاد
+backend-first-principles	video/specs/backend-first-principles/concurrency.json	backend-first-principles-concurrency-p09	byline	القسم التالي: الخيوط وما يفعله نظام التشغيل نيابةً عنك	الخيوط: ما تدفعه مقابل التزامن
+backend-first-principles	video/specs/backend-first-principles/concurrency.json	backend-first-principles-concurrency-p09	heading	الخيوط	الخيوط: ما تدفعه مقابل التزامن
+backend-first-principles	video/specs/backend-first-principles/configuration.json	backend-first-principles-configuration-p10	byline	القسم التالي: أعلام الميزات وإعدادات كل منطقة	أعلام الميزات وقواعد العمل وإعدادات كل منطقة
+backend-first-principles	video/specs/backend-first-principles/configuration.json	backend-first-principles-configuration-p10	heading	أعلام الميزات وقواعد العمل	أعلام الميزات وقواعد العمل وإعدادات كل منطقة
+backend-first-principles	video/specs/backend-first-principles/databases--data-modeling.json	backend-first-principles-databases-data-modeling-p06	byline	القسم التالي: الجداول والأنواع، اختيار الحقل الصحيح	Postgres والأنواع التي تناسبها
+backend-first-principles	video/specs/backend-first-principles/databases--data-modeling.json	backend-first-principles-databases-data-modeling-p06	heading	الجداول والأنواع	Postgres والأنواع التي تناسبها
+backend-first-principles	video/specs/backend-first-principles/databases--indexes-and-performance.json	backend-first-principles-databases-indexes-and-performance-p05	byline	القسم التالي: التخزين المؤقت	ما التخزين المؤقت ولماذا يقوم عليه الأداء
+backend-first-principles	video/specs/backend-first-principles/databases--indexes-and-performance.json	backend-first-principles-databases-indexes-and-performance-p05	heading	التخزين المؤقت	ما التخزين المؤقت ولماذا يقوم عليه الأداء
+backend-first-principles	video/specs/backend-first-principles/databases--postgres-and-types.json	backend-first-principles-databases-postgres-and-types-p05	byline	القسم التالي: الترحيلات والقيود والمشغّلات	الترحيلات والقيود والمشغّلات
+backend-first-principles	video/specs/backend-first-principles/databases--relations-and-integrity.json	backend-first-principles-databases-relations-and-integrity-p05	byline	القسم التالي: بيانات تجريبية واستعلامات تُكتب ببارامترات	بيانات تجريبية واستعلامات تُكتب ببارامترات
+backend-first-principles	video/specs/backend-first-principles/databases--schema-and-constraints.json	backend-first-principles-databases-schema-and-constraints-p05	byline	القسم التالي: العلاقات وسلامة المراجع	العلاقات وسلامة المراجع
+backend-first-principles	video/specs/backend-first-principles/databases--transactions-and-queries.json	backend-first-principles-databases-transactions-and-queries-p05	byline	القسم التالي: الفهارس وثمن القراءة	الفهارس وثمن القراءة
+backend-first-principles	video/specs/backend-first-principles/databases.json	backend-first-principles-databases-p08	byline	القسم التالي: كيف تُنمذج البيانات قبل أن تُكتب	لماذا لا يكفي ملف نصّي
+backend-first-principles	video/specs/backend-first-principles/databases.json	backend-first-principles-databases-p08	heading	نمذجة البيانات	لماذا لا يكفي ملف نصّي
+backend-first-principles	video/specs/backend-first-principles/devops.json	backend-first-principles-devops-p10	byline	القسم التالي: التكامل المستمر وما يُبنى عند كل دفع	خط الأنابيب داخل المستودع
+backend-first-principles	video/specs/backend-first-principles/devops.json	backend-first-principles-devops-p10	heading	التكامل المستمر	خط الأنابيب داخل المستودع
+backend-first-principles	video/specs/backend-first-principles/error-handling.json	backend-first-principles-error-handling-p11	byline	القسم التالي: أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ	أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ
+backend-first-principles	video/specs/backend-first-principles/error-handling.json	backend-first-principles-error-handling-p11	heading	منع الأخطاء وكشفها مبكرًا	أخطاء الإعدادات، والكشف قبل أن ينتشر الخطأ
+backend-first-principles	video/specs/backend-first-principles/graceful-shutdown.json	backend-first-principles-graceful-shutdown-p10	byline	القسم التالي: الإشارات وكيف يطلب النظام التوقّف	الإشارات: كيف يطلب النظام من العملية أن تتوقّف
+backend-first-principles	video/specs/backend-first-principles/graceful-shutdown.json	backend-first-principles-graceful-shutdown-p10	heading	الإشارات	الإشارات: كيف يطلب النظام من العملية أن تتوقّف
+backend-first-principles	video/specs/backend-first-principles/http.json	backend-first-principles-http-p10	byline	القسم التالي: الرؤوس والأفعال في HTTP	الرؤوس والطرق ومعنى انعدام الأثر
+backend-first-principles	video/specs/backend-first-principles/http.json	backend-first-principles-http-p10	heading	الرؤوس والأفعال	الرؤوس والطرق ومعنى انعدام الأثر
+backend-first-principles	video/specs/backend-first-principles/layers--middlewares.json	backend-first-principles-layers-middlewares-p05	byline	القسم التالي: سياق الطلب، ذاكرة تعيش بقدر الطلب	سياق الطلب: ذاكرة تعيش بقدر الطلب
+backend-first-principles	video/specs/backend-first-principles/layers--middlewares.json	backend-first-principles-layers-middlewares-p05	heading	سياق الطلب	سياق الطلب: ذاكرة تعيش بقدر الطلب
+backend-first-principles	video/specs/backend-first-principles/layers--request-context.json	backend-first-principles-layers-request-context-p05	byline	الفصل التالي: تصميم REST	تصميم الواجهة: لماذا يبدأ كل شيء من هنا
+backend-first-principles	video/specs/backend-first-principles/layers--request-context.json	backend-first-principles-layers-request-context-p05	heading	تصميم REST	تصميم الواجهة: لماذا يبدأ كل شيء من هنا
+backend-first-principles	video/specs/backend-first-principles/layers.json	backend-first-principles-layers-p10	byline	القسم التالي: ما يُنفَّذ في كل حدّ، وما يحمله الطلب معه	البرمجيات الوسيطة: دوالّ بين المراحل
+backend-first-principles	video/specs/backend-first-principles/layers.json	backend-first-principles-layers-p10	heading	الوسائط وسياق الطلب	البرمجيات الوسيطة: دوالّ بين المراحل
+backend-first-principles	video/specs/backend-first-principles/object-storage-part-2--ranges-and-streaming.json	backend-first-principles-object-storage-part-2-ranges-and-streaming-p05	byline	القسم التالي: الكلفة وخلاصة الجزء الثاني	الكلفة وخلاصة الجزء الثاني
+backend-first-principles	video/specs/backend-first-principles/object-storage-part-2.json	backend-first-principles-object-storage-part-2-p09	byline	القسم التالي: الرفع من المتصفّح إلى التخزين	رفع الملفات الكبيرة من المتصفّح
+backend-first-principles	video/specs/backend-first-principles/object-storage-part-2.json	backend-first-principles-object-storage-part-2-p09	heading	الرفع من المتصفّح مباشرةً	رفع الملفات الكبيرة من المتصفّح
+backend-first-principles	video/specs/backend-first-principles/object-storage.json	backend-first-principles-object-storage-p10	byline	القسم التالي: القرص والملف والكائن	ثلاثة أنواع من التخزين
+backend-first-principles	video/specs/backend-first-principles/object-storage.json	backend-first-principles-object-storage-p10	heading	أنواع التخزين	ثلاثة أنواع من التخزين
+backend-first-principles	video/specs/backend-first-principles/observability.json	backend-first-principles-observability-p10	byline	القسم التالي: لوحات المراقبة وما يستحقّ أن يوقظ أحدًا	لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا
+backend-first-principles	video/specs/backend-first-principles/observability.json	backend-first-principles-observability-p10	heading	لوحات المراقبة والتنبيهات	لوحات المراقبة والتنبيهات وما يستحقّ أن يوقظ أحدًا
+backend-first-principles	video/specs/backend-first-principles/openapi.json	backend-first-principles-openapi-p11	byline	القسم التالي: المسارات والعمليات في المخطّط	وصف المسارات والـ schemas والحقول المطلوبة
+backend-first-principles	video/specs/backend-first-principles/openapi.json	backend-first-principles-openapi-p11	heading	أساسيات المخطّط	وصف المسارات والـ schemas والحقول المطلوبة
+backend-first-principles	video/specs/backend-first-principles/path.json	backend-first-principles-path-p09	byline	ما الخلفية وكيف يصل إليها الطلب	ما الخلفية، وكيف يصل إليها الطلب
+backend-first-principles	video/specs/backend-first-principles/path.json	backend-first-principles-path-p09	heading	ما الخلفية وكيف يصل إليها الطلب	ما الخلفية، وكيف يصل إليها الطلب
+backend-first-principles	video/specs/backend-first-principles/real-time.json	backend-first-principles-real-time-p08	byline	القسم التالي: بثّ في اتجاه واحد	بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم
+backend-first-principles	video/specs/backend-first-principles/real-time.json	backend-first-principles-real-time-p08	heading	الأحداث المُرسَلة من الخادم	بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم
+backend-first-principles	video/specs/backend-first-principles/rest-design--building-endpoints.json	backend-first-principles-rest-design-building-endpoints-p05	byline	القسم التالي: الترقيم والترتيب والتصفية	الترقيم والترتيب والتصفية
+backend-first-principles	video/specs/backend-first-principles/rest-design--design-first.json	backend-first-principles-rest-design-design-first-p05	byline	القسم التالي: بناء المسارات وشكل الاستجابة	بناء المسارات وشكل الاستجابة
+backend-first-principles	video/specs/backend-first-principles/rest-design--naming-and-docs.json	backend-first-principles-rest-design-naming-and-docs-p05	byline	الفصل التالي: قواعد البيانات	لماذا تحتاج الخلفية إلى قاعدة بيانات
+backend-first-principles	video/specs/backend-first-principles/rest-design--naming-and-docs.json	backend-first-principles-rest-design-naming-and-docs-p05	heading	قواعد البيانات	لماذا تحتاج الخلفية إلى قاعدة بيانات
+backend-first-principles	video/specs/backend-first-principles/rest-design--pagination-and-filtering.json	backend-first-principles-rest-design-pagination-and-filtering-p05	byline	القسم التالي: الاتساق، أهم صفة في واجهتك	الاتساق: أهم صفة في واجهتك
+backend-first-principles	video/specs/backend-first-principles/rest-design--pagination-and-filtering.json	backend-first-principles-rest-design-pagination-and-filtering-p05	heading	الاتساق أهم صفة	الاتساق: أهم صفة في واجهتك
+backend-first-principles	video/specs/backend-first-principles/rest-design--resources-and-paths.json	backend-first-principles-rest-design-resources-and-paths-p05	byline	القسم التالي: صمّم العقد قبل أن تكتب الشيفرة	صمّم العقد قبل أن تكتب الشيفرة
+backend-first-principles	video/specs/backend-first-principles/rest-design.json	backend-first-principles-rest-design-p08	byline	القسم التالي: كيف تُسمّى الموارد وتُبنى مساراتها	الموارد والمسارات والقدرة على التكرار
+backend-first-principles	video/specs/backend-first-principles/rest-design.json	backend-first-principles-rest-design-p08	heading	تسمية الموارد ومساراتها	الموارد والمسارات والقدرة على التكرار
+backend-first-principles	video/specs/backend-first-principles/routing.json	backend-first-principles-routing-p09	byline	القسم التالي: معاملات الاستعلام والمسارات المتداخلة	معاملات الاستعلام والمسارات المتداخلة
+backend-first-principles	video/specs/backend-first-principles/scaling-part-2.json	backend-first-principles-scaling-part-2-p10	byline	القسم التالي: من يستلم الطلب التالي	موازن الحِمل: من يستلم الطلب التالي
+backend-first-principles	video/specs/backend-first-principles/scaling-part-2.json	backend-first-principles-scaling-part-2-p10	heading	موازن الحِمل	موازن الحِمل: من يستلم الطلب التالي
+backend-first-principles	video/specs/backend-first-principles/scaling.json	backend-first-principles-scaling-p11	byline	القسم التالي: القياس قبل التحسين	قِس قبل أن تُحسّن
+backend-first-principles	video/specs/backend-first-principles/search.json	backend-first-principles-search-p10	byline	القسم التالي: بناء الفهرس وقياس الفرق	الفهرس المقلوب عمليًا: البناء والقياس
+backend-first-principles	video/specs/backend-first-principles/search.json	backend-first-principles-search-p10	heading	الفهرس المقلوب عمليًا	الفهرس المقلوب عمليًا: البناء والقياس
+backend-first-principles	video/specs/backend-first-principles/security.json	backend-first-principles-security-p10	byline	القسم التالي: الحقن، حين يصير المدخل شيفرة	حين يصير المدخل شيفرة: الحقن
+backend-first-principles	video/specs/backend-first-principles/security.json	backend-first-principles-security-p10	heading	حين يصير المدخل شيفرة	حين يصير المدخل شيفرة: الحقن
+backend-first-principles	video/specs/backend-first-principles/serialization--formats.json	backend-first-principles-serialization-formats-p05	byline	القسم التالي: التسلسل على الشبكة	التسلسل على الشبكة
+backend-first-principles	video/specs/backend-first-principles/serialization.json	backend-first-principles-serialization-p09	byline	القسم التالي: الصيغ الشائعة وما يصلح لكل منها	الصيغ النصية والثنائية، وقواعد JSON
+backend-first-principles	video/specs/backend-first-principles/serialization.json	backend-first-principles-serialization-p09	heading	الصيغ الفعلية ومقارنتها	الصيغ النصية والثنائية، وقواعد JSON
+backend-first-principles	video/specs/backend-first-principles/task-queues.json	backend-first-principles-task-queues-p11	byline	القسم التالي: المنتج والمستهلك والتأكيد	المنتج والمستهلك والتأكيد
+backend-first-principles	video/specs/backend-first-principles/testing.json	backend-first-principles-testing-p09	byline	القسم التالي: أين يقف الاختبار وأين يبدأ التكامل	الوحدة والتكامل والطرفان
+backend-first-principles	video/specs/backend-first-principles/testing.json	backend-first-principles-testing-p09	heading	اختبارات الوحدة والتكامل	الوحدة والتكامل والطرفان
+backend-first-principles	video/specs/backend-first-principles/twelve-factor.json	backend-first-principles-twelve-factor-p10	byline	القسم التالي: قاعدة كود واحدة والاعتماديات	codebase واحدة، وdependencies مُعلنة ومعزولة
+backend-first-principles	video/specs/backend-first-principles/twelve-factor.json	backend-first-principles-twelve-factor-p10	heading	قاعدة كود واحدة والاعتماديات	codebase واحدة، وdependencies مُعلنة ومعزولة
+backend-first-principles	video/specs/backend-first-principles/validation--client-vs-server.json	backend-first-principles-validation-client-vs-server-p05	byline	القسم التالي: ما يحدث داخل الخادم	ما يحدث داخل الخادم: دورة حياة الطلب
+backend-first-principles	video/specs/backend-first-principles/validation--client-vs-server.json	backend-first-principles-validation-client-vs-server-p05	heading	ما يحدث داخل الخادم	ما يحدث داخل الخادم: دورة حياة الطلب
+backend-first-principles	video/specs/backend-first-principles/validation--kinds.json	backend-first-principles-validation-kinds-p05	byline	القسم التالي: التحويل، من نصّ الطلب إلى نوع العمل	التحويل: من نصّ الطلب إلى نوع العمل
+backend-first-principles	video/specs/backend-first-principles/validation--transformation.json	backend-first-principles-validation-transformation-p05	byline	القسم التالي: تحقق الواجهة لطيف، وتحقق الخادم أمان	تحقق الواجهة للناس، وتحقق الخادم لسلامة البيانات
+backend-first-principles	video/specs/backend-first-principles/validation--transformation.json	backend-first-principles-validation-transformation-p05	heading	تحقق الواجهة وتحقق الخادم	تحقق الواجهة للناس، وتحقق الخادم لسلامة البيانات
+backend-first-principles	video/specs/backend-first-principles/validation.json	backend-first-principles-validation-p09	byline	القسم التالي: قيد قاعدة البيانات وحده لا يكفي	قيد قاعدة البيانات وحده لا يكفي
+backend-first-principles	video/specs/backend-first-principles/webhooks.json	backend-first-principles-webhooks-p10	byline	القسم التالي: كيف تتحقّق أن الطلب من المزوّد	التسليم والرؤوس والتوقيع
+backend-first-principles	video/specs/backend-first-principles/webhooks.json	backend-first-principles-webhooks-p10	heading	التسليم والتحقّق	التسليم والرؤوس والتوقيع
+backend-first-principles	video/specs/backend-first-principles/what-is-backend.json	backend-first-principles-what-is-backend-p10	byline	ما تكسبه من المبادئ الأولى	ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى
+backend-first-principles	video/specs/backend-first-principles/what-is-backend.json	backend-first-principles-what-is-backend-p10	heading	لماذا نحتاج الخلفية أصلًا	ما الذي تكسبه من تعلّم الخلفية من المبادئ الأولى
+crafting-interpreters	video/specs/crafting-interpreters/the-lox-language.json	crafting-interpreters-the-lox-language-p11	heading	التالي: الفحص	التحليل المعجمي
+database-foundations	video/specs/database-foundations/model-fysiek.json	dbf-19-1-p12	byline	الفصل العشرون	عميل DBSchema لـ PostgreSQL
+database-foundations	video/specs/database-foundations/model-fysiek.json	dbf-19-1-p12	heading	عميل DBSchema	عميل DBSchema لـ PostgreSQL
+database-foundations	video/specs/database-foundations/model-logisch-oefeningen.json	dbf-18-1-p11	byline	النموذج المادي للبيانات	نموذج البيانات الفيزيائي
+database-foundations	video/specs/database-foundations/model-logisch-oefeningen.json	dbf-18-1-p11	heading	النموذج المادي	نموذج البيانات الفيزيائي
+database-foundations	video/specs/database-foundations/model-logisch.json	dbf-17-1-p15	heading	خمسة تمارين	نموذج البيانات المنطقي: تمارين
+database-foundations	video/specs/database-foundations/model-vraag-naar-data.json	dbf-4-1-p11	byline	النموذج المفاهيمي للبيانات	نموذج البيانات المفاهيمي
+database-foundations	video/specs/database-foundations/model-vraag-naar-data.json	dbf-4-1-p11	heading	النموذج المفاهيمي	نموذج البيانات المفاهيمي
+database-foundations	video/specs/database-foundations/pgadmin.json	dbf-2-1-p09	heading	مقدمة في SQL	مقدمة إلى SQL
+database-foundations	video/specs/database-foundations/sql-dbschema.json	dbf-20-1-p14	byline	الفصل الحادي والعشرون	منح الصلاحيات
+database-foundations	video/specs/database-foundations/sql-dbschema.json	dbf-20-1-p14	heading	الصلاحيات	منح الصلاحيات
+database-foundations	video/specs/database-foundations/sql-kookclub.json	dbf-23-1-p13	heading	رسم النماذج	رسم النماذج باستخدام draw.io
+database-foundations	video/specs/database-foundations/sql-subquery.json	dbf-22-1-p12	byline	تمارين نادي الطبخ	تمارين SQL على قاعدة بيانات نادٍ للطبخ
+database-foundations	video/specs/database-foundations/sql-subquery.json	dbf-22-1-p12	heading	نادي الطبخ	تمارين SQL على قاعدة بيانات نادٍ للطبخ
+database-foundations	video/specs/database-foundations/sql-tennis.json	dbf-16-1-p11	byline	الفصل السابع عشر	نموذج البيانات المنطقي
+database-foundations	video/specs/database-foundations/sql-tennis.json	dbf-16-1-p11	heading	النموذج المنطقي للبيانات	نموذج البيانات المنطقي
+devops-roadmap	video/specs/devops-roadmap/foundations--module-01.json	devops-roadmap-foundations-module-01-p10	byline	خارطة طريق DevOps	الأساسيات - جوهر DevOps
+devops-roadmap	video/specs/devops-roadmap/foundations--module-01.json	devops-roadmap-foundations-module-01-p10	heading	أساسيات البرمجة ونظام التشغيل	الأساسيات - جوهر DevOps
+devops-roadmap	video/specs/devops-roadmap/foundations--module-02.json	devops-roadmap-foundations-module-02-p11	byline	خارطة طريق DevOps	الانطلاق - إرساء القاعدة
+devops-roadmap	video/specs/devops-roadmap/foundations--module-02.json	devops-roadmap-foundations-module-02-p11	heading	من الأساسيات إلى البناء	الانطلاق - إرساء القاعدة
+devops-roadmap	video/specs/devops-roadmap/foundations--module-03.json	devops-roadmap-foundations-module-03-p11	heading	التوسّع: بناء القشرة	التوسّع - بناء القشرة
+devops-roadmap	video/specs/devops-roadmap/foundations--module-04.json	devops-roadmap-foundations-module-04-p11	heading	التحوّل: إتمام البنية	التحوّل - إتمام البنية
+devops-roadmap	video/specs/devops-roadmap/foundations--module-05.json	devops-roadmap-foundations-module-05-p11	heading	التحسين: واصل التحسّن	التحسين - واصل التحسّن
+devops-roadmap	video/specs/devops-roadmap/foundations--next-steps.json	devops-roadmap-foundations-next-steps-p07	byline	HiveBox من البداية إلى النهاية	مشروع من البداية إلى النهاية: HiveBox
+devops-roadmap	video/specs/devops-roadmap/foundations--next-steps.json	devops-roadmap-foundations-next-steps-p07	heading	ابنِ ثم انشر	مشروع من البداية إلى النهاية: HiveBox
+devops-roadmap	video/specs/devops-roadmap/general--faq.json	devops-roadmap-general-faq-p11	byline	البدء في الخارطة	البدء
+devops-roadmap	video/specs/devops-roadmap/general--learning-plan.json	devops-roadmap-general-learning-plan-p06	byline	مقدّمة خارطة الطريق	مقدّمة
+devops-roadmap	video/specs/devops-roadmap/general--learning-plan.json	devops-roadmap-general-learning-plan-p06	heading	مقدّمة خارطة الطريق	مقدّمة
+devops-roadmap	video/specs/devops-roadmap/getting-started--index.json	devops-roadmap-getting-started-index-p09	heading	الوحدة الأولى	مرحبًا بك في عالم DevOps
+devops-roadmap	video/specs/devops-roadmap/growth--dataops.json	devops-roadmap-growth-dataops-p06	byline	عمليات التعلّم الآلي	MLOps - متقدّم
+devops-roadmap	video/specs/devops-roadmap/growth--devops.json	devops-roadmap-growth-devops-p07	byline	DevSecOps	DevSecOps - متقدّم
+devops-roadmap	video/specs/devops-roadmap/growth--devsecops.json	devops-roadmap-growth-devsecops-p09	byline	هندسة المنصّات	هندسة المنصّات - متقدّم
+devops-roadmap	video/specs/devops-roadmap/growth--devsecops.json	devops-roadmap-growth-devsecops-p09	heading	هندسة المنصّات	هندسة المنصّات - متقدّم
+devops-roadmap	video/specs/devops-roadmap/growth--platform.json	devops-roadmap-growth-platform-p06	byline	هندسة السحابة	هندسة السحابة - متقدّم
+devops-roadmap	video/specs/devops-roadmap/growth--platform.json	devops-roadmap-growth-platform-p06	heading	هندسة السحابة	هندسة السحابة - متقدّم
+devops-roadmap	video/specs/devops-roadmap/growth--sre.json	devops-roadmap-growth-sre-p06	byline	هندسة المنصّات	هندسة المنصّات - متقدّم
+devops-roadmap	video/specs/devops-roadmap/growth--sre.json	devops-roadmap-growth-sre-p06	heading	هندسة المنصّات	هندسة المنصّات - متقدّم
+devops-roadmap	video/specs/devops-roadmap/interview--best-practices.json	devops-roadmap-interview-best-practices-p10	byline	الأسئلة الشائعة	أسئلة المقابلات الشائعة في DevOps
+devops-roadmap	video/specs/devops-roadmap/interview--best-practices.json	devops-roadmap-interview-best-practices-p10	heading	أسئلة المقابلات	أسئلة المقابلات الشائعة في DevOps
+devops-roadmap	video/specs/devops-roadmap/interview--common-questions.json	devops-roadmap-interview-common-questions-p08	byline	أسئلة سيناريوية	أسئلة المقابلات القائمة على السيناريو في DevOps
+devops-roadmap	video/specs/devops-roadmap/interview--common-questions.json	devops-roadmap-interview-common-questions-p08	heading	الأسئلة السيناريوية	أسئلة المقابلات القائمة على السيناريو في DevOps
+devops-roadmap	video/specs/devops-roadmap/interview--scenario-questions.json	devops-roadmap-interview-scenario-questions-p06	byline	DevOps	DevOps - متقدّم
+devops-roadmap	video/specs/devops-roadmap/projects--container-best-practices.json	devops-roadmap-projects-container-best-practices-p08	byline	أتمتة النشر المستمر	مشروع حالة استخدام: أتمتة النشر المستمر بـ GitOps
+devops-roadmap	video/specs/devops-roadmap/projects--container-best-practices.json	devops-roadmap-projects-container-best-practices-p08	heading	أتمتة النشر بـ GitOps	مشروع حالة استخدام: أتمتة النشر المستمر بـ GitOps
+devops-roadmap	video/specs/devops-roadmap/projects--deployment-automation.json	devops-roadmap-projects-deployment-automation-p06	byline	تطوير مشغّل Kubernetes	مشروع حالة استخدام: تطوير Kubernetes Operator
+devops-roadmap	video/specs/devops-roadmap/projects--deployment-automation.json	devops-roadmap-projects-deployment-automation-p06	heading	مشغّل Kubernetes	مشروع حالة استخدام: تطوير Kubernetes Operator
+devops-roadmap	video/specs/devops-roadmap/projects--hivebox.json	devops-roadmap-projects-hivebox-p08	byline	قواعد الحاويات	مشروع حالة استخدام: تطبيق أفضل ممارسات حاويات Docker
+devops-roadmap	video/specs/devops-roadmap/projects--hivebox.json	devops-roadmap-projects-hivebox-p08	heading	أفضل ممارسات الحاويات	مشروع حالة استخدام: تطبيق أفضل ممارسات حاويات Docker
+devops-roadmap	video/specs/devops-roadmap/projects--kubernetes-operator.json	devops-roadmap-projects-kubernetes-operator-p06	byline	بناء إعداد متعدّد البيئات	مشروع حالة استخدام: بناء إعداد متعدّد البيئات
+devops-roadmap	video/specs/devops-roadmap/projects--kubernetes-operator.json	devops-roadmap-projects-kubernetes-operator-p06	heading	إعداد متعدّد البيئات	مشروع حالة استخدام: بناء إعداد متعدّد البيئات
+devops-roadmap	video/specs/devops-roadmap/projects--multi-environment-setup.json	devops-roadmap-projects-multi-environment-setup-p06	byline	أتمتة إصدار المخارج	مشروع حالة استخدام: أتمتة إصدار المخارج
+devops-roadmap	video/specs/devops-roadmap/projects--multi-environment-setup.json	devops-roadmap-projects-multi-environment-setup-p06	heading	أتمتة الإصدار	مشروع حالة استخدام: أتمتة إصدار المخارج
+devops-roadmap	video/specs/devops-roadmap/projects--release-automation.json	devops-roadmap-projects-release-automation-p06	byline	أفضل الممارسات	أفضل ممارسات المقابلات
+discrete-math	video/specs/discrete-math/secintro-intro.json	discrete-math-secintro-intro-p09	byline	نظرة سريعة على البنى	البنى المنفصلة
+discrete-math	video/specs/discrete-math/secintro-intro.json	discrete-math-secintro-intro-p09	heading	البنى المتقطعة	البنى المنفصلة
+frontend-architecture	video/specs/frontend-architecture/foundations.json	frontend-architecture-foundations-p07	byline	الدرس الثالث من ٣٨	ما معمارية البرمجيات؟
+go-production	video/specs/go-production/index.json	go-production-index-p07	byline	الحلقة الثانية من السلسلة	لماذا Go؟
+go-production	video/specs/go-production/index.json	go-production-index-p07	heading	لماذا Go، ولماذا الآن	لماذا Go؟
+go-tasker	video/specs/go-tasker/part1.json	go-tasker-part1-index-p07	byline	الدرس الثاني	نسخ المشروع الأساسي
+go-tour	video/specs/go-tour/basics.json	go-tour-basics-p11	byline	تعليمات التحكم في التدفق	حلقة for
+go-tour	video/specs/go-tour/basics.json	go-tour-basics-p11	heading	من الأنواع إلى التدفق	حلقة for
+go-tour	video/specs/go-tour/flowcontrol.json	go-tour-flowcontrol-p11	byline	مزيد من الأنواع	المؤشرات
+go-tour	video/specs/go-tour/flowcontrol.json	go-tour-flowcontrol-p11	heading	مزيد من الأنواع	المؤشرات
+go-tour	video/specs/go-tour/generics.json	go-tour-generics-p07	byline	التزامن	مسارات التنفيذ الخفيفة
+go-tour	video/specs/go-tour/generics.json	go-tour-generics-p07	heading	من البرمجة العامة إلى التزامن	مسارات التنفيذ الخفيفة
+go-tour	video/specs/go-tour/methods.json	go-tour-methods-p12	byline	البرمجة العامة	معاملات الأنواع
+go-tour	video/specs/go-tour/methods.json	go-tour-methods-p12	heading	من الواجهات إلى البرمجة العامة	معاملات الأنواع
+go-tour	video/specs/go-tour/moretypes.json	go-tour-moretypes-p11	byline	الطرق والواجهات	الطرق
+go-tour	video/specs/go-tour/moretypes.json	go-tour-moretypes-p11	heading	الطرق والواجهات	الطرق
+hono	video/specs/hono/agents.json	hono-agents-p09	heading	سطر أوامر هونو	Hono CLI
+hono	video/specs/hono/api--index.json	hono-api-index-p04	byline	كائن التطبيق App	App - Hono
+hono	video/specs/hono/api--index.json	hono-api-index-p04	heading	كائن التطبيق App	App - Hono
+hono	video/specs/hono/concepts.json	hono-concepts-p08	byline	البرمجية الوسيطة: Basic Auth	البرمجية الوسيطة Basic Auth
+hono	video/specs/hono/concepts.json	hono-concepts-p08	heading	وسيط المصادقة الأساسية	البرمجية الوسيطة Basic Auth
+hono	video/specs/hono/getting-started.json	hono-getting-started-p06	byline	الفلسفة: لماذا وُجد هونو	الفلسفة
+hono	video/specs/hono/guides--helpers.json	hono-helpers-guide-p04	byline	JSX	`JSX`
+hono	video/specs/hono/guides--helpers.json	hono-helpers-guide-p04	heading	JSX	`JSX`
+hono	video/specs/hono/guides.json	hono-guides-p09	byline	كائن التطبيق App	App - Hono
+hono	video/specs/hono/guides.json	hono-guides-p09	heading	واجهة البرمجة: التطبيق	App - Hono
+hono	video/specs/hono/helpers--conninfo.json	hono-conninfo-p04	byline	Cookie	مساعد `Cookie`
+hono	video/specs/hono/helpers--conninfo.json	hono-conninfo-p04	heading	مساعد Cookie	مساعد `Cookie`
+hono	video/specs/hono/helpers--dev.json	hono-dev-p04	byline	مساعد Factory	مساعد `Factory`
+hono	video/specs/hono/helpers--dev.json	hono-dev-p04	heading	مساعد Factory	مساعد `Factory`
+hono	video/specs/hono/helpers--html.json	hono-ht-p04	byline	JWT	مساعد مصادقة JWT
+hono	video/specs/hono/helpers--html.json	hono-ht-p04	heading	مساعد JWT	مساعد مصادقة JWT
+hono	video/specs/hono/helpers--proxy.json	hono-proxy-p04	byline	مساعد Route	مساعد `Route`
+hono	video/specs/hono/helpers--proxy.json	hono-proxy-p04	heading	مساعد Route	مساعد `Route`
+hono	video/specs/hono/helpers--streaming.json	hono-streaming-p04	byline	مساعد Testing	مساعد الاختبار
+hono	video/specs/hono/helpers--streaming.json	hono-streaming-p04	heading	مساعد Testing	مساعد الاختبار
+hono	video/specs/hono/helpers.json	hono-helpers-p09	heading	الترحيل إلى الإصدار الخامس	الترحيل إلى v5
+hono	video/specs/hono/middleware-builtin--body-limit.json	hono-bodylimit-p04	byline	Cache	برمجية وسيطة للتخزين المؤقت
+hono	video/specs/hono/middleware-builtin--body-limit.json	hono-bodylimit-p04	heading	التخزين المؤقت	برمجية وسيطة للتخزين المؤقت
+hono	video/specs/hono/middleware-builtin--combine.json	hono-combine-p04	byline	الضغط	البرمجية الوسيطة Compress
+hono	video/specs/hono/middleware-builtin--combine.json	hono-combine-p04	heading	الضغط	البرمجية الوسيطة Compress
+hono	video/specs/hono/middleware-builtin--context-storage.json	hono-cs-p04	byline	CORS	برمجية وسيطة CORS
+hono	video/specs/hono/middleware-builtin--context-storage.json	hono-cs-p04	heading	CORS	برمجية وسيطة CORS
+hono	video/specs/hono/middleware-builtin--etag.json	hono-etag-p04	byline	تقييد العناوين	وسيط تقييد IP
+hono	video/specs/hono/middleware-builtin--etag.json	hono-etag-p04	heading	تقييد العناوين	وسيط تقييد IP
+hono	video/specs/hono/middleware-builtin--logger.json	hono-logger-p04	byline	اللغة	البرمجية الوسيطة Language
+hono	video/specs/hono/middleware-builtin--logger.json	hono-logger-p04	heading	اللغة	البرمجية الوسيطة Language
+hono	video/specs/hono/middleware-builtin--method-not-allowed.json	hono-mna-p04	byline	تجاوز الطريقة	وسيط تجاوز الطريقة (Method Override)
+hono	video/specs/hono/middleware-builtin--method-not-allowed.json	hono-mna-p04	heading	تجاوز الطريقة	وسيط تجاوز الطريقة (Method Override)
+hono	video/specs/hono/middleware-builtin--method-override.json	hono-mo-p04	byline	Mount	تركيب البرمجية الوسيطة
+hono	video/specs/hono/middleware-builtin--method-override.json	hono-mo-p04	heading	Mount	تركيب البرمجية الوسيطة
+hono	video/specs/hono/middleware-builtin--mount.json	hono-mount-p04	byline	Pretty JSON	البرمجية الوسيطة Pretty JSON
+hono	video/specs/hono/middleware-builtin--mount.json	hono-mount-p04	heading	Pretty JSON	البرمجية الوسيطة Pretty JSON
+hono	video/specs/hono/middleware-builtin--trailing-slash.json	hono-ts-p04	byline	الوسائط الخارجية	برمجيات وسيطة من طرف ثالث
+hono	video/specs/hono/middleware-builtin--trailing-slash.json	hono-ts-p04	heading	الوسائط الخارجية	برمجيات وسيطة من طرف ثالث
+hono	video/specs/hono/middleware-builtin.json	hono-middleware-builtin-p09	byline	الوسائط الخارجية	برمجيات وسيطة من طرف ثالث
+hono	video/specs/hono/middleware-builtin.json	hono-middleware-builtin-p09	heading	وسائط من طرف ثالث	برمجيات وسيطة من طرف ثالث
+hono	video/specs/hono/middleware-third-party--index.json	hono-tp-p04	byline	مساعد Accepts	مساعد `Accepts`
+hono	video/specs/hono/middleware-third-party--index.json	hono-tp-p04	heading	مساعد Accepts	مساعد `Accepts`
+hpbn	video/specs/hpbn/primer-on-latency-and-bandwidth.json	hpbn-latency-bandwidth-p09	byline	الفصل الثاني	الوحدات الأساسية لـ TCP
+kinney	video/specs/kinney/ai-development-setup.json	kinney-ai-setup-p11	byline	نحو التفكير المنظومي (Towards Systems Thinking)	نحو التفكير المنظومي
+kinney	video/specs/kinney/aws.json	kinney-aws-p10	byline	إنشاء حساب AWS وتأمينه (Creating and Securing an AWS Account)	إنشاء حساب AWS وتأمينه
+kinney	video/specs/kinney/enterprise-ui--monoliths-microfrontends-and-monorepos.json	kinney-enterprise-ui-p11	byline	اتحاد الوحدات (Module Federation)	اتحاد الوحدات
+kinney	video/specs/kinney/openclaw--index.json	kinney-koc-p11	byline	الفصل التالي في هذا الكتاب	أساسيات الذكاء الاصطناعي بلغة Python
+kinney	video/specs/kinney/openclaw--index.json	kinney-koc-p11	heading	الذكاء الاصطناعي بلغة Python	أساسيات الذكاء الاصطناعي بلغة Python
+kinney	video/specs/kinney/react-typescript--index.json	kinney-rt-p09	byline	وكلاء ذكاء اصطناعي يختبرون أنفسهم	وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم
+kinney	video/specs/kinney/react-typescript--index.json	kinney-rt-p09	heading	وكلاء يختبرون أنفسهم	وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم
+kinney	video/specs/kinney/self-testing-ai-agents--index.json	kinney-sta-p11	byline	بناء أنظمة التصميم في Storybook (Building Design Systems in Storybook)	بناء أنظمة التصميم في Storybook
+kinney	video/specs/kinney/storybook--index.json	kinney-sb-p11	byline	Tailwind CSS	إطار عمل للأنماط بأدوات مساعدة
+kinney	video/specs/kinney/storybook--index.json	kinney-sb-p11	heading	التنسيق بأدوات مساعدة	إطار عمل للأنماط بأدوات مساعدة
+kinney	video/specs/kinney/tailwind--index.json	kinney-tw-p11	byline	مقدمة إلى الاختبارات (Introduction to Testing)	مقدمة إلى الاختبارات
+kinney	video/specs/kinney/tailwind--index.json	kinney-tw-p11	heading	مدخل إلى الاختبارات	مقدمة إلى الاختبارات
+kinney	video/specs/kinney/testing--index.json	kinney-testing-p11	byline	Visual Studio Code	Visual Studio Code: محرّر الشيفرة
+kinney	video/specs/kinney/testing--index.json	kinney-testing-p11	heading	محرّر الشيفرة	Visual Studio Code: محرّر الشيفرة
+mathematics-for-cs	video/specs/mathematics-for-cs/1-5-proving-implication.json	mcs-1-5-p05	byline	إذا وفقط إذا	إثبات «إذا وفقط إذا»
+mathematics-for-cs	video/specs/mathematics-for-cs/2-0-overview.json	mcs-2-0-overview-p04	heading	براهين المبدأ	براهين مبدأ الترتيب الجيّد
+mathematics-for-cs	video/specs/mathematics-for-cs/2-2-wop-template.json	mcs-2-2-p05	byline	القسم 2.3	التحليل إلى عوامل أوّلية
+mathematics-for-cs	video/specs/mathematics-for-cs/2-3-factoring-into-primes.json	mcs-2-3-p05	byline	القسم 2.4	المجموعات المرتّبة جيّدًا
+mathematics-for-cs	video/specs/mathematics-for-cs/3-2-logic-in-programs.json	mcs-3-2-p05	byline	القسم 3.3	التكافؤ والصلاحية
+mathematics-for-cs	video/specs/mathematics-for-cs/3-3-equivalence-and-validity.json	mcs-3-3-p06	byline	القسم 3.4	جبر المقولات
+mathematics-for-cs	video/specs/mathematics-for-cs/3-4-algebra-of-propositions.json	mcs-3-4-p05	byline	القسم 3.5	مسألة SAT
+mathematics-for-cs	video/specs/mathematics-for-cs/3-5-sat-problem.json	mcs-3-5-p05	byline	القسم 3.6	الصيغ المحمولية
+mathematics-for-cs	video/specs/mathematics-for-cs/4-2-sequences.json	mcs-4-2-p05	byline	القسم 4.3	الدوال
+mathematics-for-cs	video/specs/mathematics-for-cs/4-3-functions.json	mcs-4-3-p05	byline	القسم 4.4	العلاقات الثنائية
+mathematics-for-cs	video/specs/mathematics-for-cs/4-4-binary-relations.json	mcs-4-4-p06	byline	القسم 4.5	العددية المنتهية
+mathematics-for-cs	video/specs/mathematics-for-cs/4-5-finite-cardinality.json	mcs-4-5-p05	byline	الاستقراء: الفكرة	الاستقراء
+mathematics-for-cs	video/specs/mathematics-for-cs/5-1-3-template.json	5-1-3-template-c01	byline	القسم 5.1.4	كتابة نظيفة للبرهان
+mathematics-for-cs	video/specs/mathematics-for-cs/5-1-4-clean-writeup.json	5-1-4-clean-writeup-c01	byline	القسم 5.1.5	مثال أعقد
+mathematics-for-cs	video/specs/mathematics-for-cs/5-2-4-making-change.json	5-2-4-making-change-c01	byline	القسم 5.2.5	لعبة الأكوام
+mathematics-for-cs	video/specs/mathematics-for-cs/6-1-states-and-transitions.json	mcs-6-1-states-and-transitions-p05	byline	القسم 6.2	مبدأ الثبات
+mathematics-for-cs	video/specs/mathematics-for-cs/6-2-2-statement-of-invariant.json	6-2-2-statement-of-invariant-c01	byline	القسم 6.2.3	مثال Die Hard
+mathematics-for-cs	video/specs/mathematics-for-cs/6-3-3-termination-well-ordered.json	mcs-6-3-3-termination-well-ordered-p05	byline	القسم 6.3.4	روبوت يقفز جنوبًا وشرقًا (اختياري)
+mathematics-for-cs	video/specs/mathematics-for-cs/6-4-2-marriage-day.json	mcs-6-4-2-marriage-day-p05	byline	القسم 6.4.3	وعاشوا جميعًا في سعادة دائمة…
+mathematics-for-cs	video/specs/mathematics-for-cs/7-1-1-structural-induction.json	7-1-1-structural-induction-c01	byline	القسم 7.2	سلاسل الأقواس المتوافقة
+mathematics-for-cs	video/specs/mathematics-for-cs/7-3-2-ill-formed-definitions.json	7-3-2-ill-formed-definitions-c01	byline	القسم 7.4	التعبيرات الحسابية
+mathematics-for-cs	video/specs/mathematics-for-cs/7-4-1-evaluation-and-substitution.json	7-4-1-evaluation-and-substitution-c01	byline	القسم 7.5	الألعاب كنوع بيانات عودي
+mathematics-for-cs	video/specs/mathematics-for-cs/7-4-arithmetic-expressions.json	7-4-arithmetic-expressions-c01	byline	القسم 7.4.1	التقييم والتعويض في التعبيرات الحسابية
+mathematics-for-cs	video/specs/mathematics-for-cs/7-5-1-game-strategies.json	mcs-7-5-1-game-strategies-p05	byline	القسم 7.5.2	المبرهنة الأساسية لألعاب الفوز والخسارة
+mathematics-for-cs	video/specs/mathematics-for-cs/7-6-1-binary-branching.json	mcs-7-6-1-binary-branching-p05	byline	القسم 7.6.2	الأشجار الثنائية
+mathematics-for-cs	video/specs/mathematics-for-cs/7-6-2-binary-trees.json	7-6-2-binary-trees-c01	byline	القسم 7.6.3	خصائص الأشجار العودية
+mathematics-for-cs	video/specs/mathematics-for-cs/7-6-6-number-labels.json	mcs-7-6-6-number-labels-p05	byline	القسم 7.6.7	الإدراج في أشجار AVL
+mathematics-for-cs	video/specs/mathematics-for-cs/7-6-7-avl-insertions.json	mcs-7-6-7-avl-insertions-p05	byline	القسم 7.7	الاستقراء في علوم الحاسوب
+mathematics-for-cs	video/specs/mathematics-for-cs/7-6-search-trees.json	mcs-7-6-search-trees-p05	byline	القسم 7.6.1	التفريع الثنائي
+mathematics-for-cs	video/specs/mathematics-for-cs/8-1-1-infinity-is-different.json	8-1-1-infinity-is-different-c01	byline	القسم 8.1.2	المجموعات القابلة للعدّ
+mathematics-for-cs	video/specs/mathematics-for-cs/8-1-2-countable-sets.json	8-1-2-countable-sets-c01	byline	القسم 8.1.3	مجموعات القوى أكبر تمامًا
+mathematics-for-cs	video/specs/mathematics-for-cs/8-1-5-more-countable.json	mcs-8-1-5-more-countable-p05	byline	القسم 8.1.4	الحجّة القُطرية
+mathematics-for-cs	video/specs/mathematics-for-cs/8-3-2-zfc-axioms.json	8-3-2-zfc-axioms-c01	byline	القسم 8.3.3	تجنّب مفارقة راسل
+mathematics-for-cs	video/specs/mathematics-for-cs/8-3-3-avoiding-russell.json	8-3-3-avoiding-russell-c01	byline	القسم 8.4	هل يعمل كل هذا حقًّا؟
+mathematics-for-cs	video/specs/mathematics-for-cs/9-10-1-computing-eulers.json	9-10-1-computing-eulers-c01	byline	القسم 9.11	التشفير بالمفتاح العام RSA
+mathematics-for-cs	video/specs/mathematics-for-cs/9-5-2-breaking-v1.json	9-5-2-breaking-v1-c01	byline	القسم 9.6	الحساب النمطي
+mathematics-for-cs	video/specs/mathematics-for-cs/ch04-math-data-types--sec-sets.json	mcs-4-1-p10	byline	الفصل الخامس	الاستقراء العادي
+mathematics-for-cs	video/specs/mathematics-for-cs/ch04-math-data-types--sec-sets.json	mcs-4-1-p10	heading	الاستقراء	الاستقراء العادي
+mathematics-for-cs	video/specs/mathematics-for-cs/ch05-induction-1.json	mcs-5-1-p16	byline	القسم ٥٫١	الاستقراء العادي
+mathematics-for-cs	video/specs/mathematics-for-cs/ch05-induction-2.json	mcs-5-2-p13	byline	القسم ٥٫٣	الاستقراء القويّ مقابل الاستقراء مقابل الترتيب الجيّد
+mathematics-for-cs	video/specs/mathematics-for-cs/ch06-state-machines-1.json	mcs-6-1-p13	byline	الصحة والانتهاء	الصحة الجزئية والانتهاء
+mathematics-for-cs	video/specs/mathematics-for-cs/ch06-state-machines-2.json	mcs-6-2-p13	byline	الزواج المستقرّ	مسألة الزواج المستقرّ
+mathematics-for-cs	video/specs/mathematics-for-cs/ch06-state-machines-3.json	mcs-6-3-p13	byline	الفصل السابع	أنواع البيانات العودية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch07-recursive-data-types--index.json	mcs-7-1-p12	byline	القسم ٧٫٣	الدوال العودية على الأعداد الصحيحة غير السالبة
+mathematics-for-cs	video/specs/mathematics-for-cs/ch07-recursive-data-types-3.json	mcs-7-3-p13	byline	القسم 7.6.3	خصائص الأشجار العودية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch07-recursive-data-types-3.json	mcs-7-3-p13	heading	خصائص الأشجار	خصائص الأشجار العودية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch07-recursive-data-types-4.json	mcs-7-4-p13	byline	الفصل الثامن	المجموعات غير المنتهية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch08-infinite-sets-1.json	mcs-8-1-p13	byline	القسم 8.1.4	الحجّة القُطرية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch08-infinite-sets-2.json	mcs-8-2-p13	byline	القسم ٨٫٣	منطق المجموعات
+mathematics-for-cs	video/specs/mathematics-for-cs/ch08-infinite-sets-3.json	mcs-8-3-p11	byline	الفصل التاسع	نظرية الأعداد
+mathematics-for-cs	video/specs/mathematics-for-cs/ch09-number-theory-1.json	mcs-9-1-p12	byline	القسم ٩٫٢٫١	خوارزمية إقليدس
+mathematics-for-cs	video/specs/mathematics-for-cs/ch09-number-theory-2.json	mcs-9-2-p12	byline	القسم ٩٫٦	الحساب النمطي
+mathematics-for-cs	video/specs/mathematics-for-cs/ch09-number-theory-3.json	mcs-9-3-p11	byline	القسم ٩٫١١	التشفير بالمفتاح العام RSA
+mathematics-for-cs	video/specs/mathematics-for-cs/ch09-number-theory-4.json	mcs-9-4-p11	byline	القسم ٩٫١٢	ما علاقة SAT بهذا؟
+mathematics-for-cs	video/specs/mathematics-for-cs/ch09-number-theory-5.json	mcs-9-5-p11	byline	الفصل العاشر	الرسوم البيانية الموجّهة والعلاقات الجزئية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch09-number-theory-5.json	mcs-9-5-p11	heading	الرسوم الموجّهة	الرسوم البيانية الموجّهة والعلاقات الجزئية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch10-directed-graphs-1.json	mcs-10-1-p11	byline	القسم ١٠٫٥	الرسوم البيانية الموجّهة اللادورية والجدولة
+mathematics-for-cs	video/specs/mathematics-for-cs/ch10-directed-graphs-2.json	mcs-10-2-p11	byline	القسم ١٠٫١٠	علاقات التكافؤ
+mathematics-for-cs	video/specs/mathematics-for-cs/ch10-directed-graphs-3.json	mcs-10-3-p10	byline	الفصل الحادي عشر	شبكات الاتصال
+mathematics-for-cs	video/specs/mathematics-for-cs/ch11-communication-networks-1.json	mcs-11-1-p11	byline	الفصل الثاني عشر	الرسوم البيانية البسيطة
+mathematics-for-cs	video/specs/mathematics-for-cs/ch11-communication-networks-1.json	mcs-11-1-p11	heading	الرسوم البسيطة	الرسوم البيانية البسيطة
+mathematics-for-cs	video/specs/mathematics-for-cs/ch12-simple-graphs-1.json	mcs-12-1-p10	byline	القسم ١٢٫٦	التلوين
+mathematics-for-cs	video/specs/mathematics-for-cs/ch12-simple-graphs-2.json	mcs-12-2-p10	byline	القسم ١٢٫١١	الغابات والأشجار
+mathematics-for-cs	video/specs/mathematics-for-cs/ch12-simple-graphs-3.json	mcs-12-3-p10	byline	الفصل الثالث عشر	الرسوم البيانية المستوية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch12-simple-graphs-3.json	mcs-12-3-p10	heading	الرسوم المستوية	الرسوم البيانية المستوية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch13-planar-graphs--index.json	mcs-13-1-p10	byline	الفصل الرابع عشر	المجاميع والتقاربات
+mathematics-for-cs	video/specs/mathematics-for-cs/ch13-planar-graphs--index.json	mcs-13-1-p10	heading	المجاميع والتقريب	المجاميع والتقاربات
+mathematics-for-cs	video/specs/mathematics-for-cs/ch14-sums-asymptotics--index.json	mcs-14-1-p11	byline	الفصل الخامس عشر	قواعد العددية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch14-sums-asymptotics--index.json	mcs-14-1-p11	heading	قواعد العدّ	قواعد العددية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch15-cardinality-rules-2.json	mcs-15-2-p10	byline	الفصل السادس عشر	الدوال المولِّدة
+mathematics-for-cs	video/specs/mathematics-for-cs/ch15-cardinality-rules-3.json	mcs-15-3-p08	byline	القسم ١٥٫١٠	البراهين التوافقية
+mathematics-for-cs	video/specs/mathematics-for-cs/ch20-deviation--sec-estimation-by-random-sampling.json	mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-closing	byline	الجزء الأول	المشي العشوائي
+mathematics-for-cs	video/specs/mathematics-for-cs/ch21-random-walks--index.json	mathematics-for-cs-ch21-random-walks--index-closing	byline	الجزء الأول	التعاودات
+mathematics-for-cs	video/specs/mathematics-for-cs/ch22-recurrences--index.json	mathematics-for-cs-ch22-recurrences--index-closing	byline	القسم 22.3	التعاودات الخطية
+mathematics-for-cs	video/specs/mathematics-for-cs/propositions-from-propositions.json	mcs-3-1-p10	heading	أنواع البيانات الرياضية	المجموعات
+missing-semester	video/specs/missing-semester/agentic-coding.json	missing-semester-agentic-coding-p10	heading	من الوكيل إلى ما بعد الشيفرة	ما وراء الشيفرة
+missing-semester	video/specs/missing-semester/beyond-code.json	missing-semester-beyond-code-p11	heading	من التواصل إلى جودة الشيفرة	جودة الشيفرة
+missing-semester	video/specs/missing-semester/code-quality.json	missing-semester-code-quality-p11	heading	من الجودة إلى البيانات	معالجة وصقل البيانات
+missing-semester	video/specs/missing-semester/command-line-environment.json	missing-semester-command-line-environment-p11	heading	من الطرفية إلى محررك	بيئة التطوير والأدوات
+missing-semester	video/specs/missing-semester/course-shell.json	missing-semester-course-shell-p06	heading	من الأوامر إلى البرامج	بيئة سطر الأوامر
+missing-semester	video/specs/missing-semester/data-wrangling.json	missing-semester-data-wrangling-p11	heading	من البيانات إلى خليط المواضيع	خليط من المواضيع
+missing-semester	video/specs/missing-semester/debugging-profiling.json	missing-semester-debugging-profiling-p11	byline	التحكم في الإصدارات	التحكم في الإصدارات وGit
+missing-semester	video/specs/missing-semester/debugging-profiling.json	missing-semester-debugging-profiling-p11	heading	من الخطأ إلى التاريخ	التحكم في الإصدارات وGit
+missing-semester	video/specs/missing-semester/development-environment.json	missing-semester-development-environment-p11	byline	تصفّي الأخطاء والقياس	تصحيح الأخطاء وتوصيف الأداء
+missing-semester	video/specs/missing-semester/development-environment.json	missing-semester-development-environment-p11	heading	من المحرر إلى التعطّل	تصحيح الأخطاء وتوصيف الأداء
+missing-semester	video/specs/missing-semester/potpourri.json	missing-semester-potpourri-p11	heading	من الخليط إلى الأسئلة	أسئلة وأجوبة
+missing-semester	video/specs/missing-semester/qa.json	missing-semester-qa-p11	heading	من الأسئلة إلى الأمان	الأمان والتشفير
+missing-semester	video/specs/missing-semester/shipping-code.json	missing-semester-shipping-code-p11	heading	من النشر إلى الوكيل	البرمجة بالوكلاء
+missing-semester	video/specs/missing-semester/version-control.json	missing-semester-version-control-p11	heading	من الالتزام إلى النشر	تغليف الشيفرة ونشرها
+mit-6100l	video/specs/mit-6100l/lecture-01.json	mit-6100l-l01-p12	byline	المحاضرة 2	المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع
+mit-6100l	video/specs/mit-6100l/lecture-01.json	mit-6100l-l01-p12	heading	المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع	النصوص، والإدخال/الإخراج، والتفرّع
+mit-6100l	video/specs/mit-6100l/lecture-02.json	mit-6100l-l02-p10	byline	المحاضرة 3	المحاضرة 3: التكرار
+mit-6100l	video/specs/mit-6100l/lecture-02.json	mit-6100l-l02-p10	heading	المحاضرة 3: التكرار	التكرار
+mit-6100l	video/specs/mit-6100l/lecture-03.json	mit-6100l-l03-p10	byline	المحاضرة 4	المحاضرة 4: التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية
+mit-6100l	video/specs/mit-6100l/lecture-03.json	mit-6100l-l03-p10	heading	المحاضرة 4: التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية	التكرارات على النصوص، والتخمين والتحقّق، والأعداد الثنائية
+mit-6100l	video/specs/mit-6100l/lecture-04.json	mit-6100l-l04-p10	byline	المحاضرة 5	المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب
+mit-6100l	video/specs/mit-6100l/lecture-04.json	mit-6100l-l04-p10	heading	المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب	الأعداد العشرية العائمة وطرق التقريب
+mit-6100l	video/specs/mit-6100l/lecture-05.json	mit-6100l-l05-p10	byline	المحاضرة 6	المحاضرة 6: البحث بالتنصيف
+mit-6100l	video/specs/mit-6100l/lecture-05.json	mit-6100l-l05-p10	heading	المحاضرة 6: البحث بالتنصيف	البحث بالتنصيف
+mit-6100l	video/specs/mit-6100l/lecture-06.json	mit-6100l-l06-p10	byline	المحاضرة 7	المحاضرة 7: التفكيك والتجريد والدوال
+mit-6100l	video/specs/mit-6100l/lecture-06.json	mit-6100l-l06-p10	heading	المحاضرة 7: التفكيك والتجريد والدوال	التفكيك والتجريد والدوال
+mit-6100l	video/specs/mit-6100l/lecture-07.json	mit-6100l-l07-p10	byline	المحاضرة 8	المحاضرة 8: الدوال ككائنات
+mit-6100l	video/specs/mit-6100l/lecture-07.json	mit-6100l-l07-p10	heading	المحاضرة 8: الدوال ككائنات	الدوال ككائنات
+mit-6100l	video/specs/mit-6100l/lecture-08.json	mit-6100l-l08-p10	byline	المحاضرة 9	المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم
+mit-6100l	video/specs/mit-6100l/lecture-08.json	mit-6100l-l08-p10	heading	المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم	دوال Lambda، والصفوف (Tuples)، والقوائم
+mit-6100l	video/specs/mit-6100l/lecture-09.json	mit-6100l-l09-p10	byline	المحاضرة 10	المحاضرة 10: القوائم وقابلية التغيير
+mit-6100l	video/specs/mit-6100l/lecture-09.json	mit-6100l-l09-p10	heading	المحاضرة 10: القوائم وقابلية التغيير	القوائم وقابلية التغيير
+mit-6100l	video/specs/mit-6100l/lecture-10.json	mit-6100l-l10-p10	byline	المحاضرة 11	المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ
+mit-6100l	video/specs/mit-6100l/lecture-10.json	mit-6100l-l10-p10	heading	المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ	الأسماء المستعارة (Aliasing) والاستنساخ
+mit-6100l	video/specs/mit-6100l/lecture-11.json	mit-6100l-l11-p10	byline	المحاضرة 12	المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء
+mit-6100l	video/specs/mit-6100l/lecture-11.json	mit-6100l-l11-p10	heading	المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء	قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء
+mit-6100l	video/specs/mit-6100l/lecture-12.json	mit-6100l-l12-p10	byline	المحاضرة 13	المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات
+mit-6100l	video/specs/mit-6100l/lecture-12.json	mit-6100l-l12-p10	heading	المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات	الاستثناءات (Exceptions) والتأكيدات
+mit-6100l	video/specs/mit-6100l/lecture-13.json	mit-6100l-l13-p09	byline	المحاضرة 14	المحاضرة 14: القواميس
+mit-6100l	video/specs/mit-6100l/lecture-13.json	mit-6100l-l13-p09	heading	المحاضرة 14: القواميس	القواميس
+mit-6100l	video/specs/mit-6100l/lecture-14.json	mit-6100l-l14-p11	byline	المحاضرة 15	المحاضرة 15: الاستدعاء الذاتي
+mit-6100l	video/specs/mit-6100l/lecture-14.json	mit-6100l-l14-p11	heading	المحاضرة 15: الاستدعاء الذاتي	الاستدعاء الذاتي
+mit-6100l	video/specs/mit-6100l/lecture-15.json	mit-6100l-l15-p11	byline	المحاضرة 16	المحاضرة 16: الاستدعاء الذاتي على غير الأعداد
+mit-6100l	video/specs/mit-6100l/lecture-15.json	mit-6100l-l15-p11	heading	المحاضرة 16: الاستدعاء الذاتي على غير الأعداد	الاستدعاء الذاتي على غير الأعداد
+mit-6100l	video/specs/mit-6100l/lecture-16.json	mit-6100l-l16-p11	byline	المحاضرة 17	المحاضرة 17: الأصناف في بايثون
+mit-6100l	video/specs/mit-6100l/lecture-16.json	mit-6100l-l16-p11	heading	المحاضرة 17: الأصناف في بايثون	الأصناف في بايثون
+mit-6100l	video/specs/mit-6100l/lecture-17.json	mit-6100l-l17-p11	byline	المحاضرة 18	المحاضرة 18: المزيد من دوال الأصناف في بايثون
+mit-6100l	video/specs/mit-6100l/lecture-17.json	mit-6100l-l17-p11	heading	المحاضرة 18: المزيد من دوال الأصناف في بايثون	المزيد من دوال الأصناف في بايثون
+mit-6100l	video/specs/mit-6100l/lecture-18.json	mit-6100l-l18-p11	byline	المحاضرة 19	المحاضرة 19: الوراثة
+mit-6100l	video/specs/mit-6100l/lecture-18.json	mit-6100l-l18-p11	heading	المحاضرة 19: الوراثة	الوراثة
+mit-6100l	video/specs/mit-6100l/lecture-19.json	mit-6100l-l19-p11	byline	المحاضرة 20	المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة
+mit-6100l	video/specs/mit-6100l/lecture-19.json	mit-6100l-l19-p11	heading	المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة	مثال البرمجة كائنية التوجه: متتبّع اللياقة
+mit-6100l	video/specs/mit-6100l/lecture-20.json	mit-6100l-l20-p11	byline	المحاضرة 21	المحاضرة 21: قياس زمن البرامج وعدّ العمليات
+mit-6100l	video/specs/mit-6100l/lecture-20.json	mit-6100l-l20-p11	heading	المحاضرة 21: قياس زمن البرامج وعدّ العمليات	قياس زمن البرامج وعدّ العمليات
+mit-6100l	video/specs/mit-6100l/lecture-21.json	mit-6100l-l21-p11	byline	المحاضرة 22	المحاضرة 22: الصنف O الكبير والصنف ثيتا
+mit-6100l	video/specs/mit-6100l/lecture-21.json	mit-6100l-l21-p11	heading	المحاضرة 22: الصنف O الكبير والصنف ثيتا	الصنف O الكبير والصنف ثيتا
+mit-6100l	video/specs/mit-6100l/lecture-22-big-oh-and-theta.json	mit-6100l-l22-p11	byline	المحاضرة 23	المحاضرة 23: أمثلة على أصناف التعقيد
+mit-6100l	video/specs/mit-6100l/lecture-22-big-oh-and-theta.json	mit-6100l-l22-p11	heading	المحاضرة 23: أمثلة على أصناف التعقيد	أمثلة على أصناف التعقيد
+mit-6100l	video/specs/mit-6100l/lecture-23-complexity-classes.json	mit-6100l-l23-p11	byline	المحاضرة 24	المحاضرة 24: خوارزميات الترتيب
+mit-6100l	video/specs/mit-6100l/lecture-23-complexity-classes.json	mit-6100l-l23-p11	heading	المحاضرة 24: خوارزميات الترتيب	خوارزميات الترتيب
+mooc	video/specs/mooc/part-1--1-getting-started.json	mooc-part-1-1-p09	byline	برمجة بايثون 2026	المعلومات من المستخدم
+mooc	video/specs/mooc/part-1--1-getting-started.json	mooc-part-1-1-p09	heading	معلومات من المستخدم	المعلومات من المستخدم
+mooc	video/specs/mooc/part-10--1-class-hierarchies.json	mooc-part-10-1-p09	byline	برمجة بايثون 2026	مُعدِّلات الوصول
+mooc	video/specs/mooc/part-10--1-class-hierarchies.json	mooc-part-10-1-p09	heading	محددات الوصول	مُعدِّلات الوصول
+mooc	video/specs/mooc/part-11--1-list-comprehensions.json	mooc-part-11-1-p09	byline	برمجة بايثون 2026	المزيد من الإدراكات
+mooc	video/specs/mooc/part-11--1-list-comprehensions.json	mooc-part-11-1-p09	heading	المزيد عن الإدراكات	المزيد من الإدراكات
+mooc	video/specs/mooc/part-12--1-functions-as-arguments.json	mooc-part-12-1-p10	byline	برمجة بايثون 2026	المولّدات
+mooc	video/specs/mooc/part-13--1-pygame.json	mooc-part-13-1-p09	heading	الرسوم المتحركة	التحريك
+mooc	video/specs/mooc/part-13--3-events.json	mooc-part-13-3-p10	heading	رسم الأشكال والنصوص	تقنيات pygame إضافية
+mooc	video/specs/mooc/part-13--4-more-pygame-techniques.json	mooc-part-13-4-p08	byline	مشروع اللعبة	الجزء 14
+mooc	video/specs/mooc/part-2--1-programming_terminology.json	mooc-part-2-1-p10	byline	برمجة بايثون 2026	المزيد عن الجمل الشرطية
+mooc	video/specs/mooc/part-3--1-loops-with-conditions.json	mooc-part-3-1-p09	byline	برمجة بايثون 2026	العمل مع السلاسل النصية
+mooc	video/specs/mooc/part-4/1-vscode.json	mooc-part-4-1-p09	byline	برمجة بايثون 2026	المزيد من الدوال
+mooc	video/specs/mooc/part-5--1-more-lists.json	mooc-part-5-1-p10	byline	برمجة بايثون 2026	المراجع
+mooc	video/specs/mooc/part-6--1-reading-files.json	mooc-part-6-1-p09	byline	برمجة بايثون 2026	كتابة الملفات
+mooc	video/specs/mooc/part-7--1-modules.json	mooc-part-7-1-p09	byline	برمجة بايثون 2026	العشوائية
+mooc	video/specs/mooc/part-8--1-objects-and-methods.json	mooc-part-8-1-p10	byline	برمجة بايثون 2026	الأصناف والكائنات
+mooc	video/specs/mooc/part-9--1-objects-and-references.json	mooc-part-9-1-p09	byline	برمجة بايثون 2026	الكائنات كخصائص
+nand2tetris-2	video/specs/nand2tetris-2/project07.json	nand2tetris-2/project07-closing	heading	المشروع 8: الآلة الافتراضية II: التحكم في البرنامج	الآلة الافتراضية II: التحكم في البرنامج
+open-data-structures	video/specs/open-data-structures/1-introduction.json	ods-1-p10	byline	الفصل الثاني	2. القوائم المعتمدة على المصفوفات
+open-data-structures	video/specs/open-data-structures/1-introduction.json	ods-1-p10	heading	القوائم المعتمدة على المصفوفات	2. القوائم المعتمدة على المصفوفات
+ostep	video/specs/ostep/cpu-intro.json	ostep/cpu-intro-closing	byline	استراحة: واجهة برمجة العمليات	الفصل 5: استراحة: واجهة برمجة العمليات
+ostep	video/specs/ostep/cpu-intro.json	ostep/cpu-intro-closing	heading	الفصل 5: استراحة: واجهة برمجة العمليات	استراحة: واجهة برمجة العمليات
+ostep	video/specs/ostep/cpu-mechanisms--index.json	ostep-cpu-mechanisms-p11	byline	الجدولة: مقدمة	الفصل 7: الجدولة: مقدمة
+ostep	video/specs/ostep/cpu-mechanisms--index.json	ostep-cpu-mechanisms-p11	heading	من الآلية إلى السياسة	الجدولة: مقدمة
+ostep	video/specs/ostep/cpu-sched--index.json	ostep-cpu-sched-p11	byline	الجدولة: قائمة الانتظار متعددة المستويات	الفصل 8: الجدولة: قائمة الانتظار متعددة المستويات
+ostep	video/specs/ostep/cpu-sched--index.json	ostep-cpu-sched-p11	heading	من البسيط إلى الواقعي	الجدولة: قائمة الانتظار متعددة المستويات
+ostep	video/specs/ostep/cpu-sched-lottery--index.json	ostep-cpu-sched-lottery-p11	byline	الجدولة على معالجات متعددة	الفصل 10: الجدولة على معالجات متعددة، متقدّم
+ostep	video/specs/ostep/cpu-sched-lottery--index.json	ostep-cpu-sched-lottery-p11	heading	من معالج واحد إلى عدة	الجدولة على معالجات متعددة، متقدّم
+ostep	video/specs/ostep/cpu-sched-mlfq--index.json	ostep-cpu-sched-mlfq-p11	byline	الجدولة: الحصة التناسبية	الفصل 9: الجدولة: الحصة التناسبية
+ostep	video/specs/ostep/cpu-sched-mlfq--index.json	ostep-cpu-sched-mlfq-p11	heading	من التعلّم إلى الحصة	الجدولة: الحصة التناسبية
+ostep	video/specs/ostep/cpu-sched-multi--index.json	ostep-cpu-sched-multi-p11	byline	التجريد: فضاءات العناوين	الفصل 13: التجريد: فضاءات العناوين
+ostep	video/specs/ostep/cpu-sched-multi--index.json	ostep-cpu-sched-multi-p11	heading	من المعالجات إلى الذاكرة	التجريد: فضاءات العناوين
+ostep	video/specs/ostep/dialogue-concurrency.json	ostep-25-p07	byline	التزامن: مقدمة	الفصل 26: التزامن: مقدمة
+ostep	video/specs/ostep/dialogue-concurrency.json	ostep-25-p07	heading	مقدمة التزامن	التزامن: مقدمة
+ostep	video/specs/ostep/dialogue-distribution.json	ostep-47-p07	byline	الأنظمة الموزّعة	الفصل 48: الأنظمة الموزّعة
+ostep	video/specs/ostep/dialogue-labs--index.json	ostep-dialogue-labs-p07	heading	دليل تمهيدي	المعمل: دليل تمهيدي
+ostep	video/specs/ostep/dialogue-persistence.json	ostep-35-p08	byline	أجهزة الإدخال والإخراج	الفصل 36: أجهزة الإدخال والإخراج
+ostep	video/specs/ostep/dialogue-security.json	ostep-52-p07	byline	مقدمة في الأمن	الفصل 53: مقدمة في الأمن
+ostep	video/specs/ostep/dialogue-threeeasy--index.json	ostep-dialogue-threeeasy-p07	byline	مقدمة في أنظمة التشغيل	الفصل 2: مقدمة في أنظمة التشغيل
+ostep	video/specs/ostep/dialogue-virtualization--index.json	ostep-dialogue-virtualization-p06	byline	التجريد: العملية	الفصل 4: التجريد: العملية
+ostep	video/specs/ostep/dist-afs.json	ostep-50-p10	byline	حوار: الأنظمة الموزّعة، خلاصة	الفصل 51: حوار: الأنظمة الموزّعة، خلاصة
+ostep	video/specs/ostep/dist-afs.json	ostep-50-p10	heading	خلاصة التوزيع	حوار: الأنظمة الموزّعة، خلاصة
+ostep	video/specs/ostep/dist-dialogue.json	ostep-51-p07	byline	حوار: الأمن	الفصل 52: حوار: الأمن
+ostep	video/specs/ostep/dist-intro.json	ostep-48-p10	byline	نظام ملفات الشبكة (NFS)	الفصل 49: نظام ملفات الشبكة
+ostep	video/specs/ostep/dist-nfs.json	ostep-49-p11	byline	نظام ملفات أندرو (AFS)	الفصل 50: نظام ملفات أندرو
+ostep	video/specs/ostep/file-devices.json	ostep-36-p08	byline	محرّكات الأقراص الصلبة	الفصل 37: محرّكات الأقراص الصلبة
+ostep	video/specs/ostep/file-devices.json	ostep-36-p08	heading	الأقراص الصلبة	محرّكات الأقراص الصلبة
+ostep	video/specs/ostep/file-dialogue.json	ostep-46-p07	byline	حوار حول الأنظمة الموزّعة	الفصل 47: حوار حول الأنظمة الموزّعة
+ostep	video/specs/ostep/file-dialogue.json	ostep-46-p07	heading	حوار حول التوزيع	حوار حول الأنظمة الموزّعة
+ostep	video/specs/ostep/file-disks.json	ostep-37-p08	byline	المصفوفات المتكرّرة من الأقراص الرخيصة	الفصل 38: المصفوفات المتكرّرة من الأقراص الرخيصة، RAID
+ostep	video/specs/ostep/file-disks.json	ostep-37-p08	heading	مصفوفات الأقراص	المصفوفات المتكرّرة من الأقراص الرخيصة، RAID
+ostep	video/specs/ostep/file-ffs.json	ostep-41-p08	byline	الاتساق بعد الانهيار: FSCK والسجلّات	الفصل 42: الاتساق بعد الانهيار: FSCK والسجلّات
+ostep	video/specs/ostep/file-ffs.json	ostep-41-p08	heading	بعد الانهيار	الاتساق بعد الانهيار: FSCK والسجلّات
+ostep	video/specs/ostep/file-implementation.json	ostep-40-p08	byline	المحلّية ونظام الملفات السريع	الفصل 41: المحلّية ونظام الملفات السريع
+ostep	video/specs/ostep/file-implementation.json	ostep-40-p08	heading	المحلّية	المحلّية ونظام الملفات السريع
+ostep	video/specs/ostep/file-integrity.json	ostep-45-p09	byline	حوار ختامي حول الاستمرارية	الفصل 46: حوار ختامي حول الاستمرارية
+ostep	video/specs/ostep/file-integrity.json	ostep-45-p09	heading	حوار ختامي	حوار ختامي حول الاستمرارية
+ostep	video/specs/ostep/file-intro.json	ostep-39-p08	byline	تنفيذ نظم الملفات	الفصل 40: تنفيذ نظم الملفات
+ostep	video/specs/ostep/file-intro.json	ostep-39-p08	heading	كيف تُنفَّذ	تنفيذ نظم الملفات
+ostep	video/specs/ostep/file-raid.json	ostep-38-p08	byline	استراحة: الملفات والأدلّة	الفصل 39: استراحة: الملفات والأدلّة
+ostep	video/specs/ostep/file-raid.json	ostep-38-p08	heading	الملفات والأدلّة	استراحة: الملفات والأدلّة
+ostep	video/specs/ostep/file-ssd.json	ostep-44-p11	byline	سلامة البيانات وحمايتها	الفصل 45: سلامة البيانات وحمايتها
+ostep	video/specs/ostep/file-ssd.json	ostep-44-p11	heading	هل وصل كما كتبته؟	سلامة البيانات وحمايتها
+ostep	video/specs/ostep/lab-projects-systems--index.json	ostep-lab-projects-systems-p05	byline	مشاريع xv6	المعمل: مشاريع xv6
+ostep	video/specs/ostep/lab-projects-systems--index.json	ostep-lab-projects-systems-p05	heading	مشاريع xv6	المعمل: مشاريع xv6
+ostep	video/specs/ostep/lab-projects-xv6--index.json	ostep-lab-projects-xv6-p05	byline	مشاريع xv6	المعمل: مشاريع xv6
+ostep	video/specs/ostep/lab-projects-xv6--index.json	ostep-lab-projects-xv6-p05	heading	مشاريع xv6	المعمل: مشاريع xv6
+ostep	video/specs/ostep/lab-tutorial--index.json	ostep-lab-tutorial-p05	byline	مشاريع الأنظمة	المعمل: مشاريع الأنظمة
+ostep	video/specs/ostep/lab-tutorial--index.json	ostep-lab-tutorial-p05	heading	مشاريع الأنظمة	المعمل: مشاريع الأنظمة
+ostep	video/specs/ostep/preface--index.json	ostep-preface-p08	byline	حوار: القطع الثلاث السهلة	الفصل 1: حوار: القطع الثلاث السهلة
+ostep	video/specs/ostep/security-access.json	ostep-55-p09	byline	التعمية	الفصل 56: التعمية
+ostep	video/specs/ostep/security-authentication.json	ostep-54-p09	byline	التحكّم في الوصول	الفصل 55: التحكّم في الوصول
+ostep	video/specs/ostep/security-intro.json	ostep-53-p10	byline	المصادقة	الفصل 54: المصادقة
+ostep	video/specs/ostep/threads-api.json	ostep-27-p07	byline	الأقفال	الفصل 28: الأقفال
+ostep	video/specs/ostep/threads-api.json	ostep-27-p07	heading	كيف نصنع قفلًا؟	الأقفال
+ostep	video/specs/ostep/threads-bugs.json	ostep-32-p08	byline	التزامن القائم على الأحداث	الفصل 33: التزامن القائم على الأحداث، متقدّم
+ostep	video/specs/ostep/threads-bugs.json	ostep-32-p08	heading	بلا خيوط	التزامن القائم على الأحداث، متقدّم
+ostep	video/specs/ostep/threads-cv.json	ostep-30-p08	byline	الإشارات	الفصل 31: الإشارات
+ostep	video/specs/ostep/threads-cv.json	ostep-30-p08	heading	عدّاد بدل الشرط	الإشارات
+ostep	video/specs/ostep/threads-dialogue.json	ostep-34-p08	byline	حوار حول الاستمرارية	الفصل 35: حوار حول الاستمرارية
+ostep	video/specs/ostep/threads-dialogue.json	ostep-34-p08	heading	ندخل الحفظ	حوار حول الاستمرارية
+ostep	video/specs/ostep/threads-events.json	ostep-33-p08	byline	حوار ختامي حول التزامن	الفصل 34: حوار ختامي حول التزامن
+ostep	video/specs/ostep/threads-events.json	ostep-33-p08	heading	حوار ختامي	حوار ختامي حول التزامن
+ostep	video/specs/ostep/threads-intro.json	ostep-26-p09	byline	واجهة الخيوط	الفصل 27: استراحة: واجهة برمجة الخيوط
+ostep	video/specs/ostep/threads-intro.json	ostep-26-p09	heading	واجهة الخيوط	استراحة: واجهة برمجة الخيوط
+ostep	video/specs/ostep/threads-locks-usage.json	ostep-29-p08	byline	الانتظار بشرط	الفصل 30: المتغيّرات الشرطية
+ostep	video/specs/ostep/threads-locks-usage.json	ostep-29-p08	heading	الانتظار بشرط	المتغيّرات الشرطية
+ostep	video/specs/ostep/threads-locks.json	ostep-28-p10	byline	استخدام الأقفال	الفصل 29: بنى بيانات متزامنة قائمة على الأقفال
+ostep	video/specs/ostep/threads-locks.json	ostep-28-p10	heading	استخدام الأقفال	بنى بيانات متزامنة قائمة على الأقفال
+ostep	video/specs/ostep/threads-sema.json	ostep-31-p08	byline	أخطاء التزامن	الفصل 32: أخطاء التزامن الشائعة
+ostep	video/specs/ostep/threads-sema.json	ostep-31-p08	heading	حين يظهر العيب متأخرًا	أخطاء التزامن الشائعة
+ostep	video/specs/ostep/vm-api--index.json	ostep-vm-api-p11	byline	الآلية: ترجمة العناوين	الفصل 15: الآلية: ترجمة العناوين
+ostep	video/specs/ostep/vm-api--index.json	ostep-vm-api-p11	heading	من الواجهة إلى الآلية	الآلية: ترجمة العناوين
+ostep	video/specs/ostep/vm-beyondphys-policy.json	ostep-22-p12	byline	أنظمة ذاكرة افتراضية كاملة	الفصل 23: أنظمة ذاكرة افتراضية كاملة
+ostep	video/specs/ostep/vm-beyondphys-policy.json	ostep-22-p12	heading	نظام كامل	أنظمة ذاكرة افتراضية كاملة
+ostep	video/specs/ostep/vm-beyondphys.json	ostep-21-p09	byline	تجاوز الذاكرة المادية: السياسات	الفصل 22: تجاوز الذاكرة المادية: السياسات
+ostep	video/specs/ostep/vm-beyondphys.json	ostep-21-p09	heading	أي صفحة تخرج؟	تجاوز الذاكرة المادية: السياسات
+ostep	video/specs/ostep/vm-complete.json	ostep-23-p10	byline	حوار: الذاكرة الافتراضية	الفصل 24: حوار: الذاكرة الافتراضية، خلاصة
+ostep	video/specs/ostep/vm-complete.json	ostep-23-p10	heading	حوار الذاكرة	حوار: الذاكرة الافتراضية، خلاصة
+ostep	video/specs/ostep/vm-dialogue.json	ostep-24-p08	byline	حوار: التزامن	الفصل 25: حوار: التزامن
+ostep	video/specs/ostep/vm-dialogue.json	ostep-24-p08	heading	حوار التزامن	حوار: التزامن
+ostep	video/specs/ostep/vm-freespace.json	ostep-vm-freespace-p11	byline	مقدمة في الترقيم الصفحي	الفصل 18: مقدمة في الترقيم الصفحي
+ostep	video/specs/ostep/vm-freespace.json	ostep-vm-freespace-p11	heading	من الفراغ إلى الصفحات	مقدمة في الترقيم الصفحي
+ostep	video/specs/ostep/vm-intro--index.json	ostep-vm-intro-p11	byline	استراحة: واجهة برمجة الذاكرة	الفصل 14: استراحة: واجهة برمجة الذاكرة
+ostep	video/specs/ostep/vm-intro--index.json	ostep-vm-intro-p11	heading	من الصورة إلى الواجهة	استراحة: واجهة برمجة الذاكرة
+ostep	video/specs/ostep/vm-mechanism--index.json	ostep-vm-mechanism-p11	byline	التقطيع	الفصل 16: التقطيع
+ostep	video/specs/ostep/vm-mechanism--index.json	ostep-vm-mechanism-p11	heading	من الاتصال إلى التقطيع	التقطيع
+ostep	video/specs/ostep/vm-paging.json	ostep-vm-paging-p11	byline	الترقيم الصفحي: ترجمات أسرع عبر مخازن الترجمة المؤقتة	الفصل 19: الترقيم الصفحي: ترجمات أسرع عبر مخازن الترجمة المؤقتة
+ostep	video/specs/ostep/vm-paging.json	ostep-vm-paging-p11	heading	ترجمات أسرع	الترقيم الصفحي: ترجمات أسرع عبر مخازن الترجمة المؤقتة
+ostep	video/specs/ostep/vm-segmentation.json	ostep-vm-segmentation-p11	byline	إدارة المساحة الحرة	الفصل 17: إدارة المساحة الحرة
+ostep	video/specs/ostep/vm-segmentation.json	ostep-vm-segmentation-p11	heading	من المقاطع إلى الفراغ	إدارة المساحة الحرة
+ostep	video/specs/ostep/vm-smalltables.json	ostep-20-p11	byline	تجاوز الذاكرة المادية	الفصل 21: تجاوز الذاكرة المادية: الآليات
+ostep	video/specs/ostep/vm-smalltables.json	ostep-20-p11	heading	حين لا تكفي الذاكرة	تجاوز الذاكرة المادية: الآليات
+ostep	video/specs/ostep/vm-tlbs.json	ostep-vm-tlbs-p11	byline	الترقيم الصفحي: جداول أصغر	الفصل 20: الترقيم الصفحي: جداول أصغر
+ostep	video/specs/ostep/vm-tlbs.json	ostep-vm-tlbs-p11	heading	جداول أصغر	الترقيم الصفحي: جداول أصغر
+tanstack-form	video/specs/tanstack-form/index.json	tanstack-form-index-p11	byline	الدرس الثاني من واحد وعشرين	تثبيت TanStack Form وإعداد أدوات التطوير
+tanstack-form	video/specs/tanstack-form/index.json	tanstack-form-index-p11	heading	التثبيت	تثبيت TanStack Form وإعداد أدوات التطوير
+tanstack-router	video/specs/tanstack-router/index.json	tanstack-router-index-p08	byline	التثبيت	التثبيت (Installation)
+tanstack-router	video/specs/tanstack-router/index.json	tanstack-router-index-p08	heading	التثبيت	التثبيت (Installation)
+use-the-index-luke	video/specs/use-the-index-luke/sql-anatomy-slow-indexes.json	use-the-index-luke-sql-anatomy-slow-indexes-p09	byline	بند الشرط	بند WHERE
+use-the-index-luke	video/specs/use-the-index-luke/sql-anatomy-slow-indexes.json	use-the-index-luke-sql-anatomy-slow-indexes-p09	heading	بند الشرط	بند WHERE
+use-the-index-luke	video/specs/use-the-index-luke/sql-anatomy-the-leaf-nodes.json	utl-sql-anatomy-the-leaf-nodes-card	byline	شجرة البحث	شجرة البحث (شجرة B) تجعل الفهرس سريعاً
+use-the-index-luke	video/specs/use-the-index-luke/sql-anatomy-the-leaf-nodes.json	utl-sql-anatomy-the-leaf-nodes-card	heading	الشجرة التي تسرّع الفهرس	شجرة البحث (شجرة B) تجعل الفهرس سريعاً
+use-the-index-luke	video/specs/use-the-index-luke/sql-anatomy-the-tree.json	utl-sql-anatomy-the-tree-card	byline	الفهارس البطيئة	الفهارس البطيئة، الجزء الأول
+use-the-index-luke	video/specs/use-the-index-luke/sql-join-hash-join-partial-objects.json	use-the-index-luke-sql-join-hash-p12	byline	ربط الدمج بالترتيب	دمج الترتيب
+use-the-index-luke	video/specs/use-the-index-luke/sql-testing-scalability-response-time-throughput-scaling-horizontal.json	use-the-index-luke-sql-testing-scalability-response-time-throughput-p12	byline	الربط	عملية الربط
+use-the-index-luke	video/specs/use-the-index-luke/sql-testing-scalability-system-load.json	use-the-index-luke-sql-testing-scalability-system-load-p09	byline	زمن الاستجابة والإنتاجية	زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي
+use-the-index-luke	video/specs/use-the-index-luke/sql-testing-scalability-system-load.json	use-the-index-luke-sql-testing-scalability-system-load-p09	heading	الزمن والإنتاجية	زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-functions.json	use-the-index-luke-sql-where-clause-functions-p08	byline	UPPER و LOWER	البحث غير الحساس لحالة الأحرف باستخدام `UPPER` أو `LOWER`
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-functions.json	use-the-index-luke-sql-where-clause-functions-p08	heading	بحث غير حسّاس لحالة الأحرف	البحث غير الحساس لحالة الأحرف باستخدام `UPPER` أو `LOWER`
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-null-index.json	use-the-index-luke-sql-where-clause-null-index-p08	byline	قيود NOT NULL	قيود `NOT NULL`
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-null-index.json	use-the-index-luke-sql-where-clause-null-index-p08	heading	قيود NOT NULL	قيود `NOT NULL`
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-null-not-null-constraint.json	use-the-index-luke-sql-where-clause-null-not-null-constraint-p10	byline	محاكاة الفهارس الجزئية	محاكاة الفهارس الجزئية في قاعدة بيانات Oracle
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-null-not-null-constraint.json	use-the-index-luke-sql-where-clause-null-not-null-constraint-p10	heading	محاكاة الفهارس الجزئية	محاكاة الفهارس الجزئية في قاعدة بيانات Oracle
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-null.json	use-the-index-luke-sql-where-clause-null-p07	byline	فهرسة NULL	فهرسة `NULL`
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-null.json	use-the-index-luke-sql-where-clause-null-p07	heading	فهرسة NULL	فهرسة `NULL`
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes.json	use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p08	byline	NULL في قاعدة بيانات Oracle	`NULL` في قاعدة بيانات Oracle
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes.json	use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p08	heading	NULL في قاعدة بيانات Oracle	`NULL` في قاعدة بيانات Oracle
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates.json	use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p09	byline	مرشّحات LIKE	فهرسة مرشّحات `LIKE`
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates.json	use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p09	heading	فهرسة مرشّحات LIKE	فهرسة مرشّحات `LIKE`
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-searching-for-ranges.json	use-the-index-luke-sql-where-clause-searching-for-ranges-p07	byline	أكبر وأصغر	أكبر وأصغر و`BETWEEN`
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-searching-for-ranges.json	use-the-index-luke-sql-where-clause-searching-for-ranges-p07	heading	أكبر وأصغر و BETWEEN	أكبر وأصغر و`BETWEEN`
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys.json	use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p07	byline	المفاتيح المُسلسلة	الفهارس المُسلسلة
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys.json	use-the-index-luke-sql-where-clause-the-equals-operator-primary-keys-p07	heading	المفاتيح المُسلسلة	الفهارس المُسلسلة
+use-the-index-luke	video/specs/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii.json	utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-card	heading	الدوال في بند البحث	الدوال
+xv6	video/specs/xv6/unix.json	xv6-unix-p10	byline	الفصل الثاني	تنظيم نظام التشغيل
