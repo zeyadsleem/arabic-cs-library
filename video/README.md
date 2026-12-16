@@ -33,3 +33,16 @@ rows the site serves, finds the spec that claims each page, reads that page's ow
 card, and fails when a card names a licence but prints no URI for it. It is not yet in
 `check:library`, because 164 cards predate this rule and are queued for one rebuild wave;
 until that wave lands the check runs by hand.
+
+## A gate is a promise about what the step has, not only about what it checks
+
+Twice in one day, wiring a check into the chain took the site down or nearly did. The size guard
+went into `check:library`, which runs at the content step, and it lstats `build/index.html`,
+which the build makes several steps later: every push would have failed before the build that
+would have created the file. Then the video unit modules went in the same place, and they shell
+out to `ffmpeg`, which the CI runner does not have.
+
+Both times the check was right and the position was wrong. Before wiring anything, ask what the
+step it lands in actually has: source, the tree, the network, build output, or a binary. A gate
+that needs something the runner lacks does not guard the site, it stops it deploying, which is
+worse than the thing it was guarding against.
