@@ -147,7 +147,7 @@
     }
   ],
   "provenance": {
-    "page": "src/lib/tour/translations/generics.json",
+    "page": "go-tour/generics/index",
     "narration_source": "Written for this lesson from the chapter's own pages; voiced by Achird through the main agent"
   },
   "version": 1

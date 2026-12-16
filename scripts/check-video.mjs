@@ -136,11 +136,11 @@ export function checkVideo({ mapPath = 'src/lib/video-map.json', manifestPath = 
   // A page with a spec is a queue; a page with neither is a promise nobody has
   // started. The spec names the content file it came from, and a page path maps
   // back to one: /book/<book>/<chapter>/<slug>/ is content/<book>/<chapter>--<slug>.md.
-  // A spec names the file it came from, and older specs say content-src/ where
-  // newer ones say content/. Both name the same page, so normalise before the
-  // set is used to answer "does this page have a spec".
-  const normalisePage = (value) => String(value || '').replace(/^content-src\//, 'content/');
-  const specPages = new Set(specs.map(({ spec }) => normalisePage(spec.provenance?.page)));
+  // A spec names the page it serves, and the set is used to answer "does this page
+  // have a spec". It is the raw field: the content-src/ shim that used to rewrite a
+  // source path into a content path is gone, because it let a spec claim a page while
+  // naming the file the page was generated from rather than the page (main, 16 Dec).
+  const specPages = new Set(specs.map(({ spec }) => String(spec.provenance?.page || '').trim()));
   for (const { path: specPath, spec } of specs) {
     for (const scene of spec.scenes || []) {
       const url = String(scene.url || '').trim();
@@ -231,9 +231,23 @@ export function checkVideo({ mapPath = 'src/lib/video-map.json', manifestPath = 
   // hard error and matches nothing, because it would claim every --index page in the book
   // at once. The two checkers must answer "is this page covered" identically or a page is
   // ordered onto the shared list by one and off it by the other. (main, 14 Dec 21:03)
+  // TWO KINDS OF EVIDENCE, and only two (main, 16 Dec 18:12). A spec names either the
+  // content file the page is built from, or the page key the manifest lists. The second
+  // is for books whose pages are generated rather than written - go-tour's come from
+  // src/lib/tour/translations/*.json, so there is no content file to name. The key is
+  // <book>/<chapter>/<slug>, not the /book/.../ path, because a basename of "index"
+  // would claim every index page in the book at once. This is the same rule as
+  // scripts/video/check_rows_have_specs.py; the two must answer "is this page covered"
+  // identically or a page is ordered onto the shared list by one and off it by the other.
   const specStems = new Set();
+  const specPageKeys = new Set();
   for (const { path: specPath, spec } of specs) {
     const raw = String(spec.provenance?.page || '').trim();
+    if (!raw.startsWith('content/') && !raw.startsWith('content-src/') && !raw.startsWith('src/')
+        && /^[^/]+\/[^/]+\/[^/]+$/.test(raw)) {
+      specPageKeys.add(raw);
+      continue;
+    }
     const name = raw.split('/').pop() || '';
     const stem = name.replace(/\.[a-z0-9]+$/i, '');
     if (!stem) continue;
@@ -242,13 +256,14 @@ export function checkVideo({ mapPath = 'src/lib/video-map.json', manifestPath = 
         `provenance.page names a bare index file (${raw}); name the real file, page--index.md style, because a basename of index matches nothing`);
       continue;
     }
-    if (!existsSync(raw) && !existsSync(normalisePage(raw))) continue;
+    if (!raw.startsWith('content/') || !existsSync(raw)) continue;
     specStems.add(stem);
   }
   for (const [pagePath] of entries) {
     const parts = pagePath.split('/').filter(Boolean);
     if (parts.length !== 4 || parts[0] !== 'book') continue;
     const [, book, chapter, slug] = parts;
+    if (specPageKeys.has(`${book}/${chapter}/${slug}`)) continue;
     // A bare "index" is not a name: it would match every spec whose source file
     // ends in --index. The index page of a chapter is named by its chapter.
     const stems = slug === 'index' ? [`${chapter}--index`, chapter] : [`${chapter}--${slug}`, slug];

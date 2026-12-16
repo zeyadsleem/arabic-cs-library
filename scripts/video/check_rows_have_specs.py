@@ -56,8 +56,15 @@ CARD_ONLY = {}
 SPEC_ERRORS = []
 
 
+def manifest_page_keys():
+    """Every page as <book>/<chapter>/<slug>: the key a spec may name instead of a file."""
+    return {"%s/%s/%s" % (book, chapter, slug)
+            for (_book, chapter, slug) in pages_by_site().values() for book in [_book]}
+
+
 def spec_claims():
     claims = collections.defaultdict(list)
+    page_keys = manifest_page_keys()
     for path in sorted(glob.glob(os.path.join(SPECS, "**", "*.json"), recursive=True)):
         try:
             spec = json.load(open(path, encoding="utf-8"))
@@ -67,6 +74,19 @@ def spec_claims():
         if (spec.get("provenance") or {}).get("reconstructed") == "closing-card only":
             CARD_ONLY[rel] = True
         prov = ((spec.get("provenance") or {}).get("page") or "").strip()
+        # TWO KINDS OF EVIDENCE, and only two (main, 16 Dec 18:12). A spec names either
+        # the content file the page is built from, or the page key the manifest lists.
+        # The second exists for books whose pages are generated rather than written:
+        # go-tour's pages come from src/lib/tour/translations/*.json, so there is no
+        # content file to name, and naming the JSON named the source instead of the page.
+        # A page key is <book>/<chapter>/<slug>, which is what the map and the manifest
+        # both carry, and it is used instead of the /book/<book>/<chapter>/<slug>/ path
+        # because a basename of "index" would claim every index page in the book at once.
+        # A source path under content-src/ or src/ names neither and claims nothing: that
+        # shim is gone, and the rows it was holding up now show in the count.
+        if prov in page_keys:
+            claims[prov].append(rel)
+            continue
         base = os.path.basename(prov)
         for suffix in (".md", ".xml", ".json"):
             if base.endswith(suffix):
@@ -89,7 +109,9 @@ def spec_claims():
                 (rel, "provenance.page names a bare index file (%s); name the real file, "
                       "page--index.md style, because a basename of index matches nothing" % prov))
             continue
-        if rel in CARD_ONLY or not prov or not os.path.exists(os.path.join(REPO, prov)):
+        if rel in CARD_ONLY or not prov or not prov.startswith("content/"):
+            continue
+        if not os.path.exists(os.path.join(REPO, prov)):
             continue
         spec_id = (spec.get("id") or "").strip()
         book = spec_book(spec, spec_id, rel)

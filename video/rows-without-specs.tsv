@@ -1,3 +1,18 @@
+#
+# 16 Dec, the predicate tightened: a spec now claims a page only by naming a content
+# file that exists under content/, or the page key <book>/<chapter>/<slug> the manifest
+# lists. The content-src/ shim is gone from both checkers, so a spec that names the
+# source a page is generated from no longer claims the page.
+#   before: 52 rows without a spec (python), 11 problems (scripts/check-video.mjs)
+#   after:  52 rows without a spec (python),  0 problems (scripts/check-video.mjs)
+# The count did not rise because the 111 specs that named a source were repaired first:
+# 85 by the mechanical content-src rule, 15 sicp by their own <chapter>--<n> rule, and
+# the 6 go-tour specs by page key, since that book's pages are built from translation
+# JSON and have no content file. The JS gate's 11 problems were the go-tour six and the
+# sicp five it could not see; both are fixed, so it went to zero rather than up.
+# Five sicp specs still name a source path: the first section of each chapter (1-1,
+# 2-1, 3-1, 4-1, 5-1), which has no content page. They are debt, not a shim.
+
 # pages that carry a video and have no spec under video/specs.
 # The gate fails on a page without a spec that is missing from here, and on an entry
 # that has gained a spec. This list may only fall. An entry here is debt, and it is paid
