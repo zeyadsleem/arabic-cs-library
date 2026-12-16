@@ -1,0 +1,79 @@
+#!/usr/bin/env python3
+"""Fail when a film's caption is an identifier instead of a sentence.
+
+The caption under a film is the line a reader reads. A wiring tool that cannot find
+the page's title has to write something, and the cheapest something is the key it was
+handed: the row's own slug, or <chapter>--<slug>. The fallback is invisible downstream -
+the map is valid JSON, every gate about bytes and objects passes, and the page ships
+with foundations--module-03 under the player where Arabic belongs. A reader cannot tell
+that apart from a page nobody finished.
+
+The rule the captions follow, and the reason a wrong number is as bad as a slug: an ordinal
+belongs in a caption only when the book's own reading order gives a fixed point for every film
+in it - one film per step, in the order the pages are read. Where that does not hold, the caption
+is the title alone. A number borrowed from a neighbouring page, or carried over from a source
+course the book does not otherwise follow, is worse than no number, because it reads as counted.
+
+So this gate refuses a caption that is a name rather than words: one equal to the page's
+slug, to <chapter>--<slug>, or to the film's own file name, one that carries a -- key at
+all, and one that is a bare lowercase identifier with no space in it. An empty caption is
+left alone: a film without a caption is a separate question, and several rows answer it
+by leaving the field out.
+
+Usage:
+  python3 scripts/video/check_captions.py
+"""
+import json
+import os
+import re
+import sys
+
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+VIDEO_MAP = os.path.join(REPO, "src", "lib", "video-map.json")
+
+BARE_IDENTIFIER = re.compile(r"[a-z0-9][a-z0-9._-]*\Z")
+
+
+def names_of(page_key, entry):
+    parts = [p for p in page_key.strip("/").split("/") if p]
+    slug = parts[-1] if parts else ""
+    chapter = parts[-2] if len(parts) > 1 else ""
+    film = os.path.basename(entry.get("src") or "").rsplit(".", 1)[0]
+    return slug, chapter, film
+
+
+def why_identifier(page_key, entry):
+    """The reason this caption is a name, or None when it reads as words."""
+    label = (entry.get("label") or "").strip()
+    if not label:
+        return None
+    slug, chapter, film = names_of(page_key, entry)
+    if label == slug:
+        return "the page's own slug"
+    if label == "%s--%s" % (chapter, slug):
+        return "the page's chapter--slug key"
+    if film and label == film:
+        return "the film's file name"
+    if "--" in label:
+        return "a key, not a caption"
+    if BARE_IDENTIFIER.match(label):
+        return "a bare identifier with no space in it"
+    return None
+
+
+def main():
+    videos = json.load(open(VIDEO_MAP, encoding="utf-8"))["videos"]
+    problems = []
+    for page_key in sorted(videos):
+        why = why_identifier(page_key, videos[page_key])
+        if why:
+            problems.append((page_key, videos[page_key].get("label"), why))
+    for page_key, label, why in problems:
+        print("%s: the caption is %s - %s" % (page_key, why, label))
+    captioned = sum(1 for e in videos.values() if (e.get("label") or "").strip())
+    print("%d problem(s); %d row(s), %d with a caption" % (len(problems), len(videos), captioned))
+    return 1 if problems else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

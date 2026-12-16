@@ -881,7 +881,7 @@
       "added": "2026-12-12"
     },
     "/book/effective-go/formatting/index/": {
-      "label": "الفيديو الأول · التنسيق: نترك الآلة تضبط الشكل",
+      "label": "الفيديو الثاني · التنسيق: نترك الآلة تضبط الشكل",
       "src": "https://archive.org/download/arabic-cs-library-videos/effective-go--formatting--index-v2.mp4",
       "poster": "/media/effective-go/formatting--index-poster.jpg",
       "captions": "/media/effective-go/formatting--index.ar.vtt",
@@ -3371,7 +3371,7 @@
       "added": "2026-12-14"
     },
     "/book/better-auth/concepts/index/": {
-      "label": "API",
+      "label": "الفيديو الثاني · المفاهيم",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--concepts--index-v2.mp4",
       "poster": "/media/better-auth/concepts--index-poster.jpg",
       "captions": "/media/better-auth/concepts--index.ar.vtt",
@@ -4489,7 +4489,7 @@
       "added": "2026-12-15"
     },
     "/book/effective-go/concurrency/index/": {
-      "label": "التزامن",
+      "label": "الفيديو الحادي عشر · التزامن",
       "src": "https://archive.org/download/arabic-cs-library-videos/effective-go--concurrency.mp4",
       "poster": "/media/effective-go/concurrency-poster.jpg",
       "captions": "/media/effective-go/concurrency.ar.vtt",
@@ -4499,7 +4499,7 @@
       "added": "2026-12-16"
     },
     "/book/effective-go/control-structures/index/": {
-      "label": "بنى التحكم",
+      "label": "الفيديو الثالث · بنى التحكم",
       "src": "https://archive.org/download/arabic-cs-library-videos/effective-go--control-structures.mp4",
       "poster": "/media/effective-go/control-structures-poster.jpg",
       "captions": "/media/effective-go/control-structures.ar.vtt",
@@ -4509,7 +4509,7 @@
       "added": "2026-12-16"
     },
     "/book/effective-go/data/index/": {
-      "label": "البيانات",
+      "label": "الفيديو الخامس · البيانات",
       "src": "https://archive.org/download/arabic-cs-library-videos/effective-go--data.mp4",
       "poster": "/media/effective-go/data-poster.jpg",
       "captions": "/media/effective-go/data.ar.vtt",
@@ -4519,7 +4519,7 @@
       "added": "2026-12-16"
     },
     "/book/effective-go/embedding/index/": {
-      "label": "الدمج",
+      "label": "الفيديو العاشر · الدمج",
       "src": "https://archive.org/download/arabic-cs-library-videos/effective-go--embedding.mp4",
       "poster": "/media/effective-go/embedding-poster.jpg",
       "captions": "/media/effective-go/embedding.ar.vtt",
@@ -4529,7 +4529,7 @@
       "added": "2026-12-16"
     },
     "/book/effective-go/errors/index/": {
-      "label": "الأخطاء",
+      "label": "الفيديو الثاني عشر · الأخطاء",
       "src": "https://archive.org/download/arabic-cs-library-videos/effective-go--errors.mp4",
       "poster": "/media/effective-go/errors-poster.jpg",
       "captions": "/media/effective-go/errors.ar.vtt",
@@ -4539,7 +4539,7 @@
       "added": "2026-12-16"
     },
     "/book/backend-first-principles/real-time/server-sent-events/": {
-      "label": "real-time--server-sent-events",
+      "label": "الفيديو السادس والعشرون · بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--real-time--server-sent-events.mp4",
       "poster": "/media/backend-first-principles/real-time--server-sent-events-poster.jpg",
       "captions": "/media/backend-first-principles/real-time--server-sent-events.ar.vtt",
@@ -4549,7 +4549,7 @@
       "added": "2026-12-16"
     },
     "/book/backend-first-principles/real-time/websocket-handshake/": {
-      "label": "real-time--websocket-handshake",
+      "label": "الفيديو السادس والعشرون · قناة ذات اتجاهين: مصافحة الويب سوكيت",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--real-time--websocket-handshake.mp4",
       "poster": "/media/backend-first-principles/real-time--websocket-handshake-poster.jpg",
       "captions": "/media/backend-first-principles/real-time--websocket-handshake.ar.vtt",
@@ -4559,7 +4559,7 @@
       "added": "2026-12-16"
     },
     "/book/backend-first-principles/real-time/connection-limits/": {
-      "label": "real-time--connection-limits",
+      "label": "الفيديو السادس والعشرون · حدود الاتصالات المفتوحة",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--real-time--connection-limits.mp4",
       "poster": "/media/backend-first-principles/real-time--connection-limits-poster.jpg",
       "captions": "/media/backend-first-principles/real-time--connection-limits.ar.vtt",
@@ -4569,7 +4569,7 @@
       "added": "2026-12-16"
     },
     "/book/backend-first-principles/real-time/fanout-and-reconnect/": {
-      "label": "real-time--fanout-and-reconnect",
+      "label": "الفيديو السادس والعشرون · التوزيع وإعادة الاتصال",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--real-time--fanout-and-reconnect.mp4",
       "poster": "/media/backend-first-principles/real-time--fanout-and-reconnect-poster.jpg",
       "captions": "/media/backend-first-principles/real-time--fanout-and-reconnect.ar.vtt",
@@ -4579,7 +4579,7 @@
       "added": "2026-12-16"
     },
     "/book/backend-first-principles/graceful-shutdown/signals/": {
-      "label": "graceful-shutdown--signals",
+      "label": "الفيديو التاسع عشر · الإشارات: كيف يطلب النظام من العملية أن تتوقّف",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--graceful-shutdown--signals.mp4",
       "poster": "/media/backend-first-principles/graceful-shutdown--signals-poster.jpg",
       "captions": "/media/backend-first-principles/graceful-shutdown--signals.ar.vtt",
@@ -4589,7 +4589,7 @@
       "added": "2026-12-16"
     },
     "/book/backend-first-principles/graceful-shutdown/draining/": {
-      "label": "graceful-shutdown--draining",
+      "label": "الفيديو التاسع عشر · أوقف الاستقبال أولًا ثم صرّف ما في الطريق",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--graceful-shutdown--draining.mp4",
       "poster": "/media/backend-first-principles/graceful-shutdown--draining-poster.jpg",
       "captions": "/media/backend-first-principles/graceful-shutdown--draining.ar.vtt",
@@ -4599,7 +4599,7 @@
       "added": "2026-12-16"
     },
     "/book/backend-first-principles/graceful-shutdown/cleanup-and-timeouts/": {
-      "label": "graceful-shutdown--cleanup-and-timeouts",
+      "label": "الفيديو التاسع عشر · التنظيف والمهل والإشارة الثانية",
       "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--graceful-shutdown--cleanup-and-timeouts.mp4",
       "poster": "/media/backend-first-principles/graceful-shutdown--cleanup-and-timeouts-poster.jpg",
       "captions": "/media/backend-first-principles/graceful-shutdown--cleanup-and-timeouts.ar.vtt",
@@ -4609,7 +4609,7 @@
       "added": "2026-12-16"
     },
     "/book/mathematics-for-cs/ch16-generating-functions/sec-partial-fractions/": {
-      "label": "ch16-generating-functions--sec-partial-fractions",
+      "label": "الفصل السادس عشر · الجزء الرابع · الكسور الجزئية",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch16-generating-functions--sec-partial-fractions.mp4",
       "poster": "/media/mathematics-for-cs/ch16-generating-functions--sec-partial-fractions-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch16-generating-functions--sec-partial-fractions.ar.vtt",
@@ -4619,7 +4619,7 @@
       "added": "2026-12-16"
     },
     "/book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/": {
-      "label": "ch16-generating-functions--sec-formal-power-series",
+      "label": "الفصل السادس عشر · الجزء السادس · متسلسلات القوى الصورية",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch16-generating-functions--sec-formal-power-series.mp4",
       "poster": "/media/mathematics-for-cs/ch16-generating-functions--sec-formal-power-series-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch16-generating-functions--sec-formal-power-series.ar.vtt",
