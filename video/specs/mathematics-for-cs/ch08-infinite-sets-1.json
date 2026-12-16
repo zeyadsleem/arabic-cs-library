@@ -3,7 +3,7 @@
  "book": "mathematics-for-cs",
  "title": "العددية والمجموعات القابلة للعدّ (Cardinality and countable sets)",
  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 8 · part 1 of 3 (الفصل الثامن · الجزء الأول)",
+ "head_right": "Chapter 8 · part 1 (الفصل الثامن · الجزء الأول)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -253,7 +253,7 @@
    "title": "الحجّة القُطرية",
    "title_en": "Diagonal Argument",
    "title_px": 92,
-   "byline": "القسم ٨٫١٫٤",
+   "byline": "القسم 8.1.4",
    "url": "/book/mathematics-for-cs/ch08-infinite-sets/sec-diagonal-argument/",
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
    "narration": "بهذا صار عندك مقياس للحجم، ومجموعة تكسر كل مقياس. والجزء التالي يأخذ هذه الحجّة إلى صيغتها الشهيرة، ثم إلى مسألة لا يستطيع أي برنامج حلّها.",
