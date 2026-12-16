@@ -3,7 +3,7 @@
  "book": "mathematics-for-cs",
  "title": "آلات الحالة: الحالات والثابت (States and the invariant)",
  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 6 · State machines, part 1 (الفصل السادس: آلات الحالة، الجزء الأول)",
+ "head_right": "Chapter 6 · State Machines (الفصل السادس: آلات الحالة)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
