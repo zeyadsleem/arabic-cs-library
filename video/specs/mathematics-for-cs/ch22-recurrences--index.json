@@ -3,7 +3,7 @@
  "book": "mathematics-for-cs",
  "title": "Recurrences (التعاودات)",
  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 22 · part 1 (الفصل الثاني والعشرون)",
+ "head_right": "Chapter 22 · part 1 (الفصل الثاني والعشرون · الجزء الأول)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -26,7 +26,7 @@
  "scenes": [
   {
    "template": "title",
-   "eyebrow": "",
+   "eyebrow": "Mathematics for Computer Science",
    "eyebrow_en": "",
    "title": "التعاودات",
    "title_en": "Recurrences",

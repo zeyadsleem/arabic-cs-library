@@ -3,7 +3,7 @@
  "book": "mathematics-for-cs",
  "title": "Estimation by Random Sampling (التقدير بالمعاينة العشوائية)",
  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 20 · part 5 (الفصل العشرون)",
+ "head_right": "Chapter 20 · part 5 (الفصل العشرون · الجزء الخامس)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -26,7 +26,7 @@
  "scenes": [
   {
    "template": "title",
-   "eyebrow": "",
+   "eyebrow": "Mathematics for Computer Science",
    "eyebrow_en": "",
    "title": "المعاينة والمجاميع",
    "title_en": "Sampling and sums",
