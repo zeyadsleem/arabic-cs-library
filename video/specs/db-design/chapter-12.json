@@ -1,0 +1,233 @@
+{
+ "id": "db-design/chapter-12",
+ "book": "db-design",
+ "title": "Normalization (التطبيع)",
+ "head_left": "Database Design (تصميم قواعد البيانات)",
+ "head_right": "Chapter 12 · Normalization (الفصل الثاني عشر: التطبيع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 8.0
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Database Design — 2nd Edition",
+   "eyebrow_en": "",
+   "title": "التطبيع",
+   "title_en": "Normalization",
+   "title_px": 96,
+   "byline": "الفصل الثاني عشر · من جدول واحد إلى أربعة",
+   "lede": "جدول واحد يحمل الطالب والمقرر والمدرّس والدرجة. التطبيع يفكّه إلى أربعة جداول بلا تكرار ولا شذوذ.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "صيغ عادية نصل إليها"
+    },
+    {
+     "value": "4",
+     "label": "جداول في النهاية"
+    },
+    {
+     "value": "0",
+     "label": "شذوذ تحديث"
+    }
+   ],
+   "id": "db-design-chapter-12-p01",
+   "reveal_at": "auto",
+   "item_px": 34,
+   "item_pad": 18,
+   "narration": "جدول واحد في المدرسة يجمع رقم الطالب واسمه وتخصّصه، ورقم المقرر واسمه، ورقم المدرّس واسمه ومكان مكتبه، والدرجة. هذا الجدول يعمل، لكنه يحمل مشكلات مؤجَّلة. التطبيع هو الطريقة المنظّمة لفكّه.",
+   "duration": 21.01
+  },
+  {
+   "template": "section",
+   "kicker": "ما التطبيع",
+   "kicker_en": "What normalization is",
+   "title": "توصيف التكرار ثم إزالته",
+   "title_en": "Name the redundancy, then remove it",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "فرع من النظرية العلائقية",
+    "يقيس مقدار التكرار في الجدول",
+    "يقدّم آليات لتحويل المخطط",
+    "يعمل مع نمذجة الكيانات لا بدلًا منها"
+   ],
+   "id": "db-design-chapter-12-p02",
+   "reveal_at": "auto",
+   "narration": "التطبيع فرع من النظرية العلائقية يقدّم رؤى للتصميم. هدفه أن يوصّف مقدار التكرار في الجدول، وأن يقدّم آليات لتحويل المخطط حتى يزول هذا التكرار. وهو لا يستغني عن نمذجة الكيانات والعلاقات، بل يعمل معها.",
+   "duration": 20.6
+  },
+  {
+   "template": "section",
+   "kicker": "لماذا مع النمذجة",
+   "kicker_en": "Why it works with modelling",
+   "title": "صورة كلية وصورة دقيقة",
+   "title_en": "A macro view and a micro view",
+   "title_px": 88,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "المخطط يرسم الصورة الكلية",
+    "التطبيع ينظر داخل الكيان الواحد",
+    "الاثنان يُستخدمان في وقت واحد",
+    "الفصل بينهما مصطنع"
+   ],
+   "id": "db-design-chapter-12-p03",
+   "reveal_at": "auto",
+   "narration": "مخطط الكيانات والعلاقات يعطي الصورة الكلية للمتطلبات، والتطبيع ينظر داخل الكيانات نفسها. ولأن الفصل بين العملين صعب، تُستخدم التقنيتان في وقت واحد، لا واحدة بعد الأخرى.",
+   "duration": 17.24
+  },
+  {
+   "template": "section",
+   "kicker": "الاعتماديات",
+   "kicker_en": "Dependencies",
+   "title": "النظرية تقوم على الاعتماد الوظيفي",
+   "title_en": "The theory rests on functional dependency",
+   "title_px": 80,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الاعتماد الوظيفي أساس الصيغ العادية",
+    "كل صيغة تشترط خصائص للاعتماديات",
+    "الصيغة الأعلى تكرارًا أقل",
+    "وتكرار أقل يعني شذوذ تحديث أقل"
+   ],
+   "id": "db-design-chapter-12-p04",
+   "reveal_at": "auto",
+   "narration": "تقوم نظرية التطبيع على الاعتماديات الوظيفية. وهي تعرّف ست صيغ عادية، تشترط كل واحدة منها خصائص معيّنة في هذه الاعتماديات، وتقدّم ضمانات بشأن وجود شذوذ التحديث أو غيابه. والصيغة الأعلى أقل تكرارًا.",
+   "duration": 20.72
+  },
+  {
+   "template": "section",
+   "kicker": "الصيغة الأولى",
+   "kicker_en": "First normal form",
+   "title": "قيمة مفردة في كل تقاطع",
+   "title_en": "One value at every crossing",
+   "title_px": 84,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "لا مجموعات متكرّرة في الجدول",
+    "أزل المجموعة وكوّن علاقة جديدة",
+    "المفتاح من الأصل ومن الجديد",
+    "الطالب ومقرراته في جدولين"
+   ],
+   "id": "db-design-chapter-12-p05",
+   "reveal_at": "auto",
+   "narration": "في الصيغة العادية الأولى لا يُسمح إلا بقيمة مفردة عند تقاطع كل صف مع كل عمود، فلا توجد مجموعات متكرّرة. ولتطبيع جدول يحمل مجموعة متكرّرة، نزيلها ونكوّن علاقة جديدة، مفتاحها مركّب من مفتاح الأصل وخاصية من العلاقة الجديدة.",
+   "duration": 24.4
+  },
+  {
+   "template": "section",
+   "kicker": "الصيغة الثانية",
+   "kicker_en": "Second normal form",
+   "title": "الاعتماد على المفتاح كاملًا",
+   "title_en": "Depend on the whole key",
+   "title_px": 84,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "الشرط الأول: الصيغة الأولى",
+    "مفتاح من عمود واحد يكفي",
+    "المفتاح المركّب هو موضع الخطر",
+    "الاعتمادية الجزئية هي العيب"
+   ],
+   "id": "db-design-chapter-12-p06",
+   "reveal_at": "auto",
+   "narration": "الصيغة الثانية تشترط الأولى أولًا. والعلاقة تكون في الثانية تلقائيًا إذا كان مفتاحها الأساسي عمودًا واحدًا. أما المفتاح المركّب فيجب أن تعتمد عليه كل خاصية غير مفتاحية اعتمادًا كاملًا، لا على جزء منه؛ والاعتمادية الجزئية هي العيب الذي نزيله هنا.",
+   "duration": 24.48
+  },
+  {
+   "template": "section",
+   "kicker": "الصيغة الثالثة",
+   "kicker_en": "Third normal form",
+   "title": "لا اعتمادية بين سمات غير مفتاحية",
+   "title_en": "No dependency between non-key attributes",
+   "title_px": 80,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "الشرط الأول: الصيغة الثانية",
+    "أزل كل اعتمادية متعدّية",
+    "سمة غير مفتاحية تعتمد على أخرى",
+    "النتيجة أربعة جداول"
+   ],
+   "id": "db-design-chapter-12-p07",
+   "reveal_at": "auto",
+   "narration": "الصيغة الثالثة تشترط الثانية، وتزيل الاعتماديات المتعدّية: فلا يجوز أن تعتمد سمة غير مفتاحية على سمة غير مفتاحية أخرى. وبعد إزالتها يصبح الجدول الواحد أربعة جداول: الطالب، والدرجة، والمقرر، والمدرّس.",
+   "duration": 22.8
+  },
+  {
+   "template": "section",
+   "kicker": "بويس-كود",
+   "kicker_en": "Boyce-Codd",
+   "title": "حين يكون للمفتاح بدائل",
+   "title_en": "When a key has alternatives",
+   "title_px": 84,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "أكثر من مفتاح مرشّح في الجدول",
+    "قد يبقى شذوذ في الصيغة الثالثة",
+    "كل محدِّد يجب أن يكون مفتاحًا مرشّحًا",
+    "ونادرًا ما تُستخدم في الممارسة"
+   ],
+   "id": "db-design-chapter-12-p08",
+   "reveal_at": "auto",
+   "narration": "إذا كان في الجدول أكثر من مفتاح مرشّح، فقد يبقى شذوذ حتى وهو في الصيغة الثالثة. وصيغة بويس-كود تعالج ذلك: تكون العلاقة فيها إذا كان كل محدِّد مفتاحًا مرشّحًا. وهي حالة خاصة من الثالثة، ونادرًا ما تُستخدم.",
+   "duration": 21.96
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "In summary",
+   "title": "التكرار هو الخصم",
+   "title_en": "Redundancy is the adversary",
+   "title_px": 96,
+   "item_px": 38,
+   "item_pad": 22,
+   "items": [
+    "قِس التكرار، ثم أزله",
+    "الصيغ الثلاث شرط متتابع",
+    "الشذوذ يظهر عند التحديث",
+    "التطبيع والنمذجة معًا"
+   ],
+   "id": "db-design-chapter-12-p09",
+   "reveal_at": "auto",
+   "narration": "الخلاصة: التطبيع يقيس التكرار ثم يزيله، والصيغ العادية شروط متتابعة يقود بعضها إلى بعض، والشذوذ الذي نتجنّبه يظهر عند الإدخال والحذف والتحديث. وهو يُمارس مع النمذجة، لا بدلًا منها.",
+   "duration": 20.72
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عملية تطوير قاعدة البيانات",
+   "title_en": "Database Development Process",
+   "title_px": 104,
+   "byline": "عملية تطوير قاعدة البيانات",
+   "url": "/book/db-design/chapter-13/index/",
+   "note": "Database Design — 2nd Edition — Adrienne Watt & Nelson Eng (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
+   "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى عملية تطوير قاعدة البيانات.",
+   "reveal_at": "auto",
+   "duration": 10.06,
+   "id": "db-design-chapter-12-closing"
+  }
+ ],
+ "provenance": {
+  "page": "content/db-design/chapter-12--index.md",
+  "narration_source": "Written for this chapter from that page's own argument; voiced by Achird through the main agent",
+  "scope": "Teaches the four normal forms and the school example. Does not cover the eleven exercises or the four figures at the end of the page; that is a second film if it is ever wanted, not a scene added to this one."
+ },
+ "version": 1
+}
