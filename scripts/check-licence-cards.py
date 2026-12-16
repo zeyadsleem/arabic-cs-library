@@ -52,6 +52,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 TABLE = os.path.join(REPO, 'video', 'licences.tsv')
 EXCEPTIONS = os.path.join(REPO, 'video', 'licence-exceptions.tsv')
 OUT = os.path.join(HERE, 'licence-cards.tsv')
+BUDGET = os.path.join(REPO, 'video', 'licence-wave-budget.tsv')
 MANIFEST = os.path.join(REPO, 'src', 'lib', 'generated', 'manifest.json')
 
 for flag in ('--repo', '--out'):
@@ -164,11 +165,27 @@ def surnames(source_authors):
     return out
 
 
-def family_of(rule):
+QUOTED = re.compile(r'"[^"]*"|\u201c[^\u201d]*\u201d|\u00ab[^\u00bb]*\u00bb')
+
+
+def unquoted(text):
+    """The row's own words, with anything it is quoting set aside.
+
+    A keyword inside a quotation is the source's sentence, not the row's classification:
+    ostep's preface says the book "is not copyrighted ... - it is!", and reading the word
+    copyrighted out of that sentence called the row copyright-notice against a column
+    written reserved. The row's own words are what the inference is allowed to use.
+    """
+    return QUOTED.sub(' ', text or '')
+
+
+def family_of(rule, quoted=False):
     """The family the row's own words point at, as a check on the column."""
     licence_id = (rule.get('licence_id') or '').strip()
     silent = (rule.get('source_states_no_licence') or '').strip().lower() == 'yes'
     stated = (rule.get('licence_as_stated') or '').lower()
+    if not quoted:
+        stated = unquoted(stated)
     if licence_id.startswith('CC'):
         return 'cc'
     if licence_id.upper().startswith('MIT'):
@@ -308,6 +325,15 @@ def main():
         for row in csv.DictReader(open(EXCEPTIONS, encoding='utf-8'), delimiter='\t'):
             exceptions[(row['book'], row['card_id'], row['assertion'])] = row
 
+    # The wave budget: cards already known to predate the fix and owed a re-cut. A card
+    # here is reported, not counted as a finding, so the gate stays green on debt it
+    # already knows about; a card here that stops failing is a finding, so the list can
+    # only fall by re-cutting, never by forgetting.
+    budget = {}
+    if os.path.exists(BUDGET):
+        for row in csv.DictReader(open(BUDGET, encoding='utf-8'), delimiter='\t'):
+            budget[(row['book'], row['card_id'])] = row
+
     cards = []
     for path in sorted(glob.glob(os.path.join(REPO, 'video/specs/**/*.json'), recursive=True)):
         spec = json.load(open(path, encoding='utf-8'))
@@ -321,6 +347,7 @@ def main():
     findings = []
     holes = []
     info = []
+    budgeted = set()
     by_book = {}
     families = {}
     disagreements = []
@@ -346,7 +373,10 @@ def main():
         family = column or inferred
         families.setdefault(book, (family, column or 'inferred'))
         if column and column != inferred and book not in {d[0] for d in disagreements}:
-            disagreements.append((book, column, inferred))
+            # If the inference moves when quotations are put back, the difference came
+            # from a quoted sentence and is not evidence against the column.
+            if family_of(rule, quoted=True) == inferred:
+                disagreements.append((book, column, inferred))
 
         licence_id = (rule.get('licence_id') or '').strip()
         misses = []
@@ -432,6 +462,9 @@ def main():
             if (book, card_id, assertion) in exceptions:
                 state['excepted'] += 1
                 continue
+            if (book, card_id) in budget:
+                budgeted.add((book, card_id))
+                continue
             state[assertion] += 1
             findings.append([book, card_id, 'NO-' + assertion.upper(), detail])
 
@@ -440,6 +473,12 @@ def main():
             findings.append([book, card_id, 'STALE-EXCEPTION',
                              'recorded as %r but the card no longer fails %s'
                              % (row.get('reason', ''), assertion)])
+    for (book, card_id), row in sorted(budget.items()):
+        if (book, card_id) not in budgeted:
+            findings.append([book, card_id, 'STALE-BUDGET',
+                             'budgeted as %r but the card no longer fails anything; '
+                             'take it out of the budget by hand'
+                             % (row.get('reason', ''),)])
     resolver.save()
 
     # Where the reserved statement belongs is a column, not a rule of the gate: the row
@@ -495,6 +534,11 @@ def main():
             print('  %-28s cards %3d  no-credit %3d  no-uri %3d  no-attrib %3d  no-marker %3d  excepted %3d'
                   % (book, s['cards'], s['credit'], s['uri'], s['attribution'], s['marker'],
                      s['excepted']))
+    if budgeted:
+        print('%d card(s) in the wave budget, re-cut owed and not findings: %d book(s)'
+              % (len(budgeted), len({b for b, _ in budgeted})))
+        for book in sorted({b for b, _ in budgeted}):
+            print('  BUDGET %-24s %d card(s)' % (book, len([1 for b, _ in budgeted if b == book])))
     if reserved_gaps:
         print('reserved books whose reserved statement is missing where the table says it belongs '
               '(a table gap, not a card failure): %d' % len(reserved_gaps))

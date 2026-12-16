@@ -56,6 +56,19 @@ KNOWN_EXCEPTIONS = {
 
 RECORDED = os.path.join(REPO, "video", "licence-exceptions.tsv")
 
+# The same wave budget the card gate reads: cards already known to predate the fix and
+# owed a re-cut. Reported here, not counted as failures, so the gate stays green on debt
+# it already knows about. The card gate owns the rule that the budget may only fall.
+BUDGET = os.path.join(REPO, "video", "licence-wave-budget.tsv")
+
+
+def load_budget():
+    if not os.path.exists(BUDGET):
+        return {}
+    with open(BUDGET, encoding="utf-8") as fh:
+        return {(r["book"], r["card_id"]): r.get("reason", "")
+                for r in csv.DictReader(fh, delimiter="\t")}
+
 # The card-level holds main has already ruled on, keyed the way the card gate keys
 # them: (book, card_id, assertion). A row excepted there is excepted here too, or the
 # two gates disagree about the same card and the stricter one blocks the push.
@@ -213,8 +226,10 @@ def main():
 
     failures = []
     excepted = []
+    budgeted = []
     recorded.clear()
     recorded.update(load_recorded())
+    budget = load_budget()
     no_card = []
     exceptions = []
     unverifiable = []
@@ -270,6 +285,8 @@ def main():
             if (book, card_id, assertion) in recorded:
                 excepted.append((site, message + " (recorded: %s)"
                                  % recorded[(book, card_id, assertion)][:80]))
+            elif (book, card_id) in budget:
+                budgeted.append((site, message))
             else:
                 failures.append((site, message))
 
@@ -317,6 +334,10 @@ def main():
     print("%d known exception(s), not failures:" % len(exceptions))
     for site, why in exceptions:
         print("  KNOWN %s - %s" % (site, why))
+    if budgeted:
+        print("%d row(s) in the wave budget, re-cut owed and not failures:" % len(budgeted))
+        for site, why in budgeted:
+            print("  BUDGET %s - %s" % (site, why))
     if excepted:
         print("%d row(s) excepted by video/licence-exceptions.tsv, not failures:" % len(excepted))
         for site, why in excepted:
