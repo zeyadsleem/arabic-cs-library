@@ -53,6 +53,9 @@ TABLE = os.path.join(REPO, 'video', 'licences.tsv')
 EXCEPTIONS = os.path.join(REPO, 'video', 'licence-exceptions.tsv')
 OUT = os.path.join(HERE, 'licence-cards.tsv')
 BUDGET = os.path.join(REPO, 'video', 'licence-wave-budget.tsv')
+# Cards that fail because the spec claims a page that is not served. A re-cut cannot
+# clear these, so they are kept apart from the wave budget and reported as spec debt.
+DEBT = os.path.join(REPO, 'video', 'licence-spec-debt.tsv')
 MANIFEST = os.path.join(REPO, 'src', 'lib', 'generated', 'manifest.json')
 
 for flag in ('--repo', '--out'):
@@ -334,6 +337,11 @@ def main():
         for row in csv.DictReader(open(BUDGET, encoding='utf-8'), delimiter='\t'):
             budget[(row['book'], row['card_id'])] = row
 
+    debt = {}
+    if os.path.exists(DEBT):
+        for row in csv.DictReader(open(DEBT, encoding='utf-8'), delimiter='\t'):
+            debt[(row['book'], row['card_id'])] = row
+
     cards = []
     for path in sorted(glob.glob(os.path.join(REPO, 'video/specs/**/*.json'), recursive=True)):
         spec = json.load(open(path, encoding='utf-8'))
@@ -348,6 +356,7 @@ def main():
     holes = []
     info = []
     budgeted = set()
+    owed = set()
     by_book = {}
     families = {}
     disagreements = []
@@ -465,6 +474,9 @@ def main():
             if (book, card_id) in budget:
                 budgeted.add((book, card_id))
                 continue
+            if (book, card_id) in debt:
+                owed.add((book, card_id))
+                continue
             state[assertion] += 1
             findings.append([book, card_id, 'NO-' + assertion.upper(), detail])
 
@@ -479,6 +491,12 @@ def main():
                              'budgeted as %r but the card no longer fails anything; '
                              'take it out of the budget by hand'
                              % (row.get('reason', ''),)])
+    for (book, card_id), row in sorted(debt.items()):
+        if (book, card_id) not in owed:
+            findings.append([book, card_id, 'STALE-DEBT',
+                             'recorded as spec debt but the card no longer fails anything; '
+                             'take it out of the debt list by hand'
+                             % ()])
     resolver.save()
 
     # Where the reserved statement belongs is a column, not a rule of the gate: the row
@@ -539,6 +557,11 @@ def main():
               % (len(budgeted), len({b for b, _ in budgeted})))
         for book in sorted({b for b, _ in budgeted}):
             print('  BUDGET %-24s %d card(s)' % (book, len([1 for b, _ in budgeted if b == book])))
+    if owed:
+        print('%d card(s) of spec debt, no served page and not findings: %d book(s)'
+              % (len(owed), len({b for b, _ in owed})))
+        for book in sorted({b for b, _ in owed}):
+            print('  DEBT %-26s %d card(s)' % (book, len([1 for b, _ in owed if b == book])))
     if reserved_gaps:
         print('reserved books whose reserved statement is missing where the table says it belongs '
               '(a table gap, not a card failure): %d' % len(reserved_gaps))
