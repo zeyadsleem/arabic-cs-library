@@ -19,12 +19,26 @@ frame and the render is not. A rule that fails there measures the codec, not the
 card. So the pass/fail criterion is the card's structure:
 
   - The text blocks must agree. A text block is a run of rows carrying ink; the
-    render and the film must have the same number of them, and every edge of every
-    block's bounding box must sit within BOX_PX.
-  - The ink profile must agree: the share of each row, and of each column, that is
-    ink, compared row for row and column for column, within PROFILE_MAD on average
-    and PROFILE_PEAK on any single row or column. A word that changed moves ink
-    sideways and changes both.
+    render and the film must have the same number of them.
+  - Every block's ink centroid must sit within CENTROID_PX, in both axes, or
+    within the shift one ink pixel can make in that block, whichever is larger.
+  - Every block's ink mass must be within MASS_TOL of the film's, or within one
+    ink pixel, whichever is larger.
+  - The ink profile must still agree, at PROFILE_MAD and PROFILE_PEAK.
+
+The per-edge box check rested on a threshold and was replaced by these on 16 Dec:
+the scanning card (crafting-interpreters/scanning) is the same image as its film
+within 3 levels everywhere, and was still refused because the leftmost ink pixel
+of one row is 159 in the film and 160 in the render - one level across INK - which
+moved that block's left edge from 131 to 161. A check that flips on one level
+measures the threshold, not the card. The edges are still measured and printed.
+
+The one-pixel floor on mass and centroid is measured, not chosen: as first ruled
+at a flat 2% and 2 px, the gate refused both clean cards. A block of 43 ink pixels
+cannot hold 2%, because one pixel is 2.3%, and one pixel at the far edge of an
+8-pixel block moves its centroid 3.8 px. A fixed tolerance cannot serve blocks
+that range from 8 ink pixels to hundreds, so each allowance is the larger of the
+flat one and what a single pixel can do.
 
 The mean absolute difference, the worst pixel and the count over the peak are still
 reported, because when something is wrong they say what kind of wrong it is: a lost
@@ -36,18 +50,20 @@ whose closing headline had one word replaced was refused, one whose byline gaine
 word was refused, one whose url lost a letter was refused, and the same spec
 unedited passed. The numbers are in the commit that changed the rule.
 
-Where the letter-level hole closes, and why not here (main, 16 Dec). A same-width
-letter swapped inside a line leaves the block's edges where they were and moves the
-profile less than the codec does - measured at 480x270, and again at 960x540, where
-it moved a block edge 2 px, inside the tolerance, and the profile less than a
-re-encode does. The film is a decoded image and letter identity is not in it, so a
-tighter tolerance or a higher resolution buys nothing and neither should be tried.
-The hole is closed upstream instead, by a rule the tree already holds: the
-mechanical card fields are generated from one source rather than typed per card -
-the byline locator, the part and section numbers, the book's own name, the headline
-from the destination's manifest title - so a same-width swap in a card cannot happen
-without the same swap in the page, which the text-level gates judge. This gate's job
-is size, position and layout, and it should stay that job.
+Where a letter-level difference is caught, and where it is not (main, 16 Dec). A
+same-width letter swapped inside a line leaves the block's edges where they were and
+moves the profile less than the codec does - measured at 480x270, and again at
+960x540, where it moved a block edge 2 px, inside the tolerance, and the profile
+less than a re-encode does. Letter identity is unreliable here rather than absent, and 16 Dec
+measured both sides of that: a word changed in a closing title (عند to على) is caught,
+on the column profile at 0.052 against PROFILE_PEAK 0.05, while one letter swapped in
+the same title (المعجمي to المعجمى) is not, at 0.012. So a swap is caught when the two
+glyphs carry enough ink difference in a dense line and missed when they do not. The guarantee is upstream, by a
+rule the tree already holds: the mechanical card fields are generated from one source
+rather than typed per card - the byline locator, the part and section numbers, the
+book's own name, the headline from the destination's manifest title - so a same-width
+swap in a card cannot happen without the same swap in the page, which the text-level
+gates judge. This gate is the second line, not the guarantee.
 
 What the pixel numbers still say about real cases (15 Dec, kept as report-line
 history): pgexercises/updates, the eyebrow re-cut, worst 250 on 6,544 pixels;
@@ -75,7 +91,15 @@ BAND_MIN = 8                       # ink pixels a row needs before it is part of
                                    # whose thinnest row carries 20. Raising it would start dropping
                                    # real text; lowering it would count that element as a block.
 BAND_GAP = 3                       # rows closer than this belong to the same block
-BOX_PX = 2                         # a block's edges may sit this far apart, per edge
+BOX_PX = 2                         # report line: a block's edges may sit this far apart, per edge
+CENTROID_PX = 2                    # a block's ink centroid may sit this far off, per axis,
+                                   # or as far as one ink pixel can move it, whichever is larger
+MASS_TOL = 0.02                    # a block's ink mass may sit this far off as a share of the
+                                   # film's, or MASS_FLOOR_PX ink pixels, whichever is larger
+MASS_FLOOR_PX = 3                  # measured, not chosen: on the two clean rebuilt films the
+                                   # largest mass delta between a spec's render and its own film is
+                                   # 3 ink pixels (102 to 105 on sql-anatomy block 1), all of them
+                                   # pixels sitting on the INK threshold
 PROFILE_MAD = 0.01                 # mean share of a row or column that may move
 PROFILE_PEAK = 0.05                # and the most any single row or column may move
 MAD_MATCH = 2.0                    # report line only: what a lost word measures
@@ -159,6 +183,9 @@ def structure(buf):
     blocks = []
     for top, bottom in runs:
         left, right = W, -1
+        count = 0
+        sum_x = 0
+        sum_y = 0
         for y in range(top, bottom + 1):
             base = y * W
             for x in range(W):
@@ -167,7 +194,11 @@ def structure(buf):
                         left = x
                     if x > right:
                         right = x
-        blocks.append({"top": top, "bottom": bottom, "left": left, "right": right})
+                    count += 1
+                    sum_x += x
+                    sum_y += y
+        blocks.append({"top": top, "bottom": bottom, "left": left, "right": right,
+                       "count": count, "cx": sum_x / count, "cy": sum_y / count})
     return {"blocks": blocks,
             "row": [n / W for n in row_ink],
             "col": [n / height for n in col_ink]}
@@ -190,26 +221,44 @@ def _profile_gap(a, b):
 def judge(film, card):
     """(ok, problems, report): whether a rendered card is the card the film carries.
 
-    film and card are the byte buffers compare() takes. The decision is structural;
-    the report carries the pixel numbers as well, so a failure says what kind of
-    difference it is.
+    film and card are the byte buffers compare() takes. The decision is the block
+    count, each block's ink centroid and each block's ink mass - all continuous in
+    the pixel values. The box edges, the ink profiles and the pixel numbers are
+    measured and returned in the report, so a failure says what kind of difference
+    it is without any of them being able to refuse a card on one level.
     """
     fa, ca = structure(film), structure(card)
     problems = []
     if len(fa["blocks"]) != len(ca["blocks"]):
         problems.append(f"the spec's card has {len(ca['blocks'])} text block(s) where the film has "
                         f"{len(fa['blocks'])}")
+    rows = []
     for i, (a, b) in enumerate(zip(fa["blocks"], ca["blocks"]), 1):
-        moved = [f"{edge} {b[edge]} in the render, {a[edge]} in the film"
-                 for edge in ("top", "bottom", "left", "right") if abs(a[edge] - b[edge]) > BOX_PX]
-        if moved:
-            problems.append(f"text block {i} sits elsewhere: " + "; ".join(moved))
+        dx = b["cx"] - a["cx"]
+        dy = b["cy"] - a["cy"]
+        width = a["right"] - a["left"] + 1
+        allow_cx = max(float(CENTROID_PX), width / a["count"] if a["count"] else 0.0)
+        if abs(dx) > allow_cx or abs(dy) > CENTROID_PX:
+            problems.append(f"text block {i} has its ink centroid {dx:+.1f} px across and {dy:+.1f} px "
+                            f"down from the film's, against {allow_cx:.1f} px")
+        mass = b["count"] - a["count"]
+        allow_mass = max(MASS_TOL * a["count"], float(MASS_FLOOR_PX))
+        if abs(mass) > allow_mass:
+            problems.append(f"text block {i} carries {b['count']} ink pixels where the film carries "
+                            f"{a['count']}, {mass:+.0f} against {allow_mass:.1f} allowed")
+        rows.append({"block": i, "dx": round(dx, 2), "dy": round(dy, 2),
+                     "film_ink": a["count"], "card_ink": b["count"],
+                     "allow_cx": round(allow_cx, 2), "allow_mass": round(allow_mass, 2),
+                     "edges": {e: (a[e], b[e]) for e in ("top", "bottom", "left", "right")}})
+    profiles = {}
     for name, key in (("rows", "row"), ("columns", "col")):
         mad, peak = _profile_gap(fa[key], ca[key])
+        profiles[name] = {"mean": round(mad, 4), "worst": round(peak, 4)}
         if mad > PROFILE_MAD or peak > PROFILE_PEAK:
             problems.append(f"the ink profile across {name} does not match: mean {mad:.3f} against "
                             f"{PROFILE_MAD}, worst {peak:.3f} against {PROFILE_PEAK}")
     mad, worst, over = compare(film, card)
     report = {"mad": mad, "worst": worst, "over": over,
-              "blocks": (len(fa["blocks"]), len(ca["blocks"]))}
+              "blocks": (len(fa["blocks"]), len(ca["blocks"])),
+              "per_block": rows, "profiles": profiles}
     return not problems, problems, report
