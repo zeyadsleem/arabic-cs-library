@@ -44,7 +44,7 @@
    ],
    "narration": "الفصل الخامس عشر، الجزء الثاني: التكرار والقسمة. حين يُسمح بالتكرار يتغيّر العدّ، وحين تتكرّر كل نتيجة بعدد ثابت من الطرق نقسم، ثم نلخّص الترسانة كلها.",
    "reveal_at": "auto",
-   "duration": 15
+   "duration": 17.13
   },
   {
    "template": "section",
@@ -62,7 +62,7 @@
    ],
    "narration": "حين يُسمح بتكرار العنصر تتغيّر القاعدة، فاختيار k من n مع التكرار ليس معاملًا ذا حدّين. بل يُعدّ بفصل الاختيار إلى مجموعات، فالعدّ يتبع ما نسمح به.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 17.2
   },
   {
    "template": "section",
@@ -80,7 +80,7 @@
    ],
    "narration": "إن حُسبت كل نتيجة بعدد ثابت من الطرق، فالعدد المحسوب أكبر من الحقيقي بذلك الثابت فنقسم عليه. والثابت يجب أن يكون واحدًا لكل النتائج.",
    "reveal_at": "auto",
-   "duration": 13
+   "duration": 14.67
   },
   {
    "template": "takeaway",
@@ -98,7 +98,7 @@
    ],
    "narration": "ترتيب n شخصًا في صفّ يعطي n عامليًّا، وفي طاولة مستديرة تُعدّ الدورات نفس الترتيب. فكل ترتيب يُحسب n مرّة، فنقسم على n، فيبقى n ناقص واحد عامليًّا.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 18.73
   },
   {
    "template": "section",
@@ -116,7 +116,7 @@
    ],
    "narration": "إن اختلف عدد الطرق من نتيجة إلى أخرى فلا يجوز القسمة على رقم واحد، كترتيب حبات عقد بعضها متماثل. فيجب عدّ كل حالة على حدة.",
    "reveal_at": "auto",
-   "duration": 12
+   "duration": 13.97
   },
   {
    "template": "section",
@@ -134,7 +134,7 @@
    ],
    "narration": "الترسانة سبع قواعد: التقابل، والجداء، والجمع، والجداء المعمَّم، والقسمة، والمجموعات الجزئية. ومبدأ برج الحمام فوقها، وكلها تُبنى بعضها على بعض.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 15.67
   },
   {
    "template": "section",
@@ -152,7 +152,7 @@
    ],
    "narration": "اسأل أولًا: هل الترتيب مهمّ؟ ثم: هل التكرار مسموح؟ ثم: هل النتائج متساوية الاحتمال؟ فالجوابان يحدّدان القاعدة.",
    "reveal_at": "auto",
-   "duration": 11
+   "duration": 14.57
   },
   {
    "template": "closing",
@@ -167,12 +167,13 @@
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
    "narration": "بهذا تكتمل الأدوات: تكرار، وقسمة، وترسانة من سبع قواعد. والجزء التالي يستعملها في براهين تُعدّ الشيء الواحد بطريقتين.",
    "reveal_at": "auto",
-   "duration": 11
+   "duration": 16.13
   }
  ],
  "provenance": {
   "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-sequences-with-repetitions.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
+  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent",
+  "durations": "Measured from the delivered film, not estimated: each boundary is the paper dip between cards, read as the brightest frame in its neighbourhood at 30 fps, at 17.133, 34.333, 49.000, 67.733, 81.700, 97.367 and 111.933 s. The dip pair at 33.867 and 34.800 is one blank between two cards, not two cuts; the dip at 122.933 is the closing card own reveal, not a cut. The eight spans sum to the film 128.07 s."
  },
  "version": 1
 }
