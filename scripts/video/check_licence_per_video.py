@@ -45,11 +45,30 @@ TABLE = os.path.join(REPO, "video", "licences.tsv")
 # count is printed on every run, zero included, so an exception that stopped being
 # counted cannot quietly become one that stopped being seen.
 KNOWN_EXCEPTIONS = {
+    "/book/hono/getting-started/basic/":
+        "spec has no closing scene, re-cut owed - comes out the day that page is "
+        "re-cut, and this list does not grow a second row without main saying so",
     "/book/ostep/cpu-api/index/":
         "cardless and frozen pending the user's rights decision "
         "(todo-01M9VDNE61HH8M3EF84RK8TGMF); comes out when that decision lands, whether "
         "the answer is publish with a card or pull the row",
 }
+
+RECORDED = os.path.join(REPO, "video", "licence-exceptions.tsv")
+
+# The card-level holds main has already ruled on, keyed the way the card gate keys
+# them: (book, card_id, assertion). A row excepted there is excepted here too, or the
+# two gates disagree about the same card and the stricter one blocks the push.
+recorded = {}
+
+
+def load_recorded():
+    if not os.path.exists(RECORDED):
+        return {}
+    with open(RECORDED, encoding="utf-8") as fh:
+        return {(r["book"], r["card_id"], r["assertion"]): r.get("reason", "")
+                for r in csv.DictReader(fh, delimiter="\t")}
+
 
 bad_provenance = []
 
@@ -193,6 +212,9 @@ def main():
     licences = licence_rows()
 
     failures = []
+    excepted = []
+    recorded.clear()
+    recorded.update(load_recorded())
     no_card = []
     exceptions = []
     unverifiable = []
@@ -242,14 +264,23 @@ def main():
         required = norm(row.get("required_credit") or "")
         marker_required = (row.get("marker_required") or "").strip()
         licence_id = (row.get("licence_id") or "").strip()
+        card_id = (closing[-1].get("id") or "").strip()
+
+        def fail(assertion, message):
+            if (book, card_id, assertion) in recorded:
+                excepted.append((site, message + " (recorded: %s)"
+                                 % recorded[(book, card_id, assertion)][:80]))
+            else:
+                failures.append((site, message))
+
         if not required:
             failures.append((site, "video/licences.tsv has no required_credit for %s" % book))
             continue
         if required and credit_key(required) not in credit_key(note):
-            failures.append((site, "card does not print the book's credit line"))
+            fail("credit", "card does not print the book's credit line")
             continue
         if marker_required and not MARKER.search(credit_key(note)):
-            failures.append((site, "card prints no licence marker, %s requires one" % book))
+            fail("marker", "card prints no licence marker, %s requires one" % book)
             continue
         if licence_id.startswith(("MIT", "BSD")):
             # MIT and BSD ask that the notice be retained when the work is redistributed. A
@@ -260,7 +291,7 @@ def main():
                 failures.append((site, "the page carries no licence link for %s, and %s asks for the notice to stay reachable" % (book, licence_id)))
             continue
         if licence_id and licence_id != "none stated" and not licence_urls(note):
-            failures.append((site, "card prints no licence URI, the source states %s" % licence_id))
+            fail("uri", "card prints no licence URI, the source states %s" % licence_id)
 
     # A class, not a list: a spec whose scenes declare no durations cannot be gated
     # for anything length-shaped, so no probe can say whether its clip is short by a
@@ -286,6 +317,10 @@ def main():
     print("%d known exception(s), not failures:" % len(exceptions))
     for site, why in exceptions:
         print("  KNOWN %s - %s" % (site, why))
+    if excepted:
+        print("%d row(s) excepted by video/licence-exceptions.tsv, not failures:" % len(excepted))
+        for site, why in excepted:
+            print("  EXCEPTED %s - %s" % (site, why))
     if no_card:
         print("%d rows whose spec carries no closing card at all:" % len(no_card))
         for site, spec_name in no_card:
