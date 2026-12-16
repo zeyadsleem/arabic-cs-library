@@ -14,6 +14,11 @@ in it - one film per step, in the order the pages are read. Where that does not 
 is the title alone. A number borrowed from a neighbouring page, or carried over from a source
 course the book does not otherwise follow, is worse than no number, because it reads as counted.
 
+In mathematics-for-cs the part is the section's position in the chapter's structure file - index
+is الجزء الأول, great-expectations is الجزء الخامس - and not the ordinal of the film within the
+chapter. A film header that counts films and a caption that counts sections can disagree about
+which part a film is, and the caption is the one that names the page.
+
 So this gate refuses a caption that is a name rather than words: one equal to the page's
 slug, to <chapter>--<slug>, or to the film's own file name, one that carries a -- key at
 all, and one that is a bare lowercase identifier with no space in it. An empty caption is
