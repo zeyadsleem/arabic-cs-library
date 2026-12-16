@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«import { Character } from './character.js';»"
+    },
+    {
+      "id": "vitest-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أيّ حزمة تُستورد describe وit وexpect في الحلّ؟",
+      "options": [
+        "vitest",
+        "node:test",
+        "chai",
+        "@testing-library/react"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يبدأ الحلّ بـ «import { describe, it, expect } from 'vitest'» قبل اختبارات صنف Character بالمطابقات غير المتماثلة."
     }
   ]
 }

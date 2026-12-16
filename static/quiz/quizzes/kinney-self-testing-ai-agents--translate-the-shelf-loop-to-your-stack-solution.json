@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«لكن «ضع لكل حلقة ما يقابلها في مكدّسك» من نوع التعليمات التي تُنتج إما شيئًا بالغ النفع وإما جدولًا مليئًا بالكلام المرسل، حسب ما إذا كنت قد رأيت مثالًا جيدًا.»"
+    },
+    {
+      "id": "sample-stack",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المكدس الافتراضي في المثال المكتمل؟",
+      "options": [
+        "Next.js وDrizzle وPlaywright",
+        "Next.js وPrisma وJest",
+        "SvelteKit وDrizzle وVitest",
+        "Remix وPrisma وVitest"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة ترجمة مكتملة لمكدس افتراضي «من Next.js وPrisma وJest»، يتبعها معايير الحكم لتقييم أي ترجمة."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«\"type-check\": \"tsc --noEmit»"
+    },
+    {
+      "id": "where-scripts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أين تضيف السكربتات التي يعرضها الدرس؟",
+      "options": [
+        "في ملف tsconfig.json",
+        "في ملف vite.config.ts",
+        "في ملف .npmrc",
+        "في ملف package.json"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "يبدأ الدرس بعنوان «سكربتات البناء والتطوير» ثم يقول: «أضف هذه السكربتات إلى ملف package.json»."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«الفكرة أننا نريد محاكاة ما سيفعله مستخدم حقيقي فعلًا بدلًا من التورّط كثيرًا في الأحداث»"
+    },
+    {
+      "id": "user-event-package",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ حزمة يُنصح بتفضيلها على fireEvent المدمجة؟",
+      "options": [
+        "@testing-library/dom",
+        "@testing-library/react",
+        "jest-dom",
+        "@testing-library/user-event"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة «في معظم الحالات، ستريد تفضيل @testing-library/user-event على fireEvent المدمجة»، لأن تفاعل المستخدم يشمل أكثر من حدث واحد."
     }
   ]
 }

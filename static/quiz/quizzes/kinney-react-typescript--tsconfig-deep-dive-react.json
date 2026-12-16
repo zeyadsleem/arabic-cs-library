@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«في مشروع React + Vite، لا يترجم TypeScript شيفرتك فعليًا — بل يتولّى ذلك Vite. وبدلًا من ذلك، يوفّر TypeScript فحص الأنواع فقط. ولهذا نستخدم `noEmit: true`.»"
+    },
+    {
+      "id": "tsconfig-tells",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يخبر tsconfig.json في مشروع React بحسب الصفحة؟",
+      "options": [
+        "كيف يفحص TypeScript أنواع الشيفرة لا كيف يترجمها",
+        "كيف يترجم TypeScript الشيفرة لا كيف يفحصها",
+        "كيف يختار TypeScript إصدار JavaScript الناتج",
+        "كيف يفحص TypeScript أنواع الحزم الخارجية"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة أنّه في حالة React يخبر TypeScript «كيف يفحص أنواعها»، فملف الإعداد مركز القيادة لا مُجمِّع."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«هذه طريقة موجزة لفحص الأخطاء غير المتزامنة دون الحاجة إلى كتل `try/»"
+    },
+    {
+      "id": "rejected-first-section",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ نمط يبدأ الدرس في اختبار الأخطاء المرفوضة؟",
+      "options": [
+        "باستخدام async/await",
+        "بقياس التغطية",
+        "بتوليد البيانات",
+        "بمحاكاة الشبكة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يبدأ الدرس بقسم «Using async/await to Test Rejected Errors (استخدام async/await لاختبار الأخطاء المرفوضة)»."
     }
   ]
 }

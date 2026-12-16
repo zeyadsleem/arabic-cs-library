@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«تذكر [وثائق اختبار API](https://playwright.dev/docs/api-testing) حقيقتين مفيدتين أخريين بوضوح:»"
+    },
+    {
+      "id": "storage-state-share",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم نسبة الحالات التي تغطيها حالة التخزين بحسب الصفحة؟",
+      "options": [
+        "75%",
+        "90%",
+        "50%",
+        "10%"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة «غطي درس مصادقة storage state الحالة التي تمثل 90%»، وتقول إن هذا الدرس عن الـ10% التي يتعثر فيها الوكلاء."
     }
   ]
 }

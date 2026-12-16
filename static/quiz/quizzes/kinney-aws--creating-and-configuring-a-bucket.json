@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«أبسط طريقة لإنشاء bucket هي أمر `aws s3 mb` (وmb اختصار «make bucket»):»"
+    },
+    {
+      "id": "bucket-creation-tool",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ أداة تُنشئ الحاوية في هذا الدرس؟",
+      "options": [
+        "بقالب CloudFormation",
+        "بأمر من AWS CLI",
+        "بسياسة IAM مخصّصة",
+        "من وحدة تحكم AWS بالنقر على الخدمة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يتضمّن الدرس قسمًا بعنوان «إنشاء حاوية باستخدام CLI»، ويشير إلى دليل مستخدم Amazon S3 وقواعد تسمية الحاويات."
     }
   ]
 }

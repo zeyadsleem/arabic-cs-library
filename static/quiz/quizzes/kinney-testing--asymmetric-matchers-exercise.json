@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "ماذا يفعل `roll-dice.js` في الأساس؟",
       "options": [
-        "أداة تنسيق",
-        "مولّد تواريخ",
+        "أداة تنسيق للشيفرة",
+        "محاكي شبكة في الاختبار",
         "مولّد أرقام عشوائية",
-        "محاكي شبكة"
+        "مولّد تواريخ عشوائية"
       ],
       "answer": [
         "2"
       ],
       "explanation": "«يمكنك إلقاء نظرة على `roll-dice.js`، لكنني سأحرق المفاجأة: إنه *في الأساس* مولّد أرقام عشوائية.»"
+    },
+    {
+      "id": "person-import",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "من أيّ ملف يُستورد الصنف Person في شيفرة التمرين؟",
+      "options": [
+        "من ../person.js",
+        "من ./character.js",
+        "./person.js",
+        "من حزمة person"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تظهر في الشيفرة «import { Person } from './person.js'»، وصنف Character مجموعة فرعية من صنف Person."
     }
   ]
 }

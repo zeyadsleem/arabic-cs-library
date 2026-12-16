@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا يغطي هذا الدليل؟",
       "options": [
-        "الأنماط الأساسية لـ TypeScript الخاصة بـ React",
-        "الأنماط المتقدّمة لتحسين الأداء فقط",
-        "أساسيات JavaScript قبل TypeScript",
-        "بينما مكتبات إدارة الحالة في React"
+        "الأنماط المتقدّمة لـ TypeScript الخاصة بـ React",
+        "الأنماط الأساسية لـ TypeScript في Node.js",
+        "الأنماط الأساسية لـ JavaScript الخاصة بـ React",
+        "الأنماط الأساسية لـ TypeScript الخاصة بـ React"
       ],
       "answer": [
-        "0"
+        "3"
       ],
       "explanation": "«TypeScript وReact خُلِقا لبعضهما، لكن هناك أنماطًا واصطلاحات محددة يمكن أن تصنع أو تكسر تجربة تطويرك. يغطّي هذا الدليل الأنماط الأساسية لـ TypeScript الخاصة بـ React التي يجب على كل مطوّر React إتقانها.»"
     },
@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«يجلب React 19 أنماط TypeScript أنظف تقلّل من كمّ الشيفرة (boilerplate)»"
+    },
+    {
+      "id": "react19-section",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ قسم يبدأ الدليل في حديثه عن React 19؟",
+      "options": [
+        "تحسينات الأداء في React 19",
+        "إزالة الخُطّافات القديمة",
+        "تحسينات TypeScript في React 19",
+        "حدود الأخطاء في React 19"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يبدأ الدليل بقسم عنوانه «React 19 TS improvements (تحسينات TypeScript في React 19)» قبل بقية الأنماط."
     }
   ]
 }

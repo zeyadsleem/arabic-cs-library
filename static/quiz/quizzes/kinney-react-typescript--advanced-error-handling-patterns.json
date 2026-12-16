@@ -34,6 +34,22 @@
         "1"
       ],
       "explanation": "«export type AppError = NetworkError | ValidationError | BusinessError | SystemError;»"
+    },
+    {
+      "id": "error-philosophy-parts",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "على كم أمر يقوم التعامل الجيّد مع الأخطاء بحسب الصفحة؟",
+      "options": [
+        "ثلاثة أمور",
+        "خمسة أمور تبدأ بتصميم الأنواع",
+        "أربعة أمور بينها الاختبارات",
+        "أمرين: الرسائل والسجلات"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة أنّ «التعامل الجيّد مع الأخطاء يقوم على ثلاثة أمور»، ثم تشرحها في فلسفة التعامل مع الأخطاء."
     }
   ]
 }

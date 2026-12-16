@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«if (!('user' in req))»"
+    },
+    {
+      "id": "request-with-user",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الواجهة التي توسّع Request لتضيف user؟",
+      "options": [
+        "UserRequest",
+        "RequestWithAuth",
+        "RequestWithUser",
+        "AuthenticatedRequest"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الصفحة «interface RequestWithUser extends Request { user: { id: UserId; roles: string; }; }»، ثم يضيف الوسيط user إلى الطلب."
     }
   ]
 }

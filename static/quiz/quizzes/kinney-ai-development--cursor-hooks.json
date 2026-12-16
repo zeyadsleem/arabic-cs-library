@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«لا تستخدمها لإعادة تنفيذ نظام تكامل مستمر داخل المحرّر.»"
+    },
+    {
+      "id": "hooks-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "في أيّ ملف تحمل الخطّافات القائمة على الأوامر التي يستطيع وكلاء السحابة تشغيلها؟",
+      "options": [
+        ".cursor/rules/hooks.md في المستودع",
+        ".cursor/environment.json للبيئة السحابية",
+        ".claude/hooks/settings.json في جذر المشروع",
+        ".cursor/hooks.json"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة أنّ وكلاء السحابة يستطيعون تشغيل «الخطّافات القائمة على الأوامر من .cursor/hooks.json»."
     }
   ]
 }

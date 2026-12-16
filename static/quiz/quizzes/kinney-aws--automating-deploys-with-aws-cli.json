@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل علامة `--delete` في `aws s3 sync`؟",
       "options": [
-        "تحذف توزيع CloudFront المرتبط",
         "تزيل الملفات القديمة التي لم يعد البناء ينتجها",
-        "تلغي التخزين المؤقت في كل مواقع الحافة",
-        "تحذف الحاوية نفسها بعد المزامنة"
+        "تزيل النسخ القديمة من ذاكرة توزيع CloudFront",
+        "تزيل الملفات المحلية بعد رفعها إلى الحاوية بنجاح",
+        "تزيل كل ملفات الحاوية قبل رفع البناء الجديد"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«تزيل علامة `--delete` الملفات القديمة المُجزّأة من S3 التي لم يعد بناؤك ينتجها.»"
     },
@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«وإذا فشل `aws s3 sync`، لا يعمل الـ invalidation.»"
+    },
+    {
+      "id": "second-command",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الأمر الثاني الذي يؤتمته السكربت إلى جانب مزامنة S3؟",
+      "options": [
+        "aws s3api put-bucket-policy",
+        "aws cloudfront list-distributions",
+        "aws acm request-certificate",
+        "aws cloudfront create-invalidation"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة الأمرين المؤتمتين، وتشير إلى «مرجع الأمر aws cloudfront create-invalidation» إلى جانب مرجع aws s3 sync."
     }
   ]
 }

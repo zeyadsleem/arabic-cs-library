@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "ما الملاحظة على إرسال HTML مع كتابة النوع كـJSON؟",
       "options": [
-        "أنه الخطأ الصحيح دائمًا في كل الحالات الممكنة بلا أي استثناء",
-        "أنه ممنوع في Express",
         "أنه ليس مثاليًا لأن `res.send()` يُستخدم مع HTML بينما النوع يفترض JSON",
-        "أنه أسرع في التنفيذ"
+        "أنه ممنوع تمامًا في Express ولا يعمل إطلاقًا في أي إصدار من إصداراته كلها",
+        "أنه الخطأ الصحيح دائمًا في كل الحالات الممكنة بلا أي استثناء يُذكر أبدًا",
+        "أنه أسرع في التنفيذ من إرسال JSON في كل الحالات الممكنة بلا استثناء واحد"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "«// This isn't ideal, as we're using res.send() with»"
+    },
+    {
+      "id": "api-response-interface",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم الواجهة العامة التي تُعرَّف لبنية استجابة API القياسية؟",
+      "options": [
+        "ApiResult<T>",
+        "ApiPayload<T>",
+        "ApiResponse<T>",
+        "StandardResponse<T>"
       ],
       "answer": [
         "2"
       ],
-      "explanation": "«// This isn't ideal, as we're using res.send() with»"
+      "explanation": "تعرض الصفحة «interface ApiResponse<T> { success: boolean; data?: T; error?: { message: string; code: string; details?: unknown; }; }» مع دوال مساعدة للاستجابات المتسقة."
     }
   ]
 }

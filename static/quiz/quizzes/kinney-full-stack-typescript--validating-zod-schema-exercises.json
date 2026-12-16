@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«أضف فحص `.refine()` يضمن أن quantity عدد أولي (مثل 2 و3 و5 و7 وغيرها).»"
+    },
+    {
+      "id": "first-exercise-name",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم التمرين الأول في القائمة؟",
+      "options": [
+        "Hello, Zod",
+        "Transform Lab",
+        "Prime Quantity",
+        "Age Check"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تفتتح قائمة التمارين العشرة بتمرين «Hello, Zod» للتحقق الأساسي: كائن فيه name مطلوب وage لا يقل عن صفر."
     }
   ]
 }

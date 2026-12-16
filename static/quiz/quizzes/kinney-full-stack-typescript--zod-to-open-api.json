@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«* as schemas from './your-schemas'; // Import your Zod»"
+    },
+    {
+      "id": "extend-zod-openapi",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ دالة تُستدعى لتوسيع Zod ببيانات OpenAPI؟",
+      "options": [
+        "extendZodWithSwagger",
+        "extendZodWithOpenApi",
+        "zodToOpenApi",
+        "generateSchema"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تعرض الشيفرة «import { extendZodWithOpenApi, generateSchema } from '@anatine/zod-openapi';» ثم تنادي extendZodWithOpenApi(z) قبل تعريف TaskSchema."
     }
   ]
 }

@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل في هذا المختبر؟",
       "options": [
-        "تكسر اختبارًا وتراقب الحلقة دون أيّ بنية",
-        "بينما تحذف ملفّ الفشل وتقيس سرعة الحلقة",
-        "تضيف بنية ملفّ الفشل وتشغّل الاختبارات فقط",
+        "تضيف بنية ملف الفشل وتكسر اختبارًا وتترك الحلقة مفتوحة",
+        "تضيف سكربت تقرير فقط وتكسر اختبارًا وتصلحه يدويًّا",
+        "تضيف بنية ملف الفشل وتشغّل المجموعة وتقرأ تقرير HTML",
         "تضيف بنية ملف الفشل وتكسر اختبارًا وتراقب الحلقة تُغلَق"
       ],
       "answer": [
@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«حين تُوصَّل البنية، يكتب Shelf الآثار تحت `playwright-report/test-results/`، وتقرير HTML إلى `playwright-report/html/`، وتقرير JSON إلى `playwright-report/report.json`»"
+    },
+    {
+      "id": "break-which-test",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ ملف اختبار يُعدَّل لإجبار الفشل؟",
+      "options": [
+        "tests/smoke/post-deploy.spec.ts",
+        "tests/smoke.spec.ts",
+        "tests/rate-book.spec.ts",
+        "tests/playground.spec.ts"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تذكر الصفحة أن أبسط طريقة لفرض الفشل هي «تغيير تحقق واحد في tests/smoke.spec.ts»، ثم تشغيل npm run test ثم npm run dossier."
     }
   ]
 }

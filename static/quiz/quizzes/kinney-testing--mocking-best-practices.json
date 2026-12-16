@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«**ensure isolation (اضمن العزل)**: استخدم `vi.clearAllMocks()` أو `vi.resetAllMocks()` داخل `afterEach` لإعادة ضبط البدائل المُحاكاة.»"
+    },
+    {
+      "id": "first-practice",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أول مبدأ تذكره الصفحة في أفضل الممارسات؟",
+      "options": [
+        "استخدم الجواسيس بدل البدائل دائمًا",
+        "حاكِ فقط ما تحتاجه",
+        "احذف البدائل بعد كل ملف",
+        "حاكِ كل شيء في الوحدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "يبدأ الدرس بقسم «Mock Only What You Need (حاكِ فقط ما تحتاجه)»، ثم يذكر كيف تُضمن العزل."
     }
   ]
 }

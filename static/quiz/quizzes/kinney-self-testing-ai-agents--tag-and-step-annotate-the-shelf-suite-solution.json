@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«أربع مراحل طبيعية في التدفق: الوصول إلى الرف، وفتح النافذة الحوارية، وإرسال التقييم، والتحقق من بقاء التقييم. كل واحدة منها تصبح `test.step`.»"
+    },
+    {
+      "id": "solution-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ ملف يحرره هذا الحل؟",
+      "options": [
+        "tests/rate-book.spec.ts",
+        "tests/smoke.spec.ts",
+        "tests/playground.spec.ts",
+        "tests/labs/fixtures/fixtures.ts"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة «يحرر هذا الحل الملف tests/rate-book.spec.ts»، وهو الملف الذي ينتجه مختبر تقوية اختبار تقييم الكتاب المتذبذب."
     }
   ]
 }

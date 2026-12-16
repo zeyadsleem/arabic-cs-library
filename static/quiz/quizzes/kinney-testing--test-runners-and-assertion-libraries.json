@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "أي أطر تدمج مشغّل اختبارات مع مكتبة تحقّق؟",
       "options": [
-        "Mocha وChai",
-        "Playwright فقط",
+        "Mocha وChai وJasmine معًا",
+        "Playwright فقط لا غير",
         "Jasmine وJest وVitest",
-        "Cypress فقط"
+        "Cypress فقط لا غير في المشروع"
       ],
       "answer": [
         "2"
@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«إن كنت تستخدم Vitest وVisual Studio Code، فهناك [إضافة مفيدة لـ Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ZixuanChen.vitest-explorer) تجعل تشغيل اختبار»"
+    },
+    {
+      "id": "library-classes",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "إلى كم صنف تُقسَّم مكتبات الاختبار بحسب الصفحة؟",
+      "options": [
+        "أربعة أصناف",
+        "ثلاثة أصناف",
+        "صنفين",
+        "صنف واحد"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تفتتح الصفحة بالقاعدة: «يمكنك تقسيم مكتبات الاختبار إلى صنفين»، مكتبة تحقّق ومشغّل اختبارات."
     }
   ]
 }

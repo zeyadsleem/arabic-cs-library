@@ -9,13 +9,13 @@
       "difficulty": 2,
       "prompt": "ماذا تفعل استجابة الخطأ المخصّصة بالرمز 403 القادم من S3؟",
       "options": [
-        "تحوّل الطلب إلى API",
-        "تعيد 404",
-        "تعيد `/index.html` برمز 200",
-        "تعيد صفحة خطأ ثابتة"
+        "تعيد `/error.html` برمز 403",
+        "تعيد `/index.html` برمز 404",
+        "تعيد `/index.html` بعد إعادة توجيه 301",
+        "تعيد `/index.html` برمز 200"
       ],
       "answer": [
-        "2"
+        "3"
       ],
       "explanation": "«تعترض **custom error response** رمز 403 القادم من S3 (لأن `/dashboard/settings` غير موجود ككائن) وتعيد `/index.html` برمز حالة 200.»"
     },
@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "ما المعرّف والنطاق اللذان يجب حفظهما بعد الإنشاء؟",
       "options": [
+        "`E1A2B3C4D5E6F7` و`d1234abcdef.cloudfront.com`",
         "`E1A2B3C4D5E6F7` و`d1234abcdef.cloudfront.net`",
-        "`E3ETAG3EXAMPLE` و`/index.html`",
-        "`Z2FDTNDATAQYW2` و`index.html`",
-        "`123456789012` و`us-east-1`"
+        "`A1B2C3D4E5F6G7` و`d1234abcdef.cloudfront.net`",
+        "`E1A2B3C4D5E6F7` و`my-frontend-app.cloudfront.net`"
       ],
       "answer": [
-        "0"
+        "1"
       ],
       "explanation": "«احفظ معرّف التوزيع (`E1A2B3C4D5E6F7`) واسم النطاق (`d1234abcdef.cloudfront.net`).»"
+    },
+    {
+      "id": "oac-effect",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما الذي تُبقيه Origin Access Control على الحاوية؟",
+      "options": [
+        "حاوية S3 خاصة مع منع CloudFront من قراءة الملفات في التوزيع",
+        "حاوية S3 خاصة مع السماح لـ CloudFront بقراءة الملفات",
+        "حاوية S3 خاصة مع السماح لكل خدمات AWS بقراءة الملفات",
+        "حاوية S3 عامة مع منع أي وصول من CloudFront إلى الحاوية"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تشرح الصفحة لماذا ينجح الحل: «تُبقي Origin Access Control (OAC) حاوية S3 خاصة مع السماح لـ CloudFront بقراءة الملفات»."
     }
   ]
 }

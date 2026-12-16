@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«حلّ الوحدات هو الطريقة التي يعثر بها TypeScript (ومُجمِّع ملفاتك) على الملفات التي تستوردها.»"
+    },
+    {
+      "id": "import-nightmare",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المسار الذي يعرضه النصّ مثالًا على كابوس الاستيراد؟",
+      "options": [
+        "./Button من المجلد نفسه",
+        "@ui/Button في كل مكوّن",
+        "src/components/ui/Button كمسار مطلق",
+        "../../../components/ui/Button"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة الطريقة المتعبة: «../../../components/ui/Button»، وهذا ما تحلّه مسارات الاختصار."
     }
   ]
 }

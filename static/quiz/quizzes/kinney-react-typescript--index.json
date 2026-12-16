@@ -10,9 +10,9 @@
       "prompt": "من أين هذه الملاحظات؟",
       "options": [
         "من ورشة React && TypeScript على Frontend Masters",
-        "بينما من توثيق TypeScript الرسمي وحده",
-        "من كتاب مطبوع عن TypeScript",
-        "من دورة أداء React على المنصّة نفسها"
+        "من كتاب React && TypeScript على Frontend Masters",
+        "من ورشة React && TypeScript على Egghead",
+        "من دورة Next.js && TypeScript على Frontend Masters"
       ],
       "answer": [
         "0"
@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«سنعمل على المحتوى في [هذا المستودع](https://github.com/stevekinney/react-typescript-labs).»"
+    },
+    {
+      "id": "workshop-audience",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لمن تُقدَّم ملاحظات الورشة التي تبدأ بها الصفحة؟",
+      "options": [
+        "Frontend Masters",
+        "لمتدربي Bootcamp داخلي",
+        "لطلاب جامعة في مقرّر TypeScript",
+        "لفريق منتج داخل شركة واحدة"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تقول الصفحة إنّها «ملاحظات ورشة React && TypeScript التي أقدّمها لـ Frontend Masters»، ثم تذكر مستودع الدورة."
     }
   ]
 }

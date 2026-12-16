@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "ماذا تضيف في هذا المختبر؟",
       "options": [
-        "تغطية Chromium فقط",
-        "حذف Chromium",
-        "تشغيل كل الاختبارات في كل متصفح",
+        "تغطية Chromium وWebKit لمجموعة فرعية موسومة",
+        "تغطية Firefox وWebKit لمجموعة الدخان كاملة",
+        "تغطية Firefox وWebKit لكل اختبارات المستودع",
         "تغطية Firefox وWebKit لمجموعة فرعية موسومة"
       ],
       "answer": [
         "3"
       ],
       "explanation": "«أضف تغطية Firefox وWebKit إلى مجموعة فرعية موسومة من اختبارات الدخان في Shelf مع إبقاء Chromium المتصفح الافتراضي محليًا وفي طلبات السحب.»"
+    },
+    {
+      "id": "browsers-added",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ متصفحين تُضاف تغطيتهما في هذا المختبر؟",
+      "options": [
+        "WebKit وEdge",
+        "Safari وEdge",
+        "Firefox وWebKit",
+        "Firefox وChromium"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تطلب الصفحة «أضف تغطية Firefox وWebKit إلى مجموعة فرعية موسومة من اختبارات الدخان»، مع إبقاء Chromium الافتراضي محليًا وفي طلبات السحب."
     }
   ]
 }

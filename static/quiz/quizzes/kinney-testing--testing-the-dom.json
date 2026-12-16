@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "كيف تُستخدم JSDOM؟",
       "options": [
-        "بتثبيت متصفح",
-        "بتشغيل خادم",
+        "بتثبيت متصفح كامل أولًا",
+        "بتشغيل خادم محلي كامل لها",
         "بضبطها كبيئة لاختباراتك",
-        "بتحويل الشيفرة"
+        "بتحويل الشيفرة إلى JS"
       ],
       "answer": [
         "2"
       ],
       "explanation": "«لاستخدام [JSDOM](https://www.npmjs.com/package/jsdom)، يمكنك ضبطها كـ**environment (بيئة)** لاختباراتك.»"
+    },
+    {
+      "id": "dom-library-section",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما عنوان القسم الذي يشرح استخدام مكتبة DOM مع Vitest؟",
+      "options": [
+        "قياس التغطية في المشروع كله",
+        "مقدّمة في البدائل الاختبارية",
+        "استخدام مكتبة DOM مع Vitest",
+        "محاكاة الطلبات في الاختبار"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يخصّص الدرس قسمًا بعنوان «Using a DOM Library with Vitest (استخدام مكتبة DOM مع Vitest)»، لأنّ Node يفتقد ما يجده المتصفّح."
     }
   ]
 }

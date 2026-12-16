@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ما الذي يحدّ تشغيلة واحدة في نمط الطباعة؟",
       "options": [
-        "`--ephemeral`",
-        "`--sandbox`",
-        "`--max-turns`",
+        "`--max-output-tokens`",
+        "`--max-turns` فقط",
+        "`--timeout-seconds`",
         "`--max-budget-usd`"
       ],
       "answer": [

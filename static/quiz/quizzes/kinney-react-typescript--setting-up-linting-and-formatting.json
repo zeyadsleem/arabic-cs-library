@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "أي حزم تُثبَّت في إعداد ESLint المذكور؟",
       "options": [
-        "prettier وstylelint وcommitlint مع إعداد مشترك في الجذر",
-        "بينما الحزم هي jest وvitest وplaywright مع إعداداتها",
+        "prettier وstylelint وcommitlint مع إعداد مشترك في جذر المستودع",
         "eslint و@typescript-eslint/parser و@typescript-eslint/eslint-plugin",
-        "webpack وbabel وpostcss مع إضافاتها الرسمية"
+        "webpack وbabel وpostcss مع كل الإضافات الرسمية الخاصة بكل منها",
+        "الحزم هي jest وvitest وplaywright مع كل إعداداتها الخاصة بها"
       ],
       "answer": [
-        "2"
+        "1"
       ],
       "explanation": "«npm install -D eslint @typescript-eslint/parser @typescript-eslint/eslint-plugin»"
+    },
+    {
+      "id": "eslint-react-version",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لأيّ إصدار من React يُقدَّم إعداد ESLint في الدرس؟",
+      "options": [
+        "React 17 مع TypeScript 4",
+        "React 19",
+        "React 19 مع JavaScript وحده",
+        "React 18 مع TypeScript 5.0"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تقول الصفحة إنّها تعرض «إعدادًا متينًا لـ ESLint مع React 19 و TypeScript»، لأنّ أي إعداد لا يكتمل دون فحص ساكن."
     }
   ]
 }

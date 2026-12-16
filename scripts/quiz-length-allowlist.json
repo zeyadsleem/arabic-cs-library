@@ -1,0 +1,66 @@
+[
+  {
+    "book": "kinney",
+    "chapter": "aws",
+    "slug": "cloudwatch-alarms-and-sns",
+    "id": "alarm-state",
+    "option": "`INSUFFICIENT_DATA`",
+    "reason": "the four options are AWS alarm-state tokens; any longer distractor would have to be a state name AWS does not have"
+  },
+  {
+    "book": "kinney",
+    "chapter": "figma",
+    "slug": "getting-started",
+    "id": "gs-help",
+    "option": "بـ`Control-Shift-?`",
+    "reason": "the four options are key chords; a longer one would have to be a shortcut that does not exist"
+  },
+  {
+    "book": "kinney",
+    "chapter": "full-stack-typescript",
+    "slug": "type-branding-with-zod",
+    "id": "infer-branded-shape",
+    "option": "string & { __brand: \"EmailAddress\" }",
+    "reason": "the four options are type expressions; a longer one would have to be a type nobody writes"
+  },
+  {
+    "book": "kinney",
+    "chapter": "testing",
+    "slug": "mocking-environment-variables",
+    "id": "b-file",
+    "option": "examples/logjam/src/log.test.js",
+    "reason": "the four options are file paths in the same tree; a longer one would have to be a path the example does not have"
+  },
+  {
+    "book": "kinney",
+    "chapter": "testing",
+    "slug": "testing-library-matchers",
+    "id": "matchers-example-dir",
+    "option": "examples/accident-counter",
+    "reason": "the four options are example directory names; a longer one would have to be a directory the repository does not have"
+  },
+  {
+    "book": "kinney",
+    "chapter": "visual-studio-code",
+    "slug": "creating-a-multi-root-workspace",
+    "id": "cmw-close",
+    "option": "File > Close Folder",
+    "reason": "the four options are menu paths; a longer one would have to be a menu item the editor does not have"
+  },
+  {
+    "book": "kinney",
+    "chapter": "visual-studio-code",
+    "slug": "creating-a-multi-root-workspace",
+    "id": "cmw-save",
+    "option": "File > Save Workspace As…",
+    "reason": "the four options are menu paths; a longer one would have to be a menu item the editor does not have"
+  },
+  {
+    "book": "kinney",
+    "chapter": "visual-studio-code",
+    "slug": "search-and-replace-vscode",
+    "id": "sr-files",
+    "option": "`Ctrl+Shift+F`",
+    "reason": "the four options are key chords; a longer one would have to be a shortcut that does not exist"
+  }
+]

@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "ما الملف الذي يوزّع ملاحظات المراجعة على ثلاث سلال؟",
       "options": [
-        "`LOOP_TRANSLATION.md`",
         "`docs/review-loop-playbook.md`",
-        "`playwright.config.ts`",
-        "`CLAUDE.md`"
+        "`LOOP_TRANSLATION.md` في جذر المستودع",
+        "`CLAUDE.md` في جذر المستودع كله",
+        "`playwright.config.ts` في جذر المشروع"
       ],
       "answer": [
-        "1"
+        "0"
       ],
       "explanation": "«ملف `docs/review-loop-playbook.md` الذي تضيفه في هذا المختبر يوزّع كل ملاحظة مراجعة ممكنة على ثلاث سلال.»"
+    },
+    {
+      "id": "codify-decisions",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا يعني ترميز قرارات المراجعة بحسب الصفحة؟",
+      "options": [
+        "أنها تصبح ملف اختبار داخل مستودع الفريق",
+        "أنها تُنقل إلى سير عمل CI في المستودع",
+        "أنها تُوثق في ملف README الخاص بالمستودع",
+        "أنها تُخرج من رأس أحدهم إلى سياسة مكتوبة"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة أن ذلك يعني «ترميز قرارات يتركها معظم الفرق في رأس أحدهم»، والمخرج سياسة مكتوبة تجعل المراجعة قابلة للنقل."
     }
   ]
 }

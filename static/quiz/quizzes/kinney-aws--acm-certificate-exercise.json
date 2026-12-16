@@ -25,15 +25,31 @@
       "difficulty": 2,
       "prompt": "ما القيمة التي يجب أن تراها في قسم الإجابة؟",
       "options": [
-        "`Z2FDTNDATAQYW2`",
+        "`_abc123.acm-validations.aws.`",
+        "`_def456.acm-validations.com.`",
         "`_def456.acm-validations.aws.`",
-        "`PENDING`",
-        "`_abc123.example.com`"
+        "`_def456.route53.amazonaws.com.`"
       ],
       "answer": [
-        "1"
+        "2"
       ],
       "explanation": "«يجب أن ترى القيمة `_def456.acm-validations.aws.` في قسم الإجابة.»"
+    },
+    {
+      "id": "why-certificate",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "لماذا يهمّ سير عمل طلب الشهادة والتحقّق منها بحسب الصفحة؟",
+      "options": [
+        "لأنّ كل نطاق مخصّص على AWS يحتاج إلى حاوية S3 خاصة",
+        "لأنّ كل واجهة أمامية إنتاجية على AWS تحتاج إلى CloudFront",
+        "لأنّ كل واجهة أمامية إنتاجية على AWS تحتاج إلى certificate",
+        "لأنّ كل توزيع CloudFront يحتاج إلى سياسة حاوية مخصّصة"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تذكر الصفحة أنّ «كل واجهة أمامية إنتاجية على AWS تحتاج إلى certificate»، وأنّ سير العمل هذا يُفعل مرة لكل نطاق."
     }
   ]
 }

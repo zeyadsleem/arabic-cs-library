@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«فاستخدم `z.guid()` للحصول على السلوك المتوافق مع v3.»"
+    },
+    {
+      "id": "create-user-schema",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما اسم المخطط المعرّف لإنشاء المستخدمين في المثال؟",
+      "options": [
+        "createUserBody",
+        "userSchema",
+        "UserCreateSchema",
+        "createUserSchema"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تعرض الصفحة تعريف «const createUserSchema = z.object» بعد app.use(express.json())، ثم تتحقق من الطلبات الواردة به قبل معالجتها."
     }
   ]
 }

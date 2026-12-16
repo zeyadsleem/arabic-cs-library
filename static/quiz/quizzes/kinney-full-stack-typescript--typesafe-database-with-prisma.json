@@ -9,9 +9,9 @@
       "difficulty": 2,
       "prompt": "ماذا ينشئ أمر Prisma التمهيدي؟",
       "options": [
-        "قاعدة بيانات SQLite جاهزة",
-        "ملف `.env`",
-        "مجلد `migrations/`",
+        "مجلد `migrations/` بكل هجرات المشروع",
+        "ملف `.env` كاملًا بالقيم الافتراضية",
+        "قاعدة بيانات SQLite جاهزة للعمل فورًا",
         "مجلد `prisma/` فيه `schema.prisma`"
       ],
       "answer": [
@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«في السابق كنت تستخدم `TaskClient` مخصّصًا (ونوع `Database` من SQLite) للتعامل مع عمليات قاعدة البيانات لديك.»"
+    },
+    {
+      "id": "datasource-provider",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ مزوّد قاعدة بيانات يُعلن في datasource؟",
+      "options": [
+        "mongodb",
+        "postgresql",
+        "sqlite",
+        "mysql"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تعرض الصفحة كتلة datasource بـ «provider = \"sqlite\"» و«url = \"file:./dev.db\"»، ثم نموذج Task بأربعة حقول."
     }
   ]
 }

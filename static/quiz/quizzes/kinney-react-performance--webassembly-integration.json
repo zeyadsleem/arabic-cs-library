@@ -9,10 +9,10 @@
       "difficulty": 2,
       "prompt": "كيف يُوصف أداء WebAssembly؟",
       "options": [
-        "مساوٍ لـJavaScript تمامًا",
-        "غير قابل للقياس",
+        "غير قابل للقياس إطلاقًا في المتصفح",
+        "مساوٍ لـJavaScript في كل الحالات",
         "قريب من الأصلي في المتصفح",
-        "أبطأ من JavaScript"
+        "أبطأ من JavaScript في كل حالة"
       ],
       "answer": [
         "2"
@@ -25,9 +25,9 @@
       "difficulty": 2,
       "prompt": "من أي لغات يمكن تجميع شيفرة إلى WASM؟",
       "options": [
-        "Java فقط",
-        "PHP فقط",
-        "Python فقط",
+        "Java فقط دون سواها",
+        "PHP فقط دون سواها",
+        "Python فقط دون سواها",
         "Rust أو C++ أو Go"
       ],
       "answer": [

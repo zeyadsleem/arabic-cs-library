@@ -34,6 +34,22 @@
         "2"
       ],
       "explanation": "«const response = await fetch(`https://jsonplaceholder.typicode.com»"
+    },
+    {
+      "id": "put-vs-patch-section",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ قسم يقارن بين PUT وPATCH في الدرس؟",
+      "options": [
+        "PUT مقابل PATCH",
+        "قسم التخزين المؤقت",
+        "قسم الحالة المتفائلة",
+        "قسم معالجة الأخطاء"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يخصّص الدرس قسمًا بعنوان «PUT versus PATCH (PUT مقابل PATCH: فهم الفرق)» قبل بناء التحديث المتفائل."
     }
   ]
 }

@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«`schedule` يشغّل سير العمل كل يوم عند 04:17 بالتوقيت العالمي.»"
+    },
+    {
+      "id": "nightly-file",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما مسار ملف سير العمل الليلي؟",
+      "options": [
+        ".github/workflows/nightly.yml",
+        ".github/actions/nightly.yml",
+        ".github/workflows/ci.yml",
+        ".github/workflows/nightly.yaml"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "تذكر الصفحة تحت «What you add» المسار «.github/workflows/nightly.yml»، وتقول إن كل ما فيه استبعد عمدًا من حلقة طلبات السحب."
     }
   ]
 }

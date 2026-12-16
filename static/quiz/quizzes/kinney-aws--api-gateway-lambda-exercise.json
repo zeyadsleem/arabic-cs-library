@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«يقرأ `event.requestContext.http.method` للتمييز بين GET وPOST»"
+    },
+    {
+      "id": "exercise-paths",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "كم مسارًا تربط في تمرين HTTP API، وعلى ماذا يُوصَل كل مسار؟",
+      "options": [
+        "مسارًا واحدًا موصولًا بدالتَي Lambda معًا",
+        "مسارين، كل منهما موصول بدالة Lambda",
+        "مسارين موصولين بجدول DynamoDB مباشرة",
+        "ثلاثة مسارات موصولة بدالة واحدة"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "تصف الصفحة التمرين بأنّه «HTTP API في API Gateway بمسارين، كل منهما موصول بدالة Lambda، مع إعداد CORS»."
     }
   ]
 }

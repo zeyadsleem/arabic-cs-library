@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«userRoutes.forEach(({ path, handlers }) =>»"
+    },
+    {
+      "id": "route-query-type",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أيّ نوع يُستخدم لمعاملات الاستعلام في توقيع route؟",
+      "options": [
+        "qs.ParsedQs",
+        "QueryString.ParsedQs",
+        "URLSearchParams",
+        "Record<string, string>"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "يحمل توقيع route في الصفحة «ReqQuery = qs.ParsedQs» كقيمة افتراضية لمعامل الاستعلام، ثم يمرر مسار /users نوعًا مخصصًا { query?: string }."
     }
   ]
 }

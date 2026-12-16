@@ -25,13 +25,13 @@
       "difficulty": 2,
       "prompt": "أين يجب أن يكون `acpx` إن قيّدت الإضافات؟",
       "options": [
-        "في `AGENTS.md`",
-        "في ملف `.env`",
-        "في `plugins.deny`",
-        "على قائمة `plugins.allow`"
+        "في `AGENTS.md` بجانب بقية الإعدادات",
+        "على قائمة `plugins.allow`",
+        "في ملف `.env` داخل مجلد المشروع",
+        "في `plugins.deny` مع بقية الإضافات"
       ],
       "answer": [
-        "3"
+        "1"
       ],
       "explanation": "«إذا كنت قد قيّدت الإضافات عبر `plugins.allow`، فيجب أن يكون `acpx` على القائمة.»"
     }

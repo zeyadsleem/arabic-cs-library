@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«لن أُشغلك بتفاصيل التطبيق الذي أعمل عليه، لكن لدينا أشياء تسمى **Workflows (سير العمل)**»"
+    },
+    {
+      "id": "example-entities",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تسمّى الكيانات التي يتحدّث عنها المثال؟",
+      "options": [
+        "Stubs وSpies وMocks في الاختبار",
+        "Snapshots وFixtures في المثال",
+        "Persons وCharacters في المثال",
+        "Workflows ولها Event History"
+      ],
+      "answer": [
+        "3"
+      ],
+      "explanation": "تذكر الصفحة «لدينا أشياء تسمى Workflows (سير العمل)»، ولها Event History، وهذا ما يعرضه المثال الأكبر."
     }
   ]
 }

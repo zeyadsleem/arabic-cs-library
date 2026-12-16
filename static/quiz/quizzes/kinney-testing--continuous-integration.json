@@ -34,6 +34,22 @@
         "3"
       ],
       "explanation": "«في مستودعك، أنشئ دليلًا اسمه `.github/workflows` إن لم يكن موجودًا. داخل هذا الدليل، أنشئ ملف YAML جديدًا لسير عملك، مثل `ci.yml`.»"
+    },
+    {
+      "id": "ci-tool",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "بأيّ أداة يُؤتمت الدرس تشغيل الاختبارات؟",
+      "options": [
+        "CircleCI",
+        "Jenkins",
+        "GitHub Actions",
+        "GitLab CI"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "يخصّص الدرس قسمًا بعنوان «Why Automate Tests with GitHub Actions?»، ثم يبيّن الملف والدليل المطلوبين."
     }
   ]
 }

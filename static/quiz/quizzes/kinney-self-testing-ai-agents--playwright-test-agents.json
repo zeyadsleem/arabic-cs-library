@@ -34,6 +34,22 @@
         "0"
       ],
       "explanation": "«هذا يهمنا لأنه يغيّر شكل حلقة التغذية الراجعة. حتى الآن، كان الوكيل يكتب الكود، ويشغّل الاختبارات، ويقرأ المخرجات»"
+    },
+    {
+      "id": "three-agents",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما أسماء الوكلاء الثلاثة المدمجين في Playwright 1.56؟",
+      "options": [
+        "scout وgenerator وrepairer",
+        "planner وwriter وfixer",
+        "planner وgenerator وhealer",
+        "planner وrunner وhealer"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "تذكر الصفحة ثلاثة وكلاء مدمجين: planner وgenerator وhealer، ولكل منهم أدوات وتعليمات وقدرة على تشغيل متصفح وفحص النتيجة والتكرار."
     }
   ]
 }
