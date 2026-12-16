@@ -387,5 +387,50 @@
       "CPU"
     ],
     "reason": "the abbreviation and the spelled-out unit, each glossed where it first appears"
+  },
+  {
+    "course": "mit-6100l",
+    "ar": "O الكبير",
+    "en": [
+      "big O",
+      "big-Oh"
+    ],
+    "reason": "one name in two spellings, big O in the lecture 22 transcript and big-Oh in the lecture 23 exercises"
+  },
+  {
+    "course": "mit-6100l",
+    "ar": "أعداد ذات الفاصلة العائمة",
+    "en": [
+      "floating point numbers",
+      "floats"
+    ],
+    "reason": "the short form and its expansion; the calendar writes floats and lecture 5 writes the full name"
+  },
+  {
+    "course": "mit-6100l",
+    "ar": "تدفق التحكم",
+    "en": [
+      "control flow",
+      "flow of control"
+    ],
+    "reason": "the same phrase in two word orders, both glossed where the page first uses it"
+  },
+  {
+    "course": "mit-6100l",
+    "ar": "جسم الدالة",
+    "en": [
+      "body of the function",
+      "function body"
+    ],
+    "reason": "the same phrase in two word orders, lecture 7 transcript and lecture 8 notes"
+  },
+  {
+    "course": "mit-6100l",
+    "ar": "مجموعة المسائل",
+    "en": [
+      "problem set",
+      "pset"
+    ],
+    "reason": "pset is the course's own abbreviation of problem set and both are glossed on the calendar"
   }
 ]
