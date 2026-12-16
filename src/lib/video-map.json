@@ -4496,7 +4496,8 @@
       "duration": "6:47",
       "bytes": 9555056,
       "sha256": "33698277bf3a4822d59c5f0d3efa04fe46128c56a9679942ef2c08893b6a7a10",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/effective-go/control-structures/index/": {
       "label": "الفيديو الثالث · بنى التحكم",
@@ -4506,7 +4507,8 @@
       "duration": "1:03",
       "bytes": 1511557,
       "sha256": "a4940abec8fc9d438827791882ae6a2d50f47c7cfff689b82ff98c6f5ceb4d48",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/effective-go/data/index/": {
       "label": "الفيديو الخامس · البيانات",
@@ -4516,7 +4518,8 @@
       "duration": "4:10",
       "bytes": 6145078,
       "sha256": "7cea357e9f36f5638680f3c5834d4341277435ffbef83b401f02dc280c208e3c",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/effective-go/embedding/index/": {
       "label": "الفيديو العاشر · الدمج",
@@ -4526,7 +4529,8 @@
       "duration": "3:03",
       "bytes": 4462005,
       "sha256": "15db407961d03c766a2c37b7979c7afd2702de88e0ebbf5d643a78f66fd4767b",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/effective-go/errors/index/": {
       "label": "الفيديو الثاني عشر · الأخطاء",
@@ -4536,7 +4540,8 @@
       "duration": "4:58",
       "bytes": 6915841,
       "sha256": "7d0187053fb2b011bd5b285b114d05164989f2f136b22292e3bbdfb31c4e3ebe",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/backend-first-principles/real-time/server-sent-events/": {
       "label": "الفيديو السادس والعشرون · بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم",
@@ -4546,7 +4551,8 @@
       "duration": "0:47",
       "bytes": 1347583,
       "sha256": "0c64720d6fe74bc3c03210830d1ddfe59438fb73cf0c64f2471db4708f577234",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/backend-first-principles/real-time/websocket-handshake/": {
       "label": "الفيديو السادس والعشرون · قناة ذات اتجاهين: مصافحة الويب سوكيت",
@@ -4556,7 +4562,8 @@
       "duration": "0:47",
       "bytes": 1419957,
       "sha256": "d0d51b06bc6cc0f8197e8d1ddcd43fd0bea6cd23bedd5b83077c4a034d9725ef",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/backend-first-principles/real-time/connection-limits/": {
       "label": "الفيديو السادس والعشرون · حدود الاتصالات المفتوحة",
@@ -4566,7 +4573,8 @@
       "duration": "0:44",
       "bytes": 1283194,
       "sha256": "4886693573383c52f2ccd682ec270cb6838c4209974452ddeed59564466c3525",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/backend-first-principles/real-time/fanout-and-reconnect/": {
       "label": "الفيديو السادس والعشرون · التوزيع وإعادة الاتصال",
@@ -4576,7 +4584,8 @@
       "duration": "0:45",
       "bytes": 1337259,
       "sha256": "3759a6ef7af0b6ba047516fa5a0bc1c9e4b10d2e3ec20e7569ebd123ff34971e",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/backend-first-principles/graceful-shutdown/signals/": {
       "label": "الفيديو التاسع عشر · الإشارات: كيف يطلب النظام من العملية أن تتوقّف",
@@ -4586,7 +4595,8 @@
       "duration": "0:48",
       "bytes": 1428413,
       "sha256": "279ea751e64d5d07bd01eb98041979c3a39e7f01e3062686ef0eea18cd9bac23",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/backend-first-principles/graceful-shutdown/draining/": {
       "label": "الفيديو التاسع عشر · أوقف الاستقبال أولًا ثم صرّف ما في الطريق",
@@ -4596,7 +4606,8 @@
       "duration": "0:48",
       "bytes": 1388477,
       "sha256": "4fb1eb679f985bd9d10ef1ac3cd7ae66b9bf366d57f94bb7be7e3af6abe90bdc",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/backend-first-principles/graceful-shutdown/cleanup-and-timeouts/": {
       "label": "الفيديو التاسع عشر · التنظيف والمهل والإشارة الثانية",
@@ -4606,7 +4617,8 @@
       "duration": "0:51",
       "bytes": 1533467,
       "sha256": "7324177c7c789bf512ee6c78f70c449e0c98ed757485b543cc5500546179e93c",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/mathematics-for-cs/ch16-generating-functions/sec-partial-fractions/": {
       "label": "الفصل السادس عشر · الجزء الرابع · الكسور الجزئية",
@@ -4616,7 +4628,8 @@
       "duration": "2:15",
       "bytes": 3697572,
       "sha256": "71d528c420669560c0a83775feef36300320b712cd37e633f8efc0e14b0fe66b",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/": {
       "label": "الفصل السادس عشر · الجزء السادس · متسلسلات القوى الصورية",
@@ -4626,7 +4639,8 @@
       "duration": "1:30",
       "bytes": 2441327,
       "sha256": "770807f996d320bde0cf7c0bada5ec107a9bcb79f896342b332ba7d294540f74",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/mathematics-for-cs/ch22-recurrences/index/": {
       "label": "الفصل الثاني والعشرون · الجزء الأول · التعاودات",
@@ -4636,7 +4650,8 @@
       "duration": "1:12",
       "bytes": 1916018,
       "sha256": "d8a497c8c516b4b8053875b9501ae18a0c9f3cfa5fbff6a82d706eb3a8b9e1b1",
-      "added": "2026-12-16"
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
     },
     "/book/mathematics-for-cs/ch20-deviation/sec-estimation-by-random-sampling/": {
       "label": "الفصل العشرون · الجزء الخامس · التقدير بالمعاينة العشوائية",
@@ -4646,6 +4661,47 @@
       "duration": "1:14",
       "bytes": 2046467,
       "sha256": "d37b045609ba311d96919837efff06e3f7ae05923e1c1c934209bb85b18166c8",
+      "added": "2026-12-16",
+      "repointed": "2026-12-16"
+    },
+    "/book/mathematics-for-cs/ch22-recurrences/sec-linear-recurrences/": {
+      "label": "الفصل الثاني والعشرون · الجزء الرابع · التعاودات الخطية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch22-recurrences--sec-linear-recurrences.mp4",
+      "poster": "/media/mathematics-for-cs/ch22-recurrences--sec-linear-recurrences-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch22-recurrences--sec-linear-recurrences.ar.vtt",
+      "duration": "1:19",
+      "bytes": 2103468,
+      "sha256": "247c55aef5995ea9b395ae46511c2bf0534665a19f3fb1ef4ec12b1a56839b0c",
+      "added": "2026-12-16"
+    },
+    "/book/mathematics-for-cs/ch21-random-walks/index/": {
+      "label": "الفصل الحادي والعشرون · الجزء الأول · المشي العشوائي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch21-random-walks--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch21-random-walks--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch21-random-walks--index.ar.vtt",
+      "duration": "1:14",
+      "bytes": 1903810,
+      "sha256": "2091ced33628eb2bfb3be1fe9168ca31291cde1d44b0203c2beb1be239d6e8e4",
+      "added": "2026-12-16"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-strong-vs-induction-vs-well-ordering/": {
+      "label": "الفصل الخامس · الجزء الثالث عشر · الاستقراء القويّ مقابل الاستقراء مقابل الترتيب الجيّد",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch05-induction--sec-strong-vs-induction-vs-well-ordering-v2.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-strong-vs-induction-vs-well-ordering-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-strong-vs-induction-vs-well-ordering.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3779341,
+      "sha256": "5c0297458ab039ca1d007696c157eef99f48c0a7912e5b122172a1689ad93d13",
+      "added": "2026-12-16"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/index/": {
+      "label": "الفصل السابع · الجزء الأول · أنواع البيانات العودية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch07-recursive-data-types--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--index.ar.vtt",
+      "duration": "3:26",
+      "bytes": 5473777,
+      "sha256": "9a2eba4537ae11678ed715cebb39803338e2efae79f59a07d77f271e2bfd4227",
       "added": "2026-12-16"
     }
   }
