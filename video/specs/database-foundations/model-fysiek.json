@@ -240,7 +240,7 @@
    "title_px": 100,
    "byline": "الفصل العشرون",
    "url": "/book/database-foundations/sql-dbschema/index/",
-   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "صار النموذج المادي جاهزًا على الورق. والفصل التالي ينقله إلى أداة تعمل على PostgreSQL، فيرسم الجداول وينفّذها.",
    "reveal_at": "auto",
    "duration": 11

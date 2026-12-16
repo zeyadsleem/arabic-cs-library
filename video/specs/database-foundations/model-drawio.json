@@ -163,7 +163,7 @@
    "title_px": 100,
    "byline": "من النموذج إلى الاستعلام",
    "url": "/book/database-foundations/",
-   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+   "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
    "narration": "بهذا ينتهي الكتاب: من فكرة البيانات إلى نموذج، ثم إلى جداول واستعلامات وصلاحيات. والخطوة الباقية عليك: ارسم نموذجك، وابنِه، واسأله.",
    "reveal_at": "auto",
    "duration": 13

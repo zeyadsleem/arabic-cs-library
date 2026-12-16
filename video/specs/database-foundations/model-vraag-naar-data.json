@@ -225,7 +225,7 @@
       "title_en": "Conceptual data model",
       "byline": "الفيديو الخامس · النموذج المفاهيمي للبيانات",
       "url": "/book/database-foundations/model-conceptueel/index/",
-      "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+      "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
       "duration": 20,
       "reveal_at": "auto",
       "narration": "الفصل القادم يأخذ الطبقة الأولى وحدها ويفصّلها: النموذج المفاهيمي. كيف نجد المفاهيم، وكيف نسمّيها، وكيف نرسم الروابط بينها قبل أن نقترب من أي تقنية."

@@ -187,7 +187,7 @@
       "title_en": "Intro SQL",
       "byline": "الفيديو الثالث · مقدمة إلى SQL",
       "url": "/book/database-foundations/sql-intro/index/",
-      "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe",
+      "note": "Database Foundations — Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)",
       "duration": 20,
       "reveal_at": "auto",
       "narration": "بعد أن صار عندك خادم وعميل ووصلة تعمل، ننتقل إلى الفصل الثالث: مقدمة في SQL. وهناك ننشئ أول مخطط وأول جدول، ونملؤه ببيانات حقيقية، ثم نستعلم عنه."
