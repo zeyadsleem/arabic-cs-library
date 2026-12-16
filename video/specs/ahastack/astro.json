@@ -161,7 +161,7 @@
    "title_px": 104,
    "byline": "htmx",
    "url": "/book/ahastack/htmx/index/",
-   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes (المصدر لا يذكر ترخيصًا)",
+   "note": "The AHA Stack (Astro + htmx + Alpine.js) — Flavio Copes",
    "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى htmx.",
    "reveal_at": "auto",
    "duration": 16
