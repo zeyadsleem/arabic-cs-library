@@ -155,8 +155,8 @@
       "repoUrl": "https://github.com/zeyadsleem/go101-ar",
       "translationRepo": "https://github.com/zeyadsleem/go101-ar",
       "siteUrl": "https://zeyadsleem.github.io/go101-ar/",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "license": "All rights reserved (translation permitted with three links)",
+      "licenseUrl": "https://github.com/go101/go101/blob/master/LICENSE",
       "languages": [
         "Go"
       ],
@@ -168,7 +168,8 @@
       "completeCourse": true,
       "prerequisites": [
         "learn-go-with-tests-ar"
-      ]
+      ],
+      "note": "لا يذكر الموقع ترخيصًا؛ ملف LICENSE في مستودع الموقع يحتفظ بجميع الحقوق ويسمح بنشر الترجمة بشرط ثلاثة روابط في كل صفحة: go101.org و tapirgames.com وحساب المؤلف على X."
     },
     {
       "id": "patterns-dev",
