@@ -23,7 +23,16 @@ No evidence from these tests supports “a metadata rewrite is required before v
 ## Process rule
 
 1. Before writing, read the exact destination item's metadata and confirm the key is absent or is an explicitly authorized replacement.
-2. A replacement must target only the exact filename already used by the existing row. Never change the filename or create a second/new target as part of a replacement. Do a replacement only when the archive owner has explicitly asked for it.
+2. A replacement goes up under a new `-v2` name and the map row is repointed to it; the old
+   object stays where it is, unreferenced. Never overwrite the bytes behind a name a row already
+   serves: a reader holding that URL gets different content with no sign anything changed, which
+   is a silent delete from their side. One live target per row is what this incident established,
+   and a new name plus a repoint keeps it without touching the old bytes. Do a replacement only
+   when the archive owner has explicitly asked for it, and check both items' listings and every
+   row before choosing the name - a name that exists with no row behind it is not free.
+   (Corrected 16 Dec: this step said a replacement must reuse the row's exact filename, which
+   contradicted the `-v2` convention the library actually uses and the append-only case below.
+   The convention is right and this line was stale.)
 3. Upload one file only.
 4. Do not infer success from the PUT response, a queued task, or metadata alone. Replacements may take about seven minutes to finish, and the public URL may return an error page during that transition; do not treat that interim response as proof the old or new bytes are final.
 5. Fetch the exact public URL back. Require HTTP 200 and exact byte count; compare SHA-256 to the local file. When applicable, also require a Range request to return HTTP 206 with the correct byte count.
