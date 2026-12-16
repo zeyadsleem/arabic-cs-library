@@ -25,6 +25,13 @@ pass one by satisfying another:
                names the same licence. A non-CC licence is not asked for one: MIT
                requires the copyright and permission notice and nothing more.
 
+The uri assertion measures the line the card prints - qc.card_note's output, the same
+string the pipeline renders - not the spec's note field on its own. The expected URI
+comes from video/licence-deeds.tsv, a committed table of deeds that were fetched and
+seen to name their licence on the date recorded there, so the verdict is the same on
+any machine with the network unplugged. Refreshing that table is a separate, deliberate
+run of scripts/verify-licence-deeds.py; the gate never fetches anything.
+
 Which family a book is in comes from `terms_family` in video/licences.tsv, written from
 the source with the string and the date beside it in `terms_family_evidence`. The
 inference below - from licence_id and the wording of `licence_as_stated` - is only a
@@ -50,6 +57,7 @@ import urllib.request
 REPO = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HERE = os.path.dirname(os.path.abspath(__file__))
 TABLE = os.path.join(REPO, 'video', 'licences.tsv')
+DEEDS = os.path.join(REPO, 'video', 'licence-deeds.tsv')
 EXCEPTIONS = os.path.join(REPO, 'video', 'licence-exceptions.tsv')
 OUT = os.path.join(HERE, 'licence-cards.tsv')
 BUDGET = os.path.join(REPO, 'video', 'licence-wave-budget.tsv')
@@ -204,57 +212,33 @@ def family_of(rule, quoted=False):
     return 'other'
 
 
-class Resolver:
-    """Does a licence URI open a page that names the licence it is cited for?"""
+def load_deeds(path=DEEDS):
+    """licence_id -> the deed row recorded in video/licence-deeds.tsv.
 
-    def __init__(self, network=True, cache_path=None):
-        self.network = network
-        self.cache_path = cache_path or os.path.join(
-            os.environ.get('TMPDIR', '/tmp'), 'licence-uri-cache.json')
-        self.cache = {}
-        if os.path.exists(self.cache_path):
-            try:
-                self.cache = json.load(open(self.cache_path, encoding='utf-8'))
-            except (OSError, ValueError):
-                self.cache = {}
+    The table is evidence, not configuration: each row says which URI was fetched for
+    that licence id and the date it was last seen to name that licence. A licence id
+    with no row here is a finding, because a card printing a URI nobody verified is
+    the defect this gate exists to catch.
+    """
+    rows = {}
+    if not os.path.exists(path):
+        return rows
+    for row in csv.DictReader(open(path, encoding='utf-8'), delimiter='\t'):
+        key = (row.get('licence_id') or '').strip()
+        if key:
+            rows[key] = row
+    return rows
 
-    def save(self):
-        try:
-            json.dump(self.cache, open(self.cache_path, 'w', encoding='utf-8'),
-                      ensure_ascii=False, indent=1)
-        except OSError:
-            pass
 
-    def text(self, url):
-        url = url if url.startswith('http') else 'https://' + url
-        if url in self.cache:
-            return self.cache[url]
-        if not self.network:
-            return None
-        try:
-            req = urllib.request.Request(url, headers={'User-Agent': 'arabic-cs-library-gate/1'})
-            with urllib.request.urlopen(req, timeout=15) as fh:
-                body = fh.read(400000).decode('utf-8', 'replace')
-        except (urllib.error.URLError, urllib.error.HTTPError, OSError, ValueError) as exc:
-            body = 'ERROR %s' % exc
-        self.cache[url] = body
-        return body
-
-    def names(self, url, licence_id):
-        body = self.text(url)
-        if body is None:
-            return None
-        if body.startswith('ERROR '):
-            return False
-        if licence_id in CC_DEED:
-            words = [CC_DEED[licence_id][1]]
-        elif licence_id.upper().startswith('MIT'):
-            words = ['MIT License', 'Permission is hereby granted, free of charge']
-        elif licence_id.upper().startswith('BSD'):
-            words = ['BSD 3-Clause', 'Redistribution and use in source and binary forms']
+def with_codepoints(text, limit=600):
+    """The line as it will read in a failure: ASCII as itself, anything else as U+XXXX."""
+    out = []
+    for ch in (text or '')[:limit]:
+        if 32 <= ord(ch) < 127:
+            out.append(ch)
         else:
-            return None
-        return any(w in body for w in words)
+            out.append('[U+%04X]' % ord(ch))
+    return ''.join(out)
 
 
 MAP = os.path.join(REPO, 'src', 'lib', 'video-map.json')
@@ -312,11 +296,6 @@ def served_page_cards(licences):
 
 
 def main():
-    network = '--no-network' not in sys.argv
-    cache = None
-    if '--cache' in sys.argv:
-        cache = sys.argv[sys.argv.index('--cache') + 1]
-
     licences = {}
     for row in csv.DictReader(open(TABLE, encoding='utf-8'), delimiter='\t'):
         licences[row['book_slug']] = row
@@ -351,7 +330,7 @@ def main():
                 continue
             cards.append((book, scene.get('id') or '?', norm(scene.get('note')), path))
 
-    resolver = Resolver(network=network, cache_path=cache)
+    deeds = load_deeds()
     findings = []
     holes = []
     info = []
@@ -442,26 +421,26 @@ def main():
                 misses.append(('marker', 'the card prints %r where the row says %r'
                                % (wrong[0], want)))
 
-        # 4. uri - a CC book's deed, and it opens a page that names that licence.
+        # 4. uri - a CC book's card prints the deed the committed table records for it.
+        #    Two findings, two names: a card printing no URI at all, and a licence id
+        #    whose URI nobody has verified. Neither is the other, and neither is called
+        #    no-uri, because a count under a heading that names a different fault is how
+        #    seven cards once looked like seven missing URIs.
         if family == 'cc':
             found = uris_in(printed)
-            deed = CC_DEED.get(licence_id)
+            deed = deeds.get(licence_id) or {}
+            want = (deed.get('uri') or '').strip()
             if not found:
-                misses.append(('uri', 'no-uri: a %s book whose card carries no licence URI'
+                misses.append(('uri', 'no-uri-in-line: a %s book whose card prints no licence URI'
                                % licence_id))
-            else:
-                uri = found[0]
-                if deed and deed[0] in uri:
-                    if resolver.names(uri, licence_id) is False:
-                        misses.append(('uri', 'the %s deed %r did not answer' % (licence_id, uri)))
-                else:
-                    names = resolver.names(uri, licence_id)
-                    if names is None:
-                        misses.append(('uri', 'the %s link %r was not checked against the page'
-                                       % (licence_id, uri)))
-                    elif names is False:
-                        misses.append(('uri', 'wrong-deed: %r is not the %s deed and does not name it'
-                                       % (uri, licence_id)))
+            elif not want:
+                misses.append(('uri', 'uri-unverified: %s has no row in video/licence-deeds.tsv, '
+                               'so nobody has verified the URI its cards print; run '
+                               'scripts/verify-licence-deeds.py and commit the row'
+                               % licence_id))
+            elif want not in found[0]:
+                misses.append(('uri', 'wrong-deed: the card prints %r where the table records %r '
+                               'for %s' % (found[0], want, licence_id)))
 
         if book in ND and not any(word in printed for word in TRANSLATION):
             misses.append(('marker', 'an ND book whose card does not say it is a translation'))
@@ -478,7 +457,12 @@ def main():
                 owed.add((book, card_id))
                 continue
             state[assertion] += 1
-            findings.append([book, card_id, 'NO-' + assertion.upper(), detail])
+            label = {'no-uri-in-line': 'NO-URI-IN-LINE',
+                     'uri-unverified': 'URI-UNVERIFIED',
+                     'wrong-deed': 'WRONG-DEED'}.get(detail.split(':', 1)[0],
+                                                     'NO-' + assertion.upper())
+            findings.append([book, card_id, label,
+                             '%s | printed: %s' % (detail, with_codepoints(printed))])
 
     for (book, card_id, assertion), row in sorted(exceptions.items()):
         if (book, card_id, assertion) not in failing:
@@ -497,7 +481,6 @@ def main():
                              'recorded as spec debt but the card no longer fails anything; '
                              'take it out of the debt list by hand'
                              % ()])
-    resolver.save()
 
     # Where the reserved statement belongs is a column, not a rule of the gate: the row
     # says either "every card" or the pages it is printed on, with the evidence beside it.
@@ -549,7 +532,7 @@ def main():
                                                             + kv[1]['attribution'] + kv[1]['marker'])):
         bad = s['credit'] + s['uri'] + s['attribution'] + s['marker']
         if bad:
-            print('  %-28s cards %3d  no-credit %3d  no-uri %3d  no-attrib %3d  no-marker %3d  excepted %3d'
+            print('  %-28s cards %3d  no-credit %3d  uri %3d  no-attrib %3d  no-marker %3d  excepted %3d'
                   % (book, s['cards'], s['credit'], s['uri'], s['attribution'], s['marker'],
                      s['excepted']))
     if budgeted:
@@ -575,10 +558,15 @@ def main():
         print('informational, not failures: %d card(s) whose attribution is present but not '
               'in the row\'s form' % len(info))
     bad = sorted({(r[0], r[1]) for r in findings})
+    print('the uri column counts two different findings: a card printing no URI, and a card '
+          'whose licence id has no verified row in video/licence-deeds.tsv')
+    if findings:
+        print('first findings, with the printed line as the card composes it '
+              '(non-ASCII shown as U+XXXX; every finding is in the tsv):')
+        for row in findings[:5]:
+            print('  %-16s %-42s %s' % (row[2], row[0] + '/' + row[1], row[3]))
     print('cards failing: %d of %d (%d finding(s)) | see %s'
           % (len(bad), len(cards), len(findings), OUT))
-    if not network:
-        print('licence URIs were not resolved (--no-network): a CC card with a deed reports URI-UNRESOLVED')
     return 1 if (findings or holes or reserved_gaps) else 0
 
 
