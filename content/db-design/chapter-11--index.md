@@ -103,11 +103,11 @@ A → E, B → E, C → E, D → E
 
 ### Axiom of augmentation (بديهية التوسعة)
 
-تقول بديهية التوسعة، وتُعرف أيضًا باعتمادية جزئية (partial dependency): إذا كانت X تحدّد Y، فإن XZ تحدّد YZ لأي Z (انظر الشكل 11.2).
+تقول بديهية التوسعة: إذا كانت X تحدّد Y، فإن XZ تحدّد YZ لأي Z (انظر الشكل 11.2). وإذا كان المحدِّد بعد التوسعة مفتاحًا مركّبًا، نشأ ما نسمّيه اعتمادية جزئية (partial dependency): خاصية غير مفتاحية تعتمد على جزء من المفتاح وحده.
 
 ![صورة توضيحية من الكتاب: Ch-11-Axiom-of-Augmentation-300x34](/images/db-design/chapter-11-2-Ch_11_Axiom_of_Augmentation_300x34.webp)
 
-تقول بديهية التوسعة إن كل خاصية غير مفتاحية يجب أن تعتمد اعتمادًا كاملًا على المفتاح الأساسي. وفي المثال المبيّن أدناه، لا تعتمد StudentName و Address و City و Prov و PC (الرمز البريدي) إلا على StudentNo، ولا على StudentNo مع Grade.
+ومن هنا القاعدة العملية التي يقوم عليها المثال: كل خاصية غير مفتاحية يجب أن تعتمد اعتمادًا كاملًا على المفتاح الأساسي. وفي المثال المبيّن أدناه، لا تعتمد StudentName و Address و City و Prov و PC (الرمز البريدي) إلا على StudentNo، ولا على StudentNo مع Grade.
 
 StudentNo, Course —> StudentName, Address, City, Prov, PC, Grade, DateCompleted
 

@@ -24,7 +24,7 @@ STAGE = (1920, 1080)
 # older probe is rendered again instead of passing on a check it never ran.
 # 3: painted boxes and vertical clipping, after a card shipped with its code
 # block's background cut by the bottom edge while the probe reported nothing.
-PROBE_VERSION = 6
+PROBE_VERSION = 7
 
 PROBE_JS = r"""
 <script>
@@ -119,6 +119,26 @@ window.addEventListener('load', async () => {
       line: worst.t.slice(0, 90), lineW: Math.round(worst.w),
     });
   });
+  // The series rule for the running head: it stays on one line, and both names
+  // stay on it. A chapter name wide enough to wrap (Advanced Internetworking is
+  // the first) is scaled down to fit before anything is measured, with a floor
+  // of 92% of the standard size. Below that floor the text itself has to
+  // shorten, and the wrap count below still reports it.
+  const headFit = [];
+  const headBox = document.querySelector('.head');
+  if (headBox) {
+    const sides = Array.from(headBox.children);
+    const base = parseFloat(getComputedStyle(headBox).fontSize) || 23;
+    const avail = headBox.clientWidth - 24;  // the gap between the two sides
+    sides.forEach((el) => { el.style.whiteSpace = 'nowrap'; });
+    const natural = sides.reduce((sum, el) => sum + el.getBoundingClientRect().width, 0);
+    if (natural > avail) {
+      const px = Math.max(base * 0.92, base * avail / natural);
+      sides.forEach((el) => { el.style.fontSize = px.toFixed(2) + 'px'; });
+      headFit.push({ base: base, px: +px.toFixed(2), natural: Math.round(natural), avail: avail });
+    }
+    sides.forEach((el) => { el.style.whiteSpace = ''; });
+  }
   // A running head that wraps to a second line grows past the rule and over the
   // card, and nothing else sees it: the box gets taller instead of clipping, so
   // the overflow check passes. Count the visual lines by their top edge.
@@ -171,7 +191,7 @@ window.addEventListener('load', async () => {
       });
     }
   });
-  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, painted, clippedY, titleEn, enLine, h1Box }));
+  document.body.setAttribute('data-probe', JSON.stringify({ probe: __PROBE_VERSION__, fonts, overflow, leaks, clippedX, headLines, headFit, painted, clippedY, titleEn, enLine, h1Box }));
 });
 </script>
 """

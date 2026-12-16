@@ -58,6 +58,11 @@ h1{font-family:"IBM Plex Sans Arabic";font-weight:600;line-height:1.28}
 .cap{font-family:"IBM Plex Sans Arabic";font-size:19px;color:#8a6a1f;margin-top:34px;margin-bottom:10px}
 """
 
+# The running head is one line, always, and both names stay on it: the probe
+# scales both sides to fit the column down to 92% of the 23px above, and only
+# below that floor does the text itself have to shorten. Every film in the
+# series carries the same shape, so a chapter whose English name is long reads
+# like its neighbours rather than taking a different head.
 HEAD_TMPL = """<div class="head"><div class="l">{left}</div><div>{right}</div></div>
 <div class="hrule"></div>"""
 

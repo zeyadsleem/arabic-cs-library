@@ -1,0 +1,70 @@
+{
+  "id": "fixture/line-a",
+  "book": "fixture",
+  "title": "خط إنتاج الفيديو (Video production line)",
+  "head_left": "Pipeline fixture (مثال خط الإنتاج)",
+  "head_right": "Not a lesson (ليس درسًا)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "fixtures/line/pages/line-a.md",
+    "narration_source": "Written for the pipeline fixture; not a lesson and not adapted from any page"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "fx-a-p01",
+      "eyebrow": "اختبار",
+      "eyebrow_en": "Test",
+      "title": "خط إنتاج الفيديو",
+      "title_en": "Video production line",
+      "title_px": 96,
+      "reveal_at": 2.0,
+      "narration": "هذا مثال لخط الإنتاج، وليس درسًا.",
+      "duration": 4.7
+    },
+    {
+      "template": "takeaway",
+      "id": "fx-a-p02",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "Takeaway",
+      "title": "ثلاث خطوات",
+      "title_en": "Three steps",
+      "items": [
+        "ارسم البطاقات",
+        "سجّل الصوت",
+        "جمّع الفيديو"
+      ],
+      "reveal_at": 2.0,
+      "narration": "ثلاث خطوات: البطاقات، ثم الصوت، ثم التجميع.",
+      "duration": 4.7
+    },
+    {
+      "template": "closing",
+      "id": "fx-a-p03",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "هذه ليست صفحة",
+      "title_en": "This is not a page",
+      "title_px": 96,
+      "byline": "مثال خط الإنتاج · ليس درسًا",
+      "url": "https://example.invalid/fixture/line/",
+      "note": "مثال خط الإنتاج: لا يعرض مادة من أي مصدر ولا يُنشر (fixture, not for publication)",
+      "reveal_at": 2.0,
+      "narration": "وهنا تنتهي البطاقة الأخيرة في المثال.",
+      "note_px": 16,
+      "duration": 5.35
+    }
+  ]
+}

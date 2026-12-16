@@ -110,20 +110,21 @@
     },
     {
       "key": "chapter-10",
-      "title": "ER Modelling",
-      "titleAr": "ER Modelling (نمذجة ER)",
+      "title": "Relational Design and Redundancy",
+      "titleAr": "Relational Design and Redundancy (التصميم العلائقي والتكرار)",
       "sections": [
         {
           "slug": "index",
-          "title": "ER Modelling",
+          "title": "Relational Design and Redundancy",
           "order": 9
         }
-      ]
+      ],
+      "_note": "Title is deliberate and must not be reverted. This page carries the second half of opentextbc's chapter-10-er-modelling, the relational-design half; the ER half is our chapter 8, which is why this page mentions entities four times and chapter 8 mentions them sixty-three. scripts/import-db-design.mjs still carries the upstream title \"ER Modelling\": that string names the source page, not ours, so do not copy it back into this title."
     },
     {
       "key": "chapter-11",
       "title": "Functional Dependencies",
-      "titleAr": "Functional Dependencies (التبعيات الوظيفية)",
+      "titleAr": "Functional Dependencies (الاعتماديات الوظيفية)",
       "sections": [
         {
           "slug": "index",

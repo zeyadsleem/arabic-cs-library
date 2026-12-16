@@ -1,0 +1,17 @@
+[
+  {"page": "fixture/line-a", "spec": "scripts/video/fixtures/line/spec-a.json",
+   "audio": "/tmp/line/audio/spec-a", "rights": "cleared",
+   "rights_basis": "Fixture authored for this test; no source material, nothing adapted"},
+  {"page": "fixture/line-b", "spec": "scripts/video/fixtures/line/spec-b.json",
+   "audio": "/tmp/line/audio/spec-b", "rights": "cleared",
+   "rights_basis": "Fixture authored for this test; no source material, nothing adapted"},
+  {"page": "fixture/line-broken", "spec": "scripts/video/fixtures/line/spec-broken.json",
+   "audio": "/tmp/line/audio/spec-broken", "rights": "cleared",
+   "rights_basis": "Fixture authored for this test; the defect is deliberate"},
+  {"page": "fixture/line-a", "spec": "scripts/video/fixtures/line/spec-a.json",
+   "audio": "/tmp/line/audio/spec-a", "rights": "cleared",
+   "note": "the same page again: this row must be recorded as a duplicate, not built"},
+  {"page": "hono/middleware-builtin--timing", "spec": "video/specs/hono/middleware-builtin--timing.json",
+   "rights": "unknown",
+   "note": "a real spec with no rights review: the line must refuse it"}
+]

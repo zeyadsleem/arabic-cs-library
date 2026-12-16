@@ -5,8 +5,22 @@
 # back when it was removed on a premise the gate does not share. On 15 Dec
 # /book/better-auth/getting-started/index/ came back for exactly that reason - a
 # closing-card-only spec claims nothing, because it cannot render the clip.
+# On 16 Dec the fourteen rows wired from the upload list are named here: the films were
+# delivered by the producing agents and no spec for them is in this tree, so the hole is
+# recorded rather than closed with a spec this agent did not write.
 /book/backend-first-principles/caching/invalidation-and-tradeoffs/
+/book/backend-first-principles/concurrency/event-loops/
+/book/backend-first-principles/concurrency/green-threads/
+/book/backend-first-principles/graceful-shutdown/cleanup-and-timeouts/
+/book/backend-first-principles/graceful-shutdown/draining/
+/book/backend-first-principles/graceful-shutdown/signals/
+/book/backend-first-principles/object-storage-part-2/browser-uploads/
+/book/backend-first-principles/real-time/connection-limits/
+/book/backend-first-principles/real-time/fanout-and-reconnect/
+/book/backend-first-principles/real-time/server-sent-events/
+/book/backend-first-principles/real-time/websocket-handshake/
 /book/backend-first-principles/roadmap/index/
+/book/better-auth/concepts/index/
 /book/better-auth/getting-started/index/
 /book/crafting-interpreters/scanning/index/
 /book/database-foundations/model-conceptueel-oefeningen/index/
@@ -22,13 +36,23 @@
 /book/database-foundations/sql-where/index/
 /book/devops-roadmap/foundations/introduction/
 /book/dive-into-systems/c0-introduction/index/
+/book/effective-go/concurrency/index/
+/book/effective-go/control-structures/index/
+/book/effective-go/data/index/
+/book/effective-go/embedding/index/
+/book/effective-go/errors/index/
 /book/go-tour/welcome/index/
 /book/kinney/ai-development/plan-implement-verify/
 /book/kinney/figma/index/
 /book/kinney/full-stack-typescript/index/
 /book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/
+/book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/
+/book/mathematics-for-cs/ch16-generating-functions/sec-partial-fractions/
 /book/missing-semester/security/index/
 /book/nand2tetris-1/project01/index/
+/book/ostep/file-journaling/index/
+/book/ostep/file-lfs/index/
+/book/ostep/intro/index/
 /book/ostep/security-distributed/index/
 /book/pgexercises/basic/index/
 /book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/
@@ -36,10 +60,3 @@
 /book/use-the-index-luke/sql-anatomy/index/
 /book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/
 /book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/
-/book/ostep/file-journaling/index/
-/book/ostep/file-lfs/index/
-/book/ostep/intro/index/
-/book/better-auth/concepts/index/
-/book/backend-first-principles/concurrency/event-loops/
-/book/backend-first-principles/concurrency/green-threads/
-/book/backend-first-principles/object-storage-part-2/browser-uploads/

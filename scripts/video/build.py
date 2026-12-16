@@ -517,6 +517,21 @@ def apply_licence_line(spec):
     return spec
 
 
+def early_text_gates(spec):
+    """The gates that read only the spec's words, so they can run before a card.
+
+    A narration that opens on a bare waw reached a voice pass before any gate saw
+    it, on db-design/chapter-11: the render gate refused it, correctly, but by then
+    two clips had been recorded from text that could never ship. The same was true
+    of a wrong term for an anomaly. Both are readable from the spec alone, so the
+    cards stage refuses them before a card is drawn and long before a voice is
+    spent. The gates that need pictures or a file stay where they are.
+    """
+    return (qc.gate_text(spec) + qc.gate_bidi(spec) + qc.gate_anomaly_term(spec)
+            + qc.gate_closing_bilingual(spec) + qc.gate_closing_last(spec)
+            + qc.gate_provenance(spec))
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -556,6 +571,16 @@ def main(argv=None):
     spec = json.load(open(args.spec, encoding="utf-8"))
     apply_licence_line(spec)
     check_clips(spec, args.audio_dir)
+    if args.stage in ("cards", "all"):
+        # Before a card is drawn and before any voice is spent: a text that the
+        # render gate would refuse must not reach a microphone.
+        early = early_text_gates(spec)
+        if early:
+            print(f"{spec.get('id')}: {len(early)} text problem(s); refusing before the cards",
+                  flush=True)
+            for problem in early:
+                print(f"  - {problem}", flush=True)
+            return 1
     out_dir = os.path.abspath(args.out)
     work = os.path.abspath(args.work or os.path.join(out_dir, "work"))
     png_dir = os.path.join(work, "png")
@@ -799,7 +824,8 @@ def main(argv=None):
             cards += [(f"{s['id']}-B", s["b_png"]) for s in built if s.get("b_png")]
             painted_problems, notes = qc.gate_painted(cards)
             clearance_notes.extend(notes)
-            return (qc.gate_text(spec) + qc.gate_closing_bilingual(spec)
+            return (qc.gate_text(spec) + qc.gate_bidi(spec) + qc.gate_anomaly_term(spec)
+                    + qc.gate_closing_bilingual(spec)
                     + qc.gate_closing_last(spec)
                     + qc.gate_provenance(spec)
                     + qc.gate_english_line(spec, probes)

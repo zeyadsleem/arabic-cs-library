@@ -226,3 +226,40 @@ class NoLicenceLine(unittest.TestCase):
         found = qc.gate_licence_line(self.closing("licensed", "Michael DiBernardo"), self.LICENCES)
         self.assertEqual(len(found), 1)
         self.assertIn("belongs on the card", found[0])
+
+
+class GateBidiTests(unittest.TestCase):
+    """Latin inside an RTL line reorders, and no gate saw either shape until a
+    3x crop of a delivered film did. db-design chapter 8 shipped "1:M and 1:1"
+    drawn as "M and 1:1:1" and the waw before a Latin token drawn after it."""
+
+    def spec(self, **scene):
+        scene.setdefault("id", "x")
+        return {"scenes": [scene]}
+
+    def test_a_colon_after_a_digit_is_refused(self):
+        found = qc.gate_bidi(self.spec(kicker_en="1:M and 1:1"))
+        self.assertEqual(len(found), 1)
+        self.assertIn("colon after a digit", found[0])
+
+    def test_a_colon_after_a_letter_is_fine(self):
+        self.assertEqual(qc.gate_bidi(self.spec(kicker_en="M:N")), [])
+
+    def test_a_bare_waw_before_a_latin_token_is_refused(self):
+        found = qc.gate_bidi(self.spec(items=["\u0648 n-ary: \u062c\u062f\u0627\u0648\u0644"]))
+        self.assertEqual(len(found), 1)
+        self.assertIn("bare waw against a Latin token", found[0])
+
+    def test_a_waw_between_two_latin_tokens_is_fine(self):
+        self.assertEqual(
+            qc.gate_bidi(self.spec(items=["EID \u0648 SIN \u0645\u0631\u0634\u0651\u062d\u0627\u0646"])), [])
+
+    def test_a_clip_may_not_open_on_a_conjunction(self):
+        for opening in ("\u0648\u0645\u062a\u0639\u062f\u062f\u0629 \u0627\u0644\u0642\u064a\u0645", "\u0648 \u0645\u062a\u0639\u062f\u062f\u0629"):
+            found = qc.gate_bidi(self.spec(narration=opening + " \u0633\u0645\u0629."))
+            self.assertEqual(len(found), 1, opening)
+            self.assertIn("opens on a bare waw", found[0])
+
+    def test_a_clip_may_open_on_a_word_that_is_not_a_conjunction(self):
+        self.assertEqual(
+            qc.gate_bidi(self.spec(narration="\u0633\u0645\u0629 \u0645\u062a\u0639\u062f\u062f\u0629 \u0627\u0644\u0642\u064a\u0645.")), [])

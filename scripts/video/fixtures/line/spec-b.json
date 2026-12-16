@@ -1,0 +1,73 @@
+{
+  "id": "fixture/line-b",
+  "book": "fixture",
+  "title": "دفعة صغيرة (A small batch)",
+  "head_left": "Pipeline fixture (مثال خط الإنتاج)",
+  "head_right": "Not a lesson (ليس درسًا)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 1
+  },
+  "provenance": {
+    "page": "fixtures/line/pages/line-b.md",
+    "narration_source": "Written for the pipeline fixture; not a lesson and not adapted from any page"
+  },
+  "version": 2,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "fx-b-p01",
+      "eyebrow": "اختبار",
+      "eyebrow_en": "Test",
+      "title": "دفعة صغيرة",
+      "title_en": "A small batch",
+      "title_px": 96,
+      "reveal_at": 2.0,
+      "narration": "دفعة صغيرة تكفي لإثبات الخط.",
+      "duration": 4.25
+    },
+    {
+      "template": "section",
+      "id": "fx-b-p02",
+      "kicker": "الترتيب",
+      "kicker_en": "Order",
+      "title": "ما يحدث أولًا",
+      "title_en": "What happens first",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "البطاقات تُرسم أولًا",
+        "ثم يُسجَّل الصوت",
+        "ثم يُجمَّع الفيديو"
+      ],
+      "reveal_at": 2.5,
+      "narration": "ترتيب العمل: البطاقات أولًا، ثم الصوت، ثم التجميع.",
+      "duration": 5.15
+    },
+    {
+      "template": "closing",
+      "id": "fx-b-p03",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "هذه ليست صفحة",
+      "title_en": "This is not a page",
+      "title_px": 96,
+      "byline": "مثال خط الإنتاج · ليس درسًا",
+      "url": "https://example.invalid/fixture/line/",
+      "note": "مثال خط الإنتاج: لا يعرض مادة من أي مصدر ولا يُنشر (fixture, not for publication)",
+      "reveal_at": 2.0,
+      "narration": "وهنا تنتهي الدفعة الصغيرة.",
+      "note_px": 16,
+      "duration": 4.45
+    }
+  ]
+}

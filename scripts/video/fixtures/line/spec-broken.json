@@ -1,0 +1,54 @@
+{
+  "id": "fixture/line-broken",
+  "book": "fixture",
+  "title": "نص مكسور (Broken text)",
+  "head_left": "Pipeline fixture (مثال خط الإنتاج)",
+  "head_right": "Not a lesson (ليس درسًا)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "fixtures/line/pages/line-broken.md",
+    "narration_source": "Deliberately defective: this spec is the failure case of the fixture"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "fx-c-p01",
+      "eyebrow": "اختبار",
+      "eyebrow_en": "Test",
+      "title": "نص فيه `علامة` خاطئة",
+      "title_en": "Text with a bad marker",
+      "title_px": 96,
+      "reveal_at": 2.0,
+      "narration": "هذا النص فيه `علامة` لا يجوز أن تمر.",
+      "duration": 5.6
+    },
+    {
+      "template": "closing",
+      "id": "fx-c-p02",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بطاقة ختام",
+      "title_en": "Closing card",
+      "title_px": 96,
+      "byline": "مثال خط الإنتاج · ليس درسًا",
+      "url": "https://example.invalid/fixture/line/",
+      "note": "مثال خط الإنتاج: لا يعرض مادة من أي مصدر ولا يُنشر (fixture, not for publication)",
+      "reveal_at": 2.0,
+      "narration": "وهنا بطاقة الختام في المثال المكسور.",
+      "note_px": 16,
+      "duration": 5.35
+    }
+  ]
+}

@@ -2044,6 +2044,100 @@ def gate_english_line(spec, probes):
     return problems
 
 
+BIDI_DIGIT_COLON = re.compile(r"[0-9]\s*:")
+BIDI_WAW_LATIN = re.compile(r"^\s*\u0648\s+[A-Za-z0-9]")
+
+
+def gate_bidi(spec):
+    """Lines whose Latin and Arabic reorder when drawn right to left.
+
+    Two shapes reached a delivered film and no gate saw them, only a 3x crop:
+
+    - A kicker written "1:M and 1:1" draws as "M and 1:1:1", because a colon
+      after a digit inside an RTL line reorders the run. "M:N" is fine: the
+      colon follows a letter, not a digit.
+    - An item opening "\u0648 n-ary:" draws with the waw after the Latin token,
+      because a bare conjunction next to a Latin run is reordered the same way.
+
+    The same conjunction at the start of a narration clip is where a recogniser
+    mis-segments and a listener hears "\u0623\u0648" instead of "\u0648", so it is
+    refused there too: one rule, enforced in one place.
+    """
+    problems = []
+    for scene in spec.get("scenes", []):
+        sid = scene.get("id", "?")
+        lines = [("kicker_en", scene.get("kicker_en") or "")]
+        lines += [("item", it) for it in (scene.get("items") or [])]
+        for field, line in lines:
+            if BIDI_DIGIT_COLON.search(line):
+                problems.append(
+                    f"{sid}: {field} {line!r} puts a colon after a digit; inside an "
+                    f"RTL line that reorders the run (\"1:M and 1:1\" draws as "
+                    f"\"M and 1:1:1\"). Write the ratio in words, as "
+                    f"\"One-to-many and one-to-one\".")
+            if BIDI_WAW_LATIN.search(line):
+                problems.append(
+                    f"{sid}: {field} {line!r} sets a bare waw against a Latin token; "
+                    f"the waw is drawn after the Latin run. Start the line on the "
+                    f"Latin token or on the Arabic noun, without the conjunction.")
+        narration = (scene.get("narration") or "").strip()
+        if narration.startswith("\u0648"):
+            problems.append(
+                f"{sid}: narration opens on a bare waw {narration[:40]!r}. A "
+                f"conjunction at the very start of a clip is where a recogniser "
+                f"mis-segments and a listener hears \u0623\u0648; start on the noun.")
+    return problems
+
+
+ANOMALY_WAHAWID = re.compile(r"\u0634\u0648\u0627\u0647\u062f(?!\s+\u0627\u0644\u0642\u0628\u0631|\s+\u0627\u0644\u0642\u0628\u0648\u0631)")
+ANOMALY_SHAWADH = re.compile(r"\u0634\u0648\u0627\u0630[\u0651]?(?!\s*[\u0625\u0627]\u062d\u0635\u0627\u0626\u064a)")
+ANOMALY_WITNESS = re.compile(
+    r"\u0634\u0627\u0647\u062f\s+(?:\u0627\u0644)?(?:\u062d\u0630\u0641|\u0627\u0644\u062d\u0630\u0641|"
+    r"\u0625\u062f\u0631\u0627\u062c|\u0627\u0644\u0625\u062f\u0631\u0627\u062c|"
+    r"\u062a\u062d\u062f\u064a\u062b|\u0627\u0644\u062a\u062d\u062f\u064a\u062b)")
+
+
+def gate_anomaly_term(spec):
+    """An anomaly is \u0634\u0630\u0648\u0630, never \u0634\u0648\u0627\u0647\u062f and never \u0634\u0648\u0627\u0630.
+
+    The db-design translation used \u0634\u0648\u0627\u0647\u062f, which means evidences or
+    testimonies, for the three anomalies, and \u0634\u0648\u0627\u0630 carries an everyday
+    Egyptian sense that a student hears before the database one. Both reached a
+    voiced clip before any gate saw them, so they are refused here.
+
+    Two shapes are correct elsewhere in the library and are allowed: \u0634\u0648\u0627\u0647\u062f
+    \u0627\u0644\u0642\u0628\u0631 is a tombstone in the hash-table chapters, and \u0634\u0648\u0627\u0630 \u0625\u062d\u0635\u0627\u0626\u064a\u0629 is a
+    statistical outlier. A singular \u0634\u0627\u0647\u062f is a witness and is fine on its
+    own; it is refused only in the anomaly phrases (\u0634\u0627\u0647\u062f \u0627\u0644\u062d\u0630\u0641 and
+    its siblings), which is where the same translation used it.
+    """
+    problems = []
+    for scene in spec.get("scenes", []):
+        sid = scene.get("id", "?")
+        fields = [("narration", scene.get("narration") or ""),
+                  ("title", scene.get("title") or ""),
+                  ("byline", scene.get("byline") or ""),
+                  ("note", scene.get("note") or "")]
+        fields += [("item", it) for it in (scene.get("items") or [])]
+        for field, text in fields:
+            if not text:
+                continue
+            if ANOMALY_WAHAWID.search(text):
+                problems.append(
+                    f"{sid}: {field} {text[:80]!r} calls an anomaly \u0634\u0648\u0627\u0647\u062f. "
+                    f"\u0634\u0648\u0627\u0647\u062f means evidences; the term is \u0634\u0630\u0648\u0630, and the "
+                    f"three together are \u0627\u0644\u0634\u0630\u0648\u0630\u0627\u062a \u0627\u0644\u062b\u0644\u0627\u062b\u0629.")
+            if ANOMALY_SHAWADH.search(text):
+                problems.append(
+                    f"{sid}: {field} {text[:80]!r} uses \u0634\u0648\u0627\u0630 for an anomaly. Its everyday "
+                    f"sense arrives first for an Egyptian listener; write \u0634\u0630\u0648\u0630.")
+            if ANOMALY_WITNESS.search(text):
+                problems.append(
+                    f"{sid}: {field} {text[:80]!r} writes \u0634\u0627\u0647\u062f with an anomaly word; the "
+                    f"anomaly is \u0634\u0630\u0648\u0630 (\u0634\u0630\u0648\u0630 \u0627\u0644\u062d\u0630\u0641, \u0634\u0630\u0648\u0630 \u0627\u0644\u0625\u062f\u0631\u0627\u062c, \u0634\u0630\u0648\u0630 \u0627\u0644\u062a\u062d\u062f\u064a\u062b).")
+    return problems
+
+
 def gate_render(probes):
     problems = []
     for name, probe_result in probes.items():

@@ -127,11 +127,19 @@ def items_html(items, font_px=34, pad_px=22) -> str:
     return f'<div class="items" style="font-size:{font_px}px">{rows}</div>'
 
 
-def code_html(code, caption=None) -> str:
+def code_html(code, caption=None, px=None) -> str:
+    """A code block, at the block's own size unless the scene asks otherwise.
+
+    The size is a knob because a listing's longest line is the page's, not ours:
+    the testing chapter's t.Errorf line runs 1290px at 25px type and the block
+    clips it sideways. Shrinking the type for that one card keeps the line
+    exactly as the page prints it instead of rewrapping the page's code.
+    """
     if not code:
         return ""
     cap = f'<div class="cap">{esc(caption)}</div>' if caption else ""
-    return f'{cap}<div class="code"><pre>{esc(code)}</pre></div>'
+    style = f' style="font-size:{px}px"' if px else ""
+    return f'{cap}<div class="code"><pre{style}>{esc(code)}</pre></div>'
 
 
 EYEBROW_COL_PX = 1180
@@ -231,7 +239,7 @@ def section(scene: dict) -> str:
   <h1 style="font-size:{title_px}px">{esc_mixed(scene["title"])}</h1>
   <div class="late">
     {items_html(scene.get("items", []), scene.get("item_px", 34), scene.get("item_pad", 22))}
-    {code_html(scene.get("code"), scene.get("code_caption"))}
+    {code_html(scene.get("code"), scene.get("code_caption"), scene.get("code_px"))}
   </div>
 </div>"""
     return body
@@ -293,13 +301,24 @@ def closing(scene: dict) -> str:
     as its title (a page called DevSecOps in both languages). The grey line is drawn
     only when there is a line to draw and neither rule applies, and the headline
     takes the no-line gap in exactly those cases.
+
+    A mixed title can open with a Latin name and still read in Arabic order: the
+    book index calls itself Go الفعّالة, and dir="auto" resolves that to LTR because
+    the first strong character is Latin, so the headline drew as الفعّالة Go and sat
+    at the left margin, away from the right-aligned column it belongs to. The
+    destination page draws it in the page's direction, which is RTL, so `title_dir`
+    lets a spec say which one this card means. Omitted, the old behaviour stands.
     """
     title_px = scene.get("title_px", 112)
+    title_dir = scene.get("title_dir") or ("ltr" if scene.get("latin_title_only") else "auto")
+    if title_dir not in ("auto", "rtl", "ltr"):
+        raise ValueError(f"title_dir must be auto, rtl or ltr, not {title_dir!r}")
+    title_align = "text-align:right;" if (scene.get("latin_title_only") or title_dir == "rtl") else ""
     return f"""
 <div class="zone">
   <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
   {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if (scene.get("title_en") and not scene.get("latin_title_only") and not _repeats_title(scene)) else ""}
-  <h1 dir="{'ltr' if scene.get("latin_title_only") else 'auto'}" style="{'text-align:right;' if scene.get("latin_title_only") else ''}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>
+  <h1 dir="{title_dir}" style="{title_align}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
   <div style="font-size:34px;font-weight:500">{esc(scene.get("byline", ""))}</div>
   <div class="mono" style="font-size:26px;color:#14524a;margin-top:12px;text-align:right">{esc(scene.get("url", ""))}</div>
