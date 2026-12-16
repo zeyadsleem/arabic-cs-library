@@ -27,6 +27,28 @@ After applying anything: run `pnpm content`, confirm `git status --porcelain` is
 
 A bundle whose committed generated files already match a build is the normal case, not a lucky one: the author ran the build before committing. When a file under `content/` or `src/lib/generated/` changes under `pnpm content` after a merge, the merge brought a stale copy of a generated file, and the fix is to regenerate and commit that, never to hand-resolve it.
 
+### Which build owns the file you touched
+
+"Does a build now leave the tree clean" is only a check if the build you ran is
+the one that writes the files you touched. `node scripts/build-content.mjs` reads
+`content/` and writes `src/lib/generated/`; it does not write
+`content/<book>-structure.json`. Those are written by each book's own builder -
+`build-kinney.mjs` fills every section's `title` from the page translation,
+`build-mooc.mjs` and `build-backend-first-principles.mjs` write theirs from their
+sources - so a hand edit to a structure file survives `build-content` untouched
+and a clean `git status` says nothing about it.
+
+On 15 December a commit set kinney's tailwind chapter label and left the tailwind
+page's own section title at the old Arabic, because the author could not run
+`build-kinney` in a checkout without `static/media` and `build-content` never
+looks at that field. The tree was clean twice in that checkout. The captain's
+chain regenerated the file on the merged tree and the mismatch cost a second push.
+
+So when the owning builder cannot be run, the file it owns is unverified, and the
+commit has to say so. Either diff the hand edit against what the builder derives
+it from, or name the file as unverified in the report. A clean status from a
+different builder is not evidence about it.
+
 ## 4. Does the bundle delete a page nobody meant to delete?
 
 ```bash
