@@ -146,6 +146,18 @@ getting-started clip is the case that settled it: the book already gives its `ba
 and an invented ordinal is a false claim about the book's structure while a missing one is
 merely incomplete. Its label is البدء مع هونو.
 
+The condition on an ordinal label (ruled 16 Dec): an ordinal label is allowed
+only while it is identical to the chapter number and the book holds one film per
+chapter. db-design is the book that meets both today: twelve chapters, one film
+each, so الفيديو الثاني عشر and الفصل الثاني عشر are the same coordinate and
+nothing is mislabelled. The first time a book gets a second film in one chapter,
+that book's labels move to chapter coordinates and its captions are re-prefixed
+in the same pass, not one row at a time. Books with pages that have no chapter
+number at all (db-design's chapter-sql, chapter-sql-dml, appendix-a, appendix-b
+and appendix-d) are the reason this is decided per book rather than for the
+library: a coordinate convention needs an invented form for those pages, which is
+worse than an ordinal that is currently correct.
+
 One row in that book carries no label on purpose: `/book/devops-roadmap/general/faq/`. It is a
 reference page rather than a step in the course, so an ordinal would tell a reader it sits in
 the sequence when it does not, and its title is not ours to invent. A closing card that needs
