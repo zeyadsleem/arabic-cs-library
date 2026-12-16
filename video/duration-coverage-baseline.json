@@ -1,0 +1,7 @@
+{
+  "specs_without_durations": 155,
+  "specs_at_measurement": 515,
+  "measured_at": "2026-12-16",
+  "read_at_commit": "da0fd3c02b0a9f846b43576986a89a5c5972bc40",
+  "method": "Walk video/specs recursively. Count readable specs with no positive scene duration. Compare the count only in a full-tree run. Lower the baseline deliberately as durations are added."
+}

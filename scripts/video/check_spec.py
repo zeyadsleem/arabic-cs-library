@@ -50,8 +50,8 @@ LICENCES = os.path.join("video", "licences.tsv")
 NUMBERING = os.path.join("video", "chapter-numbering.tsv")
 PAGE_URL = re.compile(r"^/book/([^/]+)/([^/]+)/([^/]+)/$")
 VIDEO_MAP = os.path.join("src", "lib", "video-map.json")
-# [specs that declare durations, specs that declare none] for the duration line
-_DURATION_SCOPE = [0, 0]
+DURATION_BASELINE = os.path.join("video", "duration-coverage-baseline.json")
+SPEC_ROOT = os.path.join("video", "specs")
 _PAGE_MD = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)--([^/]+)\.md$")
 _PAGE_FLAT = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)\.md$")
 
@@ -78,6 +78,25 @@ def _clock_seconds(text):
         return total
     except (TypeError, ValueError):
         return None
+
+
+def duration_baseline_status(missing, path=None):
+    """Allow the measured backlog, refuse growth, and surface improvements."""
+    with open(path or DURATION_BASELINE, encoding="utf-8") as fh:
+        baseline = json.load(fh)
+    cap = baseline["specs_without_durations"]
+    total = baseline["specs_at_measurement"]
+    if type(cap) is not int or type(total) is not int or not 0 <= cap <= total:
+        raise ValueError("invalid baseline counts")
+    stamp = baseline["measured_at"]
+    if not isinstance(stamp, str) or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", stamp):
+        raise ValueError("invalid measurement date")
+    record = f"baseline {cap} of {total}, measured {stamp}"
+    if missing > cap:
+        return False, f"duration coverage regressed by {missing - cap} spec(s) ({record})"
+    if missing < cap:
+        return True, f"duration coverage improved by {cap - missing} spec(s) ({record}); consider lowering the baseline"
+    return True, f"duration coverage did not regress ({record})"
 
 
 def duration_lead(spec):
@@ -658,7 +677,10 @@ def _head_problem(spec, workdir, path):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("specs", nargs="+", help="one or more spec files")
+    ap.add_argument("specs", nargs="+",
+                    help="one or more spec files, or directories to walk recursively")
+    ap.add_argument("--duration-baseline", action="store_true",
+                    help="refuse growth in specs declaring no durations; requires the full video/specs tree")
     ap.add_argument("--heads", action="store_true",
                     help="kept for compatibility: the head render is on by default")
     ap.add_argument("--no-heads", action="store_true",
@@ -689,7 +711,29 @@ def main(argv=None):
                          "card in the book is red on it today")
     args = ap.parse_args(argv)
 
-    problems, checked = {}, 0
+    if args.duration_baseline and (len(args.specs) != 1 or
+                                   os.path.realpath(args.specs[0]) != os.path.realpath(SPEC_ROOT) or
+                                   not os.path.isdir(SPEC_ROOT)):
+        ap.error("--duration-baseline requires the full video/specs directory")
+
+    # A directory is walked, not globbed. check:specs used to be handed
+    # video/specs/*/*.json, which is one level deep, so video/specs/mooc/part-4/1-vscode.json
+    # was never read by this gate - the same short list that hid the worst card in the
+    # library on 15 Dec. The count is printed for the same reason: a walk that says how
+    # many files it opened cannot be quietly short.
+    paths, walk_errors = [], []
+    for arg in args.specs:
+        if os.path.isdir(arg):
+            for dirpath, dirnames, filenames in os.walk(arg, onerror=walk_errors.append):
+                dirnames.sort()
+                paths += [os.path.join(dirpath, n) for n in sorted(filenames) if n.endswith(".json")]
+        else:
+            paths.append(arg)
+    print("check_spec: %d spec file(s)" % len(paths))
+
+    problems = {str(err.filename or SPEC_ROOT): [f"cannot walk the spec directory: {err}"]
+                for err in walk_errors}
+    checked = 0
     narration_leads = {}
     label_leads = {}
     byline_leads = {}
@@ -721,7 +765,7 @@ def main(argv=None):
     numbering = _load_numbering(NUMBERING)
     drift_checked = drift_unchecked = 0
     loaded = []
-    for path in args.specs:
+    for path in paths:
         try:
             spec = json.load(open(path, encoding="utf-8"))
         except (OSError, ValueError) as exc:
@@ -890,13 +934,21 @@ def main(argv=None):
         globals()["_VIDEO_ROWS"] = {}
     lead_notes = []
     duration_leads = []
-    _declaring = sum(1 for _p, _s, _f in loaded
-                     if any((sc.get("duration") or 0) for sc in (_s.get("scenes") or [])))
-    _silent = sum(1 for _p, _s, _f in loaded
-                  if (_s.get("scenes") or []) and not any((sc.get("duration") or 0)
-                                                          for sc in (_s.get("scenes") or [])))
-    _DURATION_SCOPE[0] = _declaring
-    _DURATION_SCOPE[1] = _silent
+    no_durations = [p for p, spec, _ in loaded
+                    if not any((scene.get("duration") or 0) > 0 for scene in (spec.get("scenes") or []))]
+    declaring = len(loaded) - len(no_durations)
+    print(f"duration coverage: {len(no_durations)} of {len(loaded)} readable specs declare no durations "
+          f"and cannot be checked ({declaring} declare a duration)")
+    if args.duration_baseline:
+        try:
+            ok, message = duration_baseline_status(len(no_durations))
+            print(message)
+            if not ok:
+                problems[DURATION_BASELINE] = [message]
+                for path in no_durations:
+                    print(f"  duration unchecked: {path}")
+        except (OSError, KeyError, ValueError, TypeError) as err:
+            problems[DURATION_BASELINE] = [f"invalid duration coverage baseline: {err}"]
     for path, spec, _found in loaded:
         _dnote = duration_lead(spec)
         if _dnote:
@@ -950,8 +1002,8 @@ def main(argv=None):
           f"chapter number, {drift_unchecked} unchecked (no Latin chapter number on "
           f"the card, or no number in the destination page's title)")
     if duration_leads:
-        print(f"duration lead {len(duration_leads)} of {_DURATION_SCOPE[0]} specs that declare "
-              f"durations; {_DURATION_SCOPE[1]} declare none and cannot be checked. A stale set "
+        print(f"duration lead {len(duration_leads)} of {declaring} specs that declare "
+              f"durations. A stale set "
               f"changes no frame a reader sees; it means a rebuild from that spec would not "
               f"reproduce the file that shipped")
         for note in duration_leads:

@@ -48,7 +48,7 @@
     "check:hashes": "node scripts/check-hashes.mjs",
     "check:row-objects": "node scripts/check-row-objects.mjs",
     "check:path": "node scripts/check-study-path.mjs",
-    "check:specs": "python3 scripts/video/check_spec.py --no-heads --bylines video/specs/*/*.json",
+    "check:specs": "python3 scripts/video/check_spec.py --no-heads --bylines --duration-baseline video/specs",
     "check:video-tests": "PYTHONPATH=scripts/video python3 -m unittest scripts.video.test_bidi_runs scripts.video.test_build_guards scripts.video.test_captions scripts.video.test_check_spec scripts.video.test_closing_byline scripts.video.test_closing_copied scripts.video.test_closing_lines scripts.video.test_closing_narration scripts.video.test_fetch scripts.video.test_head_notes scripts.video.test_headline_band scripts.video.test_label_defects scripts.video.test_licence_line scripts.video.test_licence_marker scripts.video.test_line scripts.video.test_mux_outputs scripts.video.test_render_probe scripts.video.test_report_closing_destination scripts.video.test_rtl_licence_uri scripts.video.test_segments scripts.video.test_split_page_title scripts.video.test_text_gates scripts.video.test_text_gates_before_cards scripts.video.test_write_durations",
     "check:video-reports": "python3 scripts/video/check_card_titles.py; python3 scripts/video/check_closing_forward.py; node scripts/check-labels.mjs; node scripts/check-archive-objects.mjs; exit 0",
     "check:archive-map": "python3 scripts/video/check_archive_matches_map.py",

@@ -125,3 +125,38 @@ class ChapterOrdinalWords(unittest.TestCase):
         import qc
         self.assertEqual(qc.chapter_ordinal("الفصل الثاني والثلاثون")[0], 32)
         self.assertEqual(qc.chapter_ordinal("الفصل الثالث والعشرون")[0], 23)
+
+
+class DurationBaseline(unittest.TestCase):
+    def test_accepts_existing_count_fails_growth_and_reports_improvement(self):
+        from unittest.mock import patch
+
+        with tempfile.TemporaryDirectory() as root:
+            path = os.path.join(root, 'baseline.json')
+            with open(path, 'w', encoding='utf-8') as f:
+                json.dump({'specs_without_durations': 1, 'specs_at_measurement': 2,
+                           'measured_at': '2026-12-15'}, f)
+            tree = os.path.join(root, 'specs')
+            nested = os.path.join(tree, 'book', 'nested')
+            os.makedirs(nested)
+
+            def run(duration):
+                for name, seconds in [('a', 0), ('b', duration)]:
+                    with open(os.path.join(nested, name + '.json'), 'w', encoding='utf-8') as f:
+                        json.dump({'id': name, 'scenes': [{'id': name + '-1', 'duration': seconds}]}, f)
+                out = io.StringIO()
+                with redirect_stdout(out):
+                    code = check_spec.main(['--no-heads', '--duration-baseline', tree])
+                return code, out.getvalue()
+
+            with patch.object(check_spec, 'SPEC_ROOT', tree), patch.object(check_spec, 'DURATION_BASELINE', path):
+                good, good_log = run(1)
+                bad, bad_log = run(0)
+                self.assertEqual(good, 0, good_log)
+                self.assertIn('1 of 2 readable specs declare no durations', good_log)
+                self.assertEqual(bad, 1, bad_log)
+                self.assertIn('regressed by 1 spec(s)', bad_log)
+                self.assertIn('nested/b.json', bad_log)
+                ok, msg = check_spec.duration_baseline_status(0)
+                self.assertTrue(ok)
+                self.assertIn('consider lowering the baseline', msg)
