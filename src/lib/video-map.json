@@ -233,13 +233,13 @@
     },
     "/book/backend-first-principles/roadmap/index/": {
       "label": "الفيديو الأول · خريطة هندسة الخلفية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--roadmap--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--roadmap--index-v2.mp4",
       "poster": "/media/backend-first-principles/roadmap--index-poster.jpg",
       "captions": "/media/backend-first-principles/roadmap--index.ar.vtt",
-      "duration": "3:31",
+      "duration": "3:44",
       "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
-      "bytes": 7185742,
-      "sha256": "5f3191f39e8b372838bd653ec30bae2e16511d0ae4387fcb12c31a88f6cf138b",
+      "bytes": 7518974,
+      "sha256": "d2c0f021402745d7596a82fc5f0c70df802543582c635af8b69be3142674e3a3",
       "added": "2026-12-12"
     },
     "/book/backend-first-principles/routing/index/": {
@@ -374,13 +374,13 @@
     },
     "/book/crafting-interpreters/scanning/index/": {
       "label": "فيديو الفصل · الفحص (التحليل المعجمي)",
-      "src": "https://archive.org/download/arabic-cs-library-videos/crafting-interpreters--scanning.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/crafting-interpreters--scanning-v2.mp4",
       "poster": "/media/crafting-interpreters/scanning--index-poster.jpg",
       "captions": "/media/crafting-interpreters/scanning--index.ar.vtt",
-      "duration": "4:20",
+      "duration": "4:29",
       "note": "الفصل الرابع من الكتاب: بناء الماسح المعجمي للغة Lox من أول محرف إلى آخر رمز — الوحدة المعجمية والرموز، ومؤشّرا المسح، والنظر إلى الأمام بمحرف واحد، والأعداد والنصوص والتعليقات. تعليق عربي بالفصحى · ترجمة مرافقة",
-      "bytes": 12373894,
-      "sha256": "6e367f3975ac02d1d6057bc3ccadb56bffdfa0d7cb22a2970f3eb3c03d83f36f",
+      "bytes": 12643951,
+      "sha256": "6d3ecd27e7ba828b13f784b0ac68db586e2b54b0ae3ccad43bbb5cc94b910ad1",
       "added": "2026-12-12"
     },
     "/book/crafting-interpreters/the-lox-language/index/": {
@@ -872,12 +872,12 @@
     },
     "/book/dive-into-systems/c0-introduction/index/": {
       "label": "الفيديو الأول · ما هو نظام الحاسوب؟",
-      "src": "https://archive.org/download/arabic-cs-library-videos/dive-into-systems--c0-introduction--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/dive-into-systems--c0-introduction--index-v2.mp4",
       "poster": "/media/dive-into-systems/c0-introduction--index-poster.jpg",
       "captions": "/media/dive-into-systems/c0-introduction--index.ar.vtt",
-      "duration": "4:00",
-      "bytes": 5207715,
-      "sha256": "ec6fa638323a641ec8ae78199828d4deb4258970877b8d58d99dc274aef96e7e",
+      "duration": "4:11",
+      "bytes": 5527687,
+      "sha256": "258aae00feb3e1d735837fa133f1dd1f71723c7d2a3eefd5c1a4d36c0cee0e3f",
       "added": "2026-12-12"
     },
     "/book/effective-go/formatting/index/": {
@@ -1167,12 +1167,12 @@
     },
     "/book/kinney/ai-development/plan-implement-verify/": {
       "label": "الفيديو الأول · خطّط ثم نفّذ ثم تحقّق",
-      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--ai-development--plan-implement-verify.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--ai-development--plan-implement-verify-v2.mp4",
       "poster": "/media/kinney/ai-development--plan-implement-verify-poster.jpg",
       "captions": "/media/kinney/ai-development--plan-implement-verify.ar.vtt",
-      "duration": "2:53",
-      "bytes": 5997231,
-      "sha256": "c5636e643e9e97ef95d61ccb6dcc9409be548235c14514f586d55670f0585de2",
+      "duration": "3:00",
+      "bytes": 6193073,
+      "sha256": "d0a189382866a6559d54d5e1b8a016eeb2884868d3381c19d99a1536c80f3d3e",
       "added": "2026-12-12"
     },
     "/book/kinney/aws/index/": {
@@ -2108,12 +2108,12 @@
     },
     "/book/nand2tetris-1/project01/index/": {
       "label": "الفيديو الأول · المشروع الأول: المنطق البولياني",
-      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-1--project01--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-1--project01--index-v2.mp4",
       "poster": "/media/nand2tetris-1/project01--index-poster.jpg",
       "captions": "/media/nand2tetris-1/project01--index.ar.vtt",
-      "duration": "2:18",
-      "bytes": 3118793,
-      "sha256": "be3ccb8db8337961942fea30466db2dca1bb5c2c2dd22efc1fbd4b4a5154871a",
+      "duration": "2:31",
+      "bytes": 3442705,
+      "sha256": "f35e6860174624e203d43c3f1b695d6c972f1bdce4beb2c8c35b80fcf993299c",
       "added": "2026-12-12"
     },
     "/book/nand2tetris-2/project07/index/": {
@@ -2193,11 +2193,11 @@
     },
     "/book/ostep/cpu-api/index/": {
       "label": "الفيديو الخامس · استراحة: واجهة برمجة العمليات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-api--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--cpu-api--index-v2.mp4",
       "poster": "/media/ostep/cpu-api--index-poster.jpg",
-      "duration": "3:27",
-      "bytes": 4869780,
-      "sha256": "f1eb130633661fc5a83445fb00424babd314d5b66e7911a8432d2e4855ed04bd",
+      "duration": "3:45",
+      "bytes": 5310394,
+      "sha256": "f7e2f7b81d6d02e28749634535f228dbe26182723b8802964da4b1422d0cebe9",
       "added": "2026-12-14"
     },
     "/book/ostep/cpu-intro/index/": {
@@ -2806,13 +2806,13 @@
     },
     "/book/use-the-index-luke/sql-anatomy/index/": {
       "label": "الفيديو الثاني · تشريح فهرس SQL",
-      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-anatomy--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-anatomy--index-v2.mp4",
       "poster": "/media/use-the-index-luke/sql-anatomy--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-anatomy--index.ar.vtt",
-      "duration": "3:25",
-      "bytes": 5176587,
+      "duration": "3:42",
+      "bytes": 5572065,
       "added": "2026-12-12",
-      "sha256": "96920765cc118e48e01083a07aa56e42d934dd1778dd28a0f79c7b5e326473c5"
+      "sha256": "270a53a49d768091d2378c88aad43a6333c016f5290f3dd32caa24ff12273ff7"
     },
     "/book/use-the-index-luke/sql-join-hash-join-partial-objects/index/": {
       "label": "الفيديو السابع والثلاثون · الربط بالتجزئة",
