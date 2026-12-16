@@ -8,6 +8,8 @@
 # On 16 Dec the fourteen rows wired from the upload list are named here: the films were
 # delivered by the producing agents and no spec for them is in this tree, so the hole is
 # recorded rather than closed with a spec this agent did not write.
+# On 16 Dec the two mathematics films wired from the archive are named here too: they were
+# delivered by the producing agent and no spec for them is in this tree.
 /book/backend-first-principles/caching/invalidation-and-tradeoffs/
 /book/backend-first-principles/concurrency/event-loops/
 /book/backend-first-principles/concurrency/green-threads/
@@ -48,6 +50,8 @@
 /book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/
 /book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/
 /book/mathematics-for-cs/ch16-generating-functions/sec-partial-fractions/
+/book/mathematics-for-cs/ch20-deviation/sec-estimation-by-random-sampling/
+/book/mathematics-for-cs/ch22-recurrences/index/
 /book/missing-semester/security/index/
 /book/nand2tetris-1/project01/index/
 /book/ostep/file-journaling/index/
