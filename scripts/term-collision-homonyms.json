@@ -504,5 +504,23 @@
       "tuple"
     ],
     "reason": "the book says they are one thing and cross-references itself: row (الصف) points at tuple, and tuple (الصف) is glossed as the technical name for the row or record"
+  },
+  {
+    "course": "pgexercises",
+    "ar": "ربط",
+    "en": [
+      "join",
+      "joining"
+    ],
+    "reason": "join and joining are the noun and the gerund for one operation, glossed on the exercises page and again on the page that introduces joins"
+  },
+  {
+    "course": "500-lines",
+    "ar": "خيوط",
+    "en": [
+      "threading",
+      "threads"
+    ],
+    "reason": "the act and the things it makes, both glossed خيوط - the continuous-integration chapter writes threading and the blockcode chapter writes threads, and neither page needs the other word"
   }
 ]
