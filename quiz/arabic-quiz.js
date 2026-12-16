@@ -519,10 +519,18 @@
     return p;
   }
 
+  /* A manifest is opt-in, and none is shipped. Every quiz on this site is embedded
+     on its own page as <div data-quiz="quizzes/<file>.json">, and the quiz files
+     and the pages that embed them match one to one, so a page-keyed manifest could
+     only restate what each page already says - and would go stale the moment a
+     page or a quiz moved. A host that wants one sets
+     window.ArabicQuizConfig = { manifest: 'manifest.json' } before this script
+     loads, resolved against this script's own directory; without that setting,
+     nothing asks for the file. */
   function mountManifest() {
-    if (manifestMounted || manifestPending || !BASE || CFG.manifest === false) return Promise.resolve();
+    if (manifestMounted || manifestPending || !CFG.manifest) return Promise.resolve();
     manifestPending = true; /* claim it now: a second call must not mount twice */
-    var url = CFG.manifest || (BASE + 'manifest.json');
+    var url = new URL(CFG.manifest, BASE || location.href).href;
     var here = pathKey(location.pathname);
     return fetchJson(url).then(function (manifest) {
       var quizzes = manifest.quizzes || {};
