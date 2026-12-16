@@ -1,0 +1,141 @@
+{
+ "id": "mathematics-for-cs/ch21-random-walks--index",
+ "book": "mathematics-for-cs",
+ "title": "Random walks (المشي العشوائي)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 21 · part 1 (الفصل الحادي والعشرون · الجزء الأول)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.5
+ },
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch21-random-walks--index.md",
+  "narration_source": "Written for that lesson; voiced by Achird through the main agent. This spec was reconstructed from the delivered film.",
+  "reconstructed": "cards transcribed from the published film's own frames, narration from its caption track; the film was built before this spec existed"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "eyebrow_en": "",
+   "title": "المشي العشوائي",
+   "title_en": "Random walks",
+   "title_px": 96,
+   "byline": "الفصل الحادي والعشرون · الجزء الأول",
+   "lede": "خطوة بعد خطوة، والاتجاه يختاره العشوائية. من هذا البساطة تُنمذج شبكة الويب وخسارة المقامر.",
+   "stats": [
+    {
+     "value": "n",
+     "label": "رأس المال الابتدائي"
+    },
+    {
+     "value": "1",
+     "label": "رهان كل خطوة"
+    },
+    {
+     "value": "الرسم البياني",
+     "label": "صفحات الويب"
+    }
+   ],
+   "id": "mathematics-for-cs-ch21-random-walks--index-p01",
+   "reveal_at": "auto",
+   "duration": 14.81,
+   "narration": "الفصل الحادي والعشرون: المشي العشوائي. خطوة بعد خطوة، والاتجاه يختاره العشوائية. من هذه البساطة تُنمذج شبكة الويب وخسارة المقامر."
+  },
+  {
+   "template": "section",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "خراب الميسر",
+   "title_en": "Gambler's ruin",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "ميسر يبدأ برأس مال n دولارًا",
+    "يراهن بدولار في كل خطوة",
+    "إن كسب زاد دولارًا، وإن خسر نقص دولارًا"
+   ],
+   "id": "mathematics-for-cs-ch21-random-walks--index-p02",
+   "reveal_at": "auto",
+   "duration": 12.04,
+   "narration": "ميسر يبدأ برأس مال قدره n دولارًا، ويراهن بدولار في كل خطوة. إن كسب زاد دولارًا، وإن خسر نقص دولارًا."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "النتيجة",
+   "eyebrow_en": "The result",
+   "title": "المشي على الخط",
+   "title_en": "The walk on a line",
+   "title_px": 96,
+   "items": [],
+   "id": "mathematics-for-cs-ch21-random-walks--index-p03",
+   "reveal_at": "auto",
+   "duration": 11.76,
+   "narration": "رأس المال يتغيّر بخطوة عشوائية على الأعداد، والسؤال: هل يصل إلى الصفر أم إلى الهدف؟ والجواب يأتي من التوقّع لا من التجربة."
+  },
+  {
+   "template": "section",
+   "kicker": "التطبيق",
+   "kicker_en": "The application",
+   "title": "المشي على الرسوم",
+   "title_en": "Walks on graphs",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "شبكة الويب رسم بياني موجَّه: الصفحات رؤوس والروابط حوافّ",
+    "والمشي العشوائي يتنقّل من صفحة إلى صفحة",
+    "ومنه تُرتَّب الصفحات بأهميتها"
+   ],
+   "id": "mathematics-for-cs-ch21-random-walks--index-p04",
+   "reveal_at": "auto",
+   "duration": 13.76,
+   "narration": "شبكة الويب رسم بياني موجَّه: الصفحات رؤوس والروابط حوافّ. والمشي العشوائي يتنقّل من صفحة إلى صفحة، ومنه تُرتَّب الصفحات بأهميتها."
+  },
+  {
+   "template": "section",
+   "kicker": "النمذجة",
+   "kicker_en": "Modelling",
+   "title": "لماذا نمذج بالعشوائية",
+   "title_en": "Why model with randomness",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "الفيزيائيون ينمذجون حركة الجزيئات بمشى عشوائي",
+    "والاقتصاديون ينمذجون الأسعار",
+    "والمبرمج ينمذج توزيع الحمل"
+   ],
+   "id": "mathematics-for-cs-ch21-random-walks--index-p05",
+   "reveal_at": "auto",
+   "duration": 11.24,
+   "narration": "الفيزيائيون ينمذجون حركة الجزيئات بمشى عشوائي، والاقتصاديون ينمذجون الأسعار، والمبرمج ينمذج توزيع الحمل."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التعاودات",
+   "title_en": "Recurrences",
+   "title_px": 100,
+   "byline": "الفصل الثاني والعشرون · الجزء الأول",
+   "url": "/book/mathematics-for-cs/ch22-recurrences/index/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
+   "id": "mathematics-for-cs-ch21-random-walks--index-closing",
+   "reveal_at": "auto",
+   "duration": 10.74,
+   "narration": "بهذا عرفت كيف يمشي الجسم عشوائيًّا وكيف نحسب وجهته. والفصل التالي يعود إلى التعاودات التي تحكم زمن هذه المسائل."
+  }
+ ]
+}

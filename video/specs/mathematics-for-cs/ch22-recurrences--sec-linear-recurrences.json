@@ -1,0 +1,166 @@
+{
+ "id": "mathematics-for-cs/ch22-recurrences--sec-linear-recurrences",
+ "book": "mathematics-for-cs",
+ "title": "Linear recurrences (التعاودات الخطية)",
+ "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+ "head_right": "Chapter 22 · part 4 (الفصل الثاني والعشرون · الجزء الرابع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.5
+ },
+ "provenance": {
+  "page": "content/mathematics-for-cs/ch22-recurrences--sec-linear-recurrences.md",
+  "narration_source": "Written for that lesson; voiced by Achird through the main agent. This spec was reconstructed from the delivered film.",
+  "reconstructed": "cards transcribed from the published film's own frames, narration from its caption track; the film was built before this spec existed"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "eyebrow": "Mathematics for Computer Science",
+   "eyebrow_en": "",
+   "title": "الحلّ والنموّ",
+   "title_en": "Solving and growth",
+   "title_px": 96,
+   "byline": "الفصل الثاني والعشرون · الجزء الرابع",
+   "lede": "من التعاود إلى صيغة مغلقة، ومنها إلى نموّ تعرفه بالعين.",
+   "stats": [
+    {
+     "value": "n log n",
+     "label": "الترتيب بالدمج"
+    },
+    {
+     "value": "2ⁿ−1",
+     "label": "أبراج هانوي"
+    },
+    {
+     "value": "الجذور",
+     "label": "مفتاح الحل"
+    }
+   ],
+   "id": "mathematics-for-cs-ch22-recurrences--sec-linear-recurrences-p01",
+   "reveal_at": "auto",
+   "duration": 9.57,
+   "narration": "الفصل الثاني والعشرون: التعاودات الخطية وحلّها، ثم الترتيب بالدمج وأبراج هانوي."
+  },
+  {
+   "template": "section",
+   "kicker": "الوصفة",
+   "kicker_en": "The recipe",
+   "title": "الجذور تعطي الحلّ",
+   "title_en": "Roots give the solution",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "نكتب التعاود معادلة مميّزة",
+    "ونوجد جذورها",
+    "فيكون الحلّ مزيجًا من قوى تلك الجذور"
+   ],
+   "id": "mathematics-for-cs-ch22-recurrences--sec-linear-recurrences-p02",
+   "reveal_at": "auto",
+   "duration": 8.24,
+   "narration": "نكتب التعاود معادلة مميّزة، ونوجد جذورها، فيكون الحلّ مزيجًا من قوى تلك الجذور."
+  },
+  {
+   "template": "section",
+   "kicker": "الترتيب بالدمج",
+   "kicker_en": "Merge sort",
+   "title": "نصف المسألة مرتين",
+   "title_en": "Half the problem twice",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "نقسم المتتالية نصفين ونرتّب كلًّا منهما",
+    "ثم ندمج النصفين في زمن خطّي",
+    "فيكون الزمن n لوغاريتم n"
+   ],
+   "id": "mathematics-for-cs-ch22-recurrences--sec-linear-recurrences-p03",
+   "reveal_at": "auto",
+   "duration": 10.52,
+   "narration": "نقسم المتتالية نصفين ونرتّب كلًّا منهما، ثم ندمج النصفين في زمن خطّي، فيكون الزمن n لوغاريتم n."
+  },
+  {
+   "template": "section",
+   "kicker": "هانوي",
+   "kicker_en": "Hanoi",
+   "title": "نقلة واحدة لا تكفي",
+   "title_en": "One move is not enough",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "لنقل n قرصًا ننقل n ناقص واحد مرتين",
+    "وننقل القرص الأكبر مرة واحدة",
+    "فالتعاود T(n) يساوي اثنين T(n−1) زائد واحد"
+   ],
+   "id": "mathematics-for-cs-ch22-recurrences--sec-linear-recurrences-p04",
+   "reveal_at": "auto",
+   "duration": 14.76,
+   "narration": "لنقل n قرصًا ننقل n ناقص واحد مرتين، وننقل القرص الأكبر مرة واحدة. فالتعاود T(n) يساوي اثنين T(n−1) زائد واحد."
+  },
+  {
+   "template": "takeaway",
+   "eyebrow": "النتيجة",
+   "eyebrow_en": "The result",
+   "title": "النموّ الأسّي",
+   "title_en": "Exponential growth",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "حلّ هانوي هو اثنان مرفوعة لـ n ناقص واحد",
+    "فهو أبطأ بكثير من الترتيب بالدمج",
+    "والفرق بين الصنفين هو الفرق بين ممكن ومستحيل"
+   ],
+   "id": "mathematics-for-cs-ch22-recurrences--sec-linear-recurrences-p05",
+   "reveal_at": "auto",
+   "duration": 12.56,
+   "narration": "حلّ هانوي هو اثنان مرفوعة لـ n ناقص واحد، فهو أبطأ بكثير من الترتيب بالدمج. والفرق بين الصنفين فرق بين ممكن ومستحيل."
+  },
+  {
+   "template": "section",
+   "kicker": "الخلاصة",
+   "kicker_en": "The summary",
+   "title": "ما يعطيه الفصل",
+   "title_en": "What the chapter gives",
+   "title_px": 96,
+   "item_px": 36,
+   "item_pad": 20,
+   "items": [
+    "تعاود خطّي: وصفة بالجذور",
+    "وتعاود قسمة: تحليل بالنموّ",
+    "وكلا هما يجيب عن سؤال الزمن لا عن سؤال الجواب"
+   ],
+   "id": "mathematics-for-cs-ch22-recurrences--sec-linear-recurrences-p06",
+   "reveal_at": "auto",
+   "duration": 11.48,
+   "narration": "تعاود خطّي له وصفة بالجذور، وتعاود قسمة يُحلّل بالنموّ. وكلاهما يجيب عن سؤال الزمن لا عن سؤال الجواب."
+  },
+  {
+   "template": "closing",
+   "eyebrow": "نهاية الكتاب",
+   "eyebrow_en": "End of book",
+   "title": "رياضيات لعلوم الحاسوب",
+   "title_en": "Mathematics for Computer Science",
+   "title_px": 100,
+   "byline": "نهاية الكتاب · عد إلى فهرس الكتاب",
+   "url": "/book/mathematics-for-cs/",
+   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
+   "id": "mathematics-for-cs-ch22-recurrences--sec-linear-recurrences-closing",
+   "reveal_at": "auto",
+   "duration": 11.74,
+   "narration": "بهذا يُغلق الكتاب. من البراهين إلى الاحتمال إلى التعاودات، صار عندك أدوات الرياضيات التي يقوم عليها علم الحاسوب."
+  }
+ ]
+}
