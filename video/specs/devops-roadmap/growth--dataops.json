@@ -136,7 +136,7 @@
       "title_px": 84,
       "byline": "النموّ المهني · عمليات التعلّم الآلي",
       "url": "/book/devops-roadmap/growth/mlops/",
-      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
+      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "بعد البيانات تأتي النماذج. الدرس التالي عن MLOps: كيف يُسلَّم النموذج كخدمة، ومن أي بيانات جاء، وكيف يُراقَب بعد النشر.",
       "reveal_at": "auto",
       "id": "devops-roadmap-growth-dataops-p06",

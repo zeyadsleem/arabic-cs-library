@@ -168,7 +168,7 @@
       "title_px": 88,
       "byline": "المشروع التالي · أتمتة النشر المستمر",
       "url": "/book/devops-roadmap/projects/deployment-automation/",
-      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
+      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "في المشروع التالي ننتقل من بناء الصورة إلى نشرها. مستودع Git يقود النشر، وأداة تراقبه وتوائم الحالة.",
       "reveal_at": "auto",
       "id": "devops-roadmap-projects-container-best-practices-p08"

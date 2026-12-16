@@ -222,7 +222,7 @@
       "title_px": 88,
       "byline": "الوحدة الخامسة · التحوّل - إتمام البنية",
       "url": "/book/devops-roadmap/foundations/module-05/",
-      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية",
+      "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "في الوحدة التالية نُتمّ البنية: البنية التحتية كشيفرة، وTerraform، وإعدادات Kubernetes، واختبارات التكامل.",
       "reveal_at": "auto",
       "id": "devops-roadmap-foundations-module-04-p11"
