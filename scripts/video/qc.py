@@ -2045,6 +2045,12 @@ def gate_english_line(spec, probes):
 
 
 BIDI_DIGIT_COLON = re.compile(r"[0-9]\s*:")
+# An Arabic-Indic number written with a Latin full stop: "\u0661\u0665.\u0666" where the card
+# prints "\u0661\u0665\u066b\u0666". The page headings do this because one markup serves an
+# English half and an Arabic half; a card does not copy it, because a card that prints
+# a full stop in its head and a separator in its byline is inconsistent on one screen.
+# (main, 16 Dec)
+BIDI_AR_NUMBER_FULLSTOP = re.compile(r"[\u0660-\u0669]\s*\.\s*[\u0660-\u0669]")
 BIDI_WAW_LATIN = re.compile(r"^\s*\u0648\s+[A-Za-z0-9]")
 
 
@@ -2064,8 +2070,24 @@ def gate_bidi(spec):
     refused there too: one rule, enforced in one place.
     """
     problems = []
+    # The head is not a scene, so it is checked before them: an Arabic-Indic number in
+    # the head with a Latin full stop is the shape that put "\u0661\u0665.\u0666" beside a byline
+    # reading "\u0661\u0665\u066b\u0661\u0660" on the same card.
+    for field in ("head_left", "head_right"):
+        value = spec.get(field) or ""
+        if BIDI_AR_NUMBER_FULLSTOP.search(value):
+            problems.append(
+                f"{field} {value!r} puts a Latin full stop inside an Arabic-Indic number; "
+                f"a card prints the Arabic decimal separator \u066b, so write \u0661\u0665\u066b\u0666 "
+                f"not \u0661\u0665.\u0666")
     for scene in spec.get("scenes", []):
         sid = scene.get("id", "?")
+        for field in ("title", "title_en", "byline", "note", "url", "eyebrow", "eyebrow_en"):
+            value = scene.get(field) or ""
+            if BIDI_AR_NUMBER_FULLSTOP.search(value):
+                problems.append(
+                    f"{sid}: {field} {value!r} puts a Latin full stop inside an Arabic-Indic "
+                    f"number; a card prints the Arabic decimal separator \u066b")
         lines = [("kicker_en", scene.get("kicker_en") or "")]
         lines += [("item", it) for it in (scene.get("items") or [])]
         for field, line in lines:

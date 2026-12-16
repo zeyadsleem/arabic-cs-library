@@ -263,3 +263,15 @@ class GateBidiTests(unittest.TestCase):
     def test_a_clip_may_open_on_a_word_that_is_not_a_conjunction(self):
         self.assertEqual(
             qc.gate_bidi(self.spec(narration="\u0633\u0645\u0629 \u0645\u062a\u0639\u062f\u062f\u0629 \u0627\u0644\u0642\u064a\u0645.")), [])
+
+    def test_a_latin_full_stop_inside_an_arabic_indic_number_is_refused(self):
+        spec = self.spec()
+        spec["head_right"] = "Chapter 15 \u00b7 section 15.6 (\u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u062e\u0627\u0645\u0633 \u0639\u0634\u0631 \u00b7 \u0627\u0644\u0642\u0633\u0645 \u0661\u0665.\u0666)"
+        found = qc.gate_bidi(spec)
+        self.assertEqual(len(found), 1)
+        self.assertIn("Latin full stop inside an Arabic-Indic number", found[0])
+
+    def test_the_arabic_decimal_separator_inside_an_arabic_indic_number_is_fine(self):
+        spec = self.spec()
+        spec["head_right"] = "Chapter 15 \u00b7 section 15.6 (\u0627\u0644\u0641\u0635\u0644 \u0627\u0644\u062e\u0627\u0645\u0633 \u0639\u0634\u0631 \u00b7 \u0627\u0644\u0642\u0633\u0645 \u0661\u0665\u066b\u0666)"
+        self.assertEqual(qc.gate_bidi(spec), [])
