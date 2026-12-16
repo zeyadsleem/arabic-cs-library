@@ -4703,6 +4703,16 @@
       "bytes": 5473777,
       "sha256": "9a2eba4537ae11678ed715cebb39803338e2efae79f59a07d77f271e2bfd4227",
       "added": "2026-12-16"
+    },
+    "/book/db-design/chapter-12/index/": {
+      "label": "الفيديو الثاني عشر · التطبيع",
+      "src": "https://archive.org/download/arabic-cs-library-videos/db-design--chapter-12--index.mp4",
+      "poster": "/media/db-design/chapter-12--index-poster.jpg",
+      "captions": "/media/db-design/chapter-12--index.ar.vtt",
+      "duration": "3:24",
+      "bytes": 5173211,
+      "sha256": "774c6c467e5ee8430a821d0ed863bb49a2cf94c3a2e1baa415deaf7e7a91914e",
+      "added": "2026-12-16"
     }
   }
 }
