@@ -265,18 +265,23 @@ def main(argv=None):
             # has the film's note, its byline, its headline and its size, because a
             # card that differs anywhere is not the card the film carries.
             frame = cm.film_card(film)
+            # The structure decides and the pixels report (main, 16 Dec): a raw pixel
+            # difference cannot tell a changed word from the same card read back through
+            # a decoder, and on model-drawio it read 1.11 with 715 pixels over 8 on a
+            # card that agrees edge for edge. A structural pass is preferred over a
+            # pixel pass, and within either the closer one is reported.
             best = None
             for png in card["pngs"]:
-                mad, worst, over = cm.compare(frame, cm.rendered_card(png))
-                if best is None or mad < best[0]:
-                    best = (mad, worst, over, png)
-            mad, worst, over, png = best
-            if not cm.is_match(mad, worst, over):
+                ok, why, report = cm.judge(frame, cm.rendered_card(png))
+                if best is None or (ok, -report["mad"]) > (best[0], -best[2]["mad"]):
+                    best = (ok, why, report, png)
+            ok, why, report, png = best
+            if not ok:
                 problems.append(
-                    f"{key}: the card the spec renders is not the card the film serves - mean absolute "
-                    f"difference {mad:.2f}, worst pixel {worst}, and {over} pixel(s) over {cm.PIXEL_MATCH} "
-                    f"against a match at {cm.MAD_MATCH} or below with at most "
-                    f"{int(cm.PIXEL_AREA_MATCH * cm.FRAME_PIXELS)} over the peak. title_px is {spec_px}. The spec and the "
+                    f"{key}: the card the spec renders is not the card the film serves - "
+                    f"{'; '.join(why)}. Reported, not decided on: mean absolute difference "
+                    f"{report['mad']:.2f}, worst pixel {report['worst']}, and {report['over']} pixel(s) over "
+                    f"{cm.PIXEL_MATCH}. title_px is {spec_px}. The spec and the "
                     f"film disagree; establish which is right. Size, position and layout: the film is what "
                     f"a reader saw, so correct the spec to it. The words on the card: the destination page's "
                     f"own heading is the authority, and if the film disagrees with the page it is a re-cut, "

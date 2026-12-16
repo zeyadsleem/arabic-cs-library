@@ -7,71 +7,79 @@ URI, a headline rendered 10 px small. On 15 Dec the tree held all three and ever
 gate was green, because the gates were reading the record and the record was
 accurate.
 
-The method is the one video/reconstructing-a-spec.md already uses for a rebuilt
-card, not a second one invented here: downscale both images to 480x270, crop the
-bottom 20 px (the delivered clip carries a progress bar there), compare grayscale,
-and call it a match at a mean absolute difference of 2.0 or below.
+Both images are downscaled to 480x270 and the bottom 20 px is cropped, because the
+delivered clip carries a progress bar there.
 
-The peak rule, and why it needed an area condition (main, 15 Dec 08:32). A card
-fails when the mean is over 2.0, or when a pixel differs by more than 8 AND more
-than 0.05% of the frame (60 of the 120,000 pixels) is over 8. A peak on its own
-cannot separate a moved letter from a moved edge, and the area can: the
-missing-word case measured a worst pixel of 124, six times the tolerance, while a
-re-render of the same card through a different Chrome and font stack measured 10
-on four pixels of one glyph edge. Both are over 8; only one of them is a card
-that no longer says what the film says. Measured on real cases, in both
-directions:
+Structure decides, pixels report (main, 16 Dec). A raw pixel difference cannot
+separate a card that says something else from the same card read back through a
+decoder, and on model-drawio it did not: the render and the film's last frame put
+the headline on rows 347-668 of 1080, edge for edge, and still measured a mean
+absolute difference of 1.11 with 715 pixels over 8, because the film is a decoded
+frame and the render is not. A rule that fails there measures the codec, not the
+card. So the pass/fail criterion is the card's structure:
 
-  pgexercises/updates, the eyebrow re-cut: worst 250 on 6,544 pixels, fails.
-  pgexercises/date, the card at title_px 88: worst 242 on 6,096 pixels, fails.
-  pgexercises/basic, a note that lost its deed URI: mean 1.02, worst 75 on
-    289 pixels, fails - and the mean alone passes it, which is why the peak
-    keeps a rule of its own.
-  kinney/ai-development-setup, the same card re-rendered: mean 0.93, worst 10
-    on 4 pixels, matches.
+  - The text blocks must agree. A text block is a run of rows carrying ink; the
+    render and the film must have the same number of them, and every edge of every
+    block's bounding box must sit within BOX_PX.
+  - The ink profile must agree: the share of each row, and of each column, that is
+    ink, compared row for row and column for column, within PROFILE_MAD on average
+    and PROFILE_PEAK on any single row or column. A word that changed moves ink
+    sideways and changes both.
 
-The first three were reproduced from the specs those fixes replaced (the
-pgexercises pair from 2de49e9e1d4^, the deed URI by stripping it from basic's
-current note) against the films the rows serve today, so the numbers are
-measured here and not carried over from a note.
+The mean absolute difference, the worst pixel and the count over the peak are still
+reported, because when something is wrong they say what kind of wrong it is: a lost
+word moves the whole frame a little, a straddled edge moves a few pixels a lot.
+They no longer decide.
 
-What the four pixels are, measured rather than guessed. The eyebrow band starts on
-the same row in the film and in the re-render - 97/97 on kinney, 95/95 on the mcs
-card, 98/98 and 95/95 on two cards that agree - so it is not an offset. The four
-pixels are one vertical column, one pixel wide and four rows tall (rows 120-123 at
-x=404 on kinney, x=340 on the mcs card): a single stroke edge of a single glyph in
-the eyebrow, whose sub-pixel position falls the other way in today's render than it
-did in the film's. The band's mean difference is the same on cards that pass
-(pgexercises/basic measures 0.88 there with a worst of 2); only the peak separates
-them. That is a toolchain fact rather than a card fact, and it will land on a
-different card the next time the eyebrow's text changes.
+Measured on this rule, 16 Dec, in both directions through the gate itself: a spec
+whose closing headline had one word replaced was refused, one whose byline gained a
+word was refused, one whose url lost a letter was refused, and the same spec
+unedited passed. The numbers are in the commit that changed the rule.
 
-The cost of the area condition, stated because it is real and accepted (main, 15
-Dec 08:56): a difference confined to one small mark - a comma, a hamza, a diacritic
-- is now four or five pixels, the same measurement as a straddled edge, and it can
-pass. A changed word or a changed letter still fails loudly (worst 75 to 250 on
-hundreds or thousands of pixels), and the text-level gates compare the words against
-the destination page, so the gap is narrow. It is not zero: this rule cannot see a
-single small mark change, and the next person reading a green result should know it.
+Where the letter-level hole closes, and why not here (main, 16 Dec). A same-width
+letter swapped inside a line leaves the block's edges where they were and moves the
+profile less than the codec does - measured at 480x270, and again at 960x540, where
+it moved a block edge 2 px, inside the tolerance, and the profile less than a
+re-encode does. The film is a decoded image and letter identity is not in it, so a
+tighter tolerance or a higher resolution buys nothing and neither should be tried.
+The hole is closed upstream instead, by a rule the tree already holds: the
+mechanical card fields are generated from one source rather than typed per card -
+the byline locator, the part and section numbers, the book's own name, the headline
+from the destination's manifest title - so a same-width swap in a card cannot happen
+without the same swap in the page, which the text-level gates judge. This gate's job
+is size, position and layout, and it should stay that job.
 
-The mean rule is unchanged and is the one that caught the missing deed URI at
-1.03: a lost word moves the whole frame a little, and a moved edge moves four
-pixels a lot.
+What the pixel numbers still say about real cases (15 Dec, kept as report-line
+history): pgexercises/updates, the eyebrow re-cut, worst 250 on 6,544 pixels;
+pgexercises/date, the card at title_px 88, worst 242 on 6,096 pixels;
+pgexercises/basic, a note that lost its deed URI, mean 1.02, worst 75 on 289
+pixels - and the mean alone passes it, which is why the mean is still printed.
+kinney/ai-development-setup, the same card re-rendered, mean 0.93, worst 10 on 4
+pixels. The four pixels there were one stroke edge of one glyph in the eyebrow,
+whose sub-pixel position fell the other way in today's render than in the film's.
 
 Needs only ffmpeg.
 """
 
 from __future__ import annotations
 
-import copy
-import json
-import os
 import subprocess
 
 W, H = 480, 270
 CROP_BOTTOM = 20
-MAD_MATCH = 2.0
-PIXEL_MATCH = 8
+INK = 160                          # a pixel darker than this is ink
+BAND_MIN = 8                       # ink pixels a row needs before it is part of a text block.
+                                   # Not arbitrary: a fixed-position element near row 200 carries 3
+                                   # ink pixels in a delivered film and none in a static render, and
+                                   # 8 keeps it out of the block count without touching a text line,
+                                   # whose thinnest row carries 20. Raising it would start dropping
+                                   # real text; lowering it would count that element as a block.
+BAND_GAP = 3                       # rows closer than this belong to the same block
+BOX_PX = 2                         # a block's edges may sit this far apart, per edge
+PROFILE_MAD = 0.01                 # mean share of a row or column that may move
+PROFILE_PEAK = 0.05                # and the most any single row or column may move
+MAD_MATCH = 2.0                    # report line only: what a lost word measures
+PIXEL_MATCH = 8                    # report line only: what one straddled edge measures
 FRAME_PIXELS = W * (H - CROP_BOTTOM)
 PIXEL_AREA_MATCH = 0.0005          # 0.05% of the frame: 60 of the 120,000 pixels
 
@@ -103,7 +111,10 @@ def rendered_card(png):
 
 
 def compare(a, b):
-    """(mean absolute difference, largest single pixel difference, pixels over PIXEL_MATCH)."""
+    """(mean absolute difference, largest single pixel difference, pixels over PIXEL_MATCH).
+
+    Reported, not decided on: see the module docstring.
+    """
     if len(a) != len(b):
         raise ValueError("frames differ in size")
     total = 0
@@ -119,16 +130,86 @@ def compare(a, b):
     return total / len(a), worst, over
 
 
-def is_match(mad, worst, over):
-    """Whether a card still says what the film says: see the module docstring.
+def structure(buf):
+    """The card's shape: its text blocks' boxes, and the ink share of each row and column."""
+    height = H - CROP_BOTTOM
+    row_ink = [0] * height
+    col_ink = [0] * W
+    for y in range(height):
+        base = y * W
+        for x in range(W):
+            if buf[base + x] < INK:
+                row_ink[y] += 1
+                col_ink[x] += 1
+    runs = []
+    start = None
+    gap = 0
+    for y, n in enumerate(row_ink):
+        if n >= BAND_MIN:
+            if start is None:
+                start = y
+            gap = 0
+        elif start is not None:
+            gap += 1
+            if gap > BAND_GAP:
+                runs.append((start, y - gap))
+                start = None
+    if start is not None:
+        runs.append((start, height - 1))
+    blocks = []
+    for top, bottom in runs:
+        left, right = W, -1
+        for y in range(top, bottom + 1):
+            base = y * W
+            for x in range(W):
+                if buf[base + x] < INK:
+                    if x < left:
+                        left = x
+                    if x > right:
+                        right = x
+        blocks.append({"top": top, "bottom": bottom, "left": left, "right": right})
+    return {"blocks": blocks,
+            "row": [n / W for n in row_ink],
+            "col": [n / height for n in col_ink]}
 
-    The mean decides first, because a lost word moves the whole frame a little. The
-    peak decides only when enough of the frame is over the tolerance for it to be a
-    shape rather than an edge.
+
+def _profile_gap(a, b):
+    """(mean share that moved, the most any one row or column moved)."""
+    if len(a) != len(b):
+        raise ValueError("profiles differ in length")
+    total = 0.0
+    peak = 0.0
+    for x, y in zip(a, b):
+        d = x - y if x > y else y - x
+        total += d
+        if d > peak:
+            peak = d
+    return total / len(a), peak
+
+
+def judge(film, card):
+    """(ok, problems, report): whether a rendered card is the card the film carries.
+
+    film and card are the byte buffers compare() takes. The decision is structural;
+    the report carries the pixel numbers as well, so a failure says what kind of
+    difference it is.
     """
-    if mad > MAD_MATCH:
-        return False
-    if worst <= PIXEL_MATCH:
-        return True
-    return over <= PIXEL_AREA_MATCH * FRAME_PIXELS
-
+    fa, ca = structure(film), structure(card)
+    problems = []
+    if len(fa["blocks"]) != len(ca["blocks"]):
+        problems.append(f"the spec's card has {len(ca['blocks'])} text block(s) where the film has "
+                        f"{len(fa['blocks'])}")
+    for i, (a, b) in enumerate(zip(fa["blocks"], ca["blocks"]), 1):
+        moved = [f"{edge} {b[edge]} in the render, {a[edge]} in the film"
+                 for edge in ("top", "bottom", "left", "right") if abs(a[edge] - b[edge]) > BOX_PX]
+        if moved:
+            problems.append(f"text block {i} sits elsewhere: " + "; ".join(moved))
+    for name, key in (("rows", "row"), ("columns", "col")):
+        mad, peak = _profile_gap(fa[key], ca[key])
+        if mad > PROFILE_MAD or peak > PROFILE_PEAK:
+            problems.append(f"the ink profile across {name} does not match: mean {mad:.3f} against "
+                            f"{PROFILE_MAD}, worst {peak:.3f} against {PROFILE_PEAK}")
+    mad, worst, over = compare(film, card)
+    report = {"mad": mad, "worst": worst, "over": over,
+              "blocks": (len(fa["blocks"]), len(ca["blocks"]))}
+    return not problems, problems, report
