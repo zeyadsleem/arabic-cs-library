@@ -1,5 +1,5 @@
 ---
-title: "9.1.3 Die Hard (Die Hard)"
+title: "9.1.3 Die Hard (مثال جرار الماء)"
 lang: ar
 source: https://courses.csail.mit.edu/6.042/spring18/mcs.pdf
 ---
