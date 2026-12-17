@@ -2,7 +2,10 @@
 """Add the worklist's films to the video map, one row per page.
 
 Dry run by default: prints the rows it would add and changes nothing. --write
-applies them. A row is only written for a film whose object is confirmed present
+applies them. The archive metadata each row is checked against is fetched on demand
+and cached per item, so the tool works on a machine that has never run it; when the
+metadata cannot be fetched it says so and exits 2, because a write tool that could
+not look must not report success. A row is only written for a film whose object is confirmed present
 at the archive, because the map's src is what a reader's player loads and a row
 without a file is a 404 on a live page.
 
@@ -32,19 +35,46 @@ agree with it. The marker follows the change too - "repointed" is set only when 
 src actually moves, because a marker on a row the tool did not touch is a claim the
 next reader has to disprove.
 """
-import csv, glob, json, os, sys
+import csv, glob, json, os, subprocess, sys
 
 MAP = "src/lib/video-map.json"
 ITEMS = ["arabic-cs-library-videos", "arabic-cs-library-videos-2"]
 CACHE = "/tmp/files-{item}.json"
 
 
+def refresh_cache(item, timeout=45):
+    """Fetch one item's file metadata on demand and cache it. True when it worked.
+
+    The cache used to be a precondition nobody stated: on a machine without
+    /tmp/files-<item>.json every row printed "skip (no archive metadata cached)",
+    the run wrote nothing and exited 0 - a green run that judged nothing, which
+    reads exactly like a run that found nothing to do. So the tool now fetches what
+    it needs, per item, and remembers it; and when it cannot, it says so and fails.
+    """
+    path = CACHE.format(item=item)
+    url = "https://archive.org/metadata/%s/files" % item
+    tmp = path + ".tmp"
+    try:
+        res = subprocess.run(["curl", "-sS", "--max-time", str(timeout), "-o", tmp, url],
+                             capture_output=True)
+    except OSError as exc:
+        print(f"archive metadata for {item} could not be fetched: {exc}")
+        return False
+    if res.returncode != 0 or not os.path.exists(tmp) or os.path.getsize(tmp) < 100:
+        print(f"archive metadata for {item} could not be fetched: curl said {res.returncode}")
+        if os.path.exists(tmp):
+            os.unlink(tmp)
+        return False
+    os.replace(tmp, path)
+    return True
+
+
 def archive_index():
-    """{file name: (item, size)} from cached metadata for each archive item."""
+    """{file name: (item, size)} from each item's metadata, fetched if not cached."""
     idx = {}
     for item in ITEMS:
         path = CACHE.format(item=item)
-        if not os.path.exists(path):
+        if not os.path.exists(path) and not refresh_cache(item):
             continue
         doc = json.load(open(path, encoding="utf-8"))
         files = doc.get("result", doc)
@@ -127,8 +157,13 @@ def main(argv):
     vmap = json.load(open(MAP, encoding="utf-8"))
     videos = vmap["videos"]
     idx = archive_index()
+    if not idx:
+        print("0 rows could be checked: archive metadata unavailable for %s. Nothing was "
+              "read, so nothing is known about any row." % ", ".join(ITEMS))
+        return 2
     added = 0
     stale = []
+    checked = 0
     for r in rows:
         if r["gated"] != "yes":
             print(f"skip (not gated): {r['file_name']}")
@@ -142,6 +177,7 @@ def main(argv):
             print(f"skip (not at the archive yet): {r['file_name']}")
             continue
         item, size, mtime = hit
+        checked += 1
         if size and int(r["bytes"]) != size:
             print(f"skip (archive object is a different encode: {size} B vs {r['bytes']} B): {r['file_name']}")
             continue
@@ -200,7 +236,10 @@ def main(argv):
         print(f"{state} {key}  {entry['duration']}  {entry['label'][:50]}")
     if stale:
         print(f"{len(stale)} row(s) already wired to something newer, left alone.")
-    print(f"{added} row(s) {'written' if write else 'would be written (dry run)'}")
+    # Two zeros that look alike and mean opposite things: a run that checked every
+    # row and found nothing to write, and a run that could not check anything.
+    print(f"{checked} row(s) checked, {added} needed writing"
+          f"{'' if write else ' (dry run)'}")
     if write:
         repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
         dangling = list(dangling_paths(videos, repo))
