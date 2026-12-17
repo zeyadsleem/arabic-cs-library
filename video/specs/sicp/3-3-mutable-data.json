@@ -199,6 +199,21 @@
       "id": "sicp-3-3-p10",
       "narration": "بعد هذا القسم نكون قد رأينا البيانات تتغيّر، والبيئة تفسّر لماذا. وفي الفصل الخامس سنبني آلة تقييم كاملة تعمل بهذا النموذج: إطارات ومكدّس وتعليمات. حينها لن يكون النموذج وصفًا، بل شيفرة تعمل.",
       "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-3-3-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التزامن: الزمن أمرٌ جوهريّ",
+      "title_en": "Concurrency: Time Is of the Essence",
+      "title_px": 78,
+      "byline": "القسم ٣٫٤",
+      "url": "/book/sicp/c3-modularity-objects-and-state/3-4/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩",
+      "narration": "في الصفحة التالية التزامن: الزمن أمرٌ جوهريّ.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {

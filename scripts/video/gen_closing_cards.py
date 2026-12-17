@@ -45,6 +45,26 @@ DIGITS = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
 TITLE = re.compile(r"^([0-9]+(?:\.[0-9]+)*)\s+(.*?)\s*\((.+)\)\s*$")
 
 
+def deed_uri(licence_id, deeds):
+    """The verified deed URI for a licence id, read from video/licence-deeds.tsv.
+
+    Read, never built: the table carries the URI with the date it was resolved and
+    the page title it was read from, so a card prints a URL somebody fetched rather
+    than a string assembled from the licence id. An id with no verified row returns
+    "", and the caller refuses rather than inventing one.
+    """
+    return deeds.get((licence_id or "").strip(), "")
+
+
+def credit_line(row, deeds):
+    """The book's credit line with its verified deed URI appended."""
+    credit = (row.get("required_credit") or "").strip()
+    uri = deed_uri(row.get("licence_id"), deeds)
+    if uri and uri not in credit:
+        credit = "%s · %s" % (credit, uri) if credit else uri
+    return credit, uri
+
+
 def load_tables():
     manifest = {}
     order = {}
@@ -53,6 +73,17 @@ def load_tables():
             key = (sec["book"], sec["chapter"], sec["slug"])
             manifest[key] = sec.get("title") or ""
             order.setdefault((sec["book"], sec["chapter"]), []).append(sec["slug"])
+    deeds = {}
+    deeds_path = os.path.join(REPO, "video", "licence-deeds.tsv")
+    if os.path.exists(deeds_path):
+        with open(deeds_path, encoding="utf-8", newline="") as fh:
+            r = csv.reader(fh, delimiter="\t")
+            h = next(r)
+            for c in r:
+                if not c or c[0].startswith("#"):
+                    continue
+                rec = dict(zip(h, c))
+                deeds[(rec.get("licence_id") or "").strip()] = (rec.get("uri") or "").strip()
     licences = {}
     with open(LICENCES, encoding="utf-8", newline="") as fh:
         rows = csv.reader(fh, delimiter="\t")
@@ -62,7 +93,7 @@ def load_tables():
                 continue
             rec = dict(zip(header, c))
             licences[rec.get("book_slug", "")] = rec
-    return manifest, order, licences
+    return manifest, order, licences, deeds
 
 
 def page_of(doc):
@@ -75,7 +106,7 @@ def page_of(doc):
     return book, chapter, slug
 
 
-def plan(spec_path, manifest, order, licences):
+def plan(spec_path, manifest, order, licences, deeds):
     """Return (scene, None) for a card that resolves, or (None, [reasons])."""
     with open(spec_path, encoding="utf-8") as fh:
         doc = json.load(fh)
@@ -127,6 +158,10 @@ def plan(spec_path, manifest, order, licences):
     arabic = rest[split + 1:-1].strip()
     if not latin or not arabic:
         return None, ["destination title splits into an empty half: %r" % title]
+    # a Latin-only destination ("9.1.3 Die Hard (Die Hard)") has no Arabic half to
+    # print, and inventing one is the fault this refuses rather than commits
+    if not re.search(r"[\u0600-\u06FF]", arabic):
+        return None, ["destination title has no Arabic half: %r" % title]
 
     if book not in licences:
         return None, ["no licence row for %s in video/licences.tsv" % book]
@@ -147,14 +182,16 @@ def plan(spec_path, manifest, order, licences):
         "title_px": 78,
         "byline": "القسم %s" % number.translate(DIGITS).replace(".", "٫"),
         "url": "/book/%s/%s/%s/" % (book, chapter, nxt),
-        "note": (licences[book].get("required_credit") or "").strip(),
+        "note": credit_line(licences[book], deeds)[0],
         "narration": "في الصفحة التالية %s." % arabic,
         "reveal_at": "auto",
         "duration": 12,
     }
-    missing = [k for k in ("note",) if not scene[k]]
-    if missing:
+    if not (licences[book].get("required_credit") or "").strip():
         return None, ["licence row has no required_credit"]
+    if not credit_line(licences[book], deeds)[1]:
+        return None, ["no verified deed URI for %r in video/licence-deeds.tsv"
+                      % (licences[book].get("licence_id") or "")]
     return scene, None
 
 
@@ -172,10 +209,10 @@ def main():
     if not paths:
         ap.error("give at least one spec, or --from-list")
 
-    manifest, order, licences = load_tables()
+    manifest, order, licences, deeds = load_tables()
     made, refused, skipped = [], [], 0
     for path in paths:
-        scene, reasons = plan(path, manifest, order, licences)
+        scene, reasons = plan(path, manifest, order, licences, deeds)
         if scene is None:
             if reasons:
                 refused.append((path, reasons))

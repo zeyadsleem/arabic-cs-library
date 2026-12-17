@@ -216,6 +216,21 @@
       "id": "sicp-3-4-p11",
       "narration": "بهذا نكون قد رأينا الحالة، والبيئة، والبنى المتغيّرة، والتزامن. في القسم التالي ننظر إلى هذه كلها كنموذج واحد: كائنات تستقبل رسائل، وحالة محمية داخلها. وسنرى أن البرمجة الكائنية ليست بديلًا عن هذه الأفكار، بل تنظيمًا لها.",
       "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-3-4-p12",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المجاري",
+      "title_en": "Streams",
+      "title_px": 78,
+      "byline": "القسم ٣٫٥",
+      "url": "/book/sicp/c3-modularity-objects-and-state/3-5/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩",
+      "narration": "في الصفحة التالية المجاري.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {

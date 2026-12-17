@@ -197,6 +197,21 @@
       "id": "sicp-4-3-p10",
       "narration": "خلاصة الفصل. ثلاثة مقيمين، وهيكل واحد: مقيّم عادي، ومقيّم كسول، ومقيّم يبحث. كل واحد منها قاعدتان أو ثلاث مختلفات في نفس القلب. هذا هو الدرس: اللغة ليست سحرًا، بل مجموعة قواعد نستطيع تغييرها وقياس ثمنها.",
       "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-4-3-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البرمجة المنطقيّة",
+      "title_en": "Logic Programming",
+      "title_px": 78,
+      "byline": "القسم ٤٫٤",
+      "url": "/book/sicp/c4-metalinguistic-abstraction/4-4/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩",
+      "narration": "في الصفحة التالية البرمجة المنطقيّة.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {

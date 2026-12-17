@@ -199,6 +199,21 @@
       "id": "sicp-3-2-p10",
       "narration": "في القسم التالي نبني على هذا النموذج ما يشبه نظام كائنات: رسائل تُرسل إلى كائن فينفّذ، وإطارات متعددة تتشارك وتتعارض. وسنرى أن ما نسمّيه البرمجة الكائنية ليس شيئًا جديدًا، بل تنظيمًا لبيئات لها حالة.",
       "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-3-2-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "النمذجة بالبيانات القابلة للتغيير",
+      "title_en": "Modeling with Mutable Data",
+      "title_px": 78,
+      "byline": "القسم ٣٫٣",
+      "url": "/book/sicp/c3-modularity-objects-and-state/3-3/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩",
+      "narration": "في الصفحة التالية النمذجة بالبيانات القابلة للتغيير.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {

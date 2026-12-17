@@ -198,6 +198,21 @@
       "id": "sicp-4-2-p10",
       "narration": "خلاصة القسم. غيّرنا سطرًا واحدًا في المقيّم، فحصلنا على لغة أخرى: معطيات لا تُقيّم، وبنى قد تكون لانهائية. المقيّم ليس وصفًا ثابتًا للغة، بل مختبر: كل قاعدة فيه قرار تصميم، ولكل قرار ثمن ومكسب.",
       "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-4-2-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تنويعات على Scheme — الحوسبة غير الحتميّة",
+      "title_en": "Variations on a Scheme — Nondeterministic Computing",
+      "title_px": 78,
+      "byline": "القسم ٤٫٣",
+      "url": "/book/sicp/c4-metalinguistic-abstraction/4-3/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩",
+      "narration": "في الصفحة التالية تنويعات على Scheme — الحوسبة غير الحتميّة.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {

@@ -200,6 +200,21 @@
       "id": "sicp-2-4-p10",
       "narration": "الخلاصة: حين تتعدد التمثيلات نحتاج وسمًا يقول أيها بين أيدينا، وجدولًا يوجّه إلى التنفيذ، وتصميمًا يسمح بإضافة تمثيل جديد دون لمس القديم. الواجهة تبقى ثابتة، والتمثيلات تتكاثر تحتها، وهذا هو التجريد في أقوى صوره.",
       "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-2-4-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أنظمة ذات عمليّات عامّة",
+      "title_en": "Systems with Generic Operations",
+      "title_px": 78,
+      "byline": "القسم ٢٫٥",
+      "url": "/book/sicp/c2-building-abstractions-with-data/2-5/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩",
+      "narration": "في الصفحة التالية أنظمة ذات عمليّات عامّة.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {

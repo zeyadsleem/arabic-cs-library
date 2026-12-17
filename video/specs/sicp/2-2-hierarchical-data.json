@@ -182,6 +182,21 @@
       "reveal_at": "auto",
       "eyebrow": "الخلاصة",
       "eyebrow_en": "In summary"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-2-2-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البيانات الرمزيّة",
+      "title_en": "Symbolic Data",
+      "title_px": 78,
+      "byline": "القسم ٢٫٣",
+      "url": "/book/sicp/c2-building-abstractions-with-data/2-3/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩",
+      "narration": "في الصفحة التالية البيانات الرمزيّة.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {

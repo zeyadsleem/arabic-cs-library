@@ -197,6 +197,21 @@
       "id": "sicp-5-3-p10",
       "narration": "خلاصة القسم. إدارة الذاكرة ليست تفصيلًا تنفيذيًا، بل جزء من الآلة نفسها. المقيّم الذي كتبناه في الفصل الرابع يحتاج هذه الذاكرة، وبدونها لن يعمل إلا على برامج صغيرة. في القسم التالي نوصله بها.",
       "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-5-3-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المقيّم ذو التحكّم الصريح",
+      "title_en": "The Explicit-Control Evaluator",
+      "title_px": 78,
+      "byline": "القسم ٥٫٤",
+      "url": "/book/sicp/c5-computing-with-register-machines/5-4/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩",
+      "narration": "في الصفحة التالية المقيّم ذو التحكّم الصريح.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {

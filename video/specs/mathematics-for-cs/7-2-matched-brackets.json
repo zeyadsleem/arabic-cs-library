@@ -1,102 +1,117 @@
 {
- "id": "mathematics-for-cs/7-2-matched-brackets",
- "book": "mathematics-for-cs",
- "title": "Strings of Matched Brackets (سلاسل الأقواس المتوافقة)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "scenes": [
-  {
-   "kicker": "القسم 7.2 · الفصل 7",
-   "title": "الأقواس المتوافقة",
-   "title_en": "Matched Brackets",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "duration": 22,
-   "items": [
-    "سلاسل من قوسين: [ و]",
-    "بعضها متوافق وبعضها لا",
-    "والتوافق يُعرَّف عوديًّا"
-   ],
-   "narration": "لنأخذ مجموعة كل السلاسل المكونة من أقواس مربعة. تسمى السلسلة متوافقة إذا توافقت أقواسها بالطريقة المعتادة. فسلسلة ينتهي فيها قوس أيمن بلا مقابل ليست متوافقة، وسلسلة يتقابل فيها كل قوس مع ما يطابقه متوافقة.",
-   "id": "mcs-7-2-matched-brackets-p01",
-   "template": "section",
-   "reveal_at": "auto"
+  "id": "mathematics-for-cs/7-2-matched-brackets",
+  "book": "mathematics-for-cs",
+  "title": "Strings of Matched Brackets (سلاسل الأقواس المتوافقة)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "kicker": "التعريف",
-   "kicker_en": "The definition",
-   "title": "ثلاث قواعد",
-   "title_en": "Three rules",
-   "duration": 24,
-   "items": [
-    "السلسلة الفارغة متوافقة",
-    "وإذا كانت s متوافقة فـ[ s ] متوافقة",
-    "ووصل سلسلتين متوافقتين متوافق"
-   ],
-   "narration": "والتوافق يعرف عوديًا بثلاث قواعد. السلسلة الفارغة متوافقة، وإذا كانت سلسلة متوافقة فإن وضعها بين قوسين يعطي سلسلة متوافقة. ووصل سلسلتين متوافقتين سلسلة متوافقة. وبهذه القواعد الثلاث نبني كل السلاسل المتوافقة ونبرهن خصائصها.",
-   "id": "mcs-7-2-matched-brackets-p02",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "kicker": "لماذا يهمّ",
-   "kicker_en": "Why it matters",
-   "title": "من الأقواس إلى المترجمات",
-   "title_en": "From brackets to compilers",
-   "duration": 24,
-   "items": [
-    "تحليل التعبيرات في الخمسينيات",
-    "كان شاغلًا مركزيًّا في بناء المترجمات",
-    "واليوم صار مسألة محلولة"
-   ],
-   "narration": "وقد تتساءل هل لهذه الخصائص صلة بعلوم الحاسوب. في التطوير المبكر لعلوم الحاسوب كان إنشاء مترجمات فعالة شاغلًا مركزيًا، وكان من جوانبه المفتاحية تحليل التعبيرات. واليوم لم يبق لهذه المسألة كبير صلة، لأنها صارت من أعظم نجاحات علوم الحاسوب: صارت محلولة روتينيًا.",
-   "id": "mcs-7-2-matched-brackets-p03",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "scenes": [
+    {
+      "kicker": "القسم 7.2 · الفصل 7",
+      "title": "الأقواس المتوافقة",
+      "title_en": "Matched Brackets",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "duration": 22,
+      "items": [
+        "سلاسل من قوسين: [ و]",
+        "بعضها متوافق وبعضها لا",
+        "والتوافق يُعرَّف عوديًّا"
+      ],
+      "narration": "لنأخذ مجموعة كل السلاسل المكونة من أقواس مربعة. تسمى السلسلة متوافقة إذا توافقت أقواسها بالطريقة المعتادة. فسلسلة ينتهي فيها قوس أيمن بلا مقابل ليست متوافقة، وسلسلة يتقابل فيها كل قوس مع ما يطابقه متوافقة.",
+      "id": "mcs-7-2-matched-brackets-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "ثلاث قواعد",
+      "title_en": "Three rules",
+      "duration": 24,
+      "items": [
+        "السلسلة الفارغة متوافقة",
+        "وإذا كانت s متوافقة فـ[ s ] متوافقة",
+        "ووصل سلسلتين متوافقتين متوافق"
+      ],
+      "narration": "والتوافق يعرف عوديًا بثلاث قواعد. السلسلة الفارغة متوافقة، وإذا كانت سلسلة متوافقة فإن وضعها بين قوسين يعطي سلسلة متوافقة. ووصل سلسلتين متوافقتين سلسلة متوافقة. وبهذه القواعد الثلاث نبني كل السلاسل المتوافقة ونبرهن خصائصها.",
+      "id": "mcs-7-2-matched-brackets-p02",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "kicker": "لماذا يهمّ",
+      "kicker_en": "Why it matters",
+      "title": "من الأقواس إلى المترجمات",
+      "title_en": "From brackets to compilers",
+      "duration": 24,
+      "items": [
+        "تحليل التعبيرات في الخمسينيات",
+        "كان شاغلًا مركزيًّا في بناء المترجمات",
+        "واليوم صار مسألة محلولة"
+      ],
+      "narration": "وقد تتساءل هل لهذه الخصائص صلة بعلوم الحاسوب. في التطوير المبكر لعلوم الحاسوب كان إنشاء مترجمات فعالة شاغلًا مركزيًا، وكان من جوانبه المفتاحية تحليل التعبيرات. واليوم لم يبق لهذه المسألة كبير صلة، لأنها صارت من أعظم نجاحات علوم الحاسوب: صارت محلولة روتينيًا.",
+      "id": "mcs-7-2-matched-brackets-p03",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "نوع عودي بسيط",
+      "title_en": "A simple recursive type",
+      "duration": 16,
+      "items": [
+        "قواعد بناء واضحة",
+        "وبراهين بنيوية عليها",
+        "ومسألة صعبة صارت روتينًا"
+      ],
+      "narration": "خلاصة: الأقواس المتوافقة نوع عودي بسيط القواعد، والبراهين عليه بنيوية. وهي مثال على مسألة كانت صعبة ثم صارت روتينًا بفضل النظر إليها على أنها بنية.",
+      "id": "mcs-7-2-matched-brackets-p04",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "closing",
+      "id": "mcs-7-2-matched-brackets-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الدوال العودية على الأعداد الصحيحة غير السالبة",
+      "title_en": "Recursive Functions on Nonnegative Integers",
+      "title_px": 78,
+      "byline": "القسم ٧٫٣",
+      "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-recursive-functions-on-nonnegative-integers/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
+      "narration": "في الصفحة التالية الدوال العودية على الأعداد الصحيحة غير السالبة.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-strings-of-matched-brackets.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "نوع عودي بسيط",
-   "title_en": "A simple recursive type",
-   "duration": 16,
-   "items": [
-    "قواعد بناء واضحة",
-    "وبراهين بنيوية عليها",
-    "ومسألة صعبة صارت روتينًا"
-   ],
-   "narration": "خلاصة: الأقواس المتوافقة نوع عودي بسيط القواعد، والبراهين عليه بنيوية. وهي مثال على مسألة كانت صعبة ثم صارت روتينًا بفضل النظر إليها على أنها بنية.",
-   "id": "mcs-7-2-matched-brackets-p04",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-strings-of-matched-brackets.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

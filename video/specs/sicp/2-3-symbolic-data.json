@@ -200,6 +200,21 @@
       "id": "sicp-2-3-p10",
       "narration": "الخلاصة: حين تصبح الرموز بيانات، يستطيع البرنامج أن يقرأ تعبيرًا ويشتقّه ويحلّله، لا أن يحسب عددًا فقط. وهذا ما يفتح الباب لكل ما يأتي: التفاضل، والمجموعات، والترميز، ثم المفسّر نفسه في الفصل الرابع.",
       "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-2-3-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تمثيلات متعدّدة للبيانات المجرّدة",
+      "title_en": "Multiple Representations for Abstract Data",
+      "title_px": 78,
+      "byline": "القسم ٢٫٤",
+      "url": "/book/sicp/c2-building-abstractions-with-data/2-4/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩",
+      "narration": "في الصفحة التالية تمثيلات متعدّدة للبيانات المجرّدة.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {
