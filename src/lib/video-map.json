@@ -585,6 +585,16 @@
       "sha256": "ce17a80dee9f87e87449730764da938d71db880ce2535a9f80850de4efda67c6",
       "added": "2026-12-12"
     },
+    "/book/database-foundations/sql-privileges/index/": {
+      "label": "الفيديو الحادي والعشرون · منح الصلاحيات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-privileges--index.mp4",
+      "poster": "/media/database-foundations/sql-privileges--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-privileges--index.ar.vtt",
+      "duration": "2:54",
+      "bytes": 4854459,
+      "sha256": "af7e9dad0f57047e885eb9c62d63cdc21cc9954e67db41773829ba70c6d191d0",
+      "added": "2026-12-17"
+    },
     "/book/database-foundations/sql-select/index/": {
       "label": "الفيديو الثامن · بند SELECT بالتفصيل",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-select--index.mp4",
