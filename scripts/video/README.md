@@ -155,11 +155,19 @@ this one, and the number falls with cores.
 | gate report | `qc.json` in `--out` | `qc.json` |
 | work | `<out>/work/{png,clips}/`, `<out>/work/seg-<scene id>.mp4` | |
 
-A re-render lands on the same filename on purpose: the video is hosted off the
-site now, so the URL is what has to survive a rebuild, and a `-v2` in the name
-would break it. The spec's `version` is still recorded, in `qc.json`, as the
-answer to "which build is this". The cost is that a rebuild overwrites the
-previous mp4 in `--out`, so keep a delivered file before re-rendering it.
+A local re-render lands on the same filename in `--out`, so keep a delivered file
+before re-rendering it. A re-cut that goes to the archive takes a **new key** and
+the map row is repointed: `-v2` for a content or card change, `-v3` for a second
+rebuild, `-lufs1` for a loudness re-encode.
+
+That is not a style choice. It was the rule that the name must survive because the
+release asset was the host; the archive is the host now, and a key that has served
+bytes can go on serving them after an overwrite. On 14 Dec a rebuilt clip went up
+under the same name, the archive kept serving the older bytes, and every gate was
+green. A new key cannot serve stale bytes because it never served anything else.
+The old object stays behind as an orphan, which is the harmless side of the fork:
+an orphan nobody points at costs nothing, a row pointing at bytes nobody gated
+does. The spec's `version` is still recorded in `qc.json` as "which build is this".
 
 ## The six gates
 
