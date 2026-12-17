@@ -1,0 +1,13 @@
+# Measured integrated level and peak ceiling per delivered film, so a book has a table
+# rather than a series of one-off notes. One row per film, written when it passes its gates.
+# integrated_lufs and true_peak_dbtp are measured on the muxed file after the raise;
+# peak_ceiling_db is the ceiling the raise was allowed to reach, so a film that lands short of
+# -16.0 because its ceiling bound first reads as that rather than as a quiet mix.
+# Rule set 17 Dec: one film at -16.2 or quieter is a number; a second in the same book is a trend,
+# and both are re-cut together rather than each accepted as it comes.
+page	book	integrated_lufs	true_peak_dbtp	peak_ceiling_db	raise_db	film_sha256	measured
+/book/database-foundations/sql-dbschema/index/	database-foundations	-16.04	-2.43	-2.0	0.68	bba4dc305708639a748a12fdcadebcc340e635a7cd0df748ea45488138972807	2026-12-17
+/book/database-foundations/sql-privileges/index/	database-foundations	-16.01	-2.20	-2.0	0.73	af7e9dad0f57047e885eb9c62d63cdc21cc9954e67db41773829ba70c6d191d0	2026-12-17
+/book/mathematics-for-cs/ch09-number-theory/index/	mathematics-for-cs	-16.00	-2.37	-2.0	0.73	1b85a972d7f103d1022fe5b74ebe7f393923abc74da8b6152af174d8eff22ae9	2026-12-17
+/book/mathematics-for-cs/ch10-directed-graphs/index/	mathematics-for-cs	-16.00	-2.56	-2.0	0.45	5060fdc302db751995e636f5fd2d76e10a8893122961b2fc2dc4a73ac5d5310c	2026-12-17
+/book/mathematics-for-cs/ch11-communication-networks/index/	mathematics-for-cs	-16.45	-2.70	-2.0	0.23	9cb87ff6ac1064c275d5a50bbcfae03acc12b6d28642a5ad5e83b9cb4be285b3	2026-12-17
