@@ -4160,6 +4160,16 @@
       "sha256": "1b85a972d7f103d1022fe5b74ebe7f393923abc74da8b6152af174d8eff22ae9",
       "added": "2026-12-17"
     },
+    "/book/mathematics-for-cs/ch10-directed-graphs/index/": {
+      "label": "الفصل العاشر · الجزء الأول · الرسوم البيانية الموجّهة والعلاقات الجزئية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch10-directed-graphs--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch10-directed-graphs--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch10-directed-graphs--index.ar.vtt",
+      "duration": "2:57",
+      "bytes": 4751664,
+      "sha256": "5060fdc302db751995e636f5fd2d76e10a8893122961b2fc2dc4a73ac5d5310c",
+      "added": "2026-12-17"
+    },
     "/book/mathematics-for-cs/ch12-simple-graphs/index/": {
       "label": "الفصل الثاني عشر · الجزء الأول · الرسوم البيانية البسيطة",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--index-v2.mp4",
