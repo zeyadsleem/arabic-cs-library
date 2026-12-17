@@ -522,5 +522,151 @@
       "threads"
     ],
     "reason": "the act and the things it makes, both glossed خيوط - the continuous-integration chapter writes threading and the blockcode chapter writes threads, and neither page needs the other word"
+  },
+  {
+    "course": "crypto-101",
+    "ar": "أو حصري",
+    "en": [
+      "exclusive or",
+      "XOR"
+    ],
+    "reason": "the name and its acronym for one operation, glossed in both forms by the chapter that introduces it"
+  },
+  {
+    "course": "crypto-101",
+    "ar": "دالة اشتقاق المفاتيح",
+    "en": [
+      "KDF",
+      "key derivation function"
+    ],
+    "reason": "the acronym and its expansion, both on the same page"
+  },
+  {
+    "course": "crypto-101",
+    "ar": "رمز مصادقة الرسالة",
+    "en": [
+      "MAC",
+      "message authentication code"
+    ],
+    "reason": "the acronym and its expansion, glossed in the chapter and again in the glossary"
+  },
+  {
+    "course": "learn-ocaml",
+    "ar": "حلقة for",
+    "en": [
+      "for",
+      "for loop"
+    ],
+    "reason": "the keyword and the loop it makes, both on the same page"
+  },
+  {
+    "course": "learn-ocaml",
+    "ar": "حلقة while",
+    "en": [
+      "while",
+      "while loop"
+    ],
+    "reason": "the keyword and the loop it makes, both on the same page"
+  },
+  {
+    "course": "discrete-math",
+    "ar": "استلزام",
+    "en": [
+      "Definition 1.2.1. Implication",
+      "Implication"
+    ],
+    "reason": "one term, once with its definition number in the English string and once bare; the numbers come from the source book, not from the translator"
+  },
+  {
+    "course": "discrete-math",
+    "ar": "حجة",
+    "en": [
+      "Argument",
+      "Definition 1.1.2. Argument"
+    ],
+    "reason": "one term, once with its definition number in the English string and once bare"
+  },
+  {
+    "course": "discrete-math",
+    "ar": "رسم بياني",
+    "en": [
+      "Definition 2.1.1. Graph",
+      "Graph"
+    ],
+    "reason": "one term, once with its definition number in the English string and once bare"
+  },
+  {
+    "course": "discrete-math",
+    "ar": "رسوم بيانية جزئية",
+    "en": [
+      "Definition 2.1.6. Subgraphs",
+      "Subgraphs"
+    ],
+    "reason": "one term, once with its definition number in the English string and once bare"
+  },
+  {
+    "course": "mooc",
+    "ar": "ترميز ثابت",
+    "en": [
+      "hard-coded",
+      "hard-coding"
+    ],
+    "reason": "the adjective and the act for one idea, glossed on the page that introduces each"
+  },
+  {
+    "course": "patterns-dev",
+    "ar": "خلاصة",
+    "en": [
+      "conclusion",
+      "summary",
+      "wrap up",
+      "wrapping up"
+    ],
+    "reason": "four English names for one thing - the closing section of a pattern - and the book uses them interchangeably as headings"
+  },
+  {
+    "course": "patterns-dev",
+    "ar": "مقايضات",
+    "en": [
+      "trade-offs",
+      "tradeoffs"
+    ],
+    "reason": "one word with and without its hyphen"
+  },
+  {
+    "course": "open-data-structures",
+    "ar": "بحث",
+    "en": [
+      "search",
+      "searching"
+    ],
+    "reason": "the operation and the act of performing it, both glossed on the introduction page"
+  },
+  {
+    "course": "open-data-structures",
+    "ar": "حذف",
+    "en": [
+      "delete",
+      "removal"
+    ],
+    "reason": "one operation under two English names, both glossed in the array-based lists chapter"
+  },
+  {
+    "course": "devops-roadmap",
+    "ar": "حاويات",
+    "en": [
+      "Containerization",
+      "Containers"
+    ],
+    "reason": "the practice and the things it produces, both on the getting-started page"
+  },
+  {
+    "course": "db-performance-at-scale",
+    "ar": "ذاكرة",
+    "en": [
+      "memory",
+      "memory (ram)"
+    ],
+    "reason": "one term, once with a parenthetical in the English string"
   }
 ]
