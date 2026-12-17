@@ -159,7 +159,7 @@
         "الحلقة تحتاج delay"
       ],
       "id": "sicp-3-5-p08",
-      "narration": "ويمكن قراءة المسار كإشارة: قيمة عند كل لحظة. ولأن الإشارات تتغذّى راجعة، نحتاج delay في الحلقة، وإلا دار الحساب على نفسه بلا نهاية. هذا هو الثمن الحقيقي للتأخير: يقطع الحلقة، لكنه يفرض ترتيبًا على الزمن.",
+      "narration": "يمكن قراءة المسار كإشارة: قيمة عند كل لحظة. ولأن الإشارات تتغذّى راجعة، نحتاج delay في الحلقة، وإلا دار الحساب على نفسه بلا نهاية. هذا هو الثمن الحقيقي للتأخير: يقطع الحلقة، لكنه يفرض ترتيبًا على الزمن.",
       "reveal_at": "auto",
       "kicker": "الإشارات",
       "kicker_en": "Signals"
@@ -199,6 +199,21 @@
       "id": "sicp-3-5-p10",
       "narration": "بهذا ينتهي الفصل الثالث. في الفصل الرابع ننتقل إلى شيء آخر: نبني مقيّمًا للغة، أي لغة داخل لغة. وحينها سنجد أن كل ما بنيناه هنا، البيئات والإطارات والإجراءات، صار قابلًا للتنفيذ بأيدينا لا للتفسير فقط.",
       "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-3-5-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التجريد فوق اللغوي",
+      "title_en": "Metalinguistic Abstraction",
+      "title_px": 78,
+      "byline": "الفصل الرابع · التجريد فوق اللغوي",
+      "url": "/book/sicp/c4-metalinguistic-abstraction/index/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
+      "narration": "ننتقل الآن إلى التجريد فوق اللغوي.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {

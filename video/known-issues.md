@@ -1591,3 +1591,20 @@ That emptiness is the same emptiness recorded above as the 90px band: a body tha
 196px under a hairline at 106px, with the title right-aligned and the left of the frame
 unused. Two symptoms, one cause, and the cause is a layout question for a wave rather than
 something a poster or a card can settle on its own.
+
+## A spec voiced through the loop declares estimated durations, and the build writes them back
+
+When a spec's clips come from the loop - narrate.py writes the per-scene text, the clips come
+back named by scene id, --check passes them against the manifest - the clip's text is the
+spec's text by construction. The failure the build's duration guard exists to catch, "the clip
+is probably not the one this scene was written for", cannot occur in that loop: the only way
+the words could differ is a synthesis misread, and the 0.6x-1.8x duration band is what trips
+on that. So the declared durations in such a spec are estimates by construction, and the build
+writing the measured lengths back is the normal outcome, not a retime that needs a decision.
+
+Ruled 2026-12-17, narrowly. The rule does not cover a spec whose clips arrive any other way -
+replaced takes, clips from another agent, clips found on disk. There the two-scene comparison
+comes back: the recogniser's reading of the clip against the spec's narration for the worst
+scenes, which is what separates a stale number from an older take. A spec written back under
+this rule says so where a reader will find it, in its commit message: "the declared durations
+were written back from clips voiced through the loop on <date>".
