@@ -643,7 +643,7 @@
     },
     {
       "en": "matrices",
-      "ar": "مصفوفات",
+      "ar": "المصفوفات الرياضية",
       "firstPage": "first-steps--index",
       "firstSection": "2.5"
     },
@@ -740,7 +740,7 @@
     },
     {
       "en": "notation",
-      "ar": "ترميز",
+      "ar": "التدوين",
       "firstPage": "ocaml-concepts--index",
       "firstSection": "3.2"
     },

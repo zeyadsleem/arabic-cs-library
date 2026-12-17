@@ -18663,7 +18663,7 @@
       },
       {
         "en": "collection",
-        "ar": "مجموعة",
+        "ar": "التجميعة",
         "firstPage": "interfaces-and-types--index",
         "firstSection": "Interfaces",
         "note": "the page uses مجموعة for both collection and set; the English term is what separates them"
@@ -34574,7 +34574,7 @@
       },
       {
         "en": "matrices",
-        "ar": "مصفوفات",
+        "ar": "المصفوفات الرياضية",
         "firstPage": "first-steps--index",
         "firstSection": "2.5"
       },
@@ -34671,7 +34671,7 @@
       },
       {
         "en": "notation",
-        "ar": "ترميز",
+        "ar": "التدوين",
         "firstPage": "ocaml-concepts--index",
         "firstSection": "3.2"
       },
@@ -44928,7 +44928,7 @@
       },
       {
         "en": "redundancy",
-        "ar": "تكرار",
+        "ar": "الاحتياط",
         "firstPage": "infra--index",
         "firstSection": "8.3"
       },
@@ -46104,7 +46104,7 @@
       },
       {
         "en": "notations",
-        "ar": "اصطلاحات",
+        "ar": "التدوينات",
         "firstPage": "ch11--index",
         "firstSection": "11"
       },
@@ -46411,7 +46411,7 @@
       },
       {
         "en": "variant patterns",
-        "ar": "أنماط متغيّرات",
+        "ar": "أنماط الأنواع المتغيّرة",
         "firstPage": "ch11--index",
         "firstSection": "11.6"
       },
@@ -46756,13 +46756,13 @@
       },
       {
         "en": "cryptography",
-        "ar": "تشفير",
+        "ar": "علم التشفير",
         "firstPage": "ch01--index",
         "firstSection": ""
       },
       {
         "en": "cryptology",
-        "ar": "علم التشفير",
+        "ar": "علم التعمية",
         "firstPage": "ch01--index",
         "firstSection": ""
       },
@@ -50286,7 +50286,7 @@
       },
       {
         "en": "view",
-        "ar": "عرض",
+        "ar": "الواجهة",
         "firstPage": "react--presentational-container-pattern",
         "firstSection": ""
       },
