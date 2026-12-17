@@ -1,243 +1,243 @@
 {
- "id": "use-the-index-luke/sql-testing-scalability-response-time-throughput-scaling-horizontal--index",
- "book": "use-the-index-luke",
- "title": "Response Time, Throughput and Horizontal Scalability (زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Testing scalability (فصلًا فصلًا · اختبار قابلية التوسّع)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-testing-scalability-response-time-throughput-scaling-horizontal--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p01",
-   "eyebrow": "بُعدان لا بُعد واحد",
-   "eyebrow_en": "Two dimensions",
-   "title": "الزمن والإنتاجية",
-   "title_en": "Response Time and Throughput",
-   "title_px": 88,
-   "byline": "طريق أوسع لا سيارة أسرع",
-   "lede": "والعتاد الأكبر لا يُسرع استعلامًا واحدًا.",
-   "stats": [
+  "id": "use-the-index-luke/sql-testing-scalability-response-time-throughput-scaling-horizontal--index",
+  "book": "use-the-index-luke",
+  "title": "Response Time, Throughput and Horizontal Scalability (زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Testing scalability (اختبار قابلية التوسّع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-testing-scalability-response-time-throughput-scaling-horizontal--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "بُعدان للأداء"
+      "template": "title",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p01",
+      "eyebrow": "بُعدان لا بُعد واحد",
+      "eyebrow_en": "Two dimensions",
+      "title": "الزمن والإنتاجية",
+      "title_en": "Response Time and Throughput",
+      "title_px": 88,
+      "byline": "طريق أوسع لا سيارة أسرع",
+      "lede": "والعتاد الأكبر لا يُسرع استعلامًا واحدًا.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "بُعدان للأداء"
+        },
+        {
+          "value": "0",
+          "label": "تسريع لاستعلام واحد"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "العتاد الأكبر ليس أسرع دائمًا، لكنه يحمل حِملًا أكبر. وهو أشبه بطريق أوسع لا بسيارة أسرع: ممرات أكثر لا تعني قيادة أسرع."
     },
     {
-     "value": "0",
-     "label": "تسريع لاستعلام واحد"
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p02",
+      "kicker": "البُعدان",
+      "kicker_en": "The two dimensions",
+      "title": "زمن وإنتاجية",
+      "title_en": "Time and throughput",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "زمن الاستجابة لاستعلام واحد",
+        "والإنتاجية: طلبات في الثانية",
+        "والعتاد يخدم الثاني أكثر"
+      ],
+      "reveal_at": "auto",
+      "narration": "وللأداء بُعدان: زمن استجابة استعلام واحد، والإنتاجية، أي عدد الطلبات التي تُنجز في الثانية. والعتاد الأكبر يخدم البُعد الثاني أكثر من الأول."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p03",
+      "kicker": "سباق انتهى",
+      "kicker_en": "A race that ended",
+      "title": "النواة الواحدة بلغت حدّها",
+      "title_en": "The single core stalled",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "في التسعينيات تضاعفت السرعة سنويًا",
+        "ثم توقّف هذا المحور",
+        "فانتقل الموردون إلى النوى"
+      ],
+      "reveal_at": "auto",
+      "narration": "في التسعينيات كانت سرعة المعالج الواحد تتضاعف كل عام تقريبًا. ثم بلغت حدّها في مطلع الألفية، فانتقل الموردون إلى النوى المتعددة. وهي تشغّل مهام متزامنة، لكنها لا تسرّع مهمة واحدة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p04",
+      "kicker": "التوسّع الأفقي",
+      "kicker_en": "Horizontal scaling",
+      "title": "خوادم أكثر لا استعلام أسرع",
+      "title_en": "More servers, same query",
+      "title_px": 72,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خوادم أكثر تعالج طلبات أكثر",
+        "ولا تقصّر زمن استعلام واحد",
+        "فالبحث السريع يحتاج شجرة بحث"
+      ],
+      "reveal_at": "auto",
+      "narration": "والتوسّع الأفقي، أي إضافة خوادم، له الحد نفسه: خوادم أكثر تعالج طلبات أكثر، لكنها لا تقصّر زمن استعلام واحد. ولجعل البحث أسرع تحتاج شجرة بحث فعّالة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p05",
+      "kicker": "أقصر طريق",
+      "kicker_en": "The shortest path",
+      "title": "الفهرس وحده",
+      "title_en": "The index, and nothing else",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "في قواعد SQL وغيرها",
+        "الفهرسة السليمة أقصر طريق",
+        "وهي تستغل النمو اللوغاريتمي"
+      ],
+      "reveal_at": "auto",
+      "narration": "وهذا صحيح في قواعد SQL وفي الأنظمة غير العلائقية أيضًا. فالفهرسة السليمة أفضل طريقة لتقصير زمن الاستجابة، وهي تستغل النمو اللوغاريتمي لشجرة B استغلالًا كاملًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p06",
+      "kicker": "تهاون",
+      "kicker_en": "Careless indexing",
+      "title": "فجوة لا يعوّضها عتاد",
+      "title_en": "A gap hardware cannot close",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرسة تجري عادةً بتهاون",
+        "والأثر يظهر مع الحجم",
+        "ويكاد يستحيل تعويضه"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكن الفهرسة تجري عادةً بتهاون كبير. ويظهر أثر ذلك واضحًا في المخطط السابق: فجوة تتسع مع الحجم، ويكاد يستحيل تعويضها بإضافة عتاد."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p07",
+      "kicker": "وعد التوسّع",
+      "kicker_en": "The scaling promise",
+      "title": "للكتابة غالبًا",
+      "title_en": "Mostly for writes",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أنظمة تدّعي حل كل مشكلة",
+        "لكن التوسّع فيها للكتابة",
+        "وبنموذج اتساق نهائي"
+      ],
+      "reveal_at": "auto",
+      "narration": "وتزعم أنظمة كثيرة من التي تسمّى NoSQL أنها تحلّ كل مشكلات الأداء بالتوسّع الأفقي. لكن هذا التوسّع يقتصر غالبًا على الكتابة، ويُنجز بنموذج اتساق نهائي."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p08",
+      "kicker": "ثمن الاتساق",
+      "kicker_en": "The cost of consistency",
+      "title": "تنسيق بين العُقد",
+      "title_en": "Coordination across nodes",
+      "title_px": 80,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الاتساق الصارم يحتاج تنسيقًا",
+        "فيضيف زمنًا ويقلّل الإتاحة",
+        "والاتساق النهائي يعالج لاحقًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "الاتساق الصارم في نظام موزَّع يحتاج تنسيقًا بين العُقد، فيضيف زمن استجابة ويقلّل الإتاحة. والاتساق النهائي يترك التعارضات لتُعالَج لاحقًا، لا لتُمنع."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p09",
+      "kicker": "تعقيد",
+      "kicker_en": "Complexity adds up",
+      "title": "البنية تتراكم زمنًا",
+      "title_en": "Infrastructure adds latency",
+      "title_px": 80,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "شبكة بين التطبيق والقاعدة",
+        "وربما جدار حماية بينهما",
+        "فتصير الاستجابات أبطأ في الإنتاج"
+      ],
+      "reveal_at": "auto",
+      "narration": "وكلما زاد تعقيد البنية تراكمت أزمنة الاستجابة: شبكة بين التطبيق وقاعدة البيانات، وربما جدار حماية بينهما. ولهذا قد يكون عتاد الإنتاج أبطأ من حاسوبك المحمول."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p10",
+      "kicker": "القرص",
+      "kicker_en": "The disk",
+      "title": "ألف بحث في جملة",
+      "title_en": "A thousand seeks per statement",
+      "title_px": 80,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بضعة أجزاء من الألف لكل بحث",
+        "وأربعة مستويات في شجرة B",
+        "وجملة واحدة قد تثير مئاتها"
+      ],
+      "reveal_at": "auto",
+      "narration": "وثمة زمن آخر: زمن البحث على القرص. وهو صغير في المرة الواحدة، لكن جملة SQL واحدة قد تثير مئات عمليات البحث، خصوصًا عند ربط عدة جداول."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p11",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "الفهرس يشتري الزمن",
+      "title_en": "The index buys the time",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "للأداء بُعدان لا بُعد",
+        "والعتاد يوسّع الإنتاجية",
+        "والفهرس يقصّر الزمن"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: للأداء بُعدان، والعتاد الأكبر يوسّع الإنتاجية ولا يشتري زمن الاستجابة. والفهرس هو ما يشتريه."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p12",
+      "eyebrow": "الفصل التالي",
+      "eyebrow_en": "Next chapter",
+      "title": "عملية الربط",
+      "title_en": "Joins",
+      "title_px": 92,
+      "byline": "الفصل التالي · عملية الربط",
+      "url": "/book/use-the-index-luke/sql-join/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وبهذا نغلق فصل قابلية التوسّع. وفي الفصل التالي ننتقل إلى الربط بين الجداول، حيث تتضاعف عمليات البحث على القرص بسرعة، وتبدأ أزمنة الاستجابة الحقيقية."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "العتاد الأكبر ليس أسرع دائمًا، لكنه يحمل حِملًا أكبر. وهو أشبه بطريق أوسع لا بسيارة أسرع: ممرات أكثر لا تعني قيادة أسرع."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p02",
-   "kicker": "البُعدان",
-   "kicker_en": "The two dimensions",
-   "title": "زمن وإنتاجية",
-   "title_en": "Time and throughput",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "زمن الاستجابة لاستعلام واحد",
-    "والإنتاجية: طلبات في الثانية",
-    "والعتاد يخدم الثاني أكثر"
-   ],
-   "reveal_at": "auto",
-   "narration": "وللأداء بُعدان: زمن استجابة استعلام واحد، والإنتاجية، أي عدد الطلبات التي تُنجز في الثانية. والعتاد الأكبر يخدم البُعد الثاني أكثر من الأول."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p03",
-   "kicker": "سباق انتهى",
-   "kicker_en": "A race that ended",
-   "title": "النواة الواحدة بلغت حدّها",
-   "title_en": "The single core stalled",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "في التسعينيات تضاعفت السرعة سنويًا",
-    "ثم توقّف هذا المحور",
-    "فانتقل الموردون إلى النوى"
-   ],
-   "reveal_at": "auto",
-   "narration": "في التسعينيات كانت سرعة المعالج الواحد تتضاعف كل عام تقريبًا. ثم بلغت حدّها في مطلع الألفية، فانتقل الموردون إلى النوى المتعددة. وهي تشغّل مهام متزامنة، لكنها لا تسرّع مهمة واحدة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p04",
-   "kicker": "التوسّع الأفقي",
-   "kicker_en": "Horizontal scaling",
-   "title": "خوادم أكثر لا استعلام أسرع",
-   "title_en": "More servers, same query",
-   "title_px": 72,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "خوادم أكثر تعالج طلبات أكثر",
-    "ولا تقصّر زمن استعلام واحد",
-    "فالبحث السريع يحتاج شجرة بحث"
-   ],
-   "reveal_at": "auto",
-   "narration": "والتوسّع الأفقي، أي إضافة خوادم، له الحد نفسه: خوادم أكثر تعالج طلبات أكثر، لكنها لا تقصّر زمن استعلام واحد. ولجعل البحث أسرع تحتاج شجرة بحث فعّالة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p05",
-   "kicker": "أقصر طريق",
-   "kicker_en": "The shortest path",
-   "title": "الفهرس وحده",
-   "title_en": "The index, and nothing else",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "في قواعد SQL وغيرها",
-    "الفهرسة السليمة أقصر طريق",
-    "وهي تستغل النمو اللوغاريتمي"
-   ],
-   "reveal_at": "auto",
-   "narration": "وهذا صحيح في قواعد SQL وفي الأنظمة غير العلائقية أيضًا. فالفهرسة السليمة أفضل طريقة لتقصير زمن الاستجابة، وهي تستغل النمو اللوغاريتمي لشجرة B استغلالًا كاملًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p06",
-   "kicker": "تهاون",
-   "kicker_en": "Careless indexing",
-   "title": "فجوة لا يعوّضها عتاد",
-   "title_en": "A gap hardware cannot close",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الفهرسة تجري عادةً بتهاون",
-    "والأثر يظهر مع الحجم",
-    "ويكاد يستحيل تعويضه"
-   ],
-   "reveal_at": "auto",
-   "narration": "لكن الفهرسة تجري عادةً بتهاون كبير. ويظهر أثر ذلك واضحًا في المخطط السابق: فجوة تتسع مع الحجم، ويكاد يستحيل تعويضها بإضافة عتاد."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p07",
-   "kicker": "وعد التوسّع",
-   "kicker_en": "The scaling promise",
-   "title": "للكتابة غالبًا",
-   "title_en": "Mostly for writes",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "أنظمة تدّعي حل كل مشكلة",
-    "لكن التوسّع فيها للكتابة",
-    "وبنموذج اتساق نهائي"
-   ],
-   "reveal_at": "auto",
-   "narration": "وتزعم أنظمة كثيرة من التي تسمّى NoSQL أنها تحلّ كل مشكلات الأداء بالتوسّع الأفقي. لكن هذا التوسّع يقتصر غالبًا على الكتابة، ويُنجز بنموذج اتساق نهائي."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p08",
-   "kicker": "ثمن الاتساق",
-   "kicker_en": "The cost of consistency",
-   "title": "تنسيق بين العُقد",
-   "title_en": "Coordination across nodes",
-   "title_px": 80,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الاتساق الصارم يحتاج تنسيقًا",
-    "فيضيف زمنًا ويقلّل الإتاحة",
-    "والاتساق النهائي يعالج لاحقًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "الاتساق الصارم في نظام موزَّع يحتاج تنسيقًا بين العُقد، فيضيف زمن استجابة ويقلّل الإتاحة. والاتساق النهائي يترك التعارضات لتُعالَج لاحقًا، لا لتُمنع."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p09",
-   "kicker": "تعقيد",
-   "kicker_en": "Complexity adds up",
-   "title": "البنية تتراكم زمنًا",
-   "title_en": "Infrastructure adds latency",
-   "title_px": 80,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "شبكة بين التطبيق والقاعدة",
-    "وربما جدار حماية بينهما",
-    "فتصير الاستجابات أبطأ في الإنتاج"
-   ],
-   "reveal_at": "auto",
-   "narration": "وكلما زاد تعقيد البنية تراكمت أزمنة الاستجابة: شبكة بين التطبيق وقاعدة البيانات، وربما جدار حماية بينهما. ولهذا قد يكون عتاد الإنتاج أبطأ من حاسوبك المحمول."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p10",
-   "kicker": "القرص",
-   "kicker_en": "The disk",
-   "title": "ألف بحث في جملة",
-   "title_en": "A thousand seeks per statement",
-   "title_px": 80,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "بضعة أجزاء من الألف لكل بحث",
-    "وأربعة مستويات في شجرة B",
-    "وجملة واحدة قد تثير مئاتها"
-   ],
-   "reveal_at": "auto",
-   "narration": "وثمة زمن آخر: زمن البحث على القرص. وهو صغير في المرة الواحدة، لكن جملة SQL واحدة قد تثير مئات عمليات البحث، خصوصًا عند ربط عدة جداول."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p11",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "الفهرس يشتري الزمن",
-   "title_en": "The index buys the time",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "للأداء بُعدان لا بُعد",
-    "والعتاد يوسّع الإنتاجية",
-    "والفهرس يقصّر الزمن"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: للأداء بُعدان، والعتاد الأكبر يوسّع الإنتاجية ولا يشتري زمن الاستجابة. والفهرس هو ما يشتريه."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-testing-scalability-response-time-throughput-p12",
-   "eyebrow": "الفصل التالي",
-   "eyebrow_en": "Next chapter",
-   "title": "عملية الربط",
-   "title_en": "Joins",
-   "title_px": 92,
-   "byline": "الفصل التالي · عملية الربط",
-   "url": "/book/use-the-index-luke/sql-join/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وبهذا نغلق فصل قابلية التوسّع. وفي الفصل التالي ننتقل إلى الربط بين الجداول، حيث تتضاعف عمليات البحث على القرص بسرعة، وتبدأ أزمنة الاستجابة الحقيقية."
-  }
- ]
+  ]
 }

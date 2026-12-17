@@ -1,243 +1,243 @@
 {
- "id": "use-the-index-luke/sql-join-hash-join-partial-objects--index",
- "book": "use-the-index-luke",
- "title": "Hash Join (الربط بالتجزئة)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · The join operation (فصلًا فصلًا · عملية الربط)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-join-hash-join-partial-objects--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-join-hash-p01",
-   "eyebrow": "نهج فهرسة مختلف",
-   "eyebrow_en": "A different indexing approach",
-   "title": "الربط بالتجزئة",
-   "title_en": "Hash Join",
-   "title_px": 92,
-   "byline": "جدول تجزئة بدل جولات متكررة",
-   "lede": "والفهرسة هنا للمُسندات المستقلة.",
-   "stats": [
+  "id": "use-the-index-luke/sql-join-hash-join-partial-objects--index",
+  "book": "use-the-index-luke",
+  "title": "Hash Join (الربط بالتجزئة)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "The join operation (عملية الربط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-join-hash-join-partial-objects--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "97%",
-     "label": "تقليص حجم الجدول"
+      "template": "title",
+      "id": "use-the-index-luke-sql-join-hash-p01",
+      "eyebrow": "نهج فهرسة مختلف",
+      "eyebrow_en": "A different indexing approach",
+      "title": "الربط بالتجزئة",
+      "title_en": "Hash Join",
+      "title_px": 92,
+      "byline": "جدول تجزئة بدل جولات متكررة",
+      "lede": "والفهرسة هنا للمُسندات المستقلة.",
+      "stats": [
+        {
+          "value": "97%",
+          "label": "تقليص حجم الجدول"
+        },
+        {
+          "value": "0",
+          "label": "فهرس على مُسندات الربط"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "الربط بالتجزئة يعالج نقطة ضعف الحلقات المتداخلة: كثرة اجتياز شجرة B في الاستعلام الداخلي. فبدلًا من ذلك يحمّل السجلات المرشحة من أحد الطرفين في جدول تجزئة."
     },
     {
-     "value": "0",
-     "label": "فهرس على مُسندات الربط"
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-hash-p02",
+      "kicker": "كيف تعمل",
+      "kicker_en": "How it works",
+      "title": "طرف في الذاكرة",
+      "title_en": "One side in memory",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُحمَّل طرف في جدول تجزئة",
+        "مفتاحه مُسندات الربط",
+        "ثم يُفحص لكل صف"
+      ],
+      "reveal_at": "auto",
+      "narration": "يُحمَّل الطرف الأصغر في جدول تجزئة مفتاحه مُسندات الربط، ثم يُفحص هذا الجدول مقابل كل صف من الطرف الآخر. فتصير التكلفة مسحًا واحدًا لا جولات متكررة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-hash-p03",
+      "kicker": "الفهرسة",
+      "kicker_en": "The indexing",
+      "title": "لا فهرس على الربط",
+      "title_en": "No join-predicate index",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا فهرس على أعمدة الربط",
+        "بل على المُسندات المستقلة",
+        "في بند where وحده"
+      ],
+      "reveal_at": "auto",
+      "narration": "وضبط الربط بالتجزئة يختلف تمامًا: لا حاجة إلى فهرسة أعمدة الربط أصلًا. الفهارس التي تحسّن أداءه هي فهارس المُسندات المستقلة في بند where."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-hash-p04",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "مبيعات ستة أشهر",
+      "title_en": "Six months of sales",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مبيعات ستة أشهر مع الموظف",
+        "والمرشّح على التاريخ",
+        "وهو المستقل الوحيد"
+      ],
+      "reveal_at": "auto",
+      "narration": "في المثال: كل مبيعات الأشهر الستة الماضية مع تفاصيل الموظف. والمرشّح الوحيد المستقل هو التاريخ، لأنه يشير إلى جدول واحد ولا ينتمي إلى مُسندات الربط."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-hash-p05",
+      "kicker": "الخطة",
+      "kicker_en": "The plan",
+      "title": "مسحان ثم فحص",
+      "title_en": "Two scans, then a probe",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مسح كامل للموظفين",
+        "ومسح للمبيعات مع ترشيح",
+        "ثم فحص الجدول لكل صف"
+      ],
+      "reveal_at": "auto",
+      "narration": "في الخطة مسح كامل للموظفين لتحميلهم في جدول التجزئة، ثم مسح للمبيعات يُستبعد فيه ما لا يطابق التاريخ، ثم فحص الجدول لكل صف بقي."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-hash-p06",
+      "kicker": "فهرس التاريخ",
+      "kicker_en": "Indexing the date",
+      "title": "من اثني عشر ألفًا إلى ثلاثة",
+      "title_en": "Twelve thousand down to three",
+      "title_px": 68,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهرس التاريخ يقلّص التكلفة",
+        "والموظفون يبقون بمسح كامل",
+        "فلا مُسند مستقل عليهم"
+      ],
+      "reveal_at": "auto",
+      "narration": "وبإضافة فهرس على عمود التاريخ تنخفض التكلفة من نحو اثني عشر ألفًا إلى ثلاثة آلاف. أما الموظفون فيبقون بمسح كامل، لأن الاستعلام لا يحمل أي مُسند مستقل عليهم."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-hash-p07",
+      "kicker": "تناظر",
+      "kicker_en": "Symmetry",
+      "title": "الترتيب لا يهمّ",
+      "title_en": "Order does not matter",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ترتيب الربط لا يغيّر الفهرسة",
+        "فالفهرس نفسه ينفع من الجهتين",
+        "بخلاف الحلقات المتداخلة"
+      ],
+      "reveal_at": "auto",
+      "narration": "وفهرسة الربط بالتجزئة متناظرة: ترتيب الربط لا يؤثر فيها، ويمكن استخدام الفهرس نفسه لو عُكس الترتيب. وهذا بخلاف الحلقات المتداخلة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-hash-p08",
+      "kicker": "الذاكرة",
+      "kicker_en": "Memory",
+      "title": "الجدول يجب أن يتّسع",
+      "title_en": "The table must fit",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الجدول يجب أن يتّسع في الذاكرة",
+        "فيختار المُحسِّن الطرف الأصغر",
+        "والعبرة بالبصمة لا بالصفوف"
+      ],
+      "reveal_at": "auto",
+      "narration": "والربط بالتجزئة لا يكون مثاليًا إلا إذا اتسع جدول التجزئة في الذاكرة. لذلك يختار المُحسِّن الطرف الأصغر، والعبرة بالبصمة الذاكرية لا بعدد الصفوف."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-hash-p09",
+      "kicker": "التصغير",
+      "kicker_en": "Shrinking it",
+      "title": "أعمدة أقل",
+      "title_en": "Fewer columns",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اختر الأعمدة التي تحتاجها فقط",
+        "من تسعة ميغابايت إلى مئتين وأربعين كيلوبايت",
+        "أي سبعة وتسعين بالمئة أقل"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويمكن تصغير الجدول بأعمدة أقل، فقط الأعمدة التي تحتاجها. وفي هذا المثال نزل من تسعة ميغابايت إلى مئتين وأربعة وثلاثين كيلوبايت، أي سبعة وتسعين بالمئة أقل."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-hash-p10",
+      "kicker": "العقبة",
+      "kicker_en": "The obstacle",
+      "title": "الكائنات الجزئية نادرة",
+      "title_en": "Partial objects are rare",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أدوات الربط ترفض الكائنات الجزئية",
+        "والجلب الكسول تلميح لا ضمان",
+        "وقد يولّد استعلامًا لكل خاصية"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكن اختيار أعمدة أقل صعب مع أدوات الربط الكائنية، فدعم الكائنات الجزئية نادر جدًا. والجلب الكسول تلميح لا ضمان، وقد يولّد استعلامًا لكل سجل ولكل خاصية."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-join-hash-p11",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "صغّر الجدول",
+      "title_en": "Shrink the table",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرس للمُسند المستقل",
+        "والجدول يُصغَّر بأعمدة أقل",
+        "والقيود تحمي افتراضاتك"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: في الربط بالتجزئة افهرس المُسندات المستقلة، وصغّر جدول التجزئة بأعمدة أقل وشروط أضيق. واحمِ افتراضاتك بقيود، لا بالثقة."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-join-hash-p12",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دمج الترتيب",
+      "title_en": "Sort Merge",
+      "title_px": 96,
+      "byline": "الصفحة التالية · دمج الترتيب",
+      "url": "/book/use-the-index-luke/sql-join-sort-merge-join/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "ونختم الفصل بخوارزمية ثالثة: دمج الترتيب، التي تجمع قائمتين مرتّبتين كما يُغلق السحّاب."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "الربط بالتجزئة يعالج نقطة ضعف الحلقات المتداخلة: كثرة اجتياز شجرة B في الاستعلام الداخلي. فبدلًا من ذلك يحمّل السجلات المرشحة من أحد الطرفين في جدول تجزئة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-hash-p02",
-   "kicker": "كيف تعمل",
-   "kicker_en": "How it works",
-   "title": "طرف في الذاكرة",
-   "title_en": "One side in memory",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "يُحمَّل طرف في جدول تجزئة",
-    "مفتاحه مُسندات الربط",
-    "ثم يُفحص لكل صف"
-   ],
-   "reveal_at": "auto",
-   "narration": "يُحمَّل الطرف الأصغر في جدول تجزئة مفتاحه مُسندات الربط، ثم يُفحص هذا الجدول مقابل كل صف من الطرف الآخر. فتصير التكلفة مسحًا واحدًا لا جولات متكررة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-hash-p03",
-   "kicker": "الفهرسة",
-   "kicker_en": "The indexing",
-   "title": "لا فهرس على الربط",
-   "title_en": "No join-predicate index",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "لا فهرس على أعمدة الربط",
-    "بل على المُسندات المستقلة",
-    "في بند where وحده"
-   ],
-   "reveal_at": "auto",
-   "narration": "وضبط الربط بالتجزئة يختلف تمامًا: لا حاجة إلى فهرسة أعمدة الربط أصلًا. الفهارس التي تحسّن أداءه هي فهارس المُسندات المستقلة في بند where."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-hash-p04",
-   "kicker": "المثال",
-   "kicker_en": "The example",
-   "title": "مبيعات ستة أشهر",
-   "title_en": "Six months of sales",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "مبيعات ستة أشهر مع الموظف",
-    "والمرشّح على التاريخ",
-    "وهو المستقل الوحيد"
-   ],
-   "reveal_at": "auto",
-   "narration": "في المثال: كل مبيعات الأشهر الستة الماضية مع تفاصيل الموظف. والمرشّح الوحيد المستقل هو التاريخ، لأنه يشير إلى جدول واحد ولا ينتمي إلى مُسندات الربط."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-hash-p05",
-   "kicker": "الخطة",
-   "kicker_en": "The plan",
-   "title": "مسحان ثم فحص",
-   "title_en": "Two scans, then a probe",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "مسح كامل للموظفين",
-    "ومسح للمبيعات مع ترشيح",
-    "ثم فحص الجدول لكل صف"
-   ],
-   "reveal_at": "auto",
-   "narration": "في الخطة مسح كامل للموظفين لتحميلهم في جدول التجزئة، ثم مسح للمبيعات يُستبعد فيه ما لا يطابق التاريخ، ثم فحص الجدول لكل صف بقي."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-hash-p06",
-   "kicker": "فهرس التاريخ",
-   "kicker_en": "Indexing the date",
-   "title": "من اثني عشر ألفًا إلى ثلاثة",
-   "title_en": "Twelve thousand down to three",
-   "title_px": 68,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "فهرس التاريخ يقلّص التكلفة",
-    "والموظفون يبقون بمسح كامل",
-    "فلا مُسند مستقل عليهم"
-   ],
-   "reveal_at": "auto",
-   "narration": "وبإضافة فهرس على عمود التاريخ تنخفض التكلفة من نحو اثني عشر ألفًا إلى ثلاثة آلاف. أما الموظفون فيبقون بمسح كامل، لأن الاستعلام لا يحمل أي مُسند مستقل عليهم."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-hash-p07",
-   "kicker": "تناظر",
-   "kicker_en": "Symmetry",
-   "title": "الترتيب لا يهمّ",
-   "title_en": "Order does not matter",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ترتيب الربط لا يغيّر الفهرسة",
-    "فالفهرس نفسه ينفع من الجهتين",
-    "بخلاف الحلقات المتداخلة"
-   ],
-   "reveal_at": "auto",
-   "narration": "وفهرسة الربط بالتجزئة متناظرة: ترتيب الربط لا يؤثر فيها، ويمكن استخدام الفهرس نفسه لو عُكس الترتيب. وهذا بخلاف الحلقات المتداخلة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-hash-p08",
-   "kicker": "الذاكرة",
-   "kicker_en": "Memory",
-   "title": "الجدول يجب أن يتّسع",
-   "title_en": "The table must fit",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الجدول يجب أن يتّسع في الذاكرة",
-    "فيختار المُحسِّن الطرف الأصغر",
-    "والعبرة بالبصمة لا بالصفوف"
-   ],
-   "reveal_at": "auto",
-   "narration": "والربط بالتجزئة لا يكون مثاليًا إلا إذا اتسع جدول التجزئة في الذاكرة. لذلك يختار المُحسِّن الطرف الأصغر، والعبرة بالبصمة الذاكرية لا بعدد الصفوف."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-hash-p09",
-   "kicker": "التصغير",
-   "kicker_en": "Shrinking it",
-   "title": "أعمدة أقل",
-   "title_en": "Fewer columns",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "اختر الأعمدة التي تحتاجها فقط",
-    "من تسعة ميغابايت إلى مئتين وأربعين كيلوبايت",
-    "أي سبعة وتسعين بالمئة أقل"
-   ],
-   "reveal_at": "auto",
-   "narration": "ويمكن تصغير الجدول بأعمدة أقل، فقط الأعمدة التي تحتاجها. وفي هذا المثال نزل من تسعة ميغابايت إلى مئتين وأربعة وثلاثين كيلوبايت، أي سبعة وتسعين بالمئة أقل."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-hash-p10",
-   "kicker": "العقبة",
-   "kicker_en": "The obstacle",
-   "title": "الكائنات الجزئية نادرة",
-   "title_en": "Partial objects are rare",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "أدوات الربط ترفض الكائنات الجزئية",
-    "والجلب الكسول تلميح لا ضمان",
-    "وقد يولّد استعلامًا لكل خاصية"
-   ],
-   "reveal_at": "auto",
-   "narration": "لكن اختيار أعمدة أقل صعب مع أدوات الربط الكائنية، فدعم الكائنات الجزئية نادر جدًا. والجلب الكسول تلميح لا ضمان، وقد يولّد استعلامًا لكل سجل ولكل خاصية."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-join-hash-p11",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "صغّر الجدول",
-   "title_en": "Shrink the table",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الفهرس للمُسند المستقل",
-    "والجدول يُصغَّر بأعمدة أقل",
-    "والقيود تحمي افتراضاتك"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: في الربط بالتجزئة افهرس المُسندات المستقلة، وصغّر جدول التجزئة بأعمدة أقل وشروط أضيق. واحمِ افتراضاتك بقيود، لا بالثقة."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-join-hash-p12",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "دمج الترتيب",
-   "title_en": "Sort Merge",
-   "title_px": 96,
-   "byline": "الصفحة التالية · دمج الترتيب",
-   "url": "/book/use-the-index-luke/sql-join-sort-merge-join/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "ونختم الفصل بخوارزمية ثالثة: دمج الترتيب، التي تجمع قائمتين مرتّبتين كما يُغلق السحّاب."
-  }
- ]
+  ]
 }

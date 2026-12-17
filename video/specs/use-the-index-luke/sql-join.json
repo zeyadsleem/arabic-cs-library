@@ -1,189 +1,189 @@
 {
- "id": "use-the-index-luke/sql-join--index",
- "book": "use-the-index-luke",
- "title": "The Join Operation (عملية الربط)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · The join operation (فصلًا فصلًا · عملية الربط)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-join--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-join-p01",
-   "eyebrow": "الفصل الرابع",
-   "eyebrow_en": "The join chapter",
-   "title": "عملية الربط",
-   "title_en": "The Join Operation",
-   "title_px": 96,
-   "byline": "من نموذج مُطبَّع إلى صيغة للقراءة",
-   "lede": "والربط حسّاس لزمن البحث على القرص.",
-   "stats": [
+  "id": "use-the-index-luke/sql-join--index",
+  "book": "use-the-index-luke",
+  "title": "The Join Operation (عملية الربط)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "The join operation (عملية الربط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-join--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "خوارزميات شائعة"
+      "template": "title",
+      "id": "use-the-index-luke-sql-join-p01",
+      "eyebrow": "الفصل الرابع",
+      "eyebrow_en": "The join chapter",
+      "title": "عملية الربط",
+      "title_en": "The Join Operation",
+      "title_px": 96,
+      "byline": "من نموذج مُطبَّع إلى صيغة للقراءة",
+      "lede": "والربط حسّاس لزمن البحث على القرص.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "خوارزميات شائعة"
+        },
+        {
+          "value": "2",
+          "label": "جدولان في المرة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "الربط يحوّل البيانات من نموذج مُطبَّع إلى صيغة غير مُطبَّعة تخدم غرضًا معالجيًا محددًا. وهو حسّاس بوجه خاص لزمن البحث على القرص، لأنه يجمع شذرات بيانات متفرقة."
     },
     {
-     "value": "2",
-     "label": "جدولان في المرة"
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-p02",
+      "kicker": "لماذا يبطؤ",
+      "kicker_en": "Why joins are slow",
+      "title": "شذرات متفرقة",
+      "title_en": "Scattered fragments",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يقرأ الربط من مكانين",
+        "فتتضاعف عمليات البحث",
+        "والفهرس يبقى الحل"
+      ],
+      "reveal_at": "auto",
+      "narration": "الربط يقرأ من مكانين في الوقت نفسه، فتتضاعف عمليات البحث على القرص. والفهرسة السليمة تبقى أفضل حل، لكن الفهرس الصحيح يعتمد على الخوارزمية."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-p03",
+      "kicker": "الخوارزميات",
+      "kicker_en": "The algorithms",
+      "title": "ثلاث خوارزميات",
+      "title_en": "Three ways to join",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الحلقات المتداخلة",
+        "الربط بالتجزئة",
+        "وربط الدمج بالترتيب"
+      ],
+      "reveal_at": "auto",
+      "narration": "هناك ثلاث خوارزميات شائعة: الحلقات المتداخلة، والربط بالتجزئة، وربط الدمج بالترتيب. ولكل واحدة فهرسة تناسبها، وهذا ما يقرر أي فهرس تحتاج."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-p04",
+      "kicker": "قاعدة مشتركة",
+      "kicker_en": "A shared rule",
+      "title": "جدولان في المرة",
+      "title_en": "Two tables at a time",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل خوارزمية تعالج جدولين",
+        "فالزيادة تحتاج خطوات",
+        "ونتيجة وسيطة بينها"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكن هناك أمرًا مشتركًا بينها كلها: كل خوارزمية تعالج جدولين فقط في المرة الواحدة. فاستعلام بثلاثة جداول يحتاج خطوتين، ونتيجة وسيطة تُربط بما بعدها."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-p05",
+      "kicker": "التدفّق",
+      "kicker_en": "Pipelining",
+      "title": "لا تُخزَّن النتيجة",
+      "title_en": "Nothing is materialized",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "النتيجة الوسيطة لا تُخزَّن",
+        "بل تُمرَّر صفًا بصف",
+        "فتقلّ الذاكرة المطلوبة"
+      ],
+      "reveal_at": "auto",
+      "narration": "والنتيجة الوسيطة لا يجب أن تُخزَّن كاملة. فقواعد البيانات تمرّر كل صف فورًا إلى الربط التالي، وهذا ما يسمّى التدفّق، ويقلّل استهلاك الذاكرة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-p06",
+      "kicker": "الترتيب",
+      "kicker_en": "The join order",
+      "title": "لا يغيّر النتيجة",
+      "title_en": "Same answer, other cost",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الترتيب لا يغيّر النتيجة",
+        "لكنه يغيّر الأداء",
+        "فيقيّم المُحسِّن التبديلات"
+      ],
+      "reveal_at": "auto",
+      "narration": "وترتيب الربط لا يغيّر النتيجة النهائية، لكنه يغيّر الأداء. لذلك يقيّم المُحسِّن كل تبديلات الترتيب الممكنة ويختار أفضلها."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-p07",
+      "kicker": "نمو مضروب",
+      "kicker_en": "Factorial growth",
+      "title": "الخطط تتكاثر",
+      "title_en": "The plans multiply",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كلما زادت الجداول زادت الخطط",
+        "والعدد ينمو نموًا مضروبًا",
+        "فتصير الجملة نفسها مشكلة"
+      ],
+      "reveal_at": "auto",
+      "narration": "وكلما زاد عدد الجداول زاد عدد الخطط المطلوب تقييمها، بنمو مضروب. وقد تصبح جملة معقدة مشكلة أداء لمجرد تحسينها، وهنا تصير وسائط الربط أهم."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-join-p08",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "الفهرس يتبع الخوارزمية",
+      "title_en": "The index follows the algorithm",
+      "title_px": 80,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الخوارزمية تحدّد الفهرس",
+        "والترتيب قرار المُحسِّن",
+        "ووسائط الربط تثبّت الخطة"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: الفهرس الصحيح يتبع الخوارزمية التي يستخدمها الاستعلام، والترتيب قرار المُحسِّن، ووسائط الربط تثبّت الخطة بدل أن تُبنى في كل مرة."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-join-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحلقات المتداخلة",
+      "title_en": "Nested Loops",
+      "title_px": 88,
+      "byline": "الصفحة التالية · الحلقات المتداخلة",
+      "url": "/book/use-the-index-luke/sql-join-nested-loops-join-n1-problem/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "ونبدأ بأشهر الخوارزميات وأكثرها ظهورًا في أخطاء التطبيقات: الحلقات المتداخلة، ومشكلة الاستعلامات المتكررة التي تنتج عنها في أدوات الربط الكائنية."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "الربط يحوّل البيانات من نموذج مُطبَّع إلى صيغة غير مُطبَّعة تخدم غرضًا معالجيًا محددًا. وهو حسّاس بوجه خاص لزمن البحث على القرص، لأنه يجمع شذرات بيانات متفرقة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-p02",
-   "kicker": "لماذا يبطؤ",
-   "kicker_en": "Why joins are slow",
-   "title": "شذرات متفرقة",
-   "title_en": "Scattered fragments",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "يقرأ الربط من مكانين",
-    "فتتضاعف عمليات البحث",
-    "والفهرس يبقى الحل"
-   ],
-   "reveal_at": "auto",
-   "narration": "الربط يقرأ من مكانين في الوقت نفسه، فتتضاعف عمليات البحث على القرص. والفهرسة السليمة تبقى أفضل حل، لكن الفهرس الصحيح يعتمد على الخوارزمية."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-p03",
-   "kicker": "الخوارزميات",
-   "kicker_en": "The algorithms",
-   "title": "ثلاث خوارزميات",
-   "title_en": "Three ways to join",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الحلقات المتداخلة",
-    "الربط بالتجزئة",
-    "وربط الدمج بالترتيب"
-   ],
-   "reveal_at": "auto",
-   "narration": "هناك ثلاث خوارزميات شائعة: الحلقات المتداخلة، والربط بالتجزئة، وربط الدمج بالترتيب. ولكل واحدة فهرسة تناسبها، وهذا ما يقرر أي فهرس تحتاج."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-p04",
-   "kicker": "قاعدة مشتركة",
-   "kicker_en": "A shared rule",
-   "title": "جدولان في المرة",
-   "title_en": "Two tables at a time",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "كل خوارزمية تعالج جدولين",
-    "فالزيادة تحتاج خطوات",
-    "ونتيجة وسيطة بينها"
-   ],
-   "reveal_at": "auto",
-   "narration": "لكن هناك أمرًا مشتركًا بينها كلها: كل خوارزمية تعالج جدولين فقط في المرة الواحدة. فاستعلام بثلاثة جداول يحتاج خطوتين، ونتيجة وسيطة تُربط بما بعدها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-p05",
-   "kicker": "التدفّق",
-   "kicker_en": "Pipelining",
-   "title": "لا تُخزَّن النتيجة",
-   "title_en": "Nothing is materialized",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "النتيجة الوسيطة لا تُخزَّن",
-    "بل تُمرَّر صفًا بصف",
-    "فتقلّ الذاكرة المطلوبة"
-   ],
-   "reveal_at": "auto",
-   "narration": "والنتيجة الوسيطة لا يجب أن تُخزَّن كاملة. فقواعد البيانات تمرّر كل صف فورًا إلى الربط التالي، وهذا ما يسمّى التدفّق، ويقلّل استهلاك الذاكرة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-p06",
-   "kicker": "الترتيب",
-   "kicker_en": "The join order",
-   "title": "لا يغيّر النتيجة",
-   "title_en": "Same answer, other cost",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الترتيب لا يغيّر النتيجة",
-    "لكنه يغيّر الأداء",
-    "فيقيّم المُحسِّن التبديلات"
-   ],
-   "reveal_at": "auto",
-   "narration": "وترتيب الربط لا يغيّر النتيجة النهائية، لكنه يغيّر الأداء. لذلك يقيّم المُحسِّن كل تبديلات الترتيب الممكنة ويختار أفضلها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-p07",
-   "kicker": "نمو مضروب",
-   "kicker_en": "Factorial growth",
-   "title": "الخطط تتكاثر",
-   "title_en": "The plans multiply",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "كلما زادت الجداول زادت الخطط",
-    "والعدد ينمو نموًا مضروبًا",
-    "فتصير الجملة نفسها مشكلة"
-   ],
-   "reveal_at": "auto",
-   "narration": "وكلما زاد عدد الجداول زاد عدد الخطط المطلوب تقييمها، بنمو مضروب. وقد تصبح جملة معقدة مشكلة أداء لمجرد تحسينها، وهنا تصير وسائط الربط أهم."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-join-p08",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "الفهرس يتبع الخوارزمية",
-   "title_en": "The index follows the algorithm",
-   "title_px": 80,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الخوارزمية تحدّد الفهرس",
-    "والترتيب قرار المُحسِّن",
-    "ووسائط الربط تثبّت الخطة"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: الفهرس الصحيح يتبع الخوارزمية التي يستخدمها الاستعلام، والترتيب قرار المُحسِّن، ووسائط الربط تثبّت الخطة بدل أن تُبنى في كل مرة."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-join-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الحلقات المتداخلة",
-   "title_en": "Nested Loops",
-   "title_px": 88,
-   "byline": "الصفحة التالية · الحلقات المتداخلة",
-   "url": "/book/use-the-index-luke/sql-join-nested-loops-join-n1-problem/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "ونبدأ بأشهر الخوارزميات وأكثرها ظهورًا في أخطاء التطبيقات: الحلقات المتداخلة، ومشكلة الاستعلامات المتكررة التي تنتج عنها في أدوات الربط الكائنية."
-  }
- ]
+  ]
 }

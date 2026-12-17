@@ -1,154 +1,154 @@
 {
- "id": "use-the-index-luke/sql-where-clause-obfuscation--index",
- "book": "use-the-index-luke",
- "title": "Obfuscated Conditions (الشروط المُعتَّمة)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Obfuscated conditions (فصلًا فصلًا · الشروط المُعتَّمة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.611
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-obfuscation--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-p01",
-   "eyebrow": "أنماط مضادة",
-   "eyebrow_en": "Anti-patterns",
-   "title": "الشروط المُعتَّمة",
-   "title_en": "Obfuscated Conditions",
-   "title_px": 88,
-   "byline": "خمس طرق شائعة لإخفاء العمود عن الفهرس",
-   "lede": "النتيجة صحيحة، والثمن في الزمن وحده.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-obfuscation--index",
+  "book": "use-the-index-luke",
+  "title": "Obfuscated Conditions (الشروط المُعتَّمة)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Obfuscated conditions (الشروط المُعتَّمة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.611
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-obfuscation--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "5",
-     "label": "أنماط مضادة"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-p01",
+      "eyebrow": "أنماط مضادة",
+      "eyebrow_en": "Anti-patterns",
+      "title": "الشروط المُعتَّمة",
+      "title_en": "Obfuscated Conditions",
+      "title_px": 88,
+      "byline": "خمس طرق شائعة لإخفاء العمود عن الفهرس",
+      "lede": "النتيجة صحيحة، والثمن في الزمن وحده.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "أنماط مضادة"
+        },
+        {
+          "value": "1",
+          "label": "نتيجة واحدة: فهرس معطّل"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "تعرض الأقسام التالية طرقًا شائعة لتعتيم الشروط. والشروط المُعتَّمة هي بنود where تُصاغ بطريقة تمنع الاستخدام السليم للفهرس. وهذا القسم مجموعة أنماط مضادة ينبغي لكل مطوّر أن يعرفها."
     },
     {
-     "value": "1",
-     "label": "نتيجة واحدة: فهرس معطّل"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "خطأ في الشكل لا في المنطق",
+      "title_en": "Wrong in shape, right in logic",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بند where يُصاغ فيمنع الفهرس",
+        "والنتيجة صحيحة تمامًا",
+        "والثمن يظهر في الزمن وحده"
+      ],
+      "reveal_at": "auto",
+      "narration": "التعتيم ليس خطأً في المنطق، بل في الشكل: البند يعطي النتيجة الصحيحة، لكنه يمنع الفهرس من العمل. والثمن يظهر في الزمن وحده، لا في الصفوف."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-p03",
+      "kicker": "الأنماط",
+      "kicker_en": "The five shapes",
+      "title": "خمسة أنماط",
+      "title_en": "Five anti-patterns",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التواريخ: انتبه لأنواع التاريخ",
+        "السلاسل الرقمية: لا تخلط الأنواع",
+        "دمج الأعمدة، والمنطق الذكي، والرياضيات"
+      ],
+      "reveal_at": "auto",
+      "narration": "والأنماط خمسة: التواريخ، حيث يجب الانتباه إلى أنواع التاريخ. والسلاسل الرقمية، حيث لا تُخلط الأنواع. ثم دمج الأعمدة، والمنطق الذكي، وأخيرًا الرياضيات."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-p04",
+      "kicker": "لماذا تتكرّر",
+      "kicker_en": "Why it keeps happening",
+      "title": "تبدو سليمة تمامًا",
+      "title_en": "It looks perfectly fine",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تُكتب بنيّة حسنة",
+        "ولا تُفسد النتيجة أبدًا",
+        "ويعاقب عليها الأداء وحده"
+      ],
+      "reveal_at": "auto",
+      "narration": "وهذه الأنماط تتكرّر لأنها تبدو سليمة تمامًا وتُكتب بنيّة حسنة. وهي لا تُفسد النتيجة أبدًا، بل يعاقب عليها الأداء وحده، فلا يلاحظها أحد قبل أن يكبر الجدول."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-p05",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "اترك العمود مكشوفًا",
+      "title_en": "Leave the column bare",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الدوال على الطرف الآخر لا على العمود",
+        "وإن لزم تعبير، فافهرسه هو",
+        "ولا تُخفِ العمود خلف عملية"
+      ],
+      "reveal_at": "auto",
+      "narration": "والقاعدة العامة واحدة: اترك العمود مكشوفًا في البند، وضع الدوال على الطرف الآخر لا على العمود. وإن لزم تعبير، فافهرس التعبير نفسه."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-p06",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "الفهرس يقرأ الشكل",
+      "title_en": "The index reads the shape",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "النتيجة الصحيحة ليست دليلًا على شيء",
+        "والفهرس يقرأ الشكل لا النيّة",
+        "ولكل نمط هنا بديل أفضل"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: النتيجة الصحيحة ليست دليلًا على شيء. والفهرس يقرأ الشكل لا النيّة. ولكل نمط في هذا القسم بديل أفضل، وسنراه واحدًا واحدًا."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أنواع التاريخ",
+      "title_en": "Date Types",
+      "title_px": 100,
+      "byline": "الصفحة التالية · أنواع التاريخ",
+      "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-dates/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "ونبدأ بأكثرها شيوعًا: التواريخ، وحيث تختفي الدالة على العمود."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "تعرض الأقسام التالية طرقًا شائعة لتعتيم الشروط. والشروط المُعتَّمة هي بنود where تُصاغ بطريقة تمنع الاستخدام السليم للفهرس. وهذا القسم مجموعة أنماط مضادة ينبغي لكل مطوّر أن يعرفها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-p02",
-   "kicker": "التعريف",
-   "kicker_en": "The definition",
-   "title": "خطأ في الشكل لا في المنطق",
-   "title_en": "Wrong in shape, right in logic",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "بند where يُصاغ فيمنع الفهرس",
-    "والنتيجة صحيحة تمامًا",
-    "والثمن يظهر في الزمن وحده"
-   ],
-   "reveal_at": "auto",
-   "narration": "التعتيم ليس خطأً في المنطق، بل في الشكل: البند يعطي النتيجة الصحيحة، لكنه يمنع الفهرس من العمل. والثمن يظهر في الزمن وحده، لا في الصفوف."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-p03",
-   "kicker": "الأنماط",
-   "kicker_en": "The five shapes",
-   "title": "خمسة أنماط",
-   "title_en": "Five anti-patterns",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "التواريخ: انتبه لأنواع التاريخ",
-    "السلاسل الرقمية: لا تخلط الأنواع",
-    "دمج الأعمدة، والمنطق الذكي، والرياضيات"
-   ],
-   "reveal_at": "auto",
-   "narration": "والأنماط خمسة: التواريخ، حيث يجب الانتباه إلى أنواع التاريخ. والسلاسل الرقمية، حيث لا تُخلط الأنواع. ثم دمج الأعمدة، والمنطق الذكي، وأخيرًا الرياضيات."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-p04",
-   "kicker": "لماذا تتكرّر",
-   "kicker_en": "Why it keeps happening",
-   "title": "تبدو سليمة تمامًا",
-   "title_en": "It looks perfectly fine",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "تُكتب بنيّة حسنة",
-    "ولا تُفسد النتيجة أبدًا",
-    "ويعاقب عليها الأداء وحده"
-   ],
-   "reveal_at": "auto",
-   "narration": "وهذه الأنماط تتكرّر لأنها تبدو سليمة تمامًا وتُكتب بنيّة حسنة. وهي لا تُفسد النتيجة أبدًا، بل يعاقب عليها الأداء وحده، فلا يلاحظها أحد قبل أن يكبر الجدول."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-p05",
-   "kicker": "القاعدة",
-   "kicker_en": "The rule",
-   "title": "اترك العمود مكشوفًا",
-   "title_en": "Leave the column bare",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الدوال على الطرف الآخر لا على العمود",
-    "وإن لزم تعبير، فافهرسه هو",
-    "ولا تُخفِ العمود خلف عملية"
-   ],
-   "reveal_at": "auto",
-   "narration": "والقاعدة العامة واحدة: اترك العمود مكشوفًا في البند، وضع الدوال على الطرف الآخر لا على العمود. وإن لزم تعبير، فافهرس التعبير نفسه."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-p06",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "الفهرس يقرأ الشكل",
-   "title_en": "The index reads the shape",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "النتيجة الصحيحة ليست دليلًا على شيء",
-    "والفهرس يقرأ الشكل لا النيّة",
-    "ولكل نمط هنا بديل أفضل"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: النتيجة الصحيحة ليست دليلًا على شيء. والفهرس يقرأ الشكل لا النيّة. ولكل نمط في هذا القسم بديل أفضل، وسنراه واحدًا واحدًا."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أنواع التاريخ",
-   "title_en": "Date Types",
-   "title_px": 100,
-   "byline": "الصفحة التالية · أنواع التاريخ",
-   "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-dates/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "ونبدأ بأكثرها شيوعًا: التواريخ، وحيث تختفي الدالة على العمود."
-  }
- ]
+  ]
 }

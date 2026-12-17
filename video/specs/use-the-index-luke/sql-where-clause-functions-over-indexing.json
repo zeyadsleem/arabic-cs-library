@@ -1,173 +1,173 @@
 {
- "id": "use-the-index-luke/sql-where-clause-functions-over-indexing--index",
- "book": "use-the-index-luke",
- "title": "Over-Indexing (الإفراط في الفهرسة)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Over-indexing (فصلًا فصلًا · الإفراط في الفهرسة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.176
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-functions-over-indexing--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p01",
-   "eyebrow": "الحد الآخر",
-   "eyebrow_en": "The other extreme",
-   "title": "الإفراط في الفهرسة",
-   "title_en": "Over-Indexing",
-   "title_px": 108,
-   "byline": "الفهرس الذي لا تحتاجه، تدفع ثمنه في كل تعديل",
-   "lede": "فهرسة كل شيء آخر ما ينبغي أن تفعله.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-functions-over-indexing--index",
+  "book": "use-the-index-luke",
+  "title": "Over-Indexing (الإفراط في الفهرسة)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Over-indexing (الإفراط في الفهرسة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.176
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-functions-over-indexing--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "فهرسان لسطر واحد"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p01",
+      "eyebrow": "الحد الآخر",
+      "eyebrow_en": "The other extreme",
+      "title": "الإفراط في الفهرسة",
+      "title_en": "Over-Indexing",
+      "title_px": 108,
+      "byline": "الفهرس الذي لا تحتاجه، تدفع ثمنه في كل تعديل",
+      "lede": "فهرسة كل شيء آخر ما ينبغي أن تفعله.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "فهرسان لسطر واحد"
+        },
+        {
+          "value": "1",
+          "label": "فهرس كان يكفي"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "إذا كانت الفهرسة القائمة على الدوال جديدة عليك، فقد تغريك فكرة فهرسة كل شيء. لكن هذا آخر ما ينبغي أن تفعله، والسبب أن كل فهرس يسبّب صيانة مستمرة."
     },
     {
-     "value": "1",
-     "label": "فهرس كان يكفي"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p02",
+      "kicker": "الثمن",
+      "kicker_en": "The price",
+      "title": "لكل فهرس صيانة",
+      "title_en": "Every index costs upkeep",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 22,
+      "items": [
+        "كل فهرس يُصان عند كل إدراج وتحديث وحذف",
+        "والفهارس القائمة على الدوال تزيد الأمر سوءًا",
+        "لأنها تجعل الفهارس المكرّرة سهلة جدًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "كل فهرس يُصان عند كل إدراج وتحديث وحذف. والفهارس القائمة على الدوال تزيد الأمر سوءًا، لأنها تجعل إنشاء فهارس مكرّرة سهلاً جدًا بلا أن تنتبه."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p03",
+      "kicker": "المثال",
+      "kicker_en": "The same search, again",
+      "title": "دالة أخرى، بحث آخر",
+      "title_en": "The same query, written twice",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "النتيجة نفسها، والتعبير مختلف"
+      ],
+      "code": "SELECT first_name, last_name, phone_number\n  FROM employees\n WHERE LOWER(last_name) = LOWER('winand')",
+      "code_caption": "فهرس UPPER لا يخدم هذا الاستعلام",
+      "reveal_at": "auto",
+      "narration": "نفس البحث السابق يمكن كتابته بدالة LOWER بدل UPPER. وهو صحيح، ويعطي النتيجة نفسها. لكن فهرسًا واحدًا على UPPER لا يخدم هذا الاستعلام، فتضيف فهرسًا ثانيًا على LOWER.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p04",
+      "kicker": "العاقبة",
+      "kicker_en": "The consequence",
+      "title": "فهرسان مقابل كل كتابة",
+      "title_en": "Two indexes, every write",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهرس على UPPER وفهرس على LOWER",
+        "وكل إدراج يكتب في الاثنين",
+        "ولكي يكفي واحد: استخدم الدالة نفسها دائمًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "فوجود الفهرس الثاني يعني أن على قاعدة البيانات صيانة فهرسين مقابل كل جملة إدراج وتحديث وحذف. ولكي يكفي فهرس واحد، ينبغي أن تستخدم الدالة نفسها باستمرار في كل تطبيقك."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p05",
+      "kicker": "النصيحة",
+      "kicker_en": "The advice",
+      "title": "وحّد مسار الوصول",
+      "title_en": "One path, one index",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ففهرس واحد يخدم عدة استعلامات",
+        "واحرص على فهرسة البيانات الأصلية",
+        "فهي غالبًا أنفع ما يوضع في الفهرس"
+      ],
+      "reveal_at": "auto",
+      "narration": "والنصيحة العملية أن توحّد مسار الوصول، بحيث يستطيع فهرس واحد خدمة عدة استعلامات. واحرص دائمًا على فهرسة البيانات الأصلية، فهي غالبًا أنفع معلومات يمكن وضعها في فهرس."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p06",
+      "kicker": "تحذير",
+      "kicker_en": "Watch the ORMs",
+      "title": "فهارس لا تعرف مصدرها",
+      "title_en": "Indexes you did not write",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أدوات ORM تستخدم UPPER و LOWER ضمنيًا",
+        "مثل Hibernate الذي يحقن LOWER",
+        "فتظهر فهارس لم تكتبها أنت"
+      ],
+      "reveal_at": "auto",
+      "narration": "وانتبه إلى أدوات ORM: فهي أحيانًا تستخدم UPPER و LOWER دون علم المطوّر، مثل Hibernate الذي يحقن LOWER ضمنيًا في البحث غير الحسّاس. فتصير عندك فهارس لا تعرف من أين جاءت."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p07",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "الفهرس يوفّر قراءة ويأخذ كتابة",
+      "title_en": "Cheaper reads, dearer writes",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل فهرس يوفّر وقت القراءة ويأخذ من وقت الكتابة",
+        "وكل فهرس مكرّر صيانة تدفعها مرتين",
+        "فاحسب الثمن قبل أن تنشئ، لا بعده"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: الفهرس يوفّر وقت القراءة ويأخذ من وقت الكتابة. وكل فهرس مكرّر صيانة تدفعها مرتين. فاحسب الثمن قبل أن تنشئ، لا بعده."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الاستعلامات ذات المعاملات",
+      "title_en": "Parameterized Queries",
+      "title_px": 88,
+      "byline": "الصفحة التالية · الاستعلامات ذات المعاملات",
+      "url": "/book/use-the-index-luke/sql-where-clause-bind-parameters/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى وسائط الربط: كيف تمرّر القيم دون أن تكتبها في الجملة، وما علاقة ذلك بالأمان وبخطة التنفيذ."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "إذا كانت الفهرسة القائمة على الدوال جديدة عليك، فقد تغريك فكرة فهرسة كل شيء. لكن هذا آخر ما ينبغي أن تفعله، والسبب أن كل فهرس يسبّب صيانة مستمرة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p02",
-   "kicker": "الثمن",
-   "kicker_en": "The price",
-   "title": "لكل فهرس صيانة",
-   "title_en": "Every index costs upkeep",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 22,
-   "items": [
-    "كل فهرس يُصان عند كل إدراج وتحديث وحذف",
-    "والفهارس القائمة على الدوال تزيد الأمر سوءًا",
-    "لأنها تجعل الفهارس المكرّرة سهلة جدًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "كل فهرس يُصان عند كل إدراج وتحديث وحذف. والفهارس القائمة على الدوال تزيد الأمر سوءًا، لأنها تجعل إنشاء فهارس مكرّرة سهلاً جدًا بلا أن تنتبه."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p03",
-   "kicker": "المثال",
-   "kicker_en": "The same search, again",
-   "title": "دالة أخرى، بحث آخر",
-   "title_en": "The same query, written twice",
-   "title_px": 84,
-   "item_px": 32,
-   "item_pad": 14,
-   "items": [
-    "النتيجة نفسها، والتعبير مختلف"
-   ],
-   "code": "SELECT first_name, last_name, phone_number\n  FROM employees\n WHERE LOWER(last_name) = LOWER('winand')",
-   "code_caption": "فهرس UPPER لا يخدم هذا الاستعلام",
-   "reveal_at": "auto",
-   "narration": "نفس البحث السابق يمكن كتابته بدالة LOWER بدل UPPER. وهو صحيح، ويعطي النتيجة نفسها. لكن فهرسًا واحدًا على UPPER لا يخدم هذا الاستعلام، فتضيف فهرسًا ثانيًا على LOWER.",
-   "extra_css": ".code pre{font-size:24px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p04",
-   "kicker": "العاقبة",
-   "kicker_en": "The consequence",
-   "title": "فهرسان مقابل كل كتابة",
-   "title_en": "Two indexes, every write",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "فهرس على UPPER وفهرس على LOWER",
-    "وكل إدراج يكتب في الاثنين",
-    "ولكي يكفي واحد: استخدم الدالة نفسها دائمًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "فوجود الفهرس الثاني يعني أن على قاعدة البيانات صيانة فهرسين مقابل كل جملة إدراج وتحديث وحذف. ولكي يكفي فهرس واحد، ينبغي أن تستخدم الدالة نفسها باستمرار في كل تطبيقك."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p05",
-   "kicker": "النصيحة",
-   "kicker_en": "The advice",
-   "title": "وحّد مسار الوصول",
-   "title_en": "One path, one index",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ففهرس واحد يخدم عدة استعلامات",
-    "واحرص على فهرسة البيانات الأصلية",
-    "فهي غالبًا أنفع ما يوضع في الفهرس"
-   ],
-   "reveal_at": "auto",
-   "narration": "والنصيحة العملية أن توحّد مسار الوصول، بحيث يستطيع فهرس واحد خدمة عدة استعلامات. واحرص دائمًا على فهرسة البيانات الأصلية، فهي غالبًا أنفع معلومات يمكن وضعها في فهرس."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p06",
-   "kicker": "تحذير",
-   "kicker_en": "Watch the ORMs",
-   "title": "فهارس لا تعرف مصدرها",
-   "title_en": "Indexes you did not write",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "أدوات ORM تستخدم UPPER و LOWER ضمنيًا",
-    "مثل Hibernate الذي يحقن LOWER",
-    "فتظهر فهارس لم تكتبها أنت"
-   ],
-   "reveal_at": "auto",
-   "narration": "وانتبه إلى أدوات ORM: فهي أحيانًا تستخدم UPPER و LOWER دون علم المطوّر، مثل Hibernate الذي يحقن LOWER ضمنيًا في البحث غير الحسّاس. فتصير عندك فهارس لا تعرف من أين جاءت."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p07",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "الفهرس يوفّر قراءة ويأخذ كتابة",
-   "title_en": "Cheaper reads, dearer writes",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "كل فهرس يوفّر وقت القراءة ويأخذ من وقت الكتابة",
-    "وكل فهرس مكرّر صيانة تدفعها مرتين",
-    "فاحسب الثمن قبل أن تنشئ، لا بعده"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: الفهرس يوفّر وقت القراءة ويأخذ من وقت الكتابة. وكل فهرس مكرّر صيانة تدفعها مرتين. فاحسب الثمن قبل أن تنشئ، لا بعده."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-functions-over-indexing-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الاستعلامات ذات المعاملات",
-   "title_en": "Parameterized Queries",
-   "title_px": 88,
-   "byline": "الصفحة التالية · الاستعلامات ذات المعاملات",
-   "url": "/book/use-the-index-luke/sql-where-clause-bind-parameters/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية ننتقل إلى وسائط الربط: كيف تمرّر القيم دون أن تكتبها في الجملة، وما علاقة ذلك بالأمان وبخطة التنفيذ."
-  }
- ]
+  ]
 }

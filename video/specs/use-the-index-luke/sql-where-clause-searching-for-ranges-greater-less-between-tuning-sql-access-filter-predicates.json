@@ -1,191 +1,191 @@
 {
- "id": "use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index",
- "book": "use-the-index-luke",
- "title": "Greater, Less and BETWEEN (أكبر وأصغر و BETWEEN)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Greater, less, between (فصلًا فصلًا · النطاقات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.004
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p01",
-   "eyebrow": "ترتيب الأعمدة",
-   "eyebrow_en": "Column order",
-   "title": "أكبر وأصغر و BETWEEN",
-   "title_en": "Greater, Less, BETWEEN",
-   "title_px": 76,
-   "byline": "أي عمود أولًا: التاريخ أم الشركة الفرعية؟",
-   "lede": "نفس الصفوف، ونطاق مسح مختلف تمامًا.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index",
+  "book": "use-the-index-luke",
+  "title": "Greater, Less and BETWEEN (أكبر وأصغر و BETWEEN)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Greater, less, between (النطاقات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.004
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "ترتيبان ممكنان"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p01",
+      "eyebrow": "ترتيب الأعمدة",
+      "eyebrow_en": "Column order",
+      "title": "أكبر وأصغر و BETWEEN",
+      "title_en": "Greater, Less, BETWEEN",
+      "title_px": 76,
+      "byline": "أي عمود أولًا: التاريخ أم الشركة الفرعية؟",
+      "lede": "نفس الصفوف، ونطاق مسح مختلف تمامًا.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "ترتيبان ممكنان"
+        },
+        {
+          "value": "13",
+          "label": "سجلًا لكل شرط"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "أكبر مخاطر الأداء في مسح نطاق الفهرس هي تتبّع عقد الأوراق. لذلك القاعدة الذهبية أن يبقى نطاق الفهرس الممسوح أصغر ما يمكن، والسؤال دائمًا: من أين يبدأ المسح وأين ينتهي؟"
     },
     {
-     "value": "13",
-     "label": "سجلًا لكل شرط"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p02",
+      "kicker": "السؤال",
+      "kicker_en": "Two conditions",
+      "title": "شرط التساوي يشارك",
+      "title_en": "An equality joins in",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "شرطان على التاريخ، وشرط على الشركة الفرعية"
+      ],
+      "code": "SELECT first_name, last_name, date_of_birth\n  FROM employees\n WHERE date_of_birth >= TO_DATE(?, 'YYYY-MM-DD')\n   AND date_of_birth <= TO_DATE(?, 'YYYY-MM-DD')\n   AND subsidiary_id  = ?",
+      "code_caption": "الفهرس المثالي يغطي العمودين، والسؤال: بأي ترتيب؟",
+      "reveal_at": "auto",
+      "narration": "إذا ذكرت الجملة شرطي البداية والتوقف صراحةً، فالسؤال سهل: يبدأ المسح عند التاريخ الأول وينتهي عند الثاني. لكن الوضوح يقلّ حين يشارك عمود ثانٍ، ويصير ترتيب الأعمدة هو السؤال.",
+      "extra_css": ".code pre{font-size:20px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p03",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "title": "ترتيبان، وثمنان",
+      "title_en": "Two orders, two prices",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرس يبدأ بالتاريخ: مسح أوسع",
+        "والفهرس يبدأ بالشركة الفرعية: مسح أضيق",
+        "والصفوف المطلوبة هي نفسها"
+      ],
+      "reveal_at": "auto",
+      "narration": "الفهرس الذي يبدأ بالتاريخ يمسح نطاقًا أوسع، والذي يبدأ بالشركة الفرعية يمسح نطاقًا أضيق. والصفوف المطلوبة واحدة في الحالتين، لكن الثمن يختلف اختلافًا كبيرًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p04",
+      "kicker": "السبب",
+      "kicker_en": "Why it works",
+      "title": "التساوي يثبّت العمود",
+      "title_en": "Equality pins the first column",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التساوي يحدّ العمود الأول بقيمة واحدة",
+        "وضمنها يكون الفهرس مرتّبًا بالعمود الثاني",
+        "فتخدم كل الشروط نطاق المسح"
+      ],
+      "reveal_at": "auto",
+      "narration": "والسبب أن معامل التساوي يحدّ العمود الأول بقيمة واحدة. وضمن هذه القيمة يكون الفهرس مرتّبًا وفق العمود الثاني، فتصير كل شروط بند where تحدّ نطاق المسح، وينتهي عند العقدة نفسها."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p05",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "التساوي أولًا",
+      "title_en": "Equality first",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرس للتساوي أولًا، ثم للنطاقات",
+        "والفرق يكبر مع كبر نطاق التاريخ",
+        "ويصغر إذا كان التاريخ انتقائيًا بذاته"
+      ],
+      "reveal_at": "auto",
+      "narration": "والقاعدة العملية: الفهرس للتساوي أولًا، ثم للنطاقات. والفرق الفعلي يعتمد على البيانات، ويكبر كلما كبر نطاق التاريخ، ويصغر إذا كان المرشّح على التاريخ انتقائيًا جدًا بذاته."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p06",
+      "kicker": "الخرافة",
+      "kicker_en": "The myth",
+      "title": "الأكثر انتقائيةً ليست قاعدة",
+      "title_en": "Most selective is no rule",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الشرطان يطابقان ثلاثة عشر سجلًا",
+        "والانتقائية وحدها لا تفرّق بين الترتيبين",
+        "ومع ذلك أحدهما أفضل"
+      ],
+      "reveal_at": "auto",
+      "narration": "وبهذا المثال تُدحض خرافة أن العمود الأكثر انتقائية يجب أن يكون أولًا. فالشرطان يطابقان ثلاثة عشر سجلًا، والانتقائية وحدها لا تفرّق بين الترتيبين، ومع ذلك أحدهما أفضل من الآخر."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p07",
+      "kicker": "الخطة",
+      "kicker_en": "Reading the plan",
+      "title": "أين ترى نطاق المسح",
+      "title_en": "Where the range shows up",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "Db2: مُسندات الوصول تسمّى START و STOP",
+        "والترشيح يظهر كـ SARG",
+        "وأوراكل: access مقابل filter"
+      ],
+      "reveal_at": "auto",
+      "narration": "ولتحسين الأداء عليك أن تعرف نطاق المسح، ومعظم القواعد تُظهره في خطة التنفيذ. في Db2 تسمّى مسندات الوصول START و STOP، ويظهر الترشيح كـ SARG. وفي أوراكل تقرأ access مقابل filter."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p08",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "ابدأ بما يساوي",
+      "title_en": "Start with what equals",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ابدأ بما يساوي، واتبع بالنطاق",
+        "وانتقائية العمود الأول ليست الحكم",
+        "وخطة التنفيذ هي الدليل"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: ابدأ بما يساوي، ثم اتبع بالنطاق. وانتقائية العمود الأول ليست الحكم. وخطة التنفيذ تقول لك أي نطاق مُسح فعلًا، لا أي نطاق توقّعت."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "فهرسة مرشّحات LIKE",
+      "title_en": "Indexing LIKE Filters",
+      "title_px": 88,
+      "byline": "الصفحة التالية · فهرسة مرشّحات LIKE",
+      "url": "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل من النطاقات إلى مرشّحات LIKE، وموضع المحرف البديل فيها."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "أكبر مخاطر الأداء في مسح نطاق الفهرس هي تتبّع عقد الأوراق. لذلك القاعدة الذهبية أن يبقى نطاق الفهرس الممسوح أصغر ما يمكن، والسؤال دائمًا: من أين يبدأ المسح وأين ينتهي؟"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p02",
-   "kicker": "السؤال",
-   "kicker_en": "Two conditions",
-   "title": "شرط التساوي يشارك",
-   "title_en": "An equality joins in",
-   "title_px": 84,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "شرطان على التاريخ، وشرط على الشركة الفرعية"
-   ],
-   "code": "SELECT first_name, last_name, date_of_birth\n  FROM employees\n WHERE date_of_birth >= TO_DATE(?, 'YYYY-MM-DD')\n   AND date_of_birth <= TO_DATE(?, 'YYYY-MM-DD')\n   AND subsidiary_id  = ?",
-   "code_caption": "الفهرس المثالي يغطي العمودين، والسؤال: بأي ترتيب؟",
-   "reveal_at": "auto",
-   "narration": "إذا ذكرت الجملة شرطي البداية والتوقف صراحةً، فالسؤال سهل: يبدأ المسح عند التاريخ الأول وينتهي عند الثاني. لكن الوضوح يقلّ حين يشارك عمود ثانٍ، ويصير ترتيب الأعمدة هو السؤال.",
-   "extra_css": ".code pre{font-size:20px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p03",
-   "kicker": "الفرق",
-   "kicker_en": "The difference",
-   "title": "ترتيبان، وثمنان",
-   "title_en": "Two orders, two prices",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الفهرس يبدأ بالتاريخ: مسح أوسع",
-    "والفهرس يبدأ بالشركة الفرعية: مسح أضيق",
-    "والصفوف المطلوبة هي نفسها"
-   ],
-   "reveal_at": "auto",
-   "narration": "الفهرس الذي يبدأ بالتاريخ يمسح نطاقًا أوسع، والذي يبدأ بالشركة الفرعية يمسح نطاقًا أضيق. والصفوف المطلوبة واحدة في الحالتين، لكن الثمن يختلف اختلافًا كبيرًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p04",
-   "kicker": "السبب",
-   "kicker_en": "Why it works",
-   "title": "التساوي يثبّت العمود",
-   "title_en": "Equality pins the first column",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "التساوي يحدّ العمود الأول بقيمة واحدة",
-    "وضمنها يكون الفهرس مرتّبًا بالعمود الثاني",
-    "فتخدم كل الشروط نطاق المسح"
-   ],
-   "reveal_at": "auto",
-   "narration": "والسبب أن معامل التساوي يحدّ العمود الأول بقيمة واحدة. وضمن هذه القيمة يكون الفهرس مرتّبًا وفق العمود الثاني، فتصير كل شروط بند where تحدّ نطاق المسح، وينتهي عند العقدة نفسها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p05",
-   "kicker": "القاعدة",
-   "kicker_en": "The rule",
-   "title": "التساوي أولًا",
-   "title_en": "Equality first",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الفهرس للتساوي أولًا، ثم للنطاقات",
-    "والفرق يكبر مع كبر نطاق التاريخ",
-    "ويصغر إذا كان التاريخ انتقائيًا بذاته"
-   ],
-   "reveal_at": "auto",
-   "narration": "والقاعدة العملية: الفهرس للتساوي أولًا، ثم للنطاقات. والفرق الفعلي يعتمد على البيانات، ويكبر كلما كبر نطاق التاريخ، ويصغر إذا كان المرشّح على التاريخ انتقائيًا جدًا بذاته."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p06",
-   "kicker": "الخرافة",
-   "kicker_en": "The myth",
-   "title": "الأكثر انتقائيةً ليست قاعدة",
-   "title_en": "Most selective is no rule",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الشرطان يطابقان ثلاثة عشر سجلًا",
-    "والانتقائية وحدها لا تفرّق بين الترتيبين",
-    "ومع ذلك أحدهما أفضل"
-   ],
-   "reveal_at": "auto",
-   "narration": "وبهذا المثال تُدحض خرافة أن العمود الأكثر انتقائية يجب أن يكون أولًا. فالشرطان يطابقان ثلاثة عشر سجلًا، والانتقائية وحدها لا تفرّق بين الترتيبين، ومع ذلك أحدهما أفضل من الآخر."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p07",
-   "kicker": "الخطة",
-   "kicker_en": "Reading the plan",
-   "title": "أين ترى نطاق المسح",
-   "title_en": "Where the range shows up",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "Db2: مُسندات الوصول تسمّى START و STOP",
-    "والترشيح يظهر كـ SARG",
-    "وأوراكل: access مقابل filter"
-   ],
-   "reveal_at": "auto",
-   "narration": "ولتحسين الأداء عليك أن تعرف نطاق المسح، ومعظم القواعد تُظهره في خطة التنفيذ. في Db2 تسمّى مسندات الوصول START و STOP، ويظهر الترشيح كـ SARG. وفي أوراكل تقرأ access مقابل filter."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p08",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "ابدأ بما يساوي",
-   "title_en": "Start with what equals",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ابدأ بما يساوي، واتبع بالنطاق",
-    "وانتقائية العمود الأول ليست الحكم",
-    "وخطة التنفيذ هي الدليل"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: ابدأ بما يساوي، ثم اتبع بالنطاق. وانتقائية العمود الأول ليست الحكم. وخطة التنفيذ تقول لك أي نطاق مُسح فعلًا، لا أي نطاق توقّعت."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "فهرسة مرشّحات LIKE",
-   "title_en": "Indexing LIKE Filters",
-   "title_px": 88,
-   "byline": "الصفحة التالية · فهرسة مرشّحات LIKE",
-   "url": "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية ننتقل من النطاقات إلى مرشّحات LIKE، وموضع المحرف البديل فيها."
-  }
- ]
+  ]
 }

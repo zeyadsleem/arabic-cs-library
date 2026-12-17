@@ -1,154 +1,154 @@
 {
- "id": "use-the-index-luke/sql-where-clause-searching-for-ranges--index",
- "book": "use-the-index-luke",
- "title": "Searching for Ranges (البحث عن النطاقات)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Searching for ranges (فصلًا فصلًا · البحث عن النطاقات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.198
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-searching-for-ranges--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p01",
-   "eyebrow": "ما بعد التساوي",
-   "eyebrow_en": "After equality",
-   "title": "البحث عن النطاقات",
-   "title_en": "Searching for Ranges",
-   "title_px": 100,
-   "byline": "نفس الفهرس، وقيد جديد على ترتيب الأعمدة",
-   "lede": "ثلاث صفحات، وسؤال واحد: أين نضع عمود النطاق؟",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-searching-for-ranges--index",
+  "book": "use-the-index-luke",
+  "title": "Searching for Ranges (البحث عن النطاقات)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Searching for ranges (البحث عن النطاقات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.198
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-searching-for-ranges--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "صفحات في القسم"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p01",
+      "eyebrow": "ما بعد التساوي",
+      "eyebrow_en": "After equality",
+      "title": "البحث عن النطاقات",
+      "title_en": "Searching for Ranges",
+      "title_px": 100,
+      "byline": "نفس الفهرس، وقيد جديد على ترتيب الأعمدة",
+      "lede": "ثلاث صفحات، وسؤال واحد: أين نضع عمود النطاق؟",
+      "stats": [
+        {
+          "value": "3",
+          "label": "صفحات في القسم"
+        },
+        {
+          "value": "1",
+          "label": "قيد على الترتيب"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "معاملات عدم التساوي، مثل أصغر وأكبر، تستطيع أن تستخدم الفهرس كما يفعل معامل التساوي تمامًا. وحتى مرشّح LIKE يمكنه، في ظروف معينة، أن يستخدم فهرسًا كشروط النطاق."
     },
     {
-     "value": "1",
-     "label": "قيد على الترتيب"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p02",
+      "kicker": "القيد",
+      "kicker_en": "The new constraint",
+      "title": "النطاق يقيّد الترتيب",
+      "title_en": "A range constrains the order",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "النطاقات تحدّ من اختيار ترتيب الأعمدة",
+        "والفهارس متعددة الأعمدة هي المتأثرة",
+        "وقد يستبعد القيد كل الخيارات المثلى"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكن لهذه العمليات قيدًا: فهي تحدّ من اختيار ترتيب الأعمدة في الفهارس متعددة الأعمدة. وقد يستبعد هذا القيد كل خيارات الفهرسة المثلى، فلا يبقى ترتيب صحيح أصلًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p03",
+      "kicker": "الصفحة الأولى",
+      "kicker_en": "Greater, less, BETWEEN",
+      "title": "ترتيب الأعمدة مرة أخرى",
+      "title_en": "Column order, again",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أكبر وأصغر و BETWEEN",
+        "وعمود النطاق في الفهرس يقيّد ما بعده",
+        "فترتيبه يقرّر ما يستفيد منه الفهرس"
+      ],
+      "reveal_at": "auto",
+      "narration": "الصفحة الأولى تعود إلى أكبر وأصغر و BETWEEN، وإلى ترتيب الأعمدة مرة أخرى. والفكرة أن عمود النطاق في الفهرس يقيّد ما بعده، فترتيبه هو الذي يقرّر ما يمكن أن يستفيد منه الفهرس."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p04",
+      "kicker": "الصفحة الثانية",
+      "kicker_en": "LIKE",
+      "title": "مرشّح LIKE ليس بحثًا نصيًا",
+      "title_en": "LIKE is not full-text search",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مرشّح LIKE قد يستخدم فهرسًا كشرط نطاق",
+        "لكن ليس في كل شكل من أشكال النمط",
+        "والنمط الذي يبدأ بحرف معروف يختلف عن غيره"
+      ],
+      "reveal_at": "auto",
+      "narration": "الصفحة الثانية عن فهرسة مرشّحات LIKE، وهي ليست بحثًا نصيًا كاملًا. فمرشّح LIKE قد يستخدم فهرسًا كشرط نطاق، لكن ليس في كل شكل: النمط الذي يبدأ بحرف معروف يختلف عن الذي يبدأ بعموم."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p05",
+      "kicker": "الصفحة الثالثة",
+      "kicker_en": "Index merge",
+      "title": "لماذا لا فهرس لكل عمود؟",
+      "title_en": "Why not an index per column",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "دمج الفهارس: متى يجمع المحسّن فهرسين في خطة",
+        "وما ثمن ذلك في كل كتابة",
+        "والجواب العملي لهذا السؤال"
+      ],
+      "reveal_at": "auto",
+      "narration": "أما الصفحة الثالثة فتجيب عن سؤال عملي: لماذا لا نضع فهرسًا لكل عمود؟ وتشرح دمج الفهارس، أي متى يجمع المحسّن فهرسين في خطة واحدة، وما ثمن ذلك."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p06",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "النطاق يقيّد ما بعده",
+      "title_en": "A range binds what follows",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عمود النطاق يقيّد ما بعده في الفهرس",
+        "و LIKE يعمل إذا بقي النمط محدّدًا",
+        "والفهرس لكل عمود ثمن لا حل"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: عمود النطاق يقيّد ما بعده في الفهرس. و LIKE يعمل إذا بقي النمط محدّدًا. والفهرس لكل عمود ليس حلًا، بل ثمنًا إضافيًا في كل كتابة."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أكبر وأصغر و BETWEEN",
+      "title_en": "Greater, Less, BETWEEN",
+      "title_px": 76,
+      "byline": "الصفحة التالية · الفيديو السابع عشر · أكبر وأصغر و BETWEEN",
+      "url": "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية نبدأ بالحالة الأولى: أكبر وأصغر و BETWEEN، وترتيب الأعمدة من جديد."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "معاملات عدم التساوي، مثل أصغر وأكبر، تستطيع أن تستخدم الفهرس كما يفعل معامل التساوي تمامًا. وحتى مرشّح LIKE يمكنه، في ظروف معينة، أن يستخدم فهرسًا كشروط النطاق."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p02",
-   "kicker": "القيد",
-   "kicker_en": "The new constraint",
-   "title": "النطاق يقيّد الترتيب",
-   "title_en": "A range constrains the order",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "النطاقات تحدّ من اختيار ترتيب الأعمدة",
-    "والفهارس متعددة الأعمدة هي المتأثرة",
-    "وقد يستبعد القيد كل الخيارات المثلى"
-   ],
-   "reveal_at": "auto",
-   "narration": "لكن لهذه العمليات قيدًا: فهي تحدّ من اختيار ترتيب الأعمدة في الفهارس متعددة الأعمدة. وقد يستبعد هذا القيد كل خيارات الفهرسة المثلى، فلا يبقى ترتيب صحيح أصلًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p03",
-   "kicker": "الصفحة الأولى",
-   "kicker_en": "Greater, less, BETWEEN",
-   "title": "ترتيب الأعمدة مرة أخرى",
-   "title_en": "Column order, again",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "أكبر وأصغر و BETWEEN",
-    "وعمود النطاق في الفهرس يقيّد ما بعده",
-    "فترتيبه يقرّر ما يستفيد منه الفهرس"
-   ],
-   "reveal_at": "auto",
-   "narration": "الصفحة الأولى تعود إلى أكبر وأصغر و BETWEEN، وإلى ترتيب الأعمدة مرة أخرى. والفكرة أن عمود النطاق في الفهرس يقيّد ما بعده، فترتيبه هو الذي يقرّر ما يمكن أن يستفيد منه الفهرس."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p04",
-   "kicker": "الصفحة الثانية",
-   "kicker_en": "LIKE",
-   "title": "مرشّح LIKE ليس بحثًا نصيًا",
-   "title_en": "LIKE is not full-text search",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "مرشّح LIKE قد يستخدم فهرسًا كشرط نطاق",
-    "لكن ليس في كل شكل من أشكال النمط",
-    "والنمط الذي يبدأ بحرف معروف يختلف عن غيره"
-   ],
-   "reveal_at": "auto",
-   "narration": "الصفحة الثانية عن فهرسة مرشّحات LIKE، وهي ليست بحثًا نصيًا كاملًا. فمرشّح LIKE قد يستخدم فهرسًا كشرط نطاق، لكن ليس في كل شكل: النمط الذي يبدأ بحرف معروف يختلف عن الذي يبدأ بعموم."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p05",
-   "kicker": "الصفحة الثالثة",
-   "kicker_en": "Index merge",
-   "title": "لماذا لا فهرس لكل عمود؟",
-   "title_en": "Why not an index per column",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "دمج الفهارس: متى يجمع المحسّن فهرسين في خطة",
-    "وما ثمن ذلك في كل كتابة",
-    "والجواب العملي لهذا السؤال"
-   ],
-   "reveal_at": "auto",
-   "narration": "أما الصفحة الثالثة فتجيب عن سؤال عملي: لماذا لا نضع فهرسًا لكل عمود؟ وتشرح دمج الفهارس، أي متى يجمع المحسّن فهرسين في خطة واحدة، وما ثمن ذلك."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p06",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "النطاق يقيّد ما بعده",
-   "title_en": "A range binds what follows",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "عمود النطاق يقيّد ما بعده في الفهرس",
-    "و LIKE يعمل إذا بقي النمط محدّدًا",
-    "والفهرس لكل عمود ثمن لا حل"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: عمود النطاق يقيّد ما بعده في الفهرس. و LIKE يعمل إذا بقي النمط محدّدًا. والفهرس لكل عمود ليس حلًا، بل ثمنًا إضافيًا في كل كتابة."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أكبر وأصغر و BETWEEN",
-   "title_en": "Greater, Less, BETWEEN",
-   "title_px": 76,
-   "byline": "الصفحة التالية · الفيديو السابع عشر · أكبر وأصغر و BETWEEN",
-   "url": "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية نبدأ بالحالة الأولى: أكبر وأصغر و BETWEEN، وترتيب الأعمدة من جديد."
-  }
- ]
+  ]
 }

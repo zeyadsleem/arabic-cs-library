@@ -147,11 +147,17 @@ def main():
                 case_findings.append((key, rel, " ".join(seq),
                                       [" ".join(s) for s in distinct]))
         # form: the chapter's Latin coordinate should be one form across siblings
+        # form compares the coordinate a head names, not the page it names: a head
+        # with no "·" is a page name (a book without numbered chapters), so its
+        # siblings are supposed to differ and there is no shared form to check.
         firsts = {}
         for rel, head, _p in items:
             m = COORD.match(head)
-            latin = (m.group(1) if m else head).split("·")[0].strip()
-            firsts.setdefault(latin.casefold(), set()).add(latin)
+            latin = (m.group(1) if m else head)
+            if "·" not in latin:
+                continue
+            firsts.setdefault(latin.split("·")[0].strip().casefold(), set()).add(
+                latin.split("·")[0].strip())
         if len(firsts) > 1:
             forms = sorted({v for vs in firsts.values() for v in vs})
             form_findings.append((key, forms, len(items)))

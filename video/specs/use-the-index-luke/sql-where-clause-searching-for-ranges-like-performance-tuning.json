@@ -1,173 +1,173 @@
 {
- "id": "use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index",
- "book": "use-the-index-luke",
- "title": "Indexing LIKE Filters (فهرسة مرشّحات LIKE)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Indexing LIKE filters (فصلًا فصلًا · مرشّحات LIKE)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.807
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p01",
-   "eyebrow": "موضع المحرف البديل",
-   "eyebrow_en": "Where the wildcard sits",
-   "title": "فهرسة مرشّحات LIKE",
-   "title_en": "Indexing LIKE Filters",
-   "title_px": 88,
-   "byline": "نفس الاستعلام، ونطاق مختلف تمامًا",
-   "lede": "موضع المحرف البديل هو الذي يقرّر كل شيء.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index",
+  "book": "use-the-index-luke",
+  "title": "Indexing LIKE Filters (فهرسة مرشّحات LIKE)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Indexing LIKE filters (مرشّحات LIKE)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.807
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-searching-for-ranges-like-performance-tuning--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "نوعا مسند"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p01",
+      "eyebrow": "موضع المحرف البديل",
+      "eyebrow_en": "Where the wildcard sits",
+      "title": "فهرسة مرشّحات LIKE",
+      "title_en": "Indexing LIKE Filters",
+      "title_px": 88,
+      "byline": "نفس الاستعلام، ونطاق مختلف تمامًا",
+      "lede": "موضع المحرف البديل هو الذي يقرّر كل شيء.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "نوعا مسند"
+        },
+        {
+          "value": "1",
+          "label": "قاعدة ثابتة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "كثيرًا ما يسبّب المعامل LIKE في SQL سلوك أداء غير متوقع، لأن بعض قيم البحث تمنع الاستخدام الفعّال للفهرس. والفرق كله يصنعه موضع المحارف البديلة."
     },
     {
-     "value": "1",
-     "label": "قاعدة ثابتة"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "محرف في وسط القيمة",
+      "title_en": "A wildcard in the middle",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "بادئة معروفة، ثم فجوة، ثم حرف واحد"
+      ],
+      "code": "SELECT first_name, last_name, date_of_birth\n  FROM employees\n WHERE UPPER(last_name) LIKE 'WIN%D'",
+      "code_caption": "Db2 على LUW لا تجد هنا مُسند وصول على فهرس قائم على دالة",
+      "reveal_at": "auto",
+      "narration": "في هذا المثال يأتي المحرف البديل في وسط قيمة البحث: النمط يبدأ بحروف معروفة، ثم يترك فجوة، ثم ينتهي بحرف واحد. ولاحظ أن Db2 على LUW لا تستطيع هنا استخدام مسند وصول من LIKE على فهرس قائم على دالة.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p03",
+      "kicker": "القاعدة",
+      "kicker_en": "Two predicates, one expression",
+      "title": "ما قبل المحرف وما بعده",
+      "title_en": "Before the wildcard, after it",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ما قبل المحرف البديل الأول: مُسند وصول",
+        "وما بعده: مُسند ترشيح",
+        "والترشيح لا يضيّق النطاق الممسوح"
+      ],
+      "reveal_at": "auto",
+      "narration": "والقاعدة أن تعبير LIKE واحد قد يحمل نوعين من المسندات: الجزء الواقع قبل المحرف البديل الأول يعمل كمسند وصول، والأحرف الأخرى تعمل كمسند ترشيح لا يضيّق نطاق الفهرس الممسوح."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p04",
+      "kicker": "الثمن",
+      "kicker_en": "The cost of the prefix",
+      "title": "البادئة تحدّد النطاق",
+      "title_en": "The prefix sets the range",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بادئة من حرفين: ثمانية عشر صفًا في النطاق",
+        "وبادئة أطول: صفّان فقط",
+        "وبلا محرف بديل: مدخل واحد"
+      ],
+      "reveal_at": "auto",
+      "narration": "وكلما زادت انتقائية البادئة قبل المحرف البديل، صغر نطاق الفهرس الممسوح. فبادئة من حرفين تحصر النطاق في ثمانية عشر صفًا، وبادئة أطول تحصره في صفين، وبلا محرف بديل يقرأ الفهرس مدخلًا واحدًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p05",
+      "kicker": "الحالة السيئة",
+      "kicker_en": "The bad shape",
+      "title": "محرف في البداية",
+      "title_en": "A leading wildcard",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تعبير يبدأ بمحرف بديل لا يصلح كمُسند وصول",
+        "فتضطر القاعدة إلى مسح الجدول",
+        "إلا إذا وجد شرط آخر يوفر مُسند وصول"
+      ],
+      "reveal_at": "auto",
+      "narration": "والحالة المعاكسة ممكنة: تعبير يبدأ بمحرف بديل. وهذا لا يصلح كمسند وصول، فتضطر القاعدة إلى مسح الجدول بأكمله، إلا إذا وجد شرط آخر يوفر مسند وصول."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p06",
+      "kicker": "مع المعاملات",
+      "kicker_en": "With bind parameters",
+      "title": "تخمين لا معرفة",
+      "title_en": "A guess, not a fact",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المُحسِّن يبني خطة عامة للقيمة المجهولة",
+        "ويفترض ألّا محرف بديل في البداية",
+        "والبحث النصي الكامل يخالف هذا الافتراض"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومع وسائط الربط يصير الأمر تخمينًا: فالمُحسِّن يبني خطة عامة ويفترض ألّا محرف بديل في البداية. وهذا الافتراض خاطئ حين تستخدم LIKE للبحث النصي الكامل، ولا توجد طريقة مباشرة لوسم الشرط بأنه كذلك."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p07",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "البادئة هي التي تُفهرس",
+      "title_en": "Only the prefix is indexed",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "البادئة هي التي تُفهرس، والباقي ترشيح",
+        "فتجنّب المحرف البديل في البداية",
+        "والبحث النصي الكامل له أدواته"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: البادئة هي التي تُفهرس، وما بعد المحرف البديل ترشيح. فتجنّب المحرف البديل في البداية. وإن أردت بحثًا نصيًا كاملًا فله أدواته، و LIKE ليس منها."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دمج الفهارس",
+      "title_en": "Index Merge",
+      "title_px": 100,
+      "byline": "الصفحة التالية · دمج الفهارس",
+      "url": "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية سؤال أبسط: لماذا لا نضع فهرسًا لكل عمود، وماذا يحدث حين نفعل؟"
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "كثيرًا ما يسبّب المعامل LIKE في SQL سلوك أداء غير متوقع، لأن بعض قيم البحث تمنع الاستخدام الفعّال للفهرس. والفرق كله يصنعه موضع المحارف البديلة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p02",
-   "kicker": "المثال",
-   "kicker_en": "The example",
-   "title": "محرف في وسط القيمة",
-   "title_en": "A wildcard in the middle",
-   "title_px": 84,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "بادئة معروفة، ثم فجوة، ثم حرف واحد"
-   ],
-   "code": "SELECT first_name, last_name, date_of_birth\n  FROM employees\n WHERE UPPER(last_name) LIKE 'WIN%D'",
-   "code_caption": "Db2 على LUW لا تجد هنا مُسند وصول على فهرس قائم على دالة",
-   "reveal_at": "auto",
-   "narration": "في هذا المثال يأتي المحرف البديل في وسط قيمة البحث: النمط يبدأ بحروف معروفة، ثم يترك فجوة، ثم ينتهي بحرف واحد. ولاحظ أن Db2 على LUW لا تستطيع هنا استخدام مسند وصول من LIKE على فهرس قائم على دالة.",
-   "extra_css": ".code pre{font-size:24px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p03",
-   "kicker": "القاعدة",
-   "kicker_en": "Two predicates, one expression",
-   "title": "ما قبل المحرف وما بعده",
-   "title_en": "Before the wildcard, after it",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ما قبل المحرف البديل الأول: مُسند وصول",
-    "وما بعده: مُسند ترشيح",
-    "والترشيح لا يضيّق النطاق الممسوح"
-   ],
-   "reveal_at": "auto",
-   "narration": "والقاعدة أن تعبير LIKE واحد قد يحمل نوعين من المسندات: الجزء الواقع قبل المحرف البديل الأول يعمل كمسند وصول، والأحرف الأخرى تعمل كمسند ترشيح لا يضيّق نطاق الفهرس الممسوح."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p04",
-   "kicker": "الثمن",
-   "kicker_en": "The cost of the prefix",
-   "title": "البادئة تحدّد النطاق",
-   "title_en": "The prefix sets the range",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "بادئة من حرفين: ثمانية عشر صفًا في النطاق",
-    "وبادئة أطول: صفّان فقط",
-    "وبلا محرف بديل: مدخل واحد"
-   ],
-   "reveal_at": "auto",
-   "narration": "وكلما زادت انتقائية البادئة قبل المحرف البديل، صغر نطاق الفهرس الممسوح. فبادئة من حرفين تحصر النطاق في ثمانية عشر صفًا، وبادئة أطول تحصره في صفين، وبلا محرف بديل يقرأ الفهرس مدخلًا واحدًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p05",
-   "kicker": "الحالة السيئة",
-   "kicker_en": "The bad shape",
-   "title": "محرف في البداية",
-   "title_en": "A leading wildcard",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "تعبير يبدأ بمحرف بديل لا يصلح كمُسند وصول",
-    "فتضطر القاعدة إلى مسح الجدول",
-    "إلا إذا وجد شرط آخر يوفر مُسند وصول"
-   ],
-   "reveal_at": "auto",
-   "narration": "والحالة المعاكسة ممكنة: تعبير يبدأ بمحرف بديل. وهذا لا يصلح كمسند وصول، فتضطر القاعدة إلى مسح الجدول بأكمله، إلا إذا وجد شرط آخر يوفر مسند وصول."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p06",
-   "kicker": "مع المعاملات",
-   "kicker_en": "With bind parameters",
-   "title": "تخمين لا معرفة",
-   "title_en": "A guess, not a fact",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "المُحسِّن يبني خطة عامة للقيمة المجهولة",
-    "ويفترض ألّا محرف بديل في البداية",
-    "والبحث النصي الكامل يخالف هذا الافتراض"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومع وسائط الربط يصير الأمر تخمينًا: فالمُحسِّن يبني خطة عامة ويفترض ألّا محرف بديل في البداية. وهذا الافتراض خاطئ حين تستخدم LIKE للبحث النصي الكامل، ولا توجد طريقة مباشرة لوسم الشرط بأنه كذلك."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p07",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "البادئة هي التي تُفهرس",
-   "title_en": "Only the prefix is indexed",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "البادئة هي التي تُفهرس، والباقي ترشيح",
-    "فتجنّب المحرف البديل في البداية",
-    "والبحث النصي الكامل له أدواته"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: البادئة هي التي تُفهرس، وما بعد المحرف البديل ترشيح. فتجنّب المحرف البديل في البداية. وإن أردت بحثًا نصيًا كاملًا فله أدواته، و LIKE ليس منها."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-like-performance-tuning-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "دمج الفهارس",
-   "title_en": "Index Merge",
-   "title_px": 100,
-   "byline": "الصفحة التالية · دمج الفهارس",
-   "url": "/book/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية سؤال أبسط: لماذا لا نضع فهرسًا لكل عمود، وماذا يحدث حين نفعل؟"
-  }
- ]
+  ]
 }

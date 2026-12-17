@@ -1,189 +1,189 @@
 {
- "id": "use-the-index-luke/sql-testing-scalability-system-load--index",
- "book": "use-the-index-luke",
- "title": "Performance Impacts of System Load (آثار حِمل النظام في الأداء)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Testing scalability (فصلًا فصلًا · اختبار قابلية التوسّع)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-testing-scalability-system-load--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-testing-scalability-system-load-p01",
-   "eyebrow": "المعامل الثاني",
-   "eyebrow_en": "The second factor",
-   "title": "أثر حِمل النظام",
-   "title_en": "Performance Impacts of System Load",
-   "title_px": 82,
-   "byline": "ما ينمو ليس حجم البيانات وحده",
-   "lede": "بل معدل الوصول أيضًا.",
-   "stats": [
+  "id": "use-the-index-luke/sql-testing-scalability-system-load--index",
+  "book": "use-the-index-luke",
+  "title": "Performance Impacts of System Load (آثار حِمل النظام في الأداء)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Testing scalability (اختبار قابلية التوسّع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-testing-scalability-system-load--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "25",
-     "label": "استعلامًا متزامنًا"
+      "template": "title",
+      "id": "use-the-index-luke-sql-testing-scalability-system-load-p01",
+      "eyebrow": "المعامل الثاني",
+      "eyebrow_en": "The second factor",
+      "title": "أثر حِمل النظام",
+      "title_en": "Performance Impacts of System Load",
+      "title_px": 82,
+      "byline": "ما ينمو ليس حجم البيانات وحده",
+      "lede": "بل معدل الوصول أيضًا.",
+      "stats": [
+        {
+          "value": "25",
+          "label": "استعلامًا متزامنًا"
+        },
+        {
+          "value": "32",
+          "label": "ثانية عند أقصى حِمل"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "حجم البيانات معامل واحد في دالة قابلية التوسّع. وهناك معامل ثانٍ لا يقلّ عنه أثرًا: معدل الوصول، أي عدد الاستعلامات التي تصل في اللحظة نفسها."
     },
     {
-     "value": "32",
-     "label": "ثانية عند أقصى حِمل"
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-system-load-p02",
+      "kicker": "اختيار المُحسِّن",
+      "kicker_en": "What the optimizer picks",
+      "title": "الأكفأ لا الأمثل",
+      "title_en": "Cheaper, not optimal",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُستخدم لأنه أكفأ من مسح الجدول",
+        "لا لأنه الفهرس الأمثل للاستعلام",
+        "فالاختيار ليس حكمًا بالصحّة"
+      ],
+      "reveal_at": "auto",
+      "narration": "المُحسِّن لا يستخدم الفهرس لأنه الصحيح للاستعلام، بل لأنه أكفأ من مسح الجدول كاملًا. وهذا لا يعني أنه الفهرس الأمثل، بل يعني فقط أنه الأفضل بين ما أمامه."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-system-load-p03",
+      "kicker": "مُسندات مخفية",
+      "kicker_en": "Hidden predicate info",
+      "title": "الخطة لا تكفي وحدها",
+      "title_en": "The plan alone is not enough",
+      "title_px": 78,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بعض الأدوات تخفي المُسندات",
+        "وفي إحداها تظهر عند تمرير المؤشر",
+        "فتبدو الخطتان متطابقتين"
+      ],
+      "reveal_at": "auto",
+      "narration": "وفي بعض الأدوات تبقى معلومات المُسندات مخفية: في أداة إدارة مايكروسوفت لا تظهر إلا عند تمرير المؤشر فوق عملية الفهرس. فتبدو الخطتان متطابقتين، والفرق في مكان آخر."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-system-load-p04",
+      "kicker": "الاختبار",
+      "kicker_en": "The test",
+      "title": "الحجم ثابت والوصول يتغيّر",
+      "title_en": "Fixed size, growing access",
+      "title_px": 74,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "حجم البيانات ثابت في هذا الاختبار",
+        "وما يتغيّر هو عدد الاستعلامات",
+        "من واحد إلى خمسة وعشرين"
+      ],
+      "reveal_at": "auto",
+      "narration": "في هذا الاختبار يبقى حجم البيانات ثابتًا عند أكبر قسم. وما يتغيّر هو معدل الوصول، من استعلام واحد إلى خمسة وعشرين استعلامًا تعمل في الوقت نفسه."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-system-load-p05",
+      "kicker": "الفهرس البطيء",
+      "kicker_en": "The slow index",
+      "title": "ثلاثون ضعفًا",
+      "title_en": "Thirty times slower",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الزمن يصعد إلى اثنتين وثلاثين ثانية",
+        "أي ثلاثين ضعفًا بلا حِمل",
+        "والسبب مُسند الترشيح"
+      ],
+      "reveal_at": "auto",
+      "narration": "مع الفهرس البطيء يصعد الزمن إلى اثنتين وثلاثين ثانية عند خمسة وعشرين استعلامًا. أي ثلاثين ضعفًا لما كان عليه بلا حِمل خلفي، والسبب هو مُسند الترشيح نفسه."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-system-load-p06",
+      "kicker": "الفهرس السريع",
+      "kicker_en": "The fast index",
+      "title": "أقل من ثانيتين",
+      "title_en": "Under two seconds",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يبقى أقل من ثانيتين",
+        "مع خمسة وعشرين استعلامًا",
+        "لأن كل الشروط مُسندات وصول"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومع الفهرس السريع يبقى الزمن أقل من ثانيتين حتى عند خمسة وعشرين استعلامًا متزامنًا، لأن الشروط كلها مُسندات وصول، فالنطاق المقروء صغير في كل مرة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-testing-scalability-system-load-p07",
+      "kicker": "بيئة التطوير",
+      "kicker_en": "The dev environment",
+      "title": "لا حِمل خلفي عندك",
+      "title_en": "No load behind you",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "في التطوير لا حِمل خلفي",
+        "وفي الإنتاج حِمل دائم",
+        "والعتاد الأقوى لا يعوّض الفرق"
+      ],
+      "reveal_at": "auto",
+      "narration": "وفي بيئة التطوير لا حِمل خلفي، فقد يبدو الاستعلام سريعًا. وفي الإنتاج حِمل دائم، والبنية أكثر تعقيدًا، فالعتاد الأقوى لا يعوّض هذا الفرق."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-testing-scalability-system-load-p08",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "افحص الخطة بعناية",
+      "title_en": "Read the plan carefully",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفحص أدقّ من اختبار سطحي",
+        "والاختبار الكامل مكلف",
+        "وكلاهما خير من التوقّع"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: فحص خطة التنفيذ بعناية يمنحك ثقة أكثر من اختبار أداء سطحي. والاختبار الكامل جدير بالجهد، لكن كلفته عالية."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-testing-scalability-system-load-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الزمن والإنتاجية",
+      "title_en": "Response Time and Throughput",
+      "title_px": 84,
+      "byline": "الصفحة التالية · زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي",
+      "url": "/book/use-the-index-luke/sql-testing-scalability-response-time-throughput-scaling-horizontal/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية نصل إلى السؤال الأصعب: هل يمكن أن يزيد عدد المستخدمين دون أن يزيد زمن الاستجابة؟ وهنا يظهر الفرق بين التوسّع الرأسي والأفقي."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "حجم البيانات معامل واحد في دالة قابلية التوسّع. وهناك معامل ثانٍ لا يقلّ عنه أثرًا: معدل الوصول، أي عدد الاستعلامات التي تصل في اللحظة نفسها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-system-load-p02",
-   "kicker": "اختيار المُحسِّن",
-   "kicker_en": "What the optimizer picks",
-   "title": "الأكفأ لا الأمثل",
-   "title_en": "Cheaper, not optimal",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "يُستخدم لأنه أكفأ من مسح الجدول",
-    "لا لأنه الفهرس الأمثل للاستعلام",
-    "فالاختيار ليس حكمًا بالصحّة"
-   ],
-   "reveal_at": "auto",
-   "narration": "المُحسِّن لا يستخدم الفهرس لأنه الصحيح للاستعلام، بل لأنه أكفأ من مسح الجدول كاملًا. وهذا لا يعني أنه الفهرس الأمثل، بل يعني فقط أنه الأفضل بين ما أمامه."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-system-load-p03",
-   "kicker": "مُسندات مخفية",
-   "kicker_en": "Hidden predicate info",
-   "title": "الخطة لا تكفي وحدها",
-   "title_en": "The plan alone is not enough",
-   "title_px": 78,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "بعض الأدوات تخفي المُسندات",
-    "وفي إحداها تظهر عند تمرير المؤشر",
-    "فتبدو الخطتان متطابقتين"
-   ],
-   "reveal_at": "auto",
-   "narration": "وفي بعض الأدوات تبقى معلومات المُسندات مخفية: في أداة إدارة مايكروسوفت لا تظهر إلا عند تمرير المؤشر فوق عملية الفهرس. فتبدو الخطتان متطابقتين، والفرق في مكان آخر."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-system-load-p04",
-   "kicker": "الاختبار",
-   "kicker_en": "The test",
-   "title": "الحجم ثابت والوصول يتغيّر",
-   "title_en": "Fixed size, growing access",
-   "title_px": 74,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "حجم البيانات ثابت في هذا الاختبار",
-    "وما يتغيّر هو عدد الاستعلامات",
-    "من واحد إلى خمسة وعشرين"
-   ],
-   "reveal_at": "auto",
-   "narration": "في هذا الاختبار يبقى حجم البيانات ثابتًا عند أكبر قسم. وما يتغيّر هو معدل الوصول، من استعلام واحد إلى خمسة وعشرين استعلامًا تعمل في الوقت نفسه."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-system-load-p05",
-   "kicker": "الفهرس البطيء",
-   "kicker_en": "The slow index",
-   "title": "ثلاثون ضعفًا",
-   "title_en": "Thirty times slower",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الزمن يصعد إلى اثنتين وثلاثين ثانية",
-    "أي ثلاثين ضعفًا بلا حِمل",
-    "والسبب مُسند الترشيح"
-   ],
-   "reveal_at": "auto",
-   "narration": "مع الفهرس البطيء يصعد الزمن إلى اثنتين وثلاثين ثانية عند خمسة وعشرين استعلامًا. أي ثلاثين ضعفًا لما كان عليه بلا حِمل خلفي، والسبب هو مُسند الترشيح نفسه."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-system-load-p06",
-   "kicker": "الفهرس السريع",
-   "kicker_en": "The fast index",
-   "title": "أقل من ثانيتين",
-   "title_en": "Under two seconds",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "يبقى أقل من ثانيتين",
-    "مع خمسة وعشرين استعلامًا",
-    "لأن كل الشروط مُسندات وصول"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومع الفهرس السريع يبقى الزمن أقل من ثانيتين حتى عند خمسة وعشرين استعلامًا متزامنًا، لأن الشروط كلها مُسندات وصول، فالنطاق المقروء صغير في كل مرة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-testing-scalability-system-load-p07",
-   "kicker": "بيئة التطوير",
-   "kicker_en": "The dev environment",
-   "title": "لا حِمل خلفي عندك",
-   "title_en": "No load behind you",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "في التطوير لا حِمل خلفي",
-    "وفي الإنتاج حِمل دائم",
-    "والعتاد الأقوى لا يعوّض الفرق"
-   ],
-   "reveal_at": "auto",
-   "narration": "وفي بيئة التطوير لا حِمل خلفي، فقد يبدو الاستعلام سريعًا. وفي الإنتاج حِمل دائم، والبنية أكثر تعقيدًا، فالعتاد الأقوى لا يعوّض هذا الفرق."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-testing-scalability-system-load-p08",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "افحص الخطة بعناية",
-   "title_en": "Read the plan carefully",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الفحص أدقّ من اختبار سطحي",
-    "والاختبار الكامل مكلف",
-    "وكلاهما خير من التوقّع"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: فحص خطة التنفيذ بعناية يمنحك ثقة أكثر من اختبار أداء سطحي. والاختبار الكامل جدير بالجهد، لكن كلفته عالية."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-testing-scalability-system-load-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الزمن والإنتاجية",
-   "title_en": "Response Time and Throughput",
-   "title_px": 84,
-   "byline": "الصفحة التالية · زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي",
-   "url": "/book/use-the-index-luke/sql-testing-scalability-response-time-throughput-scaling-horizontal/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية نصل إلى السؤال الأصعب: هل يمكن أن يزيد عدد المستخدمين دون أن يزيد زمن الاستجابة؟ وهنا يظهر الفرق بين التوسّع الرأسي والأفقي."
-  }
- ]
+  ]
 }

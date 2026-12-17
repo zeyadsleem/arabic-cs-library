@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "Mount Middleware (تركيب البرمجية الوسيطة)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · Mount (فصلًا فصلًا · التركيب)",
+  "head_right": "Mount (التركيب)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"

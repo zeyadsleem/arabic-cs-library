@@ -1,155 +1,155 @@
 {
- "id": "use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance--index",
- "book": "use-the-index-luke",
- "title": "Index Merge (دمج الفهارس)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Index merge (فصلًا فصلًا · دمج الفهارس)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.292
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p01",
-   "eyebrow": "سؤال شائع",
-   "eyebrow_en": "A common question",
-   "title": "دمج الفهارس",
-   "title_en": "Index Merge",
-   "title_px": 108,
-   "byline": "فهرس واحد لعدة أعمدة، أم فهرس لكل عمود؟",
-   "lede": "الجواب بسيط في معظم الحالات، ومستحيل في بعضها.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance--index",
+  "book": "use-the-index-luke",
+  "title": "Index Merge (دمج الفهارس)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Index merge (دمج الفهارس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.292
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-searching-for-ranges-index-merge-performance--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1",
-     "label": "مُسند وصول فقط"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p01",
+      "eyebrow": "سؤال شائع",
+      "eyebrow_en": "A common question",
+      "title": "دمج الفهارس",
+      "title_en": "Index Merge",
+      "title_px": 108,
+      "byline": "فهرس واحد لعدة أعمدة، أم فهرس لكل عمود؟",
+      "lede": "الجواب بسيط في معظم الحالات، ومستحيل في بعضها.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "مُسند وصول فقط"
+        },
+        {
+          "value": "2",
+          "label": "فهرسان ودمج"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "أحد أكثر الأسئلة شيوعًا عن الفهرسة: هل الأفضل فهرس لكل عمود، أم فهرس واحد لجميع أعمدة بند where؟ والجواب في معظم الحالات بسيط: فهرس واحد متعدد الأعمدة أفضل."
     },
     {
-     "value": "2",
-     "label": "فهرسان ودمج"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p02",
+      "kicker": "الاستثناء",
+      "kicker_en": "The exception",
+      "title": "حين لا يكفي فهرس واحد",
+      "title_en": "When one index cannot do it",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "شرطان لنطاقين مستقلين",
+        "ولا فهرس واحد يؤدّيها أداءً مثاليًا",
+        "مهما عرّفت ترتيب الأعمدة"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكن توجد استعلامات لا يستطيع فهرس واحد أداءها أداءً مثاليًا، مهما عرّفت الترتيب. مثل استعلام بشرطي نطاق مستقلين: اسم أكبر من قيمة، وتاريخ ميلاد أقدم من تاريخ."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p03",
+      "kicker": "الشكل",
+      "kicker_en": "The shape",
+      "title": "نطاقان في جملة واحدة",
+      "title_en": "Two ranges, one statement",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "شرط على الاسم وشرط على التاريخ"
+      ],
+      "code": "SELECT first_name, last_name, date_of_birth\n  FROM employees\n WHERE UPPER(last_name) < ?\n   AND date_of_birth    < ?",
+      "code_caption": "ولا فهرس شجرة B يدعمه دون مُسندات ترشيح",
+      "reveal_at": "auto",
+      "narration": "هذا هو الشكل الذي يسبّب المشكلة: شرط على الاسم وشرط على التاريخ، وكلاهما نطاق مفتوح. ومن المستحيل تعريف فهرس شجرة B يدعم هذا الاستعلام دون مسندات ترشيح، أي دون قراءة صفوف لا يحتاجها.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p04",
+      "kicker": "السبب",
+      "kicker_en": "Why",
+      "title": "الفهرس سلسلة لا رقعة شطرنج",
+      "title_en": "A chain, not a chessboard",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المدخلات مرتبة على سلسلة واحدة",
+        "ولها طرف صغير وطرف كبير",
+        "ولا يدعم الفهرس إلا مُسند وصول واحد"
+      ],
+      "reveal_at": "auto",
+      "narration": "والسبب أن الفهرس قائمة مترابطة، لا رقعة شطرنج. فالمدخلات مرتبة على سلسلة واحدة، لها طرف صغير وطرف كبير. ولذلك لا يدعم الفهرس إلا شرط نطاق واحد كمسند وصول، وما بعده يصير ترشيحًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p05",
+      "kicker": "الخياران",
+      "kicker_en": "The two options",
+      "title": "اقبل الترشيح أو ادمج",
+      "title_en": "Accept the filter, or merge",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهرس متعدد الأعمدة مع مُسند ترشيح",
+        "والأكثر انتقائيةً أولًا",
+        "أو فهرسان منفصلان ثم دمج النتائج"
+      ],
+      "reveal_at": "auto",
+      "narration": "فأمامك خياران: أن تقبل مسند الترشيح وتستخدم فهرسًا متعدد الأعمدة، وهذا أفضل في معظم الحالات. أو أن تستخدم فهرسين منفصلين، فتمسح القاعدة الاثنين ثم تدمج النتائج، بجهد أكبر وذاكرة أكبر."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p06",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "فهرس واحد هو الأصل",
+      "title_en": "One index is the default",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهرس واحد متعدد الأعمدة هو الأصل",
+        "ومُسند الترشيح مقبول في معظم الحالات",
+        "وفهرس لكل عمود استثناء له ثمن"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: فهرس واحد متعدد الأعمدة هو الأصل. ومسند الترشيح مقبول في معظم الحالات. وفهرس لكل عمود استثناء، ثمنه جهد مضاعف في المسح والدمج."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الفهارس الجزئية",
+      "title_en": "Partial Indexes",
+      "title_px": 100,
+      "byline": "الصفحة التالية · الفهارس الجزئية",
+      "url": "/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى الفهارس الجزئية: فهرسة صفوف مختارة دون غيرها."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "أحد أكثر الأسئلة شيوعًا عن الفهرسة: هل الأفضل فهرس لكل عمود، أم فهرس واحد لجميع أعمدة بند where؟ والجواب في معظم الحالات بسيط: فهرس واحد متعدد الأعمدة أفضل."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p02",
-   "kicker": "الاستثناء",
-   "kicker_en": "The exception",
-   "title": "حين لا يكفي فهرس واحد",
-   "title_en": "When one index cannot do it",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "شرطان لنطاقين مستقلين",
-    "ولا فهرس واحد يؤدّيها أداءً مثاليًا",
-    "مهما عرّفت ترتيب الأعمدة"
-   ],
-   "reveal_at": "auto",
-   "narration": "لكن توجد استعلامات لا يستطيع فهرس واحد أداءها أداءً مثاليًا، مهما عرّفت الترتيب. مثل استعلام بشرطي نطاق مستقلين: اسم أكبر من قيمة، وتاريخ ميلاد أقدم من تاريخ."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p03",
-   "kicker": "الشكل",
-   "kicker_en": "The shape",
-   "title": "نطاقان في جملة واحدة",
-   "title_en": "Two ranges, one statement",
-   "title_px": 84,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "شرط على الاسم وشرط على التاريخ"
-   ],
-   "code": "SELECT first_name, last_name, date_of_birth\n  FROM employees\n WHERE UPPER(last_name) < ?\n   AND date_of_birth    < ?",
-   "code_caption": "ولا فهرس شجرة B يدعمه دون مُسندات ترشيح",
-   "reveal_at": "auto",
-   "narration": "هذا هو الشكل الذي يسبّب المشكلة: شرط على الاسم وشرط على التاريخ، وكلاهما نطاق مفتوح. ومن المستحيل تعريف فهرس شجرة B يدعم هذا الاستعلام دون مسندات ترشيح، أي دون قراءة صفوف لا يحتاجها.",
-   "extra_css": ".code pre{font-size:24px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p04",
-   "kicker": "السبب",
-   "kicker_en": "Why",
-   "title": "الفهرس سلسلة لا رقعة شطرنج",
-   "title_en": "A chain, not a chessboard",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "المدخلات مرتبة على سلسلة واحدة",
-    "ولها طرف صغير وطرف كبير",
-    "ولا يدعم الفهرس إلا مُسند وصول واحد"
-   ],
-   "reveal_at": "auto",
-   "narration": "والسبب أن الفهرس قائمة مترابطة، لا رقعة شطرنج. فالمدخلات مرتبة على سلسلة واحدة، لها طرف صغير وطرف كبير. ولذلك لا يدعم الفهرس إلا شرط نطاق واحد كمسند وصول، وما بعده يصير ترشيحًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p05",
-   "kicker": "الخياران",
-   "kicker_en": "The two options",
-   "title": "اقبل الترشيح أو ادمج",
-   "title_en": "Accept the filter, or merge",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "فهرس متعدد الأعمدة مع مُسند ترشيح",
-    "والأكثر انتقائيةً أولًا",
-    "أو فهرسان منفصلان ثم دمج النتائج"
-   ],
-   "reveal_at": "auto",
-   "narration": "فأمامك خياران: أن تقبل مسند الترشيح وتستخدم فهرسًا متعدد الأعمدة، وهذا أفضل في معظم الحالات. أو أن تستخدم فهرسين منفصلين، فتمسح القاعدة الاثنين ثم تدمج النتائج، بجهد أكبر وذاكرة أكبر."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p06",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "فهرس واحد هو الأصل",
-   "title_en": "One index is the default",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "فهرس واحد متعدد الأعمدة هو الأصل",
-    "ومُسند الترشيح مقبول في معظم الحالات",
-    "وفهرس لكل عمود استثناء له ثمن"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: فهرس واحد متعدد الأعمدة هو الأصل. ومسند الترشيح مقبول في معظم الحالات. وفهرس لكل عمود استثناء، ثمنه جهد مضاعف في المسح والدمج."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-searching-for-ranges-index-merge-performance-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الفهارس الجزئية",
-   "title_en": "Partial Indexes",
-   "title_px": 100,
-   "byline": "الصفحة التالية · الفهارس الجزئية",
-   "url": "/book/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية ننتقل إلى الفهارس الجزئية: فهرسة صفوف مختارة دون غيرها."
-  }
- ]
+  ]
 }

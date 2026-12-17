@@ -1,228 +1,228 @@
 {
- "id": "use-the-index-luke/sql-where-clause-bind-parameters--index",
- "book": "use-the-index-luke",
- "title": "Parameterized Queries (الاستعلامات ذات المعاملات)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Bind parameters (فصلًا فصلًا · وسائط الربط)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.925
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-bind-parameters--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p01",
-   "eyebrow": "وسائط الربط",
-   "eyebrow_en": "Bind parameters",
-   "title": "الاستعلامات ذات المعاملات",
-   "title_en": "Parameterized Queries",
-   "title_px": 88,
-   "byline": "قيم خارج الجملة، وجملة واحدة لا تتغيّر",
-   "lede": "موضوع تُغفله معظم كتب SQL، ويقرّر الأمان والخطة معًا.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-bind-parameters--index",
+  "book": "use-the-index-luke",
+  "title": "Parameterized Queries (الاستعلامات ذات المعاملات)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Bind parameters (وسائط الربط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.925
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-bind-parameters--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "سببان وجيهان"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p01",
+      "eyebrow": "وسائط الربط",
+      "eyebrow_en": "Bind parameters",
+      "title": "الاستعلامات ذات المعاملات",
+      "title_en": "Parameterized Queries",
+      "title_px": 88,
+      "byline": "قيم خارج الجملة، وجملة واحدة لا تتغيّر",
+      "lede": "موضوع تُغفله معظم كتب SQL، ويقرّر الأمان والخطة معًا.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "سببان وجيهان"
+        },
+        {
+          "value": "1",
+          "label": "عنصر نائب يكفي"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "يغطّي هذا القسم موضوعًا تُغفله معظم كتب SQL: الاستعلامات ذات المعاملات، أي وسائط الربط. وهي طريقة بديلة لتمرير البيانات إلى قاعدة البيانات، وفيها سببان وجيهان لاستخدامها."
     },
     {
-     "value": "1",
-     "label": "عنصر نائب يكفي"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "قيمة خارج النص",
+      "title_en": "A value outside the text",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 22,
+      "items": [
+        "بدلًا من كتابة القيمة داخل الجملة",
+        "تضع عنصرًا نائبًا مثل علامة استفهام",
+        "وتقدّم القيم الفعلية عبر نداء منفصل"
+      ],
+      "reveal_at": "auto",
+      "narration": "بدلًا من وضع القيم مباشرة في جملة SQL، تستخدم عنصرًا نائبًا واحدًا، وتقدّم القيم الفعلية عبر نداء منفصل. ولا عيب في كتابة القيم مباشرة في جمل مخصّصة، لكن في البرامج يظهر الفرق سريعًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p03",
+      "kicker": "السبب الأول",
+      "kicker_en": "Security",
+      "title": "الأمان أولًا",
+      "title_en": "Security first",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 22,
+      "items": [
+        "أفضل طريقة لمنع حقن SQL",
+        "فالقيمة لا تصير جزءًا من نص الجملة",
+        "وبذلك لا يمكنها أن تغيّر معناها"
+      ],
+      "reveal_at": "auto",
+      "narration": "السبب الأول هو الأمان: وسائط الربط أفضل طريقة لمنع حقن SQL. فالقيمة لا تصير جزءًا من نص الجملة أبدًا، وبذلك لا يمكنها أن تغيّر معناها."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p04",
+      "kicker": "السبب الثاني",
+      "kicker_en": "The plan cache",
+      "title": "جملة واحدة، خطة واحدة",
+      "title_en": "One statement, one plan",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قواعد البيانات تحتفظ بخطط التنفيذ",
+        "وتعيد استخدامها للجملة نفسها تمامًا",
+        "والقيمة المكتوبة تجعل كل استعلام جملة جديدة"
+      ],
+      "reveal_at": "auto",
+      "narration": "والسبب الثاني هو الأداء: القواعد التي تملك ذاكرة لخطط التنفيذ، مثل SQL Server وأوراكل، تعيد استخدام الخطة للجملة نفسها تمامًا. أما كتابة القيم فتجعل كل استعلام جملة جديدة، فتعيد بناء الخطة كل مرة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p05",
+      "kicker": "الثمن",
+      "kicker_en": "The price",
+      "title": "تقدير أعمى",
+      "title_en": "A blind estimate",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المُحسِّن لا يرى القيمة الفعلية",
+        "فيفترض توزيعًا متساويًا",
+        "ويختار الخطة نفسها في كل الحالات"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكن للمقابل ثمن: المُحسِّن لا يرى القيمة الفعلية، فيفترض توزيعًا متساويًا، ويحصل دائمًا على التقدير نفسه. وبذلك يختار الخطة نفسها في كل الحالات، ولو كانت قيمة أخرى تستحق خطة أخرى."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p06",
+      "kicker": "المثال",
+      "kicker_en": "Two values, two plans",
+      "title": "القيمة تقلب الخطة",
+      "title_en": "The value flips the plan",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "شركة صغيرة: تسعة وتسعون صفًا، والفهرس أفضل",
+        "وشركة كبيرة: ألف صف، والمسح الكامل أرخص"
+      ],
+      "code": "SELECT first_name, last_name\n  FROM employees\n WHERE subsidiary_id = 30",
+      "code_caption": "نفس الجملة، وقيمة أخرى تعني خطة أخرى",
+      "reveal_at": "auto",
+      "narration": "خذ هذا المثال: البحث عن شركة فرعية كبيرة يعيد ألف صف، والمسح الكامل هنا أرخص من الفهرس. ولو كانت القيمة عشرين لكانت النتيجة تسعة وتسعين صفًا، والفهرس أفضل. القيمة نفسها هي التي تقلب الخطة.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p07",
+      "kicker": "الاستثناء",
+      "kicker_en": "When the value matters",
+      "title": "متى تُظهر القيمة؟",
+      "title_en": "When a value should be seen",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "رموز حالة موزّعة توزيعًا غير منتظم",
+        "والجداول والأدوات المقسّمة على مناطق تخزين",
+        "وبعض استعلامات LIKE"
+      ],
+      "reveal_at": "auto",
+      "narration": "فمتى يُفترض أن تؤثر القيمة في الخطة؟ مع رموز حالة موزّعة توزيعًا غير منتظم، مثل todo و done. ومع الجداول المقسّمة على عدة مناطق تخزين. وبعض استعلامات LIKE أيضًا، كما سنرى في القسم التالي."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p08",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule of thumb",
+      "title": "عند الشك: معامل",
+      "title_en": "When in doubt, bind",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "استخدم وسائط الربط عند الشك",
+        "ولو لمنع حقن SQL وحدها",
+        "فالحالات التي تحتاج قيمة صريحة قليلة"
+      ],
+      "reveal_at": "auto",
+      "narration": "والقاعدة العملية بسيطة: استخدم وسائط الربط عند الشك، ولو لمنع حقن SQL وحدها. فالحالات التي تؤثر فيها القيمة الفعلية في الخطة قليلة، ولا تستحق أن تُعمّم عليها."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p09",
+      "kicker": "في اللغات",
+      "kicker_en": "Across languages",
+      "title": "الفرق سطر واحد",
+      "title_en": "One line of difference",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أمثلة بلغات عدة، كلها بالنسختين",
+        "القيمة داخل النص، والمعامل خارجه",
+        "والفرق في النداء سطر واحد"
+      ],
+      "reveal_at": "auto",
+      "narration": "وتعرض الصفحة أمثلة بلغات عدة: C# و Java و Perl و PHP. في كل لغة ترى النسختين: القيمة داخل الجملة، والمعامل خارجها. والفرق في النداء سطر واحد، لكن أثره في الأمان والخطة كبير."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p10",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "المعامل هو الأصل",
+      "title_en": "Binding is the default",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "وسائط الربط هي الأصل",
+        "والقيمة الصريحة استثناء يحتاج سببًا",
+        "والخطة تحتاج إحصاءات سليمة أصلًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: وسائط الربط هي الأصل، والقيمة الصريحة استثناء يحتاج سببًا. وتذكّر أن الخطة تحتاج إحصاءات سليمة، فبلا مدرّج تكراري لا يوجد تقدير جيد أصلًا."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-bind-parameters-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "البحث عن النطاقات",
+      "title_en": "Searching for Ranges",
+      "title_px": 92,
+      "byline": "الصفحة التالية · البحث عن النطاقات",
+      "url": "/book/use-the-index-luke/sql-where-clause-searching-for-ranges/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي القسم التالي نخرج من التساوي إلى النطاقات: أكبر وأصغر و BETWEEN، وما يحدث للفهرس حينها."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "يغطّي هذا القسم موضوعًا تُغفله معظم كتب SQL: الاستعلامات ذات المعاملات، أي وسائط الربط. وهي طريقة بديلة لتمرير البيانات إلى قاعدة البيانات، وفيها سببان وجيهان لاستخدامها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p02",
-   "kicker": "التعريف",
-   "kicker_en": "The definition",
-   "title": "قيمة خارج النص",
-   "title_en": "A value outside the text",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 22,
-   "items": [
-    "بدلًا من كتابة القيمة داخل الجملة",
-    "تضع عنصرًا نائبًا مثل علامة استفهام",
-    "وتقدّم القيم الفعلية عبر نداء منفصل"
-   ],
-   "reveal_at": "auto",
-   "narration": "بدلًا من وضع القيم مباشرة في جملة SQL، تستخدم عنصرًا نائبًا واحدًا، وتقدّم القيم الفعلية عبر نداء منفصل. ولا عيب في كتابة القيم مباشرة في جمل مخصّصة، لكن في البرامج يظهر الفرق سريعًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p03",
-   "kicker": "السبب الأول",
-   "kicker_en": "Security",
-   "title": "الأمان أولًا",
-   "title_en": "Security first",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 22,
-   "items": [
-    "أفضل طريقة لمنع حقن SQL",
-    "فالقيمة لا تصير جزءًا من نص الجملة",
-    "وبذلك لا يمكنها أن تغيّر معناها"
-   ],
-   "reveal_at": "auto",
-   "narration": "السبب الأول هو الأمان: وسائط الربط أفضل طريقة لمنع حقن SQL. فالقيمة لا تصير جزءًا من نص الجملة أبدًا، وبذلك لا يمكنها أن تغيّر معناها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p04",
-   "kicker": "السبب الثاني",
-   "kicker_en": "The plan cache",
-   "title": "جملة واحدة، خطة واحدة",
-   "title_en": "One statement, one plan",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "قواعد البيانات تحتفظ بخطط التنفيذ",
-    "وتعيد استخدامها للجملة نفسها تمامًا",
-    "والقيمة المكتوبة تجعل كل استعلام جملة جديدة"
-   ],
-   "reveal_at": "auto",
-   "narration": "والسبب الثاني هو الأداء: القواعد التي تملك ذاكرة لخطط التنفيذ، مثل SQL Server وأوراكل، تعيد استخدام الخطة للجملة نفسها تمامًا. أما كتابة القيم فتجعل كل استعلام جملة جديدة، فتعيد بناء الخطة كل مرة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p05",
-   "kicker": "الثمن",
-   "kicker_en": "The price",
-   "title": "تقدير أعمى",
-   "title_en": "A blind estimate",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "المُحسِّن لا يرى القيمة الفعلية",
-    "فيفترض توزيعًا متساويًا",
-    "ويختار الخطة نفسها في كل الحالات"
-   ],
-   "reveal_at": "auto",
-   "narration": "لكن للمقابل ثمن: المُحسِّن لا يرى القيمة الفعلية، فيفترض توزيعًا متساويًا، ويحصل دائمًا على التقدير نفسه. وبذلك يختار الخطة نفسها في كل الحالات، ولو كانت قيمة أخرى تستحق خطة أخرى."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p06",
-   "kicker": "المثال",
-   "kicker_en": "Two values, two plans",
-   "title": "القيمة تقلب الخطة",
-   "title_en": "The value flips the plan",
-   "title_px": 84,
-   "item_px": 32,
-   "item_pad": 14,
-   "items": [
-    "شركة صغيرة: تسعة وتسعون صفًا، والفهرس أفضل",
-    "وشركة كبيرة: ألف صف، والمسح الكامل أرخص"
-   ],
-   "code": "SELECT first_name, last_name\n  FROM employees\n WHERE subsidiary_id = 30",
-   "code_caption": "نفس الجملة، وقيمة أخرى تعني خطة أخرى",
-   "reveal_at": "auto",
-   "narration": "خذ هذا المثال: البحث عن شركة فرعية كبيرة يعيد ألف صف، والمسح الكامل هنا أرخص من الفهرس. ولو كانت القيمة عشرين لكانت النتيجة تسعة وتسعين صفًا، والفهرس أفضل. القيمة نفسها هي التي تقلب الخطة.",
-   "extra_css": ".code pre{font-size:24px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p07",
-   "kicker": "الاستثناء",
-   "kicker_en": "When the value matters",
-   "title": "متى تُظهر القيمة؟",
-   "title_en": "When a value should be seen",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "رموز حالة موزّعة توزيعًا غير منتظم",
-    "والجداول والأدوات المقسّمة على مناطق تخزين",
-    "وبعض استعلامات LIKE"
-   ],
-   "reveal_at": "auto",
-   "narration": "فمتى يُفترض أن تؤثر القيمة في الخطة؟ مع رموز حالة موزّعة توزيعًا غير منتظم، مثل todo و done. ومع الجداول المقسّمة على عدة مناطق تخزين. وبعض استعلامات LIKE أيضًا، كما سنرى في القسم التالي."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p08",
-   "kicker": "القاعدة",
-   "kicker_en": "The rule of thumb",
-   "title": "عند الشك: معامل",
-   "title_en": "When in doubt, bind",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "استخدم وسائط الربط عند الشك",
-    "ولو لمنع حقن SQL وحدها",
-    "فالحالات التي تحتاج قيمة صريحة قليلة"
-   ],
-   "reveal_at": "auto",
-   "narration": "والقاعدة العملية بسيطة: استخدم وسائط الربط عند الشك، ولو لمنع حقن SQL وحدها. فالحالات التي تؤثر فيها القيمة الفعلية في الخطة قليلة، ولا تستحق أن تُعمّم عليها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p09",
-   "kicker": "في اللغات",
-   "kicker_en": "Across languages",
-   "title": "الفرق سطر واحد",
-   "title_en": "One line of difference",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "أمثلة بلغات عدة، كلها بالنسختين",
-    "القيمة داخل النص، والمعامل خارجه",
-    "والفرق في النداء سطر واحد"
-   ],
-   "reveal_at": "auto",
-   "narration": "وتعرض الصفحة أمثلة بلغات عدة: C# و Java و Perl و PHP. في كل لغة ترى النسختين: القيمة داخل الجملة، والمعامل خارجها. والفرق في النداء سطر واحد، لكن أثره في الأمان والخطة كبير."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p10",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "المعامل هو الأصل",
-   "title_en": "Binding is the default",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "وسائط الربط هي الأصل",
-    "والقيمة الصريحة استثناء يحتاج سببًا",
-    "والخطة تحتاج إحصاءات سليمة أصلًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: وسائط الربط هي الأصل، والقيمة الصريحة استثناء يحتاج سببًا. وتذكّر أن الخطة تحتاج إحصاءات سليمة، فبلا مدرّج تكراري لا يوجد تقدير جيد أصلًا."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-bind-parameters-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البحث عن النطاقات",
-   "title_en": "Searching for Ranges",
-   "title_px": 92,
-   "byline": "الصفحة التالية · البحث عن النطاقات",
-   "url": "/book/use-the-index-luke/sql-where-clause-searching-for-ranges/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي القسم التالي نخرج من التساوي إلى النطاقات: أكبر وأصغر و BETWEEN، وما يحدث للفهرس حينها."
-  }
- ]
+  ]
 }

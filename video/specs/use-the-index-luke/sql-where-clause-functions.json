@@ -1,172 +1,172 @@
 {
- "id": "use-the-index-luke/sql-where-clause-functions--index",
- "book": "use-the-index-luke",
- "title": "Functions (الدوال)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Functions in the where clause (فصلًا فصلًا · الدوال)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.263
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-functions--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-functions-p01",
-   "eyebrow": "الدوال",
-   "eyebrow_en": "Functions",
-   "title": "فهرس على تعبير",
-   "title_en": "Functions",
-   "title_px": 118,
-   "byline": "كيف ترفع قيد حالة الأحرف دون أن تخسر الأداء",
-   "lede": "خمس قواعد بيانات، وفكرة واحدة تتحقّق بطرق مختلفة.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-functions--index",
+  "book": "use-the-index-luke",
+  "title": "Functions (الدوال)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Functions in the where clause (الدوال)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.263
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-functions--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "5",
-     "label": "قواعد بيانات"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-functions-p01",
+      "eyebrow": "الدوال",
+      "eyebrow_en": "Functions",
+      "title": "فهرس على تعبير",
+      "title_en": "Functions",
+      "title_px": 118,
+      "byline": "كيف ترفع قيد حالة الأحرف دون أن تخسر الأداء",
+      "lede": "خمس قواعد بيانات، وفكرة واحدة تتحقّق بطرق مختلفة.",
+      "stats": [
+        {
+          "value": "5",
+          "label": "قواعد بيانات"
+        },
+        {
+          "value": "3",
+          "label": "أساليب للفهرسة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "حسّن الفهرس على عمود LAST_NAME الأداء تحسنًا كبيرًا، لكنه يلزمك بالبحث بحالة الأحرف نفسها المخزّنة في القاعدة. وهذا القسم يعلّمك كيف ترفع ذلك القيد دون أن تخسر الأداء."
     },
     {
-     "value": "3",
-     "label": "أساليب للفهرسة"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-p02",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ثلاثة طرق لفهرسة النتيجة",
+      "title_en": "Three ways to index a result",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 22,
+      "items": [
+        "فهرس على التعبير نفسه",
+        "أو عمود مولّد يحمل النتيجة ثم تفهرسه",
+        "أو عمود حقيقي يصونه مُشغِّل أو طبقة التطبيق"
+      ],
+      "reveal_at": "auto",
+      "narration": "الفكرة واحدة في كل قاعدة بيانات تقريبًا: إما أن تفهرس التعبير نفسه، أو تضيف عمودًا يحمل نتيجته ثم تفهرسه. والعمود الحقيقي يُصان بمُشغِّل أو بطبقة التطبيق، أيّهما أنسب لك."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-p03",
+      "kicker": "Db2",
+      "kicker_en": "Db2 on LUW",
+      "title": "منذ 10.5",
+      "title_en": "Supported since 10.5",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهارس القائمة على الدوال متاحة منذ الإصدار 10.5",
+        "ولا تُقبل الدوال المعرّفة من المستخدم",
+        "والحل الاحتياطي عمود حقيقي يستخدمه بند where"
+      ],
+      "reveal_at": "auto",
+      "narration": "في Db2 على LUW صار الفهرس القائم على دالة متاحًا منذ الإصدار 10.5. لكن الدوال المعرّفة من المستخدم ممنوعة في الفهارس. فالحل الاحتياطي عمود حقيقي، ويجب أن يستخدمه بند where دون التعبير."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-p04",
+      "kicker": "MySQL",
+      "kicker_en": "MySQL",
+      "title": "غير حسّاسة افتراضيًا",
+      "title_en": "Insensitive by default",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "حالة الأحرف غير مؤثرة افتراضيًا",
+        "ويمكن التحكم بذلك على مستوى العمود",
+        "والأعمدة المولّدة قابلة للفهرسة منذ 5.7"
+      ],
+      "reveal_at": "auto",
+      "narration": "أما MySQL فهي غير حسّاسة لحالة الأحرف افتراضيًا، ويمكنك التحكم بذلك على مستوى العمود. ومنذ الإصدار 5.7 تستطيع فهرسة عمود مولّد، وهو الحل الأنظف في الإصدارات الحديثة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-p05",
+      "kicker": "أوراكل و PostgreSQL",
+      "kicker_en": "Oracle and PostgreSQL",
+      "title": "الأقدم في هذا الباب",
+      "title_en": "The oldest support",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أوراكل: فهارس الدوال منذ الإصدار الثامن",
+        "والأعمدة الافتراضية منذ الإصدار الحادي عشر",
+        "PostgreSQL: فهارس التعبيرات دعماً كاملًا منذ 7.4"
+      ],
+      "reveal_at": "auto",
+      "narration": "وأوراكل تدعم الفهارس القائمة على الدوال منذ الإصدار الثامن، وأضافت الأعمدة الافتراضية مع الإصدار الحادي عشر. و PostgreSQL تدعم الفهرسة على التعبيرات دعماً كاملًا منذ الإصدار 7.4."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-p06",
+      "kicker": "SQL Server",
+      "kicker_en": "SQL Server",
+      "title": "الأعمدة المحسوبة",
+      "title_en": "Computed columns",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عمود محسوب يمكن فهرسته منذ الإصدار 2000",
+        "ويخدم الفهرس الاستعلام عند ظهور التعبير نفسه",
+        "وهذا شرط في كل قاعدة بيانات تقريبًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "و SQL Server تعتمد الأعمدة المحسوبة، وهي قابلة للفهرسة منذ الإصدار 2000. وفي كل هذه الحالات يخدم الفهرس الاستعلام عندما يظهر التعبير المفهرس نفسه في الجملة، لا تعبيرًا يشبهه."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-functions-p07",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "التطابق التام شرط",
+      "title_en": "An exact match, or nothing",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الفهرس على تعبير لا يعمل إلا بالتطابق التام",
+        "والعمود المولّد يجعل التطابق سهلًا",
+        "وتحقّق من الخطة بعد كل تغيير"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: الفهرس على تعبير لا يعمل إلا إذا جاء التعبير نفسه تمامًا. والعمود المولّد يجعل ذلك التطابق سهلًا. وتحقّق من خطة التنفيذ بعد كل تغيير، فهي التي تقول إن كان الفهرس قد عمل."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-functions-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بحث غير حسّاس لحالة الأحرف",
+      "title_en": "Case-Insensitive Search",
+      "title_px": 84,
+      "byline": "الفيديو الثاني عشر · البحث غير الحسّاس لحالة الأحرف",
+      "url": "/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية نأخذ أول مثال عملي بالتفصيل: البحث غير الحسّاس لحالة الأحرف بدالة UPPER، ولماذا يعود إلى المسح الكامل."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "حسّن الفهرس على عمود LAST_NAME الأداء تحسنًا كبيرًا، لكنه يلزمك بالبحث بحالة الأحرف نفسها المخزّنة في القاعدة. وهذا القسم يعلّمك كيف ترفع ذلك القيد دون أن تخسر الأداء."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-p02",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "ثلاثة طرق لفهرسة النتيجة",
-   "title_en": "Three ways to index a result",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 22,
-   "items": [
-    "فهرس على التعبير نفسه",
-    "أو عمود مولّد يحمل النتيجة ثم تفهرسه",
-    "أو عمود حقيقي يصونه مُشغِّل أو طبقة التطبيق"
-   ],
-   "reveal_at": "auto",
-   "narration": "الفكرة واحدة في كل قاعدة بيانات تقريبًا: إما أن تفهرس التعبير نفسه، أو تضيف عمودًا يحمل نتيجته ثم تفهرسه. والعمود الحقيقي يُصان بمُشغِّل أو بطبقة التطبيق، أيّهما أنسب لك."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-p03",
-   "kicker": "Db2",
-   "kicker_en": "Db2 on LUW",
-   "title": "منذ 10.5",
-   "title_en": "Supported since 10.5",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الفهارس القائمة على الدوال متاحة منذ الإصدار 10.5",
-    "ولا تُقبل الدوال المعرّفة من المستخدم",
-    "والحل الاحتياطي عمود حقيقي يستخدمه بند where"
-   ],
-   "reveal_at": "auto",
-   "narration": "في Db2 على LUW صار الفهرس القائم على دالة متاحًا منذ الإصدار 10.5. لكن الدوال المعرّفة من المستخدم ممنوعة في الفهارس. فالحل الاحتياطي عمود حقيقي، ويجب أن يستخدمه بند where دون التعبير."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-p04",
-   "kicker": "MySQL",
-   "kicker_en": "MySQL",
-   "title": "غير حسّاسة افتراضيًا",
-   "title_en": "Insensitive by default",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "حالة الأحرف غير مؤثرة افتراضيًا",
-    "ويمكن التحكم بذلك على مستوى العمود",
-    "والأعمدة المولّدة قابلة للفهرسة منذ 5.7"
-   ],
-   "reveal_at": "auto",
-   "narration": "أما MySQL فهي غير حسّاسة لحالة الأحرف افتراضيًا، ويمكنك التحكم بذلك على مستوى العمود. ومنذ الإصدار 5.7 تستطيع فهرسة عمود مولّد، وهو الحل الأنظف في الإصدارات الحديثة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-p05",
-   "kicker": "أوراكل و PostgreSQL",
-   "kicker_en": "Oracle and PostgreSQL",
-   "title": "الأقدم في هذا الباب",
-   "title_en": "The oldest support",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "أوراكل: فهارس الدوال منذ الإصدار الثامن",
-    "والأعمدة الافتراضية منذ الإصدار الحادي عشر",
-    "PostgreSQL: فهارس التعبيرات دعماً كاملًا منذ 7.4"
-   ],
-   "reveal_at": "auto",
-   "narration": "وأوراكل تدعم الفهارس القائمة على الدوال منذ الإصدار الثامن، وأضافت الأعمدة الافتراضية مع الإصدار الحادي عشر. و PostgreSQL تدعم الفهرسة على التعبيرات دعماً كاملًا منذ الإصدار 7.4."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-p06",
-   "kicker": "SQL Server",
-   "kicker_en": "SQL Server",
-   "title": "الأعمدة المحسوبة",
-   "title_en": "Computed columns",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "عمود محسوب يمكن فهرسته منذ الإصدار 2000",
-    "ويخدم الفهرس الاستعلام عند ظهور التعبير نفسه",
-    "وهذا شرط في كل قاعدة بيانات تقريبًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "و SQL Server تعتمد الأعمدة المحسوبة، وهي قابلة للفهرسة منذ الإصدار 2000. وفي كل هذه الحالات يخدم الفهرس الاستعلام عندما يظهر التعبير المفهرس نفسه في الجملة، لا تعبيرًا يشبهه."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-functions-p07",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "التطابق التام شرط",
-   "title_en": "An exact match, or nothing",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "الفهرس على تعبير لا يعمل إلا بالتطابق التام",
-    "والعمود المولّد يجعل التطابق سهلًا",
-    "وتحقّق من الخطة بعد كل تغيير"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: الفهرس على تعبير لا يعمل إلا إذا جاء التعبير نفسه تمامًا. والعمود المولّد يجعل ذلك التطابق سهلًا. وتحقّق من خطة التنفيذ بعد كل تغيير، فهي التي تقول إن كان الفهرس قد عمل."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-functions-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "بحث غير حسّاس لحالة الأحرف",
-   "title_en": "Case-Insensitive Search",
-   "title_px": 84,
-   "byline": "الفيديو الثاني عشر · البحث غير الحسّاس لحالة الأحرف",
-   "url": "/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية نأخذ أول مثال عملي بالتفصيل: البحث غير الحسّاس لحالة الأحرف بدالة UPPER، ولماذا يعود إلى المسح الكامل."
-  }
- ]
+  ]
 }

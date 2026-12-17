@@ -1,210 +1,210 @@
 {
- "id": "use-the-index-luke/sql-where-clause-obfuscation-concatenation--index",
- "book": "use-the-index-luke",
- "title": "Combining Columns (دمج الأعمدة)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Combining columns (فصلًا فصلًا · دمج الأعمدة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.778
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-obfuscation-concatenation--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p01",
-   "eyebrow": "بيانات مشتقة",
-   "eyebrow_en": "Derived data",
-   "title": "دمج الأعمدة",
-   "title_en": "Combining Columns",
-   "title_px": 96,
-   "byline": "الفهرس على الأعمدة، والبحث على نتيجة دمجها",
-   "lede": "شرط واحد زائد يعيد جزءًا من الفهرس.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-obfuscation-concatenation--index",
+  "book": "use-the-index-luke",
+  "title": "Combining Columns (دمج الأعمدة)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Combining columns (دمج الأعمدة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.778
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-obfuscation-concatenation--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "عمودان في شرط واحد"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p01",
+      "eyebrow": "بيانات مشتقة",
+      "eyebrow_en": "Derived data",
+      "title": "دمج الأعمدة",
+      "title_en": "Combining Columns",
+      "title_px": 96,
+      "byline": "الفهرس على الأعمدة، والبحث على نتيجة دمجها",
+      "lede": "شرط واحد زائد يعيد جزءًا من الفهرس.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "عمودان في شرط واحد"
+        },
+        {
+          "value": "1",
+          "label": "شرط زائد ينقذ الخطة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "يتناول هذا القسم تعتيمًا شائعًا يؤثر في الفهارس المُسلسلة: أن تدمج عمودين في الشرط، فيبحث الاستعلام على بيانات مشتقة لا على الأعمدة المفهرسة."
     },
     {
-     "value": "1",
-     "label": "شرط زائد ينقذ الخطة"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "تاريخ ووقت في تعبير",
+      "title_en": "Date and time in one expression",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "آخر أربع وعشرين ساعة، بدمج العمودين"
+      ],
+      "code": "SELECT ...\n  FROM ...\n WHERE ADDTIME(date_column, time_column)\n     > DATE_ADD(now(), INTERVAL -1 DAY)",
+      "code_caption": "بحث على نتيجة الدمج، لا على العمودين",
+      "reveal_at": "auto",
+      "narration": "هذا الاستعلام يختار سجلات آخر أربع وعشرين ساعة، بدمج عمود التاريخ وعمود الوقت. وهو لا يستطيع استخدام فهرس مُسلسل على العمودين، لأن البحث لا يجري عليهما بل على نتيجة دمجهما.",
+      "extra_css": ".code pre{font-size:20px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p03",
+      "kicker": "السبب",
+      "kicker_en": "Why",
+      "title": "لا مسند وصول",
+      "title_en": "No access predicate",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "البحث على بيانات مشتقة",
+        "والفهرس على الأعمدة الأصلية",
+        "فلا رابط يخدم كمُسند وصول"
+      ],
+      "reveal_at": "auto",
+      "narration": "والسبب أن البحث على بيانات مشتقة، والفهرس على الأعمدة الأصلية. فلا يوجد مسند وصول يربط بينهما، ويمسح الفهرس أو الجدول بلا فائدة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p04",
+      "kicker": "الحل الأول",
+      "kicker_en": "One column, one type",
+      "title": "نوع يجمع الاثنين",
+      "title_en": "A type that holds both",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نوع واحد للتاريخ والوقت",
+        "مثل DATETIME في MySQL",
+        "فتستخدم العمود بلا دالة"
+      ],
+      "reveal_at": "auto",
+      "narration": "والحل الأول أن تستخدم نوع بيانات يجمع التاريخ والوقت معًا، مثل DATETIME في MySQL. حينها تستخدم العمود دون نداء دالة، ويخدمه فهرس عادي."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p05",
+      "kicker": "العائق",
+      "kicker_en": "When the table cannot change",
+      "title": "تغيير الجدول غير ممكن غالبًا",
+      "title_en": "The table often stays",
+      "title_px": 72,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "والفهرس على الدالة له عيوبه",
+        "وفي MySQL ليس خيارًا أصلًا",
+        "فنحتاج حلًا لا يمسّ الجدول"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكن تغيير الجدول غير ممكن في كثير من الأحيان. والفهرس القائم على دالة خيار له عيوبه التي نوقشت، وفي MySQL ليس خيارًا أصلًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p06",
+      "kicker": "الحل الثاني",
+      "kicker_en": "A redundant condition",
+      "title": "شرط زائد على عمود واحد",
+      "title_en": "One extra condition",
+      "title_px": 76,
+      "item_px": 28,
+      "item_pad": 10,
+      "items": [
+        "الشرط لا يغيّر النتيجة، لكنه مرشّح مباشر"
+      ],
+      "code": " WHERE ADDTIME(date_column, time_column)\n     > DATE_ADD(now(), INTERVAL -1 DAY)\n   AND date_column\n    >= DATE(DATE_ADD(now(), INTERVAL -1 DAY))",
+      "code_caption": "شرط على عمود التاريخ وحده، فيُستخدم كمُسند وصول",
+      "reveal_at": "auto",
+      "narration": "فيبقى حل ثالث: نضيف شرطًا زائدًا على عمود التاريخ وحده. الشرط زائد تمامًا ولا يغيّر النتيجة، لكنه مرشّح مباشر على العمود، فيُستخدم كمسند وصول ويضيّق النطاق.",
+      "extra_css": ".code pre{font-size:18px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p07",
+      "kicker": "القاعدة",
+      "kicker_en": "The technique",
+      "title": "شرط زائد على الأهم",
+      "title_en": "Extra condition on the key column",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عندما يجمع شرط النطاق عدة أعمدة",
+        "أضف شرطًا على العمود الأكثر أهمية",
+        "وهو تقريب جيد بما يكفي عادة"
+      ],
+      "reveal_at": "auto",
+      "narration": "وهذه التقنية ليست مثالية، لكنها تقريب جيد بما يكفي عادة. والقاعدة: استخدم شرطًا زائدًا على العمود الأكثر أهمية عندما يجمع شرط نطاق بين عدة أعمدة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p08",
+      "kicker": "النصوص أيضًا",
+      "kicker_en": "Text columns too",
+      "title": "تنسيق يعطي ترتيبًا",
+      "title_en": "A format that sorts",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تصلح للتواريخ المخزّنة نصًا",
+        "بشرط تنسيق يعطي ترتيبًا زمنيًا",
+        "مثل ISO 8601"
+      ],
+      "reveal_at": "auto",
+      "narration": "وتصلح التقنية نفسها لتواريخ مخزّنة نصًا، بشرط تنسيق يعطي ترتيبًا زمنيًا عند الترتيب المعجمي، مثل ISO 8601. فحينها يقارن النص كما يقارن التاريخ."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p09",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "لا تدمج ما تبحث عنه",
+      "title_en": "Do not merge what you search",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا تدمج ما تريد البحث عليه",
+        "وإن اضطررت، فشرط زائد على عمود مفهرس",
+        "فالعمود المكشوف هو الأصل"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: لا تدمج ما تريد البحث عليه. وإن اضطررت، فأضف شرطًا زائدًا على عمود مفهرس. فالعمود المكشوف هو الأصل، والباقي حلول مؤقتة."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المنطق الذكي",
+      "title_en": "Smart Logic",
+      "title_px": 100,
+      "byline": "الصفحة التالية · المنطق الذكي",
+      "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-smart-logic/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية نرى أذكى طريقة لإبطاء SQL: المنطق الذكي."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "يتناول هذا القسم تعتيمًا شائعًا يؤثر في الفهارس المُسلسلة: أن تدمج عمودين في الشرط، فيبحث الاستعلام على بيانات مشتقة لا على الأعمدة المفهرسة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p02",
-   "kicker": "المثال",
-   "kicker_en": "The example",
-   "title": "تاريخ ووقت في تعبير",
-   "title_en": "Date and time in one expression",
-   "title_px": 76,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "آخر أربع وعشرين ساعة، بدمج العمودين"
-   ],
-   "code": "SELECT ...\n  FROM ...\n WHERE ADDTIME(date_column, time_column)\n     > DATE_ADD(now(), INTERVAL -1 DAY)",
-   "code_caption": "بحث على نتيجة الدمج، لا على العمودين",
-   "reveal_at": "auto",
-   "narration": "هذا الاستعلام يختار سجلات آخر أربع وعشرين ساعة، بدمج عمود التاريخ وعمود الوقت. وهو لا يستطيع استخدام فهرس مُسلسل على العمودين، لأن البحث لا يجري عليهما بل على نتيجة دمجهما.",
-   "extra_css": ".code pre{font-size:20px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p03",
-   "kicker": "السبب",
-   "kicker_en": "Why",
-   "title": "لا مسند وصول",
-   "title_en": "No access predicate",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "البحث على بيانات مشتقة",
-    "والفهرس على الأعمدة الأصلية",
-    "فلا رابط يخدم كمُسند وصول"
-   ],
-   "reveal_at": "auto",
-   "narration": "والسبب أن البحث على بيانات مشتقة، والفهرس على الأعمدة الأصلية. فلا يوجد مسند وصول يربط بينهما، ويمسح الفهرس أو الجدول بلا فائدة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p04",
-   "kicker": "الحل الأول",
-   "kicker_en": "One column, one type",
-   "title": "نوع يجمع الاثنين",
-   "title_en": "A type that holds both",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "نوع واحد للتاريخ والوقت",
-    "مثل DATETIME في MySQL",
-    "فتستخدم العمود بلا دالة"
-   ],
-   "reveal_at": "auto",
-   "narration": "والحل الأول أن تستخدم نوع بيانات يجمع التاريخ والوقت معًا، مثل DATETIME في MySQL. حينها تستخدم العمود دون نداء دالة، ويخدمه فهرس عادي."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p05",
-   "kicker": "العائق",
-   "kicker_en": "When the table cannot change",
-   "title": "تغيير الجدول غير ممكن غالبًا",
-   "title_en": "The table often stays",
-   "title_px": 72,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "والفهرس على الدالة له عيوبه",
-    "وفي MySQL ليس خيارًا أصلًا",
-    "فنحتاج حلًا لا يمسّ الجدول"
-   ],
-   "reveal_at": "auto",
-   "narration": "لكن تغيير الجدول غير ممكن في كثير من الأحيان. والفهرس القائم على دالة خيار له عيوبه التي نوقشت، وفي MySQL ليس خيارًا أصلًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p06",
-   "kicker": "الحل الثاني",
-   "kicker_en": "A redundant condition",
-   "title": "شرط زائد على عمود واحد",
-   "title_en": "One extra condition",
-   "title_px": 76,
-   "item_px": 28,
-   "item_pad": 10,
-   "items": [
-    "الشرط لا يغيّر النتيجة، لكنه مرشّح مباشر"
-   ],
-   "code": " WHERE ADDTIME(date_column, time_column)\n     > DATE_ADD(now(), INTERVAL -1 DAY)\n   AND date_column\n    >= DATE(DATE_ADD(now(), INTERVAL -1 DAY))",
-   "code_caption": "شرط على عمود التاريخ وحده، فيُستخدم كمُسند وصول",
-   "reveal_at": "auto",
-   "narration": "فيبقى حل ثالث: نضيف شرطًا زائدًا على عمود التاريخ وحده. الشرط زائد تمامًا ولا يغيّر النتيجة، لكنه مرشّح مباشر على العمود، فيُستخدم كمسند وصول ويضيّق النطاق.",
-   "extra_css": ".code pre{font-size:18px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p07",
-   "kicker": "القاعدة",
-   "kicker_en": "The technique",
-   "title": "شرط زائد على الأهم",
-   "title_en": "Extra condition on the key column",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "عندما يجمع شرط النطاق عدة أعمدة",
-    "أضف شرطًا على العمود الأكثر أهمية",
-    "وهو تقريب جيد بما يكفي عادة"
-   ],
-   "reveal_at": "auto",
-   "narration": "وهذه التقنية ليست مثالية، لكنها تقريب جيد بما يكفي عادة. والقاعدة: استخدم شرطًا زائدًا على العمود الأكثر أهمية عندما يجمع شرط نطاق بين عدة أعمدة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p08",
-   "kicker": "النصوص أيضًا",
-   "kicker_en": "Text columns too",
-   "title": "تنسيق يعطي ترتيبًا",
-   "title_en": "A format that sorts",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "تصلح للتواريخ المخزّنة نصًا",
-    "بشرط تنسيق يعطي ترتيبًا زمنيًا",
-    "مثل ISO 8601"
-   ],
-   "reveal_at": "auto",
-   "narration": "وتصلح التقنية نفسها لتواريخ مخزّنة نصًا، بشرط تنسيق يعطي ترتيبًا زمنيًا عند الترتيب المعجمي، مثل ISO 8601. فحينها يقارن النص كما يقارن التاريخ."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p09",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "لا تدمج ما تبحث عنه",
-   "title_en": "Do not merge what you search",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "لا تدمج ما تريد البحث عليه",
-    "وإن اضطررت، فشرط زائد على عمود مفهرس",
-    "فالعمود المكشوف هو الأصل"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: لا تدمج ما تريد البحث عليه. وإن اضطررت، فأضف شرطًا زائدًا على عمود مفهرس. فالعمود المكشوف هو الأصل، والباقي حلول مؤقتة."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-concatenation-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المنطق الذكي",
-   "title_en": "Smart Logic",
-   "title_px": 100,
-   "byline": "الصفحة التالية · المنطق الذكي",
-   "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-smart-logic/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية نرى أذكى طريقة لإبطاء SQL: المنطق الذكي."
-  }
- ]
+  ]
 }

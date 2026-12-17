@@ -1,171 +1,171 @@
 {
- "id": "use-the-index-luke/sql-join-sort-merge-join--index",
- "book": "use-the-index-luke",
- "title": "Sort Merge (دمج الترتيب)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · The join operation (فصلًا فصلًا · عملية الربط)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-join-sort-merge-join--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-join-sort-merge-p01",
-   "eyebrow": "الخوارزمية الثالثة",
-   "eyebrow_en": "The third algorithm",
-   "title": "دمج الترتيب",
-   "title_en": "Sort Merge",
-   "title_px": 96,
-   "byline": "قائمتان مرتَّبتان كسحّاب",
-   "lede": "والترتيب شرطه وثمنه معًا.",
-   "stats": [
+  "id": "use-the-index-luke/sql-join-sort-merge-join--index",
+  "book": "use-the-index-luke",
+  "title": "Sort Merge (دمج الترتيب)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "The join operation (عملية الربط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-join-sort-merge-join--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "طرفان مرتَّبان"
+      "template": "title",
+      "id": "use-the-index-luke-sql-join-sort-merge-p01",
+      "eyebrow": "الخوارزمية الثالثة",
+      "eyebrow_en": "The third algorithm",
+      "title": "دمج الترتيب",
+      "title_en": "Sort Merge",
+      "title_px": 96,
+      "byline": "قائمتان مرتَّبتان كسحّاب",
+      "lede": "والترتيب شرطه وثمنه معًا.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "طرفان مرتَّبان"
+        },
+        {
+          "value": "0",
+          "label": "فهرس على مُسندات الربط"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "ربط الدمج بالترتيب يجمع قائمتين مرتَّبتين كما يُغلق السحّاب، فيمرّ على الطرفين مرة واحدة. وشرطه أن يكون الطرفان مرتَّبين بمُسندات الربط."
     },
     {
-     "value": "0",
-     "label": "فهرس على مُسندات الربط"
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-sort-merge-p02",
+      "kicker": "الفهرسة",
+      "kicker_en": "The indexing",
+      "title": "كالتجزئة هنا",
+      "title_en": "Same indexes as hash",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهرس للمُسندات المستقلة",
+        "لا لمُسندات الربط",
+        "فهي بلا جدوى هنا أيضًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويحتاج ربط الدمج الفهارس نفسها التي يحتاجها الربط بالتجزئة: فهرسًا للمُسندات المستقلة لقراءة السجلات المرشحة دفعة واحدة. أما فهرسة مُسندات الربط فلا جدوى منها."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-sort-merge-p03",
+      "kicker": "ما يميّزه",
+      "kicker_en": "What sets it apart",
+      "title": "تناظر مطلق",
+      "title_en": "Fully symmetric",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ترتيب الربط لا يغيّر شيئًا",
+        "ولا حتى في الأداء",
+        "وهذا نادر في الخوارزميات"
+      ],
+      "reveal_at": "auto",
+      "narration": "وفيه جانب فريد: التناظر المطلق. فترتيب الربط لا يُحدث أي فرق، ولا حتى في الأداء، وهذا نادر في الخوارزميات الأخرى."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-sort-merge-p04",
+      "kicker": "الربط الخارجي",
+      "kicker_en": "Outer joins",
+      "title": "أيسر وأيمن معًا",
+      "title_en": "Left and right at once",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اتجاه الربط لا يقيّده",
+        "فينفّذ ربطًا خارجيًا كاملًا",
+        "بخلاف الخوارزميات الأخرى"
+      ],
+      "reveal_at": "auto",
+      "narration": "وهذه الخاصية مفيدة جدًا للربط الخارجي: الاتجاه لا يفرض ترتيبًا، ويستطيع تنفيذ ربط خارجي أيسر وأيمن في الوقت نفسه، وهو الربط الخارجي الكامل."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-sort-merge-p05",
+      "kicker": "الثمن",
+      "kicker_en": "The price",
+      "title": "الترتيب باهظ",
+      "title_en": "Sorting is expensive",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أداؤه جيد بعد الترتيب",
+        "لكن ترتيب الطرفين باهظ",
+        "والتجزئة تعالج طرفًا واحدًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومع أن أداءه جيد جدًا بعد فرز المدخلات، فقلّما يُستخدم لأن ترتيب الطرفين باهظ. أما الربط بالتجزئة فيحتاج معالجة مسبقة لطرف واحد فقط."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-sort-merge-p06",
+      "kicker": "متى يبرع",
+      "kicker_en": "Where it shines",
+      "title": "حين يكون مرتَّبًا",
+      "title_en": "When it is already sorted",
+      "title_px": 80,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "إذا كانت المدخلات مرتَّبة أصلًا",
+        "فلا فرز إضافي",
+        "والفهرس يوفّر الترتيب"
+      ],
+      "reveal_at": "auto",
+      "narration": "وتبرز قوته إذا كانت المدخلات مرتَّبة أصلًا، فيُستغنى عن الترتيب كليًا باستغلال ترتيب الفهرس. وهذا موضوع فصل الفرز والتجميع، لكن التجزئة تتفوق في حالات كثيرة."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-join-sort-merge-p07",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "الترتيب هو الشرط",
+      "title_en": "Sorted, or it costs",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مرتَّبًا: خوارزمية ممتازة",
+        "وغير مرتَّب: ثمن باهظ",
+        "والفهرس قد يوفّر الترتيب"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: ربط الدمج ممتاز إذا جاءت المدخلات مرتَّبة، وباهظ إن وجب فرزها. والفهرس هو ما يجعل الترتيب مجانيًا أحيانًا."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-join-sort-merge-p08",
+      "eyebrow": "الفصل التالي",
+      "eyebrow_en": "Next chapter",
+      "title": "تجميع البيانات",
+      "title_en": "Clustering",
+      "title_px": 84,
+      "byline": "الفصل التالي · تجميع البيانات",
+      "url": "/book/use-the-index-luke/sql-clustering/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وبهذا نغلق فصل الربط. وفي الفصل التالي ننتقل إلى التجمّع: كيف تتوزّع الصفوف على صفحات القرص، ولماذا يغيّر ذلك كل شيء."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "ربط الدمج بالترتيب يجمع قائمتين مرتَّبتين كما يُغلق السحّاب، فيمرّ على الطرفين مرة واحدة. وشرطه أن يكون الطرفان مرتَّبين بمُسندات الربط."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-sort-merge-p02",
-   "kicker": "الفهرسة",
-   "kicker_en": "The indexing",
-   "title": "كالتجزئة هنا",
-   "title_en": "Same indexes as hash",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "فهرس للمُسندات المستقلة",
-    "لا لمُسندات الربط",
-    "فهي بلا جدوى هنا أيضًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "ويحتاج ربط الدمج الفهارس نفسها التي يحتاجها الربط بالتجزئة: فهرسًا للمُسندات المستقلة لقراءة السجلات المرشحة دفعة واحدة. أما فهرسة مُسندات الربط فلا جدوى منها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-sort-merge-p03",
-   "kicker": "ما يميّزه",
-   "kicker_en": "What sets it apart",
-   "title": "تناظر مطلق",
-   "title_en": "Fully symmetric",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ترتيب الربط لا يغيّر شيئًا",
-    "ولا حتى في الأداء",
-    "وهذا نادر في الخوارزميات"
-   ],
-   "reveal_at": "auto",
-   "narration": "وفيه جانب فريد: التناظر المطلق. فترتيب الربط لا يُحدث أي فرق، ولا حتى في الأداء، وهذا نادر في الخوارزميات الأخرى."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-sort-merge-p04",
-   "kicker": "الربط الخارجي",
-   "kicker_en": "Outer joins",
-   "title": "أيسر وأيمن معًا",
-   "title_en": "Left and right at once",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "اتجاه الربط لا يقيّده",
-    "فينفّذ ربطًا خارجيًا كاملًا",
-    "بخلاف الخوارزميات الأخرى"
-   ],
-   "reveal_at": "auto",
-   "narration": "وهذه الخاصية مفيدة جدًا للربط الخارجي: الاتجاه لا يفرض ترتيبًا، ويستطيع تنفيذ ربط خارجي أيسر وأيمن في الوقت نفسه، وهو الربط الخارجي الكامل."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-sort-merge-p05",
-   "kicker": "الثمن",
-   "kicker_en": "The price",
-   "title": "الترتيب باهظ",
-   "title_en": "Sorting is expensive",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "أداؤه جيد بعد الترتيب",
-    "لكن ترتيب الطرفين باهظ",
-    "والتجزئة تعالج طرفًا واحدًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومع أن أداءه جيد جدًا بعد فرز المدخلات، فقلّما يُستخدم لأن ترتيب الطرفين باهظ. أما الربط بالتجزئة فيحتاج معالجة مسبقة لطرف واحد فقط."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-sort-merge-p06",
-   "kicker": "متى يبرع",
-   "kicker_en": "Where it shines",
-   "title": "حين يكون مرتَّبًا",
-   "title_en": "When it is already sorted",
-   "title_px": 80,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "إذا كانت المدخلات مرتَّبة أصلًا",
-    "فلا فرز إضافي",
-    "والفهرس يوفّر الترتيب"
-   ],
-   "reveal_at": "auto",
-   "narration": "وتبرز قوته إذا كانت المدخلات مرتَّبة أصلًا، فيُستغنى عن الترتيب كليًا باستغلال ترتيب الفهرس. وهذا موضوع فصل الفرز والتجميع، لكن التجزئة تتفوق في حالات كثيرة."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-join-sort-merge-p07",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "الترتيب هو الشرط",
-   "title_en": "Sorted, or it costs",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "مرتَّبًا: خوارزمية ممتازة",
-    "وغير مرتَّب: ثمن باهظ",
-    "والفهرس قد يوفّر الترتيب"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: ربط الدمج ممتاز إذا جاءت المدخلات مرتَّبة، وباهظ إن وجب فرزها. والفهرس هو ما يجعل الترتيب مجانيًا أحيانًا."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-join-sort-merge-p08",
-   "eyebrow": "الفصل التالي",
-   "eyebrow_en": "Next chapter",
-   "title": "تجميع البيانات",
-   "title_en": "Clustering",
-   "title_px": 84,
-   "byline": "الفصل التالي · تجميع البيانات",
-   "url": "/book/use-the-index-luke/sql-clustering/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وبهذا نغلق فصل الربط. وفي الفصل التالي ننتقل إلى التجمّع: كيف تتوزّع الصفوف على صفحات القرص، ولماذا يغيّر ذلك كل شيء."
-  }
- ]
+  ]
 }

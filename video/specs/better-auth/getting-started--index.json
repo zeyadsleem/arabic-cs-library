@@ -1,34 +1,34 @@
 {
- "id": "better-auth/getting-started",
- "book": "better-auth",
- "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
- "head_right": "Chapter by chapter · Getting started (فصلاً فصلاً · مقدمات)",
- "voice": "ar-EG",
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "scenes": [
-  {
-   "template": "closing",
-   "id": "better-auth-getting-started-closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التثبيت",
-   "title_en": "Installation",
-   "title_px": 112,
-   "byline": "الصفحة التالية · التثبيت",
-   "url": "/book/better-auth/getting-started/installation/",
-   "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
-   "reveal_at": "auto"
-  }
- ],
- "provenance": {
-  "page": "content/better-auth/getting-started--index.md",
-  "reconstructed": "closing-card only",
-  "read_from": "the served clip's closing frame",
-  "rebuild_guard": "Closing-card-only spec for a page that has a row in the video map and no spec anywhere in the tree (checked by provenance page, not by filename). The eyebrow, head strip, note and the fact that the card had no byline were read from the served clip's closing frame; the destination, its Arabic and English names, the byline and the corrected eyebrow التالي come from the manifest entry for getting-started/installation, because the previous destination (concepts/index) was a different chapter's index. fps, size and voice are renderer defaults. No narration, duration or audio reference is asserted: the splice copies the served audio untouched."
- },
- "version": 1
+  "id": "better-auth/getting-started",
+  "book": "better-auth",
+  "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
+  "head_right": "Getting started (فصلاً فصلاً · مقدمات)",
+  "voice": "ar-EG",
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "scenes": [
+    {
+      "template": "closing",
+      "id": "better-auth-getting-started-closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التثبيت",
+      "title_en": "Installation",
+      "title_px": 112,
+      "byline": "الصفحة التالية · التثبيت",
+      "url": "/book/better-auth/getting-started/installation/",
+      "note": "Better Auth — مصادقة شاملة لـ TypeScript — Bereket Engida (MIT) · الترجمة العربية · github.com/better-auth/better-auth/blob/main/LICENSE",
+      "reveal_at": "auto"
+    }
+  ],
+  "provenance": {
+    "page": "content/better-auth/getting-started--index.md",
+    "reconstructed": "closing-card only",
+    "read_from": "the served clip's closing frame",
+    "rebuild_guard": "Closing-card-only spec for a page that has a row in the video map and no spec anywhere in the tree (checked by provenance page, not by filename). The eyebrow, head strip, note and the fact that the card had no byline were read from the served clip's closing frame; the destination, its Arabic and English names, the byline and the corrected eyebrow التالي come from the manifest entry for getting-started/installation, because the previous destination (concepts/index) was a different chapter's index. fps, size and voice are renderer defaults. No narration, duration or audio reference is asserted: the splice copies the served audio untouched."
+  },
+  "version": 1
 }

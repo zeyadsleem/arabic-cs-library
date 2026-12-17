@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "Logger Middleware (برمجية وسيطة للتسجيل)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · Logger Middleware (فصلًا فصلًا · برمجية وسيطة للتسجيل)",
+  "head_right": "Logger Middleware (برمجية وسيطة للتسجيل)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"

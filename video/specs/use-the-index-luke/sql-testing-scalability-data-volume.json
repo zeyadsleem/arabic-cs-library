@@ -3,7 +3,7 @@
   "book": "use-the-index-luke",
   "title": "Performance Impacts of Data Volume (آثار حجم البيانات في الأداء)",
   "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
-  "head_right": "Chapter by chapter · Testing scalability (فصلًا فصلًا · اختبار قابلية التوسّع)",
+  "head_right": "Testing scalability (اختبار قابلية التوسّع)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"

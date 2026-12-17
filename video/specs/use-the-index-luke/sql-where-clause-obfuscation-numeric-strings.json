@@ -1,192 +1,192 @@
 {
- "id": "use-the-index-luke/sql-where-clause-obfuscation-numeric-strings--index",
- "book": "use-the-index-luke",
- "title": "Numeric Strings (السلاسل الرقمية)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Numeric strings (فصلًا فصلًا · السلاسل الرقمية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.577
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-obfuscation-numeric-strings--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p01",
-   "eyebrow": "خلط الأنواع",
-   "eyebrow_en": "Mixing types",
-   "title": "السلاسل الرقمية",
-   "title_en": "Numeric Strings",
-   "title_px": 96,
-   "byline": "الرقم المخزّن نصًا ليس رقمًا",
-   "lede": "علامة اقتباس واحدة تفصل بين فهرس ومسح كامل.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-obfuscation-numeric-strings--index",
+  "book": "use-the-index-luke",
+  "title": "Numeric Strings (السلاسل الرقمية)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Numeric strings (السلاسل الرقمية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.577
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-obfuscation-numeric-strings--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "شكلان للمقارنة"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p01",
+      "eyebrow": "خلط الأنواع",
+      "eyebrow_en": "Mixing types",
+      "title": "السلاسل الرقمية",
+      "title_en": "Numeric Strings",
+      "title_px": 96,
+      "byline": "الرقم المخزّن نصًا ليس رقمًا",
+      "lede": "علامة اقتباس واحدة تفصل بين فهرس ومسح كامل.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "شكلان للمقارنة"
+        },
+        {
+          "value": "1",
+          "label": "علامة اقتباس تفرّق"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "السلاسل الرقمية أرقام مخزّنة في أعمدة نصية. ورغم أنها ممارسة سيئة للغاية، فإنها لا تجعل الفهرس عديم الفائدة تلقائيًا إذا عاملتها باستمرار كسلسلة."
     },
     {
-     "value": "1",
-     "label": "علامة اقتباس تفرّق"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p02",
+      "kicker": "الصحيح",
+      "kicker_en": "The right comparison",
+      "title": "قارن سلسلة بسلسلة",
+      "title_en": "Compare string to string",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "علامات الاقتباس تحفظ نوع الطرفين"
+      ],
+      "code": "SELECT ...\n  FROM ...\n WHERE numeric_string = '42'",
+      "code_caption": "الفهرس على العمود يخدم هذا الشرط",
+      "reveal_at": "auto",
+      "narration": "بهذه الجملة يمكن للفهرس على العمود أن يُستخدم، لأنك تقارن سلسلة بسلسلة. فعلامات الاقتباس ليست تفصيلًا شكليًا هنا، بل هي التي تحفظ نوع الطرفين كما هما.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p03",
+      "kicker": "الخاطئ",
+      "kicker_en": "The wrong comparison",
+      "title": "قارن سلسلة برقم",
+      "title_en": "Compare string to number",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "علامات الاقتباس ناقصة، والفرق كبير"
+      ],
+      "code": "SELECT ...\n  FROM ...\n WHERE numeric_string = 42",
+      "code_caption": "بعض القواعد تُصدر خطأً، وكثير منها يحوّل ضمنيًا",
+      "reveal_at": "auto",
+      "narration": "أما بحذف علامات الاقتباس، فتقارن سلسلة برقم. بعض القواعد تُصدر خطأً كما في PostgreSQL، وكثير منها يضيف تحويل نوع ضمني، فيحوّل العمود إلى رقم، فيسقط الفهرس من الحساب.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p04",
+      "kicker": "السبب",
+      "kicker_en": "Why the index drops out",
+      "title": "البحث على التحويل",
+      "title_en": "Searching a conversion",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "القاعدة تحوّل السلسلة إلى رقم",
+        "فالبحث ليس على العمود كما هو",
+        "فلا يصلح الشرط كمُسند وصول"
+      ],
+      "reveal_at": "auto",
+      "narration": "والتحويل الضمني هو المشكلة: فالبحث لا يجري على العمود كما هو، بل على نتيجة تحويله. ولذلك لا يصلح الشرط كمسند وصول، ويعود الفهرس بلا عمل."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p05",
+      "kicker": "الحل",
+      "kicker_en": "Turn it around",
+      "title": "حوّل الطرف الآخر",
+      "title_en": "Convert the other side",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا تحوّل عمود الجدول",
+        "بل حوّل مصطلح البحث",
+        "فالتحويل على الطرف الآخر مجاني"
+      ],
+      "reveal_at": "auto",
+      "narration": "والحل أن تعكس الاتجاه: لا تحوّل عمود الجدول، بل حوّل مصطلح البحث. فتحويل القيمة مرة واحدة على الطرف الآخر لا يكلّف شيئًا، ويترك العمود مكشوفًا للفهرس."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p06",
+      "kicker": "لماذا",
+      "kicker_en": "Why the database converts",
+      "title": "للرقم تمثيلات كثيرة",
+      "title_en": "A number has many spellings",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اثنان وأربعون له تمثيلات نصية كثيرة",
+        "أصفار بادئة ومسافات وعلامات",
+        "والقاعدة لا تعرف أيها مخزّن عندك"
+      ],
+      "reveal_at": "auto",
+      "narration": "وقد تتساءل لماذا لا تفعل القاعدة ذلك تلقائيًا. لأن الرقم له تمثيلات نصية كثيرة: اثنان وأربعون، وأربعون اثنان، وأصفار بادئة. والقاعدة لا تعرف أيها مخزّن عندك، فتحوّل هي السلسلة إلى رقم، لأنه تحويل لا لبس فيه."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p07",
+      "kicker": "فرق دلالي",
+      "kicker_en": "Not only performance",
+      "title": "تمثيل واحد أم كلها",
+      "title_en": "One spelling, or all of them",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التحويل إلى نص يطابق تمثيلًا واحدًا",
+        "والتحويل إلى رقم يطابقها كلها",
+        "فالفرق ليس في الأداء وحده"
+      ],
+      "reveal_at": "auto",
+      "narration": "وثمّة فرق دلالي أيضًا: التعبير الذي يحوّل إلى نص يعيد تمثيلًا واحدًا فقط للرقم، فيطابق أول شكل من القائمة. والتحويل إلى رقم يطابقها جميعًا. فالفرق ليس في الأداء وحده."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p08",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "قارن دائمًا كنص",
+      "title_en": "Always compare as text",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأرقام في أعمدة نصية مشكلة في الأصل",
+        "وإن اضطررت، فقارن دائمًا كنص",
+        "فلا تترك القاعدة تخمّن"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: تخزين الأرقام في أعمدة نصية مشكلة في الأصل، لأن رقمًا غير صالح واحدًا قد يوقف أبسط استعلام. وإن اضطررت إليه، فقارن دائمًا كنص، ولا تترك القاعدة تخمّن."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دمج الأعمدة",
+      "title_en": "Combining Columns",
+      "title_px": 100,
+      "byline": "الصفحة التالية · دمج الأعمدة",
+      "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-concatenation/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ندمج عمودين في الشرط، ونرى كيف نستعيد جزءًا من الفهرس بشرط زائد."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "السلاسل الرقمية أرقام مخزّنة في أعمدة نصية. ورغم أنها ممارسة سيئة للغاية، فإنها لا تجعل الفهرس عديم الفائدة تلقائيًا إذا عاملتها باستمرار كسلسلة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p02",
-   "kicker": "الصحيح",
-   "kicker_en": "The right comparison",
-   "title": "قارن سلسلة بسلسلة",
-   "title_en": "Compare string to string",
-   "title_px": 84,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "علامات الاقتباس تحفظ نوع الطرفين"
-   ],
-   "code": "SELECT ...\n  FROM ...\n WHERE numeric_string = '42'",
-   "code_caption": "الفهرس على العمود يخدم هذا الشرط",
-   "reveal_at": "auto",
-   "narration": "بهذه الجملة يمكن للفهرس على العمود أن يُستخدم، لأنك تقارن سلسلة بسلسلة. فعلامات الاقتباس ليست تفصيلًا شكليًا هنا، بل هي التي تحفظ نوع الطرفين كما هما.",
-   "extra_css": ".code pre{font-size:24px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p03",
-   "kicker": "الخاطئ",
-   "kicker_en": "The wrong comparison",
-   "title": "قارن سلسلة برقم",
-   "title_en": "Compare string to number",
-   "title_px": 84,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "علامات الاقتباس ناقصة، والفرق كبير"
-   ],
-   "code": "SELECT ...\n  FROM ...\n WHERE numeric_string = 42",
-   "code_caption": "بعض القواعد تُصدر خطأً، وكثير منها يحوّل ضمنيًا",
-   "reveal_at": "auto",
-   "narration": "أما بحذف علامات الاقتباس، فتقارن سلسلة برقم. بعض القواعد تُصدر خطأً كما في PostgreSQL، وكثير منها يضيف تحويل نوع ضمني، فيحوّل العمود إلى رقم، فيسقط الفهرس من الحساب.",
-   "extra_css": ".code pre{font-size:24px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p04",
-   "kicker": "السبب",
-   "kicker_en": "Why the index drops out",
-   "title": "البحث على التحويل",
-   "title_en": "Searching a conversion",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "القاعدة تحوّل السلسلة إلى رقم",
-    "فالبحث ليس على العمود كما هو",
-    "فلا يصلح الشرط كمُسند وصول"
-   ],
-   "reveal_at": "auto",
-   "narration": "والتحويل الضمني هو المشكلة: فالبحث لا يجري على العمود كما هو، بل على نتيجة تحويله. ولذلك لا يصلح الشرط كمسند وصول، ويعود الفهرس بلا عمل."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p05",
-   "kicker": "الحل",
-   "kicker_en": "Turn it around",
-   "title": "حوّل الطرف الآخر",
-   "title_en": "Convert the other side",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "لا تحوّل عمود الجدول",
-    "بل حوّل مصطلح البحث",
-    "فالتحويل على الطرف الآخر مجاني"
-   ],
-   "reveal_at": "auto",
-   "narration": "والحل أن تعكس الاتجاه: لا تحوّل عمود الجدول، بل حوّل مصطلح البحث. فتحويل القيمة مرة واحدة على الطرف الآخر لا يكلّف شيئًا، ويترك العمود مكشوفًا للفهرس."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p06",
-   "kicker": "لماذا",
-   "kicker_en": "Why the database converts",
-   "title": "للرقم تمثيلات كثيرة",
-   "title_en": "A number has many spellings",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "اثنان وأربعون له تمثيلات نصية كثيرة",
-    "أصفار بادئة ومسافات وعلامات",
-    "والقاعدة لا تعرف أيها مخزّن عندك"
-   ],
-   "reveal_at": "auto",
-   "narration": "وقد تتساءل لماذا لا تفعل القاعدة ذلك تلقائيًا. لأن الرقم له تمثيلات نصية كثيرة: اثنان وأربعون، وأربعون اثنان، وأصفار بادئة. والقاعدة لا تعرف أيها مخزّن عندك، فتحوّل هي السلسلة إلى رقم، لأنه تحويل لا لبس فيه."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p07",
-   "kicker": "فرق دلالي",
-   "kicker_en": "Not only performance",
-   "title": "تمثيل واحد أم كلها",
-   "title_en": "One spelling, or all of them",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "التحويل إلى نص يطابق تمثيلًا واحدًا",
-    "والتحويل إلى رقم يطابقها كلها",
-    "فالفرق ليس في الأداء وحده"
-   ],
-   "reveal_at": "auto",
-   "narration": "وثمّة فرق دلالي أيضًا: التعبير الذي يحوّل إلى نص يعيد تمثيلًا واحدًا فقط للرقم، فيطابق أول شكل من القائمة. والتحويل إلى رقم يطابقها جميعًا. فالفرق ليس في الأداء وحده."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p08",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "قارن دائمًا كنص",
-   "title_en": "Always compare as text",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الأرقام في أعمدة نصية مشكلة في الأصل",
-    "وإن اضطررت، فقارن دائمًا كنص",
-    "فلا تترك القاعدة تخمّن"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: تخزين الأرقام في أعمدة نصية مشكلة في الأصل، لأن رقمًا غير صالح واحدًا قد يوقف أبسط استعلام. وإن اضطررت إليه، فقارن دائمًا كنص، ولا تترك القاعدة تخمّن."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-numeric-strings-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "دمج الأعمدة",
-   "title_en": "Combining Columns",
-   "title_px": 100,
-   "byline": "الصفحة التالية · دمج الأعمدة",
-   "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-concatenation/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية ندمج عمودين في الشرط، ونرى كيف نستعيد جزءًا من الفهرس بشرط زائد."
-  }
- ]
+  ]
 }

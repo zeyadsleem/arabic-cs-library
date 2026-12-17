@@ -1,175 +1,175 @@
 {
- "id": "use-the-index-luke/sql-where-clause-functions-user-defined-functions--index",
- "book": "use-the-index-luke",
- "title": "User-Defined Functions (الدوال المعرّفة من المستخدم)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · User-defined functions (فصلًا فصلًا · دوال المستخدم)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.065
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-functions-user-defined-functions--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p01",
-   "eyebrow": "الحد الفاصل",
-   "eyebrow_en": "The line",
-   "title": "دوال تكتبها بنفسك",
-   "title_en": "User-Defined Functions",
-   "title_px": 100,
-   "byline": "الفهرسة على الدوال نهج عام، إلا في حالة واحدة",
-   "lede": "ليست كل دالة قابلة للفهرسة، والسبب ليس الأداء.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-functions-user-defined-functions--index",
+  "book": "use-the-index-luke",
+  "title": "User-Defined Functions (الدوال المعرّفة من المستخدم)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "User-defined functions (دوال المستخدم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.065
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-functions-user-defined-functions--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1",
-     "label": "شرط لا يُتجاوز"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p01",
+      "eyebrow": "الحد الفاصل",
+      "eyebrow_en": "The line",
+      "title": "دوال تكتبها بنفسك",
+      "title_en": "User-Defined Functions",
+      "title_px": 100,
+      "byline": "الفهرسة على الدوال نهج عام، إلا في حالة واحدة",
+      "lede": "ليست كل دالة قابلة للفهرسة، والسبب ليس الأداء.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "شرط لا يُتجاوز"
+        },
+        {
+          "value": "2",
+          "label": "إعلانان في قاعدتين"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "الفهرسة القائمة على الدوال نهج عام جدًا: يمكنك أن تفهرس تعبيرًا حسابيًا، بل دالة كتبتها بنفسك. لكن هناك استثناء واحد يوقف كل شيء، واسمه الحتمية."
     },
     {
-     "value": "2",
-     "label": "إعلانان في قاعدتين"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "دالة تحسب العمر",
+      "title_en": "An age function",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "تأخذ تاريخ الميلاد وتستخدم التاريخ الحالي",
+        "والاستعلام يطلب من عمره 42 سنة"
+      ],
+      "code": "CREATE FUNCTION get_age(date_of_birth DATE)\nRETURN NUMBER\nAS\nBEGIN\n  RETURN\n    TRUNC(MONTHS_BETWEEN(SYSDATE, date_of_birth)/12);\nEND",
+      "code_caption": "SYSDATE داخلها: التاريخ الحالي جزء من الحساب",
+      "reveal_at": "auto",
+      "narration": "خذ دالة تحسب العمر من تاريخ الميلاد، وتستخدم التاريخ الحالي داخلها. والاستعلام عنها بسيط: كل من عمره اثنان وأربعون سنة. والفهرس على هذه الدالة يبدو الفكرة البديهية لتحسينه.",
+      "extra_css": ".code pre{font-size:22px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p03",
+      "kicker": "القيد",
+      "kicker_en": "The constraint",
+      "title": "ليست حتمية",
+      "title_en": "Not deterministic",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نتيجة النداء لا تحدّدها معاملاتها وحدها",
+        "ولا يُفهرس إلا ما يعيد النتيجة نفسها دائمًا",
+        "فالفهرس لا يقبل هذه الدالة"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكنك لا تستطيع استخدامها في تعريف الفهرس، لأنها ليست حتمية. فنتيجة النداء لا تحدّدها معاملاتها وحدها. ولا يُفهرس إلا ما يعيد النتيجة نفسها دائمًا للمعاملات نفسها."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p04",
+      "kicker": "السبب",
+      "kicker_en": "Why the rule exists",
+      "title": "لا أحد يحدّث الفهرس",
+      "title_en": "Nobody refreshes the index",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "القاعدة تنادي الدالة عند الإدراج فقط",
+        "والنتيجة تبقى في الفهرس دون تغيير",
+        "وبعد عيد الميلاد يصير العمر المخزّن خاطئًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "والسبب بسيط: عند إدراج صف جديد تنادي القاعدة الدالة وتخزّن النتيجة، وتبقى هناك دون تغيير. فلا عملية دورية تحدّث الفهرس. وبعد عيد الميلاد التالي يصير العمر المخزّن في الفهرس خاطئًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p05",
+      "kicker": "التحذير",
+      "kicker_en": "The caution",
+      "title": "الإعلان لا يكفي",
+      "title_en": "The declaration is not enough",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "أوراكل: أعلنها DETERMINISTIC",
+        "PostgreSQL: أعلنها IMMUTABLE",
+        "والقاعدتان تثقان بالإعلان، أي تثقان بك",
+        "لكن الموظفين لن يتقدّموا في العمر داخل الفهرس"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويمكنك أن تعلن الدالة حتمية: DETERMINISTIC في أوراكل، أو IMMUTABLE في PostgreSQL. والقاعدتان تثقان بذلك الإعلان، أي تثقان بك أنت. لكن الدالة لن تعمل كما تقصد، لأن العمر في الفهرس لن يزداد بمرور السنين."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p06",
+      "kicker": "الحالات المشابهة",
+      "kicker_en": "The same shape",
+      "title": "كل ما يتغيّر وحده",
+      "title_en": "Anything that moves on its own",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مولّدات الأرقام العشوائية",
+        "والدوال التي تقرأ متغيّرات البيئة",
+        "و Db2 ترفض دوال المستخدم في الفهارس أصلًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومثلها مولّدات الأرقام العشوائية، وكل دالة تقرأ متغيّرات البيئة. و Db2 على LUW لا تقبل الدوال المعرّفة من المستخدم في الفهارس أصلًا، ولو كانت حتمية."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p07",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "اسأل: هل تتغيّر النتيجة؟",
+      "title_en": "Ask whether the result moves",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "هل تتغيّر النتيجة بمرور الوقت أو بالبيئة؟",
+        "وإن تغيّرت، فالفهرس ليس مكانها",
+        "والبديل عمود محسوب تحدّثه أنت"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: اسأل أولًا هل تتغيّر النتيجة بمرور الوقت أو بالبيئة. وإن كانت تتغيّر، فالفهرس ليس مكانها. والبديل عمود محسوب تحدّثه أنت عند الحاجة."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الإفراط في الفهرسة",
+      "title_en": "Over-Indexing",
+      "title_px": 96,
+      "byline": "الصفحة التالية · الإفراط في الفهرسة",
+      "url": "/book/use-the-index-luke/sql-where-clause-functions-over-indexing/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية نعود إلى سؤال أبسط: هل نحتاج كل هذا العدد من الفهارس؟"
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "الفهرسة القائمة على الدوال نهج عام جدًا: يمكنك أن تفهرس تعبيرًا حسابيًا، بل دالة كتبتها بنفسك. لكن هناك استثناء واحد يوقف كل شيء، واسمه الحتمية."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p02",
-   "kicker": "المثال",
-   "kicker_en": "The example",
-   "title": "دالة تحسب العمر",
-   "title_en": "An age function",
-   "title_px": 88,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "تأخذ تاريخ الميلاد وتستخدم التاريخ الحالي",
-    "والاستعلام يطلب من عمره 42 سنة"
-   ],
-   "code": "CREATE FUNCTION get_age(date_of_birth DATE)\nRETURN NUMBER\nAS\nBEGIN\n  RETURN\n    TRUNC(MONTHS_BETWEEN(SYSDATE, date_of_birth)/12);\nEND",
-   "code_caption": "SYSDATE داخلها: التاريخ الحالي جزء من الحساب",
-   "reveal_at": "auto",
-   "narration": "خذ دالة تحسب العمر من تاريخ الميلاد، وتستخدم التاريخ الحالي داخلها. والاستعلام عنها بسيط: كل من عمره اثنان وأربعون سنة. والفهرس على هذه الدالة يبدو الفكرة البديهية لتحسينه.",
-   "extra_css": ".code pre{font-size:22px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p03",
-   "kicker": "القيد",
-   "kicker_en": "The constraint",
-   "title": "ليست حتمية",
-   "title_en": "Not deterministic",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "نتيجة النداء لا تحدّدها معاملاتها وحدها",
-    "ولا يُفهرس إلا ما يعيد النتيجة نفسها دائمًا",
-    "فالفهرس لا يقبل هذه الدالة"
-   ],
-   "reveal_at": "auto",
-   "narration": "لكنك لا تستطيع استخدامها في تعريف الفهرس، لأنها ليست حتمية. فنتيجة النداء لا تحدّدها معاملاتها وحدها. ولا يُفهرس إلا ما يعيد النتيجة نفسها دائمًا للمعاملات نفسها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p04",
-   "kicker": "السبب",
-   "kicker_en": "Why the rule exists",
-   "title": "لا أحد يحدّث الفهرس",
-   "title_en": "Nobody refreshes the index",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "القاعدة تنادي الدالة عند الإدراج فقط",
-    "والنتيجة تبقى في الفهرس دون تغيير",
-    "وبعد عيد الميلاد يصير العمر المخزّن خاطئًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "والسبب بسيط: عند إدراج صف جديد تنادي القاعدة الدالة وتخزّن النتيجة، وتبقى هناك دون تغيير. فلا عملية دورية تحدّث الفهرس. وبعد عيد الميلاد التالي يصير العمر المخزّن في الفهرس خاطئًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p05",
-   "kicker": "التحذير",
-   "kicker_en": "The caution",
-   "title": "الإعلان لا يكفي",
-   "title_en": "The declaration is not enough",
-   "title_px": 88,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "أوراكل: أعلنها DETERMINISTIC",
-    "PostgreSQL: أعلنها IMMUTABLE",
-    "والقاعدتان تثقان بالإعلان، أي تثقان بك",
-    "لكن الموظفين لن يتقدّموا في العمر داخل الفهرس"
-   ],
-   "reveal_at": "auto",
-   "narration": "ويمكنك أن تعلن الدالة حتمية: DETERMINISTIC في أوراكل، أو IMMUTABLE في PostgreSQL. والقاعدتان تثقان بذلك الإعلان، أي تثقان بك أنت. لكن الدالة لن تعمل كما تقصد، لأن العمر في الفهرس لن يزداد بمرور السنين."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p06",
-   "kicker": "الحالات المشابهة",
-   "kicker_en": "The same shape",
-   "title": "كل ما يتغيّر وحده",
-   "title_en": "Anything that moves on its own",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "مولّدات الأرقام العشوائية",
-    "والدوال التي تقرأ متغيّرات البيئة",
-    "و Db2 ترفض دوال المستخدم في الفهارس أصلًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومثلها مولّدات الأرقام العشوائية، وكل دالة تقرأ متغيّرات البيئة. و Db2 على LUW لا تقبل الدوال المعرّفة من المستخدم في الفهارس أصلًا، ولو كانت حتمية."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p07",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "اسأل: هل تتغيّر النتيجة؟",
-   "title_en": "Ask whether the result moves",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "هل تتغيّر النتيجة بمرور الوقت أو بالبيئة؟",
-    "وإن تغيّرت، فالفهرس ليس مكانها",
-    "والبديل عمود محسوب تحدّثه أنت"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: اسأل أولًا هل تتغيّر النتيجة بمرور الوقت أو بالبيئة. وإن كانت تتغيّر، فالفهرس ليس مكانها. والبديل عمود محسوب تحدّثه أنت عند الحاجة."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-functions-user-defined-functions-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الإفراط في الفهرسة",
-   "title_en": "Over-Indexing",
-   "title_px": 96,
-   "byline": "الصفحة التالية · الإفراط في الفهرسة",
-   "url": "/book/use-the-index-luke/sql-where-clause-functions-over-indexing/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية نعود إلى سؤال أبسط: هل نحتاج كل هذا العدد من الفهارس؟"
-  }
- ]
+  ]
 }

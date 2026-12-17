@@ -1,178 +1,178 @@
 {
- "id": "use-the-index-luke/sql-where-clause-partial-and-filtered-indexes--index",
- "book": "use-the-index-luke",
- "title": "Partial Indexes (الفهارس الجزئية)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Partial indexes (فصلًا فصلًا · الفهارس الجزئية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.201
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p01",
-   "eyebrow": "فهرسة الصفوف لا الأعمدة",
-   "eyebrow_en": "Index rows, not just columns",
-   "title": "الفهارس الجزئية",
-   "title_en": "Partial Indexes",
-   "title_px": 100,
-   "byline": "حتى الآن اخترنا الأعمدة، والآن نختار الصفوف",
-   "lede": "بند where داخل تعريف الفهرس نفسه.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-partial-and-filtered-indexes--index",
+  "book": "use-the-index-luke",
+  "title": "Partial Indexes (الفهارس الجزئية)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Partial indexes (الفهارس الجزئية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.201
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-partial-and-filtered-indexes--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "بُعدان يصغر بهما"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p01",
+      "eyebrow": "فهرسة الصفوف لا الأعمدة",
+      "eyebrow_en": "Index rows, not just columns",
+      "title": "الفهارس الجزئية",
+      "title_en": "Partial Indexes",
+      "title_px": 100,
+      "byline": "حتى الآن اخترنا الأعمدة، والآن نختار الصفوف",
+      "lede": "بند where داخل تعريف الفهرس نفسه.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "بُعدان يصغر بهما"
+        },
+        {
+          "value": "1",
+          "label": "بند where إضافي"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "حتى الآن لم نناقش سوى الأعمدة التي تُضاف إلى الفهرس. ومع الفهارس الجزئية في PostgreSQL أو المُرشَّحة في SQL Server، يمكنك أن تحدّد أيضًا الصفوف التي تُفهرس."
     },
     {
-     "value": "1",
-     "label": "بند where إضافي"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p02",
+      "kicker": "الحالة",
+      "kicker_en": "The queue case",
+      "title": "رسائل غير معالَجة",
+      "title_en": "Unprocessed messages",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "شرط ثابت في بند where، ومستلم محدّد"
+      ],
+      "code": "SELECT message\n  FROM messages\n WHERE processed = 'N'\n   AND receiver  = ?",
+      "code_caption": "نمط الطوابير: غير المعالَج فقط، ولمستلم واحد",
+      "reveal_at": "auto",
+      "narration": "يُفيد الفهرس الجزئي في شروط where الشائعة التي تستخدم قيمًا ثابتة. والمثال الكلاسيكي من أنظمة الطوابير: جلب الرسائل غير المعالَجة لمستلم معيّن، والرسائل المعالَجة نادرًا ما تُحتاج.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p03",
+      "kicker": "الفهرس العادي",
+      "kicker_en": "The ordinary index",
+      "title": "سريع لكنه يهدر",
+      "title_en": "Fast, and wasteful",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "فهرس من عمودين يخدم الاستعلام",
+        "لكنه يحمل صفوفًا لا يُبحث فيها أبدًا",
+        "فيمساحة القرص تُهدر"
+      ],
+      "code": "CREATE INDEX messages_todo\n          ON messages (receiver, processed)",
+      "code_caption": "يؤدي الغرض، ويضمّ كل رسالة عولجت أيضًا",
+      "reveal_at": "auto",
+      "narration": "يمكننا تحسين هذا الاستعلام بفهرس من عمودين، ولا يهم ترتيبهما لعدم وجود شرط نطاق. والفهرس يؤدي غرضه ويجعل الاستعلام سريعًا جدًا، لكنه يشمل صفوفًا كثيرة لا يُبحث فيها أبدًا، فيهدر مساحة قرص كبيرة.",
+      "extra_css": ".code pre{font-size:22px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p04",
+      "kicker": "الفهرس الجزئي",
+      "kicker_en": "The partial index",
+      "title": "بند where في التعريف",
+      "title_en": "A where clause in the definition",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "الفهرس يحوي الصفوف التي تستوفي الشرط فقط",
+        "والعمود الثابت يُحذف من الفهرس"
+      ],
+      "code": "CREATE INDEX messages_todo\n          ON messages (receiver)\n       WHERE processed = 'N'",
+      "code_caption": "عمود واحد، وصفوف قليلة، وشرط ثابت",
+      "reveal_at": "auto",
+      "narration": "ومع الفهرسة الجزئية تقصر الفهرس على الرسائل غير المعالَجة فقط، والصيغة بسيطة إلى حد مفاجئ: بند where. ولا يحتوي الفهرس إلا الصفوف التي تستوفي الشرط، ويمكنك حذف عمود الحالة لأنه دائمًا القيمة نفسها.",
+      "extra_css": ".code pre{font-size:22px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p05",
+      "kicker": "الحجم",
+      "kicker_en": "Two dimensions",
+      "title": "يصغر في بُعدين",
+      "title_en": "Smaller in two ways",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عموديًا: صفوف أقل",
+        "وأفقيًا: عمود أقل",
+        "وفي طابور، قد يبقى حجمه ثابتًا مع نمو الجدول"
+      ],
+      "reveal_at": "auto",
+      "narration": "فيصغر الفهرس في بُعدين: عموديًا لأن صفوفه أقل، وأفقيًا بسبب حذف العمود. وفي حالة طابور قد يعني ذلك أن حجم الفهرس يبقى ثابتًا رغم نمو الجدول بلا حدود."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p06",
+      "kicker": "الحدود",
+      "kicker_en": "The limits",
+      "title": "شروط وقيود",
+      "title_en": "What the condition may contain",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بند الشرط قد يصير معقّدًا",
+        "لكن الدوال يجب أن تكون حتمية",
+        "و SQL-Server أضيق: لا دوال ولا OR"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويمكن أن يصير بند الشرط معقّدًا كما تشاء، والقيد الجوهري الوحيد أن الدوال يجب أن تكون حتمية، كما في كل تعريف فهرس. غير أن SQL Server أضيق هنا: لا يسمح بالدوال ولا بالمعامل OR في مسندات الفهرس."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p07",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "افهرس ما تبحث عنه",
+      "title_en": "Index what you search",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "إن كان الشرط ثابتًا، فلا داعي لفهرسة الباقي",
+        "والفهرس الجزئي يستخدمه المحسّن عند تطابق الشرط",
+        "والتكلفة صيانة أقل ومساحة أقل"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: إن كان الشرط ثابتًا فلا داعي لفهرسة ما لا تبحث عنه. والفهرس الجزئي تستخدمه القاعدة كلما ظهر شرطه في الاستعلام. فتكلفته صيانة أقل، ومساحة أقل."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "NULL في قاعدة بيانات Oracle",
+      "title_en": "NULL in Oracle",
+      "title_px": 84,
+      "byline": "الصفحة التالية · NULL في قاعدة بيانات Oracle",
+      "url": "/book/use-the-index-luke/sql-where-clause-null/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي القسم التالي ندخل إلى NULL في قاعدة بيانات Oracle، حيث لكل فهرس جزئي معنى خاص، ولها خصوصيات أخرى كثيرة."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "حتى الآن لم نناقش سوى الأعمدة التي تُضاف إلى الفهرس. ومع الفهارس الجزئية في PostgreSQL أو المُرشَّحة في SQL Server، يمكنك أن تحدّد أيضًا الصفوف التي تُفهرس."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p02",
-   "kicker": "الحالة",
-   "kicker_en": "The queue case",
-   "title": "رسائل غير معالَجة",
-   "title_en": "Unprocessed messages",
-   "title_px": 84,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "شرط ثابت في بند where، ومستلم محدّد"
-   ],
-   "code": "SELECT message\n  FROM messages\n WHERE processed = 'N'\n   AND receiver  = ?",
-   "code_caption": "نمط الطوابير: غير المعالَج فقط، ولمستلم واحد",
-   "reveal_at": "auto",
-   "narration": "يُفيد الفهرس الجزئي في شروط where الشائعة التي تستخدم قيمًا ثابتة. والمثال الكلاسيكي من أنظمة الطوابير: جلب الرسائل غير المعالَجة لمستلم معيّن، والرسائل المعالَجة نادرًا ما تُحتاج.",
-   "extra_css": ".code pre{font-size:24px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p03",
-   "kicker": "الفهرس العادي",
-   "kicker_en": "The ordinary index",
-   "title": "سريع لكنه يهدر",
-   "title_en": "Fast, and wasteful",
-   "title_px": 84,
-   "item_px": 32,
-   "item_pad": 14,
-   "items": [
-    "فهرس من عمودين يخدم الاستعلام",
-    "لكنه يحمل صفوفًا لا يُبحث فيها أبدًا",
-    "فيمساحة القرص تُهدر"
-   ],
-   "code": "CREATE INDEX messages_todo\n          ON messages (receiver, processed)",
-   "code_caption": "يؤدي الغرض، ويضمّ كل رسالة عولجت أيضًا",
-   "reveal_at": "auto",
-   "narration": "يمكننا تحسين هذا الاستعلام بفهرس من عمودين، ولا يهم ترتيبهما لعدم وجود شرط نطاق. والفهرس يؤدي غرضه ويجعل الاستعلام سريعًا جدًا، لكنه يشمل صفوفًا كثيرة لا يُبحث فيها أبدًا، فيهدر مساحة قرص كبيرة.",
-   "extra_css": ".code pre{font-size:22px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p04",
-   "kicker": "الفهرس الجزئي",
-   "kicker_en": "The partial index",
-   "title": "بند where في التعريف",
-   "title_en": "A where clause in the definition",
-   "title_px": 76,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "الفهرس يحوي الصفوف التي تستوفي الشرط فقط",
-    "والعمود الثابت يُحذف من الفهرس"
-   ],
-   "code": "CREATE INDEX messages_todo\n          ON messages (receiver)\n       WHERE processed = 'N'",
-   "code_caption": "عمود واحد، وصفوف قليلة، وشرط ثابت",
-   "reveal_at": "auto",
-   "narration": "ومع الفهرسة الجزئية تقصر الفهرس على الرسائل غير المعالَجة فقط، والصيغة بسيطة إلى حد مفاجئ: بند where. ولا يحتوي الفهرس إلا الصفوف التي تستوفي الشرط، ويمكنك حذف عمود الحالة لأنه دائمًا القيمة نفسها.",
-   "extra_css": ".code pre{font-size:22px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p05",
-   "kicker": "الحجم",
-   "kicker_en": "Two dimensions",
-   "title": "يصغر في بُعدين",
-   "title_en": "Smaller in two ways",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "عموديًا: صفوف أقل",
-    "وأفقيًا: عمود أقل",
-    "وفي طابور، قد يبقى حجمه ثابتًا مع نمو الجدول"
-   ],
-   "reveal_at": "auto",
-   "narration": "فيصغر الفهرس في بُعدين: عموديًا لأن صفوفه أقل، وأفقيًا بسبب حذف العمود. وفي حالة طابور قد يعني ذلك أن حجم الفهرس يبقى ثابتًا رغم نمو الجدول بلا حدود."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p06",
-   "kicker": "الحدود",
-   "kicker_en": "The limits",
-   "title": "شروط وقيود",
-   "title_en": "What the condition may contain",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "بند الشرط قد يصير معقّدًا",
-    "لكن الدوال يجب أن تكون حتمية",
-    "و SQL-Server أضيق: لا دوال ولا OR"
-   ],
-   "reveal_at": "auto",
-   "narration": "ويمكن أن يصير بند الشرط معقّدًا كما تشاء، والقيد الجوهري الوحيد أن الدوال يجب أن تكون حتمية، كما في كل تعريف فهرس. غير أن SQL Server أضيق هنا: لا يسمح بالدوال ولا بالمعامل OR في مسندات الفهرس."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p07",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "افهرس ما تبحث عنه",
-   "title_en": "Index what you search",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "إن كان الشرط ثابتًا، فلا داعي لفهرسة الباقي",
-    "والفهرس الجزئي يستخدمه المحسّن عند تطابق الشرط",
-    "والتكلفة صيانة أقل ومساحة أقل"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: إن كان الشرط ثابتًا فلا داعي لفهرسة ما لا تبحث عنه. والفهرس الجزئي تستخدمه القاعدة كلما ظهر شرطه في الاستعلام. فتكلفته صيانة أقل، ومساحة أقل."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-partial-and-filtered-indexes-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "NULL في قاعدة بيانات Oracle",
-   "title_en": "NULL in Oracle",
-   "title_px": 84,
-   "byline": "الصفحة التالية · NULL في قاعدة بيانات Oracle",
-   "url": "/book/use-the-index-luke/sql-where-clause-null/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي القسم التالي ندخل إلى NULL في قاعدة بيانات Oracle، حيث لكل فهرس جزئي معنى خاص، ولها خصوصيات أخرى كثيرة."
-  }
- ]
+  ]
 }

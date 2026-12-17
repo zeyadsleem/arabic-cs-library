@@ -3,7 +3,7 @@
   "book": "hono",
   "title": "Basic Auth Middleware (البرمجية الوسيطة Basic Auth)",
   "head_left": "Hono Documentation (التوثيق الكامل)",
-  "head_right": "Chapter by chapter · Basic auth (فصلًا فصلًا · المصادقة الأساسية)",
+  "head_right": "Basic auth (المصادقة الأساسية)",
   "voice": {
     "name": "Achird",
     "register": "فصحى تعليمية هادئة"

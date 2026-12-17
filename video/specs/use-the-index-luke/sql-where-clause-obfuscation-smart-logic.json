@@ -1,191 +1,191 @@
 {
- "id": "use-the-index-luke/sql-where-clause-obfuscation-smart-logic--index",
- "book": "use-the-index-luke",
- "title": "Smart Logic (المنطق الذكي)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Smart logic (فصلًا فصلًا · المنطق الذكي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.386
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-obfuscation-smart-logic--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p01",
-   "eyebrow": "أذكى طريقة لإبطاء SQL",
-   "eyebrow_en": "The cleverest way to slow SQL",
-   "title": "المنطق الذكي",
-   "title_en": "Smart Logic",
-   "title_px": 100,
-   "byline": "استعلام واحد لكل الحالات لا يستخدم فهرسًا",
-   "lede": "الذكاء في التطبيق، لا في البند.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-obfuscation-smart-logic--index",
+  "book": "use-the-index-luke",
+  "title": "Smart Logic (المنطق الذكي)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Smart logic (المنطق الذكي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.386
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-obfuscation-smart-logic--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1",
-     "label": "جملة تخدم كل الحالات"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p01",
+      "eyebrow": "أذكى طريقة لإبطاء SQL",
+      "eyebrow_en": "The cleverest way to slow SQL",
+      "title": "المنطق الذكي",
+      "title_en": "Smart Logic",
+      "title_px": 100,
+      "byline": "استعلام واحد لكل الحالات لا يستخدم فهرسًا",
+      "lede": "الذكاء في التطبيق، لا في البند.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "جملة تخدم كل الحالات"
+        },
+        {
+          "value": "0",
+          "label": "مُسندات وصول فيها"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "من الميزات الأساسية لقواعد البيانات دعمها للاستعلامات المخصّصة: فتنفّذ استعلامات جديدة في أي وقت. وهذا ممكن لأن المُحسِّن يعمل في زمن التشغيل، فيحلّل كل جملة ويولّد خطة فورًا."
     },
     {
-     "value": "0",
-     "label": "مُسندات وصول فيها"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p02",
+      "kicker": "الممارسة",
+      "kicker_en": "The habit",
+      "title": "شرط لكل حقل",
+      "title_en": "One condition per field",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "شرط لكل تركيبة بحث ممكنة",
+        "مع أو ومنطق تعطيل غير المستخدم",
+        "فتغطي جملة واحدة كل الحالات"
+      ],
+      "reveal_at": "auto",
+      "narration": "وتوجد ممارسة شائعة تتجنّب SQL الديناميكي لصالح SQL الثابت، أحيانًا بسبب خرافة أن الديناميكي بطيء. فتكتب جملة واحدة بمنطق ذكي: شرط لكل حقل، مع OR و IS NULL، فتغطي كل تركيبات البحث."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p03",
+      "kicker": "المثال",
+      "kicker_en": "The one-statement query",
+      "title": "ثلاثة شروط في جملة",
+      "title_en": "Three conditions, one statement",
+      "title_px": 76,
+      "item_px": 26,
+      "item_pad": 10,
+      "items": [
+        "كل شرط يتعطّل إن لم تُمرَّر قيمته"
+      ],
+      "code": "SELECT first_name, last_name, subsidiary_id, employee_id\n  FROM employees\n WHERE ( subsidiary_id    = :sub_id OR :sub_id IS NULL )\n   AND ( employee_id      = :emp_id OR :emp_id IS NULL )\n   AND ( UPPER(last_name) = :name   OR :name   IS NULL )",
+      "code_caption": "سليمة لكل تركيبة، ولا مُسند وصول فيها",
+      "reveal_at": "auto",
+      "narration": "هذا هو الشكل: ثلاثة شروط، كل واحد يتحقّق أولًا إن كانت القيمة مُمرَّرة. الجملة سليمة وتعمل لكل تركيبة، لكن لا شيء فيها يصلح كمسند وصول، لأن كل شرط يعتمد على قيمة متغيّرة.",
+      "extra_css": ".code pre{font-size:17px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p04",
+      "kicker": "السبب",
+      "kicker_en": "Why nothing works",
+      "title": "خطة تخدم أسوأ حالة",
+      "title_en": "A plan for the worst case",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المُحسِّن لا يعرف أي شرط سيُستخدم",
+        "و OR تمنع أي شرط من أن يكون مُسند وصول",
+        "فتكون الخطة عامة للجميع"
+      ],
+      "reveal_at": "auto",
+      "narration": "فالمُحسِّن لا يعرف أي شرط سيُستخدم فعلًا عند التنفيذ، و OR تمنع أي شرط من أن يصلح كمسند وصول. فتصير الخطة عامة تخدم أسوأ حالة، وهي غالبًا مسح كامل."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p05",
+      "kicker": "الثمن",
+      "kicker_en": "The cost",
+      "title": "ذاكرة الخطط لا تنقذ",
+      "title_en": "The plan cache does not save it",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الخطة المخزّنة قد تعاد استخدامًا",
+        "لكن الجملة نفسها لا تصلح للفهرس",
+        "فكل استعلام يدفع ثمن العمومية"
+      ],
+      "reveal_at": "auto",
+      "narration": "وذاكرة الخطط المشتركة لا تنقذ الموقف: فقد يعاد استخدام الخطة، لكن الجملة نفسها لا تصلح للفهرس. فكل استعلام يدفع ثمن العمومية، لا ثمن التحسين فقط."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p06",
+      "kicker": "البديل",
+      "kicker_en": "The alternative",
+      "title": "ابنِ الجملة بحسب الشروط",
+      "title_en": "Build the statement you need",
+      "title_px": 76,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل استعلام يحصل على خطته",
+        "ووسائط الربط تحفظ الأمان والذاكرة",
+        "فالقواعد مصمّمة لهذا النوع أصلًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "والبديل أن تبني الجملة بحسب الشروط الموجودة فعلًا. فكل استعلام يحصل على خطة تناسبه، ووسائط الربط تحفظ الأمان وتحفظ ذاكرة الخطط. فالقواعد مصمّمة لهذا النوع من الاستعلامات."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p07",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "استخدم الديناميكي",
+      "title_en": "Use dynamic SQL",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "استخدم SQL الديناميكي إن احتجت",
+        "ولا تكتب جملة تخدم كل الحالات",
+        "فالعمومية ثمنها خطة سيئة"
+      ],
+      "reveal_at": "auto",
+      "narration": "والقاعدة بسيطة: استخدم SQL الديناميكي إن احتجت إليه. ولا تكتب جملة تخدم كل الحالات، لأن العمومية ثمنها خطة سيئة تدفعها في كل تنفيذ."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p08",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "الذكاء خارج البند",
+      "title_en": "Keep the cleverness outside",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الذكاء مكانه التطبيق لا بند where",
+        "والاستعلام الواحد لكل الحالات فخ",
+        "والمُحسِّن يحتاج شروطًا واضحة"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: الذكاء مكانه التطبيق لا بند where. والاستعلام الواحد لكل الحالات فخ. والمُحسِّن يحتاج شروطًا واضحة ليختار مسارًا."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الرياضيات",
+      "title_en": "Math",
+      "title_px": 104,
+      "byline": "الصفحة التالية · الرياضيات",
+      "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-math/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية نرى الفئة الأخيرة من التعتيم: عملية حسابية في البند."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "من الميزات الأساسية لقواعد البيانات دعمها للاستعلامات المخصّصة: فتنفّذ استعلامات جديدة في أي وقت. وهذا ممكن لأن المُحسِّن يعمل في زمن التشغيل، فيحلّل كل جملة ويولّد خطة فورًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p02",
-   "kicker": "الممارسة",
-   "kicker_en": "The habit",
-   "title": "شرط لكل حقل",
-   "title_en": "One condition per field",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "شرط لكل تركيبة بحث ممكنة",
-    "مع أو ومنطق تعطيل غير المستخدم",
-    "فتغطي جملة واحدة كل الحالات"
-   ],
-   "reveal_at": "auto",
-   "narration": "وتوجد ممارسة شائعة تتجنّب SQL الديناميكي لصالح SQL الثابت، أحيانًا بسبب خرافة أن الديناميكي بطيء. فتكتب جملة واحدة بمنطق ذكي: شرط لكل حقل، مع OR و IS NULL، فتغطي كل تركيبات البحث."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p03",
-   "kicker": "المثال",
-   "kicker_en": "The one-statement query",
-   "title": "ثلاثة شروط في جملة",
-   "title_en": "Three conditions, one statement",
-   "title_px": 76,
-   "item_px": 26,
-   "item_pad": 10,
-   "items": [
-    "كل شرط يتعطّل إن لم تُمرَّر قيمته"
-   ],
-   "code": "SELECT first_name, last_name, subsidiary_id, employee_id\n  FROM employees\n WHERE ( subsidiary_id    = :sub_id OR :sub_id IS NULL )\n   AND ( employee_id      = :emp_id OR :emp_id IS NULL )\n   AND ( UPPER(last_name) = :name   OR :name   IS NULL )",
-   "code_caption": "سليمة لكل تركيبة، ولا مُسند وصول فيها",
-   "reveal_at": "auto",
-   "narration": "هذا هو الشكل: ثلاثة شروط، كل واحد يتحقّق أولًا إن كانت القيمة مُمرَّرة. الجملة سليمة وتعمل لكل تركيبة، لكن لا شيء فيها يصلح كمسند وصول، لأن كل شرط يعتمد على قيمة متغيّرة.",
-   "extra_css": ".code pre{font-size:17px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p04",
-   "kicker": "السبب",
-   "kicker_en": "Why nothing works",
-   "title": "خطة تخدم أسوأ حالة",
-   "title_en": "A plan for the worst case",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "المُحسِّن لا يعرف أي شرط سيُستخدم",
-    "و OR تمنع أي شرط من أن يكون مُسند وصول",
-    "فتكون الخطة عامة للجميع"
-   ],
-   "reveal_at": "auto",
-   "narration": "فالمُحسِّن لا يعرف أي شرط سيُستخدم فعلًا عند التنفيذ، و OR تمنع أي شرط من أن يصلح كمسند وصول. فتصير الخطة عامة تخدم أسوأ حالة، وهي غالبًا مسح كامل."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p05",
-   "kicker": "الثمن",
-   "kicker_en": "The cost",
-   "title": "ذاكرة الخطط لا تنقذ",
-   "title_en": "The plan cache does not save it",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الخطة المخزّنة قد تعاد استخدامًا",
-    "لكن الجملة نفسها لا تصلح للفهرس",
-    "فكل استعلام يدفع ثمن العمومية"
-   ],
-   "reveal_at": "auto",
-   "narration": "وذاكرة الخطط المشتركة لا تنقذ الموقف: فقد يعاد استخدام الخطة، لكن الجملة نفسها لا تصلح للفهرس. فكل استعلام يدفع ثمن العمومية، لا ثمن التحسين فقط."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p06",
-   "kicker": "البديل",
-   "kicker_en": "The alternative",
-   "title": "ابنِ الجملة بحسب الشروط",
-   "title_en": "Build the statement you need",
-   "title_px": 76,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "كل استعلام يحصل على خطته",
-    "ووسائط الربط تحفظ الأمان والذاكرة",
-    "فالقواعد مصمّمة لهذا النوع أصلًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "والبديل أن تبني الجملة بحسب الشروط الموجودة فعلًا. فكل استعلام يحصل على خطة تناسبه، ووسائط الربط تحفظ الأمان وتحفظ ذاكرة الخطط. فالقواعد مصمّمة لهذا النوع من الاستعلامات."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p07",
-   "kicker": "القاعدة",
-   "kicker_en": "The rule",
-   "title": "استخدم الديناميكي",
-   "title_en": "Use dynamic SQL",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "استخدم SQL الديناميكي إن احتجت",
-    "ولا تكتب جملة تخدم كل الحالات",
-    "فالعمومية ثمنها خطة سيئة"
-   ],
-   "reveal_at": "auto",
-   "narration": "والقاعدة بسيطة: استخدم SQL الديناميكي إن احتجت إليه. ولا تكتب جملة تخدم كل الحالات، لأن العمومية ثمنها خطة سيئة تدفعها في كل تنفيذ."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p08",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "الذكاء خارج البند",
-   "title_en": "Keep the cleverness outside",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الذكاء مكانه التطبيق لا بند where",
-    "والاستعلام الواحد لكل الحالات فخ",
-    "والمُحسِّن يحتاج شروطًا واضحة"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: الذكاء مكانه التطبيق لا بند where. والاستعلام الواحد لكل الحالات فخ. والمُحسِّن يحتاج شروطًا واضحة ليختار مسارًا."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-smart-logic-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الرياضيات",
-   "title_en": "Math",
-   "title_px": 104,
-   "byline": "الصفحة التالية · الرياضيات",
-   "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-math/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية نرى الفئة الأخيرة من التعتيم: عملية حسابية في البند."
-  }
- ]
+  ]
 }

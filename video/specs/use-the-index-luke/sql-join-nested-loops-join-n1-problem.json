@@ -1,243 +1,243 @@
 {
- "id": "use-the-index-luke/sql-join-nested-loops-join-n1-problem--index",
- "book": "use-the-index-luke",
- "title": "Nested Loops (الحلقات المتداخلة)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · The join operation (فصلًا فصلًا · عملية الربط)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-join-nested-loops-join-n1-problem--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-join-nested-loops-p01",
-   "eyebrow": "الخوارزمية الأساسية",
-   "eyebrow_en": "The basic algorithm",
-   "title": "الحلقات المتداخلة",
-   "title_en": "Nested Loops",
-   "title_px": 92,
-   "byline": "استعلام قائد، واستعلام لكل صف",
-   "lede": "وهي حيث تولد مشكلة التكرار.",
-   "stats": [
+  "id": "use-the-index-luke/sql-join-nested-loops-join-n1-problem--index",
+  "book": "use-the-index-luke",
+  "title": "Nested Loops (الحلقات المتداخلة)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "The join operation (عملية الربط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-join-nested-loops-join-n1-problem--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "+1",
-     "label": "استعلام زائد عن الحاجة"
+      "template": "title",
+      "id": "use-the-index-luke-sql-join-nested-loops-p01",
+      "eyebrow": "الخوارزمية الأساسية",
+      "eyebrow_en": "The basic algorithm",
+      "title": "الحلقات المتداخلة",
+      "title_en": "Nested Loops",
+      "title_px": 92,
+      "byline": "استعلام قائد، واستعلام لكل صف",
+      "lede": "وهي حيث تولد مشكلة التكرار.",
+      "stats": [
+        {
+          "value": "+1",
+          "label": "استعلام زائد عن الحاجة"
+        },
+        {
+          "value": "2",
+          "label": "حلقتان متداخلتان"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "الحلقات المتداخلة هي أبسط خوارزميات الربط وأكثرها جوهرية. الاستعلام الخارجي يجلب صفوفًا من جدول، ثم يُنفَّذ استعلام ثانٍ مقابل كل صف من تلك الصفوف."
     },
     {
-     "value": "2",
-     "label": "حلقتان متداخلتان"
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-nested-loops-p02",
+      "kicker": "كيف تعمل",
+      "kicker_en": "How it works",
+      "title": "جولة لكل صف",
+      "title_en": "One trip per row",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "استعلام قائد يجلب الصفوف",
+        "واستعلام داخلي لكل صف",
+        "فيتضاعف عدد الجولات"
+      ],
+      "reveal_at": "auto",
+      "narration": "الاستعلام القائد يجلب مجموعة صغيرة، ثم يُطلب لكل صف منها ما يقابله في الجدول الآخر. فعدد الجولات إلى قاعدة البيانات يساوي عدد الصفوف زائد واحد."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-nested-loops-p03",
+      "kicker": "شبكة فوق القرص",
+      "kicker_en": "Network on top of disk",
+      "title": "زمن يتراكم",
+      "title_en": "Latency adds up",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل استعلام رحلة شبكة",
+        "تُضاف فوق زمن القرص",
+        "فيصير الزمن الكلي أسوأ"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويمكنك تنفيذها بنفسك باستعلامات متداخلة، لكن كل استعلام يضيف رحلة شبكة فوق زمن القرص. فيصير الزمن الكلي أسوأ من ربط واحد."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-nested-loops-p04",
+      "kicker": "لماذا تشيع",
+      "kicker_en": "Why it is common",
+      "title": "تحدث دون قصد",
+      "title_en": "It happens by accident",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "سهلة التنفيذ دون انتباه",
+        "وأدوات الربط تساعد عليها",
+        "فتظهر بلا قرار منك"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومع ذلك تشيع هذه الطريقة لأنها سهلة التنفيذ دون أن تنتبه. وأدوات الربط الكائنية متعاونة في هذا إلى حدّ أن المشكلة نالت اسمًا مشهورًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-nested-loops-p05",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "واحد زائد عشرين",
+      "title_en": "One plus twenty",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "استعلام واحد للآباء",
+        "ثم استعلام لكل ابن",
+        "فالمجموع صفوف زائد واحد"
+      ],
+      "reveal_at": "auto",
+      "narration": "فإذا أعاد الاستعلام القائد عشرين صفًا، نُفِّذ واحد وعشرون استعلامًا: واحد للآباء، وعشرون للأبناء. ولهذا تُسمّى مشكلة الاستعلامات المتكررة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-nested-loops-p06",
+      "kicker": "الحل الأول",
+      "kicker_en": "The first fix",
+      "title": "اطلب الربط صراحة",
+      "title_en": "Ask for the join",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ربط صريح في الاستعلام",
+        "بدل استعلام لكل صف",
+        "فتعود النتائج بجولة واحدة"
+      ],
+      "reveal_at": "auto",
+      "narration": "والحل أن تطلب الربط صراحة في الاستعلام بدل تركه للاستعلامات المتداخلة. فتعود النتائج كلها في جولة واحدة، ويبقى زمن القرص وحده."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-nested-loops-p07",
+      "kicker": "الجلب الحريص",
+      "kicker_en": "Eager fetching",
+      "title": "ضارّ إن لم تحتجه",
+      "title_en": "Harmful when unwanted",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُضبط في التعيينات",
+        "فيربط دائمًا عند القراءة",
+        "ولا يصلح لكل حالة"
+      ],
+      "reveal_at": "auto",
+      "narration": "وتقدّم معظم الأدوات طريقة تُسمّى الجلب الحريص، تُضبط في تعيينات الكيانات. وهي ضارّة إذا لم تكن تحتاج السجلات الابنة في كل قراءة، لأنها تربط دائمًا."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-nested-loops-p08",
+      "kicker": "الحل الأمثل",
+      "kicker_en": "The better fix",
+      "title": "تحكّم وقت التشغيل",
+      "title_en": "Control at run time",
+      "title_px": 80,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اضبط الربط في الاستعلام",
+        "لا في التعيينات الساكنة",
+        "فتحكم متى وكيف يُربط"
+      ],
+      "reveal_at": "auto",
+      "narration": "وللأداء الأمثل تحتاج تحكمًا كاملًا في الربط. فاضبطه في وقت التشغيل داخل الاستعلام، لا في التعيينات الساكنة، لتحكم متى يُربط وكيف."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-nested-loops-p09",
+      "kicker": "تكرار الصفوف",
+      "kicker_en": "Duplicated rows",
+      "title": "ثلاثون مرة",
+      "title_en": "Thirty times over",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الربط يعيد الأب لكل ابن",
+        "فصاحب ثلاثين بيعًا يظهر ثلاثين مرة",
+        "وإزالة التكرار ليست مجانية"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومع الربط تظهر مشكلة أخرى: الموظف الذي له ثلاثون عملية بيع يظهر ثلاثين مرة. وإزالة التكرار ليست مجانية، فقليل من القواعد تدرك أن المفتاح يضمن الفرادة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-join-nested-loops-p10",
+      "kicker": "بند خفي",
+      "kicker_en": "A silent clause",
+      "title": "ترتيب لم تطلبه",
+      "title_en": "An order you never asked for",
+      "title_px": 80,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قد يضاف ترتيب تلقائيًا",
+        "فتفرز القاعدة النتيجة كلها",
+        "والفرز يستغرق وقتًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "وقد تضيف الأداة بند ترتيب لم تطلبه، فتُفرز قاعدة البيانات النتيجة كلها. والفرز يستغرق وقتًا، وهو ثمن لا يظهر في الاستعلام الذي كتبته."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-join-nested-loops-p11",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "افتح السجل",
+      "title_en": "Turn the log on",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فعّل تسجيل الاستعلامات",
+        "فترى ما يولّده إطارك",
+        "ثم راجع خطة التنفيذ"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: فعّل تسجيل الاستعلامات أثناء التطوير، وانظر ما يولّده إطارك فعلًا. فمشكلة كهذه لا تظهر في الكود، بل في السجل."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-join-nested-loops-p12",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الربط بالتجزئة",
+      "title_en": "Hash Join",
+      "title_px": 92,
+      "byline": "الصفحة التالية · الربط بالتجزئة",
+      "url": "/book/use-the-index-luke/sql-join-hash-join-partial-objects/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى الربط بالتجزئة، وهي خوارزمية تحتاج نهج فهرسة مختلفًا تمامًا عن هذا."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "الحلقات المتداخلة هي أبسط خوارزميات الربط وأكثرها جوهرية. الاستعلام الخارجي يجلب صفوفًا من جدول، ثم يُنفَّذ استعلام ثانٍ مقابل كل صف من تلك الصفوف."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-nested-loops-p02",
-   "kicker": "كيف تعمل",
-   "kicker_en": "How it works",
-   "title": "جولة لكل صف",
-   "title_en": "One trip per row",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "استعلام قائد يجلب الصفوف",
-    "واستعلام داخلي لكل صف",
-    "فيتضاعف عدد الجولات"
-   ],
-   "reveal_at": "auto",
-   "narration": "الاستعلام القائد يجلب مجموعة صغيرة، ثم يُطلب لكل صف منها ما يقابله في الجدول الآخر. فعدد الجولات إلى قاعدة البيانات يساوي عدد الصفوف زائد واحد."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-nested-loops-p03",
-   "kicker": "شبكة فوق القرص",
-   "kicker_en": "Network on top of disk",
-   "title": "زمن يتراكم",
-   "title_en": "Latency adds up",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "كل استعلام رحلة شبكة",
-    "تُضاف فوق زمن القرص",
-    "فيصير الزمن الكلي أسوأ"
-   ],
-   "reveal_at": "auto",
-   "narration": "ويمكنك تنفيذها بنفسك باستعلامات متداخلة، لكن كل استعلام يضيف رحلة شبكة فوق زمن القرص. فيصير الزمن الكلي أسوأ من ربط واحد."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-nested-loops-p04",
-   "kicker": "لماذا تشيع",
-   "kicker_en": "Why it is common",
-   "title": "تحدث دون قصد",
-   "title_en": "It happens by accident",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "سهلة التنفيذ دون انتباه",
-    "وأدوات الربط تساعد عليها",
-    "فتظهر بلا قرار منك"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومع ذلك تشيع هذه الطريقة لأنها سهلة التنفيذ دون أن تنتبه. وأدوات الربط الكائنية متعاونة في هذا إلى حدّ أن المشكلة نالت اسمًا مشهورًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-nested-loops-p05",
-   "kicker": "المشكلة",
-   "kicker_en": "The problem",
-   "title": "واحد زائد عشرين",
-   "title_en": "One plus twenty",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "استعلام واحد للآباء",
-    "ثم استعلام لكل ابن",
-    "فالمجموع صفوف زائد واحد"
-   ],
-   "reveal_at": "auto",
-   "narration": "فإذا أعاد الاستعلام القائد عشرين صفًا، نُفِّذ واحد وعشرون استعلامًا: واحد للآباء، وعشرون للأبناء. ولهذا تُسمّى مشكلة الاستعلامات المتكررة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-nested-loops-p06",
-   "kicker": "الحل الأول",
-   "kicker_en": "The first fix",
-   "title": "اطلب الربط صراحة",
-   "title_en": "Ask for the join",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "ربط صريح في الاستعلام",
-    "بدل استعلام لكل صف",
-    "فتعود النتائج بجولة واحدة"
-   ],
-   "reveal_at": "auto",
-   "narration": "والحل أن تطلب الربط صراحة في الاستعلام بدل تركه للاستعلامات المتداخلة. فتعود النتائج كلها في جولة واحدة، ويبقى زمن القرص وحده."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-nested-loops-p07",
-   "kicker": "الجلب الحريص",
-   "kicker_en": "Eager fetching",
-   "title": "ضارّ إن لم تحتجه",
-   "title_en": "Harmful when unwanted",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "يُضبط في التعيينات",
-    "فيربط دائمًا عند القراءة",
-    "ولا يصلح لكل حالة"
-   ],
-   "reveal_at": "auto",
-   "narration": "وتقدّم معظم الأدوات طريقة تُسمّى الجلب الحريص، تُضبط في تعيينات الكيانات. وهي ضارّة إذا لم تكن تحتاج السجلات الابنة في كل قراءة، لأنها تربط دائمًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-nested-loops-p08",
-   "kicker": "الحل الأمثل",
-   "kicker_en": "The better fix",
-   "title": "تحكّم وقت التشغيل",
-   "title_en": "Control at run time",
-   "title_px": 80,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "اضبط الربط في الاستعلام",
-    "لا في التعيينات الساكنة",
-    "فتحكم متى وكيف يُربط"
-   ],
-   "reveal_at": "auto",
-   "narration": "وللأداء الأمثل تحتاج تحكمًا كاملًا في الربط. فاضبطه في وقت التشغيل داخل الاستعلام، لا في التعيينات الساكنة، لتحكم متى يُربط وكيف."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-nested-loops-p09",
-   "kicker": "تكرار الصفوف",
-   "kicker_en": "Duplicated rows",
-   "title": "ثلاثون مرة",
-   "title_en": "Thirty times over",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الربط يعيد الأب لكل ابن",
-    "فصاحب ثلاثين بيعًا يظهر ثلاثين مرة",
-    "وإزالة التكرار ليست مجانية"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومع الربط تظهر مشكلة أخرى: الموظف الذي له ثلاثون عملية بيع يظهر ثلاثين مرة. وإزالة التكرار ليست مجانية، فقليل من القواعد تدرك أن المفتاح يضمن الفرادة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-join-nested-loops-p10",
-   "kicker": "بند خفي",
-   "kicker_en": "A silent clause",
-   "title": "ترتيب لم تطلبه",
-   "title_en": "An order you never asked for",
-   "title_px": 80,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "قد يضاف ترتيب تلقائيًا",
-    "فتفرز القاعدة النتيجة كلها",
-    "والفرز يستغرق وقتًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "وقد تضيف الأداة بند ترتيب لم تطلبه، فتُفرز قاعدة البيانات النتيجة كلها. والفرز يستغرق وقتًا، وهو ثمن لا يظهر في الاستعلام الذي كتبته."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-join-nested-loops-p11",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "افتح السجل",
-   "title_en": "Turn the log on",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "فعّل تسجيل الاستعلامات",
-    "فترى ما يولّده إطارك",
-    "ثم راجع خطة التنفيذ"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: فعّل تسجيل الاستعلامات أثناء التطوير، وانظر ما يولّده إطارك فعلًا. فمشكلة كهذه لا تظهر في الكود، بل في السجل."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-join-nested-loops-p12",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الربط بالتجزئة",
-   "title_en": "Hash Join",
-   "title_px": 92,
-   "byline": "الصفحة التالية · الربط بالتجزئة",
-   "url": "/book/use-the-index-luke/sql-join-hash-join-partial-objects/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية ننتقل إلى الربط بالتجزئة، وهي خوارزمية تحتاج نهج فهرسة مختلفًا تمامًا عن هذا."
-  }
- ]
+  ]
 }

@@ -1,193 +1,193 @@
 {
- "id": "use-the-index-luke/sql-where-clause-obfuscation-dates--index",
- "book": "use-the-index-luke",
- "title": "Date Types (أنواع التاريخ)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Date types (فصلًا فصلًا · أنواع التاريخ)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.028
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-obfuscation-dates--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p01",
-   "eyebrow": "أكثرها شيوعًا",
-   "eyebrow_en": "The commonest one",
-   "title": "أنواع التاريخ",
-   "title_en": "Date Types",
-   "title_px": 100,
-   "byline": "الدالة على العمود تُخفي الفهرس",
-   "lede": "جملة سليمة، وخطة تنفيذ لا تعرف الفهرس.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-obfuscation-dates--index",
+  "book": "use-the-index-luke",
+  "title": "Date Types (أنواع التاريخ)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Date types (أنواع التاريخ)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.028
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-obfuscation-dates--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1",
-     "label": "نوع تاريخ في أوراكل"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p01",
+      "eyebrow": "أكثرها شيوعًا",
+      "eyebrow_en": "The commonest one",
+      "title": "أنواع التاريخ",
+      "title_en": "Date Types",
+      "title_px": 100,
+      "byline": "الدالة على العمود تُخفي الفهرس",
+      "lede": "جملة سليمة، وخطة تنفيذ لا تعرف الفهرس.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "نوع تاريخ في أوراكل"
+        },
+        {
+          "value": "2",
+          "label": "حلّان عمليان"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "تتعلّق معظم حالات التشويش بأنواع التاريخ. وأوراكل معرّضة لذلك بوجه خاص، لأن لديها نوع تاريخ واحدًا فقط يتضمن دائمًا مكوّن وقت أيضًا."
     },
     {
-     "value": "2",
-     "label": "حلّان عمليان"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p02",
+      "kicker": "الممارسة الشائعة",
+      "kicker_en": "The usual habit",
+      "title": "TRUNC على الطرفين",
+      "title_en": "TRUNC on both sides",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "إزالة الوقت بضبطه على منتصف الليل، لا بحذفه"
+      ],
+      "code": "SELECT ...\n  FROM sales\n WHERE TRUNC(sale_date) = TRUNC(sysdate - INTERVAL '1' DAY)",
+      "code_caption": "سليمة تمامًا، وغير قابلة لاستخدام الفهرس",
+      "reveal_at": "auto",
+      "narration": "ومن الممارسات الشائعة استخدام الدالة TRUNC لإزالة مكوّن الوقت، وهي لا تزيله بل تضبطه على منتصف الليل. والجملة سليمة تمامًا، لكنها لا تستطيع استخدام فهرس على تاريخ البيع استخدامًا سليمًا.",
+      "extra_css": ".code pre{font-size:22px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p03",
+      "kicker": "السبب",
+      "kicker_en": "Why it fails",
+      "title": "التعبير ليس العمود",
+      "title_en": "An expression is not the column",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الدالة على العمود تعني تعبيرًا آخر",
+        "والتعبير شيء مختلف عند القاعدة",
+        "فالدوال صناديق سوداء عند المُحسِّن"
+      ],
+      "reveal_at": "auto",
+      "narration": "والسبب كما رأيناه في قسم الدوال: التعبير على العمود شيء مختلف تمامًا عن العمود نفسه. فالدوال بالنسبة إلى القاعدة صناديق سوداء، ولا علاقة يراها المُحسِّن بين المدخل والنتيجة."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p04",
+      "kicker": "الحل الأول",
+      "kicker_en": "Index the expression",
+      "title": "فهرس على TRUNC",
+      "title_en": "An index on the expression",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "واستخدمه دائمًا، وإلا احتجت فهرسين"
+      ],
+      "code": "CREATE INDEX index_name\n          ON sales (TRUNC(sale_date))",
+      "code_caption": "فهرس قائم على الدوال، بشرط التطابق في كل استعلام",
+      "reveal_at": "auto",
+      "narration": "والحل الأول فهرس قائم على الدوال على التعبير نفسه. لكن يجب أن تستخدم TRUNC دائمًا في بند where، وإذا استخدمتها على نحو غير متسق فستحتاج إلى فهرسين، وهو ما حذّرنا منه الإفراط في الفهرسة.",
+      "extra_css": ".code pre{font-size:22px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p05",
+      "kicker": "المشكلة أوسع",
+      "kicker_en": "It is not only Oracle",
+      "title": "حتى الأنواع الخالصة",
+      "title_en": "Even clean date types",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "البحث عن فترة أطول يستخدم صيغة تاريخ",
+        "مثل DATE_FORMAT في MySQL",
+        "والجملة صحيحة والمشكلة نفسها"
+      ],
+      "reveal_at": "auto",
+      "narration": "وتحدث المشكلة أيضًا مع القواعد التي لديها نوع تاريخ خالص، إذا بحثت عن فترة أطول. فاستعلام MySQL الذي يستخدم DATE_FORMAT للسنة والشهر صحيح تمامًا، ويعاني المشكلة نفسها."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p06",
+      "kicker": "الحل العام",
+      "kicker_en": "An explicit range",
+      "title": "شرط نطاق صريح",
+      "title_en": "An explicit range condition",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "العمود مكشوف، والدالتان تحسبان الحدّين"
+      ],
+      "code": "SELECT ...\n  FROM sales\n WHERE sale_date BETWEEN quarter_begin(?)\n                     AND quarter_end(?)",
+      "code_caption": "يعمل في كل قاعدة بيانات، ويكفي فهرس مباشر",
+      "reveal_at": "auto",
+      "narration": "والبديل حل عام يعمل مع جميع القواعد: شرط نطاق صريح. تحسب الدالتان بداية الربع ونهايته، ويبقى العمود مكشوفًا في البند، فيكفي فهرس مباشر على تاريخ البيع.",
+      "extra_css": ".code pre{font-size:22px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p07",
+      "kicker": "تفصيل",
+      "kicker_en": "A detail about BETWEEN",
+      "title": "الحدّان داخلان",
+      "title_en": "Both ends count",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "BETWEEN يتضمن قيمتَي الحدّين",
+        "فالنهاية قبل اليوم الأول من الربع التالي",
+        "ويمكن إخفاء المنطق داخل الدالة"
+      ],
+      "reveal_at": "auto",
+      "narration": "وثمّة تفصيل: المعامل BETWEEN يتضمن دائمًا قيمتي الحدين. لذلك يجب أن تعيد دالة النهاية طابعًا زمنيًا قبل اليوم الأول من الربع التالي مباشرة، ويمكنك إخفاء هذا المنطق داخل الدالة نفسها."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p08",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "اترك العمود كما هو",
+      "title_en": "Leave the column alone",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا تضع الدالة على العمود",
+        "وإن لزم، فافهرس التعبير واستخدمه دائمًا",
+        "والنطاق الصريح حل عام"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: لا تضع الدالة على العمود. وإن لزم ذلك، فافهرس التعبير نفسه واستخدمه في كل استعلام. والنطاق الصريح حل عام يعمل في كل قاعدة بيانات."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p09",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "السلاسل الرقمية",
+      "title_en": "Numeric Strings",
+      "title_px": 96,
+      "byline": "الصفحة التالية · السلاسل الرقمية",
+      "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-numeric-strings/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية ننتقل إلى خلط الأنواع: النصوص الرقمية."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "تتعلّق معظم حالات التشويش بأنواع التاريخ. وأوراكل معرّضة لذلك بوجه خاص، لأن لديها نوع تاريخ واحدًا فقط يتضمن دائمًا مكوّن وقت أيضًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p02",
-   "kicker": "الممارسة الشائعة",
-   "kicker_en": "The usual habit",
-   "title": "TRUNC على الطرفين",
-   "title_en": "TRUNC on both sides",
-   "title_px": 84,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "إزالة الوقت بضبطه على منتصف الليل، لا بحذفه"
-   ],
-   "code": "SELECT ...\n  FROM sales\n WHERE TRUNC(sale_date) = TRUNC(sysdate - INTERVAL '1' DAY)",
-   "code_caption": "سليمة تمامًا، وغير قابلة لاستخدام الفهرس",
-   "reveal_at": "auto",
-   "narration": "ومن الممارسات الشائعة استخدام الدالة TRUNC لإزالة مكوّن الوقت، وهي لا تزيله بل تضبطه على منتصف الليل. والجملة سليمة تمامًا، لكنها لا تستطيع استخدام فهرس على تاريخ البيع استخدامًا سليمًا.",
-   "extra_css": ".code pre{font-size:22px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p03",
-   "kicker": "السبب",
-   "kicker_en": "Why it fails",
-   "title": "التعبير ليس العمود",
-   "title_en": "An expression is not the column",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "الدالة على العمود تعني تعبيرًا آخر",
-    "والتعبير شيء مختلف عند القاعدة",
-    "فالدوال صناديق سوداء عند المُحسِّن"
-   ],
-   "reveal_at": "auto",
-   "narration": "والسبب كما رأيناه في قسم الدوال: التعبير على العمود شيء مختلف تمامًا عن العمود نفسه. فالدوال بالنسبة إلى القاعدة صناديق سوداء، ولا علاقة يراها المُحسِّن بين المدخل والنتيجة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p04",
-   "kicker": "الحل الأول",
-   "kicker_en": "Index the expression",
-   "title": "فهرس على TRUNC",
-   "title_en": "An index on the expression",
-   "title_px": 84,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "واستخدمه دائمًا، وإلا احتجت فهرسين"
-   ],
-   "code": "CREATE INDEX index_name\n          ON sales (TRUNC(sale_date))",
-   "code_caption": "فهرس قائم على الدوال، بشرط التطابق في كل استعلام",
-   "reveal_at": "auto",
-   "narration": "والحل الأول فهرس قائم على الدوال على التعبير نفسه. لكن يجب أن تستخدم TRUNC دائمًا في بند where، وإذا استخدمتها على نحو غير متسق فستحتاج إلى فهرسين، وهو ما حذّرنا منه الإفراط في الفهرسة.",
-   "extra_css": ".code pre{font-size:22px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p05",
-   "kicker": "المشكلة أوسع",
-   "kicker_en": "It is not only Oracle",
-   "title": "حتى الأنواع الخالصة",
-   "title_en": "Even clean date types",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "البحث عن فترة أطول يستخدم صيغة تاريخ",
-    "مثل DATE_FORMAT في MySQL",
-    "والجملة صحيحة والمشكلة نفسها"
-   ],
-   "reveal_at": "auto",
-   "narration": "وتحدث المشكلة أيضًا مع القواعد التي لديها نوع تاريخ خالص، إذا بحثت عن فترة أطول. فاستعلام MySQL الذي يستخدم DATE_FORMAT للسنة والشهر صحيح تمامًا، ويعاني المشكلة نفسها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p06",
-   "kicker": "الحل العام",
-   "kicker_en": "An explicit range",
-   "title": "شرط نطاق صريح",
-   "title_en": "An explicit range condition",
-   "title_px": 84,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "العمود مكشوف، والدالتان تحسبان الحدّين"
-   ],
-   "code": "SELECT ...\n  FROM sales\n WHERE sale_date BETWEEN quarter_begin(?)\n                     AND quarter_end(?)",
-   "code_caption": "يعمل في كل قاعدة بيانات، ويكفي فهرس مباشر",
-   "reveal_at": "auto",
-   "narration": "والبديل حل عام يعمل مع جميع القواعد: شرط نطاق صريح. تحسب الدالتان بداية الربع ونهايته، ويبقى العمود مكشوفًا في البند، فيكفي فهرس مباشر على تاريخ البيع.",
-   "extra_css": ".code pre{font-size:22px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p07",
-   "kicker": "تفصيل",
-   "kicker_en": "A detail about BETWEEN",
-   "title": "الحدّان داخلان",
-   "title_en": "Both ends count",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "BETWEEN يتضمن قيمتَي الحدّين",
-    "فالنهاية قبل اليوم الأول من الربع التالي",
-    "ويمكن إخفاء المنطق داخل الدالة"
-   ],
-   "reveal_at": "auto",
-   "narration": "وثمّة تفصيل: المعامل BETWEEN يتضمن دائمًا قيمتي الحدين. لذلك يجب أن تعيد دالة النهاية طابعًا زمنيًا قبل اليوم الأول من الربع التالي مباشرة، ويمكنك إخفاء هذا المنطق داخل الدالة نفسها."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p08",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "اترك العمود كما هو",
-   "title_en": "Leave the column alone",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "لا تضع الدالة على العمود",
-    "وإن لزم، فافهرس التعبير واستخدمه دائمًا",
-    "والنطاق الصريح حل عام"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: لا تضع الدالة على العمود. وإن لزم ذلك، فافهرس التعبير نفسه واستخدمه في كل استعلام. والنطاق الصريح حل عام يعمل في كل قاعدة بيانات."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-obfuscation-dates-p09",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "السلاسل الرقمية",
-   "title_en": "Numeric Strings",
-   "title_px": 96,
-   "byline": "الصفحة التالية · السلاسل الرقمية",
-   "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-numeric-strings/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية ننتقل إلى خلط الأنواع: النصوص الرقمية."
-  }
- ]
+  ]
 }

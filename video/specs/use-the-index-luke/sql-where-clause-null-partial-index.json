@@ -1,174 +1,174 @@
 {
- "id": "use-the-index-luke/sql-where-clause-null-partial-index--index",
- "book": "use-the-index-luke",
- "title": "Emulating Partial Indexes in Oracle (محاكاة الفهارس الجزئية)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Emulating partial indexes (فصلًا فصلًا · المحاكاة)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-null-partial-index--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-null-partial-index-p01",
-   "eyebrow": "NULL كأداة",
-   "eyebrow_en": "NULL as a tool",
-   "title": "محاكاة الفهارس الجزئية",
-   "title_en": "Emulating Partial Indexes",
-   "title_px": 76,
-   "byline": "نستعمل الغرابة نفسها لصالحنا",
-   "lede": "دالة تعيد NULL لما لا نريد فهرسته.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-null-partial-index--index",
+  "book": "use-the-index-luke",
+  "title": "Emulating Partial Indexes in Oracle (محاكاة الفهارس الجزئية)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Emulating partial indexes (المحاكاة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-null-partial-index--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1",
-     "label": "دالة حتمية"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-null-partial-index-p01",
+      "eyebrow": "NULL كأداة",
+      "eyebrow_en": "NULL as a tool",
+      "title": "محاكاة الفهارس الجزئية",
+      "title_en": "Emulating Partial Indexes",
+      "title_px": 76,
+      "byline": "نستعمل الغرابة نفسها لصالحنا",
+      "lede": "دالة تعيد NULL لما لا نريد فهرسته.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "دالة حتمية"
+        },
+        {
+          "value": "2",
+          "label": "نهجان للمحاكاة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "يمكن استخدام الطريقة الغريبة التي تتعامل بها أوراكل مع NULL في الفهارس لمحاكاة الفهارس الجزئية: يكفي أن نستخدم NULL للصفوف التي لا ينبغي فهرستها."
     },
     {
-     "value": "2",
-     "label": "نهجان للمحاكاة"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-null-partial-index-p02",
+      "kicker": "الهدف",
+      "kicker_en": "The target",
+      "title": "فهرس لصفوف مختارة",
+      "title_en": "An index for chosen rows",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهرس جزئي على الرسائل غير المعالَجة",
+        "والهدف صفوف مختارة لا الجدول كله",
+        "ونحن نريد الشيء نفسه في أوراكل"
+      ],
+      "reveal_at": "auto",
+      "narration": "لنحاكي الفهرس الجزئي الذي رأيناه: فهرس على المستلم، للرسائل التي حالتها غير معالَجة فقط. فالهدف أن يحمل الفهرس صفوفًا مختارة، لا الجدول كله."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-null-partial-index-p03",
+      "kicker": "الدالة",
+      "kicker_en": "The function",
+      "title": "تعيد القيمة أو NULL",
+      "title_en": "A value, or NULL",
+      "title_px": 84,
+      "item_px": 28,
+      "item_pad": 10,
+      "items": [
+        "تعيد المستلم إذا كانت الحالة غير معالَجة، و NULL في غير ذلك"
+      ],
+      "code": "CREATE OR REPLACE\nFUNCTION pi_processed(processed CHAR, receiver NUMBER)\nRETURN NUMBER\nDETERMINISTIC\nAS BEGIN\n   IF processed IN ('N') THEN\n      RETURN receiver;\n   ELSE\n      RETURN NULL;\n   END IF;\nEND",
+      "code_caption": "والدالة يجب أن تكون حتمية لتُستخدم في فهرس",
+      "reveal_at": "auto",
+      "narration": "أولًا نحتاج دالة تعيد قيمة المستلم فقط إذا كانت الحالة غير معالَجة، وتعيد NULL في غير ذلك. ويجب أن تكون الدالة حتمية لتُستخدم في تعريف فهرس، كما رأينا في قسم الدوال.",
+      "extra_css": ".code pre{font-size:20px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-null-partial-index-p04",
+      "kicker": "الفهرس",
+      "kicker_en": "The index",
+      "title": "الفهرس على التعبير",
+      "title_en": "An index on the expression",
+      "title_px": 84,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "بقية الصفوف تعيد NULL، فلا تدخل الفهرس"
+      ],
+      "code": "CREATE INDEX messages_todo\n          ON messages (pi_processed(processed, receiver))",
+      "code_caption": "فهرس جزئي بلا بند where",
+      "reveal_at": "auto",
+      "narration": "الآن يمكننا إنشاء فهرس يحوي فقط الصفوف التي حالتها غير معالَجة، لأن بقية الصفوف تعيد الدالة لها NULL، فلا تدخل الفهرس. وهكذا صار لدينا فهرس جزئي بلا بند where.",
+      "extra_css": ".code pre{font-size:22px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-null-partial-index-p05",
+      "kicker": "الاستعلام",
+      "kicker_en": "The query",
+      "title": "التعبير نفسه في البند",
+      "title_en": "The same expression, in the where",
+      "title_px": 76,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "لا عمود آخر: التعبير المفهرس نفسه"
+      ],
+      "code": "SELECT message\n  FROM messages\n WHERE pi_processed(processed, receiver) = ?",
+      "code_caption": "والخطة: مسح نطاق على الفهرس الجديد",
+      "reveal_at": "auto",
+      "narration": "ولاستخدام الفهرس يجب أن يستخدم الاستعلام التعبير المفهرس نفسه، لا عمودًا آخر. فتكتب الدالة في بند where، وتظهر في الخطة كمسح نطاق على الفهرس الجديد.",
+      "extra_css": ".code pre{font-size:22px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-null-partial-index-p06",
+      "kicker": "النهج الثاني",
+      "kicker_en": "The other approach",
+      "title": "قسم فهرس معطَّل",
+      "title_en": "A disabled index partition",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قسم فهرس معطَّل عمدًا",
+        "مع المعامل SKIP_UNUSABLE_INDEXES",
+        "منذ الإصدار الحادي عشر"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومنذ الإصدار الحادي عشر يوجد نهج ثانٍ، مخيف بالقدر نفسه: قسم فهرس معطَّل عمدًا مع المعامل SKIP_UNUSABLE_INDEXES. وهو يعطي النتيجة نفسها بطريق آخر."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-null-partial-index-p07",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "NULL أداة لا عيب",
+      "title_en": "NULL as a tool",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "NULL هنا أداة لا عيب",
+        "والدالة الحتمية هي المفتاح",
+        "والاستعلام يجب أن يطابق التعبير تمامًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: NULL هنا أداة لا عيب. والدالة الحتمية هي المفتاح. والاستعلام يجب أن يطابق التعبير المفهرس تمامًا، وإلا لم يرَ الفهرس أصلًا."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-null-partial-index-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الشروط المُعتَّمة",
+      "title_en": "Obfuscated Conditions",
+      "title_px": 88,
+      "byline": "الصفحة التالية · الشروط المُعتَّمة",
+      "url": "/book/use-the-index-luke/sql-where-clause-obfuscation/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وبهذا نخرج من NULL إلى القسم الأخير: الشروط المُعتَّمة، أي الأنماط المضادة التي تُخفي العمود عن الفهرس."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "يمكن استخدام الطريقة الغريبة التي تتعامل بها أوراكل مع NULL في الفهارس لمحاكاة الفهارس الجزئية: يكفي أن نستخدم NULL للصفوف التي لا ينبغي فهرستها."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-null-partial-index-p02",
-   "kicker": "الهدف",
-   "kicker_en": "The target",
-   "title": "فهرس لصفوف مختارة",
-   "title_en": "An index for chosen rows",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "فهرس جزئي على الرسائل غير المعالَجة",
-    "والهدف صفوف مختارة لا الجدول كله",
-    "ونحن نريد الشيء نفسه في أوراكل"
-   ],
-   "reveal_at": "auto",
-   "narration": "لنحاكي الفهرس الجزئي الذي رأيناه: فهرس على المستلم، للرسائل التي حالتها غير معالَجة فقط. فالهدف أن يحمل الفهرس صفوفًا مختارة، لا الجدول كله."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-null-partial-index-p03",
-   "kicker": "الدالة",
-   "kicker_en": "The function",
-   "title": "تعيد القيمة أو NULL",
-   "title_en": "A value, or NULL",
-   "title_px": 84,
-   "item_px": 28,
-   "item_pad": 10,
-   "items": [
-    "تعيد المستلم إذا كانت الحالة غير معالَجة، و NULL في غير ذلك"
-   ],
-   "code": "CREATE OR REPLACE\nFUNCTION pi_processed(processed CHAR, receiver NUMBER)\nRETURN NUMBER\nDETERMINISTIC\nAS BEGIN\n   IF processed IN ('N') THEN\n      RETURN receiver;\n   ELSE\n      RETURN NULL;\n   END IF;\nEND",
-   "code_caption": "والدالة يجب أن تكون حتمية لتُستخدم في فهرس",
-   "reveal_at": "auto",
-   "narration": "أولًا نحتاج دالة تعيد قيمة المستلم فقط إذا كانت الحالة غير معالَجة، وتعيد NULL في غير ذلك. ويجب أن تكون الدالة حتمية لتُستخدم في تعريف فهرس، كما رأينا في قسم الدوال.",
-   "extra_css": ".code pre{font-size:20px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-null-partial-index-p04",
-   "kicker": "الفهرس",
-   "kicker_en": "The index",
-   "title": "الفهرس على التعبير",
-   "title_en": "An index on the expression",
-   "title_px": 84,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "بقية الصفوف تعيد NULL، فلا تدخل الفهرس"
-   ],
-   "code": "CREATE INDEX messages_todo\n          ON messages (pi_processed(processed, receiver))",
-   "code_caption": "فهرس جزئي بلا بند where",
-   "reveal_at": "auto",
-   "narration": "الآن يمكننا إنشاء فهرس يحوي فقط الصفوف التي حالتها غير معالَجة، لأن بقية الصفوف تعيد الدالة لها NULL، فلا تدخل الفهرس. وهكذا صار لدينا فهرس جزئي بلا بند where.",
-   "extra_css": ".code pre{font-size:22px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-null-partial-index-p05",
-   "kicker": "الاستعلام",
-   "kicker_en": "The query",
-   "title": "التعبير نفسه في البند",
-   "title_en": "The same expression, in the where",
-   "title_px": 76,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "لا عمود آخر: التعبير المفهرس نفسه"
-   ],
-   "code": "SELECT message\n  FROM messages\n WHERE pi_processed(processed, receiver) = ?",
-   "code_caption": "والخطة: مسح نطاق على الفهرس الجديد",
-   "reveal_at": "auto",
-   "narration": "ولاستخدام الفهرس يجب أن يستخدم الاستعلام التعبير المفهرس نفسه، لا عمودًا آخر. فتكتب الدالة في بند where، وتظهر في الخطة كمسح نطاق على الفهرس الجديد.",
-   "extra_css": ".code pre{font-size:22px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-null-partial-index-p06",
-   "kicker": "النهج الثاني",
-   "kicker_en": "The other approach",
-   "title": "قسم فهرس معطَّل",
-   "title_en": "A disabled index partition",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "قسم فهرس معطَّل عمدًا",
-    "مع المعامل SKIP_UNUSABLE_INDEXES",
-    "منذ الإصدار الحادي عشر"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومنذ الإصدار الحادي عشر يوجد نهج ثانٍ، مخيف بالقدر نفسه: قسم فهرس معطَّل عمدًا مع المعامل SKIP_UNUSABLE_INDEXES. وهو يعطي النتيجة نفسها بطريق آخر."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-null-partial-index-p07",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "NULL أداة لا عيب",
-   "title_en": "NULL as a tool",
-   "title_px": 92,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "NULL هنا أداة لا عيب",
-    "والدالة الحتمية هي المفتاح",
-    "والاستعلام يجب أن يطابق التعبير تمامًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: NULL هنا أداة لا عيب. والدالة الحتمية هي المفتاح. والاستعلام يجب أن يطابق التعبير المفهرس تمامًا، وإلا لم يرَ الفهرس أصلًا."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-null-partial-index-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الشروط المُعتَّمة",
-   "title_en": "Obfuscated Conditions",
-   "title_px": 88,
-   "byline": "الصفحة التالية · الشروط المُعتَّمة",
-   "url": "/book/use-the-index-luke/sql-where-clause-obfuscation/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وبهذا نخرج من NULL إلى القسم الأخير: الشروط المُعتَّمة، أي الأنماط المضادة التي تُخفي العمود عن الفهرس."
-  }
- ]
+  ]
 }

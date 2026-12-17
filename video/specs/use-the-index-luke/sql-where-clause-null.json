@@ -1,155 +1,155 @@
 {
- "id": "use-the-index-luke/sql-where-clause-null--index",
- "book": "use-the-index-luke",
- "title": "NULL in Oracle (NULL في قاعدة بيانات Oracle)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · NULL in Oracle (فصلًا فصلًا · NULL في أوراكل)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.031
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-null--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-null-p01",
-   "eyebrow": "القيمة المفقودة",
-   "eyebrow_en": "The missing value",
-   "title": "NULL في أوراكل",
-   "title_en": "NULL in Oracle",
-   "title_px": 100,
-   "byline": "سلسلة فارغة تساوي NULL، وفهرس لا يحمل كل الصفوف",
-   "lede": "خصوصيتان تغيّران معنى الاستعلام والفهرس.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-null--index",
+  "book": "use-the-index-luke",
+  "title": "NULL in Oracle (NULL في قاعدة بيانات Oracle)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "NULL in Oracle (NULL في أوراكل)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.031
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-null--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "2",
-     "label": "خصوصيتان في أوراكل"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-null-p01",
+      "eyebrow": "القيمة المفقودة",
+      "eyebrow_en": "The missing value",
+      "title": "NULL في أوراكل",
+      "title_en": "NULL in Oracle",
+      "title_px": 100,
+      "byline": "سلسلة فارغة تساوي NULL، وفهرس لا يحمل كل الصفوف",
+      "lede": "خصوصيتان تغيّران معنى الاستعلام والفهرس.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "خصوصيتان في أوراكل"
+        },
+        {
+          "value": "1",
+          "label": "فرق عن المعيار"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "غالبًا ما يسبّب NULL في SQL الارتباك. فالفكرة الأساسية بسيطة، لكن لها خصوصيات: يجب استخدام IS NULL بدلًا من يساوي NULL. ولقاعدة بيانات أوراكل غرائب إضافية كثيرة."
     },
     {
-     "value": "1",
-     "label": "فرق عن المعيار"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-null-p02",
+      "kicker": "التعريف",
+      "kicker_en": "What NULL is",
+      "title": "عنصر نائب لا قيمة",
+      "title_en": "A placeholder, not a value",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 22,
+      "items": [
+        "NULL عنصر نائب عن قيمة مفقودة أو مجهولة",
+        "ولا يمكن لأي قيمة أن تكون NULL",
+        "فالاختبار الصحيح ليس علامة يساوي"
+      ],
+      "reveal_at": "auto",
+      "narration": "معيار SQL لا يعرّف NULL كقيمة، بل كعنصر نائب عن قيمة مفقودة أو مجهولة. وبناءً على ذلك لا يمكن لأي قيمة أن تكون NULL. فالاختبار الصحيح إذن هو IS NULL، لا يساوي NULL."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-null-p03",
+      "kicker": "المثال",
+      "kicker_en": "The surprise",
+      "title": "ربط بـ NULL",
+      "title_en": "Concatenating NULL",
+      "title_px": 88,
+      "item_px": 30,
+      "item_pad": 12,
+      "items": [
+        "ربط عمود بـ NULL يجب أن يعيد NULL"
+      ],
+      "code": "SELECT dummy\n     , dummy || ''\n     , dummy || NULL\n  FROM dual",
+      "code_caption": "والنتيجة على أوراكل تقول شيئًا آخر",
+      "reveal_at": "auto",
+      "narration": "ولزيادة الارتباك، توجد حتى حالة تتعامل فيها أوراكل مع NULL كأنه سلسلة فارغة. في هذا الاستعلام، ربط العمود DUMMY بـ NULL يجب أن يعيد NULL، لكن النتيجة على أوراكل تقول شيئًا آخر تمامًا.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-null-p04",
+      "kicker": "أوراكل وحدها",
+      "kicker_en": "Oracle alone",
+      "title": "السلسلة الفارغة ليست سلسلة",
+      "title_en": "The empty string is not a string",
+      "title_px": 72,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "السلسلة الفارغة تساوي NULL",
+        "ولا يمكن تخزين سلسلة فارغة في VARCHAR2",
+        "وإن حاولت تُخزَّن NULL فقط"
+      ],
+      "reveal_at": "auto",
+      "narration": "فأينما بحثت لن تجد السلسلة الفارغة مساوية لـ NULL، إلا في أوراكل. بل إنه من المستحيل تخزين سلسلة فارغة في عمود VARCHAR2: فإن حاولت، تخزّن أوراكل قيمة NULL فقط."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-null-p05",
+      "kicker": "الأثر",
+      "kicker_en": "Why it matters",
+      "title": "الغرابة تمتد إلى الفهرس",
+      "title_en": "It reaches the index",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خصوصية غريبة وخطيرة معًا",
+        "وتمتد إلى الفهرسة نفسها",
+        "فالصف الذي كل أعمدته NULL لا يدخل الفهرس"
+      ],
+      "reveal_at": "auto",
+      "narration": "وهذه الخصوصية ليست غريبة فحسب، بل خطيرة أيضًا. ولا تتوقف غرابة NULL عند هذا الحد، بل تمتد إلى الفهرسة نفسها، حيث لا تُدرج الصفوف التي كل أعمدتها المفهرسة NULL."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-null-p06",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "ثلاث حقائق عن NULL",
+      "title_en": "Three facts about NULL",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "NULL ليس قيمة، والاختبار عليه خاص",
+        "والسلسلة الفارغة في أوراكل ليست سلسلة",
+        "والفهرس هناك جزئي بطبيعته"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: NULL ليس قيمة، والاختبار عليه IS NULL. والسلسلة الفارغة في أوراكل ليست سلسلة. والفهرس هناك جزئي بطبيعته، كما سنرى في الصفحة التالية."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-null-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "فهرسة NULL",
+      "title_en": "Indexing NULL",
+      "title_px": 104,
+      "byline": "الصفحة التالية · فهرسة NULL",
+      "url": "/book/use-the-index-luke/sql-where-clause-null-index/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية نرى لماذا كل فهرس في أوراكل جزئي، وكيف نفهرس NULL مع ذلك."
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "غالبًا ما يسبّب NULL في SQL الارتباك. فالفكرة الأساسية بسيطة، لكن لها خصوصيات: يجب استخدام IS NULL بدلًا من يساوي NULL. ولقاعدة بيانات أوراكل غرائب إضافية كثيرة."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-null-p02",
-   "kicker": "التعريف",
-   "kicker_en": "What NULL is",
-   "title": "عنصر نائب لا قيمة",
-   "title_en": "A placeholder, not a value",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 22,
-   "items": [
-    "NULL عنصر نائب عن قيمة مفقودة أو مجهولة",
-    "ولا يمكن لأي قيمة أن تكون NULL",
-    "فالاختبار الصحيح ليس علامة يساوي"
-   ],
-   "reveal_at": "auto",
-   "narration": "معيار SQL لا يعرّف NULL كقيمة، بل كعنصر نائب عن قيمة مفقودة أو مجهولة. وبناءً على ذلك لا يمكن لأي قيمة أن تكون NULL. فالاختبار الصحيح إذن هو IS NULL، لا يساوي NULL."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-null-p03",
-   "kicker": "المثال",
-   "kicker_en": "The surprise",
-   "title": "ربط بـ NULL",
-   "title_en": "Concatenating NULL",
-   "title_px": 88,
-   "item_px": 30,
-   "item_pad": 12,
-   "items": [
-    "ربط عمود بـ NULL يجب أن يعيد NULL"
-   ],
-   "code": "SELECT dummy\n     , dummy || ''\n     , dummy || NULL\n  FROM dual",
-   "code_caption": "والنتيجة على أوراكل تقول شيئًا آخر",
-   "reveal_at": "auto",
-   "narration": "ولزيادة الارتباك، توجد حتى حالة تتعامل فيها أوراكل مع NULL كأنه سلسلة فارغة. في هذا الاستعلام، ربط العمود DUMMY بـ NULL يجب أن يعيد NULL، لكن النتيجة على أوراكل تقول شيئًا آخر تمامًا.",
-   "extra_css": ".code pre{font-size:24px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-null-p04",
-   "kicker": "أوراكل وحدها",
-   "kicker_en": "Oracle alone",
-   "title": "السلسلة الفارغة ليست سلسلة",
-   "title_en": "The empty string is not a string",
-   "title_px": 72,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "السلسلة الفارغة تساوي NULL",
-    "ولا يمكن تخزين سلسلة فارغة في VARCHAR2",
-    "وإن حاولت تُخزَّن NULL فقط"
-   ],
-   "reveal_at": "auto",
-   "narration": "فأينما بحثت لن تجد السلسلة الفارغة مساوية لـ NULL، إلا في أوراكل. بل إنه من المستحيل تخزين سلسلة فارغة في عمود VARCHAR2: فإن حاولت، تخزّن أوراكل قيمة NULL فقط."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-null-p05",
-   "kicker": "الأثر",
-   "kicker_en": "Why it matters",
-   "title": "الغرابة تمتد إلى الفهرس",
-   "title_en": "It reaches the index",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "خصوصية غريبة وخطيرة معًا",
-    "وتمتد إلى الفهرسة نفسها",
-    "فالصف الذي كل أعمدته NULL لا يدخل الفهرس"
-   ],
-   "reveal_at": "auto",
-   "narration": "وهذه الخصوصية ليست غريبة فحسب، بل خطيرة أيضًا. ولا تتوقف غرابة NULL عند هذا الحد، بل تمتد إلى الفهرسة نفسها، حيث لا تُدرج الصفوف التي كل أعمدتها المفهرسة NULL."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-null-p06",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "ثلاث حقائق عن NULL",
-   "title_en": "Three facts about NULL",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "NULL ليس قيمة، والاختبار عليه خاص",
-    "والسلسلة الفارغة في أوراكل ليست سلسلة",
-    "والفهرس هناك جزئي بطبيعته"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: NULL ليس قيمة، والاختبار عليه IS NULL. والسلسلة الفارغة في أوراكل ليست سلسلة. والفهرس هناك جزئي بطبيعته، كما سنرى في الصفحة التالية."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-null-p07",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "فهرسة NULL",
-   "title_en": "Indexing NULL",
-   "title_px": 104,
-   "byline": "الصفحة التالية · فهرسة NULL",
-   "url": "/book/use-the-index-luke/sql-where-clause-null-index/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية نرى لماذا كل فهرس في أوراكل جزئي، وكيف نفهرس NULL مع ذلك."
-  }
- ]
+  ]
 }

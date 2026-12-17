@@ -1,229 +1,229 @@
 {
- "id": "use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index",
- "book": "use-the-index-luke",
- "title": "Case-Insensitive Search (البحث غير الحساس لحالة الأحرف)",
- "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
- "head_right": "Chapter by chapter · Case-insensitive search (فصلًا فصلًا · البحث غير الحسّاس)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.414
- },
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p01",
-   "eyebrow": "الدوال",
-   "eyebrow_en": "Functions",
-   "title": "بحث غير حسّاس لحالة الأحرف",
-   "title_en": "Case-Insensitive Search",
-   "title_px": 84,
-   "byline": "سطر يبدو سليمًا، وخطة تنفيذ تقول غيره",
-   "lede": "الفهرس على العمود موجود، لكنه لا يصلح للبحث.",
-   "stats": [
+  "id": "use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index",
+  "book": "use-the-index-luke",
+  "title": "Case-Insensitive Search (البحث غير الحساس لحالة الأحرف)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Case-insensitive search (البحث غير الحسّاس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.414
+  },
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1",
-     "label": "دالة واحدة"
+      "template": "title",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p01",
+      "eyebrow": "الدوال",
+      "eyebrow_en": "Functions",
+      "title": "بحث غير حسّاس لحالة الأحرف",
+      "title_en": "Case-Insensitive Search",
+      "title_px": 84,
+      "byline": "سطر يبدو سليمًا، وخطة تنفيذ تقول غيره",
+      "lede": "الفهرس على العمود موجود، لكنه لا يصلح للبحث.",
+      "stats": [
+        {
+          "value": "1",
+          "label": "دالة واحدة"
+        },
+        {
+          "value": "3",
+          "label": "خطط تنفيذ"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "تجاهل حالة الأحرف في بند where يبدو بسيطًا جدًا. سطر واحد يطابق الطرفين، فيصير البحث صحيحًا مهما كانت الحالة المخزّنة. لكن خطة التنفيذ تقول شيئًا آخر تمامًا."
     },
     {
-     "value": "3",
-     "label": "خطط تنفيذ"
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p02",
+      "kicker": "الحل الشائع",
+      "kicker_en": "The usual fix",
+      "title": "نغلّف الطرفين بالدالة",
+      "title_en": "Wrap both sides",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "الدالة على العمود وعلى مصطلح البحث معًا"
+      ],
+      "code": "SELECT first_name, last_name, phone_number\n  FROM employees\n WHERE UPPER(last_name) = UPPER('winand')",
+      "code_caption": "المنطق سليم، والنتيجة صحيحة، والسؤال: أي خطة؟",
+      "reveal_at": "auto",
+      "narration": "هذا هو الحل الشائع: نغلّف العمود بالدالة، ونغلّف مصطلح البحث بالدالة نفسها، فيتطابق الطرفان مهما كانت حالة الأحرف. والمنطق سليم تمامًا، والنتيجة صحيحة، لكن هذا ليس ما يهمّنا الآن.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p03",
+      "kicker": "الخطة",
+      "kicker_en": "The plan",
+      "title": "عودة إلى المسح الكامل",
+      "title_en": "Back to a full scan",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "Db2: مسح كامل للجدول",
+        "أوراكل: وصول كامل إلى الجدول",
+        "PostgreSQL: مسح تسلسلي",
+        "والفهرس على العمود موجود، وغير مستخدم"
+      ],
+      "reveal_at": "auto",
+      "narration": "وهنا المفاجأة: خطة التنفيذ تعود إلى المسح الكامل للجدول، في كل قواعد البيانات الثلاث. والفهرس على العمود موجود، لكنه غير صالح للاستخدام. لأن البحث ليس على العمود، بل على نتيجة دالة طُبّقت عليه."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p04",
+      "kicker": "السبب",
+      "kicker_en": "Why",
+      "title": "الدالة صندوق أسود",
+      "title_en": "A black box",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا علاقة عامة بين معاملات الدالة ونتيجتها",
+        "فالمُحسِّن لا يرى ما تراه أنت",
+        "استبدل اسم الدالة بـ BLACKBOX لترى رأيه"
+      ],
+      "reveal_at": "auto",
+      "narration": "السبب أن المُحسِّن لا يرى العلاقة التي تراها أنت. فالدالة عنده صندوق أسود: لا توجد علاقة عامة بين معاملاتها ونتيجتها. ولو استبدلت اسم الدالة بكلمة BLACKBOX لرأيت الاستعلام كما يراه هو."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p05",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "فهرس على التعبير",
+      "title_en": "Index the expression",
+      "title_px": 88,
+      "item_px": 32,
+      "item_pad": 14,
+      "items": [
+        "الفهرس يخزّن النتيجة لا العمود"
+      ],
+      "code": "CREATE INDEX emp_up_name\n    ON employees (UPPER(last_name))",
+      "code_caption": "فهرس قائم على دالة: النتيجة مخزّنة بصيغة كبيرة",
+      "reveal_at": "auto",
+      "narration": "الحل أن تفهرس التعبير نفسه، لا العمود. فننشئ فهرسًا على نتيجة الدالة، فيخزّن الفهرس الأسماء بصيغة الأحرف الكبيرة أصلًا. وهذا ما يسمّى فهرسًا قائمًا على دالة، ويُختصر إلى FBI.",
+      "extra_css": ".code pre{font-size:24px}"
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p06",
+      "kicker": "الشرط",
+      "kicker_en": "The catch",
+      "title": "تطابق تام أو لا شيء",
+      "title_en": "An exact match, or nothing",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يجب أن يظهر التعبير نفسه تمامًا في الجملة",
+        "و UPPER على الطرفين قد يخدع التقدير",
+        "وفي Db2 يتجاهل المُحسِّن الفهرس ويختار المسح"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكن الفهرس لا ينفع إلا إذا ظهر التعبير نفسه تمامًا في جملتك. وفي Db2 تحديدًا، إبقاء UPPER على الطرف الأيمن يجعل المُحسِّن يخطئ في التقدير خطأً جسيمًا، فيتجاهل الفهرس ويختار المسح الكامل."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p07",
+      "kicker": "بعد الإصلاح",
+      "kicker_en": "After the fix",
+      "title": "خطة عادية تمامًا",
+      "title_en": "An ordinary index scan",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مسح نطاق على الفهرس الجديد",
+        "ومسح فهرسي عبر Bitmap في PostgreSQL",
+        "ولا كلمات مفتاحية خاصة بالفهارس القائمة على الدوال"
+      ],
+      "reveal_at": "auto",
+      "narration": "وبعد إنشاء الفهرس يتغيّر المشهد: مسح نطاق عادي على الفهرس، لا عملية خاصة ولا كلمة مفتاحية جديدة. فقاعدة البيانات تجتاز شجرة B وتتبع سلسلة العقد الورقية، كما في الفصل الأول."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p08",
+      "kicker": "أوراكل",
+      "kicker_en": "Oracle statistics",
+      "title": "الإحصاءات جزء من القرار",
+      "title_en": "Statistics are part of it",
+      "title_px": 84,
+      "item_px": 32,
+      "item_pad": 18,
+      "items": [
+        "إنشاء فهرس جديد لا يحدّث إحصاءات الجدول",
+        "فتصير التقديرات متناقضة",
+        "والحل: DBMS_STATS على الفهرس وجدوله معًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "وثمّة تفصيل مهم في أوراكل: إنشاء فهرس جديد لا يحدّث إحصاءات الجدول، فتصير تقديرات عدد الصفوف متناقضة. والحل أن تجمع الإحصاءات على الفهرس وجدوله الأساسي معًا، فيصير التقدير دقيقًا ويختار المخطّط المسار الأبسط."
+    },
+    {
+      "template": "section",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p09",
+      "kicker": "البديل",
+      "kicker_en": "The alternative",
+      "title": "عمود مولّد بدل التعبير",
+      "title_en": "A generated column",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "في MySQL و SQL-Server: عمود مولّد أو محسوب",
+        "يُفهرس كأي عمود عادي",
+        "وقد تحتاج إلى تغيير الاستعلام ليستخدمه"
+      ],
+      "reveal_at": "auto",
+      "narration": "أما MySQL و SQL Server فلا تدعمان الفهارس القائمة على الدوال بهذا الشكل، لكن كلتيهما تقدّم عمودًا مولّدًا أو محسوبًا يمكن فهرسته. وفي بعض الحالات يجب أن تغيّر الاستعلام ليشير إلى العمود الجديد، فتحقّق من الخطة عند الشك."
+    },
+    {
+      "template": "takeaway",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p10",
+      "eyebrow": "الدرس الباقي",
+      "eyebrow_en": "The lesson that stays",
+      "title": "الفهرس يطابق التعبير",
+      "title_en": "The index matches the expression",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الفهرس يطابق التعبير، لا نيّتك",
+        "والإحصاءات جزء من القرار لا تفصيل إداري",
+        "وتحقّق من الخطة بعد كل إنشاء"
+      ],
+      "reveal_at": "auto",
+      "narration": "وما يستحق أن يبقى: الفهرس يطابق التعبير، لا نيّتك. والإحصاءات جزء من القرار، لا تفصيل إداري. فتحقّق من خطة التنفيذ بعد كل إنشاء، لا قبله فقط."
+    },
+    {
+      "template": "closing",
+      "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الدوال المعرّفة من المستخدم",
+      "title_en": "User-Defined Functions",
+      "title_px": 88,
+      "byline": "الصفحة التالية · الدوال المعرّفة من المستخدم",
+      "url": "/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "reveal_at": "auto",
+      "narration": "وفي الصفحة التالية نوسّع الفكرة إلى حدّها: هل يمكن أن تفهرس دالة كتبتها بنفسك؟"
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "تجاهل حالة الأحرف في بند where يبدو بسيطًا جدًا. سطر واحد يطابق الطرفين، فيصير البحث صحيحًا مهما كانت الحالة المخزّنة. لكن خطة التنفيذ تقول شيئًا آخر تمامًا."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p02",
-   "kicker": "الحل الشائع",
-   "kicker_en": "The usual fix",
-   "title": "نغلّف الطرفين بالدالة",
-   "title_en": "Wrap both sides",
-   "title_px": 84,
-   "item_px": 32,
-   "item_pad": 14,
-   "items": [
-    "الدالة على العمود وعلى مصطلح البحث معًا"
-   ],
-   "code": "SELECT first_name, last_name, phone_number\n  FROM employees\n WHERE UPPER(last_name) = UPPER('winand')",
-   "code_caption": "المنطق سليم، والنتيجة صحيحة، والسؤال: أي خطة؟",
-   "reveal_at": "auto",
-   "narration": "هذا هو الحل الشائع: نغلّف العمود بالدالة، ونغلّف مصطلح البحث بالدالة نفسها، فيتطابق الطرفان مهما كانت حالة الأحرف. والمنطق سليم تمامًا، والنتيجة صحيحة، لكن هذا ليس ما يهمّنا الآن.",
-   "extra_css": ".code pre{font-size:24px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p03",
-   "kicker": "الخطة",
-   "kicker_en": "The plan",
-   "title": "عودة إلى المسح الكامل",
-   "title_en": "Back to a full scan",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "Db2: مسح كامل للجدول",
-    "أوراكل: وصول كامل إلى الجدول",
-    "PostgreSQL: مسح تسلسلي",
-    "والفهرس على العمود موجود، وغير مستخدم"
-   ],
-   "reveal_at": "auto",
-   "narration": "وهنا المفاجأة: خطة التنفيذ تعود إلى المسح الكامل للجدول، في كل قواعد البيانات الثلاث. والفهرس على العمود موجود، لكنه غير صالح للاستخدام. لأن البحث ليس على العمود، بل على نتيجة دالة طُبّقت عليه."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p04",
-   "kicker": "السبب",
-   "kicker_en": "Why",
-   "title": "الدالة صندوق أسود",
-   "title_en": "A black box",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "لا علاقة عامة بين معاملات الدالة ونتيجتها",
-    "فالمُحسِّن لا يرى ما تراه أنت",
-    "استبدل اسم الدالة بـ BLACKBOX لترى رأيه"
-   ],
-   "reveal_at": "auto",
-   "narration": "السبب أن المُحسِّن لا يرى العلاقة التي تراها أنت. فالدالة عنده صندوق أسود: لا توجد علاقة عامة بين معاملاتها ونتيجتها. ولو استبدلت اسم الدالة بكلمة BLACKBOX لرأيت الاستعلام كما يراه هو."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p05",
-   "kicker": "الحل",
-   "kicker_en": "The fix",
-   "title": "فهرس على التعبير",
-   "title_en": "Index the expression",
-   "title_px": 88,
-   "item_px": 32,
-   "item_pad": 14,
-   "items": [
-    "الفهرس يخزّن النتيجة لا العمود"
-   ],
-   "code": "CREATE INDEX emp_up_name\n    ON employees (UPPER(last_name))",
-   "code_caption": "فهرس قائم على دالة: النتيجة مخزّنة بصيغة كبيرة",
-   "reveal_at": "auto",
-   "narration": "الحل أن تفهرس التعبير نفسه، لا العمود. فننشئ فهرسًا على نتيجة الدالة، فيخزّن الفهرس الأسماء بصيغة الأحرف الكبيرة أصلًا. وهذا ما يسمّى فهرسًا قائمًا على دالة، ويُختصر إلى FBI.",
-   "extra_css": ".code pre{font-size:24px}"
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p06",
-   "kicker": "الشرط",
-   "kicker_en": "The catch",
-   "title": "تطابق تام أو لا شيء",
-   "title_en": "An exact match, or nothing",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "يجب أن يظهر التعبير نفسه تمامًا في الجملة",
-    "و UPPER على الطرفين قد يخدع التقدير",
-    "وفي Db2 يتجاهل المُحسِّن الفهرس ويختار المسح"
-   ],
-   "reveal_at": "auto",
-   "narration": "لكن الفهرس لا ينفع إلا إذا ظهر التعبير نفسه تمامًا في جملتك. وفي Db2 تحديدًا، إبقاء UPPER على الطرف الأيمن يجعل المُحسِّن يخطئ في التقدير خطأً جسيمًا، فيتجاهل الفهرس ويختار المسح الكامل."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p07",
-   "kicker": "بعد الإصلاح",
-   "kicker_en": "After the fix",
-   "title": "خطة عادية تمامًا",
-   "title_en": "An ordinary index scan",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "مسح نطاق على الفهرس الجديد",
-    "ومسح فهرسي عبر Bitmap في PostgreSQL",
-    "ولا كلمات مفتاحية خاصة بالفهارس القائمة على الدوال"
-   ],
-   "reveal_at": "auto",
-   "narration": "وبعد إنشاء الفهرس يتغيّر المشهد: مسح نطاق عادي على الفهرس، لا عملية خاصة ولا كلمة مفتاحية جديدة. فقاعدة البيانات تجتاز شجرة B وتتبع سلسلة العقد الورقية، كما في الفصل الأول."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p08",
-   "kicker": "أوراكل",
-   "kicker_en": "Oracle statistics",
-   "title": "الإحصاءات جزء من القرار",
-   "title_en": "Statistics are part of it",
-   "title_px": 84,
-   "item_px": 32,
-   "item_pad": 18,
-   "items": [
-    "إنشاء فهرس جديد لا يحدّث إحصاءات الجدول",
-    "فتصير التقديرات متناقضة",
-    "والحل: DBMS_STATS على الفهرس وجدوله معًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "وثمّة تفصيل مهم في أوراكل: إنشاء فهرس جديد لا يحدّث إحصاءات الجدول، فتصير تقديرات عدد الصفوف متناقضة. والحل أن تجمع الإحصاءات على الفهرس وجدوله الأساسي معًا، فيصير التقدير دقيقًا ويختار المخطّط المسار الأبسط."
-  },
-  {
-   "template": "section",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p09",
-   "kicker": "البديل",
-   "kicker_en": "The alternative",
-   "title": "عمود مولّد بدل التعبير",
-   "title_en": "A generated column",
-   "title_px": 84,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "في MySQL و SQL-Server: عمود مولّد أو محسوب",
-    "يُفهرس كأي عمود عادي",
-    "وقد تحتاج إلى تغيير الاستعلام ليستخدمه"
-   ],
-   "reveal_at": "auto",
-   "narration": "أما MySQL و SQL Server فلا تدعمان الفهارس القائمة على الدوال بهذا الشكل، لكن كلتيهما تقدّم عمودًا مولّدًا أو محسوبًا يمكن فهرسته. وفي بعض الحالات يجب أن تغيّر الاستعلام ليشير إلى العمود الجديد، فتحقّق من الخطة عند الشك."
-  },
-  {
-   "template": "takeaway",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p10",
-   "eyebrow": "الدرس الباقي",
-   "eyebrow_en": "The lesson that stays",
-   "title": "الفهرس يطابق التعبير",
-   "title_en": "The index matches the expression",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "الفهرس يطابق التعبير، لا نيّتك",
-    "والإحصاءات جزء من القرار لا تفصيل إداري",
-    "وتحقّق من الخطة بعد كل إنشاء"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يستحق أن يبقى: الفهرس يطابق التعبير، لا نيّتك. والإحصاءات جزء من القرار، لا تفصيل إداري. فتحقّق من خطة التنفيذ بعد كل إنشاء، لا قبله فقط."
-  },
-  {
-   "template": "closing",
-   "id": "use-the-index-luke-sql-where-clause-functions-case-insensitive-search-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الدوال المعرّفة من المستخدم",
-   "title_en": "User-Defined Functions",
-   "title_px": 88,
-   "byline": "الصفحة التالية · الدوال المعرّفة من المستخدم",
-   "url": "/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "reveal_at": "auto",
-   "narration": "وفي الصفحة التالية نوسّع الفكرة إلى حدّها: هل يمكن أن تفهرس دالة كتبتها بنفسك؟"
-  }
- ]
+  ]
 }
