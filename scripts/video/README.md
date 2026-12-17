@@ -355,18 +355,41 @@ leaves the element's bottom edge well inside the frame, so a check that only
 looks at the bottom edge passes a video showing a truncated line; the probe
 measures each line on its own and the gate quotes the one that does not fit.
 
-A poster must match the revealed state of its first card. Ten shipped posters
-did not: the reveal is decided by the audio, so a reasonable-looking `poster.at`
-still landed before it, and the thumbnails showed cards with their stats column
-or item list missing. `python3 -m scripts.video.check_posters` compares every
-wired poster with both rendered states of its poster scene and counts differing
-pixels; a post-reveal poster lands 8 to 20 pixels from the revealed card and 150
-to 800 from the pre-reveal one, and `--retake` fixes the ones that fail by
-downloading the asset, finding the reveal, and verifying the new frame before it
-replaces the file. It exits non-zero on a pre-reveal poster, so it can gate a
-release. Nothing in it re-encodes a video: the poster is a sidecar in the repo.
+A poster is the frame before the reveal of its first card. Ruled on 17 Dec 2026
+by looking at both states at full and thumbnail size: the reveal adds text, and
+text does not survive the reduction, so the finished card's items become three
+grey lines under a title that still reads. Whitespace below a title looks
+deliberate; a row of unreadable grey lines looks like a rendering fault.
+
+The instant is derived, not hand-written. `poster_sample_at` in
+`scripts/video/assemble.py` takes `max(0.5, reveal - POSTER_SETTLE)` with
+`POSTER_SETTLE = 0.6`, clamps it to `duration - 0.2`, and uses 1.5 s when the
+scene reveals nothing. The constant is 0.6, not 1.0: the build subtracts 0.6
+from the reveal. It was quoted as `reveal - 1.0` three times on 17 Dec, which is
+why the number is written here rather than left in a commit message. On a real
+card every frame from about 1.5 s to the reveal is pixel-identical, so the offset
+only decides anything for a reveal so early that the 0.5 s floor is what keeps
+the sample off the opening fade.
+
+`python3 scripts/video/check_poster_pre_reveal.py` is the wired check, and it
+fails a hand-written `poster.at` that lands at or after its scene's reveal. It
+judges nothing today: no spec carries both a numeric `poster.at` and a numeric
+`reveal_at`, because the twenty that did had the number deleted, so its green
+line means the next hand-written one will be caught, not that the library's
+posters were checked.
+
+The older `check_posters.py` and its `--retake` still implement the pre-17-Dec
+convention: they take a frame past the reveal and fail a pre-reveal one. Do not
+retake a poster with them until they are flipped. Nothing in either re-encodes a
+video: the poster is a sidecar in the repo.
 
 ### A poster for a clip with no spec
+
+Superseded in direction on 17 Dec 2026: the poster is now the frame before the
+reveal, so the instant this section reasons towards (reveal + 0.6 s) is the old
+convention. The derivation the build uses is the one stated above.
+`poster_for_specless.py` still starts at 3.0 s and still reasons from the
+revealed state; flip it before using it on a new clip.
 
 A row can be wired from the archive with no spec in `video/specs`, and then no
 poster instant is named anywhere. The instant is not guessed once and remembered:

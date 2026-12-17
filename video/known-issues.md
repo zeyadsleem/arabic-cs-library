@@ -1555,6 +1555,13 @@ The rule that survives both is the one it was ruled with: never let the poster d
 small text. A card whose reveal adds big glyphs loses a good thumbnail to it, and pays for
 that in emptiness.
 
+The instant that rule produces is derived, and the constant is easy to misremember. The
+build takes `max(0.5, reveal - POSTER_SETTLE)` with `POSTER_SETTLE = 0.6` in
+`scripts/video/assemble.py`, clamps it to `duration - 0.2`, and uses 1.5 s when the scene
+reveals nothing. It is 0.6, not 1.0: it was quoted as `reveal - 1.0` three times on 17 Dec
+before anyone checked the source. It is written here so the next reader gets it from the
+rule rather than from someone's head.
+
 That emptiness is the same emptiness recorded above as the 90px band: a body that starts at
 196px under a hairline at 106px, with the title right-aligned and the left of the frame
 unused. Two symptoms, one cause, and the cause is a layout question for a wave rather than
