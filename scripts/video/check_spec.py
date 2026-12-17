@@ -876,7 +876,7 @@ def main(argv=None):
             else:
                 byline_leads[path] = byline_findings
         if getattr(args, "bylines_exact", False):
-            found += qc.gate_closing_byline_exact(spec, PageTitleArabic(titles))
+            found += qc.gate_closing_byline_exact(spec, BylineTargets(PageTitleArabic(titles), PageLabels()))
             found += qc.gate_closing_heading(spec, PageTitleArabic(titles))
         # A card claiming an ordinal the page prints differently. A lead, not a
         # failure: الفصل السادس والعشرون against a page titled الفصل 26 says the same

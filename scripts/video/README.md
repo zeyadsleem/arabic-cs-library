@@ -237,8 +237,16 @@ heading>`, and never `الكتاب التالي`. The eyebrow above the title al
 التالي in both languages, so a byline repeating it says nothing, and a byline
 claiming a position in a series is the same claim the ordinals made: a page is not
 "the next book" to a viewer who reached it from somewhere else. The name after the
-dot is still the destination page's own heading, so the byline gate reads this form
-exactly as it reads every other byline. pgexercises' timestamps card is the first
+dot is the label the destination page prints under its player - not the page's
+heading, which is the book's title for the page (main, 17 Dec) - so the byline gate
+reads this form exactly as it reads every other byline. Where the two disagree the
+label wins, and 195 of the tree's 471 rows disagree: that split is correct, and
+neither retitling the pages nor re-cutting the cards is worth its price.
+
+`check_spec.py --bylines-exact` reports 203 findings against the label and 273
+against the heading. It is a report wearing a gate's name, not a gate: the chain
+does not run it, and a check red on more than half the tree teaches people to skip
+the chain. Count with it; do not gate on it. pgexercises' timestamps card is the first
 card in the tree to leave its book - it hands forward to sql-mystery - and main
 ruled the form on 15 Dec. Copy this card's byline for the next one; do not invent a
 second way of saying it.

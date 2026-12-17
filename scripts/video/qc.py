@@ -991,7 +991,7 @@ def gate_closing_byline(spec, page_titles):
         if not _stems_in_order(needles, _stem_tokens(title)):
             problems.append(
                 f"{scene.get('id', '?')}: the closing byline {byline.strip()!r} is not a "
-                f"shortening of the destination page's own title {title!r}. The byline "
+                f"shortening of the label its destination page prints {title!r}. The byline "
                 f"names the chapter the card hands forward to, in that page's words.")
     return problems
 
@@ -1087,11 +1087,21 @@ def _flat_arabic(text):
 
 
 def gate_closing_byline_exact(spec, page_titles):
-    """A closing byline is the destination page's own name, copied, not composed.
+    """A closing byline is the film's own name, copied, not composed.
 
-    Off by default, because the library composes most of its bylines. Kept because
-    the rule is the destination for the cards that are rewritten anyway, and because
-    a count over the tree is how the size of that job stays visible.
+    The film's name, which is the label the destination page prints under its player,
+    not the page's heading (main, 17 Dec). The heading is the book's title for the
+    page and the label is the film's name for the clip beneath it; a byline names the
+    film, so it quotes the label. The two disagree on 195 of the tree's 471 rows and
+    the split is correct rather than a defect: 195 re-cuts or 195 retitled pages would
+    be the wrong price for a distinction that is not one.
+
+    Both sides are compared behind their relation, the name after the last middot, so
+    «الصفحة التالية · دمج الترتيب» matches a label of «دمج الترتيب».
+
+    This function reports; it is not a gate the chain runs. At base it reports 273
+    findings tree-wide, which is a report wearing a gate's name - a check red on more
+    than half the tree teaches people to bypass the chain. It is kept for counting.
     """
     problems = []
     for scene in spec.get("scenes") or []:
@@ -1105,11 +1115,12 @@ def gate_closing_byline_exact(spec, page_titles):
         if not title:
             continue
         name = byline.split("\u00b7")[-1] if "\u00b7" in byline else byline
-        if _flat_arabic(name) != _flat_arabic(title):
+        wanted = title.split("\u00b7")[-1] if "\u00b7" in title else title
+        if _flat_arabic(name) != _flat_arabic(wanted):
             problems.append(
                 f"{scene.get('id', '?')}: the closing byline reads {name.strip()!r} but the "
-                f"destination page is titled {title!r}. The byline is that title copied, "
-                f"optionally behind its relation, never composed.")
+                f"destination page labels its video {title!r}. The byline is that label "
+                f"copied, optionally behind its relation, never composed.")
     return problems
 
 
