@@ -219,7 +219,7 @@ def refresh_durations(built, durations):
     return built
 
 
-def write_durations(spec, spec_path, durations):
+def write_durations(spec, spec_path, durations, tolerance=0.5, retime=False):
     """Write each scene's measured duration back into the spec.
 
     The durations are measured from the narration clips at layout time and then
@@ -233,6 +233,14 @@ def write_durations(spec, spec_path, durations):
     concurrent edit is not clobbered, and only a duration that actually differs is
     touched. Indent and trailing newline are preserved because the tree is read by
     people as well as by this program.
+
+    A write-back is a guess about which clip is the right one, and a wrong guess is
+    silent: a build handed the wrong audio rewrites the source of truth and the
+    whole chain stays green with numbers no clip ever had. So a scene whose measured
+    clip differs from the declared duration by more than `tolerance` refuses the run
+    and names itself, and only --retime says the difference is the point. A re-voice
+    moves a duration by a second or two and is the case this exists to allow; 13s
+    becoming 2.45s is not a re-voice, it is the wrong file.
     """
     path = spec_path
     if not path or not os.path.exists(path):
@@ -243,6 +251,7 @@ def write_durations(spec, spec_path, durations):
     if len(scenes) != len(durations):
         return 0
     changed = 0
+    moved = []
     for scene, dur in zip(scenes, durations):
         try:
             have = float(scene.get("duration"))
@@ -250,8 +259,19 @@ def write_durations(spec, spec_path, durations):
             have = None
         if have is not None and abs(have - float(dur)) <= 0.001:
             continue
+        if have is not None and abs(have - float(dur)) > tolerance:
+            moved.append((scene.get("id") or "?", have, float(dur)))
         scene["duration"] = round(float(dur), 3)
         changed += 1
+    if moved and not retime:
+        lines = "\n".join(
+            f"  {sid}: spec declares {have:.2f}s, the clip measures {dur:.2f}s"
+            for sid, have, dur in moved)
+        raise SystemExit(
+            f"refusing to write {len(moved)} scene duration(s) that move by more than "
+            f"{tolerance:.1f}s:\n{lines}\n"
+            f"  the clip is probably not the one this scene was written for. Check the "
+            f"audio directory, or pass --retime if the difference is the point.")
     if not changed:
         return 0
     indent = 1
@@ -563,6 +583,10 @@ def main(argv=None):
                          "delivered name was hand-made without the book prefix")
     ap.add_argument("--no-write-durations", action="store_true",
                     help="do not write the measured scene durations back into the spec")
+    ap.add_argument("--retime", action="store_true",
+                    help="write back a duration that moves by more than 0.5s from the "
+                         "declared one; without this the build refuses, because a big "
+                         "move usually means the wrong clip")
     ap.add_argument("--resume", action="store_true",
                     help="reuse the cards and probes in <work>/built.json and "
                          "probes.json, the muxed file, and the gates already in qc.json")
@@ -591,7 +615,7 @@ def main(argv=None):
     durations, clips, has_audio, clip_durations = plan(spec, args.audio_dir)
     total = round(sum(durations), 3)
     if has_audio and not args.no_write_durations:
-        written = write_durations(spec, args.spec, durations)
+        written = write_durations(spec, args.spec, durations, retime=args.retime)
         if written:
             print(f"spec: {written} scene duration(s) written back from the narration clips",
                   flush=True)
