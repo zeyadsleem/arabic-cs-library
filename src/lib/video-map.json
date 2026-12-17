@@ -495,6 +495,16 @@
       "sha256": "cd496b3b15157f6d26c39d3481e5462bea208c74a7404ec999cb2ae133e78c9f",
       "added": "2026-12-13"
     },
+    "/book/database-foundations/sql-dbschema/index/": {
+      "label": "الفيديو العشرون · عميل DBSchema لـ PostgreSQL",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-dbschema--index.mp4",
+      "poster": "/media/database-foundations/sql-dbschema--index-poster.jpg",
+      "captions": "/media/database-foundations/sql-dbschema--index.ar.vtt",
+      "duration": "3:10",
+      "bytes": 5412470,
+      "sha256": "bba4dc305708639a748a12fdcadebcc340e635a7cd0df748ea45488138972807",
+      "added": "2026-12-17"
+    },
     "/book/database-foundations/sql-eenopveel/index/": {
       "label": "الفيديو الثالث عشر · العلاقات واحد إلى متعدد",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--sql-eenopveel--index.mp4",
