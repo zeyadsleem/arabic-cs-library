@@ -5055,6 +5055,16 @@
       "bytes": 2292274,
       "sha256": "62b2515eff683f5c4444b8604b2a6722c33d988592fdf895344b35046c10e7fb",
       "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-the-ring-zn/": {
+      "label": "الفصل التاسع · الجزء الثالث · حلقة الأعداد الصحيحة النمطية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch09-number-theory--sec-the-ring-zn.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-the-ring-zn-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-the-ring-zn.ar.vtt",
+      "duration": "1:37",
+      "bytes": 2265705,
+      "sha256": "6fa17ec13218b82d8eb84d5ae24e1ec58e3d1539b3001d48f78e933cb336f14a",
+      "added": "2026-12-17"
     }
   }
 }
