@@ -1539,3 +1539,23 @@ rendered today (lecture 19 p07-B at code_px 23 in both the dropped-blank-line an
 restored-blank-line forms, and the two ch05 posters), all showing the same 90px band.
 A wave that wants the cards tighter changes one number and re-renders; nothing else in
 the pipeline depends on where the body starts.
+
+## The poster rule costs some cards their best thumbnail, and that is the same question
+
+The rule that a poster is the frame before the reveal was ruled on the ch05 card, whose
+finished state puts three full sentences under the title: at thumbnail size they reduce to
+three grey lines and read as a rendering fault. The same rule costs other cards something.
+
+`backend-first-principles/auth` is the case to look at. Its finished state carries a left
+rail of three large glyphs — «2», «ختم», «هاش», a handful of words each — which survives the
+reduction and reads as structure. Its first state has a title, a lede and a byline on the
+right and 900 pixels of emptiness on the left. As a thumbnail the finished card was better.
+
+The rule that survives both is the one it was ruled with: never let the poster depend on
+small text. A card whose reveal adds big glyphs loses a good thumbnail to it, and pays for
+that in emptiness.
+
+That emptiness is the same emptiness recorded above as the 90px band: a body that starts at
+196px under a hairline at 106px, with the title right-aligned and the left of the frame
+unused. Two symptoms, one cause, and the cause is a layout question for a wave rather than
+something a poster or a card can settle on its own.

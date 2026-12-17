@@ -81,6 +81,11 @@ def main():
           f"reveal; {auto_reveal} scene(s) not judged because reveal_at is auto, "
           f"{no_at} because poster.at is derived, {no_scene} because the poster scene is out "
           f"of range; {specs} spec(s) read.")
+    if not judged:
+        print("This check judges nothing today. No spec carries both a numeric poster.at and "
+              "a numeric reveal_at, because the twenty that did were fixed by deleting the "
+              "number, so a green line here means the next hand-written poster.at will be "
+              "caught - not that the library's posters were checked.")
     if findings:
         print("A poster sampled at or after the reveal is a fault; the counts above are not "
               "coverage of the library.")
