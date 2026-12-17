@@ -229,5 +229,5 @@
   "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
  },
  "version": 1,
- "head_note": "Shortened from the page's own title to fit the band: 'Directed Graphs & Partial Orders' -> 'Directed Graphs'. Contiguous run of the title, and unique among the book's 36 chapter heads. The band is fitted by shortening, never by wrapping and never by changing the size."
+ "head_note": "The head is shortened, not the chapter: the full title is 'Directed Graphs & Partial Orders' and the band prints the first half of a two-part name. So this card shows less of the chapter than the chapter has; it does not say the chapter is only about graphs. Shortened contiguously to fit one line, which is the rule: never by wrapping, never by changing the size. Unique among the book's 36 head_right values, and the number on the front keeps index heads distinct from the section heads."
 }
