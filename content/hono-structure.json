@@ -1,4 +1,5 @@
 {
+  "_generated": "written by scripts/build-hono.mjs from content-src/hono and content-src/hono/hono-translations.json (titles from its __titles table). Do not edit: the build rewrites this file.",
   "chapters": [
     {
       "key": "getting-started",

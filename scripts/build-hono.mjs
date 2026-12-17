@@ -237,7 +237,16 @@ const run = () => {
   glossary.terms = [...glossary.terms].sort((a, b) => a.en.localeCompare(b.en));
   fs.writeFileSync(path.join(outputDir, 'glossary.json'), `${JSON.stringify(glossary, null, 2)}\n`);
 
-  fs.writeFileSync(structurePath, `${JSON.stringify({ chapters: structure }, null, 2)}\n`);
+  // The marker goes first so the next person who opens this file to change a title
+  // reads what writes it before they read the title they came for: this file is an
+  // artifact, and editing it is a no-op that appears to work until the build runs.
+  const generated = {
+    _generated: 'written by scripts/build-hono.mjs from content-src/hono and '
+      + 'content-src/hono/hono-translations.json (titles from its __titles table). '
+      + 'Do not edit: the build rewrites this file.',
+    chapters: structure,
+  };
+  fs.writeFileSync(structurePath, `${JSON.stringify(generated, null, 2)}\n`);
   console.log(`hono: ${pages.length} pages built (${arabic} Arabic, ${pages.length - arabic} still English), ${tally.done}/${tally.total} text nodes translated, ${paired} headings paired`);
 };
 
