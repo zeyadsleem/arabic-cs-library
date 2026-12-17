@@ -1510,3 +1510,32 @@ served objects finds this row and any siblings instead of one row being quietly 
 
 Checked 2026-12-16 while repointing seven rows to their -v2 objects. The bytes agree with
 the map (4,646,612); only the duration disagrees.
+
+## Cards sit low: 90px of air under the running head, an open question for a wave
+
+Not a defect, and not settled. Every card in the library begins its body at `top: 196px`
+while the hairline under the running head is at `106px`, so there are 90px of empty band
+between the rule and the eyebrow on every card the generator writes:
+
+```
+scripts/video/theme.py
+  .head   top 56px
+  .hrule  top 106px
+  .cbody  top 196px
+```
+
+Raised on 2026-12-17 by lecture 19's seventh card, whose code block ran 5px past the
+bottom edge. The cheap fix inside the scene was to drop the blank line between a class
+attribute and its method, which bought 36px and was taken; the alternative was to take
+40px from the band above, which would have moved the eyebrow, title, items and code up on
+every card in the library at once.
+
+Ruled: keep the scene-level fix, do not change the shared rule inside one film's rebuild,
+and do not add a per-scene offset field — an escape hatch that exists gets used, and in a
+year nobody knows which of forty cards needed it or why.
+
+So this is recorded as a question for a wave, with the evidence it needs: four cards
+rendered today (lecture 19 p07-B at code_px 23 in both the dropped-blank-line and
+restored-blank-line forms, and the two ch05 posters), all showing the same 90px band.
+A wave that wants the cards tighter changes one number and re-renders; nothing else in
+the pipeline depends on where the body starts.
