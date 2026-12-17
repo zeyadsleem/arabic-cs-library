@@ -82,15 +82,6 @@
   },
   {
     "course": "crafting-interpreters",
-    "ar": "تتبّع المكدّس",
-    "en": [
-      "stack trace",
-      "stack traces"
-    ],
-    "reason": "stack trace and stack traces are one term in two numbers and both are glossed تتبّع المكدّس; the plural strip splits the second spelling, not the name"
-  },
-  {
-    "course": "crafting-interpreters",
     "ar": "تحليل معجمي",
     "en": [
       "lexing",

@@ -17,8 +17,10 @@
 // Matching folds spelling, not naming: diacritics and tatweel, the hamza forms
 // of alif, ى against ي, ة against ه, a leading article with its clitics (ال،
 // وال، بال، كال، فال، لل), and for English case, a leading article and a simple
-// plural. Number is not folded: مُسند and مُسندات are one term in two numbers,
-// not two terms, and they are already separate entries on purpose.
+// plural, taken as one plural: a term and its own plural reach one key whatever
+// the plural's ending, so "address space" does not collide with "address
+// spaces". Arabic number is not folded: مُسند and مُسندات are one term in two
+// numbers, not two terms, and they are already separate entries on purpose.
 //
 // Two kinds of decision can stop a collision counting, and they are kept apart
 // because the reasons are different.
@@ -117,13 +119,27 @@ function arabicKey(value) {
 }
 
 // English: case, a leading article, a simple plural.
+//
+// The plural comes off as one plural, not as two letters. Stripping "es" from
+// any word that ends in "es" turned spaces into spac, traces into trac and
+// properties into properti, so a term and its own plural landed on two keys and
+// the gate reported "address space" against "address spaces", and "stack trace"
+// against "stack traces", as a collision between two terms. The cost was not
+// only noise: those pairs were then closed with an excuse or a homonym record,
+// which is a record written around a bug.
+//
+// So "es" comes off only after a sibilant (boxes, processes, matches) and
+// otherwise one "s" (packages, traces, spaces); a word ending in "ss" keeps it,
+// and classes still meets class.
 function englishKey(value) {
-  return String(value ?? '')
+  const folded = String(value ?? '')
     .toLowerCase()
     .replace(/^\s*(?:a|an|the)\s+/, '')
     .replace(/\s+/g, ' ')
-    .replace(/(?:es|s)$/, '')
     .trim();
+  if (/(?:s|x|z|ch|sh)es$/.test(folded)) return folded.slice(0, -2);
+  if (folded.endsWith('s') && !folded.endsWith('ss')) return folded.slice(0, -1);
+  return folded;
 }
 
 function glossaryFiles(course) {

@@ -444,15 +444,6 @@
   },
   {
     "course": "ostep",
-    "ar": "فضاء عناوين",
-    "en": [
-      "address space",
-      "address spaces"
-    ],
-    "reason": "one term entered twice, singular and plural, and the same chapter writes both; the name is the same name"
-  },
-  {
-    "course": "ostep",
     "ar": "قائمة الانتظار متعددة المستويات",
     "en": [
       "MLFQ",

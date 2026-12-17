@@ -69,3 +69,35 @@ test('a preposition is not an article: a prepositional phrase does not fold onto
   assert.equal(result.status, 1, 'the two by-value rows are one name in two spellings');
   assert.doesNotMatch(result.stdout, /قيمة \(/, 'the bare noun must not join them');
 });
+
+// The English plural fold took "es" off any word ending in "es", so a term and
+// its own plural arrived at two keys: "address space" against "address spaces",
+// "stack trace" against "stack traces", "package" against "packages". Three
+// pairs across the library were reported as collisions, and two of them were
+// then closed with a record written around the bug. The plural now comes off as
+// one plural: "es" only after a sibilant, otherwise one "s", and "ss" stays.
+
+test('a term and its own plural reach one key, whatever the plural ending', () => {
+  const { glossary } = fixture([
+    { en: 'address space', ar: 'فضاء عناوين', firstPage: 'a' },
+    { en: 'address spaces', ar: 'فضاء عناوين', firstPage: 'b' },
+    { en: 'box', ar: 'صندوق', firstPage: 'a' },
+    { en: 'boxes', ar: 'صندوق', firstPage: 'b' },
+    { en: 'process', ar: 'عملية', firstPage: 'a' },
+    { en: 'processes', ar: 'عملية', firstPage: 'b' },
+    { en: 'class', ar: 'صنف', firstPage: 'a' },
+    { en: 'classes', ar: 'صنف', firstPage: 'b' },
+  ]);
+  const result = run(glossary);
+  assert.equal(result.status, 0, result.stdout + result.stderr);
+});
+
+test('two different English terms under one name still collide', () => {
+  const { glossary } = fixture([
+    { en: 'remaining issues', ar: 'مسائل متبقية', firstPage: 'a' },
+    { en: 'remaining problems', ar: 'مسائل متبقية', firstPage: 'b' },
+  ]);
+  const result = run(glossary);
+  assert.equal(result.status, 1, 'issues and problems are two words, not one plural');
+  assert.match(result.stdout, /متبقية/);
+});
