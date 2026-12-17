@@ -153,3 +153,22 @@ node scripts/check-term-variants.mjs <course> --raw --limit 40
 ```
 
 Read the PAGE VARIANTS block first: one term with two names is the work, and the counts say which name the pages mostly use. Settle the name in the glossary, replace the losing name in the glosses, then run it again. It belongs in the check suite once a course is clean; until then, `--strict` is the mode to run in a pull request that touches terminology.
+
+## Known ambiguities left in place, with the reason
+
+These are recorded so nobody re-opens them as oversights. Each is one Arabic
+string carrying two meanings inside one book, and each was left alone because
+fixing it is a separate vocabulary decision rather than a collision to clear.
+
+- **crafting-interpreters: الرموز النصّية.** In the scanning chapters it is the
+  lexeme - "الرموز النصّية هي مجرّد الأجزاء الفرعية الخام من الشيفرة" - and the
+  book defines it as a different term from token. In the token-data aside in
+  representing-code the same string appears where the English is "token types".
+  Two meanings, one string, one book. Left alone while the token rename is in
+  progress; settling it is its own decision.
+- **aosabook: tokens.** Not a lexical token at all. The first page is v1-telepathy
+  and the token is the Avatars interface's `token` field, a credential, so the
+  library word وحدة لفظية does not apply and the row keeps رموز.
+- **dive-into-systems: token.** Kept as رمز deliberately. The book glosses no
+  symbol, so رموز is unambiguous inside it, and making one row and one prose site
+  uniform with the library would be churn that buys nothing.
