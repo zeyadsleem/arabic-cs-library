@@ -58,8 +58,8 @@
       "code_caption": "من الشريحة 6",
       "id": "mit-6100l-l19-p02",
       "reveal_at": "auto",
-      "narration": "فكرة التغليف أن الوصول إلى البيانات يكون بطرائق جلب وتعيين، لا بلمس السمات مباشرة.",
-      "duration": 8.92
+      "narration": "فكرة التغليف أن الوصول إلى البيانات يكون بطرائق جلب وتعيين، لا بلمس السمات مباشرة. نطلب القيمة بطريقة، ونضعها بأخرى، ويبقى ما في الداخل مخفيًا عمن يستخدم الصنف.",
+      "duration": 17.32
     },
     {
       "template": "section",
@@ -98,7 +98,7 @@
       "id": "mit-6100l-l19-p04",
       "reveal_at": 2.3,
       "narration": "الصنف الابن هنا هو القطة: ترث من الحيوان عمره واسمه وتهيئته. ونكتب فيها الصوت وحده، فلا نعيد كتابة ما فعله الأب.",
-      "duration": 13.8
+      "duration": 15.0
     },
     {
       "template": "section",
@@ -134,7 +134,7 @@
       "id": "mit-6100l-l19-p06",
       "reveal_at": 1.5,
       "narration": "صنف الإنسان يستدعي تهيئة الحيوان صراحة، ثم يضيف ما يخصه: قائمة أصدقاء وطريقة لإضافة صديق. فالابن يبني على عمل الأب بدل أن يعيده.",
-      "duration": 14.68
+      "duration": 15.52
     },
     {
       "template": "section",
@@ -149,12 +149,13 @@
         "tag قيمة واحدة للصنف كله",
         "وكل أرنب يأخذ رقمًا ثم نزيده"
       ],
-      "code": "class Rabbit(Animal):\n    tag = 1\n\n    def __init__(self, age, parent1=None,parent2=None):\n        Animal.__init__(self, age)\n        self.parent1 = parent1\n        self.parent2 = parent2\n        self.rid = Rabbit.tag\n        Rabbit.tag += 1",
+      "code": "class Rabbit(Animal):\n    tag = 1\n    def __init__(self, age, parent1=None,parent2=None):\n        Animal.__init__(self, age)\n        self.parent1 = parent1\n        self.parent2 = parent2\n        self.rid = Rabbit.tag\n        Rabbit.tag += 1",
       "code_caption": "من الشريحة 30",
       "id": "mit-6100l-l19-p07",
       "reveal_at": 1.4,
       "narration": "متغيّر الصنف قيمة واحدة مشتركة بين كل النسخ، لا نسخة لكل كائن. فالأرنب يأخذ رقمه من العدّاد ثم نزيد العدّاد، فيصير لكل أرنب معرّف فريد.",
-      "duration": 14.56
+      "duration": 15.04,
+      "code_px": 23
     },
     {
       "template": "section",
@@ -173,7 +174,7 @@
       "id": "mit-6100l-l19-p08",
       "reveal_at": 11.5,
       "narration": "دوال الجلب في هذا الصنف تعيد المعرّف مكمّلًا بالأصفار إلى خمسة أرقام، ومعها والدا الأرنب. فهي تعطينا البيانات بالشكل الذي نريده، لا بالشكل المخزّن.",
-      "duration": 13.92
+      "duration": 15.0
     },
     {
       "template": "section",
@@ -193,7 +194,7 @@
       "id": "mit-6100l-l19-p09",
       "reveal_at": 3.4,
       "narration": "للعمل مع نوعنا نعرّف طريقة جمع: أرنب زائد أرنب يعيد أرنبًا جديدًا عمره صفر، ووالداه هما الأرنبان. وبهذا يُستعمل نوعنا كما نستعمل أنواع بايثون نفسها.",
-      "duration": 16.08
+      "duration": 17.32
     },
     {
       "template": "takeaway",
