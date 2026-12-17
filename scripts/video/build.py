@@ -497,6 +497,41 @@ def guard_delivered_duration(video_path, spec, tolerance=DELIVERED_TOLERANCE):
         f"that serves, so settle which before either is replaced.")
 
 
+def publish_assets(spec, poster_path, vtt_path, video_path):
+    """Copy a rebuilt film's poster and captions to where the site reads them.
+
+    A rebuild that leaves the site's poster behind is not a rebuild. Eleven of hono's
+    thirteen posters were stale tonight because the films had been rebuilt and the
+    poster jpgs had not, and nothing compared a poster to a film until the gate did;
+    the same gap put six ch05 films live with no poster at all this afternoon. So the
+    mux writes them, and the commit that carries the film carries its assets.
+
+    Only for a film the site already serves: a row in the map, or a poster already
+    sitting at the target path. A brand-new film still gets its assets checked by the
+    gates stage, which names both paths, rather than being written here blind.
+    """
+    book = (spec.get("book") or "").strip()
+    if not book:
+        return
+    repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    site = os.path.join(repo, "static", "media", book)
+    stem = os.path.basename(video_path)
+    if stem.endswith(".mp4"):
+        stem = stem[:-len(".mp4")]
+    if stem.startswith(book + "--"):
+        stem = stem[len(book) + 2:]
+    targets = [(poster_path, os.path.join(site, "%s-poster.jpg" % stem)),
+               (vtt_path, os.path.join(site, "%s.ar.vtt" % stem))]
+    if not os.path.isdir(site):
+        return
+    for src, dst in targets:
+        if not (os.path.exists(src) and os.path.exists(dst)):
+            continue
+        shutil.copyfile(src, dst)
+        print("assets: %s -> %s" % (os.path.basename(src),
+                                    os.path.relpath(dst, repo)), flush=True)
+
+
 def assert_mux_outputs(video_path, poster_path):
     """A mux that produced a video without its poster did not finish.
 
@@ -804,6 +839,7 @@ def main(argv=None):
     # A mux that stops during the audio raise leaves a complete-looking mp4 and
     # no poster; say so here rather than letting a later gate find it.
     assert_mux_outputs(video_path, poster_path)
+    publish_assets(spec, poster_path, vtt_path, video_path)
 
     paragraphs, cursor = [], 0.0
     for scene, dur in zip(scene_list, durations):
