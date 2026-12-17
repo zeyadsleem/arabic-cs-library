@@ -57,12 +57,7 @@ video/specs/hono/guides.json	hono-guides-p09	accept	the destination prints no Ar
 video/specs/hono/helpers.json	hono-helpers-p09	accept	the card names the same page in fewer or different words; the page prints: الترحيل إلى v5
 video/specs/hono/middleware-builtin.json	hono-middleware-builtin-p09	accept	the card names the same page in fewer or different words; the page prints: برمجيات وسيطة من طرف ثالث
 video/specs/kinney/react-typescript--index.json	kinney-rt-p09	accept	the card names the same page in fewer or different words; the page prints: وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم
-video/specs/mathematics-for-cs/2-0-overview.json	mcs-2-0-overview-p04	accept	the card names the same page in fewer or different words; the page prints: براهين مبدأ الترتيب الجيّد
-video/specs/mathematics-for-cs/ch04-math-data-types--sec-sets.json	mcs-4-1-p10	accept	the card names the same page in fewer or different words; the page prints: الاستقراء العادي
 video/specs/mathematics-for-cs/ch09-number-theory-5.json	mcs-9-5-p11	accept	the card names the same page in fewer or different words; the page prints: الرسوم البيانية الموجّهة والعلاقات الجزئية
-video/specs/mathematics-for-cs/ch11-communication-networks-1.json	mcs-11-1-p11	accept	the card names the same page in fewer or different words; the page prints: الرسوم البيانية البسيطة
-video/specs/mathematics-for-cs/ch13-planar-graphs--index.json	mcs-13-1-p10	accept	the card names the same page in fewer or different words; the page prints: المجاميع والتقاربات
-video/specs/mathematics-for-cs/propositions-from-propositions.json	mcs-3-1-p10	accept	the card names the same page in fewer or different words; the page prints: المجموعات
 video/specs/missing-semester/agentic-coding.json	missing-semester-agentic-coding-p10	accept	the card names the same page in fewer or different words; the page prints: ما وراء الشيفرة
 video/specs/missing-semester/beyond-code.json	missing-semester-beyond-code-p11	accept	the card names the same page in fewer or different words; the page prints: جودة الشيفرة
 video/specs/missing-semester/code-quality.json	missing-semester-code-quality-p11	accept	the card names the same page in fewer or different words; the page prints: معالجة وصقل البيانات
