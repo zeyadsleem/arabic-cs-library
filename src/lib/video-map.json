@@ -1597,6 +1597,7 @@
     "/book/hono/concepts/middleware/": {
       "label": "الوسيط",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--middleware.mp4",
+      "poster": "/media/hono/concepts--middleware-poster.jpg",
       "captions": "/media/hono/concepts--middleware.ar.vtt",
       "duration": "0:39",
       "bytes": 999725,
@@ -1697,6 +1698,7 @@
     "/book/hono/guides/helpers/": {
       "label": "المساعدات",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--guides--helpers.mp4",
+      "poster": "/media/hono/guides--helpers-poster.jpg",
       "captions": "/media/hono/guides--helpers.ar.vtt",
       "duration": "0:36",
       "bytes": 887396,
