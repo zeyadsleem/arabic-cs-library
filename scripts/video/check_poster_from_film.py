@@ -75,7 +75,6 @@ import sys
 import time
 import tempfile
 
-from PIL import Image, ImageChops, ImageStat
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(REPO, "scripts", "video"))
@@ -88,54 +87,89 @@ except Exception:                                   # run as a script, not a mod
 FPS = 5               # frames a second across the poster's window
 WIDTH = 400           # the size a poster is actually met at, so the comparison is made there
 WINDOW_CAP = 30.0
-MATCH_DB = 25.0       # a poster must match a frame of its own film at least this well
+MATCH_DB = 30.0       # a poster must match a frame of its own film at least this well
 INK_BAND = 0.05       # the tallest run of ink rows, as a fraction of the thumbnail height
-CONTRAST_RATIO = 1.10 # the poster's contrast against the frame it matches: a fade is a
+CONTRAST_RATIO = 0.85 # the poster's contrast against the frame it matches: a fade is a
                       # washed-out copy of a real frame, and this is what shows it
 
 
-def frame_psnr(poster, frame):
-    """PSNR of one frame against the poster, both PIL images."""
-    if poster.size != frame.size:
-        frame = frame.resize(poster.size, Image.LANCZOS)
-    diff = ImageChops.difference(poster, frame)
-    mse = sum(v * v for v in ImageStat.Stat(diff).rms) / 3.0
+def raw_rgb(path, work, out, vf):
+    """Decode path to a raw rgb24 file at the given filter, and return (bytes, w, h).
+
+    ffmpeg is the only decoder available to this gate: the chain has node, pnpm,
+    the Python standard library and ffmpeg, and nothing else, so a JPEG poster is
+    read the same way a film is - through ffmpeg, into a flat buffer of RGB triples
+    that the arithmetic below walks in one pass.
+    """
+    target = os.path.join(work, out)
+    res = subprocess.run(["ffmpeg", "-v", "error", "-i", path, "-vf", vf,
+                          "-f", "rawvideo", "-pix_fmt", "rgb24", "-y", target],
+                         capture_output=True)
+    if res.returncode != 0:
+        return None, 0, 0, res.stderr.decode("utf-8", "replace")[-300:]
+    data = open(target, "rb").read()
+    os.unlink(target)
+    return data, 0, 0, ""
+
+
+def window_raw(video, start, end, work):
+    """The window as one raw rgb24 buffer at FPS and WIDTH. (bytes, w, h, why)."""
+    res = subprocess.run(
+        ["ffmpeg", "-v", "error", "-ss", "%.3f" % start, "-to", "%.3f" % end,
+         "-i", video, "-vf", "fps=%d,scale=%d:-1" % (FPS, WIDTH),
+         "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], capture_output=True)
+    if res.returncode != 0 or not res.stdout:
+        return None, 0, 0, res.stderr.decode("utf-8", "replace")[-300:]
+    raw = res.stdout
+    for h in (WIDTH * 9 // 16, WIDTH * 9 // 16 + 1, WIDTH * 3 // 4, WIDTH):
+        if raw and len(raw) % (WIDTH * h * 3) == 0 and len(raw) // (WIDTH * h * 3):
+            return raw, WIDTH, h, ""
+    return None, 0, 0, "decoded %d bytes, not a whole number of frames" % len(raw)
+
+
+def psnr_bytes(a, b):
+    """PSNR between two rgb24 buffers of the same length."""
+    total = 0
+    n = len(a)
+    for i in range(0, n, 3):          # one pass, three channels at a time
+        dr = a[i] - b[i]
+        dg = a[i + 1] - b[i + 1]
+        db = a[i + 2] - b[i + 2]
+        total += dr * dr + dg * dg + db * db
+    mse = total / float(n)
     return 99.0 if mse <= 0 else 10.0 * math.log10(255.0 ** 2 / mse)
 
 
-def window_frames(video, start, end, work):
-    """The window as JPEGs at FPS and WIDTH, in one ffmpeg pass. ([paths], why)."""
-    for name in list(os.listdir(work)):
-        if name.startswith("w") and name.endswith(".jpg"):
-            os.unlink(os.path.join(work, name))
-    res = subprocess.run(
-        ["ffmpeg", "-v", "error", "-ss", "%.3f" % start, "-to", "%.3f" % end,
-         "-i", video, "-vf", "fps=%d,scale=%d:-1" % (FPS, WIDTH), "-q:v", "2",
-         os.path.join(work, "w%04d.jpg")], capture_output=True)
-    if res.returncode != 0:
-        return None, res.stderr.decode("utf-8", "replace")[-300:]
-    out = sorted(os.path.join(work, n) for n in os.listdir(work)
-                 if n.startswith("w") and n.endswith(".jpg"))
-    return out, ""
+def luma_hist(raw):
+    """256-bin histogram of luminance, integer arithmetic."""
+    hist = [0] * 256
+    for i in range(0, len(raw), 3):
+        hist[(raw[i] * 299 + raw[i + 1] * 587 + raw[i + 2] * 114) // 1000] += 1
+    return hist
 
 
-def ink_band(im):
-    """The tallest run of rows that carry ink, as a fraction of the thumbnail height.
+def ink_band(raw, w, h):
+    """The tallest run of rows that carry ink, as a fraction of the height.
 
-    This is what a blank or dipped frame cannot do: it has no rows with ink in them.
+    A blank or dipped frame has no rows with ink in it, which is what this rejects.
     Measured at 400 px, a settled card reads 0.071 to 0.111 and a frame 0.05 s into
     a fade reads 0.000.
     """
-    g = im.convert("L").resize((WIDTH, max(1, int(round(im.size[1] * WIDTH / float(im.size[0]))))),
-                               Image.LANCZOS)
-    w, h = g.size
-    px = g.load()
-    bg = max(range(256), key=lambda v: g.histogram()[v])
+    hist = luma_hist(raw)
+    bg = max(range(256), key=lambda v: hist[v])
     cut = bg - 90
     need = max(3, int(0.02 * w))
     best = run = 0
+    stride = w * 3
     for y in range(h):
-        if sum(1 for x in range(w) if px[x, y] < cut) >= need:
+        row = raw[y * stride:(y + 1) * stride]
+        dark = 0
+        for x in range(0, stride, 3):
+            if (row[x] * 299 + row[x + 1] * 587 + row[x + 2] * 114) // 1000 < cut:
+                dark += 1
+                if dark >= need:
+                    break
+        if dark >= need:
             run += 1
             best = max(best, run)
         else:
@@ -143,15 +177,14 @@ def ink_band(im):
     return best / float(h)
 
 
-def contrast(im):
-    """The image's own dynamic range: 99th minus 1st percentile luminance.
+def contrast(raw):
+    """99th minus 1st percentile luminance: the image's own range.
 
-    A fade is an alpha blend: it keeps the card's edges and loses its contrast, so
-    this is what separates a frame the film rests on from a frame it passes
-    through. Measured, the settled card reads 107 and the same card at 0.15 s, a
-    third of the way through its fade, reads 67.
+    A fade is an alpha blend - it keeps the card's edges and loses its contrast -
+    so PSNR cannot see one and this can. Measured, a settled card reads 107 and the
+    same card at 0.15 s, a third of the way through its fade, reads 67.
     """
-    hist = im.convert("L").histogram()
+    hist = luma_hist(raw)
     total = sum(hist) or 1
 
     def pct(q):
@@ -231,34 +264,32 @@ def judge(key, row, spec, poster, work):
                 time.sleep(1.5 * (attempt + 1))
         if last is not None:
             return None, f"film unavailable after 3 attempts: {last}"
-    paths, why = window_frames(video, start, end, work)
-    if not paths:
+    raw, w, h, why = window_raw(video, start, end, work)
+    if raw is None:
         return None, "film did not decode: " + why
-    if len(paths) < FPS + 2:
-        return None, "only %d frames in the window" % len(paths)
-    poster_im = Image.open(poster).convert("RGB")
-    frames = [Image.open(p).convert("RGB") for p in paths]
-    db = [frame_psnr(poster_im, f) for f in frames]
-    best = max(range(len(db)), key=lambda i: db[i])
+    fsize = w * h * 3
+    n = len(raw) // fsize
+    if n < FPS + 2:
+        return None, "only %d frames in the window" % n
+    poster_raw, pw, ph, why = raw_rgb(poster, work, "poster.raw", "scale=%d:%d" % (w, h))
+    if poster_raw is None or len(poster_raw) != fsize:
+        return None, "poster did not decode to the frame size: " + (why or "size mismatch")
+    db = [psnr_bytes(poster_raw, raw[i * fsize:(i + 1) * fsize]) for i in range(n)]
+    best = max(range(n), key=lambda i: db[i])
     best_db = db[best]
 
     # THREE CHEAP TESTS, and no notion of a reveal.
     #
     # What actually goes wrong is a poster that is not a frame of its own film (a
-    # stale jpg from an earlier cut, one taken from another film, a hand-made one) or
-    # a poster that is a frame of nothing (a blank or dipped frame), or a poster cut
-    # from a fade, which is a washed-out copy of a real frame.
+    # stale jpg from an earlier cut, one from another film, a hand-made one), a
+    # poster that is a frame of nothing (blank or dipped), or a poster cut from a
+    # fade, which is a washed-out copy of a real frame.
     #
     #   1  it matches a frame of its own film closely   -> MATCH_DB
     #   2  it has ink at thumbnail size                 -> INK_BAND
     #   3  its contrast matches that frame's            -> CONTRAST_RATIO
-    #
-    # None of them needs a reference frame, a reveal_at, or a threshold tuned between
-    # a slowly-settling card and a fade: a card that settles over eight seconds is a
-    # card the film rests on from the moment it is drawn, and it passes all three.
-    band = ink_band(poster_im)
-    frame_contrast = contrast(frames[best]) or 1
-    ratio = contrast(poster_im) / float(frame_contrast)
+    band = ink_band(poster_raw, w, h)
+    ratio = contrast(poster_raw) / float(contrast(raw[best * fsize:(best + 1) * fsize]) or 1)
     problems = []
     if best_db < MATCH_DB:
         problems.append("no frame of its own film matches it (best %.1f dB at %.1fs, "
@@ -269,7 +300,6 @@ def judge(key, row, spec, poster, work):
     if ratio < CONTRAST_RATIO:
         problems.append("it is a washed-out copy of the frame it matches (contrast "
                         "%.2f of that frame's, needs %.2f)" % (ratio, CONTRAST_RATIO))
-    single = (max(db) - min(db)) <= 0.5
     return {
         "key": key,
         "poster": row.get("poster"),
@@ -278,7 +308,7 @@ def judge(key, row, spec, poster, work):
         "best_db": round(best_db, 2),
         "ink_band": round(band, 3),
         "contrast_ratio": round(ratio, 2),
-        "single_state": single,
+        "single_state": (max(db) - min(db)) <= 0.5,
         "verdict": "pass" if not problems else "fail",
         "problems": problems,
     }, None
@@ -341,7 +371,7 @@ def main():
             if not spec:
                 unjudged.append((key, "no spec names this page"))
                 continue
-            if not os.path.exists(poster):
+            if not (row.get("poster") or "").strip() or not os.path.isfile(poster):
                 unjudged.append((key, "poster file missing"))
                 continue
             cached = os.path.join(args.cache, key.strip("/").replace("/", "--") + ".mp4")

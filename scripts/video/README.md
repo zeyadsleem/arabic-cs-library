@@ -22,6 +22,35 @@ video/specs/      one JSON per video: the input half
 video/fonts/      self-hosted woff2 + fonts.css, never the CDN
 ```
 
+## What the chain may rely on
+
+Exactly this, and nothing else:
+
+    node and pnpm, the Python standard library, ffmpeg and ffprobe
+
+No third-party Python package, ever. Installing one needs a workflow edit, and the
+token that pushes this repository cannot make one, so a gate that imports numpy or
+Pillow turns the chain red with an ImportError that reads like a content fault and
+cannot be fixed from here.
+
+That is not a preference, it is two failures in one evening:
+
+  numpy    check_poster_from_film.py decoded its window with numpy. CI has no pip
+           step, the build never ran, and the site sat a deploy behind for an hour.
+  Pillow   the replacement used PIL for the same job. Pushed on the assumption that
+           CI already had it because the gate used it - which was reasoning from the
+           code rather than from the runner - and CI went red again twenty minutes
+           later.
+
+So the poster gate decodes with `ffmpeg -f rawvideo -pix_fmt rgb24` and does its
+PSNR, its ink band and its contrast arithmetic over those bytes in plain Python.
+The numbers it asserts are numbers it computed, not numbers a filter reported, and
+that is deliberate: every wrong number this evening came from somewhere other than
+the thing being judged.
+
+If a script needs something outside that list, the answer is a different algorithm,
+not a requirements file.
+
 ## The one command
 
 ```
