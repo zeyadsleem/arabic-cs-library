@@ -122,34 +122,16 @@ def page_of(doc):
     return book, chapter, slug
 
 
-def plan(spec_path, manifest, order, licences, deeds):
-    """Return (scene, None) for a card that resolves, or (None, [reasons])."""
-    with open(spec_path, encoding="utf-8") as fh:
-        doc = json.load(fh)
-    if any(s.get("template") == "closing" for s in doc.get("scenes") or []):
-        return None, None  # nothing to do, and not a refusal
+def split_title(title):
+    """(number, latin, arabic) for a page title, or (None, reason).
 
-    page = page_of(doc)
-    if not page:
-        return None, ["provenance names no content page"]
-    book, chapter, slug = page
-
-    pages = order.get((book, chapter), [])
-    if slug not in pages:
-        return None, ["the page is not in the manifest's chapter order"]
-    i = pages.index(slug)
-    if i + 1 >= len(pages):
-        return None, ["no next page in the chapter (chapter boundary: the destination is a judgement)"]
-    nxt = pages[i + 1]
-    title = manifest.get((book, chapter, nxt)) or ""
-    if not title:
-        return None, ["next page %s carries no title" % nxt]
+    A numbered section title is "9.1.3 Die Hard (Die Hard)"; a chapter or index title
+    carries no number. The Arabic half is the last balanced bracket group at the end,
+    not the first "(", because a Latin name can carry its own brackets.
+    """
     m = re.match(r"^([0-9]+(?:\.[0-9]+)*)\s+(.*)$", title)
-    if not m:
-        return None, ["destination title has no section number (index destination: one authored sentence)"]
-    number, rest = m.group(1), m.group(2)
-    # The Arabic half is the last balanced bracket group at the end of the title,
-    # not the first "(" - a Latin name can carry its own brackets.
+    number = m.group(1) if m else None
+    rest = m.group(2) if m else title
     split = None
     for i in range(len(rest) - 1, -1, -1):
         if rest[i] != "(":
@@ -169,15 +151,121 @@ def plan(spec_path, manifest, order, licences, deeds):
             split = i
             break
     if split is None:
-        return None, ["destination title has no bracketed Arabic half: %r" % title]
+        # Some titles carry the Arabic after a dash rather than in brackets -
+        # 'MLOps - متقدّم', 'DevSecOps - متقدّم'. Same page, different punctuation:
+        # refusing those refuses the good case.
+        for sep in (" - ", " — ", " – "):
+            if sep in rest:
+                head, tail = rest.rsplit(sep, 1)
+                if head.strip() and tail.strip() and re.search(r"[؀-ۿ]", tail):
+                    return (number, head.strip(), tail.strip()), None
+        return None, "title has no bracketed Arabic half: %r" % title
     latin = rest[:split].strip()
     arabic = rest[split + 1:-1].strip()
     if not latin or not arabic:
-        return None, ["destination title splits into an empty half: %r" % title]
-    # a Latin-only destination ("9.1.3 Die Hard (Die Hard)") has no Arabic half to
-    # print, and inventing one is the fault this refuses rather than commits
+        return None, "title splits into an empty half: %r" % title
     if not re.search(r"[\u0600-\u06FF]", arabic):
-        return None, ["destination title has no Arabic half: %r" % title]
+        return None, "title has no Arabic half: %r" % title
+    return (number, latin, arabic), None
+
+
+def chapters_of(order, book):
+    """The book's chapters in the manifest's order."""
+    seen = []
+    for (b, c) in order:
+        if b == book and c not in seen:
+            seen.append(c)
+    return seen
+
+
+def section_names(manifest, book, chapter, slugs):
+    """The Arabic names of these pages, for a sentence that names what comes next."""
+    out = []
+    for slug in slugs:
+        parsed, _ = split_title(manifest.get((book, chapter, slug)) or "")
+        if parsed:
+            out.append(parsed[2])
+    return out
+
+
+def plan(spec_path, manifest, order, licences, deeds):
+    """Return (scene, None) for a card that resolves, or (None, [reasons]).
+
+    Three destination kinds, one card shape. A section on the next page is the oldest:
+    the card names that section by its own number and name. A chapter boundary names the
+    chapter the film hands forward to and the sections it opens. An index destination
+    names the page and the sections that page opens. All three read the manifest; none of
+    them writes a sentence the manifest cannot back.
+    """
+    with open(spec_path, encoding="utf-8") as fh:
+        doc = json.load(fh)
+    if any(s.get("template") == "closing" for s in doc.get("scenes") or []):
+        return None, None  # nothing to do, and not a refusal
+
+    page = page_of(doc)
+    if not page:
+        return None, ["provenance names no content page"]
+    book, chapter, slug = page
+
+    pages = order.get((book, chapter), [])
+    if slug not in pages:
+        return None, ["the page is not in the manifest's chapter order"]
+    i = pages.index(slug)
+    boundary = i + 1 >= len(pages)
+
+    if boundary:
+        chs = chapters_of(order, book)
+        if chapter not in chs:
+            return None, ["the chapter is not in the manifest's chapter order"]
+        k = chs.index(chapter)
+        if k + 1 >= len(chs):
+            return None, ["the chapter is the book's last, so there is no chapter to hand "
+                          "forward to (a judgement, not a rendering)"]
+        nxt_ch = chs[k + 1]
+        nxt_pages = order.get((book, nxt_ch), [])
+        if not nxt_pages:
+            return None, ["the next chapter %r carries no pages" % nxt_ch]
+        dest_slug = nxt_pages[0]
+        parsed, why = split_title(manifest.get((book, nxt_ch, dest_slug)) or "")
+        if not parsed:
+            return None, ["the next chapter's opening page: " + why]
+        _, latin, arabic = parsed
+        opens = section_names(manifest, book, nxt_ch, nxt_pages[1:4])
+        # A book that numbers its chapters can be told "in the next chapter"; a book
+        # whose chapters are just pages (hono's "agents", "getting-started") cannot,
+        # because there is no chapter there and the sentence would invent one.
+        numbered = bool(re.match(r"^(ch)?[0-9]", nxt_ch or "")) or bool(
+            re.match(r"^[0-9]", manifest.get((book, nxt_ch, dest_slug)) or ""))
+        if numbered:
+            byline = "الفصل التالي"
+            if opens:
+                narration = "في الفصل التالي %s: %s." % (arabic, "، ".join(opens))
+            else:
+                narration = "في الفصل التالي %s." % arabic
+        else:
+            byline = "التالي"
+            narration = "في الصفحة التالية %s." % arabic
+        url = "/book/%s/%s/%s/" % (book, nxt_ch, dest_slug)
+    else:
+        nxt = pages[i + 1]
+        title = manifest.get((book, chapter, nxt)) or ""
+        if not title:
+            return None, ["next page %s carries no title" % nxt]
+        parsed, why = split_title(title)
+        if not parsed:
+            return None, ["the next page: " + why]
+        number, latin, arabic = parsed
+        if number:
+            byline = "القسم %s" % number.translate(DIGITS).replace(".", "٫")
+            narration = "في الصفحة التالية %s." % arabic
+        else:
+            # an index page inside the chapter: it opens the sections that follow it
+            # Naming the sections an index opens reads as nonsense when a section
+            # name is itself a prepositional phrase ("مع WASI"), so the sentence names
+            # the destination and lets the page carry its own contents.
+            byline = "الفهرس"
+            narration = "في الصفحة التالية %s." % arabic
+        url = "/book/%s/%s/%s/" % (book, chapter, nxt)
 
     if book not in licences:
         return None, ["no licence row for %s in video/licences.tsv" % book]
@@ -196,10 +284,10 @@ def plan(spec_path, manifest, order, licences, deeds):
         "title": arabic,
         "title_en": latin,
         "title_px": 78,
-        "byline": "القسم %s" % number.translate(DIGITS).replace(".", "٫"),
-        "url": "/book/%s/%s/%s/" % (book, chapter, nxt),
+        "byline": byline,
+        "url": url,
         "note": credit_line(licences[book], deeds)[0],
-        "narration": "في الصفحة التالية %s." % arabic,
+        "narration": narration,
         "reveal_at": "auto",
         "duration": 12,
     }
