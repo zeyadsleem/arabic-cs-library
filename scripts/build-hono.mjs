@@ -36,6 +36,7 @@ const TOKEN = /(`+)[^\n]*?\1|!?\[[^\]\n]*\]\([^)\n]*\)|<[^>\n]+>/g;
 
 const pages = JSON.parse(fs.readFileSync(catalogPath, 'utf8'));
 const translations = fs.existsSync(translationsPath) ? JSON.parse(fs.readFileSync(translationsPath, 'utf8')) : {};
+const titles = translations.__titles || {};
 const hash = (text) => createHash('sha256').update(text).digest('hex');
 const tally = { done: 0, total: 0 };
 
@@ -57,8 +58,18 @@ const translateText = (text) => {
   return text.replace(trimmed, translated);
 };
 
-/** The Arabic for a short string (page title) when a translator supplied it. */
+/** The Arabic for a string when a translator supplied it. */
 const translateString = (text) => translations[hash(text.trim())] || text;
+
+/** A page title's Arabic half, kept apart from the body's strings.
+
+ * "Cloudflare Workers" is a product name and stays in Latin wherever it appears in
+ * prose; as a page title it needs an Arabic half for the closing cards and the
+ * hand-forward sentence, which is a different job. One table cannot serve both -
+ * glossing the string itself rewrote every link label in two other pages - so a
+ * title asks this table first and the body keeps using the translations.
+ */
+const translateTitle = (text) => titles[text.trim()] || translateString(text);
 
 /** Images are served from the site: a canonical hono.dev image is rewritten to its
  * vendored copy under static/images/hono only when that copy exists, so a missing
@@ -216,7 +227,7 @@ const run = () => {
       paired += headings.filter((heading) => heading.paired).length;
     }
     const translated = lines.join('\n');
-    const arabicTitle = translateString(page.title);
+    const arabicTitle = translateTitle(page.title);
     const title = language === 'ar' && arabicTitle !== page.title && ARABIC.test(arabicTitle)
       ? composeGloss(page.title, arabicTitle)
       : arabicTitle;

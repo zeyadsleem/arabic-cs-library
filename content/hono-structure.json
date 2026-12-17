@@ -18,7 +18,7 @@
         },
         {
           "slug": "cloudflare-workers",
-          "title": "Cloudflare Workers",
+          "title": "Cloudflare Workers (بيئة تشغيل JavaScript على الحافة)",
           "order": 2
         },
         {

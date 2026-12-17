@@ -1,5 +1,5 @@
 ---
-title: "Cloudflare Workers"
+title: "Cloudflare Workers (بيئة تشغيل JavaScript على الحافة)"
 book: hono
 chapter: getting-started
 slug: cloudflare-workers
