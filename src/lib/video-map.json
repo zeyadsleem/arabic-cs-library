@@ -4915,6 +4915,16 @@
       "bytes": 2317054,
       "sha256": "c19620122f8d25f4b5c1b37fa06f6b652b47ae90509ff4f0166e996fa738d916",
       "added": "2026-12-17"
+    },
+    "/book/hono/concepts/developer-experience/": {
+      "label": "تجربة المطور",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--concepts--developer-experience.mp4",
+      "poster": "/media/hono/concepts--developer-experience-poster.jpg",
+      "captions": "/media/hono/concepts--developer-experience.ar.vtt",
+      "duration": "0:30",
+      "bytes": 785337,
+      "sha256": "c351b07ec2f663c3458956c1c506dcc1c99bcece18bf59b74a05647451204ac4",
+      "added": "2026-12-17"
     }
   }
 }
