@@ -1,250 +1,250 @@
 {
- "id": "mathematics-for-cs/ch07-recursive-data-types-1",
- "book": "mathematics-for-cs",
- "title": "التعريفات العودية والاستقراء البنيوي (Recursive definitions)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.24
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-7-1-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "أنواع البيانات العودية",
-   "title_en": "Recursive data types",
-   "title_px": 88,
-   "byline": "الفصل السابع · الجزء الأول",
-   "lede": "نوع يُعرَّف بما يُبنى منه، ودالة تُعرَّف بالحالات نفسها، وبرهان يسير على البناء خطوة خطوة. هذا هو الاستقراء البنيوي.",
-   "stats": [
+  "id": "mathematics-for-cs/ch07-recursive-data-types-1",
+  "book": "mathematics-for-cs",
+  "title": "التعريفات العودية والاستقراء البنيوي (Recursive definitions)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.24
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "جزآن لكل تعريف"
+      "template": "title",
+      "id": "mcs-7-1-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "أنواع البيانات العودية",
+      "title_en": "Recursive data types",
+      "title_px": 88,
+      "byline": "الفصل السابع · الجزء الأول",
+      "lede": "نوع يُعرَّف بما يُبنى منه، ودالة تُعرَّف بالحالات نفسها، وبرهان يسير على البناء خطوة خطوة. هذا هو الاستقراء البنيوي.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "جزآن لكل تعريف"
+        },
+        {
+          "value": "λ",
+          "label": "سلسلة بلا محارف"
+        },
+        {
+          "value": "1",
+          "label": "نمط يتكرّر في الفصل"
+        }
+      ],
+      "narration": "الفصل السابع، الجزء الأول: أنواع البيانات العودية. نوع يُعرَّف بما يُبنى منه، ودالة تُعرَّف بالحالات نفسها، وبرهان يسير على البناء خطوة خطوة.",
+      "reveal_at": "auto",
+      "duration": 14
     },
     {
-     "value": "λ",
-     "label": "سلسلة بلا محارف"
+      "template": "section",
+      "id": "mcs-7-1-p02",
+      "kicker": "البنية",
+      "kicker_en": "The shape",
+      "title": "حالتان في كل تعريف",
+      "title_en": "Two cases in every definition",
+      "title_px": 84,
+      "items": [
+        "الحالة الأساسية: عناصر معلومة تنتمي إلى النوع",
+        "وحالة المُنشئ: كيف نبني عنصرًا جديدًا من عناصر سابقة",
+        "فالنوع كله يُبنى من الأساسي بالتكرار",
+        "ولا شيء يدخل النوع إلا بهاتين الحالتين"
+      ],
+      "narration": "لكل تعريف عودي حالتان: الحالة الأساسية تحدّد عناصر معلومة تنتمي إلى النوع، وحالة المُنشئ تحدّد كيف نبني عنصرًا جديدًا من عناصر سابقة. فالنوع كله يُبنى بالتكرار.",
+      "reveal_at": "auto",
+      "duration": 15
     },
     {
-     "value": "1",
-     "label": "نمط يتكرّر في الفصل"
+      "template": "section",
+      "id": "mcs-7-1-p03",
+      "kicker": "المثال الأول",
+      "kicker_en": "The first example",
+      "title": "السلاسل على أبجدية",
+      "title_en": "Strings over an alphabet",
+      "title_px": 88,
+      "items": [
+        "لتكن A مجموعة محارف، ونسمّيها أبجدية",
+        "السلسلة الفارغة λ تنتمي إلى السلاسل",
+        "وإن كان a محرفًا و s سلسلة، فالزوج a ثم s سلسلة",
+        "فالسلسلة ١٠١١ زوج متداخل ينتهي بالسلسلة الفارغة"
+      ],
+      "narration": "لتكن A أبجدية. السلسلة الفارغة تنتمي إلى السلاسل، وإن كان a محرفًا و s سلسلة فالزوج منهما سلسلة. فالسلسلة واحد صفر واحد واحد زوج متداخل ينتهي بالفارغة.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "section",
+      "id": "mcs-7-1-p04",
+      "kicker": "أول دالة",
+      "kicker_en": "The first function",
+      "title": "الطول",
+      "title_en": "Length",
+      "title_px": 92,
+      "items": [
+        "طول السلسلة الفارغة صفر",
+        "وطول الزوج a ثم s هو واحد زائد طول s",
+        "تعريف قصير، لكنه يغطّي كل السلاسل",
+        "لأن كل سلسلة تُبنى بهاتين الحالتين"
+      ],
+      "narration": "طول السلسلة الفارغة صفر، وطول الزوج a ثم s هو واحد زائد طول s. تعريف قصير يغطّي كل السلاسل، لأن كل سلسلة تُبنى بهاتين الحالتين.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-7-1-p05",
+      "kicker": "الدالة الثانية",
+      "kicker_en": "The second function",
+      "title": "الوصل",
+      "title_en": "Concatenation",
+      "title_px": 92,
+      "items": [
+        "وصل السلسلة الفارغة بـ t هو t",
+        "ووصل a ثم s بـ t هو a ثم وصل s بـ t",
+        "وهو في Scheme و Python دالة append",
+        "والتعريف يقرّر الحالة الأساسية وحدها"
+      ],
+      "narration": "وصل السلسلة الفارغة بـ t هو t، ووصل a ثم s بـ t هو a ثم وصل s بـ t. وهو في لغات البرمجة دالة append، والتعريف يقرّر الحالة الأساسية وحدها.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-7-1-p06",
+      "eyebrow": "النمط",
+      "eyebrow_en": "The pattern",
+      "title": "الدالة تتبع النوع",
+      "title_en": "The function follows the type",
+      "title_px": 84,
+      "items": [
+        "عرّف الدالة في الحالات الأساسية للنوع",
+        "ثم في حالات المُنشئ بدلالة قيمها على الأجزاء",
+        "فلا تحتاج إلى قائمة استثناءات",
+        "ولا إلى برهان لكل سلسلة على حدة"
+      ],
+      "narration": "عرّف الدالة في الحالات الأساسية للنوع، ثم في حالات المُنشئ بدلالة قيمها على الأجزاء. فلا تحتاج إلى قائمة استثناءات، ولا إلى برهان لكل سلسلة على حدة.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-7-1-p07",
+      "kicker": "البرهان",
+      "kicker_en": "The proof",
+      "title": "الاستقراء البنيوي",
+      "title_en": "Structural induction",
+      "title_px": 88,
+      "items": [
+        "برهن أن كل عنصر أساسي يملك الخاصية",
+        "وبرهن أن كل مُنشئ يحفظها إن كانت أجزاؤه تملكها",
+        "فتملكها كل عناصر النوع، بلا استثناء",
+        "والجزآن يقابلان جزأي التعريف تمامًا"
+      ],
+      "narration": "برهن أن كل عنصر أساسي يملك الخاصية، وأن كل مُنشئ يحفظها إن كانت أجزاؤه تملكها. فتملكها كل عناصر النوع، والجزآن يقابلان جزأي التعريف.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-7-1-p08",
+      "kicker": "مثال على البرهان",
+      "kicker_en": "A proof",
+      "title": "الفارغة محايد أيمن",
+      "title_en": "The empty string on the right",
+      "title_px": 84,
+      "items": [
+        "التعريف أعطى s·λ محايدًا أيسر فقط",
+        "ونريد أن نبرهن أن s·λ = s لكل سلسلة",
+        "الأساس: λ·λ = λ، وهي الحالة الأساسية نفسها",
+        "والمُنشئ: (a,s)·λ = a ثم s·λ = a ثم s"
+      ],
+      "narration": "التعريف أعطى السلسلة الفارغة محايدًا أيسر فقط، ونريد أن نبرهن أنها محايد أيمن أيضًا. الأساس: وصل الفارغة بالفارغة هو الفارغة، والمُنشئ: الزوج a ثم s وصلًا بالفارغة يساوي a ثم s.",
+      "reveal_at": "auto",
+      "duration": 17
+    },
+    {
+      "template": "section",
+      "id": "mcs-7-1-p09",
+      "kicker": "مثال ثانٍ",
+      "kicker_en": "A second proof",
+      "title": "الطول يجمع",
+      "title_en": "Length adds up",
+      "title_px": 88,
+      "items": [
+        "نبرهن أن طول s·t يساوي طول s زائد طول t",
+        "بالاستقراء البنيوي على s",
+        "في الأساس: طول t يساوي صفرًا زائد طول t",
+        "وفي المُنشئ: يزيد الطرفان بواحد فيبقى التساوي"
+      ],
+      "narration": "نبرهن أن طول وصل s بـ t يساوي طول s زائد طول t، بالاستقراء البنيوي على s. في الأساس يساوي الطرفان طول t، وفي المُنشئ يزيد الطرفان بواحد فيبقى التساوي.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-7-1-p10",
+      "kicker": "المثال الثالث",
+      "kicker_en": "The third example",
+      "title": "الأقواس المتوافقة",
+      "title_en": "Matched brackets",
+      "title_px": 88,
+      "items": [
+        "السلسلة الفارغة متوافقة",
+        "وإن كانت s متوافقة فالقوس الأيسر ثم s ثم الأيمن متوافقة",
+        "وإن كانت s و t متوافقتين فوصلهما متوافق",
+        "فالتعريف عودي، وبرهانه استقراء بنيوي"
+      ],
+      "narration": "السلسلة الفارغة متوافقة، وإن كانت s متوافقة فالقوسان حولها متوافقان. وإن كانت s و t متوافقتين فوصلهما متوافق، فالتعريف عودي.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-7-1-p11",
+      "kicker": "لماذا؟",
+      "kicker_en": "Why it matters",
+      "title": "من الأقواس إلى المترجمات",
+      "title_en": "From brackets to compilers",
+      "title_px": 84,
+      "items": [
+        "في الخمسينيات كان تحليل التعبيرات شاغلًا مركزيًّا",
+        "فأي تقويس يقرّر معنى x + y · z تربيع",
+        "وقد حلّت هذه المسألة حلًّا تامًّا",
+        "فصارت الأقواس مثالًا تعليميًّا لا مسألة مفتوحة"
+      ],
+      "narration": "في الخمسينيات كان تحليل التعبيرات شاغلًا مركزيًّا في بناء المترجمات، وأي تقويس يقرّر معنى التعبير. وقد حلّت هذه المسألة حلًّا تامًّا، فصارت مثالًا تعليميًّا لا مسألة مفتوحة.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "template": "closing",
+      "id": "mcs-7-1-p12",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التعريفات العودية والاستقراء البنيوي",
+      "title_en": "Recursive Definitions and Structural Induction",
+      "title_px": 78,
+      "byline": "القسم ٧٫١",
+      "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-recursive-definitions-and-structural-induction/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية التعريفات العودية والاستقراء البنيوي.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل السابع، الجزء الأول: أنواع البيانات العودية. نوع يُعرَّف بما يُبنى منه، ودالة تُعرَّف بالحالات نفسها، وبرهان يسير على البناء خطوة خطوة.",
-   "reveal_at": "auto",
-   "duration": 14
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch07-recursive-data-types--index.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-7-1-p02",
-   "kicker": "البنية",
-   "kicker_en": "The shape",
-   "title": "حالتان في كل تعريف",
-   "title_en": "Two cases in every definition",
-   "title_px": 84,
-   "items": [
-    "الحالة الأساسية: عناصر معلومة تنتمي إلى النوع",
-    "وحالة المُنشئ: كيف نبني عنصرًا جديدًا من عناصر سابقة",
-    "فالنوع كله يُبنى من الأساسي بالتكرار",
-    "ولا شيء يدخل النوع إلا بهاتين الحالتين"
-   ],
-   "narration": "لكل تعريف عودي حالتان: الحالة الأساسية تحدّد عناصر معلومة تنتمي إلى النوع، وحالة المُنشئ تحدّد كيف نبني عنصرًا جديدًا من عناصر سابقة. فالنوع كله يُبنى بالتكرار.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-7-1-p03",
-   "kicker": "المثال الأول",
-   "kicker_en": "The first example",
-   "title": "السلاسل على أبجدية",
-   "title_en": "Strings over an alphabet",
-   "title_px": 88,
-   "items": [
-    "لتكن A مجموعة محارف، ونسمّيها أبجدية",
-    "السلسلة الفارغة λ تنتمي إلى السلاسل",
-    "وإن كان a محرفًا و s سلسلة، فالزوج a ثم s سلسلة",
-    "فالسلسلة ١٠١١ زوج متداخل ينتهي بالسلسلة الفارغة"
-   ],
-   "narration": "لتكن A أبجدية. السلسلة الفارغة تنتمي إلى السلاسل، وإن كان a محرفًا و s سلسلة فالزوج منهما سلسلة. فالسلسلة واحد صفر واحد واحد زوج متداخل ينتهي بالفارغة.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-7-1-p04",
-   "kicker": "أول دالة",
-   "kicker_en": "The first function",
-   "title": "الطول",
-   "title_en": "Length",
-   "title_px": 92,
-   "items": [
-    "طول السلسلة الفارغة صفر",
-    "وطول الزوج a ثم s هو واحد زائد طول s",
-    "تعريف قصير، لكنه يغطّي كل السلاسل",
-    "لأن كل سلسلة تُبنى بهاتين الحالتين"
-   ],
-   "narration": "طول السلسلة الفارغة صفر، وطول الزوج a ثم s هو واحد زائد طول s. تعريف قصير يغطّي كل السلاسل، لأن كل سلسلة تُبنى بهاتين الحالتين.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-7-1-p05",
-   "kicker": "الدالة الثانية",
-   "kicker_en": "The second function",
-   "title": "الوصل",
-   "title_en": "Concatenation",
-   "title_px": 92,
-   "items": [
-    "وصل السلسلة الفارغة بـ t هو t",
-    "ووصل a ثم s بـ t هو a ثم وصل s بـ t",
-    "وهو في Scheme و Python دالة append",
-    "والتعريف يقرّر الحالة الأساسية وحدها"
-   ],
-   "narration": "وصل السلسلة الفارغة بـ t هو t، ووصل a ثم s بـ t هو a ثم وصل s بـ t. وهو في لغات البرمجة دالة append، والتعريف يقرّر الحالة الأساسية وحدها.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-7-1-p06",
-   "eyebrow": "النمط",
-   "eyebrow_en": "The pattern",
-   "title": "الدالة تتبع النوع",
-   "title_en": "The function follows the type",
-   "title_px": 84,
-   "items": [
-    "عرّف الدالة في الحالات الأساسية للنوع",
-    "ثم في حالات المُنشئ بدلالة قيمها على الأجزاء",
-    "فلا تحتاج إلى قائمة استثناءات",
-    "ولا إلى برهان لكل سلسلة على حدة"
-   ],
-   "narration": "عرّف الدالة في الحالات الأساسية للنوع، ثم في حالات المُنشئ بدلالة قيمها على الأجزاء. فلا تحتاج إلى قائمة استثناءات، ولا إلى برهان لكل سلسلة على حدة.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-7-1-p07",
-   "kicker": "البرهان",
-   "kicker_en": "The proof",
-   "title": "الاستقراء البنيوي",
-   "title_en": "Structural induction",
-   "title_px": 88,
-   "items": [
-    "برهن أن كل عنصر أساسي يملك الخاصية",
-    "وبرهن أن كل مُنشئ يحفظها إن كانت أجزاؤه تملكها",
-    "فتملكها كل عناصر النوع، بلا استثناء",
-    "والجزآن يقابلان جزأي التعريف تمامًا"
-   ],
-   "narration": "برهن أن كل عنصر أساسي يملك الخاصية، وأن كل مُنشئ يحفظها إن كانت أجزاؤه تملكها. فتملكها كل عناصر النوع، والجزآن يقابلان جزأي التعريف.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-7-1-p08",
-   "kicker": "مثال على البرهان",
-   "kicker_en": "A proof",
-   "title": "الفارغة محايد أيمن",
-   "title_en": "The empty string on the right",
-   "title_px": 84,
-   "items": [
-    "التعريف أعطى s·λ محايدًا أيسر فقط",
-    "ونريد أن نبرهن أن s·λ = s لكل سلسلة",
-    "الأساس: λ·λ = λ، وهي الحالة الأساسية نفسها",
-    "والمُنشئ: (a,s)·λ = a ثم s·λ = a ثم s"
-   ],
-   "narration": "التعريف أعطى السلسلة الفارغة محايدًا أيسر فقط، ونريد أن نبرهن أنها محايد أيمن أيضًا. الأساس: وصل الفارغة بالفارغة هو الفارغة، والمُنشئ: الزوج a ثم s وصلًا بالفارغة يساوي a ثم s.",
-   "reveal_at": "auto",
-   "duration": 17
-  },
-  {
-   "template": "section",
-   "id": "mcs-7-1-p09",
-   "kicker": "مثال ثانٍ",
-   "kicker_en": "A second proof",
-   "title": "الطول يجمع",
-   "title_en": "Length adds up",
-   "title_px": 88,
-   "items": [
-    "نبرهن أن طول s·t يساوي طول s زائد طول t",
-    "بالاستقراء البنيوي على s",
-    "في الأساس: طول t يساوي صفرًا زائد طول t",
-    "وفي المُنشئ: يزيد الطرفان بواحد فيبقى التساوي"
-   ],
-   "narration": "نبرهن أن طول وصل s بـ t يساوي طول s زائد طول t، بالاستقراء البنيوي على s. في الأساس يساوي الطرفان طول t، وفي المُنشئ يزيد الطرفان بواحد فيبقى التساوي.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-7-1-p10",
-   "kicker": "المثال الثالث",
-   "kicker_en": "The third example",
-   "title": "الأقواس المتوافقة",
-   "title_en": "Matched brackets",
-   "title_px": 88,
-   "items": [
-    "السلسلة الفارغة متوافقة",
-    "وإن كانت s متوافقة فالقوس الأيسر ثم s ثم الأيمن متوافقة",
-    "وإن كانت s و t متوافقتين فوصلهما متوافق",
-    "فالتعريف عودي، وبرهانه استقراء بنيوي"
-   ],
-   "narration": "السلسلة الفارغة متوافقة، وإن كانت s متوافقة فالقوسان حولها متوافقان. وإن كانت s و t متوافقتين فوصلهما متوافق، فالتعريف عودي.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-7-1-p11",
-   "kicker": "لماذا؟",
-   "kicker_en": "Why it matters",
-   "title": "من الأقواس إلى المترجمات",
-   "title_en": "From brackets to compilers",
-   "title_px": 84,
-   "items": [
-    "في الخمسينيات كان تحليل التعبيرات شاغلًا مركزيًّا",
-    "فأي تقويس يقرّر معنى x + y · z تربيع",
-    "وقد حلّت هذه المسألة حلًّا تامًّا",
-    "فصارت الأقواس مثالًا تعليميًّا لا مسألة مفتوحة"
-   ],
-   "narration": "في الخمسينيات كان تحليل التعبيرات شاغلًا مركزيًّا في بناء المترجمات، وأي تقويس يقرّر معنى التعبير. وقد حلّت هذه المسألة حلًّا تامًّا، فصارت مثالًا تعليميًّا لا مسألة مفتوحة.",
-   "reveal_at": "auto",
-   "duration": 16
-  },
-  {
-   "template": "closing",
-   "id": "mcs-7-1-p12",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الدوال العودية على الأعداد الصحيحة غير السالبة",
-   "title_en": "Recursive Functions on Nonnegative Integers",
-   "title_px": 72,
-   "byline": "القسم ٧٫٣",
-   "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-recursive-functions-on-nonnegative-integers/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-   "narration": "صار عندك نوع عودي، ودالة تُعرَّف بحالاته، وبرهان يسير على بنائه. والجزء التالي ينقل النمط نفسه إلى الأعداد الصحيحة غير السالبة.",
-   "reveal_at": "auto",
-   "duration": 13
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch07-recursive-data-types--index.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

@@ -1,213 +1,213 @@
 {
- "id": "mathematics-for-cs/ch15-cardinality-rules-1",
- "book": "mathematics-for-cs",
- "title": "قواعد العدّ الأساسية (The basic counting rules)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-15-1-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "قواعد العدّ",
-   "title_en": "Cardinality rules",
-   "title_px": 88,
-   "byline": "الفصل الخامس عشر · الجزء الأول",
-   "lede": "عدّ الرؤوس، أو عدّ الآذان والقسمة على اثنين. من هذه الحيلة البسيطة تُبنى ترسانة قواعد يعدّ بعضها بعضًا.",
-   "stats": [
+  "id": "mathematics-for-cs/ch15-cardinality-rules-1",
+  "book": "mathematics-for-cs",
+  "title": "قواعد العدّ الأساسية (The basic counting rules)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 15 · Cardinality Rules (الفصل الخامس عشر: قواعد العددية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "عدّ الآذان والقسمة"
+      "template": "title",
+      "id": "mcs-15-1-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "قواعد العدّ",
+      "title_en": "Cardinality rules",
+      "title_px": 88,
+      "byline": "الفصل الخامس عشر · الجزء الأول",
+      "lede": "عدّ الرؤوس، أو عدّ الآذان والقسمة على اثنين. من هذه الحيلة البسيطة تُبنى ترسانة قواعد يعدّ بعضها بعضًا.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "عدّ الآذان والقسمة"
+        },
+        {
+          "value": "n!",
+          "label": "ترتيب n عنصرًا"
+        },
+        {
+          "value": "1",
+          "label": "تقابل يكفي"
+        }
+      ],
+      "narration": "الفصل الخامس عشر، الجزء الأول: قواعد العدّ. عدّ الرؤوس، أو عدّ الآذان والقسمة على اثنين. من هذه الحيلة البسيطة تُبنى ترسانة قواعد يعدّ بعضها بعضًا.",
+      "reveal_at": "auto",
+      "duration": 14
     },
     {
-     "value": "n!",
-     "label": "ترتيب n عنصرًا"
+      "template": "section",
+      "id": "mcs-15-1-p02",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "عدّ شيء بشيء آخر",
+      "title_en": "Count one thing by another",
+      "title_px": 80,
+      "items": [
+        "عدد الرؤوس يساوي عدد الأشخاص",
+        "وعدد الآذان ضعفه، فنقسم على اثنين",
+        "فإن وجدت تقابلًا بين مجموعتين تساوى عددهما",
+        "وهذه قاعدة التقابل، أصل القواعد كلها"
+      ],
+      "narration": "عدد الرؤوس يساوي عدد الأشخاص، وعدد الآذان ضعفه فنقسم على اثنين. فإن وجدت تقابلًا بين مجموعتين تساوى عددهما، وهذه قاعدة التقابل أصل القواعد كلها.",
+      "reveal_at": "auto",
+      "duration": 14
     },
     {
-     "value": "1",
-     "label": "تقابل يكفي"
+      "template": "section",
+      "id": "mcs-15-1-p03",
+      "kicker": "الاستراتيجية",
+      "kicker_en": "The strategy",
+      "title": "أتقن عدّ القليل",
+      "title_en": "Master counting a few things",
+      "title_px": 80,
+      "items": [
+        "أتقن عدّ المتتاليات وحدها",
+        "ثم استعمل التقابلات لعدّ كل ما تبقّى",
+        "فالمجموعات الجزئية تُعدّ بمتتاليات ثنائية",
+        "والترتيبات تُعدّ بمتتاليات من عناصر"
+      ],
+      "narration": "أتقن عدّ المتتاليات وحدها، ثم استعمل التقابلات لعدّ كل ما تبقّى. فالمجموعات الجزئية تُعدّ بمتتاليات ثنائية، والترتيبات بمتتاليات من عناصر.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-1-p04",
+      "kicker": "قاعدة",
+      "kicker_en": "A rule",
+      "title": "قاعدة الجداء",
+      "title_en": "The product rule",
+      "title_px": 88,
+      "items": [
+        "إن كان الاختيار على مراحل مستقلة",
+        "فعدد الطرق حاصل ضرب عدد طرق كل مرحلة",
+        "فمتتالية من ثلاث خيارات من n عنصرًا عددها n تكعيب",
+        "والاستقلال شرط، لا مجاملة"
+      ],
+      "narration": "إن كان الاختيار على مراحل مستقلة، فعدد الطرق حاصل ضرب عدد طرق كل مرحلة. فمتتالية من ثلاث خيارات من n عنصرًا عددها n تكعيب، والاستقلال شرط.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-1-p05",
+      "kicker": "قاعدة",
+      "kicker_en": "A rule",
+      "title": "قاعدة الجمع",
+      "title_en": "The sum rule",
+      "title_px": 88,
+      "items": [
+        "إن كانت المجموعتان منفصلتين فعددهما مجموعهما",
+        "وإن تقاطعتا فلا بدّ من طرح التقاطع",
+        "فالقاعدة بسيطة، والخطأ يقع في التقاطع",
+        "ومن هنا يأتي مبدأ الشمول والاستبعاد"
+      ],
+      "narration": "إن كانت المجموعتان منفصلتين فعددهما مجموعهما، وإن تقاطعتا فلا بدّ من طرح التقاطع. فالقاعدة بسيطة والخطأ يقع في التقاطع.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-15-1-p06",
+      "eyebrow": "قاعدة",
+      "eyebrow_en": "A rule",
+      "title": "قاعدة القسمة",
+      "title_en": "The division rule",
+      "title_px": 88,
+      "items": [
+        "إن كانت الدالة تربط كل عنصر بـ k عناصر بالضبط",
+        "فعدد المجال يساوي k في عدد المجال المقابل",
+        "فعدّ الآذان ثم القسمة على اثنين مثالها",
+        "وهي ما يحوّل التباديل إلى مجموعات"
+      ],
+      "narration": "إن كانت الدالة تربط كل عنصر بـ k عناصر بالضبط، فعدد المجال يساوي k في عدد المجال المقابل. فعدّ الآذان ثم القسمة مثالها، وهي ما يحوّل التباديل إلى مجموعات.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-1-p07",
+      "kicker": "المجموعات الجزئية",
+      "kicker_en": "Subsets",
+      "title": "كم مجموعة ذات k عنصر؟",
+      "title_en": "How many k-element subsets",
+      "title_px": 80,
+      "items": [
+        "اختيار خمسة كتب من مئة سؤال يتكرّر كثيرًا",
+        "ويد بريدج من رزمة، وإضافات لبيتزا",
+        "وكلها سؤال واحد: كم مجموعة جزئية ذات k عنصر؟",
+        "والجواب معامل ذو الحدّين"
+      ],
+      "narration": "اختيار خمسة كتب من مئة سؤال يتكرّر كثيرًا، ويد بريدج من رزمة، وإضافات لبيتزا. وكلها سؤال واحد: كم مجموعة جزئية ذات k عنصر؟",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-1-p08",
+      "kicker": "الحساب",
+      "kicker_en": "The computation",
+      "title": "من التباديل إلى المجموعات",
+      "title_en": "From orderings to sets",
+      "title_px": 84,
+      "items": [
+        "عدد ترتيبات k عنصرًا من n هو n ناقص k زائد واحد نزولًا",
+        "وكل مجموعة ذات k عنصر تُرتَّب بـ k عامليًّا",
+        "فنقسم على k عاملي بالقسمة",
+        "فنحصل على معامل ذي الحدّين"
+      ],
+      "narration": "عدد ترتيبات k عنصرًا من n يُحسب نزولًا، وكل مجموعة ذات k عنصر تُرتَّب بـ k عامليًّا. فنقسم على k عاملي بقاعدة القسمة، فنحصل على معامل ذي الحدّين.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-1-p09",
+      "kicker": "التحقّق",
+      "kicker_en": "The check",
+      "title": "لماذا يصحّ؟",
+      "title_en": "Why it holds",
+      "title_px": 88,
+      "items": [
+        "كل ترتيب يعطي مجموعة واحدة",
+        "وكل مجموعة تُنتج k عامليًّا من الترتيبات",
+        "فالدالة k عاملي إلى واحد",
+        "فتصحّ القسمة بلا تخمين"
+      ],
+      "narration": "كل ترتيب يعطي مجموعة واحدة، وكل مجموعة تُنتج k عامليًّا من الترتيبات. فالدالة k عاملي إلى واحد، فتصحّ القسمة بلا تخمين.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "closing",
+      "id": "mcs-15-1-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "عدّ شيء بعدّ شيء آخر",
+      "title_en": "Counting One Thing by Counting Another",
+      "title_px": 78,
+      "byline": "القسم ١٥٫١",
+      "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-counting-one-thing-by-counting-another/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية عدّ شيء بعدّ شيء آخر.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل الخامس عشر، الجزء الأول: قواعد العدّ. عدّ الرؤوس، أو عدّ الآذان والقسمة على اثنين. من هذه الحيلة البسيطة تُبنى ترسانة قواعد يعدّ بعضها بعضًا.",
-   "reveal_at": "auto",
-   "duration": 14
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch15-cardinality-rules--index.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-15-1-p02",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "عدّ شيء بشيء آخر",
-   "title_en": "Count one thing by another",
-   "title_px": 80,
-   "items": [
-    "عدد الرؤوس يساوي عدد الأشخاص",
-    "وعدد الآذان ضعفه، فنقسم على اثنين",
-    "فإن وجدت تقابلًا بين مجموعتين تساوى عددهما",
-    "وهذه قاعدة التقابل، أصل القواعد كلها"
-   ],
-   "narration": "عدد الرؤوس يساوي عدد الأشخاص، وعدد الآذان ضعفه فنقسم على اثنين. فإن وجدت تقابلًا بين مجموعتين تساوى عددهما، وهذه قاعدة التقابل أصل القواعد كلها.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-1-p03",
-   "kicker": "الاستراتيجية",
-   "kicker_en": "The strategy",
-   "title": "أتقن عدّ القليل",
-   "title_en": "Master counting a few things",
-   "title_px": 80,
-   "items": [
-    "أتقن عدّ المتتاليات وحدها",
-    "ثم استعمل التقابلات لعدّ كل ما تبقّى",
-    "فالمجموعات الجزئية تُعدّ بمتتاليات ثنائية",
-    "والترتيبات تُعدّ بمتتاليات من عناصر"
-   ],
-   "narration": "أتقن عدّ المتتاليات وحدها، ثم استعمل التقابلات لعدّ كل ما تبقّى. فالمجموعات الجزئية تُعدّ بمتتاليات ثنائية، والترتيبات بمتتاليات من عناصر.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-1-p04",
-   "kicker": "قاعدة",
-   "kicker_en": "A rule",
-   "title": "قاعدة الجداء",
-   "title_en": "The product rule",
-   "title_px": 88,
-   "items": [
-    "إن كان الاختيار على مراحل مستقلة",
-    "فعدد الطرق حاصل ضرب عدد طرق كل مرحلة",
-    "فمتتالية من ثلاث خيارات من n عنصرًا عددها n تكعيب",
-    "والاستقلال شرط، لا مجاملة"
-   ],
-   "narration": "إن كان الاختيار على مراحل مستقلة، فعدد الطرق حاصل ضرب عدد طرق كل مرحلة. فمتتالية من ثلاث خيارات من n عنصرًا عددها n تكعيب، والاستقلال شرط.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-1-p05",
-   "kicker": "قاعدة",
-   "kicker_en": "A rule",
-   "title": "قاعدة الجمع",
-   "title_en": "The sum rule",
-   "title_px": 88,
-   "items": [
-    "إن كانت المجموعتان منفصلتين فعددهما مجموعهما",
-    "وإن تقاطعتا فلا بدّ من طرح التقاطع",
-    "فالقاعدة بسيطة، والخطأ يقع في التقاطع",
-    "ومن هنا يأتي مبدأ الشمول والاستبعاد"
-   ],
-   "narration": "إن كانت المجموعتان منفصلتين فعددهما مجموعهما، وإن تقاطعتا فلا بدّ من طرح التقاطع. فالقاعدة بسيطة والخطأ يقع في التقاطع.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-15-1-p06",
-   "eyebrow": "قاعدة",
-   "eyebrow_en": "A rule",
-   "title": "قاعدة القسمة",
-   "title_en": "The division rule",
-   "title_px": 88,
-   "items": [
-    "إن كانت الدالة تربط كل عنصر بـ k عناصر بالضبط",
-    "فعدد المجال يساوي k في عدد المجال المقابل",
-    "فعدّ الآذان ثم القسمة على اثنين مثالها",
-    "وهي ما يحوّل التباديل إلى مجموعات"
-   ],
-   "narration": "إن كانت الدالة تربط كل عنصر بـ k عناصر بالضبط، فعدد المجال يساوي k في عدد المجال المقابل. فعدّ الآذان ثم القسمة مثالها، وهي ما يحوّل التباديل إلى مجموعات.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-1-p07",
-   "kicker": "المجموعات الجزئية",
-   "kicker_en": "Subsets",
-   "title": "كم مجموعة ذات k عنصر؟",
-   "title_en": "How many k-element subsets",
-   "title_px": 80,
-   "items": [
-    "اختيار خمسة كتب من مئة سؤال يتكرّر كثيرًا",
-    "ويد بريدج من رزمة، وإضافات لبيتزا",
-    "وكلها سؤال واحد: كم مجموعة جزئية ذات k عنصر؟",
-    "والجواب معامل ذو الحدّين"
-   ],
-   "narration": "اختيار خمسة كتب من مئة سؤال يتكرّر كثيرًا، ويد بريدج من رزمة، وإضافات لبيتزا. وكلها سؤال واحد: كم مجموعة جزئية ذات k عنصر؟",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-1-p08",
-   "kicker": "الحساب",
-   "kicker_en": "The computation",
-   "title": "من التباديل إلى المجموعات",
-   "title_en": "From orderings to sets",
-   "title_px": 84,
-   "items": [
-    "عدد ترتيبات k عنصرًا من n هو n ناقص k زائد واحد نزولًا",
-    "وكل مجموعة ذات k عنصر تُرتَّب بـ k عامليًّا",
-    "فنقسم على k عاملي بالقسمة",
-    "فنحصل على معامل ذي الحدّين"
-   ],
-   "narration": "عدد ترتيبات k عنصرًا من n يُحسب نزولًا، وكل مجموعة ذات k عنصر تُرتَّب بـ k عامليًّا. فنقسم على k عاملي بقاعدة القسمة، فنحصل على معامل ذي الحدّين.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-1-p09",
-   "kicker": "التحقّق",
-   "kicker_en": "The check",
-   "title": "لماذا يصحّ؟",
-   "title_en": "Why it holds",
-   "title_px": 88,
-   "items": [
-    "كل ترتيب يعطي مجموعة واحدة",
-    "وكل مجموعة تُنتج k عامليًّا من الترتيبات",
-    "فالدالة k عاملي إلى واحد",
-    "فتصحّ القسمة بلا تخمين"
-   ],
-   "narration": "كل ترتيب يعطي مجموعة واحدة، وكل مجموعة تُنتج k عامليًّا من الترتيبات. فالدالة k عاملي إلى واحد، فتصحّ القسمة بلا تخمين.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "closing",
-   "id": "mcs-15-1-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المتتاليات مع التكرار",
-   "title_en": "Sequences with Repetitions",
-   "title_px": 84,
-   "byline": "الفيديو الخامس عشر · المتتاليات مع التكرار",
-   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-sequences-with-repetitions/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "narration": "صار عندك خمس قواعد: تقابل، وجداء، وجمع، وقسمة، ومعامل ذي الحدّين. والجزء التالي يسأل: ماذا لو تكرّر العنصر في الاختيار؟",
-   "reveal_at": "auto",
-   "duration": 13
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch15-cardinality-rules--index.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

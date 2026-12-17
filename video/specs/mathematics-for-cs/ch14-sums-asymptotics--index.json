@@ -1,232 +1,232 @@
 {
- "id": "mathematics-for-cs/ch14-sums-asymptotics-1",
- "book": "mathematics-for-cs",
- "title": "المجاميع والتقريب (Sums and asymptotics)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 14 · Sums and asymptotics (الفصل الرابع عشر: المجاميع والتقريب)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.738
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-14-1-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "المجاميع والتقريب",
-   "title_en": "Sums and asymptotics",
-   "title_px": 84,
-   "byline": "الفصل الرابع عشر",
-   "lede": "كيف نجمع حدودًا كثيرة، وماذا نفعل حين لا توجد صيغة مغلقة؟ ثم كيف نقول إن دالتين تنموان بالمعدّل نفسه.",
-   "stats": [
+  "id": "mathematics-for-cs/ch14-sums-asymptotics-1",
+  "book": "mathematics-for-cs",
+  "title": "المجاميع والتقريب (Sums and asymptotics)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 14 · Sums and asymptotics (الفصل الرابع عشر: المجاميع والتقريب)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.738
+  },
+  "scenes": [
     {
-     "value": "n(n+1)/2",
-     "label": "مجموع أول n عدد"
+      "template": "title",
+      "id": "mcs-14-1-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "المجاميع والتقريب",
+      "title_en": "Sums and asymptotics",
+      "title_px": 84,
+      "byline": "الفصل الرابع عشر",
+      "lede": "كيف نجمع حدودًا كثيرة، وماذا نفعل حين لا توجد صيغة مغلقة؟ ثم كيف نقول إن دالتين تنموان بالمعدّل نفسه.",
+      "stats": [
+        {
+          "value": "n(n+1)/2",
+          "label": "مجموع أول n عدد"
+        },
+        {
+          "value": "~",
+          "label": "علاقة النمو نفسه"
+        },
+        {
+          "value": "Hₙ",
+          "label": "مجموع التوافقي"
+        }
+      ],
+      "narration": "الفصل الرابع عشر: المجاميع والتقريب. كيف نجمع حدودًا كثيرة، وماذا نفعل حين لا توجد صيغة مغلقة؟ ثم كيف نقول إن دالتين تنموان بالمعدّل نفسه.",
+      "reveal_at": "auto",
+      "duration": 14
     },
     {
-     "value": "~",
-     "label": "علاقة النمو نفسه"
+      "template": "section",
+      "id": "mcs-14-1-p02",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "مجموع أول n عدد",
+      "title_en": "The first n integers",
+      "title_px": 88,
+      "items": [
+        "واحد زائد اثنين حتى n يساوي n في n زائد واحد على اثنين",
+        "وهي صيغة برهناها بالاستقراء",
+        "لكنها تظهر في تحليل الخوارزميات وفي المال والفيزياء",
+        "فالمجاميع لغة مشتركة لهذه الميادين"
+      ],
+      "narration": "واحد زائد اثنين حتى n يساوي n في n زائد واحد على اثنين، وهي صيغة برهناها بالاستقراء. لكنها تظهر في تحليل الخوارزميات وفي المال والفيزياء، فالمجاميع لغة مشتركة.",
+      "reveal_at": "auto",
+      "duration": 15
     },
     {
-     "value": "Hₙ",
-     "label": "مجموع التوافقي"
+      "template": "section",
+      "id": "mcs-14-1-p03",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "لا صيغة مغلقة",
+      "title_en": "No closed form",
+      "title_px": 88,
+      "items": [
+        "ليس لكل مجموع تعبير مغلق",
+        "فمجموع جذور الأعداد حتى n لا صيغة مغلقة له",
+        "ولا مفرّ من التقدير",
+        "فالتقريب يصير أداة أساسية لا ترفًا"
+      ],
+      "narration": "ليس لكل مجموع تعبير مغلق، فمجموع جذور الأعداد حتى n لا صيغة مغلقة له. ولا مفرّ من التقدير، فالتقريب يصير أداة أساسية لا ترفًا.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-14-1-p04",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "التكامل يقدّر المجموع",
+      "title_en": "Integrals bound sums",
+      "title_px": 88,
+      "items": [
+        "المجموع مساحة أعمدة، والتكامل مساحة تحت منحنى",
+        "فبينهما علاقة تحدّ كلًّا منهما بالآخر",
+        "فتحصل على حدّ أعلى وحدّ أدنى للمجموع",
+        "ويكفي ذلك لتحليل خوارزمية"
+      ],
+      "narration": "المجموع مساحة أعمدة، والتكامل مساحة تحت منحنى، فبينهما علاقة تحدّ كلًّا منهما بالآخر. فتحصل على حدّ أعلى وحدّ أدنى للمجموع، ويكفي ذلك لتحليل خوارزمية.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-14-1-p05",
+      "kicker": "المجموع التوافقي",
+      "kicker_en": "The harmonic sum",
+      "title": "واحد على n",
+      "title_en": "One over n",
+      "title_px": 88,
+      "items": [
+        "مجموع مقلوبات الأعداد حتى n يسمّى التوافقي",
+        "وينمو كاللوغاريتم لا كعدد ثابت",
+        "فهو يتباعد، لكن ببطء شديد",
+        "ولهذا يخدع الحدس في التحليل"
+      ],
+      "narration": "مجموع مقلوبات الأعداد حتى n يسمّى التوافقي، وينمو كاللوغاريتم لا كعدد ثابت. فهو يتباعد لكن ببطء شديد، ولهذا يخدع الحدس.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-14-1-p06",
+      "eyebrow": "الترميز",
+      "eyebrow_en": "The notation",
+      "title": "التقاربي",
+      "title_en": "Asymptotic notation",
+      "title_px": 88,
+      "items": [
+        "الترميز التقاربي قياس سريع لسلوك الدالة حين تكبر n",
+        "فالتلدة تعني أن الدالتين تنموان بالمعدّل نفسه",
+        "و«O» الكبيرة تعني حدًّا أعلى",
+        "و«o» الصغيرة تعني نموًّا أبطأ تمامًا"
+      ],
+      "narration": "الترميز التقاربي قياس سريع لسلوك الدالة حين تكبر n. فالتلدة تعني النمو نفسه، وO الكبيرة حدًّا أعلى، وo الصغيرة نموًّا أبطأ تمامًا.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-14-1-p07",
+      "kicker": "لماذا؟",
+      "kicker_en": "Why",
+      "title": "الأثوابت لا تهمّ",
+      "title_en": "Constants do not matter",
+      "title_px": 88,
+      "items": [
+        "في التحليل التقاربي نهمل الأثوابت",
+        "ونهمل الحدود الأدنى",
+        "لأن ما يهمّ هو كيف يتغيّر الزمن مع حجم الدخل",
+        "فتحصل على تصنيف للخوارزميات لا على توقيت"
+      ],
+      "narration": "في التحليل التقاربي نهمل الأثوابت والحدود الأدنى. لأن ما يهمّ كيف يتغيّر الزمن مع حجم الدخل، فتحصل على تصنيف للخوارزميات لا على توقيت.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-14-1-p08",
+      "kicker": "المجاميع المزدوجة",
+      "kicker_en": "Double sums",
+      "title": "مجموع داخل مجموع",
+      "title_en": "A sum inside a sum",
+      "title_px": 84,
+      "items": [
+        "أحيانًا نجمع على متغيّرين",
+        "فنقيّم المجموع الداخلي أولًا ونستبدله بصيغة مغلقة",
+        "ثم نقيم الخارجي",
+        "وغالبًا يجوز تبديل الترتيب"
+      ],
+      "narration": "أحيانًا نجمع على متغيّرين، فنقيّم الداخلي أولًا ونستبدله بصيغة مغلقة ثم نقيم الخارجي. وغالبًا يجوز تبديل الترتيب.",
+      "reveal_at": "auto",
+      "duration": 11
+    },
+    {
+      "template": "section",
+      "id": "mcs-14-1-p09",
+      "kicker": "مفاجأة",
+      "kicker_en": "A surprise",
+      "title": "الكتاب يبرز",
+      "title_en": "The overhanging book",
+      "title_px": 88,
+      "items": [
+        "كدّس كتبًا على حافة طاولة بحيث يبرز الأعلى",
+        "فيظنّ الناس أن البروز لا يتجاوز كتابًا",
+        "لكنه يمكن أن يبلغ أي طول شئت",
+        "لأن المجموع التوافقي يتباعد"
+      ],
+      "narration": "كدّس كتبًا على حافة طاولة بحيث يبرز الأعلى، فيظنّ الناس أن البروز لا يتجاوز كتابًا. لكنه يمكن أن يبلغ أي طول شئت، لأن المجموع التوافقي يتباعد.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-14-1-p10",
+      "kicker": "تطبيق",
+      "kicker_en": "An application",
+      "title": "قيمة القسط السنوي",
+      "title_en": "The value of an annuity",
+      "title_px": 88,
+      "items": [
+        "مليون الآن أم خمسون ألفًا كل سنة؟",
+        "المسألة مجموع هندسي مخصوم بالفائدة",
+        "فتحسب القيمة الحالية بسلسلة منتهية",
+        "فتقارن مبلغًا واحدًا بسلسلة"
+      ],
+      "narration": "مليون الآن أم خمسون ألفًا كل سنة؟ المسألة مجموع هندسي مخصوم بالفائدة، فتحسب القيمة الحالية بسلسلة منتهية وتقارن.",
+      "reveal_at": "auto",
+      "duration": 11
+    },
+    {
+      "template": "closing",
+      "id": "mcs-14-1-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قيمة القسط السنوي",
+      "title_en": "The Value of an Annuity",
+      "title_px": 78,
+      "byline": "القسم ١٤٫١",
+      "url": "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-the-value-of-an-annuity/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية قيمة القسط السنوي.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل الرابع عشر: المجاميع والتقريب. كيف نجمع حدودًا كثيرة، وماذا نفعل حين لا توجد صيغة مغلقة؟ ثم كيف نقول إن دالتين تنموان بالمعدّل نفسه.",
-   "reveal_at": "auto",
-   "duration": 14
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch14-sums-asymptotics--index.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-14-1-p02",
-   "kicker": "البداية",
-   "kicker_en": "The start",
-   "title": "مجموع أول n عدد",
-   "title_en": "The first n integers",
-   "title_px": 88,
-   "items": [
-    "واحد زائد اثنين حتى n يساوي n في n زائد واحد على اثنين",
-    "وهي صيغة برهناها بالاستقراء",
-    "لكنها تظهر في تحليل الخوارزميات وفي المال والفيزياء",
-    "فالمجاميع لغة مشتركة لهذه الميادين"
-   ],
-   "narration": "واحد زائد اثنين حتى n يساوي n في n زائد واحد على اثنين، وهي صيغة برهناها بالاستقراء. لكنها تظهر في تحليل الخوارزميات وفي المال والفيزياء، فالمجاميع لغة مشتركة.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-14-1-p03",
-   "kicker": "المشكلة",
-   "kicker_en": "The problem",
-   "title": "لا صيغة مغلقة",
-   "title_en": "No closed form",
-   "title_px": 88,
-   "items": [
-    "ليس لكل مجموع تعبير مغلق",
-    "فمجموع جذور الأعداد حتى n لا صيغة مغلقة له",
-    "ولا مفرّ من التقدير",
-    "فالتقريب يصير أداة أساسية لا ترفًا"
-   ],
-   "narration": "ليس لكل مجموع تعبير مغلق، فمجموع جذور الأعداد حتى n لا صيغة مغلقة له. ولا مفرّ من التقدير، فالتقريب يصير أداة أساسية لا ترفًا.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-14-1-p04",
-   "kicker": "الأداة",
-   "kicker_en": "The tool",
-   "title": "التكامل يقدّر المجموع",
-   "title_en": "Integrals bound sums",
-   "title_px": 88,
-   "items": [
-    "المجموع مساحة أعمدة، والتكامل مساحة تحت منحنى",
-    "فبينهما علاقة تحدّ كلًّا منهما بالآخر",
-    "فتحصل على حدّ أعلى وحدّ أدنى للمجموع",
-    "ويكفي ذلك لتحليل خوارزمية"
-   ],
-   "narration": "المجموع مساحة أعمدة، والتكامل مساحة تحت منحنى، فبينهما علاقة تحدّ كلًّا منهما بالآخر. فتحصل على حدّ أعلى وحدّ أدنى للمجموع، ويكفي ذلك لتحليل خوارزمية.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-14-1-p05",
-   "kicker": "المجموع التوافقي",
-   "kicker_en": "The harmonic sum",
-   "title": "واحد على n",
-   "title_en": "One over n",
-   "title_px": 88,
-   "items": [
-    "مجموع مقلوبات الأعداد حتى n يسمّى التوافقي",
-    "وينمو كاللوغاريتم لا كعدد ثابت",
-    "فهو يتباعد، لكن ببطء شديد",
-    "ولهذا يخدع الحدس في التحليل"
-   ],
-   "narration": "مجموع مقلوبات الأعداد حتى n يسمّى التوافقي، وينمو كاللوغاريتم لا كعدد ثابت. فهو يتباعد لكن ببطء شديد، ولهذا يخدع الحدس.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-14-1-p06",
-   "eyebrow": "الترميز",
-   "eyebrow_en": "The notation",
-   "title": "التقاربي",
-   "title_en": "Asymptotic notation",
-   "title_px": 88,
-   "items": [
-    "الترميز التقاربي قياس سريع لسلوك الدالة حين تكبر n",
-    "فالتلدة تعني أن الدالتين تنموان بالمعدّل نفسه",
-    "و«O» الكبيرة تعني حدًّا أعلى",
-    "و«o» الصغيرة تعني نموًّا أبطأ تمامًا"
-   ],
-   "narration": "الترميز التقاربي قياس سريع لسلوك الدالة حين تكبر n. فالتلدة تعني النمو نفسه، وO الكبيرة حدًّا أعلى، وo الصغيرة نموًّا أبطأ تمامًا.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-14-1-p07",
-   "kicker": "لماذا؟",
-   "kicker_en": "Why",
-   "title": "الأثوابت لا تهمّ",
-   "title_en": "Constants do not matter",
-   "title_px": 88,
-   "items": [
-    "في التحليل التقاربي نهمل الأثوابت",
-    "ونهمل الحدود الأدنى",
-    "لأن ما يهمّ هو كيف يتغيّر الزمن مع حجم الدخل",
-    "فتحصل على تصنيف للخوارزميات لا على توقيت"
-   ],
-   "narration": "في التحليل التقاربي نهمل الأثوابت والحدود الأدنى. لأن ما يهمّ كيف يتغيّر الزمن مع حجم الدخل، فتحصل على تصنيف للخوارزميات لا على توقيت.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-14-1-p08",
-   "kicker": "المجاميع المزدوجة",
-   "kicker_en": "Double sums",
-   "title": "مجموع داخل مجموع",
-   "title_en": "A sum inside a sum",
-   "title_px": 84,
-   "items": [
-    "أحيانًا نجمع على متغيّرين",
-    "فنقيّم المجموع الداخلي أولًا ونستبدله بصيغة مغلقة",
-    "ثم نقيم الخارجي",
-    "وغالبًا يجوز تبديل الترتيب"
-   ],
-   "narration": "أحيانًا نجمع على متغيّرين، فنقيّم الداخلي أولًا ونستبدله بصيغة مغلقة ثم نقيم الخارجي. وغالبًا يجوز تبديل الترتيب.",
-   "reveal_at": "auto",
-   "duration": 11
-  },
-  {
-   "template": "section",
-   "id": "mcs-14-1-p09",
-   "kicker": "مفاجأة",
-   "kicker_en": "A surprise",
-   "title": "الكتاب يبرز",
-   "title_en": "The overhanging book",
-   "title_px": 88,
-   "items": [
-    "كدّس كتبًا على حافة طاولة بحيث يبرز الأعلى",
-    "فيظنّ الناس أن البروز لا يتجاوز كتابًا",
-    "لكنه يمكن أن يبلغ أي طول شئت",
-    "لأن المجموع التوافقي يتباعد"
-   ],
-   "narration": "كدّس كتبًا على حافة طاولة بحيث يبرز الأعلى، فيظنّ الناس أن البروز لا يتجاوز كتابًا. لكنه يمكن أن يبلغ أي طول شئت، لأن المجموع التوافقي يتباعد.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-14-1-p10",
-   "kicker": "تطبيق",
-   "kicker_en": "An application",
-   "title": "قيمة القسط السنوي",
-   "title_en": "The value of an annuity",
-   "title_px": 88,
-   "items": [
-    "مليون الآن أم خمسون ألفًا كل سنة؟",
-    "المسألة مجموع هندسي مخصوم بالفائدة",
-    "فتحسب القيمة الحالية بسلسلة منتهية",
-    "فتقارن مبلغًا واحدًا بسلسلة"
-   ],
-   "narration": "مليون الآن أم خمسون ألفًا كل سنة؟ المسألة مجموع هندسي مخصوم بالفائدة، فتحسب القيمة الحالية بسلسلة منتهية وتقارن.",
-   "reveal_at": "auto",
-   "duration": 11
-  },
-  {
-   "template": "closing",
-   "id": "mcs-14-1-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "قواعد العدّ",
-   "title_en": "Cardinality rules",
-   "title_px": 88,
-   "byline": "الفصل الخامس عشر",
-   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/index/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-   "narration": "بهذا يُختم الفصل: مجموع، وتقريب، وجداء، وتطبيق مالي. والفصل التالي يعود إلى العدّ: كم عنصرًا في مجموعة تُبنى بقواعد، وبأي برهان.",
-   "reveal_at": "auto",
-   "duration": 13
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch14-sums-asymptotics--index.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

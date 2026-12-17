@@ -59,10 +59,26 @@ def deed_uri(licence_id, deeds):
 def credit_line(row, deeds):
     """The book's credit line with its verified deed URI appended."""
     credit = (row.get("required_credit") or "").strip()
-    uri = deed_uri(row.get("licence_id"), deeds)
+    licence_id = (row.get("licence_id") or "").strip()
+    uri = deed_uri(licence_id, deeds)
     if uri and uri not in credit:
         credit = "%s · %s" % (credit, uri) if credit else uri
+    # ShareAlike: a derivative must be offered under the same terms, so the card says
+    # the translation carries the licence rather than only naming the source's. The id
+    # is the row's own and the URI above is the table's, so the sentence cannot drift
+    # from the deed it names. Non-SA ids get no statement: attribution is the whole
+    # obligation there, and an ND licence forbids the derivative outright.
+    if is_sharealike(licence_id):
+        statement = "هذه الترجمة مرخّصة بـ %s" % licence_id
+        if statement not in credit:
+            credit = "%s · %s" % (credit, statement) if credit else statement
     return credit, uri
+
+
+def is_sharealike(licence_id):
+    """True for the CC ids whose ShareAlike term reaches a translation."""
+    lid = (licence_id or "").replace(" ", "").upper()
+    return "SA" in lid and "ND" not in lid
 
 
 def load_tables():

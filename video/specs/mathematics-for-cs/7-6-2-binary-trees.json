@@ -1,117 +1,117 @@
 {
- "id": "mathematics-for-cs/7-6-2-binary-trees",
- "book": "mathematics-for-cs",
- "title": "Binary Trees (الأشجار الثنائية)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.662
- },
- "scenes": [
-  {
-   "kicker": "القسم 7.6.2 · الفصل 7",
-   "title": "الأشجار الثنائية",
-   "title_en": "Binary Trees",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "duration": 22,
-   "items": [
-    "التعريف المجرّد يسمح بغرائب",
-    "أشجار دائرية تكون جزئية لنفسها",
-    "وأشجار لا نهائية بلا أوراق"
-   ],
-   "narration": "مع أننا سمينا عناصر الأشجار أشجارًا ذات تفريع ثنائي، فإن الطريقة المجردة التي عرفناها بها تسمح بحدوث أمور غريبة. فلا شيء يمنع أشجارًا دائرية تكون أشجارًا جزئية فعلية لنفسها، وحتى لو منعنا الدائرية بقيت أشجار لا نهائية.",
-   "id": "mcs-7-6-2-binary-trees-p01",
-   "template": "section",
-   "reveal_at": "auto"
+  "id": "mathematics-for-cs/7-6-2-binary-trees",
+  "book": "mathematics-for-cs",
+  "title": "Binary Trees (الأشجار الثنائية)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "kicker": "المثال",
-   "kicker_en": "The example",
-   "title": "كل عدد شجرة",
-   "title_en": "Every number is a tree",
-   "duration": 24,
-   "items": [
-    "خذ الأعداد الصحيحة غير السالبة",
-    "الفرع الأيسر 2n+1 والأيمن 2n+2",
-    "فتحصل على شجرة لا نهائية بلا أوراق"
-   ],
-   "narration": "مثال: نجعل الأشجار هي الأعداد الصحيحة غير السالبة، ونعرف الفرع الأيسر بأنه ضعف العدد زائد واحد، والأيمن بأنه ضعفه زائد اثنين. فنحصل على شجرة ثنائية لا نهائية لا أوراق فيها، تتفرع بلا نهاية.",
-   "id": "mcs-7-6-2-binary-trees-p02",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.662
   },
-  {
-   "kicker": "الحلّ",
-   "kicker_en": "The fix",
-   "title": "امنع المسارات اللانهائية",
-   "title_en": "Forbid infinite paths",
-   "duration": 22,
-   "items": [
-    "المشكلة: مسار لا ينتهي أبدًا",
-    "ومنعها يضمن انتهاء البحث",
-    "ويوقف الدوران واللانهاية"
-   ],
-   "narration": "المشكلة في البنى الدائرية واللانهائية معًا أنها ستكون ذات مسارات لا نهائية قد يلزمك أن تواصل النزول فيها دون أن تنتهي. وبمنع المسارات اللانهائية نضمن أن تنتهي عمليات البحث، ونوقف كل هذه الغرائب.",
-   "id": "mcs-7-6-2-binary-trees-p03",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "scenes": [
+    {
+      "kicker": "القسم 7.6.2 · الفصل 7",
+      "title": "الأشجار الثنائية",
+      "title_en": "Binary Trees",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "duration": 22,
+      "items": [
+        "التعريف المجرّد يسمح بغرائب",
+        "أشجار دائرية تكون جزئية لنفسها",
+        "وأشجار لا نهائية بلا أوراق"
+      ],
+      "narration": "مع أننا سمينا عناصر الأشجار أشجارًا ذات تفريع ثنائي، فإن الطريقة المجردة التي عرفناها بها تسمح بحدوث أمور غريبة. فلا شيء يمنع أشجارًا دائرية تكون أشجارًا جزئية فعلية لنفسها، وحتى لو منعنا الدائرية بقيت أشجار لا نهائية.",
+      "id": "mcs-7-6-2-binary-trees-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "كل عدد شجرة",
+      "title_en": "Every number is a tree",
+      "duration": 24,
+      "items": [
+        "خذ الأعداد الصحيحة غير السالبة",
+        "الفرع الأيسر 2n+1 والأيمن 2n+2",
+        "فتحصل على شجرة لا نهائية بلا أوراق"
+      ],
+      "narration": "مثال: نجعل الأشجار هي الأعداد الصحيحة غير السالبة، ونعرف الفرع الأيسر بأنه ضعف العدد زائد واحد، والأيمن بأنه ضعفه زائد اثنين. فنحصل على شجرة ثنائية لا نهائية لا أوراق فيها، تتفرع بلا نهاية.",
+      "id": "mcs-7-6-2-binary-trees-p02",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "kicker": "الحلّ",
+      "kicker_en": "The fix",
+      "title": "امنع المسارات اللانهائية",
+      "title_en": "Forbid infinite paths",
+      "duration": 22,
+      "items": [
+        "المشكلة: مسار لا ينتهي أبدًا",
+        "ومنعها يضمن انتهاء البحث",
+        "ويوقف الدوران واللانهاية"
+      ],
+      "narration": "المشكلة في البنى الدائرية واللانهائية معًا أنها ستكون ذات مسارات لا نهائية قد يلزمك أن تواصل النزول فيها دون أن تنتهي. وبمنع المسارات اللانهائية نضمن أن تنتهي عمليات البحث، ونوقف كل هذه الغرائب.",
+      "id": "mcs-7-6-2-binary-trees-p03",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "التعريف يحتاج قيدًا",
+      "title_en": "The definition needs a fence",
+      "duration": 16,
+      "items": [
+        "التعريف العودي وحده لا يمنع اللانهاية",
+        "فنضيف شرط انتهاء المسارات",
+        "وبذلك تصير الأشجار قابلة للاستعمال"
+      ],
+      "narration": "خلاصة: التعريف العودي وحده لا يمنع اللانهاية، فنضيف شرط انتهاء المسارات. وبذلك تصير الأشجار بنية قابلة للاستعمال، وينتهي كل بحث عليها.",
+      "id": "mcs-7-6-2-binary-trees-p04",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "closing",
+      "id": "mcs-7-6-2-binary-trees-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خصائص الأشجار العودية",
+      "title_en": "Properties of Recursive Trees",
+      "title_px": 78,
+      "byline": "القسم ٧٫٦٫٣",
+      "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-properties-of-recursive-trees/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية خصائص الأشجار العودية.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-binary-trees.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "التعريف يحتاج قيدًا",
-   "title_en": "The definition needs a fence",
-   "duration": 16,
-   "items": [
-    "التعريف العودي وحده لا يمنع اللانهاية",
-    "فنضيف شرط انتهاء المسارات",
-    "وبذلك تصير الأشجار قابلة للاستعمال"
-   ],
-   "narration": "خلاصة: التعريف العودي وحده لا يمنع اللانهاية، فنضيف شرط انتهاء المسارات. وبذلك تصير الأشجار بنية قابلة للاستعمال، وينتهي كل بحث عليها.",
-   "id": "mcs-7-6-2-binary-trees-p04",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
-  },
-  {
-   "template": "closing",
-   "id": "7-6-2-binary-trees-c01",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "خصائص الأشجار العودية",
-   "title_en": "Properties of Recursive Trees",
-   "title_px": 100,
-   "byline": "القسم 7.6.3",
-   "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-properties-of-recursive-trees/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "duration": 10,
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى خصائص الأشجار العودية."
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-binary-trees.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

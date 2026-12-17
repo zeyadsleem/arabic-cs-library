@@ -120,13 +120,13 @@
       "eyebrow_en": "Next",
       "title": "المحمولات",
       "title_en": "Predicates",
-      "title_px": 100,
-      "byline": "الفصل الأول · الجزء الثالث · المحمولات",
+      "title_px": 78,
+      "byline": "القسم ١٫٢",
       "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-predicates/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-      "duration": 4.34,
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية المحمولات.",
       "reveal_at": "auto",
-      "narration": "ننتقل الآن إلى المحمولات."
+      "duration": 12
     }
   ],
   "provenance": {

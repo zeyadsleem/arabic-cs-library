@@ -1,267 +1,267 @@
 {
- "id": "mathematics-for-cs/ch06-state-machines-2",
- "book": "mathematics-for-cs",
- "title": "الصحة الجزئية والانتهاء (Partial correctness and termination)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 6 · State machines, section 6.3 (الفصل السادس: آلات الحالة، القسم ٦٫٣)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-6-2-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "الصحة والانتهاء",
-   "title_en": "Correctness and termination",
-   "title_px": 92,
-   "byline": "الفصل السادس · الجزء الثاني",
-   "lede": "خاصيتان يطلبهما Floyd من كل برنامج: أن تكون نتيجته صحيحة إن جاءت، وأن تأتي دائمًا. ولكل واحدة أداة مختلفة.",
-   "stats": [
+  "id": "mathematics-for-cs/ch06-state-machines-2",
+  "book": "mathematics-for-cs",
+  "title": "الصحة الجزئية والانتهاء (Partial correctness and termination)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 6 · State machines, section 6.3 (الفصل السادس: آلات الحالة، القسم ٦٫٣)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "خاصيتان للبرنامج"
+      "template": "title",
+      "id": "mcs-6-2-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "الصحة والانتهاء",
+      "title_en": "Correctness and termination",
+      "title_px": 92,
+      "byline": "الفصل السادس · الجزء الثاني",
+      "lede": "خاصيتان يطلبهما Floyd من كل برنامج: أن تكون نتيجته صحيحة إن جاءت، وأن تأتي دائمًا. ولكل واحدة أداة مختلفة.",
+      "stats": [
+        {
+          "value": "2",
+          "label": "خاصيتان للبرنامج"
+        },
+        {
+          "value": "log b",
+          "label": "ضربات الرفع السريع"
+        },
+        {
+          "value": "1",
+          "label": "ثابت يكفي للأولى"
+        }
+      ],
+      "narration": "الفصل السادس، الجزء الثاني: الصحة والانتهاء. خاصيتان يطلبهما Floyd من كل برنامج: أن تكون نتيجته صحيحة إن جاءت، وأن تأتي دائمًا.",
+      "reveal_at": "auto",
+      "duration": 13
     },
     {
-     "value": "log b",
-     "label": "ضربات الرفع السريع"
+      "template": "section",
+      "id": "mcs-6-2-p02",
+      "kicker": "الخاصيتان",
+      "kicker_en": "The two properties",
+      "title": "صحيحة، ومنتهية",
+      "title_en": "Correct, and finished",
+      "title_px": 88,
+      "items": [
+        "الصحة الجزئية: النتيجة إن وُجدت تحقّق المطلوب",
+        "والانتهاء: تُنتج العملية قيمة نهائية دائمًا",
+        "والأولى تُبرهن عادةً بمبدأ الثبات",
+        "والثانية بمبدأ الترتيب الجيّد"
+      ],
+      "narration": "الصحة الجزئية تعني أن النتيجة إن وُجدت تحقّق المطلوب. والانتهاء يعني أن تُنتج العملية قيمة نهائية دائمًا، والأولى تُبرهن بمبدأ الثبات والثانية بالترتيب الجيّد.",
+      "reveal_at": "auto",
+      "duration": 15
     },
     {
-     "value": "1",
-     "label": "ثابت يكفي للأولى"
+      "template": "section",
+      "id": "mcs-6-2-p03",
+      "kicker": "لماذا جزئية؟",
+      "kicker_en": "Why partial?",
+      "title": "ليست خطأً جزئيًّا",
+      "title_en": "Not partly wrong",
+      "title_px": 88,
+      "items": [
+        "قد تظنّ الجزئية نقيض الصحة، وليست كذلك",
+        "فالعملية التي لا تنتهي تحسب علاقة جزئية",
+        "أي أنها قد لا تُنتج نتيجة أصلًا",
+        "لكنها حين تُنتجها تكون صحيحة"
+      ],
+      "narration": "قد تظنّ أن الجزئية نقيض الصحة، وليست كذلك. فالعملية التي لا تنتهي تحسب علاقة جزئية: قد لا تُنتج نتيجة أصلًا، لكنها حين تُنتجها تكون صحيحة.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-6-2-p04",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "الرفع السريع إلى الأسّ",
+      "title_en": "Fast exponentiation",
+      "title_px": 88,
+      "items": [
+        "الطريقة الساذجة: b-١ ضربة لحساب a مرفوعًا إلى b",
+        "والرفع السريع يستعمل نحو لوغاريتم b من الضربات",
+        "لأنه ينصّف الأسّ في كل خطوة",
+        "ونتحقّق من صحّته وانتهائه بالآلتين معًا"
+      ],
+      "narration": "الطريقة الساذجة تحتاج b ناقص واحد ضربة. والرفع السريع يستعمل نحو لوغاريتم b ضربة، لأنه ينصّف الأسّ في كل خطوة، ونتحقّق من صحّته وانتهائه بالآلتين.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-6-2-p05",
+      "kicker": "البرنامج",
+      "kicker_en": "The program",
+      "title": "ثلاثة سجلات وحلقة",
+      "title_en": "Three registers and a loop",
+      "title_px": 88,
+      "items": [
+        "نبدأ بالسجلات x و y و z على a و ١ و b",
+        "فإن كان z صفرًا أعِد y وتوقّف",
+        "وإلا فخذ بواقي القسمة على ٢، ثم نصّف z",
+        "وإن كان الباقي ١ فاضرب y في x، ثم ربّع x"
+      ],
+      "narration": "نبدأ بالسجلات x و y و z على a وواحد و b. فإن كان z صفرًا أعِد y وتوقّف، وإلا فنصّف z، وإن كان الباقي واحدًا فاضرب y في x ثم ربّع x.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-6-2-p06",
+      "kicker": "الآلة",
+      "kicker_en": "The machine",
+      "title": "حالة من ثلاثة أعداد",
+      "title_en": "A state of three numbers",
+      "title_px": 88,
+      "items": [
+        "الحالات أثلاث (x,y,z) من الأعداد",
+        "والبداية الثلاث a و ١ و b",
+        "والانتقال يحدّده زوجية z: زوجي أو فردي",
+        "فالآلة حتمية هنا، لكن الحساب نفسه هو الحالة"
+      ],
+      "narration": "الحالات أثلاث من الأعداد، والبداية هي a وواحد و b. والانتقال يحدّده زوجية z: زوجي أو فردي، والحساب نفسه هو الحالة.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-6-2-p07",
+      "kicker": "الثابت",
+      "kicker_en": "The invariant",
+      "title": "z عدد طبيعي و y·x^z = a^b",
+      "title_en": "The invariant that carries the proof",
+      "title_px": 84,
+      "items": [
+        "هذا المحمول صادق على البداية: ١ × a^b = a^b",
+        "وكل انتقال من الانتقالين يحفظه",
+        "فإن كان z زوجيًّا: (x²)^(z/2) = x^z",
+        "وإن كان فرديًّا: xy·(x²)^((z-١)/٢) = y·x^z"
+      ],
+      "narration": "الثابت هو أن z عدد طبيعي وأن y مضروبًا في x مرفوعًا إلى z يساوي a مرفوعًا إلى b. وهو صادق على البداية، وكل انتقال من الانتقالين يحفظه.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-6-2-p08",
+      "eyebrow": "النتيجة",
+      "eyebrow_en": "The payoff",
+      "title": "الصحة الجزئية تتبع",
+      "title_en": "Correctness follows",
+      "title_px": 88,
+      "items": [
+        "البرنامج لا يتوقّف إلا حين z = ٠",
+        "وحينها y = y·x^٠ = a^b",
+        "فالثابت وحده أثبت الصحة الجزئية",
+        "ولم نحتج إلى تتبّع أي تنفيذ بعينه"
+      ],
+      "narration": "البرنامج لا يتوقّف إلا حين يكون z صفرًا، وحينها y يساوي a مرفوعًا إلى b. فالثابت وحده أثبت الصحة الجزئية، من غير تتبّع أي تنفيذ بعينه.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-6-2-p09",
+      "kicker": "الأداة الثانية",
+      "kicker_en": "The second tool",
+      "title": "المتغيّرات المشتقّة",
+      "title_en": "Derived variables",
+      "title_px": 88,
+      "items": [
+        "إسناد قيمة لكل حالة، لا يلزم أن تكون عددًا صحيحًا",
+        "مثل كمية الماء في الجرّتين معًا",
+        "أو الإحداثي الأفقي لموضع الروبوت",
+        "ومتناقص تمامًا معناه: يقلّ مع كل انتقال"
+      ],
+      "narration": "المتغيّر المشتقّ إسناد قيمة لكل حالة، ككمية الماء في الجرّتين أو الإحداثي الأفقي لموضع الروبوت. ومتناقص تمامًا معناه أنه يقلّ مع كل انتقال.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-6-2-p10",
+      "kicker": "مبرهنة",
+      "kicker_en": "The theorem",
+      "title": "كل تنفيذ ينتهي",
+      "title_en": "Every run ends",
+      "title_px": 88,
+      "items": [
+        "إن كان f متناقصًا تمامًا وقيمه في الأعداد الطبيعية",
+        "فطول أي تنفيذ من q لا يتجاوز f(q)",
+        "فأنت تعدّ تنازليًّا من عدد غير سالب",
+        "ولا يمكنك أن تعدّ أكثر منه"
+      ],
+      "narration": "إن كان المتغيّر المتناقص تمامًا يأخذ قيمًا في الأعداد الطبيعية، فطول أي تنفيذ من q لا يتجاوز f من q. فأنت تعدّ تنازليًّا من عدد غير سالب، ولا تعدّ أكثر منه.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "section",
+      "id": "mcs-6-2-p11",
+      "kicker": "التعميم",
+      "kicker_en": "The generalisation",
+      "title": "مجموعات مرتّبة جيّدًا",
+      "title_en": "Well-ordered sets",
+      "title_px": 88,
+      "items": [
+        "يكفي أن يكون مدى المتغيّر مرتّبًا جيّدًا",
+        "فلا متتالية تنازلية لا نهائية فيه",
+        "لكن التناقص غير الصارم لا يضمن الانتهاء",
+        "فقد يبقى المتغيّر ثابتًا إلى الأبد"
+      ],
+      "narration": "يكفي أن يكون مدى المتغيّر مرتّبًا جيّدًا، فلا متتالية تنازلية لا نهائية فيه. لكن التناقص غير الصارم لا يضمن الانتهاء، فقد يبقى المتغيّر ثابتًا إلى الأبد.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "section",
+      "id": "mcs-6-2-p12",
+      "kicker": "مثال حادّ",
+      "kicker_en": "A sharp example",
+      "title": "الروبوت الجنوبي الشرقي",
+      "title_en": "The southeast robot",
+      "title_px": 88,
+      "items": [
+        "يخطو غربًا خطوة، أو جنوبًا مع قفزة شرقية",
+        "ومن (٠٫١) لا حدّ أعلى لعدد خطواته",
+        "لكن المتغيّر y + x/(x+١) يتناقص دائمًا",
+        "في مجموعة مرتّبة جيّدًا، فيتوقّف حتمًا"
+      ],
+      "narration": "روبوت يخطو غربًا خطوة، أو جنوبًا مع قفزة شرقية. ومن موضع قريب لا حدّ أعلى لعدد خطواته، لكن المتغيّر y زائد x على x زائد واحد يتناقص دائمًا، فيتوقّف حتمًا.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "closing",
+      "id": "mcs-6-2-p13",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المتغيّرات المشتقّة",
+      "title_en": "Derived Variables",
+      "title_px": 78,
+      "byline": "القسم ٦٫٣٫٢",
+      "url": "/book/mathematics-for-cs/ch06-state-machines/sec-derived-variables/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية المتغيّرات المشتقّة.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل السادس، الجزء الثاني: الصحة والانتهاء. خاصيتان يطلبهما Floyd من كل برنامج: أن تكون نتيجته صحيحة إن جاءت، وأن تأتي دائمًا.",
-   "reveal_at": "auto",
-   "duration": 13
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch06-state-machines--sec-partial-correctness-and-termination.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-6-2-p02",
-   "kicker": "الخاصيتان",
-   "kicker_en": "The two properties",
-   "title": "صحيحة، ومنتهية",
-   "title_en": "Correct, and finished",
-   "title_px": 88,
-   "items": [
-    "الصحة الجزئية: النتيجة إن وُجدت تحقّق المطلوب",
-    "والانتهاء: تُنتج العملية قيمة نهائية دائمًا",
-    "والأولى تُبرهن عادةً بمبدأ الثبات",
-    "والثانية بمبدأ الترتيب الجيّد"
-   ],
-   "narration": "الصحة الجزئية تعني أن النتيجة إن وُجدت تحقّق المطلوب. والانتهاء يعني أن تُنتج العملية قيمة نهائية دائمًا، والأولى تُبرهن بمبدأ الثبات والثانية بالترتيب الجيّد.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-6-2-p03",
-   "kicker": "لماذا جزئية؟",
-   "kicker_en": "Why partial?",
-   "title": "ليست خطأً جزئيًّا",
-   "title_en": "Not partly wrong",
-   "title_px": 88,
-   "items": [
-    "قد تظنّ الجزئية نقيض الصحة، وليست كذلك",
-    "فالعملية التي لا تنتهي تحسب علاقة جزئية",
-    "أي أنها قد لا تُنتج نتيجة أصلًا",
-    "لكنها حين تُنتجها تكون صحيحة"
-   ],
-   "narration": "قد تظنّ أن الجزئية نقيض الصحة، وليست كذلك. فالعملية التي لا تنتهي تحسب علاقة جزئية: قد لا تُنتج نتيجة أصلًا، لكنها حين تُنتجها تكون صحيحة.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-6-2-p04",
-   "kicker": "المثال",
-   "kicker_en": "The example",
-   "title": "الرفع السريع إلى الأسّ",
-   "title_en": "Fast exponentiation",
-   "title_px": 88,
-   "items": [
-    "الطريقة الساذجة: b-١ ضربة لحساب a مرفوعًا إلى b",
-    "والرفع السريع يستعمل نحو لوغاريتم b من الضربات",
-    "لأنه ينصّف الأسّ في كل خطوة",
-    "ونتحقّق من صحّته وانتهائه بالآلتين معًا"
-   ],
-   "narration": "الطريقة الساذجة تحتاج b ناقص واحد ضربة. والرفع السريع يستعمل نحو لوغاريتم b ضربة، لأنه ينصّف الأسّ في كل خطوة، ونتحقّق من صحّته وانتهائه بالآلتين.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-6-2-p05",
-   "kicker": "البرنامج",
-   "kicker_en": "The program",
-   "title": "ثلاثة سجلات وحلقة",
-   "title_en": "Three registers and a loop",
-   "title_px": 88,
-   "items": [
-    "نبدأ بالسجلات x و y و z على a و ١ و b",
-    "فإن كان z صفرًا أعِد y وتوقّف",
-    "وإلا فخذ بواقي القسمة على ٢، ثم نصّف z",
-    "وإن كان الباقي ١ فاضرب y في x، ثم ربّع x"
-   ],
-   "narration": "نبدأ بالسجلات x و y و z على a وواحد و b. فإن كان z صفرًا أعِد y وتوقّف، وإلا فنصّف z، وإن كان الباقي واحدًا فاضرب y في x ثم ربّع x.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-6-2-p06",
-   "kicker": "الآلة",
-   "kicker_en": "The machine",
-   "title": "حالة من ثلاثة أعداد",
-   "title_en": "A state of three numbers",
-   "title_px": 88,
-   "items": [
-    "الحالات أثلاث (x,y,z) من الأعداد",
-    "والبداية الثلاث a و ١ و b",
-    "والانتقال يحدّده زوجية z: زوجي أو فردي",
-    "فالآلة حتمية هنا، لكن الحساب نفسه هو الحالة"
-   ],
-   "narration": "الحالات أثلاث من الأعداد، والبداية هي a وواحد و b. والانتقال يحدّده زوجية z: زوجي أو فردي، والحساب نفسه هو الحالة.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-6-2-p07",
-   "kicker": "الثابت",
-   "kicker_en": "The invariant",
-   "title": "z عدد طبيعي و y·x^z = a^b",
-   "title_en": "The invariant that carries the proof",
-   "title_px": 84,
-   "items": [
-    "هذا المحمول صادق على البداية: ١ × a^b = a^b",
-    "وكل انتقال من الانتقالين يحفظه",
-    "فإن كان z زوجيًّا: (x²)^(z/2) = x^z",
-    "وإن كان فرديًّا: xy·(x²)^((z-١)/٢) = y·x^z"
-   ],
-   "narration": "الثابت هو أن z عدد طبيعي وأن y مضروبًا في x مرفوعًا إلى z يساوي a مرفوعًا إلى b. وهو صادق على البداية، وكل انتقال من الانتقالين يحفظه.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-6-2-p08",
-   "eyebrow": "النتيجة",
-   "eyebrow_en": "The payoff",
-   "title": "الصحة الجزئية تتبع",
-   "title_en": "Correctness follows",
-   "title_px": 88,
-   "items": [
-    "البرنامج لا يتوقّف إلا حين z = ٠",
-    "وحينها y = y·x^٠ = a^b",
-    "فالثابت وحده أثبت الصحة الجزئية",
-    "ولم نحتج إلى تتبّع أي تنفيذ بعينه"
-   ],
-   "narration": "البرنامج لا يتوقّف إلا حين يكون z صفرًا، وحينها y يساوي a مرفوعًا إلى b. فالثابت وحده أثبت الصحة الجزئية، من غير تتبّع أي تنفيذ بعينه.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-6-2-p09",
-   "kicker": "الأداة الثانية",
-   "kicker_en": "The second tool",
-   "title": "المتغيّرات المشتقّة",
-   "title_en": "Derived variables",
-   "title_px": 88,
-   "items": [
-    "إسناد قيمة لكل حالة، لا يلزم أن تكون عددًا صحيحًا",
-    "مثل كمية الماء في الجرّتين معًا",
-    "أو الإحداثي الأفقي لموضع الروبوت",
-    "ومتناقص تمامًا معناه: يقلّ مع كل انتقال"
-   ],
-   "narration": "المتغيّر المشتقّ إسناد قيمة لكل حالة، ككمية الماء في الجرّتين أو الإحداثي الأفقي لموضع الروبوت. ومتناقص تمامًا معناه أنه يقلّ مع كل انتقال.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-6-2-p10",
-   "kicker": "مبرهنة",
-   "kicker_en": "The theorem",
-   "title": "كل تنفيذ ينتهي",
-   "title_en": "Every run ends",
-   "title_px": 88,
-   "items": [
-    "إن كان f متناقصًا تمامًا وقيمه في الأعداد الطبيعية",
-    "فطول أي تنفيذ من q لا يتجاوز f(q)",
-    "فأنت تعدّ تنازليًّا من عدد غير سالب",
-    "ولا يمكنك أن تعدّ أكثر منه"
-   ],
-   "narration": "إن كان المتغيّر المتناقص تمامًا يأخذ قيمًا في الأعداد الطبيعية، فطول أي تنفيذ من q لا يتجاوز f من q. فأنت تعدّ تنازليًّا من عدد غير سالب، ولا تعدّ أكثر منه.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-6-2-p11",
-   "kicker": "التعميم",
-   "kicker_en": "The generalisation",
-   "title": "مجموعات مرتّبة جيّدًا",
-   "title_en": "Well-ordered sets",
-   "title_px": 88,
-   "items": [
-    "يكفي أن يكون مدى المتغيّر مرتّبًا جيّدًا",
-    "فلا متتالية تنازلية لا نهائية فيه",
-    "لكن التناقص غير الصارم لا يضمن الانتهاء",
-    "فقد يبقى المتغيّر ثابتًا إلى الأبد"
-   ],
-   "narration": "يكفي أن يكون مدى المتغيّر مرتّبًا جيّدًا، فلا متتالية تنازلية لا نهائية فيه. لكن التناقص غير الصارم لا يضمن الانتهاء، فقد يبقى المتغيّر ثابتًا إلى الأبد.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-6-2-p12",
-   "kicker": "مثال حادّ",
-   "kicker_en": "A sharp example",
-   "title": "الروبوت الجنوبي الشرقي",
-   "title_en": "The southeast robot",
-   "title_px": 88,
-   "items": [
-    "يخطو غربًا خطوة، أو جنوبًا مع قفزة شرقية",
-    "ومن (٠٫١) لا حدّ أعلى لعدد خطواته",
-    "لكن المتغيّر y + x/(x+١) يتناقص دائمًا",
-    "في مجموعة مرتّبة جيّدًا، فيتوقّف حتمًا"
-   ],
-   "narration": "روبوت يخطو غربًا خطوة، أو جنوبًا مع قفزة شرقية. ومن موضع قريب لا حدّ أعلى لعدد خطواته، لكن المتغيّر y زائد x على x زائد واحد يتناقص دائمًا، فيتوقّف حتمًا.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "closing",
-   "id": "mcs-6-2-p13",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مسألة الزواج المستقرّ",
-   "title_en": "The stable marriage problem",
-   "title_px": 84,
-   "byline": "الفصل السادس · الجزء الثالث · الزواج المستقرّ",
-   "url": "/book/mathematics-for-cs/ch06-state-machines/sec-the-stable-marriage-problem/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "narration": "صار عندك برهانان: ثابت للصحة، ومتغيّر متناقص للانتهاء. والجزء التالي يستعملهما في مسألة مطابقة، حيث يُبنى الزواج المستقرّ يومًا بعد يوم.",
-   "reveal_at": "auto",
-   "duration": 13
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch06-state-machines--sec-partial-correctness-and-termination.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

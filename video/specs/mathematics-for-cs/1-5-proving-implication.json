@@ -96,18 +96,18 @@
     },
     {
       "template": "closing",
-      "id": "mcs-1-5-p05",
+      "id": "mcs-1-5-proving-implication-p05",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "إثبات «إذا وفقط إذا»",
-      "title_en": "Proving an If and Only If",
-      "title_px": 100,
-      "byline": "الفصل الأول · الجزء السابع · إذا وفقط إذا",
+      "title_en": "Proving an “If and Only If”",
+      "title_px": 78,
+      "byline": "القسم ١٫٦",
       "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proving-iff/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-      "duration": 10,
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية إثبات «إذا وفقط إذا».",
       "reveal_at": "auto",
-      "narration": "ننتقل الآن إلى إثبات «إذا وفقط إذا»."
+      "duration": 12
     }
   ],
   "provenance": {

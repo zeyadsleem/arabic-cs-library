@@ -1,117 +1,117 @@
 {
- "id": "mathematics-for-cs/3-5-sat-problem",
- "book": "mathematics-for-cs",
- "title": "The SAT Problem (مسألة SAT)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 3 · Logical Formulas (الفصل الثالث: الصيغ المنطقية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.197
- },
- "scenes": [
-  {
-   "kicker": "القسم 3.5 · الفصل 3",
-   "title": "مسألة SAT",
-   "title_en": "The SAT Problem",
-   "title_px": 104,
-   "item_px": 36,
-   "item_pad": 22,
-   "duration": 22,
-   "items": [
-    "هل الصيغة قابلة للإرضاء؟",
-    "المسألة العامة تُسمّى SAT",
-    "وجدول الصدق يغرق سريعًا"
-   ],
-   "narration": "تحديد ما إذا كانت مقولة معقدة قابلة للإرضاء ليس سهلًا، والمسألة العامة تسمى SAT. وأحد الأساليب جدول صدق، لكنه يغرق سريعًا، لأن الجداول تنمو نموًا أسيًا.",
-   "id": "mcs-3-5-sat-problem-p01",
-   "template": "section",
-   "reveal_at": "auto"
+  "id": "mathematics-for-cs/3-5-sat-problem",
+  "book": "mathematics-for-cs",
+  "title": "The SAT Problem (مسألة SAT)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 3 · Logical Formulas (الفصل الثالث: الصيغ المنطقية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "kicker": "السؤال المفتوح",
-   "kicker_en": "The open question",
-   "title": "هل توجد طريقة أسرع؟",
-   "title_en": "Is there a fast algorithm",
-   "duration": 24,
-   "items": [
-    "هل يوجد إجراء كثير الحدود؟",
-    "بدلًا من النمو الأُسّي 2^n",
-    "لا أحد يعرف"
-   ],
-   "narration": "فهل ثم إجراء عبقري يحدد SAT في عدد خطوات كثير الحدود بدلًا من النمو الأسي؟ لا أحد يعرف، والكثير جدًا معلق على الجواب.",
-   "id": "mcs-3-5-sat-problem-p02",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.197
   },
-  {
-   "kicker": "لماذا يهمّ",
-   "kicker_en": "Why it matters",
-   "title": "حلٌّ يغيّر العالم",
-   "title_en": "A world-changing answer",
-   "duration": 24,
-   "items": [
-    "يحلّ فورًا مسائل الجدولة والتوجيه والدارات",
-    "ويفكّ التشفير: الإنترنت يصير غير آمن",
-    "ولهذا يُنتظر الجواب بقلق"
-   ],
-   "narration": "وحل كفؤ لـSAT يستلزم حلولًا كفؤة لمسائل الجدولة والتوجيه وتوزيع الموارد. لكنه يحدث فوضى أيضًا: فك تشفير الرسائل يصير سهلًا، فتصير المعاملات المالية غير آمنة.",
-   "id": "mcs-3-5-sat-problem-p03",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "scenes": [
+    {
+      "kicker": "القسم 3.5 · الفصل 3",
+      "title": "مسألة SAT",
+      "title_en": "The SAT Problem",
+      "title_px": 104,
+      "item_px": 36,
+      "item_pad": 22,
+      "duration": 22,
+      "items": [
+        "هل الصيغة قابلة للإرضاء؟",
+        "المسألة العامة تُسمّى SAT",
+        "وجدول الصدق يغرق سريعًا"
+      ],
+      "narration": "تحديد ما إذا كانت مقولة معقدة قابلة للإرضاء ليس سهلًا، والمسألة العامة تسمى SAT. وأحد الأساليب جدول صدق، لكنه يغرق سريعًا، لأن الجداول تنمو نموًا أسيًا.",
+      "id": "mcs-3-5-sat-problem-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "السؤال المفتوح",
+      "kicker_en": "The open question",
+      "title": "هل توجد طريقة أسرع؟",
+      "title_en": "Is there a fast algorithm",
+      "duration": 24,
+      "items": [
+        "هل يوجد إجراء كثير الحدود؟",
+        "بدلًا من النمو الأُسّي 2^n",
+        "لا أحد يعرف"
+      ],
+      "narration": "فهل ثم إجراء عبقري يحدد SAT في عدد خطوات كثير الحدود بدلًا من النمو الأسي؟ لا أحد يعرف، والكثير جدًا معلق على الجواب.",
+      "id": "mcs-3-5-sat-problem-p02",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "kicker": "لماذا يهمّ",
+      "kicker_en": "Why it matters",
+      "title": "حلٌّ يغيّر العالم",
+      "title_en": "A world-changing answer",
+      "duration": 24,
+      "items": [
+        "يحلّ فورًا مسائل الجدولة والتوجيه والدارات",
+        "ويفكّ التشفير: الإنترنت يصير غير آمن",
+        "ولهذا يُنتظر الجواب بقلق"
+      ],
+      "narration": "وحل كفؤ لـSAT يستلزم حلولًا كفؤة لمسائل الجدولة والتوجيه وتوزيع الموارد. لكنه يحدث فوضى أيضًا: فك تشفير الرسائل يصير سهلًا، فتصير المعاملات المالية غير آمنة.",
+      "id": "mcs-3-5-sat-problem-p03",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "أهم مسألة مفتوحة",
+      "title_en": "The open problem",
+      "duration": 18,
+      "items": [
+        "SAT: هل الصيغة قابلة للإرضاء؟",
+        "الأساليب الساذجة أسّية",
+        "وحلّالات SAT العملية تعمل جيدًا"
+      ],
+      "narration": "لكن حدث تقدم مثير في حلالات SAT العملية، مثل التحقق من الدارات الرقمية. أما السؤال النظري فما زال مفتوحًا، وهو أهم مسألة مفتوحة في علوم الحاسوب.",
+      "id": "mcs-3-5-sat-problem-p04",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "closing",
+      "id": "mcs-3-5-sat-problem-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الصيغ المحمولية",
+      "title_en": "Predicate Formulas",
+      "title_px": 78,
+      "byline": "القسم ٣٫٦",
+      "url": "/book/mathematics-for-cs/ch03-logical-formulas/sec-predicate-formulas/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية الصيغ المحمولية.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch03-logical-formulas--sec-sat-problem.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "أهم مسألة مفتوحة",
-   "title_en": "The open problem",
-   "duration": 18,
-   "items": [
-    "SAT: هل الصيغة قابلة للإرضاء؟",
-    "الأساليب الساذجة أسّية",
-    "وحلّالات SAT العملية تعمل جيدًا"
-   ],
-   "narration": "لكن حدث تقدم مثير في حلالات SAT العملية، مثل التحقق من الدارات الرقمية. أما السؤال النظري فما زال مفتوحًا، وهو أهم مسألة مفتوحة في علوم الحاسوب.",
-   "id": "mcs-3-5-sat-problem-p04",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
-  },
-  {
-   "template": "closing",
-   "id": "mcs-3-5-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الصيغ المحمولية",
-   "title_en": "Predicate Formulas",
-   "title_px": 100,
-   "byline": "القسم 3.6",
-   "url": "/book/mathematics-for-cs/ch03-logical-formulas/sec-predicate-formulas/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-   "duration": 10,
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى الصيغ المحمولية."
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch03-logical-formulas--sec-sat-problem.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

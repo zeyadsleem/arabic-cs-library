@@ -1,214 +1,214 @@
 {
- "id": "mathematics-for-cs/ch12-simple-graphs-2",
- "book": "mathematics-for-cs",
- "title": "التلوين والاتصال (Coloring and connectivity)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 12 · section 12.6 (الفصل الثاني عشر · القسم ١٢٫٦)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.48
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-12-2-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "التلوين والاتصال",
-   "title_en": "Coloring and connectivity",
-   "title_px": 84,
-   "byline": "الفصل الثاني عشر · الجزء الثاني",
-   "lede": "الحافة قد تعني تعارضًا، فيصير التلوين جدولة. ثم نسأل سؤالًا أبسط: هل الرسم متصل أصلًا، ومن كم قطعة؟",
-   "stats": [
+  "id": "mathematics-for-cs/ch12-simple-graphs-2",
+  "book": "mathematics-for-cs",
+  "title": "التلوين والاتصال (Coloring and connectivity)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 12 · section 12.6 (الفصل الثاني عشر · القسم ١٢٫٦)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.48
+  },
+  "scenes": [
     {
-     "value": "2",
-     "label": "لونان للتجزئة الثنائية"
+      "template": "title",
+      "id": "mcs-12-2-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "التلوين والاتصال",
+      "title_en": "Coloring and connectivity",
+      "title_px": 84,
+      "byline": "الفصل الثاني عشر · الجزء الثاني",
+      "lede": "الحافة قد تعني تعارضًا، فيصير التلوين جدولة. ثم نسأل سؤالًا أبسط: هل الرسم متصل أصلًا، ومن كم قطعة؟",
+      "stats": [
+        {
+          "value": "2",
+          "label": "لونان للتجزئة الثنائية"
+        },
+        {
+          "value": "1",
+          "label": "مسار يكفي للاتصال"
+        },
+        {
+          "value": "0",
+          "label": "حافة بين كتلتين"
+        }
+      ],
+      "narration": "الفصل الثاني عشر، الجزء الثاني: التلوين والاتصال. الحافة قد تعني تعارضًا فيصير التلوين جدولة، ثم نسأل سؤالًا أبسط: هل الرسم متصل أصلًا، ومن كم قطعة؟",
+      "reveal_at": "auto",
+      "duration": 14
     },
     {
-     "value": "1",
-     "label": "مسار يكفي للاتصال"
+      "template": "section",
+      "id": "mcs-12-2-p02",
+      "kicker": "المسألة",
+      "kicker_en": "The problem",
+      "title": "جدولة الامتحانات",
+      "title_en": "Scheduling exams",
+      "title_px": 88,
+      "items": [
+        "كل مقرّر رأس، والحافة تعارض بين مقرّرين",
+        "فالمقرّران المتعارضان لا يكونان في وقت واحد",
+        "والمطلوب أقلّ عدد من الأوقات",
+        "وهذا هو تلوين الرؤوس بالألوان نفسها"
+      ],
+      "narration": "كل مقرّر رأس، والحافة تعارض بين مقرّرين، فالمقرّران المتعارضان لا يكونان في وقت واحد. والمطلوب أقلّ عدد من الأوقات، وهذا هو تلوين الرؤوس.",
+      "reveal_at": "auto",
+      "duration": 13
     },
     {
-     "value": "0",
-     "label": "حافة بين كتلتين"
+      "template": "section",
+      "id": "mcs-12-2-p03",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "التلوين",
+      "title_en": "Coloring",
+      "title_px": 92,
+      "items": [
+        "تلوين الرسم إسناد لون لكل رأس",
+        "بحيث لا يتشارك طرفا حافة لونًا",
+        "والعدد اللوني أصغر عدد ألوان يكفي",
+        "وحسابه صعب عمومًا، لكن حدوده مفيدة"
+      ],
+      "narration": "تلوين الرسم إسناد لون لكل رأس بحيث لا يتشارك طرفا حافة لونًا. والعدد اللوني أصغر عدد ألوان يكفي، وحسابه صعب عمومًا لكن حدوده مفيدة.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-12-2-p04",
+      "eyebrow": "حدّ بسيط",
+      "eyebrow_en": "A simple bound",
+      "title": "درجة أكبر زائد واحد",
+      "title_en": "Degree plus one",
+      "title_px": 84,
+      "items": [
+        "رسم أعلى درجة فيه d يمكن تلوينه بـ d + 1 لونًا",
+        "بلون لكل رأس بالترتيب، مع تجنّب ألوان جيرانه",
+        "فللرأس d جارًا على الأكثر، ويبقى لون متاح",
+        "فهذا الحدّ يضمن وجود تلوين دائمًا"
+      ],
+      "narration": "رسم أعلى درجة فيه d يمكن تلوينه بـ d زائد واحد لونًا. بلون لكل رأس بالترتيب مع تجنّب ألوان جيرانه، فللرأس d جارًا على الأكثر ويبقى لون متاح.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-2-p05",
+      "kicker": "حالة خاصة",
+      "kicker_en": "A special case",
+      "title": "ثنائي التجزئة",
+      "title_en": "Bipartite",
+      "title_px": 88,
+      "items": [
+        "الرسم ثنائي التجزئة إن انقسمت رؤوسه إلى كتلتين",
+        "وكل حافة بين الكتلتين لا داخلهما",
+        "فرسم الجنس في أمريكا من هذا النوع",
+        "وهو قابل للتلوين بلونين"
+      ],
+      "narration": "الرسم ثنائي التجزئة إن انقسمت رؤوسه إلى كتلتين، وكل حافة بين الكتلتين لا داخلهما. فرسم الجنس في أمريكا من هذا النوع، وهو قابل للتلوين بلونين.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-2-p06",
+      "kicker": "المطابقة",
+      "kicker_en": "Matching",
+      "title": "أزواج بلا تكرار",
+      "title_en": "Pairs without repeats",
+      "title_px": 88,
+      "items": [
+        "المطابقة مجموعة حواف لا تشترك في رأس",
+        "فكل رأس في حافة واحدة على الأكثر",
+        "والمطلوب أحيانًا مطابقة تغطّي كل الرؤوس",
+        "وهذه مسألة عملية في التوزيع والإسناد"
+      ],
+      "narration": "المطابقة مجموعة حواف لا تشترك في رأس، فكل رأس في حافة واحدة على الأكثر. والمطلوب أحيانًا مطابقة تغطّي كل الرؤوس، وهذه مسألة عملية في التوزيع والإسناد.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-2-p07",
+      "kicker": "الاتصال",
+      "kicker_en": "Connectivity",
+      "title": "رأسان متصلان",
+      "title_en": "Two connected vertices",
+      "title_px": 88,
+      "items": [
+        "رأسان متصلان إن وُجد مسار بينهما",
+        "وكل رأس متصل بنفسه بمسار طوله صفر",
+        "والرسم متصل إن كان كل زوج متصلًا",
+        "وإلا فهو عدّة قطع منفصلة"
+      ],
+      "narration": "رأسان متصلان إن وُجد مسار بينهما، وكل رأس متصل بنفسه بمسار طوله صفر. والرسم متصل إن كان كل زوج متصلًا، وإلا فهو عدّة قطع منفصلة.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-2-p08",
+      "kicker": "المركّبات",
+      "kicker_en": "Components",
+      "title": "المركّبات المتصلة",
+      "title_en": "Connected components",
+      "title_px": 88,
+      "items": [
+        "المركّبة المتصلة أكبر مجموعة رؤوس مترابطة",
+        "ولا حافة بين مركّبتين مختلفتين",
+        "فالاتصال علاقة تكافؤ على الرؤوس",
+        "وأصنافها هي المركّبات"
+      ],
+      "narration": "المركّبة المتصلة أكبر مجموعة رؤوس مترابطة، ولا حافة بين مركّبتين مختلفتين. فالاتصال علاقة تكافؤ على الرؤوس، وأصنافها هي المركّبات.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-2-p09",
+      "kicker": "الفائدة",
+      "kicker_en": "The use",
+      "title": "لماذا يهمّ عدد القطع؟",
+      "title_en": "Why components matter",
+      "title_px": 84,
+      "items": [
+        "رسم متصل من k قطعة يحتاج k ناقص واحد حافة ليصل",
+        "فعدد القطع يقيس كم ينقص الشبكة",
+        "ومن هنا يبدأ برهان وجود الأشجار",
+        "ويُبنى عليه مبدأ الحذف والإضافة"
+      ],
+      "narration": "رسم متصل من k قطعة يحتاج k ناقص واحد حافة ليصل. فعدد القطع يقيس كم ينقص الشبكة، ومن هنا يبدأ برهان وجود الأشجار.",
+      "reveal_at": "auto",
+      "duration": 11
+    },
+    {
+      "template": "closing",
+      "id": "mcs-12-2-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المشي في الرسوم البيانية البسيطة",
+      "title_en": "Walks in Simple Graphs",
+      "title_px": 78,
+      "byline": "القسم ١٢٫٧",
+      "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-walks-in-simple-graphs/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية المشي في الرسوم البيانية البسيطة.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل الثاني عشر، الجزء الثاني: التلوين والاتصال. الحافة قد تعني تعارضًا فيصير التلوين جدولة، ثم نسأل سؤالًا أبسط: هل الرسم متصل أصلًا، ومن كم قطعة؟",
-   "reveal_at": "auto",
-   "duration": 14
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-coloring.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-12-2-p02",
-   "kicker": "المسألة",
-   "kicker_en": "The problem",
-   "title": "جدولة الامتحانات",
-   "title_en": "Scheduling exams",
-   "title_px": 88,
-   "items": [
-    "كل مقرّر رأس، والحافة تعارض بين مقرّرين",
-    "فالمقرّران المتعارضان لا يكونان في وقت واحد",
-    "والمطلوب أقلّ عدد من الأوقات",
-    "وهذا هو تلوين الرؤوس بالألوان نفسها"
-   ],
-   "narration": "كل مقرّر رأس، والحافة تعارض بين مقرّرين، فالمقرّران المتعارضان لا يكونان في وقت واحد. والمطلوب أقلّ عدد من الأوقات، وهذا هو تلوين الرؤوس.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-2-p03",
-   "kicker": "التعريف",
-   "kicker_en": "The definition",
-   "title": "التلوين",
-   "title_en": "Coloring",
-   "title_px": 92,
-   "items": [
-    "تلوين الرسم إسناد لون لكل رأس",
-    "بحيث لا يتشارك طرفا حافة لونًا",
-    "والعدد اللوني أصغر عدد ألوان يكفي",
-    "وحسابه صعب عمومًا، لكن حدوده مفيدة"
-   ],
-   "narration": "تلوين الرسم إسناد لون لكل رأس بحيث لا يتشارك طرفا حافة لونًا. والعدد اللوني أصغر عدد ألوان يكفي، وحسابه صعب عمومًا لكن حدوده مفيدة.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-12-2-p04",
-   "eyebrow": "حدّ بسيط",
-   "eyebrow_en": "A simple bound",
-   "title": "درجة أكبر زائد واحد",
-   "title_en": "Degree plus one",
-   "title_px": 84,
-   "items": [
-    "رسم أعلى درجة فيه d يمكن تلوينه بـ d + 1 لونًا",
-    "بلون لكل رأس بالترتيب، مع تجنّب ألوان جيرانه",
-    "فللرأس d جارًا على الأكثر، ويبقى لون متاح",
-    "فهذا الحدّ يضمن وجود تلوين دائمًا"
-   ],
-   "narration": "رسم أعلى درجة فيه d يمكن تلوينه بـ d زائد واحد لونًا. بلون لكل رأس بالترتيب مع تجنّب ألوان جيرانه، فللرأس d جارًا على الأكثر ويبقى لون متاح.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-2-p05",
-   "kicker": "حالة خاصة",
-   "kicker_en": "A special case",
-   "title": "ثنائي التجزئة",
-   "title_en": "Bipartite",
-   "title_px": 88,
-   "items": [
-    "الرسم ثنائي التجزئة إن انقسمت رؤوسه إلى كتلتين",
-    "وكل حافة بين الكتلتين لا داخلهما",
-    "فرسم الجنس في أمريكا من هذا النوع",
-    "وهو قابل للتلوين بلونين"
-   ],
-   "narration": "الرسم ثنائي التجزئة إن انقسمت رؤوسه إلى كتلتين، وكل حافة بين الكتلتين لا داخلهما. فرسم الجنس في أمريكا من هذا النوع، وهو قابل للتلوين بلونين.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-2-p06",
-   "kicker": "المطابقة",
-   "kicker_en": "Matching",
-   "title": "أزواج بلا تكرار",
-   "title_en": "Pairs without repeats",
-   "title_px": 88,
-   "items": [
-    "المطابقة مجموعة حواف لا تشترك في رأس",
-    "فكل رأس في حافة واحدة على الأكثر",
-    "والمطلوب أحيانًا مطابقة تغطّي كل الرؤوس",
-    "وهذه مسألة عملية في التوزيع والإسناد"
-   ],
-   "narration": "المطابقة مجموعة حواف لا تشترك في رأس، فكل رأس في حافة واحدة على الأكثر. والمطلوب أحيانًا مطابقة تغطّي كل الرؤوس، وهذه مسألة عملية في التوزيع والإسناد.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-2-p07",
-   "kicker": "الاتصال",
-   "kicker_en": "Connectivity",
-   "title": "رأسان متصلان",
-   "title_en": "Two connected vertices",
-   "title_px": 88,
-   "items": [
-    "رأسان متصلان إن وُجد مسار بينهما",
-    "وكل رأس متصل بنفسه بمسار طوله صفر",
-    "والرسم متصل إن كان كل زوج متصلًا",
-    "وإلا فهو عدّة قطع منفصلة"
-   ],
-   "narration": "رأسان متصلان إن وُجد مسار بينهما، وكل رأس متصل بنفسه بمسار طوله صفر. والرسم متصل إن كان كل زوج متصلًا، وإلا فهو عدّة قطع منفصلة.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-2-p08",
-   "kicker": "المركّبات",
-   "kicker_en": "Components",
-   "title": "المركّبات المتصلة",
-   "title_en": "Connected components",
-   "title_px": 88,
-   "items": [
-    "المركّبة المتصلة أكبر مجموعة رؤوس مترابطة",
-    "ولا حافة بين مركّبتين مختلفتين",
-    "فالاتصال علاقة تكافؤ على الرؤوس",
-    "وأصنافها هي المركّبات"
-   ],
-   "narration": "المركّبة المتصلة أكبر مجموعة رؤوس مترابطة، ولا حافة بين مركّبتين مختلفتين. فالاتصال علاقة تكافؤ على الرؤوس، وأصنافها هي المركّبات.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-2-p09",
-   "kicker": "الفائدة",
-   "kicker_en": "The use",
-   "title": "لماذا يهمّ عدد القطع؟",
-   "title_en": "Why components matter",
-   "title_px": 84,
-   "items": [
-    "رسم متصل من k قطعة يحتاج k ناقص واحد حافة ليصل",
-    "فعدد القطع يقيس كم ينقص الشبكة",
-    "ومن هنا يبدأ برهان وجود الأشجار",
-    "ويُبنى عليه مبدأ الحذف والإضافة"
-   ],
-   "narration": "رسم متصل من k قطعة يحتاج k ناقص واحد حافة ليصل. فعدد القطع يقيس كم ينقص الشبكة، ومن هنا يبدأ برهان وجود الأشجار.",
-   "reveal_at": "auto",
-   "duration": 11
-  },
-  {
-   "template": "closing",
-   "id": "mcs-12-2-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الغابات والأشجار",
-   "title_en": "Forests & Trees",
-   "title_px": 92,
-   "byline": "القسم ١٢٫١١",
-   "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-forests-and-trees/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "narration": "صار عندك تلوينًا وجدولة، واتصالًا وقطعًا. والجزء التالي يأخذ أبسط الرسوم وأهمّها: رسم متصل بلا دورة، أي شجرة.",
-   "reveal_at": "auto",
-   "duration": 11
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-coloring.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

@@ -1,232 +1,232 @@
 {
- "id": "mathematics-for-cs/ch10-directed-graphs-2",
- "book": "mathematics-for-cs",
- "title": "الترتيبات الجزئية والخطية (Partial and linear orders)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 10 · section 10.6 (الفصل العاشر · القسم ١٠٫٦)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.447
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-10-2-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "الترتيبات",
-   "title_en": "Orders",
-   "title_px": 88,
-   "byline": "الفصل العاشر · الجزء الثاني",
-   "lede": "رسم بلا دورات هو جدول أعمال. ومن خواص علاقته تخرج فكرة الترتيب الجزئي، ثم الخطي، ثم ترتيب الجداء.",
-   "stats": [
+  "id": "mathematics-for-cs/ch10-directed-graphs-2",
+  "book": "mathematics-for-cs",
+  "title": "الترتيبات الجزئية والخطية (Partial and linear orders)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 10 · section 10.6 (الفصل العاشر · القسم ١٠٫٦)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.447
+  },
+  "scenes": [
     {
-     "value": "3",
-     "label": "خصائص تصنع ترتيبًا"
+      "template": "title",
+      "id": "mcs-10-2-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "الترتيبات",
+      "title_en": "Orders",
+      "title_px": 88,
+      "byline": "الفصل العاشر · الجزء الثاني",
+      "lede": "رسم بلا دورات هو جدول أعمال. ومن خواص علاقته تخرج فكرة الترتيب الجزئي، ثم الخطي، ثم ترتيب الجداء.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "خصائص تصنع ترتيبًا"
+        },
+        {
+          "value": "0",
+          "label": "دورات مسموحة"
+        },
+        {
+          "value": "2",
+          "label": "نوعا ترتيب: جزئي وخطي"
+        }
+      ],
+      "narration": "الفصل العاشر، الجزء الثاني: الترتيبات. رسم بلا دورات هو جدول أعمال، ومن خواص علاقته تخرج فكرة الترتيب الجزئي، ثم الخطي، ثم ترتيب الجداء.",
+      "reveal_at": "auto",
+      "duration": 13
     },
     {
-     "value": "0",
-     "label": "دورات مسموحة"
+      "template": "section",
+      "id": "mcs-10-2-p02",
+      "kicker": "مثال",
+      "kicker_en": "An example",
+      "title": "متطلّبات المقرّرات",
+      "title_en": "Course prerequisites",
+      "title_px": 88,
+      "items": [
+        "السهم من مقرّر إلى آخر يعني أنه متطلّب مباشر له",
+        "وقبل دراسة مقرّر عليك دراسة متطلّباته ومتطلّباتها",
+        "فعلاقة «يجب أن يُنجَز قبل» هي المشي الموجب",
+        "وهي علاقة على المقرّرات لا على أسمائها"
+      ],
+      "narration": "السهم من مقرّر إلى آخر يعني أنه متطلّب مباشر له. وقبل دراسة مقرّر عليك دراسة متطلّباته ومتطلّباتها، فعلاقة «يجب أن يُنجَز قبل» هي المشي الموجب.",
+      "reveal_at": "auto",
+      "duration": 14
     },
     {
-     "value": "2",
-     "label": "نوعا ترتيب: جزئي وخطي"
+      "template": "section",
+      "id": "mcs-10-2-p03",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "title": "لا مشي مغلق",
+      "title_en": "No closed walk",
+      "title_px": 88,
+      "items": [
+        "لو حوى رسم المتطلّبات مشيًا مغلقًا موجبًا",
+        "لما تخرّج أحد أبدًا",
+        "فلا بدّ أن يخلو الرسم من الدورات",
+        "وهذا هو الرسم اللادوري"
+      ],
+      "narration": "لو حوى رسم المتطلّبات مشيًا مغلقًا موجبًا لما تخرّج أحد أبدًا. فلا بدّ أن يخلو الرسم من الدورات، وهذا هو الرسم اللادوري.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-2-p04",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "DAG",
+      "title_en": "Directed acyclic graph",
+      "title_px": 92,
+      "items": [
+        "الرسم اللادوري رسم موجّه لا يحوي دورة",
+        "أي لا مسار موجب يعود إلى بدايته",
+        "وأي ترتيب أعمال بلا تكرار يعطي رسمًا لادوريًّا",
+        "فالجدولة والترتيب وجهان لشيء واحد"
+      ],
+      "narration": "الرسم اللادوري رسم موجّه لا يحوي دورة، أي لا مسار موجب يعود إلى بدايته. وأي ترتيب أعمال بلا تكرار يعطي رسمًا لادوريًّا، فالجدولة والترتيب وجهان لشيء واحد.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-2-p05",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "التعدّي",
+      "title_en": "Transitivity",
+      "title_px": 92,
+      "items": [
+        "إن كان a قبل b و b قبل c فـ a قبل c",
+        "وهذه خاصية التعدّي",
+        "وعلاقتا المشي في أي رسم موجّه متعدّيتان",
+        "لأن المشي الطويل دمج لمشيين قصيرين"
+      ],
+      "narration": "إن كان a قبل b و b قبل c فـ a قبل c، وهذه خاصية التعدّي. وعلاقتا المشي في أي رسم موجّه متعدّيتان، لأن المشي الطويل دمج لمشيين قصيرين.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-2-p06",
+      "kicker": "خاصية ثانية",
+      "kicker_en": "A second property",
+      "title": "الانعكاسية",
+      "title_en": "Reflexivity",
+      "title_px": 88,
+      "items": [
+        "ثمّة مشي طوله صفر من أي رأس إلى نفسه",
+        "فعلاقة المشي تجعل كل رأس مرتبطًا بنفسه",
+        "وتسمّى هذه الخاصية الانعكاسية",
+        "وعلاقة المشي الموجب ليست كذلك"
+      ],
+      "narration": "ثمّة مشي طوله صفر من أي رأس إلى نفسه، فعلاقة المشي تجعل كل رأس مرتبطًا بنفسه، وتسمّى هذه الانعكاسية. وعلاقة المشي الموجب ليست كذلك.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-2-p07",
+      "kicker": "خاصية ثالثة",
+      "kicker_en": "A third property",
+      "title": "عدم الانعكاسية",
+      "title_en": "Irreflexivity",
+      "title_px": 88,
+      "items": [
+        "في رسم لادوري لا مسار موجب من رأس إلى نفسه",
+        "فعلاقة المشي الموجب لا تربط رأسًا بنفسه",
+        "وتسمّى هذه عدم الانعكاسية",
+        "وهي ما يميّز اللادوري عن غيره"
+      ],
+      "narration": "في رسم لادوري لا مسار موجب من رأس إلى نفسه. فمن ثمّ لا تربط علاقة المشي الموجب رأسًا بنفسه، وتسمّى هذه عدم الانعكاسية.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-10-2-p08",
+      "eyebrow": "التعريف",
+      "eyebrow_en": "The definition",
+      "title": "الترتيب الجزئي",
+      "title_en": "Partial order",
+      "title_px": 88,
+      "items": [
+        "الترتيب الجزئي الضعيف: انعكاسي ومتعدٍّ ومضادّ للتناظر",
+        "والصارم: غير انعكاسي ومتعدٍّ",
+        "فالمشي الموجب في لادوري ترتيب صارم",
+        "وإضافة التساوي تعطي الضعيف"
+      ],
+      "narration": "الترتيب الجزئي الضعيف انعكاسي ومتعدٍّ ومضادّ للتناظر، والصارم غير انعكاسي ومتعدٍّ. فالمشي الموجب في رسم لادوري ترتيب صارم، وإضافة التساوي تعطي الضعيف.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-2-p09",
+      "kicker": "الخطي",
+      "kicker_en": "Linear",
+      "title": "كل عنصرين متقابلان",
+      "title_en": "Every two are comparable",
+      "title_px": 84,
+      "items": [
+        "في ترتيب الأعداد، أي عددين مختلفين أحدهما أكبر",
+        "وهذه خاصية إضافية تسمّى الترتيب الخطي",
+        "فكل عنصرين قابلان للمقارنة",
+        "وفي الترتيب الجزئي قد لا يكونان كذلك"
+      ],
+      "narration": "في ترتيب الأعداد، أي عددين مختلفين أحدهما أكبر، وهذه خاصية إضافية تسمّى الترتيب الخطي. فكل عنصرين قابلان للمقارنة، وفي الترتيب الجزئي قد لا يكونان كذلك.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-2-p10",
+      "kicker": "البناء",
+      "kicker_en": "Construction",
+      "title": "ترتيب الجداء",
+      "title_en": "Product order",
+      "title_px": 88,
+      "items": [
+        "جداء علاقتين علاقة جديدة على الأزواج",
+        "والترتيب فيه يُقرأ بالإحداثيين معًا",
+        "فالزوج أصغر إن كان كل إحداثيّ أصغر أو مساويًا",
+        "وهكذا يُبنى ترتيب جديد من ترتيبين"
+      ],
+      "narration": "جداء علاقتين علاقة جديدة على الأزواج، والترتيب فيه يُقرأ بالإحداثيين معًا. فالزوج أصغر إن كان كل إحداثيّ أصغر أو مساويًا، وهكذا يُبنى ترتيب من ترتيبين.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "closing",
+      "id": "mcs-10-2-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تمثيل الترتيبات الجزئية بالاحتواء المجموعي",
+      "title_en": "Representing Partial Orders by Set Containment",
+      "title_px": 78,
+      "byline": "القسم ١٠٫٧",
+      "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-representing-partial-orders/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية تمثيل الترتيبات الجزئية بالاحتواء المجموعي.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل العاشر، الجزء الثاني: الترتيبات. رسم بلا دورات هو جدول أعمال، ومن خواص علاقته تخرج فكرة الترتيب الجزئي، ثم الخطي، ثم ترتيب الجداء.",
-   "reveal_at": "auto",
-   "duration": 13
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-partial-orders.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-10-2-p02",
-   "kicker": "مثال",
-   "kicker_en": "An example",
-   "title": "متطلّبات المقرّرات",
-   "title_en": "Course prerequisites",
-   "title_px": 88,
-   "items": [
-    "السهم من مقرّر إلى آخر يعني أنه متطلّب مباشر له",
-    "وقبل دراسة مقرّر عليك دراسة متطلّباته ومتطلّباتها",
-    "فعلاقة «يجب أن يُنجَز قبل» هي المشي الموجب",
-    "وهي علاقة على المقرّرات لا على أسمائها"
-   ],
-   "narration": "السهم من مقرّر إلى آخر يعني أنه متطلّب مباشر له. وقبل دراسة مقرّر عليك دراسة متطلّباته ومتطلّباتها، فعلاقة «يجب أن يُنجَز قبل» هي المشي الموجب.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-2-p03",
-   "kicker": "الشرط",
-   "kicker_en": "The condition",
-   "title": "لا مشي مغلق",
-   "title_en": "No closed walk",
-   "title_px": 88,
-   "items": [
-    "لو حوى رسم المتطلّبات مشيًا مغلقًا موجبًا",
-    "لما تخرّج أحد أبدًا",
-    "فلا بدّ أن يخلو الرسم من الدورات",
-    "وهذا هو الرسم اللادوري"
-   ],
-   "narration": "لو حوى رسم المتطلّبات مشيًا مغلقًا موجبًا لما تخرّج أحد أبدًا. فلا بدّ أن يخلو الرسم من الدورات، وهذا هو الرسم اللادوري.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-2-p04",
-   "kicker": "التعريف",
-   "kicker_en": "The definition",
-   "title": "DAG",
-   "title_en": "Directed acyclic graph",
-   "title_px": 92,
-   "items": [
-    "الرسم اللادوري رسم موجّه لا يحوي دورة",
-    "أي لا مسار موجب يعود إلى بدايته",
-    "وأي ترتيب أعمال بلا تكرار يعطي رسمًا لادوريًّا",
-    "فالجدولة والترتيب وجهان لشيء واحد"
-   ],
-   "narration": "الرسم اللادوري رسم موجّه لا يحوي دورة، أي لا مسار موجب يعود إلى بدايته. وأي ترتيب أعمال بلا تكرار يعطي رسمًا لادوريًّا، فالجدولة والترتيب وجهان لشيء واحد.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-2-p05",
-   "kicker": "الأداة",
-   "kicker_en": "The tool",
-   "title": "التعدّي",
-   "title_en": "Transitivity",
-   "title_px": 92,
-   "items": [
-    "إن كان a قبل b و b قبل c فـ a قبل c",
-    "وهذه خاصية التعدّي",
-    "وعلاقتا المشي في أي رسم موجّه متعدّيتان",
-    "لأن المشي الطويل دمج لمشيين قصيرين"
-   ],
-   "narration": "إن كان a قبل b و b قبل c فـ a قبل c، وهذه خاصية التعدّي. وعلاقتا المشي في أي رسم موجّه متعدّيتان، لأن المشي الطويل دمج لمشيين قصيرين.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-2-p06",
-   "kicker": "خاصية ثانية",
-   "kicker_en": "A second property",
-   "title": "الانعكاسية",
-   "title_en": "Reflexivity",
-   "title_px": 88,
-   "items": [
-    "ثمّة مشي طوله صفر من أي رأس إلى نفسه",
-    "فعلاقة المشي تجعل كل رأس مرتبطًا بنفسه",
-    "وتسمّى هذه الخاصية الانعكاسية",
-    "وعلاقة المشي الموجب ليست كذلك"
-   ],
-   "narration": "ثمّة مشي طوله صفر من أي رأس إلى نفسه، فعلاقة المشي تجعل كل رأس مرتبطًا بنفسه، وتسمّى هذه الانعكاسية. وعلاقة المشي الموجب ليست كذلك.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-2-p07",
-   "kicker": "خاصية ثالثة",
-   "kicker_en": "A third property",
-   "title": "عدم الانعكاسية",
-   "title_en": "Irreflexivity",
-   "title_px": 88,
-   "items": [
-    "في رسم لادوري لا مسار موجب من رأس إلى نفسه",
-    "فعلاقة المشي الموجب لا تربط رأسًا بنفسه",
-    "وتسمّى هذه عدم الانعكاسية",
-    "وهي ما يميّز اللادوري عن غيره"
-   ],
-   "narration": "في رسم لادوري لا مسار موجب من رأس إلى نفسه. فمن ثمّ لا تربط علاقة المشي الموجب رأسًا بنفسه، وتسمّى هذه عدم الانعكاسية.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-10-2-p08",
-   "eyebrow": "التعريف",
-   "eyebrow_en": "The definition",
-   "title": "الترتيب الجزئي",
-   "title_en": "Partial order",
-   "title_px": 88,
-   "items": [
-    "الترتيب الجزئي الضعيف: انعكاسي ومتعدٍّ ومضادّ للتناظر",
-    "والصارم: غير انعكاسي ومتعدٍّ",
-    "فالمشي الموجب في لادوري ترتيب صارم",
-    "وإضافة التساوي تعطي الضعيف"
-   ],
-   "narration": "الترتيب الجزئي الضعيف انعكاسي ومتعدٍّ ومضادّ للتناظر، والصارم غير انعكاسي ومتعدٍّ. فالمشي الموجب في رسم لادوري ترتيب صارم، وإضافة التساوي تعطي الضعيف.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-2-p09",
-   "kicker": "الخطي",
-   "kicker_en": "Linear",
-   "title": "كل عنصرين متقابلان",
-   "title_en": "Every two are comparable",
-   "title_px": 84,
-   "items": [
-    "في ترتيب الأعداد، أي عددين مختلفين أحدهما أكبر",
-    "وهذه خاصية إضافية تسمّى الترتيب الخطي",
-    "فكل عنصرين قابلان للمقارنة",
-    "وفي الترتيب الجزئي قد لا يكونان كذلك"
-   ],
-   "narration": "في ترتيب الأعداد، أي عددين مختلفين أحدهما أكبر، وهذه خاصية إضافية تسمّى الترتيب الخطي. فكل عنصرين قابلان للمقارنة، وفي الترتيب الجزئي قد لا يكونان كذلك.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-2-p10",
-   "kicker": "البناء",
-   "kicker_en": "Construction",
-   "title": "ترتيب الجداء",
-   "title_en": "Product order",
-   "title_px": 88,
-   "items": [
-    "جداء علاقتين علاقة جديدة على الأزواج",
-    "والترتيب فيه يُقرأ بالإحداثيين معًا",
-    "فالزوج أصغر إن كان كل إحداثيّ أصغر أو مساويًا",
-    "وهكذا يُبنى ترتيب جديد من ترتيبين"
-   ],
-   "narration": "جداء علاقتين علاقة جديدة على الأزواج، والترتيب فيه يُقرأ بالإحداثيين معًا. فالزوج أصغر إن كان كل إحداثيّ أصغر أو مساويًا، وهكذا يُبنى ترتيب من ترتيبين.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "closing",
-   "id": "mcs-10-2-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "علاقات التكافؤ",
-   "title_en": "Equivalence Relations",
-   "title_px": 96,
-   "byline": "القسم ١٠٫١٠",
-   "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-equivalence-relations/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-   "narration": "صار عندك ترتيبًا يُقرأ من رسم، وخطيًّا حيث يُقارن كل شيء. والجزء التالي يأخذ العلاقات إلى وجه آخر: علاقة تقول إن شيئين متكافئان، لا أن أحدهما أكبر.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-partial-orders.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

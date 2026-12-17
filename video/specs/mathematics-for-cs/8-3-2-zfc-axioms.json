@@ -1,117 +1,117 @@
 {
- "id": "mathematics-for-cs/8-3-2-zfc-axioms",
- "book": "mathematics-for-cs",
- "title": "The ZFC Axioms (مسلَّمات ZFC)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.558
- },
- "scenes": [
-  {
-   "kicker": "القسم 8.3.2 · الفصل 8",
-   "title": "مسلّمات ZFC للمجموعات",
-   "title_en": "The ZFC Axioms for Sets",
-   "title_px": 79,
-   "item_px": 36,
-   "item_pad": 20,
-   "duration": 22,
-   "items": [
-    "صيغ قليلة من نظرية المجموعات",
-    "يكفي منها كل الرياضيات",
-    "مع قواعد استنتاج بسيطة"
-   ],
-   "narration": "يتفق عمومًا على أن الرياضيات كلها في جوهرها يمكن استنتاجها من صيغ قليلة من نظرية المجموعات. هذه الصيغ تسمى مسلمات تسرميلو-فرانكل مع مسلمة الاختيار، ويجري الاستنتاج بقواعد استنتاج منطقي بسيطة قليلة.",
-   "id": "mcs-8-3-2-zfc-axioms-p01",
-   "template": "section",
-   "reveal_at": "auto"
+  "id": "mathematics-for-cs/8-3-2-zfc-axioms",
+  "book": "mathematics-for-cs",
+  "title": "The ZFC Axioms (مسلَّمات ZFC)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "kicker": "من لا شيء",
-   "kicker_en": "From nothing",
-   "title": "ابدأ بالخالية",
-   "title_en": "Start with the empty set",
-   "duration": 24,
-   "items": [
-    "المجموعة الخالية",
-    "ثم المجموعة التي تحويها",
-    "ثم مجموعات جديدة من المواد المتاحة"
-   ],
-   "narration": "هذه المسلمات عن مجموعات خالصة تبنى حرفيًا من لا شيء. فمثلًا نبدأ بالمجموعة الخالية من كل شيء، ثم نبني منها المجموعة التي عضوها الوحيد هو المجموعة التي بدأنا بها. وبعد أن بنينا شيئين نستطيع أن نبني مجموعتين جديدتين، وهكذا.",
-   "id": "mcs-8-3-2-zfc-axioms-p02",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.558
   },
-  {
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "بناء متتالية",
-   "title_en": "A ladder of sets",
-   "duration": 22,
-   "items": [
-    "كل عنصر مجموعة من السابق",
-    "فنبني الأعداد من المجموعات",
-    "وكل الرياضيات فوقها"
-   ],
-   "narration": "وبالمضي على هذا النحو نبني متتالية بسيطة من المجموعات، حيث كل عنصر هو ببساطة المجموعة التي تحوي العنصر السابق. وبهذه الطريقة تبنى الأعداد الطبيعية نفسها من المجموعات، ثم تبنى فوقها بقية الرياضيات.",
-   "id": "mcs-8-3-2-zfc-axioms-p03",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "scenes": [
+    {
+      "kicker": "القسم 8.3.2 · الفصل 8",
+      "title": "مسلّمات ZFC للمجموعات",
+      "title_en": "The ZFC Axioms for Sets",
+      "title_px": 79,
+      "item_px": 36,
+      "item_pad": 20,
+      "duration": 22,
+      "items": [
+        "صيغ قليلة من نظرية المجموعات",
+        "يكفي منها كل الرياضيات",
+        "مع قواعد استنتاج بسيطة"
+      ],
+      "narration": "يتفق عمومًا على أن الرياضيات كلها في جوهرها يمكن استنتاجها من صيغ قليلة من نظرية المجموعات. هذه الصيغ تسمى مسلمات تسرميلو-فرانكل مع مسلمة الاختيار، ويجري الاستنتاج بقواعد استنتاج منطقي بسيطة قليلة.",
+      "id": "mcs-8-3-2-zfc-axioms-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "من لا شيء",
+      "kicker_en": "From nothing",
+      "title": "ابدأ بالخالية",
+      "title_en": "Start with the empty set",
+      "duration": 24,
+      "items": [
+        "المجموعة الخالية",
+        "ثم المجموعة التي تحويها",
+        "ثم مجموعات جديدة من المواد المتاحة"
+      ],
+      "narration": "هذه المسلمات عن مجموعات خالصة تبنى حرفيًا من لا شيء. فمثلًا نبدأ بالمجموعة الخالية من كل شيء، ثم نبني منها المجموعة التي عضوها الوحيد هو المجموعة التي بدأنا بها. وبعد أن بنينا شيئين نستطيع أن نبني مجموعتين جديدتين، وهكذا.",
+      "id": "mcs-8-3-2-zfc-axioms-p02",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "بناء متتالية",
+      "title_en": "A ladder of sets",
+      "duration": 22,
+      "items": [
+        "كل عنصر مجموعة من السابق",
+        "فنبني الأعداد من المجموعات",
+        "وكل الرياضيات فوقها"
+      ],
+      "narration": "وبالمضي على هذا النحو نبني متتالية بسيطة من المجموعات، حيث كل عنصر هو ببساطة المجموعة التي تحوي العنصر السابق. وبهذه الطريقة تبنى الأعداد الطبيعية نفسها من المجموعات، ثم تبنى فوقها بقية الرياضيات.",
+      "id": "mcs-8-3-2-zfc-axioms-p03",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "أساس من لا شيء",
+      "title_en": "A foundation from nothing",
+      "duration": 16,
+      "items": [
+        "مسلَّمات قليلة تبني كل شيء",
+        "بدءًا من المجموعة الخالية",
+        "وقواعد استنتاج بسيطة"
+      ],
+      "narration": "خلاصة: مسلمات قليلة تبني كل شيء، بدءًا من المجموعة الخالية وقواعد استنتاج بسيطة. وهذا هو الأساس الذي تقف عليه الرياضيات اليوم.",
+      "id": "mcs-8-3-2-zfc-axioms-p04",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "closing",
+      "id": "mcs-8-3-2-zfc-axioms-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تجنّب مفارقة راسل",
+      "title_en": "Avoiding Russell’s Paradox",
+      "title_px": 78,
+      "byline": "القسم ٨٫٣٫٣",
+      "url": "/book/mathematics-for-cs/ch08-infinite-sets/sec-avoiding-russells-paradox/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية تجنّب مفارقة راسل.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-zfc-axioms.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "أساس من لا شيء",
-   "title_en": "A foundation from nothing",
-   "duration": 16,
-   "items": [
-    "مسلَّمات قليلة تبني كل شيء",
-    "بدءًا من المجموعة الخالية",
-    "وقواعد استنتاج بسيطة"
-   ],
-   "narration": "خلاصة: مسلمات قليلة تبني كل شيء، بدءًا من المجموعة الخالية وقواعد استنتاج بسيطة. وهذا هو الأساس الذي تقف عليه الرياضيات اليوم.",
-   "id": "mcs-8-3-2-zfc-axioms-p04",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
-  },
-  {
-   "template": "closing",
-   "id": "8-3-2-zfc-axioms-c01",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تجنّب مفارقة راسل",
-   "title_en": "Avoiding Russell’s Paradox",
-   "title_px": 100,
-   "byline": "القسم 8.3.3",
-   "url": "/book/mathematics-for-cs/ch08-infinite-sets/sec-avoiding-russells-paradox/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "duration": 10,
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى تجنّب مفارقة راسل."
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-zfc-axioms.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

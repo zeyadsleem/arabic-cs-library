@@ -114,18 +114,18 @@
     },
     {
       "template": "closing",
-      "id": "mcs-1-7-p06",
+      "id": "mcs-1-7-proof-by-cases-p06",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "البرهان بالتناقض",
       "title_en": "Proof by Contradiction",
-      "title_px": 100,
-      "byline": "الفصل الأول · الجزء التاسع · البرهان بالتناقض",
+      "title_px": 78,
+      "byline": "القسم ١٫٨",
       "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-proof-by-contradiction/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-      "duration": 10,
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية البرهان بالتناقض.",
       "reveal_at": "auto",
-      "narration": "ننتقل الآن إلى البرهان بالتناقض."
+      "duration": 12
     }
   ],
   "provenance": {

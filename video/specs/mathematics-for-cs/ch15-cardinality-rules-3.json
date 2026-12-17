@@ -1,179 +1,179 @@
 {
- "id": "mathematics-for-cs/ch15-cardinality-rules-3",
- "book": "mathematics-for-cs",
- "title": "التكرار وقاعدة القسمة (Repetition and the division rule)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 15 · section 15.6 (الفصل الخامس عشر · القسم ١٥٫٦)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.534
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-15-3-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "التكرار والقسمة",
-   "title_en": "Repetition and division",
-   "title_px": 84,
-   "byline": "الفصل الخامس عشر · الجزء الثاني",
-   "lede": "حين يُسمح بالتكرار يتغيّر العدّ، وحين تتكرّر كل نتيجة بعدد ثابت من الطرق نقسم. ثم نلخّص الترسانة كلها.",
-   "stats": [
+  "id": "mathematics-for-cs/ch15-cardinality-rules-3",
+  "book": "mathematics-for-cs",
+  "title": "التكرار وقاعدة القسمة (Repetition and the division rule)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 15 · section 15.6 (الفصل الخامس عشر · القسم ١٥٫٦)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.534
+  },
+  "scenes": [
     {
-     "value": "k",
-     "label": "مرات تكرار النتيجة"
+      "template": "title",
+      "id": "mcs-15-3-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "التكرار والقسمة",
+      "title_en": "Repetition and division",
+      "title_px": 84,
+      "byline": "الفصل الخامس عشر · الجزء الثاني",
+      "lede": "حين يُسمح بالتكرار يتغيّر العدّ، وحين تتكرّر كل نتيجة بعدد ثابت من الطرق نقسم. ثم نلخّص الترسانة كلها.",
+      "stats": [
+        {
+          "value": "k",
+          "label": "مرات تكرار النتيجة"
+        },
+        {
+          "value": "1",
+          "label": "قاعدة للقسمة"
+        },
+        {
+          "value": "7",
+          "label": "قواعد في الترسانة"
+        }
+      ],
+      "narration": "الفصل الخامس عشر، الجزء الثاني: التكرار والقسمة. حين يُسمح بالتكرار يتغيّر العدّ، وحين تتكرّر كل نتيجة بعدد ثابت من الطرق نقسم، ثم نلخّص الترسانة كلها.",
+      "reveal_at": "auto",
+      "duration": 17.13
     },
     {
-     "value": "1",
-     "label": "قاعدة للقسمة"
+      "template": "section",
+      "id": "mcs-15-3-p02",
+      "kicker": "التكرار",
+      "kicker_en": "Repetition",
+      "title": "متتاليات مع التكرار",
+      "title_en": "Sequences with repetition",
+      "title_px": 84,
+      "items": [
+        "حين يُسمح بتكرار العنصر تتغيّر القاعدة",
+        "فاختيار k من n مع التكرار ليس معاملًا ذا حدّين",
+        "بل يُعدّ بفصل الاختيار إلى مجموعات",
+        "فالعدّ يتبع ما نسمح به بالضبط"
+      ],
+      "narration": "حين يُسمح بتكرار العنصر تتغيّر القاعدة، فاختيار k من n مع التكرار ليس معاملًا ذا حدّين. بل يُعدّ بفصل الاختيار إلى مجموعات، فالعدّ يتبع ما نسمح به.",
+      "reveal_at": "auto",
+      "duration": 17.2
     },
     {
-     "value": "7",
-     "label": "قواعد في الترسانة"
+      "template": "section",
+      "id": "mcs-15-3-p03",
+      "kicker": "قاعدة القسمة",
+      "kicker_en": "The division rule",
+      "title": "كل نتيجة عدة مرات",
+      "title_en": "Each outcome several times",
+      "title_px": 80,
+      "items": [
+        "إن حُسبت كل نتيجة بعدد ثابت من الطرق",
+        "فالعدد المحسوب أكبر من الحقيقي بذلك الثابت",
+        "فنقسم عليه",
+        "والثابت يجب أن يكون واحدًا لكل النتائج"
+      ],
+      "narration": "إن حُسبت كل نتيجة بعدد ثابت من الطرق، فالعدد المحسوب أكبر من الحقيقي بذلك الثابت فنقسم عليه. والثابت يجب أن يكون واحدًا لكل النتائج.",
+      "reveal_at": "auto",
+      "duration": 14.67
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-15-3-p04",
+      "eyebrow": "مثال",
+      "eyebrow_en": "An example",
+      "title": "طاولة مستديرة",
+      "title_en": "A round table",
+      "title_px": 88,
+      "items": [
+        "ترتيب n شخصًا في صفّ يعطي n عامليًّا",
+        "وفي طاولة مستديرة تُعدّ الدورات نفس الترتيب",
+        "فكل ترتيب يُحسب n مرّة",
+        "فنقسم على n، فيبقى n ناقص واحد عامليًّا"
+      ],
+      "narration": "ترتيب n شخصًا في صفّ يعطي n عامليًّا، وفي طاولة مستديرة تُعدّ الدورات نفس الترتيب. فكل ترتيب يُحسب n مرّة، فنقسم على n، فيبقى n ناقص واحد عامليًّا.",
+      "reveal_at": "auto",
+      "duration": 18.73
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-3-p05",
+      "kicker": "تحذير",
+      "kicker_en": "A warning",
+      "title": "متى تفشل القسمة؟",
+      "title_en": "When division fails",
+      "title_px": 88,
+      "items": [
+        "إن اختلف عدد الطرق من نتيجة إلى أخرى",
+        "فلا يجوز القسمة على رقم واحد",
+        "كترتيب حبات عقد بعضها متماثل",
+        "فيجب عدّ كل حالة على حدة"
+      ],
+      "narration": "إن اختلف عدد الطرق من نتيجة إلى أخرى فلا يجوز القسمة على رقم واحد، كترتيب حبات عقد بعضها متماثل. فيجب عدّ كل حالة على حدة.",
+      "reveal_at": "auto",
+      "duration": 13.97
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-3-p06",
+      "kicker": "الترسانة",
+      "kicker_en": "The arsenal",
+      "title": "سبع قواعد",
+      "title_en": "Seven rules",
+      "title_px": 88,
+      "items": [
+        "التقابل، والجداء، والجمع",
+        "والجداء المعمَّم، والقسمة، والمجموعات الجزئية",
+        "ومبدأ برج الحمام فوقها",
+        "وكلها تُبنى بعضها على بعض"
+      ],
+      "narration": "الترسانة سبع قواعد: التقابل، والجداء، والجمع، والجداء المعمَّم، والقسمة، والمجموعات الجزئية. ومبدأ برج الحمام فوقها، وكلها تُبنى بعضها على بعض.",
+      "reveal_at": "auto",
+      "duration": 15.67
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-3-p07",
+      "kicker": "الاختيار",
+      "kicker_en": "Choosing",
+      "title": "أي قاعدة تستعمل؟",
+      "title_en": "Which rule to use",
+      "title_px": 88,
+      "items": [
+        "اسأل أولًا: هل الترتيب مهمّ؟",
+        "ثم: هل التكرار مسموح؟",
+        "ثم: هل النتائج متساوية الاحتمال أم لا؟",
+        "فالجوابان يحدّدان القاعدة"
+      ],
+      "narration": "اسأل أولًا: هل الترتيب مهمّ؟ ثم: هل التكرار مسموح؟ ثم: هل النتائج متساوية الاحتمال؟ فالجوابان يحدّدان القاعدة.",
+      "reveal_at": "auto",
+      "duration": 14.57
+    },
+    {
+      "template": "closing",
+      "id": "mcs-15-3-p08",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تدريب على العدّ: أيدي البوكر",
+      "title_en": "Counting Practice: Poker Hands",
+      "title_px": 78,
+      "byline": "القسم ١٥٫٧",
+      "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-counting-practice-poker-hands/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية تدريب على العدّ: أيدي البوكر.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل الخامس عشر، الجزء الثاني: التكرار والقسمة. حين يُسمح بالتكرار يتغيّر العدّ، وحين تتكرّر كل نتيجة بعدد ثابت من الطرق نقسم، ثم نلخّص الترسانة كلها.",
-   "reveal_at": "auto",
-   "duration": 17.13
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-sequences-with-repetitions.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent",
+    "durations": "Measured from the delivered film, not estimated: each boundary is the paper dip between cards, read as the brightest frame in its neighbourhood at 30 fps, at 17.133, 34.333, 49.000, 67.733, 81.700, 97.367 and 111.933 s. The dip pair at 33.867 and 34.800 is one blank between two cards, not two cuts; the dip at 122.933 is the closing card own reveal, not a cut. The eight spans sum to the film 128.07 s."
   },
-  {
-   "template": "section",
-   "id": "mcs-15-3-p02",
-   "kicker": "التكرار",
-   "kicker_en": "Repetition",
-   "title": "متتاليات مع التكرار",
-   "title_en": "Sequences with repetition",
-   "title_px": 84,
-   "items": [
-    "حين يُسمح بتكرار العنصر تتغيّر القاعدة",
-    "فاختيار k من n مع التكرار ليس معاملًا ذا حدّين",
-    "بل يُعدّ بفصل الاختيار إلى مجموعات",
-    "فالعدّ يتبع ما نسمح به بالضبط"
-   ],
-   "narration": "حين يُسمح بتكرار العنصر تتغيّر القاعدة، فاختيار k من n مع التكرار ليس معاملًا ذا حدّين. بل يُعدّ بفصل الاختيار إلى مجموعات، فالعدّ يتبع ما نسمح به.",
-   "reveal_at": "auto",
-   "duration": 17.2
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-3-p03",
-   "kicker": "قاعدة القسمة",
-   "kicker_en": "The division rule",
-   "title": "كل نتيجة عدة مرات",
-   "title_en": "Each outcome several times",
-   "title_px": 80,
-   "items": [
-    "إن حُسبت كل نتيجة بعدد ثابت من الطرق",
-    "فالعدد المحسوب أكبر من الحقيقي بذلك الثابت",
-    "فنقسم عليه",
-    "والثابت يجب أن يكون واحدًا لكل النتائج"
-   ],
-   "narration": "إن حُسبت كل نتيجة بعدد ثابت من الطرق، فالعدد المحسوب أكبر من الحقيقي بذلك الثابت فنقسم عليه. والثابت يجب أن يكون واحدًا لكل النتائج.",
-   "reveal_at": "auto",
-   "duration": 14.67
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-15-3-p04",
-   "eyebrow": "مثال",
-   "eyebrow_en": "An example",
-   "title": "طاولة مستديرة",
-   "title_en": "A round table",
-   "title_px": 88,
-   "items": [
-    "ترتيب n شخصًا في صفّ يعطي n عامليًّا",
-    "وفي طاولة مستديرة تُعدّ الدورات نفس الترتيب",
-    "فكل ترتيب يُحسب n مرّة",
-    "فنقسم على n، فيبقى n ناقص واحد عامليًّا"
-   ],
-   "narration": "ترتيب n شخصًا في صفّ يعطي n عامليًّا، وفي طاولة مستديرة تُعدّ الدورات نفس الترتيب. فكل ترتيب يُحسب n مرّة، فنقسم على n، فيبقى n ناقص واحد عامليًّا.",
-   "reveal_at": "auto",
-   "duration": 18.73
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-3-p05",
-   "kicker": "تحذير",
-   "kicker_en": "A warning",
-   "title": "متى تفشل القسمة؟",
-   "title_en": "When division fails",
-   "title_px": 88,
-   "items": [
-    "إن اختلف عدد الطرق من نتيجة إلى أخرى",
-    "فلا يجوز القسمة على رقم واحد",
-    "كترتيب حبات عقد بعضها متماثل",
-    "فيجب عدّ كل حالة على حدة"
-   ],
-   "narration": "إن اختلف عدد الطرق من نتيجة إلى أخرى فلا يجوز القسمة على رقم واحد، كترتيب حبات عقد بعضها متماثل. فيجب عدّ كل حالة على حدة.",
-   "reveal_at": "auto",
-   "duration": 13.97
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-3-p06",
-   "kicker": "الترسانة",
-   "kicker_en": "The arsenal",
-   "title": "سبع قواعد",
-   "title_en": "Seven rules",
-   "title_px": 88,
-   "items": [
-    "التقابل، والجداء، والجمع",
-    "والجداء المعمَّم، والقسمة، والمجموعات الجزئية",
-    "ومبدأ برج الحمام فوقها",
-    "وكلها تُبنى بعضها على بعض"
-   ],
-   "narration": "الترسانة سبع قواعد: التقابل، والجداء، والجمع، والجداء المعمَّم، والقسمة، والمجموعات الجزئية. ومبدأ برج الحمام فوقها، وكلها تُبنى بعضها على بعض.",
-   "reveal_at": "auto",
-   "duration": 15.67
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-3-p07",
-   "kicker": "الاختيار",
-   "kicker_en": "Choosing",
-   "title": "أي قاعدة تستعمل؟",
-   "title_en": "Which rule to use",
-   "title_px": 88,
-   "items": [
-    "اسأل أولًا: هل الترتيب مهمّ؟",
-    "ثم: هل التكرار مسموح؟",
-    "ثم: هل النتائج متساوية الاحتمال أم لا؟",
-    "فالجوابان يحدّدان القاعدة"
-   ],
-   "narration": "اسأل أولًا: هل الترتيب مهمّ؟ ثم: هل التكرار مسموح؟ ثم: هل النتائج متساوية الاحتمال؟ فالجوابان يحدّدان القاعدة.",
-   "reveal_at": "auto",
-   "duration": 14.57
-  },
-  {
-   "template": "closing",
-   "id": "mcs-15-3-p08",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "البراهين التوافقية",
-   "title_en": "Combinatorial Proofs",
-   "title_px": 88,
-   "byline": "القسم ١٥٫١٠",
-   "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-combinatorial-proofs/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "narration": "بهذا تكتمل الأدوات: تكرار، وقسمة، وترسانة من سبع قواعد. والجزء التالي يستعملها في براهين تُعدّ الشيء الواحد بطريقتين.",
-   "reveal_at": "auto",
-   "duration": 16.13
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-sequences-with-repetitions.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent",
-  "durations": "Measured from the delivered film, not estimated: each boundary is the paper dip between cards, read as the brightest frame in its neighbourhood at 30 fps, at 17.133, 34.333, 49.000, 67.733, 81.700, 97.367 and 111.933 s. The dip pair at 33.867 and 34.800 is one blank between two cards, not two cuts; the dip at 122.933 is the closing card own reveal, not a cut. The eight spans sum to the film 128.07 s."
- },
- "version": 1
+  "version": 1
 }

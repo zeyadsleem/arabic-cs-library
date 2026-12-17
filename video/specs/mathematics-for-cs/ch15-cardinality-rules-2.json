@@ -1,214 +1,214 @@
 {
- "id": "mathematics-for-cs/ch15-cardinality-rules-2",
- "book": "mathematics-for-cs",
- "title": "العدّ بطريقتين وبرج الحمام (Counting two ways and pigeonhole)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 15 · section 15.10 (الفصل الخامس عشر · القسم ١٥٫١٠)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.675
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-15-2-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "العدّ بطريقتين",
-   "title_en": "Counting two ways",
-   "title_px": 84,
-   "byline": "الفصل الخامس عشر · الجزء الثالث",
-   "lede": "إن عددت الشيء نفسه بطريقتين صحيحتين، فما تحصل عليه متساوٍ. ومن هذا المبدأ تخرج براهين ومتطابقات وأعداد أيدي البوكر.",
-   "stats": [
+  "id": "mathematics-for-cs/ch15-cardinality-rules-2",
+  "book": "mathematics-for-cs",
+  "title": "العدّ بطريقتين وبرج الحمام (Counting two ways and pigeonhole)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 15 · section 15.10 (الفصل الخامس عشر · القسم ١٥٫١٠)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.675
+  },
+  "scenes": [
     {
-     "value": "2,598,960",
-     "label": "أيدي البوكر"
+      "template": "title",
+      "id": "mcs-15-2-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "العدّ بطريقتين",
+      "title_en": "Counting two ways",
+      "title_px": 84,
+      "byline": "الفصل الخامس عشر · الجزء الثالث",
+      "lede": "إن عددت الشيء نفسه بطريقتين صحيحتين، فما تحصل عليه متساوٍ. ومن هذا المبدأ تخرج براهين ومتطابقات وأعداد أيدي البوكر.",
+      "stats": [
+        {
+          "value": "2,598,960",
+          "label": "أيدي البوكر"
+        },
+        {
+          "value": "2",
+          "label": "طريقتان لعدّ شيء"
+        },
+        {
+          "value": "3",
+          "label": "جوارب تكفي"
+        }
+      ],
+      "narration": "الفصل الخامس عشر، الجزء الثالث: العدّ بطريقتين. إن عددت الشيء نفسه بطريقتين صحيحتين فما تحصل عليه متساوٍ، ومن هذا المبدأ تخرج براهين ومتطابقات وأعداد أيدي البوكر.",
+      "reveal_at": "auto",
+      "duration": 16
     },
     {
-     "value": "2",
-     "label": "طريقتان لعدّ شيء"
+      "template": "section",
+      "id": "mcs-15-2-p02",
+      "kicker": "البرهان التركيبي",
+      "kicker_en": "The combinatorial proof",
+      "title": "اختر ما تحتفظ به",
+      "title_en": "Choose what to keep",
+      "title_px": 84,
+      "items": [
+        "لديك n قميصًا وتريد الاحتفاظ بـ k",
+        "فتختار k تحتفظ بها، أو n ناقص k تتخلّص منها",
+        "والطريقتان تعدّان الشيء نفسه",
+        "فمعامل ذي الحدّين متماثل في طرفيه"
+      ],
+      "narration": "لديك n قميصًا وتريد الاحتفاظ بـ k. فتختار k تحتفظ بها، أو n ناقص k تتخلّص منها، والطريقتان تعدّان الشيء نفسه، فمعامل ذي الحدّين متماثل.",
+      "reveal_at": "auto",
+      "duration": 13
     },
     {
-     "value": "3",
-     "label": "جوارب تكفي"
+      "template": "section",
+      "id": "mcs-15-2-p03",
+      "kicker": "قوة الطريقة",
+      "kicker_en": "The power",
+      "title": "بلا جبر",
+      "title_en": "Without algebra",
+      "title_px": 88,
+      "items": [
+        "المتطابقة تُبرهن بجبر طويل أو بعدّ بسيط",
+        "والعدّ يعطي سببًا لا صيغة فقط",
+        "فتفهم لماذا التساوي، لا أنه صحيح",
+        "ولهذا يفضّل الرياضيون البرهان التركيبي"
+      ],
+      "narration": "المتطابقة تُبرهن بجبر طويل أو بعدّ بسيط. والعدّ يعطي سببًا لا صيغة فقط، فتفهم لماذا التساوي لا أنه صحيح، ولهذا يفضّل الرياضيون البرهان التركيبي.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-2-p04",
+      "kicker": "تطبيق",
+      "kicker_en": "An application",
+      "title": "أيدي البوكر",
+      "title_en": "Poker hands",
+      "title_px": 88,
+      "items": [
+        "يد السحب خمس أوراق من رزمة ذات ٥٢",
+        "وعدد الأيدي هو معامل ذو الحدّين خمسة من ٥٢",
+        "أي مليونان وخمسمئة وتسعة وتسعون ألفًا وتسعمئة وستون",
+        "ومن هذا العدد تُحسب احتمالات كل تركيبة"
+      ],
+      "narration": "يد السحب خمس أوراق من رزمة ذات ٥٢، وعدد الأيدي هو معامل ذو الحدّين خمسة من ٥٢. أي نحو مليونين وستمئة ألف، ومن هذا العدد تُحسب احتمالات كل تركيبة.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-2-p05",
+      "kicker": "التكرار",
+      "kicker_en": "Repetition",
+      "title": "متتاليات من مجموعات جزئية",
+      "title_en": "Sequences of subsets",
+      "title_px": 80,
+      "items": [
+        "أحيانًا يُسمح بالتكرار في الاختيار",
+        "فالمتتاليات مع التكرار تُعدّ بقاعدة أخرى",
+        "وكل متتالية تقابل اختيارًا من مجموعات جزئية",
+        "فنعدّ أحدهما بالآخر"
+      ],
+      "narration": "أحيانًا يُسمح بالتكرار في الاختيار، فالمتتاليات مع التكرار تُعدّ بقاعدة أخرى. وكل متتالية تقابل اختيارًا من مجموعات جزئية، فنعدّ أحدهما بالآخر.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-15-2-p06",
+      "eyebrow": "قاعدة",
+      "eyebrow_en": "A rule",
+      "title": "الشمول والاستبعاد",
+      "title_en": "Inclusion-exclusion",
+      "title_px": 88,
+      "items": [
+        "حجم الاتحاد يساوي مجموع الأحجام ناقص التقاطعات",
+        "ثم زائد تقاطع الثلاثة، وهكذا بالتناوب",
+        "فكل عنصر يُحسب مرة واحدة في النهاية",
+        "وهي قاعدة الجمع بعد إصلاح التقاطع"
+      ],
+      "narration": "حجم الاتحاد يساوي مجموع الأحجام ناقص التقاطعات، ثم زائد تقاطع الثلاثة، وهكذا بالتناوب. فكل عنصر يُحسب مرة واحدة في النهاية.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-2-p07",
+      "kicker": "لماذا التناوب؟",
+      "kicker_en": "Why alternate",
+      "title": "عنصر واحد مرة واحدة",
+      "title_en": "Each element once",
+      "title_px": 84,
+      "items": [
+        "عنصر في تقاطع ثلاث مجموعات يُحسب ثلاثًا ثم يُطرح ثلاثًا",
+        "فيبقى محسوبًا مرة واحدة بعد إضافة التقاطع الثلاثي",
+        "فالتناوب ليس اعتباطًا",
+        "بل يضبط الحساب لكل حالة انتماء"
+      ],
+      "narration": "عنصر في تقاطع ثلاث مجموعات يُحسب ثلاثًا ثم يُطرح ثلاثًا، فيبقى محسوبًا مرة واحدة بعد إضافة التقاطع الثلاثي. فالتناوب ليس اعتباطًا.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-2-p08",
+      "kicker": "مبدأ",
+      "kicker_en": "A principle",
+      "title": "برج الحمام",
+      "title_en": "The pigeonhole principle",
+      "title_px": 88,
+      "items": [
+        "إن وُزّع أكثر من n عنصر على n صندوق",
+        "فصندوق واحد يحمل عنصرين على الأقل",
+        "ومن هنا: ثلاثة جوارب تكفي لزوج متطابق",
+        "لأن اللونين لا يكفيان لثلاثة"
+      ],
+      "narration": "إن وُزّع أكثر من n عنصر على n صندوق، فصندوق واحد يحمل عنصرين على الأقل. ومن هنا ثلاثة جوارب تكفي لزوج متطابق، لأن اللونين لا يكفيان لثلاثة.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-15-2-p09",
+      "kicker": "قوته",
+      "kicker_en": "Its power",
+      "title": "وجود بلا بناء",
+      "title_en": "Existence without construction",
+      "title_px": 80,
+      "items": [
+        "المبدأ يثبت الوجود دون أن يجد العنصر",
+        "فيثبت أن بين خمسين شخصًا اثنين لهما عدد صداقات متساوٍ",
+        "دون أن يعرف من هما",
+        "وهذا نمط برهاني كامل في علوم الحاسوب"
+      ],
+      "narration": "المبدأ يثبت الوجود دون أن يجد العنصر، فيثبت أن بين خمسين شخصًا اثنين لهما عدد صداقات متساوٍ دون أن يعرف من هما. وهذا نمط برهاني كامل.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "closing",
+      "id": "mcs-15-2-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المراجع",
+      "title_en": "References",
+      "title_px": 78,
+      "byline": "القسم ١٥٫١١",
+      "url": "/book/mathematics-for-cs/ch15-cardinality-rules/sec-references/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية المراجع.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل الخامس عشر، الجزء الثالث: العدّ بطريقتين. إن عددت الشيء نفسه بطريقتين صحيحتين فما تحصل عليه متساوٍ، ومن هذا المبدأ تخرج براهين ومتطابقات وأعداد أيدي البوكر.",
-   "reveal_at": "auto",
-   "duration": 16
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-combinatorial-proofs.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-15-2-p02",
-   "kicker": "البرهان التركيبي",
-   "kicker_en": "The combinatorial proof",
-   "title": "اختر ما تحتفظ به",
-   "title_en": "Choose what to keep",
-   "title_px": 84,
-   "items": [
-    "لديك n قميصًا وتريد الاحتفاظ بـ k",
-    "فتختار k تحتفظ بها، أو n ناقص k تتخلّص منها",
-    "والطريقتان تعدّان الشيء نفسه",
-    "فمعامل ذي الحدّين متماثل في طرفيه"
-   ],
-   "narration": "لديك n قميصًا وتريد الاحتفاظ بـ k. فتختار k تحتفظ بها، أو n ناقص k تتخلّص منها، والطريقتان تعدّان الشيء نفسه، فمعامل ذي الحدّين متماثل.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-2-p03",
-   "kicker": "قوة الطريقة",
-   "kicker_en": "The power",
-   "title": "بلا جبر",
-   "title_en": "Without algebra",
-   "title_px": 88,
-   "items": [
-    "المتطابقة تُبرهن بجبر طويل أو بعدّ بسيط",
-    "والعدّ يعطي سببًا لا صيغة فقط",
-    "فتفهم لماذا التساوي، لا أنه صحيح",
-    "ولهذا يفضّل الرياضيون البرهان التركيبي"
-   ],
-   "narration": "المتطابقة تُبرهن بجبر طويل أو بعدّ بسيط. والعدّ يعطي سببًا لا صيغة فقط، فتفهم لماذا التساوي لا أنه صحيح، ولهذا يفضّل الرياضيون البرهان التركيبي.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-2-p04",
-   "kicker": "تطبيق",
-   "kicker_en": "An application",
-   "title": "أيدي البوكر",
-   "title_en": "Poker hands",
-   "title_px": 88,
-   "items": [
-    "يد السحب خمس أوراق من رزمة ذات ٥٢",
-    "وعدد الأيدي هو معامل ذو الحدّين خمسة من ٥٢",
-    "أي مليونان وخمسمئة وتسعة وتسعون ألفًا وتسعمئة وستون",
-    "ومن هذا العدد تُحسب احتمالات كل تركيبة"
-   ],
-   "narration": "يد السحب خمس أوراق من رزمة ذات ٥٢، وعدد الأيدي هو معامل ذو الحدّين خمسة من ٥٢. أي نحو مليونين وستمئة ألف، ومن هذا العدد تُحسب احتمالات كل تركيبة.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-2-p05",
-   "kicker": "التكرار",
-   "kicker_en": "Repetition",
-   "title": "متتاليات من مجموعات جزئية",
-   "title_en": "Sequences of subsets",
-   "title_px": 80,
-   "items": [
-    "أحيانًا يُسمح بالتكرار في الاختيار",
-    "فالمتتاليات مع التكرار تُعدّ بقاعدة أخرى",
-    "وكل متتالية تقابل اختيارًا من مجموعات جزئية",
-    "فنعدّ أحدهما بالآخر"
-   ],
-   "narration": "أحيانًا يُسمح بالتكرار في الاختيار، فالمتتاليات مع التكرار تُعدّ بقاعدة أخرى. وكل متتالية تقابل اختيارًا من مجموعات جزئية، فنعدّ أحدهما بالآخر.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-15-2-p06",
-   "eyebrow": "قاعدة",
-   "eyebrow_en": "A rule",
-   "title": "الشمول والاستبعاد",
-   "title_en": "Inclusion-exclusion",
-   "title_px": 88,
-   "items": [
-    "حجم الاتحاد يساوي مجموع الأحجام ناقص التقاطعات",
-    "ثم زائد تقاطع الثلاثة، وهكذا بالتناوب",
-    "فكل عنصر يُحسب مرة واحدة في النهاية",
-    "وهي قاعدة الجمع بعد إصلاح التقاطع"
-   ],
-   "narration": "حجم الاتحاد يساوي مجموع الأحجام ناقص التقاطعات، ثم زائد تقاطع الثلاثة، وهكذا بالتناوب. فكل عنصر يُحسب مرة واحدة في النهاية.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-2-p07",
-   "kicker": "لماذا التناوب؟",
-   "kicker_en": "Why alternate",
-   "title": "عنصر واحد مرة واحدة",
-   "title_en": "Each element once",
-   "title_px": 84,
-   "items": [
-    "عنصر في تقاطع ثلاث مجموعات يُحسب ثلاثًا ثم يُطرح ثلاثًا",
-    "فيبقى محسوبًا مرة واحدة بعد إضافة التقاطع الثلاثي",
-    "فالتناوب ليس اعتباطًا",
-    "بل يضبط الحساب لكل حالة انتماء"
-   ],
-   "narration": "عنصر في تقاطع ثلاث مجموعات يُحسب ثلاثًا ثم يُطرح ثلاثًا، فيبقى محسوبًا مرة واحدة بعد إضافة التقاطع الثلاثي. فالتناوب ليس اعتباطًا.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-2-p08",
-   "kicker": "مبدأ",
-   "kicker_en": "A principle",
-   "title": "برج الحمام",
-   "title_en": "The pigeonhole principle",
-   "title_px": 88,
-   "items": [
-    "إن وُزّع أكثر من n عنصر على n صندوق",
-    "فصندوق واحد يحمل عنصرين على الأقل",
-    "ومن هنا: ثلاثة جوارب تكفي لزوج متطابق",
-    "لأن اللونين لا يكفيان لثلاثة"
-   ],
-   "narration": "إن وُزّع أكثر من n عنصر على n صندوق، فصندوق واحد يحمل عنصرين على الأقل. ومن هنا ثلاثة جوارب تكفي لزوج متطابق، لأن اللونين لا يكفيان لثلاثة.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-15-2-p09",
-   "kicker": "قوته",
-   "kicker_en": "Its power",
-   "title": "وجود بلا بناء",
-   "title_en": "Existence without construction",
-   "title_px": 80,
-   "items": [
-    "المبدأ يثبت الوجود دون أن يجد العنصر",
-    "فيثبت أن بين خمسين شخصًا اثنين لهما عدد صداقات متساوٍ",
-    "دون أن يعرف من هما",
-    "وهذا نمط برهاني كامل في علوم الحاسوب"
-   ],
-   "narration": "المبدأ يثبت الوجود دون أن يجد العنصر، فيثبت أن بين خمسين شخصًا اثنين لهما عدد صداقات متساوٍ دون أن يعرف من هما. وهذا نمط برهاني كامل.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "closing",
-   "id": "mcs-15-2-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الدوال المولِّدة",
-   "title_en": "Generating Functions",
-   "title_px": 92,
-   "byline": "الفصل السادس عشر",
-   "url": "/book/mathematics-for-cs/ch16-generating-functions/index/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "narration": "بهذا تُختم قواعد العدّ. والفصل التالي يغلّف المتتاليات في صورة دوال: الدوال المولّدة، حيث يصير العدّ جبرًا.",
-   "reveal_at": "auto",
-   "duration": 11
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch15-cardinality-rules--sec-combinatorial-proofs.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

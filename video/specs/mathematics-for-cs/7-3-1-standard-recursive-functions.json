@@ -1,88 +1,88 @@
 {
- "id": "mathematics-for-cs/ch07-some-standard-recursive-functions",
- "book": "mathematics-for-cs",
- "title": "Some Standard Recursive Functions (بعض الدوال العودية القياسية)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.357
- },
- "provenance": {
-  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-some-standard-recursive-functions.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-7-3-1-p01",
-   "kicker": "القسم 7.3 · الفصل 7",
-   "title": "العاملي",
-   "title_en": "The factorial",
-   "title_px": 100,
-   "code": "fac(0)     = 1\nfac(n + 1) = (n + 1) * fac(n)    n >= 0",
-   "code_caption": "حالة أساس، وخطوة تُردّ فيها الحالة الكبيرة إلى أصغر منها",
-   "reveal_at": "auto",
-   "duration": 17,
-   "narration": "دالة العاملي تُعرَّف بقاعدتين: حالة أساس عند الصفر تُساوي واحدًا، وخطوة تُردّ فيها الحالة الكبيرة إلى الحالة الأصغر منها مباشرة."
+  "id": "mathematics-for-cs/ch07-some-standard-recursive-functions",
+  "book": "mathematics-for-cs",
+  "title": "Some Standard Recursive Functions (بعض الدوال العودية القياسية)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "mcs-7-3-1-p02",
-   "kicker": "الترميز نفسه",
-   "kicker_en": "The same shape again",
-   "title": "ترميز المجموع",
-   "title_en": "A summation notation",
-   "title_px": 100,
-   "code": "S(0)     = 0\nS(n + 1) = f(n + 1) + S(n)    n >= 0",
-   "code_caption": "S(n) تختصر مجموع f من واحد إلى n",
-   "reveal_at": "auto",
-   "duration": 17,
-   "narration": "وترميز المجموع يُعرَّف بالشكل نفسه: صفر عند الصفر، ثم يُضاف الحدّ الجديد إلى مجموع ما قبله في كل مرة. فينتهي الردّ عند الحالة الأساسية، ويبقى التعريف صالحًا لكل عدد غير سالب."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.357
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-7-3-1-p03",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "قاعدتان لا أكثر",
-   "title_en": "A base case and a step",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "حالة أساس تُنهي الردّ",
-    "خطوة تُصغّر المسألة في كل مرة",
-    "وبهذين تُبرَّر الدالة تعريفًا عوديًّا سليمًا"
-   ],
-   "reveal_at": "auto",
-   "duration": 15,
-   "narration": "فكل تعريف عودي هنا يقوم على حالتين: حالة أساس تُنهي الردّ، وخطوة تُصغّر المسألة."
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-some-standard-recursive-functions.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "closing",
-   "id": "mcs-7-3-1-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تعريفات دوال غير سليمة الصياغة",
-   "title_en": "Ill-formed function definitions",
-   "title_px": 80,
-   "byline": "الصفحة التالية · تعريفات دوال غير سليمة الصياغة",
-   "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-ill-formed-function-definitions/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "duration": 5,
-   "reveal_at": "auto",
-   "narration": "وماذا يحدث حين تُكتب التعريفات على نحو غير سليم؟"
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-7-3-1-p01",
+      "kicker": "القسم 7.3 · الفصل 7",
+      "title": "العاملي",
+      "title_en": "The factorial",
+      "title_px": 100,
+      "code": "fac(0)     = 1\nfac(n + 1) = (n + 1) * fac(n)    n >= 0",
+      "code_caption": "حالة أساس، وخطوة تُردّ فيها الحالة الكبيرة إلى أصغر منها",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "دالة العاملي تُعرَّف بقاعدتين: حالة أساس عند الصفر تُساوي واحدًا، وخطوة تُردّ فيها الحالة الكبيرة إلى الحالة الأصغر منها مباشرة."
+    },
+    {
+      "template": "section",
+      "id": "mcs-7-3-1-p02",
+      "kicker": "الترميز نفسه",
+      "kicker_en": "The same shape again",
+      "title": "ترميز المجموع",
+      "title_en": "A summation notation",
+      "title_px": 100,
+      "code": "S(0)     = 0\nS(n + 1) = f(n + 1) + S(n)    n >= 0",
+      "code_caption": "S(n) تختصر مجموع f من واحد إلى n",
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "وترميز المجموع يُعرَّف بالشكل نفسه: صفر عند الصفر، ثم يُضاف الحدّ الجديد إلى مجموع ما قبله في كل مرة. فينتهي الردّ عند الحالة الأساسية، ويبقى التعريف صالحًا لكل عدد غير سالب."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-7-3-1-p03",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "قاعدتان لا أكثر",
+      "title_en": "A base case and a step",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "حالة أساس تُنهي الردّ",
+        "خطوة تُصغّر المسألة في كل مرة",
+        "وبهذين تُبرَّر الدالة تعريفًا عوديًّا سليمًا"
+      ],
+      "reveal_at": "auto",
+      "duration": 15,
+      "narration": "فكل تعريف عودي هنا يقوم على حالتين: حالة أساس تُنهي الردّ، وخطوة تُصغّر المسألة."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-7-3-1-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تعريفات دوال غير سليمة الصياغة",
+      "title_en": "Ill-formed Function Definitions",
+      "title_px": 78,
+      "byline": "القسم ٧٫٣٫٢",
+      "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-ill-formed-function-definitions/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية تعريفات دوال غير سليمة الصياغة.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
 }

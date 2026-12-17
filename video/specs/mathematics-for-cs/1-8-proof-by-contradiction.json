@@ -97,18 +97,18 @@
     },
     {
       "template": "closing",
-      "id": "mcs-1-8-p05",
+      "id": "mcs-1-8-proof-by-contradiction-p05",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "البرهان الجيّد في الممارسة",
       "title_en": "Good Proofs in Practice",
-      "title_px": 100,
-      "byline": "الفصل الأول · الجزء العاشر · البرهان الجيّد في الممارسة",
+      "title_px": 78,
+      "byline": "القسم ١٫٩",
       "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-good-proofs/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-      "duration": 10,
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية البرهان الجيّد في الممارسة.",
       "reveal_at": "auto",
-      "narration": "ننتقل الآن إلى البرهان الجيّد في الممارسة."
+      "duration": 12
     }
   ],
   "provenance": {

@@ -86,20 +86,18 @@
     },
     {
       "template": "closing",
+      "id": "mcs-2-0-overview-p04",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "براهين المبدأ",
-      "title_en": "Well ordering proofs",
-      "byline": "الفيديو الثاني · براهين مبدأ الترتيب الجيّد",
+      "title": "براهين مبدأ الترتيب الجيّد",
+      "title_en": "Well Ordering Proofs",
+      "title_px": 78,
+      "byline": "القسم ٢٫١",
       "url": "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-      "duration": 11.92,
-      "narration": "وسنعرض قوته بأمثلة بسيطة، ثم نستعمله لإثبات أن عمليات كثيرة تنتهي. لنبدأ بأول براهين المبدأ.",
-      "id": "mcs-2-0-overview-p04",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية براهين مبدأ الترتيب الجيّد.",
       "reveal_at": "auto",
-      "title_px": 96,
-      "item_px": 34,
-      "item_pad": 18
+      "duration": 12
     }
   ],
   "provenance": {

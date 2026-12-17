@@ -1,232 +1,232 @@
 {
- "id": "mathematics-for-cs/ch08-infinite-sets-3",
- "book": "mathematics-for-cs",
- "title": "أساس المجموعات ومفارقة راسل (Set theory and Russell's paradox)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 8 · section 8.3 (الفصل الثامن · القسم ٨٫٣)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.093
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-8-3-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "منطق المجموعات",
-   "title_en": "The foundations of sets",
-   "title_px": 88,
-   "byline": "الفصل الثامن · الجزء الثالث",
-   "lede": "الاستدلال العفوي في المجموعات يسقط في ثلاثة أسطر. فما الذي يحمل الرياضيات كلها بعد ذلك؟ حفنة من المسلّمات، وسؤال لم يُحسم.",
-   "stats": [
+  "id": "mathematics-for-cs/ch08-infinite-sets-3",
+  "book": "mathematics-for-cs",
+  "title": "أساس المجموعات ومفارقة راسل (Set theory and Russell's paradox)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 8 · section 8.3 (الفصل الثامن · القسم ٨٫٣)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.093
+  },
+  "scenes": [
     {
-     "value": "3",
-     "label": "أسطر تهدم نظرية"
+      "template": "title",
+      "id": "mcs-8-3-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "منطق المجموعات",
+      "title_en": "The foundations of sets",
+      "title_px": 88,
+      "byline": "الفصل الثامن · الجزء الثالث",
+      "lede": "الاستدلال العفوي في المجموعات يسقط في ثلاثة أسطر. فما الذي يحمل الرياضيات كلها بعد ذلك؟ حفنة من المسلّمات، وسؤال لم يُحسم.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أسطر تهدم نظرية"
+        },
+        {
+          "value": "∅",
+          "label": "ما تبدأ منه المجموعات"
+        },
+        {
+          "value": "1",
+          "label": "سؤال مفتوح بعد قرن"
+        }
+      ],
+      "narration": "الفصل الثامن، الجزء الثالث: أساس المجموعات. الاستدلال العفوي في المجموعات يسقط في ثلاثة أسطر، فما الذي يحمل الرياضيات كلها بعد ذلك؟ حفنة من المسلّمات وسؤال لم يُحسم.",
+      "reveal_at": "auto",
+      "duration": 16
     },
     {
-     "value": "∅",
-     "label": "ما تبدأ منه المجموعات"
+      "template": "section",
+      "id": "mcs-8-3-p02",
+      "kicker": "المفارقة",
+      "kicker_en": "The paradox",
+      "title": "مجموعة كل ما لا يحتوي نفسه",
+      "title_en": "The set of sets that exclude themselves",
+      "title_px": 80,
+      "items": [
+        "عرّف W بأنها مجموعة كل المجموعات التي لا تنتمي إلى نفسها",
+        "فبالنظرية العفوية، S في W إن وفقط إن S ليست في S",
+        "وخذ S هي W نفسها",
+        "فتحصل على W في W إن وفقط إن W ليست في W"
+      ],
+      "narration": "عرّف W بأنها مجموعة كل المجموعات التي لا تنتمي إلى نفسها. فبالنظرية العفوية، S في W إن وفقط إن S ليست في S، وخذ S هي W فتحصل على تناقض.",
+      "reveal_at": "auto",
+      "duration": 13
     },
     {
-     "value": "1",
-     "label": "سؤال مفتوح بعد قرن"
+      "template": "section",
+      "id": "mcs-8-3-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The damage",
+      "title": "ثلاثة أسطر تُسقط نظامًا",
+      "title_en": "Three lines sink a system",
+      "title_px": 84,
+      "items": [
+        "مفارقة راسل أسقطت محاولة Frege لأسس الرياضيات",
+        "واستدلالها يكاد يطابق برهان كانتور",
+        "ثم أمضى راسل مع Whitehead سنوات في نظرية بديلة",
+        "فأبسط استدلال في المجموعات كان كافيًا للهدم"
+      ],
+      "narration": "مفارقة راسل أسقطت محاولة Frege لأسس الرياضيات، واستدلالها يكاد يطابق برهان كانتور. ثم أمضى راسل وWhitehead سنوات في نظرية بديلة.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-8-3-p04",
+      "kicker": "العلاج",
+      "kicker_en": "The cure",
+      "title": "مسلّمات ZFC",
+      "title_en": "The ZFC axioms",
+      "title_px": 88,
+      "items": [
+        "حفنة من المسلّمات يُستنتج منها كل الرياضيات القياسية",
+        "وتبدأ من المجموعة الخالية وتبني منها",
+        "فمن ∅ نبني {∅} ثم {∅, {∅}} وهكذا",
+        "فالمجموعات تُبنى حرفيًّا من لا شيء"
+      ],
+      "narration": "حفنة من المسلّمات يُستنتج منها كل الرياضيات القياسية، وتبدأ من المجموعة الخالية. فمن ∅ نبني {∅} ثم {∅, {∅}}، والمجموعات تُبنى حرفيًّا من لا شيء.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-8-3-p05",
+      "kicker": "المسلّمة الحاسمة",
+      "kicker_en": "The deciding axiom",
+      "title": "مسلّمة الأساس",
+      "title_en": "The foundation axiom",
+      "title_px": 88,
+      "items": [
+        "ZFC بسيطة كمسلّمات Frege مع إضافة واحدة: الأساس",
+        "والأساس يقتضي أن كل مجموعة تُبنى من أبسط منها",
+        "فلا مجموعة تنتمي إلى نفسها",
+        "ومن ثمّ W ليست مجموعة أصلًا، بل تجمّع أكبر من أن يكون مجموعة"
+      ],
+      "narration": "ZFC بسيطة كمسلّمات Frege مع إضافة واحدة هي مسلّمة الأساس. وهي تقتضي أن كل مجموعة تُبنى من أبسط منها، فلا مجموعة تنتمي إلى نفسها، ومن ثمّ W ليست مجموعة.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "section",
+      "id": "mcs-8-3-p06",
+      "kicker": "المكسب",
+      "kicker_en": "The payoff",
+      "title": "كل المجموعات عودية",
+      "title_en": "Every set is recursive",
+      "title_px": 88,
+      "items": [
+        "عرّف صنف المجموعات العودية: ∅ أساسًا",
+        "وكل مجموعة غير خالية من عناصر الصنف داخلة فيه",
+        "فمسلّمة الأساس تستلزم أن كل المجموعات عودية",
+        "ومن ثمّ يجوز الاستقراء البنيوي على كل المجموعات"
+      ],
+      "narration": "عرّف صنف المجموعات العودية: ∅ أساسًا، وكل مجموعة غير خالية من عناصره داخلة فيه. فمسلّمة الأساس تستلزم أن كل المجموعات عودية، ويجوز عليها الاستقراء البنيوي.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-8-3-p07",
+      "eyebrow": "لماذا يهمّ",
+      "eyebrow_en": "Why it matters",
+      "title": "الاستقراء البنيوي يسري على كل شيء",
+      "title_en": "Structural induction reaches everything",
+      "title_px": 76,
+      "items": [
+        "كل المجموعات عودية بحسب الأساس",
+        "فما تبرهنه بالاستقراء البنيوي يصدق على كل المجموعات",
+        "والأداة التي بدأت بالسلاسل والأشجار",
+        "تصل إلى أساس الرياضيات نفسه"
+      ],
+      "narration": "كل المجموعات عودية بحسب مسلّمة الأساس، فما تبرهنه بالاستقراء البنيوي يصدق على كل المجموعات. والأداة التي بدأت بالسلاسل تصل إلى أساس الرياضيات نفسه.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-8-3-p08",
+      "kicker": "سحابة أولى",
+      "kicker_en": "A first cloud",
+      "title": "المسلّمات ليست منزَّلة",
+      "title_en": "The axioms were written by a person",
+      "title_px": 80,
+      "items": [
+        "ZFC اختلقها Zermelo، وقد يخطئ كأي إنسان",
+        "فلعله لم يصب كما لم يصب Frege",
+        "وسيُسقطه خلفٌ لراسل ببرهان مقولة ونقيضها",
+        "وحينها تنكسر الرياضيات كما نفهمها"
+      ],
+      "narration": "ZFC اختلقها Zermelo، وقد يخطئ كأي إنسان، فلعله لم يصب كما لم يصب Frege. ولو أسقطها خلفٌ لراسل ببرهان مقولة ونقيضها لانكسرت الرياضيات كما نفهمها.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-8-3-p09",
+      "kicker": "سحابة ثانية",
+      "kicker_en": "A second cloud",
+      "title": "كرة تصير كرتين",
+      "title_en": "One ball becomes two",
+      "title_px": 88,
+      "items": [
+        "مبرهنة Banach–Tarski نتيجة لمسلّمة الاختيار",
+        "كرة مصمتة تُقسَّم إلى ستّ قطع",
+        "ثم يُعاد ترتيبها صلبةً إلى كرتين بالحجم نفسه",
+        "والنتيجة صحيحة، وإن خالفت الحدس كلّه"
+      ],
+      "narration": "مبرهنة Banach–Tarski نتيجة لمسلّمة الاختيار: كرة تُقسَّم إلى ستّ قطع. ثم يُعاد ترتيبها صلبةً إلى كرتين بالحجم نفسه، والنتيجة صحيحة وإن خالفت الحدس.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-8-3-p10",
+      "kicker": "سحابة ثالثة",
+      "kicker_en": "A third cloud",
+      "title": "فرضية المتّصل",
+      "title_en": "The continuum hypothesis",
+      "title_px": 88,
+      "items": [
+        "سأل كانتور: هل ثمّة حجم بين حجم N وحجم مجموعاته الجزئية؟",
+        "فخمّن أن لا، وهذه فرضية المتّصل",
+        "وقد بيّن Gödel ثم Cohen أن ZFC لا تحسمها",
+        "فثمّة تجمّعان يطيعان ZFC، وفي أحدهما صحيحة وفي الآخر كاذبة"
+      ],
+      "narration": "سأل كانتور هل ثمّة حجم بين حجم N وحجم مجموعاته الجزئية، فخمّن أن لا، وهذه فرضية المتّصل. وقد بيّن Gödel ثم Cohen أن ZFC لا تحسمها، فلا هي صحيحة فيه ولا كاذبة.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "closing",
+      "id": "mcs-8-3-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مسلّمات ZFC للمجموعات",
+      "title_en": "The ZFC Axioms for Sets",
+      "title_px": 78,
+      "byline": "القسم ٨٫٣٫٢",
+      "url": "/book/mathematics-for-cs/ch08-infinite-sets/sec-zfc-axioms/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية مسلّمات ZFC للمجموعات.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل الثامن، الجزء الثالث: أساس المجموعات. الاستدلال العفوي في المجموعات يسقط في ثلاثة أسطر، فما الذي يحمل الرياضيات كلها بعد ذلك؟ حفنة من المسلّمات وسؤال لم يُحسم.",
-   "reveal_at": "auto",
-   "duration": 16
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-logic-of-sets.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-8-3-p02",
-   "kicker": "المفارقة",
-   "kicker_en": "The paradox",
-   "title": "مجموعة كل ما لا يحتوي نفسه",
-   "title_en": "The set of sets that exclude themselves",
-   "title_px": 80,
-   "items": [
-    "عرّف W بأنها مجموعة كل المجموعات التي لا تنتمي إلى نفسها",
-    "فبالنظرية العفوية، S في W إن وفقط إن S ليست في S",
-    "وخذ S هي W نفسها",
-    "فتحصل على W في W إن وفقط إن W ليست في W"
-   ],
-   "narration": "عرّف W بأنها مجموعة كل المجموعات التي لا تنتمي إلى نفسها. فبالنظرية العفوية، S في W إن وفقط إن S ليست في S، وخذ S هي W فتحصل على تناقض.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-8-3-p03",
-   "kicker": "الأثر",
-   "kicker_en": "The damage",
-   "title": "ثلاثة أسطر تُسقط نظامًا",
-   "title_en": "Three lines sink a system",
-   "title_px": 84,
-   "items": [
-    "مفارقة راسل أسقطت محاولة Frege لأسس الرياضيات",
-    "واستدلالها يكاد يطابق برهان كانتور",
-    "ثم أمضى راسل مع Whitehead سنوات في نظرية بديلة",
-    "فأبسط استدلال في المجموعات كان كافيًا للهدم"
-   ],
-   "narration": "مفارقة راسل أسقطت محاولة Frege لأسس الرياضيات، واستدلالها يكاد يطابق برهان كانتور. ثم أمضى راسل وWhitehead سنوات في نظرية بديلة.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-8-3-p04",
-   "kicker": "العلاج",
-   "kicker_en": "The cure",
-   "title": "مسلّمات ZFC",
-   "title_en": "The ZFC axioms",
-   "title_px": 88,
-   "items": [
-    "حفنة من المسلّمات يُستنتج منها كل الرياضيات القياسية",
-    "وتبدأ من المجموعة الخالية وتبني منها",
-    "فمن ∅ نبني {∅} ثم {∅, {∅}} وهكذا",
-    "فالمجموعات تُبنى حرفيًّا من لا شيء"
-   ],
-   "narration": "حفنة من المسلّمات يُستنتج منها كل الرياضيات القياسية، وتبدأ من المجموعة الخالية. فمن ∅ نبني {∅} ثم {∅, {∅}}، والمجموعات تُبنى حرفيًّا من لا شيء.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-8-3-p05",
-   "kicker": "المسلّمة الحاسمة",
-   "kicker_en": "The deciding axiom",
-   "title": "مسلّمة الأساس",
-   "title_en": "The foundation axiom",
-   "title_px": 88,
-   "items": [
-    "ZFC بسيطة كمسلّمات Frege مع إضافة واحدة: الأساس",
-    "والأساس يقتضي أن كل مجموعة تُبنى من أبسط منها",
-    "فلا مجموعة تنتمي إلى نفسها",
-    "ومن ثمّ W ليست مجموعة أصلًا، بل تجمّع أكبر من أن يكون مجموعة"
-   ],
-   "narration": "ZFC بسيطة كمسلّمات Frege مع إضافة واحدة هي مسلّمة الأساس. وهي تقتضي أن كل مجموعة تُبنى من أبسط منها، فلا مجموعة تنتمي إلى نفسها، ومن ثمّ W ليست مجموعة.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-8-3-p06",
-   "kicker": "المكسب",
-   "kicker_en": "The payoff",
-   "title": "كل المجموعات عودية",
-   "title_en": "Every set is recursive",
-   "title_px": 88,
-   "items": [
-    "عرّف صنف المجموعات العودية: ∅ أساسًا",
-    "وكل مجموعة غير خالية من عناصر الصنف داخلة فيه",
-    "فمسلّمة الأساس تستلزم أن كل المجموعات عودية",
-    "ومن ثمّ يجوز الاستقراء البنيوي على كل المجموعات"
-   ],
-   "narration": "عرّف صنف المجموعات العودية: ∅ أساسًا، وكل مجموعة غير خالية من عناصره داخلة فيه. فمسلّمة الأساس تستلزم أن كل المجموعات عودية، ويجوز عليها الاستقراء البنيوي.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-8-3-p07",
-   "eyebrow": "لماذا يهمّ",
-   "eyebrow_en": "Why it matters",
-   "title": "الاستقراء البنيوي يسري على كل شيء",
-   "title_en": "Structural induction reaches everything",
-   "title_px": 76,
-   "items": [
-    "كل المجموعات عودية بحسب الأساس",
-    "فما تبرهنه بالاستقراء البنيوي يصدق على كل المجموعات",
-    "والأداة التي بدأت بالسلاسل والأشجار",
-    "تصل إلى أساس الرياضيات نفسه"
-   ],
-   "narration": "كل المجموعات عودية بحسب مسلّمة الأساس، فما تبرهنه بالاستقراء البنيوي يصدق على كل المجموعات. والأداة التي بدأت بالسلاسل تصل إلى أساس الرياضيات نفسه.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-8-3-p08",
-   "kicker": "سحابة أولى",
-   "kicker_en": "A first cloud",
-   "title": "المسلّمات ليست منزَّلة",
-   "title_en": "The axioms were written by a person",
-   "title_px": 80,
-   "items": [
-    "ZFC اختلقها Zermelo، وقد يخطئ كأي إنسان",
-    "فلعله لم يصب كما لم يصب Frege",
-    "وسيُسقطه خلفٌ لراسل ببرهان مقولة ونقيضها",
-    "وحينها تنكسر الرياضيات كما نفهمها"
-   ],
-   "narration": "ZFC اختلقها Zermelo، وقد يخطئ كأي إنسان، فلعله لم يصب كما لم يصب Frege. ولو أسقطها خلفٌ لراسل ببرهان مقولة ونقيضها لانكسرت الرياضيات كما نفهمها.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-8-3-p09",
-   "kicker": "سحابة ثانية",
-   "kicker_en": "A second cloud",
-   "title": "كرة تصير كرتين",
-   "title_en": "One ball becomes two",
-   "title_px": 88,
-   "items": [
-    "مبرهنة Banach–Tarski نتيجة لمسلّمة الاختيار",
-    "كرة مصمتة تُقسَّم إلى ستّ قطع",
-    "ثم يُعاد ترتيبها صلبةً إلى كرتين بالحجم نفسه",
-    "والنتيجة صحيحة، وإن خالفت الحدس كلّه"
-   ],
-   "narration": "مبرهنة Banach–Tarski نتيجة لمسلّمة الاختيار: كرة تُقسَّم إلى ستّ قطع. ثم يُعاد ترتيبها صلبةً إلى كرتين بالحجم نفسه، والنتيجة صحيحة وإن خالفت الحدس.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-8-3-p10",
-   "kicker": "سحابة ثالثة",
-   "kicker_en": "A third cloud",
-   "title": "فرضية المتّصل",
-   "title_en": "The continuum hypothesis",
-   "title_px": 88,
-   "items": [
-    "سأل كانتور: هل ثمّة حجم بين حجم N وحجم مجموعاته الجزئية؟",
-    "فخمّن أن لا، وهذه فرضية المتّصل",
-    "وقد بيّن Gödel ثم Cohen أن ZFC لا تحسمها",
-    "فثمّة تجمّعان يطيعان ZFC، وفي أحدهما صحيحة وفي الآخر كاذبة"
-   ],
-   "narration": "سأل كانتور هل ثمّة حجم بين حجم N وحجم مجموعاته الجزئية، فخمّن أن لا، وهذه فرضية المتّصل. وقد بيّن Gödel ثم Cohen أن ZFC لا تحسمها، فلا هي صحيحة فيه ولا كاذبة.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "closing",
-   "id": "mcs-8-3-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "نظرية الأعداد",
-   "title_en": "Number theory",
-   "title_px": 92,
-   "byline": "الفصل التاسع",
-   "url": "/book/mathematics-for-cs/ch09-number-theory/index/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "narration": "بهذا يُختم الفصل عند حدّ ما نعرفه. والفصل التالي ينزل من هذه الأسس إلى أقدم ما فيها: الأعداد الصحيحة وقابلية القسمة.",
-   "reveal_at": "auto",
-   "duration": 12
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-logic-of-sets.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

@@ -1,232 +1,232 @@
 {
- "id": "mathematics-for-cs/ch09-number-theory-3",
- "book": "mathematics-for-cs",
- "title": "الحساب النمطي ومبرهنة أويلر (Modular arithmetic and Euler)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 9 · section 9.6 (الفصل التاسع · القسم ٩٫٦)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.183
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-9-3-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "الحساب النمطي",
-   "title_en": "Modular arithmetic",
-   "title_px": 88,
-   "byline": "الفصل التاسع · الجزء الثالث",
-   "lede": "غاوس أدخل التطابق، فصار للأعداد الصحيحة حساب يُدار على ساعة: النتيجة لا تخرج عن باقٍ. وعليه يقوم التشفير.",
-   "stats": [
+  "id": "mathematics-for-cs/ch09-number-theory-3",
+  "book": "mathematics-for-cs",
+  "title": "الحساب النمطي ومبرهنة أويلر (Modular arithmetic and Euler)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 9 · section 9.6 (الفصل التاسع · القسم ٩٫٦)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.183
+  },
+  "scenes": [
     {
-     "value": "n",
-     "label": "ساعة الحساب"
+      "template": "title",
+      "id": "mcs-9-3-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "الحساب النمطي",
+      "title_en": "Modular arithmetic",
+      "title_px": 88,
+      "byline": "الفصل التاسع · الجزء الثالث",
+      "lede": "غاوس أدخل التطابق، فصار للأعداد الصحيحة حساب يُدار على ساعة: النتيجة لا تخرج عن باقٍ. وعليه يقوم التشفير.",
+      "stats": [
+        {
+          "value": "n",
+          "label": "ساعة الحساب"
+        },
+        {
+          "value": "φ(n)",
+          "label": "أعداد أوّلية نسبيًّا"
+        },
+        {
+          "value": "1",
+          "label": "باقي القوة عند أويلر"
+        }
+      ],
+      "narration": "الفصل التاسع، الجزء الثالث: الحساب النمطي. غاوس أدخل التطابق، فصار للأعداد الصحيحة حساب يُدار على ساعة: النتيجة لا تخرج عن باقٍ.",
+      "reveal_at": "auto",
+      "duration": 13
     },
     {
-     "value": "φ(n)",
-     "label": "أعداد أوّلية نسبيًّا"
+      "template": "section",
+      "id": "mcs-9-3-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "التطابق",
+      "title_en": "Congruence",
+      "title_px": 92,
+      "items": [
+        "a يطابق b بالقياس n إن كان n يقسم الفرق بينهما",
+        "ونكتب ذلك a ≡ b بالقياس n",
+        "فالتطابق يعني تساوي الباقيين عند القسمة على n",
+        "وهو علاقة تكافؤ على الأعداد الصحيحة"
+      ],
+      "narration": "a يطابق b بالقياس n إن كان n يقسم الفرق بينهما، ونكتب ذلك بعلامة التطابق. فالتطابق يعني تساوي الباقيين عند القسمة على n.",
+      "reveal_at": "auto",
+      "duration": 12
     },
     {
-     "value": "1",
-     "label": "باقي القوة عند أويلر"
+      "template": "section",
+      "id": "mcs-9-3-p03",
+      "kicker": "السبب",
+      "kicker_en": "The reason",
+      "title": "التطابق يحفظ العمليات",
+      "title_en": "Congruence preserves operations",
+      "title_px": 80,
+      "items": [
+        "إن تطابق عددان تطابق مجموعهما وحاصله",
+        "فيمكن استبدال أي معامل ببقية قسمته",
+        "ولا تتغيّر النتيجة النهائية",
+        "وهذا هو المبدأ العام لحساب البواقي"
+      ],
+      "narration": "إن تطابق عددان تطابق مجموعهما وحاصله. فاستبدال أي معامل ببقية قسمته لا يغيّر النتيجة النهائية، وهذا مبدأ حساب البواقي.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-3-p04",
+      "kicker": "الحلقة",
+      "kicker_en": "The ring",
+      "title": "الأعداد الصحيحة النمطية",
+      "title_en": "The integers modulo n",
+      "title_px": 84,
+      "items": [
+        "عرّف الجمع النمطي بجمع ثم أخذ الباقي فورًا",
+        "وكذلك الضرب النمطي",
+        "فتحصل على حلقة Z_n ذات n عنصرًا",
+        "وبواقي القوى الكبيرة تُحسب فيها بلا انفجار"
+      ],
+      "narration": "عرّف الجمع النمطي بجمع ثم أخذ الباقي فورًا، وكذلك الضرب. فتحصل على حلقة Z_n ذات n عنصرًا، وبواقي القوى الكبيرة تُحسب فيها بلا انفجار.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-3-p05",
+      "kicker": "النظير",
+      "kicker_en": "The inverse",
+      "title": "النظير الضربي",
+      "title_en": "Multiplicative inverse",
+      "title_px": 88,
+      "items": [
+        "نظير x هو عدد x⁻¹ بحيث حاصل ضربهما يساوي واحدًا",
+        "في الأعداد الجذرية لكل عدد غير صفر نظير",
+        "وفي الأعداد الصحيحة لا نظير إلا لواحد وسالب واحد",
+        "وفي Z_n تصير المسألة أدقّ"
+      ],
+      "narration": "نظير x هو عدد بحيث حاصل ضربه في x يساوي واحدًا. في الأعداد الجذرية لكل عدد غير صفر نظير، وفي الأعداد الصحيحة لا نظير إلا لواحد وسالب واحد، وفي Z_n تصير المسألة أدقّ.",
+      "reveal_at": "auto",
+      "duration": 16
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-3-p06",
+      "kicker": "في Z_n",
+      "kicker_en": "In Zn",
+      "title": "متى يوجد النظير؟",
+      "title_en": "When an inverse exists",
+      "title_px": 88,
+      "items": [
+        "للعدد نظير في Z_n إن وفقط إن كان أوّليًّا نسبيًّا لـ n",
+        "فالقاسم المشترك الأكبر بينهما واحد",
+        "والمُسحِق يعطي النظير مباشرة",
+        "وإن لم يكن أوّليًّا نسبيًّا فلا نظير"
+      ],
+      "narration": "للعدد نظير في Z_n إن وفقط إن كان أوّليًّا نسبيًّا لـ n، أي إن القاسم المشترك الأكبر بينهما واحد. والمُسحِق يعطي النظير مباشرة.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-9-3-p07",
+      "eyebrow": "تحذير",
+      "eyebrow_en": "A warning",
+      "title": "لا اختصار بلا نظير",
+      "title_en": "No cancelling without an inverse",
+      "title_px": 80,
+      "items": [
+        "في الأعداد الصحيحة تختصر العامل المشترك",
+        "وفي Z_n لا يجوز الاختصار إلا بعامل له نظير",
+        "فاثنان في ثلاثة يطابق اثنين في ثمانية بالقياس عشرة",
+        "ومع ذلك ثلاثة لا يطابق ثمانية، لأن الاثنين لا نظير له"
+      ],
+      "narration": "في الأعداد الصحيحة تختصر العامل المشترك، وفي Z_n لا يجوز الاختصار إلا بعامل له نظير. فـ ٢ في ٣ يطابق ٢ في ٨ بالقياس عشرة، ومع ذلك ٣ لا يطابق ٨.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-3-p08",
+      "kicker": "دالة أويلر",
+      "kicker_en": "Euler's function",
+      "title": "φ(n)",
+      "title_en": "Euler's totient",
+      "title_px": 92,
+      "items": [
+        "φ(n) عدد الأعداد في المدى من صفر إلى n الأوّلية نسبيًّا لـ n",
+        "فإذا كان n أوّليًّا فكل ما دونه أوّلي نسبيًّا له",
+        "ومن ثمّ φ(p) = p − 1",
+        "ولحاصل ضرب أوّليين: φ(pq) = (p−1)(q−1)"
+      ],
+      "narration": "دالة أويلر تعدّ الأعداد الأوّلية نسبيًّا لـ n في المدى من صفر إلى n. فإذا كان n أوّليًّا فكل ما دونه أوّلي نسبيًّا له، ومن ثمّ φ لـ p تساوي p ناقص واحد.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-3-p09",
+      "kicker": "المبرهنة",
+      "kicker_en": "The theorem",
+      "title": "مبرهنة أويلر",
+      "title_en": "Euler's theorem",
+      "title_px": 88,
+      "items": [
+        "إن كان n و k أوّليين نسبيًّا",
+        "فإن k مرفوعًا إلى φ(n) يطابق واحدًا بالقياس n",
+        "فالقوة الكبيرة تنطبق على واحد",
+        "ومن هنا تُحسب البواقي في خطوات قليلة"
+      ],
+      "narration": "إن كان n و k أوّليين نسبيًّا فإن k مرفوعًا إلى φ من n يطابق واحدًا بالقياس n. فالقوة الكبيرة تنطبق على واحد، ومن هنا تُحسب البواقي في خطوات قليلة.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-9-3-p10",
+      "kicker": "الأثر",
+      "kicker_en": "The consequence",
+      "title": "قوة في ساعة",
+      "title_en": "Powers on a clock",
+      "title_px": 88,
+      "items": [
+        "الأُسّ يمكن اختزاله بالقياس φ(n)",
+        "فلا حاجة إلى ضرب متكرّر مليار مرّة",
+        "والحساب كله يبقى داخل الأعداد الصغيرة",
+        "وهذه هي الأداة التي يحتاجها التشفير"
+      ],
+      "narration": "الأُسّ يمكن اختزاله بالقياس φ من n، فلا حاجة إلى ضرب متكرّر مليار مرّة. والحساب كله يبقى داخل الأعداد الصغيرة، وهذه أداة التشفير.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "closing",
+      "id": "mcs-9-3-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حساب البواقي",
+      "title_en": "Remainder Arithmetic",
+      "title_px": 78,
+      "byline": "القسم ٩٫٧",
+      "url": "/book/mathematics-for-cs/ch09-number-theory/sec-remainder-arithmetic/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية حساب البواقي.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل التاسع، الجزء الثالث: الحساب النمطي. غاوس أدخل التطابق، فصار للأعداد الصحيحة حساب يُدار على ساعة: النتيجة لا تخرج عن باقٍ.",
-   "reveal_at": "auto",
-   "duration": 13
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch09-number-theory--sec-modular-arithmetic.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-9-3-p02",
-   "kicker": "التعريف",
-   "kicker_en": "The definition",
-   "title": "التطابق",
-   "title_en": "Congruence",
-   "title_px": 92,
-   "items": [
-    "a يطابق b بالقياس n إن كان n يقسم الفرق بينهما",
-    "ونكتب ذلك a ≡ b بالقياس n",
-    "فالتطابق يعني تساوي الباقيين عند القسمة على n",
-    "وهو علاقة تكافؤ على الأعداد الصحيحة"
-   ],
-   "narration": "a يطابق b بالقياس n إن كان n يقسم الفرق بينهما، ونكتب ذلك بعلامة التطابق. فالتطابق يعني تساوي الباقيين عند القسمة على n.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-3-p03",
-   "kicker": "السبب",
-   "kicker_en": "The reason",
-   "title": "التطابق يحفظ العمليات",
-   "title_en": "Congruence preserves operations",
-   "title_px": 80,
-   "items": [
-    "إن تطابق عددان تطابق مجموعهما وحاصله",
-    "فيمكن استبدال أي معامل ببقية قسمته",
-    "ولا تتغيّر النتيجة النهائية",
-    "وهذا هو المبدأ العام لحساب البواقي"
-   ],
-   "narration": "إن تطابق عددان تطابق مجموعهما وحاصله. فاستبدال أي معامل ببقية قسمته لا يغيّر النتيجة النهائية، وهذا مبدأ حساب البواقي.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-3-p04",
-   "kicker": "الحلقة",
-   "kicker_en": "The ring",
-   "title": "الأعداد الصحيحة النمطية",
-   "title_en": "The integers modulo n",
-   "title_px": 84,
-   "items": [
-    "عرّف الجمع النمطي بجمع ثم أخذ الباقي فورًا",
-    "وكذلك الضرب النمطي",
-    "فتحصل على حلقة Z_n ذات n عنصرًا",
-    "وبواقي القوى الكبيرة تُحسب فيها بلا انفجار"
-   ],
-   "narration": "عرّف الجمع النمطي بجمع ثم أخذ الباقي فورًا، وكذلك الضرب. فتحصل على حلقة Z_n ذات n عنصرًا، وبواقي القوى الكبيرة تُحسب فيها بلا انفجار.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-3-p05",
-   "kicker": "النظير",
-   "kicker_en": "The inverse",
-   "title": "النظير الضربي",
-   "title_en": "Multiplicative inverse",
-   "title_px": 88,
-   "items": [
-    "نظير x هو عدد x⁻¹ بحيث حاصل ضربهما يساوي واحدًا",
-    "في الأعداد الجذرية لكل عدد غير صفر نظير",
-    "وفي الأعداد الصحيحة لا نظير إلا لواحد وسالب واحد",
-    "وفي Z_n تصير المسألة أدقّ"
-   ],
-   "narration": "نظير x هو عدد بحيث حاصل ضربه في x يساوي واحدًا. في الأعداد الجذرية لكل عدد غير صفر نظير، وفي الأعداد الصحيحة لا نظير إلا لواحد وسالب واحد، وفي Z_n تصير المسألة أدقّ.",
-   "reveal_at": "auto",
-   "duration": 16
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-3-p06",
-   "kicker": "في Z_n",
-   "kicker_en": "In Zn",
-   "title": "متى يوجد النظير؟",
-   "title_en": "When an inverse exists",
-   "title_px": 88,
-   "items": [
-    "للعدد نظير في Z_n إن وفقط إن كان أوّليًّا نسبيًّا لـ n",
-    "فالقاسم المشترك الأكبر بينهما واحد",
-    "والمُسحِق يعطي النظير مباشرة",
-    "وإن لم يكن أوّليًّا نسبيًّا فلا نظير"
-   ],
-   "narration": "للعدد نظير في Z_n إن وفقط إن كان أوّليًّا نسبيًّا لـ n، أي إن القاسم المشترك الأكبر بينهما واحد. والمُسحِق يعطي النظير مباشرة.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-9-3-p07",
-   "eyebrow": "تحذير",
-   "eyebrow_en": "A warning",
-   "title": "لا اختصار بلا نظير",
-   "title_en": "No cancelling without an inverse",
-   "title_px": 80,
-   "items": [
-    "في الأعداد الصحيحة تختصر العامل المشترك",
-    "وفي Z_n لا يجوز الاختصار إلا بعامل له نظير",
-    "فاثنان في ثلاثة يطابق اثنين في ثمانية بالقياس عشرة",
-    "ومع ذلك ثلاثة لا يطابق ثمانية، لأن الاثنين لا نظير له"
-   ],
-   "narration": "في الأعداد الصحيحة تختصر العامل المشترك، وفي Z_n لا يجوز الاختصار إلا بعامل له نظير. فـ ٢ في ٣ يطابق ٢ في ٨ بالقياس عشرة، ومع ذلك ٣ لا يطابق ٨.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-3-p08",
-   "kicker": "دالة أويلر",
-   "kicker_en": "Euler's function",
-   "title": "φ(n)",
-   "title_en": "Euler's totient",
-   "title_px": 92,
-   "items": [
-    "φ(n) عدد الأعداد في المدى من صفر إلى n الأوّلية نسبيًّا لـ n",
-    "فإذا كان n أوّليًّا فكل ما دونه أوّلي نسبيًّا له",
-    "ومن ثمّ φ(p) = p − 1",
-    "ولحاصل ضرب أوّليين: φ(pq) = (p−1)(q−1)"
-   ],
-   "narration": "دالة أويلر تعدّ الأعداد الأوّلية نسبيًّا لـ n في المدى من صفر إلى n. فإذا كان n أوّليًّا فكل ما دونه أوّلي نسبيًّا له، ومن ثمّ φ لـ p تساوي p ناقص واحد.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-3-p09",
-   "kicker": "المبرهنة",
-   "kicker_en": "The theorem",
-   "title": "مبرهنة أويلر",
-   "title_en": "Euler's theorem",
-   "title_px": 88,
-   "items": [
-    "إن كان n و k أوّليين نسبيًّا",
-    "فإن k مرفوعًا إلى φ(n) يطابق واحدًا بالقياس n",
-    "فالقوة الكبيرة تنطبق على واحد",
-    "ومن هنا تُحسب البواقي في خطوات قليلة"
-   ],
-   "narration": "إن كان n و k أوّليين نسبيًّا فإن k مرفوعًا إلى φ من n يطابق واحدًا بالقياس n. فالقوة الكبيرة تنطبق على واحد، ومن هنا تُحسب البواقي في خطوات قليلة.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-9-3-p10",
-   "kicker": "الأثر",
-   "kicker_en": "The consequence",
-   "title": "قوة في ساعة",
-   "title_en": "Powers on a clock",
-   "title_px": 88,
-   "items": [
-    "الأُسّ يمكن اختزاله بالقياس φ(n)",
-    "فلا حاجة إلى ضرب متكرّر مليار مرّة",
-    "والحساب كله يبقى داخل الأعداد الصغيرة",
-    "وهذه هي الأداة التي يحتاجها التشفير"
-   ],
-   "narration": "الأُسّ يمكن اختزاله بالقياس φ من n، فلا حاجة إلى ضرب متكرّر مليار مرّة. والحساب كله يبقى داخل الأعداد الصغيرة، وهذه أداة التشفير.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "closing",
-   "id": "mcs-9-3-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التشفير بالمفتاح العام RSA",
-   "title_en": "RSA Public Key Encryption",
-   "title_px": 78,
-   "byline": "القسم ٩٫١١",
-   "url": "/book/mathematics-for-cs/ch09-number-theory/sec-rsa-public-key-encryption/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-   "narration": "صار عندك ساعة حساب، ونظيرًا ضربيًّا، ومبرهنة تُنزل القوى الكبيرة إلى واحد. والجزء التالي يبني بها نظامًا يُرسل به الناس أسرارهم على مسمع من الجميع.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch09-number-theory--sec-modular-arithmetic.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

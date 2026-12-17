@@ -1,166 +1,166 @@
 {
- "id": "mathematics-for-cs/ch20-deviation--sec-estimation-by-random-sampling",
- "book": "mathematics-for-cs",
- "title": "Estimation by Random Sampling (التقدير بالمعاينة العشوائية)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 20 · section 20.4 (الفصل العشرون · القسم ٢٠٫٤)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 6.0
- },
- "provenance": {
-  "page": "content/mathematics-for-cs/ch20-deviation--sec-estimation-by-random-sampling.md",
-  "narration_source": "Written for that lesson; voiced by Achird through the main agent. This spec was reconstructed from the delivered film.",
-  "reconstructed": "cards transcribed from the published film's own frames, narration from its caption track; the film was built before this spec existed"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "المعاينة والمجاميع",
-   "title_en": "Sampling and sums",
-   "title_px": 96,
-   "byline": "الفصل العشرون · الجزء الخامس",
-   "lede": "عيّنة صغيرة تخبرك عن مجتمع كبير. والحدود التي بنيناها هي ما يجعل ذلك ممكنًا.",
-   "stats": [
+  "id": "mathematics-for-cs/ch20-deviation--sec-estimation-by-random-sampling",
+  "book": "mathematics-for-cs",
+  "title": "Estimation by Random Sampling (التقدير بالمعاينة العشوائية)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 20 · section 20.4 (الفصل العشرون · القسم ٢٠٫٤)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.0
+  },
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch20-deviation--sec-estimation-by-random-sampling.md",
+    "narration_source": "Written for that lesson; voiced by Achird through the main agent. This spec was reconstructed from the delivered film.",
+    "reconstructed": "cards transcribed from the published film's own frames, narration from its caption track; the film was built before this spec existed"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "1/k²",
-     "label": "حدّ تشيبيشيف"
+      "template": "title",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "المعاينة والمجاميع",
+      "title_en": "Sampling and sums",
+      "title_px": 96,
+      "byline": "الفصل العشرون · الجزء الخامس",
+      "lede": "عيّنة صغيرة تخبرك عن مجتمع كبير. والحدود التي بنيناها هي ما يجعل ذلك ممكنًا.",
+      "stats": [
+        {
+          "value": "1/k²",
+          "label": "حدّ تشيبيشيف"
+        },
+        {
+          "value": "√n",
+          "label": "دقة تكبر بالجذر"
+        },
+        {
+          "value": "2010",
+          "label": "استطلاع ماساتشوستس"
+        }
+      ],
+      "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p01",
+      "reveal_at": "auto",
+      "duration": 8.01,
+      "narration": "الفصل العشرون: التقدير بالمعاينة العشوائية، ثم مجاميع المتغيّرات العشوائية."
     },
     {
-     "value": "√n",
-     "label": "دقة تكبر بالجذر"
+      "template": "section",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "استطلاع ٢٠١٠",
+      "title_en": "The 2010 poll",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "استطلاع مبكّر أظهر تقدّمًا جمهوريًّا في ماساتشوستس",
+        "وكانت المفاجأة أن التوقّع خالف ذلك",
+        "فالسؤال: كيف نقدّر من عيّنة؟"
+      ],
+      "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p02",
+      "reveal_at": "auto",
+      "duration": 12.44,
+      "narration": "استطلاع مبكّر في ماساتشوستس عام ألفين وعشرة أظهر تقدّمًا جمهوريًّا، وكانت المفاجأة أن التوقّع خالف ذلك. فالسؤال: كيف نقدّر من عيّنة؟"
     },
     {
-     "value": "2010",
-     "label": "استطلاع ماساتشوستس"
+      "template": "section",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "المتغيّر المؤشّر",
+      "title_en": "The indicator",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "نكوّد كل ناخب بمؤشّر واحد أو صفر",
+        "وتوقّع المؤشّر هو احتمال التصويت",
+        "فمتوسّط العيّنة يقدّر متوسّط المجتمع"
+      ],
+      "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p03",
+      "reveal_at": "auto",
+      "duration": 11.04,
+      "narration": "نكوّد كل ناخب بمؤشّر واحد أو صفر، وتوقّع المؤشّر هو احتمال التصويت، فمتوسّط العيّنة يقدّر متوسّط المجتمع."
+    },
+    {
+      "template": "section",
+      "kicker": "النتيجة",
+      "kicker_en": "The result",
+      "title": "العيّنة تكفي",
+      "title_en": "The sample suffices",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "حدّ تشيبيشيف يعطي دقّة التقدير",
+        "والدقّة تتحسّن بجذر حجم العيّنة",
+        "فلا حاجة إلى مسح المجتمع كله"
+      ],
+      "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p04",
+      "reveal_at": "auto",
+      "duration": 9.4,
+      "narration": "حدّ تشيبيشيف يعطي دقّة التقدير، والدقّة تتحسّن بجذر حجم العيّنة، فلا حاجة إلى مسح المجتمع كله."
+    },
+    {
+      "template": "section",
+      "kicker": "المجاميع",
+      "kicker_en": "Sums",
+      "title": "مجاميع المتغيّرات",
+      "title_en": "Sums of random variables",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "توقّع المجموع مجموع التوقّعات",
+        "وتباين المجموع مجموع التباينات إن كانت مستقلة",
+        "فتُحسب المجاميع الكبيرة بسهولة"
+      ],
+      "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p05",
+      "reveal_at": "auto",
+      "duration": 11.28,
+      "narration": "توقّع المجموع مجموع التوقّعات، وتباين المجموع مجموع التباينات إن كانت مستقلة. فتُحسب المجاميع الكبيرة بسهولة."
+    },
+    {
+      "template": "section",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "ما يعرفه تشيبيشيف وحده",
+      "title_en": "What Chebyshev alone can say",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "إن كان كل ما تعرفه عن متغيّر هو متوسّطه وتباينه",
+        "فتشيبيشيف هي أفضل ما يمكن",
+        "ولا حدّ أفضل بلا معلومة إضافية"
+      ],
+      "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p06",
+      "reveal_at": "auto",
+      "duration": 15.881,
+      "narration": "إن كان كل ما تعرفه عن متغيّر هو متوسّطه وتباينه، فمبرهنة تشيبيشيف هي أفضل ما يمكن، ولا حدّ أفضل بلا معلومة إضافية. بهذا صار الانحراف مقدّرًا والمعاينة ممكنة."
+    },
+    {
+      "template": "closing",
+      "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p07",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مجاميع المتغيّرات العشوائية",
+      "title_en": "Sums of Random Variables",
+      "title_px": 78,
+      "byline": "القسم ٢٠٫٥",
+      "url": "/book/mathematics-for-cs/ch20-deviation/sec-sums-of-random-variables/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية مجاميع المتغيّرات العشوائية.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p01",
-   "reveal_at": "auto",
-   "duration": 8.01,
-   "narration": "الفصل العشرون: التقدير بالمعاينة العشوائية، ثم مجاميع المتغيّرات العشوائية."
-  },
-  {
-   "template": "section",
-   "kicker": "المثال",
-   "kicker_en": "The example",
-   "title": "استطلاع ٢٠١٠",
-   "title_en": "The 2010 poll",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "استطلاع مبكّر أظهر تقدّمًا جمهوريًّا في ماساتشوستس",
-    "وكانت المفاجأة أن التوقّع خالف ذلك",
-    "فالسؤال: كيف نقدّر من عيّنة؟"
-   ],
-   "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p02",
-   "reveal_at": "auto",
-   "duration": 12.44,
-   "narration": "استطلاع مبكّر في ماساتشوستس عام ألفين وعشرة أظهر تقدّمًا جمهوريًّا، وكانت المفاجأة أن التوقّع خالف ذلك. فالسؤال: كيف نقدّر من عيّنة؟"
-  },
-  {
-   "template": "section",
-   "kicker": "الأداة",
-   "kicker_en": "The tool",
-   "title": "المتغيّر المؤشّر",
-   "title_en": "The indicator",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "نكوّد كل ناخب بمؤشّر واحد أو صفر",
-    "وتوقّع المؤشّر هو احتمال التصويت",
-    "فمتوسّط العيّنة يقدّر متوسّط المجتمع"
-   ],
-   "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p03",
-   "reveal_at": "auto",
-   "duration": 11.04,
-   "narration": "نكوّد كل ناخب بمؤشّر واحد أو صفر، وتوقّع المؤشّر هو احتمال التصويت، فمتوسّط العيّنة يقدّر متوسّط المجتمع."
-  },
-  {
-   "template": "section",
-   "kicker": "النتيجة",
-   "kicker_en": "The result",
-   "title": "العيّنة تكفي",
-   "title_en": "The sample suffices",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "حدّ تشيبيشيف يعطي دقّة التقدير",
-    "والدقّة تتحسّن بجذر حجم العيّنة",
-    "فلا حاجة إلى مسح المجتمع كله"
-   ],
-   "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p04",
-   "reveal_at": "auto",
-   "duration": 9.4,
-   "narration": "حدّ تشيبيشيف يعطي دقّة التقدير، والدقّة تتحسّن بجذر حجم العيّنة، فلا حاجة إلى مسح المجتمع كله."
-  },
-  {
-   "template": "section",
-   "kicker": "المجاميع",
-   "kicker_en": "Sums",
-   "title": "مجاميع المتغيّرات",
-   "title_en": "Sums of random variables",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "توقّع المجموع مجموع التوقّعات",
-    "وتباين المجموع مجموع التباينات إن كانت مستقلة",
-    "فتُحسب المجاميع الكبيرة بسهولة"
-   ],
-   "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p05",
-   "reveal_at": "auto",
-   "duration": 11.28,
-   "narration": "توقّع المجموع مجموع التوقّعات، وتباين المجموع مجموع التباينات إن كانت مستقلة. فتُحسب المجاميع الكبيرة بسهولة."
-  },
-  {
-   "template": "section",
-   "kicker": "الحدّ",
-   "kicker_en": "The limit",
-   "title": "ما يعرفه تشيبيشيف وحده",
-   "title_en": "What Chebyshev alone can say",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "إن كان كل ما تعرفه عن متغيّر هو متوسّطه وتباينه",
-    "فتشيبيشيف هي أفضل ما يمكن",
-    "ولا حدّ أفضل بلا معلومة إضافية"
-   ],
-   "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-p06",
-   "reveal_at": "auto",
-   "duration": 15.881,
-   "narration": "إن كان كل ما تعرفه عن متغيّر هو متوسّطه وتباينه، فمبرهنة تشيبيشيف هي أفضل ما يمكن، ولا حدّ أفضل بلا معلومة إضافية. بهذا صار الانحراف مقدّرًا والمعاينة ممكنة."
-  },
-  {
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المشي العشوائي",
-   "title_en": "Random Walks",
-   "title_px": 100,
-   "byline": "الفصل الحادي والعشرون · الجزء الأول",
-   "url": "/book/mathematics-for-cs/ch21-random-walks/index/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "id": "mathematics-for-cs-ch20-deviation--sec-estimation-by-random-sampling-closing",
-   "reveal_at": "auto",
-   "duration": 6.382,
-   "narration": "والفصل التالي يطبّق ذلك على المشي العشوائي وخسارة المقامر."
-  }
- ]
+  ]
 }

@@ -1,215 +1,215 @@
 {
- "id": "mathematics-for-cs/ch13-planar-graphs-1",
- "book": "mathematics-for-cs",
- "title": "الرسوم المستوية (Planar graphs)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.905
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-13-1-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "الرسوم المستوية",
-   "title_en": "Planar graphs",
-   "title_px": 88,
-   "byline": "الفصل الثالث عشر",
-   "lede": "ثلاثة بيوت كلاب وثلاثة بيوت بشر، ومسارات لا تتقاطع. لغز صغير يفتح بابًا: أي رسم يمكن رسمه على الورقة بلا تقاطع؟",
-   "stats": [
+  "id": "mathematics-for-cs/ch13-planar-graphs-1",
+  "book": "mathematics-for-cs",
+  "title": "الرسوم المستوية (Planar graphs)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.905
+  },
+  "scenes": [
     {
-     "value": "v − e + f = 2",
-     "label": "صيغة أويلر"
+      "template": "title",
+      "id": "mcs-13-1-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "الرسوم المستوية",
+      "title_en": "Planar graphs",
+      "title_px": 88,
+      "byline": "الفصل الثالث عشر",
+      "lede": "ثلاثة بيوت كلاب وثلاثة بيوت بشر، ومسارات لا تتقاطع. لغز صغير يفتح بابًا: أي رسم يمكن رسمه على الورقة بلا تقاطع؟",
+      "stats": [
+        {
+          "value": "v − e + f = 2",
+          "label": "صيغة أويلر"
+        },
+        {
+          "value": "2",
+          "label": "رسمان مستحيلان"
+        },
+        {
+          "value": "5",
+          "label": "ألوان تكفي كل رسم مستوٍ"
+        }
+      ],
+      "narration": "الفصل الثالث عشر: الرسوم المستوية. ثلاثة بيوت كلاب وثلاثة بيوت بشر، ومسارات لا تتقاطع. لغز صغير يفتح بابًا: أي رسم يمكن رسمه على الورقة بلا تقاطع؟",
+      "reveal_at": "auto",
+      "duration": 15.53
     },
     {
-     "value": "2",
-     "label": "رسمان مستحيلان"
+      "template": "section",
+      "id": "mcs-13-1-p02",
+      "kicker": "اللغز",
+      "kicker_en": "The puzzle",
+      "title": "بيوت الكلاب",
+      "title_en": "The dog houses",
+      "title_px": 88,
+      "items": [
+        "ثلاثة بيوت كلاب وثلاثة بيوت بشر",
+        "والمطلوب مسار من كل بيت كلب إلى كل بيت إنسان",
+        "بحيث لا يتقاطع مسار مع غيره",
+        "والجواب: لا، لكن على وشك"
+      ],
+      "narration": "ثلاثة بيوت كلاب وثلاثة بيوت بشر، والمطلوب مسار من كل بيت كلب إلى كل بيت إنسان بلا تقاطع. والجواب: لا، لكن على وشك.",
+      "reveal_at": "auto",
+      "duration": 14.08
     },
     {
-     "value": "5",
-     "label": "ألوان تكفي كل رسم مستوٍ"
+      "template": "section",
+      "id": "mcs-13-1-p03",
+      "kicker": "التحويل",
+      "kicker_en": "The translation",
+      "title": "من لغز إلى رسم",
+      "title_en": "From puzzle to graph",
+      "title_px": 88,
+      "items": [
+        "استبدل البيوت برؤوس والمسارات بحواف",
+        "فيصير السؤال: هل لهذا الرسم تضمين مستوٍ؟",
+        "والتضمين المستوٍ رسم على المستوى بلا تقاطع حواف",
+        "والحواف تلتقي في الرؤوس فقط"
+      ],
+      "narration": "استبدل البيوت برؤوس والمسارات بحواف، فيصير السؤال: هل لهذا الرسم تضمين مستوٍ؟ والتضمين المستوٍ رسم على المستوى بلا تقاطع حواف.",
+      "reveal_at": "auto",
+      "duration": 14.2
+    },
+    {
+      "template": "section",
+      "id": "mcs-13-1-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The edge",
+      "title": "على وشك",
+      "title_en": "Almost",
+      "title_px": 92,
+      "items": [
+        "احذف حافة واحدة من الرسم فيصير مستويًا",
+        "فالرسمان المستحيلان على حدّ الإمكان",
+        "وهما الرسم الكامل على خمسة والثنائي ثلاثًا وثلاثًا",
+        "ومن هذين يخرج التوصيف الكامل"
+      ],
+      "narration": "احذف حافة واحدة من الرسم فيصير مستويًا، فالرسمان المستحيلان على حدّ الإمكان. وهما الرسم الكامل على خمسة والثنائي ثلاثًا وثلاثًا.",
+      "reveal_at": "auto",
+      "duration": 13.84
+    },
+    {
+      "template": "section",
+      "id": "mcs-13-1-p05",
+      "kicker": "صيغة أويلر",
+      "kicker_en": "Euler's formula",
+      "title": "عدد الوجوه",
+      "title_en": "Faces",
+      "title_px": 88,
+      "items": [
+        "في رسم متصل مستوٍ: الرؤوس ناقص الحواف زائد الوجوه يساوي اثنين",
+        "فالوجوه محدّدة بالرؤوس والحواف",
+        "وهي أول خاصية تُبرهن بالاستقراء البنيوي على التضمين",
+        "ومنها تخرج كل الحدود التالية"
+      ],
+      "narration": "في رسم متصل مستوٍ: الرؤوس ناقص الحواف زائد الوجوه يساوي اثنين. فالوجوه محدّدة بالرؤوس والحواف، ومن هذه الصيغة تخرج كل الحدود التالية.",
+      "reveal_at": "auto",
+      "duration": 15.72
+    },
+    {
+      "template": "section",
+      "id": "mcs-13-1-p06",
+      "kicker": "الحدّ الأول",
+      "kicker_en": "The first bound",
+      "title": "الحواف لا تكثر",
+      "title_en": "Edges cannot be many",
+      "title_px": 88,
+      "items": [
+        "كل وجه طوله ثلاثة على الأقل",
+        "فكل حافة تُحسب مرّتين، ومن ثمّ ثلاثة أمثال الوجوه لا تزيد على ضعف الحواف",
+        "ومع صيغة أويلر يعطي: e لا يزيد على 3v ناقص 6",
+        "فرسم كثيف الحواف لا يكون مستويًا"
+      ],
+      "narration": "كل وجه طوله ثلاثة على الأقل، فكل حافة تُحسب مرّتين، ومن ثمّ ثلاثة f لا يزيد على اثنين e. ومع صيغة أويلر يعطي أن e لا يزيد على ثلاثة v ناقص ستة.",
+      "reveal_at": "auto",
+      "duration": 15.84
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-13-1-p07",
+      "eyebrow": "التوصيف",
+      "eyebrow_en": "The characterisation",
+      "title": "كوراتوفسكي",
+      "title_en": "Kuratowski's theorem",
+      "title_px": 84,
+      "items": [
+        "الرسم غير مستوٍ إن وفقط إن حوى K5 أو K3,3 ثانويًّا",
+        "والثانوي يُحصل عليه بحذف رؤوس وحواف ودمج متجاورين",
+        "فالمستحيل يُختصر إلى شكلين لا غير",
+        "وهذا توصيف تامّ، لا حدّ فقط"
+      ],
+      "narration": "الرسم غير مستوٍ إن وفقط إن حوى الرسم الكامل على خمسة أو الثنائي ثلاثًا وثلاثًا ثانويًّا. والثانوي يُحصل عليه بالحذف والدمج، فالمستحيل يُختصر إلى شكلين.",
+      "reveal_at": "auto",
+      "duration": 16.48
+    },
+    {
+      "template": "section",
+      "id": "mcs-13-1-p08",
+      "kicker": "الهندسة",
+      "kicker_en": "Geometry",
+      "title": "المجسّمات المنتظمة",
+      "title_en": "Regular polyhedra",
+      "title_px": 88,
+      "items": [
+        "المجسّم منطقة محدّبة يحدّها عدد منتهٍ من الأوجه",
+        "وإسقاط حدوده على كرة يعطي رسمًا مستويًا",
+        "فصيغة أويلر تحدّ عدد المجسّمات المنتظمة",
+        "وقد عرفها الفيثاغوريون قبل ألفي سنة"
+      ],
+      "narration": "المجسّم منطقة محدّبة يحدّها عدد منتهٍ من الأوجه، وإسقاط حدوده على كرة يعطي رسمًا مستويًا. فصيغة أويلر تحدّ عدد المجسّمات المنتظمة، وقد عرفها الفيثاغوريون.",
+      "reveal_at": "auto",
+      "duration": 17.16
+    },
+    {
+      "template": "section",
+      "id": "mcs-13-1-p09",
+      "kicker": "الألوان",
+      "kicker_en": "Colours",
+      "title": "خمسة ألوان تكفي",
+      "title_en": "Five colours suffice",
+      "title_px": 88,
+      "items": [
+        "كل رسم مستوٍ يمكن تلوينه بخمسة ألوان",
+        "لأن فيه رأسًا درجته خمسة على الأكثر",
+        "فنحذفه، ونلوّن الباقي بالاستقراء، ثم نعيده",
+        "ولهذا لم تُبرهن الأربعة إلا بالحاسوب"
+      ],
+      "narration": "كل رسم مستوٍ يمكن تلوينه بخمسة ألوان، لأن فيه رأسًا درجته خمسة على الأكثر. فنحذفه ونلوّن الباقي بالاستقراء ثم نعيده، ولهذا لم تُبرهن الأربعة إلا بالحاسوب.",
+      "reveal_at": "auto",
+      "duration": 16.64
+    },
+    {
+      "template": "closing",
+      "id": "mcs-13-1-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "رسم الرسوم البيانية في المستوى",
+      "title_en": "Drawing Graphs in the Plane",
+      "title_px": 78,
+      "byline": "القسم ١٣٫١",
+      "url": "/book/mathematics-for-cs/ch13-planar-graphs/sec-drawing-graphs-in-the-plane/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية رسم الرسوم البيانية في المستوى.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل الثالث عشر: الرسوم المستوية. ثلاثة بيوت كلاب وثلاثة بيوت بشر، ومسارات لا تتقاطع. لغز صغير يفتح بابًا: أي رسم يمكن رسمه على الورقة بلا تقاطع؟",
-   "reveal_at": "auto",
-   "duration": 15.53
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch13-planar-graphs--index.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-13-1-p02",
-   "kicker": "اللغز",
-   "kicker_en": "The puzzle",
-   "title": "بيوت الكلاب",
-   "title_en": "The dog houses",
-   "title_px": 88,
-   "items": [
-    "ثلاثة بيوت كلاب وثلاثة بيوت بشر",
-    "والمطلوب مسار من كل بيت كلب إلى كل بيت إنسان",
-    "بحيث لا يتقاطع مسار مع غيره",
-    "والجواب: لا، لكن على وشك"
-   ],
-   "narration": "ثلاثة بيوت كلاب وثلاثة بيوت بشر، والمطلوب مسار من كل بيت كلب إلى كل بيت إنسان بلا تقاطع. والجواب: لا، لكن على وشك.",
-   "reveal_at": "auto",
-   "duration": 14.08
-  },
-  {
-   "template": "section",
-   "id": "mcs-13-1-p03",
-   "kicker": "التحويل",
-   "kicker_en": "The translation",
-   "title": "من لغز إلى رسم",
-   "title_en": "From puzzle to graph",
-   "title_px": 88,
-   "items": [
-    "استبدل البيوت برؤوس والمسارات بحواف",
-    "فيصير السؤال: هل لهذا الرسم تضمين مستوٍ؟",
-    "والتضمين المستوٍ رسم على المستوى بلا تقاطع حواف",
-    "والحواف تلتقي في الرؤوس فقط"
-   ],
-   "narration": "استبدل البيوت برؤوس والمسارات بحواف، فيصير السؤال: هل لهذا الرسم تضمين مستوٍ؟ والتضمين المستوٍ رسم على المستوى بلا تقاطع حواف.",
-   "reveal_at": "auto",
-   "duration": 14.2
-  },
-  {
-   "template": "section",
-   "id": "mcs-13-1-p04",
-   "kicker": "الحدّ",
-   "kicker_en": "The edge",
-   "title": "على وشك",
-   "title_en": "Almost",
-   "title_px": 92,
-   "items": [
-    "احذف حافة واحدة من الرسم فيصير مستويًا",
-    "فالرسمان المستحيلان على حدّ الإمكان",
-    "وهما الرسم الكامل على خمسة والثنائي ثلاثًا وثلاثًا",
-    "ومن هذين يخرج التوصيف الكامل"
-   ],
-   "narration": "احذف حافة واحدة من الرسم فيصير مستويًا، فالرسمان المستحيلان على حدّ الإمكان. وهما الرسم الكامل على خمسة والثنائي ثلاثًا وثلاثًا.",
-   "reveal_at": "auto",
-   "duration": 13.84
-  },
-  {
-   "template": "section",
-   "id": "mcs-13-1-p05",
-   "kicker": "صيغة أويلر",
-   "kicker_en": "Euler's formula",
-   "title": "عدد الوجوه",
-   "title_en": "Faces",
-   "title_px": 88,
-   "items": [
-    "في رسم متصل مستوٍ: الرؤوس ناقص الحواف زائد الوجوه يساوي اثنين",
-    "فالوجوه محدّدة بالرؤوس والحواف",
-    "وهي أول خاصية تُبرهن بالاستقراء البنيوي على التضمين",
-    "ومنها تخرج كل الحدود التالية"
-   ],
-   "narration": "في رسم متصل مستوٍ: الرؤوس ناقص الحواف زائد الوجوه يساوي اثنين. فالوجوه محدّدة بالرؤوس والحواف، ومن هذه الصيغة تخرج كل الحدود التالية.",
-   "reveal_at": "auto",
-   "duration": 15.72
-  },
-  {
-   "template": "section",
-   "id": "mcs-13-1-p06",
-   "kicker": "الحدّ الأول",
-   "kicker_en": "The first bound",
-   "title": "الحواف لا تكثر",
-   "title_en": "Edges cannot be many",
-   "title_px": 88,
-   "items": [
-    "كل وجه طوله ثلاثة على الأقل",
-    "فكل حافة تُحسب مرّتين، ومن ثمّ ثلاثة أمثال الوجوه لا تزيد على ضعف الحواف",
-    "ومع صيغة أويلر يعطي: e لا يزيد على 3v ناقص 6",
-    "فرسم كثيف الحواف لا يكون مستويًا"
-   ],
-   "narration": "كل وجه طوله ثلاثة على الأقل، فكل حافة تُحسب مرّتين، ومن ثمّ ثلاثة f لا يزيد على اثنين e. ومع صيغة أويلر يعطي أن e لا يزيد على ثلاثة v ناقص ستة.",
-   "reveal_at": "auto",
-   "duration": 15.84
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-13-1-p07",
-   "eyebrow": "التوصيف",
-   "eyebrow_en": "The characterisation",
-   "title": "كوراتوفسكي",
-   "title_en": "Kuratowski's theorem",
-   "title_px": 84,
-   "items": [
-    "الرسم غير مستوٍ إن وفقط إن حوى K5 أو K3,3 ثانويًّا",
-    "والثانوي يُحصل عليه بحذف رؤوس وحواف ودمج متجاورين",
-    "فالمستحيل يُختصر إلى شكلين لا غير",
-    "وهذا توصيف تامّ، لا حدّ فقط"
-   ],
-   "narration": "الرسم غير مستوٍ إن وفقط إن حوى الرسم الكامل على خمسة أو الثنائي ثلاثًا وثلاثًا ثانويًّا. والثانوي يُحصل عليه بالحذف والدمج، فالمستحيل يُختصر إلى شكلين.",
-   "reveal_at": "auto",
-   "duration": 16.48
-  },
-  {
-   "template": "section",
-   "id": "mcs-13-1-p08",
-   "kicker": "الهندسة",
-   "kicker_en": "Geometry",
-   "title": "المجسّمات المنتظمة",
-   "title_en": "Regular polyhedra",
-   "title_px": 88,
-   "items": [
-    "المجسّم منطقة محدّبة يحدّها عدد منتهٍ من الأوجه",
-    "وإسقاط حدوده على كرة يعطي رسمًا مستويًا",
-    "فصيغة أويلر تحدّ عدد المجسّمات المنتظمة",
-    "وقد عرفها الفيثاغوريون قبل ألفي سنة"
-   ],
-   "narration": "المجسّم منطقة محدّبة يحدّها عدد منتهٍ من الأوجه، وإسقاط حدوده على كرة يعطي رسمًا مستويًا. فصيغة أويلر تحدّ عدد المجسّمات المنتظمة، وقد عرفها الفيثاغوريون.",
-   "reveal_at": "auto",
-   "duration": 17.16
-  },
-  {
-   "template": "section",
-   "id": "mcs-13-1-p09",
-   "kicker": "الألوان",
-   "kicker_en": "Colours",
-   "title": "خمسة ألوان تكفي",
-   "title_en": "Five colours suffice",
-   "title_px": 88,
-   "items": [
-    "كل رسم مستوٍ يمكن تلوينه بخمسة ألوان",
-    "لأن فيه رأسًا درجته خمسة على الأكثر",
-    "فنحذفه، ونلوّن الباقي بالاستقراء، ثم نعيده",
-    "ولهذا لم تُبرهن الأربعة إلا بالحاسوب"
-   ],
-   "narration": "كل رسم مستوٍ يمكن تلوينه بخمسة ألوان، لأن فيه رأسًا درجته خمسة على الأكثر. فنحذفه ونلوّن الباقي بالاستقراء ثم نعيده، ولهذا لم تُبرهن الأربعة إلا بالحاسوب.",
-   "reveal_at": "auto",
-   "duration": 16.64
-  },
-  {
-   "template": "closing",
-   "id": "mcs-13-1-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المجاميع والتقريب",
-   "title_en": "Sums and asymptotics",
-   "title_px": 88,
-   "byline": "الفصل الرابع عشر",
-   "url": "/book/mathematics-for-cs/ch14-sums-asymptotics/index/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-   "narration": "بهذا يُختم الفصل: لغز، فصيغة، فتوصيف تامّ، فحدّ للألوان. والفصل التالي يترك الرسوم إلى المجاميع: كيف نجمع عددًا هائلًا من الحدود، وكيف نقدّر مجموعه.",
-   "reveal_at": "auto",
-   "duration": 17.74
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch13-planar-graphs--index.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1,
- "head_note": "Name taken verbatim from the page's own title, case included: the page prints 'Planar Graphs'. The card previously read 'Planar graphs', typed per card, and disagreed with the page and with the book's other cards."
+  "version": 1,
+  "head_note": "Name taken verbatim from the page's own title, case included: the page prints 'Planar Graphs'. The card previously read 'Planar graphs', typed per card, and disagreed with the page and with the book's other cards."
 }

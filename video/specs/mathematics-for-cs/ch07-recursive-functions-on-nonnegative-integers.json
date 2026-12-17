@@ -1,98 +1,98 @@
 {
- "id": "mathematics-for-cs/ch07-recursive-functions-on-nonnegative-integers",
- "book": "mathematics-for-cs",
- "title": "Recursive Functions on Nonnegative Integers (الدوال العودية على الأعداد الصحيحة غير السالبة)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.826
- },
- "provenance": {
-  "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "mcs-7-3-p01",
-   "kicker": "القسم 7.3 · الفصل 7",
-   "title": "نوع بيانات عودي",
-   "title_en": "A recursive data type",
-   "title_px": 104,
-   "item_px": 40,
-   "item_pad": 26,
-   "items": [
-    "الصفر عدد صحيح غير سالب",
-    "ولاحق أي عدد صحيح غير سالب عدد صحيح غير سالب",
-    "التعريف يبني المجموعة، ولا يعدّد أعضاءها"
-   ],
-   "reveal_at": "auto",
-   "duration": 18,
-   "narration": "يمكن فهم الأعداد الصحيحة غير السالبة بوصفها نوع بيانات عوديًّا: الصفر عضو، ولاحق كل عضو عضو."
+  "id": "mathematics-for-cs/ch07-recursive-functions-on-nonnegative-integers",
+  "book": "mathematics-for-cs",
+  "title": "Recursive Functions on Nonnegative Integers (الدوال العودية على الأعداد الصحيحة غير السالبة)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 7 · Recursive Data Types (الفصل السابع: أنواع البيانات العودية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "id": "mcs-7-3-p02",
-   "kicker": "نتيجة التعريف",
-   "kicker_en": "What the definition buys",
-   "title": "الاستقراء العادي حالة خاصة",
-   "title_en": "Ordinary induction as a special case",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 22,
-   "items": [
-    "الاستقراء البنيوي يجري على تعريف عودي",
-    "الاستقراء العادي هو الحالة التي يكون فيها التعريف هو هذا",
-    "وبه تُبرَّر التعريفات العودية للدوال على هذه الأعداد"
-   ],
-   "reveal_at": "auto",
-   "duration": 17,
-   "narration": "والمقصود أن الاستقراء العادي ليس إلا حالة خاصة من الاستقراء البنيوي على هذا التعريف."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.826
   },
-  {
-   "template": "takeaway",
-   "id": "mcs-7-3-p03",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "البناء يولّد الاستقراء",
-   "title_en": "How you build it is how you prove it",
-   "title_px": 92,
-   "item_px": 38,
-   "item_pad": 20,
-   "items": [
-    "الأعداد غير السالبة تُبنى بالصفر واللاحق",
-    "الاستقراء العادي استقراء بنيوي على هذا البناء",
-    "ومن هنا جاءت التعريفات العودية المألوفة للدوال"
-   ],
-   "reveal_at": "auto",
-   "duration": 15,
-   "narration": "فالبناء نفسه هو ما يبرّر التعريفات العودية المألوفة للدوال على هذه الأعداد."
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-functions-on-nonnegative-integers.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "closing",
-   "id": "mcs-7-3-p04",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "بعض الدوال العودية القياسية",
-   "title_en": "Some standard recursive functions",
-   "title_px": 88,
-   "byline": "الصفحة التالية · بعض الدوال العودية القياسية",
-   "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-some-standard-recursive-functions/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "duration": 5,
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى بعض الدوال العودية القياسية."
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "mcs-7-3-p01",
+      "kicker": "القسم 7.3 · الفصل 7",
+      "title": "نوع بيانات عودي",
+      "title_en": "A recursive data type",
+      "title_px": 104,
+      "item_px": 40,
+      "item_pad": 26,
+      "items": [
+        "الصفر عدد صحيح غير سالب",
+        "ولاحق أي عدد صحيح غير سالب عدد صحيح غير سالب",
+        "التعريف يبني المجموعة، ولا يعدّد أعضاءها"
+      ],
+      "reveal_at": "auto",
+      "duration": 18,
+      "narration": "يمكن فهم الأعداد الصحيحة غير السالبة بوصفها نوع بيانات عوديًّا: الصفر عضو، ولاحق كل عضو عضو."
+    },
+    {
+      "template": "section",
+      "id": "mcs-7-3-p02",
+      "kicker": "نتيجة التعريف",
+      "kicker_en": "What the definition buys",
+      "title": "الاستقراء العادي حالة خاصة",
+      "title_en": "Ordinary induction as a special case",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "الاستقراء البنيوي يجري على تعريف عودي",
+        "الاستقراء العادي هو الحالة التي يكون فيها التعريف هو هذا",
+        "وبه تُبرَّر التعريفات العودية للدوال على هذه الأعداد"
+      ],
+      "reveal_at": "auto",
+      "duration": 17,
+      "narration": "والمقصود أن الاستقراء العادي ليس إلا حالة خاصة من الاستقراء البنيوي على هذا التعريف."
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-7-3-p03",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "البناء يولّد الاستقراء",
+      "title_en": "How you build it is how you prove it",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الأعداد غير السالبة تُبنى بالصفر واللاحق",
+        "الاستقراء العادي استقراء بنيوي على هذا البناء",
+        "ومن هنا جاءت التعريفات العودية المألوفة للدوال"
+      ],
+      "reveal_at": "auto",
+      "duration": 15,
+      "narration": "فالبناء نفسه هو ما يبرّر التعريفات العودية المألوفة للدوال على هذه الأعداد."
+    },
+    {
+      "template": "closing",
+      "id": "mcs-7-3-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بعض الدوال العودية القياسية",
+      "title_en": "Some Standard Recursive Functions on N",
+      "title_px": 78,
+      "byline": "القسم ٧٫٣٫١",
+      "url": "/book/mathematics-for-cs/ch07-recursive-data-types/sec-some-standard-recursive-functions/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية بعض الدوال العودية القياسية.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
 }

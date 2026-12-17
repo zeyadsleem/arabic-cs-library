@@ -89,20 +89,18 @@
     },
     {
       "template": "closing",
+      "id": "mcs-1-0-overview-p04",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "المقولات",
       "title_en": "Propositions",
-      "byline": "الفصل الأول · الجزء الثاني · المقولات",
+      "title_px": 78,
+      "byline": "القسم ١٫١",
       "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-propositions/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-      "duration": 18,
-      "narration": "ويختم الفصل بمعايير البرهان الجيد، وهي معايير ستستخدمها في كل فصل لاحق. لنبدأ إذن من أول قسم: المقولات.",
-      "id": "mcs-1-0-overview-p04",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية المقولات.",
       "reveal_at": "auto",
-      "title_px": 96,
-      "item_px": 34,
-      "item_pad": 18
+      "duration": 12
     }
   ],
   "provenance": {

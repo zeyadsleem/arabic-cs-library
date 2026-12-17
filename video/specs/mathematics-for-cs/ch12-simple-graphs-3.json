@@ -1,214 +1,214 @@
 {
- "id": "mathematics-for-cs/ch12-simple-graphs-3",
- "book": "mathematics-for-cs",
- "title": "الأشجار والجولات (Trees and tours)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 12 · section 12.11 (الفصل الثاني عشر · القسم ١٢٫١١)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.643
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-12-3-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "الأشجار والجولات",
-   "title_en": "Trees and tours",
-   "title_px": 88,
-   "byline": "الفصل الثاني عشر · الجزء الثالث",
-   "lede": "رسم متصل بلا دورة هو الشجرة، وأهم رسم في الحوسبة. ثم سؤال أويلر: هل يمكن عبور كل حافة مرة واحدة؟",
-   "stats": [
+  "id": "mathematics-for-cs/ch12-simple-graphs-3",
+  "book": "mathematics-for-cs",
+  "title": "الأشجار والجولات (Trees and tours)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 12 · section 12.11 (الفصل الثاني عشر · القسم ١٢٫١١)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.643
+  },
+  "scenes": [
     {
-     "value": "n−1",
-     "label": "حواف الشجرة"
+      "template": "title",
+      "id": "mcs-12-3-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "الأشجار والجولات",
+      "title_en": "Trees and tours",
+      "title_px": 88,
+      "byline": "الفصل الثاني عشر · الجزء الثالث",
+      "lede": "رسم متصل بلا دورة هو الشجرة، وأهم رسم في الحوسبة. ثم سؤال أويلر: هل يمكن عبور كل حافة مرة واحدة؟",
+      "stats": [
+        {
+          "value": "n−1",
+          "label": "حواف الشجرة"
+        },
+        {
+          "value": "0",
+          "label": "دورات فيها"
+        },
+        {
+          "value": "1736",
+          "label": "سنة سؤال أويلر"
+        }
+      ],
+      "narration": "الفصل الثاني عشر، الجزء الثالث: الأشجار والجولات. رسم متصل بلا دورة هو الشجرة، وأهم رسم في الحوسبة. ثم سؤال أويلر: هل يمكن عبور كل حافة مرة واحدة؟",
+      "reveal_at": "auto",
+      "duration": 14
     },
     {
-     "value": "0",
-     "label": "دورات فيها"
+      "template": "section",
+      "id": "mcs-12-3-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "غابة وشجرة",
+      "title_en": "Forest and tree",
+      "title_px": 88,
+      "items": [
+        "الرسم اللاحلقي غابة",
+        "والغابة المتصلة شجرة",
+        "وكل مركّبة من مركّبات الغابة شجرة",
+        "فالشجرة أبسط ما يكون عليه الاتصال"
+      ],
+      "narration": "الرسم اللاحلقي غابة، والغابة المتصلة شجرة، وكل مركّبة من مركّبات الغابة شجرة. فالشجرة أبسط ما يكون عليه الاتصال.",
+      "reveal_at": "auto",
+      "duration": 11
     },
     {
-     "value": "1736",
-     "label": "سنة سؤال أويلر"
+      "template": "section",
+      "id": "mcs-12-3-p03",
+      "kicker": "الخصائص",
+      "kicker_en": "The properties",
+      "title": "الحواف والرؤوس",
+      "title_en": "Edges and vertices",
+      "title_px": 88,
+      "items": [
+        "شجرة ذات n رأسًا لها n ناقص واحد حافة",
+        "وكل حذف لحافة يفصلها إلى قطعتين",
+        "وكل إضافة حافة تُنشئ دورة",
+        "فالشجرة على حدّ الاتصال من الجهتين"
+      ],
+      "narration": "شجرة ذات n رأسًا لها n ناقص واحد حافة. وكل حذف لحافة يفصلها إلى قطعتين، وكل إضافة حافة تُنشئ دورة، فالشجرة على حدّ الاتصال من الجهتين.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-3-p04",
+      "kicker": "الأوراق",
+      "kicker_en": "Leaves",
+      "title": "لا بدّ من ورقة",
+      "title_en": "There must be a leaf",
+      "title_px": 88,
+      "items": [
+        "الورقة رأس درجته واحد",
+        "وكل شجرة ذات رأسين أو أكثر لها ورقتان على الأقل",
+        "لأن مجموع الدرجات لو خلا من الواحد لما اتّصل الرسم",
+        "ومن هنا تبدأ البراهين بالاستقراء على الشجرة"
+      ],
+      "narration": "الورقة رأس درجته واحد، وكل شجرة ذات رأسين أو أكثر لها ورقتان على الأقل. ومن هنا تبدأ البراهين بالاستقراء على الشجرة.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-3-p05",
+      "kicker": "سؤال أويلر",
+      "kicker_en": "Euler's question",
+      "title": "كل حافة مرة واحدة",
+      "title_en": "Every edge exactly once",
+      "title_px": 84,
+      "items": [
+        "هل ثمّة مشي يمرّ بكل حافة مرة واحدة بالضبط؟",
+        "سأله أويلر عن جسور كونيغسبرغ السبعة",
+        "ومن هنا بدأت نظرية الرسوم البيانية كلها",
+        "والجواب يعتمد على درجات الرؤوس وحدها"
+      ],
+      "narration": "هل ثمّة مشي يمرّ بكل حافة مرة واحدة بالضبط؟ سأله أويلر عن جسور كونيغسبرغ السبعة، ومن هنا بدأت نظرية الرسوم البيانية كلها.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-12-3-p06",
+      "eyebrow": "الشرط",
+      "eyebrow_en": "The condition",
+      "title": "درجتان فرديتان أو لا شيء",
+      "title_en": "Two odd degrees at most",
+      "title_px": 80,
+      "items": [
+        "جولة أويلر توجد إن كانت كل الدرجات زوجية",
+        "ومشي أويلر يوجد إن كانت درجتان فرديتان فقط",
+        "وإلا فلا مشي يغطّي كل الحواف",
+        "فالشرط يُقرأ من الدرجات بلا تجربة"
+      ],
+      "narration": "جولة أويلر توجد إن كانت كل الدرجات زوجية، ومشي أويلر يوجد إن كانت درجتان فرديتان فقط. وإلا فلا مشي يغطّي كل الحواف، فالشرط يُقرأ من الدرجات.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-3-p07",
+      "kicker": "لماذا؟",
+      "kicker_en": "Why",
+      "title": "كل دخول خروج",
+      "title_en": "Every entry an exit",
+      "title_px": 88,
+      "items": [
+        "في المشي، كل زيارة لرأس تستهلك حافتين",
+        "حافة تدخل وحافة تخرج",
+        "فالرؤوس الداخلية درجاتها زوجية",
+        "والرأسان الطرفان وحدهما فرديان"
+      ],
+      "narration": "في المشي، كل زيارة لرأس تستهلك حافتين: حافة تدخل وحافة تخرج. فالرؤوس الداخلية درجاتها زوجية، والرأسان الطرفان وحدهما فرديان.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-3-p08",
+      "kicker": "القوة",
+      "kicker_en": "Strength",
+      "title": "الاتصال الذي يصمد",
+      "title_en": "Connectivity that survives",
+      "title_px": 84,
+      "items": [
+        "قد نريد اتصالًا يصمد أمام تعطّل كابل",
+        "فرأسان متصلان بـ k إن بقيا متصلين بعد حذف k ناقص واحد حافة",
+        "فالرقم يقيس هامش الأمان",
+        "وهو مقياس عملي في الشبكات والأنابيب"
+      ],
+      "narration": "قد نريد اتصالًا يصمد أمام تعطّل كابل. فرأسان متصلان بـ k إن بقيا متصلين بعد حذف k ناقص واحد حافة، فالرقم يقيس هامش الأمان.",
+      "reveal_at": "auto",
+      "duration": 12
+    },
+    {
+      "template": "section",
+      "id": "mcs-12-3-p09",
+      "kicker": "الحدّ",
+      "kicker_en": "The bound",
+      "title": "لا يتجاوز أصغر درجة",
+      "title_en": "Bounded by the smallest degree",
+      "title_px": 80,
+      "items": [
+        "لا يمكن أن يتجاوز الاتصال بـ k أصغر درجة في الرسم",
+        "لأن حذف حواف رأس يعزله",
+        "فأضعف رأس يحدّد قوة الشبكة كلها",
+        "ولهذا تُضاعف الوصلات الحسّاسة"
+      ],
+      "narration": "لا يمكن أن يتجاوز الاتصال بـ k أصغر درجة في الرسم، لأن حذف حواف رأس يعزله. فأضعف رأس يحدّد قوة الشبكة كلها.",
+      "reveal_at": "auto",
+      "duration": 11
+    },
+    {
+      "template": "closing",
+      "id": "mcs-12-3-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المراجع",
+      "title_en": "References",
+      "title_px": 78,
+      "byline": "القسم ١٢٫١١",
+      "url": "/book/mathematics-for-cs/ch12-simple-graphs/sec-references/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية المراجع.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل الثاني عشر، الجزء الثالث: الأشجار والجولات. رسم متصل بلا دورة هو الشجرة، وأهم رسم في الحوسبة. ثم سؤال أويلر: هل يمكن عبور كل حافة مرة واحدة؟",
-   "reveal_at": "auto",
-   "duration": 14
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-forests-and-trees.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-12-3-p02",
-   "kicker": "التعريف",
-   "kicker_en": "The definition",
-   "title": "غابة وشجرة",
-   "title_en": "Forest and tree",
-   "title_px": 88,
-   "items": [
-    "الرسم اللاحلقي غابة",
-    "والغابة المتصلة شجرة",
-    "وكل مركّبة من مركّبات الغابة شجرة",
-    "فالشجرة أبسط ما يكون عليه الاتصال"
-   ],
-   "narration": "الرسم اللاحلقي غابة، والغابة المتصلة شجرة، وكل مركّبة من مركّبات الغابة شجرة. فالشجرة أبسط ما يكون عليه الاتصال.",
-   "reveal_at": "auto",
-   "duration": 11
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-3-p03",
-   "kicker": "الخصائص",
-   "kicker_en": "The properties",
-   "title": "الحواف والرؤوس",
-   "title_en": "Edges and vertices",
-   "title_px": 88,
-   "items": [
-    "شجرة ذات n رأسًا لها n ناقص واحد حافة",
-    "وكل حذف لحافة يفصلها إلى قطعتين",
-    "وكل إضافة حافة تُنشئ دورة",
-    "فالشجرة على حدّ الاتصال من الجهتين"
-   ],
-   "narration": "شجرة ذات n رأسًا لها n ناقص واحد حافة. وكل حذف لحافة يفصلها إلى قطعتين، وكل إضافة حافة تُنشئ دورة، فالشجرة على حدّ الاتصال من الجهتين.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-3-p04",
-   "kicker": "الأوراق",
-   "kicker_en": "Leaves",
-   "title": "لا بدّ من ورقة",
-   "title_en": "There must be a leaf",
-   "title_px": 88,
-   "items": [
-    "الورقة رأس درجته واحد",
-    "وكل شجرة ذات رأسين أو أكثر لها ورقتان على الأقل",
-    "لأن مجموع الدرجات لو خلا من الواحد لما اتّصل الرسم",
-    "ومن هنا تبدأ البراهين بالاستقراء على الشجرة"
-   ],
-   "narration": "الورقة رأس درجته واحد، وكل شجرة ذات رأسين أو أكثر لها ورقتان على الأقل. ومن هنا تبدأ البراهين بالاستقراء على الشجرة.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-3-p05",
-   "kicker": "سؤال أويلر",
-   "kicker_en": "Euler's question",
-   "title": "كل حافة مرة واحدة",
-   "title_en": "Every edge exactly once",
-   "title_px": 84,
-   "items": [
-    "هل ثمّة مشي يمرّ بكل حافة مرة واحدة بالضبط؟",
-    "سأله أويلر عن جسور كونيغسبرغ السبعة",
-    "ومن هنا بدأت نظرية الرسوم البيانية كلها",
-    "والجواب يعتمد على درجات الرؤوس وحدها"
-   ],
-   "narration": "هل ثمّة مشي يمرّ بكل حافة مرة واحدة بالضبط؟ سأله أويلر عن جسور كونيغسبرغ السبعة، ومن هنا بدأت نظرية الرسوم البيانية كلها.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-12-3-p06",
-   "eyebrow": "الشرط",
-   "eyebrow_en": "The condition",
-   "title": "درجتان فرديتان أو لا شيء",
-   "title_en": "Two odd degrees at most",
-   "title_px": 80,
-   "items": [
-    "جولة أويلر توجد إن كانت كل الدرجات زوجية",
-    "ومشي أويلر يوجد إن كانت درجتان فرديتان فقط",
-    "وإلا فلا مشي يغطّي كل الحواف",
-    "فالشرط يُقرأ من الدرجات بلا تجربة"
-   ],
-   "narration": "جولة أويلر توجد إن كانت كل الدرجات زوجية، ومشي أويلر يوجد إن كانت درجتان فرديتان فقط. وإلا فلا مشي يغطّي كل الحواف، فالشرط يُقرأ من الدرجات.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-3-p07",
-   "kicker": "لماذا؟",
-   "kicker_en": "Why",
-   "title": "كل دخول خروج",
-   "title_en": "Every entry an exit",
-   "title_px": 88,
-   "items": [
-    "في المشي، كل زيارة لرأس تستهلك حافتين",
-    "حافة تدخل وحافة تخرج",
-    "فالرؤوس الداخلية درجاتها زوجية",
-    "والرأسان الطرفان وحدهما فرديان"
-   ],
-   "narration": "في المشي، كل زيارة لرأس تستهلك حافتين: حافة تدخل وحافة تخرج. فالرؤوس الداخلية درجاتها زوجية، والرأسان الطرفان وحدهما فرديان.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-3-p08",
-   "kicker": "القوة",
-   "kicker_en": "Strength",
-   "title": "الاتصال الذي يصمد",
-   "title_en": "Connectivity that survives",
-   "title_px": 84,
-   "items": [
-    "قد نريد اتصالًا يصمد أمام تعطّل كابل",
-    "فرأسان متصلان بـ k إن بقيا متصلين بعد حذف k ناقص واحد حافة",
-    "فالرقم يقيس هامش الأمان",
-    "وهو مقياس عملي في الشبكات والأنابيب"
-   ],
-   "narration": "قد نريد اتصالًا يصمد أمام تعطّل كابل. فرأسان متصلان بـ k إن بقيا متصلين بعد حذف k ناقص واحد حافة، فالرقم يقيس هامش الأمان.",
-   "reveal_at": "auto",
-   "duration": 12
-  },
-  {
-   "template": "section",
-   "id": "mcs-12-3-p09",
-   "kicker": "الحدّ",
-   "kicker_en": "The bound",
-   "title": "لا يتجاوز أصغر درجة",
-   "title_en": "Bounded by the smallest degree",
-   "title_px": 80,
-   "items": [
-    "لا يمكن أن يتجاوز الاتصال بـ k أصغر درجة في الرسم",
-    "لأن حذف حواف رأس يعزله",
-    "فأضعف رأس يحدّد قوة الشبكة كلها",
-    "ولهذا تُضاعف الوصلات الحسّاسة"
-   ],
-   "narration": "لا يمكن أن يتجاوز الاتصال بـ k أصغر درجة في الرسم، لأن حذف حواف رأس يعزله. فأضعف رأس يحدّد قوة الشبكة كلها.",
-   "reveal_at": "auto",
-   "duration": 11
-  },
-  {
-   "template": "closing",
-   "id": "mcs-12-3-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الرسوم المستوية",
-   "title_en": "Planar graphs",
-   "title_px": 88,
-   "byline": "الفصل الثالث عشر",
-   "url": "/book/mathematics-for-cs/ch13-planar-graphs/index/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "narration": "بهذا يُختم الفصل: أشجار، وجولات، وقوة اتصال. والفصل التالي يسأل سؤالًا عن الورقة نفسها: أي رسم يمكن رسمه بلا تقاطع حواف؟",
-   "reveal_at": "auto",
-   "duration": 12
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch12-simple-graphs--sec-forests-and-trees.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

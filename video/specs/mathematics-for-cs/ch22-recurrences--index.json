@@ -1,115 +1,115 @@
 {
- "id": "mathematics-for-cs/ch22-recurrences--index",
- "book": "mathematics-for-cs",
- "title": "Recurrences (التعاودات)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 22 · Recurrences (الفصل الثاني والعشرون: التعاودات)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.5
- },
- "provenance": {
-  "page": "content/mathematics-for-cs/ch22-recurrences--index.md",
-  "narration_source": "Written for that lesson; voiced by Achird through the main agent. This spec was reconstructed from the delivered film.",
-  "reconstructed": "cards transcribed from the published film's own frames, narration from its caption track; the film was built before this spec existed"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "title",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "التعاودات",
-   "title_en": "Recurrences",
-   "title_px": 96,
-   "byline": "الفصل الثاني والعشرون · الجزء الأول",
-   "lede": "معادلة تعرّف الحد بما قبله. حلّها يعطي صيغة مغلقة، أو على الأقل نموًّا تعرفه.",
-   "stats": [],
-   "id": "mathematics-for-cs-ch22-recurrences--index-p01",
-   "reveal_at": "auto",
-   "duration": 4.357,
-   "narration": "الفصل الثاني والعشرون: التعاودات."
+  "id": "mathematics-for-cs/ch22-recurrences--index",
+  "book": "mathematics-for-cs",
+  "title": "Recurrences (التعاودات)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 22 · Recurrences (الفصل الثاني والعشرون: التعاودات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "template": "section",
-   "kicker": "المراجعة",
-   "kicker_en": "Review",
-   "title": "ما حللناه سابقًا",
-   "title_en": "What we solved before",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "خمّنّا وتحقّقنا، وعوّضنا وبسّطنا",
-    "وأوجدنا الجذور وحسبنا التكاملات",
-    "والآن نبحث عن طريقة واحدة جامعة"
-   ],
-   "id": "mathematics-for-cs-ch22-recurrences--index-p02",
-   "reveal_at": "auto",
-   "duration": 20.573,
-   "narration": "معادلة تعرّف الحد بما قبله، وحلّها يعطي صيغة مغلقة أو على الأقل نموًّا تعرفه. خمّنّا وتحقّقنا، وعوّضنا وبسّطنا، وأوجدنا الجذور وحسبنا التكاملات. والآن نبحث عن طريقة واحدة جامعة."
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.5
   },
-  {
-   "template": "section",
-   "kicker": "الصنف",
-   "kicker_en": "The class",
-   "title": "التعاودات الخطية",
-   "title_en": "Linear recurrences",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "كل حد مجموع حدود سابقة بمعاملات ثابتة",
-    "ولا تحتوي مربّعات أو جداءات للحدود",
-    "وهي الصنف الذي نملك له وصفة"
-   ],
-   "id": "mathematics-for-cs-ch22-recurrences--index-p03",
-   "reveal_at": "auto",
-   "duration": 13.04,
-   "narration": "التعاودات الخطية: كل حد مجموع حدود سابقة بمعاملات ثابتة، ولا تحتوي مربّعات أو جداءات للحدود. وهي الصنف الذي نملك له وصفة."
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch22-recurrences--index.md",
+    "narration_source": "Written for that lesson; voiced by Achird through the main agent. This spec was reconstructed from the delivered film.",
+    "reconstructed": "cards transcribed from the published film's own frames, narration from its caption track; the film was built before this spec existed"
   },
-  {
-   "template": "section",
-   "kicker": "الاستثناء",
-   "kicker_en": "The exception",
-   "title": "الترتيب بالدمج ليس خطيًا",
-   "title_en": "Merge sort is not linear",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "تعاوده T(n) يساوي اثنين T(n/2) زائد n",
-    "فيه قسمة على اثنين لا معامل ثابت",
-    "فلا بدّ من طريقة أخرى"
-   ],
-   "id": "mathematics-for-cs-ch22-recurrences--index-p04",
-   "reveal_at": "auto",
-   "duration": 23.08,
-   "narration": "تعاود الترتيب بالدمج هو T(n) يساوي اثنين T(n/2) زائد n، وفيه قسمة على اثنين لا معامل ثابت، فلا بدّ من طريقة أخرى. نقسم المسألة إلى مسائل أصغر، ونحلّ كلًّا منها تعاوديًّا، ثم نجمع الحلول بتكلفة تُضاف."
-  },
-  {
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التعاودات الخطية",
-   "title_en": "Linear Recurrences",
-   "title_px": 100,
-   "byline": "القسم 22.3",
-   "url": "/book/mathematics-for-cs/ch22-recurrences/sec-linear-recurrences/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "id": "mathematics-for-cs-ch22-recurrences--index-closing",
-   "reveal_at": "auto",
-   "duration": 11.383,
-   "narration": "بهذا عرفنا الصنف الذي نحلّه والقسمة التي لا تنتمي إليه. والجزء التالي يعطي الوصفة العامة للتعاودات الخطية."
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "التعاودات",
+      "title_en": "Recurrences",
+      "title_px": 96,
+      "byline": "الفصل الثاني والعشرون · الجزء الأول",
+      "lede": "معادلة تعرّف الحد بما قبله. حلّها يعطي صيغة مغلقة، أو على الأقل نموًّا تعرفه.",
+      "stats": [],
+      "id": "mathematics-for-cs-ch22-recurrences--index-p01",
+      "reveal_at": "auto",
+      "duration": 4.357,
+      "narration": "الفصل الثاني والعشرون: التعاودات."
+    },
+    {
+      "template": "section",
+      "kicker": "المراجعة",
+      "kicker_en": "Review",
+      "title": "ما حللناه سابقًا",
+      "title_en": "What we solved before",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "خمّنّا وتحقّقنا، وعوّضنا وبسّطنا",
+        "وأوجدنا الجذور وحسبنا التكاملات",
+        "والآن نبحث عن طريقة واحدة جامعة"
+      ],
+      "id": "mathematics-for-cs-ch22-recurrences--index-p02",
+      "reveal_at": "auto",
+      "duration": 20.573,
+      "narration": "معادلة تعرّف الحد بما قبله، وحلّها يعطي صيغة مغلقة أو على الأقل نموًّا تعرفه. خمّنّا وتحقّقنا، وعوّضنا وبسّطنا، وأوجدنا الجذور وحسبنا التكاملات. والآن نبحث عن طريقة واحدة جامعة."
+    },
+    {
+      "template": "section",
+      "kicker": "الصنف",
+      "kicker_en": "The class",
+      "title": "التعاودات الخطية",
+      "title_en": "Linear recurrences",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "كل حد مجموع حدود سابقة بمعاملات ثابتة",
+        "ولا تحتوي مربّعات أو جداءات للحدود",
+        "وهي الصنف الذي نملك له وصفة"
+      ],
+      "id": "mathematics-for-cs-ch22-recurrences--index-p03",
+      "reveal_at": "auto",
+      "duration": 13.04,
+      "narration": "التعاودات الخطية: كل حد مجموع حدود سابقة بمعاملات ثابتة، ولا تحتوي مربّعات أو جداءات للحدود. وهي الصنف الذي نملك له وصفة."
+    },
+    {
+      "template": "section",
+      "kicker": "الاستثناء",
+      "kicker_en": "The exception",
+      "title": "الترتيب بالدمج ليس خطيًا",
+      "title_en": "Merge sort is not linear",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "تعاوده T(n) يساوي اثنين T(n/2) زائد n",
+        "فيه قسمة على اثنين لا معامل ثابت",
+        "فلا بدّ من طريقة أخرى"
+      ],
+      "id": "mathematics-for-cs-ch22-recurrences--index-p04",
+      "reveal_at": "auto",
+      "duration": 23.08,
+      "narration": "تعاود الترتيب بالدمج هو T(n) يساوي اثنين T(n/2) زائد n، وفيه قسمة على اثنين لا معامل ثابت، فلا بدّ من طريقة أخرى. نقسم المسألة إلى مسائل أصغر، ونحلّ كلًّا منها تعاوديًّا، ثم نجمع الحلول بتكلفة تُضاف."
+    },
+    {
+      "template": "closing",
+      "id": "mathematics-for-cs-ch22-recurrences--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أبراج هانوي",
+      "title_en": "The Towers of Hanoi",
+      "title_px": 78,
+      "byline": "القسم ٢٢٫١",
+      "url": "/book/mathematics-for-cs/ch22-recurrences/sec-the-towers-of-hanoi/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية أبراج هانوي.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ]
 }

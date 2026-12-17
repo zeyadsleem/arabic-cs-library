@@ -1,117 +1,117 @@
 {
- "id": "mathematics-for-cs/8-1-1-infinity-is-different",
- "book": "mathematics-for-cs",
- "title": "Infinity is Different (اللانهاية مختلفة)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.924
- },
- "scenes": [
-  {
-   "kicker": "القسم 8.1.1 · الفصل 8",
-   "title": "اللانهاية مختلفة",
-   "title_en": "Infinity is Different",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "duration": 20,
-   "items": [
-    "في المنتهية: إضافة عنصر تكبّر",
-    "في غير المنتهية: لا",
-    "وهذه أول خاصية تنكسر"
-   ],
-   "narration": "ثمة خاصية أساسية للمجموعات المنتهية لا تنتقل إلى غير المنتهية، هي أن إضافة شيء جديد تكبر المجموعة. فإذا كانت A منتهية وb ليس فيها، فإن حجم اتحادهما أكبر بواحد، فلا تكونان متساويتي الحجم. أما إذا كانت A غير منتهية، فإن هاتين المجموعتين متساويتا الحجم.",
-   "id": "mcs-8-1-1-infinity-is-different-p01",
-   "template": "section",
-   "reveal_at": "auto"
+  "id": "mathematics-for-cs/8-1-1-infinity-is-different",
+  "book": "mathematics-for-cs",
+  "title": "Infinity is Different (اللانهاية مختلفة)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 8 · Infinite Sets (الفصل الثامن: المجموعات غير المنتهية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "kicker": "اللمّة",
-   "kicker_en": "The lemma",
-   "title": "تساوٍ دائمًا",
-   "title_en": "Always equal",
-   "duration": 22,
-   "items": [
-    "A غير منتهية إذا وفقط إذا",
-    "A و A ∪ {b} متساويتا الحجم",
-    "أي يوجد تقابل بينهما"
-   ],
-   "narration": "واللمة تقول: لتكن A مجموعة وb عنصرًا ليس فيها. عندئذ تكون A غير منتهية إذا وفقط إذا كان بين A واتحادها مع b تقابل. وبما أن A ليست متساوية الحجم مع الاتحاد حين تكون منتهية، يبقى أن نجد تقابلًا حين تكون غير منتهية.",
-   "id": "mcs-8-1-1-infinity-is-different-p02",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.924
   },
-  {
-   "kicker": "البرهان",
-   "kicker_en": "The proof",
-   "title": "أزح العناصر",
-   "title_en": "Shift the elements",
-   "duration": 22,
-   "items": [
-    "رتب عناصر A في متتالية",
-    "أرسل b إلى الأول",
-    "وأزح كل عنصر إلى الذي يليه"
-   ],
-   "narration": "والبرهان أن ترتب عناصر A في متتالية، لأنها غير منتهية، ثم ترسل b إلى العنصر الأول، وكل عنصر إلى الذي يليه. فيكون هذا تقابلًا بين A واتحادها مع b. وهذا التحويل البسيط هو ما يكسبنا الخاصية.",
-   "id": "mcs-8-1-1-infinity-is-different-p03",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "scenes": [
+    {
+      "kicker": "القسم 8.1.1 · الفصل 8",
+      "title": "اللانهاية مختلفة",
+      "title_en": "Infinity is Different",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "duration": 20,
+      "items": [
+        "في المنتهية: إضافة عنصر تكبّر",
+        "في غير المنتهية: لا",
+        "وهذه أول خاصية تنكسر"
+      ],
+      "narration": "ثمة خاصية أساسية للمجموعات المنتهية لا تنتقل إلى غير المنتهية، هي أن إضافة شيء جديد تكبر المجموعة. فإذا كانت A منتهية وb ليس فيها، فإن حجم اتحادهما أكبر بواحد، فلا تكونان متساويتي الحجم. أما إذا كانت A غير منتهية، فإن هاتين المجموعتين متساويتا الحجم.",
+      "id": "mcs-8-1-1-infinity-is-different-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "اللمّة",
+      "kicker_en": "The lemma",
+      "title": "تساوٍ دائمًا",
+      "title_en": "Always equal",
+      "duration": 22,
+      "items": [
+        "A غير منتهية إذا وفقط إذا",
+        "A و A ∪ {b} متساويتا الحجم",
+        "أي يوجد تقابل بينهما"
+      ],
+      "narration": "واللمة تقول: لتكن A مجموعة وb عنصرًا ليس فيها. عندئذ تكون A غير منتهية إذا وفقط إذا كان بين A واتحادها مع b تقابل. وبما أن A ليست متساوية الحجم مع الاتحاد حين تكون منتهية، يبقى أن نجد تقابلًا حين تكون غير منتهية.",
+      "id": "mcs-8-1-1-infinity-is-different-p02",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "kicker": "البرهان",
+      "kicker_en": "The proof",
+      "title": "أزح العناصر",
+      "title_en": "Shift the elements",
+      "duration": 22,
+      "items": [
+        "رتب عناصر A في متتالية",
+        "أرسل b إلى الأول",
+        "وأزح كل عنصر إلى الذي يليه"
+      ],
+      "narration": "والبرهان أن ترتب عناصر A في متتالية، لأنها غير منتهية، ثم ترسل b إلى العنصر الأول، وكل عنصر إلى الذي يليه. فيكون هذا تقابلًا بين A واتحادها مع b. وهذا التحويل البسيط هو ما يكسبنا الخاصية.",
+      "id": "mcs-8-1-1-infinity-is-different-p03",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "حدس المنتهي لا يصحّ",
+      "title_en": "Finite intuition fails",
+      "duration": 16,
+      "items": [
+        "الإضافة لا تكبّر مجموعة غير منتهية",
+        "والتقابل هو ما يبرهن ذلك",
+        "ومن هنا تبدأ كل الغرائب"
+      ],
+      "narration": "خلاصة: الإضافة لا تكبر مجموعة غير منتهية، والتقابل هو ما يبرهن ذلك. ومن هنا تبدأ كل الغرائب التي ستراها في هذا الفصل.",
+      "id": "mcs-8-1-1-infinity-is-different-p04",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "closing",
+      "id": "mcs-8-1-1-infinity-is-different-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المجموعات القابلة للعدّ",
+      "title_en": "Countable Sets",
+      "title_px": 78,
+      "byline": "القسم ٨٫١٫٢",
+      "url": "/book/mathematics-for-cs/ch08-infinite-sets/sec-countable-sets/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية المجموعات القابلة للعدّ.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-infinity-is-different.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "حدس المنتهي لا يصحّ",
-   "title_en": "Finite intuition fails",
-   "duration": 16,
-   "items": [
-    "الإضافة لا تكبّر مجموعة غير منتهية",
-    "والتقابل هو ما يبرهن ذلك",
-    "ومن هنا تبدأ كل الغرائب"
-   ],
-   "narration": "خلاصة: الإضافة لا تكبر مجموعة غير منتهية، والتقابل هو ما يبرهن ذلك. ومن هنا تبدأ كل الغرائب التي ستراها في هذا الفصل.",
-   "id": "mcs-8-1-1-infinity-is-different-p04",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
-  },
-  {
-   "template": "closing",
-   "id": "8-1-1-infinity-is-different-c01",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المجموعات القابلة للعدّ",
-   "title_en": "Countable Sets",
-   "title_px": 100,
-   "byline": "القسم 8.1.2",
-   "url": "/book/mathematics-for-cs/ch08-infinite-sets/sec-countable-sets/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0/⁩",
-   "duration": 10,
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى المجموعات القابلة للعدّ."
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch08-infinite-sets--sec-infinity-is-different.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

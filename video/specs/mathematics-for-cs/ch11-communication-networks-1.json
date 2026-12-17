@@ -1,233 +1,233 @@
 {
- "id": "mathematics-for-cs/ch11-communication-networks-1",
- "book": "mathematics-for-cs",
- "title": "شبكات الاتصال (Communication networks)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 11 · Communication Networks (الفصل الحادي عشر: شبكات الاتصال)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.853
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-11-1-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "شبكات الاتصال",
-   "title_en": "Communication networks",
-   "title_px": 88,
-   "byline": "الفصل الحادي عشر",
-   "lede": "رؤوس مبدّلات، وحواف أسلاك، ورزم تجري. وأسئلة التصميم ثلاثة: كم يبعد المدخل عن المخرج، وكم يكبر المبدّل، وكم تزدحم الشبكة.",
-   "stats": [
+  "id": "mathematics-for-cs/ch11-communication-networks-1",
+  "book": "mathematics-for-cs",
+  "title": "شبكات الاتصال (Communication networks)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 11 · Communication Networks (الفصل الحادي عشر: شبكات الاتصال)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.853
+  },
+  "scenes": [
     {
-     "value": "2 log N + 2",
-     "label": "قطر الشجرة"
+      "template": "title",
+      "id": "mcs-11-1-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "شبكات الاتصال",
+      "title_en": "Communication networks",
+      "title_px": 88,
+      "byline": "الفصل الحادي عشر",
+      "lede": "رؤوس مبدّلات، وحواف أسلاك، ورزم تجري. وأسئلة التصميم ثلاثة: كم يبعد المدخل عن المخرج، وكم يكبر المبدّل، وكم تزدحم الشبكة.",
+      "stats": [
+        {
+          "value": "2 log N + 2",
+          "label": "قطر الشجرة"
+        },
+        {
+          "value": "2N",
+          "label": "قطر المصفوفة"
+        },
+        {
+          "value": "2",
+          "label": "ازدحام المصفوفة"
+        }
+      ],
+      "narration": "الفصل الحادي عشر: شبكات الاتصال. رؤوس مبدّلات وحواف أسلاك ورزم تجري، وأسئلة التصميم ثلاثة: كم يبعد المدخل عن المخرج، وكم يكبر المبدّل، وكم تزدحم الشبكة.",
+      "reveal_at": "auto",
+      "duration": 17.25
     },
     {
-     "value": "2N",
-     "label": "قطر المصفوفة"
+      "template": "section",
+      "id": "mcs-11-1-p02",
+      "kicker": "النموذج",
+      "kicker_en": "The model",
+      "title": "رؤوس وحواف ورزم",
+      "title_en": "Vertices, edges, packets",
+      "title_px": 84,
+      "items": [
+        "الرؤوس حواسيب ومعالجات ومبدّلات",
+        "والحواف أسلاك أو ألياف تحمل البيانات",
+        "والرزمة كمية بيانات ذات حجم ثابت",
+        "فالشبكة رسم بياني موجّه، والسؤال كيف نوجّه"
+      ],
+      "narration": "الرؤوس حواسيب ومعالجات ومبدّلات، والحواف أسلاك أو ألياف تحمل البيانات، والرزمة كمية بيانات ثابتة الحجم. فالشبكة رسم بياني موجّه، والسؤال كيف نوجّه.",
+      "reveal_at": "auto",
+      "duration": 17.88
     },
     {
-     "value": "2",
-     "label": "ازدحام المصفوفة"
+      "template": "section",
+      "id": "mcs-11-1-p03",
+      "kicker": "الأساس",
+      "kicker_en": "The base",
+      "title": "الشجرة الثنائية الكاملة",
+      "title_en": "The complete binary tree",
+      "title_px": 84,
+      "items": [
+        "مداخل في الأسفل ومخارج في الأعلى، ومبدّلات بينهما",
+        "وكل مبدّل ثلاثة في ثلاثة، فالتفريع ثنائي",
+        "والإنترنت شبكة فوضوية، وهذه شبكة شديدة البنية",
+        "فالبينية تجعل التحليل ممكنًا"
+      ],
+      "narration": "الشجرة الثنائية الكاملة مداخل ومخارج ومبدّلات بينها، وكل مبدّل ثلاثة في ثلاثة فالتفريع ثنائي. والإنترنت شبكة فوضوية، وهذه شديدة البنية، فالبينية تجعل التحليل ممكنًا.",
+      "reveal_at": "auto",
+      "duration": 19.32
+    },
+    {
+      "template": "section",
+      "id": "mcs-11-1-p04",
+      "kicker": "المقياس الأول",
+      "kicker_en": "The first measure",
+      "title": "القطر",
+      "title_en": "Diameter",
+      "title_px": 92,
+      "items": [
+        "تأخير الرزمة عدد الأسلاك التي تعبرها",
+        "والتوجيه يجري عبر أقصر مسار",
+        "فأسوأ تأخير هو أبعد مدخل عن مخرج",
+        "وهذا هو قطر الشبكة"
+      ],
+      "narration": "تأخير الرزمة عدد الأسلاك التي تعبرها، والتوجيه يجري عبر أقصر مسار. فأسوأ تأخير هو أبعد مدخل عن مخرج، وهذا هو قطر الشبكة.",
+      "reveal_at": "auto",
+      "duration": 12.56
+    },
+    {
+      "template": "section",
+      "id": "mcs-11-1-p05",
+      "kicker": "النتيجة",
+      "kicker_en": "The result",
+      "title": "الشجرة لوغاريتمية",
+      "title_en": "The tree is logarithmic",
+      "title_px": 84,
+      "items": [
+        "قطر الشجرة ذات N مدخلًا هو ضعف اللوغاريتم زائد اثنين",
+        "واللوغاريتم ينمو ببطء شديد",
+        "فألف مدخل ومخرج تعطي قطرًا ٢٢ فقط",
+        "وهذا جيد جدًّا للتأخير"
+      ],
+      "narration": "قطر الشجرة ذات N مدخلًا هو اثنان لوغاريتم N زائد اثنين. واللوغاريتم ينمو ببطء، فألف مدخل ومخرج تعطي قطرًا اثنين وعشرين فقط.",
+      "reveal_at": "auto",
+      "duration": 13.48
+    },
+    {
+      "template": "section",
+      "id": "mcs-11-1-p06",
+      "kicker": "المقياس الثاني",
+      "kicker_en": "The second measure",
+      "title": "حجم المبدّل",
+      "title_en": "Switch size",
+      "title_px": 88,
+      "items": [
+        "مبدّلات أكبر تقصّر القطر",
+        "ومبدّل واحد N في N يقصّره إلى واحد",
+        "لكنه يخفي المسألة داخل نفسه ولا يحلّها",
+        "فالتحدّي أن نبني N في N من مبدّلات صغيرة ثابتة"
+      ],
+      "narration": "مبدّلات أكبر تقصّر القطر، ومبدّل واحد N في N يقصّره إلى واحد. لكنه يخفي المسألة داخل نفسه ولا يحلّها، فالتحدّي أن نبنيه من مبدّلات صغيرة.",
+      "reveal_at": "auto",
+      "duration": 15.04
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-11-1-p07",
+      "eyebrow": "المقياس الثالث",
+      "eyebrow_en": "The third measure",
+      "title": "الازدحام",
+      "title_en": "Congestion",
+      "title_px": 88,
+      "items": [
+        "الازدحام أكبر عدد رزم يمرّ بمبدّل واحد",
+        "فقد يلتقي مساران في مبدّل واحد",
+        "والازدحام يحدّد الكمون الحقيقي لا القطر",
+        "فالشبكة الجيدة تقصّر القطر وتقلّل الازدحام"
+      ],
+      "narration": "الازدحام أكبر عدد رزم يمرّ بمبدّل واحد، فقد يلتقي مساران في مبدّل واحد. والازدحام يحدّد الكمون الحقيقي لا القطر، فالشبكة الجيدة تقصّر القطر وتقلّل الازدحام.",
+      "reveal_at": "auto",
+      "duration": 15.76
+    },
+    {
+      "template": "section",
+      "id": "mcs-11-1-p08",
+      "kicker": "التصميم الثاني",
+      "kicker_en": "The second design",
+      "title": "المصفوفة ثنائية البعد",
+      "title_en": "The two-dimensional array",
+      "title_px": 84,
+      "items": [
+        "مبدّلات في صفوف وأعمدة",
+        "يدخل الطرف من يسار صفّه، وينزل في عموده",
+        "وقطرها 2N، وهو أسوأ بكثير من الشجرة",
+        "لكنها تكسب شيئًا في المقابل"
+      ],
+      "narration": "المصفوفة ثنائية البعد مبدّلات في صفوف وأعمدة، يدخل الطرف من يسار صفّه وينزل في عموده. وقطرها اثنان N، وهو أسوأ بكثير من الشجرة، لكنها تكسب شيئًا.",
+      "reveal_at": "auto",
+      "duration": 15.28
+    },
+    {
+      "template": "section",
+      "id": "mcs-11-1-p09",
+      "kicker": "المقايضة",
+      "kicker_en": "The trade",
+      "title": "ازدحام اثنين فقط",
+      "title_en": "Congestion of two",
+      "title_px": 84,
+      "items": [
+        "في المصفوفة يمرّ بكل مبدّل رزمتان على الأكثر",
+        "والازدحام اثنان على الأقل في بعض المسائل",
+        "فهو اثنان بالضبط، لا أكثر ولا أقل",
+        "فبينما تطول المسافة يقصّر الانتظار"
+      ],
+      "narration": "في المصفوفة يمرّ بكل مبدّل رزمتان على الأكثر، والازدحام اثنان على الأقل في بعض المسائل. فهو اثنان بالضبط، فبينما تطول المسافة يقصّر الانتظار.",
+      "reveal_at": "auto",
+      "duration": 14.28
+    },
+    {
+      "template": "section",
+      "id": "mcs-11-1-p10",
+      "kicker": "البحث",
+      "kicker_en": "The search",
+      "title": "شبكة تقضي على الازدحام",
+      "title_en": "A network without congestion",
+      "title_px": 80,
+      "items": [
+        "شبكة الفراشة تضاعف المصفوفة بعدد أقلّ من المبدّلات",
+        "وشبكة Beneš تصل إلى ازدحام واحد",
+        "أي إن كل رزمة تمرّ في مسارها بلا مزاحم",
+        "وبرهانها بالاستقراء على عدد الطبقات"
+      ],
+      "narration": "شبكة الفراشة تضاعف المصفوفة بعدد أقلّ من المبدّلات، وشبكة Beneš تصل إلى ازدحام واحد. أي إن كل رزمة تمرّ في مسارها بلا مزاحم، وبرهانها بالاستقراء.",
+      "reveal_at": "auto",
+      "duration": 16.36
+    },
+    {
+      "template": "closing",
+      "id": "mcs-11-1-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التوجيه",
+      "title_en": "Routing",
+      "title_px": 78,
+      "byline": "القسم ١١٫١",
+      "url": "/book/mathematics-for-cs/ch11-communication-networks/sec-routing/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية التوجيه.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل الحادي عشر: شبكات الاتصال. رؤوس مبدّلات وحواف أسلاك ورزم تجري، وأسئلة التصميم ثلاثة: كم يبعد المدخل عن المخرج، وكم يكبر المبدّل، وكم تزدحم الشبكة.",
-   "reveal_at": "auto",
-   "duration": 17.25
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch11-communication-networks--index.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-11-1-p02",
-   "kicker": "النموذج",
-   "kicker_en": "The model",
-   "title": "رؤوس وحواف ورزم",
-   "title_en": "Vertices, edges, packets",
-   "title_px": 84,
-   "items": [
-    "الرؤوس حواسيب ومعالجات ومبدّلات",
-    "والحواف أسلاك أو ألياف تحمل البيانات",
-    "والرزمة كمية بيانات ذات حجم ثابت",
-    "فالشبكة رسم بياني موجّه، والسؤال كيف نوجّه"
-   ],
-   "narration": "الرؤوس حواسيب ومعالجات ومبدّلات، والحواف أسلاك أو ألياف تحمل البيانات، والرزمة كمية بيانات ثابتة الحجم. فالشبكة رسم بياني موجّه، والسؤال كيف نوجّه.",
-   "reveal_at": "auto",
-   "duration": 17.88
-  },
-  {
-   "template": "section",
-   "id": "mcs-11-1-p03",
-   "kicker": "الأساس",
-   "kicker_en": "The base",
-   "title": "الشجرة الثنائية الكاملة",
-   "title_en": "The complete binary tree",
-   "title_px": 84,
-   "items": [
-    "مداخل في الأسفل ومخارج في الأعلى، ومبدّلات بينهما",
-    "وكل مبدّل ثلاثة في ثلاثة، فالتفريع ثنائي",
-    "والإنترنت شبكة فوضوية، وهذه شبكة شديدة البنية",
-    "فالبينية تجعل التحليل ممكنًا"
-   ],
-   "narration": "الشجرة الثنائية الكاملة مداخل ومخارج ومبدّلات بينها، وكل مبدّل ثلاثة في ثلاثة فالتفريع ثنائي. والإنترنت شبكة فوضوية، وهذه شديدة البنية، فالبينية تجعل التحليل ممكنًا.",
-   "reveal_at": "auto",
-   "duration": 19.32
-  },
-  {
-   "template": "section",
-   "id": "mcs-11-1-p04",
-   "kicker": "المقياس الأول",
-   "kicker_en": "The first measure",
-   "title": "القطر",
-   "title_en": "Diameter",
-   "title_px": 92,
-   "items": [
-    "تأخير الرزمة عدد الأسلاك التي تعبرها",
-    "والتوجيه يجري عبر أقصر مسار",
-    "فأسوأ تأخير هو أبعد مدخل عن مخرج",
-    "وهذا هو قطر الشبكة"
-   ],
-   "narration": "تأخير الرزمة عدد الأسلاك التي تعبرها، والتوجيه يجري عبر أقصر مسار. فأسوأ تأخير هو أبعد مدخل عن مخرج، وهذا هو قطر الشبكة.",
-   "reveal_at": "auto",
-   "duration": 12.56
-  },
-  {
-   "template": "section",
-   "id": "mcs-11-1-p05",
-   "kicker": "النتيجة",
-   "kicker_en": "The result",
-   "title": "الشجرة لوغاريتمية",
-   "title_en": "The tree is logarithmic",
-   "title_px": 84,
-   "items": [
-    "قطر الشجرة ذات N مدخلًا هو ضعف اللوغاريتم زائد اثنين",
-    "واللوغاريتم ينمو ببطء شديد",
-    "فألف مدخل ومخرج تعطي قطرًا ٢٢ فقط",
-    "وهذا جيد جدًّا للتأخير"
-   ],
-   "narration": "قطر الشجرة ذات N مدخلًا هو اثنان لوغاريتم N زائد اثنين. واللوغاريتم ينمو ببطء، فألف مدخل ومخرج تعطي قطرًا اثنين وعشرين فقط.",
-   "reveal_at": "auto",
-   "duration": 13.48
-  },
-  {
-   "template": "section",
-   "id": "mcs-11-1-p06",
-   "kicker": "المقياس الثاني",
-   "kicker_en": "The second measure",
-   "title": "حجم المبدّل",
-   "title_en": "Switch size",
-   "title_px": 88,
-   "items": [
-    "مبدّلات أكبر تقصّر القطر",
-    "ومبدّل واحد N في N يقصّره إلى واحد",
-    "لكنه يخفي المسألة داخل نفسه ولا يحلّها",
-    "فالتحدّي أن نبني N في N من مبدّلات صغيرة ثابتة"
-   ],
-   "narration": "مبدّلات أكبر تقصّر القطر، ومبدّل واحد N في N يقصّره إلى واحد. لكنه يخفي المسألة داخل نفسه ولا يحلّها، فالتحدّي أن نبنيه من مبدّلات صغيرة.",
-   "reveal_at": "auto",
-   "duration": 15.04
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-11-1-p07",
-   "eyebrow": "المقياس الثالث",
-   "eyebrow_en": "The third measure",
-   "title": "الازدحام",
-   "title_en": "Congestion",
-   "title_px": 88,
-   "items": [
-    "الازدحام أكبر عدد رزم يمرّ بمبدّل واحد",
-    "فقد يلتقي مساران في مبدّل واحد",
-    "والازدحام يحدّد الكمون الحقيقي لا القطر",
-    "فالشبكة الجيدة تقصّر القطر وتقلّل الازدحام"
-   ],
-   "narration": "الازدحام أكبر عدد رزم يمرّ بمبدّل واحد، فقد يلتقي مساران في مبدّل واحد. والازدحام يحدّد الكمون الحقيقي لا القطر، فالشبكة الجيدة تقصّر القطر وتقلّل الازدحام.",
-   "reveal_at": "auto",
-   "duration": 15.76
-  },
-  {
-   "template": "section",
-   "id": "mcs-11-1-p08",
-   "kicker": "التصميم الثاني",
-   "kicker_en": "The second design",
-   "title": "المصفوفة ثنائية البعد",
-   "title_en": "The two-dimensional array",
-   "title_px": 84,
-   "items": [
-    "مبدّلات في صفوف وأعمدة",
-    "يدخل الطرف من يسار صفّه، وينزل في عموده",
-    "وقطرها 2N، وهو أسوأ بكثير من الشجرة",
-    "لكنها تكسب شيئًا في المقابل"
-   ],
-   "narration": "المصفوفة ثنائية البعد مبدّلات في صفوف وأعمدة، يدخل الطرف من يسار صفّه وينزل في عموده. وقطرها اثنان N، وهو أسوأ بكثير من الشجرة، لكنها تكسب شيئًا.",
-   "reveal_at": "auto",
-   "duration": 15.28
-  },
-  {
-   "template": "section",
-   "id": "mcs-11-1-p09",
-   "kicker": "المقايضة",
-   "kicker_en": "The trade",
-   "title": "ازدحام اثنين فقط",
-   "title_en": "Congestion of two",
-   "title_px": 84,
-   "items": [
-    "في المصفوفة يمرّ بكل مبدّل رزمتان على الأكثر",
-    "والازدحام اثنان على الأقل في بعض المسائل",
-    "فهو اثنان بالضبط، لا أكثر ولا أقل",
-    "فبينما تطول المسافة يقصّر الانتظار"
-   ],
-   "narration": "في المصفوفة يمرّ بكل مبدّل رزمتان على الأكثر، والازدحام اثنان على الأقل في بعض المسائل. فهو اثنان بالضبط، فبينما تطول المسافة يقصّر الانتظار.",
-   "reveal_at": "auto",
-   "duration": 14.28
-  },
-  {
-   "template": "section",
-   "id": "mcs-11-1-p10",
-   "kicker": "البحث",
-   "kicker_en": "The search",
-   "title": "شبكة تقضي على الازدحام",
-   "title_en": "A network without congestion",
-   "title_px": 80,
-   "items": [
-    "شبكة الفراشة تضاعف المصفوفة بعدد أقلّ من المبدّلات",
-    "وشبكة Beneš تصل إلى ازدحام واحد",
-    "أي إن كل رزمة تمرّ في مسارها بلا مزاحم",
-    "وبرهانها بالاستقراء على عدد الطبقات"
-   ],
-   "narration": "شبكة الفراشة تضاعف المصفوفة بعدد أقلّ من المبدّلات، وشبكة Beneš تصل إلى ازدحام واحد. أي إن كل رزمة تمرّ في مسارها بلا مزاحم، وبرهانها بالاستقراء.",
-   "reveal_at": "auto",
-   "duration": 16.36
-  },
-  {
-   "template": "closing",
-   "id": "mcs-11-1-p11",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الرسوم البسيطة",
-   "title_en": "Simple graphs",
-   "title_px": 88,
-   "byline": "الفصل الثاني عشر",
-   "url": "/book/mathematics-for-cs/ch12-simple-graphs/index/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-   "narration": "بهذا يُختم الفصل: ثلاث مقاييس، وثلاثة تصاميم، ومقايضة بين الطول والازدحام. والفصل التالي يعود إلى الرسوم البيانية بلا اتجاه: رسوم بسيطة، وتلوينها.",
-   "reveal_at": "auto",
-   "duration": 16.18
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch11-communication-networks--index.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1,
- "head_note": "Name taken verbatim from the page's own title, case included: the page prints 'Communication Networks'. The card previously read 'Communication networks', typed per card, and disagreed with the page and with the book's other cards."
+  "version": 1,
+  "head_note": "Name taken verbatim from the page's own title, case included: the page prints 'Communication Networks'. The card previously read 'Communication networks', typed per card, and disagreed with the page and with the book's other cards."
 }

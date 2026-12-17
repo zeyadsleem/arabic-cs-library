@@ -1,214 +1,214 @@
 {
- "id": "mathematics-for-cs/ch10-directed-graphs-3",
- "book": "mathematics-for-cs",
- "title": "التكافؤ والتمثيل (Equivalence and representation)",
- "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 10 · section 10.10 (الفصل العاشر · القسم ١٠٫١٠)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 2.371
- },
- "scenes": [
-  {
-   "template": "title",
-   "id": "mcs-10-3-p01",
-   "eyebrow": "Mathematics for Computer Science",
-   "eyebrow_en": "",
-   "title": "التكافؤ والتمثيل",
-   "title_en": "Equivalence and representation",
-   "title_px": 84,
-   "byline": "الفصل العاشر · الجزء الثالث",
-   "lede": "علاقة قد تقول إن شيئين متكافئان لا إن أحدهما أكبر. ثم نرى أن كل ترتيب جزئي هو صورة لعلاقة احتواء بين مجموعات.",
-   "stats": [
+  "id": "mathematics-for-cs/ch10-directed-graphs-3",
+  "book": "mathematics-for-cs",
+  "title": "التكافؤ والتمثيل (Equivalence and representation)",
+  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
+  "head_right": "Chapter 10 · section 10.10 (الفصل العاشر · القسم ١٠٫١٠)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 2.371
+  },
+  "scenes": [
     {
-     "value": "3",
-     "label": "خصائص للتكافؤ"
+      "template": "title",
+      "id": "mcs-10-3-p01",
+      "eyebrow": "Mathematics for Computer Science",
+      "eyebrow_en": "",
+      "title": "التكافؤ والتمثيل",
+      "title_en": "Equivalence and representation",
+      "title_px": 84,
+      "byline": "الفصل العاشر · الجزء الثالث",
+      "lede": "علاقة قد تقول إن شيئين متكافئان لا إن أحدهما أكبر. ثم نرى أن كل ترتيب جزئي هو صورة لعلاقة احتواء بين مجموعات.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "خصائص للتكافؤ"
+        },
+        {
+          "value": "1",
+          "label": "شكل لكل ترتيب"
+        },
+        {
+          "value": "10",
+          "label": "خصيصة في الخلاصة"
+        }
+      ],
+      "narration": "الفصل العاشر، الجزء الثالث: التكافؤ والتمثيل. علاقة قد تقول إن شيئين متكافئان لا إن أحدهما أكبر، ثم نرى أن كل ترتيب جزئي صورة لعلاقة احتواء بين مجموعات.",
+      "reveal_at": "auto",
+      "duration": 15
     },
     {
-     "value": "1",
-     "label": "شكل لكل ترتيب"
+      "template": "section",
+      "id": "mcs-10-3-p02",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "علاقة التكافؤ",
+      "title_en": "Equivalence relation",
+      "title_px": 88,
+      "items": [
+        "العلاقة متماثلة إن أوجبت كل حافة حافة عائدة",
+        "وعلاقة التكافؤ انعكاسية ومتماثلة ومتعدّية",
+        "فكل عنصر مكافئ لنفسه، والعلاقة تعود في الاتجاهين",
+        "والتكافؤ ينتقل عبر العناصر"
+      ],
+      "narration": "العلاقة متماثلة إن أوجبت كل حافة حافة عائدة. وعلاقة التكافؤ انعكاسية ومتماثلة ومتعدّية، فكل عنصر مكافئ لنفسه والعلاقة تعود في الاتجاهين وتنتقل.",
+      "reveal_at": "auto",
+      "duration": 14
     },
     {
-     "value": "10",
-     "label": "خصيصة في الخلاصة"
+      "template": "section",
+      "id": "mcs-10-3-p03",
+      "kicker": "مثال",
+      "kicker_en": "An example",
+      "title": "التطابق بالقياس",
+      "title_en": "Congruence",
+      "title_px": 88,
+      "items": [
+        "التطابق بالقياس n علاقة تكافؤ على الأعداد الصحيحة",
+        "فكل عدد يطابق نفسه، والعلاقة متماثلة",
+        "وإن طابق a العدد b و b طابق c طابق a العدد c",
+        "فيقسم التطابق الأعداد إلى أصناف باقٍ"
+      ],
+      "narration": "التطابق بالقياس n علاقة تكافؤ على الأعداد الصحيحة. فكل عدد يطابق نفسه، والعلاقة متماثلة ومتعدّية، فيقسم التطابق الأعداد إلى أصناف باقٍ.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-3-p04",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "title": "ترتيب أم تكافؤ؟",
+      "title_en": "Order or equivalence",
+      "title_px": 88,
+      "items": [
+        "الترتيب يقول: هذا أصغر من ذاك",
+        "والتكافؤ يقول: هذان الشيء نفسه في نظر العلاقة",
+        "فالترتيب يقسّم إلى مستويات متتالية",
+        "والتكافؤ يقسّم إلى أصناف متوازية"
+      ],
+      "narration": "الترتيب يقول إن هذا أصغر من ذاك، والتكافؤ يقول إن هذين الشيء نفسه في نظر العلاقة. فالترتيب يقسّم إلى مستويات متتالية، والتكافؤ يقسّم إلى أصناف متوازية.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-3-p05",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "هل كل ترتيب رسم؟",
+      "title_en": "Is every order a drawing",
+      "title_px": 84,
+      "items": [
+        "الرسوم اللادورية تصوّر الترتيبات الجزئية",
+        "لكن هل لها صورة أخرى في أشياء رياضية مألوفة؟",
+        "الجواب نعم: عائلة من المجموعات",
+        "تربطها علاقة الاحتواء"
+      ],
+      "narration": "الرسوم اللادورية تصوّر الترتيبات الجزئية، لكن هل لها صورة أخرى في أشياء مألوفة؟ الجواب نعم: عائلة من المجموعات تربطها علاقة الاحتواء.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-3-p06",
+      "kicker": "المفهوم",
+      "kicker_en": "The concept",
+      "title": "متماثل الشكل",
+      "title_en": "Isomorphic",
+      "title_px": 88,
+      "items": [
+        "علاقتان متماثلتان في الشكل إن وُجد تقابل يحفظ العلاقة",
+        "فالترتيب نفسه، والأسماء مختلفة",
+        "وكل ترتيب جزئي متماثل الشكل مع عائلة مجموعات",
+        "فالاحتواء هو كل ترتيب جزئي في صورة أخرى"
+      ],
+      "narration": "علاقتان متماثلتان في الشكل إن وُجد تقابل يحفظ العلاقة، فالترتيب نفسه والأسماء مختلفة. وكل ترتيب جزئي متماثل الشكل مع عائلة مجموعات، فالاحتواء هو كل ترتيب جزئي.",
+      "reveal_at": "auto",
+      "duration": 15
+    },
+    {
+      "template": "takeaway",
+      "id": "mcs-10-3-p07",
+      "eyebrow": "الفائدة",
+      "eyebrow_en": "The use",
+      "title": "صورة تجعل البرهان أسهل",
+      "title_en": "A picture that proves",
+      "title_px": 84,
+      "items": [
+        "حين تُترجم المسألة إلى احتواء مجموعات",
+        "تصير خواص التقاطع والاتحاد أدواتك",
+        "وبراهين المجموعات مألوفة وقصيرة",
+        "فالصورة الثانية ليست ترفًا"
+      ],
+      "narration": "حين تُترجم المسألة إلى احتواء مجموعات تصير خواص التقاطع والاتحاد أدواتك. وبراهين المجموعات مألوفة وقصيرة، فالصورة الثانية ليست ترفًا.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-3-p08",
+      "kicker": "الخلاصة",
+      "kicker_en": "The summary",
+      "title": "العلاقة رسم بياني",
+      "title_en": "A relation is a graph",
+      "title_px": 88,
+      "items": [
+        "العلاقة على مجموعة هي نفسها رسم موجّه رؤوسه تلك المجموعة",
+        "فالانعكاسية تعني حلقة على كل رأس",
+        "وعدم الانعكاسية تعني لا حلقات",
+        "والتماثل يعني أن كل حافة لها حافة عائدة"
+      ],
+      "narration": "العلاقة على مجموعة هي نفسها رسم موجّه رؤوسه تلك المجموعة. فالانعكاسية حلقة على كل رأس، وعدم الانعكاسية لا حلقات، والتماثل حافة عائدة لكل حافة.",
+      "reveal_at": "auto",
+      "duration": 14
+    },
+    {
+      "template": "section",
+      "id": "mcs-10-3-p09",
+      "kicker": "الخلاصة",
+      "kicker_en": "The summary",
+      "title": "الخصائص العشر",
+      "title_en": "The ten properties",
+      "title_px": 88,
+      "items": [
+        "انعكاسية وغير انعكاسية، متماثلة وغير متماثلة",
+        "ومتعدّية، ومضادّة للتناظر",
+        "وكل خصيصة صورة على الرسم: حلقة أو حافة عائدة",
+        "فالخصائص العلائقية تُقرأ بالعين"
+      ],
+      "narration": "الخصائص العلائقية: انعكاسية وغير انعكاسية، متماثلة وغير متماثلة، ومتعدّية ومضادّة للتناظر. وكل خصيصة صورة على الرسم: حلقة أو حافة عائدة.",
+      "reveal_at": "auto",
+      "duration": 13
+    },
+    {
+      "template": "closing",
+      "id": "mcs-10-3-p10",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خلاصة خواص العلاقات",
+      "title_en": "Summary of Relational Properties",
+      "title_px": 78,
+      "byline": "القسم ١٠٫١١",
+      "url": "/book/mathematics-for-cs/ch10-directed-graphs/sec-summary-of-relational-properties/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية خلاصة خواص العلاقات.",
+      "reveal_at": "auto",
+      "duration": 12
     }
-   ],
-   "narration": "الفصل العاشر، الجزء الثالث: التكافؤ والتمثيل. علاقة قد تقول إن شيئين متكافئان لا إن أحدهما أكبر، ثم نرى أن كل ترتيب جزئي صورة لعلاقة احتواء بين مجموعات.",
-   "reveal_at": "auto",
-   "duration": 15
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-equivalence-relations.md",
+    "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "mcs-10-3-p02",
-   "kicker": "التعريف",
-   "kicker_en": "The definition",
-   "title": "علاقة التكافؤ",
-   "title_en": "Equivalence relation",
-   "title_px": 88,
-   "items": [
-    "العلاقة متماثلة إن أوجبت كل حافة حافة عائدة",
-    "وعلاقة التكافؤ انعكاسية ومتماثلة ومتعدّية",
-    "فكل عنصر مكافئ لنفسه، والعلاقة تعود في الاتجاهين",
-    "والتكافؤ ينتقل عبر العناصر"
-   ],
-   "narration": "العلاقة متماثلة إن أوجبت كل حافة حافة عائدة. وعلاقة التكافؤ انعكاسية ومتماثلة ومتعدّية، فكل عنصر مكافئ لنفسه والعلاقة تعود في الاتجاهين وتنتقل.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-3-p03",
-   "kicker": "مثال",
-   "kicker_en": "An example",
-   "title": "التطابق بالقياس",
-   "title_en": "Congruence",
-   "title_px": 88,
-   "items": [
-    "التطابق بالقياس n علاقة تكافؤ على الأعداد الصحيحة",
-    "فكل عدد يطابق نفسه، والعلاقة متماثلة",
-    "وإن طابق a العدد b و b طابق c طابق a العدد c",
-    "فيقسم التطابق الأعداد إلى أصناف باقٍ"
-   ],
-   "narration": "التطابق بالقياس n علاقة تكافؤ على الأعداد الصحيحة. فكل عدد يطابق نفسه، والعلاقة متماثلة ومتعدّية، فيقسم التطابق الأعداد إلى أصناف باقٍ.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-3-p04",
-   "kicker": "الفرق",
-   "kicker_en": "The difference",
-   "title": "ترتيب أم تكافؤ؟",
-   "title_en": "Order or equivalence",
-   "title_px": 88,
-   "items": [
-    "الترتيب يقول: هذا أصغر من ذاك",
-    "والتكافؤ يقول: هذان الشيء نفسه في نظر العلاقة",
-    "فالترتيب يقسّم إلى مستويات متتالية",
-    "والتكافؤ يقسّم إلى أصناف متوازية"
-   ],
-   "narration": "الترتيب يقول إن هذا أصغر من ذاك، والتكافؤ يقول إن هذين الشيء نفسه في نظر العلاقة. فالترتيب يقسّم إلى مستويات متتالية، والتكافؤ يقسّم إلى أصناف متوازية.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-3-p05",
-   "kicker": "السؤال",
-   "kicker_en": "The question",
-   "title": "هل كل ترتيب رسم؟",
-   "title_en": "Is every order a drawing",
-   "title_px": 84,
-   "items": [
-    "الرسوم اللادورية تصوّر الترتيبات الجزئية",
-    "لكن هل لها صورة أخرى في أشياء رياضية مألوفة؟",
-    "الجواب نعم: عائلة من المجموعات",
-    "تربطها علاقة الاحتواء"
-   ],
-   "narration": "الرسوم اللادورية تصوّر الترتيبات الجزئية، لكن هل لها صورة أخرى في أشياء مألوفة؟ الجواب نعم: عائلة من المجموعات تربطها علاقة الاحتواء.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-3-p06",
-   "kicker": "المفهوم",
-   "kicker_en": "The concept",
-   "title": "متماثل الشكل",
-   "title_en": "Isomorphic",
-   "title_px": 88,
-   "items": [
-    "علاقتان متماثلتان في الشكل إن وُجد تقابل يحفظ العلاقة",
-    "فالترتيب نفسه، والأسماء مختلفة",
-    "وكل ترتيب جزئي متماثل الشكل مع عائلة مجموعات",
-    "فالاحتواء هو كل ترتيب جزئي في صورة أخرى"
-   ],
-   "narration": "علاقتان متماثلتان في الشكل إن وُجد تقابل يحفظ العلاقة، فالترتيب نفسه والأسماء مختلفة. وكل ترتيب جزئي متماثل الشكل مع عائلة مجموعات، فالاحتواء هو كل ترتيب جزئي.",
-   "reveal_at": "auto",
-   "duration": 15
-  },
-  {
-   "template": "takeaway",
-   "id": "mcs-10-3-p07",
-   "eyebrow": "الفائدة",
-   "eyebrow_en": "The use",
-   "title": "صورة تجعل البرهان أسهل",
-   "title_en": "A picture that proves",
-   "title_px": 84,
-   "items": [
-    "حين تُترجم المسألة إلى احتواء مجموعات",
-    "تصير خواص التقاطع والاتحاد أدواتك",
-    "وبراهين المجموعات مألوفة وقصيرة",
-    "فالصورة الثانية ليست ترفًا"
-   ],
-   "narration": "حين تُترجم المسألة إلى احتواء مجموعات تصير خواص التقاطع والاتحاد أدواتك. وبراهين المجموعات مألوفة وقصيرة، فالصورة الثانية ليست ترفًا.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-3-p08",
-   "kicker": "الخلاصة",
-   "kicker_en": "The summary",
-   "title": "العلاقة رسم بياني",
-   "title_en": "A relation is a graph",
-   "title_px": 88,
-   "items": [
-    "العلاقة على مجموعة هي نفسها رسم موجّه رؤوسه تلك المجموعة",
-    "فالانعكاسية تعني حلقة على كل رأس",
-    "وعدم الانعكاسية تعني لا حلقات",
-    "والتماثل يعني أن كل حافة لها حافة عائدة"
-   ],
-   "narration": "العلاقة على مجموعة هي نفسها رسم موجّه رؤوسه تلك المجموعة. فالانعكاسية حلقة على كل رأس، وعدم الانعكاسية لا حلقات، والتماثل حافة عائدة لكل حافة.",
-   "reveal_at": "auto",
-   "duration": 14
-  },
-  {
-   "template": "section",
-   "id": "mcs-10-3-p09",
-   "kicker": "الخلاصة",
-   "kicker_en": "The summary",
-   "title": "الخصائص العشر",
-   "title_en": "The ten properties",
-   "title_px": 88,
-   "items": [
-    "انعكاسية وغير انعكاسية، متماثلة وغير متماثلة",
-    "ومتعدّية، ومضادّة للتناظر",
-    "وكل خصيصة صورة على الرسم: حلقة أو حافة عائدة",
-    "فالخصائص العلائقية تُقرأ بالعين"
-   ],
-   "narration": "الخصائص العلائقية: انعكاسية وغير انعكاسية، متماثلة وغير متماثلة، ومتعدّية ومضادّة للتناظر. وكل خصيصة صورة على الرسم: حلقة أو حافة عائدة.",
-   "reveal_at": "auto",
-   "duration": 13
-  },
-  {
-   "template": "closing",
-   "id": "mcs-10-3-p10",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "شبكات الاتصال",
-   "title_en": "Communication networks",
-   "title_px": 88,
-   "byline": "الفصل الحادي عشر",
-   "url": "/book/mathematics-for-cs/ch11-communication-networks/index/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-   "narration": "بهذا يُختم الفصل، وقد صار الرسم البياني علاقة، والعلاقة رسمًا. والفصل التالي يأخذ هذا كلّه إلى الشبكات: كيف تُوصَل العُقد بأقلّ كلفة وأقصر طريق.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch10-directed-graphs--sec-equivalence-relations.md",
-  "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }

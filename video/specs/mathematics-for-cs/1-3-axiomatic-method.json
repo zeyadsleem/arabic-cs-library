@@ -113,18 +113,18 @@
     },
     {
       "template": "closing",
-      "id": "mcs-1-3-p06",
+      "id": "mcs-1-3-axiomatic-method-p06",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "مسلَّماتنا",
       "title_en": "Our Axioms",
-      "title_px": 100,
-      "byline": "الفصل الأول · الجزء الخامس · مسلَّماتنا",
+      "title_px": 78,
+      "byline": "القسم ١٫٤",
       "url": "/book/mathematics-for-cs/ch01-what-is-a-proof/sec-our-axioms/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-      "duration": 10,
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية مسلَّماتنا.",
       "reveal_at": "auto",
-      "narration": "ننتقل الآن إلى مسلَّماتنا."
+      "duration": 12
     }
   ],
   "provenance": {

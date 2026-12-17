@@ -205,19 +205,19 @@
       "duration": 35.3
     },
     {
-      "id": "sicp/c1-building-abstractions-with-procedures--index-closing",
       "template": "closing",
+      "id": "sicp-1-1-p11",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "بناء التجريدات بالبيانات",
-      "title_en": "Chapter 2",
-      "title_px": 104,
-      "byline": "الفصل الثاني · بناء التجريدات بالبيانات",
-      "url": "/book/sicp/c2-building-abstractions-with-data/index/",
-      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · creativecommons.org/licenses/by-sa/4.0",
-      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى بناء التجريدات بالبيانات.",
+      "title": "الإجراءات والعمليات التي تولّدها",
+      "title_en": "Procedures and the Processes They Generate",
+      "title_px": 78,
+      "byline": "القسم ١٫٢",
+      "url": "/book/sicp/c1-building-abstractions-with-procedures/1-2/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
+      "narration": "في الصفحة التالية الإجراءات والعمليات التي تولّدها.",
       "reveal_at": "auto",
-      "duration": 8.431
+      "duration": 12
     }
   ],
   "provenance": {

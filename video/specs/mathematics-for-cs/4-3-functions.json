@@ -1,117 +1,117 @@
 {
- "id": "mathematics-for-cs/4-3-functions",
- "book": "mathematics-for-cs",
- "title": "Functions (الدوال)",
- "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
- "head_right": "Chapter 4 · Mathematical Data Types (الفصل الرابع: أنواع البيانات الرياضية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.808
- },
- "scenes": [
-  {
-   "kicker": "القسم 4.3 · الفصل 4",
-   "title": "الدوال",
-   "title_en": "Functions",
-   "title_px": 104,
-   "item_px": 36,
-   "item_pad": 20,
-   "duration": 22,
-   "items": [
-    "المجال: ما تأخذ منه",
-    "المجال المقابل: ما تُسند إليه",
-    "ولكل عنصر قيمة واحدة"
-   ],
-   "narration": "الدالة تسند إلى كل عنصر من عناصر مجموعة، تسمى المجال، عنصرًا واحدًا من مجموعة أخرى تسمى المجال المقابل. والترميز f من A إلى B يدل على أن مجالها A ومجالها المقابل B.",
-   "id": "mcs-4-3-functions-p01",
-   "template": "section",
-   "reveal_at": "auto"
+  "id": "mathematics-for-cs/4-3-functions",
+  "book": "mathematics-for-cs",
+  "title": "Functions (الدوال)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 4 · Mathematical Data Types (الفصل الرابع: أنواع البيانات الرياضية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
   },
-  {
-   "kicker": "الصور",
-   "kicker_en": "Images",
-   "title": "ما تصل إليه فعلًا",
-   "title_en": "What is actually hit",
-   "duration": 22,
-   "items": [
-    "الصورة: مجموعة القيم التي تُسندها الدالة",
-    "وقد تكون أصغر من المجال المقابل",
-    "والصورة العكسية تسأل: من أين؟"
-   ],
-   "narration": "وقد لا تصل الدالة إلى كل عناصر المجال المقابل: الصورة هي القيم التي تسندها فعلًا. والصورة العكسية تسأل العكس: أي العناصر في المجال تسند إليها قيمة معينة؟",
-   "id": "mcs-4-3-functions-p02",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 4.808
   },
-  {
-   "kicker": "جزئية وكلّية",
-   "kicker_en": "Partial and total",
-   "title": "قد لا تُسنَد قيمة",
-   "title_en": "Not every element needs a value",
-   "duration": 24,
-   "items": [
-    "دالة جزئية: قد لا تُعرَّف عند بعض العناصر",
-    "وكلّية: معرَّفة عند كل عنصر",
-    "مثال: طول البحث حتى أول ١"
-   ],
-   "narration": "والدالة قد لا تسند قيمة إلى كل عنصر: دالة طول البحث حتى أول واحد غير معرفة عند سلسلة الأصفار. فإن كانت معرفة عند كل عنصر فهي كلية، وإلا فهي جزئية.",
-   "id": "mcs-4-3-functions-p03",
-   "template": "section",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
+  "scenes": [
+    {
+      "kicker": "القسم 4.3 · الفصل 4",
+      "title": "الدوال",
+      "title_en": "Functions",
+      "title_px": 104,
+      "item_px": 36,
+      "item_pad": 20,
+      "duration": 22,
+      "items": [
+        "المجال: ما تأخذ منه",
+        "المجال المقابل: ما تُسند إليه",
+        "ولكل عنصر قيمة واحدة"
+      ],
+      "narration": "الدالة تسند إلى كل عنصر من عناصر مجموعة، تسمى المجال، عنصرًا واحدًا من مجموعة أخرى تسمى المجال المقابل. والترميز f من A إلى B يدل على أن مجالها A ومجالها المقابل B.",
+      "id": "mcs-4-3-functions-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الصور",
+      "kicker_en": "Images",
+      "title": "ما تصل إليه فعلًا",
+      "title_en": "What is actually hit",
+      "duration": 22,
+      "items": [
+        "الصورة: مجموعة القيم التي تُسندها الدالة",
+        "وقد تكون أصغر من المجال المقابل",
+        "والصورة العكسية تسأل: من أين؟"
+      ],
+      "narration": "وقد لا تصل الدالة إلى كل عناصر المجال المقابل: الصورة هي القيم التي تسندها فعلًا. والصورة العكسية تسأل العكس: أي العناصر في المجال تسند إليها قيمة معينة؟",
+      "id": "mcs-4-3-functions-p02",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "kicker": "جزئية وكلّية",
+      "kicker_en": "Partial and total",
+      "title": "قد لا تُسنَد قيمة",
+      "title_en": "Not every element needs a value",
+      "duration": 24,
+      "items": [
+        "دالة جزئية: قد لا تُعرَّف عند بعض العناصر",
+        "وكلّية: معرَّفة عند كل عنصر",
+        "مثال: طول البحث حتى أول ١"
+      ],
+      "narration": "والدالة قد لا تسند قيمة إلى كل عنصر: دالة طول البحث حتى أول واحد غير معرفة عند سلسلة الأصفار. فإن كانت معرفة عند كل عنصر فهي كلية، وإلا فهي جزئية.",
+      "id": "mcs-4-3-functions-p03",
+      "template": "section",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة القسم",
+      "eyebrow_en": "What stays with you",
+      "title": "إسناد لا رسم",
+      "title_en": "An assignment",
+      "duration": 16,
+      "items": [
+        "الدالة تُسند قيمة واحدة لكل عنصر",
+        "والصورة قد تكون أصغر من المجال المقابل",
+        "والتركيب يصل دالتين"
+      ],
+      "narration": "خلاصة: الدالة إسناد لقيمة واحدة لكل عنصر في مجالها، وقد تكون جزئية، وصورتها قد تكون أصغر من المجال المقابل. وتركيب دالتين يصل بينهما، وهو ما سنستخدمه كثيرًا.",
+      "id": "mcs-4-3-functions-p04",
+      "reveal_at": "auto",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18
+    },
+    {
+      "template": "closing",
+      "id": "mcs-4-3-functions-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العلاقات الثنائية",
+      "title_en": "Binary Relations",
+      "title_px": 78,
+      "byline": "القسم ٤٫٤",
+      "url": "/book/mathematics-for-cs/ch04-math-data-types/sec-binary-relations/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية العلاقات الثنائية.",
+      "reveal_at": "auto",
+      "duration": 12
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch04-math-data-types--sec-functions.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة القسم",
-   "eyebrow_en": "What stays with you",
-   "title": "إسناد لا رسم",
-   "title_en": "An assignment",
-   "duration": 16,
-   "items": [
-    "الدالة تُسند قيمة واحدة لكل عنصر",
-    "والصورة قد تكون أصغر من المجال المقابل",
-    "والتركيب يصل دالتين"
-   ],
-   "narration": "خلاصة: الدالة إسناد لقيمة واحدة لكل عنصر في مجالها، وقد تكون جزئية، وصورتها قد تكون أصغر من المجال المقابل. وتركيب دالتين يصل بينهما، وهو ما سنستخدمه كثيرًا.",
-   "id": "mcs-4-3-functions-p04",
-   "reveal_at": "auto",
-   "title_px": 96,
-   "item_px": 34,
-   "item_pad": 18
-  },
-  {
-   "template": "closing",
-   "id": "mcs-4-3-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "العلاقات الثنائية",
-   "title_en": "Binary Relations",
-   "title_px": 100,
-   "byline": "القسم 4.4",
-   "url": "/book/mathematics-for-cs/ch04-math-data-types/sec-binary-relations/",
-   "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
-   "duration": 10,
-   "reveal_at": "auto",
-   "narration": "ننتقل الآن إلى العلاقات الثنائية."
-  }
- ],
- "provenance": {
-  "page": "content/mathematics-for-cs/ch04-math-data-types--sec-functions.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1
+  "version": 1
 }
