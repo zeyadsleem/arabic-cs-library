@@ -18,7 +18,15 @@ The map records sha256 and the archive records sha1/md5, so a hash comparison
 needs the bytes themselves; this check compares size and duration, which is what
 catches a different build under the same name.
 
-Report only. Usage: python3 scripts/video/check_archive_matches_map.py [--rows]
+A row whose item has no record of that filename, or whose identifier is not an
+item at all, is a reader downloading an HTML page, so those two classes fail the
+run. A size or duration difference stays a lead: an upload can honestly be in
+flight while a batch lands, and the row is only wired after its object is
+verified. An item the archive cannot be asked about at all, because the network
+or the archive is down, is neither: it is reported as unreachable and does not
+fail, so the chain never turns archive downtime into 471 false failures.
+
+Usage: python3 scripts/video/check_archive_matches_map.py [--rows] [--report-only]
 """
 import argparse
 import collections
@@ -40,7 +48,9 @@ def metadata(identifier, cache):
         with urllib.request.urlopen(url, timeout=60) as fh:
             data = json.load(fh)
     except Exception:
-        data = None
+        # Not the same thing as an item that does not exist, and must never be
+        # reported as one: a network blip would otherwise fail every row at once.
+        data = {"unreachable": True}
     cache[identifier] = data
     return data
 
@@ -89,6 +99,8 @@ def release_assets():
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--rows", action="store_true", help="print one line per row that disagrees")
+    ap.add_argument("--report-only", action="store_true",
+                    help="never fail the run; print the classes and exit 0")
     args = ap.parse_args(argv)
 
     rows = json.load(open(VIDEO_MAP, encoding="utf-8"))["videos"]
@@ -100,7 +112,7 @@ def main(argv=None):
     cache = {}
 
     counts = collections.Counter()
-    differ, missing, no_item = [], [], []
+    differ, missing, no_item, unreachable = [], [], [], []
     gh = {}
     for page, row in sorted(rows.items()):
         src = (row.get("src") or "").strip()
@@ -133,6 +145,9 @@ def main(argv=None):
         identifier = parts[0]
         name = parts[-1]
         data = metadata(identifier, cache)
+        if data is not None and data.get("unreachable"):
+            unreachable.append((page, src, identifier))
+            continue
         if data is None or "files" not in data:
             no_item.append((page, src, "the archive has no such item"))
             continue
@@ -153,6 +168,7 @@ def main(argv=None):
             differ.append((page, identifier, name, bad, found.get("sha1"), found.get("md5")))
         else:
             counts["agree"] += 1
+    counts["unreachable"] = len(unreachable)
     counts["differ"] = len(differ)
     counts["missing"] = len(missing)
     counts["no item"] = len(no_item)
@@ -161,14 +177,27 @@ def main(argv=None):
         print("%s\n  - %s/%s: %s" % (page, ident, name, "; ".join(bad)))
     print()
     print("check_archive_matches_map: %d row(s) checked, %d agree, %d differ, "
-          "%d have no record on the archive, %d point at no archive item."
+          "%d have no record on the archive, %d point at no archive item, "
+          "%d could not be asked."
           % (sum(counts.values()), counts["agree"], counts["differ"],
-             counts["missing"], counts["no item"]))
+             counts["missing"], counts["no item"], counts["unreachable"]))
     if args.rows:
         for page, ident, name in missing:
             print("MISSING %s -> %s/%s" % (page, ident, name))
         for page, src, why in no_item:
             print("NO ITEM %s -> %r (%s)" % (page, src, why))
+        for page, src, ident in unreachable:
+            print("UNREACHABLE %s -> %s" % (page, ident))
+
+    fatal = counts["missing"] + counts["no item"]
+    if fatal and not args.report_only:
+        print("  %d row(s) name a file the archive does not serve: a reader gets an "
+              "HTML page. Failing." % fatal)
+        return 1
+    if counts["unreachable"] and not args.report_only:
+        print("  %d item(s) could not be asked, so nothing is known about their "
+              "rows: re-run; do not edit the map." % len(unreachable))
+        return 2
     return 0
 
 
