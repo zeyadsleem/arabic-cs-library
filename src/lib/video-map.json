@@ -3442,13 +3442,13 @@
     },
     "/book/mit-6100l/lecture-21/index/": {
       "label": "الفيديو الحادي والعشرون · المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-21--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-21--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-21--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-21--index.ar.vtt",
-      "duration": "2:28",
-      "bytes": 3670894,
-      "sha256": "00cf77fc058bf897aa7a51226ac48e17920ce63ac9d63529997a87910bedacd0",
-      "added": "2026-12-13"
+      "duration": "2:33",
+      "bytes": 3857298,
+      "sha256": "7db9cd0fee55972998b93f117d2196acc62e4e7852a5f8af5ab4beaed46d6b21",
+      "added": "2026-12-17"
     },
     "/book/mit-6100l/lecture-22/index/": {
       "label": "الفيديو الثاني والعشرون · المحاضرة 22: الصنف O الكبير (Big Oh) والصنف ثيتا (Theta)",
