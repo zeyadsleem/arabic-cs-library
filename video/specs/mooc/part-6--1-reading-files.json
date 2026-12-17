@@ -201,7 +201,7 @@
    "title": "كتابة الملفات",
    "title_en": "Writing files",
    "title_px": 92,
-   "byline": "الجزء 6 · القسم الثاني · برمجة بايثون 2026",
+   "byline": "الجزء 6 · القسم الثاني · كتابة الملفات",
    "url": "/book/mooc/part-6/2-writing-files/",
    "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
    "narration": "في القسم التالي نعكس الاتجاه: نكتب في ملف. سنرى كيف نفتح الملف للكتابة، وكيف نضيف سطرًا جديدًا، وكيف نتعامل مع الأخطاء حين لا يوجد الملف أصلًا أو حين نطلب ما لا يمكن.",

@@ -219,7 +219,7 @@
    "title": "الأصناف والكائنات",
    "title_en": "Classes and Objects",
    "title_px": 88,
-   "byline": "الجزء 8 · القسم الثاني · برمجة بايثون 2026",
+   "byline": "الجزء 8 · القسم الثاني · الأصناف والكائنات",
    "url": "/book/mooc/part-8/2-classes-and-objects/",
    "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
    "narration": "في القسم التالي ننتقل من الكائن الجاهز إلى الكائن الذي نعرّفه بأنفسنا: الصنف. نكتب الصنف بالكلمة المفتاحية class، ونحدّد ما يحمله، ثم ننشئ منه كائنات مستقلة كما أنشأنا القواميس هنا.",
