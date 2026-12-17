@@ -1,243 +1,242 @@
 {
- "id": "mit-6100l/lecture-19",
- "book": "mit-6100l",
- "title": "Inheritance (المحاضرة 19: الوراثة)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 19 of 26 (المحاضرة 19 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.8
- },
- "scenes": [
-  {
-   "template": "title",
-   "eyebrow": "MIT 6.100L",
-   "eyebrow_en": "",
-   "title": "الوراثة",
-   "title_en": "Inheritance",
-   "title_px": 92,
-   "byline": "المحاضرة 19 · د. آنا بيل",
-   "lede": "صنف ابن يرث بيانات أبيه ودواله، ثم يضيف ما يخصّه وحده.",
-   "stats": [
+  "id": "mit-6100l/lecture-19",
+  "book": "mit-6100l",
+  "title": "Inheritance (المحاضرة 19: الوراثة)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 19 of 26 (المحاضرة 19 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
     {
-     "value": "40",
-     "label": "شريحة في المحاضرة"
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "الوراثة",
+      "title_en": "Inheritance",
+      "title_px": 92,
+      "byline": "المحاضرة 19 · د. آنا بيل",
+      "lede": "صنف ابن يرث بيانات أبيه ودواله، ثم يضيف ما يخصّه وحده.",
+      "stats": [
+        {
+          "value": "40",
+          "label": "شريحة في المحاضرة"
+        },
+        {
+          "value": "class",
+          "label": "مفتاح الوراثة"
+        }
+      ],
+      "id": "mit-6100l-l19-p01",
+      "reveal_at": 11.0,
+      "narration": "المحاضرة التاسعة عشرة عن الوراثة، وكيف نبني صنفًا جديدًا فوق صنف قائم دون أن نعيد كتابته. نبدأ بصنف حيوان له عمر واسم، ونطبع نسخه بشكل مقروء.",
+      "duration": 11.3
     },
     {
-     "value": "class",
-     "label": "مفتاح الوراثة"
-    }
-   ],
-   "id": "mit-6100l-l19-p01",
-   "reveal_at": 11.0,
-   "narration": "المحاضرة التاسعة عشرة عن الوراثة، وكيف نبني صنفًا جديدًا فوق صنف قائم دون أن نعيد كتابته. نبدأ بصنف حيوان له عمر واسم، ونطبع نسخه بشكل مقروء.",
-   "duration": 11.3
-  },
-  {
-   "template": "section",
-   "kicker": "من البداية",
-   "kicker_en": "Where we start",
-   "title": "صنف حيوان",
-   "title_en": "An animal class",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "السمات تُقرأ بالطرائق",
-    "لا نلمس البيانات من خارج الصنف"
-   ],
-   "code": "class Animal(object):\n    def __init__(self, age):\n        self.age = age\n        self.name = None\n\n    def __str__(self):\n        return \"animal:\"+str(self.name)+\":\"+str(self.age)",
-   "code_caption": "من الشريحة 6",
-   "id": "mit-6100l-l19-p02",
-   "reveal_at": "auto",
-   "narration": "والفكرة أن الوصول إلى البيانات يكون بطرائق جلب وتعيين، لا بلمس السمات مباشرة.",
-   "duration": 10.6
-  },
-  {
-   "template": "section",
-   "kicker": "إخفاء المعلومات",
-   "kicker_en": "Information hiding",
-   "title": "نغيّر الداخل ولا يتغير الخارج",
-   "title_en": "Change the inside, not the outside",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "أسماء السمات الداخلية تتغير",
-    "والطرائق تبقى هي الواجهة",
-    "فلا تتأثر الشيفرة التي تستخدم الصنف"
-   ],
-   "id": "mit-6100l-l19-p03",
-   "reveal_at": "auto",
-   "narration": "قد يغيّر كاتب الصنف أسماء سماته الداخلية، فتصير years بدل age. الطرائق وحدها هي الواجهة التي نعتمد عليها، فلا تنكسر الشيفرة التي تستخدم الصنف.",
-   "duration": 14.8
-  },
-  {
-   "template": "section",
-   "kicker": "الصنف الابن",
-   "kicker_en": "The child class",
-   "title": "قطة ترث من حيوان",
-   "title_en": "A cat that inherits from animal",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "نضيف speak وحدها",
-    "والوراثة موروثة من الأب"
-   ],
-   "code": "class Cat(Animal):\n    def speak(self):\n        print(\"meow\")\n\n    def __str__(self):\n        return \"cat:\"+str(self.name)+\":\"+str(self.age)",
-   "code_caption": "من الشريحة 21",
-   "id": "mit-6100l-l19-p04",
-   "reveal_at": 2.3,
-   "narration": "وهنا يأتي الصنف الابن: القطة ترث من الحيوان عمره واسمه وتهيئته. ونكتب فيها الصوت وحده، فلا نعيد كتابة ما فعله الأب.",
-   "duration": 12.6
-  },
-  {
-   "template": "section",
-   "kicker": "البحث عن الطريقة",
-   "kicker_en": "Method lookup",
-   "title": "أول طريقة يجدها بالاسم",
-   "title_en": "The first method with that name",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "ابحث في الصنف الحالي أولًا",
-    "ثم اصعد إلى الأب فاجد",
-    "واستخدم أول ما تجده"
-   ],
-   "id": "mit-6100l-l19-p05",
-   "reveal_at": "auto",
-   "narration": "إن طلبت طريقة من نسخة، تبحث بايثون عنها في صنفها أولًا، ثم تصعد إلى الأب فالجد. وتستخدم أول طريقة تجدها بهذا الاسم، وهذا ما يجعل الصنف الابن يغطي سلوك أبيه.",
-   "duration": 15.0
-  },
-  {
-   "template": "section",
-   "kicker": "إنسان",
-   "kicker_en": "Person",
-   "title": "ابن يستدعي أباه صراحة",
-   "title_en": "A child that calls its parent",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [],
-   "code": "class Person(Animal):\n    def __init__(self, name, age):\n        Animal.__init__(self, age)\n        self.set_name(name)\n        self.friends = []\n\n    def add_friend(self, fname):\n        if fname not in self.friends:\n            self.friends.append(fname)\n\n    def __str__(self):\n        return \"person:\"+str(self.name)+\":\"+str(self.age)",
-   "code_caption": "من الشريحة 24",
-   "id": "mit-6100l-l19-p06",
-   "reveal_at": 1.5,
-   "narration": "وصنف الإنسان يستدعي تهيئة الحيوان صراحة، ثم يضيف ما يخصه: قائمة أصدقاء وطريقة لإضافة صديق. فالابن يبني على عمل الأب بدل أن يعيده.",
-   "duration": 13.9
-  },
-  {
-   "template": "section",
-   "kicker": "متغير الصنف",
-   "kicker_en": "Class variables",
-   "title": "عدّاد مشترك بين النسخ",
-   "title_en": "One counter shared by every instance",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "tag قيمة واحدة للصنف كله",
-    "وكل أرنب يأخذ رقمًا ثم نزيده"
-   ],
-   "code": "class Rabbit(Animal):\n    tag = 1\n\n    def __init__(self, age, parent1=None,parent2=None):\n        Animal.__init__(self, age)\n        self.parent1 = parent1\n        self.parent2 = parent2\n        self.rid = Rabbit.tag\n        Rabbit.tag += 1",
-   "code_caption": "من الشريحة 30",
-   "id": "mit-6100l-l19-p07",
-   "reveal_at": 1.4,
-   "narration": "ومتغيّر الصنف قيمة واحدة مشتركة بين كل النسخ، لا نسخة لكل كائن. فالأرنب يأخذ رقمه من العدّاد ثم نزيد العدّاد، فيصير لكل أرنب معرّف فريد.",
-   "duration": 13.7
-  },
-  {
-   "template": "section",
-   "kicker": "دوال الجلب",
-   "kicker_en": "Getters",
-   "title": "معرّف بخمسة أرقام",
-   "title_en": "An id padded to five digits",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "zfill تكمل الأرقام بالأصفار"
-   ],
-   "code": "def get_rid(self):\n    return str(self.rid).zfill(5)\n\ndef get_parent1(self):\n    return self.parent1\n\ndef get_parent2(self):\n    return self.parent2",
-   "code_caption": "من الشريحة 34",
-   "id": "mit-6100l-l19-p08",
-   "reveal_at": 11.5,
-   "narration": "ودوال الجلب تعيد المعرّف مكمّلًا بالأصفار إلى خمسة أرقام، ومعها والدا الأرنب. فهي تعطينا البيانات بالشكل الذي نريده، لا بالشكل المخزّن.",
-   "duration": 12.5
-  },
-  {
-   "template": "section",
-   "kicker": "الجمع",
-   "kicker_en": "Adding",
-   "title": "أرنب زائد أرنب",
-   "title_en": "A rabbit plus a rabbit",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "الناتج أرنب جديد",
-    "والوالدان هما الأرنبان"
-   ],
-   "code": "def __add__(self, other):\n    # returning object of same type as this class\n    return Rabbit(0, self, other)",
-   "code_caption": "من الشريحة 35",
-   "id": "mit-6100l-l19-p09",
-   "reveal_at": 3.4,
-   "narration": "وللعمل مع نوعنا نعرّف طريقة جمع: أرنب زائد أرنب يعيد أرنبًا جديدًا عمره صفر، ووالداه هما الأرنبان. وبهذا يُستعمل نوعنا كما نستعمل أنواع بايثون نفسها.",
-   "duration": 14.2
-  },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة",
-   "eyebrow_en": "What we gained",
-   "title": "التسلسل الهرمي يفكّك ويجرّد",
-   "title_en": "A hierarchy decomposes and abstracts",
-   "title_px": 88,
-   "item_px": 38,
-   "item_pad": 22,
-   "items": [
-    "الابن يرث بيانات أبيه ودواله",
-    "ويضيف ما يخصّه وحده",
-    "ومتغيّر الصنف مشترك بين النسخ"
-   ],
-   "id": "mit-6100l-l19-p10",
-   "reveal_at": "auto",
-   "narration": "الخلاصة: الصنف الابن يرث من أبيه ويضيف عليه، والتسلسل الهرمي يفكّك العمل ويجرّده. ومتغيّر الصنف يشارك قيمة واحدة بين كل النسخ.",
-   "duration": 12.2
-  },
-  {
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
+      "template": "section",
+      "kicker": "من البداية",
+      "kicker_en": "Where we start",
+      "title": "صنف حيوان",
+      "title_en": "An animal class",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "السمات تُقرأ بالطرائق",
+        "لا نلمس البيانات من خارج الصنف"
+      ],
+      "code": "class Animal(object):\n    def __init__(self, age):\n        self.age = age\n        self.name = None\n\n    def __str__(self):\n        return \"animal:\"+str(self.name)+\":\"+str(self.age)",
+      "code_caption": "من الشريحة 6",
+      "id": "mit-6100l-l19-p02",
+      "reveal_at": "auto",
+      "narration": "والفكرة أن الوصول إلى البيانات يكون بطرائق جلب وتعيين، لا بلمس السمات مباشرة.",
+      "duration": 10.6
+    },
+    {
+      "template": "section",
+      "kicker": "إخفاء المعلومات",
+      "kicker_en": "Information hiding",
+      "title": "نغيّر الداخل ولا يتغير الخارج",
+      "title_en": "Change the inside, not the outside",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "أسماء السمات الداخلية تتغير",
+        "والطرائق تبقى هي الواجهة",
+        "فلا تتأثر الشيفرة التي تستخدم الصنف"
+      ],
+      "id": "mit-6100l-l19-p03",
+      "reveal_at": "auto",
+      "narration": "قد يغيّر كاتب الصنف أسماء سماته الداخلية، فتصير years بدل age. الطرائق وحدها هي الواجهة التي نعتمد عليها، فلا تنكسر الشيفرة التي تستخدم الصنف.",
+      "duration": 14.8
+    },
+    {
+      "template": "section",
+      "kicker": "الصنف الابن",
+      "kicker_en": "The child class",
+      "title": "قطة ترث من حيوان",
+      "title_en": "A cat that inherits from animal",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "نضيف speak وحدها",
+        "والوراثة موروثة من الأب"
+      ],
+      "code": "class Cat(Animal):\n    def speak(self):\n        print(\"meow\")\n\n    def __str__(self):\n        return \"cat:\"+str(self.name)+\":\"+str(self.age)",
+      "code_caption": "من الشريحة 21",
+      "id": "mit-6100l-l19-p04",
+      "reveal_at": 2.3,
+      "narration": "وهنا يأتي الصنف الابن: القطة ترث من الحيوان عمره واسمه وتهيئته. ونكتب فيها الصوت وحده، فلا نعيد كتابة ما فعله الأب.",
+      "duration": 12.6
+    },
+    {
+      "template": "section",
+      "kicker": "البحث عن الطريقة",
+      "kicker_en": "Method lookup",
+      "title": "أول طريقة يجدها بالاسم",
+      "title_en": "The first method with that name",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "ابحث في الصنف الحالي أولًا",
+        "ثم اصعد إلى الأب فاجد",
+        "واستخدم أول ما تجده"
+      ],
+      "id": "mit-6100l-l19-p05",
+      "reveal_at": "auto",
+      "narration": "إن طلبت طريقة من نسخة، تبحث بايثون عنها في صنفها أولًا، ثم تصعد إلى الأب فالجد. وتستخدم أول طريقة تجدها بهذا الاسم، وهذا ما يجعل الصنف الابن يغطي سلوك أبيه.",
+      "duration": 15.0
+    },
+    {
+      "template": "section",
+      "kicker": "إنسان",
+      "kicker_en": "Person",
+      "title": "ابن يستدعي أباه صراحة",
+      "title_en": "A child that calls its parent",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [],
+      "code": "class Person(Animal):\n    def __init__(self, name, age):\n        Animal.__init__(self, age)\n        self.set_name(name)\n        self.friends = []\n\n    def add_friend(self, fname):\n        if fname not in self.friends:\n            self.friends.append(fname)\n\n    def __str__(self):\n        return \"person:\"+str(self.name)+\":\"+str(self.age)",
+      "code_caption": "من الشريحة 24",
+      "id": "mit-6100l-l19-p06",
+      "reveal_at": 1.5,
+      "narration": "وصنف الإنسان يستدعي تهيئة الحيوان صراحة، ثم يضيف ما يخصه: قائمة أصدقاء وطريقة لإضافة صديق. فالابن يبني على عمل الأب بدل أن يعيده.",
+      "duration": 13.9
+    },
+    {
+      "template": "section",
+      "kicker": "متغير الصنف",
+      "kicker_en": "Class variables",
+      "title": "عدّاد مشترك بين النسخ",
+      "title_en": "One counter shared by every instance",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "tag قيمة واحدة للصنف كله",
+        "وكل أرنب يأخذ رقمًا ثم نزيده"
+      ],
+      "code": "class Rabbit(Animal):\n    tag = 1\n\n    def __init__(self, age, parent1=None,parent2=None):\n        Animal.__init__(self, age)\n        self.parent1 = parent1\n        self.parent2 = parent2\n        self.rid = Rabbit.tag\n        Rabbit.tag += 1",
+      "code_caption": "من الشريحة 30",
+      "id": "mit-6100l-l19-p07",
+      "reveal_at": 1.4,
+      "narration": "ومتغيّر الصنف قيمة واحدة مشتركة بين كل النسخ، لا نسخة لكل كائن. فالأرنب يأخذ رقمه من العدّاد ثم نزيد العدّاد، فيصير لكل أرنب معرّف فريد.",
+      "duration": 13.7
+    },
+    {
+      "template": "section",
+      "kicker": "دوال الجلب",
+      "kicker_en": "Getters",
+      "title": "معرّف بخمسة أرقام",
+      "title_en": "An id padded to five digits",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "zfill تكمل الأرقام بالأصفار"
+      ],
+      "code": "def get_rid(self):\n    return str(self.rid).zfill(5)\n\ndef get_parent1(self):\n    return self.parent1\n\ndef get_parent2(self):\n    return self.parent2",
+      "code_caption": "من الشريحة 34",
+      "id": "mit-6100l-l19-p08",
+      "reveal_at": 11.5,
+      "narration": "ودوال الجلب تعيد المعرّف مكمّلًا بالأصفار إلى خمسة أرقام، ومعها والدا الأرنب. فهي تعطينا البيانات بالشكل الذي نريده، لا بالشكل المخزّن.",
+      "duration": 12.5
+    },
+    {
+      "template": "section",
+      "kicker": "الجمع",
+      "kicker_en": "Adding",
+      "title": "أرنب زائد أرنب",
+      "title_en": "A rabbit plus a rabbit",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "الناتج أرنب جديد",
+        "والوالدان هما الأرنبان"
+      ],
+      "code": "def __add__(self, other):\n    # returning object of same type as this class\n    return Rabbit(0, self, other)",
+      "code_caption": "من الشريحة 35",
+      "id": "mit-6100l-l19-p09",
+      "reveal_at": 3.4,
+      "narration": "وللعمل مع نوعنا نعرّف طريقة جمع: أرنب زائد أرنب يعيد أرنبًا جديدًا عمره صفر، ووالداه هما الأرنبان. وبهذا يُستعمل نوعنا كما نستعمل أنواع بايثون نفسها.",
+      "duration": 14.2
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What we gained",
+      "title": "التسلسل الهرمي يفكّك ويجرّد",
+      "title_en": "A hierarchy decomposes and abstracts",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "الابن يرث بيانات أبيه ودواله",
+        "ويضيف ما يخصّه وحده",
+        "ومتغيّر الصنف مشترك بين النسخ"
+      ],
+      "id": "mit-6100l-l19-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: الصنف الابن يرث من أبيه ويضيف عليه، والتسلسل الهرمي يفكّك العمل ويجرّده. ومتغيّر الصنف يشارك قيمة واحدة بين كل النسخ.",
+      "duration": 12.2
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
       "title_en": "Lecture 20: Fitness Tracker Object-Oriented Programming Example",
-   "title_px": 88,
-   "byline": "المحاضرة 20",
-   "url": "/book/mit-6100l/lecture-20/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "id": "mit-6100l-l19-p11",
-   "reveal_at": "auto",
-   "narration": "بهذا تكتمل الوراثة، ويبقى أن نرى كيف تُستعمل هذه الأصناف في برنامج كامل في المحاضرة القادمة.",
-   "duration": 9.632
+      "title_px": 88,
+      "byline": "المحاضرة 20",
+      "url": "/book/mit-6100l/lecture-20/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l19-p11",
+      "reveal_at": "auto",
+      "narration": "بهذا تكتمل الوراثة، ويبقى أن نرى كيف تُستعمل هذه الأصناف في برنامج كامل في المحاضرة القادمة.",
+      "duration": 9.632
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-19--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-19--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-19--index.mp4, 4001121 bytes, 140.43 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length. The gate found ten boundaries and a frame at 11.3 s showed a card the gate had merged with the title card, so that boundary was added there; the clip therefore has eleven scenes. The first scene is 11.3 s and carries the title card alone.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. One card is late: p08's items and code arrive 11.5 s into a 12.5 s scene, so that card stands empty for most of its time and its body shows for about a second, which is what the delivered clip does and what this spec reproduces.",
+    "observed_card_text": "The delivered title card and every section card print their own words; the title card prints 'الوراثة' with 'Inheritance' above it. The delivered closing card prints only the ordinal, 'المحاضرة 20', as its title line and again as its byline, with no subject: the destination page content/mit-6100l/lecture-20--index.md names the lesson 'مثال البرمجة كائنية التوجه: متتبّع اللياقة'. Lecture-18's closing card is built the same way, so from lecture 18 the signpost carries the number and not the name. The credit line prints 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل' with no licence marker and no الترجمة العربية ending; the note carries the current form from the book's own terms.",
+    "byline_form": "The title card's byline reads 'المحاضرة 19 · د. آنا بيل'; the closing card's byline is the ordinal alone, 'المحاضرة 20', with the credit line below the URL.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 2.26, p02 5.09, p03 6.38, p04 6.23, p05 5.54, p06 7.25, p07 7.08, p08 6.80, p09 5.47, p10 6.78, p11 3.06. The ten section, takeaway and closing cards sit in the 5.09 to 7.25 band, the same card generation lectures 16 to 18 measure, with the type at roughly 0.78 of the current size inside an unchanged column. The title card is the exception and the reason the range starts low: at the house 92 px it measures 2.26, and swept it bottoms out at 1.46 at 88 px and 1.53 at 84, so the delivered title card prints at the current type size while the rest of this clip does not. Nothing is tuned per card; the numbers record where the delivered clip sits."
   }
- ],
- "provenance": {
-  "page": "content/mit-6100l/lecture-19--index.md",
-  "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-19--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
-  "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-19--index.mp4, 4001121 bytes, 140.43 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length. The gate found ten boundaries and a frame at 11.3 s showed a card the gate had merged with the title card, so that boundary was added there; the clip therefore has eleven scenes. The first scene is 11.3 s and carries the title card alone.",
-  "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. One card is late: p08's items and code arrive 11.5 s into a 12.5 s scene, so that card stands empty for most of its time and its body shows for about a second, which is what the delivered clip does and what this spec reproduces.",
-  "observed_card_text": "The delivered title card and every section card print their own words; the title card prints 'الوراثة' with 'Inheritance' above it. The delivered closing card prints only the ordinal, 'المحاضرة 20', as its title line and again as its byline, with no subject: the destination page content/mit-6100l/lecture-20--index.md names the lesson 'مثال البرمجة كائنية التوجه: متتبّع اللياقة'. Lecture-18's closing card is built the same way, so from lecture 18 the signpost carries the number and not the name. The credit line prints 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل' with no licence marker and no الترجمة العربية ending; the note carries the current form from the book's own terms.",
-  "byline_form": "The title card's byline reads 'المحاضرة 19 · د. آنا بيل'; the closing card's byline is the ordinal alone, 'المحاضرة 20', with the credit line below the URL.",
-  "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 2.26, p02 5.09, p03 6.38, p04 6.23, p05 5.54, p06 7.25, p07 7.08, p08 6.80, p09 5.47, p10 6.78, p11 3.06. The ten section, takeaway and closing cards sit in the 5.09 to 7.25 band, the same card generation lectures 16 to 18 measure, with the type at roughly 0.78 of the current size inside an unchanged column. The title card is the exception and the reason the range starts low: at the house 92 px it measures 2.26, and swept it bottoms out at 1.46 at 88 px and 1.53 at 84, so the delivered title card prints at the current type size while the rest of this clip does not. Nothing is tuned per card; the numbers record where the delivered clip sits."
- }
 }

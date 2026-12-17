@@ -1,244 +1,243 @@
 {
- "id": "mit-6100l/lecture-20",
- "book": "mit-6100l",
- "title": "A fitness tracker (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 20 of 26 (المحاضرة 20 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 4.8
- },
- "scenes": [
-  {
-   "template": "title",
-   "eyebrow": "MIT 6.100L",
-   "eyebrow_en": "",
-   "title": "متتبّع اللياقة",
-   "title_en": "A fitness tracker",
-   "title_px": 92,
-   "byline": "المحاضرة 20 · د. آنا بيل",
-   "lede": "برنامج كامل مبني من أصناف، لكل تمرين صنفه ولكل نوع خصائصه.",
-   "stats": [
+  "id": "mit-6100l/lecture-20",
+  "book": "mit-6100l",
+  "title": "A fitness tracker (المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 20 of 26 (المحاضرة 20 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
     {
-     "value": "34",
-     "label": "شريحة في المحاضرة"
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "متتبّع اللياقة",
+      "title_en": "A fitness tracker",
+      "title_px": 92,
+      "byline": "المحاضرة 20 · د. آنا بيل",
+      "lede": "برنامج كامل مبني من أصناف، لكل تمرين صنفه ولكل نوع خصائصه.",
+      "stats": [
+        {
+          "value": "34",
+          "label": "شريحة في المحاضرة"
+        },
+        {
+          "value": "class",
+          "label": "وحدة البناء"
+        }
+      ],
+      "id": "mit-6100l-l20-p01",
+      "reveal_at": 15.3,
+      "narration": "المحاضرة العشرون مثال كامل: متتبّع تمارين مبنيّ من أصناف. لكل تمرين صنفه، ولكل نوع من التمارين خصائصه الإضافية.",
+      "duration": 13.0
     },
     {
-     "value": "class",
-     "label": "وحدة البناء"
-    }
-   ],
-   "id": "mit-6100l-l20-p01",
-   "reveal_at": 15.3,
-   "narration": "المحاضرة العشرون مثال كامل: متتبّع تمارين مبنيّ من أصناف. لكل تمرين صنفه، ولكل نوع من التمارين خصائصه الإضافية.",
-   "duration": 13.0
-  },
-  {
-   "template": "section",
-   "kicker": "الصنف الأب",
-   "kicker_en": "The parent class",
-   "title": "تمرين عام",
-   "title_en": "A general workout",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "cal_per_hr متغيّر صنف",
-    "والتمارين تأخذ البداية والنهاية"
-   ],
-   "code": "class Workout(object):\n    cal_per_hr = 200\n\n    def __init__(self, start, end, calories=None):\n        ...",
-   "code_caption": "من الشريحة 20",
-   "id": "mit-6100l-l20-p02",
-   "reveal_at": "auto",
-   "narration": "نبدأ بالصنف الأب. فيه متغيّر صنف للسعرات في الساعة، وتهيئة تأخذ وقت البداية والنهاية، والسعرات اختيارية.",
-   "duration": 11.0
-  },
-  {
-   "template": "section",
-   "kicker": "الصنف الابن",
-   "kicker_en": "The child class",
-   "title": "جري وسباحة",
-   "title_en": "Running and swimming",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "super تُهيّئ ما يخصّ الأب",
-    "ثم يضيف النوع والارتفاع",
-    "ودالتا جلب وتعيين للارتفاع"
-   ],
-   "id": "mit-6100l-l20-p03",
-   "reveal_at": "auto",
-   "narration": "ويأتي الصنف الابن للجري. تستدعي super لتهيّئ ما يخصّ الأب، ثم تضيف النوع والارتفاع ودالتي جلب وتعيين له.",
-   "duration": 11.2
-  },
-  {
-   "template": "section",
-   "kicker": "إعادة الاستخدام",
-   "kicker_en": "Reuse",
-   "title": "طباعة واحدة لكل الأبناء",
-   "title_en": "One printer for every child",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "دالة طباعة طويلة في الأب",
-    "ترثها كل الأصناف الأبناء",
-    "فلا نكتبها مرة أخرى"
-   ],
-   "id": "mit-6100l-l20-p04",
-   "reveal_at": "auto",
-   "narration": "في الأب دالة طباعة طويلة ترسم إطارًا حول بيانات التمرين: الأيقونة والنوع والمدة والسعرات. وكل الأبناء يرثونها كما هي، فلا نكتبها مرة ثانية لكل نوع.",
-   "duration": 16.1
-  },
-  {
-   "template": "section",
-   "kicker": "أين تُستخدم النسخة",
-   "kicker_en": "Where an instance fits",
-   "title": "ابن مكان أبيه",
-   "title_en": "A child stands in for its parent",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "ابن في كل مكان يقبل الأب",
-    "والعكس غير صحيح"
-   ],
-   "code": "def total_calories(workouts):\n    cals = 0\n    for w in workouts:\n        cals += w.get_cals()\n    return cals",
-   "code_caption": "من الشريحة 26",
-   "id": "mit-6100l-l20-p05",
-   "reveal_at": 4.3,
-   "narration": "هذه دالة تجمع السعرات من قائمة تمارين، وتعمل مع أي صنف ابن. فالابن يصلح في كل مكان يقبل فيه الأب، والعكس غير صحيح.",
-   "duration": 13.1
-  },
-  {
-   "template": "section",
-   "kicker": "التجاوز",
-   "kicker_en": "Overriding",
-   "title": "نفس الاسم، نسخة أدقّ",
-   "title_en": "Same name, a closer version",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "ابحث في الصنف الحالي أولًا",
-    "ثم اصعد في التسلسل",
-    "وأول ما تجده يُنفَّذ"
-   ],
-   "id": "mit-6100l-l20-p06",
-   "reveal_at": "auto",
-   "narration": "إن أعدنا تعريف دالة في الابن بالاسم نفسه، فهذا تجاوز: نسخة الابن تحلّ محلّ نسخة الأب. تبحث بايثون في الصنف الحالي أولًا، ثم تصعد في التسلسل، وتنفّذ أول ما تجده.",
-   "duration": 15.2
-  },
-  {
-   "template": "section",
-   "kicker": "التساوي",
-   "kicker_en": "Equality",
-   "title": "صنفان متساويان",
-   "title_en": "Two objects that count as equal",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "قارن النوع والوقت والنوع والسعرات"
-   ],
-   "code": "def __eq__(self, other):\n    return type(self) == type(other) and \\\n    self.startDate == other.startDate and \\\n    self.endDate == other.endDate and \\\n    self.kind == other.kind and \\\n    self.get_calories() == other.get_calories()",
-   "code_caption": "من الشريحة 32",
-   "id": "mit-6100l-l20-p07",
-   "reveal_at": 1.4,
-   "narration": "وللتساوي نعرّف طريقة تساوي في الأب. تقارن النوع ووقت البداية والنهاية والنوع والسعرات، فيتساوى التمرينان إن تطابق كل ذلك.",
-   "duration": 13.8
-  },
-  {
-   "template": "section",
-   "kicker": "تساوي الابن",
-   "kicker_en": "A child's equality",
-   "title": "أضف شرطك فوق شرط أبيك",
-   "title_en": "Add your condition to your parent's",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "super تقارن الجزء الموروث",
-    "ثم نقارن الارتفاع"
-   ],
-   "code": "def __eq__(self,other):\n    return super().__eq__(other) and self.elev == other.elev",
-   "code_caption": "من الشريحة 32",
-   "id": "mit-6100l-l20-p08",
-   "reveal_at": 2.6,
-   "narration": "والابن يضيف شرطه: يستدعي تساوي الأب أولًا، ثم يقارن الارتفاع. فلا يعيد كتابة المقارنة كلها، ويكفي أن يضيف ما يخصّه.",
-   "duration": 13.2
-  },
-  {
-   "template": "section",
-   "kicker": "التصميم",
-   "kicker_en": "Design",
-   "title": "فنّ أكثر منه علمًا",
-   "title_en": "More art than science",
-   "title_px": 84,
-   "item_px": 31,
-   "item_pad": 20,
-   "items": [
-    "التسلسلات المتقاربة ليست دائمًا فكرة جيدة",
-    "وفكّر في قارئ شيفرتك",
-    "وابنِ ذوقك بالتجربة"
-   ],
-   "id": "mit-6100l-l20-p09",
-   "reveal_at": "auto",
-   "narration": "وتصميم الأصناف فنّ أكثر منه علمًا، فلا يوجد جواب واحد صحيح. التسلسلات الهرمية المتقاربة قد تربك القارئ، لأن الدالة التي ستُنفَّذ ضمنية. فابنِ ذوقك بالتجربة.",
-   "duration": 15.6
-  },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة",
-   "eyebrow_en": "What we gained",
-   "title": "أصناف تبني برنامجًا",
-   "title_en": "Classes that add up to a program",
-   "title_px": 88,
-   "item_px": 38,
-   "item_pad": 22,
-   "items": [
-    "الأب يحمل المشترك",
-    "والابن يضيف ما يخصّه",
-    "و super تصل إلى عمل الأب"
-   ],
-   "id": "mit-6100l-l20-p10",
-   "reveal_at": "auto",
-   "narration": "الخلاصة: الأب يحمل ما تشترك فيه التمارين، والابن يضيف ما يخصّه. و super تصل إلى عمل الأب دون إعادة كتابته.",
-   "duration": 11.9
-  },
-  {
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
+      "template": "section",
+      "kicker": "الصنف الأب",
+      "kicker_en": "The parent class",
+      "title": "تمرين عام",
+      "title_en": "A general workout",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "cal_per_hr متغيّر صنف",
+        "والتمارين تأخذ البداية والنهاية"
+      ],
+      "code": "class Workout(object):\n    cal_per_hr = 200\n\n    def __init__(self, start, end, calories=None):\n        ...",
+      "code_caption": "من الشريحة 20",
+      "id": "mit-6100l-l20-p02",
+      "reveal_at": "auto",
+      "narration": "نبدأ بالصنف الأب. فيه متغيّر صنف للسعرات في الساعة، وتهيئة تأخذ وقت البداية والنهاية، والسعرات اختيارية.",
+      "duration": 11.0
+    },
+    {
+      "template": "section",
+      "kicker": "الصنف الابن",
+      "kicker_en": "The child class",
+      "title": "جري وسباحة",
+      "title_en": "Running and swimming",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "super تُهيّئ ما يخصّ الأب",
+        "ثم يضيف النوع والارتفاع",
+        "ودالتا جلب وتعيين للارتفاع"
+      ],
+      "id": "mit-6100l-l20-p03",
+      "reveal_at": "auto",
+      "narration": "ويأتي الصنف الابن للجري. تستدعي super لتهيّئ ما يخصّ الأب، ثم تضيف النوع والارتفاع ودالتي جلب وتعيين له.",
+      "duration": 11.2
+    },
+    {
+      "template": "section",
+      "kicker": "إعادة الاستخدام",
+      "kicker_en": "Reuse",
+      "title": "طباعة واحدة لكل الأبناء",
+      "title_en": "One printer for every child",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "دالة طباعة طويلة في الأب",
+        "ترثها كل الأصناف الأبناء",
+        "فلا نكتبها مرة أخرى"
+      ],
+      "id": "mit-6100l-l20-p04",
+      "reveal_at": "auto",
+      "narration": "في الأب دالة طباعة طويلة ترسم إطارًا حول بيانات التمرين: الأيقونة والنوع والمدة والسعرات. وكل الأبناء يرثونها كما هي، فلا نكتبها مرة ثانية لكل نوع.",
+      "duration": 16.1
+    },
+    {
+      "template": "section",
+      "kicker": "أين تُستخدم النسخة",
+      "kicker_en": "Where an instance fits",
+      "title": "ابن مكان أبيه",
+      "title_en": "A child stands in for its parent",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "ابن في كل مكان يقبل الأب",
+        "والعكس غير صحيح"
+      ],
+      "code": "def total_calories(workouts):\n    cals = 0\n    for w in workouts:\n        cals += w.get_cals()\n    return cals",
+      "code_caption": "من الشريحة 26",
+      "id": "mit-6100l-l20-p05",
+      "reveal_at": 4.3,
+      "narration": "هذه دالة تجمع السعرات من قائمة تمارين، وتعمل مع أي صنف ابن. فالابن يصلح في كل مكان يقبل فيه الأب، والعكس غير صحيح.",
+      "duration": 13.1
+    },
+    {
+      "template": "section",
+      "kicker": "التجاوز",
+      "kicker_en": "Overriding",
+      "title": "نفس الاسم، نسخة أدقّ",
+      "title_en": "Same name, a closer version",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "ابحث في الصنف الحالي أولًا",
+        "ثم اصعد في التسلسل",
+        "وأول ما تجده يُنفَّذ"
+      ],
+      "id": "mit-6100l-l20-p06",
+      "reveal_at": "auto",
+      "narration": "إن أعدنا تعريف دالة في الابن بالاسم نفسه، فهذا تجاوز: نسخة الابن تحلّ محلّ نسخة الأب. تبحث بايثون في الصنف الحالي أولًا، ثم تصعد في التسلسل، وتنفّذ أول ما تجده.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "kicker": "التساوي",
+      "kicker_en": "Equality",
+      "title": "صنفان متساويان",
+      "title_en": "Two objects that count as equal",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "قارن النوع والوقت والنوع والسعرات"
+      ],
+      "code": "def __eq__(self, other):\n    return type(self) == type(other) and \\\n    self.startDate == other.startDate and \\\n    self.endDate == other.endDate and \\\n    self.kind == other.kind and \\\n    self.get_calories() == other.get_calories()",
+      "code_caption": "من الشريحة 32",
+      "id": "mit-6100l-l20-p07",
+      "reveal_at": 1.4,
+      "narration": "وللتساوي نعرّف طريقة تساوي في الأب. تقارن النوع ووقت البداية والنهاية والنوع والسعرات، فيتساوى التمرينان إن تطابق كل ذلك.",
+      "duration": 13.8
+    },
+    {
+      "template": "section",
+      "kicker": "تساوي الابن",
+      "kicker_en": "A child's equality",
+      "title": "أضف شرطك فوق شرط أبيك",
+      "title_en": "Add your condition to your parent's",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "super تقارن الجزء الموروث",
+        "ثم نقارن الارتفاع"
+      ],
+      "code": "def __eq__(self,other):\n    return super().__eq__(other) and self.elev == other.elev",
+      "code_caption": "من الشريحة 32",
+      "id": "mit-6100l-l20-p08",
+      "reveal_at": 2.6,
+      "narration": "والابن يضيف شرطه: يستدعي تساوي الأب أولًا، ثم يقارن الارتفاع. فلا يعيد كتابة المقارنة كلها، ويكفي أن يضيف ما يخصّه.",
+      "duration": 13.2
+    },
+    {
+      "template": "section",
+      "kicker": "التصميم",
+      "kicker_en": "Design",
+      "title": "فنّ أكثر منه علمًا",
+      "title_en": "More art than science",
+      "title_px": 84,
+      "item_px": 31,
+      "item_pad": 20,
+      "items": [
+        "التسلسلات المتقاربة ليست دائمًا فكرة جيدة",
+        "وفكّر في قارئ شيفرتك",
+        "وابنِ ذوقك بالتجربة"
+      ],
+      "id": "mit-6100l-l20-p09",
+      "reveal_at": "auto",
+      "narration": "وتصميم الأصناف فنّ أكثر منه علمًا، فلا يوجد جواب واحد صحيح. التسلسلات الهرمية المتقاربة قد تربك القارئ، لأن الدالة التي ستُنفَّذ ضمنية. فابنِ ذوقك بالتجربة.",
+      "duration": 15.6
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What we gained",
+      "title": "أصناف تبني برنامجًا",
+      "title_en": "Classes that add up to a program",
+      "title_px": 88,
+      "item_px": 38,
+      "item_pad": 22,
+      "items": [
+        "الأب يحمل المشترك",
+        "والابن يضيف ما يخصّه",
+        "و super تصل إلى عمل الأب"
+      ],
+      "id": "mit-6100l-l20-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: الأب يحمل ما تشترك فيه التمارين، والابن يضيف ما يخصّه. و super تصل إلى عمل الأب دون إعادة كتابته.",
+      "duration": 11.9
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
       "title_en": "Lecture 21: Timing Programs, Counting Operations",
-   "title_px": 88,
-   "byline": "المحاضرة 21",
-   "url": "/book/mit-6100l/lecture-21/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "id": "mit-6100l-l20-p11",
-   "reveal_at": "auto",
-   "narration": "بهذا يصير عندنا برنامج كامل بالأصناف، والخطوة التالية أن نرى كيف تُختبَر هذه الشيفرة.",
-   "duration": 10.45
+      "title_px": 88,
+      "byline": "المحاضرة 21",
+      "url": "/book/mit-6100l/lecture-21/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l20-p11",
+      "reveal_at": "auto",
+      "narration": "بهذا يصير عندنا برنامج كامل بالأصناف، والخطوة التالية أن نرى كيف تُختبَر هذه الشيفرة.",
+      "duration": 10.45
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-20--index.md",
+    "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-20--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
+    "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-20--index.mp4, 3788285 bytes, 144.55 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length. The gate found ten boundaries and a frame at 13.0 s showed a card the gate had merged with the title card, so that boundary was added there; the clip therefore has eleven scenes. The first scene is 13.0 s and carries the title card alone, its two stats fading in late.",
+    "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. The title card's stats come in at 15.3 s and the takeaway's lines at 4.3 s; the rest of the cards show their body from the cut.",
+    "observed_card_text": "The delivered title card prints 'متتبّع اللياقة' with 'A fitness tracker' below it rather than above, which is where this template puts a Latin line, so the frame is reconstructed with the card's own arrangement and the mean records the difference. Every section card prints its own words. The delivered closing card prints only the ordinal, 'المحاضرة 21', as its title line and again as its byline, with no subject: the destination page content/mit-6100l/lecture-21--index.md names the lesson 'قياس زمن البرامج وعدّ العمليات'. That is the third clip in a row built this way. The credit line prints 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل' with no licence marker and no الترجمة العربية ending; the note carries the current form from the book's own terms.",
+    "byline_form": "The title card's byline reads 'المحاضرة 20 · د. آنا بيل'; the closing card's byline is the ordinal alone, 'المحاضرة 21', with the credit line below the URL.",
+    "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 3.63, p02 4.50, p03 4.25, p04 5.54, p05 5.57, p06 5.17, p07 6.13, p08 7.12, p09 4.85, p10 5.53, p11 3.06. None is under 2.0 and the spread is narrow (3.06 to 7.12), the shape lectures 16 to 19 measure, so this is the same card generation rather than a transcription error on any single card: the words, order, colours and layout match, the delivered cards print their type at roughly 0.78 of the current template size inside an unchanged column, and the title card carries its Latin line below the Arabic instead of above, which is where this template puts it. Recorded here, not tuned per card."
   }
- ],
- "provenance": {
-  "page": "content/mit-6100l/lecture-20--index.md",
-  "narration_source": "The delivered captions' own cues (static/media/mit-6100l/lecture-20--index.ar.vtt), each scene's cues joined in order and split at the file's own cuts; nothing here was written for this spec",
-  "durations_source": "measured from the delivered mp4 in archive.org arabic-cs-library-videos (mit-6100l--lecture-20--index.mp4, 3788285 bytes, 144.55 s): boundaries read off the file's own cuts with the title-band gate, so the durations sum to its length. The gate found ten boundaries and a frame at 13.0 s showed a card the gate had merged with the title card, so that boundary was added there; the clip therefore has eleven scenes. The first scene is 13.0 s and carries the title card alone, its two stats fading in late.",
-  "reveal_at": "measured from the file: a reveal is a moment the lower band changes while the title band holds still, to 0.1 s. The title card's stats come in at 15.3 s and the takeaway's lines at 4.3 s; the rest of the cards show their body from the cut.",
-  "observed_card_text": "The delivered title card prints 'متتبّع اللياقة' with 'A fitness tracker' below it rather than above, which is where this template puts a Latin line, so the frame is reconstructed with the card's own arrangement and the mean records the difference. Every section card prints its own words. The delivered closing card prints only the ordinal, 'المحاضرة 21', as its title line and again as its byline, with no subject: the destination page content/mit-6100l/lecture-21--index.md names the lesson 'قياس زمن البرامج وعدّ العمليات'. That is the third clip in a row built this way. The credit line prints 'MIT 6.100L — Introduction to CS and Programming Using Python, Fall 2022 · د. آنا بيل' with no licence marker and no الترجمة العربية ending; the note carries the current form from the book's own terms.",
-  "byline_form": "The title card's byline reads 'المحاضرة 20 · د. آنا بيل'; the closing card's byline is the ordinal alone, 'المحاضرة 21', with the credit line below the URL.",
-  "open_cards": "All eleven cards are open at the house values (mean abs difference against the delivered frame at 480x270, bottom 20 px cropped): p01 3.63, p02 4.50, p03 4.25, p04 5.54, p05 5.57, p06 5.17, p07 6.13, p08 7.12, p09 4.85, p10 5.53, p11 3.06. None is under 2.0 and the spread is narrow (3.06 to 7.12), the shape lectures 16 to 19 measure, so this is the same card generation rather than a transcription error on any single card: the words, order, colours and layout match, the delivered cards print their type at roughly 0.78 of the current template size inside an unchanged column, and the title card carries its Latin line below the Arabic instead of above, which is where this template puts it. Recorded here, not tuned per card."
- }
 }
