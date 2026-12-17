@@ -177,6 +177,31 @@ delivered, and a leftover `.part.mp4` or `.raise.mp4` fails the next run with
 the paths to delete. If a worker reports a video a fifth of a dB quiet, that is
 this signature rather than a narration problem.
 
+Observed once, 2026-12-17: a `--stage mux --resume` was killed by an external
+100-second timeout, and the next run found
+`mathematics-for-cs--ch10-directed-graphs--sec-equivalence-relations.mp4.part.mp4`
+beside the final path and refused to continue, printing both files to delete and
+the command to re-run. It was the guard working under the one condition that
+creates the trap - a timeout outside the build, not a crash inside it - and the
+recovered mux produced the film with all six gates green. No gate saw the .part
+file; the mux stage is what caught it.
+
+## Two page-key shapes in the video map
+
+Map rows are keyed `/book/<book>/<chapter>/<slug>/` and usually the page file is
+`content/<book>/<chapter>--<slug>.md`. Seven go-tour rows instead carry
+`/book/<book>/<section>/index/` where the content file is
+`content/<book>/<section>.md` (`/book/go-tour/basics/index/` is the example), and
+`/book/0/part0b/index/` and `/book/database-foundations/model-logisch/index/` take
+that shape too. A script that derives a key from the file name alone therefore
+misses those rows and reports them as having no row at all.
+
+The join that is correct for every spec is `provenance.page` in the spec, mapped
+the way `specs_by_page()` in `check_poster_from_film.py` does it. On 17 Dec a
+queue built from spec file names reported five published films as unpublished,
+and a second attempt built the key from the file path and reported eleven. Both
+times the films were already in the map. Use `provenance.page`, or ask the map.
+
 ## A frame sampled at a fixed second can catch a card before its reveal
 
 The build derives `poster.at` from the reveal now, and fails an explicit one that
