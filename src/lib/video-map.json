@@ -5045,6 +5045,16 @@
       "bytes": 2229412,
       "sha256": "1adb1d009f186b3e1548d8df4e3f3279eb089786a06515996b892649ad749a2e",
       "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch08-infinite-sets/sec-does-all-this-really-work/": {
+      "label": "الفصل الثامن · الجزء الرابع · هل يعمل كل هذا حقًّا؟",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-does-all-this-really-work.mp4",
+      "poster": "/media/mathematics-for-cs/ch08-infinite-sets--sec-does-all-this-really-work-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch08-infinite-sets--sec-does-all-this-really-work.ar.vtt",
+      "duration": "1:35",
+      "bytes": 2292274,
+      "sha256": "62b2515eff683f5c4444b8604b2a6722c33d988592fdf895344b35046c10e7fb",
+      "added": "2026-12-17"
     }
   }
 }
