@@ -185,6 +185,21 @@
       "reveal_at": "auto",
       "eyebrow": "الخلاصة",
       "eyebrow_en": "In summary"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-1-3-p11",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء التجريدات بالبيانات",
+      "title_en": "Building Abstractions with Data",
+      "title_px": 78,
+      "byline": "الفصل الثاني · بناء التجريدات بالبيانات",
+      "url": "/book/sicp/c2-building-abstractions-with-data/index/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
+      "narration": "ننتقل الآن إلى بناء التجريدات بالبيانات.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {
