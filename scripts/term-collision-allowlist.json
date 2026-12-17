@@ -160,5 +160,32 @@
       "precise GC"
     ],
     "reason": "precise GC is the short form of precise garbage collector, and superclasses:577 and garbage-collection:58 gloss both جامع القمامة الدقيق; one collector, two English names"
+  },
+  {
+    "course": "crypto-101",
+    "ar": "مشكلات متبقّية",
+    "en": [
+      "remaining issues",
+      "remaining problems"
+    ],
+    "reason": "the source heads the same closing section two ways, once as remaining issues and once as remaining problems, and both headings list the same thing: what the chapter has not covered. Neither English word names a different object here, so one Arabic name is right and a second name would be invented."
+  },
+  {
+    "course": "hello-algo",
+    "ar": "ذاكرة تخزين مؤقت",
+    "en": [
+      "cache",
+      "cache memory"
+    ],
+    "reason": "cache memory is the hardware the chapter introduces and cache is the same thing named short in every later sentence; the book names one concept two ways and the Arabic name is the same name."
+  },
+  {
+    "course": "xv6",
+    "ar": "نسخ عند الكتابة",
+    "en": [
+      "copy-on-write",
+      "COW"
+    ],
+    "reason": "COW is the book's own abbreviation of copy-on-write, introduced after the full term and used in code and figure labels. An abbreviation is one name in two spellings, not two concepts."
   }
 ]
