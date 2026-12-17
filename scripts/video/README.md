@@ -407,6 +407,22 @@ judges nothing today: no spec carries both a numeric `poster.at` and a numeric
 line means the next hand-written one will be caught, not that the library's
 posters were checked.
 
+### The mux publishes the poster. The caption belongs to the gates stage.
+
+`publish_assets` in `build.py` runs at the end of the mux and copies the poster to
+`static/media/<book>/<stem>-poster.jpg`: a rebuild that leaves the old poster beside
+the new film cannot be produced. That is not a convenience. Eleven hono posters were
+stale because the film had been rebuilt and the poster had not, and every gate was
+green: a poster that no longer belongs to its film is a poster of an earlier cut.
+
+The caption is not published there, and the omission is deliberate. `publish_assets`
+is called before the vtt is written, so listing the caption would copy nothing today
+and would start copying the moment someone reordered the stages - and what it would
+then publish is a caption written after the mux. A condition that silently becomes
+true is a decision nobody made. The caption track belongs to the gates stage, which
+runs when the cues are complete; when the order changes so that the cues exist before
+the mux, adding the caption back is two lines in `targets`.
+
 The older `check_posters.py` and its `--retake` still implement the pre-17-Dec
 convention: they take a frame past the reveal and fail a pre-reveal one. Do not
 retake a poster with them until they are flipped. Nothing in either re-encodes a
