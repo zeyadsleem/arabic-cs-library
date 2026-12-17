@@ -4985,6 +4985,16 @@
       "bytes": 2058804,
       "sha256": "271594211712c9d3093f7f34d279b130556abe834f9a8cfe9696cfbb2a8b7280",
       "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-recursive-definitions-and-structural-induction/": {
+      "label": "الفصل السابع · الجزء الأول · التعريفات العودية والاستقراء البنيوي",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-recursive-definitions-and-structural-induction.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-definitions-and-structural-induction-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-recursive-definitions-and-structural-induction.ar.vtt",
+      "duration": "1:27",
+      "bytes": 2167856,
+      "sha256": "df5a41fd2313b9407efc9a6d5af3cfa4b83adbc1dd25ade0746a95b2dbd5ee13",
+      "added": "2026-12-17"
     }
   }
 }
