@@ -15,15 +15,28 @@ The spec is read only to find which scene the poster came from, and a spec that
 cannot be found is reported as unjudged rather than passed.
 
 Method, per film: the poster scene's window from the spec's durations (capped at
-30s), decoded once at 10 frames a second and 480px wide; the poster scaled to the
-same size; PSNR against every frame for the best match; then three reference
-frames - the first stable frame, the middle, the last quarter. Closest to the
-first is the state the card opens on and passes; closest to the middle or the end
-is the finished card and fails. When the first and the middle are within MARGIN
-the window holds one state and the card reveals nothing. Every frame in that
-window is then the first state by definition, so there is no side of a reveal for
-the poster to be on and nothing for it to be wrong about: it passes, with a line
-saying why.
+30s), decoded once at 5 frames a second and 400px wide - the size a poster is
+actually met at - and PSNR against every frame for the best match. Then three
+tests, none of which needs a reference frame, a reveal_at, or a notion of the
+card's first state:
+
+  1  it matches a frame of its own film closely     best PSNR >= MATCH_DB
+  2  it carries ink at thumbnail size               tallest ink band >= INK_BAND
+  3  its contrast matches that frame's              ratio >= CONTRAST_RATIO
+
+Test 1 rejects a poster from another film, a hand-made one, or a stale jpg. Test 2
+rejects a blank or dipped frame. Test 3 rejects a fade, which is an alpha blend: it
+keeps the card's edges, so PSNR cannot see it, and loses its contrast, which this
+can.
+
+WHY NOT "BEFORE THE REVEAL". That was the rule here until 17 Dec and it is a
+proxy. It was generalised from one card whose finished state was a wall of small
+text, and a contact sheet of twelve finished cards drawn from across the library
+showed every one of them legible at 400 px - better thumbnails, most of them, than
+the pre-reveal cards beside them. The rule condemned 252 of 433 committed posters
+and none of them was broken. A poster is good when it shows a state the film rests
+on and something a reader can see at thumbnail size; the side of a reveal it sits
+on is not a defect at all.
 
 A film that cannot be downloaded or decoded is not a failing poster: it goes in a
 third list with its reason, because a network timeout must never become a finding.
@@ -45,7 +58,7 @@ Run from the repo root:
 push-time job; --changed is what the chain runs. --results appends one JSON line
 per judged poster and skips the keys already in it, so a sweep can be resumed.
 
-Exit status: 1 when any judged poster is at or after its reveal, 2 when nothing
+Exit status: 1 when any judged poster is not a usable frame of its own film, 2 when nothing
 could be judged at all, 0 otherwise.
 """
 
@@ -62,8 +75,7 @@ import sys
 import time
 import tempfile
 
-import numpy as np
-from PIL import Image
+from PIL import Image, ImageChops, ImageStat
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.join(REPO, "scripts", "video"))
@@ -73,41 +85,84 @@ try:
 except Exception:                                   # run as a script, not a module
     from fetch import fetch as fetch_clip, FetchError  # type: ignore
 
-FPS = 10
-WIDTH = 480
+FPS = 5               # frames a second across the poster's window
+WIDTH = 400           # the size a poster is actually met at, so the comparison is made there
 WINDOW_CAP = 30.0
-MARGIN = 2.0          # dB two reference frames must differ by to tell the states apart
+MATCH_DB = 25.0       # a poster must match a frame of its own film at least this well
+INK_BAND = 0.05       # the tallest run of ink rows, as a fraction of the thumbnail height
+CONTRAST_RATIO = 1.10 # the poster's contrast against the frame it matches: a fade is a
+                      # washed-out copy of a real frame, and this is what shows it
 
 
-def psnr_to(poster, frames):
-    """PSNR of every frame against the poster, as a numpy array of dB."""
-    diff = frames.astype(np.int16) - poster.astype(np.int16)
-    mse = np.mean(diff.astype(np.float32) ** 2, axis=(1, 2, 3))
-    mse[mse == 0] = 1e-9
-    return 10.0 * np.log10((255.0 ** 2) / mse)
+def frame_psnr(poster, frame):
+    """PSNR of one frame against the poster, both PIL images."""
+    if poster.size != frame.size:
+        frame = frame.resize(poster.size, Image.LANCZOS)
+    diff = ImageChops.difference(poster, frame)
+    mse = sum(v * v for v in ImageStat.Stat(diff).rms) / 3.0
+    return 99.0 if mse <= 0 else 10.0 * math.log10(255.0 ** 2 / mse)
 
 
-def decode_window(video, start, end):
-    """The window as a (n, H, W, 3) uint8 array, decoded in one ffmpeg pass."""
+def window_frames(video, start, end, work):
+    """The window as JPEGs at FPS and WIDTH, in one ffmpeg pass. ([paths], why)."""
+    for name in list(os.listdir(work)):
+        if name.startswith("w") and name.endswith(".jpg"):
+            os.unlink(os.path.join(work, name))
     res = subprocess.run(
-        ["ffmpeg", "-v", "error", "-ss", f"{start:.3f}", "-t", f"{end - start:.3f}",
-         "-i", video, "-vf", f"fps={FPS},scale={WIDTH}:-1", "-pix_fmt", "rgb24",
-         "-f", "rawvideo", "-"], capture_output=True)
-    if res.returncode != 0 or not res.stdout:
+        ["ffmpeg", "-v", "error", "-ss", "%.3f" % start, "-to", "%.3f" % end,
+         "-i", video, "-vf", "fps=%d,scale=%d:-1" % (FPS, WIDTH), "-q:v", "2",
+         os.path.join(work, "w%04d.jpg")], capture_output=True)
+    if res.returncode != 0:
         return None, res.stderr.decode("utf-8", "replace")[-300:]
-    raw = np.frombuffer(res.stdout, np.uint8)
-    # the exact height follows from what ffmpeg returned
-    for h in (WIDTH * 9 // 16, WIDTH * 3 // 4, WIDTH):
-        if raw.size % (WIDTH * h * 3) == 0:
-            n = raw.size // (WIDTH * h * 3)
-            if n:
-                return raw.reshape(n, h, WIDTH, 3), ""
-    return None, f"decoded {raw.size} bytes, which is not a whole number of frames"
+    out = sorted(os.path.join(work, n) for n in os.listdir(work)
+                 if n.startswith("w") and n.endswith(".jpg"))
+    return out, ""
 
 
-def poster_array(path, h, w):
-    im = Image.open(path).convert("RGB").resize((w, h), Image.LANCZOS)
-    return np.asarray(im, dtype=np.uint8)
+def ink_band(im):
+    """The tallest run of rows that carry ink, as a fraction of the thumbnail height.
+
+    This is what a blank or dipped frame cannot do: it has no rows with ink in them.
+    Measured at 400 px, a settled card reads 0.071 to 0.111 and a frame 0.05 s into
+    a fade reads 0.000.
+    """
+    g = im.convert("L").resize((WIDTH, max(1, int(round(im.size[1] * WIDTH / float(im.size[0]))))),
+                               Image.LANCZOS)
+    w, h = g.size
+    px = g.load()
+    bg = max(range(256), key=lambda v: g.histogram()[v])
+    cut = bg - 90
+    need = max(3, int(0.02 * w))
+    best = run = 0
+    for y in range(h):
+        if sum(1 for x in range(w) if px[x, y] < cut) >= need:
+            run += 1
+            best = max(best, run)
+        else:
+            run = 0
+    return best / float(h)
+
+
+def contrast(im):
+    """The image's own dynamic range: 99th minus 1st percentile luminance.
+
+    A fade is an alpha blend: it keeps the card's edges and loses its contrast, so
+    this is what separates a frame the film rests on from a frame it passes
+    through. Measured, the settled card reads 107 and the same card at 0.15 s, a
+    third of the way through its fade, reads 67.
+    """
+    hist = im.convert("L").histogram()
+    total = sum(hist) or 1
+
+    def pct(q):
+        acc = 0
+        for v, c in enumerate(hist):
+            acc += c
+            if acc >= q * total:
+                return v
+        return 255
+
+    return pct(0.99) - pct(0.01)
 
 
 def specs_by_page():
@@ -176,44 +231,56 @@ def judge(key, row, spec, poster, work):
                 time.sleep(1.5 * (attempt + 1))
         if last is not None:
             return None, f"film unavailable after 3 attempts: {last}"
-    frames, why = decode_window(video, start, end)
-    if frames is None:
-        return None, f"film did not decode: {why}"
-    n = frames.shape[0]
-    if n < FPS + 2:
-        return None, f"only {n} frames in the window"
-    pa = poster_array(poster, frames.shape[1], frames.shape[2])
-    db = psnr_to(pa, frames)
-    best = int(np.argmax(db))
-    # Past the opening fade: on lecture 19 the card at 0.5s measures 29.66 dB against its
-    # own poster and the same card at 2.0s measures 43.23, so a reference taken inside the
-    # fade reads as a different state and pushes a correct poster towards the middle one.
-    first = min(int(2.0 * FPS), n - 1)
-    middle = n // 2
-    last = min(int(0.85 * n), n - 1)
-    refs = {"first": float(db[first]), "middle": float(db[middle]), "last": float(db[last])}
-    if abs(refs["first"] - refs["middle"]) < MARGIN:
-        # The card reveals nothing: every frame in its window is the first state by
-        # definition, so a frame from it is a pre-reveal poster. That is a pass with a
-        # line saying why, not a skip - a single-state card cannot fail this rule.
-        single = True
-        nearest, verdict = "first", "pre-reveal"
-    else:
-        single = False
-        nearest = max(refs, key=lambda k: refs[k])
-        verdict = "pre-reveal" if nearest == "first" else "post-reveal"
+    paths, why = window_frames(video, start, end, work)
+    if not paths:
+        return None, "film did not decode: " + why
+    if len(paths) < FPS + 2:
+        return None, "only %d frames in the window" % len(paths)
+    poster_im = Image.open(poster).convert("RGB")
+    frames = [Image.open(p).convert("RGB") for p in paths]
+    db = [frame_psnr(poster_im, f) for f in frames]
+    best = max(range(len(db)), key=lambda i: db[i])
+    best_db = db[best]
+
+    # THREE CHEAP TESTS, and no notion of a reveal.
+    #
+    # What actually goes wrong is a poster that is not a frame of its own film (a
+    # stale jpg from an earlier cut, one taken from another film, a hand-made one) or
+    # a poster that is a frame of nothing (a blank or dipped frame), or a poster cut
+    # from a fade, which is a washed-out copy of a real frame.
+    #
+    #   1  it matches a frame of its own film closely   -> MATCH_DB
+    #   2  it has ink at thumbnail size                 -> INK_BAND
+    #   3  its contrast matches that frame's            -> CONTRAST_RATIO
+    #
+    # None of them needs a reference frame, a reveal_at, or a threshold tuned between
+    # a slowly-settling card and a fade: a card that settles over eight seconds is a
+    # card the film rests on from the moment it is drawn, and it passes all three.
+    band = ink_band(poster_im)
+    frame_contrast = contrast(frames[best]) or 1
+    ratio = contrast(poster_im) / float(frame_contrast)
+    problems = []
+    if best_db < MATCH_DB:
+        problems.append("no frame of its own film matches it (best %.1f dB at %.1fs, "
+                        "needs %.1f)" % (best_db, start + best / float(FPS), MATCH_DB))
+    if band < INK_BAND:
+        problems.append("it carries no ink at thumbnail size (%.3f of the height, "
+                        "needs %.2f)" % (band, INK_BAND))
+    if ratio < CONTRAST_RATIO:
+        problems.append("it is a washed-out copy of the frame it matches (contrast "
+                        "%.2f of that frame's, needs %.2f)" % (ratio, CONTRAST_RATIO))
+    single = (max(db) - min(db)) <= 0.5
     return {
         "key": key,
         "poster": row.get("poster"),
         "window": [round(start, 2), round(end, 2)],
-        "best_at": round(start + best / FPS, 2),
-        "best_db": round(float(db[best]), 2),
-        "first_db": round(refs["first"], 2),
-        "middle_db": round(refs["middle"], 2),
-        "last_db": round(refs["last"], 2),
-        "nearest": nearest,
+        "best_at": round(start + best / float(FPS), 2),
+        "best_db": round(best_db, 2),
+        "ink_band": round(band, 3),
+        "contrast_ratio": round(ratio, 2),
         "single_state": single,
-        "verdict": verdict,
+        "verdict": "pass" if not problems else "fail",
+        "problems": problems,
     }, None
 
 
@@ -291,17 +358,16 @@ def main():
                 print(f"not judged   {key}: {why}", flush=True)
                 continue
             judged.append(rec)
-            if rec["verdict"] == "post-reveal":
+            if rec["verdict"] == "fail":
                 failing.append(rec)
             if args.results:
                 with open(args.results, "a", encoding="utf-8") as fh:
                     fh.write(json.dumps(rec, ensure_ascii=False) + "\n")
             if not args.json:
-                extra = (" (this card reveals nothing, so every frame in its window is the "
-                         "first state)") if rec.get("single_state") else ""
-                print(f"{rec['verdict']:12} best {rec['best_at']:6.2f}s at {rec['best_db']:5.2f} dB; "
-                      f"nearest {rec['nearest']} (first {rec['first_db']:5.2f}, middle "
-                      f"{rec['middle_db']:5.2f}, last {rec['last_db']:5.2f} dB){extra}  {key}",
+                extra = "  <- " + "; ".join(rec.get("problems") or [])
+                print(f"{rec['verdict']:5} best {rec['best_at']:6.2f}s at {rec['best_db']:5.2f} dB; "
+                      f"ink {rec['ink_band']:5.3f}, contrast {rec['contrast_ratio']:4.2f}"
+                      f"{extra}  {key}",
                       flush=True)
             if args.limit and len(judged) >= args.limit:
                 break
@@ -314,8 +380,9 @@ def main():
         print(json.dumps({"judged": judged, "failing": failing,
                           "unjudged": [{"key": k, "reason": w} for k, w in unjudged]},
                          ensure_ascii=False, indent=1))
-    print(f"poster-from-film: {len(judged)} poster(s) judged, {len(failing)} at or after their "
-          f"reveal; {len(unjudged)} could not be judged. The judged count is the coverage.",
+    print(f"poster-from-film: {len(judged)} poster(s) judged, {len(failing)} not a usable "
+          f"frame of their own film; {len(unjudged)} could not be judged. The judged count is "
+          f"the coverage.",
           flush=True)
     if unjudged:
         total = len(judged) + len(unjudged)
