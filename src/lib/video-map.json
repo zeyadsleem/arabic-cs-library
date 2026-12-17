@@ -4150,6 +4150,16 @@
       "sha256": "cdb4a04ac1c6fb822e959bd2eb751489e5ccace7c6fc1fb5b3bc92fbae67d517",
       "added": "2026-12-14"
     },
+    "/book/mathematics-for-cs/ch09-number-theory/index/": {
+      "label": "الفصل التاسع · الجزء الأول · نظرية الأعداد",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--index.ar.vtt",
+      "duration": "3:09",
+      "bytes": 5064371,
+      "sha256": "1b85a972d7f103d1022fe5b74ebe7f393923abc74da8b6152af174d8eff22ae9",
+      "added": "2026-12-17"
+    },
     "/book/mathematics-for-cs/ch12-simple-graphs/index/": {
       "label": "الفصل الثاني عشر · الجزء الأول · الرسوم البيانية البسيطة",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--index-v2.mp4",
