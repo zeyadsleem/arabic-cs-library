@@ -703,19 +703,21 @@ def main(argv=None):
     poster_cfg = spec.get("poster") or {}
     poster_index = poster_cfg.get("scene", 0)
     poster_scene = built[poster_index] if poster_index < len(built) else (built[0] if built else {})
-    # The poster is the first thing a reader sees, so it must not photograph a
-    # card whose second state is still hidden. Derived from the scene's reveal,
-    # and an explicit poster.at before that reveal is reported, not obeyed.
-    poster_at, poster_early = assemble.poster_sample_at(
+    # The poster is the frame a reader meets at thumbnail size, and the reveal only
+    # adds text that does not survive the reduction - so the poster belongs BEFORE
+    # the reveal, and one sampled at or after it is the fault. Ruled 17 Dec by
+    # looking at both states at both sizes. An explicit poster.at after the reveal
+    # is reported rather than obeyed.
+    poster_at, poster_late = assemble.poster_sample_at(
         poster_cfg, poster_scene.get("reveal_at"), poster_scene.get("duration"))
     poster_problems = []
-    if poster_early:
+    if poster_late:
         poster_problems.append(
-            f"poster is sampled at {poster_at}s, before the reveal at "
+            f"poster is sampled at {poster_at}s, at or after the reveal at "
             f"{float(poster_scene.get('reveal_at') or 0)}s in scene {poster_index} "
-            f"({poster_scene.get('id')}): the frame shows the card with its second "
-            f"state still hidden. Move poster.at past the reveal, or drop it and "
-            f"let the build derive it.")
+            f"({poster_scene.get('id')}): the frame shows the card's finished state, "
+            f"which reduces to unreadable text at thumbnail size. Move poster.at "
+            f"before the reveal, or drop it and let the build derive it.")
     poster_path = os.path.join(out_dir, "poster.jpg")
     # A leftover raise file means an earlier mux died in the audio raise. The mp4
     # beside it looks complete and is not, so refuse to resume from it and say

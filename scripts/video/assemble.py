@@ -303,25 +303,31 @@ POSTER_SETTLE = 0.6     # a beat past the reveal, so the state is fully drawn
 
 
 def poster_sample_at(poster_cfg, reveal_at, duration=None):
-    """Where in its scene to grab the poster -> (seconds, too_early).
+    """Where in its scene to grab the poster -> (seconds, too_late).
 
-    A fixed default photographs a card before it finishes: mooc/part-5/1-more-lists
-    was sampled at 3.6s and showed the title card with its stats still hidden
-    until 4.198s. The scene's own reveal decides the moment now, and an explicit
-    at that lands before it is reported instead of obeyed in silence.
+    The poster is the frame a reader meets at thumbnail size, and the reveal only
+    adds text: a lede and two stats that reduce to three grey lines under a title
+    that still reads. Ruled on 17 Dec by looking at both at both sizes - the
+    first state is the one that does not look damaged when it is small.
+
+    So the moment is the frame before the reveal, which is also stable: measured
+    on a real card, every frame from 1.5s to the reveal is pixel-identical, so
+    the exact offset matters only for a reveal so early that the floor is what
+    keeps the sample off the opening fade. An explicit at that lands after the
+    reveal is reported instead of obeyed in silence.
     """
     cfg = poster_cfg or {}
     reveal = float(reveal_at or 0)
     at = cfg.get("at")
     if at is None or at == "auto":
-        want = round(reveal + POSTER_SETTLE, 3) if reveal > 0 else 1.5
+        want = round(max(0.5, reveal - POSTER_SETTLE), 3) if reveal > 0 else 1.5
     else:
         want = round(float(at), 3)
     if duration:
         # The frame has to exist: a scene shorter than the moment would sample
         # the next card instead of this one.
         want = round(min(want, max(float(duration) - 0.2, 0.1)), 3)
-    return want, bool(reveal > 0 and want < reveal)
+    return want, bool(reveal > 0 and want >= reveal)
 
 
 def poster(video, at, out_jpg):
