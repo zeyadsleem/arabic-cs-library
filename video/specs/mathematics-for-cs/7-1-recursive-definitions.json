@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 19.45,
       "items": [
         "جزءان: حالة أساسية وحالة مُنشئ",
         "الأساسية تحدد عناصر معلومة",
@@ -41,7 +41,7 @@
       "kicker_en": "An example",
       "title": "سلاسل المحارف",
       "title_en": "Strings",
-      "duration": 24,
+      "duration": 25.08,
       "items": [
         "أبجدية A ومحارفها",
         "السلسلة الفارغة λ تنتمي إلى A*",
@@ -60,7 +60,7 @@
       "kicker_en": "The proof method",
       "title": "استقراء بنيوي",
       "title_en": "Structural induction",
-      "duration": 24,
+      "duration": 22.92,
       "items": [
         "أثبت الخاصية لكل عنصر أساسي",
         "وأثبت أنها تُحفظ عند كل مُنشئ",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "التعريف يفرض البرهان",
       "title_en": "The definition dictates the proof",
-      "duration": 16,
+      "duration": 13.88,
       "items": [
         "لكل تعريف عودي برهان بنيوي يقابله",
         "الأساس للأساس، والمُنشئ للمُنشئ",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية الاستقراء البنيوي.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.26
     }
   ],
   "provenance": {

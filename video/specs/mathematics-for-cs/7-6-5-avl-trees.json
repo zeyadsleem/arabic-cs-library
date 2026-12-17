@@ -25,7 +25,7 @@
       "title_px": 104,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 27.13,
       "items": [
         "التوازن التامّ مكلف عند الإدراج",
         "فتغيير الفروع يطغى على المكسب",
@@ -41,7 +41,7 @@
       "kicker_en": "The definition",
       "title": "فرق واحد",
       "title_en": "A difference of one",
-      "duration": 22,
+      "duration": 19.2,
       "items": [
         "في كل عقدة غير ورقية",
         "عمقا الفرعين يختلفان بواحد على الأكثر",
@@ -60,7 +60,7 @@
       "kicker_en": "The result",
       "title": "النسبة الذهبية",
       "title_en": "The golden ratio",
-      "duration": 24,
+      "duration": 17.8,
       "items": [
         "لمّة: عمق الشجرة محدود بلوغاريتم الحجم",
         "والأساس هو النسبة الذهبية φ",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "إرخاء محسوب",
       "title_en": "A measured relaxation",
-      "duration": 16,
+      "duration": 17.64,
       "items": [
         "شرط أضعف من التمام",
         "يكفي للحفاظ على لوغاريتم",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية العلامات العددية.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 4.82
     }
   ],
   "provenance": {

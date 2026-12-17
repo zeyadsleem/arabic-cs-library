@@ -25,13 +25,13 @@
       "title_px": 92,
       "item_px": 34,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 15.17,
       "items": [
         "أحد اللاعبين يملك استراتيجية فائزة",
         "ثابتة في وجه كل استراتيجية للخصم",
         "في كل لعبة فوز وخسارة"
       ],
-      "narration": "تقول المبرهنة الأساسية لألعاب الفوز والخسارة إن أحد اللاعبين يملك دائمًا استراتيجية فائزة ثابتة تضمن الفوز في وجه كل استراتيجية ممكنة للخصم.",
+      "narration": "تقول المبرهنة الأساسية لألعاب الفوز والخسارة. إن أحد اللاعبين يملك دائمًا استراتيجية فائزة ثابتة تضمن الفوز في وجه كل استراتيجية ممكنة للخصم.",
       "id": "mcs-7-5-2-fundamental-theorem-p01",
       "template": "section",
       "reveal_at": "auto"
@@ -41,7 +41,7 @@
       "kicker_en": "The paradox",
       "title": "لماذا يخفي الشطرنجي خطته؟",
       "title_en": "Why players hide plans",
-      "duration": 22,
+      "duration": 25.32,
       "items": [
         "لاعبو الشطرنج يتحفّظون على خططهم",
         "خوفًا من استراتيجية تهزمها",
@@ -60,7 +60,7 @@
       "kicker_en": "The statement",
       "title": "فوز أو تعادل",
       "title_en": "Win or draw",
-      "duration": 22,
+      "duration": 27.0,
       "items": [
         "إما استراتيجية فائزة لأحد اللاعبين",
         "وإما استراتيجيتان تضمنان التعادل",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "حقيقة عميقة عن الألعاب",
       "title_en": "A deep fact about games",
-      "duration": 16,
+      "duration": 15.12,
       "items": [
         "لا تحتاج إلى إخفاء استراتيجيتك",
         "إن كانت فائزة فهي فائزة",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية أشجار البحث.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 4.62
     }
   ],
   "provenance": {

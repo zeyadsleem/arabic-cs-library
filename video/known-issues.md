@@ -1608,3 +1608,19 @@ comes back: the recogniser's reading of the clip against the spec's narration fo
 scenes, which is what separates a stale number from an older take. A spec written back under
 this rule says so where a reader will find it, in its commit message: "the declared durations
 were written back from clips voiced through the loop on <date>".
+
+## A hand-written poster.at goes stale the moment anything moves the reveal
+
+A spec that carries a hand-written `poster.at` is naming a second in the film, and a retime -
+or any change that moves the reveal - makes that second point at a different frame. The poster
+gate catches it without knowing `poster.at` exists: it reads the frame the poster actually
+samples and describes what it shows ("the frame shows the card's finished state, which reduces
+to unreadable text at thumbnail size"), then says where the reveal now is. That is why the
+sweep number matters and why the sweep is not urgent - 419 specs still carry a hand-written
+value, each one is caught the next time it is rebuilt, and the fix is to drop the literal and
+let the build derive it from the scene rather than to tune the number.
+
+Three cases on 2026-12-17: ch10's two films were serving posters sampled after their reveal,
+and 9-7-1-ring-zn failed its poster gate the same way after its retime moved the reveal from
+1.6s to 1.336s. All three were fixed by removing the literal and re-muxing, because
+`poster_at` is part of the mux fingerprint.

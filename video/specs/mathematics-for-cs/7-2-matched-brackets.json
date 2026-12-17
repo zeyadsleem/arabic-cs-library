@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 23.89,
       "items": [
         "سلاسل من قوسين: [ و]",
         "بعضها متوافق وبعضها لا",
@@ -41,7 +41,7 @@
       "kicker_en": "The definition",
       "title": "ثلاث قواعد",
       "title_en": "Three rules",
-      "duration": 24,
+      "duration": 26.6,
       "items": [
         "السلسلة الفارغة متوافقة",
         "وإذا كانت s متوافقة فـ[ s ] متوافقة",
@@ -60,7 +60,7 @@
       "kicker_en": "Why it matters",
       "title": "من الأقواس إلى المترجمات",
       "title_en": "From brackets to compilers",
-      "duration": 24,
+      "duration": 26.2,
       "items": [
         "تحليل التعبيرات في الخمسينيات",
         "كان شاغلًا مركزيًّا في بناء المترجمات",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "نوع عودي بسيط",
       "title_en": "A simple recursive type",
-      "duration": 16,
+      "duration": 16.76,
       "items": [
         "قواعد بناء واضحة",
         "وبراهين بنيوية عليها",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية الدوال العودية على الأعداد الصحيحة غير السالبة.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 7.46
     }
   ],
   "provenance": {
