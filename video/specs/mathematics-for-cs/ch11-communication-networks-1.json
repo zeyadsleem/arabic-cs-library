@@ -3,7 +3,7 @@
  "book": "mathematics-for-cs",
  "title": "شبكات الاتصال (Communication networks)",
  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 11 · Communication networks (الفصل الحادي عشر: شبكات الاتصال)",
+ "head_right": "Chapter 11 · Communication Networks (الفصل الحادي عشر: شبكات الاتصال)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -229,5 +229,5 @@
   "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
  },
  "version": 1,
- "head_note": "Not shortened: the full chapter name fits the band on one line, 'Chapter 11 · Communication networks (الفصل الحادي عشر: شبكات الاتصال)'. Recorded so that the absence of a shortening elsewhere in this book reads as a decision rather than as an oversight."
+ "head_note": "Name taken verbatim from the page's own title, case included: the page prints 'Communication Networks'. The card previously read 'Communication networks', typed per card, and disagreed with the page and with the book's other cards."
 }

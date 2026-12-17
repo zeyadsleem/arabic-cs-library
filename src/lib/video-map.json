@@ -1545,6 +1545,16 @@
       "sha256": "bb0b225de81887056535d37d96a7728faabd6acf158ecbe37fcfa9e4986cbcd4",
       "added": "2026-12-14"
     },
+    "/book/mathematics-for-cs/ch13-planar-graphs/index/": {
+      "label": "الفصل الثالث عشر · الجزء الأول · الرسوم المستوية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch13-planar-graphs--index-v2.mp4",
+      "poster": "/media/mathematics-for-cs/ch13-planar-graphs--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch13-planar-graphs--index.ar.vtt",
+      "duration": "2:37",
+      "bytes": 4206810,
+      "sha256": "b6b8098c5d1f61d46231a6358bb2f59d4e1dd5aff00fbea4127a74b2d43b32d4",
+      "added": "2026-12-17"
+    },
     "/book/mathematics-for-cs/ch15-cardinality-rules/sec-sequences-with-repetitions/": {
       "label": "الفصل الخامس عشر · الجزء الثاني · المتتاليات مع التكرار",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--sec-sequences-with-repetitions-v2.mp4",
@@ -4172,12 +4182,12 @@
     },
     "/book/mathematics-for-cs/ch11-communication-networks/index/": {
       "label": "الفصل الحادي عشر · الجزء الأول · شبكات الاتصال",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch11-communication-networks--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch11-communication-networks--index-v2.mp4",
       "poster": "/media/mathematics-for-cs/ch11-communication-networks--index-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch11-communication-networks--index.ar.vtt",
       "duration": "2:53",
-      "bytes": 4646817,
-      "sha256": "9cb87ff6ac1064c275d5a50bbcfae03acc12b6d28642a5ad5e83b9cb4be285b3",
+      "bytes": 4647108,
+      "sha256": "dfd1504079506e73473c6ec6b1ab8d0ff5474603bcdc77df50a6224b460e7990",
       "added": "2026-12-17"
     },
     "/book/mathematics-for-cs/ch12-simple-graphs/index/": {

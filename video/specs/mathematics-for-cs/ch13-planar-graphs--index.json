@@ -3,7 +3,7 @@
  "book": "mathematics-for-cs",
  "title": "الرسوم المستوية (Planar graphs)",
  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 13 · Planar graphs (الفصل الثالث عشر: الرسوم المستوية)",
+ "head_right": "Chapter 13 · Planar Graphs (الفصل الثالث عشر: الرسوم المستوية)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -44,7 +44,7 @@
    ],
    "narration": "الفصل الثالث عشر: الرسوم المستوية. ثلاثة بيوت كلاب وثلاثة بيوت بشر، ومسارات لا تتقاطع. لغز صغير يفتح بابًا: أي رسم يمكن رسمه على الورقة بلا تقاطع؟",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 15.53
   },
   {
    "template": "section",
@@ -62,7 +62,7 @@
    ],
    "narration": "ثلاثة بيوت كلاب وثلاثة بيوت بشر، والمطلوب مسار من كل بيت كلب إلى كل بيت إنسان بلا تقاطع. والجواب: لا، لكن على وشك.",
    "reveal_at": "auto",
-   "duration": 12
+   "duration": 14.08
   },
   {
    "template": "section",
@@ -80,7 +80,7 @@
    ],
    "narration": "استبدل البيوت برؤوس والمسارات بحواف، فيصير السؤال: هل لهذا الرسم تضمين مستوٍ؟ والتضمين المستوٍ رسم على المستوى بلا تقاطع حواف.",
    "reveal_at": "auto",
-   "duration": 12
+   "duration": 14.2
   },
   {
    "template": "section",
@@ -98,7 +98,7 @@
    ],
    "narration": "احذف حافة واحدة من الرسم فيصير مستويًا، فالرسمان المستحيلان على حدّ الإمكان. وهما الرسم الكامل على خمسة والثنائي ثلاثًا وثلاثًا.",
    "reveal_at": "auto",
-   "duration": 13
+   "duration": 13.84
   },
   {
    "template": "section",
@@ -116,7 +116,7 @@
    ],
    "narration": "في رسم متصل مستوٍ: الرؤوس ناقص الحواف زائد الوجوه يساوي اثنين. فالوجوه محدّدة بالرؤوس والحواف، ومن هذه الصيغة تخرج كل الحدود التالية.",
    "reveal_at": "auto",
-   "duration": 13
+   "duration": 15.72
   },
   {
    "template": "section",
@@ -134,7 +134,7 @@
    ],
    "narration": "كل وجه طوله ثلاثة على الأقل، فكل حافة تُحسب مرّتين، ومن ثمّ ثلاثة f لا يزيد على اثنين e. ومع صيغة أويلر يعطي أن e لا يزيد على ثلاثة v ناقص ستة.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 15.84
   },
   {
    "template": "takeaway",
@@ -152,7 +152,7 @@
    ],
    "narration": "الرسم غير مستوٍ إن وفقط إن حوى الرسم الكامل على خمسة أو الثنائي ثلاثًا وثلاثًا ثانويًّا. والثانوي يُحصل عليه بالحذف والدمج، فالمستحيل يُختصر إلى شكلين.",
    "reveal_at": "auto",
-   "duration": 15
+   "duration": 16.48
   },
   {
    "template": "section",
@@ -170,7 +170,7 @@
    ],
    "narration": "المجسّم منطقة محدّبة يحدّها عدد منتهٍ من الأوجه، وإسقاط حدوده على كرة يعطي رسمًا مستويًا. فصيغة أويلر تحدّ عدد المجسّمات المنتظمة، وقد عرفها الفيثاغوريون.",
    "reveal_at": "auto",
-   "duration": 15
+   "duration": 17.16
   },
   {
    "template": "section",
@@ -188,7 +188,7 @@
    ],
    "narration": "كل رسم مستوٍ يمكن تلوينه بخمسة ألوان، لأن فيه رأسًا درجته خمسة على الأكثر. فنحذفه ونلوّن الباقي بالاستقراء ثم نعيده، ولهذا لم تُبرهن الأربعة إلا بالحاسوب.",
    "reveal_at": "auto",
-   "duration": 15
+   "duration": 16.64
   },
   {
    "template": "closing",
@@ -203,12 +203,13 @@
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
    "narration": "بهذا يُختم الفصل: لغز، فصيغة، فتوصيف تامّ، فحدّ للألوان. والفصل التالي يترك الرسوم إلى المجاميع: كيف نجمع عددًا هائلًا من الحدود، وكيف نقدّر مجموعه.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 17.74
   }
  ],
  "provenance": {
   "page": "content/mathematics-for-cs/ch13-planar-graphs--index.md",
   "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
  },
- "version": 1
+ "version": 1,
+ "head_note": "Name taken verbatim from the page's own title, case included: the page prints 'Planar Graphs'. The card previously read 'Planar graphs', typed per card, and disagreed with the page and with the book's other cards."
 }
