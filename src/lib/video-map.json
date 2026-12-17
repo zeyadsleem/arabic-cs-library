@@ -3432,13 +3432,13 @@
     },
     "/book/mit-6100l/lecture-20/index/": {
       "label": "الفيديو العشرون · المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-20--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-20--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-20--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-20--index.ar.vtt",
-      "duration": "2:25",
-      "bytes": 3892900,
-      "sha256": "c888eea2654a600434f5f234659b4325a32ef5b7db1a090a6c2f22f5ff5ce1bb",
-      "added": "2026-12-13"
+      "duration": "2:41",
+      "bytes": 4200623,
+      "sha256": "9abea964198d80629b3be4722c73b48b5ea5fe5591c37661f0f2e2d3a4579327",
+      "added": "2026-12-17"
     },
     "/book/mit-6100l/lecture-21/index/": {
       "label": "الفيديو الحادي والعشرون · المحاضرة 21: قياس زمن البرامج وعدّ العمليات",
