@@ -143,12 +143,12 @@
     },
     "/book/backend-first-principles/http/index/": {
       "label": "الفيديو الخامس · فهم HTTP",
-      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--http--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--http--index-v2-lufs1.mp4",
       "poster": "/media/backend-first-principles/http--index-poster.jpg",
       "captions": "/media/backend-first-principles/http--index.ar.vtt",
       "duration": "3:18",
-      "bytes": 5131566,
-      "sha256": "b812ebc00d87d2f5517e32a4442658e4d2544782646fe57f3fafe4d5a46c93f6",
+      "bytes": 5094062,
+      "sha256": "b5d8fb9ac600d43d24ac58687bb02e4ede0a2c5c91e5605a3949a46a81e0d269",
       "added": "2026-12-12"
     },
     "/book/backend-first-principles/layers/index/": {
@@ -233,13 +233,13 @@
     },
     "/book/backend-first-principles/roadmap/index/": {
       "label": "الفيديو الأول · خريطة هندسة الخلفية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--roadmap--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--roadmap--index-v2-lufs1.mp4",
       "poster": "/media/backend-first-principles/roadmap--index-poster.jpg",
       "captions": "/media/backend-first-principles/roadmap--index.ar.vtt",
       "duration": "3:44",
       "note": "تعليق عربي بالفصحى · ترجمة مرافقة",
-      "bytes": 7518974,
-      "sha256": "d2c0f021402745d7596a82fc5f0c70df802543582c635af8b69be3142674e3a3",
+      "bytes": 7482709,
+      "sha256": "1d4707c45d279a714d8b98e433e76424bacb70e512a1463af9d52eb65f6e336e",
       "added": "2026-12-12"
     },
     "/book/backend-first-principles/routing/index/": {
@@ -374,13 +374,13 @@
     },
     "/book/crafting-interpreters/scanning/index/": {
       "label": "فيديو الفصل · الفحص (التحليل المعجمي)",
-      "src": "https://archive.org/download/arabic-cs-library-videos/crafting-interpreters--scanning-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/crafting-interpreters--scanning-v2-lufs1.mp4",
       "poster": "/media/crafting-interpreters/scanning--index-poster.jpg",
       "captions": "/media/crafting-interpreters/scanning--index.ar.vtt",
       "duration": "4:29",
       "note": "الفصل الرابع من الكتاب: بناء الماسح المعجمي للغة Lox من أول محرف إلى آخر رمز — الوحدة المعجمية والرموز، ومؤشّرا المسح، والنظر إلى الأمام بمحرف واحد، والأعداد والنصوص والتعليقات. تعليق عربي بالفصحى · ترجمة مرافقة",
-      "bytes": 12643951,
-      "sha256": "6d3ecd27e7ba828b13f784b0ac68db586e2b54b0ae3ccad43bbb5cc94b910ad1",
+      "bytes": 12620475,
+      "sha256": "4fbd021c57438ae17505cb15e6e6cf6b21fe88c0105d322776592fc0e9acdb35",
       "added": "2026-12-12"
     },
     "/book/crafting-interpreters/the-lox-language/index/": {
@@ -417,12 +417,12 @@
     },
     "/book/database-foundations/model-conceptueel-oefeningen/index/": {
       "label": "الفيديو السادس · تمارين النموذج المفاهيمي للبيانات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-conceptueel-oefeningen--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-conceptueel-oefeningen--index-lufs1.mp4",
       "poster": "/media/database-foundations/model-conceptueel-oefeningen--index-poster.jpg",
       "captions": "/media/database-foundations/model-conceptueel-oefeningen--index.ar.vtt",
       "duration": "3:23",
-      "bytes": 5436212,
-      "sha256": "5d5f937438443d662ed2e5a1847599fd6c065fc87650668bedd4042b7ca0f5bf",
+      "bytes": 5414296,
+      "sha256": "6795b17fb10de8423207637201cf16bd978ab526fe1b91b1a55db9f11f280e4f",
       "added": "2026-12-13"
     },
     "/book/database-foundations/model-conceptueel/index/": {
@@ -639,12 +639,12 @@
     },
     "/book/devops-roadmap/foundations/introduction/": {
       "label": "الفيديو الأول · مقدّمة إلى خارطة طريق DevOps",
-      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--introduction.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/devops-roadmap--foundations--introduction-lufs1.mp4",
       "poster": "/media/devops-roadmap/foundations--introduction-poster.jpg",
       "captions": "/media/devops-roadmap/foundations--introduction.ar.vtt",
       "duration": "4:20",
-      "bytes": 9712603,
-      "sha256": "db08b9aafb5809555e56204e1cee306967345e6ad5c7151a2797930ca98fa35a",
+      "bytes": 9694664,
+      "sha256": "17c42c6ca0493fded2a1d99a23d1168add883af9db853c4d5b21b60821066556",
       "added": "2026-12-12"
     },
     "/book/devops-roadmap/foundations/module-01/": {
@@ -872,12 +872,12 @@
     },
     "/book/dive-into-systems/c0-introduction/index/": {
       "label": "الفيديو الأول · ما هو نظام الحاسوب؟",
-      "src": "https://archive.org/download/arabic-cs-library-videos/dive-into-systems--c0-introduction--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/dive-into-systems--c0-introduction--index-v2-lufs1.mp4",
       "poster": "/media/dive-into-systems/c0-introduction--index-poster.jpg",
       "captions": "/media/dive-into-systems/c0-introduction--index.ar.vtt",
       "duration": "4:11",
-      "bytes": 5527687,
-      "sha256": "258aae00feb3e1d735837fa133f1dd1f71723c7d2a3eefd5c1a4d36c0cee0e3f",
+      "bytes": 5490071,
+      "sha256": "75d30efa275da578e3d683b86857c101585b186ad820db6d58e807f0782d8993",
       "added": "2026-12-12"
     },
     "/book/effective-go/formatting/index/": {
@@ -3182,12 +3182,12 @@
     },
     "/book/devops-roadmap/growth/devops/": {
       "label": "DevOps - متقدّم",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--devops-hdr2-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/devops-roadmap--growth--devops-hdr2-v2-lufs1.mp4",
       "poster": "/media/devops-roadmap/growth--devops-poster.jpg",
       "captions": "/media/devops-roadmap/growth--devops.ar.vtt",
       "duration": "2:51",
-      "bytes": 4083732,
-      "sha256": "d63040c2a8ab1615f3bc9f5f753646a1ce92056863a155af7b5a5479343d3cf8",
+      "bytes": 4053103,
+      "sha256": "546a73fe305ced0cf165a75515932c3a36f6b11de06aff9763336d87b27a93e9",
       "added": "2026-12-14"
     },
     "/book/devops-roadmap/growth/sre/": {
@@ -4545,12 +4545,12 @@
     },
     "/book/backend-first-principles/real-time/server-sent-events/": {
       "label": "الفيديو السادس والعشرون · بثّ في اتجاه واحد: الأحداث المُرسَلة من الخادم",
-      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--real-time--server-sent-events.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/backend-first-principles--real-time--server-sent-events-lufs1.mp4",
       "poster": "/media/backend-first-principles/real-time--server-sent-events-poster.jpg",
       "captions": "/media/backend-first-principles/real-time--server-sent-events.ar.vtt",
       "duration": "0:47",
-      "bytes": 1347583,
-      "sha256": "0c64720d6fe74bc3c03210830d1ddfe59438fb73cf0c64f2471db4708f577234",
+      "bytes": 1342811,
+      "sha256": "2f96a34613aa76f7b41b159847ec28dfc5e8f494454ef2ec22ec41adf72e0ce4",
       "added": "2026-12-16",
       "repointed": "2026-12-16"
     },
