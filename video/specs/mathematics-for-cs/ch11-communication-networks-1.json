@@ -44,7 +44,7 @@
    ],
    "narration": "الفصل الحادي عشر: شبكات الاتصال. رؤوس مبدّلات وحواف أسلاك ورزم تجري، وأسئلة التصميم ثلاثة: كم يبعد المدخل عن المخرج، وكم يكبر المبدّل، وكم تزدحم الشبكة.",
    "reveal_at": "auto",
-   "duration": 15
+   "duration": 17.25
   },
   {
    "template": "section",
@@ -62,7 +62,7 @@
    ],
    "narration": "الرؤوس حواسيب ومعالجات ومبدّلات، والحواف أسلاك أو ألياف تحمل البيانات، والرزمة كمية بيانات ثابتة الحجم. فالشبكة رسم بياني موجّه، والسؤال كيف نوجّه.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 17.88
   },
   {
    "template": "section",
@@ -80,7 +80,7 @@
    ],
    "narration": "الشجرة الثنائية الكاملة مداخل ومخارج ومبدّلات بينها، وكل مبدّل ثلاثة في ثلاثة فالتفريع ثنائي. والإنترنت شبكة فوضوية، وهذه شديدة البنية، فالبينية تجعل التحليل ممكنًا.",
    "reveal_at": "auto",
-   "duration": 16
+   "duration": 19.32
   },
   {
    "template": "section",
@@ -98,7 +98,7 @@
    ],
    "narration": "تأخير الرزمة عدد الأسلاك التي تعبرها، والتوجيه يجري عبر أقصر مسار. فأسوأ تأخير هو أبعد مدخل عن مخرج، وهذا هو قطر الشبكة.",
    "reveal_at": "auto",
-   "duration": 12
+   "duration": 12.56
   },
   {
    "template": "section",
@@ -116,7 +116,7 @@
    ],
    "narration": "قطر الشجرة ذات N مدخلًا هو اثنان لوغاريتم N زائد اثنين. واللوغاريتم ينمو ببطء، فألف مدخل ومخرج تعطي قطرًا اثنين وعشرين فقط.",
    "reveal_at": "auto",
-   "duration": 12
+   "duration": 13.48
   },
   {
    "template": "section",
@@ -134,7 +134,7 @@
    ],
    "narration": "مبدّلات أكبر تقصّر القطر، ومبدّل واحد N في N يقصّره إلى واحد. لكنه يخفي المسألة داخل نفسه ولا يحلّها، فالتحدّي أن نبنيه من مبدّلات صغيرة.",
    "reveal_at": "auto",
-   "duration": 13
+   "duration": 15.04
   },
   {
    "template": "takeaway",
@@ -152,7 +152,7 @@
    ],
    "narration": "الازدحام أكبر عدد رزم يمرّ بمبدّل واحد، فقد يلتقي مساران في مبدّل واحد. والازدحام يحدّد الكمون الحقيقي لا القطر، فالشبكة الجيدة تقصّر القطر وتقلّل الازدحام.",
    "reveal_at": "auto",
-   "duration": 15
+   "duration": 15.76
   },
   {
    "template": "section",
@@ -170,7 +170,7 @@
    ],
    "narration": "المصفوفة ثنائية البعد مبدّلات في صفوف وأعمدة، يدخل الطرف من يسار صفّه وينزل في عموده. وقطرها اثنان N، وهو أسوأ بكثير من الشجرة، لكنها تكسب شيئًا.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 15.28
   },
   {
    "template": "section",
@@ -188,7 +188,7 @@
    ],
    "narration": "في المصفوفة يمرّ بكل مبدّل رزمتان على الأكثر، والازدحام اثنان على الأقل في بعض المسائل. فهو اثنان بالضبط، فبينما تطول المسافة يقصّر الانتظار.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 14.28
   },
   {
    "template": "section",
@@ -206,7 +206,7 @@
    ],
    "narration": "شبكة الفراشة تضاعف المصفوفة بعدد أقلّ من المبدّلات، وشبكة Beneš تصل إلى ازدحام واحد. أي إن كل رزمة تمرّ في مسارها بلا مزاحم، وبرهانها بالاستقراء.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 16.36
   },
   {
    "template": "closing",
@@ -221,12 +221,13 @@
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
    "narration": "بهذا يُختم الفصل: ثلاث مقاييس، وثلاثة تصاميم، ومقايضة بين الطول والازدحام. والفصل التالي يعود إلى الرسوم البيانية بلا اتجاه: رسوم بسيطة، وتلوينها.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 16.18
   }
  ],
  "provenance": {
   "page": "content/mathematics-for-cs/ch11-communication-networks--index.md",
   "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
  },
- "version": 1
+ "version": 1,
+ "head_note": "Not shortened: the full chapter name fits the band on one line, 'Chapter 11 · Communication networks (الفصل الحادي عشر: شبكات الاتصال)'. Recorded so that the absence of a shortening elsewhere in this book reads as a decision rather than as an oversight."
 }

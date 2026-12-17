@@ -4170,6 +4170,16 @@
       "sha256": "5060fdc302db751995e636f5fd2d76e10a8893122961b2fc2dc4a73ac5d5310c",
       "added": "2026-12-17"
     },
+    "/book/mathematics-for-cs/ch11-communication-networks/index/": {
+      "label": "الفصل الحادي عشر · الجزء الأول · شبكات الاتصال",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch11-communication-networks--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch11-communication-networks--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch11-communication-networks--index.ar.vtt",
+      "duration": "2:53",
+      "bytes": 4646817,
+      "sha256": "9cb87ff6ac1064c275d5a50bbcfae03acc12b6d28642a5ad5e83b9cb4be285b3",
+      "added": "2026-12-17"
+    },
     "/book/mathematics-for-cs/ch12-simple-graphs/index/": {
       "label": "الفصل الثاني عشر · الجزء الأول · الرسوم البيانية البسيطة",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch12-simple-graphs--index-v2.mp4",
