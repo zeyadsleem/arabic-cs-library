@@ -133,3 +133,21 @@ test('two different compounds under one name still collide', () => {
   const result = run(glossary);
   assert.equal(result.status, 1, 'a table and a function are two terms');
 });
+
+// --summary is what the content chain runs, so the chain log carries one line
+// instead of a hundred. It must not be a softer gate: the same unrecorded pair
+// still fails, and the line names the pair.
+test('--summary prints one line and still fails the run on an unrecorded collision', () => {
+  const { glossary } = fixture([
+    { en: 'hash table', ar: 'جدول تجزئة', firstPage: 'a' },
+    { en: 'hash function', ar: 'جدول تجزئة', firstPage: 'b' },
+  ]);
+  const result = spawnSync(process.execPath, [script, 'fx', '--glossary', glossary, '--summary'], {
+    encoding: 'utf8',
+  });
+  assert.equal(result.status, 1, 'an unrecorded pair fails the run whatever the output mode');
+  assert.match(result.stdout, /term collisions: 1 shared Arabic name\(s\)/);
+  assert.match(result.stdout, /fx: جدول تجزئة ← /);
+  assert.match(result.stdout, /hash table/);
+  assert.match(result.stdout, /hash function/);
+});

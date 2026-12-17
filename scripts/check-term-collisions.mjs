@@ -78,17 +78,18 @@ const homonymPath = path.join(root, 'scripts/term-collision-homonyms.json');
 
 function usage(message) {
   if (message) console.error(message + '\n');
-  console.error(`Usage: node scripts/check-term-collisions.mjs <course> [<course>...] [--glossary <file>] [--homonyms <file>] [--against <ref>] [--json]
-       node scripts/check-term-collisions.mjs --all [--homonyms <file>] [--against <ref>] [--json]`);
+  console.error(`Usage: node scripts/check-term-collisions.mjs <course> [<course>...] [--glossary <file>] [--homonyms <file>] [--against <ref>] [--json] [--summary]
+       node scripts/check-term-collisions.mjs --all [--homonyms <file>] [--against <ref>] [--json] [--summary]`);
   process.exit(2);
 }
 
 const args = process.argv.slice(2);
-const flags = { json: false, all: false, glossary: null, homonyms: null, against: null };
+const flags = { json: false, all: false, summary: false, glossary: null, homonyms: null, against: null };
 const positional = [];
 for (let i = 0; i < args.length; i += 1) {
   const arg = args[i];
   if (arg === '--json') flags.json = true;
+  else if (arg === '--summary') flags.summary = true;
   else if (arg === '--all') flags.all = true;
   else if (arg === '--glossary') flags.glossary = args[++i];
   else if (arg === '--homonyms') flags.homonyms = args[++i];
@@ -350,6 +351,23 @@ if (flags.json) {
       2,
     ),
   );
+} else if (flags.summary) {
+  // One line for a chain log, where a hundred lines of per-course detail is
+  // noise and the detail is one command away.
+  const totalCollisions = results.reduce((n, result) => n + result.collisions.length, 0);
+  const open = results.reduce(
+    (n, result) => n + result.collisions.filter((item) => !item.excused && !item.homonym).length,
+    0,
+  );
+  console.log(
+    `term collisions: ${totalCollisions} shared Arabic name(s) across ${results.length} course(s), ${open} open, ${totalCollisions - open} recorded${flags.against ? `, ${added} new in this tree` : ''}`,
+  );
+  for (const result of results) {
+    for (const item of result.collisions.filter(isFailing)) {
+      const terms = item.terms.map((term) => term.en).join(' / ');
+      console.log(`  ${result.course}: ${item.ar} ← ${terms}`);
+    }
+  }
 } else {
   for (const result of results) {
     if (result.terms === 0) {
