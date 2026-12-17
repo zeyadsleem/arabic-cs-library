@@ -303,7 +303,7 @@
         },
         {
           "slug": "2-objects-as-attributes",
-          "title": "Objects as Attributes (الكائنات كخصائص)",
+          "title": "Objects as Attributes (الكائنات كصفات)",
           "order": 60
         },
         {
@@ -318,7 +318,7 @@
         },
         {
           "slug": "5-class-attributes",
-          "title": "Class Attributes (خصائص الصنف)",
+          "title": "Class Attributes (صفات الصنف)",
           "order": 63
         },
         {

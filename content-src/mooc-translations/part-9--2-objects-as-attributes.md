@@ -1,5 +1,5 @@
 ---
-title: "Objects as Attributes (الكائنات كخصائص)"
+title: "Objects as Attributes (الكائنات كصفات)"
 ---
 
 > **أهداف التعلّم**

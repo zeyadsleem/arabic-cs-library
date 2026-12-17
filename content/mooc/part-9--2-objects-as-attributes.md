@@ -1,5 +1,5 @@
 ---
-title: "Objects as Attributes (الكائنات كخصائص)"
+title: "Objects as Attributes (الكائنات كصفات)"
 lang: ar
 source: "https://programming-26.mooc.fi/part-9/2-objects-as-attributes"
 ---

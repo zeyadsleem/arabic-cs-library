@@ -1,5 +1,5 @@
 ---
-title: "Class Attributes (خصائص الصنف)"
+title: "Class Attributes (صفات الصنف)"
 ---
 
 > **أهداف التعلّم**
