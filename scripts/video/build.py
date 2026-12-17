@@ -913,6 +913,25 @@ def main(argv=None):
     if pending:
         print("  pending:", ", ".join(pending),
               "(run --stage gates --resume for the rest)")
+    # The gates prove the film is internally correct. Nothing in them proves its
+    # assets reached the site, and on 17 Dec six ch05 films were built, gated,
+    # uploaded and unplayable for an afternoon because their poster and caption
+    # had never been committed: the build wrote both into the out directory, and
+    # the wiring step that copies them was not part of anything that runs.
+    # Name the two site paths here, where the film is made, rather than leaving
+    # it to check_media_present, which can only speak once a row exists.
+    repo_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+    site_dir = os.path.join(repo_root, "static", "media", (spec.get("book") or "").strip())
+    missing_assets = []
+    for label, name in (("poster", f"{stem}-poster.jpg"),
+                        ("captions", f"{stem}.ar.vtt")):
+        if not os.path.exists(os.path.join(site_dir, name)):
+            missing_assets.append(label)
+    if missing_assets:
+        print("  assets: not under static/media yet (%s) - the row must not be "
+              "written until they are: %s"
+              % (", ".join(missing_assets),
+                 os.path.relpath(site_dir, repo_root)), flush=True)
     if report["narration"].get("crest_db") is not None:
         print(f"  narration: {report['narration']['clips']} clips, "
               f"{report['narration']['integrated']:.2f} LUFS, "
