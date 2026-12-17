@@ -3,7 +3,7 @@
  "book": "mathematics-for-cs",
  "title": "المشي والدرجات (Walks and degrees)",
  "head_left": "Mathematics for Computer Science (رياضيات علوم الحاسب)",
- "head_right": "Chapter 10 · Directed Graphs & Partial Orders (الفصل العاشر: الرسوم البيانية الموجّهة والعلاقات الجزئية)",
+ "head_right": "Chapter 10 · Directed Graphs (الفصل العاشر: الرسوم البيانية الموجّهة)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
@@ -44,7 +44,7 @@
    ],
    "narration": "الفصل العاشر، الجزء الأول: الرسوم الموجّهة. نقاط وأسهم بينها، في كل مكان من الحوسبة: شبكات وروابط وجداول أعمال. نبدأ من السؤال الأبسط: هل يمكن الوصول؟",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 18.73
   },
   {
    "template": "section",
@@ -62,7 +62,7 @@
    ],
    "narration": "الرسم الموجّه مجموعة رؤوس ومجموعة أسهم، فالسهم من رأس إلى رأس وله اتجاه. والشكل أربعة رؤوس وستّ حواف، ولكل حافة بداية ونهاية.",
    "reveal_at": "auto",
-   "duration": 12
+   "duration": 15.16
   },
   {
    "template": "section",
@@ -80,7 +80,7 @@
    ],
    "narration": "شبكة اتصال رؤوسها دخول وخروج ومبدّلات، وحوافها مسارات تصلح للرزم. والشبكة العنكبوتية صفحاتها رؤوس وروابطها أسهم، وفيها مليارات الرؤوس لا أربعة.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 16.84
   },
   {
    "template": "section",
@@ -98,7 +98,7 @@
    ],
    "narration": "في ١٩٩٥ أدرك طالبان في Stanford نفع بنية الويب، فبنيا محرّك بحث عليها. وصار الرجلان Larry ثم Sergey من أصحاب المليارات، فنظرية الرسوم البيانية ليست تمرينًا.",
    "reveal_at": "auto",
-   "duration": 15
+   "duration": 18.76
   },
   {
    "template": "section",
@@ -116,7 +116,7 @@
    ],
    "narration": "المشي متتالية من الرؤوس والحواف المتعاقبة، وقد يكرّر الرؤوس والحواف. والمسار مشي لا يزور رأسًا مرّتين، فكل مسار مشي وليس كل مشي مسارًا.",
    "reveal_at": "auto",
-   "duration": 13
+   "duration": 15.68
   },
   {
    "template": "section",
@@ -134,7 +134,7 @@
    ],
    "narration": "درجة الدخول عدد الأسهم الداخلة إلى الرأس، ودرجة الخروج عدد الأسهم الخارجة منه. ومجموع درجات الدخول يساوي عدد الحواف، وكذلك مجموع درجات الخروج.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 15.04
   },
   {
    "template": "takeaway",
@@ -152,7 +152,7 @@
    ],
    "narration": "مصفوفة التجاور جدول من أصفار وآحاد بحجم مربّع عدد الرؤوس. العنصر في الموضع ij يساوي واحدًا إن وُجد سهم من i إلى j، فيصير الرسم جدولًا يُضرب ويُجمع.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 16.48
   },
   {
    "template": "section",
@@ -170,7 +170,7 @@
    ],
    "narration": "هل من سبيل من رأس إلى رأس؟ علاقة المشي تجمع الأزواج التي بينها مشي، وعلاقة المشي الموجب تشترط طولًا موجبًا. فالسؤال يصير علاقة ثنائية على الرؤوس.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 15.36
   },
   {
    "template": "section",
@@ -188,7 +188,7 @@
    ],
    "narration": "نقول إن w قابلة للبلوغ من v إن وُجد مشي من v إلى w، ونقول إن v موصول بـ w. واللفظان يقولان الشيء نفسه.",
    "reveal_at": "auto",
-   "duration": 10
+   "duration": 11.68
   },
   {
    "template": "section",
@@ -206,7 +206,7 @@
    ],
    "narration": "مشي من u إلى v ثم من v إلى w مشي من u إلى w. فالمشي الطويل تركيب للقصير، والمصفوفة تجعل هذا التركيب ضربًا، فعلاقة المشي إغلاق على التركيب.",
    "reveal_at": "auto",
-   "duration": 14
+   "duration": 19.12
   },
   {
    "template": "closing",
@@ -221,12 +221,13 @@
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0",
    "narration": "صار عندك رسمًا، ومشيًا، وسؤال بلوغ. والجزء التالي يقيّد الرسوم بما لا يعود إلى الوراء: بلا دورات، فتصير جداول أعمال.",
    "reveal_at": "auto",
-   "duration": 12
+   "duration": 13.94
   }
  ],
  "provenance": {
   "page": "content/mathematics-for-cs/ch10-directed-graphs--index.md",
   "narration_source": "Written for this lesson from the chapter's own sections; voiced by Achird through the main agent"
  },
- "version": 1
+ "version": 1,
+ "head_note": "Shortened from the page's own title to fit the band: 'Directed Graphs & Partial Orders' -> 'Directed Graphs'. Contiguous run of the title, and unique among the book's 36 chapter heads. The band is fitted by shortening, never by wrapping and never by changing the size."
 }
