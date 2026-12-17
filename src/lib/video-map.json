@@ -4995,6 +4995,16 @@
       "bytes": 2167856,
       "sha256": "df5a41fd2313b9407efc9a6d5af3cfa4b83adbc1dd25ade0746a95b2dbd5ee13",
       "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-fundamental-theorem-for-win-lose-games/": {
+      "label": "الفصل السابع · الجزء الخامس · المبرهنة الأساسية لألعاب الفوز والخسارة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-fundamental-theorem-for-win-lose-games.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-fundamental-theorem-for-win-lose-games-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-fundamental-theorem-for-win-lose-games.ar.vtt",
+      "duration": "1:27",
+      "bytes": 2227913,
+      "sha256": "5f2fe53806b99f0c0d989eae877c0d3647264288a23da4fb834fbfcfa6f6be11",
+      "added": "2026-12-17"
     }
   }
 }
