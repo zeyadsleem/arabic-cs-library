@@ -17,11 +17,11 @@ declared size. No caller ever gets to open a file whose length was not checked.
 
 Usage:
 
-    from scripts.video.fetch import fetch, ShortDownload, BadStatus
+    from scripts.video.fetch import fetch, FetchError
     try:
         fetch(url, path)
-    except (ShortDownload, BadStatus) as exc:
-        return "download failed", {"short": str(exc)}
+    except FetchError as exc:          # one class: refused, short, or unreadable
+        return "download failed", {"why": str(exc)}
 """
 
 import os
@@ -31,26 +31,41 @@ MIN_BYTES = 100000
 ATTEMPTS = 2
 
 
-class BadStatus(RuntimeError):
+class FetchError(RuntimeError):
+    """The film could not be got, for any reason fetch() has.
+
+    Every way fetch() can fail to produce the file is one of these, so a caller
+    catches FetchError once instead of listing the children it has happened to
+    meet. That listing is how an outage became a verdict: an archive 404 arrives
+    as BadStatus, and a gate whose handler named ShortDownload, KeyError and
+    OSError let it out as an uncaught exception, exit 1, which the chain reads as
+    "a poster at or after its reveal". A class hierarchy cannot be missing a
+    member the way a tuple of what we have seen so far can.
+    """
+
+    def __init__(self, message, url=None):
+        self.url = url
+        super().__init__(message)
+
+
+class BadStatus(FetchError):
     """The server did not offer the file at all, so there is nothing to measure."""
 
     def __init__(self, url, status):
-        self.url = url
         self.status = status
-        super().__init__("server answered %s for %s" % (status, url))
+        super().__init__("server answered %s for %s" % (status, url), url)
 
 
-class ShortDownload(RuntimeError):
+class ShortDownload(FetchError):
     """The file on disk is not the file the server said it would send."""
 
     def __init__(self, url, path, expected, got):
-        self.url = url
         self.path = path
         self.expected = expected
         self.got = got
         super().__init__(
             "short download: %s is %d bytes on disk, the server declared %d (%s)"
-            % (path, got, expected, url)
+            % (path, got, expected, url), url
         )
 
 
@@ -121,6 +136,21 @@ def _download(url, path, timeout):
 
 
 def fetch(url, path, attempts=ATTEMPTS, timeout=600, min_bytes=MIN_BYTES):
+    """Download url to path, or raise FetchError naming why it could not.
+
+    A filesystem that refuses the write is the same answer to the caller as a
+    server that refuses the file - "I could not get the film" - so it arrives as
+    the same class rather than as an OSError the caller has to know about.
+    """
+    try:
+        return _fetch(url, path, attempts=attempts, timeout=timeout, min_bytes=min_bytes)
+    except FetchError:
+        raise
+    except OSError as exc:
+        raise FetchError("could not fetch %s to %s: %s" % (url, path, exc), url) from exc
+
+
+def _fetch(url, path, attempts=ATTEMPTS, timeout=600, min_bytes=MIN_BYTES):
     """Download url to path, and refuse a file shorter than the server declared.
 
     Returns (path, expected) where expected is the declared size, or None when
