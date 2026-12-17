@@ -1074,12 +1074,12 @@
     },
     "/book/hono/getting-started/basic/": {
       "label": "الفيديو الأول · أول تطبيق بـ Hono",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hono--getting-started--basic-v3.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hono--getting-started--basic-v3-lufs1.mp4",
       "poster": "/media/hono/getting-started--basic-poster.jpg",
       "captions": "/media/hono/getting-started--basic.ar.vtt",
       "duration": "4:41",
-      "bytes": 9568193,
-      "sha256": "205bf4f1c74613afd3d33abe3cc25764fe8570ad544ffd2fd95ce7f831113026",
+      "bytes": 9520234,
+      "sha256": "66a85bde06b0593233e006516e232393596be9dd9e1feba209bd0f999afb135f",
       "added": "2026-12-12",
       "repointed": "2026-12-16"
     },
@@ -1136,22 +1136,22 @@
     },
     "/book/hpbn/primer-on-latency-and-bandwidth/index/": {
       "label": "الفيديو الأول · زمن الانتقال وعرض النطاق",
-      "src": "https://archive.org/download/arabic-cs-library-videos/hpbn--primer-on-latency-and-bandwidth--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hpbn--primer-on-latency-and-bandwidth--index-v2-lufs1.mp4",
       "poster": "/media/hpbn/primer-on-latency-and-bandwidth--index-poster.jpg",
       "captions": "/media/hpbn/primer-on-latency-and-bandwidth--index.ar.vtt",
       "duration": "3:17",
-      "bytes": 6030576,
-      "sha256": "2130e10aec3e77ce5f64328f8631f909449d0be10176cfc91c30ea65ad5c0ee3",
+      "bytes": 6008414,
+      "sha256": "90024bc6dd23f748347a687fb7e53ed0f7393611374abf79b60c144e71727426",
       "added": "2026-12-12"
     },
     "/book/introtcs/lec_01_introduction/index/": {
       "label": "الفيديو الأول · مقدمة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/introtcs-lec_01_introduction--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/introtcs-lec_01_introduction--index-v2-lufs1.mp4",
       "poster": "/media/introtcs/lec_01_introduction--index-poster.jpg",
       "captions": "/media/introtcs/lec_01_introduction--index.ar.vtt",
       "duration": "3:33",
-      "bytes": 5480887,
-      "sha256": "8009d9157ea3b2a61d1fce9e9ada9f05c3482be63f43066b3accf2d6a022eccd",
+      "bytes": 5454801,
+      "sha256": "e545a25b44d0fb28e421393f3c3df134a45006a649f189e7a744848f5b616e23",
       "added": "2026-12-12",
       "appended": "2026-12-14"
     },
@@ -1167,12 +1167,12 @@
     },
     "/book/kinney/ai-development/plan-implement-verify/": {
       "label": "الفيديو الأول · خطّط ثم نفّذ ثم تحقّق",
-      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--ai-development--plan-implement-verify-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/kinney--ai-development--plan-implement-verify-v2-lufs1.mp4",
       "poster": "/media/kinney/ai-development--plan-implement-verify-poster.jpg",
       "captions": "/media/kinney/ai-development--plan-implement-verify.ar.vtt",
       "duration": "3:00",
-      "bytes": 6193073,
-      "sha256": "d0a189382866a6559d54d5e1b8a016eeb2884868d3381c19d99a1536c80f3d3e",
+      "bytes": 6170159,
+      "sha256": "39d1bcfd293251ebdfba90ccda85f6db9a44e674053b7aebb1e3114759a02eeb",
       "added": "2026-12-12"
     },
     "/book/kinney/aws/index/": {
@@ -1447,12 +1447,12 @@
     },
     "/book/mathematics-for-cs/ch03-logical-formulas/sec-propositions-from-propositions/": {
       "label": "الفيديو الثالث · مقولات من مقولات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch03-logical-formulas--sec-propositions-from-propositions-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch03-logical-formulas--sec-propositions-from-propositions-v2-lufs1.mp4",
       "poster": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch03-logical-formulas--sec-propositions-from-propositions.ar.vtt",
       "duration": "3:11",
-      "bytes": 5016665,
-      "sha256": "e81f0fe8c8e4925a50d5ce77db519771a344d882151d723d52e2cdcb8da3dd2e",
+      "bytes": 4999880,
+      "sha256": "38c231853eac0960607c3f8e65d508b746cdb765693116e1b987a04108c43cc1",
       "added": "2026-12-12"
     },
     "/book/mathematics-for-cs/ch04-math-data-types/index/": {
@@ -1698,12 +1698,12 @@
     },
     "/book/mit-6100l/lecture-03/index/": {
       "label": "الفيديو الثالث · التكرار",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-03--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-03--index-v2-lufs1.mp4",
       "poster": "/media/mit-6100l/lecture-03--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-03--index.ar.vtt",
       "duration": "2:39",
-      "bytes": 4325643,
-      "sha256": "efb23dbe63a0d7090693c4f7c3dfc7420c7cd97d9590d41a367f1e4a551d2f8e",
+      "bytes": 4298245,
+      "sha256": "2ab6e0007876b4b189e7fd0a198d65314df8e048e62f78da7eb37f3f29f2da38",
       "added": "2026-12-12"
     },
     "/book/mit-6100l/lecture-04/index/": {
@@ -2108,12 +2108,12 @@
     },
     "/book/nand2tetris-1/project01/index/": {
       "label": "الفيديو الأول · المشروع الأول: المنطق البولياني",
-      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-1--project01--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-1--project01--index-v2-lufs1.mp4",
       "poster": "/media/nand2tetris-1/project01--index-poster.jpg",
       "captions": "/media/nand2tetris-1/project01--index.ar.vtt",
       "duration": "2:31",
-      "bytes": 3442705,
-      "sha256": "f35e6860174624e203d43c3f1b695d6c972f1bdce4beb2c8c35b80fcf993299c",
+      "bytes": 3430389,
+      "sha256": "4e03db859e52ab9c8ecac41627ed96622ce2d8bc3bf567c8f3b12d85fb31a223",
       "added": "2026-12-12"
     },
     "/book/nand2tetris-2/project07/index/": {
@@ -3492,12 +3492,12 @@
     },
     "/book/kinney/visual-studio-code/debugging-running-node-processes/": {
       "label": "الفيديو السابع عشر · تنقيح عمليات Node قيد التشغيل",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--visual-studio-code--debugging-running-node-processes-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--visual-studio-code--debugging-running-node-processes-v2-lufs1.mp4",
       "poster": "/media/kinney/visual-studio-code--debugging-running-node-processes-poster.jpg",
       "captions": "/media/kinney/visual-studio-code--debugging-running-node-processes.ar.vtt",
       "duration": "2:09",
-      "bytes": 3304915,
-      "sha256": "9279b0303df2391456090f0fd66643bebce2b6de567ebfe8c107bebd66d37af7",
+      "bytes": 3280588,
+      "sha256": "237b039625df7902b878b5beba10acabd92026a507dd5e78a68658265755b6f8",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/validation/transformation/": {
@@ -4490,12 +4490,12 @@
     },
     "/book/effective-go/concurrency/index/": {
       "label": "الفيديو الحادي عشر · التزامن",
-      "src": "https://archive.org/download/arabic-cs-library-videos/effective-go--concurrency.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/effective-go--concurrency-lufs1.mp4",
       "poster": "/media/effective-go/concurrency-poster.jpg",
       "captions": "/media/effective-go/concurrency.ar.vtt",
       "duration": "6:47",
-      "bytes": 9555056,
-      "sha256": "33698277bf3a4822d59c5f0d3efa04fe46128c56a9679942ef2c08893b6a7a10",
+      "bytes": 9510337,
+      "sha256": "b3632af217e1e6674d8ae4ddf90c5ab31df1aabb175da9f7a0351642511cca36",
       "added": "2026-12-16",
       "repointed": "2026-12-16"
     },
