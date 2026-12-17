@@ -19,8 +19,13 @@
 // وال، بال، كال، فال، لل), and for English case, a leading article and a simple
 // plural, taken as one plural: a term and its own plural reach one key whatever
 // the plural's ending, so "address space" does not collide with "address
-// spaces". Arabic number is not folded: مُسند and مُسندات are one term in two
-// numbers, not two terms, and they are already separate entries on purpose.
+// spaces", and the spaces inside a compound, so hash table, hash-table and
+// hashtable are one term and displayName meets display name. The English folds
+// live in scripts/lib/english-fold.mjs and are imported here, because this gate
+// kept a second copy of them once and that copy turned a term against its own
+// plural into a collision. Arabic number is not folded: مُسند and مُسندات are one
+// term in two numbers, not two terms, and they are already separate entries on
+// purpose.
 //
 // Two kinds of decision can stop a collision counting, and they are kept apart
 // because the reasons are different.
@@ -63,6 +68,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
+import { englishCompoundKey } from './lib/english-fold.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contentRoot = path.join(root, 'content');
@@ -118,29 +124,14 @@ function arabicKey(value) {
     .trim();
 }
 
-// English: case, a leading article, a simple plural.
-//
-// The plural comes off as one plural, not as two letters. Stripping "es" from
-// any word that ends in "es" turned spaces into spac, traces into trac and
-// properties into properti, so a term and its own plural landed on two keys and
-// the gate reported "address space" against "address spaces", and "stack trace"
-// against "stack traces", as a collision between two terms. The cost was not
-// only noise: those pairs were then closed with an excuse or a homonym record,
-// which is a record written around a bug.
-//
-// So "es" comes off only after a sibilant (boxes, processes, matches) and
-// otherwise one "s" (packages, traces, spaces); a word ending in "ss" keeps it,
-// and classes still meets class.
-function englishKey(value) {
-  const folded = String(value ?? '')
-    .toLowerCase()
-    .replace(/^\s*(?:a|an|the)\s+/, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-  if (/(?:s|x|z|ch|sh)es$/.test(folded)) return folded.slice(0, -2);
-  if (folded.endsWith('s') && !folded.endsWith('ss')) return folded.slice(0, -1);
-  return folded;
-}
+// English: the fold from scripts/lib/english-fold.mjs, shared with
+// check-term-variants so the two gates cannot drift apart again. It takes case, a
+// leading article, punctuation and hyphens against spaces, a simple plural as one
+// plural, and the spaces inside a compound, so hash table and hashtable are one
+// term. When this gate kept its own copy of the idea it reported "address space"
+// against "address spaces" as a collision between two terms, and the pairs were
+// closed with records instead of being fixed.
+const englishKey = englishCompoundKey;
 
 function glossaryFiles(course) {
   if (flags.glossary) return [path.resolve(flags.glossary)];

@@ -63,24 +63,6 @@
     "reason": "reference equality and the page's own heading Reference equality issues name one problem and both gloss it تساوي المراجع; the second row was corrected to the English its page writes"
   },
   {
-    "course": "kinney",
-    "ar": "اسم العرض",
-    "en": [
-      "display name",
-      "displayName"
-    ],
-    "reason": "display name and displayName are the concept and its React property spelling, and both pages gloss it اسم العرض"
-  },
-  {
-    "course": "aosabook",
-    "ar": "جدول تجزئة",
-    "en": [
-      "hash table",
-      "hashtable"
-    ],
-    "reason": "hashtable is hash table written as one word, and the Mercurial page glosses it جدول تجزئة beside the Graphite page's hash table; one concept in two spellings"
-  },
-  {
     "course": "crafting-interpreters",
     "ar": "تحليل معجمي",
     "en": [
@@ -109,30 +91,12 @@
   },
   {
     "course": "kinney",
-    "ar": "خوادم الأسماء",
-    "en": [
-      "name servers",
-      "nameservers"
-    ],
-    "reason": "nameservers is name servers written as one word, and the two Route 53 pages gloss both خوادم الأسماء; one concept in two spellings"
-  },
-  {
-    "course": "kinney",
     "ar": "هياكل التحميل",
     "en": [
       "skeleton loaders",
       "skeleton screens"
     ],
     "reason": "skeleton loaders and skeleton screens name the same placeholder preview, glossed هياكل التحميل on both pages; two names for one pattern"
-  },
-  {
-    "course": "postgres-internals",
-    "ar": "المسح التسلسلي",
-    "en": [
-      "SeqScan",
-      "sequential scan"
-    ],
-    "reason": "SeqScan is the plan node's own name for a sequential scan, and both are glossed المسح التسلسلي in the planner and concurrency chapters; the code name and its expansion"
   },
   {
     "course": "crafting-interpreters",
@@ -187,5 +151,14 @@
       "COW"
     ],
     "reason": "COW is the book's own abbreviation of copy-on-write, introduced after the full term and used in code and figure labels. An abbreviation is one name in two spellings, not two concepts."
+  },
+  {
+    "course": "postgres-internals",
+    "ar": "المسح التسلسلي",
+    "en": [
+      "SeqScan",
+      "sequential scan"
+    ],
+    "reason": "SeqScan is the plan node's own name for a sequential scan, and both are glossed المسح التسلسلي in the planner and concurrency chapters; the code name and its expansion"
   }
 ]

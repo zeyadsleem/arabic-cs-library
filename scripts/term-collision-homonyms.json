@@ -290,15 +290,6 @@
     "reason": "Asterisk's prototype is the object and Violet's is the pattern built from it; the book names both نموذج أولي"
   },
   {
-    "course": "aosabook",
-    "ar": "واجهة الخلفية",
-    "en": [
-      "back end",
-      "backend"
-    ],
-    "reason": "the same component written as two words on the LLVM page and as one on the GDB page"
-  },
-  {
     "course": "introtcs",
     "ar": "بحث بالعرض أولا",
     "en": [
@@ -614,15 +605,6 @@
       "wrapping up"
     ],
     "reason": "four English names for one thing - the closing section of a pattern - and the book uses them interchangeably as headings"
-  },
-  {
-    "course": "patterns-dev",
-    "ar": "مقايضات",
-    "en": [
-      "trade-offs",
-      "tradeoffs"
-    ],
-    "reason": "one word with and without its hyphen"
   },
   {
     "course": "open-data-structures",

@@ -101,3 +101,35 @@ test('two different English terms under one name still collide', () => {
   assert.equal(result.status, 1, 'issues and problems are two words, not one plural');
   assert.match(result.stdout, /متبقية/);
 });
+
+// An English compound is written joined, hyphened or spaced, and the same book
+// uses more than one: hash table and hashtable, back end and backend, display
+// name and displayName, name servers and nameservers, trade-offs and tradeoffs.
+// Space placement inside a compound is spelling, so the collision gate reads
+// them as one term. Four of those pairs were being closed with an excuse and one
+// with a homonym record, which is a record written around a rule rather than a
+// rule that is right.
+
+test('a compound and its joined spelling are one term, not a collision', () => {
+  const { glossary } = fixture([
+    { en: 'hash table', ar: 'جدول تجزئة', firstPage: 'a' },
+    { en: 'hashtable', ar: 'جدول تجزئة', firstPage: 'b' },
+    { en: 'back end', ar: 'واجهة الخلفية', firstPage: 'a' },
+    { en: 'backend', ar: 'واجهة الخلفية', firstPage: 'b' },
+    { en: 'displayName', ar: 'اسم العرض', firstPage: 'a' },
+    { en: 'display name', ar: 'اسم العرض', firstPage: 'b' },
+    { en: 'trade-offs', ar: 'مقايضات', firstPage: 'a' },
+    { en: 'tradeoffs', ar: 'مقايضات', firstPage: 'b' },
+  ]);
+  const result = run(glossary);
+  assert.equal(result.status, 0, result.stdout + result.stderr);
+});
+
+test('two different compounds under one name still collide', () => {
+  const { glossary } = fixture([
+    { en: 'hash table', ar: 'جدول تجزئة', firstPage: 'a' },
+    { en: 'hash function', ar: 'جدول تجزئة', firstPage: 'b' },
+  ]);
+  const result = run(glossary);
+  assert.equal(result.status, 1, 'a table and a function are two terms');
+});

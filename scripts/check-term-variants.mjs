@@ -64,6 +64,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadSenseSplits, splitCovers } from './lib/gloss-shapes.mjs';
+import { englishPhraseKey, englishMatchKey } from './lib/english-fold.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const contentRoot = path.join(root, 'content');
@@ -263,50 +264,12 @@ function foldPronoun(key, known) {
   return key;
 }
 
-const KEEP_PLURAL = new Set([
-  'news', 'series', 'species', 'means', 'physics', 'mathematics', 'economics',
-  'ethics', 'analysis', 'basis', 'crisis', 'status', 'always', 'business', 'process',
-]);
-
-function englishWordKey(word) {
-  let w = word.toLowerCase();
-  // Possessive: prop's, props', users’.
-  w = w.replace(/['’]s$/, '').replace(/s['’]$/, '');
-  if (w.length <= 3 || KEEP_PLURAL.has(w)) return w;
-  if (w.endsWith('ies') && w.length > 4) return `${w.slice(0, -3)}y`;
-  if (w.endsWith('ss')) return w;
-  if (/(ses|ches|shes|xes|zes)$/.test(w)) return w.slice(0, -2);
-  if (w.endsWith('us') || w.endsWith('is')) return w;
-  if (w.endsWith('s')) return w.slice(0, -1);
-  return w;
-}
-
-// The term as the page wrote it, with number kept: `variant` and `variants` are
-// two terms, because a course may legitimately name them differently.
-function englishKey(text, keepArticle = false) {
-  const words = text
-    .toLowerCase()
-    .replace(/[’']/g, "'")
-    .replace(/[-_/]+/g, ' ')
-    .replace(/[^a-z0-9'.#+\s]/g, ' ')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .split(' ')
-    .filter(Boolean)
-    .map((word) => word.replace(/^['"`]+|['"`.,;:!?]+$/g, ''))
-    .filter(Boolean);
-  if (!keepArticle) {
-    while (words.length > 1 && ['a', 'an', 'the'].includes(words[0])) words.shift();
-  }
-  return words.join(' ');
-}
-
-// The key used to look a page's term up in the glossary: the same, with the
-// plural folded. This is what catches a page that glosses `instances` or
-// `prop's` against entries written `instance` and `props`.
-function matchKey(text) {
-  return englishKey(text).split(' ').filter(Boolean).map(englishWordKey).join(' ');
-}
+// The English folds live in scripts/lib/english-fold.mjs, shared with
+// check-term-collisions. Two gates that fold English differently manufacture
+// collisions out of their own rules: the collision gate reported a term against
+// its own plural for months because of it.
+const englishKey = englishPhraseKey;
+const matchKey = englishMatchKey;
 
 const tidy = (text) => text.replace(/\s+/g, ' ').trim();
 
