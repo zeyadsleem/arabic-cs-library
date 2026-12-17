@@ -454,6 +454,11 @@ def check_clips(spec, audio_dir):
 
 GATE_NAMES = ("render", "media", "audio", "cuts", "poster", "captions")
 
+# How close a hand-written poster.at may sit to its reveal before the build warns.
+# The derivation itself samples at reveal - 0.6s, so a literal inside this margin
+# has less room than the rule it is standing in for.
+POSTER_MARGIN = 1.0
+
 
 DELIVERED_TOLERANCE = 0.5
 
@@ -786,6 +791,19 @@ def main(argv=None):
             f"({poster_scene.get('id')}): the frame shows the card's finished state, "
             f"which reduces to unreadable text at thumbnail size. Move poster.at "
             f"before the reveal, or drop it and let the build derive it.")
+    # A hand-written poster.at that sits closer to its reveal than the derivation
+    # itself uses (reveal - 0.6s) leaves no room: a retime of that size crosses it
+    # and nothing else changes. 9-7-1-ring-zn shipped that way, at 1.6 against a
+    # reveal of 1.336. Warned rather than failed, because where a poster sits is a
+    # decision about the film, and this is the alarm that stops a retime making it
+    # by accident.
+    reveal_now = float(poster_scene.get("reveal_at") or 0)
+    if reveal_now > 0 and (poster_cfg.get("at") not in (None, "auto")):
+        gap = round(reveal_now - poster_at, 3)
+        if 0 <= gap < POSTER_MARGIN:
+            print(f"  risk: poster sampled at {poster_at}s, {gap:g}s before the reveal at "
+                  f"{reveal_now}s in scene {poster_index} ({poster_scene.get('id')}) - a "
+                  f"retime of {gap:g}s or more moves it past the reveal", flush=True)
     poster_path = os.path.join(out_dir, "poster.jpg")
     # A leftover raise file means an earlier mux died in the audio raise. The mp4
     # beside it looks complete and is not, so refuse to resume from it and say

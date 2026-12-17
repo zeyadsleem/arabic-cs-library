@@ -1668,3 +1668,14 @@ Measured on 17 Dec: a branch that moved one duration without touching its poster
 both files; the same change with the poster also changed exits 0; a narration-only change exits 0
 and is counted as changed-without-moving-it; a clean branch reports 0 judged and names the rest as
 unjudged.
+
+The margin is the alarm that stops the same trap repeating. A hand-written `poster.at` that sits
+inside 1.0s of its reveal leaves less room than the derivation itself uses — the build samples a
+derived poster at reveal − 0.6s — so a retime of that size crosses it with nothing else changing.
+The build's poster gate now warns on it, naming the scene, the gap and the retime that would cross
+it, and still passes the film: where a poster sits is a decision about the film, and a warning is
+what stops a retime making that decision by accident. Measured on 17 Dec: 9-4-1-unique-factorization
+warns at 1.6s against a reveal of 1.856s, a gap of 0.256s; 7-1-recursive-definitions, at 2.182s,
+does not. The chain-level gate cannot measure this margin, because 418 of the specs carry
+`reveal_at: "auto"` and the reveal is only known where the clip is — which is the build, so that is
+where the warning lives.

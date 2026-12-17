@@ -106,6 +106,47 @@ def poster_files():
     return out
 
 
+# The build samples a poster it derives at reveal - 0.6s. A hand-written poster.at
+# that sits closer to its reveal than this leaves less room than the derivation
+# itself uses, so a retime of that size crosses it without anything else changing:
+# 9-7-1-ring-zn's 1.6 against a reveal of 1.336 is the case that shipped. Warned,
+# never failed, because where the poster sits is a decision about the film and a
+# warning is what stops the decision being made by a retime.
+MARGIN_SECONDS = 1.0
+
+
+def margin_risks():
+    """Specs whose hand-written poster.at sits within MARGIN_SECONDS of its reveal."""
+    directory = os.path.join(REPO, "video/specs")
+    judged, auto, risks = 0, 0, []
+    for book in sorted(os.listdir(directory)):
+        book_dir = os.path.join(directory, book)
+        if not os.path.isdir(book_dir):
+            continue
+        for name in sorted(os.listdir(book_dir)):
+            if not name.endswith(".json"):
+                continue
+            try:
+                spec = json.load(open(os.path.join(book_dir, name), encoding="utf-8"))
+            except (OSError, ValueError):
+                continue
+            poster = spec.get("poster") or {}
+            at = poster.get("at")
+            if not isinstance(at, (int, float)) or isinstance(at, bool):
+                continue                      # a derived poster: the build picks the moment
+            scenes = spec.get("scenes") or []
+            index = poster.get("scene", 0)
+            reveal = scenes[index].get("reveal_at") if index < len(scenes) else None
+            if not isinstance(reveal, (int, float)) or isinstance(reveal, bool):
+                auto += 1                     # reveal resolved from the clip at build time
+                continue
+            judged += 1
+            gap = round(float(reveal) - float(at), 3)
+            if 0 <= gap < MARGIN_SECONDS:
+                risks.append((f"{book}/{name}", float(at), float(reveal), gap))
+    return judged, auto, risks
+
+
 def spec_count():
     total = 0
     directory = os.path.join(REPO, "video/specs")
@@ -167,6 +208,16 @@ def main():
           f"{clean} changed without moving it")
     print(f"poster-follows-spec: {unjudged} spec(s) not changed on this branch are unjudged "
           f"here - they are judged when built, and by check_poster_from_film in the sweep")
+    judged_margin, auto_margin, risks = margin_risks()
+    print(f"poster-follows-spec: {judged_margin} spec(s) have a hand-written poster.at and a "
+          f"numeric reveal_at to measure a margin on; {auto_margin} have an auto reveal, whose "
+          f"moment is only known at build time and is not measured here")
+    for name, at, reveal, gap in risks:
+        print(f"  risk: {name} samples its poster at {at:g}s, {gap:g}s before its reveal at "
+              f"{reveal:g}s - a retime of {gap:g}s or more crosses it")
+    if risks:
+        print(f"poster-follows-spec: {len(risks)} poster(s) sit within {MARGIN_SECONDS:g}s of "
+              f"their reveal; warned, not failed")
     for line in unmapped:
         print(f"  - {line}")
     for line in problems:
