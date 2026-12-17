@@ -88,7 +88,7 @@ FPS = 5               # frames a second across the poster's window
 WIDTH = 400           # the size a poster is actually met at, so the comparison is made there
 WINDOW_CAP = 30.0
 MATCH_DB = 30.0       # a poster must match a frame of its own film at least this well
-INK_BAND = 0.05       # the tallest run of ink rows, as a fraction of the thumbnail height
+INK_BAND = 0.02       # the tallest run of ink rows, as a fraction of the thumbnail height
 CONTRAST_RATIO = 0.85 # the poster's contrast against the frame it matches: a fade is a
                       # washed-out copy of a real frame, and this is what shows it
 
