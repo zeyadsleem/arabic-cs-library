@@ -2116,9 +2116,13 @@ def gate_bidi(spec):
         narration = (scene.get("narration") or "").strip()
         if narration.startswith("\u0648"):
             problems.append(
-                f"{sid}: narration opens on a bare waw {narration[:40]!r}. A "
-                f"conjunction at the very start of a clip is where a recogniser "
-                f"mis-segments and a listener hears \u0623\u0648; start on the noun.")
+                f"{sid}: narration opens on a bare waw {narration[:40]!r}. The waw "
+                f"is a clitic, not a word, and a clip is watched alone: drop it and "
+                f"the sentence usually stands on its own (\u0648\u0641\u064a \u0627\u0644\u0635\u0641\u062d\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629 -> "
+                f"\u0641\u064a \u0627\u0644\u0635\u0641\u062d\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629, \u0648\u0645\u0639 \u0630\u0644\u0643 -> \u0645\u0639 \u0630\u0644\u0643, "
+                f"\u0648\u0645\u0627 \u064a\u0633\u062a\u062d\u0642 \u0623\u0646 \u064a\u0628\u0642\u0649 -> \u0645\u0627 \u064a\u0633\u062a\u062d\u0642 \u0623\u0646 \u064a\u0628\u0642\u0649). Rewrite the "
+                f"clause only when the drop leaves something that is not a sentence "
+                f"start; the count this gate reports is openings, not defects.")
     return problems
 
 
