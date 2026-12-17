@@ -3,7 +3,7 @@
  "book": "how-to-write-go-code",
  "title": "تنظيم الشيفرة",
  "head_left": "How to Write Go Code (كيف تكتب شيفرة)",
- "head_right": "Chapter by chapter (فصلًا فصلًا)",
+ "head_right": "Code organization (تنظيم الشيفرة)",
  "voice": {
   "name": "Achird",
   "register": "فصحى تعليمية هادئة"
