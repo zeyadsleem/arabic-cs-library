@@ -308,7 +308,7 @@
         },
         {
           "slug": "transactions-and-queries",
-          "title": "Transactions, joins, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات)",
+          "title": "Sample data, parameterised queries, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية)",
           "order": 5
         },
         {

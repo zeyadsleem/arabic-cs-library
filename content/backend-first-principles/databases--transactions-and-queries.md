@@ -1,5 +1,5 @@
 ---
-title: "Transactions, joins, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات)"
+title: "Sample data, parameterised queries, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية)"
 lang: ar
 source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=6000s"
 ---

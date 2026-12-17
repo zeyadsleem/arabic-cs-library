@@ -1,5 +1,5 @@
 ---
-title: "Transactions, joins, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات)"
+title: "Sample data, parameterised queries, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية)"
 ---
 
 ## Fill the database before you build on it (املأ القاعدة قبل أن تبني عليها)

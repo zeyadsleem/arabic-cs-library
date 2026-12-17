@@ -444,7 +444,7 @@
         },
         {
           "slug": "transactions-and-queries",
-          "titleEn": "Transactions, joins, pagination and filtering",
+          "titleEn": "Sample data, parameterised queries, pagination and filtering",
           "start": 6000,
           "end": 7400,
           "code": true
