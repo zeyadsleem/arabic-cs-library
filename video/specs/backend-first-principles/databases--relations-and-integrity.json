@@ -11,8 +11,7 @@
   1080
  ],
  "poster": {
-  "scene": 0,
-  "at": 5.087
+  "scene": 0
  },
  "version": 1,
  "id": "backend-first-principles/databases/relations-and-integrity",
@@ -48,7 +47,7 @@
     }
    ],
    "reveal_at": "auto",
-   "duration": 18,
+   "duration": 10.45,
    "narration": "لماذا يوضع الملف الشخصي في جدول آخر؟ لأن بياناته كثيرة وتتغيّر كثيرًا، فتضخّم جدول المستخدمين."
   },
   {
@@ -67,7 +66,7 @@
     "وأعمدة قابلة للفراغ لمن لم يكتب نبذة"
    ],
    "reveal_at": "auto",
-   "duration": 17,
+   "duration": 10.24,
    "narration": "فيُفصل الجدول، ويُربط بعلاقة واحد بواحد. ونستعمل معرّف المستخدم مفتاحًا، فلا نكرّر المعرّف."
   },
   {
@@ -86,7 +85,7 @@
     "فلا يوجد مشروع بلا مالك موجود"
    ],
    "reveal_at": "auto",
-   "duration": 18,
+   "duration": 11.8,
    "narration": "ثم المفتاح الأجنبي: فلا يوجد مشروع بلا مالك موجود. ويحدّد المؤلف سلوك الحذف: أن يُمنع، أو أن تُحذف الصفوف معه."
   },
   {
@@ -105,7 +104,7 @@
     "والقيد في القاعدة يسري على كل من يكتب"
    ],
    "reveal_at": "auto",
-   "duration": 15,
+   "duration": 9.92,
    "narration": "لأن الشيفرة يمكن أن تُتجاوز بسكربت أو إصلاح طارئ. أما القيد في القاعدة فيسري على كل من يكتب."
   },
   {
@@ -113,15 +112,15 @@
    "id": "backend-first-principles-databases-relations-and-integrity-p05",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
-   "title_en": "Transactions, joins, pagination and filtering",
-   "title": "بيانات تجريبية واستعلامات تُكتب ببارامترات",
+   "title_en": "Sample data, parameterised queries, pagination and filtering",
+   "title": "بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية",
    "title_px": 68,
    "byline": "القسم التالي: بيانات تجريبية واستعلامات تُكتب ببارامترات",
    "url": "/book/backend-first-principles/databases/transactions-and-queries/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "reveal_at": 0,
-   "duration": 12,
-   "narration": "وفي القسم التالي نملأ القاعدة ببيانات تجريبية ونكتب الاستعلامات."
+   "duration": 7.58,
+   "narration": "في القسم التالي نملأ القاعدة ببيانات تجريبية ونكتب الاستعلامات."
   }
  ]
 }

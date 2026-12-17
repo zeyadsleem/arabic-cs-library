@@ -173,12 +173,12 @@
     },
     "/book/backend-first-principles/databases/relations-and-integrity/": {
       "label": "الفيديو الثاني عشر · العلاقات وسلامة المراجع",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--relations-and-integrity-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--relations-and-integrity-v3.mp4",
       "poster": "/media/backend-first-principles/databases--relations-and-integrity-poster.jpg",
       "captions": "/media/backend-first-principles/databases--relations-and-integrity.ar.vtt",
-      "duration": "0:57",
-      "bytes": 1820282,
-      "sha256": "259cbd4a361352cf4e693197c429bf885ac697a8384d0a0b42cf47ae7d58984f",
+      "duration": "0:50",
+      "bytes": 1572755,
+      "sha256": "f2fdab887dd84acc2f2bafafb76d452adfb3982d26651387831c15fc9bff64d2",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/databases/schema-and-constraints/": {
@@ -193,12 +193,12 @@
     },
     "/book/backend-first-principles/databases/transactions-and-queries/": {
       "label": "الفيديو الثاني عشر · بيانات تجريبية واستعلامات تُكتب ببارامترات",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--transactions-and-queries-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--transactions-and-queries-v3.mp4",
       "poster": "/media/backend-first-principles/databases--transactions-and-queries-poster.jpg",
       "captions": "/media/backend-first-principles/databases--transactions-and-queries.ar.vtt",
-      "duration": "0:55",
-      "bytes": 1622834,
-      "sha256": "43db34339753411d6d2c3b764ae88b106cea9444402e70c56ed7abed882ed1d6",
+      "duration": "1:00",
+      "bytes": 1696465,
+      "sha256": "7b21f4f4a57cf6f6ef14eda7d474a3fda0f8fbd1b6f5bd14bf6cd74c6271d206",
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/devops/index/": {

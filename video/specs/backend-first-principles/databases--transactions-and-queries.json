@@ -11,12 +11,11 @@
   1080
  ],
  "poster": {
-  "scene": 0,
-  "at": 2.428
+  "scene": 0
  },
  "version": 1,
  "id": "backend-first-principles/databases/transactions-and-queries",
- "title": "Transactions, joins, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات)",
+ "title": "Sample data, parameterised queries, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية)",
  "head_right": "Chapter twelve · Databases (الفصل الثاني عشر)",
  "provenance": {
   "page": "content/backend-first-principles/databases--transactions-and-queries.md",
@@ -28,8 +27,8 @@
    "id": "backend-first-principles-databases-transactions-and-queries-p01",
    "eyebrow": "الفصل الثاني عشر · قواعد البيانات",
    "eyebrow_en": "Chapter twelve · Databases",
-   "title": "بيانات تجريبية واستعلامات تُكتب ببارامترات",
-   "title_en": "Transactions, joins, pagination and filtering",
+   "title": "بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية",
+   "title_en": "Sample data, parameterised queries, pagination and filtering",
    "title_px": 68,
    "byline": "المؤلف Sriniously · ترجمة المكتبة العربية لعلوم الحاسوب",
    "lede": "املأ القاعدة قبل أن تبني عليها",
@@ -48,7 +47,7 @@
     }
    ],
    "reveal_at": "auto",
-   "duration": 20,
+   "duration": 14.09,
    "narration": "قبل أن تكتب واجهة، تحتاج بيانات تُجرّب عليها. والطريقة التي يعرضها المؤلف: ترحيل خاص بالبيانات التجريبية، لا إدخال يدوي في أداة رسومية."
   },
   {
@@ -67,7 +66,7 @@
     "فتبني بها صفوفًا في الخطوة التالية"
    ],
    "reveal_at": "auto",
-   "duration": 17,
+   "duration": 12.28,
    "narration": "فالترحيل يزرع الصفوف، ويُعيد المعرّفات والبريد بعد الإدخال. فتستطيع أن تبني بها صفوفًا في جدول آخر، بدلًا من البحث عنها مرة أخرى."
   },
   {
@@ -86,8 +85,8 @@
     "ودع المكتبة تتولى التهريب"
    ],
    "reveal_at": "auto",
-   "duration": 16,
-   "narration": "وفي بناء الاستعلامات قاعدة تحمي من الحقن: لا تلصق قيمة العميل في نصّ الاستعلام. مرّرها بارامتر، ودع المكتبة تتولى التهريب."
+   "duration": 12.68,
+   "narration": "في بناء الاستعلامات قاعدة تحمي من الحقن: لا تلصق قيمة العميل في نصّ الاستعلام. مرّرها بارامتر، ودع المكتبة تتولى التهريب."
   },
   {
    "template": "takeaway",
@@ -105,8 +104,8 @@
     "وتقطيع إلى صفحات"
    ],
    "reveal_at": "auto",
-   "duration": 15,
-   "narration": "والاستعلام نفسه فيه تصفية بحرف البداية، وترتيب، وتقطيع إلى صفحات. وهي الأشياء الثلاثة التي تحتاجها كل واجهة قائمة."
+   "duration": 12.4,
+   "narration": "الاستعلام نفسه فيه تصفية بحرف البداية، وترتيب، وتقطيع إلى صفحات. وهي الأشياء الثلاثة التي تحتاجها كل واجهة قائمة."
   },
   {
    "template": "closing",
@@ -120,8 +119,8 @@
    "url": "/book/backend-first-principles/databases/indexes-and-performance/",
    "note": "هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)",
    "reveal_at": 0,
-   "duration": 12,
-   "narration": "وفي القسم التالي نسأل: ماذا حين تكثر الصفوف وتصير القراءة هي المشكلة؟"
+   "duration": 8.86,
+   "narration": "في القسم التالي نسأل: ماذا حين تكثر الصفوف وتصير القراءة هي المشكلة؟"
   }
  ]
 }
