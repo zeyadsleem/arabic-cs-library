@@ -3422,13 +3422,13 @@
     },
     "/book/mit-6100l/lecture-19/index/": {
       "label": "الفيديو التاسع عشر · المحاضرة 19: الوراثة (Inheritance)",
-      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-19--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mit-6100l--lecture-19--index-v3.mp4",
       "poster": "/media/mit-6100l/lecture-19--index-poster.jpg",
       "captions": "/media/mit-6100l/lecture-19--index.ar.vtt",
-      "duration": "2:21",
-      "bytes": 4122538,
-      "sha256": "d65c62a2b17a86348608ba1b48ffe9c9c7bb9c0e713536f501000f8b433707ee",
-      "added": "2026-12-13"
+      "duration": "2:51",
+      "bytes": 4789592,
+      "sha256": "578c42202d853ff123a9e4b7a0053b2051911b65d52bbcaf51fe73d80070d8d7",
+      "added": "2026-12-17"
     },
     "/book/mit-6100l/lecture-20/index/": {
       "label": "الفيديو العشرون · المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
