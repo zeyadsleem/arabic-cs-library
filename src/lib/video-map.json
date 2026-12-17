@@ -2151,12 +2151,12 @@
     },
     "/book/ocaml-cs3110/intro/index/": {
       "label": "الفيديو الأول · مقدّمة: برمجة أفضل بلغة OCaml",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ocaml-cs3110-intro-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ocaml-cs3110-intro-v2-lufs1.mp4",
       "poster": "/media/ocaml-cs3110/intro--index-poster.jpg",
       "captions": "/media/ocaml-cs3110/intro--index.ar.vtt",
       "duration": "3:50",
-      "bytes": 5560087,
-      "sha256": "705beae732f40cf993817bfda0f627354dcd1b14c54730a069e0ffe37a53a444",
+      "bytes": 5527109,
+      "sha256": "db6221826275670986ad2c958a9a673a0b2875888085d2b7e13756746743a689",
       "added": "2026-12-12",
       "appended": "2026-12-14"
     },
@@ -2182,12 +2182,12 @@
     },
     "/book/open-workbook-cryptology/ch01/index/": {
       "label": "الفيديو الأول · مقدّمات: من شيفرة قيصر إلى القرص الواحد",
-      "src": "https://archive.org/download/arabic-cs-library-videos/open-workbook-cryptology-ch01-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/open-workbook-cryptology-ch01-v2-lufs1.mp4",
       "poster": "/media/open-workbook-cryptology/ch01--index-poster.jpg",
       "captions": "/media/open-workbook-cryptology/ch01--index.ar.vtt",
       "duration": "3:25",
-      "bytes": 5323569,
-      "sha256": "266368f5726a65cb57d6cc5605368b4484b82f68d34ed87d4043f66c56b03d0c",
+      "bytes": 5291736,
+      "sha256": "9dd0cb70e039fa8d4c79478d7df19e6159e1c86c449523c0739bccd6ea46e134",
       "added": "2026-12-12",
       "appended": "2026-12-14"
     },
@@ -2202,12 +2202,12 @@
     },
     "/book/ostep/cpu-intro/index/": {
       "label": "الفيديو الرابع · التجريد: العملية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep-cpu-intro.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep-cpu-intro-lufs1.mp4",
       "poster": "/media/ostep/cpu-intro--index-poster.jpg",
       "captions": "/media/ostep/cpu-intro--index.ar.vtt",
       "duration": "6:24",
-      "bytes": 8124111,
-      "sha256": "3f68361c3d3a001081a01f073da34fcf2b775dad052967cbecd0b23ecbc1184a",
+      "bytes": 8108625,
+      "sha256": "8869fac6294ab343b74e2cddd2cbc379ab1bc8a528ddc57e1c0fafe0784e49dc",
       "added": "2026-12-12",
       "appended": "2026-12-14"
     },
@@ -2372,12 +2372,12 @@
     },
     "/book/ostep/file-intro/index/": {
       "label": "الفيديو التاسع والثلاثون · استراحة: الملفات والأدلّة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-intro--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--file-intro--index-lufs1.mp4",
       "poster": "/media/ostep/file-intro--index-poster.jpg",
       "captions": "/media/ostep/file-intro--index.ar.vtt",
       "duration": "2:18",
-      "bytes": 3527268,
-      "sha256": "3aa9730d92cbb596f5036e7cd2cd80b49fa7ae26d82c971616bf2f8ebb501c35",
+      "bytes": 3510764,
+      "sha256": "e651933ea0e0be90dc5288456f3f6c46230d1a70629bd00a03c8947b3fc43adb",
       "added": "2026-12-14"
     },
     "/book/ostep/file-raid/index/": {
@@ -2562,12 +2562,12 @@
     },
     "/book/ostep/vm-paging/index/": {
       "label": "الفيديو الثامن عشر · مقدمة في الترقيم الصفحي",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-paging--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--vm-paging--index-v2-lufs1.mp4",
       "poster": "/media/ostep/vm-paging--index-poster.jpg",
       "captions": "/media/ostep/vm-paging--index.ar.vtt",
       "duration": "2:33",
-      "bytes": 4148044,
-      "sha256": "0038efd69f188a6dd16fcefa55f6dd20581fbf8145e4aee31b0d3cab52590909",
+      "bytes": 4125868,
+      "sha256": "f58f6ff9968c2ce23fa32fab474025f3fcd43d1b0477e0e6dafbc609e581430e",
       "added": "2026-12-14"
     },
     "/book/ostep/vm-segmentation/index/": {
@@ -2582,12 +2582,12 @@
     },
     "/book/ostep/vm-tlbs/index/": {
       "label": "الفيديو التاسع عشر · ترجمات أسرع عبر مخازن الترجمة المؤقتة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-tlbs--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep--vm-tlbs--index-lufs1.mp4",
       "poster": "/media/ostep/vm-tlbs--index-poster.jpg",
       "captions": "/media/ostep/vm-tlbs--index.ar.vtt",
       "duration": "2:19",
-      "bytes": 3905119,
-      "sha256": "f87f004e95722ea9f3f73eb64263799ee6404719fbbd11cf41c6c2da32729340",
+      "bytes": 3876667,
+      "sha256": "3de8183b190f09af12393833f55a7dc8e9263b482b1f3a856fbc34bcfd22f6b8",
       "added": "2026-12-14"
     },
     "/book/patterns-dev/vanilla/bundle-splitting/": {
@@ -2735,12 +2735,12 @@
     },
     "/book/sicp/c1-building-abstractions-with-procedures/index/": {
       "label": "الفيديو الأول · عناصر البرمجة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/sicp-c1-building-abstractions-with-procedures--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp-c1-building-abstractions-with-procedures--index-v2-lufs1.mp4",
       "poster": "/media/sicp/c1-building-abstractions-with-procedures--index-poster.jpg",
       "captions": "/media/sicp/c1-building-abstractions-with-procedures--index.ar.vtt",
       "duration": "5:13",
-      "bytes": 10191094,
-      "sha256": "2dc7235477603b3d0a182ce733cc3a4dfad7b7cf0e0d3056893f01c765090ced",
+      "bytes": 10157607,
+      "sha256": "e6ebf5b8a8ce78b0654fbae4479bc458b038ab6cd527a3fa6a1441feb9805fc6",
       "added": "2026-12-12",
       "appended": "2026-12-14"
     },
