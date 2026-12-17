@@ -2263,7 +2263,8 @@
       "en": "token",
       "ar": "رمز",
       "firstPage": "c2-depth--index",
-      "firstSection": "strtok وstrtok_r {#_strtok_strtok_r}"
+      "firstSection": "strtok وstrtok_r {#_strtok_strtok_r}",
+      "note": "kept as رمز deliberately: this book glosses no symbol, so رموز is unambiguous here and making the word uniform would be churn"
     },
     {
       "en": "transfer rate",

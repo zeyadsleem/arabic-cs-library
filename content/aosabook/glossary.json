@@ -6307,7 +6307,8 @@
       "en": "tokens",
       "ar": "رموز",
       "firstPage": "v1-telepathy--index",
-      "firstSection": "20.2.3"
+      "firstSection": "20.2.3",
+      "note": "not a lexical token: this is the Avatars interface credential field in v1-telepathy, so the library word وحدة لفظية does not apply and the row stays رموز"
     },
     {
       "en": "toolkit",
