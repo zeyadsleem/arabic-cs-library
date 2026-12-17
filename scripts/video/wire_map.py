@@ -16,6 +16,21 @@ must resolve to a non-empty file under static/; if one does not, the tool refuse
 to write and names it. Fail closed: a map written with a dangling caption renders
 as a page with no captions and no poster, and nothing downstream has failed on it
 until a reader notices.
+
+A row is only ever moved forward, and a proposal older than what the page already
+carries is not a fault: the row is right and the worklist row is stale. The tool
+says "already wired to something newer", counts it, prints the count once, and
+leaves the map alone - nothing to fix, nothing to ask a human about. On 17 Dec the
+worklist named the plain originals for four pages whose map rows already carried
+the newer -lufs1 loudness-normalised objects, three days younger; without this the
+tool repointed all four backwards and the site would have served the quiet files
+again with every gate green. The age comes from the archive's own mtime, not from
+the worklist row, because the row is what is in question.
+
+A stale row is a worklist defect and never a map defect: do not "fix" the map to
+agree with it. The marker follows the change too - "repointed" is set only when the
+src actually moves, because a marker on a row the tool did not touch is a claim the
+next reader has to disprove.
 """
 import csv, glob, json, os, sys
 
@@ -36,7 +51,7 @@ def archive_index():
         if isinstance(files, dict):
             files = files.get("files", files)
         for f in files:
-            idx[f["name"]] = (item, int(f.get("size") or 0))
+            idx[f["name"]] = (item, int(f.get("size") or 0), int(f.get("mtime") or 0))
     return idx
 
 
@@ -113,6 +128,7 @@ def main(argv):
     videos = vmap["videos"]
     idx = archive_index()
     added = 0
+    stale = []
     for r in rows:
         if r["gated"] != "yes":
             print(f"skip (not gated): {r['file_name']}")
@@ -125,7 +141,7 @@ def main(argv):
         if not hit:
             print(f"skip (not at the archive yet): {r['file_name']}")
             continue
-        item, size = hit
+        item, size, mtime = hit
         if size and int(r["bytes"]) != size:
             print(f"skip (archive object is a different encode: {size} B vs {r['bytes']} B): {r['file_name']}")
             continue
@@ -150,11 +166,40 @@ def main(argv):
             "added": old.get("added") or r.get("added") or "2026-12-16",
         }
         if old:
-            entry["repointed"] = "2026-12-16"
+            # A row is only ever moved forward. The worklist names the file it
+            # uploaded, and a worklist row can be older than the object the map
+            # already carries: on 17 Dec this tool repointed four rows from the
+            # newer -lufs1 loudness-normalised objects back to the plain originals
+            # three days older, and the map would have served the quiet files
+            # again with nothing failing. Age comes from the archive's own mtime,
+            # not from the row, because the row is what is in question.
+            was = (old.get("src") or "").rsplit("/", 1)[-1]
+            if was and was != r["file_name"] and was in idx:
+                was_mtime = idx[was][2]
+                if mtime and was_mtime and mtime < was_mtime:
+                    # The row is right and the proposal is old. Nothing is broken,
+                    # nothing needs a human, and the map is left alone. Counted,
+                    # because the number is how a worklist that stopped proposing
+                    # stale objects would be noticed.
+                    stale.append((key, r["file_name"], mtime, was, was_mtime))
+                    print(f"already wired to something newer {key}  "
+                          f"({was} is {was_mtime - mtime}s newer than {r['file_name']})")
+                    continue
+            if old.get("src") == entry["src"] and all(
+                    old.get(k) == entry[k] for k in ("label", "poster", "captions",
+                                                     "duration", "bytes", "sha256")):
+                # Nothing to do, and nothing to mark: a marker on a row the tool
+                # did not change is a lie the next reader has to disprove.
+                print(f"already wired {key}")
+                continue
+            if old.get("src") != entry["src"]:
+                entry["repointed"] = "2026-12-16"
         state = "update" if key in videos else "add"
         videos[key] = entry
         added += 1
         print(f"{state} {key}  {entry['duration']}  {entry['label'][:50]}")
+    if stale:
+        print(f"{len(stale)} row(s) already wired to something newer, left alone.")
     print(f"{added} row(s) {'written' if write else 'would be written (dry run)'}")
     if write:
         repo = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -165,7 +210,17 @@ def main(argv):
                 print(f"  {where}  ->  {target}")
             print("place the missing files, or fix the row, then run again. Nothing was written.")
             return 2
-        json.dump(vmap, open(MAP, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+        if not added:
+            # A run that changed nothing must leave the file alone: a rewrite that
+            # only drops the trailing newline is a diff someone has to read and
+            # dismiss before they can see the change that matters.
+            print("map unchanged")
+            return 0
+        raw = open(MAP, encoding="utf-8").read()
+        with open(MAP, "w", encoding="utf-8") as fh:
+            json.dump(vmap, fh, ensure_ascii=False, indent=2)
+            if raw.endswith("\n"):
+                fh.write("\n")
         print("map written")
     return 0
 
