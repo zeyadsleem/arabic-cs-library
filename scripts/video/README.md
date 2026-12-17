@@ -438,6 +438,32 @@ font file, or a different Chrome:
 rm -rf <out>/work/png <out>/work/seg-*.mp4
 ```
 
+### The interrupted mux: a film that is quietly wrong and passes every gate
+
+A mux killed between the audio raise and the rename leaves three files: an mp4 at the
+final path, and `<video>.raise.mp4` and `<video>.part.mp4` beside it. The mp4 at the
+final path is the pre-raise file. It measures about **0.2 dB quiet**, it plays, and it
+**passes all six gates** - render, media, audio, cuts, poster, captions - because every
+one of them is asking a question the wrong file still answers.
+
+The build refuses to resume from that state and prints the recovery, rather than
+carrying on: `--stage mux` exits with "left by an interrupted mux" and names the three
+files. The recovery is to delete all three and resume from the segments, which are
+already built:
+
+```
+rm <out>/<stem>.mp4 <out>/<stem>.mp4.raise.mp4 <out>/<stem>.mp4.part.mp4
+python3 scripts/video/build.py --spec <spec> --out <out> --audio-dir <dir> --stage mux --resume
+```
+
+That re-muxes from the finished segments in about thirteen seconds. Twice now the
+alternative - resuming, or trusting the mp4 because the gates were green - cost a
+rebuild that began by debugging a poster or a level somewhere else entirely.
+
+The general shape, worth recognising in any stage: **a leftover file that a check does
+not look at is worse than a missing one.** A missing file fails loudly; a stale one
+answers every question with yesterday's answer.
+
 Staged clips under `work/clips/` and the narration WAVs can stay.
 
 Third, two shapes that used to pass every gate while the video was wrong, both
