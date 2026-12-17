@@ -5025,6 +5025,16 @@
       "bytes": 2181450,
       "sha256": "026d3724066d23f1faf52729014d3a3edde770253e5e3e26cec29900bcbd7ee2",
       "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-avl-trees/": {
+      "label": "الفصل السابع · الجزء السادس · أشجار AVL",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-avl-trees.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-avl-trees-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-avl-trees.ar.vtt",
+      "duration": "1:27",
+      "bytes": 2169586,
+      "sha256": "8a29f599cabf3f71cc4edc7fddfd8e704e595ecae25891ccbb612f6731f3965c",
+      "added": "2026-12-17"
     }
   }
 }
