@@ -2,21 +2,28 @@
 # -*- coding: utf-8 -*-
 """Take the poster for a clip that has no spec, at a documented instant.
 
-Most posters come from the spec: the frame a beat past the poster scene's own
-reveal (reveal + 0.6 s), and 1.5 s when that scene reveals nothing. A clip wired
-from the archive with no spec in video/specs has neither, so the instant has to
-be decided rather than read, and a decision that lives in someone's memory is not
-a rule.
+Most posters come from the spec: the frame before the poster scene's own reveal,
+max(0.5, reveal - POSTER_SETTLE) with POSTER_SETTLE = 0.6, and 1.5 s when that
+scene reveals nothing. A clip wired from the archive with no spec in video/specs
+has neither, so the instant has to be decided rather than read, and a decision
+that lives in someone's memory is not a rule.
 
-THE RULE: start at 3.0 s, then prove it. Run
-`python3 scripts/video/check_posters.py --only <page>`; that gate prints the poster
-scene's own reveal, and a frame taken before reveal + 0.6 s is re-taken past it.
-Not 1.5 s: the three mathematics chapter overviews sampled on 14 Dec 2026 all show
-an empty statistics column at 1.5 s, which is the pre-reveal poster this pipeline
-has already shipped ten of. And not 3.0 s as a promise either: chapter 3 (reveal
-2.496) and chapter 4 (reveal 2.471) passed at 3.0 s, chapter 2 did not, because its
-statistics column counts up and its revealed state is at 5.712, so its poster is
-taken at 6.4 s.
+THE RULE: start at 1.5 s, then prove it. The poster is the frame BEFORE the
+reveal, ruled on 17 Dec 2026 by looking at both card states at both sizes: the
+reveal adds text, text does not survive the reduction to a thumbnail, and a
+poster taken past the reveal shows the finished card as grey lines under a title
+that still reads.
+
+This script used to say the opposite - start at 3.0 s and re-take anything taken
+before reveal + 0.6 s - which was the convention until it was inverted. A worker
+reaching for this tool with that advice would have produced exactly the posters
+the pipeline spent the afternoon removing. Run
+`python3 scripts/video/check_posters.py --only <page>` after taking one: it now
+fails a poster that sits at or after its reveal.
+
+1.5 s is the floor for a scene that reveals nothing, and it is what the build
+uses. For a card whose reveal is late, the frame before it is the better one and
+the check will say so.
 
 A frame taken here is looked at before it is committed, whatever the gate says.
 
@@ -31,8 +38,8 @@ import os
 import subprocess
 import sys
 
-AT = 3.0
-WHY = "3.0 s: at 1.5 s a chapter overview's statistics column has not arrived yet"
+AT = 1.5
+WHY = ("1.5 s: the frame before the reveal, which is the frame that survives a thumbnail")
 
 
 def main(argv=None):

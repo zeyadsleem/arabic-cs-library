@@ -1,24 +1,29 @@
 # -*- coding: utf-8 -*-
-"""Check that every wired poster shows the revealed state of its first card.
+"""Check that every wired poster shows the card BEFORE its reveal.
 
 A poster is the frame a reader sees before pressing play, and a card with a
-reveal holds its second half back until the voice reaches it. Ten shipped
-posters turned out to be sampled before that moment, showing a card with its
-stats column or its item list missing: the spec's poster.at looked reasonable
-and the audio is what decides the reveal, so nothing static could see it.
+reveal holds its second half back until the voice reaches it. The poster is the
+first state, ruled on 17 Dec 2026 by looking at both states at both sizes: the
+reveal adds text, text does not survive the reduction to a thumbnail, and a
+poster taken at or after the reveal shows the finished card as grey lines under a
+title that still reads.
+
+This check used to say the opposite - it failed a pre-reveal poster and its
+--retake wrote one from the revealed state. That direction shipped twenty late
+posters before it was caught, so the words matter here as much as the pixels.
 
 The check compares the delivered poster with both rendered states of the poster
-scene and counts pixels that differ. Measured on the ten: a post-reveal poster
-differs from the revealed card by 8 to 20 pixels at 240x135 and from the
-pre-reveal card by 150 to 800; a pre-reveal poster is the other way round. The
-gap is wide enough to call a defect rather than a judgement.
+scene and counts pixels that differ. A post-reveal poster differs from the
+revealed card by 8 to 20 pixels at 240x135 and from the pre-reveal card by 150 to
+800; a pre-reveal poster is the other way round. The gap is wide enough to call a
+defect rather than a judgement.
 
 Run from the repo root:
     python3 -m scripts.video.check_posters                 # report
     python3 -m scripts.video.check_posters --retake         # re-take what fails
     python3 -m scripts.video.check_posters --only /book/aosabook/v1-asterisk/index/
 
-Exit status: 1 when any poster is pre-reveal, 0 otherwise. Needs Chrome.
+Exit status: 1 when any poster is at or after its reveal, 0 otherwise. Needs Chrome.
 """
 
 from __future__ import annotations
@@ -48,7 +53,11 @@ SIZE = (240, 135)
 DIFF = 20            # a pixel counts as different above this grey-level gap
 REVEAL_MIN = 25      # pixels differing from the revealed card, at most
 PRE_MIN = 100        # pixels differing from the pre-reveal card, at least
-SETTLE = 0.5         # seconds past the reveal to take the poster
+SETTLE = 0.5         # seconds before the reveal to take the poster (floor)
+try:
+    from scripts.video.assemble import POSTER_SETTLE
+except Exception:      # the build is not importable here; keep the same number
+    POSTER_SETTLE = 0.6
 
 
 def key_for_page(page):
@@ -183,19 +192,33 @@ def retake(entry, spec, poster, work, log):
         A, B, source = first[1], far[1], "the video's own states"
         hit = far
     t, png = hit
-    pick = next(((tt, pp) for tt, pp in sampled if tt >= t + SETTLE), (t, png))
+    # The poster is the frame BEFORE the reveal, so walk back from it rather than
+    # forward: the last sampled frame at or before reveal - POSTER_SETTLE, and
+    # never earlier than the floor the build uses for a scene that reveals nothing.
+    want = max(SETTLE, t - POSTER_SETTLE)
+    pick = next(((tt, pp) for tt, pp in reversed(sampled) if tt <= want), (t, png))
     tmp = os.path.join(work, "poster.jpg")
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", pick[1], "-q:v", "2", tmp], check=True)
     pa, pb = diff_count(tmp, A), diff_count(tmp, B)
-    # The bar is "much closer to the revealed card than to the pre-reveal one",
+    # The bar is "much closer to the pre-reveal card than to the revealed one",
     # not an absolute number: a frame taken from the video carries its encoding
     # noise and the progress bar, which the rendered card does not.
-    ok = (pa is not None and pb is not None and pa >= PRE_MIN
-          and pb <= max(REVEAL_MIN, pa * 0.25))
+    ok = (pa is not None and pb is not None and pb >= PRE_MIN
+          and pa <= max(REVEAL_MIN, pb * 0.25))
     if not ok:
         return f"verify failed (A {pa}, B {pb})", {"source": source}
     shutil.copyfile(tmp, poster)
-    return f"re-taken from {source}", {"at": pick[0], "poster_vs_a": pa, "poster_vs_b": pb}
+    # Read the file that was actually written back and compare that, because a
+    # rewrite tool that reports success without looking at its own output is how
+    # the late posters happened in the first place.
+    back_a, back_b = diff_count(poster, A), diff_count(poster, B)
+    if back_a is None or back_b is None or back_b < PRE_MIN:
+        return (f"wrote a frame that does not read as pre-reveal "
+                f"(A {back_a}, B {back_b})"), {"source": source}
+    return (f"re-taken from {source}: frame at {pick[0]:.2f}s, wanted at or before "
+            f"{want:.2f}s, A {back_a} B {back_b}"), {
+                "at": pick[0], "wanted_at": round(want, 3),
+                "poster_vs_a": back_a, "poster_vs_b": back_b}
 
 
 def main():
@@ -224,7 +247,14 @@ def main():
         v = verdict(diff_count(A, B), pa, pb)
         row = {"key": key, "at": (spec.get("poster") or {}).get("at"),
                "verdict": v, "poster_vs_a": pa, "poster_vs_b": pb}
-        if v == "PRE-REVEAL":
+        if v.upper() == "PRE-REVEAL":
+            # pre-reveal is what the rule asks for: it is the pass, not the fault
+            rows.append(row)
+            if not args.json:
+                print(f"{row['verdict']:22} at={row['at']} {key}  (pre-reveal, the rule)",
+                      flush=True)
+            continue
+        if v.upper() == "POST-REVEAL":
             if args.retake:
                 status, info = retake(entry, spec, poster, work, row)
                 row.update({"retake": status, **info})
@@ -240,7 +270,8 @@ def main():
                      if row.get("retake") else ""), flush=True)
     if args.json:
         print(json.dumps(rows, ensure_ascii=False, indent=1))
-    print(f"{len(rows)} poster(s) checked, {bad} needing a re-take", flush=True)
+    print(f"{len(rows)} poster(s) checked, {bad} at or after their reveal and needing a "
+          f"re-take; a poster that is pre-reveal passes, which is the rule", flush=True)
     return 1 if bad else 0
 
 
