@@ -1643,3 +1643,28 @@ the tree. The happy path still publishes 34/34 and 21/21.
 
 That is the rule the other build steps should follow: answer a missing input with a refusal, not
 with a partial result. `ensure-strict-base` already does.
+
+## A committed poster could stop following the spec that produces it, and nothing said so
+
+The build's poster gate judges the poster it has just cut from the film, and
+`check_poster_pre_reveal.py` judges a numeric `poster.at` against a numeric `reveal_at`. Neither
+sees the case that matters after a build: the spec is edited, the film is not rebuilt, and the
+poster committed for that page is now the poster of a different film. `check_poster_from_film.py`
+would catch it, but it needs the film, and the repo carries the poster, not the film.
+
+`scripts/video/check_poster_follows_spec.py` closes that from git alone. For every spec that
+changed since the deployed source tip it compares the poster inputs — every scene's duration,
+the poster block, and the poster scene's own `reveal_at` — and requires the committed poster file
+for that page to have changed in the same branch. A spec that changed without moving those inputs
+(narration wording, a card item, a note) is counted as judged-and-clean, not skipped.
+
+What it does not judge, and prints rather than passing: the 462 specs that did not change on the
+branch. Their posters were judged when they were built and are judged again by
+`check_poster_from_film.py` in the sweep, which reads films; this reads git. A spec whose page has
+no row yet is named as unmapped rather than counted clean, because there is no committed poster to
+compare.
+
+Measured on 17 Dec: a branch that moved one duration without touching its poster exits 1 and names
+both files; the same change with the poster also changed exits 0; a narration-only change exits 0
+and is counted as changed-without-moving-it; a clean branch reports 0 judged and names the rest as
+unjudged.
