@@ -5005,6 +5005,16 @@
       "bytes": 2227913,
       "sha256": "5f2fe53806b99f0c0d989eae877c0d3647264288a23da4fb834fbfcfa6f6be11",
       "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-strings-of-matched-brackets/": {
+      "label": "الفصل السابع · الجزء الثاني · سلاسل الأقواس المتوافقة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-strings-of-matched-brackets.mp4",
+      "poster": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-strings-of-matched-brackets-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch07-recursive-data-types--sec-strings-of-matched-brackets.ar.vtt",
+      "duration": "1:41",
+      "bytes": 2501448,
+      "sha256": "43369acb10cc76922e0a6994357b714f30cb5d6dde6e8fbf1c0c4a0938c136de",
+      "added": "2026-12-17"
     }
   }
 }
