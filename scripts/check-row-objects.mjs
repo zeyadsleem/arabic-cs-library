@@ -47,11 +47,19 @@ const EXEMPT = new Map([
   ['utl--si2.mp4', 'hand-made shorthand for use-the-index-luke sql-where-clause-the-equals-operator-slow-indexes-part-ii'],
 ]);
 
-const stripSuffix = (s) => s
-  .replace(/-v\d+$/, '')
-  .replace(/-[0-9a-f]{8}$/, '')
-  .replace(/-cc$/, '')
-  .replace(/-hdr\d+$/, '');
+const stripSuffix = (s) => {
+  let prev;
+  do {
+    prev = s;
+    s = s
+      .replace(/-v\d+$/, '')
+      .replace(/-[0-9a-f]{8}$/, '')
+      .replace(/-cc$/, '')
+      .replace(/-hdr\d+$/, '')
+      .replace(/-lufs\d+$/, '');
+  } while (s !== prev);
+  return s;
+};
 
 function targetsFor(page) {
   const parts = page.split('/').filter(Boolean);
