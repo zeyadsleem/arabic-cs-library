@@ -1624,3 +1624,22 @@ Three cases on 2026-12-17: ch10's two films were serving posters sampled after t
 and 9-7-1-ring-zn failed its poster gate the same way after its retime moved the reveal from
 1.6s to 1.336s. All three were fixed by removing the literal and re-muxing, because
 `poster_at` is part of the mux fingerprint.
+
+## build-tanstack answers a missing screenshot by deleting pages
+
+`scripts/build-tanstack.mjs` removed and recreated `content/<book>/` before it validated anything.
+So a lesson whose screenshot is not in `static/images/` failed validation after the directory had
+already been emptied, and the run left the tree smaller than it found it. Measured on a scratch
+worktree at 7112cad7 with `static/images/tanstack-form/form--async-validations--async-error.png`
+moved aside: exit 1, "1 lesson(s) missing or invalid", and
+`content/tanstack-form/form--async-validations.md` gone — 21 pages became 20, a 146-line deletion —
+while the exit code said only that something was wrong.
+
+The failure was honest; the damage was not. The run is now two phases: every selected book is
+validated with no writes at all, and the writes happen only when nothing is invalid. The same
+scenario now exits 1 with the same message plus "refusing before writing — content/ and the
+structure files are untouched", and the page count stays 21 with the moved image the only change in
+the tree. The happy path still publishes 34/34 and 21/21.
+
+That is the rule the other build steps should follow: answer a missing input with a refusal, not
+with a partial result. `ensure-strict-base` already does.
