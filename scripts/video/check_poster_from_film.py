@@ -235,7 +235,7 @@ def changed_posters(base=None):
     the push itself. The union is what "this change touched a poster" means in both
     situations, and neither base alone covers both.
     """
-    out = []
+    out = set()
     for spec in (f"{base}...HEAD" if base else None, "HEAD~1..HEAD"):
         if spec is None:
             continue
@@ -244,8 +244,8 @@ def changed_posters(base=None):
                                   cwd=REPO, capture_output=True, text=True).stdout
         except OSError:
             continue
-        out += [l.strip() for l in diff.splitlines() if l.strip().endswith("-poster.jpg")]
-    return sorted(set(out))
+        out |= {l.strip() for l in diff.splitlines() if l.strip()}
+    return sorted(out)
 
 
 def judge(key, row, spec, poster, work):
@@ -346,13 +346,25 @@ def main():
               f"(download included), so it is a background job rather than a push check. "
               f"The chain runs --changed.", flush=True)
 
+    touched = []
     if args.only:
         wanted = [args.only]
     elif args.changed:
         files = set(changed_posters(args.base))
-        wanted = sorted(k for k, r in videos.items()
-                        if (r.get("poster") or "").lstrip("/")
-                        and f"static/{(r.get('poster') or '').lstrip('/')}" in files)
+        # What counts as a poster is what the MAP names as one, not what ends in a
+        # suffix. Five rows name .png posters, and a filter on "-poster.jpg" let a
+        # change to any of them through unjudged: the chain printed "8 judged" for a
+        # patch that touched twelve, and eight of twelve reads like full coverage.
+        by_path = {f"static/{(r.get('poster') or '').lstrip('/')}": k
+                   for k, r in videos.items() if (r.get("poster") or "").strip()}
+        touched = sorted(f for f in files if f in by_path)
+        unnamed = sorted(f for f in files if f not in by_path)
+        wanted = sorted({by_path[f] for f in touched})
+        if unnamed:
+            print(f"poster-from-film: {len(unnamed)} file(s) under static/media are not named "
+                  f"as a poster by any row, so they are not judged here:", flush=True)
+            for f in unnamed[:10]:
+                print(f"  {f}", flush=True)
         if not wanted:
             print("poster-from-film: no poster changed on this branch, nothing to judge.")
             return 0
@@ -410,6 +422,9 @@ def main():
         print(json.dumps({"judged": judged, "failing": failing,
                           "unjudged": [{"key": k, "reason": w} for k, w in unjudged]},
                          ensure_ascii=False, indent=1))
+    if args.changed:
+        print(f"poster-from-film: {len(touched)} poster(s) changed, {len(judged)} judged. "
+              f"The two numbers have to agree.", flush=True)
     print(f"poster-from-film: {len(judged)} poster(s) judged, {len(failing)} not a usable "
           f"frame of their own film; {len(unjudged)} could not be judged. The judged count is "
           f"the coverage.",
@@ -420,6 +435,11 @@ def main():
               f"a finding:", flush=True)
         for key, why in unjudged:
             print(f"  not judged  {key}: {why}", flush=True)
+    if args.changed and len(judged) < len(touched):
+        print(f"poster gate: {len(touched) - len(judged)} changed poster(s) were NOT judged. "
+              f"A push that changes a poster and does not judge it is a coverage hole, not a "
+              f"pass; the ones it could not judge are named above.", flush=True)
+        return 1
     if not judged and not unjudged:
         return 0                  # nothing was asked for
     # A poster that cannot be judged is a skip, not a failure: a download that failed
