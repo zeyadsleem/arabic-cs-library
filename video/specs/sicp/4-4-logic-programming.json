@@ -197,6 +197,21 @@
       "id": "sicp-4-4-p10",
       "narration": "نهاية الفصل الرابع. رأينا مقيّمًا يقيّم، ومقيّمًا يؤجّل، ومقيّمًا يبحث، ومقيّمًا يستنتج. كلها نفس القلب بقواعد مختلفة. في الفصل الخامس ننزل درجة: كيف ننفّذ هذا كله بآلة، بسجلات ومسارات، بلا سحر.",
       "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "sicp-4-4-p11",
+      "eyebrow": "من البداية",
+      "eyebrow_en": "From the start",
+      "title": "بناء التجريدات بالإجراءات",
+      "title_en": "Building Abstractions with Procedures",
+      "title_px": 78,
+      "byline": "الفصل الأول · بناء التجريدات بالإجراءات",
+      "url": "/book/sicp/c1-building-abstractions-with-procedures/index/",
+      "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
+      "narration": "هذه آخر صفحة في الكتاب. ومن أراد أن يبدأه من أوله، فليبدأ من الفصل الأول: بناء التجريدات بالإجراءات.",
+      "reveal_at": "auto",
+      "duration": 12
     }
   ],
   "provenance": {
