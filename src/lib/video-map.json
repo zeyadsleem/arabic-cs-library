@@ -4853,6 +4853,66 @@
       "bytes": 5932976,
       "sha256": "00d3863861f1c92d3c068b05643c823f61798db3eabeaebbd9d97e9f81ba86a3",
       "added": "2026-12-12"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-a-familiar-example/": {
+      "label": "الفصل الخامس · الجزء الثالث · مثال مألوف",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-a-familiar-example.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-a-familiar-example-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-a-familiar-example.ar.vtt",
+      "duration": "1:29",
+      "bytes": 2086318,
+      "sha256": "b835e89f6ee32039a9c660b68aa946bec790c750c112e74579076398922bbbaa",
+      "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-a-more-challenging-example/": {
+      "label": "الفصل الخامس · الجزء السادس · مثال أعقد",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-a-more-challenging-example.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-a-more-challenging-example-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-a-more-challenging-example.ar.vtt",
+      "duration": "1:45",
+      "bytes": 2461348,
+      "sha256": "ed9b3035c484089c549b8adbb11cf2a364fcd42b07eb058f43150db81bb22c16",
+      "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-a-faulty-induction-proof/": {
+      "label": "الفصل الخامس · الجزء السابع · برهان استقرائي خاطئ",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-a-faulty-induction-proof.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-a-faulty-induction-proof-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-a-faulty-induction-proof.ar.vtt",
+      "duration": "1:31",
+      "bytes": 2128220,
+      "sha256": "6b8e4105f5a967ee56f5075476728fc8245c9eeeac9b1679639296dc34c57e3f",
+      "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-ordinary-induction/": {
+      "label": "الفصل الخامس · الجزء الثاني · الاستقراء العادي",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-ordinary-induction.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-ordinary-induction-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-ordinary-induction.ar.vtt",
+      "duration": "1:39",
+      "bytes": 2336940,
+      "sha256": "85ebeb3e9ae3cf941c2f32fbc1428c8028da62b2667f3a17b20c0d9d4888fbe1",
+      "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-fibonacci-numbers/": {
+      "label": "الفصل الخامس · الجزء التاسع · أعداد فيبوناتشي",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-fibonacci-numbers.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-fibonacci-numbers-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-fibonacci-numbers.ar.vtt",
+      "duration": "1:36",
+      "bytes": 2280540,
+      "sha256": "67f73ad0841523f27744330e0fac2fb9652fce33fc9d1b22e22b363c39ea0e28",
+      "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch05-induction/sec-products-of-primes/": {
+      "label": "الفصل الخامس · الجزء العاشر · حواصل ضرب الأعداد الأوّلية",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch05-induction--sec-products-of-primes.mp4",
+      "poster": "/media/mathematics-for-cs/ch05-induction--sec-products-of-primes-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch05-induction--sec-products-of-primes.ar.vtt",
+      "duration": "1:34",
+      "bytes": 2317054,
+      "sha256": "c19620122f8d25f4b5c1b37fa06f6b652b47ae90509ff4f0166e996fa738d916",
+      "added": "2026-12-17"
     }
   }
 }
