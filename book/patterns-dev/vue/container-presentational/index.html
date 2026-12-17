@@ -53,30 +53,30 @@
     <!-- مسوّدة لكل تمرين: practice/arabic-practice.css و practice/arabic-practice.js -->
     <link rel="stylesheet" href="../../../../practice/arabic-practice.css" />
     <script src="../../../../practice/arabic-practice.js" defer></script>
-    <link href="../../../../_app/immutable/entry/start.BpoIAwxe.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/xV2YBeEm.js" rel="modulepreload">
+    <link href="../../../../_app/immutable/entry/start.D06aG00i.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/hO6vFdnG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DcdMUM34.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/CQt8oma8.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/CSTmiHjv.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/lNhNUITf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/-UyI9lYi.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/entry/app.CWEsp7WA.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/entry/app.D2rGRyIt.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dp1pzeXC.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/DCq2H_n-.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/CiV_7_sg.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BWKjh0YE.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/0.CxvzLNkI.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/0.CspQ-Att.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Cu5AQAKG.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BDlRklM1.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DwS9Trt2.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/BG_5EBe9.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/Dy0qWICn.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DCLfoZQR.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DWGjQKjx.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/nodes/5.BX5meJzG.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/_IHG0ZUE.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/C8nVTX80.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/QZ0k87g5.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/nodes/5.jkr-2NVS.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/Bm8puPAx.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BUehK63x.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/BBWtpdJh.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/LhI-4zl1.js" rel="modulepreload">
-		<link href="../../../../_app/immutable/chunks/DuZYxPsv.js" rel="modulepreload">
+		<link href="../../../../_app/immutable/chunks/DzJCMoOF.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/kf7A_Nuf.js" rel="modulepreload">
 		<link href="../../../../_app/immutable/chunks/C_kgKJOq.js" rel="modulepreload">
 		<!--12qhfyh--><meta name="description" content="ترجمات عربية كاملة لكتب علوم الحاسوب: الخوارزميات وبنى البيانات والأنظمة والشبكات وقواعد البيانات ولغات البرمجة، تُقرأ من المتصفّح."/><!----><!--1s55fxa--><meta name="description" content="Container/Presentational Pattern (نمط الحاوية/العرضية) — Introduction (أنماط Vue)"/><!----><title>Container/Presentational Pattern (نمط الحاوية/العرضية) | أنماط تصميم تطبيقات الويب</title>
@@ -99,7 +99,7 @@
 <li><strong>المكوّنات العرضية <span class="latin-unit" dir="ltr">(presentational components)</span></strong>: مكوّنات تهتمّ بكيفية عرض البيانات للمستخدم. وفي هذا المثال، يكون ذلك بعرض قائمة صور الكلاب.</li>
 <li><strong>المكوّنات الحاوية <span class="latin-unit" dir="ltr">(container components)</span></strong>: مكوّنات تهتمّ بأيّ بيانات تُعرض للمستخدم. وفي هذا المثال، يكون ذلك بجلب صور الكلاب.</li>
 </ul>
-<p>يتعلّم جلب صور الكلاب بـ<strong>منطق التطبيق <span class="latin-unit" dir="ltr">(application logic)</span></strong>، بينما يقتصر عرض الصور على <strong>العرض <span class="latin-unit" dir="ltr">(view)</span></strong> فقط.</p>
+<p>يتعلّم جلب صور الكلاب بـ<strong>منطق التطبيق <span class="latin-unit" dir="ltr">(application logic)</span></strong>، بينما يقتصر عرض الصور على <strong>الواجهة <span class="latin-unit" dir="ltr">(view)</span></strong> فقط.</p>
 <h2 id="presentational-component-المكون-العرضي" dir="ltr">Presentational Component <bdi dir="rtl">(المكوّن العرضي)</bdi></h2>
 <p>يتلقّى المكوّن العرضي بياناته عبر الخصائص (<code>props</code>). وتتمثّل وظيفته الأساسية ببساطة في <strong>عرض البيانات التي يتلقّاها</strong> بالطريقة التي نريدها، بما في ذلك الأنماط <span class="latin-unit" dir="ltr">(styles)</span>، <em>دون تعديل</em> تلك البيانات.</p>
 <p>لننظر إلى المثال الذي يعرض صور الكلاب. وعند عرض صور الكلاب، نريد ببساطة المرور على كل صورة كلاب تمّ جلبها من الواجهة البرمجية وعرض تلك الصور. ولِفعل ذلك، يمكننا إنشاء مكوّن <code>DogImages</code> يتلقّى البيانات عبر الخصائص ويعرض ما يتلقّاه.</p>
@@ -216,7 +216,7 @@ dogs.<span class="hljs-property">value</span> = message;
 			
 			<script>
 				{
-					__sveltekit_10h5xdq = {
+					__sveltekit_1wmd3su = {
 						base: new URL("../../../..", location).pathname.slice(0, -1),
 						assets: "/arabic-cs-library"
 					};
@@ -224,8 +224,8 @@ dogs.<span class="hljs-property">value</span> = message;
 					const element = document.currentScript.parentElement;
 
 					Promise.all([
-						import("../../../../_app/immutable/entry/start.BpoIAwxe.js"),
-						import("../../../../_app/immutable/entry/app.CWEsp7WA.js")
+						import("../../../../_app/immutable/entry/start.D06aG00i.js"),
+						import("../../../../_app/immutable/entry/app.D2rGRyIt.js")
 					]).then(([kit, app]) => {
 						kit.start(app, element, {
 							node_ids: [0, 5],
