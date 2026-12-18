@@ -23,6 +23,12 @@
 // should not be trusted with the library. `--tsv` prints one row per finding.
 //
 // Report mode: exit status is 0 whatever it finds.
+//
+// `--baseline PATH` turns the report into a gate that can only fail on something new.
+// The TSV holds spec#scene and the destination key of every finding a person has read
+// and allowed; those are printed and counted, and any finding NOT in the file exits 1.
+// Two hundred and eighteen bylines written before the rule are a queue, not a push
+// blocker; the two hundred and nineteenth is the one worth stopping for.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -203,6 +209,41 @@ for (const spec of specs) {
 }
 
 const findings = videoFindings.length + pageFindings.length + third.length;
+
+const baselineAt = process.argv.indexOf('--baseline');
+if (baselineAt !== -1) {
+  const file = process.argv[baselineAt + 1];
+  const allowed = new Set();
+  for (const line of fs.readFileSync(file, 'utf8').split('\n')) {
+    if (!line.trim() || line.startsWith('#')) continue;
+    const [where, key] = line.split('\t');
+    if (where && key) allowed.add(`${where.trim()}\t${key.trim()}`);
+  }
+  const all = [...videoFindings, ...pageFindings, ...third];
+  const known = all.filter((f) => allowed.has(`${f.spec}#${f.scene}\t${f.key}`));
+  const fresh = all.filter((f) => !allowed.has(`${f.spec}#${f.scene}\t${f.key}`));
+  const found = new Set(known.map((f) => `${f.spec}#${f.scene}\t${f.key}`));
+  const stale = [...allowed].filter((k) => !found.has(k));
+  for (const f of fresh) {
+    console.log(`NEW ${f.spec}#${f.scene} -> ${f.key}`);
+    console.log(`      card:  ${JSON.stringify(f.byline)}`);
+    console.log(`      label: ${JSON.stringify(f.label)}`);
+    console.log(`      why:   ${f.why}`);
+  }
+  console.log(
+    `labels: ${compared} closing card(s) read; ${known.length} known finding(s) allowed by the ` +
+      `baseline, ${fresh.length} new${stale.length ? `, ${stale.length} baseline entr(y/ies) no longer found - drop them` : ''}.`
+  );
+  for (const k of stale) console.log(`    stale baseline entry: ${k.replace('\t', ' ')}`);
+  if (fresh.length) {
+    console.log(
+      'A byline not in the baseline that does not name its destination is a new defect: fix the card, ' +
+        'or add it to the baseline with the reason it is kept.'
+    );
+    process.exit(1);
+  }
+  process.exit(0);
+}
 
 if (process.argv.includes('--tsv')) {
   // One row per finding, for handing a group to a builder without re-deriving it.

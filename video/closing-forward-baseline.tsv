@@ -1,0 +1,11 @@
+# Backward closing cards that are a known queue, not a pass.
+# A card here is printed, counted and allowed; a backward card NOT here fails the run.
+# Every row is a real defect awaiting a re-cut of its film - the destination has to change
+# in the spec, and the film has to be rebuilt, re-narrated and re-uploaded to follow it.
+# spec	card	reason
+video/specs/devops-roadmap/general--faq.json	devops-roadmap-general-faq-p11	closes general onto the earlier chapter getting-started
+video/specs/devops-roadmap/growth--cloud.json	devops-roadmap-growth-cloud-p06	closes growth onto the earlier chapter general
+video/specs/devops-roadmap/growth--platform.json	devops-roadmap-growth-platform-p06	closes growth/platform (6 of 9) onto cloud (4)
+video/specs/hono/getting-started--cloudbase.json	hono-cloudbase-p04	closes getting-started/cloudbase (18 of 21) onto netlify (11)
+video/specs/ostep/lab-projects-xv6--index.json	ostep-lab-projects-xv6-p05	points at its own chapter's index
+video/specs/sicp/4-4-logic-programming.json	sicp-4-4-p11	closes c4-metalinguistic-abstraction onto the earlier chapter c1

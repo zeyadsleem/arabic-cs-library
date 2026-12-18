@@ -1713,3 +1713,19 @@ actually see: `check_poster_follows_spec` at chain time, which refuses a spec wh
 moved without the poster, and `check_poster_from_film`, which decodes the poster and the film's own
 window and says "not run" rather than green where ffmpeg is absent. If a numeric `poster.at` ever
 comes back, the build's poster gate and the margin warning in `build.py` are where it is caught.
+
+## check_card_titles is an accepted population, not a queue: 95 of 504 cards differ
+
+The check compares each closing card's headline to the destination page's own name. On the tip it
+reads 504 cards with a destination: 399 agree, 95 differ, 10 unreadable, and 81 page titles carry more
+than one parenthetical that the comparison cannot resolve.
+
+The 95 are accepted as they stand, and the check stays a report. Most are teasers the library allows
+on purpose: a headline that says what the chapter argues, over a byline that names the page. The two
+failures that mattered when this was built were not separable by this comparison either - in both, the
+byline was correct and only the headline was a paraphrase sitting where the page's name belongs. That
+distinction is name-shaped versus claim-shaped, which is a judgement, and a count of 95 cannot make it.
+
+What protects the delivered film is the builder reading the closing frame off the file before routing
+it, which is how both were caught. So this check is a list for a person to read, and its number is
+owned here rather than in a gate: if the 95 grows, the growth is visible in the report's own count.

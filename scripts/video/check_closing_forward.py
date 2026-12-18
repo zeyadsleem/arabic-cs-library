@@ -14,8 +14,13 @@ names are opaque here on purpose: in mathematics ch15 the part numbers in the
 file names do not follow the reading order, so a check that inferred a part from
 a name would be wrong in exactly the book that produced this defect.
 
-Usage: python3 scripts/video/check_closing_forward.py [--strict]
+Usage: python3 scripts/video/check_closing_forward.py [--strict] [--baseline PATH]
 Report only, exit 0, unless --strict is given.
+
+With --baseline, the cards listed there are a known queue: they are printed, counted
+and allowed, and any backward card NOT in the file fails the run. That is the
+difference between a report and a gate - a gate can only fail on something new,
+because five known cards should not stop every push, and a sixth should.
 """
 import argparse
 import glob
@@ -33,6 +38,18 @@ MANIFEST = os.path.join(REPO, "src", "lib", "generated", "manifest.json")
 # instruction and has been for days.
 OUT_OF_SCOPE_BOOKS = {"algorithms-unplugged"}
 REVIEWED = os.path.join(REPO, "video", "closing-forward-reviewed.tsv")
+
+
+def baseline_keys(path):
+    """spec and card id of every known backward card, from a spec<TAB>card<TAB>reason TSV."""
+    keys = set()
+    for line in open(path, encoding="utf-8"):
+        if line.startswith("#") or not line.strip():
+            continue
+        parts = line.rstrip("\n").split("\t")
+        if len(parts) >= 2:
+            keys.add((parts[0].strip(), parts[1].strip()))
+    return keys
 
 
 def reviewed_cards():
@@ -110,6 +127,9 @@ def chapter_orders(book):
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--strict", action="store_true")
+    ap.add_argument("--baseline", default=None,
+                    help="TSV of spec<TAB>card id<TAB>reason: known backward cards, "
+                         "allowed and printed; anything else fails.")
     args = ap.parse_args(argv)
 
     files = sorted(glob.glob(os.path.join(SPECS, "**", "*.json"), recursive=True))
@@ -192,6 +212,30 @@ def main(argv=None):
 
     in_scope = [b for b in backward if b[0].split("/")[2] not in OUT_OF_SCOPE_BOOKS]
     out_scope = [b for b in backward if b[0].split("/")[2] in OUT_OF_SCOPE_BOOKS]
+
+    known, new = [], []
+    if args.baseline:
+        known_keys = baseline_keys(args.baseline)
+        for row in in_scope:
+            (known if (row[0], row[1]) in known_keys else new).append(row)
+        found = {(r[0], r[1]) for r in in_scope}
+        for rel, sid, why in known:
+            print("%s\n  - %s: %s" % (rel, sid, why))
+        for rel, sid, why in new:
+            print("%s\n  - NEW %s: %s" % (rel, sid, why))
+        stale = sorted(k for k in known_keys if k not in found)
+        print("baseline: %d known backward card(s) allowed, %d new%s."
+              % (len(known), len(new),
+                 "" if not stale else ", %d entr(y/ies) no longer found - drop them from the baseline"
+                 % len(stale)))
+        for rel, sid in stale:
+            print("    stale baseline entry: %s %s" % (rel, sid))
+        if new:
+            print("A card not in the baseline that sends the reader backwards is a new defect: "
+                  "fix the card's destination, or add it to the baseline with the reason it is kept.")
+            return 1
+        return 0
+
     for rel, sid, why in in_scope:
         print("%s\n  - %s: %s" % (rel, sid, why))
     print()
