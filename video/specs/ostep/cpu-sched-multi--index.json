@@ -239,7 +239,7 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "من المعالجات إلى الذاكرة",
+      "title": "التجريد: فضاءات العناوين",
       "title_px": 96,
       "byline": "الفصل الثالث عشر · التجريد: فضاءات العناوين",
       "url": "/book/ostep/vm-intro/index/",
@@ -247,7 +247,8 @@
       "id": "ostep-cpu-sched-multi-p11",
       "narration": "بهذا ينتهي كلامنا في جدولة المعالج. في الفصل التالي ننتقل إلى القطاع الثاني: الذاكرة، ونبدأ بفضاء العناوين.",
       "reveal_at": "auto",
-      "duration": 11.633
+      "duration": 11.633,
+      "title_en": "Chapter 13 The Abstraction: Address Spaces"
     }
   ]
 }

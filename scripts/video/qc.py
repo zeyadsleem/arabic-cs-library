@@ -10,6 +10,7 @@
 
 from __future__ import annotations
 
+import glob
 import json
 import os
 import re
@@ -1184,6 +1185,27 @@ def gate_closing_chapter(spec, page_titles):
     if not m:
         return []
     own = int(m.group(1))
+    # A book with dialogues and interludes between its real chapters cannot hand
+    # forward one number at a time: ostep's chapter 10 ends processor scheduling and
+    # the next thing of substance is chapter 13, because 11 and 12 are dialogues.
+    # The card that says so is right, and the film's own narration says it too ("in
+    # the next chapter we move to memory"), so the rule allows a skip while every
+    # chapter skipped is an interlude and says which ones it passed.
+    chapters = {}
+    page = (spec.get("provenance") or {}).get("page") or ""
+    book = page[len("content/"):].split("/")[0] if page.startswith("content/") else ""
+    if book:
+        sections = os.path.join(getattr(page_titles, "root", "."),
+                                getattr(page_titles, "sections_dir", "src/lib/generated/sections"),
+                                "%s__*--index.json" % book)
+        for path in sorted(glob.glob(sections)):
+            try:
+                title = json.load(open(path, encoding="utf-8")).get("title") or ""
+            except (OSError, ValueError):
+                continue
+            number = _page_chapter(title)
+            if number is not None and number not in chapters:
+                chapters[number] = title
     problems = []
     for scene in spec.get("scenes") or []:
         if scene.get("template") != "closing":
@@ -1193,6 +1215,9 @@ def gate_closing_chapter(spec, page_titles):
         dest = _page_chapter(title)
         if dest is None:
             continue
+        if dest > own + 1 and all(_is_interlude(chapters.get(n, ""))
+                                   for n in range(own + 1, dest)):
+            continue
         if dest not in (own, own + 1):
             problems.append(
                 f"{scene.get('id', '?')}: the running head says chapter {own}, but the "
@@ -1200,6 +1225,12 @@ def gate_closing_chapter(spec, page_titles):
                 f"A closing card hands forward to its own chapter's next part or to "
                 f"the next chapter, nothing further.")
     return problems
+
+
+def _is_interlude(title):
+    """Whether a chapter is a dialogue or an interlude rather than a chapter proper."""
+    text = title or ""
+    return bool(re.search(r"\bDialogue\b|\bInterlude\b", text)) or "حوار" in text or "استراحة" in text
 
 
 def _page_chapter(title):

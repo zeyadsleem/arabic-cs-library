@@ -1679,3 +1679,22 @@ warns at 1.6s against a reveal of 1.856s, a gap of 0.256s; 7-1-recursive-definit
 does not. The chain-level gate cannot measure this margin, because 418 of the specs carry
 `reveal_at: "auto"` and the reveal is only known where the clip is — which is the build, so that is
 where the warning lives.
+
+## A closing card may hand forward past a dialogue or an interlude chapter
+
+`gate_closing_chapter` refuses a card whose destination chapter is more than one ahead of the chapter
+its running head names, because a card that sends a reader two chapters on is usually a card that
+names the wrong page. ostep is the case where the skip is right: chapter 10 ends processor
+scheduling and the next thing of substance is chapter 13, because chapters 11 and 12 are dialogues.
+Its card says so in its own narration - "بهذا ينتهي كلامنا في جدولة المعالج. في الفصل التالي ننتقل
+إلى القطاع الثاني: الذاكرة، ونبدأ بفضاء العناوين" - so the film, the card and the destination page
+all agree and only the rule disagreed.
+
+The gate now allows a destination more than one chapter ahead when every chapter it skips is a
+dialogue or an interlude, read from the chapter titles in the generated sections for the spec's own
+book. It is not a general licence to skip: a skip over a chapter of substance is still a problem,
+and the check reads titles rather than a list of allowed numbers, so a book that adds a dialogue
+later keeps working without an edit here.
+
+Found on 18 Dec, while clearing the closing-card surface: ostep-cpu-sched-multi-p11 was the one card
+in the ostep pass that a rename could not fix, and the reason was the rule rather than the card.
