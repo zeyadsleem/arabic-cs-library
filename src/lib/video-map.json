@@ -162,7 +162,7 @@
       "added": "2026-12-14"
     },
     "/book/backend-first-principles/databases/postgres-and-types/": {
-      "label": "الفيديو الثاني عشر · الجداول والأنواع: اختيار الحقل الصحيح",
+      "label": "الفيديو الثاني عشر · Postgres والأنواع التي تناسبها",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/backend-first-principles--databases--postgres-and-types-v2.mp4",
       "poster": "/media/backend-first-principles/databases--postgres-and-types-poster.jpg",
       "captions": "/media/backend-first-principles/databases--postgres-and-types.ar.vtt",
