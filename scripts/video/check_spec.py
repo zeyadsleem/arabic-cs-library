@@ -36,6 +36,8 @@ import re
 import sys
 import tempfile
 
+import pagemap  # noqa: E402
+
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import qc        # noqa: E402
@@ -57,17 +59,13 @@ _PAGE_FLAT = re.compile(r"^content(?:-src)?/([^/]+)/([^/]+)\.md$")
 
 
 def _row_for_page(page):
-    """The video-map row the spec's own page carries, or None."""
-    rows = globals().get("_VIDEO_ROWS") or {}
-    m = _PAGE_MD.match(page or "")
-    if m:
-        key = "/book/%s/%s/%s/" % (m.group(1), m.group(2), m.group(3))
-    else:
-        m = _PAGE_FLAT.match(page or "")
-        if not m:
-            return None
-        key = "/book/%s/%s/index/" % (m.group(1), m.group(2))
-    return rows.get(key)
+    """The video-map row the spec's own page carries, or None.
+
+    The rule lives in pagemap.py so that the queue and this gate cannot disagree
+    about which page a spec belongs to; that disagreement is what made five
+    published films look unpublished on 17 December.
+    """
+    return pagemap.row_for_page(page, globals().get("_VIDEO_ROWS") or {})
 
 
 def _clock_seconds(text):
