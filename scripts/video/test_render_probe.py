@@ -7,6 +7,7 @@ import json
 import os
 import subprocess
 import tempfile
+import shutil
 import unittest
 
 from scripts.video import assemble, qc, render
@@ -89,6 +90,8 @@ class PaintedBoxes(unittest.TestCase):
         self.assertEqual(qc.gate_render({"s-01-A": probe}), [])
 
 
+@unittest.skipUnless(shutil.which("ffmpeg"),
+                     "ffmpeg is not installed here; these cases paint and read real frames")
 class PaintedClearance(unittest.TestCase):
     """Measured on the PNG, so a padded background counts even when the text
     inside it fits the frame."""

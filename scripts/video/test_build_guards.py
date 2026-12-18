@@ -20,6 +20,12 @@ import unittest
 
 from scripts.video import build, qc
 
+# A case that builds a real wav needs ffmpeg. On a machine without it these are a
+# named skip, not an error: a suite that reports a missing tool as a broken library
+# is a suite people stop running, and CI has no ffmpeg on the runner.
+needs_ffmpeg = unittest.skipUnless(shutil.which("ffmpeg"),
+                                   "ffmpeg is not installed here; these cases build real audio")
+
 
 def a_wav(path, seconds=0.4, freq=220):
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "lavfi", "-i",
@@ -45,6 +51,7 @@ class RevealNeedsItsClip(unittest.TestCase):
         build.require_reveal_audio({"id": "p03"}, False)
 
 
+@needs_ffmpeg
 class ClipPassStagesItsSource(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.mkdtemp(prefix="clip-pass-")
@@ -142,6 +149,7 @@ class EnglishLineOnTheCard(unittest.TestCase):
             [])
 
 
+@needs_ffmpeg
 class DeliveredDurationAgainstItsSpec(unittest.TestCase):
     """A delivered clip is measured before anything replaces it.
 

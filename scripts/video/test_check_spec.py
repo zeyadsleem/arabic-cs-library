@@ -22,10 +22,30 @@ def write(spec):
 
 class CheckSpec(unittest.TestCase):
     def run_on(self, spec):
+        # --no-heads on purpose: these cases judge text rules, and without it the
+        # running-head probe decides the exit code. That probe needs a browser, so on
+        # a runner without one every case here returned 2 - "could not do its job" -
+        # and these assertions read that as the rule failing. The probe has its own
+        # case below, which says what exit 2 means instead of hiding it.
         out = io.StringIO()
         with redirect_stdout(out):
-            code = check_spec.main([write(spec)])
+            code = check_spec.main(["--no-heads", write(spec)])
         return code, out.getvalue()
+
+    def test_a_run_that_cannot_probe_heads_says_so_with_exit_2(self):
+        # Exit 2 is the command saying it could not do its job, and it is the right
+        # answer when the head probe has no browser to ask. This case asserts that
+        # contract where it applies and names it where it does not, rather than
+        # letting an exit-2 be read as a pass or a rule failure.
+        out = io.StringIO()
+        with redirect_stdout(out):
+            code = check_spec.main([write({"id": "d/s", "scenes": [
+                {"id": "s1", "items": ["استخدم hono/adapter هنا"]}]})])
+        if code == 2:
+            self.assertIn("needs a browser", out.getvalue())
+        else:
+            self.skipTest(f"a browser answered the head probe here (exit {code}), so the "
+                          f"no-browser path cannot be exercised on this machine")
 
     def test_a_glued_waw_fails_and_names_the_scene(self):
         code, out = self.run_on({"id": "d/s", "scenes": [
