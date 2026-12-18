@@ -1947,14 +1947,13 @@
     },
     "/book/how-to-write-go-code/code-organization/index/": {
       "label": "الفيديو الأول · تنظيم الشيفرة",
-      "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code-code-organization-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code--code-organization--index.mp4",
       "poster": "/media/how-to-write-go-code/code-organization--index-poster.jpg",
       "captions": "/media/how-to-write-go-code/code-organization--index.ar.vtt",
-      "duration": "3:27",
-      "bytes": 5108847,
-      "sha256": "68ecc59e05ac13680c42340717a228e599d75949b8afa203b21c64bc60800f59",
-      "added": "2026-12-12",
-      "appended": "2026-12-14"
+      "duration": "1:35",
+      "bytes": 2231239,
+      "sha256": "a3101efbe7d33273d050152bfa691b8f776cb9e3c6af07a8febf1dde3c6115b6",
+      "added": "2026-12-18"
     },
     "/book/hpbn/primer-on-latency-and-bandwidth/index/": {
       "label": "الفيديو الأول · زمن الانتقال وعرض النطاق",
