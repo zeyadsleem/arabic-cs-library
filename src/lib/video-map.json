@@ -1440,7 +1440,7 @@
       "duration": "2:27",
       "bytes": 3885863,
       "sha256": "3dc9e6c5e3276ef436d2bd34bfe5d73f5a58412af0739a677cecb8bc2b78f75b",
-      "label": "الفيديو السابع · التزامن",
+      "label": "الفيديو السابع · مسارات التنفيذ الخفيفة",
       "added": "2026-12-15"
     },
     "/book/go-tour/flowcontrol/index/": {
@@ -1460,7 +1460,7 @@
       "duration": "1:52",
       "bytes": 2973652,
       "sha256": "138df9debcfd0616df4c55bdaaa9d8138835a26354de12f0b0a6a8f94160e705",
-      "label": "الفيديو السادس · البرمجة العامة",
+      "label": "الفيديو السادس · معاملات الأنواع",
       "added": "2026-12-15"
     },
     "/book/go-tour/methods/index/": {
@@ -4429,7 +4429,7 @@
       "added": "2026-12-12"
     },
     "/book/pgexercises/joins/index/": {
-      "label": "الفيديو الثاني · الربط بين الجداول",
+      "label": "الفيديو الثاني · عمليات الربط والاستعلامات الفرعية",
       "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--joins--index-v2.mp4",
       "poster": "/media/pgexercises/joins--index-poster.jpg",
       "captions": "/media/pgexercises/joins--index.ar.vtt",
@@ -4797,7 +4797,7 @@
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys/index/": {
-      "label": "الفيديو التاسع · المفاتيح المُسلسلة",
+      "label": "الفيديو التاسع · الفهارس المُسلسلة",
       "src": "https://archive.org/download/arabic-cs-library-videos/utl--cc.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index.ar.vtt",
