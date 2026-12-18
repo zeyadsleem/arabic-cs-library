@@ -3742,6 +3742,56 @@
       "added": "2026-12-12",
       "appended": "2026-12-14"
     },
+    "/book/nand2tetris-2/project08/index/": {
+      "label": "الفيديو الثاني · المشروع 8: الآلة الافتراضية II: التحكم في البرنامج",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-2--project08--index.mp4",
+      "poster": "/media/nand2tetris-2/project08--index-poster.jpg",
+      "captions": "/media/nand2tetris-2/project08--index.ar.vtt",
+      "duration": "1:16",
+      "bytes": 1934415,
+      "sha256": "fbd2bcef892a771dace029933668d27c8391ce7d33487ee8b663721d9123bb88",
+      "added": "2026-12-18"
+    },
+    "/book/nand2tetris-2/project09/index/": {
+      "label": "الفيديو الثالث · المشروع 9: لغة عالية المستوى",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-2--project09--index.mp4",
+      "poster": "/media/nand2tetris-2/project09--index-poster.jpg",
+      "captions": "/media/nand2tetris-2/project09--index.ar.vtt",
+      "duration": "1:21",
+      "bytes": 1936165,
+      "sha256": "dd29f80b5108687ad92b3366e35db86e1551dfcaa6bcc0d98ec14138a4e27c6d",
+      "added": "2026-12-18"
+    },
+    "/book/nand2tetris-2/project10/index/": {
+      "label": "الفيديو الرابع · المشروع 10: المصرِّف I: التحليل الصياغيّ",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-2--project10--index.mp4",
+      "poster": "/media/nand2tetris-2/project10--index-poster.jpg",
+      "captions": "/media/nand2tetris-2/project10--index.ar.vtt",
+      "duration": "1:21",
+      "bytes": 1950420,
+      "sha256": "c882c9a9a3003ccfcfa3f793824657d342adc431a8a0a18267da78b74e62536b",
+      "added": "2026-12-18"
+    },
+    "/book/nand2tetris-2/project11/index/": {
+      "label": "الفيديو الخامس · المشروع 11: المصرِّف II: توليد الشيفرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-2--project11--index.mp4",
+      "poster": "/media/nand2tetris-2/project11--index-poster.jpg",
+      "captions": "/media/nand2tetris-2/project11--index.ar.vtt",
+      "duration": "1:09",
+      "bytes": 1653348,
+      "sha256": "d307f7f58719e086c06264ae0e2f00f1f8a6f137f457ecd4236fa5c0585fedc6",
+      "added": "2026-12-18"
+    },
+    "/book/nand2tetris-2/project12/index/": {
+      "label": "الفيديو السادس · المشروع 12: نظام التشغيل",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-2--project12--index.mp4",
+      "poster": "/media/nand2tetris-2/project12--index-poster.jpg",
+      "captions": "/media/nand2tetris-2/project12--index.ar.vtt",
+      "duration": "1:24",
+      "bytes": 2003148,
+      "sha256": "96b73e91d5db0dcc4047892887aef475b90a7fbdc90c4e9450b56abd797ca4f2",
+      "added": "2026-12-18"
+    },
     "/book/network-security/principles/index/": {
       "label": "الفيديو الأول · مبادئ تصميم الشبكات",
       "src": "https://archive.org/download/arabic-cs-library-videos/network-security-principles-v2.mp4",

@@ -1,0 +1,126 @@
+{
+ "id": "nand2tetris-2/project09--index",
+ "book": "nand2tetris-2",
+ "title": "Project 9: High-Level Programming (المشروع 9: لغة عالية المستوى)",
+ "head_left": "Nand2Tetris — الجزء الثاني",
+ "head_right": "Project 9: High-Level Programming (المشروع 9: لغة عالية المستوى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/nand2tetris-2/project09--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "n2t2-p09-p01",
+   "eyebrow": "من الجزء الثاني",
+   "eyebrow_en": "Part II",
+   "title": "لغة عالية المستوى",
+   "title_px": 96,
+   "title_en": "High-level programming",
+   "byline": "المشروع 9 · لغة Jack",
+   "lede": "قبل أن تبني مصرِّفًا للغة، اكتب بها شيئًا يشتغل.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "لغة: Jack"
+    },
+    {
+     "value": "3",
+     "label": "أصناف ومصفوفات ونصوص"
+    },
+    {
+     "value": "1",
+     "label": "لعبة صغيرة تكتبها"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "يقدّم هذا المشروع لغة Jack، وهي لغة برمجة بسيطة شبيهة بـ Java وقائمة على الكائنات. وقبل بناء مصرِّف Jack في المشروعين العاشر والحادي عشر، من المنطقي التعرّف على اللغة نفسها.",
+   "duration": 18.85
+  },
+  {
+   "template": "section",
+   "id": "n2t2-p09-p02",
+   "kicker": "اللغة",
+   "kicker_en": "The language",
+   "title": "Jack في سطور",
+   "title_en": "Jack in brief",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أصناف ودوال ومتغيّرات",
+    "مصفوفات ونصوص كما في اللغات الكبيرة",
+    "نظام تشغيلي صغير يخدمها"
+   ],
+   "reveal_at": "auto",
+   "narration": "Jack لغة قائمة على الكائنات: أصناف ودوال ومتغيّرات، ومصفوفات ونصوص كما في اللغات الكبيرة، ويخدمها نظام تشغيل صغير يُبنى في المشروع الأخير من هذا الجزء.",
+   "duration": 15.52
+  },
+  {
+   "template": "section",
+   "id": "n2t2-p09-p03",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "تطبيق صغير",
+   "title_en": "A small application",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اختر لعبة أو برنامجًا تفاعليًا",
+    "نسخة أساسية تكفي",
+    "Tetris أو Snake أو Pong أو غيرها"
+   ],
+   "reveal_at": "auto",
+   "narration": "المهمة أن تتبنّى فكرة تطبيق صغير، مثل لعبة حاسوب بسيطة أو برنامج تفاعلي، وتنفّذه بلغة Jack. ولا يلزمك تطبيق كامل: نسخة أساسية من لعبة، أو جزء منها، أو تفاعل بسيط رائع، يكفي.",
+   "duration": 20.48
+  },
+  {
+   "template": "section",
+   "id": "n2t2-p09-p04",
+   "kicker": "الفائدة",
+   "kicker_en": "The point",
+   "title": "لماذا قبل المصرِّف",
+   "title_en": "Why before the compiler",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تكتب ما سيترجمه مصرِّفك لاحقًا",
+    "ترى اللغة من جهة المستخدم",
+    "وتحكم على تصميمها"
+   ],
+   "reveal_at": "auto",
+   "narration": "الغرض الرئيسي هو متعة كتابة لعبة حاسوب صغيرة بلغة بسيطة، والفائدة الهندسية أنك ستكتب بلغة سيترجمها مصرِّفك بعد مشروعين، فتراها من جهة المستخدم قبل أن تبنيها من جهة الصانع.",
+   "duration": 18.56
+  },
+  {
+   "template": "closing",
+   "id": "n2t2-p09-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المشروع 10: المصرِّف I: التحليل الصياغيّ",
+   "title_en": "Compiler I",
+   "title_px": 96,
+   "byline": "المشروع 10: المصرِّف I: التحليل الصياغيّ",
+   "url": "/book/nand2tetris-2/project10/index/",
+   "note": "Nand2Tetris Part II — Nisan & Schocken (CC BY-NC-SA 3.0) · ⁦creativecommons.org/licenses/by-nc-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
+   "reveal_at": "auto",
+   "narration": "ثم نبدأ بناء المصرِّف نفسه، بأول نصف منه: التحليل الصياغي.",
+   "duration": 7.5
+  }
+ ]
+}

@@ -1,0 +1,126 @@
+{
+ "id": "nand2tetris-2/project11--index",
+ "book": "nand2tetris-2",
+ "title": "Project 11: Compiler II - Code Generation (المشروع 11: المصرِّف II)",
+ "head_left": "Nand2Tetris — الجزء الثاني",
+ "head_right": "Project 11: Compiler II - Code Generation (المشروع 11: المصرِّف II)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/nand2tetris-2/project11--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "n2t2-p11-p01",
+   "eyebrow": "من الجزء الثاني",
+   "eyebrow_en": "Part II",
+   "title": "المصرِّف II",
+   "title_px": 96,
+   "title_en": "Compiler II",
+   "byline": "المشروع 11 · توليد الشيفرة",
+   "lede": "من شجرة تُقرأ إلى شيفرة تُنفّذ.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مصرِّف كامل"
+    },
+    {
+     "value": "2",
+     "label": "مشروعان: تحليل ثم توليد"
+    },
+    {
+     "value": "1",
+     "label": "مُحاكي VM يختبر الخرج"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "في هذا المشروع نُكمل بناء مصرِّف Jack الذي بدأناه في المشروع السابق: من مُحلّل صياغة يعرف بنية البرنامج إلى مصرِّف ينتج شيفرة.",
+   "duration": 13.45
+  },
+  {
+   "template": "section",
+   "id": "n2t2-p11-p02",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "مصرِّف كامل النطاق",
+   "title_en": "A full compiler",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "وسّع مُحلّل المشروع 10",
+    "الخرج: شيفرة VM",
+    "تعمل على الآلة الافتراضية للمشروعين 7 و8"
+   ],
+   "reveal_at": "auto",
+   "narration": "المطلوب توسيع مُحلّل الصياغة المبني في المشروع العاشر ليصبح مصرِّف Jack كامل النطاق، وخرج المصرِّف شيفرة VM مصمّمة للعمل على الآلة الافتراضية المنفّذة في المشروعين السابع والثامن.",
+   "duration": 16.76
+  },
+  {
+   "template": "section",
+   "id": "n2t2-p11-p03",
+   "kicker": "الإثبات",
+   "kicker_en": "The proof",
+   "title": "شغّل ما ولّدته",
+   "title_en": "Run what you generated",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "جمّع كل برامج Jack المذكورة",
+    "شغّل كل برنامج مترجم",
+    "وتأكد أنه يفعل ما تقتضيه وثائقه"
+   ],
+   "reveal_at": "auto",
+   "narration": "الإثبات ليس في الشيفرة بل في التشغيل: استخدم مصرِّفك لتجميع جميع برامج Jack المذكورة، وتأكّد من أن كل برنامج مترجم ينفّذ وفق ما تقتضيه وثائقه.",
+   "duration": 15.24
+  },
+  {
+   "template": "section",
+   "id": "n2t2-p11-p04",
+   "kicker": "الأدوات",
+   "kicker_en": "The tools",
+   "title": "لغة ومُحاكٍ",
+   "title_en": "A language and a simulator",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "لغة برمجة تنفّذ بها مصرِّفك",
+    "مُحاكي VM مرفق لاختبار الخرج",
+    "وملفات الاختبار جاهزة"
+   ],
+   "reveal_at": "auto",
+   "narration": "تحتاج أداتين: لغة البرمجة التي ستنفّذ بها مصرِّفك، ومُحاكي الآلة الافتراضية المرفق لاختبار الشيفرة التي يولّدها. وملفات الاختبار اللازمة كلها متوفرة.",
+   "duration": 15.16
+  },
+  {
+   "template": "closing",
+   "id": "n2t2-p11-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المشروع 12: نظام التشغيل",
+   "title_en": "The operating system",
+   "title_px": 96,
+   "byline": "المشروع 12: نظام التشغيل",
+   "url": "/book/nand2tetris-2/project12/index/",
+   "note": "Nand2Tetris Part II — Nisan & Schocken (CC BY-NC-SA 3.0) · ⁦creativecommons.org/licenses/by-nc-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
+   "reveal_at": "auto",
+   "narration": "في المشروع الأخير في هذا الجزء نكتب نظام التشغيل الذي تخدمه كل هذه الشيفرة.",
+   "duration": 8.58
+  }
+ ]
+}
