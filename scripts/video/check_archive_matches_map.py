@@ -10,8 +10,10 @@ For each row in src/lib/video-map.json this asks the archive's own metadata for
 that file's recorded size, sha1, md5 and duration, and compares them against the
 size and duration the row records. Three classes come out:
 
-  differ    the archive's size or duration disagrees with the row
-  missing   the item exists but has no record of that file
+  differ    the item serves that file name, and the bytes are not the row's: an
+            older cut, a different build, or a row that was written for a file
+            that was later replaced. The line prints both numbers and both hashes.
+  absent    the item exists but has no record of that file at all.
   no item   the row's identifier is not an archive item at all
 
 The map records sha256 and the archive records sha1/md5, so a hash comparison
@@ -133,7 +135,7 @@ def main(argv=None):
                 differ.append((page, "github", name,
                                ["size: map %s, asset %s" % (row.get("bytes"), asset.get("size")),
                                 "sha256: map %s, asset %s" % (want[:12], digest[:12])],
-                               digest, None))
+                               digest, None, want))
             else:
                 counts["agree"] += 1
             continue
@@ -165,7 +167,8 @@ def main(argv=None):
         if dur is not None and row_dur is not None and abs(dur - row_dur) > 1.5:
             bad.append("duration: map %ss, archive %.2fs" % (row_dur, dur))
         if bad:
-            differ.append((page, identifier, name, bad, found.get("sha1"), found.get("md5")))
+            differ.append((page, identifier, name, bad, found.get("sha1"), found.get("md5"),
+                           row.get("sha256") or ""))
         else:
             counts["agree"] += 1
     counts["unreachable"] = len(unreachable)
@@ -173,11 +176,22 @@ def main(argv=None):
     counts["missing"] = len(missing)
     counts["no item"] = len(no_item)
 
-    for page, ident, name, bad, sha1, md5 in differ:
-        print("%s\n  - %s/%s: %s" % (page, ident, name, "; ".join(bad)))
+    # Two different faults were printing as one word. "differ" used to cover both a
+    # row naming a file the archive does not have and a row naming a file the archive
+    # has as a different cut, and on 18 Dec that ambiguity cost two rounds of argument
+    # about which generation the archive held. The object is present in the first case
+    # and absent in the second, the row already carries the bytes and the hash it
+    # expects, and the archive's own listing carries its own - so say which it is.
+    for page, ident, name, bad, sha1, md5, want_sha in differ:
+        print("%s\n  - %s/%s: the archive serves a different file than this row names "
+              "(the object is present, its bytes are not the row's)\n    %s\n"
+              "    row sha256 %s; archive sha1 %s, md5 %s"
+              % (page, ident, name, "; ".join(bad),
+                 (want_sha or "-")[:16], sha1 or "-", md5 or "-"))
     print()
-    print("check_archive_matches_map: %d row(s) checked, %d agree, %d differ, "
-          "%d have no record on the archive, %d point at no archive item, "
+    print("check_archive_matches_map: %d row(s) checked, %d agree, "
+          "%d differ (object present, different bytes), "
+          "%d absent (the item has no record of that file), %d point at no archive item, "
           "%d could not be asked."
           % (sum(counts.values()), counts["agree"], counts["differ"],
              counts["missing"], counts["no item"], counts["unreachable"]))
