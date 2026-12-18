@@ -1,0 +1,126 @@
+{
+ "id": "nand2tetris-1/project06--index",
+ "book": "nand2tetris-1",
+ "title": "Project 6: The Assembler (المشروع 6: المُجمِّع)",
+ "head_left": "Nand2Tetris — الجزء الأول",
+ "head_right": "Project 6: The Assembler (المشروع 6: المُجمِّع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/nand2tetris-1/project06--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "n2t1-p06-p01",
+   "eyebrow": "من الجزء الأول",
+   "eyebrow_en": "Part I",
+   "title": "المُجمِّع",
+   "title_px": 96,
+   "title_en": "The Assembler",
+   "byline": "المشروع 6 · المُجمِّع",
+   "lede": "أول درجة في سلّم البرمجيات: برنامج يترجم الرموز إلى بتّات.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "برنامج تكتبه بالكامل"
+    },
+    {
+     "value": "2",
+     "label": "نوعان من الأوامر: A وC"
+    },
+    {
+     "value": "0",
+     "label": "مكتبات جاهزة"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "نادرًا ما يكتب البشر برامج الآلة؛ المصرّفات تولّدها عادة. والمُجمِّع برنامج مصمّم لترجمة الشيفرة المكتوبة بلغة آلة رمزية إلى شيفرة ثنائية، وهو أول درجة في سلّم التسلسل البرمجي.",
+   "duration": 18.25
+  },
+  {
+   "template": "section",
+   "id": "n2t1-p06-p02",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "من الرمز إلى الثنائي",
+   "title_en": "Symbolic to binary",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "اقرأ كل أمر تجميعي",
+    "حوّله إلى ستة عشر بت",
+    "اكتب الناتج ملفًا قابلًا للتنفيذ"
+   ],
+   "reveal_at": "auto",
+   "narration": "مهمتك أن تكتب برنامج مُجمِّع يترجم البرامج المكتوبة بلغة التجميع الرمزية إلى شيفرة ثنائية قادرة على التنفيذ على منصة Hack العتادية التي بنيتها في المشاريع السابقة.",
+   "duration": 15.92
+  },
+  {
+   "template": "section",
+   "id": "n2t1-p06-p03",
+   "kicker": "الخطوات",
+   "kicker_en": "The steps",
+   "title": "إزالة الفراغات ثم الترميز",
+   "title_en": "Strip, then encode",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "إزالة التعليقات والفراغات",
+    "معالجة الرموز والعناوين",
+    "ترميز كل أمر إلى بتّاته"
+   ],
+   "reveal_at": "auto",
+   "narration": "الطريق واضح: تزال التعليقات والفراغات، ثم تُعالج الرموز والعناوين، ثم يُرمّز كل أمر إلى بتّاته الستة عشر. ولا حاجة إلى أكثر من قراءة الملف مرتين.",
+   "duration": 15.52
+  },
+  {
+   "template": "section",
+   "id": "n2t1-p06-p04",
+   "kicker": "المعلم",
+   "kicker_en": "The milestone",
+   "title": "نهاية الجزء الأول",
+   "title_en": "The end of Part I",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "من بوابة NAND إلى حاسوب يعمل",
+    "والآن إلى برنامج يكتب له",
+    "والجزء الثاني يبني المصرّف"
+   ],
+   "reveal_at": "auto",
+   "narration": "هذا المشروع معلم في رحلة Nand2Tetris: فقد بنينا من بوابة NAND حاسوبًا كاملًا، والآن نكتب أول برنامج يعمل عليه. والجزء الثاني يمضي في السلّم نفسه حتى مصرِّف يشبه مصرِّف Java.",
+   "duration": 19.28
+  },
+  {
+   "template": "closing",
+   "id": "n2t1-p06-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المشروع 7: الآلة الافتراضية I: الحساب على المكدس",
+   "title_en": "Virtual Machine I",
+   "title_px": 96,
+   "byline": "المشروع 7: الآلة الافتراضية I: الحساب على المكدس",
+   "url": "/book/nand2tetris-2/project07/index/",
+   "note": "Nand2Tetris Part I — Nisan & Schocken (CC BY-NC-SA 3.0) · ⁦creativecommons.org/licenses/by-nc-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
+   "reveal_at": "auto",
+   "narration": "ننتقل إلى الجزء الثاني، وأوله الآلة الافتراضية: الحساب على المكدس.",
+   "duration": 9.46
+  }
+ ]
+}

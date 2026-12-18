@@ -1,0 +1,126 @@
+{
+ "id": "nand2tetris-1/project05--index",
+ "book": "nand2tetris-1",
+ "title": "Project 5: Computer Architecture (المشروع 5: معمارية الحاسوب)",
+ "head_left": "Nand2Tetris — الجزء الأول",
+ "head_right": "Project 5: Computer Architecture (المشروع 5: معمارية الحاسوب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/nand2tetris-1/project05--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "n2t1-p05-p01",
+   "eyebrow": "من الجزء الأول",
+   "eyebrow_en": "Part I",
+   "title": "معمارية الحاسوب",
+   "title_px": 96,
+   "title_en": "Computer Architecture",
+   "byline": "المشروع 5 · معمارية الحاسوب",
+   "lede": "اللحظة التي تصير فيها الشرائح حاسوبًا يشغّل برامج.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "شرائح: ذاكرة، معالج، حاسوب"
+    },
+    {
+     "value": "16",
+     "label": "بت عرض الكلمة"
+    },
+    {
+     "value": "1",
+     "label": "منصة Hack كاملة"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "في المشاريع السابقة بنينا أجهزة المعالجة والتخزين الأساسية: الوحدة الحسابية والذاكرة. وفي هذا المشروع نجمع كل شيء معًا لنحصل على منصة Hack العتادية كاملة.",
+   "duration": 16.29
+  },
+  {
+   "template": "section",
+   "id": "n2t1-p05-p02",
+   "kicker": "الشريحة الأولى",
+   "kicker_en": "First chip",
+   "title": "الذاكرة كاملة",
+   "title_en": "The full memory",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "Memory.hdl يغطي نطاق عناوين RAM كله",
+    "يُختبر بملفَّي الاختبار والمقارنة المرفقَين",
+    "يجمع الذاكرة مع مُدخلات ومُخرجات الشاشة"
+   ],
+   "reveal_at": "auto",
+   "narration": "أول شريحة هي الذاكرة كاملة: نطاق عناوين RAM بالكامل، وتُختبر بملفَي Memory.tst وMemory.cmp المرفقين.",
+   "duration": 15.08
+  },
+  {
+   "template": "section",
+   "id": "n2t1-p05-p03",
+   "kicker": "الشريحة الثانية",
+   "kicker_en": "Second chip",
+   "title": "المعالج",
+   "title_en": "The CPU",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "CPU.hdl ينفّذ أوامر لغة الآلة",
+    "يجلب الأمر ويفكّكه وينفّذه",
+    "ملفات اختبار بديلة لمن لا يستخدم DRegister"
+   ],
+   "reveal_at": "auto",
+   "narration": "الثانية هي المعالج: يجلب الأمر ويفكّكه وينفّذه، ويُختبر بملفَي CPU.tst وCPU.cmp، وهناك ملفات اختبار بديلة أقل شمولًا لا تحتاج DRegister المدمج.",
+   "duration": 17.92
+  },
+  {
+   "template": "section",
+   "id": "n2t1-p05-p04",
+   "kicker": "الشريحة الثالثة",
+   "kicker_en": "Third chip",
+   "title": "الحاسوب",
+   "title_en": "The computer",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "Computer.hdl يجمع المعالج والذاكرة",
+    "الاختبار بتشغيل برامج Hack عليه",
+    "النتيجة: حاسوب متعدد الأغراض"
+   ],
+   "reveal_at": "auto",
+   "narration": "الثالثة تجمع المعالج والذاكرة في شريحة Computer، ويُختبر هذا المستوى بتشغيل برامج Hack حقيقية عليه. والنتيجة حاسوب متعدد الأغراض قادر على تشغيل البرامج المكتوبة بلغة آلة Hack.",
+   "duration": 18.2
+  },
+  {
+   "template": "closing",
+   "id": "n2t1-p05-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المشروع 6: المُجمِّع",
+   "title_en": "The assembler",
+   "title_px": 96,
+   "byline": "المشروع 6: المُجمِّع",
+   "url": "/book/nand2tetris-1/project06/index/",
+   "note": "Nand2Tetris Part I — Nisan & Schocken (CC BY-NC-SA 3.0) · ⁦creativecommons.org/licenses/by-nc-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-NC-SA 3.0",
+   "reveal_at": "auto",
+   "narration": "في المشروع الأخير في هذا الجزء نكتب المُجمِّع نفسه.",
+   "duration": 6.22
+  }
+ ]
+}

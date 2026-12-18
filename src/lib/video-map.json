@@ -3681,6 +3681,56 @@
       "sha256": "4e03db859e52ab9c8ecac41627ed96622ce2d8bc3bf567c8f3b12d85fb31a223",
       "added": "2026-12-12"
     },
+    "/book/nand2tetris-1/project02/index/": {
+      "label": "الفيديو الثاني · المشروع 2: الحساب البولياني",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-1--project02--index.mp4",
+      "poster": "/media/nand2tetris-1/project02--index-poster.jpg",
+      "captions": "/media/nand2tetris-1/project02--index.ar.vtt",
+      "duration": "1:26",
+      "bytes": 2075774,
+      "sha256": "4346b3e74bc2fd3ea59524e8db0c6553a85134833d960ea52245107e8e7c8cf7",
+      "added": "2026-12-18"
+    },
+    "/book/nand2tetris-1/project03/index/": {
+      "label": "الفيديو الثالث · المشروع 3: الذاكرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-1--project03--index.mp4",
+      "poster": "/media/nand2tetris-1/project03--index-poster.jpg",
+      "captions": "/media/nand2tetris-1/project03--index.ar.vtt",
+      "duration": "1:26",
+      "bytes": 1979700,
+      "sha256": "7d49c2a72075a0db6a2ff295fd2b0e53134b86abc690d7399bc1a5e23bcdef2f",
+      "added": "2026-12-18"
+    },
+    "/book/nand2tetris-1/project04/index/": {
+      "label": "الفيديو الرابع · المشروع 4: لغة الآلة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-1--project04--index.mp4",
+      "poster": "/media/nand2tetris-1/project04--index-poster.jpg",
+      "captions": "/media/nand2tetris-1/project04--index.ar.vtt",
+      "duration": "1:19",
+      "bytes": 1946067,
+      "sha256": "f4defe21780bbd78036f0842d24365a755bee7395744aea44cb606ae56b83b56",
+      "added": "2026-12-18"
+    },
+    "/book/nand2tetris-1/project05/index/": {
+      "label": "الفيديو الخامس · المشروع 5: معمارية الحاسوب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-1--project05--index.mp4",
+      "poster": "/media/nand2tetris-1/project05--index-poster.jpg",
+      "captions": "/media/nand2tetris-1/project05--index.ar.vtt",
+      "duration": "1:14",
+      "bytes": 1768192,
+      "sha256": "70d2d9f233a06753cf4709b0f3db35a8c1e76e54855e7ead434e59e3063c4f6f",
+      "added": "2026-12-18"
+    },
+    "/book/nand2tetris-1/project06/index/": {
+      "label": "الفيديو السادس · المشروع 6: المُجمِّع",
+      "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-1--project06--index.mp4",
+      "poster": "/media/nand2tetris-1/project06--index-poster.jpg",
+      "captions": "/media/nand2tetris-1/project06--index.ar.vtt",
+      "duration": "1:18",
+      "bytes": 1894892,
+      "sha256": "16b14e27913ad7a4cd9cc94d104cd2eb6b9d5a645c2ec421b1cbed2ef96ca011",
+      "added": "2026-12-18"
+    },
     "/book/nand2tetris-2/project07/index/": {
       "label": "الفيديو الأول · المشروع 7: الحساب على المكدس",
       "src": "https://archive.org/download/arabic-cs-library-videos/nand2tetris-2-project07-v2.mp4",
