@@ -1,0 +1,145 @@
+{
+ "id": "how-to-write-go-code/your-first-program--index",
+ "book": "how-to-write-go-code",
+ "title": "Your first program (برنامجك الأول)",
+ "head_left": "كيف تكتب شيفرة Go",
+ "head_right": "Your first program (برنامجك الأول)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/how-to-write-go-code/your-first-program--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "go-wc-p01-p01",
+   "eyebrow": "من كتاب Go",
+   "eyebrow_en": "From the Go book",
+   "title": "برنامجك الأول",
+   "title_px": 96,
+   "title_en": "Your first program",
+   "byline": "برنامجك الأول · hello",
+   "lede": "من مجلد فارغ إلى ملف تنفيذي في مسارك.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "خطوات: وحدة، ملف، بناء"
+    },
+    {
+     "value": "1",
+     "label": "حزمة main"
+    },
+    {
+     "value": "0",
+     "label": "إعدادات معقّدة"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "لتصريف برنامج بسيط وتشغيله، تبدأ بمسار وحدة. سنستعمل example/user/hello، وننشئ ملف go.mod يعلن هذا المسار، ثم ملفًا مصدريًا يحتوي دالة main.",
+   "duration": 18.65
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p01-p02",
+   "kicker": "الوحدة",
+   "kicker_en": "The module",
+   "title": "إعلان الوحدة",
+   "title_en": "Declaring the module path",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أنشئ مجلد hello وادخله",
+    "شغّل أمر إعلان الوحدة بالمسار",
+    "فتُكتب وحدة في go.mod"
+   ],
+   "reveal_at": "auto",
+   "narration": "الخطوة الأولى إعلان الوحدة: تنشئ مجلد hello، تدخله، وتشغّل go mod init بمسار الوحدة، فتكتب الأداة ملف go.mod يعلن المسار وإصدار اللغة.",
+   "duration": 14.92
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p01-p03",
+   "kicker": "الملف",
+   "kicker_en": "The file",
+   "title": "حزمة main",
+   "title_en": "The source file",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أول جملة في أي ملف: اسم الحزمة",
+    "الأوامر القابلة للتنفيذ تستعمل الحزمة main",
+    "ودالة main نقطة البداية"
+   ],
+   "reveal_at": "auto",
+   "narration": "يجب أن تكون الجملة الأولى في أي ملف مصدر لـ Go هي اسم الحزمة، والأوامر القابلة للتنفيذ تستعمل package main دائمًا. ثم تكتب دالة main، وفيها تستدعي Println من حزمة fmt.",
+   "duration": 17.16
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p01-p04",
+   "kicker": "البناء",
+   "kicker_en": "Building",
+   "title": "أمر التثبيت",
+   "title_en": "From source to binary",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أمر التثبيت يبني الأمر",
+    "ويضع الملف التنفيذي في مسار go/bin",
+    "فتشغّله بالاسم من أي مكان"
+   ],
+   "reveal_at": "auto",
+   "narration": "الآن تبني البرنامج وتثبّته بأمر go install بمسار الحزمة: يبني الأمر وينتج ملفًا تنفيذيًا، ثم يثبّته في مجلد bin داخل مسار Go، فتشغّله باسمه من أي مكان.",
+   "duration": 16.08
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p01-p05",
+   "kicker": "الاستيراد",
+   "kicker_en": "Importing",
+   "title": "من وحدتك ومن بعيد",
+   "title_en": "From your module and from afar",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "استيراد حزمة داخل وحدتك بالمسار",
+    "واستيراد وحدة بعيدة يضيفها إلى go.mod",
+    "وأمر التنظيف يرتّب ذلك"
+   ],
+   "reveal_at": "auto",
+   "narration": "بعد أن يعمل البرنامج تبدأ الاستيرادات: تستورد حزمة من داخل وحدتك بمسارها الكامل، وتستورد حزمة من وحدة بعيدة فيضيفها go إلى ملف الوحدة، ويرتّب ذلك أمر go mod tidy.",
+   "duration": 17.8
+  },
+  {
+   "template": "closing",
+   "id": "go-wc-p01-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاختبار",
+   "title_en": "Testing",
+   "title_px": 96,
+   "byline": "الاختبار",
+   "url": "/book/how-to-write-go-code/testing/index/",
+   "note": "How to Write Go Code — The Go Authors (CC BY 4.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/4.0⁩",
+   "reveal_at": "auto",
+   "narration": "ثم نكتب أول اختبار، لأن Go تجعل الاختبار جزءًا من الأداة نفسها.",
+   "duration": 7.82
+  }
+ ]
+}

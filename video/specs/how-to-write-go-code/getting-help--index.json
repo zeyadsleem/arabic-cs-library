@@ -1,0 +1,107 @@
+{
+ "id": "how-to-write-go-code/getting-help--index",
+ "book": "how-to-write-go-code",
+ "title": "Getting help (الحصول على المساعدة)",
+ "head_left": "كيف تكتب شيفرة Go",
+ "head_right": "Getting help (الحصول على المساعدة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/how-to-write-go-code/getting-help--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "go-wc-p04-p01",
+   "eyebrow": "من كتاب Go",
+   "eyebrow_en": "From the Go book",
+   "title": "الحصول على المساعدة",
+   "title_px": 96,
+   "title_en": "Getting help",
+   "byline": "الحصول على المساعدة · أين تسأل",
+   "lede": "ثلاثة أماكن، ولكل واحد منها غرضه.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "دردشة فورية"
+    },
+    {
+     "value": "1",
+     "label": "قائمة بريدية"
+    },
+    {
+     "value": "1",
+     "label": "متتبّع أخطاء"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "للمساعدة الفورية اسأل الـ gophers المعاونين في خادم Slack الذي يديره المجتمع، وهناك القائمة البريدية الرسمية للنقاش حول اللغة، ومتتبّع مشكلات Go لإبلاغ الأخطاء.",
+   "duration": 15.45
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p04-p02",
+   "kicker": "السؤال",
+   "kicker_en": "Asking",
+   "title": "دردشة وقائمة",
+   "title_en": "Chat and a list",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "خادم Slack يحتاج دعوة",
+    "والقائمة البريدية للنقاش",
+    "والسؤال الجيد يبدأ بمحاولتك"
+   ],
+   "reveal_at": "auto",
+   "narration": "خادم Slack الذي يديره المجتمع هو مكان السؤال الفوري، وتحتاج إليه دعوة. والقائمة البريدية الرسمية للنقاش حول لغة Go هي Go Nuts. وفي الحالتين، اذكر ما جرّبته وما ظهر لك من خطأ.",
+   "duration": 18.64
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p04-p03",
+   "kicker": "الإبلاغ",
+   "kicker_en": "Reporting",
+   "title": "متتبّع المشكلات",
+   "title_en": "The issue tracker",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "أبلغ عن الأخطاء عبر GitHub",
+    "بلغة Go نفسها",
+    "مع أقل مثال يعيد إنتاج الخطأ"
+   ],
+   "reveal_at": "auto",
+   "narration": "أبلغ عن الأخطاء عبر متتبّع مشكلات Go على GitHub. وأفضل تقرير هو أقل مثال يعيد إنتاج الخطأ، مع ما توقّعته وما حدث فعلًا.",
+   "duration": 13.2
+  },
+  {
+   "template": "closing",
+   "id": "go-wc-p04-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأسئلة الشائعة",
+   "title_en": "FAQ",
+   "title_px": 96,
+   "byline": "الفيديو الأول · الأسئلة الشائعة: من النشأة إلى الواجهات",
+   "url": "/book/go-faq/faq/index/",
+   "note": "How to Write Go Code — The Go Authors (CC BY 4.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/4.0⁩",
+   "reveal_at": "auto",
+   "narration": "في الكتاب التالي نجيب عن الأسئلة الشائعة عن Go، من نشأتها إلى واجهاتها.",
+   "duration": 9.06
+  }
+ ]
+}

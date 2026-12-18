@@ -1,0 +1,107 @@
+{
+ "id": "how-to-write-go-code/whats-next--index",
+ "book": "how-to-write-go-code",
+ "title": "What's next (الخطوة التالية)",
+ "head_left": "كيف تكتب شيفرة Go",
+ "head_right": "What's next (الخطوة التالية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/how-to-write-go-code/whats-next--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "go-wc-p03-p01",
+   "eyebrow": "من كتاب Go",
+   "eyebrow_en": "From the Go book",
+   "title": "الخطوة التالية",
+   "title_px": 96,
+   "title_en": "What's next",
+   "byline": "الخطوة التالية · أين تكمل",
+   "lede": "أربعة أبواب بعد أن يعمل برنامجك الأول.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "قائمة إعلانات"
+    },
+    {
+     "value": "1",
+     "label": "دليل أسلوب"
+    },
+    {
+     "value": "1",
+     "label": "جولة في اللغة"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "بعد أن صار عندك برنامج يعمل واختبار يمرّ، تبدأ الخطوة التالية: أن تعرف أين تقرأ، وأين تُبلَّغ، وأين تتعلّم اللغة نفسها.",
+   "duration": 13.25
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p03-p02",
+   "kicker": "الأبواب",
+   "kicker_en": "The doors",
+   "title": "ماذا تقرأ بعدها",
+   "title_en": "What to read next",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "قائمة golang-announce للإصدارات",
+    "دليل الأسلوب من فريق Go",
+    "وجولة في اللغة لتعلّمها"
+   ],
+   "reveal_at": "auto",
+   "narration": "اشترك في القائمة البريدية golang-announce لتُبلَّغ عند صدور إصدار مستقر جديد، وراجع Effective Go للحصول على نصائح حول كتابة شيفرة Go واضحة ومتجدّدة، وخذ A Tour of Go لتتعلّم اللغة نفسها.",
+   "duration": 19.88
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p03-p03",
+   "kicker": "التوثيق",
+   "kicker_en": "The docs",
+   "title": "صفحة التوثيق",
+   "title_en": "The documentation",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "مقالات متعمّقة عن اللغة",
+    "وعن مكتباتها",
+    "وعن أدواتها"
+   ],
+   "reveal_at": "auto",
+   "narration": "زر صفحة التوثيق لتحصل على مجموعة من المقالات المتعمّقة عن لغة Go ومكتباتها وأدواتها؛ فهي المرجع الذي ستعود إليه كثيرًا.",
+   "duration": 13.4
+  },
+  {
+   "template": "closing",
+   "id": "go-wc-p03-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحصول على المساعدة",
+   "title_en": "Getting help",
+   "title_px": 96,
+   "byline": "الحصول على المساعدة",
+   "url": "/book/how-to-write-go-code/getting-help/index/",
+   "note": "How to Write Go Code — The Go Authors (CC BY 4.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/4.0⁩",
+   "reveal_at": "auto",
+   "narration": "إن واجهت مشكلة، فثمّة من يسأل: الحصول على المساعدة.",
+   "duration": 6.98
+  }
+ ]
+}

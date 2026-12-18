@@ -1,12 +1,12 @@
 {
  "id": "how-to-write-go-code/code-organization",
  "book": "how-to-write-go-code",
- "title": "تنظيم الشيفرة",
- "head_left": "How to Write Go Code (كيف تكتب شيفرة)",
+ "title": "Code organization (تنظيم الشيفرة)",
+ "head_left": "كيف تكتب شيفرة Go",
  "head_right": "Code organization (تنظيم الشيفرة)",
  "voice": {
   "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
  },
  "fps": 30,
  "size": [
@@ -14,209 +14,114 @@
   1080
  ],
  "poster": {
-  "scene": 0,
-  "at": 7.0
+  "scene": 0
  },
+ "provenance": {
+  "page": "content/how-to-write-go-code/code-organization--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent",
+  "replaces": "video/specs/how-to-write-go-code/code-organization.json (v1, 11 scenes, cut 12 Dec; re-cut as a 5-scene film so the closing note can carry the translation statement)"
+ },
+ "version": 2,
  "scenes": [
   {
-   "template": "section",
-   "id": "how-to-write-go-code-code-organization-p01",
-   "kicker": "الفصل الثاني · تنظيم الشيفرة",
-   "kicker_en": "Chapter 2 · Code organization",
+   "template": "title",
+   "id": "go-wc-p05-p01",
+   "eyebrow": "من كتاب Go",
+   "eyebrow_en": "From the Go book",
    "title": "تنظيم الشيفرة",
+   "title_px": 96,
    "title_en": "Code organization",
-   "title_px": 104,
-   "item_px": 38,
-   "item_pad": 24,
-   "items": [
-    "أين توضع ملفات Go",
-    "ما الحزمة وما الوحدة",
-    "ما يعلنه ملف go.mod"
+   "byline": "الفيديو الأول · تنظيم الشيفرة",
+   "lede": "حزمة، ثم وحدة، ثم مستودع: ثلاث طبقات تفسّر كل مسار استيراد تكتبه.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "طبقات: حزمة ووحدة ومستودع"
+    },
+    {
+     "value": "1",
+     "label": "ملف go.mod يعلن المسار"
+    },
+    {
+     "value": "0",
+     "label": "حاجة إلى مستودع بعيد"
+    }
    ],
    "reveal_at": "auto",
-   "narration": "في هذا الدرس نتوقف قبل أن نكتب أول سطر. سنرى كيف تُنظَّم شيفرة Go: الحزمة التي تجمع الملفات، والوحدة التي تجمع الحزم، وملف صغير في جذر كل وحدة اسمه go.mod يعلن مسارها. هذه خريطة الدرس."
+   "narration": "تُنظَّم برامج Go في حزم، والحزمة مجموعة من ملفات مصدر في المجلد نفسه تُصرَّف معًا. وفوق الحزمة وحدة، وفوق الوحدة مستودع، وهذه الطبقات الثلاث تفسّر كل مسار استيراد تكتبه.",
+   "duration": 18.25
   },
   {
    "template": "section",
-   "id": "how-to-write-go-code-code-organization-p02",
-   "kicker": "أصغر وحدة تنظيم",
-   "kicker_en": "The smallest unit",
-   "title": "الحزمة مجموعة ملفات",
-   "title_en": "A package is a group of files",
-   "title_px": 88,
-   "item_px": 36,
-   "item_pad": 22,
+   "id": "go-wc-p05-p02",
+   "kicker": "الحزمة",
+   "kicker_en": "The package",
+   "title": "ما تراه الحزمة",
+   "title_en": "What a package sees",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
    "items": [
-    "ملفات مصدر في مجلد واحد",
-    "تُصرَّف معًا ككتلة واحدة",
-    "لا فرق بين ملفاتها عند التصريف"
+    "الحزمة ملفات مصدر في مجلد واحد",
+    "الدوال والأنواع والمتغيّرات مرئية لكل ملفاتها",
+    "والثوابت كذلك"
    ],
    "reveal_at": "auto",
-   "narration": "ابدأ من أصغر وحدة تنظيمية: الحزمة. الحزمة مجموعة ملفات مصدر في المجلد نفسه، تُصرَّف معًا كما لو كانت كتلة واحدة. ولذلك لا يهم أي ملف كتبت فيه الدالة، ما دام في الحزمة نفسها."
+   "narration": "الحزمة مجموعة من ملفات مصدر في المجلد نفسه تُصرَّف معًا، والدوال والأنواع والمتغيّرات والثوابت المعرَّفة في أي ملف منها تكون مرئية لجميع ملفات المصدر الأخرى داخل الحزمة نفسها.",
+   "duration": 17.92
   },
   {
    "template": "section",
-   "id": "how-to-write-go-code-code-organization-p03",
-   "kicker": "داخل الحزمة",
-   "kicker_en": "Inside a package",
-   "title": "ما تشترك فيه الملفات",
-   "title_en": "What the files share",
-   "title_px": 88,
-   "item_px": 36,
-   "item_pad": 22,
-   "items": [
-    "الدوال والأنواع",
-    "والمتغيّرات والثوابت",
-    "مرئية لكل ملفات الحزمة بلا استيراد"
-   ],
-   "reveal_at": "auto",
-   "narration": "وما يعرَّف في ملف واحد يراه غيره. فالدوال والأنواع والمتغيّرات والثوابت المعرَّفة في أي ملف مصدر مرئية لجميع ملفات المصدر الأخرى داخل الحزمة نفسها، بلا استيراد ولا تصريح."
-  },
-  {
-   "template": "section",
-   "id": "how-to-write-go-code-code-organization-p04",
-   "kicker": "مستوى أعلى",
-   "kicker_en": "One level up",
-   "title": "من المستودع إلى الوحدة",
-   "title_en": "From repository to module",
-   "title_px": 88,
-   "item_px": 36,
-   "item_pad": 22,
+   "id": "go-wc-p05-p03",
+   "kicker": "الوحدة",
+   "kicker_en": "The module",
+   "title": "الوحدة وملف go.mod",
+   "title_en": "The module and go.mod",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
    "items": [
     "المستودع يحتوي وحدة أو أكثر",
-    "الوحدة حزم مترابطة تُنشر معًا",
-    "والغالب وحدة واحدة في الجذر"
+    "go.mod في الجذر يعلن مسار الوحدة",
+    "والمسار بادئة استيراد كل حزمها"
    ],
    "reveal_at": "auto",
-   "narration": "وفي مستوى أعلى يقع المستودع. يحتوي المستودع وحدة أو أكثر، والوحدة حزم مترابطة تُنشر معًا. والمستودع الذي فيه شيفرة Go يحتوي عادةً وحدة واحدة في جذره."
+   "narration": "المستودع يحتوي وحدة أو أكثر، والوحدة مجموعة من حزم Go المترابطة تُنشر معًا. وملف باسم go.mod في جذر المستودع يعلن مسار الوحدة، وهو بادئة مسار الاستيراد لكل الحزم داخلها. والوحدة تحتوي كل ما تحت المجلد الحاوي لملف go.mod، حتى المجلد الفرعي التالي الذي يحتوي ملفًا آخر.",
+   "duration": 27.56
   },
   {
    "template": "section",
-   "id": "how-to-write-go-code-code-organization-p05",
-   "kicker": "ملف الإعلان",
-   "kicker_en": "The declaration file",
-   "title": "ملف go.mod يعلن المسار",
-   "title_en": "go.mod declares the module path",
-   "title_px": 88,
-   "item_px": 36,
-   "item_pad": 22,
-   "items": [
-    "ملف واحد في جذر الوحدة",
-    "يعلن مسار الوحدة",
-    "وهو بادئة مسار الاستيراد لكل حزمها"
-   ],
-   "reveal_at": "auto",
-   "narration": "وهناك، في جذر الوحدة، ملف باسم go.mod. هذا الملف يعلن مسار الوحدة، وهو بادئة مسار الاستيراد لكل الحزم داخل الوحدة. سطر واحد فيه يحدد اسم مشروعك كما سيراه بقية العالم."
-  },
-  {
-   "template": "section",
-   "id": "how-to-write-go-code-code-organization-p06",
-   "kicker": "حدود الوحدة",
-   "kicker_en": "The edge of the module",
-   "title": "إلى أين تمتد الوحدة",
-   "title_en": "Where the module ends",
-   "title_px": 88,
-   "item_px": 36,
-   "item_pad": 22,
-   "items": [
-    "تبدأ من مجلد ملف go.mod",
-    "وتمتد في المجلدات الفرعية",
-    "وتقف عند أول ملف go.mod آخر"
-   ],
-   "reveal_at": "auto",
-   "narration": "والوحدة تمتد في مجلدات فرعية، لكنها تقف عند حد. تضم الحزم الموجودة في المجلد الحاوي لملف go.mod وما تحته من مجلدات، حتى المجلد الفرعي التالي الذي فيه ملف go.mod آخر."
-  },
-  {
-   "template": "section",
-   "id": "how-to-write-go-code-code-organization-p07",
-   "kicker": "بلا مستودع بعيد",
-   "kicker_en": "No remote repository",
-   "title": "وحدة على جهازك",
-   "title_en": "A module on your machine",
-   "title_px": 96,
-   "item_px": 38,
-   "item_pad": 24,
-   "items": [
-    "يمكن تعريف وحدة محليًا",
-    "من دون مستودع بعيد",
-    "لكن نظّمها كما لو ستنشرها"
-   ],
-   "reveal_at": "auto",
-   "narration": "ولا تحتاج إلى مستودع بعيد كي تبني شيفرتك. يمكن تعريف وحدة محليًا من دون أن تنتمي إلى أي مستودع. لكن من حسن العادات أن تنظّم شيفرتك كما لو كنت ستنشرها يومًا ما."
-  },
-  {
-   "template": "section",
-   "id": "how-to-write-go-code-code-organization-p08",
-   "kicker": "وظيفة ثانية للمسار",
-   "kicker_en": "A second job for the path",
-   "title": "أين يبحث الأمر go",
-   "title_en": "Where the go command looks",
-   "title_px": 88,
-   "item_px": 34,
-   "item_pad": 20,
-   "items": [
-    "مسار الوحدة عنوان يُقرأ",
-    "والأمر go يستشير المستودع الذي يشير إليه",
-    "فأبسط نشر أن يطابق المسار عنوان المستودع"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومسار الوحدة يدل أيضًا على أين يبحث الأمر go لتنزيلها. فمثلًا يستشير الأمر go المستودع الذي يشير إليه المسار نفسه. لذلك أبسط طريقة لنشر وحدتك أن تجعل مسارها مطابقًا لعنوان المستودع."
-  },
-  {
-   "template": "section",
-   "id": "how-to-write-go-code-code-organization-p09",
-   "kicker": "ما تكتبه في الاستيراد",
-   "kicker_en": "What you write to import",
+   "id": "go-wc-p05-p04",
+   "kicker": "المسار",
+   "kicker_en": "The path",
    "title": "مسار الاستيراد",
    "title_en": "The import path",
-   "title_px": 104,
+   "title_px": 96,
    "item_px": 34,
-   "item_pad": 20,
+   "item_pad": 18,
    "items": [
-    "مسار الوحدة ثم مجلد الحزمة",
-    "مثال: github.com/google/go-cmp/cmp",
+    "مسار الحزمة هو مسار وحدتها ومجلدها الفرعي",
+    "والمسار يدلّ أمر go على موضع التنزيل",
     "وحزم المكتبة القياسية بلا بادئة"
    ],
    "reveal_at": "auto",
-   "narration": "وأخيرًا مسار الاستيراد: النص الذي تكتبه لاستيراد حزمة. وهو مسار الوحدة مضافًا إليه مجلد الحزمة داخلها. فحزمة في مجلد cmp داخل وحدة github.com/google/go-cmp مسارها github.com/google/go-cmp/cmp. أما حزم المكتبة القياسية فلا بادئة لها."
+   "narration": "مسار استيراد الحزمة هو مسار وحدتها مضافًا إليه مجلدها الفرعي داخل الوحدة. وليس المسار نصًّا للاستيراد فحسب، بل يدلّ أمر go أيضًا على أين يبحث لتنزيل الوحدة. أما حزم المكتبة القياسية فلا تملك بادئة مسار وحدة.",
+   "duration": 20.56
   },
   {
-   "template": "takeaway",
-   "id": "how-to-write-go-code-code-organization-p10",
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "The takeaway",
-   "title": "قبل أن تكتب سطرًا",
-   "title_en": "Before you write a line",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 20,
-   "items": [
-    "الحزمة مجلد، والوحدة ما تحته حتى ملف go.mod آخر",
-    "وملف go.mod يعلن مسار الوحدة",
-    "ومسار الاستيراد يبدأ بمسار الوحدة"
-   ],
-   "reveal_at": "auto",
-   "narration": "الخلاصة: الحزمة مجلد، والوحدة ما فوقه حتى ملف go.mod آخر، وملف go.mod يعلن المسار الذي يبدأ به كل مسار استيراد. وفي الدرس القادم نكتب برنامجك الأول."
-  },
-  {
-   "id": "how-to-write-go-code/code-organization-closing",
    "template": "closing",
+   "id": "go-wc-p05-p05",
    "eyebrow": "التالي",
    "eyebrow_en": "Next",
    "title": "برنامجك الأول",
    "title_en": "Your first program",
-   "title_px": 104,
+   "title_px": 96,
    "byline": "برنامجك الأول",
    "url": "/book/how-to-write-go-code/your-first-program/index/",
-   "note": "How to Write Go Code — The Go Authors (CC BY 4.0) · creativecommons.org/licenses/by/4.0",
-   "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى برنامجك الأول.",
+   "note": "How to Write Go Code — The Go Authors (CC BY 4.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/4.0⁩",
    "reveal_at": "auto",
-   "duration": 16
+   "narration": "بعد أن عرفنا كيف تُنظَّم الشيفرة، نكتب أول برنامج: وحدة، وملف، وبناء.",
+   "duration": 10.34
   }
- ],
- "provenance": {
-  "page": "content/how-to-write-go-code/code-organization--index.md",
-  "narration_source": "Achird reading of the narration text in this spec; main synthesised the clips from the staged per-scene text files"
- },
- "version": 1
+ ]
 }

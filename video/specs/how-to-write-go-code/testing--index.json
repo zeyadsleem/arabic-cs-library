@@ -1,0 +1,126 @@
+{
+ "id": "how-to-write-go-code/testing--index",
+ "book": "how-to-write-go-code",
+ "title": "Testing (الاختبار)",
+ "head_left": "كيف تكتب شيفرة Go",
+ "head_right": "Testing (الاختبار)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/how-to-write-go-code/testing--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "go-wc-p02-p01",
+   "eyebrow": "من كتاب Go",
+   "eyebrow_en": "From the Go book",
+   "title": "الاختبار",
+   "title_px": 96,
+   "title_en": "Testing",
+   "byline": "الاختبار · go test",
+   "lede": "إطار خفيف: ملف باسم خاص، ودوال باسم خاص، وأمر واحد.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "أمر: go test"
+    },
+    {
+     "value": "1",
+     "label": "حزمة: testing"
+    },
+    {
+     "value": "1",
+     "label": "اصطلاح للتسمية"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "لدى Go إطار اختبار خفيف الوزن يتكوّن من الأمر go test وحزمة testing. ولا تحتاج مكتبة خارجية ولا ملف إعداد.",
+   "duration": 13.33
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p02-p02",
+   "kicker": "الاصطلاح",
+   "kicker_en": "The convention",
+   "title": "ملف ودالة",
+   "title_en": "A file and a function",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "ملف ينتهي اسمه بـ _test.go",
+    "دوال اسمها يبدأ بـ Test",
+    "وتوقيعها testing.T"
+   ],
+   "reveal_at": "auto",
+   "narration": "تكتب الاختبار بإنشاء ملف ينتهي اسمه بـ underscore test نقطة go، ويحتوي دوالّ أسماءها تبدأ بـ Test وتوقيعها مؤشّر إلى testing.T. ويشغّل الإطار كل دالة من هذه الدوال.",
+   "duration": 18.08
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p02-p03",
+   "kicker": "الفشل",
+   "kicker_en": "Failure",
+   "title": "t.Error",
+   "title_en": "How a test fails",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "استدعاء t.Error أو t.Fail",
+    "يعدّ الاختبار فاشلًا",
+    "وتُطبع الرسالة مع الحالة"
+   ],
+   "reveal_at": "auto",
+   "narration": "إذا استدعت الدالة دالة فشل مثل t.Error أو t.Fail، عُدَّ الاختبار فاشلًا. وهذا كل ما في الأمر: لا تأكيدات سحرية، بل شرط تكتبه أنت وتُبلّغ به.",
+   "duration": 14.92
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p02-p04",
+   "kicker": "الجدول",
+   "kicker_en": "The table",
+   "title": "حالات في شريحة",
+   "title_en": "Cases in a slice",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "عرّف حالات: مدخل ومتوقّع",
+    "امشِ عليها بحلقة",
+    "وأبلغ عن كل اختلاف"
+   ],
+   "reveal_at": "auto",
+   "narration": "الطريقة الشائعة أن تعرّف الحالات في شريحة، كل حالة مدخل ومتوقّع، ثم تمشي عليها بحلقة وتقارن، فتبلغ عن كل اختلاف بمدخله ومتوقّعه. وهكذا يُختبر دالّة عكس النصوص على حالات عربية وغير عربية وفارغة.",
+   "duration": 21.72
+  },
+  {
+   "template": "closing",
+   "id": "go-wc-p02-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الخطوة التالية",
+   "title_en": "What's next",
+   "title_px": 96,
+   "byline": "الخطوة التالية",
+   "url": "/book/how-to-write-go-code/whats-next/index/",
+   "note": "How to Write Go Code — The Go Authors (CC BY 4.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/4.0⁩",
+   "reveal_at": "auto",
+   "narration": "ثم نعرف أين نكمل: قائمة بريدية وتوثيق وجولة في اللغة.",
+   "duration": 7.9
+  }
+ ]
+}

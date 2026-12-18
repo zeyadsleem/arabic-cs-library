@@ -1955,6 +1955,56 @@
       "sha256": "a3101efbe7d33273d050152bfa691b8f776cb9e3c6af07a8febf1dde3c6115b6",
       "added": "2026-12-18"
     },
+    "/book/how-to-write-go-code/getting-help/index/": {
+      "label": "الفيديو الخامس · الحصول على المساعدة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code--getting-help--index.mp4",
+      "poster": "/media/how-to-write-go-code/getting-help--index-poster.jpg",
+      "captions": "/media/how-to-write-go-code/getting-help--index.ar.vtt",
+      "duration": "0:56",
+      "bytes": 1318615,
+      "sha256": "15a9e47fc5b1f8afe27e84eb5342eed3e8851234787046e02033686c760f5ef2",
+      "added": "2026-12-18"
+    },
+    "/book/how-to-write-go-code/introduction/index/": {
+      "label": "مقدمة · كيف تكتب شيفرة Go",
+      "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code--introduction--index.mp4",
+      "poster": "/media/how-to-write-go-code/introduction--index-poster.jpg",
+      "captions": "/media/how-to-write-go-code/introduction--index.ar.vtt",
+      "duration": "0:37",
+      "bytes": 810463,
+      "sha256": "4d5cc7e10f1b05304847065603503ab191d83ca5fafc2c95dd7477d87484a779",
+      "added": "2026-12-18"
+    },
+    "/book/how-to-write-go-code/testing/index/": {
+      "label": "الفيديو الثالث · الاختبار",
+      "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code--testing--index.mp4",
+      "poster": "/media/how-to-write-go-code/testing--index-poster.jpg",
+      "captions": "/media/how-to-write-go-code/testing--index.ar.vtt",
+      "duration": "1:16",
+      "bytes": 1619742,
+      "sha256": "3c5ac60f80f46909ee2ca16e5876747b019e2dcebebee44167866d140c27e034",
+      "added": "2026-12-18"
+    },
+    "/book/how-to-write-go-code/whats-next/index/": {
+      "label": "الفيديو الرابع · الخطوة التالية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code--whats-next--index.mp4",
+      "poster": "/media/how-to-write-go-code/whats-next--index-poster.jpg",
+      "captions": "/media/how-to-write-go-code/whats-next--index.ar.vtt",
+      "duration": "0:54",
+      "bytes": 1203444,
+      "sha256": "7f286a8ca1f72fa7793b214339897f583897130f21a9f2d311b20bf07bd18349",
+      "added": "2026-12-18"
+    },
+    "/book/how-to-write-go-code/your-first-program/index/": {
+      "label": "الفيديو الثاني · برنامجك الأول",
+      "src": "https://archive.org/download/arabic-cs-library-videos/how-to-write-go-code--your-first-program--index.mp4",
+      "poster": "/media/how-to-write-go-code/your-first-program--index-poster.jpg",
+      "captions": "/media/how-to-write-go-code/your-first-program--index.ar.vtt",
+      "duration": "1:32",
+      "bytes": 2110242,
+      "sha256": "ddd530d3acd0c6665a89349b6eaadb67c9ca6b0069bebc1e76d7f49bd3403c6b",
+      "added": "2026-12-18"
+    },
     "/book/hpbn/primer-on-latency-and-bandwidth/index/": {
       "label": "الفيديو الأول · زمن الانتقال وعرض النطاق",
       "src": "https://archive.org/download/arabic-cs-library-videos/hpbn--primer-on-latency-and-bandwidth--index-v2-lufs1.mp4",

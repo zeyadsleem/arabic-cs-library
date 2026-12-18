@@ -1,0 +1,88 @@
+{
+ "id": "how-to-write-go-code/introduction--index",
+ "book": "how-to-write-go-code",
+ "title": "Introduction (مقدمة)",
+ "head_left": "كيف تكتب شيفرة Go",
+ "head_right": "Introduction (مقدمة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/how-to-write-go-code/introduction--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "go-wc-p00-p01",
+   "eyebrow": "من كتاب Go",
+   "eyebrow_en": "From the Go book",
+   "title": "مقدمة",
+   "title_px": 96,
+   "title_en": "Introduction",
+   "byline": "مقدمة · كيف تكتب شيفرة Go",
+   "lede": "حزمة واحدة، داخل وحدة، وأداة واحدة تفعل الباقي.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "حزمة بسيطة"
+    },
+    {
+     "value": "1",
+     "label": "وحدة تحتويها"
+    },
+    {
+     "value": "1",
+     "label": "أداة: go"
+    }
+   ],
+   "reveal_at": "auto",
+   "narration": "هذا المستند يوضّح تطوير حزمة Go بسيطة داخل وحدة، ويقدّم الأداة go، وهي الطريقة المعيارية لجلب وحدات Go وحزمها وأوامرها وبنائها وتثبيتها.",
+   "duration": 14.65
+  },
+  {
+   "template": "section",
+   "id": "go-wc-p00-p02",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "لماذا go",
+   "title_en": "Why the go tool",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 18,
+   "items": [
+    "تجلب الوحدات والحزم",
+    "تبني وتثبّت",
+    "وتدير الاختبارات أيضًا"
+   ],
+   "reveal_at": "auto",
+   "narration": "أداة go ليست مُجمِّعًا فقط: هي الطريقة المعيارية لجلب وحدات Go وحزمها وأوامرها، ولبنائها وتثبيتها. وكل ما في هذا الكتاب القصير يمرّ بها.",
+   "duration": 14.72
+  },
+  {
+   "template": "closing",
+   "id": "go-wc-p00-p03",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنظيم الشيفرة",
+   "title_en": "Code organization",
+   "title_px": 96,
+   "byline": "الفيديو الأول · تنظيم الشيفرة",
+   "url": "/book/how-to-write-go-code/code-organization/index/",
+   "note": "How to Write Go Code — The Go Authors (CC BY 4.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/4.0⁩",
+   "reveal_at": "auto",
+   "narration": "نبدأ بتنظيم الشيفرة: الوحدات والحزم والمسارات.",
+   "duration": 7.42
+  }
+ ]
+}

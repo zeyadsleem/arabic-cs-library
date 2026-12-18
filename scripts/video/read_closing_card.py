@@ -23,6 +23,7 @@ So this reader never reports a bare absence: it names the band that produced the
 line, and a frame no band can read is an error, not a clean row.
 """
 import argparse
+import difflib
 import json
 import os
 import re
@@ -92,6 +93,24 @@ MARKER = re.compile(r'\((CC[^)]{0,40}|MIT[^)]{0,20}|BSD[^)]{0,30}|CC0[^)]{0,30})
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 
+ARABIC = re.compile(r'[\u0600-\u06FF]')
+
+
+def arabic_state(line, verified=False):
+    """Whether this read verified the Arabic half of the credit line.
+
+    It did not. This box's tesseract has no working Arabic model for this crop, so
+    the Arabic glyphs come back as noise even when the Latin half reads perfectly.
+    The state is reported next to the line rather than folded into it: a caller that
+    wants to know whether the card states the translation has to read the frame
+    itself, and a caller that only wants the licence and its marker can use this.
+    A caller that has read the Arabic by eye or with a vision pass passes
+    --arabic-verified; nothing else can turn this column green, because nothing else
+    reads those glyphs.
+    """
+    return 'verified' if verified else 'unverified'
+
+
 class Unread(Exception):
     """No band found a text line. The frame is unread, which is not the same as clean."""
 
@@ -103,7 +122,11 @@ def served_pages(repo=REPO, prefix='/book/'):
     return {k: v for k, v in videos.items() if k.startswith(prefix)}
 
 
-def last_frame(mp4, out_png, offset='-0.6'):
+def last_frame(mp4, out_png, offset='-0.05'):
+    # The offset used to be -0.6 s, which is inside the last card on the older build
+    # and can land on the transition into it on the newer one. The credit is printed
+    # on the final forward card, so the read comes off the last frame: -0.05 s is one
+    # frame back from the end at 30 fps and cannot be earlier in the film.
     subprocess.run(['ffmpeg', '-loglevel', 'error', '-sseof', offset, '-i', mp4,
                     '-frames:v', '1', '-y', out_png], check=True, timeout=120)
     return out_png
@@ -124,10 +147,39 @@ def _tail(text, n=2):
     return [w.lower() for w in words[-n:]]
 
 
+def _normalise(text):
+    return ' '.join(text.split()).lower()
+
+
+def _similar(a, b, floor=0.82):
+    """Two reads are the same line when they agree over the whole line, closely.
+
+    Not equality: Arabic reshapes and reconnects under upscaling, so a card whose
+    credit ends in Arabic reads the Latin half identically at 3x and 5x and the
+    Arabic half differently, and the two reads are still of the same line. A crop
+    of paper texture has no words in common at any scale, so a similarity floor
+    separates the two cases where equality could not.
+    """
+    na, nb = _normalise(a), _normalise(b)
+    if len(na) < 12 or len(nb) < 12:
+        return False
+    if abs(len(na) - len(nb)) > 0.35 * max(len(na), len(nb)):
+        return False
+    return difflib.SequenceMatcher(None, na, nb).ratio() >= floor
+
+
 def _reads_the_same(a, b):
-    """A real line reads the same at two scales; a crop of noise does not."""
+    """A real line reads the same at two scales; a crop of noise does not.
+
+    The tail test stays first because it is exact and cheap where it applies. It is
+    not enough on its own: it rejected good reads on every card whose credit line
+    ends in Arabic - which is every card cut since the translation sentence moved
+    to the end of the line - and reported UNREAD on a line it had read correctly.
+    """
     ta, tb = _tail(a), _tail(b)
-    return bool(ta) and ta == tb
+    if ta and ta == tb:
+        return True
+    return _similar(a, b)
 
 
 def find_text_band(im, W, H, window=AUTO_WINDOW):
@@ -190,6 +242,8 @@ def read_credit_line(png_path, tail=True):
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument('frames', nargs='+', help='PNG frames to read')
+    ap.add_argument('--arabic-verified', action='store_true',
+                    help='the Arabic half was read by a human or a vision pass, not by this tool')
     args = ap.parse_args()
     for png in args.frames:
         try:
@@ -197,9 +251,9 @@ def main():
         except Unread as exc:
             # Loud in the table, in the column the marker lives in, so a row that
             # could not be read cannot be counted as a card with no marker.
-            print(f'{os.path.basename(png)}\tUNREAD\t-\t{exc}')
+            print(f'{os.path.basename(png)}\tUNREAD\t-\tunread\t{exc}')
             continue
-        print(f'{os.path.basename(png)}\t{marker or "-"}\t{band}\t{line[-160:]}')
+        print(f'{os.path.basename(png)}\t{marker or "-"}\t{band}\t{arabic_state(line, args.arabic_verified)}\t{line[-160:]}')
     return 0
 
 
