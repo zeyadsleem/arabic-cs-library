@@ -4407,6 +4407,16 @@
       "sha256": "575e6078ba094e7c07189725fe7d010a310c9dd60532ac5d8ca29541d43a2784",
       "added": "2026-12-12"
     },
+    "/book/pgexercises/arrays/index/": {
+      "label": "الفيديو السابع · المصفوفات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/pgexercises--arrays--index.mp4",
+      "poster": "/media/pgexercises/arrays--index-poster.jpg",
+      "captions": "/media/pgexercises/arrays--index.ar.vtt",
+      "duration": "1:46",
+      "bytes": 2486740,
+      "sha256": "381e0bfa331d3e00e92be24c2a9b5b6331ddaf5e0cd65aeb12132a4be3e2215b",
+      "added": "2026-12-18"
+    },
     "/book/pgexercises/basic/index/": {
       "label": "الفيديو الأول · استعلامات SQL بسيطة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/pgexercises--basic--index-v2.mp4",
@@ -4539,6 +4549,16 @@
       "sha256": "e6ebf5b8a8ce78b0654fbae4479bc458b038ab6cd527a3fa6a1441feb9805fc6",
       "added": "2026-12-12",
       "appended": "2026-12-14"
+    },
+    "/book/sql-mystery/index/index/": {
+      "label": "الفيديو الأول · لغز جريمة SQL",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sql-mystery--index--index.mp4",
+      "poster": "/media/sql-mystery/index--index-poster.jpg",
+      "captions": "/media/sql-mystery/index--index.ar.vtt",
+      "duration": "2:03",
+      "bytes": 2948616,
+      "sha256": "60943ade4a583862a9859f3446233a98604bdc638c01b8e7d0d322e8612ca1e9",
+      "added": "2026-12-18"
     },
     "/book/sql-mystery/walkthrough/index/": {
       "label": "الفيديو الأول · شرح تفصيلي للمبتدئين",
