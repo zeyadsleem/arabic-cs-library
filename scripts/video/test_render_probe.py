@@ -137,21 +137,27 @@ class PosterTiming(unittest.TestCase):
     """The poster is the first frame a reader sees; it must not photograph a
     card whose second state is still hidden."""
 
-    def test_derived_after_the_reveal(self):
-        at, early = assemble.poster_sample_at({}, 4.198, 20)
-        self.assertAlmostEqual(at, 4.798)
-        self.assertFalse(early)
+    def test_a_derived_moment_sits_before_the_reveal(self):
+        # The rule changed on 17 Dec: the poster belongs BEFORE the reveal, because
+        # the reveal only adds text that does not survive the reduction to a
+        # thumbnail. The old assertion here expected reveal + 0.6 and called that
+        # correct, which is the rule this file was written under and no longer is.
+        at, late = assemble.poster_sample_at({}, 4.198, 20)
+        self.assertAlmostEqual(at, 3.598)
+        self.assertFalse(late)
 
     def test_no_reveal_keeps_the_old_default(self):
         self.assertEqual(assemble.poster_sample_at({}, 0, 20), (1.5, False))
 
-    def test_an_explicit_at_after_the_reveal_is_kept(self):
-        self.assertEqual(assemble.poster_sample_at({"at": 5.6}, 4.198, 20), (5.6, False))
+    def test_an_explicit_at_after_the_reveal_is_reported(self):
+        # An explicit moment is obeyed, and reported: a hand-written 5.6 against a
+        # reveal at 4.198 photographs the card's finished state.
+        self.assertEqual(assemble.poster_sample_at({"at": 5.6}, 4.198, 20), (5.6, True))
 
-    def test_an_explicit_at_before_the_reveal_is_reported(self):
-        at, early = assemble.poster_sample_at({"at": 3.6}, 4.198, 20)
+    def test_an_explicit_at_before_the_reveal_is_not_reported(self):
+        at, late = assemble.poster_sample_at({"at": 3.6}, 4.198, 20)
         self.assertEqual(at, 3.6)
-        self.assertTrue(early)
+        self.assertFalse(late)
 
     def test_the_sample_stays_inside_the_scene(self):
         at, _ = assemble.poster_sample_at({}, 9.5, 10)

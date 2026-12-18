@@ -219,7 +219,7 @@ def refresh_durations(built, durations):
     return built
 
 
-def write_durations(spec, spec_path, durations, tolerance=0.5, retime=False):
+def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
     """Write each scene's measured duration back into the spec.
 
     The durations are measured from the narration clips at layout time and then
@@ -241,6 +241,13 @@ def write_durations(spec, spec_path, durations, tolerance=0.5, retime=False):
     and names itself, and only --retime says the difference is the point. A re-voice
     moves a duration by a second or two and is the case this exists to allow; 13s
     becoming 2.45s is not a re-voice, it is the wrong file.
+
+    The tolerance is 2.0s, not 0.5s, and the reason is that 0.5s refused the case the
+    paragraph above says it exists to allow: a re-voice of 22.00s to 21.437s moved
+    more than half a second and was stopped before it could be written, so the only
+    way through a genuine re-voice was --retime, which is meant for "the difference is
+    the point" rather than for "the voice was re-recorded". Two seconds still catches
+    the wrong file by a wide margin - the case this guard was built for moves ten.
     """
     path = spec_path
     if not path or not os.path.exists(path):

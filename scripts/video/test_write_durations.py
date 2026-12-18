@@ -81,6 +81,24 @@ class WriteBack(unittest.TestCase):
         self.assertEqual(build.write_durations(SPEC, self.path, [1.0, 2.0]), 0)
         self.assertEqual(self.text(), before)
 
+    def test_a_wrong_file_is_still_refused(self):
+        # The guard exists for this: a clip ten seconds shorter than the scene was
+        # written for is not a re-voice, and writing it back would make the spec
+        # describe a film nobody made.
+        self.write()
+        before = self.text()
+        with self.assertRaises(SystemExit) as caught:
+            build.write_durations(SPEC, self.path, [2.45, 18.0, 7.18])
+        self.assertIn("refusing to write", str(caught.exception))
+        self.assertEqual(self.text(), before)
+
+    def test_a_re_voice_inside_two_seconds_writes(self):
+        # 22.00 to 21.437 is a re-recorded take, which is the case the tolerance
+        # exists to allow; at 0.5s it was refused and the test suite said so.
+        self.write()
+        changed = build.write_durations(SPEC, self.path, [21.437, 18.0, 7.18])
+        self.assertEqual(changed, 2)
+
     def test_a_missing_spec_is_not_an_error(self):
         self.assertEqual(build.write_durations(SPEC, os.path.join(self.dir, "nope.json"), [1.0, 2.0, 3.0]), 0)
 
