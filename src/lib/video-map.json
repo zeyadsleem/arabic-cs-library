@@ -3895,8 +3895,18 @@
       "sha256": "de60de64ab8961477bc837ef573809eb539b3624fb86799e9c0776f5bf711123",
       "added": "2026-12-12"
     },
+    "/book/open-workbook-cryptology/preface/index/": {
+      "label": "تصدير",
+      "src": "https://archive.org/download/arabic-cs-library-videos/open-workbook-cryptology--preface--index.mp4",
+      "poster": "/media/open-workbook-cryptology/preface--index-poster.jpg",
+      "captions": "/media/open-workbook-cryptology/preface--index.ar.vtt",
+      "duration": "1:16",
+      "bytes": 1891790,
+      "sha256": "fd8fbea4492ea9dc112ec8e7ab66eb12f10849412fa1ff57fa98081d2f4dac1f",
+      "added": "2026-12-18"
+    },
     "/book/open-workbook-cryptology/ch01/index/": {
-      "label": "الفيديو الأول · مقدّمات: من شيفرة قيصر إلى القرص الواحد",
+      "label": "الفيديو الأول · مقدّمات",
       "src": "https://archive.org/download/arabic-cs-library-videos/open-workbook-cryptology-ch01-v2-lufs1.mp4",
       "poster": "/media/open-workbook-cryptology/ch01--index-poster.jpg",
       "captions": "/media/open-workbook-cryptology/ch01--index.ar.vtt",
@@ -3905,6 +3915,16 @@
       "sha256": "9dd0cb70e039fa8d4c79478d7df19e6159e1c86c449523c0739bccd6ea46e134",
       "added": "2026-12-12",
       "appended": "2026-12-14"
+    },
+    "/book/open-workbook-cryptology/ch02/index/": {
+      "label": "الفيديو الثاني · شيفرات الكتل",
+      "src": "https://archive.org/download/arabic-cs-library-videos/open-workbook-cryptology--ch02--index.mp4",
+      "poster": "/media/open-workbook-cryptology/ch02--index-poster.jpg",
+      "captions": "/media/open-workbook-cryptology/ch02--index.ar.vtt",
+      "duration": "3:35",
+      "bytes": 5278684,
+      "sha256": "eeb52ad056229c72dec5b445be5a32a89f026c0b70ceac965ffeca6f8995cb9d",
+      "added": "2026-12-18"
     },
     "/book/ostep/cpu-api/index/": {
       "label": "الفيديو الخامس · استراحة: واجهة برمجة العمليات",
