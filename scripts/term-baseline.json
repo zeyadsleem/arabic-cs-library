@@ -1,0 +1,217 @@
+{
+  "note": "per-course counts the term gate allows; a course that grows past one of them fails the run. Regenerate with --update-baseline after a change that is meant to raise a number.",
+  "courses": {
+    "500-lines": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "ahastack": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "algorithms-unplugged": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "aosabook": {
+      "driftSites": 0,
+      "numberSites": 22
+    },
+    "backend-first-principles": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "better-auth": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "crafting-interpreters": {
+      "driftSites": 0,
+      "numberSites": 5
+    },
+    "crypto-101": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "cryptopals": {
+      "driftSites": 0,
+      "numberSites": 1
+    },
+    "database-foundations": {
+      "driftSites": 0,
+      "numberSites": 1
+    },
+    "db-design": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "db-performance-at-scale": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "devops-roadmap": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "discrete-math": {
+      "driftSites": 0,
+      "numberSites": 2
+    },
+    "dive-into-systems": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "effective-go": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "frontend-architecture": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "game-programming-patterns": {
+      "driftSites": 0,
+      "numberSites": 2
+    },
+    "go-faq": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "go-production": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "go-style": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "go-tasker": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "hello-algo": {
+      "driftSites": 0,
+      "numberSites": 42
+    },
+    "hono": {
+      "driftSites": 0,
+      "numberSites": 1
+    },
+    "how-to-write-go-code": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "hpbn": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "introtcs": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "kinney": {
+      "driftSites": 0,
+      "numberSites": 23
+    },
+    "learn-ocaml": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "mathematics-for-cs": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "mckinsey-ar": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "missing-semester": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "mit-6100l": {
+      "driftSites": 0,
+      "numberSites": 219
+    },
+    "mooc": {
+      "driftSites": 0,
+      "numberSites": 11
+    },
+    "nand2tetris-1": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "nand2tetris-2": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "network-security": {
+      "driftSites": 0,
+      "numberSites": 1
+    },
+    "networks-systems-approach": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "ocaml-cs3110": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "ocaml-manual": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "open-data-structures": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "open-workbook-cryptology": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "ostep": {
+      "driftSites": 0,
+      "numberSites": 87
+    },
+    "patterns-dev": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "pgexercises": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "postgres-internals": {
+      "driftSites": 0,
+      "numberSites": 1
+    },
+    "select-star-sql": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "sicp": {
+      "driftSites": 0,
+      "numberSites": 2
+    },
+    "sql-mystery": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "tanstack-form": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "tanstack-router": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "use-the-index-luke": {
+      "driftSites": 0,
+      "numberSites": 0
+    },
+    "xv6": {
+      "driftSites": 0,
+      "numberSites": 0
+    }
+  }
+}

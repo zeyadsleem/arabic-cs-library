@@ -75,7 +75,8 @@ const LATIN = /[A-Za-z]/;
 
 function usage(message) {
   if (message) console.error(message + '\n');
-  console.error(`Usage: node scripts/check-term-variants.mjs <course> [--raw] [--headings] [--strict] [--json]
+  console.error(`Usage: node scripts/check-term-variants.mjs <course> [--raw] [--headings] [--strict] [--json] [--baseline <file>]
+                                      node scripts/check-term-variants.mjs --all [--json] [--baseline <file>] [--update-baseline]
                                       [--glossary <file>] [--pages <dir>]
                                       [--max-words N] [--limit N]
        node scripts/check-term-variants.mjs --all [--json]`);
@@ -85,6 +86,8 @@ function usage(message) {
 const flags = {
   raw: false,
   strict: false,
+  baseline: path.join(root, 'scripts/term-baseline.json'),
+  updateBaseline: false,
   json: false,
   all: false,
   headings: false,
@@ -100,6 +103,8 @@ const positional = [];
     const arg = args[i];
     if (arg === '--raw') flags.raw = true;
     else if (arg === '--strict') flags.strict = true;
+    else if (arg === '--baseline') flags.baseline = path.resolve(args[++i]);
+    else if (arg === '--update-baseline') flags.updateBaseline = true;
     else if (arg === '--json') flags.json = true;
     else if (arg === '--all') flags.all = true;
     else if (arg === '--headings') flags.headings = true;
@@ -731,6 +736,38 @@ function courseNames() {
 }
 
 try {
+  // A committed baseline, the way the collision gate carries its records: a course
+  // may not grow past the counts in this file, and a course that is not in it starts
+  // at zero. Without a file the run is what it always was, a report.
+  function readBaseline() {
+    try {
+      return JSON.parse(fs.readFileSync(flags.baseline, 'utf8'));
+    } catch {
+      return null;
+    }
+  }
+  function baselineCounts(summary) {
+    const courses = {};
+    for (const row of summary) {
+      if (row.error) continue;
+      courses[row.course] = { driftSites: row.driftSites, numberSites: row.numberSites };
+    }
+    return { note: 'per-course counts the term gate allows; a course that grows past one of them fails the run. Regenerate with --update-baseline after a change that is meant to raise a number.', courses };
+  }
+  function overBaseline(summary, baseline) {
+    if (!baseline || !baseline.courses) return [];
+    const out = [];
+    for (const row of summary) {
+      if (row.error) continue;
+      const allowed = baseline.courses[row.course] ?? { driftSites: 0, numberSites: 0 };
+      const grew = [];
+      if (row.driftSites > (allowed.driftSites ?? 0)) grew.push(`drift ${allowed.driftSites ?? 0} -> ${row.driftSites}`);
+      if (row.numberSites > (allowed.numberSites ?? 0)) grew.push(`number forms ${allowed.numberSites ?? 0} -> ${row.numberSites}`);
+      if (grew.length) out.push({ course: row.course, grew });
+    }
+    return out;
+  }
+
   if (flags.all) {
     const summary = [];
     for (const course of courseNames()) {
@@ -782,7 +819,20 @@ try {
     const broken = summary.filter((row) => row.error);
     if (failed.length) console.error(`\n${failed.length} course(s) with one term under two names: ${failed.map((row) => row.course).join(', ')}`);
     if (broken.length) console.error(`${broken.length} course(s) could not be checked: ${broken.map((row) => row.course).join(', ')}`);
-    process.exitCode = failed.length || broken.length ? 1 : 0;
+
+    if (flags.updateBaseline) {
+      const next = baselineCounts(summary);
+      fs.writeFileSync(flags.baseline, `${JSON.stringify(next, null, 2)}\n`);
+      console.log(`baseline written: ${path.relative(root, flags.baseline)} (${Object.keys(next.courses).length} courses)`);
+    }
+    const baseline = flags.updateBaseline ? baselineCounts(summary) : readBaseline();
+    const grew = overBaseline(summary, baseline);
+    if (grew.length) {
+      console.error(`\n${grew.length} course(s) grew past ${path.relative(root, flags.baseline)}:`);
+      for (const row of grew) console.error(`  ${row.course}: ${row.grew.join(', ')}`);
+      console.error('  Fix the page, or raise the baseline in a commit that says why: --update-baseline');
+    }
+    process.exitCode = failed.length || broken.length || grew.length ? 1 : 0;
   } else {
     const result = analyse(positional[0]);
     if (flags.json) console.log(JSON.stringify(result, null, 2));
