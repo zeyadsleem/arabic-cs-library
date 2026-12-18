@@ -3,7 +3,7 @@ title: "Dashboards, alerts and what deserves a page"
 lang: en
 chapter: observability
 slug: monitoring-and-alerting
-order: 61
+order: 63
 source: "https://www.youtube.com/watch?v=5PEuwgLOQQM&t=720s"
 ---
 

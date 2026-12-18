@@ -3,7 +3,7 @@ title: "Load balancer algorithms and health checks"
 lang: en
 chapter: scaling-part-2
 slug: load-balancing
-order: 79
+order: 81
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=1000s"
 ---
 

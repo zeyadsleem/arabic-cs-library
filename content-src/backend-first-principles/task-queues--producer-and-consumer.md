@@ -3,7 +3,7 @@ title: "Producers, consumers and acknowledgement"
 lang: en
 chapter: task-queues
 slug: producer-and-consumer
-order: 47
+order: 49
 source: "https://www.youtube.com/watch?v=r-nQsyguU1Y&t=1200s"
 ---
 

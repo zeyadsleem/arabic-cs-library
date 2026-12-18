@@ -3,7 +3,7 @@ title: "Images, daemons and layers"
 lang: en
 chapter: devops
 slug: containers-and-images
-order: 130
+order: 132
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=1800s"
 ---
 

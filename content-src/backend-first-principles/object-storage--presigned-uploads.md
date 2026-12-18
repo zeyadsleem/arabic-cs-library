@@ -3,7 +3,7 @@ title: "Pre-signed URLs and direct uploads"
 lang: en
 chapter: object-storage
 slug: presigned-uploads
-order: 95
+order: 97
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=4230s"
 ---
 

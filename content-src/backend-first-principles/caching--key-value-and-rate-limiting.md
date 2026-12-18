@@ -3,7 +3,7 @@ title: "A key-value store and rate limiting"
 lang: en
 chapter: caching
 slug: key-value-and-rate-limiting
-order: 45
+order: 47
 source: "https://www.youtube.com/watch?v=estH64OkwxU&t=3420s"
 ---
 

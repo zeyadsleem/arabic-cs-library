@@ -3,7 +3,7 @@ title: "Delivery, headers and signatures"
 lang: en
 chapter: webhooks
 slug: delivery-and-verification
-order: 124
+order: 126
 source: "https://www.youtube.com/watch?v=eWM0CVReP04&t=700s"
 ---
 

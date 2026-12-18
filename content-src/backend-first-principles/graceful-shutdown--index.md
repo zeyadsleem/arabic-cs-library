@@ -3,7 +3,7 @@ title: "What really happens when you stop a server"
 lang: en
 chapter: graceful-shutdown
 slug: index
-order: 64
+order: 66
 source: "https://www.youtube.com/watch?v=6rfBgphiCWM&t=0s"
 ---
 

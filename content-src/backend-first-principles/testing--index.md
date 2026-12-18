@@ -3,7 +3,7 @@ title: "The point of a test: catching regressions"
 lang: en
 chapter: testing
 slug: index
-order: 106
+order: 108
 source: "https://www.youtube.com/watch?v=HgVrfHX92y4&t=0s"
 ---
 

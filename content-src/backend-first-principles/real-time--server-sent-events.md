@@ -3,7 +3,7 @@ title: "Server-sent events"
 lang: en
 chapter: real-time
 slug: server-sent-events
-order: 102
+order: 104
 source: "https://www.youtube.com/watch?v=wUQryt697cs&t=780s"
 ---
 

@@ -3,7 +3,7 @@ title: "Latency, retries and observability"
 lang: en
 chapter: webhooks
 slug: operating-webhooks
-order: 127
+order: 129
 source: "https://www.youtube.com/watch?v=eWM0CVReP04&t=2800s"
 ---
 

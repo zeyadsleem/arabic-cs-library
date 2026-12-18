@@ -3,7 +3,7 @@ title: "Latency, CDN and edge computing"
 lang: en
 chapter: scaling-part-2
 slug: latency-and-cdn
-order: 81
+order: 83
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=2940s"
 ---
 

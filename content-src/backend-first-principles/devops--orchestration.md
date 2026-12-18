@@ -3,7 +3,7 @@ title: "Scheduling, ingress and load balancing"
 lang: en
 chapter: devops
 slug: orchestration
-order: 131
+order: 133
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=2900s"
 ---
 

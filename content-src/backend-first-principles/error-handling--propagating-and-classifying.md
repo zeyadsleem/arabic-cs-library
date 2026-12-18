@@ -3,7 +3,7 @@ title: "Carrying an error up without losing its meaning"
 lang: en
 chapter: error-handling
 slug: propagating-and-classifying
-order: 54
+order: 56
 source: "https://www.youtube.com/watch?v=8NaM_9aKS24&t=2400s"
 ---
 

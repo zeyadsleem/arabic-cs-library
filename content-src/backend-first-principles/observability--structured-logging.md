@@ -3,7 +3,7 @@ title: "Structured logs along the request lifecycle"
 lang: en
 chapter: observability
 slug: structured-logging
-order: 62
+order: 64
 source: "https://www.youtube.com/watch?v=5PEuwgLOQQM&t=1440s"
 ---
 

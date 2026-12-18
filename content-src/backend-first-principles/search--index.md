@@ -3,7 +3,7 @@ title: "Why a database query is not search"
 lang: en
 chapter: search
 slug: index
-order: 50
+order: 52
 source: "https://www.youtube.com/watch?v=7_sovzAhRSM&t=0s"
 ---
 

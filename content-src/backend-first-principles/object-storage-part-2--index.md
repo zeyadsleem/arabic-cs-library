@@ -3,7 +3,7 @@ title: "Multipart uploads: why one PUT is not enough"
 lang: en
 chapter: object-storage-part-2
 slug: index
-order: 96
+order: 98
 source: "https://www.youtube.com/watch?v=iWrVCxexUWY&t=0s"
 ---
 

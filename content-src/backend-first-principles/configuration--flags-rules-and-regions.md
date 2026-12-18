@@ -3,7 +3,7 @@ title: "Feature flags, business rules and per-region settings"
 lang: en
 chapter: configuration
 slug: flags-rules-and-regions
-order: 57
+order: 59
 source: "https://www.youtube.com/watch?v=GR9NtirPXyc&t=540s"
 ---
 

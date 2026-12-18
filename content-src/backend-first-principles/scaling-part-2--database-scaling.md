@@ -3,7 +3,7 @@ title: "Read replicas, replication lag and sharding"
 lang: en
 chapter: scaling-part-2
 slug: database-scaling
-order: 80
+order: 82
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=1700s"
 ---
 

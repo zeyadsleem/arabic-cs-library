@@ -3,7 +3,7 @@ title: "Latency, throughput and percentiles"
 lang: en
 chapter: scaling
 slug: index
-order: 74
+order: 76
 source: "https://www.youtube.com/watch?v=z7kt_p44rjs&t=0s"
 ---
 

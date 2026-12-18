@@ -3,7 +3,7 @@ title: "Retries, timeouts and idempotency"
 lang: en
 chapter: task-queues
 slug: idempotency-and-retries
-order: 48
+order: 50
 source: "https://www.youtube.com/watch?v=r-nQsyguU1Y&t=2100s"
 ---
 

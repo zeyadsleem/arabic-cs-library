@@ -3,7 +3,7 @@ title: "Measuring before optimising"
 lang: en
 chapter: scaling
 slug: measuring
-order: 75
+order: 77
 source: "https://www.youtube.com/watch?v=z7kt_p44rjs&t=1200s"
 ---
 

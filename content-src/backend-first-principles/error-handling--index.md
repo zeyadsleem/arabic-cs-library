@@ -3,7 +3,7 @@ title: "The kinds of errors a backend meets"
 lang: en
 chapter: error-handling
 slug: index
-order: 52
+order: 54
 source: "https://www.youtube.com/watch?v=8NaM_9aKS24&t=0s"
 ---
 

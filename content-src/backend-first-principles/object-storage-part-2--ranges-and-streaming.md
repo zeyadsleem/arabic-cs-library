@@ -3,7 +3,7 @@ title: "Range requests, resumable downloads and video"
 lang: en
 chapter: object-storage-part-2
 slug: ranges-and-streaming
-order: 99
+order: 101
 source: "https://www.youtube.com/watch?v=iWrVCxexUWY&t=2400s"
 ---
 

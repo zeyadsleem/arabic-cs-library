@@ -3,7 +3,7 @@ title: "Versions and breaking changes"
 lang: en
 chapter: openapi
 slug: versioning-and-evolution
-order: 121
+order: 123
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=1900s"
 ---
 

@@ -3,7 +3,7 @@ title: "Threads: how the OS schedules them and what they cost"
 lang: en
 chapter: concurrency
 slug: threads
-order: 85
+order: 87
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=1200s"
 ---
 

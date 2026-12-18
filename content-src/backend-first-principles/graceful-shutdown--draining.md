@@ -3,7 +3,7 @@ title: "Stop accepting, then drain what is in flight"
 lang: en
 chapter: graceful-shutdown
 slug: draining
-order: 66
+order: 68
 source: "https://www.youtube.com/watch?v=6rfBgphiCWM&t=1200s"
 ---
 

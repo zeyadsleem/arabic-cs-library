@@ -3,7 +3,7 @@ title: "Why a request should not wait for the work"
 lang: en
 chapter: task-queues
 slug: index
-order: 46
+order: 48
 source: "https://www.youtube.com/watch?v=r-nQsyguU1Y&t=0s"
 ---
 

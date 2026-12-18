@@ -3,7 +3,7 @@ title: "Files, formats and which value wins"
 lang: en
 chapter: configuration
 slug: files-formats-and-precedence
-order: 58
+order: 60
 source: "https://www.youtube.com/watch?v=GR9NtirPXyc&t=1260s"
 ---
 

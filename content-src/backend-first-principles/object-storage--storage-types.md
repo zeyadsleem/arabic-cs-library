@@ -3,7 +3,7 @@ title: "Block, file and object storage"
 lang: en
 chapter: object-storage
 slug: storage-types
-order: 91
+order: 93
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=1290s"
 ---
 

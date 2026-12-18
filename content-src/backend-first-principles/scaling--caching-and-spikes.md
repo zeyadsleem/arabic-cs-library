@@ -3,7 +3,7 @@ title: "Caching, spikes and invalidation"
 lang: en
 chapter: scaling
 slug: caching-and-spikes
-order: 77
+order: 79
 source: "https://www.youtube.com/watch?v=z7kt_p44rjs&t=4500s"
 ---
 

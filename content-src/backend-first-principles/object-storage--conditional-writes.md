@@ -3,7 +3,7 @@ title: "Conditional writes and silent overwrites"
 lang: en
 chapter: object-storage
 slug: conditional-writes
-order: 94
+order: 96
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=3800s"
 ---
 

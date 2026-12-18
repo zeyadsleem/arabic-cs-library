@@ -3,7 +3,7 @@ title: "Invalidation, staleness and the tradeoffs"
 lang: en
 chapter: caching
 slug: invalidation-and-tradeoffs
-order: 44
+order: 46
 source: "https://www.youtube.com/watch?v=estH64OkwxU&t=2280s"
 ---
 

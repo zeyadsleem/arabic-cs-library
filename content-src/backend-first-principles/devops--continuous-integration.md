@@ -3,7 +3,7 @@ title: "The pipeline in the repository"
 lang: en
 chapter: devops
 slug: continuous-integration
-order: 129
+order: 131
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=800s"
 ---
 

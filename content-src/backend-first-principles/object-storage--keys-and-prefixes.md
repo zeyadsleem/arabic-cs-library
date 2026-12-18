@@ -3,7 +3,7 @@ title: "Keys, prefixes and a flat namespace"
 lang: en
 chapter: object-storage
 slug: keys-and-prefixes
-order: 92
+order: 94
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=2100s"
 ---
 

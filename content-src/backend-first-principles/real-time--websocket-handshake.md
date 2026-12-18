@@ -3,7 +3,7 @@ title: "WebSocket: an HTTP upgrade"
 lang: en
 chapter: real-time
 slug: websocket-handshake
-order: 103
+order: 105
 source: "https://www.youtube.com/watch?v=wUQryt697cs&t=1050s"
 ---
 

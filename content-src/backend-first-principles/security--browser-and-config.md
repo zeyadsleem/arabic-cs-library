@@ -3,7 +3,7 @@ title: "The browser surface, misconfiguration and defence in depth"
 lang: en
 chapter: security
 slug: browser-and-config
-order: 73
+order: 75
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=7800s"
 ---
 

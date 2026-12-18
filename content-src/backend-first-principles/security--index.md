@@ -3,7 +3,7 @@ title: "Security as a way of thinking, not a checklist"
 lang: en
 chapter: security
 slug: index
-order: 68
+order: 70
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=0s"
 ---
 

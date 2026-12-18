@@ -3,7 +3,7 @@ title: "Zero downtime and rollback"
 lang: en
 chapter: devops
 slug: deployment-strategies
-order: 132
+order: 134
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=4100s"
 ---
 

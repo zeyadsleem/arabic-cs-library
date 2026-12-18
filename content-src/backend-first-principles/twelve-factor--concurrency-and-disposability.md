@@ -3,7 +3,7 @@ title: "Processes, scaling and crash-only"
 lang: en
 chapter: twelve-factor
 slug: concurrency-and-disposability
-order: 116
+order: 118
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=3900s"
 ---
 

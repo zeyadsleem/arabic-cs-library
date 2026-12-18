@@ -3,7 +3,7 @@ title: "The database is usually the bottleneck"
 lang: en
 chapter: scaling
 slug: database-first
-order: 76
+order: 78
 source: "https://www.youtube.com/watch?v=z7kt_p44rjs&t=2700s"
 ---
 

@@ -3,7 +3,7 @@ title: "Config in the environment, services attached"
 lang: en
 chapter: twelve-factor
 slug: config-and-backing-services
-order: 114
+order: 116
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=1900s"
 ---
 

@@ -3,7 +3,7 @@ title: "Why a local disk cannot hold your uploads"
 lang: en
 chapter: object-storage
 slug: index
-order: 90
+order: 92
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=0s"
 ---
 

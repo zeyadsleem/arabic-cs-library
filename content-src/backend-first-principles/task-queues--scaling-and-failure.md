@@ -3,7 +3,7 @@ title: "Scaling workers and handling failure"
 lang: en
 chapter: task-queues
 slug: scaling-and-failure
-order: 49
+order: 51
 source: "https://www.youtube.com/watch?v=r-nQsyguU1Y&t=2880s"
 ---
 

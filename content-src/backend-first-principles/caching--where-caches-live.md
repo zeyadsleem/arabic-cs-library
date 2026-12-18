@@ -3,7 +3,7 @@ title: "DNS, the CDN, the browser and the OS"
 lang: en
 chapter: caching
 slug: where-caches-live
-order: 43
+order: 45
 source: "https://www.youtube.com/watch?v=estH64OkwxU&t=1020s"
 ---
 

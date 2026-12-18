@@ -3,7 +3,7 @@ title: "Secrets, encryption and rotation"
 lang: en
 chapter: configuration
 slug: secrets-and-encryption
-order: 59
+order: 61
 source: "https://www.youtube.com/watch?v=GR9NtirPXyc&t=1740s"
 ---
 

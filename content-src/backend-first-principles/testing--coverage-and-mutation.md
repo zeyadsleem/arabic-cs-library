@@ -3,7 +3,7 @@ title: "Coverage, mutation testing and complexity"
 lang: en
 chapter: testing
 slug: coverage-and-mutation
-order: 111
+order: 113
 source: "https://www.youtube.com/watch?v=HgVrfHX92y4&t=4200s"
 ---
 

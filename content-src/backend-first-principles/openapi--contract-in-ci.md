@@ -3,7 +3,7 @@ title: "The contract as a build check"
 lang: en
 chapter: openapi
 slug: contract-in-ci
-order: 122
+order: 124
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=2300s"
 ---
 

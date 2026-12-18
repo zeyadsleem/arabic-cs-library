@@ -3,7 +3,7 @@ title: "One codebase, declared dependencies"
 lang: en
 chapter: twelve-factor
 slug: codebase-and-dependencies
-order: 113
+order: 115
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=900s"
 ---
 

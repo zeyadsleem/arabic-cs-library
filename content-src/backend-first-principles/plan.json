@@ -443,9 +443,23 @@
           "code": true
         },
         {
+          "slug": "transactions",
+          "titleEn": "Transactions",
+          "start": 6000,
+          "end": 7400,
+          "code": true
+        },
+        {
+          "slug": "joins",
+          "titleEn": "Joins and what they cost",
+          "start": 6300,
+          "end": 6650,
+          "code": true
+        },
+        {
           "slug": "transactions-and-queries",
           "titleEn": "Sample data, parameterised queries, pagination and filtering",
-          "start": 6000,
+          "start": 6650,
           "end": 7400,
           "code": true
         },

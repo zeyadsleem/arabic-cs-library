@@ -3,7 +3,7 @@ title: "Uploading straight from the browser"
 lang: en
 chapter: object-storage-part-2
 slug: browser-uploads
-order: 97
+order: 99
 source: "https://www.youtube.com/watch?v=iWrVCxexUWY&t=900s"
 ---
 

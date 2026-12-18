@@ -3,7 +3,7 @@ title: "Polling, then long polling"
 lang: en
 chapter: real-time
 slug: index
-order: 101
+order: 103
 source: "https://www.youtube.com/watch?v=wUQryt697cs&t=0s"
 ---
 

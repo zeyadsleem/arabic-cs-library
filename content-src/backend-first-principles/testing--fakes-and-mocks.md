@@ -3,7 +3,7 @@ title: "Stubs, fakes and mocks"
 lang: en
 chapter: testing
 slug: fakes-and-mocks
-order: 108
+order: 110
 source: "https://www.youtube.com/watch?v=HgVrfHX92y4&t=1800s"
 ---
 

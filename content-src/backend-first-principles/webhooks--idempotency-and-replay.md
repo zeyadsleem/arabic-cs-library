@@ -3,7 +3,7 @@ title: "Delivery ids, duplicates and replay"
 lang: en
 chapter: webhooks
 slug: idempotency-and-replay
-order: 125
+order: 127
 source: "https://www.youtube.com/watch?v=eWM0CVReP04&t=1400s"
 ---
 

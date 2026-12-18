@@ -3,7 +3,7 @@ title: "Preventing errors and catching them early"
 lang: en
 chapter: error-handling
 slug: preventing-and-detecting
-order: 53
+order: 55
 source: "https://www.youtube.com/watch?v=8NaM_9aKS24&t=1200s"
 ---
 

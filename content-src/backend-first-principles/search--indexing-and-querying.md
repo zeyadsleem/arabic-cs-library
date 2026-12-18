@@ -3,7 +3,7 @@ title: "An inverted index in practice"
 lang: en
 chapter: search
 slug: indexing-and-querying
-order: 51
+order: 53
 source: "https://www.youtube.com/watch?v=7_sovzAhRSM&t=1320s"
 ---
 

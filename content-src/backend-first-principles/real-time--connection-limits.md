@@ -3,7 +3,7 @@ title: "Frames, ping/pong and the limits of one machine"
 lang: en
 chapter: real-time
 slug: connection-limits
-order: 104
+order: 106
 source: "https://www.youtube.com/watch?v=wUQryt697cs&t=1500s"
 ---
 

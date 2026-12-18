@@ -3,7 +3,7 @@ title: "What configuration is, and what it is not"
 lang: en
 chapter: configuration
 slug: index
-order: 56
+order: 58
 source: "https://www.youtube.com/watch?v=GR9NtirPXyc&t=0s"
 ---
 

@@ -3,7 +3,7 @@ title: "Race conditions survive a single thread"
 lang: en
 chapter: concurrency
 slug: race-conditions
-order: 89
+order: 91
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=4800s"
 ---
 

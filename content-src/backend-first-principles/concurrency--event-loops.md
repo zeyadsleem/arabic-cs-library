@@ -3,7 +3,7 @@ title: "Event loops and callbacks"
 lang: en
 chapter: concurrency
 slug: event-loops
-order: 86
+order: 88
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=2250s"
 ---
 

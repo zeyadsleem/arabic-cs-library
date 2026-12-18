@@ -3,7 +3,7 @@ title: "Downloads, CDN and signed URLs"
 lang: en
 chapter: object-storage-part-2
 slug: downloads-and-cdn
-order: 98
+order: 100
 source: "https://www.youtube.com/watch?v=iWrVCxexUWY&t=1650s"
 ---
 

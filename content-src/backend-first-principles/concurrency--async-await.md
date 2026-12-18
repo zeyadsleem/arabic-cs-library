@@ -3,7 +3,7 @@ title: "async/await as a state machine"
 lang: en
 chapter: concurrency
 slug: async-await
-order: 88
+order: 90
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=4350s"
 ---
 

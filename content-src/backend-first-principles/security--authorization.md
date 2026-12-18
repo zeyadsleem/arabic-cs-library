@@ -3,7 +3,7 @@ title: "Authorization: ownership, roles and default deny"
 lang: en
 chapter: security
 slug: authorization
-order: 72
+order: 74
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=6300s"
 ---
 

@@ -3,7 +3,7 @@ title: "Generated clients, both directions"
 lang: en
 chapter: openapi
 slug: code-first-vs-design-first
-order: 120
+order: 122
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=1250s"
 ---
 

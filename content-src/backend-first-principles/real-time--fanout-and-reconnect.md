@@ -3,7 +3,7 @@ title: "Pub/sub fan-out, reconnection and shared state"
 lang: en
 chapter: real-time
 slug: fanout-and-reconnect
-order: 105
+order: 107
 source: "https://www.youtube.com/watch?v=wUQryt697cs&t=2400s"
 ---
 

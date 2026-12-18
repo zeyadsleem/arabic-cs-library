@@ -3,7 +3,7 @@ title: "Machine setup, install scripts and backups"
 lang: en
 chapter: devops
 slug: infrastructure-and-backups
-order: 133
+order: 135
 source: "https://www.youtube.com/watch?v=_E8X5RIJfQ4&t=5200s"
 ---
 

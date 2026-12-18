@@ -3,7 +3,7 @@ title: "What caching is and why it exists"
 lang: en
 chapter: caching
 slug: index
-order: 42
+order: 44
 source: "https://www.youtube.com/watch?v=estH64OkwxU&t=0s"
 ---
 

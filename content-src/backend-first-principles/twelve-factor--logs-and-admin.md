@@ -3,7 +3,7 @@ title: "Logs as a stream, admin as one-off"
 lang: en
 chapter: twelve-factor
 slug: logs-and-admin
-order: 117
+order: 119
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=4800s"
 ---
 

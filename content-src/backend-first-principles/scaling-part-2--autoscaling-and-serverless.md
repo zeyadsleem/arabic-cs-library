@@ -3,7 +3,7 @@ title: "Autoscaling, serverless and where to start"
 lang: en
 chapter: scaling-part-2
 slug: autoscaling-and-serverless
-order: 83
+order: 85
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=6270s"
 ---
 

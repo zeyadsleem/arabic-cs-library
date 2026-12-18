@@ -3,7 +3,7 @@ title: "Statelessness: the property that makes horizontal scaling work"
 lang: en
 chapter: scaling-part-2
 slug: index
-order: 78
+order: 80
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=0s"
 ---
 

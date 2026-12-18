@@ -1,73 +1,18 @@
 ---
-title: "Transactions, joins, pagination and filtering"
+title: "Sample data, parameterised queries, pagination and filtering"
 lang: en
 chapter: databases
 slug: transactions-and-queries
-order: 40
-source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=6000s"
+order: 42
+source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=6650s"
 ---
 
 > **Lesson video**
 >
-> [12. Mastering Databases with Postgres](https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=6000s)
-> — from 01:40:00 to 02:03:20 of the recording.
+> [12. Mastering Databases with Postgres](https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=6650s)
+> — from 01:50:50 to 02:03:20 of the recording.
 
-[100:01] exists you cannot run the same statements again that's the reason the migration tool maintains a table call schema migration and in that it has a
-[100:13] single field called version and it keeps tag of what is the current version of the migration that we have now that we have our tables ready we want to insert some data into it now in production environments when you actually deploy this back end you will have normal user flows right people will come to your
-[100:31] platform they'll use the front end to sign up with forms and they'll create projects with different different forms you have this pre defined flows when the data will come into your database but
-[100:44] when you're creating your backend when you're modeling your data for a backend engineer when you want to test all those
-[100:51] changes then you want to see how the user interactions will look like basically for testing purposes in
-[100:58] development environments you want to put some test data into your database so that you have something to test with before you deploy whatever changes that you made in the database for that purpose we have a concept called as seeding and seeding basically means you
-[101:16] write some script usually you create another migration or you can put it in the same migration also but the best practices say you create different migration file for seeding data seing
-[101:29] test data test data into your database and it's called sitting basically seting means putting some test data into your database for testing purposes in development environments so let's create
-[101:41] another migration file with the command dbate new seat data SE data and when you
-[101:49] press enter it creates another file called the time stamp stamp and the seat data because this time stamp is greater than the previous one these will be sequentially arranged and now this is end empty what I'll do is I'll again
-[102:03] paste some SQL statements to save some time then we can go through what's happening there how we are inserting the data for seeding purposes these are all the SQL queries using which we are putting some test data into our database into our tables so there is nothing special here basic SQL queries if you
-[102:22] have already explored the basics of SQL the basics of postgress they'll you understand it if you not then please do it it'll make understanding this video much easier so what we doing we are using a CT also called as common table
-[102:35] expression to make it more readable so we are creating an intermediate table called inserted users and in that we are
-[102:43] inserting some test data into the users table taking some sample emails some names some password hashes and we're
-[102:51] inserting it and we returning two fields for this SQL query execution the IDS and the emails of the inserted users and we are taking that and this is an intermediate tib called inserted
-[103:05] profiles what we are doing here is we're taking the inserted users table and using this from inserted users we are doing select select the ID of the user
-[103:18] and we putting the image since the Avatar URL you have mentioned here we are putting some static image URL and
-[103:26] for the bio we are doing a case wi so if email is something like this then put this bio if email is something like this then put this bio for this put this bio otherwise put some logic to put
-[103:39] different different bios for different different users then for the phone field we are just inserting some random phone
-[103:47] number then moving on same way we are inserting some project and etc etc using SQL queries just normal CD so let's go ahead and apply
-[104:01] these migrations on our database so that we have some data to test with for applying the migrations we can do dmate
-[104:08] up and we do it it applies seeds all the data into our database and we can go to
-[104:15] our tool and we can open any table so as you can see projects has some entries
-[104:22] you can click on a row projects project members users all the tables have some some
-[104:29] entries and you can check the entries of the table for users we have this ID this email this full name password hash for the second user we have these entries when you go to user profiles we have
-[104:42] this user ID after URL bio for the second user this is the BIOS third user this is the bio etc etc like same way we also have projects right so our CD is successful and we have some data so that we can start testing now now let's say
-[105:01] we have created the tables we have done some seeding and now we want to build
-[105:08] some apis for the first API that you want to build is you want to fetch the list of all users and you want to send
-[105:15] it to the front end for that we can write a simple query and do select from users and we can execute this and we'll get all the entries right the all the users that exist in the users table now what you want to do is for each user we
-[105:32] also want to send the profile information which is on a different table right we have the user profiles
-[105:39] table so for each user we want to fetch the profile information from the user profiles table and you want to embed
-[105:46] that into the user row and you want to send it to the front end in a single API call we use we don't want the user to make a different call for fetching the profile information that's why we are embedding the profile information before we send it so let's write the query for that usually when we write SQL queries
-[106:06] always start from from section right instead of the select section so that you know exactly where you are drawing your data from so we write from users you and this is called an Alas and
-[106:21] assigning an alas usually a one letter or two letter alas to a particular table name inside an SQL query makes it more convenient to refer to that table again and again in that query right that's why we use Al SS now from users table we
-[106:37] want the information of the user next thing what we want is we want user's profile information which is in a different table okay and it is in the user profiles table now the thing that connects these two tables as you already know is the foreign key so each user profile entry each row in the user
-[107:00] profiles table has a field called user ID which is a foreign key which refers
-[107:07] to the primary key of the user table so what we can do we can use the join operation to join the users table with the user profiles table on a condition which is the user ID should be the same okay and to write that we can say left
-[107:23] join and the reason we are using left join is because for some reason if the user profile in the user profiles table there is not an entry for a particular user okay it is possible in our in our backend system it is possible that the
-[107:40] user has never edited their user profile that's why we have never created an entry for them in the user profiles table so in these situations if we go with inner join we will get an mty
-[107:53] result because what inner join does each condition for a particular condition there should be an entry for both the tables okay since in this case we want the user information in any case right
-[108:06] in any case does not matter whether they have the profile information in the user profiles table or not but we want the user information anyway that's the reason we are going with left joint so that even if there isn't an entry in the
-[108:19] user profiles table we'll still get the value of the users information from the users table okay that's the logic behind
-[108:27] going with left joint and most of the times we'll be using inner joints and left joints then we are writing SQ queries those are the mostly used joints you want to join with the user profiles
-[108:39] table and we'll name it alas up and the condition for the joining is on the join
-[108:47] condition is u. ID the ID field in the users table should be the same as the
-[108:54] user ID field in the user profile table this is the condition okay this is the condition on which we are joining both
-[109:01] these tables now we know where we are drawing our data from okay we have joined two tables we have an join table
-[109:08] and now what we can do we can select in the select phase we'll see what are the data that we want to fetch now that we know where we are drawing our data from we'll see what data we are drawing from
-[109:20] what we'll do we want to fetch everything from the user R so we'll say U do star comma we want to add another field in each row called profile okay so
-[109:35] for that field what you want you want the corresponding Row from the user profiles table and you want to convert
-[109:44] it into a Json and we want to embed it into a field in the user row called as profile okay for that what we can do we write 2 Json B which basically converts
-[109:58] a particular row into a Json it is a inbu function provided by pogress and we can use that to convert it and we can write take up. STAR which means take the corresponding Row from the user profiles table convert it into a Json and name it as profile before returning okay we have
-[110:18] our query now now let's try running it okay and when we run it let's see what
-[110:25] the data looks like and this is what the data looks like we have all the fields from the users table we have ID email full name password hash created at updated that and we have an extra field
-[110:37] called profile which is a Json and that has all the information from the user profiles table okay now using this query in a single API we can send the users
-[110:49] data and the user profile data from a single database call okay using joints another thing to notice here is whatever data whenever we run a particular query in any relational data the data that we
+[110:54] another thing to notice here is whatever data whenever we run a particular query in any relational data the data that we
 [111:03] get returned is in a random format they don't follow any particular format so because of that whenever we run a select query whenever we are returning a list of data points into our front end we have to sort it by default using some column and usually what we do we sort it by the created it column because we want to
 [111:25] return the data in the reverse order of when they were created so that the user can see all the latest users so for that
 [111:33] what you can write order by U do created at you want to take the created at field from the users table and we want to sort by that and we want to sort by descending because we want the latest entries and when you do that and run it we get all the users in the reverse

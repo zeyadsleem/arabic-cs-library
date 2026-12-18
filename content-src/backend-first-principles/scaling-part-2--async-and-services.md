@@ -3,7 +3,7 @@ title: "Background jobs, queues and service boundaries"
 lang: en
 chapter: scaling-part-2
 slug: async-and-services
-order: 82
+order: 84
 source: "https://www.youtube.com/watch?v=sOhAopEwjH4&t=4440s"
 ---
 

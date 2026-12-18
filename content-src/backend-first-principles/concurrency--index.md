@@ -3,7 +3,7 @@ title: "Concurrency versus parallelism, IO bound versus CPU bound"
 lang: en
 chapter: concurrency
 slug: index
-order: 84
+order: 86
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=0s"
 ---
 

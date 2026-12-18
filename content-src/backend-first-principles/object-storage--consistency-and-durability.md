@@ -3,7 +3,7 @@ title: "Durability, erasure coding and strong consistency"
 lang: en
 chapter: object-storage
 slug: consistency-and-durability
-order: 93
+order: 95
 source: "https://www.youtube.com/watch?v=Ie0TjKI9cDI&t=2900s"
 ---
 

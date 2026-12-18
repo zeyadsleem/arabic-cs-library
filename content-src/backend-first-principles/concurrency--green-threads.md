@@ -3,7 +3,7 @@ title: "Green threads and the Go runtime scheduler"
 lang: en
 chapter: concurrency
 slug: green-threads
-order: 87
+order: 89
 source: "https://www.youtube.com/watch?v=bs9MEYRTA30&t=3450s"
 ---
 

@@ -3,7 +3,7 @@ title: "Mapping errors to responses, and what not to reveal"
 lang: en
 chapter: error-handling
 slug: responding-and-mapping
-order: 55
+order: 57
 source: "https://www.youtube.com/watch?v=8NaM_9aKS24&t=3300s"
 ---
 

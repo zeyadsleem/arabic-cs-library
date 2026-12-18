@@ -3,7 +3,7 @@ title: "Cost, durability and the recap"
 lang: en
 chapter: object-storage-part-2
 slug: cost-and-recap
-order: 100
+order: 102
 source: "https://www.youtube.com/watch?v=iWrVCxexUWY&t=2700s"
 ---
 

@@ -3,7 +3,7 @@ title: "Logs, metrics and traces answer different questions"
 lang: en
 chapter: observability
 slug: index
-order: 60
+order: 62
 source: "https://www.youtube.com/watch?v=5PEuwgLOQQM&t=0s"
 ---
 

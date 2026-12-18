@@ -3,7 +3,7 @@ title: "Test-driven development: what it is good for"
 lang: en
 chapter: testing
 slug: tdd
-order: 110
+order: 112
 source: "https://www.youtube.com/watch?v=HgVrfHX92y4&t=3300s"
 ---
 

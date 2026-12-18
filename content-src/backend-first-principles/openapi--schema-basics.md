@@ -3,7 +3,7 @@ title: "Describing paths, schemas and required fields"
 lang: en
 chapter: openapi
 slug: schema-basics
-order: 119
+order: 121
 source: "https://www.youtube.com/watch?v=CwKsU84jIWs&t=650s"
 ---
 

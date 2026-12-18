@@ -307,14 +307,24 @@
           "order": 4
         },
         {
+          "slug": "transactions",
+          "title": "Transactions (المعاملات)",
+          "order": 5
+        },
+        {
+          "slug": "joins",
+          "title": "Joins and what they cost (الربط بين الجداول وثمنه)",
+          "order": 6
+        },
+        {
           "slug": "transactions-and-queries",
           "title": "Sample data, parameterised queries, pagination and filtering (بيانات تجريبية واستعلامات تُكتب ببارامترات، مع الترقيم والتصفية)",
-          "order": 5
+          "order": 7
         },
         {
           "slug": "indexes-and-performance",
           "title": "Indexes and the cost of reading (الفهارس وثمن القراءة)",
-          "order": 6
+          "order": 8
         }
       ]
     },

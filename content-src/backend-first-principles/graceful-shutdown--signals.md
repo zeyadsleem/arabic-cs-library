@@ -3,7 +3,7 @@ title: "Signals: how the system asks a process to stop"
 lang: en
 chapter: graceful-shutdown
 slug: signals
-order: 65
+order: 67
 source: "https://www.youtube.com/watch?v=6rfBgphiCWM&t=660s"
 ---
 

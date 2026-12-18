@@ -3,7 +3,7 @@ title: "Sessions, tokens and how long they live"
 lang: en
 chapter: security
 slug: sessions-and-tokens
-order: 71
+order: 73
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=4500s"
 ---
 

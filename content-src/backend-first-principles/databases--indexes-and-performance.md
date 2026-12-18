@@ -3,7 +3,7 @@ title: "Indexes and the cost of reading"
 lang: en
 chapter: databases
 slug: indexes-and-performance
-order: 41
+order: 43
 source: "https://www.youtube.com/watch?v=F7Vwp2Xo5Do&t=7400s"
 ---
 

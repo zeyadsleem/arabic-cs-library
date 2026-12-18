@@ -3,7 +3,7 @@ title: "Storing passwords: hashing and cost"
 lang: en
 chapter: security
 slug: passwords
-order: 70
+order: 72
 source: "https://www.youtube.com/watch?v=xB1C1xZZW4k&t=3000s"
 ---
 

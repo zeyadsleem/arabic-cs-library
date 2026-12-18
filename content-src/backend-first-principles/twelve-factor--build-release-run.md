@@ -3,7 +3,7 @@ title: "Build, release, run"
 lang: en
 chapter: twelve-factor
 slug: build-release-run
-order: 115
+order: 117
 source: "https://www.youtube.com/watch?v=2_fcv3-XfN4&t=2900s"
 ---
 

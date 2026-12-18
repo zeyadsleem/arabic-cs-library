@@ -3,7 +3,7 @@ title: "Cleanup, timeouts and the second signal"
 lang: en
 chapter: graceful-shutdown
 slug: cleanup-and-timeouts
-order: 67
+order: 69
 source: "https://www.youtube.com/watch?v=6rfBgphiCWM&t=1740s"
 ---
 

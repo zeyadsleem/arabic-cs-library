@@ -3,7 +3,7 @@ title: "Levels, JSON and the context of each line"
 lang: en
 chapter: observability
 slug: levels-and-context
-order: 63
+order: 65
 source: "https://www.youtube.com/watch?v=5PEuwgLOQQM&t=1980s"
 ---
 
