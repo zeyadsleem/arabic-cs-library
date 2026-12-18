@@ -2093,6 +2093,48 @@ BIDI_DIGIT_COLON = re.compile(r"[0-9]\s*:")
 # a full stop in its head and a separator in its byline is inconsistent on one screen.
 # (main, 16 Dec)
 BIDI_AR_NUMBER_FULLSTOP = re.compile(r"[\u0660-\u0669]\s*\.\s*[\u0660-\u0669]")
+
+# A sentence opening on a waw is a defect only when the waw is the conjunction.
+# Testing the letter alone flagged every Arabic verb whose first radical is waw -
+# وقعت، وصل، وضع، وجد - because the letter is the same either way. So the test is
+# the word: strip the waw and ask whether what remains is one of the verb stems that
+# carry the waw as a radical. A word that is not one of those is a conjunction, and
+# "ومتعددة القيم" is still caught while "وقعت جريمة" is not.
+WAW_VERB_STEMS = {
+    "\u0642\u0639",   # وقع
+    "\u0635\u0644",   # وصل
+    "\u0636\u0639",   # وضع
+    "\u062c\u062f",   # وجد
+    "\u0644\u062f",   # ولد
+    "\u0642\u0641",   # وقف
+    "\u0639\u062f",   # وعد
+    "\u062c\u0647",   # وجه
+    "\u0632\u0646",   # وزن
+    "\u0635\u0641",   # وصف
+    "\u062f\u0639",   # ودع
+    "\u0641\u0649",   # وفى
+    "\u0647\u0628",   # وهب
+    "\u0631\u062b",   # ورث
+    "\u062b\u0642",   # وثق
+    "\u0643\u0644",   # وكل
+    "\u0644\u064a",   # ولي
+    "\u0645\u0636",   # ومض
+    "\u0647\u0646",   # وهن
+}
+
+
+def opens_on_clitic_waw(narration):
+    """Whether a narration opens on a waw that is the conjunction, not a radical."""
+    text = (narration or "").strip()
+    if not text.startswith("\u0648") or len(text) < 2:
+        return False
+    # A diacritic between the waw and the stem - وَلَدٌ - would otherwise be read as
+    # part of the stem, so the marks come out before the prefix is compared.
+    rest = re.sub(r"[\u064b-\u0652\u0670]", "", text[1:]).lstrip()
+    if len(rest) < 2:
+        return False
+    return rest[:2] not in WAW_VERB_STEMS
+
 BIDI_WAW_LATIN = re.compile(r"^\s*\u0648\s+[A-Za-z0-9]")
 
 
@@ -2145,7 +2187,7 @@ def gate_bidi(spec):
                     f"the waw is drawn after the Latin run. Start the line on the "
                     f"Latin token or on the Arabic noun, without the conjunction.")
         narration = (scene.get("narration") or "").strip()
-        if narration.startswith("\u0648"):
+        if opens_on_clitic_waw(narration):
             problems.append(
                 f"{sid}: narration opens on a bare waw {narration[:40]!r}. The waw "
                 f"is a clitic, not a word, and a clip is watched alone: drop it and "
