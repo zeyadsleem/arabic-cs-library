@@ -339,7 +339,7 @@
     },
     {
       "en": "UTC",
-      "ar": "التوقيت العالمي المنسّق",
+      "ar": "توقيت عالمي منسّق",
       "firstPage": "date--index",
       "firstSection": "1. Produce a timestamp for 1 a.m. on the 31st of August 2012"
     },

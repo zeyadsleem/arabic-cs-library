@@ -53,7 +53,7 @@
     },
     {
       "en": "Communicating Sequential Processes",
-      "ar": "العمليات التسلسلية المتواصلة",
+      "ar": "عمليات تسلسلية متواصلة",
       "firstPage": "faq--index",
       "firstSection": "Why build concurrency on the ideas of CSP?"
     },
@@ -180,7 +180,7 @@
     },
     {
       "en": "JIT",
-      "ar": "التصريف في وقت التنفيذ",
+      "ar": "تصريف في وقت التنفيذ",
       "firstPage": "faq--index",
       "firstSection": "Why does Go not support methods with type parameters?"
     },

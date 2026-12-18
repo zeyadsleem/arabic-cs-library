@@ -287,7 +287,7 @@
     },
     {
       "en": "mark-sweep",
-      "ar": "الكي والمسح",
+      "ar": "كي ومسح",
       "firstPage": "c1-building-abstractions-with-procedures--index",
       "firstSection": "1.1.8"
     },
@@ -557,7 +557,7 @@
     },
     {
       "en": "streams",
-      "ar": "المجاري",
+      "ar": "مجاري",
       "firstPage": "c3-modularity-objects-and-state--3-5",
       "firstSection": "3.5.1"
     },
@@ -599,7 +599,7 @@
     },
     {
       "en": "time and space",
-      "ar": "الزمن والمساحة",
+      "ar": "زمن ومساحة",
       "firstPage": "c1-building-abstractions-with-procedures--1-2",
       "firstSection": "1.2"
     },

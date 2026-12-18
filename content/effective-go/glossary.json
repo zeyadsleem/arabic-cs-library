@@ -11,7 +11,7 @@
     },
     {
       "en": "CSP",
-      "ar": "العمليات التسلسلية المتواصلة",
+      "ar": "عمليات تسلسلية متواصلة",
       "firstPage": "concurrency--index",
       "firstSection": ""
     },
@@ -83,7 +83,7 @@
     },
     {
       "en": "collection",
-      "ar": "التجميعة",
+      "ar": "تجميعة",
       "firstPage": "interfaces-and-types--index",
       "firstSection": "Interfaces",
       "note": "the page uses مجموعة for both collection and set; the English term is what separates them"

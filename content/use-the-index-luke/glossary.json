@@ -222,7 +222,7 @@
     },
     {
       "en": "covering index",
-      "ar": "فهرساً مُغطّياً",
+      "ar": "فهرس مُغطّى",
       "firstPage": "sql-clustering-index-only-scan-covering-index--index",
       "firstSection": "5.2"
     },

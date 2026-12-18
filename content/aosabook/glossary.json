@@ -311,7 +311,7 @@
     },
     {
       "en": "atomicity",
-      "ar": "الذرّية",
+      "ar": "ذرّية",
       "firstPage": "v2-puppet--index",
       "firstSection": "Transaction"
     },
@@ -647,7 +647,7 @@
     },
     {
       "en": "buffering",
-      "ar": "التخزين الوسيط",
+      "ar": "تخزين وسيط",
       "firstPage": "v1-graphite--index",
       "firstSection": "7.6"
     },
@@ -1019,7 +1019,7 @@
     },
     {
       "en": "clustering",
-      "ar": "التجميع",
+      "ar": "تجميع",
       "firstPage": "v1-graphite--index",
       "firstSection": "Graphite"
     },
@@ -1121,7 +1121,7 @@
     },
     {
       "en": "compilation",
-      "ar": "التصريف",
+      "ar": "تصريف",
       "firstPage": "v2-mediawiki--index",
       "firstSection": "Caching"
     },
@@ -1229,7 +1229,7 @@
     },
     {
       "en": "configuration",
-      "ar": "الإعدادات",
+      "ar": "إعدادات",
       "firstPage": "v2-git--index",
       "firstSection": "6.5"
     },
@@ -1943,7 +1943,7 @@
     },
     {
       "en": "embedded systems",
-      "ar": "الأنظمة المدمجة",
+      "ar": "أنظمة مدمجة",
       "firstPage": "v2-freertos--index",
       "firstSection": "FreeRTOS"
     },
@@ -2213,7 +2213,7 @@
     },
     {
       "en": "floating point",
-      "ar": "الفاصلة العائمة",
+      "ar": "فاصلة عائمة",
       "firstPage": "v2-itk--index",
       "firstSection": ""
     },
@@ -2693,7 +2693,7 @@
     },
     {
       "en": "I/O",
-      "ar": "الإدخال/الإخراج",
+      "ar": "إدخال/إخراج",
       "firstPage": "v1-graphite--index",
       "firstSection": "Graphite"
     },
@@ -2801,7 +2801,7 @@
     },
     {
       "en": "indirection",
-      "ar": "الوصول غير المباشر",
+      "ar": "وصول غير مباشر",
       "firstPage": "v1-packaging--index",
       "firstSection": "14.4.3"
     },
@@ -3077,7 +3077,7 @@
     },
     {
       "en": "Just-In-Time",
-      "ar": "التصريف الفوري",
+      "ar": "تصريف فوري",
       "firstPage": "v1-llvm--index",
       "firstSection": "LLVM"
     },
@@ -3419,7 +3419,7 @@
     },
     {
       "en": "maintainers",
-      "ar": "القائمون على الصيانة",
+      "ar": "قائمون على الصيانة",
       "firstPage": "v2-gdb--index",
       "firstSection": "Maintainers"
     },
@@ -3689,7 +3689,7 @@
     },
     {
       "en": "miscompilation",
-      "ar": "التصريف الخاطئ",
+      "ar": "تصريف خاطئ",
       "firstPage": "v1-llvm--index",
       "firstSection": "11.6.3"
     },
@@ -4259,7 +4259,7 @@
     },
     {
       "en": "parsing",
-      "ar": "التحليل النحوي",
+      "ar": "تحليل نحوي",
       "firstPage": "v1-wesnoth--index",
       "firstSection": "25.1"
     },
@@ -4439,7 +4439,7 @@
     },
     {
       "en": "portability",
-      "ar": "القابلية للنقل",
+      "ar": "قابلية للنقل",
       "firstPage": "v1-vtk--index",
       "firstSection": "24.2.1"
     },
@@ -5039,7 +5039,7 @@
     },
     {
       "en": "replication",
-      "ar": "النسخ المتماثل",
+      "ar": "نسخ متماثل",
       "firstPage": "v1-graphite--index",
       "firstSection": "7.9.2"
     },
@@ -5897,7 +5897,7 @@
     },
     {
       "en": "stratum",
-      "ar": "الطبقة الجيولوجية",
+      "ar": "طبقة جيولوجية",
       "firstPage": "v2-gdb--index",
       "firstSection": "Target Vectors and the Target Stack"
     },
@@ -5909,7 +5909,7 @@
     },
     {
       "en": "streaming",
-      "ar": "البثّ",
+      "ar": "بثّ",
       "firstPage": "v2-yesod--index",
       "firstSection": "22.5"
     },

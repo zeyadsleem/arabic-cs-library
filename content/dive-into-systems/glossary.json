@@ -521,7 +521,7 @@
     },
     {
       "en": "daemon",
-      "ar": "العفريت",
+      "ar": "عفريت",
       "firstPage": "c7-x86-64--index",
       "firstSection": ""
     },
@@ -677,7 +677,7 @@
     },
     {
       "en": "effective address",
-      "ar": "العنوان الفعّال",
+      "ar": "عنوان فعّال",
       "firstPage": "c7-x86-64--index",
       "firstSection": "7.3.3. The Load Effective Address Instruction (7.3.3. تعليمة تحميل العنوان الفعّال)"
     },

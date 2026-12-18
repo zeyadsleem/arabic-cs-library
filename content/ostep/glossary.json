@@ -59,7 +59,7 @@
     },
     {
       "en": "I/O",
-      "ar": "الإدخال/الإخراج",
+      "ar": "إدخال/إخراج",
       "firstPage": "intro--index",
       "firstSection": "2.4"
     },
@@ -1187,7 +1187,7 @@
     },
     {
       "en": "mechanisms",
-      "ar": "الآليات",
+      "ar": "آليات",
       "firstPage": "preface--index",
       "firstSection": "preface"
     },

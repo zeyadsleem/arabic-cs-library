@@ -2061,7 +2061,7 @@
       },
       {
         "en": "atomicity",
-        "ar": "الذرّية",
+        "ar": "ذرّية",
         "firstPage": "v2-puppet--index",
         "firstSection": "Transaction"
       },
@@ -2397,7 +2397,7 @@
       },
       {
         "en": "buffering",
-        "ar": "التخزين الوسيط",
+        "ar": "تخزين وسيط",
         "firstPage": "v1-graphite--index",
         "firstSection": "7.6"
       },
@@ -2769,7 +2769,7 @@
       },
       {
         "en": "clustering",
-        "ar": "التجميع",
+        "ar": "تجميع",
         "firstPage": "v1-graphite--index",
         "firstSection": "Graphite"
       },
@@ -2871,7 +2871,7 @@
       },
       {
         "en": "compilation",
-        "ar": "التصريف",
+        "ar": "تصريف",
         "firstPage": "v2-mediawiki--index",
         "firstSection": "Caching"
       },
@@ -2979,7 +2979,7 @@
       },
       {
         "en": "configuration",
-        "ar": "الإعدادات",
+        "ar": "إعدادات",
         "firstPage": "v2-git--index",
         "firstSection": "6.5"
       },
@@ -3693,7 +3693,7 @@
       },
       {
         "en": "embedded systems",
-        "ar": "الأنظمة المدمجة",
+        "ar": "أنظمة مدمجة",
         "firstPage": "v2-freertos--index",
         "firstSection": "FreeRTOS"
       },
@@ -3963,7 +3963,7 @@
       },
       {
         "en": "floating point",
-        "ar": "الفاصلة العائمة",
+        "ar": "فاصلة عائمة",
         "firstPage": "v2-itk--index",
         "firstSection": ""
       },
@@ -4443,7 +4443,7 @@
       },
       {
         "en": "I/O",
-        "ar": "الإدخال/الإخراج",
+        "ar": "إدخال/إخراج",
         "firstPage": "v1-graphite--index",
         "firstSection": "Graphite"
       },
@@ -4551,7 +4551,7 @@
       },
       {
         "en": "indirection",
-        "ar": "الوصول غير المباشر",
+        "ar": "وصول غير مباشر",
         "firstPage": "v1-packaging--index",
         "firstSection": "14.4.3"
       },
@@ -4827,7 +4827,7 @@
       },
       {
         "en": "Just-In-Time",
-        "ar": "التصريف الفوري",
+        "ar": "تصريف فوري",
         "firstPage": "v1-llvm--index",
         "firstSection": "LLVM"
       },
@@ -5169,7 +5169,7 @@
       },
       {
         "en": "maintainers",
-        "ar": "القائمون على الصيانة",
+        "ar": "قائمون على الصيانة",
         "firstPage": "v2-gdb--index",
         "firstSection": "Maintainers"
       },
@@ -5439,7 +5439,7 @@
       },
       {
         "en": "miscompilation",
-        "ar": "التصريف الخاطئ",
+        "ar": "تصريف خاطئ",
         "firstPage": "v1-llvm--index",
         "firstSection": "11.6.3"
       },
@@ -6009,7 +6009,7 @@
       },
       {
         "en": "parsing",
-        "ar": "التحليل النحوي",
+        "ar": "تحليل نحوي",
         "firstPage": "v1-wesnoth--index",
         "firstSection": "25.1"
       },
@@ -6189,7 +6189,7 @@
       },
       {
         "en": "portability",
-        "ar": "القابلية للنقل",
+        "ar": "قابلية للنقل",
         "firstPage": "v1-vtk--index",
         "firstSection": "24.2.1"
       },
@@ -6789,7 +6789,7 @@
       },
       {
         "en": "replication",
-        "ar": "النسخ المتماثل",
+        "ar": "نسخ متماثل",
         "firstPage": "v1-graphite--index",
         "firstSection": "7.9.2"
       },
@@ -7647,7 +7647,7 @@
       },
       {
         "en": "stratum",
-        "ar": "الطبقة الجيولوجية",
+        "ar": "طبقة جيولوجية",
         "firstPage": "v2-gdb--index",
         "firstSection": "Target Vectors and the Target Stack"
       },
@@ -7659,7 +7659,7 @@
       },
       {
         "en": "streaming",
-        "ar": "البثّ",
+        "ar": "بثّ",
         "firstPage": "v2-yesod--index",
         "firstSection": "22.5"
       },
@@ -12527,7 +12527,7 @@
       },
       {
         "en": "modular arithmetic",
-        "ar": "الحساب المعياريّ",
+        "ar": "حساب معياريّ",
         "firstPage": "appendices--index",
         "firstSection": ""
       },
@@ -14422,7 +14422,7 @@
       },
       {
         "en": "administration",
-        "ar": "الإدارة",
+        "ar": "إدارة",
         "firstPage": "ch11--index",
         "firstSection": ""
       },
@@ -14464,7 +14464,7 @@
       },
       {
         "en": "benchmarking",
-        "ar": "القياس مرجعي",
+        "ar": "قياس مرجعي",
         "firstPage": "ch09--index",
         "firstSection": ""
       },
@@ -16693,7 +16693,7 @@
       },
       {
         "en": "daemon",
-        "ar": "العفريت",
+        "ar": "عفريت",
         "firstPage": "c7-x86-64--index",
         "firstSection": ""
       },
@@ -16849,7 +16849,7 @@
       },
       {
         "en": "effective address",
-        "ar": "العنوان الفعّال",
+        "ar": "عنوان فعّال",
         "firstPage": "c7-x86-64--index",
         "firstSection": "7.3.3. The Load Effective Address Instruction (7.3.3. تعليمة تحميل العنوان الفعّال)"
       },
@@ -18663,7 +18663,7 @@
       },
       {
         "en": "collection",
-        "ar": "التجميعة",
+        "ar": "تجميعة",
         "firstPage": "interfaces-and-types--index",
         "firstSection": "Interfaces",
         "note": "the page uses مجموعة for both collection and set; the English term is what separates them"
@@ -18706,7 +18706,7 @@
       },
       {
         "en": "CSP",
-        "ar": "العمليات التسلسلية المتواصلة",
+        "ar": "عمليات تسلسلية متواصلة",
         "firstPage": "concurrency--index",
         "firstSection": ""
       },
@@ -19614,7 +19614,7 @@
       },
       {
         "en": "Communicating Sequential Processes",
-        "ar": "العمليات التسلسلية المتواصلة",
+        "ar": "عمليات تسلسلية متواصلة",
         "firstPage": "faq--index",
         "firstSection": "Why build concurrency on the ideas of CSP?"
       },
@@ -19741,7 +19741,7 @@
       },
       {
         "en": "JIT",
-        "ar": "التصريف في وقت التنفيذ",
+        "ar": "تصريف في وقت التنفيذ",
         "firstPage": "faq--index",
         "firstSection": "Why does Go not support methods with type parameters?"
       },
@@ -25270,7 +25270,7 @@
       },
       {
         "en": "parity",
-        "ar": "الزوجية",
+        "ar": "زوجية",
         "firstPage": "lec_08_uncomputability--index",
         "firstSection": "Rice's Theorem"
       },
@@ -25312,7 +25312,7 @@
       },
       {
         "en": "permutation",
-        "ar": "التقليب",
+        "ar": "تقليب",
         "firstPage": "lec_00_1_math_background--index",
         "firstSection": "Functions"
       },
@@ -34045,7 +34045,7 @@
       },
       {
         "en": "backtracking",
-        "ar": "التتبّع الخلفي",
+        "ar": "تتبّع خلفي",
         "firstPage": "first-steps--index",
         "firstSection": "2.14 Solving the N-Queens Problem"
       },
@@ -34171,7 +34171,7 @@
       },
       {
         "en": "constructor",
-        "ar": "الباني",
+        "ar": "باني",
         "firstPage": "first-steps--index",
         "firstSection": "Exceptions"
       },
@@ -34544,7 +34544,7 @@
       },
       {
         "en": "logical and",
-        "ar": "العطف المنطقي",
+        "ar": "عطف منطقي",
         "firstPage": "arrays--index",
         "firstSection": "Reading"
       },
@@ -34574,7 +34574,7 @@
       },
       {
         "en": "matrices",
-        "ar": "المصفوفات الرياضية",
+        "ar": "مصفوفات رياضية",
         "firstPage": "first-steps--index",
         "firstSection": "2.5"
       },
@@ -34671,7 +34671,7 @@
       },
       {
         "en": "notation",
-        "ar": "التدوين",
+        "ar": "تدوين",
         "firstPage": "ocaml-concepts--index",
         "firstSection": "3.2"
       },
@@ -34918,7 +34918,7 @@
       },
       {
         "en": "sorting",
-        "ar": "الترتيب",
+        "ar": "ترتيب",
         "firstPage": "sorting--index",
         "firstSection": "12. Sorting Algorithms"
       },
@@ -34966,7 +34966,7 @@
       },
       {
         "en": "type-checking",
-        "ar": "التحقق من الأنواع",
+        "ar": "تحقق من الأنواع",
         "firstPage": "first-steps--index",
         "firstSection": "Type-Checking"
       },
@@ -35305,7 +35305,7 @@
       },
       {
         "en": "corollary",
-        "ar": "اللازمة",
+        "ar": "لازمة",
         "firstPage": "ch01-what-is-a-proof--sec-axiomatic-method",
         "firstSection": "1.3"
       },
@@ -36035,7 +36035,7 @@
       },
       {
         "en": "AI fluency",
-        "ar": "الطلاقة في الذكاء الاصطناعي",
+        "ar": "طلاقة في الذكاء الاصطناعي",
         "firstPage": "agents-robots-us--index",
         "firstSection": "نظرة سريعة"
       },
@@ -42975,7 +42975,7 @@
       },
       {
         "en": "attributes",
-        "ar": "الصفات",
+        "ar": "صفات",
         "firstPage": "part-10--3-oo-programming-techniques",
         "firstSection": "part 10 · 3 oo programming techniques"
       },
@@ -43293,7 +43293,7 @@
       },
       {
         "en": "iteration",
-        "ar": "التكرار",
+        "ar": "تكرار",
         "firstPage": "part-3--1-loops-with-conditions",
         "firstSection": "part 3 · 1 loops with conditions"
       },
@@ -43353,7 +43353,7 @@
       },
       {
         "en": "median",
-        "ar": "القيمة الوسطى",
+        "ar": "قيمة وسطى",
         "firstPage": "part-4--3-lists",
         "firstSection": "part 4 · 3 lists"
       },
@@ -43908,7 +43908,7 @@
       },
       {
         "en": "brute force",
-        "ar": "القوة الغاشمة",
+        "ar": "قوة غاشمة",
         "firstPage": "crypto--index",
         "firstSection": "3.1"
       },
@@ -44928,7 +44928,7 @@
       },
       {
         "en": "redundancy",
-        "ar": "الاحتياط",
+        "ar": "احتياط",
         "firstPage": "infra--index",
         "firstSection": "8.3"
       },
@@ -45168,7 +45168,7 @@
       },
       {
         "en": "systems approach",
-        "ar": "المنهج المنظومي",
+        "ar": "منهج منظومي",
         "firstPage": "foreword--index",
         "firstSection": ""
       },
@@ -45748,7 +45748,7 @@
       },
       {
         "en": "debugger",
-        "ar": "المنقّح",
+        "ar": "منقّح",
         "firstPage": "ch20--index",
         "firstSection": "20",
         "note": "the instrument, not the activity: debugging is تصحيح الأخطاء, and the ten تنقيح sites left in this course are type refinement, not debugging"
@@ -46104,7 +46104,7 @@
       },
       {
         "en": "notations",
-        "ar": "التدوينات",
+        "ar": "تدوينات",
         "firstPage": "ch11--index",
         "firstSection": "11"
       },
@@ -47705,7 +47705,7 @@
       },
       {
         "en": "I/O",
-        "ar": "الإدخال/الإخراج",
+        "ar": "إدخال/إخراج",
         "firstPage": "intro--index",
         "firstSection": "2.4"
       },
@@ -47975,7 +47975,7 @@
       },
       {
         "en": "mechanisms",
-        "ar": "الآليات",
+        "ar": "آليات",
         "firstPage": "preface--index",
         "firstSection": "preface"
       },
@@ -50286,7 +50286,7 @@
       },
       {
         "en": "view",
-        "ar": "الواجهة",
+        "ar": "واجهة",
         "firstPage": "react--presentational-container-pattern",
         "firstSection": ""
       },
@@ -50675,7 +50675,7 @@
       },
       {
         "en": "UTC",
-        "ar": "التوقيت العالمي المنسّق",
+        "ar": "توقيت عالمي منسّق",
         "firstPage": "date--index",
         "firstSection": "1. Produce a timestamp for 1 a.m. on the 31st of August 2012"
       },
@@ -52350,7 +52350,7 @@
       },
       {
         "en": "mark-sweep",
-        "ar": "الكي والمسح",
+        "ar": "كي ومسح",
         "firstPage": "c1-building-abstractions-with-procedures--index",
         "firstSection": "1.1.8"
       },
@@ -52620,7 +52620,7 @@
       },
       {
         "en": "streams",
-        "ar": "المجاري",
+        "ar": "مجاري",
         "firstPage": "c3-modularity-objects-and-state--3-5",
         "firstSection": "3.5.1"
       },
@@ -52662,7 +52662,7 @@
       },
       {
         "en": "time and space",
-        "ar": "الزمن والمساحة",
+        "ar": "زمن ومساحة",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",
         "firstSection": "1.2"
       },
@@ -53084,7 +53084,7 @@
       },
       {
         "en": "covering index",
-        "ar": "فهرساً مُغطّياً",
+        "ar": "فهرس مُغطّى",
         "firstPage": "sql-clustering-index-only-scan-covering-index--index",
         "firstSection": "5.2"
       },
