@@ -1,0 +1,23 @@
+{
+  "id": "devops-roadmap/growth/mlops",
+  "title": "MLOps - متقدّم",
+  "version": 1,
+  "questions": [
+    {
+      "id": "mlops-resource",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ما المورد الذي تحيل إليه الصفحة، وما هو؟",
+      "options": [
+        "دورة عن تعلّم الآلة بلا صلة بالعمليات",
+        "قائمة منتقاة بموارد عمليات التعلّم الآلي (MLOps)",
+        "قائمة أدوات لمراقبة الخدمات لا النماذج",
+        "دليل نشر النماذج في الإنتاج من مزوّد سحابي"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«قائمة منتقاة بموارد عمليات التعلّم الآلي (Machine Learning Operations)»: وهي Awesome MLOps، ولها مستودع على GitHub تحيل إليه الصفحة."
+    }
+  ]
+}

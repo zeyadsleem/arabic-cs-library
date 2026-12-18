@@ -1,0 +1,23 @@
+{
+  "id": "devops-roadmap/growth/dataops",
+  "title": "DataOps - متقدّم",
+  "version": 1,
+  "questions": [
+    {
+      "id": "section-state",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "ماذا تقول الصفحة عن هذا القسم؟",
+      "options": [
+        "أنه مكتمل ويشرح أدوات DataOps واحدة واحدة بأمثلة",
+        "أنه سيغطّي كيف تصبح مهندس DataOps، وهو قيد الإنجاز",
+        "أنه قائمة قراءة فقط بلا شرح للدور ولا أمثلة",
+        "أنه يحيل إلى مسار SRE بدل أن يشرح دور DataOps"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«سيغطّي هذا القسم كيف تصبح مهندس DataOps»: والصفحة تضع عليه ملاحظة «قيد الإنجاز»، فالمحتوى لم يُكتب بعد."
+    }
+  ]
+}

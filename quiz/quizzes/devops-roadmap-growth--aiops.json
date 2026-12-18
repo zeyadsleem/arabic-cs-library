@@ -1,0 +1,23 @@
+{
+  "id": "devops-roadmap/growth/aiops",
+  "title": "AIOps - متقدّم",
+  "version": 1,
+  "questions": [
+    {
+      "id": "two-roles",
+      "type": "multiple-choice",
+      "difficulty": 2,
+      "prompt": "أي دورين تسمّيهما الصفحة في هذا القسم؟",
+      "options": [
+        "مهندس DataOps وAIOps",
+        "مهندس AIOps وLLMOps",
+        "مهندس MLOps وLLMOps",
+        "مهندس AIOps وSRE"
+      ],
+      "answer": [
+        "1"
+      ],
+      "explanation": "«سيغطّي هذا القسم كيف تصبح مهندس AIOps و LLMOps»: فالصفحة تسمّي LLMOps مع AIOps، لا SRE ولا DataOps."
+    }
+  ]
+}
