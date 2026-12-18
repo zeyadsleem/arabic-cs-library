@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 24.73,
       "items": [
         "الأوّلي: أكبر من ١ لا يقسمه إلا نفسه و١",
         "وغيره مركّب",
@@ -41,7 +41,7 @@
       "kicker_en": "The twins",
       "title": "حدسية العددين التوأم",
       "title_en": "The twin prime conjecture",
-      "duration": 22,
+      "duration": 34.04,
       "items": [
         "عدد لا نهائي من الأوّلية p",
         "التي يكون p+2 أوّليًّا أيضًا",
@@ -60,7 +60,7 @@
       "kicker_en": "Factoring",
       "title": "لا إجراء كفء",
       "title_en": "No efficient algorithm",
-      "duration": 24,
+      "duration": 23.32,
       "items": [
         "حاصل ضرب عددين أوّليين كبيرين",
         "لا إجراء كثير الحدود يستعيدهما",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "أسئلة سهلة صعبة",
       "title_en": "Easy questions, hard answers",
-      "duration": 16,
+      "duration": 17.16,
       "items": [
         "ثلاثة أسئلة يسهل طرحها",
         "ولا أحد يحلها",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية المبرهنة الأساسية في الحساب.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 6.02
     }
   ],
   "provenance": {

@@ -5075,6 +5075,86 @@
       "bytes": 5498426,
       "sha256": "3d38745b587cf18571084e3c84b69996dd0621906e3f08b0e38db7b90d69aa49",
       "added": "2026-12-18"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-divisibility/": {
+      "label": "القسم ٩٫١ · القسمة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-divisibility.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-divisibility-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-divisibility.ar.vtt",
+      "duration": "1:39",
+      "bytes": 2404816,
+      "sha256": "6ca917cb3e07394dc115bf011b8360c025248d17d301a806d3595007e94c969e",
+      "added": "2026-12-18"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-die-hard/": {
+      "label": "القسم ٩٫١٫٣ · مثال جرار الماء",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-die-hard.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-die-hard-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-die-hard.ar.vtt",
+      "duration": "1:49",
+      "bytes": 2571800,
+      "sha256": "60a37b58d8c0d4534bc5efbbfb7c0f261cb64454c4276a88b4b6887da6494f68",
+      "added": "2026-12-18"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-the-pulverizer/": {
+      "label": "القسم ٩٫٢٫٢ · خوارزمية الطحن",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-the-pulverizer.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-the-pulverizer-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-the-pulverizer.ar.vtt",
+      "duration": "1:56",
+      "bytes": 2747508,
+      "sha256": "fa92e8b6ed3e5fc6fc029f00d7299ea67d077181aafb8339de2116f8f5c24b21",
+      "added": "2026-12-18"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-one-solution-for-all-water-jug-problems/": {
+      "label": "القسم ٩٫٢٫٣ · حل واحد لكل ألغاز الجرار",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-one-solution-for-all-water-jug-problems.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-one-solution-for-all-water-jug-problems-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-one-solution-for-all-water-jug-problems.ar.vtt",
+      "duration": "1:39",
+      "bytes": 2356015,
+      "sha256": "ac7f91cab695cc83b801a0f2689e60ef59c55aa0c89551bfca686224043ac724",
+      "added": "2026-12-18"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-properties-of-the-gcd/": {
+      "label": "القسم ٩٫٢٫٤ · خواص القاسم المشترك الأكبر",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-properties-of-the-gcd.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-properties-of-the-gcd-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-properties-of-the-gcd.ar.vtt",
+      "duration": "1:40",
+      "bytes": 2355294,
+      "sha256": "b5cdc7de81b6bc455b75bf8357a1f4aedbf3a103962dab4cf387cad3c471e94f",
+      "added": "2026-12-18"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-prime-mysteries/": {
+      "label": "القسم ٩٫٣ · ألغاز الأعداد الأولية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-prime-mysteries.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-prime-mysteries-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-prime-mysteries.ar.vtt",
+      "duration": "1:45",
+      "bytes": 2491438,
+      "sha256": "ef9bc81a936ec3396681c300bc6d16cd9e5e54f2914a2fb3ce8db6c55ba86fe0",
+      "added": "2026-12-18"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-fundamental-theorem-of-arithmetic/": {
+      "label": "القسم ٩٫٤ · المبرهنة الأساسية في الحساب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-fundamental-theorem-of-arithmetic.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-fundamental-theorem-of-arithmetic-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-fundamental-theorem-of-arithmetic.ar.vtt",
+      "duration": "1:50",
+      "bytes": 2649725,
+      "sha256": "624da4537a1fd3733e0665a386cebe51d49153517ff00fb271302721656bed28",
+      "added": "2026-12-18"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-alan-turing/": {
+      "label": "القسم ٩٫٥ · آلان تورنغ",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-alan-turing.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-alan-turing-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-alan-turing.ar.vtt",
+      "duration": "2:10",
+      "bytes": 3085680,
+      "sha256": "ca7b049b9e9606a2cdc763f97d97ec222a10433ded3474968d73e0479a020d41",
+      "added": "2026-12-18"
     }
   }
 }

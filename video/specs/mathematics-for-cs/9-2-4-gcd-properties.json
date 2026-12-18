@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 34,
       "item_pad": 18,
-      "duration": 22,
+      "duration": 34.21,
       "items": [
         "العامل المشترك يخرج",
         "والقاسم يقسم كل تركيبة خطية",
@@ -41,7 +41,7 @@
       "kicker_en": "The fourth property",
       "title": "الاختصار",
       "title_en": "Cancelling",
-      "duration": 24,
+      "duration": 20.96,
       "items": [
         "إذا قسم a حاصل b في c",
         "وقاسم a و b واحد",
@@ -60,7 +60,7 @@
       "kicker_en": "Why now",
       "title": "لتفادي الدور",
       "title_en": "To avoid a circle",
-      "duration": 24,
+      "duration": 25.48,
       "items": [
         "هذه الخواص تتبع من وحدة التحليل",
         "لكننا نحتاجها لبرهانها",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "أدوات قبل البناء",
       "title_en": "Tools before the build",
-      "duration": 16,
+      "duration": 13.88,
       "items": [
         "أربع خواص صغيرة",
         "تُبرهن من التركيب الخطي",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية ألغاز الأعداد الأوّلية.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.62
     }
   ],
   "provenance": {

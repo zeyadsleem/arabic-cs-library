@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 21.57,
       "items": [
         "٣ من مضاعفات قاسم ٢١ و٢٦",
         "فالمُسحِق يعطي معاملين",
@@ -41,7 +41,7 @@
       "kicker_en": "The trick",
       "title": "اجعل المعامل موجبًا",
       "title_en": "Make it positive",
-      "duration": 24,
+      "duration": 29.8,
       "items": [
         "زد s بمقدار ٢٦ وأنقص t بمقدار ٢١",
         "فالقيمة لا تتغيّر",
@@ -60,7 +60,7 @@
       "kicker_en": "The use",
       "title": "املأ وأفرغ",
       "title_en": "Fill and pour",
-      "duration": 22,
+      "duration": 22.52,
       "items": [
         "نكرّر الخطوتين s′ مرّة",
         "نملأ جرّة الـ٢١",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "من الجبر إلى الجرار",
       "title_en": "From algebra to jugs",
-      "duration": 16,
+      "duration": 19.32,
       "items": [
         "تركيبة خطية واحدة تحلّ المسألة",
         "والإزاحة تجعلها قابلة للتنفيذ",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية خواص القاسم المشترك الأكبر.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 6.1
     }
   ],
   "provenance": {

@@ -25,7 +25,7 @@
       "title_px": 104,
       "item_px": 36,
       "item_pad": 22,
-      "duration": 22,
+      "duration": 27.57,
       "items": [
         "a يقسم b إذا وُجد k بحيث ak = b",
         "ستّ عبارات تقول الشيء نفسه",
@@ -41,7 +41,7 @@
       "kicker_en": "Perfect numbers",
       "title": "مجموع القواسم",
       "title_en": "The sum of divisors",
-      "duration": 24,
+      "duration": 22.28,
       "items": [
         "العدد تامّ إذا ساوى مجموع قواسمه ما عدا نفسه",
         "٦ تساوي ١ زائد ٢ زائد ٣، و٢٨ كذلك",
@@ -60,7 +60,7 @@
       "kicker_en": "The open question",
       "title": "هل يوجد تامّ فردي؟",
       "title_en": "Is there an odd perfect number",
-      "duration": 24,
+      "duration": 27.4,
       "items": [
         "إقليدس ميّز كل التامّة الزوجية",
         "نحو ٣٠٠ قبل الميلاد",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "نصف صفحة تكفي",
       "title_en": "Half a page is enough",
-      "duration": 16,
+      "duration": 17.04,
       "items": [
         "تجاوزنا حدود المعرفة بعد نصف صفحة",
         "فعلم الأعداد مليء بأسئلة سهلة الطرح",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية مثال Die Hard.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.14
     }
   ],
   "provenance": {

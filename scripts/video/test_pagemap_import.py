@@ -64,9 +64,16 @@ class BothImportForms(unittest.TestCase):
             + "rows = pagemap.load_rows()\n"
             + "page = 'content/sicp/c3-modularity-objects-and-state--3-5.md'\n"
             + "assert pagemap.row_for_page(page, rows), 'the gate cannot see a published row'\n"
-            + "queued, _, wired = spec_queue.build_queue()\n"
+            # build_queue has grown twice (it now returns queued, no_page, wired, carded,
+            # excluded), so index it rather than unpacking. A page is wired either by its
+            # own row or by its book's landing-page card, and either answer counts as
+            # wired; what must never happen is the queue calling a published page work
+            # outstanding.
+            + "lists = spec_queue.build_queue()\n"
+            + "queued = lists[0]\n"
+            + "elsewhere = lists[2] + lists[3]\n"
             + "assert not [e for e in queued if e['page'] == page], 'the queue calls it unpublished'\n"
-            + "assert [e for e in wired if e['page'] == page], 'the queue does not list it as wired'\n"
+            + "assert [e for e in elsewhere if e['page'] == page], 'the queue lists it nowhere as wired'\n"
             + "print('agree')\n"
         )
         res = run(["-c", code])

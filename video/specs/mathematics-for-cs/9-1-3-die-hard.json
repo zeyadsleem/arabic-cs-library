@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 34,
       "item_pad": 18,
-      "duration": 22,
+      "duration": 30.05,
       "items": [
         "من جرّتين ٣ و٥ إلى جرّتين ١٢ و١٨",
         "أو ٨٩٩ و١١٤٧",
@@ -41,7 +41,7 @@
       "kicker_en": "The question",
       "title": "أيّ الكميات تُصنع؟",
       "title_en": "Which amounts are reachable",
-      "duration": 22,
+      "duration": 31.08,
       "items": [
         "كيف نحصل على ٤ من ١٢ و١٨",
         "أو ٣٢ من ٨٩٩ و١١٤٧",
@@ -60,7 +60,7 @@
       "kicker_en": "The invariant",
       "title": "مضاعفات القاسم",
       "title_en": "Multiples of the gcd",
-      "duration": 24,
+      "duration": 24.92,
       "items": [
         "كل كمية قابلة للبلوغ",
         "من مضاعفات القاسم المشترك الأكبر للسعتين",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "القاسم يحكم",
       "title_en": "The gcd decides",
-      "duration": 16,
+      "duration": 17.96,
       "items": [
         "الثابت: مضاعفات القاسم",
         "والقاسم واحد يعني كل شيء ممكن",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية خوارزمية إقليدس.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.02
     }
   ],
   "provenance": {

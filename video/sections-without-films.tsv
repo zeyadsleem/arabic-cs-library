@@ -1,0 +1,6 @@
+# Sections that will have no film, by decision, with the reason.
+# The queue reads this file and leaves these pages out of its count, so a page that is
+# deliberately not filmed does not read as work outstanding forever. A row here is a
+# decision, not a backlog: it says a film over this page would teach nothing.
+# route	reason
+/book/open-workbook-cryptology/release-notes/index/	a changelog is not a lesson; a film over a list of fixes teaches nothing (18 Dec)

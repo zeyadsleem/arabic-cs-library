@@ -14,8 +14,7 @@
     1080
   ],
   "poster": {
-    "scene": 0,
-    "at": 1.6
+    "scene": 0
   },
   "scenes": [
     {
@@ -25,7 +24,7 @@
       "title_px": 104,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 16.05,
       "items": [
         "أهمّ شخصية في تاريخ علوم الحاسوب",
         "وقصته محجوبة لعقود",
@@ -41,7 +40,7 @@
       "kicker_en": "The paper",
       "title": "في سنّ الرابعة والعشرين",
       "title_en": "At twenty-four",
-      "duration": 24,
+      "duration": 30.68,
       "items": [
         "بحث في الأعداد القابلة للحساب",
         "نمذجة الحاسوب بمصطلحات رياضية",
@@ -60,7 +59,7 @@
       "kicker_en": "The remarkable part",
       "title": "قبل وجود أي حاسوب",
       "title_en": "Before any computer existed",
-      "duration": 22,
+      "duration": 25.8,
       "items": [
         "كتبه عام ١٩٣٦",
         "أي قبل عشر سنوات من أول حاسوب إلكتروني",
@@ -79,7 +78,7 @@
       "kicker_en": "The code",
       "title": "فكرة أقلّ إذهالًا",
       "title_en": "A less dazzling idea",
-      "duration": 24,
+      "duration": 31.92,
       "items": [
         "في خريف ١٩٣٧",
         "اقترح تشفير الاتصالات بعلم الأعداد",
@@ -99,7 +98,7 @@
       "eyebrow_en": "What stays with you",
       "title": "من النظرية إلى الحرب",
       "title_en": "From theory to war",
-      "duration": 16,
+      "duration": 17.44,
       "items": [
         "علم الأعداد صار أساس التشفير",
         "والفكرة بدأت سخيفة",
@@ -125,7 +124,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية شفرة تورنغ (الإصدار ١٫٠).",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 7.86
     }
   ],
   "provenance": {

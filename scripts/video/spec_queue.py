@@ -30,6 +30,39 @@ import pagemap  # noqa: E402
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SPECS = os.path.join(REPO, "video", "specs")
 MANIFEST = os.path.join(REPO, "src", "lib", "generated", "manifest.json")
+LIBRARY = os.path.join(REPO, "content", "library.json")
+EXCLUDED = os.path.join(REPO, "video", "sections-without-films.tsv")
+
+
+def excluded_routes():
+    """Pages that will have no film by decision, from video/sections-without-films.tsv."""
+    out = {}
+    try:
+        lines = open(EXCLUDED, encoding="utf-8").read().splitlines()
+    except OSError:
+        return out
+    for line in lines:
+        if line.startswith("#") or not line.strip():
+            continue
+        route, _, reason = line.partition("\t")
+        out[route.strip()] = reason.strip()
+    return out
+
+
+def book_card_books():
+    """Books whose landing page carries a video card, from content/library.json.
+
+    A book-level card is a real wiring - the SICP overview has played on its landing
+    page all along - and counting only the map said it was unwired. fullstack-open-ar
+    is the case in hand: its film is wired as a card, its pages live in another repo,
+    so it has no route here and no row to add.
+    """
+    try:
+        library = json.load(open(LIBRARY, encoding="utf-8"))
+    except (OSError, ValueError):
+        return set()
+    return {b.get("id") for b in library.get("books", [])
+            if isinstance(b.get("video"), dict) and b["video"].get("src")}
 
 
 def reading_order():
@@ -64,7 +97,8 @@ def specs():
 
 def build_queue():
     rows = pagemap.load_rows()
-    queued, no_page, bad_page, wired = [], [], [], []
+    queued, no_page, wired, carded = [], [], [], []
+    cards = book_card_books()
     for path, spec in specs():
         rel = os.path.relpath(path, REPO)
         page = (spec.get("provenance") or {}).get("page")
@@ -77,15 +111,21 @@ def build_queue():
             "scenes": [s.get("id") for s in spec.get("scenes", [])
                        if s.get("template") != "closing"],
         }
-        if key is None:
+        book = (entry["id"] or "").split("/")[0]
+        if book in cards:
+            carded.append(entry)
+        elif key is None:
             no_page.append(entry)
         elif pagemap.row_for_page(page, rows) is None:
             queued.append(entry)
         else:
             wired.append(entry)
+    skip = excluded_routes()
+    excluded = [e for e in queued if e["route"] in skip]
+    queued = [e for e in queued if e["route"] not in skip]
     order = reading_order()
     queued.sort(key=lambda e: (order.get(e["route"], len(order)), e["spec"]))
-    return queued, no_page, wired
+    return queued, no_page, wired, carded, excluded
 
 
 def main(argv=None):
@@ -95,19 +135,23 @@ def main(argv=None):
     ap.add_argument("--limit", type=int, default=0)
     args = ap.parse_args(argv)
 
-    queued, no_page, wired = build_queue()
+    queued, no_page, wired, carded, excluded = build_queue()
     if args.limit:
         queued = queued[: args.limit]
     if args.json:
-        print(json.dumps({"queued": queued, "no_page": no_page,
-                          "wired": len(wired)}, ensure_ascii=False, indent=2))
+        print(json.dumps({"queued": queued, "no_page": no_page, "wired": len(wired),
+                          "book_card": carded, "excluded": excluded},
+                         ensure_ascii=False, indent=2))
         return 0
     if args.list:
         for entry in queued:
             print("%s\t%s\t%s" % (entry["id"], entry["route"], len(entry["scenes"])))
     print("queue: %d spec(s) name a page with no row; %d spec(s) name no page and cannot "
-          "be produced; %d spec(s) already have their row." %
-          (len(queued), len(no_page), len(wired)))
+          "be produced; %d spec(s) are wired by their book's landing-page card; "
+          "%d spec(s) already have their row; %d page(s) will have no film by decision." %
+          (len(queued), len(no_page), len(carded), len(wired), len(excluded)))
+    for entry in excluded:
+        print("  no film by decision: %s" % entry["route"])
     return 0
 
 
