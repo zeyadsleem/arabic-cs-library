@@ -52613,6 +52613,18 @@
         "firstSection": "1.2.1"
       },
       {
+        "en": "stream",
+        "ar": "مجرى",
+        "firstPage": "c3-modularity-objects-and-state--3-5",
+        "firstSection": "3.5.1"
+      },
+      {
+        "en": "streams",
+        "ar": "المجاري",
+        "firstPage": "c3-modularity-objects-and-state--3-5",
+        "firstSection": "3.5.1"
+      },
+      {
         "en": "substitution model",
         "ar": "نموذج الاستبدال",
         "firstPage": "c1-building-abstractions-with-procedures--1-2",

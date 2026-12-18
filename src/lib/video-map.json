@@ -5065,6 +5065,16 @@
       "bytes": 2265705,
       "sha256": "6fa17ec13218b82d8eb84d5ae24e1ec58e3d1539b3001d48f78e933cb336f14a",
       "added": "2026-12-17"
+    },
+    "/book/sicp/c3-modularity-objects-and-state/3-5/": {
+      "label": "الفيديو الأول · المجاري",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c3-modularity-objects-and-state--3-5.mp4",
+      "poster": "/media/sicp/c3-modularity-objects-and-state--3-5-poster.jpg",
+      "captions": "/media/sicp/c3-modularity-objects-and-state--3-5.ar.vtt",
+      "duration": "4:02",
+      "bytes": 5498426,
+      "sha256": "3d38745b587cf18571084e3c84b69996dd0621906e3f08b0e38db7b90d69aa49",
+      "added": "2026-12-18"
     }
   }
 }
