@@ -54,8 +54,27 @@ def default_base():
 
 
 def changed_paths(base):
-    out = git("diff", "--name-only", f"{base}...HEAD").stdout
-    return [line.strip() for line in out.splitlines() if line.strip()]
+    """The paths this branch changes against `base`, or the reason it cannot tell.
+
+    A diff that cannot be read is not an empty diff. In a shallow checkout there is no
+    merge base, so `git diff base...HEAD` exits 128 and prints nothing - and a gate that
+    reads that empty stdout as "nothing changed" reports a clean branch it never looked
+    at. CI did exactly that on 18 Dec: the poster gates printed no changes and went
+    green on a runner whose checkout could not answer the question.
+    """
+    # Two dots, not three. `base...HEAD` needs a merge base, and a shallow checkout has
+    # none - but it still holds both trees, so comparing the base commit to HEAD directly
+    # answers the same question and answers it there. The three-dot form is tried second
+    # only for the case where the two-dot form cannot read a tree, and a diff that cannot
+    # be read at all is an error, never an empty change set. (CI, 18 Dec.)
+    problems = []
+    for spec in (f"{base} HEAD", f"{base}...HEAD"):
+        res = git("diff", "--name-only", *spec.split(" "))
+        if res.returncode == 0:
+            return [line.strip() for line in res.stdout.splitlines() if line.strip()], None
+        why = (res.stderr or "").strip().splitlines()
+        problems.append(f"{spec}: {why[-1] if why else f'exited {res.returncode}'}")
+    return [], "; ".join(problems)
 
 
 def read_at(rev, path):
@@ -172,7 +191,12 @@ def main():
               f"nothing judged, and this is not a pass", file=sys.stderr)
         return 0 if args.report else 2
 
-    changed = set(changed_paths(args.base))
+    paths, diff_error = changed_paths(args.base)
+    if diff_error:
+        print(f"poster-follows-spec: the diff against {args.base} could not be read "
+              f"({diff_error}) - nothing judged, and this is not a pass", file=sys.stderr)
+        return 0 if args.report else 2
+    changed = set(paths)
     specs = sorted(p for p in changed if p.startswith("video/specs/") and p.endswith(".json"))
     posters = poster_files()
 

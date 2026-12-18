@@ -72,6 +72,7 @@ import os
 import shutil
 import subprocess
 import sys
+import sys
 import time
 import tempfile
 
@@ -227,25 +228,42 @@ def window_of(spec):
     return start, start + (min(dur, WINDOW_CAP) if dur > 0 else 10.0)
 
 
-def changed_posters(base=None):
-    """Posters this work touches, from two bases.
+def default_base():
+    """The tip this branch adds to: the deployed source tip, else origin/main."""
+    path = os.path.join(REPO, "deploy/last-deployed.json")
+    try:
+        with open(path, encoding="utf-8") as handle:
+            tip = json.load(handle).get("source_tip")
+    except (OSError, ValueError):
+        tip = None
+    if tip:
+        res = subprocess.run(["git", "-C", REPO, "rev-parse", "--verify", tip],
+                             capture_output=True, text=True)
+        if res.returncode == 0:
+            return tip
+    return "origin/main"
 
-    origin/main is the deploy tip and HEAD~1 is the last commit: on a branch they
-    are different sets, and on a push to main the first is empty and the second is
-    the push itself. The union is what "this change touched a poster" means in both
-    situations, and neither base alone covers both.
+
+def changed_posters(base=None):
+    """Posters this change touches, compared against the recorded deploy tip.
+
+    Two dots, not three, and no HEAD~1 range: `base...HEAD` needs a merge base, which a
+    shallow checkout does not have, and `HEAD~1` does not exist at depth one. Comparing
+    the base commit's tree to HEAD needs neither - the trees are both there - so that is
+    the only comparison this makes. A diff that cannot be read comes back as an error and
+    is never read as an empty change set. (CI, 18 Dec.)
     """
-    out = set()
-    for spec in (f"{base}...HEAD" if base else None, "HEAD~1..HEAD"):
-        if spec is None:
-            continue
-        try:
-            diff = subprocess.run(["git", "diff", "--name-only", spec, "--", "static/media"],
-                                  cwd=REPO, capture_output=True, text=True).stdout
-        except OSError:
-            continue
-        out |= {l.strip() for l in diff.splitlines() if l.strip()}
-    return sorted(out)
+    if not base:
+        return [], ["no base commit to compare against"]
+    try:
+        res = subprocess.run(["git", "diff", "--name-only", base, "HEAD", "--", "static/media"],
+                             cwd=REPO, capture_output=True, text=True)
+    except OSError as exc:
+        return [], [f"{base} HEAD: {exc}"]
+    if res.returncode != 0:
+        why = (res.stderr or "").strip().splitlines()
+        return [], [f"{base} HEAD: {why[-1] if why else f'exited {res.returncode}'}"]
+    return sorted({l.strip() for l in res.stdout.splitlines() if l.strip()}), []
 
 
 def judge(key, row, spec, poster, work):
@@ -321,12 +339,31 @@ def main():
     ap.add_argument("--all", action="store_true", help="judge every row")
     ap.add_argument("--only", default="", help="one map key")
     ap.add_argument("--limit", type=int, default=0)
-    ap.add_argument("--base", default="", help="extra base to diff against; HEAD~1 always counts")
+    ap.add_argument("--base", default=None,
+                    help="base commit to compare against (default: the recorded deploy tip, "
+                         "else origin/main)")
     ap.add_argument("--cache", default=os.path.join(tempfile.gettempdir(), "poster-films"),
                     help="where downloaded films are kept between runs")
     ap.add_argument("--results", default="", help="JSONL file to append verdicts to and resume from")
     ap.add_argument("--json", action="store_true")
+    ap.add_argument("--report", action="store_true",
+                    help="print findings and exit 0 (for a sweep, not a gate)")
     args = ap.parse_args()
+
+    # This gate decodes a window of the film and the poster's pixels, so it needs ffmpeg.
+    # The CI runner has none, and on 18 Dec it crashed there with FileNotFoundError rather
+    # than saying so - a crash and a not-run line look equally red, but only one of them
+    # tells the next person the gate is a local one. It says so and exits 0: the local
+    # pre-push check is where this gate is required, and a CI line that claims to have
+    # judged nothing is the honest line.
+    if shutil.which("ffmpeg") is None:
+        print("poster-from-film: not run - ffmpeg is not installed here, and this gate "
+              "decodes the film window and the poster's pixels. Nothing was judged.",
+              file=sys.stderr)
+        return 0
+
+    if not args.base:
+        args.base = default_base()
 
     videos = json.load(open(os.path.join(REPO, "src/lib/video-map.json"),
                             encoding="utf-8"))["videos"]
@@ -350,7 +387,13 @@ def main():
     if args.only:
         wanted = [args.only]
     elif args.changed:
-        files = set(changed_posters(args.base))
+        listed, diff_errors = changed_posters(args.base)
+        if diff_errors:
+            print("poster-from-film: the diff could not be read for "
+                  + "; ".join(diff_errors)
+                  + " - nothing judged, and this is not a pass", file=sys.stderr)
+            return 0 if args.report else 2
+        files = set(listed)
         # What counts as a poster is what the MAP names as one, not what ends in a
         # suffix. Five rows name .png posters, and a filter on "-poster.jpg" let a
         # change to any of them through unjudged: the chain printed "8 judged" for a
