@@ -240,7 +240,7 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "من الواجهة إلى الآلية",
+      "title": "الآلية: ترجمة العناوين",
       "title_px": 96,
       "byline": "الفصل الخامس عشر · الآلية: ترجمة العناوين",
       "url": "/book/ostep/vm-mechanism/index/",
@@ -248,7 +248,8 @@
       "id": "ostep-vm-api-p11",
       "narration": "بهذا نكون قد مررنا بواجهة الذاكرة وأخطائها الشائعة. في الفصل التالي ننزل إلى الآلية: كيف يترجم نظام التشغيل العناوين.",
       "reveal_at": "auto",
-      "duration": 13.15
+      "duration": 13.15,
+      "title_en": "Chapter 15 Mechanism: Address Translation"
     }
   ]
 }

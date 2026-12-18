@@ -73,21 +73,9 @@ video/specs/mooc/part-11--1-list-comprehensions.json	mooc-part-11-1-p09	accept	t
 video/specs/mooc/part-13--1-pygame.json	mooc-part-13-1-p09	accept	the card names the same page in fewer or different words; the page prints: التحريك
 video/specs/mooc/part-13--3-events.json	mooc-part-13-3-p10	accept	the card names the same page in fewer or different words; the page prints: تقنيات pygame إضافية
 video/specs/ostep/dialogue-concurrency.json	ostep-25-p07	accept	the card names the same page in fewer or different words; the page prints: الفصل 26: التزامن: مقدمة
-video/specs/ostep/dist-afs.json	ostep-50-p10	accept	the card names the same page in fewer or different words; the page prints: الفصل 51: حوار: الأنظمة الموزّعة، خلاصة
-video/specs/ostep/file-dialogue.json	ostep-46-p07	accept	the card names the same page in fewer or different words; the page prints: الفصل 47: حوار حول الأنظمة الموزّعة
 video/specs/ostep/file-disks.json	ostep-37-p08	accept	the card names the same page in fewer or different words; the page prints: الفصل 38: المصفوفات المتكرّرة من الأقراص الرخيصة، RAID
-video/specs/ostep/file-ffs.json	ostep-41-p08	accept	the card names the same page in fewer or different words; the page prints: الفصل 42: الاتساق بعد الانهيار: FSCK والسجلّات
-video/specs/ostep/file-intro.json	ostep-39-p08	accept	the card names the same page in fewer or different words; the page prints: الفصل 40: تنفيذ نظم الملفات
-video/specs/ostep/file-ssd.json	ostep-44-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 45: سلامة البيانات وحمايتها
-video/specs/ostep/threads-bugs.json	ostep-32-p08	accept	the card names the same page in fewer or different words; the page prints: الفصل 33: التزامن القائم على الأحداث، متقدّم
-video/specs/ostep/threads-cv.json	ostep-30-p08	accept	the card names the same page in fewer or different words; the page prints: الفصل 31: الإشارات
-video/specs/ostep/threads-dialogue.json	ostep-34-p08	accept	the card names the same page in fewer or different words; the page prints: الفصل 35: حوار حول الاستمرارية
-video/specs/ostep/threads-events.json	ostep-33-p08	accept	the card names the same page in fewer or different words; the page prints: الفصل 34: حوار ختامي حول التزامن
 video/specs/ostep/threads-intro.json	ostep-26-p09	accept	the card names the same page in fewer or different words; the page prints: الفصل 27: استراحة: واجهة برمجة الخيوط
-video/specs/ostep/threads-sema.json	ostep-31-p08	accept	the card names the same page in fewer or different words; the page prints: الفصل 32: أخطاء التزامن الشائعة
 video/specs/ostep/vm-complete.json	ostep-23-p10	accept	the card names the same page in fewer or different words; the page prints: الفصل 24: حوار: الذاكرة الافتراضية، خلاصة
-video/specs/ostep/vm-freespace.json	ostep-vm-freespace-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 18: مقدمة في الترقيم الصفحي
-video/specs/ostep/vm-segmentation.json	ostep-vm-segmentation-p11	accept	the card names the same page in fewer or different words; the page prints: الفصل 17: إدارة المساحة الحرة
 video/specs/tanstack-form/index.json	tanstack-form-index-p11	accept	the card names the same page in fewer or different words; the page prints: تثبيت TanStack Form وإعداد أدوات التطوير
 video/specs/use-the-index-luke/sql-testing-scalability-system-load.json	use-the-index-luke-sql-testing-scalability-system-load-p09	accept	the card names the same page in fewer or different words; the page prints: زمن الاستجابة والإنتاجية وقابلية التوسع الأفقي
 video/specs/use-the-index-luke/sql-where-clause-functions.json	use-the-index-luke-sql-where-clause-functions-p08	accept	the card names the same page in fewer or different words; the page prints: البحث غير الحساس لحالة الأحرف باستخدام `UPPER` أو `LOWER`

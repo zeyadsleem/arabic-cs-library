@@ -240,7 +240,7 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "من الآلية إلى السياسة",
+      "title": "الجدولة: مقدمة",
       "title_px": 96,
       "byline": "الفصل السابع · الجدولة: مقدمة",
       "url": "/book/ostep/cpu-sched/index/",
@@ -248,7 +248,8 @@
       "id": "ostep-cpu-mechanisms-p11",
       "narration": "صارت لدينا الآلية. ويبقى سؤال كبير: أي عملية نشغّل الآن؟ هذا عمل المجدول، وهو موضوع الفصل التالي.",
       "reveal_at": "auto",
-      "duration": 12.833
+      "duration": 12.833,
+      "title_en": "Chapter 7 Scheduling: Introduction"
     }
   ]
 }

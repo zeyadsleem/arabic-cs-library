@@ -239,7 +239,7 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "من الصورة إلى الواجهة",
+      "title": "استراحة: واجهة برمجة الذاكرة",
       "title_px": 96,
       "byline": "الفصل الرابع عشر · استراحة: واجهة برمجة الذاكرة",
       "url": "/book/ostep/vm-api/index/",
@@ -247,7 +247,8 @@
       "id": "ostep-vm-intro-p11",
       "narration": "بهذا صارت لدينا صورة الذاكرة كما يراها البرنامج. في الفصل التالي ننزل إلى الواجهة: كيف يطلب البرنامج ذاكرة، وكيف يعيدها.",
       "reveal_at": "auto",
-      "duration": 12.399
+      "duration": 12.399,
+      "title_en": "Chapter 14 Interlude: Memory API"
     }
   ]
 }

@@ -240,7 +240,7 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "من البسيط إلى الواقعي",
+      "title": "الجدولة: قائمة الانتظار متعددة المستويات",
       "title_px": 96,
       "byline": "الفصل الثامن · الجدولة: قائمة الانتظار متعددة المستويات",
       "url": "/book/ostep/cpu-sched-mlfq/index/",
@@ -248,7 +248,8 @@
       "id": "ostep-cpu-sched-p11",
       "narration": "هذه سياسات على ورق. في الفصول التالية نواجه الواقع: مجدول يقرّر بلا معرفة، ويتعلّم من سلوك المهام.",
       "reveal_at": "auto",
-      "duration": 12.01
+      "duration": 12.01,
+      "title_en": "Chapter 8 Scheduling: The Multi-Level Feedback Queue"
     }
   ]
 }

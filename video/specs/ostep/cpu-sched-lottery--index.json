@@ -233,7 +233,7 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "من معالج واحد إلى عدة",
+      "title": "الجدولة على معالجات متعددة، متقدّم",
       "title_px": 96,
       "byline": "الفصل العاشر · الجدولة على معالجات متعددة",
       "url": "/book/ostep/cpu-sched-multi/index/",
@@ -241,7 +241,8 @@
       "id": "ostep-cpu-sched-lottery-p11",
       "narration": "كل ما سبق كان على معالج واحد. في الفصل التالي نواجه تعدد المعالجات: ما يبقى من هذه السياسات، وما ينكسر عليها.",
       "reveal_at": "auto",
-      "duration": 11.15
+      "duration": 11.15,
+      "title_en": "Chapter 10 Multiprocessor Scheduling (Advanced)"
     }
   ]
 }

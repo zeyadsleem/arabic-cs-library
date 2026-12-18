@@ -239,7 +239,7 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "من الاتصال إلى التقطيع",
+      "title": "التقطيع",
       "title_px": 96,
       "byline": "الفصل السادس عشر · التقطيع",
       "url": "/book/ostep/vm-segmentation/index/",
@@ -247,7 +247,8 @@
       "id": "ostep-vm-mechanism-p11",
       "narration": "بهذا عرفنا كيف تصل العناوين من البرنامج إلى العتاد. في الفصل التالي نرى كيف نتخلص من شرط الاتصال، فنقطّع فضاء العناوين إلى أجزاء.",
       "reveal_at": "auto",
-      "duration": 13.533
+      "duration": 13.533,
+      "title_en": "Chapter 16 Segmentation"
     }
   ]
 }

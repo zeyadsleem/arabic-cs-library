@@ -240,7 +240,7 @@
       "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "من التعلّم إلى الحصة",
+      "title": "الجدولة: الحصة التناسبية",
       "title_px": 96,
       "byline": "الفصل التاسع · الجدولة: الحصة التناسبية",
       "url": "/book/ostep/cpu-sched-lottery/index/",
@@ -248,7 +248,8 @@
       "id": "ostep-cpu-sched-mlfq-p11",
       "narration": "بهذا يصير المجدول متعلّمًا. في الفصل التالي نقاربه من جهة أخرى: أن نمنح كل مهمة حصة معلومة من المعالج بالقرعة.",
       "reveal_at": "auto",
-      "duration": 14.332
+      "duration": 14.332,
+      "title_en": "Chapter 9 Scheduling: Proportional Share"
     }
   ]
 }
