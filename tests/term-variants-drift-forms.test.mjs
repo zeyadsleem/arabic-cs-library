@@ -113,3 +113,41 @@ test('a word that only ends like a dual is still a different name', () => {
   assert.equal(result.pageVariants.length, 1, 'بيتا is four letters and not a dual');
   assert.equal(result.dualForms.length, 0);
 });
+
+// The baseline is the gate: a course may not grow past the counts in
+// scripts/term-baseline.json. This pins both halves on a fixture, because a gate
+// with only a green run has been watched lying: the same tree fails at a baseline
+// of 0 drift and passes at a baseline of 1.
+test('a course that grew past its baseline fails the run, and the same course at its baseline does not', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tv-baseline-'));
+  fs.writeFileSync(path.join(dir, 'page.md'), [
+    '# page',
+    '',
+    // The page agrees with itself and disagrees with its glossary: one name, so no
+    // page-level conflict, and one drift site against the row.
+    '**guard value (قيمة حارس)** first.',
+    '',
+    '**guard value (قيمة حارس)** second.',
+    '',
+  ].join('\n'));
+  const glossary = path.join(dir, 'glossary.json');
+  fs.writeFileSync(glossary, JSON.stringify({ course: 'fx', terms: [{ en: 'guard value', ar: 'قيمة الحماية' }] }));
+  const baseline = (driftSites) => {
+    const file = path.join(dir, `baseline-${driftSites}.json`);
+    fs.writeFileSync(file, JSON.stringify({ courses: { fx: { driftSites, numberSites: 0 } } }));
+    return file;
+  };
+  const runWith = (file) =>
+    spawnSync(
+      process.execPath,
+      [path.join(root, 'scripts/check-term-variants.mjs'), 'fx', '--pages', dir, '--glossary', glossary, '--baseline', file],
+      { encoding: 'utf8' },
+    );
+
+  const red = runWith(baseline(0));
+  assert.equal(red.status, 1, 'one site past a baseline of zero must fail');
+  assert.match(red.stderr, /fx: drift 0 -> 2/);
+
+  const green = runWith(baseline(2));
+  assert.equal(green.status, 0, 'the same tree at its own baseline must pass');
+});

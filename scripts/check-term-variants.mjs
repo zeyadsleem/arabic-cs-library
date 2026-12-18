@@ -845,7 +845,16 @@ try {
         + ' Either the course is not translated, or it glosses in a shape this tool does not read.');
       process.exitCode = 1;
     } else {
-      process.exitCode = result.conflict || (flags.strict && result.driftSites > 0) ? 1 : 0;
+      // The baseline applies to one course too, so a fixture can exercise the same
+      // comparison a whole-library run does: the course in the file, its counts, and
+      // a failure when either grows.
+      const one = readBaseline();
+      const grew = one && one.courses && one.courses[result.course] ? overBaseline([result], one) : [];
+      if (grew.length) {
+        console.error(`\n${grew.length} course(s) grew past ${path.relative(root, flags.baseline)}:`);
+        for (const row of grew) console.error(`  ${row.course}: ${row.grew.join(', ')}`);
+      }
+      process.exitCode = result.conflict || (flags.strict && result.driftSites > 0) || grew.length ? 1 : 0;
     }
   }
 } catch (error) {
