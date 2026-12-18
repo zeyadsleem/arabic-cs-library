@@ -77,6 +77,16 @@ def main():
         print("%s: the caption is %s - %s" % (page_key, why, label))
     captioned = sum(1 for e in videos.values() if (e.get("label") or "").strip())
     print("%d problem(s); %d row(s), %d with a caption" % (len(problems), len(videos), captioned))
+    # "Caption" in this gate means the label printed under the video, not the subtitle
+    # track, so a row can be captioned here and still have no .vtt beside its film. That
+    # is a coverage hole rather than a fault in any one row, so it is counted and named
+    # without failing: eight rows had no track on 18 Dec while this gate read 503 of 503,
+    # and a number nobody prints is a number nobody acts on.
+    untracked = sorted(k for k, e in videos.items() if not (e.get("captions") or "").strip())
+    if untracked:
+        print("  no caption track (informational, not a failure): %d row(s)" % len(untracked))
+        for key in untracked:
+            print("    %s" % key)
     return 1 if problems else 0
 
 
