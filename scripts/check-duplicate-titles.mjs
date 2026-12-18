@@ -16,6 +16,11 @@ const duplicates = findDuplicateTitles(contentDir);
 
 if (process.argv.includes('--json')) {
   console.log(JSON.stringify({ count: duplicates.length, duplicates }, null, 2));
+} else if (!duplicates.length) {
+  // A check whose success is silence cannot be told from a check that never ran, and
+  // that difference cost five rounds today. The count is printed whether it is zero or
+  // not, so a green chain line says what was looked at.
+  console.log('duplicate titles: 0 page(s) open with a heading that repeats the page title.');
 } else if (duplicates.length) {
   console.error(
     `\n${duplicates.length} page(s) open with a heading that repeats the page title, ` +

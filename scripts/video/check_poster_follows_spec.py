@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """A committed poster has to follow the spec that produces it.
 
-The build's poster gate judges the poster it just cut from the film, and
-check_poster_pre_reveal judges a numeric poster.at against a numeric reveal_at.
-Neither can see the case that matters after a build: the spec is edited, the film
+The build's poster gate judges the poster it just cut from the film. It cannot see
+the case that matters after a build: the spec is edited, the film
 is not rebuilt, and the poster committed for that page is now the poster of a
 different film. Nothing in the chain said so.
 

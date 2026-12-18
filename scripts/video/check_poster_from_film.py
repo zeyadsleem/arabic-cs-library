@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """Judge a poster against its own film, with no derived field to trust.
 
-The chain's other poster check reads the spec (check_poster_pre_reveal.py) and it
+The chain's other poster check reads the spec (check_poster_follows_spec.py) and it
 judges nothing today: no spec carries both a numeric poster.at and a numeric
 reveal_at, so it reports 0 of 515 and a green line that reads like coverage. This
 one judges the artefact instead of the paperwork.

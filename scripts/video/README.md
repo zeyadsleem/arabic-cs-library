@@ -400,12 +400,17 @@ card every frame from about 1.5 s to the reveal is pixel-identical, so the offse
 only decides anything for a reveal so early that the 0.5 s floor is what keeps
 the sample off the opening fade.
 
-`python3 scripts/video/check_poster_pre_reveal.py` is the wired check, and it
-fails a hand-written `poster.at` that lands at or after its scene's reveal. It
-judges nothing today: no spec carries both a numeric `poster.at` and a numeric
-`reveal_at`, because the twenty that did had the number deleted, so its green
-line means the next hand-written one will be caught, not that the library's
-posters were checked.
+Two gates cover this, and neither is silent about what it could not see.
+`check_poster_follows_spec.py` fails a spec whose poster inputs moved without the
+poster, comparing the base tree to HEAD. `check_poster_from_film.py` decodes the
+poster and a window of its own film and says "not run" where ffmpeg is absent
+rather than reporting a clean branch.
+
+`check_poster_pre_reveal.py` used to sit beside them, failing a hand-written
+`poster.at` at or after its reveal. It judged 0 of 419 specs - every reveal is
+`auto`, whose moment only the renderer knows - and printed a green line anyway, so
+it was deleted on 18 Dec with the reason in known-issues. If a numeric `poster.at`
+comes back, the build's poster gate and the margin warning in `build.py` catch it.
 
 ### The mux publishes the poster. The caption belongs to the gates stage.
 

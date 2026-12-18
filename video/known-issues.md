@@ -1698,3 +1698,18 @@ later keeps working without an edit here.
 
 Found on 18 Dec, while clearing the closing-card surface: ostep-cpu-sched-multi-p11 was the one card
 in the ostep pass that a rename could not fix, and the reason was the rule rather than the card.
+
+## check_poster_pre_reveal is deleted: it judged nothing and looked like coverage
+
+The gate compared a spec's hand-written `poster.at` against its `reveal_at` and reported a poster
+sampled at or after the reveal. It was honest about its own blindness - "This check judges nothing
+today" - and still printed a green line in the chain on every push, because every spec that carried a
+numeric `poster.at` had been fixed by deleting the number. What remains is 419 specs whose reveal is
+`auto`, and an auto reveal's moment is resolved by the renderer at build time, so there is no
+population the chain can judge. A gate that judges nothing every run is worse than no gate.
+
+Deleted on 18 Dec with its wiring. The fault it existed for is still covered, twice, by gates that can
+actually see: `check_poster_follows_spec` at chain time, which refuses a spec whose poster inputs
+moved without the poster, and `check_poster_from_film`, which decodes the poster and the film's own
+window and says "not run" rather than green where ffmpeg is absent. If a numeric `poster.at` ever
+comes back, the build's poster gate and the margin warning in `build.py` are where it is caught.
