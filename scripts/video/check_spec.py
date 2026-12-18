@@ -36,10 +36,11 @@ import re
 import sys
 import tempfile
 
-import pagemap  # noqa: E402
-
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
+import pagemap   # noqa: E402  (after the path insert: this file is imported as
+                 # scripts.video.check_spec by check_spec_against_film, where the
+                 # script's own directory is not on sys.path yet)
 import qc        # noqa: E402
 import render    # noqa: E402
 import theme     # noqa: E402
