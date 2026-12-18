@@ -92,7 +92,15 @@ sense appears on that page.
 | mac | التحكّم في الوصول إلى الوسيط | Media Access Control: the protocol that arbitrates a shared link | التحكّم في الوصول إلى الوسيط | the sentence is about Ethernet, collisions, or who may transmit on a shared link |
 | mac | رمز مصادقة رسائل | Message Authentication Code: the integrity tag a key produces | رمز مصادقة رسائل | the sentence is about authentication, a tag, or a key rather than about a link |
 
-**One name per term across grammatical number.** A dual, a plural and a
+**One name per term across grammatical number.** The glossary row carries the
+singular as the canonical name, and a page carries whatever number its English
+sentence has: a bold first-mention gloss of an English plural writes the Arabic
+plural, because the gloss exists to render the term as the book meets it, not to
+match a row. The two are compared number-insensitively for term identity, so the
+page is not wrong for writing `الصفوف` against the row `صف`. The disagreement
+stays visible as its own count under NUMBER FORMS on every run, green or not,
+because a page that puts a singular where the English is plural is worth a
+reader's eye. A dual, a plural and a
 singular are the same name: `معامَل عليها`, `المُعامَلين عليهما` and `المعامَل عليه`
 are one term, and the number the sentence needs is the sentence's business, not a
 second name. The checker folds a pronoun clitic hanging off a preposition for this

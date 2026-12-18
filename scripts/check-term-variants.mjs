@@ -756,6 +756,27 @@ try {
           + `  pages ${row.pages}`,
         );
       }
+      // Number and dual forms are informational, so they must not vanish from a
+      // run that reads green. A count on the green run is the whole point: the row
+      // carries the singular and the page carries the number the English has, so a
+      // page writing its term in another number is a reading list, never a failure.
+      const totalOf = (pick) => summary.reduce((n, row) => n + (row.error ? 0 : pick(row)), 0);
+      const numberSites = totalOf((row) => row.numberSites ?? 0);
+      const numberTerms = totalOf((row) => row.numberForms.length);
+      const dualSites = totalOf((row) => row.dualSites ?? 0);
+      const dualTerms = totalOf((row) => row.dualForms.length);
+      console.log('');
+      console.log(
+        `number forms: ${numberSites} site(s) in ${numberTerms} term(s) where a page writes its term in the other number than its row.`
+        + ' The row carries the singular and the page the number the English has, so this is a reading list, not a failure'
+        + ' (docs/term-variants.md, NUMBER FORMS).',
+      );
+      if (dualSites) {
+        console.log(
+          `dual forms: ${dualSites} site(s) in ${dualTerms} term(s) written in the dual, the same name in another number;`
+          + ' informational, not a failure.',
+        );
+      }
     }
     const failed = summary.filter((row) => !row.error && row.conflict);
     const broken = summary.filter((row) => row.error);
