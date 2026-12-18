@@ -75,8 +75,15 @@ def main():
             problems.append((page_key, videos[page_key].get("label"), why))
     for page_key, label, why in problems:
         print("%s: the caption is %s - %s" % (page_key, why, label))
-    captioned = sum(1 for e in videos.values() if (e.get("label") or "").strip())
-    print("%d problem(s); %d row(s), %d with a caption" % (len(problems), len(videos), captioned))
+    # Two different things were printing as "caption": the label a page prints under
+    # its video, and the subtitle track beside the film. On 18 Dec that produced a
+    # line reading "531 row(s), 531 with a caption" directly above a list of four rows
+    # with no track, and a reader had to reconcile two numbers that were counting
+    # different fields. They are named separately now.
+    labelled = sum(1 for e in videos.values() if (e.get("label") or "").strip())
+    tracked = sum(1 for e in videos.values() if (e.get("captions") or "").strip())
+    print("%d problem(s); %d row(s): %d with a printed label, %d with a subtitle track, "
+          "%d without" % (len(problems), len(videos), labelled, tracked, len(videos) - tracked))
     # "Caption" in this gate means the label printed under the video, not the subtitle
     # track, so a row can be captioned here and still have no .vtt beside its film. That
     # is a coverage hole rather than a fault in any one row, so it is counted and named
