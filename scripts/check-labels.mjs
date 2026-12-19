@@ -24,11 +24,27 @@
 //
 // Report mode: exit status is 0 whatever it finds.
 //
-// `--baseline PATH` turns the report into a gate that can only fail on something new.
-// The TSV holds spec#scene and the destination key of every finding a person has read
-// and allowed; those are printed and counted, and any finding NOT in the file exits 1.
-// Two hundred and eighteen bylines written before the rule are a queue, not a push
-// blocker; the two hundred and nineteenth is the one worth stopping for.
+// ORDINAL-ALONE BYLINES ARE JUDGED BY THE CARD'S OWN SPEC, NOT BY A LIST.
+//
+// A card that prints a bare section ordinal ("القسم ٦٫٤٫٣") names its destination by a
+// true prefix of the label - the label is that ordinal plus the section title, and the
+// page supplies the title. Cards written before the byline rule existed do this, and
+// they are allowed: re-cutting them would re-render published films, with verified
+// sha256 on the archive, to change the wording of a byline. That decision was taken on
+// 18 Dec for the eight ch09 films and again on 19 Dec for the mathematics rows, each
+// time with the reasoning written down beside it.
+//
+// The list that carried those decisions grew by five or six entries per batch of rows,
+// because every new row makes more old cards comparable, and a list that grows that way
+// eventually allows every card on the site while the gate checks nothing. So the
+// question is answered by the card itself: gen_closing_cards.py has set
+// `byline_carries_name` on every closing scene it writes since 0046, so a spec without
+// the flag is a card from before the rule and is allowed, and a spec with the flag that
+// still prints a bare ordinal is a defect and fails whatever the baseline says.
+//
+// `--baseline PATH` still turns the report into a gate for every OTHER class of finding.
+// The TSV holds spec#scene and the destination key of each finding a person has read and
+// allowed; those are printed and counted, and any finding NOT in the file exits 1.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -75,6 +91,18 @@ function text_opened_on_ordinal(byline) {
  *
  * @returns {{kind: 'match'|'video'|'page'|'neither', why?: string}}
  */
+/** A byline that is nothing but the destination label's own ordinal: "القسم ٩٫٨" for
+ * "القسم ٩٫٨ · شفرة تورنغ (الإصدار ٢٫٠)". The label is the byline plus the section title, so
+ * the byline is a true prefix and names the destination without repeating it. This is the
+ * ordinal-alone class whatever the chrome regex makes of the chrome word - "القسم" is not
+ * one of the chrome words classifyCard knows, which is why these arrived as "neither". */
+export function isBareOrdinalPrefix(byline, label) {
+  const text = String(byline || '').trim();
+  const lbl = String(label || '').trim();
+  if (!text || !lbl || text.includes(' · ')) return false;
+  return lbl === text || lbl.startsWith(text + ' · ');
+}
+
 export function classifyCard(byline, label, pageHeading) {
   const text = String(byline || '').trim();
   if (text === label) return { kind: 'match' };
@@ -171,6 +199,8 @@ for (const book of fs.readdirSync(specDir)) {
 const videoFindings = [];
 const pageFindings = [];
 const third = [];
+const postRule = [];        // a bare ordinal on a card the generator wrote: a defect
+const allowedByRule = [];   // a bare ordinal on a card written before the rule: allowed
 let compared = 0;
 let matched = 0;
 const shapes = { video: { match: 0, bad: 0 }, page: { match: 0, bad: 0 } };
@@ -201,6 +231,14 @@ for (const spec of specs) {
       matched += 1;
       const shape = text_opened_on_ordinal(byline) ? 'video' : 'page';
       shapes[shape].match += 1;
+    }
+    else if (isBareOrdinalPrefix(byline, label) || (verdict.kind === 'video' && verdict.why === 'names the destination by an ordinal alone, with no subject')) {
+      // The byline names the destination by its ordinal and nothing else. Whether that is
+      // history or a defect is the spec's own answer: the generator sets the flag on
+      // every card it writes, so a flagged card printing a bare ordinal was written after
+      // the rule and is wrong, and an unflagged one predates it and is allowed.
+      if (scene.byline_carries_name) postRule.push({ ...where, why: 'a bare ordinal on a card written after the rule (byline_carries_name is set)' });
+      else allowedByRule.push(where);
     }
     else if (verdict.kind === 'video') { shapes.video.bad += 1; videoFindings.push({ ...where, why: verdict.why }); }
     else if (verdict.kind === 'page') { shapes.page.bad += 1; pageFindings.push({ ...where, why: verdict.why }); }
@@ -235,6 +273,17 @@ if (baselineAt !== -1) {
       `baseline, ${fresh.length} new${stale.length ? `, ${stale.length} baseline entr(y/ies) no longer found - drop them` : ''}.`
   );
   for (const k of stale) console.log(`    stale baseline entry: ${k.replace('\t', ' ')}`);
+  if (postRule.length) {
+    for (const f of postRule) {
+      console.log(`POST-RULE ${f.spec}#${f.scene} -> ${f.key}`);
+      console.log(`      card:  ${JSON.stringify(f.byline)}`);
+      console.log(`      label: ${JSON.stringify(f.label)}`);
+    }
+    console.log(
+      'A card written by the generator since 0046 carries byline_carries_name and must print the'
+      + ' destination label whole. A bare ordinal here is a defect, and the baseline cannot allow it.');
+    process.exit(1);
+  }
   if (fresh.length) {
     console.log(
       'A byline not in the baseline that does not name its destination is a new defect: fix the card, ' +
@@ -258,6 +307,8 @@ if (process.argv.includes('--tsv')) {
 }
 
 console.log(`labels: ${compared} closing card(s) read; ${matched} name their destination correctly, ${findings} do not`);
+if (allowedByRule.length) console.log(`  ${allowedByRule.length} - bare ordinals on cards written before the rule, allowed by the spec's own flag (not findings)`);
+if (postRule.length) console.log(`  ${postRule.length} - bare ordinals on cards written AFTER the rule: defects, whatever the baseline says`);
 console.log(`  ${videoFindings.length} - cards naming a video, judged against the row's label`);
 console.log(`  ${pageFindings.length} - cards naming a page, judged against the page's own title`);
 console.log(`  ${third.length} - cards matching neither shape, for a person to read`);
