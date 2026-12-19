@@ -35,6 +35,15 @@ sentences), and `narration`. The closing card carries `eyebrow` "التالي",
 `title`/`title_en` of the **destination page**, `byline` (that page's own section
 label, e.g. "القسم ١٤٫٣"), `url` (its live route), and `note` (the licence line).
 
+Every scene also declares `duration`, and a closing card's duration is derived
+from its own narration, never set to a constant. The pace the published cards
+run at is about 1.1 words a second, so a card with ten words runs about nine
+seconds and a card with five runs about four and a half. A constant in the
+template is not a harmless placeholder: the builder's write-back compares the
+declared duration against the clip it has just voiced and refuses the film when
+they disagree, which is what it should do, and on 19 Dec a 14.00 s placeholder
+rode into every hello-algo card and stopped seven films at once.
+
 ## Narration
 
 Written from the page's own Arabic content, not summarised from the English.
