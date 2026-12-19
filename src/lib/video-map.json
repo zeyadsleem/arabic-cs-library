@@ -1675,6 +1675,26 @@
       "sha256": "f7852ccc764348446d3132a4f74c1955ddd0b7fbd93d3e58f9cdede8097c635f",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_searching/replace_linear_by_hashing/": {
+      "label": "استراتيجية التحسين بالتجزئة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--replace_linear_by_hashing.mp4",
+      "poster": "/media/hello-algo/chapter_searching--replace_linear_by_hashing-poster.jpg",
+      "captions": "/media/hello-algo/chapter_searching--replace_linear_by_hashing.ar.vtt",
+      "duration": "1:59",
+      "bytes": 2568088,
+      "sha256": "ddf107fe0586d6e911496ed9fcae14c81d54eb5c19910c51d2f49080255c45dd",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_searching/searching_algorithm_revisited/": {
+      "label": "إعادة النظر في خوارزميات البحث",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--searching_algorithm_revisited.mp4",
+      "poster": "/media/hello-algo/chapter_searching--searching_algorithm_revisited-poster.jpg",
+      "captions": "/media/hello-algo/chapter_searching--searching_algorithm_revisited.ar.vtt",
+      "duration": "2:42",
+      "bytes": 3337963,
+      "sha256": "bbe26f080cf9f809a5b72b4b9ec69ea112150a931df6fa2fbdddcba3df842e60",
+      "added": "2026-12-19"
+    },
     "/book/hono/agents/index/": {
       "label": "الفيديو الثامن · Hono لوكلاء البرمجة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--agents--index-v2.mp4",
