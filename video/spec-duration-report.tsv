@@ -138,6 +138,7 @@ ostep/dist-dialogue.json	content/ostep/dist-dialogue--index.md	114.00	7	7	129.00
 hello-algo/chapter_heap--build_heap.json	content/hello-algo/chapter_heap--build_heap.md	152.00	5	5	166.76	+14.76	1.25
 backend-first-principles/validation--kinds.json	content/backend-first-principles/validation--kinds.md	63.00	5	5	77.00	+14.00	1.25
 mathematics-for-cs/1-2-predicates.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.md	72.00	5	5	86.00	+14.00	1.25
+hello-algo/chapter_tree--binary_tree.json	content/hello-algo/chapter_tree--binary_tree.md	161.00	5	5	147.27	-13.73	1.25
 hello-algo/chapter_array_and_linkedlist--list.json	content/hello-algo/chapter_array_and_linkedlist--list.md	152.00	5	5	138.46	-13.54	1.25
 hello-algo/chapter_data_structure--character_encoding.json	content/hello-algo/chapter_data_structure--character_encoding.md	175.00	5	5	161.68	-13.32	1.25
 hello-algo/chapter_sorting--summary.json	content/hello-algo/chapter_sorting--summary.md	160.00	5	5	146.76	-13.24	1.25
