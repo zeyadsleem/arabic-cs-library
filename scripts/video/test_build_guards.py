@@ -12,6 +12,7 @@
 Run from the repo root: python3 -m unittest scripts.video.test_build_guards
 """
 
+import json
 import os
 import shutil
 import subprocess
@@ -196,3 +197,34 @@ class DeliveredDurationAgainstItsSpec(unittest.TestCase):
     def test_no_delivered_file_has_nothing_to_compare(self):
         missing = os.path.join(self.tmp, "not-built.mp4")
         self.assertIsNone(build.guard_delivered_duration(missing, self.spec(1.0, 1.0)))
+
+
+class RetimePassesInOneRun(unittest.TestCase):
+    """A --retime run corrects the spec and then passes the guard on that spec.
+
+    The guard compares a delivered file against the spec, and the write-back
+    replaces the numbers it compares. Reading the copy loaded before the write
+    refused every film once, which cost a whole build invocation per film and was
+    a fifth of the line's throughput. The guard is not weakened here: the run that
+    writes must be judged against what it wrote.
+    """
+
+    def test_the_reloaded_spec_carries_the_written_durations(self):
+        tmp = tempfile.mkdtemp()
+        try:
+            path = os.path.join(tmp, "spec.json")
+            spec = {"scenes": [{"id": "a", "duration": 14},
+                               {"id": "b", "duration": 6.34}]}
+            with open(path, "w", encoding="utf-8") as fh:
+                json.dump(spec, fh)
+            stale = json.loads(json.dumps(spec))
+            build.write_durations(spec, path, [8.96, 6.34], retime=True)
+            fresh = build.reload_spec(path, stale)
+            self.assertAlmostEqual(20.34, build.declared_total(stale), places=2)
+            self.assertAlmostEqual(15.30, build.declared_total(fresh), places=2)
+        finally:
+            shutil.rmtree(tmp)
+
+    def test_a_missing_file_falls_back_to_the_object_in_hand(self):
+        spec = {"scenes": [{"id": "a", "duration": 3}]}
+        self.assertIs(spec, build.reload_spec("/nonexistent/spec.json", spec))
