@@ -6288,6 +6288,16 @@
       "bytes": 2457038,
       "sha256": "a0e0a74453676a58c8637b1989df8916c7481aa49998e4895fff030ca3e5418e",
       "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_tree/binary_tree/": {
+      "label": "الفصل السابع · الشجرة الثنائية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_tree--binary_tree.mp4",
+      "poster": "/media/hello-algo/chapter_tree--binary_tree-poster.jpg",
+      "captions": "/media/hello-algo/chapter_tree--binary_tree.ar.vtt",
+      "duration": "2:41",
+      "bytes": 3504431,
+      "sha256": "afff02abeacc65fb4e3bd1f7bfe84ac8d50c178d4a49a4f04c65294236ffb9bb",
+      "added": "2026-12-20"
     }
   }
 }
