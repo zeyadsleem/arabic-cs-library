@@ -6338,6 +6338,16 @@
       "bytes": 3483104,
       "sha256": "621fb98e361e05df262f4ac71a56feade8935dd0e24981a6bcc2aee524105684",
       "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_backtracking/subset_sum_problem/": {
+      "label": "الفصل الثالث عشر · مسألة مجموع المجموعات الجزئية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_backtracking--subset_sum_problem.mp4",
+      "poster": "/media/hello-algo/chapter_backtracking--subset_sum_problem-poster.jpg",
+      "captions": "/media/hello-algo/chapter_backtracking--subset_sum_problem.ar.vtt",
+      "duration": "2:31",
+      "bytes": 3332626,
+      "sha256": "4b19f0085fc82b762cbabd75808c95d08b00736b8c97b85f614c77ac37d24ae2",
+      "added": "2026-12-20"
     }
   }
 }
