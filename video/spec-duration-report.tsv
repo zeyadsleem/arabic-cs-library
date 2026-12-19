@@ -154,7 +154,9 @@ select-star-sql/beazley--index.json	content/select-star-sql/beazley--index.md	19
 discrete-math/secintro-intro.json	content/discrete-math/ch_intro--secintro-intro.md	227.00	9	9	236.00	+9.00	2.25
 mathematics-for-cs/6-4-4-especially-the-men.json	content/mathematics-for-cs/ch06-state-machines--sec-especially-the-men.md	87.00	5	5	96.00	+9.00	1.25
 ostep/file-disks.json	content/ostep/file-disks--index.md	141.00	8	8	132.00	-9.00	2.00
+hello-algo/chapter_preface--suggestions.json	content/hello-algo/chapter_preface--suggestions.md	155.00	5	5	146.26	-8.74	1.25
 hono/getting-started--basic.json	content/hono/getting-started--basic.md	281.00	9	9	272.27	-8.73	2.25
+hello-algo/chapter_computational_complexity--index.json	content/hello-algo/chapter_computational_complexity--index.md	101.00	5	5	92.36	-8.64	1.25
 sicp/5-2-the-simulator.json	content/sicp/c5-computing-with-register-machines--5-2.md	207.00	11	11	198.43	-8.57	2.75
 hello-algo/chapter_introduction--what_is_dsa.json	content/hello-algo/chapter_introduction--what_is_dsa.md	155.00	5	5	146.46	-8.54	1.25
 use-the-index-luke/preface.json	content/use-the-index-luke/sql-preface--index.md	120.00	8	8	111.63	-8.37	2.00
@@ -175,6 +177,7 @@ hello-algo/chapter_stack_and_queue--index.json	content/hello-algo/chapter_stack_
 sicp/2-2-hierarchical-data.json	content/sicp/c2-building-abstractions-with-data--2-2.md	222.00	11	11	214.73	-7.27	2.75
 crypto-101/exclusive-or.json	content/crypto-101/exclusive-or--index.md	192.00	11	11	184.74	-7.26	2.75
 mathematics-for-cs/1-1-propositions.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions.md	85.00	6	6	92.25	+7.25	1.50
+hello-algo/chapter_computational_complexity--iteration_and_recursion.json	content/hello-algo/chapter_computational_complexity--iteration_and_recursion.md	159.00	5	5	151.87	-7.13	1.25
 hono/api--hono.json	content/hono/api--hono.md	169.00	10	10	161.89	-7.11	2.50
 backend-first-principles/databases--data-modeling.json	content/backend-first-principles/databases--data-modeling.md	83.00	6	6	90.00	+7.00	1.50
 backend-first-principles/validation--client-vs-server.json	content/backend-first-principles/validation--client-vs-server.md	65.00	5	5	72.00	+7.00	1.25
@@ -185,6 +188,7 @@ mathematics-for-cs/7-3-1-standard-recursive-functions.json	content/mathematics-f
 mathematics-for-cs/8-1-1-infinity-is-different.json	content/mathematics-for-cs/ch08-infinite-sets--sec-infinity-is-different.md	99.00	5	5	92.00	-7.00	1.25
 devops-roadmap/foundations--module-05.json	content/devops-roadmap/foundations--module-05.md	142.00	11	11	135.13	-6.87	2.75
 sicp/4-2-lazy-evaluation.json	content/sicp/c4-metalinguistic-abstraction--4-2.md	232.00	11	11	225.34	-6.66	2.75
+hello-algo/chapter_introduction--summary.json	content/hello-algo/chapter_introduction--summary.md	150.00	5	5	143.37	-6.63	1.25
 hono/middleware-builtin.json	content/hono/middleware-builtin--index.md	158.00	9	9	151.38	-6.62	2.25
 use-the-index-luke/sql-where-clause-functions-over-indexing.json	content/use-the-index-luke/sql-where-clause-functions-over-indexing--index.md	111.00	8	8	104.38	-6.62	2.00
 hello-algo/chapter_searching--replace_linear_by_hashing.json	content/hello-algo/chapter_searching--replace_linear_by_hashing.md	119.00	5	5	125.56	+6.56	1.25
@@ -209,7 +213,6 @@ mit-6100l/lecture-07.json	content/mit-6100l/lecture-07--index.md	155.00	10	10	14
 use-the-index-luke/sql-where-clause-the-equals-operator.json	content/use-the-index-luke/sql-where-clause-the-equals-operator--index.md	100.00	7	7	94.22	-5.78	1.75
 devops-roadmap/foundations--module-03.json	content/devops-roadmap/foundations--module-03.md	141.00	11	11	135.26	-5.74	2.75
 devops-roadmap/general--faq.json	content/devops-roadmap/general--faq.md	122.00	11	11	116.26	-5.74	2.75
-hello-algo/chapter_computational_complexity--index.json	content/hello-algo/chapter_computational_complexity--index.md	98.00	5	5	92.36	-5.64	1.25
 kinney/ai-development-setup.json	content/kinney/ai-development-setup--index.md	165.00	11	11	159.37	-5.63	2.75
 use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates.json	content/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index.md	161.00	9	9	155.37	-5.63	2.25
 use-the-index-luke/sql-where-clause-obfuscation.json	content/use-the-index-luke/sql-where-clause-obfuscation--index.md	105.00	7	7	99.38	-5.62	1.75
@@ -299,7 +302,6 @@ hono/concepts--web-standard.json	content/hono/concepts--web-standard.md	32.00	4	
 hono/middleware-builtin--pretty-json.json	content/hono/middleware-builtin--pretty-json.md	42.00	4	4	38.20	-3.80	1.00
 hono/getting-started--cloudbase.json	content/hono/getting-started--cloudbase.md	33.00	4	4	29.21	-3.79	1.00
 mathematics-for-cs/ch11-communication-networks-1.json	content/mathematics-for-cs/ch11-communication-networks--index.md	173.00	11	11	169.21	-3.79	2.75
-hello-algo/chapter_preface--suggestions.json	content/hello-algo/chapter_preface--suggestions.md	150.00	5	5	146.26	-3.74	1.25
 kinney/ai-development--claude-code-plan-mode.json	content/kinney/ai-development--claude-code-plan-mode.md	162.00	9	9	158.27	-3.73	2.25
 hono/helpers--dev.json	content/hono/helpers--dev.md	28.00	4	4	24.29	-3.71	1.00
 hono/middleware-builtin--logger.json	content/hono/middleware-builtin--logger.md	27.00	4	4	23.31	-3.69	1.00
@@ -316,7 +318,6 @@ hello-algo/chapter_heap--index.json	content/hello-algo/chapter_heap--index.md	10
 hono/helpers--html.json	content/hono/helpers--html.md	30.00	4	4	26.50	-3.50	1.00
 hono/middleware-builtin--mount.json	content/hono/middleware-builtin--mount.md	35.00	4	4	31.55	-3.45	1.00
 hono/api--index.json	content/hono/api--index.md	40.00	4	4	36.61	-3.39	1.00
-hello-algo/chapter_introduction--summary.json	content/hello-algo/chapter_introduction--summary.md	140.00	5	5	143.37	+3.37	1.25
 devops-roadmap/growth--cloud.json	content/devops-roadmap/growth--cloud.md	68.00	6	6	64.64	-3.36	1.50
 ahastack/astro.json	content/ahastack/astro--index.md	194.00	8	8	190.66	-3.34	2.00
 hono/middleware-builtin--method-not-allowed.json	content/hono/middleware-builtin--method-not-allowed.md	34.00	4	4	30.66	-3.34	1.00
