@@ -20,6 +20,15 @@ it lives.
 `pipeline/` holds two forwarders (`build.py`, `provenance.py`) so a command line
 written before the move still runs. New work should call `scripts/video/`.
 
+## What must not be published
+
+[`rights-holds.md`](rights-holds.md) is the register: the NoDerivatives books,
+the frozen use-the-index-luke rows, and the NonCommercial rule written down on
+19 Dec after the description audit found NC films published with no recorded
+constraint. Read it before adding a row or a card for a book whose licence you
+have not checked in `licences.tsv`, and read it first if the library is ever
+monetised.
+
 ## A stated licence carries its URI
 
 Every closing card that names a licence prints that licence's own URL beside it -
