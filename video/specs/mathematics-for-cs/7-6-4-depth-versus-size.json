@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 26.21,
       "items": [
         "أطول بحث هو أطول مسار إلى ورقة",
         "أي عمق الشجرة",
@@ -41,7 +41,7 @@
       "kicker_en": "The answer",
       "title": "لوغاريتم الحجم",
       "title_en": "Logarithmic",
-      "duration": 22,
+      "duration": 20.56,
       "items": [
         "لمجموعة من n قيمة",
         "بعض عمليات البحث تستغرق log₂n مقارنة",
@@ -60,7 +60,7 @@
       "kicker_en": "The theorem",
       "title": "العمق يحدّ الحجم",
       "title_en": "Depth bounds size",
-      "duration": 24,
+      "duration": 27.48,
       "items": [
         "حجم الشجرة لا يتجاوز 2^(d+1) - 1",
         "حيث d العمق",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "العمق هو الثمن",
       "title_en": "Depth is the cost",
-      "duration": 16,
+      "duration": 18.4,
       "items": [
         "الحجم ينمو أُسّيًّا في العمق",
         "فالعمق لوغاريتمي في الحجم",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية أشجار AVL.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.1
     }
   ],
   "provenance": {

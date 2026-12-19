@@ -25,7 +25,7 @@
    "title_px": 92,
    "item_px": 34,
    "item_pad": 20,
-   "duration": 22,
+   "duration": 18.53,
    "items": [
     "اكتشاف كانتور المذهل",
     "ليست كل اللانهايات متساوية",
@@ -41,7 +41,7 @@
    "kicker_en": "The proof",
    "title": "مجموعة خارج المدى",
    "title_en": "A set outside the range",
-   "duration": 24,
+   "duration": 21.12,
    "items": [
     "خذ دالة g من A إلى مجموعة قواها",
     "سنبني مجموعة جزئية ليست في مداها",
@@ -60,7 +60,7 @@
    "kicker_en": "The trick",
    "title": "العناصر التي لا تحوي نفسها",
    "title_en": "Elements that omit themselves",
-   "duration": 24,
+   "duration": 26.96,
    "items": [
     "عرّف المجموعة من العناصر التي لا تنتمي إلى صورتها",
     "ولو كانت في المدى لتناقضت",
@@ -80,7 +80,7 @@
    "eyebrow_en": "What stays with you",
    "title": "سلّم بلا نهاية",
    "title_en": "An endless ladder",
-   "duration": 16,
+   "duration": 20.16,
    "items": [
     "كل مجموعة أصغر من مجموعة قواها",
     "فلا أكبر مجموعة",
@@ -106,7 +106,7 @@
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
    "narration": "في الصفحة التالية الحجّة القُطريّة.",
    "reveal_at": "auto",
-   "duration": 12
+   "duration": 4.5
   }
  ],
  "provenance": {

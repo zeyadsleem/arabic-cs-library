@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 24.61,
       "items": [
         "هل المطابقة النهائية مستقرّة؟",
         "حقيقة مفيدة: خاطب اليوم المفضّل يبقى غدًا",
@@ -41,7 +41,7 @@
       "kicker_en": "The invariant",
       "title": "إن شُطبت فقد رفضته",
       "title_en": "Struck means rejected",
-      "duration": 24,
+      "duration": 24.4,
       "items": [
         "إذا شُطبت w من قائمة m",
         "فلـ w خاطب تفضّله على m",
@@ -60,7 +60,7 @@
       "kicker_en": "The result",
       "title": "لا ثنائي مارق",
       "title_en": "No rogue couple",
-      "duration": 22,
+      "duration": 22.32,
       "items": [
         "الثابت صادق في البداية صدقًا فارغًا",
         "فيصحّ في كل يوم",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "الاستقرار يتبع من ثابت",
       "title_en": "Stability follows from an invariant",
-      "duration": 16,
+      "duration": 15.6,
       "items": [
         "الثابت: الشطب يعني الرفض",
         "والصدق الفارغ في البداية أساس صالح",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية … والرجال على وجه الخصوص.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 6.14
     }
   ],
   "provenance": {

@@ -2687,6 +2687,16 @@
       "sha256": "51d8b6fc6cb14fe393b40c1950adb1c3bb6f3df7be2161d7fe6e700f0c9ed895",
       "added": "2026-12-14"
     },
+    "/book/mathematics-for-cs/ch06-state-machines/sec-they-all-live-happily-ever-after/": {
+      "label": "القسم ٦٫٤٫٣ · وعاشوا جميعًا في سعادة دائمة…",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch06-state-machines--sec-they-all-live-happily-ever-after.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch06-state-machines--sec-they-all-live-happily-ever-after-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch06-state-machines--sec-they-all-live-happily-ever-after.ar.vtt",
+      "duration": "1:33",
+      "bytes": 2217541,
+      "sha256": "d8a377f93a5bd8a8d505ce511e5bbdeb569ecb2d7394e2f5e4d198e320fec954",
+      "added": "2026-12-19"
+    },
     "/book/mathematics-for-cs/ch07-recursive-data-types/index/": {
       "label": "الفصل السابع · الجزء الأول · أنواع البيانات العودية",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch07-recursive-data-types--index.mp4",
@@ -2727,6 +2737,16 @@
       "sha256": "ac72a9289ed43b8236bdce9e8c51d2a40203937c5226d915bfaca0217d6c512c",
       "added": "2026-12-14"
     },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-depth-versus-size/": {
+      "label": "القسم ٧٫٦٫٤ · العمق مقابل الحجم",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch07-recursive-data-types--sec-depth-versus-size.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch07-recursive-data-types--sec-depth-versus-size-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch07-recursive-data-types--sec-depth-versus-size.ar.vtt",
+      "duration": "1:37",
+      "bytes": 2379524,
+      "sha256": "8c7576c0760fb5a9c79aa51c989af3b6caa0c766cb0e68fdd97e9291c21414ee",
+      "added": "2026-12-19"
+    },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-evaluation-and-substitution/": {
       "label": "الفصل السابع · الجزء الثاني · التقييم والتعويض في التعبيرات الحسابية",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch07-recursive-data-types--sec-evaluation-and-substitution-2870a043.mp4",
@@ -2766,6 +2786,16 @@
       "bytes": 2242698,
       "sha256": "a41d87bf4f24bd5f14b0b9b366bc7844b99daefbfd0085de69df4da77e91127d",
       "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch07-recursive-data-types/sec-induction-in-computer-science/": {
+      "label": "القسم ٧٫٧ · الاستقراء في علوم الحاسوب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch07-recursive-data-types--sec-induction-in-computer-science.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch07-recursive-data-types--sec-induction-in-computer-science-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch07-recursive-data-types--sec-induction-in-computer-science.ar.vtt",
+      "duration": "1:41",
+      "bytes": 2471932,
+      "sha256": "037e3b79fcb1cb3b3b43cd105dd2e03462f9c2d089a731d838bebf6fedc8a26c",
+      "added": "2026-12-19"
     },
     "/book/mathematics-for-cs/ch07-recursive-data-types/sec-insertions-into-avl-trees/": {
       "label": "الفصل السابع · الجزء الرابع · الإدراج في أشجار AVL",
@@ -2867,6 +2897,16 @@
       "sha256": "baf2e984b161d4bffe42bb29218cbf5f84116258d60c29334f05de86bea03af5",
       "added": "2026-12-14"
     },
+    "/book/mathematics-for-cs/ch08-infinite-sets/sec-infinite-cardinality/": {
+      "label": "القسم ٨٫١ · العددية غير المنتهية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch08-infinite-sets--sec-infinite-cardinality.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-infinite-cardinality-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-infinite-cardinality.ar.vtt",
+      "duration": "1:31",
+      "bytes": 2285538,
+      "sha256": "7c3f8515508ab25885af041379e369b9be412bea77c7b016f5f5748fc093ce26",
+      "added": "2026-12-19"
+    },
     "/book/mathematics-for-cs/ch08-infinite-sets/sec-infinity-is-different/": {
       "label": "الفصل الثامن · الجزء الأول · اللانهاية مختلفة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch08-infinite-sets--sec-infinity-is-different-e9f9bcbb.mp4",
@@ -2896,6 +2936,16 @@
       "bytes": 2425705,
       "sha256": "aaa1a9ce2fbdfeb7aa0e425e794675180c2d8fd43457cfcc714594fb1a3b15ff",
       "added": "2026-12-14"
+    },
+    "/book/mathematics-for-cs/ch08-infinite-sets/sec-power-sets-strictly-bigger/": {
+      "label": "القسم ٨٫١٫٣ · مجموعات القوى أكبر تمامًا",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch08-infinite-sets--sec-power-sets-strictly-bigger.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-power-sets-strictly-bigger-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-power-sets-strictly-bigger.ar.vtt",
+      "duration": "1:31",
+      "bytes": 2308515,
+      "sha256": "3692cd68e7af4a7ca8b8f52ebf5ca8a340cb554886fc01a168ae6d252cfdac32",
+      "added": "2026-12-19"
     },
     "/book/mathematics-for-cs/ch08-infinite-sets/sec-zfc-axioms/": {
       "label": "الفصل الثامن · الجزء الثالث · مسلّمات ZFC للمجموعات",
@@ -2956,6 +3006,16 @@
       "bytes": 4758749,
       "sha256": "43b28a2e33bf116d4b55caa1993b0e0f53c5c8ac5e554bfc6cf68472f7bca973",
       "added": "2026-12-17"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-multiplicative-inverses-and-cancelling/": {
+      "label": "القسم ٩٫٩ · النظائر الضربية والاختصار",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-multiplicative-inverses-and-cancelling.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch09-number-theory--sec-multiplicative-inverses-and-cancelling-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch09-number-theory--sec-multiplicative-inverses-and-cancelling.ar.vtt",
+      "duration": "1:44",
+      "bytes": 2421484,
+      "sha256": "a981aaa3ca1c5b0e54a26abd10fb90bd02408c1467415424880bab2253c0f58c",
+      "added": "2026-12-19"
     },
     "/book/mathematics-for-cs/ch09-number-theory/sec-rsa-public-key-encryption/": {
       "label": "الفصل التاسع · الجزء الرابع · التشفير بالمفتاح العام RSA",

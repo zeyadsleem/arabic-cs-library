@@ -25,7 +25,7 @@
       "title_px": 92,
       "item_px": 34,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 25.37,
       "items": [
         "كانتور يدرس تقارب متسلسلات فورييه",
         "فوجد نقاط عدم تقارب لا نهائية",
@@ -41,7 +41,7 @@
       "kicker_en": "The generalisation",
       "title": "التقابل هو المساواة",
       "title_en": "A bijection is equality",
-      "duration": 24,
+      "duration": 25.96,
       "items": [
         "مجموعتان متساويتا الحجم: يوجد تقابل بينهما",
         "A بحجم B إذا وُجدت دالة غامرة",
@@ -60,7 +60,7 @@
       "kicker_en": "The price",
       "title": "حدسنا يخوننا",
       "title_en": "Intuition breaks",
-      "duration": 22,
+      "duration": 20.8,
       "items": [
         "إضافة عنصر لمجموعة غير منتهية",
         "لا تغيّر حجمها",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "قارن بالتقابل",
       "title_en": "Compare by bijection",
-      "duration": 16,
+      "duration": 13.88,
       "items": [
         "الحجم صار علاقة بين مجموعتين",
         "لا عددًا نعدّه",
@@ -106,7 +106,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية اللانهاية مختلفة.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.42
     }
   ],
   "provenance": {

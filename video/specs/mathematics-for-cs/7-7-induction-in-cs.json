@@ -25,7 +25,7 @@
    "title_px": 92,
    "item_px": 34,
    "item_pad": 20,
-   "duration": 22,
+   "duration": 26.37,
    "items": [
     "تقنية قوية واسعة التطبيق",
     "ولذلك فصلان كاملان",
@@ -41,7 +41,7 @@
    "kicker_en": "Structural",
    "title": "ما بعد الأعداد",
    "title_en": "Beyond counting",
-   "duration": 22,
+   "duration": 14.92,
    "items": [
     "يتجاوز عدّ الأعداد",
     "فيغطي أنواع البيانات العودية",
@@ -60,7 +60,7 @@
    "kicker_en": "The comparison",
    "title": "أقوى نظريًّا",
    "title_en": "Stronger in theory",
-   "duration": 22,
+   "duration": 36.24,
    "items": [
     "إسناد حجم ثم استقراء عادي ممكن",
     "لكن براهينه أعقد غالبًا",
@@ -80,7 +80,7 @@
    "eyebrow_en": "What stays with you",
    "title": "اختر الأداة المناسبة",
    "title_en": "Pick the right tool",
-   "duration": 16,
+   "duration": 18.28,
    "items": [
     "استقراء عادي لما له حجم",
     "وبنيوي لأنواع البيانات العودية",
@@ -106,7 +106,7 @@
    "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
    "narration": "ننتقل الآن إلى المجموعات غير المنتهية.",
    "reveal_at": "auto",
-   "duration": 12
+   "duration": 5.42
   }
  ],
  "provenance": {
