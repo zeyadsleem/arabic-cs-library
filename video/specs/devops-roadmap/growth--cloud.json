@@ -49,7 +49,8 @@
       ],
       "narration": "هندسة السحابة ليست تشغيل موارد فقط، بل معرفة كلفتها. و FinOps هو النهج الذي يجعل الكلفة مرئية ومُدارة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-cloud-p01"
+      "id": "devops-roadmap-growth-cloud-p01",
+      "duration": 8.45
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "FinOps نهج لتحسين تكاليف السحابة، يضمن المساءلة المالية والكفاءة. ولكل مزوّد سحابي خدمات مدمجة له، مثل مستكشف التكاليف والميزانيات.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-cloud-p02"
+      "id": "devops-roadmap-growth-cloud-p02",
+      "duration": 11.93
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "في الشبكات تكلّف بوّابات NAT، ونقاط النهاية أرخص. وفي الحوسبة: توسّع تلقائي بنسخ Spot، ونسخ محجوزة، وضبط حجم، وإجراءات مجدولة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-cloud-p03"
+      "id": "devops-roadmap-growth-cloud-p03",
+      "duration": 11.33
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "في التخزين اضبط سياسات دورة الحياة واختر الفئة المناسبة. واستخدم GP3 فهو أوفر من GP2، واحذف الأحجام واللقطات غير المستخدمة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-cloud-p04"
+      "id": "devops-roadmap-growth-cloud-p04",
+      "duration": 11.9
     },
     {
       "template": "takeaway",
@@ -121,7 +125,8 @@
       ],
       "narration": "خلاصة المسار: اجعل الكلفة مرئية قبل أن تُفاجئك. واضبط الحجم قبل أن تضيف نسخًا، واحذف ما لم يعد يُستخدم.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-cloud-p05"
+      "id": "devops-roadmap-growth-cloud-p05",
+      "duration": 9.4
     },
     {
       "template": "closing",
@@ -135,7 +140,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "وبعد المسارات المتقدّمة، تعود إلى الأسئلة الشائعة. فيها أجوبة عن الأسئلة التي تتكرّر قبل أن تبدأ.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-cloud-p06"
+      "id": "devops-roadmap-growth-cloud-p06",
+      "duration": 11.63
     }
   ]
 }

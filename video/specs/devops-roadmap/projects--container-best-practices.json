@@ -49,7 +49,8 @@
       ],
       "narration": "هذا المشروع يأخذ تطبيقًا صغيرًا ويغلّفه في حاوية. والهدف ليس أن يعمل فقط، بل أن يتبع أفضل ممارسات Docker.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-container-best-practices-p01"
+      "id": "devops-roadmap-projects-container-best-practices-p01",
+      "duration": 8.31
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "لديك تطبيق JavaScript نموذجي، مدير قوائم مهام بسيط يعمل على Node. لا تحتاج خبرة حقيقية فيه، سنشغّله فقط ونركّز على الحاوية.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-container-best-practices-p02"
+      "id": "devops-roadmap-projects-container-best-practices-p02",
+      "duration": 8.95
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "مهمتك أن تكتب Dockerfile يغلّف المشروع. ثم تطبّق أفضل الممارسات، وتنشئ خط أنابيب يؤتمت فحصها.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-container-best-practices-p03"
+      "id": "devops-roadmap-projects-container-best-practices-p03",
+      "duration": 7.78
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "الممارسات الأساسية تبدأ بمدقّق، وتطبيق واحد لكل صورة. وفي الصورة: أساس مناسب، وإصدارات مثبّتة، ومراحل متعددة، وحجم أصغر.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-container-best-practices-p04"
+      "id": "devops-roadmap-projects-container-best-practices-p04",
+      "duration": 12.31
     },
     {
       "template": "section",
@@ -121,7 +125,8 @@
       ],
       "narration": "أما الأمان فقواعده واضحة: صور موثوقة، ولا بيانات حسّاسة داخل الصورة. وشغّل بمستخدم غير جذري، وافحص الثغرات قبل النشر.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-container-best-practices-p05"
+      "id": "devops-roadmap-projects-container-best-practices-p05",
+      "duration": 10.66
     },
     {
       "template": "section",
@@ -139,7 +144,8 @@
       ],
       "narration": "استفد من ذاكرة البناء المؤقّتة، وابنِ صورة واحدة موحّدة للبيئات. ثم ابنِ وشغّل، وافتح التطبيق على المنفذ ثلاثة آلاف.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-container-best-practices-p06"
+      "id": "devops-roadmap-projects-container-best-practices-p06",
+      "duration": 9.73
     },
     {
       "template": "takeaway",
@@ -157,7 +163,8 @@
       ],
       "narration": "خلاصة المشروع: حاوية واحدة، وإصدارات مثبّتة، وأمان بالتصميم. وخط أنابيب يفحص كل دفع، فلا تبقى الممارسة وعدًا.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-container-best-practices-p07"
+      "id": "devops-roadmap-projects-container-best-practices-p07",
+      "duration": 11.14
     },
     {
       "template": "closing",
@@ -171,7 +178,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "في المشروع التالي ننتقل من بناء الصورة إلى نشرها. مستودع Git يقود النشر، وأداة تراقبه وتوائم الحالة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-container-best-practices-p08"
+      "id": "devops-roadmap-projects-container-best-practices-p08",
+      "duration": 10.82
     }
   ]
 }

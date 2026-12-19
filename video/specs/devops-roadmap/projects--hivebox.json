@@ -49,7 +49,8 @@
       ],
       "narration": "هذا هو المشروع العملي الذي يربط الخارطة كلها. تبني فيه واجهة برمجية تخدم مربّي النحل، من الشيفرة إلى البنية التحتية.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-hivebox-p01"
+      "id": "devops-roadmap-projects-hivebox-p01",
+      "duration": 9.96
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "المشروع يبني واجهة برمجية لتتبّع بيانات المستشعرات البيئية من openSenseMap. وهي مخصّصة لمساعدة مربّي النحل في أعمالهم.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-hivebox-p02"
+      "id": "devops-roadmap-projects-hivebox-p02",
+      "duration": 10.21
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "المشروع يغطّي موضوعات كثيرة: إنتاج البرمجيات، والتخطيط الرشيق، وضمان الجودة. ومعها الحاويات والسحابة والرصد، والتكامل والتسليم والنشر المستمر، والبنية التحتية كشيفرة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-hivebox-p03"
+      "id": "devops-roadmap-projects-hivebox-p03",
+      "duration": 13.55
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "المشروع يتبع عقلية MVP على مراحل، فكل مرحلة تغطّي كل مجالات DevOps لا مجالًا واحدًا. ويعمل أفضل بالاقتران، أي مع شخص يساعدك حين تتعثّر.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-hivebox-p04"
+      "id": "devops-roadmap-projects-hivebox-p04",
+      "duration": 13.22
     },
     {
       "template": "section",
@@ -121,7 +125,8 @@
       ],
       "narration": "الهدف واجهة RESTful قابلة للتوسّع، وناتجها JSON. تبدأ بتنفيذ أساسي ثم تتوسّع لتحتمل آلاف الطلبات في الثانية، وتذكّر أن لكل قرار كلفة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-hivebox-p05"
+      "id": "devops-roadmap-projects-hivebox-p05",
+      "duration": 11.76
     },
     {
       "template": "section",
@@ -139,7 +144,8 @@
       ],
       "narration": "المشروع سبع مراحل، كل واحدة تقابل وحدة من الأساسيات. وتُسلَّم كل مرحلة كطلب سحب مقابل الفرع الرئيسي، فلا دفع مباشر إليه.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-hivebox-p06"
+      "id": "devops-roadmap-projects-hivebox-p06",
+      "duration": 11.96
     },
     {
       "template": "takeaway",
@@ -157,7 +163,8 @@
       ],
       "narration": "خلاصة المشروع: افهم المشكلة قبل أن تطبّق. واجعله يعمل، ثم صحيحًا، ثم سريعًا، ووثّق كأن غيرك سيقرأه غدًا.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-hivebox-p07"
+      "id": "devops-roadmap-projects-hivebox-p07",
+      "duration": 8.61
     },
     {
       "template": "closing",
@@ -171,7 +178,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "المشروع الأول انتهى، والحاويات التي بنيتها تحتاج قواعد. في المشروع التالي نضبط الصور والأحجام والأمان.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-projects-hivebox-p08"
+      "id": "devops-roadmap-projects-hivebox-p08",
+      "duration": 12.64
     }
   ]
 }

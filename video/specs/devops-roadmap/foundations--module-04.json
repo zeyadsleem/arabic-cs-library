@@ -49,7 +49,8 @@
       ],
       "narration": "الوحدة الرابعة توسّع ما بنيته في الوحدة الثالثة. نراجع الأهداف، ونأخذ اثني عشر عاملًا وواجهات REST، ثم Kubernetes والرصد والسحابة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p01"
+      "id": "devops-roadmap-foundations-module-04-p01",
+      "duration": 10.91
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "في هذه المرحلة تراجع أهدافك ومتطلباتك: ما تحقّق وما تريد تحقيقه. حدّد النطاق وجدولًا زمنيًّا واقعيًّا، ثم اكتب الخطة في منصّة إدارة مشروعك.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p02"
+      "id": "devops-roadmap-foundations-module-04-p02",
+      "duration": 12.97
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "منهجية التطبيق ذي العوامل الاثني عشر ظهرت عام ألفين وأحد عشر كأفضل ممارسات لتطبيقات الويب. توحّد طريقة التطوير للاستفادة من السحابة، وهي اليوم الحدّ الأدنى، لا القائمة الكاملة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p03"
+      "id": "devops-roadmap-foundations-module-04-p03",
+      "duration": 13.84
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "في Linux كل شيء ملفّ، وفي Kubernetes كل شيء واجهة برمجية. لن تكتب الشيفرة يوميًّا، لكن فهم الواجهات وعرّف الواجهة أولًا يجعل شيفرتك أفضل.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p04"
+      "id": "devops-roadmap-foundations-module-04-p04",
+      "duration": 11.17
     },
     {
       "template": "section",
@@ -121,7 +125,8 @@
       ],
       "narration": "أفضل ممارسات التكامل المستمر تبدأ بخطّ أساسي ثم يتوسّع بحسب الحاجة. اجعله آليًّا وسريعًا، وشغّله عند كل التزام، وأبقِ الفرع الرئيسي قابلًا للنشر دائمًا.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p05"
+      "id": "devops-roadmap-foundations-module-04-p05",
+      "duration": 13.77
     },
     {
       "template": "section",
@@ -139,7 +144,8 @@
       ],
       "narration": "Kubernetes وُلد ليجيب سؤالًا واحدًا: كيف ندير الحاويات في الإنتاج. صار المعيار الفعلي لتنسيق الحاويات، وأصغر وحدة فيه الحاضنة، وتضمّ حاوية أو أكثر.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p06"
+      "id": "devops-roadmap-foundations-module-04-p06",
+      "duration": 12.22
     },
     {
       "template": "section",
@@ -157,7 +163,8 @@
       ],
       "narration": "لا يمكنك إدارة ما لا تقيسه، فمن دون رصد تسير في الظلام. ركائزه ثلاث: السجلات والمقاييس والتتبّعات، وابدأ صغيرًا ثم أضف المكوّنات.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p07"
+      "id": "devops-roadmap-foundations-module-04-p07",
+      "duration": 12.16
     },
     {
       "template": "section",
@@ -175,7 +182,8 @@
       ],
       "narration": "التسليم المستمر يجهّز تغييرات الشيفرة آليًّا للنشر إلى بيئات متعددة. وانتبه: CD قد تعني التسليم أو النشر المستمر، وهما مرحلتان مختلفتان.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p08"
+      "id": "devops-roadmap-foundations-module-04-p08",
+      "duration": 11.25
     },
     {
       "template": "section",
@@ -193,7 +201,8 @@
       ],
       "narration": "الحوسبة السحابية تقدّم الحوسبة والتخزين عبر الإنترنت عند الطلب. وهي عامة وخاصة وهجينة، وبأنماط IaaS و PaaS و SaaS، ولها تطبيقات سحابية أصلية.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p09"
+      "id": "devops-roadmap-foundations-module-04-p09",
+      "duration": 15.33
     },
     {
       "template": "takeaway",
@@ -211,7 +220,8 @@
       ],
       "narration": "خلاصة الوحدة: راجع نطاقك وخطتك، واعرف العوامل الاثني عشر، وفكّر بواجهة أولًا. وأضف Kubernetes والرصد والسحابة إلى أدواتك، وابدأ صغيرًا في كل منها.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p10"
+      "id": "devops-roadmap-foundations-module-04-p10",
+      "duration": 12.64
     },
     {
       "template": "closing",
@@ -225,7 +235,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "في الوحدة التالية نُتمّ البنية: البنية التحتية كشيفرة، وTerraform، وإعدادات Kubernetes، واختبارات التكامل.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-04-p11"
+      "id": "devops-roadmap-foundations-module-04-p11",
+      "duration": 8.21
     }
   ]
 }

@@ -49,7 +49,8 @@
       ],
       "narration": "الانطباع الأول يدوم، فالمقابلة تبدأ قبل أن تدخل الغرفة. هذه الصفحة ترتّب التحضير من السيرة إلى ما بعد المقابلة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-best-practices-p01"
+      "id": "devops-roadmap-interview-best-practices-p01",
+      "duration": 9.66
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "ابدأ بقالب جاهز، وتجنّب التخطيط ذا العمودين لأنه صعب على البشر والآلات. واكتب ملخّصًا ثم مهاراتك ثم خبرتك، بنقاط تُبرز الأثر لا المهام.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-best-practices-p02"
+      "id": "devops-roadmap-interview-best-practices-p02",
+      "duration": 12.91
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "خطاب التقدّم يُخصَّص لكل طلب، ولا يُنسخ. اذكر مسمّى الوظيفة والفريق في السطر الأول، واكتبه في ثلاثة أقسام فقط.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-best-practices-p03"
+      "id": "devops-roadmap-interview-best-practices-p03",
+      "duration": 10.5
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "ملف LinkedIn يتبع القواعد نفسها، مع فروق صغيرة. خصّص الرابط، واكتب اسمك صحيحًا، وضع صورة حديثة ونبذة، وتفقّده أسبوعيًّا.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-best-practices-p04"
+      "id": "devops-roadmap-interview-best-practices-p04",
+      "duration": 11.02
     },
     {
       "template": "section",
@@ -121,7 +125,8 @@
       ],
       "narration": "قبل المقابلة اقرأ الوصف الوظيفي واعرف الشركة، ولا تتقدّم أعمى. وتعرّف على من سيقابلك، وجهّز أسئلتك أنت أيضًا.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-best-practices-p05"
+      "id": "devops-roadmap-interview-best-practices-p05",
+      "duration": 9.81
     },
     {
       "template": "section",
@@ -139,7 +144,8 @@
       ],
       "narration": "عند التقديم تجنّب التقديم السريع، وقدّم مباشرة إلى نظام الشركة. وأرسل مرفقك بصيغة PDF ما لم يُطلب خلاف ذلك.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-best-practices-p06"
+      "id": "devops-roadmap-interview-best-practices-p06",
+      "duration": 10.83
     },
     {
       "template": "section",
@@ -157,7 +163,8 @@
       ],
       "narration": "أثناء المقابلة كن في الموعد، والأفضل أن تصل أبكر قليلًا. وأنصت، ولا تتسرّع، ووازن بين الإجابة القصيرة جدًّا والطويلة جدًّا.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-best-practices-p07"
+      "id": "devops-roadmap-interview-best-practices-p07",
+      "duration": 12.16
     },
     {
       "template": "section",
@@ -175,7 +182,8 @@
       ],
       "narration": "بعد المقابلة راجع أداءك بصدق، واطلب ملاحظات. وأبقِ ثلاث إلى خمس مقابلات نشطة حتى لا تكرّر الخطأ نفسه.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-best-practices-p08"
+      "id": "devops-roadmap-interview-best-practices-p08",
+      "duration": 9.01
     },
     {
       "template": "takeaway",
@@ -193,7 +201,8 @@
       ],
       "narration": "خلاصة الصفحة: سيرة وخطاب وملف تصلح للبشر والآلات. وقصص تُحكى، ومراجعة بعد كل مقابلة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-best-practices-p09"
+      "id": "devops-roadmap-interview-best-practices-p09",
+      "duration": 8.26
     },
     {
       "template": "closing",
@@ -207,7 +216,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "وبعد الممارسات تأتي الأسئلة نفسها. الصفحة التالية تجمعها مرتّبة بحسب الوحدات.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-best-practices-p10"
+      "id": "devops-roadmap-interview-best-practices-p10",
+      "duration": 8.07
     }
   ]
 }

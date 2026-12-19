@@ -49,7 +49,8 @@
       ],
       "narration": "DevSecOps يعني أن يتحرّك الأمان بالوتيرة نفسها التي تتحرّك بها DevOps. لا فريق أمان منفصل، بل أمان مدمج في العمل اليومي.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-devsecops-p01"
+      "id": "devops-roadmap-growth-devsecops-p01",
+      "duration": 9.83
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "كسرت DevOps الصومعة بين التطوير والعمليات، لكن صومعة الأمان بقيت. والطبيعة البشرية تميل إلى المسار السعيد، ومشكلات الأمان نادرة لكن أثرها كبير وتبقى سنوات.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-devsecops-p02"
+      "id": "devops-roadmap-growth-devsecops-p02",
+      "duration": 11.51
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "الحل أن يُدمج الأمان في أدوات DevOps وعملياته. فيتحرّك بالوتيرة نفسها، لا كمرحلة تقرير متأخّرة في النهاية.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-devsecops-p03"
+      "id": "devops-roadmap-growth-devsecops-p03",
+      "duration": 8.66
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "قبل أن تحمي تحتاج أن تعرّف ما معنى آمن لتطبيقك. ونمذجة التهديدات تجيب عن أربعة أسئلة: النطاق، والتهديدات، والتخفيفات، وهل نجحت.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-devsecops-p04"
+      "id": "devops-roadmap-growth-devsecops-p04",
+      "duration": 11.9
     },
     {
       "template": "section",
@@ -121,7 +125,8 @@
       ],
       "narration": "التحقّق يبدأ باختبارات وحدة وتكامل تغطّي المصادقة والتخويل. ثم فحص ساكن للشيفرة، وفحص ديناميكي للتطبيق العامل، وكلاهما يكمل الآخر.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-devsecops-p05"
+      "id": "devops-roadmap-growth-devsecops-p05",
+      "duration": 11.51
     },
     {
       "template": "section",
@@ -139,7 +144,8 @@
       ],
       "narration": "أدوات الفحص الساكن تولّد إيجابيات كاذبة كثيرة. فاجعل الفحص اليومي كاملًا، والتزايدي على طلبات الدمج، واحجب النتائج عالية الأثر فقط.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-devsecops-p06"
+      "id": "devops-roadmap-growth-devsecops-p06",
+      "duration": 10.25
     },
     {
       "template": "section",
@@ -157,7 +163,8 @@
       ],
       "narration": "لا يعتمد أمانك على شيفرتك وحدها. بل على الأسرار، والاعتماديات، والصور، وضبط السحابة، وإعداد المستودع وخط الأنابيب.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-devsecops-p07"
+      "id": "devops-roadmap-growth-devsecops-p07",
+      "duration": 10.72
     },
     {
       "template": "takeaway",
@@ -175,7 +182,8 @@
       ],
       "narration": "خلاصة المسار: عرّف الأمان بنمذجة التهديدات. ثم تحقّق بأدوات في كل طبقة، ولا تحجب إلا ما يهمّ فعلًا.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-devsecops-p08"
+      "id": "devops-roadmap-growth-devsecops-p08",
+      "duration": 11.29
     },
     {
       "template": "closing",
@@ -189,7 +197,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "في المسار التالي ننتقل من تشغيل البنية إلى تقديمها كمنتج. منصّة داخلية يستخدمها المطوّرون كل يوم.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-devsecops-p09"
+      "id": "devops-roadmap-growth-devsecops-p09",
+      "duration": 11.9
     }
   ]
 }

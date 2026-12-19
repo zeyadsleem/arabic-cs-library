@@ -49,7 +49,8 @@
       ],
       "narration": "هذه أكثر الأسئلة شيوعًا حول الخارطة، ويوصى بقراءتها قبل البدء. وهي تختصر ما تحتاج معرفته قبل أول وحدة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p01"
+      "id": "devops-roadmap-general-faq-p01",
+      "duration": 9.49
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "نعم، الخارطة منشورة تحت ترخيص مشاع إبداعي مفتوح. والمصادر القرائية فيها أفضل ما يراه المؤلف، ولك أن تستخدم ما يناسبك.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p02"
+      "id": "devops-roadmap-general-faq-p02",
+      "duration": 10.11
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "لا، بل خارطة طريق ترشدك على مستوى عالٍ بنموذج التعلّم الموجّه. ويمكن استخدامها في وضع دورة أو معسكر حين تُدمج مع موجّه ومصادر.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p03"
+      "id": "devops-roadmap-general-faq-p03",
+      "duration": 11.32
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "نعم، هناك مجتمع بنشرة تشمل الإرشاد والورش ونصائح المسيرة. ومجموعة على تلغرام للتواصل المباشر.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p04"
+      "id": "devops-roadmap-general-faq-p04",
+      "duration": 8.28
     },
     {
       "template": "section",
@@ -121,7 +125,8 @@
       ],
       "narration": "تركّز الخارطة على مساري DevOps و DevSecOps، وتغطّي أساسًا لبقية مسارات XOps. وتفيد أيضًا مهندسي الواجهات والخوادم وضمان الجودة في عملهم اليومي.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p05"
+      "id": "devops-roadmap-general-faq-p05",
+      "duration": 11.98
     },
     {
       "template": "section",
@@ -139,7 +144,8 @@
       ],
       "narration": "المشكلة أن بدء مسيرة DevOps صعب، ولا تبدأه بتعلّم الأدوات. والمشهد يتوسّع كل يوم، والخرائط الخطّية لا تنفع في ذلك.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p06"
+      "id": "devops-roadmap-general-faq-p06",
+      "duration": 9.96
     },
     {
       "template": "section",
@@ -157,7 +163,8 @@
       ],
       "narration": "الحل خارطة ديناميكية بأسلوب MVP على ثلاثة مبادئ: تدرّجية وغير خطّية وعلى شكل T. فتفهم المشكلة أولًا، وتغطّي كل دورة معظم مجالات العمل.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p07"
+      "id": "devops-roadmap-general-faq-p07",
+      "duration": 12.44
     },
     {
       "template": "section",
@@ -175,7 +182,8 @@
       ],
       "narration": "الجمهور خمس مجموعات، من مهندس يجدّد معلوماته إلى شخص من خلفية غير تقنية. والمدة من شهر إلى تسعة أشهر بحسب المجموعة والوقت المتاح.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p08"
+      "id": "devops-roadmap-general-faq-p08",
+      "duration": 11.09
     },
     {
       "template": "section",
@@ -193,7 +201,8 @@
       ],
       "narration": "التعلّم الموجّه يعمل أفضل في مجموعة، مع موجّه أو مع أقران. وبدون ذلك تُفقد مهارات تواصل لازمة للدور، وتنتهي بنتيجة لا تناسب السوق.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p09"
+      "id": "devops-roadmap-general-faq-p09",
+      "duration": 12.21
     },
     {
       "template": "takeaway",
@@ -211,7 +220,8 @@
       ],
       "narration": "خلاصة الصفحة: الخارطة مجانية، وليست دورة، ولها مجتمع. وتخدم أكثر من مسار، والأفضل أن تبدأها مع موجّه أو مجموعة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p10"
+      "id": "devops-roadmap-general-faq-p10",
+      "duration": 11.99
     },
     {
       "template": "closing",
@@ -225,7 +235,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "بعد الأسئلة تنتقل إلى صفحة البدء. فيها قائمة تحقّق، وثلاثة أوضاع تختار بينها.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-general-faq-p11"
+      "id": "devops-roadmap-general-faq-p11",
+      "duration": 7.39
     }
   ]
 }

@@ -49,7 +49,8 @@
       ],
       "narration": "الوحدة السادسة تُغلق الحلقة بالتحسين المستمر. مراجعة رشيقة، وأداء، وأمن سلسلة التوريد، ثم GitOps والنشر المستمر.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p01"
+      "id": "devops-roadmap-foundations-module-06-p01",
+      "duration": 11.4
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "أجايل تكراري بحكم تصميمه، فبعد كل تكرار تأتي المراجعة. اجعلها بلا لوم ومدفوعة بالبيانات، وانتهِ بنتائج قابلة للتنفيذ.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p02"
+      "id": "devops-roadmap-foundations-module-06-p02",
+      "duration": 10.89
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "تجنّب التحسين المبكّر، فهو يورثك حلولًا معقّدة بلا داع. وابدأ بالتخزين المؤقّت، وقلّل نداءات الواجهات، واستخدم أدوات التحليل عند الحاجة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p03"
+      "id": "devops-roadmap-foundations-module-06-p03",
+      "duration": 11.3
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "الأمان مدمج في كل قسم من خارطة الطريق، وسلسلة التوريد من أكبر تهديداته. وقّع الالتزامات، وافحص الأسرار، وأعدّ قائمة مكوّنات، ووقّع الصور قبل النشر.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p04"
+      "id": "devops-roadmap-foundations-module-06-p04",
+      "duration": 13.03
     },
     {
       "template": "section",
@@ -121,7 +125,8 @@
       ],
       "narration": "تحتاج عادة بين بيئتين وأربع بيئات، والإنتاج ليس إحداها للاختبار. اعزل البيئات، وقلّل انحرافها، وأنشئ تنبيه تكلفة لدى مزوّد السحابة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p05"
+      "id": "devops-roadmap-foundations-module-06-p05",
+      "duration": 12.49
     },
     {
       "template": "section",
@@ -139,7 +144,8 @@
       ],
       "narration": "Kubernetes يوسّع نفسه بالموارد المخصّصة، وبها تُبنى المشغّلات. المشغّل وحدة تحكّم تراقب موردًا مخصّصًا وتتصرّف، وله خمسة مستويات نضج.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p06"
+      "id": "devops-roadmap-foundations-module-06-p06",
+      "duration": 11.55
     },
     {
       "template": "section",
@@ -157,7 +163,8 @@
       ],
       "narration": "الإصدار نوعان: مُرقَّم بإصدار محدد، ومتدحرج بعلامة تتحرّك. أتمته بالكامل في Git، وولّد سجلّ التغييرات، ووقّع المُخرَجات، واعرف كيف تتراجع.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p07"
+      "id": "devops-roadmap-foundations-module-06-p07",
+      "duration": 13.61
     },
     {
       "template": "section",
@@ -175,7 +182,8 @@
       ],
       "narration": "النشر المستمر آخر خطوة في الخط، وينشر المُخرَج آليًّا. له نموذجا دفع وسحب، وأنواع متدحرجة وأزرق-أخضر وكناري، وأداة ArgoCD أشهر أدواته.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p08"
+      "id": "devops-roadmap-foundations-module-06-p08",
+      "duration": 13.08
     },
     {
       "template": "section",
@@ -193,7 +201,8 @@
       ],
       "narration": "GitOps يدير البنية والنشر تصريحيًّا، وGit مصدر الحقيقة الوحيد. وArgoCD يراقب المستودع ويكتشف الانحراف ويوائم الحالة مع المرغوب.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p09"
+      "id": "devops-roadmap-foundations-module-06-p09",
+      "duration": 10.19
     },
     {
       "template": "takeaway",
@@ -211,7 +220,8 @@
       ],
       "narration": "خلاصة الوحدة: راجع بلا لوم، وحسّن الأداء عند الحاجة، وأمّن سلسلة التوريد. واعزل بيئاتك، وأتمت الإصدار، وانشر بـ GitOps وArgoCD.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p10"
+      "id": "devops-roadmap-foundations-module-06-p10",
+      "duration": 12.42
     },
     {
       "template": "closing",
@@ -225,7 +235,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "في الوحدة الأخيرة من الأساسيات نبني المشروع الجامع. نأخذ HiveBox من البداية إلى النهاية، ونربط كل ما تعلّمناه في مسار واحد.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-06-p11"
+      "id": "devops-roadmap-foundations-module-06-p11",
+      "duration": 11.13
     }
   ]
 }

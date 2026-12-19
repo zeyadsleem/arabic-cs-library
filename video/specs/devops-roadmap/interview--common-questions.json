@@ -49,7 +49,8 @@
       ],
       "narration": "هذه الصفحة تجمع أسئلة المقابلات الشائعة مرتّبة بحسب الوحدات. ولكل وحدة قائمتها ومصادرها، فتكون المراجعة على مقاس ما أنهيته.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-common-questions-p01"
+      "id": "devops-roadmap-interview-common-questions-p01",
+      "duration": 11.0
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "الصفحة تجمع الأسئلة مرتّبة بحسب الوحدات، ولكل وحدة مصادرها. وهي مادة مراجعة بعد إتمام الوحدة، لا بديلًا عن المشروع.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-common-questions-p02"
+      "id": "devops-roadmap-interview-common-questions-p02",
+      "duration": 10.72
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "أسئلة الوحدة الأولى تدور حول المفاهيم. ما DevOps والحاجة إليه، والفرق بينه وبين أجايل، والفرق بين أدوار DevOps و SRE و Platform.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-common-questions-p03"
+      "id": "devops-roadmap-interview-common-questions-p03",
+      "duration": 10.4
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "أسئلة الوحدة الثالثة عن التكامل المستمر. اختبار الأتمتة و CI/CD، وخط الأنابيب وجودة الشيفرة، وأساسيات Actions في GitHub.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-common-questions-p04"
+      "id": "devops-roadmap-interview-common-questions-p04",
+      "duration": 12.4
     },
     {
       "template": "section",
@@ -121,7 +125,8 @@
       ],
       "narration": "أسئلة الوحدة الخامسة أوسع. تكامل الأنظمة وواجهات REST، والبنية التحتية كشيفرة و Terraform، وإعدادات Kubernetes والرصد.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-common-questions-p05"
+      "id": "devops-roadmap-interview-common-questions-p05",
+      "duration": 12.24
     },
     {
       "template": "section",
@@ -139,7 +144,8 @@
       ],
       "narration": "أسئلة الوحدة السابعة عن مشروعك أنت. كيف اتّخذت قراراتك، وما تعلّمته من المراجعة، وكيف تعيد بناء ما بنيته.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-common-questions-p06"
+      "id": "devops-roadmap-interview-common-questions-p06",
+      "duration": 10.55
     },
     {
       "template": "takeaway",
@@ -157,7 +163,8 @@
       ],
       "narration": "خلاصة الصفحة: راجع الوحدة بعد إتمامها، وافهم الجواب لا تحفظه. واربط كل جواب بمشروعك أنت.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-common-questions-p07"
+      "id": "devops-roadmap-interview-common-questions-p07",
+      "duration": 9.99
     },
     {
       "template": "closing",
@@ -171,7 +178,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "وبعد الأسئلة المباشرة تأتي الأسئلة السيناريوية. مواقف تحتاج قرارًا، لا تعريفًا.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-interview-common-questions-p08"
+      "id": "devops-roadmap-interview-common-questions-p08",
+      "duration": 7.79
     }
   ]
 }

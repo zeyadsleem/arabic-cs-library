@@ -49,7 +49,8 @@
       ],
       "narration": "أنهيت الخارطة، والخبر السار أن فرصك في السوق تزيد. والسيئ أن التقنية لا تتوقّف، فابقَ في حالة تعلّم دائم.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-next-steps-p01"
+      "id": "devops-roadmap-foundations-next-steps-p01",
+      "duration": 10.31
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "اعرف نقاط قوتك وضعفك، وارسمها في مخطط راداري بخمسة مستويات. وحدّثه كل ستة أشهر، ويفضّل مع شخص مقرّب، وكن صادقًا مع نفسك.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-next-steps-p02"
+      "id": "devops-roadmap-foundations-next-steps-p02",
+      "duration": 11.63
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "الشهادة وسيلة لا غاية، وقيمتها بقدر الجهد الذي تبذله فيها. تحتاج ثلاثًا: سحابة، وKubernetes، ومهارات ناعمة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-next-steps-p03"
+      "id": "devops-roadmap-foundations-next-steps-p03",
+      "duration": 9.98
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "اجعل سيرتك وخطاب التقديم وملفك على LinkedIn لائقين. واتّبع أفضل الممارسات قبل المقابلة، ثم اقرأ قسم التحضير كاملًا.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-next-steps-p04"
+      "id": "devops-roadmap-foundations-next-steps-p04",
+      "duration": 10.38
     },
     {
       "template": "section",
@@ -121,7 +125,8 @@
       ],
       "narration": "بعد الأساسيات يأتي النموّ: الأدوار المتقدّمة والمواضيع المتخصّصة. اقرأ قسم النموّ، واختر مسارًا واحدًا يبني على ما تعرفه.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-next-steps-p05"
+      "id": "devops-roadmap-foundations-next-steps-p05",
+      "duration": 11.43
     },
     {
       "template": "takeaway",
@@ -139,7 +144,8 @@
       ],
       "narration": "خلاصة الصفحة: مخطط مهارات صادق، وشهادات تُفهم لا تُجمع. وسيرة جاهزة، وتحضير مقابلة، ثم مسار نموّ تختاره.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-next-steps-p06"
+      "id": "devops-roadmap-foundations-next-steps-p06",
+      "duration": 9.1
     },
     {
       "template": "closing",
@@ -153,7 +159,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "هنا تنتهي الأساسيات في خارطة طريق DevOps. والخطوة التالية عملية: ابنِ المشروع، وانشر، وتعلّم من كل دورة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-next-steps-p07"
+      "id": "devops-roadmap-foundations-next-steps-p07",
+      "duration": 9.65
     }
   ]
 }

@@ -49,7 +49,8 @@
       ],
       "narration": "هندسة المنصّات تقدّم المنصّة إلى المطوّرين كمنتج. فتُخرج إدارة البنية التحتية من يد المطوّر، وتعطيه ما يجهّزه للعمل.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-platform-p01"
+      "id": "devops-roadmap-growth-platform-p01",
+      "duration": 10.87
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "هندسة المنصّات تتمحور حول تقديم المنصّات إلى مستخدميها كمنتجات. وهؤلاء غالبًا مطوّرون، ويبنى لهم مهندسو المنصّات منصّة داخلية جاهزة للاستخدام.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-platform-p02"
+      "id": "devops-roadmap-growth-platform-p02",
+      "duration": 12.04
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "المهارات تجمع الخبرة التقنية والتفكير الاستراتيجي. برمجة وسحابة وشبكات، وخطوط CI/CD وحاويات و IaC، ورصد وأمان.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-platform-p03"
+      "id": "devops-roadmap-growth-platform-p03",
+      "duration": 10.37
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "العقلية هي الفرق الحقيقي: إدارة منتج لا إدارة خوادم. تبني شخصيات المطوّرين، وتفتح حلقات تغذية راجعة، وتطوّر بالمقاييس.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-platform-p04"
+      "id": "devops-roadmap-growth-platform-p04",
+      "duration": 11.9
     },
     {
       "template": "takeaway",
@@ -121,7 +125,8 @@
       ],
       "narration": "خلاصة المسار: منصّة منتج لا مشروع بنية. مستخدمها مطوّر فاسأله دائمًا، وقِس ما تضيفه لا ما تبنيه.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-platform-p05"
+      "id": "devops-roadmap-growth-platform-p05",
+      "duration": 12.24
     },
     {
       "template": "closing",
@@ -135,7 +140,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "في المسار التالي نتعلّم أن نحسب كلفة السحابة قبل أن نفاجئ بها. FinOps يبدأ بالميزانية وينتهي بحجم النسخة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-growth-platform-p06"
+      "id": "devops-roadmap-growth-platform-p06",
+      "duration": 12.64
     }
   ]
 }

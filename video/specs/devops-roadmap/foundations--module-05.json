@@ -49,7 +49,8 @@
       ],
       "narration": "الوحدة الخامسة تصقل ما بنيته وتُتمّ البنية. نصقل الأهداف، ونربط الأنظمة الخارجية، ونكتب اختبارات التكامل، ثم البنية التحتية كشيفرة وTerraform.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p01"
+      "id": "devops-roadmap-foundations-module-05-p01",
+      "duration": 11.75
     },
     {
       "template": "section",
@@ -67,7 +68,8 @@
       ],
       "narration": "لديك الآن مشروع عامل، وقد حان وقت صقله. وازن بينه وبين أهداف العمل، واجمع ملاحظات المستخدمين، واعتبر التخطيط هدفًا متحرّكًا يتكرّر.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p02"
+      "id": "devops-roadmap-foundations-module-05-p02",
+      "duration": 11.83
     },
     {
       "template": "section",
@@ -85,7 +87,8 @@
       ],
       "narration": "ستدمج أنظمة خارجية بواجهات أو قواعد بيانات أو خدمات سحابية. استخدم مكتبة جاهزة، وعالج الأخطاء وحدود المعدّل، واذكر الصفحات والتخزين المؤقّت.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p03"
+      "id": "devops-roadmap-foundations-module-05-p03",
+      "duration": 11.59
     },
     {
       "template": "section",
@@ -103,7 +106,8 @@
       ],
       "narration": "اختبار التكامل هو المستوى الثاني، وهدفه أن تعمل المكوّنات معًا. اكتبه بسيطًا على أنظمة حقيقية لا محاكاة، واختبر مسارَي النجاح والفشل.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p04"
+      "id": "devops-roadmap-foundations-module-05-p04",
+      "duration": 11.65
     },
     {
       "template": "section",
@@ -121,7 +125,8 @@
       ],
       "narration": "البنية التحتية كشيفرة أحد جوهر DevOps، فتصف الموارد في ملفات لا بالأوامر اليدوية. وأفضل صورها متطابقة النتيجة وتصريحية، وليست سكربتات أمرية.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p05"
+      "id": "devops-roadmap-foundations-module-05-p05",
+      "duration": 13.14
     },
     {
       "template": "section",
@@ -139,7 +144,8 @@
       ],
       "narration": "Terraform أكثر أدوات البنية التحتية كشيفرة شيوعًا، ويدعم سحابات متعددة. تعرّف عليه بمزوّداته ولغته التصريحية وملف حالته ووحداته، وخزّن الحالة بعيدًا دائمًا.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p06"
+      "id": "devops-roadmap-foundations-module-05-p06",
+      "duration": 14.04
     },
     {
       "template": "section",
@@ -157,7 +163,8 @@
       ],
       "narration": "بعد أن يعمل عنقود Kubernetes، تدير إعداداته بأدواته: kubectl و Kustomize و Helm. ستستخدم أكثر من أداة، وتذكّر أن هذه الإعدادات ما زالت بنية تحتية كشيفرة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p07"
+      "id": "devops-roadmap-foundations-module-05-p07",
+      "duration": 13.8
     },
     {
       "template": "section",
@@ -175,7 +182,8 @@
       ],
       "narration": "السجلات الركيزة الثانية للرصد، وتحتاج إلى نظام تجميع مركزي. استخدم السجلات المنظّمة، وأثرِها بالبيانات الوصفية، وأخفِ الحسّاس، والتقط المفيد فقط.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p08"
+      "id": "devops-roadmap-foundations-module-05-p08",
+      "duration": 12.55
     },
     {
       "template": "section",
@@ -193,7 +201,8 @@
       ],
       "narration": "أفضل ممارسات التسليم المستمر تبدأ بالأتمتة، فالتسليم مرحلة لا خطوة. وابنِ الحزمة مرّة واحدة ثم رقّها، واعزل البيئات، وقِس، واسمع الملاحظات البشرية.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p09"
+      "id": "devops-roadmap-foundations-module-05-p09",
+      "duration": 13.77
     },
     {
       "template": "takeaway",
@@ -211,7 +220,8 @@
       ],
       "narration": "خلاصة الوحدة: صقل أهدافك، واكتب اختبارات تكامل حقيقية. وصف بنيتك كشيفرة بـ Terraform و Helm، وسجّل مركزيًّا، وأتمت التسليم.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p10"
+      "id": "devops-roadmap-foundations-module-05-p10",
+      "duration": 11.81
     },
     {
       "template": "closing",
@@ -225,7 +235,8 @@
       "note": "خارطة طريق DevOps الديناميكية — DevOps Hive (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0",
       "narration": "في الوحدة التالية ننتقل إلى التحسين. نُغلق الحلقة، ونجعل النظام يحسّن نفسه بالقياس والتغذية الراجعة.",
       "reveal_at": "auto",
-      "id": "devops-roadmap-foundations-module-05-p11"
+      "id": "devops-roadmap-foundations-module-05-p11",
+      "duration": 9.2
     }
   ]
 }
