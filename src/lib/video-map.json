@@ -1825,6 +1825,36 @@
       "sha256": "39b85c45047a9c025e9e535dcf3bd86a6f45d537cf3633b31993df28c72ef3e8",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_sorting/radix_sort/": {
+      "label": "الفصل الحادي عشر · الترتيب الجذري",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_sorting--radix_sort.mp4",
+      "poster": "/media/hello-algo/chapter_sorting--radix_sort-poster.jpg",
+      "captions": "/media/hello-algo/chapter_sorting--radix_sort.ar.vtt",
+      "duration": "2:17",
+      "bytes": 2863159,
+      "sha256": "8c9df1005c9cbc90757d2c8d470a38b231db6e123f5112b3a062fc1a0519f510",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_sorting/selection_sort/": {
+      "label": "الفصل الحادي عشر · ترتيب الاختيار",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_sorting--selection_sort.mp4",
+      "poster": "/media/hello-algo/chapter_sorting--selection_sort-poster.jpg",
+      "captions": "/media/hello-algo/chapter_sorting--selection_sort.ar.vtt",
+      "duration": "2:12",
+      "bytes": 2848029,
+      "sha256": "4c2654099aace5fca039b783186c30fda54d10b128a32bae609f0d664d86f847",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_sorting/summary/": {
+      "label": "الفصل الحادي عشر · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_sorting--summary.mp4",
+      "poster": "/media/hello-algo/chapter_sorting--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_sorting--summary.ar.vtt",
+      "duration": "2:40",
+      "bytes": 3337603,
+      "sha256": "8887a085f3dbf0be9e67b7c9bdf67d2e5b02d5f6cdca69ad51d0f389673cf88b",
+      "added": "2026-12-19"
+    },
     "/book/hello-algo/chapter_graph/index/": {
       "label": "الفصل التاسع · الرسم البياني",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_graph--index.mp4",
