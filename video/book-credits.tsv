@@ -1,0 +1,5 @@
+book_slug	book_label	credit	licence_id	licence_url
+mathematics-for-cs	الرياضيات لعلوم الحاسوب	Lehman, Leighton & Meyer (CC BY-SA 3.0)	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0/
+sicp	بنية وتفسير برامج الحاسوب	Abelson & Sussman (CC BY-SA 4.0)	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/
+effective-go	Go الفعّال	The Go Authors (CC BY 4.0)	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/
+hono	توثيق Hono	Yusuke Wada and Hono contributors (MIT)	MIT	https://opensource.org/licenses/MIT
