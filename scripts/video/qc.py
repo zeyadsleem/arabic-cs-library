@@ -1978,7 +1978,8 @@ def _strip_trailing_paren(text):
     return text
 
 
-URL_RE = re.compile(r"(?:https?://)?(?:[a-z0-9-]+\.)+[a-z]{2,}(?:/[^\s·]*)?", re.I)
+URL_RE = re.compile(r"(?:https?://)?(?:[a-z0-9-]+\.)+[a-z]{2,}(?:/[^\s·\u2066\u2069]*)?", re.I)
+ISOLATED_URL_RE = re.compile("\u2066(" + URL_RE.pattern + ")\u2069", re.I)
 
 
 def isolate_latin_urls(text):
@@ -1990,9 +1991,19 @@ def isolate_latin_urls(text):
     renders with the slash in front, which is a different and wrong address on the
     card. Wrapping each URL in U+2066 ... U+2069 keeps it left-to-right whatever
     surrounds it, and costs nothing when the line is already Latin.
+
+    A URL that already carries the pair is unwrapped first and wrapped again, so the
+    decoration does not stack. It did stack: write_poster_at wrote the render-time
+    spec back to the source until 20 Dec, so 51 closing notes carry the pair in the
+    file, and every rebuild of those films would have added another nesting level.
     """
     if not text:
         return text
+    while True:
+        bare = ISOLATED_URL_RE.sub(lambda m: m.group(1), text)
+        if bare == text:
+            break
+        text = bare
     return URL_RE.sub(lambda m: "\u2066" + m.group(0) + "\u2069", text)
 
 
