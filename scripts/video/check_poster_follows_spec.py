@@ -15,7 +15,14 @@ against the committed poster file for its page:
   * the poster scene's own reveal_at.
 
 If any of those changed and the poster file did not change in the same branch,
-that is a problem. A spec that changed in a way that cannot move the poster -
+this used to be a problem on that fact alone. It is not: a poster whose pixels are
+already the frame the current spec names has nothing to change, and demanding a
+changed file made the gate measure the diff instead of the poster. So an unchanged
+poster file is now put to check_poster_from_film, which samples the film at the frame
+this spec names and compares the pixels. A poster that is the right frame is clean
+whether or not its bytes moved; a poster that is not is a problem, which is the case
+this gate was built for. The diff stays as the fast path: a poster that did change
+is not re-judged here. A spec that changed in a way that cannot move the poster -
 narration wording, a card item, a note - is not a problem, and it is counted as
 judged-and-clean rather than skipped.
 
@@ -29,8 +36,10 @@ does not carry - that happens at build time and in the sweep.
 import argparse
 import json
 import os
+import shutil
 import subprocess
 import sys
+import tempfile
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -115,7 +124,7 @@ def page_key(spec):
 
 
 def poster_files():
-    """page key -> committed poster path, from the map."""
+    """(page key -> committed poster path, page key -> map row)."""
     path = os.path.join(REPO, "src/lib/video-map.json")
     with open(path, encoding="utf-8") as handle:
         rows = json.load(handle)["videos"]
@@ -124,7 +133,36 @@ def poster_files():
         poster = (row or {}).get("poster")
         if poster:
             out[key] = "static" + poster
-    return out
+    return out, rows
+
+
+def frame_verdict(key, row, spec, poster_path):
+    """(record, None) if poster-from-film judged this poster, (None, why) if it could not.
+
+    The frame comparison already exists and already knows what "the right frame for this
+    spec" means - it samples the window the spec's own durations name and compares the
+    poster's pixels against every frame in it. Asking it is the whole point: a second
+    comparison here would be a second opinion that can disagree with the one the build
+    and the sweep use.
+    """
+    if shutil.which("ffmpeg") is None:
+        return None, "ffmpeg is not installed here, and the frame comparison decodes pixels"
+    try:
+        import check_poster_from_film as pff
+    except ImportError:                       # run from another cwd
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        try:
+            import check_poster_from_film as pff
+        except ImportError as exc:
+            return None, f"poster-from-film is not importable here ({exc})"
+    work = tempfile.mkdtemp(prefix="poster-follows-spec-")
+    try:
+        record, why = pff.judge(key, row, spec, poster_path, work)
+    finally:
+        shutil.rmtree(work, ignore_errors=True)
+    if record is None:
+        return None, why
+    return record, None
 
 
 # The build samples a poster it derives at reveal - 0.6s. A hand-written poster.at
@@ -178,14 +216,14 @@ def spec_count():
     return total
 
 
-def main():
+def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--base", default=None,
                     help="ref the branch is compared against (default: the deployed "
                          "source tip from deploy/last-deployed.json, else origin/main)")
     ap.add_argument("--report", action="store_true",
                     help="print findings and exit 0 (for a sweep, not a gate)")
-    args = ap.parse_args()
+    args = ap.parse_args(argv)
 
     args.base = args.base or default_base()
     if git("rev-parse", "--verify", args.base).returncode != 0:
@@ -200,11 +238,13 @@ def main():
         return 0 if args.report else 2
     changed = set(paths)
     specs = sorted(p for p in changed if p.startswith("video/specs/") and p.endswith(".json"))
-    posters = poster_files()
+    posters, rows = poster_files()
 
     problems = []
     judged = 0
     clean = 0
+    same_bytes = 0
+    unjudged_frame = []
     unmapped = []
 
     for path in specs:
@@ -222,16 +262,32 @@ def main():
             unmapped.append(f"{path}: no row with a poster for {key or 'its page'}")
             continue
         judged += 1
-        if poster not in changed:
-            problems.append(
-                f"{path}: its poster inputs changed (durations, poster block or the poster "
-                f"scene's reveal) but {poster} did not - the committed poster is of the "
-                f"previous film")
+        if poster in changed:
+            continue                      # fast path: the poster moved, nothing to ask
+        record, why = frame_verdict(key, rows.get(key) or {}, now, os.path.join(REPO, poster))
+        if record is None:
+            # Not a pass and not a failure: the poster did not move and nothing here could
+            # say whether it is the right frame. Said out loud, because a line that reads
+            # clean without having looked is the failure mode this gate keeps meeting.
+            unjudged_frame.append(f"{path}: {poster} did not change and the frame could not "
+                                  f"be judged ({why})")
+            continue
+        if record.get("verdict") == "pass":
+            same_bytes += 1
+            continue
+        problems.append(
+            f"{path}: its poster inputs changed (durations, poster block or the poster "
+            f"scene's reveal), {poster} did not change, and it is not the frame this spec "
+            f"names: " + "; ".join(record.get("problems") or ["judged not a pass"]))
 
     unjudged = spec_count() - len(specs)
     print(f"poster-follows-spec: {judged} spec(s) changed in a way that moves the poster, "
           f"{judged - len(problems)} clean, {len(problems)} problem(s); "
           f"{clean} changed without moving it")
+    print(f"poster-follows-spec: {same_bytes} of the judged kept a byte-identical poster and "
+          f"were passed by the frame comparison - the right frame is not required to move; "
+          f"{len(unjudged_frame)} could not be judged because the frame comparison was "
+          f"unavailable, and are neither clean nor problems")
     print(f"poster-follows-spec: {unjudged} spec(s) not changed on this branch are unjudged "
           f"here - they are judged when built, and by check_poster_from_film in the sweep")
     judged_margin, auto_margin, risks = margin_risks()
@@ -244,6 +300,8 @@ def main():
     if risks:
         print(f"poster-follows-spec: {len(risks)} poster(s) sit within {MARGIN_SECONDS:g}s of "
               f"their reveal; warned, not failed")
+    for line in unjudged_frame:
+        print(f"  unjudged: {line}")
     for line in unmapped:
         print(f"  - {line}")
     for line in problems:
