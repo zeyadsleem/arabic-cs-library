@@ -5,19 +5,26 @@ covers. A hold is a stop on publishing, not a takedown of what is already served
 Per-book licence facts come from `video/licences.tsv`; what is actually served
 comes from `src/lib/video-map.json`. Counts below are as of 19 Dec 2026.
 
-**Held rather than published: 28 of the 531 map rows**, all of them
-use-the-index-luke under the user's 18 Dec freeze. The NoDerivatives books and
-the no-licence books publish on his permission of 16 Dec; the NC section below is
-a constraint on how content is used, not a hold on publishing, so it is counted
-separately.
+**Held rather than published: 0 of the 531 map rows.** The user lifted the 18 Dec
+use-the-index-luke freeze on 19 Dec, and his instruction was broader than the one
+book: open it, do not freeze anything, and keep that as the rule. The
+NoDerivatives books and the no-licence books publish on his permission of 16 Dec;
+the NC section below is a constraint on how content is used, not a hold on
+publishing, so it is counted separately.
 
 ## Holds
 
-### use-the-index-luke: frozen
+### use-the-index-luke: no longer frozen
 
-The user's instruction of 18 Dec: no cards, no clips, no rows, no captions,
-nothing pulled, until he answers. 28 films are in the map. Four of them have no
-subtitle track and stay that way; the freeze is the reason, not a backlog.
+Frozen by his 18 Dec instruction and lifted by his 19 Dec answer, which was wider
+than the book: do not freeze anything, and keep that as the rule. Its 28 served
+films stay served, its 11 unbuilt specs return to the queue in their place in the
+career path, and four served films still have no subtitle track - that is now a
+backlog item rather than a decision.
+
+No new hold replaces it. A book goes behind the career path for ordering reasons,
+which is a queue order and not a rights hold, and the two must not be recorded as
+the same thing.
 
 ### NonCommercial content: non-commercial only
 

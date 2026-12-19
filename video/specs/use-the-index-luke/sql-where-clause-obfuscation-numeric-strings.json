@@ -186,6 +186,7 @@
       "url": "/book/use-the-index-luke/sql-where-clause-obfuscation-concatenation/index/",
       "note": "Use The Index, Luke — use-the-index-luke.com",
       "reveal_at": "auto",
+      "duration": 13.44,
       "narration": "في الصفحة التالية ندمج عمودين في الشرط، ونرى كيف نستعيد جزءًا من الفهرس بشرط زائد."
     }
   ]
