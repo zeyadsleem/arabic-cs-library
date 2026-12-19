@@ -2015,14 +2015,63 @@ def card_note(book, note, licences):
     # credit that names no licence at all. (main, 14 Dec 23:12)
     named = bool(licence_id) and licence_id.casefold() in credit.casefold()
     if granted and (marker in credit or named):
-        return isolate_latin_urls(_with_translation_line(credit, row))
+        return isolate_latin_urls(_with_register_terms(credit, row))
     credit = _strip_licence_parens(credit)
     if not granted:
-        return isolate_latin_urls(_with_translation_line(credit, row))
+        return isolate_latin_urls(_with_register_terms(credit, row))
     # The marker is a Latin run inside a right-to-left line, so it takes the same
     # left-to-right isolate as a URL; without it the bracket opens the line instead
     # of closing the credit it belongs to.
-    return isolate_latin_urls(_with_translation_line(f"{credit} \u2066{marker}\u2069", row))
+    return isolate_latin_urls(_with_register_terms(f"{credit} \u2066{marker}\u2069", row))
+
+
+def _terms_norm(text):
+    """A credit as it reads on the card: no isolates, one dash, one space, one case."""
+    text = (text or "").replace("\u2066", "").replace("\u2069", "")
+    for dash in ("\u2014", "\u2013", "\u2012", "\u2015", "\u2011"):
+        text = text.replace(dash, "-")
+    text = text.replace("&", " and ")
+    return " ".join(text.split()).casefold()
+
+
+def terms_group(row):
+    """The bracketed terms group a register row's required_credit carries, or ""."""
+    required = ((row or {}).get("required_credit") or "").replace("\u2066", "").replace("\u2069", "").rstrip()
+    if not required.endswith(")"):
+        return ""
+    depth = 0
+    for i in range(len(required) - 1, -1, -1):
+        if required[i] == ")":
+            depth += 1
+        elif required[i] == "(":
+            depth -= 1
+            if depth == 0:
+                return required[i:].strip()
+    return ""
+
+
+def _with_register_terms(credit, row):
+    """The card carries the terms group its row requires, then the translation sentence.
+
+    A book with a licence marker gets it appended above. A book with no marker - rights
+    reserved, no licence to name - got nothing at all, so the reservation half of its own
+    required_credit never reached the card: 38 use-the-index-luke cards printed half a
+    credit, and the register carried the missing half the whole time.
+
+    The group is the half that makes the claim, so it is appended when the credit does
+    not already carry it. Appending the whole required_credit would print the book's name
+    and its site a second time, which is why this appends the group and not the line.
+
+    Guarded by the same condition the queue was measured with: a card that already
+    carries its own group is untouched, which is every book except this one.
+    """
+    group = terms_group(row)
+    if group and _terms_norm(group) not in _terms_norm(credit):
+        credit = f"{credit} \u00b7 {group}" if credit else group
+    sentence = ((row or {}).get("translation_line") or "").strip()
+    if sentence and sentence not in credit:
+        credit = f"{credit} \u00b7 {sentence}" if credit else sentence
+    return credit
 
 
 def _with_translation_line(credit, row):

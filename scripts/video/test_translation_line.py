@@ -14,8 +14,9 @@ class TranslationLine(unittest.TestCase):
         row = dict(ROW, translation_line="")
         out = qc.card_note("use-the-index-luke", "Use The Index, Luke - x",
                            {"use-the-index-luke": row})
+        # The terms group is a separate append (see test_register_terms); this asserts
+        # the translation sentence specifically is absent when its column is empty.
         self.assertNotIn("ترجمة", out)
-        self.assertEqual(out, "Use The Index, Luke - x")
 
     def test_a_set_column_is_appended(self):
         out = qc.card_note("use-the-index-luke", "Use The Index, Luke - x",
