@@ -1,223 +1,234 @@
 {
- "id": "mit-6100l/lecture-22-big-oh-and-theta",
- "book": "mit-6100l",
- "title": "Lecture 22: Big Oh and Theta (المحاضرة 22: الصنف O الكبير وثيتا)",
- "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
- "head_right": "Lecture 22 of 26 (المحاضرة 22 من 26)",
- "voice": {
-  "name": "Achird",
-  "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 5.322
- },
- "provenance": {
-  "page": "content/mit-6100l/lecture-22--index.md",
-  "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-22--notes.md"
- },
- "scenes": [
-  {
-   "template": "title",
-   "eyebrow": "MIT 6.100L",
-   "eyebrow_en": "",
-   "title": "الصنف O الكبير وثيتا",
-   "title_en": "Big Oh and Theta",
-   "title_px": 72,
-   "byline": "المحاضرة 22 · د. آنا بيل",
-   "lede": "مقياس يصف كيف ينمو البرنامج مع حجم المدخل، لا كم ثانية استغرق.",
-   "stats": [
+  "id": "mit-6100l/lecture-22-big-oh-and-theta",
+  "book": "mit-6100l",
+  "title": "Lecture 22: Big Oh and Theta (المحاضرة 22: الصنف O الكبير وثيتا)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 22 of 26 (المحاضرة 22 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 5.322
+  },
+  "provenance": {
+    "page": "content/mit-6100l/lecture-22--index.md",
+    "narration_source": "Achird reading of the narration text in this spec; card copy and every code block quoted from content/mit-6100l/lecture-22--notes.md"
+  },
+  "scenes": [
     {
-     "value": "60",
-     "label": "شريحة في المحاضرة"
+      "template": "title",
+      "eyebrow": "MIT 6.100L",
+      "eyebrow_en": "",
+      "title": "الصنف O الكبير وثيتا",
+      "title_en": "Big Oh and Theta",
+      "title_px": 72,
+      "byline": "المحاضرة 22 · د. آنا بيل",
+      "lede": "مقياس يصف كيف ينمو البرنامج مع حجم المدخل، لا كم ثانية استغرق.",
+      "stats": [
+        {
+          "value": "60",
+          "label": "شريحة في المحاضرة"
+        },
+        {
+          "value": "Theta",
+          "label": "رمز الرتبة"
+        }
+      ],
+      "id": "mit-6100l-l22-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الثانية والعشرون عن الصنف O الكبير وثيتا. سنصل إلى مقياس يصف النمو وحده، لا الزمن ولا الآلة.",
+      "duration": 9.74
     },
     {
-     "value": "Theta",
-     "label": "رمز الرتبة"
+      "template": "section",
+      "kicker": "آلتان",
+      "kicker_en": "Two machines",
+      "title": "الشيفرة نفسها، زمن مختلف",
+      "title_en": "Same code, different clock",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "الحاسوب القديم أبطأ بالضعفين",
+        "لكن شكل النمو واحد"
+      ],
+      "id": "mit-6100l-l22-p02",
+      "reveal_at": "auto",
+      "narration": "الشيفرة نفسها على حاسوبين تعطي زمنين مختلفين، والأقدم أبطأ بالضعفين تقريبًا. لكن شكل النمو واحد، والزيادة النسبية تتشابه.",
+      "duration": 10.52
+    },
+    {
+      "template": "section",
+      "kicker": "لماذا مقياس آخر",
+      "kicker_en": "Why another measure",
+      "title": "قياس قبل التشغيل",
+      "title_en": "Measure before you run it",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "التعقيد التقاربي يعمل قبل الكتابة",
+        "ويقيّم الخوارزمية بمعزل عن الآلة",
+        "ويعين على تصميم برامج كفؤة"
+      ],
+      "id": "mit-6100l-l22-p03",
+      "reveal_at": "auto",
+      "narration": "التوقيت أداة حاسمة، لكنه لا يُستبدل به في الحكم على الخوارزمية. فالتعقيد التقاربي يقيّم الخوارزمية قبل أن تُكتب، وبمعزل عن الآلة.",
+      "duration": 10.19
+    },
+    {
+      "template": "section",
+      "kicker": "مشكلتان",
+      "kicker_en": "Two problems",
+      "title": "ما لا يقوله أيٌّ منهما",
+      "title_en": "What neither measure tells you",
+      "title_px": 66,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "الزمن يعتمد على الآلة والتنفيذ",
+        "والمدخلات الصغيرة تخفي النمو",
+        "وعدّ الخطوات الدقيق يعطي صيغة"
+      ],
+      "id": "mit-6100l-l22-p04",
+      "reveal_at": "auto",
+      "narration": "قياس الزمن يعتمد على الآلة والتنفيذ، والمدخلات الصغيرة لا تُظهر النمو. وعدّ الخطوات الدقيق يعطينا صيغة، لكن ثوابتها لا تهمّ عند المدخلات الكبيرة.",
+      "duration": 14.5
+    },
+    {
+      "template": "section",
+      "kicker": "التقريب",
+      "kicker_en": "Approximation",
+      "title": "ركّز على الحد الغالب",
+      "title_en": "Keep the dominant term",
+      "title_px": 70,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الثوابت لا تغيّر الرتبة",
+        "ولا الحدود الصغيرة أمام الحد الغالب",
+        "فتُكتب الرتبة بالنسبة إلى حجم المدخل"
+      ],
+      "id": "mit-6100l-l22-p05",
+      "reveal_at": "auto",
+      "narration": "فنقرب: عندما يكبر المدخل تصير ثلاثة في المدخل زائد أربعة قريبة من ثلاثة في المدخل، ثم من المدخل وحده. نحتفظ بالحد الغالب ونكتب الرتبة بالنسبة إلى حجم المدخل.",
+      "duration": 14.13
+    },
+    {
+      "template": "section",
+      "kicker": "أي مدخل",
+      "kicker_en": "Which input",
+      "title": "أنت تختار ما تقيسه",
+      "title_en": "You choose what you measure",
+      "title_px": 70,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "عدد صحيح في دالة تحويل",
+        "أو طول قائمة في دالة جمع",
+        "أو أحد المعاملين حين يكونان اثنين"
+      ],
+      "id": "mit-6100l-l22-p06",
+      "reveal_at": "auto",
+      "narration": "قبل أن تقيس، قرّر ما هو المدخل. قد يكون عددًا صحيحًا، أو طول قائمة، أو أحد معاملين في دالة، والرتبة تتغير بحسب اختيارك.",
+      "duration": 10.9
+    },
+    {
+      "template": "section",
+      "kicker": "مقارنة",
+      "kicker_en": "A comparison",
+      "title": "بحث خطي وبحث ثنائي",
+      "title_en": "Linear search and binary search",
+      "title_px": 66,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "عدّ is_in يزيد عشرة أضعاف",
+        "والبحث الثنائي ينمو ببطء شديد"
+      ],
+      "id": "mit-6100l-l22-p07",
+      "reveal_at": "auto",
+      "narration": "لنقارن بحثًا خطيًّا ببحث ثنائي. عدّ الأول يزيد عشرة أضعاف كلما زاد الحجم عشرة أضعاف، أما الثاني فينمو ببطء شديد، ولا يكاد يتغير.",
+      "duration": 12.55
+    },
+    {
+      "template": "section",
+      "kicker": "قواعد الدمج",
+      "kicker_en": "Combining",
+      "title": "جمع على التوالي وضرب على التداخل",
+      "title_en": "Add in series, multiply when nested",
+      "title_px": 62,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "الحلقات المتتابعة تُجمع رتبها",
+        "والمتداخلة تُضرب رتبها",
+        "وتبقى الرتبة الأكبر"
+      ],
+      "id": "mit-6100l-l22-p08",
+      "reveal_at": "auto",
+      "narration": "ولدمج الرتب: الحلقات المتتابعة تُجمع، فتبقى الرتبة الأكبر. والحلقات المتداخلة تُضرب، فحلقتان كل منهما خطية تعطيان رتبة تربيعية.",
+      "duration": 12.33
+    },
+    {
+      "template": "section",
+      "kicker": "أصناف التعقيد",
+      "kicker_en": "Complexity classes",
+      "title": "سلّم الرتب",
+      "title_en": "The ladder of growth",
+      "title_px": 72,
+      "item_px": 32,
+      "item_pad": 16,
+      "items": [
+        "ثابت ثم لوغاريتمي ثم خطي",
+        "ثم لوغاريتمي-خطي فمتعدّد الحدود",
+        "والأُسّي في أسفل السلّم"
+      ],
+      "id": "mit-6100l-l22-p09",
+      "reveal_at": "auto",
+      "narration": "وهذه أصناف التعقيد مرتبة: ثابت، فلوغاريتمي، فخطي، فلوغاريتمي-خطي، فمتعدد الحدود، والأُسّي في الأسفل. وكل ما نصعد في السلّم يزداد العمل أسرع.",
+      "duration": 13.44
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة",
+      "eyebrow_en": "What we gained",
+      "title": "رتبة تعتمد على الخوارزمية وحدها",
+      "title_en": "An order that depends on the algorithm alone",
+      "title_px": 64,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "التوقيت يعتمد على الآلة",
+        "وعدّ العمليات على التنفيذ",
+        "ورتبة النمو على الخوارزمية"
+      ],
+      "id": "mit-6100l-l22-p10",
+      "reveal_at": "auto",
+      "narration": "الخلاصة: التوقيت يعتمد على الآلة، وعدّ العمليات يعتمد على التنفيذ، ورتبة النمو تعتمد على الخوارزمية وحدها. والرتبة الأقل أفضل.",
+      "duration": 11.22
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 23: أمثلة على أصناف التعقيد",
+      "title_en": "Lecture 23: Complexity Classes Examples",
+      "title_px": 80,
+      "byline": "المحاضرة 23",
+      "url": "/book/mit-6100l/lecture-23/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l22-p11",
+      "reveal_at": "auto",
+      "narration": "وبهذا يصير عندنا مقياس واضح للمقارنة، والمحاضرة القادمة تبدأ الاختبار على هذه الشيفرة.",
+      "duration": 8.33
     }
-   ],
-   "id": "mit-6100l-l22-p01",
-   "reveal_at": "auto",
-   "narration": "المحاضرة الثانية والعشرون عن الصنف O الكبير وثيتا. سنصل إلى مقياس يصف النمو وحده، لا الزمن ولا الآلة."
-  },
-  {
-   "template": "section",
-   "kicker": "آلتان",
-   "kicker_en": "Two machines",
-   "title": "الشيفرة نفسها، زمن مختلف",
-   "title_en": "Same code, different clock",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "الحاسوب القديم أبطأ بالضعفين",
-    "لكن شكل النمو واحد"
-   ],
-   "id": "mit-6100l-l22-p02",
-   "reveal_at": "auto",
-   "narration": "الشيفرة نفسها على حاسوبين تعطي زمنين مختلفين، والأقدم أبطأ بالضعفين تقريبًا. لكن شكل النمو واحد، والزيادة النسبية تتشابه."
-  },
-  {
-   "template": "section",
-   "kicker": "لماذا مقياس آخر",
-   "kicker_en": "Why another measure",
-   "title": "قياس قبل التشغيل",
-   "title_en": "Measure before you run it",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "التعقيد التقاربي يعمل قبل الكتابة",
-    "ويقيّم الخوارزمية بمعزل عن الآلة",
-    "ويعين على تصميم برامج كفؤة"
-   ],
-   "id": "mit-6100l-l22-p03",
-   "reveal_at": "auto",
-   "narration": "التوقيت أداة حاسمة، لكنه لا يُستبدل به في الحكم على الخوارزمية. فالتعقيد التقاربي يقيّم الخوارزمية قبل أن تُكتب، وبمعزل عن الآلة."
-  },
-  {
-   "template": "section",
-   "kicker": "مشكلتان",
-   "kicker_en": "Two problems",
-   "title": "ما لا يقوله أيٌّ منهما",
-   "title_en": "What neither measure tells you",
-   "title_px": 66,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "الزمن يعتمد على الآلة والتنفيذ",
-    "والمدخلات الصغيرة تخفي النمو",
-    "وعدّ الخطوات الدقيق يعطي صيغة"
-   ],
-   "id": "mit-6100l-l22-p04",
-   "reveal_at": "auto",
-   "narration": "قياس الزمن يعتمد على الآلة والتنفيذ، والمدخلات الصغيرة لا تُظهر النمو. وعدّ الخطوات الدقيق يعطينا صيغة، لكن ثوابتها لا تهمّ عند المدخلات الكبيرة."
-  },
-  {
-   "template": "section",
-   "kicker": "التقريب",
-   "kicker_en": "Approximation",
-   "title": "ركّز على الحد الغالب",
-   "title_en": "Keep the dominant term",
-   "title_px": 70,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "الثوابت لا تغيّر الرتبة",
-    "ولا الحدود الصغيرة أمام الحد الغالب",
-    "فتُكتب الرتبة بالنسبة إلى حجم المدخل"
-   ],
-   "id": "mit-6100l-l22-p05",
-   "reveal_at": "auto",
-   "narration": "فنقرب: عندما يكبر المدخل تصير ثلاثة في المدخل زائد أربعة قريبة من ثلاثة في المدخل، ثم من المدخل وحده. نحتفظ بالحد الغالب ونكتب الرتبة بالنسبة إلى حجم المدخل."
-  },
-  {
-   "template": "section",
-   "kicker": "أي مدخل",
-   "kicker_en": "Which input",
-   "title": "أنت تختار ما تقيسه",
-   "title_en": "You choose what you measure",
-   "title_px": 70,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "عدد صحيح في دالة تحويل",
-    "أو طول قائمة في دالة جمع",
-    "أو أحد المعاملين حين يكونان اثنين"
-   ],
-   "id": "mit-6100l-l22-p06",
-   "reveal_at": "auto",
-   "narration": "قبل أن تقيس، قرّر ما هو المدخل. قد يكون عددًا صحيحًا، أو طول قائمة، أو أحد معاملين في دالة، والرتبة تتغير بحسب اختيارك."
-  },
-  {
-   "template": "section",
-   "kicker": "مقارنة",
-   "kicker_en": "A comparison",
-   "title": "بحث خطي وبحث ثنائي",
-   "title_en": "Linear search and binary search",
-   "title_px": 66,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "عدّ is_in يزيد عشرة أضعاف",
-    "والبحث الثنائي ينمو ببطء شديد"
-   ],
-   "id": "mit-6100l-l22-p07",
-   "reveal_at": "auto",
-   "narration": "لنقارن بحثًا خطيًّا ببحث ثنائي. عدّ الأول يزيد عشرة أضعاف كلما زاد الحجم عشرة أضعاف، أما الثاني فينمو ببطء شديد، ولا يكاد يتغير."
-  },
-  {
-   "template": "section",
-   "kicker": "قواعد الدمج",
-   "kicker_en": "Combining",
-   "title": "جمع على التوالي وضرب على التداخل",
-   "title_en": "Add in series, multiply when nested",
-   "title_px": 62,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "الحلقات المتتابعة تُجمع رتبها",
-    "والمتداخلة تُضرب رتبها",
-    "وتبقى الرتبة الأكبر"
-   ],
-   "id": "mit-6100l-l22-p08",
-   "reveal_at": "auto",
-   "narration": "ولدمج الرتب: الحلقات المتتابعة تُجمع، فتبقى الرتبة الأكبر. والحلقات المتداخلة تُضرب، فحلقتان كل منهما خطية تعطيان رتبة تربيعية."
-  },
-  {
-   "template": "section",
-   "kicker": "أصناف التعقيد",
-   "kicker_en": "Complexity classes",
-   "title": "سلّم الرتب",
-   "title_en": "The ladder of growth",
-   "title_px": 72,
-   "item_px": 32,
-   "item_pad": 16,
-   "items": [
-    "ثابت ثم لوغاريتمي ثم خطي",
-    "ثم لوغاريتمي-خطي فمتعدّد الحدود",
-    "والأُسّي في أسفل السلّم"
-   ],
-   "id": "mit-6100l-l22-p09",
-   "reveal_at": "auto",
-   "narration": "وهذه أصناف التعقيد مرتبة: ثابت، فلوغاريتمي، فخطي، فلوغاريتمي-خطي، فمتعدد الحدود، والأُسّي في الأسفل. وكل ما نصعد في السلّم يزداد العمل أسرع."
-  },
-  {
-   "template": "takeaway",
-   "eyebrow": "خلاصة",
-   "eyebrow_en": "What we gained",
-   "title": "رتبة تعتمد على الخوارزمية وحدها",
-   "title_en": "An order that depends on the algorithm alone",
-   "title_px": 64,
-   "item_px": 34,
-   "item_pad": 18,
-   "items": [
-    "التوقيت يعتمد على الآلة",
-    "وعدّ العمليات على التنفيذ",
-    "ورتبة النمو على الخوارزمية"
-   ],
-   "id": "mit-6100l-l22-p10",
-   "reveal_at": "auto",
-   "narration": "الخلاصة: التوقيت يعتمد على الآلة، وعدّ العمليات يعتمد على التنفيذ، ورتبة النمو تعتمد على الخوارزمية وحدها. والرتبة الأقل أفضل."
-  },
-  {
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاضرة 23: أمثلة على أصناف التعقيد",
-   "title_en": "Lecture 23: Complexity Classes Examples",
-   "title_px": 80,
-   "byline": "المحاضرة 23",
-   "url": "/book/mit-6100l/lecture-23/index/",
-   "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
-   "id": "mit-6100l-l22-p11",
-   "reveal_at": "auto",
-   "narration": "وبهذا يصير عندنا مقياس واضح للمقارنة، والمحاضرة القادمة تبدأ الاختبار على هذه الشيفرة."
-  }
- ]
+  ]
 }
