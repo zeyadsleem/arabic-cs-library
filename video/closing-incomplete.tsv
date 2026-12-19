@@ -1,0 +1,17 @@
+# Closing cards that are missing half of what a card needs.
+# Columns: spec, card id, fault, reason.
+# Recorded when the gate landed on 19 Dec. Every row below is a published
+# film: its audio is rendered, so giving the card a destination or a Latin
+# line changes the spec away from the recording. Each one is a re-cut
+# decision, not a text edit, and the row comes out when its film is re-cut.
+# spec	card id	fault	reason
+video/specs/go-faq/faq.json	go-faq-faq-p11	no-destination	published film, card is a chapter summary whose narration hands nowhere forward; a destination is a re-cut decision
+video/specs/kinney/openclaw--index.json	kinney-koc-p11	no-english-line	published film, the card prints Arabic only; the Latin line is a re-cut decision
+video/specs/missing-semester/course-shell.json	missing-semester-course-shell-p06	no-english-line	published film, the card prints Arabic only; the Latin line is a re-cut decision
+video/specs/missing-semester/potpourri.json	missing-semester-potpourri-p11	no-english-line	published film, the card prints Arabic only; the Latin line is a re-cut decision
+video/specs/missing-semester/qa.json	missing-semester-qa-p11	no-english-line	published film, the card prints Arabic only; the Latin line is a re-cut decision
+video/specs/select-star-sql/beazley--index.json	sss-bz-p06	no-destination	published film, card is a chapter summary whose narration hands nowhere forward; a destination is a re-cut decision
+video/specs/use-the-index-luke/sql-anatomy-the-leaf-nodes.json	utl-sql-anatomy-the-leaf-nodes-card	no-english-line	published film, the card prints Arabic only; the Latin line is a re-cut decision
+video/specs/use-the-index-luke/sql-anatomy-the-tree.json	utl-sql-anatomy-the-tree-card	no-english-line	published film, the card prints Arabic only; the Latin line is a re-cut decision
+video/specs/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys.json	utl-sql-where-clause-the-equals-operator-concatenated-keys-card	no-english-line	published film, the card prints Arabic only; the Latin line is a re-cut decision
+video/specs/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii.json	utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-card	no-english-line	published film, the card prints Arabic only; the Latin line is a re-cut decision
