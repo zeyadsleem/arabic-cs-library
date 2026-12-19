@@ -83,3 +83,35 @@ class ApplyLicenceLine(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class LicenceGateExemption(unittest.TestCase):
+    """A book marked unverified is exempted, and the exemption is recorded, not silent.
+
+    qc.gate_licence_line skips the licence check for a row whose status or marker says
+    unverified. That skip is right - an unknown stays visible as an unknown - but an
+    exemption nobody can see is how a book stays unverified for years while every run
+    reports clean. The gate records the book so check_spec can print it once per run.
+    """
+
+    def setUp(self):
+        qc.UNVERIFIED_SEEN.clear()
+
+    def test_an_unverified_status_is_recorded_and_not_judged(self):
+        licences = {"b": {"book_slug": "b", "marker": "(MIT)", "status": "unverified"}}
+        self.assertEqual(qc.gate_licence_line(spec("b", "no marker on this card"), licences), [])
+        self.assertEqual(qc.UNVERIFIED_SEEN, ["b"])
+
+    def test_the_marker_column_can_mark_a_row_unverified_too(self):
+        licences = {"b": {"book_slug": "b", "marker": "UNVERIFIED", "status": ""}}
+        self.assertEqual(qc.gate_licence_line(spec("b", "no marker on this card"), licences), [])
+        self.assertEqual(qc.UNVERIFIED_SEEN, ["b"])
+
+    def test_a_judged_row_is_not_recorded(self):
+        licences = {"b": {"book_slug": "b", "marker": "(MIT)", "status": ""}}
+        qc.gate_licence_line(spec("b", "no marker on this card"), licences)
+        self.assertEqual(qc.UNVERIFIED_SEEN, [])
+
+    def test_a_book_with_no_row_is_not_recorded(self):
+        qc.gate_licence_line(spec("missing", "anything"), {})
+        self.assertEqual(qc.UNVERIFIED_SEEN, [])

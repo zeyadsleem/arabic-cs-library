@@ -735,6 +735,7 @@ def main(argv=None):
     closing_rebuilds, closing_rebuilds_bad = qc.load_closing_rebuilds()
     label_defects, label_defects_bad = qc.load_label_defects()
     qc.LABEL_DEFECTS_SEEN.clear()
+    qc.UNVERIFIED_SEEN.clear()
     bilingual_counts = [0, 0]
     closing_leads = {}
     label_gloss_count = [0]
@@ -1060,6 +1061,13 @@ def main(argv=None):
               f"{known_total} finding(s) known in {BYLINE_BASELINE}, {new_total} new and "
               f"fatal, {len(byline_stale)} stale row(s). Every spec handed to this run is "
               f"judged, so the verdict does not depend on a base")
+    if args.licences and qc.UNVERIFIED_SEEN:
+        # Said once, in the same voice as the other verdicts, and only when it happened: a
+        # clean run over a tree with no unverified book carries no line about a hatch
+        # nobody used.
+        books = sorted(set(qc.UNVERIFIED_SEEN))
+        print(f"licence: {len(books)} book(s) are marked unverified, so the licence check did "
+              f"not run for them: " + ", ".join(books))
     print(f"{checked} spec(s) checked, {len(problems)} with problems")
     print(f"label-gloss: {label_gloss_count[0]} label(s) carry a Latin gloss their page does "
           f"not print; same Arabic name, so not a defect")

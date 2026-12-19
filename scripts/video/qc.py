@@ -2097,6 +2097,12 @@ def _with_translation_line(credit, row):
     return f"{credit} \u00b7 {sentence}" if credit else sentence
 
 
+# Books this run exempted from the licence gate because their row says unverified. The
+# caller clears it before a run and prints it after, so a run says which books were not
+# judged rather than leaving the exemption invisible.
+UNVERIFIED_SEEN = []
+
+
 def gate_licence_line(spec, licences):
     """A closing card prints the licence its book's own statement grants, and no other.
 
@@ -2120,6 +2126,10 @@ def gate_licence_line(spec, licences):
     if not row:
         return []
     if "unverified" in (row.get("status") or "").lower() or (row.get("marker") or "").lower() == "unverified":
+        # The skip is recorded, not silent. A book marked unverified is exempted from this
+        # gate, and an exemption nobody can see is how a book stays unverified for years
+        # while every run reports clean. The caller prints the set once.
+        UNVERIFIED_SEEN.append(book)
         return []
     marker = (row.get("marker") or "").strip()
     problems = []
