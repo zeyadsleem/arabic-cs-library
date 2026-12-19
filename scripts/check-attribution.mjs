@@ -23,6 +23,19 @@ const MANIFEST = 'src/lib/generated/manifest.json';
 const GLOSSARIES = 'src/lib/generated/glossaries.json';
 const BUILD = 'build';
 
+if (!existsSync(BUILD)) {
+  // A gate that reads build output must not report success when there is no
+  // output to read. Without this, running the script before the build prints
+  // "0 page(s) checked, 0 problem(s)" and exits 0, which reads exactly like a
+  // pass on every page.
+  console.log(
+    'check_attribution: there is no ' +
+      BUILD +
+      '/ directory, so no page was read. Run the build first; this gate cannot pass on nothing.'
+  );
+  process.exit(1);
+}
+
 const manifest = JSON.parse(readFileSync(MANIFEST, 'utf8'));
 const glossaries = JSON.parse(readFileSync(GLOSSARIES, 'utf8'));
 const books = manifest.books || [];
@@ -122,6 +135,13 @@ console.log(
     problems.length +
     ' problem(s), ' +
     missingPages +
-    ' page(s) with no built file (not counted as failures).'
+    ' page(s) with no built file (the usual cause is a build older than the manifest; not counted as failures).'
 );
+
+if (checked === 0) {
+  // Every page in the manifest was missing from build/. That is a build that did
+  // not produce the site, not a clean run.
+  console.log('check_attribution: no page in the manifest was found in ' + BUILD + '/, so this checked nothing. Refusing to pass.');
+  process.exitCode = 1;
+}
 if (problems.length) process.exitCode = 1;
