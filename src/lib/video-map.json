@@ -1935,6 +1935,56 @@
       "sha256": "e9e0df8693e32df0f62c729fd3f643d3995336cf35c3853e7d1d314e5baedaa5",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_data_structure/character_encoding/": {
+      "label": "الفصل الثالث · ترميز المحارف",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_data_structure--character_encoding.mp4",
+      "poster": "/media/hello-algo/chapter_data_structure--character_encoding-poster.jpg",
+      "captions": "/media/hello-algo/chapter_data_structure--character_encoding.ar.vtt",
+      "duration": "2:55",
+      "bytes": 3833077,
+      "sha256": "f3e88811ad05af359bda6bf282f2ebc2c86655c88d796f5e34e5760f234cb110",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_data_structure/classification_of_data_structure/": {
+      "label": "الفصل الثالث · تصنيف بنى البيانات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_data_structure--classification_of_data_structure.mp4",
+      "poster": "/media/hello-algo/chapter_data_structure--classification_of_data_structure-poster.jpg",
+      "captions": "/media/hello-algo/chapter_data_structure--classification_of_data_structure.ar.vtt",
+      "duration": "2:31",
+      "bytes": 3237033,
+      "sha256": "59c14b7a4f4372b19c844c1cc5ab341ce19af4daada9429c513132b1fa8f8a26",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_data_structure/number_encoding/": {
+      "label": "الفصل الثالث · ترميز الأعداد",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_data_structure--number_encoding.mp4",
+      "poster": "/media/hello-algo/chapter_data_structure--number_encoding-poster.jpg",
+      "captions": "/media/hello-algo/chapter_data_structure--number_encoding.ar.vtt",
+      "duration": "2:22",
+      "bytes": 3092822,
+      "sha256": "41b72d79b7b957d8cff9bbe6d7a58b272f4efd67a60b634eabde72beb5931ded",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_data_structure/summary/": {
+      "label": "الفصل الثالث · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_data_structure--summary.mp4",
+      "poster": "/media/hello-algo/chapter_data_structure--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_data_structure--summary.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3080193,
+      "sha256": "e7aca7f2e3e50707b0d40a81e592d4ecec63b34904ee5c65667064d3a43bf0f3",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_stack_and_queue/index/": {
+      "label": "الفصل الخامس · المكدسات والطوابير",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_stack_and_queue--index.mp4",
+      "poster": "/media/hello-algo/chapter_stack_and_queue--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_stack_and_queue--index.ar.vtt",
+      "duration": "2:08",
+      "bytes": 2740578,
+      "sha256": "25b033d4bf217d19322e48e467ef1a745afc5667fbb2a60b3fc8d769747939f0",
+      "added": "2026-12-19"
+    },
     "/book/hello-algo/chapter_data_structure/basic_data_types/": {
       "label": "الفصل الثالث · أنواع البيانات الأساسية",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_data_structure--basic_data_types.mp4",
