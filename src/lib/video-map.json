@@ -1604,6 +1604,46 @@
       "sha256": "d6fcb7cb74c381e83e9d8ac289602680b6174c9dbeae2ad5615b5d88245b38e5",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_graph/graph_traversal/": {
+      "label": "الفصل التاسع · اجتياز الرسم البياني",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_graph--graph_traversal.mp4",
+      "poster": "/media/hello-algo/chapter_graph--graph_traversal-poster.jpg",
+      "captions": "/media/hello-algo/chapter_graph--graph_traversal.ar.vtt",
+      "duration": "2:23",
+      "bytes": 3010552,
+      "sha256": "30bd8394c621f4e88d05b5aa1e6de3f4a594ad96a28528e3f021fbf63387a4cd",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_heap/index/": {
+      "label": "الفصل الثامن · الكومة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_heap--index.mp4",
+      "poster": "/media/hello-algo/chapter_heap--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_heap--index.ar.vtt",
+      "duration": "1:44",
+      "bytes": 2271594,
+      "sha256": "3ca76dabe03e1e83fe48c77ed96a32453b4a15e7430e164da610d9259e16829c",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_heap/summary/": {
+      "label": "الفصل الثامن · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_heap--summary.mp4",
+      "poster": "/media/hello-algo/chapter_heap--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_heap--summary.ar.vtt",
+      "duration": "1:56",
+      "bytes": 2503223,
+      "sha256": "f54c59b2836e03f72ae02ab210c113db9a624031fe83f3ff3bbe119319af86b0",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_heap/top_k/": {
+      "label": "الفصل الثامن · مسألة أعلى k",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_heap--top_k.mp4",
+      "poster": "/media/hello-algo/chapter_heap--top_k-poster.jpg",
+      "captions": "/media/hello-algo/chapter_heap--top_k.ar.vtt",
+      "duration": "2:16",
+      "bytes": 2877566,
+      "sha256": "ce7eee50220a7cbb14dfdd825357e7e817008382885a40d7b2b385d15d3cdefa",
+      "added": "2026-12-19"
+    },
     "/book/hello-algo/chapter_hello_algo/index/": {
       "label": "الفيديو الأول · المقدمة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/chapter_hello_algo--index-v3.mp4",
@@ -1723,6 +1763,26 @@
       "duration": "2:07",
       "bytes": 2669867,
       "sha256": "700cba7009f9f16abb73a8414c95fa3d219e619ab2642ee37dac4095f344d372",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_sorting/bucket_sort/": {
+      "label": "الفصل الحادي عشر · ترتيب الدلاء",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_sorting--bucket_sort.mp4",
+      "poster": "/media/hello-algo/chapter_sorting--bucket_sort-poster.jpg",
+      "captions": "/media/hello-algo/chapter_sorting--bucket_sort.ar.vtt",
+      "duration": "2:28",
+      "bytes": 3163934,
+      "sha256": "03e905e5464b410ef827f98f186ea342c06ed5f1ea8db45c3f9fb008f543436e",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_sorting/counting_sort/": {
+      "label": "الفصل الحادي عشر · الترتيب بالعد",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_sorting--counting_sort.mp4",
+      "poster": "/media/hello-algo/chapter_sorting--counting_sort-poster.jpg",
+      "captions": "/media/hello-algo/chapter_sorting--counting_sort.ar.vtt",
+      "duration": "2:13",
+      "bytes": 2903184,
+      "sha256": "62a560fcb62a51a8579adc5ff59796d85e3dedc9f810521dd92ce52d36e3b911",
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_sorting/index/": {
