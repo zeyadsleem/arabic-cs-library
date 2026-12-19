@@ -102,6 +102,7 @@ mathematics-for-cs/3-0-overview.json	content/mathematics-for-cs/ch03-logical-for
 mathematics-for-cs/3-6-predicate-formulas.json	content/mathematics-for-cs/ch03-logical-formulas--sec-predicate-formulas.md	74.00	5	5	94.00	+20.00	1.25
 mathematics-for-cs/ch08-infinite-sets-2.json	content/mathematics-for-cs/ch08-infinite-sets--sec-diagonal-argument.md	196.00	13	13	176.00	-20.00	3.25
 mooc/part-2--1-programming_terminology.json	content/mooc/part-2--1-programming_terminology.md	193.00	10	10	212.20	+19.20	2.50
+hello-algo/chapter_data_structure--summary.json	content/hello-algo/chapter_data_structure--summary.md	141.00	5	5	121.86	-19.14	1.25
 backend-first-principles/auth--stateful-and-stateless.json	content/backend-first-principles/auth--stateful-and-stateless.md	58.00	5	5	77.00	+19.00	1.25
 backend-first-principles/databases--postgres-and-types.json	content/backend-first-principles/databases--postgres-and-types.md	60.00	5	5	79.00	+19.00	1.25
 backend-first-principles/object-storage-part-2--ranges-and-streaming.json	content/backend-first-principles/object-storage-part-2--ranges-and-streaming.md	59.00	5	5	78.00	+19.00	1.25
@@ -134,10 +135,12 @@ ostep/dist-dialogue.json	content/ostep/dist-dialogue--index.md	114.00	7	7	129.00
 backend-first-principles/validation--kinds.json	content/backend-first-principles/validation--kinds.md	63.00	5	5	77.00	+14.00	1.25
 mathematics-for-cs/1-2-predicates.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.md	72.00	5	5	86.00	+14.00	1.25
 hello-algo/chapter_array_and_linkedlist--list.json	content/hello-algo/chapter_array_and_linkedlist--list.md	152.00	5	5	138.46	-13.54	1.25
+hello-algo/chapter_data_structure--character_encoding.json	content/hello-algo/chapter_data_structure--character_encoding.md	175.00	5	5	161.68	-13.32	1.25
 hello-algo/chapter_sorting--summary.json	content/hello-algo/chapter_sorting--summary.md	160.00	5	5	146.76	-13.24	1.25
 mathematics-for-cs/4-0-overview.json	content/mathematics-for-cs/ch04-math-data-types--index.md	65.00	4	4	78.00	+13.00	1.00
 mathematics-for-cs/3-4-algebra-of-propositions.json	content/mathematics-for-cs/ch03-logical-formulas--sec-algebra-of-propositions.md	84.00	5	5	96.00	+12.00	1.25
 mathematics-for-cs/7-6-6-number-labels.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels.md	84.00	5	5	96.00	+12.00	1.25
+hello-algo/chapter_data_structure--classification_of_data_structure.json	content/hello-algo/chapter_data_structure--classification_of_data_structure.md	151.00	5	5	139.56	-11.44	1.25
 backend-first-principles/databases--schema-and-constraints.json	content/backend-first-principles/databases--schema-and-constraints.md	66.00	5	5	77.00	+11.00	1.25
 backend-first-principles/rest-design--resources-and-paths.json	content/backend-first-principles/rest-design--resources-and-paths.md	64.00	5	5	75.00	+11.00	1.25
 hello-algo/chapter_data_structure--basic_data_types.json	content/hello-algo/chapter_data_structure--basic_data_types.md	148.00	5	5	137.76	-10.24	1.25
@@ -168,6 +171,7 @@ ostep/threads-events.json	content/ostep/threads-events--index.md	138.00	8	8	130.
 use-the-index-luke/sql-where-clause-functions-case-insensitive-search.json	content/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index.md	169.00	11	11	161.58	-7.42	2.75
 use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys.json	content/use-the-index-luke/sql-where-clause-the-equals-operator-primary-keys--index.md	111.00	7	7	103.60	-7.40	1.75
 sicp/3-2-environment-model.json	content/sicp/c3-modularity-objects-and-state--3-2.md	232.00	11	11	224.61	-7.39	2.75
+hello-algo/chapter_stack_and_queue--index.json	content/hello-algo/chapter_stack_and_queue--index.md	128.00	5	5	120.68	-7.32	1.25
 sicp/2-2-hierarchical-data.json	content/sicp/c2-building-abstractions-with-data--2-2.md	222.00	11	11	214.73	-7.27	2.75
 crypto-101/exclusive-or.json	content/crypto-101/exclusive-or--index.md	192.00	11	11	184.74	-7.26	2.75
 mathematics-for-cs/1-1-propositions.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-propositions.md	85.00	6	6	92.25	+7.25	1.50
