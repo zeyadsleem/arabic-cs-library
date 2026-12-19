@@ -1825,6 +1825,46 @@
       "sha256": "39b85c45047a9c025e9e535dcf3bd86a6f45d537cf3633b31993df28c72ef3e8",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_graph/index/": {
+      "label": "الفصل التاسع · الرسم البياني",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_graph--index.mp4",
+      "poster": "/media/hello-algo/chapter_graph--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_graph--index.ar.vtt",
+      "duration": "2:16",
+      "bytes": 2875442,
+      "sha256": "5790ea2d6fca652fdb359d64f2977f053716ad4c6d228124210b4492b8788a52",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_graph/graph/": {
+      "label": "الفصل التاسع · الرسم البياني",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_graph--graph.mp4",
+      "poster": "/media/hello-algo/chapter_graph--graph-poster.jpg",
+      "captions": "/media/hello-algo/chapter_graph--graph.ar.vtt",
+      "duration": "2:26",
+      "bytes": 3117352,
+      "sha256": "baf59581a59f7fa2d0dfbefa3259e7b1225d2b2225455f8df8083cd9b74e7a5d",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_introduction/index/": {
+      "label": "الفصل الأول · الخوارزميات في كل مكان",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_introduction--index.mp4",
+      "poster": "/media/hello-algo/chapter_introduction--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_introduction--index.ar.vtt",
+      "duration": "2:08",
+      "bytes": 2943546,
+      "sha256": "e2f8e526ea13ac9c71df0250631520d07e48efc094e733cd6ec0ae03ddbc32c3",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_introduction/what_is_dsa/": {
+      "label": "الفصل الأول · ما هي الخوارزمية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_introduction--what_is_dsa.mp4",
+      "poster": "/media/hello-algo/chapter_introduction--what_is_dsa-poster.jpg",
+      "captions": "/media/hello-algo/chapter_introduction--what_is_dsa.ar.vtt",
+      "duration": "2:35",
+      "bytes": 3420490,
+      "sha256": "3fb82bbc0a7300a4e1ea6271ee544edbc83576dacef7249b9c70e5635c97a4d5",
+      "added": "2026-12-19"
+    },
     "/book/hono/agents/index/": {
       "label": "الفيديو الثامن · Hono لوكلاء البرمجة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--agents--index-v2.mp4",
