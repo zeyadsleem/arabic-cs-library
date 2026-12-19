@@ -1729,3 +1729,30 @@ distinction is name-shaped versus claim-shaped, which is a judgement, and a coun
 What protects the delivered film is the builder reading the closing frame off the file before routing
 it, which is how both were caught. So this check is a list for a person to read, and its number is
 owned here rather than in a gate: if the 95 grows, the growth is visible in the report's own count.
+
+## A local green is not evidence about CI, and the record was not being written (19 Dec)
+
+The strict base rule above was right and was not being followed. `deploy/last-deployed.json`
+sat at the 17 Dec deploy (`ada2dc7cb81e`) through eight deploys on the 19th, because
+`write-deploy-record.mjs` is run by hand and nobody ran it. CI has no `origin/gh-pages` in
+its clone, so every CI run fell back to that file: it diffed against a tip two days and about
+1082 specs back while a local run, with `origin/gh-pages` present, diffed against the real
+deploy and judged 0. A finding that printed as `note: LEAD` locally was a failure in CI, and a
+tree that was green locally went red on `2211721fa4f` for a spec that had shipped two days
+earlier. Neither number was wrong; they were answers to different questions.
+
+Two rules from that:
+
+- Read a CI red as a question, not a verdict: is this defect inside the window this run
+  judged? Print the base line and the spec count with the failure. If the window is wider than
+  one deploy, the run is not evidence about this push either way.
+- A local green says nothing about CI's window. Before pushing, run the chain against the base
+  CI will actually use: `SPEC_STRICT_BASE=$(jq -r .source_tip deploy/last-deployed.json) npm
+  run --silent check:specs`. Same base, same answer, no guessing.
+
+The record is now part of the deploy cycle, not a thing someone remembers: after the
+publishing push, write it with the tip that shipped and the gh-pages head that build produced,
+and commit it on its own. Record-only commits do not get their own record, so the window stays
+"since the last content deploy" and does not creep. This closes the window without a workflow
+change, so CI still cannot see `origin/gh-pages`, and the fallback stays the mechanism rather
+than a stopgap. (deploy, 19 Dec)
