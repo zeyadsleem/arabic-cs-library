@@ -1,0 +1,103 @@
+{
+ "id": "kinney/full-stack-typescript--structuring-zod-schemas-efficiently",
+ "book": "kinney",
+ "title": "Structuring Zod Schemas Efficiently (تنظيم مخططات Zod بكفاءة)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Structuring Zod Schemas Efficiently",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--structuring-zod-schemas-efficiently.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-structuring-zod-schemas-efficiently-p01",
+   "kicker": "التقسيم",
+   "kicker_en": "Splitting",
+   "title": "وحدة لكل نطاق",
+   "title_en": "A module per domain",
+   "items": [
+    "اجمع المخططات المترابطة معًا",
+    "فيقابل كل ملف ميزة أو نوع بيانات",
+    "فتعرف أين تبحث وأين تحدّث"
+   ],
+   "narration": "المخططات المترابطة تُجمع معًا بحيث يقابل كل وحدة أو ملف ميزة أو نوع بيانات ملفًا واحدًا: مخطط المستخدم وتحديثه في ملف واحد. وبهذا يصير لديك موضع واضح تجد فيه التعريفات وتحدّثها حين يتغيّر نموذج البيانات. والبديل ملف مخططات واحد ضخم، يبحث فيه الجميع عن سطر ويعرف أحدٌ ما ينتمي إلى ماذا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-structuring-zod-schemas-efficiently-p02",
+   "kicker": "الإعادة",
+   "kicker_en": "Reuse",
+   "title": "اشتقّ ولا تكرّر",
+   "title_en": "Derive, don't duplicate",
+   "items": [
+    "وسّع مخططًا قائمًا بدل كتابة آخر",
+    "واحتفظ بالأجزاء الصغيرة",
+    "فركّب منها الكبير"
+   ],
+   "narration": "إعادة الاستخدام والتوسيع يمنعان النسخ: توسّع مخططًا قائمًا بجزء إضافي بدل كتابة آخر يشبهه، وتُركّب المخططات الكبيرة من مخططات أصغر. فالتعريف الواحد يبقى في مكانه، وتغيير القاعدة يصل إلى كل من يشتق منها. وهذا هو الفرق بين نظام مخططات يتحمّل التغيير ومجموعة ملفات تتشابه ثم تفترق.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-structuring-zod-schemas-efficiently-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "استنتج ولا تكتب مرتين",
+   "title_en": "Infer instead of writing twice",
+   "code": "const OrderSchema = z.object({\n  id: z.string().uuid(),\n  amount: z.number(),\n});\ntype Order = z.infer<typeof OrderSchema>; // { id: string, amount: number }",
+   "code_caption": "نوع مستنتج من المخطط",
+   "narration": "الاستفادة من استنتاج الأنواع تعني أن تكتب النوع مرة واحدة في المخطط ثم تستنتج نوع الشيفرة منه، بدل كتابة الاثنين. وفي المثال يصير نوع الطلب ما يعرّفه المخطط بالضبط: معرّف نصي وكمية رقمية. وهذا يمنع أشهر خطأ في هذا الأسلوب: مخطط عدّلته وأنواع بقيت على حالها، فلا يشتكي المترجم ولا وقت التشغيل.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-structuring-zod-schemas-efficiently-p04",
+   "kicker": "التسمية",
+   "kicker_en": "Naming",
+   "title": "اسم يشرح نفسه",
+   "title_en": "A name that explains itself",
+   "items": [
+    "سمّ المخطط بما يمثّله",
+    "وأضف وصفًا للمعنى",
+    "فالأسماء هي التوثيق الأول"
+   ],
+   "narration": "التسمية والوصف جزء من التنظيم لا زينة: اسم المخطط يقول ما يمثّله، والوصف يقول معناه وما يقبله. ومع كثرة المخططات تصير الأسماء هي التوثيق الوحيد الذي يقرأه الجميع. والاسم الغامض يكلّف أكثر من سطر تعليق: يجعل القارئ يفتح الملف ليعرف ما فيه، وهذا يحدث عشرات المرات في اليوم.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-structuring-zod-schemas-efficiently-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة الأنواع إلى طلبات Express",
+   "title_en": "Adding Types to Express Requests",
+   "title_px": 88,
+   "byline": "القسم التالي · إضافة الأنواع إلى طلبات Express",
+   "url": "/book/kinney/full-stack-typescript/adding-types-to-express/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى أنواع الطلبات في الخادم، انتقل إلى إضافة الأنواع إلى طلبات Express.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

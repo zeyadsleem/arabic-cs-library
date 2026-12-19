@@ -1,0 +1,108 @@
+{
+ "id": "kinney/testing--the-basics",
+ "book": "kinney",
+ "title": "Writing Your First Tests (كتابة اختباراتك الأولى)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--the-basics.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--the-basics-p01",
+   "kicker": "أبسط اختبار",
+   "kicker_en": "The simplest test",
+   "title": "نصّ ودالة وجسم",
+   "title_en": "A name, a function, a body",
+   "items": [
+    "دالة اختبار تأخذ وسيطين",
+    "اسم نصّي وجسم اختبار",
+    "ومكتبة تحقّق تحكم"
+   ],
+   "narration": "نبدأ بأبسط اختبار ممكن: دالة اختبار تأخذ وسيطين، نصًّا يمثّل اسم الاختبار، ودالة تحتوي جسم الاختبار. وداخل الجسم تستخدم مكتبة تحقّق لإصدار حكم على ما تتوقع أن تكون عليه الأمور، وهنا نتوقع أن يكون شيئان متساويين وهما كذلك. هذا كل ما في الاختبار، والباقي تفاصيل حول ما تحكم عليه.",
+   "duration": 22.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--the-basics-p02",
+   "kicker": "اسمان",
+   "kicker_en": "Two names",
+   "title": "نفس الدالة باسمين",
+   "title_en": "The same function, two names",
+   "items": [
+    "سترى الاسمين في الشيفرة",
+    "ولا فرق بينهما إطلاقًا",
+    "فاستخدم أيهما شئت"
+   ],
+   "narration": "سترى في اختبارات الآخرين اسمين للدالة نفسها، ولا فرق بينهما إطلاقًا: إنهما اسمان مستعاران لشيء واحد، ويمكنك استخدامهما بالتبادل. والاسم الثاني يُقرأ كجملة تقول ما يفترض أن يحدث، ولهذا يفضّله كثيرون، لكن الاختيار ذوق لا قاعدة، والاختبار يعمل بالاسمين.",
+   "duration": 17.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--the-basics-p03",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "أحكام تُكتب مرة وتُعاد",
+   "title_en": "Judgements written once and re-run",
+   "items": [
+    "تحكم على ما تتوقع من شيفرتك",
+    "ومجموعة الاختبارات توفّر الفحص اليدوي",
+    "والمشغّل يتحقق منها في كل مرة"
+   ],
+   "narration": "الجاذبية أنك حين تكتب الاختبارات تصدر مجموعة أحكام حول ما تتوقع أن تفعله شيفرتك. ومهمة مجموعة الاختبارات أن توفّر عليك التحقق اليدوي من كل ذلك: بدل أن تفحص بيدك بعد كل تعديل، يأخذ المشغّل شيفرتك ويتأكد أن كل شيء لا يزال يعمل كما تتوقع وأنت تضيف الميزات وتعيد الهيكلة.",
+   "duration": 22.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--the-basics-p04",
+   "kicker": "الخطوة التالية",
+   "kicker_en": "The next step",
+   "title": "أخرج الدالة من الاختبار",
+   "title_en": "Move the function out of the test",
+   "items": [
+    "دالتك لن تعيش داخل اختبار",
+    "بل في ملف مساعد خاص بها",
+    "والاختبار يستوردها"
+   ],
+   "narration": "بعد التجربة الأولى، الدالة التي اختبرتها لن تعيش داخل الاختبار، بل ستكون دالة مساعدة في ملف خاص بها نستخدمها في التطبيق. فتُخرج الدالة إلى ملفها وتكتب اختبارها في ملف مقابل، وتبقى مساحة التجارب في المستودع لأي تجربة سريعة تريدها لاحقًا دون أن تخلط بينها وبين اختبارات المشروع.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--the-basics-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كيف تعمل الاختبارات",
+   "title_en": "How Tests Work",
+   "title_px": 88,
+   "byline": "القسم التالي · كيف تعمل الاختبارات",
+   "url": "/book/kinney/testing/how-tests-work/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: كيف تعمل الاختبارات، أي ما يجري بين كتابة الاختبار وتشغيله.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--typescript-structural-typing",
+ "book": "kinney",
+ "title": "Structural Typing (الأنواع البنيوية)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-structural-typing.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-structural-typing-p01",
+   "kicker": "المبدأ",
+   "kicker_en": "The principle",
+   "title": "البنية قبل الاسم",
+   "title_en": "Shape before name",
+   "items": [
+    "لا يهم اسم النوع",
+    "بل ما يحتويه",
+    "فيتوافق ما تشابه"
+   ],
+   "narration": "لا يهم TypeScript بما تسمّي أنواعك، بل ببنيتها. هذا هو المفهوم الأكثر أساسية الذي يميّزه: يتوافق نوعان إذا كان لهما البنية نفسها، بغضّ النظر عن اسميهما أو عن موضع تعريفهما. والاسم عند المصرّف زينة.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-structural-typing-p02",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "واجهتان متشابهتان",
+   "title_en": "Two look-alike interfaces",
+   "items": [
+    "تعريفان مختلفان",
+    "بنفس الحقول",
+    "فيقبل أحدهما مكان الآخر"
+   ],
+   "narration": "المثال أن واجهتين مختلفتي الاسم بنفس الحقول يقبل المصرّف إحداهما في موضع الأخرى. وهذا يفسّر سلوكًا يراه كثيرون غريبًا: قيمة كائن عادي تُمرَّر حيث يُطلب نوع مسمّى، لأنها تحمل ما يطلبه لا لأنها منه.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-structural-typing-p03",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "مرونة وحدّ في الوقت نفسه",
+   "title_en": "Flexible and strict at once",
+   "items": [
+    "تقبل ما يطابق",
+    "وترفض ما ينقص",
+    "فالحدّ في الحقول لا في الأسماء"
+   ],
+   "narration": "الأثر أن المرونة والصرامة تجتمعان: تقبل أي قيمة تحمل الحقول المطلوبة، وترفض ما ينقصه حقل. فالحدّ في الحقول لا في الأسماء، ولهذا يستطيع كودك أن يتعامل مع كائنات من مصادر مختلفة بلا أن يعرف أنواعها المسمّاة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-structural-typing-p04",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "حقول زائدة تمرّ",
+   "title_en": "Extra fields pass",
+   "items": [
+    "الزيادة لا تُرفض",
+    "إلا في موضع محدد",
+    "فاعرف أين تحرس"
+   ],
+   "narration": "الحذر أن الحقول الزائدة تمرّ: ما دامت الحقول المطلوبة موجودة، لا يهم ما زاد. وفي موضع واحد فقط يرفض المصرّف الزيادة، وهو تمرير كائن حرفي مباشرة. فاعرف أين تحرس البنية وأين لا تحرس، ولا تعتمد عليها لتنظيف البيانات.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--typescript-structural-typing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع JSX: ReactNode",
+   "title_en": "JSX Types: ReactNode, ReactElement",
+   "title_px": 88,
+   "byline": "القسم التالي · أنواع JSX: ReactNode",
+   "url": "/book/kinney/react-typescript/jsx-types-reactnode-reactelement/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أنواع JSX: ReactNode وReactElement.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

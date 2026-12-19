@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--frontend-security",
+ "book": "kinney",
+ "title": "Frontend Security and Supply Chain Safety (أمن الواجهة الأمامية وسلامة سلسلة التوريد)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Frontend Security and Supply Chain Safety",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--frontend-security.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-frontend-security-p01",
+   "kicker": "التحوّل",
+   "kicker_en": "The shift",
+   "title": "الواجهة صارت سطح هجوم",
+   "title_en": "The frontend became an attack surface",
+   "items": [
+    "كان أمن الواجهة محادثة قصيرة",
+    "فالواجهة كانت طبقة تصيير رفيعة",
+    "والعمل الأمني الحقيقي على الخادم"
+   ],
+   "narration": "كان أمن الواجهة الأمامية محادثة قصيرة في ما مضى: هرّب مخرجاتك، واضبط بعض الترويسات، ولا تضع الأسرار في الحزمة. وهذا كان كل شيء تقريبًا، لأن الواجهة كانت طبقة تصيير رفيعة والعمل الأمني الحقيقي يجري على الخادم. والآن الواجهة تحمل حالة ومنطقًا واعتمادات كثيرة، فصارت سطح هجوم بذاته.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-frontend-security-p02",
+   "kicker": "الثقة",
+   "kicker_en": "Trust",
+   "title": "حدود ثقة في المتصفح",
+   "title_en": "Trust boundaries in the browser",
+   "items": [
+    "أصل واحد وسكربتات طرف ثالث وإطارات",
+    "وعمّال خدمة يعترضون كل الطلبات",
+    "وكل حدّ له ما ينكسر عند اختراقه"
+   ],
+   "narration": "نموذج الثقة في المتصفح حدود عدة: الأصل نفسه، والواجهات عبر الأصول، وسكربتات الطرف الثالث، والإطارات المضمّنة، وعمّال الخدمة. ولكل حدّ آلية تحميه وما ينكسر عند اختراقه: اختراق الأصل يعني وصولًا كاملًا إلى الصفحة وسرقة بيانات الاعتماد، واختراق سكربت طرف ثالث يعني تسجيل الضغطات واختطاف الجلسات، واختراق إطار يعني اختطاف النقرات.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-frontend-security-p03",
+   "kicker": "السياسة",
+   "kicker_en": "Policy",
+   "title": "سياسة أمان المحتوى",
+   "title_en": "Content security policy",
+   "items": [
+    "توجيهات تحدّ من أين تُحمَّل الشيفرة",
+    "ومن أين تُطلب البيانات",
+    "فالحدّ ينتقل من النية إلى الترويسة"
+   ],
+   "narration": "سياسة أمان المحتوى هي الأداة المركزية: توجيهات تحدّ من أين تُحمَّل الشيفرة ومن أين تُطلب البيانات ومن يستطيع التأطير. وقيمتها أنها تحوّل الحدّ من نيّة في التصميم إلى ترويسة يفرضها المتصفح. وأصعب ما فيها الانتقال من سياسة فضفاضة إلى صارمة على موقع قائم: ابدأ بمراقبة ما يُحمَّل فعلًا ثم ضيّق تدريجيًّا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-frontend-security-p04",
+   "kicker": "الأسرار",
+   "kicker_en": "Secrets",
+   "title": "ما لا يجوز أن يصل إلى الحزمة",
+   "title_en": "What must never reach the bundle",
+   "items": [
+    "كل ما في الحزمة يقرأه المستخدم",
+    "فلا مفاتيح ولا رموز سرّية",
+    "وأي قيمة عامة هي دعوة للاستخدام"
+   ],
+   "narration": "القاعدة القديمة ما زالت صحيحة وأكثر إلحاحًا: كل ما في الحزمة يقرأه المستخدم. فلا مفاتيح ولا رموز سرّية، وأي قيمة عامة تُعدّ دعوة للاستخدام بلا حماية. والخطأ الشائع أن يُظنّ أن التشويش أو التصغير إخفاء، وهو ليس كذلك. والحدّ الحقيقي أن يبقى السرّ على الخادم وأن تصل الواجهة نتيجة لا مفتاحًا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-frontend-security-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط تكامل الذكاء الاصطناعي والنماذج اللغوية",
+   "title_en": "AI and LLM Integration Patterns",
+   "title_px": 88,
+   "byline": "القسم التالي · أنماط تكامل الذكاء الاصطناعي والنماذج اللغوية",
+   "url": "/book/kinney/enterprise-ui/ai-integration-patterns/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أنماط تكامل الذكاء الاصطناعي والنماذج اللغوية: أنماط تكامل الذكاء الاصطناعي والنماذج اللغوية.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

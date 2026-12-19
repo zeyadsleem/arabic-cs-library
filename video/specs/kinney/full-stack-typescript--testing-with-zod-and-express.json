@@ -1,0 +1,100 @@
+{
+ "id": "kinney/full-stack-typescript--testing-with-zod-and-express",
+ "book": "kinney",
+ "title": "Testing with Zod and Express (الاختبار مع Zod وExpress)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Testing with Zod and Express",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--testing-with-zod-and-express.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-testing-with-zod-and-express-p01",
+   "kicker": "الاعتمادات",
+   "kicker_en": "Dependencies",
+   "title": "عميل HTTP ومولّد بيانات",
+   "title_en": "An HTTP client and a data generator",
+   "code": "npm install superagent zod zod-fixture --save-dev\nnpm install @types/superagent --save-dev # if using TypeScript",
+   "code_caption": "ثلاث حزم للاختبار",
+   "narration": "الاختبار يحتاج اعتماديتين أساسيتين: عميل HTTP يوجّه الطلبات إلى واجهتك، ومولّد يبني بيانات اختبار من مخططاتك. والمولّد هو ما يجعل الاختبار يعمل بمخططاتك لا ببيانات مكتوبة بيدك. فإن تغيّر المخطط تغيّرت البيانات المولّدة معه، ولم يبقَ اختبار يقيس شكلًا قديمًا.",
+   "reveal_at": "auto",
+   "duration": 19.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-testing-with-zod-and-express-p02",
+   "kicker": "البيانات",
+   "kicker_en": "Data",
+   "title": "ثوابت مولَّدة من المخطط",
+   "title_en": "Fixtures generated from the schema",
+   "items": [
+    "استدعِ المولّد على مخطط الطلب",
+    "واستدعِه على مخطط الاستجابة",
+    "فتحصل على كائن صالح دائمًا"
+   ],
+   "narration": "البيانات الثابتة للاختبار تُولَّد من المخططات: تستدعي المولّد على مخطط الطلب فتحصل على كائن صالح، وعلى مخطط الاستجابة فتحصل على آخر. وبهذا لا تكتب بيانات يدويًا قد تخالف المخطط، ولا تصلحها كلما تغيّر حقل. والقيمة المولّدة صحيحة بالبناء، وهذا ما يسمح بتركيز الاختبار على السلوك لا على تجهيز البيانات.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-testing-with-zod-and-express-p03",
+   "kicker": "الحالات",
+   "kicker_en": "Cases",
+   "title": "طلب حقيقي على تطبيق حقيقي",
+   "title_en": "A real request against a real app",
+   "code": "import request from 'superagent';\nimport { createUserFixture, userResponseFixture } from './fixtures';\n\n// post a generated body, then parse the response with its schema\nconst res = await request(app).post('/users').send(createUserFixture());\nuserResponseSchema.parse(res.body);",
+   "code_caption": "أرسل ثم افحص الاستجابة",
+   "narration": "حالة الاختبار تجمع الطرفين: ترسل جسمًا مولَّدًا إلى المسار، ثم تفحص الاستجابة بمخططها. فالفحص هنا جزء من الاختبار لا خطوة منفصلة: إن أعاد الخادم شكلًا مخالفًا يسقط الاختبار عند الحدّ. وبهذا يُختبر العقد نفسه لا مجرد رمز الحالة، وهو ما يمنع أن يمرّ اختبار على استجابة خاطئة الشكل.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-testing-with-zod-and-express-p04",
+   "kicker": "القيمة",
+   "kicker_en": "Value",
+   "title": "ما يحميك منه هذا",
+   "title_en": "What this protects you from",
+   "items": [
+    "اختبار لا يمرّ على بيانات قديمة",
+    "ويفشل عند انحراف الشكل",
+    "لا عند انحراف القيمة"
+   ],
+   "narration": "قيمة هذا الأسلوب أنه يمسك الانحراف في الشكل قبل الانحراف في القيمة: استجابة تغيّر فيها اسم حقل أو نوعه تسقط عند التحقق، لا بعد أن تصل إلى واجهة وتعرض فراغًا. وهذا هو الفرق بين اختبار يقول إن الرقم عاد صحيحًا واختبار يقول إن العقد ما زال كما هو. والثاني هو ما تحتاجه واجهة يستهلكها غيرك.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-testing-with-zod-and-express-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحقق من طبقة البيانات",
+   "title_en": "Validating the Data Layer",
+   "title_px": 88,
+   "byline": "القسم التالي · التحقق من طبقة البيانات",
+   "url": "/book/kinney/full-stack-typescript/validating-the-data-layer/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتحقق من طبقة البيانات نفسها، انتقل إلى التحقق من طبقة البيانات.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--forms-events-and-number-inputs",
+ "book": "kinney",
+ "title": "Forms, Events, and Number Inputs (النماذج والأحداث وحقول الأرقام)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Forms, Events, and Number Inputs",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--forms-events-and-number-inputs.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-forms-events-and-number-inputs-p01",
+   "kicker": "المفارقة",
+   "kicker_en": "The paradox",
+   "title": "مباشر لكنه يصطدم",
+   "title_en": "Straightforward, until it is not",
+   "items": [
+    "حدّد الحالة وتعامل مع الأحداث",
+    "ثم تصطدم بمزالق كلاسيكية",
+    "أنواع بلا معنى ونصوص من حقول الأرقام"
+   ],
+   "narration": "بناء النماذج بالأنواع ينبغي أن يكون مباشرًا: حالة وأحداث وحقول. لكنك تصطدم بمزالق: أنواع أحداث لا معنى لها، وحقل رقمي يعيد نصًّا على أي حال، ومعالِجات تحتاج الشيفرة نفسها في كل مكان. والأنماط التي تُصلح ذلك هي ما يجعل النموذج آمنًا ومقروءًا، لا مجرد صالح للترجمة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-forms-events-and-number-inputs-p02",
+   "kicker": "الحدث",
+   "kicker_en": "The event",
+   "title": "نوع الحدث لا يُترك عامًّا",
+   "title_en": "Do not leave the event untyped",
+   "code": "// ❌ what type is this?\nconst handleChange = (e) => setEmail(e.target.value);\n\n// ✅\nconst handleChange = (e: ChangeEvent<HTMLInputElement>) => {\n  setEmail(e.target.value);\n};",
+   "code_caption": "نوع الحدث وعنصره",
+   "narration": "المزلق الأول أن يُترك الحدث بلا نوع، فيصير قيمة عامة تُقرأ بلا حماية. والنوع الصحيح يسمّي نوع الحدث وعنصره، فتعرف الشيفرة أن للهدف قيمة نصية. والفرق ليس شكليًا: بلا نوع لا يشتكي المترجم من قراءة خاصية غير موجودة، وتظهر المشكلة عند المستخدم. والقاعدة أن يُكتب نوع كل حدث، وأن يُسمّى العنصر لا الحدث وحده.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-forms-events-and-number-inputs-p03",
+   "kicker": "العام",
+   "kicker_en": "Generic",
+   "title": "معالِج واحد لكل الحقول",
+   "title_en": "One handler for every field",
+   "code": "const handleInputChange = <T extends HTMLInputElement | HTMLTextAreaElement>(\n  e: ChangeEvent<T>,\n) => {\n  const { name, value } = e.target;\n  // ...\n};",
+   "code_caption": "نوع عام يقبل حقلين",
+   "narration": "بدل معالِج لكل حقل، يُكتب معالِج عامّ واحد يقرأ الاسم والقيمة من الهدف. فيخدم كل الحقول النصية والمناطق النصية، ويقلّل التكرار إلى سطر واحد. والشرط أن تُسمّى الحقول بأسماء تطابق حالة النموذج، وإلا ضاعت القيمة في مكان خاطئ بلا خطأ. والاسم المطابق هو ما يجعل المعالِج العام آمنًا.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-forms-events-and-number-inputs-p04",
+   "kicker": "الرقم",
+   "kicker_en": "The number",
+   "title": "حقل الرقم يعيد نصًّا",
+   "title_en": "A number input returns text",
+   "code": "// ❌ this will bite you\nconst [age, setAge] = useState<number>(0);\n\n// ✅ keep the raw string, parse at the boundary\nconst [ageInput, setAgeInput] = useState('');",
+   "code_caption": "نصّ خام يُحلَّل عند الحدّ",
+   "narration": "المزلق الثالث أن حقل الرقم يعيد نصًّا على أي حال، فحفظه كرقم في الحالة يخلق تحويلات صامتة عند كل ضغطة. والأنظف أن تُحفظ القيمة كما كُتبت، ويُحلَّل النص عند الحدّ حيث تحتاج رقمًا. وبهذا يبقى الحقل فارغًا فعلًا حين يمسحه المستخدم، وتظهر رسالة تحقّق واضحة بدل صفر مفاجئ.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-forms-events-and-number-inputs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع المكوّنات ذات الرتبة العليا",
+   "title_en": "Higher Order Components Typing",
+   "title_px": 88,
+   "byline": "القسم التالي · أنواع المكوّنات ذات الرتبة العليا",
+   "url": "/book/kinney/react-typescript/higher-order-components-typing/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى أنواع المكوّنات ذات الرتبة العليا، انتقل إلى أنواع المكوّنات ذات الرتبة العليا.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

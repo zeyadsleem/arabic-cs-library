@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-performance--animation-performance-advanced",
+ "book": "kinney",
+ "title": "Advanced Animation Performance Techniques (تقنيات متقدّمة في أداء الرسوم المتحركة)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Advanced Animation Performance Techniques",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--animation-performance-advanced.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-animation-performance-advanced-p01",
+   "kicker": "المجال",
+   "kicker_en": "The ground",
+   "title": "تطبيقات كثيفة الحركة",
+   "title_en": "Apps dense with motion",
+   "items": [
+    "الأساسيات لا تكفي في التطبيقات المعقّدة",
+    "فتحتاج تقنيات تحدّ من العمل",
+    "والرسوم الكثيفة تكشف كل إسراف"
+   ],
+   "narration": "بعد إتقان أساسيات أداء الرسوم المتحركة تحتاج تقنيات تحدّ من العمل نفسه، لأن التطبيقات ذات المتطلبات الكثيفة من الحركة تكشف كل إسراف. والقاعدة أن يُقلَّل ما يعمل لا أن يُسرَّع ما يعمل، لأن الأخير سقفه قريب. والرسوم المتحركة حالة خاصة لأنها تعمل في كل إطار، فالإسراف فيها يُضاعف ستين مرة في الثانية. وهذا ما يجعلها مقياسًا صادقًا لبقية الأداء. والتحسين هنا يبدأ من التوقيت.",
+   "reveal_at": "auto",
+   "duration": 30.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-animation-performance-advanced-p02",
+   "kicker": "التقاطع",
+   "kicker_en": "Intersection",
+   "title": "حرّك ما يُرى فقط",
+   "title_en": "Animate only what is seen",
+   "code": "function useInViewAnimation(threshold = 0.1) {\n  const [isVisible, setIsVisible] = useState(false);\n  const elementRef = useRef<HTMLElement>(null);\n\n  useEffect(() => {\n    const element = elementRef.current;\n    if (!element) return;\n    const observer = new IntersectionObserver(([entry]) => {\n      if (entry.isIntersecting) setIsVisible(true);\n    }, { threshold });\n    observer.observe(element);\n    return () => observer.disconnect();\n  }, [threshold]);\n\n  return { elementRef, isVisible };\n}",
+   "code_caption": "مراقب يبدأ الحركة عند الظهور",
+   "narration": "مراقب التقاطع يشغّل الحركة عند ظهور العنصر في الشاشة بدل تشغيلها عند التحميل. والقاعدة أن يُراقَب العنصر بعتبة واضحة، وأن يُفصل المراقب عند إزالة المكوّن، لأن المراقب المتروك يعمل بعد رحيل العنصر. والرسوم التي تبدأ خارج الشاشة عمل لا يراه أحد. والمراقب يجعل الحركة مشروطة بالرؤية لا بالوقت. وهذا يقلّل العمل بلا تغيير في الشكل.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-animation-performance-advanced-p03",
+   "kicker": "الواجهة",
+   "kicker_en": "The API",
+   "title": "حركة يعيدها المتصفّح",
+   "title_en": "An animation the browser owns",
+   "code": "const animation = elementRef.current.animate(keyframes, {\n  duration: 300,\n  easing: 'cubic-bezier(0.4, 0, 0.2, 1)',\n  fill: 'forwards',\n  ...options,\n});",
+   "code_caption": "إطارات تُمرَّر إلى المتصفّح",
+   "narration": "هذه الواجهة تنفّذ الحركة خارج حلقة العرض في مكتبة الواجهة، فتعمل على خيط المتصفّح وتُتركّب معه. والقاعدة أن تُستخدم للحركات التي لا تعتمد على حالة المكوّن في كل إطار. والبديل هو تحديث حالة في كل إطار، وهو ما يجعل الحركة بطيئة في التطبيقات الكبيرة. والواجهة تعيد كائنًا يمكن إيقافه أو عكسه. وهذا تحكّم لا يوفّره النمط الآخر بسهولة.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-animation-performance-advanced-p04",
+   "kicker": "القياس",
+   "kicker_en": "Measuring",
+   "title": "إطارات في الثانية وانخفاضها",
+   "title_en": "Frames per second and drops",
+   "items": [
+    "راقب معدّل الإطارات في أثناء الحركة",
+    "واحسب الإطارات التي تهبط تحت الحدّ",
+    "ثم اقرأ التوصيات لا الرقم وحده"
+   ],
+   "narration": "قياس أداء الحركة يحتاج عدًّا لا إحساسًا: راقب معدّل الإطارات في أثناء تشغيلها، واحسب الإطارات التي تهبط تحت الحدّ، ثم اقرأ التوصيات لا الرقم وحده. والقاعدة أن يُقاس على جهاز يمثل أسوأ حالة عند مستخدميك، لأن الجهاز السريع يخفي المشكلة. والرقم وحده لا يقول أين المشكلة. والقياس المتكرّر هو ما يجعل التحسين قرارًا لا حدسًا. والحدس هنا يخطئ كثيرًا.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-animation-performance-advanced-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحسين أداء Apollo Client",
+   "title_en": "Apollo Client Performance Optimization",
+   "title_px": 88,
+   "byline": "القسم التالي · تحسين أداء Apollo Client",
+   "url": "/book/kinney/react-performance/apollo-client-optimization/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تحسين أداء Apollo Client: تحسين أداء Apollo Client.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

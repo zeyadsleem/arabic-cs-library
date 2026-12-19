@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--flexbox-growing-and-shrinking",
+ "book": "kinney",
+ "title": "Growing and Shrinking (النمو والانكماش)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Growing and Shrinking",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--flexbox-growing-and-shrinking.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-flexbox-growing-and-shrinking-p01",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "من يأخذ المساحة الباقية",
+   "title_en": "Who takes the leftover space",
+   "items": [
+    "العنصر لا ينمو افتراضيًا",
+    "والنمو يجعله يأخذ الفائض",
+    "والانكماش يمنعه من الضغط"
+   ],
+   "narration": "العنصر في الصفّ لا ينمو افتراضيًا، فالمساحة الفائضة تبقى فارغة. وأداة النمو تجعله يأخذها، وأداة الانكماش تحكم ما يحدث حين تضيق المساحة. والقاعدة أن يُقرأ الصفّ كتوزيع مساحة لا كقائمة عناصر، لأن كل أداة هنا قرار عن المساحة. والافتراضي محافظ. والنتيجة أن ما تراه على الشاشة نتيجة حساب لا مصادفة. والفهم يوفّر تجريبًا.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-flexbox-growing-and-shrinking-p02",
+   "kicker": "النمو",
+   "kicker_en": "Growing",
+   "title": "عنصر مرن بين ثابتين",
+   "title_en": "A flexible item between two fixed ones",
+   "code": "<div class=\"flex gap-4 p-4\">\n  <div class=\"w-20 rounded bg-blue-500 p-3 text-white\">Fixed</div>\n  <div class=\"grow rounded bg-green-500 p-3 text-white\">Flexible</div>\n  <div class=\"w-20 rounded bg-blue-500 p-3 text-white\">Fixed</div>\n</div>",
+   "code_caption": "الوسط يأخذ الفائض",
+   "narration": "العنصران الجانبيان بعرض ثابت، والوسط يحمل أداة النمو فيأخذ كل المساحة الفائضة. والقاعدة أن يُمنح النمو لعنصر واحد حين تريد فاصلًا مرنًا، لأن منحه للجميع يقسّم الفائض بينهم. وعامل النمو المخصّص يوزّع الحصص بنسب. والنتيجة تخطيط يتبع عرض الحاوية بلا حسابات. والتسمية في المثال تقول أي عنصر يفعل ماذا. والقراءة تصير أسرع.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-flexbox-growing-and-shrinking-p03",
+   "kicker": "الانكماش",
+   "kicker_en": "Shrinking",
+   "title": "ما لا يُسمح بضغطه",
+   "title_en": "What may not be squeezed",
+   "code": "<div class=\"flex gap-4 p-4\">\n  <div class=\"h-12 w-24 shrink-0 rounded bg-indigo-600 text-white\">LOGO</div>\n  <nav class=\"flex shrink items-center gap-3 rounded p-3\">\n    <span>Home</span><span>About</span><span>Contact</span>\n  </nav>\n</div>",
+   "code_caption": "الشعار ثابت والتنقّل يضغط",
+   "narration": "أداة منع الانكماش تُبقي العنصر على حجمه الطبيعي حين تضيق المساحة، فيبقى الشعار كاملًا وتُضغط قائمة التنقّل بجواره. والقاعدة أن يُمنع انكماش العناصر التي لا يصحّ تشويهها كالشعار والأيقونة. والباقي ينكمش بالترتيب. والنتيجة صفّ يبقى مقروءًا على الشاشات الضيقة. والبديل هو تجاوز أفقي يقطع المحتوى. والاختيار يظهر على الهاتف.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-flexbox-growing-and-shrinking-p04",
+   "kicker": "الأنماط",
+   "kicker_en": "The patterns",
+   "title": "توزيع متساوٍ أو محدّد",
+   "title_en": "Equal or deliberate shares",
+   "items": [
+    "أعمدة متساوية بأداة النمو",
+    "أو نسب مختلفة بعوامل",
+    "والثابت يبقى ثابتًا"
+   ],
+   "narration": "الأنماط الشائعة ثلاثة: أعمدة متساوية بأن تحمل كلها أداة النمو، أو نسب مختلفة بعوامل نمو متباينة، أو عنصر ثابت مع آخر مرن. والقاعدة أن يُختار النمط بحسب ما يعنيه المحتوى لا بحسب ما يبدو متوازنًا. والعمود الأهمّ يستحق مساحة أكبر. والعامل يجعل ذلك مقروءًا في الشيفرة. والنتيجة تخطيط يعبّر عن أولوية. والقراءة تكشف النية بلا شرح.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-flexbox-growing-and-shrinking-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحجم الأولي",
+   "title_en": "Initial Size",
+   "title_px": 88,
+   "byline": "القسم التالي · الحجم الأولي",
+   "url": "/book/kinney/tailwind/flexbox-initial-size/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الحجم الأولي: الحجم الأولي.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

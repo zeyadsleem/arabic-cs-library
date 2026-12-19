@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--cleanup-and-teardown",
+ "book": "kinney",
+ "title": "Cleanup and Teardown (التنظيف وإزالة كل شيء)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cleanup-and-teardown.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--cleanup-and-teardown-p01",
+   "kicker": "المبدأ",
+   "kicker_en": "The principle",
+   "title": "لا تحذف ما يعتمد عليه غيرك",
+   "title_en": "Nothing deletes while something depends on it",
+   "items": [
+    "دور تستخدمه دالة",
+    "وحاوية فيها كائنات",
+    "وتوزيع ما زال مفعّلًا"
+   ],
+   "narration": "للموارد تبعيات: لا يمكنك حذف دور بينما دالة تستخدمه، ولا حاوية تحتوي كائنات، ولا توزيع ما زال مفعّلًا. والقاعدة دائمًا تقريبًا واحدة: احذف ما يعتمد على غيره أولًا، من الأعلى إلى الأسفل.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cleanup-and-teardown-p02",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "من الحافة إلى الداخل",
+   "title_en": "From the edge inward",
+   "items": [
+    "التوزيعات أولًا ثم السجلات",
+    "ثم الشهادات والواجهات",
+    "ثم الدوال والأدوار والحاويات"
+   ],
+   "narration": "التسلسل الآمن يبدأ من الحافة: عطّل توزيعات CloudFront وانتظر ثم احذفها، ثم احذف سجلات التوجيه والنطاقات المستضافة ما عدا الافتراضية، ثم شهادات ACM، ثم واجهات API Gateway، ثم الدوال، ثم الأدوار بعد فصل سياساتها، ثم قاعدة البيانات، ثم المعاملات والأسرار، ثم السجلات والإنذارات، ثم الحاويات، ثم الميزانيات ومستخدمو الخدمة.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cleanup-and-teardown-p03",
+   "kicker": "الانتظار",
+   "kicker_en": "Waiting",
+   "title": "التعطيل ليس الحذف",
+   "title_en": "Disabling is not deleting",
+   "items": [
+    "التعطيل يستغرق ربع ساعة",
+    "والحذف بعد أن تكتمل الحالة",
+    "وكل خطوة تتحقق من التالية"
+   ],
+   "narration": "التعطيل ليس الحذف: يجب أن تكون توزيعات CloudFront معطّلة ومنشورة بالكامل في تلك الحالة، وبعد ذلك تُحذف، والتعطيل يستغرق من ربع ساعة إلى نصف. وكذلك الحاويات التي فُعّل فيها الإصدار تحتاج إزالة كل نسخة وكل علامة حذف قبل أن تُحذف، والأسرار تحتاج حذفًا قسريًا وإلا بقيت في نافذة استرداد.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cleanup-and-teardown-p04",
+   "kicker": "التحقّق",
+   "kicker_en": "Verifying",
+   "title": "لا شيء باقٍ",
+   "title_en": "Nothing left behind",
+   "items": [
+    "اسرد التوزيعات والدوال",
+    "والجداول والحاويات",
+    "وافحص الفاتورة بعد أسبوع"
+   ],
+   "narration": "بعد الانتهاء اسرد الموارد خدمةً خدمةً: التوزيعات والدوال والجداول والحاويات والنطاقات، فإن بقي شيء ظهر في السرد قبل أن يظهر في الفاتورة. وتذكّر أن الحذف قرار ملكية: النطاق المستضاف لا يُحذف إن كنت سجّلت النطاق عبر الخدمة وستبقيه، والحاويات التي فيها نسخ قديمة لا تُحذف بأمر واحد.",
+   "duration": 24.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--cleanup-and-teardown-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما التالي: خدمات ستحتاجها في النهاية",
+   "title_en": "What's Next: Services You'll Eventually Need",
+   "title_px": 88,
+   "byline": "القسم التالي · ما التالي: خدمات ستحتاجها في النهاية",
+   "url": "/book/kinney/aws/whats-next-services-youll-eventually-need/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى ما التالي: خدمات ستحتاجها في النهاية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

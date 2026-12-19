@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--variables-variants-responsive-text",
+ "book": "kinney",
+ "title": "Variants and Variable Modes for Responsive Text (المُبدّلات وأوضاع المتغيّرات للنص المتجاوب)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Variants and Variable Modes for Responsive Text",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--variables-variants-responsive-text.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-variables-variants-responsive-text-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "عنوان بثلاثة أنماط",
+   "title_en": "A heading with three styles",
+   "items": [
+    "مكوّن عنوان واحد",
+    "وله مُبدّل لكل حجم",
+    "والحجم هو ما يتغيّر"
+   ],
+   "narration": "نبدأ بمكوّن عنوان واحد له ثلاثة مُبدّلات، نمط لكل حجم. والقاعدة أن يكون المُبدّل هو المحور الذي يتغيّر فعلًا، لأن كل مُبدّل إضافي يُضاعف عدد الحالات التي تُصان. والنتيجة مكوّن واحد بثلاث حالات واضحة. والتصميم يبقى متّسقًا بينها. والتبديل يصير في مكان واحد. والبداية بسيطة لكنها تحدّد كل ما يأتي بعدها. والاختيار هنا قرار بنيوي.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-variables-variants-responsive-text-p02",
+   "kicker": "المتغيّر",
+   "kicker_en": "The variable",
+   "title": "ثلاثة أوضاع",
+   "title_en": "Three modes",
+   "items": [
+    "متغيّر له أوضاع ثلاثة",
+    "هاتف ولوح وسطح مكتب",
+    "والمهم مطابقة الأسماء"
+   ],
+   "narration": "ثم يُنشأ متغيّر له ثلاثة أوضاع: هاتف ولوح وسطح مكتب. والمهم أن تكون هناك مطابقة مباشرة بين قيمة المتغيّر في كل وضع واسم المُبدّل. والقاعدة أن تُسمّى الأوضاع بأسماء الحالات نفسها، لأن المطابقة هي ما يجعل الربط يعمل بلا منطق إضافي. والنتيجة تبديل حالة واحدة يُغيّر الحجم. والخطأ في التسمية يقطع المطابقة بصمت. والانتظام هنا شرط لا تحسين.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-variables-variants-responsive-text-p03",
+   "kicker": "الربط",
+   "kicker_en": "The link",
+   "title": "نسخة تُسند إلى الوضع",
+   "title_en": "A copy bound to the mode",
+   "items": [
+    "خذ نسخة من المكوّن الأساسي",
+    "وأسند المُبدّل إلى المتغيّر",
+    "ثم أنشئ مكوّنًا من النسخة"
+   ],
+   "narration": "بعد ذلك تُؤخذ نسخة من المكوّن الأساسي وتُسند خاصية المُبدّل إلى المتغيّر الجديد، ثم يُنشأ مكوّن من تلك النسخة. والقاعدة أن يبقى المكوّن الأول أساسًا لا يُمسّ، لأن الأساس هو ما تُشتقّ منه النسخ ويُحدَّث معها. والنتيجة أن تغيير التصميم الأساسي ينتقل إلى الحالات. والربط يحدث مرة واحدة. والاشتقاق يقلّل العمل المتكرّر. والترتيب هو ما يجعل التحديث ممكنًا.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-variables-variants-responsive-text-p04",
+   "kicker": "العائد",
+   "kicker_en": "The payoff",
+   "title": "حجم يتبع الجهاز",
+   "title_en": "A size that follows the device",
+   "items": [
+    "بدّل الوضع فيتغيّر الحجم",
+    "بلا نسخ إضافية",
+    "وبلا تعديل يدوي لكل شاشة"
+   ],
+   "narration": "العائد أن تبديل الوضع يغيّر حجم النصّ في كل موضع يستخدم المكوّن، بلا نسخ إضافية ولا تعديل يدوي لكل شاشة. والقاعدة أن تُبنى الحالات المتجاوبة على المتغيّرات لا على نسخ منفصلة، لأن النسخ تنحرف عند أول تغيير في الأساس. والنتيجة تصميم واحد يعمل على ثلاثة مقاسات. والصيانة تصير في مكان واحد. والاتساق مضمون. والوقت الموفّر يظهر مع كل تعديل.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-variables-variants-responsive-text-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مكوّنات حجز المكان",
+   "title_en": "Placeholder Components",
+   "title_px": 88,
+   "byline": "القسم التالي · مكوّنات حجز المكان",
+   "url": "/book/kinney/figma/placeholder-components/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مكوّنات حجز المكان: مكوّنات حجز المكان.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

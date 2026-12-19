@@ -239,3 +239,4 @@ pgexercises/date--index#pgx-d-p10	/book/pgexercises/arrays/index/
 # when their destination pages got rows, so they are old cards surfacing, not new ones - the
 # closure above applies to cards written from here, and 0046's generator is what writes them
 # now. Each byline is a true prefix of its destination label; the page supplies the title.
+kinney/ai-development--index#kinney-ai-development--index-p05	/book/kinney/ai-development/plan-implement-verify/

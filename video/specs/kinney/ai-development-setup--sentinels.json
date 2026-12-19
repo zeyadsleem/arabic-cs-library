@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--sentinels",
+ "book": "kinney",
+ "title": "Sentinels (العلامات الحارسة)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Sentinels",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--sentinels.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-sentinels-p01",
+   "kicker": "الفجوة",
+   "kicker_en": "The gap",
+   "title": "حقيقة تعبر بين الجلسات",
+   "title_en": "A fact that crosses sessions",
+   "items": [
+    "الوكلاء لا يتذكّرون شيئًا بين الجلسات",
+    "ولا يعرفون ما يفعله بعضهم",
+    "فتحتاج حقيقة واحدة تعبر الفجوة"
+   ],
+   "narration": "لا يتذكّر الوكلاء شيئًا بين الجلسات، ولا يعرفون ما يفعله بعضهم بعضًا. وعاجلًا أو آجلًا تحتاج حقيقة واحدة تعبر تلك الفجوة: انتهت المراجعة، أو هذه المهمة منتهية، أو تمت الموافقة على هذا التغيير. وأبسط حل منخفض التقنية إلى حدّ محرج هو الحالة الخارجية، التي يمكن أن تكون حرفيًا ملفًا نصيًّا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-sentinels-p02",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "علامة ينهي وجودها حلقة",
+   "title_en": "A marker whose existence ends a loop",
+   "items": [
+    "نص في المخرجات أو ملف على القرص",
+    "ينهي حلقة أو يفتح إجراءً",
+    "وثمنه أن بيانات حقيقية قد تشبهه"
+   ],
+   "narration": "العلامة الحارسة علامة يُنهي وجودها حلقة أو يفتح إجراءً: نص في المخرجات أو ملف على القرص. وهي ترث عيب قيمة العلامة الكلاسيكي: إذا استطاعت بيانات حقيقية أن تبدو كالعلامة، توقفت الحلقة مبكرًا. وذلك العيب هو الدرس كله مصغّرًا، فالعلامة لا تكون موثوقة إلا بقدر صعوبة إنتاجها عَرَضًا أو عن قصد.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-sentinels-p03",
+   "kicker": "النوعان",
+   "kicker_en": "Two kinds",
+   "title": "نص يموت وملف يعيش",
+   "title_en": "Text that dies, a file that lasts",
+   "items": [
+    "علامة إتمام نصية يبحث عنها سكربت أو خطّاف",
+    "وعلامة ملفية تعيش أطول من الجلسة",
+    "فتقرؤها جلسة لاحقة أو خطّاف أو مجدول"
+   ],
+   "narration": "علامة الإتمام نص يكتبه النموذج في مخرجاته، وتبحث الحلقة التي تغلّفه عنها في المخرجات. وعلامة الملف ملف على القرص يعيش أطول من الجلسة، فتقرؤه جلسة لاحقة أو خطّاف أو مجدول لتقرير هل تستأنف أو تمضي.",
+   "reveal_at": "auto",
+   "duration": 17.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-sentinels-p04",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "كيف يفشل كل نوع",
+   "title_en": "How each one fails",
+   "items": [
+    "النص سهل الإصدار عَرَضًا لكن الزائف يموت مع النص",
+    "والملف لا يُنشأ عَرَضًا لكن الزائف يستمر",
+    "فيثق به قارئ لا يملك السياق الأصلي"
+   ],
+   "narration": "النوعان يفشلان بطريقتين متعاكستين: فالنص سهل الإصدار عَرَضًا، لكن نصًا زائفًا يموت مع نصّ المحادثة. ولا ينشئ النموذج ملفًا عَرَضًا كما يستطيع طبع جملة، لكن ملفًا زائفًا يستمر ويُوثق به قارئ لا يملك أيًّا من السياق الأصلي. فاختر النوع بحسب من سيقرأ العلامة وبعد كم من الوقت.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-sentinels-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مراجعة اللجنة",
+   "title_en": "Committee Review",
+   "title_px": 88,
+   "byline": "القسم التالي · مراجعة اللجنة",
+   "url": "/book/kinney/ai-development-setup/committee-review/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مراجعة يقوم بها أكثر من وكيل معًا: مراجعة اللجنة.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

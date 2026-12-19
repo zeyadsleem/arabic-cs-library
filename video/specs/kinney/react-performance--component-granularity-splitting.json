@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-performance--component-granularity-splitting",
+ "book": "kinney",
+ "title": "Component Granularity Splitting (دقّة تقسيم المكوّنات)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Component Granularity Splitting",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--component-granularity-splitting.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-component-granularity-splitting-p01",
+   "kicker": "الميزان",
+   "kicker_en": "The balance",
+   "title": "قليل جدًّا أو كثير جدًّا",
+   "title_en": "Too little or too much",
+   "items": [
+    "تقسيم قليل يعطي مكوّنًا ضخمًا يُعيد تصيير كل شيء",
+    "وتقسيم كثير يبعثر قصاصات",
+    "والسرّ نقطة بينهما"
+   ],
+   "narration": "تقسيم المكوّنات سيف ذو حدّين: قليل منه يعطي مكوّنات ضخمة تُعيد تصيير كل شيء عند تغيّر خاصية واحدة، وكثير منه يعطي قصاصات صغيرة متناثرة تجعل تصحيح الأخطاء أشبه بالتنقيب. والسرّ نقطة حيث تتولّى كل قطعة مسؤولية واحدة بحدود واضحة. وهذا تعريف المسؤولية لا تعريف الحجم.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-component-granularity-splitting-p02",
+   "kicker": "الضخم",
+   "kicker_en": "Monolith",
+   "title": "كل شيء في مكوّن واحد",
+   "title_en": "Everything in one component",
+   "code": "function ProductCard({ product }: { product: Product }) {\n  const [quantity, setQuantity] = useState(1);\n  const [isWishlisted, setIsWishlisted] = useState(false);\n  const [showDetails, setShowDetails] = useState(false);\n  const [reviews, setReviews] = useState<Review[]>([]);\n  // ...\n}",
+   "code_caption": "خمس حالات في مكوّن واحد",
+   "narration": "المكوّن الضخم يحمل حالات لا علاقة بينها: الكمية وقائمة الرغبات وإظهار التفاصيل والمراجعات وحالة تحميلها. وكل تغيّر في واحدة يعيد تصيير الباقي، وقد يشغّل أثرًا لا يخصّه. والعلّة الحقيقية ليست الحجم بل اختلاط المسؤوليات: من يملك هذه الحالة؟ ومن يحتاج أن يعرف عنها؟ والإجابة تحمل التقسيم.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-component-granularity-splitting-p03",
+   "kicker": "التقسيم",
+   "kicker_en": "Split",
+   "title": "قطعة لكل مسؤولية",
+   "title_en": "A piece per responsibility",
+   "code": "function ProductCard({ product }: { product: Product }) {\n  return (\n    <div className=\"product-card\">\n      <ProductImage src={product.image} alt={product.name} />\n      <ProductInfo name={product.name} price={product.price} />\n      <ProductActions productId={product.id} />\n    </div>\n  );\n}",
+   "code_caption": "صورة ومعلومات وإجراءات",
+   "narration": "التقسيم الاستراتيجي يوزّع المسؤوليات على قطع: الصورة تحمل عرضها، والمعلومات تعرض الاسم والسعر، والإجراءات تحمل حالة الكمية والقائمة. فإذا تغيّرت الكمية أُعيد تصيير الإجراءات وحدها. والمكسب مزدوج: تصيير أقل، وحدود واضحة تجعل كل قطعة مفهومة وحدها. وهذا هو التقسيم الذي يخدم القراءة لا التزيين.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-component-granularity-splitting-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Boundaries",
+   "title": "متى تتوقف عن التقسيم",
+   "title_en": "When to stop splitting",
+   "items": [
+    "إن كانت القطعة لا تُقرأ وحدها فالتقسيم زائد",
+    "وإن احتاجت كل شيء من الأب",
+    "فالحدّ مسؤولية لا سطر"
+   ],
+   "narration": "التقسيم الزائد يظهر في القطعة التي لا تُقرأ وحدها: تستقبل عشرة خصائص ولا تفهمها إلا في سياق أبيها. عندها لم تكسب وضوحًا ولا سرعة، بل كسبت ملفًا إضافيًا. والحدّ العملي أن تسأل: هل لهذه القطعة مسؤولية يمكن أن تُسمّى؟ فإن لم تجد اسمًا لها، فهي جزء من غيرها لا مكوّن مستقل.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-component-granularity-splitting-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مصرّف React 19",
+   "title_en": "React 19 Compiler",
+   "title_px": 88,
+   "byline": "القسم التالي · مصرّف React 19",
+   "url": "/book/kinney/react-performance/react-19-compiler-guide/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للبدء بمصرّف React 19 الذي يغيّر هذه الحسابات، انتقل إلى مصرّف React 19.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--debugging-typescript-errors-guide",
+ "book": "kinney",
+ "title": "Debugging TypeScript Errors Guide (دليل تصحيح أخطاء TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Debugging TypeScript Errors Guide",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--debugging-typescript-errors-guide.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-debugging-typescript-errors-guide-p01",
+   "kicker": "الجدار",
+   "kicker_en": "The wall",
+   "title": "رسالة خطأ كجدار",
+   "title_en": "An error message like a wall",
+   "items": [
+    "تعرف أن شيئًا خاطئ",
+    "وتقرأ جدارًا من تعريفات الأنواع",
+    "يبدو مصمَّمًا ليُربك"
+   ],
+   "narration": "أخطاء الأنواع قد تبدو كأنك تقرأ لغة قديمة: تعرف أن شيئًا خاطئ، لكن الرسالة جدار من تعريفات يبدو أنه صُمّم ليُربك. والحقيقة أن تعلّم قراءة هذه اللغة يحوّل الرسائل المبهمة إلى أفضل أداة تصحيح لديك. فالرسالة ليست عقابًا بل وصفًا دقيقًا، وكل ما تحتاجه أن تعرف كيف تُصغي.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-debugging-typescript-errors-guide-p02",
+   "kicker": "التشريح",
+   "kicker_en": "Anatomy",
+   "title": "أين ينكسر النوع",
+   "title_en": "Where the type breaks",
+   "items": [
+    "الرسالة تسمّي الموضع",
+    "وتصف المتوقّع والواقع",
+    "والفرق بينهما هو الخطأ"
+   ],
+   "narration": "تشريح الخطأ ثلاثة أجزاء: موضع الانكسار، وما كان متوقّعًا، وما وجد فعلًا. وقراءتها بهذا الترتيب تختصر معظم الوقت: اذهب إلى السطر المذكور، ثم اقرأ النوعين، ثم ابحث عن الفرق. وأكثر الأخطاء المحيّرة تنشأ من فرق صغير في خاصية واحدة، والرسالة الطويلة كلها شرح لذلك الفرق. فابدأ من الفرق لا من أول سطر.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-debugging-typescript-errors-guide-p03",
+   "kicker": "التعمّق",
+   "kicker_en": "Depth",
+   "title": "الأنواع المعقّدة تُقرأ من الداخل",
+   "title_en": "Read complex types from the inside",
+   "items": [
+    "الأنواع الشرطية تُنتج رسائل طويلة",
+    "واقرأ النوع الوسيط",
+    "أو اكتب النوع على مراحل"
+   ],
+   "narration": "مع الأنواع الشرطية والمشتقّة تصير الرسائل طويلة جدًا، لأن المترجم يعرض تعريفًا داخل تعريف. والعلاج أن تقرأ من الداخل: ما النوع الأصلي، وما الشرط الذي طُبّق، وأين اختلف. وأسرع من ذلك أن تكتب النوع على مراحل وتسمّي الوسائط، فتظهر الرسالة على خطوة واحدة بدل التعبير كله. والتسمية هنا أداة تصحيح لا تنظيم.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-debugging-typescript-errors-guide-p04",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "الرسالة أفضل من التخمين",
+   "title_en": "The message beats guessing",
+   "items": [
+    "لا تعالج الخطأ بتغيير عشوائي",
+    "بل اقرأ ما يقوله",
+    "وأصلح السبب لا العَرَض"
+   ],
+   "narration": "القاعدة العملية أن تعالج الخطأ بقراءة ما يقوله، لا بتغيير عشوائي حتى يختفي. فإسكات الخطأ بنوع عام أو تجاهل يترك الخلل في مكانه ويؤجّل ظهوره إلى وقت التشغيل. والرسالة تحمل في الغالب الحلّ: نوع ناقص، أو خاصية غير موجودة، أو اتحاد لم يُعالج. ومن يقرأها كما تُقرأ جملة يوفّر على نفسه ساعات.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-debugging-typescript-errors-guide-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أدوات المطوّر والتجربة المدفوعة بالأنواع",
+   "title_en": "Developer Tools and Type-Driven DX",
+   "title_px": 88,
+   "byline": "القسم التالي · أدوات المطوّر والتجربة المدفوعة بالأنواع",
+   "url": "/book/kinney/react-typescript/dev-tools-and-type-driven-dx/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للأدوات التي تجعل الأنواع تخدم تجربة التطوير، انتقل إلى أدوات المطوّر والتجربة المدفوعة بالأنواع.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

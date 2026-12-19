@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--typescript-modules-declarations",
+ "book": "kinney",
+ "title": "Modules and Declaration Files for React (الوحدات وملفات التعريف في React)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Modules and Declaration Files for React",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-modules-declarations.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-modules-declarations-p01",
+   "kicker": "المأزق",
+   "kicker_en": "The dead end",
+   "title": "وحدة لا يجدها المترجم",
+   "title_en": "A module the compiler cannot find",
+   "items": [
+    "كل مشروع يصطدم بها في النهاية",
+    "مكتبة بلا أنواع أو صورة أو ملف قديم",
+    "وملفات التعريف هي المنفذ"
+   ],
+   "narration": "كل مشروع يصطدم في النهاية بخطأ أن الوحدة غير موجودة: مكتبة تفتقر إلى الأنواع، أو استيراد صورة لا يفهمه المترجم، أو مكوّن قديم تحاول دمجه. وملفات التعريف هي المنفذ من هذا المأزق، لأنها تخبر المترجم بشيفرة لا يستطيع استنتاجها. والقاعدة أن تعرف متى تحتاجها، فتكتبها في دقائق بدل أن تبحث عن حلّ عشوائي.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-modules-declarations-p02",
+   "kicker": "الأنماط",
+   "kicker_en": "CSS",
+   "title": "وحدة أنماط تُعلَن مرة",
+   "title_en": "A style module declared once",
+   "code": "declare module '*.module.css' {\n  const classes: { [key: string]: string };\n  export default classes;\n}\n\nimport styles from './Button.module.css';",
+   "code_caption": "أسماء أصناف كائن",
+   "narration": "حدات الأنماط تُعلَن مرة في ملف تعريف: استيراد ملف أنماط يعطي كائنًا بأسماء أصناف. فتصير الأنماط مفهومة للمترجم، ويُقترح ما يمكن استخدامه. والبديل أن يُترك الخطأ أو يُسكَت بتجاهل عام، وكلاهما يلغي الفحص في الملف كله. والقاعدة أن يكون التعريف أضيق ما يمكن: نمط ملف لا كل المشروع.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-modules-declarations-p03",
+   "kicker": "الأصول",
+   "kicker_en": "Assets",
+   "title": "صورة أو SVG كوحدة",
+   "title_en": "An image or SVG as a module",
+   "code": "declare module '*.svg' {\n  const content: string;\n  export default content;\n}",
+   "code_caption": "استيراد أصل بنوعه",
+   "narration": "الأصول تحتاج تعريفًا كذلك: صورة تعطي مسارًا، وملف رسم قد يُستورد كمكوّن. والتعريف يحدّد أي نوع تحصل عليه عند الاستيراد، فيعرف المترجم ما تفعله به. ومن لا يعرّفها يجد خطأً في كل استيراد. والقاعدة أن تُعرَّف أنواع الأصول في ملف واحد في المشروع، لا في كل ملف يحتاجها.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-modules-declarations-p04",
+   "kicker": "الوحدات",
+   "kicker_en": "Libraries",
+   "title": "مكتبة بلا أنواع",
+   "title_en": "A library without types",
+   "code": "// a JavaScript library with no bundled declarations\n// needs a module declaration or a local types file",
+   "code_caption": "تعريف لمكتبة لا تُصدر أنواعًا",
+   "narration": "المكتبات المكتوبة بلا أنواع تحتاج تعريفًا: إما ملف تعريف محلي، وإما تعريف وحدة يصف شكلها. وهذا شائع في المكتبات القديمة أو الصغيرة. والقاعدة أن تصف ما تستخدمه فعلًا لا الواجهة كاملة: تعريف دقيق لما تحتاجه أفضل من تعريف عام يقبل أي شيء. والثاني يعطي شعورًا بالأمان بلا فحص.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-modules-declarations-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط React الخاصة بـ TypeScript",
+   "title_en": "React-Specific TypeScript Patterns",
+   "title_px": 88,
+   "byline": "القسم التالي · أنماط React الخاصة بـ TypeScript",
+   "url": "/book/kinney/react-typescript/typescript-react-patterns/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى أنماط الأنواع الخاصة بالمكتبة، انتقل إلى أنماط React الخاصة بـ TypeScript.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

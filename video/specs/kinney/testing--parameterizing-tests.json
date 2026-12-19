@@ -1,0 +1,106 @@
+{
+ "id": "kinney/testing--parameterizing-tests",
+ "book": "kinney",
+ "title": "Generating Tests with test.each and describe.each (توليد الاختبارات باستخدام test.each وdescribe.each)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--parameterizing-tests.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--parameterizing-tests-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "ولّد الاختبارات",
+   "title_en": "Generate the tests",
+   "items": [
+    "أداة تولّد اختبارات",
+    "من جدول حالات",
+    "بدلًا من نسخها"
+   ],
+   "narration": "أدوات التوليد تتيح أن تكتب الاختبار مرة وتولّده لكل حالة في جدول: حالات المدخل والمتوقّع. وهذا يخلّصك من نسخ الاختبار عشر مرات، ويجعل إضافة حالة سطرًا واحدًا لا كتلة كاملة.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--parameterizing-tests-p02",
+   "kicker": "الجدول",
+   "kicker_en": "The table",
+   "title": "كل صف حالة",
+   "title_en": "Every row a case",
+   "items": [
+    "مدخلات ومتوقّع",
+    "في قائمة واحدة",
+    "فتقرأ الحالات معًا"
+   ],
+   "narration": "الجدول هو قلب الفكرة: كل صف فيه المدخلات والمتوقّع، فترى الحالات كلها في مكان واحد وتلاحظ ما ينقص. وهذا أنفع من الاختبارات المتفرقة، لأن الفراغ بين الحالات يظهر حين تكون متجاورة.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--parameterizing-tests-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using it",
+   "title": "للمجموعة أيضًا",
+   "title_en": "For groups too",
+   "items": [
+    "توليد للاختبارات",
+    "وتوليد للمجموعات",
+    "فالتنظيم نفسه يتكرّر"
+   ],
+   "narration": "الأداة نوعان: واحدة تولّد اختبارات، وأخرى تولّد مجموعات كاملة. والثانية تفيد حين يتكرّر التنظيم نفسه لعدة أصناف متشابهة، فتكتب القالب مرة وتغطّي به كل صنف يحتاج الحالات ذاتها.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--parameterizing-tests-p04",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "الجدول يخفي التفاصيل",
+   "title_en": "A table hides detail",
+   "items": [
+    "الحالات المتشابهة تُقرأ واحدة",
+    "وقد تختلف في سبب الفشل",
+    "فاكتب اسمًا يفرّقها"
+   ],
+   "narration": "الحذر أن الجدول يجعل الحالات المتشابهة تبدو واحدة: تفشل جميعها فيظهر لك سطر واحد مكرّر بدلًا من سبب مختلف لكل حالة. فاكتب لكل صف اسمًا يفرّقه، وإلا صعب أن تعرف أي الحالات كسرت شيفرتك.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--parameterizing-tests-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تشغيل الاختبارات باستخدام Vitest",
+   "title_en": "Running Tests with Vitest",
+   "title_px": 88,
+   "byline": "القسم التالي · تشغيل الاختبارات باستخدام Vitest",
+   "url": "/book/kinney/testing/running-tests/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تشغيل الاختبارات باستخدام Vitest.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

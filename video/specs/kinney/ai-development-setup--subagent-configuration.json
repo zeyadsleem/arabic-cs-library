@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--subagent-configuration",
+ "book": "kinney",
+ "title": "Configuring Subagents (تهيئة الوكلاء الفرعيين)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Configuring Subagents",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--subagent-configuration.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-subagent-configuration-p01",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "الإخفاق الصامت",
+   "title_en": "Silent failure",
+   "items": [
+    "التعريف بضعة أسطر من الإعدادات",
+    "ومعظم طرق إخفاقه صامتة",
+    "حقل مكتوب خطأً يُتجاهل بلا تحذير"
+   ],
+   "narration": "تعريف الوكيل الفرعي يبدو كبضعة أسطر من الإعدادات، ومعظم طرق إخفاقه صامتة: حقل مكتوب خطأً يُتجاهل، ووكيل يوصف بأنه للقراءة فقط يستطيع كتابة ملفات، وإعداد إذن يتجاوزه الأصل. ولا شيء من ذلك يُنتج خطأً، ولهذا يكون هذا الملف مرجعًا يُقرأ بحذر لا مثالًا يُنسخ.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-subagent-configuration-p02",
+   "kicker": "الحقول",
+   "kicker_en": "Fields",
+   "title": "الاسم والوصف يوجّهان التفويض",
+   "title_en": "The name and the description route the work",
+   "items": [
+    "الاسم يجب أن يكون فريدًا ومعلنًا",
+    "والوصف يخبر الوكيل متى يفوّض",
+    "فاعامل الوصف كقاعدة توجيه"
+   ],
+   "narration": "الاسم يجب أن يكون فريدًا، ولا يحتوي محرفين ممنوعين، ويجب أن تعلنه ملفات وكلاء المشروع والمستخدم، وبدونه يعامل الملف كوثائق مجاورة ويتخطّى التسجيل. والوصف يخبر الوكيل متى يفوّض إلى هذا الوكيل، ويعتمد التفويض التلقائي عليه، فاعامله كقاعدة توجيه لا كتعليق. وهذان الحقلان أهمّ من كل ما بعدهما لأن بهما يبدأ العمل.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-subagent-configuration-p03",
+   "kicker": "الأدوات",
+   "kicker_en": "Tools",
+   "title": "قائمة السماح وما لا يكفي",
+   "title_en": "The allow list and what it does not cover",
+   "items": [
+    "حذف القائمة يورّث كل شيء",
+    "والصدفة تستطيع الكتابة",
+    "فوكيل للقراءة فقط معها ليس كذلك"
+   ],
+   "narration": "حذف قائمة الأدوات يورّث كل شيء: يحصل الوكيل الفرعي على كل ما لدى الأصل. ولصنع عامل ورقة لا يستطيع التفويض أكثر، اسرد الأدوات صراحةً واترك أداة بدء الوكلاء خارجها. والصدفة هي النقطة الضعيفة: تستطيع كتابة ملفات، فوكيل للقراءة فقط معها ليس كذلك. فادعمه بقاعدة رفض في الإعدادات أو بخطّاف أو بصندوق رمل.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-subagent-configuration-p04",
+   "kicker": "المزالق",
+   "kicker_en": "Gotchas",
+   "title": "ما يُتجاهل وما يُسقط",
+   "title_en": "What is ignored and what is dropped",
+   "code": "permissionMode: plan   <- the parent in auto overrides it\nmax_turns: 20         <- wrong name, ignored silently\nmodel: opus           <- the passed model wins",
+   "code_caption": "ثلاثة أسطر تُقرأ ولا تعمل",
+   "narration": "المزالق ثلاثة أنواع: إعداد يتجاوزه الأصل، فوكيل التخطيط للقراءة فقط لا يبقى كذلك حين يكون الأصل في وضع يسمح بكل شيء؛ وحقل مكتوب باسم خاطئ يُتجاهل بلا تحذير؛ وحقل تُسقطه الإضافات كالخطّافات وخوادم الأدوات ووضع الأذونات. والقاعدة أن تتحقّق من السلوك لا من الملف: اعرض النموذج الذي عمل عليه الوكيل فعلًا، واختبر أنه لا يكتب.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-subagent-configuration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وكلاء فرعيون نموذجيون",
+   "title_en": "Exemplar Subagents",
+   "title_px": 88,
+   "byline": "القسم التالي · وكلاء فرعيون نموذجيون",
+   "url": "/book/kinney/ai-development-setup/exemplar-subagents/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي وكلاء فرعيون نموذجيون: وكلاء فرعيون نموذجيون.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

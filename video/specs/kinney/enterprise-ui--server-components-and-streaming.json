@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--server-components-and-streaming",
+ "book": "kinney",
+ "title": "Server Components and Streaming SSR (مكوّنات الخادم والتصيير المتدفّق من الخادم)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Server Components and Streaming SSR",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--server-components-and-streaming.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-server-components-and-streaming-p01",
+   "kicker": "الفصل",
+   "kicker_en": "The separation",
+   "title": "التنفيذ شيء والتسليم شيء آخر",
+   "title_en": "Execution is one thing, delivery another",
+   "items": [
+    "مكوّنات الخادم تقرّر أي شيفرة تعمل مسبقًا",
+    "والتصيير يقرّر هل تُحوّل النتيجة إلى ترميز",
+    "والتدفّق يقرّر هل يُرسل دفعة أم تدريجيًّا"
+   ],
+   "narration": "أنظف طريقة لفهم هذه المنظومة الفصل بين التنفيذ والتسليم: مكوّنات الخادم تقرّر أي شيفرة تعمل مسبقًا على الخادم، والتوجيه العميلي يحدّد أي الوحدات تنتمي إلى المتصفح، والتصيير من الخادم يقرّر هل تُحوّل النتيجة إلى ترميز، والتدفّق يقرّر هل يُرسل ذلك دفعة أم تدريجيًّا. ويمكن الجمع بينها كلها، لكنها تحلّ مشكلات مختلفة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-server-components-and-streaming-p02",
+   "kicker": "الرحلة",
+   "kicker_en": "The journey",
+   "title": "ما يحدث للطلب الواحد",
+   "title_en": "What happens to one request",
+   "items": [
+    "تُصيَّر مكوّنات الخادم وتُدمج بشيفرة العميل",
+    "ثم تُحوَّل النتيجة إلى ترميز",
+    "ثم تُرسل القشرة ثم الأجزاء المتأخرة"
+   ],
+   "narration": "نموذج ذهني مفيد لطلب واحد: تُصيَّر مكوّنات الخادم وتُدمج بشيفرة مكوّنات العميل، ثم تُحوَّل النتيجة إلى ترميز على الخادم، ثم تُرسل القشرة أولًا فيرى المستخدم شيئًا، ثم تُرسل الأجزاء المتأخرة كلما جُهزت حول حدود الانتظار، ثم تُرطَّب الجزر التفاعلية في المتصفح. فالمستخدم لا ينتظر أبطأ جزء في الصفحة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-server-components-and-streaming-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The boundary",
+   "title": "حدّ الوحدات هو حدّ التنفيذ",
+   "title_en": "The module boundary is the runtime boundary",
+   "code": "'use client';\nimport { useState } from 'react';\n\nexport function Expandable({ children }) {\n  const [open, setOpen] = useState(false);\n  return (\n    <section>\n      <button onClick={() => setOpen(v => !v)}>{open ? 'Hide' : 'Show'}</button>\n      {open ? children : null}\n    </section>\n  );\n}",
+   "code_caption": "مكوّن عميل يستقبل محتوى من الخادم",
+   "narration": "الحدّ بين الخادم والعميل حدّ وحدات لا حدّ ملفات عرض: التوجيه في أعلى الملف يعلن أن هذه الوحدة تعمل في المتصفح، وما يُمرَّر إليها من محتوى يبقى مُصيَّرًا على الخادم. فالمكوّن التفاعلي صغير ويستقبل شجرة جاهزة، وهذا هو النمط: قلّل ما يعمل في المتصفح وأبقِ المحتوى حيث يُصيَّر.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-server-components-and-streaming-p04",
+   "kicker": "الخلط",
+   "kicker_en": "The confusion",
+   "title": "أربعة قرارات تُخلط عادةً",
+   "title_en": "Four decisions usually mixed up",
+   "items": [
+    "أين تعمل الشيفرة وكم يُرسل إلى المتصفح",
+    "وهل تُصيَّر على الخادم",
+    "وهل تُرسل دفعة أم تدفّقًا"
+   ],
+   "narration": "الخلط الشائع أن تُعامل هذه القرارات كقرار واحد، وهي أربعة: أين تعمل الشيفرة، وكم يُرسل إلى المتصفح، وهل تُصيَّر النتيجة على الخادم، وهل تُرسل دفعة أم تدفّقًا. وكل قرار له ثمنه: شيفرة أقل في المتصفح تعني تنفيذًا أكثر على الخادم، وتدفّقًا أعقد، وتخزينًا مؤقتًا يجب أن تفهمه. فاختر ما تحتاجه صفحتك لا ما يبدو أحدث.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-server-components-and-streaming-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التصيير على الخادم عبر أطر العمل",
+   "title_en": "Server Rendering Across Frameworks",
+   "title_px": 88,
+   "byline": "القسم التالي · التصيير على الخادم عبر أطر العمل",
+   "url": "/book/kinney/enterprise-ui/server-rendering-across-frameworks/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التصيير على الخادم عبر أطر العمل: التصيير على الخادم عبر أطر العمل.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

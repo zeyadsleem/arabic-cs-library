@@ -1,0 +1,90 @@
+{
+ "id": "kinney/testing--test-context",
+ "book": "kinney",
+ "title": "Understanding Test Context (فهم سياق الاختبار)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--test-context.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--test-context-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "حالة مشتركة بين الاختبارات",
+   "title_en": "Shared state between tests",
+   "items": [
+    "كل اختبار يحتاج إعدادًا",
+    "وتمريره صار ثقيلًا",
+    "فنحتاج مكانًا للسياق"
+   ],
+   "narration": "تخيّل مشروعًا يعتمد فيه كل اختبار على حالة مشتركة أو بيانات تخصّه. تمرير ذلك كله كوسائط يصير ثقيلًا، وتكراره في كل اختبار يصير أسوأ. وسياق الاختبار حلّ لهذه الحالة الوسطى: متاح بسهولة دون أن يكون عامًّا.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--test-context-p02",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "وسيط ثانٍ",
+   "title_en": "A second argument",
+   "items": [
+    "دالة تأخذ السياق",
+    "وفيه بيانات وصفية",
+    "ونسخة من التوقّع"
+   ],
+   "narration": "الشكل أن دالة الاختبار تأخذ وسيطًا ثانيًا هو سياق الاختبار، وفيه خاصيتان رئيستان: بيانات وصفية عن الاختبار نفسه، ونسخة من واجهة التوقّع مرتبطة بالاختبار الحالي. وهذا ما يجعله مفيدًا داخل الاختبار لا خارجه.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--test-context-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using it",
+   "title": "احفظ فيه ما تحتاجه",
+   "title_en": "Stash what you need",
+   "items": [
+    "ضع فيه ما يخصّ الاختبار",
+    "واقرأه في متنه",
+    "بلا متغيّرات عامة"
+   ],
+   "narration": "الاستخدام بسيط: تضع في السياق ما يخصّ هذا الاختبار وتقرأه في متنه، فتصير البيانات قريبة من موضع استخدامها بلا متغيّرات عامة تُشارك بين كل الاختبارات. وهذا يقلّل ما يتسرّب بينها ويجعل كل اختبار مكتفيًا.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--test-context-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "فهم التطوير المدفوع بالاختبارات",
+   "title_en": "Understanding Test-Driven Development",
+   "title_px": 88,
+   "byline": "القسم التالي · فهم التطوير المدفوع بالاختبارات",
+   "url": "/book/kinney/testing/test-driven-development/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى فهم التطوير المدفوع بالاختبارات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

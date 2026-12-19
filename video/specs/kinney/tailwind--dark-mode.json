@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--dark-mode",
+ "book": "kinney",
+ "title": "Dark Mode (الوضع الداكن)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Dark Mode",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--dark-mode.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-dark-mode-p01",
+   "kicker": "المُبدّل",
+   "kicker_en": "The variant",
+   "title": "بادئة على أي أداة",
+   "title_en": "A prefix on any utility",
+   "code": "<div class=\"bg-white text-gray-900 dark:bg-gray-800 dark:text-white\">\n  Content that adapts to light and dark mode.\n</div>",
+   "code_caption": "ألوان لكل وضع",
+   "narration": "أساس تنفيذ الوضع الداكن مُبدّل يُضاف قبل أي أداة، فيُطبَّق النمط شرطيًا حين يكون الوضع الداكن نشطًا. والقاعدة أن يُكتب لكل لون في الوضع الفاتح مقابل له في الداكن، لأن ما لا مقابل له يبقى كما هو وقد يصير غير مقروء. والترتيب في الصنف يتبع الأساس ثم الحالة. والنتيجة سطر واحد يخدم الوضعين. والقراءة تبقى ممكنة في الاثنين. والتفصيل يُنسى فيُنتج تباينًا سيئًا.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-dark-mode-p02",
+   "kicker": "الافتراضي",
+   "kicker_en": "The default",
+   "title": "تفضيل النظام",
+   "title_en": "The system preference",
+   "items": [
+    "الأنماط تُطبَّق بحسب تفضيل النظام",
+    "بلا زرّ ولا حالة محفوظة",
+    "فتتبع المستخدم تلقائيًا"
+   ],
+   "narration": "افتراضيًا يعتمد المُبدّل على تفضيل النظام أو المتصفّح، فتُطبَّق الأنماط تلقائيًا إذا كان المستخدم يفضّل نظامًا داكنًا. والقاعدة أن يكون هذا هو السلوك الافتراضي، لأنه يتبع اختيارًا اختاره المستخدم أصلًا. وهذا يوفّر عليه خطوة. ولا يحتاج حالة محفوظة ولا شيفرة. والنتيجة احترام إعداد لم يضبطه موقعك. والبدء من هنا أبسط من زرّ.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-dark-mode-p03",
+   "kicker": "التبديل",
+   "kicker_en": "The toggle",
+   "title": "صنف على العنصر الجذر",
+   "title_en": "A class on the root",
+   "code": "@custom-variant dark (&:where(.dark, .dark *));",
+   "code_caption": "مُبدّل مخصّص بدل الوسائط",
+   "narration": "التبديل اليدوي يحتاج إعادة تعريف المُبدّل ليتبع صنفًا على العنصر الجذر بدل استعلام الوسائط، ثم يُضاف الصنف ويُزال عند التبديل. والقاعدة أن يُحفظ اختيار المستخدم، لأن التبديل الذي يُنسى عند إعادة التحميل يُقرأ كعطل. والصنف على الجذر يجعل كل الشجرة تتغيّر معًا. والتعريف المخصّص صغير لكنه شرط. والنتيجة تحكّم كامل بلا تكرار. والحفظ يجعل التبديل ذا معنى.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-dark-mode-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "التباين لا اللون",
+   "title_en": "Contrast, not colour",
+   "items": [
+    "الوضع الداكن ليس عكس الألوان",
+    "فالتباين يُضبط لكل وضع",
+    "والاختبار بالعين لا بالحدس"
+   ],
+   "narration": "الوضع الداكن ليس عكسًا للألوان: الأبيض على الأسود يُنتج تباينًا أعلى من المريح، والظلال لا تعمل على خلفية داكنة. والقاعدة أن يُضبط التباين لكل وضع على حدة، وأن تُختبر الصفحة بالعين في الاثنين. والألوان الرمادية تحتاج درجات مختلفة في كل وضع. والحدود التي تظهر على الأبيض قد تختفي على الداكن. والاختبار البصري هو الحكم. والحدس يخدع هنا.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-dark-mode-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ملحقات Tailwind",
+   "title_en": "Tailwind Plugins",
+   "title_px": 88,
+   "byline": "القسم التالي · ملحقات Tailwind",
+   "url": "/book/kinney/tailwind/tailwind-plugins/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ملحقات Tailwind: ملحقات Tailwind.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

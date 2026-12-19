@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--interactive-components",
+ "book": "kinney",
+ "title": "Interactive Components (المكوّنات التفاعلية)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--interactive-components.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--interactive-components-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "المستخدم يتوقع تطبيقًا",
+   "title_en": "The user expects an app",
+   "items": [
+    "المستخدمون يحبّون التفاعل",
+    "ويتوقّعون سلوك تطبيق",
+    "فالأزرار تمرّ بحالات"
+   ],
+   "narration": "اتضح أن المستخدمين يحبّون التفاعل مع الصفحات، وأحيانًا يتوقّعون أن تتصرّف مثل التطبيقات. والمكوّنات التفاعلية تعطينا نحن والمصمّمين قدرة على أن يكون الزرّ في حالات مختلفة بحسب تفاعل المستخدم، لا شكلًا واحدًا ثابتًا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--interactive-components-p02",
+   "kicker": "الإعداد",
+   "kicker_en": "Setting up",
+   "title": "من المُبدّلات إلى النموذج",
+   "title_en": "From variants to the prototype",
+   "items": [
+    "نمط بديل لكل حالة",
+    "وربطها في وضع النموذج",
+    "فتعمل أثناء العرض"
+   ],
+   "narration": "الإعداد يبدأ من المُبدّلات: نمط بديل لكل حالة، كالزرّ العادي والزرّ عند المرور والزرّ المضغوط. ثم في وضع النموذج تربط بين هذه الأنماط بحسب تفاعل المستخدم، فيبدّل النموذج الحالة عند المرور أو النقر كما يفعل المتصفّح.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--interactive-components-p03",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "شاهده يعمل",
+   "title_en": "Watch it work",
+   "items": [
+    "جرّب النموذج بنفسك",
+    "ولا تكتفِ بالشاشات الساكنة",
+    "فالتفاعل يُختبر لا يُوصف"
+   ],
+   "narration": "بعد الربط ينبغي أن ترى زرّك يعمل وتتفاعل معه في العرض. وهذا هو الفرق بين تصميم يصف التفاعل وتصميم يختبره: المصمّم يرى الحالات تتبدّل، والمراجع يفهم السلوك بلا شرح.",
+   "duration": 14.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--interactive-components-p04",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "مربّع اختيار ينقر",
+   "title_en": "A checkbox you can click",
+   "items": [
+    "ابنِ مربّع اختيار",
+    "يجعل النقر يؤشّره",
+    "والحل موجود في الدرس التالي"
+   ],
+   "narration": "التمرين أن تبني مكوّن مربّع اختيار يمكن النقر عليه لتأشير المربّع: نمطان بديلان وتفاعل واحد يكفيان. وإن تعثّرت فالحل كامل في درس بناء مكوّن مربّع الاختيار، والمقارنة بينه وبين محاولتك هي الدرس.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--interactive-components-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النمذجة الأولية",
+   "title_en": "Prototyping",
+   "title_px": 88,
+   "byline": "القسم التالي · النمذجة الأولية",
+   "url": "/book/kinney/figma/prototyping/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى النمذجة الأولية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--lifting-state-intelligently",
+ "book": "kinney",
+ "title": "Lifting State Intelligently (رفع الحالة بذكاء)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--lifting-state-intelligently.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--lifting-state-intelligently-p01",
+   "kicker": "الشعار",
+   "kicker_en": "The slogan",
+   "title": "ارفع الحالة",
+   "title_en": "Lift state up",
+   "items": [
+    "شعار متكرّر",
+    "ولسبب وجيه",
+    "حين يشترك مكوّنان فيها"
+   ],
+   "narration": "ارفع الحالة إلى أعلى من أكثر الشعارات تكرارًا في React، ولسبب وجيه: حين تحتاج عدة مكوّنات القطعة نفسها من الحالة، فلا بدّ من موضع جامع. لكن الشعار ناقص، والرؤية الجوهرية أن ترفعها فقط حين تشارك فعلًا.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--lifting-state-intelligently-p02",
+   "kicker": "المبالغة",
+   "kicker_en": "Over-lifting",
+   "title": "لوحة تحكم واحدة الحالة",
+   "title_en": "One state for a dashboard",
+   "items": [
+    "حالة كل أداة في الأعلى",
+    "فيتغيّر الكل",
+    "حين تتغيّر واحدة"
+   ],
+   "narration": "لنفترض لوحة تحكم فيها أدوات لكل منها تحميلها وبياناتها. فإن رفعت حالة كل أداة إلى الأعلى، صار تغيير أداة واحدة يُصيَّر اللوحة كلها. وهذا هو الثمن الذي يدفعه من يطبّق الشعار بلا شرطه.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--lifting-state-intelligently-p03",
+   "kicker": "الشرط",
+   "kicker_en": "The condition",
+   "title": "متى ترفع",
+   "title_en": "When to lift",
+   "items": [
+    "حين يشترك اثنان",
+    "في نفس القطعة",
+    "لا حين يتشابهان فقط"
+   ],
+   "narration": "الشرط أن يشترك مكوّنان في القطعة نفسها فعلًا: أحدهما يقرأ والآخر يكتب، أو كلاهما يقرأ ما يتغيّر. أما التشابه في الشكل فلا يكفي، لأن حالتين متشابهتين لا تحتاجان أن تعيشا معًا.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--lifting-state-intelligently-p04",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "أنزلها إلى موضعها",
+   "title_en": "Keep it where it is used",
+   "items": [
+    "حالة داخل الأداتها",
+    "فتُصيَّر وحدها",
+    "ويسهل اختبارها"
+   ],
+   "narration": "البديل أن تبقى الحالة داخل الأداة التي تستخدمها: فتُصيَّر وحدها عند تغيّرها، وتُختبر بلا اللوحة كلها. وهذا هو النمط الذي يجعل لوحة كبيرة قابلة للعمل، لأن كل جزء يتحرّك بلا أن يحرّك غيره.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--lifting-state-intelligently-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحالة المشتقّة مقابل الحالة المخزّنة",
+   "title_en": "Derived vs Stored State",
+   "title_px": 88,
+   "byline": "القسم التالي · الحالة المشتقّة مقابل الحالة المخزّنة",
+   "url": "/book/kinney/react-performance/derived-vs-stored-state/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الحالة المشتقّة مقابل الحالة المخزّنة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

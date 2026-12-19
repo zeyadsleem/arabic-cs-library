@@ -1,0 +1,103 @@
+{
+ "id": "kinney/visual-studio-code--creating-a-multi-root-workspace",
+ "book": "kinney",
+ "title": "Creating Multi-Root Workspaces (إنشاء مساحات عمل متعدّدة الجذور)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Creating Multi-Root Workspaces",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--creating-a-multi-root-workspace.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-creating-a-multi-root-workspace-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "مجلدات متباعدة في نافذة",
+   "title_en": "Folders from different places in one window",
+   "items": [
+    "مساحة العمل تجمع مجلدات من مواضع مختلفة",
+    "وتُحفظ في ملف واحد",
+    "فتُفتح كلها بخطوة واحدة"
+   ],
+   "narration": "مساحة العمل متعدّدة الجذور تجمع مجلدات من مواضع مختلفة في نافذة واحدة، وتُحفظ في ملف واحد يُفتح بخطوة واحدة. والقاعدة أن تُستخدم حين يكون مشروعك موزّعًا على مستودعات متجاورة، لأن فتحها منفصلة يضاعف التنقّل. والملف نفسه يصير وصفًا للمشروع. وهذا يجعل الإعداد قابلًا للمشاركة. والزملاء يفتحون المشروع نفسه بلا تعليمات.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-creating-a-multi-root-workspace-p02",
+   "kicker": "الخطوات",
+   "kicker_en": "The steps",
+   "title": "ابدأ بمساحة فارغة",
+   "title_en": "Start from an empty workspace",
+   "items": [
+    "أغلق أي مجلد مفتوح",
+    "ثم احفظ مساحة عمل باسم وصفي",
+    "فيتكوّن ملف بامتداد معروف"
+   ],
+   "narration": "الطريق يبدأ بإغلاق أي مجلد أو مساحة مفتوحة، ثم حفظ مساحة عمل باسم وصفي، فيتكوّن ملف بامتداد معروف. والقاعدة أن تبدأ من مساحة فارغة بدل إضافة مجلدات إلى نافذة مفتوحة، لأن البداية النظيفة تُنتج ملفًا واضحًا. والاسم الوصفي يخدم من يفتح المشروع بعدك. والامتداد هو ما يجعل المحرّر يعرف أنه ملف مساحة عمل. والخطوة الأولى تبدو زائدة وهي التي تمنع الفوضى.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-creating-a-multi-root-workspace-p03",
+   "kicker": "الإضافة",
+   "kicker_en": "Adding",
+   "title": "مجلدات من أي موضع",
+   "title_en": "Folders from anywhere",
+   "items": [
+    "أضف مجلدًا من قائمة الملف",
+    "واختر عدّة مجلدات معًا",
+    "ثم ثبّت الإضافة"
+   ],
+   "narration": "بعد إنشاء المساحة الفارغة تظهر لوحة ملفات فارغة، وتُضاف المجلدات من قائمة الملف، ويمكن اختيار عدّة مجلدات من مواضع مختلفة في خطوة واحدة. والقاعدة أن تُضاف كل مجلدات المشروع مرة واحدة، لأن الإضافة المتفرّقة تجعل الملف صعب القراءة. واللوحة الفارغة ليست خطأ بل بداية صحيحة. والملف يُحدَّث تلقائيًا مع كل إضافة. والنتيجة شجرة واحدة لعدّة جذور.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-creating-a-multi-root-workspace-p04",
+   "kicker": "التشريح",
+   "kicker_en": "The anatomy",
+   "title": "ما يقوله الملف",
+   "title_en": "What the file says",
+   "code": "{\n  \"folders\": [\n    { \"path\": \"path/to/folder1\" },\n    { \"path\": \"path/to/folder2\", \"name\": \"Custom Folder Name\" },\n    { \"uri\": \"git://repo-url?ref#folder-in-repo\", \"name\": \"Remote Repository Folder\" }\n  ]\n}",
+   "code_caption": "مسار أو رابط مع اسم",
+   "narration": "الملف يحوي قائمة مجلدات، وكل مدخل إما مسار محلي أو رابط مستودع، ويمكن أن يحمل اسمًا مخصّصًا يظهر في الشجرة. والقاعدة أن تُسمّى المجلدات حين تكون أسماؤها متشابهة، لأن الاسم المخصّص هو ما يميّزها في اللوحة. والرابط يتيح ضمّ مجلد من مستودع بعيد بلا استنساخ كامل. والبنية بسيطة فتُقرأ بلا شرح. وهي أيضًا قابلة للمراجعة في المستودع.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-creating-a-multi-root-workspace-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المزيد عن النطاقات متعدّدة الجذور",
+   "title_en": "More on Multi-Root Namespaces",
+   "title_px": 88,
+   "byline": "القسم التالي · المزيد عن النطاقات متعدّدة الجذور",
+   "url": "/book/kinney/visual-studio-code/more-on-multi-root-namespaces/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي المزيد عن النطاقات متعدّدة الجذور: المزيد عن النطاقات متعدّدة الجذور.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

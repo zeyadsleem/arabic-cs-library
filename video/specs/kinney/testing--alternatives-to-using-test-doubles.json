@@ -1,0 +1,108 @@
+{
+ "id": "kinney/testing--alternatives-to-using-test-doubles",
+ "book": "kinney",
+ "title": "Alternatives to Using Test Doubles (بدائل استخدام بدائل الاختبار)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--alternatives-to-using-test-doubles.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--alternatives-to-using-test-doubles-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "بدائل مفيدة تُفرط فتُهشّ",
+   "title_en": "Useful doubles, overused, brittle",
+   "items": [
+    "البديل والمحاكاة والجاسوس أدوات",
+    "لكنها ليست الخيار الأول دائمًا",
+    "والإفراط فيها يجعل الاختبار هشًّا"
+   ],
+   "narration": "البدائل والمحاكاة والجواسيس أدوات مفيدة جدًا، لكنها ليست الخيار الأفضل دائمًا. والإفراط في استخدامها ينتج اختبارات هشة: تكسر عند تغيير لا يغيّر السلوك، أو تنجح بينما الشيء الحقيقي معطّل. والقاعدة أن تسأل أولًا: هل أحتاج بديلًا هنا، أم أن الحقيقي رخيص بما يكفي؟",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--alternatives-to-using-test-doubles-p02",
+   "kicker": "الأول",
+   "kicker_en": "The first",
+   "title": "اختبر الشيء الحقيقي",
+   "title_en": "Test the real thing",
+   "items": [
+    "دالة حتمية بسيطة لا تحتاج بديلًا",
+    "فتحسب المجموع من عناصر معروفة",
+    "والاختبار يثبت الرقم النهائي"
+   ],
+   "narration": "حين يكون ممكنًا، غالبًا تكون كتابة الاختبار بالتنفيذ الفعلي هي الطريق الصحيح، فتبقى الاختبارات راسخة في الواقع وأقل عرضة للكسر لأن بديلًا تصرّف على نحو لم تتوقعه. خُذ دالة تحسب مجموع سلة من عناصر بأسعار معروفة: لا حاجة إلى بديل ولا محاكاة، اختبر الحقيقي ودع الرقم يتكلم.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--alternatives-to-using-test-doubles-p03",
+   "kicker": "الثاني",
+   "kicker_en": "The second",
+   "title": "احقن الاعتماد بدل محاكاته",
+   "title_en": "Inject the dependency instead",
+   "items": [
+    "دالتك تستدعي دالة أخرى من شيفرتك",
+    "فالإغراء محاكاتها",
+    "لكن تركها تعمل يعلمك أكثر"
+   ],
+   "narration": "حين تستدعي دالتك جزءًا آخر من شيفرتك، فالإغراء أن تحاكيه وتتجنّب آثاره الجانبية. لكن ترك الاعتماديات الحقيقية تعمل قد يمنحك نتيجة أفضل: تمرّر خدمة السلة كوسيط للدالة، فتحكم في مصدر البيانات وحدها، وتدع حساب المجموع الحقيقي يجري داخل الدالة. فتعلمت عن نظامك أكثر من محاكاة جزئية.",
+   "duration": 20.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--alternatives-to-using-test-doubles-p04",
+   "kicker": "الثالث",
+   "kicker_en": "The third",
+   "title": "كائنات حقيقية لا واجهات محاكاة",
+   "title_en": "Real objects, not mocked interfaces",
+   "items": [
+    "كائن خفيف بصنف حقيقي",
+    "وطريقة واحدة تُفحص",
+    "فلا حاجة إلى محاكاة"
+   ],
+   "narration": "عند اختبار دوال ترجع كائنات معقّدة، قد يكون مغريًا استبدال الاعتماديات بواجهات محاكاة. لكن إن كان الكائن خفيفًا وفيه طريقة تُرجع قيمته، فاستخدم الكائن الحقيقي: أنشئ عنصر سلة حقيقيًا واختبر أن قيمته تعود صحيحة. المحاكاة هنا تضيف طبقة لا تختبر شيئًا من شيفرتك.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--alternatives-to-using-test-doubles-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حقن الاعتماديات",
+   "title_en": "Dependency Injection",
+   "title_px": 88,
+   "byline": "القسم التالي · حقن الاعتماديات",
+   "url": "/book/kinney/testing/dependency-injection/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: حقن الاعتماديات، أي النمط الذي يجعل الاستغناء عن البدائل ممكنًا.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

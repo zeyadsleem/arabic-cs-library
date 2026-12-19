@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--creating-and-configuring-a-bucket",
+ "book": "kinney",
+ "title": "Creating and Configuring a Bucket (إنشاء حاوية S3 وإعدادها)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Creating and Configuring a Bucket",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--creating-and-configuring-a-bucket.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-creating-and-configuring-a-bucket-p01",
+   "kicker": "الإنشاء",
+   "kicker_en": "Creating",
+   "title": "أمر واحد لحاوية",
+   "title_en": "One command for a bucket",
+   "items": [
+    "أمر واحد ينشئ الحاوية في منطقة تختارها",
+    "والنقر في اللوحة مناسب للاستكشاف لا للتوسّع",
+    "فنستخدم سطر الأوامر لأنه ما ستؤتمته لاحقًا"
+   ],
+   "narration": "بنهاية هذا الدرس سيكون لديك حاوية جاهزة لاستيعاب ملفات موقعك الثابت. وسنستخدم سطر الأوامر لأنها الطريقة التي ستؤتمت بها هذا لاحقًا، فالنقر في لوحة التحكم مناسب للاستكشاف لكنه لا يتوسّع. وأبسط طريقة للإنشاء أمر واحد يعطيك اسم الحاوية ومنطقتها، ثم يؤكد لك أن الحاوية أُنشئت.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-creating-and-configuring-a-bucket-p02",
+   "kicker": "الاسم",
+   "kicker_en": "The name",
+   "title": "الاسم فريد عالميًّا",
+   "title_en": "The name is globally unique",
+   "items": [
+    "أسماء الحاويات فريدة عبر كل الحسابات",
+    "فإن كان الاسم محجوزًا فشل الإنشاء",
+    "وأضف لاحقة فريدة بدلًا من أن تغيّر التصميم"
+   ],
+   "narration": "أسماء الحاويات فريدة عالميًّا عبر كل الحسابات، فإن حصلت على خطأ بأن الاسم موجود فشخص آخر في العالم يملكه بالفعل. فجرّب إضافة لاحقة فريدة مثل اسمك أو سلسلة عشوائية. وهذا القيد يظهر في أول دقيقة من العمل، وهو أرحم من أن يظهر حين تحاول ربط نطاق باسم لا تملكه.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-creating-and-configuring-a-bucket-p03",
+   "kicker": "الافتراضيات",
+   "kicker_en": "Defaults",
+   "title": "ما تضبطه الخدمة تلقائيًّا",
+   "title_en": "What the service sets for you",
+   "code": "aws s3api get-public-access-block \\\n  --bucket my-frontend-app-assets \\\n  --region us-east-1 --output json\n\naws s3api get-bucket-encryption \\\n  --bucket my-frontend-app-assets \\\n  --region us-east-1 --output json",
+   "code_caption": "اقرأ حجب الوصول العام والتشفير قبل أن تبني عليهما",
+   "narration": "الافتراضيات التي تطبّقها الخدمة تهمّ كثيرًا وفهمها ينقذك من فئة من مشكلات التصحيح: الوصول العام محجوب بأربعة مفاتيح، والتشفير على الخادم مفعّل بمفتاح يديره المزوّد، وقوائم التحكّم القديمة معطّلة. فاقرأ هذه القيم على حاويتك بأمر القراءة لا تفترضها، لأن ما تفترضه سيبني عليه ما بعده من خطوات النشر.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-creating-and-configuring-a-bucket-p04",
+   "kicker": "التحقّق",
+   "kicker_en": "Verifying",
+   "title": "اثبت وجودها بأمر",
+   "title_en": "Prove it exists",
+   "items": [
+    "اسرد الحاويات لتجد حاويتك",
+    "واطلب ترويسة الحاوية للتأكد من وجودها",
+    "وقارن ذلك بما تراه في اللوحة"
+   ],
+   "narration": "تحقّق من الحاوية بأمرين: اسرد الحاويات لتجد حاويتك في القائمة، واطلب ترويسة الحاوية لتتأكد من وجودها وصلاحية اسمك لها. واللوحة تؤكد الأمر نفسه بشريط نجاح ونقل مباشر إلى صفحة التفاصيل، لكن الأمر هو ما تستطيع أن تضعه في سكربت أو تسجّله في تقرير. ومن هنا تصير الحاوية أساسًا لكل ما يأتي بعدها.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-creating-and-configuring-a-bucket-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "رفع الملفات وتنظيمها",
+   "title_en": "Uploading and Organizing Files",
+   "title_px": 88,
+   "byline": "القسم التالي · رفع الملفات وتنظيمها",
+   "url": "/book/kinney/aws/uploading-and-organizing-files/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي رفع ملفات الموقع إلى الحاوية وتنظيمها: رفع الملفات وتنظيمها.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

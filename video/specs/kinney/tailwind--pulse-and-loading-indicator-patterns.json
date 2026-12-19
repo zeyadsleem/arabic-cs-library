@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--pulse-and-loading-indicator-patterns",
+ "book": "kinney",
+ "title": "Pulse and Loading Indicator Patterns (أنماط النبض ومؤشّرات التحميل)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Pulse and Loading Indicator Patterns",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--pulse-and-loading-indicator-patterns.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-pulse-and-loading-indicator-patterns-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "تغذية راجعة أثناء الانتظار",
+   "title_en": "Feedback while you wait",
+   "items": [
+    "التحميل يحتاج إشارة فورية",
+    "وإلا ظنّ المستخدم أن شيئًا تعطّل",
+    "والإشارة تقلّل الإحساس بالزمن"
+   ],
+   "narration": "تقديم تغذية راجعة فورية أثناء جلب البيانات أو تحميل المحتوى أمر بالغ الأهمية، لأن الانتظار بلا إشارة يُقرأ كعطل. والقاعدة أن تُظهر شكل المحتوى القادم لا دوّارة عامة، لأن الشكل يقلّل الإحساس بالزمن ويقلّل القفزة عند الوصول. والأدوات توفّر حركات جاهزة. والاختيار بينها بحسب مدّة الانتظار ونوع المحتوى. والتفصيل الصغير يغيّر الإحساس كثيرًا.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-pulse-and-loading-indicator-patterns-p02",
+   "kicker": "الهيكل",
+   "kicker_en": "The skeleton",
+   "title": "أشكال تحاكي المحتوى",
+   "title_en": "Shapes that mimic the content",
+   "code": "<div class=\"flex animate-pulse space-x-4\">\n  <div class=\"h-10 w-10 rounded-full bg-slate-200\"></div>\n  <div class=\"flex-1 space-y-6 py-1\">\n    <div class=\"h-2 rounded bg-slate-200\"></div>\n    <div class=\"h-2 rounded bg-slate-200\"></div>\n  </div>\n</div>",
+   "code_caption": "نبض على الحاوية",
+   "narration": "هيكل التحميل يُبنى بأشكال نائبة تحاكي بنية المحتوى النهائي: دائرة للصورة، وأسطر للنصّ، ومسافات مطابقة. والحركة النابضة تُطبَّق على الحاوية فتشمل كل الأشكال معًا. والقاعدة أن تُطابق الأشكال التخطيط الحقيقي، لأن المطابقة تمنع القفزة عند وصول البيانات. والحركة تكون على الأب لا على كل عنصر. والنتيجة انتقال سلس. والتفصيل يقلّل الإحساس بالانتظار.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-pulse-and-loading-indicator-patterns-p03",
+   "kicker": "الدوّارة",
+   "kicker_en": "The spinner",
+   "title": "حدّ شفّاف يدور",
+   "title_en": "A transparent border that turns",
+   "code": "<div class=\"h-8 w-8 animate-spin rounded-full border-4 border-solid border-blue-500 border-t-transparent\"></div>",
+   "code_caption": "دائرة بحدّ ناقص",
+   "narration": "الدوّارة تُبنى بدائرة بحدّ سميك، مع جعل الحدّ العلوي شفافًا ثم تدوير العنصر. والقاعدة أن تُستخدم حين لا تعرف شكل المحتوى القادم أو حين تكون العملية قصيرة، لأن الهيكل يحتاج معرفة التخطيط. والحركة المستمرة تُقرأ كعمل جارٍ. والنتيجة إشارة بسيطة بلا صورة. والاختيار بينها وبين الهيكل يتبع ما تعرفه عن المحتوى. والاثنان يخدمان غرضين.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-pulse-and-loading-indicator-patterns-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "الحركة تحتاج احترامًا",
+   "title_en": "Motion needs respect",
+   "items": [
+    "بعض المستخدمين يفضّلون حركة أقلّ",
+    "فالحركة الدائمة تُزعج",
+    "وأدوات الوسائط تحترم التفضيل"
+   ],
+   "narration": "الحركات المستمرة قد تُزعج من يفضّل حركة أقلّ، وقد تسبّب discomfort لمن يعاني حساسية للحركة. والقاعدة أن يُحترم تفضيل النظام في تقليل الحركة، لأن الأدوات تدعم ذلك عبر وسائط. والحركة الدائمة أسوأ من القصيرة في هذا الباب. والنتيجة واجهة تحترم مستخدميها. والتفصيل يُنسى فيُستبعد من يراه ضروريًا. والاحترام هنا ليس اختياريًا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-pulse-and-loading-indicator-patterns-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تخصيص السمة",
+   "title_en": "Theme Customization",
+   "title_px": 88,
+   "byline": "القسم التالي · تخصيص السمة",
+   "url": "/book/kinney/tailwind/theme-customization/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تخصيص السمة: تخصيص السمة.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

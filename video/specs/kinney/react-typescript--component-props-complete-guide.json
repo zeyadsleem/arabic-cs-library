@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--component-props-complete-guide",
+ "book": "kinney",
+ "title": "React Component Props (خصائص مكوّنات React)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--component-props-complete-guide.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--component-props-complete-guide-p01",
+   "kicker": "الواجهة",
+   "kicker_en": "The interface",
+   "title": "الخصائص عقد",
+   "title_en": "Props are a contract",
+   "items": [
+    "ما يتفاعل به غيرك",
+    "مع ما بنيته",
+    "فتحدّده بأنواعه"
+   ],
+   "narration": "الخصائص هي واجهة البرمجة لمكوّنك: الطريقة التي يتعامل بها غيرك مع ما بنيته. وأنواع الخصائص الجيدة تحكي قصة عن كيفية الاستخدام، فتجعل المسار الصحيح واضحًا والمسار الخاطئ مستحيلًا. وهذا العقد هو ما تحميه الأنواع.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--component-props-complete-guide-p02",
+   "kicker": "القرار",
+   "kicker_en": "The decision",
+   "title": "مطلوبة أم اختيارية",
+   "title_en": "Required or optional",
+   "items": [
+    "أهم قرار لكل خاصية",
+    "واجعله صريحًا",
+    "ولا تجعل الكل اختياريًا"
+   ],
+   "narration": "أهم قرار يخص أي خاصية هو: هل هي مطلوبة أم اختيارية؟ ويجعل TypeScript هذا التمييز صريحًا. والخطأ الشائع أن تجعل كل شيء اختياريًا لتسهيل الاستخدام، فتضطر إلى فحص كل خاصية في كل موضع، ويفقد العقد معناه.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--component-props-complete-guide-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "ما تقبله القيمة",
+   "title_en": "What a value may be",
+   "items": [
+    "نوع للنص الظاهر",
+    "ونوع للفعل",
+    "واتحاد بدلًا من أي"
+   ],
+   "narration": "بعد القرار يأتي الشكل: نوع لما يُعرض داخل المكوّن، ونوع للفعل الذي يناديه، واتحاد محدّد بدلًا من أي. والاتحاد هو ما يجعل الأنواع تحكي قصة: تقول ما يُقبل وما لا يُقبل، فيعرف من يستخدم مكوّنك حدوده قبل أن يجرّب.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--component-props-complete-guide-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "مسار خاطئ مستحيل",
+   "title_en": "The wrong path becomes impossible",
+   "items": [
+    "خطأ في المحرّر",
+    "لا في الصفحة",
+    "فتتعلّم من النوع"
+   ],
+   "narration": "الأثر أن الخطأ يظهر في المحرّر لا في الصفحة: من يمرّر قيمة لا تصلح يرى الخطأ وهو يكتب، لا بعد أن يفتح التطبيق. وهذا يجعل الأنواع وثيقة تعمل، فأنت تتعلّم من المكوّن كيف يُستخدم بدلًا من أن تقرأ شرحًا عنه.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--component-props-complete-guide-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تركيبات الخصائص والأنواع الاتحادية",
+   "title_en": "Prop Combinations and Unions",
+   "title_px": 88,
+   "byline": "القسم التالي · تركيبات الخصائص والأنواع الاتحادية",
+   "url": "/book/kinney/react-typescript/prop-combinations-and-unions/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تركيبات الخصائص والأنواع الاتحادية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

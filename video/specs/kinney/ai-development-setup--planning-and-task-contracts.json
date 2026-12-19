@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--planning-and-task-contracts",
+ "book": "kinney",
+ "title": "Planning and Task Contracts (التخطيط وعقود المهام)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Planning and Task Contracts",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--planning-and-task-contracts.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-planning-and-task-contracts-p01",
+   "kicker": "الملاحظة",
+   "kicker_en": "The observation",
+   "title": "الوكلاء سيّئون في ملاحظة الغموض",
+   "title_en": "Agents miss underspecification",
+   "items": [
+    "يلتقطون تفسيرًا وينطلقون مسرورين",
+    "وأرخص وقت لحلّ الغموض قبل أن يُكتب سطر",
+    "سواء كتبه إنسان أو نموذج"
+   ],
+   "narration": "الوكلاء سيّئون في ملاحظة أن مهمة ناقصة التحديد: يلتقطون تفسيرًا وينطلقون مسرورين. وأرخص وقت لحلّ الغموض هو قبل أن يكتب أي أحد سطر شيفرة واحدًا، إنسانًا كان أو نموذجًا. وهذا لا يعني أن كل مهمة تحتاج مواصفة، فمعظمها لا يحتاج، والمهارة هي معرفة قدر التخطيط الذي تستحقه مهمة ما.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-planning-and-task-contracts-p02",
+   "kicker": "الميزان",
+   "kicker_en": "The scale",
+   "title": "انزل القائمة وتوقّف عند أول تطابق",
+   "title_en": "Walk down the list and stop at the first match",
+   "items": [
+    "المتطلبات معروفة والخطأ مكلف: مواصفة",
+    "لا فكرة عن كيفية البناء: نموذج أولي",
+    "تستطيع وصف الفرق في جملة: لا شيء"
+   ],
+   "narration": "القائمة تجري من أعلى المخاطر وأكثر عدم يقين إلى أقلها: إن كانت المتطلبات معروفة والخطأ فيها مكلف فاكتب مواصفة واختبارات مشتقة منها ثم شيفرة، ولا تستطيع جلسة التنفيذ تحرير أي منهما؛ وإن لم تكن لديك فكرة عن كيفية البناء فنموذج أولي بلا مواصفة؛ وإن لم تكن متأكدًا مما تريده فاجعل الوكيل يقابلّك؛ وإن كنت تستطيع وصف الفرق في جملة واحدة فلا تحتاج شيئًا.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-planning-and-task-contracts-p03",
+   "kicker": "العقد",
+   "kicker_en": "The contract",
+   "title": "الحد الأدنى ثلاث جمل",
+   "title_en": "The minimum is three things",
+   "items": [
+    "النتيجة التي تريدها",
+    "وإلى أي مدى يجوز للوكيل أن يمضي",
+    "وما الذي يثبت أنه نجح"
+   ],
+   "narration": "عقد المهمة هو الحد الأدنى: النتيجة التي تريدها، وإلى أي مدى يجوز للوكيل أن يمضي، وما الذي يثبت أنه نجح. والخطة عقد مهمة زائد الملفات الدقيقة وترتيب التغييرات وفحص لكل خطوة. والمواصفة خطة أكبر وأكثر قيامًا بذاتها لعمل غامض أو مكلف الخطأ، وتضيف الواجهات المعنية وقائمة صريحة بما هو خارج النطاق.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-planning-and-task-contracts-p04",
+   "kicker": "المراحل",
+   "kicker_en": "The phases",
+   "title": "ابحث بلا رأي ثم خطّط ثم نفّذ",
+   "title_en": "Research without opinion, then plan, then implement",
+   "items": [
+    "البحث للقراءة فقط وبلا مقترحات",
+    "والتخطيط يسمّي الملفات والأمر الذي يثبت النجاح",
+    "والتنفيذ مرحلة واحدة في كل مرة"
+   ],
+   "narration": "المراحل ثلاث: البحث للقراءة فقط، ما الموجود وأين يعيش وأي اختبارات تغطيه بالفعل وما الافتراضات التي بناها الوكيل في الطريق، بلا آراء ولا مقترحات؛ والتخطيط، بأن تقسّمه إلى مراحل كل واحدة تسمّي الملفات الدقيقة والأمر الذي يثبت نجاحها؛ والتنفيذ، مرحلة واحدة في كل مرة، وإن فشلت فحوصها أعد تنفيذها ولا تطوِ الحالة المتحقّقة إلى الخطة إلا بعد أن تنجح.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-planning-and-task-contracts-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحقّق والأدلة",
+   "title_en": "Verification and Evidence",
+   "title_px": 88,
+   "byline": "القسم التالي · التحقّق والأدلة",
+   "url": "/book/kinney/ai-development-setup/verification-and-evidence/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التحقّق والأدلة: التحقّق والأدلة.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

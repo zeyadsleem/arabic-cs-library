@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--the-enforcement-ladder",
+ "book": "kinney",
+ "title": "The Enforcement Ladder (سلّم الإنفاذ)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "The Enforcement Ladder",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--the-enforcement-ladder.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-the-enforcement-ladder-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "قاعدتان بقوتين مختلفتين",
+   "title_en": "Two rules, two very different strengths",
+   "items": [
+    "من فضلك لا تلمس الملفات المولَّدة قاعدة",
+    "والوكيل لا يستطيع الكتابة في ذلك المجلد قاعدة",
+    "وهما أبعد ما تكونان عن أن تكونا الشيء نفسه"
+   ],
+   "narration": "لكل قاعدة تعطيها وكيلًا قوة. فمن فضلك لا تلمس الملفات المولَّدة، والوكيل لا يستطيع الكتابة في ذلك المجلد، كلتاهما قاعدة، وهما أبعد ما تكونان عن أن تكونا الشيء نفسه. والخطأ أن تضع قاعدة مهمة على درجة ضعيفة وتفترض أنها مُنفَّذة. وهذا السلّم طريقة لتمييز إحداهما من الأخرى قبل أن تعتمد عليها.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-the-enforcement-ladder-p02",
+   "kicker": "الدرجات",
+   "kicker_en": "The rungs",
+   "title": "من الكلام إلى نظام التشغيل",
+   "title_en": "From talk to the operating system",
+   "items": [
+    "ما قلته في المحادثة يختفي عند الضغط",
+    "والتعليمات والمهارات تطلب",
+    "وقاعدة الإذن والخطّاف والتكامل ونظام التشغيل ترفض"
+   ],
+   "narration": "السلّم يمتد من الأضعف إلى الأقوى: ما قلته في المحادثة يطلب حتى الضغط التالي؛ والذاكرة التلقائية تطلب على جهازك وحده؛ وملف التعليمات يطلب في كل جلسة بافتراض أنه يُحمَّل؛ والمهارة تطلب إن تفعّلت؛ ثم قاعدة الإذن ترفض عند حدّ الأداة؛ والخطّاف يرفض عند حدث دورة حياة واحد؛ وفحص التكامل المطلوب يرفض للجميع؛ ونظام التشغيل أو صندوق الرمل أو الشبكة ترفض مهما فكّر النموذج.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-the-enforcement-ladder-p03",
+   "kicker": "التوزيع",
+   "kicker_en": "Placement",
+   "title": "لكل قاعدة درجتها",
+   "title_en": "Every rule has its rung",
+   "items": [
+    "التنسيق إلى منسّق يشغّله خطّاف",
+    "والاستيرادات الممنوعة إلى المدقّق في التكامل",
+    "ولا تكتب إلى الإنتاج إلى بيانات الاعتماد"
+   ],
+   "narration": "أي درجة تحتاج قاعدتك؟ التنسيق يذهب إلى منسّق يشغّله خطّاف أو شيفرة عادية، وهذه درجة الخطّاف. والاستيرادات الممنوعة تذهب إلى المدقّق منفَّذًا كفحص تكامل مطلوب، وهذه درجة التكامل. ولا تكتب إلى الإنتاج يذهب إلى بيانات الاعتماد، فلا ينبغي أن يملكها الوكيل أصلًا، وهذه درجة نظام التشغيل والشبكة. والأحكام التقديرية هي ما يُكتب له النثر.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-the-enforcement-ladder-p04",
+   "kicker": "الإخفاق",
+   "kicker_en": "Failing open",
+   "title": "الخطّاف الذي ينهار لا يحجب",
+   "title_en": "A hook that crashes does not block",
+   "code": "exit 2   # deliberate block, with the reason on stderr\nexit 1   # a crash: the action proceeds",
+   "code_caption": "الحارس الذي يصمد يُخفق مغلقًا",
+   "narration": "يمكن للخطّاف أن يُخفق مفتوحًا: الخطّاف الذي ينهار لا يحجب، فالحارس الذي يجب أن يصمد عليه أن يُخفق مغلقًا، بأن يلتقط أخطاءه بنفسه ويخرج برمز الحجب عن قصد. وغذّ الحرّاس بالمدخلات القبيحة: أوامر متعددة الأسطر وأسماء ملفات غريبة وسلاسل فارغة. وتفقّد السجلات، فكتابة قاعدة ليست إنفاذًا لها، واذهب وانظر هل أوقفت شيئًا فعلًا.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-the-enforcement-ladder-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التخزين المؤقت للطلبات والكلفة",
+   "title_en": "Prompt Caching and Cost",
+   "title_px": 88,
+   "byline": "القسم التالي · التخزين المؤقت للطلبات والكلفة",
+   "url": "/book/kinney/ai-development-setup/caching-and-cost/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التخزين المؤقت للطلبات والكلفة: التخزين المؤقت للطلبات والكلفة.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

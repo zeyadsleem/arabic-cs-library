@@ -1,0 +1,103 @@
+{
+ "id": "kinney/figma--getting-started",
+ "book": "kinney",
+ "title": "Getting Started (البدء)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Getting Started",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--getting-started.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-getting-started-p01",
+   "kicker": "البداية",
+   "kicker_en": "Starting",
+   "title": "مشروع جديد أو حديث",
+   "title_en": "A new or recent project",
+   "items": [
+    "تدخل فتختار مشروعًا جديدًا أو حديثًا",
+    "وكل ما ستفعله تقريبًا داخل مساحة العمل",
+    "فاعرف أين تقف قبل أن ترسم"
+   ],
+   "narration": "عند دخولك لأول مرة تُعرض عليك خيار إنشاء مشروع جديد أو اختيار مشروع حديث، ثم تدخل إلى مساحة العمل التي ستفعل فيها كل شيء تقريبًا. ومعرفة أن هذه هي المساحة كلها، وأن ما حولها لوحات وأدوات، تجعل التعلم أسرع: أنت لا تتعلم برنامجًا كبيرًا، بل تتعلم مكانًا واحدًا فيه خمسة أجزاء.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-getting-started-p02",
+   "kicker": "التنقّل",
+   "kicker_en": "Navigating",
+   "title": "التحرّك والتكبير",
+   "title_en": "Moving and zooming",
+   "items": [
+    "اضغط مفتاح المسافة واسحب للتحرّك",
+    "أو اسحب بإصبعين على لوحة اللمس",
+    "وكبّر بالأمر مع علامة الجمع أو الناقص"
+   ],
+   "narration": "في المنتصف لوحة العمل، ولها طريقتان أساسيتان: التحرّك بالضغط على مفتاح المسافة والسحب، أو بالسحب بإصبعين على لوحة اللمس؛ والتكبير والتصغير بأمر لوحة المفاتيح مع علامة الجمع أو الناقص، أو بالضغط على مفتاح الأمر أثناء التمرير، أو بالتقريب بإصبعين. وحفظ هاتين الحركتين يوفّر أكثر من أي إعداد آخر، لأنك تفعلهما مئات المرات في الجلسة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-getting-started-p03",
+   "kicker": "الأدوات",
+   "kicker_en": "Tools",
+   "title": "سبع أدوات بأسمائها",
+   "title_en": "Seven tools by their keys",
+   "code": "V  move and select\nF  frame\nR  rectangle    L  line\nO  ellipse      P  pen\nT  text         H  hand\nZ  zoom         C  comment",
+   "code_caption": "التحريك والإطار والأشكال والنص",
+   "narration": "شريط الأدوات يحمل الأدوات الأساسية: التحريك للاختيار والنقل، والإطار لإنشاء حاويات للشاشات والمكوّنات، وأدوات الأشكال من المستطيل والخط والقطع الناقص والمضلّع والقلم، وأداة النص، وأداة اليد لتحريك العرض، وأداة التكبير، وأداة التعليق للتعاون. ولكل أداة مفتاح على لوحة المفاتيح، وتعلّمها بالمفتاح أسرع من تعلّمها بالنقر.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-getting-started-p04",
+   "kicker": "اللوحات",
+   "kicker_en": "Panels",
+   "title": "طبقات على اليسار وتصميم على اليمين",
+   "title_en": "Layers left, design right",
+   "items": [
+    "اللوحة اليسرى للطبقات والأصول",
+    "واليمنى للتصميم والنموذج الأوّلي",
+    "والقائمة والملف والطبقة في الأعلى"
+   ],
+   "narration": "اللوحة اليسرى تعرض البنية الهرمية للتصميم في لوحة الطبقات، ومعها لوحة الأصول التي تضم المكوّنات والأنماط القابلة لإعادة الاستخدام. واللوحة اليمنى للتصميم والنموذج الأوّلي. وفي الأعلى قائمة البرنامج وخيارات الملف وخيارات الطبقة والحساب والمشاركة. وحين تعرف أي لوحة تفعل ماذا، يصير العثور على أي إعداد مسألة مكان لا بحث.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-getting-started-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "محاذاة الكائنات",
+   "title_en": "Aligning Objects",
+   "title_px": 88,
+   "byline": "القسم التالي · محاذاة الكائنات",
+   "url": "/book/kinney/figma/aligning-objects/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للبدء بالعمل على الكائنات نفسها، انتقل إلى محاذاة الكائنات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

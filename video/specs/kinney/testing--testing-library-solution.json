@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--testing-library-solution",
+ "book": "kinney",
+ "title": "Refactoring Our Button Test (إعادة هيكلة اختبار الزر)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Refactoring Our Button Test",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--testing-library-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-library-solution-p01",
+   "kicker": "الفعل",
+   "kicker_en": "The action",
+   "title": "نقرة كما يفعلها المستخدم",
+   "title_en": "A click the way a user makes one",
+   "code": "it('changes the text to \"Clicked!\" when clicked', async () => {\n  const button = createButton();\n\n  await userEvent.click(button);\n\n  expect(button.textContent).toBe('Clicked!');\n});",
+   "code_caption": "فعل غير متزامن يُنتظر",
+   "narration": "إعادة الهيكلة تبدأ باستخدام أداة أفعال المستخدم بدل نداء التابع على العنصر. فالنقرة تُطلب وتُنتظر، لأن الأداة تحاكي ما يفعله المستخدم فعلًا: تحرّك المؤشر وترسل الأحداث بالترتيب. والقاعدة أن تكون دالة الاختبار غير متزامنة وتنتظر الفعل، لأن إغفال الانتظار يعطي فشلًا يبدو غامضًا. والفرق بين نداء التابع والنقرة الحقيقية هو الفرق بين اختبار الواجهة واختبار الدالة. والأول يقيس ما يراه المستخدم.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-library-solution-p02",
+   "kicker": "السبب",
+   "kicker_en": "The reason",
+   "title": "لماذا الأداة لا النداء",
+   "title_en": "Why the tool, not the call",
+   "items": [
+    "النداء يتجاوز ما تفعله الواجهة",
+    "والأداة تمرّ بالأحداث كما تمرّ",
+    "فيكشف ما يخفيه النداء"
+   ],
+   "narration": "النداء المباشر على العنصر يتجاوز ما تفعله الواجهة: لا تركيز ولا تحرّك مؤشر ولا أحداث متتابعة. وأداة الأفعال تمرّ بالطريق نفسه، فتكشف ما يخفيه النداء: معالجًا يعتمد على التركيز، أو قائمة تُغلق قبل النقر. والقاعدة أن تُستخدم الأداة حين يكون التفاعل هو ما تختبره. والنداء يبقى معقولًا حين تختبر دالة صغيرة لا واجهة. والاختيار يتبع ما تريد إثباته.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-library-solution-p03",
+   "kicker": "التصيير",
+   "kicker_en": "Rendering",
+   "title": "إلى الصفحة ثم البحث بالدور",
+   "title_en": "Into the page, then find by role",
+   "code": "it('changes the text when clicked', async () => {\n  document.body.appendChild(createButton());\n  const button = screen.getByRole('button', { name: 'Click Me' });\n\n  await userEvent.click(button);\n\n  expect(button.textContent).toBe('Clicked!');\n});",
+   "code_caption": "العنصر يُضاف ثم يُبحث عنه",
+   "narration": "الخطوة التالية أن يُضاف الزر إلى الصفحة ثم يُبحث عنه بالدور والاسم، لا بالمتغيّر الذي أنشأناه. والقاعدة أن يُبحث كما يبحث المستخدم: بالدور والنصّ الظاهر. فهذا يختبر أن الزر مُعلَن كزر وأن اسمه مقروء. والاختبار يصير أقرب إلى التجربة الحقيقية. وهو أيضًا أقل ارتباطًا بالتنفيذ. والبحث بالدور يبقى صالحًا بعد إعادة الهيكلة.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-library-solution-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The payoff",
+   "title": "اختبارات قديمة تصير زائدة",
+   "title_en": "Tests that become redundant",
+   "items": [
+    "فحص النوع صار مضمّنًا في البحث",
+    "وفحص التسمية أيضًا",
+    "فيمكن حذف اختبارين سابقين"
+   ],
+   "narration": "الأثر الجانبي أن اختبارًا كان يفحص أن الزر يحمل التسمية الصحيحة صار عتيقًا، لأن البحث بالدور والاسم يتضمّنه. وكذلك اختبار كان يفحص نوع العنصر. والقاعدة أن تُحذف الاختبارات التي صار مضمونها مضمَّنًا في اختبار آخر، لأن التكرار يبطئ المجموعة ويوهم بالتغطية. والمجموعة الأصغر الأوضح أفضل من الأكبر المتراكمة. والتنظيف جزء من إعادة الهيكلة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-testing-library-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار الوعود",
+   "title_en": "Testing Promises",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار الوعود",
+   "url": "/book/kinney/testing/testing-promises/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي اختبار الوعود: اختبار الوعود.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

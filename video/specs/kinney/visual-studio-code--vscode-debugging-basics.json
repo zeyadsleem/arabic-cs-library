@@ -1,0 +1,103 @@
+{
+ "id": "kinney/visual-studio-code--vscode-debugging-basics",
+ "book": "kinney",
+ "title": "Debugging Basics (أساسيات التصحيح)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Debugging Basics",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-debugging-basics.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-debugging-basics-p01",
+   "kicker": "الأدوات",
+   "kicker_en": "The tools",
+   "title": "أربع قدرات",
+   "title_en": "Four capabilities",
+   "items": [
+    "نقاط توقّف على أسطر تختارها",
+    "وفحص المتغيّرات ومكدّسات الاستدعاء",
+    "والتنقّل سطرًا بسطر"
+   ],
+   "narration": "المنقّح يوفّر أربع قدرات: نقاط توقّف تضعها على أسطر تختارها فيتوقّف التنفيذ عندها، وفحص للمتغيّرات ومكدّسات الاستدعاء وتقييم التعبيرات أثناء التوقّف، وتنقّل سطرًا بسطر بين الدوال، وتغيير للمتغيّرات أثناء التشغيل. والقاعدة أن تُستخدم النقاط لتحصيل الحالة لا للتخمين. والفحص هو ما يجعل التوقّف مفيدًا. والتنقّل يكشف المسار الذي سلكه المنطق فعلًا. والقراءة هنا تحلّ محلّ الظنّ.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-debugging-basics-p02",
+   "kicker": "التوقّف",
+   "kicker_en": "The breakpoint",
+   "title": "توقّف حيث يهمّ",
+   "title_en": "Stop where it matters",
+   "items": [
+    "ضع النقطة على السطر المشكوك فيه",
+    "ثم اقرأ الحالة عند الوصول",
+    "فترى القيم قبل الخطوة التالية"
+   ],
+   "narration": "نقطة التوقّف تجعل التنفيذ يتوقّف عند سطر تختاره، فترى الحالة قبل أن تُنفَّذ الخطوة التالية. والقاعدة أن تُوضع النقطة قبل موضع الشكّ لا بعده، لأن القراءة بعد التنفيذ تعطيك نتيجة لا سببًا. والتوقّف في مكان قريب من الحدّ يضيّق الاحتمالات سريعًا. وتعدد النقاط يسمح بتتبّع مسار كامل. والقراءة في اللحظة الصحيحة هي الفرق.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-debugging-basics-p03",
+   "kicker": "التنقّل",
+   "kicker_en": "Stepping",
+   "title": "داخل الدالة أم فوقها",
+   "title_en": "Into a call or over it",
+   "items": [
+    "الفوق ينفّذ الاستدعاء كاملًا",
+    "والداخل يدخل إلى الدالة",
+    "والخروج يعيدك إلى المستدعي"
+   ],
+   "narration": "التنقّل له ثلاثة أشكال: تنفيذ السطر مع الاستدعاء كاملًا، أو الدخول إلى الدالة المطلوبة، أو الخروج منها إلى مستدعيها. والقاعدة أن يُختار الشكل بحسب موضع الشكّ: أدخل إن كان العطل داخل الدالة، وامضِ فوقها إن كنت تثق بها. والخروج يوفّر وقتًا في دالة عميقة. والاختيار الخاطئ يجعل التتبّع طويلًا بلا فائدة. والمسار الصحيح يظهر بسرعة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-debugging-basics-p04",
+   "kicker": "التهيئة",
+   "kicker_en": "The config",
+   "title": "ملف بسيط يكفي",
+   "title_en": "A simple file is enough",
+   "code": "{\n  \"version\": \"0.2.0\",\n  \"configurations\": [\n    {\n      \"type\": \"node\",\n      \"request\": \"launch\",\n      \"name\": \"Launch Program\",\n      \"skipFiles\": [\"<node_internals>/**\"],\n      \"args\": [\"${workspaceFolder}/index.js\"]\n    }\n  ]\n}",
+   "code_caption": "نوع وطلب وملف",
+   "narration": "البداية ملف تشغيل بسيط: نوع المنقّح، وطلب تشغيل، واسم يظهر في القائمة، وقائمة ملفات تُتجاوز، ووسائط للبرنامج. والقاعدة أن تُتجاوز ملفات المكتبة القياسية، لأن الدخول إليها يستهلك الجلسة بلا فائدة. والوسائط تشير إلى ملف البداية في مجلد المشروع. وهذا أقلّ ما تحتاجه لتبدأ. والزيادة بعد ذلك بحسب الحاجة. والبساطة تجعل الخطأ سهل التحديد.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-vscode-debugging-basics-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ملف launch.json",
+   "title_en": "launch.json",
+   "title_px": 88,
+   "byline": "القسم التالي · ملف launch.json",
+   "url": "/book/kinney/visual-studio-code/launch-config/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ملف launch.json: ملف launch.json.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

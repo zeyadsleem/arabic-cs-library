@@ -1,0 +1,90 @@
+{
+ "id": "kinney/visual-studio-code--compound-tasks-vscode",
+ "book": "kinney",
+ "title": "Compound Tasks (المهام المركّبة)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--compound-tasks-vscode.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--compound-tasks-vscode-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "مهمة تشغّل مهام",
+   "title_en": "A task that runs tasks",
+   "items": [
+    "مهام متعددة بالتتابع",
+    "بتعريف واحد",
+    "لتنسيق مسار معقّد"
+   ],
+   "narration": "المهام المركّبة تتيح تشغيل مهام متعددة في تسلسل واحد، وتفيد في تنسيق مسارات عمل معقدة. فبدلًا من أن تختار مهمة ثم أخرى بيدك، تعرّف مهمة واحدة تجمعهما، وتشغّلها باختيار واحد.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--compound-tasks-vscode-p02",
+   "kicker": "التعريف",
+   "kicker_en": "Defining it",
+   "title": "اعتمد على غيرك",
+   "title_en": "Depend on the others",
+   "items": [
+    "قائمة اعتماد",
+    "وأمر يحدّد الترتيب",
+    "فتُشغَّل بترتيبها"
+   ],
+   "narration": "التعريف بسيط: تعطي المهمة قائمة اعتماد، وأمرًا يحدّد الترتيب، فتُشغَّل المهام المعتمدة بترتيبها ثم تُشغَّل المهمة الجامعة. وبدون أمر الترتيب قد تعمل بالتوازي، وهذا ما تريده أحيانًا وما لا تريده غالبًا.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--compound-tasks-vscode-p03",
+   "kicker": "الفائدة",
+   "kicker_en": "The payoff",
+   "title": "مسار بخطوة واحدة",
+   "title_en": "One step, one path",
+   "items": [
+    "تحضير ثم بناء ثم اختبار",
+    "كلها باختيار واحد",
+    "وتقرأ المخرَج في مكان واحد"
+   ],
+   "narration": "الفائدة أن مسارك يصير خطوة واحدة: تحضير، ثم بناء، ثم اختبار، باختيار واحد، والمخرَج كله في طرفية واحدة. وحين يتكرّر المسار كل يوم، صار عندك أمر تشغيل لا قائمة أوامر تحفظها.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--compound-tasks-vscode-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مطابِقات المشكلات المدمجة",
+   "title_en": "Built-in Problem Matchers",
+   "title_px": 88,
+   "byline": "القسم التالي · مطابِقات المشكلات المدمجة",
+   "url": "/book/kinney/visual-studio-code/built-in-problem-matchers/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى مطابِقات المشكلات المدمجة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

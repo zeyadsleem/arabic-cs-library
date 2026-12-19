@@ -1,0 +1,103 @@
+{
+ "id": "kinney/storybook--adding-variants",
+ "book": "kinney",
+ "title": "Adding Variants to a Story (إضافة متغيّرات إلى قصة)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Adding Variants to a Story",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--adding-variants.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-variants-p01",
+   "kicker": "المفهوم",
+   "kicker_en": "The concept",
+   "title": "أزرار ليست كلها سواء",
+   "title_en": "Buttons are not all the same",
+   "items": [
+    "الأساسي والثانوي أشهر مُبدّلين",
+    "والمدمِّر والمعطّل أمثلة أخرى",
+    "والمُبدّل نوع لا لون"
+   ],
+   "narration": "هناك أنواع كثيرة من الأزرار في العالم، ونسمّيها هنا المُبدّلات. وأشهرها فكرة وجود أزرار أساسية وأزرار ثانوية، ومن الأمثلة الإضافية الأزرار المدمِّرة والأزرار المعطّلة. والقاعدة أن يُقرأ المُبدّل على أنه قرار دلالي لا لون، لأن الزر المدمِّر يعني فعلًا لا يمكن التراجع عنه. وهذا المعنى هو ما يجب أن يصل إلى المستخدم قبل الشكل. واللون يتبع المعنى لا العكس.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-variants-p02",
+   "kicker": "التسمية",
+   "kicker_en": "Naming",
+   "title": "اسم واحد وقيم كثيرة",
+   "title_en": "One name, many values",
+   "items": [
+    "الخاصية هي الطريقة الشائعة بفارق كبير",
+    "والاسم يختلف بين الأنظمة",
+    "والقيم هي ما يهمّ المستهلك"
+   ],
+   "narration": "الطريقة الأكثر شيوعًا بفارق كبير هي توفير خاصية يمرّرها مستهلك المكوّن. أما اسمها فمتروك لك: بعض الأنظمة تسمّيها المظهر، وبعضها النوع، وبعضها المُبدّل. والقاعدة أن تختار اسمًا واحدًا وتلتزم به، لأن تغييره لاحقًا يكلّف كل من يستخدم المكوّن. والقيم نفسها أقرب بين الأنظمة مما تبدو: أساسي وثانوي ومدمِّر تتكرّر بأسماء مختلفة. والاختيار هنا قرار توثيق.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-variants-p03",
+   "kicker": "النوع",
+   "kicker_en": "The type",
+   "title": "نوع ضيّق على الخاصية",
+   "title_en": "A narrow union on the prop",
+   "code": "type ButtonProps = ComponentProps<'button'> & {\n  variant?: 'primary' | 'secondary' | 'destructive';\n};\n\nexport const Button = ({ variant = 'primary', ...props }: ButtonProps) => {\n  return <button className={styles[variant]} {...props} />;\n};",
+   "code_caption": "اتحاد حرفي وافتراضي",
+   "narration": "التنفيذ يبدأ من خصائص الزر الأصلية ثم يضيف خاصية مُبدّل باتحاد حرفي ضيّق. وهذا يعطي خطأً في التحرير إن مرّر أحدهم قيمة غير موجودة، بدل أن يظهر زر بلا نمط في الصفحة. والقاعدة أن تُحدَّد القيم تحديدًا ضيقًا في النوع لا في التوثيق فقط. والقيمة الافتراضية تُوضع في التفكيك فيعمل الزر بلا خاصية. والنمط يُقرأ من خريطة واحدة.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-variants-p04",
+   "kicker": "المنطقية",
+   "kicker_en": "Booleans",
+   "title": "خاصية لكل مُبدّل",
+   "title_en": "A prop per variant",
+   "items": [
+    "زر أساسي وزر ثانوي كخاصيتين",
+    "وقد تُمرَّر الاثنتان معًا",
+    "فلا شيء يمنع التعارض"
+   ],
+   "narration": "البديل هو خاصية منطقية لكل مُبدّل: زر أساسي وزر ثانوي، وهكذا. وهو مقروء في القصص لكنه يفتح بابًا للتعارض، إذ لا شيء يمنع تمرير الاثنتين معًا فيصير الزر في حالتين. والقاعدة أن يُفضَّل الاتحاد الحرفي حين تكون القيم متعارضة بطبيعتها، لأن النوع يمنع ما لا معنى له. والمنطقية تبقى معقولة حين تكون الخصائص مستقلة فعلًا. والفرق بين الحالتين هو ما يحسم الاختيار.",
+   "reveal_at": "auto",
+   "duration": 29.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-adding-variants-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة أدوات تحكم إلى قصة",
+   "title_en": "Adding Controls to a Story",
+   "title_px": 88,
+   "byline": "القسم التالي · إضافة أدوات تحكم إلى قصة",
+   "url": "/book/kinney/storybook/controls/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إضافة أدوات تحكم إلى قصة: إضافة أدوات تحكم إلى قصة.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

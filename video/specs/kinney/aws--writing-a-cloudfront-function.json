@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--writing-a-cloudfront-function",
+ "book": "kinney",
+ "title": "Writing a CloudFront Function (كتابة دالة CloudFront)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Writing a CloudFront Function",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--writing-a-cloudfront-function.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-writing-a-cloudfront-function-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "شيفرة بدل ملف إعدادات",
+   "title_en": "Code instead of a config file",
+   "items": [
+    "دوال خفيفة تعمل على كل مواقع الحافة",
+    "عند كل طلب على حدة",
+    "فمنطق ديناميكي لا تحتمله ملفات الإعداد"
+   ],
+   "narration": "تمنحك هذه الدوال طريقة لتشغيل شيفرة خفيفة على مواقع الحافة جميعها، أكثر من مئتي موقع، عند كل طلب على حدة. وإن سبق أن كتبت ملف إعدادات فيه عمليات إعادة توجيه وإعادة كتابة فأنت تفهم حالة الاستخدام. والفرق أنك تكتب شيفرة حقيقية، فتصير قادرًا على منطق ديناميكي لا تحتمله ملفات الإعداد الثابتة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-writing-a-cloudfront-function-p02",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "لا شبكة ولا ملفات",
+   "title_en": "No network, no files",
+   "items": [
+    "لا تستطيع إجراء طلبات شبكة",
+    "ولا قراءة ملفات",
+    "فكل ما تحتاجه يجب أن يكون في الشيفرة"
+   ],
+   "narration": "قت التشغيل ليس وقت التشغيل الذي تعرفه: لا وصول إلى الشبكة، فلا تستطيع إجراء طلبات، ولا وصول إلى نظام الملفات، فلا وجود لوحدة الملفات. وهذا يحدّد ما تصلح له الدالة: تعديل طلب أو استجابة، لا استدعاء خدمة أخرى ولا قراءة بيانات. فكل ما تحتاجه يجب أن يكون في الشيفرة نفسها.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-writing-a-cloudfront-function-p03",
+   "kicker": "التوقيع",
+   "kicker_en": "Signature",
+   "title": "تأخذ الطلب وتُرجع طلبًا أو استجابة",
+   "title_en": "Take the request, return a request or a response",
+   "code": "function handler(event) {\n  var request = event.request;\n  if (request.uri.endsWith('/')) {\n    request.uri += 'index.html';\n  } else if (!request.uri.includes('.')) {\n    request.uri += '/index.html';\n  }\n  return request;\n}",
+   "code_caption": "دالة تُعيد كتابة المسار إلى مستند الفهرسة",
+   "narration": "توقيع الدالة بسيط: تأخذ الحدث، وفيه سياق التوزيع والطلب، وتُرجع طلبًا معدّلًا أو استجابة كاملة. فإن أرجعت طلبًا مضى إلى الذاكرة المؤقتة، وإن أرجعت استجابة انتهى الطلب عندك. وهذا هو الفرق بين إعادة كتابة وإعادة توجيه: الأولى تُغيّر ما يُطلب، والثانية تردّ على المستخدم بعنوان جديد.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-writing-a-cloudfront-function-p04",
+   "kicker": "المسار",
+   "kicker_en": "Rewriting",
+   "title": "مستند الفهرسة لكل مسار",
+   "title_en": "An index document for every path",
+   "items": [
+    "المسار المنتهي بشرطة مائلة يضيف المستند",
+    "والمسار بلا نقطة يُعامل كمسار تطبيق",
+    "فيعمل التوجيه دون أخطاء غياب"
+   ],
+   "narration": "إعادة كتابة المسار هي أشهر استخدام: المسار المنتهي بشرطة مائلة يحصل على مستند الفهرسة، والمسار الذي لا يحتوي نقطة يُعامل كمسار داخل تطبيق ثم يحصل على المستند نفسه. وبذلك يعمل توجيه تطبيق الصفحة الواحدة دون أخطاء غياب. ثم تختبر الدالة وتنشرها وتربطها بالتوزيع قبل أن تعتمد عليها.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-writing-a-cloudfront-function-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كتابة دالة Lambda@Edge",
+   "title_en": "Writing a Lambda@Edge Function",
+   "title_px": 88,
+   "byline": "القسم التالي · كتابة دالة Lambda@Edge",
+   "url": "/book/kinney/aws/writing-a-lambda-at-edge-function/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي كتابة دالة أثقل: كتابة دالة Lambda@Edge.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

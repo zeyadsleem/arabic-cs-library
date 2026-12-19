@@ -1,0 +1,106 @@
+{
+ "id": "kinney/visual-studio-code--vscode-editor-layout",
+ "book": "kinney",
+ "title": "Editor Layout (تنسيق المحرّر)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-editor-layout.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-editor-layout-p01",
+   "kicker": "المكوّنات",
+   "kicker_en": "The parts",
+   "title": "أجزاء النافذة",
+   "title_en": "The parts of the window",
+   "items": [
+    "شريط جانبي",
+    "ومحرّر في الوسط",
+    "ولوحة في الأسفل"
+   ],
+   "narration": "نافذة المحرّر أجزاء معروفة: شريط جانبي للملفات والبحث، ومحرّر في الوسط، ولوحة في الأسفل للمخرجات، وشريط حالة أسفلها. ومعرفتها تجعل التخطيط قرارًا لا اكتشافًا، فتعرف أي جزء تضيفه وأي جزء تطويه.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-editor-layout-p02",
+   "kicker": "التخطيط",
+   "kicker_en": "Layout",
+   "title": "غيّر ما يزعجك",
+   "title_en": "Change what bothers you",
+   "items": [
+    "انقل الأجزاء",
+    "وأخفِ ما لا تستخدم",
+    "فالمساحة لك"
+   ],
+   "narration": "كل جزء يمكن نقله أو إخفاؤه: الشريط الجانبي إلى اليمين، واللوحة إلى الجانب، والشريط الذي لا تستخدمه مطويًّا. والقاعدة أن تخفي ما لا تستخدمه فعلًا، لأن كل جزء ظاهر يسرق مساحة من الشيفرة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-editor-layout-p03",
+   "kicker": "العمل",
+   "kicker_en": "Working",
+   "title": "تخطيط لكل مهمة",
+   "title_en": "A layout per task",
+   "items": [
+    "مساحة للقراءة",
+    "وأخرى للمقارنة",
+    "فتتغيّر بحسب العمل"
+   ],
+   "narration": "ثمة تخطيطات لكل نوع عمل: مساحة واسعة للقراءة، وعمودان للمقارنة، ولوحة مفتوحة للتنقيح. والمكسب أنك تحفظ أكثر من تخطيط وتنتقل بينها، بدلًا من أن تعمل دائمًا في مساحة وسط لا تناسب شيئًا.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-editor-layout-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "مساحة تُخدم عملك",
+   "title_en": "A space that serves the work",
+   "items": [
+    "أقل تشتيت",
+    "وأكثر شيفرة ظاهرة",
+    "فالمحرّر يصير أداتك"
+   ],
+   "narration": "الأثر أن المحرّر يصير مساحة تخدم عملك لا مساحة تتعامل معها: أقل تشتيت، وأكثر شيفرة ظاهرة. وهذا ما يفرق بين من يعمل في إعداد افتراضي سنوات ومن يضبطه مرة، لأن الإعداد الجيد يوفّر مساحة في كل دقيقة.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--vscode-editor-layout-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لوحة الأوامر",
+   "title_en": "The Command Palette",
+   "title_px": 88,
+   "byline": "القسم التالي · لوحة الأوامر",
+   "url": "/book/kinney/visual-studio-code/vscode-command-palette/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى لوحة الأوامر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

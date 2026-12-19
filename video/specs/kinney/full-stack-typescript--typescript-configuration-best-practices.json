@@ -1,0 +1,103 @@
+{
+ "id": "kinney/full-stack-typescript--typescript-configuration-best-practices",
+ "book": "kinney",
+ "title": "TypeScript Configuration Best Practices (أفضل ممارسات تكوين TypeScript)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "TypeScript Configuration Best Practices",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--typescript-configuration-best-practices.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-typescript-configuration-best-practices-p01",
+   "kicker": "الصرامة",
+   "kicker_en": "Strict",
+   "title": "خيار واحد يجمع عدة خيارات",
+   "title_en": "One flag, several checks",
+   "code": "{\n  \"compilerOptions\": {\n    \"strict\": true,\n    \"noImplicitAny\": true,\n    \"strictNullChecks\": true,\n    \"strictPropertyInitialization\": true,\n    \"exactOptionalPropertyTypes\": true\n  }\n}",
+   "code_caption": "الوضع الصارم ومعه إعلان صريح",
+   "narration": "الوضع الصارم ليس خيارًا واحدًا بل مجموعة خيارات مترابطة تُحكم فحص الأنواع: منع النوع الضمني، وفحص القيم الفارغة، وفحص استدعاء الدوال، وتهيئة خصائص الأصناف. وكتابتها صراحةً مع الوضع الصارم تبدو تكرارًا، لكنها تحفظ إعدادك إن عطّلت الوضع الصارم يومًا، وتجعل ما تعتمد عليه ظاهرًا لا مخفيًا في خيار واحد.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-typescript-configuration-best-practices-p02",
+   "kicker": "النوع الضمني",
+   "kicker_en": "Implicit",
+   "title": "لا نوع بديل صامت",
+   "title_en": "No silent fallback type",
+   "items": [
+    "إن نسيت نوعًا لا يُفترض نوع بديل",
+    "بل يُطلب منك تحديده",
+    "أو يُستنتج من الاستخدام"
+   ],
+   "narration": "منع النوع الضمني يلغي النوع البديل الصامت: إذا نسيت تحديد نوع متغيّر أو وسيط دالة، لا يفترض المترجم نوعًا عامًّا يمرّ، بل يطلب منك تحديده أو يستنتج نوعًا مناسبًا من الاستخدام. والمكسب أنك على وعي دائم بالأنواع التي تعمل بها، وأن حالات عدم التطابق الخفية تظهر في الترجمة لا في وقت التشغيل.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-typescript-configuration-best-practices-p03",
+   "kicker": "الفارغ",
+   "kicker_en": "Null",
+   "title": "الفارغ يُعلَن صراحة",
+   "title_en": "The empty value must be declared",
+   "items": [
+    "يجعل الفارغ والمجهول نوعين مستقلين",
+    "فلا يتسلّلا إلى كل نوع",
+    "ويُكتب احتمال الغياب صراحةً"
+   ],
+   "narration": "فحص القيم الفارغة يجعل الفارغ والمجهول نوعين مستقلين بدل أن يتسلّلا إلى كل نوع. فإن كان يمكن للقيمة أن تكون فارغة وجب أن تُعلن ذلك في نوعها. وأكثر أخطاء التشغيل في هذه اللغة مصدره التعامل غير المعالج مع قيمة فارغة، وهذا الخيار يجبرك على الإقرار باحتمالها أو باستحالتها. وهو من أعلى الخيارات مردودًا.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-typescript-configuration-best-practices-p04",
+   "kicker": "الحالة",
+   "kicker_en": "Casing",
+   "title": "يعمل عندي ولا يعمل هناك",
+   "title_en": "Works here, not there",
+   "items": [
+    "افرض تطابق حالة الأحرف في المسارات",
+    "مع اسم الملف على القرص",
+    "فتختفي مشكلة الأنظمة الحسّاسة"
+   ],
+   "narration": "فرض تطابق حالة الأحرف في أسماء الملفات يمنع أشهر مفاجأة عند النشر: أن يعمل الاستيراد على نظام غير حسّاس لحالة الأحرف ويفشل على نظام حسّاس. فالخيار يجعل حالة الأحرف في المسار مطابقة لاسم الملف على القرص. وثمنه صفر تقريبًا، ومكسبه أنه يمسك الخطأ على جهازك لا على الخادم.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-typescript-configuration-best-practices-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نزع الأنواع",
+   "title_en": "Type Stripping",
+   "title_px": 88,
+   "byline": "القسم التالي · نزع الأنواع",
+   "url": "/book/kinney/full-stack-typescript/type-stripping/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى تشغيل الشيفرة بلا خطوة بناء، انتقل إلى نزع الأنواع.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

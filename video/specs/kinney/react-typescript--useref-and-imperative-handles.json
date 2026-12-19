@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--useref-and-imperative-handles",
+ "book": "kinney",
+ "title": "useRef and Imperative Handles (`useRef` والمقابض الإجرائية)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "useRef and Imperative Handles",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--useref-and-imperative-handles.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-useref-and-imperative-handles-p01",
+   "kicker": "متى",
+   "kicker_en": "When",
+   "title": "حين لا يكفي النموذج التصريحي",
+   "title_en": "When the declarative model is not enough",
+   "items": [
+    "تركيز حقل أو قياس عقدة",
+    "أو استدعاء تابع في مكتبة خارجية",
+    "فهذه حالات المراجع"
+   ],
+   "narration": "أحيانًا لا يكفي النموذج التصريحي تمامًا: تحتاج تركيز حقل بشكل إجرائي، أو قياس عقدة، أو استدعاء تابع في مكتبة طرف ثالث. وهنا تأتي المراجع كمخرج إلى الوصول المباشر. والقيمة أن تعرف متى تخرج عن النمط: الخروج في موضعه الصحيح يبسّط، والخروج في غيره يهدم ما يفعله النموذج لك.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-useref-and-imperative-handles-p02",
+   "kicker": "الملعب",
+   "kicker_en": "Playground",
+   "title": "نوع المرجع من نوع عنصره",
+   "title_en": "The ref type from its element",
+   "code": "const inputRef = useRef<HTMLInputElement>(null);\n\nuseEffect(() => {\n  inputRef.current?.focus(); // may be null\n}, []);\n\nreturn <input ref={inputRef} />;",
+   "code_caption": "مرجع مكتوب النوع وفحص الغياب",
+   "narration": "أساس الاستخدام أن يُكتب نوع المرجع من نوع العنصر، وأن تُعامل القيمة كأنها قد تكون غائبة. فتصير كل قراءة مشروطة بفحص، وهذا صحيح لأن المرجع يُملأ بعد التصيير لا قبله. والقاعدة أن لا تُسكَت هذه الحالة بعلامة تعجّب: الغياب ممكن فعلًا في أول تصيير، والفحص هو ما يمنع خطأً حقيقيًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-useref-and-imperative-handles-p03",
+   "kicker": "الاستدعاء",
+   "kicker_en": "Callback",
+   "title": "دالة تستقبل العقدة",
+   "title_en": "A function that receives the node",
+   "code": "// callback ref: called with the node on mount\n// and with null on unmount",
+   "code_caption": "دالة تُستدعى بالعقدة",
+   "narration": "مرجع الاستدعاء بديل أحيانًا أفضل: دالة تُستدعى بالعقدة عند التركيب وبالغياب عند الإزالة. فيسمح لك بأن تعمل شيئًا عند لحظة التوفّر، بلا أثر إضافي. ويتفوّق حين تحتاج قياسًا فور التوفّر أو حين تريد ربطًا في مكتبة خارجية. والقاعدة أن تختاره حين يكون الحدث هو المطلوب، وأن تختار المرجع العادي حين تحتاج القيمة في وقت لاحق.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-useref-and-imperative-handles-p04",
+   "kicker": "المقبض",
+   "kicker_en": "Handle",
+   "title": "واجهة إجرائية صغيرة",
+   "title_en": "A small imperative surface",
+   "code": "useImperativeHandle(ref, () => ({\n  focus: () => inputRef.current?.focus(),\n  clear: () => { if (inputRef.current) inputRef.current.value = ''; },\n}), []);",
+   "code_caption": "دالتان مكشوفتان للأب",
+   "narration": "المقبض الإجرائي واجهة صغيرة يكشفها المكوّن لأبيه: تركيز ومسح مثلًا. فبدل أن يُمرَّر المرجع الخام وتُكشف كل خصائص العنصر، تُكشف دالتان فقط. وهذا يقلّل ما يعتمد عليه الأب، ويسمح بتغيير الداخل بلا كسر. والقاعدة أن تكشف أقل ما يكفي: الواجهة الصغيرة عقد سهل الصيانة، والمرجع الخام عقد على كل شيء.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-useref-and-imperative-handles-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "displayName",
+   "title_en": "forwardRef, memo, and displayName",
+   "title_px": 88,
+   "byline": "القسم التالي · forwardRef و memo و displayName",
+   "url": "/book/kinney/react-typescript/forwardref-memo-and-displayname/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتفصيل في تمرير المراجع وحفظ المكوّنات، انتقل إلى قسم تمرير المراجع.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

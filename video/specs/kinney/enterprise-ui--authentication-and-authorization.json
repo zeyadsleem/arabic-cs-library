@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--authentication-and-authorization",
+ "book": "kinney",
+ "title": "Authentication, Authorization, and Multi-Tenancy (المصادقة والتخويل وتعدّد المستأجرين)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--authentication-and-authorization.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--authentication-and-authorization-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "من أنت وماذا تفعل",
+   "title_en": "Who you are, what you may do",
+   "items": [
+    "المصادقة تجيب من أنت",
+    "والتخويل يجيب ماذا تفعل",
+    "وخلطهما أصل معظم الثغرات"
+   ],
+   "narration": "المصادقة والتخويل وتعدّد المستأجرين ثلاث مشكلات تنزع فرق الواجهات الأمامية في المؤسسات إلى الخلط بينها. المصادقة تجيب من أنت، والتخويل يجيب بما يمكنك فعله، وهما هَمّان مختلفان جوهريًا، وخلطهما هو السبيل الذي تنتهي به صلاحية في الواجهة إلى ثغرة في الخادم.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--authentication-and-authorization-p02",
+   "kicker": "البروتوكولات",
+   "kicker_en": "The protocols",
+   "title": "ثلاثة لا تُتبادل",
+   "title_en": "Three, not interchangeable",
+   "items": [
+    "بروتوكول للدخول الموحّد",
+    "وبروتوكول للتفويض",
+    "وطبقة هوية فوقه"
+   ],
+   "narration": "تهيمن ثلاثة بروتوكولات على الهوية المؤسسية وهي غير قابلة للتبادل: أساس الدخول الموحّد التقليدي، وبروتوكول التفويض الذي يمنح تطبيقك وصولًا محدودًا إلى موارد المستخدم، وطبقة الهوية المبنية فوقه التي تعطيك بيانات المستخدم الموثّقة. وللتطبيقات في المتصفّح المسار المعياري هو مسار رمز التخويل مع مفتاح إثبات التبادل.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--authentication-and-authorization-p03",
+   "kicker": "الرموز",
+   "kicker_en": "The tokens",
+   "title": "لا في مخزن المتصفّح",
+   "title_en": "Not in browser storage",
+   "items": [
+    "مخزن المتصفّح متاح لكل شيفرة",
+    "والنمط الحديث خادم وسيط",
+    "والمتصفّح يحمل ملف جلسة فقط"
+   ],
+   "narration": "تواجه تطبيقات الصفحة الواحدة توتّرًا: تحتاج رموزًا لاستدعاء الواجهات، لكنها تعمل كاملة في المتصفّح حيث أي شيفرة تستطيع قراءة ما تخزّنه. وقد انتقلت الصناعة بعيدًا عن تخزين الرموز في مخزن المتصفّح، والنمط الحديث خادم وسيط يحتفظ بالرموز عنده ويمنح المتصفّح ملف تعريف ارتباط جلسة فقط، مع حماية من الطلبات العابرة للمواقع.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--authentication-and-authorization-p04",
+   "kicker": "التخويل",
+   "kicker_en": "Authorization",
+   "title": "اختر النموذج على قدر التعقيد",
+   "title_en": "Match the model to the complexity",
+   "items": [
+    "أدوار للبداية",
+    "وخصائص حين يعتمد القرار على السياق",
+    "وعلاقات حين يصير مخططًا"
+   ],
+   "narration": "في التخويل ابدأ بالأدوار: مستخدم إلى دور إلى صلاحيات، وهي نقطة البداية الأشهر وتكفي تطبيقات كثيرة. وحين يعتمد القرار على خصائص المستخدم والمورد والبيئة فالنموذج القائم على الخصائص، وحين تصير العلاقات معقّدة فالنموذج القائم على العلاقات كمخطط. وأيًّا كان النموذج، فالتخويل في الواجهة لتحسين التجربة وطبقة دفاع ثانية، لا حدّ أمني.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--authentication-and-authorization-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أمن الواجهة الأمامية وسلامة سلسلة التوريد",
+   "title_en": "Frontend Security and Supply Chain Safety",
+   "title_px": 88,
+   "byline": "القسم التالي · أمن الواجهة الأمامية وسلامة سلسلة التوريد",
+   "url": "/book/kinney/enterprise-ui/frontend-security/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أمن الواجهة الأمامية وسلامة سلسلة التوريد.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

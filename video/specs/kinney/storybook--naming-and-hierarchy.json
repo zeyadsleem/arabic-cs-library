@@ -1,0 +1,103 @@
+{
+ "id": "kinney/storybook--naming-and-hierarchy",
+ "book": "kinney",
+ "title": "Organizing Stories and Documentation (تنظيم القصص والتوثيق)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Organizing Stories and Documentation",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--naming-and-hierarchy.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-naming-and-hierarchy-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "شريط جانبي غير منظّم",
+   "title_en": "A sidebar that grew wild",
+   "items": [
+    "كل قصة جديدة تُضاف حيث اتفق",
+    "فيصير الشريط قائمة طويلة",
+    "والبحث فيه يصير عملًا"
+   ],
+   "narration": "إن نظرت إلى الشريط الجانبي فهو صار غير منظّم قليلًا، لأن كل قصة أُضيفت حيث اتفق. والقاعدة أن يُنظَّم الشريط قبل أن يطول، لأن إعادة التسمية تصير أغلى مع كل قصة جديدة. والتنظيم هنا مجاني تقريبًا: الأداة تبني التسلسل من الاسم نفسه. والاسم هو البنية، لا إعدادًا منفصلًا. وهذا يجعل الترتيب قرارًا يُتخذ عند الكتابة لا بعدها.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-naming-and-hierarchy-p02",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "اسم بمسار",
+   "title_en": "A name with a path",
+   "code": "<Meta title=\"Tokens/Colors\" />",
+   "code_caption": "الشرطة المائلة تصنع قسمًا",
+   "narration": "الأداة تستخدم طريقة تسمية المكوّن لتكوين تسلسل هرمي: اسم فيه شرطة مائلة يضع القصة تحت قسم. فقسم الرموز يحوي الألوان، وقسم المكوّنات يحوي الأزرار. والقاعدة أن تُختار أسماء الأقسام مرة واحدة وتُلتزم، لأن قسمًا جديدًا لكل قصة يُعيد الفوضى. والتغيير في ملف واحد لا في الإعداد. والقارئ يجد ما يبحث عنه بالمسار لا بالتصفّح. والتسمية هنا عمل تصميمي.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-naming-and-hierarchy-p03",
+   "kicker": "التطبيق",
+   "kicker_en": "Applying",
+   "title": "تعديل الأسماء القائمة",
+   "title_en": "Renaming what exists",
+   "items": [
+    "غيّر عنوان القصة في ملفها",
+    "وأعد التسمية على دفعة واحدة",
+    "فالترتيب يظهر في الشريط فورًا"
+   ],
+   "narration": "التطبيق عملي: تُعدَّل عناوين القصص القائمة في ملفاتها، ويُعاد التسمية على دفعة واحدة، فيظهر الترتيب في الشريط فورًا. والقاعدة أن تُنظَّم كل القصص في جلسة واحدة، لأن ترتيب نصفها يجعل الشريط أسوأ من قبل. والعمل صغير لأنه تعديل نصّي لا إعادة كتابة. والنتيجة أن الفريق يتكلّم عن مسارات لا عن ملفات. والمسارات تبقى صالحة مع نمو المشروع.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-naming-and-hierarchy-p04",
+   "kicker": "الفائدة",
+   "kicker_en": "The payoff",
+   "title": "توثيق يتبع القصص",
+   "title_en": "Docs that follow the stories",
+   "items": [
+    "الصفحات تُرتَّب بالمسار نفسه",
+    "فالتوثيق بجوار ما يوثّقه",
+    "والقارئ ينتقل في اتجاه واحد"
+   ],
+   "narration": "الفائدة الأكبر أن صفحات التوثيق تُرتَّب بالمسار نفسه، فتصير بجوار ما توثّقه. والقاعدة أن تُعطى صفحات التوثيق أقسامًا مطابقة لأقسام القصص، لأن مسارين مختلفين يفصلان ما يجب أن يُقرأ معًا. والقارئ ينتقل في اتجاه واحد من القسم إلى قصته إلى صفحته. وهذا يقلّل ما يجب أن يتذكّره. والبنية تصير واضحة من الشريط وحده.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-naming-and-hierarchy-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء المتغيّرات باستخدام Class Variance Authority",
+   "title_en": "Class Variance Authority",
+   "title_px": 88,
+   "byline": "القسم التالي · إنشاء المتغيّرات باستخدام Class Variance Authority",
+   "url": "/book/kinney/storybook/class-variance-authority/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إنشاء المتغيّرات باستخدام Class Variance Authority: إنشاء المتغيّرات باستخدام Class Variance Authority.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/react-performance--avoiding-over-memoization",
+ "book": "kinney",
+ "title": "Avoiding Over Memoization (تجنّب الإفراط في حفظ النتائج)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Avoiding Over Memoization",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--avoiding-over-memoization.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-avoiding-over-memoization-p01",
+   "kicker": "المفارقة",
+   "kicker_en": "The paradox",
+   "title": "حفظ النتائج قد يُبطئ",
+   "title_en": "Caching can make it slower",
+   "items": [
+    "خطّافات الحفظ أدوات أداء قوية",
+    "وإن حفظت كل شيء احتياطًا",
+    "صار التطبيق أبطأ في الواقع"
+   ],
+   "narration": "خطّافات حفظ النتائج أدوات أداء قوية، لكنها كأي أداة يمكن أن تُفرط فيها. فعندما تحفظ نتائج كل شيء احتياطًا قد تجعل التطبيق أبطأ فعلًا. والسبب أن كل حفظ يضيف عملًا دائمًا مقابل توفير مشروط: الحساب يوفَّر فقط إن تكرّر الاستدعاء بنفس المدخلات، والكلفة تُدفع في كل مرة.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-avoiding-over-memoization-p02",
+   "kicker": "الكلفة",
+   "kicker_en": "The cost",
+   "title": "ما تطلبه في كل استدعاء",
+   "title_en": "What each call asks for",
+   "code": "// ❌ unnecessary\nconst displayName = useMemo(() => {\n  return `${user.firstName} ${user.lastName}`;\n}, [user.firstName, user.lastName]);\n\n// ✅ just compute it\nconst displayName = `${user.firstName} ${user.lastName}`;",
+   "code_caption": "مقارنة اعتماديات مقابل جمع نصّين",
+   "narration": "في كل استخدام لخطّاف الحفظ تطلب من المكتبة أن تحتفظ بالقيمة وتقارن اعتمادياتها في كل تصيير. وجمع نصّين من حقلين أرخص من هذه المقارنة نفسها. فالحفظ هنا يضيف كلفة لا يوفّر شيئًا. والقاعدة أن تسأل: هل هذا الحساب غالٍ فعلًا؟ فإن كان رخيصًا فتركه يُحسب أسرع وأبسط.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-avoiding-over-memoization-p03",
+   "kicker": "الخطّاف",
+   "kicker_en": "The hook",
+   "title": "ثبات دالة لا يُشترى",
+   "title_en": "Function identity is not bought here",
+   "items": [
+    "دالة بلا اعتماديات تُعاد في كل تصيير",
+    "فالثبات المطلوب لغيره لا لنفسه",
+    "وسياق المكوّن يوفّره أحيانًا"
+   ],
+   "narration": "حفظ دالة بلا اعتماديات لا يعطي شيئًا في المكوّن نفسه: الدالة تُعاد في كل تصيير لأنها تُعاد تعريفًا. والثبات يُشترى فقط إن كان الابن يعتمد على الهوية في تخطّي التصيير، أو إن كانت الدالة في قائمة اعتماديات خطّاف آخر. وإن لم يكن أحد يقرأ الهوية، فالحفظ عمل بلا مقابل. والسؤال الصحيح: من يستهلك هذه الهوية؟",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-avoiding-over-memoization-p04",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "قِس ثم قرّر",
+   "title_en": "Measure, then decide",
+   "items": [
+    "لا تحفظ قبل أن تقيس",
+    "والقياس يخبرك أين الوقت فعلًا",
+    "والتحسين بلا قياس تخمين"
+   ],
+   "narration": "البديل هو القياس قبل الحفظ: افتح أدوات القياس، واعرف أين يذهب الوقت فعلًا، ثم حسّن هناك. والإفراط في الحفظ يأتي عادة من الشعور بأن الحفظ أسرع دائمًا، وهو شعور يُنتج كلفة في كل تصيير مقابل توفير نادر. والقاعدة أن تُترك الشيفرة واضحة حتى يثبت القياس أن موضعًا بعينه يحتاج حفظًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-avoiding-over-memoization-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استقرار هوية الخصائص",
+   "title_en": "Prop Identity Stability",
+   "title_px": 88,
+   "byline": "القسم التالي · استقرار هوية الخصائص",
+   "url": "/book/kinney/react-performance/identity-stability-props/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتفصيل في أثر هوية الخصائص، انتقل إلى استقرار هوية الخصائص.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "kinney/storybook--accessibility-testing",
+ "book": "kinney",
+ "title": "Accessibility Testing (اختبار إمكانية الوصول)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Accessibility Testing",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--accessibility-testing.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-accessibility-testing-p01",
+   "kicker": "الإضافة",
+   "kicker_en": "The addon",
+   "title": "تدقيق في لوحة الملحقات",
+   "title_en": "An audit in the addon panel",
+   "code": "npx storybook@latest add @storybook/addon-a11y",
+   "code_caption": "أمر واحد يضيف التبويب",
+   "narration": "أمر واحد يضيف الملحق، فيظهر تبويب جديد في لوحة الملحقات يعرض المشكلات في المكوّن الذي تشاهد قصته. وهو يستخدم في الخفاء محرّك فحص إمكانية الوصول. والقيمة أن الفحص يصير بجوار القصة التي تنظر إليها، فترى المشكلة وأنت ترى سببها. والقاعدة أن يُشغَّل على القصص كلها لا على واحدة، لأن المكوّن يظهر في حالات كثيرة. والملحق لا يحتاج تهيئة ليبدأ.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-accessibility-testing-p02",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "سبعة وخمسون في المئة",
+   "title_en": "Fifty-seven percent",
+   "items": [
+    "المحرّك يكتشف جزءًا من مشكلات المعايير",
+    "ويعيد عناصر بحالة غير مكتمل",
+    "فتحتاج إلى مراجعة يدوية"
+   ],
+   "narration": "المحرّك يكتشف جزءًا من المشكلات لا كلها، ويعيد عناصر بحالة غير مكتمل حيث لا يستطيع الجزم. فتحتاج إلى مراجعة يدوية، وهذا ليس عيبًا في الأداة بل حدّها المعلن. والقاعدة أن يُقرأ التقرير على أنه بداية لا نهاية، لأن ما لا يجزم فيه المحرّك هو ما يحتاج عينًا. والاعتماد على الأخضر وحده يعطي طمأنينة كاذبة. والمراجعة اليدوية تبقى جزءًا من العمل.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-accessibility-testing-p03",
+   "kicker": "في الاختبارات",
+   "kicker_en": "In the suite",
+   "title": "قبل الزيارة وبعدها",
+   "title_en": "Before and after the visit",
+   "code": "import { injectAxe, checkA11y } from 'axe-playwright';\n\nconst config: TestRunnerConfig = {\n  async preVisit(page) {\n    await injectAxe(page);\n  },\n  async postVisit(page) {\n    await checkA11y(page, '#storybook-root', {\n      detailedReport: true,\n      detailedReportOptions: { html: true },\n    });\n  },\n};",
+   "code_caption": "حقن ثم فحص",
+   "narration": "مشغّل الاختبارات يستطيع تشغيل المتصفّح وتنفيذ الفحص على كل قصة تلقائيًا. والتهيئة بسيطة: حقن المحرّك في الصفحة قبل الزيارة، وفحص جذر القصة بعدها. والقاعدة أن يُفحص جذر القصة لا الصفحة كلها، لأنك تقيس المكوّن لا هيكل القصة. والتقرير المفصّل يعطيك الشيفرة المتعلقة بكل مخالفة. وهذا يحوّل المراجعة إلى بوابة تُشغَّل مع كل تغيير.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-accessibility-testing-p04",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "الملحق أولًا ثم البوابة",
+   "title_en": "The panel first, the gate second",
+   "items": [
+    "ابدأ بالملحق لتكتشف",
+    "ثم أضف الفحص الآلي لتثبّت",
+    "فالأول يعلّم والثاني يمنع"
+   ],
+   "narration": "الترتيب العملي أن تبدأ بالملحق: تفتح القصة وترى المشكلة وتصلحها، فيتعلّم الفريق ما يبحث عنه. ثم يُضاف الفحص الآلي ليصير بوابة تمنع الانحدار. والقاعدة أن يُشتق الفحص من الفهم لا أن يُضاف قبله، لأن البوابة التي لا يفهمها الفريق تُعطَّل عند أول ضجيج. والاثنان يكملان بعضهما. والبدء بالملحق يجعل الإصلاح أسرع.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-accessibility-testing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام المزيّنات للسياق",
+   "title_en": "Using Decorators for Context",
+   "title_px": 88,
+   "byline": "القسم التالي · استخدام المزيّنات للسياق",
+   "url": "/book/kinney/storybook/decorators/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي استخدام المزيّنات للسياق: استخدام المزيّنات للسياق.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

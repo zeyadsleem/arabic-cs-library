@@ -1,0 +1,100 @@
+{
+ "id": "kinney/openclaw--browser-setup-and-use",
+ "book": "kinney",
+ "title": "Setting Up and Using the Browser (إعداد المتصفح واستخدامه)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "Setting Up and Using the Browser",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--browser-setup-and-use.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw-browser-setup-and-use-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "صفحات لا تُقرأ بجلب بسيط",
+   "title_en": "Pages a plain fetch cannot read",
+   "items": [
+    "الصفحات تبني نفسها بالشيفرة",
+    "وتخفي محتواها خلف النقرات",
+    "والجزء المفيد خلف نموذج دخول"
+   ],
+   "narration": "كثير من محتوى الويب لا يُقرأ بمجرد جلب العنوان: الصفحات تبني نفسها بالشيفرة، وتخفي محتواها خلف النقرات، وتضع الجزء المفيد خلف نموذج أو تسجيل دخول. فالمتصفح يمنح الوكيل متصفحًا فعليًا يقوده: يفتح ويقرأ وينقر ويكتب ويأخذ لقطات ويحفظ ملفات. وهذا أوسع من البحث والجلب، ويحمل صلاحية أكبر، فالإعداد يبقى محدودًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-browser-setup-and-use-p02",
+   "kicker": "الملف",
+   "kicker_en": "Profile",
+   "title": "متصفح معزول أم مسجّل",
+   "title_en": "Isolated or signed in",
+   "items": [
+    "الافتراضي معزول بلا تسجيلات دخول",
+    "والمستخدم يرتبط بنسخة حقيقية مسجّلة",
+    "والثالث يعمل عبر إضافة عندما تكون بعيدًا"
+   ],
+   "narration": "الملف الافتراضي متصفح مُدار معزول بلا تسجيلات دخول، ويصلح لمعظم الحالات: صفحات عامة واختبار ومهام لا تحتاج دخولًا. والملف الذي يرتبط بنسخة المتصفح الحقيقية المسجّلة يطلب إذنك في المرة الأولى، ويصلح حين تكون أمام الحاسوب. والثالث يعمل عبر إضافة بلا مطالبة حين تكون بعيدًا. والاختيار هنا قرار صلاحية لا قرار راحة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-browser-setup-and-use-p03",
+   "kicker": "البدء",
+   "kicker_en": "Starting",
+   "title": "افحص ثم شغّل",
+   "title_en": "Check, then start",
+   "code": "openclaw browser doctor\nopenclaw browser status\nopenclaw browser start\nopenclaw browser open https://example.com\nopenclaw browser tabs\nopenclaw browser snapshot",
+   "code_caption": "تشخيص وحالة ثم فتح ولقطة",
+   "narration": "البدء بخطوتين: فحص يخبرك أن المتصفح متاح، ثم تشغيل وفتح صفحة. وبعد الفتح تأخذ لقطة تعرض ما على الصفحة مع مراجع للعناصر. وهذه اللقطة هي أساس كل ما يأتي بعدها: النقر والكتابة يستخدمان مراجع منها، ولذلك خذها قبل أن تعمل لا بعد أن تفشل. والنافذة قد تكون مخفية إن طلبت ذلك.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-browser-setup-and-use-p04",
+   "kicker": "العمل",
+   "kicker_en": "Acting",
+   "title": "مراجع لا إحداثيات",
+   "title_en": "References, not coordinates",
+   "code": "openclaw browser click e12\nopenclaw browser type e7 \"hello\"\nopenclaw browser press Enter\nopenclaw browser wait --text \"Done\"",
+   "code_caption": "نقر وكتابة وانتظار نص",
+   "narration": "العمل على الصفحة يجري بالمراجع لا بالإحداثيات: المرجع يصمد أمام تغيّر التخطيط، وموضع البكسل لا يصمد. وإذا لم يُحدث النقر أثرًا أو توقف مرجع عن العمل، فالسبب على الأرجح أن الصفحة أُعيد تصييرها: خذ لقطة جديدة واستخدم المرجع الجديد، ولا تكرّر الاستدعاء نفسه. والانتظار على نص حاضر أصدق من انتظار مدة تخمينية.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw-browser-setup-and-use-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "طلبات متصفح OpenClaw",
+   "title_en": "OpenClaw Browser Prompts",
+   "title_px": 88,
+   "byline": "القسم التالي · طلبات متصفح OpenClaw",
+   "url": "/book/kinney/openclaw/openclaw-browser-prompts/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "لصياغة طلبات المتصفح التي تعطي نتائج، انتقل إلى طلبات متصفح OpenClaw.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

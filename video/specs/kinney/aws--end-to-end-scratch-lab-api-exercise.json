@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--end-to-end-scratch-lab-api-exercise",
+ "book": "kinney",
+ "title": "Capstone: End-to-End Scratch Lab API (المشروع الختامي: واجهة برمجية متكاملة من الطرف إلى الطرف لتطبيق Scratch Lab)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Capstone: End-to-End Scratch Lab API",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--end-to-end-scratch-lab-api-exercise.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-end-to-end-scratch-lab-api-exercise-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "كل الطبقات فوق بعضها",
+   "title_en": "Every layer stacked",
+   "items": [
+    "بنيت كل الأجزاء منفردة",
+    "والآن تُجمع في واجهة خلفية واحدة",
+    "تصل إلى دالة وجدول ومخزن أسرار"
+   ],
+   "narration": "لقد بنيت كل الأجزاء، وحان الآن لبناء الواجهة الخلفية التي تتجمّع منها. هذا هو المشروع الختامي للجزء الثاني، والنظير المقابل لتمرين نشر موقع ثابت من الطرف إلى الطرف. وبنهايته يجب أن يستطيع تطبيق المفكّرة أن ينفّذ طلبًا على واجهة حقيقية على نطاقك أنت، تصل إلى دالة حقيقية تقرأ من جدول وتكتب فيه ببيانات اعتماد من مخزن إعدادات.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-end-to-end-scratch-lab-api-exercise-p02",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "الخدمة لعبة والوصل واجهة خلفية",
+   "title_en": "A service is a toy, wiring makes a backend",
+   "items": [
+    "كل خدمة بمفردها لعبة",
+    "وحين تُوصل ببعضها تصبح واجهة خلفية",
+    "والحوافّ الخشنة تظهر عند نقاط الالتحام"
+   ],
+   "narration": "كل خدمة بمفردها لعبة، أما حين تُوصَل ببعضها فإنها تصبح واجهة خلفية. والسبب في أن الدورة تعلّم كل خدمة على حدة هو أن الأجزاء المتحركة أسهل في التفكير فيها بمعزل عن غيرها، لكن شحن البرمجيات يعني جمعها معًا والتعايش مع الحوافّ الخشنة عند نقاط الالتحام. تلك هي المهارة التي يبنيها هذا المشروع.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-end-to-end-scratch-lab-api-exercise-p03",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "خمسة مسارات للملاحظات",
+   "title_en": "Five routes for the notes",
+   "items": [
+    "قراءة كل ملاحظات المستخدم الموثّق",
+    "وإنشاء ملاحظة وقراءتها وتحديثها وحذفها",
+    "وكل مسار يمرّ بالطبقات كلها"
+   ],
+   "narration": "المهمة أن تبني واجهة خلفية للملاحظات: مسار يعيد كل ملاحظات المستخدم الموثّق، ومسار ينشئ ملاحظة، ومسارات تقرأ ملاحظة واحدة وتحدّثها وتحذفها. وكل مسار يمرّ بالطبقات كلها: التوجيه، ثم الدالة، ثم الجدول، ثم المخزن. فاختبار مسار واحد من الطرف إلى الطرف أثمن من اختبار خمسة مسارات في واجهة الاختبار.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-end-to-end-scratch-lab-api-exercise-p04",
+   "kicker": "الترتيب",
+   "kicker_en": "Order",
+   "title": "ابنِ من الداخل إلى الخارج",
+   "title_en": "Build from the inside out",
+   "code": "GET    /notes\nPOST   /notes\nGET    /notes/{noteId}\nPUT    /notes/{noteId}\nDELETE /notes/{noteId}",
+   "code_caption": "خمسة مسارات تُبنى بترتيبها",
+   "narration": "الخطوات مرتّبة من الداخل إلى الخارج: أنشئ الجدول أولًا، ثم خزّن مفتاح واجهة البحث، ثم حدّث دور تنفيذ الدالة ليصل إلى الجدول والمخزن، ثم اكتب المعالج، ثم وصّل المسارات، ثم أضف نطاقًا مخصصًا واختبر من الواجهة الأمامية. وهذا الترتيب مقصود: كل خطوة تعتمد على ما قبلها، فتقديم خطوة يعطي خطأً يبدو في المكان الخطأ.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-end-to-end-scratch-lab-api-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "المشروع الختامي · الحل",
+   "url": "/book/kinney/aws/end-to-end-scratch-lab-api-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية حلّ المشروع الختامي كاملًا: الحل.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

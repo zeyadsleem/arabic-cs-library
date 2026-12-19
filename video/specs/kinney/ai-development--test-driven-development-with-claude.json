@@ -1,0 +1,108 @@
+{
+ "id": "kinney/ai-development--test-driven-development-with-claude",
+ "book": "kinney",
+ "title": "Test-Driven Development (التطوير الموجَّه بالاختبارات)",
+ "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--test-driven-development-with-claude.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--test-driven-development-with-claude-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "تعريف إنجاز قابل للتنفيذ",
+   "title_en": "A definition of done you can run",
+   "items": [
+    "أعد إنتاج العلّة أولًا",
+    "واجعل الاختبار ينجح",
+    "ثم أعد الهيكلة عند الحاجة فقط"
+   ],
+   "narration": "يكون Claude Code في أقوى حالاته عندما يكون تعريف الإنجاز قابلًا للتنفيذ. ويمنح التطوير الموجَّه بالاختبارات الوكيل حلقة محكمة: أعِد إنتاج العلّة، واجعل الاختبار ينجح، ثم أعد الهيكلة فقط عند الحاجة.",
+   "duration": 14.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--test-driven-development-with-claude-p02",
+   "kicker": "الطلب",
+   "kicker_en": "The prompt",
+   "title": "علّة ومهمة وتحقق وتوقف",
+   "title_en": "Bug, task, verification, stop",
+   "items": [
+    "العلّة: رموز دعوة منتهية تُقبل",
+    "والمهمة: اختبار فاشل ثم أصغر تغيير",
+    "والتحقق أمر معروف وحدّ نهاية واضح"
+   ],
+   "narration": "طلب جيد يعطي الوكيل سلوكًا لإعادة إنتاجه، وحدًّا للنطاق، وخط نهاية: العلّة أن الرموز المنتهية تُقبل، والمهمة أن يكتب الاختبار الفاشل أولًا في أقرب ملف اختبار ثم يُجري أصغر تغيير إنتاجي ينجح، والتحقق أمر واحد معروف، والتوقف إذا فشل أمر لسبب غير ذي صلة بدل تعديل ملفات أخرى.",
+   "duration": 21.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--test-driven-development-with-claude-p03",
+   "kicker": "راقب الاختبار الأول",
+   "kicker_en": "Watch the first test",
+   "title": "لا اختبار ينجح من البداية",
+   "title_en": "No test that already passes",
+   "items": [
+    "اطلب عرض الادّعاء الفاشل",
+    "قبل أن يتغيّر كود الإنتاج",
+    "فتلك الجملة تمنع تغطية زائفة"
+   ],
+   "narration": "لا تدع الوكيل يكتب اختبارًا ينجح بالفعل. اطلب منه أن يشغّل الاختبار ويعرض الادّعاء الفاشل قبل أن يتغيّر كود الإنتاج. تلك الجملة الواحدة تمنع كثيرًا من التغطية الزائفة، وهي أرخص فحص في الحلقة كلها.",
+   "duration": 15.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--test-driven-development-with-claude-p04",
+   "kicker": "إعادة الهيكلة",
+   "kicker_en": "Refactoring",
+   "title": "منفصلة وبفحص بعدها",
+   "title_en": "Separate, and verified after",
+   "items": [
+    "اسأل هل هي ضرورية",
+    "فكثير من الإصلاحات أفضل صغيرة",
+    "وشغّل التحقق نفسه بعدها"
+   ],
+   "narration": "بعد نجاح الاختبار اسأل هل إعادة الهيكلة ضرورية. كثير من الإصلاحات أفضل أن تبقى صغيرة، وإذا كان التنفيذ واضحًا والاختبارات تنجح فتوقّف. وعندما تكون إعادة الهيكلة مبرَّرة شغّل أمر التحقق نفسه بعدها، فالاختبار الأخضر قبل إعادة الهيكلة لا يثبت أن إعادة الهيكلة آمنة.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--test-driven-development-with-claude-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وضع الخطة",
+   "title_en": "Plan Mode",
+   "title_px": 88,
+   "byline": "القسم التالي · وضع الخطة",
+   "url": "/book/kinney/ai-development/claude-code-plan-mode/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: وضع الخطة، حيث يُطلب التصميم قبل أن تُكتب الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

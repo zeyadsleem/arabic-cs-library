@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--broadcast-channel",
+ "book": "kinney",
+ "title": "BroadcastChannel for Cross-Boundary Communication (BroadcastChannel للتواصل عبر الحدود)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "BroadcastChannel for Cross-Boundary Communication",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--broadcast-channel.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-broadcast-channel-p01",
+   "kicker": "الافتراض",
+   "kicker_en": "The assumption",
+   "title": "سياق واحد لا يكفي",
+   "title_en": "One context is not enough",
+   "items": [
+    "معظم إدارة الحالة تفترض صفحة واحدة بذاكرة واحدة",
+    "وهذا ينكسر في ثلاث حالات شائعة",
+    "علامات تبويب متعددة وأطر ووحدات وعمّال"
+   ],
+   "narration": "تفترض معظم إدارة حالة الواجهة صفحة واحدة بسياق واحد: المكتبات الشائعة تعيش كلها في مساحة ذاكرة واحدة وشجرة مكوّنات واحدة وحزمة واحدة. وينكسر هذا الافتراض في ثلاث حالات على الأقل: عدة علامات تبويب للتطبيق نفسه، وتركيب تطبيق من أطر ووحدات بعيدة، والحاجة إلى تنسيق بين الخيط الرئيسي وعامل خدمة أو عامل مشترك.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-broadcast-channel-p02",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "ناقل مسمّى مقيّد بالأصل",
+   "title_en": "A named bus, bound to the origin",
+   "items": [
+    "قناة رسائل مدمجة في المتصفح",
+    "أي سياق تصفّح يستطيع النشر والاستماع",
+    "بلا استيراد أي اعتماد"
+   ],
+   "narration": "قناة البثّ هي إجابة المتصفح المدمجة على الحالات الثلاث: ناقل رسائل مسمّى مقيّد بالأصل، وأي سياق تصفّح — علامات تبويب وأطر وعمّال ووحدات بعيدة — يستطيع النشر إليه والاستماع عليه دون استيراد أي اعتماد. فالاسم هو ما يجمع السياقات، والأصل هو ما يمنع موقعًا آخر من التسمّع على قناتك.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-broadcast-channel-p03",
+   "kicker": "الواجهة",
+   "kicker_en": "The API",
+   "title": "أنشئ وانشر واستمع وأغلق",
+   "title_en": "Create, post, listen, close",
+   "code": "const channel = new BroadcastChannel('auth');\n\nchannel.postMessage({ type: 'AUTH_UPDATE', payload: { isAuthenticated: true } });\n\nchannel.addEventListener('message', (event) => {\n  console.log(event.data);\n});\n\nchannel.close();",
+   "code_caption": "قناة واحدة وأربع عمليات",
+   "narration": "الواجهة أربع عمليات: أنشئ قناة باسم، وانشر رسالة على الناقل، واستمع للرسائل، وأغلق القناة حين تنتهي. وهناك حدث خطأ للفشل في تحويل الرسالة، وهو ما يحدث حين ترسل قيمة لا يمكن نسخها. والرسائل تُنسخ لا تُشارك، فما ترسله يجب أن يكون قابلًا للنسخ، وما تعدّله بعد الإرسال لا يصل إلى أحد.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-broadcast-channel-p04",
+   "kicker": "الحدود",
+   "kicker_en": "The limits",
+   "title": "ما ليست عليه القناة",
+   "title_en": "What it is not",
+   "items": [
+    "ليست قناة دائمة ولا تخزّن شيئًا",
+    "ولا تعمل بين أصول مختلفة",
+    "ولا تضمن ترتيبًا بين سياقات مختلفة"
+   ],
+   "narration": "القناة ليست قائمة دائمة ولا تخزّن شيئًا: من لم يكن يستمع حين نُشرت الرسالة لم يعلم بها. ولا تعمل بين أصول مختلفة، فهي مقيّدة بالأصل. ولا تضمن ترتيبًا بين سياقات مختلفة، ولا تعيد إرسال ما فات. فمن احتاج حالة دائمة أو ضمانات تسليم احتاج شيئًا آخر، أما التنسيق اللحظي فهذا موضعه.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-broadcast-channel-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Comlink: واجهة RPC لعمال الويب",
+   "title_en": "Comlink",
+   "title_px": 88,
+   "byline": "القسم التالي · Comlink: واجهة RPC لعمال الويب",
+   "url": "/book/kinney/enterprise-ui/comlink/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي Comlink: واجهة RPC لعمال الويب: Comlink: واجهة RPC لعمال الويب.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

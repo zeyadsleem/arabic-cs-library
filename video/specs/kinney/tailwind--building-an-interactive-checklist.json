@@ -1,0 +1,97 @@
+{
+ "id": "kinney/tailwind--building-an-interactive-checklist",
+ "book": "kinney",
+ "title": "Building an Interactive Checklist (بناء قائمة تحقّق تفاعلية)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Building an Interactive Checklist",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--building-an-interactive-checklist.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-an-interactive-checklist-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "مربع وتسمية",
+   "title_en": "A box and a label",
+   "code": "<div>\n  <input type=\"checkbox\" id=\"task-1\" />\n  <label for=\"task-1\">Complete the project documentation</label>\n</div>",
+   "code_caption": "بنية دلالية بلا تغذية بصرية",
+   "narration": "البداية مربع اختيار وتسمية مرتبطة به بالمعرّف، وهي بنية صحيحة تعمل بلوحة المفاتيح وقارئ الشاشة. لكن لا تغذية بصرية عند إتمام المهمة. والقاعدة أن تبقى البنية الدلالية كما هي أثناء التنسيق، لأن ما يبني عليه المتصفّح سلوكه لا يُستبدل بعناصر عامة. والهدف أن يظهر الإتمام بصريًا. والربط بالمعرّف هو ما يجعل النقر على النصّ يعمل. وهذا يبدأ من البنية.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-an-interactive-checklist-p02",
+   "kicker": "التخطيط",
+   "kicker_en": "The layout",
+   "title": "محاذاة ومسافة",
+   "title_en": "Alignment and spacing",
+   "code": "<div class=\"flex items-center gap-3 p-3\">\n  <input type=\"checkbox\" id=\"task-1\" class=\"h-4 w-4 rounded border-slate-300\" />\n  <label for=\"task-1\" class=\"text-slate-900\">Complete the documentation</label>\n</div>",
+   "code_caption": "صفّ بمسافة وحجم مناسب",
+   "narration": "التخطيط يجعل العنصر صفًّا واحدًا بمحاذاة رأسية ومسافة بين المربع والنصّ، وحشوًا حول العنصر كله لأهداف لمس مريحة، ومربعًا بحجم ثابت، وحدًّا خفيفًا، ولون نصّ عالي التباين. والقاعدة أن يُضبط حجم مربع الاختيار صراحة، لأن الحجم الافتراضي يختلف بين المتصفّحات. والمسافة بين العنصرين تحددها مسافة واحدة لا هوامش. والقراءة المريحة تبدأ من هنا. والتفاصيل الصغيرة تُحسّ الفرق.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-an-interactive-checklist-p03",
+   "kicker": "الحالة",
+   "kicker_en": "The state",
+   "title": "محدّد يعرف ما بداخله",
+   "title_en": "A selector that knows its contents",
+   "code": "<div class=\"flex items-center gap-3 p-3 has-[input:checked]:text-slate-500 has-[input:checked]:line-through\">\n  <input type=\"checkbox\" id=\"task-1\" class=\"h-4 w-4\" />\n  <label for=\"task-1\">Complete the documentation</label>\n</div>",
+   "code_caption": "تنسيق تابع لحالة الابن",
+   "narration": "المحدّد الذي يعرف ما بداخل العنصر يتيح تنسيق الحاوية بناءً على حالة الابن: حين يكون مربع الاختيار محدَّدًا يتغيّر لون النصّ ويُشطب. والقاعدة أن يُطبَّق التنسيق على الحاوية بدل نقل الحالة إلى الشيفرة، لأن المتصفّح يعرف الحالة أصلًا. وهذا يقلّل ما يجب أن يُدار. والشطب واللون يعبّران عن الإتمام بلا نصّ إضافي. والنتيجة استجابة فورية بلا برمجة. والقراءة تصير أسرع.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-an-interactive-checklist-p04",
+   "kicker": "الصقل",
+   "kicker_en": "The polish",
+   "title": "انتقال لا قفزة",
+   "title_en": "A transition, not a jump",
+   "items": [
+    "مدّة انتقال قصيرة على الخصائص",
+    "فتتغيّر الحالة بسلاسة",
+    "وإلغاء التحديد يعود بالطريقة نفسها"
+   ],
+   "narration": "الصقل الأخير انتقال قصير على الخصائص المتغيّرة، فتصير الحالة تدرّجًا لا قفزة، ويعود الإلغاء بالطريقة نفسها. والقاعدة أن تكون المدّة قصيرة، لأن الانتقال الطويل يجعل الواجهة تبدو متأخّرة عن المستخدم. والانتقال يعمل في الاتجاهين تلقائيًا. والحركة هنا تؤكّد الفعل لا تزيّنه. والإفراط فيها يصير إزعاجًا. والاعتدال هو القاعدة. والقراءة تبقى الأساس.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-building-an-interactive-checklist-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتغيّر not-*",
+   "title_en": "not-*",
+   "title_px": 88,
+   "byline": "القسم التالي · المتغيّر not-*",
+   "url": "/book/kinney/tailwind/not-utility/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي المتغيّر not-*: المتغيّر not-*.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

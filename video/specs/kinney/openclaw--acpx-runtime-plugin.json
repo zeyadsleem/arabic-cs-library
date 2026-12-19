@@ -1,0 +1,100 @@
+{
+ "id": "kinney/openclaw--acpx-runtime-plugin",
+ "book": "kinney",
+ "title": "The ACPX Runtime Plugin (إضافة ACPX لبيئة التشغيل)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "The ACPX Runtime Plugin",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--acpx-runtime-plugin.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw-acpx-runtime-plugin-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "وكيل آخر قد يكون الأفضل",
+   "title_en": "Another agent may be better",
+   "items": [
+    "إعادة هيكلة مستودع أو إصلاح خطأ",
+    "أدوات موجودة ولا تريد إعادة بناءها",
+    "فتُسلَّم المهمة إليها"
+   ],
+   "narration": "المساعد يستطيع أن يفعل الكثير بنفسه، لكن أفضل من ينفّذ مهمة ما قد يكون وكيلًا آخر تمامًا: واحد يعيد هيكلة مستودع، وآخر يعمل على إصلاح خطأ، وثالث يقرأ قاعدة شيفرة. ولا تريد إعادة بناء هذه الأدوات، بل تريد أن تُسلَّم المهمة إليها وتُتبَّع النتيجة. وهذا ما تفعله الإضافة: تتيح تشغيل وكيل برمجة خارجي وإدارته كجلسة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-acpx-runtime-plugin-p02",
+   "kicker": "التثبيت",
+   "kicker_en": "Install",
+   "title": "ثبّت ثم فعّل",
+   "title_en": "Install, then enable",
+   "code": "openclaw plugins install @openclaw/acpx\nopenclaw config set plugins.entries.acpx.enabled true",
+   "code_caption": "خطوتان لا واحدة",
+   "narration": "التثبيت خطوتان: تُثبَّت الإضافة ثم تُفعَّل في الإعداد. ومن يكتفي بالتثبيت يجد الأمر موجودًا ولا يعمل، ويبحث عن خطأ في مكان لا يوجد فيه. والتفعيل صريح لأنه يجعل اختيار الخلفية قرارًا مرئيًا: تعرف أي خلفية تعمل، وتستطيع تعطيلها بلا إزالة.",
+   "reveal_at": "auto",
+   "duration": 19.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-acpx-runtime-plugin-p03",
+   "kicker": "الفحص",
+   "kicker_en": "Health",
+   "title": "اعرف حالة الخلفية",
+   "title_en": "Know the backend's state",
+   "code": "/acp doctor\n\n// configuredBackend: acpx\n// activeRuntimeSessions: 0\n// queueDepth: 0\n// turnLatencyMs: avg=0, max=0",
+   "code_caption": "أمر واحد يعرض الحالة",
+   "narration": "قبل أن تُشغّل أي جلسة يوجد أمر فحص يعرض حالة الخلفية: أي خلفية مُهيّأة، وكم جلسة نشطة، وعمق الطابور، وزمن الدور. وهذه الأرقام هي ما تخبرك إن كانت المشكلة في الإعداد أم في الحمل. والبدء بالفحص أرخص من تشغيل مهمة ثم تفسير فشلها.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-acpx-runtime-plugin-p04",
+   "kicker": "الجلسة",
+   "kicker_en": "Session",
+   "title": "جلسة لا وكيل فرعي",
+   "title_en": "A session, not a subagent",
+   "items": [
+    "الجلسة تعمل على وكيل خارجي عبر خلفية",
+    "ولها مفتاحها الخاص وأوامرها",
+    "والوكيل الفرعي يعمل في بيئة المساعد نفسها"
+   ],
+   "narration": "الفرق بين الاثنين جوهري: الجلسة تعمل على وكيل خارجي عبر خلفية، ولها مفتاح خاص وأوامر خاصة تُدار بها. والوكيل الفرعي يعمل داخل بيئة المساعد نفسها بأوامر أخرى. والخلط بينهما يجعل من يبحث عن جلسة يجد وكيلًا فرعيًا، ومن يوقف وكيلًا فرعيًا يظن أنه أوقف الجلسة. فاعرف أين تعمل المهمة قبل أن تطلب حالتها.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw-acpx-runtime-plugin-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاتصال بـ OpenClaw بأمان عبر Tailscale",
+   "title_en": "Connecting to Your OpenClaw Securely with Tailscale",
+   "title_px": 88,
+   "byline": "القسم التالي · الاتصال بـ OpenClaw بأمان عبر Tailscale",
+   "url": "/book/kinney/openclaw/connecting-securely-with-tailscale/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للوصول إلى هذه الجلسات بأمان من خارج الشبكة، انتقل إلى الاتصال بـ OpenClaw بأمان عبر Tailscale.",
+   "reveal_at": "auto",
+   "duration": 9.5
+  }
+ ]
+}

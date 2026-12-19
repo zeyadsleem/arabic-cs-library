@@ -1,0 +1,100 @@
+{
+ "id": "kinney/openclaw--swarms",
+ "book": "kinney",
+ "title": "Swarms (الأسراب)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "Swarms",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--swarms.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw-swarms-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "تسليم واحدًا واحدًا ثقيل",
+   "title_en": "Handing off one at a time is heavy",
+   "items": [
+    "عشرون ملفًا أو دستة مورّدين",
+    "فتوليد الأبناء وانتظار كل إبلاغ",
+    "يصير عملًا لا ينتهي"
+   ],
+   "narration": "الوكلاء الفرعيون مناسبون لتسليم بضع قطع من العمل. وحين تكون المهام متشابهة كثيرة، مثل مراجعة عشرين ملفًا أو فحص دستة مورّدين، يصير توليد الأبناء واحدًا واحدًا وانتظار كل إبلاغ أمرًا ثقيلًا. والسرب أداة لهذه الحالة: دفعة واحدة تُشغَّل وتُنتظر وتُجمع. والفرق ليس في القوة بل في عدد المهام المتشابهة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-swarms-p02",
+   "kicker": "البرنامج",
+   "kicker_en": "The program",
+   "title": "خطة مكتوبة بالشيفرة",
+   "title_en": "A plan written as code",
+   "code": "agents.run(prompt, options?)   // start one collector and wait\nphase(title)                   // label a stage\nlog(message)                   // post a progress note",
+   "code_caption": "دوال صغيرة داخل سكربت",
+   "narration": "في السرب يكتب الوكيل برنامجًا قصيرًا يبدأ دفعة من الأبناء وينتظرهم ويجمع نتائجهم. والبرنامج هو الخطة: الانتظار والشرط والتكرار العادية تقرّر ما يُشغَّل وبأي ترتيب، ولا توجد صيغة سير عمل خاصة تتعلمها. والمكسب أن الخطة تصير شيفرة مقروءة يمكن مراجعتها وتعديلها، لا إعدادًا مخفيًا في واجهة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-swarms-p03",
+   "kicker": "الأبناء",
+   "kicker_en": "Children",
+   "title": "جامع لا يوجَّه ولا يسأل",
+   "title_en": "A collector that cannot be steered",
+   "items": [
+    "يحفظ نتيجته ليأخذها السكربت",
+    "ولا يمكن توجيهه أثناء تشغيله",
+    "وكل ما يحتاج موافقة يُرفض"
+   ],
+   "narration": "أبناء السرب يختلفون عن الوكلاء الفرعيين العاديين في ثلاث نقاط: يحفظون نتيجتهم ليأخذها السكربت بدل أن يُعلنوها للأصل، ولا يمكن توجيههم أثناء تشغيلهم، ولا يسألون أبدًا فكل ما يحتاج موافقة يُرفض. وهذا التصميم يمنع توقّف الدفعة على سؤال واحد. وثمنه أن ما يحتاج قرارك لا يُنجز في السرب، بل يُترك لخارجه.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-swarms-p04",
+   "kicker": "الوضع",
+   "kicker_en": "Mode",
+   "title": "الشيفرة تُفعَّل أولًا",
+   "title_en": "Code mode comes first",
+   "code": "openclaw config set tools.codeMode true\n# or for one agent:\nopenclaw config set agents.entries.main.tools.codeMode true",
+   "code_caption": "تفعيل لكل الوكلاء أو لواحد",
+   "narration": "السرب يحتاج وضع الشيفرة مفعّلًا، ويُفعَّل لكل الوكلاء أو لواحد بعينه، أو من إعدادات الواجهة حيث يُطبَّق على التشغيل التالي بلا إعادة تشغيل. وتفعيله لواحد فقط اختيار أضيق وأفضل: لا تفتح باب كتابة الشيفرة لكل وكيل لأن واحدًا يحتاجه. والقاعدة نفسها التي في الأدوات: ما لا تحتاجه لا تفتحه.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw-swarms-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختيار أداة التنسيق",
+   "title_en": "Choosing an Orchestration Tool",
+   "title_px": 88,
+   "byline": "القسم التالي · اختيار أداة التنسيق",
+   "url": "/book/kinney/openclaw/choosing-an-orchestration-tool/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "لمقارنة أدوات التنسيق هذه، انتقل إلى اختيار أداة التنسيق.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

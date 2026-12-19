@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development--notebooklm",
+ "book": "kinney",
+ "title": "NotebookLM (NotebookLM: مساحة بحث وتدوين ملاحظات)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--notebooklm.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--notebooklm-p01",
+   "kicker": "ما هو",
+   "kicker_en": "What it is",
+   "title": "مساحة عمل للمصادر",
+   "title_en": "A workspace over your sources",
+   "items": [
+    "دفتر ترفق به مصادرك",
+    "وأسئلة بجواب موثّق بالاستشهادات",
+    "وملخّصات وأدلة دراسة"
+   ],
+   "narration": "NotebookLM مساحة عمل للبحث وتدوين الملاحظات مدعومة بالذكاء الاصطناعي: تنشئ دفترًا، وترفق به مصادرك من مستندات وملفات PDF وعناوين وملفات Drive، ثم تطرح أسئلة وتولّد ملخّصات ومخططات وقوائم مصطلحات وأدلة دراسة مستندة إلى تلك المصادر مع استشهادات.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--notebooklm-p02",
+   "kicker": "لماذا للمطوّر",
+   "kicker_en": "Why a developer",
+   "title": "من التوثيق المتناثر إلى معرفة",
+   "title_en": "From scattered docs to knowledge",
+   "items": [
+    "إجابات مستندة إلى المصادر",
+    "وملخّصات وتوثيق أسرع",
+    "ومركز معرفة للفريق"
+   ],
+   "narration": "في العمل الهندسي يتألّق NotebookLM كمُركِّب لمصدر الحقيقة: مواصفات المنتج، وتوثيق الواجهات، وطلبات التعليقات، وأدلة التهيئة، ومراجعات الحوادث. وهو لن يكتب شيفرة أو يشغّل اختبارات، لكنه يساعدك أنت ومتعاونيك على فهم الأنظمة المعقّدة أسرع، وعلى إنتاج توثيق موثّق بالمصادر تسلّمه بعد ذلك لأدوات البرمجة بالذكاء الاصطناعي.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--notebooklm-p03",
+   "kicker": "المفاهيم",
+   "kicker_en": "Core concepts",
+   "title": "الدفتر والمصادر والاستشهادات",
+   "title_en": "Notebook, sources, citations",
+   "items": [
+    "المصادر تُفهرَس للاسترجاع",
+    "وكل ادّعاء يرتبط بمقطع مصدر",
+    "والمخرجات قابلة للتنقيح والتصدير"
+   ],
+   "narration": "المفاهيم الأساسية ثلاثة: الدفتر، وهو مساحة عمل تحتوي مصادرك وملاحظاتك ومخرجاتك المولَّدة؛ والمصادر، وهي مستندات وملفات PDF وصفحات ويب وملفات Drive يبتلعها الدفتر ويفهرستها للاسترجاع؛ والاستشهادات، إذ يرتبط كل ادّعاء مولَّد بمقاطع مصدر محدّدة، فيصير التحقق ممكنًا. والمخرجات مثل دليل الدراسة والمخطط وقائمة المصطلحات قابلة للتنقيح والتصدير.",
+   "duration": 24.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--notebooklm-p04",
+   "kicker": "التسليم",
+   "kicker_en": "Handing off",
+   "title": "موجز للوكلاء",
+   "title_en": "A brief for the coding agents",
+   "items": [
+    "موجز من صفحة إلى صفحتين",
+    "والصقه في قواعد المحرّر",
+    "وافحص الاستشهادات قبل التحويل"
+   ],
+   "narration": "أفضل استخدام عملي أن تولّد موجزًا هندسيًا من صفحة إلى صفحتين مع استشهادات، ثم تلصقه في قواعد المحرّر أو ملف التعليمات وتربط المستند المصدَّر، فتبدأ المهام بعبارة: اتبع الموجز، وإن لم تكن متأكدًا فاسأل واستشهد. وافحص الاستشهادات عشوائيًا دائمًا قبل تحويل النتائج إلى قواعد أو طلبات، فمخرَج موثّق يبقى بحاجة إلى عين بشرية.",
+   "duration": 27.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--notebooklm-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Gemini والجواهر",
+   "title_en": "Gemini and Gems",
+   "title_px": 88,
+   "byline": "القسم التالي · Gemini والجواهر",
+   "url": "/book/kinney/ai-development/gemini-and-gems/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى Gemini والجواهر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

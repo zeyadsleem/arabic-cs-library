@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--snapshot-test-alternatives",
+ "book": "kinney",
+ "title": "Snapshot Test Alternatives (بدائل اختبار اللقطات)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Snapshot Test Alternatives",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--snapshot-test-alternatives.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-snapshot-test-alternatives-p01",
+   "kicker": "الفخ",
+   "kicker_en": "The trap",
+   "title": "لقطة تنمو إلى كابوس",
+   "title_en": "A snapshot that grows into a nightmare",
+   "items": [
+    "تبدو مفيدة جدًا في البداية",
+    "ثم تصير ألف سطر لا تعرف ما تختبره",
+    "فتبدأ الصيانة"
+   ],
+   "narration": "اختبارات اللقطات تبدو بالغة الفائدة في البداية: تحدّث اللقطة فيمرّ الاختبار. لكن بعد شهر تصير اللقطة ألفًا ومئتي سطر ولا تتذكّر ما تختبره. وهذا هو الفخّ: اختبار يقبل أي تغيير بعد تحديث، ويصعب فيه معرفة ما كسر. والبدائل التي تُذكر هنا تُبقي المجموعة مفيدة وقابلة للصيانة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-snapshot-test-alternatives-p02",
+   "kicker": "الأجزاء",
+   "kicker_en": "Pieces",
+   "title": "افحص ما يهمّ من المخرجات",
+   "title_en": "Check the part that matters",
+   "code": "expect(button.textContent).toBe('Click Me');\nexpect(button.classList).toContain('btn-primary');",
+   "code_caption": "نص وصف بدل اللقطة كلها",
+   "narration": "البديل الأول أن تفحص أجزاء من المخرجات بدل المخرجات كلها: النص والصنف الذي يهمّ، لا شجرة كاملة. فتعرف عند الفشل ما تغيّر بالضبط. والقاعدة أن يكون الفحص بحجم ما تفهمه: ما لا تفهمه في اللقطة لن تفهمه في رسالة الفشل. والفحص المحدّد يفشل مرة واحدة ويشرح نفسه، واللقطة تفشل بفرق من ألف سطر.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-snapshot-test-alternatives-p03",
+   "kicker": "السلوك",
+   "kicker_en": "Behaviour",
+   "title": "اختبر ما يفعله لا ما يطبعه",
+   "title_en": "Test what it does, not what it prints",
+   "code": "await fireEvent.click(button);\nexpect(emitted().click).toBeTruthy();",
+   "code_caption": "حدث يُطلق عند النقر",
+   "narration": "البديل الثاني أن تختبر السلوك: هل أُطلق الحدث عند النقر؟ وهذا أقرب إلى ما يهمّ المستخدم من الشكل المطبوع. والقاعدة أن يكون السؤال ماذا يفعل هذا الشيء، لا كيف يبدو ناتجه نصًّا. والسلوك يتغيّر أقل من الشكل، فالاختبار عليه يعيش أطول ويفشل عند تغيّر حقيقي لا عند إعادة تنسيق.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-snapshot-test-alternatives-p04",
+   "kicker": "النص",
+   "kicker_en": "Text",
+   "title": "تحققات نصية تقرأها",
+   "title_en": "Textual assertions you can read",
+   "items": [
+    "تحقّق من نص ظاهر",
+    "لا من بنية كاملة",
+    "فالرسالة تُفهم بلا مقارنة"
+   ],
+   "narration": "البديل الثالث تحققات نصية على ما يراه المستخدم: نص ظاهر أو عنوان أو رسالة. فتصير رسالة الفشل مفهومة بلا مقارنة صور. والقاعدة أن تُكتب التحققات بالطريقة التي تشرح بها المشكلة عند الفشل: ما الذي كان متوقّعًا وما الذي ظهر. وهذا هو المعيار العملي الذي يفرّق بين اختبار يخدم واختبار يزعج.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-snapshot-test-alternatives-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "صيانة اختبار اللقطات",
+   "title_en": "Snapshot Test Maintenance",
+   "title_px": 88,
+   "byline": "القسم التالي · صيانة اختبار اللقطات",
+   "url": "/book/kinney/testing/snapshot-test-maintenance/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي صيانة اختبار اللقطات: صيانة اختبار اللقطات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

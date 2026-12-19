@@ -1,0 +1,100 @@
+{
+ "id": "kinney/storybook--text-area-disabled-play-function-solution",
+ "book": "kinney",
+ "title": "Solution: Checking a Disabled Text Area (الحل: التحقق من منطقة نص معطّلة)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Solution: Checking a Disabled Text Area",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--text-area-disabled-play-function-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-text-area-disabled-play-function-solution-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "حالة لا تُجرَّب بالنقر",
+   "title_en": "A state you cannot click",
+   "items": [
+    "العنصر المعطّل لا يستجيب",
+    "فالاختبار يحتاج تأكيدًا لا فعلًا",
+    "وإلا صار الاختبار بلا معنى"
+   ],
+   "narration": "الحالة المعطّلة لا تُجرَّب بالنقر، لأن العنصر لا يستجيب أصلًا. فالاختبار يحتاج تأكيدًا على الحالة لا فعلًا عليها. والقاعدة أن يُختبر المعطّل بما يُثبت أنه معطّل، لأن النقر عليه لا يُنتج شيئًا يُقاس. والنتيجة اختبار يقول شيئًا حقيقيًا. والبديل اختبار يمرّ دائمًا. والتفريق بين الحالتين هو أول ما يُتعلَّم هنا. والاختبار الجيد يُثبت الفشل لو أُزيل السلوك.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-text-area-disabled-play-function-solution-p02",
+   "kicker": "القصة",
+   "kicker_en": "The story",
+   "title": "وسائط ودالة تشغيل",
+   "title_en": "Args and a play function",
+   "code": "export const Disabled: Story = {\n  args: { disabled: true },\n  play: async ({ canvasElement }) => {\n    const canvas = within(canvasElement);\n    const textArea = canvas.getByRole('textbox');\n    expect(textArea).toBeDisabled();\n  },\n};",
+   "code_caption": "قصة بحالة معطّلة",
+   "narration": "القصة تضبط الوسائط على الحالة المعطّلة، ثم دالة التشغيل تبحث عن العنصر بدوره داخل القصة وتؤكّد أنه معطّل. والقاعدة أن يُبحث بالدور لا بالمحدّد، لأن الدور يختبر ما يراه المستخدم والتقنيات المساعدة. والوسائط تجعل الحالة صريحة في القصة. والنتيجة اختبار يعمل داخل الأداة نفسها. والقراءة تصير قريبة من الاستخدام. والتفصيل الأول هو أساس الباقي.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-text-area-disabled-play-function-solution-p03",
+   "kicker": "الإثبات",
+   "kicker_en": "The proof",
+   "title": "الكتابة لا تُغيّر شيئًا",
+   "title_en": "Typing changes nothing",
+   "code": "await userEvent.type(textArea, 'Hello, world!');\nexpect(textArea).toHaveValue('');",
+   "code_caption": "محاولة كتابة ثم تأكيد الفراغ",
+   "narration": "الإثبات الحقيقي أن تُحاول الكتابة ثم تؤكّد أن القيمة بقيت فارغة. والقاعدة أن يُختبر السلوك لا السمة وحدها، لأن السمة قد تكون موجودة والسلوك غير مصحوب بها. والمحاولة تُظهر أن الحقل لا يقبل مدخلًا فعلًا. والنتيجة اختبار يفشل لو صار الحقل قابلًا للكتابة. وهذا ما يجعله ذا قيمة. والتفصيل الثاني يكمّل الأول. والاثنان معًا يُثبتان الحالة.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-text-area-disabled-play-function-solution-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ما لا يُختبر بهذه الطريقة",
+   "title_en": "What this does not cover",
+   "items": [
+    "لا يُثبت أن النمط صحيح",
+    "ولا أن السبب معلن للمستخدم",
+    "فالوصولية تحتاج فحصًا آخر"
+   ],
+   "narration": "الاختبار يُثبت أن الحقل معطّل وأن الكتابة لا تعمل، لكنه لا يُثبت أن السبب معلن للمستخدم ولا أن النمط يوضّح الحالة. والقاعدة أن تُفصل اختبارات السلوك عن فحص الوصولية، لأن لكل منهما أدواته. والنتيجة تغطية واضحة الحدود. والاختبار لا يدّعي أكثر مما يقيس. والفحص الآخر يكمل الصورة. والحدّ المعلن أفضل من طمأنينة كاذبة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-text-area-disabled-play-function-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إطار عمل للأنماط بأدوات مساعدة",
+   "title_en": "Tailwind",
+   "title_px": 88,
+   "byline": "القسم التالي · إطار عمل للأنماط بأدوات مساعدة",
+   "url": "/book/kinney/tailwind/index/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إطار عمل للأنماط بأدوات مساعدة: إطار عمل للأنماط بأدوات مساعدة.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

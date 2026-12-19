@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--iam-policy-exercise",
+ "book": "kinney",
+ "title": "Exercise: IAM Policy for a Deploy Bot (تمرين: سياسة IAM لبوت النشر)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--iam-policy-exercise.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--iam-policy-exercise-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "مستخدم غرضه النشر",
+   "title_en": "A user whose only job is deploying",
+   "items": [
+    "مستخدم خدمة باسم بوت النشر",
+    "بلا وصول إلى وحدة التحكم",
+    "ومفاتيح وصول للبرمجة"
+   ],
+   "narration": "في هذا التمرين تنشئ مستخدم خدمة غرضه الوحيد نشر واجهتك الأمامية: يستطيع مزامنة الملفات إلى حاوية محدّدة وتحديث توزيع، ولا يستطيع فعل شيء آخر. وبلا وصول إلى وحدة التحكم، فوجوده للبرمجة لا للبشر.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--iam-policy-exercise-p02",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "بيانات الاعتماد مسؤوليتك",
+   "title_en": "Credentials are your problem now",
+   "items": [
+    "على منصة استضافة المنصة تتولّى الأمر",
+    "وعلى AWS أنت من يكتب الأذونات",
+    "فالحدّ هو ما يحمي الحساب"
+   ],
+   "narration": "كل خط نشر يحتاج بيانات اعتماد. على منصة استضافة تتولّى المنصة ذلك عنك، فلا تفكر أبدًا في الأذونات التي تملكها عملية النشر. أما على AWS فأنت من يكتب الأذونات، والحدّ الذي تكتبه هو ما يحمي حسابك حين تتسرّب مفاتيح بوت النشر.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--iam-policy-exercise-p03",
+   "kicker": "السياسة",
+   "kicker_en": "The policy",
+   "title": "أربع عمليات بالضبط",
+   "title_en": "Exactly four actions",
+   "items": [
+    "رفع الكائنات وحذفها",
+    "وسرد محتوى الحاوية",
+    "وتحديث التوزيع وإبطال ذاكرته"
+   ],
+   "narration": "السياسة تسمح بأربع عمليات بالضبط: رفع الكائنات وحذفها في الحاوية المحدّدة، وسرد محتوى تلك الحاوية، ثم تحديث التوزيع وإبطال ذاكرته على التوزيع المحدّد. ولا شيء غير ذلك: لا وصول إلى مستخدمين ولا إلى حاويات أخرى، فحين تُسرق المفاتيح يكون الضرر محدودًا.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--iam-policy-exercise-p04",
+   "kicker": "التحقّق",
+   "kicker_en": "Verifying",
+   "title": "اختبر الحدّ نفسه",
+   "title_en": "Test the boundary itself",
+   "items": [
+    "ملف تعريف مسمّى للبوت",
+    "واسأل من أنا لأتأكد",
+    "وجرّب أمرًا لا ينبغي أن يعمل"
+   ],
+   "narration": "بعد الإعداد أنشئ ملف تعريف مسمّى للبوت، ثم اسأل الخدمة من أنا للتأكد من أن المفاتيح صحيحة وأن الملف يعمل. وأفضل اختبار أن تجرّب أمرًا لا ينبغي لبوت النشر أن يملكه، مثل سرد المستخدمين: إن نجح، فالسياسة أوسع مما تظن. وأبقِ المستخدم موجودًا، فستحتاجه في درس النشر المستمر.",
+   "duration": 24.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--iam-policy-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "تمرين سياسة بوت النشر · الحل",
+   "url": "/book/kinney/aws/iam-policy-solution/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حلّ تمرين سياسة بوت النشر: المستخدم، ومفاتيح الوصول، والسياسة التي تسمح بأربع عمليات بالضبط.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

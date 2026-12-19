@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--edge-function-use-cases",
+ "book": "kinney",
+ "title": "Common Use Cases (حالات الاستخدام الشائعة)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--edge-function-use-cases.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--edge-function-use-cases-p01",
+   "kicker": "الفئة",
+   "kicker_en": "The class",
+   "title": "ما يجب أن يحدث في كل طلب",
+   "title_en": "What must happen on every request",
+   "items": [
+    "قبل أن يرى العميل شيئًا",
+    "وقبل أن يصل الطلب إلى الأصل",
+    "بمنطق صغير وسريع"
+   ],
+   "narration": "تحلّ دوال الحافة فئة محدّدة من المشكلات: أمورًا تحتاج إلى إنجازها في كل طلب أو في كل استجابة، قبل أن يرى العميل أو الأصل حركة المرور، بمنطق صغير يعمل عند الحافة لا في الخادم.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--edge-function-use-cases-p02",
+   "kicker": "الكتابة",
+   "kicker_en": "Rewriting",
+   "title": "إعادة كتابة لا يراها العميل",
+   "title_en": "A rewrite the client never sees",
+   "items": [
+    "المتصفّح يعرض العنوان الأصلي",
+    "والحافة تقدّم محتوى آخر",
+    "وإعادة التوجيه يراها العميل"
+   ],
+   "narration": "إعادة الكتابة تغيّر مسار الطلب دون أن يعلم العميل: المتصفّح يعرض العنوان الأصلي، والحافة تقدّم المحتوى من مسار مختلف. أما إعادة التوجيه فتخبر المتصفّح بالذهاب إلى عنوان جديد، فيراه في شريط العنوان. والاستخدام الأشهر أن تضيف الحافة اسم الملف الافتراضي إلى المسار المنتهي بشرطة.",
+   "duration": 22.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--edge-function-use-cases-p03",
+   "kicker": "الأمان",
+   "kicker_en": "Security",
+   "title": "رؤوس وفحص مصادقة",
+   "title_en": "Headers and an auth check",
+   "items": [
+    "رؤوس أمان على كل استجابة",
+    "ومصادقة أساسية لبيئة الاختبار",
+    "والتحقق الحقيقي يحتاج توقيعًا"
+   ],
+   "narration": "على استجابة المشاهد تضيف دالة الحافة رؤوس الأمان إلى كل استجابة. وعلى طلب المشاهد تستطيع فحص المصادقة قبل أن يصل الطلب إلى أصلك: مصادقة أساسية لبيئة الاختبار تُغلق الموقع عن الغرباء، أما المصادقة الحقيقية فتحتاج التحقق من توقيع الرمز، وهذا يحتاج مكتبة تشفير أو استدعاءً شبكيًا، وهو ما تفعله الدالة الأثقل لا دالة الحافة.",
+   "duration": 27.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--edge-function-use-cases-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "لكل حالة مشغّلها",
+   "title_en": "Every case has its trigger",
+   "items": [
+    "التوجيه الجغرافي من ترويسة",
+    "وكشف اللغة من ترويسة الطلب",
+    "والمشغّل يتبع الحالة"
+   ],
+   "narration": "التوجيه الجغرافي يستفيد من ترويسات تحديد الموقع التي تضيفها الخدمة قبل وصول الطلب، وكشف اللغة يستفيد من ترويسة اللغة المفضّلة. وكل حالة استخدام تقابل نوع حدث محدّدًا، والدالة الأخف تكفي حين لا تحتاج مكتبة أو شبكة، وإلا فالأثقل هي الخيار.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--edge-function-use-cases-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار A/B على الحافة",
+   "title_en": "A/B Testing at the Edge",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار A/B على الحافة",
+   "url": "/book/kinney/aws/ab-testing-at-the-edge/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى اختبار A/B على الحافة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

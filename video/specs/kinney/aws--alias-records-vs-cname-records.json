@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--alias-records-vs-cname-records",
+ "book": "kinney",
+ "title": "Alias Records vs. CNAME Records (سجلات Alias مقابل سجلات CNAME)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--alias-records-vs-cname-records.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--alias-records-vs-cname-records-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "قمة النطاق لا تقبل CNAME",
+   "title_en": "The apex refuses a CNAME",
+   "items": [
+    "سجل CNAME يشير إلى اسم آخر",
+    "ولا يعمل عند قمة النطاق",
+    "والقمة تحتاج سجلي اسم ومنطقة"
+   ],
+   "narration": "إن كنت قد أدرت DNS من قبل فالأرجح أنك أنشأت سجلات CNAME، فهي الطريقة القياسية لجعل اسم نطاق يشير إلى آخر. لكن بمجرد أن تحاول توجيه النطاق المجرّد إلى CloudFront يبدأ CNAME في التفكك، لأن سجل CNAME لا يمكن استخدامه عند قمة النطاق، والنطاق المجرّد يحتاج سجلي اسم ومنطقة عند القمة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--alias-records-vs-cname-records-p02",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "امتداد خاص بـ Route 53",
+   "title_en": "An extension of Route 53",
+   "items": [
+    "يبدو من الخارج سجل عنوان عاديًا",
+    "ويسأل عنه المحلّل فيحصل على عنوان",
+    "ولا يرى التحويل الوسيط أبدًا"
+   ],
+   "narration": "سجل alias امتداد خاص بـ Route 53 على DNS. من الخارج، من منظور محلّل يستعلم عن نطاقك، يبدو تمامًا كسجل عنوان قياسي: يسأل المحلّل عن سجل العنوان فيحصل على عنوان، ولا يرى التحويل الوسيط أبدًا. والنموذج الذهني أن CNAME يقول اذهب واسأل شخصًا آخر، أما alias فيقول لقد سألت بالفعل نيابة عنك، إليك الجواب.",
+   "duration": 27.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--alias-records-vs-cname-records-p03",
+   "kicker": "المزايا",
+   "kicker_en": "The advantages",
+   "title": "تعمل ومجانية وخطوة واحدة",
+   "title_en": "It works, it is free, it is one step",
+   "items": [
+    "تعمل عند قمة النطاق",
+    "ولا تتقاضى Route 53 عنها",
+    "وتُحلّ في خطوة واحدة"
+   ],
+   "narration": "لسجلات alias ثلاث ميزات ملموسة عند التوجيه إلى خدمات AWS: تعمل عند قمة النطاق، وهذا سبب وجودها الأول؛ وهي مجانية، فلا تتقاضى Route 53 مقابل الاستعلامات التي تُحلّ إلى موارد AWS بينما تكلف الاستعلامات القياسية؛ وتُحلّ في خطوة واحدة، بينما يضيف CNAME بحثًا ثانيًا لحل اسم النطاق الهدف.",
+   "duration": 24.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--alias-records-vs-cname-records-p04",
+   "kicker": "الخطأ",
+   "kicker_en": "The mistake",
+   "title": "وحدة التحكم تسمح ولا يعمل",
+   "title_en": "The console lets you try",
+   "items": [
+    "CNAME عند القمة لا يعمل",
+    "ووحدة التحكم تسمح بالمحاولة",
+    "والنطاق الفرعي يقبل الاثنين"
+   ],
+   "narration": "من الأخطاء التي تُربك الناس إنشاء سجل CNAME للنطاق عند القمة ثم التساؤل عن سبب عدم عمله: وحدة التحكم تسمح لك بالمحاولة، لكن سلوك DNS سيكون غير متوقّع. والقاعدة العملية أن القمة تأخذ alias دائمًا، وأن النطاق الفرعي يقبل الاثنين والأفضل فيه alias، وأن كل خدمة صالحة كهدف لها معرّف نطاق مستضاف تستخدمه.",
+   "duration": 27.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--alias-records-vs-cname-records-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توجيه نطاق إلى CloudFront",
+   "title_en": "Pointing a Domain to CloudFront",
+   "title_px": 88,
+   "byline": "القسم التالي · توجيه نطاق إلى CloudFront",
+   "url": "/book/kinney/aws/pointing-a-domain-to-cloudfront/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى توجيه نطاق إلى CloudFront.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

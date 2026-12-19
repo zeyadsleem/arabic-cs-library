@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--parameter-store-hierarchical-configuration",
+ "book": "kinney",
+ "title": "Parameter Store: Hierarchical Configuration (Parameter Store: التهيئة الهرمية)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Parameter Store: Hierarchical Configuration",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--parameter-store-hierarchical-configuration.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-parameter-store-hierarchical-configuration-p01",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "مخزن مفتاح وقيمة للإعداد",
+   "title_en": "A key-value store for configuration",
+   "items": [
+    "جزء من نظام إدارة الأنظمة",
+    "مخزن لبيانات التهيئة",
+    "مع تشفير وتحقّق وصول وإصدارات ومسارات هرمية"
+   ],
+   "narration": "مخزن المعاملات جزء من نظام إدارة الأنظمة، وهو مخزن مفتاح وقيمة لبيانات التهيئة: نفس نوع البيانات التي كنت تضعها في متغيّرات بيئة الدالة، لكن مع تشفير وتحقّق في الوصول وإصدارات وفضاء أسماء هرمي مدمج. فالانتقال إليه ليس تغييرًا في الشكل بل في الأمان والتتبّع: من قيمة في تهيئة إلى معامل له مسار وإصدار وسياسة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-parameter-store-hierarchical-configuration-p02",
+   "kicker": "الإنشاء",
+   "kicker_en": "Creating",
+   "title": "معامل نصّي ومعامل مشفّر",
+   "title_en": "A plain parameter and an encrypted one",
+   "code": "aws ssm put-parameter \\\n  --name \"/my-frontend-app/production/table-name\" \\\n  --value \"my-frontend-app-data\" --type \"String\" \\\n  --region us-east-1 --output json\n\naws ssm put-parameter \\\n  --name \"/my-frontend-app/production/api-key\" \\\n  --value \"sk_live_abc123xyz\" --type \"SecureString\" \\\n  --region us-east-1 --output json",
+   "code_caption": "قيمة عادية وقيمة مشفّرة بالمسار نفسه",
+   "narration": "أمر الكتابة ينشئ معاملًا جديدًا أو يحدّث قائمًا، ويُعيد الإصدار والطبقة. والنوع هو قرار الأمان: القيمة العادية تُقرأ بنصّ صريح، والمشفّرة تُخزَّن مشفّرة وتحتاج إذنًا لفكّها. فاسم الجدول عادي، ومفتاح الواجهة البرمجية مشفّر. وهذا التمييز هو ما يجعل المخزن صالحًا للأسرار لا للقيم العادية فقط.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-parameter-store-hierarchical-configuration-p03",
+   "kicker": "الهرمية",
+   "kicker_en": "Hierarchy",
+   "title": "المسار هو ما يجمع ويحمي",
+   "title_en": "The path groups and protects",
+   "items": [
+    "تطبيق ثم بيئة ثم مفتاح",
+    "فقراءة بيئة واحدة صارت بادئة واحدة",
+    "وسياسة الوصول تُكتب على شجرة لا على معاملات"
+   ],
+   "narration": "المسارات الهرمية هي الميزة الحقيقية: تطبيق ثم بيئة ثم اسم المعامل، فقراءة كل مفاتيح بيئة واحدة تصير بادئة واحدة، وسياسة الوصول تُكتب على شجرة لا على معاملات متفرّقة. وبهذا يستطيع وكيل أن يقرأ شجرة بيئة الاختبار ولا يرى الإنتاج إطلاقًا. وهذا حدّ أمني حقيقي لا تعليمة في وثيقة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-parameter-store-hierarchical-configuration-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "مخزن تهيئة لا سجلّ أسرار كامل",
+   "title_en": "A config store, not a full secret manager",
+   "items": [
+    "الإصدارات تتيح التتبّع لا التدوير",
+    "والتدوير والانتهاء في خدمة أخرى",
+    "فاعرف أين ينتهي هذا المخزن"
+   ],
+   "narration": "هذا المخزن يعطيك الإصدارات والتتبّع والتحكّم في الوصول، لكنه ليس سجلّ أسرار كاملًا: التدوير التلقائي وتواريخ الانتهاء والاسترجاع بعد الحذف في خدمة أخرى. فاعرف أين ينتهي كل مخزن قبل أن تبني عليه، وإلا انتهى بك الأمر إلى إدارة أسرار بتشغيل يدوي تظنّه آليًّا. والدرس التالي يأخذ هذا الفرق صراحةً.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-parameter-store-hierarchical-configuration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Secrets Manager: التدوير والتشفير",
+   "title_en": "Secrets Manager: Rotation and Encryption",
+   "title_px": 88,
+   "byline": "القسم التالي · Secrets Manager: التدوير والتشفير",
+   "url": "/book/kinney/aws/secrets-manager-rotation-and-encryption/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التدوير والتشفير في خدمة الأسرار: Secrets Manager: التدوير والتشفير.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

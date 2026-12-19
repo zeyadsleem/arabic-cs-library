@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--dynamic-workflows",
+ "book": "kinney",
+ "title": "Dynamic Workflows (سيَرات العمل الديناميكية)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Dynamic Workflows",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--dynamic-workflows.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-dynamic-workflows-p01",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "سكربت ينسّق الوكلاء",
+   "title_en": "A script that coordinates agents",
+   "items": [
+    "سير العمل الديناميكي سكربت ينسّق وكلاء فرعيين",
+    "يكتبه Claude لمهمتك",
+    "وتشغّله بيئة التشغيل في الخلفية"
+   ],
+   "narration": "كلمة سير العمل تُستخدم لأشياء كثيرة، وهنا تعني شيئًا واحدًا محدّدًا: سكربت ينسّق العديد من الوكلاء الفرعيين، وكل منهم يبدأ بسياق جديد وموجز مكتوب ولا يعيد سوى تقرير نهائي. يكتب Claude السكربت لمهمتك، وتشغّله بيئة التشغيل المدمجة في الخلفية بينما تبقى جلستك مستجيبة. فبدلًا من تمثيل الخطة بالكلمات، تمثّلها بالشيفرة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-dynamic-workflows-p02",
+   "kicker": "السياق",
+   "kicker_en": "Context",
+   "title": "الجواب النهائي وحده",
+   "title_en": "Only the final answer",
+   "items": [
+    "الحلقات والتفرّعات تعيش في متغيّرات السكربت",
+    "فلا يرى السياق كل تقرير في الطريق",
+    "بل الإجابة النهائية وحدها"
+   ],
+   "narration": "لا يزال Claude يكتب الخطة، والذي ينتقل إلى الشيفرة هو تشغيلها. فالحلقات والتفرّعات والنتائج الوسيطة تعيش في متغيّرات السكربت، فلا يحصل سياق Claude إلا على الإجابة النهائية، لا على كل تقرير في الطريق. والتدفّق التحكّمي شيفرة عادية فترتيب الخطوات حتمي، أما الوكلاء داخله فليسوا كذلك، فكل منهم لا يزال نموذجًا ومخرجاته قد تتفاوت.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-dynamic-workflows-p03",
+   "kicker": "المفردات",
+   "kicker_en": "Vocabulary",
+   "title": "أسماء تصنع النموذج الذهني",
+   "title_en": "The names that make the model",
+   "code": "export const meta = { name: 'route-audit', description: 'Audit routes' };\n\nconst routes = await agent('List API routes as JSON', { schema: ROUTES });\n\nconst findings = await pipeline(routes.items, (route) =>\n  agent('Review authorization on ' + route.path, { schema: FINDING }),\n);\n\nlog('Reviewed ' + findings.length + ' routes');\nreturn findings;",
+   "code_caption": "أصغر مثال مفيد: مسح ثم مراجعة ثم إعادة",
+   "narration": "تظهر أسماء قليلة باستمرار وهي معًا النموذج الذهني: كائن يسمّي سير العمل ويصفه، ونداء يشغّل وكيلًا فرعيًا واحدًا ويقبل وصف شكل الكائن المطلوب، وخط أنابيب يرسل كل عنصر خلال كل مرحلة، وتوازٍ يشغّل قائمة دوال وينتظرها، ومرحلة تبدأ مجموعة تقدّم مسماة، وسجل يكتب رسالة تقدّم، ونداء لسير عمل محفوظ، ووسائط، وميزانية تخبر السكربت بكم رمز بقي له.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-dynamic-workflows-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "ما ليس في المثال",
+   "title_en": "What the example leaves out",
+   "items": [
+    "لا تعليمة تطلب من الوكيل أن يتذكّر كل نتيجة",
+    "فالسكربت يحمل ذلك والإعادة وحدها يراها",
+    "وثمّة ثغرة: لا معالجة للفشل"
+   ],
+   "narration": "لاحظ ما ليس في المثال: لا توجد تعليمة تطلب من Claude أن يتذكّر كل نتيجة أو يحصيها، فالسكربت يحمل كل ذلك والإعادة هي الشيء الوحيد الذي يراه. وثمّة ثغرة: لا معالجة للفشل، فعدّ العناصر يحصي الفاشل أيضًا، فيمكن لسطر السجل أن يبالغ في عدد ما روجع، وإن فشل النداء الأول طرح السطر التالي.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-dynamic-workflows-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تشغيل سير العمل",
+   "title_en": "Running Workflows",
+   "title_px": 88,
+   "byline": "القسم التالي · تشغيل سير العمل",
+   "url": "/book/kinney/ai-development-setup/running-workflows/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تشغيل سير العمل نفسه: تشغيل سير العمل.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/self-testing-ai-agents--add-a-nightly-verification-workflow-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Lecture 11 of 16 (المحاضرة 11 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--add-a-nightly-verification-workflow-solution.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--add-a-nightly-verification-workflow-solution-p01",
+   "kicker": "المكان",
+   "kicker_en": "The place",
+   "title": "حيث تعيش الفحوص البطيئة",
+   "title_en": "Where slow checks live",
+   "items": [
+    "ليليًا لا في كل طلب",
+    "لأنها أبطأ وأوسع",
+    "فتخرج من الحلقة السريعة"
+   ],
+   "narration": "سير العمل الليلي هو المكان الذي تعيش فيه الفحوص البطيئة: كل ما استُبعد عمدًا من حلقة طلب الدمج لأنه أبطأ أو أوسع أو أغلى. والفكرة أن الفحص السريع يبقى سريعًا، وأن الفحص الشامل يعمل في وقته.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--add-a-nightly-verification-workflow-solution-p02",
+   "kicker": "المُشغِّل",
+   "kicker_en": "The trigger",
+   "title": "جدول لا حدث",
+   "title_en": "A schedule, not an event",
+   "items": [
+    "يعمل بجدول",
+    "لا عند كل دفع",
+    "فلا يبطئ أحدًا"
+   ],
+   "narration": "المُشغِّل هو الفرق: السير يعمل بجدول لا عند كل دفع، ولذلك لا يبطئ أحدًا ولا يستهلك حصّة الفريق. وتستطيع أن تضيف تشغيلًا يدويًا عند الحاجة، وهو ما يفيد حين تريد أن تتحقّق قبل إصدار.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--add-a-nightly-verification-workflow-solution-p03",
+   "kicker": "النتيجة",
+   "kicker_en": "The outcome",
+   "title": "فشل يصل إلى أحد",
+   "title_en": "A failure someone sees",
+   "items": [
+    "الفشل لا يُتجاهل",
+    "فتُفتح مشكلة",
+    "أو يُبلَّغ من يهمّه"
+   ],
+   "narration": "الحدّ الذي يُنسى أن سيرًا ليليًا يفشل بصمت لا قيمة له: النتيجة يجب أن تصل إلى أحد، بمشكلة تُفتح أو إبلاغ لمن يهمّه. وسير عمل أخضر دائمًا قد يكون معطّلًا لا سليمًا، وهو ما لا يكتشفه إلا من ينظر.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--add-a-nightly-verification-workflow-solution-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "حلقة سريعة وأخرى عميقة",
+   "title_en": "A fast loop and a deep one",
+   "items": [
+    "الدفع يبقى سريعًا",
+    "والفحص العميق في الليل",
+    "فلا مقايضة بينهما"
+   ],
+   "narration": "الأثر أنك لا تقايض بين السرعة والعمق: حلقة الدفع تبقى سريعة، والفحص العميق يعمل في الليل على الشيفرة نفسها. وهذا التوزيع هو ما يجعل الفريق يقبل فحوصًا ثقيلة، لأن أحدًا لا ينتظرها في أثناء عمله.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents--add-a-nightly-verification-workflow-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "واجهات Playwright المتقدمة",
+   "title_en": "Advanced Playwright APIs",
+   "title_px": 88,
+   "byline": "القسم التالي · واجهات Playwright المتقدمة",
+   "url": "/book/kinney/self-testing-ai-agents/advanced-playwright-apis/",
+   "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى واجهات Playwright المتقدمة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

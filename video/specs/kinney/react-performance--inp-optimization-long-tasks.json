@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--inp-optimization-long-tasks",
+ "book": "kinney",
+ "title": "INP Optimization & Long Tasks (تحسين INP والمهام الطويلة)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--inp-optimization-long-tasks.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--inp-optimization-long-tasks-p01",
+   "kicker": "المفارقة",
+   "kicker_en": "The irony",
+   "title": "سريع ثم يتجمّد",
+   "title_en": "Fast, then frozen",
+   "items": [
+    "تحميل سريع",
+    "ثم نقرة لا تجيب",
+    "فالبطء في التفاعل"
+   ],
+   "narration": "يبدو تطبيقك سريعًا: تُحمَّل الصفحة بسرعة ويظهر المحتوى في الحال، ثم ينقر المستخدم زرًّا فلا شيء. والمشكلة أن ما قِسته هو التحميل، بينما ما يشعر به المستخدم هو استجابة كل تفاعل بعد ذلك.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--inp-optimization-long-tasks-p02",
+   "kicker": "المقياس",
+   "kicker_en": "The metric",
+   "title": "كل تفاعل لا أول نقرة",
+   "title_en": "Every interaction, not the first",
+   "items": [
+    "يقيس زمن الاستجابة",
+    "لكل نقرة ولمسة",
+    "طوال الزيارة"
+   ],
+   "narration": "المقياس الذي يهمّ يقيس سرعة الاستجابة لكل التفاعلات في أثناء الزيارة كلها، لا النقرة الأولى وحدها. وهذا ما يجعله صادقًا مع تجربة المستخدم: البطء الذي يشتكي منه غالبًا يحدث في التفاعل الخامس لا الأول.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--inp-optimization-long-tasks-p03",
+   "kicker": "العلّة",
+   "kicker_en": "The cause",
+   "title": "مهمة طويلة تحجز الخيط",
+   "title_en": "A long task blocks the thread",
+   "items": [
+    "عمل ثقيل في مهمة واحدة",
+    "فلا يستجيب شيء",
+    "حتى تنتهي"
+   ],
+   "narration": "العلّة أن العمل الثقيل يقع في مهمة واحدة تحجز الخيط الرئيسي، فلا يستجيب شيء حتى تنتهي. ولهذا لا يفيدك أن تسرّع بداية المهمة: المهم أن تقطّعها إلى أجزاء تترك بينها فرصة للمتصفح أن يستجيب.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--inp-optimization-long-tasks-p04",
+   "kicker": "العلاج",
+   "kicker_en": "The fix",
+   "title": "قطّع وأجّل",
+   "title_en": "Split and defer",
+   "items": [
+    "قسّم العمل",
+    "وأجّل غير العاجل",
+    "واستخدم واجهات الجدولة"
+   ],
+   "narration": "العلاج ثلاثة: قسّم العمل الثقيل إلى أجزاء، وأجّل ما ليس عاجلًا إلى ما بعد التفاعل، واستخدم واجهات الجدولة الحديثة لتعطي المتصفح فرصة. والقاعدة أن الأولوية لما يلمسه المستخدم الآن، لا لما بدأ أولًا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--inp-optimization-long-tasks-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مراقبة INP في الإنتاج",
+   "title_en": "INP Production Monitoring",
+   "title_px": 88,
+   "byline": "القسم التالي · مراقبة INP في الإنتاج",
+   "url": "/book/kinney/react-performance/inp-production-monitoring/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى مراقبة INP في الإنتاج.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

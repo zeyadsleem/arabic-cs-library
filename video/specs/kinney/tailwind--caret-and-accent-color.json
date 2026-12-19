@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--caret-and-accent-color",
+ "book": "kinney",
+ "title": "Caret and Accent Color (لون المؤشّر ولون التمييز)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Caret and Accent Color",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--caret-and-accent-color.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-caret-and-accent-color-p01",
+   "kicker": "الخاصيتان",
+   "kicker_en": "The two properties",
+   "title": "مؤشّر النصّ ولون التمييز",
+   "title_en": "The text cursor and the accent",
+   "items": [
+    "الأولى تلوّن المؤشّر الوامض",
+    "والثانية تلوّن عناصر التحكّم الأصلية",
+    "وكلتاهما تُضبط من الأصناف"
+   ],
+   "narration": "خاصيتان صغيرتان تُحسّان التفاصيل: الأولى تلوّن المؤشّر الوامض في حقول الإدخال ومناطق النصّ، والثانية تلوّن عناصر التحكّم الأصلية كمربعات الاختيار والأزرار الدائرية. والقاعدة أن تُضبطا مع هوية الواجهة، لأن الافتراضي يبدو غريبًا بجوار لوحة ألوان مصمّمة. والأثر صغير لكنه مرئي في كل تفاعل. والتفاصيل هي ما يجعل الواجهة تبدو متّسقة. والقيم تُؤخذ من سمة المشروع.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-caret-and-accent-color-p02",
+   "kicker": "المؤشّر",
+   "kicker_en": "The caret",
+   "title": "صنف بلون السمة",
+   "title_en": "A utility with a theme colour",
+   "code": "<input type=\"text\" class=\"border caret-rose-500\" />",
+   "code_caption": "لون من السمة",
+   "narration": "لون المؤشّر يُضبط بصنف يبدأ بكلمة المؤشّر ويتبعه لون من سمّتك، فيولّد الخاصية بقيمة من متغيّرات السمة. والقاعدة أن تُستخدم ألوان السمة لا قيمًا مباشرة، لأن اللون المباشر لا يتغيّر مع الوضع الداكن. وهناك أصناف جاهزة للوراثة والحالة الحالية والشفافية. والنتيجة سطر واحد بلا ملف أنماط. والاتساق يأتي مجانًا. والقراءة تبقى على الكاتب.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-caret-and-accent-color-p03",
+   "kicker": "قيمة مخصّصة",
+   "kicker_en": "A custom value",
+   "title": "قوس مربّع",
+   "title_en": "Square brackets",
+   "code": "<input type=\"text\" class=\"border caret-[#123456]\" />\n<input type=\"text\" class=\"border caret-[var(--custom-cursor-color)]\" />",
+   "code_caption": "لون خارج السمة",
+   "narration": "للألوان التي ليست في السمّة تُستخدم صيغة القيمة المخصّصة داخل قوسين مربّعين، إما لونًا مباشرًا أو إشارة إلى متغيّر معرّف في الأنماط. والقاعدة أن يُفضَّل المتغيّر على القيمة المباشرة، لأن المتغيّر يُعدّل في مكان واحد. والقيمة المباشرة تبقى معقولة لتجربة سريعة. والصنف يحمل الخاصية كما هي. والفرق بين الطريقين هو فرق في الصيانة. والاختيار الواعي يوفّر وقتًا.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-caret-and-accent-color-p04",
+   "kicker": "التمييز",
+   "kicker_en": "The accent",
+   "title": "عناصر التحكّم الأصلية",
+   "title_en": "Native controls",
+   "items": [
+    "مربعات الاختيار والأزرار الدائرية",
+    "تأخذ لونًا واحدًا للتمييز",
+    "فيتوحّد شكلها مع الهوية"
+   ],
+   "narration": "لون التمييز يُلوّن العناصر الأصلية التي يرسمها المتصفّح: مربع الاختيار، والزرّ الدائري، وشريط التقدّم. والقاعدة أن يُضبط حين تكون العناصر الأصلية جزءًا من الواجهة، لأن لونها الافتراضي يختلف بين المتصفّحات والأنظمة. والتوحيد يجعل الشكل مقصودًا لا موروثًا. وهو أرخص من بناء عناصر مخصّصة. والوصولية تبقى كما هي. والتفصيل الصغير يُقرأ كعناية.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-caret-and-accent-color-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاقتطاع والالتفاف",
+   "title_en": "Truncation and Wrapping",
+   "title_px": 88,
+   "byline": "القسم التالي · الاقتطاع والالتفاف",
+   "url": "/book/kinney/tailwind/truncation-and-wrapping/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الاقتطاع والالتفاف: الاقتطاع والالتفاف.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

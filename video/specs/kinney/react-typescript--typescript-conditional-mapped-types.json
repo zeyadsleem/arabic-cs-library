@@ -1,0 +1,110 @@
+{
+ "id": "kinney/react-typescript--typescript-conditional-mapped-types",
+ "book": "kinney",
+ "title": "Conditional and Mapped Types (الأنواع الشرطية والمُسقطة)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Conditional and Mapped Types",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-conditional-mapped-types.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-conditional-mapped-types-p01",
+   "kicker": "التشبيه",
+   "kicker_en": "The analogy",
+   "title": "شرط وحلقة في عالم الأنواع",
+   "title_en": "An if and a loop in type land",
+   "items": [
+    "إن كان نظام الأنواع لغة",
+    "فهذه أدوات التحكّم فيه",
+    "ومنها تُبنى المكتبات الكبرى"
+   ],
+   "narration": "إن كان نظام الأنواع لغة برمجة، فهذه الأنواع هي تدفّق التحكّم والحلقات فيه: تحوّل أنواعًا وتنشئ جديدة من موجودة وتبني منطقًا على مستوى الأنواع. وهي الأدوات التي تجعل مكتبات كبيرة ممكنة. وفهمها يفسّر كيف تُشتق الأنواع في تلك المكتبات، بدل أن تكون سحرًا تقرأه ولا تعرف من أين جاء.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-conditional-mapped-types-p02",
+   "kicker": "الشرطي",
+   "kicker_en": "Conditional",
+   "title": "إن كان يمتد فكذا وإلا كذا",
+   "title_en": "If it extends, then this, else that",
+   "code": "type IsString<T> = T extends string ? true : false;\n\ntype Flatten<T> = T extends Array<infer Item> ? Item : T;\n\ntype Num = Flatten<number[]>; // number",
+   "code_caption": "شرط على النوع واستخراج",
+   "narration": "النوع الشرطي يتبع نمطًا واحدًا: إن كان النوع يمتد من آخر فالأول وإلا الثاني. ويُستخدم لاستخراج نوع داخلي: مفكوك المصفوفة أو نوع العنصر. والقيمة العملية أنك تكتب قاعدة مرة تنطبق على أنواع كثيرة، بدل تعريف لكل حالة. والقاعدة أن تبدأ من حالة واحدة بسيطة، فالتعقيد يأتي سريعًا في هذه الأنواع.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-conditional-mapped-types-p03",
+   "kicker": "الاستخراج",
+   "kicker_en": "Infer",
+   "title": "استخرج النوع من داخله",
+   "title_en": "Extract the type from inside",
+   "code": "type ReturnType<T> = T extends (...args: any[]) => infer R ? R : never;\ntype UnwrapPromise<T> = T extends Promise<infer U> ? U : T;",
+   "code_caption": "نوع مُستخرج من دالة أو وعد",
+   "narration": "الكلمة المفتاحية للاستخراج تتيح سحب نوع من داخل آخر: نوع ما تُعيده دالة، أو ما يحمله وعد. وهي ما يجعل الأنواع المشتقة ممكنة بلا كتابة يدوية. والقيمة أنك تحصل على النوع الصحيح تلقائيًا حتى بعد تغيير الدالة. ومن يكتب النوع بيده ينسى تحديثه، ومن يستخرجه لا ينسى لأن المترجم يحدّثه.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-conditional-mapped-types-p04",
+   "kicker": "الخصائص",
+   "kicker_en": "Props",
+   "title": "خصائص مكوّن تُستخرج",
+   "title_en": "A component's props extracted",
+   "code": "type ComponentProps<T> = T extends React.ComponentType<infer P> ? P : never;\n\ntype ButtonProps = ComponentProps<typeof Button>;",
+   "code_caption": "نوع خصائص من المكوّن",
+   "narration": "استخراج خصائص مكوّن من نوعه نفسه من أكثر التطبيقات فائدة: تأخذ المكوّن فتحصل على نوع خصائصه. فتُبنى أنواع جديدة على ما يقبله المكوّن بلا تكرار. وهذا ما تفعله المكتبات حين تغلّف مكوّنًا وتحافظ على خصائصه. والقاعدة أن تُشتق من المكوّن لا من نسخة مكتوبة من خصائصه، فالنسخة تفترق عند أول تعديل.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-conditional-mapped-types-p05",
+   "kicker": "الإسقاط",
+   "kicker_en": "Mapping",
+   "title": "نوع يُبنى من مفاتيح آخر",
+   "title_en": "A type built from another's keys",
+   "code": "type Readonly<T> = {\n  readonly [P in keyof T]: T[P];\n};\n\n// or make every property optional\ntype PartialUser = { [P in keyof User]?: User[P] };",
+   "code_caption": "مفاتيح تُمرَّر وتُعدَّل",
+   "narration": "النوع المُسقط يبني نوعًا من مفاتيح آخر: يمرّ عليها ويعدّل كل خاصية، بجعلها للقراءة فقط أو اختيارية أو غير ذلك. وبهذا تُصنع أنواع مشتقة بلا تكرار. والقاعدة أن تُشتق لا أن تنسخ: نسخة مكتوبة بيدك تفترق عن الأصل عند أول حقل جديد. والاشتقاق يجعل التغيير ينتشر تلقائيًا، وهو نصف فائدة النظام كله.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-conditional-mapped-types-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "غوص عميق في الأنواع العامة في TypeScript",
+   "title_en": "TypeScript Generics Deep Dive",
+   "title_px": 88,
+   "byline": "القسم التالي · غوص عميق في الأنواع العامة في TypeScript",
+   "url": "/book/kinney/react-typescript/typescript-generics-deep-dive/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى الأنواع العامة بعمق، انتقل إلى غوص عميق في الأنواع العامة في TypeScript.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--worktrees",
+ "book": "kinney",
+ "title": "Worktrees (أشجار العمل)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--worktrees.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--worktrees-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "تعديل يمحو تعديلًا",
+   "title_en": "One edit overwrites another",
+   "items": [
+    "وكيلان في نسخة العمل نفسها",
+    "فتتخطّى تعديلات أحدهما الأخرى",
+    "وشجرة عمل لكل منهما"
+   ],
+   "narration": "شغّل وكيلين في نسخة العمل نفسها فتتخطّى تعديلات أحدهما الأخرى خلال دقائق. والإصلاح المعتاد شجرة عمل: نسخة إضافية من المستودع نفسه في مجلدها الخاص، بملفاتها وفرعها، فلا يكتب أحد فوق أحد.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--worktrees-p02",
+   "kicker": "الحدود",
+   "kicker_en": "The limits",
+   "title": "أضيق مما يبدو",
+   "title_en": "Narrower than it looks",
+   "items": [
+    "تقلّل تصادمات الملفات",
+    "ولا تعزل الخدمات ولا المنافذ",
+    "ولا قواعد البيانات ولا الأسرار"
+   ],
+   "narration": "ذلك الإصلاح أضيق مما يبدو: أشجار العمل تقلّل تصادمات الملفات، لكنها لا تعزل الخدمات ولا المنافذ ولا قواعد البيانات ولا الأسرار ولا القرارات. وتلك الثغرة أكبر مصدر لإرباك الفرق التي تظنّ أنها عزلت كل شيء. فالملفات والفهرس والرأس منفصلة لكل شجرة، أما الإيداعات والفروع والمخبأ والإعداد فمشتركة بينها جميعًا.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--worktrees-p03",
+   "kicker": "المزالق",
+   "kicker_en": "The traps",
+   "title": "القاعدة ليست ما تظن",
+   "title_en": "The default is not what you think",
+   "items": [
+    "الشجرة تُنشأ من الفرع الافتراضي",
+    "والعمل غير المودَع لا ينتقل",
+    "فأودِع واضبط الفرع على الرأس"
+   ],
+   "narration": "أول ما يؤذيك أن القاعدة ليست ما تظن: الإعداد الذي يمنح وكيلًا فرعيًا شجرة عمل ينشئها من الفرع الافتراضي لمستودعك، لا من الإيداع الذي عليه جلستك، والعمل غير المودَع وغير المدفوع لا ينتقل أبدًا. فأودِع الأساس واضبط مرجع الشجرة على الرأس في إعداداتك. ولا تفترض أن فرق الوكلاء تحترم هذا الإعداد.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--worktrees-p04",
+   "kicker": "التنظيف",
+   "kicker_en": "Cleanup",
+   "title": "قرار ملكية لا ترتيب بيت",
+   "title_en": "An ownership decision",
+   "items": [
+    "القدم ليس دليل هجران",
+    "والحالة النظيفة ليست آمنة",
+    "والحذف يمسح ما هو متجاهَل"
+   ],
+   "narration": "حذف شجرة عمل يبدو كترتيب البيت، لكنه في الحقيقة حكم بأن لا أحد ما زال يحتاج ما فيها. فالقدم ليس دليل هجران: اسأل هل لها إيداعات لا توجد في مكان آخر، فإن كانت متسخة أو غير مدفوعة فلا تحذفها. وحالة نظيفة ليست آمنة أيضًا، فأمر الحذف يمسح الملفات المتجاهَلة، مثل قاعدة بيانات محلية، دون سؤال. وأشجار العمل لا تُذهب التعارضات بل تنقلها إلى وقت الدمج.",
+   "duration": 33.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup--worktrees-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "فرق الوكلاء",
+   "title_en": "Agent Teams",
+   "title_px": 88,
+   "byline": "القسم التالي · فرق الوكلاء",
+   "url": "/book/kinney/ai-development-setup/agent-teams/",
+   "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى فرق الوكلاء.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

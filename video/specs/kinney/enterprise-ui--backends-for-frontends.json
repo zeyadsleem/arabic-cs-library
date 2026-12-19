@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--backends-for-frontends",
+ "book": "kinney",
+ "title": "Backends for Frontends (خوادم الواجهات)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Backends for Frontends",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--backends-for-frontends.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-backends-for-frontends-p01",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "خادم لكل تجربة",
+   "title_en": "A server per experience",
+   "items": [
+    "طبقة خادم خاصّة بعميل بعينه",
+    "خادم واحد لكل تجربة مستخدم",
+    "بدل خادم عام يرضي كل المستهلكين"
+   ],
+   "narration": "خادم الواجهات طبقة خادم خاصّة بعميل بعينه: خادم واحد لكل تجربة مستخدم، بدلًا من خادم عام مشترك يحاول إرضاء الويب والجوال وسطح المكتب وكل مستهلك خارجي في الوقت نفسه. وأكثر الصور صحة أن يملك الفريق نفسه الواجهة والخادم معًا، فيتطوّر الواجهة البرمجية والواجهة معًا بدل التفاوض عبر صفّ منصّة مركزي.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-backends-for-frontends-p02",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "من يجمّع للعميل",
+   "title_en": "Who assembles for the client",
+   "items": [
+    "العميل يحتاج بيانات من عدة خدمات",
+    "والتجميع في الجهاز يستهلك بطارية وشبكة",
+    "والتجميع في خدمة عامة يخدم الجميع بلا تفصيل"
+   ],
+   "narration": "المشكلة التي يحلّها النمط هي التجميع: العميل يحتاج قائمة منتجات مع المخزون والأسعار، وهي في خدمات مختلفة. فإن جمعها في الجهاز استهلك شبكة وبطارية، وإن جمعها في خدمة عامة صار الحلّ واحدًا للجميع بلا تفصيل. فالخادم الخاص يجمّع ويقلّم ويعيد تشكيل ما يحتاجه عميله وحده في طلب واحد.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-backends-for-frontends-p03",
+   "kicker": "الحدود",
+   "kicker_en": "Boundaries",
+   "title": "ما ليس خادم واجهات",
+   "title_en": "What a BFF is not",
+   "items": [
+    "ليس بوابة دخول عامة",
+    "وليس بديلًا عن المصادقة وتحديد المعدّل",
+    "والفصل يمنع أن يصير نقطة اختناق"
+   ],
+   "narration": "الخادم الخاص ليس بوابة دخول عامة: البوابة تخدم كل العملاء بالتساوي وتتولّى المصادقة وتحديد المعدّل والتوجيه، أما هذا الخادم فيخدم تجربة واحدة ويشكّل البيانات لها. والخلط بينهما يجعل كل تغيير في الواجهة يمرّ بفريق المنصّة، وهو عكس ما وُجد النمط لأجله. والفرق في الملكية أهم من الفرق في التقنية.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-backends-for-frontends-p04",
+   "kicker": "العدد",
+   "kicker_en": "Count",
+   "title": "خادم لكل عميل لا لكل خدمة",
+   "title_en": "One per client, not per service",
+   "items": [
+    "واحد للويب وواحد للجوال",
+    "لا واحد لكل خدمة خلفية",
+    "فالعدد يتبع عدد التجارب"
+   ],
+   "narration": "كم خادمًا ينبغي أن تملك؟ العدد يتبع عدد التجارب لا عدد الخدمات: واحد للويب وواحد للجوال، لا واحد لكل خدمة خلفية. فكل خادم إضافي كلفة تشغيل ونشر ومراقبة، وإن تشاركت تجربتان الاحتياجات نفسها فخادم واحد يكفيهما. والنمط يفيد حين تختلف الاحتياجات، ولا يفيد حين تكون كل العملاء تريد الشيء نفسه.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-backends-for-frontends-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "npm مقابل pnpm مقابل Bun: مديرو حزم مساحات العمل",
+   "title_en": "npm vs pnpm vs Bun: Workspace Package Managers",
+   "title_px": 88,
+   "byline": "القسم التالي · npm مقابل pnpm مقابل Bun: مديرو حزم مساحات العمل",
+   "url": "/book/kinney/enterprise-ui/workspace-package-managers/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مديرو حزم مساحات العمل: npm مقابل pnpm مقابل Bun: مديرو حزم مساحات العمل.",
+   "reveal_at": "auto",
+   "duration": 9.5
+  }
+ ]
+}

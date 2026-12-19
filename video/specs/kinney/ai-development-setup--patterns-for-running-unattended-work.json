@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--patterns-for-running-unattended-work",
+ "book": "kinney",
+ "title": "Running Unattended Work (تشغيل العمل بلا إشراف)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Running Unattended Work",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--patterns-for-running-unattended-work.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-running-unattended-work-p01",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "لا أحد يلاحظ",
+   "title_en": "Nobody is watching",
+   "items": [
+    "يزداد كل شيء خطرًا حين تتوقف عن المراقبة",
+    "فلا أحد يلاحظ الحلقة أو الأمر المدمّر",
+    "ولا أحد يرى الفاتورة تتسلق"
+   ],
+   "narration": "يزداد كل شيء خطرًا حين تتوقف عن المراقبة: لا أحد يلاحظ الوكيل يدور في حلقات، أو يلتقط الأمر المدمّر، أو يرى الفاتورة تتسلّق. وهذه الأنماط الأربعة تتيح لك أن تنصرف رغم ذلك: شكل حلقة ينجو من التشغيلات الطويلة، وحدّ لا يستطيع الوكيل الجدال معه، وقائمة قصيرة من القرارات التي ما زالت تحتاجك، وطريقة لتشغيل عدة وكلاء دون أن يتعثّروا.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-running-unattended-work-p02",
+   "kicker": "الشرط",
+   "kicker_en": "The precondition",
+   "title": "بلا فحص إنجاز لا توفير",
+   "title_en": "Without a check there is no saving",
+   "items": [
+    "هذه الأنماط تفترض أن فحوص الإنجاز قائمة",
+    "فحلقة بلا إشراف بفحص ضعيف",
+    "تنتج عملًا خاطئًا واثقًا بسرعة أكبر"
+   ],
+   "narration": "هذه الأنماط تفترض أن أنماط إثبات أنه ينجح قائمة. فالحلقة بلا إشراف مع فحص إنجاز ضعيف لا توفّر وقتك، بل تنتج عملًا خاطئًا واثقًا بسرعة أكبر. فقبل أن تنصرف تأكد أن هناك ما يقرّر أن العمل صحيح: اختبار أو فحص أو مُحكِّم لا يستطيع الوكيل تعديله أو مجادلته.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-running-unattended-work-p03",
+   "kicker": "القاطع",
+   "kicker_en": "The breaker",
+   "title": "أربعة أنواع من الحدود",
+   "title_en": "Four kinds of limits",
+   "items": [
+    "عدّ التكرارات وحدّ الإنفاق",
+    "وحدّ زمني فعلي",
+    "وتوقّف حين يتوقف مقياس التقدّم عن التحسّن"
+   ],
+   "narration": "قاطع الدائرة أربعة حدود: العدّ، بأن تتوقف بعد عدد من التكرارات أو الأدوار، وهو الأبسط والأهم؛ والإنفاق، بأن تتوقف عند حدّ دولاري لأن كلفة التكرارات تتفاوت؛ والوقت، بأن تتوقف عند حدّ زمني فعلي؛ والتعثّر، بأن تتوقف حين يتوقف مقياس تقدّم عن التحسّن، وهو الأقل شيوعًا والأكثر فائدة لأنه في مهمة مستحيلة يُطلق قبل حدّ العدّ بوقت طويل.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-running-unattended-work-p04",
+   "kicker": "البوابات",
+   "kicker_en": "Gates",
+   "title": "ما يبقى لك أنت",
+   "title_en": "What stays yours",
+   "code": "merge: human          # the loop may keep or discard its branch\nstop-file: STOP       # checked at the top of every iteration\nlock: build.lock      # one build at a time",
+   "code_caption": "ثلاث ضوابط تمنع أسوأ الحالات",
+   "narration": "تبقى لك بوابات: قرار الدمج، فالحلقة تستطيع الاحتفاظ بعملها على فرعها أو التراجع عنه، لكن شخصًا يقرّر ما يصل إلى الفرع الرئيسي؛ وملف إيقاف تفحصه الحلقة في بداية كل تكرار وتخرج بنظافة إن وُجد فلا تضطر إلى قتل عملية؛ وقفل موارد للبناء المشترك بمجرد أن تتشارك أكثر من حلقة آلة أو قاعدة بيانات.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-patterns-for-running-unattended-work-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Claude Code و Codex معًا",
+   "title_en": "Claude Code and Codex, Together",
+   "title_px": 88,
+   "byline": "القسم التالي · Claude Code و Codex معًا",
+   "url": "/book/kinney/ai-development-setup/claude-code-and-codex-together/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي Claude Code و Codex معًا: Claude Code و Codex معًا.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

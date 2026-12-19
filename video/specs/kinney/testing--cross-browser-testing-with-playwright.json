@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--cross-browser-testing-with-playwright",
+ "book": "kinney",
+ "title": "Cross-Browser Tests with Playwright (الاختبارات عبر المتصفحات مع Playwright)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Cross-Browser Tests with Playwright",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--cross-browser-testing-with-playwright.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-cross-browser-testing-with-playwright-p01",
+   "kicker": "الحقيقة",
+   "kicker_en": "The reality",
+   "title": "مستخدمون على متصفحات مختلفة",
+   "title_en": "Users on different browsers",
+   "items": [
+    "احتمال أن يكون مستخدمك على متصفح واحد ضعيف",
+    "فالمتصفحات تختلف في التفاصيل",
+    "والاختلاف يظهر عند المستخدم"
+   ],
+   "narration": "احتمال أن يستخدم تطبيقك نسخة المتصفح الأحدث فقط طوال الوقت يقارب احتمال إنهاء أسبوع بلا تعارض دمج واحد. لديك مستخدمون بإعدادات مختلفة: متصفحات متعددة، وربما نسخة قديمة. والاختبار عبر المتصفحات طريقة عملية للتعامل مع هذه الغرائب بدل تجاهلها. والقاعدة أن تعرف الفرق بين متصفح يُختبر ومتصفح يُفترض.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-cross-browser-testing-with-playwright-p02",
+   "kicker": "التثبيت",
+   "kicker_en": "Install",
+   "title": "أداتان تعملان معًا",
+   "title_en": "Two tools working together",
+   "code": "npm install vitest @playwright/test",
+   "code_caption": "أداة وحدة وأداة متصفح",
+   "narration": "الأداتان لهما دور مختلف: واحدة لاختبارات الوحدة، وأخرى لتشغيل المتصفح. والجمع بينهما يسمح باختبار نفس الشيفرة على مستويين. والقاعدة أن تعرف أي أداة تشغّل أي اختبار، لأن خلط المسؤوليات يُنتج اختبارات بطيئة تُشغَّل في كل تغيير، أو سريعة لا تختبر ما تظن. والتسمية الواضحة تمنع الخلط.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-cross-browser-testing-with-playwright-p03",
+   "kicker": "التهيئة",
+   "kicker_en": "Config",
+   "title": "خادم ومتصفح افتراضي",
+   "title_en": "A server and a default browser",
+   "code": "export default defineConfig({\n  webServer: { command: 'npm run dev', port: 3000 },\n  use: { browserName: 'chromium' },\n});",
+   "code_caption": "خادم تطوير ومتصفح افتراضي",
+   "narration": "التهيئة تعرّف خادم التطوير الذي يُشغَّل قبل الاختبارات، والمتصفح الافتراضي الذي تُشغَّل عليه. فتصير التجربة قابلة للتكرار: نفس الخادم ونفس المتصفح في كل مرة. والقاعدة أن يكون الافتراضي متصفحًا واحدًا سريعًا، وأن تُضاف البقية صراحةً. ومن يجعل الجميع افتراضيًا يجعل كل تشغيل اختبار بطيئًا فيُستغنى عنه.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-cross-browser-testing-with-playwright-p04",
+   "kicker": "الغريب",
+   "kicker_en": "The odd ones",
+   "title": "غرائب لا تتكرّر في متصفحك",
+   "title_en": "Quirks your browser never shows",
+   "items": [
+    "اختلاف في التركيز والتواريخ والتخطيط",
+    "تظهر في متصفح لا تستخدمه",
+    "ولا تظهر عندك أبدًا"
+   ],
+   "narration": "قيمة الاختبار عبر المتصفحات أنه يمسك ما لا تراه: اختلاف في التركيز، أو حقول تاريخ تُصيَّر بشكل مختلف، أو تخطيط يتصرّف قليلًا بشكل آخر. وهذه لا تظهر على متصفحك اليومي أبدًا. والقاعدة أن تُخصّص التغطية للمسارات التي تعتمد على المتصفح فعلًا، لا أن تُشغّل كل شيء على كل متصفح، فالكلفة تهدم الفائدة.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-cross-browser-testing-with-playwright-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تغطية الشيفرة",
+   "title_en": "Code Coverage",
+   "title_px": 88,
+   "byline": "القسم التالي · تغطية الشيفرة",
+   "url": "/book/kinney/testing/code-coverage/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تغطية الشيفرة: تغطية الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

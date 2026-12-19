@@ -1,0 +1,116 @@
+{
+ "id": "kinney/full-stack-typescript--class-validator-class-transformer-express",
+ "book": "kinney",
+ "title": "Class Validator and Class Transformer (التحقق بالأصناف وتحويل الكائنات)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Class Validator and Class Transformer",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--class-validator-class-transformer-express.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-class-validator-class-transformer-express-p01",
+   "kicker": "متى",
+   "kicker_en": "When",
+   "title": "حين لا يكفي المخطط",
+   "title_en": "When a schema is not enough",
+   "items": [
+    "فحص الأنواع والمخططات يعطي تحققًا متينًا",
+    "لكن بعض السيناريوهات تحتاج أكثر",
+    "فيدخل التحقق الكائني"
+   ],
+   "narration": "فحص الأنواع الأساسي والمكتبات مثل مخططات التحقق تعطي تحققًا متينًا، لكن سيناريوهات متقدّمة قد تحتاج تقنيات أخرى. وهنا يأتي التحقق الكائني: قواعد مكتوبة على أصناف، وتحويل للكائنات قبل التحقق منها. والفرق ليس في القوة بل في الشكل: قواعد قريبة من تعريف الصنف بدل مخطط منفصل عنه.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-class-validator-class-transformer-express-p02",
+   "kicker": "التثبيت",
+   "kicker_en": "Install",
+   "title": "ثلاث حزم لا اثنتان",
+   "title_en": "Three packages, not two",
+   "code": "npm install class-validator class-transformer reflect-metadata",
+   "code_caption": "المزيّنات والتحويل وبياناتها",
+   "narration": "التثبيت يشمل ثلاث حزم: واحدة للتحقق القائم على المزيّنات، وواحدة لتحويل الكائنات، وواحدة لبيانات المزيّنات الوصفية التي تحتاجها الأولى. ونسيان الثالثة خطأ شائع: يعمل كل شيء حتى تصل إلى قاعدة تعتمد على نوع الخاصية، فتفشل بلا سبب واضح. ثم تُستورد مرة واحدة في التطبيق، وتُفعَّل خيارات المترجم للمزيّنات.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-class-validator-class-transformer-express-p03",
+   "kicker": "الأصناف",
+   "kicker_en": "Classes",
+   "title": "قواعد فوق الخصائص",
+   "title_en": "Rules above the properties",
+   "code": "import { IsString, IsEmail, MinLength } from 'class-validator';\n\nexport class CreateUserDto {\n  @IsString()\n  @MinLength(3)\n  username: string;\n\n  @IsEmail()\n  email: string;\n\n  @IsString()\n  @MinLength(8)\n  password: string;\n}",
+   "code_caption": "اسم وبريد وكلمة مرور بقواعدها",
+   "narration": "صنف التحقق يحمل قواعده فوق خصائصه: نص بحد أدنى للطول، وبريد بشكل صحيح، وكلمة مرور بحد أدنى. وقراءة الصنف تعطيك العقد كاملًا في مكان واحد، بخلاف مخطط منفصل تحتاج أن تصل إليه. والقاعدة تُطبَّق عند حدود الطلب، فيُرفض المدخل قبل أن يصل إلى منطق العمل، ويُعاد الخطأ بحقل واضح.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-class-validator-class-transformer-express-p04",
+   "kicker": "التحويل",
+   "kicker_en": "Transform",
+   "title": "حوّل ثم تحقّق",
+   "title_en": "Transform, then validate",
+   "items": [
+    "الطلب يصل نصوصًا لا أنواعًا",
+    "فالتحويل يحوّل الأرقام والتواريخ",
+    "ثم يتحقق الصنف من النتيجة"
+   ],
+   "narration": "الطلب يصل من الشبكة نصوصًا، حتى حين تتوقع رقمًا أو تاريخًا. والتحويل هو ما يحوّل هذه النصوص إلى أنواعها قبل التحقق، وإلا رفض التحقق كل رقم لأنه نص. فترتيب الخطوتين مهم: تحويل أولًا ثم تحقق، لا العكس. ومن يعكس الترتيب يجد قواعد تفشل على مدخلات صحيحة، ويظن أن المشكلة في القواعد.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-class-validator-class-transformer-express-p05",
+   "kicker": "الحرّاس",
+   "kicker_en": "Guards",
+   "title": "حرّاس أنواع للمنطق المعقّد",
+   "title_en": "Type guards for complex logic",
+   "items": [
+    "قاعدة لا تُعبَّر عنها بمزيّن",
+    "تُكتب حارس نوع",
+    "فيضيّق النوع ويُفهم الخطأ"
+   ],
+   "narration": "ما لا يُعبَّر عنه بمزيّن بسيط يُكتب حارس نوع: دالة تفحص شكل القيمة وتضيّق نوعها، فيعرف المترجم بعدها ما تحمله. وهذا هو الجسر بين المنطق المعقّد ونظام الأنواع. والاختيار بين المزيّن والحارس يتبع التعقيد: قاعدة على خاصية تُكتب مزيّنًا، وقاعدة تربط عدة حقول ببعضها تُكتب حارسًا.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-class-validator-class-transformer-express-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وسيط أخطاء محدّد الأنواع مع Express",
+   "title_en": "Typed Error Middleware with Express",
+   "title_px": 88,
+   "byline": "القسم التالي · وسيط أخطاء محدّد الأنواع مع Express",
+   "url": "/book/kinney/full-stack-typescript/typed-error-middleware-with-express/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتعامل مع الأخطاء التي تنتج عن ذلك، انتقل إلى وسيط أخطاء محدّد الأنواع مع Express.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

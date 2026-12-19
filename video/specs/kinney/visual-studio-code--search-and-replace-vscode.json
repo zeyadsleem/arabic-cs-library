@@ -1,0 +1,100 @@
+{
+ "id": "kinney/visual-studio-code--search-and-replace-vscode",
+ "book": "kinney",
+ "title": "Search and Replace (البحث والاستبدال)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Search and Replace",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--search-and-replace-vscode.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-search-and-replace-vscode-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "رؤية القاعدة كلها",
+   "title_en": "Seeing the whole base",
+   "items": [
+    "البحث يفحص مساحة العمل كلها",
+    "ويعرض المطابقات في شجرة قابلة للطي",
+    "فتغيّر على نطاق واسع بلا تنقّل"
+   ],
+   "narration": "البحث والاستبدال في المحرّر أشبه بعين ترى كل شيء في قاعدة الشيفرة: تحدّد الأسطر التي تحتاج تعديلًا ثم تغيّرها على نطاق واسع بأقل عناء. والقاعدة أن يُبدأ بالبحث قبل الاستبدال، لأن رؤية المطابقات كلها هي ما يجعل القرار آمنًا. والعرض الشجري يعطيك صورة عن انتشار النمط. وهذا يمنع تعديلًا في مكان لم تتوقّعه. والرؤية هنا تحلّ محلّ الحفظ.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-search-and-replace-vscode-p02",
+   "kicker": "التنقيح",
+   "kicker_en": "Narrowing",
+   "title": "تضمين واستبعاد",
+   "title_en": "Include and exclude",
+   "code": "**/*.ts          # only TypeScript files\n!**/*.test.ts    # leave tests out\n**/node_modules  # in the exclude field",
+   "code_caption": "أنماط تحدّد ما يُفحص",
+   "narration": "البحث يفحص كل شيء افتراضيًا، ويمكن تنقيحه بحقل التضمين وحقل الاستبعاد بأنماط مسارات. فتككتب نمطًا لملفات نوع واحد، أو تستبعد مجلدات الحزم والبناء. والقاعدة أن يُستبعد ما لا يُقرأ آليًا قبل البحث، لأن النتائج في مجلدات البناء تُغرق المطابقات الحقيقية. والتضمين والاستبعاد يعملان معًا. والنتيجة قائمة قصيرة يمكن الحكم عليها. والدقة هنا توفّر وقتًا.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-search-and-replace-vscode-p03",
+   "kicker": "التعبير",
+   "kicker_en": "The regex",
+   "title": "التقاط ما يجب أن يبقى",
+   "title_en": "Capture what must stay",
+   "code": "Find:    (let\\s+)myVariable\\b\nReplace: $1myVar",
+   "code_caption": "مجموعة تُعاد كما هي",
+   "narration": "التعبيرات النمطية هي أداة القوة: تُطابق جزءًا وتلتقطه في مجموعة، ثم تُعيده في الاستبدال كما هو. والمثال يحتفظ بكلمة التعريف والمسافة قبلها، ويغيّر الاسم وحده، فلا يُصاب اسم آخر يحتوي الكلمة نفسها. والقاعدة أن يُلتقط السياق الذي يجب أن يبقى بدل كتابته من جديد. وحدّ الكلمة يمنع المطابقة داخل اسم أطول. والنتيجة تعديل دقيق لا تعميم. والدقة تأتي من الالتقاط.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-search-and-replace-vscode-p04",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "الاستبدال الشامل لا يسأل",
+   "title_en": "A global replace does not ask",
+   "items": [
+    "نمط واسع يطابق أكثر مما تريد",
+    "والاستبدال يُطبَّق على كل مطابقة",
+    "فراجع الشجرة قبل أن تُثبّت"
+   ],
+   "narration": "الاستبدال الشامل لا يسأل: كل ما طابقه النمط سيُستبدل، بما فيه ما لم تنتبه إليه. والقاعدة أن تُراجع شجرة المطابقات قبل التثبيت، وأن تُضيّق النمط بدل أن تُصلح بعد التطبيق. والتصحيح بعد الاستبدال يكلف أكثر لأنه يحتاج بحثًا آخر عن الأثر. والتعبير الواسع هو السبب الأشيع للكارثة. والمراجعة هنا خطوة لا تُختصر. والتراجع متاح لكنه ليس خطة.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-search-and-replace-vscode-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المؤشرات المتعددة",
+   "title_en": "Multiple Cursors",
+   "title_px": 88,
+   "byline": "القسم التالي · المؤشرات المتعددة",
+   "url": "/book/kinney/visual-studio-code/vscode-multiple-cursors/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي المؤشرات المتعددة: المؤشرات المتعددة.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

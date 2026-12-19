@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--build-process-and-tooling",
+ "book": "kinney",
+ "title": "Build Process & Tooling Integration (عملية البناء وتكامل الأدوات)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Build Process & Tooling Integration",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--build-process-and-tooling.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-build-process-and-tooling-p01",
+   "kicker": "التكامل",
+   "kicker_en": "Integration",
+   "title": "ملحق في تهيئة البناء",
+   "title_en": "A plugin in the build config",
+   "code": "import { defineConfig } from 'vite';\nimport tailwindcss from '@tailwindcss/vite';\n\nexport default defineConfig({\n  plugins: [tailwindcss()],\n});",
+   "code_caption": "سطران في التهيئة",
+   "narration": "التكامل مع أداة البناء الحديثة يتمّ بإضافة ملحق إلى تهيئة البناء. وهذا هو الطريق الأكثر شيوعًا وأقصر إعداد. والقاعدة أن يُضاف الملحق في التهيئة لا في صفحة، لأن التوليد يحدث أثناء البناء لا في المتصفّح. والترتيب بين الملاحق قد يهمّ في مشاريع كبيرة. والنتيجة أن الأصناف تُولَّد مع كل بناء. والإعداد الصحيح هنا يعني أن لا تفكّر فيه بعد اليوم.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-build-process-and-tooling-p02",
+   "kicker": "الاستيراد",
+   "kicker_en": "The import",
+   "title": "سطر في ملف الأنماط",
+   "title_en": "One line in your stylesheet",
+   "code": "@import 'tailwindcss';",
+   "code_caption": "استيراد واحد يكفي",
+   "narration": "بعد إضافة الملحق يُستورد الإطار في ملف الأنماط بسطر واحد. والقاعدة أن يكون هذا السطر في أعلى الملف قبل أي نمط من عندك، لأن ما يأتي بعده يمكنه تجاوز الأساسيات. والاستيراد يجلب الطبقات الأساسية والمكوّنات والأدوات. ولا تحتاج ملفات وسيطة. والبساطة هنا مقصودة في الإصدارات الحديثة. والترتيب هو ما يمنع تعارضًا غامضًا لاحقًا.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-build-process-and-tooling-p03",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "سطر أوامر لإعداد أبسط",
+   "title_en": "A CLI for simpler setups",
+   "items": [
+    "لمشروع بلا أداة بناء",
+    "أو لصفحة واحدة",
+    "تُشغَّل أداة سطر الأوامر مباشرة"
+   ],
+   "narration": "الطريق الثاني أداة سطر الأوامر، وهي مناسبة حين لا يكون في مشروعك أداة بناء حديثة أو حين تريد صفحة واحدة. والقاعدة أن يُختار الطريق بحسب ما في مشروعك لا بحسب الشهرة، لأن إدخال أداة بناء لمشروع صغير عبء. والأداة تُنتج ملف أنماط جاهزًا. والفكرة واحدة في الطريقين: توليد الأنماط من الأصناف المستخدمة. والفرق في الأدوات لا في المبدأ. والاختيار يوفّر صيانة.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-build-process-and-tooling-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "التوليد يحتاج رؤية الملفات",
+   "title_en": "Generation needs to see your files",
+   "items": [
+    "الأداة تقرأ ملفاتك لتعرف الأصناف",
+    "وما لا تراه لا يُولَّد",
+    "فتُضبط مسارات المحتوى"
+   ],
+   "narration": "الطريقان يعتمدان على قراءة ملفاتك لمعرفة الأصناف المستخدمة، وما لا تراه الأداة لا يُولَّد. والقاعدة أن تُضبط مسارات المحتوى بدقة، لأن صنفًا مبنيًا بتركيب نصّي قد لا يُكتشف. والخطأ يظهر كأنماط مفقودة في الإنتاج فقط. وهذا أسوأ ما يمكن أن يحدث. والاختبار بعد البناء يكشفه. والضبط مرة واحدة يمنع بحثًا طويلًا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-build-process-and-tooling-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كيف يكتشف Tailwind الأصناف",
+   "title_en": "How Tailwind Detects Classes",
+   "title_px": 88,
+   "byline": "القسم التالي · كيف يكتشف Tailwind الأصناف",
+   "url": "/book/kinney/tailwind/how-tailwind-detects-classes/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي كيف يكتشف Tailwind الأصناف: كيف يكتشف Tailwind الأصناف.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

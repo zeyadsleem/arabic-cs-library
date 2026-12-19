@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--request-and-response-mapping",
+ "book": "kinney",
+ "title": "Request and Response Mapping (ربط الطلبات والاستجابات)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--request-and-response-mapping.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--request-and-response-mapping-p01",
+   "kicker": "الحدّ",
+   "kicker_en": "The boundary",
+   "title": "المتصفّح يفكّر HTTP والدالة لا",
+   "title_en": "The browser speaks HTTP, the function does not",
+   "items": [
+    "طلب من الواجهة الأمامية",
+    "ودالة لا تعرف HTTP",
+    "وواجهة تترجم بينهما"
+   ],
+   "narration": "لنفترض أن واجهتك ترسل طلب إنشاء ملاحظة جديدة. المتصفّح يفكّر بلغة HTTP، أما دالة Lambda فلا. وتقف واجهة API Gateway بينهما مترجمًا: تحوّل الطلب إلى كائن حدث تعرفه الدالة، وتحوّل ما تعيده إلى استجابة HTTP. فإذا فهمت شكل الكائنين، كفّت الواجهة عن أن تبدو سحرية.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--request-and-response-mapping-p02",
+   "kicker": "الحدث",
+   "kicker_en": "The event",
+   "title": "الطريقة والمسار والمعاملات",
+   "title_en": "Method, path and parameters",
+   "items": [
+    "الطريقة والمسار داخل سياق الطلب",
+    "والترويسات بأحرف صغيرة",
+    "والجسم سلسلة دائمًا"
+   ],
+   "narration": "في الحدث الوارد تقع طريقة الطلب ومساره متداخلين تحت سياق الطلب لا في المستوى الأعلى، وتقع معاملات الاستعلام في كائن يربط الأسماء بالقيم، والترويسات كلها بأحرف صغيرة حتى لو أرسل العميل حروفًا كبيرة. وجسم الطلب سلسلة نصية دائمًا، فعليك تحليلها بنفسك.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--request-and-response-mapping-p03",
+   "kicker": "الاستجابة",
+   "kicker_en": "The response",
+   "title": "رمز وجسم وترويسات",
+   "title_en": "A status, a body, headers",
+   "items": [
+    "رمز الحالة يمرّ كما هو",
+    "والجسم سلسلة لا كائن",
+    "وضبط نوع المحتوى دائمًا"
+   ],
+   "narration": "ما يعيده معالجك كائن تحوّله الواجهة إلى استجابة: رمز الحالة يمرّ إلى العميل كما هو، والجسم سلسلة نصية، فإن أعدت كائنًا مررته على التحويل إلى نص. والترويسات اختيارية، لكن ضبط نوع المحتوى ليس اختياريًا في العمل، ومنه تعرف الواجهة الأمامية كيف تقرأ الجسم.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--request-and-response-mapping-p04",
+   "kicker": "المزالق",
+   "kicker_en": "The traps",
+   "title": "حقل من إصدار آخر",
+   "title_en": "A field from another version",
+   "items": [
+    "طريقة في المستوى الأعلى لا وجود لها",
+    "والجسم يحتاج تحليلًا",
+    "والمسار الخام ليس المسار"
+   ],
+   "narration": "أشهر خطأ أن تقرأ الطريقة من حقل في المستوى الأعلى، وهو حقل من إصدار صيغة الحمولة الأول ولا وجود له في الثاني. وثانيها نسيان تحليل الجسم، فالواجهة تعطيك نصًا لا كائنًا. وثالثها قراءة المسار الخام بدل المسار. والتحقق العملي طلب حقيقي واحد واستدعاء مباشر واحد يُثبتان أنك فهمت الربط.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--request-and-response-mapping-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تهيئة CORS",
+   "title_en": "CORS Configuration",
+   "title_px": 88,
+   "byline": "القسم التالي · تهيئة CORS",
+   "url": "/book/kinney/aws/api-gateway-cors-configuration/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تهيئة CORS.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

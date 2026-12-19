@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--building-details-disclosure",
+ "book": "kinney",
+ "title": "Building a Details Disclosure Card (بناء بطاقة كشف بالعنصر details)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--building-details-disclosure.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-details-disclosure-p01",
+   "kicker": "العنصر",
+   "kicker_en": "The element",
+   "title": "كشف أصلي",
+   "title_en": "A native disclosure",
+   "items": [
+    "عنصر تفاصيل",
+    "وملخّص ظاهر",
+    "والمحتوى مخفي"
+   ],
+   "narration": "نبدأ من عنصر الكشف الأصلي: عنصر تفاصيل فيه ملخّص ظاهر ومحتوى مخفي. وهذا العنصر يعمل بلا شيفرة، ويفتح ويُغلق بلوحة المفاتيح، ويعلن حالته لقارئ الشاشة، وهذه ثلاثة أشياء ينساها من يبني الكشف بألواح وأصناف.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-details-disclosure-p02",
+   "kicker": "الملخّص",
+   "kicker_en": "The summary",
+   "title": "ما يراه المستخدم",
+   "title_en": "What the user sees",
+   "items": [
+    "نصّ يقول ما سيظهر",
+    "وسهم يشير إلى الحالة",
+    "فلا تخمين"
+   ],
+   "narration": "الملخّص هو ما يراه المستخدم مغلقًا، فيجب أن يقول ما سيظهر عند الفتح لا أن يكون كلمة عامة. والسهم الذي يشير إلى الحالة جزء من الوضوح: بلا علامة، لا يعرف المستخدم أن هذا يُفتح، ويمرّ عليه كأنه عنوان.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-details-disclosure-p03",
+   "kicker": "الشكل",
+   "kicker_en": "Styling",
+   "title": "نسّق الحالة المفتوحة",
+   "title_en": "Style the open state",
+   "items": [
+    "للعنصر حالة في CSS",
+    "فلوّن المفتوح",
+    "ولا تعتمد على الأصناف وحدها"
+   ],
+   "narration": "للعنصر حالة مفتوحة يمكن تنسيقها مباشرة، فتُلوّن أو تُغيّر الحشو حين يكون مفتوحًا. والاعتماد على الأصناف وحدها لا يكفي، لأن العنصر يتغيّر بنفسه بلا أن يمرّ على شيفرتك، فتظهر حالات لا تعرف كيف تبدو.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-details-disclosure-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "كشف يعمل بلا شيفرة",
+   "title_en": "A disclosure with no script",
+   "items": [
+    "لوحة المفاتيح تعمل",
+    "والقارئ يعلن الحالة",
+    "والفتح مجاني"
+   ],
+   "narration": "الأثر أن الكشف يعمل بلا سطر شيفرة: لوحة المفاتيح تفتحه، وقارئ الشاشة يعلن حالته، والفتح والإغلاق مجانيان. وما يبقى لك التنسيق والمحتوى، وهذا توزيع جيد للعمل، لأن السلوك شيء يُخطئ فيه كثيرون حين يكتبونه بيدهم.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--building-details-disclosure-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء حقل إدخال مركّب",
+   "title_en": "Building a Compound Input",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء حقل إدخال مركّب",
+   "url": "/book/kinney/tailwind/building-a-compound-input/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى بناء حقل إدخال مركّب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

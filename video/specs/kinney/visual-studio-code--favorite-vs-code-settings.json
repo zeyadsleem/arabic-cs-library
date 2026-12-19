@@ -1,0 +1,90 @@
+{
+ "id": "kinney/visual-studio-code--favorite-vs-code-settings",
+ "book": "kinney",
+ "title": "Steve's Favorite and Other Popular Settings (إعدادات Steve المفضّلة وإعدادات شائعة أخرى)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--favorite-vs-code-settings.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--favorite-vs-code-settings-p01",
+   "kicker": "الأول",
+   "kicker_en": "The first",
+   "title": "لا تبويبات مكرّرة",
+   "title_en": "No duplicate tabs",
+   "items": [
+    "افتح الملف المفتوح نفسه",
+    "فيُبرز تبويبه",
+    "بدلًا من تبويب جديد"
+   ],
+   "narration": "أول إعداد يتشبّث به صاحبه هو نسخة المحرّر من عبارة: لديّ هذا الملف مفتوحًا بالفعل. فبدلًا من إثقال مساحة العمل بتبويبات مكرّرة، يُبرز التبويب الموجود حين تفتح ملفًا مفتوحًا في تبويب آخر.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--favorite-vs-code-settings-p02",
+   "kicker": "الثاني",
+   "kicker_en": "The second",
+   "title": "حدّث الاستيرادات",
+   "title_en": "Update the imports",
+   "items": [
+    "عند نقل ملف أو تسميته",
+    "تتبع خدمة اللغة مساراته",
+    "فتُعاد كتابتها تلقائيًا"
+   ],
+   "narration": "الثاني إعدادان لـ JavaScript وTypeScript يجعلان القيمة دائمًا: كلما نقلت ملفًا أو أعدت تسميته، تبحث خدمة اللغة عن كل استيراد يشير إلى موضعه القديم وتعيد كتابته. فتنتهي أخطاء الوحدة غير الموجودة بسبب مسار قديم.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--favorite-vs-code-settings-p03",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "إعادة هيكلة بلا خوف",
+   "title_en": "Refactor without fear",
+   "items": [
+    "لا روابط معطوبة",
+    "وإعادة ترتيب آمنة",
+    "واتساق للفريق"
+   ],
+   "narration": "لماذا يعجبك هذا؟ لأنه يمنع الأخطاء الغامضة، ويجعل إعادة ترتيب بنية مشروعك آمنة، ويضمن الاتساق في الفريق فلا يحدّث أحد الاستيرادات بيده في ملفات متعددة. وهو الإعداد الذي تنسى أنه يعمل، وهذا أفضل ما يُقال عنه.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--favorite-vs-code-settings-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعدادات إدارة الملفات",
+   "title_en": "Settings for Managing Files",
+   "title_px": 88,
+   "byline": "القسم التالي · إعدادات إدارة الملفات",
+   "url": "/book/kinney/visual-studio-code/vscode-settings-for-managing-files/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى إعدادات إدارة الملفات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

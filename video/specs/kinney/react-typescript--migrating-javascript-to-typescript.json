@@ -1,0 +1,103 @@
+{
+ "id": "kinney/react-typescript--migrating-javascript-to-typescript",
+ "book": "kinney",
+ "title": "Migrating a React App from JS to TS (ترحيل تطبيق React من JavaScript إلى TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Migrating a React App from JS to TS",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--migrating-javascript-to-typescript.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-migrating-javascript-to-typescript-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "ترحيل لا مجهود بطولي",
+   "title_en": "A migration, not a heroic weekend",
+   "items": [
+    "ملفًا ملفًا ومكوّنًا مكوّنًا",
+    "مع بقاء التطبيق عاملًا",
+    "فلا يتوقف تطوير الميزات"
+   ],
+   "narration": "نقل تطبيق من الشيفرة بلا أنواع إلى الأنواع لا ينبغي أن يكون مجهودًا بطوليًا في عطلة يجعلك تسائل خياراتك. باستراتيجية صحيحة يحدث الترحيل تدريجيًا: ملفًا ملفًا ومكوّنًا مكوّنًا، مع بقاء التطبيق عاملًا في الإنتاج. والفكرة الأساسية أن الأداة صُمّمت لهذا السيناريو بالضبط: لا تحتاج تحويل كل شيء دفعة واحدة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-migrating-javascript-to-typescript-p02",
+   "kicker": "البداية",
+   "kicker_en": "Setup",
+   "title": "اسمح بالملفات القديمة",
+   "title_en": "Allow the old files",
+   "code": "npm install --save-dev typescript @types/react @types/react-dom @types/node\n\n// tsconfig.json\n// allowJs: true\n// strict: false",
+   "code_caption": "تهيئة تسمح بالتعايش",
+   "narration": "المرحلة الأولى تهيئة تسمح بالتعايش: تثبيت الأدوات والأنواع، والسماح بملفات الشيفرة القديمة، وعدم تشغيل الصرامة من أول يوم. فالسماح بالتعايش هو ما يجعل الترحيل ممكنًا: الملفات المحوَّلة تُفحص، والقديمة تعمل كما هي. ومن يبدأ بالصرامة الكاملة يجعل الترحيل توقفًا كاملًا للعمل.",
+   "reveal_at": "auto",
+   "duration": 20.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-migrating-javascript-to-typescript-p03",
+   "kicker": "المشدّة",
+   "kicker_en": "Ratchet",
+   "title": "شدّ الصرامة درجة",
+   "title_en": "Tighten strictness a notch",
+   "items": [
+    "ارفع درجة صرامة واحدة",
+    "وأصلح ما ظهر",
+    "ثم ارفع التالية"
+   ],
+   "narration": "الصرامة تُشدّ على مراحل: ترفع درجة واحدة، تصلح ما ظهر، ثم ترفع التالية. فتصير الزيادة حدثًا معروفًا يمكن تحمّله، لا انفجار آلاف الأخطاء في يوم واحد. والقاعدة أن يُمنع الرجوع: درجة رُفعت لا تُخفَّض، وإلا عاد التدهور. وهذا هو معنى المشدّة: تقدم في اتجاه واحد يُحفظ.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-migrating-javascript-to-typescript-p04",
+   "kicker": "التدريج",
+   "kicker_en": "Gradual",
+   "title": "حوّل ما تلمسه أولًا",
+   "title_en": "Convert what you touch first",
+   "items": [
+    "ابدأ بالملفات الجديدة",
+    "وحوّل القديم عند تعديله",
+    "فالتغطية تنمو بلا توقف"
+   ],
+   "narration": "الترحيل التدريجي العملي أن تبدأ بالملفات الجديدة وتحوّل القديم عند تعديله. فتنمو التغطية مع العمل اليومي بلا مشروع منفصل يتنافس مع الميزات. والقيمة أن الملف المحوَّل يكون في ذاكرتك لحظة تحويله، فتكون الأنواع أدقّ. ومن يحوّل ملفات لم يفتحها منذ سنة يكتب أنواعًا تخمينية تُثبّت الخطأ لا تكشفه.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-migrating-javascript-to-typescript-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اتحاد الوحدات بواسطة TypeScript",
+   "title_en": "Module Federation with TypeScript",
+   "title_px": 88,
+   "byline": "القسم التالي · اتحاد الوحدات بواسطة TypeScript",
+   "url": "/book/kinney/react-typescript/module-federation-typescript/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى اتحاد الوحدات مع الأنواع، انتقل إلى اتحاد الوحدات بواسطة TypeScript.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

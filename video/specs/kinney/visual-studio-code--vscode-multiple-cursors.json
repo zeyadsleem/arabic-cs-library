@@ -1,0 +1,103 @@
+{
+ "id": "kinney/visual-studio-code--vscode-multiple-cursors",
+ "book": "kinney",
+ "title": "Multiple Cursors (المؤشرات المتعددة)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Multiple Cursors",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-multiple-cursors.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-multiple-cursors-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "عشرة مؤشرات",
+   "title_en": "Ten cursors",
+   "items": [
+    "مؤشرات في مواضع متعددة معًا",
+    "فتعدّل كل موضع بكتابة واحدة",
+    "وهي أسرع طريق للتعديل المتكرّر"
+   ],
+   "narration": "المؤشرات المتعددة تتيح تعديل الشيفرة في عدة مواضع في وقت واحد، وهي من أسرع ما تتعلّمه. وتنفع لإعادة تسمية متغيّر متكرّر، أو إدراج المقتطف نفسه في عدة أسطر، أو تطبيق إصلاح سريع في مواضع متعددة. والقاعدة أن تُستخدم حين يكون التعديل نفسه في كل موضع، لأن ما تكتبه يظهر في الجميع. والتمييز بين المواضع يبقى عليك. والسرعة هنا بلا مقابل إن كانت المواضع متطابقة.",
+   "reveal_at": "auto",
+   "duration": 30.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-multiple-cursors-p02",
+   "kicker": "الإطلاق",
+   "kicker_en": "Starting",
+   "title": "نقرة مع مفتاح",
+   "title_en": "A click with a key held",
+   "items": [
+    "اضغط المفتاح واستمرّ ثم انقر",
+    "فيظهر مؤشر في كل موضع",
+    "وما تكتبه يظهر في الجميع"
+   ],
+   "narration": "الإطلاق بسيط: تستمرّ في الضغط على المفتاح المخصّص وتنقر في مواضع مختلفة، فيضع المحرّر مؤشرًا حيثما تنقر، وما تكتبه بعدها يظهر في كل تلك المواضع. والقاعدة أن تُضاف المؤشرات قبل الكتابة لا بعدها، لأن الإضافة بعد الكتابة تعني إعادة العمل. والطريقة تنفع للمواضع المتباعدة. والسحب العمودي ينفع لما هو مصفوف. والاختيار بينهما بحسب الشكل.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-multiple-cursors-p03",
+   "kicker": "التكرار",
+   "kicker_en": "Repetition",
+   "title": "تحديد الحالات واحدة واحدة",
+   "title_en": "Selecting occurrences one by one",
+   "code": "// rename foo to bar\nconst foo = 1;\nconsole.log(foo, foo + 1);",
+   "code_caption": "اختصار يضيف الحالة التالية",
+   "narration": "الطريق الأنظف أن تبرز الكلمة ثم تضغط الاختصار مرارًا، فيُضاف كل ظهور تالٍ إلى التحديد، ثم تكتب البديل فيتغيّر الجميع. والقاعدة أن تُضاف الحالات تدريجيًا حتى ترى ما ستغيّره، لأن التحديد الكامل قد يشمل ما لا تريد. والتدريج يسمح بتخطّي حالة. وهذا هو الفرق بين تعديل واعٍ وتعديل شامل. والمراجعة تصير ممكنة قبل الكتابة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-multiple-cursors-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "التراجع مؤشرًا مؤشرًا",
+   "title_en": "Undo goes cursor by cursor",
+   "items": [
+    "لكل مؤشر حالة مستقلة",
+    "والتراجع يعمل عليها واحدة واحدة",
+    "فالأفضل أن تُراجع قبل الكتابة"
+   ],
+   "narration": "لكل مؤشر حالة مستقلة، والتراجع يعمل عليها واحدة واحدة، فقد تحتاج عدة خطوات للعودة. والقاعدة أن تُراجع ما سيُغيَّر قبل الكتابة، لأن التصحيح بعدها أبطأ من التوقّف قبلها. والاختصار الذي يحذف مؤشرًا واحدًا يفيد حين تنتبه إلى موضع زائد. وهذا التحرير الدقيق هو ما يجعل الأداة آمنة. والسرعة بلا مراجعة تُنتج أخطاء متكرّرة في مواضع كثيرة. والمراجعة عادة لا خيار.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-vscode-multiple-cursors-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المؤشرات المتعددة مع البحث والاستبدال",
+   "title_en": "Multiple Cursors with Find and Replace",
+   "title_px": 88,
+   "byline": "القسم التالي · المؤشرات المتعددة مع البحث والاستبدال",
+   "url": "/book/kinney/visual-studio-code/multiple-cursors-with-find-and-replace/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي المؤشرات المتعددة مع البحث والاستبدال: المؤشرات المتعددة مع البحث والاستبدال.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

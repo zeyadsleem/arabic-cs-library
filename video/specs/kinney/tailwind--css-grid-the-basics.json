@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--css-grid-the-basics",
+ "book": "kinney",
+ "title": "CSS Grid: The Basics (CSS Grid: الأساسيات)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "CSS Grid: The Basics",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--css-grid-the-basics.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-css-grid-the-basics-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "بُعد واحد أم بُعدان",
+   "title_en": "One dimension or two",
+   "items": [
+    "المحاذاة أحادية البُعد تكفي للصفوف",
+    "والشبكة تتفوّق حين يلزم بُعدان",
+    "والاختيار يتبع الشكل لا العادة"
+   ],
+   "narration": "الشبكة توفّر تحكّمًا دقيقًا في التخطيطات ثنائية الأبعاد، بينما المحاذاة المرنة قوية في بُعد واحد. والقاعدة أن يُختار بينهما بحسب الشكل المطلوب لا بحسب الشهرة: صفّ من العناصر يحتاج الأولى، وتخطيط بأعمدة وصفوف يحتاج الثانية. والخلط بينهما يجعل التخطيط مقاومًا للتعديل. والاختيار الصحيح يقلّل الشيفرة. والعادة ليست سببًا كافيًا. والشكل هو الحكم.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-css-grid-the-basics-p02",
+   "kicker": "الحاوية",
+   "kicker_en": "The container",
+   "title": "صنف واحد يبدأ كل شيء",
+   "title_en": "One utility starts everything",
+   "code": "<div class=\"grid gap-4 rounded-lg bg-gray-100 p-4\">\n  <div class=\"rounded bg-blue-200 p-4\">Item 1</div>\n  <div class=\"rounded bg-red-200 p-4\">Item 2</div>\n</div>",
+   "code_caption": "حاوية بفواصل",
+   "narration": "أول خطوة أن يُعلَن العنصر حاوية شبكة، فينشئ سياق تخطيط لمحتوياته المباشرة. والفاصل يضبط المسافات بين الخلايا بلا هوامش. والقاعدة أن يُبدأ بالحاوية وحدها، لأن كل قدرات الشبكة تُبنى عليها. والمسافة تُدار من مكان واحد. والنتيجة تخطيط يتبع المحتوى. والبدء بأقلّ ما يلزم يجعل الإضافة واضحة. والتفصيل الأول هو الأساس.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-css-grid-the-basics-p03",
+   "kicker": "الأعمدة",
+   "kicker_en": "Columns",
+   "title": "عدد ثابت أو مسارات",
+   "title_en": "A count or explicit tracks",
+   "code": "<div class=\"grid grid-cols-3 gap-4\">...</div>\n\n<div class=\"grid grid-cols-[200px_1fr_200px] gap-4\">...</div>",
+   "code_caption": "عدد أو خريطة مسارات",
+   "narration": "الأعمدة تُعرَّف بعدد، فتتقاسم الحاوية بالتساوي، أو بخريطة مسارات صريحة تجمع عرضًا ثابتًا مع مسار مرن. والقاعدة أن تُستخدم الخريطة حين يختلف دور العمود، لأن العمود المرن في الوسط هو ما يجعل الشكل مقصودًا. والعدد أنسب للشبكات المتساوية. والخريطة تُقرأ كوصف للتخطيط. والفرق بينهما في النية لا في النتيجة فقط. والاختيار يوفّر تعديلات لاحقة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-css-grid-the-basics-p04",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "أقلّ ما يلزم للتخطيط",
+   "title_en": "The least a layout needs",
+   "items": [
+    "حاوية ثم عدد أعمدة ثم فاصل",
+    "والباقي يُضاف عند الحاجة",
+    "فالتخطيط يُبنى خطوة خطوة"
+   ],
+   "narration": "التخطيط يُبنى بثلاث خطوات: حاوية، ثم عدد أعمدة أو مسارات، ثم فاصل. والقاعدة أن يُضاف الباقي عند الحاجة الفعلية، لأن ضبط الصفوف والامتدادات قبل وجود محتوى حقيقي يُنتج تعقيدًا لا يخدم شيئًا. والخطوات الثلاث تكفي لمعظم التخطيطات. والزيادة تُبنى على أساس مفهوم. والمراجعة البصرية تكشف ما يحتاج ضبطًا. والبناء التدريجي يقلّل الفوضى.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-css-grid-the-basics-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تعريف أعمدة Grid وصفوفه",
+   "title_en": "Defining Grid Columns and Rows",
+   "title_px": 88,
+   "byline": "القسم التالي · تعريف أعمدة Grid وصفوفه",
+   "url": "/book/kinney/tailwind/defining-grid-columns-and-rows/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تعريف أعمدة Grid وصفوفه: تعريف أعمدة Grid وصفوفه.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/storybook--decorators",
+ "book": "kinney",
+ "title": "Using Decorators for Context (استخدام المزيّنات للسياق)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--decorators.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--decorators-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "غلاف حول القصة",
+   "title_en": "A wrapper around the story",
+   "items": [
+    "المزيّن يغلّف المكوّن",
+    "بمكوّن آخر",
+    "في قصتك لا في مكوّنك"
+   ],
+   "narration": "المزيّنات تتيح لك تغليف المكوّن في قصتك بمكوّن آخر، دون أن يعرف المكوّن نفسه بذلك. وهذا مفيد حين يتوقّع مكوّنك أن يُغلَّف بشيء: مزوّد سياق، أو أب يجمعه، أو علامات إضافية حوله.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--decorators-p02",
+   "kicker": "الحالات",
+   "kicker_en": "The cases",
+   "title": "ثلاث حالات تريده",
+   "title_en": "Three reasons for one",
+   "items": [
+    "مزوّد سياق",
+    "وأب يجمع أبناءه",
+    "وهامش حول المكوّن"
+   ],
+   "narration": "ثلاث حالات تدفعك إليه: أن يستخدم مكوّنك سياقًا فيتوقّع مزوّدًا، أو أن تصيّر عنصر قائمة وتريد تغليف كل عنصر في مكوّن القائمة، أو أن تضيف علامات حول المكوّن مثل هامش. وإلى جانب ذلك تستخدمه إضافة السمات لتطبيق سمة على قصصك.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--decorators-p03",
+   "kicker": "التطبيق",
+   "kicker_en": "Applying it",
+   "title": "قائمة مهام بمزوّد",
+   "title_en": "A task list with a provider",
+   "items": [
+    "ضع المزيّن في الميتا",
+    "وغلّف القصة",
+    "ومرّر البيانات في الغلاف"
+   ],
+   "narration": "لنتخيل قائمة مهام تعتمد على السياق: تضيف المزيّن إلى الميتا فيسري على كل قصص المكوّن، ويغلّف القصة بمزوّد يمرّر المهام التي تريدها. فالقصص تصير قصيرة، وكل ما يخص التهيئة يبقى في مكان واحد.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--decorators-p04",
+   "kicker": "الموضع",
+   "kicker_en": "Where it goes",
+   "title": "ميتا أم قصة",
+   "title_en": "Meta or story",
+   "items": [
+    "في الميتا لكل القصص",
+    "وفي القصة لواحدة",
+    "فاختر بحسب الحاجة"
+   ],
+   "narration": "الاختيار بين موضعين: في الميتا يسري على كل قصص المكوّن، وفي القصة الواحدة يقف عندها. والقاعدة العملية أن ما تحتاجه كل قصة يذهب إلى الميتا، وما يخص حالة واحدة يبقى في قصتها، وإلا صارت الميتا قائمة استثناءات.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--decorators-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام المحمّلات لجلب البيانات",
+   "title_en": "Using Loaders to Fetch Data",
+   "title_px": 88,
+   "byline": "القسم التالي · استخدام المحمّلات لجلب البيانات",
+   "url": "/book/kinney/storybook/loaders/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى استخدام المحمّلات لجلب البيانات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

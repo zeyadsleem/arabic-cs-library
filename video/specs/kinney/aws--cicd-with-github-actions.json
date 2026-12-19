@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--cicd-with-github-actions",
+ "book": "kinney",
+ "title": "CI/CD with GitHub Actions (CI/CD باستخدام GitHub Actions)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cicd-with-github-actions.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--cicd-with-github-actions-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "أنت نقطة فشل واحدة",
+   "title_en": "You are a single point of failure",
+   "items": [
+    "سكربت تشغّله من حاسوبك",
+    "فإن نسيت لم ينشر أحد",
+    "وإن تعطّل الحاسوب بقي نصف منشور"
+   ],
+   "narration": "لديك سكربت نشر يعمل: تشغّله من حاسوبك فيرفع الملفات ويبطل ذاكرة التوزيع المؤقتة ويُحدَّث الموقع. والمشكلة أن عليك أن تتذكّر تشغيله، وأنت نقطة فشل واحدة: فإن كنت في إجازة لم ينشر أحد، وإن نشرت من شجرة عمل غير نظيفة انتقلت شيفرة معطوبة إلى الإنتاج، وإن تعطّل حاسوبك في منتصف النشر بقي الموقع في حالة نصف محدّثة.",
+   "duration": 25.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cicd-with-github-actions-p02",
+   "kicker": "المصادقة",
+   "kicker_en": "Authentication",
+   "title": "رموز قصيرة لا مفاتيح دائمة",
+   "title_en": "Short-lived tokens, not long-lived keys",
+   "items": [
+    "المفاتيح الثابتة تتسرّب وتبقى",
+    "والهوية الاتحادية تمنح رمزًا لتشغيل واحد",
+    "فاجعله خيارك الافتراضي"
+   ],
+   "narration": "قبل كتابة سير العمل تحدّد كيف يصادق على السحابة. مفاتيح الوصول طويلة الأجل تُخزَّن كأسرار في المستودع، فإن وصل أحد إليها صارت لديه بيانات اعتماد دائمة. أما الهوية الاتحادية فتُطلب منها رمز قصير الأجل، نطاقه محدود بتشغيل واحد وينتهي تلقائيًا، ولهذا يوصي بها الطرفان، ويجب أن تكون خيارك الافتراضي.",
+   "duration": 22.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cicd-with-github-actions-p03",
+   "kicker": "الإعداد",
+   "kicker_en": "Setup",
+   "title": "موفّر هوية ودور",
+   "title_en": "An identity provider and a role",
+   "items": [
+    "أنشئ موفّر الهوية مرة واحدة",
+    "ودورًا يشترط المستودع والفرع",
+    "وأرفق به أذونات النشر وحدها"
+   ],
+   "narration": "تحتاج في السحابة إلى شيئين: موفّر هوية تنشئه مرة واحدة، ودور يمكن لسير العمل افتراضه. واجعل شرط الثقة في الدور يسمّي مستودعك وفرعه، حتى لا يستطيع مستودع آخر افتراضه، وأرفق بالدور أذونات النشر وحدها: الكتابة إلى الحاوية وإبطال الكاش، لا أكثر.",
+   "duration": 18.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cicd-with-github-actions-p04",
+   "kicker": "سير العمل",
+   "kicker_en": "The workflow",
+   "title": "دفعة إلى الفرع الرئيسي",
+   "title_en": "A push to the main branch",
+   "items": [
+    "المشغّل عند الدفع لا بيدك",
+    "والأذونات ضيقة ومكتوبة",
+    "والنشر يشمل إبطال الكاش"
+   ],
+   "narration": "سير العمل يفعل ما يفعله سكربتك لكن مُشغَّلًا تلقائيًا: يبدأ عند الدفع إلى الفرع الرئيسي، ويطلب رمزًا قصير الأجل، ويثبّت الاعتماديات، ويبني، ثم يرفع إلى الحاوية ويبطل ذاكرة التوزيع المؤقتة. واكتب الأذونات صراحةً في الملف، فالسقف الافتراضي أوسع مما يحتاجه النشر.",
+   "duration": 18.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--cicd-with-github-actions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما هي Lambda ولماذا يهتمّ مهندسو الواجهة الأمامية",
+   "title_en": "What Lambda Is and Why Frontend Engineers Care",
+   "title_px": 88,
+   "byline": "القسم التالي · ما هي Lambda ولماذا يهتمّ مهندسو الواجهة الأمامية",
+   "url": "/book/kinney/aws/what-is-lambda/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: ما هي Lambda ولماذا يهتمّ مهندسو الواجهة الأمامية، أي الطبقة التالية بعد الملفات الثابتة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "kinney/enterprise-ui--turborepo",
+ "book": "kinney",
+ "title": "Turborepo (Turborepo: مشغّل المهام المدرك للمخططات والتخزين المؤقت)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Turborepo",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--turborepo.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-turborepo-p01",
+   "kicker": "الأساس",
+   "kicker_en": "The ground",
+   "title": "بناء لقواعد شيفرة كبيرة",
+   "title_en": "A build for large codebases",
+   "items": [
+    "مشغّل مهام لقواعد شيفرة جافاسكربت",
+    "مصمّم للمستودعات الأحادية",
+    "ويعمل كذلك مع مساحات العمل"
+   ],
+   "narration": "مشغّل المهام هذا نظام بناء لقواعد شيفرة جافاسكربت وتايبسكربت، مصمّم للمستودعات الأحادية ويعمل كذلك مع مساحات العمل. والقاعدة أن يُقرأ كمنسّق مهام لا كأداة بناء واحدة، لأنه يشغّل ما كتبته لا ما يخترعه. والنتيجة أن الأوامر المتعدّدة تصير أمرًا واحدًا. والترتيب بين الحزم يُدار تلقائيًا. والوقت الموفّر يظهر مع نمو المشروع. والفهم يمنع توقّعات خاطئة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-turborepo-p02",
+   "kicker": "البنية",
+   "kicker_en": "The layout",
+   "title": "تطبيقات وحزم",
+   "title_en": "Apps and packages",
+   "code": "repo/\n  apps/\n    web/\n    docs/\n  packages/\n    ui/\n    utils/\n  turbo.json",
+   "code_caption": "تطبيقات وحزم مشتركة",
+   "narration": "خط الأساس يفصل التطبيقات عن الحزم المشتركة: التطبيقات تُشغَّل، والحزم تُستورد. والقاعدة أن تُوضع الشيفرة المشتركة في حزم، لأن نسخها في التطبيقات يُنتج نسخًا تنحرف. والملف في الجذر يعرّف المهام. والنتيجة حدود واضحة بين ما يُنشر وما يُستورد. والاعتماديات تصير مقروءة. والتعديل يعرف مكانه. والبنية تسبق الإعداد.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-turborepo-p03",
+   "kicker": "التهيئة",
+   "kicker_en": "The config",
+   "title": "مهام واعتماديات",
+   "title_en": "Tasks and dependencies",
+   "code": "{\n  \"tasks\": {\n    \"build\": {\n      \"dependsOn\": [\"^build\"],\n      \"outputs\": [\"dist/**\"]\n    },\n    \"check-types\": { \"dependsOn\": [\"^check-types\"] }\n  }\n}",
+   "code_caption": "بناء الحزم قبل التطبيقات",
+   "narration": "التهيئة تعرّف المهام واعتمادياتها: البناء يعتمد على بناء الحزم التي يستوردها، وفحص الأنواع كذلك. والقاعدة أن تُكتب الاعتماديات صراحةً، لأن المنسّق لا يخمّن الترتيب. والنتيجة أن التطبيق لا يُبنى قبل حزمته. والمخرجات تُعلن ليُعرف ما يُخزَّن. والملفات المشتركة تُذكر كاعتماديات عامة. والترتيب الصحيح يمنع أخطاء غامضة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-turborepo-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "الإصدار والكاش",
+   "title_en": "Version and cache",
+   "items": [
+    "الإعداد الحديث يستخدم اسمًا جديدًا للمهام",
+    "والمقالات القديمة تستخدم الاسم السابق",
+    "والتخزين المؤقت يحتاج مدخلات دقيقة"
+   ],
+   "narration": "تفصيلة إصدار تستحقّ التنبيه: الإعداد الحديث يستخدم اسمًا جديدًا للمهام، والمقالات الأقدم تستخدم الاسم السابق، وهناك ترحيل رسمي للأسماء. والقاعدة أن يُراجع الإصدار قبل نسخ إعداد من الإنترنت، لأن الاسم القديم يُهمَل بصمت. والتخزين المؤقت يعتمد على دقّة المدخلات. والنتيجة إعداد يعمل مع إصدارك. والخطأ يظهر كإعادة بناء كاملة. والمراجعة أرخص من التشخيص.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-turborepo-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Turborepo مقابل Nx",
+   "title_en": "Turborepo versus Nx, Bazel, Lerna, and Friends",
+   "title_px": 88,
+   "byline": "القسم التالي · Turborepo مقابل Nx",
+   "url": "/book/kinney/enterprise-ui/turborepo-versus-nx/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي Turborepo مقابل Nx وBazel وLerna وأمثالها: Turborepo مقابل Nx وBazel وLerna وأمثالها.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

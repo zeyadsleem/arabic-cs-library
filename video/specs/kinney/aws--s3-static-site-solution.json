@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--s3-static-site-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Solution",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--s3-static-site-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-s3-static-site-solution-p01",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "كل أمر وناتجه",
+   "title_en": "Every command and its output",
+   "items": [
+    "حل تمرين نشر موقع ثابت على الحاوية",
+    "وكل أمر معروض مع ناتجه المتوقع",
+    "لتحقّق من كل خطوة بنفسك"
+   ],
+   "narration": "هذا الحل الكامل لتمرين نشر موقع ثابت على الحاوية، وكل أمر معروض مع ناتجه المتوقع لتتمكّن من التحقّق من كل خطوة. وقيمته أنك تقارن لا أنك تنسخ: فحين يختلف الناتج تعرف أن خطوة لم تكتمل، بدلًا من أن تكتشف في النهاية أن الموقع يعيد خطأً دون أن تعرف سببه.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-s3-static-site-solution-p02",
+   "kicker": "التحويل",
+   "kicker_en": "The transformation",
+   "title": "من كائنات إلى أصل",
+   "title_en": "From objects to an origin",
+   "items": [
+    "استضافة الموقع الثابت تحوّل الحاوية إلى أصل",
+    "لها مستند فهرسة ومستند خطأ",
+    "والرفع وحده لا يكفي"
+   ],
+   "narration": "استضافة الموقع الثابت تحوّل حاوية مليئة بالكائنات إلى أصل يخدم طلبات، له مستند فهرسة يُقدَّم عند طلب المجلد ومستند خطأ يُقدَّم عند غياب المسار. وهذان المستندان هما ما يجعل الرابط يفتح صفحة لا قائمة ملفات. والرفع وحده لا يكفي: لا بدّ من إعداد الاستضافة ثم السماح بالقراءة.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-s3-static-site-solution-p03",
+   "kicker": "القراءة",
+   "kicker_en": "Public read",
+   "title": "سياسة الحاوية هي ما يفتح الموقع",
+   "title_en": "The bucket policy opens the site",
+   "code": "{\n  \"Effect\": \"Allow\",\n  \"Principal\": \"*\",\n  \"Action\": \"s3:GetObject\",\n  \"Resource\": \"arn:aws:s3:::my-frontend-app-assets/*\"\n}",
+   "code_caption": "قراءة عامة للكائنات وحدها",
+   "narration": "سياسة الحاوية العامة للقراءة هي ما يجعل نقطة نهاية الموقع قابلة للاستخدام من متصفح، فالرفع وحده لا يكفي. ولاحظ أنها تسمح بقراءة الكائنات وحدها لا بسرد الحاوية ولا بكتابتها. وهذا الفرق مهم: الموقع يفتح للزوار، والحاوية تبقى مغلقة أمام من يحاول أن يرفع أو يحذف.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-s3-static-site-solution-p04",
+   "kicker": "الاسترداد",
+   "kicker_en": "Recovery",
+   "title": "الإصدارات مسار استرداد",
+   "title_en": "Versioning is a way back",
+   "items": [
+    "الإصدارات تحفظ النسخة السابقة عند الكتابة فوقها",
+    "فتمنحك مسار استرداد في اللحظة الحرجة",
+    "ولهذا تنتمي إلى التمرين نفسه"
+   ],
+   "narration": "الإصدارات تمنحك مسار استرداد في اللحظة التي تكتب فوق صفحة الدخول، ولهذا تنتمي إلى التمرين نفسه الذي فيه أول عملية نشر. فبعد أن ترفع نسخة خاطئة تصير العودة إلى النسخة السابقة أمرًا واحدًا لا إعادة بناء. وفعّلها قبل أول نشر لا بعده، فما يُفعّل بعد الحادثة لا ينفع في الحادثة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-s3-static-site-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما تفعله شبكة توصيل المحتوى ولماذا تحتاج إليها",
+   "title_en": "What a CDN Does and Why You Need One",
+   "title_px": 88,
+   "byline": "القسم التالي · ما تفعله شبكة توصيل المحتوى ولماذا تحتاج إليها",
+   "url": "/book/kinney/aws/what-is-a-cdn/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي لماذا تحتاج طبقة توزيع أمام الحاوية: ما تفعله شبكة توصيل المحتوى ولماذا تحتاج إليها.",
+   "reveal_at": "auto",
+   "duration": 9.9
+  }
+ ]
+}

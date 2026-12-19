@@ -1,0 +1,106 @@
+{
+ "id": "kinney/python-ai--dreambooth",
+ "book": "kinney",
+ "title": "DreamBooth — Personalizing Text-to-Image Models (DreamBooth — تخصيص نماذج النص إلى صورة)",
+ "head_left": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_right": "Lecture 8 of 16 (المحاضرة 8 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--dreambooth.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-python-ai--dreambooth-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "تخصيص من صور قليلة",
+   "title_en": "Personalizing from a few images",
+   "items": [
+    "تقنية تخصيص لنماذج النص إلى صورة",
+    "بثلاث إلى خمس صور مرجعية",
+    "ورمز معرّف فريد"
+   ],
+   "narration": "دريمبوث تقنية تخصيص تضبط نموذج التوليد من نص إلى صورة باستخدام قليل من صور المرجع فحسب، عادةً من ثلاث إلى خمس صور لموضوعك. والمفتاح رمز معرّف فريد يربط الموضوع بما تدرّبه، حتى لا يخلطه النموذج بكلمة موجودة أصلًا.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai--dreambooth-p02",
+   "kicker": "البيانات",
+   "kicker_en": "The data",
+   "title": "جهّز صورًا متنوّعة",
+   "title_en": "Gather diverse images",
+   "items": [
+    "من ثلاث إلى عشر صور",
+    "بزوايا وإضاءات مختلفة",
+    "وخلفيات نظيفة"
+   ],
+   "narration": "جهّز من ثلاث إلى عشر صور متنوعة للموضوع، عالية الجودة، بزوايا وخلفيات وإضاءات مختلفة. فالصور المتشابهة تعلّم النموذج شكلًا واحدًا لا موضوعًا، والمخرَج وقتها يبدو نسخة من صورة واحدة. ونظّف مجموعة البيانات قبل أن تبدأ، فالتنظيف بعد التدريب لا يفيد.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai--dreambooth-p03",
+   "kicker": "التوازن",
+   "kicker_en": "Balance",
+   "title": "الحفاظ على المقدّمات",
+   "title_en": "Prior preservation",
+   "items": [
+    "يمنع فرط التأقلم",
+    "ويحفظ تنوّع الصف",
+    "بوزن يوازن بينهما"
+   ],
+   "narration": "الحفاظ على المقدّمات هو ما يمنع فرط التأقلم ويحفظ قدرة النموذج على توليد أمثلة متنوعة من الصف الأوسع. فإن لم يكن لديك من صور الصف ما يكفي، وُلّدت لك قبل التدريب. والوزن هو المقبض: رفعه يزيد العمومية ويقلّل التحديد، وخفضه يعكس ذلك.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai--dreambooth-p04",
+   "kicker": "الضبط",
+   "kicker_en": "Fine-tuning",
+   "title": "كامل أم منخفض الرتبة",
+   "title_en": "Full or low-rank",
+   "items": [
+    "الكامل يحدّث كل الأوزان",
+    "والمنخفض يضيف مصفوفتين",
+    "بمعاملات أقل بكثير"
+   ],
+   "narration": "الضبط الدقيق الكامل يحدّث جميع أوزان النموذج ويُنتج أعلى جودة، لكنه يتطلّب ذاكرة وتخزينًا كبيرين. والتكيّف منخفض الرتبة يضيف مصفوفتين صغيرتين قابلتين للتدريب إلى جانب الأوزان المجمّدة، فتصير المعاملات المطلوبة أقل بمئة مرة، وتستطيع أن تحفظ لكل موضوع موصّلًا منفصلًا. ومهما اخترت، احصل على الموافقة قبل التدريب على ملامح أحد.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-python-ai--dreambooth-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أداء React",
+   "title_en": "React Performance",
+   "title_px": 88,
+   "byline": "القسم التالي · أداء React",
+   "url": "/book/kinney/react-performance/index/",
+   "note": "AI Fundamentals with Python — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أداء React.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

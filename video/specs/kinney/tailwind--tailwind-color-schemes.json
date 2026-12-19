@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--tailwind-color-schemes",
+ "book": "kinney",
+ "title": "Color Schemes (أنظمة الألوان)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Color Schemes",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--tailwind-color-schemes.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-color-schemes-p01",
+   "kicker": "الخاصية",
+   "kicker_en": "The property",
+   "title": "لون عناصر المتصفّح",
+   "title_en": "The colour of native controls",
+   "items": [
+    "تحدّد كيف يرسم المتصفّح عناصره الأصلية",
+    "كحقول النماذج وأشرطة التمرير",
+    "وألوان النظام نفسها"
+   ],
+   "narration": "خاصية نظام الألوان تتحكّم في كيفية تصيير المتصفّح لعناصره الأصلية: حقول النماذج وأشرطة التمرير وألوان النظام. والقاعدة أن تُضبط حين تكون الواجهة داكنة، لأن الحقول الأصلية تبقى فاتحة بلا ضبط فتبدو غريبة. والأثر يظهر في التفاصيل التي لا تنسّقها عادة. والنتيجة اتساق كامل لا جزئي. والتفصيل الصغير يُقرأ كعناية. والضبط من مكان واحد.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-color-schemes-p02",
+   "kicker": "الأدوات",
+   "kicker_en": "The utilities",
+   "title": "قيم صريحة وحالات",
+   "title_en": "Explicit values and states",
+   "code": "<html class=\"scheme-dark\">\n  <select class=\"scheme-light\">\n    <option>Light themed dropdown</option>\n  </select>\n</html>",
+   "code_caption": "على الجذر أو على عنصر",
+   "narration": "الأدوات تتيح تعيين النظام على الجذر فيسري على المستند كله، أو على عنصر بعينه فيخالف ما حوله. والقاعدة أن يُضبط على الجذر أولًا ثم يُستثنى ما يحتاج خلافًا، لأن العكس يُنتج استثناءات كثيرة. والقيم تشمل الفاتح والداكن وكليهما وفرض أحدهما. والاختيار يتبع سلوك المتصفّح المطلوب. والنتيجة تحكّم واضح. والاستثناء يبقى نادرًا ومقصودًا.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-color-schemes-p03",
+   "kicker": "اللوحة",
+   "kicker_en": "The palette",
+   "title": "لون أو سلّم",
+   "title_en": "A colour or a scale",
+   "code": "@theme {\n  --color-primary: #007bff;\n  --color-brand-50: oklch(0.97 0.01 250);\n  --color-brand-500: oklch(0.56 0.18 250);\n}",
+   "code_caption": "متغيّرات تولّد أدوات",
+   "narration": "تعريف اللوحة يتمّ في كتلة السمّة، إما لونًا واحدًا أو سلّمًا من الدرجات. وكل متغيّر يولّد أدوات للخلفية والنصّ والحدّ. والقاعدة أن يُعرَّف السلّم كاملًا حين تحتاج درجات، لأن الدرجة الواحدة تُنتج أدوات أقلّ. والصيغة الحديثة تتيح تشبّعًا أوسع. والنتيجة لوحة متّسقة مع بقية النظام. والتسمية تتبع المعنى. والتعديل في مكان واحد.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-color-schemes-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "الخاصية لا تُبدّل السمات",
+   "title_en": "The property does not switch themes",
+   "items": [
+    "هي تصف النظام للمتصفّح",
+    "ولا تغيّر أنماطك تلقائيًا",
+    "فالمتغيّر وحده هو ما يبدّل"
+   ],
+   "narration": "الخاصية تصف للمتصفّح أيّ نظام تعرض، لكنها لا تغيّر أنماطك تلقائيًا. فالمتغيّر هو ما يبدّل التنسيق، والخاصية تُعلم المتصفّح ليصيّر عناصره الأصلية بما يوافق. والقاعدة أن يُضبط الاثنان معًا، لأن أحدهما بلا الآخر يُنتج واجهة نصفها داكن ونصفها فاتح. والفرق يظهر في القوائم وأشرطة التمرير. والنتيجة اتساق كامل. والتفريق بينهما ضروري.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-tailwind-color-schemes-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التدرّجات اللونية",
+   "title_en": "Gradients",
+   "title_px": 88,
+   "byline": "القسم التالي · التدرّجات اللونية",
+   "url": "/book/kinney/tailwind/gradients/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التدرّجات اللونية: التدرّجات اللونية.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

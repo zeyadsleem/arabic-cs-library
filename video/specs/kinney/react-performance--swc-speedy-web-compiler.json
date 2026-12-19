@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--swc-speedy-web-compiler",
+ "book": "kinney",
+ "title": "Speedy Web Compiler (SWC) for React Apps (مُجمِّع الويب السريع لتطبيقات React)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--swc-speedy-web-compiler.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--swc-speedy-web-compiler-p01",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "مجمّع بلغة أخرى",
+   "title_en": "A compiler in another language",
+   "items": [
+    "مجمّع JavaScript",
+    "مكتوب بلغة مُجمَّعة",
+    "فأسرع من سابقه"
+   ],
+   "narration": "إن كانت أوقات بناء مشروعك عالقة، فهذه الأداة هي الجواب الشائع: مجمّع JavaScript وTypeScript مكتوب بلغة مجمّعة، يقوم بالتحويلات نفسها التي يقوم بها مجمّع JavaScript الشهير، لكن بسرعة تفوقه كثيرًا.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--swc-speedy-web-compiler-p02",
+   "kicker": "السبب",
+   "kicker_en": "The reason",
+   "title": "نوى متعددة",
+   "title_en": "Multiple cores",
+   "items": [
+    "الأول يعمل بخيط واحد",
+    "والثاني يستخدم النوى",
+    "فالفرق في التوازي"
+   ],
+   "narration": "السبب أن المجمّع القديم مكتوب بلغة تُعالج الشيفرة بخيط واحد، بينما الجديد يستفيد من خصائص لغته ويستخدم نوى المعالج. والفرق ليس في ذكاء التحويل بل في التوازي، وهذا ما يظهر أثره في المشاريع الكبيرة.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--swc-speedy-web-compiler-p03",
+   "kicker": "العمل",
+   "kicker_en": "The work",
+   "title": "ما يبرع فيه",
+   "title_en": "What it does well",
+   "items": [
+    "تحويل صياغة الواجهة",
+    "وإزالة أنواع",
+    "وتصغير الشيفرة"
+   ],
+   "narration": "الأداة تبرع في الأعمال المتكرّرة: تحويل صياغة الواجهة إلى استدعاءات دوال، وإزالة أنواع TypeScript، وتصغير الشيفرة. وهذه هي معظم ما يفعله البناء في كل مرة، فتحسينها وحده يغيّر زمن الانتظار الذي تشعر به وأنت تعمل.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--swc-speedy-web-compiler-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ما لا يفعله",
+   "title_en": "What it does not do",
+   "items": [
+    "لا يفحص الأنواع",
+    "ولا يحزم وحداتك",
+    "فأبقِ الخطوة الأخرى"
+   ],
+   "narration": "الحدّ أن الأداة لا تفحص الأنواع ولا تحزم وحداتك: هي تحوّل وتمضي. فإن استبدلت بها كل خطك ظننت أنك تفحص، والحقيقة أنك لا تفحص. أبقِ فحص الأنواع خطوة مستقلة، وإلا اختفى الأمان الذي جئت من أجله.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--swc-speedy-web-compiler-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خصائص الأداء في useLayoutEffect",
+   "title_en": "Performance Characteristics of useLayoutEffect",
+   "title_px": 88,
+   "byline": "القسم التالي · خصائص الأداء في useLayoutEffect",
+   "url": "/book/kinney/react-performance/uselayouteffect-performance/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى خصائص الأداء في useLayoutEffect.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

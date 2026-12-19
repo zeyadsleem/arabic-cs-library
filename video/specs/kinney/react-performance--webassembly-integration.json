@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--webassembly-integration",
+ "book": "kinney",
+ "title": "WebAssembly Integration in React (دمج WebAssembly في React)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--webassembly-integration.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--webassembly-integration-p01",
+   "kicker": "الحائط",
+   "kicker_en": "The wall",
+   "title": "حين لا تكفي JavaScript",
+   "title_en": "When JavaScript is not enough",
+   "items": [
+    "معالجة آلاف النقاط",
+    "وترشيح صور",
+    "وعمليات تشفير"
+   ],
+   "narration": "تصل JavaScript إلى حائط حين يحتاج تطبيقك معالجة آلاف النقاط أو ترشيح صور أو عمليات تشفير. وهنا يتيح WebAssembly تشغيل شيفرة مجمّعة من لغات أخرى في المتصفح بسرعات قريبة من الأصلية، لكن الدمج مع React يحتاج تفكيرًا.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--webassembly-integration-p02",
+   "kicker": "المتى",
+   "kicker_en": "When",
+   "title": "حساب ثقيل متكرّر",
+   "title_en": "Heavy repeated computation",
+   "items": [
+    "عمل حسابي كثيف",
+    "يتكرّر كثيرًا",
+    "لا نداء واحد"
+   ],
+   "narration": "المتى أن يكون عندك حساب ثقيل يتكرّر: معالجة صورة، أو محاكاة، أو فكّ ضغط. أما النداء الواحد الصغير فكلفة عبور الحدّ فيه أكبر من مكسبه، فتحويله إلى WebAssembly يجعلك أبطأ وأعقد بلا سبب.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--webassembly-integration-p03",
+   "kicker": "الدمج",
+   "kicker_en": "Integration",
+   "title": "اعبر الحدّ مرات قليلة",
+   "title_en": "Cross the boundary rarely",
+   "items": [
+    "مرّر بيانات كبيرة مرة",
+    "واحسب هناك",
+    "وأعد النتيجة"
+   ],
+   "narration": "الدمج الجيد أن تعبر الحدّ مرات قليلة: مرّر البيانات الكبيرة مرة واحدة، واحسب هناك، وأعد النتيجة. وكل عبور صغير يتكرّر يكلّف، حتى يضيع مكسب السرعة الذي جئت من أجله في تكرار العبور.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--webassembly-integration-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "تعقيد له ثمن",
+   "title_en": "Complexity has a price",
+   "items": [
+    "سلسلة بناء إضافية",
+    "وتحميل ملف آخر",
+    "فاحسب الكلفة أولًا"
+   ],
+   "narration": "الحدّ أنك تضيف سلسلة بناء بلغة أخرى، وملفًا يُحمَّل، وشيفرة لا يقرأها كل من في فريقك. فاحسب الكلفة قبل أن تبدأ، ولا تدخل هذا الباب إلا إذا كان الحساب هو المشكلة فعلًا، لا مجرد شيء يبدو أسرع.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--webassembly-integration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التصيير النوافذي والافتراضي في القوائم الطويلة",
+   "title_en": "Windowing and Virtualization",
+   "title_px": 88,
+   "byline": "القسم التالي · التصيير النوافذي والافتراضي في القوائم الطويلة",
+   "url": "/book/kinney/react-performance/windowing-and-virtualization/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التصيير النوافذي والافتراضي في القوائم الطويلة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

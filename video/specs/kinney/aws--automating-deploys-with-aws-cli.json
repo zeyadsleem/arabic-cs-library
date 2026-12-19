@@ -1,0 +1,116 @@
+{
+ "id": "kinney/aws--automating-deploys-with-aws-cli",
+ "book": "kinney",
+ "title": "Automating Deploys with the AWS CLI (أتمتة عمليات النشر باستخدام AWS CLI)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Automating Deploys with the AWS CLI",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--automating-deploys-with-aws-cli.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-automating-deploys-with-aws-cli-p01",
+   "kicker": "الهدف",
+   "kicker_en": "The goal",
+   "title": "أمر واحد بدل أمرين",
+   "title_en": "One command instead of two",
+   "items": [
+    "تشغيل أمرين بعد كل بناء مقبول لمشروعك الشخصي",
+    "وغير مقبول لفريق يشحن إلى الإنتاج",
+    "فتريد أمرًا واحدًا يبني ويرفع ويبطل"
+   ],
+   "narration": "تشغيل أمرين من سطر الأوامر بعد كل عملية بناء لا بأس به في مشروع تعمل عليه في أصيل يوم سبت، لكنه ليس مقبولًا لفريق يشحن إلى الإنتاج. أنت تريد أمرًا واحدًا: ابنِ الموقع، وارفع الملفات، وأبطل صلاحية الذاكرة المؤقتة، وانتهيت. فهذا الدرس يحوّل النشر اليدوي إلى سكربت قابل للتكرار.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-automating-deploys-with-aws-cli-p02",
+   "kicker": "السكربت",
+   "kicker_en": "The script",
+   "title": "ثلاث مراحل للرفع وإبطال واحد",
+   "title_en": "Three uploads, one invalidation",
+   "code": "aws s3 sync \"$BUILD_DIR/assets\" \"s3://$BUCKET/assets\" \\\n  --cache-control \"public, max-age=31536000, immutable\" \\\n  --region \"$REGION\" --delete --output json\n\naws s3 cp \"$BUILD_DIR/index.html\" \"s3://$BUCKET/index.html\" \\\n  --cache-control \"public, max-age=60\" \\\n  --content-type \"text/html\" --region \"$REGION\" --output json\n\naws cloudfront create-invalidation \\\n  --distribution-id \"$DISTRIBUTION_ID\" --paths \"/*\" --region \"$REGION\"",
+   "code_caption": "الأصول المُجزّأة والصفحة الأولى ثم إبطال الذاكرة",
+   "narration": "السكربت يلفّ العمليتين الأساسيتين بمعالجة أخطاء وترويسات ذاكرة متمايزة وإخراج للحالة. فالأصول المُجزّأة تُرفع بذاكرة طويلة ودائمة، لأن أسماء ملفاتها تتغيّر مع تغيّر المحتوى، وصفحة الدخول تُرفع بذاكرة قصيرة مدتها ستون ثانية، وبقية الملفات تُرفع بالسلوك الافتراضي، ثم يُطلب إبطال الذاكرة كي تلتقط مواقع الحافة الملفات الجديدة.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-automating-deploys-with-aws-cli-p03",
+   "kicker": "الحذف",
+   "kicker_en": "Deletion",
+   "title": "علامة الحذف تنظّف الحاوية",
+   "title_en": "The delete flag cleans the bucket",
+   "items": [
+    "يقارن الرفع دليل البناء بما في الحاوية",
+    "ويزيل كل ما لم يعد البناء ينتجه",
+    "فتُنظَّف الأصول القديمة تلقائيًّا"
+   ],
+   "narration": "مع علامة الحذف يقارن أمر المزامنة دليل البناء المحلي بما في الحاوية، ويزيل أي شيء في الحاوية غير موجود في الدليل المحلي. وبذلك تُنظَّف الأصول المُجزّأة القديمة تلقائيًّا، ولا تتراكم ملفات لم يعد البناء ينتجها. وهذا هو الفرق بين حاوية تُشبه بناءك وحاوية تحمل تاريخ كل بناء.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-automating-deploys-with-aws-cli-p04",
+   "kicker": "الإبطال",
+   "kicker_en": "Invalidation",
+   "title": "إبطال الكل أم المسارات",
+   "title_en": "Everything or just the paths",
+   "code": "aws cloudfront create-invalidation \\\n  --distribution-id E1A2B3C4D5E6F7 \\\n  --paths \"/index.html\" \"/manifest.json\" \\\n  --region us-east-1 --output json",
+   "code_caption": "إبطال انتقائي بدل إبطال كل شيء",
+   "narration": "إبطال كل المسارات بسيط لكنه يكلّف أكثر ويبطئ أول زيارة، أما الإبطال الانتقائي فيسمّي المسارات التي تغيّرت. فالأصول المُجزّأة لا تحتاج إبطالًا أصلًا لأن أسماءها جديدة، والذي يحتاج إبطالًا هو صفحة الدخول وما حولها. ومن هنا تظهر فائدة الإصدار بطابع زمني أو بسلسلة استعلام: تكسر الذاكرة بلا إبطال.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-automating-deploys-with-aws-cli-p05",
+   "kicker": "التوثيق",
+   "kicker_en": "Versioning",
+   "title": "أثر لما نُشر",
+   "title_en": "A record of what shipped",
+   "items": [
+    "سجّل الإيداع والوقت في كل نشر",
+    "فمن ينظر إلى الموقع يعرف أي بناء يراه",
+    "وذلك أرخص من التخمين في وقت الحادثة"
+   ],
+   "narration": "أضف خطوة تسجّل الإيداع والوقت في كل نشر، واكتب ملفًا صغيرًا في الحاوية يحمل البصمة والتاريخ. فحين يشتكي أحد من سلوك على الموقع تصبح الإجابة سؤالًا واحدًا: أي بناء يراه الآن. وهذا الأثر أرخص بكثير من التخمين في وقت الحادثة، وهو ما يفعله سكربت النشر القائم على حزمة البرمجة أيضًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-automating-deploys-with-aws-cli-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خط أنابيب الموقع الثابت الكامل",
+   "title_en": "The Full Static Site Pipeline",
+   "title_px": 88,
+   "byline": "القسم التالي · خط أنابيب الموقع الثابت الكامل",
+   "url": "/book/kinney/aws/full-static-pipeline/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تجميع كل ما سبق في خط أنابيب كامل: خط أنابيب الموقع الثابت الكامل.",
+   "reveal_at": "auto",
+   "duration": 9.5
+  }
+ ]
+}

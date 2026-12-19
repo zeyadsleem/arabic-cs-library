@@ -1,0 +1,106 @@
+{
+ "id": "kinney/testing--test-doubles",
+ "book": "kinney",
+ "title": "Test Doubles (البدائل الاختبارية)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Test Doubles",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--test-doubles.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-test-doubles-p01",
+   "kicker": "الحاجة",
+   "kicker_en": "The need",
+   "title": "اختبار قطعة بمعزل",
+   "title_en": "Test one piece in isolation",
+   "items": [
+    "الشيفرة الحقيقية تعتمد على غيرها",
+    "وقواعد البيانات والشبكة تُدخل تباينًا",
+    "فيتعذّر عزل ما تريد اختباره"
+   ],
+   "narration": "عند كتابة اختبارات الوحدة الهدف أن تختبر قطعة بمعزل عن غيرها، لكن الشيفرة الحقيقية تعتمد على قطع أخرى وأنظمة خارجية. وهذه الاعتماديات تُدخل تباينًا أو بطئًا أو تعقيدًا، فتصير الاختبارات أصعب كتابة وفهمًا وصيانة. والبدائل الاختبارية هي ما يعيد العزل. والقاعدة أن تعرف الحاجة قبل أن تختار النوع.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-test-doubles-p02",
+   "kicker": "المصطلح",
+   "kicker_en": "The term",
+   "title": "اسم عام وأنواع تحته",
+   "title_en": "A general name and its kinds",
+   "items": [
+    "البديل الاختباري اسم عام",
+    "تحته المحاكى والجاسوس والبديل",
+    "وكل نوع يجيب سؤالًا مختلفًا"
+   ],
+   "narration": "البديل الاختباري مصطلح عام لأي حالة تستبدل فيها كائن إنتاج بنسخة اختبارية. وتحته أنواع: البديل المحاكى يسجّل الاستدعاءات ويتيح التحقّق من أن التفاعلات حدثت كما هو متوقّع؛ والجاسوس يسجّل معلومات عن استدعاءاته كالوسائط والقيم المعادة؛ والبديل يوفّر استجابات محدّدة سابقًا ولا يهتم بكيفية استدعائه. والقاعدة أن تسمّي ما تستخدمه بدقّة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-test-doubles-p03",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "سؤالان مختلفان",
+   "title_en": "Two different questions",
+   "items": [
+    "البديل يجيب ماذا سيُعاد",
+    "والمحاكى والجاسوس يجيبان ماذا حدث",
+    "والاثنان لا يُغني أحدهما عن الآخر"
+   ],
+   "narration": "الفرق بين الأنواع في السؤال الذي يجيب عنه كل واحد: البديل يجيب ماذا سيُعاد، والمحاكى والجاسوس يجيبان ماذا حدث من استدعاءات ووسائط. والاثنان لا يُغني أحدهما عن الآخر، فقد تحتاج استجابة ثابتة وتحقّقًا من التفاعل معًا. والقاعدة أن تختار النوع بحسب السؤال، لا بحسب ما تعوّدت عليه في مشروعك السابق.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-test-doubles-p04",
+   "kicker": "الثمن",
+   "kicker_en": "The cost",
+   "title": "كل استبدال يُبعد عن الواقع",
+   "title_en": "Every double moves away from reality",
+   "items": [
+    "الاستبدال يبعد الاختبار عن الواقع",
+    "وكل نوع يضيف احتمال أن يخالف الأصل",
+    "فاستخدمه بحجم الحاجة"
+   ],
+   "narration": "الثمن أن كل استبدال يُبعد الاختبار عن الواقع: البديل يعيد ما كتبته أنت، فإن اختلف عن الأصل لم يكتشف الاختبار شيئًا. والقاعدة أن تستبدل ما يخرج عن سيطرتك فقط، وأن تُبقي أكبر قدر من الشيفرة الحقيقية في الاختبار. ومن يستبدل كل شيء يكتب اختبارًا لنموذج ذهني، لا للشيفرة التي تعمل في الإنتاج.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-test-doubles-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البدائل",
+   "title_en": "Stubs",
+   "title_px": 88,
+   "byline": "القسم التالي · البدائل",
+   "url": "/book/kinney/testing/stubs/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي البدائل: البدائل.",
+   "reveal_at": "auto",
+   "duration": 4.7
+  }
+ ]
+}

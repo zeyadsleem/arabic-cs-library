@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--agent-communication",
+ "book": "kinney",
+ "title": "Agent Communication (تواصل الوكلاء)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--agent-communication.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--agent-communication-p01",
+   "kicker": "التدفّق القديم",
+   "kicker_en": "The old flow",
+   "title": "طلب ثم انتظار",
+   "title_en": "Ask, wait, repeat",
+   "items": [
+    "طلب ثم أدوات حتى حالة نهائية",
+    "والوكيل الفرعي يسلّم تقريرًا نهائيًا",
+    "ولا رسالة بينهما في المنتصف"
+   ],
+   "narration": "لفترة طويلة كان التدفّق مع وكيل البرمجة واحدًا: ترسل طلبًا، فيستدعي الوكيل الأدوات حتى يبلغ حالة نهائية، ثم ترسل طلبًا آخر. والوكلاء الفرعيون كانوا يعملون بالطريقة نفسها: يسلّم القائد موجزًا مكتوبًا، ولا يرسل المساعد في المقابل سوى تقرير نهائي عند انتهائه. والإصدارات الحديثة أضافت ما يكسر هذه الدائرة: رسائل تصل إلى وكيل يعمل بالفعل.",
+   "duration": 27.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--agent-communication-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "The kinds",
+   "title": "ثلاثة أنواع من التواصل",
+   "title_en": "Three kinds of communication",
+   "items": [
+    "بين الوكلاء: مهام وأدلة",
+    "والقناة: حدث يدفعه نظام خارجي",
+    "والمتتبّع: حالة تبقى عبر الجلسات"
+   ],
+   "narration": "التواصل ثلاثة أنواع: بين الوكلاء، حيث يتبادل المنسّق والعاملون المهام والأدلة؛ والقناة، حيث يدفع نظام خارجي حدثًا إلى جلسة قيد التشغيل؛ والمتتبّع أو الطابور، وهو حالة دائمة تبقى عبر الجلسات. والنوعان الأولان حيّان: الرسالة تصل إلى وكيل يعمل الآن، وينقسم التواصل بين الوكلاء إلى تفويض وتنسيق، فينتج مع القنوات ثلاثة مستويات لكل منها مُرسِل ومُستقبِل مختلفان.",
+   "duration": 28.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--agent-communication-p03",
+   "kicker": "القناة",
+   "kicker_en": "The channel",
+   "title": "خادم يدفع الحدث",
+   "title_en": "A server that pushes the event",
+   "items": [
+    "قدرة إضافية فوق خادم السياق",
+    "تدفع الحدث إلى الجلسة المفتوحة",
+    "وتُعلن كيف يُتعامل معه"
+   ],
+   "narration": "القناة خادم إضافة برمجية بقدرة واحدة: يُشغّله Claude Code عبر المدخل والمخرج القياسيين، وبدلًا من انتظار النداء عليه فإنه يدفع الأحداث إلى الجلسة المفتوحة لديك بالفعل. تُعلن قدرتها، وتخبر الوكيل كيف يتعامل مع ما ترسله، وتصدر إشعارًا عند وقوع شيء ما. وللشحن للآخرين تُحزم كإضافة، مع بيانات اعتماد تُطلب عند التمكين وتبقى خارج ملف الإعدادات.",
+   "duration": 28.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--agent-communication-p04",
+   "kicker": "المزالق",
+   "kicker_en": "The traps",
+   "title": "الأحداث تختفي بلا خطأ",
+   "title_en": "Events vanish without an error",
+   "items": [
+    "قناة مخصّصة لا تُسجَّل تلقائيًا",
+    "ولا شيء يقرّ بالاستلام",
+    "والمخرج القياسي ملك البروتوكول"
+   ],
+   "narration": "أشهر المزالق أربعة: قناتك المخصّصة ليست في قائمة السماح، فلن يسجّلها العلم المجرّد وتبقى على علم التطوير أو يضيفها مسؤول؛ ولا شيء يقرّ بالاستلام، فإن لم تشترك الجلسة أو حجبت المؤسسة القنوات اختفت الأحداث بلا خطأ؛ والمخرج القياسي ملك البروتوكول، فسجّل إلى الخطأ القياسي؛ وابقَ على إصدار الحزمة الأول الذي تعمل عليه.",
+   "duration": 26.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup--agent-communication-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تعديلات Claude Code",
+   "title_en": "Claude Code Mods",
+   "title_px": 88,
+   "byline": "القسم التالي · تعديلات Claude Code",
+   "url": "/book/kinney/ai-development-setup/claude-code-mods/",
+   "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تعديلات Claude Code.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

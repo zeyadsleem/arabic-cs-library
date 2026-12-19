@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--mock-service-worker",
+ "book": "kinney",
+ "title": "Mock Service Worker (Mock Service Worker: طبقة سلوك الشبكة)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--mock-service-worker.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--mock-service-worker-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "طبقة سلوك شبكي",
+   "title_en": "A network behavior layer",
+   "items": [
+    "لا تبدّل دالة الجلب",
+    "ولا تعدّل عميل الطلبات",
+    "بل تعترض على مستوى الشبكة"
+   ],
+   "narration": "أسهل ما يُفهم به هذا العامل أنه طبقة سلوك شبكي: أنت لا تبدّل دالة الجلب، ولا تعدّل عميل الطلبات، بل تعترض الطلبات على مستوى الشبكة. ولأنه يقف أسفل عميلك، تعمل المحاكاة نفسها مع أي مكتبة تجري طلبات.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--mock-service-worker-p02",
+   "kicker": "الإعداد",
+   "kicker_en": "Setup",
+   "title": "عامل في المتصفّح وخادم في Node",
+   "title_en": "A worker in the browser, a server in Node",
+   "items": [
+    "ملف عامل يخدم من الجذر",
+    "وتسجيل في النطاق الصحيح",
+    "وإعداد أبسط في Node"
+   ],
+   "narration": "إعداد المتصفّح يحتاج جزءًا متحركًا ينساه الناس ثم يلومون الأداة: ملف العامل نفسه، فإن كان مفقودًا أو خدم من موضع خاطئ أو سُجّل في نطاق لا يغطّي طلباتك فلن يعترض شيئًا. وإعداد Node أبسط لأنه بلا ملف عامل: المعالجات نفسها، وتكامل خادم يمكّنك في الاختبارات.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--mock-service-worker-p03",
+   "kicker": "المعالجات",
+   "kicker_en": "Handlers",
+   "title": "مُسند ومُحلِّل",
+   "title_en": "A predicate and a resolver",
+   "items": [
+    "المسند يحدّد أي طلب يطابق",
+    "والمحلل يعيد الاستجابة",
+    "والمعالجات الافتراضية للمسار السعيد"
+   ],
+   "narration": "كل معالج جزءان: مُسند يحدّد أي الطلبات يطابق، ومُحلِّل ينتج الاستجابة، والمطابقة شبيهة بالمسارات عن قصد. والقاعدة أن تصف المعالجات الافتراضية المسار السعيد، وأن تتولّى تجاوزات وقت التشغيل الاستثناءات في كل اختبار على حدة.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--mock-service-worker-p04",
+   "kicker": "الفلسفة",
+   "kicker_en": "Philosophy",
+   "title": "لا تختبر المحاكاة",
+   "title_en": "Do not assert on the mock",
+   "items": [
+    "اختبر ما يراه المستخدم",
+    "لا أن الطلب وقع",
+    "وأبقِ الهيكل مملًا"
+   ],
+   "narration": "لفلسفة الأداة موقف صارم وهو الصحيح: لا تختبر أن الطلب وقع، بل اختبر ما يراه المستخدم بعد أن وقع. فاختبار أن النقطة الفلانية استُدعيت يربط اختبارك بالتنفيذ لا بالسلوك. وأبقِ الهيكل مملًا: ملفات معالجات مجمّعة بحسب المجال، وملفا تهيئة للمتصفّح والخادم، فلا يبحث أحد عن المحاكاة في كل مكان.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--mock-service-worker-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 8: استراتيجيات الاختبار",
+   "title_en": "Exercise 8: Testing Strategies",
+   "title_px": 88,
+   "byline": "القسم التالي · التمرين 8: استراتيجيات الاختبار",
+   "url": "/book/kinney/enterprise-ui/testing-strategies-exercise/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التمرين 8: استراتيجيات الاختبار.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

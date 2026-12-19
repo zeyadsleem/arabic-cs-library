@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--api-gateway-lambda-exercise",
+ "book": "kinney",
+ "title": "Exercise: Build an API with API Gateway and Lambda (تمرين: بناء API باستخدام API Gateway وLambda)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--api-gateway-lambda-exercise.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--api-gateway-lambda-exercise-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "API من الصفر",
+   "title_en": "An API from scratch",
+   "items": [
+    "مساران كل منهما إلى دالة",
+    "وإعداد مشاركة الموارد بين الأصول",
+    "وتطبيق React يستدعيها"
+   ],
+   "narration": "في هذا التمرين تبني API كاملة من الصفر: واجهة HTTP في API Gateway بمسارين، كل منهما موصول بدالة Lambda، مع إعداد مشاركة الموارد بين الأصول كي يستطيع تطبيق React استدعاءها. وبحلول النهاية يكون لديك API عاملة تقبل طلبات القراءة والإنشاء وتُرجع بيانات حقيقية.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--api-gateway-lambda-exercise-p02",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "كل طبقة بيدك",
+   "title_en": "Every layer by hand",
+   "items": [
+    "على منصة سحابية ملف واحد يكفي",
+    "وعلى AWS تبني الطبقات",
+    "فتفهم التوجيه والأذونات"
+   ],
+   "narration": "على منصة استضافة الواجهات، إنشاء نقطة نهاية يعني إسقاط ملف في مجلد مخصّص. وعلى AWS تبني كل طبقة بنفسك: الحوسبة، وطبقة HTTP، والتوجيه، والأذونات، وإعداد المشاركة بين الأصول. يبدو ذلك عملًا أكثر، وهو كذلك، لكنه يفهمك ما كانت المنصة تخفيه عنك.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--api-gateway-lambda-exercise-p03",
+   "kicker": "البناء",
+   "kicker_en": "Building",
+   "title": "معالج ثم دالة ثم مسارات",
+   "title_en": "Handler, function, routes",
+   "items": [
+    "معالج يميّز بين القراءة والإنشاء",
+    "ودالة منشورة تُستدعى",
+    "وتكامل ومساران بإذن صريح"
+   ],
+   "narration": "الترتيب هو الترتيب نفسه دائمًا: اكتب معالجًا يميّز بين القراءة والإنشاء من طريقة الطلب، وابنِه وانشره دالةً تستطيع استدعاءها من سطر الأوامر، ثم أنشئ واجهة HTTP وتكاملًا يشير إلى الدالة، ثم مسارين لكل طريقة، ثم امنح الواجهة إذنًا صريحًا باستدعاء الدالة، فبدون هذا الإذن تحصل على خطأ خادم داخلي.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--api-gateway-lambda-exercise-p04",
+   "kicker": "التحقّق",
+   "kicker_en": "Checking",
+   "title": "نقطة تحقّق بعد كل خطوة",
+   "title_en": "A checkpoint after every step",
+   "items": [
+    "البناء ينجح والحزمة تحتوي المعالج",
+    "والاستدعاء المباشر يُرجع البيانات",
+    "والطلب من المتصفّح بلا أخطاء أصل"
+   ],
+   "narration": "التمرين يضع نقطة تحقّق بعد كل خطوة: البناء ينجح والحزمة تحتوي المعالج المترجم؛ والاستدعاء المباشر يُرجع قائمة العناصر وعنصرًا منشأ؛ والواجهة تُرجع المسارين؛ والطلب من المتصفّح يُرجع استجابات صحيحة بلا أخطاء في وحدة التحكّم. وفشل شائع يستحق التسمية: خطأ خادم داخلي من الطلب يعني أن إذن الدالة مفقود أو أن المعالج رمى استثناءً، وليس أن المسار خطأ.",
+   "duration": 29.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--api-gateway-lambda-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "تمرين بوابة الواجهات ودالة Lambda · الحل",
+   "url": "/book/kinney/aws/api-gateway-lambda-solution/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حلّ تمرين بوابة الواجهات ودالة Lambda: المسارَان، والتكامل، والإذن، وإعداد مشاركة الأصول، خطوةً خطوة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

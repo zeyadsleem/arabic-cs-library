@@ -1,0 +1,108 @@
+{
+ "id": "kinney/enterprise-ui--framework-migration-patterns",
+ "book": "kinney",
+ "title": "Framework Migration Patterns (أنماط ترحيل أطر العمل)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--framework-migration-patterns.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--framework-migration-patterns-p01",
+   "kicker": "نقطة البداية",
+   "kicker_en": "The starting point",
+   "title": "إطار قديم ومئات المسارات",
+   "title_en": "An old framework, hundreds of routes",
+   "items": [
+    "إطار مهمَل أو متأخر بإصدارين",
+    "ومستخدمون يتوقّعون أن يظل يعمل",
+    "فالتوجيه يأتي من الشجرة الخانقة"
+   ],
+   "narration": "تطبيقك على إطار مهمَل أو متأخر بإصدارين، ومئات المسارات وعشرات المساهمين ومستخدمون يتوقّعون أن يعمل. استراتيجية التوجيه تأتي من الشجرة الخانقة: واجهة أمام النظام وتوجيه تدريجي وحذف القديم. لكن داخل تلك الواجهة يبقى السؤال: كيف يتعايش وقتا تشغيل في تطبيق واحد؟",
+   "duration": 18.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--framework-migration-patterns-p02",
+   "kicker": "الجسر",
+   "kicker_en": "The bridge",
+   "title": "ما تحتاجه ليتعايش وقتان",
+   "title_en": "What two runtimes need",
+   "items": [
+    "مزامنة الحالة في الاتجاهين",
+    "ومشاركة المصادقة بين المسارات",
+    "وتنسيق دورة الحياة فلا تتضارب"
+   ],
+   "narration": "الإطاران لا يعرف أحدهما الآخر: دورتا تصيير مختلفتان، وحقن تبعيات مختلف، وتوقعان مختلفان حول من يملك الصفحة. طبقة الجسر بنية تحتية تبنيها لثلاث مهام: مزامنة الحالة في الاتجاهين، ومشاركة المصادقة فلا يسجّل المستخدم الدخول عند كل تنقل، وتنسيق دورة الحياة فلا تتضارب الدورتان.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--framework-migration-patterns-p03",
+   "kicker": "الإقلاع المزدوج",
+   "kicker_en": "Dual bootstrapping",
+   "title": "منطقتان في صفحة واحدة",
+   "title_en": "Two regions on one page",
+   "items": [
+    "هيكل رقيق يملك التنقل والترويسة",
+    "وكل إطار يركّب في حاوية",
+    "والتنظيف عند هدم النطاق"
+   ],
+   "narration": "أكثر الأنماط شيوعًا أن يهيّأ الإطاران ويُركّبا في الصفحة نفسها، ولكل منهما منطقة، وهيكل رقيق مستقل عن الأطر يملك التنقل والترويسة ويركّب جذر الإطار النشط. والنمط المتكرر أن يُلفّ مكوّن الإطار الجديد في توجيه قديم، والأهم فيه التنظيف: إلغاء التركيب عند هدم النطاق، وإلا تسرّبت الاشتراكات.",
+   "duration": 20.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--framework-migration-patterns-p04",
+   "kicker": "الضريبة",
+   "kicker_en": "The tax",
+   "title": "مخزن واحد ودورتان",
+   "title_en": "One store, two loops",
+   "items": [
+    "الحالة تُخرج إلى مخزن مستقل",
+    "والدورة القديمة تحتاج إطلاقًا صريحًا",
+    "وضريبة النظامين تنخفض بالتدريج"
+   ],
+   "narration": "الحالة المشتركة تُخرج إلى مخزن مستقل عن الأطر، ويشترك فيه الجانبان. ولاحظ أن الكشف في الإطار القديم يعمل بدورات، فلن يرى تغيير المخزن إلا إذا أُطلقت دورة صراحةً، وهذا مصدر أخطاء خفية. وفوق كل ذلك ضريبة النظامين: وقتا تشغيل ومجموعتا أدوات ونموذجان ذهنيان، تبلغ ذروتها في البداية ثم تنخفض كلما ضاق السطح القديم.",
+   "duration": 24.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--framework-migration-patterns-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Codemods على نطاق واسع",
+   "title_en": "Codemods at Scale",
+   "title_px": 88,
+   "byline": "القسم التالي · Codemods على نطاق واسع",
+   "url": "/book/kinney/enterprise-ui/codemods-at-scale/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: Codemods على نطاق واسع، أي كيف تُنفَّذ التغييرات الميكانيكية على مئات الملفات.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

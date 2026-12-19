@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--security-review-checklist",
+ "book": "kinney",
+ "title": "Security Review Checklist (قائمة مراجعة الأمان)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--security-review-checklist.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--security-review-checklist-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "فشل تراكمي",
+   "title_en": "Failure is cumulative",
+   "items": [
+    "سياسة واحدة متساهلة",
+    "وسياسة حاوية تُركت عامة",
+    "وسرّ بقي في الإعداد"
+   ],
+   "narration": "فشل الأمان في السحابة عادةً فشل تراكمي: سياسة أذونات واحدة متساهلة، وسياسة حاوية تُركت عامة، وسرّ ما زال في ملف الإعداد. وواحدة من هذه لا تكفي وحدها، لكنها تجتمع في حادثة. ولهذا تمرّ القائمة على الخدمات بترتيب الأثر لا بترتيب ما تعرفه أكثر.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--security-review-checklist-p02",
+   "kicker": "الأذونات",
+   "kicker_en": "Permissions",
+   "title": "الأساس الذي يقف عليه الباقي",
+   "title_en": "The base everything stands on",
+   "items": [
+    "دور لكل دالة",
+    "وبأقل ما تحتاجه",
+    "والمفتاح الدائم آخر ما تلجأ إليه"
+   ],
+   "narration": "الأذونات هي الأساس: إذا كانت سياساتك واسعة جدًا تقوّض كل تدبير آخر. فلكل دالة دور تنفيذ خاص، وبأقل ما تحتاجه لا أكثر، ولا مفاتيح وصول طويلة الأمد في أي مكان. والتدقيق بأمر واحد يكشف الموارد المشتركة مع كيانات خارجية: حاويات عامة، وأدوار مفتوحة للجميع، ومفاتيح لا أحد يتذكّرها.",
+   "duration": 24.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--security-review-checklist-p03",
+   "kicker": "الحاويات والحافة",
+   "kicker_en": "Buckets and the edge",
+   "title": "من يقرأ ملفاتك ومن يصل إلى الحافة",
+   "title_en": "Who reads your files, what reaches the edge",
+   "items": [
+    "الحاوية خاصة والوصول عبر الشبكة",
+    "والبروتوكول الآمن مفروض",
+    "ورؤوس أمان على كل استجابة"
+   ],
+   "narration": "الحاويات من أكثر مصادر الحوادث شيوعًا: سياسة مساء إعدادها عرضت بيانات عملاء ووثائق من قبل. فالحاوية خاصة والوصول إليها عبر الشبكة وحدها، والحافة تفرض HTTPS، وتحمل رؤوس الأمان على كل استجابة، وإلا صار الباب مفتوحًا رغم كل ما قبله.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--security-review-checklist-p04",
+   "kicker": "الواجهة والبيانات",
+   "kicker_en": "The API and the data",
+   "title": "من يستدعي ومن يقرأ",
+   "title_en": "Who calls, who reads",
+   "items": [
+    "مصادقة مضبوطة على الواجهة",
+    "ومشاركة أصول على نطاق محدود",
+    "والقراءة عبر الأذونات لا كلمة سر"
+   ],
+   "narration": "الواجهة بابك الأمامي: بلا مصادقة مضبوطة يستطيع أي أحد استدعاء نقاط نهايتك، وبلا إعداد مشاركة أصول صحيح إما ينكسر تطبيقك أو يفتح لغيره. والبيانات تُحمى بالأذونات وحدها، فلا أسماء مستخدمين ولا كلمات مرور لقاعدة البيانات، ما يعني أن خطأ سياسة واحدًا هو كل الحماية. والقائمة لقطة، والبنية تتغيّر، فالأمان ليس مهمة تُنجز مرة واحدة.",
+   "duration": 27.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--security-review-checklist-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مراقبة التكاليف وإنذارات الميزانية",
+   "title_en": "Cost Monitoring and Budget Alarms",
+   "title_px": 88,
+   "byline": "القسم التالي · مراقبة التكاليف وإنذارات الميزانية",
+   "url": "/book/kinney/aws/cost-monitoring-and-budget-alarms/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى مراقبة التكاليف وإنذارات الميزانية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development--cursor-checkpoints",
+ "book": "kinney",
+ "title": "Cursor Checkpoints (نقاط استعادة Cursor)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Cursor Checkpoints",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-checkpoints.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-checkpoints-p01",
+   "kicker": "اللقطة",
+   "kicker_en": "The snapshot",
+   "title": "مخرج عملي داخل الجلسة",
+   "title_en": "A practical way back",
+   "items": [
+    "نقطة الاستعادة لقطة قابلة للاسترجاع",
+    "لحالة مساحة العمل حول دور وكيل",
+    "وتمنحك مخرجًا حين يسلك الوكيل طريقًا خاطئًا"
+   ],
+   "narration": "ينشئ Cursor نقاط استعادة أثناء عمل الوكيل، ونقطة الاستعادة لقطة قابلة للاسترجاع لحالة مساحة العمل حول دور وكيل. وهي تمنحك مخرجًا عمليًا عندما يسلك وكيل طريقًا خاطئًا، من غير أن تكلّفك إعادة بناء ما كان صحيحًا قبل ذلك الدور.",
+   "reveal_at": "auto",
+   "duration": 19.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-checkpoints-p02",
+   "kicker": "الاستخدام",
+   "kicker_en": "Use",
+   "title": "أربعة مواضع تجيدها",
+   "title_en": "Four things it is good for",
+   "items": [
+    "مقارنة النتيجة الحالية بخطوة سابقة",
+    "واسترجاع ملف بعد تعديل سيّئ",
+    "وفهم أي طلب تسبّب في تغيير"
+   ],
+   "narration": "استخدم نقاط الاستعادة من أجل مقارنة النتيجة الحالية بخطوة سابقة، واسترجاع حالة ملف أو مساحة عمل بعد تعديل سيّئ، وفهم أي طلب تسبّب في تغيير، والتعافي سريعًا من حلقة وكيل. وهي مفيدة خصوصًا في إعادة الهيكلة الاستكشافية، لأنك تستطيع أن تدع الوكيل يجرّب مسارًا دون الالتزام به.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-checkpoints-p03",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "ما ليست عليه نقطة الاستعادة",
+   "title_en": "What a checkpoint is not",
+   "code": "git status --short\ngit diff\nbun run lint\nbun run test:unit",
+   "code_caption": "السجل الدائم يبقى في Git لا في نقاط الاستعادة",
+   "narration": "نقطة الاستعادة ليست مراجعة شيفرة ولا تشغيل اختبارات ولا استراتيجية تحكم بالإصدارات. يستطيع Cursor استرجاع حالة سابقة، لكنه لا يستطيع أن يخبرك هل كانت الحالة السابقة صحيحة. وواصل استخدام Git لسجل دائم: حالة الفرع، والفرق، والفحص، والاختبارات. فالنقاط تعيدك داخل جلسة وكيل، والإيداعات تفهم بها فريقك تاريخ المشروع.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-checkpoints-p04",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "ست خطوات لمهمة محفوفة",
+   "title_en": "Six steps for a risky task",
+   "items": [
+    "ابدأ من شجرة عمل نظيفة",
+    "واطلب خطة قبل التعديلات",
+    "وأودع بعد أن تُفهم النتيجة دون نصّ المحادثة"
+   ],
+   "narration": "قبل مهمة وكيل محفوفة بالمخاطر ابدأ من شجرة عمل نظيفة حيث أمكن، واطلب من Cursor خطة قبل التعديلات، ودع الوكيل ينفّذ وحدة محدودة واحدة، ثم افحص الفرق وشغّل أمر التحقق، وأودع فقط بعد أن تصير النتيجة مفهومة دون نصّ المحادثة. وإذا أجرى الوكيل تغييرًا واسعًا صعب المراجعة فارجع إلى نقطة الاستعادة واطلب وحدة عمل أصغر.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-cursor-checkpoints-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بروتوكول سياق النموذج",
+   "title_en": "Model Context Protocol",
+   "title_px": 88,
+   "byline": "القسم التالي · بروتوكول سياق النموذج",
+   "url": "/book/kinney/ai-development/mcp/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي البروتوكول الذي يوسّع أدوات الوكيل: بروتوكول سياق النموذج.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

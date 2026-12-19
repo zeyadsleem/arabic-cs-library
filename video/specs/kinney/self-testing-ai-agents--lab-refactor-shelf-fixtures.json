@@ -1,0 +1,103 @@
+{
+ "id": "kinney/self-testing-ai-agents--lab-refactor-shelf-fixtures",
+ "book": "kinney",
+ "title": "Lab: Refactor Shelf's Fixtures (مختبر: إعادة هيكلة تجهيزات Shelf)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Lab: Refactor Shelf's Fixtures",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--lab-refactor-shelf-fixtures.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-lab-refactor-shelf-fixtures-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "طبّق القواعد على شيفرة حقيقية",
+   "title_en": "Apply the rules to real code",
+   "items": [
+    "الدرس أعطى القواعد",
+    "والمختبر يطبّقها",
+    "على ملف تجهيزات موجود"
+   ],
+   "narration": "درس التجهيزات أعطى القواعد، وهذا المختبر يجعلك تطبّقها على شيفرة حقيقية: ملف تجهيزات يُشحن كنقطة بداية، ويصبح قابلًا للتشغيل بمجرد أن تكون المختبرات السابقة في مكانها، ثم يُظهر كل عيب أشار إليه الدرس. والقيمة أن المختبر ليس عن جعل المواصفة تنجح، فهي تنجح أصلًا، بل عن جعل الملف يطابق الانضباط.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-lab-refactor-shelf-fixtures-p02",
+   "kicker": "العيوب",
+   "kicker_en": "The flaws",
+   "title": "ستة عيوب بأسمائها",
+   "title_en": "Six flaws by name",
+   "items": [
+    "أسماء تصف الفعل لا ما توفّره",
+    "وتجهيزات تغيّر الحالة بلا تفكيك",
+    "وتجهيزة تكرّر أداة موجودة"
+   ],
+   "narration": "الملف يحمل عيوبًا مسمّاة: أسماء تصف ما تفعله التجهيزة لا ما توفّره، وتجهيزات تغيّر حالة الخادم بلا نصف تفكيك، وتجهيزة تكرّر أداة موجودة أصلًا، وثابت من سطر واحد يتظاهر بأنه بنية تحتية، وسطر انتقال لا تجهيزة، وصفر تعليقات تبرّر النطاق. والقاعدة أن يكون كل عيب مسمّى في الدرس، فتصير المراجعة قائمة لا ذوقًا.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-lab-refactor-shelf-fixtures-p03",
+   "kicker": "المعايير",
+   "kicker_en": "The criteria",
+   "title": "ما يُقبل وما لا يُقبل",
+   "title_en": "What passes and what does not",
+   "items": [
+    "اسم يصف ما توفّره",
+    "وتفكيك مسبوق بالانتظار",
+    "وتبرير النطاق في تعليق"
+   ],
+   "narration": "معايير القبول صريحة: الأسماء تصف ما توفّره كل تجهيزة، وكل تجهيزة تغيّر الحالة لها نصف تفكيك مسبوق بالانتظار، واختيارات النطاق مبرَّرة في تعليق من سطر، وتجهيزة واحدة على الأقل أُنزلت رتبةً إلى دالة مساعدة، وما يبقى يستحق بقاءه عبر أكثر من اختبار. والقاعدة أن تُقاس إعادة الهيكلة بمعايير مكتوبة، وإلا صارت ذوقًا يختلف عليه الناس.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-lab-refactor-shelf-fixtures-p04",
+   "kicker": "الاستقرار",
+   "kicker_en": "Stability",
+   "title": "عشر مرات بلا فشل",
+   "title_en": "Ten runs without a failure",
+   "code": "for i in {1..10}; do <your-lab-command> || break; done",
+   "code_caption": "تكرار يكشف التقلّب",
+   "narration": "الشرط الأخير هو الأصعب: أمر الاختبار يعمل عشر مرات متتالية بلا فشل واحد، وإن انقطع تكرار فالتقلّب ما زال كامنًا. وبهذا لا يكفي أن ينجح مرة. والقاعدة أن يُقاس الاستقرار بالتكرار لا بالمشاهدة، لأن التذبذب يظهر في التشغيل الخامس لا الأول. وهذا الشرط هو ما يفصل إصلاحًا حقيقيًا عن إصلاح يبدو كذلك.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-lab-refactor-shelf-fixtures-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل: إعادة هيكلة تجهيزات Shelf",
+   "title_en": "Solution: Refactor Shelf's Fixtures",
+   "title_px": 88,
+   "byline": "القسم التالي · الحل: إعادة هيكلة تجهيزات Shelf",
+   "url": "/book/kinney/self-testing-ai-agents/refactor-shelf-fixtures-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حل إعادة الهيكلة: الحل: إعادة هيكلة تجهيزات Shelf.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

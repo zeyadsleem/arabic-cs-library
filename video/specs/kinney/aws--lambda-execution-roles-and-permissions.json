@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--lambda-execution-roles-and-permissions",
+ "book": "kinney",
+ "title": "Execution Roles and Permissions (أدوار التنفيذ والأذونات)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--lambda-execution-roles-and-permissions.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--lambda-execution-roles-and-permissions-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "دالة بلا مفاتيح",
+   "title_en": "A function with no keys",
+   "items": [
+    "كل دالة تحتاج إذنًا",
+    "لكتابة السجلات وقراءة البيانات",
+    "وليس لها مستخدم ولا مفاتيح"
+   ],
+   "narration": "كل دالة تحتاج إلى إذن لفعل الأشياء: كتابة السجلات، والقراءة من قاعدة البيانات، والوصول إلى التخزين. لكن الدوال ليس لديها أسماء مستخدمين ولا مفاتيح، فالإذن يأتي من دور تنفيذ تفرضه الخدمة عند التشغيل.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--lambda-execution-roles-and-permissions-p02",
+   "kicker": "الدور",
+   "kicker_en": "The role",
+   "title": "سياسة الثقة وسياسة الأذونات",
+   "title_en": "A trust policy and a permissions policy",
+   "items": [
+    "الثقة تجيب من يفترض الدور",
+    "والأذونات تجيب ماذا يفعل",
+    "وجزءان لا جزء واحد"
+   ],
+   "narration": "دور التنفيذ جزآن: سياسة الثقة، وهي مستند يجيب عن سؤال واحد: من يُسمح له بافتراض هذا الدور، والجواب للدالة هو خدمة الدوال دائمًا؛ وسياسة الأذونات التي تقول ماذا يستطيع الدور أن يفعل. والخطأ الشائع أن تنسخ سياسة ثقة من مثال حاسوب افتراضي، فلا تستطيع الدالة افتراض الدور أصلًا.",
+   "duration": 24.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--lambda-execution-roles-and-permissions-p03",
+   "kicker": "الأساس",
+   "kicker_en": "The basics",
+   "title": "دالة لا تكتب سجلًا لا تُصحَّح",
+   "title_en": "A function that cannot log cannot be debugged",
+   "items": [
+    "سياسة مُدارة للتسجيل",
+    "تُرفق بالدور بعد إنشائه",
+    "وأي أذونات أخرى تُضاف تدريجيًا"
+   ],
+   "narration": "توفّر AWS سياسة مُدارة تمنح الدالة كتابة السجلات، وهي أول ما تُرفق بالدور بعد إنشائه، فدالة لا تستطيع كتابة سجلاتها لا تستطيع تصحيح أخطائها. وكل أذونات أخرى تُضاف تدريجيًا مع تقدّم تطبيقك، سياسةً لكل خدمة تحتاجها.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--lambda-execution-roles-and-permissions-p04",
+   "kicker": "التحقّق",
+   "kicker_en": "Verifying",
+   "title": "اسرد ما هو مرفق",
+   "title_en": "List what is attached",
+   "items": [
+    "تحقّق من السياسات المرفقة",
+    "ومن الخطأ رسالة رفض صريحة",
+    "وكل أذونات إضافية بسياسة مضمّنة"
+   ],
+   "narration": "تحقّق دائمًا بسرد السياسات المرفقة بالدور، فما لا يظهر في السرد لم يُرفق. وحين ترفض الخدمة فعلًا فاقرأ الرسالة: رسالة الدور الذي لا يمكن افتراضه تعني سياسة ثقة خاطئة، ورسالة نقص إذن تعني سياسة أذونات ناقصة. والأذونات الصغيرة التي لا تستحق سياسة مُدارة تُضاف مضمّنة في الدور.",
+   "duration": 24.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--lambda-execution-roles-and-permissions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نشر دالة Lambda واختبارها",
+   "title_en": "Deploying and Testing a Lambda Function",
+   "title_px": 88,
+   "byline": "القسم التالي · نشر دالة Lambda واختبارها",
+   "url": "/book/kinney/aws/deploying-and-testing-a-lambda-function/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى نشر دالة Lambda واختبارها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

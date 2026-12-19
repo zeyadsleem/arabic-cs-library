@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--agentic-coding-patterns",
+ "book": "kinney",
+ "title": "Agentic Coding Patterns (أنماط البرمجة الوكيلية)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Agentic Coding Patterns",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--agentic-coding-patterns.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-agentic-coding-patterns-p01",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "نمط طريقة معروفة الجودة",
+   "title_en": "A pattern is a known-good way",
+   "items": [
+    "رأيت معظم القطع في هذه المرحلة",
+    "والنمط طريقة معروفة الجودة لتركيبها",
+    "لحلّ مشكلة تتكرّر"
+   ],
+   "narration": "في هذه المرحلة من الدورة تكون قد رأيت معظم القطع: المهارات والوكلاء الفرعيون والخطّافات والحلقات وأشجار العمل. والنمط طريقة معروفة الجودة لتركيب تلك القطع معًا لحلّ مشكلة تتكرّر. مثالان: اجعل وكيلًا ثانيًا يراجع الفرق دون أن يرى المحادثة، ولا تدع أي مقياس جودة يتراجع أبدًا.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-agentic-coding-patterns-p02",
+   "kicker": "الاختيار",
+   "kicker_en": "Selection",
+   "title": "ثلاثة أسئلة تختار بها",
+   "title_en": "Three questions that pick a pattern",
+   "items": [
+    "ما مدى شيوع الفشل الذي يمنعه",
+    "وما كلفته وما كلفة تبنّي النمط",
+    "وهل يجعل الأنماط الأخرى تعمل أفضل"
+   ],
+   "narration": "من مكتبة من نحو سبعين نمطًا، معظمها تنويعات على مجموعة أصغر بكثير من الأفكار، اختيرت خمسة عشر بثلاثة أسئلة: ما مدى شيوع الفشل الذي يمنعه النمط وكلفته، وما مدى رخص تبنّيه، وهل يجعله يجعل الأنماط الأخرى تعمل بشكل أفضل. والأسئلة الثلاثة تحوّل الاختيار من ذوق إلى ترتيب أولويات.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-agentic-coding-patterns-p03",
+   "kicker": "المشكلات",
+   "kicker_en": "The problems",
+   "title": "أربع مشكلات وأربع عائلات",
+   "title_en": "Four problems, four families",
+   "items": [
+    "إثبات أنه يعمل",
+    "وتحديد ما يُبنى وإبقاء السياق مفيدًا",
+    "وتشغيل عمل بلا إشراف"
+   ],
+   "narration": "الأنماط تجيب عن أربع مشكلات: إثبات أنه يعمل، وتحديد ما يُبنى، وإبقاء السياق مفيدًا، وتشغيل عمل بلا إشراف. ولكل مشكلة عائلتها: حلقة التحقّق وسقّاطة الاختبارات والمراجع بسياق جديد للإثبات؛ والبحث والتخطيط والتنفيذ والمقابلة وتحديد الموضع للبناء؛ والتعليمات كعقد وملف التقدّم للسياق؛ وحلقة رالف وقاطع الدارة والحاجز البشري وسرب أشجار العمل للتشغيل.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-agentic-coding-patterns-p04",
+   "kicker": "الترتيب",
+   "kicker_en": "Order",
+   "title": "ابدأ بما يمنع فشلًا تعرفه",
+   "title_en": "Start with the failure you know",
+   "items": [
+    "لا تتبنّ خمسة عشر نمطًا مرة واحدة",
+    "وابدأ بالنمط الذي يمنع فشلًا رأيته",
+    "ثم أضف ما يجعله يعمل أفضل"
+   ],
+   "narration": "لا تتبنّ خمسة عشر نمطًا مرة واحدة. ابدأ بالنمط الذي يمنع فشلًا رأيته في مستودعك، ثم أضف ما يجعل ذلك النمط يعمل أفضل. والأنماط تتراكم: كل نمط يسدّ ثغرة يتركها الذي قبله مفتوحة، فترتيب التبنّي أهمّ من عدده. وهذا هو الفرق بين مكتبة تُقرأ ومكتبة تُستخدم.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-agentic-coding-patterns-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إثبات أنه ينجح",
+   "title_en": "Proving It Works",
+   "title_px": 88,
+   "byline": "القسم التالي · إثبات أنه ينجح",
+   "url": "/book/kinney/ai-development-setup/patterns-for-proving-it-works/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إثبات أنه ينجح: إثبات أنه ينجح.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

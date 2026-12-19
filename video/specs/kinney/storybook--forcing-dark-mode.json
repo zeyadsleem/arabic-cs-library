@@ -1,0 +1,90 @@
+{
+ "id": "kinney/storybook--forcing-dark-mode",
+ "book": "kinney",
+ "title": "Forcing Dark Mode (فرض الوضع الداكن)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--forcing-dark-mode.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--forcing-dark-mode-p01",
+   "kicker": "المعاملات",
+   "kicker_en": "Parameters",
+   "title": "افرض الوضع لقصة",
+   "title_en": "Force a theme on one story",
+   "items": [
+    "خاصية في القصة",
+    "لا في إعدادات عامة",
+    "فتُعرض وحدها داكنة"
+   ],
+   "narration": "كما لا تريد تعيين الوسائط افتراضيًا، تريد أحيانًا فرض قصة واحدة في الوضع الداكن. ويُفعل ذلك بمعاملات القصة: خاصية صغيرة في تعريف القصة تجعلها تُعرض داكنة وحدها، دون أن يتغيّر شيء في بقية القصص.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--forcing-dark-mode-p02",
+   "kicker": "معه",
+   "kicker_en": "Also",
+   "title": "وافرض الإطار أيضًا",
+   "title_en": "Force a viewport too",
+   "items": [
+    "نفس المكان",
+    "لمعاينة على شاشة هاتف",
+    "بلا إعداد منفصل"
+   ],
+   "narration": "طالما أنت في الموضوع، فالمعاملات نفسها تفرض إطار العرض: قصة تُعرض على مقاس هاتف لتتحقق من التخطيط الضيّق. فتحصل على معاينة الحالة في السياق الذي تهمّ فيه، بدلًا من تصغير نافذة المتصفح كل مرة.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--forcing-dark-mode-p03",
+   "kicker": "الفائدة",
+   "kicker_en": "The benefit",
+   "title": "حالة تُقرأ بلا شرح",
+   "title_en": "A state that reads itself",
+   "items": [
+    "الحالة داخل قصتها",
+    "ومعها سياقها",
+    "فلا حاجة لتعليمات"
+   ],
+   "narration": "الفائدة أن الحالة تصير مقروءة بلا شرح: من يفتح القصة يراها في الوضع الذي كُتبت له، ويعرف أنها عن الوضع الداكن أو عن الهاتف لا عن الحالة الافتراضية. وهذا ما يجعل مكتبة القصص وثيقة لا مجرد صور.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--forcing-dark-mode-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أسلوب بديل للوضع الداكن",
+   "title_en": "An Alternative Approach to Dark Mode",
+   "title_px": 88,
+   "byline": "القسم التالي · أسلوب بديل للوضع الداكن",
+   "url": "/book/kinney/storybook/dark-mode-alternative/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أسلوب بديل للوضع الداكن.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

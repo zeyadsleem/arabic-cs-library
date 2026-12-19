@@ -1,0 +1,107 @@
+{
+ "id": "kinney/testing--continuous-integration",
+ "book": "kinney",
+ "title": "Setting Up Continuous Integration (إعداد التكامل المستمر)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--continuous-integration.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--continuous-integration-p01",
+   "kicker": "الممارسة",
+   "kicker_en": "The practice",
+   "title": "اختبار عند كل دفع",
+   "title_en": "Tests on every push",
+   "items": [
+    "تشغيل تلقائي",
+    "على كل تغيير",
+    "فيكتشف المشكلة مبكرًا"
+   ],
+   "narration": "التكامل المستمر ممارسة تجعل الفريق يكتشف المشكلات مبكرًا: تُشغَّل الاختبارات تلقائيًا على كل تغيير، فتظهر المشكلة في الدقيقة التي دُفعت فيها لا بعد أسبوع. والمنصّة التي يستخدمها الدرس تُتيح ذلك من داخل المستودع نفسه.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--continuous-integration-p02",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "أربعة مكاسب",
+   "title_en": "Four gains",
+   "items": [
+    "كشف مبكر",
+    "واتساق في المعايير",
+    "وتوفير للجهد اليدوي",
+    "وتغذية راجعة على الطلبات"
+   ],
+   "narration": "المكاسب أربعة: كشف الأخطاء فور الدفع، وضمان أن كل تغيير يلبّي معايير الاختبار في المشروع، وتوفير الوقت الذي كان يذهب إلى التشغيل اليدوي، وتغذية راجعة فورية للمساهم في طلب الدمج قبل أن يراجعه إنسان.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--continuous-integration-p03",
+   "kicker": "الشروط",
+   "kicker_en": "Prerequisites",
+   "title": "ما تحتاجه قبل البدء",
+   "title_en": "What you need first",
+   "items": [
+    "مستودع فيه مشروعك",
+    "وأداة اختبار مهيأة",
+    "واختبارات مكتوبة فعلًا"
+   ],
+   "narration": "قبل أن تبدأ تحتاج أربعة أشياء: مستودعًا فيه مشروعك، وأداة اختبار مثبّتة ومهيأة، واختبارات مكتوبة بها، وبيئة تشغيل ومدير حزم جاهزين. وأكثر ما يُنسى هنا الثالث: خط يعمل بلا اختبارات يمرّ دائمًا ولا يقول شيئًا.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--continuous-integration-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "بوابة لا شارة",
+   "title_en": "A gate, not a badge",
+   "items": [
+    "الفشل يوقف الدمج",
+    "والنتيجة مرئية للجميع",
+    "فيتغيّر معنى المراجعة"
+   ],
+   "narration": "الأثر أن الخط يصير بوابة لا شارة: حين يفشل الاختبار لا يُدمج التغيير، ويرى الفريق كله سبب الفشل في الموضع نفسه. ويتغيّر معنى المراجعة، فلم يبقَ على المراجع أن يكتشف أن الاختبارات ساقطة بيده.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--continuous-integration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عدّاد الحوادث: الحل",
+   "title_en": "Accident Counter: Solution",
+   "title_px": 88,
+   "byline": "القسم التالي · عدّاد الحوادث: الحل",
+   "url": "/book/kinney/testing/accident-counter-solution/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى عدّاد الحوادث: الحل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

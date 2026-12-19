@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--patterns-for-deciding-what-to-build",
+ "book": "kinney",
+ "title": "Deciding What to Build (تقرير ما تبنيه)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Deciding What to Build",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--patterns-for-deciding-what-to-build.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-deciding-what-to-build-p01",
+   "kicker": "التوقيت",
+   "kicker_en": "The timing",
+   "title": "أرخص وقت للإصلاح قبل الشيفرة",
+   "title_en": "The cheapest fix is before code",
+   "items": [
+    "بمجرد أن يصير الفرق ألفي سطر",
+    "إما أن تراجع طريقك أو ترميه",
+    "فقدّم التفكير المكلف إلى الأمام"
+   ],
+   "narration": "أرخص وقت لإصلاح نهج خاطئ هو قبل وجود أي شيفرة. فبمجرد أن يصبح الفرق ألفي سطر، إما أن تراجع طريقك للخروج منه وإما أن ترميه. وهذه الأنماط تقدّم التفكير المكلف إلى الأمام، حيث لا يزال الخطأ فقرة في مستند. وكل نمط يجيب عن سؤال مختلف عن الآخر.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-deciding-what-to-build-p02",
+   "kicker": "المراحل",
+   "kicker_en": "The phases",
+   "title": "ابحث ثم خطّط ثم نفّذ",
+   "title_en": "Research, plan, implement",
+   "items": [
+    "ثلاث مراحل كل واحدة تنتج مخرَجًا مكتوبًا",
+    "ابحث في الشيفرة دون تغييرها",
+    "ثم خطّط بالملفات والفحوص ثم نفّذ مرحلة"
+   ],
+   "narration": "النمط الأول ثلاث مراحل، كل واحدة تنتج مخرَجًا مكتوبًا: ابحث في الشيفرة دون تغييرها، واكتب خطة بالملفات والفحوص الدقيقة، ثم نفّذ مرحلة واحدة في كل مرة وفق الخطة. والفصل هو المقصد: البحث بلا تعديل يمنع أن يبدأ التنفيذ قبل الفهم، والخطة المكتوبة تجعل ما ستفعله شيئًا يمكن مراجعته قبل أن يقع.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-deciding-what-to-build-p03",
+   "kicker": "المواصفة",
+   "kicker_en": "The spec",
+   "title": "المقابلة حتى المواصفة",
+   "title_en": "Interview to spec",
+   "items": [
+    "اسأل حتى تعرف ما تريده فعلًا",
+    "قبل أن يُبنى شيء",
+    "فالمواصفة أرخص من إعادة البناء"
+   ],
+   "narration": "النمط الثاني مقابلة حتى مواصفة: تُسأل أسئلة حتى تعرف ما تريده فعلًا قبل أن يُبنى شيء. وقيمته أن أكثر ما يُبنى خطأً لم يكن مطلوبًا واضحًا من البداية، وإنما فهمًا متسرّعًا لطلب غامض. والمواصفة المكتوبة تكشف الغموض في دقائق، بينما يكشفه التنفيذ بعد ساعات.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-deciding-what-to-build-p04",
+   "kicker": "الموضع",
+   "kicker_en": "The location",
+   "title": "حدّد موضع العلّة أولًا",
+   "title_en": "Localise the fault first",
+   "items": [
+    "أين العلّة قبل أن يسأل أحد كيف يصلحها",
+    "فالإصلاح في المكان الخطأ يضيف عطلًا",
+    "والملف والطبقة جزء من التشخيص"
+   ],
+   "narration": "النمط الثالث تحديد موضع العلّة أولًا: أين الخلل قبل أن يسأل أحد كيف يصلحه. فالإصلاح في المكان الخطأ لا يترك العطل فقط بل يضيف عطلًا آخر فوقه. وتحديد الموضع يعني أن تعرف الملف والطبقة والشرط الذي يسبّب السلوك، وهذا مخرَج مكتوب يمكن فحصه قبل أن يُعدّل سطر واحد.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-patterns-for-deciding-what-to-build-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إبقاء السياق مفيدًا",
+   "title_en": "Keeping Context Useful",
+   "title_px": 88,
+   "byline": "القسم التالي · إبقاء السياق مفيدًا",
+   "url": "/book/kinney/ai-development-setup/patterns-for-keeping-context-useful/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إبقاء السياق مفيدًا: إبقاء السياق مفيدًا.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "kinney/aws--cloudwatch-log-groups-and-structured-logging",
+ "book": "kinney",
+ "title": "Log Groups, Log Streams, and Structured Logging (مجموعات السجلات وتدفقاتها والتسجيل المهيكل)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Log Groups, Log Streams, and Structured Logging",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cloudwatch-log-groups-and-structured-logging.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-log-groups-and-structured-logging-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "امتلاك السجلات واستخدامها",
+   "title_en": "Owning logs and using them",
+   "items": [
+    "كل سطر طباعة كتبته وصل إلى هناك",
+    "فالسجلات موجودة بالفعل",
+    "لكن العثور على خطأ في جدار نصي غير مهيكل أمر آخر"
+   ],
+   "narration": "كل سطر طباعة كتبته في دوالك كان يصل إلى خدمة السجلات منذ نشر أول دالة واختبارها. فالسجلات موجودة، لكن إن سبق أن حاولت العثور على خطأ محدّد في جدار نصي غير مهيكل فأنت تعلم أن امتلاك السجلات والقدرة على استخدامها أمران مختلفان. وهذا الدرس في الفرق بينهما.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-log-groups-and-structured-logging-p02",
+   "kicker": "التنظيم",
+   "kicker_en": "Organisation",
+   "title": "مجموعة وتدفقات داخلها",
+   "title_en": "A group with streams inside",
+   "code": "aws logs describe-log-groups \\\n  --log-group-name-prefix /aws/lambda/my-frontend-app-api \\\n  --region us-east-1 --output json\n\naws logs describe-log-streams \\\n  --log-group-name /aws/lambda/my-frontend-app-api \\\n  --order-by LastEventTime --descending --limit 5 \\\n  --region us-east-1 --output json",
+   "code_caption": "اعرض المجموعة ثم أحدث التدفقات",
+   "narration": "السجلات منظّمة في مستويين: مجموعة لكل دالة، وتدفقات داخلها، وكل تدفق تاريخ بيئة تنفيذ. فحين تبحث عن حادثة تبدأ من المجموعة ثم تنزل إلى التدفقات مرتّبة بالأحدث. وفهم هذا التقسيم يفسّر لماذا يظهر سجلّك في تدفقات متعددة: كل بيئة تنفيذ جديدة تفتح تدفقًا جديدًا.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-log-groups-and-structured-logging-p03",
+   "kicker": "الاحتفاظ",
+   "kicker_en": "Retention",
+   "title": "احتفاظ بلا نهاية يكلّف",
+   "title_en": "Endless retention costs",
+   "code": "aws logs put-retention-policy \\\n  --log-group-name /aws/lambda/my-frontend-app-api \\\n  --retention-in-days 30 \\\n  --region us-east-1 --output json",
+   "code_caption": "ثلاثون يومًا بدل الاحتفاظ الأبدي",
+   "narration": "إعدادات الاحتفاظ قرار كلفة وسياسة معًا: بلا سياسة تُحفظ السجلات بلا نهاية وتتراكم الكلفة، ومع سياسة قصيرة تفقد دليلًا تحتاجه بعد شهر. فاختر مدة بحسب ما تحتاجه فعلًا في التحقيق، واعرف أن ما بعدها يذهب. وهذا الإعداد هو الفرق بين مراقبة مستدامة ومراقبة تصير أغلى من الخدمة نفسها.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-log-groups-and-structured-logging-p04",
+   "kicker": "الهيكل",
+   "kicker_en": "Structure",
+   "title": "سطر مهيكل يُستعلم عنه",
+   "title_en": "A structured line you can query",
+   "items": [
+    "اكتب السجل كائنًا بحقول لا نصًّا حرًّا",
+    "فيمكن الاستعلام بالحقل",
+    "وتجمع قصة الطلب بمعرّفه"
+   ],
+   "narration": "التسجيل المهيكل هو ما يجعل السجلات قابلة للاستخدام: اكتب السجل كائنًا فيه مستوى ورسالة ومعرّف الطلب وحقول أخرى، بدل نصّ حرّ. فتصير قادرًا على الاستعلام بالحقل وجمع قصة طلب واحد من أول سطر إلى آخره. والسطر الحرّ لا يمكن البحث فيه بحقل، ولذلك يبقى جدار نص لا يقرأه أحد.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-cloudwatch-log-groups-and-structured-logging-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المقاييس ولوحات المعلومات",
+   "title_en": "Metrics and Dashboards",
+   "title_px": 88,
+   "byline": "القسم التالي · المقاييس ولوحات المعلومات",
+   "url": "/book/kinney/aws/cloudwatch-metrics-and-dashboards/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي المقاييس ولوحات المعلومات: المقاييس ولوحات المعلومات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

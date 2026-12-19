@@ -1,0 +1,106 @@
+{
+ "id": "kinney/visual-studio-code--debugging-web-applications",
+ "book": "kinney",
+ "title": "Debugging Web Applications (تنقيح تطبيقات الويب)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--debugging-web-applications.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--debugging-web-applications-p01",
+   "kicker": "الإعداد",
+   "kicker_en": "The config",
+   "title": "ملف إطلاق",
+   "title_en": "A launch file",
+   "items": [
+    "مجلد في جذر المشروع",
+    "وملف تنقيح",
+    "وإعداد واحد للتشغيل"
+   ],
+   "narration": "للإرفاق بتطبيق ويب قيد التشغيل، أضف إعداد تشغيل للتنقيح في ملف الإطلاق داخل مجلد الإعدادات في جذر مشروعك. فإن لم يكن المجلد موجودًا أنشئه، ثم أنشئ الملف وضع فيه نسخة الإعداد واسم الإعداد.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--debugging-web-applications-p02",
+   "kicker": "الحقول",
+   "kicker_en": "The fields",
+   "title": "نوع وطلب وعنوان",
+   "title_en": "Type, request, url",
+   "items": [
+    "نوع المتصفح",
+    "وطلب تشغيل لا إرفاق",
+    "وعنوان خادمك المحلي"
+   ],
+   "narration": "ثلاثة حقول تحمل المعنى: نوع المتصفح الذي ستستخدمه، والطلب، وهو تشغيل لا إرفاق لأن المحرّر سيفتح المتصفح لك، والعنوان، وهو خادمك المحلي بالمنفذ الذي يعمل عليه. وجذر مساحة العمل هو ما يجعل مسارات الشيفرة تُطابق ملفاتك.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--debugging-web-applications-p03",
+   "kicker": "التشغيل",
+   "kicker_en": "Running",
+   "title": "شغّل الخادم أولًا",
+   "title_en": "Start the server first",
+   "items": [
+    "شغّل خادم التطوير",
+    "ثم اختر الإعداد",
+    "واضغط مفتاح التشغيل"
+   ],
+   "narration": "الترتيب مهم: شغّل خادم التطوير في الطرفية أولًا، فالإعداد يفترض أن الموقع يعمل على العنوان، ثم اختر الإعداد من عرض التنقيح واضغط مفتاح التشغيل. فيفتح المتصفح، وتصير نقاط التوقّف في شيفرتك عاملة.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--debugging-web-applications-p04",
+   "kicker": "الفائدة",
+   "kicker_en": "The payoff",
+   "title": "توقّف حيث تريد",
+   "title_en": "Stop where you want",
+   "items": [
+    "نقطة توقّف في ملفك",
+    "وقيم المتغيّرات أمامك",
+    "بلا أوامر طباعة"
+   ],
+   "narration": "الفائدة أنك تتوقّف حيث تريد في شيفرة المتصفح: نقطة توقّف في ملفك، والمحرّر يفتح عليه ويعرض القيم والمكدّس. فتصير الأخطاء التي تظهر في وحدة التحكّم قابلة للتتبّع في المصدر، بدلًا من أوامر طباعة تضعها وتنزعها.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--debugging-web-applications-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنقيح عمليات Node قيد التشغيل",
+   "title_en": "Debugging Running Node Processes",
+   "title_px": 88,
+   "byline": "القسم التالي · تنقيح عمليات Node قيد التشغيل",
+   "url": "/book/kinney/visual-studio-code/debugging-running-node-processes/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تنقيح عمليات Node قيد التشغيل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

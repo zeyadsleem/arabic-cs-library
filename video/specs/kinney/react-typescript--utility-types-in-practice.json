@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--utility-types-in-practice",
+ "book": "kinney",
+ "title": "Utility Types in Practice (أنواع الأدوات في التطبيق العملي)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--utility-types-in-practice.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--utility-types-in-practice-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "أنواع جامدة",
+   "title_en": "Rigid types",
+   "items": [
+    "تحديث جزئي لحقول",
+    "فتكتب أنواعًا مكرّرة",
+    "أو تجعل كل شيء اختياريًا"
+   ],
+   "narration": "المشهد الشائع: نموذج يحتاج تحديثات جزئية، فتنتهي بين خيارين سيئين: أنواع مكرّرة لكل تركيبة من الحقول، أو جعل كل شيء اختياريًا فتخسر ما يحميك. وأنواع الأدوات تحلّ هذا بلا تكرار.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--utility-types-in-practice-p02",
+   "kicker": "الأدوات",
+   "kicker_en": "The tools",
+   "title": "اشتقّ من نوعك",
+   "title_en": "Derive from your type",
+   "items": [
+    "اجعل الحقول اختيارية",
+    "أو خذ جزءًا منها",
+    "أو استبعد ما لا يصلح"
+   ],
+   "narration": "الفكرة أن تشتقّ من نوعك بدلًا من أن تكتب نوعًا آخر: أداة تجعل الحقول اختيارية للتحديث الجزئي، وأداة تختار جزءًا من الحقول، وأداة تستبعد ما لا يصلح. وبهذا يبقى التعريف واحدًا وتتعدّد الصور المشتقة منه.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--utility-types-in-practice-p03",
+   "kicker": "المرونة",
+   "kicker_en": "Flexibility",
+   "title": "خصائص مشتقة",
+   "title_en": "Derived props",
+   "items": [
+    "مكوّن يقبل أنواعًا مختلفة",
+    "بأنواع مشتقة",
+    "بلا تكرار التوقيع"
+   ],
+   "narration": "المكسب الأكبر في واجهات المكوّنات: مكوّن يقبل أشكالًا مختلفة من الخصائص، مكتوبة باشتقاق من تعريف أساسي. فتصير الواجهة مرنة لمن يستخدمها، ومقيّدة بما يصلح، بلا أن تكرّر التوقيع لكل حالة.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--utility-types-in-practice-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "تعريف واحد",
+   "title_en": "One definition",
+   "items": [
+    "غيّر الأصل",
+    "فتتغيّر الصور كلها",
+    "فلا نسخة قديمة"
+   ],
+   "narration": "الأثر أن عندك تعريفًا واحدًا لكل شيء: تغيّر الأصل فتتغيّر كل الصور المشتقة معه، ولا تبقى نسخة قديمة في موضع نسيته. وهذا هو الفرق بين أنواع تُصان وأنواع تتكاثر حتى لا يعرف أحد أيها الصحيح.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--utility-types-in-practice-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع القوالب النصّية",
+   "title_en": "Template Literal Types",
+   "title_px": 88,
+   "byline": "القسم التالي · أنواع القوالب النصّية",
+   "url": "/book/kinney/react-typescript/typescript-template-literal-types/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أنواع القوالب النصّية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

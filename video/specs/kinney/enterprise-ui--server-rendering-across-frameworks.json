@@ -1,0 +1,100 @@
+{
+ "id": "kinney/enterprise-ui--server-rendering-across-frameworks",
+ "book": "kinney",
+ "title": "Server Rendering Across Frameworks (التصيير على الخادم عبر أطر العمل)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Server Rendering Across Frameworks",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--server-rendering-across-frameworks.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-server-rendering-across-frameworks-p01",
+   "kicker": "المشكلات",
+   "kicker_en": "The problems",
+   "title": "أربعة أسئلة لكل إطار",
+   "title_en": "Four questions every framework answers",
+   "items": [
+    "أين يقع حدّ الخادم والعميل",
+    "وكيف تُحمّل البيانات وكيف يصل الترميز",
+    "وكيف تعمل الطفرات"
+   ],
+   "narration": "لكل إطار تصيير على الخادم أن يجيب عن الأسئلة نفسها: أين يقع حدّ الخادم والعميل، وكيف تنتقل البيانات من الخادم إلى المكوّن الذي يحتاجها، وكيف يصل الترميز إلى المتصفح، وكيف تعمل الطفرات حين يرسل المستخدم نموذجًا. وإجابات إطار واحد مجموعة متماسكة من المقايضات، لكنها ليست المجموعة الوحيدة.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-server-rendering-across-frameworks-p02",
+   "kicker": "الحدّ",
+   "kicker_en": "The boundary",
+   "title": "أي شيفرة تعمل أين",
+   "title_en": "Which code runs where",
+   "items": [
+    "بعض الملفات تعمل على الخادم حصرًا",
+    "وبعضها يعمل في المكانين معًا",
+    "والإطار هو من يفرض الفصل"
+   ],
+   "narration": "السؤال الأول هو الحدّ: أي شيفرة تعمل على الخادم وأيها في المتصفح وكيف يفرض الإطار ذلك. وأكثر الإجابات شيوعًا أن ملفًا بامتداد معيّن يعمل على الخادم حصرًا فيصل إلى قاعدة البيانات وأسرار البيئة، وملفًا آخر يعمل في المكانين: على الخادم عند الطلب الأول، وفي المتصفح في التنقّلات التالية. وهذا الفرق يفسّر ما يعمل وما ينكسر.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-server-rendering-across-frameworks-p03",
+   "kicker": "البيانات",
+   "kicker_en": "Data",
+   "title": "حمّل قبل أن تصيّر",
+   "title_en": "Load before you render",
+   "code": "export const load = async ({ params }) => {\n  const post = await db.posts.find(params.slug);\n  return { post };\n};",
+   "code_caption": "دالة تحميل تعمل على الخادم",
+   "narration": "السؤال الثاني تحميل البيانات: كيف يحصل المكوّن عليها من الخادم دون رحلة إضافية من المتصفح. والإجابة الشائعة دالة تحميل تعمل قبل التصيير وتعيد كائنًا يجب أن يكون قابلًا للتسلسل، لأن ما لا يمكن تسلسله لا يعبر إلى المتصفح. ولاحظ أن ما تعيده يصير بيانات عامة، فلا تضع فيه ما لا يجوز أن يراه المستخدم.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-server-rendering-across-frameworks-p04",
+   "kicker": "التدفّق",
+   "kicker_en": "Streaming",
+   "title": "ما يُنتظر وما يُرسل لاحقًا",
+   "title_en": "What is awaited and what streams",
+   "code": "return {\n  post: await getPost(slug),      // blocks the shell\n  comments: getComments(slug),    // streams later\n};",
+   "code_caption": "حقل ينتظر وحقل يتدفّق",
+   "narration": "السؤال الثالث كيف يصل الترميز: دفعة واحدة أم أجزاءً. والفرق يظهر في سطر واحد: قيمة تُنتظر فتحجب القشرة، وقيمة تُترك وعدًا فيُرسل الجزء المتعلّق بها لاحقًا. فالمستخدم يرى الهيكل سريعًا ثم يمتلئ. وهذا يعني أن قرارك أي حقل تنتظره هو قرار في تجربة الانتظار لا في الشيفرة فقط.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-server-rendering-across-frameworks-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمرين 3: البث",
+   "title_en": "Exercise 3: Streaming & Suspense",
+   "title_px": 88,
+   "byline": "القسم التالي · تمرين 3: البث",
+   "url": "/book/kinney/enterprise-ui/streaming-and-suspense-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تمرين على البثّ والانتظار: تمرين 3: البث وSuspense.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

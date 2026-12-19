@@ -1,0 +1,100 @@
+{
+ "id": "kinney/aws--cloudfront-distribution-exercise",
+ "book": "kinney",
+ "title": "Exercise: Set Up a CloudFront Distribution (تمرين: إعداد توزيع CloudFront)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Exercise: Set Up a CloudFront Distribution",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cloudfront-distribution-exercise.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudfront-distribution-exercise-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "توزيع أمام حاويتك",
+   "title_en": "A distribution in front of your bucket",
+   "items": [
+    "حاوية فيها ملفات موقع ثابت",
+    "فتضع أمامها توزيعًا يحكم إغلاق الأصل",
+    "وتهيّئ التوجيه لتطبيق صفحة واحدة"
+   ],
+   "narration": "لديك حاوية تخزين فيها ملفات موقع ثابت، ومهمّتك أن تضع أمامها خدمة توزيع المحتوى: أنشئ توزيعًا، وأحكِم إغلاق الحاوية بتحكّم في الوصول إلى الأصل، وتهيّئ التوجيه لتطبيق صفحة واحدة. وبحلول النهاية ينبغي أن تكون لديك واجهة أمامية موزّعة عالميًّا ومؤمّنة برابط مشفّر على نطاق الخدمة تقدّم تطبيقك على كل المسارات.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudfront-distribution-exercise-p02",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "ما تكسبه من الطبقة",
+   "title_en": "What the layer buys you",
+   "items": [
+    "بلا التوزيع موقعك حاوية في منطقة واحدة بلا تشفير",
+    "ومعه شبكة موزّعة ومواقع حافة وتشفير مفروض",
+    "وترويسات أمان وتوجيه لتطبيق الصفحة الواحدة"
+   ],
+   "narration": "بلا التوزيع يكون موقعك حاوية في منطقة واحدة بلا تشفير، وبلا تخزين مؤقت على الحافة، وبلا ترويسات أمان. أما معه فلديك شبكة موزّعة عالميًّا تقدّم المحتوى من مواقع قريبة من مستخدميك، وتفرض التشفير، وتتعامل مع توجيه تطبيق الصفحة الواحدة، وتضيف ترويسات أمان، وهي البنية نفسها التي تمنحك إياها المنصّات الجاهزة. فهذا التمرين هو الجسر من ملفات في حاوية إلى نشر إنتاجي.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudfront-distribution-exercise-p03",
+   "kicker": "الأصل",
+   "kicker_en": "The origin",
+   "title": "تحكّم في الوصول إلى الأصل",
+   "title_en": "Origin access control",
+   "code": "aws cloudfront list-origin-access-controls \\\n  --region us-east-1 --output json",
+   "code_caption": "تحقّق من ظهور التحكّم الذي أنشأته",
+   "narration": "أنشئ تحكّمًا في الوصول إلى الأصل يستخدمه التوزيع لمصادقة الطلبات إلى حاويتك، واضبط بروتوكول التوقيع وسلوكه ونوع الأصل، واحفظ المعرّف من الاستجابة لأنك تحتاجه في تهيئة التوزيع. ثم تحقّق من ظهوره في القائمة. وهذا التحكّم هو ما يسمح بإغلاق الحاوية أمام الجميع بينما يبقى التوزيع قادرًا على قراءتها.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudfront-distribution-exercise-p04",
+   "kicker": "التحقّق",
+   "kicker_en": "Verification",
+   "title": "اختبر بالطلبات لا باللوحة",
+   "title_en": "Test with requests, not the console",
+   "code": "aws cloudfront wait distribution-deployed --id YOUR_DISTRIBUTION_ID --region us-east-1\ncurl -I https://YOUR_DISTRIBUTION_DOMAIN/index.html\ncurl -I https://my-frontend-app-assets.s3.us-east-1.amazonaws.com/index.html\ncurl -I https://YOUR_DISTRIBUTION_DOMAIN/dashboard/settings",
+   "code_caption": "انتظر النشر ثم اختبر المسارات والوصول المباشر",
+   "narration": "انتظر حتى يكتمل نشر التوزيع، ثم اختبر بطلبات حقيقية: صفحة الدخول عبر نطاق التوزيع يجب أن تعود بنجاح، والوصول المباشر إلى الحاوية يجب أن يُرفض بعد إعادة تفعيل حجب الوصول العام، ومسار داخلي لتطبيق الصفحة الواحدة يجب أن يعود بصفحة التطبيق لا بخطأ. ثم أرفق سياسة ترويسات الاستجابة وتأكّد من ظهورها في الترويسات.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-cloudfront-distribution-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "تمرين: إعداد توزيع CloudFront · الحل",
+   "url": "/book/kinney/aws/cloudfront-distribution-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية حلّ هذا التمرين كاملًا: الحل.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

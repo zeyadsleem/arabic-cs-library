@@ -1,0 +1,116 @@
+{
+ "id": "kinney/python-ai--pipeline-basics",
+ "book": "kinney",
+ "title": "Pipeline Basics (Hugging Face) (أساسيات خطوط الأنابيب)",
+ "head_left": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_right": "Pipeline Basics (Hugging Face)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--pipeline-basics.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-python-ai-pipeline-basics-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "تنسيق واحد لكل مهمة",
+   "title_en": "One shape for every task",
+   "items": [
+    "خط الأنابيب يوحّد المدخل والمخرج",
+    "بترتيب مرمّز ثم نموذج ثم معالجة لاحقة",
+    "فتتغيّر المهمة ويبقى الشكل"
+   ],
+   "narration": "خطوط الأنابيب توحّد المدخلات والمخرجات بتنسيق واحد: مرمّز ثم نموذج ثم معالجة لاحقة. فتصير كل مهمة، من تحليل المشاعر إلى الترجمة، على الشكل نفسه. والمكسب أنك تتعلم النمط مرة وتطبّقه على مهام كثيرة، ويبقى الفرق في النموذج والمخرجات لا في طريقة الاستدعاء.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-pipeline-basics-p02",
+   "kicker": "التثبيت",
+   "kicker_en": "Pinning",
+   "title": "ثبّت النموذج ومراجعته",
+   "title_en": "Pin the model and its revision",
+   "code": "sentiment_analyzer = pipeline(\n    \"sentiment-analysis\",\n    model=\"distilbert-base-uncased-finetuned-sst-2-english\"\n)",
+   "code_caption": "مهمة ونموذج مسمّى",
+   "narration": "الاستخدام يبدأ بتسمية النموذج صراحةً. وتثبيت النموذج ومراجعته مهم لأن الاسم نفسه قد يشير إلى نسخة أحدث لاحقًا، فتتغيّر نتائجك بلا تعديل منك. والقاعدة أن تقرن المُرمِّز الصحيح بالنموذج دائمًا: مُرمِّز آخر يُنتج رموزًا لا يعرفها النموذج، والنتيجة تصير عشوائية بلا خطأ ظاهر.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-pipeline-basics-p03",
+   "kicker": "التوليد",
+   "kicker_en": "Generation",
+   "title": "معاملات تُغيّر الطبع",
+   "title_en": "Parameters that change the character",
+   "code": "text_generator(\n    prompt,\n    max_new_tokens=100,\n    num_return_sequences=1,\n    temperature=0.7,\n    do_sample=True,\n)",
+   "code_caption": "طول وتنويع في المخرجات",
+   "narration": "في التوليد تُضبط المعاملات: أقصى عدد رموز جديدة، وعدد التسلسلات المعادة، ودرجة الحرارة، والتنويع. والحرارة المنخفضة تعطي نصًّا محافظًا متوقعًا، والعالية تعطي تنويعًا قد يخرج عن المعنى. وهذه المعاملات ليست تفاصيل: هي ما يحدّد هل المخرج يشبه نصًّا محرَّرًا أم سلسلة كلمات متوقعة.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-pipeline-basics-p04",
+   "kicker": "الاستخدام",
+   "kicker_en": "Use",
+   "title": "مهمة بلا تدريب",
+   "title_en": "A task without training",
+   "items": [
+    "التصنيف بدون أمثلة يعطي فئات محتملة",
+    "والإجابة عن الأسئلة تستخلص من سياق",
+    "والتلخيص يختصر نصًّا طويلًا"
+   ],
+   "narration": "قيمة الخطوط أن مهامًا كاملة تعمل بلا تدريب: التصنيف بدون أمثلة يأخذ نصًّا وفئات فيعيد احتمالاتها، والإجابة عن الأسئلة تأخذ سؤالًا وسياقًا فتستخلص الجواب، والتلخيص يختصر نصًّا طويلًا. وهذا يسمح بتجربة فكرة في دقائق. والحدّ أن كل مهمة تنجح في نمط معروف، ولا تصلح بديلًا عن نموذج مخصّص لمجالك.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-pipeline-basics-p05",
+   "kicker": "الإنتاج",
+   "kicker_en": "Production",
+   "title": "سجّل وتحمَ",
+   "title_en": "Log, and guard",
+   "items": [
+    "سجّل معرّفات النماذج ومراجعاتها",
+    "ومعاملات التوليد",
+    "واحمِ الموجّهات والمخرجات"
+   ],
+   "narration": "قبل الإنتاج تُسجّل معرّفات النماذج ومراجعاتها ومعاملاتها، لأن نتيجة لا تعرف كيف أُنتجت لا يمكن تكرارها ولا تصحيحها. وتُطبَّق حواجز على الموجّهات والمخرجات، فالنموذج يقرأ ما لا يجب أن يوجّهه، ويكتب ما لا يجب أن يُعرض كما هو. والانتقال إلى الواجهات الأدنى يبقى ممكنًا حين تحتاج معالجة مسبقة مخصّصة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-python-ai-pipeline-basics-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الترميز — من النص إلى الموتّرات",
+   "title_en": "Tokenization — From Text to Tensors",
+   "title_px": 88,
+   "byline": "القسم التالي · الترميز — من النص إلى الموتّرات",
+   "url": "/book/kinney/python-ai/tokenization/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى الترميز من النص إلى الموتّرات، انتقل إلى الترميز — من النص إلى الموتّرات.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

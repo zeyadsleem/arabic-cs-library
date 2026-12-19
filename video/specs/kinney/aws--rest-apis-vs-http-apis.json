@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--rest-apis-vs-http-apis",
+ "book": "kinney",
+ "title": "REST APIs vs. HTTP APIs (REST APIs مقابل HTTP APIs)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--rest-apis-vs-http-apis.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--rest-apis-vs-http-apis-p01",
+   "kicker": "الخيار الافتراضي",
+   "kicker_en": "The default",
+   "title": "أرخص وأسرع وأبسط",
+   "title_en": "Cheaper, faster, simpler",
+   "items": [
+    "النوع الأخف وُجد لحالة شائعة",
+    "طبقة HTTP أمام دالة",
+    "وكلفته أقل بكثير لكل مليون طلب"
+   ],
+   "narration": "توفّر البوابة نوعين من الواجهات، وإذا حاولت إنشاء واحدة رأيت الخيارين جنبًا إلى جنب بلا إرشاد. ولا تساعد التسمية: كلاهما يقدّم نقاط نهاية وكلاهما يتحدّث HTTP، والفرق فيما يتضمّنانه وفي كلفتهما. والنوع الأخف وُجد خصيصًا لحالة الاستخدام الأكثر شيوعًا: طبقة HTTP أمام دالة، وهو أرخص وأسرع وأبسط.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--rest-apis-vs-http-apis-p02",
+   "kicker": "متى تحتاج الأثقل",
+   "kicker_en": "When you need the heavier one",
+   "title": "التحكّم الزائد يكلّف",
+   "title_en": "Extra control costs extra",
+   "items": [
+    "ميزات أمان وتقييد أوسع",
+    "ومُفوّضون وخطط استخدام",
+    "فتحقّق هل تحتاجها فعلًا"
+   ],
+   "narration": "للنوع الأثقل ميزات لا يقدّمها الأخف: تحكّم أوسع في الأمان والتقييد، ومُفوّضون، وخطط استخدام، وتحويلات أكثر في الطلب والاستجابة. وهي ميزات حقيقية، لكنها تكلّف. فالسؤال ليس أيّهما أقوى، بل هل تحتاج إلى واحدة من هذه الميزات فعلًا في هذا التطبيق.",
+   "duration": 18.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--rest-apis-vs-http-apis-p03",
+   "kicker": "كلفة الاختيار الخطأ",
+   "kicker_en": "The cost of choosing wrong",
+   "title": "لا يكسر شيئًا فورًا",
+   "title_en": "Nothing breaks at first",
+   "items": [
+    "بل يجعل كل طلب أغلى بهدوء",
+    "وكل شاشة إعداد أزدحم",
+    "وكل شرح لاحق أطول"
+   ],
+   "narration": "اختيار النوع الخاطئ من الأخطاء التي لا تكسر شيئًا فورًا: يجعل كل طلب أكثر كلفة بهدوء، وكل شاشة إعداد أكثر ازدحامًا، وكل شرح لنفسك في المستقبل أكثر إزعاجًا. ولهذا يُتّخذ القرار بالتفكير لا بالتجربة، لأن الثمن يظهر على الفاتورة لا في الخطأ.",
+   "duration": 19.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--rest-apis-vs-http-apis-p04",
+   "kicker": "كيف تختار",
+   "kicker_en": "How to choose",
+   "title": "ابدأ بالأخف وارتقِ",
+   "title_en": "Start light, climb when a limit bites",
+   "items": [
+    "ابدأ بالنوع الأخف",
+    "وارتقِ حين يمنعك قيد حقيقي",
+    "لا حين يبدو الأثقل أكثر رسمية"
+   ],
+   "narration": "القاعدة العملية: ابدأ بالنوع الأخف، وارتقِ إلى الأثقل حين يمنعك قيد حقيقي في الأخف، لا حين يبدو الأثقل أكثر رسمية. فمعظم الخلفيات المدفوعة بالواجهة الأمامية لا تحتاج الخيار الثقيل، ومن يبدأ به يدفع ثمن ميزات لا يستخدمها ويظنّ أنه اشترى أمانًا.",
+   "duration": 18.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--rest-apis-vs-http-apis-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء HTTP API",
+   "title_en": "Creating an HTTP API",
+   "title_px": 88,
+   "byline": "القسم التالي · إنشاء HTTP API",
+   "url": "/book/kinney/aws/creating-an-http-api/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: إنشاء HTTP API، أي النوع الأخف بيدك من أوله.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

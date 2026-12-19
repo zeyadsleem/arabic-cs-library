@@ -1,0 +1,104 @@
+{
+ "id": "kinney/testing--asymmetric-matchers-exercise",
+ "book": "kinney",
+ "title": "Exercise (تمرين)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Exercise",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--asymmetric-matchers-exercise.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-asymmetric-matchers-exercise-p01",
+   "kicker": "الصنف",
+   "kicker_en": "The class",
+   "title": "شخصية ترث من شخص",
+   "title_en": "A character that extends a person",
+   "code": "export class Character extends Person {\n  constructor(firstName, lastName, role) {\n    super(firstName, lastName);\n    this.role = role;\n    this.level = 1;\n    this.createdAt = new Date();\n    this.lastModified = this.createdAt;\n    this.strength = rollDice(4, 6);\n  }\n}",
+   "code_caption": "قيم ثابتة وقيم متغيّرة",
+   "narration": "الصنف يرث من شخص ويضيف دورًا ومستوى وتاريخين وقوة. والنظر إليه يكشف أن بعض قيمه ثابتة يمكن تثبيتها، وبعضها لا: القوة تُرمى بالنرد، والتاريخان يأتيان من الساعة. والقاعدة أن يُفصل في الاختبار بين ما يقرّره الكود وما يقرّره العالم الخارجي. وهذا الفصل هو ما يجعل الاختبار ممكنًا. والاكتشاف يبدأ من قراءة المنشئ لا من تشغيل الاختبار.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-asymmetric-matchers-exercise-p02",
+   "kicker": "الثابت",
+   "kicker_en": "What is fixed",
+   "title": "أربعة أشياء نعرفها",
+   "title_en": "Four things we know",
+   "items": [
+    "الاسم الأول والأخير كما مُرّرا",
+    "والاسم الكامل مجموعهما",
+    "والدور كما أُعطي",
+    "والمستوى دائمًا واحد"
+   ],
+   "narration": "أربعة أشياء نعرفها مسبقًا: الاسم الأول والأخير يجب أن يكونا ما نمرّره، والاسم الكامل على الأرجح مجموعهما، والدور يجب أن يكون ما أُعطي للمنشئ، والمستوى سيكون دائمًا واحدًا. والقاعدة أن تُكتب هذه الأربعة أولًا، لأنها الاختبار الذي يعطي ثقة في الصنف. وهي كلها مقارنات مباشرة لا تحتاج شيئًا خاصًّا. والبدء بها يجعل الباقي واضحًا. والثقة هنا مبنية لا مفترضة.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-asymmetric-matchers-exercise-p03",
+   "kicker": "المتغيّر",
+   "kicker_en": "What is not",
+   "title": "النرد والساعة",
+   "title_en": "The dice and the clock",
+   "items": [
+    "القوة عدد عشوائي بين حدّين",
+    "والتاريخان يأتيان من الآن",
+    "فالمقارنة المباشرة تفشل"
+   ],
+   "narration": "ما لا يمكن تثبيته هو ما يأتي من خارج الكود: القوة نتيجة رمي النرد، والتاريخان يأتيان من الساعة لحظة الإنشاء. والقاعدة أن يُختبر شكل هذه القيم لا قيمتها: أن القوة عدد صحيح داخل المدى، وأن التاريخ كائن تاريخ صالح. وهذا هو موضع المطابقات غير المتماثلة، لأنها تصف الشكل بدل أن تطالب بقيمة بعينها. والمقارنة المباشرة هنا تفشل كل يوم مرة على الأقل. والفشل المتقطّع أسوأ من غياب الاختبار.",
+   "reveal_at": "auto",
+   "duration": 32.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-asymmetric-matchers-exercise-p04",
+   "kicker": "الإضافة",
+   "kicker_en": "The extra",
+   "title": "هل عُدّل التاريخ",
+   "title_en": "Was the date touched",
+   "items": [
+    "قارن التعديل بالإنشاء",
+    "أو ثبّت الساعة قبل الإنشاء",
+    "فالتساوي نفسه فحص"
+   ],
+   "narration": "السؤال الإضافي هو كيف تعرف أن تاريخ التعديل تغيّر فعلًا. وله طريقان: أن تقارن تاريخ التعديل بتاريخ الإنشاء بعد تعديل الحقل، أو أن تثبّت الساعة قبل الإنشاء فتصير القيمتان معروفتين. والقاعدة أن يُختار الطريق الذي لا يعتمد على السرعة، لأن اختبارًا يفصل بين تاريخين بفارق مللي ثانية قد يتساوى فيهما. والتثبيت أنظف لأنه يزيل السباق. والفحص نفسه يصير مقارنة بين قيمتين معروفتين.",
+   "reveal_at": "auto",
+   "duration": 29.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-asymmetric-matchers-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "المطابقات غير المتماثلة · الحل",
+   "url": "/book/kinney/testing/asymmetric-matchers-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الحل: الحل.",
+   "reveal_at": "auto",
+   "duration": 4.7
+  }
+ ]
+}

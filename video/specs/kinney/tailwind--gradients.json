@@ -1,0 +1,97 @@
+{
+ "id": "kinney/tailwind--gradients",
+ "book": "kinney",
+ "title": "Gradients (التدرّجات اللونية)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Gradients",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--gradients.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-gradients-p01",
+   "kicker": "الخطي",
+   "kicker_en": "Linear",
+   "title": "اتجاه أو زاوية",
+   "title_en": "A direction or an angle",
+   "code": "<div class=\"bg-linear-to-r from-purple-500 to-pink-500\">Left to right</div>\n<div class=\"bg-linear-45 from-green-400 to-blue-500\">45 degrees</div>",
+   "code_caption": "اتجاه مسمّى أو زاوية",
+   "narration": "التدرّج الخطي يبدأ بأداة تحدّد الاتجاه: إمّا اتجاه مسمّى كاليمين أو القطر، أو زاوية صريحة بالدرجات. ثم لون البداية ولون النهاية. والقاعدة أن يُختار الاتجاه بحسب اتجاه القراءة في الصفحة، لأن التدرّج المعاكس يبدو خطأً. والزاوية الصريحة تفيد حين لا يوجد اتجاه مسمّى يطابق المطلوب. والاتجاهات المسمّاة أقرب للقراءة. والاختيار بينهما بحسب الحاجة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-gradients-p02",
+   "kicker": "الشعاعي",
+   "kicker_en": "Radial",
+   "title": "من المركز إلى الحافة",
+   "title_en": "From the centre outward",
+   "code": "<div class=\"bg-radial from-yellow-400 to-orange-500\">Center to edge</div>\n<div class=\"bg-radial-[circle_at_top_left] from-pink-300 to-purple-400\">Circle from top-left</div>",
+   "code_caption": "شكل وموضع",
+   "narration": "التدرّج الشعاعي ينتشر من المركز، ويمكن تحديد شكل الدائرة وموضعها بقيمة مخصّصة. والقاعدة أن يُستخدم حين تريد إبراز نقطة، لأن الانتشار يجذب العين إلى مركزه. والموضع الافتراضي في الوسط، وتغييره يغيّر المعنى. والقيمة المخصّصة بين قوسين تحمل الشكل والموضع معًا. والنتيجة إحساس بالعمق بلا صورة. والاستخدام المعتدل يخدم الواجهة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-gradients-p03",
+   "kicker": "المخروطي",
+   "kicker_en": "Conic",
+   "title": "مسح حول المركز",
+   "title_en": "A sweep around the centre",
+   "code": "<div class=\"bg-conic from-red-500 via-yellow-500 to-green-500\">Color wheel</div>\n<div class=\"bg-conic-90 from-blue-500 to-purple-500\">Start at 90 degrees</div>",
+   "code_caption": "لون ثالث بين الطرفين",
+   "narration": "التدرّج المخروطي يمسح الألوان حول المركز، ويمكن تحديد زاوية البداية، ويمكن إدخال لون ثالث في الوسط. والقاعدة أن يُستخدم حين تريد انتقالًا دائريًا كعجلة ألوان أو مؤشّر، لا لخلفية عادية. واللون الوسيط يمنع الانتقال الحادّ بين الطرفين. والزاوية تحدّد من أين يبدأ المسح. والنتيجة أثر بصري قوي. والإفراط فيه يشوّش القراءة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-gradients-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "طبقة لا محتوى",
+   "title_en": "A layer, not content",
+   "items": [
+    "التدرّج خلفية تُقرأ تحتها النصوص",
+    "وتباينه يتغيّر عبر المساحة",
+    "فاختبر النصّ على الطرفين"
+   ],
+   "narration": "التدرّج خلفية، والنصّ فوقه يُقرأ على ألوان تتغيّر عبر المساحة. والقاعدة أن يُختبر التباين على طرفي التدرّج لا في وسطه، لأن الطرف الفاتح قد يجعل النصّ غير مقروء. والحلّ تخفيف المدى أو إضافة طبقة وسيطة. والزخرفة لا تسبق القراءة. والتحقّق بالعين على الشاشات المختلفة ضروري. والتفصيل يُنسى فيُنتج نصًّا باهتًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-gradients-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاتجاه والالتفاف",
+   "title_en": "Direction and Wrapping",
+   "title_px": 88,
+   "byline": "القسم التالي · الاتجاه والالتفاف",
+   "url": "/book/kinney/tailwind/flexbox-direction-and-wrapping/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الاتجاه والالتفاف: الاتجاه والالتفاف.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

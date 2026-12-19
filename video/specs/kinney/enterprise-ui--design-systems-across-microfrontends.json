@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--design-systems-across-microfrontends",
+ "book": "kinney",
+ "title": "Design Systems Across Microfrontends (أنظمة التصميم عبر الواجهات المصغّرة)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--design-systems-across-microfrontends.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--design-systems-across-microfrontends-p01",
+   "kicker": "الفصل",
+   "kicker_en": "The framing",
+   "title": "مستودع واحد أو واجهات مصغّرة",
+   "title_en": "A monorepo or microfrontends",
+   "items": [
+    "المستودع الأحادي تنظيم للمصدر",
+    "والواجهات المصغّرة خيار نشر",
+    "وهما ليسا بديلين"
+   ],
+   "narration": "أول ما يجب تصفيته هو التأطير: المستودع الأحادي خيار تنظيم للمصدر وإدارة الحزم، والواجهات المصغّرة خيار وقت تشغيل ونشر. وهما ليسا بديلين، ولهذا تصلح حزم نظام التصميم في مستودع واحد بينما تُنشر التطبيقات المستهلكة كوحدات مستقلة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--design-systems-across-microfrontends-p02",
+   "kicker": "التوزيع",
+   "kicker_en": "Distribution",
+   "title": "حزم بنسخ أولًا",
+   "title_en": "Versioned packages first",
+   "items": [
+    "حزمة مُصدَّرة بنسخ",
+    "وحدود واضحة للاعتماد",
+    "والاتحاد حين يلزم وقت التشغيل"
+   ],
+   "narration": "مع الاتحاد يستطيع كل بناء أن يعمل كحاوية وتُحمَّل الوحدات وقت التشغيل، لكن الأبسط والأكثر أمانًا أن توزّع نظام التصميم حزمًا مُصدَّرة بنسخ، فتعرف كل وحدة ما تعتمد عليه ومتى يتغيّر. والاتحاد يُختار حين تحتاج وحدات مستقلة النشر فعلًا لا لأن الاسم يبدو حديثًا.",
+   "duration": 22.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--design-systems-across-microfrontends-p03",
+   "kicker": "السمات",
+   "kicker_en": "Theming",
+   "title": "الغلاف يملك المتغيّرات",
+   "title_en": "The shell owns the tokens",
+   "items": [
+    "اختيار السمة في الغلاف",
+    "والرسم الأول للمتغيّرات",
+    "والوحدات تستهلك فقط"
+   ],
+   "narration": "السمات تعبر الحدود بخصائص مخصّصة لا بمكوّنات مشتركة: الغلاف يملك اختيار السمة، والرسم الأول لمتغيّرات الرموز، والوحدات البعيدة تستهلك هذه المتغيّرات. فتبقى الهوية البصرية واحدة، ولا يحتاج كل فريق إلى إعادة بناء القيم.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--design-systems-across-microfrontends-p04",
+   "kicker": "الحوكمة",
+   "kicker_en": "Governance",
+   "title": "الحقيقة في مكان واحد",
+   "title_en": "One place for the truth",
+   "items": [
+    "توثيق تلقائي للمكوّنات",
+    "وقصص تصيّر أكثر من مكوّن",
+    "والاختبار على طبقات"
+   ],
+   "narration": "يحتاج نظام التصميم مكانًا واحدًا يرى فيه المهندسون والمصمّمون الحقيقة، وتوثيقًا تلقائيًا من الشيفرة نفسها لا من ملف منفصل يُنسى. ولا تتوقف عند قصص المكوّنات المعزولة، فقصص تصيّر عدة مكوّنات معًا تكشف ما لا تكشفه الذرّية. والاختبار يحاكي الطبقات: مكوّن، وتكامل، ورحلة كاملة.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--design-systems-across-microfrontends-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأداء على نطاق واسع",
+   "title_en": "Performance at Scale",
+   "title_px": 88,
+   "byline": "القسم التالي · الأداء على نطاق واسع",
+   "url": "/book/kinney/enterprise-ui/performance-at-scale/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الأداء على نطاق واسع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

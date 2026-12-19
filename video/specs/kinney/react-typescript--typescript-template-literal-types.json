@@ -1,0 +1,94 @@
+{
+ "id": "kinney/react-typescript--typescript-template-literal-types",
+ "book": "kinney",
+ "title": "Template Literal Types (أنواع القوالب النصّية)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Template Literal Types",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-template-literal-types.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-template-literal-types-p01",
+   "kicker": "الأساس",
+   "kicker_en": "The basics",
+   "title": "دمج أنواع في نصّ",
+   "title_en": "Merging types into a string",
+   "code": "type FirstName = 'Alice' | 'Bob';\ntype LastName = 'Smith' | 'Jones';\ntype FullName = `${FirstName} ${LastName}`;\n// \"Alice Smith\" | \"Alice Jones\" | \"Bob Smith\" | \"Bob Jones\"",
+   "code_caption": "قيم تتولّد من التركيب",
+   "narration": "أنواع القوالب النصّية تستخدم الصيغة نفسها التي تستخدمها القوالب في اللغة، لكن على مستوى الأنواع: تدمج أنواعًا قائمة فتُنتج أنواعًا حرفية جديدة. وفي المثال تتولّد أربع قيم من اسمين واسمين. والقيمة أن المترجم يعرف كل قيمة ممكنة، فيقبل الصحيح ويرفض غيره. وهذا ما يحوّل النصّ الحرّ إلى مجموعة مغلقة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-template-literal-types-p02",
+   "kicker": "الاتحاد",
+   "kicker_en": "Unions",
+   "title": "حاصل ضرب القوائم",
+   "title_en": "The product of two lists",
+   "code": "type ClassName = `${Size}-${Color}`;\n// \"small-red\" | \"small-green\" | ... | \"large-blue\"\n\ninterface ButtonProps {\n  variant: ClassName;\n}",
+   "code_caption": "كل تركيب ممكن من قائمتين",
+   "narration": "حين تدمج اتحادين تتولّد كل التركيبات، وهو حاصل ضرب لا جمع. فثلاثة أحجام وثلاثة ألوان تعطي تسعة أسماء صالحة. وبهذا تصير الخصائص في المكوّن قائمة مغلقة يقترحها المترجم. والقاعدة أن تحذر من الكبر: قائمتان كبيرتان تُنتجان مئات الأنواع، وقد يثقل الفحص. فاستخدمها حيث المجموعات صغيرة ومحدودة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-template-literal-types-p03",
+   "kicker": "الأنماط",
+   "kicker_en": "CSS",
+   "title": "وحدة مدمجة بقيمة",
+   "title_en": "A unit glued to a value",
+   "code": "type CSSUnit = 'px' | 'em' | 'rem' | '%';\ntype CSSValue = `${number}${CSSUnit}`;\n\nconst styles = { width: '100px' }; // ✅",
+   "code_caption": "رقم مع وحدة معروفة",
+   "narration": "في التنسيق داخل الشيفرة يفيد هذا النوع كثيرًا: قيمة بلا وحدة أو بوحدة غير معروفة تُرفض، فتختفي أخطاء مثل نسيان الوحدة. والقاعدة أن يُكتب النمط في تعريف واحد ثم يُستخدم في كل موضع. والبديل نصّ حرّ يقبل كل شيء، ويظهر خطؤه عند العرض لا عند الكتابة. والنوع هنا يمنع صنفًا كاملًا من الأخطاء بلا كلفة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-template-literal-types-p04",
+   "kicker": "الأحداث",
+   "kicker_en": "Events",
+   "title": "أسماء معالِجات مشتقة",
+   "title_en": "Derived handler names",
+   "code": "type DOMEvents = 'click' | 'focus' | 'blur' | 'change';\ntype EventHandlerName = `on${Capitalize<DOMEvents>}`;\n// 'onClick' | 'onFocus' | 'onBlur' | 'onChange'",
+   "code_caption": "بادئة مع اسم مكتوب بحرف كبير",
+   "narration": "أسماء المعالِجات تُشتق من الأحداث ببادئة وتكبير أول حرف، فتصير قائمة صالحة بلا كتابة يدوية. وإضافة حدث إلى القائمة تُضيف معالجه تلقائيًا. والقيمة أنك لا تكرّر الأسماء في موضعين، وأن اسمًا مكتوبًا خطأً يُرفض. والقاعدة أن تُشتق كل ما يتبع نمطًا من مصدره، فالتكرار اليدوي هو ما يفسد هذه الأنواع.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-template-literal-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "unknown",
+   "title_en": "unknown vs any",
+   "title_px": 88,
+   "byline": "القسم التالي · unknown مقابل any",
+   "url": "/book/kinney/react-typescript/typescript-unknown-vs-any/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتفريق بين النوعين العام والخاص في القيم، انتقل إلى قسم مقابل.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

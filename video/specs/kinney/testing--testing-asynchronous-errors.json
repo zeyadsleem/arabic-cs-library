@@ -1,0 +1,90 @@
+{
+ "id": "kinney/testing--testing-asynchronous-errors",
+ "book": "kinney",
+ "title": "Testing Asynchronous Errors (اختبار الأخطاء غير المتزامنة)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--testing-asynchronous-errors.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--testing-asynchronous-errors-p01",
+   "kicker": "الحالة",
+   "kicker_en": "The case",
+   "title": "وعد يرفض",
+   "title_en": "A promise that rejects",
+   "items": [
+    "دالة غير متزامنة",
+    "ترمي خطأً",
+    "فالخطأ يصل مرفوضًا"
+   ],
+   "narration": "مع الدوال غير المتزامنة لا يصل الخطأ كما توقّعته: الدالة تعيد وعدًا، والخطأ يظهر رفضًا للوعد. ولهذا لا يعمل التوقّع العادي، لأنك لا تختبر قيمة بل تختبر رفضًا قد يحدث بعد لحظة.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--testing-asynchronous-errors-p02",
+   "kicker": "الصيغة",
+   "kicker_en": "The form",
+   "title": "توقّع أن يرفض",
+   "title_en": "Expect a rejection",
+   "items": [
+    "انتظر الوعد",
+    "وتوقّع أن يرفض",
+    "بخطأ بعينه"
+   ],
+   "narration": "الصيغة أن تنتظر الوعد وتتوقّع أن يرفض بخطأ بعينه، فيقارن الاختبار الرسالة التي جاءت بالتي تريدها. وهذا أهم من مجرد أن شيئًا رُفض، لأن الرفض قد يحدث لسبب آخر فيمرّ اختبارك على الخطأ الخطأ.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--testing-asynchronous-errors-p03",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "لا تنسَ الانتظار",
+   "title_en": "Do not forget to await",
+   "items": [
+    "اختبار بلا انتظار",
+    "يمرّ قبل أن يحدث شيء",
+    "فلا يحرس"
+   ],
+   "narration": "الحذر الأكبر أن تنسى الانتظار: اختبار يعمل بلا انتظار ينتهي قبل أن يحدث الرفض، فيُسجَّل ناجحًا لأنه لم يرَ شيئًا. وهذا أسوأ من فشل، لأنه يمنحك ثقة في اختبار لا يفحص شيئًا.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--testing-asynchronous-errors-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار القسمة على صفر في JavaScript",
+   "title_en": "Testing Division By Zero in JavaScript",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار القسمة على صفر في JavaScript",
+   "url": "/book/kinney/testing/testing-for-errors-exercise/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى اختبار القسمة على صفر في JavaScript.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

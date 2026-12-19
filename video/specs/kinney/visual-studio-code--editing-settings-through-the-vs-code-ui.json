@@ -1,0 +1,106 @@
+{
+ "id": "kinney/visual-studio-code--editing-settings-through-the-vs-code-ui",
+ "book": "kinney",
+ "title": "Editing Settings (Visually) [تحرير الإعدادات (بصريًا)]",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--editing-settings-through-the-vs-code-ui.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--editing-settings-through-the-vs-code-ui-p01",
+   "kicker": "المحرّر",
+   "kicker_en": "The editor",
+   "title": "قائمة قابلة للبحث",
+   "title_en": "A searchable list",
+   "items": [
+    "كل الإعدادات في مكان",
+    "مع وصف وقيمة حالية",
+    "بلا كتابة ملف"
+   ],
+   "narration": "محرّر الإعدادات واجهة سهلة لتصفّح إعدادات المحرّر وتعديلها: قائمة قابلة للبحث فيها كل الإعدادات المتاحة، مع وصف كل إعداد وقيمته الحالية. وهو المدخل الأنسب حين تعرف ما تريد تغييره ولا تعرف اسمه الدقيق.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--editing-settings-through-the-vs-code-ui-p02",
+   "kicker": "الوصول",
+   "kicker_en": "Getting in",
+   "title": "ثلاثة طرق",
+   "title_en": "Three ways in",
+   "items": [
+    "من القائمة",
+    "أو باختصار لوحة المفاتيح",
+    "أو من لوحة الأوامر"
+   ],
+   "narration": "ثلاثة طرق للوصول: من القائمة إلى التفضيلات ثم الإعدادات، أو باختصار لوحة المفاتيح، أو من لوحة الأوامر بكتابة اسم الإعدادات. والاختصار هو ما ستحفظه، والباقي تذكّره حين تشرح لغيرك.",
+   "duration": 14.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--editing-settings-through-the-vs-code-ui-p03",
+   "kicker": "التصفية",
+   "kicker_en": "Filtering",
+   "title": "معاملات البحث",
+   "title_en": "Search filters",
+   "items": [
+    "أظهر المعدّل وحده",
+    "أو المدمج وحده",
+    "فقصّر القائمة على ما يهمّ"
+   ],
+   "narration": "إلى جانب البحث الأساسي، ثمة معاملات تنقّي النتائج: معامل يُظهر ما غيّرته عن القيم الافتراضية فقط، ومعامل يُظهر المدمج، وآخر يقصّر على ما عدّلته في مساحة العمل. وهي الفرق بين قائمة طويلة وقائمة تعرف فيها ما تبحث عنه.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--editing-settings-through-the-vs-code-ui-p04",
+   "kicker": "المقارنة",
+   "kicker_en": "Comparing",
+   "title": "قارن بالافتراضي",
+   "title_en": "Compare with the default",
+   "items": [
+    "افتح الإعدادات الافتراضية",
+    "للقراءة فقط",
+    "فترى ما غيّرته"
+   ],
+   "narration": "يفيدك أحيانًا أن تقارن تغييراتك بالقيم الافتراضية: داخل محرّر الإعدادات رابط يفتح الإعدادات الافتراضية للقراءة فقط، فترى القيمة الأصلية إلى جانب قيمتك. وهناك أيضًا إعادة ضبط إعداد واحد بأيقونة، ونسخ معرّفه، وتحريره مباشرة في ملف الإعدادات حين تريد التحكّم الدقيق.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--editing-settings-through-the-vs-code-ui-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحرير الإعدادات عبر JSON",
+   "title_en": "Editing Settings via JSON",
+   "title_px": 88,
+   "byline": "القسم التالي · تحرير الإعدادات عبر JSON",
+   "url": "/book/kinney/visual-studio-code/editing-settings-through-json/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تحرير الإعدادات عبر JSON.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--result-types-and-error-handling",
+ "book": "kinney",
+ "title": "Result/Either Patterns for React (أنواع النتيجة ومعالجة الأخطاء في React)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--result-types-and-error-handling.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--result-types-and-error-handling-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "الاستثناء لا يظهر في النوع",
+   "title_en": "Exceptions are invisible in the type",
+   "items": [
+    "الدالة تُعلن ما تعيد",
+    "لا ما قد ترميه",
+    "فالإخفاق غير مرئي"
+   ],
+   "narration": "الاستثناءات يصعب تمثيلها بالأنواع: الدالة تُعلن ما تعيده، ولا تقول شيئًا عمّا قد ترميه. فيصير الإخفاق غير مرئي لمن يقرأ النوع، ولا يعرف أن عليه أن يتعامل معه إلا بالقراءة أو بالتجربة.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--result-types-and-error-handling-p02",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "نتيجة تحمل الحالتين",
+   "title_en": "A result that carries both",
+   "items": [
+    "نجاح بقيمته",
+    "أو إخفاق بخطئه",
+    "في نوع واحد"
+   ],
+   "narration": "أنواع النتيجة تجعل الإخفاق صريحًا: الدالة تعيد نجاحًا بقيمته أو إخفاقًا بخطئه، في نوع واحد. وبهذا يظهر الاحتمالان في النوع نفسه، ويصير التعامل معهما شرطًا لا اختيارًا.",
+   "duration": 13.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--result-types-and-error-handling-p03",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "المصرّف يطالبك",
+   "title_en": "The compiler asks",
+   "items": [
+    "لا تستطيع تجاهل الخطأ",
+    "فتعالجه أو تمرّره",
+    "والشيفرة تقول ما تفعل"
+   ],
+   "narration": "الأثر أنك لا تستطيع تجاهل الإخفاق: المصرّف يطالبك بأن تعالجه أو تمرّره صريحًا. وهذا يغيّر شكل الشيفرة، فكل موضع يقرأ فيه قرار، وترى في المراجعة ما كان مخفيًا سابقًا في استثناء لم يذكره أحد.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--result-types-and-error-handling-p04",
+   "kicker": "الكلفة",
+   "kicker_en": "The cost",
+   "title": "ليست لكل موضع",
+   "title_en": "Not everywhere",
+   "items": [
+    "تغلّف كل نداء",
+    "وتزيد التفاصيل",
+    "فاختر ما يستحق"
+   ],
+   "narration": "الكلفة أن كل نداء يحتاج تغليفًا وفحصًا، فتصير الشيفرة أطول وأكثر تفصيلًا. ولهذا لا تُطبّق في كل موضع: اختر الحدود التي يهمّ فيها الإخفاق فعلًا، كطلب شبكة أو تحويل بيانات، واترك ما دونها كما هو.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--result-types-and-error-handling-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التوجيه والمعاملات المُنوَّعة النوع",
+   "title_en": "Routing and Typed URL Parameters",
+   "title_px": 88,
+   "byline": "القسم التالي · التوجيه والمعاملات المُنوَّعة النوع",
+   "url": "/book/kinney/react-typescript/routing-and-parameters-typing/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التوجيه والمعاملات المُنوَّعة النوع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

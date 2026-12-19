@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--building-a-checkbox-component",
+ "book": "kinney",
+ "title": "Building a Checkbox Component (بناء مكوّن مربّع اختيار)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--building-a-checkbox-component.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--building-a-checkbox-component-p01",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "أصغر مجموعة ممكنة عمليًا",
+   "title_en": "The smallest set that actually works",
+   "items": [
+    "تخلّيت عن أصغر مجموعة ممكنة",
+    "واستهدفت ما يعمل فعلًا",
+    "فمتغيّرا خلفية يكفيان"
+   ],
+   "narration": "هذا حلّ تمرين المكوّنات التفاعلية. ولنبدأ بمتغيّرات الألوان: لقد تخلّيت منذ زمن عن محاولة الحصول على أصغر مجموعة ممكنة بشريًا، وأستهدف الآن أصغر مجموعة ممكنة عمليًا، لذا سأصنع على الأرجح متغيّرين لألوان خلفية مربّع الاختيار.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--building-a-checkbox-component-p02",
+   "kicker": "التنويعات",
+   "kicker_en": "The variants",
+   "title": "مُحدَّد ومُركَّز",
+   "title_en": "Checked and focused",
+   "items": [
+    "حالتان بقيمتين",
+    "فأربع تنويعات ممكنة",
+    "والتسمية الجيدة تعطي الباقي"
+   ],
+   "narration": "التنويعات اثنتان: محدَّد، إما صحيح أو خطأ، ومركَّز، إما صحيح أو خطأ، وينتهي بك الأمر إلى أربع حالات. وحين تحسن التسمية تحصل على كثير من ذلك مجانًا: مجموعة المكوّنات تُبنى من هذه الخصائص بلا عمل إضافي.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--building-a-checkbox-component-p03",
+   "kicker": "التفاعل",
+   "kicker_en": "Interaction",
+   "title": "ما يستحق المحاكاة",
+   "title_en": "What is worth simulating",
+   "items": [
+    "تفاعل عند النقر",
+    "ومحاكاة التركيز تبدو متكلَّفة",
+    "فتجاوزها"
+   ],
+   "narration": "بعد ذلك نضيف تفاعلًا إلى المكوّن: النقر يبدّل الحالة المحدَّدة. ولو أردت لاستطعت محاكاة حالة التركيز بانتقال عند مرور المؤشّر، لكن ذلك يبدو متكلَّفًا قليلًا، فلا تفعله. والقاعدة أن تحاكي ما يخدم الفهم لا ما يبدو مثيرًا في النموذج.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--building-a-checkbox-component-p04",
+   "kicker": "التوسيع",
+   "kicker_en": "Extending",
+   "title": "عنصر قائمة مهام",
+   "title_en": "A checklist item",
+   "items": [
+    "نص وتخطيط تلقائي",
+    "وحدها الخانة تفاعلية",
+    "فنحتاج أنماطًا بديلة للعنصر"
+   ],
+   "narration": "ثم نوسّع مربّع الاختيار ليصبح عنصر قائمة مهام: مكوّن يحوي نصًا وتخطيطًا تلقائيًا. والمشكلة أن الخانة وحدها تفاعلية، ونريد أن يكون العنصر كله كذلك، فنصنع للعنصر نمطين بديلين ونربط تفاعلاتهما، مع أنه ما زال يرث من مكوّن الخانة. والخطوة التالية أن نجمع عدة عناصر في قائمة، وهذا يحتاج مكوّنات الشبكة المقصوصة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--building-a-checkbox-component-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء مكوّن زرّ",
+   "title_en": "Creating a Button Component",
+   "title_px": 88,
+   "byline": "القسم التالي · إنشاء مكوّن زرّ",
+   "url": "/book/kinney/figma/creating-a-button-component/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى إنشاء مكوّن زرّ.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

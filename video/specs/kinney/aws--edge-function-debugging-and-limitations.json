@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--edge-function-debugging-and-limitations",
+ "book": "kinney",
+ "title": "Debugging and Limitations (تصحيح دوال الحافة وقيودها)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--edge-function-debugging-and-limitations.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--edge-function-debugging-and-limitations-p01",
+   "kicker": "أين السجلات",
+   "kicker_en": "Where the logs are",
+   "title": "المنطقة تتبع موقع التنفيذ",
+   "title_en": "The region follows where it ran",
+   "items": [
+    "الدالة تُنشر في منطقة واحدة",
+    "وتُكتب السجلات في منطقة الطلب",
+    "فابحث في الأقرب إلى المستخدم"
+   ],
+   "narration": "هذا أول مصادر الارتباك: الدالة تُنشر في منطقة واحدة لكنها تُنفَّذ في المنطقة الأقرب إلى المستخدم، فتُكتب السجلات هناك. فإذا أطلقها مستخدم في طوكيو ظهرت السجلات في منطقة آسيا، وإن أطلقها مستخدم في لندن ظهرت في أوروبا. والبحث في منطقة النشر وحدها يريك مجموعة سجلات فارغة وتظنّ أن الدالة لم تعمل.",
+   "duration": 23.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--edge-function-debugging-and-limitations-p02",
+   "kicker": "أنماط الأخطاء",
+   "kicker_en": "Error patterns",
+   "title": "استجابة غير صالحة ومهلة وحجم",
+   "title_en": "Invalid response, timeout, size",
+   "items": [
+    "الاستجابة غير الصالحة شكل خاطئ",
+    "والمهلة قصيرة على المنطق",
+    "والحجم يتجاوز المسموح"
+   ],
+   "narration": "ثلاثة أخطاء تتكرّر: استجابة غير صالحة، ومعناها أن الدالة أعادت شكلًا لا تعرفه الخدمة، وغالبًا حقل ناقص أو كائن بدل نص. ثم انتهاء المهلة، ومعناه أن منطقك أطول من السقف المسموح. ثم تجاوز الحجم المسموح، ومعناه أن الملف أو الحزمة أكبر مما يقبله هذا النوع من الدوال. وكل واحد منها يُقرأ من رسالته لا من الحدس.",
+   "duration": 25.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--edge-function-debugging-and-limitations-p03",
+   "kicker": "يعمل في الاختبار",
+   "kicker_en": "Works in test",
+   "title": "الاختبار ليس الحافة",
+   "title_en": "The test harness is not the edge",
+   "items": [
+    "أداة الاختبار تعطيك حدثًا مبسّطًا",
+    "والحافة تعطيك الطلب الحقيقي",
+    "فاختبر بشكل قريب من الواقع"
+   ],
+   "narration": "الدالة التي تعمل في الاختبار ولا تعمل في الإنتاج تعمل في الاختبار على حدث مبسّط لا يشبه الطلب الحقيقي: رؤوس ناقصة، أو ترميز مختلف، أو حالة لا تحدث في العيّنة. فاختبر بشكل قريب من الواقع، واقرأ الطلب الحقيقي من السجلات بدل أن تفترض شكله.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--edge-function-debugging-and-limitations-p04",
+   "kicker": "القيود",
+   "kicker_en": "The limits",
+   "title": "اعرف السقف قبل السطر الأول",
+   "title_en": "Know the ceiling before the first line",
+   "items": [
+    "حجم محدود ووقت محدود",
+    "ولا شبكة في الخيار الأخف",
+    "فاختر الخيار بحسب القيد لا بحسب الراحة"
+   ],
+   "narration": "قبل أن تكتب سطرًا واحدًا اعرف القيود: حجم محدود، ووقت تنفيذ محدود، والخيار الأخف لا يمنحك استدعاءات شبكة. وهذه القيود هي التي تختار لك الخيار، لا العكس: إن احتاج منطقك استدعاء خارجيًا فهو خيار، وإن كان إعادة كتابة مسار أو ضبط رأس فهو خيار آخر.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--edge-function-debugging-and-limitations-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمرين: إضافة دالة CloudFront",
+   "title_en": "Exercise: Add a CloudFront Function",
+   "title_px": 88,
+   "byline": "القسم التالي · تمرين: إضافة دالة CloudFront",
+   "url": "/book/kinney/aws/cloudfront-function-exercise/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: تمرين إضافة دالة CloudFront، حيث تكتب دالتك الأولى على الحافة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

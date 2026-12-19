@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-performance--derived-vs-stored-state",
+ "book": "kinney",
+ "title": "Derived vs Stored State (الحالة المشتقّة مقابل الحالة المخزّنة)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Derived vs Stored State",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--derived-vs-stored-state.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-derived-vs-stored-state-p01",
+   "kicker": "الميل",
+   "kicker_en": "The bias",
+   "title": "نخزّن أكثر مما ينبغي",
+   "title_en": "We store more than we should",
+   "items": [
+    "إدارة الحالة تبدو موازنة بين تخزين وحساب",
+    "لكن الميل إلى التخزين زائد",
+    "فتُسجّل نفسك في أخطاء مزامنة"
+   ],
+   "narration": "إدارة الحالة تبدو موازنة بين تخزين كل شيء وحساب كل شيء، والحقيقة أن معظم المطوّرين يميلون أكثر مما ينبغي إلى التخزين حين ينبغي لهم الاشتقاق. فتخزين حالة زائدة يمكن حسابها من غيرها يسجّلك في أخطاء مزامنة واستهلاك ذاكرة وإعادات تصيير. والعلّة أن التخزين يبدو صريحًا والحساب يبدو إعادة عمل.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-derived-vs-stored-state-p02",
+   "kicker": "الإفراط",
+   "kicker_en": "Over-storing",
+   "title": "ثلاث حالات لما يكفيها واحدة",
+   "title_en": "Three states where one would do",
+   "code": "// ❌\nconst [items, setItems] = useState<CartItem[]>([]);\nconst [total, setTotal] = useState(0);\nconst [itemCount, setItemCount] = useState(0);\n\n// every add must update all three in step",
+   "code_caption": "مجموع وعدد يُحدَّثان يدويًا",
+   "narration": "المثال يخزّن العناصر والمجموع والعدد. وكل إضافة يجب أن تُحدّث الثلاثة معًا، وإن نسيت واحدًا في مسار واحد ظهر اختلاف لا يُكتشف إلا لاحقًا. والمشكلة ليست الذاكرة بل المزامنة: كل قيمة مخزّنة إضافية وعد يجب الوفاء به في كل مسار تعديل، والوعود تكثر فيُخلَف بعضها.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-derived-vs-stored-state-p03",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "خزّن المصدر واشتقّ الباقي",
+   "title_en": "Store the source, derive the rest",
+   "code": "// ✅\nconst [items, setItems] = useState<CartItem[]>([]);\nconst total = items.reduce((sum, i) => sum + i.price, 0);\nconst itemCount = items.length;\n\nconst addItem = (item) => setItems((prev) => [...prev, item]);",
+   "code_caption": "قيمة واحدة والباقي يُحسب",
+   "narration": "الحل أن تخزّن مصدر الحقيقة وحده وتشتق الباقي في كل تصيير. فالإضافة تصير تحديثًا واحدًا، والمجموع والعدد يُحسبان من العناصر. ولا يوجد ما يخرج عن المزامنة لأن لا شيء يُخزَّن مرتين. والحساب هنا رخيص، والكلفة التي تبدو زائدة تُدفع مرة مقابل ما توفّره من أخطاء لا تُكتشف.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-derived-vs-stored-state-p04",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "متى تخزّن ومتى تشتقّ",
+   "title_en": "When to store, when to derive",
+   "items": [
+    "خزّن مدخل المستخدم والمصادر الخارجية",
+    "واشتقّ ما يُحسب من غيره",
+    "والحساب الغالي استثناء صريح"
+   ],
+   "narration": "القاعدة أربعة أسطر: تخزّن ما يأتي من المستخدم، وما يأتي من مصدر خارجي، وقطعة حالة مستقلة كالمستخدم الحالي والتبويب النشط، وحسابًا غاليًا لا يصلح تكراره في كل تصيير. وتشتقّ ما يُحسب من حالة موجودة، والتحويلات، والشروط المنطقية، والحسابات الرخيصة. والتمييز بين الرخيص والغالي هو ما يحدّد الاستثناء الوحيد.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-derived-vs-stored-state-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "React.memo في عصر React 19 والمُصرّف",
+   "title_en": "React.memo",
+   "title_px": 88,
+   "byline": "القسم التالي · React.memo في عصر React 19 والمُصرّف",
+   "url": "/book/kinney/react-performance/react-memo-react-19-and-compiler-era/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للحديث عن حفظ نتائج المكوّنات في عصر المصرّف، انتقل إلى React.memo في عصر React 19 والمُصرّف.",
+   "reveal_at": "auto",
+   "duration": 9.5
+  }
+ ]
+}

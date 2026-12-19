@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--cost-monitoring-and-budget-alarms",
+ "book": "kinney",
+ "title": "Cost Monitoring and Budget Alarms (مراقبة التكاليف وإنذارات الميزانية)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Cost Monitoring and Budget Alarms",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cost-monitoring-and-budget-alarms.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-cost-monitoring-and-budget-alarms-p01",
+   "kicker": "الخوف",
+   "kicker_en": "The fear",
+   "title": "صفحة الفوترة",
+   "title_en": "The billing page",
+   "items": [
+    "الدفع مقابل ما تستخدمه بدقة",
+    "ممتاز على نطاق واسع ومرعب أثناء التعلّم",
+    "فخدمة مهيّأة خطأً تتراكم رسومها قبل أن تلاحظ"
+   ],
+   "narration": "أكثر ما يخيف في السحابة ليس سياسات الهوية ولا قوالب البنية، بل صفحة الفوترة. فعلى خلاف المنصّات التي تختار فيها خطة وتعرف ما ستدفعه، تكلّفك هذه الخدمة بالضبط مقابل ما تستخدمه، وهذا رائع لكفاءة التكلفة على نطاق واسع لكنه مرعب أثناء التعلّم، لأن خدمة مهيّأة بشكل خاطئ يمكن أن تتراكم عليها الرسوم قبل أن تلاحظ.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cost-monitoring-and-budget-alarms-p02",
+   "kicker": "المجاني",
+   "kicker_en": "Free tier",
+   "title": "ما هو مجاني فعلًا",
+   "title_en": "What is actually free",
+   "items": [
+    "حدود الطبقة المجانية تختلف من خدمة لأخرى",
+    "وبعضها مجاني دائمًا وبعضها سنة واحدة",
+    "فاعرف الحد قبل أن تبني عليه"
+   ],
+   "narration": "قبل إعداد إنذارات الميزانية تحتاج إلى معرفة ما هو مجاني فعلًا. فحدود الطبقة المجانية تختلف من خدمة لأخرى: بعضها مجاني دائمًا بلا انتهاء بعد اثني عشر شهرًا، وبعضها مجاني لسنة واحدة بعد إنشاء الحساب ثم يصير مدفوعًا. وبناء واجهة أمامية ثابتة نموذجي يقع بارتياح داخل حدود التخزين والطلبات، لكن الحدود نفسها هي ما يجب أن تعرفه قبل أن تبني.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cost-monitoring-and-budget-alarms-p03",
+   "kicker": "الإنذار",
+   "kicker_en": "The alarm",
+   "title": "إنذار ينطلق قبل أن تنفق",
+   "title_en": "An alarm that fires before you spend",
+   "code": "{\n  \"BudgetName\": \"my-frontend-app-monthly\",\n  \"BudgetLimit\": {\n    \"Amount\": \"10\",\n    \"Unit\": \"USD\"\n  }\n}",
+   "code_caption": "ميزانية شهرية بحدّ صريح",
+   "narration": "الخبر الأفضل أن الأدوات موجودة: أعدّ إنذار ميزانية الآن قبل أن تنساه. فالميزانية تصف حدًّا شهريًّا بعملة صريحة، والإنذار ينطلق عند نسبة من ذلك الحد قبل أن تنفق دولارًا واحدًا غير متوقع. والأهم أن تعده في اليوم الذي تنشئ فيه الحساب، لأن الغرض منه أن يسبق المفاجأة لا أن يوثّقها بعدها.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cost-monitoring-and-budget-alarms-p04",
+   "kicker": "الأرقام",
+   "kicker_en": "Numbers",
+   "title": "الأرقام تتغيّر فافحصها",
+   "title_en": "The numbers move, so check them",
+   "items": [
+    "الأسعار والحدود تتغيّر مع الوقت",
+    "فلا تعتمد على لقطة من درس",
+    "وافحص الحاسبة وصفحات الأسعار الحالية"
+   ],
+   "narration": "الأسعار وحدود الطبقة المجانية تتغيّر مع الوقت، فلا تعتمد على لقطة من درس. وافحص حاسبة الأسعار وصفحة أسعار الميزانيات وصفحات أسعار الخدمات الحالية حين تحتاج رقمًا حيًّا. والقاعدة العملية أن تضع الإنذار بحسب ما تستطيع دفعه لا بحسب ما تتوقّع استخدامه، فالتوقّع هو ما يخطئ عادةً.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-cost-monitoring-and-budget-alarms-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البنية التحتية كشيفرة: متى تلجأ إلى CDK",
+   "title_en": "Infrastructure as Code: When to Reach for CDK",
+   "title_px": 88,
+   "byline": "القسم التالي · البنية التحتية كشيفرة: متى تلجأ إلى CDK",
+   "url": "/book/kinney/aws/infrastructure-as-code-and-cdk/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي متى تلجأ إلى البنية التحتية كشيفرة: البنية التحتية كشيفرة: متى تلجأ إلى CDK.",
+   "reveal_at": "auto",
+   "duration": 9.5
+  }
+ ]
+}

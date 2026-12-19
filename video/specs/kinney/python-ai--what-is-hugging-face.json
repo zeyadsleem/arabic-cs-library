@@ -1,0 +1,90 @@
+{
+ "id": "kinney/python-ai--what-is-hugging-face",
+ "book": "kinney",
+ "title": "What is Hugging Face? (ما هو Hugging Face؟)",
+ "head_left": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_right": "Lecture 8 of 16 (المحاضرة 8 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--what-is-hugging-face.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-python-ai--what-is-hugging-face-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What it is",
+   "title": "شركة ومجتمع مفتوح",
+   "title_en": "A company and an open community",
+   "items": [
+    "بدأت كشركة روبوتات محادثة",
+    "ثم صارت معالجة لغة مفتوحة",
+    "وهدفها إتاحة الذكاء للجميع"
+   ],
+   "narration": "هي شركة ذكاء اصطناعي ومجتمع مفتوح المصدر يركّز على معالجة اللغة الطبيعية والذكاء الاصطناعي. بدأت في الأصل كشركة روبوتات محادثة قبل أن تتحوّل إلى تطوير تقنيات معالجة لغة طبيعية مفتوحة المصدر، وهدفها أن تجعل تقنية الذكاء الاصطناعي في متناول الجميع.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai--what-is-hugging-face-p02",
+   "kicker": "المنصّة",
+   "kicker_en": "The hub",
+   "title": "مستودع كنمط GitHub",
+   "title_en": "A hub, GitHub-style",
+   "items": [
+    "منصّة تعاونية للأصول",
+    "مثل GitHub لكن لتعلّم الآلة",
+    "وفيها النماذج والمجموعات"
+   ],
+   "narration": "تقوم المنظومة حول منصّة تعاونية تعمل على نحو مشابه لـ GitHub في ما يخص أصول تعلّم الآلة: مستودع هائل من النماذج المدرّبة مسبقًا لمهام ووسائط متعددة، ومكتبة مجموعات بيانات تتكامل مع أدواتها، ومساحات تبني فيها عروضًا تفاعلية وتنشرها.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai--what-is-hugging-face-p03",
+   "kicker": "المكتبات",
+   "kicker_en": "The libraries",
+   "title": "ما سنستخدمه منها",
+   "title_en": "What we will use",
+   "items": [
+    "مكتبة المحوّلات",
+    "ومكتبة التوليد من نص إلى صورة",
+    "والترميز والتقييم والتسريع"
+   ],
+   "narration": "ما سنستخدمه غالبًا مكتبتان: مكتبة المحوّلات، وهي المكتبة الأم بلغة بايثون لتنزيل النماذج المدرّبة مسبقًا وتشغيلها وضبطها بدقة، ومكتبة التوليد من نص إلى صورة. وإلى جانبهما مكتبة ترميز سريعة، ومكتبات للتقييم والتسريع وتضمينات الجمل، وعروض مدفوعة للمؤسسات.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-python-ai--what-is-hugging-face-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خطوط أنابيب Hugging Face",
+   "title_en": "Hugging Face Pipelines",
+   "title_px": 88,
+   "byline": "القسم التالي · خطوط أنابيب Hugging Face",
+   "url": "/book/kinney/python-ai/hugging-face-pipeline-tasks/",
+   "note": "AI Fundamentals with Python — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى خطوط أنابيب Hugging Face.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

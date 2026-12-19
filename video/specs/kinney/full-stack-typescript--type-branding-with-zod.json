@@ -1,0 +1,90 @@
+{
+ "id": "kinney/full-stack-typescript--type-branding-with-zod",
+ "book": "kinney",
+ "title": "Type Branding with Zod (وسم الأنواع مع Zod)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--type-branding-with-zod.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript--type-branding-with-zod-p01",
+   "kicker": "الوسم",
+   "kicker_en": "The brand",
+   "title": "اجعل النوع فريدًا",
+   "title_en": "Make the type unique",
+   "items": [
+    "وسم على المخطط",
+    "فيصير النوع فريدًا",
+    "وإن كان نصًّا في التشغيل"
+   ],
+   "narration": "تستطيع أن تسم أنواعك بحيث يراها TypeScript فريدة، حتى لو كانت في وقت التشغيل مجرّد نصوص عادية. والوسم يضيف إلى النوع ما يميّزه، فتصير عناوين البريد نوعًا لا يقبله المصرّف مكان أي نص آخر.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript--type-branding-with-zod-p02",
+   "kicker": "الاشتقاق",
+   "kicker_en": "Deriving",
+   "title": "النوع من المخطط",
+   "title_en": "The type from the schema",
+   "items": [
+    "عرّف المخطط مرة",
+    "واشتقّ النوع منه",
+    "فلا تعريفان"
+   ],
+   "narration": "المكسب أنك تعرّف المخطط مرة وتشتقّ النوع منه: التحقّق في وقت التشغيل والنوع في وقت الترجمة من مصدر واحد. وبهذا يستحيل أن يختلف الاثنان، وهو الاختلاف الذي يحدث دائمًا حين تكتبهما بيدك.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript--type-branding-with-zod-p03",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "لا خلط بين الأنواع",
+   "title_en": "No mixing types",
+   "items": [
+    "قيمة موسومة تُطلب",
+    "فلا يمرّ نص عادي",
+    "والخطأ في المحرّر"
+   ],
+   "narration": "الأثر أن موضعًا يطلب قيمة موسومة لا يقبل نصًا عاديًا، ولو كان صالحًا شكله. والخطأ يظهر في المحرّر لا في التشغيل، وهذا ما يمنع الخلط بين معرّف ورَمز، وهو خطأ يبدو صحيحًا لأنه نص مكان نص.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript--type-branding-with-zod-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحويلات والإكراه مع Zod",
+   "title_en": "Transforms and Coercion with Zod",
+   "title_px": 88,
+   "byline": "القسم التالي · التحويلات والإكراه مع Zod",
+   "url": "/book/kinney/full-stack-typescript/transforms-and-coercion-with-zod/",
+   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التحويلات والإكراه مع Zod.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

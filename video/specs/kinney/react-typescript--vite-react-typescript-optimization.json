@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--vite-react-typescript-optimization",
+ "book": "kinney",
+ "title": "Vite + React TypeScript Optimization (تحسين Vite مع React وTypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Vite + React TypeScript Optimization",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--vite-react-typescript-optimization.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-vite-react-typescript-optimization-p01",
+   "kicker": "المرحلتان",
+   "kicker_en": "Two phases",
+   "title": "خدمة عند الطلب وبناء كامل",
+   "title_en": "Serve on demand, bundle for release",
+   "items": [
+    "في التطوير يخدم الملفات مباشرة",
+    "وفي الإنتاج يحزم بمرحلة بناء",
+    "فالفهم يبدأ من هذا الفرق"
+   ],
+   "narration": "الأداة تعمل بمرحلتين: في التطوير تخدم الملفات كما هي ويحوّلها المتصفح عند الطلب، وفي الإنتاج تحزم كل شيء في مرحلة بناء. وهذا الفرق يفسّر كل ما يأتي بعده: ما يبدو سريعًا في التطوير قد يكون ثقيلًا في الإنتاج، لأن ما لا يُحزم هناك يُحزم هنا. والقاعدة أن تقيس في الحالتين لا في واحدة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-vite-react-typescript-optimization-p02",
+   "kicker": "التوازي",
+   "kicker_en": "Parallel",
+   "title": "فحص الأنواع لا يعطّل الخدمة",
+   "title_en": "Type checking without blocking",
+   "code": "import checker from 'vite-plugin-checker';\n\nexport default defineConfig({\n  plugins: [react(), checker({ typescript: true })],\n});",
+   "code_caption": "فحص في الخلفية أثناء التطوير",
+   "narration": "أول تحسين لتجربة التطوير أن يُشغَّل فحص الأنواع في الخلفية بدل أن يعطّل الخدمة. فتحصل على الأخطاء أثناء العمل بلا انتظار. والقيمة أنك ترى الخطأ عند كتابته لا عند البناء، وهذا يقلّل دورة الإصلاح. والقاعدة أن يكون الفحص مرآة لما يجري في التكامل المستمر، وإلا اختلف ما تراه عمّا يفشل لاحقًا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-vite-react-typescript-optimization-p03",
+   "kicker": "التقسيم",
+   "kicker_en": "Splitting",
+   "title": "حمّل ما تحتاجه فقط",
+   "title_en": "Load only what is needed",
+   "code": "// split by route, and keep vendor chunks stable\n// so a change to app code does not refetch everything",
+   "code_caption": "تقسيم بحسب المسار وثبات الموردين",
+   "narration": "التقسيم الأمثل يجعل ما يُحمَّل أولًا أقل ما يمكن: تقسيم بحسب المسار، وفصل ما لا يتغيّر عن ما يتغيّر. فحين تعدّل شيفرتك لا يُعاد تنزيل المكتبات. والقاعدة أن تقيس الحجم بعد كل تغيير، لأن التقسيم الخاطئ ينقل الحجم من موضع إلى آخر بلا ربح. والهدف ما يراه المستخدم أولًا، لا مجموع الملفات.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-vite-react-typescript-optimization-p04",
+   "kicker": "الحزمة",
+   "kicker_en": "Bundle",
+   "title": "قلّل ما يدخل البناء",
+   "title_en": "Cut what enters the build",
+   "code": "// check what each dependency costs\n// and prefer what tree-shakes cleanly",
+   "code_caption": "اعرف كلفة كل اعتمادية",
+   "narration": "أصغر حزمة إنتاج تبدأ من معرفة كلفة كل اعتمادية، لا من ضبط خيارات التصغير. فبعض المكتبات تُدخل شيفرة لا تُستخدم، وبعضها لا يُهزّ شجره. والقاعدة أن تُفحص الحزمة بعد كل إضافة كبيرة، وأن تُستبدل ما يكلّف أكثر مما يعطي. والتحسين بلا هذه المعرفة يُنتج إعدادات معقّدة وحجمًا لم يتغيّر.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-vite-react-typescript-optimization-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم",
+   "title_en": "Self-Testing AI Agents",
+   "title_px": 88,
+   "byline": "القسم التالي · وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم",
+   "url": "/book/kinney/self-testing-ai-agents/index/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "إلى كتاب آخر: وكلاء الذكاء الاصطناعي الذين يختبرون أنفسهم.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

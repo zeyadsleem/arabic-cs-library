@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--container-queries",
+ "book": "kinney",
+ "title": "Container Queries (استعلامات الحاويات)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--container-queries.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--container-queries-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "حجم الأب لا الشاشة",
+   "title_en": "The parent, not the screen",
+   "items": [
+    "استعلام على الحاوية",
+    "لا على إطار العرض",
+    "فتتغيّر القطعة وحدها"
+   ],
+   "narration": "استعلامات الحاويات تنسّق العنصر بحسب حجم العنصر الأب لا بحسب إطار العرض. والفرق عملي: القطعة نفسها تُعرض في عمود ضيّق وفي مساحة واسعة، فتصبح حالتها تبعًا لموضعها لا لجهاز من يفتح الصفحة.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--container-queries-p02",
+   "kicker": "المتى",
+   "kicker_en": "When",
+   "title": "متى تختارها",
+   "title_en": "When to pick it",
+   "items": [
+    "لمكوّن يعيش في مواضع مختلفة",
+    "لا لصفحة كاملة",
+    "فاختر بحسب السؤال"
+   ],
+   "narration": "الاختيار بحسب السؤال: إن كان ما يهمّ هو حجم الشاشة فاستعلام إطار العرض، وإن كان ما يهمّ هو المساحة المتاحة للمكوّن فاستعلام الحاوية. والثاني هو الأنسب لمكوّنات تُعاد في مواضع مختلفة من التطبيق.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--container-queries-p03",
+   "kicker": "الإعداد",
+   "kicker_en": "Setup",
+   "title": "عرّف حاوية",
+   "title_en": "Declare a container",
+   "items": [
+    "علّم الأب حاوية",
+    "ثم استعلم عنها",
+    "فتعمل الشروط"
+   ],
+   "narration": "الاستخدام يبدأ بتعليم العنصر الأب أنه حاوية، ثم تُكتب الشروط عليه. ونسيان هذه الخطوة هو أشهر سبب لاستعلام لا يعمل: الشروط مكتوبة بشكل صحيح، لكن لا حاوية مُعلنة تقيس عليها.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--container-queries-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "مكوّن يعرف مساحته",
+   "title_en": "A component that knows its space",
+   "items": [
+    "يعمل في الشريط والعمود",
+    "بلا نسختين",
+    "فتقلّ الحالات"
+   ],
+   "narration": "الأثر أن المكوّن يعمل في الشريط الجانبي وفي العمود العريض بلا نسختين: يعرف مساحته فيتصرّف. وهذا يقلّل الحالات التي كنت تكتبها لكل موضع، ويجعل نقل المكوّن إلى صفحة أخرى عملية لا تحتاج تعديلًا في كل مرة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--container-queries-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء قائمة تنقّل",
+   "title_en": "Building a Navigation Menu",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء قائمة تنقّل",
+   "url": "/book/kinney/tailwind/navigation-menu-container-queries/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى بناء قائمة تنقّل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

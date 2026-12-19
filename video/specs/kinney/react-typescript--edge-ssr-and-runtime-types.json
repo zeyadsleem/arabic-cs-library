@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-typescript--edge-ssr-and-runtime-types",
+ "book": "kinney",
+ "title": "Edge SSR and Runtime Types (التصيير على الحافة وأنواع بيئات التشغيل)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Edge SSR and Runtime Types",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--edge-ssr-and-runtime-types.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-edge-ssr-and-runtime-types-p01",
+   "kicker": "العوالم",
+   "kicker_en": "The worlds",
+   "title": "أربع بيئات بشيفرة واحدة",
+   "title_en": "Four runtimes, one codebase",
+   "items": [
+    "المتصفح بخوادم العقدة والبيئة الطرفية",
+    "ووقت البناء خامس",
+    "ولكل بيئة واجهاتها"
+   ],
+   "narration": "تطبيقات الواجهة الحديثة تعمل في بيئات متعددة: المتصفح، وخادم العقدة، وبيئة طرفية معزولة خفيفة، ووقت البناء. ولكل بيئة واجهاتها وقودها وتعريفاتها، وشيفرتك واحدة تعبر جميعها. والفهم المطلوب أن تعرف ما هو متاح أين، لأن ما يعمل في مكان قد ينكسر في آخر بلا أن يشتكي المترجم.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-edge-ssr-and-runtime-types-p02",
+   "kicker": "الفخ",
+   "kicker_en": "The trap",
+   "title": "نافذة غير موجودة",
+   "title_en": "A window that is not there",
+   "code": "function MyComponent() {\n  const [windowSize, setWindowSize] = useState({\n    width: window.innerWidth, // ReferenceError on the server\n    height: window.innerHeight,\n  });\n  return <div>{windowSize.width}</div>;\n}",
+   "code_caption": "وصول إلى المتصفح أثناء التصيير",
+   "narration": "أشهر انكسار: كائن المتصفح يُقرأ أثناء تصيير يجري على الخادم، فيرمي خطأ أن الاسم غير معرّف. والأنواع لا تمنعه لأن تعريفاته موجودة في المشروع. والقاعدة أن تُحاط قراءات المتصفح بحماية، أو تُنقل إلى أثر يعمل في المتصفح وحده. ومن يقرأ المتصفح في متن المكوّن يكتب شيفرة تعمل عنده فقط.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-edge-ssr-and-runtime-types-p03",
+   "kicker": "الوعي",
+   "kicker_en": "Awareness",
+   "title": "شيفرة تعرف بيئتها",
+   "title_en": "Code that knows its runtime",
+   "items": [
+    "افحص قبل أن تستخدم",
+    "وتجنّب واجهات بيئة في أخرى",
+    "ولا تفترض التوفّر"
+   ],
+   "narration": "الشيفرة الواعية ببيئتها تفحص قبل أن تستخدم: هل هذا الكائن موجود؟ وهل هذه الواجهة متاحة؟ والفحص ليس حذرًا زائدًا بل شرط عمل، لأن الفرق بين بيئة وأخرى ليس في الأداء بل في الوجود. والنتيجة أن نفس الملف يعمل في المتصفح والخادم والحافة. والقاعدة أن تعزل ما يخصّ بيئة في وحدة صغيرة لا تنتشر في الملف كله.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-edge-ssr-and-runtime-types-p04",
+   "kicker": "العقود",
+   "kicker_en": "Contracts",
+   "title": "الخادم قد يرسل غيابًا",
+   "title_en": "The server may send nothing",
+   "code": "// the payload you render on the server must survive\ntype Payload = { user: User | null };\n// handle null instead of assuming the happy shape",
+   "code_caption": "نوع يعلن احتمال الغياب",
+   "narration": "عقود بيانات التصيير على الخادم تحتاج أن تبقى متينة حتى حين تقرّر الواجهة أن ترسل غيابًا بدل الكائن المتوقّع. فالنوع يجب أن يعلن الاحتمال، والشيفرة أن تتعامل معه. والسبب أن الحالة الفارغة تحدث فعلًا في الإنتاج، ولا تظهر في التطوير. ومن يفترض الحالة السعيدة يبني واجهة تنكسر عند أول مستخدم بلا بيانات.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-edge-ssr-and-runtime-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وأنواع حمولات الترطيب",
+   "title_en": "Edge, SSR, and Hydration Payload Types",
+   "title_px": 88,
+   "byline": "القسم التالي · وأنواع حمولات الترطيب",
+   "url": "/book/kinney/react-typescript/edge-ssr-hydration/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتفصيل في الترطيب وأنواع الحمولات، انتقل إلى قسم أنواع حمولات الترطيب.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

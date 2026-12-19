@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-typescript--polymorphic-components-and-as-prop",
+ "book": "kinney",
+ "title": "Polymorphic Components and as Prop (المكوّنات متعددة الأشكال وخاصية as)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Polymorphic Components and as Prop",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--polymorphic-components-and-as-prop.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-polymorphic-components-and-as-prop-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "زرّ يصير رابطًا",
+   "title_en": "A button that becomes a link",
+   "items": [
+    "مكوّن واحد يُصيَّر عنصرًا أو مكوّنًا",
+    "وأنواعه تتبع ما يُصيَّر فعلًا",
+    "فتكسب إعادة استخدام"
+   ],
+   "narration": "المكوّن متعدد الأشكال مكوّن واحد يمكن أن يُصيَّر عنصرًا أو وسمًا أو مكوّنًا مخصّصًا، مع إكمال تلقائي صحيح للعنصر الذي يُصيَّر فعلًا. فتبدّل قدرًا من تعقيد الأنواع بقدر كبير من إعادة الاستخدام. والقيمة العملية أن زرًّا واحدًا يخدم الحالات الثلاث بلا نسخ ولا أنواع عامة تخفي الأخطاء.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-polymorphic-components-and-as-prop-p02",
+   "kicker": "القديم",
+   "kicker_en": "Old way",
+   "title": "أنواع عامة تخفي كل شيء",
+   "title_en": "Generic types that hide everything",
+   "code": "interface BadButtonProps {\n  as?: string | React.ComponentType<any>;\n  href?: string;\n  to?: string;\n  [key: string]: any;\n}",
+   "code_caption": "مفتاح عام يقبل أي شيء",
+   "narration": "الطريقة القديمة تكتب نوعًا عامًّا يقبل أي شيء، فتمرّ كل الخصائص بلا فحص: تمرّر رابطًا إلى زر، أو مسارًا إلى رابط لا يعرفه. وتخسر كل ما تعطيه الأنواع مقابل مرونة تبدو سريعة. والمشكلة أن الخطأ لا يظهر عند الكتابة بل عند التشغيل، في موضع بعيد عن سببه.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-polymorphic-components-and-as-prop-p03",
+   "kicker": "الصحيح",
+   "kicker_en": "The right way",
+   "title": "ادمج الأساس بخصائص العنصر",
+   "title_en": "Merge the base with the element's props",
+   "code": "type PolymorphicButtonProps<T extends ElementType> = BaseButtonProps & {\n  as?: T;\n} & ComponentPropsWithoutRef<T>;",
+   "code_caption": "نوع يتبع العنصر المطلوب",
+   "narration": "الحل أن يُبنى النوع من ثلاثة: خصائصك الأساسية، وخاصية التحديد، وخصائص العنصر الذي يُصيَّر. فحين تكتب أن الزر رابط تُقبل خصائص الرابط، وحين يبقى زرًّا تُرفض. والأنواع تتبع الاختيار تلقائيًا بلا قائمة شروط. وهذا هو معنى المرونة الآمنة: خيارات متعددة، وكل خيار يجرّ معه قواعده.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-polymorphic-components-and-as-prop-p04",
+   "kicker": "التمرير",
+   "kicker_en": "Refs",
+   "title": "المرجع يحتاج نوعه أيضًا",
+   "title_en": "The ref needs its type too",
+   "items": [
+    "المرجع يتبع العنصر المصيَّر",
+    "فيُشتق من خصائصه",
+    "والغلاف يمرّره بلا فقدان نوع"
+   ],
+   "narration": "تمرير المرجع لا يكتمل بلا نوع: المرجع يتبع العنصر الذي يُصيَّر، فيُشتق نوعه من خصائص ذلك العنصر. فإذا كان رابطًا كان مرجع رابط. وإغفال ذلك يجعل الغلاف يفقد النوع عند تمرير المرجع، فتصير الأنواع صحيحة في الداخل وخاطئة عند المستخدم. والقاعدة أن يُشتق كل ما يعتمد على العنصر من العنصر، لا أن يُكتب يدويًا.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-polymorphic-components-and-as-prop-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خصائص مكوّنات React",
+   "title_en": "React Component Props",
+   "title_px": 88,
+   "byline": "القسم التالي · خصائص مكوّنات React",
+   "url": "/book/kinney/react-typescript/component-props-complete-guide/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتفصيل في خصائص المكوّنات، انتقل إلى خصائص مكوّنات React.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

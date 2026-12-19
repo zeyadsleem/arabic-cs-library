@@ -1,0 +1,103 @@
+{
+ "id": "kinney/tailwind--starting-style",
+ "book": "kinney",
+ "title": "@starting-style (بداية الأنماط)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "@starting-style",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--starting-style.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-starting-style-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "انتقال لا يحدث",
+   "title_en": "A transition that does not run",
+   "items": [
+    "الانتقال يحتاج حالتين",
+    "والعنصر عند أول ظهور له حالة واحدة",
+    "ومن المخفي لا حالة سابقة"
+   ],
+   "narration": "انتقالات الأنماط لا تعمل عند التصيير الأول ولا عند التبديل من مخفي، لأن المتصفّح يحتاج حالتين ينتقل بينهما. وعند أول ظهور لا توجد حالة سابقة. والقاعدة أن تُقرأ المشكلة كغياب نقطة بداية لا كخطأ في الأنماط. والنتيجة أن النافذة تظهر فجأة بلا حركة. والانتقال موجود لكنه بلا أثر. والفهم يوجّه الحلّ إلى تعريف البداية.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-starting-style-p02",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "حالة أولى معرَّفة",
+   "title_en": "A declared first state",
+   "code": "@starting-style {\n  .modal { opacity: 0; }\n}",
+   "code_caption": "نمط يُقرأ قبل الظهور",
+   "narration": "قاعدة البداية تعرّف الأنماط الأولية التي يُنتقل منها عند التصيير الأول. فتصير للعنصر حالتان: بداية شفافة ونهاية ظاهرة، فيعمل الانتقال. والقاعدة أن تُكتب في القاعدة ما تريد أن يبدأ منه العنصر لا ما ينتهي إليه. والبداية غالبًا شفافة أو مزاحة قليلًا. والنتيجة ظهور سلس بلا شيفرة. والحركة تصير طبيعية. والتفصيل صغير وأثره كبير.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-starting-style-p03",
+   "kicker": "المتغيّر",
+   "kicker_en": "The variant",
+   "title": "بادئة على الأداة",
+   "title_en": "A prefix on the utility",
+   "items": [
+    "يمكن تطبيق البداية كحالة على العنصر",
+    "فتُكتب مع بقية أدواته",
+    "ولا تحتاج قاعدة منفصلة"
+   ],
+   "narration": "الحلّ متاح كذلك كحالة تُسبق بها الأدوات، فتُكتب البداية مع بقية تنسيق العنصر بلا قاعدة منفصلة. والقاعدة أن تُستخدم الحالة حين يكون التنسيق في الشيفرة نفسها، لأن جمع البداية والنهاية في سطر يجعل الحركة مقروءة. والقاعدة المنفصلة تفيد حين يكون النمط في ملف أنماط. والنتيجة واحدة والطريق مختلف. والاختيار يتبع مكان الشيفرة. والاتساق أهم من الأسلوب.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-starting-style-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "الدعم والمدة",
+   "title_en": "Support and duration",
+   "items": [
+    "قاعدة حديثة لا تدعمها كل المتصفّحات",
+    "وتحتاج مدّة انتقال لتُرى",
+    "فالحركة بلا مدّة لا تظهر"
+   ],
+   "narration": "القاعدة حديثة ولا تدعمها كل المتصفّحات، فمن لا يدعمها يرى العنصر يظهر بلا حركة. وهذا مقبول لأنه لا يكسر شيئًا. والقاعدة أن تُضاف مدّة انتقال، لأن البداية بلا مدّة لا تُنتج حركة مرئية. والنتيجة تحسين تدريجي لا اعتماد. والاختبار في متصفّحين يكشف الفرق. والتفصيل يُنسى فيبدو الحلّ معطّلًا. والتحقّق ضروري.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-starting-style-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط النبض ومؤشّرات التحميل",
+   "title_en": "Pulse and Loading Indicator Patterns",
+   "title_px": 88,
+   "byline": "القسم التالي · أنماط النبض ومؤشّرات التحميل",
+   "url": "/book/kinney/tailwind/pulse-and-loading-indicator-patterns/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أنماط النبض ومؤشّرات التحميل: أنماط النبض ومؤشّرات التحميل.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

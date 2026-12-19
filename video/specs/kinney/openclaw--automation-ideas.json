@@ -1,0 +1,106 @@
+{
+ "id": "kinney/openclaw--automation-ideas",
+ "book": "kinney",
+ "title": "Automation Ideas to Try (أفكار أتمتة يمكنك تجربتها)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "Lecture 7 of 16 (المحاضرة 7 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--automation-ideas.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw--automation-ideas-p01",
+   "kicker": "المكوّنات",
+   "kicker_en": "The blocks",
+   "title": "أفكار من قطع قليلة",
+   "title_en": "Ideas from a few parts",
+   "items": [
+    "جدولة ومراقبة وذاكرة",
+    "وثلاث قطع تكفي",
+    "لأن كل فكرة مزيج منها"
+   ],
+   "narration": "بمجرد أن تستطيع التحدث إلى وكيلك في تطبيق محادثة يبدأ الجزء الممتع: أن تجعله يفعل أشياء مفيدة بينما لا تنظر. وكل فكرة هنا تقريبًا مزيج من قطع قليلة يفعلها الوكيل بالفعل: جدولة، ومراقبة، وذاكرة، وبعض الأدوات.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--automation-ideas-p02",
+   "kicker": "القواعد",
+   "kicker_en": "The rules",
+   "title": "ابدأ للقراءة فقط",
+   "title_en": "Start read-only",
+   "items": [
+    "ابدأ بما لا يكتب شيئًا",
+    "ووسّع بعد أن تثق",
+    "والموافقة قبل الفعل الخطير"
+   ],
+   "narration": "ثمة قواعد تنطبق على كل فكرة، وهي الفرق بين أتمتة تثق بها وأتمتة تُطفئها بعد أسبوع: ابدأ للقراءة فقط، ولا تمنح الوكيل صلاحية الكتابة قبل أن ترى ناتجه أسبوعًا، واطلب موافقتك قبل أي فعل له أثر خارجي، واجعل المخرَج ملفًا أو رسالة لا قرارًا.",
+   "duration": 22.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--automation-ideas-p03",
+   "kicker": "الإيقاعات",
+   "kicker_en": "The rhythms",
+   "title": "موجز صباحي ونظرة مسائية",
+   "title_en": "A morning brief, an evening look-ahead",
+   "items": [
+    "رسالة قصيرة في الصباح",
+    "ونظرة إلى الغد في المساء",
+    "وفرز بريد بأرقام وموافقة بكلمة"
+   ],
+   "narration": "أبسط ما يبدأ به: موجز صباحي قصير فيه جدول اليوم والتعارضات والبريد الذي يحتاج انتباهًا، ونظرة مسائية إلى الغد تكشف الفراغات الطويلة، وفرز بريد مرقّم يوافق عليه المستخدم بكلمة واحدة. وكلها للقراءة والكتابة في ملف، لا للتصرّف في العالم.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--automation-ideas-p04",
+   "kicker": "المراقبون",
+   "kicker_en": "The watchers",
+   "title": "لا يقولون شيئًا حتى يتغيّر",
+   "title_en": "Silent until something changes",
+   "items": [
+    "فحص أسبوعي للأسعار",
+    "ومراقب لا يوقظ النموذج إلا عند الخطأ",
+    "ورسالة عند نهاية البناء"
+   ],
+   "narration": "أفضل المراقبين لا يقولون شيئًا حتى يتغيّر شيء: فحص أسبوعي لأسعار المورّدين وشروطهم، ومراقب لموقع لا يكلّف شيئًا في يوم جيد ولا يُشرك النموذج إلا عند خطأ، ورسالة عند انتهاء بناء بطيء فيها ما نجح وما فشل. وأفكار لها عواقب في العالم الحقيقي، كالتفاوض والدفع، ينبغي الحذر منها أولًا.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw--automation-ideas-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تكامل Gmail",
+   "title_en": "Gmail and Google Calendar Integration",
+   "title_px": 88,
+   "byline": "القسم التالي · تكامل Gmail",
+   "url": "/book/kinney/openclaw/gmail-and-google-calendar-integration/",
+   "note": "OpenClaw — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تكامل Gmail وGoogle Calendar.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

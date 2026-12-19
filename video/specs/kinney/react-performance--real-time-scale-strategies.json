@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-performance--real-time-scale-strategies",
+ "book": "kinney",
+ "title": "Real-Time at Scale Strategies (استراتيجيات الزمن الحقيقي على نطاق واسع)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Real-Time at Scale Strategies",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--real-time-scale-strategies.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-real-time-scale-strategies-p01",
+   "kicker": "الانهيار",
+   "kicker_en": "The cascade",
+   "title": "ألف تحديث في الثانية",
+   "title_en": "A thousand updates a second",
+   "items": [
+    "عشرة سلسة ومئة مقبولة",
+    "وألف تُجمّد الواجهة وتفجّر الذاكرة",
+    "فالمتصفح له حدود"
+   ],
+   "narration": "عشرة تحديثات في الثانية سلسة، ومئة مقبولة، وألف تُجمّد الواجهة وتضخّم الذاكرة حتى تظهر صفحة تعطّل. والسبب سلسلة: كل رسالة تُحدّث الحالة، وكل تحديث يُشغّل مقارنة شجرة، وكل مقارنة تُنتج تخصيصات كثيرة. فالنوايا الحسنة تصطدم بحدود المتصفح، والعلاج في السلسلة لا في نقطة واحدة.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-real-time-scale-strategies-p02",
+   "kicker": "الاختناق",
+   "kicker_en": "Bottlenecks",
+   "title": "كل حلقة تكلّف",
+   "title_en": "Every link costs",
+   "code": "interface RealTimeBottlenecks {\n  network: 'WebSocket can handle 1000s msgs/sec';\n  parsing: 'JSON parsing blocks main thread';\n  stateUpdates: 'Each setState triggers reconciliation';\n  reconciliation: 'React diffs entire tree';\n  rendering: 'Browser limited to 60fps';\n  memory: 'GC pressure from object creation';\n}",
+   "code_caption": "ستّ حلقات من الشبكة إلى الذاكرة",
+   "narration": "نقاط الاختناق ستّ: الشبكة تتحمّل آلاف الرسائل، والتحليل النصي يحجب الخيط الرئيسي، وكل تحديث حالة يشغّل مقارنة، والمقارنة تفحص الشجرة كلها، والتصيير محدود بستين إطارًا، والذاكرة تدفع كلفة التخصيص. والقيمة في تعدادها أنك تعرف أين تتدخّل: التحليل والتجميع والتحديث، لا الشبكة التي ليست العقبة.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-real-time-scale-strategies-p03",
+   "kicker": "الضغط",
+   "kicker_en": "Backpressure",
+   "title": "طابور يتحكّم في التدفّق",
+   "title_en": "A queue that controls the flow",
+   "code": "class BackpressureManager {\n  private queue: Message[] = [];\n  private processing = false;\n  private dropped = 0;\n  private maxQueueSize: number;\n  private processingRate: number;\n  private onDrop?: (message: Message) => void;\n}",
+   "code_caption": "حدّ للطابور ومعدّل معالجة",
+   "narration": "الضغط العكسي يعني أن تتحكّم في التدفّق بدل أن تُغرق: طابور بحدّ أقصى، ومعدّل معالجة محدّد، وسياسة لما يُسقط عند الامتلاء. والقرار المهم أن الإسقاط قرار واعٍ لا خطأ: في بيانات الزمن الحقيقي، عرض أحدث قيمة قد يكون أنفع من عرض كل القيم متأخّرة. ومن لا يحدّ الطابور يترك الذاكرة تحدّ له بطريقتها.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-real-time-scale-strategies-p04",
+   "kicker": "التجميع",
+   "kicker_en": "Batching",
+   "title": "حدّث مرة لا ألف مرة",
+   "title_en": "Update once, not a thousand times",
+   "items": [
+    "اجمع الرسائل في نافذة زمنية",
+    "وحدّث الحالة مرة",
+    "فالمقارنة تحدث مرة"
+   ],
+   "narration": "التجميع هو الحلقة التي تكسب أكثر: بدل تحديث الحالة لكل رسالة، تجمع الرسائل في نافذة زمنية ثم تحدّث مرة. فتنخفض إعادات التصيير من ألف إلى عشرات، وتنخفض معها التخصيصات وضغط الذاكرة. والقاعدة أن تربط معدّل التحديث بمعدّل ما يمكن عرضه، لا بمعدّل ما يصل. فما لا يمكن رؤيته لا حاجة لتحديثه.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-real-time-scale-strategies-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "واجهات التحميل المسبق للموارد",
+   "title_en": "Resource Preloading APIs",
+   "title_px": 88,
+   "byline": "القسم التالي · واجهات التحميل المسبق للموارد",
+   "url": "/book/kinney/react-performance/resource-preloading-apis/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتحميل المسبق للموارد، انتقل إلى واجهات التحميل المسبق للموارد.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

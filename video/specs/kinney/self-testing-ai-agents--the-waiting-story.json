@@ -1,0 +1,100 @@
+{
+ "id": "kinney/self-testing-ai-agents--the-waiting-story",
+ "book": "kinney",
+ "title": "The Waiting Story (حكاية الانتظار)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "The Waiting Story",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--the-waiting-story.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-the-waiting-story-p01",
+   "kicker": "الخطيئة",
+   "kicker_en": "The sin",
+   "title": "ثانيتان بلا سبب",
+   "title_en": "Two seconds, for no reason",
+   "code": "await page.click('button.add-book');\nawait page.waitForTimeout(2000);\nawait expect(page.getByText('Added to your shelf')).toBeVisible();",
+   "code_caption": "انتظار بمدة ثابتة",
+   "narration": "هذا هو النمط الأكثر شيوعًا في الشيفرة التي يولّدها الوكيل، وهو خاطئ من كل وجه: ينتظر ثانيتين. ولماذا ثانيتان؟ لأن واحدة لم تنجح في المحاولة الأولى، وثلاثًا بدت مضيعة للوقت. والقاعدة أن يُقرأ الانتظار بمدة ثابتة كإشارة إلى شيء لم يُفهم، لا كحلّ. فالرقم لا يقيس شيئًا في الصفحة، وهو أثر تخمين لا قرارًا هندسيًا.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-the-waiting-story-p02",
+   "kicker": "الضرر",
+   "kicker_en": "The damage",
+   "title": "ينكسر على شيفرتك نفسها",
+   "title_en": "It breaks on your own code",
+   "items": [
+    "المحدّد السيئ ينكسر مع إعادة الهيكلة",
+    "والانتظار السيئ ينكسر متقطعًا",
+    "ولأسباب لا يستطيع أحد تفسيرها"
+   ],
+   "narration": "حيث تكون المحدّدات سيئة لأنها تنكسر مع كل إعادة هيكلة، يكون الانتظار سيئًا لأنه ينكسر على الشيفرة نفسها بالضبط، على نحو متقطّع، ولأسباب لا يستطيع أحد تفسيرها. وهذا أسوأ من الأول، لأنه لا يترك أثرًا يُقرأ. والقاعدة أن يُعرف هذا الفرق، لأن هذا هو الشيء الذي يجعل الفريق يكفّ عن الثقة باختبارات طرف إلى طرف كلها. والخسارة هنا ثقة لا وقت.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-the-waiting-story-p03",
+   "kicker": "النسخة الأفضل",
+   "kicker_en": "The better version",
+   "title": "انتظار ينتظر الحدث",
+   "title_en": "A wait that waits on the event",
+   "code": "await page.getByRole('button', { name: 'Add book' }).click();\nawait expect(page.getByText('Added to your shelf')).toBeVisible();",
+   "code_caption": "تأكيد يعيد المحاولة",
+   "narration": "النسخة الأفضل بلا سحر: فعل بمحدّد دوري، ثم تأكيد يعيد المحاولة تلقائيًا حتى يتحقّق أو تنتهي مهلته. فينجح في نحو خمسين جزءًا من الثانية إن كان النص سيظهر، ويفشل بمهلة مفهومة إن لم يظهر. والقاعدة أن يكون كل انتظار مشروطًا بشيء تقيسه الأداة، لا بمدة تفترضها أنت. والتأكيد هو أداة القياس الجاهزة، فاستخدمها بدل المؤقّت.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-the-waiting-story-p04",
+   "kicker": "الحدود",
+   "kicker_en": "The limits",
+   "title": "ما ليس انتظارًا",
+   "title_en": "What is not a wait",
+   "items": [
+    "المجسّ المنطقي يعود فورًا ولا ينتظر",
+    "والانتظار على الشبكة أدقّ من الساعة",
+    "والساعة الافتراضية للحركات والمواعيد"
+   ],
+   "narration": "ليست كل محاولة انتظارًا: المجسّ المنطقي يعود فورًا بقيمة، فإن كان النص لم يظهر بعد حصلت على لا ثم مضيت. والانتظار على الشبكة أدقّ من انتظار الساعة حين تعرف الطلب الذي تنتظره. والساعة الافتراضية تُستخدم للحركات والمواعيد لا لتحميل الصفحة. والقاعدة أن يُختار نوع الانتظار بحسب ما تنتظره: عنصر، أو استجابة، أو وقت. والخلط بينها هو مصدر معظم الحالات المتقطّعة.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-the-waiting-story-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وضع واجهة المستخدم في Playwright",
+   "title_en": "Playwright UI Mode",
+   "title_px": 88,
+   "byline": "القسم التالي · وضع واجهة المستخدم في Playwright",
+   "url": "/book/kinney/self-testing-ai-agents/playwright-ui-mode/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي وضع واجهة المستخدم في Playwright: وضع واجهة المستخدم في Playwright.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--error-boundaries-and-federation",
+ "book": "kinney",
+ "title": "Error Boundaries and Module Federation (حدود الأخطاء واتحاد الوحدات)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Error Boundaries and Module Federation",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--error-boundaries-and-federation.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-error-boundaries-and-federation-p01",
+   "kicker": "العَرَض",
+   "kicker_en": "The symptom",
+   "title": "صفحة بيضاء بلا حدّ خطأ",
+   "title_en": "A white page, no boundary",
+   "items": [
+    "توقف خادم وحدة بعيدة ثم أعدت تحميل المضيف",
+    "فترى صفحة بيضاء فارغة",
+    "ولا احتياطي انتظار ولا احتياطي خطأ"
+   ],
+   "narration": "إن أوقفت خادم تطوير وحدة بعيدة وأعدت تحميل المضيف فسترى صفحة بيضاء فارغة: لا واجهة انتظار احتياطية ولا واجهة حدّ أخطاء احتياطية، لا شيء. وتخبرك الطرفية بما حدث: رفض اتصال على ملف الوصف ثم خطأ في زمن تشغيل الاتحاد. فحدّ الأخطاء لم تسنح له أي فرصة، وهذا ليس عيبًا في إعداده.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-error-boundaries-and-federation-p02",
+   "kicker": "التوقيت",
+   "kicker_en": "Timing",
+   "title": "الخطأ يقع قبل الشجرة",
+   "title_en": "The failure happens before the tree",
+   "items": [
+    "المتصفح يحمّل صفحة المضيف وشيفرتها",
+    "ثم يستورد الإقلاع استيرادًا ديناميكيًّا",
+    "والاستيراد يُرفض قبل أن تُصيَّر أي شجرة"
+   ],
+   "narration": "المشكلة توقيت جوهرية في كيفية تفاعل اتحاد الوحدات مع إطار الواجهة: المتصفح يحمّل صفحة المضيف وشيفرتها، ثم يستورد الإقلاع استيرادًا ديناميكيًّا، فيُرفض الاستيراد لأن الوحدة البعيدة متوقفة. وحدّ الأخطاء مكوّن داخل شجرة الواجهة، والشجرة لم تُصيَّر بعد، فلا شيء يحمي إقلاعًا فشل قبلها.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-error-boundaries-and-federation-p03",
+   "kicker": "الإقلاع",
+   "kicker_en": "Bootstrap",
+   "title": "التقط الفشل في الشيفرة العادية",
+   "title_en": "Catch it in plain JavaScript",
+   "code": "import('./bootstrap').catch((error) => {\n  const root = document.getElementById('root');\n  if (root) {\n    root.innerHTML = '<h1>Something went wrong</h1>';\n  }\n  console.error('Application failed to start:', error);\n});",
+   "code_caption": "التقاط فشل الإقلاع وعرض رسالة",
+   "narration": "الحل الأول والأرخص أن تلتقط فشل الإقلاع حيث يقع: حول الاستيراد الديناميكي في ملف الإقلاع نفسه، واعرض رسالة مفهومة بدل صفحة بيضاء. وهذا لا يلتقط أخطاء التصيير، لكنه يلتقط الانهيار الذي يسبقها، وهو الحالة التي يراها المستخدم صفحة فارغة بلا تفسير.",
+   "reveal_at": "auto",
+   "duration": 20.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-error-boundaries-and-federation-p04",
+   "kicker": "الخيارات",
+   "kicker_en": "Options",
+   "title": "ثلاث استراتيجيات بثلاث كلف",
+   "title_en": "Three strategies at three costs",
+   "items": [
+    "التقاط الإقلاع رخيص ولا يغطي التصيير",
+    "والوحدة الاختيارية تغطيهما معًا",
+    "والتسجيل في وقت التشغيل أقوى وأعقد"
+   ],
+   "narration": "الاستراتيجيات ثلاث: التقاط فشل الإقلاع في الشيفرة العادية، وهو رخيص ولا يغطي أخطاء التصيير؛ وجعل الوحدة البعيدة اختيارية بغلاف يعيد بديلًا عند الفشل، وهو يغطي الاثنين إن لم تكن الوحدة في القائمة الثابتة؛ والتسجيل الديناميكي للوحدات البعيدة في وقت التشغيل، وهو الأقوى والأعقد. اختر بحسب ما تحتاجه فعلًا لا بحسب ما يبدو أشمل.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-error-boundaries-and-federation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الوحدات البعيدة المستقلة",
+   "title_en": "Standalone Remotes",
+   "title_px": 88,
+   "byline": "القسم التالي · الوحدات البعيدة المستقلة",
+   "url": "/book/kinney/enterprise-ui/standalone-remotes/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الوحدات البعيدة المستقلة: الوحدات البعيدة المستقلة.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

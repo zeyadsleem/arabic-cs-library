@@ -1,0 +1,100 @@
+{
+ "id": "kinney/storybook--loaders",
+ "book": "kinney",
+ "title": "Using Loaders to Fetch Data (استخدام المحمّلات لجلب البيانات)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Using Loaders to Fetch Data",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--loaders.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-loaders-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "بيانات قبل التصيير",
+   "title_en": "Data before the render",
+   "items": [
+    "المحمّل يجلب البيانات قبل رسم القصة",
+    "ويصلح لبيانات مُحاكاة أو تهيئة",
+    "ويعمل عالميًا أو محليًا"
+   ],
+   "narration": "المحمّلات توفّر طريقة لتحميل البيانات أو تنفيذ إجراءات قبل تصيير القصة، وبشكل غير متزامن. وهذا مفيد حين تحتاج بيانات مُحاكاة من واجهة، أو مهام تهيئة، أو ضبط قيم عامة بحسب عوامل خارجية. والقاعدة أن يُستخدم المحمّل لما يجب أن يكتمل قبل الرسم، لا لما يمكن أن يصل بعده. وكما في المعاملات، يمكن تطبيقه عالميًا أو محليًا. والاختيار بينهما بحسب نطاق الحاجة.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-loaders-p02",
+   "kicker": "العالمي",
+   "kicker_en": "Global",
+   "title": "في ملف المعاينة",
+   "title_en": "In the preview file",
+   "code": "export const loaders = [\n  async () => ({\n    userData: await fetch('/api/user').then((res) => res.json()),\n  }),\n];\n\nexport const decorators = [\n  (Story, context) => (\n    <UserContext.Provider value={context.loaded.userData}>\n      <Story />\n    </UserContext.Provider>\n  ),\n];",
+   "code_caption": "محمّل ومزيّن يقرأ نتيجته",
+   "narration": "المحمّل العالمي يُعرَّف في ملف المعاينة ويُنفَّذ لكل قصة، وهو مناسب لسياق على مستوى التطبيق كبيانات المستخدم. والقيمة المحمَّلة تصل إلى القصة عبر كائن السياق، فالمزيّن يقرأها ويضعها في موفّر. والقاعدة أن يُقرن المحمّل بمزيّن يوزّع نتيجته، لأن البيانات المحمَّلة لا تصل إلى الشجرة وحدها. والاثنان يعملان معًا كوحدة. وبدون المزيّن تبقى البيانات في السياق بلا مستهلك.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-loaders-p03",
+   "kicker": "المحلي",
+   "kicker_en": "Local",
+   "title": "على قصة واحدة",
+   "title_en": "On a single story",
+   "code": "DefaultProfileCard.loaders = [\n  async () => ({\n    profileData: await fetch('/api/profile').then((res) => res.json()),\n  }),\n];\n\nexport const DefaultProfileCardStory = (args, { loaded: { profileData } }) => (\n  <ProfileCard {...profileData} />\n);",
+   "code_caption": "محمّل مربوط بقصة",
+   "narration": "المحمّل المحلي يُربط بقصة واحدة حين تحتاج هي وحدها البيانات. فتُعرَّف القصة الأولى بلا بيانات لتُظهر الحالة الفارغة، وتأتي قصة ثانية تقرأ المحمَّل وتنشره على المكوّن. والقاعدة أن يُستخدم المحلي حين تكون الحاجة خاصة، لأن العالمي يحمّل لكل قصة فيثقل كل شيء. والتفريق بين الحالتين يمنع جلبًا لا يطلبه أحد. والقصة الفارغة تبقى مفيدة للاختبار.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-loaders-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "المحمّل ليس شبكة وهمية",
+   "title_en": "A loader is not a mock server",
+   "items": [
+    "يجلب من واجهة حقيقية أو مُحاكاة",
+    "ولا يعترض الطلبات داخل المكوّن",
+    "فما يطلبه المكوّن يحتاج طبقة أخرى"
+   ],
+   "narration": "المحمّل يجلب بيانات ويضعها في السياق، لكنه لا يعترض الطلبات التي يرسلها المكوّن نفسه. فالقصة التي يستدعي مكوّنها واجهة تحتاج طبقة اعتراض لا محمّلًا. والقاعدة أن يُفرَّق بين بيانات تُمرَّر إلى القصة وطلبات تحدث داخلها. والخلط بينهما يجعل القصة تبدو معزولة وهي ليست كذلك. والبيانات المحمَّلة تظهر في لوحة القصة فيمكن قراءتها. والفرق يظهر عند أول فشل شبكي.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-loaders-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التكامل مع Mock Service Worker",
+   "title_en": "Integration with Mock Service Worker",
+   "title_px": 88,
+   "byline": "القسم التالي · التكامل مع Mock Service Worker",
+   "url": "/book/kinney/storybook/mock-service-worker/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التكامل مع Mock Service Worker: التكامل مع Mock Service Worker.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

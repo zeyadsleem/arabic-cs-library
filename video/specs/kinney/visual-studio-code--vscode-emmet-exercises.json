@@ -1,0 +1,94 @@
+{
+ "id": "kinney/visual-studio-code--vscode-emmet-exercises",
+ "book": "kinney",
+ "title": "Exercises (تمارين)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Exercises",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-emmet-exercises.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-emmet-exercises-p01",
+   "kicker": "القالب",
+   "kicker_en": "The template",
+   "title": "هيكل جاهز بأمر",
+   "title_en": "A whole skeleton from one word",
+   "code": "html:5",
+   "code_caption": "اختصار واحد",
+   "narration": "أول تمرين: اكتب الاختصار فيولّد هيكل صفحة كاملًا بلا كتابة سطر. والقاعدة أن يُتقن هذا أولًا، لأن من لا يتقنه يعيد كتابة الأساسيات في كل ملف أو ينسخها. والاختصار يحفظ الثواني التي تتكرّر مئة مرة. وهو أبسط صورة للفكرة: أن تُختصر البنية المتوقّعة في كلمة. والاختصار يُحفظ بالتكرار لا بالقراءة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-emmet-exercises-p02",
+   "kicker": "التداخل",
+   "kicker_en": "Nesting",
+   "title": "عناصر داخل عناصر",
+   "title_en": "Elements inside elements",
+   "code": "header>nav>ul>li*3",
+   "code_caption": "علامة أكبر تبني الشجرة",
+   "narration": "علامة أكبر تعني أن ما بعدها داخل ما قبلها، والنجمة تعني التكرار. فالسطر يبني ترويسة فيها قائمة تنقّل بثلاثة بنود. والقاعدة أن يُقرأ السطر كشجرة عائلة لا كسلسلة نصّ، لأن الفهم ينتقل بعدها إلى أي بنية. والتداخل بلا حدّ عملي، والوضوح يأتي من التقسيم. وهذا التمرين يعلّم التسلسل الهرمي بلطف. والبنية تصير سطرًا واحدًا.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-emmet-exercises-p03",
+   "kicker": "التوليد",
+   "kicker_en": "Generation",
+   "title": "نصّ يتغيّر مع الرقم",
+   "title_en": "Text that follows the number",
+   "code": "ul>li.item$*5{Item $}",
+   "code_caption": "علامة الدولار تتوالى",
+   "narration": "علامة الدولار تتوالى مع كل تكرار، في النصّ وفي اسم الصنف. فالسطر يولّد قائمة غير مرتّبة بخمسة بنود مرقّمة. والقاعدة أن تُستخدم حين تريد بيانات تجريبية سريعة، لأن كتابتها يدويًا خطأ متكرّر. والرقم نفسه يصل إلى المحتوى والصنف معًا. وهذا يوفّر وقتًا في بناء الأمثلة. والتوليد هنا دقيق لأنه يتبع موضعًا معروفًا.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-emmet-exercises-p04",
+   "kicker": "الخصائص",
+   "kicker_en": "Attributes",
+   "title": "عناصر بخصائصها",
+   "title_en": "Elements with their attributes",
+   "code": "ul>li*3>a[href=\"https://example.com\"][title=\"Visit Example\"]{Link $}",
+   "code_caption": "أقواس للخصائص",
+   "narration": "الأقواس المربّعة تحمل الخصائص، فتُبنى العناصر بخصائصها في الخطوة نفسها. والسطر يولّد ثلاثة روابط برابط ووصف ونصّ متغيّر. والقاعدة أن تُكتب الخصائص مع البنية، لأن إضافتها لاحقًا تحتاج تنقّلًا وتعديلًا. والتجميع بالأقواس المستديرة يبني بنى معقّدة كتخطيط بصفحة كاملة. والاختصارات تُركَّب بلا حدّ. والتدريب عليها يجعل كتابة الهياكل أسرع بكثير.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-vscode-emmet-exercises-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "جولة في الإضافات",
+   "title_en": "A Tour of Extensions",
+   "title_px": 88,
+   "byline": "القسم التالي · جولة في الإضافات",
+   "url": "/book/kinney/visual-studio-code/favorite-vs-code-extensions/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي جولة في الإضافات: جولة في الإضافات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

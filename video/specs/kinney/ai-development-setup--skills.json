@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--skills",
+ "book": "kinney",
+ "title": "Skills (المهارات)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Skills",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--skills.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-skills-p01",
+   "kicker": "الملاحظة",
+   "kicker_en": "The observation",
+   "title": "أربع مرات في أسبوع",
+   "title_en": "Four times in one week",
+   "items": [
+    "أخبرت الوكيل بالشيء نفسه أربع مرات",
+    "كيف يشغّل الترحيل وأي سكربت إصدار هو الحقيقي",
+    "وفي كل مرة تعيد كتابته ويكون مختلفًا قليلًا"
+   ],
+   "narration": "أخبرت الوكيل بالشيء نفسه أربع مرات هذا الأسبوع: كيف يشغّل الترحيل، وكيف يحقّق في اختبار عقد فاشل، وأي من سكربتات الإصدار الثلاثة هو الحقيقي. وفي كل مرة تعيد كتابته، وفي كل مرة يكون مختلفًا قليلًا. ويمكنك وضع ذلك كله في ملف التعليمات، لكن حينئذ تدفع كل جلسة ثمنه سواء كان لها علاقة بالترحيلات أم لا.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-skills-p02",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "معرفة تُفعَّل بضيق",
+   "title_en": "Knowledge that activates narrowly",
+   "items": [
+    "معرفة قابلة لإعادة الاستخدام لأداء مهمة متكررة",
+    "وينبغي أن تُفعَّل بضيق",
+    "فلا تُحمَّل حين لا تنطبق"
+   ],
+   "narration": "المهارة معرفة قابلة لإعادة الاستخدام حول كيفية أداء مهمة متكررة، وينبغي أن تُفعَّل بضيق. وهذا هو الفرق بينها وبين ملف التعليمات: التعليمات تُحمَّل في كل جلسة، والمهارة تُحمَّل حين تنطبق مهمة عليها. فالمهارة السيئة ليست معرفة خاطئة فقط، بل معرفة تُحمَّل في مواضع لا تحتاجها وتدفع كلفتها في كل مرة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-skills-p03",
+   "kicker": "التشريح",
+   "kicker_en": "Anatomy",
+   "title": "سطح اكتشاف ومتن وملفات مساعدة",
+   "title_en": "A discovery surface, a body, helpers",
+   "code": "database-migration/\n  SKILL.md\n  references/postgres.md\n  scripts/validate.sh\n  assets/report-template.md",
+   "code_caption": "دليل مهارة بخمسة أجزاء",
+   "narration": "تشريح المهارة خمسة أجزاء: الاسم والوصف، وهو سطح الاكتشاف وما يراه الوكيل حين يقرّر هل تنطبق؛ والمتن الرئيسي، وهو الإجراء الذي يتبعه بعد التفعيل؛ وملفات المراجع، وهي تفاصيل لا تُقرأ إلا عند الحاجة؛ والسكربتات، وهي شيفرة يشغّلها للعمل الحتمي فلا يضطر إلى الارتجال؛ والأصول، وهي قوالب يُبنى منها الناتج.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-skills-p04",
+   "kicker": "الجودة",
+   "kicker_en": "Quality",
+   "title": "ما يجعلها جيدة",
+   "title_en": "What makes a good skill",
+   "items": [
+    "مُشغِّل يحدّد المهمة وما لا تنطبق عليه",
+    "وإجراء مرتّب ودليل محلي ومساعدات ميكانيكية",
+    "وتسليم قابل للفحص وحدود وإثبات"
+   ],
+   "narration": "المهارة الجيدة تضمّ: مُشغِّلًا يحدّد المهمة مع الحالات القريبة التي ينبغي ألا تُفعَّل فيها؛ وإجراءً مرتّبًا من قرارات وخطوات لا قائمة فضائل؛ ودليلًا محليًّا من أمثلة وأعراف وقيود؛ ومساعدات ميكانيكية كأوامر موجودة أو سكربتات صغيرة؛ وتسليمًا قابلًا للفحص؛ وحدودًا لما لا يجوز تعديله وما يحتاج موافقة ومتى تتوقف؛ وإثباتًا للنجاح لا إعلانًا له.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-skills-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تهيئة المهارات",
+   "title_en": "Configuring Skills",
+   "title_px": 88,
+   "byline": "القسم التالي · تهيئة المهارات",
+   "url": "/book/kinney/ai-development-setup/skill-configuration/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تهيئة المهارات: تهيئة المهارات.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

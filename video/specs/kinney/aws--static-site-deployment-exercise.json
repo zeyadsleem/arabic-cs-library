@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--static-site-deployment-exercise",
+ "book": "kinney",
+ "title": "Exercise: End-to-End Static Site Deployment (تمرين: نشر موقع ثابت من طرف إلى طرف)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--static-site-deployment-exercise.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--static-site-deployment-exercise-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "من الصفر إلى الإنتاج",
+   "title_en": "From nothing to production",
+   "items": [
+    "بلا اختصارات",
+    "وبلا تخطّي خطوات",
+    "وكل القطع تتكامل"
+   ],
+   "narration": "ستنشر موقعًا ثابتًا من الصفر إلى الإنتاج، بلا اختصارات وبلا تخطّي خطوات. وقد بنيت كل قطعة على حدة في الأقسام المبكّرة، وهذا التمرين يثبت أنها تتكامل في نشر عامل، ويجرّب كل ما تعلّمته في تسلسل واحد.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--static-site-deployment-exercise-p02",
+   "kicker": "التخزين",
+   "kicker_en": "Storage",
+   "title": "حاوية محجوبة من البداية",
+   "title_en": "A bucket blocked from the start",
+   "items": [
+    "أنشئ الحاوية محجوبة",
+    "وزامن ملفات البناء",
+    "والشبكة هي الطريق الوحيد"
+   ],
+   "narration": "أنشئ الحاوية واحجب كل وصول عام من البداية، فالشبكة ستكون الطريق الوحيد إلى الملفات. ثم زامن دليل البناء مع الحاوية، وتأكد أن الصفحة الأولى موجودة، فالخطأ الشائع أن تُنسى الملفات أو تُرفع إلى المسار الخطأ.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--static-site-deployment-exercise-p03",
+   "kicker": "الربط",
+   "kicker_en": "Wiring",
+   "title": "تحكم وتوزيع وسياسة",
+   "title_en": "Control, distribution, policy",
+   "items": [
+    "تحكم في الوصول إلى الأصل",
+    "وتوزيع يربط الحاوية والشهادة",
+    "وسياسة تسمح للشبكة فقط"
+   ],
+   "narration": "أنشئ تحكمًا في الوصول إلى الأصل، ثم توزيعًا يربط الحاوية والتحكم والشهادة، ثم استبدل سياسة الحاوية بسياسة تسمح للشبكة بالقراءة وترفض غيرها. والتحقق الثلاثي هو الدليل: الشبكة تعمل، ومسار غير موجود يعيد الصفحة الأولى، والوصول المباشر إلى الحاوية مرفوض.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--static-site-deployment-exercise-p04",
+   "kicker": "الدورة",
+   "kicker_en": "The cycle",
+   "title": "انشر تغييرًا",
+   "title_en": "Ship a change",
+   "items": [
+    "عدّل صفحة",
+    "وزامن وأبطل الذاكرة",
+    "وتأكد من الوصول"
+   ],
+   "narration": "انشر تغييرًا للتحقق من أن دورة التحديث تعمل: عدّل الصفحة، وزامنها، وأبطل ذاكرة الشبكة، ثم افتح العنوان وتأكد أن المحتوى الجديد ظاهر. وإن أعادت الشبكة رفضًا لملفات موجودة، فسياسة الحاوية لا تثق بتحكم توزيعك، وهذا أشهر فشل في هذا التسلسل.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--static-site-deployment-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل: نشر موقع ثابت من البداية إلى النهاية",
+   "title_en": "Solution: End-to-End Static Site Deployment",
+   "title_px": 88,
+   "byline": "القسم التالي · الحل: نشر موقع ثابت من البداية إلى النهاية",
+   "url": "/book/kinney/aws/static-site-deployment-solution/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الحل: نشر موقع ثابت من البداية إلى النهاية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

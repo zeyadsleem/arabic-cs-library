@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--typescript-unknown-vs-any",
+ "book": "kinney",
+ "title": "unknown vs any (`unknown` مقابل `any`)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-unknown-vs-any.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-unknown-vs-any-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "لا أعرف نوع هذا",
+   "title_en": "I do not know this type",
+   "items": [
+    "طريقتان لقولها",
+    "واحدة تُعطّل الفحص",
+    "وأخرى تحفظه"
+   ],
+   "narration": "ثمة طريقتان لقول لا أعرف نوع هذا: واحدة تُفقد TypeScript غرضه، وأخرى طريقة آمنة للتعامل مع ما لا تعرفه. والفرق بينهما ليس في الشكل بل في ما يستطيع المصرّف أن يقول لك بعدها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-unknown-vs-any-p02",
+   "kicker": "الأولى",
+   "kicker_en": "The first",
+   "title": "نوع يعطّل الفحص",
+   "title_en": "A type that disables checking",
+   "items": [
+    "يقبل كل شيء",
+    "ويمرّر كل استدعاء",
+    "فيسقط الخطأ في التشغيل"
+   ],
+   "narration": "النوع الأول يقبل كل شيء ويمرّر كل استدعاء: تستدعي عليه دوالًّا لا وجود لها، وتقرأ خصائص لم تُعرّف، ولا يعترض المصرّف. والنتيجة أنك تستعيد أخطاء وقت التشغيل التي جئت إلى TypeScript لتتخلص منها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-unknown-vs-any-p03",
+   "kicker": "الثانية",
+   "kicker_en": "The second",
+   "title": "نوع يطلب فحصًا",
+   "title_en": "A type that demands a check",
+   "items": [
+    "يقبل أي قيمة",
+    "ولا يسمح باستخدامها",
+    "قبل أن تضيّقه"
+   ],
+   "narration": "النوع الثاني يقبل أي قيمة أيضًا، لكنه لا يسمح باستخدامها قبل أن تضيّقه: لا تستطيع أن تستدعي شيئًا قبل أن تفحص شكله. فتصير المعرفة التي تنقصك مكتوبة في الشيفرة، لا مفترضة في رأسك.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-unknown-vs-any-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "أين يبدأ الفحص",
+   "title_en": "Where checking starts",
+   "items": [
+    "عند حدود البيانات",
+    "اختر النوع الذي يطلب فحصًا",
+    "واحفظ الأول لحالات نادرة"
+   ],
+   "narration": "الاختيار العملي أن تستخدم النوع الذي يطلب فحصًا عند حدود البيانات: ما يصل من شبكة أو ملف أو مدخل مستخدم. والنوع الأول يبقى لحالات نادرة تعرف فيها ما تفعل، وتكتبها صريحة، لا كخيار افتراضي يمرّ في كل مكان.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--typescript-unknown-vs-any-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأنواع البنيوية",
+   "title_en": "Structural Typing",
+   "title_px": 88,
+   "byline": "القسم التالي · الأنواع البنيوية",
+   "url": "/book/kinney/react-typescript/typescript-structural-typing/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الأنواع البنيوية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

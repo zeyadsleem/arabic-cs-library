@@ -1,0 +1,100 @@
+{
+ "id": "kinney/ai-development--cursor-skills",
+ "book": "kinney",
+ "title": "Cursor Skills (مهارات Cursor)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Cursor Skills",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-skills.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-skills-p01",
+   "kicker": "الحدّ",
+   "kicker_en": "The boundary",
+   "title": "حين لا تكفي قاعدة قصيرة",
+   "title_en": "When a short rule is not enough",
+   "items": [
+    "المهارة تغلّف سلوكًا قابلًا لإعادة الاستخدام",
+    "خطوات وأمثلة وسكربتات ومراجع",
+    "فاستخدمها حين يحتاج سير العمل أكثر من سطر"
+   ],
+   "narration": "تُغلّف مهارات Cursor سلوك الوكيل القابل لإعادة الاستخدام. استخدم مهارة عندما يحتاج سير عمل إلى أكثر من قاعدة قصيرة: خطوات، وأمثلة، وسكربتات، ومراجع، وموجودات. فالقاعدة تصف قيدًا، والمهارة تصف إجراءً له مراحل وملفات تُفحص وإشارة إتمام.",
+   "reveal_at": "auto",
+   "duration": 18.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-skills-p02",
+   "kicker": "الشكل",
+   "kicker_en": "Shape",
+   "title": "دليل واحد ونقطة دخول",
+   "title_en": "One folder, one entry point",
+   "code": ".cursor/\n  skills/\n    release-check/\n      SKILL.md\n      scripts/\n      references/\n      assets/",
+   "code_caption": "مهارة المشروع في مجلد المحرّر",
+   "narration": "يمكن لمهارة مشروع أن تسكن تحت مجلد المهارات في مجلد المحرّر، بدليل لكل مهارة يحمل ملف الدخول ومجلدات السكربتات والمراجع والموجودات. ويفهم Cursor أيضًا المهارات في مجلدات الوكلاء الأخرى، وهذه التوافقية مهمة عندما يستخدم المستودع أكثر من وكيل واحد.",
+   "reveal_at": "auto",
+   "duration": 19.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-skills-p03",
+   "kicker": "الدنيا",
+   "kicker_en": "Minimal",
+   "title": "أبقِ نقطة الدخول قصيرة",
+   "title_en": "Keep the entry point short",
+   "code": "---\nname: release-check\ndescription: Verify package release readiness before publishing.\n---\n\nRead the package manifest, changelog, generated exports, and test commands.\nRun the documented verification commands. Stop and report the exact blocker\nif a command fails.",
+   "code_caption": "مهارة دنيا: وصف قصير ثم خطوات",
+   "narration": "أبقِ نقطة الدخول قصيرة: اسم ووصف ثم الخطوات التي يتبعها الوكيل، مثل قراءة بيان الحزمة وسجل التغييرات والصادرات المولّدة وأوامر الاختبار، ثم تشغيل أوامر التحقق الموثّقة، والتوقّف والإبلاغ عن العائق الحقيقي إن فشل أمر. وضع الأمثلة الطويلة في مجلد المراجع، والأوامر القابلة لإعادة الاستخدام في مجلد السكربتات، والمدخلات الثنائية في مجلد الموجودات.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-skills-p04",
+   "kicker": "النظافة",
+   "kicker_en": "Hygiene",
+   "title": "عاملها كشيفرة مصدر",
+   "title_en": "Treat it as source code",
+   "items": [
+    "أبقها مُصدَّرة بإصدارات وصغيرة بما يكفي للمراجعة",
+    "واحذف الأوامر البائدة عند تغيّر المستودع",
+    "ولا تنسخ توثيق المورّد الذي سينحرف"
+   ],
+   "narration": "المهارات سياق قابل للتنفيذ، فعاملها كشيفرة مصدر: أبقها مُصدَّرة بإصدارات، وصغيرة بما يكفي للمراجعة، واحذف الأوامر البائدة عندما يتغيّر المستودع، واجعل أوامر التحقق صريحة، وتجنّب نسخ توثيق المورّد الذي سينحرف. وينبغي أن يستطيع الوكيل تشغيل سير العمل من نظام الملفات، لا من ذاكرة محادثة سابقة.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-cursor-skills-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وكلاء Cursor الفرعيون",
+   "title_en": "Cursor Subagents",
+   "title_px": 88,
+   "byline": "القسم التالي · وكلاء Cursor الفرعيون",
+   "url": "/book/kinney/ai-development/cursor-subagents/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي كيف يوزّع الوكيل عمله على وكلاء فرعيين: وكلاء Cursor الفرعيون.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

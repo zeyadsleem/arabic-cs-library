@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--realtime-typing-websockets-and-sse",
+ "book": "kinney",
+ "title": "Realtime Typing Websockets And Sse (التحويل في الزمن الحقيقي عبر WebSocket وSSE)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--realtime-typing-websockets-and-sse.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--realtime-typing-websockets-and-sse-p01",
+   "kicker": "التحدّي",
+   "kicker_en": "The challenge",
+   "title": "اتصال ينقطع ويُعاد",
+   "title_en": "A connection that drops and resumes",
+   "items": [
+    "رسائل تصل متأخرة",
+    "واتصال يُعاد",
+    "فلا تثق بما يصل"
+   ],
+   "narration": "الزمن الحقيقي يضيف ما لا تجده في الطلب العادي: الاتصال ينقطع ويُعاد، والرسائل قد تصل متأخرة أو مكرّرة، والبروتوكول يتطوّر. وكل هذا يعني أن ما يصل إلى تطبيقك لا يستحق الثقة لمجرد أن نوعه يبدو صحيحًا.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--realtime-typing-websockets-and-sse-p02",
+   "kicker": "الحدّ",
+   "kicker_en": "The edge",
+   "title": "افحص عند الحافة",
+   "title_en": "Validate at the edge",
+   "items": [
+    "مخطّط للرسالة",
+    "وفحص عند الوصول",
+    "ثم حالة داخلية موثوقة"
+   ],
+   "narration": "القاعدة أن تفحص الرسالة عند الحافة: حين تصل، قبل أن تدخل إلى حالتك. وبعد الفحص تصير الحالة الداخلية موثوقة، فلا تكرّر الفحص في كل مكوّن، وهذا ما يجعل طبقة الزمن الحقيقي محتملة الحجم.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--realtime-typing-websockets-and-sse-p03",
+   "kicker": "النسخ",
+   "kicker_en": "Versions",
+   "title": "مخطّط يتطوّر",
+   "title_en": "A schema that evolves",
+   "items": [
+    "نسخة معلنة في الرسالة",
+    "واتحاد يميّز الأنواع",
+    "فيتعايش القديم والجديد"
+   ],
+   "narration": "التطوّر يُعالج بالنسخ: تعلن نسخة الرسالة، وتميّز أنواعها باتحاد، فيستطيع الخادم أن يرسل شكلين في أثناء الانتقال. وبهذا لا تنكسر النسخة القديمة من تطبيقك حين يتحدّث الخادم، وهو ما يحدث حتمًا إن لم تخطّط له.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--realtime-typing-websockets-and-sse-p04",
+   "kicker": "الحالة",
+   "kicker_en": "State",
+   "title": "حالة تعرف عمرها",
+   "title_en": "State that knows its age",
+   "items": [
+    "بيانات حديثة",
+    "ووقت آخر تحديث",
+    "وإعادة اتصال تعيد الضبط"
+   ],
+   "narration": "الحالة تحتاج أن تعرف عمرها: وقت آخر تحديث، وهل الاتصال قائم، وما الذي يجب أن يُعاد طلبه بعد إعادة الاتصال. وبهذا لا تعرض واجهتك بيانات قديمة كأنها حيّة، ولا تفقد ما فاتها في الفترة التي انقطع فيها الاتصال.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--realtime-typing-websockets-and-sse-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحميل المسبق للمصادر بأنواع API",
+   "title_en": "Resource Preloading APIs with TypeScript",
+   "title_px": 88,
+   "byline": "القسم التالي · التحميل المسبق للمصادر بأنواع API",
+   "url": "/book/kinney/react-typescript/resource-preloading-apis-types/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التحميل المسبق للمصادر بأنواع API.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

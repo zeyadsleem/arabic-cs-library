@@ -1,0 +1,100 @@
+{
+ "id": "kinney/ai-development--git-worktrees",
+ "book": "kinney",
+ "title": "Git Worktrees (أشجار عمل Git)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Git Worktrees",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--git-worktrees.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-git-worktrees-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "دليل عمل لكل فرع",
+   "title_en": "A working directory per branch",
+   "items": [
+    "مستودع واحد وعدة أدلة مُستخرَجة",
+    "كل دليل عند فرع مختلف",
+    "والوكلاء ينتجون تغييرات تحتاج عزلًا"
+   ],
+   "narration": "تتيح أشجار عمل Git لمستودع واحد أن يملك عدة أدلة عمل مُستخرَجة عند فروع مختلفة. وهي مفيدة مع الوكلاء لأن الوكلاء ينتجون تغييرات في الملفات، وتغييرات الملفات تحتاج إلى عزل كي لا يدهس عملُ وكيل عملَ آخر أو عملك أنت.",
+   "reveal_at": "auto",
+   "duration": 19.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-git-worktrees-p02",
+   "kicker": "المواضع",
+   "kicker_en": "When",
+   "title": "أربعة مواضع تستحقها",
+   "title_en": "Four cases worth it",
+   "items": [
+    "تجربتان لوكيلين بالتوازي",
+    "أو وكيل لا يجوز أن يلمس شجرتك الرئيسية",
+    "أو مقارنة مسارَي تنفيذ دون تخزين مؤقّت"
+   ],
+   "narration": "استخدم أشجار العمل عندما تريد تشغيل تجربتين لوكيلين بالتوازي، أو يجب ألّا يلمس وكيل سحابي أو وكيل سطر أوامر شجرة عملك الرئيسية، أو تحتاج فرعًا نظيفًا للمراجعة بينما يستمر العمل المحلي في مكان آخر، أو تريد مقارنة مسارَي تنفيذ دون استخدام التخزين المؤقّت.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-git-worktrees-p03",
+   "kicker": "الأوامر",
+   "kicker_en": "Commands",
+   "title": "أضف واعرض وأزل",
+   "title_en": "Add, list, remove",
+   "code": "git worktree add ../project-feature feature/agent-experiment\ngit worktree list\ngit worktree remove ../project-feature",
+   "code_caption": "ثلاثة أوامر تكفي لإدارة الشجرة",
+   "narration": "إدارة الشجرة ثلاثة أوامر: أضف شجرة عند فرع جديد في مجلد شقيق، واعرض الأشجار القائمة، وأزل الشجرة التي انتهيت منها. ثم شغّل الوكيل من داخل شجرة العمل نفسها، لا من الشجرة الرئيسية، كي يقع كل ما ينتجه في العزل الذي أعددته له.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-git-worktrees-p04",
+   "kicker": "المراجعة",
+   "kicker_en": "Review",
+   "title": "العزل ليس إثباتًا للصحّة",
+   "title_en": "Isolation is not proof",
+   "code": "git status --short\ngit diff\nbun run lint\nbun run test:unit",
+   "code_caption": "أربعة أوامر قبل دمج عمل أي وكيل",
+   "narration": "تعزل شجرة العمل الملفات، لكنها لا تُثبت الصحّة. قبل دمج العمل القادم من أي فرع أنشأه وكيل، اقرأ حالة الفرع والفرق، وشغّل الفحص والاختبارات. واستخدم أشجار العمل لجعل العمل المتوازي قابلًا للمراجعة، لا لتجنّب المراجعة.",
+   "reveal_at": "auto",
+   "duration": 17.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-git-worktrees-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التكامل مع GitHub Actions",
+   "title_en": "Integrating with GitHub Actions",
+   "title_px": 88,
+   "byline": "القسم التالي · التكامل مع GitHub Actions",
+   "url": "/book/kinney/ai-development/integrating-with-github-actions/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تشغيل العمل نفسه في التكامل المستمر: التكامل مع GitHub Actions.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

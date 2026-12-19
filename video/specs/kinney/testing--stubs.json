@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--stubs",
+ "book": "kinney",
+ "title": "Stubs (البدائل)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Stubs",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--stubs.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-stubs-p01",
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "نسخة مبسّطة تحلّ محلّ الأصل",
+   "title_en": "A simplified stand-in",
+   "items": [
+    "بديل يستبدل دالة حقيقية",
+    "بنسخة محكومة لأغراض الاختبار",
+    "لا يتتبّع ولا يسجّل"
+   ],
+   "narration": "البديل نوع من البدائل الاختبارية يستبدل دالة حقيقية بنسخة مبسّطة ومحكومة. وغرضه محاكاة السلوك باستجابات محدّدة مسبقًا، لا تتبّع ما حدث. والفرق عن الجاسوس أنه يستبدل التنفيذ الحقيقي. والقاعدة أن تعرف أي سؤال تطرح: ما سيحدث، أم ما حدث. الأول بديل والثاني جاسوس، والخلط ينتج اختبارًا غامضًا.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-stubs-p02",
+   "kicker": "الإنشاء",
+   "kicker_en": "Creating",
+   "title": "استجابة ثابتة معروفة",
+   "title_en": "A fixed, known answer",
+   "code": "const fetchStub = vi.fn(() =>\n  Promise.resolve({ band: 'Green Day', venue: 'Madison Square Garden' }),\n);",
+   "code_caption": "بيانات محدّدة سلفًا",
+   "narration": "البديل يُنشأ بدالة تعيد استجابة ثابتة معروفة. فتصير النتيجة متوقّعة في كل تشغيل، بلا شبكة ولا وقت. والقاعدة أن تكون الاستجابة أصغر ما يكفي: الحقول التي تقرأها الشيفرة فقط. والاستجابة الكاملة تبدو واقعية لكنها تربط الاختبار بحقول لا تهمّه، فتفشل عند تغيّرها بلا سبب.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-stubs-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using",
+   "title": "استبدل الاعتمادية الخارجية",
+   "title_en": "Replace the outside dependency",
+   "code": "global.fetch = fetchStub;\n// ...\nexpect(fetchStub).toHaveBeenCalledTimes(1);",
+   "code_caption": "شبكة تُستبدل في الاختبار",
+   "narration": "الاستخدام النموذجي استبدال اعتمادية خارجية: دالة تجلب من الشبكة تُستبدل في الاختبار، فيعمل بلا اتصال. والقاعدة أن يُستبدل ما يخرج عن سيطرتك فقط، لا كل شيء. ومن يستبدل الدوال الداخلية يختبر شيفرة أخرى غير التي تعمل في الإنتاج، ويحصل على ثقة لا أساس لها. والحدّ هو حدود نظامك.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-stubs-p04",
+   "kicker": "المتى",
+   "kicker_en": "When",
+   "title": "متى يستحق البديل",
+   "title_en": "When a stub earns its place",
+   "items": [
+    "حين تكون الاعتمادية بطيئة أو ذات أثر",
+    "أو تحتاج محاكاة خطأ",
+    "أو تحتاج تسريع الاختبار"
+   ],
+   "narration": "البديل يستحق حين تكون الاعتمادية بطيئة أو ذات أثر جانبي كالكتابة والاتصال، أو حين تحتاج محاكاة خطأ لا يحدث طبيعيًا. وفي هذه الحالات يوفّر وقتًا ويجعل الخطأ قابلًا للاختبار. والقاعدة أن تكون الحاجة واضحة قبل الاستبدال، لأن كل استبدال يبعد الاختبار عن الواقع قليلًا. والاستبدال بلا سبب يشتري سرعة بخسارة صدق.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-stubs-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الجواسيس",
+   "title_en": "Spies",
+   "title_px": 88,
+   "byline": "القسم التالي · الجواسيس",
+   "url": "/book/kinney/testing/spies/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الجواسيس: الجواسيس.",
+   "reveal_at": "auto",
+   "duration": 4.7
+  }
+ ]
+}

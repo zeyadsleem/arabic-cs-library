@@ -1,0 +1,103 @@
+{
+ "id": "kinney/react-typescript--react-typescript-mental-models",
+ "book": "kinney",
+ "title": "React 19 + TypeScript Mental Models (النماذج الذهنية لـ React مع TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "React 19 + TypeScript Mental Models",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--react-typescript-mental-models.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-typescript-mental-models-p01",
+   "kicker": "السر",
+   "kicker_en": "The secret",
+   "title": "نماذج لا توقيعات",
+   "title_en": "Models, not signatures",
+   "items": [
+    "السر ليس حفظ توقيع كل خطّاف",
+    "ولا قيد كل نوع عام",
+    "بل النماذج الذهنية الصحيحة"
+   ],
+   "narration": "سر إتقان الأنواع مع هذه المكتبة ليس حفظ توقيع كل خطّاف ولا قيد كل نوع عام، بل بناء النماذج الذهنية الصحيحة. فحين تفهم كيف يتحوّل التعبير إلى استدعاءات دوال، ولماذا تختفي الأنواع عند التشغيل، وكيف تصير الأنواع توثيقًا للتصميم، تتّضح بقية الأمور من نفسها. والحفظ يعطيك أمثلة، والنموذج يعطيك قدرة على الاستنتاج.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-typescript-mental-models-p02",
+   "kicker": "التحوّل",
+   "kicker_en": "The transform",
+   "title": "تعبير يصير استدعاء دالة",
+   "title_en": "An expression becomes a call",
+   "code": "const element = <div className=\"container\">Hello</div>;\n\n// becomes\nconst element = React.createElement('div', { className: 'container' }, 'Hello');",
+   "code_caption": "وسم وخصائص وأبناء",
+   "narration": "أول نموذج ذهني أن التعبير ليس سحرًا بل استدعاء دالة: وسم وخصائص وأبناء. ولهذا تستطيع أن تخزّن تعبيرًا في متغيّر، وأن تمرّره خاصية، وأن تعيده من دالة. وكل ما يبدو غريبًا في التعابير يفسّره هذا: هي قيم عادية. ومن يفهم ذلك يتوقّف عن الحفظ ويبدأ بالتوقّع، وهذا هو الفرق في السرعة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-typescript-mental-models-p03",
+   "kicker": "الدوال",
+   "kicker_en": "Functions",
+   "title": "المكوّن دالة تُعيد قيمة",
+   "title_en": "A component is a function",
+   "items": [
+    "دالة تأخذ خصائص وتعيد تعبيرًا",
+    "فتُستدعى عند كل تصيير",
+    "ولا تحمل حالة خاصة بها"
+   ],
+   "narration": "النموذج الثاني أن المكوّن دالة تأخذ خصائص وتعيد قيمة، وتُستدعى عند كل تصيير. ولهذا لا تحمل حالة خاصة بين الاستدعاءات، ولهذا تُستدعى مرتين في وضع التطوير. وفهم ذلك يفسّر أسئلة كثيرة: لماذا تُعاد القيم المحلية، ولماذا تحتاج حالة خارجية، ولماذا الأثر الجانبي في المتن خطأ. والقاعدة أن كل ما يبدو غامضًا يُفسَّر بأنه استدعاء متكرّر.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-typescript-mental-models-p04",
+   "kicker": "الاختفاء",
+   "kicker_en": "Disappearing",
+   "title": "الأنواع تُبنى ثم تُمحى",
+   "title_en": "Types are checked then erased",
+   "items": [
+    "الأنواع تُفحص عند الترجمة",
+    "ولا وجود لها عند التشغيل",
+    "فالتحقق عند الحدّ ضرورة"
+   ],
+   "narration": "النموذج الثالث أن الأنواع تختفي عند التشغيل: تُفحص عند الترجمة ثم تُمحى. ولهذا لا يمكن أن تحمي من بيانات قادمة من الشبكة، ولهذا يبقى التحقق عند الحدّ ضرورة. ومن يتوقّع من الأنواع حماية وقت التشغيل يبني على وعد لا يعطيه المترجم. والفهم الصحيح أن الأنواع عقد مع نفسك، والتحقق عقد مع العالم.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-react-typescript-mental-models-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قراءة المهام بواسطة TypeScript",
+   "title_en": "Reading Todos - GET Requests and Type Safety",
+   "title_px": 88,
+   "byline": "القسم التالي · قراءة المهام بواسطة TypeScript",
+   "url": "/book/kinney/react-typescript/reading-todos-get-typescript/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للبدء بقراءة المهام، انتقل إلى قراءة المهام بواسطة TypeScript.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

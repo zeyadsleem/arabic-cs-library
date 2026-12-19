@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--wildcard-certificates-and-multiple-domains",
+ "book": "kinney",
+ "title": "Wildcard Certificates and Multiple Domains (الشهادات الشاملة والنطاقات المتعددة)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Wildcard Certificates and Multiple Domains",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--wildcard-certificates-and-multiple-domains.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-wildcard-certificates-and-multiple-domains-p01",
+   "kicker": "النمو",
+   "kicker_en": "The growth",
+   "title": "اسم واحد يكفي حتى لا يكفي",
+   "title_en": "One name is fine until it is not",
+   "items": [
+    "شهادة لنطاق ونطاقه الفرعي تكفي في البداية",
+    "ثم تحتاج بيئة اختبار وواجهة خلفية وتوثيقًا",
+    "وطلب شهادة لكل اسم يصير مملًّا"
+   ],
+   "narration": "حتى الآن كنا نطلب شهادة تغطّي نطاقًا محدّدًا ونطاقه الفرعي، وهذا ينجح تمامًا حين تعرف بالضبط أي أسماء تحتاجها. لكن ماذا حين تنمو واجهتك؟ قد تحتاج اسمًا لبيئة اختبار، وآخر لواجهتك الخلفية، وثالثًا لموقع التوثيق. وطلب شهادة جديدة لكل اسم يصير عملًا مملًّا بسرعة، ويصير معه كل اسم مصدر خطأ مستقل.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-wildcard-certificates-and-multiple-domains-p02",
+   "kicker": "البدل",
+   "kicker_en": "Wildcard",
+   "title": "اسم واحد يغطّي كل الفروع",
+   "title_en": "One name covers every subdomain",
+   "code": "aws acm request-certificate \\\n  --domain-name \"*.example.com\" \\\n  --validation-method DNS \\\n  --region us-east-1 --output json",
+   "code_caption": "شهادة شاملة بطلب واحد",
+   "narration": "الشهادة الشاملة تغطّي كل الأسماء الفرعية بمستوى واحد: بيئة الاختبار والواجهة الخلفية والتوثيق وكل ما ستضيفه لاحقًا تحت النطاق نفسه. وهذا يوفّر عبئًا لا داعي له في إدارة الشهادات. لكن انتبه إلى ما لا تغطّيه: النطاق الجذري نفسه لا يغطّيه البدل، فتحتاج إلى إضافته صراحةً في الأسماء البديلة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-wildcard-certificates-and-multiple-domains-p03",
+   "kicker": "البديلة",
+   "kicker_en": "Alternatives",
+   "title": "أسماء بديلة حين تعرف القائمة",
+   "title_en": "Named alternatives when the list is known",
+   "items": [
+    "تسرد أسماء المضيفين التي تحتاجها بالضبط",
+    "فتكون الشهادة محدودة بما ذكرته",
+    "وهو أنسب حين لا تريد تغطية أوسع"
+   ],
+   "narration": "الاستراتيجية الثانية أسماء النطاقات البديلة: تسرد أسماء المضيفين التي تحتاجها بالضبط فتصير الشهادة محدودة بما ذكرته. وهي أنسب حين تعرف القائمة ولا تريد تغطية أوسع، أو حين تكون الأسماء في نطاقات مختلفة لا يجمعها بدل واحد. وللخدمة حدّ لعدد هذه الأسماء، فاعرفه قبل أن تبني عليه.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-wildcard-certificates-and-multiple-domains-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "ابدأ بالبدل وأضف الجذر",
+   "title_en": "Start with the wildcard and add the apex",
+   "items": [
+    "النمط الشائع: النطاق الجذري مع بدل يغطّي الفروع",
+    "ويبقى النطاق الجذري بحاجة إلى تغطية صريحة",
+    "ثم تحقّق من الأسماء في الشهادة"
+   ],
+   "narration": "النمط الشائع في الواجهة الأمامية أن تطلب شهادة باسم النطاق الجذري مع بدل يغطّي كل الفروع، فتحصل على تغطية كاملة في طلب واحد. ثم تحقّق بقراءة الأسماء البديلة في الشهادة لتتأكد مما غطّيته فعلًا. والتحقّق هنا أهم من الطلب: شهادة تبدو كاملة وقد نسيت اسمًا واحدًا تُظهر الخطأ على المستخدم لا في السجل.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-wildcard-certificates-and-multiple-domains-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تجديد الشهادات وشرط us-east-1",
+   "title_en": "Certificate Renewal and the us-east-1 Requirement",
+   "title_px": 88,
+   "byline": "القسم التالي · تجديد الشهادات وشرط us-east-1",
+   "url": "/book/kinney/aws/certificate-renewal-and-us-east-1/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تجديد الشهادات وشرط المنطقة: تجديد الشهادات وشرط us-east-1.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

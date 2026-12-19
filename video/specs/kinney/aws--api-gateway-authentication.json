@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--api-gateway-authentication",
+ "book": "kinney",
+ "title": "Authentication with API Gateway (المصادقة باستخدام API Gateway)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Authentication with API Gateway",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--api-gateway-authentication.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-api-gateway-authentication-p01",
+   "kicker": "الفجوة",
+   "kicker_en": "The gap",
+   "title": "الرابط المفتوح ليس أمانًا",
+   "title_en": "An open endpoint is not security",
+   "items": [
+    "واجهتك منشورة وأي شخص يملك الرابط يستدعيها",
+    "فلا شيء يمنع سكربتًا من قصفها ببيانات لا معنى لها",
+    "فتحتاج مصادقة تتحقّق من هوية الطالب"
+   ],
+   "narration": "اجهتك منشورة، والتهيئة للطلبات المتقاطعة جاهزة، وواجهتك الأمامية تستطيع استدعاءها. لكن في هذه اللحظة أي شخص يملك الرابط يستطيع استدعاء أي نقطة نهاية، ولا شيء يمنع سكربتًا عشوائيًّا من قصفها ببيانات لا معنى لها. فأنت بحاجة إلى المصادقة، وهي طريقة للتحقّق من أن من يرسل الطلب هو فعلًا من يدّعي أنه هو، ومن أنه مسموح له بفعل ما يطلبه.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-api-gateway-authentication-p02",
+   "kicker": "النوعان",
+   "kicker_en": "Two kinds",
+   "title": "مُفوِّض رمز أو مُفوِّض دالة",
+   "title_en": "A token authorizer or a function",
+   "items": [
+    "مُفوِّض الرمز يتولّى الحالة الشائعة",
+    "ومُفوِّض الدالة يتولّى كل ما عداها",
+    "والتهيئة نفسها أيًّا كان مُصدر الرمز"
+   ],
+   "narration": "تدعم البوابة نوعين من المُفوِّضات لواجهات HTTP: مُفوِّضات الرموز ومُفوِّضات الدوال. فتتولّى مُفوِّضات الرموز الحالة الشائعة، أي التحقّق من رموز صادرة من مزوّد هوية، وتتولّى مُفوِّضات الدوال كل ما عدا ذلك. وتهيئة المُفوِّض متطابقة بغض النظر عن الجهة التي تصدر الرمز، وإنما تحتاج رمزًا قادمًا من مكان ما قبل أن تبدأ.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-api-gateway-authentication-p03",
+   "kicker": "المسار السريع",
+   "kicker_en": "The fast path",
+   "title": "تحقّق عند البنية التحتية",
+   "title_en": "Validate at the infrastructure",
+   "code": "aws apigatewayv2 create-authorizer \\\n  --api-id abc123def4 \\\n  --authorizer-type JWT \\\n  --name cognito-authorizer \\\n  --identity-source '$request.header.Authorization' \\\n  --jwt-configuration \\\n    Issuer=\"https://cognito-idp.us-east-1.amazonaws.com/us-east-1_AbCdEfGhI\",Audience=\"1a2b3c4d5e6f7g8h9i0j\" \\\n  --region us-east-1 \\\n  --output json",
+   "code_caption": "مُفوِّض رمز يتحقّق من مصدر الرمز وجمهوره",
+   "narration": "مُفوِّض الرمز يتحقّق من الرموز الواردة في الطلبات: أنت تخبر البوابة بمكان العثور على الرمز، وعادةً في ترويسة التفويض، ومن أصدره، وأي جمهور تقبل. فتتحقّق البوابة من التوقيع والانتهاء والمُصدر والجمهور قبل أن تعمل دالتك، وإن كان الرمز غير صالح حصل الطلب على ردّ غير مصرَّح ولم تُنفَّذ شيفرة المعالج إطلاقًا. وهذا ما يفعله وسيط في تطبيقك، إلا أن البوابة تفعله على مستوى البنية التحتية.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-api-gateway-authentication-p04",
+   "kicker": "المصدر",
+   "kicker_en": "The issuer",
+   "title": "مُصدر وجمهور يطابقان المطالبتين",
+   "title_en": "Issuer and audience must match the claims",
+   "items": [
+    "رابط المُصدر يجب أن يطابق مطالبة المُصدر",
+    "والجمهور يجب أن يطابق مطالبة الجمهور",
+    "وأي مزوّد ينشر مفاتيحه يعمل هنا"
+   ],
+   "narration": "المعاملات الأساسية ثلاثة: نوع المُفوِّض الذي يقول للبوابة أن تتحقّق من الرمز بوصفه رمزًا موقّعًا، ومصدر الهوية أي مكان العثور على الرمز، وتهيئة الرمز التي تحمل رابط المُصدر والجمهور المتوقع. ويجب أن يطابق المُصدر مطالبة المُصدر في الرمز، وأن يطابق الجمهور مطالبة الجمهور فيه. ويعمل هذا مع أي مزوّد ينشر مفاتيحه على رابط معروف.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-api-gateway-authentication-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء API باستخدام API Gateway",
+   "title_en": "Exercise: Build an API with API Gateway and Lambda",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء API باستخدام API Gateway",
+   "url": "/book/kinney/aws/api-gateway-lambda-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تمرين يبني واجهة كاملة موثّقة: تمرين: بناء API باستخدام API Gateway وLambda.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

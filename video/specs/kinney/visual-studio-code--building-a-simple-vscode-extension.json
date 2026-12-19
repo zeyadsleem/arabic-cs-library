@@ -1,0 +1,100 @@
+{
+ "id": "kinney/visual-studio-code--building-a-simple-vscode-extension",
+ "book": "kinney",
+ "title": "Building a Simple Extension (بناء إضافة بسيطة)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Building a Simple Extension",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--building-a-simple-vscode-extension.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-building-a-simple-vscode-extension-p01",
+   "kicker": "الهدف",
+   "kicker_en": "The goal",
+   "title": "تلوين ما يجب أن تراه",
+   "title_en": "Colour what you must see",
+   "items": [
+    "إضافة تعثر على عبارات التنبيه",
+    "وتزيّنها بلون ظاهر",
+    "فتصير مرئية بلا بحث"
+   ],
+   "narration": "نبني إضافة بسيطة تعثر على عبارات التنبيه في ملف جافاسكربت ثم تزيّنها بحيث تُرى بسهولة. والفكرة أن ما يجب أن يُلاحَظ لا يُترك للبحث اليدوي. والقاعدة أن تبدأ الإضافة بمهمة واحدة صغيرة وواضحة، لأن هذا يجعل التعلّم أسرع والخطأ أضيق. والنتيجة المرئية هي أفضل اختبار للبداية. والإضافة تصير عادة عمل في المحرّر.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-building-a-simple-vscode-extension-p02",
+   "kicker": "التزيين",
+   "kicker_en": "The decoration",
+   "title": "نمط ثم إضاءة",
+   "title_en": "A style, then the lighting",
+   "code": "const decorationType = vscode.window.createTextEditorDecorationType({\n  backgroundColor: 'rgba(255, 0, 0, 0.3)',\n});\n\nfunction decorateWords() {\n  const editor = vscode.window.activeTextEditor;\n  if (!editor) return;\n  const text = editor.document.getText();\n  const regex = /\\bFIXME\\b/g;\n}",
+   "code_caption": "نمط التزيين والبحث",
+   "narration": "الخطوة الأولى تُنشئ نمط تزيين: خلفية حمراء شبه شفافة. والثانية دالة تبحث عن العبارة في المستند الحالي. والقاعدة أن يُفصل النمط عن التطبيق، لأن النمط يُنشأ مرة ويُستخدم كثيرًا. والبحث هنا بنمط يحدّ الكلمة بحدود، حتى لا تُلتقط كلمة تحويها. ثم تُطبَّق التزيينات على ما وُجد. والفصل يجعل الشيفرة قابلة للقراءة والتعديل.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-building-a-simple-vscode-extension-p03",
+   "kicker": "الاستمرار",
+   "kicker_en": "Staying current",
+   "title": "التزيين يتجدّد مع الكتابة",
+   "title_en": "Decorations refresh as you type",
+   "items": [
+    "التزيين لا يُحدَّث وحده",
+    "فلا بد من الاشتراك في الأحداث",
+    "وإعادة الحساب عند كل تغيير"
+   ],
+   "narration": "التزيين المطبَّق مرة واحدة يصير قديمًا بعد أول تعديل، فلا بد من الاشتراك في الأحداث ذات الصلة وإعادة الحساب عند كل تغيير. والقاعدة أن تُعاد الحسابات عند التغيير لا عند الطلب، لأن التزيين الكاذب أسوأ من غيابه. والاشتراك يجب أن يُلغى عند إغلاق الإضافة. وهذا يمنع تراكم المستمعين. والنتيجة أن ما تراه يطابق الملف دائمًا.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-building-a-simple-vscode-extension-p04",
+   "kicker": "الربط",
+   "kicker_en": "Wiring",
+   "title": "متى تُفعّل الإضافة",
+   "title_en": "When the extension activates",
+   "code": "{\n  \"engines\": { \"vscode\": \"^1.98.0\" },\n  \"activationEvents\": [\"onLanguage:javascript\", \"onLanguage:typescript\"],\n  \"main\": \"./extension.js\",\n  \"contributes\": { \"commands\": [] }\n}",
+   "code_caption": "أحداث التفعيل والمدخل",
+   "narration": "ملف الحزمة يحدّد متى تُفعّل الإضافة: أحداث التفعيل تقول للمحرّر أن يُشغّلها عند فتح ملف بلغة معيّنة، وحقل المدخل يشير إلى ملف الشيفرة. والقاعدة أن تُحدَّد أحداث التفعيل بدقة، لأن حدثًا واسعًا يُشغّل الإضافة في كل نافذة ويبطئ البدء. والنسخة المحرّك تُذكر ليعرف المستخدم ما يلزمه. والمساهمة تعلن الأوامر التي تضيفها. وهذا العقد بين الإضافة والمحرّر.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-building-a-simple-vscode-extension-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء إضافة بعرض ويب",
+   "title_en": "Building an Extension with a Web View",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء إضافة بعرض ويب",
+   "url": "/book/kinney/visual-studio-code/vscode-regular-expressionist/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بناء إضافة بعرض ويب: بناء إضافة بعرض ويب.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

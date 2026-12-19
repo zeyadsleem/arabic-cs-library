@@ -1,0 +1,92 @@
+{
+ "id": "kinney/testing--asymmetric-matchers-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--asymmetric-matchers-solution.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--asymmetric-matchers-solution-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "توقّع واحد للشكل كله",
+   "title_en": "One expectation for the whole shape",
+   "items": [
+    "الكائن كاملًا في توقّع واحد",
+    "والمطابقات غير المتماثلة تصف الحقول",
+    "فلا تُثبَّت قيمة تتغيّر"
+   ],
+   "narration": "هذا حل واحد لصنف الشخصية باستخدام المطابقات غير المتماثلة. الفكرة أن تفحص الكائن كاملًا في توقّع واحد، وتصف الحقول التي تتغيّر بوصف لا بقيمة ثابتة: معرّف من نوع نص، وأرقام للخصائص، وتاريخ لكائن التاريخ. فتحصل على فحص شامل لا ينكسر كلما تغيّر المعرّف أو الوقت.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--asymmetric-matchers-solution-p02",
+   "kicker": "الوصف",
+   "kicker_en": "The description",
+   "title": "أي نص وأي رقم وأي تاريخ",
+   "title_en": "Any string, any number, any date",
+   "items": [
+    "النوع يُفحص والقيمة لا",
+    "فيمرّ التوقّع مع أي قيمة صالحة",
+    "والحقول الثابتة تُكتب بقيمها"
+   ],
+   "narration": "المطابقة غير المتماثلة تفحص النوع لا القيمة: أي نص يقبل، وأي رقم يقبل، وأي تاريخ يقبل. أما الحقول التي تعرف قيمتها بدقة، فالاسم الأول والأخير والدور والمستوى، فتُكتب بقيمها كما هي. وبهذا الفصل يصير التوقّع وثيقة تصف الشكل، لا سجلًّا لقيمة عابرة.",
+   "duration": 19.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--asymmetric-matchers-solution-p03",
+   "kicker": "التغيير",
+   "kicker_en": "Change",
+   "title": "تاريخ يتغيّر وتوقّع يثبته",
+   "title_en": "A date that must change",
+   "items": [
+    "خُذ التاريخ قبل الترقية",
+    "ثم قارن بعده",
+    "والوراثة تُفحص بنوعها"
+   ],
+   "narration": "ثم يُفحص ما يجب أن يتغيّر: خُذ تاريخ آخر تعديل قبل ترقية المستوى، ثم قارن بعده، واشترط ألا يكون هو نفسه. وأخيرًا تُفحص الوراثة بنوعها لا بشكلها، فيُشترط أن تكون الشخصية نسخة من الصنف الأب. وهكذا يغطي الملف الشكل والتغيّر والعلاقة بين الأصناف في أربعة توقّعات قصيرة.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--asymmetric-matchers-solution-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خطّافات قبل وبعد",
+   "title_en": "Before and After Hooks",
+   "title_px": 88,
+   "byline": "القسم التالي · خطّافات قبل وبعد",
+   "url": "/book/kinney/testing/setting-up-and-tearing-down-with-hooks/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: خطّافات قبل وبعد، أي أين يوضع التحضير والتنظيف بين هذه الاختبارات.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

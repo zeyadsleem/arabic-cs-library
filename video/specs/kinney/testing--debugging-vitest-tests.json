@@ -1,0 +1,90 @@
+{
+ "id": "kinney/testing--debugging-vitest-tests",
+ "book": "kinney",
+ "title": "Debugging Vitest Tests (تنقيح أخطاء اختبارات Vitest)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--debugging-vitest-tests.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--debugging-vitest-tests-p01",
+   "kicker": "البداية",
+   "kicker_en": "Starting",
+   "title": "اقرأ الرسالة أولًا",
+   "title_en": "Read the message first",
+   "items": [
+    "شيفرة سليمة واختبار ساقط",
+    "فالرسالة هي دليلك",
+    "قبل أي أداة"
+   ],
+   "narration": "تكتب شيفرة تراها سليمة، ثم تشغّل الاختبارات فتسقط. والخطوة الأولى ليست أداة بل قراءة: أداة الاختبار تخبرك بالملف والسطر والقيمة المتوقّعة والقيمة التي جاءت، وهذا في الغالب كل ما تحتاجه.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--debugging-vitest-tests-p02",
+   "kicker": "الرسالة",
+   "kicker_en": "The message",
+   "title": "ما تقوله وما لا تقوله",
+   "title_en": "What it says and does not",
+   "items": [
+    "اسم الاختبار والملف",
+    "والتوقّع وما وقع",
+    "والفرق بينهما"
+   ],
+   "narration": "الرسالة تعطيك ثلاثة أشياء: الاختبار الذي فشل وملفه، والتوقّع الذي كتبته، والقيمة التي جاءت فعلًا. وهي بارعة في إخبارك بما حدث، وأقل براعة في إخبارك بالسبب، فالتوقّع نفسه قد يكون الخطأ لا الشيفرة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--debugging-vitest-tests-p03",
+   "kicker": "الخطوة",
+   "kicker_en": "The step",
+   "title": "اضيّق الحالة",
+   "title_en": "Narrow the case",
+   "items": [
+    "شغّل اختبارًا واحدًا",
+    "وأضف طباعة مؤقتة",
+    "وقارن بالمتوقّع"
+   ],
+   "narration": "بعد قراءة الرسالة، ضيّق نطاقك: شغّل الاختبار الذي فشل وحده، وأضف طباعة مؤقتة عند الحدّ الذي تشكّ فيه، وقارن ما تراه بما كتبته في التوقّع. وأكثر ما يظهر هنا أن البيانات التي تصل ليست التي تفترضها.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--debugging-vitest-tests-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الفروق بين Jest",
+   "title_en": "Differences Between Jest and Vitest",
+   "title_px": 88,
+   "byline": "القسم التالي · الفروق بين Jest",
+   "url": "/book/kinney/testing/differences-between-jest-and-vitest/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الفروق بين Jest وVitest.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

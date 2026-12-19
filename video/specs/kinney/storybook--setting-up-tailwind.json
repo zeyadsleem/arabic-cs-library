@@ -1,0 +1,106 @@
+{
+ "id": "kinney/storybook--setting-up-tailwind",
+ "book": "kinney",
+ "title": "Importing Styles, Using Tailwind, and Using Themes (استيراد الأنماط واستخدام Tailwind واستخدام السمات)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--setting-up-tailwind.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--setting-up-tailwind-p01",
+   "kicker": "التكامل",
+   "kicker_en": "Integration",
+   "title": "ورقة أنماط واحدة",
+   "title_en": "One stylesheet",
+   "items": [
+    "التكامل سهل",
+    "والمبدأ واحد لأي أنماط",
+    "لا لـ Tailwind وحدها"
+   ],
+   "narration": "التكامل مع Tailwind، أو بصراحة مع أي أنماط أعددتها، سهل مع Storybook. وكل ما في هذا القسم تقريبًا ينطبق على أي ورقة أنماط تستخدمها، فالنكهة نكهة Tailwind والمبدأ أوسع منها.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--setting-up-tailwind-p02",
+   "kicker": "الاستيراد",
+   "kicker_en": "Importing",
+   "title": "في ملف المعاينة",
+   "title_en": "In the preview file",
+   "items": [
+    "استورد الورقة هناك",
+    "فتُطبَّق على اللوحة",
+    "لا على واجهة الأداة"
+   ],
+   "narration": "في ملف المعاينة تستورد أي ورقة أنماط تريد تضمينها في قصصك. ولاحظ الحدّ: تُطبَّق على اللوحة التي تُعرض فيها القصص، وليس على واجهة Storybook بأكملها، فلا تتغيّر ألوان الأداة نفسها.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--setting-up-tailwind-p03",
+   "kicker": "الداكن",
+   "kicker_en": "Dark mode",
+   "title": "بدّل بلا إعدادات متصفح",
+   "title_en": "Switch without browser settings",
+   "items": [
+    "دعم جاهز للوضع الداكن",
+    "يعتمد تفضيل المتصفح",
+    "ونريد تبديلًا يدويًا"
+   ],
+   "narration": "يأتي Tailwind بدعم جاهز للوضع الداكن يعتمد تفضيل المتصفح افتراضيًا. وهذا لا يكفي في مكتبة مكوّنات، لأنك تريد أن تبدّل الوضعين دون تعديل إعدادات متصفحك، فتضيف ما يجعل التبديل صنفًا على جذر الصفحة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--setting-up-tailwind-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "قصص تشبه التطبيق",
+   "title_en": "Stories that look like the app",
+   "items": [
+    "الأنماط نفسها",
+    "والوضعان متاحان",
+    "فالمعاينة صادقة"
+   ],
+   "narration": "الأثر أن قصصك تصير صادقة: الأنماط نفسها التي في تطبيقك، والوضعان متاحان بضغطة، فما تراه في القصة هو ما سيصل إلى المستخدم. وهذا هو الشرط الأول لأي نظام تصميم: أن تكون المعاينة هي الحقيقة لا تمثيلًا لها.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--setting-up-tailwind-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تخصيص ألوان Tailwind",
+   "title_en": "Customizing Tailwind Colors",
+   "title_px": 88,
+   "byline": "القسم التالي · تخصيص ألوان Tailwind",
+   "url": "/book/kinney/storybook/customizing-tailwind-colors/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تخصيص ألوان Tailwind.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

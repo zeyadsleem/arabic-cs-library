@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--strangler-fig-and-codemods-exercise",
+ "book": "kinney",
+ "title": "Exercise 9: Strangler Fig & Codemods (التمرين 9: شجرة الخنّاق التينيّ وأدوات التحويل البرمجي)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Exercise 9: Strangler Fig & Codemods",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--strangler-fig-and-codemods-exercise.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-strangler-fig-and-codemods-exercise-p01",
+   "kicker": "الهدف",
+   "kicker_en": "The goal",
+   "title": "تطبيقان يتعايشان ثم واحد",
+   "title_en": "Two apps coexisting, then one",
+   "items": [
+    "تطبيق قديم في المستودع الأحادي",
+    "مكوّنات على الطراز القديم وبلا فصل",
+    "وستنشئ شجرة تنمو حوله"
+   ],
+   "narration": "ظهر تطبيق قديم في المستودع الأحادي، وفيه مكوّنات على الطراز القديم وبنية ملفات مسطّحة وبلا فصل بين الحزم. والمطلوب أن تنشئ شجرة خنّاق تينيّ على مستوى التوجيه بحيث يتعايش التطبيقان، وتهاجر مسارًا واحدًا من القديم إلى الحديث، ثم تكتب أداة تحويل برمجي تُؤتمت تحويلات الاستيراد لنقل بقية قاعدة الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-strangler-fig-and-codemods-exercise-p02",
+   "kicker": "التهيئة",
+   "kicker_en": "Setup",
+   "title": "ابدأ من حالة معروفة",
+   "title_en": "Start from a known state",
+   "code": "git checkout 09-migration-start\npnpm install",
+   "code_caption": "فرع البداية ثم التثبيت",
+   "narration": "التهيئة تبدأ من حالة معروفة: انتقل إلى فرع بداية التمرين ثم ثبّت الاعتماديات. وهذا الفرع يحمل التطبيق القديم كما هو قبل أي ترحيل، فلا تفترض أن مستودعك الحالي في الحالة نفسها. وابدأ بقراءة التطبيق القديم كما هو: مساراته ومكوّناته واستيراداته، فمنها ستعرف ما يحتاج تحويلًا وما يحتاج إعادة كتابة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-strangler-fig-and-codemods-exercise-p03",
+   "kicker": "الشجرة",
+   "kicker_en": "The fig",
+   "title": "مسار واحد ينتقل أولًا",
+   "title_en": "One route moves first",
+   "items": [
+    "ابدأ بمسار واحد لا بالتطبيق كله",
+    "وجّه المسار إلى التطبيق الجديد",
+    "واترك الباقي يعمل كما هو"
+   ],
+   "narration": "جوهر النمط أن تنمو الشجرة حول القديم لا أن تقتلعه: ابدأ بمسار واحد، وجّهه إلى التطبيق الجديد، واترك الباقي يعمل كما هو. فتحصل على نشر حقيقي مبكر وعلى دليل أن المسارين يتعايشان، بدل ترحيل شامل لا يُختبر إلا في النهاية. وكل مسار ينتقل يقلّل ما تبقّى، ويجعل الخطأ في المسار الواحد خطأ صغيرًا قابلًا للرجوع.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-strangler-fig-and-codemods-exercise-p04",
+   "kicker": "الأتمتة",
+   "kicker_en": "Automation",
+   "title": "أداة تُعيد الكتابة بدلًا منك",
+   "title_en": "A tool rewrites instead of you",
+   "items": [
+    "تحويلات الاستيراد تتكرّر بالمئات",
+    "فاكتب تحويلًا برمجيًا مرة واحدة",
+    "وطبّقه على قاعدة الشيفرة كلها"
+   ],
+   "narration": "تحويلات الاستيراد في قاعدة شيفرة كبيرة تتكرّر بالمئات، وكتابتها يدويًا تُنتج أخطاء وتُستهلك فيها الأسابيع. فاكتب أداة تحويل برمجي مرة واحدة، وطبّقها على قاعدة الشيفرة كلها، وراجع فرق الناتج. وهذا هو الدرس الذي يُنقل إلى أي ترحيل لاحق: ما يتكرّر يُؤتمت، وما يُؤتمت يُراجع بفرق واضح لا بعين متعبة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-strangler-fig-and-codemods-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين السابع: حوكمة نظام التصميم",
+   "title_en": "Exercise 7: Design System Governance",
+   "title_px": 88,
+   "byline": "التمرين السابع · حوكمة نظام التصميم",
+   "url": "/book/kinney/enterprise-ui/design-system-governance-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "إن أردت تمرينًا آخر في الحوكمة، فانتقل إلى التمرين السابع: حوكمة نظام التصميم.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

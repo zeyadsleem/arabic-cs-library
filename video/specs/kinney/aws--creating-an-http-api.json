@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--creating-an-http-api",
+ "book": "kinney",
+ "title": "Creating an HTTP API (إنشاء HTTP API)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--creating-an-http-api.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--creating-an-http-api-p01",
+   "kicker": "المقارنة",
+   "kicker_en": "The comparison",
+   "title": "على AWS تنشئها صراحة",
+   "title_en": "On AWS you create it explicitly",
+   "items": [
+    "على منصة استضافة ملف يكفي",
+    "وعلى AWS مورد مسمّى",
+    "بعنوان وإعدادات خاصة"
+   ],
+   "narration": "على منصات الاستضافة توجد نقطة النهاية بمجرد إنشاء ملف في مجلد مخصّص، وعلى AWS تنشئ واجهة API صراحةً: مورد مسمّى بعنوان خاص وإعدادات خاصة. وهذه الخطوة الأولى في بناء الواجهة خطوةً خطوة.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--creating-an-http-api-p02",
+   "kicker": "الإنشاء",
+   "kicker_en": "Creating",
+   "title": "اسم ونوع بروتوكول",
+   "title_en": "A name and a protocol type",
+   "items": [
+    "أمر واحد ينشئ الواجهة",
+    "ونوع البروتوكول HTTP",
+    "واحفظ المعرّف من الاستجابة"
+   ],
+   "narration": "أمر واحد ينشئ الواجهة بالاسم ونوع البروتوكول HTTP، وتتضمن الاستجابة الحقول التي ستحتاجها في كل أمر لاحق: معرّف الواجهة، ونقطة النهاية، وتعبير اختيار المسار. فاحفظ المعرّف، فمن دونه لن تكمل الخطوة التالية.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--creating-an-http-api-p03",
+   "kicker": "المرحلة",
+   "kicker_en": "The stage",
+   "title": "المرحلة الافتراضية",
+   "title_en": "The default stage",
+   "items": [
+    "الإنشاء السريع ينشئ مرحلة",
+    "والبناء اليدوي لا",
+    "فأنشئها بنفسك"
+   ],
+   "narration": "عندما تنشئ واجهة HTTP من لوحة التحكم أو بالإنشاء السريع، تنشئ الخدمة مرحلة افتراضية تلقائيًا. وعندما تبني الواجهة خطوة بخطوة من سطر الأوامر، كما نفعل هنا، فلا تُنشأ المرحلة تلقائيًا، وعليك إنشاءها، وإلا لم يكن للواجهة عنوان تنشر عليه.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--creating-an-http-api-p04",
+   "kicker": "التحقّق",
+   "kicker_en": "Checking",
+   "title": "اختصار وأمر تحقّق",
+   "title_en": "A shortcut and a check",
+   "items": [
+    "علم الهدف يختصر الخطوتين",
+    "والتحقق بأمر واحد",
+    "والحذف يزيل كل شيء"
+   ],
+   "narration": "إن كانت لديك دالة بالفعل وتريد تخطّي خطوتَي التكامل والمسار، فثمة علم ينشئ كل شيء بأمر واحد. وتحقّق من الواجهة في أي وقت بأمر يقرأ إعداداتها، أو بأمر يسرد الواجهات لتعرف أيّها الصحيحة. وإن أردت البدء من جديد، فحذف الواجهة يزيل كل مساراتها وتكاملاتها معها.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--creating-an-http-api-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ربط API Gateway بـ Lambda",
+   "title_en": "Connecting API Gateway to Lambda",
+   "title_px": 88,
+   "byline": "القسم التالي · ربط API Gateway بـ Lambda",
+   "url": "/book/kinney/aws/connecting-api-gateway-to-lambda/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى ربط API Gateway بـ Lambda.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

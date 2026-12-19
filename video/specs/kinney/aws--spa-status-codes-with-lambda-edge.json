@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--spa-status-codes-with-lambda-edge",
+ "book": "kinney",
+ "title": "SPA Status Codes with Lambda@Edge (رموز حالة تطبيقات SPA باستخدام Lambda@Edge)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--spa-status-codes-with-lambda-edge.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--spa-status-codes-with-lambda-edge-p01",
+   "kicker": "كل مسار يعيد 200",
+   "kicker_en": "Every path returns 200",
+   "title": "إعادة الكتابة تنجح والرمز يكذب",
+   "title_en": "The rewrite works, the status lies",
+   "items": [
+    "إعادة الكتابة ترسل المسارات إلى الفهرس",
+    "والصفحة تعرض «غير موجود»",
+    "لكن الاستجابة تقول إن كل شيء بخير"
+   ],
+   "narration": "دالة إعادة الكتابة ترسل كل مسار غير ملفي إلى ملف الفهرس، فيعمل التطبيق عند التحديث على أي عنوان. لكنها تعيد رمز 200 لكل مسار: العنوان الصحيح، والمسار المزيّف، ومسار إداري لا وجود له. والواجهة تعرض صفحة «غير موجود» للمسارات المجهولة، بينما تقول استجابة HTTP إن كل شيء على ما يرام.",
+   "duration": 22.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--spa-status-codes-with-lambda-edge-p02",
+   "kicker": "لماذا يهم في الإنتاج",
+   "kicker_en": "Why it matters in production",
+   "title": "الزاحفة تقرأ الرمز لا الشكل",
+   "title_en": "The crawler reads the code, not the page",
+   "items": [
+    "الزاحفات تعتمد رمز الحالة",
+    "ومسار نفايات قد يُفهرس",
+    "والمراقبة لا تفرّق بين حقيقي وروبوت"
+   ],
+   "narration": "هذا يهمّ في الإنتاج لأن الزاحفات تقرأ رمز الحالة لا المحتوى المرئي، فرمز 200 على مسار نفايات قد يُفهرس. وأدوات المراقبة لا تفرّق بين حركة حقيقية وروبوتات تضرب عناوين عشوائية، وسجلاتك تصير عديمة الفائدة عند تعقّب رابط معطوب أو سلسلة إعادة توجيه.",
+   "duration": 19.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--spa-status-codes-with-lambda-edge-p03",
+   "kicker": "المعمارية",
+   "kicker_en": "The architecture",
+   "title": "دالتان على الحافة",
+   "title_en": "Two functions at the edge",
+   "items": [
+    "الأولى تحفظ العنوان الأصلي في ترويسة",
+    "والثانية تقرأه وتطابق الأنماط",
+    "وإلا تضبط الرمز على 404"
+   ],
+   "narration": "الإصلاح دالتان تعملان معًا: دالة CloudFront في حدث الطلب تحفظ العنوان الأصلي في ترويسة مخصصة ثم تعيد الكتابة إلى ملف الفهرس، ودالة Lambda@Edge في حدث الاستجابة تقرأ الترويسة وتطابق العنوان مقابل أنماط مساراتك المعروفة، وتضبط الرمز على 404 لما لا يطابق، مع تقديم HTML نفسه.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--spa-status-codes-with-lambda-edge-p04",
+   "kicker": "لماذا Lambda@Edge",
+   "kicker_en": "Why Lambda@Edge",
+   "title": "مطابقة أعقد من سطر",
+   "title_en": "Matching bigger than one line",
+   "items": [
+    "أنماط معقدة أو بيان بناء",
+    "ووقت تشغيل Node كامل",
+    "وجسم الاستجابة لا يتغير"
+   ],
+   "narration": "اخترنا Lambda@Edge لا CloudFront Function لأن المطابقة قد تكون معقدة، أو تُحمَّل من بيان بناء، أو تحتاج وقت تشغيل Node كاملًا. ولاحظ ثلاثة تفاصيل: جسم الاستجابة لا يتغير، والرمز نصّ لا رقم، وطلبات الملفات الثابتة تتجاوز الفحص لأن الترويسة لا تكون مضبوطة لها.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--spa-status-codes-with-lambda-edge-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حالات الاستخدام الشائعة",
+   "title_en": "Common Use Cases",
+   "title_px": 88,
+   "byline": "القسم التالي · حالات الاستخدام الشائعة",
+   "url": "/book/kinney/aws/edge-function-use-cases/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: حالات الاستخدام الشائعة، أي أين تصير هذه الدوال جزءًا من معمارية أكبر.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

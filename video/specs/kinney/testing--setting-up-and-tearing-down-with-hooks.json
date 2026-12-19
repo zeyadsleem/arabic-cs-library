@@ -1,0 +1,90 @@
+{
+ "id": "kinney/testing--setting-up-and-tearing-down-with-hooks",
+ "book": "kinney",
+ "title": "Before and After Hooks (خطّافات قبل وبعد)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--setting-up-and-tearing-down-with-hooks.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--setting-up-and-tearing-down-with-hooks-p01",
+   "kicker": "الأربعة",
+   "kicker_en": "The four",
+   "title": "خطّافان قبله وبعده",
+   "title_en": "Hooks before and after",
+   "items": [
+    "واحد قبل الكل وبعده",
+    "وواحد قبل كل اختبار وبعده",
+    "فكل مرحلة لها موضعها"
+   ],
+   "narration": "الخطّافات دوال تعمل في مراحل محدّدة من دورة حياة اختباراتك، وأربعة منها تكفي: واحد قبل كل الاختبارات في المجموعة وبعده، وواحد قبل كل اختبار وبعده. والفرق بين الاثنين هو أكثر ما يُخطئ فيه المبتدئ.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--setting-up-and-tearing-down-with-hooks-p02",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "مرة أو في كل مرة",
+   "title_en": "Once or every time",
+   "items": [
+    "قبل الكل يجهّز مرة",
+    "وقبل كل اختبار يعيد الضبط",
+    "فاختر بحسب الكلفة"
+   ],
+   "narration": "الفرق عملي لا شكلي: ما يجهّزه الخطّاف الأول مرة واحدة للجميع، وما يعيد ضبطه الثاني قبل كل اختبار. فما يكلّف كثيرًا يذهب إلى الأول، وما يجب أن يكون نظيفًا في كل حالة يذهب إلى الثاني، وإلا حملت الاختبارات أثر بعضها.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--setting-up-and-tearing-down-with-hooks-p03",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "عزل وتقليل تكرار",
+   "title_en": "Isolation and less repetition",
+   "items": [
+    "بيئة تُجهَّز وتُنظَّف",
+    "وشيفرة مشتركة في مكان",
+    "واختبار يقرأ تحقّقاته"
+   ],
+   "narration": "الفائدة ثلاثة أشياء: أن تُجهَّز البيئة قبل الاختبارات وتُنظَّف بعدها، وأن تعيش شيفرة التهيئة المشتركة في مكان واحد، وأن يبقى الاختبار مركّزًا على تحقّقاته لا على تفاصيل الإعداد. والعزل هو أهمها، فبدونه تصير النتائج تابعة للترتيب.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--setting-up-and-tearing-down-with-hooks-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمرين",
+   "title_en": "Exercise",
+   "title_px": 88,
+   "byline": "القسم التالي · تمرين",
+   "url": "/book/kinney/testing/vitests-hooks-exercise/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تمرين.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

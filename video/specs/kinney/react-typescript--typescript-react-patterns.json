@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-typescript--typescript-react-patterns",
+ "book": "kinney",
+ "title": "React-Specific TypeScript Patterns (أنماط React الخاصة بـ TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "React-Specific TypeScript Patterns",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-react-patterns.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-patterns-p01",
+   "kicker": "المقدمة",
+   "kicker_en": "The point",
+   "title": "أنماط تصنع التجربة",
+   "title_en": "Patterns that make the experience",
+   "items": [
+    "اللغتان تعملان معًا",
+    "لكن أنماطًا محدّدة تصنع التجربة أو تكسرها",
+    "فهي ما يجب إتقانه"
+   ],
+   "narration": "اللغتان خُلقتا لبعضهما، لكن هناك أنماطًا واصطلاحات محدّدة يمكن أن تصنع تجربة التطوير أو تكسرها. وهذا الدرس يغطّي الأنماط الأساسية التي يجب إتقانها. والقيمة أن معظم الشكوى من الأنواع ليست من اللغة بل من نمط خاطئ متوارث: تصريح زائد أو قديم، يُصلَح بتغيير عادة لا بتعلّم جديد.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-patterns-p02",
+   "kicker": "المكوّنات",
+   "kicker_en": "Components",
+   "title": "تصريح أبسط بلا غلاف",
+   "title_en": "A simpler annotation, no wrapper",
+   "code": "// ✅ plain function with typed props\nfunction UserCard({ user }: { user: User }) {\n  return <div>{user.name}</div>;\n}\n\n// works, but often unnecessary\nconst UserCard: React.FC<{ user: User }> = ({ user }) => { /* ... */ };",
+   "code_caption": "دالة عادية وخصائص",
+   "narration": "النسخة الحديثة تتبنّى نمطًا أبسط: دالة عادية بخصائص مكتوبة، بلا غلاف نوعي حولها. والغلاف القديم يعمل لكنه كثيرًا ما يكون زائدًا، ويضيف قيودًا لا تريدها. والقاعدة أن تكتب أبسط ما يعبّر عن الشكل: كل طبقة نوعية زائدة تُقرأ وتُصان مقابل فائدة لا تظهر. والتبسيط هنا يقلّل الشيفرة ويحسّن الاستنتاج معًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-patterns-p03",
+   "kicker": "المرجع",
+   "kicker_en": "Refs",
+   "title": "المرجع يعمل بلا حشو",
+   "title_en": "Refs work without ceremony",
+   "code": "function TextInput() {\n  const inputRef = useRef<HTMLInputElement>(null);\n  const focusInput = () => inputRef.current?.focus();\n  return <input ref={inputRef} type=\"text\" />;\n}",
+   "code_caption": "مرجع مكتوب النوع بلا غلاف",
+   "narration": "المراجع صارت تعمل بلا حشو: تكتب نوعها، والمترجم يعرف أن القيمة قد تكون غائبة، فتحتاج فحصًا عند الاستخدام. وهذا يظهر في الشيفرة كسؤال قبل الاستخدام لا كخطأ. والقاعدة أن تكتب نوع المرجع صراحةً لأن الاستنتاج من القيمة الابتدائية لا يعطي النوع الصحيح. ومن يتركه يستنتج نوعًا خاطئًا لا يقبل العنصر.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-patterns-p04",
+   "kicker": "الاستنتاج",
+   "kicker_en": "Inference",
+   "title": "اترك المترجم يعمل",
+   "title_en": "Let the compiler infer",
+   "items": [
+    "لا تكتب ما يستنتجه المترجم",
+    "فالتصريح الزائد يُصان بلا فائدة",
+    "ويُخفي التغيير الحقيقي"
+   ],
+   "narration": "القاعدة العامة في هذه الأنماط أن تترك المترجم يستنتج ما يستنتجه: القيم العائدة من الدوال، وأنواع المتغيّرات المحلية، وما تعيده الخصائص. والتصريح الزائد يكلّف صيانة ويُخفي التغيير الحقيقي بين سطور لا معنى لها. والقاعدة أن تصرّح عند الحدود: الخصائص والقيم العائدة من الواجهات، لا في كل سطر داخلي.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-react-patterns-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البرمجة على مستوى الأنواع",
+   "title_en": "Type-Level Programming",
+   "title_px": 88,
+   "byline": "القسم التالي · البرمجة على مستوى الأنواع",
+   "url": "/book/kinney/react-typescript/typescript-type-level-programming/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى البرمجة على مستوى الأنواع، انتقل إلى البرمجة على مستوى الأنواع.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

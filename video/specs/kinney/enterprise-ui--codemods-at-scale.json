@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--codemods-at-scale",
+ "book": "kinney",
+ "title": "Codemods at Scale (Codemods على نطاق واسع)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--codemods-at-scale.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--codemods-at-scale-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "ألفا ملف لا تحتمل بحثًا واستبدالًا",
+   "title_en": "Two thousand files defeat search and replace",
+   "items": [
+    "إعادة تسمية عبر ألفي ملف",
+    "والبحث والاستبدال يخطئ",
+    "لأنه لا يعرف الشيفرة"
+   ],
+   "narration": "إن احتجت يومًا إلى إعادة تسمية استيراد عبر ألفي ملف فحدسك الأول البحث والاستبدال. وهو يعمل في الحالة السهلة وينكسر في الحقيقية، لأنه يرى نصًا لا شيفرة: يطابق داخل النصوص والتعليقات، ويخطئ في التسميات المتشابهة، ولا يميّز النداء من التعريف.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--codemods-at-scale-p02",
+   "kicker": "الخط",
+   "kicker_en": "The pipeline",
+   "title": "حلّل واعثر وحوّل واطبع",
+   "title_en": "Parse, find, transform, print",
+   "items": [
+    "الشيفرة تُحلَّل إلى شجرة",
+    "والتحويل يعمل على العقد",
+    "ثم تُطبع شيفرة جديدة"
+   ],
+   "narration": "يتبع كل تحويل آلي الخط نفسه: تُحلَّل الشيفرة إلى شجرة صياغة مجرّدة، ثم يعثر التحويل على العقد التي تهمّه ويحوّلها، ثم تُطبع الشجرة شيفرة جديدة. ولهذا لا ينكسر على النصوص ولا على التعليقات، لأن التحويل يعمل على البنية لا على الحروف.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--codemods-at-scale-p03",
+   "kicker": "الأدوات",
+   "kicker_en": "The tools",
+   "title": "صندوق أدوات للتحويل",
+   "title_en": "A toolbox for transforms",
+   "items": [
+    "أداة تلفّ المحلّل والطابع",
+    "وتحفظ التنسيق الأصلي",
+    "وغيرها واجهة أصيلة للأنواع"
+   ],
+   "narration": "أشهر أدوات هذا العمل في منظومة JavaScript صندوق يلفّ محلّلًا وطابعًا يحفظ التنسيق الأصلي، فتكتب تحويلًا قصيرًا وتشغّله على آلاف الملفات. وثمة بديل يعمل بواجهة أصيلة على شجرة الأنواع، وهو أنسب حين يكون مشروعك مكتوبًا بالأنواع ويحتاج التحويل إلى معرفة أنواع حقيقية لا مجرّد صياغة.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--codemods-at-scale-p04",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "دالة من نص إلى نص",
+   "title_en": "A function from text to text",
+   "items": [
+    "اكتب مدخلًا وتحقّق من المخرَج",
+    "وشغّله على فرع أولًا",
+    "واحذفه بعد أن ينتهي دوره"
+   ],
+   "narration": "التحويل دالة من نص إلى نص، وهذا يجعل اختباره مباشرًا: اكتب مدخلًا، شغّل التحويل، وتحقق من المخرَج المتوقع. وفي المؤسسات ليست هذه الأدوات بدعة ترحيل بل جزء من سير العمل: تُدخل مكتبة داخلية تغييرًا كاسرًا، فيُشحن تحويل معها. والقاعدة أن تستحق العناء حين يكون التحويل ميكانيكيًا ومتكرّرًا وقابلًا للاختبار، وأن يُحذف بعد أن ينتهي دوره.",
+   "duration": 28.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--codemods-at-scale-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 9: شجرة الخنّاق التينيّ وأدوات التحويل البرمجي",
+   "title_en": "Exercise 9: Strangler Fig & Codemods",
+   "title_px": 88,
+   "byline": "القسم التالي · التمرين 9: شجرة الخنّاق التينيّ وأدوات التحويل البرمجي",
+   "url": "/book/kinney/enterprise-ui/strangler-fig-and-codemods-exercise/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التمرين 9: شجرة الخنّاق التينيّ وأدوات التحويل البرمجي.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

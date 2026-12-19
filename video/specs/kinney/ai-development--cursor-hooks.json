@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development--cursor-hooks",
+ "book": "kinney",
+ "title": "Cursor Hooks (خطّافات Cursor)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-hooks.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-hooks-p01",
+   "kicker": "الغرض",
+   "kicker_en": "Purpose",
+   "title": "حواجز صغيرة حتمية",
+   "title_en": "Small deterministic guardrails",
+   "items": [
+    "مراقبة حدث أو حقن إرشاد",
+    "أو حجب إجراء غير آمن",
+    "لا نظام تكامل داخل المحرّر"
+   ],
+   "narration": "تتيح خطّافات Cursor تشغيل منطق حول حلقة الوكيل: مراقبة الأحداث، أو حقن إرشاد، أو حجب إجراءات غير آمنة. وأستعملها لحواجز صغيرة حتمية، لا لإعادة تنفيذ نظام تكامل مستمر داخل المحرّر.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-hooks-p02",
+   "kicker": "المواضع",
+   "kicker_en": "Where they live",
+   "title": "خطّاف المشروع وخطّاف المستخدم",
+   "title_en": "Project hooks and user hooks",
+   "items": [
+    "خطّاف المشروع لفحوص أمان المستودع",
+    "وخطّاف المستخدم لتفضيلاتك",
+    "والسحابي يشغّل ما هو مدعوم"
+   ],
+   "narration": "يدعم Cursor خطّافات المشروع وخطّافات المستخدم، ويستطيع وكلاء السحابة تشغيل الخطّافات القائمة على الأوامر من ملف التهيئة عندما يكون نوع الخطّاف مدعومًا في البيئة السحابية. وخطّافات المشروع أفضل لفحوص أمان المستودع، وخطّافات المستخدم أفضل لتفضيلات سير العمل الشخصي.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-hooks-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "رمز الخروج يحجب",
+   "title_en": "The exit code blocks",
+   "items": [
+    "خطّافات أوامر وخطّافات طلبات",
+    "والرمز الثاني يحجب ويعيد السبب",
+    "وسجّل النشاط للتدقيق المحلي"
+   ],
+   "narration": "يدعم Cursor خطّافات الأوامر وخطّافات الطلبات. وخطّاف الأمر يستطيع تشغيل سكربت واستخدام رمز الخروج للتأثير في الوكيل: خطّاف يخرج بالرمز اثنين يحجب إجراء غير آمن قبل وقوعه ويعيد السبب إلى الوكيل. ومن الاستخدامات الجيدة حجب التعديل على الملفات المولَّدة، والتحذير حين يستهدف أمرٌ الإنتاج، وإضافة سياق خاص بالمستودع عند بداية الجلسة، وتسجيل نشاط الوكيل للتدقيق المحلي.",
+   "duration": 28.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-hooks-p04",
+   "kicker": "الحجم والأمان",
+   "kicker_en": "Size and safety",
+   "title": "السكربت يملك المنطق",
+   "title_en": "The script owns the logic",
+   "items": [
+    "خطّاف سريع ومقروء وسهل التعطيل",
+    "والحالة المعقّدة في سكربت مُودَع",
+    "والخطّاف شيفرة تُراجع بالشك"
+   ],
+   "narration": "ينبغي أن يكون الخطّاف سريعًا ومقروءًا وسهل التعطيل أثناء التشخيص. وإذا احتاج حالة معقّدة، فالأرجح أن موضعه سكربت مُودَع مع اختبارات: السكربت يملك المنطق، والخطّاف يملك نقطة التكامل. ولأن الخطّافات تشغّل شيفرة، راجعها بالشك نفسه الذي تطبّقه على سكربت بناء، فالخطّاف الخبيث أو المترهّل قد يسرّب أسرارًا أو يوافق على أوامر خطيرة أو يخفي حالات الفشل.",
+   "duration": 28.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--cursor-hooks-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "واجهة سطر أوامر Cursor",
+   "title_en": "Cursor Command Line Interface",
+   "title_px": 88,
+   "byline": "القسم التالي · واجهة سطر أوامر Cursor",
+   "url": "/book/kinney/ai-development/cursor-cli/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى واجهة سطر أوامر Cursor.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

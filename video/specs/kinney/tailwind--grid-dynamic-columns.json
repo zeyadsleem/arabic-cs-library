@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--grid-dynamic-columns",
+ "book": "kinney",
+ "title": "Dynamic Columns (الأعمدة الديناميكية)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--grid-dynamic-columns.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--grid-dynamic-columns-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "أعمدة تتبع الأب",
+   "title_en": "Columns that follow the parent",
+   "items": [
+    "شبكة داخل شبكة",
+    "تأخذ أعمدة أبيها",
+    "فتتحاذى الصفوف"
+   ],
+   "narration": "الشبكات الفرعية تتيح لشبكة داخل شبكة أن تأخذ أعمدة أبيها بدلًا من أن تعرّف أعمدة جديدة. والفائدة أن العناصر في الشبكة الداخلية تتحاذى مع الخارجية، وهو ما لا يحدث حين تعرّف كل شبكة أعمدة خاصة بها.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--grid-dynamic-columns-p02",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "محاذاة تنكسر",
+   "title_en": "Alignment that breaks",
+   "items": [
+    "شبكة متداخلة",
+    "بأعمدة مستقلّة",
+    "فتنزاح عن أبيها"
+   ],
+   "narration": "المشكلة التي تحلّها هذه الميزة أن الشبكة المتداخلة تنفصل عن أبيها: أعمدة مستقلة تعني أن الحدود لا تتطابق، فتبدو الصفحة مصنوعة من شبكتين لا واحدة. وهذا يظهر بوضوح حين تريد بطاقة داخل شبكة أن تحاذي جارتها.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--grid-dynamic-columns-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using it",
+   "title": "قل إنها فرعية",
+   "title_en": "Declare it sub",
+   "items": [
+    "أعلن الشبكة فرعية",
+    "وحدّد ما ترثه",
+    "فتأتي المحاذاة"
+   ],
+   "narration": "الاستخدام أن تعلن الشبكة الداخلية فرعية وتحدّد ما ترثه من الأب: الأعمدة أو الصفوف. وبهذا تصير المحاذاة نتيجة لا مجهودًا، لأن العنصر يعرف موضعه في شبكة أبيه بدلًا من أن يحسبه بنفسه.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--grid-dynamic-columns-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "تخطيط واحد متّسق",
+   "title_en": "One consistent layout",
+   "items": [
+    "حدود متطابقة",
+    "وقراءة أسهل",
+    "وتعديل في موضع واحد"
+   ],
+   "narration": "الأثر أن الصفحة تبدو شبكة واحدة: الحدود متطابقة، والقراءة أسهل، وتعديل الأعمدة في الأب يسري على ما تحته. وهذا ما يجعل التخطيط قابلًا للتعديل بعد أن يكبر، لأن كل شيء يتبع قاعدة واحدة لا حسابات متفرّقة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--grid-dynamic-columns-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أعداد الأعمدة التعسّفية",
+   "title_en": "Arbitrary Column Counts",
+   "title_px": 88,
+   "byline": "القسم التالي · أعداد الأعمدة التعسّفية",
+   "url": "/book/kinney/tailwind/grid-arbitrary-column-counts/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أعداد الأعمدة التعسّفية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development--cursor-automations",
+ "book": "kinney",
+ "title": "Cursor Automations (أتمتات Cursor)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Cursor Automations",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-automations.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-automations-p01",
+   "kicker": "الوظيفة",
+   "kicker_en": "What it is",
+   "title": "وكلاء السحابة على جدول",
+   "title_en": "Cloud agents on a schedule",
+   "items": [
+    "تشغّل الأتمتات وكلاء السحابة وفق جدول أو حدث",
+    "وتصلح للصيانة القابلة للتكرار",
+    "وتخطر حين يكون الطلب غامضًا"
+   ],
+   "narration": "تشغّل أتمتات Cursor وكلاء السحابة وفق جدول أو حدث، ويمكن أيضًا إنشاء الأتمتات من مهارة automate. وهي مفيدة للصيانة القابلة للتكرار: فحوص الاعتماديات، وفرز الاختبارات المتذبذبة، وتنقيح المشكلات، وجاهزية الإصدار، والتقارير المجدولة. وهي محفوفة بالمخاطر عندما يكون الطلب غامضًا أو تستطيع الأتمتة تغيير الشيفرة دون مسار مراجعة بشري.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-automations-p02",
+   "kicker": "المشغّل",
+   "kicker_en": "The trigger",
+   "title": "اختر الحدث الدقيق",
+   "title_en": "Choose the precise event",
+   "items": [
+    "جداول وخطافات ويب وأحداث تحكم بالإصدارات",
+    "Slack و Linear و Sentry و PagerDuty",
+    "فلا تجعل أتمتة تستقصي نظامًا يمكنه إرسال حدث دقيق"
+   ],
+   "narration": "يدعم Cursor مشغّلات من الجداول وخطافات الويب وأحداث التحكم بالإصدارات وأدوات مثل Slack و Linear و Sentry و PagerDuty. ويمكن أن تتضمن مشغّلات GitHub تعليقات المشكلات وتعليقات مراجعة طلبات السحب والمراجعات المرسلة وتحديثات خيوط المراجعة وتشغيلات سير العمل. اختر المشغّل الذي يطابق سير العمل، ولا تجعل أتمتة تستقصي نظامًا يمكنه إرسال حدث دقيق.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-automations-p03",
+   "kicker": "العقد",
+   "kicker_en": "The contract",
+   "title": "كل طلب أتمتة عقد",
+   "title_en": "Every automation is a contract",
+   "code": "When a workflow run fails on the main branch, inspect the failing job logs and\nopen a pull request only if the fix is confined to test configuration. Run\nbun run lint and the failing test command. If the failure is product code or\nrequires a dependency change, report the diagnosis without editing files.",
+   "code_caption": "طلب يحدّد ما يُقرأ وما يُغيَّر وما يُعدّ محجوبًا",
+   "narration": "ينبغي أن يتضمن كل طلب أتمتة ما يجوز له قراءته، وما يجوز له تغييره، وأوامر التحقق التي يجب أن يشغّلها، وهل يجوز له إنشاء طلب سحب، وما الذي يُعدّ محجوبًا، وأين يبلّغ بالنتائج. والمثال الذي على الشاشة يفعل ذلك كله: يقرأ سجلات المهمة الفاشلة، ولا يفتح طلب سحب إلا إذا كان الإصلاح محصورًا في تهيئة الاختبارات.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-automations-p04",
+   "kicker": "المراجعة",
+   "kicker_en": "Review",
+   "title": "راجع التشغيلات الأولى",
+   "title_en": "Review the first runs",
+   "items": [
+    "عامل التشغيلات الأولى كاختبارات إنتاج",
+    "واقرأ الفرع وطلب السحب والسجلات",
+    "وأحكم الطلب حين يفعل شيئًا مسموحًا وغير مفيد"
+   ],
+   "narration": "عامل التشغيلات القليلة الأولى للأتمتة كاختبارات إنتاج: اقرأ الفرع وطلب السحب والسجلات والتعليقات. وأحكم الطلب عندما تفعل الأتمتة شيئًا مسموحًا تقنيًا لكنه غير مفيد تشغيليًا. واستخدم ملكية الفريق لسير العمل الذي يؤثر في مستودعات مشتركة، فالأتمتة الخاصة التي تفتح طلبات سحب على مستودع فريق يصعب تدقيقها.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-cursor-automations-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Bugbot والمراجعة الأمنية",
+   "title_en": "Bugbot and Security Review",
+   "title_px": 88,
+   "byline": "القسم التالي · Bugbot والمراجعة الأمنية",
+   "url": "/book/kinney/ai-development/cursor-bugbot-and-security-review/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مراجعة الشيفرة الآلية والأمنية: Bugbot والمراجعة الأمنية.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

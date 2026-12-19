@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--render-props-and-hoc-alternatives",
+ "book": "kinney",
+ "title": "Render Props and HOC Alternatives (خصائص التصيير وبدائل المكوّنات ذات الرتبة العليا)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Render Props and HOC Alternatives",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--render-props-and-hoc-alternatives.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-render-props-and-hoc-alternatives-p01",
+   "kicker": "التحوّل",
+   "kicker_en": "The shift",
+   "title": "نمط قديم يصير عبئًا",
+   "title_en": "An old pattern becomes a burden",
+   "items": [
+    "المكوّنات ذات الرتبة العليا كانت المفضّل",
+    "لكن أنواعها تصير كابوسًا",
+    "حين تمرّر خصائص عبر طبقات"
+   ],
+   "narration": "كانت المكوّنات ذات الرتبة العليا النمط المفضّل لمشاركة المنطق، لكن مع الأنواع قد تتحوّل إلى كابوس، خصوصًا حين تحتاج تمرير خصائص عبر طبقات. وهنا يأتي دور خصائص التصيير بنفس القدرة وأمان أفضل ودعم إكمال أنظف. والتحوّل ليس ذوقًا: هو نتيجة مباشرة لتكلفة الأنواع في النمط القديم.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-render-props-and-hoc-alternatives-p02",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "أنواع تُخفي ما تُمرِّر",
+   "title_en": "Types that hide what they pass",
+   "code": "function withAuth<P extends object>(Component: React.ComponentType<P & { user: User }>) {\n  return function AuthenticatedComponent(props: Omit<P, 'user'>) {\n    const user = useAuth();\n    if (!user) return <LoginForm />;\n    return <Component {...props} user={user} />;\n  };\n}",
+   "code_caption": "حقن خاصية واستبعادها",
+   "narration": "المكوّن ذو الرتبة العليا يحقن خاصية ويستبعدها من نوع ما يُطلب من المستخدم، فيعمل ذلك، لكن الإكمال التلقائي داخل المكوّن الملتفّ يفقد بعض ما يعرفه. وتتراكم الطبقات فتتراكم الأنواع المستبعدة، ويصير تصحيح نوع واحد عملية في ثلاثة ملفات. والكلفة تظهر عند الخطأ لا عند الكتابة، وهذا أسوأ ما في النمط.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-render-props-and-hoc-alternatives-p03",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "دالة تُمرَّر وتستقبل الحالة",
+   "title_en": "A function passed the state",
+   "code": "interface AuthProviderProps {\n  children: (props: AuthRenderProps) => React.ReactNode;\n  fallback?: React.ReactNode;\n}\n\n// children is a function; it receives what it needs",
+   "code_caption": "الأبناء دالة تستقبل",
+   "narration": "خصائص التصيير تنقلب على النمط: بدل تغليف المكوّن، يُمرَّر دالة تستقبل الحالة وتبني الواجهة. فالأنواع صريحة في موضع واحد، والإكمال التلقائي يعرف ما تستقبله الدالة. والتركيب يقع في مكان الاستخدام لا في غلاف خارجي. والقاعدة أن تختار هذا النمط حين تريد مشاركة منطق مع حرية في الشكل.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-render-props-and-hoc-alternatives-p04",
+   "kicker": "الخطّاف",
+   "kicker_en": "The hook",
+   "title": "البديل الحديث والأبسط",
+   "title_en": "The modern, simpler answer",
+   "code": "function useAuth() {\n  const [user, setUser] = useState<User | null>(null);\n  const [isLoading, setIsLoading] = useState(true);\n  // ...\n  return { user, isLoading, error };\n}",
+   "code_caption": "منطق في دالة تُستدعى",
+   "narration": "الخطّاف المخصّص هو البديل الحديث: المنطق في دالة تُستدعى داخل المكوّن، وتُعيد ما يحتاجه. فلا غلاف ولا دالة تُمرَّر، والأنواع تتبع القيمة المُعادة. وهذا هو الخيار الأول في معظم الحالات اليوم. وخصائص التصيير تبقى حين تحتاج التحكّم في مكان التركيب نفسه، لا حين تحتاج المنطق فقط.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-render-props-and-hoc-alternatives-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "useState مع TypeScript: الأساسيات",
+   "title_en": "useState with TypeScript: The Basics",
+   "title_px": 88,
+   "byline": "القسم التالي · useState مع TypeScript: الأساسيات",
+   "url": "/book/kinney/react-typescript/usestate-typescript-basics/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للبدء بأساسيات الحالة مع الأنواع، انتقل إلى useState مع TypeScript: الأساسيات.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

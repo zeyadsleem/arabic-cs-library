@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--attaching-an-ssl-certificate",
+ "book": "kinney",
+ "title": "Attaching an SSL Certificate (إرفاق شهادة SSL)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--attaching-an-ssl-certificate.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--attaching-an-ssl-certificate-p01",
+   "kicker": "الشرط",
+   "kicker_en": "The requirement",
+   "title": "الشهادة في المنطقة الأولى",
+   "title_en": "The certificate lives in us-east-1",
+   "items": [
+    "شهادة ACM يجب أن تكون هناك",
+    "وخدمة CloudFront عالمية",
+    "ولا يرى غير شهادات تلك المنطقة"
+   ],
+   "narration": "يستحق هذا التكرار لأنه يوقع الناس في كل مرة: شهادة ACM لديك يجب أن تكون في منطقة شرق الولايات المتحدة الأولى، فـ CloudFront خدمة عالمية ومستوى التحكم فيها يسكن هناك، ولا يرى إلا الشهادات الموجودة في تلك المنطقة. وشهادة في منطقة أخرى تُرجع خطأ شهادة غير صالحة.",
+   "duration": 24.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--attaching-an-ssl-certificate-p02",
+   "kicker": "التهيئة",
+   "kicker_en": "The config",
+   "title": "تغيير من ثلاثة أجزاء",
+   "title_en": "A three-part change",
+   "items": [
+    "قسم الشهادة في التهيئة",
+    "وقائمة الأسماء البديلة",
+    "وإعادة التوجيه إلى HTTPS"
+   ],
+   "narration": "إرفاق شهادة يتطلب تحديث تهيئة توزيعك وإضافة نطاقك المخصّص إلى قائمة الأسماء البديلة، وهذا تغيير من ثلاثة أجزاء: قسم الشهادة الذي كان يستخدم شهادة CloudFront الافتراضية، وقائمة الأسماء البديلة التي تحتاج CloudFront إلى معرفتها، والتأكد من أن سياسة بروتوكول المشاهد ما زالت إعادة توجيه إلى HTTPS.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--attaching-an-ssl-certificate-p03",
+   "kicker": "الإرسال",
+   "kicker_en": "Sending",
+   "title": "بصمة تُطابق التغيير",
+   "title_en": "An ETag that matches the change",
+   "items": [
+    "اجلب التهيئة وبصمتها",
+    "وعدّل الملف",
+    "وأرسل التحديث بالبصمة"
+   ],
+   "narration": "اجلب التهيئة الحالية وبصمتها، ثم عدّل الملف، ثم أرسل التحديث مع البصمة نفسها، فالتحديث بلا بصمة مطابقة يُرفض لأنه يعني أن أحدًا عدّل التوزيع بين القراءة والكتابة. والتغيير نفسه ممكن عبر حزمة SDK في شيفرة: اقرأ التهيئة، عدّل قسم الشهادة والأسماء، ثم أرسل التحديث.",
+   "duration": 22.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--attaching-an-ssl-certificate-p04",
+   "kicker": "التحقّق",
+   "kicker_en": "Verifying",
+   "title": "الشهادة ظاهرة والباقي DNS",
+   "title_en": "The certificate shows; DNS is the rest",
+   "items": [
+    "افحص الشهادة من الطلب",
+    "وأنشئ سجلات التوجيه بعدها",
+    "والخطأ الأشهر منطقة خاطئة"
+   ],
+   "narration": "بعد النشر يمكنك التحقق من أن الشهادة مرفقة صحيحة بفحص استجابة الطلب أو بأداة تحليل الشهادة، ولو على نطاق التوزيع الافتراضي قبل تهيئة DNS. أما القطعة الأخيرة فهي سجلات التوجيه التي تشير بنطاقك إلى التوزيع، وإلى أن تُنشأ يبقى موقعك متاحًا على نطاق التوزيع. والخطأ الأشهر أن الشهادة في منطقة خاطئة أو أن النطاق غير موجود في قائمة الأسماء البديلة.",
+   "duration": 30.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--attaching-an-ssl-certificate-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سجلات Alias مقابل سجلات CNAME",
+   "title_en": "Alias Records vs. CNAME Records",
+   "title_px": 88,
+   "byline": "القسم التالي · سجلات Alias مقابل سجلات CNAME",
+   "url": "/book/kinney/aws/alias-records-vs-cname-records/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى سجلات Alias مقابل سجلات CNAME.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

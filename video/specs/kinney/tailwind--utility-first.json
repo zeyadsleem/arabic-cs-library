@@ -1,0 +1,103 @@
+{
+ "id": "kinney/tailwind--utility-first",
+ "book": "kinney",
+ "title": "Utility-First CSS (CSS القائم على الأدوات المساعدة)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Utility-First CSS",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--utility-first.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-utility-first-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "زرّ بلا شكل",
+   "title_en": "A button with no shape",
+   "items": [
+    "الإطار يزيل أنماط المتصفّح المدمجة",
+    "فيبدو الزرّ نصًّا تقريبًا",
+    "ومن هنا تبدأ الإضافة"
+   ],
+   "narration": "الزرّ في البداية عارٍ تقريبًا، لأن الإطار يزيل معظم أنماط المتصفّح المدمجة في مرحلة تهيئة. والقاعدة أن يُقرأ هذا كبداية محايدة لا كنقص، لأنك تحصل على ما تكتبه لا على ما ورثته. والنتيجة أن الشكل قرار لا مصادفة. والاتساق بين المتصفّحات يصير مضمونًا. والتفصيل يفسّر لماذا تبدو الصفحة الأولى مختلفة عمّا اعتدته. والفهم يمنع الحيرة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-utility-first-p02",
+   "kicker": "الأدوات",
+   "kicker_en": "The utilities",
+   "title": "صنف لكل غرض",
+   "title_en": "One class per purpose",
+   "code": "<button class=\"bg-blue-600 px-3 py-2 text-white\">Button</button>",
+   "code_caption": "خلفية وحشو ولون نصّ",
+   "narration": "الإضافة تكون بأصناف صغيرة أحادية الغرض تُطبَّق مباشرة على العنصر بدل الأصناف الدلالية أو المعرّفات. وكل صنف يفعل شيئًا واحدًا: هامش أو حشو أو محاذاة أو لون. والقاعدة أن يُكتب ما تريده على العنصر نفسه، لأن القراءة تصير في موضع واحد. والنتيجة نمذجة سريعة بلا تنقّل بين ملفات. والتعديل يصير محليًا. والوضوح يتبع من قرب التعريف من الاستخدام.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-utility-first-p03",
+   "kicker": "المزايا",
+   "kicker_en": "The upsides",
+   "title": "سرعة ووضوح وثبات",
+   "title_en": "Speed, clarity, stability",
+   "items": [
+    "تصميم مباشر بلا تنقّل",
+    "وأنماط لا تُترك بلا استخدام",
+    "وتغيير بلا خوف من أثر بعيد"
+   ],
+   "narration": "المزايا ثلاث: نمذجة سريعة داخل الشيفرة بلا تنقّل بين ملفات، وأنماط لا تُترك بلا استخدام لأن كل صنف مكتوب يُستخدم، وتغيير آمن لأن أثره محصور في العنصر. والقاعدة أن تُقرأ السرعة كنتيجة للقرب لا للاختصار. والنتيجة ملفات أنماط أصغر. والقراءة تصير من الشيفرة نفسها. والثبات يأتي من أن لا شيء يتغيّر في مكان آخر. والمقارنة تُظهر الفرق.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-utility-first-p04",
+   "kicker": "الانتقادات",
+   "kicker_en": "The criticisms",
+   "title": "وضوح الشيفرة والتكرار",
+   "title_en": "Markup noise and repetition",
+   "items": [
+    "سطور طويلة داخل العنصر",
+    "وتكرار نفس المجموعة",
+    "والحلّ استخراج مكوّن لا صنف"
+   ],
+   "narration": "الانتقادات معروفة: سطور طويلة داخل العنصر، وتكرار المجموعة نفسها في مواضع كثيرة. والقاعدة أن يُحلّ التكرار باستخراج مكوّن أو خريطة أصناف لا بصنف دلالي جديد، لأن إعادة الأنماط إلى ملف خارجي تُعيد المشكلة القديمة. والنتيجة أن التكرار يبقى في الشيفرة لا في الأنماط. والقراءة تتحسّن عند استخراج المكوّن. والانتقاد صحيح وحلّه في المستوى الأعلى. والفهم يمنع الحلول الخاطئة.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-utility-first-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عملية البناء وتكامل الأدوات",
+   "title_en": "Build Process & Tooling Integration",
+   "title_px": 88,
+   "byline": "القسم التالي · عملية البناء وتكامل الأدوات",
+   "url": "/book/kinney/tailwind/build-process-and-tooling/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي عملية البناء وتكامل الأدوات: عملية البناء وتكامل الأدوات.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

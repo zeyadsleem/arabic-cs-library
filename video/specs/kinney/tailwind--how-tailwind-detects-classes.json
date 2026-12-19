@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--how-tailwind-detects-classes",
+ "book": "kinney",
+ "title": "How Tailwind Detects Classes (كيف يكتشف Tailwind الأصناف)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "How Tailwind Detects Classes",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--how-tailwind-detects-classes.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-how-tailwind-detects-classes-p01",
+   "kicker": "الطريقة",
+   "kicker_en": "The method",
+   "title": "نصّ لا شيفرة",
+   "title_en": "Text, not code",
+   "items": [
+    "الأداة تفحص الملفات كنصّ عادي",
+    "وتبحث عن رموز تشبه أسماء الأصناف",
+    "وتولّد ما تعرفه فقط"
+   ],
+   "narration": "الأداة تفحص مشروعك بحثًا عن أسماء الأدوات لتولّد أقلّ CSS ممكن، وهي تتعامل مع الملفات كنصّ عادي دون تحليل شيفرة، وتبحث عن رموز تشبه أسماء الأصناف، وتولّد للأدوات المعروفة فقط. والقاعدة أن يُفهم أنها نصّية، لأن كل سلوكها يتبع ذلك. والنتيجة أن ما لا يشبه اسمًا لا يُولَّد. والفهم يفسّر الأخطاء الغريبة. والتصميم يتبع هذا القيد.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-how-tailwind-detects-classes-p02",
+   "kicker": "المستثنى",
+   "kicker_en": "What is skipped",
+   "title": "ما لا يُفحص",
+   "title_en": "What is not read",
+   "items": [
+    "ما يستثنيه ملف التجاهل",
+    "والملفات الثنائية",
+    "وملفات الأنماط وملفات الأقفال"
+   ],
+   "narration": "الفحص يستثني المعتاد: ما يستثنيه ملف التجاهل، والملفات الثنائية كالصور والفيديو والأرشيف، وملفات الأنماط، وملفات قفل مدير الحزم. والقاعدة أن يُعرف هذا قبل البحث عن صنف مفقود، لأن الملف الذي لا يُفحص لا يُنتج صنفًا. وملفات الأنماط مستثناة لأنها قد تحوي أسماء لا معنى لها هنا. والنتيجة أن التشخيص يبدأ من المسارات. والاستثناء ليس خطأً بل تصميم.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-how-tailwind-detects-classes-p03",
+   "kicker": "الديناميكي",
+   "kicker_en": "The dynamic",
+   "title": "اسم مبنيّ لا يُرى",
+   "title_en": "A built name is not seen",
+   "code": "<!-- will not work -->\n<div class=\"text-${color}-600\"></div>\n\n<!-- works: a complete, literal name -->\n<div class=\"text-red-600\"></div>",
+   "code_caption": "اسم كامل أو خريطة",
+   "narration": "أسماء الأصناف المبنية ديناميكيًا لا تُكتشف، لأن الأداة ترى نصًّا لا نتيجة تنفيذ. فالتعبير الذي يبني الاسم لا يظهر كاسم كامل في الملف. والقاعدة أن تُكتب الأسماء كاملة، وأن تُربط الخصائص بأسماء كاملة عبر خريطة بدل بنائها. والخريطة تجعل كل احتمال ظاهرًا في الملف. والنتيجة أن ما تراه في التطوير يظهر في الإنتاج. والفرق يظهر عند أول نشر. والخطأ شائع جدًا.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-how-tailwind-detects-classes-p04",
+   "kicker": "التسجيل",
+   "kicker_en": "Registration",
+   "title": "مصادر صريحة",
+   "title_en": "Explicit sources",
+   "code": "@import 'tailwindcss';\n@source '../node_modules/my-library/src/components';",
+   "code_caption": "مسارات تُضاف أو تُستثنى",
+   "narration": "يمكن تسجيل مصادر صريحة تُفحص إضافة إلى الافتراضي، أو استثناء مسار لا تريد فحصه. والقاعدة أن تُسجَّل المكتبات التي تحمل أصنافًا في شيفرتها، لأن مجلد الحزم مستثنى عادة. والاستثناء يفيد في الشيفرة القديمة التي لا تُستخدم. والنتيجة تحكّم دقيق في ما يُولَّد. والتسجيل يمنع أصنافًا مفقودة تظهر في الإنتاج فقط. والضبط مرة واحدة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-how-tailwind-detects-classes-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أفضل الممارسات",
+   "title_en": "Best Practices",
+   "title_px": 88,
+   "byline": "القسم التالي · أفضل الممارسات",
+   "url": "/book/kinney/tailwind/tailwind-best-practices/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أفضل الممارسات: أفضل الممارسات.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

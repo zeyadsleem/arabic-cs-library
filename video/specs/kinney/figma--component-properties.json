@@ -1,0 +1,103 @@
+{
+ "id": "kinney/figma--component-properties",
+ "book": "kinney",
+ "title": "Component Properties (خصائص المكوّن)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Component Properties",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--component-properties.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-component-properties-p01",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "أربعة أنواع من الخصائص",
+   "title_en": "Four kinds of properties",
+   "items": [
+    "المُبدّلات والمنطقية",
+    "وتبديل النسخة والنصية",
+    "كل واحدة تفتح بابًا للتخصيص"
+   ],
+   "narration": "للمكوّن أربعة أنواع من الخصائص: المُبدّلات، والمنطقية، وتبديل النسخة، والنصية. وكل نوع يجيب سؤالًا مختلفًا: أي شكل من أشكاله، وهل تظهر قطعة داخله، وأي مكوّن آخر يحلّ محلها، وما النص الذي يحمله. ومعرفة الأنواع تجعل تصميم المكوّن قرارًا واعيًا لا تجميعًا عشوائيًا لكل ما يمكن تغييره.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-component-properties-p02",
+   "kicker": "الفرق",
+   "kicker_en": "Difference",
+   "title": "خاصية تُمرَّر ومتغيّر يُخزَّن",
+   "title_en": "A property passed, a variable stored",
+   "items": [
+    "خاصية المكوّن تُمرَّر إلى مكوّن",
+    "وتُستخدم محليًا داخله",
+    "والمتغيّر مخزّن عالميًا"
+   ],
+   "narration": "من السهل الالتباس بين خصائص المكوّن والمتغيّرات. والفكرة المفيدة أن ترى خاصية المكوّن شيئًا تُمرّره إلى مكوّن وتستخدمه محليًا داخله، بينما المتغيّر قيمة مخزّنة عالميًا يقرأها كل من يشير إليها. فالأولى تخصيص لحظة الاستخدام، والثانية قرار نظام تصميم ينتشر على كل مكان. وخلط الاثنين يُنتج تعديلات لا تعرف من أين جاءت.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-component-properties-p03",
+   "kicker": "المنطقية",
+   "kicker_en": "Boolean",
+   "title": "خاصية تُظهر وتُخفي",
+   "title_en": "A property that shows and hides",
+   "code": "// start from Properties in the left panel\n// add a boolean property, e.g. 'showBadge'\n// bind the badge layer's visibility to it",
+   "code_caption": "شارة تظهر أو تختفي بخاصية",
+   "narration": "الخاصية المنطقية تُظهر عنصرًا أو تخفيه: تبدأ بإنشاء خاصية مكوّن منطقية من لوحة الخصائص في اليسار، ثم تربط ظهور طبقة داخل المكوّن بها. فتحصل على نسخة واحدة تحمل شكلين، بدل نسختين متشابهتين تختلفان في عنصر صغير. وكل خاصية تضيفها تقلّل عدد النسخ التي عليك صيانتها لاحقًا.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-component-properties-p04",
+   "kicker": "التبسيط",
+   "kicker_en": "Simplification",
+   "title": "نسخة واحدة بدل نسخ متشابهة",
+   "title_en": "One instance instead of lookalikes",
+   "items": [
+    "الخصائص النصية وتبديل النسخة",
+    "تغطي ما يختلف بين الاستخدامات",
+    "فتقلّ النسخ المكرّرة"
+   ],
+   "narration": "الخصائص النصية تغطي ما يختلف في الكلمات، وتبديل النسخة يغطي ما يختلف في مكوّن كامل داخل مكانه، والمُبدّلات تغطي ما يختلف في الشكل. وبتغطية هذه الفروق كلها في مكوّن واحد تصير النسخ المتشابهة قليلة وسهلة التحديث. وتبسيط النسخ هو المكسب الحقيقي: تعديل واحد يصل إلى كل مكان بدل عشرات.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-component-properties-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المُبدّلات",
+   "title_en": "Variants",
+   "title_px": 88,
+   "byline": "القسم التالي · المُبدّلات",
+   "url": "/book/kinney/figma/variants/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتعامل مع المُبدّلات بالتفصيل، انتقل إلى المُبدّلات.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

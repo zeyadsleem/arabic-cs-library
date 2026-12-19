@@ -1,0 +1,100 @@
+{
+ "id": "kinney/storybook--color-palette",
+ "book": "kinney",
+ "title": "Color Palette (لوحة الألوان)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Color Palette",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--color-palette.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-color-palette-p01",
+   "kicker": "الكتلة",
+   "kicker_en": "The block",
+   "title": "لوحة من بندين",
+   "title_en": "A palette from two items",
+   "code": "import { Meta, ColorPalette, ColorItem } from '@storybook/blocks';\n\n<Meta title=\"Colors\" />\n\n<ColorPalette>\n  <ColorItem\n    title=\"Brand\"\n    subtitle=\"Brand Colors\"\n    colors={{ Subtle: '#a5b4fc', Default: '#4f46e5' }}\n  />\n</ColorPalette>",
+   "code_caption": "عنوان ونعنوان وعيّنات",
+   "narration": "الكتلة توفّر لوحة ألوان جاهزة في ملف توثيق: عنصر لكل مجموعة، له عنوان ونعنوان وخريطة عيّنات. فالعنوان اسم المجموعة، والعيّنات أسماء وقيم. والقاعدة أن تُسمّى العيّنات بأسماء تُستخدم في الكود، لأن من يقرأ الصفحة سيسأل عن الاسم لا عن القيمة. والصفحة تصير مرجعًا بين المصمّم والمطوّر. والكتلة تُصيّر كل ذلك بلا تصميم إضافي.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-color-palette-p02",
+   "kicker": "القوة",
+   "kicker_en": "The power",
+   "title": "JSX كامل تحت يدك",
+   "title_en": "Full JSX at your disposal",
+   "items": [
+    "اللوحة تُكتب برمجيًا لا يدويًا",
+    "فتُولَّد من سمة المشروع",
+    "والقائمة تتبع المصدر تلقائيًا"
+   ],
+   "narration": "الأفضل من الكتلة البسيطة أن اللوحة تُصيَّر برمجيًا، لأن كامل قوة التعبير تحت تصرفك. فتُولَّد من سمة المشروع بدل كتابتها بندًا بندًا. والقاعدة أن تُشتق القوائم من مصدر واحد، لأن المكتوب يدويًا يبلى بعد أول تعديل. والاشتقاق يجعل صفحة التوثيق صالحة للاستخدام بعد شهر. وهذا هو الفرق بين صفحة تُكتب مرة وصفحة تبقى. والصيانة تصير صفرًا.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-color-palette-p03",
+   "kicker": "من السمة",
+   "kicker_en": "From the theme",
+   "title": "كل الألوان من مصدرها",
+   "title_en": "Every color from its source",
+   "code": "import colors from 'tailwindcss/colors';\n\n<ColorPalette>\n  {Object.entries(colors)\n    .filter(([, value]) => typeof value !== 'string')\n    .map(([name, value]) => (\n      <ColorItem key={name} title={name} colors={value} />\n    ))}\n</ColorPalette>;",
+   "code_caption": "مرور مع ترشيح",
+   "narration": "لجلب كل الألوان من السمة تمرّ على مدخلاتها، وتُرشّح ما ليس نصًّا، لأن بعض المدخلات قيمة واحدة لا مجموعة درجات. والقاعدة أن يُرشَّح الشكل قبل الرسم، لأن العنصر يتوقّع خريطة عيّنات. والترشيح يجعل الكود يعمل مع سمات مختلفة بلا تعديل. والنتيجة تختلف قليلًا بحسب تصنيف سمّتك، وهذا متوقّع. والفكرة أن الشكل واحد والمعطى متغيّر.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-color-palette-p04",
+   "kicker": "الدلالة",
+   "kicker_en": "Semantics",
+   "title": "قيم بمعنى لا بلون",
+   "title_en": "Values with meaning, not a hue",
+   "items": [
+    "الأساسي والمدمِّر والتحذير والنجاح",
+    "والمعلومات ودرجات الأسطح",
+    "فتغيير المعنى في موضع واحد"
+   ],
+   "narration": "استخدام قيم الألوان مباشرة يصير مشكلة بسرعة: لو أردت تغيير لون كل المسارات الملغاة فلا يمكنك تغييره في مكان واحد، بل تتعقّب كل موضع يستخدم اللون نفسه وتقيّم معناه. والقاعدة أن تُسمّى القيم بدلالاتها: أساسي، ومدمِّر، وتحذير، ونجاح، ومعلومات، ودرجات للأسطح. فتغيير المعنى يصير تعديلًا واحدًا في السمة. والدلالات تختلف بين المشاريع، لكن وجودها لا يختلف. والتسمية هنا قرار بنيوي.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-color-palette-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معرض الأيقونات",
+   "title_en": "Icon Gallery",
+   "title_px": 88,
+   "byline": "القسم التالي · معرض الأيقونات",
+   "url": "/book/kinney/storybook/icon-gallery/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي معرض الأيقونات: معرض الأيقونات.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

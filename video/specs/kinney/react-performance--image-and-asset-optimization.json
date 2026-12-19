@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--image-and-asset-optimization",
+ "book": "kinney",
+ "title": "Image & Asset Optimization for React (تحسين الصور والأصول لـ React)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--image-and-asset-optimization.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--image-and-asset-optimization-p01",
+   "kicker": "القاتل",
+   "kicker_en": "The killer",
+   "title": "صور تُحمَّل بلا حساب",
+   "title_en": "Images loaded blindly",
+   "items": [
+    "صورة رئيسية ثقيلة",
+    "ومصغّرات بحجمها الكامل",
+    "فتضيع المكاسب"
+   ],
+   "narration": "الصور قاتل الأداء الصامت في الويب: صورة الواجهة الرئيسية غالبًا ثقيلة، والمصغّرات تُحمَّل بحجمها الكامل ثم تُصغَّر في العرض. وهذا يعني أنك تنقل بيانات لا تُرى، وهذا أسوأ ما يمكن أن تفعله بشبكة مستخدمك.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--image-and-asset-optimization-p02",
+   "kicker": "الصيغة",
+   "kicker_en": "Format",
+   "title": "صيغة حديثة أولًا",
+   "title_en": "A modern format first",
+   "items": [
+    "صيغ حديثة أصغر",
+    "بجودة مقاربة",
+    "فابدأ منها لا من القديمة"
+   ],
+   "narration": "الخبر الجيد أن التحسين صار أقوى مما كان: الصيغ الحديثة تخفض حجم الملف بنسبة كبيرة بجودة مقاربة. والخطوة الأولى أن تنتقل إليها، ثم أن توفّر أحجامًا متعددة بدلًا من ملف واحد لكل الشاشات.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--image-and-asset-optimization-p03",
+   "kicker": "التحميل",
+   "kicker_en": "Loading",
+   "title": "حمّل عند الحاجة",
+   "title_en": "Load on demand",
+   "items": [
+    "أجّل ما هو أسفل الصفحة",
+    "وحدّد أبعاد الصورة",
+    "فلا تقفز الصفحة"
+   ],
+   "narration": "ثم يأتي التحميل: أجّل ما هو خارج الشاشة، وحدّد أبعاد الصورة قبل تحميلها حتى لا تقفز الصفحة أثناء التحميل. والقفز ليس مشكلة جمالية فقط، بل يجعل المستخدم ينقر على شيء غير الذي أراد.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--image-and-asset-optimization-p04",
+   "kicker": "القياس",
+   "kicker_en": "Measuring",
+   "title": "قس ما نُقل",
+   "title_en": "Measure what shipped",
+   "items": [
+    "اعرف حجم ما يُحمَّل",
+    "وشبكة الهاتف",
+    "فالقرار من رقم"
+   ],
+   "narration": "الحدّ أن تقيس ما نُقل فعلًا: حجم ما تحمّله الصفحة، وكم يكلّف على شبكة الهاتف. فكثير من التحسينات تُقاس على شبكة المكتب ولا تُقاس على الشبكة التي يستخدمها أكثر مستخدميك، والفرق بينهما هو ما يقرّر إن كان تحسينك أفاد.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--image-and-asset-optimization-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تقنيات تحسين الصور المتقدمة",
+   "title_en": "Advanced Image Optimization Techniques",
+   "title_px": 88,
+   "byline": "القسم التالي · تقنيات تحسين الصور المتقدمة",
+   "url": "/book/kinney/react-performance/image-optimization-advanced/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تقنيات تحسين الصور المتقدمة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

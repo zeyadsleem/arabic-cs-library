@@ -1,0 +1,103 @@
+{
+ "id": "kinney/full-stack-typescript--input-validation-with-zod",
+ "book": "kinney",
+ "title": "Input Validation with Zod (التحقق من المدخلات باستخدام Zod)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Input Validation with Zod",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--input-validation-with-zod.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-input-validation-with-zod-p01",
+   "kicker": "النماذج",
+   "kicker_en": "Forms",
+   "title": "مخطط واحد يخدم الاثنين",
+   "title_en": "One schema serves both",
+   "code": "import { useForm } from 'react-hook-form';\nimport { zodResolver } from '@hookform/resolvers/zod';\n\nconst FormSchema = z.object({\n  username: z.string().min(3),\n  password: z.string().min(8),\n});\ntype FormData = z.infer<typeof FormSchema>;\n\nconst { register, handleSubmit, formState: { errors } } =\n  useForm<FormData>({ resolver: zodResolver(FormSchema) });",
+   "code_caption": "محلّل يربط المخطط بالنموذج",
+   "narration": "أحد الأساليب الشائعة أن تستخدم مكتبة النماذج مع مخططات التحقق: المكتبة تقدّم دعمًا رسميًا عبر محلّل يربط المخطط بالنموذج. فتكتب المخطط مرة، ويستعمله النموذج للتحقق من الحقول وللرسائل، ويستنتج منه نوع بيانات النموذج. وبهذا لا تفترق قواعد النموذج عن قواعد الخادم عند أول تعديل.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-input-validation-with-zod-p02",
+   "kicker": "الرسائل",
+   "kicker_en": "Messages",
+   "title": "الأخطاء حيث تُقرأ",
+   "title_en": "Errors where they are read",
+   "items": [
+    "كل حقل يحمل خطأه",
+    "والمكتبة تعيد التصيير عنك",
+    "فلا تكتب حالة لكل حقل"
+   ],
+   "narration": "المحلّل يوزّع أخطاء المخطط على الحقول، فيظهر خطأ كل حقل عنده لا في رسالة عامة أعلى النموذج. والمكتبة تعيد التصيير عند تغيّر الحالة نيابةً عنك، فلا تكتب حالة لكل حقل ولا ترتّب تحديثاتها. وهذا ما يجعل التحقق في الواجهة تجربةً لا مجرد رفض: المستخدم يعرف ما الذي أصلحه وما بقي.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-input-validation-with-zod-p03",
+   "kicker": "بلا مكتبة",
+   "kicker_en": "Without",
+   "title": "التحقق اليدوي ممكن",
+   "title_en": "Manual checking works too",
+   "items": [
+    "استدعِ التحقق الآمن عند الإرسال",
+    "واقرأ النجاح والخطأ",
+    "ثم اضبط الرسائل بنفسك"
+   ],
+   "narration": "حتى إن لم تستخدم مكتبة نماذج، يمكنك استخدام المخطط في الواجهة باستدعاء التحقق الآمن يدويًا عند الإرسال: تحتفظ بمدخلات النموذج في حالة المكوّن، وعند الإرسال تنفّذ التحقق فتحصل على نتيجة تحمل نجاحًا أو خطأ. فإن نجحت مضيت، وإن فشلت ضبطت الرسائل. لكنك تكتب الحالة وإعادة التصيير بنفسك، وهذا ما توفّره المكتبة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-input-validation-with-zod-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Boundaries",
+   "title": "نفس الحدود في كل مكان",
+   "title_en": "The same boundary everywhere",
+   "items": [
+    "التحقق في الواجهة لأجل التجربة",
+    "وفي الخادم لأجل السلامة",
+    "والمخطط المشترك يوحّد القاعدة"
+   ],
+   "narration": "التحقق في الواجهة يخدم التجربة، والتحقق في الخادم يحمي البيانات، والاثنان يحتاجان القاعدة نفسها. والمخطط المشترك هو ما يضمن ذلك: نفس القيد في النموذج ونفسه في الطلب. وحين تختلف القاعدتان يقع أسوأ ما يمكن: نموذج يقبل ما يرفضه الخادم، فيرى المستخدم رسالة خطأ لا يفهم مصدرها.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-input-validation-with-zod-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحقق بالأصناف وتحويل الكائنات",
+   "title_en": "Class Validator and Class Transformer",
+   "title_px": 88,
+   "byline": "القسم التالي · التحقق بالأصناف وتحويل الكائنات",
+   "url": "/book/kinney/full-stack-typescript/class-validator-class-transformer-express/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتحقق بالأصناف والتحويل، انتقل إلى التحقق بالأصناف وتحويل الكائنات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

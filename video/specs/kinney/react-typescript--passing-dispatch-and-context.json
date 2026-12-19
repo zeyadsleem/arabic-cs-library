@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--passing-dispatch-and-context",
+ "book": "kinney",
+ "title": "Passing Dispatch and Context (تمرير dispatch واستخدام Context)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--passing-dispatch-and-context.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--passing-dispatch-and-context-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "تمرير عبر الطبقات",
+   "title_en": "Passing down the layers",
+   "items": [
+    "دالة تنتقل نزولًا",
+    "عبر مكوّنات لا تستخدمها",
+    "فتتضخّم الخصائص"
+   ],
+   "narration": "تبدأ بريئًا: تمرّر دالة إرسال من المكوّن الرئيسي إلى مكوّن يحتاجها، فتصير بينهما طبقات لا تستخدمها لكنها تحملها. وهذا هو التمرير عبر الخصائص، ومشكلته أنه يجعل كل طبقة تعرف شيئًا لا يخصّها.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--passing-dispatch-and-context-p02",
+   "kicker": "التشخيص",
+   "kicker_en": "Diagnosis",
+   "title": "متى تعرف أنك تحتاجه",
+   "title_en": "When you know you need it",
+   "items": [
+    "وسيط في خصائص مكوّن",
+    "لا يستخدمه هو",
+    "فالطبقة زائدة"
+   ],
+   "narration": "العلامة واضحة: مكوّن يستقبل خاصية لا يستخدمها، بل يمرّرها لابنه. وحين تتكرّر هذه العلامة في طبقتين أو ثلاث، فالمشكلة ليست في المكوّنات بل في مكان الحالة، وقد حان وقت نقلها إلى سياق.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--passing-dispatch-and-context-p03",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "سياق مكتوب الأنواع",
+   "title_en": "A typed context",
+   "items": [
+    "سياق يحمل الحالة",
+    "والإرسال معها",
+    "بأنواع صريحة"
+   ],
+   "narration": "الحل أن تنقل الحالة والإرسال إلى سياق مكتوب الأنواع: يُنشأ مرة، ويستهلكه من يحتاجه بلا وسائط. والأنواع هي ما يجعل هذا آمنًا، فبدونها يصير السياق قيمة قد تكون غير معرّفة، وتتحوّل كل قراءة إلى فحص.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--passing-dispatch-and-context-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "طبقات لا تحمل شيئًا",
+   "title_en": "Layers that carry nothing",
+   "items": [
+    "المكوّنات الوسطى تتحرّر",
+    "والخصائص تعود لمعناها",
+    "فيسهل نقل المكوّن"
+   ],
+   "narration": "الأثر أن المكوّنات الوسطى تتحرّر من حمل ما لا يخصّها، وتعود الخصائص إلى معناها: ما يمرّ فيها هو ما تستخدمه فعلًا. وبهذا يصير نقل مكوّن إلى موضع آخر عملية بسيطة، لأن كل ما يحتاجه يجده في سياقه لا في سلسلة من الآباء.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--passing-dispatch-and-context-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع المكوّنات المركّبة والخانات",
+   "title_en": "Compound Components and Slots Typing",
+   "title_px": 88,
+   "byline": "القسم التالي · أنواع المكوّنات المركّبة والخانات",
+   "url": "/book/kinney/react-typescript/compound-components-and-slots-typing/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أنواع المكوّنات المركّبة والخانات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

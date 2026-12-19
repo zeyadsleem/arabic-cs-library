@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--certificate-renewal-and-us-east-1",
+ "book": "kinney",
+ "title": "Certificate Renewal and the us-east-1 Requirement (تجديد الشهادات وشرط us-east-1)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Certificate Renewal and the us-east-1 Requirement",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--certificate-renewal-and-us-east-1.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-certificate-renewal-and-us-east-1-p01",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "شهادة تنتهي في الثانية صباحًا",
+   "title_en": "A certificate that expires at 2am",
+   "items": [
+    "الشهادة الصالحة تؤدي عملها بهدوء",
+    "والمنتهية تُطلق تحذيرًا يملأ الصفحة",
+    "ولا تراجع رشيق فالمتصفح يحجب الاتصال"
+   ],
+   "narration": "انتهاء صلاحية الشهادة من المشكلات التي لا تبدو عاجلة حتى يتعطّل موقعك في الثانية صباحًا من يوم سبت. الشهادة الصالحة تؤدي عملها بهدوء، أما المنتهية فتُطلق تحذيرًا في المتصفح يملأ الصفحة ويقول لمستخدميك إن الموقع قد يحاول سرقة معلوماتهم. ولا يوجد تراجع رشيق، فالمتصفح يحجب الاتصال كليًّا.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-certificate-renewal-and-us-east-1-p02",
+   "kicker": "الجدول",
+   "kicker_en": "Timeline",
+   "title": "ثلاثة عشر شهرًا وستون يومًا",
+   "title_en": "Thirteen months, sixty days",
+   "items": [
+    "الشهادة العامة صالحة نحو ثلاثة عشر شهرًا",
+    "وقبل ستين يومًا من الانتهاء يبدأ التجديد",
+    "وطريقة التحقّق تحدّد كيف يجري"
+   ],
+   "narration": "شهادات الخدمة العامة صالحة نحو ثلاثة عشر شهرًا، أي ثلاث مئة وخمسة وتسعين يومًا. وبدءًا من ستين يومًا قبل الانتهاء تشرع الخدمة في محاولة تجديد الشهادة تلقائيًّا، وتعتمد العملية على طريقة التحقّق التي استخدمتها عند الطلب أصلًا. فمعرفة الجدول تعني أن تعطّلًا في التجديد يظهر قبل شهرين لا في ليلة العطلة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-certificate-renewal-and-us-east-1-p03",
+   "kicker": "المفتاح",
+   "kicker_en": "The key",
+   "title": "سجل التحقّق هو مفتاح التجديد",
+   "title_en": "The validation record is the key",
+   "items": [
+    "مع التحقّق عبر نظام الأسماء يُفحص السجل الأصلي",
+    "فإن بقي جدّدت الخدمة بنفس المعرّف",
+    "وأي توزيع يستخدم ذلك المعرّف يلتقط الجديد تلقائيًّا"
+   ],
+   "narration": "بالنسبة للشهادات المُتحقَّق منها عبر نظام الأسماء تفحص الخدمة هل سجل التحقّق الأصلي لا يزال موجودًا، فإن كان تحقّقت من النطاق وأصدرت شهادة مجدّدة تحمل المعرّف نفسه. وأي توزيع أو موازن تحميل يستخدم ذلك المعرّف يلتقط الشهادة المجدّدة تلقائيًّا بلا توقف ولا تدخّل يدوي. ولهذا يكون التحقّق عبر نظام الأسماء هو الافتراضي: السجل هو مفتاح التجديد، أزله ولن تستطيع إعادة التحقّق.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-certificate-renewal-and-us-east-1-p04",
+   "kicker": "التشخيص",
+   "kicker_en": "Diagnosis",
+   "title": "لا أجد شهادتي",
+   "title_en": "I cannot find my certificate",
+   "code": "aws acm list-certificates \\\n  --region us-east-1 \\\n  --output json \\\n  --query \"CertificateSummaryList[*].{Domain:DomainName,ARN:CertificateArn,Status:Status}\"",
+   "code_caption": "اسرد الشهادات في المنطقة التي يطلبها التوزيع",
+   "narration": "أشهر عطل في هذا الباب أن الشهادة موجودة لكن التوزيع لا يراها، والسبب غالبًا المنطقة: فخدمة توزيع المحتوى تطلب الشهادة من المنطقة الشمالية الشرقية وحدها، بينما الخدمات الأخرى تطلبها من منطقة المورد نفسه. فاسرد الشهادات في المنطقة الصحيحة أولًا، ثم اقرأ الحالة وأهلية التجديد وتاريخ الانتهاء قبل أن تبحث في مكان آخر.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-certificate-renewal-and-us-east-1-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إرفاق شهادة SSL",
+   "title_en": "Attaching an SSL Certificate",
+   "title_px": 88,
+   "byline": "القسم التالي · إرفاق شهادة SSL",
+   "url": "/book/kinney/aws/attaching-an-ssl-certificate/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إرفاق الشهادة بالتوزيع خطوةً خطوة: إرفاق شهادة SSL.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

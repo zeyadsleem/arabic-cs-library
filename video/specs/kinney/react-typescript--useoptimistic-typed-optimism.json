@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--useoptimistic-typed-optimism",
+ "book": "kinney",
+ "title": "useOptimistic and Typed Optimistic Updates (useOptimistic والتحديثات المتفائلة ذات الأنواع)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--useoptimistic-typed-optimism.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--useoptimistic-typed-optimism-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "أظهر النتيجة فورًا",
+   "title_en": "Show the result now",
+   "items": [
+    "أظهر ما تتوقّعه",
+    "قبل أن يجيب الخادم",
+    "ثم طابقه بالحقيقة"
+   ],
+   "narration": "الخُطّاف يتيح إظهار تغذية راجعة فورية بينما لا يزال الفعل قيد المعالجة على الخادم: تظهر النتيجة المتوقّعة فورًا، ثم تُطابَق مع استجابة الخادم. والفكرة أن الانتظار الذي لا داعي له هو ما يجعل الواجهة تبدو بطيئة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--useoptimistic-typed-optimism-p02",
+   "kicker": "السير",
+   "kicker_en": "The flow",
+   "title": "ثلاث خطوات",
+   "title_en": "Three steps",
+   "items": [
+    "المستخدم يفعل",
+    "والواجهة تتحدّث كأنه نجح",
+    "ثم تصحّح إن فشل"
+   ],
+   "narration": "السير ثلاث خطوات: يفعل المستخدم فعلًا، فتتحدّث الواجهة كأنه نجح، ثم تصحّح نفسها إن فشل. والخطوة الثالثة هي ما يفصل هذا النمط عن الكذب: الوعد مؤقّت، والتصحيح واجب، وإلا صار المستخدم يرى نتيجة لم تحدث.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--useoptimistic-typed-optimism-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "نوعان لا واحد",
+   "title_en": "Two states, not one",
+   "items": [
+    "الحالة المؤكّدة",
+    "والحالة المتفائلة",
+    "فلا تخلط بينهما"
+   ],
+   "narration": "الأنواع هنا تحتاج أن تفرّق بين حالتين: الحالة المؤكّدة التي جاءت من الخادم، والحالة المتفائلة المعروضة. وإن استخدمت نوعًا واحدًا للحالتين، لم يعد واضحًا في الشيفرة ما هو حقيقي وما هو مؤقّت، وهو بالضبط ما تريد أن تعرفه عند التصحيح.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--useoptimistic-typed-optimism-p04",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "ما لا يجوز تفاؤله",
+   "title_en": "What you cannot be optimistic about",
+   "items": [
+    "الأفعال التي قد تفشل كثيرًا",
+    "أو لا رجعة فيها",
+    "فلا تتوقّع نجاحها"
+   ],
+   "narration": "الحذر أن التفاؤل لا يصلح لكل فعل: ما يفشل كثيرًا، أو ما لا رجعة فيه كالدفع والحذف النهائي، لا يصحّ أن تُظهر نجاحه قبل تأكيده. والتفاؤل قرار يخصّ كل فعل على حدة، لا قاعدة تُطبّق على كل واجهة.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--useoptimistic-typed-optimism-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحسين Vite مع React",
+   "title_en": "Vite + React TypeScript Optimization",
+   "title_px": 88,
+   "byline": "القسم التالي · تحسين Vite مع React",
+   "url": "/book/kinney/react-typescript/vite-react-typescript-optimization/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تحسين Vite مع React وTypeScript.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

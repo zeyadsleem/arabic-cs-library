@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--migrating-from-proptypes",
+ "book": "kinney",
+ "title": "Migrating from PropTypes to TypeScript (الانتقال من PropTypes إلى TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--migrating-from-proptypes.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--migrating-from-proptypes-p01",
+   "kicker": "التحويل",
+   "kicker_en": "The shift",
+   "title": "من التشغيل إلى التجميع",
+   "title_en": "From runtime to compile time",
+   "items": [
+    "الفحص ينتقل خطوة إلى الوراء",
+    "فتكتشف الخطأ قبل التصيير",
+    "لا حين يعمل المكوّن"
+   ],
+   "narration": "الترحيل ليس إزالة اعتمادية فحسب، بل نقل التحقّق من وقت التشغيل إلى وقت التجميع. والفرق أن الأنواع القديمة لا تكتشف الخطأ إلا حين يُصيَّر المكوّن بخصائص غير صالحة، أما الأنواع فتكشفه قبل أن تعمل الشيفرة أصلًا.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--migrating-from-proptypes-p02",
+   "kicker": "المكسب",
+   "kicker_en": "The payoff",
+   "title": "محرّر يخبرك",
+   "title_en": "An editor that tells you",
+   "items": [
+    "إكمال للخصائص",
+    "وإخبار بالمطلوب",
+    "وتسطير للمشكلة"
+   ],
+   "narration": "المكسب أن محرّرك يصير مرجعك: يكمل الخصائص، ويخبرك بما هو مطلوب، ويسطّر المشكلة في موضعها. ولا مزيد من البحث في تحذير داخل وحدة التحكّم بعد أن يكون المستخدم قد رأى الشاشة المعطوبة.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--migrating-from-proptypes-p03",
+   "kicker": "الأداء",
+   "kicker_en": "Performance",
+   "title": "عبء يزول",
+   "title_en": "A cost that goes away",
+   "items": [
+    "فحص وقت التشغيل يكلّف",
+    "ويزول بالأنواع",
+    "خاصة في التطوير"
+   ],
+   "narration": "للفحص وقت التشغيل عبء حقيقي، خصوصًا في وضع التطوير حيث يكون أكثر نشاطًا، والتحقّق بالأنواع يحدث في التجميع بلا كلفة في التشغيل. وهذا سبب عملي لا يذكره كثيرون حين يتحدّثون عن الترحيل.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--migrating-from-proptypes-p04",
+   "kicker": "الطريق",
+   "kicker_en": "The path",
+   "title": "واجهة ثم حذف",
+   "title_en": "Interface, then remove",
+   "items": [
+    "اكتب الواجهة من الخصائص",
+    "وأزل الفحص القديم",
+    "بعد أن يمرّ الفحص"
+   ],
+   "narration": "الطريق العملي أن تكتب الواجهة من الخصائص الموجودة، ثم تحذف الفحص القديم بعد أن يمرّ فحص الأنواع على المكوّن. ولا تحذفه قبل ذلك، لأن الفحص القديم هو شبكتك في أثناء الترحيل، وحذفه مبكرًا يتركك بلا شبكة في منتصف الطريق.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--migrating-from-proptypes-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ترحيل تطبيق React من JavaScript إلى TypeScript",
+   "title_en": "Migrating a React App from JS to TS",
+   "title_px": 88,
+   "byline": "القسم التالي · ترحيل تطبيق React من JavaScript إلى TypeScript",
+   "url": "/book/kinney/react-typescript/migrating-javascript-to-typescript/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى ترحيل تطبيق React من JavaScript إلى TypeScript.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

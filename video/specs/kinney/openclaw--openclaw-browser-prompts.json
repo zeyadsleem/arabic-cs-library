@@ -1,0 +1,103 @@
+{
+ "id": "kinney/openclaw--openclaw-browser-prompts",
+ "book": "kinney",
+ "title": "OpenClaw Browser Prompts (طلبات متصفح OpenClaw)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "OpenClaw Browser Prompts",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--openclaw-browser-prompts.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw-openclaw-browser-prompts-p01",
+   "kicker": "الشرط",
+   "kicker_en": "Prerequisite",
+   "title": "المتصفح جاهز قبل الطلب",
+   "title_en": "The browser comes first",
+   "items": [
+    "هذه الطلبات تفترض متصفحًا مُهيّأ",
+    "فإن لم تشغّله بعد",
+    "ابدأ بإعداده ثم اكتب الطلب"
+   ],
+   "narration": "هذه الطلبات تفترض أن المتصفح مُهيّأ بالفعل. وإن لم تكن قد شغّلته، فابدأ بإعداده واستخدامه. والترتيب ليس شكليًا: الطلب المكتوب لوكيل لا يملك متصفحًا ينتهي إلى تخمين أو إلى رفض، لا إلى نتيجة. فاكتب الطلب بعد أن تعرف أن الأداة تعمل، لا قبل ذلك.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-openclaw-browser-prompts-p02",
+   "kicker": "الطلب",
+   "kicker_en": "Prompt",
+   "title": "طلب يعطي مهمة ومعايير",
+   "title_en": "A prompt with a task and criteria",
+   "code": "Open GitHub Trending at https://github.com/trending.\n\nFind the 10 most interesting repositories related to AI agents.\n\nFor each repository:\n- Open its page and read its README.\n- Check recent activity and open issues.\n- Say what makes it distinctive.\n- Identify limitations.\n\nRank them by usefulness.",
+   "code_caption": "مهمة وخطوات ومعيار ترتيب",
+   "narration": "الطلب النموذجي يعطي ثلاثة أشياء: مهمة واضحة، وخطوات لكل عنصر، ومعيار ترتيب. فيفتح كل صفحة ويقرأ ويقارن ثم يرتّب بحسب معيار معلن. وهذا هو الفرق بين طلب يُنتج جدولًا مفيدًا وطلب عام يعيد قائمة أسماء. وكل ما تريد أن يُقاس يجب أن يكون مكتوبًا: المعيار الذي لا تذكره يرتّبه هو بحسب ذوقه.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-openclaw-browser-prompts-p03",
+   "kicker": "العرض",
+   "kicker_en": "Run",
+   "title": "لوحة المتصفح بجانب الدردشة",
+   "title_en": "The browser panel beside the chat",
+   "items": [
+    "لوحة على اليمين تُظهر الصفحة",
+    "والدردشة على اليسار تحمل المقارنة",
+    "فتتابع الخطوات وتقرأ النتيجة"
+   ],
+   "narration": "أثناء التشغيل ترى لوحة المتصفح جانبًا تُظهر الصفحة التي يعمل عليها، والدردشة تحمل الجدول والتوصية. وهذا العرض يجعل العمل قابلًا للمتابعة: ترى أين ذهب وماذا قرأ، لا النتيجة وحدها. وفائدته الحقيقية عند الخطأ: تلاحظ أنه فتح الصفحة الخطأ أو توقف عند جدار، قبل أن تقرأ توصية مبنية على ذلك.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-openclaw-browser-prompts-p04",
+   "kicker": "الاستكشاف",
+   "kicker_en": "Exploration",
+   "title": "اختبار بلا خطة معطاة",
+   "title_en": "Testing without a given plan",
+   "items": [
+    "اطلب استكشاف التطبيق أولًا",
+    "ثم تصميم خطة اختبار وتنفيذها",
+    "فيكتشف الوظائف بنفسه"
+   ],
+   "narration": "في الطلب الثاني يُعطى الوكيل دور مختبِر أول: يستكشف التطبيق ويكتشف وظائفه بلا خطة معطاة، ثم يصمّم خطة ويشغّلها. والفرق عن الطلب الأول أن المعرفة تُبنى بالاستكشاف لا تُعطى. وهذا نمط مفيد حيث لا تعرف أنت ما يجب فحصه، ومفيد أكثر حيث تريد أن يجد ما لم تفكر فيه. لكنه يحتاج تحديد ما يُعدّ خطأً، وإلا سرد ما رآه.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw-openclaw-browser-prompts-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ClawHub",
+   "title_en": "Skills and ClawHub",
+   "title_px": 88,
+   "byline": "القسم التالي · المهارات وClawHub",
+   "url": "/book/kinney/openclaw/skills-and-clawhub/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للأدوات التي تُضاف إلى المساعد، انتقل إلى قسم المهارات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

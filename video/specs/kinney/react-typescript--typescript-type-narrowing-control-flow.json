@@ -1,0 +1,103 @@
+{
+ "id": "kinney/react-typescript--typescript-type-narrowing-control-flow",
+ "book": "kinney",
+ "title": "Type Narrowing and Control Flow (تضييق الأنواع وتحليل تدفّق التحكم)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Type Narrowing and Control Flow",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-type-narrowing-control-flow.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-narrowing-control-flow-p01",
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "نوع يصير أدقّ",
+   "title_en": "A type that gets more precise",
+   "items": [
+    "المترجم يتابع منطق شيفرتك",
+    "فيضيّق النوع بحسب الفحوص",
+    "فتصير القيمة معروفة في كل فرع"
+   ],
+   "narration": "تضييق الأنواع أن يصقل المترجم نوعًا ليصير أكثر تحديدًا بحسب تدفّق التحكم في الشيفرة. فهو يتتبّع منطقك: إن فحصت أن القيمة نصّ، ففي ذلك الفرع يعرف أنها نص. والقيمة العملية أنك لا تحتاج تأكيدات ولا تحويلات، لأن الفحص نفسه هو ما يثبت النوع. ومن يفهم ذلك يتوقّف عن إسكات المترجم ويبدأ باستخدامه.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-narrowing-control-flow-p02",
+   "kicker": "الفحص",
+   "kicker_en": "The guard",
+   "title": "فحص يثبت النوع",
+   "title_en": "A check that proves the type",
+   "code": "function processValue(value: string | number) {\n  if (typeof value === 'string') {\n    console.log(value.toUpperCase()); // string here\n  } else {\n    console.log(value.toFixed(2)); // number here\n  }\n}",
+   "code_caption": "فرعان ونوعان",
+   "narration": "أبسط صورة: قيمة من نوعين، وفحص على نوعها يفصل فرعين، فيعرف المترجم نوع القيمة في كل فرع بلا تصريح. والمكسب أن الشيفرة آمنة بلا حشو، وأن الخطأ يظهر عند استخدام خاصية لا تخصّ النوع. والقاعدة أن تكتب الفحص الذي يقنع المترجم، لا التحويل الذي يُسكته. والفرق بينهما أن الأول يبقى صحيحًا عند التعديل.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-narrowing-control-flow-p03",
+   "kicker": "الأدوات",
+   "kicker_en": "Tools",
+   "title": "حرّاس بأنواع مختلفة",
+   "title_en": "Guards of several kinds",
+   "items": [
+    "فحص النوع الأساسي",
+    "وفحص وجود الخاصية",
+    "وفحص القيمة الحرفية"
+   ],
+   "narration": "الحرّاس أدوات متعددة: فحص النوع الأساسي، وفحص وجود خاصية في كائن، وفحص قيمة حرفية، ودالة تعيد حكمًا على الشكل. وكل واحد يقنع المترجم بطريقة مختلفة. والقاعدة أن تختار الحارس بحسب الشكل: الكائن يحتاج فحص خاصية، والاتحاد الحرفي يحتاج فحص قيمة. والاختيار الخاطئ يعطي تضييقًا لا يحدث، فتظن أن الفحص لا يعمل.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-narrowing-control-flow-p04",
+   "kicker": "التدفّق",
+   "kicker_en": "Flow",
+   "title": "ما يعرفه المترجم بعد كل سطر",
+   "title_en": "What the compiler knows after each line",
+   "items": [
+    "المعرفة تتغيّر مع الشيفرة",
+    "فتُضاف وتُلغى",
+    "وإعادة الإسناد تُلغي التضييق"
+   ],
+   "narration": "المهم أن المعرفة تتغيّر مع تدفّق الشيفرة: تُضاف بعد فحص، وتُلغى إذا أُعيد إسناد القيمة. فالتضييق ليس صفة دائمة بل حكم في موضع. وهذا يفسّر حالات محيّرة: نوع يبدو معروفًا ثم يشتكي المترجم بعد استدعاء دالة قد تغيّر القيمة. والقاعدة أن تقرأ الشيفرة كما يقرأها المترجم: سطرًا بعد سطر.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-type-narrowing-control-flow-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استنتاج الأنواع",
+   "title_en": "Type Inference",
+   "title_px": 88,
+   "byline": "القسم التالي · استنتاج الأنواع",
+   "url": "/book/kinney/react-typescript/typescript-type-inference-mastery/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى استنتاج الأنواع، انتقل إلى استنتاج الأنواع.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

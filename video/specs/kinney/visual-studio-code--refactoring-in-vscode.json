@@ -1,0 +1,90 @@
+{
+ "id": "kinney/visual-studio-code--refactoring-in-vscode",
+ "book": "kinney",
+ "title": "Refactoring (إعادة الهيكلة في Visual Studio Code)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--refactoring-in-vscode.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--refactoring-in-vscode-p01",
+   "kicker": "الأولى",
+   "kicker_en": "The first",
+   "title": "أعد تسمية الرمز",
+   "title_en": "Rename the symbol",
+   "items": [
+    "مفتاح واحد على الرمز",
+    "واكتب الاسم الجديد",
+    "فيُحدَّث كل مرجع"
+   ],
+   "narration": "أشهر إعادة بناء وأكثرها استخدامًا يوميًا: ضع المؤشّر على متغيّر أو دالة أو صنف واضغط مفتاح إعادة التسمية، فيطلب منك الاسم الجديد ثم يحدّث كل مرجع يطابقه. ومع خادم لغة يعمل في مشروعك، تمتد العملية عبر الملفات كلها فلا يبقى شيء دون تحديث.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--refactoring-in-vscode-p02",
+   "kicker": "الثانية",
+   "kicker_en": "The second",
+   "title": "استخرج دالة",
+   "title_en": "Extract a function",
+   "items": [
+    "أبرز كتلة الشيفرة",
+    "واطلب الاستخراج",
+    "فتصير دالة باسمها"
+   ],
+   "narration": "أحيانًا تكبر كتلة في دالة حتى تتولّى مسؤوليات متعددة. أبرز المقطع ثم ابحث عن إجراء استخراج دالة، وغالبًا توفّره إضافة اللغة، فينتقل المقطع إلى دالة جديدة ويُستدعى من موضعه الأصلي.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--refactoring-in-vscode-p03",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "ثقة في التعديل",
+   "title_en": "Confidence to change",
+   "items": [
+    "لا بحث يدوي",
+    "ولا مرجع يُنسى",
+    "فيتغيّر الشكل بأمان"
+   ],
+   "narration": "قيمة هذه اللمسات أنها تجعل التعديل آمنًا: لا تبحث عن كل موضع بيدك، ولا تخشى مرجعًا نسيته، فتصير إعادة البناء خطوة تفعلها في ثوانٍ بدلًا من قرار تؤجّله. وهذا هو الفرق بين شيفرة تُصان وشيفرة تُترك كما هي.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--refactoring-in-vscode-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختصارات Emmet",
+   "title_en": "Emmet",
+   "title_px": 88,
+   "byline": "القسم التالي · اختصارات Emmet",
+   "url": "/book/kinney/visual-studio-code/vscode-emmet/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى اختصارات Emmet.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

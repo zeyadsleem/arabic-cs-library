@@ -1,0 +1,100 @@
+{
+ "id": "kinney/storybook--callout-component-solution",
+ "book": "kinney",
+ "title": "Implementing a Calllout Component (تنفيذ مكوّن Callout)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Implementing a Calllout Component",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--callout-component-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-callout-component-solution-p01",
+   "kicker": "المتغيّرات",
+   "kicker_en": "Variants",
+   "title": "خريطة أنواع وأصناف",
+   "title_en": "A map of types to classes",
+   "code": "const variants = cva(['p-4', 'rounded', 'border', 'shadow-md', 'space-y-4'], {\n  variants: {\n    type: {\n      default: ['bg-slate-200', 'border-slate-500', 'text-slate-900'],\n      primary: ['bg-primary-200', 'border-primary-500', 'text-primary-900'],\n      success: ['bg-success-200', 'border-success-500', 'text-success-900'],\n      danger: ['bg-danger-200', 'border-danger-500', 'text-danger-900'],\n    },\n  },\n  defaultVariants: { type: 'default' },\n});",
+   "code_caption": "أصناف مشتركة ثم خريطة",
+   "narration": "الخطوة الأولى هي ملء المتغيّرات، وهي الأسهل. الأصناف المشتركة تُكتب مرة في الأساس: حشو وزوايا وحدّ وظلّ وتباعد. ثم تأتي خريطة من النوع إلى أصناف اللون. والقاعدة أن يُفصل المشترك عن المتغيّر، لأن كل نوع يرث الأساس ويضيف فرقه وحده. والافتراضي مكتوب صراحة فلا يبقى النوع بلا قيمة. والخريطة تجعل إضافة نوع سطرًا واحدًا.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-callout-component-solution-p02",
+   "kicker": "الغرض",
+   "kicker_en": "The point",
+   "title": "لماذا خريطة لا شروط",
+   "title_en": "Why a map, not conditionals",
+   "items": [
+    "الشروط تتكاثر مع كل نوع",
+    "والخريطة تُقرأ كجدول واحد",
+    "وتُوسَّع بلا لمس المكوّن"
+   ],
+   "narration": "البديل الشائع هو شروط متسلسلة داخل المكوّن، وهي تتكاثر مع كل نوع جديد وتصير قائمة طويلة لا يقرأها أحد. والخريطة تُقرأ كجدول واحد: نوع، ولون خلفية، ولون حدّ، ولون نصّ. والقاعدة أن تُوضع الخريطة في مكان واحد يُوسَّع بلا لمس المكوّن. وهذا ما يجعل نظام التصميم قابلًا للنمو. والفرق يظهر عند النوع السابع لا الأول. والقراءة هنا أهم من الاختصار.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-callout-component-solution-p03",
+   "kicker": "المكوّن",
+   "kicker_en": "The component",
+   "title": "تمرير النوع إلى الخريطة",
+   "title_en": "Passing the type to the map",
+   "code": "export const Callout = ({ title, children, type }: CalloutProps) => (\n  <div className={variants({ type })}>\n    <h2 className=\"font-semibold\">{title}</h2>\n    <p>{children}</p>\n  </div>\n);",
+   "code_caption": "مكوّن صغير يستهلك الخريطة",
+   "narration": "المكوّن نفسه صغير: يستقبل العنوان والمحتوى والنوع، ثم يمرّر النوع إلى الخريطة ويضع الناتج صنفًا على الحاوية. والقيمة أن كل تعقيد التنسيق بقي خارج المكوّن، فبقي مقروءًا في سطرين. والقاعدة أن يبقى المكوّن قارئًا للخريطة لا حاملًا لها، لأن الخلط بينهما يجعل كل تعديل لوني تعديلًا في المكوّن. والعنوان والمحتوى يبقيان كما هما. والتركيب يُقرأ من أعلى.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-callout-component-solution-p04",
+   "kicker": "الوضع الداكن",
+   "kicker_en": "Dark mode",
+   "title": "تكرار مقصود",
+   "title_en": "Deliberate repetition",
+   "items": [
+    "لكل نوع أصناف وضع داكن",
+    "والتكرار هنا فحص لا كسل",
+    "فيُبنى على ما تحقّق أولًا"
+   ],
+   "narration": "إضافة أصناف الوضع الداكن تبدو تكرارًا لِما سبق، وهي كذلك في الظاهر. لكنها فحص سريع للجزء الأول قبل الغوص بعيدًا: إن كانت الخريطة صحيحة أُضيفت الأصناف بلا إعادة تصميم. والقاعدة أن تُختبر البنية على حالة ثانية قبل أن تُبنى عليها بقية الصفحات. والتكرار المقصود هنا يشتري ثقة. وإن احتاج التعديل إعادة ترتيب فقد كشف ذلك مبكرًا.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-callout-component-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء لوحة ألوان من سمة Tailwind لديك",
+   "title_en": "Creating a Color Palette from Your Tailwind Theme",
+   "title_px": 88,
+   "byline": "القسم التالي · إنشاء لوحة ألوان من سمة Tailwind لديك",
+   "url": "/book/kinney/storybook/color-palette-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إنشاء لوحة ألوان من سمة Tailwind لديك: إنشاء لوحة ألوان من سمة Tailwind لديك.",
+   "reveal_at": "auto",
+   "duration": 9.9
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--exemplar-subagents",
+ "book": "kinney",
+ "title": "Exemplar Subagents (وكلاء فرعيون نموذجيون)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Exemplar Subagents",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--exemplar-subagents.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-exemplar-subagents-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "إلى ماذا نفوّض",
+   "title_en": "Delegating to what",
+   "items": [
+    "حين تقرّر أن التفويض منطقي",
+    "يصير السؤال إلى ماذا",
+    "والمراجع الافتراضي جواب جيد وواحد فقط"
+   ],
+   "narration": "حين تقرّر أن التفويض منطقي يصبح السؤال التالي هو التفويض إلى ماذا. مراجع الشيفرة هو الجواب الافتراضي، وهو جواب جيد، وهو أيضًا واحد فقط من كثير. وهذه الصفحة فهرس: كل مدخل وكيل فرعي يستحقّ مكانه بكونه منفصلًا عن الوكيل الذي يقوم بالعمل الرئيسي.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-exemplar-subagents-p02",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "ابدأ بواحد أو اثنين",
+   "title_en": "Start with one or two",
+   "items": [
+    "كل مدخل له دور محدّد",
+    "وما تسلّمه إياه وما تحجبه وما يعود",
+    "وابدأ بواحد أو اثنين لا بفهرس كامل"
+   ],
+   "narration": "كل مدخل يغطّي ما يفعله الوكيل الفرعي، وكيف يعمل: ما تسلّمه إياه، وما تحجبه عنه، وما يعود به، ومتى تمدّ يدك إليه ومتى لا. والقاعدة أن تبدأ بواحد أو اثنين، فالإدارة تصير صعبة بعد نحو سبعة وكلاء. والموجز البدئي في كل مدخل نقطة بداية تعدّلها بحسب مستودعك لا نصًّا نهائيًّا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-exemplar-subagents-p03",
+   "kicker": "الأدوار",
+   "kicker_en": "Roles",
+   "title": "أدوار لأنواع الفشل",
+   "title_en": "Roles for kinds of failure",
+   "items": [
+    "مدقّق لا يمرّ خطأ صغير",
+    "ومصمّم اختبارات يفكّر في الحالات",
+    "وحكم يفصل في خلاف بين وكيلين"
+   ],
+   "narration": "الأدوار تغطّي أنواع الفشل التي يعرفها كل من عمل مع الوكلاء: مدقّق لا يمرّ خطأ صغير، ومصمّم اختبارات يفكّر في الحالات التي لا يفكّر فيها المنفّذ، وعالم آثار يشرح لماذا الشيفرة على ما هي عليه، وحكم يفصل في خلاف بين وكيلين، ومستشار يعطي رأيًا من زاوية مختلفة، ومنسّق يدير الآخرين. وكل دور يعالج فشلًا يتكرّر.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-exemplar-subagents-p04",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using it",
+   "title": "فهرس لا قائمة مهام",
+   "title_en": "A catalogue, not a task list",
+   "items": [
+    "اختر بحسب فشل تعرفه في مستودعك",
+    "لا بحسب عدد الأدوار",
+    "وأضف دورًا حين تتكرّر حاجة"
+   ],
+   "narration": "استخدم هذا الفهرس كقائمة تُختار منها لا كخطة تُنفَّذ كلها: اختر بحسب فشل تعرفه في مستودعك، لا بحسب عدد الأدوار المتاحة. وأضف دورًا حين تتكرّر حاجة تُفوّضها يدويًّا، واحذفه حين لا يعود يستحقّ كلفته. فالوكيل الفرعي كلفة سياق وتنسيق، ولا يستحقّها إلا إن كان الحدّ الطبيعي للعمل واضحًا.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-exemplar-subagents-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الخطّافات",
+   "title_en": "Hooks",
+   "title_px": 88,
+   "byline": "القسم التالي · الخطّافات",
+   "url": "/book/kinney/ai-development-setup/hooks/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الخطّافات: الخطّافات.",
+   "reveal_at": "auto",
+   "duration": 4.7
+  }
+ ]
+}

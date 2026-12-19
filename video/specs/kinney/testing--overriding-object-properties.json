@@ -1,0 +1,103 @@
+{
+ "id": "kinney/testing--overriding-object-properties",
+ "book": "kinney",
+ "title": "Overriding Object Properties (تجاوز خصائص الكائنات)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Overriding Object Properties",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--overriding-object-properties.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-overriding-object-properties-p01",
+   "kicker": "متى",
+   "kicker_en": "When",
+   "title": "خصائص لا دوال",
+   "title_en": "Properties, not functions",
+   "items": [
+    "بعض الشيفرة تقرأ خصائص كائنات",
+    "كالبيئة والتهيئة والقيم العامة",
+    "فالتجاوز يحتاج أسلوبًا آخر"
+   ],
+   "narration": "في بعض السيناريوهات تحتاج تجاوز خصائص معيّنة في الكائنات بدل الدوال: شيفرة تقرأ متغيّرات بيئة أو إعدادات أو قيمًا عامة وقت التشغيل. والأسلوب هنا مختلف عن محاكاة دالة: أنت تستبدل قيمة تُقرأ لا سلوكًا يُنفَّذ. والقاعدة أن تعرف نوع ما تحاكيه قبل أن تختار الأداة، فالأدوات ليست واحدة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-overriding-object-properties-p02",
+   "kicker": "الحالات",
+   "kicker_en": "Uses",
+   "title": "أربعة مواضع متكرّرة",
+   "title_en": "Four recurring places",
+   "items": [
+    "متغيّرات البيئة وكائنات التهيئة",
+    "والكائنات العامة كالنافذة",
+    "والخصائص الديناميكية كالوقت والعشوائية"
+   ],
+   "narration": "الحالات أربع: متغيّرات البيئة لاختبار بيئات مختلفة، وكائنات التهيئة لتغيير قيم الإعداد، والكائنات العامة كالنافذة والمستند في تطبيقات المتصفح، والخصائص الديناميكية التي تتغيّر مع الوقت. والقاعدة أن تعرف أي واحدة تتعامل معها، لأن العامة منها تحتاج إعادةً دقيقة، والديناميكية تحتاج تثبيتًا.",
+   "reveal_at": "auto",
+   "duration": 20.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-overriding-object-properties-p03",
+   "kicker": "الطريقة",
+   "kicker_en": "The method",
+   "title": "جاسوس على خاصية",
+   "title_en": "A spy on a property",
+   "code": "vi.spyOn(window, 'location', 'get').mockReturnValue({\n  href: 'https://example.com',\n});",
+   "code_caption": "قراءة خاصية تُستبدل",
+   "narration": "الأداة تستطيع التجسس على خاصية تُقرأ، لا على دالة فقط: تحدد الكائن واسم الخاصية ونوع الوصول، ثم تعيد قيمة بديلة. فتصير القراءة تحت سيطرتك. والقاعدة أن تحدّد نوع الوصول بدقة، لأن خاصية تُقرأ تُحاكى بشكل مختلف عن دالة تُستدعى. والخطأ في ذلك يعطي محاكاة لا تعمل بلا رسالة واضحة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-overriding-object-properties-p04",
+   "kicker": "الإعادة",
+   "kicker_en": "Restoring",
+   "title": "أعد الخاصية كما كانت",
+   "title_en": "Put the property back",
+   "items": [
+    "الخاصية العامة تبقى بعد الاختبار",
+    "فتؤثر في غيره",
+    "فالإعادة ليست اختيارية"
+   ],
+   "narration": "الخاصية التي تُستبدل تبقى بعد الاختبار إن لم تُعد، فتؤثر في كل ما يليه. والقاعدة أن تُعاد كل خاصية استُبدلت، وأن يكون ذلك في خطّاف تلقائي. والفرق بين خاصية ودالة أن الخاصية قد تُقرأ من مواضع كثيرة بلا استدعاء ظاهر، فالتسرّب منها أصعب في التشخيص. والإعادة الآلية هي ما يحمي من ذلك.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-overriding-object-properties-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تشغيل الاختبارات بالتوازي باستخدام سياق الاختبار",
+   "title_en": "Parallelizing Tests Using Test Context",
+   "title_px": 88,
+   "byline": "القسم التالي · تشغيل الاختبارات بالتوازي باستخدام سياق الاختبار",
+   "url": "/book/kinney/testing/parallelizing-tests/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تشغيل الاختبارات بالتوازي: تشغيل الاختبارات بالتوازي باستخدام سياق الاختبار.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

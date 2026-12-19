@@ -1,0 +1,103 @@
+{
+ "id": "kinney/tailwind--tailwind-4",
+ "book": "kinney",
+ "title": "Differences In Tailwind 4 (الفروق في Tailwind 4)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Differences In Tailwind 4",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--tailwind-4.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-4-p01",
+   "kicker": "التحوّل",
+   "kicker_en": "The rewrite",
+   "title": "إعادة كتابة لا تحديث",
+   "title_en": "A rewrite, not an update",
+   "items": [
+    "الإصدار الرابع إعادة كتابة للمحرّك",
+    "بمحرّك جديد أسرع كثيرًا",
+    "والتهيئة انتقلت إلى CSS"
+   ],
+   "narration": "الإصدار الرابع إعادة كتابة كاملة للإطار من الأساس، بمحرّك جديد أسرع في البناء الكامل والبناء التزايدي، وبتهيئة انتقلت إلى CSS. والقاعدة أن يُقرأ هذا كتغيير في المكان لا في الفكرة، لأن المفاهيم نفسها بقيت والأدوات تغيّرت. والانتقال يحتاج مراجعة لا تبديلًا. والنتيجة مشروع أسرع وأوضح. والتهيئة تصير جزءًا من الأنماط. والفهم يقلّل المفاجآت.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-4-p02",
+   "kicker": "الجديد",
+   "kicker_en": "The additions",
+   "title": "قدرات لم تكن موجودة",
+   "title_en": "Capabilities that were missing",
+   "items": [
+    "استعلامات الحاويات وتحويلات ثلاثية الأبعاد",
+    "وتدرّجات شعاعية ومخروطية وظلال نصّ",
+    "وحالات جديدة كالنفي والبداية"
+   ],
+   "narration": "الجديد يشمل استعلامات الحاويات، والتحويلات ثلاثية الأبعاد، والتدرّجات الشعاعية والمخروطية، وظلال النصوص، والأقنعة، وحالات جديدة كالنفي والبداية وحالات الصلاحية والمؤشّر. والقاعدة أن تُقرأ القائمة كأدوات تُقلّل الشيفرة المخصّصة، لأن كل بند منها كان يحتاج حلًّا يدويًا. والاختيار منها يتبع حاجة حقيقية. والنتيجة أن ما كان يُكتب صار صنفًا. والاستفادة تبدأ بالأكثر تكرارًا.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-4-p03",
+   "kicker": "الكاسر",
+   "kicker_en": "The breaking",
+   "title": "ما يتوقّف عن العمل",
+   "title_en": "What stops working",
+   "items": [
+    "الحدّ الافتراضي صار بلون النصّ",
+    "وصيغة المتغيّرات تغيّرت",
+    "وأدوات مهجورة أُزيلت"
+   ],
+   "narration": "التغييرات الكاسرة قليلة ومحدّدة: الحدّ الافتراضي صار بلون النصّ بدل الرمادي، وصيغة متغيّرات CSS انتقلت من الأقواس المربعة إلى الأقواس، وأدوات مهجورة أُزيلت، وسلوك المتغيّرات في طبقة المكوّنات تغيّر. والقاعدة أن تُفحص هذه الأربعة أولًا في أي ترقية، لأنها تظهر كأخطاء بصرية صامتة لا كأعطال. والفحص أسرع من الانتظار. والنتيجة ترقية بلا مفاجآت. والترتيب يوفّر وقتًا.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-4-p04",
+   "kicker": "الترقية",
+   "kicker_en": "The upgrade",
+   "title": "أداة تُؤتمت الترحيل",
+   "title_en": "A tool that does the migration",
+   "code": "npx @tailwindcss/upgrade@next",
+   "code_caption": "أمر واحد ثم مراجعة",
+   "narration": "الترقية تبدأ بأداة تُؤتمت الترحيل من الإصدار الثالث، فتغيّر الاستيرادات والتهيئة وصيغة المتغيّرات. والقاعدة أن تُراجع مخرجات الأداة لا أن تُقبل كما هي، لأن الترحيل الآلي لا يعرف نية الشيفرة. والمراجعة البصرية بعدها ضرورية. والاختبار على فرع منفصل يجعل التراجع ممكنًا. والنتيجة ترقية أسرع وأقلّ خطرًا. والأداة توفّر الوقت لا الحكم.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-tailwind-4-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء زر",
+   "title_en": "Building a Button",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء زر",
+   "url": "/book/kinney/tailwind/building-a-button/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بناء زر: بناء زر.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

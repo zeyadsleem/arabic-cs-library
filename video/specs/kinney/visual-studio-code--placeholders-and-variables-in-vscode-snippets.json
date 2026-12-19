@@ -1,0 +1,103 @@
+{
+ "id": "kinney/visual-studio-code--placeholders-and-variables-in-vscode-snippets",
+ "book": "kinney",
+ "title": "Placeholders and Variables (العناصر النائبة والمتغيّرات)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Placeholders and Variables",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--placeholders-and-variables-in-vscode-snippets.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-placeholders-and-variables-in-vscode-snippets-p01",
+   "kicker": "التنقّل",
+   "kicker_en": "Navigation",
+   "title": "من عنصر إلى الذي يليه",
+   "title_en": "From one placeholder to the next",
+   "items": [
+    "بعد الإدراج ينتقل المؤشر إلى العنصر الأول",
+    "ومفتاح الجدولة ينقلك إلى التالي بالترتيب",
+    "والعكسي يعود بك للخلف"
+   ],
+   "narration": "بعد إدراج مقتطف فيه عناصر نائبة ينتقل المؤشر تلقائيًا إلى العنصر الأول، ومفتاح الجدولة ينقلك إلى العنصر التالي بالترتيب الرقمي، ومفتاحه مع التحويل يعود بك إلى السابق. والقاعدة أن تُرقَّم العناصر بترتيب الملء المنطقي لا بترتيب ظهورها في النصّ. فالترقيم هو ما يحدّد مسار الكتابة. وترتيب سيئ يجعل المقتطف يُقفز بك ذهابًا وإيابًا. والملء يصير إيقاعًا لا بحثًا.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-placeholders-and-variables-in-vscode-snippets-p02",
+   "kicker": "التزامن",
+   "kicker_en": "Sync",
+   "title": "الرقم نفسه يتحدّث معًا",
+   "title_en": "One number, many spots",
+   "items": [
+    "استخدم رقم العنصر نفسه أكثر من مرة",
+    "فتُحرَّر كل حالاته معًا",
+    "وينفع لإعادة تسمية متغيّر في كتلة"
+   ],
+   "narration": "إذا استُخدم رقم العنصر نفسه أكثر من مرة في جسم المقتطف، فإن تحرير إحدى الحالات يحدّث كل الحالات الأخرى للرقم نفسه داخل الإدراج الحالي. والقاعدة أن تُستخدم هذه الميزة لإعادة تسمية متغيّر أو معامل في كتلة كاملة، لأنها تُبقي الاسم متسقًا بلا مراجعة. والتزامن محصور في الإدراج الحالي فلا يمسّ بقية الملف. وهذا يمنع اسمًا قديمًا يبقى في سطر واحد. والاتساق هنا مضمون لا مصادفة.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-placeholders-and-variables-in-vscode-snippets-p03",
+   "kicker": "التحويل",
+   "kicker_en": "Transformation",
+   "title": "قيمة تُشتقّ من متغيّر",
+   "title_en": "A value derived from a variable",
+   "code": "\"Uppercase Filename\": {\n  \"prefix\": \"upperfile\",\n  \"body\": [\"// File: ${TM_FILENAME_BASE/^(.*)$/${1:/upcase}/}.js\"],\n  \"description\": \"Insert filename in uppercase\"\n}",
+   "code_caption": "متغيّر ثم تعبير ثم صيغة",
+   "narration": "صيغة التحويل تجمع ثلاثة أجزاء: اسم متغيّر، ثم تعبير نمطي يطابق قيمته، ثم صيغة تحلّ محلّ ما طابقه. والمثال يأخذ اسم الملف بلا امتداد، ويطابقه كاملًا في مجموعة التقاط، ثم يحوّل المجموعة إلى أحرف كبيرة. والقاعدة أن يُلتقط الجزء المطلوب في مجموعة ثم يُشار إليه برقمه، لأن الصيغة تعمل على ما التُقط لا على النصّ كله. والنتيجة سطر تعليق جاهز في كل ملف جديد. والاشتقاق يوفّر كتابة متكرّرة.",
+   "reveal_at": "auto",
+   "duration": 32.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-placeholders-and-variables-in-vscode-snippets-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "التحويل لا يقرأ المعنى",
+   "title_en": "Transformation is textual",
+   "items": [
+    "يعمل على نصّ المتغيّر لا على فهمه",
+    "والأعلام تغيّر المطابقة فقط",
+    "فالنتيجة تعتمد على دقّة التعبير"
+   ],
+   "narration": "التحويل نصّي: يعمل على قيمة المتغيّر ولا يفهم معناها، والأعلام الثلاثة تغيّر طريقة المطابقة فقط: تجاهل حالة الأحرف، والمطابقة الشاملة، ووضع الأسطر المتعددة. والقاعدة أن يُكتب التعبير بدقة لأن النتيجة تابعة له لا للنية. وتعبير واسع يحوّل أكثر مما تريد. والاختبار بإدراج المقتطف في حالتين مختلفتين يكشف الخطأ سريعًا. والدقة هنا تُوفّر تصحيحًا لاحقًا.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-placeholders-and-variables-in-vscode-snippets-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المقتطفات والتعبيرات النمطية",
+   "title_en": "Snippets and Regular Expressions",
+   "title_px": 88,
+   "byline": "القسم التالي · المقتطفات والتعبيرات النمطية",
+   "url": "/book/kinney/visual-studio-code/snippets-regex/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي المقتطفات والتعبيرات النمطية: المقتطفات والتعبيرات النمطية.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

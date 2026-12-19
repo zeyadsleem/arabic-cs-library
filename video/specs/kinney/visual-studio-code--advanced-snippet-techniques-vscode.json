@@ -1,0 +1,90 @@
+{
+ "id": "kinney/visual-studio-code--advanced-snippet-techniques-vscode",
+ "book": "kinney",
+ "title": "Advanced Snippet Techniques (تقنيات متقدّمة في المقتطفات)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--advanced-snippet-techniques-vscode.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--advanced-snippet-techniques-vscode-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "استراتيجيتان متقدّمتان",
+   "title_en": "Two advanced strategies",
+   "items": [
+    "مقتطفات متداخلة",
+    "وتعبيرات نمطية في المقتطف",
+    "قبل أن تمضي"
+   ],
+   "narration": "لم ننتهِ بعد: قبل أن تمضي، ثمة استراتيجيتان متقدمتان تُذكران بسرعة: أن تستخدم مقتطفات متداخلة، وأن تستخدم تعبيرات نمطية داخل المقتطف. وكلتاهما تُختصر في سطرين وتوفّر عليك كتابة متكرّرة أكثر مما تبدو.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--advanced-snippet-techniques-vscode-p02",
+   "kicker": "التداخل",
+   "kicker_en": "Nesting",
+   "title": "مقتطف داخل مقتطف",
+   "title_en": "A snippet inside a snippet",
+   "items": [
+    "عناصر نائبة كمُشغّلات",
+    "فيتداخل مقتطف في آخر",
+    "فتولّد مسارًا كاملًا"
+   ],
+   "narration": "المقتطفات المتداخلة تتيح مسارات معقّدة لتوليد الشيفرة: تُدرج مقتطفًا داخل آخر، ويحدث ذلك بأن تجعل عنصرًا نائبًا مُشغّلًا لمقتطف ثانٍ. فمقتطف مكوّن ومقتطف أنواع يمكن أن يعمل أحدهما داخل الآخر بإدخال واحد.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--advanced-snippet-techniques-vscode-p03",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "حوّل الاسم",
+   "title_en": "Transform the name",
+   "items": [
+    "تعبير نمطي في العنصر النائب",
+    "يحوّل اسم الملف",
+    "إلى حالة تريدها"
+   ],
+   "narration": "الاستراتيجية الثانية أن تضع تعبيرًا نمطيًا في العنصر النائب، فيحوّل قيمة جاهزة إلى الصيغة التي تريد: اسم الملف إلى حالة عناوين، أو إلى صيغة أخرى. وبهذا يأخذ المقتطف اسمه من الملف بدلًا من أن تسأل عنه كل مرة.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--advanced-snippet-techniques-vscode-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إسناد اختصارات لوحة المفاتيح للمقتطفات",
+   "title_en": "Assigning Keybindings to Snippets",
+   "title_px": 88,
+   "byline": "القسم التالي · إسناد اختصارات لوحة المفاتيح للمقتطفات",
+   "url": "/book/kinney/visual-studio-code/keybindings-for-snippets-vscode/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى إسناد اختصارات لوحة المفاتيح للمقتطفات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

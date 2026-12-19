@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--caching-and-cost",
+ "book": "kinney",
+ "title": "Prompt Caching and Cost (التخزين المؤقت للطلبات والكلفة)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Prompt Caching and Cost",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--caching-and-cost.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-caching-and-cost-p01",
+   "kicker": "القيد",
+   "kicker_en": "The constraint",
+   "title": "الوقت صار مالًا",
+   "title_en": "Time became money",
+   "items": [
+    "حين كنت تكتب الشيفرة بيدك كان قيدك الوقت",
+    "والآن لديك سقف آخر: حدود خطتك أو مبلغ محدد",
+    "فالكلفة قيد تصميمي لا حاشية"
+   ],
+   "narration": "حين كنت تكتب كل الشيفرة بيدك كان قيدك الحقيقي هو الوقت. والآن أصبح لديك سقف مختلف: حدود خطتك، أو مبلغ محدود من المال. وهذا يجعل الكلفة قيدًا تصميميًّا لا حاشية: من يبني بالوكلاء يختار بين تشغيل أكثر أو أعمق، وكل اختيار له رقم. والوعي بذلك يغيّر حجم المهام التي تسلّمها.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-caching-and-cost-p02",
+   "kicker": "الدفع",
+   "kicker_en": "Two meters",
+   "title": "تدفع مقابل شيئين",
+   "title_en": "You pay for two things",
+   "items": [
+    "رموز الإدخال وهي ما ترسله",
+    "ورموز الإخراج وهي ما يعود",
+    "والإدخال هو ما يخضع للتخزين المؤقت"
+   ],
+   "narration": "مع النماذج اللغوية تدفع مقابل شيئين: رموز الإدخال، وهي ما ترسله، ورموز الإخراج، وهي ما يعود إليك. والإدخال هو الجزء الذي يخضع للتخزين المؤقت، ولهذا يكون الحديث عن الكلفة في معظمه حديثًا عن السياق: كل ما تحمّله المحادثة يُدفع ثمنه مرة بعد مرة، إلا أن يجد النموذج نسخة مخزّنة منه.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-caching-and-cost-p03",
+   "kicker": "الإبطال",
+   "kicker_en": "Invalidation",
+   "title": "ما يُبطل الذاكرة المؤقتة",
+   "title_en": "What invalidates the cache",
+   "items": [
+    "تبديل النموذج يبدأ من جديد",
+    "والانتظار الطويل ينتهي بصلاحية المدخل",
+    "وتغيير الجهد لم يعد يُبطلها في نماذج حديثة"
+   ],
+   "narration": "ما يُبطل ذاكرة التخزين المؤقت: تبديل النموذج، فالذاكرة تُربط عادة بنموذج واحد؛ والانتظار الطويل، فتنتهي صلاحية المدخل بعد فترة خمول تختلف بين الاشتراك ومفتاح الواجهة، وما هو خارج محادثتك الرئيسية يحصل على فترة أقصر. وتغيير مستوى الجهد كان يُبطلها، ولم يعد يفعل ذلك في النماذج الحديثة على الاشتراك أو المفتاح، إلا في مسارات محدّدة كالوسائط المستضافة.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-caching-and-cost-p04",
+   "kicker": "التصميم",
+   "kicker_en": "Design",
+   "title": "اجعل الطويل رخيصًا",
+   "title_en": "Make the long session cheap",
+   "items": [
+    "السياق الطويل المتكرّر يكلّف أكثر",
+    "والعمل في الخلفية يدفع الفترة القصيرة",
+    "فافصل ما لا يحتاج السياق الطويل"
+   ],
+   "narration": "التصميم الذي يتبع ذلك: ما يحتاج سياقًا طويلًا أبقِه في محادثة واحدة قصيرة العمر، وما لا يحتاجه أخرجه إلى وكيل فرعي أو مهارة أو سكربت. فالتفريع والتلخيص والتشغيل في الخلفية كلها تدفع الفترة القصيرة، لكنها توفّر أن يُعاد دفع ثمن سياق ضخم في كل دور. والموازنة بين الاثنين هي قرار الكلفة الحقيقي.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-caching-and-cost-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إدارة جلسة طويلة",
+   "title_en": "Managing a Long Session",
+   "title_px": 88,
+   "byline": "القسم التالي · إدارة جلسة طويلة",
+   "url": "/book/kinney/ai-development-setup/managing-a-long-session/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إدارة جلسة طويلة: إدارة جلسة طويلة.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

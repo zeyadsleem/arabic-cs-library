@@ -1,0 +1,100 @@
+{
+ "id": "kinney/openclaw--demonstrating-openclaw-memory",
+ "book": "kinney",
+ "title": "Demonstrating OpenClaw's Memory (عرض توضيحي لذاكرة OpenClaw)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "Demonstrating OpenClaw's Memory",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--demonstrating-openclaw-memory.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw-demonstrating-openclaw-memory-p01",
+   "kicker": "الهدف",
+   "kicker_en": "The goal",
+   "title": "علّم في جلسة واختبر في أخرى",
+   "title_en": "Teach in one session, test in another",
+   "items": [
+    "علّمه شيئًا في جلسة",
+    "وتحقّق أنه كتبه",
+    "ثم اختبره في جلسة جديدة"
+   ],
+   "narration": "العرض التوضيحي بسيط وهدفه واضح: أن تعلّم المساعد شيئًا في جلسة، وتتحقق أنه حفظه، ثم تختبر إن كان يتذكّره في جلسة جديدة تمامًا. والخطوة الثالثة هي التي تعطي الاختبار معناه، لأن التذكّر داخل الجلسة نفسها ليس ذاكرة بل سياق محادثة. والفصل بين الحالتين هو الفرق الذي يُقاس.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-demonstrating-openclaw-memory-p02",
+   "kicker": "التعليم",
+   "kicker_en": "Teaching",
+   "title": "اطلب حفظًا دائمًا صريحًا",
+   "title_en": "Ask for durable storage explicitly",
+   "code": "I want to test your long-term memory.\n\nPlease remember the following information about me:\n- My favorite fictional project is called Project Magpie.\n- Its stack is SvelteKit, TypeScript, Bun, and Neon Postgres.\n- I strongly prefer descriptive variable names.\n\nStore this as durable memory so you can recall it in future sessions.",
+   "code_caption": "معلومات تُحفظ لا تُذكر فقط",
+   "narration": "الطلب يسمّي ما يريد: حفظًا دائمًا يمكن استرجاعه في جلسات قادمة، لا معرفة داخل هذه المحادثة. وسمّى أيضًا ما يحفظه بدقة: مشروع خيالي واسمه وتقنيته وتفضيل في التسمية. والمشروع الخيالي هنا اختيار ذكي، لأنه يميّز المعلومة عن تفضيلاتك الحقيقية، فلا تختلط معلومات تجريبية بما تعتمد عليه فعلًا.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-demonstrating-openclaw-memory-p03",
+   "kicker": "التحقق",
+   "kicker_en": "Verify",
+   "title": "اقرأ الملف لا المحادثة",
+   "title_en": "Read the file, not the conversation",
+   "code": "Verify that you actually persisted the information.\nRead the relevant memory file from disk using your available tools.\nShow me the exact content and the full path of the file.\nDo not answer based solely on our conversation history.",
+   "code_caption": "دليل من الملف نفسه",
+   "narration": "خطوة التحقق تطلب دليلًا لا تأكيدًا: اقرأ الملف من القرص، وأظهر المحتوى والمسار الكامل، ولا تُجب من تاريخ المحادثة وحده. وسبب ذلك أن المساعد يستطيع أن «يتذكّر» داخل الجلسة بلا كتابة شيء. وطلب المحتوى والمسار معًا يجعل الجواب قابلًا للفحص: إما أن يوجد ملف، وإما أن يُقال صراحة إنه غير موجود.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-demonstrating-openclaw-memory-p04",
+   "kicker": "الجلسة",
+   "kicker_en": "Session",
+   "title": "ابدأ من جديد",
+   "title_en": "Start fresh",
+   "items": [
+    "افتح جلسة جديدة تمامًا",
+    "واسأل عن المعلومة",
+    "فالذاكرة تُقاس عبر الجلسات"
+   ],
+   "narration": "الخطوة الأخيرة أن تبدأ جلسة جديدة تمامًا ثم تسأل عن المعلومة. فما يظهر هنا هو ما انتقل فعلًا من جلسة إلى أخرى، لا ما بقي في سياق المحادثة. وإن لم يتذكّر، فالخلل إما في الكتابة أو في الاسترجاع، وفحص الملف في الخطوة السابقة يخبرك أيهما. وبهذا الترتيب يصير العرض التوضيحي تشخيصًا لا استعراضًا.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw-demonstrating-openclaw-memory-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعداد المتصفح واستخدامه",
+   "title_en": "Setting Up and Using the Browser",
+   "title_px": 88,
+   "byline": "القسم التالي · إعداد المتصفح واستخدامه",
+   "url": "/book/kinney/openclaw/browser-setup-and-use/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للعمل على صفحات لا تُقرأ بجلب بسيط، انتقل إلى إعداد المتصفح واستخدامه.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

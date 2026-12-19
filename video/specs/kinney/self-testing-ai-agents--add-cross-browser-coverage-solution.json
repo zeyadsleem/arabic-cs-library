@@ -1,0 +1,97 @@
+{
+ "id": "kinney/self-testing-ai-agents--add-cross-browser-coverage-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Solution",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--add-cross-browser-coverage-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-add-cross-browser-coverage-solution-p01",
+   "kicker": "الهدف",
+   "kicker_en": "The goal",
+   "title": "لا كل شيء في كل مكان",
+   "title_en": "Not everything everywhere",
+   "items": [
+    "الهدف ليس تشغيل كل شيء على كل متصفح",
+    "بل الاختبارات الصحيحة على المتصفحات الصحيحة",
+    "دون أن تصير الحلقة اليومية بائسة"
+   ],
+   "narration": "الهدف هنا ليس تشغيل كل شيء في كل مكان، بل تشغيل الاختبارات الصحيحة على المتصفحات الصحيحة دون أن تصير الحلقة الافتراضية بائسة. والفرق مهم: التشغيل الشامل يبدو أمانًا لكنه يبطئ كل تغيير، فيُتجاهل. والقاعدة أن يكون المتصفح الافتراضي واحدًا سريعًا، وأن يُضاف الباقي كدخان محدود.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-add-cross-browser-coverage-solution-p02",
+   "kicker": "المشاريع",
+   "kicker_en": "Projects",
+   "title": "ثلاثة مشاريع لا ثلاثة تشغيلات",
+   "title_en": "Three projects, not three full runs",
+   "code": "projects: [\n  { name: 'chromium', use: { ...devices['Desktop Chrome'] } },\n  { name: 'firefox-smoke', grep: /@cross-browser/,\n    use: { ...devices['Desktop Firefox'] } },\n  { name: 'webkit-smoke', grep: /@cross-browser/,\n    use: { ...devices['Desktop Safari'] } },\n]",
+   "code_caption": "مشروع افتراضي ومشروعا دخان",
+   "narration": "التهيئة تعرّف ثلاثة مشاريع: واحد افتراضي يعمل على المتصفح الأول، واثنان للدخان يعملان فقط على الاختبارات الموسومة. فالوسم هو ما يحدّد المجموعة، لا ملف منفصل. والقيمة أن التشغيل اليومي سريع، والتشغيل الشامل يُطلب صراحةً. ومن يجعل الجميع افتراضيًا يجعل كل تغيير يستغرق أضعاف الوقت فيُستغنى عنه.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-add-cross-browser-coverage-solution-p03",
+   "kicker": "الدخان",
+   "kicker_en": "Smoke",
+   "title": "اختبارات قليلة تُثبت الحياة",
+   "title_en": "A few tests that prove it lives",
+   "code": "test('home page renders', { tag: '@cross-browser' }, async ({ page }) => {\n  await page.goto('/');\n  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();\n});",
+   "code_caption": "صفحة تُفتح وعنوان يظهر",
+   "narration": "مجموعة الدخان قليلة عن قصد: اختبارات تثبت أن الصفحة تُفتح وأن العنصر الأساسي يظهر، موسومة للعمل في كل المتصفحات. فهي تكشف الانكسار الكبير بلا أن تكلّف وقتًا. والقاعدة أن تُختار هذه المجموعة بحسب خطر الانكسار لا بحسب التغطية: ما يعتمد على محرّك المتصفح هو ما يستحق أن يُكرَّر.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-add-cross-browser-coverage-solution-p04",
+   "kicker": "السكربتات",
+   "kicker_en": "Scripts",
+   "title": "أمران: السريع والكامل",
+   "title_en": "Two commands: fast and full",
+   "code": "{\n  \"scripts\": {\n    \"test\": \"playwright test --project=chromium\",\n    \"test:cross-browser\": \"playwright test --grep @cross-browser --project=chromium --project=firefox-smoke --project=webkit-smoke\"\n  }\n}",
+   "code_caption": "افتراضي سريع وكامل صريح",
+   "narration": "السكربتات تعبّر عن القاعدة: أمر افتراضي يعمل على مشروع واحد، وأمر صريح للتشغيل الشامل. فمن يريد التحقق السريع يجده بلا خيارات، ومن يريد التغطية يطلبها بالاسم. والقاعدة أن يكون المسار السريع هو الأسهل كتابةً، لأن الأسهل هو ما يُستخدم فعلًا. وما يحتاج تذكّرًا لن يُستخدم.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-add-cross-browser-coverage-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حلقات التحقق الليلية",
+   "title_en": "Nightly Verification Loops",
+   "title_px": 88,
+   "byline": "القسم التالي · حلقات التحقق الليلية",
+   "url": "/book/kinney/self-testing-ai-agents/nightly-verification-loops/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى الحلقات الليلية، انتقل إلى حلقات التحقق الليلية.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

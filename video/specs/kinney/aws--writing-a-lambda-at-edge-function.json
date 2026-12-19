@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--writing-a-lambda-at-edge-function",
+ "book": "kinney",
+ "title": "Writing a Lambda@Edge Function (كتابة دالة Lambda@Edge)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--writing-a-lambda-at-edge-function.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--writing-a-lambda-at-edge-function-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "دالة كاملة عند الحافة",
+   "title_en": "A full function at the edge",
+   "items": [
+    "ليست الدالة الخفيفة",
+    "تعمل في ذاكرات إقليمية",
+    "وتحمل مكتبات وشبكة"
+   ],
+   "narration": "تمثّل Lambda@Edge دالة كاملة تعمل في ذاكرات الحافة الإقليمية بدلًا من منطقة واحدة. فإن كانت الدالة الخفيفة تكفي لإعادة كتابة مسار أو إضافة رأس، فهذه تحتاج مكتبة تشفير أو استدعاءً شبكيًا، ولذلك تدفع ثمنًا في زمن البدء.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--writing-a-lambda-at-edge-function-p02",
+   "kicker": "الشرط",
+   "kicker_en": "The requirement",
+   "title": "المنطقة الأولى ونسخة مرقّمة",
+   "title_en": "us-east-1 and a numbered version",
+   "items": [
+    "تُنشأ في منطقة واحدة محدّدة",
+    "ويجب نشر نسخة مرقّمة",
+    "ولا يُستخدم الإصدار الأخير"
+   ],
+   "narration": "يجب إنشاء الدالة في منطقة شرق الولايات المتحدة الأولى، وهو الشرط نفسه الذي صادفتَه مع الشهادات. والخطوة الحاسمة التي تختلف عن الدوال العادية أن الربط يتطلّب نسخة منشورة مرقّمة، فلا يمكنك استخدام الإصدار الأخير غير المرقّم.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--writing-a-lambda-at-edge-function-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "طلب أو استجابة",
+   "title_en": "A request or a response",
+   "items": [
+    "الحدث سجلّات لا كائن مسطّح",
+    "وإرجاع الطلب يكمل المعالجة",
+    "وإرجاع الاستجابة يقصر الطريق"
+   ],
+   "narration": "بنية الحدث مختلفة عمّا استخدمته مع الواجهة: كائن فيه سجلّات، وداخل كل سجل تفاصيل الطلب. وإرجاع كائن الطلب يخبر الشبكة بمواصلة المعالجة، وإرجاع كائن استجابة يقصر مسار الطلب إلى الأصل ويرسل ما أعدّته. ولكل حدث نوعه: طلب المشاهد، أو طلب الأصل، أو استجابة الأصل.",
+   "duration": 22.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--writing-a-lambda-at-edge-function-p04",
+   "kicker": "النشر",
+   "kicker_en": "Publishing",
+   "title": "النسخ ليس فوريًا",
+   "title_en": "Replication is not instant",
+   "items": [
+    "الدور يحتاج خدمتين موثوقتين",
+    "والنسخ يأخذ دقائق",
+    "ولا متغيّرات بيئة"
+   ],
+   "narration": "دور التنفيذ يحتاج سياسة ثقة تسمح لخدمتين بافتراضه، لا واحدة، وهذا مختلف عن الدالة العادية. وعند الربط تنسخ AWS دالتك إلى ذاكرات الحافة، فالنشر ليس فوريًا ويحتاج دقائق، والتنظيف بعد فكّ الربط يستغرق ساعات. وتذكّر أن هذه الدوال لا تدعم متغيّرات البيئة التي يحدّدها المستخدم، فالإعداد يذهب إلى مكان آخر.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--writing-a-lambda-at-edge-function-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "رموز حالة تطبيقات SPA باستخدام Lambda@Edge",
+   "title_en": "SPA Status Codes with Lambda@Edge",
+   "title_px": 88,
+   "byline": "القسم التالي · رموز حالة تطبيقات SPA باستخدام Lambda@Edge",
+   "url": "/book/kinney/aws/spa-status-codes-with-lambda-edge/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى رموز حالة تطبيقات SPA باستخدام Lambda@Edge.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

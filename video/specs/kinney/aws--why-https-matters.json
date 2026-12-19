@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--why-https-matters",
+ "book": "kinney",
+ "title": "Why HTTPS Matters (لماذا تُهمّ HTTPS)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--why-https-matters.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--why-https-matters-p01",
+   "kicker": "السياق الآمن",
+   "kicker_en": "The secure context",
+   "title": "المتصفّح لن يسمح",
+   "title_en": "The browser will not let you",
+   "items": [
+    "ميزات محجوبة خلف السياق الآمن",
+    "والسياق الآمن يعني HTTPS",
+    "أو المضيف المحلي للتطوير"
+   ],
+   "narration": "إذا كنت تنشر على منصات الاستضافة فكل موقع شحنته كان يُقدَّم عبر HTTPS، وعلى الأرجح لم تفكر في الأمر أبدًا. على AWS الأمر قرار تتخذه أنت. وقد أمضت المتصفحات سنوات في حجب الميزات خلف السياقات الآمنة، فالكاميرا والحافظة وعمال الخدمة وواجهات كثيرة لا تعمل على صفحة غير آمنة.",
+   "duration": 24.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--why-https-matters-p02",
+   "kicker": "الثقة",
+   "kicker_en": "Trust",
+   "title": "شارة غير آمن وترتيب البحث",
+   "title_en": "A warning and a ranking signal",
+   "items": [
+    "إشارة ترتيب منذ سنوات",
+    "وشارة تحذير في المتصفّح",
+    "والمستخدم يقرأ الاثنين"
+   ],
+   "narration": "تستخدم محركات البحث HTTPS إشارة ترتيب منذ سنوات، والأثر وحده ليس هائلًا، لكنه يقترن بشارة تحذير في المتصفّح، فتتلقى مواقع غير آمنة ما تستحقه من الشك. والنتيجة أن الأمان هنا ليس طبقة لطيفة تضيفها في النهاية، بل شرط لما يعمل أصلًا.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--why-https-matters-p03",
+   "kicker": "المصافحة",
+   "kicker_en": "The handshake",
+   "title": "شهادة تُثبت الملكية",
+   "title_en": "A certificate proves ownership",
+   "items": [
+    "الخادم يقدّم شهادته",
+    "والمتصفّح يتحقق من الجهة المانحة",
+    "ثم يبدأ التشفير"
+   ],
+   "narration": "في مصافحة الاتصال يقدّم الخادم شهادته، فيتحقق المتصفّح من أن الجهة المانحة موثوقة وأن الشهادة تخص هذا النطاق وأنها سارية، ثم يبدأ تشفير الاتصال. ولا تحتاج إلى تفاصيل التشفير الداخلية لتستخدم الخدمة، لكن هذا النموذج الذهني يكفي لتصحيح أخطاء الشهادات لاحقًا.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--why-https-matters-p04",
+   "kicker": "الخدمة",
+   "kicker_en": "The service",
+   "title": "صانع الأقفال",
+   "title_en": "The locksmith",
+   "items": [
+    "شهادات مجانية ومُدارة",
+    "وتجديد تلقائي",
+    "ونطاق يُثبت ملكيته"
+   ],
+   "narration": "خدمة الشهادات في AWS مجانية: تطلب شهادة لنطاق تملكه، فتتحقق من الملكية، وتصدر الشهادة، وتتولّى التجديد. والنموذج الذهني: HTTPS هو القفل على الباب، والشهادة هي ما يثبت أنك تملك الباب، والخدمة هي صانع الأقفال الذي يجدد القفل قبل أن يصدأ. ولهذا تنتمي الشهادة إلى التخطيط لا إلى أسبوع الإطلاق.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--why-https-matters-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "طلب شهادة في ACM",
+   "title_en": "Requesting a Certificate in ACM",
+   "title_px": 88,
+   "byline": "القسم التالي · طلب شهادة في ACM",
+   "url": "/book/kinney/aws/requesting-a-certificate-in-acm/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى طلب شهادة في ACM.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

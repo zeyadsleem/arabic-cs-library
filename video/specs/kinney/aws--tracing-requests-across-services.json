@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--tracing-requests-across-services",
+ "book": "kinney",
+ "title": "Tracing Requests Across Services (تتبّع الطلبات عبر الخدمات)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Tracing Requests Across Services",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--tracing-requests-across-services.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-tracing-requests-across-services-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "المراقبة والقابلية للملاحظة",
+   "title_en": "Monitoring and observability",
+   "items": [
+    "المراقبة تخبرك بأن الأخطاء ارتفعت",
+    "والقابلية للملاحظة تتيح سؤال لماذا فشل هذا الطلب",
+    "فتتبع الخيوط إلى الجواب"
+   ],
+   "narration": "الإنذار يخبرك بأن شيئًا تعطّل، والسجلات تخبرك بما حدث. لكن حين يبلّغ مستخدم بأنه نقر على الزر ولم يحدث شيء، تحتاج إلى تتبّع ذلك الطلب الواحد من لحظة وصوله مرورًا بالدالة والجدول ثم عودته. وهذا هو الفرق بين المراقبة والقابلية للملاحظة: الأولى تخبرك بأن الأخطاء ارتفعت، والثانية تتيح لك أن تسأل لماذا فشل هذا الطلب تحديدًا.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-tracing-requests-across-services-p02",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "سجلات في أماكن متعددة",
+   "title_en": "Logs in several places",
+   "items": [
+    "كل خدمة تسجّل ما تراه هي",
+    "والبوابة تسجّل الطلب الوارد",
+    "والجدول ينشر مقاييس لا سجلات لكل طلب"
+   ],
+   "narration": "تطبيقك ينتج سجلات في أماكن متعددة: البوابة تسجّل الطلب الوارد بطريقته ومساره ورمزه وزمن استجابته، والدالة تسجّل ما يحدث داخلها، والجدول ينشر مقاييس زمن الاستجابة والسعة المستهلكة لكنه لا ينتج سجلًّا لكل طلب. فكل خدمة تحكي جزءًا، ولا شيء يربط الأجزاء بطلب واحد.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-tracing-requests-across-services-p03",
+   "kicker": "المعرّف",
+   "kicker_en": "The thread",
+   "title": "معرّف ترابط واحد",
+   "title_en": "One correlation id",
+   "code": "const requestId = event.requestContext.requestId;\nlog({ level: 'info', message: 'start', requestId });\nawait client.send(new GetCommand({ TableName: TABLE_NAME, Key: { id } }));\nlog({ level: 'info', message: 'done', requestId });",
+   "code_caption": "سجلات منظّمة تحمل المعرّف نفسه",
+   "narration": "الخيط الرابط معرّف ترابط: خذه من سياق الطلب، واكتبه في كل سجل منظّم تنتجه الدالة، ثم ابحث به في أدوات الاستعلام لتجمع قصة الطلب الواحد من أول سطر إلى آخره. والسجلات المنظّمة شرط: سطر حرّ لا يمكن البحث فيه بحقل، بينما كائن فيه مستوى ورسالة ومعرّف يُستعلم عنه بالحقل.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-tracing-requests-across-services-p04",
+   "kicker": "الاستعلام",
+   "kicker_en": "Querying",
+   "title": "ابحث بالمعرّف لا بالوقت",
+   "title_en": "Search by id, not by time",
+   "items": [
+    "خذ المعرّف من شكوى المستخدم أو من السجل",
+    "وابحث به في السجلات كلها",
+    "فترى الطلب كاملًا في استعلام واحد"
+   ],
+   "narration": "القيمة العملية أنك تصير قادرًا على الاستعلام بالمعرّف بدل التخمين بالوقت: تأخذ المعرّف من شكوى المستخدم أو من سجل البوابة، وتبحث به في السجلات كلها، فترى الطلب كاملًا. وهذا يحوّل التحقيق من رحلة في عدة لوحات إلى استعلام واحد، وهو الفرق بين إجابة في دقيقة وإجابة في ساعة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-tracing-requests-across-services-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمرين: إعداد إنذارات لدوال Lambda",
+   "title_en": "Exercise: Set Up Alarms for Your Lambda Functions",
+   "title_px": 88,
+   "byline": "القسم التالي · تمرين: إعداد إنذارات لدوال Lambda",
+   "url": "/book/kinney/aws/cloudwatch-alarms-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تمرين يضبط إنذارات على دوالك: تمرين: إعداد إنذارات لدوال Lambda.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

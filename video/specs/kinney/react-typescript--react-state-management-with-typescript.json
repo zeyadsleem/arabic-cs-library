@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--react-state-management-with-typescript",
+ "book": "kinney",
+ "title": "React State Management with TypeScript (إدارة حالة React مع TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--react-state-management-with-typescript.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--react-state-management-with-typescript-p01",
+   "kicker": "الاستنتاج",
+   "kicker_en": "Inference",
+   "title": "من القيمة الابتدائية",
+   "title_en": "From the initial value",
+   "items": [
+    "النوع يأتي من البداية",
+    "ويعمل في الحالات المباشرة",
+    "لكن له حالات حدّية"
+   ],
+   "narration": "استنتاج النوع مع خُطّاف الحالة يتبع نمطًا يمكن التنبّؤ به: النوع يأتي من القيمة الابتدائية التي تمرّرها. وهذا يعمل بإتقان في الحالات المباشرة، لكن ثمة حالات حدّية تفاجئ من يبدأ، والدرس يعرضها بالترتيب.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--react-state-management-with-typescript-p02",
+   "kicker": "المزلق",
+   "kicker_en": "The pitfall",
+   "title": "قيمة أولى ضيّقة",
+   "title_en": "A narrow first value",
+   "items": [
+    "قيمة أولى محدودة",
+    "تضيّق النوع",
+    "فلا يقبل غيرها"
+   ],
+   "narration": "المزلق الأول أن القيمة الأولى تضيّق النوع: حالة تبدأ بقيمة محدودة لا تقبل بعدها قيمة أخرى تحتاجها. والحل أن تعلن النوع صريحًا في موضع الاستدعاء، فتقول ما تقبله الحالة بدلًا من أن تتركه للاستنتاج.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--react-state-management-with-typescript-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "اتحاد يسمّي الحالات",
+   "title_en": "A union that names states",
+   "items": [
+    "حالة واحدة من عدة",
+    "لا رايات متفرقة",
+    "فتُقرأ بلا احتمال خاطئ"
+   ],
+   "narration": "الشكل الأنفع أن تكون الحالة اتحادًا يسمّي الحالات الممكنة: تحميل، أو نجاح ببياناته، أو خطأ برسالته. وبهذا لا تستطيع أن تكتب حالة تجمع النجاح والخطأ، وهو الخطأ الذي تسمح به الرايات المتفرقة دائمًا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--react-state-management-with-typescript-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "الفحص يصير كاملًا",
+   "title_en": "Exhaustive checks",
+   "items": [
+    "كل حالة تُعالَج",
+    "والمصرّف ينبّهك",
+    "إن نسيت واحدة"
+   ],
+   "narration": "الأثر أن الفحص يصير كاملًا: تعالج كل حالة في الاتحاد، وينبّهك المصرّف إن نسيت واحدة بعد أن تضيف حالة رابعة. وهذا ما يجعل تعديل الحالة آمنًا، لأن المصرّف يمرّ على كل موضع يعرضها ويطالبك بقرار.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--react-state-management-with-typescript-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأنواع الاتحادية المُميَّزة",
+   "title_en": "Discriminated Unions",
+   "title_px": 88,
+   "byline": "القسم التالي · الأنواع الاتحادية المُميَّزة",
+   "url": "/book/kinney/react-typescript/typescript-discriminated-unions/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الأنواع الاتحادية المُميَّزة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

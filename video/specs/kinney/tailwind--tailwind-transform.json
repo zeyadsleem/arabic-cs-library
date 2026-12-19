@@ -1,0 +1,103 @@
+{
+ "id": "kinney/tailwind--tailwind-transform",
+ "book": "kinney",
+ "title": "Transforms (التحويلات)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Transforms",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--tailwind-transform.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-transform-p01",
+   "kicker": "الخصائص",
+   "kicker_en": "The properties",
+   "title": "خمس خصائص تحت الأدوات",
+   "title_en": "Five properties under the utilities",
+   "items": [
+    "التحويل يطبّق الدوال",
+    "والأصل يحدّد نقطة البداية",
+    "والفضاء والمنظور يحكمان العمق"
+   ],
+   "narration": "تحويلات الأنماط تتيح تدوير العناصر وتحجيمها وإمالتها وإزاحتها في بعدين أو ثلاثة، والأدوات تقابل الخصائص مباشرة. وتحت الأدوات خمس خصائص: التحويل الذي يطبّق الدوال، ونقطة الأصل التي تحدّد من أين يبدأ الأثر، ونمط الفضاء الذي يحكم ما إذا كانت العناصر الفرعية في فضاء ثلاثي الأبعاد، والمنظور ونقطته اللذان يحدّدان عمق المشهد. والقاعدة أن تُفهم الخمس قبل الأدوات. والنتيجة تحكّم كامل.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-transform-p02",
+   "kicker": "التركيب",
+   "kicker_en": "Composition",
+   "title": "عدّة تأثيرات على عنصر",
+   "title_en": "Several effects on one element",
+   "code": "<div class=\"translate-x-4 rotate-45 scale-110 rounded bg-blue-500 p-6 text-white\">\n  Composed transforms\n</div>",
+   "code_caption": "أدوات تتجمّع في متغيّرات",
+   "narration": "يمكن تطبيق عدّة تأثيرات على عنصر واحد بأدوات متجاورة: إزاحة ودوران وتحجيم. والأدوات تتجمّع خلف الكواليس عبر متغيّرات في الأنماط، فيُطبَّق التأثير المركّب دفعة واحدة. والقاعدة أن تُكتب الأدوات معًا على العنصر لا في قواعد منفصلة، لأن الترتيب هو ما يحدّد النتيجة. والنتيجة سلوك متوقّع. والتعديل في سطر واحد. والقراءة تكشف التأثير المركّب فورًا.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-transform-p03",
+   "kicker": "العمق",
+   "kicker_en": "Depth",
+   "title": "البعد الثالث يحتاج أبًا",
+   "title_en": "The third dimension needs a parent",
+   "items": [
+    "الإزاحة على المحور الثالث تحتاج فضاءً ثلاثيًا",
+    "والمنظور يحدّد قوّة العمق",
+    "وبدونهما يبقى الأثر مسطّحًا"
+   ],
+   "narration": "الإزاحة على المحور الثالث تحتاج نمط فضاء ثلاثي الأبعاد على العنصر الأب، والمنظور يحدّد قوّة الإحساس بالعمق. وبدون الاثنين يبقى الأثر مسطّحًا مهما كانت القيم. والقاعدة أن يُضبط الأب أولًا ثم يُطبَّق التأثير على الابن، لأن ترتيب الإعداد هو سبب معظم الأخطاء. والنتيجة عمق مقنع. والتجربة بالعين هي الحكم. والتفصيل يظهر في أول محاولة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-tailwind-transform-p04",
+   "kicker": "الأصل",
+   "kicker_en": "The origin",
+   "title": "من أين يبدأ التحويل",
+   "title_en": "Where the transform begins",
+   "items": [
+    "الافتراضي مركز العنصر",
+    "وتغييره يغيّر مسار الحركة",
+    "فاختره بحسب المعنى"
+   ],
+   "narration": "التحويلات تنشأ من مركز العنصر افتراضيًا، وتغيير نقطة الأصل يغيّر مسار الحركة كلها: دوران من الزاوية يبدو كفتح باب، ومن المركز يبدو كدوران قرص. والقاعدة أن تُختار النقطة بحسب المعنى المراد لا بحسب الافتراضي. والأدوات توفّر تحكّمًا فيها. والنتيجة أثر يُقرأ كما قصدته. والفرق لا يظهر في الشيفرة بل في الإحساس. والاختبار البصري يحسم.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-tailwind-transform-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحركات المدمجة",
+   "title_en": "Built-In Animations",
+   "title_px": 88,
+   "byline": "القسم التالي · الحركات المدمجة",
+   "url": "/book/kinney/tailwind/built-in-animations/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الحركات المدمجة: الحركات المدمجة.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

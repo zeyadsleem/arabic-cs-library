@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--lambda-function-exercise",
+ "book": "kinney",
+ "title": "Exercise: Build and Deploy a Lambda Function (تمرين: بناء دالة Lambda ونشرها)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Exercise: Build and Deploy a Lambda Function",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--lambda-function-exercise.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-lambda-function-exercise-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "دالة من الصفر",
+   "title_en": "A function from scratch",
+   "items": [
+    "بلا معالجات إعداد في اللوحة",
+    "وبلا أطر عمل وبلا تجريدات",
+    "ودالة تُستدعى من سطر الأوامر وسجلات تُقرأ"
+   ],
+   "narration": "ستبني دالة وتنشرها من الصفر: بلا معالجات إعداد في وحدة التحكّم، وبلا أطر عمل، وبلا تجريدات. وبنهاية التمرين سيكون لديك دالة مكتوبة بلغة مجمّعة تعمل في السحابة، تستدعيها من سطر الأوامر وتقرأ سجلاتها. وهذا سير العمل نفسه الذي ستستخدمه لكل دالة تنشرها بعدها، فاعتد عليه الآن.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-lambda-function-exercise-p02",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "كل خطوة ملكك",
+   "title_en": "Every step is yours",
+   "items": [
+    "على المنصّة الجاهزة تدفع الشيفرة وتنتظر",
+    "وهنا تملك الكتابة والدور والتغليف والنشر",
+    "فتفهم ما يعمل وبأي أذونات"
+   ],
+   "narration": "على منصّة جاهزة يعني نشر دالة بلا خادم دفع الشيفرة وانتظار المنصّة لتدبّر الباقي. أما هنا فأنت تملك كل خطوة: كتابة المعالج، وإنشاء دور التنفيذ، وتضمين الشيفرة، ونشرها، والتحقّق من أنها تعمل. يبدو هذا عملًا إضافيًّا، وهو كذلك، لكنه يعني أنك تفهم بالضبط ما الذي يعمل وبأي أذونات وأين تنظر حين ينكسر شيء.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-lambda-function-exercise-p03",
+   "kicker": "السلوك",
+   "kicker_en": "The behaviour",
+   "title": "تحية ومعامل اختياري",
+   "title_en": "A greeting with an optional parameter",
+   "code": "{\n  \"requestContext\": { \"http\": { \"method\": \"GET\", \"path\": \"/greeting\" } },\n  \"queryStringParameters\": { \"name\": \"Lambda\" }\n}",
+   "code_caption": "الحدث التجريبي الذي تستدعي به الدالة",
+   "narration": "المطلوب دالة باسم محدّد تنشرها بحيث تقبل طلب قراءة مع معامل استعلام اختياري للاسم، وتُرجع استجابة بصيغة بيانات تحتوي تحية وطابعًا زمنيًّا. والحدث التجريبي على الشاشة هو ما تستدعي به الدالة: سياق الطلب ومعاملات سلسلة الاستعلام. ثم استدعها مرة أخرى بلا المعامل لتتحقّق من أن الحالة الافتراضية تعمل أيضًا.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-lambda-function-exercise-p04",
+   "kicker": "الفحص",
+   "kicker_en": "Checking",
+   "title": "السجلات هي الدليل",
+   "title_en": "The logs are the evidence",
+   "items": [
+    "أنشئ المشروع واكتب المعالج",
+    "ثم دور التنفيذ ثم التغليف والنشر",
+    "ثم استدعِ واقرأ مجموعة السجلات"
+   ],
+   "narration": "التمرين يمشي في خطوات لها نقاط تحقّق: أنشئ المشروع واكتب المعالج، ثم أنشئ دور التنفيذ، ثم غلّف وانشر، ثم استدعِ الدالة واقرأ السجلات. وقراءة السجلات ليست خطوة تجميلية: هي دليلك على أن الدالة نُفّذت فعلًا وبأي زمن، وهي المكان الذي تنظر فيه أولًا حين يفشل الاستدعاء أو يعود بخطأ.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-lambda-function-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "تمرين: بناء دالة Lambda ونشرها · الحل",
+   "url": "/book/kinney/aws/lambda-function-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية حلّ هذا التمرين كاملًا: الحل.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

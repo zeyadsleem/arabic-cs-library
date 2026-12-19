@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--running-workflows",
+ "book": "kinney",
+ "title": "Running Workflows (تشغيل سير العمل)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--running-workflows.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--running-workflows-p01",
+   "kicker": "المتى",
+   "kicker_en": "When",
+   "title": "سهلة البدء سهلة الندم",
+   "title_en": "Easy to start, easy to regret",
+   "items": [
+    "سكربت يتفرّع إلى مئة وكيل",
+    "وينفق استهلاكك قبل قهوتك",
+    "فاعرف متى يستحق العمل"
+   ],
+   "narration": "سير العمل الديناميكية سهلة البدء وسهلة الندم: سكربت يتفرّع إلى مئة وكيل سينفق بسعادة جزءًا كبيرًا من استهلاكك قبل أن تُنهي قهوتك. فاعرف متى يستحق العمل واحدًا منها.",
+   "duration": 14.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--running-workflows-p02",
+   "kicker": "الاستخدام",
+   "kicker_en": "Use",
+   "title": "تغطية كبيرة أو فحص خصمي",
+   "title_en": "Wide coverage or an adversarial check",
+   "items": [
+    "تغطية سطح كبير على التوازي",
+    "أو وكيل ثانٍ يحاول إسقاط النتيجة",
+    "وتتخطّاه لتعديل واحد"
+   ],
+   "narration": "فكّر في سير عمل عندما تريد تغطية سطح كبير على التوازي، أو فحوصًا تخاصمية حيث يحاول وكيل ثانٍ إسقاط نتيجة قبل أن تقبلها. وتتخطّاه عندما تجري تعديلًا واحدًا فقط، أو حين لا شيء يمكن أن يعمل على التوازي، أو حين قد تتغيّر الخطة أثناء التشغيل، أو حين تحتاج موافقة بشرية مخطَّطة بين المراحل.",
+   "duration": 27.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--running-workflows-p03",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "سقف التزامن لا الإجمالي",
+   "title_en": "A concurrency cap, not a total",
+   "items": [
+    "ستة عشر وكيلًا في وقت واحد",
+    "وأسقف للعناصر والوكلاء",
+    "والتفرّع الكبير يستنزف الحدّ"
+   ],
+   "narration": "الحدود هي ما يوقف الطمع: ستة عشر وكيلًا في وقت واحد افتراضيًا، قابلة للضبط إن كنت بالفعل تكره حدّ استهلاكك، فالتفرّع الكبير يستنزف الاشتراك أو الفاتورة أيًّا كان؛ وسقف للعناصر في كل استدعاء، وما زاد ينتظر في الطابور مكانًا شاغرًا؛ وسقف للوكلاء في كل تشغيل مع تحذير عند الاقتراب.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--running-workflows-p04",
+   "kicker": "الفشل",
+   "kicker_en": "Failure",
+   "title": "النجاح ادّعاء لا دليل",
+   "title_en": "Success is a claim, not evidence",
+   "items": [
+    "تفرّع جامح لا يمنعه شيء",
+    "وتصديق ملخّص الوكيل",
+    "وإعادة الإطلاق قد تكتب مرتين"
+   ],
+   "narration": "أنماط الفشل معروفة: تفرّع جامح لا يمنعه شيء، فسقف التزامن يحدّ من العاملين في وقت واحد لا من العدد الإجمالي؛ وتصديق ملخّص الوكيل، فالنجاح ادّعاء لا دليل؛ وإسقاط النتائج الجزئية بصمت، فالوكيل المتوقف ينتج قيمة فارغة تبقيها الخطّية في نتائجها؛ وإعادة إطلاق تشغيل متوقف تنفّذ كل شيء من أول خطوة متغيّرة، فإن كانت تكتب إلى أنظمة خارجية فقد تكتب مرتين، فاستخدم مفاتيح اللاتكرار.",
+   "duration": 32.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup--running-workflows-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأهداف والحلقات",
+   "title_en": "Goals and Loops",
+   "title_px": 88,
+   "byline": "القسم التالي · الأهداف والحلقات",
+   "url": "/book/kinney/ai-development-setup/goals-and-loops/",
+   "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الأهداف والحلقات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

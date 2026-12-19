@@ -1,0 +1,108 @@
+{
+ "id": "kinney/ai-development--claude-dot-md",
+ "book": "kinney",
+ "title": "CLAUDE.md (ملف CLAUDE.md)",
+ "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--claude-dot-md.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-dot-md-p01",
+   "kicker": "نظاما ذاكرة",
+   "kicker_en": "Two memory systems",
+   "title": "ذاكرة يكتبها الإنسان وأخرى تلقائية",
+   "title_en": "One written by you, one written for you",
+   "items": [
+    "كلتاهما سياق لا فرض",
+    "فشفّر ما يجب فرضه في الاختبارات والصلاحيات",
+    "أو في الخطّافات والتكامل المستمر"
+   ],
+   "narration": "لدى Claude Code نظاما ذاكرة: ذاكرة يكتبها الإنسان، وذاكرة تلقائية يكتبها الوكيل. وكلتاهما سياق لا فرض. وإذا وجب فرض شيء فشفّره في الاختبارات أو الفحص أو الصلاحيات أو الخطّافات أو التكامل المستمر، لا في ملف يُرجى أن يُقرأ.",
+   "duration": 17.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-dot-md-p02",
+   "kicker": "الملف الرئيسي",
+   "kicker_en": "The main file",
+   "title": "تعليمات دائمة قصيرة",
+   "title_en": "Short, durable instructions",
+   "items": [
+    "في جذر المستودع أو تحت مجلد الإعدادات",
+    "أو على مستوى المستخدم في بيتك",
+    "واربط بالتوثيق بدلًا من تحويله إلى دليل"
+   ],
+   "narration": "ملف CLAUDE.md هو ملف تعليمات المشروع الرئيسي الذي يكتبه الإنسان، ويمكن أن يسكن في جذر المستودع أو تحت مجلد الإعدادات، أو على مستوى المستخدم في بيتك. استخدمه للإرشاد الدائم: مدير الحزم، وأمر الفحص، وألا تُعدَّل الملفات المولَّدة. وأبقِه قصيرًا، واربط بتوثيق أعمق بدلًا من تحويل الملف إلى دليل.",
+   "duration": 21.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-dot-md-p03",
+   "kicker": "القواعد والاستيراد",
+   "kicker_en": "Rules and imports",
+   "title": "قاعدة مرتبطة بمسارات",
+   "title_en": "A rule scoped to paths",
+   "items": [
+    "استورد ملف الوكلاء بدل نسخه",
+    "واجعل القاعدة تخصّ ملفات بعينها",
+    "والمهارة لسير عمل له مراحل"
+   ],
+   "narration": "يدعم الملف الاستيراد بمراجع المسار، فإذا كان مستودعك يستخدم ملف الوكلاء المشترك فأنشئ ملف التعليمات يستورده، ليبقى مصدر واحد بدل نسختين تنحرفان. والقواعد في مجلد القواعد مفيدة للسياق المُنطَّق، إذ تحمل ترويسة تربط القاعدة بالملفات المعنية. أما المهارة فمكانها حين يكون لسير العمل مراحل وسكربتات ومراجع.",
+   "duration": 20.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-dot-md-p04",
+   "kicker": "الذاكرة التلقائية",
+   "kicker_en": "Auto memory",
+   "title": "انقل القرار إلى ملف مُصدَّر",
+   "title_en": "Move the decision to a versioned file",
+   "items": [
+    "الذاكرة التلقائية تساعد في نقل التفضيلات",
+    "لكنها ليست المكان الوحيد لسلوك المشروع",
+    "فانقل قرار الفريق إلى ملف مُصدَّر بإصدارات"
+   ],
+   "narration": "الذاكرة التلقائية يكتبها الوكيل، وقد تساعد في نقل التفضيلات إلى الأمام، لكن ينبغي ألا تصير المكان الوحيد الذي يسكن فيه سلوك مشروع مهم. وإذا التقطت ذاكرة تلقائية قرارًا حقيقيًا للفريق، فانقل ذلك القرار إلى ملف مُصدَّر بإصدارات يراه الشخص التالي ويراجعه.",
+   "duration": 18.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--claude-dot-md-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختيار النموذج",
+   "title_en": "Model Selection",
+   "title_px": 88,
+   "byline": "القسم التالي · اختيار النموذج",
+   "url": "/book/kinney/ai-development/claude-code-model-selection/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: اختيار النموذج، وكيف تسمّيه بشكل المهمة بدلًا من معرّفه.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

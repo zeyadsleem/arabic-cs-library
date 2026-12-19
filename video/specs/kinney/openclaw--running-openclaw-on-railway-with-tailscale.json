@@ -1,0 +1,106 @@
+{
+ "id": "kinney/openclaw--running-openclaw-on-railway-with-tailscale",
+ "book": "kinney",
+ "title": "Running OpenClaw on Railway with Tailscale (تشغيل OpenClaw على Railway مع Tailscale)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "Lecture 7 of 16 (المحاضرة 7 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--running-openclaw-on-railway-with-tailscale.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw--running-openclaw-on-railway-with-tailscale-p01",
+   "kicker": "المكان",
+   "kicker_en": "The place",
+   "title": "بوابة تعمل دائمًا",
+   "title_en": "A gateway that stays up",
+   "items": [
+    "استضافة جاهزة",
+    "بلا خادم تديره",
+    "فتعمل البوابة باستمرار"
+   ],
+   "narration": "الاستضافة الجاهزة مكان مريح لتشغيل بوابة تعمل باستمرار: لا تدير خادمًا ولا تبقى مرتبطًا بجهاز يعمل في بيتك. وهذا هو ما تحتاجه البوابة، لأنها لا تفيد إن كانت تعمل ساعات ثم تنطفئ حين تنطفئ حاسوبك.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--running-openclaw-on-railway-with-tailscale-p02",
+   "kicker": "الجزءان",
+   "kicker_en": "The two parts",
+   "title": "بوابة وشبكة خاصة",
+   "title_en": "A gateway and a private network",
+   "items": [
+    "خدمة تشغّل البوابة",
+    "وأخرى تنضم لشبكتك",
+    "فتمرّ الحركة من مكان آمن"
+   ],
+   "narration": "القوالب التي يستخدمها الدرس تجمع جزأين: خدمة تشغّل البوابة على شبكة الاستضافة الخاصة، وأخرى تنضم إلى شبكتك الخاصة وتمرّر الحركة إليها. وبهذا لا تُفتح البوابة للعالم، بل تصل إليها من داخل شبكتك.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--running-openclaw-on-railway-with-tailscale-p03",
+   "kicker": "القرار",
+   "kicker_en": "The decision",
+   "title": "لماذا هذا الطريق",
+   "title_en": "Why this route",
+   "items": [
+    "لا جهاز يبقى مشتعلًا",
+    "ولا منفذ للعالم",
+    "فتكسب الاستمرار والأمان"
+   ],
+   "narration": "الاختيار يفيد حين تريد استمرارًا بلا جهاز مخصص، وحين لا تريد فتح منفذ للعالم. والثمن أنك تعتمد على خدمة خارجية في التشغيل، وهذا قرار يجب أن تعرفه قبل أن تبدأ، لأنه يعني أن تعلّق جزءًا من عملك على حساب واستمرار غيرك.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--running-openclaw-on-railway-with-tailscale-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "وكيل يبقى متاحًا",
+   "title_en": "An agent that stays reachable",
+   "items": [
+    "يعمل وأنت نائم",
+    "ويصلك عبر قناتك",
+    "فتتغيّر الاستخدامات"
+   ],
+   "narration": "الأثر أن الوكيل يبقى متاحًا وأنت نائم: يعمل على جدوله، ويصلك على القناة التي تستخدمها، بلا أن تترك جهازًا مشتعلًا. وهذا يفتح الاستخدامات التي تتطلّب استمرارًا، كالمهام المجدولة والمراقبة اليومية.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw--running-openclaw-on-railway-with-tailscale-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاتصال بـ OpenClaw البعيد بوصفه عقدة مقترنة",
+   "title_en": "Connecting to a Remote OpenClaw as a Paired Node",
+   "title_px": 88,
+   "byline": "القسم التالي · الاتصال بـ OpenClaw البعيد بوصفه عقدة مقترنة",
+   "url": "/book/kinney/openclaw/connecting-a-remote-node/",
+   "note": "OpenClaw — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الاتصال بـ OpenClaw البعيد بوصفه عقدة مقترنة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

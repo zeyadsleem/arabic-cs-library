@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--principle-of-least-privilege",
+ "book": "kinney",
+ "title": "The Principle of Least Privilege (مبدأ الامتياز الأقل)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "The Principle of Least Privilege",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--principle-of-least-privilege.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-principle-of-least-privilege-p01",
+   "kicker": "الإغراء",
+   "kicker_en": "The temptation",
+   "title": "أرفق صلاحية المدير ويعمل كل شيء",
+   "title_en": "Attach admin and everything works",
+   "items": [
+    "لحظة تعترضك فيها إدارة الهوية",
+    "فتُرفق الصلاحية الكاملة ويعمل كل شيء",
+    "وهي تعمل جيدًا إلى أن تتوقف عن العمل"
+   ],
+   "narration": "ثمة نمط مُغري ستقابله لحظة تعترضك إدارة الهوية: تُرفق صلاحية المدير الكاملة، فيعمل كل شيء، وتكمل حياتك. وهي تعمل جيدًا إلى أن تتوقف عن العمل: إلى أن يتسرب مفتاح وصول، أو تكون في دالتك علة تسمح لمدخلات المستخدم بالوصول إلى استدعاء حزمة البرمجة، أو يحذف مطوّر مبتدئ قاعدة بيانات إنتاجية لأن روبوت التكامل لديه أذونات لم يحتجها يومًا.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-principle-of-least-privilege-p02",
+   "kicker": "المبدأ",
+   "kicker_en": "The principle",
+   "title": "ما يلزم للمهمة ولا شيء أكثر",
+   "title_en": "What the job needs, nothing more",
+   "items": [
+    "امنح فقط الأذونات اللازمة لإنجاز المهمة",
+    "وهو بديهي حين تقوله بصوت عالٍ",
+    "لكنه يتطلب انضباطًا في التنفيذ"
+   ],
+   "narration": "مبدأ الامتياز الأقل يقول: امنح فقط الأذونات اللازمة لإنجاز مهمة، ولا شيء أكثر. يبدو بديهيًّا حين تقوله بصوت عالٍ: لا تعطِ المتدرّب كلمة مرور الجذر. لكن عمليًّا يتطلب انضباطًا، فمن الأسهل الإفراط في المنح من تحديد الإجراءات الخمسة بالضبط التي تحتاجها خدمة ما.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-principle-of-least-privilege-p03",
+   "kicker": "البدل",
+   "kicker_en": "Wildcards",
+   "title": "علامة البدل هي الطريق الأكثر شيوعًا",
+   "title_en": "The wildcard is the commonest way in",
+   "code": "{\n  \"Effect\": \"Allow\",\n  \"Action\": \"s3:*\",\n  \"Resource\": \"*\"\n}",
+   "code_caption": "سياسة تسمح بكل إجراء على كل مورد",
+   "narration": "أنماط البدل هي الطريقة الأكثر شيوعًا التي تصبح بها السياسات مفرطة في السماح. ونوعان منها: إجراءات بعلامة بدل، أي كل إجراء في خدمة، وموارد بعلامة بدل، أي كل مورد في الحساب. وأي منهما يكفي لأن يصير المنح أوسع مما تصوّرته، والاثنان معًا يعطيان مفتاحًا يعمل على كل شيء تملكه.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-principle-of-least-privilege-p04",
+   "kicker": "التضييق",
+   "kicker_en": "Scoping",
+   "title": "ابدأ من الأوامر ثم ضيّق الموارد",
+   "title_en": "Start from the commands, then the resources",
+   "items": [
+    "اكتب ما تحتاج إلى فعله بالضبط",
+    "ثم اربط كل أمر بالإجراء المقابل",
+    "ثم ضيّق المورد إلى معرّف محدّد"
+   ],
+   "narration": "لتحسين السياسة ابدأ بما تحتاج إلى فعله: اكتب الأوامر التي سيشغّلها هذا المبدأ فعلًا. ثم اربط كل أمر بالإجراء المقابل في الخدمة، ثم ضيّق المورد إلى معرّف محدّد بدل علامة البدل. والنتيجة سياسة تُقرأ في الحادثة فتعرف ما كان مسموحًا وما لم يكن، وهي أرحم بكثير من سياسة تسمح بكل شيء ثم تُسأل ليلًا: من فعل هذا.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-principle-of-least-privilege-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعداد AWS CLI",
+   "title_en": "Setting Up the AWS CLI",
+   "title_px": 88,
+   "byline": "القسم التالي · إعداد AWS CLI",
+   "url": "/book/kinney/aws/setting-up-the-aws-cli/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إعداد أداة سطر الأوامر التي ستعمل بها: إعداد AWS CLI.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

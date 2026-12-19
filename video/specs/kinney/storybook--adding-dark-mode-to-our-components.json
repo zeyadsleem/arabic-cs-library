@@ -1,0 +1,106 @@
+{
+ "id": "kinney/storybook--adding-dark-mode-to-our-components",
+ "book": "kinney",
+ "title": "Supporting Dark Mode (دعم الوضع الداكن)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--adding-dark-mode-to-our-components.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--adding-dark-mode-to-our-components-p01",
+   "kicker": "البداية",
+   "kicker_en": "Starting out",
+   "title": "أداة الوضع الداكن",
+   "title_en": "The dark helper",
+   "items": [
+    "بادئة لا تُفعّل الصنف إلا في الداكن",
+    "والتبديل بما فعّلناه",
+    "لا بشيء مثبّت في المكوّن"
+   ],
+   "narration": "ثمة طرق عدة لإضافة الوضع الداكن، وأقلّها مقاومة ما تمنحه Tailwind: أداة مساعدة تُفعّل الصنف فقط عندما يبدأ عمل أي شيء اخترناه لتفعيل الوضع الداكن. فتصير القاعدة الواحدة صنفين: صنف للفاتح، وصنف مسبوق بالبادئة للداكن.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--adding-dark-mode-to-our-components-p02",
+   "kicker": "السمة",
+   "kicker_en": "The theme",
+   "title": "قيمتان لكل دور",
+   "title_en": "Two values per role",
+   "items": [
+    "جدول لكل حالة",
+    "بقيم الفاتح والداكن",
+    "لا لون واحد يصلح للاثنين"
+   ],
+   "narration": "بحسب نظام التصميم، لكل دور قيمتان: زر أساسي يأخذ درجة أغمق في الفاتح وأفتح في الداكن، وزر ثانوي أبيض في الفاتح ورمادي داكن في الداكن، وهكذا حتى النص والحد. والجدول هو ما يجعل التعديل قرارًا واحدًا بدلًا من تخمين في كل مكوّن.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--adding-dark-mode-to-our-components-p03",
+   "kicker": "التحديث",
+   "kicker_en": "Updating",
+   "title": "أضف الأصناف",
+   "title_en": "Add the classes",
+   "items": [
+    "الصنف نفسه مع البادئة",
+    "لكل حالة تفاعل",
+    "دون تغيير الشكل"
+   ],
+   "narration": "التحديث نفسه ميكانيكي: تكرّر الصنف مع البادئة لكل حالة تفاعل، الافتراضي والتحويم والنشط، وتضيف ما يلزم للنص والحد. ولا تغيّر شيئًا في الشكل، فالمكوّن يبقى كما هو ويتبدّل لونه وحده حين يتغيّر الوضع.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--adding-dark-mode-to-our-components-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The cost",
+   "title": "الثمن الذي تدفعه",
+   "title_en": "The price you pay",
+   "items": [
+    "صنفان لكل قاعدة",
+    "وكل مكوّن يتضاعف",
+    "فاعرف أين تتوقف"
+   ],
+   "narration": "الثمن أن كل قاعدة تصير صنفين، وكل مكوّن يتضاعف طوله، وصيانته تصير أثقل. ولذلك يُنصح بأن تعرف أين تتوقف: للوضع الداكن في مكوّنات قليلة هذه الطريقة أنسب، وحين يصير العدد كبيرًا يصبح المتغيّر أو السمة أنظف من تكرار الأصناف.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--adding-dark-mode-to-our-components-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "فرض الوضع الداكن",
+   "title_en": "Forcing Dark Mode",
+   "title_px": 88,
+   "byline": "القسم التالي · فرض الوضع الداكن",
+   "url": "/book/kinney/storybook/forcing-dark-mode/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى فرض الوضع الداكن.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

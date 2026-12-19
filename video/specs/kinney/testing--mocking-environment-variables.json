@@ -1,0 +1,103 @@
+{
+ "id": "kinney/testing--mocking-environment-variables",
+ "book": "kinney",
+ "title": "Mocking Environment Variables (محاكاة متغيرات البيئة)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Mocking Environment Variables",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--mocking-environment-variables.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-environment-variables-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "بدّل الوضع لا الملف",
+   "title_en": "Switch the mode, not the file",
+   "code": "vi.stubEnv('MODE', 'development');\n// ...\nvi.restoreAllMocks();",
+   "code_caption": "متغيّر بيئة مؤقّت",
+   "narration": "قد تريد التأكد من أن شيفرتك تتصرف كما هو متوقّع في ظل متغيّرات بيئة مختلفة. ويمكنك أن تتفنن في تصفية الاختبارات بحسب البيئة، أو أن تحاكي المتغيّر لبرهة. والثاني أبسط وأدق: تبديل قيمة داخل اختبار واحد ثم إعادتها. والقاعدة أن يكون التحكّم في الاختبار نفسه لا في طريقة تشغيله.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-environment-variables-p02",
+   "kicker": "الحالتان",
+   "kicker_en": "Two states",
+   "title": "وضعان في ملف واحد",
+   "title_en": "Two modes in one file",
+   "items": [
+    "مجموعة للوضع التطويري",
+    "وأخرى للإنتاجي",
+    "وكل واحدة تُعدّ متغيّرها"
+   ],
+   "narration": "المثال يعرض مجموعتين: واحدة للوضع التطويري وأخرى للإنتاجي، وكل واحدة تُعدّ متغيّرها في التهيئة وتُعيد كل شيء بعده. وبهذا تُختبر الحالتان في ملف واحد بلا تبديل إعدادات خارجية. والقاعدة أن تُكتب الحالتان معًا، لأن اختبار حالة واحدة يترك الأخرى بلا فحص. والثانية هي التي تُنسى عادة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-environment-variables-p03",
+   "kicker": "الأهم",
+   "kicker_en": "The important one",
+   "title": "أنها لا تسجّل في الإنتاج",
+   "title_en": "That it stays quiet in production",
+   "items": [
+    "التأكد من التسجيل في التطوير سهل",
+    "والأهم أن لا تسجّل في الإنتاج",
+    "فالصمت هو السلوك المطلوب"
+   ],
+   "narration": "الأهم من التأكد من أن الشيفرة تسجّل في التطوير هو التأكد من أنها لا تسجّل في الإنتاج. فالصمت هو السلوك المطلوب هناك، وهو ما لا يلاحظه أحد إن اختلّ: لا خطأ يظهر، بل سطور تُطبع لكل مستخدم. والقاعدة أن تختبر ما يجب ألّا يحدث مع ما يجب أن يحدث، لأن الغياب لا يشتكي.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-environment-variables-p04",
+   "kicker": "الإعادة",
+   "kicker_en": "Restoring",
+   "title": "أعد ما أخذته",
+   "title_en": "Put back what you took",
+   "items": [
+    "أعد المتغيّرات بعد كل اختبار",
+    "وأعد البدائل معها",
+    "فلا يتسرّب شيء إلى غيرك"
+   ],
+   "narration": "التهيئة تُعيد كل شيء بعد كل اختبار: المتغيّرات والبدائل. وهذا ليس تفصيلًا شكليًا، فمتغيّر بيئة يُترك في وضع الإنتاج يجعل كل اختبار تالٍ يعمل في بيئة غير بيئته. والقاعدة أن يُعاد كل ما غُيّر في خطّاف تلقائي، لا أن يُتذكّر في نهاية الملف. والنسيان هنا يُنتج فشلًا في موضع لا علاقة له بالسبب.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-mocking-environment-variables-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "محاكاة الاعتماديات",
+   "title_en": "Mocking Dependencies",
+   "title_px": 88,
+   "byline": "القسم التالي · محاكاة الاعتماديات",
+   "url": "/book/kinney/testing/mocking-dependencies/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي محاكاة الاعتماديات: محاكاة الاعتماديات.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

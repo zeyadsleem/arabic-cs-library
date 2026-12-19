@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--building-a-popover",
+ "book": "kinney",
+ "title": "Popover (بناء نافذة منبثقة)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Popover",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--building-a-popover.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-popover-p01",
+   "kicker": "البنية",
+   "kicker_en": "The structure",
+   "title": "زر مرتبط بعنصر",
+   "title_en": "A button bound to an element",
+   "code": "<div>\n  <button popovertarget=\"button-menu\" class=\"bg-sky-50\">Menu</button>\n  <div id=\"button-menu\" popover>\n    <button>Settings</button>\n    <button>Profile</button>\n    <button>Logout</button>\n  </div>\n</div>",
+   "code_caption": "خاصية تربط بمعرّف",
+   "narration": "البنية تستخدم واجهة النافذة المنبثقة الأصلية في اللغة: زر يحمل خاصية تشير إلى معرّف العنصر الذي سيظهر، والعنصر نفسه يحمل خاصية تجعله نافذة منبثقة. والقاعدة أن يُربط بالمعرّف لا بالشيفرة، لأن المتصفّح يتولّى المنطق. والبنية دلالية فتعمل بلا أنماط. والاسم في المعرّف يصف الغرض. وهذا يجعل ما تبقّى تنسيقًا لا برمجة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-popover-p02",
+   "kicker": "المنطق",
+   "kicker_en": "The logic",
+   "title": "المتصفّح يتولّى الإظهار",
+   "title_en": "The browser handles the showing",
+   "items": [
+    "لا شيفرة لإظهار أو إخفاء",
+    "ولا حالة في المكوّن",
+    "فنبقي التنسيق وحده"
+   ],
+   "narration": "المتصفّح يتولّى منطق الإظهار والإخفاء تلقائيًا، فلا تحتاج حالة ولا مستمعًا ولا شيفرة تبديل. والقاعدة أن تُترك له ما يجيده، لأن إعادة بناء المنطق يدويًا تُضيف أعطالًا بلا مقابل. وما يبقى عليك أن تُنسّق النافذة وزرّها بجمال. وهذا يقلّل الشيفرة كثيرًا. والسلوك الافتراضي يشمل الإغلاق عند النقر خارجها. والاعتماد عليه قرار واعٍ.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-popover-p03",
+   "kicker": "الزر",
+   "kicker_en": "The trigger",
+   "title": "يبدو قابلًا للنقر",
+   "title_en": "Looking clickable",
+   "code": "<button\n  popovertarget=\"button-menu\"\n  class=\"rounded-md bg-slate-600 px-3 py-2 text-sm font-semibold text-white shadow-xs hover:bg-slate-500 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-slate-600\"\n>Menu</button>",
+   "code_caption": "خلفية وحشو وحدود تركيز",
+   "narration": "تنسيق الزر يجعله يبدو قابلًا للنقر: زوايا ناعمة، وخلفية داكنة، وحشو مريح، وخطّ ثقيل، وظلّ خفيف، وحالة مرور بالفأرة. والأهمّ حدود تركيز واضحة لمن يستخدم لوحة المفاتيح. والقاعدة ألا يُحذف مؤشّر التركيز أبدًا، لأنه المسار الوحيد لمن لا يستخدم الفأرة. وحالة المرور إشارة بصرية لا زينة. والنتيجة زر يُفهم بلا شرح. والتفاصيل هنا وظيفية.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-popover-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "منبثقة لا نافذة حوار",
+   "title_en": "A popover, not a dialog",
+   "items": [
+    "تُغلق بالنقر خارجها",
+    "ولا تحبس التركيز داخلها",
+    "فليست بديلًا عن حوار"
+   ],
+   "narration": "النافذة المنبثقة ليست نافذة حوار: تُغلق بالنقر خارجها ولا تحبس التركيز داخلها، فمن يتنقّل بلوحة المفاتيح قد يخرج منها إلى الصفحة. والقاعدة أن تُستخدم للقوائم والأدوات الصغيرة، ويُستخدم الحوار حين يجب أن يبقى المستخدم داخل عنصر واحد. والخلط بينهما يُنتج تجربة مربكة. والاختيار يتبع الغرض لا الشكل. والفرق يظهر عند أول استخدام بلوحة المفاتيح.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-building-a-popover-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء نافذة منبثقة",
+   "title_en": "Modal",
+   "title_px": 88,
+   "byline": "الاقتطاع والالتفاف · بناء نافذة منبثقة",
+   "url": "/book/kinney/tailwind/building-a-modal/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بناء نافذة منبثقة: بناء نافذة منبثقة.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

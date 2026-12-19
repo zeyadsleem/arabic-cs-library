@@ -1,0 +1,106 @@
+{
+ "id": "kinney/testing--error-handling-and-edge-case-testing",
+ "book": "kinney",
+ "title": "Testing Edge Cases (اختبار الحالات الحدّية)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--error-handling-and-edge-case-testing.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--error-handling-and-edge-case-testing-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "شيفرتك ستتعطّل",
+   "title_en": "Your code will break",
+   "items": [
+    "الأخطاء تحدث للجميع",
+    "والاختبار يجعل الانهيار متوقّعًا",
+    "لا مفاجأة في الإنتاج"
+   ],
+   "narration": "الحالات الحدّية هي ما يفعله المستخدمون والزملاء حين لا يقرأون ما توقّعته. والأمر المسلّم به أن شيفرتك ستتعطّل، فاختبار معالجة الأخطاء لا يمنع الانهيار بل يجعله يحدث في الاختبار لا عند من يستخدم تطبيقك.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--error-handling-and-edge-case-testing-p02",
+   "kicker": "المكاسب",
+   "kicker_en": "The gains",
+   "title": "ثلاثة أشياء تكسبها",
+   "title_en": "Three things you gain",
+   "items": [
+    "معالجة سليمة للأخطاء",
+    "ومنع إخفاق صامت",
+    "وفرض تحقّق على المدخلات"
+   ],
+   "narration": "ثلاثة مكاسب: أن تتأكد أن الدوال ترمي الأخطاء كما ينبغي، وأن تتجنّب الحالات التي تفشل فيها الشيفرة بصمت فيصير التنقيح عذابًا، وأن تفرض التحقّق على المدخلات غير الصالحة. والإخفاق الصامت أخطر الثلاثة لأنه لا يترك أثرًا.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--error-handling-and-edge-case-testing-p03",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "سلسلة إلى عدد",
+   "title_en": "A string into a number",
+   "items": [
+    "دالة تحوّل النص إلى عدد",
+    "فجرّب نصًا غير رقمي",
+    "وجرّب قيمة فارغة"
+   ],
+   "narration": "المثال دالة تحوّل السلاسل النصية إلى أعداد، وتريد أن تتأكد أنها لا تنفجر حين تعطى ما لا تستطيع التعامل معه: نصًا لا يمثّل رقمًا، أو قيمة فارغة. والاختبار هنا يسأل سؤالين: هل رمى خطأً، وهل الخطأ هو الذي تريده.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--error-handling-and-edge-case-testing-p04",
+   "kicker": "العادة",
+   "kicker_en": "The habit",
+   "title": "اكتب الحالة قبل الكود",
+   "title_en": "Write the case before the code",
+   "items": [
+    "فكّر في المدخل السيئ",
+    "قبل أن تكتب المعالجة",
+    "فتصير الحالة جزءًا من التصميم"
+   ],
+   "narration": "العادة التي تستحقّ أن تبقى أن تكتب الحالة الحدّية قبل أن تكتب معالجتها: فكّر في المدخل السيئ أولًا، فيصير جزءًا من تصميمك لا تصحيحًا لاحقًا. وهذا يغيّر شكل الدالة نفسها، لأنك تعرف مسبقًا ما ستفعل حين يفشل شيء.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--error-handling-and-edge-case-testing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مساواة المراجع",
+   "title_en": "Referential Equality",
+   "title_px": 88,
+   "byline": "القسم التالي · مساواة المراجع",
+   "url": "/book/kinney/testing/beyond-strict-equality/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى مساواة المراجع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

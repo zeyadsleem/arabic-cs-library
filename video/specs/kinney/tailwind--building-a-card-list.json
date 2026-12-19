@@ -1,0 +1,103 @@
+{
+ "id": "kinney/tailwind--building-a-card-list",
+ "book": "kinney",
+ "title": "Building a Card List (بناء قائمة بطاقات)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Building a Card List",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--building-a-card-list.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-card-list-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "بنية بلا تنسيق",
+   "title_en": "Structure without style",
+   "items": [
+    "ثلاث بطاقات إشعارات مكدّسة",
+    "تتداخل معًا بلا فواصل",
+    "فتصير قائمة تحتاج تنفيسًا"
+   ],
+   "narration": "نبدأ ببنية صحيحة بلا أي تنسيق: ثلاث بطاقات إشعارات مكدّسة رأسيًا، لكنها تتداخل معًا فلا يظهر أين تنتهي واحدة وتبدأ الأخرى. والقاعدة أن تُكتب البنية أولًا ثم التنسيق، لأن الشجرة الواضحة تجعل الأنماط قرارات صغيرة. والهدف أن يكون كل عنصر منفصلًا بصريًا عن غيره. والبنية هنا دلالية: عنوان ونصّ وزمن. والوضوح يبدأ من العناصر لا من الألوان.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-card-list-p02",
+   "kicker": "الحاوية",
+   "kicker_en": "The container",
+   "title": "عرض محدود وظلّ خفيف",
+   "title_en": "A capped width and a soft shadow",
+   "code": "<div class=\"mx-auto max-w-md rounded-lg bg-white shadow-sm\">\n  <div class=\"p-4\">\n    <h3 class=\"font-semibold text-slate-900\">New message from Sarah</h3>\n    <p class=\"mt-1 text-sm text-slate-600\">Hey! Are we still on for lunch?</p>\n    <span class=\"mt-2 block text-xs text-slate-400\">2 minutes ago</span>\n  </div>\n</div>",
+   "code_caption": "حاوية ثم بطاقات",
+   "narration": "التحسين يبدأ بالحاوية: عرض محدود وتوسيط، وخلفية بيضاء وزوايا ناعمة وظلّ خفيف. ثم كل بطاقة بحشوة مريحة وتدرّج طباعي: عنوان ثقيل، ونصّ أخفّ، وزمن أصغر وأبهت. والقاعدة أن يحمل التدرّج الطباعي معنى، لأن العين تقرأ الأهمّ أولًا بلا تعليمات. والألوان الهادئة للمحتوى الثانوي تُبعده عن المركز. والنتيجة قائمة تُقرأ بسرعة. والتفاصيل هنا هي الفرق.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-card-list-p03",
+   "kicker": "الفاصل",
+   "kicker_en": "The separator",
+   "title": "حدّ يفصل ولا يُضيف",
+   "title_en": "A border that separates without adding",
+   "items": [
+    "الفاصل بين البطاقات لا حولها",
+    "والحدّ العلوي يكفي",
+    "فلا تتضاعف الخطوط"
+   ],
+   "narration": "الفصل بين البطاقات يحتاج حدًّا واحدًا لا إطارًا حول كل واحدة، لأن الحدّ العلوي على كل بطاقة يُنتج خطًّا بينها بلا تكرار. والقاعدة أن يُضاف الحدّ إلى العنصر التالي لا إلى الجميع، فتصير الحوافّ نظيفة. والإطار الكامل يُنتج خطوطًا مزدوجة تُقرأ كثقل بصري. والفرق يظهر في أول نظرة. والتفصيل يفسد التنسيق كله إن أُغفل.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-card-list-p04",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "لماذا لا تكفي المسافة الرأسية",
+   "title_en": "Why vertical spacing is not enough",
+   "items": [
+    "المسافة تفصل لكن لا تُحدّد",
+    "والبطاقة تحتاج حدًّا أو ظلًّا",
+    "وإلا صارت كتلة واحدة"
+   ],
+   "narration": "المسافة الرأسية بين العناصر تفصلها لكنها لا تُحدّد شكل كل بطاقة، فإن أردت بطاقات متمايزة تحتاج حدًّا أو ظلًّا. والقاعدة أن يُختار الفاصل بحسب ما تريد أن تراه العين: خطّ يفصل، أو ظلّ يرفع. والاثنان معًا يُنتجان ضجيجًا. والاختيار قرار تصميم لا قاعدة. ولذلك لا يكفي نمط واحد في كل سياق. والقراءة البصرية تحسم.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-building-a-card-list-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معدِّلات",
+   "title_en": "Group and Peer Modifiers",
+   "title_px": 88,
+   "byline": "القسم التالي · معدِّلات",
+   "url": "/book/kinney/tailwind/group-and-peer-modifiers/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي معدِّلات.",
+   "reveal_at": "auto",
+   "duration": 4.2
+  }
+ ]
+}

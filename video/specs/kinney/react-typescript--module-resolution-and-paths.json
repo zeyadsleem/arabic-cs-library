@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-typescript--module-resolution-and-paths",
+ "book": "kinney",
+ "title": "Module Resolution and Paths (حلّ الوحدات ومساراتها)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Module Resolution and Paths",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--module-resolution-and-paths.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-module-resolution-and-paths-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "سلاسل تصعد وتنزل",
+   "title_en": "Chains that climb and descend",
+   "code": "import Button from '../../../components/ui/Button';\nimport { formatDate } from '../../../../utils/date';\n\n// what happens when you move this file?",
+   "code_caption": "مسار هشّ ينكسر بالنقل",
+   "narration": "المجلدات العميقة تحوّل الاستيراد إلى كابوس: مسارات نسبية تصعد درجتين أو ثلاثًا في كل ملف، وتنكسر متى نقلت ملفًا أو أعدت الهيكلة. والمشكلة ليست في الكتابة الطويلة بل في الهشاشة: كل مسار نسبي يحمل افتراضًا عن موضع الملف، والافتراض يخيب عند أول نقل. والاستيراد المطلق يُلغي هذا الافتراض.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-module-resolution-and-paths-p02",
+   "kicker": "الضبط",
+   "kicker_en": "Config",
+   "title": "مسار أساس وخريطة",
+   "title_en": "A base and a map",
+   "code": "{\n  \"compilerOptions\": {\n    \"baseUrl\": \".\",\n    \"paths\": {\n      \"@/*\": [\"src/*\"],\n      \"@/components/*\": [\"src/components/*\"],\n      \"@/utils/*\": [\"src/utils/*\"]\n    }\n  }\n}",
+   "code_caption": "بادئة تشير إلى المصدر",
+   "narration": "الضبط يُكتب في تهيئة الأنواع: مسار أساس وخريطة بادئات تشير إلى مجلدات المصدر. فتصير الاستيرادات مطلقة وقصيرة، وتبقى صحيحة مهما نقلت الملف داخل الشجرة. والقيمة الحقيقية أن الاستيراد يعبّر عن موضع الشيء في المشروع لا عن المسافة بينه وبينك. وهذا ما يجعل الشيفرة تُقرأ بلا حساب مسافات.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-module-resolution-and-paths-p03",
+   "kicker": "التوافق",
+   "kicker_en": "Agreement",
+   "title": "أداة الأنواع والمجمّع معًا",
+   "title_en": "Types and bundler together",
+   "items": [
+    "ضبط الأنواع لا يكفي",
+    "فالمجمّع يحتاج الخريطة نفسها",
+    "وإلا نجح الفحص وفشل البناء"
+   ],
+   "narration": "الضبط لا يكتمل في مكان واحد: أداة الأنواع تفهم البادئات، لكن المجمّع يحتاج الخريطة نفسها ليجد الملف عند البناء. وإن اختلف الاثنان نجح فحص الأنواع وفشل البناء أو العكس. والقاعدة أن تُكتب الخريطة مرة وتُستهلك في الموضعين، أو تُولَّد من مصدر واحد. والاختلاف الصامت بينهما من أكثر ما يستهلك الوقت في التشخيص.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-module-resolution-and-paths-p04",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "أدوات الاختبار تحتاجها أيضًا",
+   "title_en": "Test tooling needs it too",
+   "items": [
+    "كل أداة تقرأ الاستيرادات تحتاج الخريطة",
+    "وإلا فشل الاختبار على استيراد صحيح",
+    "فعدّها من الإعداد لا من الإضافات"
+   ],
+   "narration": "الأدوات التي تقرأ الاستيرادات كلها تحتاج الخريطة: أداة الأنواع والمجمّع وأداة الاختبار وأداة الفحص. ونسيان واحدة يجعل الاختبار يفشل على استيراد صحيح، فيبدو أن المشكلة في الشيفرة لا في الإعداد. والقاعدة أن تعدّ الخريطة جزءًا من الإعداد الأساسي لا إضافة تُصلح لاحقًا. ومن ينسى أداة يدفع الثمن في كل تشغيل.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-module-resolution-and-paths-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ضبط الفحص الساكن والتنسيق",
+   "title_en": "Setting Up Linting and Formatting",
+   "title_px": 88,
+   "byline": "القسم التالي · ضبط الفحص الساكن والتنسيق",
+   "url": "/book/kinney/react-typescript/setting-up-linting-and-formatting/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "لضبط الفحص الساكن والتنسيق، انتقل إلى ضبط الفحص الساكن والتنسيق.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

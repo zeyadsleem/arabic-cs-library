@@ -1,0 +1,103 @@
+{
+ "id": "kinney/testing--running-tests-for-related-files",
+ "book": "kinney",
+ "title": "Only Running Tests For Related Files (تشغيل اختبارات الملفات ذات الصلة فقط)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Only Running Tests For Related Files",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--running-tests-for-related-files.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-running-tests-for-related-files-p01",
+   "kicker": "اللحظة",
+   "kicker_en": "The moment",
+   "title": "إعادة تشغيل كل شيء",
+   "title_en": "Rerunning everything",
+   "items": [
+    "كنت تعمل على ملف صغير",
+    "ثم يأتي وقت تشغيل المجموعة كلها",
+    "فتدفع دقائق لفحص دالة واحدة"
+   ],
+   "narration": "كنت تعمل على شيفرة وتتنقّل بين الملفات، ثم تأتي لحظة إعادة تشغيل الاختبارات: كلها بلا استثناء. والقاعدة أن هذه اللحظة ليست ضرورة بل عادة، لأن بناء كاملًا لفحص دالة صغيرة وقت مهدور. والوقت المهدور هنا لا يُلاحَظ لأنه موزّع على اليوم. والحلّ أن تطلب تشغيل ما يتصل بما لمست. وهذا يحفظ الدورة قصيرة، وهي أهم ما في الاختبارات.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-running-tests-for-related-files-p02",
+   "kicker": "الأمر",
+   "kicker_en": "The command",
+   "title": "اختبارات ما لمسته",
+   "title_en": "The tests for what you touched",
+   "code": "npx vitest related path/to/your/file.js",
+   "code_caption": "أمر واحد بمسار ملف",
+   "narration": "الأداة توفّر أمرًا يشغّل الاختبارات المرتبطة بما لمسته، لا المجموعة كلها. فتمرّر مسار الملف الذي عدّلته، فتشغّل الاختبارات التي تستورده أو تمرّ به. والقاعدة أن يُستخدم في أثناء التطوير لا في التكامل، لأن البوابة النهائية يجب أن تشغّل كل شيء. والفرق بين الاستخدامين هو الفرق بين حلقة سريعة وحكم نهائي. والسرعة هنا تخدم التكرار لا الثقة.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-running-tests-for-related-files-p03",
+   "kicker": "المبدأ",
+   "kicker_en": "The principle",
+   "title": "أكثر من ملف في أمر واحد",
+   "title_en": "More than one file at once",
+   "items": [
+    "تمرّر عدة مسارات في الأمر نفسه",
+    "فتُشغَّل اختبارات كل ما لمسته",
+    "والمبدأ واحد لا يتغيّر"
+   ],
+   "narration": "المبدأ نفسه يعمل مع عدة ملفات: تمرّر مساراتها في الأمر الواحد فتُشغَّل اختبارات كل ما لمسته. والقاعدة أن تجمع ما عدّلته في استدعاء واحد بدل استدعاءات متتابعة، لأن كل استدعاء يبني من جديد. والعادة العملية أن تُلحق الأمر بخطوة الحفظ أو تُدخله في سير عملك اليومي. وهذا يحوّل الاختبار من حدث إلى جزء من الكتابة. والفرق في الإيقاع كبير.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-running-tests-for-related-files-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ليست بديلًا عن المجموعة",
+   "title_en": "Not a replacement for the suite",
+   "items": [
+    "لا ترى أثر تغييرك على ملف لم تذكره",
+    "والمجموعة الكاملة تبقى في التكامل",
+    "فهي تسريع لا تحقّق نهائي"
+   ],
+   "narration": "الأمر يشغّل ما يرتبط بالملفات التي سمّيتها، وهذا يعني أنه لا يرى أثر تغييرك على ملف لم تذكره. والقاعدة أن تبقى المجموعة الكاملة في التكامل المستمر، لأن الترابط غير المباشر لا يُكتشف بهذه الطريقة. والاستخدام الخاطئ أن يُعتمد عليه وحده فيظنّ المرء أن كل شيء سليم. وهو أداة تسريع لا أداة تحقّق نهائي. والتمييز بينهما هو ما يمنع ثقة زائفة.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-running-tests-for-related-files-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استراتيجيات اختبار المنطق الشرطي",
+   "title_en": "Strategies For Testing Conditional Logic",
+   "title_px": 88,
+   "byline": "القسم التالي · استراتيجيات اختبار المنطق الشرطي",
+   "url": "/book/kinney/testing/strategies-for-testing-conditional-logic/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي استراتيجيات اختبار المنطق الشرطي: استراتيجيات اختبار المنطق الشرطي.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

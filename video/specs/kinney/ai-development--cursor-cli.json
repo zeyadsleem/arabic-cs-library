@@ -1,0 +1,108 @@
+{
+ "id": "kinney/ai-development--cursor-cli",
+ "book": "kinney",
+ "title": "Cursor Command Line Interface (واجهة سطر أوامر Cursor)",
+ "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-cli.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-cli-p01",
+   "kicker": "الأمر",
+   "kicker_en": "The command",
+   "title": "وكيل في الطرفية",
+   "title_en": "An agent in the terminal",
+   "items": [
+    "واجهة سطر الأوامر تشغّل الأمر agent",
+    "مناسبة حين تنتمي المهمة إلى الطرفية",
+    "أو حين تريد سطح وكيل قابلًا للبرمجة النصية"
+   ],
+   "narration": "تستخدم واجهة سطر أوامر Cursor الأمر agent. وهي مفيدة عندما تنتمي المهمة إلى الطرفية، أو عندما تريد سطح وكيل قابلًا للبرمجة النصية يدخل في سكربتك بدل أن يجلس في نافذة محادثة.",
+   "duration": 14.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-cli-p02",
+   "kicker": "الجلسات",
+   "kicker_en": "Sessions",
+   "title": "استئناف وتسليم إلى السحابة",
+   "title_en": "Resume, and hand off to the cloud",
+   "items": [
+    "استأنف الجلسات وتابع أحدثها",
+    "وسلّم العمل إلى السحابة برمز في بداية الطلب",
+    "وأدر الجلسات بأوامر قصيرة"
+   ],
+   "narration": "تدعم واجهة الطرفية أوضاع الوكيل والخطة والسؤال. وتستطيع استئناف الجلسات، ومتابعة أحدث جلسة، وتسليم العمل إلى السحابة عندما تسبق طلب الوكيل برمز العطف، ولها أوامر قصيرة لعرض الجلسات واستئنافها ومتابعتها.",
+   "duration": 14.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-cli-p03",
+   "kicker": "وضع الطباعة",
+   "kicker_en": "Print mode",
+   "title": "طلب واحد ثم خروج",
+   "title_en": "One prompt, then exit",
+   "items": [
+    "يشغّل طلبًا ثم يخرج",
+    "وهو الأكثر أمانًا للقراءة فقط",
+    "وإن سمحت بالتعديل فبأعلام صريحة وشجرة نظيفة"
+   ],
+   "narration": "ضع الطباعة يشغّل طلبًا ثم يخرج. وهو بشكل افتراضي الأكثر أمانًا للعمل للقراءة فقط. وإذا سمحت بتعديل الملفات فافعل ذلك صراحةً بالأعلام الموثّقة، وداخل شجرة عمل نظيفة فقط، حتى يكون الفرق الذي تراجعه هو الفرق الذي أحدثه الوكيل وحده.",
+   "duration": 17.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-cli-p04",
+   "kicker": "الأتمتة والصلاحيات",
+   "kicker_en": "Automation and permissions",
+   "title": "فحوص ضيقة لا نظام إصدار خفي",
+   "title_en": "Narrow checks, not a hidden release system",
+   "items": [
+    "استخدمه لفحص ضيق يخرج النتائج فقط",
+    "وما يجب أن يعمل دائمًا فمكانه سكربت أو تكامل مستمر",
+    "وراجع الفرق وشغّل التحقق بنفسك"
+   ],
+   "narration": "استخدم وضع الطباعة لفحوص ضيقة، مثل مراجعة فرق بحثًا عن اختبارات ناقصة وإخراج النتائج بمسارات الملفات فقط. ولا تبنِ أنظمة إصدار خفية من طلبات الوكيل: إذا وجب أن تعمل خطوة دائمًا فضعها في سكربت أو تكامل مستمر، واستخدم الوكيل للاستدلال على النتيجة. وتنطبق قواعد الموافقة نفسها كما في المحرّر، فراجع الفرق وشغّل أمر التحقق بنفسك قبل الشحن.",
+   "duration": 25.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--cursor-cli-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ترحيل الدفتر",
+   "title_en": "Notepads Migration",
+   "title_px": 88,
+   "byline": "القسم التالي · ترحيل الدفتر",
+   "url": "/book/kinney/ai-development/cursor-notepads/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: ترحيل الدفتر، وأين تذهب الملاحظات التي كانت تسكن فيه.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

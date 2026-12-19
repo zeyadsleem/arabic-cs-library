@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--building-a-modal",
+ "book": "kinney",
+ "title": "Modal (بناء نافذة منبثقة)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--building-a-modal.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-a-modal-p01",
+   "kicker": "البنية",
+   "kicker_en": "The structure",
+   "title": "عنصر حوار أصلي",
+   "title_en": "A native dialog element",
+   "items": [
+    "زر يفتح",
+    "وعنصر حوار",
+    "ومحتواه بداخله"
+   ],
+   "narration": "نبدأ من بنية صغيرة: زر يفتح، وعنصر حوار فيه المحتوى. والاختيار المهم أن يكون العنصر هو عنصر الحوار الأصلي لا مجموعة ألواح، لأن كثيرًا مما تحتاجه النافذة يأتي معه بلا شيفرة: التركيز، وإغلاق بمفتاح الهروب، وطبقة فوق الصفحة.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-a-modal-p02",
+   "kicker": "الفتح",
+   "kicker_en": "Opening",
+   "title": "افتحه كحوار",
+   "title_en": "Open it as a dialog",
+   "items": [
+    "اطلبه بوضعه الحواري",
+    "فيصير فوق الصفحة",
+    "ويمنع التفاعل خلفه"
+   ],
+   "narration": "الفتح ليس بإظهار العنصر بل بطلبه في وضعه الحواري، فيصير فوق الصفحة ويمنع التفاعل خلفه. والفرق بين الإظهار والفتح الحواري هو الفرق بين لوح يبدو نافذة ونافذة تعمل: الثانية تحبس التركيز وتعيده حين تُغلق.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-a-modal-p03",
+   "kicker": "الشكل",
+   "kicker_en": "Styling",
+   "title": "الأصناف على العنصر",
+   "title_en": "Classes on the element",
+   "items": [
+    "حشو واستدارة",
+    "وحدّ وظل",
+    "وخلفية معتمة تحته"
+   ],
+   "narration": "التنسيق يقع على عنصر الحوار نفسه: حشو واستدارة وحدّ وظل، مع خلفية معتمة تحته. وهذا ما يجعل النافذة تبدو منفصلة عن الصفحة، وهو ما يفقده الحوار الافتراضي الذي يظهر بلا شكل ويبدو جزءًا من المحتوى.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-a-modal-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "نافذة بلا مكتبة",
+   "title_en": "A dialog without a library",
+   "items": [
+    "تركيز محفوظ",
+    "وإغلاق معروف",
+    "وحالات واضحة"
+   ],
+   "narration": "الأثر أنك تحصل على نافذة تعمل بلا مكتبة: التركيز محفوظ، والإغلاق معروف، والحالات واضحة. وما يبقى عليك هو الشكل والمحتوى، وهما ما يميّز نافذتك، أما السلوك الذي ينساه الناس فقد جاء من العنصر نفسه.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--building-a-modal-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دمج أسماء الأصناف وإزالة التكرار منها",
+   "title_en": "Merging and Deduplicating Class Names",
+   "title_px": 88,
+   "byline": "القسم التالي · دمج أسماء الأصناف وإزالة التكرار منها",
+   "url": "/book/kinney/tailwind/clsx-and-tailwind-merge/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى دمج أسماء الأصناف وإزالة التكرار منها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

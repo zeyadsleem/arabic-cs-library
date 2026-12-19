@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development--claude-code-hooks",
+ "book": "kinney",
+ "title": "Claude Code's Hooks (خطّافات Claude Code)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--claude-code-hooks.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-hooks-p01",
+   "kicker": "المتى",
+   "kicker_en": "When",
+   "title": "حين تتكرر القاعدة",
+   "title_en": "When a rule keeps repeating",
+   "items": [
+    "أخبرت الوكيل بالقاعدة مرتين",
+    "والخطّاف يفرضها في المرة الثالثة",
+    "المستودع هو من يفرضها لا أنت"
+   ],
+   "narration": "ألجأ إلى خطّافات Claude Code حين أكون قد أخبرت وكيلًا بقاعدة أمان واحدة مرتين، وأريد أن يفرضها المستودع في المرة الثالثة. الخطّاف يخرج القاعدة من تذكّر النموذج إلى شيء ينفّذه المشروع نفسه، فلا تبقى معلّقة على انتباه أحد.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-hooks-p02",
+   "kicker": "الأحداث",
+   "kicker_en": "Events",
+   "title": "أضيق حدث يكفي",
+   "title_en": "The narrowest event that works",
+   "items": [
+    "بداية الجلسة ونهايتها",
+    "وقبل الأداة وبعدها",
+    "والخطّاف الواسع سريع جدًا"
+   ],
+   "narration": "يكشف Claude Code أحداثًا كثيرة: بداية الجلسة ونهايتها، وإرسال طلب المستخدم وتوسيعه، والاستخدام قبل الأداة وبعدها، وطلبات الصلاحيات ورفضها، وفشل الأداة، وبدء الوكيل الفرعي وتوقفه، وتغيّرات الملفات ودليل العمل والتهيئة. والقاعدة أن تستخدم أضيق حدث يناسب الحاجة، فالخطّاف الذي يُطلق عند كل نداء أداة ينبغي أن يكون صغيرًا وسريعًا جدًا.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-hooks-p03",
+   "kicker": "المواضع",
+   "kicker_en": "Where they live",
+   "title": "خطّاف من مكان آخر",
+   "title_en": "A hook from somewhere else",
+   "items": [
+    "تهيئة المستخدم والمشروع والمحلي",
+    "والمُدار والإضافة والمهارة والوكيل",
+    "افحص المصادر قبل أن تلوم النموذج"
+   ],
+   "narration": "تأتي الخطّافات من تهيئة المستخدم، والمشروع، والمحلي، ومن تهيئة مُدارة، ومن إضافة أو مهارة أو وكيل. ومعنى ذلك أن خطّافًا قد يكون موروثًا من مكان غير المستودع الذي تقرأه الآن. فإذا رأيت سلوكًا مفاجئًا، افحص مصادر الخطّافات قبل أن تلوم النموذج.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-hooks-p04",
+   "kicker": "الاستخدامات",
+   "kicker_en": "Good uses",
+   "title": "بوابة حتمية",
+   "title_en": "A deterministic gate",
+   "items": [
+    "احجب تعديل الملفات المولَّدة",
+    "ارفض أوامر الصدفة على الإنتاج",
+    "وبوابات الجودة في التكامل المستمر"
+   ],
+   "narration": "الخطّافات الجيدة حتمية: احجب التعديل على الملفات المولَّدة، وأضف تعليمة مطلوبة عند لمس نمط ملف، وسجّل استخدام الأدوات للتدقيق المحلي، وارفض أوامر الصدفة التي تستهدف الإنتاج، وشغّل فحص تنسيق سريعًا بعد أداة معيّنة. أما الخطّافات السيئة فتحاول تشغيل عملية التطوير كلها في الخفاء، وبوابات الجودة الحقيقية مكانها السكربتات والتكامل المستمر.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--claude-code-hooks-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كتاب وصفات الخطّافات",
+   "title_en": "Hook Cookbook",
+   "title_px": 88,
+   "byline": "القسم التالي · كتاب وصفات الخطّافات",
+   "url": "/book/kinney/ai-development/claude-code-hook-examples/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى كتاب وصفات الخطّافات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--skill-configuration",
+ "book": "kinney",
+ "title": "Configuring Skills (تهيئة المهارات)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Configuring Skills",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--skill-configuration.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-skill-configuration-p01",
+   "kicker": "الموضع",
+   "kicker_en": "The location",
+   "title": "المشكلة في البيانات الوصفية",
+   "title_en": "The problem lives in the metadata",
+   "items": [
+    "معظم مشكلات المهارات ليست في ما تقوله",
+    "بل في متى تُحمَّل ومن يستطيع تفعيلها",
+    "وما يُسمح لها بفعله بعد أن تعمل"
+   ],
+   "narration": "معظم مشكلات المهارات ليست في ما تقوله المهارة، بل في متى تُحمَّل، ومن يستطيع تفعيلها، وما يُسمح لها بفعله بعد أن تعمل. وكل ذلك يعيش في بضعة أسطر من البيانات الوصفية في أعلى ملف المهارة. فالمتن يشرح الإجراء، والبيانات الوصفية تحدّد متى يصل إليه الوكيل أصلًا.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-skill-configuration-p02",
+   "kicker": "الوصف",
+   "kicker_en": "The description",
+   "title": "الوصف يحمل معظم الثقل",
+   "title_en": "The description carries the weight",
+   "items": [
+    "الاسم مطابق لاسم الدليل",
+    "والوصف يبيّن القدرة وسياق التفعيل",
+    "والوكيل يقرؤه ليقرّر هل يستخدمها"
+   ],
+   "narration": "الاسم من أحرف صغيرة وأرقام وشرطات، مطابق لاسم الدليل، بلا شرطات بادئة أو لاحقة أو مضاعفة. والوصف يبيّن القدرة وسياق التفعيل، ويقرؤه الوكيل ليقرّر هل يستخدم المهارة، فهو يحمل معظم الثقل. وأوصاف شبه مكرّرة تجعل الاختيار بين المهارات بلا قابلية للتنبؤ، والاستثناءات الحاسمة المدفونة في المتن تُقرأ متأخرًا جدًا.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-skill-configuration-p03",
+   "kicker": "التفريع",
+   "kicker_en": "Fork",
+   "title": "متى تصير المهارة مهمة مستقلة",
+   "title_en": "When a skill becomes a separate job",
+   "code": "context: fork\nagent: Explore        # read-only search subagent\nbackground: false     # if it must write files you may rewind",
+   "code_caption": "ثلاثة أسطر تغيّر أين تعمل المهارة",
+   "narration": "التفريع يجعل متن المهارة مهمة لوكيل فرعي جديد بسياق فارغ: لا يرى محادثتك، بل يرى المتن ووسائطه وملف التعليمات. فاكتب المتن بحيث يقوم بذاته، واجعله مهمة لا إرشادات، فالنسخة التي لا شيء لديها تفعله تعود بلا مخرَج. واختر الوكيل المناسب، فالافتراضي يملك كل الأدوات، ومهارة تحقيق للقراءة فقط تقترن جيدًا بوكيل بحث.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-skill-configuration-p04",
+   "kicker": "الاستدعاء",
+   "kicker_en": "Invocation",
+   "title": "ما يُستدعى تلقائيًّا وما يُمنع",
+   "title_en": "What is auto-invoked and what is blocked",
+   "items": [
+    "منع الاستدعاء التلقائي لما هو مكلف",
+    "أو لما له أثر جانبي كخط إصدار",
+    "وإخفاء الاستدعاء اليدوي للمعارف الخلفية"
+   ],
+   "narration": "تهيئة الاستدعاء قراران: منع الاستدعاء التلقائي يجعل المهارة تعمل فقط حين تكتب أمرها، ويُستخدم لكل ما هو مكلف أو ذو أثر جانبي مثل خط أنابيب إصدار؛ وإخفاء الاستدعاء اليدوي يجعل الوكيل وحده قادرًا على تحميلها، ويناسب المعرفة الخلفية التي لا ينبغي أن تزدحم بها قائمة الأوامر. وكلاهما يُكتب في سطرين ويغيّر سلوك المهارة كليًّا.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-skill-configuration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مهارات نموذجية",
+   "title_en": "Exemplar Skills",
+   "title_px": 88,
+   "byline": "القسم التالي · مهارات نموذجية",
+   "url": "/book/kinney/ai-development-setup/exemplar-skills/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مهارات نموذجية: مهارات نموذجية.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

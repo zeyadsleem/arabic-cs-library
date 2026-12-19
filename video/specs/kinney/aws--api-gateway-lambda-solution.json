@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--api-gateway-lambda-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Solution",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--api-gateway-lambda-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-api-gateway-lambda-solution-p01",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "كل خطوة بأمرها وناتجها",
+   "title_en": "Every step with its command and output",
+   "items": [
+    "حل تمرين بناء واجهة بدالتين",
+    "بكود المعالج وكل أوامر الأوامر",
+    "والمخرجات المتوقعة في كل مرحلة"
+   ],
+   "narration": "هذا هو الحل الكامل لكل خطوة في تمرين الواجهة البرمجية: كود المعالج، وكل أوامر سطر الأوامر، والمخرجات المتوقعة في كل مرحلة. وقيمته أنك تقارن لا تنسخ، فحين يختلف الناتج تعرف أن خطوة لم تكتمل. والتمرين نفسه هو ما يجعل البوابة والدالة والجدول تعمل معًا لأول مرة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-api-gateway-lambda-solution-p02",
+   "kicker": "البساطة",
+   "kicker_en": "Simplicity",
+   "title": "مسار واحد يسلّم الطلب لدالة",
+   "title_en": "One route hands the request to a function",
+   "items": [
+    "مسارات الواجهة تسلّم الطلب كاملًا لدالة واحدة",
+    "فتبقى تهيئة البوابة بسيطة",
+    "والمنطق يذهب إلى شيفرة عادية"
+   ],
+   "narration": "مسارات الواجهة البرمجية تسلّم الطلب كاملًا إلى دالة واحدة، وهذا يُبقي تهيئة البوابة بسيطة ويدفع منطق التطبيق إلى شيفرة عادية. فالبديل أن يُوزَّع المنطق بين تهيئة البوابة والشيفرة، فيصير مكان العلّة سؤالًا في كل حادثة. والقاعدة أن تترك البوابة تفعل التوجيه والمصادقة، وتترك المنطق للدالة.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-api-gateway-lambda-solution-p03",
+   "kicker": "التبعية",
+   "kicker_en": "The hidden dependency",
+   "title": "إذن الدالة يجعل التكامل حقيقيًّا",
+   "title_en": "The permission makes it real",
+   "code": "aws lambda add-permission \\\n  --function-name my-frontend-app-api \\\n  --statement-id apigateway-invoke \\\n  --action lambda:InvokeFunction \\\n  --principal apigateway.amazonaws.com \\\n  --region us-east-1",
+   "code_caption": "إذن يسمح للبوابة أن تستدعي الدالة",
+   "narration": "إذن الدالة هو التبعية الخفية التي تجعل التكامل حقيقيًّا: بدونه توجد الواجهة البرمجية لكنها لا تستطيع استدعاء أي شيء، ويظهر الخطأ على المستخدم لا في التهيئة. وهذا أشهر مزلق في التمرين، لأن البوابة تبدو مضبوطة والدالة تبدو منشورة. فإذا رأيت خطأً عند الاستدعاء فابدأ من الإذن لا من الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-api-gateway-lambda-solution-p04",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "اختبر من المتصفح لا من الطرفية",
+   "title_en": "Test from the browser, not the terminal",
+   "items": [
+    "خلفية تعمل بأمر الطرفية قد تفشل في المتصفح",
+    "فاختبار المتصفح جزء من الحل",
+    "لأن الفريق يرى ما يراه المتصفح"
+   ],
+   "narration": "اختبار المتصفح مهم لأن خلفية تعمل من سطر الأوامر لكنها تفشل في مشاركة الموارد بين الأصول تبقى معطوبة من منظور فريق الواجهة الأمامية. فاختبر من المتصفح حيث تجري الطلبات الحقيقية، وافحص الترويسات ورمز الحالة. والخطأ الذي يظهر في الطرفية ناجحًا ثم يفشل في الصفحة هو درس التمرين كله.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-api-gateway-lambda-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما هي DynamoDB ومتى تستخدمها",
+   "title_en": "What DynamoDB Is and When to Use It",
+   "title_px": 88,
+   "byline": "القسم التالي · ما هي DynamoDB ومتى تستخدمها",
+   "url": "/book/kinney/aws/what-is-dynamodb/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أول خطوة في قاعدة البيانات: ما هي DynamoDB ومتى تستخدمها.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

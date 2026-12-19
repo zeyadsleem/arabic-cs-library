@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--static-site-deployment-solution",
+ "book": "kinney",
+ "title": "Solution: End-to-End Static Site Deployment (الحل: نشر موقع ثابت من البداية إلى النهاية)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Solution: End-to-End Static Site Deployment",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--static-site-deployment-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-static-site-deployment-solution-p01",
+   "kicker": "المسار",
+   "kicker_en": "The path",
+   "title": "خدمتان في مسار نشر واحد",
+   "title_en": "Two services, one deploy path",
+   "items": [
+    "التخزين يحفظ الملفات",
+    "والتوزيع يقدّمها بتشفير",
+    "فالمسار واحد من البناء إلى الرابط"
+   ],
+   "narration": "هذا الحل الكامل لتمرين نشر موقع ثابت من البداية إلى النهاية، وكل أمر معروض مع ناتجه المتوقع لتقارن أثناء عملك. وسير العمل يحوّل خدمتين إلى مسار نشر واحد: التخزين يحفظ الملفات، والتوزيع يقدّمها بتشفير على نطاق الخدمة. فتصير العملية سلسلة أوامر تعرف ناتج كل واحدة منها.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-static-site-deployment-solution-p02",
+   "kicker": "الخصوصية",
+   "kicker_en": "Privacy",
+   "title": "الحاوية تبقى خاصة",
+   "title_en": "The bucket stays private",
+   "items": [
+    "التوزيع هو نقطة الدخول العامة الوحيدة",
+    "فلا يحتاج إلا هو إلى قراءة الحاوية",
+    "وإلا صار بإمكان أحد تجاوزه"
+   ],
+   "narration": "تبقى الحاوية خاصة لأن التوزيع هو نقطة الدخول العامة الوحيدة التي تحتاج إلى وصول قراءة مباشر. وهذا هو جوهر التصميم: لو فتحت الحاوية للجميع لصار بمقدور أي أحد تجاوز التوزيع والوصول إلى الملفات مباشرة، فتفقد الترويسات والتشفير والتوجيه الذي أعددته في الطبقة الأمامية.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-static-site-deployment-solution-p03",
+   "kicker": "الدورة",
+   "kicker_en": "The loop",
+   "title": "مزامنة ثم إبطال",
+   "title_en": "Sync, then invalidate",
+   "code": "aws s3 sync \"$BUILD_DIR\" \"s3://$BUCKET\" --delete --region \"$REGION\"\naws cloudfront create-invalidation --distribution-id \"$DISTRIBUTION_ID\" --paths \"/*\" --region \"$REGION\"",
+   "code_caption": "دورة النشر التي ستكرّرها طويلًا",
+   "narration": "حلقة المزامنة مع إبطال في النهاية هي دورة النشر العملية التي ستكرّرها طويلًا بعد انتهاء التمرين. فالمزامنة ترفع ما تغيّر وتحذف ما لم يعد موجودًا، والإبطال يخبر الشبكة أن تسقط نسخها المخزّنة. وبدون الإبطال تظل النسخة القديمة تُقدَّم من الحافة حتى تنتهي مدة التخزين المؤقت.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-static-site-deployment-solution-p04",
+   "kicker": "الإثبات",
+   "kicker_en": "Proof",
+   "title": "افحص بالطلب لا باللوحة",
+   "title_en": "Check with a request",
+   "items": [
+    "اطلب صفحة الدخول عبر نطاق التوزيع",
+    "واطلب الحاوية مباشرة فتجد الرفض",
+    "واطلب مسارًا داخليًّا فيعود بالتطبيق"
+   ],
+   "narration": "التحقّق بطلبات حقيقية: صفحة الدخول عبر نطاق التوزيع تعود بنجاح، والحاوية مباشرة ترفض بعد تفعيل حجب الوصول العام، ومسار داخلي لتطبيق الصفحة الواحدة يعود بصفحة التطبيق لا بخطأ. واللوحة تخبرك بالإعداد، والطلب يخبرك بالسلوك، والسلوك هو ما يراه المستخدم.",
+   "reveal_at": "auto",
+   "duration": 19.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-static-site-deployment-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "واجهات المؤسسات",
+   "title_en": "Enterprise UI",
+   "title_px": 88,
+   "byline": "كتاب آخر · واجهات المؤسسات",
+   "url": "/book/kinney/enterprise-ui/index/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي كتابة دالة على الحافة: كتابة دالة CloudFront.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

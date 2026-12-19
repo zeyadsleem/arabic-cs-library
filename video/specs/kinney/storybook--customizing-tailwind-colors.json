@@ -1,0 +1,100 @@
+{
+ "id": "kinney/storybook--customizing-tailwind-colors",
+ "book": "kinney",
+ "title": "Customizing Tailwind Colors (تخصيص ألوان Tailwind)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Customizing Tailwind Colors",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--customizing-tailwind-colors.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-customizing-tailwind-colors-p01",
+   "kicker": "القرار",
+   "kicker_en": "The choice",
+   "title": "توسيع أم استبدال",
+   "title_en": "Extend or replace",
+   "items": [
+    "يمكن توسيع سمة الألوان المضمّنة",
+    "أو استبدالها كليًا بلوحة المشروع",
+    "والاستبدال يمنع استخدام الألوان المدمجة"
+   ],
+   "narration": "لنظام التصميم ألوانه الخاصة، وأمامك خياران: توسيع سمة الألوان المضمّنة، أو استبدالها كليًا. والحجّة مع الاستبدال، لأنه يمنع الزملاء من استخدام الألوان المدمجة فعليًا. فالتوسيع يُبقي كل لون مدمج متاحًا، ويأتي يوم يستخدمه أحدهم بلا قصد فيظهر لون خارج اللوحة. والقاعدة أن يكون المنع ميكانيكيًا لا موعظة. والاستبدال يجعل اللوحة هي الممكن كله.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-customizing-tailwind-colors-p02",
+   "kicker": "التهيئة",
+   "kicker_en": "The config",
+   "title": "لوحة المشروع مكان المدمجة",
+   "title_en": "The project palette in place of the built-ins",
+   "code": "import { colors, white, black, transparent, currentColor } from './src/tokens/colors';\n\nexport default {\n  content: ['./src/**/*.{js,jsx,ts,tsx,mdx,html}'],\n  darkMode: ['class', '[data-mode=\"dark\"]'],\n  theme: {\n    colors: {\n      ...colors,\n      white,\n      black,\n      transparent,\n      currentColor,\n    },\n  },\n};",
+   "code_caption": "الألوان تُستورد لا تُكتب",
+   "narration": "التهيئة تستورد اللوحة من ملف الرموز، ثم تضعها في سمة الألوان بدل المدمجة، وتضيف الأبيض والأسود والشفاف واللون الحالي لأنها قيم بنيوية لا ألوان علامة. والقاعدة أن تُستورد الألوان من مصدر واحد، لأن كتابتها في التهيئة تعني نسختين تنحرفان. والوضع الداكن يُعرَّف من البداية. والنتيجة أن كل صنف لوني في المشروع يأتي من هذه اللوحة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-customizing-tailwind-colors-p03",
+   "kicker": "الطرق",
+   "kicker_en": "Three ways",
+   "title": "ثلاث طرق للاستخدام",
+   "title_en": "Three ways to use it",
+   "items": [
+    "دالة السمة في الأنماط",
+    "أو التوجيه الذي يطبّق أصنافًا",
+    "أو إعادة كتابة المكوّن بأصناف مساعدة"
+   ],
+   "narration": "لاستخدام السمة الجديدة في مكوّن ثلاث طرق: دالة السمة التي يوفّرها الإطار عبر المعالج، أو التوجيه الذي يطبّق أصنافًا جاهزة داخل النمط، أو إعادة كتابة المكوّن بأصناف مساعدة. والقاعدة أن تُختار طريقة واحدة لكل مكوّن، لأن الخلط يجعل النمط نصفًا هنا ونصفًا هناك. والأصناف المساعدة أنسب للمكوّنات الجديدة، والدالة أنسب لنمط قائم لا تريد إعادة كتابته. والاختيار قرار صيانة لا ذوق.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-customizing-tailwind-colors-p04",
+   "kicker": "الدالة",
+   "kicker_en": "The function",
+   "title": "قيمة من السمة ببديل",
+   "title_en": "A value from the theme, with a fallback",
+   "code": ".button {\n  background-color: theme('colors.primary.600', #8a55c8);\n  border-color: transparent;\n  border-radius: 0.25rem;\n}",
+   "code_caption": "استبدال اللون المباشر",
+   "narration": "باستخدام الدالة نمرّ على القيم ونستبدل الألوان المباشرة بإشارات إلى السمة. والقيمة الثانية في الاستدعاء بديل يُستخدم إن لم يوجد المسار، وهو حزام أمان أثناء الانتقال. والقاعدة أن تُستبدل كل قيمة لونية مباشرة، لأن القيمة المتبقية تصير لونًا لا يتغيّر مع اللوحة. والتغيير صغير في السطر وأثره في كل صفحة. وهذه هي الطريقة الأنسب لنمط قائم.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-customizing-tailwind-colors-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استيراد الخطوط من Fontsource",
+   "title_en": "Importing Fonts from Fontsource",
+   "title_px": 88,
+   "byline": "القسم التالي · استيراد الخطوط من Fontsource",
+   "url": "/book/kinney/storybook/importing-fontsource-fonts/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي استيراد الخطوط من Fontsource: استيراد الخطوط من Fontsource.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

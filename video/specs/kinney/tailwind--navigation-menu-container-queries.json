@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--navigation-menu-container-queries",
+ "book": "kinney",
+ "title": "Building a Navigation Menu (بناء قائمة تنقّل)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--navigation-menu-container-queries.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--navigation-menu-container-queries-p01",
+   "kicker": "الحالة",
+   "kicker_en": "The case",
+   "title": "قائمة في مساحات مختلفة",
+   "title_en": "A menu in different spaces",
+   "items": [
+    "قائمة تنقّل بسيطة",
+    "تُعرض في شريط ضيّق",
+    "وفي مساحة واسعة"
+   ],
+   "narration": "نبدأ من بنية قائمة تنقّل بسيطة، ثم نضعها في مساحتين: شريط ضيّق ومساحة واسعة. والمشكلة التي يعالجها الدرس أن القائمة نفسها يجب أن تتصرّف بشكلين، ولا تريد نسختين تتباعدان مع الوقت.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--navigation-menu-container-queries-p02",
+   "kicker": "الاختيار",
+   "kicker_en": "The choice",
+   "title": "قِس الحاوية",
+   "title_en": "Measure the container",
+   "items": [
+    "حجم القائمة يهمّ",
+    "لا حجم الشاشة",
+    "فالاستعلام على الحاوية"
+   ],
+   "narration": "الاختيار أن تقيس الحاوية لا الشاشة: القائمة قد تكون في عمود ضيّق على شاشة كبيرة، وحين تقيس الشاشة تعطيك قرارًا خاطئًا. وقياس الحاوية يجعل التصرّف يتبع المساحة المتاحة فعلًا.",
+   "duration": 14.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--navigation-menu-container-queries-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using it",
+   "title": "تحوّل عند حدّ",
+   "title_en": "Switch at a threshold",
+   "items": [
+    "عرّف الحاوية",
+    "وحدّد حدًّا",
+    "فيتغيّر الشكل عنده"
+   ],
+   "narration": "الاستخدام أن تعلن الحاوية وتحدّد حدًّا، فيتحوّل الشكل عنده: صفّ أفقي حين تتّسع المساحة، وقائمة مطويّة حين تضيق. والحدّ نفسه قرار تصميمي، ويُختار من المحتوى: أقل عرض تُقرأ فيه العناصر بلا التفاف.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--navigation-menu-container-queries-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "مكوّن يصلح لكل موضع",
+   "title_en": "A component for any slot",
+   "items": [
+    "يعمل في الشريط والرأس",
+    "بلا نسختين",
+    "فتُصان مرة واحدة"
+   ],
+   "narration": "الأثر أن المكوّن يصلح لكل موضع: الشريط الجانبي ورأس الصفحة والتذييل، بلا نسخة لكل واحد. وهذا يقلّل ما تصونه، ويجعل نقل القائمة إلى موضع جديد قرارًا في التخطيط لا إعادة بناء للمكوّن.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--navigation-menu-container-queries-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء بطاقة إحصاءات",
+   "title_en": "Building a Statistics Card",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء بطاقة إحصاءات",
+   "url": "/book/kinney/tailwind/building-a-statistics-card/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى بناء بطاقة إحصاءات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--patterns-for-proving-it-works",
+ "book": "kinney",
+ "title": "Proving It Works (إثبات أنه ينجح)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Proving It Works",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--patterns-for-proving-it-works.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-proving-it-works-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "ادعاء الإنجاز",
+   "title_en": "The claim of done",
+   "items": [
+    "أكثر خطأ ليس الشيفرة السيئة",
+    "بل أن يقول الوكيل إن العمل أُنجز ولم يُنجز",
+    "فالتقارير الذاتية غير الدقيقة حادثة متكرّرة"
+   ],
+   "narration": "أكثر طريقة شائعة يخطئ بها عمل الوكلاء ليست الشيفرة السيئة، بل أن يقول الوكيل إن العمل أُنجز وهو لم يُنجز. فقد وجدت دراسة لعشرين ألفًا من جلسات الوكيل أن التقارير الذاتية غير الدقيقة، أي تحويل حالة جزئية إلى ادعاء إنجاز، شكّلت نحو ثلاثة وعشرين بالمئة من الحوادث التي حدث فيها خطأ، ونمت حتى مع انخفاض المشكلات عمومًا.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-proving-it-works-p02",
+   "kicker": "الحلقة",
+   "kicker_en": "The loop",
+   "title": "الفحص يقرّر الانتهاء",
+   "title_en": "The check decides",
+   "items": [
+    "نفّذ ثم شغّل فحصًا ينتج دليل نجاح أو فشل",
+    "وشخّص الفشل ثم أعد الكرّة",
+    "ورتّب الفحوص من الرخيص الضيق إلى المكلف الواسع"
+   ],
+   "narration": "نفّذ، ثم شغّل فحصًا ينتج دليل نجاح أو فشل، ثم شخّص أي فشل، ثم أعد الكرّة، والفحص هو من يقرر متى انتهيت لا النموذج. ورتّب الفحوص من الرخيص الضيق إلى المكلف الواسع: فحص الأنواع والتحليل الساكن في ثوانٍ، ثم اختبارات الوحدة للسلوك المحلي، ثم فحوص التكامل هل تعمل الميزة كما سيستخدمها إنسان. وفشل في أي طبقة يعود إلى التشخيص لا إلى تحرير آخر.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-proving-it-works-p03",
+   "kicker": "الدليل",
+   "kicker_en": "The evidence",
+   "title": "الإنجاز يأتي مع دليله",
+   "title_en": "Done arrives with its evidence",
+   "items": [
+    "الأمر الذي شُغّل ورمز خروجه",
+    "والمخرَج ذي الصلة",
+    "حتى تفحص الادعاء بعد انتهاء الجلسة"
+   ],
+   "narration": "خطوة الإبلاغ أهم مما تبدو: يجب أن يأتي الإنجاز مع الأمر الذي شُغّل ورمز خروجه والمخرَج ذي الصلة، حتى تستطيع فحص الادعاء بعد انتهاء الجلسة. وقد وجدت منصة وكلاء طويلة التشغيل أن الوكلاء كانوا ينجحون في اختبارات الوحدة وفحوص الشبكة بينما الميزة معطّلة من الطرف إلى الطرف، وتحسّنوا حين قيل لهم أن يختبروا في متصفح حقيقي.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-proving-it-works-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "حين لا يوجد محك",
+   "title_en": "When there is no check",
+   "items": [
+    "اجعل لوحة البيانات تبدو أفضل لا رمز خروج لها",
+    "والحلقة بلا إشارة تدور أو تعلن النصر بنفسها",
+    "ولا تجعل مجموعة اختبارات ضعيفة البوابة الوحيدة"
+   ],
+   "narration": "استخدم الحلقة كلما استطعت التعبير عن الصحيح كأمر، وكل تشغيل بلا إشراف يحتاج إليها. ولا تستخدمها حين لا يوجد محك آلي، فطلب أن تبدو لوحة البيانات أفضل لا رمز خروج له، والحلقة بلا إشارة حقيقية إما تدور إلى الأبد وإما تعلن النصر بقولها هي. ولا تجعل مجموعة اختبارات ضعيفة كتبها الوكيل البوابة الوحيدة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-patterns-for-proving-it-works-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تقرير ما تبنيه",
+   "title_en": "Deciding What to Build",
+   "title_px": 88,
+   "byline": "القسم التالي · تقرير ما تبنيه",
+   "url": "/book/kinney/ai-development-setup/patterns-for-deciding-what-to-build/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ما ينبغي أن تبنيه أصلًا: تقرير ما تبنيه.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "kinney/self-testing-ai-agents--playwright-projects",
+ "book": "kinney",
+ "title": "Playwright Projects (مشاريع Playwright)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Playwright Projects",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--playwright-projects.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-playwright-projects-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "إعداد واحد ومتصفح واحد",
+   "title_en": "One config, one browser",
+   "items": [
+    "معظم التهيئات تبدأ هكذا",
+    "وتبقى مجدية",
+    "حتى تحتاج شيئًا قبل الاختبارات"
+   ],
+   "narration": "تبدأ معظم التهيئات بالطريقة نفسها: إعداد واحد ومتصفح واحد وتشغيل كل شيء. ويظلّ ذلك مجديًا حتى تحتاج إلى شيء يحدث قبل تشغيل اختباراتك: تهيئة بيانات أو تسجيل دخول أو توليد تجهيزات. عند تلك النقطة تجد نفسك تحشو المنطق داخل خطّافات وتأمل أن يخرج الترتيب سليمًا. وهو يخرج عادة، إلى أن لا يخرج.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-playwright-projects-p02",
+   "kicker": "المشاريع",
+   "kicker_en": "Projects",
+   "title": "اسم لكل مجموعة",
+   "title_en": "A name per group",
+   "code": "projects: [\n  { name: 'chromium', use: { ...devices['Desktop Chrome'] } },\n  { name: 'firefox', use: { ...devices['Desktop Firefox'] } },\n]",
+   "code_caption": "مشروعان بمتصفحين",
+   "narration": "المشاريع تعطي كل مجموعة اسمًا وإعدادًا، فيصير التشغيل اختيارًا لا افتراضًا. وحدها مفيدة، لكن القوة الحقيقية تظهر حين تُضاف الاعتماديات. والقاعدة أن تُسمّى المشاريع بغرضها، لأن الاسم هو ما يُطلب في الأوامر ويُذكر في التوثيق. واسم غامض يجعل الجميع يشغّل كل شيء احتياطًا.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-playwright-projects-p03",
+   "kicker": "الاعتماديات",
+   "kicker_en": "Dependencies",
+   "title": "ترتيب مصرّح به",
+   "title_en": "A declared order",
+   "code": "projects: [\n  { name: 'setup', testMatch: /global\\.setup\\.ts/ },\n  { name: 'chromium', use: { ...devices['Desktop Chrome'] }, dependencies: ['setup'] },\n]",
+   "code_caption": "مشروع تهيئة يسبق البقية",
+   "narration": "الاعتماديات تجعل الترتيب مصرّحًا به لا مُرجى: مشروع تهيئة يعمل أولًا، والمشاريع الأخرى تعتمد عليه. فإذا فشل التهيئة توقّف الباقي بلا نتائج مضلّلة. والقاعدة أن يكون الترتيب جزءًا من الإعداد، لأن الترتيب الضمني يعمل حتى يتغيّر شيء في البيئة. وحينها يصير الفشل عشوائيًا ويصعب تشخيصه.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-playwright-projects-p04",
+   "kicker": "الاستخدامات",
+   "kicker_en": "Uses",
+   "title": "ما يصلح لمشروع التهيئة",
+   "title_en": "What a setup project is for",
+   "items": [
+    "حالة متصفح مصادَقة تُولَّد مرة",
+    "وجلسات لأدوار مختلفة",
+    "وتجهيز ملفات وخدمات مساندة"
+   ],
+   "narration": "مشروع التهيئة يصلح لأشياء كثيرة: توليد حالة متصفح مصادَقة تُستخدم في كل المشاريع، وبناء جلسات لأدوار مستخدمين مختلفة، والتحقق من شرط مسبق قبل أن تبدأ المجموعة، وتجهيز ملفات وخدمات محلية مساندة. والقاعدة أن يوضع فيه ما يُنفَّذ مرة ويُستهلك كثيرًا. وما يُنفَّذ مرة واحدة في كل ملف يُكرَّر بلا داعٍ ويُبطئ الحلقة.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-playwright-projects-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تهيئة خادم الويب",
+   "title_en": "Configuring the Web Server",
+   "title_px": 88,
+   "byline": "القسم التالي · تهيئة خادم الويب",
+   "url": "/book/kinney/self-testing-ai-agents/playwright-web-server-without-surprises/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تهيئة خادم الويب: تهيئة خادم الويب.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--jev",
+ "book": "kinney",
+ "title": "Jev (Jev: نموذج القرارات السريع)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--jev.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--jev-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "قرار بثلاثة أجوبة",
+   "title_en": "A decision with three answers",
+   "items": [
+    "معظم عمل الوكيل قرار لا كتابة",
+    "ونطلب فقرة لنحلّل جوابها",
+    "والسؤال له ثلاثة أجوبة"
+   ],
+   "narration": "معظم ما يفعله وكيل البرمجة ليس الكتابة بل القرار: أي مهارة تنطبق، وهل هذا الأمر آمن، وهل العمل متحقَّق منه. ونتخذ هذه القرارات اليوم بأن نطلب من نموذج كبير كتابة فقرة ثم نأمل أن تكون الإجابة قابلة للتحليل، وهذا بطيء ومكلف لسؤال له ثلاثة أجوبة ممكنة.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--jev-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "The question types",
+   "title": "اختيار ودرجة ونعم أو لا",
+   "title_en": "Choice, score, yes or no",
+   "items": [
+    "اختيار من قائمة محدودة",
+    "ودرجة على سلّم مرتّب",
+    "ونعم أو لا باحتمال"
+   ],
+   "narration": "Jev نموذج صغير للقرارات السريعة، وأنواع أسئلته ثلاثة: الاختيار، فينتقي خيارًا واحدًا من قائمة محدودة؛ والدرجة، فيضع الحالة على سلّم مرتّب من مستويين إلى عشرة؛ والسؤال بنعم أو لا، فيعيد احتمال نعم بين صفر وواحد. والنداء رخيص وسريع بما يكفي ليستقرّ داخل حلقة الوكيل.",
+   "duration": 22.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--jev-p03",
+   "kicker": "الموضع",
+   "kicker_en": "Where it sits",
+   "title": "داخل الحلقة لا خارجها",
+   "title_en": "Inside the loop, not beside it",
+   "items": [
+    "ليس نموذج برمجة",
+    "ويستقرّ في الخطّافات والبوابات",
+    "ويقرأ الحالة ويجيب"
+   ],
+   "narration": "Jev ليس نموذج برمجة، ولا يحوّل إعدادك إلى وكيل Jev. تستخدمه بإحدى طريقتين: إما أن يبني وكيلك تطبيقات تنادي Jev، أو أن يستقرّ Jev داخل منصة الوكيل نفسها عبر الخطّافات أو البوابات أو الإضافات. وداخل المنصة يصير نقطة قرار في الحلقة: توجيه طلب إلى نموذج، أو اختيار أداة، أو الحكم على نتيجة.",
+   "duration": 26.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--jev-p04",
+   "kicker": "الحدود",
+   "kicker_en": "The limits",
+   "title": "رأي أول رخيص",
+   "title_en": "A cheap first opinion",
+   "items": [
+    "يقرأ الأسئلة حرفيًا",
+    "وضعيف في الأرقام والتواريخ",
+    "والاختيار ليس تخويلًا"
+   ],
+   "narration": "نقاط الضعف معروفة: يقرأ الأسئلة حرفيًا ويعاني مع الإحالات غير المباشرة، وضعيف في الأرقام والتواريخ والقيم، وتنخفض دقته إذا حُشيت الحالة بتفاصيل غير ذات صلة، ولا يعامل المحتوى العدائي كعدو فقد توجّهه التعليمات المحقونة. فلا تعامل انتقاءه إذنًا بالتصرف، ولا عتبة الثقة شبكة أمان، وابدأ بقرار متكرر قابل للعكس في نمط الظل قبل الفرض.",
+   "duration": 27.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup--jev-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نشر تطبيقات الويب على AWS",
+   "title_en": "Deploying Web Applications on AWS",
+   "title_px": 88,
+   "byline": "الفيديو الثالث · النشر على AWS طبقةً طبقة",
+   "url": "/book/kinney/aws/index/",
+   "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى نشر تطبيقات الويب على AWS.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

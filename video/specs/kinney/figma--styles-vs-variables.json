@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--styles-vs-variables",
+ "book": "kinney",
+ "title": "Styles Versus Variables (الأنماط مقابل المتغيّرات)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Styles Versus Variables",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--styles-vs-variables.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-styles-vs-variables-p01",
+   "kicker": "التداخل",
+   "kicker_en": "The overlap",
+   "title": "أداتان متشابهتان",
+   "title_en": "Two tools that look alike",
+   "items": [
+    "كلتاهما تحفظ قيمًا للتصميم",
+    "وكلتاهما تُستخدم عبر التصميم كله",
+    "فالسؤال أيّهما لأي غرض"
+   ],
+   "narration": "بين المتغيّرات والأنماط تداخل حقيقي، وكلتاهما تحفظ قيمًا وتُستخدم في كل مكان. والقاعدة أن يُسأل عن الغرض لا عن الاسم، لأن الاسمين لا يقولان الفرق. والمتغيّرات تصل إلى مخرجات الأنماط في وضع المطوّر. والأنماط تحمل مجموعات كاملة. والاختيار بينهما يتبع ما تريد حفظه. والفهم يمنع ازدواجًا يُصان مرتين. والسؤال الصحيح يوفّر وقتًا.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-styles-vs-variables-p02",
+   "kicker": "المتغيّرات",
+   "kicker_en": "The variables",
+   "title": "قيمة واحدة وأوضاع",
+   "title_en": "One value and modes",
+   "items": [
+    "تحفظ قيمة واحدة لا مجموعة",
+    "وتدعم الأوضاع كالفاتح والداكن",
+    "ويمكن تحديد نطاقها"
+   ],
+   "narration": "المتغيّرات تحفظ قيمة واحدة، وتدعم الأوضاع كالفاتح والداكن، ويمكن تحديد نطاقها بحيث تسري في موضع أو في المشروع كله، وتصل إلى مخرجات الأنماط في وضع المطوّر. والقاعدة أن تُستخدم للقيم المفردة التي تتغيّر بحسب وضع، لأن الأوضاع ميزتها الحقيقية. والنتيجة أن التبديل بين الأوضاع يعمل بلا نسخ. والأنماط لا تدعم الأوضاع. والفرق هنا حاسم. والاختيار يصير واضحًا.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-styles-vs-variables-p03",
+   "kicker": "الأنماط",
+   "kicker_en": "The styles",
+   "title": "مجموعة قيم كاملة",
+   "title_en": "A whole set of values",
+   "items": [
+    "تحفظ عدة قيم معًا",
+    "كخطّ كامل أو ظلّ",
+    "وتحمل ما لا تحمله المتغيّرات"
+   ],
+   "narration": "الأنماط تحفظ مجموعات من القيم معًا: خطًّا بحجمه ووزنه وتباعده، أو ظلًّا بطبقاته. والقاعدة أن تُستخدم حين يكون الشيء المراد حفظه مجموعة لا قيمة، لأن تفكيكه إلى متغيّرات يُنتج ازدواجًا. والأنماط تحمل اليوم ما لا تحمله المتغيّرات كالتدرّجات والصور. والنتيجة تعريف واحد يُطبَّق بضغطة. والاتساق يتبع. والتعديل في مكان واحد.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-styles-vs-variables-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ما هو قادم",
+   "title_en": "What is coming",
+   "items": [
+    "بعض الدعم ناقص اليوم",
+    "والتدرّجات والخطوط تُدار بالأنماط",
+    "فلا يُبنى النظام على ما لم يصل"
+   ],
+   "narration": "بعض الدعم ناقص في وقت كتابة الدرس: التدرّجات والصور والخطوط تُدار بالأنماط لأن المتغيّرات لا تستوعبها بعد، والدعم قادم. والقاعدة أن يُبنى النظام على ما يعمل اليوم لا على ما أُعلن، لأن الاعتماد على ميزة قادمة يُجمّد العمل. والنتيجة تصميم يعمل الآن ويُحدَّث لاحقًا. والمراجعة عند الإصدارات الجديدة تكفي. والخطة تبقى مرنة. والواقع يُقاس بما هو متاح.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-styles-vs-variables-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "TypeScript للويب الكامل",
+   "title_en": "Full Stack TypeScript",
+   "title_px": 88,
+   "byline": "القسم التالي · TypeScript للويب الكامل",
+   "url": "/book/kinney/full-stack-typescript/index/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي TypeScript للويب الكامل: TypeScript للويب الكامل.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

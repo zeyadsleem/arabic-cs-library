@@ -1,0 +1,108 @@
+{
+ "id": "kinney/enterprise-ui--testing-strategies-exercise",
+ "book": "kinney",
+ "title": "Exercise 8: Testing Strategies (التمرين 8: استراتيجيات الاختبار)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--testing-strategies-exercise.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--testing-strategies-exercise-p01",
+   "kicker": "ما تختبره",
+   "kicker_en": "What you test",
+   "title": "التطبيق المركَّب كما يعيشه المستخدم",
+   "title_en": "The assembled app as a user lives it",
+   "items": [
+    "تنقّل بين المسارات وبيانات تُحمَّل",
+    "وتفاعل مع واجهة حقيقية",
+    "ثم إعادة تشغيل حتمية"
+   ],
+   "narration": "اختبارات الطرف إلى الطرف تمرّن التطبيق المركَّب كما يعيشه المستخدم: التنقل بين المسارات، ورؤية البيانات تُحمَّل، والتفاعل مع الواجهة. والتمرين يبنيها بأداة تشغيل متصفح، ويحاكي استجابات الواجهة البرمجية، ويسجّل لقطات حقيقية لإعادة تشغيل حتمية، ثم يناقش أين يسدّ اختبار العقود ثغرة تتركها البقية.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--testing-strategies-exercise-p02",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "الوحدة تفوّت المفاصل",
+   "title_en": "Unit tests miss the seams",
+   "items": [
+    "هل يُحمَّل المسار كسولًا",
+    "وهل تُصيّر بيانات حقيقية",
+    "وهل تنجو الحالة عبر الانتقالات"
+   ],
+   "narration": "اختبارات الوحدة تتحقق من أن المكوّن يعمل بمعزل، لكنها تفوّت مفاصل التكامل: هل يُحمَّل المسار كسولًا كما ينبغي؟ وهل تُصيّر اللوحة بيانات حقيقية من الواجهة البرمجية؟ وهل تنجو حالة التنقل عبر انتقالات الصفحات؟ هذه الأعطال تظهر في الاختبار المركَّب لا في الوحدة، ولهذا تحتاج طبقة أخرى فوقها.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--testing-strategies-exercise-p03",
+   "kicker": "الاعتراض",
+   "kicker_en": "Interception",
+   "title": "عند الشبكة لا عند دالة الجلب",
+   "title_en": "At the network, not the fetch call",
+   "items": [
+    "عامل الخدمة يقف بين الشيفرة والشبكة",
+    "والشيفرة لا تدرك الفرق",
+    "فالمسار الحقيقي هو المختبَر"
+   ],
+   "narration": "المحاكاة تعترض الطلبات عند عامل الخدمة لا بتعديل دالة الجلب يدويًا، فتقف بين شيفرتك والشبكة وتعيد استجابة كأن خادمًا حقيقيًا أجاب. والميزة أن شيفرتك لا تدرك الفرق: نفس نداء الجلب وحلّ الوعد وتحليل الاستجابة، فأنت تختبر مسار الشبكة الفعلي بترويساته ورموز حالته ومعالجة أخطائه.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--testing-strategies-exercise-p04",
+   "kicker": "الثغرة الباقية",
+   "kicker_en": "The remaining gap",
+   "title": "لقطة حتمية وعقد متغيّر",
+   "title_en": "A deterministic replay, a changing contract",
+   "items": [
+    "اللقطات تعيد التفاعل نفسه",
+    "بلا شبكة ولا خادم",
+    "وتبقى ثغرة شكل العقد بين طرفين"
+   ],
+   "narration": "الحتمية تأتي من اللقطات المسجّلة: تفاعلات حقيقية تُعاد بنفس الاستجابات في كل تشغيل، فلا يعتمد الاختبار على شبكة أو خادم. وتُترك ثغرة واحدة: شكل العقد بين طرفين يتغيّر دون أن يلاحظه أي اختبار محلي، وهنا يسدّ اختبار العقود ما تتركه البقية.",
+   "duration": 18.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--testing-strategies-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار عقود الـ API",
+   "title_en": "API Contract Testing",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار عقود الـ API",
+   "url": "/book/kinney/enterprise-ui/api-contract-testing/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: اختبار عقود الـ API، أي الطرف الآخر من هذه الصورة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

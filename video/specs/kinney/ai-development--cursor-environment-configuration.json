@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development--cursor-environment-configuration",
+ "book": "kinney",
+ "title": "Cursor Environment Configuration (تهيئة بيئة Cursor)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Cursor Environment Configuration",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-environment-configuration.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-environment-configuration-p01",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "بيئة قابلة لإعادة الإنتاج",
+   "title_en": "An environment you can reproduce",
+   "items": [
+    "وكيل السحابة لا يرى حاسوبك",
+    "فإن اعتمدت التهيئة على جهازك فشل أو التوى حلّه",
+    "فاجعل التهيئة ملفًا في المستودع"
+   ],
+   "narration": "تحتاج وكلاء سحابة Cursor إلى بيئة قابلة لإعادة الإنتاج. وإذا اعتمدت التهيئة على حاسوبك المحمول فسيفشل وكيل السحابة أو يختلق حلًا ملتويًا. فالملف الذي يصف البيئة يصير جزءًا من المستودع، ويقرأه كل وكيل سحابي قبل أن يبدأ عمله.",
+   "reveal_at": "auto",
+   "duration": 19.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-environment-configuration-p02",
+   "kicker": "المحتوى",
+   "kicker_en": "What goes in",
+   "title": "ستة أشياء صريحة",
+   "title_en": "Six things, stated plainly",
+   "items": [
+    "تثبيت الاعتماديات وأوامر البناء والاختبار",
+    "وحزم النظام ومتغيّرات البيئة",
+    "وأوامر تشغيل الخدمات وملاحظات المستودع"
+   ],
+   "narration": "استخدم ملف التهيئة الخاص بالسحابة في مجلد المحرّر، وأبقِ هذه الشواغل صريحة: تثبيت الاعتماديات، وأوامر البناء والاختبار، وحزم النظام المطلوبة، ومتغيّرات البيئة والأسرار، وأوامر تشغيل الخدمات، وملاحظات خاصة بالمستودع يحتاجها وكيل السحابة قبل بدء العمل. ولا تضع الأسرار في المستودع، واستخدم إدارة الأسرار للقيم التي ينبغي أن تتاح للسحابة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-environment-configuration-p03",
+   "kicker": "التحقق",
+   "kicker_en": "Verification",
+   "title": "تهيئة تنتهي بأمر",
+   "title_en": "Setup that ends in a command",
+   "code": "bun install\nbun run content:validate",
+   "code_caption": "أمر واحد يثبت أن المستودع جاهز",
+   "narration": "أفضل تهيئة بيئة تنتهي بأمر يثبت أن المستودع جاهز، مثل تثبيت الاعتماديات ثم تشغيل فحص المحتوى. واستخدم الأمر نفسه في الطلبات: قبل التعديل تحقّق من بيئة السحابة بتشغيل الفحص، وإن فشلت التهيئة فتوقّف وأبلغ عن الأمر الفاشل ومخرَجه. فتمنع هذه التعليمة الوكيل من إهدار ساعة في تشخيص شيفرة داخل بيئة معطوبة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-environment-configuration-p04",
+   "kicker": "التقارب",
+   "kicker_en": "Keeping them close",
+   "title": "أبقِ المحلي والسحابي متقاربين",
+   "title_en": "Keep local and cloud close",
+   "items": [
+    "السحابة تحاكي تهيئة المستودع المحلية",
+    "فإن كان التطوير بـ Bun فهيّئه هناك",
+    "وإن احتاجت الاختبارات قاعدة بيانات فالمسار نفسه"
+   ],
+   "narration": "ينبغي أن تحاكي التهيئة السحابية تهيئة المستودع المحلية المعتادة. فإذا استخدم التطوير المحلي أداة بعينها فهيّئها في البيئة السحابية، وإذا احتاجت الاختبارات إلى قاعدة بيانات فاستخدم مسار الترحيل والبذر نفسه الذي يستخدمه الفريق محليًا. وعندما تتباعد التهيئتان يتعلم الوكلاء الدروس الخاطئة، فهم يصلحون البيئة التي يرونها لا البيئة التي يستخدمها فريقك.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-cursor-environment-configuration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وضع الخصوصية في Cursor",
+   "title_en": "Cursor Privacy Mode",
+   "title_px": 88,
+   "byline": "القسم التالي · وضع الخصوصية في Cursor",
+   "url": "/book/kinney/ai-development/cursor-ghost-mode/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ما يقرّر ما يراه الوكيل من شيفرتك: وضع الخصوصية في Cursor.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

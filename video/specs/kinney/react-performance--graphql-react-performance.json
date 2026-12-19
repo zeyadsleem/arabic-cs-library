@@ -1,0 +1,103 @@
+{
+ "id": "kinney/react-performance--graphql-react-performance",
+ "book": "kinney",
+ "title": "GraphQL & React Performance (GraphQL وأداء React)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "GraphQL & React Performance",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--graphql-react-performance.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-graphql-react-performance-p01",
+   "kicker": "الوعد",
+   "kicker_en": "The promise",
+   "title": "طلب ما تحتاجه فقط",
+   "title_en": "Ask for exactly what you need",
+   "items": [
+    "يحلّ مشكلة جلب أكثر أو أقل مما يلزم",
+    "لكن التنفيذ المهمل يُنتج مشكلات أخرى",
+    "تجعل الأسلوب البسيط يبدو أسرع"
+   ],
+   "narration": "هذا الأسلوب يَعِد بحل مشكلتي جلب بيانات أكثر مما يلزم وأقل مما يلزم. لكن تنفيذه بإهمال في تطبيق واجهة يُنشئ مشكلات أداء تجعل الأسلوب البسيط يبدو سريعًا: طلبات متسلسلة كالشلال، وكوابيس إبطال ذاكرة مؤقتة، وتضخّم حزمة بسبب الأنواع المولّدة، واستعلامات متكرّرة سيئة الصيت. فالوعد صحيح، والثمن يعتمد على التنفيذ.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-graphql-react-performance-p02",
+   "kicker": "الموديل",
+   "kicker_en": "Model",
+   "title": "مزايا وتحديات في مكان واحد",
+   "title_en": "Advantages and challenges together",
+   "code": "interface GraphQLPerformanceModel {\n  advantages: {\n    preciseDataFetching: 'Request exactly what you need';\n    singleRequest: 'Multiple resources in one round trip';\n    caching: 'Normalized cache with automatic updates';\n  };\n  challenges: {\n    complexity: 'Query complexity can explode';\n    bundleSize: 'Generated types and client libraries';\n  };\n}",
+   "code_caption": "ما يكسبه وما يكلّفه",
+   "narration": "الخصائص تختلف جذريًا عن الأسلوب البسيط، ومن المفيد أن تكتبها كمزايا وتحديات في مكان واحد: جلب دقيق، وطلب واحد لموارد متعددة، وذاكرة مؤقتة معيارية تتحدّث تلقائيًا؛ وفي المقابل تعقيد استعلامات يمكن أن ينفجر، وحزمة أكبر بسبب الأنواع والمكتبات. والقرار يوازن بين العمودين لا يقرأ الأول وحده.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-graphql-react-performance-p03",
+   "kicker": "الشظايا",
+   "kicker_en": "Fragments",
+   "title": "متطلبات البيانات عند مستهلكها",
+   "title_en": "Data needs next to the consumer",
+   "items": [
+    "كل مكوّن يعلن ما يحتاجه",
+    "في مكان استخدامه",
+    "فلا تتفرّق المتطلبات"
+   ],
+   "narration": "تجاور الشظايا يعني أن كل مكوّن يعلن متطلبات بياناته في مكان استخدامه، لا في استعلام واحد كبير في الأعلى. والبديل أن يتفرّق ما يحتاجه كل مكوّن على استعلام مركزي، فتصير إضافة حقل مسألة بحث في ملف آخر. والتجاور يجعل المكوّن قابلًا للنقل ويجعل حذفه يحذف متطلباته معه، وهذا نصف صيانة الاستعلامات.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-graphql-react-performance-p04",
+   "kicker": "الشلال",
+   "kicker_en": "Waterfall",
+   "title": "طلبات متسلسلة تنتظر بعضها",
+   "title_en": "Sequential requests that wait",
+   "items": [
+    "طلب يعتمد على نتيجة طلب",
+    "فيضاعف زمن الانتظار",
+    "والطلب الواحد كان ميزة"
+   ],
+   "narration": "أشهر ما يُفقد في التنفيذ المهمل هو ميزة الطلب الواحد: يصير العمل سلسلة طلبات كل واحد ينتظر نتيجة سابقه. فيتحوّل ما وُعد به إلى شلال أبطأ من عدة طلبات متوازية. والعلاج أن تعرف ما تحتاجه قبل التصيير، وأن تجمع ما يمكن جمعه، وأن تتجنّب أن يعتمد طلب على نتيجة طلب داخل مكوّن. والقياس يظهر الشلال فورًا: زمن يتضاعف مع العمق.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-graphql-react-performance-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحسين الصور والأصول لـ React",
+   "title_en": "Image & Asset Optimization for React",
+   "title_px": 88,
+   "byline": "القسم التالي · تحسين الصور والأصول لـ React",
+   "url": "/book/kinney/react-performance/image-and-asset-optimization/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى تحسين الصور والأصول، انتقل إلى تحسين الصور والأصول لـ React.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "id": "kinney/react-typescript--building-development-scripts",
+ "book": "kinney",
+ "title": "Building and Development Scripts (سكربتات البناء والتطوير)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Building and Development Scripts",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--building-development-scripts.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-building-development-scripts-p01",
+   "kicker": "السكربتات",
+   "kicker_en": "Scripts",
+   "title": "سبعة أوامر لكل عمل",
+   "title_en": "Seven commands, one per job",
+   "code": "{\n  \"scripts\": {\n    \"dev\": \"vite\",\n    \"build\": \"tsc && vite build\",\n    \"preview\": \"vite preview\",\n    \"lint\": \"eslint src --ext ts,tsx --max-warnings 0\",\n    \"lint:fix\": \"eslint src --ext ts,tsx --fix\",\n    \"type-check\": \"tsc --noEmit\",\n    \"format\": \"prettier --write src/**/*.{ts,tsx,json,css,md}\"\n  }\n}",
+   "code_caption": "تطوير وبناء ومعاينة وفحص",
+   "narration": "السكربتات هي واجهة المشروع: سبعة أوامر، لكل واحد عمل واضح. التطوير والبناء والمعاينة، والفحص وإصلاحه، وفحص الأنواع وحده، والتنسيق. والقيمة أن كل ما يحتاجه العامل الجديد مكتوب في مكان واحد، لا في ذاكرة شخص. ومن لا يكتبها يعيد اكتشاف الأمر الصحيح في كل جلسة.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-building-development-scripts-p02",
+   "kicker": "البناء",
+   "kicker_en": "Build",
+   "title": "افحص الأنواع ثم ابنِ",
+   "title_en": "Check types, then build",
+   "code": "\"build\": \"tsc && vite build\"",
+   "code_caption": "فحص قبل التجميع لا بعده",
+   "narration": "أمر البناء يجمع خطوتين بترتيب مقصود: فحص الأنواع أولًا ثم التجميع. والسبب أن المجمّع يزيل الأنواع ولا يفحصها، فبناء بلا فحص قد ينجح وشيفرتك خاطئة الأنواع. وبهذا الترتيب يفشل البناء عند أول خطأ نوع، لا في وقت التشغيل. والفرق بين الترتيبين يظهر في الإنتاج فقط إن لم تكتبه.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-building-development-scripts-p03",
+   "kicker": "الفحص",
+   "kicker_en": "Lint",
+   "title": "صفر تحذيرات",
+   "title_en": "Zero warnings",
+   "code": "\"lint\": \"eslint src --ext ts,tsx --report-unused-disable-directives --max-warnings 0\"",
+   "code_caption": "حدّ صفر يجعل الفحص ذا معنى",
+   "narration": "خيار صفر تحذيرات هو ما يجعل الفحص ذا معنى: بلا هذا الحدّ تتراكم التحذيرات حتى يتعلّم الفريق تجاهلها كلها. ومع الصفر يصير التحذير فشلًا يجب معالجته. وإبلاغ تعطيلات غير مستخدمة يمنع إسكات القواعد بلا سبب. والقاعدة أن الفحص الذي لا يُفشل شيئًا لا يُصلح شيئًا.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-building-development-scripts-p04",
+   "kicker": "التهيئة",
+   "kicker_en": "Config",
+   "title": "إعداد صغير بمسارات مختصرة",
+   "title_en": "A small config with path aliases",
+   "code": "// vite.config.ts\n// plugins: [react()]\n// alias: { '@': './src' }\n// server: { port: 3000 }",
+   "code_caption": "مسار مختصر ومنفذ للتطوير",
+   "narration": "ملف التهيئة يبقى صغيرًا: إضافة دعم المكوّنات، ومسار مختصر يشير إلى مجلد المصدر، ومنفذ خادم التطوير. والمسار المختصر يمنع سلاسل مسارات نسبية طويلة تتغيّر مع كل نقل ملف. والقاعدة أن تُبقي التهيئة صغيرة ما دامت الأداة تعمل بإعدادها الافتراضي: كل سطر تضيفه يصير شيئًا يجب فهمه لاحقًا.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-building-development-scripts-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تقسيم الشيفرة والأنواع الكسولة",
+   "title_en": "Code-Splitting and Lazy Types",
+   "title_px": 88,
+   "byline": "القسم التالي · تقسيم الشيفرة والأنواع الكسولة",
+   "url": "/book/kinney/react-typescript/code-splitting-lazy-types/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى تقسيم الشيفرة والأنواع الكسولة، انتقل إلى تقسيم الشيفرة والأنواع الكسولة.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

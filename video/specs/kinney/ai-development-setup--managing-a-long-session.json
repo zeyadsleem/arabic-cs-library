@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--managing-a-long-session",
+ "book": "kinney",
+ "title": "Managing a Long Session (إدارة جلسة طويلة)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Managing a Long Session",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--managing-a-long-session.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-managing-a-long-session-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "ما تفعله بالسياق حين يطول",
+   "title_en": "What you do when context grows",
+   "items": [
+    "الجلسة محادثة واحدة مع الوكيل",
+    "وسياقها كل ما يستطيع النموذج رؤيته",
+    "وكلاهما يثقل مع كل دور"
+   ],
+   "narration": "التخزين المؤقت للطلبات يتعلّق بما يكلّفه السياق، أما السؤال الذي ستواجهه أكثر فهو ما تفعله بذلك السياق عندما تطول الجلسة أو تبدأ في الانحراف. والجلسة محادثة واحدة مع الوكيل، وسياقها كل ما يستطيع النموذج رؤيته فيها، وكلاهما يثقل مع كل دور: استجابة واحدة لرسالة ترسلها.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-managing-a-long-session-p02",
+   "kicker": "الحركات",
+   "kicker_en": "The moves",
+   "title": "أربع حركات لا أكثر",
+   "title_en": "Four moves, no more",
+   "items": [
+    "المتابعة حين يسير العمل جيدًا",
+    "والضغط عند حدود مرحلة طبيعية",
+    "والمسح لمهمة لا علاقة لها بهذه"
+   ],
+   "narration": "أمامك أربع حركات في الأساس: المتابعة، حيث لا تفعل شيئًا وتلخّص المنصة المحادثة عند الحاجة، والضغط، حيث تلخّص الآن في لحظة تختارها، والمسح، حيث تبدأ من جديد بمحادثة فارغة، والتراجع، حيث تقتطع الرجوع إلى دور سابق وتعيد الملفات اختياريًّا لتطابقه. والخلاصة أن التراجع للخطأ، والتكثيف للطول.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-managing-a-long-session-p03",
+   "kicker": "الخطأ",
+   "kicker_en": "The error",
+   "title": "لا تضغط خطأً",
+   "title_en": "Do not compact a mistake",
+   "items": [
+    "شيء خاطئ فتراجع عنه",
+    "وشيء طويل فقط فقلّصه دون أن تفقد الخيط",
+    "واخلط بينهما وستضغط خطأً في ملخّص يبدو كقرار"
+   ],
+   "narration": "إن كان شيء ما خاطئًا فتراجع عنه، وإن كان مجرد طويل فقلّصه دون أن تفقد الخيط. واخلط بين الأمرين وستضغط خطأً في ملخّص يبدو كقرار. والموضع الذي يُنسى هو منتصف التحقّق: لا تفعل شيئًا من ذلك، أنهِ الفحص أولًا، فبعد الضغط تصبح جملة نجحت الاختبارات في ملخّص لا رصدًا واقعيًّا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-managing-a-long-session-p04",
+   "kicker": "التكلفة",
+   "kicker_en": "Cost",
+   "title": "الملخصات تتراكم",
+   "title_en": "Summaries pile up",
+   "items": [
+    "الضغط رخيص ما دامت الذاكرة المؤقتة دافئة",
+    "والتراجع أرخص حركة في المجموعة",
+    "وقد تسقط القواعد من الملخّص"
+   ],
+   "narration": "الضغط رخيص ما دامت الذاكرة المؤقتة دافئة، لأن طلب التلخيص يحمل محادثتك كاملة فيقرأ ذاكرتها، وتلك الذاكرة تدوم ساعة من الخمول على الاشتراك وخمس دقائق مع مفتاح الواجهة. والملخصات تتراكم: اضغط ثلاث مرات وستعمل من ملخّص لملخّص لملخّص. وقد تسقط القواعد من الملخّص، ففي أحد المعايير خالف وكيل قيدًا بنسبة ثمانية وثلاثين بالمئة بعد أن اختُصر وضاع.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-managing-a-long-session-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المهارات",
+   "title_en": "Skills",
+   "title_px": 88,
+   "byline": "القسم التالي · المهارات",
+   "url": "/book/kinney/ai-development-setup/skills/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ما ينقل حالة المشروع من المحادثة إلى الملفات: المهارات.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

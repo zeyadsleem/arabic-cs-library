@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--fetching-data-usestate",
+ "book": "kinney",
+ "title": "Fetching Data with useState and useEffect (جلب البيانات باستخدام `useState` و`useEffect`)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Fetching Data with useState and useEffect",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--fetching-data-usestate.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-fetching-data-usestate-p01",
+   "kicker": "اللقاء",
+   "kicker_en": "The meeting",
+   "title": "حيث تلتقي الواجهة بالعالم",
+   "title_en": "Where the UI meets the world",
+   "items": [
+    "جلب البيانات نقطة لقاء مع الواقع",
+    "وفيها تظهر الحالات الحدّية كلها",
+    "تحميل وخطأ وسباق وتنظيف"
+   ],
+   "narration": "جلب البيانات هو النقطة التي تلتقي فيها الواجهة بالعالم الحقيقي، وهو أيضًا حيث تبدع الأنواع فعلًا. فحين تجمع بين حالة وأثر للجلب، تساعدك الأنواع على معالجة الحالات الحدّية: التحميل والأخطاء وسباقات الطلبات والتنظيف. والوعد أن تختفي أخطاء قراءة خاصية من قيمة غائبة في الإنتاج.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-fetching-data-usestate-p02",
+   "kicker": "الأساسي",
+   "kicker_en": "Basic",
+   "title": "ثلاث حالات ونوع صريح",
+   "title_en": "Three states and an explicit type",
+   "code": "interface Todo {\n  userId: number;\n  id: number;\n  title: string;\n  completed: boolean;\n}\n\nconst [todos, setTodos] = useState<Todo[]>([]);\nconst [isLoading, setIsLoading] = useState(true);\nconst [error, setError] = useState<string | null>(null);",
+   "code_caption": "نوع العنصر وحالاته",
+   "narration": "النمط الأساسي يبدأ من نوع العنصر صراحةً، ثم ثلاث حالات: البيانات والتحميل والخطأ. وتحديد النوع يجعل الشيفرة تعرف شكل ما تعرضه، فيظهر الخطأ عند الترجمة لا عند العرض. والبدء بحالة تحميل صحيحة يمنع وميض فراغ قبل وصول البيانات. وهذه الأسطر الثلاثة هي الهيكل الذي تُبنى عليه بقية الأنماط.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-fetching-data-usestate-p03",
+   "kicker": "الأخطاء",
+   "kicker_en": "Errors",
+   "title": "افحص الاستجابة أولًا",
+   "title_en": "Check the response first",
+   "code": "const response = await fetch(url);\nif (!response.ok) {\n  throw new Error(`Request failed: ${response.status}`);\n}\nsetTodos(await response.json());",
+   "code_caption": "رمز الحالة قبل تحليل الجسم",
+   "narration": "معالجة الأخطاء السليمة تبدأ بفحص الاستجابة: إن لم تكن ناجحة يُرمى خطأ قبل تحليل الجسم. والبديل الشائع أن يُحلَّل الجسم مباشرة، فينجح التحليل على صفحة خطأ ويُعرض ما ليس بيانات. والخطأ هنا يجب أن يكون من نوع صريح حتى تعرض رسالة مفيدة. والقاعدة أن تفحص الحالة قبل أن تقرأ المحتوى.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-fetching-data-usestate-p04",
+   "kicker": "السباق",
+   "kicker_en": "Races",
+   "title": "طلب قديم يصل متأخّرًا",
+   "title_en": "An old request arriving late",
+   "code": "useEffect(() => {\n  let isCancelled = false;\n  const load = async () => {\n    const data = await fetchTodos();\n    if (!isCancelled) setTodos(data);\n  };\n  load();\n  return () => { isCancelled = true; };\n}, [userId]);",
+   "code_caption": "علامة إلغاء تُغلق الطلب",
+   "narration": "سباق الطلبات يحدث حين يتغيّر المعرّف قبل وصول الطلب السابق: تصل النتيجة القديمة بعد الجديدة فتغطّيها. والعلاج علامة إلغاء تُضبط في دالة التنظيف، فلا تُكتب حالة بعد مغادرة الأثر. وهذا يمنع أيضًا الكتابة بعد إزالة المكوّن. والقاعدة أن تتعامل مع كل أثر جالب كأنه سيُلغى، لأنه سيُلغى فعلًا.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-fetching-data-usestate-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إرسال البيانات",
+   "title_en": "Sending Data",
+   "title_px": 88,
+   "byline": "القسم التالي · إرسال البيانات",
+   "url": "/book/kinney/react-typescript/creating-todos-post-typescript/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى إرسال البيانات، انتقل إلى إرسال البيانات.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

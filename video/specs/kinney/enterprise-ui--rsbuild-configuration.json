@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--rsbuild-configuration",
+ "book": "kinney",
+ "title": "Configuring Rsbuild (إعداد Rsbuild)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--rsbuild-configuration.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--rsbuild-configuration-p01",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "الأعلى مستوى",
+   "title_en": "The higher-level tool",
+   "items": [
+    "أداة بناء فوق بديل حديث",
+    "وإعداد أقل بكثير",
+    "ونموذج إضافات"
+   ],
+   "narration": "أرسى الدرس السابق أن هذه الأداة هي الأداة الأعلى مستوى فوق بديل حديث مبني بلغة مُصرَّفة. والفكرة أن الإعداد يصير قصيرًا: بدلًا من مئات الأسطر، ملف يعبّر عن نواياك، وما تحته افتراضات جيدة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--rsbuild-configuration-p02",
+   "kicker": "الإضافات",
+   "kicker_en": "Plugins",
+   "title": "دعم الإطار والاتحاد",
+   "title_en": "Framework and federation",
+   "items": [
+    "إضافة لشؤون الإطار",
+    "وإضافة للاتحاد منفصلة عنها",
+    "واسم فريد لكل مشارك"
+   ],
+   "narration": "نظام الإضافات هو نموذج التمديد: إضافة تتولّى شؤون البناء الخاصة بالإطار، وإضافة أخرى للاتحاد تُثبَّت منفصلة عن الأداة الأساسية. وفي إعداد الاتحاد اسم الحاوية مطلوب ويجب أن يكون فريدًا بين كل المشاركين، وإلا التبس على وقت التشغيل من يخدم من.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--rsbuild-configuration-p03",
+   "kicker": "الطرفان",
+   "kicker_en": "Both sides",
+   "title": "مستهلك ومنتج",
+   "title_en": "Consumer and producer",
+   "items": [
+    "قائمة الوحدات البعيدة",
+    "وقائمة ما تعرضه",
+    "والاعتماد المشترك مرة واحدة"
+   ],
+   "narration": "في الإعداد طرفان: قائمة الوحدات البعيدة على جانب المستهلك تربط اسمًا بعنوان بيان الوحدة، وقائمة المعروضات على جانب المنتج تعلن الوحدات التي يتيحها. أما الاعتماد المشترك فيُعلَن مرة واحدة بنسخة واحدة مطلوبة، وإلا حُمّل الإطار مرتين وانهار السياق بين الوحدتين.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--rsbuild-configuration-p04",
+   "kicker": "الخيارات",
+   "kicker_en": "The options",
+   "title": "نسخة واحدة وتحميل مبكر",
+   "title_en": "Singleton and eager",
+   "items": [
+    "نسخة واحدة بالضبط",
+    "وتحميل مبكر في الحزمة",
+    "وتوليد الأنواع اختياري"
+   ],
+   "narration": "خيار النسخة الواحدة يخبر وقت التشغيل أن نسخة واحدة بالضبط من الحزمة ينبغي أن توجد، وخيار التحميل المبكر يضمّ الاعتماد المشترك إلى مخرَج المشارك بدل تحميله لاحقًا. وتوليد الأنواع التلقائي اختياري، وتعطيله يقلّل زمن البناء ويزيد عليك كتابة الأنواع بيدك، وهو مقايضة تُتخذ بحسب حجم المشروع.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--rsbuild-configuration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معمارية الجزر",
+   "title_en": "Island Architecture",
+   "title_px": 88,
+   "byline": "القسم التالي · معمارية الجزر",
+   "url": "/book/kinney/enterprise-ui/island-architecture/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى معمارية الجزر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

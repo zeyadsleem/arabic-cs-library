@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development--claude-code-mcp",
+ "book": "kinney",
+ "title": "Using MCP Servers (استخدام خوادم MCP)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Using MCP Servers",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--claude-code-mcp.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-mcp-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "حين تكون الأداة خارج الجلسة",
+   "title_en": "When the tool lives outside the session",
+   "items": [
+    "أدوات وبيانات من خارج الجلسة",
+    "أو سياق موثوق تحتاجه",
+    "أو نظام آخر بواجهة منظَّمة"
+   ],
+   "narration": "يتصل Claude Code بخوادم MCP للحصول على أدوات وبيانات خارجية. استخدمه عندما يحتاج الوكيل إلى سياق موثوق، أو يجب أن يتفاعل مع نظام آخر عبر واجهة منظَّمة. فالخادم يوسّع ما يستطيع الوكيل فعله، ولهذا يستحقّ سؤالًا قبل أن يُضاف إلى جلستك.",
+   "reveal_at": "auto",
+   "duration": 20.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-mcp-p02",
+   "kicker": "الإدارة",
+   "kicker_en": "Managing",
+   "title": "أضف وافحص وأزل",
+   "title_en": "Add, inspect and remove",
+   "code": "claude mcp add\nclaude mcp list\nclaude mcp get\nclaude mcp remove\nclaude mcp login\nclaude mcp logout",
+   "code_caption": "أوامر إدارة الخوادم ودخولها في واجهة سطر الأوامر",
+   "narration": "تُدار الخوادم من واجهة سطر الأوامر: أضف خادمًا، واعرض القائمة، وافحص إعداد خادم بعينه، وأزل ما لم تعد تحتاجه. وللخوادم المدعومة بـ OAuth استخدم أمر الدخول والخروج. وتسكن الخوادم ذات النطاق المشروع في ملف الإعداد الخاص بالمشروع، ويُستخدم هذا النطاق حين يكون الخادم جزءًا من سير عمل المستودع، أما نطاق المستخدم فللأدوات الشخصية.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-mcp-p03",
+   "kicker": "الأذونات",
+   "kicker_en": "Permissions",
+   "title": "أدوات الكتابة خلف سؤال",
+   "title_en": "Write tools behind a question",
+   "items": [
+    "أدوات MCP تعمل بنموذج الصلاحيات نفسه",
+    "فأبقِ أدوات الكتابة خلف قواعد السؤال",
+    "إلا إذا كانت البيئة معزولة والإجراء منخفض الخطورة"
+   ],
+   "narration": "تعمل أدوات MCP عبر نموذج صلاحيات Claude Code، فأبقِ أدوات الكتابة خلف قواعد السؤال إلا إذا كانت البيئة معزولة والإجراء منخفض الخطورة. واطلب استخدام الأدوات المهمة صراحةً: استخدم خادم GitHub لقراءة فحوص طلب السحب وتعليقاته فقط، ولا تنشر تعليقًا ولا تحدّث وسمًا.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-mcp-p04",
+   "kicker": "المراجعة",
+   "kicker_en": "Review",
+   "title": "خمسة أسئلة قبل الإضافة",
+   "title_en": "Five questions before you add",
+   "items": [
+    "ما الأنظمة الخارجية التي يصل إليها",
+    "وما بيانات الاعتماد التي يتلقّاها",
+    "وهل يستطيع الكتابة إلى أنظمة مشتركة"
+   ],
+   "narration": "قبل إضافة خادم أجب عن خمسة أسئلة: ما الأنظمة الخارجية التي يستطيع الوصول إليها، وما بيانات الاعتماد التي يتلقّاها، وهل يستطيع الكتابة إلى أنظمة مشتركة، وهل يكشف السجلات أو الطلبات أو وسائط الأدوات، وهل تستطيع تهيئة المشروع إضافة الخادم أو استبداله. فـ MCP حدّ قدرات، وعامله على هذا الأساس.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-claude-code-mcp-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أشجار عمل Git",
+   "title_en": "Git Worktrees",
+   "title_px": 88,
+   "byline": "القسم التالي · أشجار عمل Git",
+   "url": "/book/kinney/ai-development/git-worktrees/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي عزل العمل في أشجار عمل منفصلة: أشجار عمل Git.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

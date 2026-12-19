@@ -1,0 +1,87 @@
+{
+ "id": "kinney/figma--number-variable-tokens",
+ "book": "kinney",
+ "title": "Using Variables for Tokens (استخدام المتغيّرات للرموز)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Using Variables for Tokens",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--number-variable-tokens.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-number-variable-tokens-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "قيمة واحدة تُغيَّر في كل مكان",
+   "title_en": "One value changed everywhere",
+   "items": [
+    "المتغيّرات تخزّن قيمًا مفردة",
+    "فتُغيَّر مرة وتنتشر",
+    "في كل التصاميم التي تستخدمها"
+   ],
+   "narration": "القيمة الجوهرية للمتغيّرات أنها تخزّن قيمًا مفردة تسهّل تغييرها في كل التصاميم لاحقًا: تغيّر القيمة في مكان واحد فتنتقل إلى كل من يشير إليها. وهذا هو الفرق بين تصميم تكتب فيه الأرقام وبين تصميم يقرأ من رموز. والأول يتعب في كل تعديل، والثاني يعدّل سطرًا فيتغير النظام كله.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-number-variable-tokens-p02",
+   "kicker": "الرموز",
+   "kicker_en": "Tokens",
+   "title": "مجموعة محدودة تكفي للبدء",
+   "title_en": "A small set is enough to start",
+   "code": "// spacing tokens, a curated subset\nspacing-1   4px\nspacing-2   8px\nspacing-3   12px\nspacing-4   16px\nspacing-6   24px",
+   "code_caption": "قيم تباعد منتقاة لا كل القيم",
+   "narration": "يمكنك تنفيذ مجموعة كاملة من قيم التباعد كما هي في إطار عمل مشهور، وقد يكون ذلك منطقيًا كأساس لعناصرك الأولية. أو تختار مجموعة منتقاة ومحدودة أكثر. والبدء بمجموعة محدودة أفضل لأن كل رمز تضيفه تصبح مسؤولًا عنه في كل تصميم؛ ويمكنك دائمًا التوسّع إذا احتجت، أما الرجوع عن رمز منتشر فمكلّف.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-number-variable-tokens-p03",
+   "kicker": "التمرين",
+   "kicker_en": "Exercise",
+   "title": "جرّب نصف القطر والسماكة",
+   "title_en": "Try radius and width",
+   "items": [
+    "طبّق الفكرة نفسها على نصف قطر الحواف",
+    "وعلى سماكة الحدود",
+    "فالمبدأ واحد والقيم مختلفة"
+   ],
+   "narration": "التمرين يطلب أن تفعل شيئًا مشابهًا لمتغيّرات نصف قطر الحواف وسماكة الحدود. والمبدأ واحد في الثلاثة: قيمة مفردة مسمّاة يستخدمها كل مكان، تتغير مرة فتتغير معها كل الحدود والحواف. والنتيجة عندك قد تختلف عن غيرك، وهذا طبيعي: المهم أن تخرج بمجموعة رمزية تفهمها، لا أن تطابق أرقامًا من درس.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-number-variable-tokens-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأنماط مقابل المتغيّرات",
+   "title_en": "Styles Versus Variables",
+   "title_px": 88,
+   "byline": "القسم التالي · الأنماط مقابل المتغيّرات",
+   "url": "/book/kinney/figma/styles-vs-variables/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتفريق بين الأنماط والمتغيّرات، انتقل إلى الأنماط مقابل المتغيّرات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

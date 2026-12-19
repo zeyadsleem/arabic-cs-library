@@ -1,0 +1,108 @@
+{
+ "id": "kinney/testing--testing-library",
+ "book": "kinney",
+ "title": "Using Testing Library (استخدام Testing Library)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--testing-library.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--testing-library-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "سلوك المستخدم لا تفاصيل التنفيذ",
+   "title_en": "User behaviour, not internals",
+   "items": [
+    "استعلامات تبحث كما يبحث المستخدم",
+    "وتفاعل يشبه ما يفعله فعلًا",
+    "فلا يقترن الاختبار بالداخل"
+   ],
+   "narration": "هذه المكتبة مصمّمة لتساعدك في كتابة اختبارات تركّز على سلوك المستخدم بدل تفاصيل التنفيذ. فهي توفّر أدوات استعلام عن الصفحة وتفاعلًا يشبه ما يفعله المستخدم، فتقلّ الاقتران بين اختبارك ودواخل المكوّن، وتبقى الاختبارات صامدة حين تعيد الهيكلة دون أن يتغيّر ما يراه المستخدم.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--testing-library-p02",
+   "kicker": "المثال القديم",
+   "kicker_en": "The old example",
+   "title": "اختبار ينجح ولا يحاكي أحدًا",
+   "title_en": "A test that passes without imitating anyone",
+   "items": [
+    "تضع قيمة الحقل بيدك",
+    "وتستدعي تابعًا على الزر",
+    "فيبدو ناجحًا وهو بعيد عن الواقع"
+   ],
+   "narration": "انظر إلى الاختبار السابق: ينجح، فهو يعمل تقنيًا. لكن فيه تحفّظين: نضبط قيمة الحقل يدويًا بدل أن نحاكي كتابة المستخدم فيه، ونستدعي تابعًا على الزر بدل أن ننقر عليه فعلًا. فيمرّ الاختبار بينما المسار الذي يسلكه المستخدم الحقيقي لم يُختبر إطلاقًا، وهذا هو الفرق الذي تعالجه المكتبة.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--testing-library-p03",
+   "kicker": "المكوّنات",
+   "kicker_en": "The parts",
+   "title": "نسخة لكل إطار ومحاكاة محايدة",
+   "title_en": "A flavour per framework, a neutral event library",
+   "items": [
+    "حزمة أساسية وحزم لكل إطار",
+    "ومكتبة أحداث محايدة تجاه الأطر",
+    "فتكتب التفاعل كما يحدث"
+   ],
+   "narration": "المكتبة جزءان في الاستخدام: نسخة خاصة بإطار معيّن من التوابع المساعدة، فهناك حزمة أساسية وأخرى لكل إطار، ومكتبة أحداث للمستخدم محايدة تجاه الأطر تستخدمها لمحاكاة الكتابة والنقر. والفصل مفيد: الاستعلامات تتبع إطارك، والتفاعل يبقى واحدًا مهما كان الإطار الذي تبني به.",
+   "duration": 18.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--testing-library-p04",
+   "kicker": "الغاية",
+   "kicker_en": "The payoff",
+   "title": "اختبارات تقاوم إعادة الهيكلة",
+   "title_en": "Tests that survive refactors",
+   "items": [
+    "استعلامات تعكس إمكانية الوصول",
+    "فتبقى صالحة بعد التغيير",
+    "وتحسّن موثوقية الاختبار"
+   ],
+   "narration": "الفائدة العملية أن استعلامات المكتبة تعكس أفضل ممارسات إمكانية الوصول: تسأل عن زر باسمه، وعن حقل بوسمته، لا عن بنية داخلية في الشجرة. فيبقى الاختبار صالحًا بعد إعادة الهيكلة، ويكشف عطلًا حقيقيًا حين يتغيّر ما يراه المستخدم. والنتيجة اختبارات أكثر متانة وأقل انكسارًا.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--testing-library-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مُطابِقات Testing Library",
+   "title_en": "Testing Library's Matchers",
+   "title_px": 88,
+   "byline": "القسم التالي · مُطابِقات Testing Library",
+   "url": "/book/kinney/testing/testing-library-matchers/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: مُطابِقات Testing Library، أي الفحوص التي تُكتب على هذه الاستعلامات.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

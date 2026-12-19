@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--tailwind-cva-typed-variants",
+ "book": "kinney",
+ "title": "Tailwind Cva Typed Variants (متغيّرات Tailwind المكتوبة باستخدام CVA)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Tailwind Cva Typed Variants",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--tailwind-cva-typed-variants.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-tailwind-cva-typed-variants-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "حساء الأصناف النصية",
+   "title_en": "Stringly-typed class soup",
+   "items": [
+    "أسماء أصناف كنصوص بلا فحص",
+    "فتُكتب يدويًا وتتكرّر",
+    "وتُخطئ بلا أن يشتكي أحد"
+   ],
+   "narration": "اقتران أداة الأنماط بمكتبة المتغيّرات يحلّ مشكلة قديمة: أسماء الأصناف كنصوص بلا فحص. فبدلًا من بناء السلاسل يدويًا وتكرارها، تُعرَّف المتغيّرات في مكان واحد وتُستنتج أنواعها. والنتيجة أن اسم متغيّر خاطئ يصير خطأ ترجمة، وأن الأصناف الممكنة تصير قائمة معروفة لا نصًّا حرًّا.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-tailwind-cva-typed-variants-p02",
+   "kicker": "الأساسي",
+   "kicker_en": "Basic",
+   "title": "متغيّرات في تعريف واحد",
+   "title_en": "Variants in one definition",
+   "code": "const button = cva('inline-flex items-center rounded-md', {\n  variants: {\n    variant: { primary: 'bg-blue-600 text-white', ghost: 'hover:bg-gray-100' },\n    size: { sm: 'h-8 px-3', md: 'h-10 px-4' },\n  },\n  defaultVariants: { variant: 'primary', size: 'md' },\n});\n\nexport type ButtonVariants = VariantProps<typeof button>;",
+   "code_caption": "أصناف أساسية ومتغيّرات",
+   "narration": "التعريف يجمع الأصناف الأساسية ومتغيّراتها وقيمها الافتراضية، ثم يُستنتج منه نوع. فتصير القيم الممكنة معروفة للمترجم، ويُقترح ما هو صالح. والقاعدة أن تُعرَّف المتغيّرات مرة وتُستهلك أنواعها في المكوّن، لا أن يُكتب النوع بجانب التعريف. والنسخ اليدوي للنوع هو ما يفترق بعد أول تعديل.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-tailwind-cva-typed-variants-p03",
+   "kicker": "التركيب",
+   "kicker_en": "Compound",
+   "title": "تركيب يشترط أكثر من قيمة",
+   "title_en": "A compound variant",
+   "code": "compoundVariants: [\n  { variant: 'primary', size: 'md', class: 'shadow' },\n]",
+   "code_caption": "أصناف عند اجتماع قيمتين",
+   "narration": "المتغيّر المركّب يضيف أصنافًا حين تجتمع قيمتان: حجم ونوع معًا يعطيان ظلًّا مثلًا. وهذا يحلّ حالة لا يعبّر عنها متغيّر مفرد. والقيمة أن الاستثناءات توضع في التعريف نفسه، فيعرفها كل من يستخدم المكوّن بلا أن يكتبها. ومن يتركها خارجًا يجد نفسه يضيف أصنافًا في مواضع الاستخدام فتختلف من شاشة لأخرى.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-tailwind-cva-typed-variants-p04",
+   "kicker": "الفتحات",
+   "kicker_en": "Slots",
+   "title": "فتحة لكل جزء",
+   "title_en": "A slot per part",
+   "code": "const card = cva('rounded-lg border bg-white', {\n  variants: { elevated: { true: 'shadow-md', false: '' } },\n  defaultVariants: { elevated: true },\n});\n\ntype CardVariants = VariantProps<typeof card>;",
+   "code_caption": "متغيّرات لحاوية مركّبة",
+   "narration": "الفتحات تعني تعريفًا لكل جزء من مكوّن مركّب: حاوية ورأس ومحتوى، ولكل واحد متغيّراته. وبهذا يبقى المكوّن المركّب منسجمًا بلا أن يُعاد تعريف الأصناف في كل جزء. والقيمة أن التنسيق يبقى في طبقة واحدة، لا موزّعًا بين المكوّن وملف الأنماط. ومن يجمع كل شيء في تعريف واحد يخسر الدقّة عند الأجزاء.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-tailwind-cva-typed-variants-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "متغيّرات بيئة آمنة الأنواع",
+   "title_en": "Type-Safe Environment Variables",
+   "title_px": 88,
+   "byline": "القسم التالي · متغيّرات بيئة آمنة الأنواع",
+   "url": "/book/kinney/react-typescript/typesafe-environment-variables/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي متغيّرات البيئة الآمنة: متغيّرات بيئة آمنة الأنواع.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

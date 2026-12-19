@@ -1,0 +1,106 @@
+{
+ "id": "kinney/full-stack-typescript--zod-to-open-api",
+ "book": "kinney",
+ "title": "Zod to OpenAPI (من Zod إلى OpenAPI)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--zod-to-open-api.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript--zod-to-open-api-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "توثيق من المخططات",
+   "title_en": "Docs from the schemas",
+   "items": [
+    "مخططاتك موجودة",
+    "فتولّد منها المواصفة",
+    "بلا كتابة توثيق ثانٍ"
+   ],
+   "narration": "الفكرة أن التوثيق لا يُكتب مرتين: مخططات التحقّق موجودة أصلًا، فتوسّعها ببيانات وصفية ثم تولّد منها مواصفة الواجهة. وبهذا تبقى المواصفة صادقة، لأنها مشتقّة من الشيفرة لا مكتوبة بجانبها.",
+   "duration": 14.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript--zod-to-open-api-p02",
+   "kicker": "التوسيع",
+   "kicker_en": "Extending",
+   "title": "أضف الوصف للمخطط",
+   "title_en": "Add description to the schema",
+   "items": [
+    "وسّع المكتبة",
+    "ثم أضف وصفًا لكل حقل",
+    "فيعرف القارئ معناه"
+   ],
+   "narration": "الخطوة الأولى أن توسّع المكتبة بقدرات التوثيق، ثم تضيف لكل حقل وصفًا ومعناه. وهذا ما يميّز مواصفة نافعة عن قائمة حقول: القارئ يعرف ما يعنيه الحقل، لا اسمه فقط، ويعرف أي القيم مقبولة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript--zod-to-open-api-p03",
+   "kicker": "التوليد",
+   "kicker_en": "Generating",
+   "title": "مواصفة من المخطط",
+   "title_en": "A spec from the schema",
+   "items": [
+    "حوّل المخطط",
+    "إلى كائن مواصفة",
+    "ثم اعرضه للمستهلكين"
+   ],
+   "narration": "بعد التوسيع تُحوّل مخططاتك إلى كائن مواصفة، فتصير الواجهة موثّقة بلا صفحة منفصلة تُنسى. والمكسب أن كل تغيير في المخطط يظهر في التوثيق، فلا يبقى التوثيق يصف واجهة لم تعد موجودة.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript--zod-to-open-api-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "الوصف عمل يدوي",
+   "title_en": "Descriptions are manual",
+   "items": [
+    "التوليد يبني الشكل",
+    "والوصف تكتبه أنت",
+    "فلا تتوقّع جودة بلا كتابة"
+   ],
+   "narration": "الحدّ أن التوليد يبني الشكل لا المعنى: الأوصاف تكتبها أنت، وجودتها من جهدك لا من الأداة. فمن يولّد مواصفة بلا أوصاف يحصل على قائمة حقول مصقولة، وهي أقلّ نفعًا من توثيق مكتوب بيد إنسان.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript--zod-to-open-api-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توليد الأنواع من مواصفة OpenAPI",
+   "title_en": "Generating Types from an OpenAPI Specification",
+   "title_px": 88,
+   "byline": "القسم التالي · توليد الأنواع من مواصفة OpenAPI",
+   "url": "/book/kinney/full-stack-typescript/generating-types-from-open-api/",
+   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى توليد الأنواع من مواصفة OpenAPI.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/visual-studio-code--vscode-snippets-solutions",
+ "book": "kinney",
+ "title": "Visual Studio Code Snippet Exercise Solutions (حلول تمارين مقاطع الشيفرة في Visual Studio Code)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-snippets-solutions.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-snippets-solutions-p01",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "حلول للمقتطفات",
+   "title_en": "Solutions for the snippets",
+   "items": [
+    "حلول ممكنة",
+    "لتمارين إنشاء المقتطفات",
+    "فتقارن بما كتبت"
+   ],
+   "narration": "الصفحة تعرض حلولًا ممكنة لتمارين إنشاء المقتطفات، وليست الطريق الوحيد. وقيمتها أنك ترى كيف كُتبت البادئة والعناصر النائبة، فتكتشف ما فاتك: موضعًا نسيته، أو ترتيبًا لم يجرّبه أحد غيرك.",
+   "duration": 14.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-snippets-solutions-p02",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "بادئة وجسم وعناصر",
+   "title_en": "A prefix, a body, placeholders",
+   "items": [
+    "بادئة تُكتب في الملف",
+    "وجسم يُدرج",
+    "وعناصر نائبة تملأ"
+   ],
+   "narration": "المقتطف ثلاثة أجزاء: بادئة تكتبها في الملف، وجسم يُدرج عند اختيارها، وعناصر نائبة تنتقل بينها. ومن فهم الثلاثة كتب مقتطفه بلا مراجعة، لأن ما يفعله هو وصف النصّ ومواضع التوقّف فيه.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-snippets-solutions-p03",
+   "kicker": "الترتيب",
+   "kicker_en": "Order",
+   "title": "انتقال بالترتيب",
+   "title_en": "Tab through in order",
+   "items": [
+    "رقّم مواضع التوقّف",
+    "ثم أعد النهاية",
+    "فيُملأ الجسم بسرعة"
+   ],
+   "narration": "ترتيب العناصر هو ما يجعل المقتطف سريعًا: ترقّم مواضع التوقّف بترتيب ما تملؤه، وتضع موضعًا أخيرًا يقف عنده المؤشّر. ومن لم يرقّم يجد نفسه ينتقل بعشوائية، فيصير المقتطف أبطأ من الكتابة.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-snippets-solutions-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "مقتطفاتك أنفع من الجاهزة",
+   "title_en": "Your own beat the ready-made",
+   "items": [
+    "اكتب ما يتكرّر عندك",
+    "بأسمائك",
+    "فتصير الأداة شخصية"
+   ],
+   "narration": "الأثر أن مقتطفاتك تصير أنفع من الجاهزة، لأنها تصف ما يتكرّر في عملك لا ما ظنّ غيرك أنه يتكرّر. وابدأ بواحد أو اثنين، فالمقتطفات التي تكتبها وتنسى بادئتها لا تفيد، والقليل المستخدم أنفع من مكتبة لا تفتحها.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--vscode-snippets-solutions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أمن الويب",
+   "title_en": "Web Security",
+   "title_px": 88,
+   "byline": "القسم التالي · أمن الويب",
+   "url": "/book/kinney/web-security/index/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "بهذا تُغلق رحلة المقاطع: من prefix و body إلى المتغيّرات و regex، وقد صار عندك ما يكفي لتكتب مقاطعك بنفسك. ويليها في الكتاب فصل أمن الويب.",
+   "reveal_at": "auto",
+   "duration": 13.3
+  }
+ ]
+}

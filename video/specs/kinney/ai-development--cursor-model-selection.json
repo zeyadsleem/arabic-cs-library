@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development--cursor-model-selection",
+ "book": "kinney",
+ "title": "Model Selection Strategy (استراتيجية اختيار النموذج)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Model Selection Strategy",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-model-selection.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-model-selection-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "المهارة في الفئة لا في الاسم",
+   "title_en": "Pick the class, not the name",
+   "items": [
+    "قائمة النماذج تتغيّر باستمرار",
+    "والتوفّر والتسعير أمور متقلّبة",
+    "فالمهارة الدائمة اختيار فئة النموذج الصحيحة"
+   ],
+   "narration": "تغيّر Cursor قائمة نماذجها بتكرار، وتوثيق النماذج الرسمي يسرد عائلات حالية من ثلاث شركات، لكن التوفّر الدقيق والتسعير وتوجيه المزوّد أمور متقلّبة. والمهارة الدائمة هي اختيار فئة النموذج الصحيحة للعمل، لا حفظ أسماء النماذج التي تراها اليوم.",
+   "reveal_at": "auto",
+   "duration": 18.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-model-selection-p02",
+   "kicker": "الافتراضي",
+   "kicker_en": "The default",
+   "title": "ابدأ بوضع Auto",
+   "title_en": "Start with Auto",
+   "items": [
+    "يوجّه العمل عبر النماذج بالقدرة والكلفة والموثوقية",
+    "فاستخدمه للتنفيذ العادي وإصلاح الأخطاء",
+    "حتى تتوفر أدلة على أن نموذجًا معيّنًا أفضل"
+   ],
+   "narration": "يوجّه وضع Auto في Cursor العمل عبر النماذج بناءً على القدرة والكلفة والموثوقية. استخدمه للتنفيذ العادي وإعادة الهيكلة وإصلاح الأخطاء حتى تتوفر لديك أدلة على أن نموذجًا معيّنًا أفضل للمهمة الحالية. وهو أيضًا إعداد افتراضي جيد للتعليم، لأنه يبقي الدرس مركّزًا على سير العمل لا على تفاصيل النماذج.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-model-selection-p03",
+   "kicker": "التصعيد",
+   "kicker_en": "Escalation",
+   "title": "متى تصعّد للاستدلال الصعب",
+   "title_en": "When to escalate",
+   "items": [
+    "قرارات معمارية غامضة وإعادة هيكلة واسعة",
+    "وشيفرة حسّاسة أمنيًّا وترحيلات معقّدة",
+    "ومراجعات تكون فيها الثقة الكاذبة مكلفة"
+   ],
+   "narration": "اختر نموذجًا صريحًا أقوى عندما تكون للمهمة إحدى هذه السمات: قرارات معمارية غامضة، أو إعادة هيكلة كبيرة بين الملفات، أو شيفرة حسّاسة أمنيًّا، أو ترحيلات معقّدة بحالات حافة كثيرة، أو مراجعات تكون فيها الثقة الكاذبة مكلفة. واطلب خطة أولًا، ثم قرّر هل تبرّر الخطة النموذج الأبطأ أو الأكثر كلفة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-cursor-model-selection-p04",
+   "kicker": "التأريخ",
+   "kicker_en": "Dating",
+   "title": "أبقِ ادّعاءات النماذج مؤرَّخة",
+   "title_en": "Keep model claims dated",
+   "code": "As of 2026-06-23, use Cursor Auto for default implementation work and\nescalate to the strongest available reasoning model for architecture reviews.",
+   "code_caption": "صيغة تصمد أمام تغيّر القائمة",
+   "narration": "إذا كتبت قاعدة أو درسًا أو عملية فريق تسمّي نموذجًا فأرّخ الادّعاء: اعتبارًا من تاريخ معيّن استخدم الوضع التلقائي للتنفيذ العادي، وصعّد إلى أقوى نموذج استدلال متاح لمراجعات المعمارية. تصمد هذه الصيغة أمام تغيّرات القائمة، أما الأمر باستخدام نموذج بعينه دائمًا فلا يصمد عادةً.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-cursor-model-selection-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قواعد Cursor",
+   "title_en": "Cursor Rules",
+   "title_px": 88,
+   "byline": "القسم التالي · قواعد Cursor",
+   "url": "/book/kinney/ai-development/cursor-rules/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي كيف تُلزم الوكيل بقواعد مشروعك: قواعد Cursor.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--recovering-a-failing-session",
+ "book": "kinney",
+ "title": "Recovering a Failing Session (استعادة جلسة فاشلة)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Recovering a Failing Session",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--recovering-a-failing-session.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-recovering-a-failing-session-p01",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "رقعة فوق رقعة",
+   "title_en": "A patch on a patch",
+   "items": [
+    "طلبت إصلاحًا فلم ينجح",
+    "ثم طلبت مرة أخرى",
+    "والوكيل يشرح بثقة لماذا ستنجح الفكرة الثالثة"
+   ],
+   "narration": "طلبت إصلاحًا، لم ينجح، ثم طلبت مرة أخرى، والآن هناك رقعة ثانية فوق الأولى، والوكيل يشرح بثقة لماذا ستحقق الفكرة الثالثة النتيجة حتمًا. والمهارة الصعبة ليست إصلاح هذه الجلسة، بل معرفة متى تتخلص منها.",
+   "reveal_at": "auto",
+   "duration": 17.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-recovering-a-failing-session-p02",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "هل تقطع التغيير السلسلة السببية",
+   "title_en": "Does the change cut the causal chain",
+   "items": [
+    "اسأل هل أحدد بدقة كيف يقطع هذا التغيير السلسلة",
+    "فإن لم تستطع فأنت تضع رهانًا آخر",
+    "وبعد ثلاث محاولات كذّبت نموذجك ثلاث مرات"
+   ],
+   "narration": "قبل أن تطبّق الرقعة التالية اسأل: هل أستطيع أن أحدد بدقة كيف يقطع هذا التغيير السلسلة السببية بين السبب والعَرَض؟ فإن لم تستطع فأنت لا تطبّق تشخيصًا بل تضع رهانًا آخر. فبحلول المحاولة الفاشلة الثالثة تكون قد كذّبت نموذجك للنظام ثلاث مرات، وكل نظرية مرفوضة ما زالت جالسة في السياق تبدو كأنها مقدّمة مسلَّمة، فيظل الوكيل يستنتج منها.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-recovering-a-failing-session-p03",
+   "kicker": "الإنقاذ",
+   "kicker_en": "Salvage",
+   "title": "أنقذ ما تعلمته ثم امسح",
+   "title_en": "Salvage, then clear",
+   "code": "git status --porcelain\n# copy the plan, the notes and any change worth keeping outside the tree\n# then: new session, empty context, and the handoff",
+   "code_caption": "ثلاث خطوات: حالة نظيفة وتسليم ومحادثة جديدة",
+   "narration": "قبل أن تمسح أي شيء احفظ ما تعلمته. شغّل حالة نسخة العمل أولًا، وانسخ الخطة وملاحظات الاستعادة وكل تغيير يستحق البقاء إلى مكان خارج نسخة العمل، وتحقق من النسخة. ثم اكتب تسليم استعادة: الهدف الأصلي، وما استُبعد، والملاحظة الواحدة التي كذّبت النهج الأخير، واترك الفرق الفاشل خارجه. ثم ابدأ من جديد بالتسليم في جلسة جديدة بسياق فارغ.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-recovering-a-failing-session-p04",
+   "kicker": "الكسر",
+   "kicker_en": "Breakage",
+   "title": "ما لا تستعيده الاستعادة",
+   "title_en": "What a rewind does not restore",
+   "items": [
+    "الاستعادة تغطي تحريرات أدوات الملفات",
+    "ولا تستعيد ما فعله أمر صدفة أو وكيل فرعي",
+    "وإن انكشف مُعرّف دخول فبدّله أولًا"
+   ],
+   "narration": "الاستعادة تغطي تحريرات أدوات الملفات، لكنها لا تستعيد شيئًا فعله أمر صدفة مثل الحذف أو النقل أو إعادة الضبط، ولا ما فعله وكيل فرعي عادةً. وقاعدتي العامة أن الاستعادة إما تنجح في أول عشر دقائق أو لا تنجح أصلًا. وإن انكشف مُعرّف دخول فبدّله أولًا، حتى قبل أن تجمّد المشهد، فسجلات الجلسة نص صريح.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-recovering-a-failing-session-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تعليمات المستخدم والمشروع",
+   "title_en": "User and Project Instructions",
+   "title_px": 88,
+   "byline": "القسم التالي · تعليمات المستخدم والمشروع",
+   "url": "/book/kinney/ai-development-setup/user-and-project-instructions/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تعليمات المستخدم وتعليمات المشروع: تعليمات المستخدم والمشروع.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

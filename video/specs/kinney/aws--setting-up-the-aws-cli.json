@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--setting-up-the-aws-cli",
+ "book": "kinney",
+ "title": "Setting Up the AWS CLI (إعداد AWS CLI)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Setting Up the AWS CLI",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--setting-up-the-aws-cli.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-setting-up-the-aws-cli-p01",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "لا تنشر بالنقر",
+   "title_en": "You do not deploy by clicking",
+   "items": [
+    "وحدة التحكّم مناسبة للاستكشاف فقط",
+    "والنشر يحدث من الطرفية",
+    "وخط التكامل يستخدم الأداة نفسها"
+   ],
+   "narration": "حدة التحكّم مناسبة للنقر والاستكشاف، لكنك لن تنشر واجهة أمامية بالنقر على الأزرار. فواجهة سطر الأوامر هي طريقتك للتفاعل مع السحابة من الطرفية: مزامنة الملفات، وإنشاء عمليات إبطال، واستدعاء الدوال، وكل ما ستفعله في هذه الدورة. وهي أيضًا ما سيستخدمه خط التكامل في الخلفية.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-setting-up-the-aws-cli-p02",
+   "kicker": "الإصدار",
+   "kicker_en": "Version",
+   "title": "ثبّت الثاني لا الأول",
+   "title_en": "Install the second, not the first",
+   "items": [
+    "الإصدار الثاني هو الحالي",
+    "والأول مهجور فعليًّا",
+    "ويفتقد ميزات ستحتاجها"
+   ],
+   "narration": "ثبّت الإصدار الثاني من الأداة، فهو النسخة الحالية. ولا تثبّت الأول، فهو مهجور فعليًّا ويفتقد ميزات ستحتاجها. والتثبيت يختلف بحسب النظام: مثبّت رسمي على أحدها، ومدير حزم على آخر، وأرشيف يُفكّ ويُشغّل على الثالث. ثم تحقّق بالإصدار قبل أن تكمل، فالأمر لا يفيد إن كانت النسخة القديمة هي التي تستجيب.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-setting-up-the-aws-cli-p03",
+   "kicker": "التهيئة",
+   "kicker_en": "Configuring",
+   "title": "مفتاح ومنطقة وصيغة",
+   "title_en": "A key, a region, a format",
+   "code": "aws configure\n\n# AWS Access Key ID [None]: AKIAIOSFODNN7EXAMPLE\n# AWS Secret Access Key [None]: ********\n# Default region name [None]: us-east-1\n# Default output format [None]: json",
+   "code_caption": "أربعة أسئلة تكفي للتهيئة",
+   "narration": "التهيئة أربعة أسئلة: مفتاح الوصول، والمفتاح السرّي، والمنطقة الافتراضية، وصيغة المخرَج. والمنطقة مهمة لأن كل خدمة تقريبًا إقليمية، فمنطقة خاطئة تعني موارد لا تجدها. وصيغة المخرَج تجعل الأوامر صالحة للقراءة الآلية. والمفاتيح تُنشأ في إدارة الهوية وتُحفظ لا تُكتب في الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 20.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-setting-up-the-aws-cli-p04",
+   "kicker": "الملفات",
+   "kicker_en": "Profiles",
+   "title": "ملف تعريف لكل سياق",
+   "title_en": "A profile per context",
+   "items": [
+    "ملف افتراضي وملفات مسماة",
+    "فتفصل حسابك الشخصي عن حساب العمل",
+    "وتسمّي الملف عند كل أمر حساس"
+   ],
+   "narration": "ملفات التعريف المسماة تتيح لك الفصل بين سياقات: ملف افتراضي وملفات أخرى، ولكل منها مفاتيحه ومنطقته. فتستدعي الأمر مع اسم الملف الذي تريده، ولا تخلط بين حساب شخصي وحساب فريق. والملفات تُكتب في ملفات التهيئة في مجلدك الشخصي، والمفاتيح فيها نص صريح، فاحفظ صلاحياتها كما تحفظ كلمة مرور.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-setting-up-the-aws-cli-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمرين: سياسة IAM لبوت النشر",
+   "title_en": "Exercise: IAM Policy for a Deploy Bot",
+   "title_px": 88,
+   "byline": "القسم التالي · تمرين: سياسة IAM لبوت النشر",
+   "url": "/book/kinney/aws/iam-policy-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تمرين يكتب سياسة لبوت النشر: تمرين: سياسة IAM لبوت النشر.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

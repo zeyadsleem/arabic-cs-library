@@ -1,0 +1,97 @@
+{
+ "id": "kinney/full-stack-typescript--type-guards-vs-schema-validation",
+ "book": "kinney",
+ "title": "Type Guards and Schema Validation (حرّاس الأنواع والتحقّق عبر المخططات)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Type Guards and Schema Validation",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--type-guards-vs-schema-validation.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-guards-vs-schema-validation-p01",
+   "kicker": "الحارس",
+   "kicker_en": "Guard",
+   "title": "منطق وقت تشغيل يطمئن المترجم",
+   "title_en": "Runtime logic that reassures the compiler",
+   "code": "type Shape = Circle | Square;\n\nfunction isCircle(shape: Shape): shape is Circle {\n  return shape.kind === 'circle';\n}",
+   "code_caption": "حارس يضيّق النوع بالحقل المميّز",
+   "narration": "حارس الأنواع طريقة لاستخدام منطق وقت التشغيل لتطمئن المترجم بأن كائنًا معيّنًا هو فعلًا النوع الذي تظن أنه ينبغي أن يكونه. وفي الشكل المثالي هو فحص صغير على حقل مميّز: هل هذا الشكل دائرة؟ فيضيّق النوع بعده. والمترجم يثق بالحارس لأنك أعلنت شرطه، فتصير الشيفرة بعده تعرف الحقول المتاحة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-guards-vs-schema-validation-p02",
+   "kicker": "الفخ",
+   "kicker_en": "The trap",
+   "title": "حارس طويل يبدو ذكيًا",
+   "title_en": "A long guard that looks clever",
+   "code": "function isUser(obj: any): obj is User {\n  return (\n    typeof obj === 'object' && obj !== null &&\n    typeof obj.id === 'string' &&\n    typeof obj.username === 'string' &&\n    typeof obj.email === 'string'\n  );\n}",
+   "code_caption": "كل حقل بفحصه المكتوب يدويًا",
+   "narration": "هذا الحارس يبدو ذكيًا لأنه يفحص كل حقل، لكنه هشّ: كل حقل جديد يحتاج سطرًا جديدًا، ونسيانه لا يُكتشف، والفحص يكرّر ما يعرفه المخطط. والأسوأ أنه لا يتحقق من القواعد: نص بطول غير مسموح يمرّ لأنه نص. فهو يطمئن المترجم ولا يطمئنك.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-guards-vs-schema-validation-p03",
+   "kicker": "البديل",
+   "kicker_en": "Instead",
+   "title": "مخطط يفعل الأمر نفسه",
+   "title_en": "A schema does the same job",
+   "code": "const userSchema = z.object({\n  username: z.string(),\n  email: z.string().email(),\n});\n\nfunction validateUser(data: unknown): User {\n  return userSchema.parse(data);\n}",
+   "code_caption": "الفحص كله في سطر واحد",
+   "narration": "البديل أن تكتب الشكل مرة في مخطط ثم تمرّر المدخل عليه. فتحصل على الفحص نفسه مع القواعد، وعلى رسالة خطأ تقول ما فشل. ومكتبات التحقق بالمخططات مُحسّنة للأداء، فتصير أفضل من الفحص المكتوب يدويًا حتى في السرعة. والقاعدة العملية: حارس صغير لحالة ضيقة، ومخطط لأي شكل بيانات حقيقي.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-guards-vs-schema-validation-p04",
+   "kicker": "التكلفة",
+   "kicker_en": "Cost",
+   "title": "الكلفة حيث تضعها",
+   "title_en": "Where the cost lands",
+   "items": [
+    "الحارس المكتوب يدويًا كلفته في الصيانة",
+    "والمخطط كلفته في تعريف واحد",
+    "والثاني يتحمّل التغيير"
+   ],
+   "narration": "الفرق بين الأسلوبين في موضع الكلفة: الحارس المكتوب يدويًا يكلّفك في كل تغيير، لأن كل حقل جديد تعديل في مكانين، والنوع والفحص قد يفترقان. والمخطط يكلّفك تعريفًا واحدًا يتغيّر في مكانه. وحين يتغيّر نموذج البيانات كل شهر، يصير الفرق واضحًا في عدد الأخطاء التي تصل إلى الإنتاج.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-type-guards-vs-schema-validation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقدّمة إلى Zod",
+   "title_en": "Introduction to Zod",
+   "title_px": 88,
+   "byline": "القسم التالي · مقدّمة إلى Zod",
+   "url": "/book/kinney/full-stack-typescript/introduction-to-zod/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للبدء بالمخططات نفسها، انتقل إلى مقدّمة إلى Zod.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

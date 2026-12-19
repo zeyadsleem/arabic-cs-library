@@ -1,0 +1,108 @@
+{
+ "id": "kinney/enterprise-ui--architectural-linting-exercise",
+ "book": "kinney",
+ "title": "Exercise 6: Architectural Linting (تمرين 6: التدقيق المعماري)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--architectural-linting-exercise.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--architectural-linting-exercise-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "المعمار غير مفروض",
+   "title_en": "The architecture is unenforced",
+   "items": [
+    "استيراد داخلي متجاوزًا الواجهة العامة",
+    "وشيفرة تطبيق تسحبها حزمة",
+    "وكل ذلك يُصرَّف ويمرّ"
+   ],
+   "narration": "لا شيء يمنع حزمة التحليلات من استيراد مكوّن داخلي مباشرة من حزمة أخرى، متجاوزة واجهتها العامة، ولا يمنع حزمة الواجهات من استيراد شيفرة على مستوى التطبيق. هذه الانتهاكات تُصرَّف وتجتاز كل الفحوص القائمة، لأن المدقّق الحالي لا رأي له في المعمار.",
+   "duration": 18.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--architectural-linting-exercise-p02",
+   "kicker": "لماذا يهم",
+   "kicker_en": "Why it matters",
+   "title": "مخطط الاعتماديات هو المعمار",
+   "title_en": "The dependency graph is the architecture",
+   "items": [
+    "الدائرية تُفسد ترتيب التهيئة",
+    "وتُعجز المُجمِّع عن التهذيب",
+    "وتُبطل سبب فصل الحزم"
+   ],
+   "narration": "في المستودع الأحادي مخطط الاعتماديات هو معمارك. والاعتمادية الدائرية تُفسد ترتيب التهيئة فتظهر قيم غير معرّفة وقت التشغيل، وتُعجز المُجمِّع عن تهذيب الشجرة فيتضخّم البناء، وتجعل كل وحدة غير مفهومة إلا مع الأخرى، وتُبطل سبب وجود حزم منفصلة أصلًا.",
+   "duration": 17.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--architectural-linting-exercise-p03",
+   "kicker": "المخطط",
+   "kicker_en": "The graph",
+   "title": "أنواع وقواعد وما لم يُذكر",
+   "title_en": "Types, rules, and the unlisted",
+   "items": [
+    "أنواع العناصر هي أصناف الشيفرة",
+    "والقواعد تحدّد من يستورد من",
+    "وكل ما لم يُذكر مرفوض"
+   ],
+   "narration": "قواعد الحدود ترمّز مخططًا موجّهًا: تحدّد أنواع العناصر أصناف الشيفرة، والقواعد تحدّد أي نوع يستورد من أي، وكل ما لم يُذكر مرفوض افتراضيًا. فالحزم تستورد من الحزم، والتطبيقات من الحزم، والاختبارات من الجميع، ولا يستورد شيء من التطبيقات.",
+   "duration": 17.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--architectural-linting-exercise-p04",
+   "kicker": "شرط الفرض",
+   "kicker_en": "The catch",
+   "title": "بلا محلّل يتخطّى الفحص بصمت",
+   "title_en": "No resolver, silent skipping",
+   "items": [
+    "الإضافة تحتاج معرفة نوع الاستيراد",
+    "فاربط الأسماء المستعارة بالمسارات",
+    "واستثنِ ملفات الاختبار"
+   ],
+   "narration": "بدون محلّل الاستيراد لا تعرف الإضافة نوع العنصر الذي ينتمي إليه الاستيراد، فتتخطّى الفرض بصمت، وهذا أخطر من الخطأ الظاهر. اربط الأسماء المستعارة بالمسارات، واستثنِ ملفات الاختبار، ثم أعد الاستيرادين اللذين جعلتهما سابقًا لتثبت أن القاعدة تلتقطهما.",
+   "duration": 16.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--architectural-linting-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حوكمة نظام التصميم",
+   "title_en": "Design System Governance",
+   "title_px": 88,
+   "byline": "القسم التالي · حوكمة نظام التصميم",
+   "url": "/book/kinney/enterprise-ui/design-system-governance/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: حوكمة نظام التصميم، أي كيف تُفرض القواعد نفسها على مكوّنات مشتركة بين الفرق.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

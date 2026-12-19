@@ -1,0 +1,90 @@
+{
+ "id": "kinney/testing--mocking-the-file-system",
+ "book": "kinney",
+ "title": "Mocking Reading And Writing Files (محاكاة قراءة الملفات وكتابتها)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--mocking-the-file-system.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--mocking-the-file-system-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "لا تعبث بملفاتك",
+   "title_en": "Do not touch real files",
+   "items": [
+    "اختبار يقرأ ملفًا ويكتبه",
+    "قد يغيّر تفضيلاتك",
+    "فاعزله عن القرص"
+   ],
+   "narration": "حين تختبر عمليات الملفات، لا تريد لاختبار شارد أن يعبث بنظام ملفاتك: يقرأ ملفًا فيه تفضيلاتك ثم يكتب فيه. والعزل هنا ليس ترفًا بل شرط، فالاختبار الذي يعتمد على قرصك لا يعمل على جهاز غيرك.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--mocking-the-file-system-p02",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "وحدة تقرأ وتكتب",
+   "title_en": "A module that reads and writes",
+   "items": [
+    "قراءة الملف",
+    "ثم تعديل المحتوى",
+    "ثم كتابته مرة أخرى"
+   ],
+   "narration": "الحالة وحدة صغيرة تقرأ ملفًا وتضيف إليه سطرًا ثم تكتبه. وهي شكل مثالي للعزل لأنها تجمع القراءة والكتابة، فتحتاج إلى بديلين لا بديل واحد، وإلى التحقّق من أن ما كُتب هو ما تريد.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--mocking-the-file-system-p03",
+   "kicker": "العزل",
+   "kicker_en": "Isolating",
+   "title": "حاكِ الوحدة لا القرص",
+   "title_en": "Mock the module, not the disk",
+   "items": [
+    "استبدل دوال الملفات",
+    "وأعد محتوى تعرفه",
+    "وتحقّق مما كُتب"
+   ],
+   "narration": "العزل يكون على دوال الملفات: تستبدل القراءة بما يعيد محتوى تعرفه، والكتابة بمراقب لا يكتب شيئًا، ثم تتحقق من المحتوى الذي مرّ إلى الكتابة. فتصير عندك حجّة على منطقك، بلا قرص وبلا ملفات حقيقية.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--mocking-the-file-system-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنظيم الاختبارات والتعليق عليها",
+   "title_en": "Organizing and Annotating Tests",
+   "title_px": 88,
+   "byline": "القسم التالي · تنظيم الاختبارات والتعليق عليها",
+   "url": "/book/kinney/testing/organizing-and-annotating-tests/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تنظيم الاختبارات والتعليق عليها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

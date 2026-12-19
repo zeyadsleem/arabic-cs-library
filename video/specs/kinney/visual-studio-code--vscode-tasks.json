@@ -1,0 +1,103 @@
+{
+ "id": "kinney/visual-studio-code--vscode-tasks",
+ "book": "kinney",
+ "title": "Visual Studio Code Tasks (مهام Visual Studio Code)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Visual Studio Code Tasks",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-tasks.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-tasks-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "أمر محفوظ لا مكتوب",
+   "title_en": "A command kept, not retyped",
+   "items": [
+    "بدل كتابة أمر البناء كل مرة",
+    "تحفظه في ملف وتشغّله بزرّ",
+    "أو تترك المحرّر يشغّله تلقائيًا"
+   ],
+   "narration": "ملف المهام يعرّف أوامر مخصّصة تُشغَّل من المحرّر: بدل أن تكتب أمر البناء أو الاختبار كل مرة، تحفظه ثم تنقره أو تضغط اختصارًا أو تترك المحرّر يشغّله تلقائيًا. والقاعدة أن تُحفظ الأوامر التي تتكرّر يوميًا، لأن إعادة كتابتها إجهاد صغير متكرّر. والملف يعيش في مجلد الإعدادات في المشروع. والنتيجة أن الفريق يشغّل الأمر نفسه. وهذا يزيل اختلافًا شائعًا.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-tasks-p02",
+   "kicker": "البنية",
+   "kicker_en": "The structure",
+   "title": "نسخة وقائمة مهام",
+   "title_en": "A version and a list",
+   "code": "{\n  \"version\": \"2.0.0\",\n  \"tasks\": [\n    {\n      \"label\": \"Build the project\",\n      \"type\": \"shell\",\n      \"command\": \"npm run build\",\n      \"problemMatcher\": \"$tsc\",\n      \"group\": { \"kind\": \"build\", \"isDefault\": true }\n    }\n  ]\n}",
+   "code_caption": "اسم ونوع وأمر",
+   "narration": "البنية نسخة وقائمة مهام، وكل مهمة لها اسم مقروء، ونوع يحدّد كيف تُنفَّذ، وأمر فعلي، ومحلّل مشكلات، ومجموعة تُنتمي إليها. والقاعدة أن تكون النسخة الحديثة، وأن يُسمّى كل شيء باسم يفهمه زميلك. والاسم هو ما تراه في قائمة التشغيل. والمجموعة تجعل المهمة تُشغَّل بالأمر العام للبناء. والتفاصيل الصغيرة هي ما يجعلها تعمل بضغطة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-tasks-p03",
+   "kicker": "المحلّل",
+   "kicker_en": "The matcher",
+   "title": "قراءة أخطاء الأداة",
+   "title_en": "Reading the tool's errors",
+   "items": [
+    "المحلّل يعرف شكل مخرجات الأداة",
+    "فيحوّلها إلى مواضع في الشيفرة",
+    "فتنقر الخطأ فتنتقل إليه"
+   ],
+   "narration": "محلّل المشكلات يخبر المحرّر كيف يقرأ مخرجات المصرّف أو الفاحص، فيحوّلها إلى مواضع قابلة للنقر في الشيفرة. والقاعدة أن يُضبط لكل أداة المحلّل المناسب لها، لأن المحلّل الخطأ يجعل الأخطاء تظهر كنصّ لا كمواضع. وهذه الميزة هي الفرق بين مهمة تنفّذ ومهمة تفيد. والنقر على الخطأ يوفّر بحثًا يدويًا. والقيمة تظهر عند أول فشل بناء. والضبط مرة واحدة.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-tasks-p04",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "صدفة أم عملية",
+   "title_en": "A shell or a process",
+   "items": [
+    "نوع الصدفة ينفّذ عبر صدفة النظام",
+    "ونوع العملية يشغّل برنامجًا مباشرة",
+    "والاختيار يتبع ما تحتاجه"
+   ],
+   "narration": "نوعان شائعان: الصدفة التي تنفّذ الأمر عبر صدفة النظام، والعملية التي تشغّل برنامجًا مباشرة بلا صدفة. والقاعدة أن يُستخدم نوع العملية حين لا تحتاج صدفة، لأنه يتجنّب تفسير الرموز ويقلّل المفاجآت. والصدفة أنسب حين تحتاج أنابيب أو متغيّرات. والاختيار يتبع الأمر لا التفضيل. والفرق يظهر عند أوامر فيها رموز خاصة. والوضوح يوفّر تشخيصًا.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-vscode-tasks-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المهام: أمثلة",
+   "title_en": "Tasks: Examples",
+   "title_px": 88,
+   "byline": "القسم التالي · المهام: أمثلة",
+   "url": "/book/kinney/visual-studio-code/vscode-task-examples/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي المهام: أمثلة: المهام: أمثلة.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

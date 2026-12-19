@@ -1,0 +1,100 @@
+{
+ "id": "kinney/aws--deploying-and-testing-a-lambda-function",
+ "book": "kinney",
+ "title": "Deploying and Testing a Lambda Function (نشر دالة Lambda واختبارها)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Deploying and Testing a Lambda Function",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--deploying-and-testing-a-lambda-function.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-deploying-and-testing-a-lambda-function-p01",
+   "kicker": "السلسلة",
+   "kicker_en": "The chain",
+   "title": "جمّع ثم غلّف ثم انشر",
+   "title_en": "Build, zip, deploy",
+   "items": [
+    "لديك معالج مُجمّع ودور تنفيذ بأذونات",
+    "والخطوة نقل الشيفرة إلى الخدمة والتحقّق من عملها",
+    "والسلسلة كلها تجري من سطر الأوامر"
+   ],
+   "narration": "لديك معالج مكتوب بلغة مجمّعة ودور تنفيذ بأذونات تسجيل، والخطوة الآن أن تنقل الشيفرة إلى الخدمة وتتحقق من أنها تعمل. وسير العمل هو: جمّع الشيفرة، وغلّف المخرجات في ملف مضغوط، وأنشئ الدالة أو حدّثها، واستدعها، واقرأ النتائج. وكل هذا يحدث من سطر الأوامر، فتصير العملية قابلة للتكرار.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-deploying-and-testing-a-lambda-function-p02",
+   "kicker": "التغليف",
+   "kicker_en": "Packaging",
+   "title": "الملف في جذر الحزمة",
+   "title_en": "The handler at the root of the archive",
+   "code": "cd lambda\nnpm run build\ncd dist\nzip -r ../function.zip .\ncd ..",
+   "code_caption": "انتقل إلى مجلد المخرجات قبل التغليف",
+   "narration": "تتوقّع الخدمة ملفًا مضغوطًا يحتوي الشيفرة المجمّعة وأي اعتمادات. ويجب أن يحتوي الملف على معالجك في المستوى الجذري لا متداخلًا داخل مجلد المخرجات، ولهذا تنتقل إلى مجلد المخرجات قبل التغليف: فالخدمة تبحث عن المعالج في المسار الذي تحدّده، وإن كان ملفك داخل مجلد داخل الحزمة فلن تجده. وإن كانت دالتك تستخدم اعتمادات وقت تشغيل فضمّنها قبل التغليف.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-deploying-and-testing-a-lambda-function-p03",
+   "kicker": "الحجم",
+   "kicker_en": "Size",
+   "title": "حزمة من سبعة وثلاثين ميغابايت",
+   "title_en": "A thirty-seven megabyte archive",
+   "code": "npx esbuild src/handler.ts \\\n  --bundle \\\n  --platform=node \\\n  --target=node22 \\\n  --outfile=dist/handler.js \\\n  --external:@aws-sdk/*",
+   "code_caption": "تجميع يحذف الشيفرة غير المستخدمة",
+   "narration": "التجميع العادي مع التغليف يعمل مع المعالجات البسيطة التي بلا اعتمادات وقت تشغيل. لكن بمجرد أن تستورد حزمة البرمجة السحابية ينتفخ الملف المضغوط إلى سبعة وثلاثين ميغابايت، لأن المترجم ينسخ كل ملف ولا يستطيع أن يزيل الشيفرة غير المستخدمة. فأداة التجميع التي تحذف ما لا يُستخدم تعطي حزمة أصغر بكثير وزمنا أقل للبدء البارد.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-deploying-and-testing-a-lambda-function-p04",
+   "kicker": "الاستدعاء",
+   "kicker_en": "Invoking",
+   "title": "استدعِ واقرأ النتيجة",
+   "title_en": "Invoke and read the result",
+   "items": [
+    "أنشئ الدالة أو حدّث شيفرتها",
+    "ثم استدعها بمدخل تجريبي",
+    "واقرأ السجل والنتيجة قبل أن تعلن النجاح"
+   ],
+   "narration": "بعد النشر استدعِ الدالة بمدخل تجريبي واقرأ النتيجة والسجل. فالاستدعاء هو الفحص الذي يقرّر أن الشيفرة تعمل فعلًا، لا مجرد نجاح أمر النشر. وإن ظهر خطأ فاقرأ رسالته ورمز خروجه قبل أن تعدّل أي شيء، ثم أعد النشر بعد الإصلاح. وهذه الحلقة نفسها هي ما ستؤتمته في التكامل المستمر لاحقًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-deploying-and-testing-a-lambda-function-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "متغيرات البيئة والإعدادات",
+   "title_en": "Environment Variables and Configuration",
+   "title_px": 88,
+   "byline": "القسم التالي · متغيرات البيئة والإعدادات",
+   "url": "/book/kinney/aws/lambda-environment-variables/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي متغيّرات البيئة والإعدادات: متغيرات البيئة والإعدادات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

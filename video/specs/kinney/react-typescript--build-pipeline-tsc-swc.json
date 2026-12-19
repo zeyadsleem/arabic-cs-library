@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--build-pipeline-tsc-swc",
+ "book": "kinney",
+ "title": "Traditional approach - does everything (خط بناء حديث: tsc و SWC)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--build-pipeline-tsc-swc.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--build-pipeline-tsc-swc-p01",
+   "kicker": "الانفصال",
+   "kicker_en": "The split",
+   "title": "افحص وترجم على مرتين",
+   "title_en": "Type-check and transpile separately",
+   "items": [
+    "فحص الأنواع عمل",
+    "والترجمة عمل آخر",
+    "فافصلهما في البناء"
+   ],
+   "narration": "أحدث إعدادات التطوير تفصل بين فحص الأنواع والترجمة. والفكرة أن هذين عملان مختلفان: أحدهما يسأل هل الشيفرة صحيحة، والآخر يسأل كيف تصير شيفرة تعمل. وحين تجمعهما في أداة واحدة تدفع ثمن الأول في كل بناء.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--build-pipeline-tsc-swc-p02",
+   "kicker": "الأطراف",
+   "kicker_en": "The players",
+   "title": "ثلاثة أدوار",
+   "title_en": "Three roles",
+   "items": [
+    "مدقّق يفحص الصحة",
+    "ومترجم يسرّع الإخراج",
+    "وحازم ينسّق الكل"
+   ],
+   "narration": "الأطراف ثلاثة: مدقّق أنواع يركّز على الصحة ويولّد ملفات التعريف، ومترجم يركّز على السرعة ويخرج شيفرة تعمل، وحازم حزم ينسّق الجميع ويتولّى خادم التطوير. وكل طرف اختير لأداء دوره، لا لأنه أفضل من غيره في كل شيء.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--build-pipeline-tsc-swc-p03",
+   "kicker": "المكسب",
+   "kicker_en": "The payoff",
+   "title": "سرعة مع أمان",
+   "title_en": "Speed with safety",
+   "items": [
+    "ملاحظات سريعة في التطوير",
+    "وأمان الأنواع في الفحص",
+    "ولا مهلة في التكامل"
+   ],
+   "narration": "المكسب أنك تحصل على الاثنين: ملاحظات سريعة أثناء التطوير لأن الترجمة لا تنتظر فحص الأنواع، وأمان الأنواع في خطوة فحص مستقلة تعمل في التكامل المستمر. وهذا يحلّ الشكوى التي يبدأ منها الدرس: بناء بطيء ومهلة تنتهي بالفشل.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--build-pipeline-tsc-swc-p04",
+   "kicker": "الحد",
+   "kicker_en": "The limit",
+   "title": "ما لا يفعله المترجم",
+   "title_en": "What the transpiler skips",
+   "items": [
+    "المترجم لا يفحص الأنواع",
+    "فلا تعتمد عليه",
+    "في أن الشيفرة صحيحة"
+   ],
+   "narration": "الحدّ الذي يجب أن تعرفه أن المترجم السريع لا يفحص الأنواع: يزيلها ويمضي. فإن اعتمدت عليه وحده، مرّت شيفرة فيها خطأ نوعي إلى الإنتاج بلا اعتراض. والفحص خطوة مستقلة لا بدّ أن تكون في خطك، وإلا اختفى الأمان الذي جئت من أجله.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--build-pipeline-tsc-swc-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سكربتات البناء والتطوير",
+   "title_en": "Building and Development Scripts",
+   "title_px": 88,
+   "byline": "القسم التالي · سكربتات البناء والتطوير",
+   "url": "/book/kinney/react-typescript/building-development-scripts/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى سكربتات البناء والتطوير.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

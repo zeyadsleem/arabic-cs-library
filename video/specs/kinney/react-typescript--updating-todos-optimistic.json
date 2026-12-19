@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--updating-todos-optimistic",
+ "book": "kinney",
+ "title": "Optimistic Updates (التحديثات المتفائلة)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Optimistic Updates",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--updating-todos-optimistic.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-updating-todos-optimistic-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "حدّث الواجهة قبل الخادم",
+   "title_en": "Update the UI before the server",
+   "items": [
+    "المستخدم يتوقّع استجابة فورية",
+    "والشبكة تستغرق وقتًا",
+    "فالتحديث المتفائل يسبقها"
+   ],
+   "narration": "تحديث المهام هو النقطة التي تلتقي فيها تجربة المستخدم بالتعقيد التقني: المستخدم يتوقّع تغذية راجعة فورية حين يعلّم مهمة منجزة، لكن طلب الشبكة يستغرق وقتًا. والتحديث المتفائل يحلّ ذلك بأن يحدّث الواجهة فورًا بينما يجري الطلب في الخلفية. والأنواع تساعد على تنفيذه بأمان، ومعالجة حالتي النجاح والفشل على نحو سليم.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-updating-todos-optimistic-p02",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "استبدال كامل أم تحديث جزئي",
+   "title_en": "Replace it all or update some",
+   "code": "interface PutTodoDTO {\n  userId: number;\n  id: number;\n  title: string;\n  completed: boolean;\n}\n\ninterface PatchTodoDTO {\n  title?: string;\n  completed?: boolean;\n}",
+   "code_caption": "نوع كامل ونوع جزئي",
+   "narration": "قبل الشيفرة يأتي الفرق بين الطلبين: الأول يستبدل المورد كاملًا فيحتاج كل الحقول، والثاني يحدّث حقولًا محدّدة فيكفيها ما تغيّر. ونوعان مختلفان يعبّران عن ذلك، فتصير النية واضحة في التوقيع. والقاعدة أن تختار الجزئي حين تغيّر حقلًا، لأن الاستبدال الكامل يُلزمك بإرسال ما لا تعرفه وقد يمحو ما لم تقصده.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-updating-todos-optimistic-p03",
+   "kicker": "المتفائل",
+   "kicker_en": "Optimistic",
+   "title": "حدّث واحفظ السابق",
+   "title_en": "Update and keep the previous",
+   "code": "interface OptimisticUpdate {\n  todoId: number;\n  previousState: Todo;\n  newState: Todo;\n  timestamp: number;\n}",
+   "code_caption": "حالة سابقة للتراجع",
+   "narration": "جوهر النمط أن تحفظ الحالة السابقة قبل التحديث: معرّف العنصر، وحالته قبل وبعد، ووقت التغيير. فإذا فشل الطلب رجعت إلى ما كان. وبدون الحالة السابقة لا يوجد تراجع، ويبقى المستخدم يرى تغييرًا لم يحدث على الخادم. والقاعدة أن كل تحديث متفائل يقرن بما يلزم للرجوع عنه، وإلا فهو وعد بلا شبكة أمان.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-updating-todos-optimistic-p04",
+   "kicker": "الفشل",
+   "kicker_en": "Failure",
+   "title": "ما يحدث حين يُرفض",
+   "title_en": "What happens on rejection",
+   "code": "// on failure: restore previousState, mark the row failed\n// and tell the user in place, not in a global toast",
+   "code_caption": "تراجع مع إبلاغ موضعي",
+   "narration": "حالة الفشل هي ما يفصل النمط الجيد عن الوهم: عند الرفض تُعاد الحالة السابقة، ويُعلَّم العنصر بأنه فشل، ويُبلَّغ المستخدم في موضعه لا في رسالة عامة تختفي. فالمستخدم يرى أن ما فعله لم يثبت، ويستطيع إعادة المحاولة. والقاعدة أن تُختبر حالة الفشل صراحةً، لأنها لا تحدث في التطوير وتحدث في الإنتاج.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-updating-todos-optimistic-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "طلبات DELETE وتنظيف الحالة",
+   "title_en": "DELETE Requests and State Cleanup",
+   "title_px": 88,
+   "byline": "القسم التالي · طلبات DELETE وتنظيف الحالة",
+   "url": "/book/kinney/react-typescript/deleting-todos-state-cleanup/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى الحذف وتنظيف الحالة، انتقل إلى طلبات DELETE وتنظيف الحالة.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

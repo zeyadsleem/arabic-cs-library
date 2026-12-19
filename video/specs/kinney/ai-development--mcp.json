@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development--mcp",
+ "book": "kinney",
+ "title": "Model Context Protocol (بروتوكول سياق النموذج)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Model Context Protocol",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--mcp.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-mcp-p01",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "طبقة محوّل بين الوكيل وأنظمتك",
+   "title_en": "An adapter between the agent and your systems",
+   "items": [
+    "طريقة معيارية لربط الوكلاء بالأدوات والبيانات",
+    "فكّر فيه كمحوّل بين الوكيل والأنظمة",
+    "التي يحتاج إلى فحصها أو تغييرها"
+   ],
+   "narration": "بروتوكول سياق النموذج طريقة معيارية لربط الوكلاء بالأدوات ومصادر البيانات. فكّر فيه كطبقة محوّل بين الوكيل والأنظمة التي يحتاج إلى فحصها أو تغييرها: قاعدة بيانات، أو متصفّح، أو متتبّع قضايا، أو توثيق داخلي، أو حالة نشر. فالمحوّل هو ما يجعل لكل نظام واجهة واحدة يفهمها الوكيل.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-mcp-p02",
+   "kicker": "الوفر",
+   "kicker_en": "What it saves",
+   "title": "لا شيفرة لكل تكامل",
+   "title_en": "No code per integration",
+   "items": [
+    "الوكيل يقرأ قائمة أدوات الخادم",
+    "ويطلب الإذن عند اللزوم",
+    "ويستدعي الأداة بوسائط مُهيكلة"
+   ],
+   "narration": "الوفر أن الوكيل لا يحتاج شيفرة مخصّصة لكل تكامل: يقرأ قائمة أدوات الخادم، ويطلب الإذن عند اللزوم، ويستدعي الأداة بوسائط مُهيكلة. فإضافة نظام جديد تصير إضافة خادم لا كتابة تكامل. وهذا هو سبب انتشار البروتوكول: العقد واحد، والخوادم كثيرة، والوكيل لا يعرف الفرق.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-mcp-p03",
+   "kicker": "النقل",
+   "kicker_en": "Transports",
+   "title": "ثلاث وسائل نقل",
+   "title_en": "Three transports",
+   "code": "claude mcp add\nclaude mcp list\nclaude mcp get\nclaude mcp remove",
+   "code_caption": "إدارة الخوادم من سطر الأوامر",
+   "narration": "أدوات الوكلاء الحالية تدعم عمومًا ثلاث وسائل نقل: المدخل والمخرَج القياسيان للخوادم المحلية التي تُشغَّل كعمليات فرعية، وبروتوكول الويب للخوادم البعيدة، والوسيلة الأقدم للأحداث للخوادم البعيدة القديمة. والخوادم تُدار من سطر الأوامر: أضف واعرض وافحص وأزل. واختيار الوسيلة يحدّد ما يستطيع الخادم الوصول إليه.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-mcp-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "البروتوكول قدرة",
+   "title_en": "The protocol is a capability",
+   "items": [
+    "كل خادم يوسّع ما يستطيع الوكيل فعله",
+    "ويضيف بيانات اعتماد وسطح وصول",
+    "فاسأل عن مصدره وأسراره قبل أن تضيفه"
+   ],
+   "narration": "البروتوكول قدرة لا سياق: كل خادم يوسّع ما يستطيع الوكيل فعله، ويضيف بيانات اعتماد وسطح وصول. فقبل أن تضيف خادمًا اسأل من يصونه، وما الأسرار التي يتلقّاها، وهل يستطيع الكتابة في أنظمة مشتركة. والقاعدة العملية أن تبدأ بأدوات القراءة وحدها، وأن تسمّي الخادم والأداة في الطلب حين يكون الإجراء مهمًّا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-mcp-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "MCP في Claude Code",
+   "title_en": "MCP in Claude Code and Cursor",
+   "title_px": 88,
+   "byline": "القسم التالي · MCP في Claude Code",
+   "url": "/book/kinney/ai-development/mcp-for-claude-code-and-cursor/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إعداد هذا البروتوكول في أداتين مختلفتين: MCP في Claude Code وCursor.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

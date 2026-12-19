@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--dynamodb-lambda-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--dynamodb-lambda-solution.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-lambda-solution-p01",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "كل خطوة مع مخرجاتها",
+   "title_en": "Every step with its expected output",
+   "items": [
+    "إنشاء الجدول والسياسة",
+    "وكود المعالج وأوامر النشر",
+    "والمخرجات المتوقعة في كل مرحلة"
+   ],
+   "narration": "هذا هو الحل الكامل لكل خطوة: إنشاء جدول قاعدة البيانات، وسياسة الأذونات، وكود المعالج، وأوامر النشر، والمخرجات المتوقعة في كل مرحلة. فاستعمله للمقارنة لا للنسخ: إن اختلف مخرجك عن المتوقع، فالتوقف عند الفرق أنفع من المتابعة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-lambda-solution-p02",
+   "kicker": "التصميم",
+   "kicker_en": "The design",
+   "title": "المخطط يتبع نمط الوصول",
+   "title_en": "The schema follows the access pattern",
+   "items": [
+    "مفتاح تجميع لعناصر المستخدم",
+    "ومفتاح فرز يميّز كل سجل",
+    "فالاستعلام يعيد عناصر مستخدم واحد"
+   ],
+   "narration": "يتماشى مخطط الجدول مع نمط الوصول في المعالج: مفتاح تجميع يجمع عناصر مستخدم واحد، ومفتاح فرز يميّز كل سجل داخل ذلك القسم. ولهذا يستطيع السرد أن يعيد عناصر مستخدم واحد باستعلام واحد بدلًا من مسح الجدول كله.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-lambda-solution-p03",
+   "kicker": "الأذونات",
+   "kicker_en": "Permissions",
+   "title": "دور محدود بجدول واحد",
+   "title_en": "A role limited to one table",
+   "items": [
+    "سياسة على الجدول وحده",
+    "وبالعمليات الأربع",
+    "فلا يمسّ غيره"
+   ],
+   "narration": "دور الدالة محدود بجدول واحد وبالعمليات التي يستخدمها المعالج، فلا يمسّ جدولًا آخر ولا خدمة أخرى. والسياسة تُنشأ ثم تُرفق بالدور، وتُتحقّق بسرد السياسات المرفقة: إن لم تظهر في السرد فالإذن لم يصل، وأول أعراض ذلك خطأ في التشغيل لا في الشيفرة.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-lambda-solution-p04",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "استدعاءات بأحداث مكتوبة",
+   "title_en": "Invocations with written events",
+   "items": [
+    "حدث إنشاء ثم حدث سرد",
+    "وحدث حذف وتحقق من الاختفاء",
+    "وحالات خطأ بمعامل مفقود"
+   ],
+   "narration": "الاختبار استدعاءات بأحداث مكتوبة في ملفات: حدث إنشاء عنصر ثم آخر، وحدث سرد يعيد العنصرين، وحدث حذف ثم سرد يتحقق من اختفاء العنصر. ولا تنسَ حالات الخطأ: معامل مستخدم مفقود، وطريقة غير مدعومة. وهكذا يصير المعالج مُختبَرًا قبل أن يصل إليه أول طلب من الواجهة.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--dynamodb-lambda-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مشكلة الأسرار المضمّنة في الشيفرة",
+   "title_en": "The Problem with Hardcoded Secrets",
+   "title_px": 88,
+   "byline": "القسم التالي · مشكلة الأسرار المضمّنة في الشيفرة",
+   "url": "/book/kinney/aws/the-problem-with-hardcoded-secrets/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى مشكلة الأسرار المضمّنة في الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

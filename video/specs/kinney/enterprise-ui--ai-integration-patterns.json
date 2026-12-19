@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--ai-integration-patterns",
+ "book": "kinney",
+ "title": "AI and LLM Integration Patterns (أنماط تكامل الذكاء الاصطناعي والنماذج اللغوية)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--ai-integration-patterns.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--ai-integration-patterns-p01",
+   "kicker": "القرار",
+   "kicker_en": "The decision",
+   "title": "أين يعيش الاستدلال",
+   "title_en": "Where inference lives",
+   "items": [
+    "في السحابة أو على الجهاز",
+    "أو عبر خادمك الوسيط",
+    "والقرار يحدّد الكمون والخصوصية"
+   ],
+   "narration": "إضافة ميزة مدعومة بنموذج لغوي ليست كإضافة تكامل واجهة جديد، فحين تستدعي نقطة نهاية عادية ترسل طلبًا وتستقبل ردًا. والقرار الأول أين تحدث المعالجة: في السحابة مباشرة، أو على جهاز المستخدم، أو عبر خادمك الوسيط. وهذا القرار يحدّد ملفّ الكمون وضمانات الخصوصية قبل أن تكتب سطرًا.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--ai-integration-patterns-p02",
+   "kicker": "البثّ",
+   "kicker_en": "Streaming",
+   "title": "رمزًا رمزًا",
+   "title_en": "Token by token",
+   "items": [
+    "النقل أحداث من الخادم",
+    "وحالة جزئية أثناء الوصول",
+    "وتحديث كل رمز قد يُقطّع"
+   ],
+   "narration": "أكثر تحدٍّ مميّز في الواجهة هو التعامل مع الاستجابات المبثوثة: النص يصل رمزًا رمزًا على مدى ثوانٍ، وهذا لا يناسب نموذج الطلب والاستجابة. النقل المعياري أحداث مُرسَلة من الخادم في اتجاه واحد عبر HTTP، وإدارة الحالة تصير أصعب: حالة جزئية، وإلغاء، وأخطاء في منتصف التدفق. وتحديث الصفحة عند كل رمز قد يُقطّع، خصوصًا مع تصيير نصوص منسّقة.",
+   "duration": 29.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--ai-integration-patterns-p03",
+   "kicker": "التوجيهات",
+   "kicker_en": "Prompts",
+   "title": "آثار مُصدَّرة بنسخ",
+   "title_en": "Versioned artifacts",
+   "items": [
+    "قالب منفصل عن الشيفرة",
+    "ونسخ مُصدَّرة ومُختبرة",
+    "وحقن التوجيه خطرها الأكبر"
+   ],
+   "narration": "في تطبيقات المؤسسات ليست التوجيهات سلاسل عشوائية تُدمج في مكوّن، بل آثار مُصدَّرة بنسخ ومُختبرة ومُراجَعة. فافصل القالب عن شيفرة التطبيق، وأصدِر النسخ، واختبرها كما تختبر التهيئة. وخطرها الأكبر حقن التوجيهات: إدخال المستخدم يوجّه سلوك النموذج بتجاوز تعليمات النظام، وهو للذكاء الاصطناعي ما كان حقن الشيفرة للويب.",
+   "duration": 24.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--ai-integration-patterns-p04",
+   "kicker": "المراقبة",
+   "kicker_en": "Observability",
+   "title": "مقاييس مختلفة",
+   "title_en": "Different metrics",
+   "items": [
+    "الزمن حتى أول رمز",
+    "والتكلفة لكل طلب",
+    "وكل ميزة تحتاج بديلًا بلا نموذج"
+   ],
+   "narration": "ميزات الذكاء الاصطناعي تحتاج مراقبة تمدّ ما تعرفه: الزمن حتى أول رمز لأنه ما يشعر به المستخدم، والرموز في الثانية، والتكلفة لكل طلب، فمن لا يتتبّعها يعلم بمشكلة إنفاقه من فريق المالية. وكل ميزة تحتاج بديلًا يعمل بلا نموذج حين يتجاوز الطلب الحد أو يتعطّل المزوّد، وإلا صار تعطّل طرف ثالث تعطّلًا لمنتجك.",
+   "duration": 27.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--ai-integration-patterns-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأنماط التنظيمية وبنية الفرق",
+   "title_en": "Organizational Patterns and Team Topology",
+   "title_px": 88,
+   "byline": "القسم التالي · الأنماط التنظيمية وبنية الفرق",
+   "url": "/book/kinney/enterprise-ui/organizational-patterns-and-team-topology/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الأنماط التنظيمية وبنية الفرق.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

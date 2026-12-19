@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--the-ralph-loop",
+ "book": "kinney",
+ "title": "The Ralph Loop (حلقة Ralph)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "The Ralph Loop",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--the-ralph-loop.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-the-ralph-loop-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "الجلسات الطويلة تتعفّن",
+   "title_en": "Long sessions rot",
+   "items": [
+    "تمتلئ المحادثة وتُدفن القرارات المبكرة",
+    "ويبدأ الوكيل يجادل نسخة أقدم من خطته",
+    "فالإصلاح الفجّ أن تطرح الجلسة كل مرة"
+   ],
+   "narration": "الجلسات الطويلة للوكلاء تتعفّن: تمتلئ المحادثة، وتُدفن القرارات المبكرة، ويبدأ الوكيل يجادل نسخة أقدم من خطته هو. وحلقة رالف هي الإصلاح الفجّ: كفّ عن محاولة إبقاء جلسة واحدة سليمة، واطرح الجلسة كل مرة. والفكرة الجوهرية بسيطة: ابدأ وكيلًا جديدًا، واحفظ التقدّم على القرص، وأعطه مهمة صغيرة واحدة، وكرّر.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-the-ralph-loop-p02",
+   "kicker": "الشكل",
+   "kicker_en": "Shape",
+   "title": "سطر واحد ثم كل شيء حوله",
+   "title_en": "One line, and everything around it",
+   "code": "while :; do cat PROMPT.md | claude ; done",
+   "code_caption": "النسخة الأصلية: سطر واحد من الصدفة",
+   "narration": "النسخة الأصلية سطر واحد من الصدفة يغذّي عملية جديدة بالموجّه نفسه إلى الأبد. والحلقات الحقيقية تشغّل كل دورة في الوضع غير التفاعلي: تشغيل واحد يخرج عند انتهائه. وكل ما يهمّ يحدث في ما تبنيه حول ذلك السطر: الحفظ على القرص، والضوابط، والسجلات. فالسطر هو الأقل أهمية في التصميم.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-the-ralph-loop-p03",
+   "kicker": "الضوابط",
+   "kicker_en": "Guardrails",
+   "title": "الضوابط قبل الحلقة",
+   "title_en": "Guardrails before the loop",
+   "items": [
+    "حدود على المحاولات والوقت والرموز والإنفاق",
+    "وكشف تعطّل وإيقاف عند تكرار الفشل",
+    "وملف إيقاف يُفحص كل تكرار"
+   ],
+   "narration": "أعدّ الضوابط أولًا: حدود على المحاولات والوقت والرموز والإنفاق، وهي الحاكم الذي يجبر الحلقة على التوقّف؛ وكشف تعطّل، فالتقدّم يعني أن العمل حُفظ وأن النتيجة تحسّنت، وأي شيء آخر تعطّل؛ وإيقاف عند تكرار الفشل نفسه؛ وملف إيقاف تفحصه الحلقة في بداية كل تكرار وتخرج بنظافة إن وُجد، فلا تضطر إلى قتل عملية.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-the-ralph-loop-p04",
+   "kicker": "الأجزاء",
+   "kicker_en": "Parts",
+   "title": "خمسة أجزاء للحلقة",
+   "title_en": "Five parts of a loop",
+   "items": [
+    "دالة تقيس وتعيد وقائع ودرجة",
+    "ومُحكِّم لا يستطيع الوكيل تعديله",
+    "وبوابة دمج بشرية"
+   ],
+   "narration": "للحلقة خمسة أجزاء، أهمّها دالة تقيس: تشغّل الفحوصات وتعيد وقائع مثل عدد الأخطاء والتغطية، مع درجة رقم واحد معياري يكون الأكبر فيها أفضل. وهذه الفحوصات هي المُحكِّم، والشيء الجيد أن لا يستطيع الوكيل تعديله أو مجادلته. ويبقى في النهاية قفل موارد للبناء المشترك، وسجلات وفروق لكل محاولة، وبوابة دمج بشرية تقرّر ما يصل إلى الفرع الرئيسي.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-the-ralph-loop-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العلامات الحارسة",
+   "title_en": "Sentinels",
+   "title_px": 88,
+   "byline": "القسم التالي · العلامات الحارسة",
+   "url": "/book/kinney/ai-development-setup/sentinels/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي العلامات الحارسة: العلامات الحارسة.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

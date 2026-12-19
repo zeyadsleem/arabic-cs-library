@@ -1,0 +1,113 @@
+{
+ "id": "kinney/python-ai--attention-mechanism",
+ "book": "kinney",
+ "title": "The Attention Mechanism (آلية الانتباه)",
+ "head_left": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_right": "The Attention Mechanism",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--attention-mechanism.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-python-ai-attention-mechanism-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "كل كلمة تنظر إلى غيرها",
+   "title_en": "Every token looks at the others",
+   "items": [
+    "التضمين يعطي الكلمة معنى عامًّا",
+    "والانتباه الذاتي يبني معناها من سياقها",
+    "بإسقاطات استعلام ومفتاح وقيمة"
+   ],
+   "narration": "التضمين يعطي الكلمة معنى عامًّا، والانتباه الذاتي يبني معناها من السياق: كل كلمة تنظر إلى غيرها وتحسب ما يهمها منها. ويُبنى ذلك بإسقاطات للاستعلام والمفتاح والقيمة ثم تطبيع. والنتيجة أن الكلمة نفسها تحمل معنى مختلفًا في جملتين، وهذا ما كان ينقص النماذج التي تعالج الكلمات منفردة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-attention-mechanism-p02",
+   "kicker": "الميكانيكا",
+   "kicker_en": "Mechanics",
+   "title": "مضروب نقاط مُقيس ثم تطبيع",
+   "title_en": "Scaled dot products, then softmax",
+   "code": "Attention(Q, K, V) = softmax(QK^T / sqrt(d_k)) V",
+   "code_caption": "ثلاث مصفوفات وعملية واحدة",
+   "narration": "الميكانيكا تُختصر في سطر: اضرب الاستعلامات في المفاتيح، اقسم على جذر البُعد، طبّع الصفوف، ثم اضرب في القيم. والقسمة على جذر البُعد ليست تفصيلًا: بدونها تكبر القيم فتتشبّع التطبيقة ويتوقف التعلّم. والقراءة الدقيقة لهذا السطر تكفي لفهم معظم ما يأتي بعده: الرؤوس والأقنعة والوصلات.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-attention-mechanism-p03",
+   "kicker": "الرؤوس",
+   "kicker_en": "Heads",
+   "title": "عدة أنماط في وقت واحد",
+   "title_en": "Several patterns at once",
+   "code": "for head in range(H):\n    Q_h = Linear_Qhead\n    K_h = Linear_Khead\n    V_h = Linear_Vhead\n    head_output[head] = Attention(Q_h, K_h, V_h)\n\noutput = Concat(head_outputs) @ W_O",
+   "code_caption": "رؤوس تتقاسم العمل ثم تُدمج",
+   "narration": "الانتباه متعدد الرؤوس يشغّل الانتباه نفسه عدة مرات على إسقاطات مختلفة، ثم يدمج النواتج. والفكرة أن كل رأس يلتقط نمطًا: علاقة نحوية هنا، وتطابق ضمير هناك. والدمج هو ما يعطي النموذج رؤية أوسع من رأس واحد. والقيمة المضافة تأتي من التنوّع، فلو كانت الرؤوس متشابهة لكانت كلفة بلا مكسب.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-attention-mechanism-p04",
+   "kicker": "الأقنعة",
+   "kicker_en": "Masks",
+   "title": "قناع يمنع النظر إلى الأمام",
+   "title_en": "A mask that blocks looking ahead",
+   "code": "mask = torch.triu(torch.ones(seq_len, seq_len) * -inf, diagonal=1)\nscores = (Q @ K.T) / sqrt(d_k) + mask\nattention_weights = softmax(scores)",
+   "code_caption": "القناع السببي قبل التطبيع",
+   "narration": "القناع السببي هو ما يجعل التوليد ممكنًا: يمنع كل موضع من النظر إلى ما بعده، فيتعلّم النموذج أن يتوقّع لا أن يقرأ. ويُضاف قبل التطبيع بقيمة سالبة لا نهائية، فتصير أوزان المواضع الممنوعة صفرًا. وفي المقابل يفتح القناع ثنائي الاتجاه الرؤية كاملة ويناسب الفهم، حيث لا يوجد ما يُخفى.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-attention-mechanism-p05",
+   "kicker": "التكلفة",
+   "kicker_en": "Cost",
+   "title": "تربيع الطول في الانتباه",
+   "title_en": "Length squared in attention",
+   "items": [
+    "كل موضع يقارن نفسه بكل موضع",
+    "فالكلفة تنمو مع مربع الطول",
+    "ولها نوى مُحسَّنة واستراتيجيات سياق طويل"
+   ],
+   "narration": "كلفة الانتباه تنمو مع مربع طول التسلسل، لأن كل موضع يقارن نفسه بكل موضع. وهذا هو الحد الذي يمنع السياقات الطويلة من أن تكون مجرد أطوال أكبر. ولهذا تُستخدم نوى محسّنة وتقنيات سياق طويل. ومن يخطط لسياق طويل يجب أن يعرف أن الكلفة ليست خطية، وأن الطول المضاعف يعني كلفة مضاعفة أربع مرات.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-python-ai-attention-mechanism-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المفكّكات وتوليد النص",
+   "title_en": "Decoders and Text Generation",
+   "title_px": 88,
+   "byline": "القسم التالي · المفكّكات وتوليد النص",
+   "url": "/book/kinney/python-ai/decoders/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى المفكّكات وتوليد النص، انتقل إلى المفكّكات وتوليد النص.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

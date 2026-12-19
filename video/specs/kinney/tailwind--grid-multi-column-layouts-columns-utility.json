@@ -1,0 +1,103 @@
+{
+ "id": "kinney/tailwind--grid-multi-column-layouts-columns-utility",
+ "book": "kinney",
+ "title": "Multi-Column Layouts (التخطيطات متعددة الأعمدة)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Multi-Column Layouts",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--grid-multi-column-layouts-columns-utility.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-grid-multi-column-layouts-columns-utility-p01",
+   "kicker": "المجال",
+   "kicker_en": "The ground",
+   "title": "نصّ طويل لا صفوف",
+   "title_en": "Long text, not rows",
+   "items": [
+    "تخطيط الأعمدة يفيد المحتوى النصّي",
+    "كالمقالات والوثائق",
+    "ويوزّع النصّ على أعمدة"
+   ],
+   "narration": "التخطيطات متعددة الأعمدة مفيدة للمحتوى الغنيّ بالنصّ كالمقالات، لأنها توزّع النصّ على عدد محدّد من الأعمدة أو على أعمدة بعرض أدنى. والقاعدة أن تُستخدم للنصّ المتصل لا لشبكة بطاقات، لأن الفرق بين الخاصيتين في طبيعة المحتوى. والشبكة تنظّم عناصر مستقلة، وهذه تُسيّل نصًّا واحدًا. والاختيار الخاطئ يُنتج نصًّا مقطّعًا. والفهم يوفّر تجربة.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-grid-multi-column-layouts-columns-utility-p02",
+   "kicker": "العدد",
+   "kicker_en": "The count",
+   "title": "ثلاثة أعمدة",
+   "title_en": "Three columns",
+   "code": "<div class=\"columns-3 gap-4 rounded-lg p-4\">\n  <p class=\"mb-4 rounded p-3\">First paragraph...</p>\n  <p class=\"mb-4 rounded p-3\">Second paragraph...</p>\n</div>",
+   "code_caption": "عدد وأداة فاصل",
+   "narration": "ضبط العدد يوزّع المحتوى على ثلاثة أعمدة، وأداة المسافة تضبط الفاصل بينها. والقاعدة أن يُضاف هامش أسفل كل فقرة، لأن النصّ يتدفّق بين الأعمدة وقد ينكسر في موضع غير متوقّع. والمسافة بين الأعمدة تُضبط مرة واحدة على الحاوية. والنتيجة قراءة أسرع للنصّ الطويل. والعدد يتبع عرض الشاشة. والتفاصيل الصغيرة تحفظ القراءة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-grid-multi-column-layouts-columns-utility-p03",
+   "kicker": "العرض",
+   "kicker_en": "The width",
+   "title": "عدد أم عرض أدنى",
+   "title_en": "A count or a minimum width",
+   "items": [
+    "العدد يثبّت الشكل",
+    "والعرض الأدنى يجعل العدد يتغيّر",
+    "فالثاني أنسب للشاشات المختلفة"
+   ],
+   "narration": "يمكن تحديد عدد الأعمدة أو عرض أدنى لها، والفرق أن العدد يثبّت الشكل بينما العرض الأدنى يجعل العدد يتغيّر مع المساحة. والقاعدة أن يُستخدم العرض الأدنى للمحتوى الذي يُقرأ على شاشات مختلفة، لأن الأعمدة الضيّقة جدًا تُتعب العين. والعدد أنسب حين تتحكّم في المساحة. والاختيار يتبع أين سيُقرأ النصّ. والنتيجة قراءة مريحة على كل عرض.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-grid-multi-column-layouts-columns-utility-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "التدفّق لا الترتيب",
+   "title_en": "Flow, not order",
+   "items": [
+    "النصّ يتدفّق من عمود إلى التالي",
+    "والعناصر الطويلة قد تُنتج اختلالًا",
+    "فاختبر على عرض ضيّق"
+   ],
+   "narration": "النصّ يتدفّق من عمود إلى التالي، فالعنصر الطويل قد يترك عمودًا قصيرًا أو يبدأ في موضع غير متوقّع. والقاعدة أن تُختبر الصفحة على عرض ضيّق، لأن الأعمدة تنهار إلى عمود واحد عند حدّ معيّن وقد يفسد الترتيب. والصور والجداول داخل النصّ تحتاج معالجة خاصة. والتدفّق يختلف عن ترتيب الشجرة. والاختبار البصري ضروري. والافتراض بأن كل شيء سيظهر مرتّبًا خطأ.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-grid-multi-column-layouts-columns-utility-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء تخطيط مدوّنة",
+   "title_en": "Building a Blog Layout",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء تخطيط مدوّنة",
+   "url": "/book/kinney/tailwind/building-a-blog-layout/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بناء تخطيط مدوّنة: بناء تخطيط مدوّنة.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

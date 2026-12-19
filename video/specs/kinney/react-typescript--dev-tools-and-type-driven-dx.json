@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--dev-tools-and-type-driven-dx",
+ "book": "kinney",
+ "title": "Developer Tools and Type-Driven DX (أدوات المطوّر والتجربة المدفوعة بالأنواع)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--dev-tools-and-type-driven-dx.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--dev-tools-and-type-driven-dx-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "أدوات عامة",
+   "title_en": "Generic tooling",
+   "items": [
+    "ترى الشجرة والخصائص",
+    "ولا تفهم منطق عملك",
+    "فتصحّح بالحدس"
+   ],
+   "narration": "أدوات المطوّر في React عظيمة لكنها عامة: تعرض شجرة المكوّنات والخصائص والحالة، ولا تفهم منطق عملك. وحين تصحّح مسارًا معقّدًا تجد نفسك تبحث بالحدس في شجرة لا تقول لك ما تعنيه.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--dev-tools-and-type-driven-dx-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "أسماء تصمد",
+   "title_en": "Names that survive",
+   "items": [
+    "اسم من النوع",
+    "لا من التصغير",
+    "فتقرأه في الأداة"
+   ],
+   "narration": "أول ما تفعله الأنواع لأدواتك أن تعطي أسماء ذات معنى تصمد أمام التصغير، فترى في الأداة اسمًا يطابق ما كتبته لا رمزًا قصيرًا. وهذا وحده يغيّر تجربة التصحيح، لأنك تتعرف على الموضع قبل أن تفتحه.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--dev-tools-and-type-driven-dx-p03",
+   "kicker": "القصة",
+   "kicker_en": "The story",
+   "title": "حالة تُقرأ كسرد",
+   "title_en": "State that reads as a story",
+   "items": [
+    "اتحاد يسمّي الحالات",
+    "فيظهر في الأداة",
+    "فتعرف أين أنت"
+   ],
+   "narration": "الأقوى أن ترسم أنواعك حالة تطبيقك كسرد: اتحاد يسمّي الحالات الممكنة بدلًا من رايات متفرقة، فيظهر في الأداة ما تعنيه الحالة. فتعرف أين أنت في المسار بلا أن تعيد بناء القصة في رأسك كل مرة.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--dev-tools-and-type-driven-dx-p04",
+   "kicker": "المكسب",
+   "kicker_en": "The payoff",
+   "title": "تصحيح أسرع",
+   "title_en": "Faster debugging",
+   "items": [
+    "اسم وحالة واضحة",
+    "في موضع واحد",
+    "فتقلّ الخطوات"
+   ],
+   "narration": "المكسب أن التصحيح يصير أقصر: تجد الموضع بالاسم، وتقرأ الحالة كما صمّمتها، فلا تبني فرضية لتعرف أين أنت. والأنواع هنا لا تحمي من الخطأ فقط، بل تجعل ما يجري في تطبيقك مقروءًا لمن يصحّحه.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--dev-tools-and-type-driven-dx-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "DOM الأمْرِيّ مع الأنواع",
+   "title_en": "flushSync and Imperative DOM with Types",
+   "title_px": 88,
+   "byline": "القسم التالي · DOM الأمْرِيّ مع الأنواع",
+   "url": "/book/kinney/react-typescript/flushsync-and-imperative-dom/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى `flushSync` والـ DOM الأمْرِيّ مع الأنواع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

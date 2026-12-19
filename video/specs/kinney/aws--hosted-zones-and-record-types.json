@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--hosted-zones-and-record-types",
+ "book": "kinney",
+ "title": "Hosted Zones and Record Types (المناطق المستضافة وأنواع السجلات)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Hosted Zones and Record Types",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--hosted-zones-and-record-types.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-hosted-zones-and-record-types-p01",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "صفحة نطاقك في دفتر الهاتف",
+   "title_en": "Your domain's page in the phone book",
+   "items": [
+    "المنطقة المستضافة حاوية سجلات لنطاق",
+    "فإن تصوّرت نظام الأسماء دفتر هاتف فهي صفحته",
+    "وتضم كل سجل يخبر الإنترنت كيف يصل إلى خدماتك"
+   ],
+   "narration": "المنطقة المستضافة حاوية للسجلات في خدمة الأسماء. وإن تصوّرت نظام الأسماء كدفتر هاتف فالمنطقة المستضافة هي الصفحة الخاصة بنطاقك، إذ تضم كل سجل يخبر الإنترنت بكيفية الوصول إلى خدماتك. وعندما تنشئ منطقة لنطاق ما تصبح الخدمة خادم الأسماء الموثوق لذلك النطاق، ويُجاب عن كل استعلام له أو لنطاقاته الفرعية بالسجلات التي تهيّئها داخلها.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-hosted-zones-and-record-types-p02",
+   "kicker": "الإنشاء",
+   "kicker_en": "Creating",
+   "title": "مرجع فريد يمنع التكرار",
+   "title_en": "A unique reference prevents duplicates",
+   "code": "aws route53 create-hosted-zone \\\n  --name example.com \\\n  --caller-reference \"example-com-$(date +%s)\" \\\n  --region us-east-1 --output json",
+   "code_caption": "إنشاء منطقة مستضافة بمرجع فريد",
+   "narration": "يمكنك إنشاء المنطقة من وحدة التحكّم أو من سطر الأوامر. والمرجع الفريد سلسلة تمنع إنشاء مناطق مكرّرة إذا شغّلت الأمر مرتين عن غير قصد، والطابع الزمني يفي بالغرض. وتتضمن الاستجابة معرّف المنطقة وخوادم الأسماء التي خصّصتها الخدمة لك، وهي الخوادم التي ستذكرها عند المسجّل كي يعرف العالم أن هذه المنطقة هي المرجع.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-hosted-zones-and-record-types-p03",
+   "kicker": "الأساس",
+   "kicker_en": "The foundation",
+   "title": "سجلان لا تحذفهما",
+   "title_en": "Two records you do not delete",
+   "items": [
+    "كل منطقة جديدة تبدأ بسجلين",
+    "سجل خوادم الأسماء وسجل بداية الصلاحية",
+    "وهما أساس المنطقة"
+   ],
+   "narration": "لاحظ أن عدد السجلات في المنطقة الجديدة يبدأ من اثنين، فالخدمة تنشئ تلقائيًّا سجل خوادم الأسماء وسجل بداية الصلاحية. وهذان أساس منطقتك ولا ينبغي أن تحذفهما، فسجل خوادم الأسماء هو ما يربط النطاق بالمنطقة عند المسجّل، وسجل بداية الصلاحية يعلن خصائص المنطقة ومسؤولها. وأي سجل تضيفه بعد ذلك يبني على هذين.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-hosted-zones-and-record-types-p04",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "كل نوع سجل يجيب سؤالًا",
+   "title_en": "Each record type answers a question",
+   "items": [
+    "سجل عنوان لخادم ثابت",
+    "وسجل اسم مستعار يشير إلى خدمة أخرى",
+    "وسجلات بريد ونصوص للتحقّق والسياسات"
+   ],
+   "narration": "أنواع السجلات لكل منها وظيفته: سجل العنوان يربط الاسم بعنوان خادم ثابت، وسجل العنوان السادس يفعل ذلك لعنوان الجيل الجديد، وسجل الاسم المستعار يشير باسم إلى اسم آخر كخدمة توزيع، وسجلات البريد تحدّد خوادم البريد وأولويتها، وسجلات النص تحمل سياسات البريد وأدلة التحقّق. فاختيار النوع الصحيح هو نصف العمل، والقيمة الصحيحة نصفه الآخر.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-hosted-zones-and-record-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "لماذا تُهمّ HTTPS",
+   "title_en": "Why HTTPS Matters",
+   "title_px": 88,
+   "byline": "القسم التالي · لماذا تُهمّ HTTPS",
+   "url": "/book/kinney/aws/why-https-matters/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي لماذا تحتاج التشفير أصلًا: لماذا تُهمّ HTTPS.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

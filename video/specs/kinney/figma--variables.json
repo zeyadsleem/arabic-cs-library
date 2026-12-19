@@ -1,0 +1,103 @@
+{
+ "id": "kinney/figma--variables",
+ "book": "kinney",
+ "title": "Variables (المتغيّرات)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Variables",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--variables.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-variables-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "عناصر نائبة تحمل القيم",
+   "title_en": "Placeholders that hold values",
+   "items": [
+    "كما في لغة البرمجة، عناصر نائبة",
+    "تحمل ألوانًا وأحجام خطوط وتباعدًا ونصوصًا",
+    "وتُطبَّق على خصائص العناصر"
+   ],
+   "narration": "كما في لغة البرمجة، تعمل المتغيّرات كعناصر نائبة تخزّن قيمًا محدّدة وقابلة لإعادة الاستخدام: ألوان وأحجام خطوط وقياسات تباعد وسلاسل نص. وبعد تعريفها تُطبَّق على خصائص عناصر التصميم. والفرق عن القيمة المكتوبة أن المتغيّر يُغيَّر في مكانه فيتبع كل من يستخدمه، فتصير القيمة قرارًا واحدًا لا نسخًا متعددة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-variables-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "أربعة أنواع من القيم",
+   "title_en": "Four kinds of value",
+   "items": [
+    "الألوان والأرقام",
+    "والسلاسل النصية والقيم المنطقية",
+    "ولكل نوع مواضع يصلح لها"
+   ],
+   "narration": "للمتغيّرات أربعة أنواع: الألوان والأرقام والسلاسل النصية والقيم المنطقية. والأرقام تحمل التباعد ونصف القطر والسماكة، والألوان تحمل التعبئة والحدود، والسلاسل تحمل نصًّا يتكرّر، والمنطقية تُظهر وتُخفي. واختيار النوع الصحيح يحدّد أين يُقبل المتغيّر أصلًا، ولهذا يبدأ الإعداد من النوع لا من القيمة.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-variables-p03",
+   "kicker": "النطاق",
+   "kicker_en": "Scoping",
+   "title": "قصر المتغيّر على خصائصه",
+   "title_en": "Limit a variable to its properties",
+   "code": "border-radius: var(--rounded);\nborder: 1px solid #000;\nbackground: #fff;\n\n:root {\n  --rounded: 16px;\n  --rounded-rem: 3.125rem;\n}",
+   "code_caption": "متغيّر واحد بنسختين بالوحدتين",
+   "narration": "حصر نطاق المتغيّر على خصائص معيّنة يمنع استخدامه في غير موضعه: متغيّر نصف القطر لا يظهر لقائمة الخطوط، ومتغيّر التباعد لا يظهر للألوان. وفي الشيفرة يظهر الأثر نفسه: قيمة واحدة معرّفة في الجذر تُقرأ في كل مكان، ونسخة بالوحدات البديلة للبيئات التي تحتاجها. فالتنظيم هنا يقلّل الاختيارات الخاطئة قبل أن تقع.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-variables-p04",
+   "kicker": "القيود",
+   "kicker_en": "Limits",
+   "title": "ما لا تفعله المتغيّرات",
+   "title_en": "What variables cannot do",
+   "items": [
+    "لا تعابير رياضية في التعريف",
+    "فلا تُبنى قيمة بضرب رمز في رقم",
+    "ولا تُغني عن الأنماط بعد"
+   ],
+   "narration": "من القيود المهمة أن التعابير الرياضية غير مدعومة: يمكنك كتابة طرح في مربع العرض فيحسبه البرنامج، لكن لا يمكنك تعريف متغيّر يضرب رمز تباعد في رقم، ولا متغيّر يأخذ قيمة أساسية ويضربها. والقيد الثاني أن المتغيّرات لا تُغني عن الأنماط في الوقت الحالي. فاعرف حدود الأداة قبل أن تبني عليها نظامك.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-variables-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توليد لوحة ألوان",
+   "title_en": "Generating a Color Palette",
+   "title_px": 88,
+   "byline": "القسم التالي · توليد لوحة ألوان",
+   "url": "/book/kinney/figma/generating-a-color-palette/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للبدء بلوحة الألوان التي تقوم عليها المتغيّرات، انتقل إلى توليد لوحة ألوان.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--mocking-time",
+ "book": "kinney",
+ "title": "Testing Time (اختبار الوقت)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Testing Time",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--mocking-time.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-time-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "الوقت ينزلق",
+   "title_en": "Time keeps sliding",
+   "items": [
+    "واجهات كثيرة تعرض الوقت والتواريخ",
+    "والاختبار يحتاج اتساقًا",
+    "والوقت لا يثبت من نفسه"
+   ],
+   "narration": "كثير من الواجهات تعرض الوقت والتواريخ، والاختبارات تحتاج أن تكون متسقة. والوقت لا يثبت من نفسه: يتحرّك دائمًا إلى الأمام، فالاختبار الذي يعتمد عليه ينجح اليوم ويفشل غدًا. ولهذا تُستخدم أدوات التحكّم بالوقت. والقاعدة أن تعرف أن المشكلة ليست في الوقت بل في اعتماد الاختبار على شيء خارج سيطرته.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-time-p02",
+   "kicker": "التحكّم",
+   "kicker_en": "Control",
+   "title": "خُذ الوقت وأعده",
+   "title_en": "Take the clock, then give it back",
+   "code": "beforeEach(() => {\n  vi.useFakeTimers();\n});\n\nafterEach(() => {\n  vi.useRealTimers();\n});",
+   "code_caption": "وقت مُحاكى ثم حقيقي",
+   "narration": "الأداتان تُستدعيان في خطّافين: واحدة تأخذ التحكّم قبل كل اختبار، وأخرى تُعيده بعده. وهذا الاستبدال يشمل المؤقّتات والدوال الزمنية وكائن التاريخ. والقاعدة أن يُعاد الوقت الحقيقي دائمًا، لأن وقتًا مُحاكى يبقى بعد الاختبار يوقف مؤقّتات في اختبارات أخرى ويُنتج فشلًا محيّرًا. والخطّافان هما ما يجعل التحكّم آمنًا.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-time-p03",
+   "kicker": "التعيين",
+   "kicker_en": "Setting",
+   "title": "وقت محدّد تختبر عنده",
+   "title_en": "A fixed moment to test against",
+   "code": "const date = new Date(2012, 1, 1, 13);\nvi.setSystemTime(date);",
+   "code_caption": "لحظة معروفة في الاختبار",
+   "narration": "يمكن تعيين الوقت إلى لحظة معروفة، فتصير كل حسابات التاريخ قابلة للتوقّع. وبهذا تختبر تنسيق التاريخ والفروق والحدود بلا اعتماد على اليوم. والقاعدة أن تختار لحظة تكشف الحالات الحدّية: نهاية شهر أو سنة أو تغيير توقيت. واللحظة العشوائية تُنتج اختبارًا يمرّ اليوم ويفشل في آخر الشهر.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-time-p04",
+   "kicker": "التقديم",
+   "kicker_en": "Advancing",
+   "title": "حرّك الوقت يدويًا",
+   "title_en": "Move the clock by hand",
+   "items": [
+    "قدّم الوقت مقدارًا محدّدًا",
+    "ثم افحص ما حدث",
+    "فالمؤقّتات تُنفَّذ بلا انتظار"
+   ],
+   "narration": "تقديم الوقت يجعل اختبار المؤقّتات سريعًا وحاسمًا: تُقدَّم الساعة مقدارًا فينفّذ ما كان سينتظر. فلا ينتظر الاختبار ثواني حقيقية ولا يعتمد على توقيت الجهاز. والقاعدة أن تُقدَّم بالضبط ما تحتاجه، لا أكثر، لأن تقديمًا كبيرًا ينفّذ مؤقّتات لا تخصّ الاختبار ويُخفي الترتيب الحقيقي بينها.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-mocking-time-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة طابع زمني",
+   "title_en": "Add Timestamp",
+   "title_px": 88,
+   "byline": "القسم التالي · إضافة طابع زمني",
+   "url": "/book/kinney/testing/exercise-add-timestamp/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تمرين على الوقت: إضافة طابع زمني.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

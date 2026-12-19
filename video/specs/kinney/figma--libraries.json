@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--libraries",
+ "book": "kinney",
+ "title": "Working with Libraries in Figma (العمل مع المكتبات في Figma)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--libraries.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--libraries-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What it is",
+   "title": "مستودع مركزي",
+   "title_en": "One central repository",
+   "items": [
+    "مكوّنات وأنماط في مكان",
+    "تُنشر لبقية الملفات",
+    "فتصير مصدرًا واحدًا"
+   ],
+   "narration": "المكتبات في Figma مستودع مركزي لتخزين مكوّنات التصميم وأنماطه ومشاركتها عبر المشاريع. والفكرة أن تنشئ ملفًا يحوي ما تريد مشاركته، وتنشره مكتبة، فتصير الأصول متاحة لأي عضو في الفريق يستطيع إدراجها في ملفاته.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--libraries-p02",
+   "kicker": "المحتوى",
+   "kicker_en": "The contents",
+   "title": "أربعة أنواع من الأصول",
+   "title_en": "Four kinds of assets",
+   "items": [
+    "مكوّنات قابلة لإعادة الاستخدام",
+    "وأنماط نص وألوان",
+    "وأنماط تأثيرات"
+   ],
+   "narration": "ما تنشره أربعة أنواع: مكوّنات قابلة لإعادة الاستخدام كالأزرار والأيقونات وحقول الإدخال، وأنماط نص تحدّد الخط والحجم وارتفاع السطر واللون، وأنماط ألوان للخلفيات والنص والحدود، وأنماط تأثيرات للظلال والتضبيبات. وكل نوع يوحّد قرارًا كان يتكرّر في كل ملف.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--libraries-p03",
+   "kicker": "المزايا",
+   "kicker_en": "The advantages",
+   "title": "الاتساق والتحديث",
+   "title_en": "Consistency and updates",
+   "items": [
+    "اتّساق عبر المشاريع",
+    "وسرعة في العمل",
+    "وتحديث ينتشر من مكان واحد"
+   ],
+   "narration": "المزايا أربع: اتّساق الأصول عبر المشاريع فيعكس كل عمل علامتك بدقة، وسرعة لأن المصمّم يجد ما أُعدّ بدل أن يعيد إنشاءه، وتعاون أسهل لأن الجميع يرى الأصول نفسها، وتحديث سهل: تعدّل أصلًا في المكتبة فتنشر التغيير إلى كل الملفات التي تستخدمه.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--libraries-p04",
+   "kicker": "الإدارة",
+   "kicker_en": "Managing them",
+   "title": "لا تكثرها",
+   "title_en": "Do not multiply them",
+   "items": [
+    "نظّم الأصول بوضوح",
+    "وحدّثها بانتظام",
+    "ولا تكثر المكتبات"
+   ],
+   "narration": "الإدارة هي ما يفصل مكتبة نافعة عن فوضى: صنّف المكوّنات والأنماط بوضوح ليجدها الفريق، وحدّث المكتبة مع تغيّر التصميم حتى لا تبقى أصولًا ميتة، وحدّد عدد المكتبات لأن مكتبة لكل مشروع تصير مرهقة. ودرّب الفريق على الوصول إلى الأصول واستخدامها، فالمكتبة التي لا يعرف أحد كيف يستعملها لا توفّر شيئًا.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--libraries-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام المتغيّرات للرموز",
+   "title_en": "Using Variables for Tokens",
+   "title_px": 88,
+   "byline": "القسم التالي · استخدام المتغيّرات للرموز",
+   "url": "/book/kinney/figma/number-variable-tokens/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى استخدام المتغيّرات للرموز.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

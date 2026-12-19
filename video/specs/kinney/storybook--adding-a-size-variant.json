@@ -1,0 +1,106 @@
+{
+ "id": "kinney/storybook--adding-a-size-variant",
+ "book": "kinney",
+ "title": "Adding a Size Variant with CVA (إضافة متغيّر الحجم باستخدام CVA)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--adding-a-size-variant.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--adding-a-size-variant-p01",
+   "kicker": "الخطوة الأولى",
+   "kicker_en": "The first step",
+   "title": "أضف متغيّرًا",
+   "title_en": "Add a variant",
+   "items": [
+    "نفس الفكرة على النمط",
+    "مجموعة مقاسات في التعريف",
+    "وقيمة افتراضية للمقاس"
+   ],
+   "narration": "في القسم السابق طبّقنا أصناف Tailwind المساعدة برمجيًا بناءً على الخصائص، والآن نفعل ذلك للنمط أيضًا. الخطوة الأولى إضافة متغيّر آخر: مجموعة مقاسات، صغير ومتوسط وكبير، لكل منها حجم نص وحشو، مع قيمة افتراضية للمقاس.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--adding-a-size-variant-p02",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using it",
+   "title": "مرّر المقاس",
+   "title_en": "Pass the size",
+   "items": [
+    "نادِ التعريف بالخاصيتين",
+    "وأزل الأصناف اليدوية",
+    "فيأتي كل شيء من مكان واحد"
+   ],
+   "narration": "بعد ذلك نستخدمه في المكوّن: نمرّر الخاصيتين إلى دالة الأصناف معًا بدلًا من جمع الأصناف يدويًا من كائن أنماط منفصل. والنتيجة أن كل ما يخص المظهر صار يُقرأ من تعريف واحد، فحين تضيف مقاسًا لا تبحث عن موضع ثانٍ.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--adding-a-size-variant-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "نوع أنظف",
+   "title_en": "A cleaner type",
+   "items": [
+    "اشتقّ النوع من التعريف",
+    "بدلًا من كتابة المقاسات",
+    "فتتبع الأنواع المصدر"
+   ],
+   "narration": "الخطوة الأخيرة أن نجعل النوع أنظف: بدلًا من كتابة خصائص الزر وقيم المقاس المسموحة يدويًا، نشتقّ النوع من تعريف المتغيّرات نفسه. فحين تضيف مقاسًا أو تحذف واحدًا يتغيّر النوع معه، ولا يبقى وصفًا قديمًا لا يطابق الواقع.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--adding-a-size-variant-p04",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "مصدر واحد للحقيقة",
+   "title_en": "One source of truth",
+   "items": [
+    "تعريف واحد للمتغيّرات",
+    "ونوع مشتقّ منه",
+    "وافتراضيات في مكانها"
+   ],
+   "narration": "الدرس الأعم أن مكوّنك يقوى بقدر ما تُقلّل المواضع التي تصف فيها الشيء نفسه: تعريف واحد للمتغيّرات، ونوع مشتقّ منه، وقيمة افتراضية في التعريف لا في المكوّن. وكل تكرار تتركه هو موضع ستنسى تحديثه لاحقًا.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--adding-a-size-variant-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دعم الوضع الداكن",
+   "title_en": "Supporting Dark Mode",
+   "title_px": 88,
+   "byline": "القسم التالي · دعم الوضع الداكن",
+   "url": "/book/kinney/storybook/adding-dark-mode-to-our-components/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى دعم الوضع الداكن.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

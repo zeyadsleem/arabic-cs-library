@@ -1,0 +1,100 @@
+{
+ "id": "kinney/visual-studio-code--dev-containers-and-dockerfiles",
+ "book": "kinney",
+ "title": "Dev Containers and Dockerfiles (حاويات التطوير وملفات Dockerfile)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Dev Containers and Dockerfiles",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--dev-containers-and-dockerfiles.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-dev-containers-and-dockerfiles-p01",
+   "kicker": "الاختيار",
+   "kicker_en": "The choice",
+   "title": "صورة جاهزة أم ملف بناء",
+   "title_en": "A ready image or a build file",
+   "items": [
+    "الصورة الجاهزة تكفي للمشاريع العادية",
+    "وملف البناء يعطي تحكّمًا أوسع",
+    "فالاختيار بحسب ما تحتاجه البيئة"
+   ],
+   "narration": "حاويات التطوير توفّر تخصيصًا واسعًا، والاختيار الأول بين صورة جاهزة وملف بناء. فالصورة الجاهزة مناسبة وكافية في معظم المشاريع، وملف البناء يوفّر تحكّمًا لا يُقارَن حين تحتاج شيئًا غير موجود. والقاعدة أن يُبدأ بالصورة الجاهزة ثم يُنتقل إلى الملف عند الحاجة الفعلية، لأن الملف يُضيف ما يجب صيانته. والانتقال قرار لا عادة. والسبب يجب أن يكون حاجة لا رغبة.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-dev-containers-and-dockerfiles-p02",
+   "kicker": "التبديل",
+   "kicker_en": "The switch",
+   "title": "من صورة إلى ملف",
+   "title_en": "From image to file",
+   "code": "{\n  \"dockerFile\": \"Dockerfile\"\n}",
+   "code_caption": "مسار نسبي إلى ملف البناء",
+   "narration": "التبديل يتمّ باستبدال خاصية الصورة بخاصية ملف البناء وذكر مساره. فإن كان الملف في المجلد نفسه فالمسار اسمه وحده، وإن كان في مجلد فرعي فمسار نسبي. والقاعدة أن يُوضع ملف البناء داخل مجلد الإعداد، لأن كل ما يخصّ الحاوية يجتمع في مكان واحد. والمسار النسبي يبقى صالحًا عند نقل المشروع. والخطأ الشائع هنا مسار مطلق يعمل عندك فقط. والملف يُنسخ مع المشروع.",
+   "reveal_at": "auto",
+   "duration": 29.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-dev-containers-and-dockerfiles-p03",
+   "kicker": "التثبيت",
+   "kicker_en": "Installing",
+   "title": "حزم داخل الصورة",
+   "title_en": "Packages inside the image",
+   "code": "FROM mcr.microsoft.com/devcontainers/javascript-node:18\nRUN apt-get update && apt-get install -y --no-install-recommends \\\n  graphicsmagick",
+   "code_caption": "تعليمة تشغيل واحدة",
+   "narration": "لتثبيت برمجيات إضافية تُستخدم تعليمة التشغيل في ملف البناء: تحديث الفهارس ثم تثبيت الحزمة بلا توصيات. والقاعدة أن تُثبَّت الحزم في طبقة واحدة مع تنظيف الفهارس، لأن كل طبقة تُحفظ في الصورة. والحزمة المطلوبة هنا مكتبة معالجة صور لبيئة عمل على نود. والنتيجة أن البيئة تصير قابلة للتكرار عند كل زميل. وهذا أفضل من تعليمات شفهية في ملف readme. والتكرار هو الغرض.",
+   "reveal_at": "auto",
+   "duration": 29.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-dev-containers-and-dockerfiles-p04",
+   "kicker": "الضبط",
+   "kicker_en": "Settings",
+   "title": "اللغة والخدمات",
+   "title_en": "Locale and services",
+   "items": [
+    "اضبط إعدادات النظام في الصورة",
+    "وثبّت عملاء الخدمات التي تحتاجها",
+    "فالبيئة تُبنى لا تُصلَح يدويًا"
+   ],
+   "narration": "الملف يخدم أكثر من التثبيت: يمكن ضبط إعدادات النظام كاللغة والترميز بمتغيّرات بيئة، وتثبيت عملاء الخدمات التي تحتاجها كعميل قاعدة بيانات. والقاعدة أن يُكتب كل ما تحتاجه البيئة في الملف، لأن ما يُضبط يدويًا يضيع عند إعادة البناء. والبيئة تصير وصفًا قابلًا للتكرار. وهذا يقلّل أعطال الجهاز الجديد. والوقت الموفّر يظهر في أول انضمام لا في أول تشغيل.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-dev-containers-and-dockerfiles-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تخصيص بيئة حاويتك",
+   "title_en": "Personalizing Your Container Environment",
+   "title_px": 88,
+   "byline": "القسم التالي · تخصيص بيئة حاويتك",
+   "url": "/book/kinney/visual-studio-code/personalizing-dev-containers/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تخصيص بيئة حاويتك: تخصيص بيئة حاويتك.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

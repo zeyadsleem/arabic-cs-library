@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-performance--animation-performance",
+ "book": "kinney",
+ "title": "Animation Performance in React (أداء الرسوم المتحركة في React)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Animation Performance in React",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--animation-performance.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-animation-performance-p01",
+   "kicker": "الميزان",
+   "kicker_en": "The stake",
+   "title": "تلعثم واحد يكفي",
+   "title_en": "One stutter is enough",
+   "items": [
+    "تلاشٍ متقطّع أو قائمة متلعثمة",
+    "يرسل إشارة فورية إلى ضعف الأداء",
+    "قبل أن يقرأ المستخدم شيئًا"
+   ],
+   "narration": "الرسوم المتحركة السلسة هي ما يميّز التطبيق المحترف: تلاشٍ متقطّع أو انتقال قائمة متلعثم أو نافذة تظهر ببطء يرسل إشارة فورية إلى ضعف الأداء. والمستخدم يحكم على السلاسة قبل أن يقرأ كلمة. لكن الوصول إلى ستين إطارًا في الثانية يتطلّب فهم خط التصيير واختيار الخصائص الصحيحة، وتجنّب ما يحجب الخيط الرئيسي.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-animation-performance-p02",
+   "kicker": "الخط",
+   "kicker_en": "Pipeline",
+   "title": "ست عشرة ملّي ثانية للإطار",
+   "title_en": "Sixteen milliseconds a frame",
+   "code": "// per frame at 60fps: 16.67ms total\n// 1. JavaScript     1-2ms\n// 2. Style          1-2ms\n// 3. Layout         1-2ms\n// 4. Paint          1-2ms\n// 5. Composite      remainder",
+   "code_caption": "ميزانية موزّعة على مراحل",
+   "narration": "المتصفح يصيّر الإطار عبر مراحل: شيفرة ثم حساب الأنماط ثم التخطيط ثم الرسم ثم التركيب. والميزانية كلها ست عشرة ملّي ثانية للإطار، موزّعة على المراحل. فإذا استهلكت الشيفرة نصفها، بقي القليل للباقي وظهر التلعثم. وهذه الميزانية هي المرجع الذي تُقاس به كل تحسين: كل عمل تضيفه يأخذ من وقت محدود لا يتوسّع.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-animation-performance-p03",
+   "kicker": "التحويل",
+   "kicker_en": "Transform",
+   "title": "حرّك ما لا يُعيد التخطيط",
+   "title_en": "Animate what does not re-layout",
+   "code": "function PerformantModal({ isOpen, onClose, children }) {\n  const [isVisible, setIsVisible] = useState(false);\n  const [shouldRender, setShouldRender] = useState(false);\n\n  // animate transform and opacity; unmount after the transition ends\n}",
+   "code_caption": "نافذة تظهر بالتحويل والشفافية",
+   "narration": "الرسوم القائمة على التحويل والشفافية تُنفَّذ في مرحلة التركيب، فلا تُعيد التخطيط ولا الرسم لكل إطار. ولهذا تبقى سلسة حتى على أجهزة متوسطة. أما تحريك خصائص التخطيط كالعرض والارتفاع والموضع فيُعيد الحساب في كل إطار. والقاعدة العملية أن تختار ما لا يُعيد التخطيط، وأن تترك الأنماط الباقية بلا حركة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-animation-performance-p04",
+   "kicker": "التركيب",
+   "kicker_en": "Mounting",
+   "title": "أبقِ العنصر ثم أخرجه",
+   "title_en": "Keep it mounted, then remove it",
+   "items": [
+    "أبقِ العنصر مركّبًا أثناء الانتقال",
+    "وأخرجه بعد انتهائه",
+    "فلا يقفز الظهور"
+   ],
+   "narration": "من التفاصيل التي تصنع فرقًا أن تُبقي العنصر مركّبًا أثناء الانتقال ثم تُخرجه بعد انتهائه. فإخراجه في اللحظة نفسها يقطع الحركة، وإبقاؤه دائمًا يستهلك ذاكرة وعملًا. وهذا النمط، مع حالة للظهور وحالة للتركيب، هو ما يجعل النافذة تظهر وتختفي بسلاسة. والقاعدة أن تنسّق بين حالة العرض وحالة الوجود في الشجرة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-animation-performance-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تقنيات متقدّمة في أداء الرسوم المتحركة",
+   "title_en": "Advanced Animation Performance Techniques",
+   "title_px": 88,
+   "byline": "القسم التالي · تقنيات متقدّمة في أداء الرسوم المتحركة",
+   "url": "/book/kinney/react-performance/animation-performance-advanced/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتعمّق في التقنيات المتقدّمة، انتقل إلى تقنيات متقدّمة في أداء الرسوم المتحركة.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

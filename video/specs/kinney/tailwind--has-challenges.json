@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--has-challenges",
+ "book": "kinney",
+ "title": "has-* Challenges (تحديات has-*)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "has-* Challenges",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--has-challenges.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-has-challenges-p01",
+   "kicker": "المهارة",
+   "kicker_en": "The skill",
+   "title": "حاوية تعرف حالة ابنها",
+   "title_en": "A container that knows its child",
+   "items": [
+    "خمسة تمارين على محدّد واحد",
+    "كلها تربط شكل الحاوية بحالة داخلها",
+    "والحالة تُقرأ من العنصر لا من الشيفرة"
+   ],
+   "narration": "التمارين الخمسة كلها على فكرة واحدة: أن تعرف الحاوية حالة عنصر بداخلها فتتغيّر. فمرة بخلفية عند تحديد مربع اختيار، ومرة بألوان صحّة وخطأ لحقل، ومرة بمحتوى يظهر بناءً على اختيار، ومرة باستجابة مختلفة لنوع الحقل، ومرة بخصائص مركّبة. والقاعدة أن تُقرأ الحالة من العنصر لا من حالة محفوظة في الشيفرة. والتمارين تتدرّج في التركيب. والثمرة أن الواجهة تصير مستجيبة بلا منطق إضافي.",
+   "reveal_at": "auto",
+   "duration": 29.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-has-challenges-p02",
+   "kicker": "الأساسي",
+   "kicker_en": "The first",
+   "title": "خلفية عند التحديد",
+   "title_en": "A background on selection",
+   "items": [
+    "الحاوية تتلوّن حين يُحدَّد مربعها",
+    "بلا حالة ولا مستمع",
+    "والمتصفّح يعرف الحالة أصلًا"
+   ],
+   "narration": "التمرين الأول هو الأساس: اجعل حاوية تغيّر لون خلفيتها عند تحديد مربع الاختيار الخاص بها. والقاعدة أن يُستفاد من حالة يعرفها المتصفّح بدل تتبّعها في الشيفرة، لأن التتبّع اليدوي ينحرف عن الحالة الحقيقية. والتغيير يُكتب على الحاوية. والنتيجة استجابة فورية بلا سطر منطق. وهذا يقلّل ما يُدار ويُختبر. والبداية السهلة تُظهر الفكرة.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-has-challenges-p03",
+   "kicker": "التحقّق",
+   "kicker_en": "Validation",
+   "title": "صحّة وخطأ",
+   "title_en": "Valid and invalid",
+   "items": [
+    "حقل يعرض حالتين مختلفتين",
+    "والتلوين يتبع صلاحية المدخل",
+    "فالمستخدم يرى الحكم فورًا"
+   ],
+   "narration": "التمرين الثاني يطلب حاوية حقل تُظهر ألوانًا مختلفة للحالتين الصحيحة وغير الصحيحة. والقاعدة أن يكون اللون مرافقًا لنصّ لا بديلًا عنه، لأن اللون وحده لا يُقرأ عند بعض المستخدمين. والحالة تُقرأ من صلاحية المدخل نفسها. والنتيجة حكم بصري فوري. والتفصيل الصغير هو ما يجعل الشكل مفيدًا لا زينة. والوصولية تُبنى معه لا بعده.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-has-challenges-p04",
+   "kicker": "التركيب",
+   "kicker_en": "The composition",
+   "title": "خصائص مجتمعة",
+   "title_en": "Properties combined",
+   "items": [
+    "حالة التركيز مع نوع الملف",
+    "أو نوع الحقل مع حالته",
+    "فيتضاعف الشرط لا يتكرّر"
+   ],
+   "narration": "التمارين الأخيرة تجمع أكثر من شرط: منطقة رفع ملفات تستجيب لحالة التركيز ونوع الملف معًا، وحاوية تستجيب لنوع الحقل لا لحالته. والقاعدة أن تُركَّب الشروط في محدّد واحد بدل تكرار القواعد، لأن التكرار يجعل التعديل في مواضع كثيرة. والتركيب يقرأ كجملة واحدة. والنتيجة سلوك دقيق بلا شيفرة. والتمارين تتدرّج حتى تصل إلى هذا. والقيمة في التدرّج نفسه.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-has-challenges-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء قائمة تحقّق تفاعلية",
+   "title_en": "Building an Interactive Checklist",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء قائمة تحقّق تفاعلية",
+   "url": "/book/kinney/tailwind/building-an-interactive-checklist/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بناء قائمة تحقّق تفاعلية: بناء قائمة تحقّق تفاعلية.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

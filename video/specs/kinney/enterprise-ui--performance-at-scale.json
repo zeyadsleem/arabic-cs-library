@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--performance-at-scale",
+ "book": "kinney",
+ "title": "Performance at Scale (الأداء على نطاق واسع)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Performance at Scale",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--performance-at-scale.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-performance-at-scale-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "جلسة ثلاث دقائق وجلسة يوم عمل",
+   "title_en": "A three-minute session and a workday",
+   "items": [
+    "أي إطار يبدو معقولًا في زيارة قصيرة",
+    "فالحديث حينها عن الانطباعات الأولى",
+    "وأداء المؤسسات يقاس على مدى طويل"
+   ],
+   "narration": "يبدو أي إطار عمل من جهة العميل معقولًا حين تستمر الجلسة ثلاث دقائق: يهبط مستخدم على صفحة ويمرّر وينقر ثم يمضي، والحديث عن الأداء يدور في معظمه حول الانطباعات الأولى. أما في واجهة مؤسسية يبقى المستخدم ساعات ويعود كل يوم، فالأداء سؤال مختلف: تراكم الحالة وكلفة التصيير المتكرّر وحجم ما تحمّله.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-performance-at-scale-p02",
+   "kicker": "المقاييس",
+   "kicker_en": "The metrics",
+   "title": "ثلاثة مقاييس بعتباتها",
+   "title_en": "Three metrics and their thresholds",
+   "items": [
+    "سرعة أكبر عنصر مرئي تحت ثانيتين ونصف",
+    "واستجابة التفاعل تحت مئتي ملّي ثانية",
+    "واستقرار التخطيط تحت عُشر"
+   ],
+   "narration": "المقاييس الأساسية ثلاثة بعتبات معروفة: سرعة أكبر عنصر مرئي، الجيد تحت ثانيتين ونصف والسيّئ فوق أربع؛ واستجابة التفاعل، الجيد تحت مئتي ملّي ثانية والسيّئ فوق خمس مئة؛ واستقرار التخطيط، الجيد تحت عُشر والسيّئ فوق ربع. وهذه العتبات ليست رأيًا بل حدود قياس، ولهذا تصلح أساسًا للموازنة والإنذار.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-performance-at-scale-p03",
+   "kicker": "التقسيم",
+   "kicker_en": "Splitting",
+   "title": "حمّل ما تحتاجه حين تحتاجه",
+   "title_en": "Load what you need, when you need it",
+   "code": "const AnalyticsChart = React.lazy(() => import('./AnalyticsChart'));\n\nfunction Dashboard() {\n  return (\n    <Suspense fallback={<ChartSkeleton />}>\n      <AnalyticsChart />\n    </Suspense>\n  );\n}",
+   "code_caption": "مخطّط ثقيل يُحمَّل عند الحاجة",
+   "narration": "تقسيم الشيفرة يجيب سؤال متى تُحمَّل: قائمة على المسار تُحمَّل عند التنقّل وتناسب العروض المنفصلة وأقسام الإدارة؛ وقائمة على المكوّن تُحمَّل عند التركيب وتناسب التبويبات الثقيلة والنوافذ المنبثقة والمخطّطات؛ وقائمة على التفاعل تُحمَّل عند إجراء المستخدم وتناسب أدوات التصدير والحوارات المتقدّمة. والاختيار الخاطئ يحمّل ما لا يحتاجه أحد أو يؤجّل ما يحتاجه الجميع.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-performance-at-scale-p04",
+   "kicker": "الشبكة",
+   "kicker_en": "Network",
+   "title": "ما تحمّله قبل أن تحتاجه",
+   "title_en": "What you load before you need it",
+   "items": [
+    "تلميح الاتصال المسبق يفتح الاتصال مبكرًا",
+    "وتحميل الوحدة المسبق يجهّز قطعة قادمة",
+    "والجلب المسبق يجهّز ما قد تحتاجه"
+   ],
+   "narration": "تحسين الشبكة يبدأ من التلميحات: تلميح الاتصال المسبق يفتح الاتصال بخادم ستحتاجه قبل أن تطلبه؛ وتحميل الوحدة المسبق يجهّز قطعة ستحتاجها في التنقّل القريب؛ والجلب المسبق يجهّز ما قد تحتاجه دون وعد. والقاعدة أن لا تسبق ما لا تعرفه: التلميح الزائد يزاحم ما يحتاجه المستخدم الآن، ويصير هو المشكلة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-performance-at-scale-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "موازنات الأداء",
+   "title_en": "Performance Budgets",
+   "title_px": 88,
+   "byline": "القسم التالي · موازنات الأداء",
+   "url": "/book/kinney/enterprise-ui/performance-budgets/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي موازنات الأداء: موازنات الأداء.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

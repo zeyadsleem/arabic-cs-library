@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--user-and-project-instructions",
+ "book": "kinney",
+ "title": "User and Project Instructions (تعليمات المستخدم والمشروع)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "User and Project Instructions",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--user-and-project-instructions.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-user-and-project-instructions-p01",
+   "kicker": "المسار",
+   "kicker_en": "The drift",
+   "title": "من خمسة أسطر إلى أربعمئة",
+   "title_en": "Five lines to four hundred",
+   "items": [
+    "كل مشروع ينمو فيه ملف تعليمات",
+    "يبدأ بخمسة أسطر مفيدة",
+    "وبعد سنة يصير تاريخًا وآراءً ونصائح نصف بائدة"
+   ],
+   "narration": "كل مشروع ينمو فيه ملف تعليمات في النهاية: يبدأ بخمسة أسطر مفيدة، وبعد سنة يصير أربعمئة سطر من التاريخ والآراء والنصائح نصف البائدة، ولا يستطيع أحد، إنسانًا كان أو وكيلًا، أن يقول أيّها ما زال مهمًّا. والإصلاح أن تُبقي ذلك الملف صغيرًا ومحدّدًا وصادقًا في ما لا يستطيع فعله.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-user-and-project-instructions-p02",
+   "kicker": "النطاقات",
+   "kicker_en": "Scopes",
+   "title": "أربع طبقات من الأوسع إلى الأضيق",
+   "title_en": "Four layers, widest to narrowest",
+   "items": [
+    "نطاق المستخدم عبر كل مشاريعك",
+    "ونطاق المستودع لكل من يعمل في الشيفرة",
+    "ونطاق المجلد وموجّه المهمة"
+   ],
+   "narration": "لديك أربع طبقات: نطاق المستخدم، إعدادات افتراضية شخصية عبر كل مشاريعك؛ ونطاق المستودع، معمارية وأوامر مشتركة لكل من يعمل في قاعدة الشيفرة هذه؛ ونطاق المجلد، قواعد محلية لشجرة فرعية واحدة بملف تعليمات داخل مجلد فرعي؛ وموجّه المهمة، الهدف المباشر واختبار القبول. وكل طبقة تضيّق ما فوقها، والخطأ أن تُكتب قاعدة عامة حيث تكفي قاعدة محلية.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-user-and-project-instructions-p03",
+   "kicker": "الحقائق",
+   "kicker_en": "Facts",
+   "title": "حقائق تشغيلية لا فضائل",
+   "title_en": "Operational facts, not virtues",
+   "code": "pnpm test:billing --filter api   <- يعمل\nحافظ على جودة عالية            <- لا يعمل",
+   "code_caption": "سطر قابل للاستعمال وسطر لا",
+   "narration": "اكتب حقائق تشغيلية: نفّذ أمر الاختبار من ذلك المجلد تعليمة قابلة للاستعمال، أما حافظ على جودة عالية فيصعب اختباره ويصعب العمل به. والمعيار أن يستطيع وكيل جديد أن ينفّذ ما كتبته بلا سؤال، وأن يستطيع أحد أن يقول هل خالفته. وما لا يجتاز هذا المعيار يذهب إلى وثيقة أو مهارة لا إلى ملف التعليمات.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-user-and-project-instructions-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "التعليمات ليست حدًّا أمنيًّا",
+   "title_en": "Instructions are not a security boundary",
+   "items": [
+    "ملف التعليمات يطلب ولا يمنع",
+    "والحدّ الحقيقي قاعدة إذن أو نظام",
+    "فلا تعتمد على سطر لحماية شيء"
+   ],
+   "narration": "التعليمات ليست حدودًا أمنية: ملف التعليمات يطلب ولا يمنع، والحدّ الحقيقي قاعدة إذن أو فحص تكامل أو نظام تشغيل. فكل قاعدة مهمة ينبغي أن تنزل في السلّم إلى درجة ترفض فعلًا. والخطأ الشائع أن تُكتب قاعدة حماية في ملف التعليمات ثم يُفترض أنها مُنفَّذة، وهي على درجة لا ترفض شيئًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-user-and-project-instructions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سلّم الإنفاذ",
+   "title_en": "The Enforcement Ladder",
+   "title_px": 88,
+   "byline": "القسم التالي · سلّم الإنفاذ",
+   "url": "/book/kinney/ai-development-setup/the-enforcement-ladder/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي سلّم الإنفاذ: سلّم الإنفاذ.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

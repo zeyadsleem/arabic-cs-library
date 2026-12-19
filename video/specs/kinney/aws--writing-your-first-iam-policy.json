@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--writing-your-first-iam-policy",
+ "book": "kinney",
+ "title": "Writing Your First IAM Policy (كتابة أول سياسة IAM لك)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--writing-your-first-iam-policy.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--writing-your-first-iam-policy-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "برمجية وسيطة لكل خدمة",
+   "title_en": "Middleware for every service",
+   "items": [
+    "طبقة تتحقق من الإذن قبل الطلب",
+    "مستندات JSON لا لغة جديدة",
+    "وتُكتب من الصفر بخمسة حقول"
+   ],
+   "narration": "تعرف البرمجية الوسيطة التي تتحقق من أذونات المستخدم قبل أن يمر الطلب؟ سياسات IAM هي تلك الطبقة لكن لكل خدمة في AWS. وهي مستندات JSON، وأنت تعرف JSON. وبعد فهم الحقول الخمسة تستطيع كتابتها من الصفر بدل نسخ مثال من الإنترنت والأمل أن يعمل.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--writing-your-first-iam-policy-p02",
+   "kicker": "النسخة والبيان",
+   "kicker_en": "Version and statement",
+   "title": "نسخة ثابتة ومصفوفة قواعد",
+   "title_en": "A fixed version and a list of rules",
+   "items": [
+    "النسخة ليست تاريخ تحديث",
+    "وكل عنصر في المصفوفة قاعدة",
+    "والمعرّف الوصفي لك وحدك"
+   ],
+   "narration": "أول حقل نسخة لغة السياسة، وهي ثابتة منذ 2012 وليست تاريخ تحديث، فاكتبها ولا تفكّر فيها. والثاني مصفوفة البيانات، كل عنصر قاعدة واحدة تسمح أو تمنع. والثالث معرّف وصفي اختياري لا أثر له على التقييم، لكنه يساوي ذهبًا بعد ستة أشهر حين تحاول معرفة ما تفعله السياسة.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--writing-your-first-iam-policy-p03",
+   "kicker": "الأثر والإجراء",
+   "kicker_en": "Effect and action",
+   "title": "المنع يتغلب دائمًا",
+   "title_en": "Deny always wins",
+   "items": [
+    "سماح أو منع ولا ثالث",
+    "والإجراء خدمة ثم عملية",
+    "والبدل يتسع فيُضيّق عند المراجعة"
+   ],
+   "narration": "الأثر إما سماح أو منع، ولا ثالث، والمنع يتغلب على السماح دائمًا. والإجراء يتبع نمط الخدمة ثم العملية، كقراءة كائن أو رفعه أو إبطال ملف مخزّن. وتعمل أنماط البدل، لكن نجمة واحدة تعني كل الإجراءات، وهي أول ما يُضيَّق عند مراجعة الأذونات.",
+   "duration": 19.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--writing-your-first-iam-policy-p04",
+   "kicker": "المورد",
+   "kicker_en": "The resource",
+   "title": "الحاوية ليست الكائنات داخلها",
+   "title_en": "The bucket is not the objects",
+   "items": [
+    "معرّف فريد يبدأ بالخدمة",
+    "والحاويات بلا منطقة لتفرده",
+    "والسرد على الحاوية والقراءة على الكائن"
+   ],
+   "narration": "المورد يُعرَّف بمعرّف فريد يبدأ بالخدمة ثم المنطقة والحساب ثم المورد، إلا الحاويات فأسماؤها فريدة عالميًا فلا تحتاج منطقة. والفرق بين الحاوية نفسها والكائنات داخلها هو ما يوقعك: سرد المحتويات يعمل على الحاوية، وقراءة ملف تعمل على الكائنات داخلها.",
+   "duration": 17.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--writing-your-first-iam-policy-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مبدأ الامتياز الأقل",
+   "title_en": "The Principle of Least Privilege",
+   "title_px": 88,
+   "byline": "القسم التالي · مبدأ الامتياز الأقل",
+   "url": "/book/kinney/aws/principle-of-least-privilege/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: مبدأ الامتياز الأقل، أي كيف تُضيَّق هذه السياسة إلى ما تحتاجه فعلًا.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

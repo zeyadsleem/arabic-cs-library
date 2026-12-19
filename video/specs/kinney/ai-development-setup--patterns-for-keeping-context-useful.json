@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--patterns-for-keeping-context-useful",
+ "book": "kinney",
+ "title": "Keeping Context Useful (إبقاء السياق مفيدًا)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Keeping Context Useful",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--patterns-for-keeping-context-useful.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-keeping-context-useful-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "كل جلسة تبدأ من لا شيء",
+   "title_en": "Every session starts from nothing",
+   "items": [
+    "ما تعلّمه الوكيل أمس يذهب",
+    "كيف يعمل البناء وأي نهج فشل",
+    "إن لم يضعه شيء حيث تجده جلسة اليوم"
+   ],
+   "narration": "كل جلسة تبدأ من لا شيء. وكل ما تعلّمه الوكيل أمس، كيف يعمل البناء وأي نهج فشل بالفعل والعرف الذي صحّحته عليه مرتين، يذهب إن لم يضعه شيء حيث تجده جلسة اليوم. وهذه الأنماط الثلاثة تقرّر ما يُكتب وأين يعيش وكيف يصبح الإعداد أذكى بدل أن يبدأ من جديد.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-keeping-context-useful-p02",
+   "kicker": "المقاييس",
+   "kicker_en": "Scales",
+   "title": "ثلاثة أنماط على ثلاثة أزمنة",
+   "title_en": "Three patterns on three timescales",
+   "items": [
+    "عقد الاختبار يحمل ما تحتاجه كل جلسة",
+    "وملف التقدّم ينقل مهمة طويلة",
+    "والهندسة التراكمية تنقل الدروس بين المهام"
+   ],
+   "narration": "الأنماط تعمل على مقاييس زمنية مختلفة: عقد الاختبار يحمل القليل من الحقائق التي تحتاجها كل جلسة، وملف التقدّم ينقل مهمة طويلة واحدة عبر الجلسات، والهندسة التراكمية تنقل الدروس بين المهام. وكل واحد يحلّ مشكلة نسيان مختلفة، ولهذا لا يغني أحدها عن الآخر.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-keeping-context-useful-p03",
+   "kicker": "التقدّم",
+   "kicker_en": "Progress",
+   "title": "ملف يُقرأ في البداية ويُكتب في النهاية",
+   "title_en": "Read first, appended last",
+   "code": "# progress.md\n## Done\n- bucket policy applied, invalidation works\n## Tried and failed\n- cache-control on index.html: still stale in edge\n## Next\n- move hashed assets under /assets",
+   "code_caption": "ثلاثة أقسام تكفي لنقل المهمة",
+   "narration": "ملف التقدّم هو الأنماط الثلاثة في أبسط صورة: عند بدء الجلسة يُقرأ الملف وسجل الإيداعات، ثم فحص سريع هل ما زال العمل يعمل، ثم قطعة عمل واحدة، ثم يُلحق ما أُنجز وما جُرّب وفشل وما هو التالي. فالثلاثة أقسام تكفي: ما تمّ، وما فشل، وما بعد. وهذا الملف هو ما ينجو من انتهاء الجلسة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-patterns-for-keeping-context-useful-p04",
+   "kicker": "التراكم",
+   "kicker_en": "Compound",
+   "title": "اكتب الدرس لا الإصلاح فقط",
+   "title_en": "Write the lesson, not just the fix",
+   "items": [
+    "بعد المراجعة اكتب الدرس المستفاد",
+    "في قاعدة أو وثيقة أو مهارة",
+    "فيدخل الخطة التالية من البداية"
+   ],
+   "narration": "الهندسة التراكمية هي النمط الأطول أمدًا: بعد المراجعة لا تكتفِ بالإصلاح، بل اكتب الدرس المستفاد في قاعدة أو وثيقة مشروع أو تعديل مهارة، فيدخل الخطة التالية من البداية. فتصير كل مهمة تُحسّن الإعداد الذي تبدأ منه المهمة التالية. وهذا هو الفرق بين فريق يكرّر خطأه وفريق يمنعه بقاعدة مكتوبة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-patterns-for-keeping-context-useful-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تشغيل العمل بلا إشراف",
+   "title_en": "Running Unattended Work",
+   "title_px": 88,
+   "byline": "القسم التالي · تشغيل العمل بلا إشراف",
+   "url": "/book/kinney/ai-development-setup/patterns-for-running-unattended-work/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تشغيل العمل بلا إشراف: تشغيل العمل بلا إشراف.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

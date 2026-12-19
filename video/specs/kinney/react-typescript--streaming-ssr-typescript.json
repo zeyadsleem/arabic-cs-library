@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--streaming-ssr-typescript",
+ "book": "kinney",
+ "title": "Streaming SSR with TypeScript (التصيير من جانب الخادم المتدفق مع TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Streaming SSR with TypeScript",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--streaming-ssr-typescript.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-streaming-ssr-typescript-p01",
+   "kicker": "النموذج",
+   "kicker_en": "The model",
+   "title": "انتظار أبطأ جزء",
+   "title_en": "Waiting on the slowest part",
+   "code": "async function TraditionalPage() {\n  const [user, posts, recommendations] = await Promise.all([\n    fetchUser(),          // 100ms\n    fetchPosts(),         // 500ms\n    fetchRecommendations(), // 2000ms\n  ]);\n  // the user waits 2000ms before seeing anything\n}",
+   "code_caption": "كل شيء ينتظر الأبطأ",
+   "narration": "في التصيير التقليدي ينتظر المستخدم أبطأ جزء قبل أن يرى شيئًا، لأن الصفحة تُرسل كاملة. والتدفق يشبه الانتقال من اتصال بطيء إلى ألياف: تبدأ الإرسال فورًا وتُرسل الأجزاء فور جهوزها. والقيمة أن الزمن الذي يراه المستخدم ينفصل عن الزمن الذي تستغرقه البيانات، وهذا الانفصال هو المكسب الحقيقي.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-streaming-ssr-typescript-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "ما يعبر الحدّ بين الجانبين",
+   "title_en": "What crosses the boundary",
+   "items": [
+    "بيانات تعبر من الخادم إلى العميل",
+    "وتُسلسَل وتُسترجع",
+    "فنوعها عقد لا تفصيل"
+   ],
+   "narration": "مع الأنواع يصير الأمر مثيرًا: تحتاج التفكير في أنواع البيانات التي تعبر الحدّ بين الخادم والعميل، لأنها تُسلسَل وتُسترجع. ونوع خاطئ هنا لا يظهر عند الترجمة بل عند الترطيب، حين يجد العميل شكلًا لا يتوقّعه. والقاعدة أن يكون ما يعبر الحدّ نوعًا صريحًا معرَّفًا في مكان مشترك، لا شكلًا اتفاقيًا يعرفه من كتبه.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-streaming-ssr-typescript-p03",
+   "kicker": "القوالب",
+   "kicker_en": "Templates",
+   "title": "قالب HTML بأنواعه",
+   "title_en": "A typed HTML template",
+   "code": "interface HtmlTemplateOptions {\n  title: string;\n  meta?: Record<string, string>;\n  links?: Array<{ rel: string; href: string }>;\n  scripts?: Array<{ src: string; async?: boolean; defer?: boolean }>;\n}\n\nfunction createHtmlTemplate(options: HtmlTemplateOptions): { head: string; tail: string } { /* ... */ }",
+   "code_caption": "وسوم وميتا وسكربتات موصوفة",
+   "narration": "القوالب تُكتب بأنواع: عنوان، ووسوم ميتا، وروابط، وسكربتات بخياراتها. فتصير كل قطعة في الصفحة معروفة الشكل، ويُرفض ما لا يطابق. والمكسب أن القالب لا يبني نصًّا بالسلاسل المتفرّقة، بل يُركَّب من مدخلات مفحوصة. وهذا يمنع أخطاء التهريب وأخطاء الوسوم معًا، ويجعل القالب قابلًا للقراءة والاختبار.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-streaming-ssr-typescript-p04",
+   "kicker": "الترطيب",
+   "kicker_en": "Hydration",
+   "title": "أجزاء تُترطَّب على مراحل",
+   "title_en": "Parts hydrated in stages",
+   "code": "// partial hydration: each boundary arrives with its own data\n// the client must know which parts are already live",
+   "code_caption": "ما وصل وما لم يصل",
+   "narration": "الترطيب الجزئي يعني أن الأجزاء تصل وتصير حيّة على مراحل، فعلى العميل أن يعرف أي جزء صار تفاعليًا وأيّه لم يصر. والأنواع تساعد هنا في وصف ما يصل مع كل جزء، لأن الافتراض بأن كل شيء جاهز عند أول تحميل خطأ. والقاعدة أن يعلن كل حدّ ما يحتاجه من بيانات وما يعتمد عليه، لا أن يُفترض الترتيب.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-streaming-ssr-typescript-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التنسيق باستخدام Csstype ووحدات CSS",
+   "title_en": "Styling Csstype And Css Modules",
+   "title_px": 88,
+   "byline": "القسم التالي · التنسيق باستخدام Csstype ووحدات CSS",
+   "url": "/book/kinney/react-typescript/styling-csstype-and-css-modules/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى التنسيق بوحدات الأنماط، انتقل إلى التنسيق باستخدام Csstype ووحدات CSS.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

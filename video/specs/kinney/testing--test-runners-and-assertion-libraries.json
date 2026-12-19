@@ -1,0 +1,90 @@
+{
+ "id": "kinney/testing--test-runners-and-assertion-libraries",
+ "book": "kinney",
+ "title": "Which Testing Framework Should I Use? (أي إطار اختبار ينبغي أن أستخدم؟)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--test-runners-and-assertion-libraries.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--test-runners-and-assertion-libraries-p01",
+   "kicker": "الصنفان",
+   "kicker_en": "The two kinds",
+   "title": "مشغّل ومكتبة تحقّق",
+   "title_en": "A runner and an assertion library",
+   "items": [
+    "واحد يمرّ على اختباراتك",
+    "وآخر يضمن ما تتوقّعه",
+    "وغالبًا يأتيان معًا"
+   ],
+   "narration": "يمكنك تقسيم أدوات الاختبار إلى صنفين: مكتبة تحقّق تضمن أن شيفرتك تفعل ما تتوقّعه أو ترمي خطأً إن لم تفعل، ومشغّل يمرّ على كل اختباراتك ويولّد التقارير. والفهم الصحيح أن هذين عملان مختلفان.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--test-runners-and-assertion-libraries-p02",
+   "kicker": "الدمج",
+   "kicker_en": "Merged",
+   "title": "أطر تدمجهما",
+   "title_en": "Frameworks merge them",
+   "items": [
+    "أطر حديثة تجمع الاثنين",
+    "فالتمييز عملي لا يومي",
+    "وافهمه حين تختار"
+   ],
+   "narration": "أطر الاختبار الحديثة تدمج مشغّلًا مع مكتبة تحقّق في أداة واحدة. لذلك فالتمييز ليس شيئًا تتعامل معه كل يوم، لكنه يهمّك حين تختار أداة أو تقرأ شكوى عن أداة: تعرف أي نصف منها أزعجك.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--test-runners-and-assertion-libraries-p03",
+   "kicker": "الأدوات",
+   "kicker_en": "The tooling",
+   "title": "شغّل من محرّرك",
+   "title_en": "Run from your editor",
+   "items": [
+    "إضافة للمحرّر",
+    "تعرض الاختبارات شجرة",
+    "وتشغّل ما تختار"
+   ],
+   "narration": "من الفوائد العملية أن هناك إضافة للمحرّر تعرض اختباراتك شجرةً وتشغّلها من موضعها. وهذا يوفّر عليك العودة إلى الطرفية في كل تعديل، ويجعل الاختبار الساقط على بعد نقرة من السطر الذي كسره.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--test-runners-and-assertion-libraries-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل: اختبار مخفّض في Zod",
+   "title_en": "Solution: Testing a Reducer in Zod",
+   "title_px": 88,
+   "byline": "القسم التالي · الحل: اختبار مخفّض في Zod",
+   "url": "/book/kinney/testing/testing-a-reducer-solution/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الحل: اختبار مخفّض في Zod.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

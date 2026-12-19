@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--module-federation-typescript",
+ "book": "kinney",
+ "title": "Module Federation with TypeScript (اتحاد الوحدات بواسطة TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--module-federation-typescript.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--module-federation-typescript-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "تطبيق من أجزاء",
+   "title_en": "An app from parts",
+   "items": [
+    "وحدات تُبنى وتُنشر منفصلة",
+    "وتُركَّب في وقت التشغيل",
+    "للفرق الكبيرة"
+   ],
+   "narration": "اتحاد الوحدات أسلوب لبناء تطبيقات React ونشرها على أجزاء: كل وحدة تُبنى وتُنشر على حدة، وتُركَّب في وقت التشغيل. وهو شائع في الشركات الكبيرة التي لا تستطيع أن تجعل كل فرقها تتحدّث في مستودع واحد.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--module-federation-typescript-p02",
+   "kicker": "التحفّظ",
+   "kicker_en": "The caveat",
+   "title": "حلّ تقني لمشكلة تنظيمية",
+   "title_en": "A technical fix for an organisational problem",
+   "items": [
+    "الصفحة تعلن تحفّظها",
+    "فالواجهات المصغّرة ليست حبيسة",
+    "واعرف ما تدخل فيه"
+   ],
+   "narration": "الصفحة تعلن تحفّظها صراحة: الواجهات المصغّرة تقنية تُحلّ بها مشكلة تنظيمية، لا مشكلة تقنية. ولهذا يُذكر المضمون كي يُحال إليه من يسأل، لا كي يُدافع عنه. والتحفّظ جزء من الدرس، لا حاشية عليه.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--module-federation-typescript-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "عقد بين وحدتين",
+   "title_en": "A contract between two units",
+   "items": [
+    "ما تعرضه الوحدة",
+    "بأنواع معلنة",
+    "فيُستهلك بلا قراءة شيفرتها"
+   ],
+   "narration": "قيمة TypeScript هنا أن العقد بين الوحدتين يصير معلنًا: ما تعرضه الوحدة من مكوّنات ودوال، بأنواعها. فمن يستهلكها يعرف شكلها بلا أن يقرأ شيفرتها، وهذا هو ما يجعل النشر المستقل ممكنًا أصلًا.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--module-federation-typescript-p04",
+   "kicker": "الكلفة",
+   "kicker_en": "The cost",
+   "title": "حدود النوع عند الحدّ",
+   "title_en": "Types stop at the seam",
+   "items": [
+    "الأنواع لا تعبر وقت التشغيل",
+    "فافحص ما يصل",
+    "إن كان مصدره وحدة أخرى"
+   ],
+   "narration": "الكلفة أن الأنواع لا تعبر الحدّ في وقت التشغيل: ما يصل من وحدة أخرى قد لا يطابق ما أعلنته إن نُشرت نسخة مختلفة. فافحص ما يصل عند الحدّ كما تفحص بيانات واجهة برمجية، وإلا صار العقد وعدًا لا يضمنه شيء.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--module-federation-typescript-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة",
+   "title_en": "Install all dependencies",
+   "title_px": 88,
+   "byline": "القسم التالي · المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة",
+   "url": "/book/kinney/react-typescript/monorepos-and-shared-ui-types/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى المستودعات الموحّدة وأنواع واجهة المستخدم المشتركة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

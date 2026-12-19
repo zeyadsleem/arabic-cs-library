@@ -1,0 +1,106 @@
+{
+ "id": "kinney/visual-studio-code--vscode-settings-for-managing-files",
+ "book": "kinney",
+ "title": "Settings for Managing Files (إعدادات إدارة الملفات)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-settings-for-managing-files.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-settings-for-managing-files-p01",
+   "kicker": "الفئة",
+   "kicker_en": "The category",
+   "title": "إعدادات الملفات",
+   "title_en": "File settings",
+   "items": [
+    "كيف يتعامل المحرّر",
+    "مع الملفات والمجلدات",
+    "ومع مساحات العمل"
+   ],
+   "narration": "فئة إعدادات الملفات ومساحات العمل تضبط كيف يتعامل المحرّر مع ما تفتحه: أي لغة يُفترض في ملف، وما يُستبعد من البحث، وكيف تُنظَّم المجلدات. وهي إعدادات تُنسى، مع أنها أكثر ما يغيّر إحساسك بالعمل اليومي.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-settings-for-managing-files-p02",
+   "kicker": "الربط",
+   "kicker_en": "Associations",
+   "title": "امتداد إلى لغة",
+   "title_en": "An extension to a language",
+   "items": [
+    "اربط الامتداد",
+    "بوضع اللغة",
+    "فيصحّ التلوين والإكمال"
+   ],
+   "narration": "أول إعداد مفيد ربط الامتدادات بأوضاع اللغات: ملف بامتداد غير معتاد يُعامَل كلغة تعرفها، فيصحّ التلوين والإكمال والفحص. ومن لا يضبطه يجد ملفًا سليمًا بلا ميزات، ويظنّ أن المحرّر لا يدعم لغته.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-settings-for-managing-files-p03",
+   "kicker": "الاستبعاد",
+   "kicker_en": "Exclusions",
+   "title": "أخفِ ما لا تفتحه",
+   "title_en": "Hide what you never open",
+   "items": [
+    "استبعد مجلدات البناء",
+    "ومن نتائج البحث",
+    "فيبقى ما يهمّ"
+   ],
+   "narration": "الإعداد الثاني أن تستبعد ما لا تفتحه: مجلدات البناء والاعتماديات والمخرجات. وبهذا تختفي من البحث والاستكشاف، فيصير ما تراه هو شيفرتك لا آلاف الملفات التي لم تكتبها، وهذا يغيّر سرعة الوصول.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-settings-for-managing-files-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "مساحة تعكس مشروعك",
+   "title_en": "A view that mirrors your project",
+   "items": [
+    "ملفات قليلة ظاهرة",
+    "وبحث يعطي ما تريد",
+    "فتقلّ الضوضاء"
+   ],
+   "narration": "الأثر أن ما تراه يعكس مشروعك: الملفات التي تكتبها ظاهرة، وما تولّده الأدوات مخفي، والبحث يعطي ما تريده من أول محاولة. وهذا ما يفرق بين مشروع يبدو فوضويًا ومشروع يبدو مرتبًا، والفرق في الإعداد لا في الشيفرة.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--vscode-settings-for-managing-files-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ملفات تعريف الإعدادات",
+   "title_en": "Settings Profiles",
+   "title_px": 88,
+   "byline": "القسم التالي · ملفات تعريف الإعدادات",
+   "url": "/book/kinney/visual-studio-code/settings-profiles-vscode/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى ملفات تعريف الإعدادات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

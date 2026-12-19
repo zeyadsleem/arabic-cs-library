@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--color-mix",
+ "book": "kinney",
+ "title": "color-mix() (دالة color-mix())",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--color-mix.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--color-mix-p01",
+   "kicker": "الدالة",
+   "kicker_en": "The function",
+   "title": "اخلط لونين",
+   "title_en": "Mix two colours",
+   "items": [
+    "دالة في CSS",
+    "تخلط لونين بنسبة",
+    "في فضاء لوني محدّد"
+   ],
+   "narration": "الدالة تخلط لونين بنسبة في فضاء لوني تحدّده أنت. وهي دالة في CSS لا في المكتبة، لكن المكتبة تستخدمها داخليًا لكل مُعدِّلات الشفافية، ولهذا من يفهمها يفهم ما يحدث حين يكتب شفافية على لون.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--color-mix-p02",
+   "kicker": "الشفافية",
+   "kicker_en": "Opacity",
+   "title": "كيف تُصنع الشفافية",
+   "title_en": "How transparency is made",
+   "items": [
+    "ليست قيمة ألفا فقط",
+    "بل خلط مع لون",
+    "فتحصل على الدرجة"
+   ],
+   "narration": "المُعدِّل لا يضيف شفافية فقط، بل يخلط لونك مع الشفاف بنسبة. والفرق يظهر في النتيجة: الدرجة التي تراها ليست لونك باهتًا بل لونك ممزوجًا، وهذا ما يجعل السلوك متوقّعًا على خلفيات مختلفة.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--color-mix-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using it",
+   "title": "اكتبها بنفسك",
+   "title_en": "Write it yourself",
+   "items": [
+    "استخدمها لقيمة مشتقّة",
+    "لا لون جديد",
+    "فتقلّ الألوان المكرّرة"
+   ],
+   "narration": "تستطيع أن تستخدمها بنفسك حين تحتاج قيمة مشتقّة من لون موجود: درجة أفتح، أو حدّ أقل حدّة، بلا أن تضيف لونًا جديدًا إلى نظامك. وبهذا تقلّ الألوان المكرّرة، ويبقى تغيير اللون الأصلي كافيًا لتغيير كل مشتقاته.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--color-mix-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "ألوان أقل وصيانة أسهل",
+   "title_en": "Fewer colours, less upkeep",
+   "items": [
+    "مصدر واحد للون",
+    "ومشتقات محسوبة",
+    "فتتغيّر كلها معًا"
+   ],
+   "narration": "الأثر أن عندك مصدرًا واحدًا للون ومشتقات محسوبة منه، فتتغيّر كلها حين يتغيّر الأصل. وهذا هو الفرق بين نظام ألوان يُصان ونظام يتكاثر فيه كل درجة كقيمة مستقلة لا يعرف أحد من أين جاءت.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--color-mix-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نماذج الأزرار",
+   "title_en": "Button Exemplars",
+   "title_px": 88,
+   "byline": "القسم التالي · نماذج الأزرار",
+   "url": "/book/kinney/tailwind/button-exemplars/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى نماذج الأزرار.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

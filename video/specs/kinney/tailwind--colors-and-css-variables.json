@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--colors-and-css-variables",
+ "book": "kinney",
+ "title": "CSS Variable Integration (تكامل متغيّرات CSS)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "CSS Variable Integration",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--colors-and-css-variables.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-colors-and-css-variables-p01",
+   "kicker": "التحوّل",
+   "kicker_en": "The shift",
+   "title": "الإعداد في CSS لا في جافاسكربت",
+   "title_en": "Config in CSS, not JavaScript",
+   "items": [
+    "ملف التهيئة القديم كان في جافاسكربت",
+    "والآن الإعداد في ملف الأنماط",
+    "فتُعرَّف الألوان متغيّرات"
+   ],
+   "narration": "الإعداد انتقل من جافاسكربت إلى CSS، فتُعرَّف ألوان السمّة كمتغيّرات في ملف الأنماط. والقاعدة أن تُقرأ الألوان كمتغيّرات لا كإعداد منفصل، لأنها تصير جزءًا من الأنماط نفسها. وهذا يقلّل الملفات التي تُدار. ويجعل القيم متاحة في CSS عادي بلا وسيط. والانتقال يغيّر مكان العمل لا فكرته. والمعرفة القديمة تبقى مفيدة لكنها لا تكفي.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-colors-and-css-variables-p02",
+   "kicker": "التعريف",
+   "kicker_en": "Defining",
+   "title": "لون جديد بمتغيّر",
+   "title_en": "A new colour as a variable",
+   "code": "@import 'tailwindcss';\n\n@theme {\n  --color-brand: #5b21b6;\n  --color-neon-pink: oklch(71.7% 0.25 360);\n}",
+   "code_caption": "متغيّر يولّد أدوات",
+   "narration": "تعريف لون جديد يقع في كتلة السمّة: اسم يبدأ بالمحدّد اللوني ثم القيمة، فيولّد أدوات للخلفية والنصّ والحدّ تلقائيًا. والقاعدة أن يُسمّى اللون بمعناه لا بقيمته، لأن الاسم هو ما يُقرأ في الشيفرة. والصيغة اللونية الحديثة تتيح تشبّعًا أوسع من السداسي. والاسم يصير متغيّرًا متاحًا في الأنماط. والنتيجة لون واحد يعمل في كل مكان. والاتساق يبدأ من التسمية.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-colors-and-css-variables-p03",
+   "kicker": "التجاوز",
+   "kicker_en": "Overriding",
+   "title": "قيمة أو مجموعة",
+   "title_en": "One value or a whole set",
+   "code": "@theme {\n  --color-blue-500: #1e40af;\n  --color-gray-*: initial;\n  --color-gray-50: #f8fafc;\n}",
+   "code_caption": "تجاوز ومسح ثم بناء",
+   "narration": "التجاوز على ثلاث درجات: تغيير قيمة لون واحد، أو مسح مجموعة كاملة بقيمة ابتدائية ثم بناء درجاتها من جديد، أو مسح كل الألوان والبدء من الصفر. والقاعدة أن تُمسح المجموعة قبل إعادة بنائها، لأن الدرجات المتبقية تظهر في مكان لا تتوقّعه. والمسح الكامل قرار مشروع لا تجربة. والدرجات المخصّصة تُكتب بالترتيب. والنتيجة لوحة تحت سيطرتك. والخطأ هنا يظهر كألوان شاذّة.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-colors-and-css-variables-p04",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using",
+   "title": "القيمة في CSS عادي",
+   "title_en": "The value in plain CSS",
+   "items": [
+    "الألوان تُعرَّض كمتغيّرات",
+    "فتُستخدم في أنماط مخصّصة",
+    "بلا تكرار للقيمة"
+   ],
+   "narration": "ألوان السمّة تُعرَّض كمتغيّرات، فيمكن استخدامها في أنماط مخصّصة بلا تكرار القيمة. والقاعدة أن تُستخدم المتغيّرات في الأنماط اليدوية بدل كتابة اللون مرة أخرى، لأن النسخة الثانية تنحرف عند أول تعديل. وهذا يجعل الأنماط المخصّصة جزءًا من النظام لا خارجه. والقيمة تُعدّل في مكان واحد. والنتيجة اتساق بين الأدوات والأنماط. والتفصيل يوفّر صيانة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-colors-and-css-variables-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنظمة الألوان",
+   "title_en": "Color Schemes",
+   "title_px": 88,
+   "byline": "القسم التالي · أنظمة الألوان",
+   "url": "/book/kinney/tailwind/tailwind-color-schemes/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أنظمة الألوان: أنظمة الألوان.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

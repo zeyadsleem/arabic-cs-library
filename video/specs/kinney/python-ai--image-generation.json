@@ -1,0 +1,106 @@
+{
+ "id": "kinney/python-ai--image-generation",
+ "book": "kinney",
+ "title": "Text-to-Image Generation (Stable Diffusion) (توليد الصور من النص)",
+ "head_left": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_right": "Lecture 8 of 16 (المحاضرة 8 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--image-generation.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-python-ai--image-generation-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "من ضوضاء إلى صورة",
+   "title_en": "From noise to an image",
+   "items": [
+    "إزالة تشويش من كوامن",
+    "مشروطة بالنص",
+    "ثم فكّ ترميز إلى بكسلات"
+   ],
+   "narration": "يولّد نموذج الانتشار الصور من النص بعملية انتشار كامنة: يزيل التشويش من كوامن مشروطة بالنص، ثم يفكّ مكوّن آخر ترميزها إلى بكسلات. ولأن العمل يجري في فضاء كامن أصغر من الصورة، يصير التوليد ممكنًا على عتاد متواضع.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai--image-generation-p02",
+   "kicker": "المكوّنات",
+   "kicker_en": "The parts",
+   "title": "أربعة تعمل معًا",
+   "title_en": "Four parts working together",
+   "items": [
+    "مُرمِّز نصي يشرط العمل",
+    "وشبكة تُزيل التشويش",
+    "وفكّ ترميز ومُرمِّز"
+   ],
+   "narration": "أربعة مكوّنات تعمل معًا: مُرمِّز نصي يحوّل أمرك إلى تضمينات تشترط عمل مزيل التشويش، وشبكة تُزيل التشويش خطوة بعد خطوة، ومكوّن يفكّ ترميز الكوامن إلى صورة ويعيدها، ومُرمِّز يحوّل النص إلى معرّفات رموز. وكل ما تسمّيه معاملًا يعمل على واحد من هذه الأربعة.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai--image-generation-p03",
+   "kicker": "المعاملات",
+   "kicker_en": "The parameters",
+   "title": "الخطوات والتوجيه",
+   "title_en": "Steps and guidance",
+   "items": [
+    "خطوات أكثر تعني جودة أعلى",
+    "ومقياس توجيه يشدّ للأمر",
+    "والبذرة تعيد النتيجة نفسها"
+   ],
+   "narration": "المعاملان اللذان ستغيّرهما أكثر: عدد خطوات الاستدلال، فالقليل أسرع وأقل جودة، والكثير أبطأ وأدق؛ ومقياس التوجيه، فخفضه يمنح إبداعًا ورفعه يشدّ الصورة إلى أمرك حتى تُقسّى. أما البذرة فهي ما يعيد النتيجة نفسها: البذرة نفسها والضوضاء نفسها تعطيان الصورة نفسها.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai--image-generation-p04",
+   "kicker": "الذاكرة",
+   "kicker_en": "Memory",
+   "title": "قطّع قبل أن تنفد",
+   "title_en": "Slice before you run out",
+   "items": [
+    "تقطيع الانتباه",
+    "وتقطيع فكّ الترميز",
+    "ونقل الطبقات الخاملة"
+   ],
+   "narration": "إن نفدت ذاكرة كرت الرسوميات، فالتحسينات معروفة: تقطيع الانتباه يعالج الصورة أجزاءً صغيرة بدلًا من معالجتها كلها دفعة واحدة، وتقطيع فكّ الترميز يفعل الشيء نفسه معه، ونقل الطبقات الخاملة إلى المعالج يحرّر ذاكرة مقابل بطء. ابدأ بالأسلم، ولا تُطفئ فاحص السلامة لمجرد أنك تحتاج مساحة.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-python-ai--image-generation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحويلات من صورة إلى صورة",
+   "title_en": "Image-to-Image Transformations",
+   "title_px": 88,
+   "byline": "القسم التالي · التحويلات من صورة إلى صورة",
+   "url": "/book/kinney/python-ai/image-to-image/",
+   "note": "AI Fundamentals with Python — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التحويلات من صورة إلى صورة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

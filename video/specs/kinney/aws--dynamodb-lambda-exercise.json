@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--dynamodb-lambda-exercise",
+ "book": "kinney",
+ "title": "Exercise: Build a Data API with DynamoDB (تمرين: بناء واجهة API للبيانات باستخدام DynamoDB)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--dynamodb-lambda-exercise.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-lambda-exercise-p01",
+   "kicker": "لماذا يهمّ",
+   "kicker_en": "Why it matters",
+   "title": "من موقع ثابت إلى تطبيق",
+   "title_en": "From a static site to an application",
+   "items": [
+    "جدول ودالة وطبقة HTTP وأذونات",
+    "وكل قطعة تملكها وتعرف مكانها",
+    "فحين يتعطّل شيء تعرف أين تنظر"
+   ],
+   "narration": "في هذا التمرين يتحوّل الموقع الثابت إلى تطبيق متكامل: جدول يخزّن العناصر، ودالة تقرأ وتكتب، وطبقة HTTP تقدّمها، وأذونات تربطها. وعلى منصة مستضافة قد تستخدم قاعدة بيانات جاهزة، أما هنا فتملك كل قطعة، وحين يتعطّل شيء تعرف بالضبط أين تنظر، وحين يكلفك شيء مالًا تعرف السبب.",
+   "duration": 20.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-lambda-exercise-p02",
+   "kicker": "المهمة",
+   "kicker_en": "Your task",
+   "title": "ثلاث عمليات على عناصر",
+   "title_en": "Three operations on items",
+   "items": [
+    "سرد العناصر وإنشاء عنصر وحذفه",
+    "مع رموز حالة واستجابات مناسبة",
+    "وأذونات الدالة على الجدول"
+   ],
+   "narration": "المهمة أن تبني واجهة بيانات تخزّن العناصر في جدول، وتدعم سرد العناصر وإنشاء عنصر وحذفه، وتعمل كدالة بالأذونات الصحيحة، وتُرجع رموز حالة واستجابات مناسبة. لاحظ أن نصف العمل في الأذونات لا في الشيفرة: دالة تعمل محليًا ولا تملك إذنًا على الجدول تفشل في السحابة وحدها.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-lambda-exercise-p03",
+   "kicker": "الجدول",
+   "kicker_en": "The table",
+   "title": "مفتاح تقسيم ومفتاح فرز",
+   "title_en": "A partition key and a sort key",
+   "items": [
+    "مفتاح تقسيم يميّز المستخدم",
+    "ومفتاح فرز يميّز العنصر",
+    "وفوترة عند الطلب للبداية"
+   ],
+   "narration": "أنشئ الجدول بمفتاح تقسيم يميّز المستخدم ومفتاح فرز يميّز العنصر، وفوترة عند الطلب في البداية حتى لا تدفع لسعة لا تستخدمها. وانتظر حتى يصبح الجدول نشطًا قبل أن تكتب فيه، فالكتابة إلى جدول قيد الإنشاء خطأ يبدو كخطأ في الشيفرة.",
+   "duration": 18.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-lambda-exercise-p04",
+   "kicker": "الأذونات",
+   "kicker_en": "Permissions",
+   "title": "الدور يحتاج الجدول لا الحساب",
+   "title_en": "The role needs the table, not the account",
+   "items": [
+    "أضف أذونات الجدول إلى دور الدالة",
+    "بأضيق نطاق ممكن",
+    "ثم ثبّت الحزمة وحدّث المعالج"
+   ],
+   "narration": "أضف إلى دور الدالة أذونات الجدول الذي تحتاجه وحدها، بأضيق نطاق ممكن، ثم ثبّت حزمة التطوير وحدّث المعالج ليقرأ ويكتب. وبعد كل خطوة نقطة تحقّق: أنشئ الجدول وتحقّق، ثم امنح الإذن وتحقّق، ثم اختبر العملية قبل أن تنتقل إلى التالية.",
+   "duration": 18.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--dynamodb-lambda-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "القسم التالي · حل تمرين بناء واجهة بيانات · الحل",
+   "url": "/book/kinney/aws/dynamodb-lambda-solution/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: حلّ التمرين كاملًا، أي واجهة البيانات على الجدول خطوة خطوة مع المخرجات المتوقّعة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/openclaw--lobster-workflows",
+ "book": "kinney",
+ "title": "Lobster Workflows (سير عمل Lobster)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "Lecture 7 of 16 (المحاضرة 7 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--lobster-workflows.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw--lobster-workflows-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "من يقرّر الخطوة",
+   "title_en": "Who decides each step",
+   "items": [
+    "الوكيل يقرّر كل خطوة",
+    "والنموذج يقرأ ويكرّر",
+    "وخط الأنابيب يقرّر مسبقًا"
+   ],
+   "narration": "حين يؤدّي وكيلك مهمة متعددة الخطوات من تلقاء نفسه، يقرّر النموذج كل خطوة: يستدعي أداة، ويقرأ النتيجة، ويكرّر. وخط الأنابيب يقلب ذلك: تكتب الخطوات مسبقًا فتُنفَّذ بالترتيب، ويبقى القرار عندك لا عند النموذج.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--lobster-workflows-p02",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "خطوات تُضمّ بأنبوب",
+   "title_en": "Steps joined by a pipe",
+   "items": [
+    "أصغر برنامج سطر واحد",
+    "والخطوات تُضمّ بأنبوب",
+    "والبيانات تتدفّق منظّمة"
+   ],
+   "narration": "أصغر برنامج خط أنابيب من سطر واحد: تُضمّ الخطوات بأنبوب، وتتدفّق البيانات بينها بصيغة منظّمة لا كنص يُقرأ بالعين. وهذا ما يجعل الخطوة التالية تستطيع أن تقرّر بلا نموذج، فالبيانات مفهومة آليًا.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--lobster-workflows-p03",
+   "kicker": "الموافقة",
+   "kicker_en": "Approval",
+   "title": "توقّف واسأل",
+   "title_en": "Stop and ask",
+   "items": [
+    "التشغيل يتوقّف عند الحاجة",
+    "ويعيد المطالبة والمعاينة",
+    "وأنت تجيب في المحادثة"
+   ],
+   "narration": "الوكيل لا يستدعي الأداة مباشرةً، بل يستخدم أداة تعطي الخطوات. وحين يتوقّف تشغيل لأخذ الموافقة، يستعيد الوكيل المطالبة والمعاينة ومعرّف الاستئناف وينقلها إليك في المحادثة، فتجيب فيتابع من حيث توقّف، أو يُلغى التشغيل ولا تُعاد استخدام الموافقة.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--lobster-workflows-p04",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "البيئة والمفاتيح",
+   "title_en": "The environment and its keys",
+   "items": [
+    "الخطوات تعمل ببيئة البوابة",
+    "وفيها مفاتيحها",
+    "فلا تمنحها ما لا تحتاجه"
+   ],
+   "narration": "ما ينبغي الحذر منه أن الخطوات تُشغَّل على مضيف البوابة ببيئة البوابة، وهذا يشمل أي مفاتيح فيها، والوثائق لا تقول إن خطوات طرف ثالث معزولة. فابدأ بمختبر صغير، وامنح الإضافة ما تحتاجه فقط، واختبر الرفض كما تختبر الموافقة، ثم ضعها على جدول زمني حين تصير مملّة وآمنة.",
+   "duration": 24.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw--lobster-workflows-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مهمة LLM",
+   "title_en": "LLM Task",
+   "title_px": 88,
+   "byline": "القسم التالي · مهمة LLM",
+   "url": "/book/kinney/openclaw/llm-task/",
+   "note": "OpenClaw — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى مهمة LLM.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

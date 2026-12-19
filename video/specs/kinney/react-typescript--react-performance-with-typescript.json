@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--react-performance-with-typescript",
+ "book": "kinney",
+ "title": "React Performance with TypeScript (أداء React مع TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--react-performance-with-typescript.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--react-performance-with-typescript-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "الأداء عقد في النوع",
+   "title_en": "Performance as a typed contract",
+   "items": [
+    "اجعل نيّة الأداء صريحة",
+    "لا ضمنية",
+    "فيعرف المكوّن ما يتوقّعه"
+   ],
+   "narration": "TypeScript ليس أداة لالتقاط الأخطاء فحسب، بل أداة لترميز عقود الأداء: تجعل نواياك في السرعة صريحة في الأنواع بدلًا من أن تكون ضمنية. وحين تصير النيّة مكتوبة، يعرف من يعدّل مكوّنك ما يجب أن يحافظ عليه.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--react-performance-with-typescript-p02",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "الأداء بالأمل",
+   "title_en": "Hoping for speed",
+   "items": [
+    "خصائص تُنشأ في كل تصيير",
+    "فتُبطل كل تذكير",
+    "وتظنّ أن التحسين يعمل"
+   ],
+   "narration": "السيناريو الشائع يبدو بريئًا: خاصية كائن تُنشأ داخل التصيير، فيصير مرجعها جديدًا كل مرة، فتفشل المقارنة ويُبطل التحسين بلا أن تشعر. والنتيجة أنك تظنّ أنك حسّنت، والحقيقة أن الشكل الذي مرّرته منع التحسين.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--react-performance-with-typescript-p03",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "أنواع تمنع الخطأ",
+   "title_en": "Types that prevent it",
+   "items": [
+    "نوع يطلب بيانات بسيطة",
+    "لا كائنًا يُنشأ",
+    "فيمنع إعادة الإنشاء"
+   ],
+   "narration": "الحل أن تكتب النوع بحيث يطلب بيانات بسيطة لا كائنًا يُبنى في كل تصيير: مرّر الحقول التي تحتاجها، أو مرّر مرجعًا ثابتًا. وبهذا لا يعود الخطأ مسألة انتباه، بل يصير شيئًا لا يسهل كتابته أصلًا.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--react-performance-with-typescript-p04",
+   "kicker": "القياس",
+   "kicker_en": "Measuring",
+   "title": "قِس قبل أن تعدّل",
+   "title_en": "Measure before you change",
+   "items": [
+    "اعرف أين يكلّف",
+    "ثم اختر التحسين",
+    "فلا تحسّن بلا دليل"
+   ],
+   "narration": "الخطوة التي تسبق كل هذا أن تقيس: اعرف أي مكوّن يكلّف وأي تغيير يظهر في القياس. فالأنواع تحمي التحسين من أن يُبطل، لكنها لا تقول لك أين تحتاجه، وتحسين بلا قياس غالبًا يضيف تعقيدًا بلا مكسب.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--react-performance-with-typescript-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الخُطّاف use وحدود Suspense: تحديد الأنواع",
+   "title_en": "The use Hook and Suspense Typing",
+   "title_px": 88,
+   "byline": "القسم التالي · الخُطّاف use وحدود Suspense: تحديد الأنواع",
+   "url": "/book/kinney/react-typescript/the-use-hook-and-suspense-typing/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الخُطّاف use وحدود Suspense: تحديد الأنواع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

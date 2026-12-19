@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--standalone-remotes",
+ "book": "kinney",
+ "title": "Standalone Remotes (الوحدات البعيدة المستقلة)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Standalone Remotes",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--standalone-remotes.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-standalone-remotes-p01",
+   "kicker": "الملاحظة",
+   "kicker_en": "The observation",
+   "title": "زيارة الوحدة مباشرة تعمل",
+   "title_en": "Visiting the remote directly works",
+   "items": [
+    "الوحدة البعيدة تعمل على منفذ مستقل",
+    "ويحمّلها المضيف في وقت التشغيل",
+    "لكن زيارتها مباشرة تُظهر تطبيقًا يعمل وحده"
+   ],
+   "narration": "في تمرين التركيب وقت التشغيل تعمل وحدة التحليلات البعيدة على منفذ مستقل ويحمّلها المضيف في وقت التشغيل. لكن إن زرت ذلك المنفذ مباشرة سترى لوحة التحليلات تعمل بذاتها بلا حاجة إلى مضيف: لها هيكل صفحتها، وبياناتها المُحاكاة، ونقطة دخولها. فهي تطبيق مستقل يكشف أيضًا وحدات للاتحاد.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-standalone-remotes-p02",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "أهم قرار لتجربة المطوّر",
+   "title_en": "The most important DX decision",
+   "items": [
+    "بلا استقلال تحتاج المضيف لكل تغيير",
+    "فتنتظر بناء غيره لترى أثر عملك",
+    "والاستقلال يقطع هذه السلسلة"
+   ],
+   "narration": "هذا ليس مصادفة بل أهم قرار لتجربة المطوّر في هذه المعمارية. فبلا استقلال تحتاج المضيف لترى أي تغيير: تشغّل تطبيقًا كاملًا آخر لتطوّر جزءًا صغيرًا، وتنتظر بناء فريق آخر حين ينكسر. والاستقلال يقطع السلسلة، فيصير تطوير الوحدة كتطوير تطبيق عادي، ويبقى الاتحاد للتركيب لا للتطوير.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-standalone-remotes-p03",
+   "kicker": "البيانات",
+   "kicker_en": "Mock data",
+   "title": "بيانات محاكاة حين لا خادم",
+   "title_en": "Mock data when there is no backend",
+   "code": "import { http, HttpResponse } from 'msw';\n\nexport const handlers = [\n  http.get('/api/analytics/metrics', () =>\n    HttpResponse.json({ totalUsers: 12847, activeUsers: 3291, conversionRate: 3.2 })\n  ),\n];",
+   "code_caption": "معالجات تُعيد بيانات ثابتة في التطوير",
+   "narration": "الوضع المستقل يحتاج بيانات، والحل بيانات محاكاة تُشغَّل في التطوير فقط: معالجات تعترض المسارات وتعيد بيانات ثابتة، ثم تُشغَّل في نقطة الدخول قبل تصيير التطبيق. والشرط أن تكون خلف فحص بيئة التطوير، وإلا شحنت بيانات وهمية إلى الإنتاج. وهذا الفحص سطر واحد يحمي من خطأ مكلف.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-standalone-remotes-p04",
+   "kicker": "الفجوة",
+   "kicker_en": "The gap",
+   "title": "ما ينقص الوحدة وحدها",
+   "title_en": "What the remote lacks alone",
+   "items": [
+    "لا مصادقة ولا سياق مستخدم",
+    "ولا شيء يخبرك أن ما تراه مطابق للإنتاج",
+    "فاعرف الفجوة ولا تتظاهر بأنها مغلقة"
+   ],
+   "narration": "الوحدة وحدها تنقصها أشياء يوفرها المضيف: المصادقة وسياق المستخدم وبعض الإعدادات. والفجوة الحقيقية أن ما تراه مستقلًّا ليس مطابقًا لما يراه المستخدم داخل المضيف. فاعرف الفجوة وقرّر: إما أن تتقبّلها إن لم تكن حرجة للواجهة التي تطوّرها، وإما أن تحاكيها. والتظاهر بأنها مغلقة هو ما يجعل الخطأ يظهر بعد التركيب.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-standalone-remotes-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الواجهات المصغّرة وقت البناء",
+   "title_en": "Build-Time Microfrontends",
+   "title_px": 88,
+   "byline": "القسم التالي · الواجهات المصغّرة وقت البناء",
+   "url": "/book/kinney/enterprise-ui/build-time-microfrontends/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الواجهات المصغّرة وقت البناء: الواجهات المصغّرة وقت البناء.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

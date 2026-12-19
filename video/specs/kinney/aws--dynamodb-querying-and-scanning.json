@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--dynamodb-querying-and-scanning",
+ "book": "kinney",
+ "title": "Querying and Scanning (الاستعلام والمسح الضوئي في DynamoDB)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Querying and Scanning",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--dynamodb-querying-and-scanning.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-dynamodb-querying-and-scanning-p01",
+   "kicker": "الحاجة",
+   "kicker_en": "The need",
+   "title": "قائمة لا عنصرًا",
+   "title_en": "A list, not an item",
+   "items": [
+    "قراءة عنصر واحد بمفتاحه لا تكفي تطبيقًا",
+    "فأنت تحتاج كل عناصر مستخدم",
+    "أو ما أُنشئ بعد تاريخ معيّن"
+   ],
+   "narration": "قراءة عنصر واحد بمفتاحه الأساسي لا تكفي تطبيق واجهة أمامية، فأنت تحتاج قائمة: أرني كل عناصر هذا المستخدم، أو ما أُنشئ بعد تاريخ معيّن. ولذلك أداتان لاسترجاع عناصر متعددة، تبدوان متشابهتين لكنهما مختلفتان جوهريًّا في طريقة عملهما وتكلفتهما ومتى تُستخدمان.",
+   "reveal_at": "auto",
+   "duration": 19.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-dynamodb-querying-and-scanning-p02",
+   "kicker": "الاستعلام",
+   "kicker_en": "Query",
+   "title": "قسم واحد مقروء بترتيبه",
+   "title_en": "One partition, read in order",
+   "items": [
+    "تحدّد مفتاح القسم وهو إلزامي",
+    "وتُصفّي اختياريًّا بمفتاح الفرز",
+    "فالخدمة تعرف أين تنظر بالضبط"
+   ],
+   "narration": "الاستعلام يسترجع العناصر من قسم واحد: تحدّد مفتاح القسم وهو إلزامي، وتُصفّي اختياريًّا بمفتاح الفرز، فتعثر الخدمة على القسم وتقرأ العناصر داخله وتعطيها مرتّبة مسبقًا حسب مفتاح الفرز. وهذا فعّال لأنها تعرف بالضبط أين تنظر، فلا تمسح الجدول بأكمله وإنما تقرأ العناصر المطابقة لشرط مفتاحك.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-dynamodb-querying-and-scanning-p03",
+   "kicker": "الشرط",
+   "kicker_en": "Condition",
+   "title": "شرط المفتاح هو المعامل الحاسم",
+   "title_en": "The key condition is what matters",
+   "code": "const result = await client.send(\n  new QueryCommand({\n    TableName: TABLE_NAME,\n    KeyConditionExpression: 'userId = :userId AND begins_with(itemId, :prefix)',\n    ExpressionAttributeValues: {\n      ':userId': 'user-123',\n      ':prefix': 'item-2026',\n    },\n  }),\n);",
+   "code_caption": "قيمة مفتاح القسم وبادئة مفتاح الفرز",
+   "narration": "شرط المفتاح هو المعامل الحاسم: يحدّد قيمة مفتاح القسم التي تريد الاستعلام عنها، ويقيّد مفتاح الفرز اختياريًّا. ويستخدم التعبير العناصر النائبة نفسها في بقية الأوامر، فالقيم المسبوقة بنقطتين تُعرَّف في كائن القيم. ويدعم مفتاح الفرز التطابق التام ومطابقة البادئة، وهما يكفيان لأكثر أسئلة القوائم شيوعًا.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-dynamodb-querying-and-scanning-p04",
+   "kicker": "المسح",
+   "kicker_en": "Scan",
+   "title": "قراءة الجدول كله ثم التصفية",
+   "title_en": "Read everything, then filter",
+   "items": [
+    "يقرأ كل الأقسام ثم يصفّي بعد القراءة",
+    "فالزمن والكلفة يدفعان مقابل ما لم تحتجه",
+    "ولا يصير مقبولًا إلا في حالات ضيقة"
+   ],
+   "narration": "المسح يقرأ الجدول بأكمله ثم يصفّي بعد القراءة، فالزمن وكلفة القراءة تدفعان مقابل عناصر لم تكن تحتاجها. وهو مقبول في حالات ضيقة كالتقارير الإدارية أو الترحيل أو جدول صغير، لا في مسار طلب مستخدم. والفرق بين الأداتين ليس تفصيلًا في الأداء بل في الفاتورة: كل ما تقرأه يُحسب، سواء أعادته التصفية أم لم تعده.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-dynamodb-querying-and-scanning-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ربط DynamoDB بـ Lambda",
+   "title_en": "Connecting DynamoDB to Lambda",
+   "title_px": 88,
+   "byline": "القسم التالي · ربط DynamoDB بـ Lambda",
+   "url": "/book/kinney/aws/connecting-dynamodb-to-lambda/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ربط الجدول بدالتك: ربط DynamoDB بـ Lambda.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

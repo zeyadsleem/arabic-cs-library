@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--creating-a-cloudfront-distribution",
+ "book": "kinney",
+ "title": "Creating a CloudFront Distribution (إنشاء توزيع CloudFront)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--creating-a-cloudfront-distribution.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--creating-a-cloudfront-distribution-p01",
+   "kicker": "ما هو التوزيع",
+   "kicker_en": "What a distribution is",
+   "title": "المورد الذي يقرّر كيف يُقدَّم المحتوى",
+   "title_en": "The resource that decides how content is served",
+   "items": [
+    "شبكة توصيل أمام حاويتك",
+    "تحدّد الأصل والسلوك والحدود",
+    "وتضبط كل تفصيل بيدك"
+   ],
+   "narration": "لديك حاوية تحتوي ملفات موقعك الثابت، وتحتاج إلى شبكة توصيل محتوى أمامها. وهذا يعني إنشاء توزيع: المورد الذي يحدّد كيف يُقدَّم محتواك للمستخدمين حول العالم. وعلى منصة أخرى يحدث هذا تلقائيًا عند الدفع، وعلى السحابة تضبطه صراحةً، والميزة أنك تتحكّم في كل تفصيل، والعيب أن التفاصيل كثيرة.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--creating-a-cloudfront-distribution-p02",
+   "kicker": "الأصل",
+   "kicker_en": "The origin",
+   "title": "نقطة النهاية الصحيحة لا الموقع",
+   "title_en": "The right endpoint, not the website one",
+   "items": [
+    "اختر نوع الأصل ثم نطاقه",
+    "واستخدم نقطة النهاية البرمجية لا موقع الويب",
+    "فالخطأ هنا يظهر لاحقًا لا الآن"
+   ],
+   "narration": "في خطوة الأصل تخبر الشبكة من أين تجلب محتواك: اختر التخزين كنوع الأصل ثم أدخل نطاق الحاوية. واستخدم نقطة النهاية البرمجية لا نقطة نهاية موقع الويب، فالثانية تُقدّم سلوكًا مختلفًا وتفشل معك في خطوات لاحقة بلا سبب ظاهر. وهذا من الأخطاء التي تظهر متأخرة، ولهذا تُكتب في الدليل.",
+   "duration": 21.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--creating-a-cloudfront-distribution-p03",
+   "kicker": "الأمان والشهادة",
+   "kicker_en": "Security and certificate",
+   "title": "التشفير أولًا ثم النطاق",
+   "title_en": "Encryption first, domain later",
+   "items": [
+    "مكّن الأمان في المعالج",
+    "واطلب شهادة في المنطقة الصحيحة",
+    "ولا تضف نطاقًا قبل أن تعمل"
+   ],
+   "narration": "مكّن الأمان في المعالج ليعمل الموقع على التشفير من أول يوم، واطلب شهادة في المنطقة التي يشترطها الموزّع. ولا تضف نطاقك المخصّص قبل أن يعمل التوزيع، فالخطوات التي تعمل واحدة واحدة أسهل في التصحيح من خمس خطوات جديدة مجتمعة.",
+   "duration": 17.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--creating-a-cloudfront-distribution-p04",
+   "kicker": "الأدنى القابل للتشغيل",
+   "kicker_en": "The minimum that runs",
+   "title": "خطأ مقصود في النهاية",
+   "title_en": "A deliberate error at the end",
+   "items": [
+    "هذا الدرس يبني الحدّ الأدنى",
+    "بلا تحكّم في الأصل ولا نطاق ولا شهادة",
+    "فترى رفضًا مقصودًا يمهّد للدرسين"
+   ],
+   "narration": "هذا الدرس يبني التوزيع الأدنى القابل للتشغيل: بلا تحكّم في الوصول إلى الأصل، ولا شهادة، ولا نطاق مخصّص. وسترى في المتصفح رفضًا، وهذا هو المقصود، فهو يمهّد للدرسين التاليين اللذين يضيفان التحكّم والشهادة والنطاق حتى يكتمل الشكل الإنتاجي.",
+   "duration": 17.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--creating-a-cloudfront-distribution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحكّم في الوصول إلى الأصل في S3",
+   "title_en": "Origin Access Control for S3",
+   "title_px": 88,
+   "byline": "القسم التالي · التحكّم في الوصول إلى الأصل في S3",
+   "url": "/book/kinney/aws/origin-access-control-for-s3/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: التحكّم في الوصول إلى الأصل في S3، وهو ما يحوّل الرفض المقصود إلى وصول آمن.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

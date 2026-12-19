@@ -1,0 +1,103 @@
+{
+ "id": "kinney/storybook--icon-gallery",
+ "book": "kinney",
+ "title": "Icon Gallery (معرض الأيقونات)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Icon Gallery",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--icon-gallery.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-icon-gallery-p01",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "أكبر عدد تحتاجه وأقلّ ما تدبّره",
+   "title_en": "As many as you need, as few as you can",
+   "items": [
+    "الأيقونات تتكاثر بلا حساب",
+    "وكل أيقونة زيادة وزن وقرار",
+    "فاختر ما تستخدمه فعلًا"
+   ],
+   "narration": "هناك الكثير من الأيقونات في العالم، لكنك عمومًا تريد أكبر عدد تحتاج إليه من الأيقونات وأقل عدد يمكنك تدبّره في تطبيقك أو نظام تصميمك. والقاعدة أن تُقرأ الأيقونة كقرار تصميمي لا كزينة، فكل واحدة تحتاج اسما ومعنى واتساقًا مع الباقي. والمعرض يساعدك على رؤية المجموعة كاملة فتكتشف التكرار والفجوات. والرؤية هنا أداة تقليص لا أداة إضافة.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-icon-gallery-p02",
+   "kicker": "المعرض",
+   "kicker_en": "The gallery",
+   "title": "كتلة جاهزة في ملف توثيق",
+   "title_en": "A ready-made block in a docs file",
+   "code": "import { Meta, Title, IconGallery, IconItem } from '@storybook/blocks';\nimport { icons, Icon } from './components/icon';\n\n<Meta title=\"Icons\" />\n\n<Title>Icons</Title>\n\n<IconGallery>\n  {icons.map((icon) => (\n    <IconItem key={icon} name={icon}>\n      <Icon type={icon} />\n    </IconItem>\n  ))}\n</IconGallery>",
+   "code_caption": "مرور على قائمة الأيقونات",
+   "narration": "ما يلزم لصنع معرض ليس بالكثير: استيراد الكتل من حزمة التوثيق، واستيراد قائمة الأيقونات والمكوّن، ثم كتلة معرض تمرّ على القائمة وتعرض كل أيقونة باسمها. والقاعدة أن تُشتق القائمة من المصدر نفسه الذي يستخدمه التطبيق، لأن قائمة مكتوبة يدويًا تنحرف بعد أسبوع. والاسم يظهر تحت الأيقونة فيسهل طلبها في المراجعة. والملف يبقى قصيرًا لأنه يقرأ لا يكتب.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-icon-gallery-p03",
+   "kicker": "الفائدة",
+   "kicker_en": "The payoff",
+   "title": "مرجع يتكلّم عنه الفريق",
+   "title_en": "A reference the team talks about",
+   "items": [
+    "المصمّم والمطوّر ينظران إلى القائمة نفسها",
+    "والاسم المشترك يمنع الالتباس",
+    "والنقص يظهر قبل التسليم"
+   ],
+   "narration": "الفائدة أن المصمّم والمطوّر ينظران إلى القائمة نفسها، فيتكلّمان بالأسماء لا بالأوصاف. وهذا يمنع الالتباس في الطلبات: بدل أن يُطلب شكل، يُطلب اسم موجود. والقاعدة أن يكون المعرض مرجعًا حيًّا يُفتح في المراجعة لا صفحة تُكتب مرة. والنقص يظهر قبل التسليم لا بعده. والقيمة الحقيقية في الاسم المشترك. والأسماء هنا تعمل عمل الواجهة بين الفريقين.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-icon-gallery-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "معرض لا يضمن الاتساق",
+   "title_en": "A gallery does not enforce consistency",
+   "items": [
+    "المعرض يعرض ولا يمنع",
+    "والاتساق يحتاج قواعد استخدام",
+    "فالأحجام والأوزان تُقرَّر خارجًا"
+   ],
+   "narration": "المعرض يعرض ولا يمنع: يمكن أن تكون كل أيقونة صحيحة وحدها ومختلفة عن جارتها في السماكة أو الحجم أو الزوايا. والقاعدة أن تُقرَّر قواعد الاستخدام خارج المعرض: حجم واحد للأيقونة في السياق الواحد، وسماكة موحّدة، وشبكة رسم مشتركة. والاتساق يحتاج مراجعة بصرية لا كتالوجًا. والمعرض يخدم القرار ولا يتخذه. والفرق بين العرض والضبط هو الفرق بين صفحة ونظام.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-icon-gallery-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة ضبط الخطوط",
+   "title_en": "Type Set",
+   "title_px": 88,
+   "byline": "القسم التالي · إضافة ضبط الخطوط",
+   "url": "/book/kinney/storybook/typeset/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إضافة ضبط الخطوط: إضافة ضبط الخطوط.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

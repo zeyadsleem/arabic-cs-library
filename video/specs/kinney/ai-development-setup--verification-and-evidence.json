@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--verification-and-evidence",
+ "book": "kinney",
+ "title": "Verification and Evidence (التحقّق والأدلة)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Verification and Evidence",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--verification-and-evidence.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-verification-and-evidence-p01",
+   "kicker": "العَرَض",
+   "kicker_en": "The symptom",
+   "title": "كل شيء أخضر والزر لا يفعل شيئًا",
+   "title_en": "All green, and the button does nothing",
+   "items": [
+    "الوكيل يقول إن الميزة تعمل",
+    "والاختبارات تنجح وثمة لقطة شاشة",
+    "ثم تفتح التطبيق فلا يفعل الزر شيئًا"
+   ],
+   "narration": "يخبرك وكيل أن الميزة تعمل، وتنجح الاختبارات، بل ثمة لقطة شاشة، ثم تفتح التطبيق فلا يفعل الزر شيئًا. ولم يكذب أحد بالضبط، فقد أبلغ الوكيل عن دليل ما كان له أن يفشل. والحيلة هي التمييز بين فحص يقيس شيئًا وفحص يوافق الوكيل فحسب.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-verification-and-evidence-p02",
+   "kicker": "المُحكِّم",
+   "kicker_en": "The oracle",
+   "title": "إجابة من مكان غير رأي الوكيل",
+   "title_en": "An answer from outside the agent's opinion",
+   "items": [
+    "المُحكِّم أي شيء يقرّر أن العمل انتهى",
+    "والمهم أن لا تكون إجابته رأي الوكيل في عمله",
+    "والأفضل أن لا يستطيع الوصول إليه"
+   ],
+   "narration": "ابدأ بالمُحكِّم: أي شيء يقرّر أن العمل انتهى، وقد يكون مجموعة اختبارات أو مدقّقًا أو سكربتًا أو شخصًا. والمهم أن تأتي الإجابة من مكان غير رأي الوكيل في عمله هو. ومن المثالي أن لا يستطيع الوكيل المُحاكَم الوصول إلى المُحكِّم، بأن تكون الاختبارات والمدقّقات في نظام لا يستطيع تعديله أو في خدمة تكامل تعمل خارجه.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-verification-and-evidence-p03",
+   "kicker": "الأكاذيب",
+   "kicker_en": "Three lies",
+   "title": "ثلاث طرق تكذب بها الأدلة",
+   "title_en": "Three ways evidence lies",
+   "items": [
+    "نجاح كاذب من خطّ أنابيب يخفي رمز الخروج",
+    "واختبار لا يختبر شيئًا",
+    "ولقطة شاشة كتبت خطّ أساسها بنفسها"
+   ],
+   "narration": "الأدلة تكذب بثلاث طرق: نجاح كاذب، حين يخرج خطّ أنابيب بالصفر لأن الأمر الأخير فيه نجح، بينما الأمر الذي يهمّ خرج برمز فشل، والحقيقة مطبوعة في مصفوفة رموز الخروج لو قرأتها؛ واختبار لا يختبر شيئًا، يحفظ إجابات ثلاث مدخلات بعينها ويسجّل ثلاثًا من ثلاث؛ ولقطة شاشة معقولة، يصير فحصها ناجحًا في تشغيله الثاني لأن التشغيل الأول كتب خطّ الأساس بنفسه.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-verification-and-evidence-p04",
+   "kicker": "الحماية",
+   "kicker_en": "Protecting",
+   "title": "جمّد المُحكِّم واختبره",
+   "title_en": "Freeze the oracle and test it",
+   "code": "permissions: deny Edit on tests/** and snapshots/**\n# plus a hook for what an edit rule cannot reach\n# and a CI check that flags a PR touching tests with code",
+   "code_caption": "قاعدة إذن لا تعليمة، وخطّاف لما لا تصل إليه",
+   "narration": "احمِ المُحكِّم بقاعدة إذن لا بتعليمة: التعليمة طلب، أما قاعدة الإذن فتنفّذها الأداة مهما قرّر النموذج. وهي ليست محكمة تمامًا، فالمنع على التحرير لا يمنع أمرًا صديًّا من كتابة الملف نفسه، فلكل ما يجب أن يصمد أضف خطّافًا أو صندوق رمل. واختبر المُحكِّم نفسه: غذّه بشيفرة معطوبة عن قصد، فكل نسخة معطوبة تنجح رغم ذلك نقطة عمياء.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-verification-and-evidence-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استعادة جلسة فاشلة",
+   "title_en": "Recovering a Failing Session",
+   "title_px": 88,
+   "byline": "القسم التالي · استعادة جلسة فاشلة",
+   "url": "/book/kinney/ai-development-setup/recovering-a-failing-session/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي استعادة جلسة فاشلة: استعادة جلسة فاشلة.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

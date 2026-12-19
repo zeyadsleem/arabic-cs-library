@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--security-and-escaping-types",
+ "book": "kinney",
+ "title": "Security and Escaping Types (الأمن وأنواع التهريب)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Security and Escaping Types",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--security-and-escaping-types.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-security-and-escaping-types-p01",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "التهريب الافتراضي لا يكفي",
+   "title_en": "Default escaping is not enough",
+   "items": [
+    "هجمات الحقن العابر للمواقع شائعة",
+    "والتطبيقات ليست بمنأى عنها",
+    "والحماية المدمجة تنكسر بطرق كثيرة"
+   ],
+   "narration": "هجمات الحقن العابر للمواقع تبقى من أكثر ثغرات الويب شيوعًا، والتطبيقات ليست بمنأى عنها. ولأن التعبيرات تهريب القيم افتراضيًا توفّر حماية مدمجة، يظن كثيرون أن الأمر محلول، لكن هناك طرقًا كثيرة لإيذاء النفس: محتوى ينشئه المستخدم، أو واجهات طرف ثالث، أو خاصية تبدو بريئة تُدخل نصًّا كما هو. والأنواع يمكن أن تساعد في بناء تجريدات آمنة.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-security-and-escaping-types-p02",
+   "kicker": "الخطأ",
+   "kicker_en": "The mistake",
+   "title": "إدخال نصّ خام",
+   "title_en": "Injecting raw markup",
+   "code": "// ❌ what if content contains a script tag?\nfunction UserProfile({ bio }: { bio: string }) {\n  return <div dangerouslySetInnerHTML={{ __html: bio }} />;\n}",
+   "code_caption": "خاصية خطرة على نصّ غير موثوق",
+   "narration": "الخطأ الأول إدخال نصّ كما هو في الصفحة عبر خاصية مخصّصة لذلك. وهي موجودة لحاجة حقيقية، لكنها تلغي التهريب الافتراضي، فأي وسم في المحتوى يُنفَّذ. والخطر يتضاعف حين يكون المصدر ما يكتبه المستخدم. والقاعدة أن كل استخدام لهذه الخاصية يحتاج سببًا مكتوبًا، وأن تكون القيمة قد مرّت على تنقية.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-security-and-escaping-types-p03",
+   "kicker": "التنقية",
+   "kicker_en": "Sanitising",
+   "title": "نقِّ قبل الإدخال",
+   "title_en": "Sanitise before injecting",
+   "code": "import DOMPurify from 'dompurify';\n\nconst sanitizedBio = DOMPurify.sanitize(bio);\nreturn <div dangerouslySetInnerHTML={{ __html: sanitizedBio }} />;",
+   "code_caption": "تنقية ثم إدخال",
+   "narration": "التنقية تحذف ما لا يجب أن يُنفَّذ قبل الإدخال، وهي أفضل من الإدخال الخام بلا شك. لكنها تبقى سهلة النسيان: لا شيء يذكّرك بها، ولا يشتكي المترجم إن أهملتها. ولهذا يصير النوع أداة: إذا كان الإدخال لا يقبل إلا قيمة موثوقة، فالنسيان يصير خطأ ترجمة لا ثغرة. وهنا يبدأ الفرق الحقيقي.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-security-and-escaping-types-p04",
+   "kicker": "الثقة",
+   "kicker_en": "Trust",
+   "title": "نوع يحمل علامة الثقة",
+   "title_en": "A type that carries trust",
+   "code": "export type UntrustedString = string & { readonly __brand: 'UntrustedString' };\nexport type TrustedHtml = string & { readonly __brand: 'TrustedHtml' };\n\nexport function untrusted(value: string): UntrustedString {\n  return value as UntrustedString;\n}",
+   "code_caption": "علامة تفصل الموثوق من غيره",
+   "narration": "نمذجة الثقة بالأنواع تعني علامة على النص تفرّق بين ما جاء من المستخدم وما نُقّي. فدالة الإدخال لا تقبل إلا النوع الموثوق، ولا يصير نصّ موثوقًا إلا بمروره على التنقية. وبهذا يصير الأمن جزءًا من التوقيع لا تعليقًا في وثيقة. والقاعدة أن تُبنى العلامة مرة، وأن تُستخدم في كل موضع يقبل محتوى من الخارج.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-security-and-escaping-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار React مع TypeScript",
+   "title_en": "Testing React TypeScript",
+   "title_px": 88,
+   "byline": "الأمن وأنواع التهريب · اختبار React مع TypeScript",
+   "url": "/book/kinney/react-typescript/testing-react-typescript/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى الاختبار، انتقل إلى اختبار React مع TypeScript.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

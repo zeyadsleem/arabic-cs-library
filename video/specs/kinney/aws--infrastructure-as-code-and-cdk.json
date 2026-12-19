@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--infrastructure-as-code-and-cdk",
+ "book": "kinney",
+ "title": "Infrastructure as Code: When to Reach for CDK (البنية التحتية كشيفرة: متى تلجأ إلى CDK)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--infrastructure-as-code-and-cdk.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--infrastructure-as-code-and-cdk-p01",
+   "kicker": "الوجع",
+   "kicker_en": "The pain",
+   "title": "ما لا تشعر به الآن",
+   "title_en": "The pain you do not feel yet",
+   "items": [
+    "مشروع واحد وحساب واحد",
+    "وكل شيء أُعدّ للتو",
+    "ومع النمو يظهر الوجع"
+   ],
+   "narration": "أمضيت الدورة تتنقّل في وحدات التحكم وتشغّل الأوامر: حاوية، وتوزيع، وواجهة، وأدوار. وقد لا تشعر بالوجع الآن، فلديك مشروع واحد وحساب واحد وكل شيء أُعدّ للتو. لكن فكّر مع النمو: مطوّر جديد لا يستطيع تكرار ما فعلته بيدك، ولا أحد يعرف ما تغيّر في الحساب إن لم يكن في المستودع.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--infrastructure-as-code-and-cdk-p02",
+   "kicker": "الأساس",
+   "kicker_en": "The foundation",
+   "title": "قالب يصف كل مورد",
+   "title_en": "A template that describes every resource",
+   "items": [
+    "تكتب قالبًا لا أوامر",
+    "فينشئ الموارد ويتتبّع حالتها",
+    "والتغيير يصير مرئيًا"
+   ],
+   "narration": "خدمة البنية كشيفرة الأصلية في AWS تعمل بقالب: تكتب قالبًا يصف كل مورد تريده، فتقرأه الخدمة وتنشئ الموارد وتتتبّع حالتها. فتصير البنية ملفًا في المستودع، ومرئية في المراجعة، وقابلة للتكرار في حساب آخر.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--infrastructure-as-code-and-cdk-p03",
+   "kicker": "الطبقات",
+   "kicker_en": "The layers",
+   "title": "ثلاثة مستويات من التجريد",
+   "title_en": "Three levels of abstraction",
+   "items": [
+    "القالب الخام أولها",
+    "وشيفرة حقيقية تولّده",
+    "وإطار للتطبيقات الكاملة"
+   ],
+   "narration": "فوق القالب الخام يأتي مولد يكتب شيفرة حقيقية بلغة تعرفها ويولّد منها قوالب، ثم إطار مبني عليه ومصمّم لتطبيقات كاملة الحزمة. والقاعدة أن كل طبقة تزيد الراحة وتنقص الشفافية، فمن لا يفهم القالب الخام يجد صعوبة في تصحيح ما تولّده الطبقات.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--infrastructure-as-code-and-cdk-p04",
+   "kicker": "القيمة",
+   "kicker_en": "The value",
+   "title": "الفهم هو ما ينتقل",
+   "title_en": "The understanding is what transfers",
+   "items": [
+    "هيّأت كل خدمة بيدك",
+    "ففهمت كيف تعمل",
+    "والفهم ينتقل بين الأدوات"
+   ],
+   "narration": "القيمة الحقيقية أنك الآن تفهم كيف تعمل كل خدمة لأنك هيّأتها بيدك. وهذا الفهم دائم وقابل للنقل، لا يهمّ إن استخدمت أداة أو أخرى بعده. والخطأ الذي يجب تجنّبه أن تقفز إلى التجريد قبل فهم الخدمات، فتحصل على سقالات سريعة وحدس بائس في التصحيح.",
+   "duration": 22.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--infrastructure-as-code-and-cdk-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التنظيف وإزالة كل شيء",
+   "title_en": "Cleanup and Teardown",
+   "title_px": 88,
+   "byline": "القسم التالي · التنظيف وإزالة كل شيء",
+   "url": "/book/kinney/aws/cleanup-and-teardown/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التنظيف وإزالة كل شيء.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

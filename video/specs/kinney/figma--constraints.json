@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--constraints",
+ "book": "kinney",
+ "title": "Constraints (القيود)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--constraints.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--constraints-p01",
+   "kicker": "المفهوم",
+   "kicker_en": "The concept",
+   "title": "كيف تتصرف الطبقة عند التغيير",
+   "title_en": "How a layer behaves when the frame changes",
+   "items": [
+    "القيود تحكم الطبقة داخل إطار",
+    "والافتراضي أعلى ويسار",
+    "ولا تظهر إلا داخل إطار"
+   ],
+   "narration": "القيود تحكّم في كيفية تصرّف الطبقات داخل إطار عند تغيّر حجمه. وافتراضيًا تُضبط قيود الطبقة على الأعلى واليسار، فإذا كبّرت الإطار إلى اليمين بقي العنصر في موضعه الأوّلي. ونصيحة عملية: لا تظهر القيود إلا عندما يكون الكائن داخل إطار، فإن لم تجدها فالكائن ليس في إطار.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--constraints-p02",
+   "kicker": "الإعداد",
+   "kicker_en": "Setting up",
+   "title": "أفقي ورأسي",
+   "title_en": "Horizontal and vertical",
+   "items": [
+    "اختر العنصر ثم اللوحة",
+    "وحدّد السلوك في المحورين",
+    "وحواف أو مركز أو تحجيم"
+   ],
+   "narration": "الإعداد ثلاث خطوات: حدّد العنصر داخل إطارك، وافتح لوحة القيود في تبويب التصميم، ثم اختر سلوكه أفقيًا ورأسيًا. والخيارات أن يبقى مثبّتًا على الحافة العلوية أو اليسرى، أو مرسوًّا على السفلية أو اليمنى، أو في الوسط، أو أن يتحجّم بالتناسب مع الإطار.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--constraints-p03",
+   "kicker": "التطبيقات",
+   "kicker_en": "Applications",
+   "title": "شريط جانبي وزرّ وشعار",
+   "title_en": "A sidebar, a button, a logo",
+   "items": [
+    "الشريط الجانبي يمتد مع الإطار",
+    "والزرّ يحافظ على حشوه",
+    "والشعار يتحجّم بلا تشوّه"
+   ],
+   "narration": "في التصميم المتجاوب لا تُقدَّر القيود بثمن: ضبط الشريط الجانبي على اليسار مع التحجيم يضمن تمدّده، وضبط نص الزرّ في الوسط مع حشو ثابت يحفظ اتّساقه، وضبط الشعار على التحجيم بالنسبة إلى أبعاده يحفظ نسبته بلا تشوّه. وكل ذلك بلا ضبط يدوي لكل حجم شاشة.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--constraints-p04",
+   "kicker": "الممارسة",
+   "kicker_en": "Practice",
+   "title": "إطارات متداخلة",
+   "title_en": "Nested frames",
+   "items": [
+    "إطارات داخل إطارات",
+    "وقيود على كل مستوى",
+    "ومعاينة فورية للاختبار"
+   ],
+   "narration": "للتصاميم المتجاوبة المعقّدة استخدم إطارات متداخلة وطبّق القيود داخل كل إطار لتحكّم دقيق في كل مكوّن. واختبر بالنماذج الأوّلية على أحجام شاشات مختلفة، فالملاحظة الفورية هي ما يضبط التصميم. ويمكنك الجمع بين القيود والتخطيط التلقائي، فالأخير يتولّى المسافات والتوزيع، والأولى تتولّى الموضع عند تغيّر الحجم.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--constraints-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "شبكات التخطيط",
+   "title_en": "Layout Grids",
+   "title_px": 88,
+   "byline": "القسم التالي · شبكات التخطيط",
+   "url": "/book/kinney/figma/layout-grids/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى شبكات التخطيط.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "kinney/full-stack-typescript--advanced-schema-design-with-zod",
+ "book": "kinney",
+ "title": "Advanced Schema Design with Zod (تصميم مخططات متقدّمة مع Zod)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Advanced Schema Design with Zod",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--advanced-schema-design-with-zod.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-advanced-schema-design-with-zod-p01",
+   "kicker": "التعاود",
+   "kicker_en": "Recursion",
+   "title": "مخطط يشير إلى نفسه",
+   "title_en": "A schema that refers to itself",
+   "code": "interface Category {\n  name: string;\n  subcategories?: Category[];\n}\n\nconst categorySchema: z.ZodSchema<Category> = z.lazy(() =>\n  z.object({\n    name: z.string(),\n    subcategories: z.array(categorySchema).optional(),\n  }),\n);",
+   "code_caption": "بنية شجرية بمخطط كسول",
+   "narration": "البنى الشجرية تحتاج مخططًا يشير إلى نفسه: تصنيف يحمل تصنيفات فرعية من نوعه. والتعريف المباشر يوقعك في اعتماد دائري عند تعريف المخطط. والحل أن تُغلّف التعريف بدالة كسولة، فيُبنى المخطط عند أول استخدام لا عند التعريف، ويستطيع أن يشير إلى نفسه بلا مشكلة. وهذا النمط يتكرّر في كل شجرة: تعليقات وأقسام ومسارات ملفات.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-advanced-schema-design-with-zod-p02",
+   "kicker": "المعالجة",
+   "kicker_en": "Preprocess",
+   "title": "هيّئ المدخل قبل التحقق",
+   "title_en": "Shape the input before checking",
+   "code": "const complexDataSchema = z.preprocess(\n  (input) => {\n    if (typeof input === 'string' && input.startsWith('{')) {\n      try {\n        return JSON.parse(input);\n      } catch (e) {\n        return input;\n      }\n    }\n    return input;\n  },\n  z.union([z.object({ /* parsed */ }), z.string()]),\n);",
+   "code_caption": "نص قد يكون كائنًا فيُحلَّل",
+   "narration": "المعالجة المسبقة تعالج المدخل قبل التحقق: قد يصل ما يشبه الكائن نصًّا، فتحاول تحليله وتحويله إلى كائن، وإن فشل التحليل تُرجع النص كما هو ليتحقق منه مخطط النص. ثم يستقبل التحقق قيمة واحدة معروفة الشكل بدل حالتين. وهذا يبسّط المخطط ويجعل الأخطاء مفهومة، لكنه يجعل مسار التحقق أطول وأصعب تتبعًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-advanced-schema-design-with-zod-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "من المخطط إلى النوع",
+   "title_en": "From schema to type",
+   "items": [
+    "استنتج النوع من المخطط",
+    "فلا تكتب النوع مرتين",
+    "ويبقى الاثنان متوافقين"
+   ],
+   "narration": "من أقوى ما يعطيه هذا التعاون أن تستنتج نوع لغة البرمجة من المخطط نفسه بدل كتابته مرتين. فالمخطط يعرّف الشكل في وقت التشغيل، والنوع المستنتج يعرّفه في وقت الترجمة، وتغيير المخطط يغيّر النوع تلقائيًا. وبهذا لا يوجد تعريفان يمكن أن يختلفا، وهو أكثر ما يقع فيه من يكتب النوع بيده.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-advanced-schema-design-with-zod-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Boundaries",
+   "title": "ضمان عند حدود الدوال",
+   "title_en": "Safety at function boundaries",
+   "items": [
+    "استخدم النوع المستنتج في بصمات الدوال",
+    "فتُرفض القيم الناقصة عند الترجمة",
+    "وتُفحص عند التشغيل"
+   ],
+   "narration": "الفائدة الحقيقية تظهر عند حدود الدوال: تستخدم النوع المستنتج في بصمة الدالة، فتصير القيمة الداخلة معروفة الشكل عند الترجمة، ومفحوصة عند التشغيل. والقيم الافتراضية التي يضعها المخطط تُملأ قبل أن تصل إلى الدالة، فلا تحتاج فحصًا داخلها. وبهذا يحمل المخطط العقد مرة واحدة بدل أن يعيده كل استدعاء.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-advanced-schema-design-with-zod-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار مخطط Zod",
+   "title_en": "Testing Zod Schema",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار مخطط Zod",
+   "url": "/book/kinney/full-stack-typescript/testing-zod-schema/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للاختبار على هذه المخططات، انتقل إلى اختبار مخطط Zod.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--building-a-compound-input",
+ "book": "kinney",
+ "title": "Building a Compound Input (بناء حقل إدخال مركّب)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--building-a-compound-input.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-a-compound-input-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "حقل بحث بسيط",
+   "title_en": "A simple search field",
+   "items": [
+    "تسمية وحقل",
+    "في بنية صغيرة",
+    "ثم نُنسّقها"
+   ],
+   "narration": "نبدأ ببنية بسيطة: تسمية وحقل إدخال للبحث. والبنية تأتي قبل التنسيق عن قصد، لأن الحقل الجيد يبدأ من عناصر صحيحة: تسمية مرتبطة به، ونوع إدخال مناسب، ونص إرشادي يقول ما يُكتب فيه.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-a-compound-input-p02",
+   "kicker": "المركّب",
+   "kicker_en": "Compound",
+   "title": "ما يعنيه المركّب",
+   "title_en": "What compound means",
+   "items": [
+    "عدة عناصر",
+    "تعمل كوحدة",
+    "فتُنسّق كقطعة واحدة"
+   ],
+   "narration": "الحقل المركّب عدة عناصر تعمل كوحدة: تسمية وحقل وأحيانًا أيقونة أو زر. والتنسيق يتبع هذا المعنى، فتصير القطعة تبدو واحدة في الحواف والحدود والحشو، وإلا بدت ثلاثة عناصر متجاورة لا حقلًا واحدًا.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-a-compound-input-p03",
+   "kicker": "التنسيق",
+   "kicker_en": "Styling",
+   "title": "الأصناف على الأب",
+   "title_en": "Classes on the parent",
+   "items": [
+    "وحّد الحدود على الغلاف",
+    "واجعل الداخل شفافًا",
+    "فلا حدود مزدوجة"
+   ],
+   "narration": "الطريقة العملية أن تضع الحدود والاستدارة على الغلاف، وتجعل العنصر الداخلي بلا حدود ولا استدارة. وبهذا تتجنّب الحدّ المزدوج والزوايا غير المتطابقة، وهي أول ما يظهر حين يُنسّق كل عنصر وحده.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--building-a-compound-input-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "حقل يُقرأ ويُستخدم",
+   "title_en": "A field you can read and use",
+   "items": [
+    "تسمية مرتبطة",
+    "وشكل موحّد",
+    "وحالة واضحة عند التركيز"
+   ],
+   "narration": "الأثر أن الحقل يُستخدم ويُقرأ: التسمية مرتبطة به فينطقها قارئ الشاشة، والشكل موحّد فيبدو قطعة واحدة، وحالة التركيز واضحة فيعرف المستخدم أين يكتب. وهذه الثلاثة هي ما يفصل حقلًا عن مستطيل بإطار.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--building-a-compound-input-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "صيغ خصائص البيانات",
+   "title_en": "Data Attribute Variants",
+   "title_px": 88,
+   "byline": "القسم التالي · صيغ خصائص البيانات",
+   "url": "/book/kinney/tailwind/data-attribute-variants/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى صيغ خصائص البيانات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--index",
+ "book": "kinney",
+ "title": "Enterprise UI (واجهات المؤسسات)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--index.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--index-p01",
+   "kicker": "الغرض",
+   "kicker_en": "The purpose",
+   "title": "توسيع تطبيق إلى ما بعده",
+   "title_en": "Scaling past one app",
+   "items": [
+    "لمهندسي واجهات ذوي خبرة",
+    "وتطبيق فريق واحد لم يعد يكفي",
+    "والتوسّع تنظيمي قبل تقني"
+   ],
+   "narration": "تعلّم هذه الدورة مهندسي الواجهة الأمامية من ذوي الخبرة كيفية توسيع التطبيقات إلى ما يتجاوز تطبيق فريق واحد. وحين يكبر المنتج تصير المشكلة تنظيمية قبل أن تكون تقنية: من يملك ماذا، وكيف تُنشر الأجزاء، وكيف تبقى متّسقة.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--index-p02",
+   "kicker": "ما تحتاجه",
+   "kicker_en": "What you need",
+   "title": "شيء واحد تقريبًا",
+   "title_en": "Almost one thing",
+   "items": [
+    "مدير حزم واحد",
+    "ومستودعا المشروع",
+    "وبقية الأدوات تعرفها"
+   ],
+   "narration": "باستثناء مستودعات المشروع، فالشيء الوحيد الذي تحتاج إلى تثبيته هو مدير الحزم الذي تعتمده الدورة. أما مستودعا المشروع فمذكوران في الصفحة، أحدهما للاتحاد والآخر للورشة، وكل التمارين اللاحقة تبني عليهما.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--index-p03",
+   "kicker": "المسار",
+   "kicker_en": "The path",
+   "title": "من الأنماط إلى النشر",
+   "title_en": "From patterns to delivery",
+   "items": [
+    "أنماط التركيب",
+    "والحوكمة والاختبار",
+    "ثم النشر والإطلاق"
+   ],
+   "narration": "مسار الدورة يبدأ بأنماط التركيب: وقت البناء ووقت التشغيل، ثم الحوكمة والاختبار عبر الحدود، ثم النشر والإطلاق والمراقبة. وكل درس يبني على الذي قبله، فالتمرين الأخير يفترض أنك جرّبت الأدوات في التمارين السابقة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--index-p04",
+   "kicker": "كيف تقرأها",
+   "kicker_en": "How to read it",
+   "title": "جرّب بيدك",
+   "title_en": "Try it by hand",
+   "items": [
+    "كل درس مع تمرين",
+    "وفرع حل عند التعثّر",
+    "والمقارنة أنفع من النسخ"
+   ],
+   "narration": "كل درس هنا مصحوب بتمرين في الورشة، والطريقة التي تثبت الفهم أن تجرّب بيدك ثم تقارن بالحل، لا أن تنسخ الحل أولًا. وحين تتعثّر، فالفروع المكتملة موجودة لتقارن بها، والفرق بين حالتك والحالة المكتملة هو الدرس الحقيقي.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأنظمة الأحادية والواجهات المصغّرة والمستودعات الأحادية والمقايضات الحقيقية",
+   "title_en": "Monoliths, Microfrontends, Monorepos, and the Real Tradeoffs",
+   "title_px": 88,
+   "byline": "الفيديو الرابع · الأنظمة الأحادية والواجهات المصغّرة",
+   "url": "/book/kinney/enterprise-ui/monoliths-microfrontends-and-monorepos/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الأنظمة الأحادية والواجهات المصغّرة والمستودعات الأحادية والمقايضات الحقيقية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--edge-compute-comparison",
+ "book": "kinney",
+ "title": "Edge Compute: Lambda@Edge vs. CloudFront Functions (الحوسبة على الحافة: Lambda@Edge مقابل CloudFront Functions)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Edge Compute: Lambda@Edge vs. CloudFront Functions",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--edge-compute-comparison.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-edge-compute-comparison-p01",
+   "kicker": "المشكلات",
+   "kicker_en": "The problems",
+   "title": "ما ينتمي إلى الحافة",
+   "title_en": "What belongs at the edge",
+   "items": [
+    "اختبار A/B على قسم من الصفحة الرئيسية",
+    "وإعادة توجيه رابط حملة متقاعدة قبل الأصل",
+    "وترويسة أمان في كل مكان"
+   ],
+   "narration": "صار تطبيقك مباشرًا، فبدأت المتطلبات الغريبة تظهر: فريق التسويق يريد اختبارًا على القسم الرئيسي من الصفحة الرئيسية، وأنت تريد إعادة توجيه رابط حملة متقاعدة قبل أن يصل إلى أصلك إطلاقًا، وفريق الأمن يريد ترويسة في كل مكان. هذه ليست مشكلات من نوع شغّل خلفية كاملة، بل مشكلات الحافة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-edge-compute-comparison-p02",
+   "kicker": "الموضع",
+   "kicker_en": "Placement",
+   "title": "أربعة أحداث وأداتان",
+   "title_en": "Four events, two tools",
+   "items": [
+    "طلب المشاهد واستجابته",
+    "وطلب الأصل واستجابته",
+    "ودوال الحافة تعمل على بعضها لا كلها"
+   ],
+   "narration": "في دورة حياة الطلب أربعة مواضع: طلب المشاهد، ثم الذاكرة المؤقتة، ثم طلب الأصل، ثم استجابة الأصل، ثم استجابة المشاهد. ودوال الحافة القصيرة تعمل على طرفي الرحلة عند المشاهد فقط، أما النسخة الأثقل فتستطيع أن تعمل على المواضع الأربعة كلها. وموضع العمل يحدّد أي أداة تستطيع أن تستخدمها أصلًا.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-edge-compute-comparison-p03",
+   "kicker": "المقايضة",
+   "kicker_en": "The trade-off",
+   "title": "وقت تشغيل مقابل زمن استجابة",
+   "title_en": "Runtime against latency",
+   "items": [
+    "النسخة الخفيفة تبدأ فورًا بقيود ضيقة",
+    "والثقيلة تمنح وقتًا كاملًا وقدرة أكبر",
+    "والتسعير يختلف معهما"
+   ],
+   "narration": "الأداتان تحلّان مشكلات متداخلة لكنهما غير قابلتين للتبادل: فوقت التشغيل وحدود التنفيذ والتسعير مختلفة بما يكفي لأن يجعل الاختيار الخاطئ يهدر المال أو يمنعك من فعل ما تحتاجه. والفرق يشبه الفرق بين دالة تعمل فورًا على الحافة بقيود ضيقة ودالة كاملة بقدرة أكبر وزمن استجابة أطول، وقد أجرى المزوّد المقايضة نفسها بأسماء مختلفة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-edge-compute-comparison-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "اختر بالأرقام لا بالشعور",
+   "title_en": "Choose by the numbers",
+   "items": [
+    "ابدأ من الحاجة: ترويسة أم تحويل أم منطق",
+    "ثم من الحدود التي تسمح بها الأداة",
+    "واختبر الدالة قبل ربطها بالتوزيع"
+   ],
+   "narration": "ابدأ من الحاجة: ترويسة تُضاف أو رابط يُعاد توجيهه أو منطق يحتاج وقتًا وذاكرة أكبر. ثم انظر في حدود كل أداة من حيث وقت التنفيذ وحجم الشيفرة والاعتمادات المتاحة، فبعض الحاجات لا تدخل في الأداة الخفيفة أصلًا. ثم اختبر الدالة قبل ربطها بالتوزيع، لأن الخطأ على الحافة يظهر لكل مستخدم في كل موقع.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-edge-compute-comparison-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كتابة دالة CloudFront",
+   "title_en": "Writing a CloudFront Function",
+   "title_px": 88,
+   "byline": "القسم التالي · كتابة دالة CloudFront",
+   "url": "/book/kinney/aws/writing-a-cloudfront-function/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي كتابة أول دالة على الحافة: كتابة دالة CloudFront.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--hooks-in-practice",
+ "book": "kinney",
+ "title": "Hooks in Practice (الخطّافات عمليًا)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Hooks in Practice",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--hooks-in-practice.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-hooks-in-practice-p01",
+   "kicker": "الفجوة",
+   "kicker_en": "The gap",
+   "title": "ينجح هنا ويفشل هناك",
+   "title_en": "Works here, fails there",
+   "items": [
+    "خطّاف يعمل في طرفيتك",
+    "ويفشل داخل وكيل فرعي أو بنمط صلاحيات آخر",
+    "أو بعد ترقية المنصة أو على مدخل لم تجرّبه"
+   ],
+   "narration": "قد ينجح خطّاف في طرفيتك ومع ذلك يفشل حيث يهمّ الأمر: داخل وكيل فرعي، أو في نمط صلاحيات مختلف، أو بعد ترقية المنصّة، أو على المدخل الوحيد الذي لم تجرّبه. وهذا الدرس يفترض أنك قرأت آليات الخطّافات وقواعد كتابتها، وهو عن الفرق بين ما يعمل عندك وما يعمل في التشغيل الحقيقي.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-hooks-in-practice-p02",
+   "kicker": "الوكلاء",
+   "kicker_en": "Subagents",
+   "title": "الخطّافات داخل الوكلاء الفرعيين",
+   "title_en": "Hooks inside subagents",
+   "items": [
+    "خطّافات الإعدادات تُطلق هناك أيضًا",
+    "ولا يحجب فيها إلا الحجب الصريح",
+    "وخطّافات الترويسة لا تعيش إلا ما دام الوكيل"
+   ],
+   "narration": "خطّافات الإعدادات تُطلق داخل الوكلاء الفرعيين أيضًا، ولا يحجب هناك إلا الخروج برمز الحجب أو قرار صريح، فخطّاف يخرج برمز خطأ عادي لا يحجب أبدًا. أما خطّافات الترويسة فمقصورة على الوكيل: لا تعيش إلا ما دام يعمل، ويتحوّل حدث التوقّف عندها إلى حدث خاص بالوكيل الفرعي. ووكلاء الإضافات يهجرونها كليًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-hooks-in-practice-p03",
+   "kicker": "الفرض",
+   "kicker_en": "Enforcement",
+   "title": "أنظف طريقة لفرض شكل التقرير",
+   "title_en": "The cleanest way to enforce a report shape",
+   "items": [
+    "حدث بدء الوكيل لا يستطيع الحجب",
+    "لكنه يستطيع حقن سياق قبل أول طلب",
+    "وحدث توقّفه يستطيع الحجب مع سبب"
+   ],
+   "narration": "حدث بدء الوكيل الفرعي لا يستطيع الحجب، لكنه يستطيع حقن نصّ إضافي في المحادثة قبل أول طلب للوكيل، وهو ما يوجّه العمل قبل أن يبدأ. وحدث توقّفه يستطيع الحجب مع سبب، وهذا يُبقي العامل نفسه مستمرًّا، فهو أنظف طريقة لفرض شكل تقرير. وانتبه إلى أن معرّف الجلسة ومسار النصّ يخصّان الأب، فاستخدم معرّف الوكيل لكشف الوكيل الفرعي.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-hooks-in-practice-p04",
+   "kicker": "الاختبار",
+   "kicker_en": "Testing",
+   "title": "اختبر المدخلات الغريبة",
+   "title_en": "Test the inputs you did not try",
+   "items": [
+    "اختبر كل نمط صلاحيات تستخدمه",
+    "وكل حدث وكل مدخل غريب",
+    "فالخطّاف الذي لم يُختبر خارج طرفيتك غير مثبت"
+   ],
+   "narration": "الاختبار هو الفرق: اختبر الخطّاف في كل نمط صلاحيات تستخدمه، وفي وكيل فرعي، وعلى المدخل الغريب الذي لم تجرّبه. فالخطّاف الذي لم يُختبر خارج طرفيتك ليس مثبتًا، وإنما يعمل في الحالة التي كتبته فيها. والخطّاف الفاشل أسوأ من غيابه لأنه يعمل تلقائيًّا ولا يلاحظ أحد حتى يقع الضرر.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-hooks-in-practice-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سيَرات العمل الديناميكية",
+   "title_en": "Dynamic Workflows",
+   "title_px": 88,
+   "byline": "القسم التالي · سيَرات العمل الديناميكية",
+   "url": "/book/kinney/ai-development-setup/dynamic-workflows/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي سيَرات العمل الديناميكية: سيَرات العمل الديناميكية.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/testing--you-dont-need-perfect-code-coverage",
+ "book": "kinney",
+ "title": "Why You Don't Need 100% Code Coverage (لماذا لا تحتاج إلى تغطية شيفرة كاملة 100%)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Why You Don't Need 100% Code Coverage",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--you-dont-need-perfect-code-coverage.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-you-dont-need-perfect-code-coverage-p01",
+   "kicker": "الوعد",
+   "kicker_en": "The promise",
+   "title": "مئة بالمئة تعني حصنًا",
+   "title_en": "A hundred percent means a fortress",
+   "items": [
+    "التغطية تغوينا بفكرة الكمال",
+    "وتعلّق وعدًا بالصحة التامة",
+    "لكن الوعد غير صحيح"
+   ],
+   "narration": "تغطية الشيفرة مقياس يغوي بفكرة الكمال: يعلّق وعدًا بأن البرمجيات ستكون حصنًا منيعًا لو بلغنا مئة بالمئة. وهذا غير صحيح، كما أمور كثيرة في التطوير. فالتغطية أداة لا هدف، وجعلها هدفًا قد يؤدي إلى قرارات مشكوك فيها تجعل الحال أسوأ. والقاعدة أن تعرف ما يقيسه المقياس قبل أن تطارده.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-you-dont-need-perfect-code-coverage-p02",
+   "kicker": "المعنى",
+   "kicker_en": "The meaning",
+   "title": "ما تخبرك به فعلًا",
+   "title_en": "What it actually tells you",
+   "items": [
+    "تغطية الأسطر والدوال والفروع",
+    "تقول ما شُغِّل لا ما تُحقّق منه",
+    "ولا تقول إن السلوك صحيح"
+   ],
+   "narration": "التغطية ثلاثة أرقام: أسطر شُغّلت، ودوال نُوديت، وفروع اختُبرت. وكلها تقول ما شُغِّل، لا ما تُحقّق منه. فسطر يُنفَّذ بلا توقّع عليه يعدّ مغطّى وهو غير مفحوص. والقاعدة أن تُقرأ التغطية كإشارة إلى ما لم يُلمس، لا كدليل على الجودة. والفرق بين الاثنين هو الفرق بين خريطة وضمان.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-you-dont-need-perfect-code-coverage-p03",
+   "kicker": "المطاردة",
+   "kicker_en": "The chase",
+   "title": "اختبارات لا تفحص شيئًا",
+   "title_en": "Tests that check nothing",
+   "code": "it('loads with no errors', () => {\n  expect(true).toBe(true);\n});",
+   "code_caption": "توقّع صحيح دائمًا",
+   "narration": "مطاردة المئة تُنتج اختبارات لا تفحص شيئًا: توقّع على قيمة ثابتة يمرّ دائمًا ويرفع الرقم بلا فائدة. والأسوأ أن هذه الاختبارات تُشغل وقتًا في كل تشغيل. والقاعدة أن يكون كل اختبار قادرًا على الفشل: إن لم يمكن أن يفشل فلا يقيس شيئًا. والاختبار الذي لا يمكن أن يفشل ضجيج لا تغطية.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-you-dont-need-perfect-code-coverage-p04",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "غطِّ ما يهمّ بعمق",
+   "title_en": "Cover what matters, deeply",
+   "items": [
+    "أعطِ الأولوية للمسارات الحرجة",
+    "واختبر سيناريوهات واقعية",
+    "واكتب اختبارات قابلة للصيانة"
+   ],
+   "narration": "البديل أن تُغطّى المسارات الحرجة أولًا، وتُختبر سيناريوهات واقعية، وتُكتب اختبارات ذات معنى وقابلة للصيانة. وبهذا يقيس المقياس شيئًا لأن ما تحته يستحق. والقاعدة أن تكون التغطية نتيجة لا هدفًا: تأتي من اختبارات جيدة، لا من اختبارات كُتبت لأجلها. ومن يعكس الترتيب يحصل على رقم عالٍ وثقة منخفضة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-you-dont-need-perfect-code-coverage-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Visual Studio Code: محرّر الشيفرة",
+   "title_en": "Visual Studio Code",
+   "title_px": 88,
+   "byline": "القسم التالي · Visual Studio Code: محرّر الشيفرة",
+   "url": "/book/kinney/visual-studio-code/index/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "إلى كتاب آخر: Visual Studio Code: محرّر الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

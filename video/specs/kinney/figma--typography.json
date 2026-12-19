@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--typography",
+ "book": "kinney",
+ "title": "Typography (التصميم الطباعي)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--typography.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--typography-p01",
+   "kicker": "القيود",
+   "kicker_en": "The limits",
+   "title": "خصائص النص والمتغيّرات",
+   "title_en": "Text properties and variables",
+   "items": [
+    "المتغيّرات ما زالت تجريبية",
+    "وخصائص النص لا تدعمها",
+    "فاعرف الحد قبل أن تعتمد عليه"
+   ],
+   "narration": "قبل أن تبني نظام طباعة على المتغيّرات، اعرف حدًّا مهمًا: خصائص النص لا تدعم المتغيّرات حاليًا، والمتغيّرات نفسها ما زالت في المرحلة التجريبية في الأداة وقت كتابة الدرس. فابنِ نظامك على أنماط النص، لا على ما قد يتغيّر.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--typography-p02",
+   "kicker": "الأنماط",
+   "kicker_en": "The styles",
+   "title": "اعرض وحرّر",
+   "title_en": "View and edit",
+   "items": [
+    "انقر مساحة العمل لا الطبقة",
+    "ثم الشريط الجانبي الأيمن",
+    "فتظهر الأنماط وتُنظَّم"
+   ],
+   "narration": "لعرض أنماط النص وتحريرها وتنظيمها، انقر على مساحة العمل نفسها لا على إحدى طبقاتك، ثم انظر في الشريط الجانبي الأيمن: هناك تجد الأنماط، وتنظّمها في مجموعات، وتحرّر نمطًا واحدًا فيتبع كل ما يستخدمه.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--typography-p03",
+   "kicker": "التوليد",
+   "kicker_en": "Generating",
+   "title": "إضافة تولّد السلّم",
+   "title_en": "A plugin builds the scale",
+   "items": [
+    "إضافة Typescales",
+    "وإضافة Typescale",
+    "والفرق من أين تبدأ"
+   ],
+   "narration": "لأن بناء سلّم أحجام من الصفر عمل ممل، ثمة إضافات تولّده. إحداها تعطيك سلّمًا جاهزًا تختار منه، والأخرى تبدأ من نمط أساسي وتُجري الحسابات لتولّد بقية السلّم منه. والثانية أنسب حين يكون عندك حجم واحد واثق منه.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--typography-p04",
+   "kicker": "الجملة",
+   "kicker_en": "Bulk",
+   "title": "أنشئ الأنماط بالجملة",
+   "title_en": "Create styles in bulk",
+   "items": [
+    "إضافة Styler",
+    "تقرأ أسماء طبقاتك",
+    "فتصنع الأنماط منها"
+   ],
+   "narration": "مع وجود نوع من نظام الطباعة، تستطيع إضافة أن تنشئ الأنماط بالجملة: تقرأ أسماء طبقاتك وتصنع منها أنماطًا، فتنتقل من طبقات مسمّاة إلى نظام في خطوة واحدة. والشرط أن تكون أسماء طبقاتك نفسها منظّمة، فالإضافة تقرأ ما كتبته لا ما قصدته.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--typography-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتغيّرات",
+   "title_en": "Variables",
+   "title_px": 88,
+   "byline": "القسم التالي · المتغيّرات",
+   "url": "/book/kinney/figma/variables/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى المتغيّرات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/storybook--testing-components-with-storybook",
+ "book": "kinney",
+ "title": "Testing Components (اختبار المكوّنات)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--testing-components-with-storybook.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--testing-components-with-storybook-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "رابط يبدو زرًّا",
+   "title_en": "A link that looks like a button",
+   "items": [
+    "مكوّن متعدّد الأشكال",
+    "نوع للزر وآخر للرابط",
+    "وواحد يجمعهما"
+   ],
+   "narration": "في كل تطبيق تقريبًا فكرة أن الرابط قد يبدو زرًّا. والحل نمط مكوّن متعدّد الأشكال: نوع للزر يمنع خاصية الرابط، ونوع للرابط يطلبها، ونوع يجمعهما، فيصير تمرير خاصية واحدة هو ما يحدّد ما يُصيَّر.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--testing-components-with-storybook-p02",
+   "kicker": "المكوّن",
+   "kicker_en": "The component",
+   "title": "فرعان في دالة واحدة",
+   "title_en": "Two branches, one component",
+   "items": [
+    "إن وُجد الرابط",
+    "صيّر عنصر رابط",
+    "وإلا فزرًّا"
+   ],
+   "narration": "التعديل في المكوّن سطر واحد: إن وُجدت خاصية الرابط صيّر عنصر رابط بالأصناف نفسها، وإلا صيّر زرًّا. والمهم أن الأصناف تُحسب مرة واحدة قبل الفرع، فلا يتفرّق الشكل بين الحالتين.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--testing-components-with-storybook-p03",
+   "kicker": "الشرط",
+   "kicker_en": "The conditions",
+   "title": "شرطان للاختبار",
+   "title_en": "Two things to test",
+   "items": [
+    "بلا رابط يكون زرًّا",
+    "ومعه يكون رابطًا",
+    "فاكتب الشرطين في القصة"
+   ],
+   "narration": "الشرطان اللذان تريد حراستهما واضحان: بلا خاصية رابط يُصيَّر المكوّن زرًّا، ومعها يُصيَّر رابطًا. وهما شرطان سهلان في قصة واحدة، ومع ذلك هما بالضبط ما يُنسى عند تعديل المكوّن لاحقًا.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--testing-components-with-storybook-p04",
+   "kicker": "الربط",
+   "kicker_en": "Wiring",
+   "title": "دالة التشغيل تختبر",
+   "title_en": "A play function checks it",
+   "items": [
+    "قصة بدالة تشغيل",
+    "تسأل عن الدور",
+    "فترى ما صُيّر فعلًا"
+   ],
+   "narration": "هنا يظهر ما تفعله دوال التشغيل: تكتب في القصة دالة تسأل عن دور العنصر، فإن كان زرًّا وجدته زرًّا، وإن كان رابطًا وجدته رابطًا. فالقصة تختبر نيّتك بدلًا من أن تكتفي بعرضها، والاختبار يبقى مع المكوّن.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--testing-components-with-storybook-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعداد مشغّل اختبارات",
+   "title_en": "Setting Up a Test Runner",
+   "title_px": 88,
+   "byline": "القسم التالي · إعداد مشغّل اختبارات",
+   "url": "/book/kinney/storybook/test-runner/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى إعداد مشغّل اختبارات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

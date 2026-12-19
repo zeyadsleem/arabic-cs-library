@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--componenttype-hocs-render-props",
+ "book": "kinney",
+ "title": "ComponentType, HOCs, and Render Props (ComponentType والمكوّنات ذات الرتبة العليا وخصائص التصيير)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "ComponentType, HOCs, and Render Props",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--componenttype-hocs-render-props.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-componenttype-hocs-render-props-p01",
+   "kicker": "الخريطة",
+   "kicker_en": "The map",
+   "title": "صفحة توزّع الأدلة",
+   "title_en": "A page that routes the guides",
+   "code": "// this page is a signpost: HOCs on one side,\n// render props on the other, ComponentType underneath",
+   "code_caption": "دليل لكل نمط وربط بينها",
+   "narration": "هذه الصفحة أُعيد تنظيمها: قُسِّم المحتوى إلى أدلّة متخصّصة لزيادة التركيز والوضوح. فمن يريد المكوّنات ذات الرتبة العليا يُحال إلى دليلها، ومن يريد خصائص التصيير يُحال إلى دليله. وقيمة صفحة كهذه أنها خريطة: تعرف منها أي دليل يخصّك قبل أن تبدأ القراءة، بدل أن تقرأ كل شيء.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-componenttype-hocs-render-props-p02",
+   "kicker": "النوع",
+   "kicker_en": "The type",
+   "title": "ما يجمع الدالي والصنفي",
+   "title_en": "What unites function and class",
+   "code": "type ComponentType<P = {}> = ComponentClass<P> | FunctionComponent<P>;",
+   "code_caption": "اتحاد صنف ودالة",
+   "narration": "النوع الجامع للمكوّنات هو اتحاد بين المكوّن الصنفي والدالي. ووجود هذا النوع يعني أنك تستطيع أن تكتب دالة تقبل أي مكوّن منهما بلا أن تعرف أيّهما. وهذا هو الأساس الذي تُبنى عليه الأنماط الأخرى: حين تقبل أي مكوّن، تصير أدواتك صالحة للاثنين. وقيمته أنه يمنع تكرار الدالة مرتين لسبب شكل التعريف.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-componenttype-hocs-render-props-p03",
+   "kicker": "الرتبة",
+   "kicker_en": "HOCs",
+   "title": "حقن خصائص واستبعادها",
+   "title_en": "Injecting and omitting props",
+   "items": [
+    "دالة تأخذ مكوّنًا وتعيد آخر",
+    "تحقن خصائص وتمنع تمريرها",
+    "فتُبنى الأنواع باستبعاد ما حُقن"
+   ],
+   "narration": "المكوّن ذو الرتبة العليا يأخذ مكوّنًا ويعيد آخر، ويحقن فيه خصائص. والتحدّي في الأنواع أن ما يُحقن لا يجب أن يُطلب من المستخدم: فتبني النوع باستبعاد ما حُقن من الخصائص المطلوبة. ومن لا يستبعد يطلب من المستخدم ما ستملؤه الدالة، فيظهر خطأ في كل استخدام. والاستبعاد هو نصف الكتابة الصحيحة هنا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-componenttype-hocs-render-props-p04",
+   "kicker": "التصيير",
+   "kicker_en": "Render",
+   "title": "دالة تُمرَّر كخاصية",
+   "title_en": "A function passed as a prop",
+   "code": "// render props: children as a function\n// the child decides what to draw from the value",
+   "code_caption": "قيمة تُمرَّر إلى دالة",
+   "narration": "خصائص التصيير نمط آخر: تُمرَّر دالة كخاصية، وتستدعيها الداخلية بقيمة، فتقوم هي ببناء الواجهة. والفرق عن المكوّن ذي الرتبة العليا أن التركيب يقع في مكان الاستخدام لا في غلاف خارجي. وأنواعه تُكتب بوصف الدالة وما تُعيده. والبديل الحديث له عادة خطّاف مخصّص، وهو أنظف حين لا يكون التركيب نفسه هو المطلوب.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-componenttype-hocs-render-props-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط تحديد الأنواع للخصائص التزامنية",
+   "title_en": "Concurrent Features Typing Patterns",
+   "title_px": 88,
+   "byline": "القسم التالي · أنماط تحديد الأنواع للخصائص التزامنية",
+   "url": "/book/kinney/react-typescript/concurrent-features-typing-patterns/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى أنماط الأنواع في الخصائص التزامنية، انتقل إلى أنماط تحديد الأنواع للخصائص التزامنية.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

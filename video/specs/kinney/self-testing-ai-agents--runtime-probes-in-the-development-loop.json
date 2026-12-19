@@ -1,0 +1,106 @@
+{
+ "id": "kinney/self-testing-ai-agents--runtime-probes-in-the-development-loop",
+ "book": "kinney",
+ "title": "Runtime Probes in the Development Loop (مسابر وقت التشغيل داخل حلقة التطوير)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Lecture 11 of 16 (المحاضرة 11 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--runtime-probes-in-the-development-loop.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--runtime-probes-in-the-development-loop-p01",
+   "kicker": "المسألة",
+   "kicker_en": "The question",
+   "title": "ما بعد التثبيت",
+   "title_en": "After installation",
+   "items": [
+    "ثبّتت الأداة",
+    "فما الذي تفعله بها",
+    "هذا هو الدرس"
+   ],
+   "narration": "ثبّتت أداة تتيح للوكيل أن يفتح متصفحًا ويسأل عن الصفحة، ثم ماذا؟ الدرس عن ما تفعله فعلًا بأداة وقت تشغيل بعد أن تصبح بيد الوكيل، لأن التثبيت وحده لا يغيّر شيئًا في عملك.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--runtime-probes-in-the-development-loop-p02",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using it",
+   "title": "اسأل الصفحة",
+   "title_en": "Ask the page",
+   "items": [
+    "افتح الصفحة",
+    "واسأل عن عنصر",
+    "فيأتي الجواب من الواقع"
+   ],
+   "narration": "الاستخدام المفيد أن تسأل الصفحة عن شيء لا تعرفه: هل ظهر العنصر، وما نصّه، وهل الزر قابل للنقر. وبهذا يصير الوكيل قادرًا على التحقّق من حالته بدلًا من أن يبني على افتراض مما كتبه في الشيفرة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--runtime-probes-in-the-development-loop-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "حالة متغيّرة",
+   "title_en": "A moving target",
+   "items": [
+    "الصفحة تتغيّر",
+    "والجواب يخصّ لحظته",
+    "فلا تعتمد على جواب قديم"
+   ],
+   "narration": "الحدّ أن الصفحة تتغيّر، والجواب يخصّ اللحظة التي سُئل فيها. فمن بقي على جواب قديم بنى على حالة لم تعد موجودة، وهذا أشهر خطأ في هذا الباب: نتيجة صحيحة في وقتها تُستخدم بعد دقائق كأنها ما زالت صحيحة.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--runtime-probes-in-the-development-loop-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "حلقة أقصر",
+   "title_en": "A shorter loop",
+   "items": [
+    "تحقّق بلا كتابة اختبار",
+    "في أثناء العمل",
+    "فتقلّ الدورات"
+   ],
+   "narration": "الأثر أن الحلقة تقصر: تتحقّق في أثناء العمل بدلًا من أن تكتب اختبارًا كاملًا لكل سؤال صغير. وهذا لا يغني عن الاختبارات الدائمة، لكنه يقلّل الدورات التي كنت تقطعها لتتأكّد من شيء بسيط.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents--runtime-probes-in-the-development-loop-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كتابة غلاف MCP مخصّص",
+   "title_en": "Writing a Custom MCP Wrapper",
+   "title_px": 88,
+   "byline": "القسم التالي · كتابة غلاف MCP مخصّص",
+   "url": "/book/kinney/self-testing-ai-agents/writing-a-custom-mcp-wrapper/",
+   "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى كتابة غلاف MCP مخصّص.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

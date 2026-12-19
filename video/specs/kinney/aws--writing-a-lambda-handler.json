@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--writing-a-lambda-handler",
+ "book": "kinney",
+ "title": "Writing a Lambda Handler in TypeScript (كتابة معالج Lambda في TypeScript)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Writing a Lambda Handler in TypeScript",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--writing-a-lambda-handler.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-writing-a-lambda-handler-p01",
+   "kicker": "التوقيع",
+   "kicker_en": "The signature",
+   "title": "دالة غير متزامنة مُصدَّرة",
+   "title_en": "An exported async function",
+   "items": [
+    "المعالج دالة غير متزامنة بتوقيع محدّد",
+    "تستقبل حدثًا وتنفّذ عملًا وتعيد استجابة",
+    "والشكل قريب مما كتبته في إطار آخر"
+   ],
+   "narration": "المعالج هو مجرد دالة غير متزامنة مُصدَّرة بتوقيع محدّد: يستقبل حدثًا، وينفّذ بعض العمل، ويعيد استجابة. وإن سبق أن كتبت مسار واجهة في إطار عمل أو دالة بلا خادم على منصّة، فالشكل يكاد يكون متطابقًا. والفرق الحقيقي أن الحدث هنا يصل من بوابة واجهات برمجية، فتكون له بنية معروفة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-writing-a-lambda-handler-p02",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "استجابة بحالة وترويسة وجسم",
+   "title_en": "A status, a header, a body",
+   "code": "export const handler: APIGatewayProxyHandlerV2 = async (event) => {\n  return {\n    statusCode: 200,\n    headers: { 'Content-Type': 'application/json' },\n    body: JSON.stringify({ message: 'Hello from Lambda' }),\n  };\n};",
+   "code_caption": "أصغر معالج يعيد استجابة صحيحة",
+   "narration": "أصغر معالج يعيد استجابة صحيحة: رمز حالة، وترويسة نوع المحتوى، وجسم نصّي. ولاحظ أن الجسم نص لا كائن، فالبوابة تنقل النص كما هو. وإن نسيت الترويسة وصل الجسم إلى المتصفح بنوع خاطئ فلم يفهمه. وهذه التفاصيل الصغيرة هي أكثر ما يخطئ فيه من ينتقل من إطار يتولاها عنه.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-writing-a-lambda-handler-p03",
+   "kicker": "الحدث",
+   "kicker_en": "The event",
+   "title": "ما يصل إليك في الطلب",
+   "title_en": "What arrives with the request",
+   "items": [
+    "الطريقة والمسار في سياق الطلب",
+    "ومعاملات سلسلة الاستعلام في كائن مستقل",
+    "والجسم نص يحتاج تحليلًا"
+   ],
+   "narration": "كائن الحدث يحمل الطريقة والمسار داخل سياق الطلب، ومعاملات سلسلة الاستعلام في كائن مستقل، والجسم نصًّا يحتاج تحليلًا قبل أن تستخدمه. فاكتب الأنواع لهذا الكائن، وافترض أن أي حقل قد يكون غائبًا، لأن الطلب يأتي من العالم لا منك. والتحقّق من الحقول قبل استخدامها هو ما يمنع خطأً يظهر عند أول مستخدم غير متوقّع.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-writing-a-lambda-handler-p04",
+   "kicker": "الإعداد",
+   "kicker_en": "Setup",
+   "title": "أنواع لا حزمة برمجة",
+   "title_en": "Types, not the SDK",
+   "items": [
+    "أنشئ دليل المشروع وثبّت الأنواع",
+    "ولا تثبّت حزمة البرمجة السحابية",
+    "فوقت التشغيل يوفّرها مسبقًا"
+   ],
+   "narration": "إعداد المشروع بسيط: أنشئ دليل المشروع وثبّت الأنواع، وهي ما يوفّر تعريفات لكل مصدر حدث في الخدمة. ولا تثبّت حزمة البرمجة السحابية كتبعية، فوقت التشغيل يوفّرها مسبقًا، وإن ضمّنتها كبّرت الحزمة بلا فائدة. ثم اضبط مترجم الشيفرة ليخرج إلى مجلد واحد، واذكر ذلك المجلد في اسم المعالج عند النشر.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-writing-a-lambda-handler-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أدوار التنفيذ والأذونات",
+   "title_en": "Execution Roles and Permissions",
+   "title_px": 88,
+   "byline": "القسم التالي · أدوار التنفيذ والأذونات",
+   "url": "/book/kinney/aws/lambda-execution-roles-and-permissions/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي من يستطيع أن تفعل دالتك ما تفعله: أدوار التنفيذ والأذونات.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

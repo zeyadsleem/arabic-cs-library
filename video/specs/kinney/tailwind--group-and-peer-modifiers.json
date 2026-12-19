@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--group-and-peer-modifiers",
+ "book": "kinney",
+ "title": "Group and Peer Modifiers (معدِّلات group وpeer)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--group-and-peer-modifiers.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--group-and-peer-modifiers-p01",
+   "kicker": "الأدوات",
+   "kicker_en": "The tools",
+   "title": "حالة الأب وحالة الجار",
+   "title_en": "Parent state and sibling state",
+   "items": [
+    "مُعدِّل للأب",
+    "ومُعدِّل للجار",
+    "فتُنسّق بلا شيفرة"
+   ],
+   "narration": "هذان المُعدِّلان من أقوى ما تقدّمه المكتبة: أحدهما ينسّق العناصر الابنة عندما تتغيّر حالة الأب، والآخر ينسّق عنصرًا بحسب حالة جاره. وبهذا تصير تفاعلات كثيرة ممكنة بلا سطر CSS مخصّص.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--group-and-peer-modifiers-p02",
+   "kicker": "الأب",
+   "kicker_en": "The parent",
+   "title": "علّم الأب",
+   "title_en": "Mark the parent",
+   "items": [
+    "أضف الوسم للأب",
+    "واستخدمه على الأبناء",
+    "فيتغيّر الكل معًا"
+   ],
+   "narration": "الاستخدام يبدأ بتعليم الأب بوسم، ثم تُكتب الحالات على الأبناء بصيغة تعتمد عليه. وبهذا يتحرّك كل ما داخل البطاقة معًا حين تُحام فوقها: الصورة والنص والأيقونة، بلا أن تكرّر الحالة على كل عنصر.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--group-and-peer-modifiers-p03",
+   "kicker": "الجار",
+   "kicker_en": "The sibling",
+   "title": "الحالة تسبق",
+   "title_en": "State comes first",
+   "items": [
+    "يعمل على ما بعد العنصر",
+    "لا على ما قبله",
+    "فاعرف الترتيب"
+   ],
+   "narration": "مُعدِّل الجار يعمل على العنصر الذي يأتي بعد العنصر ذي الحالة، لا على ما قبله. وهذا الترتيب شرط لا تفصيل: من يضع العنصر في غير موضعه يجد القاعدة لا تعمل، ويظنّ أن الأداة لا تدعم ما يريد.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--group-and-peer-modifiers-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "تفاعل بلا شيفرة",
+   "title_en": "Interaction without a script",
+   "items": [
+    "حالات مركّبة",
+    "بأصناف فقط",
+    "فتُقرأ في موضعها"
+   ],
+   "narration": "الأثر أن حالات مركّبة تصير ممكنة بأصناف فقط: بطاقة تتفاعل، وحقل يغيّر شكل تسميته حين يُخطئ، وقائمة تتغيّر حين تُفتح. وكل ذلك مكتوب في موضعه، فيقرأه من يفتح الشيفرة بلا أن يبحث عن قاعدة في ملف آخر.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--group-and-peer-modifiers-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المحدِّدات الزائفة before",
+   "title_en": "Before & After Pseudo-Selectors",
+   "title_px": 88,
+   "byline": "القسم التالي · المحدِّدات الزائفة before",
+   "url": "/book/kinney/tailwind/before-and-after-pseudo-selectors/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى المحدِّدات الزائفة before وafter.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

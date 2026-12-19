@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--end-to-end-scratch-lab-api-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--end-to-end-scratch-lab-api-solution.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--end-to-end-scratch-lab-api-solution-p01",
+   "kicker": "لماذا ينجح",
+   "kicker_en": "Why this works",
+   "title": "لكل قطعة مهمة واحدة",
+   "title_en": "One job per piece",
+   "items": [
+    "جدول يخزّن البيانات",
+    "ومعالج يوجّه ويتحدّث",
+    "وإذن يمنح ما تحتاجه بالضبط"
+   ],
+   "narration": "لكل قطعة في هذا الحل مهمة واحدة: الجدول يخزّن البيانات، والمعالج يوجّه الطلبات ويتحدّث إلى الجدول، والبوابة تستقبل الطلبات وتمرّرها، ودور التنفيذ يمنح الأذونات التي تحتاجها الدالة بالضبط ولا شيء أكثر. وهذا الفصل هو ما يجعل كل خدمة قابلة للاستبدال دون تمزيق بقية الأجزاء.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--end-to-end-scratch-lab-api-solution-p02",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "سبع خطوات مرتبة",
+   "title_en": "Seven steps in order",
+   "items": [
+    "الجدول ثم السر ثم الإذن",
+    "ثم المعالج ثم المسارات",
+    "ثم اختبار دخان ثم ربط الواجهة"
+   ],
+   "narration": "الخطوات السبع مرتبة ترتيبًا لا يمكن عكسه: أنشئ الجدول وانتظر وجوده، ثم خزّن المفتاح السرّي، ثم اكتب سياسة دور التنفيذ، ثم المعالج، ثم مسارات البوابة، ثم اختبار دخان، ثم اربط الواجهة الأمامية. وكل خطوة تعتمد على ما قبلها، فالعجلة هنا تُنتج خطأً يبدو في مكان آخر.",
+   "duration": 20.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--end-to-end-scratch-lab-api-solution-p03",
+   "kicker": "السر",
+   "kicker_en": "The secret",
+   "title": "خارج الشيفرة وخارج البيئة",
+   "title_en": "Out of the code and out of the environment",
+   "items": [
+    "مخزن معاملات بسرّ مشفّر",
+    "تقرأه الدالة وقت التشغيل",
+    "فتستبدله بلا إعادة نشر"
+   ],
+   "narration": "يُخزَّن مفتاح الطرف الثالث في مخزن معاملات بوصفه سرًّا مشفّرًا، خارج الشيفرة وخارج متغيّرات البيئة معًا، وتقرأه الدالة وقت التشغيل. فإذا تغيّر المفتاح استبدلته في المخزن بلا إعادة نشر وبلا التزام صورة جديدة. والسرّ الذي يعيش في الشيفرة سرّ انتشر في كل نسخة من المستودع.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--end-to-end-scratch-lab-api-solution-p04",
+   "kicker": "الفصل",
+   "kicker_en": "Separation",
+   "title": "كل خدمة قابلة للاستبدال",
+   "title_en": "Every service is replaceable",
+   "items": [
+    "كل قطعة تعرف مهمتها وحدها",
+    "فتستبدل واحدة بلا تمزيق الباقي",
+    "واختبار الدخان يثبت أن السلسلة تعمل"
+   ],
+   "narration": "بعد أن تعمل السلسلة كاملة، اختبر اختبار دخان واحدًا يمشي من الواجهة إلى الجدول ويعود، فهو يثبت أن القطع موصولة لا أن كل قطعة صحيحة وحدها. وهذا الاختبار هو ما ستشغّله بعد كل تغيير، لأنه يكشف الوصلة التي انفصلت قبل أن يكشفها مستخدم.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--end-to-end-scratch-lab-api-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما الذي تفعله CloudWatch ولماذا تحتاج إليها",
+   "title_en": "What CloudWatch Does and Why You Need It",
+   "title_px": 88,
+   "byline": "القسم التالي · ما الذي تفعله CloudWatch ولماذا تحتاج إليها",
+   "url": "/book/kinney/aws/what-is-cloudwatch/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: ما الذي تفعله CloudWatch ولماذا تحتاج إليها، أي كيف ترى ما يفعله هذا كله بعد النشر.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

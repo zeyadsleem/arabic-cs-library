@@ -1,0 +1,119 @@
+{
+ "id": "kinney/full-stack-typescript--type-stripping",
+ "book": "kinney",
+ "title": "Type Stripping (نزع الأنواع)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Type Stripping",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--type-stripping.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-stripping-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "تشغيل بلا خطوة بناء",
+   "title_en": "Run without a build step",
+   "items": [
+    "البيئة تمحو صياغة الأنواع من الملف",
+    "وتنفّذ ما تبقّى كما هو",
+    "كأنك كتبته بيدك"
+   ],
+   "narration": "نزع الأنواع طريقة لتشغيل ملفات الشيفرة المكتوبة بالأنواع بلا خطوة بناء منفصلة: تمحو البيئة كل صياغة أنواع من الملف المصدر ثم تنفّذ ما تبقّى كأنه شيفرة عادية. وهو مثل زر تشغيل مباشر. والمقابل الذي يجب ألا تنساه أن هذا لا يفحص أنواعك أصلًا: الأنواع تُحذف قبل التنفيذ، فما لم تفحصها بأداة أخرى لا أحد يفحصها.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-stripping-p02",
+   "kicker": "الخريطة",
+   "kicker_en": "Source map",
+   "title": "حذف يبقي أرقام الأسطر",
+   "title_en": "Deleting while keeping line numbers",
+   "items": [
+    "تُستبدل صياغة الأنواع بمسافات",
+    "لا تُحذف حذفًا",
+    "فتظل الأسطر في مكانها"
+   ],
+   "narration": "من التفاصيل التي تصنع الفرق أن الصياغة تُستبدل بمسافات بيضاء لا تُحذف كليًا. فتبقى أرقام الأسطر كما هي، وتظل تتبّعات المكدّس تشير إلى الموضع الصحيح في مصدرك. وهذا مهم عند التصحيح: الخطأ يظهر على السطر الذي كتبته، لا على سطر أزاحه الحذف. وثمنه أن الملف المنفّذ يحمل فراغًا كثيرًا، وهو ثمن بلا أثر.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-stripping-p03",
+   "kicker": "التهيئة",
+   "kicker_en": "Config",
+   "title": "خيارات تسمح بالنزع",
+   "title_en": "Options that allow stripping",
+   "code": "{\n  \"compilerOptions\": {\n    \"target\": \"esnext\",\n    \"module\": \"nodenext\",\n    \"allowImportingTsExtensions\": true,\n    \"rewriteRelativeImportExtensions\": true,\n    \"verbatimModuleSyntax\": true,\n    \"erasableSyntaxOnly\": true\n  }\n}",
+   "code_caption": "خيارات تمنع ما لا يُنزع",
+   "narration": "التهيئة تختار الخيارات التي تسمح بالنزع: استيراد ملفات المصدر مباشرة، وإعادة كتابة امتداداتها في المخرجات، وفرض الاستيراد المخصّص للأنواع، والتحذير من الصياغة غير المدعومة. وهذا الأخير هو الأهم: يخبرك مبكرًا أنك استخدمت شيئًا لا يمكن محوه. فالملف الذي يعمل اليوم قد يفشل غدًا لأنك كتبت ما لا يُنزع.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-stripping-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "ما لا يُنزع",
+   "title_en": "What cannot be stripped",
+   "items": [
+    "لا تعدادات ولا خصائص وسائط ولا نطاقات أسماء",
+    "ولا صياغة الواجهات التفاعلية",
+    "وابقَ في الملفات العادية"
+   ],
+   "narration": "ما لا يُنزع بسيط ومعروف: التعدادات وخصائص الوسائط ونطاقات الأسماء، لأنها تُنتج شيفرة لا مجرد أنواع. وصياغة الواجهات التفاعلية غير مدعومة كذلك. والقاعدة أن تبقى داخل الحدود: ملفات عادية بامتدادها المعتاد، وصياغة يمكن محوها. ومن يعبر الحدّ يجد خطأً في وقت التشغيل مكان خطأ في الترجمة، وهو مقايضة سيئة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-stripping-p05",
+   "kicker": "الفحص",
+   "kicker_en": "Checking",
+   "title": "فحص الأنواع منفصلًا",
+   "title_en": "Type checking separately",
+   "items": [
+    "النزع لا يفحص شيئًا",
+    "فشغّل الفحص الساكن في خط آخر",
+    "ولا تخلط بين التنفيذ والتحقق"
+   ],
+   "narration": "القاعدة العملية أن تشغّل فحص الأنواع الساكن منفصلًا عن التنفيذ: النزع يشغّل شيفرتك، والفحص يحكم عليها، وهما خطوتان لا واحدة. والاستخدام الحسن أن تستفيد من السرعة في النمذجة السريعة والتصحيح، وتحتفظ بالفحص في التكامل المستمر. أما من يستغني عن الفحص لأنه يرى الشيفرة تعمل، فقد استبدل الضمان بأثر لا يشبهه.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-type-stripping-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أمان الأنواع مقابل التحقّق في وقت التشغيل",
+   "title_en": "Type Safety vs. Runtime Validation",
+   "title_px": 88,
+   "byline": "القسم التالي · أمان الأنواع مقابل التحقّق في وقت التشغيل",
+   "url": "/book/kinney/full-stack-typescript/type-safety-vs-runtime-validation/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للمقارنة بين أمان الأنواع والتحقق في وقت التشغيل، انتقل إلى أمان الأنواع مقابل التحقّق في وقت التشغيل.",
+   "reveal_at": "auto",
+   "duration": 9.9
+  }
+ ]
+}

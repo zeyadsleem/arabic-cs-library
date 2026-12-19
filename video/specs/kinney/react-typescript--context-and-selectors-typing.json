@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-typescript--context-and-selectors-typing",
+ "book": "kinney",
+ "title": "Context and Selectors Typing (أنواع Context والمحدِّدات)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Context and Selectors Typing",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--context-and-selectors-typing.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-context-and-selectors-typing-p01",
+   "kicker": "التشبيه",
+   "kicker_en": "The analogy",
+   "title": "سياق بلا أنواع",
+   "title_en": "A context without types",
+   "items": [
+    "أداة مفيدة لمشاركة البيانات",
+    "لكن بلا أنواع دقيقة تصير مصدر مفاجآت",
+    "وألمًا في التنقيح"
+   ],
+   "narration": "السياق أداة مفيدة لمشاركة البيانات عبر شجرة المكوّنات، لكنه بلا أنواع دقيقة يصير مصدر مفاجآت وقت التشغيل وألمًا في التنقيح. والأنواع هنا لا تمنع الأخطاء فقط، بل تعطي تجربة تطوير أفضل: تُظهر ما يوفّره السياق وما يتوقّعه. وهذا يغيّر طريقة استخدامه من تجربة وخطأ إلى قراءة وإكمال.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-context-and-selectors-typing-p02",
+   "kicker": "الأساس",
+   "kicker_en": "Basics",
+   "title": "نوع صريح وقيمة افتراضية",
+   "title_en": "An explicit type and a default",
+   "code": "interface UserContextType {\n  currentUser: User | null;\n  isLoading: boolean;\n  login: (email: string, password: string) => Promise<void>;\n  logout: () => void;\n}\n\nconst UserContext = createContext<UserContextType | undefined>(undefined);",
+   "code_caption": "نوع مكتوب وقيمة غائبة",
+   "narration": "النمط الأساسي أن تكتب نوع قيمة السياق صراحةً، وتنشئه بقيمة افتراضية غائبة. فالغياب في الافتراضي مقصود: يذكّرك أن أي استخدام خارج المزوّد خطأ. ومن يضع قيمة وهمية بدلًا من الغياب يخفي هذا الخطأ، فيعمل المكوّن على بيانات لا وجود لها. والقيمة الافتراضية هنا أداة كشف لا ملء.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-context-and-selectors-typing-p03",
+   "kicker": "الفصل",
+   "kicker_en": "Splitting",
+   "title": "حالة في سياق وإجراءات في آخر",
+   "title_en": "State in one context, actions in another",
+   "code": "interface TodoState { todos: Todo[]; filter: 'all' | 'active' | 'completed'; }\ninterface TodoActions {\n  addTodo: (text: string) => void;\n  toggleTodo: (id: string) => void;\n  setFilter: (filter: TodoState['filter']) => void;\n}",
+   "code_caption": "نوعان لنفس المزوّد",
+   "narration": "فصل الحالة عن الإجراءات في نوعين وسياقين يعطي ثلاث مزايا: المكوّنات التي تُطلق إجراءات فقط لا تُعاد تصييرها عند تغيّر الحالة؛ والقراءة تصير أوضح في ما هو حالة وما هو سلوك؛ والإجراءات تُختبر بمعزل عن المكوّنات. والقيمة الأساسية في المزية الأولى، والباقي مكسب يأتي معها.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-context-and-selectors-typing-p04",
+   "kicker": "المحدِّد",
+   "kicker_en": "Selector",
+   "title": "اشترك في جزء لا في الكل",
+   "title_en": "Subscribe to a slice, not the whole",
+   "code": "function UserProfile() {\n  const user = useAppState((state) => state.user);\n  const { setUser } = useAppActions();\n\n  if (!user) return <LoginPrompt />;\n  return <h1>Welcome, {user.name}!</h1>;\n}",
+   "code_caption": "مكوّن يُصيّر عند تغيّر جزئه",
+   "narration": "نمط المحدِّد يجعل المكوّن يشترك في جزء من الحالة لا في كلها: يقرأ المستخدم وحده، فلا يُصيّر عند تغيّر شيء آخر. وهذا يتطلّب مخزنًا يدعم الاشتراك ومقارنة النتيجة. والمكسب حقيقي في الحالات الكبيرة، والكلفة أنك تبني طبقة صغيرة. فاستخدمه حين تكبر الحالة، لا في سياق بسيط لا يحتاجه.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-context-and-selectors-typing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مساعدات createContext أكثر أمانًا",
+   "title_en": "Safer createContext Helpers",
+   "title_px": 88,
+   "byline": "القسم التالي · مساعدات createContext أكثر أمانًا",
+   "url": "/book/kinney/react-typescript/safer-createcontext-helpers/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "لمساعدات أكثر أمانًا لإنشاء السياق، انتقل إلى مساعدات createContext أكثر أمانًا.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

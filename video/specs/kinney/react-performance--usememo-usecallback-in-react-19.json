@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-performance--usememo-usecallback-in-react-19",
+ "book": "kinney",
+ "title": "useMemo and useCallback (استخدام useMemo وuseCallback)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "useMemo and useCallback",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--usememo-usecallback-in-react-19.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-usememo-usecallback-in-react-19-p01",
+   "kicker": "الكلمة",
+   "kicker_en": "The word",
+   "title": "تحسين لا سحر",
+   "title_en": "Optimisation, not magic",
+   "items": [
+    "خطّافان لتحسين الأداء",
+    "لا يجعلان التطبيق سريعًا بذاتهما",
+    "بل أداتان لاختناقات محددة"
+   ],
+   "narration": "هذان الخطّافان أداتا تحسين، والتركيز على كلمة التحسين: ليسا حلًّا سحريًا يجعل تطبيقك سريعًا، بل أداتان جراحيتان لاختناقات محددة. ومع تحسينات المصرّف في الإصدار الجديد يصير فهم متى تستخدمهما أكثر إلحاحًا وأقل تكرارًا. فالموضع الذي تحتاجهما فيه يضيق، وما يبقى يحتاج سببًا أوضح.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-usememo-usecallback-in-react-19-p02",
+   "kicker": "الحساب",
+   "kicker_en": "Computation",
+   "title": "احسب الغالي مرة",
+   "title_en": "Compute the expensive once",
+   "code": "const statistics = useMemo(() => {\n  const sorted = [...dataset].sort((a, b) => a - b);\n  const mean = dataset.reduce((sum, n) => sum + n, 0) / dataset.length;\n  const median = sorted[Math.floor(sorted.length / 2)];\n  return { mean, median };\n}, [dataset]);",
+   "code_caption": "فرز وحساب إحصائي",
+   "narration": "الخطّاف الأول يخزّن حسابًا مكلّفًا: فرز مجموعة كبيرة وحساب إحصاءات منها. والمكسب حقيقي لأن الحساب يُعاد في كل تصيير بلا هذا التخزين، والنتيجة لا تتغيّر إلا بتغيّر المدخل. والقاعدة أن يقاس الحساب قبل حفظه: إن كان رخيصًا فالتخزين كلفة، وإن كان غاليًا ومتكرّرًا فالتخزين مكسب.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-usememo-usecallback-in-react-19-p03",
+   "kicker": "التحويل",
+   "kicker_en": "Transform",
+   "title": "فلترة وترتيب متكرّران",
+   "title_en": "Repeated filtering and sorting",
+   "code": "const processedUsers = useMemo(() => {\n  return users\n    .filter((user) => matches(user, filters))\n    .sort(byName);\n}, [users, filters]);",
+   "code_caption": "قائمة معالَجة من مدخلين",
+   "narration": "الاستخدام الثاني تحويل قائمة: فلترة وترتيب يُعاد في كل تصيير بلا تخزين، والمدخلات اثنان فقط. وحفظ الناتج يجعل العمل يحدث عند تغيّر أحدهما لا عند كل تصيير. وهذا النمط شائع في الجداول والقوائم، وهو من الحالات القليلة التي يكون فيها التخزين واضح المكسب بلا قياس معقّد.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-usememo-usecallback-in-react-19-p04",
+   "kicker": "الثبات",
+   "kicker_en": "Stability",
+   "title": "كائن ثابت لطفل ثقيل",
+   "title_en": "A stable object for a heavy child",
+   "code": "const chartConfig = useMemo(() => ({\n  type: chartType,\n  colors: ['#ff6384', '#36a2eb', '#ffce56'],\n  animations: true,\n}), [chartType]);",
+   "code_caption": "تكوين يُمرَّر لمكوّن ثقيل",
+   "narration": "الخطّاف الثاني يحفظ هوية دالة أو كائن يُمرَّر إلى مكوّن ثقيل. فالكائن يُنشأ في كل تصيير بلا حفظ، فتتغيّر هويته ويُعاد تصيير الطفل. والحفظ هنا لا يوفّر حسابًا بل يوفّر تصييرًا، وهذا فرق مهم: القيمة الحقيقية في ما يستهلك الهوية، لا في الحساب نفسه. وإن لم يكن أحد يقرأ الهوية فالحفظ بلا مقابل.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-usememo-usecallback-in-react-19-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تجنّب الإفراط في حفظ النتائج",
+   "title_en": "Avoiding Over Memoization",
+   "title_px": 88,
+   "byline": "القسم التالي · تجنّب الإفراط في حفظ النتائج",
+   "url": "/book/kinney/react-performance/avoiding-over-memoization/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "لمعرفة أين يصير هذا الحفظ ضررًا، انتقل إلى تجنّب الإفراط في حفظ النتائج.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

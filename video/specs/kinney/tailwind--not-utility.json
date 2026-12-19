@@ -1,0 +1,103 @@
+{
+ "id": "kinney/tailwind--not-utility",
+ "book": "kinney",
+ "title": "not-* (المتغيّر not-*)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "not-*",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--not-utility.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-not-utility-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "نمط حين لا يتحقّق الشرط",
+   "title_en": "A style when the condition is false",
+   "items": [
+    "المتغيّر يطبّق الأنماط عند نفي شرط",
+    "فيقلّل الحاجة إلى افتراضي يُستبدل",
+    "والتنسيق يصير مباشرًا"
+   ],
+   "narration": "المتغيّر يطبّق الأنماط عندما يكون شرط ما غير صحيح، وهذا يبسّط التنسيق الشرطي ويقلّل الحاجة إلى أنماط افتراضية تُستبدل لاحقًا. والقاعدة أن يُقرأ النفي كحالة قائمة لا كغياب، لأن ما تراه في الحالة الطبيعية هو ما تكتبه صراحة. والنتيجة شيفرة تُقرأ بالاتجاه نفسه الذي تُفكَّر به. والاستبدال اللاحق يقلّ. والوضوح يزيد.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-not-utility-p02",
+   "kicker": "الاستخدام",
+   "kicker_en": "The usage",
+   "title": "نفي المرور والتركيز",
+   "title_en": "Negating hover and focus",
+   "code": "<button class=\"rounded bg-blue-500 px-4 py-2 text-white not-hover:opacity-80 hover:opacity-100\">\n  Hover me\n</button>\n\n<input class=\"rounded border px-3 py-2 not-focus:border-gray-200 focus:border-blue-400\" />",
+   "code_caption": "شفافية وحدّ في الحالتين",
+   "narration": "الاستخدام يضع نمط الحالة المنفيّة بجوار نمط الحالة الإيجابية، فتقرأ السطر كاملًا: شفافية أقلّ حين لا يمرّ المؤشّر، وكاملة حين يمرّ. والقاعدة أن تُكتب الحالتان معًا، لأن كتابة واحدة فقط تترك الأخرى للافتراضي وقد لا تعرفه. والحدّ يتغيّر بالطريقة نفسها عند التركيز. والنتيجة قراءة مباشرة. والتعديل يصير في موضع واحد. والتفصيل يقلّل الحيرة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-not-utility-p03",
+   "kicker": "التركيب",
+   "kicker_en": "Composition",
+   "title": "نفي مع حالة أخرى",
+   "title_en": "Negation with another state",
+   "items": [
+    "يمكن نفي شرط وإضافة شرط ثانٍ",
+    "فيُطبَّق النمط حين يتحقّق الاثنان",
+    "والتفصيل يُقرأ كجملة"
+   ],
+   "narration": "يمكن تركيب النفي مع حالة أخرى، فيُطبَّق النمط حين يكون العنصر غير معطّل ومع ذلك يمرّ عليه المؤشّر. والقاعدة أن يُقرأ التركيب من اليسار إلى اليمين كجملة واحدة، لأن الترتيب هو ما يحدّد المعنى. والتركيب يمنع كتابة قواعد منفصلة لكل حالة. والنتيجة دقّة بلا تكرار. والقراءة تصير أسرع مع التعوّد. والتركيب يوفّر أسطرًا.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-not-utility-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ليست بديلًا عن الحالة",
+   "title_en": "Not a replacement for state",
+   "items": [
+    "النفي ينسّق ولا يمنع التفاعل",
+    "والمنع يحتاج خاصية أو منطقًا",
+    "فلا يُخلط بين الشكل والسلوك"
+   ],
+   "narration": "المتغيّر ينسّق فقط، فهو لا يمنع النقر ولا يعطّل شيئًا. والمنع يحتاج خاصية أو منطقًا في المكوّن. والقاعدة أن يُفصل الشكل عن السلوك، لأن تنسيق حالة لا يجعلها حقيقية. والاعتماد عليه وحده يُنتج زرًّا يبدو معطّلًا وهو يعمل. والفرق يظهر عند أول نقر. والنتيجة أن الواجهة لا تكذب. والتمييز بين الاثنين أساسي.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-not-utility-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء قائمة بطاقات",
+   "title_en": "Building a Card List",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء قائمة بطاقات",
+   "url": "/book/kinney/tailwind/building-a-card-list/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بناء قائمة بطاقات: بناء قائمة بطاقات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

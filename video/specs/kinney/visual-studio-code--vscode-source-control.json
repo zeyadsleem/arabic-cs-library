@@ -1,0 +1,107 @@
+{
+ "id": "kinney/visual-studio-code--vscode-source-control",
+ "book": "kinney",
+ "title": "Source Control (التحكم في المصدر)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Source Control",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-source-control.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-source-control-p01",
+   "kicker": "المدمج",
+   "kicker_en": "Built in",
+   "title": "التحكّم في الإصدارات داخل المحرّر",
+   "title_en": "Version control inside the editor",
+   "items": [
+    "المحرّر يحتوي أدوات الإصدارات",
+    "فتُجهّز وتُودع وتدفع من مكان واحد",
+    "والتاريخ يصير مرئيًا"
+   ],
+   "narration": "أدوات التحكّم في الإصدارات مدمجة في المحرّر، فمن تجهيز التغييرات وإيداعها إلى التعامل مع الدمج والدفع إلى المستودع البعيد، كل ذلك في واجهة واحدة مرئية. والقاعدة أن يُستخدم المدمج في العمل اليومي، لأن الانتقال إلى الطرفية لكل خطوة يقطع التركيز. والمرئي يجعل حالة الملفات واضحة. والواجهة لا تُغني عن فهم ما يجري تحته. لكنها تجعل التكرار أسرع.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-source-control-p02",
+   "kicker": "العمليات",
+   "kicker_en": "The operations",
+   "title": "أربع خطوات متتابعة",
+   "title_en": "Four steps in order",
+   "items": [
+    "جهّز الملفات المتغيّرة",
+    "ثم اكتب رسالة الإيداع وأودِع",
+    "ثم ادفع أو اسحب",
+    "والفروع من شريط الحالة"
+   ],
+   "narration": "العمليات الأساسية أربع: تجهيز الملفات المتغيّرة بزرّ واحد أو ملفًا ملفًا، ثم كتابة رسالة الإيداع وتأكيده، ثم الدفع أو السحب من قائمة الأوامر، وإدارة الفروع من مؤشّر الفرع في شريط الحالة. والقاعدة أن يُراجع ما جُهّز قبل الإيداع، لأن التجهيز الشامل قد يُدخل ملفًا لم تقصده. والرسالة تشرح السبب لا الفعل. والترتيب هو ما يجعل التاريخ مفهومًا. والخطوات قليلة لكنها تُختصر فتفسد.",
+   "reveal_at": "auto",
+   "duration": 29.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-source-control-p03",
+   "kicker": "الفروقات",
+   "kicker_en": "The diff",
+   "title": "ما تغيّر بالضبط",
+   "title_en": "Exactly what changed",
+   "items": [
+    "عرض الفروقات يقارن النسختين",
+    "ويُظهر الإضافة والحذف سطرًا سطرًا",
+    "فتُراجع قبل الإيداع"
+   ],
+   "narration": "عرض الفروقات يقارن نسختك بالنسخة المحفوظة ويُظهر ما أُضيف وما حُذف سطرًا سطرًا. والقاعدة أن يُقرأ الفرق قبل كل إيداع، لأنه المكان الذي تُكتشف فيه التعديلات غير المقصودة. والقراءة هنا أسرع من قراءة الملف كاملًا. وهي تمنع إدخال أثر تجربة أو سطر تصحيح متروك. والمراجعة الصغيرة المتكرّرة أفضل من مراجعة كبيرة. والعادة تُغني عن الحذر.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-source-control-p04",
+   "kicker": "التعارض",
+   "kicker_en": "Conflicts",
+   "title": "حلّ عند التصادم",
+   "title_en": "Resolving a collision",
+   "items": [
+    "يتغيّر الملف نفسه من جهتين",
+    "فيظهر التعارض في المحرّر",
+    "فتُختار النتيجة وتُحفظ"
+   ],
+   "narration": "التعارض يحدث حين يتغيّر الملف نفسه من جهتين، فيظهر في المحرّر مع علامات تحدّد النسختين. والقاعدة أن يُحلّ التعارض بفهم ما أراده كل طرف لا باختيار أحد الجانبين كاملًا، لأن الحلّ الحقيقي قد يجمع الاثنين. والملف بعد الحلّ يُجرَّب قبل الإيداع. والحلّ الخاطئ يظهر لاحقًا كعطل غامض. والتجربة هي ما يكشفه. والاختيار السريع ليس حلًّا.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-vscode-source-control-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البحث والاستبدال",
+   "title_en": "Search and Replace",
+   "title_px": 88,
+   "byline": "القسم التالي · البحث والاستبدال",
+   "url": "/book/kinney/visual-studio-code/search-and-replace-vscode/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي البحث والاستبدال: البحث والاستبدال.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

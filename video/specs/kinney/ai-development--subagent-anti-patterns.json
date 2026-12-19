@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development--subagent-anti-patterns",
+ "book": "kinney",
+ "title": "Subagent Anti-Patterns (أنماط مضادّة للوكلاء الفرعيين)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Subagent Anti-Patterns",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--subagent-anti-patterns.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-subagent-anti-patterns-p01",
+   "kicker": "الحدّ",
+   "kicker_en": "The boundary",
+   "title": "متى ينفع الوكيل الفرعي",
+   "title_en": "When a subagent earns its cost",
+   "items": [
+    "ينفع حين يقلّل ضغط السياق",
+    "ويضرّ حين يخلق وهم الصرامة",
+    "بلا مالك واضح للقرار"
+   ],
+   "narration": "يكون الوكلاء الفرعيون مفيدين عندما يقلّلون ضغط السياق، وضارّين عندما يخلقون وهم الصرامة دون مالك واضح. فالسؤال ليس هل تستطيع التقسيم، بل هل للعمل حدّ طبيعي يستحقّ وكيلًا مستقلًّا له.",
+   "reveal_at": "auto",
+   "duration": 15.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-subagent-anti-patterns-p02",
+   "kicker": "التفتيت",
+   "kicker_en": "Splitting",
+   "title": "لا تقسّم عملًا صغيرًا",
+   "title_en": "Do not split tiny work",
+   "items": [
+    "وكيل لإعادة تسمية دالة كلفة أكبر من المهمة",
+    "وكذلك تحديث اختبار واحد أو قراءة ملف",
+    "فاستخدمه لمراجعة أمنية أو تدقيق اختبارات"
+   ],
+   "narration": "لا تنشئ وكيلًا فرعيًا لإعادة تسمية دالة، أو تحديث اختبار واحد، أو قراءة ملف واحد، فالكلفة الإضافية أكبر من المهمة. واستخدم وكيلًا فرعيًا عندما يكون للعمل حدّ طبيعي: مراجعة أمنية، أو تدقيق اختبارات، أو جولة تعريفية على المستودع، أو إعادة إنتاج في المتصفح، أو قائمة تحقق للإصدار.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-subagent-anti-patterns-p03",
+   "kicker": "العقد",
+   "kicker_en": "The contract",
+   "title": "عقد إرجاع لا طلب غامض",
+   "title_en": "A return contract, not a vague request",
+   "code": "Ask a read-only subagent to inspect authentication tests. Return confirmed gaps\nonly, with file references and the exact regression each test should cover.",
+   "code_caption": "طلب يحدّد الدور والمخرج المطلوب",
+   "narration": "ينبغي أن يكون مخرج الوكيل الفرعي سهل القبول أو الرفض أو التحويل إلى مهمة. فطلب غامض أن ينظر وكيل في الأمر يعيد تقريرًا لا يُعرف ما يُفعل به، أما طلب يحدّد الدور والمخرج فيعيد ثغرات مؤكَّدة بمراجع ملفات والانحدار الذي ينبغي أن يغطّيه كل اختبار.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-subagent-anti-patterns-p04",
+   "kicker": "الحالة",
+   "kicker_en": "Shared state",
+   "title": "التوازي للبحث لا للكتابة",
+   "title_en": "Parallel reads, not overlapping writes",
+   "items": [
+    "وكيلان يعدّلان الملف نفسه يتصادمان",
+    "فشغّل البحث على التوازي",
+    "وامنح كل كاتب ملفات حصرية أو رتّب العمل"
+   ],
+   "narration": "كثيرًا ما يتصادم وكيلان يعدّلان الملفات نفسها في الوقت نفسه. فشغّل البحث على التوازي، لا الكتابات المتداخلة، وإذا احتاج عدة وكلاء إلى التعديل فامنح كل واحد ملفات حصرية أو رتّب العمل تسلسليًا. ويبقى الوكيل الرئيسي أو الإنسان مالك القرار: شغّل الاختبارات، وافحص الفرق، وحلّ التعارضات في مكان واحد.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-subagent-anti-patterns-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Claude Code وسكربتات Bash",
+   "title_en": "Claude Code and Bash Scripts",
+   "title_px": 88,
+   "byline": "القسم التالي · Claude Code وسكربتات Bash",
+   "url": "/book/kinney/ai-development/claude-code-and-bash-scripts/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ما تفعله أوامر الصدفة بمخرَج الجلسة: Claude Code وسكربتات Bash.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development--cursor-context",
+ "book": "kinney",
+ "title": "Context is King (السياق هو الملك)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-context.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-context-p01",
+   "kicker": "المبدأ",
+   "kicker_en": "The principle",
+   "title": "السياق ذو الصلة",
+   "title_en": "Relevant context, not more context",
+   "items": [
+    "الأكثر ليس أفضل تلقائيًا",
+    "الملفات والقيود والأمثلة",
+    "وما يغيّر الإجابة"
+   ],
+   "narration": "لا يكون Cursor مفيدًا إلا بقدر السياق الذي تعطيه له، لكن السياق الأكثر ليس أفضل تلقائيًا. الهدف هو السياق ذو الصلة: الملفات والقيود والأمثلة والأدوات التي تغيّر الإجابة فعلًا.",
+   "duration": 14.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-context-p02",
+   "kicker": "المصادر",
+   "kicker_en": "Sources",
+   "title": "من أين يأتي السياق",
+   "title_en": "Where the context comes from",
+   "items": [
+    "الملفات المفتوحة والمُعدَّلة حديثًا",
+    "والبحث الدلالي في المستودع",
+    "والقواعد والمهارات وخوادم السياق"
+   ],
+   "narration": "يستمدّ Cursor السياق من أماكن عدة: الملفات المفتوحة، والشيفرة المحدّدة، والملفات المُعدَّلة حديثًا، والملفات والمجلدات والرموز والصور والتوثيق المذكورة، والبحث الدلالي في المستودع، وقواعد المشروع والمستخدم والفريق، وملفات التعليمات، والمهارات، والذكريات، وخوادم السياق، والبحث في الويب عند السماح. والوكيل يجد الملفات الواضحة بنفسه، لكن الملفات التي تحدّد الصحة ينبغي أن تسمّيها أنت.",
+   "duration": 26.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-context-p03",
+   "kicker": "العقد",
+   "kicker_en": "The contract",
+   "title": "عقد سياق قصير",
+   "title_en": "A short context contract",
+   "items": [
+    "سمِّ الملفات التي تحدّد الصحة",
+    "واختبارات التحقق القائمة",
+    "والهدف في سطرين"
+   ],
+   "narration": "في الطلبات الكبيرة أضع عقد سياق قصيرًا في الأعلى: أين الواجهة العامة، وأين اختبارات التحقق القائمة، وأي قواعد أتبع، ثم الهدف. وهذا يفعل شيئين: يوفّر وقت البحث، ويخبر النموذج بالأدلة التي أتوقع أن يحترمها.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-context-p04",
+   "kicker": "التعفّن",
+   "kicker_en": "Rot",
+   "title": "السياق القديم أسوأ",
+   "title_en": "Stale context is worse",
+   "items": [
+    "يبدو موثوقًا وهو ليس كذلك",
+    "أصلح مصدر التعليمات الدائم",
+    "واطلب الاستشهاد بالملفات المفحوصة"
+   ],
+   "narration": "السياق القديم أسوأ من السياق المفقود لأنه يبدو موثوقًا. وعندما يكرّر Cursor الخطأ نفسه مرتين، فأصلح مصدر التعليمات الدائم بدلًا من كتابة طلب أطول، وحين تتوقف قاعدة أو مهارة عن مطابقة الشيفرة فاحذفها أو حدّثها في التغيير نفسه. وفي طلبات المراجعة اطلب الاستشهاد بالملفات التي فُحصت؛ فإن لم تذكر الإجابة الملف الذي يحدّد السلوك، فمجموعة السياق ليست جيدة بما يكفي بعد.",
+   "duration": 31.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--cursor-context-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استراتيجية اختيار النموذج",
+   "title_en": "Model Selection Strategy",
+   "title_px": 88,
+   "byline": "القسم التالي · استراتيجية اختيار النموذج",
+   "url": "/book/kinney/ai-development/cursor-model-selection/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى استراتيجية اختيار النموذج.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

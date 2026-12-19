@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--what-is-s3",
+ "book": "kinney",
+ "title": "What is S3? (ما هو S3؟)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "What is S3",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--what-is-s3.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-s3-p01",
+   "kicker": "المكان",
+   "kicker_en": "The place",
+   "title": "المكان الغامض الذي تُرفع إليه",
+   "title_en": "The vague place your files go",
+   "items": [
+    "تشغّل البناء فيخرج مجلد",
+    "ومنصّتك ترفع الملفات إلى مكان ما",
+    "وهذا المكان هو خدمة التخزين"
+   ],
+   "narration": "لقد ظللت ترفع مخرجات البناء إلى منصّة جاهزة سنوات: تشغّل أمر البناء فيُخرج الإطار مجلدًا، ومنصّتك المفضّلة ترفع تلك الملفات إلى مكان ما. وهذا المكان الغامض هو ما نتحدث عنه الآن، فعلى السحابة المكان الذي تعيش فيه تلك الملفات هو خدمة التخزين البسيطة. وهي أساس كل ما ستبنيه بعدها.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-s3-p02",
+   "kicker": "الترتيب",
+   "kicker_en": "Order",
+   "title": "قبل الشبكة وقبل النطاق",
+   "title_en": "Before the network and the domain",
+   "items": [
+    "قبل أن تضع طبقة توزيع أمام موقعك",
+    "وقبل أن تربط نطاقًا مخصّصًا",
+    "تحتاج إلى مكان تضع فيه ملفاتك"
+   ],
+   "narration": "قبل أن تضع طبقة توزيع أمام موقعك، وقبل أن تربط نطاقًا مخصّصًا، وقبل أن تؤتمت النشر، تحتاج إلى مكان تضع فيه ملفاتك. ولهذا تأتي هذه الخدمة أولًا في المسار: كل الطبقات التالية تقرأ من مكان، وإن لم يوجد المكان لم يكن للطبقات معنى. وترتيب الدروس نفسه يتبع هذا المنطق.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-s3-p03",
+   "kicker": "الكائنات",
+   "kicker_en": "Objects",
+   "title": "تخزين كائنات لا نظام ملفات",
+   "title_en": "Object storage, not a file system",
+   "code": "aws s3 ls\naws s3api list-buckets --region us-east-1 --output json",
+   "code_caption": "الحاويات والكائنات من سطر الأوامر",
+   "narration": "هذه الخدمة تخزين كائنات لا نظام ملفات: الحاوية أعلى مستوى، وفيها كائنات، ولكل كائن مفتاح ومحتوى وبيانات وصفية. فلا مجلدات حقيقية ولا أقفال ولا تعديل جزئي، وإنما كتابة كائن كامل أو حذفه. وفهم هذا الفرق يفسّر معظم ما يبدو غريبًا لاحقًا في سلوك التخزين المؤقت والنسخ والإصدارات.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-s3-p04",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "لماذا لا تكفي منصّة جاهزة",
+   "title_en": "Why a platform is not enough",
+   "items": [
+    "المنصّة تخفي المكان عنك",
+    "وهنا تملك المكان وأذوناته",
+    "فتفهم من يقرأ ومن يكتب"
+   ],
+   "narration": "لماذا نحتاج هذه الخدمة أصلًا؟ لأن المنصّة تخفي المكان عنك، وهنا تملكه: تملك الحاوية وسياستها ومن يقرأ منها ومن يكتب فيها. وهذا الملك يبدو عملًا إضافيًّا حتى تظهر حاجتك الأولى إلى تحكّم دقيق، أو إلى تخزين لا ينتهي مع اشتراك، أو إلى مسار نشر تفهمه من أوله إلى آخره.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-what-is-s3-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء حاوية S3 وإعدادها",
+   "title_en": "Creating and Configuring a Bucket",
+   "title_px": 88,
+   "byline": "القسم التالي · إنشاء حاوية S3 وإعدادها",
+   "url": "/book/kinney/aws/creating-and-configuring-a-bucket/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إنشاء الحاوية وإعدادها: إنشاء حاوية S3 وإعدادها.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

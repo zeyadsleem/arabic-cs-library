@@ -1,0 +1,103 @@
+{
+ "id": "kinney/tailwind--theme-customization",
+ "book": "kinney",
+ "title": "Theme Customization (تخصيص السمة)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Theme Customization",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--theme-customization.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-theme-customization-p01",
+   "kicker": "التحوّل",
+   "kicker_en": "The shift",
+   "title": "من ملف إعداد إلى متغيّرات",
+   "title_en": "From a config file to variables",
+   "items": [
+    "الإصدارات السابقة كانت في جافاسكربت",
+    "والآن السمة متغيّرات في الأنماط",
+    "فأداء أفضل ومشاركة أسهل"
+   ],
+   "narration": "بخلاف الإصدارات السابقة التي كانت تعتمد على ملفات إعداد في جافاسكربت، صارت السمة متغيّرات أصلية في CSS. والقاعدة أن تُقرأ كأساس نظام التصميم لا كإعداد تقني، لأن كل ما يولَّد منها يُشتقّ من هذه القيم. والنتيجة أداء أفضل ومشاركة أسهل بين المشاريع. وسير العمل يصير أقرب إلى كتابة الأنماط. والفهم يوفّر الانتقال من الطريقة القديمة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-theme-customization-p02",
+   "kicker": "التوجيه",
+   "kicker_en": "The directive",
+   "title": "متغيّرات تولّد أدوات",
+   "title_en": "Variables that generate utilities",
+   "code": "@import 'tailwindcss';\n\n@theme {\n  --color-brand-500: oklch(0.7 0.15 200);\n  --font-heading: 'Inter', sans-serif;\n  --spacing-gutter: 2rem;\n}",
+   "code_caption": "ثلاثة أنواع في كتلة واحدة",
+   "narration": "التوجيه يجمع متغيّرات السمة في كتلة واحدة: لون، وخطّ، ومسافة. وكل متغيّر يولّد أدوات مقابلة، فتستطيع استخدامها في الشيفرة كأي صنف. والقاعدة أن تُعرَّف القيم المشتركة هنا لا في كل مكوّن، لأن التعديل يصير في موضع واحد. والنتيجة نظام تصميم مكتوب لا موصوف. والأدوات تُشتقّ تلقائيًا. والاتساق يصير نتيجة لا مجهودًا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-theme-customization-p03",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "لماذا لا تكفي الجذور",
+   "title_en": "Why plain variables are not enough",
+   "items": [
+    "متغيّرات الجذور لا تولّد أدوات",
+    "والتوجيه يطلب التوليد صراحةً",
+    "ويفرض موضع التعريف"
+   ],
+   "narration": "متغيّرات الجذور العادية لا تولّد أدوات، فهي قيم تُستخدم في الأنماط فقط. والتوجيه يطلب من الأداة توليد أدوات مقابلة، ويعالج القيم وقت البناء، ويوضّح أي المتغيّرات جزء من نظام التصميم. والقاعدة أن تُستخدم الجذور لما لا يولّد أدوات، والتوجيه لما هو جزء من النظام. والفرق يظهر في الشيفرة المتاحة بعد البناء. والتمييز يمنع خلطًا مربكًا. والنية تصير مقروءة.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-theme-customization-p04",
+   "kicker": "الفضاءات",
+   "kicker_en": "The namespaces",
+   "title": "بادئة تحدّد النوع",
+   "title_en": "A prefix that sets the kind",
+   "items": [
+    "بادئة اللون تولّد أدوات ألوان",
+    "وبادئة الخطّ تولّد أدوات خطوط",
+    "وكل فضاء له قواعده"
+   ],
+   "narration": "لكل نوع من المتغيّرات فضاء أسماء ببادئة معيّنة: بادئة للألوان تولّد أدوات الخلفية والنصّ والحدّ، وبادئة للخطوط تولّد أدوات الخطّ، وبادئة للمسافات تولّد أدوات التباعد. والقاعدة أن تُختار البادئة الصحيحة، لأن البادئة الخطأ تُنتج قيمة بلا أدوات. والنتيجة أن التسمية تحمل النوع. والقراءة تصير أسرع. والخطأ يظهر فورًا عند الاستخدام. والفضاءات تحدّد ما هو ممكن.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-theme-customization-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الوضع الداكن",
+   "title_en": "Dark Mode",
+   "title_px": 88,
+   "byline": "القسم التالي · الوضع الداكن",
+   "url": "/book/kinney/tailwind/dark-mode/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الوضع الداكن: الوضع الداكن.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/storybook--default-args",
+ "book": "kinney",
+ "title": "Setting Default Arguments (تعيين الوسائط الافتراضية)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Setting Default Arguments",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--default-args.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-default-args-p01",
+   "kicker": "الملاحظة",
+   "kicker_en": "The observation",
+   "title": "لا شيء محدَّد في القصص",
+   "title_en": "Nothing set in the stories",
+   "items": [
+    "القصص لا تمرّر مُبدّلًا ولا حجمًا",
+    "فيعود المكوّن إلى افتراضاته",
+    "فتظهر أزرار بلا اختيار ظاهر"
+   ],
+   "narration": "إن نظرت عن قرب سترى أنه ليس لدينا شيء محدَّد من ناحية المُبدّل لأي من أحجام الأزرار في القصص. وهذا منطقي لأننا لم نضفه كوسيط. فالمكوّن يعود افتراضيًا إلى زر أساسي إلا إن قيل له غير ذلك، وإلى مقاس متوسط إن لم تُمرَّر خاصية الحجم. والقاعدة أن يُفرَّق بين افتراضي المكوّن وافتراضي القصة، لأن الأول يعمل في التطبيق والثاني في التوثيق فقط.",
+   "reveal_at": "auto",
+   "duration": 29.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-default-args-p02",
+   "kicker": "الوسائط",
+   "kicker_en": "The args",
+   "title": "افتراضيات في التعريف",
+   "title_en": "Defaults in the meta",
+   "code": "const meta: Meta<typeof Button> = {\n  title: 'Button',\n  component: Button,\n  args: {\n    children: 'Button',\n    variant: 'primary',\n    size: 'medium',\n    disabled: false,\n  },\n  argTypes: {\n    disabled: { control: 'boolean' },\n  },\n};",
+   "code_caption": "وسائط افتراضية على المستوى الأعلى",
+   "narration": "تُعيَّن الوسائط الافتراضية في تعريف المكوّن، فتعود إليها القصص ما لم تتجاوزها. والقاعدة أن تُكتب القيم المشتركة هنا مرة واحدة، لأن تكرارها في كل قصة يجعل التغيير عملًا في عشرين موضعًا. والوسائط هنا تعبّر عن الحالة النموذجية للمكوّن: نصّ، ومُبدّل أساسي، وحجم متوسط، وغير معطّل. وهذا يجعل القصة القصيرة تقرأ ما تغيّره فقط. والتعريف يصير مرجعًا للحالة الافتراضية.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-default-args-p03",
+   "kicker": "الأدوات",
+   "kicker_en": "The controls",
+   "title": "لوحة تُظهر الاختيار",
+   "title_en": "A panel that shows the choice",
+   "items": [
+    "أزرار الاختيار تُحدَّد على القيمة الصحيحة",
+    "والقيمة المنطقية تصير مفتاحًا",
+    "فترى الحالة قبل أن تلمسها"
+   ],
+   "narration": "بعد تعيين الوسائط ترى أزرار الاختيار الصحيحة محدَّدة، وحتى القيمة المنطقية للمعطّل صارت معيَّنة بشكل صحيح. والقاعدة أن تُعرَّف أنواع الأدوات للقيم المنطقية صراحة، لأن الأداة الافتراضية قد لا تكون مفتاحًا فتُكتب القيمة نصًّا. والأثر أن من يفتح القصة يرى الحالة الحقيقية لا فراغًا. وهذا يجعل اللوحة صالحة للتجريب لا للعرض فقط. والوضوح هنا يوفّر أسئلة.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-default-args-p04",
+   "kicker": "التنظيف",
+   "kicker_en": "The cleanup",
+   "title": "شيفرة أقلّ بعد التعريف",
+   "title_en": "Less code after the definition",
+   "items": [
+    "الكثير من الشيفرة المتكرّرة يُحذف",
+    "والقصص تنشر الوسائط وتبدّل ما تريد",
+    "فيبقى الفرق مقروءًا"
+   ],
+   "narration": "بعد التعريف يمكن حذف الكثير من الشيفرة المتكرّرة ونشر الوسائط، فتصير القصص أنظف: كل قصة تبدّل ما يهمّها فقط. والقاعدة أن يُنشر المشترك ويُكتب المختلف، لأن القارئ يريد أن يرى الفرق لا الاتفاق. وهذا هو الفرق بين قصة تُوثّق وقصة تُكرّر. والملف يصغر مع كل قصة جديدة. والصيانة تصير أرخص بعدد القصص نفسه.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-default-args-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استيراد الأنماط واستخدام Tailwind واستخدام السمات",
+   "title_en": "Importing Styles, Using Tailwind, and Using Themes",
+   "title_px": 88,
+   "byline": "القسم التالي · استيراد الأنماط واستخدام Tailwind واستخدام السمات",
+   "url": "/book/kinney/storybook/setting-up-tailwind/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي استيراد الأنماط واستخدام Tailwind واستخدام السمات: استيراد الأنماط واستخدام Tailwind واستخدام السمات.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

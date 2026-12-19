@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--performance-budgets",
+ "book": "kinney",
+ "title": "Performance Budgets (موازنات الأداء)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Performance Budgets",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--performance-budgets.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-performance-budgets-p01",
+   "kicker": "التحوّل",
+   "kicker_en": "The shift",
+   "title": "من اهتمام إلى قيد",
+   "title_en": "From caring to a constraint",
+   "items": [
+    "موازنة الأداء مجموعة حدود على مقاييس",
+    "تؤثر في الأداء كما يدركه المستخدم",
+    "فتصير السرعة قيدًا هندسيًّا لا سمة شخصية"
+   ],
+   "narration": "موازنات الأداء هي النقطة التي تتوقف فيها عبارة نحن نهتم بالسرعة عن كونها سمة شخصية وتصير قيدًا هندسيًّا. وبأوضح عبارة: مجموعة حدود على مقاييس تؤثر في الأداء كما يدركه المستخدم، مثل وزن الصفحة وعدد الطلبات وزمن التحميل. فالموازنة تحوّل النيّة إلى رقم يُفحص في كل بناء.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-performance-budgets-p02",
+   "kicker": "الطبقات",
+   "kicker_en": "The layers",
+   "title": "ثلاث طبقات تُقاس في ثلاثة مواضع",
+   "title_en": "Three layers measured in three places",
+   "items": [
+    "الميدان يقيس المستخدم الحقيقي في الإنتاج",
+    "والمختبر يقيس بيئة مضبوطة قبل الإنتاج",
+    "والأصول تقيس الأحجام وقت البناء"
+   ],
+   "narration": "الموازنة تغطّي ثلاث طبقات: موازنات الميدان، تقيس تجربة المستخدم الحقيقي في الإنتاج بمقاييس مثل سرعة أكبر عنصر مرئي واستجابة التفاعل واستقرار التخطيط؛ وموازنات المختبر، تقيس بيئة اختبار مضبوطة في التكامل قبل الإنتاج؛ وموازنات الأصول، تقيس أحجام الملفات وعدد الطلبات وقت البناء. وكل طبقة تجيب سؤالًا مختلفًا.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-performance-budgets-p03",
+   "kicker": "الفرض",
+   "kicker_en": "Enforcement",
+   "title": "حدّ في البناء وحدّ في التكامل",
+   "title_en": "A limit at build time and one in CI",
+   "code": "performance: {\n  hints: 'error',\n  maxAssetSize: 120000,\n  maxEntrypointSize: 220000,\n}",
+   "code_caption": "حزمة تتوقف عن البناء حين تتجاوز الحدّ",
+   "narration": "الفرض يقع في مكانين: إعداد المُجمِّع يجعل تجاوز حجم الأصول خطأً يوقف البناء، وملف موازنات يُشغَّل في التكامل عبر أداة قياس يقارن كل صفحة بحدودها. والفرق بين الاثنين أن الأول يمنع الملف الكبير من الوجود، والثاني يمنع الصفحة من التدهور. وتحتاج الاثنين لأن التدهور قد يأتي من عدد الطلبات لا من حجم ملف.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-performance-budgets-p04",
+   "kicker": "الأرقام",
+   "kicker_en": "The numbers",
+   "title": "أرقام من قياسك لا من مقال",
+   "title_en": "Numbers from your own measurement",
+   "items": [
+    "ابدأ من الأداء الحالي لا من هدف نظري",
+    "واضبط الحدّ أدنى قليلًا منه",
+    "ثم اخفضه مع كل تحسين"
+   ],
+   "narration": "كيف تضع أرقامًا معقولة؟ ابدأ من أدائك الحالي لا من هدف نظري منشور: قِس صفحتك، واضبط الحدّ أدنى قليلًا من قياسك، ثم اخفضه مع كل تحسين. فالحدّ الذي لا يستطيع فريقك بلوغه اليوم يُعطَّل في الأسبوع الأول. والموازنة الجيدة قيد ضيق بما يكفي ليمنع التدهور، وواسع بما يكفي ليعمل الفريق.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-performance-budgets-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "GitHub Actions: أتمتة المستودعات وخطوط CI/CD",
+   "title_en": "GitHub Actions",
+   "title_px": 88,
+   "byline": "القسم التالي · GitHub Actions: أتمتة المستودعات وخطوط CI/CD",
+   "url": "/book/kinney/enterprise-ui/github-actions/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أتمتة المستودعات وخطوط التكامل: GitHub Actions: أتمتة المستودعات وخطوط CI/CD.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--streaming-and-suspense-exercise",
+ "book": "kinney",
+ "title": "Exercise 3: Streaming & Suspense (تمرين 3: البث وSuspense)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Exercise 3: Streaming & Suspense",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--streaming-and-suspense-exercise.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-streaming-and-suspense-exercise-p01",
+   "kicker": "الوضع",
+   "kicker_en": "The state",
+   "title": "مؤشّر واحد لكل الصفحة",
+   "title_en": "One spinner for the whole page",
+   "items": [
+    "ثلاثة نداءات بسرعات مختلفة",
+    "والصفحة تنتظر أبطأها قبل أن تعرض شيئًا",
+    "فتضيع مئات الأجزاء من الثانية في الانتظار"
+   ],
+   "narration": "لوحة التحليلات تُجري ثلاثة نداءات بسرعات مختلفة: إحصاءات الملخص في مئتي جزء من الثانية، وبيانات المخطط في ثمانمئة، وجدول النشاط في ألفين. والصفحة تعرض مؤشّر تحميل واحدًا حتى تُحلّ الثلاثة كلها، فينتظر المستخدم ثانيتين ليرى ما كان جاهزًا في الخُمس الأول منها.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-streaming-and-suspense-exercise-p02",
+   "kicker": "الهدف",
+   "kicker_en": "The goal",
+   "title": "كل قسم يصل مع بياناته",
+   "title_en": "Each section arrives with its data",
+   "items": [
+    "حدود انتظار حول كل قسم",
+    "وجلب بيانات لكل مكوّن على حدة",
+    "فيُصيَّر كل قسم باستقلال"
+   ],
+   "narration": "الهدف أن يُصيَّر كل قسم باستقلال مع وصول بياناته: حدود انتظار حول كل قسم، وجلب بيانات لكل مكوّن على حدة بدل نداء واحد يجمع الثلاثة. فيظهر هيكل التطبيق مع هياكل تحميل، ثم تصل الإحصاءات، ثم المخطط، ثم الجدول. والتجربة تصير متدرّجة: شيء مفيد دائمًا على الشاشة بدل فراغ.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-streaming-and-suspense-exercise-p03",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "انتظر الكل يساوي انتظر الأبطأ",
+   "title_en": "Waiting for all is waiting for the slowest",
+   "code": "const [summary, chart, table] = await Promise.all([\n  fetch('/api/analytics/summary'),\n  fetch('/api/analytics/chart?range=' + timeRange),\n  fetch('/api/analytics/table?page=1'),\n]);",
+   "code_caption": "النمط الذي تفكّكه إعادة الهيكلة",
+   "narration": "النمط الذي يجب تفكيكه هو انتظار الكل: جمع النداءات في وعد واحد يعني أن أبطأها يحدّد متى يظهر أي شيء. وتفكيكه أن يعود كل مكوّن إلى جلب بياناته داخل حدّ انتظار خاص به. والمقابل أن عدد الطلبات يزيد قليلًا، لكن ما يراه المستخدم يتحسّن كثيرًا لأن كل جزء يصل حين يجهز.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-streaming-and-suspense-exercise-p04",
+   "kicker": "الفحص",
+   "kicker_en": "Checking",
+   "title": "اختبر التوقيت لا الشكل",
+   "title_en": "Test the timing, not the look",
+   "items": [
+    "راقب متى يظهر كل قسم",
+    "وتأكد أن الهياكل تظهر قبل البيانات",
+    "وأن الترتيب يتبع سرعة النداء لا ترتيب الصفحة"
+   ],
+   "narration": "الفحص هنا توقيتي لا بصري: راقب متى يظهر كل قسم، وتأكد أن هياكل التحميل تظهر قبل البيانات، وأن ترتيب الظهور يتبع سرعة النداء لا ترتيب الصفحة. وإن ظهر كل شيء دفعة واحدة فحدود الانتظار لم تعمل، وإن ظهر قسم قبل بياناته فالجلب انتقل إلى مكان لا ينتظره فيه الحدّ. وهذا هو الفرق بين تصيير متدفّق وتصيير مؤجّل.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-streaming-and-suspense-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Turborepo: مشغّل المهام المدرك للمخططات والتخزين المؤقت",
+   "title_en": "Turborepo",
+   "title_px": 88,
+   "byline": "القسم التالي · Turborepo: مشغّل المهام المدرك للمخططات والتخزين المؤقت",
+   "url": "/book/kinney/enterprise-ui/turborepo/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مشغّل المهام المدرك للمخططات: Turborepo: مشغّل المهام المدرك للمخططات والتخزين المؤقت.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

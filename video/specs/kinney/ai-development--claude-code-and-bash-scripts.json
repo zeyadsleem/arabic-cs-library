@@ -1,0 +1,100 @@
+{
+ "id": "kinney/ai-development--claude-code-and-bash-scripts",
+ "book": "kinney",
+ "title": "Claude Code and Bash Scripts (Claude Code وسكربتات Bash)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Claude Code and Bash Scripts",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--claude-code-and-bash-scripts.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-and-bash-scripts-p01",
+   "kicker": "المبدأ",
+   "kicker_en": "The principle",
+   "title": "المخرَج دليل لا انطباع",
+   "title_en": "Output is evidence, not a feeling",
+   "items": [
+    "الطرفية صارت جزءًا من المحادثة",
+    "فتعامل مع مخرَجها كدليل",
+    "لا كانطباع يطمئنك أو يقلقك"
+   ],
+   "narration": "في أول مرة يشغّل فيها الوكيل أمر صدفة خاطئًا بثقة، تتعلم لماذا يحتاج مخرَج الطرفية إلى أن يكون دليلًا لا انطباعًا. فالأوامر المُدخَلة بعلامة التعجّب تُطلق استجابة من Claude افتراضيًّا، وهذا يجعل مخرَج الطرفية جزءًا من المحادثة، فتعامل معه على هذا الأساس.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-and-bash-scripts-p02",
+   "kicker": "التكرار",
+   "kicker_en": "Repeatability",
+   "title": "فضّل سكربتات المستودع",
+   "title_en": "Prefer the repository's own scripts",
+   "code": "Run the targeted test command from package.json.\nIf it fails, report the command and failure\nbefore editing files.",
+   "code_caption": "اطلب السكربت الموثّق قبل سلاسل الأوامر المرتجلة",
+   "narration": "اطلب من Claude تشغيل السكربتات الموثّقة بدلًا من سلاسل أوامر مرتجلة: شغّل أمر الاختبار المستهدف من ملف الحزم، وإن فشل فأبلغ عن الأمر والفشل قبل تعديل أي ملف. فالسكربتات الجيدة قابلة للتكرار، أما خطوط أنابيب الصدفة الطويلة ذات الاستخدام الواحد فمراجعتها أصعب والخطأ فيها أسهل.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-and-bash-scripts-p03",
+   "kicker": "الحدود",
+   "kicker_en": "Bounds",
+   "title": "أوامر محدودة لا مفتوحة",
+   "title_en": "Keep commands bounded",
+   "code": "rg \"expired token\" src tests\ngit status --short\nbun test src/lib/server/invitations.test.ts",
+   "code_caption": "قراءة محدودة النطاق بدل أمر يعمّ المستودع",
+   "narration": "تجنّب الأوامر التي قد تتوقف بلا نهاية، أو تكتب إلى الإنتاج، أو تغيّر حالة واسعة. وللتحقيق فضّل أوامر قراءة محدودة النطاق: بحث في مجلدات محدّدة، وحالة الفرع، وملف اختبار واحد. وللعمليات الخطيرة اشترط شرحًا صريحًا قبل التنفيذ وانتظار موافقة قبل أن يعمل الأمر.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-and-bash-scripts-p04",
+   "kicker": "التراكم",
+   "kicker_en": "Accumulation",
+   "title": "حوّل التكرار إلى سكربت",
+   "title_en": "Turn repeated work into a script",
+   "items": [
+    "التسلسل الذي يتكرّر يصير سكربتًا باسم واضح",
+    "فتناديه القواعد والمهارات والخطّافات والبشر",
+    "وتبقى أنظمة البناء مملوكة للمستودع"
+   ],
+   "narration": "إذا صار تسلسل أوامر جزءًا من سير العمل فأودعه سكربتًا باسم واضح، وعندئذٍ تستطيع القواعد والمهارات والخطّافات والبشر أن تنادي الشيء نفسه. والوكلاء بارعون في الاستدلال على مخرَج الأوامر، ومع ذلك يجب أن تبقى أنظمة البناء مملوكة للمستودع لا للجلسة التي جرّبتها أول مرة.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-claude-code-and-bash-scripts-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إدارة الكلفة",
+   "title_en": "Cost Management",
+   "title_px": 88,
+   "byline": "القسم التالي · إدارة الكلفة",
+   "url": "/book/kinney/ai-development/cost-management/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ما يقرّر جدوى الجلسة كما يقرّرها المخرَج: إدارة الكلفة.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

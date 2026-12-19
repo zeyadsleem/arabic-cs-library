@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--full-crud-todo-app",
+ "book": "kinney",
+ "title": "Full CRUD Todo App - Putting It All Together (تطبيق مهام كامل بعمليات CRUD — تجميع كل شيء)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--full-crud-todo-app.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--full-crud-todo-app-p01",
+   "kicker": "المشروع",
+   "kicker_en": "The project",
+   "title": "كل ما تعلّمناه في تطبيق",
+   "title_en": "Everything in one app",
+   "items": [
+    "إنشاء وقراءة وتحديث وحذف",
+    "في تطبيق واحد",
+    "بأنواع من أول سطر"
+   ],
+   "narration": "هذه ذروة ما تعلّمته: تطبيق مهام كامل يضم الإنشاء والقراءة والتحديث والحذف، بأنواع من أول سطر. والفكرة أن كل نمط مررت به يظهر هنا في موضعه، فترى كيف تتجمّع القطع في تطبيق واحد يعمل.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--full-crud-todo-app-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "نظام الأنواع أولًا",
+   "title_en": "Types first",
+   "items": [
+    "عرّف شكل المهمة",
+    "وشكل ما تعيده الواجهة",
+    "قبل أن تكتب مكوّنًا"
+   ],
+   "narration": "أول ما يُكتب نظام الأنواع: شكل المهمة الذي يطابق ما تعيده الواجهة، وشكل الطلب الذي ترسله. وتقديم الأنواع على المكوّنات يجعل كل ما بعدها أسهل، لأن كل دالة تعرف ما تأخذ وما تعيد قبل أن تُكتب.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--full-crud-todo-app-p03",
+   "kicker": "العمليات",
+   "kicker_en": "The operations",
+   "title": "أربع عمليات وعقدها",
+   "title_en": "Four operations and their contracts",
+   "items": [
+    "إضافة تقبل شكلًا",
+    "وتحديث يقبل جزءًا",
+    "وحذف يقبل معرّفًا"
+   ],
+   "narration": "كل عملية عقد صغير: الإضافة تقبل شكلًا كاملًا، والتحديث يقبل جزءًا منه لأنه لا يغيّر كل الحقول، والحذف يقبل معرّفًا. وتحديد هذه العقود هو ما يمنع أن يمرّر مكوّن شكلًا ناقصًا فيظهر الخطأ بعد الإرسال.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--full-crud-todo-app-p04",
+   "kicker": "الواجهة",
+   "kicker_en": "The screen",
+   "title": "حالة تُقرأ من النوع",
+   "title_en": "State read from the type",
+   "items": [
+    "قائمة وطلب جارٍ",
+    "وخطأ محتمل",
+    "في حالة واحدة معروفة"
+   ],
+   "narration": "الواجهة تحتاج حالة واحدة معروفة: القائمة، وهل هناك طلب جارٍ، وهل وقع خطأ. وحين تكون هذه الحالة نوعًا واحدًا، تعرض الواجهة كل احتمال بلا تخمين، ولا يظهر لك مزيج لا وجود له مثل قائمة فارغة وخطأ في الوقت نفسه.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--full-crud-todo-app-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأحمال الزائدة للدوال واجهات برمجية مرنة",
+   "title_en": "Function Overloads for Flexible APIs",
+   "title_px": 88,
+   "byline": "القسم التالي · الأحمال الزائدة للدوال واجهات برمجية مرنة",
+   "url": "/book/kinney/react-typescript/function-overloads-in-react/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الأحمال الزائدة للدوال واجهات برمجية مرنة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "kinney/ai-development--claude-code-model-selection",
+ "book": "kinney",
+ "title": "Model Selection (اختيار النموذج)",
+ "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--claude-code-model-selection.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-model-selection-p01",
+   "kicker": "الأسماء المستعارة",
+   "kicker_en": "Aliases",
+   "title": "سمِّ النموذج بشكل المهمة",
+   "title_en": "Name the model by the job",
+   "items": [
+    "أسماء مثل sonnet و opus و opusplan",
+    "تُقابل نماذج مختلفة بحسب المزوّد",
+    "فتحقّق من التوجيه قبل قاعدة الفريق"
+   ],
+   "narration": "تتغيّر تهيئة النموذج بسرعة، والفكرة الدائمة هي استخدام الأسماء المستعارة وشكل المهمة بدلًا من ترميز معرّفات النماذج الدقيقة في كل مكان. والاسم نفسه قد يُقابل نموذجًا مختلفًا على مزوّد آخر، فتحقّق من توجيه كل مزوّد قبل أن تضع قاعدة على مستوى الفريق.",
+   "duration": 19.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-model-selection-p02",
+   "kicker": "الافتراضيات",
+   "kicker_en": "Defaults",
+   "title": "الافتراضي ليس ضمانًا",
+   "title_en": "The default is not a guarantee",
+   "items": [
+    "تختلف بحسب نوع الحساب والمزوّد",
+    "فحدّد الاسم المستعار وأرّخ الإرشاد",
+    "كي يعيد الفريق النتيجة نفسها"
+   ],
+   "narration": "تختلف الإعدادات الافتراضية بحسب نوع الحساب والمزوّد، فقول «استخدم النموذج الافتراضي» سير عمل شخصي معقول، لكنه ادّعاء ضعيف بقابلية إعادة الإنتاج. ولسير عمل الفريق حدّد الاسم المستعار وأرّخ الإرشاد، حتى يعرف القارئ بعد سنة على أي شيء كان يعتمد.",
+   "duration": 17.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-model-selection-p03",
+   "kicker": "التخطيط والتنفيذ",
+   "kicker_en": "Plan and execute",
+   "title": "خطة أقوى ثم تنفيذ أرخص",
+   "title_en": "A stronger plan, a cheaper execution",
+   "items": [
+    "يخطّط بنموذج أقوى وينفّذ بأرخص",
+    "مناسب حين يكون التصميم هو الجزء الصعب",
+    "اطلب الخطة وراجعها قبل التعديلات الواسعة"
+   ],
+   "narration": "يستخدم الاسم المستعار المخصص للتخطيط نموذجًا أقوى للتخطيط ونموذجًا أرخص للتنفيذ. وهو مناسب حين يكون الجزء الصعب هو التصميم لا كتابة الشيفرة. اطلب الخطة أولًا وراجعها قبل أن تسمح بتعديلات واسعة.",
+   "duration": 14.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-model-selection-p04",
+   "kicker": "الاحتياط والسياق",
+   "kicker_en": "Fallback and context",
+   "title": "سياق أكبر ليس أفضل دائمًا",
+   "title_en": "More context is not always better",
+   "items": [
+    "سياق واسع للملفات والسجلات الطويلة",
+    "وإسراف حين يكفي اختبار مركّز وملفّان",
+    "وسلسلة احتياط تحفظ نية المهمة"
+   ],
+   "narration": "السياق الأكبر ليس أفضل تلقائيًا: هو مفيد حين تعتمد المهمة على ملفات كثيرة أو سجلات طويلة أو مخرجات مولَّدة، وإسراف حين يحدّد اختبار مركّز وملفَّا مصدر الإجابة. وسلاسل الاحتياط سياسة تشغيلية تحافظ على نية المهمة، لا أن تخفّض مراجعة أمنية بصمت إلى إعادة كتابة رخيصة.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--claude-code-model-selection-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الإشارة إلى الملفات",
+   "title_en": "Referencing Files",
+   "title_px": 88,
+   "byline": "القسم التالي · الإشارة إلى الملفات",
+   "url": "/book/kinney/ai-development/referencing-files-in-claude-code/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: الإشارة إلى الملفات، وكيف تُدخل الملف الصحيح في الطلب.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

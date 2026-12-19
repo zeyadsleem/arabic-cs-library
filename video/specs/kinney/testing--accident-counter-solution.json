@@ -1,0 +1,108 @@
+{
+ "id": "kinney/testing--accident-counter-solution",
+ "book": "kinney",
+ "title": "Accident Counter: Solution (عدّاد الحوادث: الحل)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--accident-counter-solution.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--accident-counter-solution-p01",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "حل واحد من عدة حلول",
+   "title_en": "One solution of several",
+   "items": [
+    "شيفرتك قد تختلف قليلًا",
+    "والتركيب قبل كل اختبار",
+    "فكل اختبار يبدأ نظيفًا"
+   ],
+   "narration": "قد تبدو شيفرتك مختلفة قليلًا عن هذا الحل، وهذا متوقع: الحل واحد من عدة حلول ممكنة. والملاحظة الأولى في شكله أن التركيب يحدث قبل كل اختبار لا مرة واحدة، فكل اختبار يبدأ من حالة نظيفة، ولا يتسرب أثر اختبار إلى الذي يليه. وهذا وحده يمنع أعطالًا لا علاقة لها بالمكوّن.",
+   "duration": 22.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--accident-counter-solution-p02",
+   "kicker": "الحالة الابتدائية",
+   "kicker_en": "The initial state",
+   "title": "صفر وزرّان معطّلان",
+   "title_en": "Zero, and two disabled buttons",
+   "items": [
+    "العدّاد يبدأ بصفر",
+    "وزرّا النقص والتصفير معطّلان",
+    "والوحدة جمع عند الصفر"
+   ],
+   "narration": "أول ما يُفحص الحالة الابتدائية: العدّاد يظهر بصفر، وزرّا النقص والتصفير معطّلان لأن لا شيء لإنقاصه، والوحدة تأتي جمعًا عند الصفر. وهذه الفحوص الثلاثة تُكتب قبل أي تفاعل، لأن كل ما يأتي بعدها يفترض أن البداية صحيحة، وإن كانت خاطئة صار كل اختبار لاحق مشكوكًا فيه.",
+   "duration": 20.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--accident-counter-solution-p03",
+   "kicker": "التفاعل",
+   "kicker_en": "Interaction",
+   "title": "نقر حقيقي لا حدث مصطنع",
+   "title_en": "A real click, not a synthetic event",
+   "items": [
+    "محاكاة المستخدم تنقر كما ينقر إنسان",
+    "والانتظار قبل الفحص",
+    "فيتبدّل النص والوحدة معًا"
+   ],
+   "narration": "للتفاعل تُستخدم محاكاة المستخدم بدل إطلاق حدث مصطنع، فالنقر يمرّ بالمسار الذي يمرّ به نقر إنسان، وتُنتظر النتيجة قبل الفحص. وبعد النقرة يتغيّر نص العدّاد، وتتبدّل الوحدة إلى المفرد عند الواحد، فيُفحص الأمران معًا لأن تغيّر الرقم بلا تغيّر الوحدة عطل يظهر للمستخدم.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--accident-counter-solution-p04",
+   "kicker": "الحدود",
+   "kicker_en": "The edges",
+   "title": "لا نزول تحت الصفر",
+   "title_en": "No going below zero",
+   "items": [
+    "النقص عند الصفر لا يغيّر شيئًا",
+    "والتصفير يعيد الرقم إلى بدايته",
+    "والحدّ يُفحص لا يُفترض"
+   ],
+   "narration": "تبقى الحدود: النقص عند الصفر لا يغيّر الرقم، لأن الزر معطّل أصلًا لكن الاختبار يثبت السلوك لا الحالة، والتصفير بعد الزيادة يعيد العدّاد إلى صفر. وفحص الحدّ السفلي تحديدًا هو ما يمنع عطلًا كلاسيكيًا: عدّاد ينزل إلى سالب واحد لأن أحدهم عدّل شرط التعطيل ولم يلاحظ أحد.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--accident-counter-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تثبيت userEvent",
+   "title_en": "Install userEvent",
+   "title_px": 88,
+   "byline": "القسم التالي · تثبيت userEvent",
+   "url": "/book/kinney/testing/accident-counter-with-user-event/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: تثبيت userEvent، أي الأداة التي تجعل هذا النقر حقيقيًا.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

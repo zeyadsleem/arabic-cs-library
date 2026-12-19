@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--cloudfront-distribution-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cloudfront-distribution-solution.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudfront-distribution-solution-p01",
+   "kicker": "لماذا ينجح",
+   "kicker_en": "Why this works",
+   "title": "حاوية خاصة وموزّع يقرأ",
+   "title_en": "A private bucket, a reader in front",
+   "items": [
+    "عنصر تحكّم يبقي الحاوية خاصة",
+    "ويسمح للموزّع بقراءة ما يحتاجه المستخدم",
+    "والموزّع نقطة التشفير والكاش والترويسات"
+   ],
+   "narration": "يبقي عنصر التحكّم في الوصول إلى الأصل حاوية التخزين خاصة مع السماح للموزّع بقراءة الملفات التي يحتاجها مستخدموك. ويصبح الموزّع نقطة فرض التشفير والتخزين المؤقت وترويسات الأمان، ولهذا يجلس بين مستخدميك والحاوية، لا بجانبها.",
+   "duration": 15.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudfront-distribution-solution-p02",
+   "kicker": "الوصول إلى الأصل",
+   "kicker_en": "Origin access",
+   "title": "توقيع يمنع الوصول المباشر",
+   "title_en": "Signing that blocks direct access",
+   "items": [
+    "أنشئ عنصر التحكّم أولًا",
+    "واحفظ معرّفه لتهيئة التوزيع",
+    "ثم حدّث سياسة الحاوية لتسمح له وحده"
+   ],
+   "narration": "أنشئ عنصر التحكّم في الوصول إلى الأصل قبل التوزيع، واحفظ المعرّف الذي يعود لك لأن التوزيع يحتاجه. ثم حدّث سياسة الحاوية لتسمح للموزّع بالقراءة وترفض كل ما عداه، فتصير الحاوية خاصة من الخارج ومقروءة من الموزّع وحده.",
+   "duration": 16.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudfront-distribution-solution-p03",
+   "kicker": "توجيه الصفحة الواحدة",
+   "kicker_en": "Single-page routing",
+   "title": "استجابات خطأ تخدم الواجهة",
+   "title_en": "Error responses that serve the app",
+   "items": [
+    "المسار العميق يطلب ملفًا غير موجود",
+    "فاستجابة خطأ مخصّصة تعيد صفحة التطبيق",
+    "فيتصرّف الموقع كموجّه لا ككومة أخطاء"
+   ],
+   "narration": "تطبيق الصفحة الواحدة يحتاج أن يتصرّف كموجّه واجهة أمامية. فالمسار العميق يطلب ملفًا غير موجود في الحاوية، ولذلك تجعل استجابات الأخطاء المخصّصة الموزّع يعيد صفحة التطبيق بدل كومة أخطاء كائنات مفقودة. وهذا الفرق بين موقع يفتح على أي مسار وموقع يعمل على الصفحة الأولى وحدها.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudfront-distribution-solution-p04",
+   "kicker": "الترتيب والتحقق",
+   "kicker_en": "Order and verification",
+   "title": "أعد الحجب بعد أن يعمل",
+   "title_en": "Re-enable the block once it works",
+   "items": [
+    "اختبر التوجيه قبل إغلاق الباب",
+    "ثم أعد تفعيل حجب الوصول العام",
+    "وأرفق سياسة الترويسات أخيرًا"
+   ],
+   "narration": "الترتيب هو نصف الحل: اختبر توجيه الصفحة الواحدة قبل أن تغلق الباب، ثم أعد تفعيل حجب الوصول العام بعد أن صار الموزّع يقرأ بتوقيعه، وأرفق سياسة ترويسات الأمان في النهاية. ولو عكست الترتيب لكنت تصلح عطلين في وقت واحد ولا تعرف أيّهما السبب.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--cloudfront-distribution-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نشر Scratch Lab إلى CloudFront",
+   "title_en": "Deploying Scratch Lab to CloudFront",
+   "title_px": 88,
+   "byline": "القسم التالي · نشر Scratch Lab إلى CloudFront",
+   "url": "/book/kinney/aws/deploying-scratch-lab/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: نشر Scratch Lab إلى CloudFront، أي الخطوات نفسها مطبّقة على مشروع كامل.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

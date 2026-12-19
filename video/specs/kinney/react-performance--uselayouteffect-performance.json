@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--uselayouteffect-performance",
+ "book": "kinney",
+ "title": "Performance Characteristics of useLayoutEffect (خصائص الأداء في useLayoutEffect)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--uselayouteffect-performance.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--uselayouteffect-performance-p01",
+   "kicker": "التوقيت",
+   "kicker_en": "The timing",
+   "title": "قبل أن يرسم المتصفح",
+   "title_en": "Before the paint",
+   "items": [
+    "تأثير يعمل تزامنيًا",
+    "بعد تغيير الصفحة",
+    "وقبل الرسم"
+   ],
+   "narration": "هذا الخُطّاف يعمل تزامنيًا بعد تغييرات الصفحة لكن قبل أن يرسم المتصفح. والتوقيت هو كل شيء هنا: يجعله قويًا في منع العيوب البصرية، وقد يجعله مكلفًا جدًا، لأن كل ما يفعله يحدث قبل أن يرى المستخدم شيئًا.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--uselayouteffect-performance-p02",
+   "kicker": "المقارنة",
+   "kicker_en": "The comparison",
+   "title": "خُطّافان بتوقيتين",
+   "title_en": "Two hooks, two timings",
+   "items": [
+    "الأول بعد الرسم",
+    "والثاني قبله",
+    "والفرق في ما يراه المستخدم"
+   ],
+   "narration": "ثمة خُطّافان للتأثيرات بعد التصيير، والفرق بينهما في علاقتهما بالرسم: أحدهما يعمل بعد أن يرى المستخدم الصفحة، والآخر قبله. والاختيار بينهما يحدّد هل يرى المستخدم الصفحة في موضعها الأول ثم تقفز، أم لا يراها إلا في موضعها الأخير.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--uselayouteffect-performance-p03",
+   "kicker": "الكلفة",
+   "kicker_en": "The cost",
+   "title": "احجب الرسم لحظة",
+   "title_en": "Block the paint briefly",
+   "items": [
+    "التأثير يحجب الرسم",
+    "فكل عمل فيه مرئي",
+    "في زمن الاستجابة"
+   ],
+   "narration": "الكلفة أن التأثير يحجب رسم المتصفح حتى ينتهي: أي عمل ثقيل فيه يظهر تأخيرًا مباشرًا في الإحساس بالسرعة. ولهذا يُستخدم لحالات قليلة يعتمد فيها الشكل على قياس فوري، لا لقراءة بيانات أو اشتراك أو أي عمل غير عاجل.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--uselayouteffect-performance-p04",
+   "kicker": "القرار",
+   "kicker_en": "The decision",
+   "title": "ابدأ بالآخر",
+   "title_en": "Start with the other one",
+   "items": [
+    "جرّب الخُطّاف المتأخّر أولًا",
+    "وإلى الأول إن ظهر عيب",
+    "ولا تعكسهما"
+   ],
+   "narration": "القرار العملي أن تبدأ بالخُطّاف الذي يعمل بعد الرسم، وتنتقل إلى الآخر فقط إن ظهر عيب بصري لا يُحلّ بغيره. وأكثر ما يحدث أن الناس يعكسون: يستخدمون الحاجب في كل مكان ثم يبحثون عن سبب بطء لا يعرفون من أين جاء.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--uselayouteffect-performance-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "واجهة انتقالات العرض في React",
+   "title_en": "View Transitions API for React",
+   "title_px": 88,
+   "byline": "القسم التالي · واجهة انتقالات العرض في React",
+   "url": "/book/kinney/react-performance/view-transitions-api/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى واجهة انتقالات العرض في React.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

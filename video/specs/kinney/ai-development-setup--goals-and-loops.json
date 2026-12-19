@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--goals-and-loops",
+ "book": "kinney",
+ "title": "Goals and Loops (الأهداف والحلقات)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Goals and Loops",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--goals-and-loops.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-goals-and-loops-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "أمران يخلط الناس بينهما",
+   "title_en": "Two commands people confuse",
+   "items": [
+    "أحدهما يكرّر طلبًا وفق جدول داخل الجلسة",
+    "والآخر يُبقي الوكيل يعمل حتى يتحقّق شرط",
+    "فالأول للانتظار والثاني للعمل"
+   ],
+   "narration": "عاجلًا أو آجلًا ستريد أن يواصل الوكيل العمل دونك، وتشحن الأداة أمرين لذلك ويخلط الناس بينهما: أحدهما يكرّر طلبًا وفق جدول يعيش داخل جلستك المفتوحة، والآخر يُبقي الوكيل يعمل حتى يقرّر مُقيّم أن شرطًا كتبته قد تحقّق. فالنسخة المختصرة أن الأول للانتظار والثاني للعمل.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-goals-and-loops-p02",
+   "kicker": "الوظائف",
+   "kicker_en": "The four jobs",
+   "title": "أربع وظائف لكل حلقة",
+   "title_en": "Four jobs every loop needs",
+   "items": [
+    "المُشغِّل الذي يبدأ الدورة التالية",
+    "والهدف الذي ينبغي أن يصير صحيحًا",
+    "والمُحكِّم الذي يقرّر والحاكم الذي يوقف"
+   ],
+   "narration": "كل حلقة آلية تحتاج أربع وظائف: المُشغِّل، أي ما يبدأ الدورة التالية؛ والهدف، أي ما ينبغي أن يصير صحيحًا؛ والمُحكِّم، أي ما يقرّر هل صار صحيحًا، ويجب أن يكون شيئًا لا يستطيع الوكيل تحريره أو المجادلة فيه؛ والحاكم، أي ما يفرض التوقّف من حدود على الوقت والدورات والرموز والإنفاق، مع كشف التعطّل ومفتاح إيقاف.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-goals-and-loops-p03",
+   "kicker": "الهدف",
+   "kicker_en": "The goal",
+   "title": "خمسة عناصر للهدف الجيد",
+   "title_en": "Five parts of a good goal",
+   "items": [
+    "المحصّلة والدليل والقيود",
+    "والميزانية والعائق",
+    "والقيود أسهل ما يُنسى"
+   ],
+   "narration": "الهدف الجيد يضمّ خمسة: المحصّلة، أي الحالة التي تريدها عند الانتهاء؛ والدليل، أي ما ينبغي أن يعرضه الوكيل لإثبات وصوله، وهو ما ينظر إليه المُحكِّم؛ والقيود، أي ما يجب ألا يمسّه في الطريق؛ والميزانية، أي كم من الوقت أو الدورات أو المال؛ والعائق، أي ما يُحتسب تعطّلًا وما يفعله حياله. والقيود أسهل ما يُنسى لأن لا وظيفة من الوظائف الأربع تغطّيها.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-goals-and-loops-p04",
+   "kicker": "الصياغة",
+   "kicker_en": "Wording",
+   "title": "اجعل الهدف قابلًا للتكذيب",
+   "title_en": "Make the target falsifiable",
+   "code": "Make this polished.            <- vague\nThe following tests must pass,\nand the API examples must match the docs.   <- checkable",
+   "code_caption": "من صيغة لا تُفحص إلى صيغة تُفحص",
+   "narration": "الفرق بين هدف وهدف هو قابلية التكذيب: طلب أن تجعل شيئًا مصقولًا لا يستطيع مُحكِّم فحصه، فيصير الحكم ذوقًا. أما اشتراط أن تنجح اختبارات بعينها وأن تطابق الأمثلة الوثائق فهو ما يمكن فحصه ويستطيع الوكيل أن يعرف أنه لم يصل إليه. والحدود في كل ذلك عليك أنت لا على الوكيل.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-goals-and-loops-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأهداف والحلقات عمليًا",
+   "title_en": "Goals and Loops in Practice",
+   "title_px": 88,
+   "byline": "القسم التالي · الأهداف والحلقات عمليًا",
+   "url": "/book/kinney/ai-development-setup/goals-and-loops-in-practice/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تطبيق ذلك دون أن تستيقظ على مفاجأة: الأهداف والحلقات عمليًا.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

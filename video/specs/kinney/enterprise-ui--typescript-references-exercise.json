@@ -1,0 +1,108 @@
+{
+ "id": "kinney/enterprise-ui--typescript-references-exercise",
+ "book": "kinney",
+ "title": "Exercise 5: TypeScript References (التمرين 5: مراجع TypeScript)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--typescript-references-exercise.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--typescript-references-exercise-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "سطر واحد يعيد كل شيء",
+   "title_en": "One line rechecks everything",
+   "items": [
+    "كل حزمة تُفحص باستقلال",
+    "وتغيير نوع يفرض إعادة فحص",
+    "لكل حزمة تستوردها"
+   ],
+   "narration": "يفحص المدقّق كل حزمة باستقلال، فتغيير نوع في حزمة مشتركة يفرض إعادة فحص كاملة لكل حزمة تستوردها، وقد لا يكون تغيّر سوى سطر. والتمرين يضيف علم البناء المركّب ومصفوفات المراجع إلى إعداد كل حزمة، فيتتبّع المدقّق الاعتمادات العابرة ويترك ما لم تتغيّر مدخلاته.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--typescript-references-exercise-p02",
+   "kicker": "خط الأساس",
+   "kicker_en": "The baseline",
+   "title": "قِس قبل أن تغيّر",
+   "title_en": "Measure before you change",
+   "items": [
+    "الفحص يبدأ من الصفر كل مرة",
+    "ومخزن الأداة على مستوى المهمة",
+    "فإذا تغيّر المدخل أُعيد كله"
+   ],
+   "narration": "ابدأ بالقياس قبل التغيير: شغّل الفحص ولاحظ الزمن، فكل حزمة تبدأ من الصفر ولا حالة تزايدية بينها. والتشغيلة الثانية سريعة لأن أداة التنسيق تخزّن النتيجة، لكن ذلك مخزن مهمة لا مخزن مدقّق، فإن تغيّرت المدخلات يعاد الفحص كاملًا من جديد.",
+   "duration": 18.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--typescript-references-exercise-p03",
+   "kicker": "المراجع",
+   "kicker_en": "References",
+   "title": "رسم بياني وتعريفات تُقرأ",
+   "title_en": "A graph and declaration files",
+   "items": [
+    "العلم المركّب يجعل المشروع جزءًا من بناء",
+    "وكل حزمة تولّد تعريفاتها وبياناتها",
+    "فتُتخطى ما لم تتغيّر"
+   ],
+   "narration": "علم البناء المركّب يخبر المدقّق أن المشروع جزء من بناء أكبر، ومصفوفة المراجع تنشئ رسمًا بيانيًا يحاكي اعتمادات الحزم. فكل حزمة تولّد ملفات تعريفات يقرؤها ما تحتها بدل إعادة تحليل المصدر، وملف بيانات يصف ما فُحص، فتُتخطى الحزم التي لم تتغيّر تعريفاتها.",
+   "duration": 19.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--typescript-references-exercise-p04",
+   "kicker": "مستويان",
+   "kicker_en": "Two levels",
+   "title": "مهمة كاملة وملف داخل المهمة",
+   "title_en": "A whole task and a file inside it",
+   "items": [
+    "الأداة تتخطى المهمة",
+    "والمدقّق يتخطى الملف",
+    "ومعًا يقلّ العمل مرتين"
+   ],
+   "narration": "المخزنان متكاملان لا متكرران: أداة التنسيق تتخطى مهمة كاملة حين لا تتغيّر مدخلاتها، والمدقّق يتخطى ملفات داخل المهمة حين يُعاد تشغيلها. فالأول يعمل على حبيبات المهمة والثاني على حبيبات الملف، ومعًا يقلّلان العمل على مستويين، وهذا فرق بين فحص يعطّل سيرك وآخر تكاد لا تلاحظه.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--typescript-references-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كتابة قواعد ESLint الخاصة بنا",
+   "title_en": "Writing Our Own ESLint Rules",
+   "title_px": 88,
+   "byline": "القسم التالي · كتابة قواعد ESLint الخاصة بنا",
+   "url": "/book/kinney/enterprise-ui/writing-eslint-rules/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: كتابة قواعد ESLint الخاصة بنا، أي الطبقة التي تفرض القواعد بعد أن صار الفحص سريعًا.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

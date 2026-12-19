@@ -1,0 +1,97 @@
+{
+ "id": "kinney/testing--clearing-restoring-and-resetting-mocks",
+ "book": "kinney",
+ "title": "Clearing, Restoring, and Resetting Mocks (مسح البدائل المُحاكاة واستعادتها وإعادة ضبطها)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Clearing, Restoring, and Resetting Mocks",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--clearing-restoring-and-resetting-mocks.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-clearing-restoring-and-resetting-mocks-p01",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "بديل يبقى أطول من اللازم",
+   "title_en": "A mock that outlives its test",
+   "items": [
+    "المضاهاة جيدة حين تكون مقصودة",
+    "لكن القديمة تطاردك",
+    "فتصير رائحة في الشيفرة"
+   ],
+   "narration": "المضاهاة أمر جيد تمامًا عندما تكون مقصودة، لكنها ستطاردك إن بقيت البدائل القديمة فترة أطول من اللازم. فبعد أن تحاكي شيئًا تريد أن تتأكّد أن أثره لا يبقى. ولهذا فإن المسح والاستعادة وإعادة الضبط أجزاء جوهرية في صندوق الأدوات. والفرق بينها صغير في الاسم وكبير في الأثر.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-clearing-restoring-and-resetting-mocks-p02",
+   "kicker": "المسح",
+   "kicker_en": "Clear",
+   "title": "سجل فارغ وتنفيذ باق",
+   "title_en": "An empty record, the code stays",
+   "code": "myFunc('arg1');\nmyFunc('arg2');\nmyFunc.mockClear();\n// calls length is back to 0",
+   "code_caption": "يمسح السجل ويُبقي السلوك",
+   "narration": "المسح يمحو ما عرفه البديل عن استدعاءاته وما أعاده، ويُبقي التنفيذ كما هو. فيُستخدم حين أردت تتبّع خطوات ثم تريد البدء بسجل نظيف. والقاعدة أن تعرف أن المسح لا يعيد السلوك الأصلي: من يظن أنه أزال المضاهاة بالمسح يترك بديلًا يعمل ويظن أنه تخلّص منه. والفرق بين الاثنين يظهر في الاختبار التالي.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-clearing-restoring-and-resetting-mocks-p03",
+   "kicker": "الضبط",
+   "kicker_en": "Reset",
+   "title": "سجل فارغ وتنفيذ فارغ",
+   "title_en": "An empty record and an empty body",
+   "code": "myFunc.mockReset();\n// calling it now returns undefined",
+   "code_caption": "يمسح ويعيد التنفيذ إلى فراغ",
+   "narration": "إعادة الضبط تفعل ما يفعله المسح وتزيد عليه: تستبدل التنفيذ الداخلي بدالة فارغة. فتُستخدم حين أفسدت القيم المُعادة وتريد البدء من جديد بلا إعادة بناء البديل. والقاعدة أن تختارها حين لا يهمّك السلوك السابق. أما إن كنت تريد استعادة الوظيفة الأصلية فعلًا فهذه ليست الأداة.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-clearing-restoring-and-resetting-mocks-p04",
+   "kicker": "الاستعادة",
+   "kicker_en": "Restore",
+   "title": "عودة الوظيفة الأصلية",
+   "title_en": "The original comes back",
+   "code": "vi.spyOn(Math, 'random').mockReturnValue(0.5);\nMath.random.mockRestore();\n// randomness is back",
+   "code_caption": "إزالة البديل تمامًا",
+   "narration": "الاستعادة تُعيد الوظيفة الأصلية وتزيل البديل، فتنصرف وكأن شيئًا لم يكن. وهي المناسبة حين تنتهي من المضاهاة في اختبار واحد. والقاعدة أن تكون الاستعادة هي الأصل في نهاية كل اختبار يضع بديلًا على دالة عامة، لأن ما يُترك يعمل يغيّر نتائج اختبارات لا علاقة لها به. وهذا أصعب أنواع الفشل تشخيصًا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-clearing-restoring-and-resetting-mocks-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التجسس على وسائط الدوال",
+   "title_en": "Spying on Function Arguments",
+   "title_px": 88,
+   "byline": "القسم التالي · التجسس على وسائط الدوال",
+   "url": "/book/kinney/testing/testing-function-arguments/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التجسس على وسائط الدوال: التجسس على وسائط الدوال.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/openclaw--subagents-and-orchestration",
+ "book": "kinney",
+ "title": "Subagents and Orchestration (الوكلاء الفرعيون والتنسيق)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "Lecture 7 of 16 (المحاضرة 7 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--subagents-and-orchestration.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw--subagents-and-orchestration-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "وكيل يبدأ وكيلًا",
+   "title_en": "An agent that starts an agent",
+   "items": [
+    "تشغيل في الخلفية",
+    "بجلسة خاصة",
+    "يبلّغ حين ينتهي"
+   ],
+   "narration": "الوكيل الفرعي تشغيل في الخلفية يبدأه وكيلك ليتولّى جزءًا من مهمة: يحصل على جلسته الخاصة، ويعمل بسياقه الخاص، ويبلّغ حين ينتهي. وبهذا لا تنتظر المهمة الطويلة في محادثتك، ولا تختلط تفاصيلها بما يجري عندك.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--subagents-and-orchestration-p02",
+   "kicker": "التوليد",
+   "kicker_en": "Spawning",
+   "title": "نداء يعود فورًا",
+   "title_en": "A call that returns at once",
+   "items": [
+    "اطلب وكيلًا فرعيًا",
+    "فيستدعي أداة التوليد",
+    "ويعود بمعرّف لا بنتيجة"
+   ],
+   "narration": "التوليد خطوة واحدة: تطلب من وكيلك أن يولّد وكيلًا فرعيًا، فيستدعي أداة التوليد بمهمة، ويعود النداء فورًا بمعرّف. والمهم أن النداء لا ينتظر الابن، فوكيلك يبقى متاحًا لك في أثناء عمل الابن.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--subagents-and-orchestration-p03",
+   "kicker": "السياق",
+   "kicker_en": "Context",
+   "title": "ما يحصل عليه الابن",
+   "title_en": "What the child gets",
+   "items": [
+    "المهمة وتعليمات المستودع",
+    "لا كل ما تعرفه أنت",
+    "فاعرف ما ينقصه"
+   ],
+   "narration": "الابن يبدأ بسياق جديد: المهمة التي مرّرتها، وتعليمات المستودع التي يقرأها كل وكيل. وهو لا يحصل على كل ما تعرفه أنت عن مشروعك، ولهذا تكتب المهمة كأنها لشخص لم يشاركك المحادثة، وإلا افترض الابن ما لا يعرفه.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw--subagents-and-orchestration-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "تقرير وحالة",
+   "title_en": "A report and a status",
+   "items": [
+    "إجابة نهائية",
+    "وحالة وزمن وتكلفة",
+    "فيمكن أن تعتمد عليه"
+   ],
+   "narration": "الأثر أن الابن يعود بتقرير: إجابته النهائية، وحالة تقول هل انتهى أم أخطأ أم تجاوز الوقت، وسطر إحصاءات بالزمن والتكلفة. وهذا ما يجعله قابلًا للاعتماد، لأن ما يعود ليس نصًّا فقط بل نتيجة تعرف كيف تقيسها.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw--subagents-and-orchestration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة ACPX لبيئة التشغيل",
+   "title_en": "The ACPX Runtime Plugin",
+   "title_px": 88,
+   "byline": "القسم التالي · إضافة ACPX لبيئة التشغيل",
+   "url": "/book/kinney/openclaw/acpx-runtime-plugin/",
+   "note": "OpenClaw — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى إضافة ACPX لبيئة التشغيل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

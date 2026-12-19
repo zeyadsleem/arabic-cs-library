@@ -1,0 +1,90 @@
+{
+ "id": "kinney/storybook--creating-an-icon-component",
+ "book": "kinney",
+ "title": "Creating an Icon Component (إنشاء مكوّن أيقونة)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--creating-an-icon-component.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--creating-an-icon-component-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "قيّد الأيقونات المتاحة",
+   "title_en": "Limit the icons",
+   "items": [
+    "اسم واحد لكل أيقونة",
+    "وقائمة مغلقة في النوع",
+    "فيُكمل المحرّر لك"
+   ],
+   "narration": "مكوّن الأيقونة هنا ساذج عن قصد، والهدف منه شيئان: أن يحدّد عدد الأيقونات المتاحة، وأن تساعدك الإكمال التلقائي في العثور على ما تحتاجه. فبدلًا من استيراد أي أيقونة من المكتبة في أي موضع، تمرّ كلها من اسم واحد.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--creating-an-icon-component-p02",
+   "kicker": "الربط",
+   "kicker_en": "The mapping",
+   "title": "خريطة الأسماء",
+   "title_en": "The name map",
+   "items": [
+    "سجلّ يربط الاسم بالمكوّن",
+    "ونوع يمنع غير المسجّل",
+    "فتصير القائمة مصدر الحقيقة"
+   ],
+   "narration": "الخريطة هي قلب المكوّن: سجلّ يربط كل اسم من أسماء النوع إلى مكوّن الأيقونة المقابل. وحين يكون النوع قائمة مغلقة، لا يستطيع أحد أن يمرّر اسمًا غير موجود، ولا أن يمرّر مكوّنًا لم تسجّله، فالخطأ يظهر في المحرّر لا في الصفحة.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--creating-an-icon-component-p03",
+   "kicker": "الأثر",
+   "kicker_en": "The cost",
+   "title": "سعر القائمة المغلقة",
+   "title_en": "The cost of a closed list",
+   "items": [
+    "إضافة أيقونة تحتاج تعديلين",
+    "لكن الشكل يبقى واحدًا",
+    "والتغيير في مكان واحد"
+   ],
+   "narration": "ثمن القائمة المغلقة أن كل أيقونة جديدة تحتاج سطرين: اسمًا في النوع وربطًا في الخريطة. وفي المقابل يبقى الشكل واحدًا في كل موضع، ويصير تغيير أيقونة أو حجمها قرارًا في مكان واحد، وهذا ما يجعل هذه السذاجة قرارًا لا سهوًا.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--creating-an-icon-component-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المعاملات",
+   "title_en": "Parameters",
+   "title_px": 88,
+   "byline": "القسم التالي · المعاملات",
+   "url": "/book/kinney/storybook/parameters/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى المعاملات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

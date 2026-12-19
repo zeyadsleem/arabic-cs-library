@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--island-architecture",
+ "book": "kinney",
+ "title": "Island Architecture (معمارية الجزر)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Island Architecture",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--island-architecture.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-island-architecture-p01",
+   "kicker": "الملاحظة",
+   "kicker_en": "The observation",
+   "title": "صفحة ساكنة تُرطَّب كاملة",
+   "title_en": "A static page, hydrated whole",
+   "items": [
+    "معظم الصفحات ليست تطبيقات تفاعلية",
+    "بل ترميز ساكن وعناصر ديناميكية قليلة",
+    "ومع ذلك تُرسل الشيفرة للشجرة كلها"
+   ],
+   "narration": "معظم الصفحات ليست تطبيقات تفاعلية بالكامل: صفحة منتج أو مقال أو توثيق تحتوي قدرًا كبيرًا من الترميز الساكن وعددًا محدودًا من عناصر التحكّم. ومع ذلك يظل الترطيب التقليدي للصفحة كاملة يُرسل شيفرة وعمل ترطيب لشجرة التطبيق بأكملها، بما فيها مناطق لم تكن تحتاج تفاعلية في المتصفح أصلًا.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-island-architecture-p02",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "جزر تفاعلية في بحر ساكن",
+   "title_en": "Interactive islands in a static sea",
+   "items": [
+    "المحتوى الساكن يُرسل ترميزًا خالصًا",
+    "والمناطق التفاعلية تُعلَّم كجزر",
+    "وكل جزيرة تحمّل شيفرتها وترطّب نفسها"
+   ],
+   "narration": "الفكرة أن المحتوى الساكن يُرسل ترميزًا خالصًا، والمناطق التفاعلية تُعلَّم كجزر لكل منها شيفرتها. فيرسم المتصفح الصفحة فورًا، ثم تحمّل كل جزيرة شيفرتها عند الحاجة وترطّب نفسها وحدها. فالوفر ليس في حجم الشيفرة فقط، بل في العمل الذي لا يحدث: لا ترطيب لشجرة كاملة من أجل زر واحد.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-island-architecture-p03",
+   "kicker": "الساذج",
+   "kicker_en": "Naive",
+   "title": "نسخة ساذجة تفهم الفكرة",
+   "title_en": "A naive version that shows the idea",
+   "code": "<h1>Mostly HTML</h1>\n<p>No JavaScript for any of this.</p>\n<button id=\"counter\">Clicks: 0</button>\n<script type=\"module\">\n  let count = 0;\n  const btn = document.querySelector('#counter');\n  btn.addEventListener('click', () => {\n    btn.textContent = `Clicks: ${++count}`;\n  });\n</script>",
+   "code_caption": "ترميز ساكن وسكربت صغير لزر واحد",
+   "narration": "النسخة الساذجة توضّح الفكرة: ترميز ساكن لا تحتاج فيه إلى شيفرة، وسكربت صغير مربوط بزر واحد. هذا ليس إطار عمل بل تصوّر لما يحدث: الجزيرة هي المنطقة التي تحتاج تفاعلية، وما حولها لا يُرسل له شيء. والأنظمة الحقيقية تفعل ذلك بمكوّنات وإعلانات، لكن المبدأ واحد.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-island-architecture-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "حين لا تفيد الجزر",
+   "title_en": "When islands stop helping",
+   "items": [
+    "صفحة معظمها تفاعلي لا تستفيد",
+    "وتعقيد الإعلان يكلّف وقتًا",
+    "والتنقّل بين الجزر يشترط حالة مشتركة"
+   ],
+   "narration": "الجزر تفيد الصفحات التي معظمها ساكن، ولا تفيد تطبيقًا معظمه تفاعلي: هناك يصير كل شيء جزيرة والوفر صفرًا، ويبقى التعقيد. وتحتاج أيضًا إلى حالة مشتركة بين الجزر أن تُدار بحذر، وإلا صار التواصل بينها أغلى مما وفّرته. فاختر المعمارية بحسب نسبة الساكن إلى التفاعلي في صفحاتك.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-island-architecture-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مكوّنات الخادم والتصيير المتدفّق من الخادم",
+   "title_en": "Server Components and Streaming SSR",
+   "title_px": 88,
+   "byline": "القسم التالي · مكوّنات الخادم والتصيير المتدفّق من الخادم",
+   "url": "/book/kinney/enterprise-ui/server-components-and-streaming/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مكوّنات الخادم والتصيير المتدفّق من الخادم: مكوّنات الخادم والتصيير المتدفّق من الخادم.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

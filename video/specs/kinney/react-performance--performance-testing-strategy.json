@@ -1,0 +1,103 @@
+{
+ "id": "kinney/react-performance--performance-testing-strategy",
+ "book": "kinney",
+ "title": "Performance Testing Strategy (استراتيجية اختبار الأداء)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Performance Testing Strategy",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--performance-testing-strategy.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-performance-testing-strategy-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "الأداء بلا اختبار أمنيات",
+   "title_en": "Performance without tests is wishful",
+   "items": [
+    "تحسّن اليوم وقد تُلغي ميزة غدًا عملك",
+    "والاختبار يلتقط الانحدار",
+    "ويجعل الأداء همًّا في العملية"
+   ],
+   "narration": "الأداء بلا اختبارات مجرّد أمنيات: تحسّن مكوّنًا اليوم، ثم تُلغي إضافة ميزة غدًا كل عملك بلا أن يشتكي أحد. والاختبار لا يلتقط الانحدار فقط، بل يرسّخ الأداء همًّا في العملية، فتُقيَّم كل تغيير لا من حيث الصحة وحدها بل من حيث أثرها في تجربة المستخدم. وهذا التغيير في المعيار هو الأهم.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-performance-testing-strategy-p02",
+   "kicker": "الهرم",
+   "kicker_en": "Pyramid",
+   "title": "ثلاث طبقات بأحجام مختلفة",
+   "title_en": "Three layers of different sizes",
+   "items": [
+    "اختبارات وحدة للتصيير والخطّافات",
+    "واختبارات تكامل لتحميل الصفحة والتدفقات",
+    "وقليل من الاختبارات الشاملة"
+   ],
+   "narration": "لاختبار الأداء هرم كهرم الاختبارات الوظيفية: كثرة في الأسفل للتصيير والخطّافات والدوال والذاكرة، وأقل في الوسط لتحميل الصفحة وتدفقات التفاعل وإدارة الحالة والتكامل، وقليل في الأعلى للتجربة كاملة. والسبب أن الاختبار السريع يعطي تغذية راجعة فورية، والبطيء يُشغَّل قليلًا. ومن يقلب الهرم ينتظر طويلًا ليعرف خطأً صغيرًا.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-performance-testing-strategy-p03",
+   "kicker": "الوحدة",
+   "kicker_en": "Unit",
+   "title": "قِس كلفة التصيير",
+   "title_en": "Measure render cost",
+   "code": "import { render } from '@testing-library/react';\nimport { Profiler } from 'react';\n\ninterface RenderMetrics {\n  renderTime: number;\n  commitTime: number;\n  actualDuration: number;\n  baseDuration: number;\n  startTime: number;\n}",
+   "code_caption": "زمن التصيير والالتزام",
+   "narration": "اختبار الوحدة للأداء يقيس كلفة تصيير مكوّن: زمن التصيير وزمن الالتزام والمدة الفعلية والمدة الأساسية. والمقارنة بين الفعلي والأساسي تكشف ما تضيفه إعادة التصيير. وهذا ما يسمح باختبار يمرّ أو يفشل عند حدّ معروف، بدل الحكم بالعين على السرعة. والقيمة الحقيقية أن التدهور يُلتقط في اختبار سريع لا في شكوى.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-performance-testing-strategy-p04",
+   "kicker": "الحد",
+   "kicker_en": "The limit",
+   "title": "أرقام اختبار الأداء هشّة",
+   "title_en": "Performance numbers are brittle",
+   "items": [
+    "الزمن يتغيّر بحسب الجهاز والحمل",
+    "فحدّ صارم يفشل بلا سبب",
+    "فاستخدم نسبًا واتجاها لا رقمًا مطلقًا"
+   ],
+   "narration": "الحدّ العملي أن أرقام الأداء في الاختبارات هشّة: الزمن يتغيّر بحسب الجهاز والحمل ونسخة المكتبات، وحدّ صارم قد يفشل في كل بناء بلا تغيير حقيقي. والعلاج أن تقيس نسبًا أو اتجاهًا أو مقارنة بخط أساس، لا رقمًا مطلقًا. ومن يجعل الاختبار صارمًا أكثر من اللازم يتعلّم فريقه تجاهل الفشل، فيفقد الاختبار قيمته.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-performance-testing-strategy-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تلميحات الأولوية وتحميل الموارد",
+   "title_en": "Priority Hints & Resource Loading",
+   "title_px": 88,
+   "byline": "القسم التالي · تلميحات الأولوية وتحميل الموارد",
+   "url": "/book/kinney/react-performance/priority-hints-resource-loading/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى تلميحات الأولوية وتحميل الموارد، انتقل إلى تلميحات الأولوية وتحميل الموارد.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

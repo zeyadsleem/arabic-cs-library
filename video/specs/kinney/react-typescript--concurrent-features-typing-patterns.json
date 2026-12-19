@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--concurrent-features-typing-patterns",
+ "book": "kinney",
+ "title": "Concurrent Features Typing Patterns (أنماط تحديد الأنواع للخصائص التزامنية)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--concurrent-features-typing-patterns.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--concurrent-features-typing-patterns-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "تحديث لا يسدّ غيره",
+   "title_en": "An update that does not block",
+   "items": [
+    "العمل صار قابلًا للمقاطعة",
+    "فالتحديث الثقيل لا يوقف كل شيء",
+    "فتُبقي الواجهة حيّة"
+   ],
+   "narration": "الخصائص التزامنية تشبه مراقب تدفّق لتحديثات واجهتك: بدلًا من أن يسدّ كل تحديث ما سواه، يستطيع React أن يقاطع العمل ويعود إليه. والفائدة أن تحديثًا ثقيلًا لم يعد يجمّد الواجهة كلها في أثناء عمله.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--concurrent-features-typing-patterns-p02",
+   "kicker": "النموذج",
+   "kicker_en": "The model",
+   "title": "كل شيء أو لا شيء",
+   "title_en": "All or nothing",
+   "items": [
+    "التصيير القديم يحجز الخيط",
+    "حتى ينتهي كل العناصر",
+    "فالتفاعل ينتظر"
+   ],
+   "narration": "قبل ذلك كان التصيير كل شيء أو لا شيء: يحجز الخيط الرئيسي حتى ينتهي من كل العناصر، وأي تفاعل ينتظر. والنموذج الذهني الجديد أن العمل يُقسَّم ويُقاطَع، فتصير الأولوية لما يلمسه المستخدم الآن لا لما يبدأ أولًا.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--concurrent-features-typing-patterns-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "ماذا يتغيّر في الأنواع",
+   "title_en": "What changes in the types",
+   "items": [
+    "أنواع الحالة تبقى",
+    "والانتقالات تُوصف",
+    "فالتزامن قرار لا نوع"
+   ],
+   "narration": "أهم ما يخصّ TypeScript أن الخصائص التزامنية لا تغيّر أنواعك كثيرًا: حالة مكوّنك تبقى كما هي، وما يتغيّر هو أين تضع الانتقالات وكيف تصف حالاتها. فالتزامن قرار في التصميم، والأنواع وظيفتها أن تجعل هذا القرار واضحًا لا أن تخفيه.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--concurrent-features-typing-patterns-p04",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "لا تعتمد على ترتيب",
+   "title_en": "Do not depend on order",
+   "items": [
+    "العمل قد يُقاطَع",
+    "فتكتب شيفرة تُنفَّذ مرتين",
+    "فحصّها كأنها تُنفَّذ مرة"
+   ],
+   "narration": "الحذر أن العمل قد يُقاطَع ويُعاد، فتصير الشيفرة التي تفترض التنفيذ مرة واحدة موضع خطأ. واكتب مكوّنك بحيث يكون التنفيذ مرتين بلا أثر، فتصير الأنواع تصف حالة لا سلسلة أحداث، وهذا أنفع من أي نمط نوعي في هذا الباب.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--concurrent-features-typing-patterns-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دليل تصحيح أخطاء TypeScript",
+   "title_en": "Debugging TypeScript Errors Guide",
+   "title_px": 88,
+   "byline": "القسم التالي · دليل تصحيح أخطاء TypeScript",
+   "url": "/book/kinney/react-typescript/debugging-typescript-errors-guide/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى دليل تصحيح أخطاء TypeScript.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--vitest-hooks-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Solution",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--vitest-hooks-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-vitest-hooks-solution-p01",
+   "kicker": "الخطّاف",
+   "kicker_en": "The hook",
+   "title": "تهيئة تتكرّر مرة",
+   "title_en": "Setup written once",
+   "code": "beforeEach(() => {\n  character = new Character('Ada', 'Lovelace', 'Computer Scientist');\n});",
+   "code_caption": "كائن جديد قبل كل اختبار",
+   "narration": "الحل يبدأ بخطّاف تهيئة ينشئ الكائن قبل كل اختبار. فتصير كل حالة اختبار تبدأ من كائن جديد نظيف، ولا تتسرّب تعديلات اختبار إلى آخر. والقاعدة أن تكون التهيئة في خطّاف لا في أعلى الملف، لأن كائنًا واحدًا مشتركًا يجعل الاختبارات تعتمد على ترتيبها. والاعتماد على الترتيب أسوأ من الفشل لأنه يظهر متأخرًا.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-vitest-hooks-solution-p02",
+   "kicker": "الحالة",
+   "kicker_en": "State",
+   "title": "متغيّر خارج الحالات",
+   "title_en": "A variable outside the cases",
+   "items": [
+    "يُعلَن المتغيّر خارج الحالات",
+    "ويُملأ في الخطّاف",
+    "فتستخدمه كل حالة"
+   ],
+   "narration": "المتغيّر يُعلَن خارج الحالات ويُملأ في الخطّاف، فتستخدمه كل حالة بلا إعادة تعريف. وهذا هو الشكل المعتاد للتهيئة المشتركة. والقاعدة أن يكون المتغيّر واضح النطاق ولا يُستخدم إلا في هذا الملف، لأن متغيّرًا مشتركًا بين ملفات يُنتج اعتمادًا خفيًا. والخطّاف يجعل نقطة البداية واحدة ومقروءة.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-vitest-hooks-solution-p03",
+   "kicker": "التوقّع",
+   "kicker_en": "The assertion",
+   "title": "توقّع يقبل القيمة المتغيّرة",
+   "title_en": "An assertion that allows what varies",
+   "code": "expect(character).toEqual({\n  id: expect.any(String),\n  // ...\n});",
+   "code_caption": "معرّف يُوصف بنوعه",
+   "narration": "التوقّع يستخدم وصفًا للنوع بدل قيمة محدّدة في الحقل الذي يتغيّر: المعرّف يجب أن يكون نصًّا، لا أن يساوي نصًّا بعينه. وبهذا يبقى التوقّع حاسمًا في ما يهمّ ومرنًا في ما لا يهمّ. والقاعدة أن تُوصف القيم المتغيّرة بنوعها أو شكلها، لأن محاولة تثبيتها تجعل الاختبار يفشل بلا سبب.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-vitest-hooks-solution-p04",
+   "kicker": "العائد",
+   "kicker_en": "The payoff",
+   "title": "ملف قصير وواضح",
+   "title_en": "A short, clear file",
+   "items": [
+    "تهيئة واحدة وتوقّعات صغيرة",
+    "وكل حالة تُقرأ وحدها",
+    "فالصيانة تصير رخيصة"
+   ],
+   "narration": "العائد أن الملف يبقى قصيرًا وواضحًا: تهيئة واحدة، وكل حالة تُقرأ وحدها بلا معرفة بما قبلها. وبهذا تصير الصيانة رخيصة والإضافة سهلة. والقاعدة أن تكون كل حالة مستقلة قابلة للتشغيل وحدها، لأن الاختبار الذي يحتاج غيره يُنتج فشلًا متسلسلًا يصعب تشخيصه. والخطّاف هو ما يجعل ذلك ممكنًا بلا تكرار.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-vitest-hooks-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار الشيفرة غير المتزامنة",
+   "title_en": "Testing Asynchronous Code",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار الشيفرة غير المتزامنة",
+   "url": "/book/kinney/testing/testing-asynchronous-code/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي اختبار الشيفرة غير المتزامنة: اختبار الشيفرة غير المتزامنة.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

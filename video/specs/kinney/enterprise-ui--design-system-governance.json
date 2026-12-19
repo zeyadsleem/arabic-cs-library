@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--design-system-governance",
+ "book": "kinney",
+ "title": "Design System Governance (حوكمة نظام التصميم)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Design System Governance",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--design-system-governance.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-design-system-governance-p01",
+   "kicker": "التحوّل",
+   "kicker_en": "The shift",
+   "title": "تطبيق واحد ثم كثير",
+   "title_en": "One app, then many",
+   "items": [
+    "بتطبيق واحد نظام التصميم هو شيفرتك",
+    "وبتطبيقات وفرق ومستودعات متعددة",
+    "يتوقف الاتساق عن كونه تلقائيًّا"
+   ],
+   "narration": "عندما تكون لديك تطبيق واحد يصبح نظام التصميم لديك ببساطة شيفرتك: مكوّن زر مشترك وبعض متغيّرات الألوان وربما إعداد أنماط، ولا يحتاج أحد إلى استراتيجية حوكمة لذلك. لكن بمجرد أن تصبح لديك تطبيقات متعددة ومستودعات وفرق وخطوط نشر منفصلة، يتوقف الاتساق عن كونه تلقائيًّا.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-design-system-governance-p02",
+   "kicker": "التباعد",
+   "kicker_en": "The drift",
+   "title": "كل فريق معقول وحده",
+   "title_en": "Every team is reasonable alone",
+   "items": [
+    "كل فريق يتخذ قرارات معقولة محليًّا",
+    "لكنها تتباعد مع الوقت",
+    "وبعد ستة أشهر ثلاث درجات من الأزرق"
+   ],
+   "narration": "كل فريق يتخذ قرارات معقولة محليًّا لكنها تتباعد بمرور الوقت. وبعد ستة أشهر تجد نفسك بثلاث درجات مختلفة من الأزرق، وواجهتين برمجيتين لزر واحد، وقناة دردشة للاستفسارات لا يقرأها أحد. فالتباعد ليس نتيجة خطأ فردي بل نتيجة غياب مرجع مشترك، ولهذا لا يُصلحه التوبيخ بل يُصلحه المرجع.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-design-system-governance-p03",
+   "kicker": "الأساس",
+   "kicker_en": "The foundation",
+   "title": "الرموز أساس مشترك",
+   "title_en": "Tokens as the shared foundation",
+   "code": "/* @acme/design-tokens/tokens.css */\n:root {\n  --acme-color-primary: #2563eb;\n  --acme-color-danger: #dc2626;\n  --acme-space-4: 1rem;\n}",
+   "code_caption": "رموز مسمّاة تُستورد من حزمة واحدة",
+   "narration": "رموز التصميم هي الأساس المشترك: قيم مسمّاة للألوان والمسافات والحدود، تصدر من حزمة واحدة وتُستهلك في كل التطبيقات. فالمعنى يعيش في الاسم لا في القيمة، وتغيير القيمة يقع في مكان واحد. وهذا ما يجعل الاتساق قابلًا للتحقّق بدل أن يكون نيّة: إما أن التطبيق يقرأ من الرموز أو لا.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-design-system-governance-p04",
+   "kicker": "الصيغ",
+   "kicker_en": "Formats",
+   "title": "صيغة واحدة لا تكفي",
+   "title_en": "One format is not enough",
+   "items": [
+    "المتصفح يقرأ متغيّرات والجافاسكربت يقرأ كائنات",
+    "والمنصّات الجوالة تحتاج صيغتها",
+    "فولّد الصيغ من مصدر واحد"
+   ],
+   "narration": "صيغة واحدة لا تكفي: المتصفح يقرأ متغيّرات النمط، والشيفرة تقرأ كائنات، والمنصّات الأخرى تحتاج صيغتها. والحل أن يكون للرموز مصدر واحد، وتُولَّد منه الصيغ كلها بأداة. فتصير كل صيغة نتيجة لا نسخة، ولا يُعدّل أحد قيمة في مكان ويتركها في آخر. والدرس التالي يأخذ الإصدار والنشر بعد الحوكمة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-design-system-governance-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إدارة الإصدارات والنشر",
+   "title_en": "Versioning and Release Management",
+   "title_px": 88,
+   "byline": "القسم التالي · إدارة الإصدارات والنشر",
+   "url": "/book/kinney/enterprise-ui/versioning-and-release-management/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إدارة الإصدارات والنشر: إدارة الإصدارات والنشر.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

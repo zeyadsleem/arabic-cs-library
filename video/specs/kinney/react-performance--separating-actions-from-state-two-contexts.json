@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-performance--separating-actions-from-state-two-contexts",
+ "book": "kinney",
+ "title": "Separating Actions from State: Two Contexts (فصل الإجراءات عن الحالة: سياقان)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Separating Actions from State: Two Contexts",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--separating-actions-from-state-two-contexts.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-separating-actions-from-state-two-contexts-p01",
+   "kicker": "الفخ",
+   "kicker_en": "The trap",
+   "title": "كل تغيّر يُصيّر الجميع",
+   "title_en": "Every change renders everyone",
+   "items": [
+    "السياق يشارك الحالة بين المكوّنات",
+    "وكل تغيّر فيه يُعيد تصيير مستهلكيه",
+    "فالمرونة تكلّف"
+   ],
+   "narration": "السياق أداة قوية لمشاركة الحالة، لكنه يحمل فخًّا في الأداء: كلما تغيّرت قيمة السياق أُعيد تصيير كل مستهلك له. ويصير ذلك مؤلمًا حين تمرّر الحالة ودوال تحديثها عبر السياق نفسه. فالمشكلة ليست في السياق بل في ما وضعته فيه، وفي تكرار إنشاء ما لا يتغيّر.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-separating-actions-from-state-two-contexts-p02",
+   "kicker": "الواحد",
+   "kicker_en": "Single",
+   "title": "دوال تُنشأ في كل تصيير",
+   "title_en": "Functions recreated every render",
+   "code": "const TodoContext = createContext<{\n  todos: Todo[];\n  addTodo: (text: string) => void;\n  toggleTodo: (id: string) => void;\n  deleteTodo: (id: string) => void;\n} | null>(null);",
+   "code_caption": "حالة وإجراءات في سياق واحد",
+   "narration": "الطريقة الأولى التي يفعلها معظمنا: حالة وإجراءات في سياق واحد. والدوال تُنشأ داخل المكوّن فتتغيّر هويتها مع كل تصيير، فتتغيّر قيمة السياق ولو لم تتغيّر الحالة. فتُصيّر كل المستهلكين بلا سبب. والخلل ليس في الدوال بل في وضعهنّ مع الحالة في وعاء واحد.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-separating-actions-from-state-two-contexts-p03",
+   "kicker": "السياقان",
+   "kicker_en": "Two",
+   "title": "حالة في سياق وإجراءات في آخر",
+   "title_en": "State in one, actions in another",
+   "code": "const TodoStateContext = createContext<Todo[]>([]);\nconst TodoActionsContext = createContext<{\n  addTodo: (text: string) => void;\n  toggleTodo: (id: string) => void;\n  deleteTodo: (id: string) => void;\n} | null>(null);",
+   "code_caption": "فصل يقلّل ما يتغيّر",
+   "narration": "الحل أن تفصل: سياق للحالة وسياق للإجراءات. فمن يقرأ الإجراءات فقط لا يُصيّر عند تغيّر الحالة، ومن يقرأ الحالة لا يتأثّر بتغيّر هوية الدوال. والنتيجة أن كل مستهلك يُصيّر لما يقرأه فعلًا. وهذا هو مبدأ التقسيم نفسه: قلّل ما يعتمد عليه المستهلك، يقلّ تصييره.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-separating-actions-from-state-two-contexts-p04",
+   "kicker": "الثبات",
+   "kicker_en": "Stability",
+   "title": "ثبّت الإجراءات مرة",
+   "title_en": "Stabilise the actions once",
+   "items": [
+    "اجعل هوية الدوال مستقرة",
+    "فلا تتغيّر قيمة سياق الإجراءات",
+    "وتظل الاشتراكات هادئة"
+   ],
+   "narration": "الفصل وحده لا يكفي إن ظلت الدوال تُنشأ في كل تصيير: قيمة سياق الإجراءات تتغيّر معها. فالثبات مطلوب أيضًا: تعريف الدوال بحيث تبقى هويتها مستقرة عبر التصييرات. وحينها يصير سياق الإجراءات ثابتًا فعليًا، ولا يُصيّر أحد لأجله. والفصل بلا ثبات نقل للمشكلة لا حلًّا لها.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-separating-actions-from-state-two-contexts-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دقّة تقسيم المكوّنات",
+   "title_en": "Component Granularity Splitting",
+   "title_px": 88,
+   "byline": "القسم التالي · دقّة تقسيم المكوّنات",
+   "url": "/book/kinney/react-performance/component-granularity-splitting/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتفصيل في حدود المكوّنات نفسها، انتقل إلى دقّة تقسيم المكوّنات.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--exemplar-skills",
+ "book": "kinney",
+ "title": "Exemplar Skills (مهارات نموذجية)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Exemplar Skills",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--exemplar-skills.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-exemplar-skills-p01",
+   "kicker": "التحذير",
+   "kicker_en": "The warning",
+   "title": "الإضافات الجاهزة ليست التهيئة",
+   "title_en": "Ready-made plugins are not configuration",
+   "items": [
+    "ثمة إضافات مكدّسة بالمهارات",
+    "ومن المُغري تثبيتها واعتبار التهيئة منتهية",
+    "والنصيحة أن تعاملها كنماذج تحتذى"
+   ],
+   "narration": "ثمة كثير من الإضافات الشائعة المكدّسة بالمهارات، ومن المُغري أن تثبّت بعضها وتعتبر التهيئة منتهية. والنصيحة، وقد تكون موضع جدل، أن تعاملها كنماذج تحتذى وتفصّلها على قاعدة شيفرتك. فمهارة تشرح لغة يعرفها الوكيل أصلًا لا تفعل الكثير، أما مهارة تشرح كيف يفعل مستودعك الأشياء فتفعل.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-exemplar-skills-p02",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "ماذا تشرح المهارة",
+   "title_en": "What the skill explains",
+   "items": [
+    "شرح اللغة العامة لا يضيف شيئًا",
+    "وشرح عُرف مستودعك يضيف كل شيء",
+    "فاكتب ما لا يعرفه الوكيل من خارجك"
+   ],
+   "narration": "الفرق بين مهارة نافعة وأخرى زائدة هو ما تشرحه: شرح اللغة العامة لا يضيف شيئًا لأن الوكيل يعرفها، وشرح عُرف مستودعك يضيف كل شيء لأن الوكيل لا يستطيع استنتاجه. فاكتب ما لا يعرفه من خارج مستودعك: أين توضع الاختبارات، وكيف تُسمّى الفروع، وما الفحص الذي يجب أن ينجح قبل الدمج.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-exemplar-skills-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "مهام تسوء أكثر حين تُفوّض",
+   "title_en": "Tasks that get worse when delegated",
+   "items": [
+    "كل مهمة هنا تبدو قابلة للتفويض",
+    "وكل واحدة منها تسوء أكثر حين تفعل",
+    "لأنها تحتاج أجوبتك أو وجودك"
+   ],
+   "narration": "هذه الصفحة على عكس فهرس الوكلاء: كل مهمة فيها تبدو شيئًا يمكنك تفويضه، وكل واحدة منها تسوء أكثر حين تفعل. والسبب أن بعض المهام تحتاج أجوبتك أنت، وبعضها يحتاج وجودك مراقبًا، وبعضها يحتاج رؤية الجلسة الرئيسية. وتفويض ما يحتاج سياقك يعيد إليك نتيجة لا تعرف كيف تحكم عليها.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-exemplar-skills-p04",
+   "kicker": "البداية",
+   "kicker_en": "Starting",
+   "title": "ابدأ بما يتكرّر عليك",
+   "title_en": "Start with what you repeat",
+   "items": [
+    "اختر المهارة من تكرار حقيقي",
+    "لا من قائمة منشورة",
+    "وأبقها صغيرة بما يكفي للمراجعة"
+   ],
+   "narration": "ابدأ من تكرار حقيقي في مستودعك لا من قائمة منشورة: أي تعليمة تكرّرها في المحادثات تصير مهارة، وأي مهارة لا تستطيع مراجعتها في دقيقة تصير عبئًا. وأبقها صغيرة ومصدّرة بإصدارات، واحذف منها ما بطل عند تغيّر المستودع. فالمهارات سياق قابل للتنفيذ، وعاملها كشيفرة مصدر.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-exemplar-skills-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الوكلاء الفرعيون",
+   "title_en": "Subagents",
+   "title_px": 88,
+   "byline": "مهارات نموذجية · الوكلاء الفرعيون",
+   "url": "/book/kinney/ai-development-setup/subagents/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الوكلاء الفرعيون: الوكلاء الفرعيون.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

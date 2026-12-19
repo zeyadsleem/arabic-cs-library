@@ -1,0 +1,103 @@
+{
+ "id": "kinney/visual-studio-code--launch-config",
+ "book": "kinney",
+ "title": "launch.json (ملف launch.json)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "launch.json",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--launch-config.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-launch-config-p01",
+   "kicker": "القرار",
+   "kicker_en": "The decision",
+   "title": "تشغيل أم تنقيح",
+   "title_en": "Run it or debug it",
+   "items": [
+    "إن أردت تشغيل الخادم فقط فمكانه ملف المهام",
+    "وإن أردت تنقيحه فمكانه ملف التشغيل",
+    "ويمكن الجمع بينهما"
+   ],
+   "narration": "السؤال الأول: هل تريد تشغيل خادم التطوير فقط أم تنقيحه. فإن كان التشغيل وحده فمكانه ملف المهام، وإن كان التنقيح فمكانه ملف التشغيل. وفي الحالة الثالثة تُعرَّف مهمة تشغّل الخادم ويُعدّ مقابل يُرفق المنقّح به. والقاعدة أن يوضع كل شيء في الملف الذي يخصّه، لأن الخلط يُنتج إعدادين يتنازعان. والفرق بين التشغيل والتنقيح هو الفرق بين السرعة والنظر داخل الشيفرة. والاختيار يوفّر وقتًا.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-launch-config-p02",
+   "kicker": "البنية",
+   "kicker_en": "The shape",
+   "title": "نسخة وقائمة إعدادات",
+   "title_en": "A version and a list",
+   "code": "{\n  \"version\": \"0.2.0\",\n  \"configurations\": [\n    { \"name\": \"Run Main Script\", \"type\": \"node\", \"request\": \"launch\", \"program\": \"${workspaceFolder}/src/index.js\" }\n  ]\n}",
+   "code_caption": "خاصيتان في المستوى الأعلى",
+   "narration": "الملف فيه خاصيتان في المستوى الأعلى: النسخة التي تحدّد مخطط الملف ولا تُعدّل عادة، وقائمة إعدادات يعرّف كل كائن فيها طريقة لتشغيل التطبيق أو الإرفاق به. والقاعدة أن يكون لكل سيناريو إعداد مستقل، لأن الإعداد الواحد الذي يخدم كل شيء يصير غامضًا. والقائمة تسمح بتنقيح سكربت أو اختبار أو عملية بعيدة. والاسم هو ما تختاره من القائمة. والتسمية الجيدة تختصر الطريق.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-launch-config-p03",
+   "kicker": "المطلوب",
+   "kicker_en": "The required",
+   "title": "نوع وطلب واسم",
+   "title_en": "Type, request, and a name",
+   "items": [
+    "النوع يحدّد المنقّح المستخدم",
+    "والطلب يحدّد بدء تشغيل أو إرفاق",
+    "والاسم ما تراه في القائمة"
+   ],
+   "narration": "ثلاثة حقول لا تُترك: النوع الذي يحدّد المنقّح المستخدم بحسب اللغة أو البيئة، والطلب الذي يحدّد بدء تشغيل جديد أو إرفاقًا بعملية قائمة، والاسم الذي تراه في القائمة. والقاعدة أن يُختار الطلب بحسب ما تفعله فعلًا: التشغيل لبرنامج يبدأ من عندك، والإرفاق لخادم يعمل بالفعل أو لعملية داخل حاوية. والخطأ بينهما يُنتج منقّحًا لا يتوقّف عند نقاط التوقّف. والفرق يظهر في أول جلسة.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-launch-config-p04",
+   "kicker": "البيئة",
+   "kicker_en": "The environment",
+   "title": "متغيّرات ومجلد وطرفية",
+   "title_en": "Variables, a folder, a terminal",
+   "items": [
+    "متغيّرات مباشرة أو من ملف",
+    "ومجلد عمل للبرنامج",
+    "وطرفية مدمجة للمخرَج والتفاعل"
+   ],
+   "narration": "بقية الإعدادات تضبط بيئة التشغيل: متغيّرات تُكتب مباشرة أو تُقرأ من ملف، ومجلد عمل يبدأ منه البرنامج، وطرفية يظهر فيها المخرَج. والقاعدة أن تُقرأ المتغيّرات من ملف حين تكون كثيرة أو خاصة، لأن كتابتها في الملف تُعرّضها للمشاركة بالخطأ. والطرفية المدمجة أفضل تجربة لأنها تدعم الألوان والإدخال. والمسار النسبي إلى مجلد المشروع يبقى صالحًا عند النقل. والتفاصيل الصغيرة توفّر وقتًا.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-launch-config-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنقيح تطبيقات الويب",
+   "title_en": "Debugging Web Applications",
+   "title_px": 88,
+   "byline": "القسم التالي · تنقيح تطبيقات الويب",
+   "url": "/book/kinney/visual-studio-code/debugging-web-applications/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تنقيح تطبيقات الويب: تنقيح تطبيقات الويب.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

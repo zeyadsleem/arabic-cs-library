@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-typescript--jsx-types-reactnode-reactelement",
+ "book": "kinney",
+ "title": "JSX Types: ReactNode, ReactElement (أنواع JSX: ReactNode وReactElement)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "JSX Types: ReactNode, ReactElement",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--jsx-types-reactnode-reactelement.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-jsx-types-reactnode-reactelement-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "أي نوع للعناصر الفرعية",
+   "title_en": "Which type for children",
+   "items": [
+    "العناصر الفرعية قد تكون أي شيء",
+    "نصًّا أو رقمًا أو عنصرًا أو مصفوفة",
+    "فكيف تُكتب دون كسر الحالات"
+   ],
+   "narration": "العناصر الفرعية قد تكون أي شيء تقريبًا: نصوصًا أو أرقامًا أو عناصر أو مصفوفات أو أجزاء أو حتى لا شيء. والسؤال كيف تكتب نوعها دون أن تكسر نصف حالات الاستخدام أو تكون متساهلًا أكثر من اللازم. والمفتاح ثلاثة أنواع متشابهة، اختيار الخطأ منها يكسر المرونة أو يعطي رسائل خطأ مربكة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-jsx-types-reactnode-reactelement-p02",
+   "kicker": "الهرم",
+   "kicker_en": "The hierarchy",
+   "title": "ثلاثة أنواع بثلاث درجات",
+   "title_en": "Three types, three widths",
+   "items": [
+    "النوع الأوسع يقبل كل ما يُصيَّر",
+    "والأوسط ناتج تعبير",
+    "والأضيق تمثيل خاص"
+   ],
+   "narration": "الأنواع ثلاثة بثلاث درجات: الأوسع يقبل كل ما يستطيع المحرّك تصييره، والأوسط هو ناتج تعبيرات الواجهة، والأضيق تمثيل خاص بتلك التعبيرات. وفهم التسلسل يمنع الحيرة: كل نوع أضيق يشترط أكثر، والنوع الواسع هو الافتراضي الصحيح للعناصر الفرعية. ومن يختار الأضيق يرفض نصوصًا وأرقامًا يريدها فعلًا.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-jsx-types-reactnode-reactelement-p03",
+   "kicker": "الواسع",
+   "kicker_en": "Wide",
+   "title": "النوع الذي يقبل كل شيء",
+   "title_en": "The type that accepts anything",
+   "code": "type ReactNode =\n  | ReactElement\n  | string\n  | number\n  | Iterable<ReactNode>\n  | ReactPortal\n  | boolean\n  | null\n  | undefined;",
+   "code_caption": "نص ورقم وعنصر ومصفوفة",
+   "narration": "النوع الواسع هو اتحاد يقبل النص والرقم والعنصر والمصفوفة والجزء والغياب. وهو الخيار الصحيح لحاوية تقبل ما يُصيَّر: بطاقة أو قسم أو غلاف. وبتحديده تقبل كل الحالات المعتادة بلا تحويل. والقاعدة أن تبدأ منه، وأن تضيّق فقط حين يكون التضييق مقصودًا ومعروف السبب.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-jsx-types-reactnode-reactelement-p04",
+   "kicker": "الضيّق",
+   "kicker_en": "Narrow",
+   "title": "التضييق يكسر الاستخدام",
+   "title_en": "Narrowing breaks real use",
+   "code": "interface CardProps {\n  children: ReactElement;\n}\n\n<Card>Hello world</Card> // ❌ string not assignable\n<Card>{42}</Card>         // ❌ number not assignable",
+   "code_caption": "نص عادي يُرفض",
+   "narration": "التضييق إلى ناتج تعبير يبدو أدقّ، لكنه يرفض نصًّا عاديًا ورقمًا، وهي حالات يريدها المستخدم فعلًا. والنتيجة أن مستهلكي المكوّن يكتبون تحويلات لا معنى لها لتمرير كلمة. والقاعدة أن تضيّق حين تريد منع حالة بعينها لسبب واضح، لا لأن النوع الأضيق يبدو أنظف في التعريف.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-jsx-types-reactnode-reactelement-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المكوّنات متعددة الأشكال وخاصية as",
+   "title_en": "Polymorphic Components and as Prop",
+   "title_px": 88,
+   "byline": "القسم التالي · المكوّنات متعددة الأشكال وخاصية as",
+   "url": "/book/kinney/react-typescript/polymorphic-components-and-as-prop/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى المكوّنات متعددة الأشكال، انتقل إلى المكوّنات متعددة الأشكال وخاصية as.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--goals-and-loops-in-practice",
+ "book": "kinney",
+ "title": "Goals and Loops in Practice (الأهداف والحلقات عمليًا)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Goals and Loops in Practice",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--goals-and-loops-in-practice.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-goals-and-loops-in-practice-p01",
+   "kicker": "البداية",
+   "kicker_en": "Where it starts",
+   "title": "الضرر من الإعدادات",
+   "title_en": "The damage comes from settings",
+   "items": [
+    "الأهداف والحلقات شرحٌ لما يعمل",
+    "وهذا الدرس في استخدامهما بأمان",
+    "فمعظم الضرر من حفنة إعدادات وعادات طلب"
+   ],
+   "narration": "شرح الأهداف والحلقات كيف يعمل الأمران، وهذا الدرس عن استخدامهما دون أن تستيقظ على مفاجأة. فمعظم الضرر لا يأتي من الفكرة بل من حفنة من الإعدادات وعادات الطلب، فلنبدأ من هناك: الإعدادات التي تحكم الحلقة قبل أن تكتب أول طلب.",
+   "reveal_at": "auto",
+   "duration": 19.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-goals-and-loops-in-practice-p02",
+   "kicker": "التهيئة",
+   "kicker_en": "Configuration",
+   "title": "إعدادات تعرفها قبل أن تشغّلها",
+   "title_en": "Settings to know before you run it",
+   "items": [
+    "ملف يضبط الطلب الافتراضي للحلقة المجرّدة",
+    "ومتغيّر يوقف الجدولة بالكامل",
+    "وعدّاد يحدّ كم مرة يمنع الخطّاف التوقّف"
+   ],
+   "narration": "ملف صغير يضبط الطلب الافتراضي للحلقة المجرّدة، وتعديلاته تسري على التشغيل التالي فيمكنك توجيه حلقة تعمل بالفعل. ومتغيّر بيئة يوقف الجدولة بالكامل على الآلات المقيّدة، ومتغيّر يضبط أول فاصل تحقّق لهدف ينتظر عملًا في الخلفية، وعدّاد يحدّ كم مرة متتالية يستطيع الخطّاف منع الوكيل من التوقّف، وافتراضه ثماني مرات.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-goals-and-loops-in-practice-p03",
+   "kicker": "الطلب",
+   "kicker_en": "The prompt",
+   "title": "هدف واحد لكل مُخرَج",
+   "title_en": "One goal per output",
+   "items": [
+    "اجعل الوكيل يعرض دليله بعد التحرير النهائي",
+    "فالمُقيّم لا يحكم إلا على ما يراه",
+    "وهدف يحمل ثلاثة مخرجات يبقى مفتوحًا بعائق واحد"
+   ],
+   "narration": "اجعل الوكيل يعرض دليله: الأمر، ورمز الخروج، والإيداع، كلها من بعد التحرير النهائي، فالمُقيّم لا يحكم إلا على ما يستطيع رؤيته. واجعل لكل مُخرَج هدفًا واحدًا، فإن حمل هدف واحد ثلاثة مخرجات أبقى عائق على أي منها الأمر كله مفتوحًا. واستخدم أمرًا حين يكفي أمر واحد يحسم الانتهاء.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-goals-and-loops-in-practice-p04",
+   "kicker": "الفشل",
+   "kicker_en": "Failure",
+   "title": "لماذا تخطئ الحلقة",
+   "title_en": "Why the loop goes wrong",
+   "items": [
+    "ترك النموذج يقرّر الانتهاء يحتاج محكّمًا",
+    "والاستقصاء الدوري يحتاج مصدر حدث",
+    "وتركه يعمل طوال الليل يحتاج ديمومة"
+   ],
+   "narration": "كل نمط مضاد للحلقة تقريبًا هو مطالبتك إياها بشيء لا تملكه: ترك النموذج يقرّر متى انتهى يحتاج محكّمًا لا يستطيع النموذج تجاوزه بالكلام، والاستقصاء الدوري لشيء يرسل الإشعارات بالفعل يحتاج مصدر حدث، واتركه يعمل طوال الليل يحتاج ديمومة لأن المهمة تتوقّف عن الإطلاق حين تتوقّف جلستها. وإن عرفت خطتك في تلك القائمة فأنت تحتاج آلية مختلفة.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-goals-and-loops-in-practice-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المهام الدورية والجداول الزمنية",
+   "title_en": "Routines and Schedules",
+   "title_px": 88,
+   "byline": "القسم التالي · المهام الدورية والجداول الزمنية",
+   "url": "/book/kinney/ai-development-setup/routines-and-schedules/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تحويل الحلقات إلى مهام دورية مجدولة: المهام الدورية والجداول الزمنية.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

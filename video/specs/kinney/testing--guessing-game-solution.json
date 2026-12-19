@@ -1,0 +1,108 @@
+{
+ "id": "kinney/testing--guessing-game-solution",
+ "book": "kinney",
+ "title": "Guessing Game Solution (حل لعبة التخمين)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--guessing-game-solution.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--guessing-game-solution-p01",
+   "kicker": "تثبيت العشوائية",
+   "kicker_en": "Pinning randomness",
+   "title": "اجعل العشوائي رقمًا معروفًا",
+   "title_en": "Make the random value known",
+   "items": [
+    "راقب دالة العشوائية",
+    "واردد لها قيمة ثابتة",
+    "فتصير النتيجة قابلة للاختبار"
+   ],
+   "narration": "أول ما نحتاجه أن نثبّت القيمة المُعادة من دالة الأرقام العشوائية في مكانها، وإلا لم نستطع أن نختبر مقابلها شيئًا. فتراقب الدالة وتُعيد لها قيمة ثابتة قبل كل اختبار. وبهذا يتحوّل مصدر لا يمكن التنبؤ به إلى قيمة معروفة، ويصير كل ما يبني عليه الاختبار حتميًا.",
+   "duration": 20.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--guessing-game-solution-p02",
+   "kicker": "التنظيف",
+   "kicker_en": "Cleanup",
+   "title": "أعِد كل شيء بعد الاختبار",
+   "title_en": "Restore everything after",
+   "items": [
+    "استعادة بعد كل اختبار",
+    "احتياط في معظمه",
+    "لكنه ممارسة جيدة"
+   ],
+   "narration": "ثم نضمن أن نعيد كل شيء بعد كل اختبار: استعادة كل المحاكاة بعد الاختبار. وهي خطوة احتياطية في معظمها، لكنها ممارسة جيدة، لأن محاكاة تبقى مسجّلة بعد اختبار تُغيّر سلوك الاختبار التالي بصمت، فتصير الأعطال في غير موضعها.",
+   "duration": 17.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--guessing-game-solution-p03",
+   "kicker": "الرقم السري",
+   "kicker_en": "The secret number",
+   "title": "اختبار يثبت أن التثبيت ناجح",
+   "title_en": "A test that proves the pinning",
+   "items": [
+    "أنشئ اللعبة",
+    "وافحص نوع الرقم السري",
+    "ثم قيمته المعروفة"
+   ],
+   "narration": "قبل اختبار السلوك كله، نكتب اختبارًا صغيرًا يثبت أن المحاكاة تعمل: أنشئ اللعبة، وافحص أن الرقم السري من نوع رقم، ثم افحص أنه القيمة التي ثبّتناها. وهذا الاختبار لن نُبقيه عادةً، لكنه يوضّح أن دالتنا تُحاكى بشكل صحيح، فتصبح بقية الاختبارات موثوقة.",
+   "duration": 19.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--guessing-game-solution-p04",
+   "kicker": "السلوك",
+   "kicker_en": "The behaviour",
+   "title": "خمس إجابات لا واحدة",
+   "title_en": "Five answers, not one",
+   "items": [
+    "أقل وأكبر وصحيح",
+    "وتخمين مكرر",
+    "وعدد المحاولات"
+   ],
+   "narration": "بعد أن صار الرقم السري معروفًا نختبر بقية التنفيذ: تخمين أقل يعيد إجابة صحيحة، وتخمين أكبر كذلك، والتخمين الصحيح يعيد رسالة النجاح مع عدد المحاولات، والتخمين المكرر يعيد إجابته الخاصة، وعدد المحاولات يُحسب كما ينبغي. كل اختبار يبدأ بلعبة جديدة، فتصير الأرقام دقيقة لا متأثرة بما قبلها.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--guessing-game-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قائمة غير مكتملة بأفضل الممارسات للمحاكاة",
+   "title_en": "An Incomplete List of Best Practices for Mocking",
+   "title_px": 88,
+   "byline": "القسم التالي · قائمة غير مكتملة بأفضل الممارسات للمحاكاة",
+   "url": "/book/kinney/testing/mocking-best-practices/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: قائمة غير مكتملة بأفضل الممارسات للمحاكاة، أي القواعد التي تجعل هذه المحاكاة نظيفة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

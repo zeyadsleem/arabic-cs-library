@@ -1,0 +1,90 @@
+{
+ "id": "kinney/testing--auto-mocking",
+ "book": "kinney",
+ "title": "Auto-Mocking in Vitest (المحاكاة التلقائية في Vitest)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--auto-mocking.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--auto-mocking-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "حاكِ الوحدة كلها",
+   "title_en": "Mock the whole module",
+   "items": [
+    "وحدة أو دوال بعينها",
+    "بلا بديل يدوي",
+    "لكل دالة"
+   ],
+   "narration": "المحاكاة التلقائية تتيح محاكاة وحدة كاملة أو دوال بعينها، فتعزل الشيفرة وتختبرها دون أن تصنع بديلًا يدويًا لكل دالة. وهذا يوفّر الوقت حين تكون الوحدة كبيرة وتحتاج جزءًا صغيرًا منها فقط.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--auto-mocking-p02",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using it",
+   "title": "استدعاء واحد",
+   "title_en": "One call",
+   "items": [
+    "مرّر مسار الوحدة",
+    "وارجع بدائلها",
+    "فتُستبدل كلها"
+   ],
+   "narration": "الاستخدام استدعاء واحد: تمرّر مسار الوحدة وتعيد كائنًا فيه البدائل، فتُستبدل دوال الوحدة كلها بما كتبت. وتستطيع أن تحدّد ما تعيده كل دالة، فيصير لكل اختبار بياناته دون أن يعرف الكود أنه في اختبار.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--auto-mocking-p03",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "حاكِ أقلّ ما يكفي",
+   "title_en": "Mock as little as you can",
+   "items": [
+    "المحاكاة تخفي الحقيقة",
+    "فاحصرها في الحدود",
+    "واترك الباقي حقيقيًا"
+   ],
+   "narration": "الحذر أن المحاكاة تخفي ما تحاكيه: اختبار يمرّ مع بديل قد يفشل مع الوحدة الحقيقية. فاحصر المحاكاة في الحدود التي لا تريد عبورها، كشبكة أو خدمة خارجية، واترك ما عداها حقيقيًا، وإلا اختبرت بدائلك لا شيفرتك.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--auto-mocking-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "جولة عملية: تمرين الرياضيات الأساسية",
+   "title_en": "Walkthrough: Basic Math Exercise",
+   "title_px": 88,
+   "byline": "القسم التالي · جولة عملية: تمرين الرياضيات الأساسية",
+   "url": "/book/kinney/testing/basic-math-exercise-walkthrough/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى جولة عملية: تمرين الرياضيات الأساسية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

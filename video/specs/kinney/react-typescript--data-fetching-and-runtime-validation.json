@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--data-fetching-and-runtime-validation",
+ "book": "kinney",
+ "title": "Data Fetching and Runtime Validation (جلب البيانات والتحقّق وقت التشغيل)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--data-fetching-and-runtime-validation.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--data-fetching-and-runtime-validation-p01",
+   "kicker": "الفجوة",
+   "kicker_en": "The gap",
+   "title": "الأنواع تختفي",
+   "title_en": "The types vanish",
+   "items": [
+    "أمان في وقت التجميع",
+    "لا في وقت التشغيل",
+    "والواجهة قد تعيد أي شيء"
+   ],
+   "narration": "حين تجلب البيانات يمنحك TypeScript أمانًا ممتازًا وقت التجميع، لكنه لا يضمن أن الواجهة التي تستدعيها تعيد ما وعدت به. والسبب أن الأنواع تلميحات للمصرّف تختفي وقت التشغيل، فتصير الشكل الذي تتوقّعه مجرّد أمل.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--data-fetching-and-runtime-validation-p02",
+   "kicker": "الخطأ",
+   "kicker_en": "The mistake",
+   "title": "تأكيد النوع",
+   "title_en": "Asserting the type",
+   "items": [
+    "قل للنوع ما تتوقّعه",
+    "وإن لم يكن صحيحًا",
+    "فسيمرّ بلا اعتراض"
+   ],
+   "narration": "الخطأ الشائع أن تؤكّد النوع: تكتب أن هذا ما تعيده الواجهة، فيقبل المصرّف وتعمل بقية الشيفرة على هذا الأساس. فإن جاءت البيانات مشوّهة أو ناقصة، مرّ الخطأ بلا اعتراض وظهر بعيدًا عن سببه.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--data-fetching-and-runtime-validation-p03",
+   "kicker": "البديل",
+   "kicker_en": "The alternative",
+   "title": "افحص عند الحدّ",
+   "title_en": "Validate at the boundary",
+   "items": [
+    "افحص البيانات حين تصل",
+    "قبل أن تدخل التطبيق",
+    "فيعرف الخطأ مكانه"
+   ],
+   "narration": "البديل أن تفحص البيانات حين تصل: عند الحدّ الذي تدخل فيه إلى تطبيقك، لا في كل موضع تستخدمها فيه. وبهذا يعرف الخطأ مكانه، وتبقى بقية الشيفرة على أنواعها بلا شك، لأن ما دخل قد تحقّق فعلًا.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--data-fetching-and-runtime-validation-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "نوع يطابق الواقع",
+   "title_en": "A type that matches reality",
+   "items": [
+    "الشكل المتوقّع مكتوب",
+    "ومفحوص عند الحدّ",
+    "فيتساوى النوع والبيانات"
+   ],
+   "narration": "الأثر أن النوع المتوقّع يصير مكتوبًا في مكان واحد ومفحوصًا عند الحدّ، فيتساوى ما يقوله المصرّف وما يجري في التشغيل. وهذا ما يجعل عطل الواجهة يظهر كرسالة فحص مفهومة، لا كخطأ غامض في مكوّن بعيد عن السبب.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--data-fetching-and-runtime-validation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "React Query مع tRPC",
+   "title_en": "React Query TRPC",
+   "title_px": 88,
+   "byline": "القسم التالي · React Query مع tRPC",
+   "url": "/book/kinney/react-typescript/react-query-trpc/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى React Query مع tRPC.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

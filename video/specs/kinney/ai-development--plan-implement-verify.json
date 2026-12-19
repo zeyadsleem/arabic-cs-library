@@ -1,0 +1,111 @@
+{
+ "id": "kinney/ai-development--plan-implement-verify",
+ "book": "kinney",
+ "title": "Plan → Implement → Verify Prompt Pattern (نمط الطلب: خطّط → نفّذ → تحقّق)",
+ "head_left": "Steve Kinney's Courses (دورات ستيف كيني)",
+ "head_right": "AI Development · Plan, Implement, Verify (خطّط، نفّذ، تحقّق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--plan-implement-verify.md",
+  "authored": "2026-12-19. This page has a published film and no spec, so this spec is reconstructed from the film's own artifacts: the running head, the first card's kicker, title and four items are read off static/media/kinney/ai-development--plan-implement-verify-poster.jpg, every scene's narration is the film's own caption text from static/media/kinney/ai-development--plan-implement-verify.ar.vtt, and the five durations are the caption cue times for each block (23.53 + 52.52 + 35.64 + 43.00 + 25.31 = 180.00 s, which is the row's 3:00).",
+  "cards": "Scene 1 is the poster card verbatim. Scenes 2 to 4 are written to the narration those scenes carry; the film's own card copy for them was not recoverable from the poster, which holds scene 1 only, so treat those three cards as new copy that says what the film says.",
+  "durations": "Measured from the caption timings, not from audio: each block's cue start to the next block's start, and the last block runs to the row's 180 s.",
+  "closing": "the film ends on its own takeaway (cues 22-23); the card hands forward to the next page, which is the next section in the chapter's manifest order."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--plan-implement-verify-p01",
+   "kicker": "النمط",
+   "kicker_en": "The pattern",
+   "title": "خطّط، نفّذ، تحقّق",
+   "title_en": "Plan, Implement, Verify",
+   "items": [
+    "أبسط سير عمل موثوق للوكيل",
+    "خطّط: أظهر الفهم قبل تغيير الملفات",
+    "نفّذ: أصغر تغيير يكفي",
+    "تحقّق: فحص آلي لا «يبدو جيدًا»"
+   ],
+   "narration": "أبسط سير عمل موثوق للوكيل ثلاث خطوات: خطّط، ثم نفّذ، ثم تحقّق. والمقصود ليس الشكليات، بل شيئان: أن يُظهر الوكيل فهمه قبل أن يغيّر الملفات، وأن يكون النجاح قابلًا للفحص آليًا بعد ذلك.",
+   "duration": 23.53,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--plan-implement-verify-p02",
+   "kicker": "شكل الطلب",
+   "kicker_en": "Prompt shape",
+   "title": "خمسة أسطر في الطلب",
+   "title_en": "Five lines in the prompt",
+   "items": [
+    "هدف صريح في أول سطر",
+    "وخطة تقرأ المسار وأقرب الاختبارات",
+    "وتنفيذ يبدأ باختبار فاشل",
+    "وتحقّق بأمرين وشرط توقف"
+   ],
+   "narration": "النمط يُكتب في الطلب نفسه: هدف صريح، ثم خطة تقرأ المسار المعني وأقرب الاختبارات وتلخّص أقصر طريق للتنفيذ. ثم تنفيذ يبدأ باختبار انحدار فاشل، فأصغر تغيير إنتاجي ينجح فيه. ثم تحقّق بأمرين: اختبارات الوحدة والتحقق من الشيفرة. وينتهي النمط بشرط توقف: إن فشل أمر لسبب غير متعلّق، توقّف وأبلغ بالأمر والمخرجات والسبب المحتمل، بدل تعديل ملفات لا تخصّ المهمة. ويعمل هذا النمط في وضع الوكيل في Cursor، وفي وكلاء Cursor السحابيين، وفي Claude Code، ومعظم سير عمل وكلاء سطر الأوامر.",
+   "duration": 52.52,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--plan-implement-verify-p03",
+   "kicker": "لماذا ينجح",
+   "kicker_en": "Why it works",
+   "title": "الكلفة تُدفع مبكرًا",
+   "title_en": "The cost is paid early",
+   "items": [
+    "التخطيط يكشف سوء الفهم رخيصًا",
+    "والتنفيذ يبقي الوكيل داخل المهمة",
+    "والتحقق فحص ثنائي لا انطباع"
+   ],
+   "narration": "التخطيط يكشف سوء الفهم بينما تكون الكلفة منخفضة. والتنفيذ يُبقي الوكيل داخل المهمة. والتحقق يحوّل عبارة «يبدو جيدًا» إلى فحص ثنائي: ينجح أو يفشل. وشرط التوقف لا يقل أهمية عن شرط النجاح. فبدونه كثيرًا ما يلتفّ الوكلاء حول الإخفاقات: يعدّلون شيفرة مجاورة، أو يضعفون الاختبارات، أو يدّعون نجاحًا جزئيًا.",
+   "duration": 35.64,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--plan-implement-verify-p04",
+   "kicker": "متى تتجاوزه",
+   "kicker_en": "When to skip it",
+   "title": "سطران في ملف لا يحتاجان خطة",
+   "title_en": "Two lines in one file need no plan",
+   "items": [
+    "التعديل المضمّن الصغير مبالغة فيه",
+    "واحفظ النمط لما هو أكبر",
+    "أو حين لا تستطيع تسمية أمر التحقق"
+   ],
+   "narration": "في التعديل المضمّن الصغير جدًا تكون الخطة الكاملة مبالغة. فإذا كان التغيير سطرًا أو سطرين في ملف واحد، فاستخدم التعديل المضمّن مباشرة، واحفظ النمط لما هو أكبر. استخدم النمط حين تمسّ المهمة أكثر من ملف، أو تحمل خطرًا أمنيًا أو متعلّقًا بالبيانات أو مواجهًا للمستخدم، أو تتطلّب اختبارات أو مخرجات مولَّدة، أو يمكن حلّها بأكثر من طريقة معقولة، أو ستُشغَّل في سياق سحابي أو في سطر الأوامر أو في سياق مؤتمت.",
+   "duration": 43.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--plan-implement-verify-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التفاعل مع Cursor",
+   "title_en": "Interacting with Cursor",
+   "title_px": 88,
+   "byline": "القسم التالي · التفاعل مع Cursor",
+   "url": "/book/kinney/ai-development/interacting-with-cursor/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "الخلاصة: خطّط ونفّذ وتحقّق، واكتب شرط التوقف مع شرط النجاح. وإذا لم تستطع تسمية أمر التحقق، فالأرجح أنك لا تملك مهمة مكتملة بعد. وفي الصفحة التالية: التفاعل مع Cursor.",
+   "reveal_at": "auto",
+   "duration": 25.31
+  }
+ ]
+}

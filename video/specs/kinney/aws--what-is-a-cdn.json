@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--what-is-a-cdn",
+ "book": "kinney",
+ "title": "What a CDN Does and Why You Need One (ما تفعله شبكة توصيل المحتوى ولماذا تحتاج إليها)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "What a CDN Does and Why You Need One",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--what-is-a-cdn.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-a-cdn-p01",
+   "kicker": "الملاحظة",
+   "kicker_en": "The observation",
+   "title": "سريع هنا وبطيء هناك",
+   "title_en": "Fast here, slow there",
+   "items": [
+    "على منصّة جاهزة موقعك سريع من كل مكان",
+    "وعلى حاوية واحدة في منطقة سريع قريبًا منها فقط",
+    "والفرق شبكة توصيل المحتوى"
+   ],
+   "narration": "عندما تنشر على منصّة جاهزة يُحمَّل موقعك بسرعة في مدينة وبسرعة في مدينة أخرى بعيدة، وعندما تنشر إلى حاوية واحدة في منطقة واحدة يُحمَّل بسرعة قربها وأبطأ بشكل ملحوظ في كل مكان آخر. والفرق هو شبكة توصيل المحتوى: طبقة تضع نسخًا من ملفاتك قريبًا من مستخدميك.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-a-cdn-p02",
+   "kicker": "الفيزياء",
+   "kicker_en": "Physics",
+   "title": "المسافة زمن",
+   "title_en": "Distance is time",
+   "items": [
+    "الطلب يسافر مسافة في كل مرة",
+    "وكل ألف كيلومتر يُضاف إلى الزمن",
+    "فلا حلّ في الشيفرة بل في المكان"
+   ],
+   "narration": "المشكلة فيزيائية قبل أن تكون برمجية: الطلب يسافر مسافة إلى خادمك ويعود، وكل مسافة تُضاف إلى الزمن. ولا تستطيع أن تحلّ ذلك بتحسين الشيفرة، فالحلّ أن يقترب المحتوى من القارئ. ومن هنا تأتي فكرة الحافة: مواقع كثيرة موزّعة، يخدم كل منها من هو أقرب إليه.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-a-cdn-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "Prior use",
+   "title": "كنت تستخدمها بلا أن تضبطها",
+   "title_en": "You already used one",
+   "items": [
+    "كل نشر على منصّة جاهزة يضع شبكة بين ملفاتك ومستخدميك",
+    "ولم تضبط واحدة بيدك قط",
+    "والخدمة السحابية هي النسخة التي تضبطها أنت"
+   ],
+   "narration": "لقد كنت تستخدم شبكات توصيل المحتوى طوال مسيرتك المهنية حتى لو لم تضبط واحدة قط: في كل مرة نشرت على منصّة جاهزة وضعت تلك المنصّة شبكة بين ملفاتك ومستخدميك. والخدمة السحابية هي النسخة التي تضبطها أنت، وهي ما يحوّل حاويتك من ملفات في منطقة واحدة إلى واجهة أمامية موزّعة عالميًّا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-a-cdn-p04",
+   "kicker": "المقابل",
+   "kicker_en": "The cost",
+   "title": "ما تكسبه وما تدفعه",
+   "title_en": "What you gain and what you pay",
+   "items": [
+    "نسخ قريبة من المستخدم وتشفير وترويسات",
+    "وفئات أسعار تحدّد مواقع الحافة",
+    "وقد لا تحتاجها إن كان جمهورك في مكان واحد"
+   ],
+   "narration": "ما تكسبه: نسخ قريبة من المستخدم، وتشفير، وترويسات أمان، وتوجيه لتطبيق الصفحة الواحدة. وما تدفعه: طبقة إضافية تفهمها وتصيبها بالأخطاء، وفئات أسعار تحدّد أي مواقع حافة تخدم محتواك. وإن كان جمهورك كله في مكان واحد فالحاجة أضعف، لكن الحاجة إلى التشفير لا تسقط.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-what-is-a-cdn-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء توزيع CloudFront",
+   "title_en": "Creating a CloudFront Distribution",
+   "title_px": 88,
+   "byline": "القسم التالي · إنشاء توزيع CloudFront",
+   "url": "/book/kinney/aws/creating-a-cloudfront-distribution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إنشاء أول توزيع: إنشاء توزيع CloudFront.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

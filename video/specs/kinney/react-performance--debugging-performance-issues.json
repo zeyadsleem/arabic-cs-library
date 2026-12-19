@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--debugging-performance-issues",
+ "book": "kinney",
+ "title": "Debugging React Performance Issues (تصحيح مشكلات أداء React)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--debugging-performance-issues.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--debugging-performance-issues-p01",
+   "kicker": "التشبيه",
+   "kicker_en": "The analogy",
+   "title": "أعراض واضحة وسبب خفي",
+   "title_en": "Clear symptoms, hidden cause",
+   "items": [
+    "تمرير متقطّع",
+    "وتفاعل بطيء",
+    "وواجهة تتجمّد"
+   ],
+   "narration": "مشكلات الأداء في React أشبه بألغاز طبية: الأعراض واضحة، تمرير متقطّع وتفاعل بطيء وواجهة تتجمّد، لكن السبب مخفي. ولهذا لا يكفي أن تعرف الأدوات، بل تحتاج عملية تضيّق مساحة البحث بدلًا من أن تجرّب.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--debugging-performance-issues-p02",
+   "kicker": "العملية",
+   "kicker_en": "The process",
+   "title": "أعِد ثم قِس",
+   "title_en": "Reproduce, then measure",
+   "items": [
+    "أعد إنتاج المشكلة",
+    "وقِس قبل أن تغيّر",
+    "فتبني على رقم"
+   ],
+   "narration": "الخطوة الأولى أن تعيد إنتاج المشكلة ثم تقيسها: نفس الخطوات، نفس البيانات، نفس الجهاز إن أمكن. والقياس قبل التغيير هو ما يمنعك من إصلاح شيء لا علاقة له بالمشكلة، وهو أكثر ما يستهلك الوقت في هذا الباب.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--debugging-performance-issues-p03",
+   "kicker": "التضييق",
+   "kicker_en": "Narrowing",
+   "title": "اعزل الجزء البطيء",
+   "title_en": "Isolate the slow part",
+   "items": [
+    "اقسم الشجرة",
+    "وقِس كل جزء",
+    "فتجد الموضع لا النمط"
+   ],
+   "narration": "بعد القياس تضيّق: اقسم الشجرة إلى أجزاء وقِس كل جزء وحده، حتى يظهر الموضع البطيء. والغرض أن تصل إلى مكوّن أو عملية بعينها، لأن الإصلاح العام مثل التذكير في كل مكان يخفي المشكلة ولا يحلّها.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--debugging-performance-issues-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "إصلاح يُقاس",
+   "title_en": "A fix you can measure",
+   "items": [
+    "غيّر شيئًا واحدًا",
+    "وأعد القياس",
+    "فيثبت الأثر أو ينفيه"
+   ],
+   "narration": "الأثر أن كل إصلاح يصير قابلًا للإثبات: تغيّر شيئًا واحدًا، وتعيد القياس نفسه، فتعرف هل أفاد أم لا. وهذه العادة تحميك من تراكم تحسينات لا يعرف أحد أيها نفع، وهو ما يجعل الأداء يصير أسوأ بعد سنة من التحسين.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--debugging-performance-issues-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مؤشرات الويب الأساسية لـ React",
+   "title_en": "Core Web Vitals for React",
+   "title_px": 88,
+   "byline": "القسم التالي · مؤشرات الويب الأساسية لـ React",
+   "url": "/book/kinney/react-performance/core-web-vitals-for-react/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى مؤشرات الويب الأساسية لـ React.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

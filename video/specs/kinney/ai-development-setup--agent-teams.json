@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--agent-teams",
+ "book": "kinney",
+ "title": "Agent Teams (فرق الوكلاء)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Agent Teams",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--agent-teams.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-agent-teams-p01",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "حين لا يكفي الكلام مع القائد",
+   "title_en": "When talking to the lead is not enough",
+   "items": [
+    "الوكيل الفرعي يتحدّث إلى رئيسه فقط",
+    "وأحيانًا يكون هذا هو الحدّ نفسه",
+    "فعاملان يطاردان نظريتين متعارضتين"
+   ],
+   "narration": "بشكل افتراضي لا يتحدّث الوكيل الفرعي إلا إلى الوكيل الرئيسي الذي بدأه. وأحيانًا يكون هذا بالضبط الحدّ الذي تصطدم به: عاملان يطاردان نظريتين متعارضتين عن العلّة نفسها، والحركة المفيدة ستكون أن يقول أحدهما للآخر إن هذا لا يمكن أن يكون السبب، وإليك لماذا. ولهذا وُجدت فرق الوكلاء، وهي مكلفة أيضًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-agent-teams-p02",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "زملاء يتشاركون قائمة مهام",
+   "title_en": "Peers sharing a task list",
+   "items": [
+    "الفريق وكلاء فرعيون يتحدّثون إلى بعضهم",
+    "ويطالبون بأعمال من قائمة مشتركة",
+    "بدل أن يوزّع القائد وينتظر التقارير"
+   ],
+   "narration": "فرق الوكلاء هي وكلاء فرعيون يمكنهم التحدّث إلى بعضهم بعضًا. والفريق يجعل المراسلة النظيرة هي الافتراضي: بدلًا من أن يوزّع القائد المهام على العاملين وينتظر التقارير، يتشارك الزملاء قائمة مهام ويطالبون بأعمال منها ويراسلون بعضهم مباشرة. وكل زميل يبدأ كجلسة جديدة تحمّل تعليمات المستودع والمهارات وطلب البدء، لكنها لا تحمّل محادثة القائد.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-agent-teams-p03",
+   "kicker": "الكلفة",
+   "kicker_en": "Cost",
+   "title": "زمن استجابة لا توفير",
+   "title_en": "Latency, not savings",
+   "items": [
+    "فريق من ثلاثة يستهلك أضعاف جلسة تسلسلية",
+    "وزملاء وضع الخطة يستهلكون أكثر",
+    "فتشتري الزمن لا التوفير"
+   ],
+   "narration": "فريق من ثلاثة زملاء يستهلك نحو ثلاثة إلى أربعة أضعاف رموز جلسة تسلسلية واحدة، والزملاء في وضع الخطة يستهلكون نحو سبعة أضعاف. فالفِرق تشتري لك زمن الاستجابة لا التوفير: تقرير ميداني عن فرز حادثة واحدة يذكر عشر دقائق بدلًا من نصف ساعة إلى خمس وأربعين دقيقة، بكلفة رموز تصل إلى عشرة دولارات بدلًا من دولارين أو ثلاثة. أحيانًا تكون هذه مقايضة رائعة، لكن اجعلها عن قصد.",
+   "reveal_at": "auto",
+   "duration": 31.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-agent-teams-p04",
+   "kicker": "المواضع",
+   "kicker_en": "Fit",
+   "title": "ثلاثة مواضع تناسبه",
+   "title_en": "Three good fits",
+   "items": [
+    "فرضيات متعارضة يحاول كل زميل دحض الأخرى",
+    "وميزة عبر طبقات بعد تجميد العقد بينها",
+    "ومراجعة متعددة الزوايا للتغيير نفسه"
+   ],
+   "narration": "أفضل المواضع ثلاثة: الفرضيات المتعارضة حيث يحاول كل زميل دحض نظريات الآخرين لا مجرد الدفاع عن نظريته، والميزات عبر الطبقات حيث تعمل الواجهة والخلفية والاختبارات بالتوازي بعد أن تجمّد العقد بينها، والمراجعة متعددة الزوايا حيث تنظر الأمن والأداء والتغطية إلى التغيير نفسه وتتجادل في خطورته. ولا تستحق الفرق كلفتها إلا حين يحتاج العاملون إلى تغيير رأي بعضهم في منتصف المهمة.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-agent-teams-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تواصل الوكلاء",
+   "title_en": "Agent Communication",
+   "title_px": 88,
+   "byline": "القسم التالي · تواصل الوكلاء",
+   "url": "/book/kinney/ai-development-setup/agent-communication/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي كيف يتبادل هؤلاء الزملاء الرسائل: تواصل الوكلاء.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

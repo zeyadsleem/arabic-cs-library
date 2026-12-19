@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--testing-library-matchers",
+ "book": "kinney",
+ "title": "Testing Library's Matchers (مُطابِقات Testing Library)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Testing Library's Matchers",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--testing-library-matchers.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-library-matchers-p01",
+   "kicker": "المكسب",
+   "kicker_en": "The gain",
+   "title": "مطابقات تفهم العناصر",
+   "title_en": "Matchers that understand elements",
+   "code": "// these read like what the user sees\n// toBeVisible, toBeDisabled, toBeInTheDocument",
+   "code_caption": "توقّعات على عناصر الصفحة",
+   "narration": "المكتبة تضيف مطابقات مفيدة لإصدار توقّعات على عناصر الصفحة: مرئي ومعطّل وفارغ وموجود وصالح ومطلوب. والقيمة أن التوقّع يُقرأ كما يرى المستخدم: هل يظهر الزر أم لا. وهذا أقرب إلى السلوك الذي يهمّ من توقّع على تفاصيل بنية لا تعني أحدًا.",
+   "reveal_at": "auto",
+   "duration": 20.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-library-matchers-p02",
+   "kicker": "التهيئة",
+   "kicker_en": "Setup",
+   "title": "جلب واحد يوسّع التوقّع",
+   "title_en": "One import widens expect",
+   "code": "import '@testing-library/jest-dom/vitest';",
+   "code_caption": "توسيع التوقّعات بسطر",
+   "narration": "التهيئة سطر واحد يُجلب في ملف الاختبار، فيوسّع التوقّعات المتاحة بأسماء جديدة. والقاعدة أن يُجلب في مكان واحد مشترك أو في كل ملف يحتاجه، لا أن يُنسی في ملف فيفشل توقّع صحيح. وهذا الفشل مربك تحديدًا لأنه يبدو كأن العنصر غير موجود، والحقيقة أن المطابقة نفسها غير معروفة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-library-matchers-p03",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "اختر أقرب توقّع للمعنى",
+   "title_en": "Pick the closest assertion",
+   "items": [
+    "لمرئي استخدم مطابقة الرؤية",
+    "ولمعطّل مطابقة التعطيل",
+    "لا تفحص الصنف بدلًا منها"
+   ],
+   "narration": "لكل حالة مطابقتها، والقاعدة أن تختار الأقرب إلى المعنى: للمرئي مطابقة الرؤية، وللمعطّل مطابقة التعطيل، وللوجود مطابقة الوجود. والبديل الشائع أن تفحص اسم صنف، وهو يقيس تفصيل تنفيذ لا سلوكًا. ومن يفحص الأصناف يجد اختباره يفشل عند إعادة تنسيق، ويمرّ حين يكون العنصر مخفيًا فعلًا.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-library-matchers-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ما لا تكشفه المطابقة",
+   "title_en": "What an assertion cannot see",
+   "items": [
+    "الرؤية لا تعني أن الزر يعمل",
+    "والمطابقة تصف حالة لا سلوكًا",
+    "فأضف تفاعلًا حقيقيًا"
+   ],
+   "narration": "الحدّ أن المطابقة تصف حالة لا سلوكًا: زر مرئي وممكّن قد لا يفعل شيئًا عند النقر. والقاعدة أن تُضاف تفاعلات حقيقية حيث يهمّ السلوك، لا أن يُكتفى بتوقّعات الشكل. والمطابقات الجيدة تقلّل الضجيج وتجعل الاختبار مقروءًا، لكنها لا تُغني عن اختبار ما يحدث. والاثنان معًا يصنعان تغطية معقولة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-testing-library-matchers-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البدائل الاختبارية",
+   "title_en": "Test Doubles",
+   "title_px": 88,
+   "byline": "القسم التالي · البدائل الاختبارية",
+   "url": "/book/kinney/testing/test-doubles/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي البدائل الاختبارية: البدائل الاختبارية.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

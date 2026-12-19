@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--routines-and-schedules",
+ "book": "kinney",
+ "title": "Routines and Schedules (المهام الدورية والجداول الزمنية)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Routines and Schedules",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--routines-and-schedules.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-routines-and-schedules-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "طلب يعمل وأنت نائم",
+   "title_en": "A request that runs while you sleep",
+   "items": [
+    "ليس هناك من يلاحظ المخرجات الغريبة",
+    "والضوء الأخضر لا يخبرك أن العمل حدث",
+    "فقبل أن تسلّم جدولًا اكتب بعض الأشياء"
+   ],
+   "narration": "الطلب الذي يعمل بينما أنت نائم كائن مختلف عن طلب تراقبه: ليس هناك من يلاحظ المخرجات الغريبة، والضوء الأخضر لا يخبرك بأن العمل قد حدث. فقبل أن تسلّم وكيلًا جدولًا زمنيًّا اكتب بعض الأشياء: ما الذي يجب أن يصير صحيحًا، وما الدليل، وما الذي يوقف التشغيل. والأدوات صارت تدعم الإطلاق وفق جدول أو حدث خارجي.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-routines-and-schedules-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "Three meanings",
+   "title": "ثلاثة معانٍ للمهمة المجدولة",
+   "title_en": "Three meanings of scheduled",
+   "items": [
+    "مهمة حلقة تعيش بينما جلستها عاملة",
+    "ومهمة على سطح المكتب تستمر عبر الجلسات",
+    "وروتين سحابي يعمل دون جهازك"
+   ],
+   "narration": "المهمة المجدولة تعني ثلاثة أشياء مختلفة: مهمة حلقة، وهي طلب متكرّر يُطلق فقط بينما جلسته عاملة، والمهام ذات الفاصل الثابت غير المنتهية تعود مع استئناف الجلسة أما الحلقات ذات الوتيرة الذاتية فلا؛ ومهمة مجدولة على سطح المكتب، يشغّلها تطبيق سطح المكتب وفق جدول على جهازك وتستمر عبر الجلسات؛ وروتين سحابي يعمل في السحابة دون جهازك. والفرق بينها هو الفرق في الديمومة.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-routines-and-schedules-p03",
+   "kicker": "المشغّل",
+   "kicker_en": "Trigger",
+   "title": "ما يستطيع إطلاق تشغيل",
+   "title_en": "What can start a run",
+   "items": [
+    "الوقت أو حدث أو طلب يدوي",
+    "مع مرشّحات تتجاهل ما سبّبته الأتمتة",
+    "ومفاتيح تمنع التنفيذ مرتين"
+   ],
+   "narration": "ما يمكنه إطلاق تشغيل: الوقت، يوميًّا أو أسبوعيًّا أو كل عدد من الدقائق؛ أو حدث، عادةً حدث في المستودع مثل تشغيل فاشل أو طلب سحب جديد؛ أو طلب يدوي. وأضف مرشّحات للفاعل تتجاهل الأحداث التي سبّبتها الأتمتة نفسها، ومفاتيح لا تكرار بمعرّف ثابت للعمل فتشغيله مرتين ينفّذه مرة واحدة. وهذا ما يمنع الحلقة من تغذية نفسها.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-routines-and-schedules-p04",
+   "kicker": "السقوف",
+   "kicker_en": "Ceilings",
+   "title": "سقف وسلطة مكتوبة",
+   "title_en": "A ceiling and a written grant",
+   "items": [
+    "حدّ صارم على عدد مرات الإطلاق",
+    "وقائمة مكتوبة بما يجوز للأتمتة أن تمسّه",
+    "فلا سلطة ضمنية لأتمتة غير مرئية"
+   ],
+   "narration": "أضف سقوفًا وصلاحية صريحة: حدًّا صارمًا على عدد المرات التي يمكنه الإطلاق فيها، وقائمة مكتوبة بما يجوز للأتمتة أن تمسّه. فالسلطة الضمنية في أتمتة غير مرئية هي أسوأ ما يمكن أن تتركه خلفك: لا أحد راجعها، ولا أحد يعرف حدودها، وحين تخطئ تجد نفسك تشرح ما لا تعرف. فاكتب الحدود قبل أن تسلّم المفتاح.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-routines-and-schedules-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أين تعيش الحالة",
+   "title_en": "Where State Lives",
+   "title_px": 88,
+   "byline": "القسم التالي · أين تعيش الحالة",
+   "url": "/book/kinney/ai-development-setup/where-state-lives/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أين تعيش الحالة: أين تعيش الحالة.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/full-stack-typescript--generating-zod-openapi",
+ "book": "kinney",
+ "title": "Generating Zod Schemas from OpenAPI (توليد مخططات Zod من OpenAPI)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Generating Zod Schemas from OpenAPI",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--generating-zod-openapi.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-generating-zod-openapi-p01",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "من المواصفة إلى المخططات",
+   "title_en": "From the spec to the schemas",
+   "code": "module.exports = {\n  'busy-bee': {\n    output: {\n      client: 'zod',\n      mode: 'single',\n      target: './src/schemas.ts',\n    },\n    input: {\n      target: './openapi.json',\n    },\n  },\n};",
+   "code_caption": "مواصفة تدخل ومخططات تخرج",
+   "narration": "أداة توليد تأخذ مواصفة الواجهة وتُخرج مخططات التحقق: تعرّف لها ملف الإدخال وملف الإخراج ونوع العميل، فتُنتج ملفًا واحدًا يحمل المخططات. وبهذا لا تكتب المخططات بيدك وتُبقيها متوافقة مع المواصفة، بل تُولّدها منها. والاتجاه هنا مهم: المواصفة هي المصدر، والمخططات ناتج يُعاد توليده كلما تغيّرت.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-generating-zod-openapi-p02",
+   "kicker": "التشغيل",
+   "kicker_en": "Running",
+   "title": "أمر واحد يُعيد التوليد",
+   "title_en": "One command regenerates",
+   "items": [
+    "شغّل الأداة على ملف التهيئة",
+    "فتُكتب المخططات في المسار",
+    "والملف الناتج يحمل ترويسة تحذير"
+   ],
+   "narration": "تشغيل الأداة بأمر واحد على ملف التهيئة يُعيد توليد المخططات في المسار المحدد. والملف الناتج يحمل ترويسة تقول إنه مولَّد ولا يُحرَّر يدويًا. وهذه الترويسة ليست زينة: كل تعديل يدوي فيها يضيع عند التوليد التالي. فالقاعدة أن تُعدّل المواصفة لا الناتج، وأن تعيد التوليد بدل الإصلاح الموضعي.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-generating-zod-openapi-p03",
+   "kicker": "المخرجات",
+   "kicker_en": "Output",
+   "title": "قريبة لا مطابقة",
+   "title_en": "Close, not identical",
+   "items": [
+    "المخططات المولَّدة ليست كما كتبناها بأيدينا",
+    "لكنها قريبة جدًّا",
+    "والفارق في التسمية والشكل"
+   ],
+   "narration": "المخططات المولَّدة ليست كما كتبناها بأيدينا، لكنها قريبة جدًّا: التسمية تتبع المواصفة، والشكل يتبع ما تفهمه الأداة من الأوصاف. والفارق الحقيقي في الأسماء والتنظيم لا في القواعد. فإن كان فريقك يعتمد على أسماء بعينها في الشيفرة، فاعرف أن التوليد سيغيّرها، وقرّر أي الطرفين يتبع الآخر قبل أن تبدأ.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-generating-zod-openapi-p04",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using",
+   "title": "مخطط مولَّد في المعالج",
+   "title_en": "A generated schema in the handler",
+   "items": [
+    "استورده واستخدمه كما تستخدم مخططك",
+    "فالتحقق واحد والاختبار واحد",
+    "والتغيير يصل من المواصفة"
+   ],
+   "narration": "المخطط المولَّد يُستورد ويُستخدم كما تستخدم مخططك المكتوب: تمرّر عليه المدخل وتقرأ الناتج المفحوص. والمكسب أن مصدر الحقيقة صار واحدًا: تغيير في المواصفة يصل إلى الخادم والعميل معًا بعد التوليد. والخطر أن ينسى أحدهم التوليد، فتختلف النسختان بصمت. فاجعل التوليد خطوة في البناء لا عملًا يدويًا يُتذكّر.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-generating-zod-openapi-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحقق من واجهتك باستخدام OpenAPI",
+   "title_en": "Validating Your API with OpenAPI",
+   "title_px": 88,
+   "byline": "القسم التالي · التحقق من واجهتك باستخدام OpenAPI",
+   "url": "/book/kinney/full-stack-typescript/validating-your-api-openapi/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتحقق من الواجهة نفسها بالمواصفة، انتقل إلى التحقق من واجهتك باستخدام OpenAPI.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

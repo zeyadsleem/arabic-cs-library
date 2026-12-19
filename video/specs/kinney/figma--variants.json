@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--variants",
+ "book": "kinney",
+ "title": "Variants (المُبدّلات)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--variants.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--variants-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "لا مليون نسخة",
+   "title_en": "Not a million copies",
+   "items": [
+    "الزر له أشكال وأحجام",
+    "والنسخ تتناثر",
+    "والمُبدّل يجمعها في مكوّن"
+   ],
+   "narration": "لا يوجد عادةً زر واحد فقط: فالأزرار تأتي بأشكال وأحجام كثيرة. والنسخة من كل حالة تعني أن كل تعديل يتكرّر عشر مرات. والمُبدّل هو الحل: مكوّن واحد، وحالاته البديلة مجتمعة معه، تنتقل بينها بخاصية.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--variants-p02",
+   "kicker": "الإنشاء",
+   "kicker_en": "Creating",
+   "title": "أضف مُبدّلًا",
+   "title_en": "Add a variant",
+   "items": [
+    "من خاصية في المكوّن",
+    "أو من أيقونات موجودة",
+    "أو بالأسماء مباشرة"
+   ],
+   "narration": "أسهل طريقة لإضافة مُبدّل تشبه ما رأيناه في خصائص المكوّن: تضيف خاصية وتضع فيها الحالات. وللمكوّنات الموجودة، تأمّل مجموعة أيقونات وتحوّلها إلى مكوّن واحد بحالاته. وإن أردت أن تحذف خطوة، سمّ أنماطك البديلة بصيغة خاصية وقيمة، فتقرأها الأداة وتصنع المُبدّلات من الأسماء.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--variants-p03",
+   "kicker": "التبديل",
+   "kicker_en": "Swapping",
+   "title": "بدّل النسخة",
+   "title_en": "Swap the instance",
+   "items": [
+    "خاصية تبديل النسخة",
+    "تترك المستخدم يختار",
+    "والمكوّن يبقى واحدًا"
+   ],
+   "narration": "تأمّل زرًا فيه أيقونة: خاصية تبديل النسخة تتيح لمن يستخدم الزر أن يستبدل الأيقونة بأخرى من مجموعة، دون أن تنسخ الزر لكل أيقونة. وهكذا يبقى المكوّن واحدًا وتتعدّد اختياراته عند من يستخدمه.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--variants-p04",
+   "kicker": "الشرط",
+   "kicker_en": "Conditional",
+   "title": "مُبدّل داخل مُبدّل",
+   "title_en": "A variant inside a variant",
+   "items": [
+    "ادمجها مع خصائص المكوّن",
+    "وخاصية منطقية",
+    "فتُظهر المتداخل شرطًا"
+   ],
+   "narration": "لمزيد من المتعة، ادمج التقنية السابقة مع خصائص المكوّن المنطقية: خاصية منطقية تُظهر المُبدّل المتداخل أو تخفيه، فتحصل على زر واحد يُظهر أيقونته حين يلزم ويخفيها حين لا يلزم. وهذا آخر ما يمنعك من صنع نسخة لكل حالة.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--variants-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توليد مكتبة أيقونات",
+   "title_en": "Generating an Icon Library",
+   "title_px": 88,
+   "byline": "القسم التالي · توليد مكتبة أيقونات",
+   "url": "/book/kinney/figma/generating-an-icon-library/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى توليد مكتبة أيقونات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

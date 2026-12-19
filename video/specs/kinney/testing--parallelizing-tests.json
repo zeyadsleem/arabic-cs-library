@@ -1,0 +1,92 @@
+{
+ "id": "kinney/testing--parallelizing-tests",
+ "book": "kinney",
+ "title": "Parallelizing Tests Using Test Context (تشغيل الاختبارات بالتوازي باستخدام سياق الاختبار)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--parallelizing-tests.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--parallelizing-tests-p01",
+   "kicker": "متى يفيد",
+   "kicker_en": "When it helps",
+   "title": "اختبارات غير متزامنة طويلة",
+   "title_en": "Long, non-blocking tests",
+   "items": [
+    "الفائدة تظهر مع انتظار حقيقي",
+    "لا مع اختبارات قصيرة",
+    "ولهذا ليس الافتراضي"
+   ],
+   "narration": "تشغيل الاختبارات بالتوازي مفيد أساسًا حين تكون لديك مجموعة اختبارات غير متزامنة طويلة التنفيذ، أي التي تنتظر ولا تحجز المعالج. وتخيّل أربعة اختبارات تنام لمدد مختلفة: تشغيلها متتابعًا يجمع المدد كلها، وتشغيلها متوازيًا يقارب أطولها. ولهذا السبب ليس التوازي هو السلوك الافتراضي.",
+   "duration": 19.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--parallelizing-tests-p02",
+   "kicker": "الافتراضي",
+   "kicker_en": "The default",
+   "title": "كل اختبار ينتظر سابقه",
+   "title_en": "Each test waits for the one before",
+   "items": [
+    "التتابع يعني جمع الأزمنة",
+    "والوقت يتراكم بسرعة",
+    "والنتيجة أطول من اللازم"
+   ],
+   "narration": "في التشغيل العادي تُنفَّذ اختبارات المجموعة على التوالي: كل اختبار يجب أن ينتهي قبل أن يبدأ التالي، فالزمن الكلي مجموع الأزمنة. وهذا مقبول في الاختبارات السريعة، ومزعج حين تكون كل واحدة تنتظر ثانية أو أكثر. وفي المخرجات ترى كل سطر بزمنه، فيصير بطء المجموعة واضحًا بالأرقام لا بالانطباع.",
+   "duration": 21.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--parallelizing-tests-p03",
+   "kicker": "القاعدتان",
+   "kicker_en": "The two rules",
+   "title": "توقّع مرتبط بالسياق وتعليق",
+   "title_en": "A context-bound expect and a marker",
+   "items": [
+    "استخدم التوقّع الممرَّر مع السياق",
+    "وعلّم الاختبار أو المجموعة",
+    "فلا يتشارك الاختباران حالة"
+   ],
+   "narration": "للتشغيل بالتوازي قاعدتان: استخدم نسخة التوقّع المرتبطة بالاختبار عبر الوسيط الذي يُمرَّر إلى دالة الاختبار، وعلّم الاختبارات التي تريد تشغيلها معًا، أو المجموعة كلها، بتعليق صريح. والقاعدة الأولى ليست شكلية: التوقّع المشترك بين اختبارين متوازيين يخلط رسائل الفشل، فتصير النتيجة مضلّلة بدل أن تكون أسرع.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--parallelizing-tests-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توليد الاختبارات",
+   "title_en": "Generating Tests with test.each and describe.each",
+   "title_px": 88,
+   "byline": "القسم التالي · توليد الاختبارات باستخدام test.each وdescribe.each",
+   "url": "/book/kinney/testing/parameterizing-tests/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: توليد الاختبارات من جدول مدخلات، أي حين تتكرر الحالة نفسها بمدخلات مختلفة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

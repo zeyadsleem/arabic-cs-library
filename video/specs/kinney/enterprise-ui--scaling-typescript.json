@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--scaling-typescript",
+ "book": "kinney",
+ "title": "Scaling TypeScript (توسيع نطاق TypeScript)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--scaling-typescript.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--scaling-typescript-p01",
+   "kicker": "الانكسار",
+   "kicker_en": "The break",
+   "title": "بطء البناء وبطء المحرر",
+   "title_en": "Slow builds, slow editor",
+   "items": [
+    "مشكلة واحدة بزيّين",
+    "وبرنامج متضخّم",
+    "وملفات برميل تستورد كل شيء"
+   ],
+   "narration": "يكون TypeScript رائعًا حتى يتوقف عن ذلك: عند بضعة آلاف أسطر يبدو كل شيء سريعًا، ثم يصير البناء بطيئًا والمحرر أبطأ. وهي في الحقيقة مشكلة واحدة بزيّين: برنامج متضخّم يفحص ملفات لا تهمّه، وملفات برميل تجعل استيرادًا واحدًا يسحب نصف المستودع.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--scaling-typescript-p02",
+   "kicker": "القياس",
+   "kicker_en": "Measuring",
+   "title": "اعرف أين يذهب الوقت",
+   "title_en": "Find where the time goes",
+   "items": [
+    "أعلام تشخيص تفصيلية",
+    "وقائمة الملفات المفحوصة",
+    "وقبل أن تقلب الأعلام"
+   ],
+   "narration": "قبل أن تقلب الأعلام وتعيد هيكلة مستودعك، اكتشف أين يذهب الوقت فعلًا: ثمة أعلام تشخيص تعطيك تفصيل الزمن عبر المراحل، وقائمة الملفات التي فُحصت. وكثيرًا ما يكون الإصلاح ملفًا واحدًا يُستورد من كل مكان، لا قرارًا معماريًا كبيرًا.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--scaling-typescript-p03",
+   "kicker": "السرعة",
+   "kicker_en": "Speed",
+   "title": "افصل الفحص عن الترجمة",
+   "title_en": "Separate checking from transpiling",
+   "items": [
+    "قلّص ما يُفحص",
+    "واحذف ملفات البرميل",
+    "ولا تستخدم المصرّف للترجمة أثناء التطوير"
+   ],
+   "narration": "أسهل مكسب أن تُبقي ما يُفحص ضيقًا، ثم أن تستبدل استيرادات البرميل باستيرادات مباشرة، فلا يسحب استيراد واحد نصف المستودع. وأهم خطوة أن تفصل فحص الأنواع عن الترجمة: لا تستخدم المصرّف لترجمة شيفرتك أثناء التطوير، بل مترجمًا يجرّد الأنواع، واجعل الفحص مهمة منفصلة.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--scaling-typescript-p04",
+   "kicker": "المستودع",
+   "kicker_en": "The monorepo",
+   "title": "مراجع المشاريع",
+   "title_en": "Project references",
+   "items": [
+    "وحدات قابلة للبناء باستقلال",
+    "وحزم حقيقية لا مجلدات",
+    "وحدود معمارية مفروضة"
+   ],
+   "narration": "في المستودعات الأحادية تتضخّم كل مشكلة، والحل مراجع المشاريع: قسّم مستودعك إلى وحدات قابلة للبناء باستقلال، لكل حزمة إعدادها، فيُبنى ما تغيّر فقط. وعامل حزم مساحة العمل كحزم حقيقية بمداخل واضحة، وأفرض الحدود المعمارية بأدوات لا بتعليمة، وأبقِ إصدارات الاعتماد الخارجي موحّدة، فنسختان من الحزمة نفسها تعنيان سياقين لا يتفاهمان.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--scaling-typescript-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 5: مراجع TypeScript",
+   "title_en": "Exercise 5: TypeScript References",
+   "title_px": 88,
+   "byline": "القسم التالي · التمرين 5: مراجع TypeScript",
+   "url": "/book/kinney/enterprise-ui/typescript-references-exercise/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التمرين 5: مراجع TypeScript.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

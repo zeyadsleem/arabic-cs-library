@@ -1,0 +1,106 @@
+{
+ "id": "kinney/self-testing-ai-agents--writing-a-custom-mcp-wrapper",
+ "book": "kinney",
+ "title": "Writing a Custom MCP Wrapper (كتابة غلاف MCP مخصّص)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "Lecture 11 of 16 (المحاضرة 11 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--writing-a-custom-mcp-wrapper.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--writing-a-custom-mcp-wrapper-p01",
+   "kicker": "السبب",
+   "kicker_en": "The reason",
+   "title": "أداة عامة جدًا",
+   "title_en": "A tool too general",
+   "items": [
+    "الأداة الجاهزة تعرض الواجهة",
+    "ويتعيّن على الوكيل أن يختار",
+    "وأحيانًا تريد أداة واحدة"
+   ],
+   "narration": "الأداة الجاهزة عامة بحكم التصميم: تعرض واجهة المتصفح في صورة أدوات، ويتعيّن على الوكيل أن يختار منها. وهذا مقبول غالبًا، لكنك تريد أحيانًا أداة واحدة اسمها تحقّق من صفحة الرفّ، تفعل الشيء الذي يهمّك وحدها.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--writing-a-custom-mcp-wrapper-p02",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "غلّف ما تحتاجه",
+   "title_en": "Wrap what you need",
+   "items": [
+    "عرّف أداة باسمك",
+    "واربطها بما يهمّ",
+    "فيعمل الوكيل بلا اختيار"
+   ],
+   "narration": "الحل أن تغلّف البروتوكول بغلافك: تعرّف أداة باسمها، وتربطها بالخطوات التي تهمّك، فيصير عند الوكيل فعل واضح بدلًا من قائمة أدوات يختار منها. والغلاف هنا ليس تعقيدًا، بل تضييق لما هو ممكن.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--writing-a-custom-mcp-wrapper-p03",
+   "kicker": "السهولة",
+   "kicker_en": "Ease",
+   "title": "أسهل مما يبدو",
+   "title_en": "Easier than it looks",
+   "items": [
+    "حزمة رسمية",
+    "وتعريف واحد",
+    "فلا بروتوكول تكتبه بيدك"
+   ],
+   "narration": "الأمر أسهل مما يبدو لأن الحزمة الرسمية تتولّى تفاصيل البروتوكول: تكتب تعريف الأداة وما تعيده، وهي تتعامل مع ما دون ذلك. وهذا يقلّل ما تحتاج أن تعرفه، ويجعل الغلاف شيئًا تكتبه في جلسة واحدة.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents--writing-a-custom-mcp-wrapper-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "أداة تعبّر عن عملك",
+   "title_en": "A tool that speaks your work",
+   "items": [
+    "اسم واضح",
+    "ونتيجة مفهومة",
+    "فيقلّ تخمين الوكيل"
+   ],
+   "narration": "الأثر أن الأداة تعبّر عن عملك لا عن واجهة عامة: اسمها يقول ما تفعله، ونتيجتها مفهومة لمن يستدعيها. وبهذا يقلّ تخمين الوكيل، لأن الاختيار الذي كان عليه أن يفعله صار مكتوبًا في الأداة نفسها.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents--writing-a-custom-mcp-wrapper-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مختبر",
+   "title_en": "Lab",
+   "title_px": 88,
+   "byline": "القسم التالي · مختبر",
+   "url": "/book/kinney/self-testing-ai-agents/lab-wrap-a-custom-verification-mcp/",
+   "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى مختبر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

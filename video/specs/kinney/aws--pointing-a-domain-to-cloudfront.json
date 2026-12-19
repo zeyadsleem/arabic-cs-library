@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--pointing-a-domain-to-cloudfront",
+ "book": "kinney",
+ "title": "Pointing a Domain to CloudFront (توجيه نطاق إلى CloudFront)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--pointing-a-domain-to-cloudfront.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--pointing-a-domain-to-cloudfront-p01",
+   "kicker": "المتطلبات",
+   "kicker_en": "Prerequisites",
+   "title": "ثلاثة أشياء قبل السجل",
+   "title_en": "Three things before the record",
+   "items": [
+    "اسم بديل في التوزيع",
+    "وشهادة في المنطقة الصحيحة",
+    "ونطاق مستضاف في التوجيه"
+   ],
+   "narration": "توزيعك يعمل لكنك تصل إليه بعنوانه الافتراضي، وهذا ليس ما تنشره في الإنتاج. وقبل أن تنشئ سجلات التوجيه تحتاج ثلاثة أشياء جاهزة: أن يكون اسم نطاقك مدرجًا في التوزيع كاسم بديل، وشهادة صالحة في المنطقة الصحيحة، ونطاقًا مستضافًا تديره خدمة التوجيه.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--pointing-a-domain-to-cloudfront-p02",
+   "kicker": "الجذر",
+   "kicker_en": "The apex",
+   "title": "سجل عنوان من نوع alias",
+   "title_en": "An alias address record",
+   "items": [
+    "النطاق المجرّد لا يقبل CNAME",
+    "فسجل alias هو الحل",
+    "ويشير إلى التوزيع مباشرة"
+   ],
+   "narration": "الإعداد الأشهر توجيه النطاق المجرّد إلى التوزيع، ولأن النطاق المجرّد هو جذر المنطقة فلا يمكن استخدام سجل CNAME عنده. فتنشئ سجل عنوان من نوع alias يشير إلى التوزيع، ثم سجلًا آخر من نوع العنوان السادس لدعم الشبكات الحديثة، فتحلّ الأسماء مباشرة إلى الشبكة.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--pointing-a-domain-to-cloudfront-p03",
+   "kicker": "النطاق الفرعي",
+   "kicker_en": "The subdomain",
+   "title": "خياران للنطاق الفرعي",
+   "title_en": "Two options for the subdomain",
+   "items": [
+    "alias للنطاقين معًا",
+    "أو CNAME من الفرع إلى الجذر",
+    "والأول أبسط وأسرع"
+   ],
+   "narration": "معظم المواقع تعرض حركة المرور على النطاق المجرّد والنطاق الفرعي معًا. ولك خياران: سجلات alias للنطاقين تشير إلى التوزيع نفسه، أو سجل CNAME من الفرع إلى الجذر، وهذا صالح لأن الفرع ليس جذر المنطقة. والخيار الأول أبسط وأسرع لأنه يحلّ مباشرة.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--pointing-a-domain-to-cloudfront-p04",
+   "kicker": "الانتشار",
+   "kicker_en": "Propagation",
+   "title": "دقيقة هنا ولا شيء هناك",
+   "title_en": "A minute here, nothing there",
+   "items": [
+    "التغيير يسري في دقيقة",
+    "والذاكرات تحتفظ أطول",
+    "فافحص بالمحلّل مباشرة"
+   ],
+   "narration": "تسري تغييرات التوجيه في خدمة التوجيه خلال دقيقة على خوادم أسمائها، لكن ذلك لا يعني أن كل مستخدم يرى التغيير فورًا، فالذاكرات المؤقتة تحتفظ بالإجابة القديمة مدة صلاحيتها. فافحص بسؤال المحلّل مباشرة، واسأل خادم الأسماء الموثوق بعينه لتفصل بين نطاقك وبين ذاكرة في الطريق.",
+   "duration": 22.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--pointing-a-domain-to-cloudfront-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمرين: طلب شهادة والتحقّق منها",
+   "title_en": "Exercise: Request and Validate a Certificate",
+   "title_px": 88,
+   "byline": "القسم التالي · تمرين: طلب شهادة والتحقّق منها",
+   "url": "/book/kinney/aws/acm-certificate-exercise/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تمرين: طلب شهادة والتحقّق منها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

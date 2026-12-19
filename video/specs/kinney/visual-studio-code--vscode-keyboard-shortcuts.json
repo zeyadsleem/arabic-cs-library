@@ -1,0 +1,107 @@
+{
+ "id": "kinney/visual-studio-code--vscode-keyboard-shortcuts",
+ "book": "kinney",
+ "title": "Some Keyboard Shortcuts (بعض اختصارات لوحة المفاتيح)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-keyboard-shortcuts.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-keyboard-shortcuts-p01",
+   "kicker": "الأساسيات",
+   "kicker_en": "The basics",
+   "title": "أربعة لا تُنسى",
+   "title_en": "Four worth knowing",
+   "items": [
+    "لوحة الأوامر",
+    "والانتقال إلى ملف",
+    "والبحث في الملفات",
+    "والانتقال إلى سطر"
+   ],
+   "narration": "ثمة اختصارات قليلة تفتح كل شيء: لوحة الأوامر للوصول إلى كل أمر، والانتقال إلى ملف بالبحث التقريبي، والبحث في كل الملفات، والانتقال إلى سطر. ومن حفظ هذه الأربعة لم يعد يتنقّل بالقوائم.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-keyboard-shortcuts-p02",
+   "kicker": "التحرير",
+   "kicker_en": "Editing",
+   "title": "تحرير بلا فأرة",
+   "title_en": "Editing without a mouse",
+   "items": [
+    "حرّك أسطرًا",
+    "وكرّر سطرًا",
+    "وحدّد كل ما يطابق"
+   ],
+   "narration": "ثم تأتي اختصارات التحرير: تحريك سطر أعلى أو أسفل، وتكراره، وتحديد كل ما يطابق كلمة. وهذه هي التي تُشعرك بالفرق، لأن كل واحدة منها تستبدل عمليات متعددة بالفأرة بعملية واحدة من موضع المؤشّر.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-keyboard-shortcuts-p03",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "لا تحفظ الجميع",
+   "title_en": "Do not learn them all",
+   "items": [
+    "اختر ما تكرّره",
+    "واترك الباقي",
+    "فالقائمة أطول من ذاكرتك"
+   ],
+   "narration": "القائمة أطول من أن تحفظها، ومحاولة ذلك تنتهي إلى نسيان الجميع. فاختر ما تستخدمه يوميًا وأضفه عادة، ودع الباقي للوحة الأوامر، فأنت لا تحتاج الاختصار إلا حين يتكرّر الفعل مئة مرة.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--vscode-keyboard-shortcuts-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "أقل انقطاعًا",
+   "title_en": "Fewer interruptions",
+   "items": [
+    "يدك تبقى على المفاتيح",
+    "وفكرك على الشيفرة",
+    "فيتغيّر إيقاعك"
+   ],
+   "narration": "الأثر أن يدك تبقى على المفاتيح وفكرك على الشيفرة، فلا تقطع تفكيرك للبحث عن زرّ. وهذا ما يجعل الاختصارات تستحق التعلّم: لا لأنها أسرع بثوانٍ، بل لأنها تمنع الانقطاع الذي يكلّف أكثر من الثواني.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--vscode-keyboard-shortcuts-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حاويات التطوير الجاهزة في Visual Studio Code",
+   "title_en": "Prebuilt Dev Containers in Visual Studio Code",
+   "title_px": 88,
+   "byline": "القسم التالي · حاويات التطوير الجاهزة في Visual Studio Code",
+   "url": "/book/kinney/visual-studio-code/prebuilt-dev-containers-in-vscode/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى حاويات التطوير الجاهزة في Visual Studio Code.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

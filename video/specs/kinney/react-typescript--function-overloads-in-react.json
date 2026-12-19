@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-typescript--function-overloads-in-react",
+ "book": "kinney",
+ "title": "Function Overloads for Flexible APIs (الأحمال الزائدة للدوال واجهات برمجية مرنة)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Function Overloads for Flexible APIs",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--function-overloads-in-react.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-function-overloads-in-react-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "توقيعات متعددة لتنفيذ واحد",
+   "title_en": "Several signatures, one body",
+   "items": [
+    "تعريف أكثر من توقيع لدالة واحدة",
+    "فتصير الواجهة مرنة",
+    "وتتكيّف مع طريقة الاستخدام"
+   ],
+   "narration": "الأحمال الزائدة تتيح تعريف أكثر من توقيع نوع لدالة واحدة، فتصنع واجهة مرنة تتكيّف مع طريقة الاستخدام الفعلية. وفي المكوّنات والخطّافات يعني ذلك أن تستخدمها بسلسلة نصية أو كائن بلا أن تعلّم المستخدم شكلًا واحدًا مفروضًا. والمرونة هنا ليست ترفًا: هي ما يجعل الواجهة تبدو طبيعية كأنها من المكتبة نفسها.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-function-overloads-in-react-p02",
+   "kicker": "الجامد",
+   "kicker_en": "The rigid",
+   "title": "شكل واحد للجميع",
+   "title_en": "One shape for everyone",
+   "code": "interface ButtonProps {\n  config: string | { text: string; variant: 'primary' | 'secondary'; disabled?: boolean };\n}\n\n// everyone must pass an object, even for a plain label",
+   "code_caption": "كل مستخدم يمرّر كائنًا",
+   "narration": "الواجهة الجامدة تفرض على الجميع النمط نفسه: حتى من يريد زرًّا بنص بسيط يجب أن يمرّر كائنًا. فيدفع ثمن مرونة لا يحتاجها، وتزداد الشيفرة في كل موضع. وهذا هو الشكل الذي يبدو صحيحًا في الأنواع وسيئًا في الاستخدام. والأنواع الجيدة تُقاس بما تكتبه، لا بما تقبله فقط.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-function-overloads-in-react-p03",
+   "kicker": "المرن",
+   "kicker_en": "The flexible",
+   "title": "ثلاثة توقيعات وتنفيذ",
+   "title_en": "Three signatures and one body",
+   "code": "function Button(text: string): JSX.Element;\nfunction Button(config: { text: string; variant: 'primary' | 'secondary' }): JSX.Element;\nfunction Button(textOrConfig: string | { text: string; variant: 'primary' | 'secondary' }) {\n  if (typeof textOrConfig === 'string') return <button>{textOrConfig}</button>;\n  // ...\n}",
+   "code_caption": "توقيعان ظاهران وتنفيذ واحد",
+   "narration": "الحل أن تُكتب توقيعات ظاهرة ثم تنفيذ واحد يقبل الاتحاد. فيرى المستخدم خيارين واضحين، ويتحمّل المنفّذ التعامل مع الاثنين. والتنفيذ يبقى واحدًا فلا يتفرّع المنطق. والقاعدة أن يكون عدد التوقيعات صغيرًا: كل توقيع إضافي يضاعف ما يجب اختباره، والمرونة الزائدة تُربك أكثر مما تساعد.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-function-overloads-in-react-p04",
+   "kicker": "الثمن",
+   "kicker_en": "The cost",
+   "title": "مرونة تُكلّف صيانة",
+   "title_en": "Flexibility costs upkeep",
+   "items": [
+    "كل توقيع حالة تحتاج اختبارًا",
+    "والتنفيذ يحمل تفريعًا",
+    "فلا تُضف توقيعًا بلا سبب"
+   ],
+   "narration": "الثمن أن كل توقيع حالة إضافية يجب اختبارها، والتنفيذ يحمل تفريعًا بين الحالات. فإذا كثرت التوقيعات صار المنفّذ شبكة شروط يصعب تعديلها. والقاعدة أن تضيف توقيعًا حين يطلبه استخدام حقيقي متكرّر، لا حين يبدو ممكنًا. والواجهة المرنة الجيدة تخدم حالتين أو ثلاثًا بوضوح، لا عشرًا بلا نظام.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-function-overloads-in-react-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الانتقال من PropTypes إلى TypeScript",
+   "title_en": "Migrating from PropTypes to TypeScript",
+   "title_px": 88,
+   "byline": "القسم التالي · الانتقال من PropTypes إلى TypeScript",
+   "url": "/book/kinney/react-typescript/migrating-from-proptypes/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال من أنواع وقت التشغيل إلى الأنواع، انتقل إلى الانتقال من PropTypes إلى TypeScript.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

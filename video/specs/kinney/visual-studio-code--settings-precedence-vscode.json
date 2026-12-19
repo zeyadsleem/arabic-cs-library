@@ -1,0 +1,106 @@
+{
+ "id": "kinney/visual-studio-code--settings-precedence-vscode",
+ "book": "kinney",
+ "title": "Settings Precedence in Visual Studio Code (أسبقية الإعدادات في Visual Studio Code)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--settings-precedence-vscode.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--settings-precedence-vscode-p01",
+   "kicker": "الهرم",
+   "kicker_en": "The hierarchy",
+   "title": "أربعة مستويات",
+   "title_en": "Four levels",
+   "items": [
+    "الافتراضية للقراءة فقط",
+    "وإعدادات المستخدم",
+    "ومساحة العمل ثم المجلد"
+   ],
+   "narration": "إعدادات المحرّر منظّمة في هرم: الافتراضية المدمجة وهي للقراءة فقط، وإعدادات المستخدم التي تُطبَّق على كل نُسخ المحرّر بصرف النظر عن المشروع، وإعدادات مساحة العمل للدليل المفتوح، ثم إعدادات المجلد داخلها.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--settings-precedence-vscode-p02",
+   "kicker": "الأسبقية",
+   "kicker_en": "Precedence",
+   "title": "الأكثر تحديدًا يفوز",
+   "title_en": "The most specific wins",
+   "items": [
+    "عند التعارض",
+    "يُطبَّق المستوى الأدق",
+    "فلا تُلغى الأعلى"
+   ],
+   "narration": "القاعدة واحدة: حين يُعرَّف الإعداد على مستويات عدة، يُطبَّق المستوى الأكثر تحديدًا. فتتجاوز إعدادات المجلد إعدادات مساحة العمل، وهي تتجاوز إعدادات المستخدم، وهي تتجاوز الافتراضية. والفكرة أن العام يبقى أساسًا والخاص يعدّله.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--settings-precedence-vscode-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using it",
+   "title": "عام هنا وخاص هناك",
+   "title_en": "General here, specific there",
+   "items": [
+    "المفضّلات الشخصية للمستخدم",
+    "والمشتركة لمساحة العمل",
+    "والخاصة للمجلد"
+   ],
+   "narration": "هذا التوزيع يفيدك: ضع تفضيلاتك الشخصية في إعدادات المستخدم، وما يجب أن يتشاركه الفريق في مساحة العمل، وما يخص مجلدًا واحدًا فيه. وهكذا تنتقل بين مشاريعك بذوقك، ويفتح غيرك المشروع بتهيئته.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--settings-precedence-vscode-p04",
+   "kicker": "الموضع",
+   "kicker_en": "The location",
+   "title": "أين يعيش الملف",
+   "title_en": "Where the file lives",
+   "items": [
+    "مسار مختلف لكل نظام",
+    "في دليل المستخدم",
+    "وملف واحد لكل نطاق"
+   ],
+   "narration": "من المفيد أن تعرف أين يعيش ملف إعدادات المستخدم: مسار في بيانات التطبيق على ويندوز، ومكتبة الدعم على ماك، وملف في الإعدادات على لينكس. أما إعدادات المشروع فتعيش مع المشروع نفسه، وهذا ما يجعلها تُشارك عبر المستودع.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--settings-precedence-vscode-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعداد حاوية تطوير",
+   "title_en": "Setting Up a Dev Container",
+   "title_px": 88,
+   "byline": "القسم التالي · إعداد حاوية تطوير",
+   "url": "/book/kinney/visual-studio-code/using-dev-containers-in-vscode/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى إعداد حاوية تطوير.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

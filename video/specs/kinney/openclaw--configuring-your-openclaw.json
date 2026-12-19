@@ -1,0 +1,103 @@
+{
+ "id": "kinney/openclaw--configuring-your-openclaw",
+ "book": "kinney",
+ "title": "Configuring Your OpenClaw (تهيئة OpenClaw لديك)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "Configuring Your OpenClaw",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--configuring-your-openclaw.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw-configuring-your-openclaw-p01",
+   "kicker": "الملفات",
+   "kicker_en": "Files",
+   "title": "كل ملف يجيب سؤالًا",
+   "title_en": "Each file answers a question",
+   "items": [
+    "كيف أعمل؟ وكيف أتصرّف؟",
+    "من أنا؟ ولمن أساعد؟",
+    "وماذا تعلّمت؟"
+   ],
+   "narration": "التهيئة موزّعة على ملفات، كل واحد يجيب سؤالًا: كيف يجب أن أعمل، وكيف يجب أن أتصرّف، ومن أنا، ولمن أساعد، وماذا تعلّمت. وهذا التقسيم يمنع ملفًا واحدًا ضخمًا تختلط فيه القواعد بالنبرة بالمعرفة. وحين يتغيّر شيء تعرف في أي ملف يقع، وهو نصف العمل في إعداد يبقى مقروءًا بعد أشهر.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-configuring-your-openclaw-p02",
+   "kicker": "الدليل",
+   "kicker_en": "Manual",
+   "title": "قواعد التشغيل في ملف",
+   "title_en": "Operating rules in one file",
+   "code": "# Operating Instructions\n\n- Prefer completing tasks over explaining how to complete them.\n- Use evidence rather than assumptions when it can be verified.\n- Make reasonable, reversible decisions independently.\n- Ask for approval before irreversible or externally visible actions.\n- State uncertainty explicitly.",
+   "code_caption": "أربع قواعد تختصر السلوك",
+   "narration": "دليل التشغيل هو الملف الذي يحدّد كيف تعمل: قواعد للتخطيط والتنفيذ، ومتى يُطلب الإذن ومتى يُتصرّف باستقلالية، وكيف تُستخدم الأدوات، وما يُعدّ إتمامًا ناجحًا. والمثال يكثّف السلوك في قواعد قليلة: أنجز بدل أن تشرح، واستند إلى دليل، وقرّر القابل للرجوع وحده، واطلب الإذن قبل غير القابل للرجوع، وأعلن عدم اليقين.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-configuring-your-openclaw-p03",
+   "kicker": "الشخصية",
+   "kicker_en": "Voice",
+   "title": "النبرة ليست قواعد",
+   "title_en": "Tone is not rules",
+   "items": [
+    "ملف للشخصية والنبرة والقيم",
+    "وملف للقواعد والإجراءات",
+    "والفصل يمنع تعارضًا صامتًا"
+   ],
+   "narration": "فصل ملف الشخصية عن ملف القواعد مهم: الأول يحمل النبرة والقيم والحدود، والثاني يحمل الإجراءات واتخاذ القرار. وخلط الاثنين يجعل تعليمًا عن النبرة يبدو قاعدة تُخالف قاعدة أخرى. وحين يتغيّر الأسلوب تبقى القواعد كما هي، وحين يتغيّر الإجراء تبقى الشخصية. وهذا الفصل يجعل كل تعديل موضعيًا لا شاملاً.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-configuring-your-openclaw-p04",
+   "kicker": "الذاكرة",
+   "kicker_en": "Memory",
+   "title": "ما تعلّمته يُكتب",
+   "title_en": "What was learned gets written",
+   "items": [
+    "ملف للمعرفة الدائمة والقرارات",
+    "وسياق تاريخي يُقرأ لاحقًا",
+    "فلا يُعاد اكتشاف الشيء مرتين"
+   ],
+   "narration": "ملف الذاكرة يحمل ما تعلّمته: المعرفة الدائمة والقرارات والسياق التاريخي. وقيمته أنه يمنع إعادة اكتشاف الشيء نفسه في كل جلسة. والملف الذي لا يُكتب فيه شيء يصير أثرًا لا ذاكرة، فالقاعدة أن يُضاف ما يستحق البقاء عند حدوثه لا في مراجعة تُؤجَّل. وما لا يُكتب يُنسى، وما يُنسى يُسأل عنه مرة أخرى.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw-configuring-your-openclaw-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الأمن والموافقات",
+   "title_en": "Security and Approvals",
+   "title_px": 88,
+   "byline": "القسم التالي · الأمن والموافقات",
+   "url": "/book/kinney/openclaw/security-and-approvals/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للأمن والموافقات التي تحدّ ما يُفعل بلا سؤال، انتقل إلى الأمن والموافقات.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

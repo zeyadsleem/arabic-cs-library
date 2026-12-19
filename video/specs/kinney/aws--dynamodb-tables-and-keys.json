@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--dynamodb-tables-and-keys",
+ "book": "kinney",
+ "title": "Tables, Partition Keys, and Sort Keys (الجداول ومفاتيح التقسيم ومفاتيح الفرز)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--dynamodb-tables-and-keys.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-tables-and-keys-p01",
+   "kicker": "المفتاح",
+   "kicker_en": "The key",
+   "title": "قرار يدوم مع الجدول",
+   "title_en": "A decision that outlives the table",
+   "items": [
+    "كل جدول يحتاج مفتاحًا أساسيًا",
+    "والمفتاح يحدّد كيف تصل",
+    "ولا يمكن تغييره بعد الإنشاء"
+   ],
+   "narration": "يحتاج كل جدول إلى مفتاح أساسي، والمفتاح الذي تختاره يحدّد كيفية وصولك إلى بياناتك طوال عمر ذلك الجدول. والمفتاح لا يمكن تغييره بعد الإنشاء، فالقرار يُتخذ قبل أن تُكتب أول قطعة بيانات.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-tables-and-keys-p02",
+   "kicker": "النوعان",
+   "kicker_en": "The two kinds",
+   "title": "بسيط ومركّب",
+   "title_en": "Simple and composite",
+   "items": [
+    "مفتاح تقسيم وحده",
+    "أو تقسيم وفرز معًا",
+    "والفرز يرتّب داخل القسم"
+   ],
+   "narration": "يدعم الجدول نوعين: مفتاح بسيط هو مفتاح التقسيم وحده، سمة واحدة تحدّد كل عنصر بشكل فريد؛ ومفتاح مركّب يجمع مفتاح تقسيم ومفتاح فرز، فيقع العنصر في قسم ويُرتّب داخل القسم بمفتاح الفرز. والنوع الثاني هو ما يجعل الاستعلام عن مجموعة عناصر لمستخدم واحد ممكنًا.",
+   "duration": 22.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-tables-and-keys-p03",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "تعدّدية عالية وتوزيع متساوٍ",
+   "title_en": "High cardinality, even spread",
+   "items": [
+    "كل قيمة فريدة قسم مادي",
+    "والتوزيع المتساوي يوزّع الحمل",
+    "والمفتاح الضعيف يخنق الجدول"
+   ],
+   "narration": "القاعدة الذهبية لمفاتيح التقسيم تعدّدية عالية مع توزيع متساوٍ: كل قيمة فريدة لمفتاح التقسيم تقابل قسمًا ماديًا، فإذا كانت القيم قليلة أو مال أحدها إلى كل الطلبات صار ذلك القسم عنق زجاجة لكل الجدول. ولمّا احتجت الاستعلام بسمة ليست مفتاحًا، فالإصلاح فهرس ثانوي عام: عرض ثانٍ للجدول بمفتاح آخر.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-tables-and-keys-p04",
+   "kicker": "التعريفات",
+   "kicker_en": "Definitions",
+   "title": "عرّف مفاتيحك فقط",
+   "title_en": "Define only your keys",
+   "items": [
+    "لا تسرد كل سماتك",
+    "فالخدمة ترفض السمات الزائدة",
+    "وكل سمة إضافية خطأ في الطلب"
+   ],
+   "narration": "من المُغري أن تسرد كل سمة ستكون في عناصرك عند تعريف السمات، لا تفعل ذلك: الخدمة ترفض الطلب إذا عرّفت سمات ليست جزءًا من أي مخطط مفاتيح أو فهرس. فعرّف مفاتيحك فقط، وأضف تعريفًا حين تضيف فهرسًا. والأنماط الشائعة ثلاثة: بيانات مقيّدة بالمستخدم، وبيانات مرتّبة بالطابع الزمني، وتصميم الجدول الواحد بأسماء مفاتيح عامة.",
+   "duration": 27.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--dynamodb-tables-and-keys-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قراءة البيانات وكتابتها باستخدام SDK",
+   "title_en": "Reading and Writing Data with the SDK",
+   "title_px": 88,
+   "byline": "القسم التالي · قراءة البيانات وكتابتها باستخدام SDK",
+   "url": "/book/kinney/aws/dynamodb-reading-and-writing-data/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى قراءة البيانات وكتابتها باستخدام SDK.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

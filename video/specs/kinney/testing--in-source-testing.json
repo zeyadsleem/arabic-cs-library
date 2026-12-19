@@ -1,0 +1,103 @@
+{
+ "id": "kinney/testing--in-source-testing",
+ "book": "kinney",
+ "title": "In-Source Testing (الاختبار داخل المصدر)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "In-Source Testing",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--in-source-testing.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-in-source-testing-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "اختبار بجوار الشيفرة",
+   "title_en": "A test next to the code",
+   "items": [
+    "تكتب ميزتك وتنسى الاختبار",
+    "والانتقال إلى ملف آخر يكلّف",
+    "فهنا يفيد الاختبار في المصدر"
+   ],
+   "narration": "تخيّل أنك منطلق تكتب ميزتك، ثم تصدمك حقيقة أنك نسيت اختبارات الوحدة. لكن مجرد تبديل السياق وإنشاء ملفات اختبار جديدة يبدو ثقيلًا. في هذه اللحظات يفيد الاختبار داخل المصدر. والقيمة أن الحاجز الذي يمنعك من الاختبار يصير أقل، وقد يكون الحاجز هو المشكلة الحقيقية لا الكسل.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-in-source-testing-p02",
+   "kicker": "الإعداد",
+   "kicker_en": "Setup",
+   "title": "بوابة تحمي الإنتاج",
+   "title_en": "A gate that protects production",
+   "code": "export function add(a, b) {\n  return a + b;\n}\n\nif (import.meta.vitest) {\n  describe('add', () => {\n    it('adds two numbers correctly', () => {\n      expect(add(2, 3)).toBe(5);\n    });\n  });\n}",
+   "code_caption": "اختبار داخل شرط",
+   "narration": "الاختبار يُكتب داخل شرط يتحقّق من بيئة الاختبار، فلا يُحمَّل في الإنتاج. والشرط هو ما يجعل الفكرة آمنة، لأن بلا شرط تُشحن شيفرة اختبار مع التطبيق. والقاعدة أن تُكتب البوابة أولًا، ثم يوضع كل اختبار داخلها. والغفلة عن الشرط ليست خطأً شكليًا بل تسريب شيفرة إلى المستخدم.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-in-source-testing-p03",
+   "kicker": "المزالق",
+   "kicker_en": "Gotchas",
+   "title": "ما يجب أن تنتبه له",
+   "title_en": "What to watch for",
+   "items": [
+    "أبقِ شيفرة الإنتاج نظيفة",
+    "وفكّر في ملف مستقل حين تنمو الميزة",
+    "فهو للتجارب لا للوحوش"
+   ],
+   "narration": "المزلقان معروفان: أن تبقى شيفرة الإنتاج نظيفة، وأن تنتقل إلى ملف مستقل حين تكبر الميزة. فالاختبار داخل المصدر للتجارب السريعة والعابرة، لا لاختبار بأربع مئة سطر. والقاعدة أن تعرف متى يتحوّل التوفير إلى كلفة: ملف مصدر نصفه اختبار يصير صعب القراءة، وهذا يخالف الغرض الأول.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-in-source-testing-p04",
+   "kicker": "الصدق",
+   "kicker_en": "Honesty",
+   "title": "متى يستخدم ومتى لا",
+   "title_en": "When it earns its place",
+   "items": [
+    "يُستخدم حين تكون التجربة سريعة",
+    "ويعود إلى الملف المستقل بعدها",
+    "والاعتراف بذلك جزء من الخبرة"
+   ],
+   "narration": "من الصدق أن يقال إن هذا الأسلوب يُستخدم عند الحاجة للسرعة، وأن المرء يعود عادة إلى ملف مستقل على المدى الطويل. وليس عيبًا أن يكون أداة ظرفية. والقاعدة أن تعرف الغرض الذي يخدمه: فحص فرضية بسرعة داخل الملف. ومن يستخدمه بديلًا دائمًا عن تنظيم الاختبارات يدفع ثمنه في القراءة والصيانة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-in-source-testing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاختبارات عبر المتصفحات مع Playwright",
+   "title_en": "Cross-Browser Tests with Playwright",
+   "title_px": 88,
+   "byline": "القسم التالي · الاختبارات عبر المتصفحات مع Playwright",
+   "url": "/book/kinney/testing/cross-browser-testing-with-playwright/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الاختبار عبر المتصفحات: الاختبارات عبر المتصفحات مع Playwright.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

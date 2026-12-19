@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--nanostores",
+ "book": "kinney",
+ "title": "Nanostores (Nanostores: إدارة حالة محايدة تجاه الأطر)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Nanostores",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--nanostores.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-nanostores-p01",
+   "kicker": "الوصف",
+   "kicker_en": "The description",
+   "title": "مكتبة تكاد لا تكون موجودة",
+   "title_en": "A library that barely exists",
+   "items": [
+    "الحزمة الأساسية أقل من كيلوبايت",
+    "بلا إطار وبلا مزوّد وبلا أغلفة سياق",
+    "تنشئ مخزنًا وتقرأ وتكتب وتشترك"
+   ],
+   "narration": "هذه المكتبة صغيرة إلى حد يكاد لا يكون لها وجود: حزمتها الأساسية أقل من كيلوبايت واحد، ولا تعتمد على أي إطار، ولا مكوّنات مزوّد، ولا أغلفة سياق، ولا إعداد نمطي. تنشئ مخزنًا، وتقرأ منه، وتكتب فيه، وتشترك في تغييراته. هذا هو نموذج البرمجة كله، والبساطة هي المقصد لا النقص.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-nanostores-p02",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "حالة لا يعنيها إطارك",
+   "title_en": "State that does not care about your framework",
+   "items": [
+    "قد تكون الواجهة بإطار في موضع وبآخر في غيره",
+    "والوحدات البعيدة تحتاج حالة عبر بناءات منفصلة",
+    "فمكتبة محايدة تجاه الإطار قيّمة فعلًا"
+   ],
+   "narration": "في عالم قد تكون فيه واجهتك بإطار في موضع وبإطار آخر في غيره، أو مكوّنًا خاملًا في ثالث، أو تحتاج فيه وحدات بعيدة إلى مشاركة الحالة عبر بناءات منفصلة، تصير مكتبة حالة لا يعنيها إطارك قيّمة فعلًا. وهذه لا يعنيها: كائنات عادية بآلية اشتراك، وما عدا ذلك ربط رقيق يلائم تلك الاشتراكات مع أي إطار.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-nanostores-p03",
+   "kicker": "العناصر",
+   "kicker_en": "Primitives",
+   "title": "ذرّة وخريطة وخريطة عميقة",
+   "title_en": "An atom, a map, a deep map",
+   "code": "import { atom, map } from 'nanostores';\n\nconst counter = atom(0);\ncounter.set(1);\n\nconst profile = map({ name: 'Grace', theme: 'dark' });\nprofile.setKey('theme', 'light');",
+   "code_caption": "مخزن قيمة مفردة ومخزن حقول",
+   "narration": "العناصر ثلاثة: الذرّة لمخزن قيمة مفردة، والخريطة لمخزن حقول، والخريطة العميقة لمخزن متداخل. وتغيير الحقل في الخريطة ينبّه المشتركين بالحقل الذي تغيّر لا بالكائن كله، وهذا ما يجعل الاشتراك دقيقًا. والقراءة والكتابة مباشرتان، والاشتراك دالة تُعيد دالة إلغاء اشتراك تستدعيها حين تنتهي.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-nanostores-p04",
+   "kicker": "الربط",
+   "kicker_en": "Binding",
+   "title": "الربط رقيق والإلغاء واجب",
+   "title_en": "A thin binding, and unsubscribe",
+   "items": [
+    "كل إطار له ربط رقيق بالاشتراك",
+    "والاشتراك بلا إلغاء يترك أثرًا",
+    "فاستدعِ دالة الإلغاء عند تفكيك المكوّن"
+   ],
+   "narration": "كل إطار له ربط رقيق يلائم الاشتراك بواجهته، والجوهر واحد: اشترك في التغيير وحدّث ما يظهر. والخطأ الشائع أن تترك الاشتراك بلا إلغاء، فيبقى المستمع بعد تفكيك المكوّن ويحدّث ما لم يعد موجودًا. فاستدعِ دالة الإلغاء عند التفكيك، وهي ما يعيده كل اشتراك في هذه المكتبة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-nanostores-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "BroadcastChannel للتواصل عبر الحدود",
+   "title_en": "BroadcastChannel for Cross-Boundary Communication",
+   "title_px": 88,
+   "byline": "القسم التالي · BroadcastChannel للتواصل عبر الحدود",
+   "url": "/book/kinney/enterprise-ui/broadcast-channel/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التواصل عبر الحدود بقناة البثّ: BroadcastChannel للتواصل عبر الحدود.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

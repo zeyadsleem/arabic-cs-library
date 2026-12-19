@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development--claude-code-hook-control-flow",
+ "book": "kinney",
+ "title": "Hook Control Flow (مسار تحكّم الخطّافات)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Hook Control Flow",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--claude-code-hook-control-flow.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-hook-control-flow-p01",
+   "kicker": "الموضع",
+   "kicker_en": "Where it sits",
+   "title": "محرّك سياسات صغير",
+   "title_en": "A small policy engine",
+   "items": [
+    "هنا يتوقف الوكيل عن كونه طلبًا نصيًّا",
+    "ويبدأ يشبه محرّك سياسات",
+    "يمرّ عليه كل إجراء أداة"
+   ],
+   "narration": "مسار تحكّم الخطّافات هو حيث يتوقف Claude Code عن كونه مجرّد طلب نصي، ويبدأ يشبه محرّك سياسات صغيرًا. فكل إجراء أداة يمرّ عبر مسار له مواضع محدّدة، وتستطيع أنواع الخطّافات المختلفة أن تراقب أو تضيف سياقًا أو تحجب أو تطلب قرارًا.",
+   "reveal_at": "auto",
+   "duration": 20.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-hook-control-flow-p02",
+   "kicker": "المسار",
+   "kicker_en": "The flow",
+   "title": "ستّ خطوات لكل إجراء",
+   "title_en": "Six steps for every action",
+   "items": [
+    "توسيع الطلب أو خطّافات التعليمات",
+    "ثم الخطّافات قبل الأداة وفحوص الصلاحيات",
+    "ثم التنفيذ وما بعده من استجابة"
+   ],
+   "narration": "يمكن أن يمرّ إجراء أداة نموذجي عبر ست خطوات: توسيع الطلب أو خطّافات التعليمات، ثم الخطّافات قبل الأداة، ثم فحوص الصلاحيات، ثم تنفيذ الأداة، ثم الخطّافات بعد الأداة أو عند الفشل، وأخيرًا استجابة الوكيل.",
+   "reveal_at": "auto",
+   "duration": 17.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-hook-control-flow-p03",
+   "kicker": "العقد",
+   "kicker_en": "The contract",
+   "title": "رمز الخروج هو الرسالة",
+   "title_en": "The exit code is the message",
+   "items": [
+    "الصفر يعني المتابعة",
+    "والاثنان يحجبان ويضعان السبب في مخرَج الخطأ",
+    "وأي رمز آخر فشل يُظهر ولا يُتابع بصمت"
+   ],
+   "narration": "في خطّافات الأوامر يهمّ مخرَج البثّ وسلوك رمز الخروج. فالخروج بالصفر يعني المتابعة، والخروج بالاثنين يحجب الإجراء أو يوجّهه حين يدعم الحدث الحجب، ويوضع السبب في مخرَج الخطأ كي يراه المستخدم والوكيل. وأي رمز غير صفري آخر يُعامل كفشل في الخطّاف يُظهر ولا يُتابع بصمت.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-claude-code-hook-control-flow-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "قاعدة صلاحيات قبل خطّاف",
+   "title_en": "A permission rule before a hook",
+   "code": "Denied: generated files under applications/website/.generated\nmust not be edited directly. Change the source generator\nand rerun the content build.",
+   "code_caption": "رفض دقيق يقول ما حدث وما الخطوة التالية",
+   "narration": "عندما يحجب خطّاف إجراءً فأعد رسالة تخبر الوكيل والإنسان بما حدث: رفض صريح يذكر المسار ولماذا، ويقترح الخطوة التالية. فالرفض الغامض يسبب حلقات تكرار. وإذا استطاعت قاعدة صلاحيات تصريحية التعبير عن السياسة فاستخدم القاعدة، والجأ إلى الخطّاف حين يعتمد القرار على منطق أو محتوى ملفات أو حالة خارجية.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-claude-code-hook-control-flow-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام خوادم MCP",
+   "title_en": "Using MCP Servers",
+   "title_px": 88,
+   "byline": "القسم التالي · استخدام خوادم MCP",
+   "url": "/book/kinney/ai-development/claude-code-mcp/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الاتصال بأدوات من خارج الجلسة: استخدام خوادم MCP.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

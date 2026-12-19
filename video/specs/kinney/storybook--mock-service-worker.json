@@ -1,0 +1,106 @@
+{
+ "id": "kinney/storybook--mock-service-worker",
+ "book": "kinney",
+ "title": "Integration with Mock Service Worker (التكامل مع Mock Service Worker)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--mock-service-worker.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--mock-service-worker-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "لا خادم ولا اعتماد",
+   "title_en": "No server, no dependency",
+   "items": [
+    "المحمّلات تجلب من واجهة",
+    "لكن خادمًا محليًا عبء",
+    "وواجهة خارجية قد تسقط"
+   ],
+   "narration": "تستطيع أن تجعل قصصك تجلب بيانات من واجهة برمجية بالمحمّلات، لكنك على الأرجح لا تريد تشغيل خادم محلي لمجرد عرض مكتبة مكوّناتك، ولا تريد أن يعتمد عرضك على واجهة خارجية قد تسقط فتتكسر قصصك.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--mock-service-worker-p02",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "اعترض في المتصفح",
+   "title_en": "Intercept in the browser",
+   "items": [
+    "عامل خدمة يعترض الطلبات",
+    "ويردّ بيانات محاكاة",
+    "فالمكوّن يرى واجهة حقيقية"
+   ],
+   "narration": "الحل أن تعترض الطلبات على مستوى المتصفح ثم تردّ بيانات محاكاة: عامل خدمة يقف بين مكوّنك والشبكة. وبقدر ما يخص قصصك، فهي تتحدث إلى واجهة حقيقية، لكن بلا خادم تشغّله وبلا اعتماد على خدمة قد تسقط.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--mock-service-worker-p03",
+   "kicker": "التثبيت",
+   "kicker_en": "Installing",
+   "title": "الملحق والتهيئة",
+   "title_en": "The addon and its init",
+   "items": [
+    "ثبّت الحزمتين",
+    "واهيّئ العامل في مجلد الأصول",
+    "فيسجّل نفسه عند التشغيل"
+   ],
+   "narration": "التثبيت خطوتان: ثبّت الحزمة والملحق معًا، ثم اهيّئ عامل الخدمة ليأخذ مكانه في مجلد الأصول الثابتة. وإن لم تفعل الثانية، يعمل الملحق ولا يعترض شيء، وأشهر أعراض ذلك أن القصص تطلب الشبكة الحقيقية بلا سبب واضح.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--mock-service-worker-p04",
+   "kicker": "الربط",
+   "kicker_en": "Wiring",
+   "title": "حمّل الملحق",
+   "title_en": "Wire the loader",
+   "items": [
+    "هيّئ في الملف المشترك",
+    "وأضف المحمّل إلى القائمة",
+    "فتعمل كل القصص"
+   ],
+   "narration": "الخطوة الأخيرة في الملف المشترك لكل القصص: نادِ التهيئة مرة واحدة، وأضف محمّل الملحق إلى قائمة المحمّلات. حينها تعمل كل قصة تطلب بيانات، ولكل قصة أن تحدّد استجابتها بنفسها حين تحتاج حالة بعينها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--mock-service-worker-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Storybook داخل Figma",
+   "title_en": "Storybook in Figma",
+   "title_px": 88,
+   "byline": "القسم التالي · Storybook داخل Figma",
+   "url": "/book/kinney/storybook/storybook-in-figma/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى Storybook داخل Figma.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

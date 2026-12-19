@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-performance--performance-budgets-and-automation",
+ "book": "kinney",
+ "title": "Performance Budgets and Automation (ميزانيات الأداء والأتمتة)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Performance Budgets and Automation",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--performance-budgets-and-automation.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-performance-budgets-and-automation-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "حمية بلا ميزان",
+   "title_en": "A diet without a scale",
+   "items": [
+    "تحسين بلا ميزانية إحساس بالتقدّم",
+    "والأهداف الغامضة لا تُقاس",
+    "فالميزانية تحوّل الهدف إلى رقم"
+   ],
+   "narration": "تحسين الأداء بلا ميزانيات أشبه بحمية بلا ميزان: قد تشعر أنك تحرز تقدّمًا ولا تعرف على وجه اليقين. والميزانية تحوّل هدفًا غامضًا مثل اجعله أسرع إلى رقم ملموس: أبقِ الحزمة تحت حدّ، وأبقِ أكبر رسم تحت ثانيتين ونصف. وحين يصير الهدف رقمًا يصير السؤال قابلًا للجواب، والنقاش قابلًا للحسم.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-performance-budgets-and-automation-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "Kinds",
+   "title": "حدود على الحجم والتحميل",
+   "title_en": "Limits on size and loading",
+   "code": "interface PerformanceBudgets {\n  bundle: {\n    mainJS: '200KB';\n    mainCSS: '50KB';\n    totalInitial: '300KB';\n    chunkSize: '50KB';\n    increase: '5%';\n  };\n}",
+   "code_caption": "حجم أولي وحدّ للزيادة",
+   "narration": "الميزانيات تُفرض على مقاييس متنوّعة: حجم الحزمة الرئيسية والأنماط والحجم الأولي وأكبر قطعة مؤجّلة، ونسبة الزيادة المسموحة في كل طلب دمج. وهذا الأخير هو الأهم عمليًا: حدّ صغير لكل تغيير يمنع التدهور التدريجي الذي لا يُلاحظ في مرة واحدة. فالميزانية ليست رقمًا واحدًا بل شبكة تمسك ما يتسلّل.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-performance-budgets-and-automation-p03",
+   "kicker": "الأساس",
+   "kicker_en": "Baseline",
+   "title": "قِس قبل أن تحدّ",
+   "title_en": "Measure before you limit",
+   "code": "export class PerformanceBaseliner {\n  private metrics: Map<string, number[]> = new Map();\n\n  async measureBaseline(url: string, iterations = 5) {\n    const results = {\n      bundle: await this.measureBundle(),\n      loading: await this.measureLoading(url, iterations),\n      runtime: await this.measureRuntime(url),\n    };\n    // ...\n  }\n}",
+   "code_caption": "خط أساس من قياسات متكرّرة",
+   "narration": "الميزانية الواقعية تُبنى على خط أساس: قياس الحزمة والتحميل والتشغيل على عدة تكرارات، ثم اشتقاق الحدود منه. فالحدّ الذي لا يعرف من أين جاء يكون إما مستحيلًا أو بلا معنى. والتكرار عدة مرات ضروري لأن القياس الواحد يتذبذب، وقد تجعل التذبذب ميزانية تفشل في كل بناء بلا سبب.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-performance-budgets-and-automation-p04",
+   "kicker": "الفرض",
+   "kicker_en": "Enforcement",
+   "title": "إضافة تُفشل البناء",
+   "title_en": "A plugin that fails the build",
+   "code": "class BundleBudgetPlugin {\n  constructor(options) {\n    this.budgets = options.bundles || [];\n    this.chunkBudget = options.chunks || {};\n    this.failOnError = options.failOnError !== false;\n  }\n  apply(compiler) {\n    compiler.hooks.done.tap('BundleBudgetPlugin', (stats) => { /* check */ });\n  }\n}",
+   "code_caption": "فحص بعد البناء وإفشال",
+   "narration": "الميزانية التي لا تُفرض تصير تعليقًا في وثيقة: إضافة في البناء تفحص الأحجام بعد الانتهاء، وتُفشل البناء عند تجاوز الحدّ. والإفشال هو ما يجعلها تعمل، لأنه يوقف التدهور في طلب الدمج لا بعد النشر. والتحذير وحده يُتجاهل بعد أسبوعين. والقاعدة أن تُقرن كل ميزانية بآلية تمنع تجاوزها.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-performance-budgets-and-automation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مراقبة الأداء في الإنتاج",
+   "title_en": "Production Performance Monitoring",
+   "title_px": 88,
+   "byline": "القسم التالي · مراقبة الأداء في الإنتاج",
+   "url": "/book/kinney/react-performance/production-performance-monitoring/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للمراقبة في الإنتاج بعد أن تُفرض الميزانية، انتقل إلى مراقبة الأداء في الإنتاج.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

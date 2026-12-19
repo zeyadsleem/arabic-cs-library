@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--cloudwatch-alarms-exercise",
+ "book": "kinney",
+ "title": "Exercise: Set Up Alarms for Your Lambda Functions (تمرين: إعداد إنذارات لدوال Lambda)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Exercise: Set Up Alarms for Your Lambda Functions",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cloudwatch-alarms-exercise.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-alarms-exercise-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "مسار تنبيه كامل من الصفر",
+   "title_en": "A full alerting path from scratch",
+   "items": [
+    "موضوع إشعارات واشتراك بريدي",
+    "وإنذارَان يراقبان الأخطاء والمدة",
+    "ثم تطلق الإنذارات عمدًا ليثبت المسار"
+   ],
+   "narration": "ستبني مسار تنبيه كاملًا من الصفر: موضوع إشعارات، واشتراك بريدي، وإنذارَان يراقبان معدّل أخطاء الدالة ومدة تنفيذها. ثم ستطلق الإنذارات عمدًا لتثبت أن المسار يعمل من طرف إلى طرف. وهذا هو إعداد المراقبة نفسه الذي ستستخدمه لأي دالة في الإنتاج، فاجعله يعمل هنا وستستطيع تكراره.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-alarms-exercise-p02",
+   "kicker": "الشرط",
+   "kicker_en": "The conditions",
+   "title": "ما ينبغي أن ينطلق ومتى",
+   "title_en": "What should fire, and when",
+   "items": [
+    "أكثر من ثلاثة أخطاء في خمس دقائق",
+    "ومتوسط مدة أكبر من ثانيتين",
+    "وفترتا تقييم قبل الإطلاق"
+   ],
+   "narration": "المهمة تحدّد الشروط بدقة: إشعار بريدي عبر موضوع، وإنذار ينطلق حين يتجاوز عدد الأخطاء ثلاثة في فترة خمس دقائق، وإنذار حين يتجاوز متوسط المدة ثانيتين، وإمكانية اختبار كل إنذار بإطلاقه عمدًا. وشرط فترتَي تقييم متتاليتين يمنع الإنذار من الانطلاق على ذروة لحظية لا تعني شيئًا.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-alarms-exercise-p03",
+   "kicker": "الإنذار",
+   "kicker_en": "The alarm",
+   "title": "مقياس وبُعد وإحصاءة وحدّ",
+   "title_en": "Metric, dimension, statistic, threshold",
+   "code": "aws cloudwatch put-metric-alarm \\\n  --alarm-name api-errors \\\n  --namespace AWS/Lambda \\\n  --metric-name Errors \\\n  --dimensions Name=FunctionName,Value=my-frontend-app-api \\\n  --statistic Sum --period 300 \\\n  --threshold 3 --comparison-operator GreaterThanThreshold \\\n  --evaluation-periods 2 --alarm-actions <sns-topic-arn>",
+   "code_caption": "إنذار على مجموع الأخطاء في خمس دقائق",
+   "narration": "الإنذار يُوصف بأربعة أشياء: المقياس ومساحة أسمائه، والبُعد الذي يحدّد المورد، والإحصاءة التي تحدّد كيف تُجمَّع النقاط، والحدّ والمقارنة. والمثال يراقب مجموع الأخطاء في نافذة خمس دقائق وينطلق فوق ثلاثة بعد فترتَي تقييم. والإنذار الجديد يبدأ بحالة بيانات غير كافية، وهذا طبيعي لا خطأ.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-alarms-exercise-p04",
+   "kicker": "الإثبات",
+   "kicker_en": "Proving it",
+   "title": "إنذار لا يُختبر ليس إنذارًا",
+   "title_en": "An untested alarm is not an alarm",
+   "items": [
+    "أطلق الإنذار عمدًا واقرأ البريد",
+    "وتحقّق من اسم الإنذار والسبب والانتقال",
+    "فالمسار غير المختبر يفشل في الحادثة"
+   ],
+   "narration": "اختبر الإنذار عمدًا: أطلق أخطاءً حتى يتجاوز الحدّ، واقرأ البريد الواصل، وتحقّق من اسم الإنذار والسبب وانتقال الحالة. فالمسار غير المختبر يفشل في الحادثة لا في الاختبار، وأسوأ ما يمكن أن تكتشفه ليلًا أن الاشتراك البريدي لم يُؤكَّد بعد. والاختبار يجعل الحادثة الأولى مألوفة.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-cloudwatch-alarms-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "تمرين: إعداد إنذارات لدوال Lambda · الحل",
+   "url": "/book/kinney/aws/cloudwatch-alarms-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية حلّ هذا التمرين خطوة بخطوة: الحل.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

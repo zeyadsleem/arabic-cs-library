@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--rspack-webpack-and-vite",
+ "book": "kinney",
+ "title": "Rspack, webpack, and Vite (Rspack وwebpack وVite: مقارنة أدوات التجميع)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Rspack, webpack, and Vite",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--rspack-webpack-and-vite.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-rspack-webpack-and-vite-p01",
+   "kicker": "النموذج",
+   "kicker_en": "The model",
+   "title": "مُجمِّع سريع بنموذج قديم",
+   "title_en": "A fast bundler with an old model",
+   "items": [
+    "أبقِ النموذج الذهني لنظام قديم",
+    "وأبقِ قدرًا كبيرًا من نظامه البيئي",
+    "لكن اجعل الأداة أسرع بدرجة معتبرة"
+   ],
+   "narration": "هذه الأداة مُجمِّع مكتوب بلغة النظم عالية الأداء، وعرضها كله في الأساس هذا: أبقِ النموذج الذهني لنظام تجميع قديم، وأبقِ قدرًا كبيرًا من نظامه البيئي، لكن اجعل الأداة أسرع بدرجة معتبرة. وهذا يخبرك من الآن بأين تقع: فهي معماريًا أقرب إلى ذلك النظام القديم كثيرًا من قربها إلى البديل الحديث الذي يخدم الشيفرة المصدرية مباشرة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-rspack-webpack-and-vite-p02",
+   "kicker": "المقارنة",
+   "kicker_en": "Comparison",
+   "title": "مُصرِّف مقابل خادم تطوير",
+   "title_en": "A compiler against a dev server",
+   "items": [
+    "الأول يبني رسم اعتمادات ويُصدر حزمًا",
+    "والثاني يخدم الشيفرة عبر الوحدات الأصلية",
+    "ولا يحزم إلا للإنتاج"
+   ],
+   "narration": "النظام القديم مُجمِّع وحدات ساكن يبني رسم اعتمادات ويُصدر حزمًا، وأما قصة التطوير في البديل الحديث فمختلفة لأنه يخدم الشيفرة المصدرية عبر الوحدات الأصلية ولا يحزم إلا للإنتاج. ومن هنا مشكلة المقارنة غير المتكافئة: أن تقارن سرعة خادم تطوير بسرعة مُجمِّع إنتاج، ثم تنسى أن خطّي التطوير والإنتاج في أحدهما مختلفان وفي الآخر واحد.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-rspack-webpack-and-vite-p03",
+   "kicker": "الترحيل",
+   "kicker_en": "Migration",
+   "title": "الترحيل يكلّف بحسب القرب",
+   "title_en": "Migration costs what distance costs",
+   "code": "// webpack-style rules carry over almost unchanged\nmodule.exports = {\n  module: {\n    rules: [\n      { test: /\\.tsx?$/, loader: 'swc-loader' },\n    ],\n  },\n};",
+   "code_caption": "إضافات ومحمّلات قريبة من الأصل",
+   "narration": "اقع الترحيل يتبع المسافة: الانتقال من النظام القديم إلى المتوافق معه أقل احتكاك لأن المحاذاة مقصودة، والإضافات والمحمّلات تُعاد بأقل تغيير. أما الانتقال إلى البديل الحديث فإعادة تصميم، لأن نموذج الإضافات والمحمّلات مختلف من الأساس. فقِس الترحيل بعدد الإضافات التي ستحتاج إعادة كتابتها، لا بسرعة البناء وحدها.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-rspack-webpack-and-vite-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choice",
+   "title": "اختر بحسب ما تحتاجه فعلًا",
+   "title_en": "Choose by what you actually need",
+   "items": [
+    "سرعة البناء ليست المكسب الوحيد",
+    "فالاتساق بين التطوير والإنتاج مكسب",
+    "واتحاد الوحدات مكسب لمن يحتاجه"
+   ],
+   "narration": "الاختيار ليس سباق سرعة: اتساق خطّي التطوير والإنتاج مكسب لمن يريد أن يرى في الإنتاج ما رآه في التطوير؛ واتحاد الوحدات مكسب لمن يبني واجهات مصغّرة متعددة الفرق؛ ونظام الإضافات مكسب لمن يستثمر فيه أصلًا. فاكتب ما تحتاجه أولًا، ثم اختر الأداة التي تعطيه بأقل احتكاك، ولا تختر بحسب رقم في منشور مقارنة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-rspack-webpack-and-vite-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعداد Rsbuild",
+   "title_en": "Configuring Rsbuild",
+   "title_px": 88,
+   "byline": "القسم التالي · إعداد Rsbuild",
+   "url": "/book/kinney/enterprise-ui/rsbuild-configuration/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إعداد أداة التجميع الأعلى مستوى: إعداد Rsbuild.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

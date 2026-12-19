@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--api-contract-testing",
+ "book": "kinney",
+ "title": "API Contract Testing (اختبار عقود الـ API)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "API Contract Testing",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--api-contract-testing.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-api-contract-testing-p01",
+   "kicker": "المصطلح",
+   "kicker_en": "The term",
+   "title": "فحص طرفين على فهم مشترك",
+   "title_en": "Two sides, one shared understanding",
+   "items": [
+    "بمعنى التكامل: تطبيقان يُفحصان في معزل",
+    "هل تتوافق الرسائل مع فهم مشترك",
+    "وبمعنى التطبيق الواحد: تنفيذ مقابل عقده الموثّق"
+   ],
+   "narration": "اختبار عقود الواجهات مصطلح جامع لا تقنية واحدة. بمعنى التكامل يعني فحص تطبيقين في معزل للتأكد من أن الرسائل التي يرسلانها ويستقبلانها تتوافق مع فهم مشترك. وبمعنى التطبيق الواحد قد يعني التحقّق من أن تنفيذًا واحدًا يتوافق فعلًا مع عقده الموثّق دون الرجوع إلى أي مستهلك بعينه.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-api-contract-testing-p02",
+   "kicker": "الطرفان",
+   "kicker_en": "The sides",
+   "title": "مستهلك ومزوّد وعقد",
+   "title_en": "A consumer, a provider, a contract",
+   "items": [
+    "المستهلك هو من يستدعي والمزوّد من يخدم",
+    "والعقد يمكن أن يكون مدفوعًا من أحدهما",
+    "وكل نمط يشتري شيئًا ويخسر شيئًا"
+   ],
+   "narration": "الطرفان يُسمّيان المستهلك والمزوّد، والعقد يمكن أن يكون مدفوعًا من المزوّد أو من المستهلك. فالعقد المدفوع من المزوّد يبدأ بمواصفة أولًا ويعطي مصدر حقيقة واحدًا وأدوات واسعة، لكنه لا يستطيع التعبير عن توقّعات استخدام خاصة. والعقد المدفوع من المستهلك يلتقط أعطال الاستخدام الحقيقية، لكنه يتطلب تنسيقًا ووسيطًا وعلى المزوّد أن يعيد تشغيل عقود المستهلكين.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-api-contract-testing-p03",
+   "kicker": "الفحص",
+   "kicker_en": "What it checks",
+   "title": "ما تتحقّق منه فعلًا",
+   "title_en": "What a contract test really checks",
+   "items": [
+    "أن الحقول المطلوبة موجودة بأنواعها",
+    "وأن التغييرات الكاسرة لا تمرّ صامتة",
+    "لا أن المنطق صحيح أو الأداء جيد"
+   ],
+   "narration": "اختبار العقد لا يفحص أن منطقك صحيح ولا أن أداءك جيد، بل يفحص أن الشكل الذي وعدت به لم يتغيّر تحت أقدام من يعتمد عليه: أن الحقول المطلوبة موجودة بأنواعها، وأن التغيير الكاسر لا يمرّ صامتًا. ولهذا هو اختبار رخيص وسريع يعمل في كل طلب سحب، ويكشف نوعًا من الأعطال لا تكشفه اختبارات الوحدة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-api-contract-testing-p04",
+   "kicker": "الخط",
+   "kicker_en": "The pipeline",
+   "title": "أربع خطوات لا واحدة",
+   "title_en": "Four steps, not one",
+   "items": [
+    "أصدر أثر العقد مع الشيفرة",
+    "وقارنه في طلبات السحب",
+    "وشغّل اختبارات المطابقة ثم بوّب الإصدار"
+   ],
+   "narration": "خط الأنابيب العملي أربع خطوات: أصدر أثر العقد مع الشيفرة موسومًا بالنسخة والبيئة، ثم قارن العقد مقابل النسخة المنشورة في طلبات السحب وأبرز التغييرات الكاسرة قبل الدمج، ثم شغّل اختبارات المطابقة في التكامل، ثم بوّب الإصدار على توافق مع البيئة التي تنشر إليها لا مع الأحدث فقط. والخطوة الأخيرة أكثر ما يُنسى.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-api-contract-testing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المصادقة والتخويل وتعدّد المستأجرين",
+   "title_en": "Authentication, Authorization, and Multi-Tenancy",
+   "title_px": 88,
+   "byline": "القسم التالي · المصادقة والتخويل وتعدّد المستأجرين",
+   "url": "/book/kinney/enterprise-ui/authentication-and-authorization/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي من يستطيع أن يفعل ماذا داخل نظامك: المصادقة والتخويل وتعدّد المستأجرين.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

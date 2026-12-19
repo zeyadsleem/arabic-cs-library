@@ -1,0 +1,100 @@
+{
+ "id": "kinney/full-stack-typescript--zod-best-practices",
+ "book": "kinney",
+ "title": "Best Practices with Zod (أفضل الممارسات مع Zod)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Best Practices with Zod",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--zod-best-practices.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-zod-best-practices-p01",
+   "kicker": "المبدأ",
+   "kicker_en": "Principle",
+   "title": "مخطط واحد في مكان واحد",
+   "title_en": "One schema in one place",
+   "code": "// define once, share everywhere\n// client, server, and tests read the same shape",
+   "code_caption": "تعريف واحد يخدم الجميع",
+   "narration": "أفضل الممارسات تبدأ من قاعدة واحدة: مخطط واحد يُعرَّف في مكان واحد ويُستخدم في كل مكان يحتاج الشكل نفسه. فإذا كتبت الشكل في الخادم وفي العميل وفي الاختبار، صارت ثلاثة تعريفات تفترق عند أول تعديل. والقاعدة العملية أن تسأل عند كل مخطط جديد: من يحتاج هذا الشكل؟ فإن كان أكثر من واحد فمكانه مشترك.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-zod-best-practices-p02",
+   "kicker": "الرسائل",
+   "kicker_en": "Messages",
+   "title": "رسالة تُقرأ لا تُخزَّن",
+   "title_en": "A message meant to be read",
+   "items": [
+    "اكتب رسالة الخطأ للمستخدم",
+    "بلغة واضحة",
+    "لا برمز داخلي"
+   ],
+   "narration": "رسائل الخطأ جزء من التجربة لا تفصيل تقني: تُكتب لتُقرأ، فتقول ما المطلوب لا ما فشل داخليًا. ورسالة عامة واحدة لكل الحقول تجعل المستخدم يخمّن، ورسالة داخلية تجعله يرى ما لا يعنيه. والأفضل أن تحمل كل قاعدة رسالتها، وأن تكون صياغتها مفهومة لمن لا يعرف الشيفرة. وهذا ما يفرّق تحققًا محترمًا عن تحقق يرفض بصمت.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-zod-best-practices-p03",
+   "kicker": "التنظيم",
+   "kicker_en": "Structure",
+   "title": "مخططات صغيرة تُركَّب",
+   "title_en": "Small schemas composed",
+   "items": [
+    "عرّف الأجزاء مرة",
+    "وركّب منها الكبير",
+    "فالتغيير يقع في جزء واحد"
+   ],
+   "narration": "التنظيم الجيد أن تُعرّف الأجزاء الصغيرة مرة ثم تركّب منها المخططات الكبيرة. فمخطط العنوان يُستخدم في الملف الشخصي وفي الطلب وفي الاختبار، وتغيير حقل فيه يقع في مكان واحد. والبديل مخطط ضخم يعيد كل تفصيل في كل موضع، فتختلف النسخ ثم تختلف القواعد. والتركيب هو ما يجعل النظام قابلًا للتعديل بعد سنة.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-zod-best-practices-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Boundaries",
+   "title": "افحص عند الحدّ لا في القلب",
+   "title_en": "Validate at the edge, not the core",
+   "code": "// parse once at the boundary, then pass typed values inward",
+   "code_caption": "فحص عند الحدّ ثم قيم موثوقة",
+   "narration": "القاعدة الأخيرة أن تفحص عند الحدّ ثم تمرّر قيمًا موثوقة إلى الداخل: تُفحص البيانات عند دخولها من الشبكة أو القرص، ثم تعمل بقية الشيفرة على أنواع مفحوصة. ومن يفحص في كل طبقة يكرّر العمل ويشكّ في كل شيء، ومن لا يفحص أصلًا يبني على افتراض. والحدّ الواضح يجعل الفحص مرة واحدة وموثوقية معلومة في الباقي.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-zod-best-practices-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تنظيم مخططات Zod بكفاءة",
+   "title_en": "Structuring Zod Schemas Efficiently",
+   "title_px": 88,
+   "byline": "القسم التالي · تنظيم مخططات Zod بكفاءة",
+   "url": "/book/kinney/full-stack-typescript/structuring-zod-schemas-efficiently/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للبدء بمقدمة المخططات نفسها، انتقل إلى مقدّمة إلى Zod.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

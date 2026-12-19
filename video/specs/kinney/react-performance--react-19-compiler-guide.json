@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--react-19-compiler-guide",
+ "book": "kinney",
+ "title": "React 19 Compiler (مصرّف React 19)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "React 19 Compiler",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--react-19-compiler-guide.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-react-19-compiler-guide-p01",
+   "kicker": "التحوّل",
+   "kicker_en": "The shift",
+   "title": "التحسين يصير تلقائيًا",
+   "title_en": "Optimisation becomes automatic",
+   "items": [
+    "بدل رشّ الحفظ في أنحاء المستودع",
+    "يحلّل المصرّف الشيفرة وقت البناء",
+    "ويحسّن ما يهمّ فعلًا"
+   ],
+   "narration": "هذا المصرّف أكبر تحوّل في تحسين الأداء منذ الخطّافات: بدل رشّ الحفظ في أنحاء المستودع كأنه غبار سحري، يحلّل الشيفرة وقت البناء ويطبّق التحسينات في المواضع التي تهمّ. والأمر ليس جعل المكتبة أسرع بل جعل تحسينها تلقائيًا. وهذا يعني أن وقتك ينتقل من الحفظ اليدوي إلى كتابة شيفرة صحيحة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-react-19-compiler-guide-p02",
+   "kicker": "الشرط",
+   "kicker_en": "The condition",
+   "title": "ما زلت تكتب شيفرة صحيحة",
+   "title_en": "You still write correct React",
+   "items": [
+    "مكوّنات نقية بلا أثر تكراري",
+    "وخصائص وحالة غير قابلة للتغيير",
+    "وتأثيرات جانبية خارج التصيير"
+   ],
+   "narration": "المصرّف يفترض الالتزام بقواعد المكتبة: مكوّنات نقية وعديمة الأثر التكراري، وخصائص وحالة تُعامَل كغير قابلة للتغيير، وتأثيرات جانبية خارج التصيير. وإن انتهكت الشيفرة هذه القواعد إما تخطّى المصرّف التحسين وإما ظهرت غرابة وقت التشغيل. فالمكسب لا يُشترى بالشيفرة الفوضوية، بل يُدفع بحسن السلوك.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-react-19-compiler-guide-p03",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "الحفظ يكشف اعتمادًا خفيًا",
+   "title_en": "Caching exposes hidden reliance",
+   "items": [
+    "تطبيق يعتمد على تساوي المراجع",
+    "قد ينكشف خطؤه بالحفظ",
+    "فتُطلق تأثيرات أكثر من اللازم"
+   ],
+   "narration": "المخاطرة العملية أن تطبيقًا يعتمد على تساوي المراجع قد ينكشف خطؤه: تأثير لا يعمل إلا لأن هوية كائن تبقى مستقرة، فيحفظ المصرّف بطريقة مختلفة فتُطلق التأثيرات أكثر من اللازم أو تدور حلقات لا تنتهي. والإصلاح أن تُزال الاعتمادية لا أن تُصارع الأداة. وهذا الكشف مؤلم لكنه صحيح: الخطأ كان موجودًا، والحفظ أظهره.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-react-19-compiler-guide-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "ما لا يعالجه المصرّف",
+   "title_en": "What the compiler does not fix",
+   "items": [
+    "لا يغني عن معمارية حالة صحيحة",
+    "ولا عن المحاكاة الافتراضية",
+    "ولا عن إصلاح شلالات الشبكة"
+   ],
+   "narration": "المصرّف يركّز على حفظ النتائج ولن يغني عن معمارية حالة صحيحة ولا عن المحاكاة الافتراضية ولا عن البثّ ولا عن إصلاح شلالات الشبكة. وحدوده مهمة لأن الحماس لأداة تلقائية يخلق وهمًا بأن المشكلات ستزول. والقاعدة أن تعرف ما تفعله الأداة وما لا تفعله: ما بقي على عاتقك هو المعمارية، وهي الأثر الأكبر في معظم التطبيقات.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-react-19-compiler-guide-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "جدولة React المتزامنة",
+   "title_en": "Concurrent React Scheduling",
+   "title_px": 88,
+   "byline": "القسم التالي · جدولة React المتزامنة",
+   "url": "/book/kinney/react-performance/concurrent-react-scheduling/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى جدولة React المتزامنة، انتقل إلى جدولة React المتزامنة.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

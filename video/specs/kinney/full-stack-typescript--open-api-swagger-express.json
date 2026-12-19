@@ -1,0 +1,100 @@
+{
+ "id": "kinney/full-stack-typescript--open-api-swagger-express",
+ "book": "kinney",
+ "title": "OpenAPI/Swagger Contracts (عقود OpenAPI/Swagger)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "OpenAPI/Swagger Contracts",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--open-api-swagger-express.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-open-api-swagger-express-p01",
+   "kicker": "العقد",
+   "kicker_en": "The contract",
+   "title": "وصف مكتوب للواجهة",
+   "title_en": "A written description of the API",
+   "items": [
+    "صيغة نصية تصف نقاط النهاية",
+    "وأجسام الطلبات والاستجابات",
+    "وتفاصيل أخرى كثيرة"
+   ],
+   "narration": "المواصفة تعطي طريقة قوية لتعريف عقود الواجهة وتوثيقها: صيغة نصية تصف نقاط النهاية وأجسام الطلبات والاستجابات وتفاصيل أخرى. وهذا الوصف هو العقد الذي يقرأه الخادم والعميل والأدوات، بدل أن يقرأ كل واحد شيفرة الآخر. ودمجها مع نظام الأنواع يضمن سلامة الأنواع والاتساق في التطبيق كله.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-open-api-swagger-express-p02",
+   "kicker": "التعريف",
+   "kicker_en": "Defining",
+   "title": "ملف واحد يصف كل مسار",
+   "title_en": "One file describes every route",
+   "code": "openapi: 3.0.0\ninfo:\n  title: User API\n  version: 1.0.0\npaths:\n  /users:\n    get:\n      summary: Get a list of users\n      parameters:\n        - name: query\n          in: query\n          schema:\n            type: string",
+   "code_caption": "مسار مع معامل بحث موصوف",
+   "narration": "التعريف يُكتب في ملف بصيغة مقروءة تصف المسارات ومعاملاتها وأجسامها. فمثال ملف واحد يعرّف نقاط نهاية لاسترجاع المستخدمين وإنشائهم مع مخططات طلباتها واستجاباتها. والمكسب أن الوصف مستقل عن الشيفرة: يمكن مراجعته قبل الكتابة، وتوليد التوثيق منه، ومقارنة الشيفرة به لمعرفة ما انحرف.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-open-api-swagger-express-p03",
+   "kicker": "التوليد",
+   "kicker_en": "Types",
+   "title": "أنواع من المواصفة",
+   "title_en": "Types from the spec",
+   "code": "npm install -D openapi-typescript\n\nnpx openapi-typescript openapi.yaml -o src/types/api.d.ts",
+   "code_caption": "ملف أنواع مولَّد من المواصفة",
+   "narration": "بعد كتابة المواصفة تُولّد منها أنواع الشيفرة بأمر واحد: أداة قراءة المواصفة تُنتج ملف تعريفات يحمل أنواع المستخدم والطلب والاستجابة. فتصير الأنواع مشتقة من العقد لا مكتوبة بيدك، ويظهر أي انحراف بين الشيفرة والمواصفة عند الترجمة. وهذا هو الفرق بين توثيق يُهمَل وأنواع تُفحص.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-open-api-swagger-express-p04",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using",
+   "title": "العقد داخل التطبيق",
+   "title_en": "The contract inside the app",
+   "items": [
+    "استخدم الأنواع المولَّدة في المعالجات",
+    "فالطلب والاستجابة معروفان",
+    "والمواصفة تبقى المصدر"
+   ],
+   "narration": "الأنواع المولَّدة تُستخدم داخل تطبيق الخادم: تُعلن أن الطلب من نوع معيّن وأن الاستجابة من نوع آخر، فيُفحص كل ما تمرّره. والمواصفة تبقى المصدر الذي يُعاد التوليد منه كلما تغيّرت. والخطر أن تنحرف الشيفرة عن المواصفة بصمت إن لم يُعد التوليد، فاجعل التحقق من التوافق خطوة في البناء لا وعدًا في التوثيق.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-open-api-swagger-express-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توليد OpenAPI من Express",
+   "title_en": "Generating OpenAPI from Express",
+   "title_px": 88,
+   "byline": "القسم التالي · توليد OpenAPI من Express",
+   "url": "/book/kinney/full-stack-typescript/generating-open-api-from-express/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "لتوليد المواصفة من تطبيقك، انتقل إلى توليد OpenAPI من Express.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

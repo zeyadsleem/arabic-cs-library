@@ -1,0 +1,100 @@
+{
+ "id": "kinney/full-stack-typescript--validating-the-data-layer",
+ "book": "kinney",
+ "title": "Validating the Data Layer (التحقق من طبقة البيانات)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Validating the Data Layer",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--validating-the-data-layer.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-the-data-layer-p01",
+   "kicker": "الثقة",
+   "kicker_en": "Trust",
+   "title": "تحقّق من قاعدة البيانات أيضًا",
+   "title_en": "Check the database too",
+   "code": "class TaskClient {\n  private database: Database;\n\n  constructor(database: Database) {\n    this.database = database;\n  }\n\n  async getTasks({ completed }: { completed: boolean }) {\n    const query = completed\n      ? await this.database.prepare('SELECT * FROM tasks WHERE completed = 1')\n      : await this.database.prepare('SELECT * FROM tasks WHERE completed = 0');\n\n    return TasksSchema.parse(await query.all());\n  }\n}",
+   "code_caption": "النتيجة تُمرَّر على المخطط",
+   "narration": "ما زلنا نضع ثقة كبيرة في طبقة قاعدة البيانات، وينبغي أن نتأكد أنها تعيد إلينا ما نعتقد أنه هو. فالطريقة أن نمرّر نتيجة الاستعلام على المخطط قبل إرجاعها. وبهذا يصير الحدّ بين قاعدة البيانات وبقية التطبيق فحصًا لا افتراضًا. والخطأ في الشكل يظهر عند المصدر، لا بعد أن ينتشر في طبقات أعلى.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-the-data-layer-p02",
+   "kicker": "التجريد",
+   "kicker_en": "Abstraction",
+   "title": "عميل يخفي التفاصيل",
+   "title_en": "A client that hides the details",
+   "code": "// a small class owns the database and exposes methods\n// each method returns parsed, typed rows",
+   "code_caption": "طبقة واحدة تحتكر الوصول",
+   "narration": "البداية تجريد بسيط: صنف واحد يملك قاعدة البيانات ويعرض دوالًا للقراءة، وكل دالة تعيد صفوفًا مفحوصة بأنواعها. فتصير قاعدة البيانات خلف طبقة واحدة، ولا يتصل بها أحد من خارجها. وهذا يسهّل الفحص لأنه يجري في موضع واحد، ويجعل تغيير طريقة التخزين لاحقًا تعديلًا في هذا الصنف وحده.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-the-data-layer-p03",
+   "kicker": "الطبقة",
+   "kicker_en": "Layer",
+   "title": "نموذج المهمة يعبر إلى الواجهة",
+   "title_en": "The model crosses into the API layer",
+   "items": [
+    "أضف نموذج المهمة إلى طبقة الواجهة",
+    "فيمرّ بين الطبقات بنوعه",
+    "لا ككائن حرّ"
+   ],
+   "narration": "إضافة نموذج المهمة إلى طبقة الواجهة تعني أن الكائن يمرّ بين الطبقات بنوعه المعروف لا ككائن حرّ. فكل طبقة تعرف ما تستقبل وما تُعيد، ويصير تغيير الحقل مرئيًا في كل من يستخدمه. وهذا هو معنى وجود نموذج: عقد بين الطبقات، لا شكل اتفاقي يعرفه من كتبه فقط.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-the-data-layer-p04",
+   "kicker": "المكسب",
+   "kicker_en": "The gain",
+   "title": "خطأ عند الحدّ لا في الوسط",
+   "title_en": "An error at the boundary, not in the middle",
+   "items": [
+    "البيانات تُفحص عند خروجها من القاعدة",
+    "وقبل أن تدخل منطق العمل",
+    "فيصير موضع الخطأ معروفًا"
+   ],
+   "narration": "المكسب أن الخطأ يظهر عند الحدّ: البيانات تُفحص حين تخرج من قاعدة البيانات وقبل أن تدخل منطق العمل. فإذا تغيّر نوع عمود أو أعاد الاستعلام شكلًا مختلفًا، تعرف فورًا أين وقع الخلل. والبديل أن تنتقل البيانات الخاطئة عبر ثلاث طبقات ثم تنفجر في واجهة، فتبحث عن المصدر في كل مكان.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-validating-the-data-layer-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عقود OpenAPI/Swagger",
+   "title_en": "OpenAPI/Swagger Contracts",
+   "title_px": 88,
+   "byline": "القسم التالي · عقود OpenAPI/Swagger",
+   "url": "/book/kinney/full-stack-typescript/open-api-swagger-express/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "لعرض العقد كاملًا في مواصفة، انتقل إلى عقود OpenAPI/Swagger.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

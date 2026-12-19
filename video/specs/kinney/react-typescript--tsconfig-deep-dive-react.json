@@ -1,0 +1,103 @@
+{
+ "id": "kinney/react-typescript--tsconfig-deep-dive-react",
+ "book": "kinney",
+ "title": "An Even Deeper Dive into tsconfig.json (غوص أعمق في tsconfig.json)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "An Even Deeper Dive into tsconfig.json",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--tsconfig-deep-dive-react.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-tsconfig-deep-dive-react-p01",
+   "kicker": "الدور",
+   "kicker_en": "The role",
+   "title": "مركز قيادة الفحص",
+   "title_en": "The centre of type checking",
+   "items": [
+    "كيف يُفحص الكود",
+    "وأي الملفات تُضمَّن",
+    "ومدى الصرامة وحلّ المسارات"
+   ],
+   "narration": "ملف التهيئة هو مركز القيادة: يقول كيف تُفحص الأنواع، وأي الملفات تُضمَّن أو تُستبعد، ومدى الصرامة، وكيف تُحلّ الوحدات والمسارات. وفي مشروع حديث لا يترجم الملف الشيفرة فعلًا لأن المجمّع يتولّى ذلك، بل يوفّر الفحص وحده. ولهذا يُضبط على أنه لا يُخرج ملفات، وهذا أول ما يربك القادم من إعداد قديم.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-tsconfig-deep-dive-react-p02",
+   "kicker": "الكامل",
+   "kicker_en": "The config",
+   "title": "مجموعة أقسام لا خيارات متفرّقة",
+   "title_en": "Sections, not scattered flags",
+   "code": "{\n  \"compilerOptions\": {\n    \"target\": \"ES2022\",\n    \"lib\": [\"DOM\", \"DOM.Iterable\", \"ES2022\"],\n    \"module\": \"ESNext\",\n    \"moduleResolution\": \"bundler\",\n    \"noEmit\": true\n  }\n}",
+   "code_caption": "هدف ومكتبات وحلّ وحدات",
+   "narration": "الملف الأمثل يُبنى بأقسام: هدف ومكتبات، ودعم الملفات القديمة، وإخراج، وصرامة، وحلّ وحدات. والبناء خطوة بخطوة أفضل من نسخ ملف جاهز، لأن كل خيار له سبب تعرفه. والقيمة أنك حين تواجه خطأً غريبًا تعرف أي خيار يسبّبه، بدل أن تحذف خيارات حتى يعمل. والملف الذي لا تفهمه يصير لمسة سحرية لا تُصلَح.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-tsconfig-deep-dive-react-p03",
+   "kicker": "الهدف",
+   "kicker_en": "Target",
+   "title": "ما يعرفه المترجم عن اللغة",
+   "title_en": "What the compiler assumes about the language",
+   "items": [
+    "الهدف يحدّد الميزات المتاحة",
+    "والمكتبات تحدّد الأنواع المعلنة",
+    "والمجمّع يتولّى التحويل للناقص"
+   ],
+   "narration": "الهدف يحدّد ما يعرفه المترجم عن اللغة، والمكتبات تحدّد الأنواع المعلنة من البيئة. واختيار هدف حديث يعني أن ميزات كثيرة متاحة بلا تحويل، والمجمّع يتولّى ما يحتاجه القارئ الأقدم. والقاعدة أن يطابق الهدف ما تفترضه بيئتك فعلًا، لا أحدث ما سمعت به. والهدف الأحدث من بيئتك يُنتج شيفرة تعمل عندك وتفشل عند مستخدم.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-tsconfig-deep-dive-react-p04",
+   "kicker": "الإخراج",
+   "kicker_en": "Emit",
+   "title": "لا إخراج في مشروع حديث",
+   "title_en": "No emit in a modern setup",
+   "items": [
+    "الفحص وحده هو دور الملف",
+    "والمجمّع ينتج الملفات",
+    "فخيار عدم الإخراج صحيح"
+   ],
+   "narration": "خيار عدم الإخراج يبدو غريبًا في مشروع يعمل: أين الملفات الناتجة؟ الجواب أن المجمّع ينتجها، والملف يفحص فقط. ولهذا يُضبط على أنه لا يُخرج شيئًا، وتُشغَّل أداة الفحص وحدها في البناء. ومن يترك الإخراج مفعّلًا يجد ملفات مكرّرة تتنافس مع مخرجات المجمّع، ويظن أن المشكلة في المجمّع.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-tsconfig-deep-dive-react-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خيارات الصرامة في React",
+   "title_en": "Strictness Options for React",
+   "title_px": 88,
+   "byline": "القسم التالي · خيارات الصرامة في React",
+   "url": "/book/kinney/react-typescript/strictness-options-for-react/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى خيارات الصرامة، انتقل إلى خيارات الصرامة في React.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--monorepo-setup-exercise",
+ "book": "kinney",
+ "title": "Exercise 4: Monorepo Setup (التمرين 4: إعداد المستودع الأحادي)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--monorepo-setup-exercise.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--monorepo-setup-exercise-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "كل بناء يبدأ من الصفر",
+   "title_en": "Every build starts cold",
+   "items": [
+    "أربع حزم وتطبيق",
+    "بلا تنسيق للبناء",
+    "فكل تشغيلة تكرّر عملها"
+   ],
+   "narration": "تضم مساحة العمل أربع حزم وتطبيق لوحة تحكم، لكن لا يوجد تنسيق للبناء. وبلا منسّق تبدأ كل تشغيلة وكل بناء محلي من الصفر: تُبنى الحزم بترتيب عشوائي، وتُعاد كلها حتى لو تغيّرت واحدة، وفي مستودع صغير يستغرق ذلك ثواني، وفي كبير دقائق.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--monorepo-setup-exercise-p02",
+   "kicker": "القياس",
+   "kicker_en": "Measuring",
+   "title": "اشعر بالمشكلة أولًا",
+   "title_en": "Feel it first",
+   "items": [
+    "شغّل البناء عبر كل الحزم",
+    "ولاحظ الزمن",
+    "ولا ذاكرة ولا توازٍ"
+   ],
+   "narration": "شغّل البناء عبر كل الحزم مرتين ولاحظ أن التشغيلتين تستغرقان وقتًا متقاربًا: لا ذاكرة مؤقتة، ولا ترتيب اعتمادات، ولا توازٍ. والشعور بالمشكلة قبل الحل يجعل ما يفعله المنسّق مرئيًا لا سحرًا.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--monorepo-setup-exercise-p03",
+   "kicker": "المنسّق",
+   "kicker_en": "The orchestrator",
+   "title": "سابقة تعني اعتمداتي أولًا",
+   "title_en": "The caret means my dependencies first",
+   "items": [
+    "يقرأ رسم الاعتمادات",
+    "والسابقة تحدّد الترتيب",
+    "والمخرَج يُخزَّن مؤقتًا"
+   ],
+   "narration": "المنسّق يقرأ رسم الاعتمادات من ملفات الحزم ويستخدم سابقة في إعداد المهمة لتعني شغّل هذه المهمة في اعتماداتي أولًا، فيبنى ما يجب بناؤه بالترتيب. ويُخزَّن مخرَج كل مهمة بمفتاح من مدخلاتها، فالتشغيلة الثانية لا تعيد عملًا لم يتغيّر.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--monorepo-setup-exercise-p04",
+   "kicker": "الجزئي",
+   "kicker_en": "Partial rebuilds",
+   "title": "غيّر حزمة وراقب",
+   "title_en": "Change one package and watch",
+   "items": [
+    "حزمة واحدة تُبنى من جديد",
+    "وما يعتمد عليها فقط",
+    "والباقي إصابة ذاكرة"
+   ],
+   "narration": "غيّر ملفًا في حزمة الواجهة، فراقب المنسّق يعيد بناء تلك الحزمة وكل ما يعتمد عليها فقط، ويعلن أن الحزمة المشتركة إصابة ذاكرة. وثمة رسم بياني يستطيع توليده لترى الاعتمادات بعينك. وحين تتعثّر، فالحالة المكتملة على فرع الحل، والفرق بينها وبين حالتك هو الدرس.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--monorepo-setup-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خوادم الواجهات",
+   "title_en": "Backends for Frontends",
+   "title_px": 88,
+   "byline": "القسم التالي · خوادم الواجهات",
+   "url": "/book/kinney/enterprise-ui/backends-for-frontends/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى خوادم الواجهات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

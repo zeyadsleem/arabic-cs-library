@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--typescript-generics-deep-dive",
+ "book": "kinney",
+ "title": "TypeScript Generics Deep Dive (غوص عميق في الأنواع العامة في TypeScript)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-generics-deep-dive.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-generics-deep-dive-p01",
+   "kicker": "النموذج",
+   "kicker_en": "The model",
+   "title": "قالب لا نسخة",
+   "title_en": "A template, not a copy",
+   "items": [
+    "نوع يُمرَّر كنوع",
+    "فيتغيّر ما يعمل عليه",
+    "ويبقى الشكل واحدًا"
+   ],
+   "narration": "الأنواع العامة تشبه القوالب: الشكل واحد، وما يُوضع فيه يتغيّر. ولهذا صارت القوة الخارقة لكتابة شيفرة قابلة لإعادة الاستخدام وآمنة نوعيًا، إذ تكتب المنطق مرة وتترك النوع يُملأ عند الاستخدام.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-generics-deep-dive-p02",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "تكرار بلا نهاية",
+   "title_en": "Endless duplication",
+   "items": [
+    "دالة لكل نوع",
+    "بنفس المنطق",
+    "فتتضاعف الشيفرة"
+   ],
+   "narration": "بدون الأنواع العامة تكرّر الدالة لكل نوع: واحدة للأرقام وأخرى للنصوص، والمنطق واحد. والتكرار هنا ليس مجرد طول، بل موضع يتغيّر فيه سلوك أحد النسخ ولا يتغيّر في الباقي، فتظهر أخطاء لا يعرف أحد من أين جاءت.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-generics-deep-dive-p03",
+   "kicker": "الكتابة",
+   "kicker_en": "Writing it",
+   "title": "النوع معامل",
+   "title_en": "The type is a parameter",
+   "items": [
+    "أعلن النوع في التوقيع",
+    "واربطه بالمدخلات",
+    "والمخرَج يتبعه"
+   ],
+   "narration": "الكتابة أن تعلن النوع في توقيع الدالة ثم تربطه بالمدخلات، فيتبع المخرَج النوع الذي مرّره المستخدم. وبهذا يعرف المصرّف شكل الناتج بلا أن تكتبه، ويصير الاستدعاء بلا وسيط صريح في معظم الحالات.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-generics-deep-dive-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "قيد يقصّ ما يقبله",
+   "title_en": "A constraint narrows what is allowed",
+   "items": [
+    "قيود على النوع",
+    "تمنع ما لا يصلح",
+    "وتُبقي المرونة"
+   ],
+   "narration": "الحدّ الذي يجعل الأنواع العامة مفيدة أن تضع قيدًا على النوع: تطلب أن يكون له خاصية معيّنة أو أن ينتمي إلى عائلة. فتقصّ ما لا يصلح من الاستخدامات، وتبقي المرونة فيما يصلح، وبلا القيد تصير الدالة تعمل على أي شيء ولا تضمن شيئًا.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--typescript-generics-deep-dive-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الوحدات وملفات التعريف في React",
+   "title_en": "Modules and Declaration Files for React",
+   "title_px": 88,
+   "byline": "القسم التالي · الوحدات وملفات التعريف في React",
+   "url": "/book/kinney/react-typescript/typescript-modules-declarations/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الوحدات وملفات التعريف في React.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

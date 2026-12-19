@@ -1,0 +1,116 @@
+{
+ "id": "kinney/react-performance--image-optimization-advanced",
+ "book": "kinney",
+ "title": "Advanced Image Optimization Techniques (تقنيات تحسين الصور المتقدمة)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Advanced Image Optimization Techniques",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--image-optimization-advanced.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-image-optimization-advanced-p01",
+   "kicker": "الحدود",
+   "kicker_en": "The limit",
+   "title": "ما بعد الصور المتجاوبة",
+   "title_en": "Beyond responsive images",
+   "items": [
+    "الصور المتجاوبة والتحميل الكسول بداية",
+    "لكن التحسين المتقدّم يتجاوزها",
+    "إلى التكامل والبناء والمراقبة"
+   ],
+   "narration": "التحسين المتقدّم يتجاوز الصور المتجاوبة الأساسية والتحميل الكسول. ما يبقى بعد ذلك هو التكامل مع شبكة التوزيع، والتحسين وقت البناء، ومراقبة الأداء، وخطوط مؤتمتة تضمن أن الصور تبقى محسّنة عند التوسّع. والانتقال من تحسين يدوي إلى خط إنتاج هو الفرق بين موقع سريع اليوم وموقع يبقى سريعًا.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-image-optimization-advanced-p02",
+   "kicker": "المساعد",
+   "kicker_en": "Helper",
+   "title": "تحويلات تُطلب في العنوان",
+   "title_en": "Transformations requested in the URL",
+   "code": "interface CDNConfig {\n  baseUrl: string;\n  transformations: {\n    format?: 'auto' | 'webp' | 'avif';\n    quality?: number;\n    width?: number;\n    height?: number;\n    fit?: 'cover' | 'contain' | 'fill' | 'inside' | 'outside';\n    dpr?: number;\n  };\n}",
+   "code_caption": "الصيغة والجودة والمقاس في الطلب",
+   "narration": "التكامل مع الشبكة يعني أن تطلب التحويل في العنوان بدل أن تخزّن كل نسخة: الصيغة والجودة والمقاس والقصّ وكثافة البكسلات. فينتج الخادم النسخة المناسبة ويخزّنها. والمكسب أنك لا تصدّر عشر نسخ لكل صورة، وأن الجهاز يحدّد كثافة البكسلات التي تناسبه. وهذا يحوّل التحسين من عمل تصميم إلى إعداد واحد.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-image-optimization-advanced-p03",
+   "kicker": "الذاكرة",
+   "kicker_en": "Caching",
+   "title": "عمر للصور وآخر للتحويلات",
+   "title_en": "One age for images, one for transforms",
+   "code": "interface CacheStrategy {\n  images: { maxAge: number; staleWhileRevalidate: number; immutable?: boolean };\n  transforms: { maxAge: number; staleWhileRevalidate: number };\n}",
+   "code_caption": "فصل عمر الصورة عن عمر التحويل",
+   "narration": "الاستراتيجية الذكية تفصل عمر الصورة عن عمر التحويل: الصورة الأصلية قد تبقى طويلة، والنسخة المحوّلة تُعاد حسابها عند تغيّر إعداد. وقيمة إعادة التحقق أثناء الصلاحية تعطي المستخدم نسخة قديمة فورًا وتحدّثها في الخلفية. والفصل يمنع أن يكلّفك تغيير إعداد جودة واحد إعادة تصدير كل الصور.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-image-optimization-advanced-p04",
+   "kicker": "البناء",
+   "kicker_en": "Build",
+   "title": "تحسين قبل النشر",
+   "title_en": "Optimisation before deploy",
+   "items": [
+    "اضغط الصور في خط البناء",
+    "وولّد المقاسات المطلوبة",
+    "واحسب البصمات"
+   ],
+   "narration": "التحسين وقت البناء يعني أن تُضغط الصور وتُولَّد المقاسات وتُحسب بصماتها قبل النشر، لا عند أول طلب. فالنشر يحمل ما سيُقدَّم فعلًا، والخادم لا يفعل عملًا ثقيلًا في وقت الذروة. وهذا هو الفرق بين تحسين يحدث في مسار الطلب وتحسين يحدث مرة. والثاني يبقي زمن الاستجابة قصيرًا مهما زاد الطلب.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-image-optimization-advanced-p05",
+   "kicker": "المراقبة",
+   "kicker_en": "Monitoring",
+   "title": "قِس في الإنتاج",
+   "title_en": "Measure in production",
+   "items": [
+    "راقب حجم الصور وزمن تحميلها",
+    "وتابع أكبر عنصر مرئي",
+    "فالتدهور يحدث بصمت"
+   ],
+   "narration": "بعد كل ما سبق تبقى المراقبة: حجم الصور وزمن تحميلها وأكبر عنصر مرئي في الصفحة. والصور هي أول ما يتدهور بصمت، لأن إضافة صورة كبيرة لا تُفشل اختبارًا ولا تُظهر خطأً. والقاعدة أن تُراقب في الإنتاج، وأن تُنبَّه عند تدهور المؤشر، لا أن تكتشفه من شكوى مستخدم بعد أسبوع.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-image-optimization-advanced-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحسين INP والمهام الطويلة",
+   "title_en": "INP Optimization & Long Tasks",
+   "title_px": 88,
+   "byline": "القسم التالي · تحسين INP والمهام الطويلة",
+   "url": "/book/kinney/react-performance/inp-optimization-long-tasks/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى تحسين الاستجابة والمهام الطويلة، انتقل إلى تحسين INP والمهام الطويلة.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

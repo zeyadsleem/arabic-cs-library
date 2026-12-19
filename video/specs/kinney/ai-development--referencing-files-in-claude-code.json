@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development--referencing-files-in-claude-code",
+ "book": "kinney",
+ "title": "Referencing Files (الإشارة إلى الملفات)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--referencing-files-in-claude-code.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--referencing-files-in-claude-code-p01",
+   "kicker": "المبدأ",
+   "kicker_en": "The principle",
+   "title": "الإشارة تحدّد الصواب",
+   "title_en": "A reference names what is right",
+   "items": [
+    "البحث يجد ما هو قريب",
+    "والإشارة تخبر أي ملف يحدّد الصواب",
+    "وملفان واختبار يكفيان"
+   ],
+   "narration": "يستطيع Claude Code البحث في المستودع، لكن الإشارات الصريحة إلى الملفات ما زالت مفيدة، لأنها تخبره أي الملفات تحدّد الصواب لا مجرد أي الملفات تصادف وجودها قريبًا. ولا تُرفق المستودع بأكمله حين يكفي ملفان واختبار واحد لتحديد المهمة.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--referencing-files-in-claude-code-p02",
+   "kicker": "الإشارات",
+   "kicker_en": "References",
+   "title": "أشر إلى الملف والمجلد",
+   "title_en": "Reference the file and the folder",
+   "items": [
+    "أشر إلى الملف واختباره",
+    "وأشر إلى المجلد حين يهمّ النمط",
+    "واطلب الاختبار قبل التعديل"
+   ],
+   "narration": "استخدم علامة الإشارة لذكر الملفات والمجلدات في الطلب: اقرأ ملف الخدمة واختباره، وأضف اختبار الانحدار الناقص قبل تعديل شيفرة الإنتاج. واستخدم المجلدات حين يهمّ النمط، مثل فحص مسارات الواجهة لمعرفة عُرف الاستجابات القائم.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--referencing-files-in-claude-code-p03",
+   "kicker": "الذاكرة",
+   "kicker_en": "Memory files",
+   "title": "استيراد بدل التكرار",
+   "title_en": "Import instead of repeating",
+   "items": [
+    "ملف الذاكرة يستورد ملفات أخرى",
+    "والقواعد المشتركة في مكان واحد",
+    "ولا تكرّر الإرشاد الطويل"
+   ],
+   "narration": "يستطيع ملف الذاكرة أن يستورد ملفات أخرى بإشارات المسار، فيجمع تعليمات المستودع في مكان واحد. استخدم الاستيرادات لإبقاء التعليمات المشتركة في موضع واحد، ولا تكرّر الإرشادات الطويلة عبر ملف الذاكرة والقواعد والمهارات، فتتناقض النسخ بعد أسبوعين.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--referencing-files-in-claude-code-p04",
+   "kicker": "الاستشهاد",
+   "kicker_en": "Citations",
+   "title": "اطلب المراجع",
+   "title_en": "Ask for citations",
+   "items": [
+    "الصور والمخططات بسياق",
+    "واشترط إشارات الملفات في التحقيق",
+    "وإن غاب الاستشهاد فزد السياق"
+   ],
+   "narration": "يستطيع Claude Code العمل بالصور وسياق غير برمجي حين يدعم سطح الأداة ذلك، كعلل الواجهة والمخططات والانحدار البصري، لكن اربط الطلب دائمًا بالملفات والتحقق. وفي أعمال التحقيق اشترط إشارات الملفات والدوال التي استُخدمت؛ فإن لم تستطع الإجابة الاستشهاد بالملفات المعنية، فالخطوة التالية مزيد من السياق لا التنفيذ.",
+   "duration": 24.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--referencing-files-in-claude-code-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الضغط (Compaction)",
+   "title_en": "Compacting",
+   "title_px": 88,
+   "byline": "الفيديو الحادي والعشرون · الضغط",
+   "url": "/book/kinney/ai-development/claude-code-compaction/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الضغط (Compaction).",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-performance--useactionstate-performance",
+ "book": "kinney",
+ "title": "useActionState Performance (أداء useActionState)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "useActionState Performance",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--useactionstate-performance.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-useactionstate-performance-p01",
+   "kicker": "الموضع",
+   "kicker_en": "The place",
+   "title": "النماذج حيث يتلعثم التطبيق",
+   "title_en": "Forms, where apps stumble",
+   "items": [
+    "النماذج والطفرات موضع البطء والارتباك",
+    "حالات انتظار ونجاح وخطأ",
+    "تُدار يدويًا في كل نموذج"
+   ],
+   "narration": "النماذج والطفرات هي الموضع الذي تصير فيه تطبيقات الواجهة بطيئة ومربكة: حالات انتظار ونجاح وخطأ تُدار يدويًا، وأعلام تحميل، وأخطاء تُنسى. وهذا الخطّاف يتولّى دورة حياة الطفرة كاملة، مع تحسينات مدمجة تمنع تصييرًا غير ضروري وتقدّم تغذية راجعة واضحة. والمكسب أنه يجمع ما تفرّق في مكان واحد.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-useactionstate-performance-p02",
+   "kicker": "القديم",
+   "kicker_en": "Old way",
+   "title": "ثلاث حالات وترتيبها",
+   "title_en": "Three states and their ordering",
+   "code": "const [isLoading, setIsLoading] = useState(false);\nconst [error, setError] = useState<string | null>(null);\nconst [user, setUser] = useState<User | null>(null);\n\nconst handleSubmit = async (formData: FormData) => {\n  setIsLoading(true);\n  setError(null);\n  try {\n    const result = await createUser(formData);\n    setUser(result);\n  } catch (err) { /* ... */ }\n};",
+   "code_caption": "تحميل وخطأ وبيانات يدويًا",
+   "narration": "الأسلوب التقليدي يكرّر ثلاث حالات في كل نموذج، مع ترتيب تحديثاتها: يُعلَّم التحميل، ويُمسح الخطأ، ثم تُكتب النتيجة أو الخطأ. وهو معرّض لخطأين شائعين: حالة تُنسى في مسار، أو ترتيب خاطئ يترك تحميلًا معلّقًا. والكلفة الحقيقية ليست الأسطر بل الحالات التي لا يعرفها إلا من كتب النموذج.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-useactionstate-performance-p03",
+   "kicker": "الجديد",
+   "kicker_en": "New way",
+   "title": "حالة واحدة وإجراء",
+   "title_en": "One state and an action",
+   "code": "import { useActionState } from 'react';\n\nfunction UserForm() {\n  const [state, formAction] = useActionState(createUserAction, {\n    user: null,\n    error: null,\n  });\n}",
+   "code_caption": "الحالة تأتي من الإجراء",
+   "narration": "الطريقة الجديدة ترجع زوجًا: حالة وإجراء. الحالة تُنتجها الدالة نفسها، فلا تُدار ثلاث حالات منفصلة في المكوّن، ولا يوجد ترتيب يمكن أن يخطئ. والكلفة تنخفض معها إعادات التصيير لأن ما يتغيّر مجموعة واحدة. وهذا هو النمط الذي يجعل النموذج قصيرًا وقابلًا للقراءة، ويترك الحالات في مكان واحد.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-useactionstate-performance-p04",
+   "kicker": "التسابق",
+   "kicker_en": "Races",
+   "title": "إرسالان في وقت واحد",
+   "title_en": "Two submits at once",
+   "code": "// the old approach lets a fast user fire several submits\n// the action state serialises them around one pending state",
+   "code_caption": "إرسال متكرّر بلا تعارض",
+   "narration": "من مشكلات الأسلوب القديم حالات التسابق: مستخدم سريع يطلق إرسالات متعددة، فتتزاحم النتائج ويصل الأخير لا الأصح. وحالة الإجراء تجعل الإرسال المتكرّر يُدار حول حالة انتظار واحدة، فيصير ما يراه المستخدم متّسقًا مع آخر إرسال. والقاعدة أن تُمنع الإرسالات المتزامنة في الواجهة، لا أن تُعالج نتائجها المتشابكة.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-useactionstate-performance-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خُطّاف use",
+   "title_en": "The use Hook",
+   "title_px": 88,
+   "byline": "القسم التالي · خُطّاف use",
+   "url": "/book/kinney/react-performance/the-use-hook/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للخطّاف الذي يقرأ الوعود في المتن، انتقل إلى خُطّاف use.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

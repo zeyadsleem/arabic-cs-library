@@ -1,0 +1,113 @@
+{
+ "id": "kinney/react-performance--streaming-ssr-optimization",
+ "book": "kinney",
+ "title": "Streaming SSR Optimization (تحسين التدفق في التصيير على الخادم)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Streaming SSR Optimization",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--streaming-ssr-optimization.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-streaming-ssr-optimization-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "شاشة فارغة حتى تكتمل الصفحة",
+   "title_en": "A blank screen until the page is done",
+   "items": [
+    "التصيير التقليدي ينتظر كل البيانات",
+    "فمع آلاف العناصر يحدّق المستخدم في فراغ",
+    "بينما يطحن الخادم"
+   ],
+   "narration": "التصيير التقليدي على الخادم يجبر المستخدم على انتظار توليد الصفحة كاملة قبل تلقّي أي شيء: الخادم ينتظر كل البيانات ثم يُرسل. فمع آلاف العناصر يحدّق المستخدم في شاشة فارغة بينما يطحن خادمك. والتدفق يغيّر ذلك بأن يرسل ما جاهزًا فور جهوزه، فيخلق إحساسًا بالتحميل الفوري حتى لو تأخّر الباقي.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-streaming-ssr-optimization-p02",
+   "kicker": "التقليدي",
+   "kicker_en": "Traditional",
+   "title": "الكل أو لا شيء",
+   "title_en": "All or nothing",
+   "code": "app.get('/', async (req, res) => {\n  const user = await fetchUser();\n  const posts = await fetchPosts();\n  const comments = await fetchComments();\n\n  const html = renderToString(<App user={user} posts={posts} comments={comments} />);\n  res.send(html);\n});",
+   "code_caption": "انتظار تسلسلي قبل الإرسال",
+   "narration": "الطريقة التقليدية تُنتظر كل شيء ثم تُرسل: كل استدعاء ينتظر سابقه في كثير من الحالات، والصفحة كلها تُبنى في الذاكرة قبل أول بايت. والنتيجة أن أبطأ جزء يحدّد تجربة المستخدم كلها. والانتباه إلى أن الانتظار هنا قد يكون تسلسليًا بلا سبب، فحتى بلا تدفق يمكن جمعه على التوازي.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-streaming-ssr-optimization-p03",
+   "kicker": "التدفق",
+   "kicker_en": "Streaming",
+   "title": "أرسل ما جهز أولًا",
+   "title_en": "Send what is ready first",
+   "code": "import { renderToPipeableStream } from 'react-dom/server';\n\nconst { pipe } = renderToPipeableStream(<App />, {\n  bootstrapScripts: ['/client.js'],\n  onShellReady() {\n    res.statusCode = 200;\n    res.setHeader('Content-Type', 'text/html');\n    pipe(res);\n  },\n});",
+   "code_caption": "الهيكل يُرسل عند جهوزه",
+   "narration": "في التدفق يبدأ الإرسال عند جهوز الهيكل: أول ما يُصيَّر يُرسل فورًا، ثم تُرسل بقية الأجزاء مع توفّر بياناتها. والمستدعى الأول هو ما يسمح بذلك. فالمستخدم يرى الصفحة تبنى أمامه بدل شاشة فارغة، وهذا يغيّر الحكم على السرعة ولو لم يتغيّر زمن الاكتمال.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-streaming-ssr-optimization-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Boundaries",
+   "title": "حدود تحمّل ما يتأخّر",
+   "title_en": "Boundaries hold what is slow",
+   "code": "// wrap slow sections in their own boundary\n// with a skeleton that matches the final layout",
+   "code_caption": "هيكل مؤقّت لكل قسم بطيء",
+   "narration": "التدفق يحتاج حدودًا تحمل الأجزاء البطيئة: كل قسم يعتمد على بيانات بطيئة يوضع في حدّ خاص به، ومعه هيكل مؤقّت يشبه شكله النهائي. فإذا تأخّر لا يوقف الصفحة. والهيكل المؤقّت ليس تفصيلًا جماليًا: إن اختلف شكله عن النهائي قفز المحتوى عند وصوله، فكسبت سرعة وخسرت استقرارًا.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-streaming-ssr-optimization-p05",
+   "kicker": "التكلفة",
+   "kicker_en": "Cost",
+   "title": "سرعة أولى لا سرعة كاملة",
+   "title_en": "Earlier, not faster",
+   "items": [
+    "التدفق يحسّن ما يراه المستخدم أولًا",
+    "ولا يقلّل زمن اكتمال البيانات",
+    "فلا تخلط بين المقياسين"
+   ],
+   "narration": "التدفق يحسّن ما يراه المستخدم أولًا، ولا يقلّل زمن اكتمال الصفحة: البيانات البطيئة تبقى بطيئة. فالمكسب في الإحساس والتفاعل المبكر، لا في مجموع الزمن. ومن يخلط بين المقياسين يتوقّع تحسّنًا في رقم لا يتغيّر. والقياس الصحيح هنا هو متى يرى المستخدم شيئًا مفيدًا، ومتى يستطيع أن يتفاعل معه.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-streaming-ssr-optimization-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مُجمِّع الويب السريع لتطبيقات React",
+   "title_en": "Speedy Web Compiler (SWC) for React Apps",
+   "title_px": 88,
+   "byline": "القسم التالي · مُجمِّع الويب السريع لتطبيقات React",
+   "url": "/book/kinney/react-performance/swc-speedy-web-compiler/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى المُجمِّع السريع، انتقل إلى مُجمِّع الويب السريع لتطبيقات React.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

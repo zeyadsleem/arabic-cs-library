@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--optimizing-server-side-rendering",
+ "book": "kinney",
+ "title": "Optimizing Server‑Side Rendering [تحسين التصيير على الخادم (SSR)]",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--optimizing-server-side-rendering.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--optimizing-server-side-rendering-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "محتوى قبل الشيفرة",
+   "title_en": "Content before code",
+   "items": [
+    "أرسل صفحة ذات معنى",
+    "قبل تحميل الشيفرة",
+    "فتظهر أسرع"
+   ],
+   "narration": "التصيير على الخادم يحسّن الأداء الملموس بإيصال محتوى ذي معنى قبل تحميل الشيفرة. والفكرة أن المستخدم يرى شيئًا مفيدًا في وقت أقصر، وهذا ما يقيسه الإحساس بالسرعة، لا لحظة جهوزية كل الشيفرة.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--optimizing-server-side-rendering-p02",
+   "kicker": "الاختناق",
+   "kicker_en": "The bottleneck",
+   "title": "ثلاثة مواضع",
+   "title_en": "Three places it slows",
+   "items": [
+    "تأخير قبل أول بايت",
+    "وجلب بيانات متسلسل",
+    "وترطيب ثقيل"
+   ],
+   "narration": "التصيير على الخادم يضيف اختناقات في ثلاثة مواضع: تأخير قبل إرسال أول بايت بينما يجلب الخادم بياناته، وجلب بيانات متسلسل يحجب توليد الصفحة، وترطيب ثقيل يجمّد الصفحة بمجرد أن تصل الشيفرة.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--optimizing-server-side-rendering-p03",
+   "kicker": "العلاج",
+   "kicker_en": "The fix",
+   "title": "أرسل ما تجهّز",
+   "title_en": "Stream what is ready",
+   "items": [
+    "ابدأ بالهيكل",
+    "وأرسل الأجزاء حين تجهز",
+    "وأجّل الترطيب"
+   ],
+   "narration": "العلاج أن تبدأ بالهيكل وترسل الأجزاء حين تجهز بدلًا من انتظار أبطأ جزء، وأن تؤجّل الترطيب لما يحتاج تفاعلًا فقط. وبهذا يرى المستخدم الصفحة تبنى أمامه، وهذا أفضل من شاشة فارغة تنتهي كلها في لحظة.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--optimizing-server-side-rendering-p04",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "قِس على الخادم",
+   "title_en": "Measure on the server",
+   "items": [
+    "الخادم يشغّل عملًا",
+    "والحمل يتغيّر",
+    "فقِس تحت ضغط"
+   ],
+   "narration": "الحذر أنك نقلت عملًا إلى الخادم: فإن صار التصيير ثقيلًا، صار الخادم هو ما يتأخّر، والقياس على جهازك لا يقول شيئًا عن ذلك. فقِس تحت حمل حقيقي، وإلا اكتشفت الحدّ في أول يوم يزدحم فيه التطبيق.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--optimizing-server-side-rendering-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ميزانيات الأداء والمراقبة",
+   "title_en": "Performance Budgets and Monitoring",
+   "title_px": 88,
+   "byline": "القسم التالي · ميزانيات الأداء والمراقبة",
+   "url": "/book/kinney/react-performance/performance-budgets-and-monitoring/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى ميزانيات الأداء والمراقبة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

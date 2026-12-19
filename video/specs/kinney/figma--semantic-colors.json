@@ -1,0 +1,90 @@
+{
+ "id": "kinney/figma--semantic-colors",
+ "book": "kinney",
+ "title": "Semantic Colors (الألوان الدلالية)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--semantic-colors.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--semantic-colors-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "لون يحمل معنى",
+   "title_en": "A color that means something",
+   "items": [
+    "مجموعة منتقاة من لوحة أوسع",
+    "للصناديق التوضيحية والتنبيهات",
+    "لا لكل درجة في اللوحة"
+   ],
+   "narration": "بمجرد أن تصبح لوحة الألوان أوسع، يصير من المنطقي إنشاء مجموعة فرعية منتقاة منها تحمل معنى فعليًا: خلفية قياسية لصناديق توضيحية أو تنبيهات. والمهم أن ما تختاره هنا يُسمّى بمعناه، لا بدرجته.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--semantic-colors-p02",
+   "kicker": "الحصر",
+   "kicker_en": "Scoping",
+   "title": "احصر النطاق",
+   "title_en": "Scope it",
+   "items": [
+    "اقصر اللون على مواضعه",
+    "على ما تتوقّعه فعلًا",
+    "لا على كل شيء"
+   ],
+   "narration": "ستلاحظ في المثال أن الألوان محصورة على المواضع التي يُتوقّع استخدامها فيها فقط. وهذا هو الفرق بين متغيّر يصلح لكل شيء ومتغيّر يوجّه: حين يُحصر اللون على موضع واحد، يصير تغييره قرارًا واحدًا في مكان واحد.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--semantic-colors-p03",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "النص والحدود",
+   "title_en": "Text and borders",
+   "items": [
+    "طبّق الشيء نفسه على النص",
+    "وعلى الحدود",
+    "كل واحد على خصائصه"
+   ],
+   "narration": "التمرين أن تصنع متغيّرات لألوان النص والحدود: الحدود تُحصر على خصيصة الحد، والنص على خصائص النص والشكل، لأن ألوان نصك ستحتاج أن تعمل مع الأشكال أيضًا. ابدأ بلونين، وتحقّق أن التبديل يعمل قبل أن تضيف غيرهما.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--semantic-colors-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المكوّنات",
+   "title_en": "Components",
+   "title_px": 88,
+   "byline": "القسم التالي · المكوّنات",
+   "url": "/book/kinney/figma/components/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى المكوّنات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

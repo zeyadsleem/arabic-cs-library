@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--dynamodb-reading-and-writing-data",
+ "book": "kinney",
+ "title": "Reading and Writing Data with the SDK (قراءة البيانات وكتابتها باستخدام SDK)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--dynamodb-reading-and-writing-data.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-reading-and-writing-data-p01",
+   "kicker": "أربع عمليات",
+   "kicker_en": "Four operations",
+   "title": "إنشاء وقراءة وتحديث وحذف",
+   "title_en": "Create, read, update, delete",
+   "items": [
+    "الكتابة تُنشئ أو تستبدل",
+    "والقراءة بالمفتاح",
+    "والتحديث جزئي والحذف بالمفتاح"
+   ],
+   "narration": "لديك جدول، والآن تحتاج إلى وضع البيانات فيه وإخراجها منه. تعرض الخدمة أربع عمليات أساسية للعناصر الفردية: الكتابة التي تُنشئ عنصرًا أو تستبدله، والقراءة بالمفتاح، والتحديث الجزئي، والحذف. وهي تقابل مباشرةً عمليات الإنشاء والقراءة والتحديث والحذف التي بنيتها مئة مرة في تطبيقات الواجهة الأمامية.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-reading-and-writing-data-p02",
+   "kicker": "عميل المستندات",
+   "kicker_en": "The document client",
+   "title": "لا تغلّف الأنواع بنفسك",
+   "title_en": "Do not wrap the types yourself",
+   "items": [
+    "العميل منخفض المستوى يطلب واصفات الأنواع",
+    "والعميل عالي المستوى يتولّاها عنك",
+    "فاستخدم عميل المستندات دائمًا"
+   ],
+   "narration": "توفّر حزمة التطوير طريقتين: عميل منخفض المستوى يطلب منك وصف بياناتك بصيغة واصفات الأنواع، بتغليف كل نص وكل رقم في غلافه، وعميل عالي المستوى يتولّى ذلك نيابةً عنك فتعمل بكائنات عادية. استخدم عميل المستندات، دائمًا: الأغلفة ليست مكانًا تريد أن تفكّر فيه وأنت تكتب منطق التطبيق.",
+   "duration": 20.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-reading-and-writing-data-p03",
+   "kicker": "موضع العميل",
+   "kicker_en": "Where the client lives",
+   "title": "يُعاد استخدامه في الاستدعاءات الدافئة",
+   "title_en": "Reused across warm invocations",
+   "items": [
+    "أنشئه في أعلى الملف لا داخل المعالج",
+    "فلا يُنشأ عميل جديد مع كل طلب",
+    "والمنطقة والاعتماد يأتيان من البيئة"
+   ],
+   "narration": "أنشئ العميل على المستوى الأعلى في ملف المعالج، لأن الشيفرة خارج دالة المعالج تُنفّذ أثناء التهيئة وتُعاد استخدامها عبر الاستدعاءات الدافئة. وإن أنشأته داخل المعالج دفعت ثمن إنشائه مع كل طلب. والكائن الفارغ يعني استخدم الإعداد الافتراضي: المنطقة من بيئة التنفيذ والاعتماد من دور التنفيذ.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dynamodb-reading-and-writing-data-p04",
+   "kicker": "الكتابة الشرطية",
+   "kicker_en": "Conditional writes",
+   "title": "قفل متفائل يمنع الضياع",
+   "title_en": "Optimistic locking stops lost updates",
+   "items": [
+    "اشترط قيمة الحقل قبل الكتابة",
+    "فيفشل التحديث إن تغيّر غيره",
+    "وأعد المحاولة بعد قراءة جديدة"
+   ],
+   "narration": "الكتابة الشرطية تمنع أن يطمس تحديثك تحديثًا آخر حدث بين قراءتك وكتابتك: تشترط قيمة حقل قبل أن تكتب، فيفشل التحديث إن تغيّر الحقل، فتعيد المحاولة بعد قراءة جديدة. وهذا هو القفل المتفائل، وهو أرخص من قفل حقيقي وأصدق من أن تتجاهل التعارض.",
+   "duration": 19.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--dynamodb-reading-and-writing-data-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاستعلام والمسح الضوئي في DynamoDB",
+   "title_en": "Querying and Scanning",
+   "title_px": 88,
+   "byline": "القسم التالي · الاستعلام والمسح الضوئي في DynamoDB",
+   "url": "/book/kinney/aws/dynamodb-querying-and-scanning/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: الاستعلام والمسح الضوئي، أي كيف تقرأ أكثر من عنصر واحد.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

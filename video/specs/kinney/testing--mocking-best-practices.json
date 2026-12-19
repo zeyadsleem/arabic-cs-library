@@ -1,0 +1,103 @@
+{
+ "id": "kinney/testing--mocking-best-practices",
+ "book": "kinney",
+ "title": "An Incomplete List of Best Practices for Mocking (قائمة غير مكتملة بأفضل الممارسات للمحاكاة)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "An Incomplete List of Best Practices for Mocking",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--mocking-best-practices.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-best-practices-p01",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "حاكِ ما لا تملكه",
+   "title_en": "Mock what you do not own",
+   "items": [
+    "المحاكاة المفرطة تقلّل قيمة الاختبار",
+    "فحاكِ الواجهات وقواعد البيانات",
+    "والوحدات الخارجة عن سيطرتك"
+   ],
+   "narration": "أول قاعدة وأهمّها: حاكِ ما تحتاجه فقط. فالمحاكاة المفرطة تجعل الاختبارات أقل قيمة، لأنها تختبر بدائل كتبتها أنت. والتركيز على الاعتمادات الخارجية: واجهات وقواعد بيانات ووحدات خارجة عن سيطرتك. والقاعدة أن تترك أكبر قدر من المنطق الحقيقي يعمل داخل الاختبار، وإلا اختبرت نسخة من الوهم.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-best-practices-p02",
+   "kicker": "العزل",
+   "kicker_en": "Isolation",
+   "title": "أعد الضبط بين الاختبارات",
+   "title_en": "Reset between tests",
+   "code": "afterEach(() => {\n  vi.clearAllMocks();\n});",
+   "code_caption": "خطّاف يعيد الحالة",
+   "narration": "العزل بين الاختبارات شرط لا تحسين: خطّاف بعد كل اختبار يمسح البدائل أو يعيد ضبطها. فبدونه تتسرّب الحالة من اختبار إلى آخر، فينجح اختبار وحده ويفشل في المجموعة. والقاعدة أن يكون العزل آليًا لا متذكّرًا، لأن ما يعتمد على التذكّر يُنسى في اختبار واحد يكفي لإرباك الجميع.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-best-practices-p03",
+   "kicker": "القراءة",
+   "kicker_en": "Readability",
+   "title": "اسم يشرح ونمط واضح",
+   "title_en": "A clear name and a clear shape",
+   "items": [
+    "سمّ البدائل بأسماء وصفية",
+    "ورتّب الاختبار: تهيئة ثم تنفيذ ثم تحقّق",
+    "فالقراءة هي ما يُصان"
+   ],
+   "narration": "الاختبار يُقرأ أكثر مما يُكتب، فالتسمية والنمط جزء من جودته: بديل باسم يشرح غرضه، واختبار مرتّب في ثلاث مراحل واضحة. وبهذا يعرف القارئ ما يجري بلا تنفيذ ذهني. والقاعدة أن يكون الاختبار مفهومًا لمن لم يكتبه، لأن من سيصلحه لاحقًا هو غيرك على الأرجح. والاختبار الغامض يُحذف بدل أن يُصلح.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-mocking-best-practices-p04",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "ما لا يُنسى ولا يُغتفر",
+   "title_en": "What gets forgotten",
+   "items": [
+    "إعادة الكائنات العامة بعد الاختبار",
+    "وإعادة الوحدات المحاكاة",
+    "وترك تفاصيل التنفيذ"
+   ],
+   "narration": "أخطر ما في المحاكاة ما لا يُعاد: كائن عام مثل الشبكة أو الطرفية يُحاكى ولا يُستعاد، فيؤثر في اختبارات لا علاقة لها به. والقاعدة أن تُستعاد الكائنات العامة والوحدات المحاكاة دائمًا. وأخيرًا: اختبر المخرجات والآثار لا تفاصيل التنفيذ، لأن التفاصيل تتغيّر فيفشل الاختبار بلا أن يتغيّر السلوك.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-mocking-best-practices-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "محاكاة توابع DOM",
+   "title_en": "Mocking DOM Methods",
+   "title_px": 88,
+   "byline": "القسم التالي · محاكاة توابع DOM",
+   "url": "/book/kinney/testing/mocking-dom-methods/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي محاكاة توابع الصفحة: محاكاة توابع DOM.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--cloudwatch-alarms-and-sns",
+ "book": "kinney",
+ "title": "Alarms and Notifications with SNS (الإنذارات والإشعارات باستخدام SNS)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cloudwatch-alarms-and-sns.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudwatch-alarms-and-sns-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "لوحة تنظر إليها وإنذار ينظر نيابة عنك",
+   "title_en": "A dashboard you watch, an alarm that watches",
+   "items": [
+    "اللوحات لمن ينظر",
+    "والإنذارات للحين الذي لا تنظر فيه",
+    "ومقياس وشرط وإجراء"
+   ],
+   "narration": "لوحات المعلومات رائعة حين تنظر إليها بنشاط، أما الإنذارات فللحين الذي لا تنظر فيه. والإنذار ثلاثة عناصر: مقياس تراقبه، وشرط مثل مجموع الأخطاء أكبر من خمسة، وإجراء مثل إرسال إشعار إلى موضوع.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudwatch-alarms-and-sns-p02",
+   "kicker": "الحالات",
+   "kicker_en": "The states",
+   "title": "ثلاث حالات في أي لحظة",
+   "title_en": "Three states at any moment",
+   "items": [
+    "سليم داخل الحد",
+    "وإنذار تجاوز الحد",
+    "وبيانات غير كافية"
+   ],
+   "narration": "كل إنذار في واحدة من ثلاث حالات: سليم حين يكون المقياس داخل الحد؛ وإنذار حين يتجاوزه لعدد فترات التقييم المطلوب، وهناك ما يستدعي الانتباه؛ وبيانات غير كافية حين لا تصل قياسات كافية للحكم. والحالة الثالثة ليست نجاحًا، وهي التي تُخفي خدمة توقفت عن إرسال قياساتها.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudwatch-alarms-and-sns-p03",
+   "kicker": "الإشعار",
+   "kicker_en": "The notification",
+   "title": "موضوع واشتراك مؤكَّد",
+   "title_en": "A topic and a confirmed subscription",
+   "items": [
+    "أنشئ موضوع إشعارات",
+    "واشترك ببريدك",
+    "وأكّد الاشتراك قبل الاعتماد عليه"
+   ],
+   "narration": "قبل إنشاء إنذار تحتاج مكانًا لإرسال الإشعارات: خدمة نشر واشتراك تنشئ فيها موضوعًا وتشترك ببريدك، ثم تؤكد الاشتراك من الرسالة، فحالة الاشتراك تبقى معلّقة حتى التأكيد، وإنذار يشير إلى اشتراك غير مؤكد لا يصل إلى أحد.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudwatch-alarms-and-sns-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Thresholds",
+   "title": "ابدأ من معدل الأخطاء",
+   "title_en": "Start from the error rate",
+   "items": [
+    "أخطاء الدوال أول إنذار",
+    "والمدة تكشف البطء",
+    "وأخطاء الخادم في الواجهة"
+   ],
+   "narration": "قيم الحد تعتمد على تطبيقك، وهذه نقاط بداية لواجهة خلفية نموذجية: إنذار على عدد أخطاء الدالة في نافذة خمس دقائق لفترتين متتاليتين؛ وإنذار على متوسط مدة التنفيذ حين يتجاوز ثلاث ثوانٍ، وهي علامة على بدء بارد أو خدمة لاحقة بطيئة؛ وإنذار على أخطاء الخادم في الواجهة، فوجودها يعني أن الدالة تتعطّل أو تنتهي مهلتها. ويمكنك اختبار الإنذار بضبط حالته يدويًا والتأكد من وصول الإشعار.",
+   "duration": 32.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--cloudwatch-alarms-and-sns-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تتبّع الطلبات عبر الخدمات",
+   "title_en": "Tracing Requests Across Services",
+   "title_px": 88,
+   "byline": "القسم التالي · تتبّع الطلبات عبر الخدمات",
+   "url": "/book/kinney/aws/tracing-requests-across-services/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تتبّع الطلبات عبر الخدمات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

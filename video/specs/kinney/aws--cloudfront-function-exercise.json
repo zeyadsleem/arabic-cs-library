@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--cloudfront-function-exercise",
+ "book": "kinney",
+ "title": "Exercise: Add a CloudFront Function (تمرين: إضافة دالة CloudFront)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cloudfront-function-exercise.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudfront-function-exercise-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "دالتان عند الحافة",
+   "title_en": "Two functions at the edge",
+   "items": [
+    "دالة تضيف رؤوس الأمان",
+    "ودالة تعيد توجيه مسار قديم",
+    "وتوزيع يفرض الاثنين"
+   ],
+   "narration": "في هذا التمرين تكتب وتنشر دالتَي CloudFront: واحدة تضيف رؤوس الأمان إلى كل استجابة، وأخرى تعيد توجيه عنوان قديم إلى مسار جديد. وبنهاية التمرين يصير توزيعك يفرض الرؤوس ويعيد التوجيه قبل أن يصل الطلب إلى الأصل.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudfront-function-exercise-p02",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "ما كان ملفًا صار دالة",
+   "title_en": "What was a config file is now a function",
+   "items": [
+    "على منصة استضافة ملف رؤوس",
+    "وعلى AWS دالة عند الحافة",
+    "أو سياسة رؤوس استجابة"
+   ],
+   "narration": "على منصات الاستضافة تهيّئ رؤوس الأمان في ملف إعداد، وعلى AWS تستطيع استخدام سياسة رؤوس استجابة من CloudFront، أو دالة عند الحافة. والفرق أن الدالة تشغّل منطقك قبل الاستجابة وبعدها، فتقدر على إعادة التوجيه الشرطي لا على إضافة رؤوس ثابتة فقط.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudfront-function-exercise-p03",
+   "kicker": "البناء",
+   "kicker_en": "Building",
+   "title": "حدث استجابة وحدث طلب",
+   "title_en": "A response event, a request event",
+   "items": [
+    "دالة الاستجابة تضيف أربعة رؤوس",
+    "ودالة الطلب تعيد التوجيه الشرطي",
+    "وكلتاهما تُختبر قبل النشر"
+   ],
+   "narration": "دالة رؤوس الأمان تعمل على حدث استجابة المشاهد: تأخذ الحدث، وتضيف أربعة رؤوس إلى الاستجابة، وتعيدها كما هي. ودالة إعادة التوجيه تعمل على حدث طلب المشاهد: تفحص المسار، فإن طابق المسار القديم أعادت استجابة إعادة توجيه دائمة مع رأس الموقع، وإلا مرّرت الطلب دون تغيير. والدالتان تُختبران بأحداث تجريبية قبل النشر.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cloudfront-function-exercise-p04",
+   "kicker": "النشر",
+   "kicker_en": "Publishing",
+   "title": "من التطوير إلى الحيّ",
+   "title_en": "From development to live",
+   "items": [
+    "انشر ثم اربط بالتوزيع",
+    "والارتباط يحتاج نشرًا جديدًا",
+    "والاختبار الناجح لا يكفي وحده"
+   ],
+   "narration": "النشر مرحلتان: انشر الدالة من مرحلة التطوير إلى المرحلة الحيّة، ثم اربطها بسلوك التخزين المؤقت في توزيعك، واحدة على حدث الطلب والأخرى على حدث الاستجابة، ثم انتظر انتهاء نشر التوزيع. وتحقّق في الإنتاج بطلب حقيقي وفحص الرؤوس والاستجابة. وأشهر فشل أن اختبار الدالة ينجح وسلوك الإنتاج لا يتغيّر أبدًا، لأن الدالة لم تُنشر حيّة أو أن الارتباط لم ينتشر.",
+   "duration": 30.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--cloudfront-function-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "تمرين دوال الحافة في CloudFront · الحل",
+   "url": "/book/kinney/aws/cloudfront-function-solution/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حلّ تمرين دوال الحافة في CloudFront: دالة رؤوس الأمان ودالة إعادة التوجيه، ونشرهما وربطهما بالتوزيع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

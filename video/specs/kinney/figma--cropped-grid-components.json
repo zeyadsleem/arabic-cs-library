@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--cropped-grid-components",
+ "book": "kinney",
+ "title": "Cropped Grid Components (مكوّنات الشبكة المقصوصة)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--cropped-grid-components.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--cropped-grid-components-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "لا أبناء في فتحات",
+   "title_en": "No children in slots",
+   "items": [
+    "المكوّنات لا تستقبل أبناء",
+    "وإنما استبدال واحد لواحد",
+    "فالقائمة تحتاج حيلة معتمدة"
+   ],
+   "narration": "كما تعلّمنا مع المكوّنات ومكوّنات حجز المكان، لا يمكن للمكوّنات أن تستقبل أبناءً مُدرَجين في فتحات، بل يمكننا إجراء استبدال واحد لواحد. فإذا أردت قائمة عناصر بأي عدد، فالحل المباشر غير موجود.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--cropped-grid-components-p02",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "أكثر من نسخة ثم قصّ",
+   "title_en": "More copies, then crop",
+   "items": [
+    "مكوّن يحمل نسخًا كثيرة",
+    "وبحجم يكفي للعدد المطلوب",
+    "والباقي مقصوص"
+   ],
+   "narration": "مكوّن الشبكة المقصوصة مجرّد مكوّن يحمل أكثر من نسخة من المكوّن نفسه، ثم نجعله بحجم يكفي فقط لعرض العدد الذي نحتاجه، مع قصّ الباقي. نعم، يبدو حيلة، لكنه أمر معتمد رسميًا في أدلة الممارسات، فأنت لا تخترع قاعدة هنا.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--cropped-grid-components-p03",
+   "kicker": "البناء",
+   "kicker_en": "Building",
+   "title": "أربع خطوات",
+   "title_en": "Four steps",
+   "items": [
+    "إطار فارغ",
+    "واسحب عنصرًا وكرّره",
+    "واضبط القيود على الأعلى"
+   ],
+   "narration": "البناء أربع خطوات: أنشئ إطارًا فارغًا، ثم اسحب عنصر قائمة المهام الذي أنشأناه سابقًا إلى داخله، ثم كرّره عدة مرات أكثر من العدد الذي تحتاجه، ثم اضبط القيود بحيث يتحرّك مع أعلى الإطار الأب ثم مع وسطه.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--cropped-grid-components-p04",
+   "kicker": "النتيجة",
+   "kicker_en": "The result",
+   "title": "قائمة بأي طول",
+   "title_en": "A list of any length",
+   "items": [
+    "العنصر المرئي فقط",
+    "والباقي مخفي بالقصّ",
+    "فتتغيّر القائمة بلا مكوّنات جديدة"
+   ],
+   "narration": "النتيجة أن المكوّن يعرض العدد الذي يكفيه حجمه ويخفي ما بعده بالقصّ، فتستطيع أن تعرض قائمة بثلاثة عناصر أو بعشرة من المكوّن نفسه بلا بناء مكوّنات جديدة. وثمن ذلك أن ما بعد الحدّ موجود في الملف ولا يُرى، فاحتفظ بعدد معقول ولا تكرّر بلا سبب.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--cropped-grid-components-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة الوضع الداكن",
+   "title_en": "Adding a Dark Mode",
+   "title_px": 88,
+   "byline": "القسم التالي · إضافة الوضع الداكن",
+   "url": "/book/kinney/figma/adding-a-dark-theme-to-the-button/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى إضافة الوضع الداكن.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

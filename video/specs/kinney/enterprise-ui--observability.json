@@ -1,0 +1,108 @@
+{
+ "id": "kinney/enterprise-ui--observability",
+ "book": "kinney",
+ "title": "Observability (الرصدية)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Lecture 4 of 16 (المحاضرة 4 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--observability.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--observability-p01",
+   "kicker": "التعريف",
+   "kicker_en": "The definition",
+   "title": "فهم من الخارج",
+   "title_en": "Understanding from outside",
+   "items": [
+    "تطرح أسئلة مفيدة على نظام",
+    "دون معرفة حالته الداخلية مسبقًا",
+    "والهدف تفسير السبب لا لوحات أكثر"
+   ],
+   "narration": "الرصدية القدرة على فهم نظام من الخارج بطرح أسئلة مفيدة عليه دون معرفة حالته الداخلية مسبقًا. والهدف العملي ليس لوحات أكثر، بل أن تفسّر لماذا يحدث شيء، خصوصًا حين يكون نمط الفشل جديدًا ويصل في الثانية بعد منتصف الليل دون أن يتكرر محليًا.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--observability-p02",
+   "kicker": "ما ليست عليه",
+   "kicker_en": "What it is not",
+   "title": "العتبة ليست السبب",
+   "title_en": "A threshold is not a cause",
+   "items": [
+    "المراقبة تخبرك أن عتبة تُجوزت",
+    "والرصدية تنقلك إلى السبب",
+    "وفوقهما مؤشرات وأهداف وميزانيات"
+   ],
+   "narration": "ليست المراقبة نفسها: المراقبة تخبرك أن عتبة تُجوزت، والرصدية تنقلك من العَرَض إلى السبب. وفوقهما الموثوقية: هل تؤدي الخدمة ما يتوقّعه المستخدم، وهل تقيسه بمؤشرات وأهداف وميزانيات خطأ؟ والعدسة الافتراضية عند الحيرة أربع إشارات: زمن الاستجابة والحركة والأخطاء والتشبّع.",
+   "duration": 17.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--observability-p03",
+   "kicker": "الإشارات",
+   "kicker_en": "The signals",
+   "title": "مقاييس وتتبّعات وسجلات وملفات",
+   "title_en": "Metrics, traces, logs, profiles",
+   "items": [
+    "المقاييس مجمّعة والأبعاد في الوسوم",
+    "والتتبّع يصل الطلب عبر الخدمات",
+    "والسجل يحمل معرّف تتبّعه"
+   ],
+   "narration": "الإشارات أربع لا ثلاث: مقاييس مجمّعة عبر الزمن، وتتبّعات تصل الطلب الواحد عبر الخدمات، وسجلات منظّمة تحمل معرّفات التتبّع، وملفات شخصية تكشف أين يُستهلك المعالج والذاكرة. والقاعدة في المقاييس أن تضع الأبعاد في الوسوم لا في الأسماء، وألا تستخدم معرّفات المستخدمين وسومًا فتشتعل الكلفة.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui--observability-p04",
+   "kicker": "المنظومة",
+   "kicker_en": "The stack",
+   "title": "حزمة وجامع وخلفية",
+   "title_en": "An SDK, a collector, a backend",
+   "items": [
+    "الاصطلاحات والموارد هي الصمغ",
+    "واسم الخدمة يأخذ قيمة افتراضية إن نسيته",
+    "والرصد اليدوي عند الحدود لا في كل نداء"
+   ],
+   "narration": "المنظومة الافتراضية: حزمة رصد في التطبيق، وجامع في خط الأنابيب، وخلفية للتخزين والتحليل. والاصطلاحات الدلالية والموارد هي الصمغ، وأهمّها اسم الخدمة الذي يأخذ قيمة افتراضية صريحة إن نسيته. والرصد الحكيم يبدأ بلا شيفرة ثم يضيف اليدوي عند الحدود: دخول الطلبات وخروجها والطوابير وقواعد البيانات والمخابئ، لا في كل موضع استدعاء.",
+   "duration": 22.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui--observability-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمط الشجرة الخانقة",
+   "title_en": "The Strangler Fig Pattern",
+   "title_px": 88,
+   "byline": "القسم التالي · نمط الشجرة الخانقة",
+   "url": "/book/kinney/enterprise-ui/strangler-fig-introduction/",
+   "note": "Enterprise UI — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: نمط الشجرة الخانقة، أي كيف يُستبدل نظام قديم تدريجيًا دون أن يتوقّف.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

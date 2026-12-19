@@ -1,0 +1,106 @@
+{
+ "id": "kinney/testing--types-of-tests",
+ "book": "kinney",
+ "title": "Unit, Integration, and End-To-End Tests Explained (اختبارات الوحدات والتكامل ومن طرف إلى طرف)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Unit, Integration, and End-To-End Tests Explained",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--types-of-tests.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-types-of-tests-p01",
+   "kicker": "المصطلحات",
+   "kicker_en": "The terms",
+   "title": "خطوط واضحة لا تعريفات جامدة",
+   "title_en": "Clear lines, not rigid definitions",
+   "items": [
+    "المصطلحات عرضة للتأويل",
+    "وحدودها تتحرّك بين فريق وآخر",
+    "فنحتاج خطوطًا واضحة"
+   ],
+   "narration": "هذه المصطلحات عرضة للتحميل الزائد وفيها مساحة واسعة للتأويل. فلا يوجد تعريف واحد يقنع الجميع، والخطوط تتحرّك بحسب من يتكلّم. ولهذا يفيد أن تُرسم خطوط واضحة لأغراض عملية. والقاعدة أن تُتّفق على التعريف داخل الفريق أكثر من الاتفاق على تعريف مثالي، لأن الاتفاق هو ما يجعل النقاش مثمرًا.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-types-of-tests-p02",
+   "kicker": "الوحدة",
+   "kicker_en": "Unit",
+   "title": "شيء واحد بمعزل",
+   "title_en": "One thing, isolated",
+   "items": [
+    "اختبار معزول لشيء واحد",
+    "يمرّر وسائط ويتحقّق من الناتج",
+    "وهو الأسرع والأوضح"
+   ],
+   "narration": "اختبار الوحدة اختبار معزول يختبر شيئًا واحدًا: يمرّر وسائط إلى دالة ويتأكد أن القيمة المعادة هي المتوقّعة. وهو الأسرع والأوضح، ويفشل في موضع قريب من السبب. والقاعدة أن يكون هذا هو الأساس، لأن كثرته تجعل التطوير سريعًا. والقليل منه يجعل كل خطأ يُكتشف في اختبار أبطأ وأبعد عن سببه.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-types-of-tests-p03",
+   "kicker": "التكامل",
+   "kicker_en": "Integration",
+   "title": "وحدات تعمل معًا",
+   "title_en": "Units working together",
+   "items": [
+    "اختبار لوحدة أو أكثر معًا",
+    "واختبارات المتصفح منه",
+    "وهو حيث تبدأ الحدود بالتميّع"
+   ],
+   "narration": "اختبارات التكامل تختبر وحدة أو أكثر تعمل معًا. وهنا تبدأ الأمور بالتميّع، فتقنيًا أي اختبار يمارس وحدتين هو تكامل. ولأغراض عملية تُعدّ اختبارات المتصفح تكاملًا. والقاعدة أن تُختار التسمية بحسب ما تريد قياسه: العلاقة بين القطع، أو القطعة وحدها. والتسمية الغامضة تجعل النقاش عن الكلمات لا عن التغطية.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-types-of-tests-p04",
+   "kicker": "الطرفان",
+   "kicker_en": "End to end",
+   "title": "النظام كله",
+   "title_en": "The whole system",
+   "items": [
+    "يختبر من المصادقة إلى الواجهة",
+    "بالغ القيمة",
+    "ومكلف في البنية التحتية"
+   ],
+   "narration": "اختبار من طرف إلى طرف يختبر النظام كله: من تدفق المصادقة إلى الواجهات إلى الشاشة. وهو بالغ القيمة لأنه يقيس ما يراه المستخدم فعلًا، لكن توفير بنيته قد يكون صعبًا إلى درجة تبدو مستحيلة دون استثمار كبير. والقاعدة أن يكون قليلًا ومركّزًا على المسارات الحرجة، لأن كثرته تُنتج مجموعة بطيئة يتركها الفريق.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-types-of-tests-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "FireEvent مقابل UserEvent في الاختبار",
+   "title_en": "FireEvent vs UserEvent in Testing",
+   "title_px": 88,
+   "byline": "القسم التالي · FireEvent مقابل UserEvent في الاختبار",
+   "url": "/book/kinney/testing/user-event/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الفرق بين أداتي المحاكاة: FireEvent مقابل UserEvent في الاختبار.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

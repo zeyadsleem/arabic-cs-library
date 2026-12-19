@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-typescript--advanced-type-tricks-for-react",
+ "book": "kinney",
+ "title": "Advanced Type Tricks for React (حِيَل الأنواع المتقدّمة في React)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Advanced Type Tricks for React",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--advanced-type-tricks-for-react.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-advanced-type-tricks-for-react-p01",
+   "kicker": "الخط",
+   "kicker_en": "The line",
+   "title": "حيث تتوقف المساعدة",
+   "title_en": "Where help stops",
+   "items": [
+    "خطّ يتوقّف عنده ما يفعله المترجم",
+    "ويبدأ عنده الشعور بمصارعته",
+    "وتجاوز الأساسيات يغيّر الصورة"
+   ],
+   "narration": "هناك خطّ يتوقّف عنده ما يفعله المترجم لك ويبدأ عنده الشعور بأنك تصارع مُصرِّفًا أذكى منك. لكن ما إن تتجاوز الأساسيات حتى يصير قادرًا على جعل المكوّنات أكثر تعبيرًا وأمانًا. والحِيَل التي تأتي ليست خدعًا بل استخدامًا صحيحًا لما صُمّم له، والفرق أنها تُقرأ ببطء أكثر من الشيفرة العادية.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-advanced-type-tricks-for-react-p02",
+   "kicker": "التحقق",
+   "kicker_en": "Verify",
+   "title": "تحقّق من الشكل واحفظ الحرف",
+   "title_en": "Check the shape, keep the literal",
+   "code": "// ❌ loses the literal type\nconst theme: Record<string, string> = { primary: '#3b82f6' };\n\n// ✅ verifies and keeps it\nconst theme = {\n  primary: '#3b82f6',\n  danger: '#ef4444',\n} as const satisfies Record<string, string>;",
+   "code_caption": "شكل مفحوص وقيمة حرفية",
+   "narration": "المشكلة أن تصريح النوع العام يفقد المعلومة الحرفية: يصير لون بعينه مجرّد نص، فلا يستطيع المترجم أن يعرف قيمته. والعامل الذي يحلّ ذلك يتحقّق من الشكل ويحفظ القيمة الحرفية معًا. فتكتب نوعًا يفحص الإعداد ولا يفقده تفصيله. وهذا يهمّ حيث تُشتق أنواع أخرى من قيم، كاسم لون يُستخدم في مكان آخر.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-advanced-type-tricks-for-react-p03",
+   "kicker": "الثبات",
+   "kicker_en": "Const",
+   "title": "مصفوفة تُقفل على قيمها",
+   "title_en": "An array locked to its values",
+   "code": "const sizes = ['sm', 'md', 'lg'] as const;\n\nfunction Avatar({ size }: { size: (typeof sizes)[number] }) {\n  // size: 'sm' | 'md' | 'lg'\n}",
+   "code_caption": "قيم مغلقة يستنتج منها نوع",
+   "narration": "بدون تأكيد الثبات تُستنتج المصفوفة نصًّا عامًّا، فيصير نوع الخاصية نصًّا لا يفيد شيئًا. وبالتأكيد تصير القيم مغلقة، ويُستنتج منها نوع اتحاد بأسمائها. والنتيجة أن قيمة خاطئة تُرفض عند الترجمة، وأن إضافة اسم إلى المصفوفة تُوسّع النوع تلقائيًا. وهذا هو الفرق بين قائمة تُوثّق وقائمة تحكم.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-advanced-type-tricks-for-react-p04",
+   "kicker": "الواجهة",
+   "kicker_en": "The API",
+   "title": "واجهة مكوّن لا تُخترق",
+   "title_en": "A component API that holds",
+   "items": [
+    "اشتقّ الأنواع من قائمة واحدة",
+    "فلا تتكرّر الأسماء",
+    "وأي إضافة تنتشر"
+   ],
+   "narration": "القاعدة العملية أن تشتقّ أنواع الواجهة من مصدر واحد: قائمة الأسماء تُعرَّف مرة، ومنها تُشتق أنواع المقاس واللون. فلا تتكرّر الأسماء في موضعين، ولا تختلف قائمة عن نوعها. وإضافة اسم واحد تصير تغييرًا في مكان واحد ينتشر إلى كل من يستخدمه. وهذا ما يجعل واجهة المكوّن قابلة للتوسّع بلا مفاجآت.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-advanced-type-tricks-for-react-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع الأدوات في التطبيق العملي",
+   "title_en": "Utility Types in Practice",
+   "title_px": 88,
+   "byline": "القسم التالي · أنواع الأدوات في التطبيق العملي",
+   "url": "/book/kinney/react-typescript/utility-types-in-practice/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى أنواع الأدوات في العمل، انتقل إلى أنواع الأدوات في التطبيق العملي.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

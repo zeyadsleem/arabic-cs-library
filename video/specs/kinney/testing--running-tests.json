@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--running-tests",
+ "book": "kinney",
+ "title": "Running Tests with Vitest (تشغيل الاختبارات باستخدام Vitest)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Running Tests with Vitest",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--running-tests.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-running-tests-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "ملفان في مجلد المصدر",
+   "title_en": "Two files in the source folder",
+   "items": [
+    "ملف الحاسبة وملف اختباره",
+    "بجوار بعضهما",
+    "والأداة تعرف كيف تجدهما"
+   ],
+   "narration": "من داخل المستودع المرافق ننتقل إلى مثال الحاسبة، فنجد ملفين في مجلد المصدر: الشيفرة واختبارها. ووجودهما معًا هو أول درس: الأداة تجد الاختبارات بلا إعداد. والقاعدة أن تعرف ما الذي تبحث عنه الأداة، فمعرفة النمط توفّر إعدادًا لا تحتاجه، وتفسّر لماذا لا يُشغَّل اختبار كتبته في مكان غريب.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-running-tests-p02",
+   "kicker": "التشغيل",
+   "kicker_en": "Running",
+   "title": "أمر واحد وواجهة اختيارية",
+   "title_en": "One command, optional UI",
+   "code": "npx vitest\n\n# or with the UI\nnpx vitest --ui",
+   "code_caption": "تشغيل عادي وتشغيل بواجهة",
+   "narration": "التشغيل أمر واحد، وله واجهة اختيارية تُظهر النتائج بشكل مرئي. والقاعدة أن تعرف الفرق: التشغيل العادي يعطي ملخّصًا يصلح للتكامل المستمر، والواجهة تصلح للتطوير حين تريد تصفية وإعادة تشغيل سريعة. واستخدام الواجهة في التكامل المستمر خطأ لأنه لا يوجد من ينظر إليها.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-running-tests-p03",
+   "kicker": "السكربت",
+   "kicker_en": "Script",
+   "title": "أمر مختصر في المشروع",
+   "title_en": "A short command in the project",
+   "code": "{\n  \"scripts\": {\n    \"test\": \"vitest\"\n  }\n}",
+   "code_caption": "أمر معتاد باسم واحد",
+   "narration": "تعريف الأمر في ملف المشروع يجعل التشغيل معتادًا: اسم واحد يعرفه كل من يدخل المشروع. وتمرير خيار إضافي يتم بعد علامتين، فيصل إلى الأداة لا إلى مدير الحزم. والقاعدة أن تكون الأوامر المعتادة مكتوبة في المشروع لا في ذاكرة شخص، لأن المكتوب يُستخدم والمتذكَّر يُنسى. وهذا أصغر إعداد وأكثره أثرًا.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-running-tests-p04",
+   "kicker": "المتابعة",
+   "kicker_en": "Next",
+   "title": "تصفية وتنظيم وملفات ذات صلة",
+   "title_en": "Filtering, organising, related files",
+   "items": [
+    "رشّح الاختبارات عند الحاجة",
+    "ونظّمها وعلّق عليها",
+    "وشغّل ما يتصل بتغييرك"
+   ],
+   "narration": "بعد التشغيل الأساسي تأتي القراءات التي توسّعه: ترشيح الاختبارات، وتنظيمها والتعليق عليها، وتشغيل اختبارات الملفات ذات الصلة فقط. وكل واحدة تحلّ مشكلة عملية في مجموعة تكبر. والقاعدة أن تتعلمها عند الحاجة لا كلها مقدمًا، لكن أن تعرف أنها موجودة، حتى لا تبني حلًّا يدويًا لشيء توفّره الأداة.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-running-tests-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تشغيل اختبارات الملفات ذات الصلة فقط",
+   "title_en": "Only Running Tests For Related Files",
+   "title_px": 88,
+   "byline": "القسم التالي · تشغيل اختبارات الملفات ذات الصلة فقط",
+   "url": "/book/kinney/testing/running-tests-for-related-files/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تشغيل اختبارات الملفات ذات الصلة: تشغيل اختبارات الملفات ذات الصلة فقط.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

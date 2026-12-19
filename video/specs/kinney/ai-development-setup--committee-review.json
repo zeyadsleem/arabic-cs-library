@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--committee-review",
+ "book": "kinney",
+ "title": "Committee Review (مراجعة اللجنة)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--committee-review.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--committee-review-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "مرآة لا رأي ثانٍ",
+   "title_en": "A mirror, not a second opinion",
+   "items": [
+    "الوكيل يملك السياق نفسه",
+    "والافتراضات والنقاط العمياء",
+    "فيسأل شيفرته فيقول نعم"
+   ],
+   "narration": "اسأل وكيلًا عمّا إذا كانت الشيفرة التي كتبها للتو جاهزة لطلب سحب وسيقول نعم. فهو يملك السياق نفسه، والافتراضات نفسها، والنقاط العمياء نفسها التي أنتجت الشيفرة في المقام الأول. ومهارة مراجعة اللجنة وسيلتي للحصول على رأي ثانٍ ليس مرآة: تجمع حفنة من الوكلاء الفرعيين بين قرار الجاهزية وفتح طلب السحب.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--committee-review-p02",
+   "kicker": "التأليف",
+   "kicker_en": "Assembling",
+   "title": "ما تجمعه اللجنة أولًا",
+   "title_en": "What the committee gathers first",
+   "items": [
+    "الفرق مقابل الفرع الأساسي",
+    "وملخّص الملفات وسجل الإيداعات",
+    "ولا يرى المراجع إلا تغييرات فرعك"
+   ],
+   "narration": "قبل أن يعمل أي مراجع تجمع المهارة ثلاثة أشياء: الفرق مقابل الفرع الأساسي محسوبًا من نقطة الالتقاء، فلا يرى المراجع إلا تغييرات فرعك؛ وملخّص الملفات المتغيّرة؛ وسجل الإيداعات. وتُثبّت الأوامر على الفرع الرئيسي مع ملاحظة استبداله بالفرع الأساسي الحقيقي، من طلب سحب قائم أو بسؤالك.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--committee-review-p03",
+   "kicker": "المقعد الدائم",
+   "kicker_en": "The permanent seat",
+   "title": "Codex لا يُختار أبدًا",
+   "title_en": "Codex always has a seat",
+   "items": [
+    "عائلة نماذج ثانية بنقاط عمياء أخرى",
+    "وطُلب منه رأي عدائي",
+    "وألا يصنع اعتراضات ليبدو مفيدًا"
+   ],
+   "narration": "Codex هو المراجع الوحيد الذي لا يُختار أبدًا، فهو يجلس في كل لجنة، لأن العائلة الثانية من النماذج لها نقاط عمياء مختلفة عن اللجنة القائمة على Claude، فأخطاؤها لا تتوافق مع أخطائهم. ويطلب منه الطلب أن يكون الرأي الثاني العدائي، وأيضًا ألا يصنع اعتراضات ليبدو مفيدًا.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup--committee-review-p04",
+   "kicker": "الفرز",
+   "kicker_en": "Triage",
+   "title": "لا حق نقض ولا خاتم مطاطي",
+   "title_en": "No veto, no rubber stamp",
+   "items": [
+    "أربع كومات: إصلاح واقتراح وتعارض وموافقة",
+    "وكل إلزامي يصير مهمة",
+    "والفاصل مدمج عند الاختلاف"
+   ],
+   "narration": "حين تعود التقارير تُفرز إلى أربع كومات: عناصر يجب إصلاحها، واقتراحات، وتعارضات، وموافقات. ويمرّ Codex بالفرز نفسه، فهو مراجع واحد لا حقّ نقض ولا خاتم مطاطي. ويصبح كل عنصر إلزامي مهمة يعمل عليها الوكيل، وتُشغّل الفحوص، ثم يُدخل التغيير باسم معالجة تغذية اللجنة. ونادرًا ما تُنهي جولة واحدة المهمة، فالحلقة تكتب ملف حالة وملف تحكّم ثم تتوقف، والعلامة هي الحارس الذي يحوّلها من اقتراح إلى بوابة.",
+   "duration": 33.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup--committee-review-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أشجار العمل",
+   "title_en": "Worktrees",
+   "title_px": 88,
+   "byline": "القسم التالي · أشجار العمل",
+   "url": "/book/kinney/ai-development-setup/worktrees/",
+   "note": "AI Development Setup — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أشجار العمل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

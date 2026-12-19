@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--prototyping",
+ "book": "kinney",
+ "title": "Prototyping (النمذجة الأولية)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--prototyping.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--prototyping-p01",
+   "kicker": "الغرض",
+   "kicker_en": "The purpose",
+   "title": "من تصميم ساكن إلى محاكاة",
+   "title_en": "From a static design to a simulation",
+   "items": [
+    "نماذج تفاعلية",
+    "تُختبر قبل التطوير",
+    "وتكشف مشكلات المسار"
+   ],
+   "narration": "تحوّل النمذجة الأولية التصميمات الساكنة إلى محاكاة تفاعلية، فيستطيع المصمّم استكشاف تجربة المستخدم واختبارها قبل أن يبدأ التطوير. وهذا يكشف مشكلات المسار في وقت تكون تكلفة إصلاحها دقائق لا أسابيع.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--prototyping-p02",
+   "kicker": "الأساس",
+   "kicker_en": "The basics",
+   "title": "إطارات ووصلات",
+   "title_en": "Frames and connections",
+   "items": [
+    "إطار لكل شاشة",
+    "ووصلة من عنصر إلى إطار",
+    "وتفاعل وانتقال"
+   ],
+   "narration": "الأساس بسيط: إطار لكل شاشة، ثم وصلات بين الإطارات من تبويب النموذج بسحب الوصلة من عنصر إلى إطار آخر. ثم تحدّد نوع التفاعل الذي يشغّل الانتقال، وتختار نوع الانتقال الذي يناسب المسار.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--prototyping-p03",
+   "kicker": "المتقدّم",
+   "kicker_en": "Advanced",
+   "title": "تراكب وتمرير وتحريك ذكي",
+   "title_en": "Overlays, scrolling, smart animate",
+   "items": [
+    "تراكب فوق الشاشة",
+    "وتثبيت الترويسة عند التمرير",
+    "وتحريك يتبع العناصر المشتركة"
+   ],
+   "narration": "ثم الميزات التي تصنع الفرق: التراكبات لتركيب إطار فوق آخر، وهي مثالية للنوافذ المنبثقة والقوائم المنسدلة؛ والتمرير بتغليف المحتوى في إطار وضبط ارتفاعه، مع تثبيت الترويسة عند التمرير؛ والتحريك الذكي الذي ينقل العناصر المشتركة بين إطارين إذا سمّيتها تسمية متسقة.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--prototyping-p04",
+   "kicker": "البناء",
+   "kicker_en": "Building",
+   "title": "نموذج كامل خطوة خطوة",
+   "title_en": "A full prototype, step by step",
+   "items": [
+    "صمّم شاشاتك الثلاث",
+    "واربط الأزرار بها",
+    "وأضف تراكبًا وتمريرًا وشارك"
+   ],
+   "narration": "لتطبيق جوال بسيط: صمّم الشاشة الرئيسية وشاشة النتائج وشاشة التفاصيل، ثم اربط زرّ البحث بشاشة النتائج، وأضف تراكبًا لقائمة منسدلة وتمريرًا عموديًا للنتائج. ثم عاين النموذج في عرض التقديم وشاركه مع المستخدمين. وأبقِ إطاراتك وتفاعلاتك مسمّاة بوضوح، فالتعقيد يُدار بالأسماء لا بالذاكرة.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--prototyping-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وضع المطوّر",
+   "title_en": "Dev Mode",
+   "title_px": 88,
+   "byline": "القسم التالي · وضع المطوّر",
+   "url": "/book/kinney/figma/dev-mode/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى وضع المطوّر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

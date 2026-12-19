@@ -1,0 +1,103 @@
+{
+ "id": "kinney/react-performance--measuring-performance-with-real-tools",
+ "book": "kinney",
+ "title": "Measuring Performance (قياس الأداء)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Measuring Performance",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--measuring-performance-with-real-tools.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-measuring-performance-with-real-tools-p01",
+   "kicker": "القاعدة",
+   "kicker_en": "The rule",
+   "title": "بلا قياس لا تحسين",
+   "title_en": "No measurement, no optimisation",
+   "items": [
+    "قد تشعر أن إعادة الهيكلة أسرعت",
+    "لكن المشاعر لا تُنتج برمجيات موثوقة",
+    "فأنت بحاجة إلى بيانات"
+   ],
+   "narration": "تحسين الأداء بلا قياس ليس إلا أمنيات مع خطوات إضافية. قد تشعر أن إعادة هيكلة مكوّن جعلت الأمور أسرع، لكن المشاعر لا تُنتج برمجيات موثوقة. وسواء كنت تتعقّب تصييرًا بطيئًا أو تُثبت أن جولة تحسين كانت تستحق، فأنت بحاجة إلى بيانات من أدوات حقيقية. والقياس هو ما يفرّق بين تحسين وإحساس بالتحسين.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-measuring-performance-with-real-tools-p02",
+   "kicker": "الأداة",
+   "kicker_en": "Tool",
+   "title": "ملف تعريف للتصيير",
+   "title_en": "A profile of the render",
+   "code": "const ExpensiveList = ({ items, filter }) => {\n  // ❌ filtering on every render\n  const filteredItems = items.filter((item) =>\n    item.name.toLowerCase().includes(filter.toLowerCase()),\n  );\n  // ...\n};",
+   "code_caption": "عمل يتكرّر في كل تصيير",
+   "narration": "أداة تحليل التصيير هي المحطة الأولى: تلتقط ملفًا يعرض ما صُيّر وكم أخذ. والمثال يبيّن الحالة النموذجية: فلترة تُعاد في كل تصيير ولو لم يتغيّر شيء. والملف يعرض الزمن لكل مكوّن، فتنتقل من التخمين إلى المعرفة. ومن يبدأ بتعديل الشيفرة قبل فتح الملف يصلح ما لا يضرّ ويترك ما يضرّ.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-measuring-performance-with-real-tools-p03",
+   "kicker": "القراءة",
+   "kicker_en": "Reading",
+   "title": "أشرطة عريضة ومكدّسات عالية",
+   "title_en": "Wide bars and tall stacks",
+   "items": [
+    "الأشرطة العريضة مكوّنات تستغرق وقتًا",
+    "والمكدّسات العالية تسلسلات عميقة",
+    "وإعادة التصيير المتكرّر إشارة ثالثة"
+   ],
+   "narration": "قراءة النتائج تحتاج ثلاث علامات: الأشرطة العريضة تدلّ على مكوّنات تستغرق وقتًا طويلًا في التصيير، والمكدّسات العالية على تسلسلات هرمية عميقة قد تستفيد من التحسين، وإعادة التصيير المتكرّرة على مكوّنات تتحدّث أكثر من اللازم. وكل علامة تعني علاجًا مختلفًا، ولهذا يُقرأ الشكل قبل أن تُقرأ الأرقام.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-measuring-performance-with-real-tools-p04",
+   "kicker": "السبب",
+   "kicker_en": "The cause",
+   "title": "لماذا صُيّر هذا",
+   "title_en": "Why this rendered",
+   "items": [
+    "تغيّر خُطّاف أو تغيّرت خصائص",
+    "أو صُيّر الأب فصُيّر الابن",
+    "أو تغيّرت حالة المكوّن نفسه"
+   ],
+   "narration": "السؤال الأهم عند كل إعادة تصيير: لماذا حدثت؟ والأسباب أربعة: تغيّر خُطّاف داخلي، أو تغيّر خصائص من الأب، أو أن الأب صُيّر فصُيّر ابنه، أو تغيّرت حالة المكوّن نفسه. والتمييز بينها هو ما يحدّد العلاج: خصائص غير مستقرة تحتاج تثبيتًا، وأب يصيّر كل شيء يحتاج تقسيمًا. ومن يعالج بلا معرفة السبب يضيف حفظًا لا يلزم.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-measuring-performance-with-real-tools-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تصحيح مشكلات أداء React",
+   "title_en": "Debugging React Performance Issues",
+   "title_px": 88,
+   "byline": "القسم التالي · تصحيح مشكلات أداء React",
+   "url": "/book/kinney/react-performance/debugging-performance-issues/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى تصحيح مشكلات الأداء، انتقل إلى تصحيح مشكلات أداء React.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

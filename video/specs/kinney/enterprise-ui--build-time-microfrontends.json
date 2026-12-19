@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--build-time-microfrontends",
+ "book": "kinney",
+ "title": "Build-Time Microfrontends (الواجهات المصغّرة وقت البناء)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Build-Time Microfrontends",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--build-time-microfrontends.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-build-time-microfrontends-p01",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "شرائح كحزم لا كخدمات",
+   "title_en": "Slices as packages",
+   "items": [
+    "بدل تحميل شرائح منشورة في وقت التشغيل",
+    "تنشر كل شريحة أو تربطها كحزمة",
+    "وتستوردها القشرة كاعتماد عادي"
+   ],
+   "narration": "الواجهات المصغّرة وقت البناء هي النسخة القائمة على الحزم: بدلًا من تحميل شرائح منشورة باستقلالية في وقت التشغيل، تنشر كل شريحة أو تربطها كحزمة وتدع القشرة تستوردها كاعتمادات عادية أثناء بناء التطبيق. وهذا يبسّط الصورة كثيرًا: لا محمّل وحدات في المتصفح ولا عقود تحميل بين أجزاء تعمل في زمن مختلف.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-build-time-microfrontends-p02",
+   "kicker": "المقايضة",
+   "kicker_en": "The trade-off",
+   "title": "حزمة واحدة وإعادة بناء كاملة",
+   "title_en": "One bundle, a full rebuild",
+   "items": [
+    "تحصل على حزمة واحدة قابلة للنشر",
+    "وتزيل تكرار الاعتمادات الشائعة",
+    "لكن تغيير شريحة يعني إعادة تصريف التطبيق كله"
+   ],
+   "narration": "المقايضة الجوهرية أنك تحصل على حزمة واحدة قابلة للنشر وتستطيع إزالة تكرار الاعتمادات الشائعة، لكن أي تغيير في شريحة واحدة يعني إعادة تصريف التطبيق بأكمله وإصداره. فالاستقلالية هنا استقلالية في الكود لا في النشر: كل فريق يملك حزمته، ومن يملك النشر يملك التطبيق كله، وهذا يغيّر معنى السرعة في الفريق.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-build-time-microfrontends-p03",
+   "kicker": "الشكل",
+   "kicker_en": "Shape",
+   "title": "قشرة وحزم في مستودع واحد",
+   "title_en": "A shell and packages in one repo",
+   "code": "{\n  \"private\": true,\n  \"workspaces\": [\"apps/*\", \"packages/*\"]\n}",
+   "code_caption": "جذر مستودع يعرّف مساحات العمل",
+   "narration": "الشكل مستودع أحادي فيه تطبيق قشرة وحزم تحته: حزمة لتصفّح المطاعم، وحزمة لطلب الطعام، وحزمة للملف الشخصي، وأخرى لنظام التصميم والمصادقة وعميل الواجهة البرمجية. ومساحات العمل تربطها ببعضها فتُستورد كأنها مكتبات منشورة. وهذا يوضّح أين ينتهي فريق وأين يبدأ آخر: الحدّ هو الحزمة.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-build-time-microfrontends-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "Boundary",
+   "title": "حدّ الحزمة هو العقد",
+   "title_en": "The package boundary is the contract",
+   "items": [
+    "ما تصدّره الحزمة هو ما يستطيع غيرها استخدامه",
+    "وما لا تصدّره يبقى داخليًّا",
+    "فالعقد مكتوب في ملف الحزمة لا في وثيقة"
+   ],
+   "narration": "حدّ الحزمة هو العقد: ما تصدّره الحزمة هو ما يستطيع غيرها استخدامه، وما لا تصدّره يبقى داخليًّا. وهذا يعني أن العقد مكتوب في ملف الحزمة لا في وثيقة تُنسى، وأن كسر العقد يظهر عند البناء لا عند المستخدم. وقوة النمط هذه تحديدًا: تغيير داخلي محمي، وتغيير في التصدير مرئي فورًا لمن يعتمد عليه.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-build-time-microfrontends-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 2: التركيب وقت البناء",
+   "title_en": "Exercise 2: Build-Time Composition",
+   "title_px": 88,
+   "byline": "القسم التالي · التمرين 2: التركيب وقت البناء",
+   "url": "/book/kinney/enterprise-ui/build-time-composition-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تمرين على التركيب وقت البناء: التمرين 2: التركيب وقت البناء.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

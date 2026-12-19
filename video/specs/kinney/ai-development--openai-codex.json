@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development--openai-codex",
+ "book": "kinney",
+ "title": "OpenAI Codex (OpenAI Codex: وكيل البرمجة)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "OpenAI Codex",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--openai-codex.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-openai-codex-p01",
+   "kicker": "الهوية",
+   "kicker_en": "Identity",
+   "title": "وكيل هندسة برمجيات",
+   "title_en": "A software engineering agent",
+   "items": [
+    "يحوّل اللغة العادية إلى شيفرة",
+    "ويعمل مساعدًا للمبرمج لا بديلًا عنه",
+    "ويتناول الأجزاء الروتينية المرهقة"
+   ],
+   "narration": "كيل هندسة برمجيات سحابي يحوّل اللغة العادية إلى شيفرة، ويعمل مساعدًا للمبرمج لا بديلًا عنه، ويتناول الأجزاء الروتينية والمرهقة من هندسة البرمجيات كي يبقى للمطوّر التفكير الرفيع المستوى. ويُعرَّف في هذه الدورة بوصفه وكيلًا مستقلًّا يستطيع العمل إلى جانب الفريق على مدار الساعة.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-openai-codex-p02",
+   "kicker": "الاسم",
+   "kicker_en": "The name",
+   "title": "اسم تجاوزه الزمن",
+   "title_en": "A name that dates the page",
+   "items": [
+    "الصفحة تحتفظ باسم المنتج القديم",
+    "لأنه يطابق تسجيلات الدورة",
+    "والتنفيذ اليوم يستبدله بعائلة نماذج حالية"
+   ],
+   "narration": "تحتفظ هذه الصفحة باسم المنتج القديم لأنه يطابق تسجيلات الدورة، لكن هذا الاسم لم يعد مستخدمًا اليوم. وعند التنفيذ تستبدل به النموذج الحالي الذي تفضّله، من غير أن يتغيّر سير العمل العام: اربط المستودع، واكتب المهام، وشغّل الاختبارات، وأنتج رقعًا وطلبات سحب قابلة للتحقق.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-openai-codex-p03",
+   "kicker": "القدرات",
+   "kicker_en": "Capabilities",
+   "title": "ما يُسند إليه",
+   "title_en": "What it is good for",
+   "items": [
+    "كتابة ميزة جديدة وإصلاح خطأ",
+    "والإجابة عن سؤال في قاعدة شيفرة",
+    "وتشغيل الفحص والاختبارات وإدارة سير عمل Git"
+   ],
+   "narration": "يُسند إليه طائفة واسعة من المهام: كتابة ميزات جديدة، والإجابة عن أسئلة معقّدة حول قاعدة شيفرة، وتحديد الأخطاء وإصلاحها، وصياغة طلبات سحب تلقائيًا، والتنقّل في الشيفرة لاقتراح تحسينات، وتشغيل الفحص والاختبارات، وشرح بنية الشيفرة العامة، وتوليد اقتراحات تنفيذ متعدّدة للمهمة الواحدة، وإدارة سير عمل Git بما فيه حل تعارضات الدمج.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-openai-codex-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "الاسم القديم لا يغيّر السؤال",
+   "title_en": "The old name changes nothing that matters",
+   "items": [
+    "ما يهمّ هو ما تفعله الأدوات بالمستودع",
+    "فاربط المستودع واكتب المهمة",
+    "وشغّل الاختبارات قبل أن تقبل النتيجة"
+   ],
+   "narration": "الخلاصة العملية أن الاسم القديم لا يغيّر السؤال الذي يهمّ: ما الذي تفعله هذه الأداة بمستودعك، وما دليلك على أنها فعلته صحيحًا. فمهما كان النموذج الذي تختاره، يبقى سير العمل هو هو: اربط المستودع، واكتب المهمة، وشغّل الاختبارات، وراجع الرقعة قبل أن تقبلها.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-openai-codex-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تهيئة بيئة Cursor",
+   "title_en": "Cursor Environment Configuration",
+   "title_px": 88,
+   "byline": "القسم التالي · تهيئة بيئة Cursor",
+   "url": "/book/kinney/ai-development/cursor-environment-configuration/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بيئة يشغّل فيها وكيل السحابة عمله: تهيئة بيئة Cursor.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

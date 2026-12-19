@@ -1,0 +1,90 @@
+{
+ "id": "kinney/testing--vitests-hooks-exercise",
+ "book": "kinney",
+ "title": "Exercise (تمرين)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--vitests-hooks-exercise.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--vitests-hooks-exercise-p01",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "خطّاف لشخصية جديدة",
+   "title_en": "A hook for a fresh character",
+   "items": [
+    "خذ اختبارات الصنف السابقة",
+    "وأنشئ نسخة في كل مرة",
+    "بخطّاف واحد"
+   ],
+   "narration": "التمرين أن تأخذ اختبارات الصنف من الحل السابق وتستخدم خطّافًا لإنشاء نسخة جديدة قبل كل اختبار. والفكرة أن تخرج التهيئة من كل اختبار إلى موضع واحد، فتصير الاختبارات أقصر وأوضح.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--vitests-hooks-exercise-p02",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "متغيّر خارجي وخطّاف",
+   "title_en": "An outer variable and a hook",
+   "items": [
+    "عرّف المتغيّر خارجًا",
+    "وامتلئه في الخطّاف",
+    "فيكون جاهزًا في كل اختبار"
+   ],
+   "narration": "الشكل أن تعرّف المتغيّر خارج الاختبارات ثم تملأه في الخطّاف، فيجد كل اختبار نسخته جاهزة. وهذا النمط الصغير يتكرّر في كل مشروع، وهو أول ما يُطلب منك حين تنتقل من اختبار واحد إلى ملف كامل.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--vitests-hooks-exercise-p03",
+   "kicker": "المكسب",
+   "kicker_en": "The payoff",
+   "title": "عزل بلا تكرار",
+   "title_en": "Isolation without repetition",
+   "items": [
+    "كل اختبار يبدأ نظيفًا",
+    "والتهيئة مكتوبة مرة",
+    "فلا يتسرّب تعديل"
+   ],
+   "narration": "المكسب أن اختبارك يبدأ نظيفًا في كل مرة، والتهيئة مكتوبة مرة واحدة. وبهذا لا يتسرّب تعديل من اختبار إلى آخر، وهو ما يظهر عادةً كاختبار ينجح وحده ويفشل حين تُشغّل الملف كله.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--vitests-hooks-exercise-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "القسم التالي · الحل",
+   "url": "/book/kinney/testing/vitest-hooks-solution/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الحل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

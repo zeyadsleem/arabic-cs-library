@@ -1,0 +1,103 @@
+{
+ "id": "kinney/figma--dev-mode",
+ "book": "kinney",
+ "title": "Dev Mode (وضع المطوّر)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Dev Mode",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--dev-mode.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-dev-mode-p01",
+   "kicker": "الغرض",
+   "kicker_en": "Purpose",
+   "title": "جسر بين التصميم والتنفيذ",
+   "title_en": "A bridge between design and build",
+   "items": [
+    "قياسات وأكواد ألوان وخصائص خطوط",
+    "ومقتطفات شيفرة لكل منصة",
+    "لتقليل التواصل ذهابًا وإيابًا"
+   ],
+   "narration": "وضع المطوّر عرض متخصّص داخل الأداة صُمّم للمطوّرين: يعطيهم قياسات وأكواد ألوان وخصائص خطوط ومقتطفات شيفرة. والغرض المعلن أن يفهم المطوّر التصميم كما قُصد، فيقلّ التواصل ذهابًا وإيابًا، ويأتي المنتج النهائي مطابقًا. وهو متاح فقط في الحسابات المدفوعة، وهذه أول حقيقة تحدد من يستخدمه.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-dev-mode-p02",
+   "kicker": "الوصول",
+   "kicker_en": "Access",
+   "title": "اختصار لوحة مفاتيح",
+   "title_en": "A keyboard shortcut",
+   "code": "// toggle Dev Mode from the toolbar\n// or use the keyboard shortcut for your platform",
+   "code_caption": "شريط الأدوات أو الاختصار",
+   "narration": "الوصول إلى الوضع من شريط الأدوات أو باختصار لوحة مفاتيح، ثم تظهر أدوات الفحص والقياس مكان أدوات التصميم. والفكرة العملية أن تبقى في الملف نفسه: لا تُصدَّر صورة ولا يُطلب من المصمّم شرح، بل تُقرأ القيم من التصميم مباشرة. وهذا ما يقلّل الاختلاف الذي ينشأ عادة بين ما رُسم وما بُني.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-dev-mode-p03",
+   "kicker": "المزايا",
+   "kicker_en": "Advantages",
+   "title": "أربعة ما يربحه المطوّر",
+   "title_en": "Four things the developer gains",
+   "items": [
+    "مقتطفات شيفرة لثلاث منصات",
+    "وتصدير أصول بصيغ ودقّات",
+    "وقياسات دقيقة ومعلومات أنماط"
+   ],
+   "narration": "المزايا أربع: مقتطفات شيفرة تُولَّد تلقائيًا لأنماط المنصات المختلفة، وتصدير أصول مباشرة من الملف بصيغ ودقّات متعددة، وقياسات دقيقة للتباعد والتخطيط، ومعلومات أنماط للخطوط والألوان والتأثيرات. وواحدة من هذه وحدها لا تكفي: القياس بلا نمط يبني أرقامًا صحيحة بمعنى خاطئ، والنمط بلا قياس يُنتج شكلًا قريبًا لا مطابقًا.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-dev-mode-p04",
+   "kicker": "الأدوات",
+   "kicker_en": "Tools",
+   "title": "افحص ثم قِس",
+   "title_en": "Inspect, then measure",
+   "items": [
+    "أداة الفحص تنقر على العنصر وتقرأه",
+    "وأداة القياس تقيس المسافات",
+    "وبينهما يتحوّل التصميم إلى أرقام"
+   ],
+   "narration": "في شريط الأدوات أداة فحص تنقر بها على العنصر الذي تحاول تنفيذه فتقرأ خصائصه، وأداة قياس تقيس المسافات بين العناصر. والاستخدام العملي أن تبدأ بالفحص لفهم بنية العنصر، ثم تقيس ما بين العناصر، فتنتقل من شكل تراه إلى أرقام تنفّذها. وهذا الترتيب يوفّر وقتًا أطول مما يبدو: الفحص أولًا يمنع قياس الشيء الخطأ بدقة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-dev-mode-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نشر المكتبات",
+   "title_en": "Publishing Libraries",
+   "title_px": 88,
+   "byline": "القسم التالي · نشر المكتبات",
+   "url": "/book/kinney/figma/publishing-figma-libraries/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتعامل مع المكتبات ونشرها، انتقل إلى نشر المكتبات.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

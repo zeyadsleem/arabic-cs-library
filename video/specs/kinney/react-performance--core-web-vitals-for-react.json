@@ -1,0 +1,103 @@
+{
+ "id": "kinney/react-performance--core-web-vitals-for-react",
+ "book": "kinney",
+ "title": "Core Web Vitals for React (مؤشرات الويب الأساسية لـ React)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Core Web Vitals for React",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--core-web-vitals-for-react.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-core-web-vitals-for-react-p01",
+   "kicker": "المعنى",
+   "kicker_en": "The meaning",
+   "title": "قياس لإحباط المستخدم",
+   "title_en": "A measure of real frustration",
+   "items": [
+    "ليست عامل ترتيب فقط",
+    "أربع ثوانٍ لأكبر رسم تعني شاشة فارغة",
+    "وثلاث مئة ملّي ثانية للنقر تعني أزرارًا معطّلة"
+   ],
+   "narration": "هذه المؤشرات ليست عامل ترتيب بحث فقط، بل مقياس لإحباط المستخدمين الحقيقي: أربع ثوانٍ حتى أكبر رسم محتوى تعني أن المستخدم يحدّق في شاشة فارغة، وتأخّر في أول إدخال بثلاث مئة ملّي ثانية يعني أن النقرات تبدو معطّلة، وإزاحة تخطيط ربعًا تعني أن المحتوى يتقافز. والأرقام هي التجربة نفسها لا وصفًا لها.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-core-web-vitals-for-react-p02",
+   "kicker": "العتبات",
+   "kicker_en": "Thresholds",
+   "title": "ثلاثة مقاييس بحدودها",
+   "title_en": "Three metrics and their bounds",
+   "code": "const goodScores = {\n  largestContentfulPaint: 2500, // ≤ 2.5s\n  interactionToNextPaint: 200,  // ≤ 200ms\n  cumulativeLayoutShift: 0.1,   // ≤ 0.1\n};",
+   "code_caption": "حدود الجيد لكل مقياس",
+   "narration": "المقاييس ثلاثة: سرعة أكبر رسم محتوى، وتفاعل المستخدم، واستقرار التخطيط. والعتبات معروفة: ثانيتان ونصف للرسم، ومئتا ملّي ثانية للتفاعل، وعُشر للإزاحة. وهذه الحدود تفصل الجيد عن الذي يحتاج عملًا. والقاعدة أن تختار مقياسًا وتحسّنه حتى يعبر الحدّ، لا أن تحسّن الثلاثة قليلًا في الوقت نفسه.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-core-web-vitals-for-react-p03",
+   "kicker": "القياس",
+   "kicker_en": "Measuring",
+   "title": "من مستخدمين حقيقيين",
+   "title_en": "From real users",
+   "items": [
+    "اقرأ المؤشرات من مستخدمين حقيقيين",
+    "لا من جهازك السريع",
+    "فالاختلاف في الشبكة والأجهزة"
+   ],
+   "narration": "المؤشرات تُقاس من مستخدمين حقيقيين، لأن جهازك وشبكتك ليسا ما يعيشه غيرك. والقياس الحقيقي يظهر الفرق بين جهاز قوي على شبكة سريعة وجهاز متوسط على شبكة ضعيفة. والنتيجة أن تحسّن ما يظهر في القياس لا ما تخمّنه. وأدوات القياس في التطوير تفيد في تحديد العنصر المسؤول، لا في الحكم على التجربة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-core-web-vitals-for-react-p04",
+   "kicker": "العنصر",
+   "kicker_en": "The element",
+   "title": "اعرف ما هو أكبر رسم",
+   "title_en": "Know what the largest paint is",
+   "items": [
+    "حدّد العنصر الذي يُقاس",
+    "فالتحسين يبدأ من معرفته",
+    "وغالبًا صورة أو نص رئيسي"
+   ],
+   "narration": "الخطوة العملية الأولى أن تعرف أي عنصر هو أكبر رسم محتوى في صفحتك: غالبًا صورة رئيسية أو كتلة نص كبيرة. فتحسينه يبدأ من معرفته، وإلا عملت على أشياء ثانوية. ولهذا تُستخدم مراقبة في التطوير تحدّد العنصر نفسه، لا الرقم فقط. ومعرفة العنصر تحوّل الرقم إلى مهمة محدّدة: صورة تحتاج تحميلًا أسرع، أو نص يحتاج خطًّا لا يحجب العرض.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-core-web-vitals-for-react-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إبقاء الحالة قريبة من موضع استخدامها",
+   "title_en": "Colocation of State",
+   "title_px": 88,
+   "byline": "القسم التالي · إبقاء الحالة قريبة من موضع استخدامها",
+   "url": "/book/kinney/react-performance/colocation-of-state/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى إبقاء الحالة قريبة من موضع استخدامها، انتقل إلى إبقاء الحالة قريبة من موضع استخدامها.",
+   "reveal_at": "auto",
+   "duration": 9.5
+  }
+ ]
+}

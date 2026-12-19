@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-performance--inp-production-monitoring",
+ "book": "kinney",
+ "title": "INP Production Monitoring (مراقبة INP في الإنتاج)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "INP Production Monitoring",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--inp-production-monitoring.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-inp-production-monitoring-p01",
+   "kicker": "المفاجأة",
+   "kicker_en": "The surprise",
+   "title": "ممتاز محليًا وسيئ في الإنتاج",
+   "title_en": "Perfect locally, slow in production",
+   "items": [
+    "درجاتك مثالية في اختباراتك",
+    "ثم يشكو المستخدمون من تأخّر نصف ثانية",
+    "لأن أجهزتهم وشبكاتهم ليست جهازك"
+   ],
+   "narration": "قد تحسّن تطبيقك محليًا وتصل درجاتك إلى الكمال، ثم تنشر فيبدأ المستخدمون يعانون تأخّرات تفاعل نصف ثانية. والسبب أن المستخدمين الحقيقيين لديهم أجهزتهم وظروف شبكتهم وأنماط استخدامهم التي لم تلتقطها اختباراتك. ولهذا تصير المراقبة في الإنتاج ضرورة لا اختيارًا: بدونها تحسّن على غير هدى.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-inp-production-monitoring-p02",
+   "kicker": "الجمع",
+   "kicker_en": "Collecting",
+   "title": "اجمع مع السياق",
+   "title_en": "Collect with context",
+   "code": "import { onINP, INPMetric, INPAttribution } from 'web-vitals';\n\nclass INPCollector {\n  private metrics: INPMetric[] = [];\n  private attributions = new Map<string, INPAttribution>();\n  private userContext: UserContext;\n  private sessionId: string;\n  // ...\n}",
+   "code_caption": "قياس ومصدر وسياق مستخدم",
+   "narration": "نظام المراقبة يجمع القياس مع سببه وسياقه: القيمة نفسها، وإسنادها إلى العنصر أو المهمة التي سبّبتها، وسياق المستخدم ومعرّف الجلسة. فبدون الإسناد تعرف أن هناك بطئًا ولا تعرف أين. ومعرّف الجلسة يسمح بتجميع القياسات في قصة واحدة، وسياق المستخدم يفسّر الفروق بين جهاز وآخر.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-inp-production-monitoring-p03",
+   "kicker": "المكوّن",
+   "kicker_en": "Component",
+   "title": "تتبّع عند مستوى المكوّن",
+   "title_en": "Tracking at the component level",
+   "code": "function withINPTracking<P extends object>(\n  Component: React.ComponentType<P>,\n  componentName: string\n) {\n  return React.forwardRef<any, P>((props, ref) => {\n    const interactionRef = useRef<Map<string, number>>(new Map());\n    // measure after paint\n  });\n}",
+   "code_caption": "تفاعل يُقاس داخل المكوّن",
+   "narration": "التتبّع على مستوى المكوّن يربط التأخّر بمكانه: غلاف حول المكوّن يسجّل وقت بدء التفاعل ثم يقيس بعد الرسم. فتعرف أي مكوّن يتأخّر، لا الصفحة كلها. وهذا هو ما يحوّل رقمًا عامًّا إلى مهمة: مكوّن بعينه يحتاج عملًا، ويمكن قياس أثر التعديل عليه وحده. والقياس بعد الرسم مهم لأن التأخّر قد يقع في الانتظار لا في الحساب.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-inp-production-monitoring-p04",
+   "kicker": "الإسناد",
+   "kicker_en": "Attribution",
+   "title": "اربط الرقم بالفعل",
+   "title_en": "Tie the number to the action",
+   "items": [
+    "أي إجراء سبّب البطء",
+    "وأي مسار يحمله",
+    "فالرقم وحده لا يكفي"
+   ],
+   "narration": "نظام الإسناد يربط الرقم بالفعل: يسجّل الإجراءات التي يقوم بها المستخدم ويربطها بمداخل الأداء، ثم ينظّف القديم منها. فتعرف أن البطء يقع عند فتح قائمة لا عند الكتابة في حقل. والتحليل بحسب المسار يضيف طبقة أخرى: أي شاشة تحمل المشكلة. وبهذين المستويين يصير لديك سؤال محدّد بدل شكوى عامة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-inp-production-monitoring-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كشف تسرّبات الذاكرة في تطبيقات React",
+   "title_en": "Memory Leak Detection in React Applications",
+   "title_px": 88,
+   "byline": "القسم التالي · كشف تسرّبات الذاكرة في تطبيقات React",
+   "url": "/book/kinney/react-performance/memory-leak-detection/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى كشف تسرّبات الذاكرة، انتقل إلى كشف تسرّبات الذاكرة في تطبيقات React.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

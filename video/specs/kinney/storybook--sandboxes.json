@@ -1,0 +1,103 @@
+{
+ "id": "kinney/storybook--sandboxes",
+ "book": "kinney",
+ "title": "Storybook Sandboxes (بيئات Storybook المعزولة)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Storybook Sandboxes",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--sandboxes.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-sandboxes-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "بيئة مهيّأة مسبقًا",
+   "title_en": "An environment already set up",
+   "items": [
+    "بيئة معزولة تُهيّأ بأمر واحد",
+    "بلا تثبيت داخل مشروعك",
+    "وبلا مشروع جديد لهذا الغرض"
+   ],
+   "narration": "الأداة تتيح إعداد بيئات معزولة مهيّأة مسبقًا، وهذا مفيد إن أردت تجربة شيء فحسب. فأنت لا تحتاج أن تثبّت الأداة داخل مشروعك الحالي، ولا أن تُنشئ مشروعًا جديدًا كاملًا فقط لتثبيتها. والقاعدة أن تُقرأ البيئة المعزولة كمختبر لا كبداية مشروع، لأنها للاستكشاف لا للبناء. وهذا يوفّر الوقت الذي يضيع في التهيئة. والفرق بين الغرضين هو ما يحسم متى تستخدمها.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-sandboxes-p02",
+   "kicker": "الأمر",
+   "kicker_en": "The command",
+   "title": "سطر واحد",
+   "title_en": "One line",
+   "code": "npx storybook@latest sandbox",
+   "code_caption": "اختيار البيئة من قائمة",
+   "narration": "الأمر يُنشئ بيئة معزولة بلا إعداد يدوي. وهو يقدّم قائمة بما هو متاح، فتختار ما يناسب تجربتك. والقاعدة أن تُجرَّب في بيئة معزولة أولًا حين تكون الفكرة غير واضحة، لأن تكلفة التجربة هناك صفر على مشروعك. والبيئة تُنشأ في مكان منفصل فلا تمسّ شيفرتك. وهذا يجعل الخطأ رخيصًا. والرخيص هنا يعني أنك تجرّب أكثر.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-sandboxes-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "When to use it",
+   "title": "ورشة أو مثال سريع",
+   "title_en": "A workshop or a quick example",
+   "items": [
+    "لورشة تحتاج مثالًا جاهزًا",
+    "أو لمقارنة إصدار أو إطار",
+    "أو لتجربة فكرة قبل تثبيتها"
+   ],
+   "narration": "الاستخدامات التي تبرّرها: ورشة عمل تحتاج مثالًا سريعًا بلا وقت تهيئة، أو مقارنة بين إصدارين أو إطارين، أو تجربة فكرة قبل أن تُثبَّت في مشروع حقيقي. والقاعدة أن تُختار حين يكون الهدف الفهم لا البناء. وفي غير ذلك يبقى المشروع نفسه أنسب، لأن البيئة المعزولة لا تعرف شيفرتك ولا قيودك. والخبرة التي تُكتسب فيها لا تنتقل تلقائيًا. والفرق في السياق مهم.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-sandboxes-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "ليست مشروعك",
+   "title_en": "Not your project",
+   "items": [
+    "لا تعرف بنية مشروعك ولا قواعده",
+    "ولا تعطي إجابة عن أداء مشروعك",
+    "فالتجربة فيها لا تُغني عن الاختبار فيه"
+   ],
+   "narration": "البيئة المعزولة لا تعرف بنية مشروعك ولا قواعده، ولا تعطي إجابة عن أداء شيفرتك. فما ينجح فيها قد يتعثّر عندك لسبب في تهيئتك. والقاعدة أن تُستخدم للفهم ثم يُختبر الشيء في مشروعك قبل الاعتماد عليه. والانتقال من بيئة معزولة إلى مشروع حقيقي خطوة لا تُتجاوز. وهذا يحمي من ثقة مبنية على مثال. والخبرة تنتقل، والكود لا.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-sandboxes-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كيف تكتب قصة",
+   "title_en": "How to Write a Story",
+   "title_px": 88,
+   "byline": "القسم التالي · كيف تكتب قصة",
+   "url": "/book/kinney/storybook/writing-stories/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي كيف تكتب قصة: كيف تكتب قصة.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/storybook--play-functions",
+ "book": "kinney",
+ "title": "Play Functions (دوال التشغيل)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--play-functions.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--play-functions-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "قصص لا تختبر نفسها",
+   "title_en": "Stories that do not check themselves",
+   "items": [
+    "حالة في كل قصة",
+    "وتفتحها بالعين",
+    "فلا تحرس من انحدار"
+   ],
+   "narration": "مكوّن منطقة النص يعرض عدد الأحرف حين تمرّر حدًّا أقصى، ويغيّر تنسيقه حين يتجاوزه المستخدم. وتستطيع أن تغشّ فتصنع قصة لكل حالة، لكن العيب أن عليك أن تنظر إلى القصة في كل مرة تعدّل المكوّن، ولا شيء يحرسك إن نسيت.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--play-functions-p02",
+   "kicker": "الدالة",
+   "kicker_en": "The function",
+   "title": "حاكِ تفاعل مستخدم",
+   "title_en": "Simulate a user",
+   "items": [
+    "دالة في القصة",
+    "تكتب وتقرأ الناتج",
+    "وتفشل إن اختلف"
+   ],
+   "narration": "بدلًا من ذلك تستخدم دالة تشغيل تحاكي تفاعل مستخدم: تجد مربع النص بالدور، وتكتب فيه، ثم تقرأ العدّاد وتتوقّع أن يطابق طول ما كتبت. فالقصة تصير اختبارًا يعمل كلما فُتحت، لا صورة تحتاج عينًا.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--play-functions-p03",
+   "kicker": "الوسائط",
+   "kicker_en": "The args",
+   "title": "ولك وصول إلى الوسائط",
+   "title_en": "Args are in reach",
+   "items": [
+    "اقرأ الوسائط في الدالة",
+    "فاختبر حدًّا أقصى",
+    "دون تكرار الرقم"
+   ],
+   "narration": "الأهم أن لك وصولًا إلى الوسائط داخل الدالة، فتقرأ الحد الأقصى الذي مرّرته بدلًا من كتابته مرة ثانية في الاختبار. وبهذا تكتب حالة تجاوز الطول مرة واحدة، وتظل صحيحة إن غيّرت الرقم في القصة.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--play-functions-p04",
+   "kicker": "القيمة",
+   "kicker_en": "The value",
+   "title": "قصة تحرس",
+   "title_en": "A story that guards",
+   "items": [
+    "تعمل بلا تشغيل يدوي",
+    "وتظهر في لوحة النتائج",
+    "فتُمسك الانحدار مبكرًا"
+   ],
+   "narration": "القيمة أن قصصك تصير حارسة: كل قصة تحمل شرطها، وتعمل عند العرض وفي الاختبار الآلي، وتظهر نتيجتها في اللوحة. وهذا ما يجعل تعديلًا في المكوّن يكشف نفسه في القصة التي كان يحميها قبل أن يصل إلى أحد.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--play-functions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار المكوّنات",
+   "title_en": "Testing Components",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار المكوّنات",
+   "url": "/book/kinney/storybook/testing-components-with-storybook/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى اختبار المكوّنات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/tailwind--flexbox-aligning-individual-items",
+ "book": "kinney",
+ "title": "Aligning Individual Items (محاذاة العناصر المفردة)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Aligning Individual Items",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--flexbox-aligning-individual-items.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-flexbox-aligning-individual-items-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "عنصر واحد خارج الصفّ",
+   "title_en": "One item outside the row",
+   "items": [
+    "محاذاة الحاوية تسري على الكل",
+    "ومحاذاة العنصر تتجاوزه لواحد",
+    "فالاستثناء في مكانه"
+   ],
+   "narration": "محاذاة العناصر في الحاوية تسري على كل العناصر الفرعية، لكن محاذاة العنصر المفرد تتجاوزها لعنصر واحد. والقاعدة أن يُستخدم الاستثناء حين يكون لعنصر سبب مختلف عن جيرانه، لأن جعله قاعدة يعني تغيير الحاوية كلها. والاستثناء يبقى مقروءًا في مكانه. والنتيجة صفّ متّسق بعنصر واحد مقصود. والفرق بين الاثنين في النية لا في الشكل. والقراءة توضّح القصد.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-flexbox-aligning-individual-items-p02",
+   "kicker": "الاستثناء",
+   "kicker_en": "The override",
+   "title": "عنصر واحد يخالف",
+   "title_en": "One item disagrees",
+   "code": "<div class=\"flex min-h-[200px] items-center gap-4 p-6\">\n  <div class=\"self-start rounded bg-blue-500 p-4 text-white\">Item 1</div>\n  <div class=\"rounded bg-green-500 p-4 text-white\">Item 2</div>\n  <div class=\"rounded bg-purple-500 p-4 text-white\">Item 3</div>\n</div>",
+   "code_caption": "الحاوية توسّط والعنصر يبدأ",
+   "narration": "الحاوية توسّط كل العناصر، والعنصر الأول يحمل أداة محاذاة ذاتية تجعله يبدأ من أعلى المحور العرضي. والقاعدة أن تُكتب الأداة على العنصر لا على الحاوية، لأنها استثناء له وحده. والباقي يرث من الحاوية. والنتيجة صفّ فيه استثناء واحد واضح. والتسمية في الشيفرة تُظهر من يخالف. والتعديل اللاحق يصير في سطر واحد. والوضوح يمنع الحيرة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-flexbox-aligning-individual-items-p03",
+   "kicker": "القيم",
+   "kicker_en": "The values",
+   "title": "بداية ونهاية ووسط وتمدّد",
+   "title_en": "Start, end, center, stretch",
+   "items": [
+    "البداية والنهاية والوسط معروفة",
+    "والتمدّد يملأ المحور العرضي",
+    "وخطّ الأساس يحاذي النصوص"
+   ],
+   "narration": "القيم المتاحة تغطّي الحالات الشائعة: البداية والنهاية والوسط، والتمدّد الذي يملأ المحور العرضي متجاهلًا أبعاد العنصر، وخطّ الأساس الذي يحاذي النصوص على أساسها لا على صندوقها. والقاعدة أن يُستخدم خطّ الأساس حين تختلف أحجام الخطوط، لأن المحاذاة على الصناديق تبدو مائلة. والتمدّد يفيد في الأعمدة المتساوية. والاختيار يتبع المحتوى. والنتيجة صفّ يبدو مستويًا فعلًا.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-flexbox-aligning-individual-items-p04",
+   "kicker": "الحالات الآمنة",
+   "kicker_en": "The safe variants",
+   "title": "حين يتجاوز المحتوى",
+   "title_en": "When the content overflows",
+   "items": [
+    "بعض القيم تنزلق خارج الحاوية",
+    "والصيغة الآمنة تعود إلى البداية",
+    "فتُقرأ بدل أن تُقطع"
+   ],
+   "narration": "بعض القيم تضع العنصر في نهاية المحور، وإن تجاوز المحتوى الحدّ انزلق خارج الحاوية فصعب قراءته. والصيغة الآمنة تحاذي إلى النهاية وتعود إلى البداية عند التجاوز. والقاعدة أن تُستخدم الصيغة الآمنة في المحتوى المتغيّر الطول، لأن النصّ الطويل يظهر في لغات واتجاهات مختلفة. والفرق لا يُرى في الحالة العادية. ويظهر عند أول نصّ طويل. والاختيار هنا احتياط رخيص.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-flexbox-aligning-individual-items-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التخطيطات متعددة الاتجاهات",
+   "title_en": "Multi-Directional Layouts",
+   "title_px": 88,
+   "byline": "القسم التالي · التخطيطات متعددة الاتجاهات",
+   "url": "/book/kinney/tailwind/flexbox-multi-directional-layouts/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التخطيطات متعددة الاتجاهات: التخطيطات متعددة الاتجاهات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

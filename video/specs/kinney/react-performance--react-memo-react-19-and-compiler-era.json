@@ -1,0 +1,113 @@
+{
+ "id": "kinney/react-performance--react-memo-react-19-and-compiler-era",
+ "book": "kinney",
+ "title": "React.memo (React.memo في عصر React 19 والمُصرّف)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "React.memo",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--react-memo-react-19-and-compiler-era.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-react-memo-react-19-and-compiler-era-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "هل صار عتيقًا؟",
+   "title_en": "Is it obsolete now?",
+   "items": [
+    "المصرّف يتولّى كثيرًا من الحفظ اليدوي",
+    "لكن فهم متى تستخدمه يبقى جوهريًا",
+    "فهو لم يمت بل تغيّر موضعه"
+   ],
+   "narration": "مع المصرّف المتاح للعموم يتولّى كثيرًا من الحالات التي كانت تتطلّب حفظًا يدويًا. والسؤال المنطقي: هل صار هذا الغلاف عتيقًا؟ الجواب ليس تمامًا. ففهم متى وكيف يُستخدم بفعالية يبقى جوهريًا لبناء تطبيقات سريعة. والأدق أن موضعه تغيّر: من قاعدة عامة إلى استثناء معلَّل.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-react-memo-react-19-and-compiler-era-p02",
+   "kicker": "الأساس",
+   "kicker_en": "Basics",
+   "title": "غلاف يمنع إعادة التصيير",
+   "title_en": "A wrapper that skips rendering",
+   "code": "const ExpensiveComponent = React.memo(({ data, onUpdate }) => {\n  return (\n    <div>\n      {data.map((item) => (\n        <Item key={item.id} {...item} />\n      ))}\n    </div>\n  );\n});",
+   "code_caption": "مكوّن ثقيل يُغلَّف مرة",
+   "narration": "الاستخدام الأساسي أن تغلّف مكوّنًا ليُعاد تصييره فقط عند تغيّر خصائصه بمقارنة سطحية. والغلاف لا يجعل المكوّن أسرع في نفسه، بل يمنع إعادة تصييره حين لا داعي. وهذا يفسّر شرطه: مكوّن رخيص التصيير لا يكسب شيئًا، ومكوّن تتغيّر خصائصه في كل مرة لا يمنع شيئًا. والفائدة تقع بين الحالتين.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-react-memo-react-19-and-compiler-era-p03",
+   "kicker": "العصر",
+   "kicker_en": "The era",
+   "title": "ما صار تلقائيًا",
+   "title_en": "What became automatic",
+   "code": "// before: wrap it yourself\n// after: the compiler handles it",
+   "code_caption": "الغلاف اليدوي صار زائدًا",
+   "narration": "في عصر المصرّف صار هذا الغلاف زائدًا في حالات كثيرة: مكوّن بسيط تتغيّر خصائصه أحيانًا يحسّنه المصرّف تلقائيًا. والقاعدة أن تعرف ما صار مجانيًا: الغلاف اليدوي في موضع يعالجه المصرّف يضيف تعقيدًا بلا مكسب. ولهذا يُنظَّف القديم، ويُترك الجديد بلا زينة حتى يثبت القياس حاجة.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-react-memo-react-19-and-compiler-era-p04",
+   "kicker": "التساوي",
+   "kicker_en": "Equality",
+   "title": "مقارنة تحدّد ما يهمّ",
+   "title_en": "A comparison that says what matters",
+   "code": "const OptimizedChart = React.memo(ExpensiveChart, (prevProps, nextProps) => {\n  return prevProps.data === nextProps.data &&\n    prevProps.config === nextProps.config;\n});",
+   "code_caption": "مقارنة مخصّصة لخصائص محددة",
+   "narration": "المقارنة المخصّصة تُستخدم حين لا تكفي المقارنة السطحية: مكتبة طرف ثالث لا يفهمها المصرّف، أو كائن يتغيّر مرجعه دون أن يتغيّر معناه. فتقارن ما يهمّ فعلًا وتتجاهل الباقي. والخطر أن تكون المقارنة خاطئة: تتجاهل تغييرًا مهمًّا فيتوقّف العرض عن التحديث. ولهذا تُكتب بحذر وتُختبر.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-react-memo-react-19-and-compiler-era-p05",
+   "kicker": "البقاء",
+   "kicker_en": "Still",
+   "title": "أين يبقى مهمًّا",
+   "title_en": "Where it still earns its place",
+   "items": [
+    "مقارنات تساوٍ معقّدة",
+    "وشيفرة طرف ثالث غير محسّنة",
+    "وتحكّم دقيق في التصيير"
+   ],
+   "narration": "يبقى مهمًّا في ثلاثة مواضع: المقارنات المعقّدة حيث لا تكفي المقارنة السطحية، ومكتبات الطرف الثالث التي لم تُحسَّن بالمصرّف، والتحكّم الدقيق في تصيير مكوّن ثقيل بمقارنة مخصّصة. وهذه المواضع يجمعها أن الأداة التلقائية لا تصل إليها. وما عداها يصير استثناءً يحتاج سببًا مكتوبًا، لا قاعدة تُطبَّق في كل ملف.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-react-memo-react-19-and-compiler-era-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام useMemo",
+   "title_en": "useMemo and useCallback",
+   "title_px": 88,
+   "byline": "القسم التالي · استخدام useMemo",
+   "url": "/book/kinney/react-performance/usememo-usecallback-in-react-19/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتفريق بين الغلاف وخطّافات الحفظ، انتقل إلى قسم استخدام useMemo.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

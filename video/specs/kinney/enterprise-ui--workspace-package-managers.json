@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--workspace-package-managers",
+ "book": "kinney",
+ "title": "npm vs pnpm vs Bun: Workspace Package Managers (npm مقابل pnpm مقابل Bun: مديرو حزم مساحات العمل)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "npm vs pnpm vs Bun: Workspace Package Managers",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--workspace-package-managers.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-workspace-package-managers-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "ثلاث أدوات ومشكلة واحدة",
+   "title_en": "Three tools, one problem",
+   "items": [
+    "مستودع واحد وحزم كثيرة ورسم اعتمادات واحد",
+    "والفرق ليس في القدرة على إدارة المساحات",
+    "بل في ما تُحسّنه حين يكبر المستودع والفرق"
+   ],
+   "narration": "الأدوات الثلاث تحلّ المشكلة نفسها: مستودع واحد، وحزم كثيرة، ورسم اعتمادات واحد. والفرق ليس في قدرتها على إدارة مساحات العمل، بل في ما تُحسّنه عندما يكبر المستودع وتكبر الفرق ويبدأ ثمن التكامل المستمر يهمّ. فأيها تختار قرار في الكلفة لا في الميزات.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-workspace-package-managers-p02",
+   "kicker": "الملخّص",
+   "kicker_en": "The summary",
+   "title": "كل واحدة تُحسّن شيئًا",
+   "title_en": "Each one optimises something",
+   "items": [
+    "إحداها تُحسّن التوافق وقلة تغيير العمليات",
+    "وأخرى الصحة والكفاءة على نطاق واسع",
+    "والثالثة السرعة وتجربة موحّدة"
+   ],
+   "narration": "أقصر ملخّص: إحداها تُحسّن التوافق وقلة تغيير العمليات؛ وأخرى تُحسّن الصحة والكفاءة وعمليات المستودعات الأحادية على نطاق واسع؛ والثالثة تُحسّن السرعة وتجربة موحّدة تجمع وقت التشغيل ومدير الحزم. ولا شيء منها مجاني: ما تكسبه في الصرامة تدفعه في الاحتكاك، وما تكسبه في السرعة تدفعه في الاعتماد على أداة واحدة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-workspace-package-managers-p03",
+   "kicker": "الفروق",
+   "kicker_en": "Divergence",
+   "title": "الفرق في الصرامة والربط",
+   "title_en": "The difference is strictness and linking",
+   "code": "// npm and Bun: workspaces in the root package.json\n{ \"private\": true, \"workspaces\": [\"apps/*\", \"packages/*\"] }\n\n# pnpm: pnpm-workspace.yaml\npackages:\n  - 'apps/*'\n  - 'packages/*'",
+   "code_caption": "تعريف مساحة العمل في كل أداة",
+   "narration": "أين تتباعد الأدوات؟ في تعريف مساحة العمل، ونموذج التثبيت والربط، وملف القفل، والصرامة الافتراضية، واستهداف المجموعات الفرعية، وتنسيق السكربتات. وأكثر هذه الفروق أثرًا في اليومي هو الصرامة: الأكثر تسامحًا تسمح بأن يستورد مكوّن حزمة لم يعلنها، والأكثر صرامة ترفض ذلك، فتظهر المشكلة عند البناء لا عند المستخدم.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-workspace-package-managers-p04",
+   "kicker": "العملية",
+   "kicker_en": "Practice",
+   "title": "ثلاث عادات تحمي الفريق",
+   "title_en": "Three habits that protect the team",
+   "items": [
+    "ثبّت إصدارات سلسلة الأدوات",
+    "وعامل تغييرات ملف القفل كفروق تُراجع",
+    "وافرض التثبيت المجمّد في التكامل"
+   ],
+   "narration": "ثلاث عادات تحمي الفريق بغض النظر عن الأداة: ثبّت إصدارات سلسلة الأدوات حتى لا يختلف سلوك جهازين؛ وعامل تغييرات ملف القفل كفروق تُراجع لا كضجيج؛ وافرض التثبيت المجمّد في التكامل حتى لا يدخل اعتماد لم يُراجع. وأي أداة تختارها، ملف القفل هو ما يجعل البناء حتميًّا، ومن يعبث به يعبث بالحتمية.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-workspace-package-managers-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إدارة الاعتماد في المستودعات الأحادية",
+   "title_en": "Dependency Management in Monorepos",
+   "title_px": 88,
+   "byline": "القسم التالي · إدارة الاعتماد في المستودعات الأحادية",
+   "url": "/book/kinney/enterprise-ui/dependency-management/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إدارة الاعتماد في المستودعات الأحادية: إدارة الاعتماد في المستودعات الأحادية.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

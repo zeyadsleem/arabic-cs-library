@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--cloudwatch-metrics-and-dashboards",
+ "book": "kinney",
+ "title": "Metrics and Dashboards (المقاييس ولوحات المعلومات)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Metrics and Dashboards",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cloudwatch-metrics-and-dashboards.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-metrics-and-dashboards-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "السجل يقول ماذا والمقياس يقول كيف",
+   "title_en": "Logs say what, metrics say how",
+   "items": [
+    "السجلات تخبرك بما حدث",
+    "والمقاييس تخبرك كيف تسير الأمور",
+    "وكل خدمة نشرتها تنشر قياسات منذ أول مرة"
+   ],
+   "narration": "تخبرك السجلات بما حدث، أما المقاييس فتخبرك كيف تسير الأمور. وكل خدمة نشرتها في هذه الدورة تنشر قياسات رقمية على فترات منتظمة: أعداد الاستدعاءات، ومعدّلات الأخطاء، ومئينات زمن الاستجابة، والطلبات المقيّدة. وهذه البيانات تتراكم منذ أن نشرت أول دالة لك، لكنك لم تنظر إليها بعد.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-metrics-and-dashboards-p02",
+   "kicker": "التعريف",
+   "kicker_en": "Definition",
+   "title": "نقطة بيانات لها وقت وقيمة ووحدة",
+   "title_en": "A point with a time, a value, a unit",
+   "items": [
+    "المقياس سلسلة نقاط مرتّبة زمنيًّا",
+    "ولكل نقطة طابع زمني وقيمة ووحدة",
+    "ويمكن تجميعها في متوسطات وقيم عظمى ومئينات"
+   ],
+   "narration": "المقياس سلسلة نقاط بيانات مرتّبة زمنيًّا، ولكل نقطة طابع زمني وقيمة ووحدة. فدالتك تنشر نقطة مدة في كل مرة تعمل فيها، والقيمة هي زمن التنفيذ بالملّي ثانية، وعلى مدى يوم قد يكون لديك آلاف النقاط، ويمكن تجميعها في متوسطات أو قيم عظمى أو مئينات أو مجاميع على أي نافذة زمنية تختارها.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-metrics-and-dashboards-p03",
+   "kicker": "الاستعلام",
+   "kicker_en": "Querying",
+   "title": "مساحة اسم ومقياس وبُعد",
+   "title_en": "Namespace, metric, dimension",
+   "code": "aws cloudwatch get-metric-statistics \\\n  --namespace AWS/Lambda \\\n  --metric-name Errors \\\n  --dimensions Name=FunctionName,Value=my-frontend-app-api \\\n  --start-time $START \\\n  --end-time $(date -u +%Y-%m-%dT%H:%M:%SZ) \\\n  --period 300 --statistics Sum \\\n  --region us-east-1 --output json",
+   "code_caption": "استعلام عن الأخطاء في آخر ساعة",
+   "narration": "تُنظّم المقاييس بثلاثة أشياء: مساحة الأسماء، أي الخدمة التي نشرتها، واسم المقياس، أي ما يُقاس، والأبعاد، أي المورد المحدّد داخل تلك الخدمة. وهذا المزيج يحدّد بشكل فريد سؤالًا مثل كم تستغرق دالتي للتنفيذ. ومن سطر الأوامر تستعلم عن أي مقياس بنافذة زمنية وفترة تجميع وإحصاءة، فترى سلسلة نقاط لا رقمًا واحدًا.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudwatch-metrics-and-dashboards-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "أربعة مقاييس لا كل شيء",
+   "title_en": "Four metrics, not all of them",
+   "items": [
+    "عدد الاستدعاءات وإجمالي الأخطاء",
+    "والمدة بالمتوسط والمئين الخامس والتسعين",
+    "وذروة التزامن"
+   ],
+   "narration": "لست بحاجة إلى مراقبة كل مقياس تنشره الخدمة. فواجهة خلفية لتطبيق أمامي تحتاج أربعة: عدد الاستدعاءات كمجموع لتعرف حجم الحركة، والأخطاء كمجموع لتعرف كم فشل، والمدة بالمتوسط والمئين الخامس والتسعين لتعرف الزمن النموذجي والأسوأ، وذروة التزامن. ثم تبني لوحة تحكم تجمعها في مكان واحد لترى صحة التطبيق بنظرة واحدة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-cloudwatch-metrics-and-dashboards-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الإنذارات والإشعارات باستخدام SNS",
+   "title_en": "Alarms and Notifications with SNS",
+   "title_px": 88,
+   "byline": "القسم التالي · الإنذارات والإشعارات باستخدام SNS",
+   "url": "/book/kinney/aws/cloudwatch-alarms-and-sns/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الإنذارات والإشعارات: الإنذارات والإشعارات باستخدام SNS.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

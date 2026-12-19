@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--gpu-acceleration-patterns",
+ "book": "kinney",
+ "title": "GPU Acceleration Patterns (أنماط تسريع GPU)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--gpu-acceleration-patterns.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--gpu-acceleration-patterns-p01",
+   "kicker": "الفجوة",
+   "kicker_en": "The gap",
+   "title": "قدرة لا تُلمس",
+   "title_en": "Power left unused",
+   "items": [
+    "أجهزة حديثة",
+    "بمعالج رسوميات قوي",
+    "وتطبيقات لا تستخدمه"
+   ],
+   "narration": "تملك الأجهزة الحديثة قدرة معالجة رسوميات لا تلمسها معظم تطبيقات React: تستطيع تصيير ملايين العناصر في الثانية. والفجوة أن تطبيقك يعمل على المعالج الرئيسي وحده، ثم يتعجّب حين يظهر بطء عند الحركة أو التصوّر.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--gpu-acceleration-patterns-p02",
+   "kicker": "المتى",
+   "kicker_en": "When",
+   "title": "عمل متوازٍ لا متسلسل",
+   "title_en": "Parallel, not sequential",
+   "items": [
+    "نفس العمل على بيانات كثيرة",
+    "لا خطوات متتابعة",
+    "فالمعالج الرسومي لذلك"
+   ],
+   "narration": "المعالج الرسومي يتفوّق في العمل المتوازي: نفس العملية على كمية كبيرة من البيانات في وقت واحد. أما الخطوات المتتابعة التي تعتمد كل واحدة على نتيجتها السابقة، فمكانها المعالج الرئيسي، وتحويلها إلى الرسومي يجعلك أبطأ.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--gpu-acceleration-patterns-p03",
+   "kicker": "الطريق",
+   "kicker_en": "The path",
+   "title": "من التحويل إلى الرسم",
+   "title_en": "From transforms to drawing",
+   "items": [
+    "تحويلات بسيطة أولًا",
+    "ثم الحركة المركّبة",
+    "ثم الرسم الكامل"
+   ],
+   "narration": "الطريق يبدأ من الأسهل: تحويلات بسيطة يفعلها المتصفح على الرسومي بلا شيفرة منك، ثم الحركات المركّبة التي تحافظ على الطبقات، ثم الرسم الكامل لمن يحتاج تصوّرًا معقّدًا. والخطأ أن تبدأ من الأخير.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--gpu-acceleration-patterns-p04",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "الطبقات تكلّف",
+   "title_en": "Layers cost memory",
+   "items": [
+    "كل طبقة ذاكرة",
+    "وإنشاء كثير منها يبطئ",
+    "فقِس ما تُسرّع"
+   ],
+   "narration": "الحذر أن تسريع الرسوميات ليس مجانيًا: كل طبقة تكلّف ذاكرة، وكثرتها تبطئ بدلًا من أن تسرّع. فالقاعدة أن تقيس ما تُسرّعه، وأن تحذف ما لم يعد يفيد، وإلا انتهيت بتطبيق أبطأ وأصعب في التصحيح.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--gpu-acceleration-patterns-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "GraphQL وأداء React",
+   "title_en": "GraphQL & React Performance",
+   "title_px": 88,
+   "byline": "القسم التالي · GraphQL وأداء React",
+   "url": "/book/kinney/react-performance/graphql-react-performance/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى GraphQL وأداء React.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

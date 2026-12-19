@@ -1,0 +1,103 @@
+{
+ "id": "kinney/visual-studio-code--vscode-snippet-exercises",
+ "book": "kinney",
+ "title": "Exercises (تمارين)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Exercises",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-snippet-exercises.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-snippet-exercises-p01",
+   "kicker": "الهدف",
+   "kicker_en": "The aim",
+   "title": "مقتطفات تُكتب مرة",
+   "title_en": "Snippets you write once",
+   "items": [
+    "سلسلة تمارين على المقتطفات",
+    "كل واحد يولّد بنية تتكرّر",
+    "والعناصر النائبة للتنقّل"
+   ],
+   "narration": "التمارين سلسلة تبني مهارة واحدة: كتابة مقتطف يولّد بنية تتكرّر في العمل اليومي. وكل تمرين يطلب بادئة تُكتب في المحرّر، وعناصر نائبة لملء الأجزاء، ومواضع توقّف للتنقّل بينها، ووصفًا يظهر في القائمة. والقاعدة أن يُختار ما تكتبه فعلًا، لأن المقتطف الذي لا تستخدمه لا يُتعلَّم. والتمرين على بنية حقيقية يجعل المهارة تثبت. والبادئة القصيرة هي ما يُحفظ في الذاكرة.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-snippet-exercises-p02",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "بنية بأجزاء نائبة",
+   "title_en": "A skeleton with fillable parts",
+   "code": "\"Function Template\": {\n  \"prefix\": \"func\",\n  \"body\": [\n    \"function ${1:functionName}(${2:params}): ${3:returnType} {\",\n    \"  $0\",\n    \"}\"\n  ],\n  \"description\": \"Basic TypeScript function\"\n}",
+   "code_caption": "بادئة وجسم ووصف",
+   "narration": "الشكل واحد في كل التمارين: بادئة تُكتب في المحرّر، وجسم فيه العناصر النائبة بترقيمها، ووصف يظهر في القائمة. والقاعدة أن تُرقَّم العناصر بترتيب الملء، وأن يُوضع الموضع الأخير على الصفر ليكون نهاية التنقّل. والجسم مصفوفة من أسطر، كل سطر كما سيظهر. وهذا الشكل يتكرّر في كل التمارين فتصير المهارة واحدة. والتفاصيل تتغيّر والهيكل لا. وهذا ما يجعل التعلّم ينتقل.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-snippet-exercises-p03",
+   "kicker": "التنويع",
+   "kicker_en": "Variation",
+   "title": "دالة وسهمية وغير متزامنة",
+   "title_en": "Function, arrow, async",
+   "items": [
+    "نفس الهيكل بثلاث صيغ",
+    "والمتغيّر في المواضع والأنواع",
+    "والصيغة تُختار بالبادئة"
+   ],
+   "narration": "التمارين بعد ذلك تنويعات على الشكل نفسه: تعريف دالة، ودالة سهمية، ودالة غير متزامنة بنوع إرجاع داخل وعد. والقاعدة أن تُكتب لكل صيغة بادئة مميّزة، لأن البادئة هي ما تستدعيه من الذاكرة. والفرق بينها في المواضع والأنواع لا في الهيكل. وهذا يجعل الكتابة سريعة بعد التمرين الأول. والتنويع يعلّم أن الهيكل ثابت والمحتوى متغيّر. والتكرار هنا مقصود.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-snippet-exercises-p04",
+   "kicker": "المتقدّم",
+   "kicker_en": "The advanced ones",
+   "title": "تحويلات ومتغيّرات مدمجة",
+   "title_en": "Transformations and built-in variables",
+   "items": [
+    "مقتطف يقرأ اسم الملف والتاريخ",
+    "وآخر يحوّل مدخلًا إلى أحرف كبيرة",
+    "وثالث يغلّف ما أبرزته"
+   ],
+   "narration": "التمارين الأخيرة تستخدم المتغيّرات المدمجة والتحويلات: مقتطف يدرج اسم الملف والتاريخ في ترويسة، وآخر يأخذ كلمة ويُدرج أصلها ونسختها الكبيرة، وثالث يغلّف النصّ المبرز في كتلة معالجة أخطاء. والقاعدة أن يُستخدم المتغيّر المدمج بدل كتابة القيمة، لأن المكتوب يبلى والمشتقّ يبقى. والتحويل يعمل على مدخل. والتغليف يعمل على تحديد. وهذه هي الحدود بين أنواع المقتطفات.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-vscode-snippet-exercises-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العناصر النائبة والمتغيّرات",
+   "title_en": "Placeholders and Variables",
+   "title_px": 88,
+   "byline": "القسم التالي · العناصر النائبة والمتغيّرات",
+   "url": "/book/kinney/visual-studio-code/placeholders-and-variables-in-vscode-snippets/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي العناصر النائبة والمتغيّرات: العناصر النائبة والمتغيّرات.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

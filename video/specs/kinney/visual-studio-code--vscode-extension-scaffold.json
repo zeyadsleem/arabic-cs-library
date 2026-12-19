@@ -1,0 +1,103 @@
+{
+ "id": "kinney/visual-studio-code--vscode-extension-scaffold",
+ "book": "kinney",
+ "title": "Scaffolding an Extension (تهيئة هيكل إضافة)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Scaffolding an Extension",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--vscode-extension-scaffold.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-extension-scaffold-p01",
+   "kicker": "التوليد",
+   "kicker_en": "Generating",
+   "title": "أداتان وأمر",
+   "title_en": "Two tools and a command",
+   "code": "npm install -g yo generator-code\nyo code",
+   "code_caption": "تثبيت ثم تشغيل",
+   "narration": "الهيكل القالبي لإضافة أمر يُنشأ بأداتين: مولّد عامّ ومولّد خاصّ بالمحرّر، ثم تشغيل المولّد. والقاعدة أن يُثبَّت المولّدان أولًا ثم يُشغَّل المولّد وحده، لأن الأمر الأول يُثبت الأداة لا ينشئ مشروعًا. والخطوة الثانية هي التي تسألك وتُنشئ الملفات. والفرق بين الأمرين يربك في البداية. والترتيب هو كل شيء هنا.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-extension-scaffold-p02",
+   "kicker": "الأسئلة",
+   "kicker_en": "The questions",
+   "title": "المولّد يسأل قبل أن يكتب",
+   "title_en": "The generator asks before it writes",
+   "items": [
+    "اسم الإضافة ونوعها",
+    "ولغة الشيفرة وأدوات الحزم",
+    "ثم يبني الملفات على أساسها"
+   ],
+   "narration": "المولّد لا يكتب قبل أن يسأل: اسم الإضافة، ونوعها، ولغة الشيفرة، وأداة الحزم. والقاعدة أن تُقرأ الأسئلة قبل الإجابة، لأن اختيارًا واحدًا يحدّد شكل المشروع كله. والتسمية تظهر في السوق وفي الأوامر. واللغة تحدّد ما ستكتبه لاحقًا. والنتيجة هيكل جاهز للتعديل لا ملف فارغ. وهذا يوفّر ساعة إعداد. والأسئلة هي القرار الحقيقي.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-extension-scaffold-p03",
+   "kicker": "المخرَج",
+   "kicker_en": "The output",
+   "title": "ما تحصل عليه",
+   "title_en": "What you get",
+   "items": [
+    "ملف مدخل وملف حزمة",
+    "ومجلد إعدادات للتطوير",
+    "وسكربت تشغيل وتصحيح"
+   ],
+   "narration": "المخرَج هيكل مكتمل: ملف مدخل فيه الشيفرة، وملف حزمة يعلن الإضافة وأوامرها، ومجلد إعدادات يحوي تهيئة التشغيل، وسكربتات للبناء والتشغيل. والقاعدة أن يُقرأ الهيكل كله قبل التعديل، لأن فهم ما وُلد يوفّر ساعات لاحقًا. والملفات قليلة ومترابطة. والتعديل يبدأ من الأمر المسجّل في ملف المدخل. والهيكل يُظهر العقد بين الإضافة والمحرّر. والقراءة هنا استثمار.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-vscode-extension-scaffold-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "هيكل لا تصميم",
+   "title_en": "A scaffold, not a design",
+   "items": [
+    "يعطيك ما يلزم للتشغيل",
+    "لا ما يلزم لفكرة جيدة",
+    "فالمهمة تبقى عليك"
+   ],
+   "narration": "الهيكل يعطيك ما يلزم لتشغيل إضافة، لا ما يلزم لفكرة جيدة. فالأمر المسجّل فيه نموذجًا يحتاج أن يُستبدل بمنطقك. والقاعدة أن يُحذف ما لا تحتاجه من الهيكل، لأن الشيفرة القالبية المتروكة تُقرأ لاحقًا كأنها مقصودة. والبداية النظيفة تُقصّر المراجعة. والتصميم يبدأ بعد التوليد لا قبله. والهيكل يوفّر الإعداد لا التفكير.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-vscode-extension-scaffold-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء إضافة بسيطة",
+   "title_en": "Building a Simple Extension",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء إضافة بسيطة",
+   "url": "/book/kinney/visual-studio-code/building-a-simple-vscode-extension/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بناء إضافة بسيطة: بناء إضافة بسيطة.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

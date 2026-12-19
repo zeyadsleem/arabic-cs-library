@@ -1,0 +1,100 @@
+{
+ "id": "kinney/tailwind--inert-utility",
+ "book": "kinney",
+ "title": "inert (أداة inert)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "inert",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--inert-utility.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-inert-utility-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "عنصر خارج التفاعل",
+   "title_en": "An element out of play",
+   "items": [
+    "خاصية تجعل العنصر وفروعه غير تفاعلية",
+    "لأنه خارج الشاشة أو معطّل",
+    "والتنسيق يتبع الحالة"
+   ],
+   "narration": "التواصل الواضح عن حالة العنصر وتفاعليته مهمّ لمن يستخدم لوحة المفاتيح والتقنيات المساعدة. وخاصية جعل العنصر غير تفاعلي تضع العنصر وفروعه في تلك الحالة، ربما لأنه خارج الشاشة أو معطّل أو غير ذي صلة. والقاعدة أن تُستخدم حين يوجد المحتوى في الشجرة لكنه ليس متاحًا الآن. والنتيجة أن لوحة المفاتيح لا تدخله. والفهم يمنع إخفاءً بصريًا بلا معنى.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-inert-utility-p02",
+   "kicker": "الصيغة",
+   "kicker_en": "The variant",
+   "title": "بادئة تتبع الخاصية",
+   "title_en": "A prefix that follows the attribute",
+   "code": "<div inert class=\"opacity-100 inert:opacity-50\">\n  Content that might become inert\n</div>",
+   "code_caption": "أنماط تُطبَّق عند وجود الخاصية",
+   "narration": "صيغة الحالة تُطبّق الأنماط عندما يحمل العنصر خاصية عدم التفاعل، فتسبق أدوات التنسيق بها. والقاعدة أن يُقرن التغيير البصري بالخاصية نفسها، لأن الخاصية وحدها لا تُرى. والمثال يخفض الشفافية فيبدو العنصر غير متاح. والنتيجة أن الحالة تُرى وتُقرأ معًا. والتفصيل يجعل السلوك مفهومًا. والاعتماد على اللون وحده لا يكفي.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-inert-utility-p03",
+   "kicker": "المؤشّر",
+   "kicker_en": "The cursor",
+   "title": "مؤشّر يعلن المنع",
+   "title_en": "A cursor that says no",
+   "code": "<button inert class=\"cursor-pointer inert:cursor-not-allowed\">\n  This button might be inert\n</button>",
+   "code_caption": "مؤشّر يتغيّر مع الحالة",
+   "narration": "المؤشّر يمكن أن يعلن الحالة قبل النقر: مؤشّر عادي في الحالة الطبيعية، ومؤشّر منع في حالة عدم التفاعل. والقاعدة أن يُقرأ المؤشّر كإشارة لا كزينة، لأنه أول ما يراه المستخدم قبل أن ينقر. والزرّ غير التفاعلي لا يستجيب للنقر أصلًا، فالمؤشّر يمنع المحاولة. والنتيجة توقّع صحيح. والتفصيل الصغير يقلّل الإحباط. والوضوح قبل التفاعل.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-inert-utility-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "الخاصية ليست تعطيلًا",
+   "title_en": "The attribute is not disabling",
+   "items": [
+    "عدم التفاعل يمنع الوصول والتركيز",
+    "ولا يعني أن الزرّ معطّل دلاليًا",
+    "فالمعنى يحتاج خاصية أخرى"
+   ],
+   "narration": "خاصية عدم التفاعل تمنع التفاعل والتركيز، لكنها ليست بديلًا عن تعطيل دلالي: الزرّ المعطّل له خاصية أخرى تُعلن حالته للتقنيات المساعدة. والقاعدة أن تُجمع الخاصيتان حين يكون العنصر غير متاح فعلًا، لأن الأولى تمنع الوصول والثانية تُعلن السبب. والاعتماد على الأولى وحدها يترك العنصر بلا معنى معلن. والنتيجة سلوك مفهوم للجميع. والتفريق بينهما ضروري.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-inert-utility-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الانتقالات",
+   "title_en": "Transitions",
+   "title_px": 88,
+   "byline": "القسم التالي · الانتقالات",
+   "url": "/book/kinney/tailwind/tailwind-transition/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الانتقالات: الانتقالات.",
+   "reveal_at": "auto",
+   "duration": 4.7
+  }
+ ]
+}

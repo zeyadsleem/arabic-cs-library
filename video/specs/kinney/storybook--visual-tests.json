@@ -1,0 +1,106 @@
+{
+ "id": "kinney/storybook--visual-tests",
+ "book": "kinney",
+ "title": "Visual Tests (الاختبارات البصرية)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--visual-tests.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--visual-tests-p01",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "اختبار بصري مؤتمت",
+   "title_en": "Automated visual testing",
+   "items": [
+    "أداة سحابية من مشرفي Storybook",
+    "تلتقط الصور وتقارن",
+    "وتؤتمت الاختبار"
+   ],
+   "narration": "ثمة أداة سحابية بناها مشرفو Storybook تؤتمت الاختبار البصري لمكوّنات واجهتك. وبما أنها من صنعهم، فهي تتكامل مع Storybook بسلاسة: تلتقط مكوّناتك في حالات مختلفة وتقارنها عبر الوقت لترصد الفروق.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--visual-tests-p02",
+   "kicker": "المزايا",
+   "kicker_en": "The features",
+   "title": "مراجعة واستضافة",
+   "title_en": "Review and hosting",
+   "items": [
+    "تعليقات على اللقطات",
+    "واستضافة لكتاب القصص",
+    "وتوثيق للمكوّنات"
+   ],
+   "narration": "المزايا تتجاوز المقارنة: مكان يجتمع فيه المطوّرون والمصمّمون وأصحاب المصلحة لمراجعة تغييرات الواجهة والتعليق عليها مباشرة، واستضافة لكتاب قصصك على الإنترنت بلا إعداد محلي، ومنصّة توثّق مكوّناتك فيجدها من يبحث عنها.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--visual-tests-p03",
+   "kicker": "الإعداد",
+   "kicker_en": "Setting up",
+   "title": "رمز يربط المشروع",
+   "title_en": "A token links the project",
+   "items": [
+    "أنشئ مشروعًا",
+    "واربطه برمز",
+    "ثم شغّل الأمر"
+   ],
+   "narration": "الإعداد سهل: أنشئ حسابًا بحسابك في GitHub، واختر مشروعًا قائمًا أو جديدًا من نوع Storybook، فتحصل على رمز مشروع. ثم شغّل الأمر مع رمزك، وتتولّى الأداة الطرفية الباقي، فترى مكوّناتك وقصصك في الملخّص.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--visual-tests-p04",
+   "kicker": "الانحدار",
+   "kicker_en": "Regression",
+   "title": "غيّر واقبل",
+   "title_en": "Change it and accept it",
+   "items": [
+    "أجرِ تغييرًا بصريًا",
+    "ودفع التغييرات",
+    "فتراجع ما تغيّر وتقبله"
+   ],
+   "narration": "السحر الحقيقي يبدأ حين تريد أن ترى ما تغيّر: أجرِ أي تغيير له أثر بصري، وادفع كما اعتدت، فتشغّل الأداة اختبارات الانحدار وتراجع الفرق. فإن كان مقصودًا قبلته، وإن لم يكن أصلحته قبل أن يصل إلى أحد، وكذلك من داخل Storybook بإضافة.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--visual-tests-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار إمكانية الوصول",
+   "title_en": "Accessibility Testing",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار إمكانية الوصول",
+   "url": "/book/kinney/storybook/accessibility-testing/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى اختبار إمكانية الوصول.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

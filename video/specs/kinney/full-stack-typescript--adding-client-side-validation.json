@@ -1,0 +1,103 @@
+{
+ "id": "kinney/full-stack-typescript--adding-client-side-validation",
+ "book": "kinney",
+ "title": "Adding Client-Side Validation (إضافة التحقق من جهة العميل)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Adding Client-Side Validation",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--adding-client-side-validation.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-adding-client-side-validation-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "المخطط نفسه على الجهتين",
+   "title_en": "The same schema on both sides",
+   "items": [
+    "أعددنا التحقق في الخادم",
+    "فهل نفعله مثله في العميل",
+    "والحزمة المشتركة تجيب نعم"
+   ],
+   "narration": "بعد أن أعددنا التحقق في تطبيق الخادم يأتي السؤال: هل نفعل شيئًا مشابهًا في تطبيق الواجهة؟ والجواب نعم، ومن الحزمة المشتركة: تستورد منها المخططات والأنواع نفسها التي يستخدمها الخادم. فتعريف الشكل يبقى واحدًا، ولا تصير نسختان تختلفان عند أول تعديل. وهذا هو مكسب المستودع الأحادي في أوضح صوره.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-adding-client-side-validation-p02",
+   "kicker": "الاستجابة",
+   "kicker_en": "Response",
+   "title": "تحقّق مما وصل لا مما تظن",
+   "title_en": "Check what arrived, not what you assume",
+   "code": "export const fetchTasks = async (showCompleted: boolean): Promise<Task[]> => {\n  const url = new URL(`/tasks`, API_URL);\n  if (showCompleted) {\n    url.searchParams.set('completed', 'true');\n  }\n  const response = await fetch(url);\n  if (!response.ok) {\n    throw new Error('Failed to fetch tasks');\n  }\n  return TasksSchema.parse(await response.json());\n};",
+   "code_caption": "الاستجابة تُمرَّر على المخطط",
+   "narration": "التحقق من جهة العميل يبدأ بالاستجابة: تتأكد أن ما وصل هو ما تعتقد أنه وصل، لا أن تفترضه. فتمرّر نتيجة التحليل النصي على مخطط المصفوفة، وإن كان الشكل مخالفًا يرمي المخطط خطأً عند الحدّ لا بعد أن تنتشر بيانات خاطئة في الواجهة. والفرق بين الخطأ عند الحدّ والخطأ في وسط العرض هو فرق في سهولة التشخيص.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-adding-client-side-validation-p03",
+   "kicker": "الجلب",
+   "kicker_en": "Fetching",
+   "title": "مهمة واحدة بمخططها",
+   "title_en": "A single item with its schema",
+   "items": [
+    "جلب مهمة واحدة يحتاج مخططها",
+    "فلا تُقبل استجابة ناقصة",
+    "والنوع يأتي من المخطط لا منك"
+   ],
+   "narration": "جلب مهمة واحدة يستخدم مخططها الخاص، فالاستجابة الناقصة تُرفض عند الحدّ. والنوع الذي تستخدمه في بقية الشيفرة مستخرج من المخطط لا مكتوب بيدك، فإذا تغيّر شكل المهمة تغيّر النوع معه. وهذا هو الفرق العملي: لا تُصلح أنواعًا يدويًا بعد كل تعديل في الخادم، بل يخبرك المترجم أين تأثّرت الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-adding-client-side-validation-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Boundaries",
+   "title": "العميل يتحقق لأجل تجربة لا لأجل أمان",
+   "title_en": "Client checks serve UX, not security",
+   "items": [
+    "التحقق في العميل يحسّن الرسائل والسرعة",
+    "ولا يغني عن التحقق في الخادم",
+    "فالعميل تحت سيطرة المستخدم"
+   ],
+   "narration": "التحقق في العميل يخدم تجربة الاستخدام: رسائل أوضح ومنع طلب خاطئ قبل إرساله. لكنه لا يحمي الخادم، لأن العميل تحت سيطرة المستخدم ويمكن تجاوزه. فالقاعدة أن تبقى كل قاعدة في الخادم، وأن يكون تحقّق العميل نسخة منها لأجل الرسائل والسرعة. ومن يبني الأمان على تحقّق العميل يبني على شيء يستطيع أي أحد تعديله.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-adding-client-side-validation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاختبار مع Zod",
+   "title_en": "Testing with Zod and Express",
+   "title_px": 88,
+   "byline": "القسم التالي · الاختبار مع Zod",
+   "url": "/book/kinney/full-stack-typescript/testing-with-zod-and-express/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للاختبار بهذه المخططات، انتقل إلى قسم الاختبار مع Zod.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

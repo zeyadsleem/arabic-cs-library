@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--dns-for-frontend-engineers",
+ "book": "kinney",
+ "title": "DNS for Frontend Engineers (DNS لمهندسي الواجهات الأمامية)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--dns-for-frontend-engineers.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--dns-for-frontend-engineers-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "ما كان يحدث فعلًا",
+   "title_en": "What was actually happening",
+   "items": [
+    "نطاق على منصة استضافة",
+    "وقيمة في لوحة المسجّل",
+    "وانتظار الانتشار"
+   ],
+   "narration": "أعددت نطاقات مخصّصة على منصات استضافة، ووجّهت نطاقًا فرعيًا إلى نشر، ولصقت قيمًا في لوحة تحكم المسجّل وانتظرت انتهاء الانتشار. لكن ما كان يحدث خلال ذلك الانتظار سلسلة من الخوادم، كل منها يقترب أكثر من الإجابة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dns-for-frontend-engineers-p02",
+   "kicker": "السلسلة",
+   "kicker_en": "The chain",
+   "title": "من الذاكرة إلى الخادم الموثوق",
+   "title_en": "From the cache to the authoritative server",
+   "items": [
+    "ذاكرة المتصفّح ثم النظام",
+    "ثم المحلّل العودي",
+    "ثم الجذور والنطاقات والخادم الموثوق"
+   ],
+   "narration": "عندما يزور أحدهم نطاقك، لا يعرف المتصفّح سحريًا أين يرسل الطلب: يسأل ذاكرته المؤقتة، ثم ذاكرة النظام، ثم المحلّل العودي، فإن لم يجد سأل خوادم الجذور، ثم خوادم النطاق الأعلى، ثم الخادم الموثوق لنطاقك، وعادت الإجابة على الطريق نفسه محفوظة عند كل طبقة تمرّ بها.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dns-for-frontend-engineers-p03",
+   "kicker": "المدة",
+   "kicker_en": "The TTL",
+   "title": "مدة الصلاحية هي كل شيء",
+   "title_en": "The TTL is everything",
+   "items": [
+    "كل سجل يحمل مدته بالثواني",
+    "وتخبر الذاكرات متى تسأل",
+    "فالانتشار ليس صندوقًا أسود"
+   ],
+   "narration": "كل سجل يحمل مدة صلاحية بالثواني، تخبر المحلّلات والذاكرات كم يُسمح لها بالاحتفاظ بالإجابة قبل أن تسأل من جديد. ومع هذا النموذج تتحوّل معظم مشكلات الانتشار إلى مجموعة صغيرة من الأسباب: سجل خاطئ، أو خادم أسماء خاطئ، أو ذاكرة على طبقة نسيتها.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--dns-for-frontend-engineers-p04",
+   "kicker": "التشخيص",
+   "kicker_en": "Diagnosing",
+   "title": "أداة واحدة تكفي",
+   "title_en": "One tool is enough",
+   "items": [
+    "اسأل عن النطاق مباشرة",
+    "واطلب الخادم الموثوق بعينه",
+    "ولا تلوم الانتشار في كل شيء"
+   ],
+   "narration": "عندما لا يعمل شيء، فالأداة التي تلجأ إليها هي أداة استعلام DNS: تسأل عن النطاق فتحصل على سجله، وتسأل خادم الأسماء الموثوق بعينه فتعرف هل المشكلة في نطاقك أم في ذاكرة بينك وبينه. والقاعدة أن إلقاء اللوم على الانتشار في كل مشكلة يُخفي السبب الحقيقي، لأن عددًا مفاجئًا من مشكلات DNS مجرّد سجلات خاطئة.",
+   "duration": 27.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--dns-for-frontend-engineers-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تسجيل النطاقات ونقلها",
+   "title_en": "Registering and Transferring Domains",
+   "title_px": 88,
+   "byline": "القسم التالي · تسجيل النطاقات ونقلها",
+   "url": "/book/kinney/aws/registering-and-transferring-domains/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تسجيل النطاقات ونقلها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

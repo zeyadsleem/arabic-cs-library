@@ -1,0 +1,106 @@
+{
+ "id": "kinney/visual-studio-code--snippets-libraries-and-extensions",
+ "book": "kinney",
+ "title": "Snippets Libraries and Extensions (مكتبات المقتطفات وإضافاتها)",
+ "head_left": "Visual Studio Code (Visual Studio Code)",
+ "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--snippets-libraries-and-extensions.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--snippets-libraries-and-extensions-p01",
+   "kicker": "المدمج",
+   "kicker_en": "Built in",
+   "title": "مقتطفات مع المحرّر",
+   "title_en": "Snippets in the box",
+   "items": [
+    "لكثير من اللغات الشائعة",
+    "بنى أساسية جاهزة",
+    "ونقطة بداية للتعلّم"
+   ],
+   "narration": "يأتي المحرّر بمجموعة مقتطفات مدمجة لكثير من اللغات الشائعة، توفّر بنى شيفرة أساسية وتصلح نقطة بداية لفهم كيف تعمل المقتطفات. فقبل أن تكتب مقتطفك، جرّب ما عندك: افتح ملفًا من نوع اللغة واكتب بادئة شائعة.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--snippets-libraries-and-extensions-p02",
+   "kicker": "الاستكشاف",
+   "kicker_en": "Exploring",
+   "title": "لا تُحرَّر لكن تُقرأ",
+   "title_en": "Read, do not edit",
+   "items": [
+    "المدمجة لا تُعدَّل",
+    "لكن تعريفاتها موجودة",
+    "فتقرأ بنيتها"
+   ],
+   "narration": "المقتطفات المدمجة لا يمكنك تحريرها مباشرة، لكن تعريفاتها تُوجد عادةً داخل ملفات الإضافات، فتقرأ بنيتها وتتعلّم منها. وهذا أنفع من نسخ مقتطف جاهز: ترى كيف كُتب وكيف عُرّفت عناصره النائبة.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--snippets-libraries-and-extensions-p03",
+   "kicker": "المجتمع",
+   "kicker_en": "Community",
+   "title": "مكتبات جاهزة",
+   "title_en": "Ready-made libraries",
+   "items": [
+    "إضافات في السوق",
+    "للغات والأطر",
+    "توفّر عليك الإنشاء"
+   ],
+   "narration": "سوق الإضافات مليء بإضافات ومكتبات مقتطفات من المجتمع، للغات وأطر ومكتبات متنوعة، توفّر عليك إنشاء كل شيء بنفسك. والفائدة الحقيقية فيها أنك تبدأ من مجموعة جرّبها غيرك، ثم تعدّل ما لا يناسب ذوقك.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code--snippets-libraries-and-extensions-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "القليل يكفي",
+   "title_en": "A few go far",
+   "items": [
+    "ثبّت ما تستخدم لغته",
+    "لا كل مكتبة تراها",
+    "فالمقتطفات تتراكم"
+   ],
+   "narration": "التحفّظ أن المقتطفات تتراكم: كل مكتبة تضيف بادئات قد تتعارض مع ما عندك، فتصير الكتابة تختار من قائمة طويلة. والأفضل أن تثبّت ما تستخدم لغته فعلًا، وأن تكتب مقتطفاتك لما يتكرّر عندك وحدك.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code--snippets-libraries-and-extensions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مهام Visual Studio Code",
+   "title_en": "Visual Studio Code Tasks",
+   "title_px": 88,
+   "byline": "القسم التالي · مهام Visual Studio Code",
+   "url": "/book/kinney/visual-studio-code/vscode-tasks/",
+   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى مهام Visual Studio Code.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

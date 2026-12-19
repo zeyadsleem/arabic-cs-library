@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--real-time-data-performance",
+ "book": "kinney",
+ "title": "Real-Time Data Performance in React (أداء البيانات الزمنية الحقيقية في React)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--real-time-data-performance.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--real-time-data-performance-p01",
+   "kicker": "التحدّي",
+   "kicker_en": "The challenge",
+   "title": "تحديثات لا تتوقّف",
+   "title_en": "Updates that never stop",
+   "items": [
+    "أسعار ورسائل وتعاون حيّ",
+    "بتحديثات متلاحقة",
+    "فتختبر حدود الواجهة"
+   ],
+   "narration": "البيانات الزمنية الحقيقية نقطة ضعف معروفة: أسعار تتحدّث مئة مرة في الثانية، ورسائل تتدفّق، وتعاون حيّ. وكل تحديث يقترح تصييرًا، فتصير الواجهة تعمل تحت ضغط لا تعرفه التطبيقات العادية.",
+   "duration": 14.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--real-time-data-performance-p02",
+   "kicker": "التقييد",
+   "kicker_en": "Throttling",
+   "title": "لا تُصيّر كل شيء",
+   "title_en": "Do not render everything",
+   "items": [
+    "قيّد معدّل التحديث",
+    "واجمع المتقارب",
+    "فلا تُصيَّر الواجهة لكل واقعة"
+   ],
+   "narration": "العلاج الأول أن تقيّد المعدّل: لا تعرض كل تحديث، بل ما يكفي لعين المستخدم، وتجمع ما يتقارب في تحديث واحد. وهذا قرار تصميمي قبل أن يكون تقنيًا، فالعين لا ترى مئة تحديث في الثانية، فلماذا تُصيّرها؟",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--real-time-data-performance-p03",
+   "kicker": "التجميع",
+   "kicker_en": "Batching",
+   "title": "تحديث واحد لعدة تغييرات",
+   "title_en": "One update for many changes",
+   "items": [
+    "اجمع التغييرات",
+    "في دورة واحدة",
+    "فتقلّ إعادات التصيير"
+   ],
+   "narration": "الخطوة الثانية أن تجمع التغييرات في دورة واحدة بدلًا من أن يُصيَّر لكل تغيير. والفرق يظهر عند التدفّق: بدلًا من مئة تصيير متتالية، تصيير واحد يحمل ما وصل، وهذا ما يجعل الواجهة تبقى مستجيبة.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--real-time-data-performance-p04",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "لا تفقد الترتيب",
+   "title_en": "Do not lose the order",
+   "items": [
+    "التجميع قد يغيّر الترتيب",
+    "فاحفظ ما يهمّ",
+    "واختبر الحالة النهائية"
+   ],
+   "narration": "الحذر أن التقييد والتجميع قد يغيّران الترتيب أو يُسقطان تحديثًا وسطيًا. فاحفظ ما يهمّ من الترتيب، واختبر الحالة النهائية بعد تدفّق كثيف، وإلا صارت الواجهة سريعة وتعرض نتيجة قديمة بلا أن ينتبه أحد.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--real-time-data-performance-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استراتيجيات الزمن الحقيقي على نطاق واسع",
+   "title_en": "Real-Time at Scale Strategies",
+   "title_px": 88,
+   "byline": "القسم التالي · استراتيجيات الزمن الحقيقي على نطاق واسع",
+   "url": "/book/kinney/react-performance/real-time-scale-strategies/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى استراتيجيات الزمن الحقيقي على نطاق واسع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

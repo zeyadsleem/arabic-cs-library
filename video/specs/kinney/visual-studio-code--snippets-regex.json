@@ -1,0 +1,100 @@
+{
+ "id": "kinney/visual-studio-code--snippets-regex",
+ "book": "kinney",
+ "title": "Snippets and Regular Expressions (المقتطفات والتعبيرات النمطية)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Snippets and Regular Expressions",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--snippets-regex.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-snippets-regex-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "اسم الملف بأحرف كبيرة",
+   "title_en": "The filename, uppercased",
+   "code": "\"Uppercase Constant from Filename\": {\n  \"prefix\": \"constfile\",\n  \"body\": [\"const ${TM_FILENAME_BASE/(.*)/${1:/upcase}/} = '$1';\"],\n  \"description\": \"Creates an uppercase constant from filename\"\n}",
+   "code_caption": "تحويل كامل بلا معالجة",
+   "narration": "البداية تحوّل اسم الملف إلى أحرف كبيرة وتضعه ثابتًا. وهي تعمل، لكنها تُبقي الشرطات كما هي، فاسم الملف ذو المقطعين ينتج اسمًا غير صالح في اللغة. والقاعدة أن تُختبر الصيغة على اسم فيه شرطة قبل الاعتماد عليها، لأن الحالة البسيطة تخفي العيب. والتعبير هنا يطابق كل شيء ويحوّله كله. والنتيجة تبدو صحيحة حتى تصل إلى اسم مركّب. والعيب يظهر في أول ملف حقيقي.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-snippets-regex-p02",
+   "kicker": "التحسين",
+   "kicker_en": "The improvement",
+   "title": "مقطع بمقطع",
+   "title_en": "Segment by segment",
+   "code": "\"Snake Case Constant from Filename\": {\n  \"prefix\": \"snakeconst\",\n  \"body\": [\"const ${TM_FILENAME_BASE/([a-zA-Z0-9]+)([-_]*)/${1:/upcase}${2:+_}/g} = '$1';\"],\n  \"description\": \"Transforms filename into UPPER_SNAKE_CASE\"\n}",
+   "code_caption": "مجموعتان وعلم مطابقة شامل",
+   "narration": "التحسين يطابق كل مقطع من الاسم على حدة، ويحوّل المقطع إلى أحرف كبيرة، ويضيف شرطة سفلية بعد المقطع إن وُجد فاصل. والقاعدة أن يُطابق الجزء الاسمي والجزء الفاصل في مجموعتين منفصلتين، لأن لكل منهما معالجة مختلفة. والعلم الشامل يجعله يتكرّر على كل المقاطع لا الأول فقط. والنتيجة اسم صالح في اللغة. والتحسين هنا نقل للمنطق إلى التعبير نفسه.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-snippets-regex-p03",
+   "kicker": "الفاصل",
+   "kicker_en": "The separator",
+   "title": "شرطة سفلية عند الحاجة فقط",
+   "title_en": "An underscore only where needed",
+   "items": [
+    "الشرط يضيف الفاصل بعد المقطع",
+    "فلا تنتهي النتيجة بفاصل زائد",
+    "ويفرق بين الاسم المفرد والمركّب"
+   ],
+   "narration": "الجزء الذي يضيف الفاصل مشروط: تُضاف الشرطة السفلية فقط إذا كانت هناك شرطة أو شرطة سفلية بين المقاطع. والقاعدة أن يكون الفاصل مشروطًا لا ثابتًا، لأن الفاصل الثابت يُنتج شرطة زائدة في آخر الاسم فيصير غير صالح. والشرط يجعل الاسم المفرد والمركّب يخرجان صحيحين بالتعبير نفسه. وهذا ما يجعل الصيغة قابلة للاستخدام عمومًا. والتفصيل الصغير هو الفرق بين مقتطف يعمل ومقتطف يُصلَح يدويًا.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-snippets-regex-p04",
+   "kicker": "العائد",
+   "kicker_en": "The payoff",
+   "title": "ثابت مطابق للملف",
+   "title_en": "A constant that matches the file",
+   "items": [
+    "الاسم يُشتقّ من اسم الملف",
+    "فلا انحراف بينهما",
+    "ولا كتابة متكرّرة"
+   ],
+   "narration": "العائد أن اسم الثابت يُشتقّ من اسم الملف، فلا ينحرف عنه ولا يُكتب يدويًا في كل ملف جديد. والقاعدة أن تُشتقّ الأسماء المتكرّرة من مصدرها، لأن الكتابة اليدوية تُنتج اختلافات صغيرة تُكلّف بحثًا لاحقًا. والمقتطف يجعل الاشتقاق خطوة واحدة. وهذا يقلّل ما يجب أن يتذكّره الكاتب. والاتساق يصير نتيجة لا مجهودًا. والفائدة تتراكم مع كل ملف.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-snippets-regex-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تقنيات متقدّمة في المقتطفات",
+   "title_en": "Advanced Snippet Techniques",
+   "title_px": 88,
+   "byline": "القسم التالي · تقنيات متقدّمة في المقتطفات",
+   "url": "/book/kinney/visual-studio-code/advanced-snippet-techniques-vscode/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تقنيات متقدّمة في المقتطفات: تقنيات متقدّمة في المقتطفات.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

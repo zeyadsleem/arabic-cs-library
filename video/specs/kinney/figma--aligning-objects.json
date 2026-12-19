@@ -1,0 +1,103 @@
+{
+ "id": "kinney/figma--aligning-objects",
+ "book": "kinney",
+ "title": "Aligning Objects (محاذاة الكائنات)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Aligning Objects",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--aligning-objects.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-aligning-objects-p01",
+   "kicker": "المحاذاة",
+   "kicker_en": "Align",
+   "title": "حدود كل الكائنات المحدّدة",
+   "title_en": "The bounds of everything selected",
+   "items": [
+    "حدّد عدة كائنات ثم اختر المحاذاة",
+    "فيستخدم حدودها كلها لا حدود واحد",
+    "وتصير الحواف على استقامة واحدة"
+   ],
+   "narration": "عند تحديد عدة كائنات تظهر أدوات المحاذاة والتوزيع. وحين تختار المحاذاة يستخدم البرنامج حدود كل الكائنات المحدّدة بذكاء، لا حدود كائن واحد، فتصير الحواف على استقامة واحدة مهما اختلفت أحجامها. وهذا الفرق هو ما يجعل المحاذاة تفعل في نقرة ما تفعله بالسحب يدويًا في دقائق.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-aligning-objects-p02",
+   "kicker": "الاختصارات",
+   "kicker_en": "Shortcuts",
+   "title": "ست اختصارات بدل ست نقرات",
+   "title_en": "Six shortcuts instead of six clicks",
+   "code": "Option/Alt + A   // align left\nOption/Alt + H   // align horizontal centres\nOption/Alt + D   // align right\nOption/Alt + W   // align top\nOption/Alt + V   // align vertical centres\nOption/Alt + S   // align bottom",
+   "code_caption": "اليسار والوسط واليمين وأعلاها وأسفلها",
+   "narration": "المحاذاة الرأسية والأفقية باختيار البداية أو الوسط أو النهاية، ولكل واحدة اختصار على لوحة المفاتيح: اليسار والوسط الأفقي واليمين، والأعلى والوسط الرأسي والأسفل. وحفظ هذه الستة يحوّل عملية تتكرّر عشرات المرات في التصميم الواحد إلى ضربة إصبع. وأسرع طريقة لتعلمها أن تستخدمها يومًا كاملًا بلا قائمة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-aligning-objects-p03",
+   "kicker": "التوزيع",
+   "kicker_en": "Distribute",
+   "title": "مسافات متساوية لا حواف فقط",
+   "title_en": "Equal gaps, not just edges",
+   "items": [
+    "التوزيع يعمل على المسافات بين الكائنات",
+    "رأسيًا أو أفقيًا",
+    "والمحاذاة وحدها لا تكفي"
+   ],
+   "narration": "المحاذاة تجعل الحواف على استقامة، لكنها لا تجعل المسافات متساوية: ثلاثة أزرار بأحجام مختلفة قد تصطف على اليسار وتتباعد بما يشوّه الشكل. والتوزيع هو الأداة التي تجعل المسافات بينها متساوية رأسيًا أو أفقيًا. فاستخدم الاثنين معًا: المحاذاة للحدّ، والتوزيع للفراغ، ثم راجع بالعين لا بالأرقام وحدها.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-aligning-objects-p04",
+   "kicker": "الترتيب",
+   "kicker_en": "Tidy",
+   "title": "الترتيب يجمع ما تفرّق",
+   "title_en": "Tidy gathers what scattered",
+   "items": [
+    "حدّد ما تفرّق ثم اطلب الترتيب",
+    "فيجمع المسافات والمحاذاة معًا",
+    "ويوفّر خطوتين في نقرة"
+   ],
+   "narration": "أداة الترتيب تجمع المحاذاة والتوزيع في نقرة واحدة: تحدد ما تفرّق فتجدّد المسافات والحواف معًا. وهي أسرع من استدعاء أداتين، لكنها تفترض أنك تريد ترتيبًا منتظمًا. فمتى أردت مسافات غير متساوية عمدًا، استخدم المحاذاة وحدها ولا تترك الأداة تقرّر عنك.",
+   "reveal_at": "auto",
+   "duration": 19.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-aligning-objects-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العمل مع الطبقات",
+   "title_en": "Working with Layers",
+   "title_px": 88,
+   "byline": "القسم التالي · العمل مع الطبقات",
+   "url": "/book/kinney/figma/layers/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتعامل مع الكائنات داخل طبقاتها، انتقل إلى العمل مع الطبقات.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

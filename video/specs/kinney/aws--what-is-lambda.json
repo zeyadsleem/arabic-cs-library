@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--what-is-lambda",
+ "book": "kinney",
+ "title": "What Lambda Is and Why Frontend Engineers Care (ما هي Lambda ولماذا يهتمّ مهندسو الواجهة الأمامية)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--what-is-lambda.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--what-is-lambda-p01",
+   "kicker": "النموذج",
+   "kicker_en": "The model",
+   "title": "حوسبة مدفوعة بالحدث",
+   "title_en": "Event-driven compute",
+   "items": [
+    "لا خادم ينتظر الطلبات",
+    "وأنت تدفع عن الاستدعاء",
+    "لا عن الساعات الخاملة"
+   ],
+   "narration": "تعمل الخوادم التقليدية باستمرار: تشغّل عملية، فتصغي على منفذ، وتبقى تنتظر الطلبات، وتدفع مقابل كل ثانية تعمل فيها. أما الدالة بلا خادم فتعمل حين يصل حدث، وتدفع عن الاستدعاء ومدة التنفيذ لا عن ساعات الخمول. وهذه هي النقطة التي تتحول فيها الدورة من استضافة إلى معمارية كاملة.",
+   "duration": 24.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--what-is-lambda-p02",
+   "kicker": "الدورة",
+   "kicker_en": "The lifecycle",
+   "title": "تهيئة ثم استدعاء ثم إيقاف",
+   "title_en": "Init, invoke, shutdown",
+   "items": [
+    "التهيئة مرة واحدة لكل بيئة",
+    "والاستدعاء ينفّذ معالجك",
+    "والإيقاف بعد خمول"
+   ],
+   "narration": "تمرّ كل بيئة تنفيذ بثلاث مراحل: التهيئة، وفيها تُنشأ البيئة ويُحمّل كودك ويُنفّذ ما على مستوى الوحدة، وهي أثقل ما يحدث؛ والاستدعاء، وفيه ينفّذ معالجك بالحدث والسياق؛ والإيقاف، حين تقرّر الخدمة أن البيئة لم تعد مطلوبة، ولا تتحكم أنت في وقته. وفهم هذه المراحل يفسّر البدء البارد وأداء دالتك.",
+   "duration": 25.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--what-is-lambda-p03",
+   "kicker": "التسعير",
+   "kicker_en": "Pricing",
+   "title": "طلبات ومدة",
+   "title_en": "Requests and duration",
+   "items": [
+    "سعر لكل مليون استدعاء",
+    "وسعر لكل مللي ثانية",
+    "والاستخدام يحدّده الطلب"
+   ],
+   "narration": "للتسعير مكوّنان: الطلبات، بسعر لكل مليون استدعاء مع مليون مجاني شهريًا؛ والمدة، تُفوتر لكل مللي ثانية بحسب ذاكرة البيئة. ولهذا صار الأداء قرارًا ماليًا لا رفاهية: دالة تُنفّذ أسرع تكلّف أقل، وذاكرة أقل تكلّف أقل، والقيمة تتضح حين يكثر الطلب.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--what-is-lambda-p04",
+   "kicker": "الحدود",
+   "kicker_en": "The limits",
+   "title": "ما ليست الدالة",
+   "title_en": "What it is not",
+   "items": [
+    "مهلة تنفيذ قصوى",
+    "وبدون حالة دائمة",
+    "والسجلات إلى مخزن السجلات"
+   ],
+   "narration": "الدالة ليست خادمًا للأغراض العامة: لها مهلة تنفيذ قصوى، ولا تُحفظ فيها حالة بين الاستدعاءات، وقد تُوقف بيئتها في أي وقت. وكل ما تكتبه إلى السجل يذهب إلى مجموعة سجلات تُنشأ تلقائيًا، فتبدأ التصحيح من هناك. وأشهر خطأ أن تظنها خادمًا صغيرًا بفوترة مختلفة، فتصطدم بحدودها في أول حمل حقيقي.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--what-is-lambda-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كتابة معالج Lambda في TypeScript",
+   "title_en": "Writing a Lambda Handler in TypeScript",
+   "title_px": 88,
+   "byline": "القسم التالي · كتابة معالج Lambda في TypeScript",
+   "url": "/book/kinney/aws/writing-a-lambda-handler/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى كتابة معالج Lambda في TypeScript.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

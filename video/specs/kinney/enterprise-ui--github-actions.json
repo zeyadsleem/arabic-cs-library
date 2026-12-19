@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--github-actions",
+ "book": "kinney",
+ "title": "GitHub Actions (GitHub Actions: أتمتة المستودعات وخطوط CI/CD)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "GitHub Actions",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--github-actions.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-github-actions-p01",
+   "kicker": "ما هو",
+   "kicker_en": "What it is",
+   "title": "ملف في المستودع يعمل عند حدث",
+   "title_en": "A file in the repo, run on an event",
+   "items": [
+    "نظام الأتمتة المدمج في المنصّة",
+    "سير العمل ملف مخزّن في مجلد مخصّص",
+    "يعمل عند حدث أو جدول أو يدويًّا"
+   ],
+   "narration": "هذا نظام الأتمتة المدمج في منصّة الاستضافة: تكامل مستمر وتسليم مستمر وخطوط إصدار وسير عمل أمني، وبقية الأعمال التي يظل البشر يحاولون إنجازها يدويًّا. وسير العمل ملف نصّي مخزّن في مجلد مخصّص في المستودع، يعمل عند حدث مطابق أو وفق جدول أو حين يطلقه أحدهم يدويًّا. وللمستودع سير عمل كثيرة، كل منها لمهمة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-github-actions-p02",
+   "kicker": "التشريح",
+   "kicker_en": "Anatomy",
+   "title": "اسم وحدث ومهام",
+   "title_en": "A name, a trigger, jobs",
+   "code": "name: CI\non:\n  push:\n    branches: [main]\n    paths: ['src/**', 'package.json']\n  pull_request:\n    branches: [main]\n  workflow_dispatch:\n\njobs:\n  build:\n    runs-on: ubuntu-latest\n    steps:\n      - uses: actions/checkout@v4\n      - run: npm ci && npm test",
+   "code_caption": "سير عمل أساسي جيد",
+   "narration": "سير العمل الجيد يبدأ باسم، ثم الأحداث التي تشغّله، ثم المهام وخطواتها. ولاحظ تحديد المسارات: سير عمل يعمل عند كل دفعة يستهلك وقتًا بلا فائدة، وسير عمل لا يعمل عند تغيير ملف التهيئة نفسه يترك ثغرة. والحدث اليدوي مفيد للاختبار بلا دفعة، والحدث على طلب السحب هو ما يحمي الفرع الرئيسي.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-github-actions-p03",
+   "kicker": "التدفّق",
+   "kicker_en": "Data flow",
+   "title": "مهام تعتمد على مهام",
+   "title_en": "Jobs that depend on jobs",
+   "items": [
+    "كل مهمة تعمل على مشغّل مستقل",
+    "والمخرجات تنتقل بالتصريح لا بالمشاركة",
+    "وطلب الاعتماد يمنع التداخل"
+   ],
+   "narration": "كل مهمة تعمل على مشغّل مستقل، فلا تفترض أن ملفًّا كتبته في مهمة موجود في أخرى. والمخرجات تنتقل بالتصريح: تعلن المهمة مخرجاتها، وتعلن التالية أنها تحتاجها، فتمرّ القيمة بينهما. وطلب الاعتماد يمنع تشغيل النشر قبل نجاح البناء. وهذا التصريح هو ما يجعل الخط مقروءًا وقابلًا للتشخيص حين يفشل.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-github-actions-p04",
+   "kicker": "التكلفة",
+   "kicker_en": "Cost",
+   "title": "الخط جزء من الشيفرة",
+   "title_en": "The pipeline is code",
+   "items": [
+    "سير العمل يُراجع كأي تغيير في الشيفرة",
+    "وأي تعديل فيه يغيّر ما يُنشر",
+    "فاحمِه بقواعد المراجعة نفسها"
+   ],
+   "narration": "سير العمل جزء من الشيفرة لا إعداد خارجي: يُراجع في طلب سحب كأي تغيير، وأي تعديل فيه يغيّر ما يُنشر ومتى. وهذا يعني أن صلاحية تعديله هي صلاحية نشر. فاحمِ ملفات سير العمل بقواعد المراجعة نفسها، ولا تسمح بدمج تغيير فيها بلا قراءة، لأن ما يبدو إصلاحًا صغيرًا قد يفتح بابًا كبيرًا.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-github-actions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط النشر والإطلاق",
+   "title_en": "Deployment and Release Patterns",
+   "title_px": 88,
+   "byline": "القسم التالي · أنماط النشر والإطلاق",
+   "url": "/book/kinney/enterprise-ui/deployment-and-release-patterns/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أنماط النشر والإطلاق: أنماط النشر والإطلاق.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

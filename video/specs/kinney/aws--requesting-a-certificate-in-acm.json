@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--requesting-a-certificate-in-acm",
+ "book": "kinney",
+ "title": "Requesting a Certificate in ACM (طلب شهادة في ACM)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Requesting a Certificate in ACM",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--requesting-a-certificate-in-acm.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-requesting-a-certificate-in-acm-p01",
+   "kicker": "الخطوة",
+   "kicker_en": "The step",
+   "title": "شهادة قبل التوزيع",
+   "title_en": "A certificate before the distribution",
+   "items": [
+    "تحتاج شهادة تشفير لموقعك",
+    "والخدمة توفّرها وتديرها وتجدّدها",
+    "والطلب مباشر لكن له قرارات مسبقة"
+   ],
+   "narration": "تعرف لماذا يهمّ التشفير، والآن تحتاج إلى شهادة. خدمة الشهادات توفّر شهادات التشفير وتديرها وتجدّدها للاستخدام مع خدماتها. وطلب الشهادة مباشر، لكن ثمة قرارات قليلة عليك اتّخاذها مسبقًا، وقيد واحد حرج يتعلّق بالمنطقة سيوفّر عليك ساعات من التنقيح إن عرفته الآن. ولديك في هذه المرحلة المتطلّب الذي يتعثّر فيه معظم الناس: السيطرة على النطاق ومكان لنشر السجلات.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-requesting-a-certificate-in-acm-p02",
+   "kicker": "المنطقة",
+   "kicker_en": "The region",
+   "title": "الشهادة مورد إقليمي",
+   "title_en": "The certificate is regional",
+   "items": [
+    "الشهادة متاحة لخدمات منطقتها فقط",
+    "وشبكة التوزيع خدمة عالمية تطلبها من منطقة محدّدة",
+    "ولا سبيل إلى نقل شهادة بين المناطق"
+   ],
+   "narration": "شهادات الخدمة موارد إقليمية: الشهادة الموفَّرة في منطقة ما متاحة فقط للخدمات العاملة في تلك المنطقة. وهذا مهم لأن شبكة توزيع المحتوى التي ستستخدمها لتقديم واجهتك خدمة عالمية تتطلّب أن تكون شهاداتها في المنطقة الشمالية الشرقية. فإن وفّرت شهادتك في أي منطقة أخرى فلن تراها الشبكة، ولن تظهر في القائمة، وسيُرجع سطر الأوامر خطأً، ولا سبيل إلى نقل شهادة أو نسخها بين المناطق.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-requesting-a-certificate-in-acm-p03",
+   "kicker": "الطلب",
+   "kicker_en": "Requesting",
+   "title": "اطلب من سطر الأوامر",
+   "title_en": "Request from the command line",
+   "code": "aws acm request-certificate \\\n  --domain-name example.com \\\n  --validation-method DNS \\\n  --region us-east-1 \\\n  --output json",
+   "code_caption": "طلب شهادة للنطاق في المنطقة الصحيحة",
+   "narration": "تطلب الشهادة من وحدة التحكّم أو من سطر الأوامر. والقرارات المسبقة قليلة لكنها مهمة: النطاق الذي تغطّيه، وطريقة التحقّق، والمنطقة. واختر التحقّق عبر نظام الأسماء لأنه ما يجعل التجديد تلقائيًّا لاحقًا. وبعد الطلب تصبح الشهادة في حالة انتظار التحقّق، فتحتاج إلى إثبات ملكية النطاق قبل أن تصدر.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-requesting-a-certificate-in-acm-p04",
+   "kicker": "التحقّق",
+   "kicker_en": "Validation",
+   "title": "الطلب مهمة في نظام الأسماء",
+   "title_en": "The request is a DNS job",
+   "items": [
+    "التحقّق ليس طقسًا مجرّدًا للشهادة",
+    "بل مهمة في نظام الأسماء تملك أدواتها",
+    "فأضف السجل وانتظر ثم اقرأ الحالة"
+   ],
+   "narration": "التحقّق في هذه الخدمة ليس طقسًا مجرّدًا لشهادة، بل مهمة في نظام الأسماء: تُعطى سجلًّا تضيفه إلى نطاقك، ثم تنتظر أن تراه الجهة، ثم تصدر الشهادة. ولهذا كان امتلاك النطاق ومكان نشر السجلات متطلّبًا مسبقًا لا يمكن تجاوزه. والدرس التالي يفصّل الطريقتين ومتى تختار كلًّا منهما.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-requesting-a-certificate-in-acm-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني",
+   "title_en": "DNS Validation vs. Email Validation",
+   "title_px": 88,
+   "byline": "القسم التالي · التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني",
+   "url": "/book/kinney/aws/dns-validation-vs-email-validation/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي المقارنة بين طريقتي التحقّق: التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

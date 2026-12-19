@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--hooks",
+ "book": "kinney",
+ "title": "Hooks (الخطّافات)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Hooks",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--hooks.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-hooks-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "طلب في ملف مقابل شيفرة",
+   "title_en": "A request in a file versus code",
+   "items": [
+    "كتبت في التعليمات أن يشغّل المنسّق دائمًا",
+    "فنفّذ ذلك تسع مرات من عشر",
+    "والخطّاف شيفرة تعمل في كل مرة"
+   ],
+   "narration": "كتبت في ملف التعليمات أن يشغّل الوكيل المنسّق دائمًا، فنفّذ ذلك تسع مرات من عشر، وفي المرة العاشرة لم يفعل فاكتشفت الأمر في مراجعة الشيفرة. فجملة في ملف تعليمات هي طلب، أما الخطّاف فهو شيفرة تعمل في كل مرة، سواء تذكّر النموذج أم لم يتذكّر.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-hooks-p02",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "حدث دورة حياة وردّ فعل",
+   "title_en": "A lifecycle event and a fixed response",
+   "items": [
+    "يشغّل شيفرة حتمية عند حدث محدّد",
+    "ويرجع تغذية راجعة عند ذلك الحدث",
+    "لكنه لا يفرض مسارًا لا يمرّ به"
+   ],
+   "narration": "يشغّل الخطّاف شيفرة حتمية عند حدث دورة حياة: نقطة محددة في عمل الوكيل مثل بدء جلسة أو أداة على وشك أن تعمل. ويستطيع إرجاع تغذية راجعة عند ذلك الحدث، لكنه لا يستطيع فرض مسارات لا تمرّ به أصلًا. فخطّافات الفرض للقليل من القواعد التي يجب أن تصمد في كل مرة، والخطّافات الخفيفة كإشعار أو محمّل سياق لا بأس بها.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-hooks-p03",
+   "kicker": "العقد",
+   "kicker_en": "The contract",
+   "title": "رمز الخروج هو من يتكلّم",
+   "title_en": "The exit code does the talking",
+   "code": "#!/bin/bash\nif ! jq -e -s 'length == 1 and (.[0] | type == \"object\" and .tool_name == \"Bash\" and .tool_input.command == \"bun run lint\")' >/dev/null; then\n  echo \"Blocked: expected one Bash event for exactly bun run lint\" >&2\n  exit 2\nfi\nexit 0",
+   "code_caption": "خطّاف يقبل أمرًا واحدًا بالضبط ويحجب غيره",
+   "narration": "العقد مملّ إلى حدّ منعش: ترسل المنصة حدثًا بصيغة JSON إلى سكربتك عبر المدخل القياسي، ورمز الخروج هو من يتكلّم. فالخروج بالصفر لا اعتراض، وهو ليس مثل الموافقة، فقواعد الصلاحيات تبقى صاحبة الكلمة الأخيرة. والخروج بالاثنين حجب حيث يدعم الحدث الحجب، وكل ما كتبته إلى مخرَج الخطأ يصل إلى الوكيل فاشرح له السبب. وأي رمز آخر خطأ غير حاجب يمضي الإجراء معه قدمًا.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-hooks-p04",
+   "kicker": "المواضع",
+   "kicker_en": "Where",
+   "title": "ما لا تستطيع الأحداث حجبه",
+   "title_en": "What an event cannot block",
+   "items": [
+    "الحدث قبل الأداة يستطيع الحجب",
+    "وما بعد الأداة نُفّذ بالفعل فالتغذية الراجعة موضعه",
+    "وبدء الجلسة لا يوقفه رمز الخروج"
+   ],
+   "narration": "ليست كل الأحداث تستطيع الحجب: فالحدث بعد الأداة لا يستطيع ذلك لأن الأداة نُفّذت بالفعل، وبدء الجلسة كذلك لا يوقفه رمز الخروج. فالموضع الصحيح للحواجز هو الحدث قبل الأداة والحدث المتعلّق بالصلاحيات، وما بعد الأداة أفضل للتسجيل والتدقيق وإضافة السياق اللاحق.",
+   "reveal_at": "auto",
+   "duration": 20.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-hooks-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "كتابة خُطّافات جيدة",
+   "title_en": "Writing Good Hooks",
+   "title_px": 88,
+   "byline": "القسم التالي · كتابة خُطّافات جيدة",
+   "url": "/book/kinney/ai-development-setup/writing-good-hooks/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي كيف تكتب خطّافًا يستحقّ أن يبقى: كتابة خُطّافات جيدة.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "kinney/aws--iam-policy-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Solution",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--iam-policy-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-iam-policy-solution-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "سياسة تشرح نفسها",
+   "title_en": "A policy that explains itself",
+   "items": [
+    "السياسة الكاملة وأوامر توصيلها",
+    "وشرح لكل بيان فيها",
+    "لترى المنطق لا النتيجة النهائية"
+   ],
+   "narration": "هذا هو الحل الكامل لتمرين سياسة النشر: السياسة الكاملة، وأوامر سطر الأوامر لتوصيلها، وشرح لكل بيان. والغرض أن ترى المنطق لا النتيجة النهائية فقط، لأن السياسة التي تُنسخ بلا فهم تنجح اليوم وتفشل في أول تغيير، والسياسة التي تُفهم تُعدّل بأمان.",
+   "reveal_at": "auto",
+   "duration": 20.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-iam-policy-solution-p02",
+   "kicker": "البيانات",
+   "kicker_en": "The statements",
+   "title": "ثلاثة بيانات بأدوار مختلفة",
+   "title_en": "Three statements, three jobs",
+   "code": "{\n  \"Sid\": \"AllowS3ObjectSync\",\n  \"Effect\": \"Allow\",\n  \"Action\": [\"s3:PutObject\", \"s3:DeleteObject\"],\n  \"Resource\": \"arn:aws:s3:::my-frontend-app-assets/*\"\n}",
+   "code_caption": "أذونات مستوى الكائنات على محتوى الحاوية",
+   "narration": "السياسة تفصل بين أذونات مستوى الحاوية وأذونات مستوى الكائنات، وهي الحيلة الأساسية التي تجعل التحكّم في الوصول أقل اعتباطية. فالكتابة والحذف يحتاجان موردًا يشير إلى الكائنات داخل الحاوية، وسرد الحاوية يحتاج موردًا يشير إلى الحاوية نفسها، وإبطال الذاكرة يحتاج موردًا يشير إلى توزيع بعينه لا إلى كل التوزيعات. وكل بيان يسمّي دوره في معرّفه.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-iam-policy-solution-p03",
+   "kicker": "التوثيق",
+   "kicker_en": "Documentation",
+   "title": "ثلاثة بيانات أم بيان واحد",
+   "title_en": "Three statements or one",
+   "items": [
+    "يمكن دمج أذونات الحاوية في بيان واحد",
+    "لكن كل معرّف يشرح ما يخصّه",
+    "والوضوح يستحقّ كلفته حين تطول السياسة"
+   ],
+   "narration": "يمكنك دمج أذونات الحاوية في بيان واحد بمورَدين، وهو أقصر. أما نسخة الثلاثة بيانات فأكثر توثيقًا لذاتها: كل معرّف يخبرك بالضبط بما يخصّه ذلك القسم. وعندما تنمو السياسة إلى عشرة أو خمسة عشر بيانًا، فإن الوضوح الإضافي يغطّي كلفته، لأن ما يُقرأ في الحادثة هو المعرّفات لا المورَدات.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-iam-policy-solution-p04",
+   "kicker": "التوصيل",
+   "kicker_en": "Wiring",
+   "title": "أنشئ المبدأ واربطه",
+   "title_en": "Create the principal and attach",
+   "code": "aws iam create-user --user-name deploy-bot --region us-east-1 --output json\naws iam create-access-key --user-name deploy-bot --region us-east-1 --output json\naws iam create-policy --policy-name DeployBotPolicy \\\n  --policy-document file://deploy-bot-policy.json --region us-east-1 --output json",
+   "code_caption": "مستخدم ووصول وسياسة ثم ربطها",
+   "narration": "الجولة الكاملة: أنشئ المستخدم، وأنشئ مفاتيح الوصول، وأنشئ السياسة من الملف، ثم اربط السياسة بالمستخدم. والخطوة الأخيرة هي ما يثبت أنك لم تُنشئ نصًّا فحسب، بل مبدأً يستطيع المصادقة ضمن الحدود التي أردتها. فافحص الهوية بعده للتأكد من أنك تعمل بالمبدأ الصحيح لا بحسابك الإداري.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-iam-policy-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ما هو S3؟",
+   "title_en": "What is S3?",
+   "title_px": 88,
+   "byline": "القسم التالي · ما هو S3؟",
+   "url": "/book/kinney/aws/what-is-s3/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أول خطوة في مسار التخزين: ما هو S3؟",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

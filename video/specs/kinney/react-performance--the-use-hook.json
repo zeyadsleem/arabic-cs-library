@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-performance--the-use-hook",
+ "book": "kinney",
+ "title": "The use Hook (خُطّاف use)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "The use Hook",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--the-use-hook.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-the-use-hook-p01",
+   "kicker": "التغيير",
+   "kicker_en": "The change",
+   "title": "انتظار داخل المتن",
+   "title_en": "Await inside the body",
+   "items": [
+    "بدل إدارة حالات التحميل والخطأ",
+    "تفكّ الوعود وقيم السياق مباشرة",
+    "ويتولّى الحدّ التنسيق"
+   ],
+   "narration": "هذا الخطّاف يغيّر طريقة التعامل مع البيانات غير المتزامنة: بدلًا من إدارة حالات التحميل وحدود الأخطاء وحلّ الوعود بنفسك، تفكّ الوعود وقيم السياق مباشرة في متن مكوّنك، ويتولّى حدّ التحميل التنسيق. الأمر أشبه بامتلاك انتظار لمكوّنات الواجهة، لكن بتركيب أفضل ومعالجة أخطاء أنظف.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-the-use-hook-p02",
+   "kicker": "القديم",
+   "kicker_en": "Old way",
+   "title": "ثلاث حالات وأثر",
+   "title_en": "Three states and an effect",
+   "code": "function UserProfile({ userId }) {\n  const [user, setUser] = useState(null);\n  const [loading, setLoading] = useState(true);\n  const [error, setError] = useState(null);\n\n  useEffect(() => {\n    fetchUser(userId).then(setUser).catch(setError).finally(() => setLoading(false));\n  }, [userId]);\n}",
+   "code_caption": "تحميل وخطأ وبيانات",
+   "narration": "الطريقة القديمة تُدير ثلاث حالات وأثرًا: بيانات وتحميل وخطأ، مع ترتيب تحديثاتها. وهي تعمل، لكنها تكرّر الحالة نفسها في كل مكوّن يجلب بيانات، وتضع فرصة خطأ في كل تكرار. والحالة الثالثة التي تُنسى عادة هي الخطأ، فيظهر فراغ بلا تفسير حين يفشل الطلب.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-the-use-hook-p03",
+   "kicker": "الجديد",
+   "kicker_en": "New way",
+   "title": "سطر واحد بلا حالات",
+   "title_en": "One line, no states",
+   "code": "function UserProfile({ userId }) {\n  const user = use(fetchUser(userId));\n  return <div>{user.name}</div>;\n}",
+   "code_caption": "الوعد يُفكّ في المتن",
+   "narration": "الطريقة الجديدة تقرأ الوعد في سطر: يُفكّ في المتن، وإن لم يكن جاهزًا عُلّق العرض عند أقرب حدّ، وإن فشل التقطه حدّ الخطأ. فتختفي الحالات الثلاث، وتختفي معها احتمالات نسيان إحداها. والبساطة هنا ليست تجميلًا بل إزالة لمسؤولية كان كل مكوّن يعيد تنفيذها بطريقته.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-the-use-hook-p04",
+   "kicker": "الشروط",
+   "kicker_en": "Rules",
+   "title": "قواعد لا تُخالف",
+   "title_en": "Rules that cannot bend",
+   "items": [
+    "يُستدعى في التصيير لا في الأثر",
+    "ولا يُستدعى داخل شرط",
+    "والوعد يجب أن يكون مستقرًّا"
+   ],
+   "narration": "الخطّاف له قواعد صارمة: يُستدعى في التصيير لا في أثر، ولا يُستدعى داخل شرط، والوعد الذي يستهلكه يجب أن يكون مستقرًّا بين التصييرات. ومخالفة أي واحدة تُنتج تعليقًا لا ينتهي أو طلبًا يتكرّر في كل تصيير. والقواعد هنا ليست أسلوبًا بل شرط عمل: الخطّاف يعتمد على ترتيب الاستدعاء في كل تصيير.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-the-use-hook-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Suspense لجلب البيانات",
+   "title_en": "Suspense for Data Fetching",
+   "title_px": 88,
+   "byline": "القسم التالي · Suspense لجلب البيانات",
+   "url": "/book/kinney/react-performance/suspense-for-data-fetching/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتعمّق في جلب البيانات بهذا الأسلوب، انتقل إلى Suspense لجلب البيانات.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

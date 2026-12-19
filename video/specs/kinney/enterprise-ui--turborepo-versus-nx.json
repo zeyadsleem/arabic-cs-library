@@ -1,0 +1,106 @@
+{
+ "id": "kinney/enterprise-ui--turborepo-versus-nx",
+ "book": "kinney",
+ "title": "Turborepo versus Nx, Bazel, Lerna, and Friends (Turborepo مقابل Nx وBazel وLerna وأمثالها)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Turborepo versus Nx, Bazel, Lerna, and Friends",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--turborepo-versus-nx.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-turborepo-versus-nx-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "كل أداة تجيب سؤالًا آخر",
+   "title_en": "Each tool answers a different question",
+   "items": [
+    "مدير الحزم يجيب كيف تُثبَّت الحزم وتُربط",
+    "ومشغّل المهام يجيب كيف تعمل المهام بسرعة وبالترتيب",
+    "ومدير الإصدار يجيب كيف ننشر"
+   ],
+   "narration": "أبسط طريقة للتفكير في المشهد أن ترى أن كل أداة تجيب سؤالًا آخر: مدير الحزم يجيب كيف تُثبَّت الحزم وتُربط؛ ومشغّل المهام يجيب كيف تعمل المهام بسرعة وبالترتيب الصحيح؛ ومدير الإصدار يجيب كيف ندير سير عمل النشر لعدة حزم؛ ونظام البناء المغلق يجيب كيف نبني قاعدة كبيرة متعددة اللغات بضمانات صحة قوية. ومقارنتها كأنها فئة منتج واحدة خطأ يقع فيه كثيرون.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-turborepo-versus-nx-p02",
+   "kicker": "المهام",
+   "kicker_en": "Tasks",
+   "title": "المخزن المؤقت وتحليل المتأثر",
+   "title_en": "Caching and affected analysis",
+   "items": [
+    "تنسيق المهام عبر ملف واحد",
+    "وذاكرة محلية وبعيدة للنتائج",
+    "وتحليل المتأثر عبر أداة صغيرة"
+   ],
+   "narration": "ما يُحسّنه مشغّل المهام البسيط هو التنسيق والسرعة: تنسيق المهام عبر ملف واحد، وذاكرة محلية وبعيدة لنتائج المهام، وتحليل المتأثر عبر أداة صغيرة تعرف ما تغيّر. وهو يفعل ذلك وحده بلا منصة: لا توليد شيفرة ولا فرض حدود ولا إصدار. ولهذا يصلح كأقل ما تحتاجه للبدء، ويصير ناقصًا حين تكبر المنظمة وتحتاج سياسات.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-turborepo-versus-nx-p03",
+   "kicker": "المنصة",
+   "kicker_en": "Platform",
+   "title": "منصة كاملة مقابل مشغّل",
+   "title_en": "A full platform against a runner",
+   "items": [
+    "رسوم مشاريع ومهام من الدرجة الأولى",
+    "وتحليل المتأثر مدمج",
+    "وفرض حدود وتوليد شيفرة وإصدار"
+   ],
+   "narration": "المنصة الكبرى تعطي رسوم مشاريع ومهام من الدرجة الأولى، وتحليل المتأثر مدمجًا، وفرض حدود بين الوحدات، وتوليد شيفرة، وإصدارًا ونشرًا. والمقابل أنك تتبنّى نموذجها وتعلّمه لفريقك. والفارق الحقيقي ليس في قائمة القدرات بل في أي نموذج تريد أن يعرفه كل مطوّر: ملف مهام صغير، أو رسم مشاريع كامل.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-turborepo-versus-nx-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choice",
+   "title": "الحجم والسياسة يقودان القرار",
+   "title_en": "Size and policy drive the choice",
+   "items": [
+    "قاعدة بلغة واحدة وأدواتها معروفة",
+    "أو منظمة تريد سياسة بقدر السرعة",
+    "أو لغات متعددة بضمانات صحة"
+   ],
+   "narration": "إطار القرار بسيط إن كتبت شروطك أولًا: قاعدة شيفرة بلغة واحدة وفريق يعرف أدواته تناسبها الأداة الأبسط؛ ومنظمة تريد سياسة بقدر ما تريد سرعة تناسبها مدير المستودعات الأحادية؛ وقاعدة متعددة اللغات تحتاج ضمانات صحة قوية يناسبها نظام البناء المغلق. وأقصر جواب صادق أن تختار بحسب ما تحتاجه الآن، لا بحسب ما قد تحتاجه بعد ثلاث سنوات.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-turborepo-versus-nx-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمرين 4: إعداد المستودع الأحادي",
+   "title_en": "Exercise 4: Monorepo Setup",
+   "title_px": 88,
+   "byline": "التمرين 4 · إعداد المستودع الأحادي",
+   "url": "/book/kinney/enterprise-ui/monorepo-setup-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "إن أردت تطبيقًا عمليًا، فانتقل إلى التمرين الرابع: إعداد المستودع الأحادي.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

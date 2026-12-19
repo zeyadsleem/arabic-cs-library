@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--origin-access-control-for-s3",
+ "book": "kinney",
+ "title": "Origin Access Control for S3 (التحكّم في الوصول إلى الأصل في S3)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--origin-access-control-for-s3.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--origin-access-control-for-s3-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "حاوية مفتوحة خلف شبكة",
+   "title_en": "An open bucket behind a CDN",
+   "items": [
+    "التوزيع يعمل ويقدّم الملفات",
+    "والحاوية متاحة للعامة أيضًا",
+    "فأي أحد يقرأها مباشرة"
+   ],
+   "narration": "توزيعك يعمل ويجلب الملفات من حاويتك ويقدّمها عبر مواقع الحافة، لكن حاويتك متاحة للعامة أيضًا، فأي شخص يعرف عنوانها يقرأ ملفاتك مباشرة. والسؤال المشروع: من يهتم إن كان الموقع عامًا؟ تهتم لسببين: الكلفة، فنقل البيانات من التخزين أغلى من نقله عبر الشبكة، والتحكم، فالتوزيع يفرض إعداداتك ولا تفرضها الحاوية المكشوفة.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--origin-access-control-for-s3-p02",
+   "kicker": "الأداة",
+   "kicker_en": "The tool",
+   "title": "تحكم في الوصول إلى الأصل",
+   "title_en": "Origin access control",
+   "items": [
+    "مورد جديد يُنشأ للتوزيع",
+    "يوقّع الطلبات إلى الأصل",
+    "ويحلّ محل الهوية القديمة"
+   ],
+   "narration": "الإصلاح تحكم في الوصول إلى الأصل: مورد يُنشأ ويُربط بالتوزيع، فيوقّع طلبات التوزيع إلى الحاوية وحدها. وهو الخيار الموصى به الآن بدلًا من هوية الوصول القديمة التي ما زالت تعمل لكنها سلفه.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--origin-access-control-for-s3-p03",
+   "kicker": "الربط",
+   "kicker_en": "Attaching",
+   "title": "ثلاث خطوات",
+   "title_en": "Three steps",
+   "items": [
+    "اجلب التهيئة وبصمتها",
+    "وأضف التحكم وأفرغ الهوية القديمة",
+    "وأرسل التحديث"
+   ],
+   "narration": "ربط التحكم بالتوزيع ثلاث خطوات: اجلب التهيئة الحالية وبصمتها، ثم عدّل أصلها ليحمل معرّف التحكم ويُفرغ حقل الهوية القديمة، ثم أرسل التحديث بالبصمة. ولا تنسَ أن الحاوية لا تعرف عن التحكم شيئًا بعد: سياسة الحاوية هي التي تسمح للشبكة بالقراءة وترفض غيرها.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--origin-access-control-for-s3-p04",
+   "kicker": "الإغلاق",
+   "kicker_en": "Closing",
+   "title": "أعد حجب الوصول العام",
+   "title_en": "Turn public access back off",
+   "items": [
+    "الحاوية لم تعد تحتاج العامة",
+    "وأعد تفعيل الحجب",
+    "ثم تحقّق من الاثنين"
+   ],
+   "narration": "بعد أن تعمل السياسة، لم تعد حاويتك بحاجة إلى أن تكون متاحة للعامة، فأعد تفعيل حجب الوصول العام الذي عطّلته سابقًا. ثم تحقّق من الاثنين: أن الشبكة ما زالت تقدّم المحتوى بلا تغيير، وأن عنوان الحاوية المباشر يرفض الآن. إن نجح الاثنان فقد أغلقت الباب الخلفي دون أن يسقط الموقع.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--origin-access-control-for-s3-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سلوكات التخزين المؤقت وعمليات الإبطال",
+   "title_en": "Cache Behaviors and Invalidations",
+   "title_px": 88,
+   "byline": "القسم التالي · سلوكات التخزين المؤقت وعمليات الإبطال",
+   "url": "/book/kinney/aws/cache-behaviors-and-invalidations/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى سلوكات التخزين المؤقت وعمليات الإبطال.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--connecting-dynamodb-to-lambda",
+ "book": "kinney",
+ "title": "Connecting DynamoDB to Lambda (ربط DynamoDB بـ Lambda)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--connecting-dynamodb-to-lambda.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--connecting-dynamodb-to-lambda-p01",
+   "kicker": "الحلقة",
+   "kicker_en": "The loop",
+   "title": "من المتصفّح إلى الجدول",
+   "title_en": "From the browser to the table",
+   "items": [
+    "الواجهة تجري استدعاء",
+    "والواجهة تطلق الدالة",
+    "والدالة تقرأ الجدول وتكتب"
+   ],
+   "narration": "لديك كل القطع: جدول لتخزين البيانات، ودالة لتشغيل الشيفرة، وواجهة HTTP لعرضها. والآن توصلها في الحلقة التي يحتاجها كل تطبيق أمامي متكامل: متصفّح المستخدم يجري استدعاء إلى الواجهة، والواجهة تطلق الدالة، والدالة تقرأ من الجدول وتكتب فيه، ثم تعود الاستجابة على الطريق نفسه.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--connecting-dynamodb-to-lambda-p02",
+   "kicker": "الأذونات",
+   "kicker_en": "Permissions",
+   "title": "العمليات التي يستخدمها المعالج فقط",
+   "title_en": "Only the operations the handler uses",
+   "items": [
+    "سياسة على الجدول المحدد",
+    "وبالعمليات المستخدمة فقط",
+    "ولا أكثر من ذلك"
+   ],
+   "narration": "تحتاج الدالة إذنًا لتنفيذ عمليات الجدول. والسياسة الصحيحة تمنح العمليات التي يستخدمها معالجك بالضبط، على الجدول المحدد، لا أكثر: القراءة والكتابة والتحديث والحذف كما تحتاجها، لا إذنًا على كل الجداول ولا على كل عمليات الخدمة.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--connecting-dynamodb-to-lambda-p03",
+   "kicker": "الاسم",
+   "kicker_en": "The name",
+   "title": "اسم الجدول من البيئة",
+   "title_en": "The table name comes from the environment",
+   "items": [
+    "التضمين المباشر يعمل",
+    "ومتغيّر البيئة يجعل الدالة قابلة للنقل",
+    "بين التطوير والإنتاج"
+   ],
+   "narration": "تضمين اسم الجدول في الشيفرة يعمل، لكن متغيّر البيئة يجعل دالتك قابلة للنقل بين البيئات: التطوير والتهيئة والإنتاج. فحدّث إعداد الدالة بمتغيّر يحمل الاسم، واقرأه في المعالج، فتصير الشيفرة نفسها تعمل في بيئات مختلفة بلا تعديل.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--connecting-dynamodb-to-lambda-p04",
+   "kicker": "الملكية",
+   "kicker_en": "Ownership",
+   "title": "معرّف المستخدم من الرمز",
+   "title_en": "The user id comes from the token",
+   "items": [
+    "لا تثق بمعرّف يأتي في الجسم",
+    "وخذه من رمز التحقق",
+    "فالملكية تُفرض في الخادم"
+   ],
+   "narration": "في معالج كامل لعمليات العناصر، القاعدة الأمنية أن معرّف المستخدم يجب أن يأتي من رمز التحقق لا من جسم الطلب: لو أخذته من الجسم لأمكن لأي أحد قراءة بيانات غيره بكتابة معرّف آخر. وبعد النشر والاختبار من الواجهة تصير الحلقة كاملة: حاوية تستضيف الملفات، وشبكة توصيل تقدّمها، وتوجيه يوجّه النطاق، وواجهة HTTP، ودالة، وجدول.",
+   "duration": 27.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--connecting-dynamodb-to-lambda-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمرين: بناء واجهة API للبيانات باستخدام DynamoDB",
+   "title_en": "Exercise: Build a Data API with DynamoDB",
+   "title_px": 88,
+   "byline": "القسم التالي · تمرين: بناء واجهة API للبيانات باستخدام DynamoDB",
+   "url": "/book/kinney/aws/dynamodb-lambda-exercise/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تمرين: بناء واجهة API للبيانات باستخدام DynamoDB.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

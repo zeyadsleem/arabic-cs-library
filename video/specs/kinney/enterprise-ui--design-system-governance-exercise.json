@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--design-system-governance-exercise",
+ "book": "kinney",
+ "title": "Exercise 7: Design System Governance (التمرين السابع: حوكمة نظام التصميم)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Exercise 7: Design System Governance",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--design-system-governance-exercise.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-design-system-governance-exercise-p01",
+   "kicker": "الحال",
+   "kicker_en": "The state",
+   "title": "ملف رموز لا يستخدمه أحد",
+   "title_en": "A tokens file nobody uses",
+   "items": [
+    "ملف الرموز موجود في حزمة الواجهة",
+    "لكن المكوّنات تثبّت الأصناف والألوان بنفسها",
+    "فهو زينة لا أكثر"
+   ],
+   "narration": "حزمة الواجهة تحتوي ملف رموز يصدّر ثوابت الألوان والتباعد وأنصاف الأقطار، لكن لا يستخدمه أي مكوّن فعليًّا: الزر يثبّت أصناف الأنماط مباشرة، وبطاقة الإحصاء تثبّت ألوان حدودها ونصها بنفسها. فملف الرموز موجود لكنه زينة لا أكثر، والحوكمة تبدأ من ربطه بما يستخدمه الناس فعلًا.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-design-system-governance-exercise-p02",
+   "kicker": "الربط",
+   "kicker_en": "Wiring",
+   "title": "رموز تصير خصائص",
+   "title_en": "Tokens become custom properties",
+   "code": ":root {\n  --color-primary: #2563eb;\n  --color-primary-hover: #1d4ed8;\n  --color-secondary: #64748b;\n  --color-success: #22c55e;\n  --color-danger: #ef4444;\n  --color-border: #e2e8f0;\n  --color-text: #0f172a;\n}",
+   "code_caption": "طبقة خصائص وسيطة بين الرموز والمكوّنات",
+   "narration": "تربط نظام الرموز بالمكوّنات عبر خصائص مخصّصة: تُعلن الرموز خصائص في الجذر، وتستهلكها المكوّنات بأسمائها. فتصير قيمة واحدة في مكان واحد، وتغييرها يغيّر كل من يستخدمها. والطبقة الوسيطة مهمة لأنها تفصل اسم المعنى عن قيمته، فتستطيع أن تغيّر اللون دون أن تلمس مكوّنًا واحدًا.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-design-system-governance-exercise-p03",
+   "kicker": "الاختبار",
+   "kicker_en": "The test",
+   "title": "اختبار بصري يلتقط غير المقصود",
+   "title_en": "A visual test that catches the unintended",
+   "items": [
+    "اختبار انحدار بصري يلتقط الفرق",
+    "فتعرف أن تعديل رمز غيّر ما لم تقصده",
+    "قبل أن يراه المستخدم"
+   ],
+   "narration": "تضيف اختبارات انحدار بصري تلتقط التغييرات غير المقصودة عند تعديل الرموز. فالحوكمة ليست وثيقة تقول من يوافق، بل اختبار يفشل حين يتغيّر شكل مكوّن لم تقصد تغييره. وهذا يحوّل النقاش من رأي إلى فرق مرئي، ويجعل تعديل رمز واحد عملية تعرف أثرها قبل الدمج لا بعده.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-design-system-governance-exercise-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The boundary",
+   "title": "من يملك الرمز ومن يستهلكه",
+   "title_en": "Who owns the token and who consumes it",
+   "items": [
+    "الملكية على الرمز لا على المكوّن",
+    "فالفريق يستهلك ولا يثبّت قيمًا",
+    "وإلا عاد النظام إلى الأصناف المثبّتة"
+   ],
+   "narration": "الحدّ الحقيقي في الحوكمة أن ملكية القيمة على الرمز لا على المكوّن: الفرق تستهلك ولا تثبّت قيمًا بنفسها. فإن سمحت لكل مكوّن أن يثبّت لونه عاد النظام إلى ما كان عليه بعد جلسة واحدة. ولهذا يُقاس نجاح الحوكمة بعدد المكوّنات التي تقرأ من الرموز، لا بعدد الرموز في الملف.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-design-system-governance-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Figma للمطوّرين",
+   "title_en": "Figma for Developers",
+   "title_px": 88,
+   "byline": "القسم التالي · Figma للمطوّرين",
+   "url": "/book/kinney/figma/index/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي كتاب Figma للمطوّرين: Figma للمطوّرين.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

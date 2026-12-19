@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--uploading-and-organizing-files",
+ "book": "kinney",
+ "title": "Uploading and Organizing Files (رفع الملفات وتنظيمها)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--uploading-and-organizing-files.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--uploading-and-organizing-files-p01",
+   "kicker": "أمران",
+   "kicker_en": "Two commands",
+   "title": "النسخ للملف والمزامنة للنشر",
+   "title_en": "Copy for one file, sync for deploys",
+   "items": [
+    "الأول ينسخ ما تسميه",
+    "والثاني يرفع الفروق وحدها",
+    "فالنشر يستخدم الثاني"
+   ],
+   "narration": "للإدخال إلى S3 أمران: الأول ينسخ ما تسميه، ملفًا واحدًا أو دليلًا كاملًا بعلم التكرار، والثاني يزامن دليلًا محليًا مع الحاوية ولا يرفع إلا ما تغيّر بعد مقارنة الأحجام والأختام الزمنية. النشر يستخدم الثاني، لأن رفع حفنة حزم أسرع من رفع البناء كله.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--uploading-and-organizing-files-p02",
+   "kicker": "الحذف والاستثناء",
+   "kicker_en": "Deletion and exclusion",
+   "title": "المرآة تحتاج علمًا صريحًا",
+   "title_en": "Mirroring needs an explicit flag",
+   "items": [
+    "بلا حذف تبقى الملفات القديمة",
+    "ومع الحذف تصير الحاوية مرآة",
+    "والاستثناء يمنع الخرائط وملفات النظام"
+   ],
+   "narration": "المزامنة لا تحذف افتراضيًا، فالملف الذي حذفته محليًا يبقى في الحاوية. وعلم الحذف يجعلها مرآة دقيقة، وهو خطر إن لم تكن الإصدارات مفعّلة لأن ما يُحذف لا يعود. ويستثني علمان ما لا تريد رفعه، كخرائط الشيفرة وملفات النظام المخفية.",
+   "duration": 17.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--uploading-and-organizing-files-p03",
+   "kicker": "نوع المحتوى",
+   "kicker_en": "Content type",
+   "title": "سكربت سليم لا يعمل",
+   "title_en": "A valid script that will not run",
+   "items": [
+    "التخمين يصيب في الشائع",
+    "ويخطئ في الصيغ الأحدث",
+    "ونوع خاطئ يوقف التنفيذ"
+   ],
+   "narration": "عند الرفع يخمّن سطر الأوامر نوع المحتوى من الامتداد، ويصيب في الشائع ويخطئ في الصيغ الأحدث. ونوع خاطئ يعني أن المتصفح يرفض تنفيذ السكربت مهما كان الملف سليمًا. فإن حمل الموقع ولم يعمل، فافحص نوع المحتوى أولًا، واضبطه صراحةً عند الحاجة.",
+   "duration": 18.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--uploading-and-organizing-files-p04",
+   "kicker": "التنظيم",
+   "kicker_en": "Organizing",
+   "title": "بادئات وأسماء مجزّأة",
+   "title_en": "Prefixes and hashed names",
+   "items": [
+    "لا مجلدات بل بادئات في المفتاح",
+    "وأسماء مجزّأة في كل بناء",
+    "فلا تتداخل نسخة مخزّنة قديمة"
+   ],
+   "narration": "لا مجلدات في S3، بل بادئات داخل المفتاح، وكل أداة تعاملها كمجلدات. وأدوات البناء تضع تجزئة المحتوى في اسم الملف، فيأخذ كل بناء أسماء جديدة ولا تتداخل نسخة قديمة في ذاكرة المتصفح مع الجديدة. وبهذا يتناغم الرفع مع سلوك التخزين المؤقت.",
+   "duration": 18.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--uploading-and-organizing-files-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "سياسات الحاويات والوصول العام",
+   "title_en": "Bucket Policies and Public Access",
+   "title_px": 88,
+   "byline": "القسم التالي · سياسات الحاويات والوصول العام",
+   "url": "/book/kinney/aws/bucket-policies-and-public-access/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: سياسات الحاويات والوصول العام، أي من يستطيع قراءة ما رفعته ومن لا يستطيع.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

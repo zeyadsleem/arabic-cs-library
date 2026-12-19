@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--s3-versioning-lifecycle-and-cost",
+ "book": "kinney",
+ "title": "Versioning, Lifecycle Rules, and Cost (الإصدارات وقواعد دورة الحياة والكلفة)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--s3-versioning-lifecycle-and-cost.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--s3-versioning-lifecycle-and-cost-p01",
+   "kicker": "شبكة الأمان",
+   "kicker_en": "The safety net",
+   "title": "الكتابة الأخيرة لا تفوز بعد اليوم",
+   "title_en": "Last write no longer wins",
+   "items": [
+    "بدون الإصدارات يُستبدل القديم بصمت",
+    "ومعها يبقى كل إصدار بمعرّفه",
+    "والحذف يصير علامة لا إزالة"
+   ],
+   "narration": "بدون الإصدارات يكون التخزين نظام «الكتابة الأخيرة تفوز»: ترفع صفحة جديدة فيُستبدل القديم بصمت، وتحذف ملفًا فيختفي نهائيًا بلا سلة محذوفات ولا تراجع. ومع تمكين الإصدارات تحتفظ الحاوية بكل إصدار بمعرّفه، والحذف يضيف علامة حذف بدل أن يزيل الكائن، فتصبح النسخة الحالية غير مرئية وكل ما قبلها قابلًا للاسترجاع.",
+   "duration": 22.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--s3-versioning-lifecycle-and-cost-p02",
+   "kicker": "مشكلة الكلفة",
+   "kicker_en": "The cost problem",
+   "title": "كل إصدار يخزّن ويُحسب",
+   "title_en": "Every version is stored and billed",
+   "items": [
+    "الاحتفاظ بكل شيء يرفع الفاتورة",
+    "فالقواعد تحدّد ما يبقى وكم",
+    "وتنقل القديم إلى طبقة أرخص"
+   ],
+   "narration": "الإصدارات تحمي عملك وتضاعف فاتورتك في الوقت نفسه، لأن كل إصدار يُخزَّن ويُحسب. ولهذا لا تترك الحاوية تحتفظ بكل شيء إلى الأبد: قواعد دورة الحياة تحدّد ما يبقى وكم يبقى، وتنقل ما مضى إلى طبقة تخزين أرخص، وتحذف ما انتهى أجله. والاحتفاظ بلا قاعدة عادةً ليس أمانًا بل فاتورة مؤجّلة.",
+   "duration": 22.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--s3-versioning-lifecycle-and-cost-p03",
+   "kicker": "قواعد دورة الحياة",
+   "kicker_en": "Lifecycle rules",
+   "title": "انتقال وانتهاء بموعد",
+   "title_en": "Transition and expiry on a schedule",
+   "items": [
+    "انقل إلى طبقة أرخص بعد مدة",
+    "واحذف الإصدارات القديمة",
+    "واحتفظ بعدد محدود منها"
+   ],
+   "narration": "قاعدة دورة الحياة تصف انتقالًا أو انتهاءً بعد مدة: انقل إلى طبقة أرخص بعد عدد من الأيام، واحذف الإصدارات القديمة بعد مدة أطول، أو احتفظ بعدد محدود من الإصدارات وأزل ما زاد. والقاعدة التي تُكتب في وقت مبكر توفّر أكثر من التي تُكتب بعد أن تتراكم الفاتورة، لأنها تمنع التراكم لا تعالجه.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--s3-versioning-lifecycle-and-cost-p04",
+   "kicker": "ما تحمي منه",
+   "kicker_en": "What it protects you from",
+   "title": "نشر سيئ وحذف عرضي",
+   "title_en": "A bad deploy and a wrong delete",
+   "items": [
+    "بناء سيئ يُرجع بإصدار سابق",
+    "وحذف عرضي يُصلح بإزالة العلامة",
+    "والكتابة فوق ملف تُسترجع"
+   ],
+   "narration": "ثلاث حوادث تحمي منها الإصدارات: بناء سيئ تتراجع عنه بإصدار سابق، وحذف عرضي تُصلحه بإزالة علامة الحذف، وكتابة فوق الملف الخطأ تسترجع نسخته السابقة. وهي الحوادث نفسها التي تجعل فريقًا كاملًا يتوقّف عن النشر بعد أول مرة، فالإصدارات ليست ميزة إضافية بل شرط للجرأة في النشر.",
+   "duration": 20.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--s3-versioning-lifecycle-and-cost-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أمثلة على SDK الخاص بـ S3",
+   "title_en": "S3 SDK Examples",
+   "title_px": 88,
+   "byline": "القسم التالي · أمثلة على SDK الخاص بـ S3",
+   "url": "/book/kinney/aws/s3-sdk-examples/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: أمثلة على SDK الخاص بـ S3، أي العمليات نفسها من الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

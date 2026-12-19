@@ -1,0 +1,97 @@
+{
+ "id": "kinney/aws--acm-certificate-exercise",
+ "book": "kinney",
+ "title": "Exercise: Request and Validate a Certificate (تمرين: طلب شهادة والتحقّق منها)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Exercise: Request and Validate a Certificate",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--acm-certificate-exercise.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-acm-certificate-exercise-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "شهادة صالحة لنطاقك",
+   "title_en": "A valid certificate for your domain",
+   "items": [
+    "اطلب شهادة تغطّي النطاق وكل فروعه",
+    "وأضف سجلات التحقّق في نظام الأسماء",
+    "وتحقّق من أن الجهة أصدرت الشهادة"
+   ],
+   "narration": "قرأت عن مدير الشهادات والتحقّق عبر نظام الأسماء، والآن ستفعل ذلك فعلًا: اطلب شهادة، وأضف سجلات التحقّق، وتحقّق من أن الخدمة أصدرت الشهادة. وبحلول نهاية هذا التمرين سيكون لديك شهادة صالحة في المنطقة الشمالية الشرقية جاهزة للإرفاق بتوزيع الواجهة.",
+   "reveal_at": "auto",
+   "duration": 19.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-acm-certificate-exercise-p02",
+   "kicker": "الطلب",
+   "kicker_en": "Requesting",
+   "title": "اطلب شهادة تغطّي الفروع",
+   "title_en": "Request a certificate that covers the subdomains",
+   "code": "aws acm request-certificate \\\n  --domain-name example.com \\\n  --subject-alternative-names \"*.example.com\" \\\n  --validation-method DNS \\\n  --region us-east-1 \\\n  --output json",
+   "code_caption": "طلب شهادة للنطاق الجذري وكل النطاقات الفرعية",
+   "narration": "اطلب شهادة تغطّي النطاق الجذري وكل النطاقات الفرعية، بطريقة التحقّق عبر نظام الأسماء وفي المنطقة التي تحتاجها. ويجب أن ترى استجابة تتضمّن معرّف الشهادة، فاحفظ هذه القيمة لأنك ستحتاجها في الخطوات المتبقية. ونقطة التحقّق هنا أن الأمر اكتمل دون أخطاء وأن المنطقة محدّدة صراحةً.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-acm-certificate-exercise-p03",
+   "kicker": "السجلات",
+   "kicker_en": "Records",
+   "title": "استرجع سجلات التحقّق",
+   "title_en": "Retrieve the validation records",
+   "code": "aws acm describe-certificate \\\n  --certificate-arn <your-certificate-arn> \\\n  --region us-east-1 \\\n  --output json \\\n  --query \"Certificate.DomainValidationOptions[*].{Domain:DomainName,Name:ResourceRecord.Name,Value:ResourceRecord.Value,Status:ValidationStatus}\"",
+   "code_caption": "اسم السجل وقيمته لكل نطاق في الشهادة",
+   "narration": "احصل على سجلات التحقّق التي تحتاج الخدمة إلى إضافتها في نظام الأسماء. تُظهر المخرجات سجلًا أو أكثر مع حالة التحقّق الخاصة به، فدوّن الاسم والقيمة لكل سجل لأنك تحتاج إلى إضافتهما. وإن كان النطاق مستضافًا عند المزوّد نفسه فأبسط نهج هو زر إنشاء السجلات في وحدة التحكّم، وإن كان في مكان آخر فأضفها يدويًّا بنوع السجل واسمه وقيمته.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-acm-certificate-exercise-p04",
+   "kicker": "الانتظار",
+   "kicker_en": "Waiting",
+   "title": "انتظر ثم تحقّق",
+   "title_en": "Wait, then verify",
+   "code": "aws acm wait certificate-validated \\\n  --certificate-arn <your-certificate-arn> \\\n  --region us-east-1\n\naws acm describe-certificate \\\n  --certificate-arn <your-certificate-arn> \\\n  --region us-east-1 \\\n  --output json \\\n  --query \"Certificate.{Status:Status,Domains:SubjectAlternativeNames,Renewal:RenewalEligibility}\"",
+   "code_caption": "انتظار التحقّق ثم قراءة الحالة والنطاقات والتجديد",
+   "narration": "انتظر التحقّق بأمر الانتظار، ثم اقرأ الحالة والنطاقات وأهلية التجديد. الشهادة الجاهزة تُظهر حالة صادرة وقائمة نطاقات تطابق ما طلبته وأهلية تجديد، وإذا بقيت الحالة معلّقة فالسبب في السجلات غالبًا. وإتقان هذا من المحاولة الأولى يعني شيئًا أقل لتنقّحه عند ربط التوزيع، ثم لا تنسَ التنظيف بحذف الشهادة إن لم تعد تحتاجها.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-acm-certificate-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "تمرين: طلب شهادة والتحقّق منها · الحل",
+   "url": "/book/kinney/aws/acm-certificate-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية حلّ هذا التمرين خطوة بخطوة: الحل.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

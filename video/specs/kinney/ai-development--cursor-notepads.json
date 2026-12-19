@@ -1,0 +1,108 @@
+{
+ "id": "kinney/ai-development--cursor-notepads",
+ "book": "kinney",
+ "title": "Notepads Migration (ترحيل الدفتر)",
+ "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-notepads.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-notepads-p01",
+   "kicker": "الحالة",
+   "kicker_en": "The state",
+   "title": "الدفتر أُهمل والدرس الترحيل",
+   "title_en": "The notepad is gone, the lesson is migration",
+   "items": [
+    "الدفاتر لم تعد في سير العمل الحالي",
+    "والصفحة تُبقي المسار القديم حيًّا",
+    "لأن الروابط الخارجية قد تشير إليه"
+   ],
+   "narration": "أُهملت دفاتر Cursor في 2025، فلا تُدخل الدفاتر في سير عمل حالي. وإذا وجدت واحدًا في دورة أقدم أو عملية فريق أو إعداد شخصي، فرحّل المحتوى إلى مصدر دائم يطابق طريقة استخدام المعلومة. وهذه الصفحة تُبقي المسار القديم حيًّا لأن الروابط الخارجية قد لا تزال تشير هنا، ودرسها الترحيل لا الاستخدام.",
+   "duration": 23.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-notepads-p02",
+   "kicker": "إلى أين يذهب",
+   "kicker_en": "Where it goes now",
+   "title": "لكل نوع مكانه",
+   "title_en": "Each kind of note has a home",
+   "items": [
+    "الإرشاد المتكرر يصير قاعدة مشروع",
+    "وسير العمل متعدد الخطوات يصير مهارة",
+    "والسياسة كلها إلى توثيق مملوك للمستودع"
+   ],
+   "narration": "الإرشاد السلوكي المتكرر يصير قاعدة مشروع، وسير العمل متعدد الخطوات يصير مهارة، والتفضيلات الشخصية التي لا ينبغي أن تسكن في المستودع تصير ذكريات أو قواعد مستخدم، والشروح الطويلة وملاحظات المعمارية ومواد الإعداد تصير ملفات عادية في المستودع، وسياسة الفريق بأكملها تنتمي إلى توثيق مملوك للمستودع.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-notepads-p03",
+   "kicker": "مثال",
+   "kicker_en": "An example",
+   "title": "ملاحظة تصير قاعدة مُنطَّقة",
+   "title_en": "A note becomes a scoped rule",
+   "items": [
+    "تحقّق من المدخل عند الحدود",
+    "وأعد شكل الخطأ النوعي نفسه",
+    "وحدّث أقرب اختبار قبل أن تعلن الإنجاز"
+   ],
+   "narration": "قد يحمل دفتر قديم ملاحظة تقول: عند تعديل مسارات الواجهة البرمجية استخدم التحقّق وأعد أخطاء نوعية وحدّث الاختبارات. ينبغي أن تصير قاعدة مشروع مُنطَّقة على ملفات المسارات، فيها وصف ونطاق وشرط عدم التطبيق الدائم، وتعليمات صريحة: تحقّق من المدخل عند الحدود، وأعد شكل الخطأ النوعي نفسه، وحدّث أقرب اختبار، وشغّل أمر الاختبار الموجّه. وإذا حمل الدفتر قائمة تحقق للإصدار فانقلها إلى مهارة.",
+   "duration": 28.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-notepads-p04",
+   "kicker": "ما لا يُنقل",
+   "kicker_en": "What not to migrate",
+   "title": "احذف بدل أن تحفظ",
+   "title_en": "Delete rather than preserve",
+   "items": [
+    "الطلبات المؤقتة وتوصيات النماذج القديمة",
+    "والتوثيق المنسوخ والملاحظات البائتة",
+    "فترحيل السياق السيّئ يمنحه مجلدًا جديدًا فقط"
+   ],
+   "narration": "لا تحافظ على محتوى دفتر بائد لمجرد أنه كان موجودًا. احذف الطلبات المؤقتة، وتوصيات النماذج القديمة، والتوثيق المنسوخ، والملاحظات التي لم تعد تطابق المستودع. فترحيل السياق السيّئ يمنحه مجلدًا جديدًا فقط، ويُطيل عمر معلومة خاطئة.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--cursor-notepads-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وكلاء السحابة",
+   "title_en": "Cloud Agents",
+   "title_px": 88,
+   "byline": "القسم التالي · وكلاء السحابة",
+   "url": "/book/kinney/ai-development/cursor-background-agents/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: وكلاء السحابة، وما تتضمنه بيئتهم وكيف تُراجع أعمالهم.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

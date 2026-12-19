@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-typescript--routing-and-parameters-typing",
+ "book": "kinney",
+ "title": "Routing and Typed URL Parameters (التوجيه والمعاملات المُنوَّعة النوع)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Routing and Typed URL Parameters",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--routing-and-parameters-typing.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-routing-and-parameters-typing-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "عنوان نصّي بلا ضمان",
+   "title_en": "A string URL with no guarantees",
+   "items": [
+    "العناوين تحمل بيانات وحالة",
+    "لكنها افتراضيًا نصوص",
+    "فمعامل قد يكون أي شيء"
+   ],
+   "narration": "عناوين المسارات هي واجهة الويب: تحمل البيانات والحالة والنوايا. لكنها افتراضيًا مجرد نصوص، فمعامل المعرّف قد يكون نصًّا لا يشبه رقمًا، ويسمح لك المترجم بتمريره إلى دالة تتوقّع عددًا. والتوجيه المنوَّع النوع يجعل العناوين آمنة كبقية التطبيق، فيُلتقط الخطأ عند الترجمة لا عند المستخدم.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-routing-and-parameters-typing-p02",
+   "kicker": "الفخ",
+   "kicker_en": "The trap",
+   "title": "تأكيد غير آمن",
+   "title_en": "A non-null assertion",
+   "code": "const { userId } = useParams(); // string | undefined\nconst id = parseInt(userId!); // the ! hides the danger",
+   "code_caption": "علامة التعجّب تُسكت المترجم",
+   "narration": "الطريقة الشائعة تقرأ المعامل ثم تستخدم علامة التعجّب لإسكات الشك، فيمرّ كل شيء. والمشاكل واضحة: القيمة قد تكون غائبة أو مشوّهة، والعلامة تُخفي ذلك، ولا ضمان عند الترجمة بوجود المعامل. والقاعدة أن تُعامل علامة التعجّب كإشارة خطر لا كحلّ: كل واحدة تخفي فحصًا كان يجب أن يحدث.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-routing-and-parameters-typing-p03",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "مخطط للمعاملات",
+   "title_en": "A schema for the parameters",
+   "code": "import { z } from 'zod';\n\nexport const userParamsSchema = z.object({\n  userId: z.coerce.number().int().positive(),\n});\n\nconst { userId } = userParamsSchema.parse(useParams());",
+   "code_caption": "معامل يُحوَّل ويُفحص",
+   "narration": "الحل أن يُعرَّف مخطط للمعاملات: يُحوَّل النص إلى رقم، ويُفحص أن يكون صحيحًا موجبًا، ثم يُقرأ منه. فتصير القيمة مضمونة عند الاستخدام، ويُرفض العنوان المشوّه عند الحدّ. والقاعدة أن تفحص المعاملات كما تفحص جسم الطلب: هي مدخل خارجي لا يقلّ عنها خطورة، وقد يأتي من رابط كتبه أحدهم.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-routing-and-parameters-typing-p04",
+   "kicker": "البحث",
+   "kicker_en": "Query",
+   "title": "معاملات البحث غرب بلا قانون",
+   "title_en": "Query parameters are the wild west",
+   "items": [
+    "قد تكون غائبة أو مكرّرة أو مشوّهة",
+    "فلا تُقرأ مباشرة",
+    "بل تمرّ على مخطط كغيرها"
+   ],
+   "narration": "معاملات البحث أسوأ من معاملات المسار: قد تكون غائبة أو مكرّرة أو بقيمة غير متوقّعة، لأن المستخدم يستطيع تعديل العنوان كما يشاء. فتمريرها على مخطط كغيرها هو الحدّ الأدنى. ومن يقرأها مباشرة ويحوّلها بلا فحص يبني على افتراض أن الرابط سليم، وهو افتراض يخيبه أول رابط مشارَك بين مستخدمين.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-routing-and-parameters-typing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التصيير من جانب الخادم المتدفق مع TypeScript",
+   "title_en": "Streaming SSR with TypeScript",
+   "title_px": 88,
+   "byline": "القسم التالي · التصيير من جانب الخادم المتدفق مع TypeScript",
+   "url": "/book/kinney/react-typescript/streaming-ssr-typescript/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى التصيير المتدفق مع الأنواع، انتقل إلى التصيير من جانب الخادم المتدفق مع TypeScript.",
+   "reveal_at": "auto",
+   "duration": 9.0
+  }
+ ]
+}

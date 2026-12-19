@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--route-53-dns-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Solution",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--route-53-dns-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-route-53-dns-solution-p01",
+   "kicker": "الحل",
+   "kicker_en": "The solution",
+   "title": "كل خطوة بأمرها وناتجها",
+   "title_en": "Every step with its command and output",
+   "items": [
+    "حل تمرين نظام الأسماء",
+    "بأوامر دقيقة ومخرجات متوقعة",
+    "وإرشادات لاستكشاف الأخطاء"
+   ],
+   "narration": "هذا حل تمرين نظام الأسماء: كل خطوة بأوامرها الدقيقة ومخرجاتها المتوقعة وإرشادات استكشاف الأخطاء. والغرض أن تقارن ما تراه بما يُتوقّع في كل خطوة، فتعرف أين انحرفت إن انحرفت، بدلًا من أن تصل إلى النهاية وتجد الموقع لا يعمل دون أن تعرف أي خطوة فشلت.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-route-53-dns-solution-p02",
+   "kicker": "السجلات",
+   "kicker_en": "Alias records",
+   "title": "سجل بديل عند جذر المنطقة",
+   "title_en": "An alias record at the zone apex",
+   "items": [
+    "سجل البديل يتيح للنطاق الجذر أن يشير إلى التوزيع",
+    "من غير خرق قواعد السجلات المعتادة",
+    "فلا تحتاج اسمًا فرعيًّا لتشير إلى الواجهة"
+   ],
+   "narration": "سجلات البديل تتيح لنطاق الجذر أن يشير إلى شبكة التوزيع دون خرق قواعد نظام الأسماء المعتادة بشأن السجلات المستعارة عند جذر المنطقة. وهذا هو ما يجعل موقعك يعمل على النطاق المجرّد لا على اسم فرعي فقط. ومن هنا تظهر قيمة هذه السجلات: هي التي تحوّل نطاقًا مسجّلًا إلى عنوان يفتح الموقع فعلًا.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-route-53-dns-solution-p03",
+   "kicker": "التفويض",
+   "kicker_en": "Delegation",
+   "title": "لا تصبح موثوقًا إلا بالتفويض",
+   "title_en": "You are authoritative only after delegation",
+   "items": [
+    "خوادم الأسماء في المنطقة هي العنوان",
+    "والمسجّل يجب أن يفوّض النطاق إليها",
+    "فتغيير خوادم الأسماء يهمّ بقدر إنشاء السجلات"
+   ],
+   "narration": "لا تصبح الخدمة موثوقة للنطاق إلا بعد أن يفوّض المسجّل النطاق إلى خوادم أسمائها، ولهذا فإن تغييرات خوادم الأسماء تهمّ بقدر ما يهمّ إنشاء السجلات. فمنطقة مليئة بالسجلات الصحيحة لا تفيد إن كان العالم يسأل خادمًا آخر. وهذا أكثر ما يُنسى: السجلات مضبوطة والتفويض لم يكتمل.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-route-53-dns-solution-p04",
+   "kicker": "الإثبات",
+   "kicker_en": "Proof",
+   "title": "أداتان تثبتان أن المكدّس يعمل",
+   "title_en": "Two tools prove the stack works",
+   "items": [
+    "استعلم عن الاسم بأداة نظام الأسماء",
+    "ثم افتح الموقع في المتصفح",
+    "فالإعداد على الورق ليس دليلًا"
+   ],
+   "narration": "التحقّق بأداة نظام الأسماء والمتصفح معًا يثبت أن المكدّس من الأسماء إلى التشفير إلى التوزيع يعمل فعلًا، لا أنه مُعدّ على الورق فقط. فالأداة تخبرك أن الاسم يشير إلى العنوان الصحيح، والمتصفح يخبرك أن الشهادة صالحة وأن المحتوى يصل. وإن اختلف الاثنان فالخلل بينهما، وهو موضع محدّد لا بحث عشوائي.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-route-53-dns-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتمتة عمليات النشر باستخدام AWS CLI",
+   "title_en": "Automating Deploys with the AWS CLI",
+   "title_px": 88,
+   "byline": "القسم التالي · أتمتة عمليات النشر باستخدام AWS CLI",
+   "url": "/book/kinney/aws/automating-deploys-with-aws-cli/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أتمتة هذه العملية كلها: أتمتة عمليات النشر باستخدام AWS CLI.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

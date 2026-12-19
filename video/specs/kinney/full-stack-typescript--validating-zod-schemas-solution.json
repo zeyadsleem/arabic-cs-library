@@ -1,0 +1,94 @@
+{
+ "id": "kinney/full-stack-typescript--validating-zod-schemas-solution",
+ "book": "kinney",
+ "title": "Validating Zod Schemas (Solutions) (التحقق من مخططات Zod (الحلول))",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Validating Zod Schemas (Solutions)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--validating-zod-schemas-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-zod-schemas-solution-p01",
+   "kicker": "الأساس",
+   "kicker_en": "Basics",
+   "title": "اسم مطلوب وعمر غير سالب",
+   "title_en": "A required name and a non-negative age",
+   "code": "const basicUserSchema = z.object({\n  name: z.string(),\n  age: z.number().min(0, { message: \"Age can't be negative.\" }),\n});\n\nbasicUserSchema.parse({ name: 'Ada', age: 36 });\nbasicUserSchema.parse({ name: 'Charles' }); // throws",
+   "code_caption": "كائن صالح وآخر ناقص",
+   "narration": "أول حل يبدأ من كائن فيه اسم مطلوب وعمر لا يقبل السالب. والاختبار بثلاث حالات: كائن صالح، وكائن ناقص العمر، وكائن بعمر سالب. والأول يمرّ والآخران يرميان خطأً. والملاحظة التي ينبغي أن تخرج بها أن التحقق يرمي عند أول مخالفة، وأن رسالة الخطأ تُكتب لتُقرأ لا لتُخزَّن.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-zod-schemas-solution-p02",
+   "kicker": "الاختياري",
+   "kicker_en": "Optional",
+   "title": "غياب يُحوَّل إلى صفر",
+   "title_en": "An absent value becomes zero",
+   "code": "const optionalAgeSchema = z.object({\n  name: z.string(),\n  age: z.number().min(0).optional().transform((val) => val ?? 0),\n});",
+   "code_caption": "اختياري مع قيمة افتراضية",
+   "narration": "الحل الثاني يجعل العمر اختياريًا: إن لم يُوفَّر فإما أن تصير قيمته صفرًا وإما أن يُرفض. والطريقة الأولى تجعله اختياريًا ثم تحوّل الغياب إلى قيمة افتراضية، والثانية تحذف التحويل وتترك الرفض. والاختيار بينهما قرار منتج لا قرار شيفرة: هل الغياب يعني صفرًا فعلًا، أم أنه خطأ يجب أن يعرفه المرسل؟",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-zod-schemas-solution-p03",
+   "kicker": "العناوين",
+   "kicker_en": "Addresses",
+   "title": "مصفوفة بعنصر واحد على الأقل",
+   "title_en": "An array with at least one item",
+   "code": "const addressSchema = z.object({\n  street: z.string(),\n  city: z.string(),\n  zip: z.string(),\n  apartmentNumber: z.string().optional(),\n});\n\nconst userProfileSchema = z.object({\n  name: z.string(),\n  addresses: z.array(addressSchema).min(1),\n});",
+   "code_caption": "قائمة عناوين لا تفرغ",
+   "narration": "الحل الثالث يبني مخططًا مركّبًا: مخطط عنوان فيه الشارع والمدينة والرمز البريدي ورقم شقة اختياري، ثم مخطط ملف شخصي يحمل مصفوفة عناوين بحد أدنى عنصر واحد. والتركيب هنا هو الدرس: المخططات الصغيرة تُبنى مرة وتُستخدم في مواضع متعددة، والقيد على المصفوفة نفسها لا على عناصرها.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-validating-zod-schemas-solution-p04",
+   "kicker": "الاتحاد",
+   "kicker_en": "Union",
+   "title": "أحد شكلين لا أكثر",
+   "title_en": "One of two shapes",
+   "code": "const userIdentitySchema = z.union([\n  z.literal('anonymous'),\n  z.object({\n    id: z.number(),\n    name: z.string(),\n  }),\n]);",
+   "code_caption": "مجهول أو مستخدم معروف",
+   "narration": "الحل الأخير يعرّف هوية إما كلمة مجهول وإما كائن بمعرّف واسم. والاتحاد يعني أن القيمة الصالحة هي واحدة من الشكلين لا خليط منهما. وهذا يمنع حالة شائعة: كائن يحمل بعض حقول المستخدم وبعض علامات المجهول، فيمرّ في التحقق ثم يربك كل من يقرأه بعد ذلك.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-validating-zod-schemas-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "OpenClaw: مساعدك الذكي الشخصي",
+   "title_en": "OpenClaw",
+   "title_px": 88,
+   "byline": "القسم التالي · OpenClaw: مساعدك الذكي الشخصي",
+   "url": "/book/kinney/openclaw/index/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "إلى كتاب آخر: OpenClaw: مساعدك الذكي الشخصي.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

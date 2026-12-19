@@ -1,0 +1,103 @@
+{
+ "id": "kinney/aws--dns-validation-vs-email-validation",
+ "book": "kinney",
+ "title": "DNS Validation vs. Email Validation (التحقق عبر DNS مقابل التحقق عبر البريد الإلكتروني)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "DNS Validation vs. Email Validation",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--dns-validation-vs-email-validation.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-dns-validation-vs-email-validation-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "إثبات ملكية النطاق",
+   "title_en": "Proving you own the domain",
+   "items": [
+    "الشهادة معلّقة بانتظار التحقّق",
+    "فالجهة تحتاج دليلًا على أنك تملك النطاق",
+    "وإلا طلب أحدهم شهادة لموقع بنك واستخدمها لانتحاله"
+   ],
+   "narration": "طلبت شهادة وهي الآن في حالة انتظار التحقّق، والجهة تحتاج دليلًا على أنك تملك النطاق قبل أن تصدرها. وهذا ليس متطلبًا خاصًّا بمزوّد بعينه، فكل جهة إصدار تفعل ذلك. وبدون هذه الخطوة يمكن لأي شخص طلب شهادة لنطاق لا يملكه واستخدامها لانتحال هوية ذلك الموقع، فالتحقّق من النطاق هو ما يجعل نموذج الثقة يعمل.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-dns-validation-vs-email-validation-p02",
+   "kicker": "الإشارة",
+   "kicker_en": "The signal",
+   "title": "سجل في نظام الأسماء",
+   "title_en": "A record in the DNS",
+   "items": [
+    "تعطيك الجهة سجلًّا تضيفه إلى إعدادات نطاقك",
+    "والسجل من نوع توجيه باسم يبدأ بشرطة سفلية",
+    "ووجود السجل يثبت أنك تتحكّم في النطاق"
+   ],
+   "narration": "كلا الطريقين يجيب عن السؤال نفسه: هل تستطيع إثبات التحكّم في هذا النطاق؟ لكنهما يستخدمان إشارتين مختلفتين. فالتحقّق عبر نظام الأسماء يعطيك سجلًّا تضيفه إلى إعدادات نطاقك، والسجل من نوع توجيه باسم يبدأ بشرطة سفلية وقيمة تشير إلى جهة التحقّق. ووجود هذا السجل هو الدليل، لأنه لا يستطيع أحد إضافته في نطاق لا يتحكّم فيه.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-dns-validation-vs-email-validation-p03",
+   "kicker": "الاسترجاع",
+   "kicker_en": "Retrieving",
+   "title": "اسحب السجل من الشهادة المعلّقة",
+   "title_en": "Pull the record from the pending certificate",
+   "code": "aws acm describe-certificate \\\n  --certificate-arn <your-certificate-arn> \\\n  --region us-east-1 \\\n  --output json \\\n  --query \"Certificate.DomainValidationOptions\"",
+   "code_caption": "اسم السجل وقيمته لكل نطاق في الشهادة",
+   "narration": "هذه طريقة استرداد سجلات التحقّق من شهادة معلّقة: اطلب وصف الشهادة واسأل عن خيارات التحقّق لكل نطاق. تُعيدك الاستجابة باسم النطاق وحالته وطريقة التحقّق والسجل المطلوب باسمه ونوعه وقيمته. فإن كانت الشهادة تغطّي أكثر من نطاق حصلت على أكثر من سجل، وكل سجل يحتاج إضافة مستقلة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-dns-validation-vs-email-validation-p04",
+   "kicker": "الأفضل",
+   "kicker_en": "The better option",
+   "title": "لماذا التحقّق عبر الأسماء هو الافتراضي",
+   "title_en": "Why DNS validation wins",
+   "items": [
+    "السجل يبقى فيمكن التجديد بلا تدخّل",
+    "والبريد يحتاج نقرة من شخص في كل مرة",
+    "فأبقِ السجل ولا تزلْه بعد الإصدار"
+   ],
+   "narration": "التحقّق عبر نظام الأسماء هو الخيار الصحيح دائمًا تقريبًا: فالسجل يبقى في إعداداتك فيصير التجديد غير مرئي، بينما التحقّق عبر البريد يحتاج أن ينقر شخص على رابط في كل مرة، وإن لم يستجب أحد انتهت الشهادة. فبعد الإصدار لا تزل السجل، فهو ما يسمح للجهة بإعادة التحقّق عند التجديد. وتحقق من الحالة بأمر الانتظار ثم اقرأ النتيجة.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-dns-validation-vs-email-validation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الشهادات الشاملة والنطاقات المتعددة",
+   "title_en": "Wildcard Certificates and Multiple Domains",
+   "title_px": 88,
+   "byline": "القسم التالي · الشهادات الشاملة والنطاقات المتعددة",
+   "url": "/book/kinney/aws/wildcard-certificates-and-multiple-domains/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي شهادة واحدة تغطّي نطاقات متعددة: الشهادات الشاملة والنطاقات المتعددة.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

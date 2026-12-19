@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--advanced-test-configuration",
+ "book": "kinney",
+ "title": "Advanced Test Configuration With Vitest (إعداد اختبارات متقدم باستخدام Vitest)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Advanced Test Configuration With Vitest",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--advanced-test-configuration.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-advanced-test-configuration-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "إعداد معقول ثم ثنيه",
+   "title_en": "A sane default, then bending it",
+   "items": [
+    "الافتراضي يعمل بلا إعداد",
+    "لكن المشروع يحتاج تخصيصًا",
+    "ومن هنا يبدأ ملف التهيئة"
+   ],
+   "narration": "أداة الاختبار جيدة جدًا خارج الصندوق، لكنك تحتاج أحيانًا إلى تخصيص أشياء لتلائم مشروعك. والبداية إعداد أساسي: متغيّرات عامة متاحة في كل الاختبارات، وبيئة تشبه المتصفح، وتغطية بصيغ متعددة. وهذا إعداد معقول، لكن القوة الحقيقية تظهر عندما تبدأ في ثنيه لاحتياج حقيقي.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-advanced-test-configuration-p02",
+   "kicker": "المسارات",
+   "kicker_en": "Aliases",
+   "title": "اسم مختصر بدل سلم",
+   "title_en": "A short name instead of a climb",
+   "code": "import MyComponent from '../../../../../component/MyComponent';\n\n// with an alias\nimport MyComponent from '@components/MyComponent';",
+   "code_caption": "مسار مختصر في الاختبارات",
+   "narration": "أول ما يُثنى هو المسارات: الاختبار في مجلد عميق يستورد المكوّن بسلم من النقاط، وهو يبدو في كل ملف ويختلف بعد كل نقل. والاسم المستعار يختصره إلى سطر واضح. والقاعدة أن تُعرَّف الأسماء في تهيئة الاختبار كما تُعرَّف في تهيئة البناء، لأن اختبارًا لا يعرف الأسماء يفشل على استيراد صحيح ويبدو الخطأ في الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-advanced-test-configuration-p03",
+   "kicker": "الصيغتان",
+   "kicker_en": "Formats",
+   "title": "نظامان للوحدات معًا",
+   "title_en": "Two module systems together",
+   "code": "export default defineConfig({\n  test: {\n    deps: { fallbackCJS: true },\n  },\n});",
+   "code_caption": "خيار للاعتماديات القديمة",
+   "narration": "الاعتماديات القديمة قد تكسر تحليل الوحدات الحديث، فيوجد خيار يعالجها. والقاعدة أن يُستخدم عند الحاجة فقط، لأن تفعيله دائمًا يخفي اعتمادية قديمة بدل أن تُصلح. والقيمة أنك تعرف أن الفشل هنا ليس في اختبارك بل في اعتمادية، فتوفّر ساعة بحث في المكان الخطأ.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-advanced-test-configuration-p04",
+   "kicker": "العزل",
+   "kicker_en": "Isolation",
+   "title": "بيئة لكل مجموعة",
+   "title_en": "An environment per group",
+   "items": [
+    "بيئة لكل ملف أو مجموعة",
+    "فلا تتسرّب حالة بينها",
+    "والاختبار يصير مستقلًّا"
+   ],
+   "narration": "عزل بيئات الاختبار يجعل كل ملف أو مجموعة في بيئة مستقلة، فلا تتسرّب حالة من اختبار إلى آخر. وهذا ما يجعل الفشل قابلًا للإعادة: يعمل وحده ويفشل في المجموعة، أو العكس. والقاعدة أن يكون العزل هو الأصل، وأن يُخفَّف فقط حيث تكلّفه عاليًا ويُبرَّر بقياس. والاعتماد الخفي بين الاختبارات أسوأ من بطء بسيط.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-advanced-test-configuration-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الفرق الجوهري بين assert و expect",
+   "title_en": "The Key Difference Between assert and expect",
+   "title_px": 88,
+   "byline": "القسم التالي · الفرق الجوهري بين assert و expect",
+   "url": "/book/kinney/testing/assert-versus-expect/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الفرق بين التحقق والتوقّع: الفرق الجوهري بين assert و expect.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

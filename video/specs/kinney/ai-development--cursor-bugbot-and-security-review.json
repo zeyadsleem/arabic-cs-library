@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development--cursor-bugbot-and-security-review",
+ "book": "kinney",
+ "title": "Bugbot and Security Review (Bugbot والمراجعة الأمنية)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-bugbot-and-security-review.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-bugbot-and-security-review-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "عينان على الفرق",
+   "title_en": "Two eyes on the diff",
+   "items": [
+    "مراجعة آلية حول تغييرات الشيفرة",
+    "تنظر إلى الفرق بعينين مختلفتين",
+    "وليست بديلًا عن الملكية"
+   ],
+   "narration": "يضيف Bugbot ووكلاء الأمان في Cursor أسطح مراجعة آلية حول تغييرات الشيفرة. وهي مفيدة لأنها تنظر إلى الفرق بعينين مختلفتين عن عينك، لكنها ليست بديلًا عن الملكية: القرار يبقى لك.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-bugbot-and-security-review-p02",
+   "kicker": "المراجع الثاني",
+   "kicker_en": "The second reviewer",
+   "title": "طلب سحب له مراجع ثانٍ",
+   "title_en": "A second reviewer for the pull request",
+   "items": [
+    "حالات الحافة ومعالجة الأخطاء",
+    "والسلوك بين الملفات",
+    "تحقّق من كل ملاحظة بالدليل"
+   ],
+   "narration": "يراجع Bugbot التغييرات ويشير إلى العيوب المحتملة، وأستعمله كمراجع ثانٍ لطلبات السحب، خصوصًا حين يمسّ التغيير حالات حافة أو معالجة أخطاء أو سلوكًا بين الملفات. والمتابعة الجيدة تطلب دليلًا: تحقّق من كل ملاحظة بقراءة الشيفرة المتغيّرة وأقرب الاختبارات، وأصلح المؤكد فقط، واشرح سبب رفض ما ليس عيبًا بمراجع ملفات. لا تقبل نتيجة روبوت بشكل أعمى، ولا تتجاهلها بشكل أعمى.",
+   "duration": 30.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-bugbot-and-security-review-p03",
+   "kicker": "الأمان",
+   "kicker_en": "Security",
+   "title": "سمِّ نموذج التهديد",
+   "title_en": "Name the threat model",
+   "items": [
+    "الأسرار والتفويض والحقن",
+    "وسطح الاعتماديات والأوامر الخطيرة",
+    "والطلب يسمّي ما يبحث عنه"
+   ],
+   "narration": "يركّز وكلاء الأمان على المخاطر: الأسرار، والتفويض، والحقن، وسطوح الاعتماديات، والأوامر الخطيرة. وهم أكثر قيمة حين يسمّي الطلب نموذج التهديد: راجع هذا الطلب بحثًا عن تجاوز التفويض وكشف الأسرار، وتجاهل مسائل الأسلوب، واستشهد بالملفات واقترح أصغر إصلاح للمؤكد.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-bugbot-and-security-review-p04",
+   "kicker": "الدمج",
+   "kicker_en": "Merging",
+   "title": "المخرَج مدخل والقرار لإنسان",
+   "title_en": "Output is input; the decision is human",
+   "items": [
+    "خوادم السياق جزء من سطح التطبيق",
+    "احذر الخوادم غير الموثوقة والصلاحيات الواسعة",
+    "والدمج بعد حل الملاحظات ونجاح الاختبارات"
+   ],
+   "narration": "يمكن أن تكشف خوادم السياق أدوات وبيانات قوية، فينبغي أن يعامل وكيل المراجعة تهيئتها كجزء من سطح التطبيق لا كزينة للمحرّر: ابحث عن خوادم غير موثوقة، وصلاحيات واسعة، وتسرّبات متغيّرات البيئة، وأدوات تستطيع الكتابة إلى أنظمة خارجية. ومخرَج المراجعة الآلية مدخل، ويبقى قرار الدمج لإنسان، بعد حل الملاحظات ونجاح الاختبارات وفهم الفرق النهائي دون محادثة الروبوت.",
+   "duration": 28.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--cursor-bugbot-and-security-review-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نقاط استعادة Cursor",
+   "title_en": "Cursor Checkpoints",
+   "title_px": 88,
+   "byline": "القسم التالي · نقاط استعادة Cursor",
+   "url": "/book/kinney/ai-development/cursor-checkpoints/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى نقاط استعادة Cursor.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

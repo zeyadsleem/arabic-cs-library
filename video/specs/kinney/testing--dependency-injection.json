@@ -1,0 +1,97 @@
+{
+ "id": "kinney/testing--dependency-injection",
+ "book": "kinney",
+ "title": "Dependency Injection (حقن الاعتماديات)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Dependency Injection",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--dependency-injection.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-dependency-injection-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "سلّم ما يحتاجه بدل أن يجلبه",
+   "title_en": "Hand it over instead of fetching it",
+   "items": [
+    "اسم كبير وفكرة بسيطة",
+    "الاعتماديات تُمرَّر لا تُنشأ داخليًا",
+    "فتصير الشيفرة أكثر مرونة"
+   ],
+   "narration": "اسم كبير فاخر وفكرة بسيطة: أن تُمرَّر الاعتماديات إلى الدالة أو الصنف بدل أن ينشئها بنفسه. فبدل أن تكون دالتك التي تجلب كل ما تحتاجه بنفسها، تقول إنها ستُعطى ما تحتاجه مقدمًا. والنتيجة أن الشيفرة أكثر مرونة وأسهل في الاختبار. والفكرة صغيرة، والأثر كبير.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-dependency-injection-p02",
+   "kicker": "قبل",
+   "kicker_en": "Before",
+   "title": "الاعتمادية تُنشأ في الداخل",
+   "title_en": "The dependency built inside",
+   "code": "class UserService {\n  getUser() {\n    const apiClient = new ApiClient();\n    return apiClient.get('/user');\n  }\n}",
+   "code_caption": "عميل يُبنى داخل الدالة",
+   "narration": "قبل الحقن يُنشئ الصنف عميله بنفسه في كل استدعاء. وهذا يجعله غير قابل للاستبدال: أي اختبار يضرب الشبكة الحقيقية. والقاعدة أن ترى هذا النمط كإشارة: كل إنشاء داخلي لشيء يخرج عن الشيفرة يجعل الاختبار صعبًا. والصعوبة ليست في الأداة بل في التصميم، وهذا أهم ما في الدرس.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-dependency-injection-p03",
+   "kicker": "بعد",
+   "kicker_en": "After",
+   "title": "الاعتمادية تُمرَّر في الباني",
+   "title_en": "The dependency passed in",
+   "code": "class UserService {\n  constructor(apiClient) {\n    this.apiClient = apiClient;\n  }\n  getUser() {\n    return this.apiClient.get('/user');\n  }\n}",
+   "code_caption": "عميل يأتي من الخارج",
+   "narration": "بعد الحقن يُمرَّر العميل في الباني، فيصير الصنف لا يعرف كيف يُبنى. وهذا هو الفرق كله: من يملك الإنشاء يستطيع الاستبدال. والقاعدة أن تُمرَّر ما تحتاجه من خارج حدودك، لا أن تبنيه في الداخل. والتغيير سطر واحد، لكنه يغيّر ما يمكن اختباره وما يمكن استبداله لاحقًا.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-dependency-injection-p04",
+   "kicker": "الاختبار",
+   "kicker_en": "The test",
+   "title": "بديل بسيط بدل الشبكة",
+   "title_en": "A stand-in instead of the network",
+   "code": "const fakeApiClient = {\n  get: vi.fn().mockResolvedValue({ id: 1, name: 'Steve' }),\n};\nconst userService = new UserService(fakeApiClient);\nawait userService.getUser();\nexpect(fakeApiClient.get).toHaveBeenCalledWith('/user');",
+   "code_caption": "بديل مكتوب في الاختبار",
+   "narration": "الاختبار يمرّر بديلًا مكتوبًا في سطرين، فيصير سريعًا وحاسمًا بلا شبكة. ويستطيع أن يفحص ما طُلب وما عاد. والقاعدة أن يكون البديل صغيرًا بحجم ما تحتاجه: كائن بدالة واحدة لا نسخة كاملة من العميل. والحقن هو ما يجعل هذا ممكنًا بلا أطر ولا مكتبات.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-dependency-injection-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "اختبار اللقطات",
+   "title_en": "Snapshot Testing",
+   "title_px": 88,
+   "byline": "القسم التالي · اختبار اللقطات",
+   "url": "/book/kinney/testing/snapshot-testing/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي اختبار اللقطات: اختبار اللقطات.",
+   "reveal_at": "auto",
+   "duration": 5.5
+  }
+ ]
+}

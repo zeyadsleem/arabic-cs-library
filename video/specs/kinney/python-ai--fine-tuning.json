@@ -1,0 +1,116 @@
+{
+ "id": "kinney/python-ai--fine-tuning",
+ "book": "kinney",
+ "title": "Fine-Tuning Transformer Models (الضبط الدقيق لنماذج المحوّلات)",
+ "head_left": "AI Fundamentals with Python (أساسيات الذكاء الاصطناعي بلغة Python)",
+ "head_right": "Fine-Tuning Transformer Models",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/python-ai--fine-tuning.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-python-ai-fine-tuning-p01",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "نموذج عام على بياناتك",
+   "title_en": "A general model on your data",
+   "items": [
+    "النموذج المدرَّب مسبقًا يعرف اللغة",
+    "لكنه لا يعرف مهمتك",
+    "فالضبط الدقيق يقرّبه منها"
+   ],
+   "narration": "الضبط الدقيق يعني أن تأخذ نموذجًا مدرَّبًا مسبقًا وتدرّبه أكثر على بياناتك. والنموذج العام يعرف اللغة لكنه لا يعرف مهمتك ولا نبرتك ولا مصطلحاتك. والضبط يقرّبه من ذلك ببيانات أقل بكثير من التدريب من الصفر. لكنه ليس سحرًا: ما لا يوجد في بياناتك لا يظهر في النموذج بعد الضبط.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-fine-tuning-p02",
+   "kicker": "البيانات",
+   "kicker_en": "Data",
+   "title": "بيانات نظيفة بترميز النموذج",
+   "title_en": "Clean data, the model's own tokenizer",
+   "code": "dataset = load_dataset(\"Abirate/english_quotes\", split=\"train\")\n\n# tokenize with exactly the model's own tokenizer\ntokenizer = AutoTokenizer.from_pretrained(model_name)\n# and keep a held-out split for evaluation",
+   "code_caption": "توسيم صحيح وترميز مطابق",
+   "narration": "أهم ما في الضبط الدقيق البيانات: نظيفة وجيدة التوسيم، ومرمّزة بمُرمِّز النموذج نفسه بالضبط. فالترميز بمُرمِّز آخر يُنتج رموزًا لا يعرفها النموذج، فيتعلّم على إشارات مشوّشة. والاحتفاظ بجزء للتقييم ضروري، وإلا قاس النموذج على ما رآه. والقاعدة أن تصلح بياناتك قبل أن تلمس إعدادات التدريب.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-fine-tuning-p03",
+   "kicker": "الطريقة",
+   "kicker_en": "Method",
+   "title": "ضبط كامل أم مهايئات",
+   "title_en": "Full tuning or adapters",
+   "items": [
+    "الضبط الكامل يعطي أكبر سعة",
+    "لكنه يكلّف ذاكرة ووقتًا",
+    "والمهايئات أخف وتُعاد استخدامها"
+   ],
+   "narration": "الاختيار الأول بين ضبط كامل وضبط بالمهايئات: الكامل يحدّث كل أوزان النموذج ويعطي أكبر سعة، والمهايئات تحدّث جزءًا صغيرًا فقط فتكلفتها أقل وأسهل إعادة استخدامًا. والقرار بحسب هدفك: إن أردت تغييرًا عميقًا في السلوك فالكامل، وإن أردت تخصيصًا وإدارة عدة نسخ فالمهايئات. والثاني هو ما يُختار في معظم الحالات العملية.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-fine-tuning-p04",
+   "kicker": "الضبط",
+   "kicker_en": "Tuning",
+   "title": "معدل التعلّم والتسخين",
+   "title_en": "Learning rate and warmup",
+   "items": [
+    "حجم الدفعة ومعدل التعلّم والتسخين",
+    "واضمحلال الأوزان والدقة",
+    "واستراتيجية التقييم أثناء التدريب"
+   ],
+   "narration": "إعدادات التدريب هي ما يفصل نتيجة جيدة عن تدريب ضائع: حجم الدفعة، ومعدل التعلّم والتسخين، واضمحلال الأوزان، والدقة المستخدمة، واستراتيجية التقييم. ومعدل التعلّم هو الأكثر تأثيرًا: كبير يهدم ما تعلّمه النموذج، وصغير لا يغيّر شيئًا. وابدأ بقيمة معتادة ثم راقب منحنى التقييم، لا منحنى التدريب وحده.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-python-ai-fine-tuning-p05",
+   "kicker": "الإنتاج",
+   "kicker_en": "Production",
+   "title": "إيقاف مبكر ونسخ مثبَّتة",
+   "title_en": "Early stopping and pinned versions",
+   "code": "# keep the best checkpoint, stop when eval stops improving\n# pin library versions for reproducibility",
+   "code_caption": "قابلية إعادة الإنتاج",
+   "narration": "الضمان الأخير قابلية إعادة الإنتاج: إيقاف مبكر يوقف التدريب حين يتوقف التقييم عن التحسّن، ونقاط تحقق تحفظ أفضل نسخة، ومراجعات مكتبات مثبّتة تجعل النتيجة قابلة للتكرار. وقبل الإنتاج جهّز إعدادات فك ترميز آمنة افتراضيًا ومراقبة وإدارة إصدارات. والنموذج الذي لا يمكن إعادة إنتاجه لا يمكن تصحيحه بعد أن يسيء.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-python-ai-fine-tuning-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "توليد الصور من النص",
+   "title_en": "Text-to-Image Generation (Stable Diffusion)",
+   "title_px": 88,
+   "byline": "القسم التالي · توليد الصور من النص",
+   "url": "/book/kinney/python-ai/image-generation/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى توليد الصور من النص، انتقل إلى توليد الصور من النص.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

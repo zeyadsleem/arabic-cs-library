@@ -1,0 +1,103 @@
+{
+ "id": "kinney/full-stack-typescript--type-safe-route-registration-with-express",
+ "book": "kinney",
+ "title": "Type Safe Route Registration (تسجيل المسارات الآمنة الأنواع)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Type Safe Route Registration",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--type-safe-route-registration-with-express.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-safe-route-registration-with-express-p01",
+   "kicker": "القيد",
+   "kicker_en": "The limit",
+   "title": "المسارات نصوص لا أنواع",
+   "title_en": "Routes are strings, not types",
+   "items": [
+    "في الإطار الشائع، المسار نص",
+    "ولا يُفحص مقابل أنواع المعاملات",
+    "فيسهل تمرير شكل خاطئ"
+   ],
+   "narration": "من قيود الإطار الشائع أن مسارات الطرق ليست سوى نصوص، ولا تُفحص مقابل أنواع المعاملات. فتمرّر جسمًا لا يطابق ما يتوقعه المعالج، ولا يشتكي المترجم. وهذا القيد هو ما يبرّر بناء موجّه آمن الأنواع: طبقة تسجّل المسارات بأنواعها، فتصير المطابقة بين المعالج وما يُمرَّر إليه مسألة يفحصها المترجم.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-safe-route-registration-with-express-p02",
+   "kicker": "البناء",
+   "kicker_en": "Builder",
+   "title": "دالة تسجّل المسار بأنواعه",
+   "title_en": "A function that registers a typed route",
+   "code": "function route<\n  P extends Record<string, string> = {},\n  ResBody = any,\n  ReqBody = any,\n>(...) { /* ... */ }",
+   "code_caption": "أنواع تُمرَّر إلى دالة التسجيل",
+   "narration": "الموجّه دالة عامة تأخذ أنواع المعاملات وجسم الطلب وجسم الاستجابة، ثم تسجّل المسار في الإطار. فتصير كل مسار معلوم الأنواع عند تعريفه لا عند استخدامه. والأنواع الافتراضية تسمح بتسجيل مسار بلا تفاصيل حين لا تحتاجها، وتُشدَّد عند الحاجة. وبهذا لا تكتب تحويلات ولا تعليقات لتعويض المترجم.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-safe-route-registration-with-express-p03",
+   "kicker": "المكسب",
+   "kicker_en": "The gain",
+   "title": "خطأ المسار يصير خطأ ترجمة",
+   "title_en": "A route error becomes a compile error",
+   "items": [
+    "اسم مسار خاطئ يُرفض قبل التشغيل",
+    "وشكل جسم خاطئ كذلك",
+    "ولا يصل إلى الإنتاج"
+   ],
+   "narration": "المكسب أن أخطاء المسارات تنتقل من وقت التشغيل إلى الترجمة: اسم مسار خاطئ أو جسم طلب مخالف الشكل يُرفض قبل أن يعمل التطبيق. وهذا هو الفرق العملي: الخطأ الذي يُمسك على جهازك أرخص بكثير من الخطأ الذي يُمسك في الإنتاج. والثمن أن الشيفرة تصير أعقد قليلًا في التسجيل، وهو ثمن يُدفع مرة.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-type-safe-route-registration-with-express-p04",
+   "kicker": "الحد",
+   "kicker_en": "The boundary",
+   "title": "ما لا يحميك منه الموجّه",
+   "title_en": "What the builder cannot protect",
+   "items": [
+    "لا يحمي من مدخل شبكة غير موثوق",
+    "فالتسجيل يفحص الشيفرة لا الطلب",
+    "ويبقى التحقق عند الحدّ لازمًا"
+   ],
+   "narration": "الموجّه يحمي من الخطأ في شيفرتك، لا من البيانات القادمة من الشبكة: هو يضمن أن المعالج يتوقع الشكل الصحيح، لا أن الطلب يحمله. فتبقى طبقة التحقق عند الحدّ ضرورية، ويبقى الموجّه والتحقق أداتين لحالتين مختلفتين. ومن يظن أن الأنواع تغني عن التحقق يبني على وعد لا يعطيه المترجم.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-type-safe-route-registration-with-express-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معالجات المسارات غير المتزامنة الآمنة الأنواع",
+   "title_en": "Type Safe Asynchronous Route Handlers",
+   "title_px": 88,
+   "byline": "القسم التالي · معالجات المسارات غير المتزامنة الآمنة الأنواع",
+   "url": "/book/kinney/full-stack-typescript/type-safe-asynchronous-route-handlers-with-express/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتعامل مع المعالجات غير المتزامنة في هذا الأسلوب، انتقل إلى معالجات المسارات غير المتزامنة الآمنة الأنواع.",
+   "reveal_at": "auto",
+   "duration": 9.5
+  }
+ ]
+}

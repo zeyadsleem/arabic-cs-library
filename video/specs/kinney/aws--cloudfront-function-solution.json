@@ -1,0 +1,100 @@
+{
+ "id": "kinney/aws--cloudfront-function-solution",
+ "book": "kinney",
+ "title": "Solution (الحل)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Solution",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cloudfront-function-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudfront-function-solution-p01",
+   "kicker": "الموضع",
+   "kicker_en": "Placement",
+   "title": "أي نوع من الدوال يفعل ماذا",
+   "title_en": "Which function type does what",
+   "items": [
+    "دالة طلب المشاهد تغيّر التوجيه قبل الجلب",
+    "ودالة استجابة المشاهد تعدّل الترويسات أثناء الخروج",
+    "فكل عمل في موضعه الصحيح"
+   ],
+   "narration": "دوال طلب المشاهد تستطيع تغيير التوجيه قبل أن تقرّر الخدمة ما تجلبه، ولهذا تنتمي عمليات إعادة التوجيه إلى هناك. ودوال استجابة المشاهد تستطيع تعديل الترويسات أثناء الخروج، ما يجعلها المكان المناسب لترويسات الأمان. والنشر إلى الحالة الحيّة وربط الدالة بالتوزيع هو الخطوة التشغيلية التي تحوّل شيفرة عاملة إلى سلوك حقيقي على الحافة.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudfront-function-solution-p02",
+   "kicker": "الترويسات",
+   "kicker_en": "Headers",
+   "title": "ترويسات أمان على الاستجابة",
+   "title_en": "Security headers on the way out",
+   "code": "function handler(event) {\n  var response = event.response;\n  var headers = response.headers;\n\n  headers['strict-transport-security'] = {\n    value: 'max-age=63072000; includeSubDomains; preload',\n  };\n  headers['x-content-type-options'] = { value: 'nosniff' };\n  headers['x-frame-options'] = { value: 'DENY' };\n}",
+   "code_caption": "دالة استجابة تضيف الترويسات الأمنية",
+   "narration": "الدالة الأولى تعمل على استجابة المشاهد، فتأخذ الاستجابة التي جهّزتها الخدمة وتضيف إليها الترويسات الأمنية: ترويسة تفرض التشفير مدة طويلة وتشمل النطاقات الفرعية، وترويسة تمنع تخمين نوع المحتوى، وترويسة تمنع تأطير الصفحة. والدالة لا تُغيّر المحتوى ولا التوجيه، وإنما توقّع على الخروج، ولهذا موضعها الصحيح استجابة المشاهد لا طلبها.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudfront-function-solution-p03",
+   "kicker": "التوجيه",
+   "kicker_en": "Redirects",
+   "title": "إعادة توجيه المسارات القديمة",
+   "title_en": "Redirecting the old paths",
+   "items": [
+    "المسار القديم يعاد توجيهه إلى بديله",
+    "وما ليس قديمًا يمرّ كما هو",
+    "واختبار الحالتين قبل النشر"
+   ],
+   "narration": "الدالة الثانية تعمل على طلب المشاهد، فتعيد توجيه المسار القديم إلى بديله الجديد قبل أن تقرّر الخدمة ما تجلبه، وتترك بقية المسارات تمرّ كما هي. والحالتان تُختبران معًا: طلب إلى المسار القديم يجب أن يعود بإعادة توجيه، وطلب إلى مسار عادي يجب أن يمرّ ويصل إلى المحتوى. فالمرور شرط صحة لا حالة خاصة.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-cloudfront-function-solution-p04",
+   "kicker": "النشر",
+   "kicker_en": "Publishing",
+   "title": "انشر واربط ثم تحقّق",
+   "title_en": "Publish, associate, verify",
+   "code": "aws cloudfront publish-function \\\n  --name security-headers \\\n  --function-config Runtime=cloudfront-js-2.0 \\\n  --region us-east-1\n\naws cloudfront get-distribution-config \\\n  --id YOUR_DISTRIBUTION_ID \\\n  --region us-east-1 --output json",
+   "code_caption": "نشر الدالة ثم قراءة إعدادات التوزيع لربطها",
+   "narration": "انشر الدالتين إلى الحالة الحيّة، ثم اقرأ إعدادات التوزيع وعدّلها لتربط كل دالة بموضعها، ثم حدّث التوزيع وانتظر اكتمال النشر. والتحقّق الأخير في بيئة الإنتاج: ترويسات الأمان تظهر في الاستجابة، والمسار القديم يعيد التوجيه، والمسارات الأخرى تمرّ سليمة. فإن لم تظهر الترويسات فالدالة لم تُربط بموضعها أو لم تُنشر.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-cloudfront-function-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "CI/CD باستخدام GitHub Actions",
+   "title_en": "CI/CD with GitHub Actions",
+   "title_px": 88,
+   "byline": "القسم التالي · CI/CD باستخدام GitHub Actions",
+   "url": "/book/kinney/aws/cicd-with-github-actions/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أتمتة النشر بالتكامل المستمر: CI/CD باستخدام GitHub Actions.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--s3-static-site-exercise",
+ "book": "kinney",
+ "title": "Exercise: Deploy a Static Site to S3 (تمرين: نشر موقع ثابت على S3)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--s3-static-site-exercise.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--s3-static-site-exercise-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "الأجزاء تصير موقعًا",
+   "title_en": "The parts become a site",
+   "items": [
+    "حاوية وسياسة واستضافة",
+    "وملفات مرفوعة",
+    "وعنوان يعمل في المتصفّح"
+   ],
+   "narration": "تعلّمت الأجزاء المنفردة: إنشاء حاوية، ورفع الملفات، وكتابة سياسة، وتمكين استضافة المواقع الثابتة. وهذا التمرين يجمعها في موقع واحد يعمل: كل نشر للواجهة الأمامية هو في جوهره الشيء نفسه، خذ مخرجات البناء وضعها حيث تُقرأ ووجّه عنوانًا إليها.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--s3-static-site-exercise-p02",
+   "kicker": "الإعداد",
+   "kicker_en": "Setting up",
+   "title": "حاوية وسياسة قراءة",
+   "title_en": "A bucket and a read policy",
+   "items": [
+    "اسم فريد عالميًا",
+    "وتعطيل حجب الوصول العام",
+    "وسياسة تسمح بالقراءة"
+   ],
+   "narration": "أنشئ حاوية باسم فريد عالميًا، ثم عطّل حجب الوصول العام لأنك تستضيف موقعًا عامًا، ثم اطبّق سياسة تسمح بالقراءة العامة لكائناتها. والثلاثة تعمل معًا: إن بقي أحدها ناقصًا، حصلت على رفض عند فتح العنوان بدل الصفحة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--s3-static-site-exercise-p03",
+   "kicker": "النشر",
+   "kicker_en": "Deploying",
+   "title": "زامن ثم شغّل الاستضافة",
+   "title_en": "Sync, then turn hosting on",
+   "items": [
+    "زامن مخرجات البناء",
+    "وهيّئ مستند الفهرس والخطأ",
+    "وافتح العنوان"
+   ],
+   "narration": "زامن مجلد البناء مع الحاوية، ثم هيّئ استضافة الموقع بمستند الفهرس ومستند الخطأ، ثم افتح عنوان الموقع في المتصفّح: يجب أن ترى الصفحة بأنماطها، وأن يعمل مسار غير موجود إلى صفحة الخطأ. وإن ظهر رفض، فتحقق من الأجزاء الثلاثة بالترتيب.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--s3-static-site-exercise-p04",
+   "kicker": "الإصدارات",
+   "kicker_en": "Versioning",
+   "title": "الحماية من الكتابة فوق",
+   "title_en": "Protection against overwriting",
+   "items": [
+    "مكّن الإصدارات",
+    "وحدّث ملفًا وانشر",
+    "وراقب نسختين"
+   ],
+   "narration": "مكّن الإصدارات لتكون محميًا من الكتابة فوق الملفات بالخطأ، ثم جرّب: عدّل الصفحة وأعد المزامنة، فترى نسختين من الملف الأصلي والمحدّث، والأحدث معلَّم بأنه الحالي. وهذه هي الحماية التي تجعل التراجع ممكنًا، وثمنها أن حذف الحاوية بعد ذلك يحتاج إزالة كل نسخة وكل علامة حذف.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--s3-static-site-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "تمرين موقع ثابت على S3 · الحل",
+   "url": "/book/kinney/aws/s3-static-site-solution/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حلّ تمرين الموقع الثابت على S3: الحاوية، والسياسة، والاستضافة، والإصدارات، خطوةً خطوة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--comlink",
+ "book": "kinney",
+ "title": "Comlink (Comlink: واجهة RPC لعمال الويب)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Comlink",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--comlink.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-comlink-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "رسائل بلا طقوس",
+   "title_en": "Messages without the ritual",
+   "items": [
+    "التواصل مع العامل يتم برسائل",
+    "فتُسلسل الطلبات وتربط المعرّفات وتقرن الاستجابات",
+    "وهذا عمل متكرّر لا قيمة فيه"
+   ],
+   "narration": "المكتبة الصغيرة هذه تحوّل التواصل بأسلوب الرسائل إلى واجهة شبيهة باستدعاء دالة بعيدة. فبدلًا من أن تُسلسل الطلبات يدويًّا وتربط معرّفات الرسائل وتقرن الاستجابات بالدوّال الراجعة، تُتيح لك أن تعرض قيمة في طرف وتغلّفها في الطرف الآخر. فتصير الدالة في العامل كأنها دالة محلية تُنتظر.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-comlink-p02",
+   "kicker": "النموذج",
+   "kicker_en": "The model",
+   "title": "اعرض هنا وغلّف هناك",
+   "title_en": "Expose here, wrap there",
+   "code": "// math.worker.js\nimport * as Comlink from 'comlink';\nconst api = {\n  fib(n) { return n < 2 ? n : api.fib(n - 1) + api.fib(n - 2); },\n  version: '1.0.0',\n};\nComlink.expose(api);\n\n// main.js\nconst worker = new Worker(new URL('./math.worker.js', import.meta.url), { type: 'module' });\nconst math = Comlink.wrap(worker);\nconsole.log(await math.fib(40));",
+   "code_caption": "عرض كائن في العامل واستدعاؤه من الصفحة",
+   "narration": "النموذج الذهني سطران: في العامل تعرض كائنًا فيه دوال وقيم، وفي الصفحة تغلّف العامل فتحصل على كائن يشبه الأول. وكل استدعاء يعود بوعد، لأن ما يجري في الحقيقة رسالة ذهاب وإياب. والقيمة المرجعة تُنسخ عبر الحدّ، فما ترجعه يجب أن يكون قابلًا للنسخ، وما تبقى داخل العامل لا يمكن الوصول إليه مباشرة.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-comlink-p03",
+   "kicker": "الحدّ",
+   "kicker_en": "The boundary",
+   "title": "ما يعبر الحدّ فعلًا",
+   "title_en": "What actually crosses",
+   "items": [
+    "القيم القابلة للنسخ تعبر بالنسخ",
+    "والدوال والكائنات الحيّة تحتاج تغليفًا",
+    "فلا تعبر إلا ما تسمح به القناة"
+   ],
+   "narration": "ما يعبر الحدّ فعلًا هو ما تستطيع القناة نسخه: أرقام ونصوص ومصفوفات وكائنات بسيطة. أما الدوال والكائنات الحيّة فتحتاج تغليفًا يعيد كائنًا وكيلًا يشير إلى الأصل في الطرف الآخر. وفهم هذا يفسّر معظم الأخطاء التي تصادفها: قيمة غير قابلة للنسخ تُلقي خطأً عند الاستدعاء لا عند التعريف، ووقتها يبدو الخطأ في المكان الخطأ.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-comlink-p04",
+   "kicker": "التحويل",
+   "kicker_en": "Transfer",
+   "title": "النقل يوفّر النسخ",
+   "title_en": "Transferring skips the copy",
+   "items": [
+    "بعض القيم يمكن نقلها بدل نسخها",
+    "فتنتقل الملكية وتختفي من الطرف الأول",
+    "وهذا أنسب للبيانات الكبيرة"
+   ],
+   "narration": "إلى جانب النسخ يوجد النقل: بعض القيم يمكن تحويل ملكيتها بدل نسخها، فتنتقل إلى الطرف الآخر وتختفي من الطرف الأول. وهذا أنسب للبيانات الكبيرة كالمصفوفات الثنائية، لأنه يوفّر النسخ. والمقابل أنك تفقد الأصل، فاستخدم النقل حين لا تحتاج القيمة بعد إرسالها، واستخدم النسخ حين تحتاجها.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-comlink-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حدود الأخطاء واتحاد الوحدات",
+   "title_en": "Error Boundaries and Module Federation",
+   "title_px": 88,
+   "byline": "القسم التالي · حدود الأخطاء واتحاد الوحدات",
+   "url": "/book/kinney/enterprise-ui/error-boundaries-and-federation/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حدود الأخطاء واتحاد الوحدات: حدود الأخطاء واتحاد الوحدات.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

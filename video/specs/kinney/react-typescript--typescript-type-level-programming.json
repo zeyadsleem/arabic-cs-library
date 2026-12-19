@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--typescript-type-level-programming",
+ "book": "kinney",
+ "title": "Type-Level Programming (البرمجة على مستوى الأنواع)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-type-level-programming.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-type-level-programming-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "نظام الأنواع لغة",
+   "title_en": "The type system is a language",
+   "items": [
+    "يمكن أن يحسب",
+    "على مستوى الأنواع",
+    "ضمن حدود التكرار"
+   ],
+   "narration": "نظام أنواع TypeScript كامل بما يكفي ليُعدّ لغة: يمكنك نظريًا أن تحسب أي شيء على مستوى الأنواع، ضمن حدود التكرار طبعًا. والدرس يبدأ من هذا التصريح الصادق: ما يأتي بعده عميق، ومنه ما ستحتاجه ومنه ما ستحتاجه مرة واحدة.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-type-level-programming-p02",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "أنواع تُبنى بأنواع",
+   "title_en": "Types built from types",
+   "items": [
+    "نوع يأخذ أنواعًا",
+    "ويركّبها",
+    "فينتج نوعًا جديدًا"
+   ],
+   "narration": "الشكل أن النوع يأخذ أنواعًا ويركّبها وينتج نوعًا جديدًا، كما تأخذ الدالة قيمًا وتعيد قيمة. ومن هنا يأتي الحساب على مستوى الأنواع: جمع وطرح وبناء قوائم، كلها في عالم لا وجود فيه لشيء في وقت التشغيل.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-type-level-programming-p03",
+   "kicker": "الفائدة",
+   "kicker_en": "The payoff",
+   "title": "ما يشتري الوقت",
+   "title_en": "What earns its keep",
+   "items": [
+    "نوع يمنع خطأ متكرّرًا",
+    "أو يختصر تعريفًا طويلًا",
+    "فاكتبه مرة"
+   ],
+   "narration": "الفائدة الحقيقية ليست في إثبات القدرة، بل في نوع يمنع خطأً متكرّرًا أو يختصر تعريفًا طويلًا كنت تكتبه بيدك في كل موضع. ولهذا يقاس هذا الباب بما يشتريه من وقت، لا بما يبدو ذكيًا في ملف الأنواع.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typescript-type-level-programming-p04",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "ثمن القراءة",
+   "title_en": "The cost of reading it",
+   "items": [
+    "نوع ذكي يصعب قراءته",
+    "ويبطئ المصرّف",
+    "فاذهب إلى الأبسط"
+   ],
+   "narration": "الحذر أن النوع الذكي يصعب على غيرك قراءته، وقد يبطئ المصرّف في مشروع كبير. فالقاعدة أن تذهب إلى الأبسط الذي يحقّق الغرض: إن كفى نوع عادي فاكتبه، ودع الحساب النوعي للحالات التي لا يوجد لها بديل.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--typescript-type-level-programming-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أساسيات نظام أنواع TypeScript",
+   "title_en": "TypeScript Type System Fundamentals",
+   "title_px": 88,
+   "byline": "القسم التالي · أساسيات نظام أنواع TypeScript",
+   "url": "/book/kinney/react-typescript/typescript-type-system-fundamentals/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أساسيات نظام أنواع TypeScript.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

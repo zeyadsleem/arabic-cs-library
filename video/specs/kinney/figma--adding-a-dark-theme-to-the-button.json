@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--adding-a-dark-theme-to-the-button",
+ "book": "kinney",
+ "title": "Adding a Dark Mode (إضافة الوضع الداكن)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--adding-a-dark-theme-to-the-button.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--adding-a-dark-theme-to-the-button-p01",
+   "kicker": "المطلوب",
+   "kicker_en": "The goal",
+   "title": "سمة داكنة بلا مكوّنات جديدة",
+   "title_en": "A dark theme without new components",
+   "items": [
+    "نريد لونًا مختلفًا في الوضع الداكن",
+    "ولا مكوّنات إضافية",
+    "فالحل وضع ثانٍ للمتغيّرات"
+   ],
+   "narration": "لنفترض أننا نريد إضافة سمة الوضع الداكن إلى زرّنا. لا أريد أن أصنع مكوّنات إضافية أكثر لوضع داكن، لكنني أريد أن أتمكّن من تغيير الألوان قليلًا في ذلك الوضع. فالحل أن أضيف وضعًا إضافيًا إلى متغيّراتي، لا نسخة أخرى من الزرّ.",
+   "duration": 21.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--adding-a-dark-theme-to-the-button-p02",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "الأوضاع على خطة مدفوعة",
+   "title_en": "Modes need a paid plan",
+   "items": [
+    "أوضاع المتغيّرات ليست في الخطة المجانية",
+    "وأربعة أوضاع في الخطتين المتوسطتين",
+    "وأربعون في خطة المؤسسة"
+   ],
+   "narration": "قبل أن تبدأ اعرف الحدّ: أوضاع المتغيّرات غير متاحة في خطة Figma المجانية. وتحصل على ما يصل إلى أربعة أوضاع لكل مجموعة في الخطتين المتوسطة والمؤسسية الصغيرة، وما يصل إلى أربعين في خطة المؤسسات الكبيرة. وإن لم تكن على خطة مدفوعة فالحل مجموعتا متغيّرات لا وضعان.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--adding-a-dark-theme-to-the-button-p03",
+   "kicker": "الوراثة",
+   "kicker_en": "Inheritance",
+   "title": "الوضع يأتي من الأب",
+   "title_en": "The mode comes from the parent",
+   "items": [
+    "وراثة الوضع من أي طبقة أب",
+    "فتنقله بين الحاويات",
+    "والزرّ يرث وضع حاويته"
+   ],
+   "narration": "الأمر الرائع في الأوضاع أنك تستطيع وراثة الوضع من أي طبقة أب. فأنشئ حاوية تستخدم متغيّر اللون كلون تعبئة، ثم انسخها وغيّر وضعها إلى الداكن، ثم ضع الزرّ داخلها: يرث الزرّ وضع الحاوية ويتلوّن بلا أن تلمسه.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--adding-a-dark-theme-to-the-button-p04",
+   "kicker": "التجربة",
+   "kicker_en": "Trying it",
+   "title": "انقل المكوّن وراقب",
+   "title_en": "Move it and watch",
+   "items": [
+    "اصنع حاويات متعدّدة",
+    "وحرّك المكوّن بينها",
+    "وشاهد الوضع يتغيّر"
+   ],
+   "narration": "أفضل ما تفعله لتثبيت الفهم أن تصنع عدة حاويات بأوضاع مختلفة، ثم تنقل مكوّنك بينها وتراقب تغيّر الألوان. فالنموذج الذهني أن الوضع ليس خاصية للمكوّن بل سياق يرثه من أقرب أب يحدّده، وهذا ما يجعله صالحًا لنظام تصميم كامل.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--adding-a-dark-theme-to-the-button-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء مكوّن مربّع اختيار",
+   "title_en": "Building a Checkbox Component",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء مكوّن مربّع اختيار",
+   "url": "/book/kinney/figma/building-a-checkbox-component/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى بناء مكوّن مربّع اختيار.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

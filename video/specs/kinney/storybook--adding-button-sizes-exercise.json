@@ -1,0 +1,103 @@
+{
+ "id": "kinney/storybook--adding-button-sizes-exercise",
+ "book": "kinney",
+ "title": "Adding Button Sizes (إضافة أحجام الأزرار)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Adding Button Sizes",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--adding-button-sizes-exercise.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-button-sizes-exercise-p01",
+   "kicker": "الطلب",
+   "kicker_en": "The brief",
+   "title": "أربعة أحجام وافتراضي واحد",
+   "title_en": "Four sizes, one default",
+   "items": [
+    "الأزرار تأتي بأربعة أحجام",
+    "والمتوسط هو الافتراضي",
+    "والباقي يُطلب صراحة"
+   ],
+   "narration": "الأزرار في نظام التصميم تأتي بأربعة أحجام: صغير جدًا، وصغير، ومتوسط، وكبير. والمتوسط هو الحجم الافتراضي، فمن لم يطلب حجمًا يحصل عليه. والقاعدة أن يكون للافتراضي معنى، لأن الزر بلا حجم محدّد يظهر في كل مكان في التطبيق. والتمرين أن تُضاف الأحجام الأربعة إلى مكوّن الزر مع قصص تُظهرها. والافتراضي ليس تفصيلًا بل قرار واجهة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-button-sizes-exercise-p02",
+   "kicker": "الأنماط",
+   "kicker_en": "The styles",
+   "title": "فرق في الحشو والخطّ",
+   "title_en": "A difference in padding and type",
+   "code": ".small {\n  font-size: 0.875rem;\n  padding: 0.25rem 0.5rem;\n}\n\n.medium {\n  font-size: 0.875rem;\n  padding: 0.375rem 0.625rem;\n}\n\n.large {\n  font-size: 0.875rem;\n  padding: 0.5rem 0.75rem;\n}",
+   "code_caption": "ثلاثة أصناف تبدأ بها",
+   "narration": "الأنماط المبدئية تُظهر أن الفرق بين الأحجام يقع في الحشو أساسًا، مع حجم خطّ واحد مشترك في هذه الثلاثة. وهذا يجعل التغيير صغيرًا ومقصودًا. والقاعدة أن تُقرأ الأنماط قبل كتابة المكوّن، لأن الأصناف تحدّد أسماء الخصائص التي ستمرّرها. والأنماط هنا ليست جاهزة نهائية بل نقطة بداية للتمرين. والحجم الصغير جدًا يُضاف على الأساس نفسه.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-button-sizes-exercise-p03",
+   "kicker": "البناء",
+   "kicker_en": "Building",
+   "title": "خاصية واحدة وخريطة أصناف",
+   "title_en": "One prop and a class map",
+   "items": [
+    "خاصية حجم بنوع محدود",
+    "وخريطة من الحجم إلى الصنف",
+    "وافتراضي يقع على المتوسط"
+   ],
+   "narration": "البناء يتبع ثلاث خطوات: خاصية حجم بنوع محدود إلى القيم الأربع، وخريطة من الحجم إلى الصنف المناسب، وقيمة افتراضية تقع على المتوسط. والقاعدة أن يُحدَّد النوع تحديدًا ضيقًا، لأن القيمة الحرة تسمح بحجم غير موجود في الأنماط فيظهر الزر بلا نمط. والخريطة تجعل الإضافة لاحقًا سطرًا واحدًا. وهذا هو الفرق بين مكوّن نظام تصميم ومكوّن صفحة.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-adding-button-sizes-exercise-p04",
+   "kicker": "القصص",
+   "kicker_en": "The stories",
+   "title": "قصة لكل حجم",
+   "title_en": "A story per size",
+   "items": [
+    "قصة لكل حجم على حدة",
+    "وقصة تجمعها للمقارنة",
+    "والافتراضي يُرى بلا خاصية"
+   ],
+   "narration": "لكل حجم قصة، وقصة أخرى تجمع الأحجام الأربعة في صف واحد للمقارنة البصرية. وقصة الافتراضي تُكتب بلا تمرير الخاصية، لأنك تريد أن ترى ما يحصل عليه من لم يطلب شيئًا. والقاعدة أن تُغطّى الحالات كلها في القصص لا في الاختبارات فقط، لأن نظام التصميم يُقرأ بالعين قبل أن يُقرأ بالشيفرة. والقصص تصير توثيقًا حيًّا للمكوّن.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-adding-button-sizes-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تعيين الوسائط الافتراضية",
+   "title_en": "Setting Default Arguments",
+   "title_px": 88,
+   "byline": "القسم التالي · تعيين الوسائط الافتراضية",
+   "url": "/book/kinney/storybook/default-args/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تعيين الوسائط الافتراضية: تعيين الوسائط الافتراضية.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

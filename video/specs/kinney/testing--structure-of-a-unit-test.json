@@ -1,0 +1,90 @@
+{
+ "id": "kinney/testing--structure-of-a-unit-test",
+ "book": "kinney",
+ "title": "Arrange-Act-Assert (AAA) Pattern (نمط الترتيب والتنفيذ والتحقق)",
+ "head_left": "Introduction to Testing (مدخل إلى الاختبارات)",
+ "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--structure-of-a-unit-test.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing--structure-of-a-unit-test-p01",
+   "kicker": "البنية",
+   "kicker_en": "The structure",
+   "title": "ثلاثة أقسام",
+   "title_en": "Three sections",
+   "items": [
+    "رتّب ثم نفّذ",
+    "ثم تحقّق",
+    "في كل اختبار"
+   ],
+   "narration": "النمط الذي يجعل اختبارك مقروءًا يقسّم كل اختبار إلى ثلاثة أقسام: رتّب الشروط والمدخلات، ثم نفّذ الشيفرة التي تختبر، ثم تحقّق من أن النتيجة كما توقّعت. والقسمة ليست شكلًا بل ترتيب تفكير.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--structure-of-a-unit-test-p02",
+   "kicker": "لماذا",
+   "kicker_en": "Why",
+   "title": "فصل يوضّح",
+   "title_en": "Separation clarifies",
+   "items": [
+    "الوضوح أولًا",
+    "واتساق بين الاختبارات",
+    "وسهولة في الصيانة"
+   ],
+   "narration": "الفصل يفيد لأن القارئ يعرف أين ينتهي التجهيز وأين يبدأ الفعل: فيرى بسرعة ما الذي جرّبته وما الذي توقّعته. والاتساق بين الاختبارات يقلّل وقت القراءة، والصيانة تصير أسهل لأن كل تغيير يعرف موضعه.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing--structure-of-a-unit-test-p03",
+   "kicker": "الفائدة",
+   "kicker_en": "The payoff",
+   "title": "فشل يقول مكانه",
+   "title_en": "A failure that points",
+   "items": [
+    "الفشل في قسم واحد",
+    "فلا تبحث طويلًا",
+    "وتعرف أين تنظر"
+   ],
+   "narration": "الفائدة الأخيرة أن الفشل يصير محدّدًا: إذا كان الخطأ في التجهيز عرفت أنه ليس في شيفرتك، وإن كان في التحقّق عرفت أن الشيفرة أنتجت غير المتوقّع. وهذا ما يجعل التنقيح أسرع من قراءة اختبار مكتوب ككتلة واحدة.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing--structure-of-a-unit-test-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء قائمة مهام باستخدام Vitest",
+   "title_en": "Building a Task List with Vitest",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء قائمة مهام باستخدام Vitest",
+   "url": "/book/kinney/testing/task-list-example/",
+   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى بناء قائمة مهام باستخدام Vitest.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

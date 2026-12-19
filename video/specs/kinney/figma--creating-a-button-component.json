@@ -1,0 +1,103 @@
+{
+ "id": "kinney/figma--creating-a-button-component",
+ "book": "kinney",
+ "title": "Creating a Button Component (إنشاء مكوّن زرّ)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Creating a Button Component",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--creating-a-button-component.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-creating-a-button-component-p01",
+   "kicker": "الأنواع",
+   "kicker_en": "Types",
+   "title": "أربعة أنواع وأربع حالات",
+   "title_en": "Four kinds and four states",
+   "items": [
+    "أساسي وثانوي وتدميري وشبحي",
+    "ولكل واحد حالته الافتراضية والمرور والنقر والتعطيل",
+    "فصارت ستة عشر زرًّا قبل الأحجام"
+   ],
+   "narration": "يبدأ عمل مكوّن الزرّ من كثرة أنواعه: الأساسي والثانوي والتدميري والشبحي، ولكل نوع حالته الافتراضية وحالة المرور وحالة النقر وحالة التعطيل. أربعة في أربعة تعني ستة عشر زرًّا، ولم نبدأ بعد في الأحجام من الأصغر إلى الأكبر. وتعداد الأنواع قبل الرسم هو ما يمنع أن تكتشف نصفها بعد أن تبدأ.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-creating-a-button-component-p02",
+   "kicker": "الأساس",
+   "kicker_en": "The base",
+   "title": "ابدأ من زرّ واحد مضبوط",
+   "title_en": "Start from one tuned button",
+   "code": "// horizontal padding 10px (spacing token 2.5)\n// vertical padding 6px (spacing token 1.5)\n// rounded corners, shadow-sm, semi-bold label",
+   "code_caption": "حشو وحواف وظل ووزن خط",
+   "narration": "ابدأ بزرّ واحد واضبط تفاصيله قبل أن تُبدّل: حشو أفقي ورأسي من رموز التباعد في نظامك، وحواف مستديرة من متغيّر، وظل خفيف، ووزن خط نصف عريض للتسمية. وضبط الأساس برموز لا بأرقام حرة هو ما يجعل بقية الأنواع تتبعه تلقائيًا. فكل ما تبنيه بعد ذلك يقف على هذا الزرّ، وخطأ فيه يتكرّر ستة عشر مرة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-creating-a-button-component-p03",
+   "kicker": "المُبدّلات",
+   "kicker_en": "Variants",
+   "title": "حالة داخل النوع لا نوع جديد",
+   "title_en": "A state inside a type, not a new type",
+   "items": [
+    "اجمع الحالات في مكوّن واحد",
+    "وسمّها بالاسم والحالة",
+    "فتُختار من قائمة واحدة"
+   ],
+   "narration": "المُبدّلات تجمع الحالات في مكوّن واحد بدل مكوّنات منفصلة: تسمّي كل نسخة بالنوع والحالة، فتصير الحالات قائمة يختار منها المصمّم بدل نسخ مبعثرة في الملف. وهذا الترتيب هو ما يجعل لاحقًا استبدال حالة بحالة عملية نقرة، ويجعل تحديث شكل الزرّ تعديلًا واحدًا في كل الحالات.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-creating-a-button-component-p04",
+   "kicker": "الخطوات",
+   "kicker_en": "Next",
+   "title": "ما بعد الزرّ الأول",
+   "title_en": "What comes after the first button",
+   "items": [
+    "تفاعلات تُظهر الحالة عند المرور",
+    "وبقية الأنواع تُبنى على الأساس",
+    "ثم سمة داكنة ومكتبة أيقونات"
+   ],
+   "narration": "بعد المُبدّلات تُعدّ التفاعلات بحيث ينتقل الزرّ بين حالاته عند المرور والنقر، ثم تُبنى بقية الأنواع على الأساس نفسه. وفي الخطوات التالية يأتي دعم السمة الداكنة بالأوضاع، وتوليد مكتبة أيقونات. وهذه القائمة القصيرة تذكّر بأن المكوّن ليس رسمًا فقط: له سلوك وحالات، وما لم تُعدّ السلوك يبقى الزرّ صورة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-creating-a-button-component-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العمل مع المكتبات في Figma",
+   "title_en": "Working with Libraries in Figma",
+   "title_px": 88,
+   "byline": "القسم التالي · العمل مع المكتبات في Figma",
+   "url": "/book/kinney/figma/libraries/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للعمل مع المكتبات التي ستستقبل هذا الزرّ، انتقل إلى العمل مع المكتبات في Figma.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

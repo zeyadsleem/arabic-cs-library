@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--layers",
+ "book": "kinney",
+ "title": "Working with Layers (العمل مع الطبقات)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Working with Layers",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--layers.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-layers-p01",
+   "kicker": "الثلاثة",
+   "kicker_en": "The three",
+   "title": "إطار ومجموعة وقسم",
+   "title_en": "Frame, group, and section",
+   "items": [
+    "ثلاث أدوات تبدو متشابهة",
+    "لكل واحدة غرض في التنظيم",
+    "والخلط بينها يشوّش لوحة الطبقات"
+   ],
+   "narration": "ثلاث أدوات تبدو متشابهة للوهلة الأولى: الإطارات والمجموعات والأقسام. ولكل واحدة غرض في التنظيم: المجموعات للترتيبات السريعة المؤقتة وتطبيق تنسيق موحّد على عناصر متعددة؛ والإطارات البنية الأساسية للتصميم من تخطيطات الشاشات إلى المكوّنات؛ والأقسام طبقة تنظيمية على المستوى الأعلى للتعاون والتنقّل. والخلط بينها هو ما يجعل لوحة الطبقات غامضة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-layers-p02",
+   "kicker": "المجموعات",
+   "kicker_en": "Groups",
+   "title": "بسيطة بلا قيود",
+   "title_en": "Simple, without constraints",
+   "items": [
+    "تنشأ بالأمر مع الحرف",
+    "وتُفكّ بالأمر مع الحرف وعلامة الإزاحة",
+    "ولا تدعم القيود ولا التموضع النسبي"
+   ],
+   "narration": "المجموعة بسيطة وتفتقر إلى ميزات مثل القيود والتموضع النسبي، وهي مثالية للتنظيم المؤقت ولتبسيط لوحة الطبقات ولتطبيق تأثير على عدة عناصر مرة واحدة. وتُنشأ بالأمر مع حرف المجموعة، وتُفكّ بالأمر مع الحرف وعلامة الإزاحة. وهي لا تعطي أبناءها مقاسًا مستقلًا، فلهذا لا تصلح حاوية لشاشة.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-layers-p03",
+   "kicker": "الإطارات",
+   "kicker_en": "Frames",
+   "title": "حاوية لها مقاسها",
+   "title_en": "A container with its own size",
+   "items": [
+    "قد تحتوي إطارات أخرى",
+    "ولها ارتفاع وعرض مستقلان",
+    "وتدعم الشبكات والتخطيط التلقائي والقيود"
+   ],
+   "narration": "الإطار هو الحاوية الحقيقية: قد يحتوي إطارات أخرى، وله ارتفاعه وعرضه المستقلان عن أبنائه، ويدعم شبكات التخطيط والتخطيط التلقائي والقيود والنماذج الأوّلية. فتصميم الشاشات والمكوّنات يبدأ من إطار لا من مجموعة. وتُنشأ إطارًا حول طبقات محددة بأمر مع علامة الإزاحة، أو بأداة الإطار ومفتاحها.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-layers-p04",
+   "kicker": "الأقسام",
+   "kicker_en": "Sections",
+   "title": "تنظيم فوق الإطارات",
+   "title_en": "Organising above the frames",
+   "items": [
+    "طبقة تنظيمية على المستوى الأعلى",
+    "تجمع النماذج الأوّلية والعروض",
+    "ويتذكّر آخر إطار شاهده داخل القسم"
+   ],
+   "narration": "القسم طبقة تنظيمية فوق الإطارات: يجمع النماذج الأوّلية ويُبسّط التنقّل والعرض التقديمي، ويتذكّر آخر إطار شوهد داخل القسم فيسهّل العودة. وحين يعمل عليه أكثر من مصمّم، يصير القسم خريطة يعرف بها كل واحد أين يقف. فاستخدمه حين يكبر الملف، لا حين تبدأ.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-layers-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحديد والفحص",
+   "title_en": "Selecting and Inspecting",
+   "title_px": 88,
+   "byline": "القسم التالي · التحديد والفحص",
+   "url": "/book/kinney/figma/selecting-and-inspecting/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى العمل على الكائنات نفسها، انتقل إلى التحديد والفحص.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

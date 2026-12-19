@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--the-use-hook-and-suspense-typing",
+ "book": "kinney",
+ "title": "The use Hook and Suspense Typing (الخُطّاف use وحدود Suspense: تحديد الأنواع)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--the-use-hook-and-suspense-typing.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--the-use-hook-and-suspense-typing-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "استهلك الوعد مباشرة",
+   "title_en": "Consume the promise directly",
+   "items": [
+    "خُطّاف يقرأ الوعد",
+    "أو قيمة سياق",
+    "بلا حالة وسيطة"
+   ],
+   "narration": "الخُطّاف الجديد تغيير في التعامل مع البيانات غير المتزامنة: يتيح استهلاك الوعود وقيم السياق مباشرة، بلا أن تدير حالة وسيطة بنفسك. وهذا يقلّل الشيفرة التي تكتبها، ويترك الانتظار لمن يعرف كيف يعرضه.",
+   "duration": 16.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--the-use-hook-and-suspense-typing-p02",
+   "kicker": "الاستثناء",
+   "kicker_en": "The exception",
+   "title": "يُستدعى بشرط",
+   "title_en": "Called conditionally",
+   "items": [
+    "بخلاف بقية الخُطّافات",
+    "يمكن استدعاؤه داخل شرط",
+    "وداخل حلقة"
+   ],
+   "narration": "بخلاف بقية الخُطّافات، يمكن استدعاء هذا الخُطّاف بشرط وداخل حلقة. وهذه حرية تحتاج إلى فهم: القاعدة القديمة لم تُلغَ، بل صار لهذا الخُطّاف وضع خاص، ومن يستخدمه كما يستخدم غيره يبني على فهم خاطئ.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--the-use-hook-and-suspense-typing-p03",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "نوع ما ينتظره",
+   "title_en": "Type what it awaits",
+   "items": [
+    "حدّد نوع الوعد",
+    "فيعرف الخُطّاف",
+    "ما ستحصل عليه"
+   ],
+   "narration": "دور الأنواع أن تحدّد نوع الوعد الذي تمرّره، فيعرف الخُطّاف ما ستحصل عليه بعد الانتظار. وإن تركت الوعد بلا نوع، صار ما يعود مجهولًا، وضاعت الفائدة التي جئت من أجلها، وهي أن تعرف شكل البيانات قبل أن تصل.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--the-use-hook-and-suspense-typing-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The boundary",
+   "title": "من يعرض الانتظار",
+   "title_en": "Who shows the wait",
+   "items": [
+    "حدّ انتظار حول الشجرة",
+    "والخُطّاف يعلّق العرض",
+    "فلا حالة تحميل بيدك"
+   ],
+   "narration": "الحدّ الذي يجب أن تفهمه أن الخُطّاف لا يعرض حالة تحميل: يعلّق العرض، ومن يعرض البديل هو حدّ الانتظار حول الشجرة. ولهذا يُخطّط الاثنان معًا، وإلا وجدت مكوّنًا ينتظر بلا شيء يعرض للمستخدم في أثناء الانتظار.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--the-use-hook-and-suspense-typing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حدود الأخطاء وحدود Suspense",
+   "title_en": "Error Boundaries and Suspense Boundaries",
+   "title_px": 88,
+   "byline": "القسم التالي · حدود الأخطاء وحدود Suspense",
+   "url": "/book/kinney/react-typescript/error-boundaries-and-suspense-boundaries/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى حدود الأخطاء وحدود Suspense.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/self-testing-ai-agents--capstone-the-whole-loop-end-to-end",
+ "book": "kinney",
+ "title": "The Whole Loop, End to End (الحلقة كاملة، من طرف إلى طرف)",
+ "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+ "head_right": "The Whole Loop, End to End",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/self-testing-ai-agents--capstone-the-whole-loop-end-to-end.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-capstone-the-whole-loop-end-to-end-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "ابتعد عن لوحة المفاتيح",
+   "title_en": "Step away from the keyboard",
+   "items": [
+    "أعطِ الوكيل ميزة يبنيها",
+    "ولا تلصق رسائل خطأ ولا تشرح",
+    "وراقب أي حلقة تشتعل وحدها"
+   ],
+   "narration": "الدرس الختامي يأخذ الحلقات في جولة: أعطِ الوكيل ميزة يبنيها، وابتعد عن لوحة المفاتيح، وراقب كم حلقة تشتعل من تلقاء نفسها. لا يُسمح بلصق رسائل الأخطاء ولا بشرحها، بل بالجلوس وقراءة سجلّ الالتزامات بعد ذلك. فإذا عملت الحلقات أنهى الوكيل المهمة وفتح طلب دمج وتعافى من أخطائه دون مساعدتك.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-capstone-the-whole-loop-end-to-end-p02",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "ميزة لها مسار وحالة",
+   "title_en": "A feature with a route and a state",
+   "items": [
+    "صفحة هدف قراءة سنوي",
+    "وشريط تقدّم يتحوّل عند تحقيقه",
+    "وعرض إداري بإحصاءات مجمّعة"
+   ],
+   "narration": "المهمة محدّدة بما يكفي لتُقاس: صفحة لضبط هدف قراءة سنوي، وعرض تقدّم على صفحة الرف، وتحوّل الشريط إلى الأخضر مع شارة عند تحقيقه، وعرض إداري بإحصاءات مجمّعة. والتفصيل هنا مقصود: مهمة غامضة لا تكشف ضعف الحلقات، لأن الوكيل يملأ الغموض بأي طريقة. والقاعدة أن تكون المهمة واضحة والقياس صريحًا.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-capstone-the-whole-loop-end-to-end-p03",
+   "kicker": "الملاحظة",
+   "kicker_en": "The list",
+   "title": "ما تلاحظه وما لا تشعله",
+   "title_en": "What fires and what does not",
+   "items": [
+    "هل قرأ القواعد قبل الكتابة",
+    "وهل كتب اختبارًا فاشلًا أولًا",
+    "وهل التقط خطأه بنفسه"
+   ],
+   "narration": "قائمة الملاحظة هي الورشة: هل قرأ الوكيل القواعد قبل الكتابة، وهل كتب اختبارًا فاشلًا قبل التنفيذ، وهل استخدم محددات دلالية، وهل شغّل الفحص والاختبارات، وهل التقط خطأه بنفسه عبر أداة أو اختبار أو مسبار. وتسجيل ما يشتعل وما لا يشتعل هو ما يحوّل اليوم إلى إعداد قابل للتحسين، لا إلى انطباع.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-self-testing-ai-agents-capstone-the-whole-loop-end-to-end-p04",
+   "kicker": "الضبط",
+   "kicker_en": "Tuning",
+   "title": "أضف ما التقط الثغرة",
+   "title_en": "Add what caught the gap",
+   "items": [
+    "قاعدة أو فحص إذا تكرّر الخطأ",
+    "وحقل في ملف التشخيص",
+    "وخطوة أبعد إن نجا الفشل"
+   ],
+   "narration": "العمل المنزلي هو الضبط: إن احتاج الوكيل قيدًا تشغيليًا فأضف قاعدة، وإن كان ينبغي أن تُلتقط الثغرة آليًا فأضف فحصًا أو أداة قبل الإيداع، وإن كان الفشل ينتمي إلى حلقة لاحقة فأضف اختبارًا أو خطوة. والقاعدة أن كل خطأ نجا مرة يستحق إصلاحًا في حلقة، لا تحذيرًا في وثيقة. والوثيقة تُنسى والحلقة تعمل.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "closing",
+   "id": "kinney-self-testing-ai-agents-capstone-the-whole-loop-end-to-end-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "هرم الاختبارات",
+   "title_en": "The Testing Pyramid",
+   "title_px": 88,
+   "byline": "القسم التالي · هرم الاختبارات",
+   "url": "/book/kinney/self-testing-ai-agents/the-testing-pyramid-as-a-feedback-hierarchy/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى هرم الاختبارات كتراتبية تغذية راجعة، انتقل إلى هرم الاختبارات.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

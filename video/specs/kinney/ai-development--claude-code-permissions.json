@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development--claude-code-permissions",
+ "book": "kinney",
+ "title": "Claude Code's Permission System (نظام صلاحيات Claude Code)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--claude-code-permissions.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-permissions-p01",
+   "kicker": "الترتيب",
+   "kicker_en": "Order",
+   "title": "الرفض يتغلب على السؤال",
+   "title_en": "Deny beats ask",
+   "items": [
+    "ثلاث نتائج: السماح والسؤال والرفض",
+    "الرفض أقوى من السؤال",
+    "والسؤال أقوى من السماح"
+   ],
+   "narration": "صلاحيات Claude Code تحدّد ما يستطيع الوكيل فعله دون سؤال، وهي من أهم أجزاء أي تهيئة آمنة. تستطيع القواعد أن تسمح أو تسأل أو ترفض، والترتيب هو الأهم: الرفض يتغلب على السؤال، والسؤال يتغلب على السماح. فقاعدة سماح واسعة قد تبقى مقيّدة بقاعدة رفض أضيق منها.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-permissions-p02",
+   "kicker": "الاستهداف",
+   "kicker_en": "Targeting",
+   "title": "قاعدة تضيّق وسيطًا",
+   "title_en": "A rule that narrows one argument",
+   "items": [
+    "استهدف الأداة والوسيط معًا",
+    "وقواعد الوسيط للرفض والسؤال",
+    "لا تسمح بنداء كامل لأجل قيمة واحدة"
+   ],
+   "narration": "تستطيع القواعد استهداف الأدوات والوسائط: أمر اختبار بعينه، أو مسار مجلد، أو أداة كتابة. والقواعد التي تخصّ وسيطًا واحدًا مثل نموذج معيّن تصلح للرفض والسؤال لا للسماح الشامل، لأن السماح لقيمة وسيط واحدة لا يثبت أن نداء الأداة كله آمن. فاستخدم قواعد ضيقة حيث أمكن، فالسماح بكل أوامر الصدفة سياسة أخرى غير السماح بأمر اختبار مركّز.",
+   "duration": 28.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-permissions-p03",
+   "kicker": "الأنماط",
+   "kicker_en": "Modes",
+   "title": "وضع الخطة قبل التعديل",
+   "title_en": "Plan mode before edits",
+   "items": [
+    "الوضع الافتراضي يسأل ويسمح",
+    "ووضع الخطة للبحث بلا تعديل",
+    "والأوضاع التجاوزية لبيئة معزولة"
+   ],
+   "narration": "يدعم Claude Code أوضاعًا مثل الوضع الافتراضي، ووضع قبول التعديلات، ووضع الخطة، والوضع التلقائي، ووضع لا يسأل، ووضع يتجاوز الصلاحيات. استخدم وضع الخطة عندما تريد بحثًا بلا تعديلات، وعامل الوضع التلقائي كمعاينة بحثية تراجع سلوكها بعناية، واحفظ الأوضاع التجاوزية للبيئات المعزولة حين تكون المخاطرة مفهومة.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-permissions-p04",
+   "kicker": "الافتراضي",
+   "kicker_en": "The default",
+   "title": "سياسة على قدر المستودع",
+   "title_en": "A policy sized to the repository",
+   "items": [
+    "القراءة مسموحة والتعديل بسؤال",
+    "ارفض النشر إلى الإنتاج",
+    "وارفض الأوامر التي تطبع الأسرار"
+   ],
+   "narration": "لمعظم المستودعات: اسمح بالفحص للقراءة فقط، واسأل قبل تعديل الملفات، واسأل قبل أوامر الصدفة التي ليست اختبارًا أو فحصًا، وارفض النشر إلى الإنتاج، وارفض الأوامر التي تطبع الأسرار، وأبقِ أدوات الكتابة في خوادم السياق خلف قواعد السؤال. والصلاحيات تطابق نطاق تأثير المستودع: مشروع شخصي صغير ومنظومة مدفوعات ليستا السياسة نفسها.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--claude-code-permissions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أوامر Claude Code ومهاراته",
+   "title_en": "Claude Code Commands and Skills",
+   "title_px": 88,
+   "byline": "القسم التالي · أوامر Claude Code ومهاراته",
+   "url": "/book/kinney/ai-development/claude-code-commands/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أوامر Claude Code ومهاراته.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

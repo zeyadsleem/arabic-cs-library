@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--basic-math-exercise-walkthrough",
+ "book": "kinney",
+ "title": "Walkthrough: Basic Math Exercise (جولة عملية: تمرين الرياضيات الأساسية)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Walkthrough: Basic Math Exercise",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--basic-math-exercise-walkthrough.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-basic-math-exercise-walkthrough-p01",
+   "kicker": "الدورة",
+   "kicker_en": "The loop",
+   "title": "أحمر ثم أخضر",
+   "title_en": "Red, then green",
+   "items": [
+    "اكتب الاختبار أولًا وشاهده يفشل",
+    "ثم اكتب أقل شيفرة تجعله ينجح",
+    "ثم نظّف والاختبار يحميك"
+   ],
+   "narration": "الجولة تمرّ على دورة صغيرة من ثلاث خطوات: تكتب الاختبار فتراه يفشل، ثم تكتب أقل شيفرة تجعله ينجح، ثم تنظّف والاختبار يحميك. والدالة الأولى في التمرين جاهزة، فتبدأ بالعكس: دالة الطرح. والقاعدة أن تُتبع الخطوات بالترتيب، لأن الترتيب هو ما يعطي الدورة معناها. والاختبار الذي يُكتب بعد الشيفرة يوثّق ما فعلت لا ما تريد. والفرق كبير في لحظة التصميم.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-basic-math-exercise-walkthrough-p02",
+   "kicker": "الاختبار",
+   "kicker_en": "The test",
+   "title": "اكتب الحالات قبل الدالة",
+   "title_en": "Write the cases before the function",
+   "code": "describe('subtract', () => {\n  it('subtracts two positive numbers', () => {\n    expect(subtract(5, 3)).toBe(2);\n  });\n\n  it('subtracts a larger number from a smaller number', () => {\n    expect(subtract(3, 5)).toBe(-2);\n  });\n\n  it('subtracts negative numbers', () => {\n    expect(subtract(-5, -3)).toBe(-2);\n  });\n});",
+   "code_caption": "ثلاث حالات في ملف الاختبار",
+   "narration": "الخطوة الأولى ثلاث حالات في ملف الاختبار: موجبان، ثم صغير من كبير فينتج سالب، ثم سالبان. والقاعدة أن تُكتب الحالات التي تفكّر فيها قبل أن تفكّر في التنفيذ، لأنها هي التي تحدّد ما تعنيه الدالة. وهذه الحالات تكشف قرارًا مبكرًا: هل الطرح يقبل نتيجة سالبة. والاختبار يجيب قبل أن تُكتب سطر واحد من الدالة. والترتيب هنا هو الدرس.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-basic-math-exercise-walkthrough-p03",
+   "kicker": "الفشل",
+   "kicker_en": "The failure",
+   "title": "شاهده يفشل أولًا",
+   "title_en": "Watch it fail first",
+   "items": [
+    "التشغيل يعطي خطأ أن الدالة غير معرّفة",
+    "وهذا هو الأحمر المقصود",
+    "فلو نجح لكان هناك خلل"
+   ],
+   "narration": "الخطوة الثانية تشغيل الاختبار ورؤيته يفشل، والخطأ المتوقّع أن الدالة غير معرّفة. والقاعدة أن يُرى الفشل فعلًا، لأن الاختبار الذي ينجح من أول تشغيل قد يكون لم يُنفَّذ أصلًا أو يقيس شيئًا آخر. ورؤية الأحمر هي ما يجعل الأخضر خبرًا. وهذا يبدو تفصيلًا صغيرًا لكنه يمنع أسوأ شكل: اختبار يمرّ بلا أن يفحص. والثقة هنا مكتسبة لا مفترضة.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-basic-math-exercise-walkthrough-p04",
+   "kicker": "التنفيذ",
+   "kicker_en": "The implementation",
+   "title": "أقل شيفرة تكفي",
+   "title_en": "The least code that passes",
+   "code": "export const subtract = (a, b) => a - b;",
+   "code_caption": "سطر واحد يجعل الاختبار أخضر",
+   "narration": "الخطوة الثالثة أن تُكتب أقل شيفرة تجعل الاختبار ينجح، وهي هنا سطر واحد. والقاعدة أن تُقاوم الرغبة في كتابة حلّ عام قبل أن يطلبه اختبار، لأن الشيفرة الزائدة تُختبَر أقل وتُصان أكثر. والسطر الواحد يمرّ بالحالات الثلاث لأنه يفعل ما وصفته. والخطوة الأخيرة بعدها تنظيف مع بقاء الاختبار حارسًا. والدورة تتكرّر مع كل دالة تالية.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-basic-math-exercise-walkthrough-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مطابِقات مخصّصة في Vitest",
+   "title_en": "Customer Matchers in Vitest",
+   "title_px": 88,
+   "byline": "القسم التالي · مطابِقات مخصّصة في Vitest",
+   "url": "/book/kinney/testing/custom-matchers/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مطابِقات مخصّصة في Vitest: مطابِقات مخصّصة في Vitest.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

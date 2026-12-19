@@ -1,0 +1,106 @@
+{
+ "id": "kinney/testing--testing-with-mock-service-worker",
+ "book": "kinney",
+ "title": "Mock Service Worker (عامل الخدمة المُحاكى)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Mock Service Worker",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--testing-with-mock-service-worker.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-with-mock-service-worker-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "اعترض الشبكة لا الدالة",
+   "title_en": "Intercept the network, not the function",
+   "items": [
+    "محاكاة الشبكة جزء حاسم",
+    "والأداة تعترض الطلبات عند الشبكة",
+    "لا داخل شيفرتك"
+   ],
+   "narration": "محاكاة طلبات الشبكة الخارجية جزء حاسم من اختبار التطبيقات التي تعتمد على واجهات. وهذه الأداة تعترض الطلبات عند مستوى الشبكة وتعيد استجابات محاكاة. والفارق أن شيفرتك التي تجري الطلب لا تتغيّر. والقيمة أن الاختبار يبقى قريبًا من الواقع لأن مسار الطلب الحقيقي يعمل، والاستجابة وحدها مُحاكاة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-with-mock-service-worker-p02",
+   "kicker": "المكسب",
+   "kicker_en": "The gain",
+   "title": "شيفرة الاختبار كما هي في الإنتاج",
+   "title_en": "Production code, untouched",
+   "items": [
+    "لا تغيير في الشيفرة التي تطلب",
+    "والاعتراض عند الشبكة",
+    "فيبقى المسار الحقيقي كاملًا"
+   ],
+   "narration": "المكسب الأساسي أن الشيفرة الفعلية التي تجري الطلبات لا تُعدّل: لا حقن ولا استبدال دوال. فالمسار كامل من الواجهة إلى الشبكة، والاعتراض يقع في الطبقة الأخيرة. والقاعدة أن يكون هذا هو الافتراضي في اختبار الشبكة، لأن استبدال الدالة يختبر طريقًا لا يعمل في الإنتاج. وما لا يعمل في الإنتاج لا يستحق الثقة.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-with-mock-service-worker-p03",
+   "kicker": "الاستجابات",
+   "kicker_en": "Responses",
+   "title": "نجاح وخطأ من نفس المكان",
+   "title_en": "Success and failure from one place",
+   "items": [
+    "محاكاة واجهات متعددة",
+    "واستجابات مختلفة بما فيها الأخطاء",
+    "بلا تغيير الشيفرة"
+   ],
+   "narration": "الأداة تستطيع محاكاة واجهات متعددة واستجابات مختلفة، بما فيها الأخطاء. وبهذا تُختبر حالة الفشل التي لا تحدث طبيعيًا عند الطلب. والقاعدة أن تكون الحالات مسجّلة في مكان واحد يقرأه الفريق، لأن حالة خطأ مكتوبة داخل اختبار واحد لا يعرفها من يكتب الاختبار التالي. والمكان الواحد يجعل التغطية مرئية.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-testing-with-mock-service-worker-p04",
+   "kicker": "التكامل",
+   "kicker_en": "Integration",
+   "title": "مع أداة الاختبار السريعة",
+   "title_en": "With the fast test runner",
+   "items": [
+    "تعمل مع أداة اختبار الوحدة",
+    "فتحصل على سرعة ودقّة",
+    "مع أفضل ممارسات واضحة"
+   ],
+   "narration": "الدمج مع أداة الاختبار السريعة يعطي الاثنين: سرعة التشغيل وواقعية الاعتراض. والدرس يغطّي الإعداد والتنفيذ وأفضل الممارسات والمزالق. والقاعدة أن تُقرأ المزالق قبل الاستخدام، لأن أكثرها يأتي من نسيان تشغيل الخادم المحاكي أو من ترتيب الإعداد. وكلاهما يُنتج فشلًا يبدو كأنه خطأ في الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-testing-with-mock-service-worker-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بدائل استخدام بدائل الاختبار",
+   "title_en": "Alternatives to Using Test Doubles",
+   "title_px": 88,
+   "byline": "القسم التالي · بدائل استخدام بدائل الاختبار",
+   "url": "/book/kinney/testing/alternatives-to-using-test-doubles/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بدائل استخدام بدائل الاختبار: بدائل استخدام بدائل الاختبار.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--route-53-dns-exercise",
+ "book": "kinney",
+ "title": "Exercise: Configure DNS for Your Site (تمرين: تهيئة DNS لموقعك)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--route-53-dns-exercise.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--route-53-dns-exercise-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "القطعة الأخيرة",
+   "title_en": "The last piece",
+   "items": [
+    "توزيع يعمل وشهادة مرفقة",
+    "وعنوان افتراضي فقط",
+    "ونطاق حقيقي ينقص"
+   ],
+   "narration": "لديك توزيع يقدّم واجهتك وشهادة مرفقة به، ويعمل على عنوانه الافتراضي. لكن DNS هو القطعة الأخيرة في مكدّس الاستضافة: بدونه يكون نشرك عاملًا وغير قابل للوصول على نطاق حقيقي. وهذا التمرين يغلق تلك الحلقة.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--route-53-dns-exercise-p02",
+   "kicker": "المنطقة",
+   "kicker_en": "The zone",
+   "title": "تأكد من المنطقة الصحيحة",
+   "title_en": "Confirm the right zone",
+   "items": [
+    "اسأل عن المنطقة باسم النطاق",
+    "واحفظ معرّفها",
+    "وتأكد من خوادم الأسماء"
+   ],
+   "narration": "قبل أن تضيف سجلات، تأكد من أنك تعمل في المنطقة الصحيحة: اسأل الخدمة عن المنطقة باسم نطاقك، واحفظ معرّفها، وتأكد أن خوادم الأسماء لنطاقك تشير إليها إن كان النطاق مسجلًا خارجيًا. فسجل في المنطقة الخطأ يبدو صحيحًا ولا يعمل أبدًا.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--route-53-dns-exercise-p03",
+   "kicker": "السجلات",
+   "kicker_en": "The records",
+   "title": "أربعة سجلات لا سجل",
+   "title_en": "Four records, not one",
+   "items": [
+    "سجل عنوان للنطاق المجرّد",
+    "ومثله للشبكات الحديثة",
+    "ومثلهما للنطاق الفرعي"
+   ],
+   "narration": "أنشئ سجل عنوان من نوع alias للنطاق المجرّد يشير إلى توزيعك، ثم سجلًا مطابقًا للشبكات الحديثة، ثم مثلَهما للنطاق الفرعي إن أردت أن يعمل. والأربعة تشير إلى التوزيع نفسه، وإن رأيت خطأً عن هدف غير صالح، فتحقق من أن اسم نطاقك مدرج كاسم بديل في التوزيع.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--route-53-dns-exercise-p04",
+   "kicker": "التحقّق",
+   "kicker_en": "Verifying",
+   "title": "دقيقة ثم اسأل",
+   "title_en": "A minute, then ask",
+   "items": [
+    "انتظر نحو دقيقة",
+    "واسأل عن السجلين",
+    "وافتح الموقع بشهادة صحيحة"
+   ],
+   "narration": "انتظر نحو دقيقة كي تنشر الخدمة التغييرات، ثم تحقّق: اسأل عن سجل العنوان فتحصل على عناوين، وعن سجل الشبكات الحديثة فتحصل على عناوين أخرى، وافتح الموقع في متصفّح فترى واجهتك بشهادة صحيحة. وإن بدت السجلات صحيحة والنطاق لا يُحلّ علنًا، فقارن خوادم الأسماء في لوحة المسجّل بسجلات المنطقة.",
+   "duration": 24.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--route-53-dns-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الحل",
+   "title_en": "Solution",
+   "title_px": 88,
+   "byline": "تمرين توجيه النطاق في Route 53 · الحل",
+   "url": "/book/kinney/aws/route-53-dns-solution/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حلّ تمرين توجيه النطاق في Route 53: سجلات alias للنطاق المجرّد وللنطاق الفرعي، والتحقق منها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

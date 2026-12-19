@@ -1,0 +1,106 @@
+{
+ "id": "kinney/figma--generating-an-icon-library",
+ "book": "kinney",
+ "title": "Generating an Icon Library (توليد مكتبة أيقونات)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Lecture 5 of 16 (المحاضرة 5 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--generating-an-icon-library.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma--generating-an-icon-library-p01",
+   "kicker": "الخطة",
+   "kicker_en": "The plan",
+   "title": "الكثير بقدر الحاجة",
+   "title_en": "As many as you need",
+   "items": [
+    "أيقونات بقدر ما تحتاج",
+    "وقليل بقدر ما تستغني",
+    "والخطة من مكتبة جاهزة"
+   ],
+   "narration": "يأتي كل نظام تصميم بقدر من الأيقونات، وهذه رقصة صعبة: تريد الكثير بقدر ما تحتاج والقليل بقدر ما يمكنك الاستغناء عنه. والخطة أن تختار من مكتبة أيقونات جاهزة، ثم تصنع مكوّنًا واحدًا للأيقونة، ثم تجعل كل أيقونة مُبدّلًا منه.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--generating-an-icon-library-p02",
+   "kicker": "الإحضار",
+   "kicker_en": "Bringing them in",
+   "title": "لصق بسيط",
+   "title_en": "Just paste it",
+   "items": [
+    "انسخ الأيقونة بصيغة SVG",
+    "والصقها في الملف",
+    "ولا حاجة إلى إضافة"
+   ],
+   "narration": "ثمة إضافات تربط Figma بمكتبات الأيقونات، لكن الأسهل أن تنسخ الأيقونة بصيغة SVG وتلصقها في الملف مباشرة. وسمِّ كل أيقونة باسمها الوظيفي لا باسمها في المكتبة: تحذير ونجاح ومساعدة، فالأسماء التي يستعملها الفريق هي ما يبحث عنه.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--generating-an-icon-library-p03",
+   "kicker": "المكوّن",
+   "kicker_en": "The component",
+   "title": "بادئة ثم طقم",
+   "title_en": "A prefix, then a set",
+   "items": [
+    "أعد تسمية الأيقونات ببادئة",
+    "وأنشئ طقم مكوّنات",
+    "وسمّه بالأيقونة"
+   ],
+   "narration": "لتسهيل حياتك المستقبلية أعد تسمية كل الأيقونات ببادئة واحدة، وتستطيع فعل ذلك دفعة واحدة. ثم اختر إنشاء طقم مكوّنات، فتصير الأيقونات كلها خصائص في مكوّن واحد تسمّيه الأيقونة. وبهذا تحصل على قائمة سريعة بالأيقونات المعتمدة في نظام تصميمك.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma--generating-an-icon-library-p04",
+   "kicker": "المكسب",
+   "kicker_en": "The payoff",
+   "title": "قائمة لا مكتبة مبعثرة",
+   "title_en": "A list, not a scattered library",
+   "items": [
+    "خصائص في مكوّن واحد",
+    "وتبديل الأيقونة بضغطة",
+    "واتّساق في كل الصفحات"
+   ],
+   "narration": "المكسب أن المصمّم لا يبحث عن أيقونة في ملفات متفرّقة، بل يبدّل خاصية في مكوّن واحد. وهذا يوحّد الأحجام والألوان، ويجعل تغيير أيقونة في النظام كله تغييرًا واحدًا، ويجعل إضافة أيقونة جديدة مسألة إعادة تسمية لا بناء مكوّن جديد.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma--generating-an-icon-library-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء مكوّن صندوق توضيحي",
+   "title_en": "Creating a Callout Component",
+   "title_px": 88,
+   "byline": "القسم التالي · إنشاء مكوّن صندوق توضيحي",
+   "url": "/book/kinney/figma/creating-a-callout-component/",
+   "note": "Figma for Developers — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى إنشاء مكوّن صندوق توضيحي.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

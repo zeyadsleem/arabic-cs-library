@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-typescript--typescript-utility-types-complete",
+ "book": "kinney",
+ "title": "Utility Types Complete Guide (دليل أنواع الأدوات)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Utility Types Complete Guide",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-utility-types-complete.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-utility-types-complete-p01",
+   "kicker": "المكتبة",
+   "kicker_en": "The library",
+   "title": "مكتبة قياسية على مستوى الأنواع",
+   "title_en": "A standard library at type level",
+   "items": [
+    "أنواع جاهزة للتحويلات الشائعة",
+    "تغنيك عن كتابتها",
+    "ومنها تُبنى أنواعك الخاصة"
+   ],
+   "narration": "اللغة توفّر كنزًا من أنواع الأدوات المدمجة التي تغنيك عن كتابة تحويلات الأنواع. اعتبرها المكتبة القياسية على مستوى الأنواع: أدوات جاهزة للتعاملات الشائعة. والقيمة أن معظم ما تحتاجه موجود، وأن ما لا يوجد يُبنى على ما يوجد. ومن يكتب كل تحويل بنفسه يعيد اختراع ما هو مضمون ومختبَر.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-utility-types-complete-p02",
+   "kicker": "الاختياري",
+   "kicker_en": "Optional",
+   "title": "كل الخصائص اختيارية",
+   "title_en": "Every property optional",
+   "code": "interface User { id: string; name: string; email: string; }\n\ntype PartialUser = Partial<User>;\n// { id?: string; name?: string; email?: string; }",
+   "code_caption": "نوع كامل يصير اختياريًا",
+   "narration": "أداة تجعل كل الخصائص اختيارية، وهي أنسب ما يكون لتحديث جزئي: طلب يحدّث حقلًا أو اثنين لا الكائن كله. والبديل تعريف نوع ثان بيدك، وهو يفترق عن الأصل عند أول حقل جديد. والقاعدة أن تُشتق من الأصل دائمًا، فالأصل يتغيّر والاشتقاق يتبعه. والنسخة اليدوية تصير كذبة صغيرة تُكتشف لاحقًا.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-utility-types-complete-p03",
+   "kicker": "المطلوب",
+   "kicker_en": "Required",
+   "title": "كل الخصائص مطلوبة",
+   "title_en": "Every property required",
+   "code": "interface Config { apiUrl?: string; timeout?: number; }\n\ntype FullConfig = Required<Config>;",
+   "code_caption": "اختياري يصير مطلوبًا",
+   "narration": "الأداة المقابلة تجعل الخصائص المطلوبة كلها إلزامية، وهي مفيدة حيث تُقرأ القيم بعد التحقق من وجودها: بعد الفحص، الإعداد كامل لا ناقص. وبهذا يعرف المترجم أن كل قيمة موجودة داخل الدالة، فتُحذف الفحوص المتكرّرة. والقاعدة أن تنقل النوع من حالته الغامضة إلى حالته المؤكَّدة عند الحدّ، لا أن تكرّر الفحص في كل استخدام.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-utility-types-complete-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "أي أداة لأي تحويل",
+   "title_en": "Which tool for which transformation",
+   "items": [
+    "اختر الأداة بحسب الشكل",
+    "واجمعها عند الحاجة",
+    "ولا تبنِ ما هو موجود"
+   ],
+   "narration": "الاختيار يتبع الشكل: الكائنات لها أدواتها، والاتحادات لها أدواتها، والدوال لها أدواتها. ويمكن جمع الأدوات لتكوين تحويل مركّب. والقاعدة أن تبحث في المدمج قبل أن تكتب: أكثر التحويلات التي يكتبها الناس يدويًا موجودة، ونسختهم أقل عمومية وأكثر عرضة للخطأ. والكتابة اليدوية تُبرَّر فقط حين يكون التحويل خاصًّا بمشروعك فعلًا.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-utility-types-complete-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استخدام TypeScript دون أن تبذل جهدًا",
+   "title_en": "Using TypeScript Without Even Trying",
+   "title_px": 88,
+   "byline": "القسم التالي · استخدام TypeScript دون أن تبذل جهدًا",
+   "url": "/book/kinney/react-typescript/typescript-without-trying/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى استخدام الأنواع دون عناء، انتقل إلى استخدام TypeScript دون أن تبذل جهدًا.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

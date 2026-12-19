@@ -1,0 +1,97 @@
+{
+ "id": "kinney/full-stack-typescript--using-zod-with-express",
+ "book": "kinney",
+ "title": "Using Zod with Express (استخدام Zod مع Express)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Using Zod with Express",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--using-zod-with-express.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-using-zod-with-express-p01",
+   "kicker": "الفجوة",
+   "kicker_en": "The gap",
+   "title": "الأنواع تختفي عند التشغيل",
+   "title_en": "Types vanish at runtime",
+   "items": [
+    "تعريفات الأنواع تلتقط الأخطاء عند التصريف",
+    "لكنها لا تفحص البيانات القادمة",
+    "حين تعمل الشيفرة فعلًا"
+   ],
+   "narration": "تعريفات الأنواع تلتقط الأخطاء في وقت التصريف، لكنها لا تستطيع التحقق من البيانات عندما تعمل الشيفرة فعلًا. فالنوع يقول ما تتوقعه، ولا يفحص ما وصل. وهنا يأتي دور مكتبة تحقق بالمخططات: تردم الفجوة بفرض فحوص وقت التشغيل مع الحفاظ على سلامة الأنواع. والاثنان معًا: نوع يرشدك أثناء الكتابة، وفحص يحمي عند الحدّ.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-using-zod-with-express-p02",
+   "kicker": "المخطط",
+   "kicker_en": "Schema",
+   "title": "قواعد على الحقول",
+   "title_en": "Rules on the fields",
+   "code": "const createUserSchema = z.object({\n  username: z.string().min(3).max(20),\n  email: z.string().email(),\n  password: z.string().min(8),\n  age: z.number().int().positive().optional(),\n});",
+   "code_caption": "طول وبريد وحد أدنى وحقل اختياري",
+   "narration": "المخطط يعرّف القواعد على الحقول: طول اسم المستخدم بين حدّين، وبريد بشكل صحيح، وكلمة مرور بحد أدنى، وعمر اختياري صحيح موجب. وقراءة المخطط تعطيك العقد كاملًا في مكان واحد. والقواعد هنا صريحة قابلة للاختبار، بخلاف التحقق المكتوب في المعالج الذي يختلط بمنطق العمل ويصعب تعديله.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-using-zod-with-express-p03",
+   "kicker": "الوسيط",
+   "kicker_en": "Middleware",
+   "title": "افحص قبل المعالج",
+   "title_en": "Check before the handler",
+   "code": "// in Express: parse the body against the schema\n// before the route handler runs\napp.post('/users', validate(createUserSchema), handler);",
+   "code_caption": "طبقة تحقق في خط الأنابيب",
+   "narration": "الاستخدام العملي أن يمرّ الطلب على طبقة تحقق قبل المعالج: تُفحص البيانات الواردة مقابل البنية المتوقعة، وإن خالفتها يُرفض الطلب قبل أن يصل إلى منطق العمل. وبهذا لا يحتاج كل معالج إلى أسطر فحص، ولا تصل بيانات خاطئة إلى قاعدة البيانات. والخطأ يُعاد بحقل واضح، فيعرف المستهلك ما الذي أصلحه.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-using-zod-with-express-p04",
+   "kicker": "الاستعلام",
+   "kicker_en": "Query",
+   "title": "المعاملات نصّ فيُحوَّل",
+   "title_en": "Parameters arrive as text",
+   "code": "// query parameters arrive as strings\nconst listSchema = z.object({\n  completed: z.coerce.boolean().optional(),\n});",
+   "code_caption": "تحويل قسري قبل التحقق",
+   "narration": "معاملات الاستعلام تصل نصوصًا ولو كانت في ذهنك أرقامًا أو قيمًا منطقية. فالمخطط يستخدم التحويل القسري قبل الفحص، فتُقبل القيمة الصحيحة وتُرفض غيرها. وهذا هو الفرق بين مخطط يعمل على جسم الطلب فقط ومخطط يغطي كل مدخل: الجسم والمعاملات والمسار. ومن يفحص الجسم وحده يترك نصف السطح بلا حماية.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-using-zod-with-express-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة التحقق من جهة العميل",
+   "title_en": "Adding Client-Side Validation",
+   "title_px": 88,
+   "byline": "القسم التالي · إضافة التحقق من جهة العميل",
+   "url": "/book/kinney/full-stack-typescript/adding-client-side-validation/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتحقق من المدخلات في جهة العميل أيضًا، انتقل إلى إضافة التحقق من جهة العميل.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

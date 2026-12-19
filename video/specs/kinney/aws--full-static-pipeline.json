@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--full-static-pipeline",
+ "book": "kinney",
+ "title": "The Full Static Site Pipeline (خط أنابيب الموقع الثابت الكامل)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--full-static-pipeline.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--full-static-pipeline-p01",
+   "kicker": "اللحظة",
+   "kicker_en": "The moment",
+   "title": "من خدمات متفرّقة إلى نشر",
+   "title_en": "From scattered services to a deployment",
+   "items": [
+    "شخص يفتح رابطًا",
+    "ولا يهمّه ما خلفه",
+    "وخط أنابيب واحد كامل"
+   ],
+   "narration": "تخيّل شخصًا يفتح رابطًا إلى موقعك ليتحقّق من توفر منتج. لا يهمّه أن متجرك حاوية وخدمة توصيل وتوجيه، بل أن تفتح الصفحة. وهذه أول لحظة تتوقف فيها الدورة عن كونها حفنة من خدمات صرت تعرفها معرفة غامضة، وتصبح نشرًا يمكنك شحنه فعلًا.",
+   "duration": 21.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--full-static-pipeline-p02",
+   "kicker": "المعمارية",
+   "kicker_en": "The architecture",
+   "title": "ثلاث طبقات",
+   "title_en": "Three layers",
+   "items": [
+    "المتصفّح يسأل شبكة التوصيل",
+    "والشبكة تسحب من حاوية خاصة",
+    "والحاوية لا تُقرأ إلا عبرها"
+   ],
+   "narration": "شكل خط الأنابيب: المتصفّح يسأل شبكة التوصيل عبر HTTPS، فتقدّم له من ذاكرتها أو تسحب من حاوية خاصة عبر التحكم في الوصول إلى الأصل، فيبقى التخزين مغلقًا والناس يصلون إلى الموقع. ثم يأتي التوجيه ليجعل نطاقك يشير إلى الشبكة، والشهادة ليجعل الاتصال موثوقًا.",
+   "duration": 22.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--full-static-pipeline-p03",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "سلسلة تبعيات في اتجاه واحد",
+   "title_en": "A dependency chain in one direction",
+   "items": [
+    "الحاوية أولًا",
+    "ثم التوزيع مع التحكم في الوصول",
+    "ثم سياسة الحاوية والتوجيه"
+   ],
+   "narration": "الترتيب مهم: لا يمكنك إرفاق التحكم في الوصول بتوزيع غير موجود، ولا تقييد الحاوية قبل أن يكون للتوزيع معرّف. فالسلسلة تسير في اتجاه واحد: الحاوية، ثم التوزيع، ثم سياسة الحاوية التي تحتاج معرّف التوزيع، ثم السجلات والتوجيه والشهادة.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--full-static-pipeline-p04",
+   "kicker": "النشر",
+   "kicker_en": "Deploying",
+   "title": "أمران لكل نسخة جديدة",
+   "title_en": "Two commands per release",
+   "items": [
+    "زامن الملفات إلى الحاوية",
+    "وأبطل ذاكرة التوصيل",
+    "ثم تحقّق من الروابط"
+   ],
+   "narration": "بعد أن تستقرّ البنية، نشر نسخة جديدة أمران: زامن الملفات إلى الحاوية، وأبطل ذاكرة شبكة التوصيل. والراية التي تحذف الملفات القديمة ضرورية وخطيرة بالقدر نفسه. ثم تحقّق من الجذر ومن مسار عميق ومن عنوان الحاوية مباشرة: إن عمل عنوان الحاوية، فالتحكم في الوصول لا يحميها فعلًا.",
+   "duration": 23.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--full-static-pipeline-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمرين: نشر موقع ثابت من طرف إلى طرف",
+   "title_en": "Exercise: End-to-End Static Site Deployment",
+   "title_px": 88,
+   "byline": "القسم التالي · تمرين: نشر موقع ثابت من طرف إلى طرف",
+   "url": "/book/kinney/aws/static-site-deployment-exercise/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تمرين: نشر موقع ثابت من طرف إلى طرف.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

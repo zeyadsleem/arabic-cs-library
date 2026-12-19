@@ -1,0 +1,108 @@
+{
+ "id": "kinney/ai-development--cursor-background-agents",
+ "book": "kinney",
+ "title": "Cloud Agents (وكلاء السحابة)",
+ "head_left": "Developing with AI Tools (التطوير بالذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--cursor-background-agents.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-background-agents-p01",
+   "kicker": "ما هي",
+   "kicker_en": "What they are",
+   "title": "وكيل يعمل بعيدًا عن جهازك",
+   "title_en": "An agent that runs away from your machine",
+   "items": [
+    "بيئة سحابية معزولة وفرع خاص",
+    "يستنسخ المستودع ويثبّت الاعتماديات",
+    "ويعمل بينما تستخدم المحرّر لشيء آخر"
+   ],
+   "narration": "كلاء سحابة Cursor هم الشكل الحالي لما كانت المواد الأقدم تسمّيه وكلاء الخلفية. يعملون في بيئات سحابية معزولة، ويستنسخون المستودع، وينشئون فرعهم الخاص، ويستطيعون مواصلة العمل بينما تستخدم المحرّر لشيء آخر.",
+   "duration": 14.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-background-agents-p02",
+   "kicker": "متى تصلح",
+   "kicker_en": "When they fit",
+   "title": "مهمة واضحة لا ذوق",
+   "title_en": "A clear task, not a matter of taste",
+   "items": [
+    "مفيدة حين تكون المهمة واضحة بما يكفي",
+    "وغير مناسبة لقرارات المنتج الغامضة",
+    "ولا للعمل الذي يحتاج تغذية راجعة مستمرة"
+   ],
+   "narration": "كلاء السحابة مفيدون عندما تكون المهمة واضحة بما يكفي لتشغيلها بعيدًا عن جهازك المحلي. وهم غير مناسبين لقرارات المنتج الغامضة، ولا للعمل الذي يحتاج تغذية راجعة مستمرة على مستوى الذوق.",
+   "duration": 14.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-background-agents-p03",
+   "kicker": "شكل الطلب",
+   "kicker_en": "Prompt shape",
+   "title": "نطاق وفحص وشرط توقف",
+   "title_en": "Scope, verification, a stop condition",
+   "items": [
+    "حدّد النطاق والملفات المعنية وحدها",
+    "معايير قبول تُحكم من الفرق والمخرَج",
+    "وشرط توقف واضح حين تفشل خطوة"
+   ],
+   "narration": "استخدم طلبات سحابية تحدّد النطاق والتحقق وشروط التوقف: حدّث مسار التحقق وحده، واكتب معايير قبول يمكن الحكم عليها من فرق الفرع ومخرَج الأوامر، واطلب التوقف والإبلاغ عن العائق إذا فشل تثبيت الاعتماديات أو ظهر فشل اختبار غير ذي صلة. أما «حسّن تدفق المصادقة» فلا يمكن الحكم عليه.",
+   "duration": 21.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--cursor-background-agents-p04",
+   "kicker": "التسليم للمحرّر",
+   "kicker_en": "Handoff back",
+   "title": "فرع غير موثوق حتى تراجعه",
+   "title_en": "An untrusted branch until you review it",
+   "items": [
+    "افحص الفرق والمخرجات وأمر التحقق",
+    "شغّل الاختبارات مرة أخرى بنفسك",
+    "واقرأ الملفات المتغيّرة قبل الدمج"
+   ],
+   "narration": "افحص فرع وكيل السحابة قبل الدمج أو المتابعة محليًا: راجع الفرق والمخرجات وأمر التحقق وأي طلب سحب منشأ. وإذا تابعت محليًا فعامل الفرع كعمل غير موثوق من مطوّر آخر، شغّل الاختبارات مرة أخرى واقرأ الملفات المتغيّرة. فوكلاء السحابة سطح تنفيذ، وهم لا يعفونك من مسؤولية المراجعة.",
+   "duration": 20.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--cursor-background-agents-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتمتات Cursor",
+   "title_en": "Cursor Automations",
+   "title_px": 88,
+   "byline": "القسم التالي · أتمتات Cursor",
+   "url": "/book/kinney/ai-development/cursor-automations/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: أتمتات Cursor، وكيف تُشغَّل المهام من أحداث لا من جلسة.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

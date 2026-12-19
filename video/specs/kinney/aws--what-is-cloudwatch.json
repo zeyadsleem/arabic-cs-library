@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--what-is-cloudwatch",
+ "book": "kinney",
+ "title": "What CloudWatch Does and Why You Need It (ما الذي تفعله CloudWatch ولماذا تحتاج إليها)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "What CloudWatch Does and Why You Need It",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--what-is-cloudwatch.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-cloudwatch-p01",
+   "kicker": "الحادثة",
+   "kicker_en": "The incident",
+   "title": "ضغطت الزر ولم يحدث شيء",
+   "title_en": "I clicked and nothing happened",
+   "items": [
+    "لا أثر مكدّس ولا خطوات إعادة إنتاج",
+    "مجرد إحساس غامض وخيبة أمل",
+    "وهنا تتوقف المراقبة عن كونها زينة"
+   ],
+   "narration": "صار تطبيقك مباشرًا على الإنترنت، والناس يضغطون هنا وهناك، ثم يظهر أسوأ نوع من الأخطاء: ضغطت الزر ولم يحدث شيء. لا أثر مكدّس ولا خطوات إعادة إنتاج واضحة، مجرد إحساس غامض وخيبة أمل. هنا تتوقف المراقبة عن كونها زينة مؤسسية، وتبدأ في أن تكون الطريقة الوحيدة التي تستعيد بها أمسيتك.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-cloudwatch-p02",
+   "kicker": "الخدمة",
+   "kicker_en": "The service",
+   "title": "ما تحصل عليه مجانًا على منصّة",
+   "title_en": "What a platform gives you for free",
+   "items": [
+    "لوحة واحدة فيها الاستدعاءات والأخطاء والسجلات",
+    "وهنا القدرات نفسها بقدرة أكبر",
+    "وبأمور أكثر تحتاج إلى إعداد"
+   ],
+   "narration": "على منصّة جاهزة تحصل على لوحة تحكّم ترى فيها استدعاءات دوالك وتتحقّق من معدّلات الأخطاء وتقرأ السجلات، كل ذلك في مكان واحد وبلا إعداد. وهنا تحصل على القدرات نفسها بقدرة أكبر وأمور أكثر تحتاج إلى إعداد. فالخدمة تجمع البيانات من كل خدمة بنيتها وتمنحك مكانًا واحدًا تراقب فيه ما يجري.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-cloudwatch-p03",
+   "kicker": "الركائز",
+   "kicker_en": "Three pillars",
+   "title": "سجلات ومقاييس وإنذارات",
+   "title_en": "Logs, metrics, alarms",
+   "items": [
+    "السجلات تحكي ما حدث بالتفصيل",
+    "والمقاييس تحكي كيف تسير الأمور",
+    "والإنذارات تنبّهك حين يتجاوز الأمر حدًّا"
+   ],
+   "narration": "ثلاث ركائز: السجلات، وهي النص التفصيلي لما حدث؛ والمقاييس، وهي أرقام مرتّبة زمنيًّا تخبرك كيف تسير الأمور؛ والإنذارات، وهي ما ينبّهك حين يتجاوز مقياس حدًّا. والثلاثة تعمل معًا: الإنذار يوجّهك إلى المقياس، والمقياس يوجّهك إلى السجل، والسجل يعطيك القصة.",
+   "reveal_at": "auto",
+   "duration": 19.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-what-is-cloudwatch-p04",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "ما يعرفه من عمل على منصّة",
+   "title_en": "What a platform user already knows",
+   "items": [
+    "كل مفهوم هنا له نظير في المنصّة",
+    "لكن الإعداد جزء من العمل",
+    "والطبقة المجانية تحدّ ما تفعله"
+   ],
+   "narration": "إن عملت على منصّة جاهزة فأنت تعرف المفاهيم كلها، والفرق أن الإعداد جزء من العمل هنا: لا لوحة تُنشأ تلقائيًّا، ولا سجلات تُجمع بلا إعداد. وللخدمة طبقة مجانية تحدّ ما تفعله، فاعرف حدودها قبل أن تبني عليها. والتحقّق بأمرين: اسرد مجموعات السجلات، واسرد المقاييس في مساحة الأسماء.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-what-is-cloudwatch-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مجموعات السجلات وتدفقاتها والتسجيل المهيكل",
+   "title_en": "Log Groups, Log Streams, and Structured Logging",
+   "title_px": 88,
+   "byline": "القسم التالي · مجموعات السجلات وتدفقاتها والتسجيل المهيكل",
+   "url": "/book/kinney/aws/cloudwatch-log-groups-and-structured-logging/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي مجموعات السجلات وتدفقاتها والتسجيل المهيكل: مجموعات السجلات وتدفقاتها والتسجيل المهيكل.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

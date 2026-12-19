@@ -1,0 +1,106 @@
+{
+ "id": "kinney/testing--guess-the-number-example",
+ "book": "kinney",
+ "title": "Building a Guess the Number Game with Vitest (بناء لعبة «خمّن الرقم» باستخدام Vitest)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Building a Guess the Number Game with Vitest",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--guess-the-number-example.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-guess-the-number-example-p01",
+   "kicker": "الهدف",
+   "kicker_en": "The goal",
+   "title": "لعبة صغيرة تعلّم عادة",
+   "title_en": "A small game that teaches a habit",
+   "items": [
+    "بناء لعبة تخمين الرقم",
+    "بالتطوير الموجّه بالاختبارات",
+    "وفهم اختبارات الوحدة أثناء العمل"
+   ],
+   "narration": "الهدف أن تتعلم بتطبيق المبدأ على شيء حقيقي: لعبة تخمين رقم مبنية بالتطوير الموجّه بالاختبارات. واللعبة صغيرة بما يكفي لإتمامها في جلسة، وكبيرة بما يكفي لتظهر فيها قرارات حقيقية. والقيمة أنها تعلّم العادة لا الأداة: تكتب اختبارًا، تراه يفشل، تكتب أقل ما ينجح، ثم تكرّر.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-guess-the-number-example-p02",
+   "kicker": "الخطوات",
+   "kicker_en": "The steps",
+   "title": "من التهيئة إلى المنطق",
+   "title_en": "From setup to logic",
+   "items": [
+    "تهيئة الأداة وإعداد المشروع",
+    "ثم تصميم منطق اللعبة",
+    "ثم تنفيذه خطوة خطوة"
+   ],
+   "narration": "الطريق واضح: إعداد المشروع وتهيئة الأداة، ثم فهم المبدأ، ثم تصميم منطق اللعبة، ثم تنفيذه على خطوات. والتقسيم مهم لأن كل خطوة تُختبر وحدها: توليد الرقم، ثم إجراء التخمين، ثم التغذية الراجعة، ثم تتبّع المحاولات. والقاعدة أن تبقى كل خطوة صغيرة بما يكفي لتصير اختبارًا واضحًا.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-guess-the-number-example-p03",
+   "kicker": "المنطق",
+   "kicker_en": "The logic",
+   "title": "خمس قطع صغيرة",
+   "title_en": "Five small pieces",
+   "items": [
+    "توليد رقم عشوائي",
+    "وإجراء تخمين وتغذية راجعة",
+    "وتتبّع المحاولات ومدخلات غير صالحة"
+   ],
+   "narration": "المنطق خمس قطع: توليد رقم عشوائي، وإجراء تخمين، وتقديم تغذية راجعة، وتتبّع المحاولات، والتعامل مع المدخلات غير الصالحة. وكل قطعة قابلة للاختبار وحدها، وهذا سبب تقسيمها. والقاعدة أن تُكتب القطع بالترتيب الذي يجعل اللعبة تعمل ولو جزئيًا بعد كل خطوة، فتحصل على تقدّم مرئي بدل شيفرة لا تعمل حتى تكتمل.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-guess-the-number-example-p04",
+   "kicker": "العائد",
+   "kicker_en": "The payoff",
+   "title": "ما يبقى بعد اللعبة",
+   "title_en": "What survives the game",
+   "items": [
+    "عادة اختبار قبل التنفيذ",
+    "وفهم لمتى يُشغَّل أي اختبار",
+    "وتمارين تُوسّع ما تعلمته"
+   ],
+   "narration": "ما يبقى بعد اللعبة ليس اللعبة: بل عادة كتابة الاختبار أولًا، وفهم أي اختبار يعمل على أي مستوى، وقدرة على توسيع المنطق بلا خوف. والقاعدة أن تنظر إلى التمارين الإضافية كاختبار للنفس: إن استطعت إضافة قاعدة جديدة باختبارها أولًا فقد تعلّمت المبدأ فعلًا. وإن احتجت أن تصلح الاختبارات بعد الشيفرة فالعادة لم تثبت بعد.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-guess-the-number-example-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حل لعبة التخمين",
+   "title_en": "Guessing Game Solution",
+   "title_px": 88,
+   "byline": "القسم التالي · حل لعبة التخمين",
+   "url": "/book/kinney/testing/guessing-game-solution/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حل اللعبة: حل لعبة التخمين.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

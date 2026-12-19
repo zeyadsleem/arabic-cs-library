@@ -1,0 +1,108 @@
+{
+ "id": "kinney/aws--bucket-policies-and-public-access",
+ "book": "kinney",
+ "title": "Bucket Policies and Public Access (سياسات الحاويات والوصول العام)",
+ "head_left": "Deploying on AWS (النشر على السحابة)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "size": [
+  1920,
+  1080
+ ],
+ "fps": 30,
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--bucket-policies-and-public-access.md",
+  "authored": "2026-12-19 from the page's own Arabic text; every card and every line of narration is written from that page, not from the English source.",
+  "durations": "Scene durations are estimated from narration length at 2.2 words a second, not measured from audio; correct them when the film is voiced.",
+  "closing": "points at the next teaching page in the book's reading order, named by its own title (or its video label where it has one)."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--bucket-policies-and-public-access-p01",
+   "kicker": "شارة ولافتة",
+   "kicker_en": "A badge and a sign",
+   "title": "سياسة هوية وسياسة حاوية",
+   "title_en": "An identity policy and a bucket policy",
+   "items": [
+    "الأولى تسافر مع الهوية",
+    "والثانية تُرفق بالمورد",
+    "وتقول من يُسمح له بفعل شيء"
+   ],
+   "narration": "سياسة الهوية تُرفق بمستخدم أو مجموعة أو دور، وتسافر مع الهوية: هذا المستخدم مسموح له بفعل هذه الأشياء. وسياسة الحاوية هي العكس: تُرفق بالمورد وتقول هؤلاء الأشخاص مسموح لهم بفعل أشياء بي. أفكر في الأمر هكذا: الأولى شارة ترتديها، والثانية لافتة على الباب.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--bucket-policies-and-public-access-p02",
+   "kicker": "حقل أساسي",
+   "kicker_en": "The key field",
+   "title": "الطرف المعني صريح",
+   "title_en": "The principal is explicit",
+   "items": [
+    "سياسة الهوية طرفها ضمني",
+    "وسياسة الحاوية تسمّي الجميع",
+    "فحقل الطرف هو الفرق كله"
+   ],
+   "narration": "كلتاهما مستند واحد بالشكل نفسه، والفرق الجوهري حقل الطرف المعني: سياسة الهوية طرفها ضمني، أيًّا كان من أُرفقت به، وسياسة الحاوية لها حقل صريح يحدّد من تنطبق عليه، وللوصول العام يكون الطرف هو الجميع. وفهم هذا الحقل هو ما يوفّر ساعات من تصحيح أخطاء الرفض.",
+   "duration": 20.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--bucket-policies-and-public-access-p03",
+   "kicker": "الوصول العام",
+   "kicker_en": "Public access",
+   "title": "أوقف الحجب أولًا",
+   "title_en": "Turn the block off first",
+   "items": [
+    "الحاويات ترفض كل شيء افتراضيًا",
+    "وحجب الوصول العام مفعّل مسبقًا",
+    "فأوقفه قبل أن تُرفق السياسة"
+   ],
+   "narration": "الوضع الافتراضي في التخزين هو ارفض كل شيء ما لم يُسمح به صراحة، وهذا مقصود. ولتقديم موقع ثابت تخبر الخدمة بأن الجمهور مسموح له بقراءة ملفاتك عبر سياسة حاوية. لكن إعدادات حجب الوصول العام مفعّلة افتراضيًا، فعليك تعطيلها قبل أن تُرفق سياسة عامة، وإلا رُفضت السياسة أو لم تعمل.",
+   "duration": 22.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--bucket-policies-and-public-access-p04",
+   "kicker": "التقييم",
+   "kicker_en": "Evaluation",
+   "title": "الرفض الصريح يفوز دائمًا",
+   "title_en": "An explicit deny always wins",
+   "items": [
+    "السياسة والسياسة تُقيَّمان معًا",
+    "وأي رفض صريح يفوز",
+    "وإن غاب الرفض منح أي سماح"
+   ],
+   "narration": "عندما تنطبق سياستان على الطلب نفسه تقيّمهما الخدمة معًا: أي رفض صريح في أي منهما يفوز، وإن لم يوجد رفض صريح فإن سماحًا في أي منهما يمنح الوصول. وفهم هذا المنطق يوفّر ساعات من تصحيح أخطاء الرفض، ويشرح لك لماذا لا يعمل سماح في سياسة واحدة حين يرفض الآخر.",
+   "duration": 22.3,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--bucket-policies-and-public-access-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استضافة موقع ثابت على S3",
+   "title_en": "Static Website Hosting on S3",
+   "title_px": 88,
+   "byline": "القسم التالي · استضافة موقع ثابت على S3",
+   "url": "/book/kinney/aws/static-website-hosting-on-s3/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في الصفحة التالية: استضافة موقع ثابت على S3، حيث تصير هذه السياسة موقعًا يفتحه الناس.",
+   "reveal_at": "auto",
+   "duration": 14.0
+  }
+ ]
+}

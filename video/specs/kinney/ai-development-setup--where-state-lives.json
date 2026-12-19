@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--where-state-lives",
+ "book": "kinney",
+ "title": "Where State Lives (أين تعيش الحالة)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Where State Lives",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--where-state-lives.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-where-state-lives-p01",
+   "kicker": "السؤال",
+   "kicker_en": "The question",
+   "title": "من يختار الموطن",
+   "title_en": "Who chooses the home",
+   "items": [
+    "الوكلاء يحتاجون مكانًا لما يعرفونه",
+    "وإن لم تختره أنت اختاره هو",
+    "فملف شارد هنا وقائمة نصف منتهية هناك"
+   ],
+   "narration": "حين يعمل الوكلاء عبر جلسات متعددة يحتاجون إلى مكان يضعون فيه ما يعرفونه. وإن لم تختر ذلك المكان عن قصد اختاره هو نفسه: ملف ملاحظات شارد هنا، وقائمة تحقّق نصف منتهية في محادثة هناك. وبعد أسبوع لا يستطيع أحد أن يقول أيّها الصحيح.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-where-state-lives-p02",
+   "kicker": "الموطن",
+   "kicker_en": "The home",
+   "title": "نوع واحد وموطن واحد",
+   "title_en": "One kind of state, one home",
+   "items": [
+    "المصدر والقرارات في المستودع",
+    "وحالة العمل في متتبّع قضايا",
+    "والبحث في قاعدة معرفة شخصية"
+   ],
+   "narration": "كل نوع من الحالة يذهب إلى المكان المبنيّ له: المصدر والقرارات في المستودع، وحالة العمل في متتبّع قضايا، والبحث والمفاهيم في دماغ ثانٍ وهو قاعدة معرفة شخصية، والتنفيذ العابر في الجلسة، والأدلة في التكامل المستمر والسجلات، وخطط الحلقات في ملفات لا تُودَع تُولَّد من جديد بحرية. فكل مكان سيئ في وظائف الآخرين.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-where-state-lives-p03",
+   "kicker": "القدم",
+   "kicker_en": "Staleness",
+   "title": "القديم يكلّف أكثر من الرموز",
+   "title_en": "Stale costs more than tokens",
+   "items": [
+    "الوكيل الذي يستنبط الحقيقة من جديد بطيء",
+    "والذي يثق بملاحظة قديمة مخطئ بثقة",
+    "فاعامل الملاحظات القديمة كخيوط لا كحقائق"
+   ],
+   "narration": "المعلومات القديمة أسوأ من إنفاق الرموز مرة بعد مرة للوصول إلى الإجابة الحالية. فالوكيل الذي عليه أن يستنبط حقيقة من جديد بطيء، أما الوكيل الذي يثق بملاحظة قديمة فهو مخطئ بثقة، ولا شيء في النص يشير إلى السبب. فاعامل الملاحظات القديمة كخيوط لا كحقائق.",
+   "reveal_at": "auto",
+   "duration": 21.6
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-where-state-lives-p04",
+   "kicker": "التأريخ",
+   "kicker_en": "Dating",
+   "title": "تاريخ للتحقّق غير تاريخ التعديل",
+   "title_en": "A verification date, not an edit date",
+   "items": [
+    "امنح كل ملاحظة تاريخ تحقّق مستقلًّا",
+    "فتعديل ملاحظة ليس مثل التحقق منها",
+    "وتاريخ ناقص خير من تاريخ مختلق"
+   ],
+   "narration": "الإصلاح زهيد: امنح كل ملاحظة دائمة تاريخ تحقّق مستقلًّا عن تاريخ آخر تعديل، فتعديل ملاحظة ليس مثل التحقق منها، وبصمة مطابقة تعني أن البايتات لم تتغيّر لا أن الادعاء لا يزال صحيحًا. وحين يقرأ وكيل ملاحظة قديمة التحقّق ينبغي أن يعيد فحص الادعاء. وتاريخ ناقص خير من تاريخ مختلق: إن لم يعرف أحد متى فُحص شيء فاترك الحقل فارغًا.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-where-state-lives-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط البرمجة الوكيلية",
+   "title_en": "Agentic Coding Patterns",
+   "title_px": 88,
+   "byline": "القسم التالي · أنماط البرمجة الوكيلية",
+   "url": "/book/kinney/ai-development-setup/agentic-coding-patterns/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي الأنماط التي تتكرّر في العمل الوكيلي: أنماط البرمجة الوكيلية.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

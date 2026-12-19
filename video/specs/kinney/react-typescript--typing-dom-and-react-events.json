@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--typing-dom-and-react-events",
+ "book": "kinney",
+ "title": "Typing DOM and React Events (نمطجة أحداث DOM وأحداث React)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typing-dom-and-react-events.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typing-dom-and-react-events-p01",
+   "kicker": "الغلاف",
+   "kicker_en": "The wrapper",
+   "title": "حدث اصطناعي",
+   "title_en": "A synthetic event",
+   "items": [
+    "غلاف حول حدث المتصفح",
+    "بواجهة موحّدة",
+    "ووظائف إضافية"
+   ],
+   "narration": "تلفّ React أحداث المتصفح داخل كائنات خاصة توفّر توافقًا بين المتصفحات ووظائف إضافية. وهذا التجريد غير مرئي غالبًا، حتى تبدأ في كتابة الأنواع، فتحتاج أن تعرف أي غلاف تستقبل: غلاف الحدث العام أم غلاف خاص بنوعه.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typing-dom-and-react-events-p02",
+   "kicker": "الأنواع",
+   "kicker_en": "The types",
+   "title": "نوع لكل حدث",
+   "title_en": "A type per event",
+   "items": [
+    "نوع عام للحدث",
+    "ونوع للنموذج",
+    "ونوع للمفتاح"
+   ],
+   "narration": "ثمة نوع عام يصلح لأي حدث، ونوع خاص بإرسال النموذج، ونوع لضغط المفتاح. والخطأ الشائع أن تكتب النوع العام في كل معالِج، فتخسر الوصول إلى الخصائص التي تعرف أنها موجودة في هذا الحدث بعينه.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typing-dom-and-react-events-p03",
+   "kicker": "الوصول",
+   "kicker_en": "Access",
+   "title": "ما يوفّره كل نوع",
+   "title_en": "What each type gives you",
+   "items": [
+    "قيمة الحقل",
+    "ومفتاح المضغوط",
+    "ومنع السلوك الافتراضي"
+   ],
+   "narration": "المكسب أن كل نوع يوفّر ما يخصّه: في حدث النموذج تصل إلى قيم الحقول، وفي حدث المفتاح تعرف أي مفتاح ضُغط، وفي كلها تستطيع منع السلوك الافتراضي. وبهذا يصير المعالِج مكتوبًا على ما يحدث فعلًا لا على عموميات.",
+   "duration": 19.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript--typing-dom-and-react-events-p04",
+   "kicker": "الحذر",
+   "kicker_en": "Care",
+   "title": "حدود ما تثق به",
+   "title_en": "What you can trust",
+   "items": [
+    "النوع لا يتحقّق من القيمة",
+    "والحقل قد يكون فارغًا",
+    "فافحص ما يستخدمه المستخدم"
+   ],
+   "narration": "الحذر أن نوع الحدث لا يعني أن القيمة صحيحة: الحقل قد يكون فارغًا، والمستخدم قد يمرّر ما لا تتوقّعه. فالأنواع هنا تصف شكل الحدث لا صحة محتواه، وما يأتي من المستخدم يبقى بحاجة إلى فحص عند الاستخدام.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript--typing-dom-and-react-events-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النماذج والأحداث وحقول الأرقام",
+   "title_en": "Forms, Events, and Number Inputs",
+   "title_px": 88,
+   "byline": "القسم التالي · النماذج والأحداث وحقول الأرقام",
+   "url": "/book/kinney/react-typescript/forms-events-and-number-inputs/",
+   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى النماذج والأحداث وحقول الأرقام.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

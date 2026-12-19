@@ -1,0 +1,103 @@
+{
+ "id": "kinney/openclaw--security-and-approvals",
+ "book": "kinney",
+ "title": "Security and Approvals (الأمن والموافقات)",
+ "head_left": "OpenClaw (OpenClaw: مساعدك الذكي الشخصي)",
+ "head_right": "Security and Approvals",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/openclaw--security-and-approvals.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-openclaw-security-and-approvals-p01",
+   "kicker": "الطبقات",
+   "kicker_en": "Layers",
+   "title": "أربعة فحوص لكل عملية",
+   "title_en": "Four checks on every action",
+   "items": [
+    "من يحق له التحدث مع الوكيل",
+    "وما الأدوات التي يملكها",
+    "وهل يحتاج الأمر إلى بشر وأين يُشغَّل"
+   ],
+   "narration": "كل عملية يقوم بها الوكيل تمرّ بأربعة فحوص منفصلة: من يحق له التحدّث معه أصلًا، وما الأدوات التي يملكها، وهل يحتاج هذا الأمر إلى بشر أولًا، وأين يُشغَّل. والفصل بينها مهم لأن كل طبقة تجيب سؤالًا مختلفًا، وإصلاح طبقة لا يُصلح أخرى. وهذا الدرس يجمع ما تفرّق في بقية الدروس من تحذيرات.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-security-and-approvals-p02",
+   "kicker": "التضييق",
+   "kicker_en": "Narrowing",
+   "title": "اللاحق يضيّق لا يوسّع",
+   "title_en": "Later layers only narrow",
+   "items": [
+    "لا طبقة لاحقة تعيد أداة أزالتها سابقة",
+    "والمنع هو الأعلى",
+    "والأداة المزالة غير مرئية للنموذج"
+   ],
+   "narration": "قاعدتان تحكمان الترتيب: لا طبقة لاحقة تعيد أداة أزالتها سابقة، فالمنع هو الأعلى والسماح في مكان آخر لا يُلغيه. والثانية أن الأداة المزالة غير مرئية: حين تسلب السياسة أداة، لا يراها النموذج أصلًا، فلا يوجد استدعاء فاشل تبحث عنه. ومن يظن أن الأداة موجودة ويحاول استخدامها يبحث عن خطأ لا أثر له.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-security-and-approvals-p03",
+   "kicker": "الفحص",
+   "kicker_en": "Audit",
+   "title": "اعرف أين تقف بالأوامر",
+   "title_en": "Know where you stand, with commands",
+   "code": "openclaw exec-policy show\nopenclaw sandbox explain\nopenclaw security audit",
+   "code_caption": "سياسة وعزل وتدقيق",
+   "narration": "قبل أن تثق بإعدادك، اعرف موقعك بثلاثة أوامر: واحد يطبع سياسة موافقات الأوامر كما طلبتها وكما هي فعّالة، وواحد يبيّن هل الجلسة معزولة وما الأدوات التي يسمح بها العزل، وواحد يفحص الإعداد كاملًا بحثًا عن مشكلات معروفة. والفرق بين ما طلبته وما هو فعّال هو أكثر ما يفاجئ الناس، ولهذا يُطبع الاثنان.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-openclaw-security-and-approvals-p04",
+   "kicker": "الأدوات",
+   "kicker_en": "Tools",
+   "title": "ملفات تحدّد ما يملكه الوكيل",
+   "title_en": "Profiles that decide what it owns",
+   "items": [
+    "ملف شبه فارغ وآخر للبرمجة",
+    "وآخر للمراسلة بلا ملفات",
+    "وملف كامل بكل شيء"
+   ],
+   "narration": "الأدوات التي يملكها الوكيل تُحدَّد بملفات: واحد شبه فارغ لا يعطي إلا حالة الجلسة، وآخر للبرمجة يعطي الملفات وسطر الأوامر والويب والذاكرة بلا مراسلة، وآخر للمراسلة بلا ملفات وبلا سطر أوامر، وملف كامل بكل شيء. والاختيار بحسب المهمة لا بحسب الراحة: وكيل يقرأ بريدك لا يحتاج سطر أوامر، ووكيل يصلح شيفرة لا يحتاج مراسلة.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-openclaw-security-and-approvals-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة Telegram بوصفها قناة",
+   "title_en": "Adding Telegram as a Channel",
+   "title_px": 88,
+   "byline": "القسم التالي · إضافة Telegram بوصفها قناة",
+   "url": "/book/kinney/openclaw/adding-telegram-as-a-channel/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "لإضافة قناة محادثة جديدة، انتقل إلى إضافة Telegram بوصفها قناة.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

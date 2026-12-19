@@ -1,0 +1,97 @@
+{
+ "id": "kinney/visual-studio-code--exploring-devcontainer-json",
+ "book": "kinney",
+ "title": "Exploring devcontainer.json (استكشاف devcontainer.json)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Exploring devcontainer.json",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--exploring-devcontainer-json.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-exploring-devcontainer-json-p01",
+   "kicker": "الصورة",
+   "kicker_en": "The image",
+   "title": "أساس الحاوية",
+   "title_en": "The base of the container",
+   "code": "\"image\": \"mcr.microsoft.com/devcontainers/javascript-node:18\"",
+   "code_caption": "صورة جاهزة من سجل عام",
+   "narration": "الخاصية الأولى تحدّد صورة الحاوية التي تُبنى عليها بيئتك. ويمكن أن تكون صورة جاهزة من سجل عام أو صورة من عندك. والقاعدة أن تُستخدم صورة جاهزة للبيئات الشائعة، لأنها مختبرة وتوفّر وقتًا. والصورة المخصّصة تعطي تحكّمًا أوسع وإعدادًا مسبقًا أكبر. والاختيار بينهما يتبع حاجتك لا ذوقك. والنسخة تُثبّت صراحة حتى لا تتغيّر البيئة بلا قرار منك.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-exploring-devcontainer-json-p02",
+   "kicker": "الإضافات",
+   "kicker_en": "Extensions",
+   "title": "أدوات تدخل الحاوية",
+   "title_en": "Tools that come with the container",
+   "code": "\"extensions\": [\n  \"dbaeumer.vscode-eslint\",\n  \"esbenp.prettier-vscode\"\n]",
+   "code_caption": "معرّفات تُثبَّت تلقائيًا",
+   "narration": "خاصية الإضافات مصفوفة من معرّفات إضافات المحرّر التي تُثبَّت داخل الحاوية عند بدء تشغيلها. والقاعدة أن تُذكر فيها الإضافات التي يحتاجها المشروع لا التي تحبّها، لأن كل إضافة تُثبَّت لكل من يفتح المشروع. وهذا يوحّد التجربة بين الفريق. والمعرّف لا الاسم هو ما يُكتب. والنتيجة أن من ينضمّ يبدأ ببيئة كاملة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-exploring-devcontainer-json-p03",
+   "kicker": "الإعدادات",
+   "kicker_en": "Settings",
+   "title": "إعدادات المشروع",
+   "title_en": "Settings that travel with the project",
+   "code": "\"settings\": {\n  \"terminal.integrated.shell.linux\": \"/bin/bash\",\n  \"editor.formatOnSave\": true\n}",
+   "code_caption": "إعدادات تُطبَّق داخل الحاوية",
+   "narration": "خاصية الإعدادات تضع إعدادات المحرّر داخل الحاوية، فتسري على كل من يعمل فيها. والقاعدة أن تُوضع هنا الإعدادات التي يفرضها المشروع كالتنسيق عند الحفظ وقشرة الطرفية، لأن تركها للفرد يُنتج ملفات مختلفة التنسيق. وهذه إعدادات تخصّ المشروع لا الشخص. والفرق بينهما مهم عند المراجعة. والملف يصير مرجعًا لما اتُّفق عليه.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-exploring-devcontainer-json-p04",
+   "kicker": "الترتيب",
+   "kicker_en": "Reading it",
+   "title": "أربع خصائص تكفي للبداية",
+   "title_en": "Four keys cover the start",
+   "items": [
+    "الصورة أو ملف البناء أولًا",
+    "ثم الإضافات والإعدادات",
+    "والباقي يُضاف عند الحاجة"
+   ],
+   "narration": "قراءة الملف تبدأ بأربع خصائص: الصورة أو ملف البناء، ثم الإضافات، ثم الإعدادات، ثم تحويل المنافذ حين تحتاج خدمة تُرى من خارج الحاوية. والقاعدة أن يُقرأ الملف بترتيب الأثر: ما تُبنى عليه البيئة أولًا ثم ما يُضاف إليها. والباقي إعدادات متنوّعة تُضاف عند الحاجة الفعلية. وهذا الترتيب يجعل الملف مفهومًا لمن يفتحه أول مرة. والزيادة بلا سبب تُصعّب القراءة.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-exploring-devcontainer-json-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العمل مع حاويات التطوير",
+   "title_en": "Working with Dev Containers",
+   "title_px": 88,
+   "byline": "القسم التالي · العمل مع حاويات التطوير",
+   "url": "/book/kinney/visual-studio-code/working-with-dev-containers/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي العمل مع حاويات التطوير: العمل مع حاويات التطوير.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

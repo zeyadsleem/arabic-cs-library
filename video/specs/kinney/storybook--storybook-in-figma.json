@@ -1,0 +1,106 @@
+{
+ "id": "kinney/storybook--storybook-in-figma",
+ "book": "kinney",
+ "title": "Storybook in Figma (Storybook داخل Figma)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Storybook in Figma",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--storybook-in-figma.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-storybook-in-figma-p01",
+   "kicker": "الشرط",
+   "kicker_en": "The prerequisite",
+   "title": "مشروع منشور",
+   "title_en": "A published project",
+   "items": [
+    "المشروع يجب أن يكون منشورًا على خدمة النشر",
+    "ثم تُنسخ رابطة المكوّن المطلوب",
+    "فالربط يقوم على رابط لا على ملف"
+   ],
+   "narration": "الطريق يبدأ بشرط: مشروعك يجب أن يكون منشورًا على خدمة النشر الخاصة بالأداة. وبعد أن يتوفّر ذلك تذهب إلى مشروعك وتنسخ رابطة المكوّن الذي تريد ربطه. والقاعدة أن يُنسخ الرابط من المنشور لا من نسخة محلية، لأن المحلي لا يراه غيرك. والرابط هو الوسيط بين الأداتين. وهذا يجعل المشاركة ممكنة بلا تصدير ملفات.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-storybook-in-figma-p02",
+   "kicker": "الربط",
+   "kicker_en": "Linking",
+   "title": "من لوحة الإضافات",
+   "title_en": "From the plugins panel",
+   "items": [
+    "افتح وضع المطوّر في أداة التصميم",
+    "وابحث عن الإضافة في اللوحة",
+    "ثم اربط الحسابين مرة واحدة"
+   ],
+   "narration": "في وضع المطوّر تفتح لوحة الإضافات وتبحث عن الإضافة، فتجدها جاهزة للتركيب. والخطوة التي يتوقف عندها كثيرون أن الأداة تحتاج ربطًا بحساب النشر قبل أن تعمل. والقاعدة أن يُتمّ الربط مرة واحدة في البداية، لأنه شرط لا خيار. وبعده يصير كل ربط لاحق لصق رابط. والخطوة تُنسى فتبدو الإضافة معطّلة وهي تنتظر إذنًا.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-storybook-in-figma-p03",
+   "kicker": "النتيجة",
+   "kicker_en": "The result",
+   "title": "التصميم والشيفرة جنبًا إلى جنب",
+   "title_en": "Design and code side by side",
+   "items": [
+    "تلصق رابطة القصة فتراها داخل التصميم",
+    "فتقارن الحالة الحقيقية بالمرسومة",
+    "والفرق يظهر قبل التسليم"
+   ],
+   "narration": "بعد الربط تلصق رابطة القصة فترى القصة الحقيقية داخل أداة التصميم، جنبًا إلى جنب مع التصميم. والقاعدة أن تُقارن الحالة المرسومة بالحالة المنفَّذة قبل التسليم، لأن الفرق يظهر عندها لا بعد الشكوى. والفائدة أن المصمّم يرى ما بُني دون أن يشغّل المشروع. وهذا يقصّر دورة المراجعة. والرابط يصير لغة مشتركة بين الاثنين.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-storybook-in-figma-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "لقطة لا مصدر",
+   "title_en": "A snapshot, not a source",
+   "items": [
+    "ما تراه نسخة منشورة من الشيفرة",
+    "فيتأخّر عن آخر تغيير",
+    "ولا يغني عن النظر في المتصفّح"
+   ],
+   "narration": "ما يظهر داخل أداة التصميم نسخة منشورة من الشيفرة، فهو يتأخّر عن آخر تغيير حتى يُنشر من جديد. والقاعدة أن يُعرف ذلك قبل الاعتماد عليه في مراجعة، لأن الحكم على نسخة قديمة يضيّع الوقت. والعرض لا يغني عن النظر في متصفّح حقيقي عند الشكّ في سلوك. والفرق بين اللقطة والمصدر مهم. واللقطة تكفي للمقارنة البصرية.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-storybook-in-figma-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Figma في Storybook",
+   "title_en": "Figma in Storybook",
+   "title_px": 88,
+   "byline": "القسم التالي · Figma في Storybook",
+   "url": "/book/kinney/storybook/figma-in-storybook/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي Figma في Storybook: Figma في Storybook.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

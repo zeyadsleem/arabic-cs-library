@@ -1,0 +1,97 @@
+{
+ "id": "kinney/react-performance--cdn-caching-immutable-assets",
+ "book": "kinney",
+ "title": "CDN Caching & Immutable Assets (التخزين المؤقت في CDN والأصول غير القابلة للتغيير)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "CDN Caching & Immutable Assets",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--cdn-caching-immutable-assets.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-cdn-caching-immutable-assets-p01",
+   "kicker": "المفارقة",
+   "kicker_en": "The paradox",
+   "title": "حزمة مثالية على خادم بعيد",
+   "title_en": "A perfect bundle on one distant server",
+   "items": [
+    "مهزوزة ومقسّمة ومصغّرة إلى حدّ الكمال",
+    "ثم ينتظر المستخدمون ثلاث ثوانٍ",
+    "وخوادم الحافة عاطلة"
+   ],
+   "narration": "قد تكون حزمتك مثالية: مهزوزة الأشجار ومقسّمة ومصغّرة إلى حدّ الكمال. ثم تنشرها فينتظر المستخدمون حول العالم ثواني لتنزيلها من خادمك الوحيد. وفي هذه الأثناء تظل خوادم الحافة عاطلة، تقدّم محتوى قديمًا لأنك تخشى أخطاء إبطال الذاكرة المؤقتة. والفرق بين الحالين ليس في الحزمة بل في توزيعها.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-cdn-caching-immutable-assets-p02",
+   "kicker": "الهيكل",
+   "kicker_en": "Hierarchy",
+   "title": "طبقات من المتصفح إلى الأصل",
+   "title_en": "Layers from browser to origin",
+   "code": "// browser cache   hours to days\n// edge cache      minutes to months\n// shield cache    hours to months\n// origin          the source of truth",
+   "code_caption": "أربع طبقات لكل واحدة عمر",
+   "narration": "التخزين المؤقت طبقات: ذاكرة المتصفح، ثم حافة قريبة من المستخدم، ثم طبقة إقليمية، ثم خادم الأصل. ولكل طبقة عمر افتراضي، وكل طبقة تحمي التي تحتها. وفهم هذا الهرم يفسّر ما يحدث عند النشر: المستخدم قد يقرأ من طبقة لم تتحدّث بعد، فيرى نسخة قديمة حتى تنتهي مدة صلاحيتها. ولهذا يُصمَّم العمر بحسب نوع الملف.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-cdn-caching-immutable-assets-p03",
+   "kicker": "الأسماء",
+   "kicker_en": "Naming",
+   "title": "اسم يحمل بصمة محتواه",
+   "title_en": "A name that carries its content",
+   "code": "output: {\n  filename: '[name].[contenthash:8].js',\n  chunkFilename: '[name].[contenthash:8].chunk.js',\n  assetModuleFilename: 'assets/[name].[contenthash:8][ext]',\n}",
+   "code_caption": "بصمة المحتوى في اسم الملف",
+   "narration": "استراتيجية الأصول غير القابلة للتغيير تقوم على اسم الملف: تُضمَّن بصمة المحتوى في الاسم، فإذا تغيّر الملف تغيّر اسمه. وحينئذ يمكن تخزينه إلى الأبد لأن اسمًا واحدًا لا يشير إلا إلى محتوى واحد. وبهذا لا تحتاج إبطال ذاكرة مؤقتة عند النشر: الاسم الجديد مسار جديد، والقديم يبقى بلا ضرر.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-cdn-caching-immutable-assets-p04",
+   "kicker": "القواعد",
+   "kicker_en": "Rules",
+   "title": "قاعدة لكل نوع ملف",
+   "title_en": "A rule per asset type",
+   "code": "this.rules.set('js', {\n  pattern: /\\.[0-9a-f]{8}\\.js$/,\n  cacheControl: 'public, max-age=31536000, immutable',\n  cdnCache: 'max-age=31536000',\n  browserCache: 'max-age=31536000',\n});",
+   "code_caption": "عمر طويل لما لا يتغيّر",
+   "narration": "التهيئة تُكتب كقواعد لكل نوع ملف: ملفات ذات بصمة تُخزَّن لسنة كاملة بوسم غير قابل للتغيير، وملفات بلا بصمة كالصفحة الرئيسية تُخزَّن لدقائق. والفصل هنا هو ما يعطي معدل إصابة عالٍ بلا مخاطرة: ما يتغيّر اسمه يُخزَّن طويلًا، وما لا يتغيّر اسمه يُخزَّن قصيرًا. ومن يعطي الجميع عمرًا واحدًا يختار بين بطء وتحديث فاشل.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-cdn-caching-immutable-assets-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "flushSync في react-dom",
+   "title_en": "Flushsync In React Dom",
+   "title_px": 88,
+   "byline": "القسم التالي · flushSync في react-dom",
+   "url": "/book/kinney/react-performance/flushsync-in-react-dom/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتحكّم في التصيير المتزامن، انتقل إلى flushSync في react-dom.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

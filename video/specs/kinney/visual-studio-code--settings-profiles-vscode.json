@@ -1,0 +1,107 @@
+{
+ "id": "kinney/visual-studio-code--settings-profiles-vscode",
+ "book": "kinney",
+ "title": "Settings Profiles (ملفات تعريف الإعدادات)",
+ "head_left": "Visual Studio Code (Visual Studio Code: محرّر الشيفرة)",
+ "head_right": "Settings Profiles",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/visual-studio-code--settings-profiles-vscode.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-settings-profiles-vscode-p01",
+   "kicker": "الحاجة",
+   "kicker_en": "The need",
+   "title": "بيئات لا تلتقي",
+   "title_en": "Environments that do not meet",
+   "items": [
+    "تطوير الويب وعلم البيانات يحتاجان إعدادين",
+    "والعمل والشخصي كذلك",
+    "فتبديل الإعدادات يدويًا متعب"
+   ],
+   "narration": "ملفات تعريف الإعدادات تتيح تهيئات مختلفة للمحرّر لمشاريع أو مهام أو لغات مختلفة. والحاجة تظهر حين تنتقل بين بيئتين لا تلتقي: تطوير الويب مقابل علم البيانات، أو مشاريع العمل مقابل الشخصية. والقاعدة أن يُفصل ما لا يُستخدم معًا، لأن الإضافات والإعدادات تتراكم وتتباطأ. والملف يعطيك تهيئة كاملة بضغطة. والتبديل يصير قرارًا واعيًا لا فوضى متراكمة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-settings-profiles-vscode-p02",
+   "kicker": "الإنشاء",
+   "kicker_en": "Creating",
+   "title": "ثلاثة أنواع",
+   "title_en": "Three starting points",
+   "items": [
+    "من لوحة الأوامر تبدأ",
+    "فإما فارغ أو منسوخ أو من قالب",
+    "ثم تُسمّى"
+   ],
+   "narration": "الإنشاء يبدأ من لوحة الأوامر بأمر واحد، ثم تختار نوع البداية: ملف فارغ يبدأ بالإعدادات الافتراضية، أو منسوخ من ملفك الحالي، أو من قالب جاهز كلغات معيّنة. والقاعدة أن تُبدأ من قالب حين تكون البيئة شائعة، لأن القالب يعطيك نقاط بداية مختبرة. والنسخ أنسب حين تريد تعديلًا بسيطًا على ما لديك. والاسم بعد ذلك هو ما تختاره عند التبديل. والاختيار يوفّر وقت الإعداد.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-settings-profiles-vscode-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "Use cases",
+   "title": "أربع حالات نموذجية",
+   "title_en": "Four typical profiles",
+   "items": [
+    "لتطوير الويب: إضافات ومنسّقات وفاحصات",
+    "ولعلم البيانات: بيئات ودفاتر",
+    "وللفصل بين العمل والشخصي",
+    "ولكل لغة على حدة"
+   ],
+   "narration": "الحالات النموذجية أربع: ملف لتطوير الويب بإضافاته ومنسّقاته وفاحصاته، وملف لعلم البيانات ببيئاته ودفاتر تحليله، وملف يفصل إعدادات العمل عن الشخصية، وملفات لكل لغة على حدة. والقاعدة أن يكون لكل ملف غرض واحد واضح، لأن الملف الذي يخدم غرضين لا يخدم أيًّا منهما. والتسمية الواضحة تجعل التبديل سريعًا. والفصل يقلّل ما تحمله في كل جلسة. وهذا يظهر أثره في سرعة البدء.",
+   "reveal_at": "auto",
+   "duration": 29.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-visual-studio-code-settings-profiles-vscode-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "الإعداد لا الكود",
+   "title_en": "Settings, not the project",
+   "items": [
+    "الملف يغيّر تهيئة المحرّر",
+    "ولا يغيّر إعدادات المشروع نفسها",
+    "فما يجب أن يسري على الفريق يبقى في المشروع"
+   ],
+   "narration": "الملف يغيّر تهيئة المحرّر عندك، لا إعدادات المشروع التي يسري عليها الفريق. فما يجب أن يوحّد العمل يبقى في ملفات المشروع، وما يخصّك يبقى في ملفك. والقاعدة أن يُفرَّق بين الاثنين، لأن وضع إعداد جماعي في ملف شخصي يجعله غير مرئي للفريق. والعكس يُفرض على من لا يريده. والتمييز يمنع خلافات لا داعي لها. والحدّ واضح لكنه يُنسى.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-visual-studio-code-settings-profiles-vscode-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحكّم في الإعدادات بمتغيّرات البيئة",
+   "title_en": "Controlling Settings With Environment Variables",
+   "title_px": 88,
+   "byline": "القسم التالي · التحكّم في الإعدادات بمتغيّرات البيئة",
+   "url": "/book/kinney/visual-studio-code/settings-via-env-vars-vscode/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي التحكّم في الإعدادات بمتغيّرات البيئة: التحكّم في الإعدادات بمتغيّرات البيئة.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

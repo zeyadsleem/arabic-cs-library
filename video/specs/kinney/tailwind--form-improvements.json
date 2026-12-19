@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--form-improvements",
+ "book": "kinney",
+ "title": "Further Form Improvements (مزيد من تحسينات النماذج)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--form-improvements.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--form-improvements-p01",
+   "kicker": "التركيز",
+   "kicker_en": "Focus",
+   "title": "حلقة حول الحقل",
+   "title_en": "A ring around the field",
+   "items": [
+    "حالة تركيز أوضح",
+    "بحلقة بدلًا من محيط",
+    "فتُرى على أي خلفية"
+   ],
+   "narration": "بعد أن صار للحقول أساس، يأتي تحسين حالات التركيز: حلقة حول الحقل بدلًا من محيط رقيق. والحلقة أوضح على الخلفيات المختلفة، وهي ما يحتاجه من يتنقّل بلوحة المفاتيح ليعرف أين هو بلا أن يبحث.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--form-improvements-p02",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "لماذا لا يكفي المحيط",
+   "title_en": "Why an outline is not enough",
+   "items": [
+    "محيط رقيق يختفي",
+    "على خلفية مشابهة",
+    "فالحلقة تضيف فصلًا"
+   ],
+   "narration": "المحيط الرقيق قد يختفي على خلفية مشابهة، أو يلتبس بحدّ الحقل نفسه. والحلقة تضيف فصلًا بين الحقل ومحيطه، فيصير موضع التركيز واضحًا حتى على خلفية ملوّنة، وهذا مكسب في القابلية للاستخدام لا في الشكل.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--form-improvements-p03",
+   "kicker": "الاتساق",
+   "kicker_en": "Consistency",
+   "title": "نفس الحالة في كل حقل",
+   "title_en": "The same state everywhere",
+   "items": [
+    "حقول النص والقوائم",
+    "والأزرار أيضًا",
+    "فتصير القاعدة واحدة"
+   ],
+   "narration": "المكسب الثاني أن الحالة تصير واحدة في كل عنصر: حقول النص والقوائم والأزرار. ومن يتنقّل بلوحة المفاتيح لا يحتاج أن يفهم شكلًا مختلفًا في كل موضع، وهذا الاتساق هو ما يجعل التنقّل سريعًا.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--form-improvements-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "نموذج يُستخدم بلوحة المفاتيح",
+   "title_en": "A form usable by keyboard",
+   "items": [
+    "تعرف موضعك",
+    "وتصل إلى كل حقل",
+    "بلا فأرة"
+   ],
+   "narration": "الأثر أن النموذج يصير قابلًا للاستخدام بلوحة المفاتيح وحدها: تعرف موضعك، وتصل إلى كل حقل، وترى ما تغيّر. وهذا ليس تحسينًا إضافيًا لمن لا يستخدم الفأرة فقط، بل هو ما يجعل النموذج يعمل عند كثير من المستخدمين.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--form-improvements-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المزيد من تحسينات تنسيق حالة النماذج",
+   "title_en": "Even More Form State Styling Improvements",
+   "title_px": 88,
+   "byline": "القسم التالي · المزيد من تحسينات تنسيق حالة النماذج",
+   "url": "/book/kinney/tailwind/styling-form-state/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى المزيد من تحسينات تنسيق حالة النماذج.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

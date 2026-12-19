@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development-setup--claude-code-and-codex-together",
+ "book": "kinney",
+ "title": "Claude Code and Codex, Together (Claude Code و Codex معًا)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Claude Code and Codex, Together",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--claude-code-and-codex-together.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-claude-code-and-codex-together-p01",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "مدّ اليد لأنه مختلف",
+   "title_en": "Reach out because it differs",
+   "items": [
+    "اقتران وكيلين ليس ترقية مجانية",
+    "فمدّ يدك للآخر لأنه مختلف لا لأنه أفضل",
+    "فأنت تشتري أخطاءً غير مترابطة لا ذكاءً إضافيًا"
+   ],
+   "narration": "اقتران وكيلين يبدو كترقية مجانية، وهو ليس كذلك إلا إن كنت واضحًا في سبب فعلك ذلك. مدّ يدك إلى الوكيل الآخر لأنه مختلف لا لأنه أفضل: فالنموذج من مختبر آخر يفشل في مواضع أخرى، فأنت تشتري أخطاءً غير مترابطة، لا ذكاءً إضافيًا. والعمل الحقيقي هو احتواء مخرجات الوكيل الآخر وصندوق رماله وفاتورته.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-claude-code-and-codex-together-p02",
+   "kicker": "النداء",
+   "kicker_en": "The call",
+   "title": "وضع بلا واجهة يخرج بعد سؤال",
+   "title_en": "A headless mode that exits after one question",
+   "code": "verdict_file=$(mktemp) || exit 1\ntrap 'rm -f \"$verdict_file\"' EXIT\nif ! codex exec --sandbox read-only --ephemeral -o \"$verdict_file\" \"Is the retry path safe?\" < /dev/null; then\n  echo \"Review process failed\" >&2\n  exit 1\nfi\nif [ ! -s \"$verdict_file\" ]; then\n  echo \"Review produced no verdict\" >&2\n  exit 1\nfi",
+   "code_caption": "صندوق رمل للقراءة فقط وسؤال واحد وإجابة في ملف",
+   "narration": "كل مسار تقريبًا يستدعي الوضع بلا واجهة للوكيل الآخر، وهو يشغّل جلسة واحدة غير تفاعلية ثم يخرج. والمثال على الشاشة يثبّت صندوق رمل للقراءة فقط، ويشغّل سؤالًا واحدًا بلا جلسة محفوظة، ويكتب الإجابة النهائية فقط إلى ملف، ويغلق المدخل القياسي. وأغلق المدخل القياسي دائمًا، لأن الوكيل يلحق أي شيء عليه بطلبك وقد ينتظر إلى الأبد.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-claude-code-and-codex-together-p03",
+   "kicker": "القراءة",
+   "kicker_en": "Reading",
+   "title": "اقرأ ملف الإجابة لا التدفّق",
+   "title_en": "Read the answer file, not the stream",
+   "items": [
+    "الملف يحوي الرسالة النهائية فقط",
+    "واطلب نجاح الخروج وملفًا غير فارغ معًا",
+    "فالمراجع الذي لم ينتج شيئًا لم يوافق على شيء"
+   ],
+   "narration": "اقرأ ملف الإجابة لا التدفّق، فهو يحوي الرسالة النهائية فقط، وأضف وصف شكل الكائن حين تحتاج الشيفرة إلى التصرّف بناءً على الإجابة. واكتب إلى مسار جديد في كل مرة كي لا يعيد نداء فاشل استخدام حكم سابق، واطلب نجاح الخروج وملفًا غير فارغ معًا، فالمراجع الذي لم ينتج شيئًا لم يوافق على شيء.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-claude-code-and-codex-together-p04",
+   "kicker": "الاحتواء",
+   "kicker_en": "Containment",
+   "title": "أبقِ الناتج خارج سياقك",
+   "title_en": "Keep the output out of your own context",
+   "items": [
+    "استدعه من وكيل فرعي أو مهارة تعمل بسياق منفصل",
+    "فتبقى مخرجات الوكيل الآخر خارج سياقك الرئيسي",
+    "والمهارة العادية تُحمَّل في محادثتك فلا تفعل ذلك"
+   ],
+   "narration": "احتوِ النداء: استدعِ الوكيل الآخر من وكيل فرعي أو من مهارة تعمل بسياق منفصل، فيبقى ناتجه خارج سياقك الرئيسي. والمهارة العادية تُحمَّل في محادثتك الحالية، فلا تفعل ذلك. وتذكّر أن صندوق رمل الصدفة لا يقيّد خدمة MCP خارجية، فراجع التهيئة المتبقية والأدوات الممكّنة بشكل منفصل.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-claude-code-and-codex-together-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حلقة Ralph",
+   "title_en": "The Ralph Loop",
+   "title_px": 88,
+   "byline": "القسم التالي · حلقة Ralph",
+   "url": "/book/kinney/ai-development-setup/the-ralph-loop/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي حلقة تشغيل متكرّرة تُعيد المهمة إلى الوكيل حتى تنجح: حلقة Ralph.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}

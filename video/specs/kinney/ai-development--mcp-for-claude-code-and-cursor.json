@@ -1,0 +1,103 @@
+{
+ "id": "kinney/ai-development--mcp-for-claude-code-and-cursor",
+ "book": "kinney",
+ "title": "MCP in Claude Code and Cursor (MCP في Claude Code وCursor)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "MCP in Claude Code and Cursor",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--mcp-for-claude-code-and-cursor.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-mcp-for-claude-code-and-cursor-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "بروتوكول واحد ونموذجان",
+   "title_en": "One protocol, two models",
+   "items": [
+    "الأداتان تدعمان البروتوكول نفسه",
+    "لكن الإعداد والصلاحيات ليسا متطابقين",
+    "فلا تفترض أن درس أداة يصلح للأخرى"
+   ],
+   "narration": "يدعم كلٌّ من Cursor وClaude Code بروتوكول MCP، لكن نموذجَي إعدادهما وصلاحياتهما ليسا متطابقين. فالدرس المكتوب لأداة لا يُنقل إلى الأخرى كما هو، والفرق يظهر في موضع الإعداد وفيما يسأل عنه المحرّر قبل استدعاء أداة.",
+   "reveal_at": "auto",
+   "duration": 17.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-mcp-for-claude-code-and-cursor-p02",
+   "kicker": "الإعداد",
+   "kicker_en": "Configuration",
+   "title": "ملف هنا وأمر هناك",
+   "title_en": "A file here, a command there",
+   "code": ".cursor/mcp.json\n~/.cursor/mcp.json\n\nclaude mcp add\nclaude mcp list\nclaude mcp get\nclaude mcp remove",
+   "code_caption": "مواضع الإعداد في الأداتين",
+   "narration": "يستخدم Cursor ملفات إعداد بصيغة JSON، واحد للمشروع وواحد للمستخدم، ويستطيع Claude Code استخدام واجهة سطر الأوامر وإعداد المشروع في ملف مستقل. فضّل الإعداد على نطاق المشروع عندما يكون الخادم جزءًا من طريقة تطوير المستودع، وفضّل نطاق المستخدم للأدوات الشخصية.",
+   "reveal_at": "auto",
+   "duration": 19.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-mcp-for-claude-code-and-cursor-p03",
+   "kicker": "النقل",
+   "kicker_en": "Transports",
+   "title": "فضّل HTTP للبعيد الجديد",
+   "title_en": "Prefer HTTP for new remote servers",
+   "items": [
+    "الخوادم المحلية عبر stdio",
+    "والخوادم البعيدة عبر HTTP",
+    "SSE مدعومة لكنها مهجورة في التوثيق"
+   ],
+   "narration": "تدعم الأداتان خوادم stdio المحلية والخوادم البعيدة. وللخوادم البعيدة الجديدة فضّل HTTP حيث يتوفّر، ولا يزال Claude Code يدعم SSE لكن توثيقه يعاملها كأنها مهجورة. فلا تصمّم مواد تعليمية جديدة حول SSE إلا إذا كنت تتناول الهجرة صراحةً.",
+   "reveal_at": "auto",
+   "duration": 19.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-mcp-for-claude-code-and-cursor-p04",
+   "kicker": "الأمان",
+   "kicker_en": "Security",
+   "title": "البروتوكول قدرة لا سياق",
+   "title_en": "A capability, not just context",
+   "items": [
+    "من يصون الخادم وما الأسرار التي يتلقّاها",
+    "وما الأنظمة التي يقرأ منها أو يكتب فيها",
+    "وهل يستطيع طلب سحب تعديل الإعداد"
+   ],
+   "narration": "قبل تمكين خادم MCP لمستودع أو فريق أجب عن أسئلة المراجعة: من يصون الخادم، وما الأسرار التي يتلقّاها، وما الأنظمة الخارجية التي يمكنه قراءتها أو الكتابة فيها، وهل يسجّل الطلبات أو الوسائط أو البيانات المُعادة، وهل يستطيع الوكيل استخدامه من بيئات سحابية، وهل يستطيع طلب سحب تعديل الإعداد لإضافة خادم أقوى. فـ MCP ليس مجرد سياق، بل هو قدرة.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-mcp-for-claude-code-and-cursor-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إدارة الجلسات",
+   "title_en": "Session Management",
+   "title_px": 88,
+   "byline": "القسم التالي · إدارة الجلسات",
+   "url": "/book/kinney/ai-development/claude-code-session-management/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إدارة الجلسات الطويلة: إدارة الجلسات.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

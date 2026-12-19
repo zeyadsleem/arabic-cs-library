@@ -1,0 +1,100 @@
+{
+ "id": "kinney/testing--basic-math",
+ "book": "kinney",
+ "title": "Implementing Basic Tests (تنفيذ الاختبارات الأساسية)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Implementing Basic Tests",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--basic-math.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-basic-math-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "أربع دوال خالصة",
+   "title_en": "Four pure functions",
+   "items": [
+    "مدير المنتج يريد طرحًا وضربًا وقسمة",
+    "بلا واجهة استخدام",
+    "والهدف التدرّب على الاختبار أولًا"
+   ],
+   "narration": "المهمة تبدو صغيرة: أربع دوال حسابية بدل دالة جمع واحدة، بلا واجهة استخدام. والهدف ليس الحاسبة بل التدرّب على مبادئ التطوير المدفوع بالاختبارات واختبار الوحدة. والقيمة أن التمرين يزيل كل ما يمكن أن يشتّت: لا شبكة ولا واجهة ولا حالة، فتبقى العلاقة بين الاختبار والشيفرة واضحة. وهذا ما يجعله تمرينًا على العادة لا على الأداة.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-basic-math-p02",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "اختبار يفشل أولًا",
+   "title_en": "A failing test first",
+   "code": "describe('add', () => {\n  it('adds two positive numbers', () => {\n    expect(add(1, 2)).toBe(3);\n  });\n});",
+   "code_caption": "توقّع مكتوب قبل التنفيذ",
+   "narration": "البداية اختبار يكتب التوقّع قبل التنفيذ: دالة تُجمع بها اثنان وواحد فتعطي ثلاثة. وهو يفشل الآن لأن الدالة غير موجودة. والفشل هنا هو الغرض: يثبت أن الاختبار يقيس شيئًا فعلًا. والقاعدة أن ترى الاختبار يفشل قبل أن تراه ينجح، لأن اختبارًا ينجح من أول مرة قد لا يقيس شيئًا.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-basic-math-p03",
+   "kicker": "التنفيذ",
+   "kicker_en": "The code",
+   "title": "سطر واحد يكفي",
+   "title_en": "One line is enough",
+   "code": "export const add = (a, b) => a + b;",
+   "code_caption": "دالة خالصة بلا حالة",
+   "narration": "التنفيذ سطر واحد، وهو كل ما تحتاجه الدالة: دالة خالصة لا تحفظ حالة ولا تعتمد على شيء خارجها. وبهذا يصير الاختبار حاسمًا: لا شيء آخر يمكن أن يسبّب النتيجة. والقاعدة أن تبدأ بأبسط تنفيذ يجعل الاختبار ينجح، ثم تُضيف اختبارًا آخر يدفعك إلى تعميم الحل. والتوسّع قبل الحاجة يُنتج شيفرة لا يطلبها اختبار.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-basic-math-p04",
+   "kicker": "التوسّع",
+   "kicker_en": "The growth",
+   "title": "دالة تلو الأخرى",
+   "title_en": "One function at a time",
+   "items": [
+    "كرّر النمط مع الطرح والضرب",
+    "ثم القسمة بحالاتها",
+    "فالعادة تُبنى بالتكرار"
+   ],
+   "narration": "النمط نفسه يتكرّر: اختبار يفشل، ثم أبسط تنفيذ ينجح، ثم اختبار أوسع. ومع الطرح والضرب يبقى النمط، ومع القسمة تظهر حالة تحتاج قرارًا: القسمة على صفر. وهنا يبدأ التمرين في تعليم ما هو أهمّ من الجمع: كيف تكتشف حالة لم تفكر فيها، وتكتب لها اختبارًا قبل أن تصل إليك من الإنتاج.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-basic-math-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المسار غير السعيد",
+   "title_en": "The Unhappy Path",
+   "title_px": 88,
+   "byline": "القسم التالي · المسار غير السعيد",
+   "url": "/book/kinney/testing/unhappy-path/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي المسار غير السعيد: المسار غير السعيد.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

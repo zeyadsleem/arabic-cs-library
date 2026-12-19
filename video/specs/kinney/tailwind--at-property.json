@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--at-property",
+ "book": "kinney",
+ "title": "@property (قاعدة @property)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--at-property.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--at-property-p01",
+   "kicker": "الأداة",
+   "kicker_en": "The rule",
+   "title": "خاصية مسجّلة",
+   "title_en": "A registered property",
+   "items": [
+    "قاعدة تسجّل خاصية",
+    "بنوع وقيمة أولية",
+    "فتُعرف قبل أن تُستخدم"
+   ],
+   "narration": "قاعدة التسجيل في CSS تسجّل خاصية مخصّصة مع نوعها وقيمتها الأولية. وهذا التسجيل هو ما يجعل المتصفح يعرف ما نوع القيمة قبل أن تُستخدم، فيستطيع أن يحرّكها ويحسبها بدلًا من أن يتعامل معها كنص لا معنى له.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--at-property-p02",
+   "kicker": "السبب",
+   "kicker_en": "Why",
+   "title": "ما يفتحه التسجيل",
+   "title_en": "What registration unlocks",
+   "items": [
+    "تحريك سلس",
+    "وحساب للنوع",
+    "وسلوك متوقّع"
+   ],
+   "narration": "التسجيل يفتح ما لا يمكن بغيره: تحريك الخاصية بسلاسة لأن المتصفح يعرف نوعها، وحسابها كرقم أو طول لا كنص. والنتيجة أن سلوكها يصير متوقّعًا في الانتقالات والحسابات، وهذا ما تعتمد عليه ميزات حديثة كثيرة.",
+   "duration": 17.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--at-property-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "In practice",
+   "title": "داخل المكتبة",
+   "title_en": "Inside the framework",
+   "items": [
+    "تستخدمها المكتبة داخليًا",
+    "لتفعيل الميزات",
+    "وتحسين الأداء"
+   ],
+   "narration": "المكتبة تستخدم هذه القاعدة داخليًا لتفعيل ميزات حديثة وتحسينات أداء، فقد لا تكتبها أنت مباشرة. لكن معرفتها تفسّر سلوكًا تراه: لماذا تتحرّك قيمة ما بسلاسة هنا ولا تتحرّك في موضع آخر، والفرق أن هذه مسجّلة وتلك لا.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--at-property-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "أقل مفاجأة",
+   "title_en": "Fewer surprises",
+   "items": [
+    "قيمة معروفة النوع",
+    "فتعمل كما تتوقّع",
+    "في كل متصفح حديث"
+   ],
+   "narration": "الأثر أن القيم المخصّصة تصير معروفة النوع، فتعمل كما تتوقّع في المتصفحات الحديثة بدلًا من أن تختلف بينها. وهذا هو الفرق بين خاصية تُكتب وتُرجى وبين خاصية تُسجّل فيعرف المتصفح ما تفعله بها.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--at-property-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دالة color-mix()",
+   "title_en": "color-mix()",
+   "title_px": 88,
+   "byline": "القسم التالي · دالة color-mix()",
+   "url": "/book/kinney/tailwind/color-mix/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى دالة color-mix().",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/aws--cache-behaviors-and-invalidations",
+ "book": "kinney",
+ "title": "Cache Behaviors and Invalidations (سلوكات التخزين المؤقت وعمليات الإبطال)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Lecture 3 of 16 (المحاضرة 3 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--cache-behaviors-and-invalidations.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws--cache-behaviors-and-invalidations-p01",
+   "kicker": "القيمة",
+   "kicker_en": "The value",
+   "title": "التخزين المؤقت ومشكلاته",
+   "title_en": "The cache and its problems",
+   "items": [
+    "تقديم من مواقع الحافة",
+    "بدل رحلات إلى الأصل",
+    "فتبقى النسخة القديمة"
+   ],
+   "narration": "القيمة الكاملة التي يقدّمها CloudFront هي التخزين المؤقت: تقديم المحتوى من مواقع حافة قريبة من المستخدمين بدلًا من رحلات ذهاب وعودة إلى أصلك. لكن التخزين المؤقت يخلق مشكلة جديدة: بعد النشر قد يظل المستخدم يرى النسخة القديمة.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cache-behaviors-and-invalidations-p02",
+   "kicker": "السلوكات",
+   "kicker_en": "Behaviors",
+   "title": "لكل نمط مسار قواعده",
+   "title_en": "Each path pattern gets its rules",
+   "items": [
+    "نمط المسار يحدّد أي طلبات",
+    "وسياسة التخزين تحدّد المدد",
+    "ومفتاح التخزين يحدّد المطابقة"
+   ],
+   "narration": "يُقيَّم كل طلب إلى توزيعك وفق قواعد تسمّى سلوكات الذاكرة المؤقتة، ويحدّد كل سلوك نمط المسار الذي ينطبق عليه، وسياسة التخزين ومدد الصلاحية، ومفتاح التخزين الذي يقرّر هل استجابة مخزّنة تخدم طلبًا معينًا. والمفتاح افتراضيًا مسار الطلب وترويسة المضيف.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cache-behaviors-and-invalidations-p03",
+   "kicker": "الإبطال",
+   "kicker_en": "Invalidation",
+   "title": "اطلب إسقاط النسخ",
+   "title_en": "Ask for the copies to be dropped",
+   "items": [
+    "الإبطال يعلّم النسخ أنها قديمة",
+    "وأول ألف مسار شهريًا مجاني",
+    "والعلامة الواحدة تُحتسب مسارًا"
+   ],
+   "narration": "الإبطال يعلّم الكائنات المخزّنة أنها قديمة، فتجلب CloudFront أحدث نسخة عند الطلب التالي في كل موقع حافة. وأول ألف مسار شهريًا مجاني وبعدها يكلّف كل مسار. وتُحتسب العلامة العامة التي تغطي كل المسارات مسارًا واحدًا، لكن إبطال كل شيء بعد كل نشر عادة لا تُرضي أحدًا: يكلّف، ويجعل المستخدمين ينتظرون أصلًا بطيئًا.",
+   "duration": 26.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws--cache-behaviors-and-invalidations-p04",
+   "kicker": "الاستراتيجية",
+   "kicker_en": "The strategy",
+   "title": "أسماء مُجزَّأة ومدد قصيرة",
+   "title_en": "Hashed names, short TTLs",
+   "items": [
+    "أسماء مُجزَّأة لأصول الواجهة",
+    "ومدة طويلة وثابتة لها",
+    "ومدة قصيرة لملف HTML"
+   ],
+   "narration": "الاستراتيجية الموصى بها لمعظم عمليات نشر الواجهة الأمامية أن تعطي الملفات المُجزَّأة، وهي شيفرة الواجهة والأصول، أسماء تتغيّر مع كل بناء وتخزينًا طويلًا وثابتًا، وأن تعطي ملف HTML مدة قصيرة، فيصل التحديث سريعًا ويبقى الباقي مخزّنًا. وهذا يسمّى كسر التخزين المؤقت: تغيّر العنوان فيصير كائنًا جديدًا، فلا تحتاج إبطالًا في كل نشر.",
+   "duration": 26.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws--cache-behaviors-and-invalidations-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "صفحات الأخطاء المخصّصة وتوجيه SPA",
+   "title_en": "Custom Error Pages and SPA Routing",
+   "title_px": 88,
+   "byline": "القسم التالي · صفحات الأخطاء المخصّصة وتوجيه SPA",
+   "url": "/book/kinney/aws/custom-error-pages-and-spa-routing/",
+   "note": "Deploying Web Applications on AWS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى صفحات الأخطاء المخصّصة وتوجيه SPA.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

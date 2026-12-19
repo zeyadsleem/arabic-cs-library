@@ -1,0 +1,100 @@
+{
+ "id": "kinney/aws--lambda-environment-variables",
+ "book": "kinney",
+ "title": "Environment Variables and Configuration (متغيرات البيئة والإعدادات)",
+ "head_left": "Deploying Web Applications on AWS (نشر تطبيقات الويب على AWS)",
+ "head_right": "Environment Variables and Configuration",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/aws--lambda-environment-variables.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-aws-lambda-environment-variables-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "ما يتغيّر بين البيئات",
+   "title_en": "What changes between environments",
+   "items": [
+    "أزواج مفتاح وقيمة تضبطها على الدالة",
+    "ويقرأها كودك من متغيّرات العملية",
+    "فاسم جدول أو راية ميزة أو عنوان خدمة"
+   ],
+   "narration": "متغيّرات البيئة في الدالة تعمل بالطريقة نفسها التي تعمل بها في أي منصّة: تضبط أزواج المفتاح والقيمة على الدالة ويقرأها كودك من متغيّرات العملية. وأي قيمة تتغيّر بين البيئات أو لا ينبغي تثبيتها في الكود تذهب إلى متغيّر بيئة: اسم جدول، أو راية ميزة، أو عنوان نقطة نهاية لخدمة خارجية.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-lambda-environment-variables-p02",
+   "kicker": "الضبط",
+   "kicker_en": "Setting",
+   "title": "عند الإنشاء أو بعده",
+   "title_en": "At creation or after",
+   "code": "aws lambda update-function-configuration \\\n  --function-name my-frontend-app-api \\\n  --environment 'Variables={TABLE_NAME=my-frontend-app-data,STAGE=production,LOG_LEVEL=info}' \\\n  --region us-east-1 --output json",
+   "code_caption": "تحديث المتغيّرات على دالة قائمة",
+   "narration": "تضبط المتغيّرات عند إنشاء الدالة أو تحدّثها على دالة موجودة بأمر تحديث التهيئة. وفي وحدة التحكّم يعرض قسم التهيئة جميع المتغيّرات بنص صريح مع زر تعديل. ولاحظ أن التحديث يستبدل المجموعة كلها لا متغيّرًا واحدًا، فإن أردت تغيير قيمة واحدة فاقرأ القيم الحالية أولًا ثم اكتبها مع الجديدة، وإلا حذفت ما لم تذكره.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-lambda-environment-variables-p03",
+   "kicker": "القراءة",
+   "kicker_en": "Reading",
+   "title": "القيمة الغائبة تفشل بصراحة",
+   "title_en": "A missing value fails loudly",
+   "code": "const tableName = process.env.TABLE_NAME;\nconst stage = process.env.STAGE ?? 'development';\n\nif (!tableName) {\n  return { statusCode: 500, body: JSON.stringify({ error: 'TABLE_NAME is not set' }) };\n}",
+   "code_caption": "تحقّق من المتغيّر قبل استعماله",
+   "narration": "داخل المعالج اقرأ المتغيّر وتحقق من وجوده قبل أن تستعمله. فالقيمة الغائبة ينبغي أن تُرجع خطأً صريحًا يقول أي متغيّر نقص، لا أن تتحوّل إلى قيمة فارغة تُبنى عليها طلبات غريبة. وهذا التحقّق الصغير هو الفرق بين خطأ تقرأه في ثانية وخطأ تتبعه نصف ساعة في السجلات.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-aws-lambda-environment-variables-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Limits",
+   "title": "حجم محدود وما لا يصلح هنا",
+   "title_en": "A size limit and what does not belong",
+   "items": [
+    "للبيانات حدّ حجم صغير",
+    "والأسرار لا تُوضع فيها",
+    "وما يتغيّر كل طلب يذهب إلى مخزن إعدادات"
+   ],
+   "narration": "للمتغيّرات حدّ حجم صغير، فلا تضع فيها ما لا ينتمي إليها. والأسرار لا تُوضع فيها لأن من يقرأ تهيئة الدالة يقرأها، وما يتغيّر كثيرًا أو يحتاج تدويرًا يذهب إلى مخزن إعدادات أو مخزن أسرار. فالمتغيّر البيئي للقيمة الثابتة نسبيًّا التي تختلف بين البيئات، لا لكل ما تريد أن يبقى خارج الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-aws-lambda-environment-variables-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البدء البارد والأداء",
+   "title_en": "Cold Starts and Performance",
+   "title_px": 88,
+   "byline": "القسم التالي · البدء البارد والأداء",
+   "url": "/book/kinney/aws/lambda-cold-starts-and-performance/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أثر هذه الإعدادات على زمن البدء: البدء البارد والأداء.",
+   "reveal_at": "auto",
+   "duration": 7.7
+  }
+ ]
+}

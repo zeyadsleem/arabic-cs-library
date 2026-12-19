@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development--interacting-with-cursor",
+ "book": "kinney",
+ "title": "Interacting with Cursor (التفاعل مع Cursor)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--interacting-with-cursor.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--interacting-with-cursor-p01",
+   "kicker": "الأسطح",
+   "kicker_en": "The surfaces",
+   "title": "لكل سطح نطاق تأثير",
+   "title_en": "Each surface has its own reach",
+   "items": [
+    "ليست واجهات للطلب نفسه",
+    "ولكل منها نطاق تأثير",
+    "اختر السطح بحسب الخطوة التالية"
+   ],
+   "narration": "يمنحك Cursor عدة أسطح تفاعل، وهي ليست واجهات مختلفة للطلب نفسه، بل لكل منها نطاق تأثير مختلف. وأفضل اختيار يتبع أفضل خطوة تالية: فهمٌ، أم تغيير محدود، أم عمل وكيل كامل.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--interacting-with-cursor-p02",
+   "kicker": "المضمّن",
+   "kicker_en": "Inline",
+   "title": "تغيير دقيق في شيفرة محدّدة",
+   "title_en": "A precise change in selected code",
+   "items": [
+    "حدّد الشيفرة واطلب التغيير",
+    "والطلب ضيق النطاق",
+    "وإن احتجت البحث فانتقل للوكيل"
+   ],
+   "narration": "استخدم التحرير المضمّن لإجراء تغييرات دقيقة على شيفرة محدّدة: حدّد الشيفرة المعنية، واضغط الأمر مع حرف الكاف، واطلب التغيير. وهذه الأداة الصحيحة عندما يروي الملف المحيط القصة بالفعل، والطلبات المضمّنة الجيدة ضيقة النطاق. وإذا احتاج الطلب البحث في المستودع أو الاختبارات أو عدة ملفات، فانتقل إلى الوكيل.",
+   "duration": 24.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--interacting-with-cursor-p03",
+   "kicker": "المحادثة والوكيل",
+   "kicker_en": "Chat and agent",
+   "title": "الفهم ثم التغيير",
+   "title_en": "Understand first, then change",
+   "items": [
+    "المحادثة للأسئلة والتصميم",
+    "والوكيل للبحث والتعديل والأوامر",
+    "واطلب خط نهاية قابلًا للتحقق"
+   ],
+   "narration": "المحادثة مفيدة للأسئلة وتصحيح الأخطاء والنقاش التصميمي، ويستطيع Cursor فيها استخدام الملفات المفتوحة والشيفرة المحدّدة والملفات المذكورة والتوثيق والصور وسياق الويب. ووضع الوكيل يفتح من اللوحة الجانبية، ويستطيع البحث في المستودع وقراءة الملفات وتعديلها وتشغيل أوامر الصدفة وفتح متصفح وطرح أسئلة توضيحية. وأعطه خط نهاية قابلًا للتحقق، وتذكّر أن نقاط الاستعادة ميزة تعافٍ لا بديلًا عن مراجعة الفروقات.",
+   "duration": 29.7,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--interacting-with-cursor-p04",
+   "kicker": "الخطة والسحابة",
+   "kicker_en": "Plan and cloud",
+   "title": "استخدم وضع الخطة",
+   "title_en": "Reach for plan mode",
+   "items": [
+    "وضع الخطة للبحث قبل التعديل",
+    "ووضع السؤال للإجابة دون إجراء",
+    "والسحابي يصرّح بالصلاحيات"
+   ],
+   "narration": "وضع الخطة للبحث قبل التعديلات، ووضع السؤال للإجابات دون إجراء. استخدم وضع الخطة حين يكون للطلب عدة تصاميم معقولة أو ملفات مجهولة أو آثار أمنية، وسمِّ القرار الذي تحتاجه. والوكلاء السحابيون يعملون في بيئات معزولة بعيدًا عن حاسوبك، وهذا أيضًا خطرهم، فاجعل الصلاحيات وأوامر التحقق وإشارات الفشل صريحة في الطلب.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--interacting-with-cursor-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "السياق هو الملك",
+   "title_en": "Context is King",
+   "title_px": 88,
+   "byline": "القسم التالي · السياق هو الملك",
+   "url": "/book/kinney/ai-development/cursor-context/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى السياق هو الملك.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

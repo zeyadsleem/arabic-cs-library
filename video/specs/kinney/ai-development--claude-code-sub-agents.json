@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development--claude-code-sub-agents",
+ "book": "kinney",
+ "title": "Subagents (الوكلاء الفرعيون)",
+ "head_left": "Developing with AI Tools (التطوير بأدوات الذكاء الاصطناعي)",
+ "head_right": "Lecture 1 of 16 (المحاضرة 1 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development--claude-code-sub-agents.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-sub-agents-p01",
+   "kicker": "الغرض",
+   "kicker_en": "Why",
+   "title": "العزل حين يبسّط الخيط",
+   "title_en": "Isolation when it simplifies",
+   "items": [
+    "سياق وأدوات ونموذج خاص",
+    "وجزء معزول عن المحادثة الرئيسية",
+    "لا لجعل المهمة تبدو أكبر"
+   ],
+   "narration": "وكلاء Claude Code الفرعيون وكلاء لهم سياقهم وأدواتهم ونموذجهم وصلاحياتهم وذاكرتهم الاختيارية الخاصة. وأستعملهم حين يجعل العزل الخيط الرئيسي أبسط، لا حين أريد أن تبدو المهمة أكثر تقدّمًا مما هي عليه.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-sub-agents-p02",
+   "kicker": "المدمج",
+   "kicker_en": "Built in",
+   "title": "اختر الوكيل بالمهمة",
+   "title_en": "Pick the agent by task",
+   "items": [
+    "وكيل استكشاف للتحقيق للقراءة فقط",
+    "ووكيل تخطيط للتصميم",
+    "ووكيل عام حين تحتاج أدوات أوسع"
+   ],
+   "narration": "يتضمن Claude Code وكلاء مدمجين: وكيل استكشاف مفيد للتحقيق للقراءة فقط، ووكيل تخطيط مفيد للتصميم، ووكيل عام يتولّى عملًا أوسع حين تحتاج مساعدًا له وصول إلى الأدوات. والقاعدة أن تختار الوكيل حسب المهمة لا حسب الجِدّة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-sub-agents-p03",
+   "kicker": "المخصّص",
+   "kicker_en": "Custom agents",
+   "title": "وكيل يسكن المستودع",
+   "title_en": "An agent that lives in the repo",
+   "items": [
+    "ملف تعريف في مجلد الوكلاء",
+    "ترويسة تحدّد الأدوات والنموذج",
+    "ووضع صلاحيات محدود"
+   ],
+   "narration": "وكلاء المشروع المخصّصون يسكنون مجلد الوكلاء في المستودع، ولكل واحد ملف بتنسيق ماركداون فيه اسم ووصف وقائمة أدوات ونموذج ووضع صلاحيات. وتستطيع الترويسة أيضًا ضبط الأدوات الممنوعة، وخوادم السياق، والخطّافات، والحد الأقصى للأدوار، والسلوك في الخلفية، والعزل.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development--claude-code-sub-agents-p04",
+   "kicker": "الخلفية والذاكرة",
+   "kicker_en": "Background and memory",
+   "title": "عقد إعادة صارم",
+   "title_en": "A strict return contract",
+   "items": [
+    "طلبات الصلاحيات تظهر في الجلسة",
+    "عقد يعيد المؤكد والمراجع فقط",
+    "والذاكرة للسلوك المتكرر"
+   ],
+   "narration": "الوكلاء الفرعيون في الخلفية مفيدون للبحث المستقل، ويعرض Claude Code طلبات صلاحياتهم في الجلسة الرئيسية، فتصير أفعالهم أسهل في التدقيق. وأعطهم عقد إعادة صارمًا: النتائج المؤكدة والمراجع فقط، وهل ينبغي للمهمة الرئيسية أن تتوقف. والذاكرة للسلوك المتخصص المتكرر، لا للحقائق التي ينبغي إيداعها في المستودع.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development--claude-code-sub-agents-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنماط مضادّة للوكلاء الفرعيين",
+   "title_en": "Subagent Anti-Patterns",
+   "title_px": 88,
+   "byline": "القسم التالي · أنماط مضادّة للوكلاء الفرعيين",
+   "url": "/book/kinney/ai-development/subagent-anti-patterns/",
+   "note": "Developing with AI Tools — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أنماط مضادّة للوكلاء الفرعيين.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

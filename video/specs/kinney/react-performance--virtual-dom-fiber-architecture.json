@@ -1,0 +1,103 @@
+{
+ "id": "kinney/react-performance--virtual-dom-fiber-architecture",
+ "book": "kinney",
+ "title": "Virtual DOM and Fiber Architecture (الدوم الافتراضي ومعمارية Fiber)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Virtual DOM and Fiber Architecture",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--virtual-dom-fiber-architecture.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-virtual-dom-fiber-architecture-p01",
+   "kicker": "العبارة",
+   "kicker_en": "The phrase",
+   "title": "دوم افتراضي لأجل الأداء",
+   "title_en": "A virtual DOM for speed",
+   "items": [
+    "عبارة تُسمع كثيرًا",
+    "وحين تُطلب التفاصيل تلوح بالمقارنة والتجميع",
+    "والحقيقة أكثر إثارة"
+   ],
+   "narration": "العبارة الشائعة أن المكتبة تستخدم دومًا افتراضيًا من أجل الأداء. وحين تُطلب التفاصيل يلوّح معظم المطوّرين بكلام غامض عن المقارنة وتجميع التحديثات. والحقيقة أكثر إثارة: معمارية الألياف إعادة كتابة كاملة للخوارزمية الأساسية، تقدّم تقسيم الوقت وجدولة الأولويات والتصيير القابل للمقاطعة. وهذه المفاهيم تغيّر طريقة التفكير في الأداء.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-virtual-dom-fiber-architecture-p02",
+   "kicker": "الدوم",
+   "kicker_en": "Virtual DOM",
+   "title": "شجرة وصف لا شجرة صفحة",
+   "title_en": "A description tree, not the page tree",
+   "code": "interface VirtualNode {\n  type: string | ComponentType;\n  props: Record<string, any>;\n  key: string | null;\n  ref: any;\n}",
+   "code_caption": "نوع وخصائص ومفتاح",
+   "narration": "الدوم الافتراضي شجرة وصف: عقدة بنوعها وخصائصها ومفتاحها ومرجعها. وهي ليست الصفحة، بل ما تريد أن تكون عليه. والمقارنة بين شجرة قديمة وجديدة تحدّد أقل ما يجب تغييره في الصفحة الحقيقية. وقيمة هذا الوصف أنه رخيص البناء والتعديل، بخلاف الصفحة الحقيقية التي كل تعديل فيها يكلّف.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-virtual-dom-fiber-architecture-p03",
+   "kicker": "المطابقة",
+   "kicker_en": "Reconciliation",
+   "title": "مقارنة تحدّد أقل تغيير",
+   "title_en": "A diff that finds the least change",
+   "items": [
+    "تقارن الشجرة القديمة بالجديدة",
+    "وتحدّد ما يجب تغييره",
+    "والمفتاح يحفظ هوية العناصر"
+   ],
+   "narration": "المطابقة هي قلب العمل: تقارن الشجرة القديمة بالجديدة وتحدّد أقل تغيير لازم في الصفحة. والمفتاح في القوائم هو ما يحفظ هوية العنصر عبر التصييرات، فبدونه يعيد المحرّك بناء العناصر من موضعها لا من هويتها. ولهذا يؤثر مفتاح خاطئ في الأداء وفي الحالة معًا، ولا يظهر خطؤه دائمًا كخطأ.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-virtual-dom-fiber-architecture-p04",
+   "kicker": "الألياف",
+   "kicker_en": "Fibers",
+   "title": "عمل قابل للتقسيم والمقاطعة",
+   "title_en": "Work that can be split and interrupted",
+   "items": [
+    "العمل يُقسَّم إلى وحدات",
+    "ويمكن مقاطعته وإكماله",
+    "فتُعطى الأولوية لما يهمّ"
+   ],
+   "narration": "معمارية الألياف تجعل التصيير عملًا قابلًا للتقسيم: يُجزَّأ إلى وحدات، ويمكن مقاطعته ثم إكماله، وتُعطى الأولوية لما يهمّ المستخدم الآن. وهذا ما يسمح بتحديث عاجل يتقدّم على عمل كبير، وبواجهة لا تتجمّد أثناء تصيير ثقيل. والقيمة العملية أن التصيير لم يبقَ خطوة واحدة لا يمكن التوقف فيها.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-virtual-dom-fiber-architecture-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "فهم المطابقة في React 19",
+   "title_en": "Understanding Reconciliation in React 19",
+   "title_px": 88,
+   "byline": "القسم التالي · فهم المطابقة في React 19",
+   "url": "/book/kinney/react-performance/understanding-reconciliation-react-19/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتفصيل في خطوات المطابقة، انتقل إلى فهم المطابقة في React 19.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

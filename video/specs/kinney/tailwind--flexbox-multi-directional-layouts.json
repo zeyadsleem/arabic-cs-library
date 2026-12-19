@@ -1,0 +1,106 @@
+{
+ "id": "kinney/tailwind--flexbox-multi-directional-layouts",
+ "book": "kinney",
+ "title": "Multi-Directional Layouts (التخطيطات متعددة الاتجاهات)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--flexbox-multi-directional-layouts.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind--flexbox-multi-directional-layouts-p01",
+   "kicker": "التحدّي",
+   "kicker_en": "The challenge",
+   "title": "اتجاهان في تطبيق واحد",
+   "title_en": "Two directions in one app",
+   "items": [
+    "نصّ من اليسار",
+    "ونصّ من اليمين",
+    "والتخطيط يجب أن يتبع"
+   ],
+   "narration": "تكييف التخطيط مع اتجاهات نصّ متعدّدة أمر جوهري في تطبيق عالمي: الواجهة نفسها يجب أن تعمل مع نصّ يبدأ من اليسار وآخر يبدأ من اليمين. والخطأ أن تُبنى المسافات على جهة الشاشة بدلًا من جهة بداية النص.",
+   "duration": 19.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--flexbox-multi-directional-layouts-p02",
+   "kicker": "السبب",
+   "kicker_en": "The cause",
+   "title": "خصائص مادية",
+   "title_en": "Physical properties",
+   "items": [
+    "هامش يسار",
+    "ليس هامش بداية",
+    "فينقلب المعنى"
+   ],
+   "narration": "الخصائص التقليدية مادية: هامش اليسار يعني اليسار دائمًا. فحين ينقلب اتجاه النصّ يبقى الهامش في الجهة نفسها، فيصير في الموضع الخطأ. والسبب أنك وصفت جهة الشاشة لا جهة بداية السطر.",
+   "duration": 15.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--flexbox-multi-directional-layouts-p03",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "خصائص منطقية",
+   "title_en": "Logical properties",
+   "items": [
+    "بداية ونهاية",
+    "بدلًا من يسار ويمين",
+    "فينقلب مع الاتجاه"
+   ],
+   "narration": "الحل أن تستخدم الخصائص المنطقية: بداية ونهاية بدلًا من يسار ويمين. وبهذا يتبع التخطيط اتجاه النصّ تلقائيًا، فتبدأ المسافة من حيث يبدأ النصّ، ولا تحتاج نسخة ثانية من الأنماط لكل اتجاه.",
+   "duration": 15.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind--flexbox-multi-directional-layouts-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "اتجاه واحد للشيفرة",
+   "title_en": "One set of styles",
+   "items": [
+    "لا نسختان تُصانان",
+    "وتغيير واحد",
+    "فلا اختلاف بين الاتجاهين"
+   ],
+   "narration": "الأثر أن عندك مجموعة أنماط واحدة تعمل في الاتجاهين: لا نسختين تتباعدان مع الوقت، ولا تعديلًا يُنسى في إحداهما. وهذا ما يجعل دعم اتجاه ثانٍ قرارًا في البداية لا مشروعًا منفصلًا بعد سنة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind--flexbox-multi-directional-layouts-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التلاعب بالترتيب",
+   "title_en": "Order Manipulation",
+   "title_px": 88,
+   "byline": "القسم التالي · التلاعب بالترتيب",
+   "url": "/book/kinney/tailwind/flexbox-order-manipulation/",
+   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى التلاعب بالترتيب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

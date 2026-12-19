@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-typescript--react-query-trpc",
+ "book": "kinney",
+ "title": "React Query TRPC (React Query مع tRPC)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "React Query TRPC",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--react-query-trpc.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-query-trpc-p01",
+   "kicker": "الوعد",
+   "kicker_en": "The promise",
+   "title": "أنواع من الخادم إلى المكوّن",
+   "title_en": "Types from the server to the component",
+   "items": [
+    "تخزين مؤقت قوي من مكتبة الاستعلام",
+    "وأمان نوعي من الطرف إلى الطرف",
+    "فلا تعريفات يدوية"
+   ],
+   "narration": "بناء طبقة بيانات آمنة الأنواع بين الواجهة والخادم يبدو معقّدًا، لكنه يصير بسيطًا حين تجمع قطعتين: تخزين مؤقت قوي وإدارة حالة من جهة، وأمان نوعي من الطرف إلى الطرف من جهة أخرى. فتحصل على استنتاج كامل من دوال الخادم إلى المكوّنات بلا تعريفات يدوية. والوعد أن يختفي عمل مزامنة الأنواع بين الجانبين.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-query-trpc-p02",
+   "kicker": "المزايا",
+   "kicker_en": "Gains",
+   "title": "ما تكسبه القطعتان",
+   "title_en": "What the two pieces give",
+   "items": [
+    "شيفرة عميل من موجّه الخادم",
+    "وأخطاء ترجمة عند تغيّر الواجهة",
+    "وتخزين مؤقت ذكي وتحديثات متفائلة"
+   ],
+   "narration": "ما تكسبه القطعتان معًا: أمان نوعي من الخادم إلى العميل، وشيفرة عميل مولَّدة من موجّه الخادم، فلا أنواع واجهة يدوية ولا مزامنة مخططات. وتظهر أخطاء الترجمة حين تتغيّر واجهات الخادم. ومعها تخزين مؤقت ذكي وتحديثات خلفية وإلغاء تكرار الطلبات وتحديثات متفائلة وإعادة محاولة. والقائمة كلها سبب لاستخدامهما معًا لا منفردين.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-query-trpc-p03",
+   "kicker": "الأساس",
+   "kicker_en": "Foundation",
+   "title": "حزم الخادم والعميل",
+   "title_en": "Server and client packages",
+   "code": "npm install @trpc/server @trpc/client @trpc/react-query\nnpm install @tanstack/react-query zod\n\nconst t = initTRPC.create();\nexport const router = t.router;\nexport const publicProcedure = t.procedure;",
+   "code_caption": "موجّه وإجراء أساسي",
+   "narration": "الأساس إعداد الموجّه على الخادم: تُنشأ الحزمة الأساسية، ويُصدَّر منها الموجّه والإجراء الأساسي. فكل ما يبنى بعده إجراءات تُسجَّل في موجّه، وأنواعها هي ما يصل إلى العميل. وترتيب الإعداد مهم: الموجّه أولًا ثم الإجراءات ثم الاستخدام. ومن يبدأ من العميل يجد نفسه يكتب أنواعًا لا مصدر لها.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-query-trpc-p04",
+   "kicker": "الترابط",
+   "kicker_en": "The link",
+   "title": "المكتبة تنفّذ والطبقة تكتب",
+   "title_en": "One executes, the other types",
+   "code": "// trpc carries the types; react-query runs the cache\n// the hook is generated from the procedure",
+   "code_caption": "خطّاف واحد بطبقتين",
+   "narration": "الترابط هو ما يجعل التركيب مفيدًا: طبقة الأنواع تحمل الشكل من الخادم، ومكتبة الاستعلام تنفّذ التخزين المؤقت وإعادة المحاولة. والخطّاف الذي تستخدمه في المكوّن مولَّد من الإجراء، فتعرف مدخلاته ومخرجاته بلا كتابة. والقاعدة أن لا تعيد كتابة ما تعطيه الطبقة: تعريف نوع يدوي هنا يهدم الفائدة كلها.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-react-query-trpc-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع مكوّنات خادم React",
+   "title_en": "React Server Components Types",
+   "title_px": 88,
+   "byline": "القسم التالي · أنواع مكوّنات خادم React",
+   "url": "/book/kinney/react-typescript/react-server-components-types/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى أنواع مكوّنات الخادم، انتقل إلى أنواع مكوّنات خادم React.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

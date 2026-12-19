@@ -1,0 +1,106 @@
+{
+ "id": "kinney/testing--exercise-add-timestamp",
+ "book": "kinney",
+ "title": "Add Timestamp (إضافة طابع زمني)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Add Timestamp",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--exercise-add-timestamp.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-exercise-add-timestamp-p01",
+   "kicker": "المهمة",
+   "kicker_en": "The task",
+   "title": "أضف حقلًا بالتاريخ الحالي",
+   "title_en": "Add a field with today's date",
+   "items": [
+    "دالة تأخذ كائنًا",
+    "وتضيف إليه طابعًا زمنيًا",
+    "بالوقت الحالي"
+   ],
+   "narration": "المهمة: دالة تأخذ كائنًا وتضيف إليه حقلًا بالتاريخ الحالي. وهي تبدو صغيرة حتى تصل إلى مشكلة جوهرية: الوقت لا يثبت. والقيمة في التمرين أنه يجبرك على التفكير في ما يمكن اختباره فعلًا، قبل أن تكتب سطرًا. وهذا التفكير هو المهارة التي يُبنى عليها ما بعده.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-exercise-add-timestamp-p02",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "قيمة تتغيّر في كل تشغيل",
+   "title_en": "A value that changes every run",
+   "items": [
+    "التاريخ الحالي مختلف دائمًا",
+    "فمقارنته بقيمة ثابتة تفشل",
+    "والاختبار يبدو مستحيلًا"
+   ],
+   "narration": "المشكلة أن التاريخ الحالي سيكون مختلفًا في كل تشغيل، فمقارنته بقيمة ثابتة تفشل دائمًا. والاختبار الذي يفشل بلا سبب يُحذف، وهذا ما يجب تجنّبه. والقاعدة أن تسأل ما الذي يهمّ فعلًا: القيمة الدقيقة أم وجود الحقل ونوعه؟ والجواب الثاني هو ما يمكن اختباره بلا أن يعتمد على الساعة.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-exercise-add-timestamp-p03",
+   "kicker": "الحل",
+   "kicker_en": "The answer",
+   "title": "افحص النوع لا القيمة",
+   "title_en": "Check the type, not the value",
+   "items": [
+    "تأكّد من وجود الحقل",
+    "ومن أن قيمته من نوع تاريخ",
+    "واترك القيمة الدقيقة"
+   ],
+   "narration": "الحل أن تفحص ما يهمّ: أن الحقل أُضيف، وأن قيمته من نوع تاريخ. والقيمة الدقيقة لا تُفحص. وبهذا يمرّ الاختبار في كل تشغيل ويظل يقيس الحقيقة المطلوبة. والقاعدة أن تفصل ما تتحكم به عن ما لا تتحكم به، وتفحص الأول. ومن يفحص الثاني يكتب اختبارًا يفشل غدًا بلا أن يتغيّر شيء في شيفرته.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-exercise-add-timestamp-p04",
+   "kicker": "الأعمق",
+   "kicker_en": "The deeper",
+   "title": "الوقت اعتمادية تُحقن",
+   "title_en": "Time is a dependency to inject",
+   "items": [
+    "يمكن أن يأتي الوقت من الخارج",
+    "فيثبت في الاختبار",
+    "ويتغيّر في الإنتاج"
+   ],
+   "narration": "الحل الأعمق أن تعامل الوقت كاعتمادية: تمرّره أو تقرأه من مصدر يمكن استبداله، فيثبت في الاختبار ويتغيّر في الإنتاج. وبهذا تستطيع اختبار القيمة نفسها لا نوعها فقط. والقاعدة أن تعرف متى يكفي الفحص السطحي ومتى تحتاج تحكّمًا كاملًا. والتمرين الصغير يفتح الباب إلى هذا القرار.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-exercise-add-timestamp-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عامل الخدمة المُحاكى",
+   "title_en": "Mock Service Worker",
+   "title_px": 88,
+   "byline": "القسم التالي · عامل الخدمة المُحاكى",
+   "url": "/book/kinney/testing/testing-with-mock-service-worker/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي محاكاة الشبكة: عامل الخدمة المُحاكى.",
+   "reveal_at": "auto",
+   "duration": 6.0
+  }
+ ]
+}

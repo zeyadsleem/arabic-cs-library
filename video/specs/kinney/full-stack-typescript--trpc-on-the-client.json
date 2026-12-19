@@ -1,0 +1,100 @@
+{
+ "id": "kinney/full-stack-typescript--trpc-on-the-client",
+ "book": "kinney",
+ "title": "tRPC on the Client (استخدام tRPC على العميل)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "tRPC on the Client",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--trpc-on-the-client.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-trpc-on-the-client-p01",
+   "kicker": "قبل",
+   "kicker_en": "Before",
+   "title": "ما كان جاهزًا قبل التغيير",
+   "title_en": "What was ready before the change",
+   "items": [
+    "خادم ومخططات مشتركة",
+    "وعميل طلبات مباشر قائم",
+    "ثم نُقل العميل إلى الأسلوب الجديد"
+   ],
+   "narration": "قبل التغيير كان ثلاثة أشياء جاهزة: خادم الأسلوب الجديد، ومخططات مشتركة بين العميل والخادم، وعميل طلبات مباشر يعمل بالفعل. والانتقال يعني استبدال الطبقة الأخيرة وحدها، لا إعادة بناء التطبيق. وهذا ترتيب صحيح: ما دام العقد مشتركًا، فتبديل طريقة النداء لا يمسّ بقية الشيفرة.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-trpc-on-the-client-p02",
+   "kicker": "التثبيت",
+   "kicker_en": "Install",
+   "title": "حزمة واحدة على العميل",
+   "title_en": "One package on the client",
+   "code": "npm install @trpc/client",
+   "code_caption": "حزمة العميل فقط",
+   "narration": "الخطوة الأولى تثبيت حزمة العميل وحدها، لأن الخادم والمخططات جاهزان سابقًا. وهذا التقسيم يبيّن أين تقع المسؤولية: العميل يحتاج وسيلة نداء فقط، والخادم يحمل التعريف. ومن يثبّت حزمًا على الجانبين بلا معرفة أين يعمل كل شيء ينتهي بتعريفات مكرّرة على الجانب الخطأ.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-trpc-on-the-client-p03",
+   "kicker": "العميل",
+   "kicker_en": "Client",
+   "title": "عميل وكيل يعرف المسارات",
+   "title_en": "A proxy client that knows the routes",
+   "code": "import { createTRPCProxyClient, httpBatchLink } from '@trpc/client';\nimport type { AppRouter } from '../../server/src/trpc';\n\nconst client = createTRPCProxyClient<AppRouter>({\n  links: [\n    httpBatchLink({ url: 'http://localhost:4001/trpc' }),\n  ],\n});",
+   "code_caption": "نوع الموجّه يصل إلى العميل",
+   "narration": "العميل يُنشأ بنوع موجّه الخادم، ورابط يحدّد العنوان الذي تُرسل إليه النداءات. فتعرف الشيفرة في العميل أي المسارات موجودة وما أنواع مدخلاتها ومخرجاتها بلا تعريف جديد. وهذا هو المكسب الحقيقي: خطأ في اسم مسار أو في شكل مدخل يصير خطأ ترجمة، لا خطأ شبكة يظهر عند التشغيل.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-trpc-on-the-client-p04",
+   "kicker": "التغيير",
+   "kicker_en": "The change",
+   "title": "العنوان والنداء",
+   "title_en": "The URL and the call",
+   "items": [
+    "العنوان صار مسارًا واحدًا",
+    "والنداءات صارت دوال على العميل",
+    "والتجميع يقلّل الطلبات"
+   ],
+   "narration": "التغييرات التي أُجريت على العميل تتركّز في شيئين: العنوان صار مسارًا واحدًا لكل النداءات، والنداءات صارت دوالّ على العميل بدل بناء عناوين يدويًا. والرابط المجمّع يضمّ عدة نداءات متقاربة في طلب واحد. وبهذا تختفي طبقة بناء العناوين وتحليل الاستجابات، ويبقى ما يهم: أي إجراء تريد تنفيذه وبأي مدخل.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-trpc-on-the-client-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاشتراكات في tRPC",
+   "title_en": "Subscriptions with tRPC",
+   "title_px": 88,
+   "byline": "القسم التالي · الاشتراكات في tRPC",
+   "url": "/book/kinney/full-stack-typescript/subscriptions-with-trpc/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للانتقال إلى الاشتراكات في هذا الأسلوب، انتقل إلى الاشتراكات في tRPC.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "kinney/react-performance--micro-frontend-performance",
+ "book": "kinney",
+ "title": "Micro-Frontend Performance (أداء الواجهات المصغّرة)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Micro-Frontend Performance",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--micro-frontend-performance.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance-micro-frontend-performance-p01",
+   "kicker": "الوعد",
+   "kicker_en": "The promise",
+   "title": "تحكّم للفرق وكابوس أداء",
+   "title_en": "Team control, performance nightmare",
+   "items": [
+    "الفرق تنشر بنفسها",
+    "لكن عدة إصدارات تُحمَّل معًا",
+    "وحزم مورّدين مكرّرة"
+   ],
+   "narration": "الواجهات المصغّرة تَعِد بتحكّم الفرق ونشر مستقل، لكن تنفيذها بإهمال يصنع كابوسًا في الأداء: عدة إصدارات من المكتبة نفسها تُحمَّل في الوقت نفسه، وحزم مورّدين مكرّرة، وكلفة تنسيق وقت التشغيل، وإخفاقات متتالية بين الفرق. فالمعمارية التي وُضعت لحلّ مشكلة تنظيمية قد تصنع مشكلة تقنية. والثمن يُدفع في حجم التحميل.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-micro-frontend-performance-p02",
+   "kicker": "التحديات",
+   "kicker_en": "Challenges",
+   "title": "خمسة تحديات بعينها",
+   "title_en": "Five named challenges",
+   "code": "interface MicroFrontendPerformance {\n  challenges: {\n    bundleSize: 'Multiple framework instances, duplicated code';\n    initialization: 'Sequential or parallel loading of micro-apps';\n    runtime: 'Cross-boundary communication overhead';\n    caching: 'Cache invalidation across independent deployments';\n    coordination: 'State sync between micro-apps';\n  };\n}",
+   "code_caption": "حجم وتهيئة وتنسيق وذاكرة",
+   "narration": "التحديات تُكتب بأسمائها ليمكن التعامل معها: حجم الحزمة بسبب نسخ متعددة من الإطار، وتهيئة التطبيقات المصغّرة تسلسلًا أو توازيًا، وكلفة التواصل عبر الحدود، وإبطال الذاكرة المؤقتة عبر نشر مستقل، وتزامن الحالة بين التطبيقات. وكل تحدٍّ له علاج مختلف، ولهذا يبدأ التصميم من تعدادها لا من اكتشافها في الإنتاج.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-micro-frontend-performance-p03",
+   "kicker": "الاتحاد",
+   "kicker_en": "Federation",
+   "title": "تكامل وقت التشغيل",
+   "title_en": "Integration at runtime",
+   "code": "const ModuleFederationPlugin = require('webpack/lib/container/ModuleFederationPlugin');\n\nnew ModuleFederationPlugin({\n  name: 'host',\n  filename: 'remoteEntry.js',\n  remotes: {\n    header: 'header@http://localhost:3001/remoteEntry.js',\n  },\n});",
+   "code_caption": "مضيف يطلب وحدات بعيدة",
+   "narration": "اتحاد الوحدات يوفّر التكامل وقت التشغيل: تطبيق مضيف يطلب وحدات من تطبيقات بعيدة عند التشغيل لا عند البناء. فتنشر كل جهة وحدها، ويحمل المضيف أحدث نسخة. والمقابل أن الاتحاد يعيد مشكلة النسخ المتعددة إن لم تُشارك الاعتماديات: كل تطبيق يحمل نسخته من الإطار، فيتضاعف ما يُنزَّل. والاعتماديات المشتركة هي ما يجعل الفكرة تعمل.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance-micro-frontend-performance-p04",
+   "kicker": "الحدود",
+   "kicker_en": "Boundaries",
+   "title": "اجعل الفشل محصورًا",
+   "title_en": "Contain the failure",
+   "items": [
+    "عزل الفشل ميزة حقيقية",
+    "فتعطّل واجهة لا يُسقط التطبيق",
+    "والتنسيق بينها هو الكلفة"
+   ],
+   "narration": "من المزايا الحقيقية أن الفشل يبقى محصورًا: تعطّل تطبيق مصغّر لا يُسقط التطبيق كله. لكن الثمن هو التنسيق: حالة مشتركة تحتاج مزامنة، وحدودًا للتواصل، وقرارًا في من يملك ماذا. والقاعدة أن تقلّل التنسيق قبل أن تحسّنه: كل ما يمكن أن يعيش مستقبلًا بلا حالة مشتركة يُترك مستقلًا، فيقلّ ما يجب تنسيقه ويقلّ ما يمكن أن يتعارض.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance-micro-frontend-performance-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "في React",
+   "title_en": "OffscreenCanvas & WebGL for React",
+   "title_px": 88,
+   "byline": "القسم التالي · في React",
+   "url": "/book/kinney/react-performance/offscreen-canvas-webgl/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للرسم خارج الخيط الرئيسي، انتقل إلى قسم الرسم في React.",
+   "reveal_at": "auto",
+   "duration": 6.8
+  }
+ ]
+}

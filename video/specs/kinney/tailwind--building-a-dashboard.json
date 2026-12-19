@@ -1,0 +1,103 @@
+{
+ "id": "kinney/tailwind--building-a-dashboard",
+ "book": "kinney",
+ "title": "Building a Dashboard (بناء لوحة تحكم)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Building a Dashboard",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--building-a-dashboard.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-dashboard-p01",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "كل شيء مكدّس",
+   "title_en": "Everything stacked",
+   "items": [
+    "ترويسة وتنقّل ومحتوى وإحصاءات",
+    "كلها في عمود واحد",
+    "فتصير لوحة بلا تخطيط"
+   ],
+   "narration": "نبدأ بلوحة تحليلات فيها ترويسة وتنقّل جانبي ومحتوى رئيسي ولوحة إحصاءات، لكنها جميعًا مكدّسة رأسيًا. والقاعدة أن يُبنى التخطيط من الأجزاء الموجودة لا بإعادة كتابتها، لأن البنية الدلالية صحيحة أصلًا. والهدف أن تصير الأجزاء مناطق لا صفوفًا. وهذا يقلّل التعديل إلى تنسيق فقط. والفرق بين البنية والتخطيط هو ما يبدأ منه الدرس.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-dashboard-p02",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "مناطق مسمّاة",
+   "title_en": "Named areas",
+   "items": [
+    "الشبكة الرقمية تضع بالأرقام",
+    "ومناطق القالب تضع بالأسماء",
+    "فالتخطيط يُقرأ كخريطة"
+   ],
+   "narration": "بخلاف التموضع الرقمي الذي يحدّد الأعمدة والصفوف بأرقام، تتيح مناطق القالب تعريف مناطق مسمّاة. فالفكرة أن ترسم خريطة بصرية للتخطيط بأسماء ذات معنى بدل الأرقام. والقاعدة أن تُسمّى المناطق بأسماء وظيفية كالترويسة والتنقّل والمحتوى، لأن الاسم هو ما يُقرأ في الشيفرة. والخريطة تصير مفهومة بلا شرح. والتعديل يصير نقل اسم في سطر.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-dashboard-p03",
+   "kicker": "الشكل",
+   "kicker_en": "The shape",
+   "title": "خريطة ثم إسناد",
+   "title_en": "A map, then assignment",
+   "code": "<div class=\"grid gap-4 md:grid-cols-2 lg:grid-cols-3\">\n  <header class=\"md:col-span-2 lg:col-span-3\">...</header>\n  <nav>...</nav>\n  <main>...</main>\n  <aside>...</aside>\n</div>",
+   "code_caption": "شبكة بمناطق على مقاسات مختلفة",
+   "narration": "الشكل العملي شبكة بفواصل، ثم كل جزء يأخذ موضعه على مقاسات الشاشة المختلفة. والقاعدة أن يُبدأ بمقاس واحد ثم تُضاف المقاسات الأكبر، لأن التخطيط الذي يعمل على الهاتف يعمل على الشاشة الكبيرة بتعديل أقل. والأسماء في الشيفرة تبقى دلالية. والفواصل تحفظ المسافات بلا حسابات. والنتيجة تخطيط يتبع المحتوى. والتعديل يصير في مكان واحد.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-building-a-dashboard-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "خريطة على مقاس واحد",
+   "title_en": "A map for one size",
+   "items": [
+    "التخطيط الجيد يتغيّر مع العرض",
+    "والمناطق تُعاد ترتيبها",
+    "فلا تُثبَّت خريطة واحدة"
+   ],
+   "narration": "الخريطة التي تعمل على شاشة كبيرة لا تعمل على هاتف، لأن المناطق تُعاد ترتيبها وتُخفى بعضها. والقاعدة أن يُخطَّط لكل مقاس بقرار واعٍ، لأن التكديس التلقائي يُنتج ترتيبًا غير منطقي في القراءة. والترتيب في الشيفرة يجب أن يطابق ترتيب القراءة على الهاتف. وهذا يمنع تنقّلًا محيّرًا. والاختبار على عرض صغير يكشفه سريعًا. والمراجعة البصرية ضرورية.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-building-a-dashboard-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "auto-fill",
+   "title_en": "Auto-Fit and Auto-Fill Patterns",
+   "title_px": 88,
+   "byline": "القسم التالي · أنماط auto-fit و auto-fill",
+   "url": "/book/kinney/tailwind/grid-auto-fit-and-auto-fill-patterns/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي أنماط.",
+   "reveal_at": "auto",
+   "duration": 4.2
+  }
+ ]
+}

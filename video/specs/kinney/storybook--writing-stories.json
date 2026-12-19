@@ -1,0 +1,97 @@
+{
+ "id": "kinney/storybook--writing-stories",
+ "book": "kinney",
+ "title": "How to Write a Story (كيف تكتب قصة)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "How to Write a Story",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--writing-stories.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-writing-stories-p01",
+   "kicker": "المكوّن",
+   "kicker_en": "The component",
+   "title": "زرّ صغير جدًا",
+   "title_en": "A very small button",
+   "code": "import { ComponentProps } from 'react';\n\ntype ButtonProps = ComponentProps<'button'>;\n\nexport const Button = (props: ButtonProps) => {\n  return <button {...props} />;\n};",
+   "code_caption": "نقطة البداية",
+   "narration": "نبدأ بمكوّن صغير جدًا: زرّ يمرّر خصائصه إلى عنصر الزر الأصلي. والقاعدة أن تكون البداية بسيطة، لأن القصة تُكتب حول المكوّن لا حول تعقيده. وهذا الزر يكفي لإظهار كيف تُبنى قصة. والبساطة تجعل ما تضيفه لاحقًا واضح الأثر. والملف يعيش بين مكوّنات المشروع. والاسم يحدّد ما ستستورده في القصة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-writing-stories-p02",
+   "kicker": "التعريف",
+   "kicker_en": "The meta",
+   "title": "بيانات وصفية وموضع",
+   "title_en": "Metadata and placement",
+   "code": "const meta: Meta<typeof Button> = {\n  title: 'Button',\n  component: Button,\n};\n\nexport default meta;",
+   "code_caption": "التصدير الافتراضي",
+   "narration": "التصدير الافتراضي يحمل البيانات الوصفية لقصص المكوّن: العنوان والمكوّن. والعنوان هو ما يحدّد موضع القصص في الشريط الجانبي. والقاعدة أن يكون التعريف تصديرًا افتراضيًا واحدًا، لأن هذا ما تقرأه الأداة لتفهم الملف. والنوع المستورد يعطي إكمالًا تلقائيًا وأمانًا نوعيًا. وهذا يمنع أخطاء الحقول قبل التشغيل. والملف يُقرأ كوحدة لا كقصص متناثرة.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-writing-stories-p03",
+   "kicker": "القصة",
+   "kicker_en": "The story",
+   "title": "كل تصدير مسمّى قصة",
+   "title_en": "Every named export is a story",
+   "code": "type Story = StoryObj<typeof Button>;\n\nexport const Primary: Story = {\n  render: () => <Button>Button</Button>,\n};",
+   "code_caption": "قصة واحدة تكفي للبداية",
+   "narration": "كل تصدير باسم هو قصة، وتحتاج واحدة على الأقل لترى شيئًا. والقصة هنا تعرض الزر بنصّه. والقاعدة أن تُسمّى القصة بما تصفه لا برقم، لأن الاسم هو ما يظهر في الشريط وفي الروابط. والبداية بقصة واحدة ثم تُضاف الحالات. وهذا الترتيب يجعل الملف ينمو بوعي. والاسم الجيد يوفّر شرحًا لاحقًا. والقصص تصير واجهة المكوّن.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-writing-stories-p04",
+   "kicker": "الترتيب",
+   "kicker_en": "The order",
+   "title": "تعريف ثم قصص",
+   "title_en": "Definition, then stories",
+   "items": [
+    "التعريف أولًا في الملف",
+    "ثم القصص تحته",
+    "فالقراءة من أعلى تعطي السياق"
+   ],
+   "narration": "ترتيب الملف نفسه جزء من الدرس: التعريف أولًا ثم القصص تحته، فمن يقرأ من أعلى يفهم عن أي مكوّن يتحدّث قبل أن يرى الحالات. والقاعدة أن يبقى هذا الترتيب مع نمو الملف، لأن عكسه يجعل القارئ يبحث عن السياق في آخره. والاستيرادات في الأعلى كما في أي ملف. والاتساق هنا يقلّل الوقت في كل مراجعة. والترتيب عادة لا قاعدة تُفرض.",
+   "reveal_at": "auto",
+   "duration": 28.6
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-writing-stories-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إضافة متغيّرات إلى قصة",
+   "title_en": "Adding Variants to a Story",
+   "title_px": 88,
+   "byline": "القسم التالي · إضافة متغيّرات إلى قصة",
+   "url": "/book/kinney/storybook/adding-variants/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إضافة متغيّرات إلى قصة: إضافة متغيّرات إلى قصة.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--testing-at-scale",
+ "book": "kinney",
+ "title": "Testing Strategy for Large Applications (استراتيجية الاختبار للتطبيقات الكبيرة)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Testing Strategy for Large Applications",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--testing-at-scale.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-testing-at-scale-p01",
+   "kicker": "الفرق",
+   "kicker_en": "The difference",
+   "title": "ما يتفق عليه فريق واحد",
+   "title_en": "What one team agrees on",
+   "items": [
+    "اختبارات وحدة لمنطق العمل",
+    "وبضعة اختبارات تكامل للمسار السعيد",
+    "وربما تشغيلات شاملة قبل الإصدار"
+   ],
+   "narration": "عندما يكون لديك تطبيق واحد وفريق واحد، فإن استراتيجية الاختبار هي ما يتفق عليه الفريق في اجتماعه اليومي: اختبارات وحدة لمنطق العمل، وبضعة اختبارات تكامل للمسار السعيد، وربما بعض التشغيلات الشاملة قبل الإصدار إن تذكّر أحد. وهذا ينجح. لكنه اتفاق فريق، لا معمارية، وحين تتعدد الفرق والخدمات يتوقف عن النجاح.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-testing-at-scale-p02",
+   "kicker": "الأشكال",
+   "kicker_en": "Shapes",
+   "title": "هرم أم كأس أم قرص عسل",
+   "title_en": "Pyramid, trophy, or honeycomb",
+   "items": [
+    "الهرم مركزه اختبارات الوحدة",
+    "والكأس مركزه التكامل للواجهات القائمة على المكوّنات",
+    "وقرص العسل تكامل الخدمات للأنظمة الموزّعة"
+   ],
+   "narration": "أشكال الاختبار ثلاثة ولكل منها مركز ثقل: الهرم يضع الثقل في اختبارات الوحدة ويناسب الخلفيات الغنية بالمنطق وقواعد الشيفرة المثقلة بالدوال النقية؛ والكأس يضعه في التكامل ويناسب تطبيقات الصفحة الواحدة القائمة على المكوّنات؛ وقرص العسل يضعه في تكامل الخدمات ويناسب الواجهات المصغّرة والأنظمة الموزّعة. فاختيار الشكل يتبع شكل نظامك لا ذوقك.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-testing-at-scale-p03",
+   "kicker": "الوحدة",
+   "kicker_en": "Unit",
+   "title": "إدارة الحالة هدف عالي القيمة",
+   "title_en": "State management is the high-value target",
+   "code": "import { describe, it, expect } from 'vitest';\nimport { cartReducer, initialState } from './cart-reducer';\n\ndescribe('cartReducer', () => {\n  it('adds an item to an empty cart', () => {\n    const result = cartReducer(initialState, {\n      type: 'ADD',\n    });\n    expect(result.items).toHaveLength(1);\n  });\n});",
+   "code_caption": "مخفّض نقي يُختبر وحده",
+   "narration": "في واجهات المؤسسات أعلى قيمة لاختبار الوحدة ليست في المكوّنات بل في إدارة الحالة: المخفّضات والدوال النقية التي تُنتج الحالة التالية من الحالة الحالية والحدث. فهي تُختبر وحدها بلا تصيير ولا شبكة، وتغطي أكبر عدد من الأخطاء بأقل كلفة. وتركيز الاختبارات على المكوّنات أولًا يستهلك الجهد في تفاصيل العرض ويترك المنطق بلا حماية.",
+   "reveal_at": "auto",
+   "duration": 25.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-testing-at-scale-p04",
+   "kicker": "العقود",
+   "kicker_en": "Contracts",
+   "title": "الشبكة تُحاكى لا تُضرب",
+   "title_en": "Mock the network, don't hit it",
+   "items": [
+    "اختبار التكامل يحتاج شبكة حقيقية السلوك",
+    "فيُحاكى العامل الذي يعترض الطلبات",
+    "وتُختبر الواجهة كما تُشحن"
+   ],
+   "narration": "اختبار التكامل يحتاج شبكة تحمل سلوكًا حقيقيًا: حالات نجاح وفشل وتأخير. ومحاكاة العامل الذي يعترض الطلبات في المتصفّح تعطي ذلك بلا خادم ولا بيانات مشتركة، فيُختبر المسار كما يُشحن. وبهذا تندرج الأدوات في معمارية أوسع: ما يُختبر وحدةً، وما يُختبر تكاملًا على شبكة محاكاة، وما يُترك للتشغيل الشامل وحده.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-testing-at-scale-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "Mock Service Worker: طبقة سلوك الشبكة",
+   "title_en": "Mock Service Worker",
+   "title_px": 88,
+   "byline": "القسم التالي · Mock Service Worker: طبقة سلوك الشبكة",
+   "url": "/book/kinney/enterprise-ui/mock-service-worker/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي محاكاة الشبكة في الاختبار: Mock Service Worker: طبقة سلوك الشبكة.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

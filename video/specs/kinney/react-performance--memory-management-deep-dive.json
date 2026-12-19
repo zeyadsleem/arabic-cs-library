@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-performance--memory-management-deep-dive",
+ "book": "kinney",
+ "title": "Memory Management Deep Dive (إدارة الذاكرة بعمق)",
+ "head_left": "React Performance (أداء React)",
+ "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-performance--memory-management-deep-dive.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-performance--memory-management-deep-dive-p01",
+   "kicker": "الشكوى",
+   "kicker_en": "The complaint",
+   "title": "يصير أبطأ مع الوقت",
+   "title_en": "Slower over time",
+   "items": [
+    "تطبيق يعمل",
+    "ثم يثقل بعد ساعات",
+    "وينهار تبويب"
+   ],
+   "narration": "تبدأ الشكوى بكلمة مع الوقت: التطبيق يعمل، ثم يثقل بعد ساعات، ثم ينهار تبويب. وهذا التوقيت هو ما يميّز تسرّب الذاكرة عن البطء العادي: لا يظهر في أول دقيقة، بل يتراكم بلا أن يلاحظه أحد.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--memory-management-deep-dive-p02",
+   "kicker": "السبب",
+   "kicker_en": "The cause",
+   "title": "نموذج ينسي الذاكرة",
+   "title_en": "A model that forgets",
+   "items": [
+    "مكوّنات تُركَّب وتُفكَّك",
+    "ومراجع تبقى",
+    "فلا يحرّرها الجامع"
+   ],
+   "narration": "السبب أن النموذج التصريحي يجعل نسيان الذاكرة سهلًا: تُركَّب المكوّنات وتُفكَّك وتُعاد، لكن ما بقي محتفظًا بمرجع إليها لا يُحرَّر. والمرجع قد يكون مستمعًا لم يُزل، أو مؤقّتًا لم يُلغَ، أو مصفوفة تنمو بلا حدّ.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--memory-management-deep-dive-p03",
+   "kicker": "الأثر",
+   "kicker_en": "The effect",
+   "title": "ذاكرة تنمو بلا عودة",
+   "title_en": "Memory that never comes back",
+   "items": [
+    "الذاكرة ترتفع",
+    "ولا تنزل",
+    "فالبطء يتراكم"
+   ],
+   "narration": "الأثر أن الذاكرة ترتفع ولا تنزل: كل دورة تضيف ما لا يُحرَّر، فيصير الجهاز يبحث عن مساحة، ويبطؤ كل شيء بعدها. ولهذا تُشخَّص المشكلة بمراقبة الذاكرة عبر الزمن، لا بلقطة واحدة في لحظة.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-performance--memory-management-deep-dive-p04",
+   "kicker": "العلاج",
+   "kicker_en": "The fix",
+   "title": "أزل ما أضفت",
+   "title_en": "Clean up what you add",
+   "items": [
+    "ألغِ المستمعين والمؤقّتات",
+    "وأفرغ ما يبقى",
+    "في دالة التنظيف"
+   ],
+   "narration": "العلاج عادة بسيطة: كل ما تضيفه في التركيب تُزيله في التنظيف، من مستمعين ومؤقّتات واشتراكات. ثم تختبر بالنظر في الذاكرة بعد تكرار الدورة مئة مرة، فإن لم تنزل فقد بقي شيء، وهو ما تبحث عنه.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-performance--memory-management-deep-dive-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أداء الواجهات المصغّرة",
+   "title_en": "Micro-Frontend Performance",
+   "title_px": 88,
+   "byline": "القسم التالي · أداء الواجهات المصغّرة",
+   "url": "/book/kinney/react-performance/micro-frontend-performance/",
+   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أداء الواجهات المصغّرة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

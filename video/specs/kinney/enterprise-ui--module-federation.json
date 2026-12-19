@@ -1,0 +1,103 @@
+{
+ "id": "kinney/enterprise-ui--module-federation",
+ "book": "kinney",
+ "title": "Module Federation (اتحاد الوحدات)",
+ "head_left": "Enterprise UI (واجهات المؤسسات)",
+ "head_right": "Module Federation",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/enterprise-ui--module-federation.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-module-federation-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "بناءات منفصلة وتطبيق واحد",
+   "title_en": "Separate builds, one application",
+   "items": [
+    "نموذج لمشاركة الشيفرة في وقت التشغيل",
+    "كل بناء يعمل كحاوية تكشف وحدات",
+    "ويستهلك وحدات من حاويات أخرى"
+   ],
+   "narration": "اتحاد الوحدات نموذج لمشاركة الشيفرة في وقت التشغيل في تطبيقات الجافاسكربت. وفكرته الأصلية بسيطة وقوية: أن تُشكّل عمليات بناء منفصلة تطبيقًا واحدًا، حيث يستطيع كل بناء أن يعمل كحاوية تكشف وحدات، ويستهلك وحدات من حاويات أخرى في وقت التشغيل. فالوحدات لا تُنسخ في البناء بل تُطلب حين يحتاجها التطبيق.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-module-federation-p02",
+   "kicker": "المفاهيم",
+   "kicker_en": "The model",
+   "title": "مضيف ومستضيف ووحدات مشتركة",
+   "title_en": "A host, containers, shared dependencies",
+   "code": "module.exports = {\n  name: 'catalog',\n  filename: 'remoteEntry.js',\n  exposes: {\n    './ProductCard': './src/ProductCard.jsx',\n  },\n  shared: { react: { singleton: true }, 'react-dom': { singleton: true } },\n};",
+   "code_caption": "حاوية تكشف وحدة وتشارك اعتمادًا واحدًا",
+   "narration": "المفاهيم التي تهمّ خمسة: المضيف، وهو التطبيق الذي يعمل، والحاوية، وهي البناء الذي يكشف وحدات، والوحدة المكشوفة، والاعتماد المشترك، ونطاق المشاركة الذي يجمعها. والمثال يكشف مكوّنًا واحدًا ويعلن أن إطار الواجهة اعتماد مشترك بنسخة واحدة. وهذا الإعلان هو ما يمنع تحميل نسختين من الإطار في الصفحة نفسها.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-module-federation-p03",
+   "kicker": "التحميل",
+   "kicker_en": "Loading",
+   "title": "ما يحدث عند الطلب",
+   "title_en": "What happens on demand",
+   "items": [
+    "تهيئة نطاق المشاركة أولًا",
+    "ثم تهيئة الحاوية",
+    "ثم طلب المصنع وتنفيذه"
+   ],
+   "narration": "التحميل يمرّ بخطوات: تُهيّأ نطاق المشاركة، ثم تُهيّأ الحاوية بنطاق المشاركة نفسه، ثم يُطلب مصنع الوحدة وتُنفَّذ النتيجة. وهذا التسلسل ليس تفصيلًا داخليًّا بل سبب معظم الأخطاء: طلب وحدة قبل تهيئة النطاق يفشل، أو يعمل بنسخة ثانية من الاعتماد المشترك، فيظهر خطأ غامض في وقت لاحق.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-enterprise-ui-module-federation-p04",
+   "kicker": "الوضعان",
+   "kicker_en": "Two modes",
+   "title": "وضع الإضافة ووضع وقت التشغيل",
+   "title_en": "Plugin mode and pure runtime",
+   "items": [
+    "وضع الإضافة يعلن الوحدات في تهيئة المُجمِّع",
+    "ووضع وقت التشغيل يسجّلها برمجيًّا",
+    "والثاني أنسب للتسجيل الديناميكي وتعدّد النسخ"
+   ],
+   "narration": "وضعان: وضع إضافة البناء، حيث تُعلن الوحدات في تهيئة المُجمِّع وتُستورد كأي وحدة، ووضع وقت التشغيل المحض، حيث تنشئ نسخة وتسجّل الوحدات برمجيًّا وتحمّلها بدالة. والثاني أنسب للتسجيل الديناميكي وتعدّد النسخ والتشغيل على الخادم، والأول أنسب حين تكون الوحدات البعيدة معروفة وقت البناء. والاختيار يحدّد ما تستطيع فعله لاحقًا.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-enterprise-ui-module-federation-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمرين 1: التركيب وقت التشغيل",
+   "title_en": "Exercise 1: Runtime Composition",
+   "title_px": 88,
+   "byline": "القسم التالي · تمرين 1: التركيب وقت التشغيل",
+   "url": "/book/kinney/enterprise-ui/runtime-composition-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تمرين على التركيب وقت التشغيل: تمرين 1: التركيب وقت التشغيل.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

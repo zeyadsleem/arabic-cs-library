@@ -1,0 +1,103 @@
+{
+ "id": "kinney/storybook--color-palette-solution",
+ "book": "kinney",
+ "title": "Creating a Color Palette from Your Tailwind Theme (إنشاء لوحة ألوان من سمة Tailwind لديك)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Creating a Color Palette from Your Tailwind Theme",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--color-palette-solution.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook-color-palette-solution-p01",
+   "kicker": "المصدر",
+   "kicker_en": "The source",
+   "title": "سمتك لا سمة الإطار",
+   "title_en": "Your theme, not the framework's",
+   "items": [
+    "لوحة الإطار الافتراضية ليست لوحتك",
+    "فأنت تضيف ألوانًا وتغيّر أخرى",
+    "والتوثيق يجب أن يعرض ما تستخدمه فعلًا"
+   ],
+   "narration": "بدلًا من الرجوع إلى سمة الإطار الافتراضية، يُنظر في ملف تهيئة الإطار في مشروعك. والسبب أن اللوحة الافتراضية ليست لوحتك: أنت تضيف ألوانًا وتغيّر أخرى وتسمّيها بأسماء مشروعك. والقاعدة أن يعرض التوثيق ما تستخدمه فعلًا، لأن صفحة ألوان تعرض ألوانًا لا تظهر في التطبيق تُربك من يقرأها. والمصدر الواحد هو التهيئة نفسها. وهذا ما يجعل الصفحة صادقة بلا صيانة.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-color-palette-solution-p02",
+   "kicker": "الملف",
+   "kicker_en": "The file",
+   "title": "ملف توثيق يقرأ التهيئة",
+   "title_en": "A docs file that reads the config",
+   "code": "import config from '../tailwind.config';\n\n## Application Colors\n\n<ColorPalette>\n  {Object.entries(config.theme.extend.colors).map(([name, value]) => (\n    <ColorItem key={name} title={name} colors={value} />\n  ))}\n</ColorPalette>",
+   "code_caption": "استيراد ثم رسم",
+   "narration": "الملف يستورد التهيئة مباشرة، ثم يرسم مكوّن لوحة الألوان حول قائمة عناصر. وكل عنصر يُبنى من مدخل واحد في خريطة الألوان: اسمه عنوانًا، وقيمته ألوانًا. والقاعدة أن يُستورد المصدر لا أن تُنسخ قيمه، لأن النسخ يبلى في أول تعديل. والملف يبقى قصيرًا لأنه لا يحمل بيانات، بل يقرأها. وهذا هو الفرق بين توثيق حيّ وصفحة تُصان يدويًا.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-color-palette-solution-p03",
+   "kicker": "الحلقة",
+   "kicker_en": "The loop",
+   "title": "مدخل واحد لكل لون",
+   "title_en": "One entry per color",
+   "items": [
+    "المرور على مدخلات الخريطة",
+    "والاسم عنوان والعيّنة قيمته",
+    "فالدرجات تُرسم معًا"
+   ],
+   "narration": "الحلقة تمرّ على مدخلات خريطة الألوان، فتعطي كل لون عنصرًا: الاسم عنوانًا، والقيمة عيّنات. والقيمة قد تكون لونًا واحدًا أو خريطة درجات، والعنصر يرسمها كلها في صفّ. والقاعدة أن يُترك للعنصر رسم ما يستقبله، لأن هذا ما يجعله يعمل مع الحالتين بلا شرط. والاسم يأتي من مفتاح الخريطة لا من نصّ تكتبه. والنتيجة أن الأسماء تتبع الكود تلقائيًا. وهذا يمنع الانحراف بين الاثنين.",
+   "reveal_at": "auto",
+   "duration": 29.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook-color-palette-solution-p04",
+   "kicker": "الأثر",
+   "kicker_en": "The payoff",
+   "title": "صفحة تُصان نفسها",
+   "title_en": "A page that maintains itself",
+   "items": [
+    "أضف لونًا في التهيئة فيظهر",
+    "وغيّر درجة فتتغيّر الصفحة",
+    "ولا سطر توثيق يُكتب يدويًا"
+   ],
+   "narration": "الأثر أن الصفحة تُصان نفسها: أضف لونًا في التهيئة فيظهر في التوثيق، وغيّر درجة فتتغيّر الصفحة معها. والقاعدة أن يكون كل ما يُشتق من مصدر مشتقًّا فعلًا، لا منسوخًا. وهذا يقلّل ما يجب تذكّره ويُبقي صفحة الألوان صالحة للاستخدام كمرجع. والأثر الجانبي أن الفريق يرى لوحته كاملة في مكان واحد. والصفحة تصير جزءًا من المراجعة لا زينة.",
+   "reveal_at": "auto",
+   "duration": 27.3
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook-color-palette-solution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء مكوّن أيقونة",
+   "title_en": "Creating an Icon Component",
+   "title_px": 88,
+   "byline": "القسم التالي · إنشاء مكوّن أيقونة",
+   "url": "/book/kinney/storybook/creating-an-icon-component/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي إنشاء مكوّن أيقونة: إنشاء مكوّن أيقونة.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

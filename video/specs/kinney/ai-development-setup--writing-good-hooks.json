@@ -1,0 +1,106 @@
+{
+ "id": "kinney/ai-development-setup--writing-good-hooks",
+ "book": "kinney",
+ "title": "Writing Good Hooks (كتابة خُطّافات جيدة)",
+ "head_left": "AI Development Setup (تهيئة بيئة التطوير بالذكاء الاصطناعي)",
+ "head_right": "Writing Good Hooks",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/ai-development-setup--writing-good-hooks.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-writing-good-hooks-p01",
+   "kicker": "الخطر",
+   "kicker_en": "The risk",
+   "title": "الخطّاف السيئ أسوأ من لا خطّاف",
+   "title_en": "A bad hook is worse than none",
+   "items": [
+    "يُطلق في الوقت الخطأ أو يلقى سجل بناء في السياق",
+    "أو يمنع شيئًا غير ضار",
+    "أو يمرّر الخطير في صمت"
+   ],
+   "narration": "الخطّاف السيئ أسوأ من عدم وجود خطّاف. فهو يُطلق في الوقت الخطأ، أو يُلقي سجل بناء في السياق، أو يمنع شيئًا غير ضار، أو يمرّر الشيء الخطير في صمت. ولأن الخطّافات تعمل تلقائيًا لا يلاحظ أحد حتى يقع الضرر.",
+   "reveal_at": "auto",
+   "duration": 19.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-writing-good-hooks-p02",
+   "kicker": "النطاق",
+   "kicker_en": "Scope",
+   "title": "نطاق ضيّق ومخرَج قابل للعمل",
+   "title_en": "Narrow scope, actionable output",
+   "items": [
+    "فشل التحقّق أقل فائدة من الفشل المسمّى",
+    "وتجنّب إلقاء سجل بناء كامل في كل متابعة",
+    "ولا تفترض أن خطّافات عدة تعمل بالترتيب"
+   ],
+   "narration": "أبقِ النطاق ضيّقًا والمخرَج قابلًا للعمل: جملة أن فشل التحقّق أقل فائدة من جملة تسمّي الاختبار الفاشل وتعطي الأمر وأول إخفاق ذي صلة. وتجنّب إلقاء سجل بناء كامل في كل متابعة. ولا تفترض أن خطّافات عدة تشكّل خطّ معالجة متسلسلًا، فكل الخطّافات المطابقة لحدث واحد تعمل بالتوازي بلا ترتيب مضمون، وحين يهمّ الترتيب فضع التسلسل في سكربت واحد.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-writing-good-hooks-p03",
+   "kicker": "الفشل",
+   "kicker_en": "Failure",
+   "title": "اختر سلوك الفشل عن قصد",
+   "title_en": "Choose the failure behaviour",
+   "items": [
+    "إشعار فاشل لا ينبغي أن يوقف العمل",
+    "وحارس أمني فاشل ينبغي أن يوقفه",
+    "والانهيار غير المعالَج يمرّر الإجراء"
+   ],
+   "narration": "اختر سلوك الفشل عن قصد: إشعار سطح مكتب فاشل ينبغي أن لا يوقف العمل، وحارس أمني فاشل الأرجح أن يوقفه. ويُخفق الحارس مغلقًا حين يلتقط أخطاءه بنفسه ويخرج برمز الحجب عن قصد، لأن الانهيار غير المعالَج يخرج برمز آخر يمرّر الإجراء. وخطّط للمهلات والمخرَج المشوّه والملفات المفقودة، لا للمسار السعيد وحده.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "section",
+   "id": "kinney-ai-development-setup-writing-good-hooks-p04",
+   "kicker": "الضمان",
+   "kicker_en": "The guarantee",
+   "title": "أربع خصائص لا واحدة",
+   "title_en": "Four properties, not one",
+   "items": [
+    "أن يُستدعى الخطّاف",
+    "وأن يكون قراره حتميًّا وأثره آمنًا للتكرار",
+    "وأن يكون تشغيله قابلًا للإعادة"
+   ],
+   "narration": "لا تخلط بين يعمل ويضمن، فهذه أربع خصائص منفصلة: أن يُستدعى الخطّاف، وأن يكون قراره حتميًّا بالمدخل نفسه، وأن يكون أثره آمنًا للتكرار، وأن يكون تشغيله قابلًا للإعادة بحفظ نسخة السياسة والمدخلات. ولا تدّعِ إلا ما أثبتّه. واكتب القرار كدالة خالصة، فالساعة والشبكة والفرع القابل للتغيير متغيّرات بيئة مخفية سجّلها أو أزلها.",
+   "reveal_at": "auto",
+   "duration": 25.1
+  },
+  {
+   "template": "closing",
+   "id": "kinney-ai-development-setup-writing-good-hooks-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الخطّافات عمليًا",
+   "title_en": "Hooks in Practice",
+   "title_px": 88,
+   "byline": "القسم التالي · الخطّافات عمليًا",
+   "url": "/book/kinney/ai-development-setup/hooks-in-practice/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي هذه القواعد مطبَّقة على حالات حقيقية: الخطّافات عمليًا.",
+   "reveal_at": "auto",
+   "duration": 7.3
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "id": "kinney/tailwind--before-and-after-pseudo-selectors",
+ "book": "kinney",
+ "title": "Before & After Pseudo-Selectors (المحدِّدات الزائفة before وafter)",
+ "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+ "head_right": "Before & After Pseudo-Selectors",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/tailwind--before-and-after-pseudo-selectors.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-tailwind-before-and-after-pseudo-selectors-p01",
+   "kicker": "البادئة",
+   "kicker_en": "The prefix",
+   "title": "عنصر زائف بأداة",
+   "title_en": "A pseudo-element from a utility",
+   "code": "<div class=\"before:block before:h-px before:bg-gray-300 before:content-['']\">\n  Decorated text\n</div>",
+   "code_caption": "بادئة قبل كل أداة",
+   "narration": "الاستخدام الأساسي أن تُضاف البادئة إلى أي أداة لتنسيق العنصر الزائف قبل المحتوى أو بعده. فالسطر ينشئ خطًّا رقيقًا قبل النصّ. والقاعدة أن تُكتب البادئة مع كل أداة لا مرة واحدة، لأنها جزء من اسم الأداة لا غلاف حولها. والمحتوى الفارغ يُضاف تلقائيًا عند استخدام هذه الصيغ. وهذا يوفّر سطرًا في كل مرة. والتفصيل الصغير يمنع عنصرًا لا يظهر.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-before-and-after-pseudo-selectors-p02",
+   "kicker": "المحتوى",
+   "kicker_en": "Content",
+   "title": "نصّ يُدرج",
+   "title_en": "Text inserted",
+   "code": "<span class=\"before:mr-2 before:content-['→']\">Next</span>\n<span class=\"after:text-red-500 after:content-['*']\">Required</span>",
+   "code_caption": "نصّ داخل أقواس مربّعة",
+   "narration": "المحتوى يُضبط بأداة تأخذ النصّ بين أقواس مربّعة، فيُدرج سهم قبل الكلمة أو نجمة حمراء بعدها. والقاعدة أن يُكتب النصّ داخل الأقواس بلا مسافات، لأن المسافة تُفسد الصنف. والاقتباس داخل الأقواس جزء من الصيغة. والنتيجة زخرفة أو علامة دلالية بلا عنصر إضافي في الشجرة. وهذا يقلّل ما يجب أن يُدار. والعلامة هنا تحمل معنى لا زينة.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-before-and-after-pseudo-selectors-p03",
+   "kicker": "الحالات",
+   "kicker_en": "The edges",
+   "title": "مسافة وشرطة وخاصية",
+   "title_en": "A space, an underscore, an attribute",
+   "code": "<div class=\"before:content-['Hello_world']\"></div>\n<div class=\"before:content-['snake\\_case']\"></div>\n<div data-label=\"Status\" class=\"before:content-[attr(data-label)]\">...</div>",
+   "code_caption": "ثلاث حالات تُكتب بطرق مختلفة",
+   "narration": "ثلاث حالات تُكتب بطرق مختلفة: الشرطة السفلية تتحوّل إلى مسافة، فإن أردت شرطة سفلية حرفية هرّبتها بشرطة مائلة عكسية، ويمكن أخذ النصّ من خاصية في العنصر بدل كتابته. والقاعدة أن تُعرف هذه الحالات قبل أن تحتاجها، لأن ما يظهر خطأً يُبحث عنه طويلًا. والخاصية تفيد حين يأتي النصّ من البيانات. والمتغيّر يفيد حين يأتي من الأنماط. والاختيار يتبع المصدر.",
+   "reveal_at": "auto",
+   "duration": 28.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-tailwind-before-and-after-pseudo-selectors-p04",
+   "kicker": "الحدّ",
+   "kicker_en": "The limit",
+   "title": "للزخرفة لا للمحتوى",
+   "title_en": "Decoration, not content",
+   "items": [
+    "ما يُدرج لا يُقرأ بقارئ الشاشة",
+    "ولا يُبحث عنه في الصفحة",
+    "فالمعنى الحقيقي يبقى في العنصر"
+   ],
+   "narration": "ما يُدرج بهذه الطريقة للزخرفة والعلامات البصرية، لا للمحتوى الذي يحتاج قراءة أو بحثًا، لأن قارئ الشاشة لا يعتمد عليه ولا يظهر في نتائج البحث. والقاعدة أن يبقى النصّ المهمّ في العنصر نفسه، وأن يُستخدم العنصر الزائف للزينة وحدها. والعلامة الدلالية كالنجمة تحتاج نصًّا موازيًا. وهذا يمنع معلومة مفقودة. والتمييز بين الزينة والمحتوى قرار تصميم.",
+   "reveal_at": "auto",
+   "duration": 26.4
+  },
+  {
+   "template": "closing",
+   "id": "kinney-tailwind-before-and-after-pseudo-selectors-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "بناء بطاقة كشف بالعنصر details",
+   "title_en": "Building a Details Disclosure Card",
+   "title_px": 88,
+   "byline": "القسم التالي · بناء بطاقة كشف بالعنصر details",
+   "url": "/book/kinney/tailwind/building-details-disclosure/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي بناء بطاقة كشف بالعنصر details: بناء بطاقة كشف بالعنصر details.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "id": "kinney/figma--publishing-figma-libraries",
+ "book": "kinney",
+ "title": "Publishing Libraries (نشر المكتبات)",
+ "head_left": "Figma for Developers (Figma للمطوّرين)",
+ "head_right": "Publishing Libraries",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/figma--publishing-figma-libraries.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-figma-publishing-figma-libraries-p01",
+   "kicker": "النشر",
+   "kicker_en": "Publishing",
+   "title": "من شريط الأدوات إلى مؤسستك",
+   "title_en": "From the toolbar to your organisation",
+   "items": [
+    "أنشأت الرموز والمتغيّرات والمكوّنات",
+    "والآن تنشرها لتُستخدم في كل مكان",
+    "فالنشر هو ما يجعلها مكتبة"
+   ],
+   "narration": "بعد أن تنتهي من الرموز والمتغيّرات والمكوّنات يأتي النشر: تصدر المكتبة من وسط شريط الأدوات لتُستخدم في كل أنحاء مؤسستك. وقبل النشر لا شيء من هذا مشترك: الملف يحمل تصميمك، لكن الفرق الأخرى لا تقرأ منه. والنشر هو اللحظة التي يتحول فيها عملك من ملف إلى مرجع.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-publishing-figma-libraries-p02",
+   "kicker": "الانتقاء",
+   "kicker_en": "Selection",
+   "title": "ما تنشره وما تخفيه",
+   "title_en": "What you publish and what you hide",
+   "items": [
+    "تختار المكوّنات التي تريد نشرها",
+    "فمكوناتك الأساسية قد لا تُنشر",
+    "والإخفاء عند النشر يتركها خارج القائمة"
+   ],
+   "narration": "من قائمة النشر تختار المكوّنات التي تريد نشرها. فمثلًا قد لا ترغب في نشر مكوّناتك الأساسية أو رموزك الأولية التي بُنيت عليها. والإخفاء عند النشر يتركها خارج القائمة بلا حذف. وهذا الاختيار قرار معماري لا شكلي: ما تنشره يصير عقدًا مع الفرق، وما تخفيه يبقى حرًّا في التغيير.",
+   "reveal_at": "auto",
+   "duration": 23.4
+  },
+  {
+   "template": "section",
+   "id": "kinney-figma-publishing-figma-libraries-p03",
+   "kicker": "الاستخدام",
+   "kicker_en": "Using",
+   "title": "مستهلك يقرأ من المكتبة",
+   "title_en": "A consumer reads from the library",
+   "items": [
+    "تستخدم المكتبة من ملفات أخرى",
+    "وتتلقى تحديثاتها",
+    "وتقرّر متى تقبل التغيير"
+   ],
+   "narration": "بعد النشر تستخدم المكتبة من ملفات أخرى، فتظهر مكوّناتها وأنماطها لمن يشير إليها. وبصفتك مستهلكًا تتلقى تحديثات المكتبة وتقرّر متى تقبلها، لأن قبول تحديث قد يغيّر تصميمك دون أن تلمسه. وهذه العلاقة بين مالك المكتبة ومستهلكها هي ما يحتاج اتفاقًا: من يملك التغيير، ومن يُخبر عند وقوعه.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "closing",
+   "id": "kinney-figma-publishing-figma-libraries-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المُبدّلات وأوضاع المتغيّرات للنص المتجاوب",
+   "title_en": "Variants and Variable Modes for Responsive Text",
+   "title_px": 88,
+   "byline": "القسم التالي · المُبدّلات وأوضاع المتغيّرات للنص المتجاوب",
+   "url": "/book/kinney/figma/variables-variants-responsive-text/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للنص المتجاوب عبر المُبدّلات وأوضاع المتغيّرات، انتقل إلى المُبدّلات وأوضاع المتغيّرات للنص المتجاوب.",
+   "reveal_at": "auto",
+   "duration": 8.2
+  }
+ ]
+}

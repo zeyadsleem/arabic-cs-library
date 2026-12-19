@@ -1,0 +1,97 @@
+{
+ "id": "kinney/testing--asymmetric-matchers",
+ "book": "kinney",
+ "title": "Asymmetric Matchers (المطابقات غير المتماثلة)",
+ "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+ "head_right": "Asymmetric Matchers",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/testing--asymmetric-matchers.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-testing-asymmetric-matchers-p01",
+   "kicker": "الرأي",
+   "kicker_en": "The view",
+   "title": "اختبار يزعج أكثر مما ينفع",
+   "title_en": "A test that annoys more than it helps",
+   "items": [
+    "الاختبارات تمنح الثقة للتغيير",
+    "والاختبار المزعج يُحذف",
+    "فالأداة يجب أن تقلّل الضجيج"
+   ],
+   "narration": "رأيان يفسّران هذا الدرس: الاختبارات موجودة لتمنحنا الثقة بأننا نستطيع تغيير قاعدة الشيفرة دون كسر شيء عن غير قصد؛ والاختبارات التي تكون أكثر إزعاجًا مما هي مفيدة ستؤدي بالفريق إلى حذفها والتخلّي عن الاختبار. فالأداة الجيدة تقلّل الضجيج لا تزيده، وهذا ما تفعله المطابقات غير المتماثلة.",
+   "reveal_at": "auto",
+   "duration": 22.5
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-asymmetric-matchers-p02",
+   "kicker": "المثال",
+   "kicker_en": "The example",
+   "title": "معرّف لا يمكن توقّعه",
+   "title_en": "An id you cannot predict",
+   "code": "export class Person {\n  constructor(firstName, lastName) {\n    this.id = 'person-' + id();\n    this.firstName = firstName;\n    this.lastName = lastName;\n  }\n}",
+   "code_caption": "معرّف مولَّد في الباني",
+   "narration": "الصنف ينشئ معرّفًا مولَّدًا عند كل بناء، وهو فريد بطبيعته. وهذا هو مصدر المشكلة: أي اختبار يقارن الكائن كاملًا بقيمة ثابتة سيفشل، لأن المعرّف يتغيّر في كل تشغيل. والقاعدة أن تعرف ما يمكن توقّعه وما لا يمكن، فالمقارنة الحرفية على قيمة عشوائية اختبار يفشل دائمًا بلا سبب.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-asymmetric-matchers-p03",
+   "kicker": "الفشل",
+   "kicker_en": "The failure",
+   "title": "اختبار حسن النية يفشل",
+   "title_en": "A well-meaning test fails",
+   "code": "// expects a fixed object\nexpect(person).toEqual({ id: 'person-...', firstName: 'Grace', lastName: 'Hopper' });\n// fails: the id is generated each time",
+   "code_caption": "مقارنة كاملة بقيمة ثابتة",
+   "narration": "الاختبار حسن النية يفشل لأنه يقارن الكائن كاملًا بقيمة ثابتة، والمعرّف لا يطابقها. والفشل هنا صحيح تقنيًا وخاطئ عمليًا: الشيفرة تعمل، والاختبار يقيس شيئًا لا يهمّ. ومن هنا يأتي الإزعاج الذي يجعل الفرق تحذف الاختبار. والعلاج أن يفحص الاختبار ما يهمّ ويترك ما يتغيّر بحق.",
+   "reveal_at": "auto",
+   "duration": 22.1
+  },
+  {
+   "template": "section",
+   "id": "kinney-testing-asymmetric-matchers-p04",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "طابق ما تعرفه",
+   "title_en": "Match what you know",
+   "code": "// assert the parts that matter\nexpect(person).toMatchObject({\n  firstName: 'Grace',\n  lastName: 'Hopper',\n  id: expect.stringMatching(/^person-/),\n});",
+   "code_caption": "حقول محدّدة ونمط للمعرّف",
+   "narration": "الحل أن تطابق ما تعرفه: الحقول الثابتة بقيمها، والمعرّف بنمط يصف شكله لا قيمته. فتصير الثقة حقيقية: الاختبار يفشل إن تغيّر ما يهمّ، ويمرّ إن تغيّر ما لا يهمّ. والقاعدة أن تكون المطابقة على مستوى ما تعرفه فعلًا، لا على الكائن كاملًا حين يحمل قيمة لا تعرفها. وهذا هو معنى غير المتماثل: يطابق وصفًا لا قيمة.",
+   "reveal_at": "auto",
+   "duration": 26.8
+  },
+  {
+   "template": "closing",
+   "id": "kinney-testing-asymmetric-matchers-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تمرين",
+   "title_en": "Exercise",
+   "title_px": 88,
+   "byline": "المطابقات غير المتماثلة · تمرين",
+   "url": "/book/kinney/testing/asymmetric-matchers-exercise/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي تمرين على المطابقات غير المتماثلة: تمرين.",
+   "reveal_at": "auto",
+   "duration": 6.4
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "kinney/storybook--callout-component-exercise",
+ "book": "kinney",
+ "title": "Implementing a Callout Component (تنفيذ مكوّن Callout)",
+ "head_left": "Building Design Systems in Storybook (بناء أنظمة التصميم في Storybook)",
+ "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/storybook--callout-component-exercise.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-storybook--callout-component-exercise-p01",
+   "kicker": "التمرين",
+   "kicker_en": "The exercise",
+   "title": "ابنِ مكوّن التنبيه",
+   "title_en": "Build the callout",
+   "items": [
+    "تصميم جاهز في الرابط",
+    "وخمس حالات لونية",
+    "وأيقونة اختيارية"
+   ],
+   "narration": "التمرين أن تبني مكوّن تنبيه من التصميم المرفق: صندوق فيه عنوان ونص، بخمس حالات لونية على الأقل، ولكل حالة خلفية وحد ولون نص. وإن أردت تجاهل الأيقونات الآن فذلك مقبول، فاللون هو ما نتدرب عليه.",
+   "duration": 17.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--callout-component-exercise-p02",
+   "kicker": "الألوان",
+   "kicker_en": "The colors",
+   "title": "دور لكل حالة",
+   "title_en": "A role per state",
+   "items": [
+    "خلفية وحد ونص",
+    "لكل حالة لونية",
+    "وقيمتان للفاتح والداكن"
+   ],
+   "narration": "خذ الألوان من السمة لا من ذوقك: لكل حالة خلفية وحد ولون نص، وقيمتان للفاتح والداكن. ولاحظ أن الحد لا يتغيّر كثيرًا بين الوضعين، فما يحمل التمييز هو الخلفية والنص، وهذا ما يجعل الحالات تُقرأ بسرعة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--callout-component-exercise-p03",
+   "kicker": "التذوّق",
+   "kicker_en": "The taste",
+   "title": "الشكل الصغير",
+   "title_en": "The small details",
+   "items": [
+    "خط النظام بوزن شبه عريض للعنوان",
+    "وزوايا مستديرة",
+    "وظل خفيف يفصلها عن الصفحة"
+   ],
+   "narration": "ملاحظات التذوّق قليلة: الخط خط النظام الأساسي، وعنوان التنبيه بوزن شبه عريض، والزوايا مستديرة بصنف واحد في Tailwind، وظل خفيف يفصل الصندوق عن الصفحة. هذه التفاصيل هي الفرق بين تنبيه يبدو مكوّنًا وتنبيه يبدو فقرة ملوّنة.",
+   "duration": 18.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-storybook--callout-component-exercise-p04",
+   "kicker": "البداية",
+   "kicker_en": "The start",
+   "title": "شيفرة تنطلق منها",
+   "title_en": "Starter code",
+   "items": [
+    "تعريف متغيّرات بأصناف أساسية",
+    "وقصة بسيطة",
+    "ثم أضف الحالات"
+   ],
+   "narration": "الشيفرة الابتدائية تعطيك هيكلًا: تعريف متغيّرات بأصناف الحشو والحد والزوايا والظل، ومكوّن يطبع العنوان والنص، وقصة تعرضه بحالة افتراضية. مهمتك أن تضيف الحالات إلى التعريف وتشتقّ النوع منها، كما فعلنا في الدرس السابق.",
+   "duration": 16.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-storybook--callout-component-exercise-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دوال التشغيل",
+   "title_en": "Play Functions",
+   "title_px": 88,
+   "byline": "القسم التالي · دوال التشغيل",
+   "url": "/book/kinney/storybook/play-functions/",
+   "note": "Building Design Systems in Storybook — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى دوال التشغيل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

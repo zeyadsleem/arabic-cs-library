@@ -1,0 +1,97 @@
+{
+ "id": "kinney/full-stack-typescript--express-zod-params",
+ "book": "kinney",
+ "title": "Adding Zod Schemas to Path Parameters (إضافة مخططات Zod إلى معاملات المسار)",
+ "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+ "head_right": "Adding Zod Schemas to Path Parameters",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/full-stack-typescript--express-zod-params.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line and every code card is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-express-zod-params-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "نصّ تقنيًّا ورقم فعلًا",
+   "title_en": "A string technically, a number really",
+   "code": "const TaskSchema = z.object({\n  id: z.coerce.number().int(),\n  title: z.string(),\n  description: z.string().optional(),\n  completed: z.coerce.boolean(),\n});\n\nconst TaskParamsSchema = TaskSchema.pick({ id: true });",
+   "code_caption": "تحويل قسري لمعامل المسار",
+   "narration": "معاملات المسار ومعاملات البحث سلاسل نصية من الناحية التقنية، لكنك تعلم أنها ينبغي أن تكون أرقامًا أو قيمًا منطقية. والتحويل القسري في المخطط يحلّ الفرق: يُحوَّل النص إلى رقم صحيح أو إلى قيمة منطقية قبل التحقق. فتحصل على نوع صحيح في الشيفرة بلا تحويل يدوي في كل معالج، وتُرفض القيمة غير الصالحة عند الحدّ.",
+   "reveal_at": "auto",
+   "duration": 26.0
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-express-zod-params-p02",
+   "kicker": "الاشتقاق",
+   "kicker_en": "Deriving",
+   "title": "خذ ما تحتاجه من المخطط",
+   "title_en": "Take only what you need from the schema",
+   "items": [
+    "اشتقّ مخطط المعاملات من مخطط المهمة",
+    "واحتفظ بالمعرّف وحده",
+    "فلا يتكرّر التعريف"
+   ],
+   "narration": "بدل أن تكتب مخططًا جديدًا لمعاملات المسار، تشتقّه من مخطط المهمة وتحتفظ بالمعرّف وحده. فالتعريف يبقى واحدًا، وإن تغيّر شكل المعرّف تغيّر المخططان معًا. والاستخدام مباشر: تمرّر معاملات الطلب على المخطط وتحصل على المعرّف مفحوصًا. والاشتقاق هنا يمنع أن يختلف تعريفان للشيء نفسه.",
+   "reveal_at": "auto",
+   "duration": 21.2
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-express-zod-params-p03",
+   "kicker": "الاستعلام",
+   "kicker_en": "Query",
+   "title": "الفكرة نفسها في البحث",
+   "title_en": "The same idea in the query",
+   "code": "const TaskQuerySchema = z.object({\n  completed: z.coerce.boolean().optional(),\n});\n\n// or derive it:\nconst TaskQuerySchema2 = TaskSchema.pick({ completed: true }).partial();",
+   "code_caption": "قيمة منطقية اختيارية من الاستعلام",
+   "narration": "معاملات البحث تعمل بالفكرة نفسها: قيمة منطقية اختيارية تُحوَّل قسريًا، أو اشتقاق من مخطط المهمة مع جعل الحقول اختيارية. والاختيارية هنا ضرورية لأن المستعلم قد لا يمرّر شيئًا، والمخطط الذي يطلبها دائمًا يرفض الطلب السليم. فتحصل على استعلامات منطقية: إما غياب الحقل، وإما قيمة صحيحة، ولا ثالث.",
+   "reveal_at": "auto",
+   "duration": 22.9
+  },
+  {
+   "template": "section",
+   "id": "kinney-full-stack-typescript-express-zod-params-p04",
+   "kicker": "الخطوة",
+   "kicker_en": "Next",
+   "title": "الوسيط بعد المخطط",
+   "title_en": "The middleware after the schema",
+   "code": "// next: a middleware that validates with the schema\nconst { id } = TaskParamsSchema.parse(req.params);",
+   "code_caption": "المخطط جاهز ويبقى الوسيط",
+   "narration": "بعد أن تصير المخططات جاهزة تبقى الخطوة العملية: وسيط يتحقق بها قبل المعالج، فلا تتكرّر أسطر التحقق في كل مسار. وبهذا يصير التحقق طبقة واحدة في خط الأنابيب لا جملة في كل دالة. وهذا هو الانتقال من مخطط صحيح إلى تطبيق يحترمه: المخطط وحده لا يفحص شيئًا إن لم يستدعِه أحد.",
+   "reveal_at": "auto",
+   "duration": 24.7
+  },
+  {
+   "template": "closing",
+   "id": "kinney-full-stack-typescript-express-zod-params-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحقق من معاملات الاستعلام والمسار",
+   "title_en": "Validating Query and Path Parameters",
+   "title_px": 88,
+   "byline": "القسم التالي · التحقق من معاملات الاستعلام والمسار",
+   "url": "/book/kinney/full-stack-typescript/validating-query-and-path-parameters/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "للتفصيل في التحقق من معاملات الاستعلام والمسار، انتقل إلى التحقق من معاملات الاستعلام والمسار.",
+   "reveal_at": "auto",
+   "duration": 8.6
+  }
+ ]
+}
