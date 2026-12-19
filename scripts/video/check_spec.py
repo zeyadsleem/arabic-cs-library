@@ -919,13 +919,21 @@ def main(argv=None):
     # A baseline row whose finding is gone is STALE: the list is the backlog and it
     # shrinks with the fix, in the same commit. Only rows whose spec this run judged are
     # judged stale, so a worker checking one spec does not get the whole file.
+    # Only a run that judged bylines can call a baseline row stale, or call the baseline
+    # unreadable a problem. A run without --bylines never computes the findings, so every
+    # row would read as gone: `check_spec.py --no-heads video/specs` reported 31 STALE ROW
+    # problems and exited 1 over a tree where nothing was wrong, which is the same class as
+    # a gate that reads green without judging - a gate that reads red without judging.
+    bylines_judged = bool(args.bylines or args.closings
+                          or getattr(args, "bylines_exact", False))
     judged_paths = {repo_path(path) for path in processed}
-    byline_stale = stale_baseline_rows(byline_baseline, judged_paths, byline_baseline_seen)
+    byline_stale = (stale_baseline_rows(byline_baseline, judged_paths, byline_baseline_seen)
+                    if bylines_judged else [])
     for spec_path, finding in byline_stale:
         problems.setdefault(spec_path, []).append(
             f"STALE ROW in {BYLINE_BASELINE} - this byline finding is gone, so delete its "
             f"line: {finding}")
-    for row in byline_baseline_bad:
+    for row in (byline_baseline_bad if bylines_judged else []):
         problems.setdefault(BYLINE_BASELINE, []).append(row)
 
     if args.write_byline_baseline:
