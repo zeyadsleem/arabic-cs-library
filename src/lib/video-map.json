@@ -1925,6 +1925,26 @@
       "sha256": "3fb82bbc0a7300a4e1ea6271ee544edbc83576dacef7249b9c70e5635c97a4d5",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_data_structure/index/": {
+      "label": "الفصل الثالث · بنى البيانات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_data_structure--index.mp4",
+      "poster": "/media/hello-algo/chapter_data_structure--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_data_structure--index.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3137200,
+      "sha256": "e9e0df8693e32df0f62c729fd3f643d3995336cf35c3853e7d1d314e5baedaa5",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_data_structure/basic_data_types/": {
+      "label": "الفصل الثالث · أنواع البيانات الأساسية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_data_structure--basic_data_types.mp4",
+      "poster": "/media/hello-algo/chapter_data_structure--basic_data_types-poster.jpg",
+      "captions": "/media/hello-algo/chapter_data_structure--basic_data_types.ar.vtt",
+      "duration": "2:28",
+      "bytes": 3259582,
+      "sha256": "fd5569aaf6805871a3f3f353200c2877e66ae6034116d90bbf8226e7379d4fcd",
+      "added": "2026-12-19"
+    },
     "/book/hono/agents/index/": {
       "label": "الفيديو الثامن · Hono لوكلاء البرمجة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--agents--index-v2.mp4",
