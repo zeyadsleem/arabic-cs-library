@@ -58,18 +58,22 @@ worse than the thing it was guarding against.
 
 ## A committed queue is regenerated in the same commit
 
-Two files in this directory are generated from the tree and committed so a person can
+Three files in this directory are generated from the tree and committed so a person can
 read the work instead of rediscovering it:
 
   video/spec-duration-report.tsv   specs whose declared durations miss their film
   video/licence-credit-queue.tsv   cards whose credit the register does not cover
+  video/licences.tsv               the register's two counted columns, specs and closing_cards
 
-Each has a writer with a staleness mode:
+Each has a writer with a staleness mode (the register's writer rewrites only its two counted
+columns and leaves every column a person wrote byte for byte as it was):
 
   python3 scripts/video/report_spec_durations.py            # write
   python3 scripts/video/report_spec_durations.py --check    # exit 1 when stale
   python3 scripts/video/report_licence_credits.py           # write
   python3 scripts/video/report_licence_credits.py --check   # exit 1 when stale
+  python3 scripts/check-licences-table.py --write-derived   # rewrite the two counted columns
+  python3 scripts/check-licences-table.py                   # exit 1 when a row disagrees
 
 The mechanism is the chain, not memory: `pnpm content` runs `content:queues` before
 the gates, which rebuilds both files and then asserts with `--check` that the rebuild
@@ -82,6 +86,13 @@ changed: whoever commits a spec, a card, a register row or a video-map row
 regenerates the queue it feeds in the same commit. The map row belongs in that list
 because wiring a film gives a spec something to be measured against - three rows in
 the duration queue arrived from one four-film wiring commit in which no spec changed.
+
+The register's counted columns are in this list because they are derived facts and nothing
+about them is a judgement: a row cannot be right about how many specs a book has in any way the
+tree does not settle. Left to hand edits they drifted far - at 19 Dec 2026 fifteen rows disagreed
+with the tree, kinney by 669 specs, and the gate that would have said so existed while nothing ran
+it. So the chain runs the write and then the check, and the table cannot be stale at a commit that
+ran the chain.
 
 Why it took three passes to get right: these files went stale inside a push three
 times in one evening, once because a spec commit was not followed by a regeneration,
