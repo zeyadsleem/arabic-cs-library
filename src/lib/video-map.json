@@ -5393,6 +5393,16 @@
       "sha256": "84ed79d1d9808ba3b1f2ac94043d0b0fca4aa1325129a71b7e1523e3f0f7c71f",
       "added": "2026-12-19"
     },
+    "/book/sicp/c4-metalinguistic-abstraction/4-4/": {
+      "label": "القسم 4.4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c4-metalinguistic-abstraction--4-4.mp4",
+      "poster": "/media/sicp/c4-metalinguistic-abstraction--4-4-poster.jpg",
+      "captions": "/media/sicp/c4-metalinguistic-abstraction--4-4.ar.vtt",
+      "duration": "4:04",
+      "bytes": 5438568,
+      "sha256": "3fb9e332a618f56cfb06cf6160ffaa19a1eadd9c2dfa50bcf4c710383be2a609",
+      "added": "2026-12-19"
+    },
     "/book/sicp/c5-computing-with-register-machines/5-2/": {
       "label": "محاكي آلة مسجّلات",
       "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c5-computing-with-register-machines--5-2.mp4",
