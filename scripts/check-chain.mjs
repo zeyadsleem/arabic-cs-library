@@ -56,10 +56,29 @@ for (const line of out.split('\n')) {
   if (m) notRun.push({ gate: m[1], why: (m[2] || '').trim() });
 }
 
-const failed = status !== 0;
+// A log passed in with --log carries the exit of each command as "exit=N" lines;
+// read them so a failing gate in a captured log is a failure here too, rather than
+// a pass this script never judged.
+const logFailures = [];
+if (logPath) {
+  let current = null;
+  for (const line of out.split('\n')) {
+    const head = line.match(/^### (.+)$/);
+    if (head) current = head[1];
+    const exit = line.match(/^exit=(\d+)$/);
+    if (exit && Number(exit[1]) !== 0 && current) logFailures.push(current);
+  }
+}
+
+const failed = status !== 0 || logFailures.length > 0;
 if (failed) {
   console.log('');
-  console.log('chain: FAIL - the chain exited ' + status + ', so nothing here is green');
+  if (logFailures.length) {
+    console.log('chain: FAIL - ' + logFailures.length + ' gate(s) exited non-zero in this log:');
+    for (const cmd of logFailures) console.log('  FAILED: ' + cmd);
+  } else {
+    console.log('chain: FAIL - the chain exited ' + status + ', so nothing here is green');
+  }
 } else if (notRun.length) {
   console.log('');
   console.log('chain: PASS EXCEPT ' + notRun.length + ' gate(s) that did NOT RUN here - this is not a green tree:');
