@@ -1,7 +1,7 @@
 spec	page	film_seconds	scenes	scenes_with_duration	declared_seconds	gap_seconds	tolerance_seconds
 hello-algo/chapter_computational_complexity--performance_evaluation.json	content/hello-algo/chapter_computational_complexity--performance_evaluation.md	190.00	10	10	318.00	+128.00	2.50
 sql-mystery/walkthrough.json	content/sql-mystery/walkthrough--index.md	156.00	9	9	268.00	+112.00	2.25
-hello-algo/chapter_hello_algo.json	content/hello-algo/chapter_hello_algo--index.md	187.00	9	9	284.00	+97.00	2.25
+hello-algo/chapter_hello_algo--index.json	content/hello-algo/chapter_hello_algo--index.md	187.00	9	9	284.00	+97.00	2.25
 backend-first-principles/scaling.json	content/backend-first-principles/scaling--index.md	127.00	11	11	220.00	+93.00	2.75
 hello-algo/chapter_preface--about_the_book.json	content/hello-algo/chapter_preface--about_the_book.md	189.00	9	9	276.00	+87.00	2.25
 backend-first-principles/security.json	content/backend-first-principles/security--index.md	118.00	10	10	198.00	+80.00	2.50
@@ -69,6 +69,7 @@ ostep/vm-beyondphys.json	content/ostep/vm-beyondphys--index.md	172.00	9	9	143.50
 mathematics-for-cs/2-3-factoring-into-primes.json	content/mathematics-for-cs/ch02-well-ordering--sec-factoring-into-primes.md	68.00	5	5	96.00	+28.00	1.25
 mathematics-for-cs/ch07-recursive-data-types-4.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-properties-of-recursive-trees.md	204.00	13	13	176.00	-28.00	3.25
 mathematics-for-cs/ch15-cardinality-rules-2.json	content/mathematics-for-cs/ch15-cardinality-rules--sec-combinatorial-proofs.md	163.00	10	10	135.00	-28.00	2.50
+sicp/1-2-procedures.json	content/sicp/c1-building-abstractions-with-procedures--1-2.md	326.00	11	11	298.97	-27.03	2.75
 backend-first-principles/layers--request-context.json	content/backend-first-principles/layers--request-context.md	52.00	5	5	79.00	+27.00	1.25
 mathematics-for-cs/1-6-proving-iff.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-iff.md	91.00	6	6	118.00	+27.00	1.50
 open-data-structures/1-introduction.json	content/open-data-structures/1_Introduction--index.md	209.00	10	10	236.00	+27.00	2.50
