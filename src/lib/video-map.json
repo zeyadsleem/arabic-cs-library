@@ -5253,6 +5253,16 @@
       "added": "2026-12-12",
       "appended": "2026-12-14"
     },
+    "/book/sicp/c1-building-abstractions-with-procedures/1-2/": {
+      "label": "القسم 1.2",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c1-building-abstractions-with-procedures--1-2.mp4",
+      "poster": "/media/sicp/c1-building-abstractions-with-procedures--1-2-poster.jpg",
+      "captions": "/media/sicp/c1-building-abstractions-with-procedures--1-2.ar.vtt",
+      "duration": "5:26",
+      "bytes": 7710508,
+      "sha256": "b9c12890a2c1148e63ecc0fe5df9da4159c5d3c5dfb2e4932455d51b11080769",
+      "added": "2026-12-19"
+    },
     "/book/sicp/c2-building-abstractions-with-data/2-2/": {
       "label": "البيانات الهرميّة وخاصّيّة الإغلاق",
       "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c2-building-abstractions-with-data--2-2.mp4",
