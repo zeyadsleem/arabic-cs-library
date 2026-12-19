@@ -228,3 +228,42 @@ class RetimePassesInOneRun(unittest.TestCase):
     def test_a_missing_file_falls_back_to_the_object_in_hand(self):
         spec = {"scenes": [{"id": "a", "duration": 3}]}
         self.assertIs(spec, build.reload_spec("/nonexistent/spec.json", spec))
+
+
+class APublishedSpecIsNeverRewritten(unittest.TestCase):
+    """A retime must refuse to write back before it writes, not report afterwards.
+
+    The guard that reported a delivered film disagreeing with its spec ran after
+    the write-back, so --retime on a published film edited the spec it was meant
+    to leave alone and then complained. The refusal is the rule; the report was
+    only a description of the damage.
+    """
+
+    def spec(self, page="content/book/ch--x.md"):
+        return {"id": "book/x", "provenance": {"page": page}, "scenes": []}
+
+    def rows(self, name):
+        return {"/book/book/ch/x/": {"src": "https://archive.org/download/i/" + name}}
+
+    def test_a_page_with_a_film_refuses_and_names_it(self):
+        why = build.retime_refusal(self.spec(), rows=self.rows("book--ch--x.mp4"))
+        self.assertIn("already has a film", why)
+        self.assertIn("book--ch--x.mp4", why)
+        self.assertIn("--retime-published", why)
+
+    def test_a_versioned_delivery_still_counts_as_the_pages_film(self):
+        why = build.retime_refusal(self.spec(), rows=self.rows("book--ch--x-v2-lufs1.mp4"))
+        self.assertIn("already has a film", why)
+
+    def test_a_longer_page_name_is_not_this_page(self):
+        self.assertEqual(
+            build.retime_refusal(self.spec(), rows=self.rows("book--ch--xy.mp4")), "")
+
+    def test_an_unfilmed_page_may_write_back(self):
+        self.assertEqual(
+            build.retime_refusal(self.spec(), rows=self.rows("other--page.mp4")), "")
+
+    def test_the_flag_allows_a_recut_that_brings_its_own_audio(self):
+        self.assertEqual(
+            build.retime_refusal(self.spec(), allow_published=True,
+                                 rows=self.rows("book--ch--x.mp4")), "")

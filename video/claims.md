@@ -49,3 +49,20 @@ than from this table if they disagree.
 A re-cut of a card in a shared book goes to that page's offset owner, and the
 re-cut is delivered as the author's own tar, not folded into another author's
 work.
+
+## A poster that does not match its spec: two faults, not one
+
+`scripts/video/check_poster_follows_spec.py` reports both, and they are different
+work:
+
+- **a new spec on the branch.** The page already serves a film made earlier, so
+  the committed poster belongs to that film. The page is a **queue item**: the
+  poster is re-sampled when the page's own film is built, and nobody has made a
+  mistake.
+- **an edited spec whose poster was not re-drawn.** Someone moved the poster's
+  moment and left the old image in place. That is a **mistake**, and it ships a
+  thumbnail of a frame the film no longer shows.
+
+The gate says which of the two it found, in those words. Keep that distinction:
+it has already been re-argued once, and a queue item read as a mistake sends
+someone looking for an edit that never happened.

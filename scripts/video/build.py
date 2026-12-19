@@ -255,6 +255,55 @@ def reload_spec(spec_path, fallback):
         return fallback
 
 
+REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+VIDEO_MAP = os.path.join(REPO, "src", "lib", "video-map.json")
+
+
+def published_row(spec, rows=None):
+    """The map row for this spec's page, or None when the page has no film yet.
+
+    The row is found by the delivered name, because that is what the page serves:
+    the stem page_stem() derives, alone or behind a version suffix. A prefix match
+    on the stem would also answer for a longer page's name, so the suffix has to
+    be a version and not a word.
+    """
+    stem = page_stem(spec)
+    if not stem:
+        return None
+    if rows is None:
+        try:
+            with open(VIDEO_MAP, encoding="utf-8") as fh:
+                rows = json.load(fh).get("videos", {})
+        except (OSError, ValueError):
+            return None
+    for row in rows.values():
+        name = os.path.basename((row or {}).get("src") or "")
+        if name == stem + ".mp4" or name.startswith(stem + "-"):
+            return row
+    return None
+
+
+def retime_refusal(spec, allow_published=False, rows=None):
+    """Why this build must not write durations back, or "" when it may.
+
+    A published film's spec carries the numbers its audio was cut to, and the rule
+    is that those are never edited: the film's narration already says what it says.
+    A retime write-back edited them anyway, because the guard that reports the
+    disagreement runs after the write. Refusing before the write is the only form
+    of that rule that holds. A genuine re-cut that brings new audio passes
+    --retime-published and owns the change in its own commit.
+    """
+    if allow_published:
+        return ""
+    row = published_row(spec, rows)
+    if row is None:
+        return ""
+    name = os.path.basename((row or {}).get("src") or "") or "a film"
+    return (f"the page already has a film ({name}), and a published spec's declared "
+            f"durations are the ones its audio was cut to; --retime-published is the flag "
+            f"for a re-cut that brings new audio and owns the change")
+
+
 def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
     """Write each scene's measured duration back into the spec.
 
@@ -675,6 +724,9 @@ def main(argv=None):
                          "delivered name was hand-made without the book prefix")
     ap.add_argument("--no-write-durations", action="store_true",
                     help="do not write the measured scene durations back into the spec")
+    ap.add_argument("--retime-published", action="store_true", dest="retime_published",
+                    help="write durations back into the spec of a page that already has a "
+                         "film; for a re-cut that brings new audio and owns the change")
     ap.add_argument("--retime", action="store_true",
                     help="write back a duration that moves by more than 0.5s from the "
                          "declared one; without this the build refuses, because a big "
@@ -706,7 +758,10 @@ def main(argv=None):
     scene_list = spec["scenes"]
     durations, clips, has_audio, clip_durations = plan(spec, args.audio_dir)
     total = round(sum(durations), 3)
-    if has_audio and not args.no_write_durations:
+    refusal = retime_refusal(spec, getattr(args, "retime_published", False))
+    if has_audio and refusal:
+        print(f"{spec['id']}: durations not written back - {refusal}", flush=True)
+    if has_audio and not args.no_write_durations and not refusal:
         written = write_durations(spec, args.spec, durations, retime=args.retime)
         if written:
             print(f"spec: {written} scene duration(s) written back from the narration clips",
@@ -809,7 +864,7 @@ def main(argv=None):
         # so it is settled here rather than during the mux. A write-back after the
         # cards leave the spec different from the one they were drawn from, and the
         # mux answers that by rebuilding every card: the same cards, drawn twice.
-        if not args.no_write_durations and built:
+        if not args.no_write_durations and built and not refusal:
             poster_cfg = spec.get("poster") or {}
             poster_index = poster_cfg.get("scene", 0)
             if 0 <= poster_index < len(built):
