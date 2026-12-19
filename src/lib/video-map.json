@@ -4000,12 +4000,12 @@
     },
     "/book/ostep/cpu-intro/index/": {
       "label": "الفيديو الرابع · التجريد: العملية",
-      "src": "https://archive.org/download/arabic-cs-library-videos/ostep-cpu-intro-lufs1.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/ostep-cpu-intro-lufs1-v2.mp4",
       "poster": "/media/ostep/cpu-intro--index-poster.jpg",
       "captions": "/media/ostep/cpu-intro--index.ar.vtt",
-      "duration": "6:24",
-      "bytes": 8108625,
-      "sha256": "8869fac6294ab343b74e2cddd2cbc379ab1bc8a528ddc57e1c0fafe0784e49dc",
+      "duration": "6:25",
+      "bytes": 8163315,
+      "sha256": "1e19824105fd05690ad5db3d9640409ec32671831e09b7f5cbc665293a851b89",
       "added": "2026-12-12",
       "appended": "2026-12-14"
     },
