@@ -1,0 +1,19 @@
+{
+  "note": "counts the video report checks allow; a check that rises above one of them fails the run. Lower a number after fixing rows, raise one only in a commit that says why. Regenerate with --update-baseline.",
+  "checks": {
+    "card_titles": {
+      "differ": 97,
+      "unreadable": 12,
+      "multi_parenthetical": 81
+    },
+    "closing_forward": {
+      "backward": 6
+    },
+    "labels": {
+      "findings": 213
+    },
+    "archive_objects": {
+      "problems": 0
+    }
+  }
+}
