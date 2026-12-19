@@ -113,6 +113,7 @@ mathematics-for-cs/ch14-sums-asymptotics--index.json	content/mathematics-for-cs/
 ostep/dialogue-persistence.json	content/ostep/dialogue-persistence--index.md	149.00	8	8	131.00	-18.00	2.00
 ostep/threads-bugs.json	content/ostep/threads-bugs--index.md	150.00	8	8	132.00	-18.00	2.00
 hello-algo/chapter_array_and_linkedlist--summary.json	content/hello-algo/chapter_array_and_linkedlist--summary.md	152.00	5	5	134.77	-17.23	1.25
+hello-algo/chapter_data_structure--index.json	content/hello-algo/chapter_data_structure--index.md	139.00	5	5	121.87	-17.13	1.25
 backend-first-principles/rest-design--pagination-and-filtering.json	content/backend-first-principles/rest-design--pagination-and-filtering.md	58.00	5	5	75.00	+17.00	1.25
 backend-first-principles/serialization--formats.json	content/backend-first-principles/serialization--formats.md	62.00	5	5	79.00	+17.00	1.25
 mathematics-for-cs/4-2-sequences.json	content/mathematics-for-cs/ch04-math-data-types--sec-sequences.md	79.00	5	5	96.00	+17.00	1.25
@@ -136,6 +137,7 @@ mathematics-for-cs/3-4-algebra-of-propositions.json	content/mathematics-for-cs/c
 mathematics-for-cs/7-6-6-number-labels.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels.md	84.00	5	5	96.00	+12.00	1.25
 backend-first-principles/databases--schema-and-constraints.json	content/backend-first-principles/databases--schema-and-constraints.md	66.00	5	5	77.00	+11.00	1.25
 backend-first-principles/rest-design--resources-and-paths.json	content/backend-first-principles/rest-design--resources-and-paths.md	64.00	5	5	75.00	+11.00	1.25
+hello-algo/chapter_data_structure--basic_data_types.json	content/hello-algo/chapter_data_structure--basic_data_types.md	148.00	5	5	137.76	-10.24	1.25
 hello-algo/chapter_searching--binary_search_edge.json	content/hello-algo/chapter_searching--binary_search_edge.md	107.00	5	5	117.17	+10.17	1.25
 mathematics-for-cs/2-2-wop-template.json	content/mathematics-for-cs/ch02-well-ordering--sec-template-for-wop-proofs.md	92.00	5	5	102.00	+10.00	1.25
 mathematics-for-cs/4-5-finite-cardinality.json	content/mathematics-for-cs/ch04-math-data-types--sec-finite-cardinality.md	84.00	5	5	94.00	+10.00	1.25
