@@ -107,6 +107,17 @@ def main():
         if book not in known:
             problems.append(f'{book}: {len(notes)} closing cards and no row in {TABLE}')
 
+    # The translation sentence is a column a book may leave empty, and empty means
+    # "append nothing" - the behaviour every card had before the column existed.
+    # Counting the empties is the difference between a gap that is visible and one
+    # that is invisible: half a credit shipped on 27 published films because nothing
+    # anywhere printed the number of cards that were missing it.
+    missing = [r['book_slug'] for r in rows if not (r.get('translation_line') or '').strip()]
+    if missing:
+        print(f'translation line: {len(missing)} of {len(rows)} books have none, so their '
+              f'cards say nothing about being an Arabic translation: ' + ', '.join(missing))
+    else:
+        print(f'translation line: every one of {len(rows)} books carries one')
     if problems:
         print(f'{len(problems)} row(s) disagree with the tree:')
         for p in problems:

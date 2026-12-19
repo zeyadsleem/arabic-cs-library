@@ -2015,14 +2015,34 @@ def card_note(book, note, licences):
     # credit that names no licence at all. (main, 14 Dec 23:12)
     named = bool(licence_id) and licence_id.casefold() in credit.casefold()
     if granted and (marker in credit or named):
-        return isolate_latin_urls(credit)
+        return isolate_latin_urls(_with_translation_line(credit, row))
     credit = _strip_licence_parens(credit)
     if not granted:
-        return isolate_latin_urls(credit)
+        return isolate_latin_urls(_with_translation_line(credit, row))
     # The marker is a Latin run inside a right-to-left line, so it takes the same
     # left-to-right isolate as a URL; without it the bracket opens the line instead
     # of closing the credit it belongs to.
-    return isolate_latin_urls(f"{credit} \u2066{marker}\u2069")
+    return isolate_latin_urls(_with_translation_line(f"{credit} \u2066{marker}\u2069", row))
+
+
+def _with_translation_line(credit, row):
+    """The card also says the page is an Arabic translation, when the register says so.
+
+    A credit names the source and its terms. It does not say that what the reader is
+    watching is a translation, and on a book whose rights are reserved that is the claim
+    that matters most: the reader is told the source, and nothing tells them the page is
+    not the source.
+
+    The register's translation_line is that sentence, one per book, and an empty value
+    appends nothing - which is exactly what every card did before the column existed, so
+    a book that has not been given one is unchanged rather than silently exempt. The
+    empty values are counted by check-licences-table.py, because an empty column nobody
+    can see is how half a credit shipped on 27 films.
+    """
+    sentence = ((row or {}).get("translation_line") or "").strip()
+    if not sentence or sentence in credit:
+        return credit
+    return f"{credit} \u00b7 {sentence}" if credit else sentence
 
 
 def gate_licence_line(spec, licences):
