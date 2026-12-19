@@ -83,6 +83,7 @@ def load_recorded():
                 for r in csv.DictReader(fh, delimiter="\t")}
 
 
+closing_only_claims = set()
 bad_provenance = []
 
 MARKER = re.compile(r"\((CC[^)]{0,60}|MIT|BSD[^)]{0,30}|CC0[^)]{0,30}|Apache[^)]{0,20})\)")
@@ -177,8 +178,7 @@ def claims(spec, path):
     """
     keys = set()
     prov = (spec.get("provenance") or {}).get("page") or ""
-    if (spec.get("provenance") or {}).get("reconstructed") == "closing-card only":
-        return keys
+    closing_only = (spec.get("provenance") or {}).get("reconstructed") == "closing-card only"
     if prov and os.path.exists(os.path.join(REPO, prov)):
         stem = os.path.basename(prov).rsplit(".", 1)[0]
         if stem == "index":
@@ -193,6 +193,16 @@ def claims(spec, path):
         book = (spec.get("book") or "").strip()
         if book:
             keys.add("%s/%s" % (book, stem))
+        if closing_only:
+            # A spec that reconstructs only a closing card cannot render the clip,
+            # so it is not the page's owner - but its card still ships, and a card
+            # that claims nothing still makes a claim on screen. Those pages were
+            # skipped as unverifiable until 19 Dec, and four published films printed
+            # a credit the register does not cover with this gate unable to see them.
+            # They are claimed here for the note and marked, so the page is judged on
+            # what the reader sees and the reason it is judged is on the record.
+            for key in list(keys):
+                closing_only_claims.add(key)
     return keys
 
 
@@ -233,6 +243,7 @@ def main():
     no_card = []
     exceptions = []
     unverifiable = []
+    judged_from_closing_only = []
     checked = 0
 
     for site in sorted(videos):
@@ -243,9 +254,11 @@ def main():
         if slug == "index":
             keys.append(chapter)
         found = []
+        closing_only = False
         for key in keys:
             found = list(index.get("%s/%s" % (book, key), []))
             if found:
+                closing_only = ("%s/%s" % (book, key)) in closing_only_claims
                 break
         if not found:
             # A spec with no book field can only claim by its bare stem.
@@ -274,6 +287,8 @@ def main():
             else:
                 no_card.append((site, names))
             continue
+        if closing_only:
+            judged_from_closing_only.append(site)
         note = norm(closing[-1].get("note") or "")
         row = licences.get(book) or {}
         required = norm(row.get("required_credit") or "")
@@ -323,6 +338,11 @@ def main():
             no_total += 1
     print("specs that declare no scene durations, so nothing length-shaped can be checked: %d" % no_total)
     print("checked %d of %d rows against their own spec" % (checked, len(videos)))
+    if judged_from_closing_only:
+        print("%d row(s) judged from a spec that reconstructs only a closing card, "
+              "because the card ships and the reader sees it:" % len(judged_from_closing_only))
+        for site in judged_from_closing_only:
+            print("  CLOSING-CARD-ONLY %s" % site)
     if unverifiable:
         print("%d rows have no spec claiming them (unverifiable, see video/rows-without-specs.tsv):" % len(unverifiable))
         for site in unverifiable:
