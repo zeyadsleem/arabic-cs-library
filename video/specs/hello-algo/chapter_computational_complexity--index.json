@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_computational_complexity--index",
- "book": "hello-algo",
- "title": "Complexity Analysis (تحليل التعقيد)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Complexity Analysis (تحليل التعقيد)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_computational_complexity--index.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--index-p01",
-   "kicker": "لماذا نقيس",
-   "kicker_en": "Why measure",
-   "title": "معياران للكفاءة",
-   "title_en": "Two measures",
-   "items": [
-    "كفاءة الوقت وكفاءة المساحة",
-    "وهما ما يُقاس به أداء الخوارزمية",
-    "والعمل وحده لا يكفي"
-   ],
-   "narration": "تُقاس كفاءة الخوارزمية بمعيارين: كفاءة الوقت وكفاءة المساحة. وقد يبدو أن خوارزمية تعمل وتخرج النتيجة الصحيحة كافية، لكن السؤال الحقيقي هو بأي ثمن: كم ينتظر من يستعملها، وكم تشغل من ذاكرة الحاسوب.",
-   "duration": 20.0,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_computational_complexity--index",
+  "book": "hello-algo",
+  "title": "Complexity Analysis (تحليل التعقيد)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Complexity Analysis (تحليل التعقيد)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--index-p02",
-   "kicker": "الاختبار الفعلي",
-   "kicker_en": "Testing it",
-   "title": "ثلاثة حدود للاختبار",
-   "title_en": "Three limits of testing",
-   "items": [
-    "لا يفصل أثر بيئة التشغيل",
-    "ويهدر موارد حسابية كثيرة",
-    "ولا تصلح نتيجته للمقارنة بين المنصات"
-   ],
-   "narration": "يمكن قياس الكفاءة بالاختبار الفعلي: تشغّل الشيفرة وتقيس الزمن. لكن للاختبار ثلاثة حدود: لا يفصل أثر بيئة التشغيل عن أثر الخوارزمية نفسها، ويهدر موارد حسابية كثيرة، ونتيجته لا تصلح للمقارنة بين منصّات تشغيل مختلفة.",
-   "duration": 21.2,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--index-p03",
-   "kicker": "التحليل",
-   "kicker_en": "Analysis",
-   "title": "ما يعطيه تحليل التعقيد",
-   "title_en": "What the analysis gives",
-   "items": [
-    "نتيجته تصدق على كل المنصات",
-    "ويكشف السلوك عند أحجام مختلفة",
-    "ويتجاوز حدود الاختبار"
-   ],
-   "narration": "تحليل التعقيد يتجاوز حدود الاختبار الفعلي. فنتيجته تصدق على منصّات التشغيل المختلفة، ويكشف سلوك الخوارزمية عند أحجام بيانات مختلفة، فتسأل: ماذا يحدث لزمن التشغيل حين يتضاعف الإدخال، ثم يتضاعف عشر مرات، ثم ألف مرة.",
-   "duration": 21.2,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_computational_complexity--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-computational-complexity--index-p04",
-   "kicker": "ترتيب الفصل",
-   "kicker_en": "How the chapter runs",
-   "title": "أساسان قبل التعقيد",
-   "title_en": "Two foundations first",
-   "items": [
-    "التكرار والتعاود أولًا",
-    "ثم التعقيد الزمني",
-    "ثم التعقيد المكاني"
-   ],
-   "narration": "لهذا يبدأ الفصل بأساسين يُبنى عليهما ما بعدهما: التكرار والتعاود، وهما البنيان الذي تُنفَّذ به المهمة مرارًا في البرنامج. ثم ينتقل إلى التعقيد الزمني والتعقيد المكاني، وهما الميزان الذي توزن به الخوارزمية قبل أن تُكتب.",
-   "duration": 21.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-computational-complexity--index-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تقييم كفاءة الخوارزمية",
-   "title_en": "Algorithm Efficiency Evaluation",
-   "title_px": 88,
-   "byline": "الفصل الثاني · تقييم كفاءة الخوارزمية",
-   "url": "/book/hello-algo/chapter_computational_complexity/performance_evaluation/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية نقيس الكفاءة عمليًّا: تقييم كفاءة الخوارزمية.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--index-p01",
+      "kicker": "لماذا نقيس",
+      "kicker_en": "Why measure",
+      "title": "معياران للكفاءة",
+      "title_en": "Two measures",
+      "items": [
+        "كفاءة الوقت وكفاءة المساحة",
+        "وهما ما يُقاس به أداء الخوارزمية",
+        "والعمل وحده لا يكفي"
+      ],
+      "narration": "تُقاس كفاءة الخوارزمية بمعيارين: كفاءة الوقت وكفاءة المساحة. وقد يبدو أن خوارزمية تعمل وتخرج النتيجة الصحيحة كافية، لكن السؤال الحقيقي هو بأي ثمن: كم ينتظر من يستعملها، وكم تشغل من ذاكرة الحاسوب.",
+      "duration": 20.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--index-p02",
+      "kicker": "الاختبار الفعلي",
+      "kicker_en": "Testing it",
+      "title": "ثلاثة حدود للاختبار",
+      "title_en": "Three limits of testing",
+      "items": [
+        "لا يفصل أثر بيئة التشغيل",
+        "ويهدر موارد حسابية كثيرة",
+        "ولا تصلح نتيجته للمقارنة بين المنصات"
+      ],
+      "narration": "يمكن قياس الكفاءة بالاختبار الفعلي: تشغّل الشيفرة وتقيس الزمن. لكن للاختبار ثلاثة حدود: لا يفصل أثر بيئة التشغيل عن أثر الخوارزمية نفسها، ويهدر موارد حسابية كثيرة، ونتيجته لا تصلح للمقارنة بين منصّات تشغيل مختلفة.",
+      "duration": 21.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--index-p03",
+      "kicker": "التحليل",
+      "kicker_en": "Analysis",
+      "title": "ما يعطيه تحليل التعقيد",
+      "title_en": "What the analysis gives",
+      "items": [
+        "نتيجته تصدق على كل المنصات",
+        "ويكشف السلوك عند أحجام مختلفة",
+        "ويتجاوز حدود الاختبار"
+      ],
+      "narration": "تحليل التعقيد يتجاوز حدود الاختبار الفعلي. فنتيجته تصدق على منصّات التشغيل المختلفة، ويكشف سلوك الخوارزمية عند أحجام بيانات مختلفة، فتسأل: ماذا يحدث لزمن التشغيل حين يتضاعف الإدخال، ثم يتضاعف عشر مرات، ثم ألف مرة.",
+      "duration": 21.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-computational-complexity--index-p04",
+      "kicker": "ترتيب الفصل",
+      "kicker_en": "How the chapter runs",
+      "title": "أساسان قبل التعقيد",
+      "title_en": "Two foundations first",
+      "items": [
+        "التكرار والتعاود أولًا",
+        "ثم التعقيد الزمني",
+        "ثم التعقيد المكاني"
+      ],
+      "narration": "لهذا يبدأ الفصل بأساسين يُبنى عليهما ما بعدهما: التكرار والتعاود، وهما البنيان الذي تُنفَّذ به المهمة مرارًا في البرنامج. ثم ينتقل إلى التعقيد الزمني والتعقيد المكاني، وهما الميزان الذي توزن به الخوارزمية قبل أن تُكتب.",
+      "duration": 21.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-computational-complexity--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تقييم كفاءة الخوارزمية",
+      "title_en": "Algorithm Efficiency Evaluation",
+      "title_px": 88,
+      "byline": "الفيديو الرابع · تقييم كفاءة الخوارزمية",
+      "url": "/book/hello-algo/chapter_computational_complexity/performance_evaluation/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية نقيس الكفاءة عمليًّا: تقييم كفاءة الخوارزمية.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }
