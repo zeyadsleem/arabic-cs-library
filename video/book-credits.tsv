@@ -3,7 +3,7 @@ book_slug	book_label	credit	licence_id	licence_url
 ahastack	مجموعة AHA: Astro وhtmx وAlpine	Flavio Copes	none stated	
 algorithms-unplugged	الخوارزميات بدون حاسوب	Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)	none stated	
 aosabook	معمارية تطبيقات المصادر المفتوحة	Amy Brown and Greg Wilson (CC BY 3.0)	CC BY 3.0	https://creativecommons.org/licenses/by/3.0/
-backend-first-principles	هندسة الخلفية من المبادئ الأولى	هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)	none stated	
+backend-first-principles	هندسة الخلفية من المبادئ الأولى	المصدر لا يذكر ترخيصًا	none stated	
 better-auth	Better Auth — مصادقة شاملة للـ TypeScript	Bereket Engida (MIT)	MIT	https://opensource.org/licenses/MIT
 crafting-interpreters	صناعة المفسّرات	Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code)	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0/
 crypto-101	تشفير 101	Laurens Van Houtven (CC BY-NC 4.0)	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/

@@ -62,7 +62,10 @@ def core_name(label):
     return label[2:] if label.startswith("ال") else label
 
 
-def author_credit(required_credit):
+NO_LICENCE_CREDIT = "المصدر لا يذكر ترخيصًا"
+
+
+def author_credit(required_credit, book_label=None, licence_id=None):
     """The author-and-licence part of a required_credit string."""
     head = required_credit
     for marker in (TRANSLATION, f" · {BIDI_OPEN}"):
@@ -83,6 +86,22 @@ def author_credit(required_credit):
     if cut is None:
         return head.strip()
     return head[cut + 1:].strip()
+
+
+def credit_for(required_credit, book_label, licence_id):
+    """The credit a description prints, falling back to the no-licence line.
+
+    A book whose source states no licence and whose required_credit has no
+    author-only part (it begins with the book name and carries no dash) has
+    nothing to take. That is a data problem, not a rights one: the credit says
+    the source states no licence, the way the kinney row already does, and the
+    film can still be described.
+    """
+    credit = author_credit(required_credit)
+    if licence_id == "none stated" and (credit == required_credit.strip()
+                                        or (book_label and core_name(book_label) in credit)):
+        return NO_LICENCE_CREDIT
+    return credit
 
 
 def book_labels():
@@ -135,7 +154,9 @@ def derive():
         row = {
             "book_slug": slug,
             "book_label": override.get("book_label") or labels.get(slug, slug),
-            "credit": override.get("credit") or author_credit(licence["required_credit"]),
+            "credit": override.get("credit") or credit_for(licence["required_credit"],
+                                                           override.get("book_label") or labels.get(slug, slug),
+                                                           licence["licence_id"]),
             "licence_id": licence["licence_id"],
             "licence_url": override.get("licence_url") if override.get("licence_url") is not None
                           else licence_url(licence["licence_id"]),

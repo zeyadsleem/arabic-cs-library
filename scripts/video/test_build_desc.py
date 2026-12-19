@@ -100,10 +100,10 @@ class RegistryMatchesLicences(unittest.TestCase):
                 self.assertNotIn(row["credit"], "")
 
 
-# A book whose required_credit carries the book name and has no author-only part.
-# It is the one book the derivation cannot describe, and it needs a decision
-# rather than a default, so it is named here instead of being quietly given one.
-BLOCKED = {"backend-first-principles"}
+# A book whose required_credit carries the book name and no author-only part is a
+# data problem, not a rights one: its credit says the source states no licence,
+# the way the kinney row does, so it can still be described.
+BLOCKED = set()
 
 
 class RegistryCoversTheMap(unittest.TestCase):
@@ -129,11 +129,11 @@ class RegistryCoversTheMap(unittest.TestCase):
                 desc = build_desc.compose("عنوان تجريبي", row, f"/book/{row['book_slug']}/x/")
                 self.assertIn(row["book_label"], desc)
 
-    def test_the_blocked_book_is_still_refused(self):
-        for row in self.rows:
-            if row["book_slug"] in BLOCKED:
-                with self.assertRaises(SystemExit):
-                    build_desc.compose("عنوان تجريبي", row, "/book/x/y/")
+    def test_a_book_with_no_author_part_says_the_source_states_no_licence(self):
+        row = next(r for r in self.rows if r["book_slug"] == "backend-first-principles")
+        self.assertEqual(row["credit"], derive_book_credits.NO_LICENCE_CREDIT)
+        desc = build_desc.compose("عنوان تجريبي", row, "/book/backend-first-principles/x/")
+        self.assertIn(derive_book_credits.NO_LICENCE_CREDIT, desc)
 
     def test_a_book_whose_source_states_no_licence_prints_no_licence_url(self):
         row = next(r for r in self.rows if r["licence_id"] == "none stated")
