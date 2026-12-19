@@ -51,6 +51,33 @@ Thirty to seventy words a scene, spoken register, no formulae read aloud: the
 card shows the formula, the voice says what it means. Open a scene on the idea,
 not on "in this section we will".
 
+### A scene is heard alone, so it may not open on a clitic
+
+A clip is watched by itself. A narration that opens on a waw - "وحين لا توجد
+صيغة مغلقة..." - starts on a conjunction with nothing to join, and a listener
+meeting the scene cold hears a sentence that began before they arrived. Drop
+the waw: "حين لا توجد...". If the drop leaves something that is not a sentence
+start, rewrite the clause rather than keeping the conjunction.
+
+The same applies to card items: never set a bare waw against a Latin token
+("و O الكبيرة"), because in an RTL line the waw is drawn after the Latin run and
+reads as part of it. Start the line on the Latin token or on the Arabic noun.
+
+This is not one book's problem. It is what happens when an author writes each
+scene as a continuation of the one before, which reads correctly on a page and
+fails the moment a clip is watched alone; hello-algo, mooc and mit-6100l made
+the same mistake independently. Write every narration as if it is the first
+thing the viewer hears, because it is.
+
+And a mechanical strip is the other way to fail: the waw belongs to the word in
+وفق، وقت، وسط، وضع، وجه، وجود, so dropping the first letter there leaves a
+non-word. On 19 Dec a sweep turned "وفق قواعد الشطرنج" into "فق قواعد الشطرنج".
+Ask whether what remains is a word before you drop anything.
+
+Both rules are refused by the build and by check_spec.py, which call the same
+function, and after the voice pass a fix is a re-recorded clip rather than an
+edit.
+
 ## The closing card points at the next page that teaches
 
 Not the next page in reading order: the next page a reader should open after
