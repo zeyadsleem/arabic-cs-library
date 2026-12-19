@@ -1,19 +1,2 @@
 book	card_id	assertion	reason
-hono	hono-api-index-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-api-p10	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-bodylimit-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-cloudbase-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-cs-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-etag-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-getting-started-p06	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-ht-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-ipr-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-logger-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-mna-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-mo-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-presets-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-timeout-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-timing-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-tp-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-hono	hono-ts-p04	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
 ostep	ostep/cpu-intro-closing	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
