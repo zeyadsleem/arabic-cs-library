@@ -1,0 +1,21 @@
+# Films that exist and have no page to live on.
+#
+# A row is a promise that a page renders a video block; a film with no page is a promise
+# with nothing to keep it. This file is the count of those, one per line: the film, the
+# page it was built for, and what is missing - so the number is one number and not a
+# series of surprises. A film leaves this file when its page exists, not when someone
+# decides the film is close enough to another page.
+#
+# 19 Dec: six films. Two have no page at all; four have a page that was never translated.
+# SICP's first section of each chapter exists in content-src as English and has no Arabic
+# page, and the films were built from the English source, so wiring them would put an
+# English page into an Arabic book. Chapter one is not in this list: c1's index page
+# carries section 1.1's own title and legitimately serves the 1-1 film.
+#
+# film, page it was built for, what is missing
+overview	content/library.json	the library landing page renders no video block, so the film has nowhere to appear
+0-b-fundamentals-of-web-apps	content/0/part0b.md	the page is not in the build; only content-src holds it
+2-1-data-abstraction	content-src/sicp/c2-building-abstractions-with-data/2-1.md	no Arabic page: 2.1 was never translated
+3-1-local-state	content-src/sicp/c3-modularity-objects-and-state/3-1.md	no Arabic page: 3.1 was never translated
+4-1-metacircular-evaluator	content-src/sicp/c4-metalinguistic-abstraction/4-1.md	no Arabic page: 4.1 was never translated
+5-1-register-machines	content-src/sicp/c5-computing-with-register-machines/5-1.md	no Arabic page: 5.1 was never translated
