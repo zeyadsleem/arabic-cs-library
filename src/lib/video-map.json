@@ -6298,6 +6298,16 @@
       "bytes": 3504431,
       "sha256": "afff02abeacc65fb4e3bd1f7bfe84ac8d50c178d4a49a4f04c65294236ffb9bb",
       "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_backtracking/index/": {
+      "label": "الفصل الثالث عشر · التتبع الرجعي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_backtracking--index.mp4",
+      "poster": "/media/hello-algo/chapter_backtracking--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_backtracking--index.ar.vtt",
+      "duration": "2:08",
+      "bytes": 2844076,
+      "sha256": "b2fec8795f8d9f68ae89e6845824e4f0f2519e98f4c2cb5b78a01656bb2b8289",
+      "added": "2026-12-20"
     }
   }
 }
