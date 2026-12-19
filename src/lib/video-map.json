@@ -6158,6 +6158,76 @@
       "bytes": 2699097,
       "sha256": "03ab4253c8cabc9908085d5f625f036c253a469f721179202ee1f24324cb123c",
       "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_stack_and_queue/stack/": {
+      "label": "الفصل الخامس · المكدس",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_stack_and_queue--stack.mp4",
+      "poster": "/media/hello-algo/chapter_stack_and_queue--stack-poster.jpg",
+      "captions": "/media/hello-algo/chapter_stack_and_queue--stack.ar.vtt",
+      "duration": "2:21",
+      "bytes": 3077270,
+      "sha256": "130be338d0f600accad4fbead77a45c8f71becdd3960b39193f0fce12e868733",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_stack_and_queue/queue/": {
+      "label": "الفصل الخامس · الطابور",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_stack_and_queue--queue.mp4",
+      "poster": "/media/hello-algo/chapter_stack_and_queue--queue-poster.jpg",
+      "captions": "/media/hello-algo/chapter_stack_and_queue--queue.ar.vtt",
+      "duration": "2:19",
+      "bytes": 3014818,
+      "sha256": "885211f5991f720dd832fa023eada7035ba1094997cfdfaec1ba2240453b590e",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_stack_and_queue/deque/": {
+      "label": "الفصل الخامس · الطابور المزدوج",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_stack_and_queue--deque.mp4",
+      "poster": "/media/hello-algo/chapter_stack_and_queue--deque-poster.jpg",
+      "captions": "/media/hello-algo/chapter_stack_and_queue--deque.ar.vtt",
+      "duration": "2:06",
+      "bytes": 2739089,
+      "sha256": "44fe975cec9a20730d33cbfef612e60eb6f252bbd3bdaf44766d2a782b9fc0db",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_stack_and_queue/summary/": {
+      "label": "الفصل الخامس · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_stack_and_queue--summary.mp4",
+      "poster": "/media/hello-algo/chapter_stack_and_queue--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_stack_and_queue--summary.ar.vtt",
+      "duration": "2:01",
+      "bytes": 2654250,
+      "sha256": "d1c27653ec93cb05b7939c044d3a99ddf7160d7616f07a64dffd4d55b6db9d90",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_hashing/index/": {
+      "label": "الفصل السادس · التجزئة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_hashing--index.mp4",
+      "poster": "/media/hello-algo/chapter_hashing--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_hashing--index.ar.vtt",
+      "duration": "1:40",
+      "bytes": 2243848,
+      "sha256": "eaf91c3ad1b40e7567bf777f513b513d5d65b27768457ea3503692afc15c1a1d",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_heap/build_heap/": {
+      "label": "الفصل الثامن · عملية بناء الكومة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_heap--build_heap.mp4",
+      "poster": "/media/hello-algo/chapter_heap--build_heap-poster.jpg",
+      "captions": "/media/hello-algo/chapter_heap--build_heap.ar.vtt",
+      "duration": "2:32",
+      "bytes": 3249225,
+      "sha256": "21e55fc05073f204e31a1794df9e95a52cda8ca56c4334193626bbced70881c1",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_heap/heap/": {
+      "label": "الفصل الثامن · الكومة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_heap--heap.mp4",
+      "poster": "/media/hello-algo/chapter_heap--heap-poster.jpg",
+      "captions": "/media/hello-algo/chapter_heap--heap.ar.vtt",
+      "duration": "2:40",
+      "bytes": 3358648,
+      "sha256": "018ba59e5cbe9ff6c6f0a2c95cf62db2c661ffe4762465eab021c42b7b7fa383",
+      "added": "2026-12-19"
     }
   }
 }
