@@ -995,14 +995,17 @@ def gate_closing_byline(spec, page_titles):
     merely allowed. main ruled it on 15 Dec on pgexercises' timestamps card, the
     first card in the tree whose destination is in another book.
 
-    What this gate does with a finding: it depends on the diff. main ruled on
-    15 Dec that a byline finding fails for the specs a bundle touches and reports
-    for the rest of the tree. check_spec owns that decision (strict_bylines); this
-    function only returns the findings, and the caller decides whether they stop
-    the build.
+    What this gate does with a finding: it depends on the recorded backlog. main
+    ruled on 15 Dec that a byline finding is fatal for the work in front of you and
+    a report for the standing population, because re-cutting the whole backlog
+    would cost weeks. Until 19 Dec a git diff decided which specs those were, and on
+    a shallow checkout that diff read empty - a clean tree it never looked at.
+    check_spec owns the decision now, from video/byline-baseline.tsv: every spec is
+    judged, a finding listed in the baseline is printed and allowed, and one that is
+    not listed stops the build. This function only returns the findings.
 
-    So a card whose byline names the wrong page cannot ship if the bundle touches
-    its spec, and ships with a line in a report if it does not. That is deliberate.
+    So a card whose byline names the wrong page cannot ship once its finding is off
+    the list, and the list only shrinks by fixing cards. That is deliberate.
     Failing the build on the whole tree would fail on 98 bylines at c7a2c1ec
     (measured with `check_spec --no-heads --bylines video/specs/*/*.json`) and
     teach everyone to bypass the gate, and re-cutting 98 films to clear them would

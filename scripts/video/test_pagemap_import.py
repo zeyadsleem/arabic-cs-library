@@ -35,8 +35,21 @@ def run(args, env_extra=None, drop_pythonpath=True):
 
 class BothImportForms(unittest.TestCase):
     def test_imported_as_a_package_module_the_way_check_spec_pages_does(self):
-        """The form that shipped red: no PYTHONPATH, cwd is the repo root."""
-        res = run(["-c", "from scripts.video.check_spec import strict_base; print('ok')"])
+        """The form that shipped red: no PYTHONPATH, cwd is the repo root.
+
+        The probe is the consumer, not a symbol picked from check_spec: on 19 Dec the
+        byline rewrite deleted strict_base() from check_spec and this test was moved to
+        another of its symbols, so it passed while check_spec_against_film still imported
+        the deleted name and the chain died on ImportError. Importing the consumer asks
+        the question the test exists for - can the module that imports check_spec still
+        import? - and it cannot be satisfied by choosing a different symbol.
+        """
+        res = run(["-c", "from scripts.video import check_spec_against_film; print('ok')"])
+        self.assertEqual(res.returncode, 0, res.stderr)
+
+    def test_the_consumer_runs_as_a_script_the_way_the_chain_calls_it(self):
+        """check_spec_against_film is a chain step (check:spec-artefact); it must import there."""
+        res = run([os.path.join(VIDEO, "check_spec_against_film.py"), "--help"])
         self.assertEqual(res.returncode, 0, res.stderr)
 
     def test_run_as_a_script_the_way_the_chain_calls_the_gate(self):

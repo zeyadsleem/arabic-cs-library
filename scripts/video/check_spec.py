@@ -382,88 +382,73 @@ def closing_byline(spec_path):
         return None
 
 
-def strict_bylines(base=None):
-    """Spec paths whose byline finding is a failure rather than a lead.
+BYLINE_BASELINE = os.path.join("video", "byline-baseline.tsv")
 
-    main's ruling of 15 Dec: gate_closing_byline fails for the specs a bundle
-    touches and reports for the rest of the tree. The diff decides, so the gate
-    bites where someone is already working and can fix it in the same commit, and
-    the standing count of findings shrinks by attrition rather than by a campaign
-    of re-cuts that would cost weeks and most of the deploy headroom.
 
-    SPEC_STRICT_BASE names the commit to diff against (default origin/main). When
-    git cannot answer - a spec checked outside a clone - the set is empty and every
-    finding stays a lead, which is the safe direction: no build fails because the
-    diff was unreadable.
+def load_byline_baseline(path=None):
+    """The byline findings recorded as known, and the rows that cannot be read.
 
-    What this protects, said plainly: the bundle path, which is where specs are
-    made. A spec committed on a branch and checked there is in the diff and is
-    judged strictly; a build of main after the merge sees an empty diff and judges
-    nothing. The backstop for a spec merged without a chain run is the captain
-    running the full chain on the merge tip before pushing (main, 15 Dec), not this
-    function. If that rule turns out to be forgotten, the fix is a deployed-sha file
-    to diff against; it is deliberately not built yet.
+    main's ruling of 15 Dec, kept and moved off the diff: a byline finding is fatal
+    for the work in front of you and a report for the rest of the tree, because the
+    standing population is not something a push should pay for. The diff decided that
+    until 19 Dec, and it decided it wrong: on a shallow checkout there is no base, so
+    `git diff` fails, and a gate that reads that failure as "nothing changed" reports
+    a clean tree it never looked at. A recorded baseline asks the same question with
+    no git in it - every spec is judged on every run, a finding listed here is printed
+    and allowed, and a finding that is not listed fails the run. The list is the
+    backlog and it shrinks with the fix, in the same commit.
+
+    A missing baseline is not an empty one: with no file every finding is new, which
+    is a red chain rather than a green one, and the reason is printed.
+
+    Returns ((spec, finding) -> line number, [rows that cannot be read]).
     """
-    base, why = strict_base(base)
+    rows, bad = {}, []
+    target = path or BYLINE_BASELINE
     try:
-        out = subprocess.run(["git", "diff", "--name-only", base, "HEAD", "--", "video/specs"],
-                             capture_output=True, text=True, check=True).stdout
-    except (OSError, subprocess.CalledProcessError):
-        return set()
-    changed = [repo_path(x.strip()) for x in out.splitlines() if x.strip().endswith(".json")]
-    # Field-scoped, not file-scoped (main, 15 Dec 08:09): a byline finding is fatal
-    # only when the byline itself moved. Touching a spec's note must not make its
-    # pre-existing byline debt fatal, or every attribution fix would carry a re-cut
-    # with it and the cheapest answer to a red chain would be to stop fixing
-    # attribution. The comparison is by value, not by line: a spec rewritten with a
-    # different indent changes every line and moves no byline.
-    paths = set()
-    for path in changed:
-        head_byline = closing_byline(os.path.join(repo_root(), path))
-        try:
-            blob = subprocess.run(["git", "show", f"{base}:{path}"], capture_output=True,
-                                  text=True, check=True).stdout
-            base_byline = _byline_of(json.loads(blob))
-        except (OSError, subprocess.CalledProcessError, ValueError):
-            paths.add(path)          # new in the diff, or unreadable at the base
-            continue
-        if head_byline != base_byline:
-            paths.add(path)
-    # Loud on purpose: a base that quietly resolves to nothing makes a clean tree
-    # and a stale ref look identical.
-    print(f"strict-bylines: base {base} ({why}); {len(changed)} spec(s) in the diff, "
-          f"{len(paths)} with the byline itself moved", file=sys.stderr)
-    return paths
+        with open(target, encoding="utf-8") as fh:
+            for number, line in enumerate(fh, 1):
+                line = line.rstrip("\n")
+                if not line.strip() or line.startswith("#"):
+                    continue
+                parts = line.split("\t")
+                if len(parts) < 2 or not parts[0].strip() or not parts[1].strip():
+                    bad.append(f"{target}:{number}: a row is spec<TAB>finding; this one has "
+                               f"{len(parts)} field(s)")
+                    continue
+                rows[(parts[0].strip(), parts[1].strip())] = number
+    except OSError as err:
+        bad.append(f"{target}: cannot be read ({err.strerror or err}), so every byline "
+                   f"finding on this run is new and fatal - write one with "
+                   f"--write-byline-baseline")
+    return rows, bad
 
 
-DEPLOY_RECORD = os.path.join("deploy", "last-deployed.json")
+def byline_verdict(findings, spec_path, baseline):
+    """(known, new) for one spec's findings: listed is allowed, unlisted is fatal.
 
-try:
-    from .deploy_base import resolve as resolve_deploy_base
-except ImportError:  # run as a script: python3 scripts/video/check_spec.py
-    from deploy_base import resolve as resolve_deploy_base
-
-
-def strict_base(explicit=None):
-    """The commit to diff against, and why: the last deployed source tip, else origin/main.
-
-    deploy/last-deployed.json is written by whoever deploys and holds the source tip
-    that shipped. Diffing against it asks the question the gate should ask - what
-    changed since the last thing that actually shipped - and it cannot go stale,
-    because a commit that shipped is in history forever. origin/main was the old
-    default and it is not safe on its own: the captain's checkout held an origin/main
-    from the previous day, so the diff listed 152 specs nobody had touched and the
-    gate would have gone strict on all of them (main, 15 Dec).
+    The decision used to be `is this spec in the branch's diff`. This one asks the
+    question the ruling actually meant: is this finding part of the backlog we have
+    already counted, or is it new? It cannot go blind, because it reads a file in the
+    tree rather than a git range a shallow checkout may not have.
     """
-    if explicit:
-        return explicit, "given on the command line"
-    env = os.environ.get("SPEC_STRICT_BASE")
-    if env:
-        return env, "SPEC_STRICT_BASE"
-    tip, why = resolve_deploy_base(repo_root())
-    if tip:
-        return tip, why
-    return "origin/main", f"no deploy base ({why}), fell back to origin/main"
+    known, new = [], []
+    for finding in findings:
+        if (spec_path, finding.strip()) in baseline:
+            known.append(finding)
+        else:
+            new.append(finding)
+    return known, new
+
+
+def stale_baseline_rows(baseline, judged_paths, seen):
+    """Baseline rows whose finding is gone, among the specs this run judged.
+
+    Scoped to judged specs on purpose: a worker checking one spec must not be told
+    the other 1,351 rows are stale.
+    """
+    return [key for key in sorted(baseline)
+            if key[0] in judged_paths and key not in seen]
 
 
 def repo_root():
@@ -698,8 +683,11 @@ def main(argv=None):
     ap.add_argument("--bylines", action="store_true",
                     help="also judge closing bylines against the destination page's own "
                          "title; off by default because the book is red on it today")
-    ap.add_argument("--strict-base", dest="strict_base", default=None,
-                    help="commit to diff for the specs a bundle touches; a byline finding on one of those fails")
+    ap.add_argument("--write-byline-baseline", dest="write_byline_baseline",
+                    action="store_true",
+                    help="rewrite video/byline-baseline.tsv from this run's byline findings "
+                         "and exit 0; the list is the backlog, so delete a row when its card "
+                         "is fixed")
     ap.add_argument("--bylines-exact", dest="bylines_exact", action="store_true",
                     help="also require a closing byline to equal the destination page's "
                          "name and a closing heading to equal that name without its "
@@ -736,7 +724,10 @@ def main(argv=None):
     narration_leads = {}
     label_leads = {}
     byline_leads = {}
-    strict = strict_bylines(getattr(args, "strict_base", None))
+    byline_baseline, byline_baseline_bad = load_byline_baseline()
+    byline_baseline_seen = set()
+    byline_known = {}
+    byline_new = {}
     ordinal_leads = {}
     index = load_sections()
     titles = PageTitles()
@@ -895,12 +886,19 @@ def main(argv=None):
             # closing card names the destination's subject, not only its place.
             byline_findings = qc.gate_closing_byline(
                 spec, BylineTargets(PageTitleArabic(titles), PageLabels()))
-            if repo_path(path) in strict:
-                # This spec is in the bundle's diff: a card that names the wrong page
-                # stops the build rather than waiting in a report.
-                found += byline_findings
-            else:
-                byline_leads[path] = byline_findings
+            rel = repo_path(path)
+            known_here, new_here = byline_verdict(byline_findings, rel, byline_baseline)
+            for finding in known_here:
+                byline_baseline_seen.add((rel, finding.strip()))
+            if new_here:
+                # A finding the baseline does not list is the failure. Every spec handed
+                # to this run is judged, so a card that names the wrong page stops the
+                # build whether or not the checkout can read a base.
+                found += new_here
+            if known_here:
+                byline_known[path] = known_here
+            if new_here:
+                byline_new[path] = new_here
         if getattr(args, "bylines_exact", False):
             found += qc.gate_closing_byline_exact(spec, BylineTargets(PageTitleArabic(titles), PageLabels()))
             found += qc.gate_closing_heading(spec, PageTitleArabic(titles))
@@ -916,6 +914,42 @@ def main(argv=None):
         checked += 1
         processed.append(path)
         loaded.append((path, spec, found))
+
+    # A baseline row whose finding is gone is STALE: the list is the backlog and it
+    # shrinks with the fix, in the same commit. Only rows whose spec this run judged are
+    # judged stale, so a worker checking one spec does not get the whole file.
+    judged_paths = {repo_path(path) for path in processed}
+    byline_stale = stale_baseline_rows(byline_baseline, judged_paths, byline_baseline_seen)
+    for spec_path, finding in byline_stale:
+        problems.setdefault(spec_path, []).append(
+            f"STALE ROW in {BYLINE_BASELINE} - this byline finding is gone, so delete its "
+            f"line: {finding}")
+    for row in byline_baseline_bad:
+        problems.setdefault(BYLINE_BASELINE, []).append(row)
+
+    if args.write_byline_baseline:
+        rows = []
+        for path in sorted(set(byline_known) | set(byline_new)):
+            rel = repo_path(path)
+            for finding in byline_known.get(path, []) + byline_new.get(path, []):
+                rows.append(f"{rel}\t{finding.strip()}")
+        header = [
+            "# Byline findings that are a known queue, not a pass.",
+            "# Every spec is judged on every run: a finding listed here is printed and",
+            "# allowed, a finding that is not listed fails the run, and a row whose finding",
+            "# is gone is reported STALE. Every row is a real defect awaiting a re-cut - the",
+            "# card names a page its destination is not. Fix the card, then delete its line",
+            "# in the same commit.",
+            "# Written by: python3 scripts/video/check_spec.py --no-heads --bylines "
+            "--write-byline-baseline video/specs",
+        ]
+        with open(BYLINE_BASELINE, "w", encoding="utf-8") as fh:
+            fh.write("\n".join(header) + "\n")
+            for row in rows:
+                fh.write(row + "\n")
+        print(f"bylines: wrote {len(rows)} finding(s) from {len(processed)} judged spec(s) "
+              f"to {BYLINE_BASELINE}")
+        return 0
 
     # A recorded label defect whose label now agrees with its page is STALE: the list is
     # the backlog and it shrinks with the fix, in the same commit.
@@ -1019,6 +1053,13 @@ def main(argv=None):
               % len(leads))
         for arabic, printed in leads[:20]:
             print("  %r -> %r" % (arabic, printed))
+    if args.bylines or args.closings or getattr(args, "bylines_exact", False):
+        known_total = sum(len(v) for v in byline_known.values())
+        new_total = sum(len(v) for v in byline_new.values())
+        print(f"bylines: {checked} spec(s) judged against their destination's label; "
+              f"{known_total} finding(s) known in {BYLINE_BASELINE}, {new_total} new and "
+              f"fatal, {len(byline_stale)} stale row(s). Every spec handed to this run is "
+              f"judged, so the verdict does not depend on a base")
     print(f"{checked} spec(s) checked, {len(problems)} with problems")
     print(f"label-gloss: {label_gloss_count[0]} label(s) carry a Latin gloss their page does "
           f"not print; same Arabic name, so not a defect")

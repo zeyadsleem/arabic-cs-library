@@ -46,7 +46,7 @@ sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspa
 
 from scripts.video import card_match as cm             # noqa: E402
 from scripts.video import qc                            # noqa: E402
-from scripts.video.check_spec import strict_base        # noqa: E402
+from scripts.video.deploy_base import resolve as resolve_deploy_base  # noqa: E402
 from scripts.video import headline_band as hb          # noqa: E402
 from scripts.video import render, scenes as scene_lib, theme  # noqa: E402
 
@@ -210,16 +210,39 @@ def film_band(path):
     return b[2] if b else None
 
 
+def resolve_base(explicit=None):
+    """(base, why): the command line, then SPEC_STRICT_BASE, then what last shipped.
+
+    The deployed tip comes from deploy_base.resolve(), which reads the gh-pages head
+    commit's own message and falls back to deploy/last-deployed.json - the same resolver
+    check_poster_from_film and check_poster_follows_spec use, and the same order
+    ensure-strict-base.mjs fetches for. This used to borrow check_spec.strict_base(),
+    which meant a change in check_spec could take this gate down with an ImportError;
+    it did on 19 Dec. One value, one resolver, and the reason travels with the answer
+    so a fallback shows up in the gate's own line instead of being inferred.
+    """
+    if explicit:
+        return explicit, "given on the command line"
+    env = os.environ.get("SPEC_STRICT_BASE")
+    if env:
+        return env, "SPEC_STRICT_BASE"
+    tip, why = resolve_deploy_base(ROOT)
+    if tip:
+        return tip, why
+    return "origin/main", f"no deploy base ({why}), fell back to origin/main"
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--base", default=None,
                     help="commit to diff for changed specs; defaults to the last deployed "
-                         "source tip, then origin/main - the same base check:specs uses")
+                         "source tip, then origin/main - the same base the other diff-scoped "
+                         "gates use")
     ap.add_argument("--specs", nargs="*", default=None)
     ap.add_argument("--allow-fail", action="store_true", help="report and exit 0")
     args = ap.parse_args(argv)
 
-    base, why = strict_base(args.base)
+    base, why = resolve_base(args.base)
     specs = [os.path.abspath(p) for p in args.specs] if args.specs else changed_specs(base)
     if not args.specs:
         print(f"spec-against-film: base {base} ({why})", file=sys.stderr)

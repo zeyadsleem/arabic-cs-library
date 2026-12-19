@@ -90,3 +90,28 @@ push behind. Every one was caught by running `--check`, and none by anyone
 remembering a rule. That is the argument for making the correction automatic: a file
 that is known stale at its own landing commit teaches the next person that the check
 cries wolf, and after that nobody reads it.
+
+## A verdict does not depend on where the gate was pointed
+
+A gate that reads `git diff <base> HEAD` answers a different question on every checkout.
+On a shallow clone it answers none: the diff exits 128, and a gate that reads that as
+"nothing changed" reports a clean tree it never looked at. The byline gate did exactly
+that on 984 specs, and it was green because it was blind, not because the cards were
+right. Twice in one evening a red main traced back to the same shape.
+
+So the byline rule reads the tree, not a range:
+
+  video/byline-baseline.tsv   byline findings already counted, one row per finding
+  python3 scripts/video/check_spec.py --no-heads --bylines --write-byline-baseline video/specs
+
+Every spec handed to the run is judged, whatever the checkout depth. A finding listed in
+the baseline is printed and allowed; a finding that is not listed fails the run; a row
+whose finding is gone is reported STALE. The list is the backlog, so fixing a card means
+deleting its line in the same commit - the same rule the other baselines here follow
+(`closing-forward-baseline.tsv`, `label-baseline.tsv`, `closing-names-baseline.json`).
+
+Two gates still read a diff, because they need something the tree does not carry: the
+poster gates compare a branch against the tip that deployed, and judging a poster needs
+its film. They cannot run whole-tree in a push. What they must do is say which base they
+judged against in the same line as the verdict, so a green carries its own scope and
+nobody has to reconstruct it from the log above.

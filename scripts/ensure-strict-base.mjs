@@ -1,13 +1,18 @@
 #!/usr/bin/env node
 /**
- * Make the strict byline gate's base commit reachable before the chain runs.
+ * Make the deployed source tip reachable before the chain runs, for the gates that
+ * still read a diff.
  *
- * check_spec.py's strict_bylines() judges the specs whose byline moved between
- * deploy/last-deployed.json's source_tip and HEAD, and falls back to an empty set
- * when git cannot answer. That fallback is right for a spec checked outside a
- * clone; it is wrong as a state the chain chooses. CI checks out shallow, git diff
- * failed there, the strict-bylines line was never printed, and a green run meant
- * the gate could not run rather than that it passed (main, 17 Dec).
+ * This exists because check_spec.py's byline gate judged the specs whose byline
+ * moved between deploy/last-deployed.json's source_tip and HEAD, and fell back to an
+ * empty set when git could not answer. CI checks out shallow, git diff failed there,
+ * the strict-bylines line was never printed, and a green run meant the gate could
+ * not run rather than that it passed (main, 17 Dec).
+ *
+ * The byline gate no longer reads a diff: it judges every spec against
+ * video/byline-baseline.tsv, so a shallow checkout cannot blind it. What is left
+ * here serves the two poster gates, which compare the branch against the tip that
+ * deployed, and it stays because that base is still worth having reachable.
  *
  * The fix lives in the chain rather than in one workflow: the same blindness
  * reaches any shallow clone - CI's, a fresh one, a checkout made to test one file -
