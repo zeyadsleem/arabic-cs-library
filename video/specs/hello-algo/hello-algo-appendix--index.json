@@ -1,0 +1,105 @@
+{
+  "id": "hello-algo/hello-algo-appendix--index",
+  "book": "hello-algo",
+  "title": "Appendix (الملحق)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Appendix (الملحق)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "الملحق",
+      "kicker_en": "Appendix",
+      "title": "ما يجده القارئ في الملحق",
+      "title_en": "What the appendix holds",
+      "duration": 25.97,
+      "items": [
+        "تثبيت بيئة تشغيل الأمثلة",
+        "كيف تُبلَّغ الأخطاء وتُصحَّح",
+        "وجدول بالمصطلحات المهمة"
+      ],
+      "narration": "يجمع الملحق ما يحتاجه القارئ خارج متن الفصول: كيف يهيّئ بيئة تشغيل أمثلة الكتاب، وكيف يساهم في تصحيح ما فيه من أخطاء، وقائمة بالمصطلحات المهمة التي وردت في الكتاب. فهو مرجع تعود إليه عند الحاجة، لا فصلًا يُقرأ من أوله.",
+      "id": "hello-algo-appendix--index-p01",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "kicker": "الملحق",
+      "kicker_en": "Appendix",
+      "title": "تثبيت بيئة البرمجة",
+      "title_en": "Installing the programming environment",
+      "duration": 21.43,
+      "items": [
+        "الأمثلة مكتوبة بلغات عدة",
+        "والملحق يشرح إعداد كل بيئة",
+        "فتستطيع تشغيل الكود بنفسك"
+      ],
+      "narration": "أمثلة الكتاب مكتوبة بلغات برمجة عدة، ولكل لغة بيئة تشغيل تختلف في الإعداد. ويشرح الملحق كيف تُهيّأ هذه البيئة خطوة بخطوة، حتى تشغّل الكود الوارد في الفصول وتجرّبه بنفسك بدل أن تقرأه فقط.",
+      "id": "hello-algo-appendix--index-p02",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "kicker": "الملحق",
+      "kicker_en": "Appendix",
+      "title": "المساهمة في تصحيح الكتاب",
+      "title_en": "Contributing corrections",
+      "duration": 22.73,
+      "items": [
+        "الكتاب مفتوح المصدر على مستودعه",
+        "والخطأ يُبلَّغ ثم يُصحَّح",
+        "والمساهمة متاحة لكل قارئ"
+      ],
+      "narration": "الكتاب مفتوح المصدر، وشيفرته ونصوصه على مستودع عام. فإن وجدت خطأً في شرح أو في كود، أو نقصًا في ترجمة، فالملحق يبيّن كيف يُبلَّغ ذلك وكيف يُراجع ثم يُصحَّح، ومساهمة القارئ جزء من حياة الكتاب.",
+      "id": "hello-algo-appendix--index-p03",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "kicker": "الملحق",
+      "kicker_en": "Appendix",
+      "title": "قائمة المصطلحات",
+      "title_en": "The glossary",
+      "duration": 21.43,
+      "items": [
+        "جدول بالمصطلحات المهمة",
+        "يوحّد المصطلح عبر الفصول",
+        "وتعود إليه عند الالتباس"
+      ],
+      "narration": "في آخر الملحق جدول بالمصطلحات المهمة التي وردت في الكتاب، مع مقابلاتها. ووظيفته أن يوحّد المصطلح عبر الفصول، فإذا التبس عليك مصطلح رجعت إلى الجدول بدل أن تبحث في كل فصل عن معناه.",
+      "id": "hello-algo-appendix--index-p04",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-appendix--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بهذا ينتهي الكتاب",
+      "title_en": "End of the book",
+      "title_px": 84,
+      "byline": "مرحباً بالخوارزميات",
+      "url": "/book/hello-algo/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "بهذا ينتهي الكتاب. في صفحته الأولى تجد الفصول كلها، وكل مقطع في مكانه متى احتجت إليه.",
+      "reveal_at": "auto",
+      "duration": 14.04
+    }
+  ],
+  "provenance": {
+    "page": "content/hello-algo/chapter_appendix--index.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}
