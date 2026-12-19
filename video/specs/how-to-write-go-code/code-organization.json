@@ -118,7 +118,7 @@
    "title_px": 96,
    "byline": "برنامجك الأول",
    "url": "/book/how-to-write-go-code/your-first-program/index/",
-   "note": "How to Write Go Code — The Go Authors (CC BY 4.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by/4.0⁩",
+   "note": "How to Write Go Code — The Go Authors (CC BY 4.0) · الترجمة العربية · creativecommons.org/licenses/by/4.0",
    "reveal_at": "auto",
    "narration": "بعد أن عرفنا كيف تُنظَّم الشيفرة، نكتب أول برنامج: وحدة، وملف، وبناء.",
    "duration": 10.34
