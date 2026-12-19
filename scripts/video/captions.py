@@ -97,6 +97,15 @@ def _nearest_pause(target, pauses, lo, hi, tolerance):
 
 
 MAX_CPS = 24.0          # the captions gate's own ceiling, applied while splitting
+MAX_CHARS = 130         # the gate's own ceiling: the longest cue it will accept
+# What a cue should actually be. 130 is where the gate refuses, not where a cue
+# stops reading well: on a phone, 119 characters of Arabic is three lines over
+# the picture, and these films are read while listening. Measured against the ten
+# films published on 19 Dec, five cues ran 93-119 characters as one unbroken
+# sentence with no comma to split on. Wrapping at 90 takes them to two lines.
+# A judgement, with the reason attached so the next person does not have to
+# rediscover it: the gate stays at MAX_CHARS because that is what has evidence.
+CUE_TARGET_CHARS = 90
 
 
 def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
@@ -177,6 +186,76 @@ def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
             if b - a < 0.2:
                 continue
             out.append((a, b, sentence))
+    wrapped = []
+    for a, b, text in out:
+        wrapped.extend(_wrap_over_long(a, b, text, min_cue=min_cue))
+    return wrapped
+
+
+def _wrap_words(text: str, max_chars: int = CUE_TARGET_CHARS):
+    """Split one over-long cue at word boundaries into readable chunks."""
+    words = text.split()
+    chunks, cur = [], ""
+    for word in words:
+        cand = f"{cur} {word}".strip()
+        if not cur or len(cand) <= max_chars:
+            cur = cand
+        else:
+            chunks.append(cur)
+            cur = word
+    if cur:
+        chunks.append(cur)
+    return chunks
+
+
+def _allocate(span: float, weights, floor: float):
+    """Divide span by weight, holding every part at floor when there is room."""
+    n = len(weights)
+    total = sum(weights) or 1
+    if n == 0:
+        return []
+    if span <= floor * n:
+        return [span * w / total for w in weights]
+    dur = [0.0] * n
+    fixed = [False] * n
+    for _ in range(n):
+        free = [i for i in range(n) if not fixed[i]]
+        if not free:
+            break
+        rest = span - floor * sum(1 for f in fixed if f)
+        wsum = sum(weights[i] for i in free) or 1
+        short = [i for i in free if rest * weights[i] / wsum < floor]
+        if not short:
+            for i in free:
+                dur[i] = rest * weights[i] / wsum
+            return dur
+        for i in short:
+            fixed[i] = True
+            dur[i] = floor
+    return dur
+
+
+def _wrap_over_long(a: float, b: float, text: str, min_cue: float = 1.1,
+                    max_chars: int = CUE_TARGET_CHARS):
+    """A sentence longer than the gate's ceiling becomes two readable cues.
+
+    The gate refuses a cue over 130 characters, and one unbroken sentence has no
+    sentence boundary to split on: on ch09-number-theory/sec-breaking-turings-
+    code-version-2 cue 3 ran 132 characters with no comma in it. Word-boundary
+    chunks keep the cue readable and the times stay inside the sentence's own
+    span, so the caption never runs past the words it belongs to.
+    """
+    if len(text) <= max_chars:
+        return [(a, b, text)]
+    chunks = _wrap_words(text, max_chars)
+    if len(chunks) < 2:
+        return [(a, b, text)]
+    durs = _allocate(b - a, [len(c) for c in chunks], min_cue)
+    out, t = [], a
+    for chunk, dur in zip(chunks, durs):
+        out.append((t, t + dur, chunk))
+        t += dur
+    out[-1] = (out[-1][0], b, out[-1][2])
     return out
 
 
@@ -265,7 +344,7 @@ def boundary_notes(cues, pauses, tolerance: float = 0.35):
     return notes
 
 
-def qc_cues(cues, duration: float, max_chars: int = 130, max_cps: float = 24.0):
+def qc_cues(cues, duration: float, max_chars: int = MAX_CHARS, max_cps: float = MAX_CPS):
     """Gate: monotonic, in range, no overlap, readable length and speed."""
     problems = []
     prev_end = 0.0

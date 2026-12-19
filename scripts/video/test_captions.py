@@ -164,3 +164,57 @@ class NumericRuns(unittest.TestCase):
     def test_text_without_numbers_is_unchanged(self):
         cue = (0.0, 2.0, "لا أرقام هنا")
         self.assertEqual(captions.to_vtt([cue]).split("\n")[4], "لا أرقام هنا")
+
+class OneUnbrokenSentence(unittest.TestCase):
+    """The breaking-turings-code-v2 p05 shape: one sentence over the gate's ceiling.
+
+    Cue 3 of that film ran 132 characters with no comma in it, so there was no
+    sentence boundary and no clause to split on: the gate refused the cue and the
+    paragraph was one long line over the picture. The wrap happens at a word
+    boundary inside the sentence's own span.
+    """
+
+    TEXT = ('لكن وعلى نحو مذهل منحت هذه الممارسة البريطانيين ميزة حاسمة في المعركة البحرية في المحيط الأطلسي خلال عام ألف وتسعمائة وواحد وأربعين.')
+    SPAN = 13.75
+
+    def cues(self, span=None):
+        return captions.build_cues([(0.0, span or self.SPAN, self.TEXT)], [])
+
+    def test_the_cue_is_long_enough_to_need_wrapping(self):
+        self.assertGreater(len(self.TEXT), captions.MAX_CHARS)
+
+    def test_no_cue_exceeds_the_ceiling(self):
+        cues = self.cues()
+        self.assertGreaterEqual(len(cues), 2)
+        for _, _, text in cues:
+            self.assertLessEqual(len(text), captions.MAX_CHARS)
+
+    def test_the_words_survive_the_wrap(self):
+        cues = self.cues()
+        self.assertEqual(" ".join(t for _, _, t in cues), self.TEXT)
+
+    def test_the_cues_still_cover_the_sentence(self):
+        cues = self.cues()
+        self.assertAlmostEqual(cues[0][0], 0.0)
+        self.assertAlmostEqual(cues[-1][1], self.SPAN)
+        for before, after in zip(cues, cues[1:]):
+            self.assertAlmostEqual(before[1], after[0])
+        for a, b, _ in cues:
+            self.assertGreaterEqual(b - a, 1.1 - 1e-6)
+
+    def test_the_gate_accepts_the_wrapped_cues(self):
+        cues = self.cues()
+        self.assertEqual(captions.qc_cues(cues, self.SPAN), [])
+
+    def test_a_short_sentence_is_left_alone(self):
+        short = "جملة قصيرة هنا."
+        cues = captions.build_cues([(0.0, 3.0, short)], [])
+        self.assertEqual(cues, [(0.0, 3.0, short)])
+
+    def test_no_room_for_the_floor_still_covers_the_span(self):
+        cues = self.cues(span=1.4)
+        self.assertAlmostEqual(cues[0][0], 0.0)
+        self.assertAlmostEqual(cues[-1][1], 1.4)
+        for a, b, _ in cues:
+            self.assertGreater(b, a)
+
