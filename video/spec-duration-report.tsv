@@ -143,6 +143,7 @@ mathematics-for-cs/2-2-wop-template.json	content/mathematics-for-cs/ch02-well-or
 mathematics-for-cs/4-5-finite-cardinality.json	content/mathematics-for-cs/ch04-math-data-types--sec-finite-cardinality.md	84.00	5	5	94.00	+10.00	1.25
 mathematics-for-cs/7-6-search-trees.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-search-trees.md	88.00	5	5	98.00	+10.00	1.25
 mathematics-for-cs/9-5-1-turings-code-v1.json	content/mathematics-for-cs/ch09-number-theory--sec-turings-code-version-1.md	104.00	5	5	94.00	-10.00	1.25
+hello-algo/chapter_greedy--fractional_knapsack_problem.json	content/hello-algo/chapter_greedy--fractional_knapsack_problem.md	140.00	5	5	149.67	+9.67	1.25
 select-star-sql/beazley--index.json	content/select-star-sql/beazley--index.md	197.00	6	6	206.20	+9.20	1.50
 discrete-math/secintro-intro.json	content/discrete-math/ch_intro--secintro-intro.md	227.00	9	9	236.00	+9.00	2.25
 mathematics-for-cs/6-4-4-especially-the-men.json	content/mathematics-for-cs/ch06-state-machines--sec-especially-the-men.md	87.00	5	5	96.00	+9.00	1.25
@@ -337,3 +338,4 @@ hello-algo/chapter_sorting--heap_sort.json	content/hello-algo/chapter_sorting--h
 mathematics-for-cs/ch21-random-walks--index.json	content/mathematics-for-cs/ch21-random-walks--index.md	74.00	6	6	75.61	+1.61	1.50
 hello-algo/chapter_graph--index.json	content/hello-algo/chapter_graph--index.md	136.00	5	5	134.47	-1.53	1.25
 hello-algo/chapter_array_and_linkedlist--ram_and_cache.json	content/hello-algo/chapter_array_and_linkedlist--ram_and_cache.md	158.00	5	5	156.58	-1.42	1.25
+hello-algo/chapter_greedy--index.json	content/hello-algo/chapter_greedy--index.md	100.00	5	5	101.27	+1.27	1.25
