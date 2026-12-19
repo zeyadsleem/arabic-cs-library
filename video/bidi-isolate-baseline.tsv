@@ -1,0 +1,57 @@
+# Specs that still carry a bidi isolate, and how many. A queue, not a pass.
+# A file here is a defect awaiting a strip; a file NOT here fails the run.
+# This list is meant to empty: when the cleanup lands, regenerate it and it
+# should hold nothing but this header.
+video/specs/500-lines/blockcode--index.json	1
+video/specs/crafting-interpreters/the-lox-language.json	2
+video/specs/game-programming-patterns/command.json	2
+video/specs/hono/middleware-builtin--timing.json	4
+video/specs/how-to-write-go-code/code-organization.json	2
+video/specs/how-to-write-go-code/getting-help--index.json	2
+video/specs/how-to-write-go-code/introduction--index.json	2
+video/specs/how-to-write-go-code/testing--index.json	2
+video/specs/how-to-write-go-code/whats-next--index.json	2
+video/specs/how-to-write-go-code/your-first-program--index.json	2
+video/specs/mathematics-for-cs/9-10-eulers-theorem.json	2
+video/specs/mathematics-for-cs/9-7-remainder-arithmetic.json	2
+video/specs/mathematics-for-cs/9-8-turings-code-v2.json	2
+video/specs/mathematics-for-cs/9-9-4-breaking-v2.json	2
+video/specs/mathematics-for-cs/9-9-5-turing-postscript.json	2
+video/specs/mathematics-for-cs/mcs-14-1-value-of-an-annuity.json	2
+video/specs/mathematics-for-cs/mcs-14-2-sums-of-powers.json	2
+video/specs/mathematics-for-cs/mcs-14-3-approximating-sums.json	2
+video/specs/mathematics-for-cs/mcs-14-4-hanging-over-the-edge.json	2
+video/specs/mathematics-for-cs/mcs-14-5-products.json	2
+video/specs/mathematics-for-cs/mcs-14-6-double-sums.json	2
+video/specs/mathematics-for-cs/mcs-14-7-asymptotic-notation.json	2
+video/specs/nand2tetris-1/project02--index.json	2
+video/specs/nand2tetris-1/project03--index.json	2
+video/specs/nand2tetris-1/project04--index.json	2
+video/specs/nand2tetris-1/project05--index.json	2
+video/specs/nand2tetris-1/project06--index.json	2
+video/specs/nand2tetris-2/project08--index.json	2
+video/specs/nand2tetris-2/project09--index.json	2
+video/specs/nand2tetris-2/project10--index.json	2
+video/specs/nand2tetris-2/project11--index.json	2
+video/specs/nand2tetris-2/project12--index.json	2
+video/specs/open-workbook-cryptology/ch02.json	2
+video/specs/open-workbook-cryptology/preface.json	2
+video/specs/pgexercises/arrays--index.json	2
+video/specs/sicp/1-2-procedures.json	2
+video/specs/sicp/1-3-higher-order.json	2
+video/specs/sicp/2-2-hierarchical-data.json	2
+video/specs/sicp/2-3-symbolic-data.json	2
+video/specs/sicp/2-4-multiple-representations.json	2
+video/specs/sicp/2-5-generic-operations.json	2
+video/specs/sicp/3-2-environment-model.json	2
+video/specs/sicp/3-3-mutable-data.json	2
+video/specs/sicp/3-4-concurrency.json	2
+video/specs/sicp/3-5-streams.json	2
+video/specs/sicp/4-2-lazy-evaluation.json	2
+video/specs/sicp/4-3-amb-and-search.json	2
+video/specs/sicp/4-4-logic-programming.json	2
+video/specs/sicp/5-2-the-simulator.json	2
+video/specs/sicp/5-3-storage-allocation.json	2
+video/specs/sicp/c1-building-abstractions-with-procedures--index.json	2
+video/specs/sql-mystery/index--index.json	2
+video/specs/sql-mystery/walkthrough.json	2
