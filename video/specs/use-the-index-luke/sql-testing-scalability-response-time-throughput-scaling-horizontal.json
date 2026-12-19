@@ -237,6 +237,7 @@
       "url": "/book/use-the-index-luke/sql-join/index/",
       "note": "Use The Index, Luke — use-the-index-luke.com",
       "reveal_at": "auto",
+      "duration": 21.51,
       "narration": "بهذا نغلق فصل قابلية التوسّع. وفي الفصل التالي ننتقل إلى الربط بين الجداول، حيث تتضاعف عمليات البحث على القرص بسرعة، وتبدأ أزمنة الاستجابة الحقيقية."
     }
   ]
