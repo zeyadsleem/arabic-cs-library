@@ -5393,6 +5393,16 @@
       "sha256": "466c61114a48f0974875037f76308147c77a4a73e5dfc7cb93937a6f09147e9e",
       "added": "2026-12-19"
     },
+    "/book/sicp/c5-computing-with-register-machines/5-3/": {
+      "label": "القسم 5.3",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c5-computing-with-register-machines--5-3.mp4",
+      "poster": "/media/sicp/c5-computing-with-register-machines--5-3-poster.jpg",
+      "captions": "/media/sicp/c5-computing-with-register-machines--5-3.ar.vtt",
+      "duration": "3:55",
+      "bytes": 5222464,
+      "sha256": "9a8a8cfc980971a4201d80573d9f386304891de21197d9d2d247c24576c1924f",
+      "added": "2026-12-19"
+    },
     "/book/sql-mystery/index/index/": {
       "label": "الفيديو الأول · لغز جريمة SQL",
       "src": "https://archive.org/download/arabic-cs-library-videos/sql-mystery--index--index.mp4",
