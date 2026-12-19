@@ -1011,6 +1011,14 @@ def main(argv=None):
         print(f"{path}")
         for line in found:
             print(f"  - {line}")
+    leads = getattr(qc, "LEAD_TWO_SHAPES", [])
+    if leads:
+        print("closing-card leads: %d card(s) print a Latin run of a destination whose own "
+              "name carries a waw glued to a Latin token or a code identifier in backticks, "
+              "so the exactness rule cannot be met and the card is not failed for it:"
+              % len(leads))
+        for arabic, printed in leads[:20]:
+            print("  %r -> %r" % (arabic, printed))
     print(f"{checked} spec(s) checked, {len(problems)} with problems")
     print(f"label-gloss: {label_gloss_count[0]} label(s) carry a Latin gloss their page does "
           f"not print; same Arabic name, so not a defect")

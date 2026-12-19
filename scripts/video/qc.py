@@ -541,6 +541,40 @@ def _shorter_string_rivals(card, book_names):
     return [name for name in (book_names or []) if name and _is_contiguous_run(card, name)]
 
 
+_GLUED_WAW = re.compile(r"\u0648(?=[A-Za-z`])")
+
+# Cards accepted because their destination's own name cannot be reproduced
+# verbatim: (card Arabic line, destination's printed title).
+LEAD_TWO_SHAPES = []
+
+
+def _needs_two_shapes(title):
+    """True when the destination's own name cannot be printed verbatim by a card.
+
+    Two shapes make a name impossible to reproduce under the text gates: a waw glued
+    straight to a Latin token, and a code identifier in backticks. One gate refuses a
+    waw set against a Latin token; another asks the card to carry the destination's
+    name word for word. Where the destination itself has that shape, no card can
+    satisfy both, so the exactness rule stands aside for these pages and the case is
+    reported as a lead instead of a failure.
+    """
+    t = str(title or "")
+    return "`" in t or bool(_GLUED_WAW.search(t))
+
+
+def _latin_run_of(card_latin, title):
+    """True when the card's Latin line is a contiguous token run of the title's Latin."""
+    def toks(t):
+        return [w.lower() for w in re.findall(r"[A-Za-z][A-Za-z0-9._-]*", str(t or ""))]
+    needle, hay = toks(card_latin), toks(title)
+    if not needle or not hay or len(needle) > len(hay):
+        return False
+    for i in range(len(hay) - len(needle) + 1):
+        if hay[i:i + len(needle)] == needle:
+            return True
+    return False
+
+
 def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
                             book_names=None, book="", single_line=False):
     """Whether one card passes, from its two lines and its destination's own name.
@@ -599,6 +633,9 @@ def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
                         f"prints Arabic of its own")
                 return True, ""
         if not label:
+            if _needs_two_shapes(printed) and _latin_run_of(latin, printed):
+                LEAD_TWO_SHAPES.append((arabic, printed))
+                return True, ""
             return False, (
                 f"prints {arabic!r} where its destination page prints {half!r}; the Arabic line "
                 f"carries the page's own Arabic, whole or as a contiguous run of it")
