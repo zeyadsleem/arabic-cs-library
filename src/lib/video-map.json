@@ -1524,6 +1524,36 @@
       "sha256": "4e0688175220d017d9cdaae298a8510e8df2eb3855882810d3ce24bb3af09865",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_array_and_linkedlist/list/": {
+      "label": "الفصل الرابع · القائمة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_array_and_linkedlist--list.mp4",
+      "poster": "/media/hello-algo/chapter_array_and_linkedlist--list-poster.jpg",
+      "captions": "/media/hello-algo/chapter_array_and_linkedlist--list.ar.vtt",
+      "duration": "2:32",
+      "bytes": 3510313,
+      "sha256": "021997cc8a26628f357073356fba9f2011cc7985829c54e375a6a98f7a242670",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_array_and_linkedlist/ram_and_cache/": {
+      "label": "الفصل الرابع · ذاكرة الوصول العشوائي وذاكرة التخزين المؤقت",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_array_and_linkedlist--ram_and_cache.mp4",
+      "poster": "/media/hello-algo/chapter_array_and_linkedlist--ram_and_cache-poster.jpg",
+      "captions": "/media/hello-algo/chapter_array_and_linkedlist--ram_and_cache.ar.vtt",
+      "duration": "2:38",
+      "bytes": 3486667,
+      "sha256": "8290e848571a5825e857943b020f074e32034463d905cd034e4332e8aac517e1",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_array_and_linkedlist/summary/": {
+      "label": "الفصل الرابع · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_array_and_linkedlist--summary.mp4",
+      "poster": "/media/hello-algo/chapter_array_and_linkedlist--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_array_and_linkedlist--summary.ar.vtt",
+      "duration": "2:32",
+      "bytes": 3389039,
+      "sha256": "700293f20af249d2b3548865993d8fcf3ff2a06cfd7a98f1a7e2538911157d67",
+      "added": "2026-12-19"
+    },
     "/book/hello-algo/chapter_computational_complexity/index/": {
       "label": "الفصل الثاني · تحليل التعقيد",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--index.mp4",
