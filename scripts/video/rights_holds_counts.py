@@ -25,8 +25,8 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-MAP = os.path.join(ROOT, "src", "lib", "video-map.json")
-DOC = os.path.join(ROOT, "video", "rights-holds.md")
+MAP = os.environ.get("RIGHTS_HOLDS_MAP") or os.path.join(ROOT, "src", "lib", "video-map.json")
+DOC = os.environ.get("RIGHTS_HOLDS_DOC") or os.path.join(ROOT, "video", "rights-holds.md")
 PATTERN = re.compile(r"(of the )(\d+)( map rows)")
 
 
@@ -55,8 +55,8 @@ def main(argv=None):
         return 0
 
     if args.check:
-        print(f"rights-holds: the file says {written} map rows and the map holds {total}; "
-              f"run scripts/video/rights_holds_counts.py")
+        print("video/rights-holds.md disagrees with src/lib/video-map.json; "
+              "run scripts/video/rights_holds_counts.py")
         return 1
 
     text = PATTERN.sub(lambda m: f"{m.group(1)}{total}{m.group(3)}", text, count=1)
