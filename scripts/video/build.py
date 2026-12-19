@@ -228,15 +228,22 @@ def write_poster_at(spec, spec_path, scene_index, at):
     """
     if not spec_path or not os.path.exists(spec_path):
         return False
-    cfg = spec.get("poster") or {}
-    if isinstance(cfg, dict) and cfg.get("scene") == scene_index and cfg.get("at") == at:
-        return False
-    spec["poster"] = {"scene": scene_index, "at": at}
     with open(spec_path, encoding="utf-8") as fh:
         original = fh.read()
+    # The file is re-read and only poster is patched. The in-memory spec has been
+    # through apply_licence_line, which wraps Latin URLs in bidi isolates for the
+    # card; writing that object back persists a render-time decoration into the
+    # source and rewrites the attribution line on every rebuilt film.
+    fresh = json.loads(original)
+    cfg = fresh.get("poster") or {}
+    if isinstance(cfg, dict) and cfg.get("scene") == scene_index and cfg.get("at") == at:
+        spec["poster"] = {"scene": scene_index, "at": at}
+        return False
+    fresh["poster"] = {"scene": scene_index, "at": at}
+    spec["poster"] = {"scene": scene_index, "at": at}
     indent = 2 if original.lstrip().startswith("{\n  \"") else 1
     with open(spec_path, "w", encoding="utf-8") as fh:
-        json.dump(spec, fh, ensure_ascii=False, indent=indent)
+        json.dump(fresh, fh, ensure_ascii=False, indent=indent)
         fh.write("\n")
     return True
 
