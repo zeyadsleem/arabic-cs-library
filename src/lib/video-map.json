@@ -754,7 +754,7 @@
       "added": "2026-12-12"
     },
     "/book/database-foundations/model-drawio/index/": {
-      "label": "الفيديو الثامن عشر · رسم النماذج باستخدام draw.io",
+      "label": "الفيديو الرابع والعشرون · رسم النماذج باستخدام draw.io",
       "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-drawio--index.mp4",
       "poster": "/media/database-foundations/model-drawio--index-poster.jpg",
       "captions": "/media/database-foundations/model-drawio--index.ar.vtt",
@@ -774,7 +774,7 @@
       "added": "2026-12-14"
     },
     "/book/database-foundations/model-logisch-oefeningen/index/": {
-      "label": "الفيديو السابع عشر · نموذج البيانات المنطقي: تمارين",
+      "label": "الفيديو الثامن عشر · نموذج البيانات المنطقي: تمارين",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--model-logisch-oefeningen--index-v2.mp4",
       "poster": "/media/database-foundations/model-logisch-oefeningen--index-poster.jpg",
       "captions": "/media/database-foundations/model-logisch-oefeningen--index.ar.vtt",
@@ -855,12 +855,12 @@
     },
     "/book/database-foundations/sql-kookclub/index/": {
       "label": "الفصل الثالث والعشرون · تمارين نادي الطبخ",
-      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-kookclub--index-v2.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/database-foundations--sql-kookclub--index-v3.mp4",
       "poster": "/media/database-foundations/sql-kookclub--index-poster.jpg",
       "captions": "/media/database-foundations/sql-kookclub--index.ar.vtt",
       "duration": "2:57",
-      "bytes": 4984315,
-      "sha256": "aebaedaa93e60b4304918a9ff052cf821165f4d74909e47e3a1aac736e1ddad4",
+      "bytes": 4998657,
+      "sha256": "39845bcc40c49abbfcdbe6f504dd2d8afd7a472d447d9fadaa29bff522663b37",
       "added": "2026-12-14"
     },
     "/book/database-foundations/sql-limit/index/": {
