@@ -38,6 +38,16 @@ import re
 import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+VIDEO_MAP = os.path.join(REPO, "src", "lib", "video-map.json")
+
+
+def row_label(key):
+    """The label src/lib/video-map.json prints for a page, or "" when it has no row."""
+    try:
+        rows = json.load(open(VIDEO_MAP, encoding="utf-8")).get("videos") or {}
+    except (OSError, ValueError):
+        return ""
+    return ((rows.get(key) or {}).get("label") or "").strip()
 MANIFEST = os.path.join(REPO, "src", "lib", "generated", "manifest.json")
 LICENCES = os.path.join(REPO, "video", "licences.tsv")
 
@@ -256,7 +266,12 @@ def plan(spec_path, manifest, order, licences, deeds):
             return None, ["the next page: " + why]
         number, latin, arabic = parsed
         if number:
-            byline = "القسم %s" % number.translate(DIGITS).replace(".", "٫")
+            # The byline is the label the destination page prints under its own video,
+            # read from the map, so the card and the row cannot name the page two ways.
+            # A destination with no row yet falls back to the bare number, which is the
+            # terse form that made six cards disagree with six rows on 19 Dec.
+            byline = row_label("/book/%s/%s/%s/" % (book, chapter, nxt)) or \
+                "القسم %s" % number.translate(DIGITS).replace(".", "٫")
             narration = "في الصفحة التالية %s." % arabic
         else:
             # an index page inside the chapter: it opens the sections that follow it
@@ -285,6 +300,9 @@ def plan(spec_path, manifest, order, licences, deeds):
         "title_en": latin,
         "title_px": 78,
         "byline": byline,
+        # The label already names the destination, so the card must not print the name
+        # twice: the renderer drops the headline and gives the byline the headline size.
+        "byline_carries_name": bool(row_label(url)) and arabic and arabic in byline,
         "url": url,
         "note": credit_line(licences[book], deeds)[0],
         "narration": narration,

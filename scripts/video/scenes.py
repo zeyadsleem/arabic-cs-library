@@ -319,6 +319,16 @@ def title(scene: dict) -> str:
 </div>"""
 
 
+def _byline_px(title_px):
+    """The byline's size when it carries the destination's whole label.
+
+    It takes the headline's role, so it takes most of the headline's size, but a label
+    runs to two scripts and about 43 characters at its longest in the map; at 78px it
+    reached the URL line. 56px keeps the focal point and leaves the gap.
+    """
+    return min(56, max(34, int(title_px * 0.72)))
+
+
 def closing(scene: dict) -> str:
     """Last card: where the reader goes next, and the attribution.
 
@@ -356,10 +366,10 @@ def closing(scene: dict) -> str:
 <div class="zone">
   <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
   {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if (scene.get("title_en") and not scene.get("latin_title_only") and not _repeats_title(scene)) else ""}
-  <h1 dir="{title_dir}" style="{title_align}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc_isolated(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>
+  {'' if scene.get("byline_carries_name") else f'<h1 dir="{title_dir}" style="{title_align}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc_isolated(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>'}
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
-  <div style="font-size:34px;font-weight:500">{esc(scene.get("byline", ""))}</div>
-  <div class="mono" style="font-size:26px;color:#14524a;margin-top:12px;text-align:right">{esc(scene.get("url", ""))}</div>
+  <div dir="auto" style="font-size:{_byline_px(title_px) if scene.get("byline_carries_name") else 34}px;font-weight:500;line-height:1.25">{esc(scene.get("byline", ""))}</div>
+  <div class="mono" style="font-size:26px;color:#14524a;margin-top:{26 if scene.get("byline_carries_name") else 12}px;text-align:right">{esc(scene.get("url", ""))}</div>
   <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right">{esc_isolated(scene.get("note", ""))}</div>
 </div>"""
 
