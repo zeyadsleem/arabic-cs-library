@@ -1,6 +1,7 @@
-# Specs that still carry a bidi isolate, and how many. A queue, not a pass.
-# A file here is a defect awaiting a strip; a file NOT here fails the run.
-# This list is meant to empty: when the cleanup lands, regenerate it and it
-# should hold nothing but this header.
-video/specs/500-lines/blockcode--index.json	1
-video/specs/hono/middleware-builtin--timing.json	4
+# Specs that legitimately carry a bidi isolate: an allowlist, not a queue.
+# A mixed-script heading has no render-time wrapper the way a closing card's licence
+# line does, so the mark can only live in the source and is kept.
+# Every row carries the reason it is kept, in its own words. A file NOT here fails the
+# run, and a row with no reason fails it too, because each row is a claim.
+video/specs/500-lines/blockcode--index.json	2	RLI and PDI around the Latin token in the card's own mixed-script heading; a heading has no card wrapper to carry the mark, so it stays in the source
+video/specs/hono/middleware-builtin--timing.json	4	LRI and PDI twice, once in head_right and once in the first scene's title, wrapping Server-Timing inside Arabic; both are headings, not a closing card's licence line

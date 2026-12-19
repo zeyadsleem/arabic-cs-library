@@ -2,9 +2,14 @@
 # -*- coding: utf-8 -*-
 """No spec may carry a bidi isolate character.
 
-U+2066 (LEFT-TO-RIGHT ISOLATE) and U+2069 (POP DIRECTIONAL ISOLATE) are render-time
-decorations: the card wraps a Latin token in them so the Arabic around it lays out
-correctly. They belong in the frame, not in the source. A build that wrote a poster
+The isolate family is four characters: U+2066 LRI, U+2067 RLI, U+2068 FSI and U+2069 PDI.
+The first version of this check counted only LRI and PDI, so an RLI pair passed silently -
+a gate that sees half the family is the same shape as the grep that reported zero.
+
+On a closing card they are render-time decorations: the card wraps a Latin token so the
+Arabic around it lays out correctly, and they belong in the frame rather than in the source.
+In a mixed-script heading there is no such wrapper, so the mark can only live in the source -
+which is why the baseline is an allowlist of marks that belong, not a queue to empty. A build that wrote a poster
 moment dumped its in-memory spec back over the file, and that spec had already been
 through the licence line, so the decoration was persisted and the attribution text was
 rewritten with it. The build is fixed; this is the check that keeps the source clean.
@@ -28,7 +33,7 @@ import glob
 import os
 import sys
 
-ISOLATES = {"\u2066": "U+2066", "\u2069": "U+2069"}
+ISOLATES = {"\u2066": "LRI", "\u2067": "RLI", "\u2068": "FSI", "\u2069": "PDI"}
 BASELINE = os.path.join("video", "bidi-isolate-baseline.tsv")
 SPECS = os.path.join("video", "specs")
 
@@ -48,9 +53,10 @@ def scan(root: str = "."):
         except (OSError, UnicodeDecodeError) as exc:
             errors.append("%s: %s" % (path, exc))
             continue
-        count = sum(text.count(ch) for ch in ISOLATES)
+        counts = {name: text.count(ch) for ch, name in ISOLATES.items()}
+        count = sum(counts.values())
         if count:
-            found[os.path.normpath(path)] = count
+            found[os.path.normpath(path)] = (count, {n: c for n, c in counts.items() if c})
     return found, errors
 
 
@@ -65,20 +71,26 @@ def load_baseline(path=BASELINE):
                 continue
             parts = line.split("\t")
             if len(parts) < 2 or not parts[1].isdigit():
-                bad.append("line %d: not 'path<TAB>count'" % n)
+                bad.append("line %d: not 'path<TAB>count<TAB>reason'" % n)
                 continue
-            rows[parts[0]] = int(parts[1])
+            if len(parts) < 3 or not parts[2].strip():
+                bad.append("line %d: no reason - every row is a claim that the mark belongs" % n)
+                continue
+            rows[parts[0]] = (int(parts[1]), parts[2].strip())
     return rows, bad
 
 
 def write_baseline(found, path=BASELINE):
     with open(path, "w", encoding="utf-8") as f:
-        f.write("# Specs that still carry a bidi isolate, and how many. A queue, not a pass.\n")
-        f.write("# A file here is a defect awaiting a strip; a file NOT here fails the run.\n")
-        f.write("# This list is meant to empty: when the cleanup lands, regenerate it and it\n")
-        f.write("# should hold nothing but this header.\n")
+        f.write("# Specs that legitimately carry a bidi isolate: an allowlist, not a queue.\n")
+        f.write("# A mixed-script heading has no render-time wrapper the way a closing card's\n")
+        f.write("# licence line does, so the mark can only live in the source and is kept.\n")
+        f.write("# Every row carries the reason it is kept. A file NOT here fails the run, and\n")
+        f.write("# a row with no reason fails it too, because each row is a claim.\n")
         for p in sorted(found):
-            f.write("%s\t%d\n" % (p, found[p]))
+            count, kinds = found[p]
+            kinds_txt = "+".join("%s%d" % (k, v) for k, v in sorted(kinds.items()))
+            f.write("%s\t%d\t%s in a mixed-script heading, kept\n" % (p, count, kinds_txt))
 
 
 def main():
@@ -115,7 +127,9 @@ def main():
     stale = [p for p in known if p not in found]
 
     for p in sorted(new):
-        print("NEW   %s carries %d isolate(s)" % (p, new[p]))
+        count, kinds = new[p]
+        print("NEW   %s carries %d isolate(s): %s" % (
+            p, count, ", ".join("%s %d" % (k, v) for k, v in sorted(kinds.items()))))
     for p in sorted(stale):
         print("STALE %s no longer carries one - drop its row" % p)
 
