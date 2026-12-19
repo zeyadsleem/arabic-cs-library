@@ -1,49 +1,23 @@
 # Rights holds
 
 What the pipeline must not publish, and what the registry records that no hold
-covers. Per-book licence facts come from `video/licences.tsv`; what is actually
-served comes from `src/lib/video-map.json`. Counts below are as of 19 Dec 2026.
+covers. A hold is a stop on publishing, not a takedown of what is already served.
+Per-book licence facts come from `video/licences.tsv`; what is actually served
+comes from `src/lib/video-map.json`. Counts below are as of 19 Dec 2026.
 
-**Held rather than published: 97 of the 531 map rows.** 8 NoDerivatives, 28
-use-the-index-luke frozen, 61 backend-first-principles held for stating no
-licence. The NC section below is a constraint on how content is used, not a hold
-on publishing, so it is counted separately.
+**Held rather than published: 28 of the 531 map rows**, all of them
+use-the-index-luke under the user's 18 Dec freeze. The NoDerivatives books and
+the no-licence books publish on his permission of 16 Dec; the NC section below is
+a constraint on how content is used, not a hold on publishing, so it is counted
+separately.
 
 ## Holds
-
-### NoDerivatives books: nothing new until the user decides
-
-An Arabic translation of a NoDerivatives work is a derivative the licence
-forbids, so no film, card, clip or row is produced for these books.
-
-Seven books, all CC BY-NC-ND 4.0: crafting-interpreters, dive-into-systems,
-game-programming-patterns, hpbn, introtcs, network-security, ocaml-cs3110.
-
-Eight films from them are in the map and are served on the site. All eight were
-added on 2026-12-12, before the hold of 16 Dec. They are a pre-existing state the
-user has not ruled on, not permission for more: nothing new is built for these
-books, and nobody should read their presence as a licence.
 
 ### use-the-index-luke: frozen
 
 The user's instruction of 18 Dec: no cards, no clips, no rows, no captions,
 nothing pulled, until he answers. 28 films are in the map. Four of them have no
 subtitle track and stay that way; the freeze is the reason, not a backlog.
-
-### backend-first-principles: held, the source states no licence
-
-The registry records `none stated` for this book, with the credit
-"المصدر لا يذكر ترخيصًا", and no permission from its author is on record. A source
-that states no licence is all rights reserved, so a published Arabic translation
-of it is a derivative nobody has granted, which puts it in the same class as the
-NoDerivatives books rather than in the attribution-only class the rest of the
-no-licence books sit in.
-
-61 films are in the map and are served. They are a pre-existing state the user has
-not ruled on, not permission for more: nothing new is built, described, published
-to YouTube or sent to the archive for this book until he decides. The description
-builder refuses it by design, because its required_credit has no author-only part,
-and the test that asserts that refusal stays.
 
 ### NonCommercial content: non-commercial only
 
@@ -81,15 +55,39 @@ Eighteen books, 83 films:
 The eight NoDerivatives films in the table are the same eight the ND hold
 describes; they carry both constraints.
 
+## Released
+
+### NoDerivatives books: publishable on the user's permission
+
+An Arabic translation of a NoDerivatives work is a derivative the licence
+forbids, so the hold of 16 Dec kept these seven books out until the user ruled.
+He ruled that same morning, at 08:46, in the app chat
+(`ingressevent-01M9YSMK25WCW7WX8AS4HTMY1Y`), in his own words:
+
+> عادي انا واخد إذن وده ارفعه ارشيف عادى بابليك
+
+He has permission, and it goes to the archive as public, normally. On that reply
+these books publish: archive public, YouTube unlisted, like everything else in
+that class. The scope acted on is main's reading of the reply, taken on 19 Dec:
+the exception item and these rows publish normally, and the freeze below stays.
+
+Seven books, all CC BY-NC-ND 4.0: crafting-interpreters, dive-into-systems,
+game-programming-patterns, hpbn, introtcs, network-security, ocaml-cs3110.
+
+Eight films from them are in the map and are served on the site, all added on
+2026-12-12. The licence still asks for attribution on every page; that work is
+tracked on its own item and is not a publishing condition here.
+
 ## Restrictions the registry records that no hold names
 
 These are not new holds. They are recorded per book and need the user's ruling
 before anything is built on them.
 
-- **No licence stated at all: 15 books, 147 films**, once
-  backend-first-principles is taken out of this list and held above. The
-  registry's basis is attribution only, with the credit
-  "المصدر لا يذكر ترخيصًا" printed on every card. Four of these state a reservation in the source's own words and are the
+- **No licence stated at all: 16 books, 208 films.** The registry's basis is
+  attribution only, with the credit "المصدر لا يذكر ترخيصًا" printed on every
+  card, and the user's instruction of 16 Dec that everything outside the held
+  list goes out covers these too. backend-first-principles (61 films) was held
+  for part of 19 Dec and released the same day: it was never in the held list. Four of these state a reservation in the source's own words and are the
   ones to read first: use-the-index-luke (28 films, "All righs reserved", sic),
   mckinsey-ar (1, a limited internal non-commercial reading licence),
   postgres-internals (1, the author keeps copyright), go101-ar (0 films, all
