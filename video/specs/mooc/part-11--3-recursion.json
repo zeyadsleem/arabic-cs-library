@@ -1,0 +1,169 @@
+{
+ "id": "mooc/part-11--3-recursion",
+ "book": "mooc",
+ "title": "Recursion (التعاود)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 11 · Comprehensions and recursion (الجزء 11 · الإدراكات والتعاود)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-11-3-p01",
+   "eyebrow": "دالة تنادي نفسها",
+   "eyebrow_en": "A function that calls itself",
+   "title": "التعاود",
+   "title_en": "Recursion",
+   "title_px": 96,
+   "byline": "الجزء 11 · القسم الثالث · التعاود",
+   "lede": "دالة تنادي نفسها على مسألة أصغر، وتتوقف عند حالة صغيرة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "دالة تنادي نفسها"
+    },
+    {
+     "value": "1",
+     "label": "شرط توقف لا بدّ منه"
+    },
+    {
+     "value": "0",
+     "label": "نهاية للنداء بلا شرط"
+    }
+   ],
+   "narration": "الدالة تستطيع أن تنادي نفسها، والتعاود هو أن تُحلّ المسألة بحلّ نسخة أصغر منها. وبدون شرط توقف تنادي الدالة نفسها بلا نهاية، حتى ترفع بايثون خطأ في تجاوز العمق. فالشرط هو نصف الفكرة.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-3-p02",
+   "kicker": "الجزء 11 · القسم الثالث",
+   "kicker_en": "Part 11 · Section 3",
+   "title": "شرط التوقف",
+   "title_en": "The base case",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "حالة صغيرة تُحلّ مباشرة",
+    "وبلا شرط لا ينتهي النداء",
+    "وكل نداء يقترب منها"
+   ],
+   "narration": "كل دالة تعاودية تحتاج حالة صغيرة تُحلّ بلا نداء جديد، ويُسمّى ذلك شرط التوقف. وكل نداء يجب أن يقترب من هذه الحالة، وإلا دارت الدالة على نفسها. والمثال البسيط: املأ القائمة حتى يبلغ طولها عشرة.",
+   "code": "def fill_list(numbers: list):\n    if len(numbers) < 10:\n        numbers.append(0)\n        fill_list(numbers)",
+   "code_caption": "كل نداء يقترب من العشرة",
+   "reveal_at": "auto",
+   "duration": 22.29
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-3-p03",
+   "kicker": "الجزء 11 · القسم الثالث",
+   "kicker_en": "Part 11 · Section 3",
+   "title": "التعاود مع الإرجاع",
+   "title_en": "Recursion that returns",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "القيمة تعود من النداء الداخلي",
+    "ثم تُستخدم في الخارجي",
+    "فتُبنى النتيجة طبقة طبقة"
+   ],
+   "narration": "الدالة التعاودية قد تُعيد قيمة، وهي حينها تبني النتيجة من الطبقة الأعمق إلى الأعلى: كل نداء يحصل على نتيجة النداء الأصغر، ويعمل عليها، ويُعيد نتيجته. والمضروب مثال واضح: مضروب العدد هو العدد في مضروب ما قبله.",
+   "code": "def factorial(n: int):\n    if n < 2:\n        return 1\n    return n * factorial(n - 1)",
+   "code_caption": "النتيجة تعود طبقة بعد طبقة",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-3-p04",
+   "kicker": "الجزء 11 · القسم الثالث",
+   "kicker_en": "Part 11 · Section 3",
+   "title": "التعاود أم الحلقة",
+   "title_en": "Recursion or a loop",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "كل تعاود يمكن كتابته بحلقة",
+    "والتعاود أوضح حين تصعب الحلقة",
+    "فاختر ما يُقرأ"
+   ],
+   "narration": "كل ما يُكتب بالتعاود يمكن كتابته بحلقة، وبالعكس. والتعاود يوضّح المسائل التي تُحلّ بطبيعتها إلى نسخة أصغر منها، كالأقواس المتوازنة أو البحث الثنائي. وحين تكون الحلقة أوضح، فالحلقة هي الجواب.",
+   "reveal_at": "auto",
+   "duration": 19.11
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-3-p05",
+   "kicker": "الجزء 11 · القسم الثالث",
+   "kicker_en": "Part 11 · Section 3",
+   "title": "البحث الثنائي",
+   "title_en": "Binary search",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "قائمة مرتّبة ونصف يُستبعد",
+    "وكل نداء يقصّ النطاق",
+    "فيصل بسرعة إلى الجواب"
+   ],
+   "narration": "البحث الثنائي مثال جميل: في قائمة مرتّبة، انظر إلى الوسط، فإن كان الهدف أصغر فابحث في النصف الأول، وإلا في الثاني. وكل نداء يقصّ النطاق إلى نصفه، فيصل إلى الجواب في خطوات قليلة. والتوقف حين يفرغ النطاق.",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-11-3-p06",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قواعد للتعاود",
+   "title_en": "Three rules for recursion",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "حالة صغيرة تُحلّ مباشرة",
+    "وكل نداء يقترب منها",
+    "والنتيجة تُبنى عند العودة"
+   ],
+   "narration": "خلاصة: اكتب حالة صغيرة تُحلّ بلا نداء، واجعل كل نداء يقترب منها، وابنِ النتيجة عند العودة. وبهذه الثلاث ينتهي التعاود ويُعطي جوابًا صحيحًا.",
+   "reveal_at": "auto",
+   "duration": 14.65
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-11-3-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المزيد من أمثلة التعاود",
+   "title_en": "More Recursion Examples",
+   "title_px": 84,
+   "byline": "الجزء 11 · القسم الرابع · المزيد من أمثلة التعاود",
+   "url": "/book/mooc/part-11/4-more-recursion-examples/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية التعاود على الأشجار: عقدة تحمل عقدتين، والمرور عليها تلقائيًا.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-11--3-recursion.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

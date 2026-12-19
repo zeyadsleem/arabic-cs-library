@@ -1,0 +1,127 @@
+{
+ "id": "mooc/part-9--index",
+ "book": "mooc",
+ "title": "Part 9 (الجزء 9)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 9 · Objects and references (الجزء 9 · الكائنات والمراجع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-9-index-p01",
+   "eyebrow": "خريطة الجزء التاسع",
+   "eyebrow_en": "The map of part 9",
+   "title": "الجزء التاسع: الكائنات والمراجع",
+   "title_en": "Part 9",
+   "title_px": 96,
+   "byline": "الجزء 9 · ستة أقسام",
+   "lede": "الكائن قيمة كغيرها: تُمرَّر مرجعًا، وتُركَّب، وتُغلَّف.",
+   "stats": [
+    {
+     "value": "6",
+     "label": "أقسام يبنيها الجزء"
+    },
+    {
+     "value": "1",
+     "label": "فكرة تفسّر الكل: المرجع"
+    },
+    {
+     "value": "1",
+     "label": "باب واحد للتعديل"
+    }
+   ],
+   "narration": "الجزء التاسع يعامل الكائن كما تعامل بايثون: قيمة كغيرها. فيبدأ بالمراجع، ثم يجعل الكائن خاصية لكائن آخر، ثم يغلّفه فلا تُلمس بياناته إلا بطرق، ثم يعرض نطاق الطرق وخصائص الصنف وأمثلة أكبر.",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-index-p02",
+   "kicker": "الجزء 9 · نظرة عامة",
+   "kicker_en": "Part 9 · Overview",
+   "title": "مراجع وتركيب",
+   "title_en": "References and composition",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "المتغيّر يحمل مرجعًا",
+    "والكائن يُمرَّر إلى الدوال",
+    "والكائن خاصية لكائن"
+   ],
+   "narration": "يبدأ الجزء بالمراجع: المتغيّر يحمل مرجعًا إلى الكائن، فتمرير كائن إلى دالة يمرّر المرجع، وتعديله يظهر في الأصل. ثم يجعل الكائن خاصية لكائن آخر، فتبنى نماذج مركّبة: مقرر منجَز يحمل طالبًا، وفريق يحمل لاعبين.",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-index-p03",
+   "kicker": "الجزء 9 · نظرة عامة",
+   "kicker_en": "Part 9 · Overview",
+   "title": "تغليف ونطاق",
+   "title_en": "Encapsulation and scope",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "خصائص خاصة وطرق عامة",
+    "ونطاق لكل طريقة",
+    "وخصائص تخصّ الصنف"
+   ],
+   "narration": "ثم يأتي التغليف: خصائص خاصة لا تُلمس من الخارج، وطرق وحدها تعدّلها بعد فحص. وبعده نطاق الطرق: أي طريقة يحتاجها العميل وأيها داخلية. ويُختم الجزء بخصائص تخصّ الصنف نفسه لا نسخة واحدة، وبأمثلة تجمع كل ذلك.",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-9-index-p04",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قدرات جديدة",
+   "title_en": "Three new abilities",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "تفهم المرجع",
+    "وتركّب الكائنات",
+    "وتحمي البيانات بطرق"
+   ],
+   "narration": "بعد هذا الجزء تفهم ما يعنيه تمرير كائن، وتركّب كائنات داخل كائنات، وتحمي بيانات كائنك بطرق تفحص قبل أن تعدّل. وبهذه الثلاث يصير تصميمك أقرب إلى الواقع.",
+   "reveal_at": "auto",
+   "duration": 17.2
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-9-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الكائنات والمراجع",
+   "title_en": "Objects and References",
+   "title_px": 84,
+   "byline": "الجزء 9 · القسم الأول · الكائنات والمراجع",
+   "url": "/book/mooc/part-9/1-objects-and-references/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "نبدأ من القسم الأول: الكائنات والمراجع، وكيف تُمرَّر بين الدوال.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-9--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

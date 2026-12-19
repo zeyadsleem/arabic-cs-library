@@ -1,0 +1,148 @@
+{
+ "id": "mooc/part-9--5-class-attributes",
+ "book": "mooc",
+ "title": "Class Attributes (صفات الصنف)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 9 · Objects and references (الجزء 9 · الكائنات والمراجع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-9-5-p01",
+   "eyebrow": "بيانات تخصّ الصنف",
+   "eyebrow_en": "Data that belongs to the class",
+   "title": "صفات الصنف",
+   "title_en": "Class Attributes",
+   "title_px": 96,
+   "byline": "الجزء 9 · القسم الخامس · صفات الصنف",
+   "lede": "قيمة واحدة تشترك فيها كل النسخ، وطريقة تُنادى بلا كائن.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "قيمة لكل الصنف"
+    },
+    {
+     "value": "1",
+     "label": "طريقة بلا كائن"
+    },
+    {
+     "value": "0",
+     "label": "نسخة في كل كائن"
+    }
+   ],
+   "narration": "لكل كائن قيمه الخاصة، لكن بعض البيانات تخصّ الصنف كله: نسبة فائدة عامة، أو عدّاد لكل النسخ. هذه تُكتب في تعريف الصنف لا في بانيه، فتصير قيمة واحدة تشترك فيها النسخ كلها.",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-5-p02",
+   "kicker": "الجزء 9 · القسم الخامس",
+   "kicker_en": "Part 9 · Section 5",
+   "title": "متغيّر الصنف",
+   "title_en": "The class variable",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "يُعرَّف في تعريف الصنف",
+    "ويُقرأ باسم الصنف",
+    "وتشترك فيه كل النسخ"
+   ],
+   "narration": "متغيّر الصنف يُعرَّف في تعريف الصنف خارج الباني، ويُقرأ باسم الصنف ثم نقطة ثم اسمه، لا من الكائن. وكل النسخ تراه، فحين يتغيّر يتغيّر ما تحسبه الطرق كلها. وهو مناسب لما هو قاعدة عامة لا حالة فردية.",
+   "code": "class SavingsAccount:\n    general_rate = 0.03\n\nprint(SavingsAccount.general_rate)",
+   "code_caption": "قيمة تُقرأ من الصنف",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-5-p03",
+   "kicker": "الجزء 9 · القسم الخامس",
+   "kicker_en": "Part 9 · Section 5",
+   "title": "طريقة الصنف",
+   "title_en": "The class method",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "لا تحتاج كائنًا",
+    "تُنادى باسم الصنف",
+    "فتخدم الصنف لا نسخة"
+   ],
+   "narration": "طريقة الصنف لا ترتبط بنسخة، وتُنادى باسم الصنف بلا إنشاء كائن. وهي مفيدة للأدوات التي تخصّ النوع كله: التحقق من صيغة رقم، أو عدّ ما أُنشئ من كائنات. وتميّزها زينة خاصة فوق تعريفها.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-5-p04",
+   "kicker": "الجزء 9 · القسم الخامس",
+   "kicker_en": "Part 9 · Section 5",
+   "title": "أي قيمة في أي مكان",
+   "title_en": "Which value where",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "القيمة الفردية في الكائن",
+    "والعامة في الصنف",
+    "والتعديل باسم الصنف"
+   ],
+   "narration": "القاعدة العملية: القيمة التي تختلف من كائن لآخر مكانها الكائن، والقيمة التي تشترك فيها النسخ مكانها الصنف. وتعديل قيمة الصنف يقع باسمه، فيراه الجميع. وإن أسندت إلى الكائن قيمة بالاسم نفسه، حجبت قيمة الصنف عنه وحده.",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-9-5-p05",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "قاعدتان",
+   "title_en": "Two rules",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "ما يشترك فيه الكل للصنف",
+    "وما يخصّ واحدًا للكائن",
+    "والطريقة قد تخدم الصنف كله"
+   ],
+   "narration": "خلاصة: ما تشترك فيه النسخ مكانه الصنف، وما يخصّ كائنًا مكانه الكائن، وبعض الطرق تخدم الصنف كله فلا تحتاج كائنًا. وبهذا التمييز يبقى كل شيء في مكانه الصحيح.",
+   "reveal_at": "auto",
+   "duration": 17.83
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-9-5-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مزيد من الأمثلة على الأصناف",
+   "title_en": "More Examples with Classes",
+   "title_px": 84,
+   "byline": "الجزء 9 · القسم السادس · مزيد من الأمثلة على الأصناف",
+   "url": "/book/mooc/part-9/6-more-examples-with-classes/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية أمثلة تجمع كل ما سبق: نقطة وخط، وقيم افتراضية، وحقيبة وصندوق شحن.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-9--5-class-attributes.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

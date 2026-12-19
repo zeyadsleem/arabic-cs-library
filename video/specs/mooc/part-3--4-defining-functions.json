@@ -1,0 +1,173 @@
+{
+ "id": "mooc/part-3--4-defining-functions",
+ "book": "mooc",
+ "title": "Defining Functions (تعريف الدوال)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 3 · Loops and Strings (الجزء 3 · الحلقات والسلاسل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-3-4-p01",
+   "eyebrow": "اسم لكتلة شيفرة",
+   "eyebrow_en": "A name for a block",
+   "title": "تعريف الدوال",
+   "title_en": "Defining Functions",
+   "title_px": 96,
+   "byline": "الجزء 3 · القسم الرابع · تعريف الدوال",
+   "lede": "كتلة لها اسم، تستدعيها متى شئت، وتمرّر إليها ما تحتاجه.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "كلمة تفتح التعريف"
+    },
+    {
+     "value": "0",
+     "label": "حدّ لعدد الوسائط"
+    },
+    {
+     "value": "1",
+     "label": "نداء يكرّر الكتلة"
+    }
+   ],
+   "narration": "استعملت دوالًا جاهزة مثل الطباعة والقراءة وقياس الطول. الآن تكتب دالتك: كتلة من الشيفرة لها اسم، تُعرَّف مرة، وتُستدعى كلما احتجت، ويمكن أن تأخذ قيمًا منك لتعمل عليها.",
+   "reveal_at": "auto",
+   "duration": 17.83
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-4-p02",
+   "kicker": "الجزء 3 · القسم الرابع",
+   "kicker_en": "Part 3 · Section 4",
+   "title": "تعريف الدالة",
+   "title_en": "Defining a function",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "def ثم الاسم ثم أقواس",
+    "والكتلة بعدها مزاحة",
+    "ولا تعمل حتى تُستدعى"
+   ],
+   "narration": "تعريف الدالة يبدأ بالكلمة def، ثم اسم تختاره، ثم أقواس ونقطتان، ثم كتلة مزاحة. والتعريف وحده لا ينفّذ شيئًا: الكتلة تنتظر حتى تستدعي الدالة باسمها، فتعمل عندها. والاستدعاء المتكرر يعيد تنفيذ الكتلة نفسها.",
+   "code": "def message():\n    print(\"This is my very own function!\")\n\nmessage()\nmessage()",
+   "code_caption": "تعريف مرة، ونداء مرتين",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-4-p03",
+   "kicker": "الجزء 3 · القسم الرابع",
+   "kicker_en": "Part 3 · Section 4",
+   "title": "الوسائط",
+   "title_en": "Arguments",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الأقواس تستقبل قيمًا من الخارج",
+    "والمعامل اسم داخل التعريف",
+    "والمتغيّرات الخارجية لا تهمّه"
+   ],
+   "narration": "بين الأقواس في التعريف تضع اسم معامل، هو ما تستقبله الدالة من الخارج عند كل نداء. والقيمة التي تمرّرها تُسمّى وسيطًا. وأسماء المعاملات لا علاقة لها بأسماء المتغيّرات خارج الدالة، فالدالة تعمل بما يُمرَّر إليها لا بما في البرنامج.",
+   "code": "def hello(target):\n    print(\"Hello\", target)\n\nhello(\"Emily\")\nhello(\"world!\")",
+   "code_caption": "وسيط مختلف في كل نداء",
+   "reveal_at": "auto",
+   "duration": 24.84
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-4-p04",
+   "kicker": "الجزء 3 · القسم الرابع",
+   "kicker_en": "Part 3 · Section 4",
+   "title": "دوال تحسب",
+   "title_en": "Functions that compute",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "المعامل قد يكون عددًا",
+    "والكتلة قد تحمل شرطًا",
+    "ويمكن أن تحسب داخلها ثم تطبع"
+   ],
+   "narration": "يمكن أن يكون المعامل عددًا، فتحسب الدالة عليه وتطبع النتيجة، ويمكن أن تحمل الكتلة شرطًا يغيّر ما يُطبع بحسب الوسيط. وهكذا تصير الدالة وحدة صغيرة مكتفية بذاتها، تستدعيها بقيم مختلفة فتعطيك نتائج مختلفة.",
+   "code": "def squared(x):\n    print(f\"The square of the number {x} is {x * x}\")\n\nsquared(2)\nsquared(5)",
+   "code_caption": "دالة واحدة، وقيم مختلفة",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-4-p05",
+   "kicker": "الجزء 3 · القسم الرابع",
+   "kicker_en": "Part 3 · Section 4",
+   "title": "خطر المتغيّر العام",
+   "title_en": "The global trap",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الدالة ترى المتغيّرات الخارجية",
+    "فقد تستخدمها بدل الوسيط",
+    "والخطأ يصير خفيًّا"
+   ],
+   "narration": "الدالة تستطيع أن ترى المتغيّرات المعرّفة خارجها، وتُسمّى متغيّرات عامة. واستخدامها داخل الدالة عادة سيئة: قد تقرأ قيمة عامة بدل الوسيط الذي مرّرته، فيطبع البرنامج الشيء نفسه مهما غيّرت. والخطأ هنا لا يظهر، بل ينتج نتيجة خاطئة بصمت.",
+   "code": "name = \"Betty\"\n\ndef hello(given_name):\n    print(\"Hello\", name)\n\nhello(\"Steve\")",
+   "code_caption": "يطبع بيتي، لا ستيف",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-3-4-p06",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قواعد للدالة",
+   "title_en": "Three rules for a function",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "عرّفها قبل أن تستدعيها",
+    "ومرّر ما تحتاجه وسائط",
+    "ولا تعتمد على متغيّر خارجي"
+   ],
+   "narration": "خلاصة: عرّف الدالة قبل أن تستدعيها، ومرّر إليها ما تحتاجه في الوسائط، ولا تجعلها تعتمد على متغيّر خارجي. فتصير كل دالة قطعة مستقلة يمكن اختبارها وحدها.",
+   "reveal_at": "auto",
+   "duration": 16.56
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-3-4-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "محرر Visual Studio Code ومفسر Python وأداة التصحيح المدمجة",
+   "title_en": "The Visual Studio Code editor, Python interpreter and built-in debugging tool",
+   "title_px": 54,
+   "byline": "الجزء 4 · القسم الأول · المحرر والمفسّر",
+   "url": "/book/mooc/part-4/1-vscode/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الجزء الرابع ننتقل إلى محرر مستقل: المحرر والمفسّر التفاعلي وأداة التصحيح.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-3--4-defining-functions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

@@ -1,0 +1,128 @@
+{
+ "id": "mooc/part-1--index",
+ "book": "mooc",
+ "title": "Part 1 (الجزء 1)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 1 · Getting Started (الجزء 1 · البدء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-1-index-p01",
+   "eyebrow": "خريطة الجزء الأول",
+   "eyebrow_en": "The map of part 1",
+   "title": "الجزء الأول: البدء",
+   "title_en": "Part 1: Getting Started",
+   "title_px": 96,
+   "byline": "الجزء 1 · خمسة أقسام",
+   "lede": "من أول أمر يطبع سطرًا إلى برنامج يقرأ ويحسب ويقرّر.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "أقسام يبنيها الجزء"
+    },
+    {
+     "value": "3",
+     "label": "خطوات: اطبع واقرأ واحسب"
+    },
+    {
+     "value": "1",
+     "label": "قرار يختم الجزء"
+    }
+   ],
+   "narration": "الجزء الأول هو الأساس الذي يقوم عليه كل ما بعده: نبدأ بأمر واحد يطبع سطرًا، ثم نجعل البرنامج يقرأ ما يكتبه المستخدم، ثم نتعلّم المتغيّرات وأنواعها، فالحساب، وننتهي إلى أول قرار يختاره البرنامج بنفسه.",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-index-p02",
+   "kicker": "الجزء 1 · نظرة عامة",
+   "kicker_en": "Part 1 · Overview",
+   "title": "من الطباعة إلى الحساب",
+   "title_en": "From printing to arithmetic",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "أول أمر يطبع نصًا على الشاشة",
+    "ثم input يقرأ ما يكتبه المستخدم",
+    "والمتغيّر يحفظ القيمة لنستخدمها"
+   ],
+   "narration": "يبدأ الجزء بأمر الطباعة، ثم يضيف القراءة من المستخدم، فيصير البرنامج حوارًا. وبعدها تأتي المتغيّرات لتحفظ ما قُرئ وتعيد استخدامه، وتأتي الأعداد وأنواعها ليكون الحساب ممكنًا، فتصير الآلة حاسبة بين يديك.",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-index-p03",
+   "kicker": "الجزء 1 · نظرة عامة",
+   "kicker_en": "Part 1 · Overview",
+   "title": "القرار في النهاية",
+   "title_en": "The decision at the end",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الجملة الشرطية تختار بين بدائل",
+    "والشرط نتيجة صحيحة أو خاطئة",
+    "والمسافات البادئة تحدّد الكتلة"
+   ],
+   "narration": "يُختم الجزء بالجملة الشرطية: للمرة الأولى لا ينفّذ البرنامج كل سطوره، بل يختار. والشرط مقارنة نتيجتها صحيحة أو خاطئة، والكتلة التي يحكمها يعرفها بايثون من الإزاحة. وهذه البنية سترافقك في كل برنامج بعده.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-1-index-p04",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "أربع قدرات بعد الجزء",
+   "title_en": "Four abilities after part 1",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "تطبع وتقرأ",
+    "وتخزّن في متغيّرات",
+    "وتحسب بأنواع صحيحة",
+    "وتقرّر بجملة شرطية"
+   ],
+   "narration": "بعد هذا الجزء تستطيع أن تطبع وتقرأ، وأن تخزّن في متغيّرات، وأن تحسب مع الانتباه إلى النوع، وأن تقرّر بجملة شرطية. وهذه أربع قدرات تبني عليها بقية الدورة.",
+   "reveal_at": "auto",
+   "duration": 17.83
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-1-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البدء",
+   "title_en": "Getting Started",
+   "title_px": 84,
+   "byline": "الجزء 1 · القسم الأول · البدء",
+   "url": "/book/mooc/part-1/1-getting-started/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "نبدأ من القسم الأول: أول برنامج بايثون، وأمر واحد يطبع سطرًا على الشاشة.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-1--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

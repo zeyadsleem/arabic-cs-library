@@ -1,0 +1,193 @@
+{
+ "id": "mooc/part-5--3-dictionary",
+ "book": "mooc",
+ "title": "Dictionary (القاموس)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 5 · Lists and other structures (الجزء 5 · القوائم والبنى الأخرى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-5-3-p01",
+   "eyebrow": "مفتاح بدل فهرس",
+   "eyebrow_en": "A key instead of an index",
+   "title": "القاموس",
+   "title_en": "Dictionary",
+   "title_px": 96,
+   "byline": "الجزء 5 · القسم الثالث · القاموس",
+   "lede": "قيمة تُطلب باسمها لا برقمها، ومفتاح لا يتكرر، وقيم من أي نوع.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مفتاح لكل قيمة"
+    },
+    {
+     "value": "0",
+     "label": "تكرار للمفتاح الواحد"
+    },
+    {
+     "value": "2",
+     "label": "أقواس لإنشاء قاموس"
+    }
+   ],
+   "narration": "القائمة تصل إلى عناصرها بالفهرس، وهذا يلزمك أن تعرف الرقم أو تمرّ على الكل. القاموس يصل إليها بالمفتاح: تكتب اسم الشيء فتجد قيمته. وهو الأنسب حين تكون البيانات أزواجًا من اسم وقيمة.",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-3-p02",
+   "kicker": "الجزء 5 · القسم الثالث",
+   "kicker_en": "Part 5 · Section 3",
+   "title": "الإنشاء والوصول",
+   "title_en": "Creating and reading",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "قوسان معقوفان ينشئان قاموسًا",
+    "والمفتاح بين مربعين",
+    "و in تسأل هل المفتاح موجود"
+   ],
+   "narration": "القاموس يُنشأ بقوسين معقوفين فارغين، ثم تضيف إليه أزواجًا: مفتاح بين قوسين مربعين، ثم علامة يساوي، ثم القيمة. وتصل إلى القيمة بالمفتاح نفسه. وقبل ذلك اسأل بالمشغّل in هل المفتاح موجود، وإلا رفعت بايثون خطأً.",
+   "code": "my_dictionary = {}\n\nmy_dictionary[\"apina\"] = \"monkey\"\nmy_dictionary[\"banaani\"] = \"banana\"\n\nif \"apina\" in my_dictionary:\n    print(my_dictionary[\"apina\"])",
+   "code_caption": "قاموس من كلمتين",
+   "reveal_at": "auto",
+   "duration": 22.29
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-3-p03",
+   "kicker": "الجزء 5 · القسم الثالث",
+   "kicker_en": "Part 5 · Section 3",
+   "title": "المفاتيح والقيم",
+   "title_en": "Keys and values",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "المفتاح لا يتكرر",
+    "وإسناد مفتاح موجود يستبدل قيمته",
+    "والمفتاح يجب أن يكون ثابتًا"
+   ],
+   "narration": "المفتاح لا يظهر في القاموس أكثر من مرة: إن أسندت إلى مفتاح موجود قيمة جديدة، استبدلت القديمة. ويجب أن يكون المفتاح غير قابل للتغيير، فالنص والعدد يصلحان، والقائمة لا تصلح لأنها تتغيّر. أما القيم فمن أي نوع شئت، حتى قائمة أو قاموس.",
+   "code": "results = {}\nresults[\"Mary\"] = 4\nresults[\"Mary\"] = 5\nprint(results[\"Mary\"])",
+   "code_caption": "القيمة الأخيرة تحلّ محلّ الأولى",
+   "reveal_at": "auto",
+   "duration": 26.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-3-p04",
+   "kicker": "الجزء 5 · القسم الثالث",
+   "kicker_en": "Part 5 · Section 3",
+   "title": "المرور على القاموس",
+   "title_en": "Walking a dictionary",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الحلقة تمرّ على المفاتيح",
+    "ويمكن طلب المفتاح والقيمة معًا",
+    "والمفتاح يعطي القيمة"
+   ],
+   "narration": "الحلقة for تمرّ على القاموس فتعطيك المفاتيح واحدًا واحدًا، ومن المفتاح تصل إلى القيمة. وإن أردت الاثنين معًا في الدورة نفسها، فاستخدم items فتعطيك أزواجًا من مفتاح وقيمة تُفكّ إلى متغيّرين.",
+   "code": "for key in my_dictionary:\n    print(\"key:\", key)\n    print(\"value:\", my_dictionary[key])\n\nfor key, value in my_dictionary.items():\n    print(key, value)",
+   "code_caption": "مرة بالمفاتيح، ومرة بالأزواج",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-3-p05",
+   "kicker": "الجزء 5 · القسم الثالث",
+   "kicker_en": "Part 5 · Section 3",
+   "title": "العدّ والتصنيف",
+   "title_en": "Counting and grouping",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "القاموس يعدّ التكرار",
+    "وابدأ العدّ من صفر",
+    "والقيمة قد تكون قائمة"
+   ],
+   "narration": "من أقوى استخدامات القاموس العدّ: تمرّ على العناصر، وتزيد قيمة المفتاح بواحد إن كان موجودًا، وإلا أنشأته بواحد. وبالطريقة نفسها تصنّف: تجعل القيمة قائمة، وتضيف كل عنصر إلى قائمة مفتاحه، فتحصل على مجموعات في خطوة واحدة.",
+   "code": "def counts(words: list):\n    result = {}\n    for word in words:\n        if word not in result:\n            result[word] = 0\n        result[word] += 1\n    return result",
+   "code_caption": "مفتاح لكل كلمة، وقيمة هي عددها",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-3-p06",
+   "kicker": "الجزء 5 · القسم الثالث",
+   "kicker_en": "Part 5 · Section 3",
+   "title": "الحذف والبيانات المهيكلة",
+   "title_en": "Deleting and structuring",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "del تحذف بالمفتاح",
+    "والحذف لمفتاح غائب يرفع خطأ",
+    "والقاموس يصف كائنًا واحدًا"
+   ],
+   "narration": "لحذف زوج من القاموس استخدم الأمر del بالمفتاح، وتحقّق من وجود المفتاح أولًا لأن الحذف لمفتاح غائب يرفع خطأ. والقاموس أيضًا أنسب ما يصف كائنًا واحدًا بصفاته: الاسم والطول والوزن والعمر، فتُقرأ البيانات بأسمائها لا بمواضعها.",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-5-3-p07",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "أربع عمليات على القاموس",
+   "title_en": "Four operations on a dictionary",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "أضف بمفتاح",
+    "واقرأ به بعد الفحص",
+    "ومرّ عليه بالحلقة",
+    "واحذف بأمر"
+   ],
+   "narration": "خلاصة: أضف بمفتاح، واقرأ به بعد أن تفحص وجوده، ومرّ على القاموس بالمفاتيح أو بالأزواج، واحذف بأمر del بعد التحقق. وبهذه الأربع تتعامل مع البيانات المسماة كما تعاملت مع المرقّمة.",
+   "reveal_at": "auto",
+   "duration": 19.11
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-5-3-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الصف",
+   "title_en": "Tuple",
+   "title_px": 84,
+   "byline": "الجزء 5 · القسم الرابع · الصف",
+   "url": "/book/mooc/part-5/4-tuple/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية بنية قريبة من القائمة لا تتغيّر بعد إنشائها: الصف.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-5--3-dictionary.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

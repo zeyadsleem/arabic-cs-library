@@ -1,0 +1,173 @@
+{
+ "id": "mooc/part-5--2-references",
+ "book": "mooc",
+ "title": "References (المراجع)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 5 · Lists and other structures (الجزء 5 · القوائم والبنى الأخرى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-5-2-p01",
+   "eyebrow": "المتغيّر ليس صندوقًا",
+   "eyebrow_en": "A variable is not a box",
+   "title": "المراجع",
+   "title_en": "References",
+   "title_px": 96,
+   "byline": "الجزء 5 · القسم الثاني · المراجع",
+   "lede": "المتغيّر يحمل مرجعًا إلى كائن، والنسخ قد ينسخ المرجع لا القيمة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "مرجع في كل متغيّر"
+    },
+    {
+     "value": "0",
+     "label": "نسخة عند الإسناد المباشر"
+    },
+    {
+     "value": "2",
+     "label": "أثر جانبي محتمل"
+    }
+   ],
+   "narration": "تخيّلنا المتغيّر صندوقًا يحمل قيمة، وهذا تقنيًا غير صحيح في بايثون: المتغيّر يحمل مرجعًا إلى كائن. والفرق لا يظهر مع الأعداد والنصوص، لكنه يظهر مع القوائم، حيث يغيّر إسنادٌ واحد قائمتين.",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-2-p02",
+   "kicker": "الجزء 5 · القسم الثاني",
+   "kicker_en": "Part 5 · Section 2",
+   "title": "مرجعان لقائمة واحدة",
+   "title_en": "Two names, one list",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الإسناد ينسخ المرجع لا القائمة",
+    "فتشير الأسماء إلى القائمة نفسها",
+    "وتعديل أحدهما يظهر في الآخر"
+   ],
+   "narration": "حين تُسند قائمة إلى متغيّر جديد، فأنت تنسخ المرجع لا القائمة: يصير الاسمان يشيران إلى القائمة نفسها. فتعديل عنصر من أحدهما يظهر في الآخر، وهذا ما يربك من يظن أنه حصل على نسخة.",
+   "code": "list1 = [1, 2, 3, 4]\nlist2 = list1\n\nlist1[0] = 10\nlist2[1] = 20\n\nprint(list1)\nprint(list2)",
+   "code_caption": "قائمتان بالاسم، وقائمة واحدة بالفعل",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-2-p03",
+   "kicker": "الجزء 5 · القسم الثاني",
+   "kicker_en": "Part 5 · Section 2",
+   "title": "كيف تنسخ قائمة",
+   "title_en": "How to copy a list",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "ابنِ قائمة جديدة وأضف عناصرها",
+    "أو اقتطع القائمة كلها",
+    "فيعمل كل اسم على قائمته"
+   ],
+   "narration": "إن أردت نسخة مستقلة فعلًا، فابنِ قائمة جديدة وأضف إليها عناصر الأصل واحدًا واحدًا، أو اقتطع القائمة كلها بشريحة بلا حدود. وبعدها يعمل كل اسم على قائمته، ولا يتسرّب تعديل من واحدة إلى الأخرى.",
+   "code": "my_list = [1, 2, 3, 4]\nnew_list = my_list[:]\n\nmy_list[0] = 10\nnew_list[1] = 20\n\nprint(my_list)\nprint(new_list)",
+   "code_caption": "نسخة حقيقية بشريحة",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-2-p04",
+   "kicker": "الجزء 5 · القسم الثاني",
+   "kicker_en": "Part 5 · Section 2",
+   "title": "قائمة كوسيط",
+   "title_en": "A list as an argument",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الوسيط مرجع إلى القائمة",
+    "فالدالة تعدّل الأصل",
+    "إلا إن نسختها داخلها"
+   ],
+   "narration": "حين تمرّر قائمة إلى دالة، تمرّر مرجعًا إليها، فالدالة تستطيع أن تعدّل القائمة الأصلية مباشرة، من غير أن تُعيد شيئًا. وإن أردت ألّا تمسّ الأصل، فانسخ القائمة داخل الدالة واعمل على النسخة، ثم أعدها.",
+   "code": "def add_item(my_list: list):\n    my_list.append(10)\n\na_list = [1, 2, 3]\nadd_item(a_list)\nprint(a_list)",
+   "code_caption": "الدالة تضيف إلى القائمة الأصلية",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-2-p05",
+   "kicker": "الجزء 5 · القسم الثاني",
+   "kicker_en": "Part 5 · Section 2",
+   "title": "الأثر الجانبي",
+   "title_en": "The side effect",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الدالة قد تغيّر ما لم تعده",
+    "فيتغيّر البرنامج في موضع آخر",
+    "والنسخ يمنع المفاجأة"
+   ],
+   "narration": "إذا عدّلت دالة قائمة استقبلتها من غير أن تقصد، وقع ما يسمّى أثرًا جانبيًا: يتغيّر شيء خارج الدالة، فيتأثر موضع آخر من البرنامج لم يطلب ذلك. والعلاج أن تنسخ قبل التعديل، أو أن تُعيد قائمة جديدة بدل أن تمسّ الأصل.",
+   "code": "def second_smallest(my_list: list) -> int:\n    ordered = sorted(my_list)\n    return ordered[1]\n\nnumbers = [1, 4, 2, 5]\nprint(second_smallest(numbers))\nprint(numbers)",
+   "code_caption": "الترتيب في نسخة، والأصل كما هو",
+   "reveal_at": "auto",
+   "duration": 25.48
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-5-2-p06",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قواعد للمرجع",
+   "title_en": "Three rules for references",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "الإسناد ينسخ المرجع",
+    "والنسخة تحتاج بناءً جديدًا",
+    "والوسيط قائمة يعني تعديلًا ممكنًا"
+   ],
+   "narration": "خلاصة: الإسناد ينسخ المرجع لا القيمة، والنسخة الحقيقية تحتاج بناءً جديدًا أو شريحة كاملة، والقائمة كوسيط تعني أن الدالة قد تعدّل الأصل. ومن عرف هذه الثلاث لم يفاجئه تغيّر قائمة لم يمسّها.",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-5-2-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "القاموس",
+   "title_en": "Dictionary",
+   "title_px": 84,
+   "byline": "الجزء 5 · القسم الثالث · القاموس",
+   "url": "/book/mooc/part-5/3-dictionary/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نصل إلى القيم بمفتاح لا بفهرس: القاموس.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-5--2-references.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

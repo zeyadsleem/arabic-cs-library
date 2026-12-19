@@ -1,0 +1,167 @@
+{
+ "id": "mooc/part-10--4-application-development",
+ "book": "mooc",
+ "title": "Application Development (تطوير تطبيق أكبر)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 10 · Class hierarchies (الجزء 10 · تراكيب الأصناف)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-10-4-p01",
+   "eyebrow": "تطبيق من أصناف",
+   "eyebrow_en": "An application of classes",
+   "title": "تطوير تطبيق أكبر",
+   "title_en": "Application Development",
+   "title_px": 96,
+   "byline": "الجزء 10 · القسم الرابع · تطوير تطبيق أكبر",
+   "lede": "لكل صنف مسؤولية واحدة: البيانات، والواجهة، والملف. والتطبيق يجمعها.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أصناف في التطبيق"
+    },
+    {
+     "value": "1",
+     "label": "مسؤولية لكل صنف"
+    },
+    {
+     "value": "0",
+     "label": "حاجة إلى صنف واحد ضخم"
+    }
+   ],
+   "narration": "بعد أن عرفت الأصناف والطرق، يجمع هذا القسم كل شيء في تطبيق: دفتر هاتف. والفكرة أن تُقسّم المسؤوليات: صنف للبيانات، وصنف للواجهة، وصنف للملف، وكل واحد يعرف عمله وحده.",
+   "reveal_at": "auto",
+   "duration": 18.47
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-10-4-p02",
+   "kicker": "الجزء 10 · القسم الرابع",
+   "kicker_en": "Part 10 · Section 4",
+   "title": "إدارة التعقيد",
+   "title_en": "Managing complexity",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الأصناف ليست ضرورية دائمًا",
+    "لكنها تحدّ من التعقيد",
+    "حين يكبر البرنامج"
+   ],
+   "narration": "الأصناف ليست ضرورية في كل سياق: سكربت صغير يُستخدم مرة لا يحتاجها. لكن حين يكبر البرنامج، تصير الأصناف طريقة لإدارة التعقيد: كل صنف يخفي تفاصيله ويُظهر خدمة صغيرة، فيبقى ما تفهمه في وقت واحد محدودًا.",
+   "reveal_at": "auto",
+   "duration": 22.29
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-10-4-p03",
+   "kicker": "الجزء 10 · القسم الرابع",
+   "kicker_en": "Part 10 · Section 4",
+   "title": "منطق التطبيق",
+   "title_en": "The application logic",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "صنف للبيانات وطرقه",
+    "والقاموس من الاسم إلى الأرقام",
+    "والواجهة لا تلمس البيانات"
+   ],
+   "narration": "الخطوة الأولى منطق التطبيق: صنف دفتر الهاتف يحمل القاموس من اسم إلى أرقام، وطرقًا لإضافة رقم وقراءة أرقام اسم. والواجهة لا تلمس القاموس أبدًا، بل تنادي هذه الطرق. فيبقى شكل التخزين قابلًا للتغيير دون أن تمسّ الواجهة.",
+   "code": "class PhoneBook:\n\n    def __init__(self):\n        self.__persons = {}\n\n    def add_number(self, name: str, number: str):\n        self.__persons[name] = number\n\n    def get_numbers(self, name: str):\n        return self.__persons.get(name)",
+   "code_caption": "البيانات خلف الطرق",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-10-4-p04",
+   "kicker": "الجزء 10 · القسم الرابع",
+   "kicker_en": "Part 10 · Section 4",
+   "title": "الواجهة والملف",
+   "title_en": "The interface and the file",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "صنف للواجهة يعرض الأوامر",
+    "وصنف للملف يقرأ ويكتب",
+    "وكل منهما يعرف عمله"
+   ],
+   "narration": "الخطوة الثانية واجهة نصية: صنف يعرض الأوامر ويقرأ ما يختاره المستخدم وينادي منطق التطبيق. والثالثة ملف: صنف يقرأ البيانات عند البدء ويكتبها عند الخروج. وبهذا الفصل تستطيع أن تغيّر الملف أو الواجهة دون أن تمسّ الآخر.",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-10-4-p05",
+   "kicker": "الجزء 10 · القسم الرابع",
+   "kicker_en": "Part 10 · Section 4",
+   "title": "الكائن كوسيط",
+   "title_en": "The object as an argument",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "مرّر ما تحتاجه فقط",
+    "ولا تُثبّت الاسم داخل الصنف",
+    "فتقلّ التبعية"
+   ],
+   "narration": "من آخر ما يُتعلّم في هذا البناء أن تُمرّر ما تحتاجه بدل أن تُثبّته في الداخل: بدل أن يُنشئ صنف الواجهة ملفّه بنفسه، يُمرَّر إليه كائن الملف. فتقلّ التبعية، ويصير تغيير الملف أو استبداله بخدمة أخرى تعديلًا في سطر واحد.",
+   "reveal_at": "auto",
+   "duration": 25.48
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-10-4-p06",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قواعد للتطبيق",
+   "title_en": "Three rules for an application",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "مسؤولية واحدة لكل صنف",
+    "والبيانات خلف الطرق",
+    "ومرّر ما تحتاجه"
+   ],
+   "narration": "خلاصة: مسؤولية واحدة لكل صنف، والبيانات خلف الطرق لا يلمسها العميل، ومرّر ما يحتاجه الصنف بدل أن تُثبّته في الداخل. وبهذه الثلاث يبقى التطبيق الكبير قابلًا للفهم والتعديل.",
+   "reveal_at": "auto",
+   "duration": 17.83
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-10-4-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إدراكات القوائم",
+   "title_en": "List Comprehensions",
+   "title_px": 84,
+   "byline": "الجزء 11 · القسم الأول · إدراكات القوائم",
+   "url": "/book/mooc/part-11/1-list-comprehensions/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الجزء الحادي عشر نبني المتتاليات في تعبير واحد: إدراكات القوائم، ثم التعاود.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-10--4-application-development.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

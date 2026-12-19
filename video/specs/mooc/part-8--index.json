@@ -1,0 +1,127 @@
+{
+ "id": "mooc/part-8--index",
+ "book": "mooc",
+ "title": "Part 8 (الجزء 8)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 8 · Classes and objects (الجزء 8 · الأصناف والكائنات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-8-index-p01",
+   "eyebrow": "خريطة الجزء الثامن",
+   "eyebrow_en": "The map of part 8",
+   "title": "الجزء الثامن: الأصناف والكائنات",
+   "title_en": "Part 8",
+   "title_px": 96,
+   "byline": "الجزء 8 · خمسة أقسام",
+   "lede": "من كائنات جاهزة إلى أصناف تكتبها أنت، ثم طرق تعطيها سلوكًا.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "أقسام يبنيها الجزء"
+    },
+    {
+     "value": "1",
+     "label": "كلمة تفتح كل شيء"
+    },
+    {
+     "value": "3",
+     "label": "خطوات: صنف وباني وطريقة"
+    }
+   ],
+   "narration": "الجزء الثامن ينتقل بك من استعمال الكائنات الجاهزة إلى تعريف أصنافك: كائنات وطرق، ثم صنف بالكلمة class، ثم باني يملأ الخصائص، ثم طرق تعطي الصنف سلوكًا، وينتهي بأمثلة أكبر.",
+   "reveal_at": "auto",
+   "duration": 18.47
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-index-p02",
+   "kicker": "الجزء 8 · نظرة عامة",
+   "kicker_en": "Part 8 · Overview",
+   "title": "الصنف والباني",
+   "title_en": "The class and the constructor",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الصنف مخطط والكائن نسخة",
+    "والباني يملأ الخصائص",
+    "والخصائص تُقرأ بنقطة"
+   ],
+   "narration": "يبدأ الجزء بالفرق بين الصنف والكائن: الصنف مخطط، والكائن نسخة منه، والباني دالة خاصة تملأ خصائصه عند الإنشاء. ثم تكتب صنفك: الكلمة class، وباني يضمن وجود كل خصائصه من أول لحظة.",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-index-p03",
+   "kicker": "الجزء 8 · نظرة عامة",
+   "kicker_en": "Part 8 · Overview",
+   "title": "الطرق والأمثلة",
+   "title_en": "Methods and examples",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الطريقة تعمل على كائنها",
+    "والتغليف يحمي البيانات",
+    "والأمثلة تجمع الكل"
+   ],
+   "narration": "ثم تضيف الطرق: دوال داخل الصنف تعمل على الكائن نفسه، وتُعيد ما يصلح للحكم بدل أن تطبع. وبها يبدأ التغليف، فتبقى البيانات الداخلية مخفية. ويُختم الجزء بأمثلة أكبر: مستطيل وبطاقة غداء وقائمة مهام.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-8-index-p04",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قدرات جديدة",
+   "title_en": "Three new abilities",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "تعرّف صنفك",
+    "وتملأ خصائصه بباني",
+    "وتعطيه طرقًا تحمي بياناته"
+   ],
+   "narration": "بعد هذا الجزء تعرّف صنفك، وتملأ خصائصه بباني، وتعطيه طرقًا تعمل عليها وتحمي بياناته. وبهذا تصير أنواع البيانات في برنامجك من تصميمك أنت.",
+   "reveal_at": "auto",
+   "duration": 14.65
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-8-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الكائنات والطرق",
+   "title_en": "Objects and Methods",
+   "title_px": 84,
+   "byline": "الجزء 8 · القسم الأول · الكائنات والطرق",
+   "url": "/book/mooc/part-8/1-objects-and-methods/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "نبدأ من القسم الأول: الكائنات وطرقها، والفرق بين الخاصية والطريقة.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-8--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

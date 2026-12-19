@@ -1,0 +1,127 @@
+{
+ "id": "mooc/part-12--index",
+ "book": "mooc",
+ "title": "Part 12 (الجزء 12)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 12 · Functional programming (الجزء 12 · البرمجة الدالية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-12-index-p01",
+   "eyebrow": "خريطة الجزء الثاني عشر",
+   "eyebrow_en": "The map of part 12",
+   "title": "الجزء الثاني عشر: البرمجة الدالية",
+   "title_en": "Part 12",
+   "title_px": 96,
+   "byline": "الجزء 12 · أربعة أقسام",
+   "lede": "الدالة قيمة تُمرَّر، والمولّد يُنتج عند الطلب، والنمط يُبحث بالنمط.",
+   "stats": [
+    {
+     "value": "4",
+     "label": "أقسام يبنيها الجزء"
+    },
+    {
+     "value": "1",
+     "label": "دالة تُمرَّر كوسيط"
+    },
+    {
+     "value": "1",
+     "label": "صيغة للبحث في النص"
+    }
+   ],
+   "narration": "الجزء الثاني عشر يعامل الدوال قيمًا: تُمرَّر إلى دوال أخرى، كما تقبل دوال الترتيب معاملًا يحدّد كيف تُرتَّب. ثم يعرض المولّدات التي تُنتج العناصر واحدًا واحدًا، والنمط الدالي، والتعبيرات النمطية للبحث في النصوص.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-12-index-p02",
+   "kicker": "الجزء 12 · نظرة عامة",
+   "kicker_en": "Part 12 · Overview",
+   "title": "الدوال قيمًا",
+   "title_en": "Functions as values",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الدالة تُمرَّر وسيطًا",
+    "والترتيب يقبل معاملًا",
+    "والدوال المجهولة تختصر"
+   ],
+   "narration": "يبدأ الجزء بأن الدالة قيمة: تُمرَّر إلى دالة أخرى، فتحدّد كيف تعمل. ودوال الترتيب تقبل معاملًا يحدّد المفتاح الذي تُرتَّب به. ثم تأتي الدوال المجهولة التي تُكتب في موضعها بلا اسم، فتختصر ما لا يستحق تعريفًا كاملًا.",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-12-index-p03",
+   "kicker": "الجزء 12 · نظرة عامة",
+   "kicker_en": "Part 12 · Overview",
+   "title": "المولّدات والنمط",
+   "title_en": "Generators and patterns",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "المولّد يُنتج عند الطلب",
+    "والنمط الدالي يمرّر الدوال",
+    "والتعبير النمطي يبحث في النص"
+   ],
+   "narration": "ثم تأتي المولّدات التي تُنتج عنصرًا عند كل طلب، فلا تُبنى المتتالية كلها. وبعدها النمط الدالي الذي يمرّر الدوال إلى دوال أخرى، ويُختم بالتعبيرات النمطية: صيغة تصف نمطًا في النص، فتجد به ما تريد أو تتحقق منه.",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-12-index-p04",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قدرات جديدة",
+   "title_en": "Three new abilities",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "تمرّر الدوال",
+    "وتُنتج عند الطلب",
+    "وتبحث بالنمط"
+   ],
+   "narration": "بعد هذا الجزء تمرّر الدوال كما تمرّر القيم، وتُنتج العناصر عند الطلب بدل بناء القوائم، وتبحث في النصوص بنمط تصفه. وبهذه الثلاث تصير شيفرتك أقصر وأدقّ.",
+   "reveal_at": "auto",
+   "duration": 16.56
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-12-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الدوال كوسائط",
+   "title_en": "Functions as Arguments",
+   "title_px": 84,
+   "byline": "الجزء 12 · القسم الأول · الدوال كوسائط",
+   "url": "/book/mooc/part-12/1-functions-as-arguments/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "نبدأ من القسم الأول: كيف تُمرَّر الدالة إلى دالة أخرى، وكيف تُرتَّب بها الكائنات.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-12--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

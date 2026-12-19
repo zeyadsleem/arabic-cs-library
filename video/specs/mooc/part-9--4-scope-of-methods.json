@@ -1,0 +1,129 @@
+{
+ "id": "mooc/part-9--4-scope-of-methods",
+ "book": "mooc",
+ "title": "Scope of Methods (نطاق الطرق)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 9 · Objects and references (الجزء 9 · الكائنات والمراجع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-9-4-p01",
+   "eyebrow": "أي طريقة يراها العميل",
+   "eyebrow_en": "Which methods the client sees",
+   "title": "نطاق الطرق",
+   "title_en": "Scope of Methods",
+   "title_px": 96,
+   "byline": "الجزء 9 · القسم الرابع · نطاق الطرق",
+   "lede": "طريقة تخدم الصنف من داخله لا يحتاجها العميل، فتُخفى بشرطتين.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "شرطتان تخفيان الطريقة"
+    },
+    {
+     "value": "1",
+     "label": "طريقة مساعدة في الصنف"
+    },
+    {
+     "value": "0",
+     "label": "حاجة إلى كشف الداخل"
+    }
+   ],
+   "narration": "كما أخفيت الخصائص، تخفي الطرق: الطريقة التي تخدم الصنف من داخله ولا يحتاجها العميل تبدأ بشرطتين سفليتين، فلا تُنادى من الخارج. وبهذا يبقى سطح الصنف صغيرًا، ويبقى ما هو داخلي داخليًا.",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-4-p02",
+   "kicker": "الجزء 9 · القسم الرابع",
+   "kicker_en": "Part 9 · Section 4",
+   "title": "طريقة مساعدة",
+   "title_en": "A helper method",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "تخدم طرقًا أخرى في الصنف",
+    "ولا تُنادى من الخارج",
+    "فتظهر للعميل الأخطاء فقط"
+   ],
+   "narration": "الطريقة المساعدة تؤدي عملًا تحتاجه طرق أخرى في الصنف، كفحص صيغة بريد قبل حفظه. وإذا أخفيتها بشرطتين، صار نداؤها من الخارج خطأً في الاسم. وهذا مقصود: العميل يرى الخدمات التي وُضعت له، لا التفاصيل التي بُنيت بها.",
+   "code": "class Recipient:\n\n    def __init__(self, name: str, email: str):\n        self.__name = name\n        if self.__check_email(email):\n            self.__email = email\n\n    def __check_email(self, email: str):\n        return \"@\" in email",
+   "code_caption": "الفحص داخلي، والحفظ نتيجته",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-4-p03",
+   "kicker": "الجزء 9 · القسم الرابع",
+   "kicker_en": "Part 9 · Section 4",
+   "title": "لماذا تخفيها",
+   "title_en": "Why hide it",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "تصغير ما يراه العميل",
+    "وحرية تغيير الداخل",
+    "ومنع الاستعمال الخاطئ"
+   ],
+   "narration": "إخفاء الطريقة يمنحك حرية: تستطيع أن تغيّر الطريقة المساعدة أو تحذفها، ولا ينتظرها أحد من الخارج. ويصغر سطح الصنف الذي يتعلمه العميل. والقاعدة أن تُكشف الطرق التي تُشكّل خدمة، وتُخفى ما عداها.",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-9-4-p04",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "قاعدة واحدة",
+   "title_en": "One rule",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "اكشف الخدمة",
+    "وأخفِ التفصيل",
+    "وغيّر الداخل بحرية"
+   ],
+   "narration": "خلاصة: اكشف الطرق التي تخدم العميل، وأخفِ الطرق المساعدة بشرطتين، فتصير حرًّا في تغيير داخلك. وهذا آخر ما في التغليف: حدود واضحة بين ما يُعرض وما يُخفى.",
+   "reveal_at": "auto",
+   "duration": 17.2
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-9-4-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "صفات الصنف",
+   "title_en": "Class Attributes",
+   "title_px": 84,
+   "byline": "الجزء 9 · القسم الخامس · صفات الصنف",
+   "url": "/book/mooc/part-9/5-class-attributes/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نضع بيانات تخصّ الصنف نفسه لا نسخة واحدة: متغيّرات الصنف وطرقه.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-9--4-scope-of-methods.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

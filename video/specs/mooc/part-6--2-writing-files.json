@@ -1,0 +1,190 @@
+{
+ "id": "mooc/part-6--2-writing-files",
+ "book": "mooc",
+ "title": "Writing Files (كتابة الملفات)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 6 · Files and errors (الجزء 6 · الملفات والأخطاء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-6-2-p01",
+   "eyebrow": "من الذاكرة إلى القرص",
+   "eyebrow_en": "From memory to disk",
+   "title": "كتابة الملفات",
+   "title_en": "Writing Files",
+   "title_px": 96,
+   "byline": "الجزء 6 · القسم الثاني · كتابة الملفات",
+   "lede": "فتح ملف للكتابة، وإلحاق سطر بنهاده، وملف بيانات يفصله فاصل.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "وضعان: كتابة وإلحاق"
+    },
+    {
+     "value": "1",
+     "label": "سطر جديد لكل كتابة"
+    },
+    {
+     "value": "0",
+     "label": "بقاء للمحتوى القديم في وضع الكتابة"
+    }
+   ],
+   "narration": "قرأنا من الملفات، والآن نكتب فيها. البرنامج يعالج البيانات ثم يحفظ النتيجة في ملف، لتُقرأ لاحقًا أو يعالجها برنامج آخر. والكتابة تحتاج وضعًا صريحًا عند فتح الملف، لأن الوضع يحدّد مصير ما فيه.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-2-p02",
+   "kicker": "الجزء 6 · القسم الثاني",
+   "kicker_en": "Part 6 · Section 2",
+   "title": "فتح للكتابة",
+   "title_en": "Opening for writing",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الوضع w ينشئ أو يستبدل",
+    "وكل المحتوى القديم يضيع",
+    "والكتابة بالسطر لا تزيد فاصلًا"
+   ],
+   "narration": "لفتح ملف للكتابة تستدعي open بالوضع w. وإن كان الملف موجودًا، استُبدل محتواه كله من أول حرف، وهذا أخطر ما في هذا الوضع. والكتابة تتم بالسطر، ولا تضيف بايثون فاصلًا بين السطور من نفسها، فعليك أن تكتبه.",
+   "code": "with open(\"new_file.txt\", \"w\") as my_file:\n    my_file.write(\"Hello there!\\n\")\n    my_file.write(\"This is the second line\\n\")",
+   "code_caption": "سطران، وفاصل في نهاية كل واحد",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-2-p03",
+   "kicker": "الجزء 6 · القسم الثاني",
+   "kicker_en": "Part 6 · Section 2",
+   "title": "الإلحاق",
+   "title_en": "Appending",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الوضع a يضيف إلى النهاية",
+    "ويحفظ ما كان في الملف",
+    "ويعمل كالكتابة إن لم يكن الملف موجودًا"
+   ],
+   "narration": "إن أردت أن تضيف إلى الملف بدل أن تمحوه، فافتحه بالوضع a. حينها يبدأ الكتابة من نهاية الملف ويحفظ كل ما فيه. وإن لم يكن الملف موجودًا بعد، أنشأه الوضع a كما يفعل الوضع w تمامًا. وبه يُبنى سجلّ يكبر مع كل تشغيل.",
+   "code": "with open(\"diary.txt\", \"a\") as my_file:\n    my_file.write(\"Today I ate porridge\\n\")",
+   "code_caption": "سطر يُضاف إلى السجلّ",
+   "reveal_at": "auto",
+   "duration": 27.39
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-2-p04",
+   "kicker": "الجزء 6 · القسم الثاني",
+   "kicker_en": "Part 6 · Section 2",
+   "title": "ملف بفواصل",
+   "title_en": "A file of fields",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "كل سطر صفّ بيانات",
+    "والحقول يفصلها فاصل تختاره",
+    "والفاصلة المنقوطة شائعة حين تكون الفاصلة داخل النص"
+   ],
+   "narration": "صيغة الملف المفصولة تجعل كل سطر صفًّا من البيانات، وحقوله يفصلها فاصل واحد تختاره. والفاصلة المنقوطة شائعة حين قد تحتوي القيم نفسها فواصل. وتكتب السطر ببناء نص من الحقول ثم تكتبه مع فاصل السطر.",
+   "code": "with open(\"coders.csv\", \"w\") as my_file:\n    my_file.write(\"Eric;Windows;Pascal;10\\n\")\n    my_file.write(\"Matt;Linux;PHP;2\\n\")",
+   "code_caption": "حقول يفصلها فاصل منقوط",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-2-p05",
+   "kicker": "الجزء 6 · القسم الثاني",
+   "kicker_en": "Part 6 · Section 2",
+   "title": "المسح والحذف",
+   "title_en": "Clearing and deleting",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الفتح للكتابة يمسح المحتوى",
+    "و pass تملأ كتلة فارغة",
+    "و os.remove يحذف الملف"
+   ],
+   "narration": "لمسح محتوى ملف، افتحه بالوضع w ثم أغلق دون أن تكتب شيئًا. وبايثون لا تقبل كتلة فارغة، فضع فيها الأمر pass الذي لا يفعل شيئًا. ولحذف الملف نفسه تستخدم os.remove من وحدة نظام التشغيل.",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-2-p06",
+   "kicker": "الجزء 6 · القسم الثاني",
+   "kicker_en": "Part 6 · Section 2",
+   "title": "قراءة ثم كتابة",
+   "title_en": "Read, then write",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "اقرأ الملف إلى قاموس",
+    "واحسب ما تحتاجه",
+    "واكتب النتيجة في ملف جديد"
+   ],
+   "narration": "من أشهر ما تفعله البرامج: تقرأ ملفًا، وتحسب عليه، وتكتب النتيجة في ملف آخر. فتقرأ الأسطر، وتفصل كل سطر إلى حقوله، وتبني قاموسًا أو قائمة، ثم تكتب الناتج سطرًا سطرًا. وهذا هو جوهر معالجة البيانات في أي برنامج حقيقي.",
+   "reveal_at": "auto",
+   "duration": 24.84
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-6-2-p07",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قواعد للكتابة",
+   "title_en": "Three rules for writing",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "اختر الوضع قبل أن تفتح",
+    "واكتب فاصل السطر بنفسك",
+    "وأغلق الملف بالكتلة with"
+   ],
+   "narration": "خلاصة: اختر الوضع w أو a قبل أن تفتح، واكتب فاصل السطر بنفسك، واستخدم كتلة with ليُغلق الملف وحده. وبهذه الثلاث تحفظ نتائج برنامجك بلا أن تفقد ملفًا لم تقصد محوه.",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-6-2-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معالجة الأخطاء",
+   "title_en": "Errors",
+   "title_px": 84,
+   "byline": "الجزء 6 · القسم الثالث · معالجة الأخطاء",
+   "url": "/book/mooc/part-6/3-errors/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نستعد للأخطاء قبل وقوعها: التحقق من المُدخَل، والاستثناءات.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-6--2-writing-files.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

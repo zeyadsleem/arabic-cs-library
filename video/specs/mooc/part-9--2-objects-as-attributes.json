@@ -1,0 +1,169 @@
+{
+ "id": "mooc/part-9--2-objects-as-attributes",
+ "book": "mooc",
+ "title": "Objects as Attributes (الكائنات كصفات)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 9 · Objects and references (الجزء 9 · الكائنات والمراجع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-9-2-p01",
+   "eyebrow": "كائن داخل كائن",
+   "eyebrow_en": "An object inside an object",
+   "title": "الكائنات كصفات",
+   "title_en": "Objects as Attributes",
+   "title_px": 96,
+   "byline": "الجزء 9 · القسم الثاني · الكائنات كصفات",
+   "lede": "كائن يحمل كائنًا آخر خاصية، وقائمة كائنات تحمل سلوكها معها.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "كائن خاصية لكائن"
+    },
+    {
+     "value": "0",
+     "label": "حدّ لعمق التركيب"
+    },
+    {
+     "value": "1",
+     "label": "مرجع يُعاد حين لا يوجد شيء"
+    }
+   ],
+   "narration": "الخاصية ليست عددًا أو نصًا فقط: قد تكون كائنًا آخر. فالمقرر المُنجَز يحمل طالبًا ومقررًا ودرجة، والفريق يحمل قائمة لاعبين. وبهذا التركيب تُبنى نماذج قريبة من الواقع، كل قطعة فيها كائن.",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-2-p02",
+   "kicker": "الجزء 9 · القسم الثاني",
+   "kicker_en": "Part 9 · Section 2",
+   "title": "الكائن خاصية",
+   "title_en": "An object as an attribute",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الخاصية تُشير إلى كائن آخر",
+    "وتُقرأ بنقطتين",
+    "فتصل إلى خصائص الكائن الداخلي"
+   ],
+   "narration": "حين تكون الخاصية كائنًا، تصل إلى خصائصه بنقطتين: اسم الكائن ثم خاصيته ثم خاصية الكائن الذي بداخله. فالمقرر المُنجَز يحمل طالبًا، ومنه تقرأ اسم الطالب. والقراءة تتبع السلسلة كما رسمتها أنت في الصنف.",
+   "code": "class CompletedCourse:\n\n    def __init__(self, student, course, grade: int):\n        self.student = student\n        self.course = course\n        self.grade = grade\n\nprint(completed[0].student.name)",
+   "code_caption": "من المقرر إلى الطالب",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-2-p03",
+   "kicker": "الجزء 9 · القسم الثاني",
+   "kicker_en": "Part 9 · Section 2",
+   "title": "متى تحتاج الاستيراد",
+   "title_en": "When an import is needed",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الاستيراد لوحدة من ملف آخر",
+    "أو دالة من وحدة جاهزة",
+    "ولا حاجة إليه داخل الملف نفسه"
+   ],
+   "narration": "الاستيراد لا يلزم إلا حين تستعمل شيفرة معرّفة خارج الملف الذي تعمل فيه: صنفًا في ملف آخر، أو وحدة من المكتبة القياسية. أما إن كانت الأصناف كلها في ملف واحد، فالسطر import لا معنى له، وحين يظهر خطأ في اسم غير معرّف فابحث عن الاستيراد الناقص.",
+   "reveal_at": "auto",
+   "duration": 29.3
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-2-p04",
+   "kicker": "الجزء 9 · القسم الثاني",
+   "kicker_en": "Part 9 · Section 2",
+   "title": "قائمة كائنات",
+   "title_en": "A list of objects",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الخاصية قائمة من كائنات",
+    "والطرق تضيف إليها",
+    "والملخص يقرأ خصائصها"
+   ],
+   "narration": "يمكن أن تكون الخاصية قائمة من كائنات: فريق يحمل لاعبيه، وكل لاعب كائن باسمه وأهدافه. والطريقة التي تضيف لاعبًا تُنشئه وتضيفه، وطريقة الملخص تمرّ على القائمة وتجمع الأهداف. وبهذا يعمل الكائن على كائنات من نوعه.",
+   "reveal_at": "auto",
+   "duration": 22.29
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-2-p05",
+   "kicker": "الجزء 9 · القسم الثاني",
+   "kicker_en": "Part 9 · Section 2",
+   "title": "لا شيء كمرجع",
+   "title_en": "Nothing as a reference",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الكلمة تعني لا كائن",
+    "وتُعاد حين لا يوجد ما يُعاد",
+    "وقراءة خاصيتها ترفع خطأ"
+   ],
+   "narration": "حين لا يوجد ما تُعيده دالة، تُعيد الكلمة التي تعني لا شيء. وهي مفيدة حين تبحث عن لاعب غير موجود: تُعاد لا شيء بدل خطأ. وانتبه أن قراءة خاصية من لا شيء ترفع خطأً، فافحص النتيجة قبل أن تستعملها.",
+   "code": "player = team.find_player(\"Charlie\")\nprint(player)",
+   "code_caption": "بحث لم يجد أحدًا",
+   "reveal_at": "auto",
+   "duration": 24.84
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-9-2-p06",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قواعد للتركيب",
+   "title_en": "Three rules for composition",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "الكائن خاصية كأي قيمة",
+    "والسلسلة تُقرأ بنقاط",
+    "وافحص لا شيء قبل الاستعمال"
+   ],
+   "narration": "خلاصة: الكائن خاصية كأي قيمة، والسلسلة تُقرأ بنقاط متتابعة، وافحص نتيجة البحث قبل أن تقرأ خاصية منها. وبهذه الثلاث تبني نماذج مركّبة بلا مفاجآت.",
+   "reveal_at": "auto",
+   "duration": 15.29
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-9-2-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التغليف",
+   "title_en": "Encapsulation",
+   "title_px": 84,
+   "byline": "الجزء 9 · القسم الثالث · التغليف",
+   "url": "/book/mooc/part-9/3-encapsulation/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نخفي البيانات الداخلية: الخصائص الخاصة والدوال القارئة والكاتبة.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-9--2-objects-as-attributes.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

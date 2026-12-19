@@ -1,0 +1,152 @@
+{
+ "id": "mooc/part-7--3-times-and-dates",
+ "book": "mooc",
+ "title": "Times and Dates (الأوقات والتواريخ)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 7 · Modules (الجزء 7 · الوحدات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-7-3-p01",
+   "eyebrow": "الزمن كائن",
+   "eyebrow_en": "Time as an object",
+   "title": "الأوقات والتواريخ",
+   "title_en": "Times and Dates",
+   "title_px": 96,
+   "byline": "الجزء 7 · القسم الثالث · الأوقات والتواريخ",
+   "lede": "تاريخ ووقت في كائن واحد، يُقارن ويُطرح ويُنسَّق.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "كائن يجمع التاريخ والوقت"
+    },
+    {
+     "value": "2",
+     "label": "اتجاهان للتنسيق"
+    },
+    {
+     "value": "0",
+     "label": "حاجة إلى حساب يدوي"
+    }
+   ],
+   "narration": "للزمن في بايثون كائن يجمع التاريخ والوقت معًا. تقرأ منه الوقت الحالي، أو تنشئه لتاريخ بعينه، ثم تقارن بين كائنين، أو تطرح أحدهما من الآخر فتحصل على الفرق بالأيام.",
+   "reveal_at": "auto",
+   "duration": 18.47
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-3-p02",
+   "kicker": "الجزء 7 · القسم الثالث",
+   "kicker_en": "Part 7 · Section 3",
+   "title": "الوقت الحالي",
+   "title_en": "The current time",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "now تعيد اللحظة الحالية",
+    "ويمكن إنشاء كائن بتاريخ",
+    "والحقول ترتيبها سنة ثم شهر ثم يوم"
+   ],
+   "narration": "الدالة now من وحدة التاريخ والوقت تعيد كائنًا يحمل اللحظة الحالية. وإن أردت تاريخًا بعينه، فأنشئ الكائن بنفسك: السنة ثم الشهر ثم اليوم، ثم الساعة إن أردت. وبذلك تقارن وقتًا بوقت أو تحسب ما بقي ليوم معيّن.",
+   "code": "from datetime import datetime\n\nmy_time = datetime.now()\nprint(my_time)\nprint(datetime(1952, 12, 24))",
+   "code_caption": "الآن، ثم تاريخ بعينه",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-3-p03",
+   "kicker": "الجزء 7 · القسم الثالث",
+   "kicker_en": "Part 7 · Section 3",
+   "title": "المقارنة والفرق",
+   "title_en": "Comparing and subtracting",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "مشغّلات المقارنة تعمل عليه",
+    "والطرح يعطي فرقًا",
+    "والفرق يعرض أيامًا وثواني"
+   ],
+   "narration": "كائنات الوقت تقبل مشغّلات المقارنة كالأعداد: أصغر وأكبر ويساوي. والطرح بين كائنين يعطي كائن فرق يعرض الأيام والثواني بينهما. وبه تحسب كم بقي لموعد، أو كم مضى من تاريخ.",
+   "code": "from datetime import datetime\n\nnow = datetime.now()\nmidsummer = datetime(2021, 6, 26)\ndifference = midsummer - now\nprint(\"Midsummer is\", difference.days, \"days away\")",
+   "code_caption": "الفرق بين لحظتين",
+   "reveal_at": "auto",
+   "duration": 18.47
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-3-p04",
+   "kicker": "الجزء 7 · القسم الثالث",
+   "kicker_en": "Part 7 · Section 3",
+   "title": "التنسيق",
+   "title_en": "Formatting",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "طريقة تُخرج نصًا بالصيغة التي تريد",
+    "ورموز الصيغة تحدد الترتيب",
+    "والعكس يقرأ تاريخًا من نص"
+   ],
+   "narration": "لتنسيق التاريخ نصًّا تستخدم طريقة تأخذ رموز صيغة تحدّد الترتيب والفاصل: اليوم ثم الشهر ثم السنة، أو مع الساعة والدقيقة. والعكس متاح أيضًا: تقرأ تاريخًا من نص كتبه المستخدم بصيغة معلومة، فتحوّله إلى كائن تقارنه بما تريد.",
+   "code": "from datetime import datetime\n\nmy_time = datetime.now()\nprint(my_time.strftime(\"%d.%m.%Y\"))\nprint(my_time.strftime(\"%d/%m/%Y %H:%M\"))",
+   "code_caption": "صيغتان من الكائن نفسه",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-7-3-p05",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث عمليات على الزمن",
+   "title_en": "Three operations on time",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "أنشئ أو اقرأ لحظة",
+    "وقارن واطرح",
+    "ونسّق للعرض أو للقراءة"
+   ],
+   "narration": "خلاصة: أنشئ كائن الوقت أو اقرأ الحالي، وقارن بين لحظتين أو اطرح إحداهما من الأخرى، ونسّق الناتج للعرض أو اقرأ تاريخًا من نص. وبهذه الثلاث يتعامل برنامجك مع الزمن بلا حسابات يدوية هشّة.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-7-3-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "معالجة البيانات",
+   "title_en": "Data Processing",
+   "title_px": 84,
+   "byline": "الجزء 7 · القسم الرابع · معالجة البيانات",
+   "url": "/book/mooc/part-7/4-data-processing/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نقرأ صيغ البيانات الجاهزة: ملفات الفواصل، وملفات جيسون، وبيانات من الشبكة.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-7--3-times-and-dates.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

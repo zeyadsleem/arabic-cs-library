@@ -1,0 +1,190 @@
+{
+ "id": "mooc/part-8--3-defining-classes",
+ "book": "mooc",
+ "title": "Defining Classes (تعريف الأصناف)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 8 · Classes and objects (الجزء 8 · الأصناف والكائنات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-8-3-p01",
+   "eyebrow": "اكتب صنفك",
+   "eyebrow_en": "Write your own class",
+   "title": "تعريف الأصناف",
+   "title_en": "Defining Classes",
+   "title_px": 96,
+   "byline": "الجزء 8 · القسم الثالث · تعريف الأصناف",
+   "lede": "كلمة class، ثم باني يملأ الخصائص، ثم كائنات تُنشأ بقيم مختلفة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "كلمة تفتح التعريف"
+    },
+    {
+     "value": "1",
+     "label": "باني لكل صنف"
+    },
+    {
+     "value": "0",
+     "label": "حاجة إلى إسناد الخصائص واحدًا واحدًا"
+    }
+   ],
+   "narration": "الصنف يُعرَّف بالكلمة class ثم اسمه، ويُكتب اسمه بحروف متصلة يبدأ كل منها بحرف كبير. وداخله باني يحدّد الخصائص التي يحملها كل كائن، فيأتي كل كائن جديد وقيمه جاهزة من أول لحظة.",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-3-p02",
+   "kicker": "الجزء 8 · القسم الثالث",
+   "kicker_en": "Part 8 · Section 3",
+   "title": "تعريف فارغ",
+   "title_en": "An empty definition",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الصنف قد يبدأ فارغًا",
+    "ثم تُضاف الخصائص من الخارج",
+    "وهذا لا يمنع الأخطاء"
+   ],
+   "narration": "يمكن أن يُعرَّف الصنف فارغًا بالأمر pass، ثم تُضاف خصائصه من الخارج بعد إنشاء الكائن. وهذا يعمل لكنه هشّ: إن نسيت إضافة خاصية، رفع البرنامج خطأً عند قراءتها. ولهذا يُفضّل الباني الذي يضمن وجود كل الخصائص.",
+   "code": "class BankAccount:\n    pass\n\naccount = BankAccount()\naccount.owner = \"Peter\"\naccount.balance = 5.0\nprint(account.owner)",
+   "code_caption": "خصائص تُضاف بعد الإنشاء",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-3-p03",
+   "kicker": "الجزء 8 · القسم الثالث",
+   "kicker_en": "Part 8 · Section 3",
+   "title": "الباني",
+   "title_en": "The constructor",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "اسمه ثابت في بايثون",
+    "ويأخذ الكائن نفسه أولًا",
+    "ثم قيم الخصائص"
+   ],
+   "narration": "الباني طريقة اسمها ثابت في بايثون: أربع شرطات سفلية ثم init ثم أربع. ويأخذ أولًا الكائن نفسه الذي تُبنى له الخصائص، ثم القيم التي تمرّرها عند الإنشاء. والكائن نفسه لا تمرّره أنت، فبايثون تمرّره تلقائيًا.",
+   "code": "class BankAccount:\n\n    def __init__(self, balance: float, owner: str):\n        self.balance = balance\n        self.owner = owner\n\naccount = BankAccount(100, \"Peter Python\")",
+   "code_caption": "قيمتان عند الإنشاء، وخصيصتان",
+   "reveal_at": "auto",
+   "duration": 22.29
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-3-p04",
+   "kicker": "الجزء 8 · القسم الثالث",
+   "kicker_en": "Part 8 · Section 3",
+   "title": "الكائن نفسه",
+   "title_en": "The object itself",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    " self تشير إلى الكائن الحالي",
+    "ولا تُمرَّر عند النداء",
+    "فتميّز كائنًا عن آخر"
+   ],
+   "narration": "المعامل الأول في كل طريقة هو الكائن نفسه، واسمه العرفي self. وبه تميّز الطريقة كائنًا عن آخر: حين تنادي طريقة على كائن، يذهب ذلك الكائن إلى self، فتعدّل خصائصه هو لا خصائص غيره. ولا تمرّره أنت عند النداء.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-3-p05",
+   "kicker": "الجزء 8 · القسم الثالث",
+   "kicker_en": "Part 8 · Section 3",
+   "title": "خصائص من أي نوع",
+   "title_en": "Attributes of any type",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الخاصية قد تكون عددًا أو نصًا",
+    "وقد تكون قائمة أو تاريخًا",
+    "والكائن يجمعها كلها"
+   ],
+   "narration": "خصائص الكائن ليست من نوع واحد: قد تكون عددًا، أو نصًا، أو قائمة، أو تاريخًا. فكائن سحب يانصيب يحمل رقم الجولة وتاريخها وقائمة أرقامها، وكلها تُملأ في الباني من الوسائط التي تمرّرها عند الإنشاء.",
+   "code": "class LotteryDraw:\n\n    def __init__(self, week: int, day, numbers: list):\n        self.week = week\n        self.day = day\n        self.numbers = numbers",
+   "code_caption": "ثلاث خصائص من ثلاثة أنواع",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-8-3-p06",
+   "kicker": "الجزء 8 · القسم الثالث",
+   "kicker_en": "Part 8 · Section 3",
+   "title": "كائناتك كأي كائن",
+   "title_en": "Your objects are ordinary objects",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "تُمرَّر كوسائط",
+    "وتُعاد من الدوال",
+    "وتُجمع في قوائم"
+   ],
+   "narration": "الكائن المنشأ من صنفك لا يختلف عن كائنات بايثون: يُمرَّر وسيطًا، ويُعاد من دالة، ويُجمع في قائمة. فيمكن أن تكتب دالة تفتح حسابًا جديدًا وتُعيده، وأخرى تضيف مبلغًا إلى حساب مُمرَّر إليها. وبهذا تبنى برامجك من قطع متماسكة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-8-3-p07",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث خطوات للصنف",
+   "title_en": "Three steps of a class",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "class ثم الاسم",
+    "وباني يملأ الخصائص",
+    "وكائنات بقيم مختلفة"
+   ],
+   "narration": "خلاصة: اكتب class ثم اسم الصنف، ثم بانيًا يملأ خصائصه من الوسائط، ثم أنشئ كائنات بقيم مختلفة. وبهذه الثلاث يصير لك نوع بيانات تعرّفه أنت.",
+   "reveal_at": "auto",
+   "duration": 15.92
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-8-3-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تعريف الطرق",
+   "title_en": "Defining Methods",
+   "title_px": 84,
+   "byline": "الجزء 8 · القسم الرابع · تعريف الطرق",
+   "url": "/book/mooc/part-8/4-defining-methods/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نضيف إلى الصنف سلوكًا: طرقًا تعدّل خصائصه وتُعيد نتائج.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-8--3-defining-classes.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

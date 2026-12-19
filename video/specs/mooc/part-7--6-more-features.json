@@ -1,0 +1,171 @@
+{
+ "id": "mooc/part-7--6-more-features",
+ "book": "mooc",
+ "title": "More Features (المزيد من ميزات بايثون)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 7 · Modules (الجزء 7 · الوحدات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-7-6-p01",
+   "eyebrow": "ميزات صغيرة تنفع",
+   "eyebrow_en": "Small features that pay off",
+   "title": "المزيد من ميزات بايثون",
+   "title_en": "More Features",
+   "title_px": 96,
+   "byline": "الجزء 7 · القسم السادس · المزيد من ميزات بايثون",
+   "lede": "شرط في سطر، وكتلة فارغة، وحلقة بفرع، ومعامل بقيمة افتراضية.",
+   "stats": [
+    {
+     "value": "5",
+     "label": "ميزات في هذا القسم"
+    },
+    {
+     "value": "1",
+     "label": "كتلة لا تفعل شيئًا"
+    },
+    {
+     "value": "0",
+     "label": "حدّ لعدد المعاملات"
+    }
+   ],
+   "narration": "خُتم الجزء السابع بميزات صغيرة تُستعمل كل يوم: شرط مكتوب في سطر واحد، وكتلة فارغة لا تفعل شيئًا، وحلقة بفرع أخير، ومعامل بقيمة افتراضية، ودالة تقبل عددًا متغيّرًا من المعاملات.",
+   "reveal_at": "auto",
+   "duration": 19.11
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-6-p02",
+   "kicker": "الجزء 7 · القسم السادس",
+   "kicker_en": "Part 7 · Section 6",
+   "title": "شرط في سطر",
+   "title_en": "A conditional on one line",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "التعبير الشرطي يعطي قيمة",
+    "واختيار بين قيمتين",
+    "فيوضع داخل الطباعة أو الإسناد"
+   ],
+   "narration": "التعبير الشرطي يكتب في سطر: قيمة إن صحّ الشرط، ثم الكلمة else، ثم قيمة إن خاب. وهو يعطي قيمة، فيوضع داخل الطباعة أو في إسناد. وهذا أقصر من جملة شرطية كاملة حين تختار بين قيمتين لا بين كتلتي شيفرة.",
+   "code": "x = 4\nprint(\"even\" if x % 2 == 0 else \"odd\")",
+   "code_caption": "قيمتان في سطر",
+   "reveal_at": "auto",
+   "duration": 24.84
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-6-p03",
+   "kicker": "الجزء 7 · القسم السادس",
+   "kicker_en": "Part 7 · Section 6",
+   "title": "كتلة فارغة",
+   "title_en": "An empty block",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "بايثون ترفض الكتلة الفارغة",
+    "و pass تملؤها",
+    "فتُكتب دالة مؤجلة"
+   ],
+   "narration": "بايثون لا تقبل كتلة بلا سطر، فإن أردت أن تكتب دالة لم تُكملها بعد، أو فرعًا لا يفعل شيئًا الآن، وضعت في الكتلة الأمر pass الذي لا ينفّذ شيئًا. وهو ضروري حين تصمّم البنية قبل أن تملأها.",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-6-p04",
+   "kicker": "الجزء 7 · القسم السادس",
+   "kicker_en": "Part 7 · Section 6",
+   "title": "حلقة بفرع",
+   "title_en": "A loop with an else",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الفرع يعمل إن انتهت الحلقة طبيعيًا",
+    "ولا يعمل إن خرجت بأمر",
+    "فيميّز الحالتين بلا علامة"
+   ],
+   "narration": "الحلقة في بايثون تقبل فرعًا أخيرًا يعمل إذا انتهت الحلقة انتهاءً طبيعيًا، ولا يعمل إن خرجت بأمر break. وبه تميّز حالتين: وجدت ما تبحث عنه، أو بحثت في الكل فلم تجد، من غير متغيّر علامة إضافي.",
+   "code": "my_list = [3, 5, 2, 8]\n\nfor x in my_list:\n    if x % 2 == 0:\n        print(\"found an even number\", x)\n        break\nelse:\n    print(\"there were no even numbers\")",
+   "code_caption": "الفرع يعمل فقط إن لم يخرج أحد",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-6-p05",
+   "kicker": "الجزء 7 · القسم السادس",
+   "kicker_en": "Part 7 · Section 6",
+   "title": "قيمة افتراضية ومعاملات متغيّرة",
+   "title_en": "Defaults and many arguments",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "المعامل قد تحمل قيمته الافتراضية",
+    "فتُستخدم إن لم تُمرَّر",
+    "ونجمة تجمع الباقي في صف"
+   ],
+   "narration": "يمكن أن تحمل المعاملات قيمًا افتراضية تُستخدم حين لا تمرّر شيئًا. وإن وضعت نجمة قبل اسم المعامل، جمعت كل الوسائط المتبقية في صف واحد، فتقبل الدالة عددًا متغيّرًا من الوسائط وتتعامل معها كمجموعة.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-7-6-p06",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "خمس ميزات للجيب",
+   "title_en": "Five features to keep",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "شرط في سطر",
+    "و pass للكتلة الفارغة",
+    "وفرع للحلقة",
+    "وقيمة افتراضية",
+    "ونجمة للمعاملات"
+   ],
+   "narration": "خلاصة: شرط في سطر، وpass لكتلة فارغة، وفرع للحلقة، وقيمة افتراضية للمعامل، ونجمة لعدد متغيّر من الوسائط. خمس ميزات صغيرة تُختصر بها شيفرة كثيرة.",
+   "reveal_at": "auto",
+   "duration": 15.29
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-7-6-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الكائنات والطرق",
+   "title_en": "Objects and Methods",
+   "title_px": 84,
+   "byline": "الجزء 8 · القسم الأول · الكائنات والطرق",
+   "url": "/book/mooc/part-8/1-objects-and-methods/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الجزء الثامن ننتقل إلى الكائنات: ما تحمله من طرق، ثم كيف نصنع أصنافنا.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-7--6-more-features.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

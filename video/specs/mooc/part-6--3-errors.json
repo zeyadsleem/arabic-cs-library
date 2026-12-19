@@ -1,0 +1,188 @@
+{
+ "id": "mooc/part-6--3-errors",
+ "book": "mooc",
+ "title": "Errors (معالجة الأخطاء)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 6 · Files and errors (الجزء 6 · الملفات والأخطاء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-6-3-p01",
+   "eyebrow": "الخطأ ليس نهاية البرنامج",
+   "eyebrow_en": "An error is not the end",
+   "title": "معالجة الأخطاء",
+   "title_en": "Errors",
+   "title_px": 96,
+   "byline": "الجزء 6 · القسم الثالث · معالجة الأخطاء",
+   "lede": "خطأ في الصياغة يمنع التشغيل، وخطأ في التشغيل يمكن أن تلتقطه وتكمل.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "فئتان من الأخطاء"
+    },
+    {
+     "value": "1",
+     "label": "كتلة تحمي الأخرى"
+    },
+    {
+     "value": "0",
+     "label": "حاجة إلى توقف البرنامج"
+    }
+   ],
+   "narration": "هناك فئتان من الأخطاء: خطأ في الصياغة يمنع تشغيل البرنامج من أصله، وخطأ يقع أثناء التشغيل فيوقف التنفيذ. والفئة الثانية يمكن أن تتوقعها وتلتقطها، فيكمل برنامجك بدل أن يسقط.",
+   "reveal_at": "auto",
+   "duration": 18.47
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-3-p02",
+   "kicker": "الجزء 6 · القسم الثالث",
+   "kicker_en": "Part 6 · Section 3",
+   "title": "تحقّق من المُدخَل",
+   "title_en": "Validating the input",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "افحص المُدخَل قبل أن تعالجه",
+    "فالمدى والقيمة قد تكون خاطئة",
+    "والنص قد لا يتحول إلى عدد"
+   ],
+   "narration": "كثير من الأخطاء تأتي من مُدخَل غير صالح: قيمة سالبة حيث تريد موجبة، أو نص فارغ حيث تحتاج طولًا، أو نص لا يتحول إلى عدد. والتحقق يكون بجملة شرطية تفحص المدى قبل المعالجة، فترفض ما لا يصلح برسالة واضحة.",
+   "code": "age = int(input(\"Please type in your age: \"))\n\nif age >= 0 and age <= 150:\n    print(\"That is a fine age\")\nelse:\n    print(\"This is not a valid age\")",
+   "code_caption": "المدى يُفحص قبل الاستخدام",
+   "reveal_at": "auto",
+   "duration": 24.84
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-3-p03",
+   "kicker": "الجزء 6 · القسم الثالث",
+   "kicker_en": "Part 6 · Section 3",
+   "title": "الاستثناءات",
+   "title_en": "Exceptions",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "try تحمي كتلة قد تفشل",
+    "و except تلتقط الفشل",
+    "فيكمل البرنامج بخطة بديلة"
+   ],
+   "narration": "الخطأ الذي يقع أثناء التشغيل يسمى استثناءً، ويمكن أن تستعد له بجملتي try وexcept: ضع الشيفرة التي قد تفشل داخل try، واكتب في except ما تفعله إن فشلت. وبذلك يكمل البرنامج بخطة بديلة بدل أن يتوقف عند أول مفاجأة.",
+   "code": "try:\n    age = int(input(\"Please type in your age: \"))\nexcept ValueError:\n    age = -1\n\nif age >= 0 and age <= 150:\n    print(\"That is a fine age\")\nelse:\n    print(\"This is not a valid age\")",
+   "code_caption": "فشل التحويل لا يوقف البرنامج",
+   "reveal_at": "auto",
+   "duration": 24.84
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-3-p04",
+   "kicker": "الجزء 6 · القسم الثالث",
+   "kicker_en": "Part 6 · Section 3",
+   "title": "الأخطاء النموذجية",
+   "title_en": "Typical errors",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "خطأ القيمة حين لا يصلح الوسيط",
+    "وخطأ النوع حين تخلط نوعين",
+    "وخطأ المفتاح حين يغيب الاسم"
+   ],
+   "narration": "من الأخطاء التي ستلقاها كثيرًا: خطأ القيمة حين لا يصلح الوسيط للتحويل، وخطأ النوع حين تخلط نوعين لا يجتمعان، وخطأ المفتاح حين تطلب مفتاحًا غير موجود في قاموس. وقراءة اسم الخطأ في آخر سطر من الرسالة تدلّك على السبب في معظم الحالات.",
+   "reveal_at": "auto",
+   "duration": 26.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-3-p05",
+   "kicker": "الجزء 6 · القسم الثالث",
+   "kicker_en": "Part 6 · Section 3",
+   "title": "أكثر من استثناء",
+   "title_en": "More than one except",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "لكل نوع استثناء كتلة",
+    "أو كتلة واحدة تعمّ الكل",
+    "والتحديد أدقّ في التشخيص"
+   ],
+   "narration": "يمكن أن تتبع كتلة try أكثر من كتلة except، لكل نوع خطأ كتلة تعالجه بطريقته: ملف غير موجود، أو إذن مرفوض. وإن لم يهمّك التمييز، فكتلة واحدة بلا نوع تلتقط كل شيء، لكنها تخفي عنك سبب الفشل، فالتحديد أدقّ.",
+   "reveal_at": "auto",
+   "duration": 24.84
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-6-3-p06",
+   "kicker": "الجزء 6 · القسم الثالث",
+   "kicker_en": "Part 6 · Section 3",
+   "title": "التمرير والرفع",
+   "title_en": "Passing and raising",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الاستثناء يصعد في سلسلة النداء",
+    "حتى يلتقطه أحد أو يتوقف البرنامج",
+    "ويمكن أن ترفعه بنفسك"
+   ],
+   "narration": "إذا وقع استثناء في دالة ولم يُعالج فيها، صعد إلى من ناداها، وظلّ يصعد حتى يجده معالج أو يصل إلى البرنامج الرئيسي فيتوقف. ويمكنك أيضًا أن ترفع استثناءً بنفسك حين تكتشف وسيطًا غير صالح، فيصل الخطأ إلى من يستطيع التعامل معه.",
+   "reveal_at": "auto",
+   "duration": 26.11
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-6-3-p07",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث خطوات للأخطاء",
+   "title_en": "Three steps for errors",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "افحص المُدخَل قبل المعالجة",
+    "واحمِ ما قد يفشل",
+    "واقرأ اسم الخطأ"
+   ],
+   "narration": "خلاصة: افحص المُدخَل قبل أن تعالجه، وحمِ ما قد يفشل بكتلة try، واقرأ اسم الخطأ في آخر الرسالة لتعرف سببه. وبهذه الثلاث يصير الخطأ معلومة بدل أن يكون كارثة.",
+   "reveal_at": "auto",
+   "duration": 18.47
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-6-3-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتغيّرات المحلية والعالمية",
+   "title_en": "Scope of Variables",
+   "title_px": 84,
+   "byline": "الجزء 6 · القسم الرابع · المتغيّرات المحلية والعالمية",
+   "url": "/book/mooc/part-6/4-scope-of-variables/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نعرف أين يعيش كل اسم: نطاق المتغيّر داخل الدالة وخارجها.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-6--3-errors.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

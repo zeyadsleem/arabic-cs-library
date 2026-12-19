@@ -1,0 +1,152 @@
+{
+ "id": "mooc/part-11--2-more-comprehensions",
+ "book": "mooc",
+ "title": "More Comprehensions (المزيد من الإدراكات)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 11 · Comprehensions and recursion (الجزء 11 · الإدراكات والتعاود)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-11-2-p01",
+   "eyebrow": "الإدراك على أي متتالية",
+   "eyebrow_en": "A comprehension over anything",
+   "title": "المزيد من الإدراكات",
+   "title_en": "More Comprehensions",
+   "title_px": 96,
+   "byline": "الجزء 11 · القسم الثاني · المزيد من الإدراكات",
+   "lede": "إدراك على نص، وآخر على كائناتك، وثالث يُنتج قاموسًا.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "إدراك على نص"
+    },
+    {
+     "value": "0",
+     "label": "حدّ لما يقبله الإدراك"
+    },
+    {
+     "value": "2",
+     "label": "شكلان للنتيجة"
+    }
+   ],
+   "narration": "الإدراك ليس للقوائم وحدها: يعمل على أي متتالية، ومنها النص، وعلى كائنات أصنافك. وشكله يحدّد نوع النتيجة: أقواس مربعة لقائمة، ومعقوفة لقاموس. وبهذا تبني ما تحتاجه في تعبير واحد.",
+   "reveal_at": "auto",
+   "duration": 18.47
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-2-p02",
+   "kicker": "الجزء 11 · القسم الثاني",
+   "kicker_en": "Part 11 · Section 2",
+   "title": "إدراك على نص",
+   "title_en": "A comprehension over a string",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "تمرّ على المحارف",
+    "وتُنتج قائمة",
+    "والدمج يعيدها نصًا"
+   ],
+   "narration": "الإدراك على نص يمرّ على محارفه واحدًا واحدًا، وينتج قائمة. فإن أردت نصًا من جديد، دمجت عناصر القائمة بسلسلة فاصلة: بلا فاصل، أو بمسافة، أو بفاصلة. وبهذا تُحوّل النص إلى قائمة وتعيده نصًا كما تريد.",
+   "code": "name = \"Peter Python\"\n\nuppercased = [c.upper() for c in name]\nprint(uppercased)\nprint(\"\".join(uppercased))",
+   "code_caption": "قائمة محارف، ثم نص",
+   "reveal_at": "auto",
+   "duration": 22.29
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-2-p03",
+   "kicker": "الجزء 11 · القسم الثاني",
+   "kicker_en": "Part 11 · Section 2",
+   "title": "إدراك على كائناتك",
+   "title_en": "A comprehension over your objects",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "تمرّ على قائمة كائنات",
+    "وتقرأ خاصية من كل واحد",
+    "فتُنتج قيمًا أو كائنات"
+   ],
+   "narration": "يمكن أن يمرّ الإدراك على قائمة من كائنات أصنافك، فيقرأ من كل كائن خاصية أو ينادي طريقة. وبذلك تُنتج قائمة أسماء، أو قائمة كائنات تُحقّق شرطًا، بسطر واحد بدل حلقة وبناء قائمة وإضافة.",
+   "code": "countries = [finland, malta, sweden, iceland]\nbigger = [c.name for c in countries if c.population > 1000000]\nprint(bigger)",
+   "code_caption": "أسماء البلاد الكبيرة",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-11-2-p04",
+   "kicker": "الجزء 11 · القسم الثاني",
+   "kicker_en": "Part 11 · Section 2",
+   "title": "إدراك قاموس",
+   "title_en": "A dictionary comprehension",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الأقواس المعقوفة تعني قاموسًا",
+    "والمفتاح والقيمة قبل for",
+    "والنتيجة قاموس جاهز"
+   ],
+   "narration": "لا شيء في الإدراك يجعله قوائميًّا: الأقواس المربعة هي التي تعني قائمة. فإن كتبت الشكل نفسه بأقواس معقوفة، ومع المفتاح والقيمة قبل for، حصلت على قاموس. وبه تُعدّ الكلمات أو تحسب القيم بمفتاحها في تعبير واحد.",
+   "code": "sentence = \"hello there\"\ncounts = {ch: sentence.count(ch) for ch in sentence}\nprint(counts)",
+   "code_caption": "مفتاح لكل محرف، وقيمته عدده",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-11-2-p05",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث خطوات للإدراك",
+   "title_en": "Three steps of a comprehension",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "حدّد ما تُنتجه",
+    "ثم من أين تأتي",
+    "ثم بشرط إن أردت"
+   ],
+   "narration": "خلاصة: اكتب ما تُنتجه أولًا، ثم من أين تأتي القيم، ثم شرطًا إن أردت. والأقواس تحدّد النوع: مربعة لقائمة ومعقوفة لقاموس. وبهذه الخطوات يُقرأ الإدراك كجملة واحدة.",
+   "reveal_at": "auto",
+   "duration": 17.2
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-11-2-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التعاود",
+   "title_en": "Recursion",
+   "title_px": 84,
+   "byline": "الجزء 11 · القسم الثالث · التعاود",
+   "url": "/book/mooc/part-11/3-recursion/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية دالة تستدعي نفسها: التعاود وشرط توقفه.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-11--2-more-comprehensions.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

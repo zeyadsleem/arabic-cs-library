@@ -1,0 +1,169 @@
+{
+ "id": "mooc/part-9--6-more-examples-with-classes",
+ "book": "mooc",
+ "title": "More Examples with Classes (مزيد من الأمثلة على الأصناف)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 9 · Objects and references (الجزء 9 · الكائنات والمراجع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-9-6-p01",
+   "eyebrow": "أصناف تتجمّع",
+   "eyebrow_en": "Classes that nest",
+   "title": "مزيد من الأمثلة على الأصناف",
+   "title_en": "More Examples with Classes",
+   "title_px": 96,
+   "byline": "الجزء 9 · القسم السادس · مزيد من الأمثلة على الأصناف",
+   "lede": "صنف يستعمل صنفًا، وقيم افتراضية في الباني، وكائنات داخل كائنات.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "صنفان في المثال الأول"
+    },
+    {
+     "value": "1",
+     "label": "قيمة افتراضية للمعامل"
+    },
+    {
+     "value": "0",
+     "label": "حدّ لعمق التجميع"
+    }
+   ],
+   "narration": "تُختم أمثلة الأصناف بتركيب أكبر: نقطة وخط يستعمل النقطة، ثم صنف طالب بمعاملات لها قيم افتراضية، ثم حقيبة تحمل عناصر وصندوق شحن يحمل حقائب. وفي كل مثال يصير الكائن لبنة في كائن أكبر.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-6-p02",
+   "kicker": "الجزء 9 · القسم السادس",
+   "kicker_en": "Part 9 · Section 6",
+   "title": "صنف يستعمل صنفًا",
+   "title_en": "A class that uses a class",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "النقطة كائن مستقل",
+    "والخط يحمل نقطتين",
+    "وطريقة الصنف قد تُنشئ كائنًا"
+   ],
+   "narration": "الصنف قد يستعمل صنفًا آخر: النقطة تحمل إحداثيين، والخط يحمل نقطتين ويحسب طوله بينهما. ويمكن أن تكون في الصنف طريقة تُنشئ كائنًا وتُعيده، كطريقة تعيد نقطة الأصل أو نقطة معكوسة، فتبقى هذه العمليات في مكانها الطبيعي.",
+   "code": "point = Point(1, 3)\nprint(point)\nprint(Point.origo())\nline = Line(point, Point.mirrored(point, True, True))\nprint(line.length())",
+   "code_caption": "نقطة، فأصل، فخط بينهما",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-6-p03",
+   "kicker": "الجزء 9 · القسم السادس",
+   "kicker_en": "Part 9 · Section 6",
+   "title": "قيم افتراضية",
+   "title_en": "Default values",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "المعامل قد تحمل قيمتها",
+    "فتُحذف عند النداء",
+    "والتسمية تلزم إن اختلف الترتيب"
+   ],
+   "narration": "يمكن أن تحمل معاملات الباني قيمًا افتراضية، فتحذفها عند الإنشاء إن لم تحتجها. وإن أردت أن تمرّر معاملًا متأخرًا وتترك ما قبله، كتبت اسمه عند النداء، فبايثون تعرف موضعه من اسمه لا من ترتيبه.",
+   "code": "class Student:\n\n    def __init__(self, name: str, number: str, credits: int = 0, notes: str = \"\"):\n        self.name = name\n        self.number = number\n        self.credits = credits\n        self.notes = notes",
+   "code_caption": "قيمتان افتراضيتان",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-6-p04",
+   "kicker": "الجزء 9 · القسم السادس",
+   "kicker_en": "Part 9 · Section 6",
+   "title": "حقيبة وصندوق",
+   "title_en": "A suitcase and a hold",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الحقيبة تحمل عناصر",
+    "ولها وزن أقصى",
+    "وصندوق يحمل حقائب"
+   ],
+   "narration": "المثال الأخير يبني ثلاث طبقات: عنصر له اسم ووزن، وحقيبة تحمل عناصر ولها وزن أقصى، وصندوق شحن يحمل حقائب. وكل طبقة تعرف قواعدها: الحقيبة ترفض ما يتجاوز وزنها، والصندوق يحسب ما يحمله من الحقائب.",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-9-6-p05",
+   "kicker": "الجزء 9 · القسم السادس",
+   "kicker_en": "Part 9 · Section 6",
+   "title": "الطباعة تصف",
+   "title_en": "Printing describes",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "طريقة الطباعة تصف المحتوى",
+    "وتُصحّح اللغة",
+    "فتقرأ الحالة بسرعة"
+   ],
+   "narration": "طريقة الطباعة تصف الكائن بما يفيد: عدد العناصر ووزنها، لا موقعه في الذاكرة. وفي الأمثلة تنتبه إلى اللغة أيضًا، فتُكتب صيغة المفرد لما عدده واحد. وهذا التفصيل الصغير هو ما يفرّق بين وصف مقروء ووصف آلي.",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-9-6-p06",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قواعد للتجميع",
+   "title_en": "Three rules for nesting",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "كل طبقة تعرف قواعدها",
+    "والقيم الافتراضية تختصر النداء",
+    "والطباعة تصف المحتوى"
+   ],
+   "narration": "خلاصة: اجعل كل طبقة تعرف قواعدها، واستخدم القيم الافتراضية لتختصر النداء، واجعل الطباعة تصف المحتوى. وبهذه الثلاث تُبنى نماذج كبيرة من قطع صغيرة مفهومة.",
+   "reveal_at": "auto",
+   "duration": 15.29
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-9-6-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تراكيب الأصناف",
+   "title_en": "Class Hierarchies",
+   "title_px": 84,
+   "byline": "الجزء 10 · القسم الأول · تراكيب الأصناف",
+   "url": "/book/mooc/part-10/1-class-hierarchies/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الجزء العاشر تتجمّع الأصناف في تراكيب، ويبدأ الوراثة بينها.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-9--6-more-examples-with-classes.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

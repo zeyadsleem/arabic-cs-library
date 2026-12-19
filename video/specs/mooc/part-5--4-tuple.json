@@ -1,0 +1,152 @@
+{
+ "id": "mooc/part-5--4-tuple",
+ "book": "mooc",
+ "title": "Tuple (الصف)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 5 · Lists and other structures (الجزء 5 · القوائم والبنى الأخرى)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-5-4-p01",
+   "eyebrow": "بنية لا تتغيّر",
+   "eyebrow_en": "A structure that does not change",
+   "title": "الصف",
+   "title_en": "Tuple",
+   "title_px": 96,
+   "byline": "الجزء 5 · القسم الرابع · الصف",
+   "lede": "قيم مترابطة بين قوسين دائريين، تُقرأ بالفهرس ولا تُعدّل.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "فرق واحد عن القائمة"
+    },
+    {
+     "value": "2",
+     "label": "قيمة تُعاد في صف"
+    },
+    {
+     "value": "0",
+     "label": "إمكان لتعديل الصف"
+    }
+   ],
+   "narration": "الصف يشبه القائمة في القراءة والفهرسة والمرور، ويفارقها في أمر واحد: لا يتغيّر بعد إنشائه. وهذا القيد ليس عيبًا، بل هو ما يجعله مناسبًا لقيم مترابطة، وللمفاتيح في القاموس.",
+   "reveal_at": "auto",
+   "duration": 18.47
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-4-p02",
+   "kicker": "الجزء 5 · القسم الرابع",
+   "kicker_en": "Part 5 · Section 4",
+   "title": "الصف وإحداثياته",
+   "title_en": "A tuple of coordinates",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "قوسان دائريان حول القيم",
+    "والفهرس يقرأ كل قيمة",
+    "والإسناد إلى موضع يرفع خطأ"
+   ],
+   "narration": "الصف يُكتب بين قوسين دائريين، ويُقرأ بفهرس كما تُقرأ القائمة. وإحداثيات نقطة خير مثال: قيمتان مترابطتان لا معنى لإحداهما وحدها. وإذا حاولت أن تسند إلى موضع فيه، رفعت بايثون خطأً لأنه لا يقبل التعديل.",
+   "code": "point = (10, 20)\nprint(\"x coordinate:\", point[0])\nprint(\"y coordinate:\", point[1])",
+   "code_caption": "قيمتان، موضعان ثابتان",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-4-p03",
+   "kicker": "الجزء 5 · القسم الرابع",
+   "kicker_en": "Part 5 · Section 4",
+   "title": "لماذا الصف",
+   "title_en": "Why a tuple",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "يجمع قيمًا مترابطة",
+    "ويصلح مفتاحًا في قاموس",
+    "لأنه غير قابل للتغيير"
+   ],
+   "narration": "الصف يجمع ما يجب أن يبقى معًا: إحداثيتان، أو اسم ودرجة. ولأنه لا يتغيّر، فإنه يصلح مفتاحًا في القاموس، بخلاف القائمة التي لا تصلح. وبهذا تُخزّن بيانات مركّبة تحت مفتاح واحد، كموقع على شبكة تقابله قيمة.",
+   "code": "points = {}\npoints[(3, 5)] = \"monkey\"\npoints[(5, 0)] = \"banana\"\nprint(points[(3, 5)])",
+   "code_caption": "زوج من الأعداد مفتاحًا",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-5-4-p04",
+   "kicker": "الجزء 5 · القسم الرابع",
+   "kicker_en": "Part 5 · Section 4",
+   "title": "صفوف بلا أقواس",
+   "title_en": "Tuples without parentheses",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الأقواس ليست شرطًا",
+    "والفاصلة هي التي تصنع الصف",
+    "ومنه تُعاد قيمتان"
+   ],
+   "narration": "الأقواس ليست ضرورية: الفاصلة وحدها تكفي لتصنع صفًا. ولهذا تستطيع الدالة أن تُعيد قيمتين في وقت واحد: تكتب return ثم القيمتين بينهما فاصلة، فتعود القيمتان صفًا، وتُفكّ عند النداء إلى متغيّرين.",
+   "code": "def minmax(my_list):\n    return min(my_list), max(my_list)\n\nsmall, great = minmax([33, 5, 21, 88])\nprint(f\"The smallest is {small} and the greatest is {great}\")",
+   "code_caption": "قيمتان تعودان، ومتغيّران تستقبلان",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-5-4-p05",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "قاعدة واحدة للصف",
+   "title_en": "One rule for a tuple",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "اقرأه بالفهرس",
+    "ولا تحاول تعديله",
+    "واستخدمه لما يبقى معًا"
+   ],
+   "narration": "خلاصة: اقرأ الصف بفهرسه كما تقرأ القائمة، ولا تحاول تعديله، واستخدمه حين تكون القيم مترابطة ويجب أن تبقى معًا. وحين تحتاج التعديل فالقائمة هي البنية الصحيحة.",
+   "reveal_at": "auto",
+   "duration": 16.56
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-5-4-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قراءة الملفات",
+   "title_en": "Reading Files",
+   "title_px": 84,
+   "byline": "الجزء 6 · القسم الأول · قراءة الملفات",
+   "url": "/book/mooc/part-6/1-reading-files/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الجزء السادس نخرج من الذاكرة إلى القرص: قراءة ملف وكتابته ومعالجة أخطائه.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-5--4-tuple.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

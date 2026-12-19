@@ -1,0 +1,169 @@
+{
+ "id": "mooc/part-7--4-data-processing",
+ "book": "mooc",
+ "title": "Data Processing (معالجة البيانات)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 7 · Modules (الجزء 7 · الوحدات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-7-4-p01",
+   "eyebrow": "صيغ البيانات",
+   "eyebrow_en": "Formats for data",
+   "title": "معالجة البيانات",
+   "title_en": "Data Processing",
+   "title_px": 96,
+   "byline": "الجزء 7 · القسم الرابع · معالجة البيانات",
+   "lede": "فواصل وجيسون وبيانات من الشبكة، وكلها تُقرأ بوحدات جاهزة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "صيغ ومصادر للبيانات"
+    },
+    {
+     "value": "1",
+     "label": "فاصل تحدّده أنت"
+    },
+    {
+     "value": "0",
+     "label": "حاجة إلى تحليل يدوي"
+    }
+   ],
+   "narration": "بعد أن قرأنا الملفات سطرًا سطرًا، تأتي الصيغ الجاهزة: ملف بفواصل تقرأه وحدة تفرز الحقول، وملف جيسون تقرأه وحدة تعيد قوائم وقواميس، وبيانات تجلبها من الشبكة. وكلها توفّر عليك تحليل النص يدويًا.",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-4-p02",
+   "kicker": "الجزء 7 · القسم الرابع",
+   "kicker_en": "Part 7 · Section 4",
+   "title": "ملفات الفواصل",
+   "title_en": "CSV files",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "وحدة تقرأ الحقول",
+    "وتحدّد الفاصل",
+    "وتعيد كل سطر قائمة حقول"
+   ],
+   "narration": "في المكتبة القياسية وحدة للفواصل تقرأ الملف وتفصل كل سطر إلى حقوله، وتعيد قائمة من القوائم. وتحدّد لها الفاصل إن لم يكن فاصلة عادية. وبها تتعامل مع ملف بيانات كامل بلا كتابة شيفرة تفصيل يدويًا.",
+   "code": "import csv\n\nwith open(\"test.csv\") as my_file:\n    for line in csv.reader(my_file, delimiter=\";\"):\n        print(line)",
+   "code_caption": "كل سطر قائمة حقول",
+   "reveal_at": "auto",
+   "duration": 22.29
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-4-p03",
+   "kicker": "الجزء 7 · القسم الرابع",
+   "kicker_en": "Part 7 · Section 4",
+   "title": "ملفات جيسون",
+   "title_en": "JSON files",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "صيغة صارمة للبيانات",
+    "تقرأها وحدة جيسون",
+    "فتعيد قواميس وقوائم"
+   ],
+   "narration": "جيسون صيغة نصية صارمة تُستخدم كثيرًا لنقل البيانات بين التطبيقات. تقرأ محتوى الملف نصًا، ثم تحوّله بالوحدة إلى بنى بايثون: قاموس لما كان كائنًا، وقائمة لما كان مصفوفة. وبعدها تصل إلى القيم بمفاتيحها.",
+   "code": "import json\n\nwith open(\"courses.json\") as my_file:\n    data = my_file.read()\n\ncourses = json.loads(data)\nprint(courses[0][\"name\"])",
+   "code_caption": "من نص إلى قواميس",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-4-p04",
+   "kicker": "الجزء 7 · القسم الرابع",
+   "kicker_en": "Part 7 · Section 4",
+   "title": "بيانات من الشبكة",
+   "title_en": "Data from the network",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "وحدة تفتح عنوانًا",
+    "وتقرأ ما يعيده الخادم",
+    "وقد يفشل الاتصال"
+   ],
+   "narration": "المكتبة القياسية تحتوي وحدة تفتح عنوانًا على الشبكة وتقرأ ما يعيده. وقد يعيد الخادم نصًا أو جيسون، فتحوّله كما حوّلت الملف. وانتبه أن الاتصال قد يفشل، فالتقط الخطأ كما تعلمت بدل أن يسقط البرنامج.",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-7-4-p05",
+   "kicker": "الجزء 7 · القسم الرابع",
+   "kicker_en": "Part 7 · Section 4",
+   "title": "البحث عن الوحدات",
+   "title_en": "Finding modules",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "المكتبة القياسية موثّقة",
+    "وخارجها وحدات كثيرة",
+    "واقرأ توثيقها قبل الاستخدام"
+   ],
+   "narration": "قبل أن تكتب شيئًا من الصفر، اسأل هل كتبه أحد قبلك. توثيق بايثون الرسمي يسرد وحدات المكتبة القياسية كلها، وخارجها آلاف الوحدات المجانية. والقراءة في التوثيق عادة توفّر عليك أسابيع، وتمنع أخطاء كتبها غيرك من قبلك.",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-7-4-p06",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث قواعد للبيانات",
+   "title_en": "Three rules for data",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "اعرف الصيغة أولًا",
+    "واستخدم وحدة جاهزة",
+    "والتقط فشل القراءة"
+   ],
+   "narration": "خلاصة: اعرف صيغة البيانات قبل أن تفتحها، واستخدم الوحدة الجاهزة لها بدل التحليل اليدوي، والتقط فشل القراءة والاتصال. وبهذه الثلاث تتعامل مع بيانات من خارج برنامجك بثقة.",
+   "reveal_at": "auto",
+   "duration": 17.2
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-7-4-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إنشاء وحداتك الخاصة",
+   "title_en": "Creating Modules",
+   "title_px": 84,
+   "byline": "الجزء 7 · القسم الخامس · إنشاء وحداتك الخاصة",
+   "url": "/book/mooc/part-7/5-creating-modules/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية تنقلب الأدوار: تكتب وحدتك، وتستوردها كما استوردت غيرها.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-7--4-data-processing.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
