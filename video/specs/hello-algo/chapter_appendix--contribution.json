@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_appendix--contribution",
+ "book": "hello-algo",
+ "title": "Contributing Together (المساهمة معاً)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Appendix (الملحق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_appendix--contribution.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-appendix--contribution-p01",
+   "kicker": "لماذا نساهم",
+   "kicker_en": "Why contribute",
+   "title": "أخطاء لا مفرّ منها",
+   "title_en": "Errors are unavoidable",
+   "items": [
+    "قد يغيب محتوى أو يقع خطأ",
+    "من خطأ مطبعي إلى رابط معطّل",
+    "ومن صياغة غامضة إلى خلل في البنية"
+   ],
+   "narration": "نظرًا لمحدودية القدرات، قد يغيب عن هذا الكتاب بعض المحتوى أو تعتريه أخطاء لا مفرّ منها. وإذا اكتشفت أخطاء مطبعية أو روابط معطّلة أو محتوى ناقصًا أو صياغة غامضة أو شرحًا غير واضح أو مشكلات في البنية، فالمساعدة في تصحيحها تُقدّم للقرّاء موارد أعلى جودة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-appendix--contribution-p02",
+   "kicker": "تحديث مستمر",
+   "kicker_en": "Always current",
+   "title": "بضعة أيام لا سنوات",
+   "title_en": "Days, not years",
+   "items": [
+    "الطبعة الورقية تتأخّر سنوات",
+    "أما الكتاب المفتوح فيتحدّث في أيام أو ساعات",
+    "والمساهمون يُذكرون بأسمائهم"
+   ],
+   "narration": "غالبًا ما تكون الفترة الفاصلة بين طبعتي كتاب ورقي طويلة جدًّا، فيصير تحديث المحتوى شاقًّا. أما في الكتاب المفتوح المصدر فقد تقلّص زمن التحديث إلى بضعة أيام أو حتى ساعات. وتُعرض معرّفات المساهمين في الصفحة الرئيسية للمستودع وفي النسخة الإلكترونية ونسخة الملف، تقديرًا لمساهماتهم.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-appendix--contribution-p03",
+   "kicker": "تعديل بسيط",
+   "kicker_en": "A small edit",
+   "title": "أيقونة التعديل",
+   "title_en": "The edit icon",
+   "items": [
+    "في أعلى كل صفحة أيقونة تعديل",
+    "فتُنشئ نسخة متفرّعة وتعدّل ملف المصدر",
+    "ثم تصف تعديلك وتقترح تغيير الملف"
+   ],
+   "narration": "للتعديلات البسيطة توجد أيقونة تعديل في أعلى كل صفحة: تُنقر، وتُنشأ نسخة متفرّعة من المستودع، ويُعدَّل محتوى ملف المصدر مع الحفاظ على اتساق التنسيق، ثم يُكتب وصف للتعديل ويُقترح تغيير الملف، وبعد تحميل الصفحة الجديدة يُرسَل طلب السحب. أما الصور فلا تُعدَّل مباشرةً، ويُوصف الخلل في مسألة جديدة أو في تعليق.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-appendix--contribution-p04",
+   "kicker": "إنشاء محتوى",
+   "kicker_en": "Creating content",
+   "title": "سير عمل طلب السحب",
+   "title_en": "The pull request workflow",
+   "items": [
+    "فرّع المستودع واستنسخه محليًّا",
+    "وأنشئ المحتوى واختبره",
+    "ثم ثبّت وادفع وأرسل طلب السحب"
+   ],
+   "narration": "لمن يريد المساهمة بترجمة الشيفرة إلى لغات أخرى أو بتوسيع المحتوى، سير العمل أطول: يُفرَّع المستودع إلى حسابك، ويُستنسخ إلى جهازك، ويُنشأ المحتوى وتُجرى اختبارات للتحقق من صحة الشيفرة، ثم تُثبَّت التغييرات وتُدفع إلى المستودع البعيد، وأخيرًا يُرسَل طلب السحب. ويمكن كذلك تشغيل الموقع محليًّا بأداة حاويات للتحقق من النتيجة قبل الإرسال.",
+   "duration": 32.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-appendix--contribution-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المصطلحات",
+   "title_en": "Terminology",
+   "title_px": 88,
+   "byline": "الفصل السادس عشر · المصطلحات",
+   "url": "/book/hello-algo/chapter_appendix/terminology/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية: جدول المصطلحات المهمّة في الكتاب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

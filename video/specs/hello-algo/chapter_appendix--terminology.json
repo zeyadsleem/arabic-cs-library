@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_appendix--terminology",
+ "book": "hello-algo",
+ "title": "Terminology (المصطلحات)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Appendix (الملحق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_appendix--terminology.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-appendix--terminology-p01",
+   "kicker": "جدول واحد",
+   "kicker_en": "One table",
+   "title": "مصطلحات الكتاب",
+   "title_en": "The book's terms",
+   "items": [
+    "المصطلحات المهمّة الواردة في الكتاب",
+    "مجموعة في جدول واحد",
+    "يُرجَع إليه لا يُقرأ مرّة واحدة"
+   ],
+   "narration": "يسرد الجدول التالي المصطلحات المهمّة الواردة في هذا الكتاب: الخوارزمية، وبنية البيانات، والشيفرة، والملف، والدالة، والطريقة، وما إليها. وهو جدول مرجعي يُرجَع إليه عند الحاجة، لا فصلًا يُقرأ من أوله إلى آخره.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-appendix--terminology-p02",
+   "kicker": "عمودان",
+   "kicker_en": "Two columns",
+   "title": "عربي وإنجليزي",
+   "title_en": "Arabic and English",
+   "items": [
+    "لكل مصطلح عمودان",
+    "الإنجليزية على اليمين والعربية على اليسار",
+    "فيسهل الانتقال بينهما"
+   ],
+   "narration": "لكل مصطلح في الجدول عمودان: المصطلح بالإنجليزية، ومقابله بالعربية. فإذا ورد مصطلح في فصل ما بالإنجليزية ورأيته في موضع آخر بالعربية، أمكن الرجوع إلى الجدول للتأكد أنه المصطلح نفسه. وهذا ما يجعل الجدول نافعًا أكثر من قائمة أسماء.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-appendix--terminology-p03",
+   "kicker": "لماذا",
+   "kicker_en": "Why it matters",
+   "title": "مفردات مشتركة",
+   "title_en": "A shared vocabulary",
+   "items": [
+    "المصطلح نفسه في الفصول والشيفرة والرسوم",
+    "وتعدّد المقابلات العربية يُلبس",
+    "فالجدول يثبّت المقابل"
+   ],
+   "narration": "أهمية الجدول أن الكتاب يستعمل المصطلح نفسه في الفصول وفي الشيفرة وفي الرسوم. ولو تعدّدت المقابلات العربية للمصطلح الواحد لالتبس الأمر على القارئ. فالجدول يثبّت المقابل العربي المعتمد، ويجعل قراءة فصل جديد أسهل لأن نصف المفردات صار مألوفًا.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-appendix--terminology-p04",
+   "kicker": "كيف تستعمله",
+   "kicker_en": "How to use it",
+   "title": "مرجع لا درس",
+   "title_en": "A reference, not a lesson",
+   "items": [
+    "ارجع إليه عند ظهور مصطلح جديد",
+    "أو عند اختلاط مصطلحين متقاربين",
+    "ثم تابع القراءة"
+   ],
+   "narration": "الاستعمال الأمثل أن ترجع إلى الجدول عند ظهور مصطلح جديد في فصل لم تقرأه بعد، أو عند اختلاط مصطلحين متقاربين في ذهنك، ثم تعود إلى موضعك في القراءة. فهو مرجع سريع يوضع إلى جانب الفصول، ويُستكمل بما يأتي بعده من قائمة المراجع.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-appendix--terminology-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المراجع",
+   "title_en": "References",
+   "title_px": 88,
+   "byline": "الفصل السابع عشر · المراجع",
+   "url": "/book/hello-algo/chapter_reference/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية: قائمة المراجع التي بُني عليها الكتاب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_preface--index",
+ "book": "hello-algo",
+ "title": "Preface (المقدمة)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Preface (المقدمة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_preface--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-preface--index-p01",
+   "kicker": "ما هذا الكتاب",
+   "kicker_en": "What this book is",
+   "title": "مشروع مفتوح ومجاني",
+   "title_en": "Open and free",
+   "items": [
+    "مشروع تعليمي مفتوح المصدر ومجاني",
+    "موجّه إلى المبتدئين في بنى البيانات والخوارزميات",
+    "ويجمع ثلاثة أجزاء في مجال واحد"
+   ],
+   "narration": "هذا الكتاب مشروع تعليمي مفتوح المصدر ومجاني، موجّه إلى المبتدئين في بنى البيانات والخوارزميات. وهو يجمع ثلاثة أجزاء: تحليل التعقيد، وبنى البيانات، والخوارزميات، فيغطّي معظم موضوعات هذا المجال. فالقارئ يجد بين دفتيه ما يحتاجه ليدخل المجال من بابه الأول.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-preface--index-p02",
+   "kicker": "لمن كُتب",
+   "kicker_en": "Who it is for",
+   "title": "المبتدئ أولًا",
+   "title_en": "The beginner first",
+   "items": [
+    "الجمهور الأساسي هو المبتدئ",
+    "ولصاحب الخلفية مراجعة منظّمة",
+    "وشيفرة الكتاب صندوق أدوات"
+   ],
+   "narration": "الجمهور الأساسي للكتاب هو المبتدئ، ومن كانت لديه خلفية سابقة يجده مراجعة منظّمة، ويمكنه أن يستعمل شيفرة الكتاب أداةً لحلّ المسائل. فليس الكتاب سردًا للنظريات، بل مادة تُقرأ وتُجرَّب معًا.",
+   "duration": 18.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-preface--index-p03",
+   "kicker": "كيف تقرأه",
+   "kicker_en": "How to read it",
+   "title": "قبل أن تبدأ",
+   "title_en": "Before you start",
+   "items": [
+    "الفصل التالي يشرح ما تحتاجه قبل البدء",
+    "وكيف تستعمل الكتاب كما كُتب",
+    "فالطريقة جزء من الدرس"
+   ],
+   "narration": "الفصل التالي يشرح ما ينبغي أن تعرفه قبل أن تبدأ، وكيف تستعمل الكتاب على الوجه الذي كُتب له. وهذا الشرط ليس تفصيلًا هامشيًّا: فالطريقة التي تُقرأ بها المادة تفرق بين قراءة تُثمر وقراءة تنتهي بنسيان.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-preface--index-p04",
+   "kicker": "ما يغطّيه الفصل",
+   "kicker_en": "What this chapter covers",
+   "title": "ثلاث صفحات",
+   "title_en": "Three pages",
+   "items": [
+    "صفحة عن الكتاب ولمن كُتب",
+    "وصفحة في طريقة استخدامه",
+    "وملخّص لما يقدّمه للقارئ"
+   ],
+   "narration": "يغطّي هذا الفصل ثلاث صفحات: صفحة عن الكتاب ولمن كُتب وعلى أي شيء يقوم، وصفحة في الطريقة التي يُقرأ بها الكتاب، ثم ملخّص يجمع خلاصة ما يقدّمه للقارئ. وبعدها يبدأ متن الكتاب بأول فصل من فصوله.",
+   "duration": 22.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-preface--index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "عن هذا الكتاب",
+   "title_en": "About This Book",
+   "title_px": 88,
+   "byline": "الفصل 0 · عن هذا الكتاب",
+   "url": "/book/hello-algo/chapter_preface/about_the_book/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية: عن هذا الكتاب، ولمن كُتب بالتفصيل.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
