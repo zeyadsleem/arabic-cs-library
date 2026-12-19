@@ -1,25 +1,26 @@
 {
- "id": "use-the-index-luke/sql-anatomy-the-tree",
- "book": "use-the-index-luke",
- "title": "sql-anatomy-the-tree",
- "provenance": {
-  "page": "content/use-the-index-luke/sql-anatomy-the-tree--index.md",
-  "reconstructed": "closing-card only",
-  "read_from": "use-the-index-luke--sql-anatomy-the-tree.mp4 at 157.5 s, the clip's last frame",
-  "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
- },
- "scenes": [
-  {
-   "template": "closing",
-   "id": "utl-sql-anatomy-the-tree-card",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الفهارس البطيئة، الجزء الأول",
-   "title_en": "",
-   "byline": "التشريح · الفهارس البطيئة، الجزء الأول",
-   "url": "/book/use-the-index-luke/sql-anatomy-slow-indexes/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "narration": ""
-  }
- ]
+  "id": "use-the-index-luke/sql-anatomy-the-tree",
+  "book": "use-the-index-luke",
+  "title": "sql-anatomy-the-tree",
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-anatomy-the-tree--index.md",
+    "reconstructed": "closing-card only",
+    "read_from": "use-the-index-luke--sql-anatomy-the-tree.mp4 at 157.5 s, the clip's last frame",
+    "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+  },
+  "scenes": [
+    {
+      "template": "closing",
+      "id": "utl-sql-anatomy-the-tree-card",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الفهارس البطيئة، الجزء الأول",
+      "title_en": "",
+      "byline": "التشريح · الفهارس البطيئة، الجزء الأول",
+      "url": "/book/use-the-index-luke/sql-anatomy-slow-indexes/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "narration": "",
+      "duration": 157.95
+    }
+  ]
 }

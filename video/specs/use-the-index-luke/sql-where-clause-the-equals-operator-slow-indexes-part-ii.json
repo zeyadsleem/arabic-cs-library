@@ -1,25 +1,26 @@
 {
- "id": "use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii",
- "book": "use-the-index-luke",
- "title": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.md",
-  "reconstructed": "closing-card only",
-  "read_from": "use-the-index-luke--sql-where-clause-the-equals-operator-slow-indexes-part-ii.mp4 at 212.5 s, the clip's last frame",
-  "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
- },
- "scenes": [
-  {
-   "template": "closing",
-   "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-card",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الدوال في بند البحث",
-   "title_en": "",
-   "byline": "بند where · الدوال",
-   "url": "/book/use-the-index-luke/sql-where-clause-functions/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "narration": ""
-  }
- ]
+  "id": "use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+  "book": "use-the-index-luke",
+  "title": "sql-where-clause-the-equals-operator-slow-indexes-part-ii",
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii--index.md",
+    "reconstructed": "closing-card only",
+    "read_from": "use-the-index-luke--sql-where-clause-the-equals-operator-slow-indexes-part-ii.mp4 at 212.5 s, the clip's last frame",
+    "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+  },
+  "scenes": [
+    {
+      "template": "closing",
+      "id": "utl-sql-where-clause-the-equals-operator-slow-indexes-part-ii-card",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الدوال في بند البحث",
+      "title_en": "",
+      "byline": "بند where · الدوال",
+      "url": "/book/use-the-index-luke/sql-where-clause-functions/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "narration": "",
+      "duration": 213.0
+    }
+  ]
 }

@@ -1,25 +1,26 @@
 {
- "id": "use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys",
- "book": "use-the-index-luke",
- "title": "sql-where-clause-the-equals-operator-concatenated-keys",
- "provenance": {
-  "page": "content/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index.md",
-  "reconstructed": "closing-card only",
-  "read_from": "use-the-index-luke--sql-where-clause-the-equals-operator-concatenated-keys.mp4 at 166.8 s, the clip's last frame",
-  "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
- },
- "scenes": [
-  {
-   "template": "closing",
-   "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-card",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الفهارس البطيئة، الجزء الثاني",
-   "title_en": "",
-   "byline": "بند where · الفهارس البطيئة، الجزء الثاني",
-   "url": "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/",
-   "note": "Use The Index, Luke — use-the-index-luke.com",
-   "narration": ""
-  }
- ]
+  "id": "use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys",
+  "book": "use-the-index-luke",
+  "title": "sql-where-clause-the-equals-operator-concatenated-keys",
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-where-clause-the-equals-operator-concatenated-keys--index.md",
+    "reconstructed": "closing-card only",
+    "read_from": "use-the-index-luke--sql-where-clause-the-equals-operator-concatenated-keys.mp4 at 166.8 s, the clip's last frame",
+    "rebuild_guard": "Not a build source: this file holds only the closing card, read off the served clip's last frame. The narration and every other scene were never recovered, so nothing may be re-rendered from this file until the narration is authored first."
+  },
+  "scenes": [
+    {
+      "template": "closing",
+      "id": "utl-sql-where-clause-the-equals-operator-concatenated-keys-card",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الفهارس البطيئة، الجزء الثاني",
+      "title_en": "",
+      "byline": "بند where · الفهارس البطيئة، الجزء الثاني",
+      "url": "/book/use-the-index-luke/sql-where-clause-the-equals-operator-slow-indexes-part-ii/index/",
+      "note": "Use The Index, Luke — use-the-index-luke.com",
+      "narration": "",
+      "duration": 167.23
+    }
+  ]
 }
