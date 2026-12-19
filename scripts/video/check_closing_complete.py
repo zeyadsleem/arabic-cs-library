@@ -33,13 +33,57 @@ import argparse
 import glob
 import json
 import os
+import re
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SPECS = os.path.join(REPO, "video", "specs")
+MANIFEST = os.path.join(REPO, "src", "lib", "generated", "manifest.json")
+
+
+def book_order():
+    """{(book, chapter): [slug, ...]} in the manifest's own order."""
+    order = {}
+    with open(MANIFEST, encoding="utf-8") as fh:
+        for sec in json.load(fh).get("sections") or []:
+            order.setdefault((sec["book"], sec["chapter"]), []).append(sec["slug"])
+    return order
+
+
+def page_of(doc):
+    prov = (doc.get("provenance") or {}).get("page") or ""
+    m = re.search(r"content/([^/]+)/([^/.]+)\.md$", prov)
+    if not m:
+        return None
+    book, stem = m.group(1), m.group(2)
+    chapter, slug = (stem.split("--", 1) if "--" in stem else (stem, "index"))
+    return book, chapter, slug
+
+
+def ends_the_book(page, order):
+    """True when nothing in the book follows this page.
+
+    A closing card hands the reader forward; on a book's last page there is
+    nothing to hand forward to, and a card with no destination there is correct
+    rather than incomplete. The generator refuses to write such a card at all
+    ("the chapter is the book's last, so there is no chapter to hand forward
+    to"), so a destination is owed only where the book continues.
+    """
+    if not page:
+        return False
+    book, chapter, slug = page
+    chapters = []
+    for (b, c) in order:
+        if b == book and c not in chapters:
+            chapters.append(c)
+    if not chapters or chapter != chapters[-1]:
+        return False
+    pages = order.get((book, chapter), [])
+    return bool(pages) and pages[-1] == slug
 
 
 def findings():
     """Return ([(spec_path, card_id, fault, detail)], cards_read)."""
+    order = book_order()
     rows = []
     cards = 0
     for path in sorted(glob.glob(os.path.join(SPECS, "**", "*.json"), recursive=True)):
@@ -57,7 +101,7 @@ def findings():
             url = (scene.get("url") or "").strip()
             latin = (scene.get("title_en") or "").strip()
             arabic = (scene.get("title") or "").strip()
-            if not url:
+            if not url and not ends_the_book(page_of(doc), order):
                 rows.append((rel, cid, "no-destination",
                              "the card names no page to hand forward to (title %r)" % arabic))
             if not latin:
