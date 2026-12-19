@@ -119,6 +119,7 @@ ostep/file-raid.json	content/ostep/file-raid--index.md	149.00	8	8	132.00	-17.00	
 ostep/threads-dialogue.json	content/ostep/threads-dialogue--index.md	148.00	8	8	131.00	-17.00	2.00
 patterns-dev/bundle-splitting.json	content/patterns-dev/vanilla--bundle-splitting.md	201.00	8	8	218.00	+17.00	2.00
 missing-semester/command-line-environment.json	content/missing-semester/command-line-environment--index.md	182.00	11	11	198.50	+16.50	2.75
+hello-algo/chapter_sorting--radix_sort.json	content/hello-algo/chapter_sorting--radix_sort.md	137.00	5	5	153.27	+16.27	1.25
 backend-first-principles/routing.json	content/backend-first-principles/routing--index.md	183.00	9	9	166.99	-16.01	2.25
 ostep/file-devices.json	content/ostep/file-devices--index.md	147.00	8	8	131.00	-16.00	2.00
 ostep/security-intro.json	content/ostep/security-intro--index.md	182.00	10	10	198.00	+16.00	2.50
@@ -127,6 +128,7 @@ backend-first-principles/databases--indexes-and-performance.json	content/backend
 ostep/dist-dialogue.json	content/ostep/dist-dialogue--index.md	114.00	7	7	129.00	+15.00	1.75
 backend-first-principles/validation--kinds.json	content/backend-first-principles/validation--kinds.md	63.00	5	5	77.00	+14.00	1.25
 mathematics-for-cs/1-2-predicates.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-predicates.md	72.00	5	5	86.00	+14.00	1.25
+hello-algo/chapter_sorting--summary.json	content/hello-algo/chapter_sorting--summary.md	160.00	5	5	146.76	-13.24	1.25
 mathematics-for-cs/4-0-overview.json	content/mathematics-for-cs/ch04-math-data-types--index.md	65.00	4	4	78.00	+13.00	1.00
 mathematics-for-cs/3-4-algebra-of-propositions.json	content/mathematics-for-cs/ch03-logical-formulas--sec-algebra-of-propositions.md	84.00	5	5	96.00	+12.00	1.25
 mathematics-for-cs/7-6-6-number-labels.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels.md	84.00	5	5	96.00	+12.00	1.25
@@ -318,6 +320,7 @@ hello-algo/chapter_computational_complexity--summary.json	content/hello-algo/cha
 hono/guides--faq.json	content/hono/guides--faq.md	25.00	3	3	22.24	-2.76	1.00
 hello-algo/chapter_array_and_linkedlist--array.json	content/hello-algo/chapter_array_and_linkedlist--array.md	140.00	5	5	142.66	+2.66	1.25
 kinney/visual-studio-code--built-in-problem-matchers.json	content/kinney/visual-studio-code--built-in-problem-matchers.md	80.00	8	8	77.39	-2.61	2.00
+hello-algo/chapter_sorting--selection_sort.json	content/hello-algo/chapter_sorting--selection_sort.md	132.00	5	5	134.58	+2.58	1.25
 devops-roadmap/projects--deployment-automation.json	content/devops-roadmap/projects--deployment-automation.md	61.00	6	6	58.56	-2.44	1.50
 hello-algo/chapter_computational_complexity--time_complexity.json	content/hello-algo/chapter_computational_complexity--time_complexity.md	179.00	5	5	181.36	+2.36	1.25
 mathematics-for-cs/5-2-3-products-of-primes.json	content/mathematics-for-cs/ch05-induction--sec-products-of-primes.md	94.00	5	5	96.00	+2.00	1.25
