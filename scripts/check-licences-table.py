@@ -6,6 +6,11 @@ book has, how many closing cards those specs carry, and whether the cards print
 the licence marker the row says is required. This checks those claims and exits
 non-zero when a row says something the tree does not support.
 
+The marker check asks the cards, for every row. It used to sit behind the status
+column, and every row's status was empty, so it never ran: the column is not read
+here at all any more, and a row that carries one is named in the output rather
+than obeyed.
+
 What it cannot check: whether the licence itself is right. That is the survey's
 job, and each row's evidence_url is where it was recorded.
 
@@ -35,8 +40,15 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.dirname(HERE)
 TABLE = 'video/licences.tsv'
 
-# A licence marker as the house writes it: a parenthesised licence name.
-MARKER = re.compile(r'\((CC[^)]{0,60}|MIT|BSD[^)]{0,30}|CC0[^)]{0,30}|Apache[^)]{0,20})\)')
+# A licence marker as the house writes it: a parenthesised licence name, which may carry
+# more after a separator - "(MIT . github.com/honojs/hono/blob/main/LICENSE)" names MIT
+# and then says where, and that is a marker printed. The first version of this pattern
+# demanded a paren containing the licence id and nothing else, so every one of hono's 17
+# cards that print the id with its URI read as uncovered. A gate that reports a credit
+# which is printed is the same defect as one that misses a credit which is not.
+MARKER = re.compile(
+    r'\((CC[^)]{0,60}|MIT|BSD[^)]{0,30}|CC0[^)]{0,30}|Apache[^)]{0,20})'
+    r'(?:\s*[\u00b7,;/|\u2014-]\s*[^)]{0,200})?\)')
 
 
 def cards_for(repo):
@@ -136,11 +148,16 @@ def main():
     with open(table, encoding='utf-8') as fh:
         rows = list(csv.DictReader(fh, delimiter='\t'))
 
+    judged_cards = [0]
+    judged_marked = [0]
+    required_rows = [0]
+    statuses = [r['book_slug'] for r in rows if (r.get('status') or '').strip()]
+    empty_rows = []
+
     for row in rows:
         book = row['book_slug']
         want_specs = int(row['specs'] or 0)
         want_cards = int(row['closing_cards'] or 0)
-        status = (row['status'] or '').strip()
         required = (row['marker_required'] or '').strip()
 
         got_specs = specs.get(book, 0)
@@ -153,23 +170,24 @@ def main():
         if got_cards != want_cards:
             problems.append(f'{book}: row says {want_cards} closing cards, tree has {got_cards}')
 
-        if status == 'agrees':
-            if required and marked != got_cards:
-                problems.append(
-                    f'{book}: status agrees, but {got_cards - marked} of {got_cards} cards print no marker')
-            if not required and marked:
-                problems.append(f'{book}: status agrees, but the row requires no marker and {marked} cards print one')
-        elif status.startswith('agrees'):
-            # "agrees, N gap: ..." names a gap, so at least one card must lack the marker
-            if required and marked >= got_cards:
-                problems.append(
-                    f'{book}: status names a gap, but all {got_cards} cards print the marker')
-        elif status == 'source states nothing':
-            if marked:
-                problems.append(f'{book}: source states no licence, but {marked} cards print a marker')
-        elif status == 'no closing card':
-            if got_cards:
-                problems.append(f'{book}: status says no closing card, tree has {got_cards}')
+        # Every row's markers are checked, and no column decides whether to look. Until
+        # 19 Dec all of this sat behind `if status == 'agrees'`, and every one of the 59
+        # rows had an empty status: the marker half of this gate had never run on a single
+        # row while the file's own docstring claimed it did. A status column is a consumer
+        # nobody needs - a row cannot be right about its markers in any way the cards do
+        # not settle - so the question is asked of the tree for every row instead.
+        if required:
+            required_rows[0] += 1
+            judged_cards[0] += got_cards
+            judged_marked[0] += marked
+            if not got_cards:
+                empty_rows.append(book)
+        if required and marked < got_cards:
+            problems.append(f'{book}: {got_cards - marked} of {got_cards} card(s) print no '
+                            f'marker, and the row requires {required}')
+        if not required and marked:
+            problems.append(f'{book}: the row requires no marker, and {marked} of {got_cards} '
+                            f'card(s) print one')
 
     known = {r['book_slug'] for r in rows}
     for book, notes in sorted(cards.items()):
@@ -187,6 +205,12 @@ def main():
               f'cards say nothing about being an Arabic translation: ' + ', '.join(missing))
     else:
         print(f'translation line: every one of {len(rows)} books carries one')
+    print(f'markers: {judged_marked[0]} of {judged_cards[0]} closing card(s) in books that require '
+          f'a marker print it ({required_rows[0]} row(s) require one; {len(empty_rows)} of those have '
+          f'no cards yet: ' + (', '.join(empty_rows) or 'none') + ')')
+    if statuses:
+        print(f'status: {len(statuses)} row(s) carry one, and this gate does not read it - '
+              f'every row\'s markers are checked against the cards directly: ' + ', '.join(statuses))
     if problems:
         print(f'{len(problems)} row(s) disagree with the tree:')
         for p in problems:
