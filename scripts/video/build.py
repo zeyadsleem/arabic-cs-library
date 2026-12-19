@@ -805,6 +805,21 @@ def main(argv=None):
         json.dump(probes, open(probes_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     if args.stage == "cards":
+        # The poster moment is derived from the reveal this stage has just resolved,
+        # so it is settled here rather than during the mux. A write-back after the
+        # cards leave the spec different from the one they were drawn from, and the
+        # mux answers that by rebuilding every card: the same cards, drawn twice.
+        if not args.no_write_durations and built:
+            poster_cfg = spec.get("poster") or {}
+            poster_index = poster_cfg.get("scene", 0)
+            if 0 <= poster_index < len(built):
+                derived_at, _ = assemble.poster_sample_at(
+                    {}, built[poster_index].get("reveal_at"), built[poster_index].get("duration"))
+                declared = poster_cfg.get("at")
+                if declared is None or round(float(declared), 3) != round(float(derived_at), 3):
+                    if write_poster_at(spec, args.spec, poster_index, derived_at):
+                        print(f"spec: poster.at written back to {derived_at}s before the mux",
+                              flush=True)
         print(f"{spec['id']}: {len(built)} card(s) in {png_dir}; next --stage mux")
         return 0
 

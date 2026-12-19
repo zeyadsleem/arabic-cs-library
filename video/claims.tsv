@@ -8,6 +8,9 @@
 # Columns: spec_id, book, claimant, claimed_at, note
 # A spec id appears once. Two claimants on one id is a build spent twice,
 # and scripts/video/check_claims.py fails the chain on it.
+#
+# How a shared book is split between authors, and what a claim means, is in
+# video/claims.md: sorted page paths, index modulo 3, residue = the author's offset.
 spec_id	book	claimant	claimed_at	note
 hello-algo/chapter_preface--suggestions	hello-algo	builder-c	2026-12-19	run 1: preface to graph
 hello-algo/chapter_introduction--index	hello-algo	builder-c	2026-12-19	run 1: preface to graph
