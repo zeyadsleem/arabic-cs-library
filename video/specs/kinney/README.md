@@ -20,7 +20,7 @@ can hear. If that page ever grows real content, it earns a spec and a video.
 | 4 | enterprise-ui | الفيديو الرابع · الأنظمة الأحادية والواجهات المصغّرة | published (section `monoliths-microfrontends-and-monorepos`) |
 | 5 | figma | الفيديو الخامس · Figma للمطوّرين | published |
 | 6 | full-stack-typescript | الفيديو السادس · TypeScript للويب الكامل | published |
-| 7 | openclaw | الفيديو السابع · مساعدك الشخصي على جهازك | published |
+| 7 | openclaw | الفيديو السابع · مساعدك الذكي الشخصي | published |
 | 8 | python-ai | الفيديو الثامن · أساسيات الذكاء الاصطناعي بلغة Python | built and gated 2026-12-13, NOT LIVE: no upload, no row |
 | 9 | react-performance | الفيديو التاسع · أداء React | built and gated 2026-12-13, NOT LIVE: no upload, no row |
 | 10 | react-typescript | الفيديو العاشر · React مع TypeScript | built and gated 2026-12-13, NOT LIVE: no upload, no row |
