@@ -22,9 +22,25 @@ import csv
 import sys
 from pathlib import Path
 
-REPO_ROOT = Path(__file__).resolve().parents[2]
-REGISTRY = REPO_ROOT / "video" / "book-credits.tsv"
 TRANS = "الترجمة العربية"
+
+
+def repo_root():
+    """The repository root, or the module's own directory when run from a copy."""
+    here = Path(__file__).resolve()
+    return here.parents[2] if len(here.parents) > 2 else here.parent
+
+
+def default_registry():
+    """A copy can carry its registry beside it; the repo keeps it under video/."""
+    here = Path(__file__).resolve()
+    beside = here.with_name("book-credits.tsv")
+    if beside.exists():
+        return beside
+    return repo_root() / "video" / "book-credits.tsv"
+
+
+REGISTRY = default_registry()
 
 
 def core_name(label):
@@ -34,7 +50,7 @@ def core_name(label):
 
 
 def load_book(slug, registry=None):
-    path = Path(registry) if registry else REGISTRY
+    path = Path(registry) if registry else default_registry()
     with open(path, encoding="utf-8") as handle:
         for row in csv.DictReader(handle, delimiter="\t"):
             if row["book_slug"] == slug:
@@ -52,11 +68,18 @@ def compose(title, book, page_path):
         )
     if label and core_name(label) in title:
         raise SystemExit("refusing to build: the title already carries the book name.")
+    licence_id = (book.get("licence_id") or "").strip()
+    licence_url = (book.get("licence_url") or "").strip()
+    translation = TRANS
+    if licence_id and licence_id != "none stated":
+        translation += f" · {licence_id}"
+    if licence_url:
+        translation += f" · {licence_url}"
     parts = [
         title.strip(),
         label,
         credit,
-        f"{TRANS} · {book['licence_id'].strip()} · {book['licence_url'].strip()}",
+        translation,
         f"الصفحة: {page_path.strip()}",
     ]
     desc = " | ".join(parts)
@@ -85,7 +108,7 @@ def rebuild(desc, registry=None):
             page = field.split("الصفحة:", 1)[1].strip()
     if page is None:
         raise SystemExit("refusing to rebuild: no الصفحة: field to take the page path from")
-    path = Path(registry) if registry else REGISTRY
+    path = Path(registry) if registry else default_registry()
     with open(path, encoding="utf-8") as handle:
         for row in csv.DictReader(handle, delimiter="\t"):
             if row["book_label"].strip() == label:

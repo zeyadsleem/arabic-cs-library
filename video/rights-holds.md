@@ -4,6 +4,11 @@ What the pipeline must not publish, and what the registry records that no hold
 covers. Per-book licence facts come from `video/licences.tsv`; what is actually
 served comes from `src/lib/video-map.json`. Counts below are as of 19 Dec 2026.
 
+**Held rather than published: 97 of the 531 map rows.** 8 NoDerivatives, 28
+use-the-index-luke frozen, 61 backend-first-principles held for stating no
+licence. The NC section below is a constraint on how content is used, not a hold
+on publishing, so it is counted separately.
+
 ## Holds
 
 ### NoDerivatives books: nothing new until the user decides
@@ -24,6 +29,21 @@ books, and nobody should read their presence as a licence.
 The user's instruction of 18 Dec: no cards, no clips, no rows, no captions,
 nothing pulled, until he answers. 28 films are in the map. Four of them have no
 subtitle track and stay that way; the freeze is the reason, not a backlog.
+
+### backend-first-principles: held, the source states no licence
+
+The registry records `none stated` for this book, with the credit
+"المصدر لا يذكر ترخيصًا", and no permission from its author is on record. A source
+that states no licence is all rights reserved, so a published Arabic translation
+of it is a derivative nobody has granted, which puts it in the same class as the
+NoDerivatives books rather than in the attribution-only class the rest of the
+no-licence books sit in.
+
+61 films are in the map and are served. They are a pre-existing state the user has
+not ruled on, not permission for more: nothing new is built, described, published
+to YouTube or sent to the archive for this book until he decides. The description
+builder refuses it by design, because its required_credit has no author-only part,
+and the test that asserts that refusal stays.
 
 ### NonCommercial content: non-commercial only
 
@@ -66,9 +86,10 @@ describes; they carry both constraints.
 These are not new holds. They are recorded per book and need the user's ruling
 before anything is built on them.
 
-- **No licence stated at all: 16 books, 208 films.** The registry's basis is
-  attribution only, with the credit "المصدر لا يذكر ترخيصًا" printed on every
-  card. Four of these state a reservation in the source's own words and are the
+- **No licence stated at all: 15 books, 147 films**, once
+  backend-first-principles is taken out of this list and held above. The
+  registry's basis is attribution only, with the credit
+  "المصدر لا يذكر ترخيصًا" printed on every card. Four of these state a reservation in the source's own words and are the
   ones to read first: use-the-index-luke (28 films, "All righs reserved", sic),
   mckinsey-ar (1, a limited internal non-commercial reading licence),
   postgres-internals (1, the author keeps copyright), go101-ar (0 films, all

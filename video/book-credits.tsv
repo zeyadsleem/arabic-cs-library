@@ -1,5 +1,55 @@
 book_slug	book_label	credit	licence_id	licence_url
-mathematics-for-cs	الرياضيات لعلوم الحاسوب	Lehman, Leighton & Meyer (CC BY-SA 3.0)	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0/
-sicp	بنية وتفسير برامج الحاسوب	Abelson & Sussman (CC BY-SA 4.0)	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/
+500-lines	500 سطر أو أقل	Michael DiBernardo (CC BY 3.0)	CC BY 3.0	https://creativecommons.org/licenses/by/3.0/
+ahastack	مجموعة AHA: Astro وhtmx وAlpine	Flavio Copes	none stated	
+algorithms-unplugged	الخوارزميات بدون حاسوب	Berthold Vöcking, Helmut Alt, Martin Dietzfelbinger, Rüdiger Reischuk, Christian Scheideler, Heribert Vollmer, Dorothea Wagner (editors)	none stated	
+aosabook	معمارية تطبيقات المصادر المفتوحة	Amy Brown and Greg Wilson (CC BY 3.0)	CC BY 3.0	https://creativecommons.org/licenses/by/3.0/
+backend-first-principles	هندسة الخلفية من المبادئ الأولى	هندسة الخلفية من المبادئ الأولى · سلسلة Sriniously مترجمة إلى العربية (المصدر لا يذكر ترخيصًا)	none stated	
+better-auth	Better Auth — مصادقة شاملة للـ TypeScript	Bereket Engida (MIT)	MIT	https://opensource.org/licenses/MIT
+crafting-interpreters	صناعة المفسّرات	Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code)	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0/
+crypto-101	تشفير 101	Laurens Van Houtven (CC BY-NC 4.0)	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/
+cryptopals	تحديات كريبتوبالز	Cryptopals (المصدر لا يذكر ترخيصًا)	none stated	
+database-foundations	أسس قواعد البيانات	Steven Engels, Jan Van Hee and Bram Van Impe (المصدر لا يذكر ترخيصًا)	none stated	
+db-design	تصميم قواعد البيانات — الطبعة الثانية	Adrienne Watt & Nelson Eng (CC BY 4.0)	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/
+db-performance-at-scale	أداء قواعد البيانات على نطاق واسع	Cardeneti Mendes, Sarna, Emelyanov & Dunlop (CC BY 4.0)	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/
+devops-roadmap	خارطة طريق DevOps الديناميكية	DevOps Hive (CC BY-SA 4.0)	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/
+discrete-math	الرياضيات المتقطعة: مقدمة مفتوحة	Oscar Levin (CC BY-NC-SA 4.0)	CC BY-NC-SA 4.0	https://creativecommons.org/licenses/by-nc-sa/4.0/
+dive-into-systems	الغوص في الأنظمة	Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0)	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0/
 effective-go	Go الفعّال	The Go Authors (CC BY 4.0)	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/
+frontend-architecture	أساسيات معمارية الواجهات الأمامية	ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)	none stated	
+game-programming-patterns	أنماط برمجة الألعاب	Robert Nystrom (CC BY-NC-ND 4.0 for the text / MIT for the code)	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0/
+go-faq	الأسئلة الشائعة عن Go	The Go Authors (CC BY 4.0)	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/
+go-production	برمجة Go الاحترافية من الصفر	Sriniously (YouTube playlist) (المصدر لا يذكر ترخيصًا)	none stated	
+go-style	دليل أسلوب Go من Google	Google (CC BY 3.0)	CC BY 3.0	https://creativecommons.org/licenses/by/3.0/
+go-tasker	تطبيق إدارة مهام جاهز للإنتاج بلغة Go	Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)	none stated	
+go-tour	جولة Go التفاعلية بالعربي	The Go Authors (BSD-3-Clause)	BSD-3-Clause	https://opensource.org/licenses/BSD-3-Clause
+hello-algo	مرحباً بالخوارزميات	krahets (CC BY-NC-SA 4.0)	CC BY-NC-SA 4.0	https://creativecommons.org/licenses/by-nc-sa/4.0/
 hono	توثيق Hono	Yusuke Wada and Hono contributors (MIT)	MIT	https://opensource.org/licenses/MIT
+how-to-write-go-code	كيف تكتب شيفرة Go	The Go Authors (CC BY 4.0)	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/
+hpbn	الأداء العالي لشبكات المتصفح	Ilya Grigorik (CC BY-NC-ND 4.0)	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0/
+introtcs	مقدمة في علوم الحاسوب النظرية	Boaz Barak (CC BY-NC-ND 4.0)	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0/
+kinney	دورات ستيف كيني التطبيقية	المصدر لا يذكر ترخيصًا	none stated	
+learn-ocaml	تعلّم البرمجة بلغة OCaml	Sylvain Conchon and Jean-Christophe Filliâtre (CC BY-SA 4.0)	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/
+mathematics-for-cs	الرياضيات لعلوم الحاسوب	Lehman, Leighton & Meyer (CC BY-SA 3.0)	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0/
+mckinsey-ar	مقالات ماكنزي: العمل في عصر الذكاء الاصطناعي	McKinsey Global Institute / McKinsey & Company (جميع الحقوق محفوظة لـ McKinsey & Company)	none stated	
+missing-semester	الفصل المفقود في تعليم علوم الحاسوب	MIT (CC BY-NC-SA 4.0)	CC BY-NC-SA 4.0	https://creativecommons.org/licenses/by-nc-sa/4.0/
+mit-6100l	مقدمة في علوم الحاسوب والبرمجة باستخدام Python	Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0)	CC BY-NC-SA 4.0	https://creativecommons.org/licenses/by-nc-sa/4.0/
+mooc	برمجة بايثون 2026 — جامعة هلسنكي	Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0)	CC BY-NC-SA 4.0	https://creativecommons.org/licenses/by-nc-sa/4.0/
+nand2tetris-1	Nand2Tetris — الجزء الأول: من المنطق إلى المعالج	Nisan & Schocken (CC BY-NC-SA 3.0)	CC BY-NC-SA 3.0	https://creativecommons.org/licenses/by-nc-sa/3.0/
+nand2tetris-2	Nand2Tetris — الجزء الثاني: من الآلة الافتراضية إلى نظام التشغيل	Nisan & Schocken (CC BY-NC-SA 3.0)	CC BY-NC-SA 3.0	https://creativecommons.org/licenses/by-nc-sa/3.0/
+network-security	أمن الشبكات: مقاربة الأنظمة	Peterson & Davie (CC BY-NC-ND 4.0)	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0/
+networks-systems-approach	شبكات الحاسوب: مقاربة الأنظمة	Peterson & Davie (CC BY 4.0)	CC BY 4.0	https://creativecommons.org/licenses/by/4.0/
+ocaml-cs3110	البرمجة بلغة OCaml: صحيحة وفعّالة وجميلة	Cornell CS 3110 (CC BY-NC-ND 4.0)	CC BY-NC-ND 4.0	https://creativecommons.org/licenses/by-nc-nd/4.0/
+ocaml-manual	دليل لغة OCaml	Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0)	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/
+open-data-structures	بنى البيانات المفتوحة	Pat Morin (CC BY 2.5 CA)	CC BY 2.5 CA	https://creativecommons.org/licenses/by/2.5/ca/
+open-workbook-cryptology	كرّاس التشفير المفتوح	Jonathan A. Poritz (CC BY-SA 4.0)	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/
+ostep	أنظمة التشغيل: ثلاث قطع سهلة	Remzi and Andrea Arpaci-Dusseau	none stated	
+patterns-dev	أنماط تصميم تطبيقات الويب	Lydia Hallie & Addy Osmani (CC BY-NC 4.0)	CC BY-NC 4.0	https://creativecommons.org/licenses/by-nc/4.0/
+pgexercises	تمارين PostgreSQL التفاعلية	Alisdair Owens (CC BY-SA 3.0)	CC BY-SA 3.0	https://creativecommons.org/licenses/by-sa/3.0/
+postgres-internals	داخل PostgreSQL	Hironobu Suzuki (كل الحقوق محفوظة)	none stated	
+select-star-sql	SELECT النجمة: تعلّم SQL بالقراءة والتمرين	Zi Chong Kao (CC BY-SA 4.0)	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/
+sicp	بنية وتفسير برامج الحاسوب	Abelson & Sussman (CC BY-SA 4.0)	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/
+sql-mystery	لغز جريمة SQL	Northwestern University Knight Lab (CC BY-SA 4.0)	CC BY-SA 4.0	https://creativecommons.org/licenses/by-sa/4.0/
+tanstack-form	دورة TanStack Form الكاملة	Ali Alaa (المصدر لا يذكر ترخيصًا)	none stated	
+tanstack-router	دورة TanStack Router الكاملة	Ali Alaa (المصدر لا يذكر ترخيصًا)	none stated	
+use-the-index-luke	استخدم الفهرس يا لوقا!	⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)	none stated	
+xv6	xv6 — نظام يونكس تعليمي	Russ Cox, Frans Kaashoek and Robert Morris (MIT)	MIT	https://opensource.org/licenses/MIT
