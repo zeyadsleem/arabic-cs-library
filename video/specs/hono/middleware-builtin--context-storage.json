@@ -32,7 +32,8 @@
       "title_en": "Context Storage Middleware",
       "title_px": 110,
       "reveal_at": "auto",
-      "narration": "هذا الوسيط يخزّن كائن السياق في AsyncLocalStorage ليكون متاحًا في كل مكان."
+      "narration": "هذا الوسيط يخزّن كائن السياق في AsyncLocalStorage ليكون متاحًا في كل مكان.",
+      "duration": 6.64
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "و getContext تعيده"
       ],
       "reveal_at": "auto",
-      "narration": "بعد تطبيقه، تعيد getContext كائن السياق الحالي من أي مكان في شيفرتك."
+      "narration": "بعد تطبيقه، تعيد getContext كائن السياق الحالي من أي مكان في شيفرتك.",
+      "duration": 6.72
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "أو nodejs_compat في ملف الإعداد"
       ],
       "reveal_at": "auto",
-      "narration": "تشترط البيئة دعم AsyncLocalStorage، وعلى Cloudflare تضيف علم توافق Node في ملف الإعداد."
+      "narration": "تشترط البيئة دعم AsyncLocalStorage، وعلى Cloudflare تضيف علم توافق Node في ملف الإعداد.",
+      "duration": 7.6
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
       "narration": "وفي الصفحة التالية ننتقل إلى وسيط CORS.",
-      "note_px": 16
+      "note_px": 16,
+      "duration": 4.17
     }
   ]
 }

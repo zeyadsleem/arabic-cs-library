@@ -33,7 +33,8 @@
       "title_px": 110,
       "byline": "معلومات الاتصال بسهولة",
       "reveal_at": "auto",
-      "narration": "مساعد ConnInfo يعطيك معلومات الاتصال، ومنها عنوان العميل البعيد بسهولة."
+      "narration": "مساعد ConnInfo يعطيك معلومات الاتصال، ومنها عنوان العميل البعيد بسهولة.",
+      "duration": 6.25
     },
     {
       "template": "section",
@@ -51,7 +52,8 @@
         "عبر getConnInfo"
       ],
       "reveal_at": "auto",
-      "narration": "تحصل على معلومات الاتصال، ومنها عنوان العميل البعيد، عبر دالة getConnInfo."
+      "narration": "تحصل على معلومات الاتصال، ومنها عنوان العميل البعيد، عبر دالة getConnInfo.",
+      "duration": 6.41
     },
     {
       "template": "section",
@@ -69,7 +71,8 @@
         "و Deno و Bun"
       ],
       "reveal_at": "auto",
-      "narration": "لكل بيئة حزمة محوّل خاصة بها، فثبّت الحزمة التي تناسب بيئتك."
+      "narration": "لكل بيئة حزمة محوّل خاصة بها، فثبّت الحزمة التي تناسب بيئتك.",
+      "duration": 6.3
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "url": "/book/hono/helpers/cookie/",
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى مساعد الكوكي."
+      "narration": "وفي الصفحة التالية ننتقل إلى مساعد الكوكي.",
+      "duration": 3.8
     }
   ]
 }

@@ -32,7 +32,8 @@
       "title_en": "Method Not Allowed Middleware",
       "title_px": 96,
       "reveal_at": "auto",
-      "narration": "هذا الوسيط يعيد 405 حين يطابق المسار ولا تدعم الطريقة، وبدونه تعيد هونو 404."
+      "narration": "هذا الوسيط يعيد 405 حين يطابق المسار ولا تدعم الطريقة، وبدونه تعيد هونو 404.",
+      "duration": 8.81
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "مع ترويسة Allow بالطرق المتاحة"
       ],
       "reveal_at": "auto",
-      "narration": "حين يطابق المسار ولا تدعم الطريقة، يعيد الوسيط 405 مع ترويسة Allow تسمّي الطرق المتاحة."
+      "narration": "حين يطابق المسار ولا تدعم الطريقة، يعيد الوسيط 405 مع ترويسة Allow تسمّي الطرق المتاحة.",
+      "duration": 8.63
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "ولها خيار onMethodNotAllowed لتخصيص الرد"
       ],
       "reveal_at": "auto",
-      "narration": "تستورد methodNotAllowed وتمرّر التطبيق إليها، ولها خيار لتخصيص الرد كما تريد."
+      "narration": "تستورد methodNotAllowed وتمرّر التطبيق إليها، ولها خيار لتخصيص الرد كما تريد.",
+      "duration": 8.93
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
       "narration": "وفي الصفحة التالية ننتقل إلى وسيط تجاوز الطريقة.",
-      "note_px": 16
+      "note_px": 16,
+      "duration": 4.29
     }
   ]
 }

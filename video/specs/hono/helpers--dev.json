@@ -33,7 +33,8 @@
       "title_px": 110,
       "byline": "دوال تفيدك وأنت تطوّر",
       "reveal_at": "auto",
-      "narration": "مساعد التطوير يقدّم دوالًا تفيدك أثناء التطوير، ومنها اثنتان هنا."
+      "narration": "مساعد التطوير يقدّم دوالًا تفيدك أثناء التطوير، ومنها اثنتان هنا.",
+      "duration": 7.05
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "تُستدعى على كائن التطبيق"
       ],
       "reveal_at": "auto",
-      "narration": "الأولى getRouterName، وتعطيك اسم الموجّه المستخدم حاليًا في التطبيق."
+      "narration": "الأولى getRouterName، وتعطيك اسم الموجّه المستخدم حاليًا في التطبيق.",
+      "duration": 6.22
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "مثل GET /v1/posts"
       ],
       "reveal_at": "auto",
-      "narration": "والثانية showRoutes، تعرض المسارات المسجّلة في الطرفية عند تشغيل التطبيق."
+      "narration": "والثانية showRoutes، تعرض المسارات المسجّلة في الطرفية عند تشغيل التطبيق.",
+      "duration": 6.93
     },
     {
       "template": "closing",
@@ -82,7 +85,8 @@
       "url": "/book/hono/helpers/factory/",
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى مساعد المصنع."
+      "narration": "وفي الصفحة التالية ننتقل إلى مساعد المصنع.",
+      "duration": 4.09
     }
   ]
 }

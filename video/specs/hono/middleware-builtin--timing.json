@@ -32,7 +32,8 @@
       "title_en": "Server-Timing Middleware",
       "title_px": 72,
       "reveal_at": "auto",
-      "narration": "وسيطة Server-Timing تقدّم مقاييس الأداء في ترويسات الاستجابة."
+      "narration": "وسيطة Server-Timing تقدّم مقاييس الأداء في ترويسات الاستجابة.",
+      "duration": 7.12
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "وعلى Cloudflare قد لا تكون دقيقة"
       ],
       "reveal_at": "auto",
-      "narration": "تضيف المقاييس إلى الترويسات عبر دوال مثل setMetric، وعلى Cloudflare قد لا تكون دقيقة لأن المؤقت يقيس آخر إدخال فقط."
+      "narration": "تضيف المقاييس إلى الترويسات عبر دوال مثل setMetric، وعلى Cloudflare قد لا تكون دقيقة لأن المؤقت يقيس آخر إدخال فقط.",
+      "duration": 12.88
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "وسجّل مقاييسك بنفسك"
       ],
       "reveal_at": "auto",
-      "narration": "تستورد الوسيطة من حزمة هونو، وتطبّقها، ثم تسجّل مقاييسك."
+      "narration": "تستورد الوسيطة من حزمة هونو، وتطبّقها، ثم تسجّل مقاييسك.",
+      "duration": 7.92
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
       "narration": "وفي الصفحة التالية ننتقل إلى وسيط الشرطة المائلة الزائدة.",
-      "note_px": 16
+      "note_px": 16,
+      "duration": 5.55
     }
   ]
 }

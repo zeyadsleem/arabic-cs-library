@@ -32,7 +32,8 @@
       "title_en": "Timeout Middleware",
       "title_px": 104,
       "reveal_at": "auto",
-      "narration": "هذه الوسيطة تدير مهل الطلبات: تحدّد مدة قصوى للطلب، ويمكنك تحديد رد خطأ مخصص إن تجاوزها."
+      "narration": "هذه الوسيطة تدير مهل الطلبات: تحدّد مدة قصوى للطلب، ويمكنك تحديد رد خطأ مخصص إن تجاوزها.",
+      "duration": 11.21
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "بإعداد افتراضي أو مخصص"
       ],
       "reveal_at": "auto",
-      "narration": "تحدّد مدة قصوى، ورد خطأ مخصص عند التجاوز، بإعداد افتراضي أو مخصص."
+      "narration": "تحدّد مدة قصوى، ورد خطأ مخصص عند التجاوز، بإعداد افتراضي أو مخصص.",
+      "duration": 7.6
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "وحدّد المدة"
       ],
       "reveal_at": "auto",
-      "narration": "تستورد timeout من حزمة هونو، وتطبّقها، وتحدّد المدة."
+      "narration": "تستورد timeout من حزمة هونو، وتطبّقها، وتحدّد المدة.",
+      "duration": 6.25
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
       "narration": "وفي الصفحة التالية ننتقل إلى وسيطة Server-Timing.",
-      "note_px": 16
+      "note_px": 16,
+      "duration": 6.87
     }
   ]
 }

@@ -32,7 +32,8 @@
       "title_en": "",
       "title_px": 96,
       "reveal_at": "auto",
-      "narration": "Tencent CloudBase منصة خادم بلا خادم من تنسنت، ودوال HTTP فيها تعمل كعملية Node.js عادية."
+      "narration": "Tencent CloudBase منصة خادم بلا خادم من تنسنت، ودوال HTTP فيها تعمل كعملية Node.js عادية.",
+      "duration": 8.54
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "و node-server يعمل كما هو"
       ],
       "reveal_at": "auto",
-      "narration": "يستمع تطبيقك على المنفذ 9000، وCloudBase تشغّله عبر برنامج الإقلاع، ولا حاجة إلى محوّل خاص."
+      "narration": "يستمع تطبيقك على المنفذ 9000، وCloudBase تشغّله عبر برنامج الإقلاع، ولا حاجة إلى محوّل خاص.",
+      "duration": 9.5
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "ثم ثبّت الحزم"
       ],
       "reveal_at": "auto",
-      "narration": "تبدأ المشروع بأمر إنشاء هونو، وتختار nodejs، ثم تثبّت الحزم."
+      "narration": "تبدأ المشروع بأمر إنشاء هونو، وتختار nodejs، ثم تثبّت الحزم.",
+      "duration": 5.58
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
       "narration": "وفي الصفحة التالية ننتقل إلى النشر على Netlify.",
-      "note_px": 16
+      "note_px": 16,
+      "duration": 5.59
     }
   ]
 }

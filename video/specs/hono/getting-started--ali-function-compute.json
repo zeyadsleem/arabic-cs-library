@@ -32,7 +32,8 @@
       "title_px": 84,
       "byline": "حوسبة مُدارة بالكامل ومدفوعة بالأحداث",
       "reveal_at": "auto",
-      "narration": "Alibaba Cloud Function Compute خدمة حوسبة مُدارة بالكامل ومدفوعة بالأحداث، تكتب الشيفرة وترفعها بلا إدارة خوادم."
+      "narration": "Alibaba Cloud Function Compute خدمة حوسبة مُدارة بالكامل ومدفوعة بالأحداث، تكتب الشيفرة وترفعها بلا إدارة خوادم.",
+      "duration": 12.12
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "ويشغّل التطبيق على الخدمة"
       ],
       "reveal_at": "auto",
-      "narration": "لتشغيل هونو على الخدمة يُستخدم محوّل من طرف ثالث، يُثبَّت مع حزمة هونو."
+      "narration": "لتشغيل هونو على الخدمة يُستخدم محوّل من طرف ثالث، يُثبَّت مع حزمة هونو.",
+      "duration": 8.43
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "وأدوات النشر"
       ],
       "reveal_at": "auto",
-      "narration": "تبدأ بإنشاء مجلد المشروع، ثم تثبّت حزمة هونو والمحوّل وأدوات النشر."
+      "narration": "تبدأ بإنشاء مجلد المشروع، ثم تثبّت حزمة هونو والمحوّل وأدوات النشر.",
+      "duration": 7.67
     },
     {
       "template": "closing",
@@ -82,7 +85,8 @@
       "url": "/book/hono/getting-started/cloudbase/",
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى النشر على Tencent CloudBase."
+      "narration": "وفي الصفحة التالية ننتقل إلى النشر على Tencent CloudBase.",
+      "duration": 5.21
     }
   ]
 }

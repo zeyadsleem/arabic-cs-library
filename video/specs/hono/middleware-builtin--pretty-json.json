@@ -33,7 +33,8 @@
       "title_px": 110,
       "byline": "تنسيق جميل لجسم JSON",
       "reveal_at": "auto",
-      "narration": "هذه الوسيطة تنسّق جسم استجابة JSON تنسيقًا جميلًا، وتفعيلها بسيط."
+      "narration": "هذه الوسيطة تنسّق جسم استجابة JSON تنسيقًا جميلًا، وتفعيلها بسيط.",
+      "duration": 7.81
     },
     {
       "template": "section",
@@ -51,7 +52,8 @@
         "فيعود منسّقًا بمسافات وإزاحات"
       ],
       "reveal_at": "auto",
-      "narration": "تضيف ?pretty إلى عنوان الطلب، فيعود جسم JSON منسّقًا بمسافات وإزاحات بدل سطر واحد."
+      "narration": "تضيف ?pretty إلى عنوان الطلب، فيعود جسم JSON منسّقًا بمسافات وإزاحات بدل سطر واحد.",
+      "duration": 10.93
     },
     {
       "template": "section",
@@ -69,7 +71,8 @@
         "ولها خيارات مثل space و query و force"
       ],
       "reveal_at": "auto",
-      "narration": "تستورد prettyJSON من hono/pretty-json، ثم تستدعيها في app.use، ولها خيارات مثل المسافة والاستعلام."
+      "narration": "تستورد prettyJSON من hono/pretty-json، ثم تستدعيها في app.use، ولها خيارات مثل المسافة والاستعلام.",
+      "duration": 12.74
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "url": "/book/hono/middleware-builtin/request-id/",
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى وسيطة معرّف الطلب."
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيطة معرّف الطلب.",
+      "duration": 6.72
     }
   ]
 }

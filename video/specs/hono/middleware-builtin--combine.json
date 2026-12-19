@@ -32,7 +32,8 @@
       "title_px": 104,
       "byline": "ثلاث دوال لدمج الوسائط",
       "reveal_at": "auto",
-      "narration": "وسيطة Combine تدمج عدة دوال وسيطة في وسيطة واحدة، وتقدّم ثلاث دوال."
+      "narration": "وسيطة Combine تدمج عدة دوال وسيطة في وسيطة واحدة، وتقدّم ثلاث دوال.",
+      "duration": 9.35
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "و except تشغّلها إن لم يتحقق شرط"
       ],
       "reveal_at": "auto",
-      "narration": "الدالة some تشغّل واحدة من الوسائط، و every تشغّلها كلها، و except تشغّلها إن لم يتحقق شرط."
+      "narration": "الدالة some تشغّل واحدة من الوسائط، و every تشغّلها كلها، و except تشغّلها إن لم يتحقق شرط.",
+      "duration": 12.72
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "بما يناسب حالتك"
       ],
       "reveal_at": "auto",
-      "narration": "تستورد الدوال الثلاث من hono/combine، وتستخدمها بما يناسب حالتك."
+      "narration": "تستورد الدوال الثلاث من hono/combine، وتستخدمها بما يناسب حالتك.",
+      "duration": 7.15
     },
     {
       "template": "closing",
@@ -82,7 +85,8 @@
       "url": "/book/hono/middleware-builtin/compress/",
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى وسيط الضغط."
+      "narration": "وفي الصفحة التالية ننتقل إلى وسيط الضغط.",
+      "duration": 4.12
     }
   ]
 }

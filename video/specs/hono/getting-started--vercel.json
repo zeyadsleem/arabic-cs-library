@@ -33,7 +33,8 @@
       "title_px": 110,
       "byline": "نشر بلا إعداد",
       "reveal_at": "auto",
-      "narration": "Vercel سحابة تقدّم أدوات وبنية تحتية لبناء تطبيقات أسرع، وهونو تُنشر عليها بلا إعداد."
+      "narration": "Vercel سحابة تقدّم أدوات وبنية تحتية لبناء تطبيقات أسرع، وهونو تُنشر عليها بلا إعداد.",
+      "duration": 9.06
     },
     {
       "template": "section",
@@ -51,7 +52,8 @@
         "والقالب جاهز في أمر الإنشاء"
       ],
       "reveal_at": "auto",
-      "narration": "النشر على Vercel لا يحتاج إعدادًا، والقالب جاهز في أمر إنشاء المشروع."
+      "narration": "النشر على Vercel لا يحتاج إعدادًا، والقالب جاهز في أمر إنشاء المشروع.",
+      "duration": 5.87
     },
     {
       "template": "section",
@@ -69,7 +71,8 @@
         "ثم ثبّت الحزم"
       ],
       "reveal_at": "auto",
-      "narration": "تبدأ المشروع بأمر إنشاء هونو، وتختار قالب vercel، ثم تثبّت الحزم."
+      "narration": "تبدأ المشروع بأمر إنشاء هونو، وتختار قالب vercel، ثم تثبّت الحزم.",
+      "duration": 5.86
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "url": "/book/hono/getting-started/nextjs/",
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى استخدام هونو مع Next.js."
+      "narration": "وفي الصفحة التالية ننتقل إلى استخدام هونو مع Next.js.",
+      "duration": 5.19
     }
   ]
 }

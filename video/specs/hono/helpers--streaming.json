@@ -32,7 +32,8 @@
       "title_px": 104,
       "byline": "دوال للاستجابات المتدفقة",
       "reveal_at": "auto",
-      "narration": "مساعد البث يقدّم دوالًا لاستجابات متدفقة: stream و streamText و streamSSE."
+      "narration": "مساعد البث يقدّم دوالًا لاستجابات متدفقة: stream و streamText و streamSSE.",
+      "duration": 10.59
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "و streamSSE لأحداث الخادم"
       ],
       "reveal_at": "auto",
-      "narration": "الدالة stream تعيد استجابة متدفقة بسيطة، و streamText للنص، و streamSSE لأحداث الخادم."
+      "narration": "الدالة stream تعيد استجابة متدفقة بسيطة، و streamText للنص، و streamSSE لأحداث الخادم.",
+      "duration": 11.09
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "فتُرسل الأجزاء تباعًا"
       ],
       "reveal_at": "auto",
-      "narration": "تستورد الدوال من hono/streaming، وتستخدمها في المسار فتُرسل الأجزاء تباعًا."
+      "narration": "تستورد الدوال من hono/streaming، وتستخدمها في المسار فتُرسل الأجزاء تباعًا.",
+      "duration": 8.97
     },
     {
       "template": "closing",
@@ -82,7 +85,8 @@
       "url": "/book/hono/helpers/testing/",
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى مساعد الاختبار."
+      "narration": "وفي الصفحة التالية ننتقل إلى مساعد الاختبار.",
+      "duration": 4.43
     }
   ]
 }

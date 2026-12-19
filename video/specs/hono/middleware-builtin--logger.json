@@ -32,7 +32,8 @@
       "title_en": "Logger Middleware",
       "title_px": 104,
       "reveal_at": "auto",
-      "narration": "هذه وسيطة تسجيل بسيطة تُظهر الطلبات في الطرفية."
+      "narration": "هذه وسيطة تسجيل بسيطة تُظهر الطلبات في الطرفية.",
+      "duration": 5.78
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "بلا إعداد معقّد"
       ],
       "reveal_at": "auto",
-      "narration": "تسجّل الطلبات واستجاباتها في الطرفية، وبلا إعداد معقّد."
+      "narration": "تسجّل الطلبات واستجاباتها في الطرفية، وبلا إعداد معقّد.",
+      "duration": 5.55
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "فتظهر السجلات عند التشغيل"
       ],
       "reveal_at": "auto",
-      "narration": "تستورد logger من حزمة هونو، وتطبّقها، فتظهر السجلات عند التشغيل."
+      "narration": "تستورد logger من حزمة هونو، وتطبّقها، فتظهر السجلات عند التشغيل.",
+      "duration": 7.86
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
       "narration": "وفي الصفحة التالية ننتقل إلى وسيط اللغة.",
-      "note_px": 16
+      "note_px": 16,
+      "duration": 4.12
     }
   ]
 }

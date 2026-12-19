@@ -32,7 +32,8 @@
       "title_en": "ETag Middleware",
       "title_px": 96,
       "reveal_at": "auto",
-      "narration": "بهذه الوسيطة تضيف ترويسة ETag بسهولة إلى استجاباتك."
+      "narration": "بهذه الوسيطة تضيف ترويسة ETag بسهولة إلى استجاباتك.",
+      "duration": 4.94
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "فتُضاف الترويسة إلى الاستجابة"
       ],
       "reveal_at": "auto",
-      "narration": "تستورد etag من hono/etag، وتطبّقها على مسار في app.use، فتُضاف الترويسة إلى الاستجابة."
+      "narration": "تستورد etag من hono/etag، وتطبّقها على مسار في app.use، فتُضاف الترويسة إلى الاستجابة.",
+      "duration": 9.39
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "ويمكن توسيعها بـ retainedHeaders"
       ],
       "reveal_at": "auto",
-      "narration": "استجابة 304 يجب أن تحمل الترويسات التي كانت ستُرسل في 200، ويمكن توسيعها بخيار retainedHeaders."
+      "narration": "استجابة 304 يجب أن تحمل الترويسات التي كانت ستُرسل في 200، ويمكن توسيعها بخيار retainedHeaders.",
+      "duration": 9.3
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
       "narration": "وفي الصفحة التالية ننتقل إلى وسيط تقييد العناوين.",
-      "note_px": 16
+      "note_px": 16,
+      "duration": 4.42
     }
   ]
 }

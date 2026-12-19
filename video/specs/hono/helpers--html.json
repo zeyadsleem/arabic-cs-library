@@ -32,7 +32,8 @@
       "title_en": "html Helper",
       "title_px": 110,
       "reveal_at": "auto",
-      "narration": "مساعد html يتيح كتابة HTML داخل قالب نصي في JavaScript بوسم اسمه html."
+      "narration": "مساعد html يتيح كتابة HTML داخل قالب نصي في JavaScript بوسم اسمه html.",
+      "duration": 8.23
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "والتنقية عليك أنت"
       ],
       "reveal_at": "auto",
-      "narration": "بوسم html تكتب HTML، وبالدالة raw يخرج المحتوى كما هو، والتنقية مسؤوليتك."
+      "narration": "بوسم html تكتب HTML، وبالدالة raw يخرج المحتوى كما هو، والتنقية مسؤوليتك.",
+      "duration": 9.29
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "واستخدمهما داخل المسار"
       ],
       "reveal_at": "auto",
-      "narration": "تستوردهما من hono/html، وتستخدمهما داخل المسار."
+      "narration": "تستوردهما من hono/html، وتستخدمهما داخل المسار.",
+      "duration": 5.17
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
       "narration": "وفي الصفحة التالية ننتقل إلى مساعد JWT.",
-      "note_px": 16
+      "note_px": 16,
+      "duration": 3.81
     }
   ]
 }

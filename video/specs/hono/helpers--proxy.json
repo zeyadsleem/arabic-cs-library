@@ -32,7 +32,8 @@
       "title_px": 104,
       "byline": "وكيل عكسي بتطبيق هونو",
       "reveal_at": "auto",
-      "narration": "مساعد Proxy يقدّم دوالًا مفيدة عندما تستخدم تطبيق هونو وكيلًا عكسيًا."
+      "narration": "مساعد Proxy يقدّم دوالًا مفيدة عندما تستخدم تطبيق هونو وكيلًا عكسيًا.",
+      "duration": 7.99
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "مع خيارات خاصة بالوكيل"
       ],
       "reveal_at": "auto",
-      "narration": "الدالة proxy غلاف حول fetch، والمعاملات والقيمة كما هي، مع خيارات خاصة بالوكيل."
+      "narration": "الدالة proxy غلاف حول fetch، والمعاملات والقيمة كما هي، مع خيارات خاصة بالوكيل.",
+      "duration": 10.74
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "فتُمرَّر الطلبات إلى الوجهة"
       ],
       "reveal_at": "auto",
-      "narration": "تستورد proxy من hono/proxy، وتستخدمه في المسار لتمرير الطلبات إلى الوجهة."
+      "narration": "تستورد proxy من hono/proxy، وتستخدمه في المسار لتمرير الطلبات إلى الوجهة.",
+      "duration": 8.34
     },
     {
       "template": "closing",
@@ -82,7 +85,8 @@
       "url": "/book/hono/helpers/route/",
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
-      "narration": "وفي الصفحة التالية ننتقل إلى مساعد Route."
+      "narration": "وفي الصفحة التالية ننتقل إلى مساعد Route.",
+      "duration": 4.81
     }
   ]
 }

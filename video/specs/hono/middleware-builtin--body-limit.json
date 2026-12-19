@@ -32,7 +32,8 @@
       "title_en": "Body Limit Middleware",
       "title_px": 92,
       "reveal_at": "auto",
-      "narration": "هذه الوسيطة تحدّ حجم ملف جسم الطلب."
+      "narration": "هذه الوسيطة تحدّ حجم ملف جسم الطلب.",
+      "duration": 4.48
     },
     {
       "template": "section",
@@ -50,7 +51,8 @@
         "وتخطئ إن تجاوز الحجم"
       ],
       "reveal_at": "auto",
-      "narration": "تستخدم ترويسة الطول إن وُجدت، وإلا قرأت التدفق وأطلقت الخطأ إن تجاوز الحجم."
+      "narration": "تستخدم ترويسة الطول إن وُجدت، وإلا قرأت التدفق وأطلقت الخطأ إن تجاوز الحجم.",
+      "duration": 10.03
     },
     {
       "template": "section",
@@ -68,7 +70,8 @@
         "وحدّد الحدّ الأقصى"
       ],
       "reveal_at": "auto",
-      "narration": "تستورد bodyLimit، وتطبّقها على المسار، وتحدّد الحدّ الأقصى."
+      "narration": "تستورد bodyLimit، وتطبّقها على المسار، وتحدّد الحدّ الأقصى.",
+      "duration": 6.5
     },
     {
       "template": "closing",
@@ -83,7 +86,8 @@
       "note": "Hono — إطار العمل للويب على معايير الويب — Yusuke Wada and Hono contributors (MIT) · الترجمة العربية",
       "reveal_at": "auto",
       "narration": "وفي الصفحة التالية ننتقل إلى وسيط التخزين المؤقت.",
-      "note_px": 16
+      "note_px": 16,
+      "duration": 4.88
     }
   ]
 }
