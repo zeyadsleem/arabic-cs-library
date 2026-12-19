@@ -1,233 +1,244 @@
 {
- "id": "kinney/self-testing-ai-agents--index",
- "book": "kinney",
- "title": "Self-Testing AI Agents (وكلاء يختبرون أنفسهم)",
- "head_left": "Self-Testing AI Agents (وكلاء يختبرون أنفسهم)",
- "head_right": "Lecture 11 of 16 (المحاضرة 11 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 6.447
- },
- "provenance": {
-  "page": "content/kinney/self-testing-ai-agents--index.md",
-  "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
-  "narration_source": "Achird reading of the narration text in this spec"
- },
- "version": 1,
- "scenes": [
-  {
-   "id": "kinney-sta-p01",
-   "template": "title",
-   "eyebrow": "ملاحظات الورشة",
-   "eyebrow_en": "Workshop notes",
-   "title": "الوكيل السريع لا يعرف أنه أخطأ",
-   "title_en": "A fast agent cannot tell it was wrong",
-   "title_px": 88,
-   "byline": "Steve Kinney · الدورة الحادية عشرة في هذا الكتاب",
-   "lede": "من حلقة ساذجة إلى وكيل يتحقّق من عمله بنفسه.",
-   "stats": [
+  "id": "kinney/self-testing-ai-agents--index",
+  "book": "kinney",
+  "title": "Self-Testing AI Agents (وكلاء يختبرون أنفسهم)",
+  "head_left": "Self-Testing AI Agents (وكلاء يختبرون أنفسهم)",
+  "head_right": "Lecture 11 of 16 (المحاضرة 11 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.447
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--index.md",
+    "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
+    "narration_source": "Achird reading of the narration text in this spec"
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "حركات في اليوم"
+      "id": "kinney-sta-p01",
+      "template": "title",
+      "eyebrow": "ملاحظات الورشة",
+      "eyebrow_en": "Workshop notes",
+      "title": "الوكيل السريع لا يعرف أنه أخطأ",
+      "title_en": "A fast agent cannot tell it was wrong",
+      "title_px": 88,
+      "byline": "Steve Kinney · الدورة الحادية عشرة في هذا الكتاب",
+      "lede": "من حلقة ساذجة إلى وكيل يتحقّق من عمله بنفسه.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "حركات في اليوم"
+        },
+        {
+          "value": "4",
+          "label": "أدوات تحقّق"
+        },
+        {
+          "value": "1",
+          "label": "مشروع انطلاقي"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذه ملاحظات ورشة عن وكلاء يختبرون عملهم بأنفسهم. الفكرة أن الوكيل السريع لا يعرف أنه أخطأ قبل أن تقول له أنت.",
+      "duration": 11.73
     },
     {
-     "value": "4",
-     "label": "أدوات تحقّق"
+      "id": "kinney-sta-p02",
+      "template": "section",
+      "kicker": "الحلقة الساذجة",
+      "kicker_en": "The naive loop",
+      "title": "اطلب، فيقول فعلها، فتحقّق",
+      "title_en": "Ask, hear it is done, then check",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "تطلب من الوكيل أن يفعل شيئًا",
+        "يعود ويقول إنه فعلها",
+        "تتحقّق فلا تجدها صحيحة",
+        "ثم تعيد الكرّة من جديد"
+      ],
+      "reveal_at": "auto",
+      "narration": "الحلقة الساذجة تبدأ بطلب وتنتهي بإعادة الطلب نفسه. الوكيل يقول إنه فعل، وأنت تكتشف أنه لم يفعلها صحيحًا.",
+      "duration": 12.2
     },
     {
-     "value": "1",
-     "label": "مشروع انطلاقي"
+      "id": "kinney-sta-p03",
+      "template": "section",
+      "kicker": "الرهان",
+      "kicker_en": "The bet",
+      "title": "العقبة ليست ذكاء الوكيل",
+      "title_en": "The bottleneck is not the model",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "العقبة أنك أنت حلقة التغذية الراجعة",
+        "اجعل تحقّق الوكيل رخيصًا",
+        "واجعل التحقّق تلقائيًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "رهان الورشة أن العقبة ليست ذكاء الوكيل، بل أنت. نظل نحن حلقة التغذية الراجعة، فالمهمة أن يصبح تحقّقه رخيصًا.",
+      "duration": 13.21
+    },
+    {
+      "id": "kinney-sta-p04",
+      "template": "section",
+      "kicker": "ما يشغّله بنفسه",
+      "kicker_en": "What the agent runs",
+      "title": "أدوات تحقّق يشغّلها الوكيل",
+      "title_en": "Checks the agent can run alone",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "التدقيق اللغوي والأنواع",
+        "اختبارات الوحدة",
+        "فحص من طرف إلى طرف",
+        "فرق بصري ورأي ثانٍ"
+      ],
+      "reveal_at": "auto",
+      "narration": "لو شغّل الوكيل التدقيق والأنواع والاختبارات بنفسه، لالتقط معظم أخطائه. ويضاف إليها الفرق البصري وفحص شامل ورأي ثانٍ.",
+      "duration": 10.67
+    },
+    {
+      "id": "kinney-sta-p05",
+      "template": "section",
+      "kicker": "المشروع الانطلاقي",
+      "kicker_en": "The starter project",
+      "title": "مشروع Shelf",
+      "title_en": "One shared starter project",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "تطبيق صغير لتقييم الكتب",
+        "مبنيّ على SvelteKit مع TypeScript",
+        "مع Vitest و Playwright موصولين مسبقًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "كل مختبر يبدأ من المشروع نفسه: تطبيق Shelf لتقييم الكتب. مبنيّ على SvelteKit مع TypeScript، واختباراته موصولة مسبقًا.",
+      "duration": 11.96
+    },
+    {
+      "id": "kinney-sta-p06",
+      "template": "section",
+      "kicker": "الحركة الأولى",
+      "kicker_en": "First movement",
+      "title": "أثبت أن الواجهة تسلك",
+      "title_en": "Prove the interface behaves",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "محددات وشجرة إتاحة وصول",
+        "بوابة إتاحة وصول حقيقية",
+        "انحدار بصري وميزانية أداء"
+      ],
+      "reveal_at": "auto",
+      "narration": "الحركة الأولى تثبت أن الواجهة تسلك كما ينبغي. محددات وشجرة إتاحة وصول، ثم انحدار بصري وميزانية أداء.",
+      "duration": 11.47
+    },
+    {
+      "id": "kinney-sta-p07",
+      "template": "section",
+      "kicker": "الحركة الثانية",
+      "kicker_en": "Second movement",
+      "title": "احصل على رأي ثانٍ",
+      "title_en": "Get a second opinion",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "روبوتات مراجعة للشيفرة",
+        "ضبط Bugbot على شيفرتك",
+        "ما تفعله حين تتكرّر الملاحظة ثلاثًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "الحركة الثانية تطلب رأيًا ثانيًا من روبوتات المراجعة. واضبط Bugbot على شيفرتك، وانتبه للملاحظة المتكرّرة ثلاثًا.",
+      "duration": 10.71
+    },
+    {
+      "id": "kinney-sta-p08",
+      "template": "section",
+      "kicker": "الحركة الثالثة",
+      "kicker_en": "Third movement",
+      "title": "مهّد الأساسيات وأطلقها",
+      "title_en": "Pave the cheap basics",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 24,
+      "items": [
+        "خطّافات git وفحص الأسرار",
+        "التدقيق والأنواع كحواجز",
+        "تحقّق بعد الدمج أو معاينة النشر"
+      ],
+      "reveal_at": "auto",
+      "narration": "الحركة الثالثة تمهّد الأساسيات الرخيصة وتطلقها. خطّافات git وفحص أسرار، ثم تحقّق بعد الدمج أو المعاينة.",
+      "duration": 11.2
+    },
+    {
+      "id": "kinney-sta-p09",
+      "template": "section",
+      "kicker": "ملحق",
+      "kicker_en": "Appendix",
+      "title": "محتوى إضافي اختياري",
+      "title_en": "Extra material you may find useful",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "حلقة مراجعة قابلة للنقل",
+        "تحقّق عبر المتصفحات دون إبطاء",
+        "ترجمة الحلقة لمنظومة أخرى"
+      ],
+      "reveal_at": "auto",
+      "narration": "وهناك ملحق بمحتوى إضافي قد تجده مفيدًا. حلقة قابلة للنقل، وفحص عبر المتصفحات دون إبطاء كل طلب.",
+      "duration": 11.43
+    },
+    {
+      "id": "kinney-sta-p10",
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "ما تحمله معك",
+      "title_en": "What you take away",
+      "title_px": 104,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "حلقة تحقّق رخيصة وتلقائية",
+        "الوكيل يلتقط أخطاءه قبل أن تراها",
+        "أنت تخرج من الحلقة"
+      ],
+      "reveal_at": "auto",
+      "narration": "تخرج بحلقة تحقّق رخيصة وتلقائية يعتمد عليها الوكيل. وأنت تخرج من الحلقة بدل أن تكون أنت الحلقة.",
+      "duration": 10.07
+    },
+    {
+      "id": "kinney-sta-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء أنظمة التصميم في Storybook",
+      "title_en": "Building design systems in Storybook",
+      "title_px": 76,
+      "byline": "الفصل التالي · بناء أنظمة التصميم في Storybook (Building Design Systems in Storybook)",
+      "url": "/book/kinney/storybook/index/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "narration": "بهذا ينتهي فصل الوكلاء الذين يختبرون أنفسهم. الفصل التالي عن بناء أنظمة التصميم في Storybook.",
+      "duration": 10.33
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "هذه ملاحظات ورشة عن وكلاء يختبرون عملهم بأنفسهم. الفكرة أن الوكيل السريع لا يعرف أنه أخطأ قبل أن تقول له أنت."
-  },
-  {
-   "id": "kinney-sta-p02",
-   "template": "section",
-   "kicker": "الحلقة الساذجة",
-   "kicker_en": "The naive loop",
-   "title": "اطلب، فيقول فعلها، فتحقّق",
-   "title_en": "Ask, hear it is done, then check",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 24,
-   "items": [
-    "تطلب من الوكيل أن يفعل شيئًا",
-    "يعود ويقول إنه فعلها",
-    "تتحقّق فلا تجدها صحيحة",
-    "ثم تعيد الكرّة من جديد"
-   ],
-   "reveal_at": "auto",
-   "narration": "الحلقة الساذجة تبدأ بطلب وتنتهي بإعادة الطلب نفسه. الوكيل يقول إنه فعل، وأنت تكتشف أنه لم يفعلها صحيحًا."
-  },
-  {
-   "id": "kinney-sta-p03",
-   "template": "section",
-   "kicker": "الرهان",
-   "kicker_en": "The bet",
-   "title": "العقبة ليست ذكاء الوكيل",
-   "title_en": "The bottleneck is not the model",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "العقبة أنك أنت حلقة التغذية الراجعة",
-    "اجعل تحقّق الوكيل رخيصًا",
-    "واجعل التحقّق تلقائيًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "رهان الورشة أن العقبة ليست ذكاء الوكيل، بل أنت. نظل نحن حلقة التغذية الراجعة، فالمهمة أن يصبح تحقّقه رخيصًا."
-  },
-  {
-   "id": "kinney-sta-p04",
-   "template": "section",
-   "kicker": "ما يشغّله بنفسه",
-   "kicker_en": "What the agent runs",
-   "title": "أدوات تحقّق يشغّلها الوكيل",
-   "title_en": "Checks the agent can run alone",
-   "title_px": 88,
-   "item_px": 36,
-   "item_pad": 24,
-   "items": [
-    "التدقيق اللغوي والأنواع",
-    "اختبارات الوحدة",
-    "فحص من طرف إلى طرف",
-    "فرق بصري ورأي ثانٍ"
-   ],
-   "reveal_at": "auto",
-   "narration": "لو شغّل الوكيل التدقيق والأنواع والاختبارات بنفسه، لالتقط معظم أخطائه. ويضاف إليها الفرق البصري وفحص شامل ورأي ثانٍ."
-  },
-  {
-   "id": "kinney-sta-p05",
-   "template": "section",
-   "kicker": "المشروع الانطلاقي",
-   "kicker_en": "The starter project",
-   "title": "مشروع Shelf",
-   "title_en": "One shared starter project",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "تطبيق صغير لتقييم الكتب",
-    "مبنيّ على SvelteKit مع TypeScript",
-    "مع Vitest و Playwright موصولين مسبقًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "كل مختبر يبدأ من المشروع نفسه: تطبيق Shelf لتقييم الكتب. مبنيّ على SvelteKit مع TypeScript، واختباراته موصولة مسبقًا."
-  },
-  {
-   "id": "kinney-sta-p06",
-   "template": "section",
-   "kicker": "الحركة الأولى",
-   "kicker_en": "First movement",
-   "title": "أثبت أن الواجهة تسلك",
-   "title_en": "Prove the interface behaves",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "محددات وشجرة إتاحة وصول",
-    "بوابة إتاحة وصول حقيقية",
-    "انحدار بصري وميزانية أداء"
-   ],
-   "reveal_at": "auto",
-   "narration": "الحركة الأولى تثبت أن الواجهة تسلك كما ينبغي. محددات وشجرة إتاحة وصول، ثم انحدار بصري وميزانية أداء."
-  },
-  {
-   "id": "kinney-sta-p07",
-   "template": "section",
-   "kicker": "الحركة الثانية",
-   "kicker_en": "Second movement",
-   "title": "احصل على رأي ثانٍ",
-   "title_en": "Get a second opinion",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 24,
-   "items": [
-    "روبوتات مراجعة للشيفرة",
-    "ضبط Bugbot على شيفرتك",
-    "ما تفعله حين تتكرّر الملاحظة ثلاثًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "الحركة الثانية تطلب رأيًا ثانيًا من روبوتات المراجعة. واضبط Bugbot على شيفرتك، وانتبه للملاحظة المتكرّرة ثلاثًا."
-  },
-  {
-   "id": "kinney-sta-p08",
-   "template": "section",
-   "kicker": "الحركة الثالثة",
-   "kicker_en": "Third movement",
-   "title": "مهّد الأساسيات وأطلقها",
-   "title_en": "Pave the cheap basics",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 24,
-   "items": [
-    "خطّافات git وفحص الأسرار",
-    "التدقيق والأنواع كحواجز",
-    "تحقّق بعد الدمج أو معاينة النشر"
-   ],
-   "reveal_at": "auto",
-   "narration": "الحركة الثالثة تمهّد الأساسيات الرخيصة وتطلقها. خطّافات git وفحص أسرار، ثم تحقّق بعد الدمج أو المعاينة."
-  },
-  {
-   "id": "kinney-sta-p09",
-   "template": "section",
-   "kicker": "ملحق",
-   "kicker_en": "Appendix",
-   "title": "محتوى إضافي اختياري",
-   "title_en": "Extra material you may find useful",
-   "title_px": 88,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "حلقة مراجعة قابلة للنقل",
-    "تحقّق عبر المتصفحات دون إبطاء",
-    "ترجمة الحلقة لمنظومة أخرى"
-   ],
-   "reveal_at": "auto",
-   "narration": "وهناك ملحق بمحتوى إضافي قد تجده مفيدًا. حلقة قابلة للنقل، وفحص عبر المتصفحات دون إبطاء كل طلب."
-  },
-  {
-   "id": "kinney-sta-p10",
-   "template": "takeaway",
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "In summary",
-   "title": "ما تحمله معك",
-   "title_en": "What you take away",
-   "title_px": 104,
-   "item_px": 38,
-   "item_pad": 24,
-   "items": [
-    "حلقة تحقّق رخيصة وتلقائية",
-    "الوكيل يلتقط أخطاءه قبل أن تراها",
-    "أنت تخرج من الحلقة"
-   ],
-   "reveal_at": "auto",
-   "narration": "تخرج بحلقة تحقّق رخيصة وتلقائية يعتمد عليها الوكيل. وأنت تخرج من الحلقة بدل أن تكون أنت الحلقة."
-  },
-  {
-   "id": "kinney-sta-p11",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "بناء أنظمة التصميم في Storybook",
-   "title_en": "Building design systems in Storybook",
-   "title_px": 76,
-   "byline": "الفصل التالي · بناء أنظمة التصميم في Storybook (Building Design Systems in Storybook)",
-   "url": "/book/kinney/storybook/index/",
-   "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto",
-   "narration": "بهذا ينتهي فصل الوكلاء الذين يختبرون أنفسهم. الفصل التالي عن بناء أنظمة التصميم في Storybook."
-  }
- ]
+  ]
 }

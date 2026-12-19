@@ -1,231 +1,242 @@
 {
- "id": "kinney/tailwind--index",
- "book": "kinney",
- "title": "Tailwind CSS (التنسيق بأدوات مساعدة)",
- "head_left": "Tailwind CSS (التنسيق بأدوات)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "scenes": [
-  {
-   "id": "kinney-tw-p01",
-   "template": "title",
-   "eyebrow": "دورة Tailwind",
-   "eyebrow_en": "Tailwind",
-   "title": "Tailwind CSS",
-   "title_en": "Tailwind CSS",
-   "title_px": 118,
-   "byline": "Steve Kinney · الدورة الثالثة عشرة في هذا الكتاب",
-   "lede": "أدوات مساعدة صغيرة تُركَّب في HTML بدل ملف أنماط يتضخّم.",
-   "stats": [
+  "id": "kinney/tailwind--index",
+  "book": "kinney",
+  "title": "Tailwind CSS (التنسيق بأدوات مساعدة)",
+  "head_left": "Tailwind CSS (التنسيق بأدوات)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "scenes": [
     {
-     "value": "84",
-     "label": "قسمًا في الدورة"
+      "id": "kinney-tw-p01",
+      "template": "title",
+      "eyebrow": "دورة Tailwind",
+      "eyebrow_en": "Tailwind",
+      "title": "Tailwind CSS",
+      "title_en": "Tailwind CSS",
+      "title_px": 118,
+      "byline": "Steve Kinney · الدورة الثالثة عشرة في هذا الكتاب",
+      "lede": "أدوات مساعدة صغيرة تُركَّب في HTML بدل ملف أنماط يتضخّم.",
+      "stats": [
+        {
+          "value": "84",
+          "label": "قسمًا في الدورة"
+        },
+        {
+          "value": "1",
+          "label": "مستودع انطلاقي"
+        },
+        {
+          "value": "4",
+          "label": "موارد مفيدة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذه دورة Tailwind. الفكرة أن تُكتب الأنماط أدواتٍ صغيرة داخل HTML نفسه، بدل ملف أنماط منفصل يتضخّم مع كل شاشة.",
+      "duration": 12.47
     },
     {
-     "value": "1",
-     "label": "مستودع انطلاقي"
+      "id": "kinney-tw-p02",
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "Utility first",
+      "title": "أنماط صغيرة في المكان",
+      "title_en": "Small utilities, in place",
+      "title_px": 100,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "كل صنف يفعل شيئًا واحدًا",
+        "والتركيب يقع في HTML",
+        "ولا ملف أنماط يتضخّم"
+      ],
+      "reveal_at": "auto",
+      "narration": "الفكرة أن كل صنف يفعل شيئًا واحدًا، والتركيب يحدث في HTML نفسه. فلا ينمو ملف أنماط منفصل، ولا تبحث عن اسم صنف اخترعه غيرك.",
+      "duration": 13.01
     },
     {
-     "value": "4",
-     "label": "موارد مفيدة"
+      "id": "kinney-tw-p03",
+      "template": "section",
+      "kicker": "المرونة",
+      "kicker_en": "Flexbox",
+      "title": "اتجاه ومحاذاة وتوزيع",
+      "title_en": "Direction, alignment, distribution",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "flex يضع العناصر في سطر",
+        "والمحاذاة توزّع المساحة",
+        "والتركيب يتكرّر بلا CSS جديد"
+      ],
+      "reveal_at": "auto",
+      "narration": "مع flex تضع العناصر في سطر، ثم تحدّد الاتجاه والمحاذاة وتوزيع المساحة. وكل تركيبة تكتبها مرة، ثم تعيد استخدامها بصنفين.",
+      "duration": 13.01
+    },
+    {
+      "id": "kinney-tw-p04",
+      "template": "section",
+      "kicker": "الشبكة",
+      "kicker_en": "Grid",
+      "title": "أعمدة تُوصف لا تُحسب",
+      "title_en": "Columns you describe",
+      "title_px": 100,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "grid يعرّف الأعمدة والصفوف",
+        "والإسناد التلقائي يملأ الفراغ",
+        "والفواصل تتبع نفس الإيقاع"
+      ],
+      "reveal_at": "auto",
+      "narration": "الشبكة تعرّف الأعمدة والصفوف، ثم تترك الإسناد التلقائي يملأ الفراغ. وتصبح الفواصل جزءًا من الإيقاع نفسه، لا رقمًا يُكتب في كل عنصر.",
+      "duration": 13.75
+    },
+    {
+      "id": "kinney-tw-p05",
+      "template": "section",
+      "kicker": "الحالات",
+      "kicker_en": "Variants",
+      "title": "حالة العنصر داخل الصنف",
+      "title_en": "State inside the class",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "hover و focus بلا ملف إضافي",
+        "وخصائص البيانات تصنع حالات",
+        "group و peer يربطان الأبناء بالآباء"
+      ],
+      "reveal_at": "auto",
+      "narration": "الحالات تُكتب داخل الصنف نفسه: hover و focus، وخصائص البيانات التي تصنع حالات بلا JavaScript. وتربط group و peer الأبناء بآبائهم في السياق.",
+      "duration": 14.91
+    },
+    {
+      "id": "kinney-tw-p06",
+      "template": "section",
+      "kicker": "الداكن",
+      "kicker_en": "Dark mode",
+      "title": "لونان من صنف واحد",
+      "title_en": "Two themes, one class",
+      "title_px": 100,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "dark يقلب الألوان",
+        "ومتغيّرات CSS تحمل القيم",
+        "والتفضيل يأتي من النظام"
+      ],
+      "reveal_at": "auto",
+      "narration": "الوضع الداكن يأتي من الصنف نفسه: dark يقلب الألوان، ومتغيّرات CSS تحمل القيم في مكان واحد. والتفضيل يُقرأ من النظام إن أردت ذلك.",
+      "duration": 13.94
+    },
+    {
+      "id": "kinney-tw-p07",
+      "template": "section",
+      "kicker": "التجاوب",
+      "kicker_en": "Responsive",
+      "title": "نقاط توقّف وحاويات",
+      "title_en": "Breakpoints and containers",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "نقاط توقّف ببادئة واحدة",
+        "واستعلامات الحاوية تقيس الأب",
+        "والتخطيط يتغيّر دون نسخة ثانية"
+      ],
+      "reveal_at": "auto",
+      "narration": "التجاوب يبدأ من نقاط التوقّف ببادئة واحدة أمام الصنف. وحين يعتمد المكوّن على عرض أبيه لا على عرض الشاشة، تستخدم استعلامات الحاوية.",
+      "duration": 14.19
+    },
+    {
+      "id": "kinney-tw-p08",
+      "template": "section",
+      "kicker": "الإصدار",
+      "kicker_en": "Version four",
+      "title": "محرّك جديد وإعداد أقل",
+      "title_en": "A new engine, less config",
+      "title_px": 100,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "الإعداد انتقل إلى CSS",
+        "والمحرّك يقرأ الأصناف أسرع",
+        "وألوان oklch في الأساس"
+      ],
+      "reveal_at": "auto",
+      "narration": "في الإصدار الرابع انتقل الإعداد إلى CSS نفسه، وصار المحرّك يقرأ الأصناف أسرع. وتبدأ الألوان من فضاء oklch، فتتقارب الدرجات في السلّم.",
+      "duration": 13.86
+    },
+    {
+      "id": "kinney-tw-p09",
+      "template": "section",
+      "kicker": "الحدود",
+      "kicker_en": "Limits",
+      "title": "ما لا تفعله به",
+      "title_en": "What not to do with it",
+      "title_px": 104,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "لا تكرّر التركيبة نفسها بلا داعٍ",
+        "ولا تخلط أنماطًا مخصّصة بلا سبب",
+        "واستخدم أداة الدمج عند التداخل"
+      ],
+      "reveal_at": "auto",
+      "narration": "لهذه الأدوات حدودها: لا تكرّر التركيبة نفسها في كل ملف، ولا تخلط أنماطًا مخصّصة بلا سبب. وعند تداخل الأصناف استخدم أداة الدمج بدل ترتيب عشوائي.",
+      "duration": 13.03
+    },
+    {
+      "id": "kinney-tw-p10",
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "أدوات تُركَّب، لا تُخترَع",
+      "title_en": "Utilities you compose",
+      "title_px": 100,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "صنف واحد لكل قرار",
+        "وحالات داخل الصنف",
+        "وإيقاع واحد للتخطيط"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن الأدوات تُركَّب لا تُخترَع: صنف واحد لكل قرار، وحالات مكتوبة داخل الصنف، وإيقاع واحد للتخطيط.",
+      "duration": 11.17
+    },
+    {
+      "id": "kinney-tw-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مدخل إلى الاختبارات",
+      "title_en": "Introduction to Testing",
+      "title_px": 96,
+      "byline": "الفصل التالي · مقدمة إلى الاختبارات (Introduction to Testing)",
+      "url": "/book/kinney/testing/index/",
+      "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "narration": "بهذا ينتهي فصل Tailwind. الفصل التالي مدخل إلى الاختبارات، حيث نتحقّق من كل ما بنيناه.",
+      "duration": 9.67
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "هذه دورة Tailwind. الفكرة أن تُكتب الأنماط أدواتٍ صغيرة داخل HTML نفسه، بدل ملف أنماط منفصل يتضخّم مع كل شاشة."
+  ],
+  "provenance": {
+    "page": "content/kinney/tailwind--index.md",
+    "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
+    "narration_source": "Achird reading of the narration text in this spec"
   },
-  {
-   "id": "kinney-tw-p02",
-   "template": "section",
-   "kicker": "الفكرة",
-   "kicker_en": "Utility first",
-   "title": "أنماط صغيرة في المكان",
-   "title_en": "Small utilities, in place",
-   "title_px": 100,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "كل صنف يفعل شيئًا واحدًا",
-    "والتركيب يقع في HTML",
-    "ولا ملف أنماط يتضخّم"
-   ],
-   "reveal_at": "auto",
-   "narration": "الفكرة أن كل صنف يفعل شيئًا واحدًا، والتركيب يحدث في HTML نفسه. فلا ينمو ملف أنماط منفصل، ولا تبحث عن اسم صنف اخترعه غيرك."
-  },
-  {
-   "id": "kinney-tw-p03",
-   "template": "section",
-   "kicker": "المرونة",
-   "kicker_en": "Flexbox",
-   "title": "اتجاه ومحاذاة وتوزيع",
-   "title_en": "Direction, alignment, distribution",
-   "title_px": 96,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "flex يضع العناصر في سطر",
-    "والمحاذاة توزّع المساحة",
-    "والتركيب يتكرّر بلا CSS جديد"
-   ],
-   "reveal_at": "auto",
-   "narration": "مع flex تضع العناصر في سطر، ثم تحدّد الاتجاه والمحاذاة وتوزيع المساحة. وكل تركيبة تكتبها مرة، ثم تعيد استخدامها بصنفين."
-  },
-  {
-   "id": "kinney-tw-p04",
-   "template": "section",
-   "kicker": "الشبكة",
-   "kicker_en": "Grid",
-   "title": "أعمدة تُوصف لا تُحسب",
-   "title_en": "Columns you describe",
-   "title_px": 100,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "grid يعرّف الأعمدة والصفوف",
-    "والإسناد التلقائي يملأ الفراغ",
-    "والفواصل تتبع نفس الإيقاع"
-   ],
-   "reveal_at": "auto",
-   "narration": "الشبكة تعرّف الأعمدة والصفوف، ثم تترك الإسناد التلقائي يملأ الفراغ. وتصبح الفواصل جزءًا من الإيقاع نفسه، لا رقمًا يُكتب في كل عنصر."
-  },
-  {
-   "id": "kinney-tw-p05",
-   "template": "section",
-   "kicker": "الحالات",
-   "kicker_en": "Variants",
-   "title": "حالة العنصر داخل الصنف",
-   "title_en": "State inside the class",
-   "title_px": 100,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "hover و focus بلا ملف إضافي",
-    "وخصائص البيانات تصنع حالات",
-    "group و peer يربطان الأبناء بالآباء"
-   ],
-   "reveal_at": "auto",
-   "narration": "الحالات تُكتب داخل الصنف نفسه: hover و focus، وخصائص البيانات التي تصنع حالات بلا JavaScript. وتربط group و peer الأبناء بآبائهم في السياق."
-  },
-  {
-   "id": "kinney-tw-p06",
-   "template": "section",
-   "kicker": "الداكن",
-   "kicker_en": "Dark mode",
-   "title": "لونان من صنف واحد",
-   "title_en": "Two themes, one class",
-   "title_px": 100,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "dark يقلب الألوان",
-    "ومتغيّرات CSS تحمل القيم",
-    "والتفضيل يأتي من النظام"
-   ],
-   "reveal_at": "auto",
-   "narration": "الوضع الداكن يأتي من الصنف نفسه: dark يقلب الألوان، ومتغيّرات CSS تحمل القيم في مكان واحد. والتفضيل يُقرأ من النظام إن أردت ذلك."
-  },
-  {
-   "id": "kinney-tw-p07",
-   "template": "section",
-   "kicker": "التجاوب",
-   "kicker_en": "Responsive",
-   "title": "نقاط توقّف وحاويات",
-   "title_en": "Breakpoints and containers",
-   "title_px": 100,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "نقاط توقّف ببادئة واحدة",
-    "واستعلامات الحاوية تقيس الأب",
-    "والتخطيط يتغيّر دون نسخة ثانية"
-   ],
-   "reveal_at": "auto",
-   "narration": "التجاوب يبدأ من نقاط التوقّف ببادئة واحدة أمام الصنف. وحين يعتمد المكوّن على عرض أبيه لا على عرض الشاشة، تستخدم استعلامات الحاوية."
-  },
-  {
-   "id": "kinney-tw-p08",
-   "template": "section",
-   "kicker": "الإصدار",
-   "kicker_en": "Version four",
-   "title": "محرّك جديد وإعداد أقل",
-   "title_en": "A new engine, less config",
-   "title_px": 100,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "الإعداد انتقل إلى CSS",
-    "والمحرّك يقرأ الأصناف أسرع",
-    "وألوان oklch في الأساس"
-   ],
-   "reveal_at": "auto",
-   "narration": "في الإصدار الرابع انتقل الإعداد إلى CSS نفسه، وصار المحرّك يقرأ الأصناف أسرع. وتبدأ الألوان من فضاء oklch، فتتقارب الدرجات في السلّم."
-  },
-  {
-   "id": "kinney-tw-p09",
-   "template": "section",
-   "kicker": "الحدود",
-   "kicker_en": "Limits",
-   "title": "ما لا تفعله به",
-   "title_en": "What not to do with it",
-   "title_px": 104,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "لا تكرّر التركيبة نفسها بلا داعٍ",
-    "ولا تخلط أنماطًا مخصّصة بلا سبب",
-    "واستخدم أداة الدمج عند التداخل"
-   ],
-   "reveal_at": "auto",
-   "narration": "لهذه الأدوات حدودها: لا تكرّر التركيبة نفسها في كل ملف، ولا تخلط أنماطًا مخصّصة بلا سبب. وعند تداخل الأصناف استخدم أداة الدمج بدل ترتيب عشوائي."
-  },
-  {
-   "id": "kinney-tw-p10",
-   "template": "takeaway",
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "In summary",
-   "title": "أدوات تُركَّب، لا تُخترَع",
-   "title_en": "Utilities you compose",
-   "title_px": 100,
-   "item_px": 38,
-   "item_pad": 24,
-   "items": [
-    "صنف واحد لكل قرار",
-    "وحالات داخل الصنف",
-    "وإيقاع واحد للتخطيط"
-   ],
-   "reveal_at": "auto",
-   "narration": "الخلاصة أن الأدوات تُركَّب لا تُخترَع: صنف واحد لكل قرار، وحالات مكتوبة داخل الصنف، وإيقاع واحد للتخطيط."
-  },
-  {
-   "id": "kinney-tw-p11",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مدخل إلى الاختبارات",
-   "title_en": "Introduction to Testing",
-   "title_px": 96,
-   "byline": "الفصل التالي · مقدمة إلى الاختبارات (Introduction to Testing)",
-   "url": "/book/kinney/testing/index/",
-   "note": "Tailwind CSS — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto",
-   "narration": "بهذا ينتهي فصل Tailwind. الفصل التالي مدخل إلى الاختبارات، حيث نتحقّق من كل ما بنيناه."
+  "version": 1,
+  "poster": {
+    "scene": 0,
+    "at": 2.962
   }
- ],
- "provenance": {
-  "page": "content/kinney/tailwind--index.md",
-  "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
-  "narration_source": "Achird reading of the narration text in this spec"
- },
- "version": 1,
- "poster": {
-  "scene": 0,
-  "at": 2.962
- }
 }

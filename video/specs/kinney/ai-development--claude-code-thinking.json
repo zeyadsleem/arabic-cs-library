@@ -1,161 +1,169 @@
 {
- "id": "kinney/ai-development--claude-code-thinking",
- "book": "kinney",
- "title": "Encouraging Thinking (تشجيع التفكير)",
- "head_left": "AI Development Setup (تهيئة البيئة)",
- "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "version": 1,
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/kinney/ai-development--claude-code-thinking.md",
-  "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
-  "head": "head_left and head_right are the chapter video's own, copied from video/specs/kinney/ai-development-setup.json.",
-  "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
-  "media_gate": "Code-card narration is written long enough for the 15 s floor.",
-  "closing": "points at the next section in the chapter's manifest order, named by its own title."
- },
- "scenes": [
-  {
-   "id": "kinney-ccth-p01",
-   "template": "title",
-   "title_px": 72,
-   "eyebrow": "تشجيع التفكير",
-   "eyebrow_en": "Encouraging thinking",
-   "title": "استدلال يؤثر في الإجراء التالي",
-   "title_en": "Reasoning that changes the next step",
-   "byline": "Steve Kinney · الدورة الثانية في هذا الكتاب",
-   "lede": "الهدف ليس أن يفكّر Claude Code أعمق بشكل مجرّد، بل أن يُظهر الاستدلال الذي يؤثر في الإجراء التالي.",
-   "stats": [
+  "id": "kinney/ai-development--claude-code-thinking",
+  "book": "kinney",
+  "title": "Encouraging Thinking (تشجيع التفكير)",
+  "head_left": "AI Development Setup (تهيئة البيئة)",
+  "head_right": "Lecture 2 of 16 (المحاضرة 2 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "version": 1,
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/kinney/ai-development--claude-code-thinking.md",
+    "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
+    "head": "head_left and head_right are the chapter video's own, copied from video/specs/kinney/ai-development-setup.json.",
+    "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
+    "media_gate": "Code-card narration is written long enough for the 15 s floor.",
+    "closing": "points at the next section in the chapter's manifest order, named by its own title."
+  },
+  "scenes": [
     {
-     "value": "4",
-     "label": "ضوابط للتفكير"
+      "id": "kinney-ccth-p01",
+      "template": "title",
+      "title_px": 72,
+      "eyebrow": "تشجيع التفكير",
+      "eyebrow_en": "Encouraging thinking",
+      "title": "استدلال يؤثر في الإجراء التالي",
+      "title_en": "Reasoning that changes the next step",
+      "byline": "Steve Kinney · الدورة الثانية في هذا الكتاب",
+      "lede": "الهدف ليس أن يفكّر Claude Code أعمق بشكل مجرّد، بل أن يُظهر الاستدلال الذي يؤثر في الإجراء التالي.",
+      "stats": [
+        {
+          "value": "4",
+          "label": "ضوابط للتفكير"
+        },
+        {
+          "value": "2",
+          "label": "مساران للمقارنة"
+        },
+        {
+          "value": "1",
+          "label": "أمر تحقق يثبت الاختيار"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "الهدف ليس أن يفكّر Claude Code أعمق بشكل مجرّد، بل أن يُظهر الاستدلال الذي يؤثر في الإجراء التالي.",
+      "duration": 10.97
     },
     {
-     "value": "2",
-     "label": "مساران للمقارنة"
+      "id": "kinney-ccth-p02",
+      "template": "section",
+      "title_px": 88,
+      "kicker": "القرار",
+      "kicker_en": "The decision",
+      "title": "الخطة للقرارات الحقيقية",
+      "title_en": "Plan mode for real decisions",
+      "code": "Plan the smallest change that adds\naccount-level rate limits.\nCompare middleware and service-layer\nimplementations. Name the files each\npath would touch. Do not edit files.",
+      "code_caption": "طلب يدفع القرار إلى العلن",
+      "reveal_at": "auto",
+      "narration": "حين يكون للمهمة عدة تصاميم معقولة، ابدأ في وضع الخطة. وهذا الطلب يدفع القرار إلى العلن قبل بدء التعديلات: أصغر تغيير يضيف حدود معدّل على مستوى الحساب، ومقارنة بين تنفيذ في الوسيط وآخر في طبقة الخدمة، وتسمية الملفات التي يلمسها كل مسار، بلا تعديل.",
+      "duration": 25.71
     },
     {
-     "value": "1",
-     "label": "أمر تحقق يثبت الاختيار"
+      "id": "kinney-ccth-p03",
+      "template": "section",
+      "title_px": 94,
+      "kicker": "الجهد",
+      "kicker_en": "Effort",
+      "title": "ضوابط الجهد",
+      "title_en": "Effort controls",
+      "items": [
+        "ارفع الجهد للمعمارية والأمان والترحيل والمراجعة",
+        "واخفضه للتعديلات الروتينية",
+        "فالكمون هناك أهم من التحليل العميق"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويدعم Claude Code ضوابط جهد مثل الأمر /effort. ارفع الجهد حين تكون كلفة الاستدلال عالية: المعمارية، أو الأمان، أو تخطيط الترحيل، أو المراجعة. واخفضه للتعديلات الروتينية حيث يكون الكمون أهم من التحليل العميق.",
+      "duration": 22.48
+    },
+    {
+      "id": "kinney-ccth-p04",
+      "template": "section",
+      "title_px": 94,
+      "kicker": "السياق",
+      "kicker_en": "Context",
+      "title": "الجهد ليس بديلًا عن السياق",
+      "title_en": "Effort is not a substitute for context",
+      "items": [
+        "النموذج عالي الجهد",
+        "مع الملفات الخاطئة",
+        "يحلّ المشكلة الخاطئة رغم ذلك"
+      ],
+      "reveal_at": "auto",
+      "narration": "والجهد ليس بديلًا عن السياق. فالنموذج عالي الجهد مع الملفات الخاطئة سيحلّ المشكلة الخاطئة رغم ذلك، وكل ما زاد من جهدك أنت في اختيار الملفات هو ما يغيّر النتيجة.",
+      "duration": 18.95
+    },
+    {
+      "id": "kinney-ccth-p05",
+      "template": "section",
+      "title_px": 88,
+      "kicker": "التخطيط",
+      "kicker_en": "Planning",
+      "title": "تخطيط Opus عن قصد",
+      "title_en": "Opus planning on purpose",
+      "code": "Use opusplan. Produce the plan first\nand wait for approval before editing.",
+      "code_caption": "خطة أولًا، ثم انتظار الموافقة",
+      "reveal_at": "auto",
+      "narration": "ويستخدم الاسم المستعار opusplan نموذج Opus للتخطيط و Sonnet للتنفيذ، وهو إعداد افتراضي مفيد للتغييرات الأكبر لأنه يصرف الاستدلال المكلف حيث يهمّ أكثر. وراجع الخطة قبل التنفيذ: استخدم opusplan، وأنتج الخطة أولًا، وانتظر الموافقة قبل التعديل.",
+      "duration": 27.19
+    },
+    {
+      "id": "kinney-ccth-p06",
+      "template": "section",
+      "title_px": 94,
+      "kicker": "الأسئلة",
+      "kicker_en": "The questions",
+      "title": "أسئلة مقايضة أفضل",
+      "title_en": "Better tradeoff questions",
+      "items": [
+        "ضعيف: فكّر بتمعّن وحسّن هذا",
+        "أفضل: اذكر أصغر مسارين وفشل كل منهما",
+        "والأمر الذي يثبت أن المسار المختار يعمل"
+      ],
+      "reveal_at": "auto",
+      "narration": "والفرق يظهر في السؤال. فكّر بتمعّن وحسّن هذا طلب ضعيف، وأفضله أن تطلب أصغر مسارين للتنفيذ وأوجه الفشل في كل منهما وأمر التحقق الذي يثبت أن المسار المختار يعمل. الطلب الثاني يمنح التفكير مهمة.",
+      "duration": 19.91
+    },
+    {
+      "id": "kinney-ccth-p07",
+      "template": "takeaway",
+      "title_px": 92,
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In short",
+      "title": "ثلاثة أسطر",
+      "title_en": "Three lines",
+      "items": [
+        "ابدأ بوضع الخطة حين للمهمة أكثر من تصميم معقول",
+        "وارفع الجهد للمعمارية والأمان والترحيل لا للتعديلات الروتينية",
+        "واطلب أصغر مسارين وفشل كل منهما وأمر التحقق"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة ثلاثة أسطر: ابدأ بوضع الخطة حين للمهمة أكثر من تصميم معقول، وارفع الجهد للمعمارية والأمان والترحيل لا للتعديلات الروتينية، واطلب أصغر مسارين وفشل كل منهما وأمر التحقق.",
+      "duration": 17.82
+    },
+    {
+      "id": "kinney-ccth-p08",
+      "template": "closing",
+      "title_px": 72,
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التطوير الموجَّه بالاختبارات",
+      "title_en": "Test-Driven Development",
+      "byline": "القسم التالي · التطوير الموجَّه بالاختبارات",
+      "url": "/book/kinney/ai-development/test-driven-development-with-claude/",
+      "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: التطوير الموجَّه بالاختبارات.",
+      "duration": 10.78
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "الهدف ليس أن يفكّر Claude Code أعمق بشكل مجرّد، بل أن يُظهر الاستدلال الذي يؤثر في الإجراء التالي."
-  },
-  {
-   "id": "kinney-ccth-p02",
-   "template": "section",
-   "title_px": 88,
-   "kicker": "القرار",
-   "kicker_en": "The decision",
-   "title": "الخطة للقرارات الحقيقية",
-   "title_en": "Plan mode for real decisions",
-   "code": "Plan the smallest change that adds\naccount-level rate limits.\nCompare middleware and service-layer\nimplementations. Name the files each\npath would touch. Do not edit files.",
-   "code_caption": "طلب يدفع القرار إلى العلن",
-   "reveal_at": "auto",
-   "narration": "حين يكون للمهمة عدة تصاميم معقولة، ابدأ في وضع الخطة. وهذا الطلب يدفع القرار إلى العلن قبل بدء التعديلات: أصغر تغيير يضيف حدود معدّل على مستوى الحساب، ومقارنة بين تنفيذ في الوسيط وآخر في طبقة الخدمة، وتسمية الملفات التي يلمسها كل مسار، بلا تعديل."
-  },
-  {
-   "id": "kinney-ccth-p03",
-   "template": "section",
-   "title_px": 94,
-   "kicker": "الجهد",
-   "kicker_en": "Effort",
-   "title": "ضوابط الجهد",
-   "title_en": "Effort controls",
-   "items": [
-    "ارفع الجهد للمعمارية والأمان والترحيل والمراجعة",
-    "واخفضه للتعديلات الروتينية",
-    "فالكمون هناك أهم من التحليل العميق"
-   ],
-   "reveal_at": "auto",
-   "narration": "ويدعم Claude Code ضوابط جهد مثل الأمر /effort. ارفع الجهد حين تكون كلفة الاستدلال عالية: المعمارية، أو الأمان، أو تخطيط الترحيل، أو المراجعة. واخفضه للتعديلات الروتينية حيث يكون الكمون أهم من التحليل العميق."
-  },
-  {
-   "id": "kinney-ccth-p04",
-   "template": "section",
-   "title_px": 94,
-   "kicker": "السياق",
-   "kicker_en": "Context",
-   "title": "الجهد ليس بديلًا عن السياق",
-   "title_en": "Effort is not a substitute for context",
-   "items": [
-    "النموذج عالي الجهد",
-    "مع الملفات الخاطئة",
-    "يحلّ المشكلة الخاطئة رغم ذلك"
-   ],
-   "reveal_at": "auto",
-   "narration": "والجهد ليس بديلًا عن السياق. فالنموذج عالي الجهد مع الملفات الخاطئة سيحلّ المشكلة الخاطئة رغم ذلك، وكل ما زاد من جهدك أنت في اختيار الملفات هو ما يغيّر النتيجة."
-  },
-  {
-   "id": "kinney-ccth-p05",
-   "template": "section",
-   "title_px": 88,
-   "kicker": "التخطيط",
-   "kicker_en": "Planning",
-   "title": "تخطيط Opus عن قصد",
-   "title_en": "Opus planning on purpose",
-   "code": "Use opusplan. Produce the plan first\nand wait for approval before editing.",
-   "code_caption": "خطة أولًا، ثم انتظار الموافقة",
-   "reveal_at": "auto",
-   "narration": "ويستخدم الاسم المستعار opusplan نموذج Opus للتخطيط و Sonnet للتنفيذ، وهو إعداد افتراضي مفيد للتغييرات الأكبر لأنه يصرف الاستدلال المكلف حيث يهمّ أكثر. وراجع الخطة قبل التنفيذ: استخدم opusplan، وأنتج الخطة أولًا، وانتظر الموافقة قبل التعديل."
-  },
-  {
-   "id": "kinney-ccth-p06",
-   "template": "section",
-   "title_px": 94,
-   "kicker": "الأسئلة",
-   "kicker_en": "The questions",
-   "title": "أسئلة مقايضة أفضل",
-   "title_en": "Better tradeoff questions",
-   "items": [
-    "ضعيف: فكّر بتمعّن وحسّن هذا",
-    "أفضل: اذكر أصغر مسارين وفشل كل منهما",
-    "والأمر الذي يثبت أن المسار المختار يعمل"
-   ],
-   "reveal_at": "auto",
-   "narration": "والفرق يظهر في السؤال. فكّر بتمعّن وحسّن هذا طلب ضعيف، وأفضله أن تطلب أصغر مسارين للتنفيذ وأوجه الفشل في كل منهما وأمر التحقق الذي يثبت أن المسار المختار يعمل. الطلب الثاني يمنح التفكير مهمة."
-  },
-  {
-   "id": "kinney-ccth-p07",
-   "template": "takeaway",
-   "title_px": 92,
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "In short",
-   "title": "ثلاثة أسطر",
-   "title_en": "Three lines",
-   "items": [
-    "ابدأ بوضع الخطة حين للمهمة أكثر من تصميم معقول",
-    "وارفع الجهد للمعمارية والأمان والترحيل لا للتعديلات الروتينية",
-    "واطلب أصغر مسارين وفشل كل منهما وأمر التحقق"
-   ],
-   "reveal_at": "auto",
-   "narration": "الخلاصة ثلاثة أسطر: ابدأ بوضع الخطة حين للمهمة أكثر من تصميم معقول، وارفع الجهد للمعمارية والأمان والترحيل لا للتعديلات الروتينية، واطلب أصغر مسارين وفشل كل منهما وأمر التحقق."
-  },
-  {
-   "id": "kinney-ccth-p08",
-   "template": "closing",
-   "title_px": 72,
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "التطوير الموجَّه بالاختبارات",
-   "title_en": "Test-Driven Development",
-   "byline": "القسم التالي · التطوير الموجَّه بالاختبارات",
-   "url": "/book/kinney/ai-development/test-driven-development-with-claude/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto",
-   "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: التطوير الموجَّه بالاختبارات."
-  }
- ]
+  ]
 }

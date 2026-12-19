@@ -1,197 +1,206 @@
 {
- "id": "kinney/react-typescript--index",
- "book": "kinney",
- "title": "React with TypeScript (React مع TypeScript)",
- "head_left": "React مع TypeScript (أنواع تحمي المكوّنات)",
- "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 3.902
- },
- "provenance": {
-  "page": "content/kinney/react-typescript--index.md",
-  "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
-  "narration_source": "Achird reading of the narration text in this spec",
-  "closing_byline": "The closing card names its destination by the label that page prints under its own video, not by that page's heading, and carries the label word for word: الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم. Read from the book's label table in video/specs/kinney/README.md, 2026-12-14. The byline previously read a bare 'الفصل التالي في هذا الكتاب', with no name at all.",
-  "title_byline": "The opening card carries a teaser headline, so nothing on it named the video: the eyebrow names the form and the byline named only the author and the ordinal. The byline now also names the subject, taken from the label الفيديو العاشر · React مع TypeScript, which is what the video teaches and what its lede describes. Headline and lede unchanged. Ordered 14 Dec; before: 'Steve Kinney · الدورة العاشرة في هذا الكتاب'."
- },
- "version": 1,
- "scenes": [
-  {
-   "id": "kinney-rt-p01",
-   "template": "title",
-   "eyebrow": "ملاحظات الورشة",
-   "eyebrow_en": "Workshop notes",
-   "title": "الأنواع تمسك الخطأ مبكرًا",
-   "title_en": "Types catch the error early",
-   "title_px": 92,
-   "byline": "Steve Kinney · الدورة العاشرة · React مع TypeScript",
-   "lede": "من تهيئة المشروع إلى أنواع تحمي مكوّناتك.",
-   "stats": [
+  "id": "kinney/react-typescript--index",
+  "book": "kinney",
+  "title": "React with TypeScript (React مع TypeScript)",
+  "head_left": "React مع TypeScript (أنواع تحمي المكوّنات)",
+  "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.902
+  },
+  "provenance": {
+    "page": "content/kinney/react-typescript--index.md",
+    "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
+    "narration_source": "Achird reading of the narration text in this spec",
+    "closing_byline": "The closing card names its destination by the label that page prints under its own video, not by that page's heading, and carries the label word for word: الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم. Read from the book's label table in video/specs/kinney/README.md, 2026-12-14. The byline previously read a bare 'الفصل التالي في هذا الكتاب', with no name at all.",
+    "title_byline": "The opening card carries a teaser headline, so nothing on it named the video: the eyebrow names the form and the byline named only the author and the ordinal. The byline now also names the subject, taken from the label الفيديو العاشر · React مع TypeScript, which is what the video teaches and what its lede describes. Headline and lede unchanged. Ordered 14 Dec; before: 'Steve Kinney · الدورة العاشرة في هذا الكتاب'."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "6",
-     "label": "فوائد أساسية"
+      "id": "kinney-rt-p01",
+      "template": "title",
+      "eyebrow": "ملاحظات الورشة",
+      "eyebrow_en": "Workshop notes",
+      "title": "الأنواع تمسك الخطأ مبكرًا",
+      "title_en": "Types catch the error early",
+      "title_px": 92,
+      "byline": "Steve Kinney · الدورة العاشرة · React مع TypeScript",
+      "lede": "من تهيئة المشروع إلى أنواع تحمي مكوّناتك.",
+      "stats": [
+        {
+          "value": "6",
+          "label": "فوائد أساسية"
+        },
+        {
+          "value": "90",
+          "label": "صفحة في هذا الفصل"
+        },
+        {
+          "value": "3",
+          "label": "ملاحق للتعمّق"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذه ملاحظات ورشة عن React مع TypeScript، من التهيئة إلى الأنواع. الفكرة كلها أن الخطأ يظهر قبل التشغيل.",
+      "duration": 7.49
     },
     {
-     "value": "90",
-     "label": "صفحة في هذا الفصل"
+      "id": "kinney-rt-p02",
+      "template": "section",
+      "kicker": "قبل البدء",
+      "kicker_en": "Before you start",
+      "title": "ورشة على مستودع تمارين",
+      "title_en": "A workshop with a lab repo",
+      "title_px": 90,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "مستودع تمارين مخصّص للورشة",
+        "قفزات إلى ساحة الأنواع التجريبية",
+        "شيفرة تعمل معك أثناء الشرح"
+      ],
+      "reveal_at": "auto",
+      "narration": "الورشة تدور حول مستودع تمارين جاهز، وساحة لتجربة الأنواع. كل ما تحتاجه للمتابعة على الصفحة الأولى.",
+      "duration": 8.47
     },
     {
-     "value": "3",
-     "label": "ملاحق للتعمّق"
+      "id": "kinney-rt-p03",
+      "template": "section",
+      "kicker": "الفائدة الأولى",
+      "kicker_en": "First benefit",
+      "title": "ثقة أكبر في كل مكوّن",
+      "title_en": "More confidence in every component",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "بناء تطبيقات React بثقة",
+        "أخطاء التشغيل تظهر وقت التجميع",
+        "مكوّنات قابلة لإعادة الاستخدام"
+      ],
+      "reveal_at": "auto",
+      "narration": "أول ما تعد به الورشة تطبيقات React تُبنى بثقة وأخطاء مبكرة. ثم مكتبة مكوّنات مكتوبة بأنواع صحيحة.",
+      "duration": 8.54
+    },
+    {
+      "id": "kinney-rt-p04",
+      "template": "section",
+      "kicker": "ما يعود عليك",
+      "kicker_en": "What you get",
+      "title": "أنواع تسير معك إلى الإنتاج",
+      "title_en": "Types that reach production",
+      "title_px": 86,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "عمل سلس مع ميزات React 19",
+        "بيئة تطوير مهيّأة للأداء",
+        "شيفرة تتحمّل نمو الفريق"
+      ],
+      "reveal_at": "auto",
+      "narration": "ومن الفوائد العمل مع ميزات React 19، وبيئة تطوير مهيّأة. والأهم شيفرة تبقى قابلة للصيانة مع نمو الفريق.",
+      "duration": 9.46
+    },
+    {
+      "id": "kinney-rt-p05",
+      "template": "section",
+      "kicker": "النصف الأول",
+      "kicker_en": "First half",
+      "title": "من التهيئة إلى الفحص",
+      "title_en": "From setup to linting",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "تهيئة المشروع وملف الإعدادات",
+        "خيارات الصرامة وحلّ المسارات",
+        "ضبط الفحص الساكن والتنسيق"
+      ],
+      "reveal_at": "auto",
+      "narration": "الفصل يبدأ بالتهيئة وملف الإعدادات، ثم الصرامة وحلّ المسارات. وبعد الفحص الساكن يأتي الجزء الأكبر: الأنواع.",
+      "duration": 9.59
+    },
+    {
+      "id": "kinney-rt-p06",
+      "template": "section",
+      "kicker": "النصف الثاني",
+      "kicker_en": "Second half",
+      "title": "الأنواع في قلب الفصل",
+      "title_en": "Types at the center",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "تضييق الأنواع وتحليل التدفّق",
+        "استنتاج الأنواع وحِيَل متقدّمة",
+        "أنواع الأدوات والقوالب النصّية"
+      ],
+      "reveal_at": "auto",
+      "narration": "ثم يمضي إلى تضييق الأنواع واستنتاجها داخل المكوّنات. وأنواع الأدوات والقوالب النصّية تأتي في النهاية.",
+      "duration": 8.11
+    },
+    {
+      "id": "kinney-rt-p07",
+      "template": "section",
+      "kicker": "ملاحق للتعمّق",
+      "kicker_en": "Go deeper",
+      "title": "ثلاثة ملاحق خارج الورشة",
+      "title_en": "Three appendix reads",
+      "title_px": 88,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "أساسيات نظام الأنواع",
+        "البرمجة على مستوى الأنواع",
+        "الأداء في المستودعات الكبيرة"
+      ],
+      "reveal_at": "auto",
+      "narration": "ثلاثة ملاحق تقودك أعمق: أساسيات نظام الأنواع، ثم البرمجة عليه. والثالث عن الأداء في المستودعات الكبيرة.",
+      "duration": 8.73
+    },
+    {
+      "id": "kinney-rt-p08",
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "ما تحمله معك",
+      "title_en": "What you take away",
+      "title_px": 104,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "أنواع تلتقط الخطأ مبكرًا",
+        "مكوّنات يشرح نوعها استخدامها",
+        "إعدادات تفهمها لا تنسخها"
+      ],
+      "reveal_at": "auto",
+      "narration": "تخرج بأنواع تلتقط الخطأ قبل أن يصل إلى المستخدم. وإعدادات تفهم سببها بدل أن تنسخها.",
+      "duration": 8.07
+    },
+    {
+      "id": "kinney-rt-p09",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "وكلاء يختبرون أنفسهم",
+      "title_en": "Self-Testing AI Agents",
+      "title_px": 84,
+      "byline": "الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم",
+      "url": "/book/kinney/self-testing-ai-agents/index/",
+      "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "narration": "بهذا ينتهي فصل React مع TypeScript. الفصل التالي عن وكلاء ذكاء اصطناعي يختبرون عملهم بأنفسهم.",
+      "duration": 8.27
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "هذه ملاحظات ورشة عن React مع TypeScript، من التهيئة إلى الأنواع. الفكرة كلها أن الخطأ يظهر قبل التشغيل."
-  },
-  {
-   "id": "kinney-rt-p02",
-   "template": "section",
-   "kicker": "قبل البدء",
-   "kicker_en": "Before you start",
-   "title": "ورشة على مستودع تمارين",
-   "title_en": "A workshop with a lab repo",
-   "title_px": 90,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "مستودع تمارين مخصّص للورشة",
-    "قفزات إلى ساحة الأنواع التجريبية",
-    "شيفرة تعمل معك أثناء الشرح"
-   ],
-   "reveal_at": "auto",
-   "narration": "الورشة تدور حول مستودع تمارين جاهز، وساحة لتجربة الأنواع. كل ما تحتاجه للمتابعة على الصفحة الأولى."
-  },
-  {
-   "id": "kinney-rt-p03",
-   "template": "section",
-   "kicker": "الفائدة الأولى",
-   "kicker_en": "First benefit",
-   "title": "ثقة أكبر في كل مكوّن",
-   "title_en": "More confidence in every component",
-   "title_px": 88,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "بناء تطبيقات React بثقة",
-    "أخطاء التشغيل تظهر وقت التجميع",
-    "مكوّنات قابلة لإعادة الاستخدام"
-   ],
-   "reveal_at": "auto",
-   "narration": "أول ما تعد به الورشة تطبيقات React تُبنى بثقة وأخطاء مبكرة. ثم مكتبة مكوّنات مكتوبة بأنواع صحيحة."
-  },
-  {
-   "id": "kinney-rt-p04",
-   "template": "section",
-   "kicker": "ما يعود عليك",
-   "kicker_en": "What you get",
-   "title": "أنواع تسير معك إلى الإنتاج",
-   "title_en": "Types that reach production",
-   "title_px": 86,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "عمل سلس مع ميزات React 19",
-    "بيئة تطوير مهيّأة للأداء",
-    "شيفرة تتحمّل نمو الفريق"
-   ],
-   "reveal_at": "auto",
-   "narration": "ومن الفوائد العمل مع ميزات React 19، وبيئة تطوير مهيّأة. والأهم شيفرة تبقى قابلة للصيانة مع نمو الفريق."
-  },
-  {
-   "id": "kinney-rt-p05",
-   "template": "section",
-   "kicker": "النصف الأول",
-   "kicker_en": "First half",
-   "title": "من التهيئة إلى الفحص",
-   "title_en": "From setup to linting",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "تهيئة المشروع وملف الإعدادات",
-    "خيارات الصرامة وحلّ المسارات",
-    "ضبط الفحص الساكن والتنسيق"
-   ],
-   "reveal_at": "auto",
-   "narration": "الفصل يبدأ بالتهيئة وملف الإعدادات، ثم الصرامة وحلّ المسارات. وبعد الفحص الساكن يأتي الجزء الأكبر: الأنواع."
-  },
-  {
-   "id": "kinney-rt-p06",
-   "template": "section",
-   "kicker": "النصف الثاني",
-   "kicker_en": "Second half",
-   "title": "الأنواع في قلب الفصل",
-   "title_en": "Types at the center",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "تضييق الأنواع وتحليل التدفّق",
-    "استنتاج الأنواع وحِيَل متقدّمة",
-    "أنواع الأدوات والقوالب النصّية"
-   ],
-   "reveal_at": "auto",
-   "narration": "ثم يمضي إلى تضييق الأنواع واستنتاجها داخل المكوّنات. وأنواع الأدوات والقوالب النصّية تأتي في النهاية."
-  },
-  {
-   "id": "kinney-rt-p07",
-   "template": "section",
-   "kicker": "ملاحق للتعمّق",
-   "kicker_en": "Go deeper",
-   "title": "ثلاثة ملاحق خارج الورشة",
-   "title_en": "Three appendix reads",
-   "title_px": 88,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "أساسيات نظام الأنواع",
-    "البرمجة على مستوى الأنواع",
-    "الأداء في المستودعات الكبيرة"
-   ],
-   "reveal_at": "auto",
-   "narration": "ثلاثة ملاحق تقودك أعمق: أساسيات نظام الأنواع، ثم البرمجة عليه. والثالث عن الأداء في المستودعات الكبيرة."
-  },
-  {
-   "id": "kinney-rt-p08",
-   "template": "takeaway",
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "In summary",
-   "title": "ما تحمله معك",
-   "title_en": "What you take away",
-   "title_px": 104,
-   "item_px": 38,
-   "item_pad": 24,
-   "items": [
-    "أنواع تلتقط الخطأ مبكرًا",
-    "مكوّنات يشرح نوعها استخدامها",
-    "إعدادات تفهمها لا تنسخها"
-   ],
-   "reveal_at": "auto",
-   "narration": "تخرج بأنواع تلتقط الخطأ قبل أن يصل إلى المستخدم. وإعدادات تفهم سببها بدل أن تنسخها."
-  },
-  {
-   "id": "kinney-rt-p09",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "وكلاء يختبرون أنفسهم",
-   "title_en": "Self-Testing AI Agents",
-   "title_px": 84,
-   "byline": "الفيديو الحادي عشر · وكلاء ذكاء اصطناعي يختبرون أنفسهم",
-   "url": "/book/kinney/self-testing-ai-agents/index/",
-   "note": "React with TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto",
-   "narration": "بهذا ينتهي فصل React مع TypeScript. الفصل التالي عن وكلاء ذكاء اصطناعي يختبرون عملهم بأنفسهم."
-  }
- ]
+  ]
 }

@@ -1,232 +1,243 @@
 {
- "id": "kinney/testing--index",
- "book": "kinney",
- "title": "Introduction to Testing (مقدمة إلى الاختبارات)",
- "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
- "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "scenes": [
-  {
-   "id": "kinney-testing-p01",
-   "template": "title",
-   "eyebrow": "دورة الاختبارات",
-   "eyebrow_en": "Testing",
-   "title": "مقدمة إلى الاختبارات",
-   "title_en": "Introduction to Testing",
-   "title_px": 100,
-   "byline": "Steve Kinney · الدورة الرابعة عشرة في هذا الكتاب",
-   "lede": "ثقة أكبر بأن التطبيق يعمل كما تتوقّع، قبل أن يكتشف المستخدم غيره.",
-   "stats": [
+  "id": "kinney/testing--index",
+  "book": "kinney",
+  "title": "Introduction to Testing (مقدمة إلى الاختبارات)",
+  "head_left": "Introduction to Testing (مقدمة إلى الاختبارات)",
+  "head_right": "Lecture 14 of 16 (المحاضرة 14 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "scenes": [
     {
-     "value": "81",
-     "label": "قسمًا في الدورة"
+      "id": "kinney-testing-p01",
+      "template": "title",
+      "eyebrow": "دورة الاختبارات",
+      "eyebrow_en": "Testing",
+      "title": "مقدمة إلى الاختبارات",
+      "title_en": "Introduction to Testing",
+      "title_px": 100,
+      "byline": "Steve Kinney · الدورة الرابعة عشرة في هذا الكتاب",
+      "lede": "ثقة أكبر بأن التطبيق يعمل كما تتوقّع، قبل أن يكتشف المستخدم غيره.",
+      "stats": [
+        {
+          "value": "81",
+          "label": "قسمًا في الدورة"
+        },
+        {
+          "value": "3",
+          "label": "أنواع من الاختبارات"
+        },
+        {
+          "value": "3",
+          "label": "أدوات مستخدمة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذه دورة مقدمة إلى الاختبارات. الفكرة أن تكسب ثقة بأن تطبيقك يعمل كما تتوقّع، قبل أن يكتشف المستخدم ما لم تتوقّعه.",
+      "duration": 13.83
     },
     {
-     "value": "3",
-     "label": "أنواع من الاختبارات"
+      "id": "kinney-testing-p02",
+      "template": "section",
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "title": "ثقة لا حدس",
+      "title_en": "Confidence, not guesswork",
+      "title_px": 104,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "الاختبار يثبت السلوك المتوقّع",
+        "ويحمي ما كان سليمًا من التغيير",
+        "ويدفعك إلى شيفرة قابلة للاختبار"
+      ],
+      "reveal_at": "auto",
+      "narration": "الاختبار يزيد ثقتك بأن التطبيق سيعمل كما تتوقّع، ويحمي التغيير اللاحق من أن يكسر ما كان سليمًا. والأهم أنه يدفعك إلى شيفرة قابلة للاختبار.",
+      "duration": 15.1
     },
     {
-     "value": "3",
-     "label": "أدوات مستخدمة"
+      "id": "kinney-testing-p03",
+      "template": "section",
+      "kicker": "الأنواع",
+      "kicker_en": "Types",
+      "title": "ثلاث طبقات لكل سؤال",
+      "title_en": "Three layers for three questions",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "اختبار وحدة لمنطق صغير",
+        "واختبار تكامل للحدود بين الأجزاء",
+        "واختبار من طرف إلى طرف للمسار كاملًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "الاختبارات ثلاث طبقات: وحدة لمنطق صغير، وتكامل للحدود بين الأجزاء، ومن طرف إلى طرف للمسار كاملًا. وكل طبقة تجيب سؤالًا مختلفًا عن الأخرى.",
+      "duration": 16.59
+    },
+    {
+      "id": "kinney-testing-p04",
+      "template": "section",
+      "kicker": "البنية",
+      "kicker_en": "Structure",
+      "title": "اختبار واحد يقرأ كجملة",
+      "title_en": "A test that reads like a sentence",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "تهيئة ثم فعل ثم تحقّق",
+        "واسم يصف السلوك لا الدالة",
+        "وتوقّع واحد واضح"
+      ],
+      "reveal_at": "auto",
+      "narration": "الاختبار الجيد يُقرأ كجملة: تهيئة ثم فعل ثم تحقّق. واسمه يصف السلوك لا اسم الدالة، وتوقّعه واحد واضح.",
+      "duration": 12.85
+    },
+    {
+      "id": "kinney-testing-p05",
+      "template": "section",
+      "kicker": "الأدوات",
+      "kicker_en": "Tools",
+      "title": "مشغّل ومكتبة تحقّق",
+      "title_en": "A runner and an assertion library",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "المشغّل ينفّذ ويصنّف النتائج",
+        "والمكتبة تعبّر عن التوقّع",
+        "والواجهة تُختبر كما يراها المستخدم"
+      ],
+      "reveal_at": "auto",
+      "narration": "الأدوات قسمان: مشغّل ينفّذ الاختبارات ويصنّف نتائجها، ومكتبة تحقّق تعبّر عن التوقّع. ولواجهة المستخدم مكتبة تبحث عمّا يراه المستخدم لا عمّا في الشيفرة.",
+      "duration": 18.97
+    },
+    {
+      "id": "kinney-testing-p06",
+      "template": "section",
+      "kicker": "المحاكاة",
+      "kicker_en": "Test doubles",
+      "title": "اعزل ما لا تملكه",
+      "title_en": "Isolate what you do not own",
+      "title_px": 100,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "بديل للشبكة أو الوقت",
+        "وتحكّم فيما يعود من الحدود",
+        "وحذار من محاكاة كل شيء"
+      ],
+      "reveal_at": "auto",
+      "narration": "المحاكاة تعزل ما لا تملكه: الشبكة أو الوقت أو خدمة خارجية. فتحكّم بما يعود من الحدود، بشرط ألّا تحاكي كل شيء حتى لا تختبر بديلك.",
+      "duration": 15.75
+    },
+    {
+      "id": "kinney-testing-p07",
+      "template": "section",
+      "kicker": "الحدود",
+      "kicker_en": "Boundaries",
+      "title": "شبكة ووقت تحت السيطرة",
+      "title_en": "Network and time under control",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "طلب شبكة مُحاكى يعود بما تريد",
+        "وساعة ثابتة تُوقف التذبذب",
+        "وتخزين محلي يُهيّأ لكل اختبار"
+      ],
+      "reveal_at": "auto",
+      "narration": "أكثر ما يجعل الاختبار متذبذبًا هو الشبكة والوقت: طلب مُحاكى يعود بما تريد، وساعة ثابتة، وتخزين محلي يُهيّأ لكل اختبار.",
+      "duration": 13.42
+    },
+    {
+      "id": "kinney-testing-p08",
+      "template": "section",
+      "kicker": "الواجهة",
+      "kicker_en": "The interface",
+      "title": "اختبر ما يراه المستخدم",
+      "title_en": "Test what the user sees",
+      "title_px": 100,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "ابحث بالنص لا بالمحدّد",
+        "وحاكِ نقر المستخدم",
+        "وانتظر النتيجة لا مؤقّتًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "في الواجهة ابحث عمّا يراه المستخدم: النص والدور، لا اسم الصنف. وحاكِ نقر المستخدم، وانتظر النتيجة نفسها بدل مؤقّت عشوائي.",
+      "duration": 12.36
+    },
+    {
+      "id": "kinney-testing-p09",
+      "template": "section",
+      "kicker": "الحدود",
+      "kicker_en": "Limits",
+      "title": "التغطية ليست الهدف",
+      "title_en": "Coverage is not the goal",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "التغطية تقيس ما نُفِّذ لا ما تحقّق",
+        "والمسار غير السعيد يستحق اختبارًا",
+        "والتطوير المدفوع بالاختبارات أسلوب"
+      ],
+      "reveal_at": "auto",
+      "narration": "التغطية تقيس ما نُفِّذ لا ما تحقّق، فلا تجعلها هدفًا. والمسار غير السعيد يستحق اختبارًا، والتطوير المدفوع بالاختبارات أسلوب لا دين.",
+      "duration": 16.68
+    },
+    {
+      "id": "kinney-testing-p10",
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "اختبار يشرح نفسه",
+      "title_en": "A test that explains itself",
+      "title_px": 104,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "ثلاث طبقات، وسؤال لكل طبقة",
+        "وعزل للشبكة والوقت",
+        "واسم يصف السلوك"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة اختبار يشرح نفسه: ثلاث طبقات لكل سؤال، وعزل للشبكة والوقت، واسم يصف السلوك لا الدالة.",
+      "duration": 10.85
+    },
+    {
+      "id": "kinney-testing-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "محرّر الشيفرة",
+      "title_en": "Visual Studio Code",
+      "title_px": 88,
+      "byline": "الفيديو الخامس عشر · Visual Studio Code",
+      "url": "/book/kinney/visual-studio-code/index/",
+      "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "narration": "بهذا ينتهي فصل الاختبارات. الفصل التالي عن Visual Studio Code، حيث تُضبط الأدوات التي تكتب فيها كل هذا.",
+      "duration": 11.38
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "هذه دورة مقدمة إلى الاختبارات. الفكرة أن تكسب ثقة بأن تطبيقك يعمل كما تتوقّع، قبل أن يكتشف المستخدم ما لم تتوقّعه."
+  ],
+  "provenance": {
+    "page": "content/kinney/testing--index.md",
+    "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
+    "narration_source": "Achird reading of the narration text in this spec",
+    "closing_byline": "The closing card names its destination: الفيديو الخامس عشر · Visual Studio Code. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page prints a video label, so the byline carries it word for word rather than a bare 'الفصل التالي في هذا الكتاب'. Before: 'الدورة التالية في هذا الكتاب'."
   },
-  {
-   "id": "kinney-testing-p02",
-   "template": "section",
-   "kicker": "لماذا",
-   "kicker_en": "Why",
-   "title": "ثقة لا حدس",
-   "title_en": "Confidence, not guesswork",
-   "title_px": 104,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "الاختبار يثبت السلوك المتوقّع",
-    "ويحمي ما كان سليمًا من التغيير",
-    "ويدفعك إلى شيفرة قابلة للاختبار"
-   ],
-   "reveal_at": "auto",
-   "narration": "الاختبار يزيد ثقتك بأن التطبيق سيعمل كما تتوقّع، ويحمي التغيير اللاحق من أن يكسر ما كان سليمًا. والأهم أنه يدفعك إلى شيفرة قابلة للاختبار."
-  },
-  {
-   "id": "kinney-testing-p03",
-   "template": "section",
-   "kicker": "الأنواع",
-   "kicker_en": "Types",
-   "title": "ثلاث طبقات لكل سؤال",
-   "title_en": "Three layers for three questions",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "اختبار وحدة لمنطق صغير",
-    "واختبار تكامل للحدود بين الأجزاء",
-    "واختبار من طرف إلى طرف للمسار كاملًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "الاختبارات ثلاث طبقات: وحدة لمنطق صغير، وتكامل للحدود بين الأجزاء، ومن طرف إلى طرف للمسار كاملًا. وكل طبقة تجيب سؤالًا مختلفًا عن الأخرى."
-  },
-  {
-   "id": "kinney-testing-p04",
-   "template": "section",
-   "kicker": "البنية",
-   "kicker_en": "Structure",
-   "title": "اختبار واحد يقرأ كجملة",
-   "title_en": "A test that reads like a sentence",
-   "title_px": 96,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "تهيئة ثم فعل ثم تحقّق",
-    "واسم يصف السلوك لا الدالة",
-    "وتوقّع واحد واضح"
-   ],
-   "reveal_at": "auto",
-   "narration": "الاختبار الجيد يُقرأ كجملة: تهيئة ثم فعل ثم تحقّق. واسمه يصف السلوك لا اسم الدالة، وتوقّعه واحد واضح."
-  },
-  {
-   "id": "kinney-testing-p05",
-   "template": "section",
-   "kicker": "الأدوات",
-   "kicker_en": "Tools",
-   "title": "مشغّل ومكتبة تحقّق",
-   "title_en": "A runner and an assertion library",
-   "title_px": 100,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "المشغّل ينفّذ ويصنّف النتائج",
-    "والمكتبة تعبّر عن التوقّع",
-    "والواجهة تُختبر كما يراها المستخدم"
-   ],
-   "reveal_at": "auto",
-   "narration": "الأدوات قسمان: مشغّل ينفّذ الاختبارات ويصنّف نتائجها، ومكتبة تحقّق تعبّر عن التوقّع. ولواجهة المستخدم مكتبة تبحث عمّا يراه المستخدم لا عمّا في الشيفرة."
-  },
-  {
-   "id": "kinney-testing-p06",
-   "template": "section",
-   "kicker": "المحاكاة",
-   "kicker_en": "Test doubles",
-   "title": "اعزل ما لا تملكه",
-   "title_en": "Isolate what you do not own",
-   "title_px": 100,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "بديل للشبكة أو الوقت",
-    "وتحكّم فيما يعود من الحدود",
-    "وحذار من محاكاة كل شيء"
-   ],
-   "reveal_at": "auto",
-   "narration": "المحاكاة تعزل ما لا تملكه: الشبكة أو الوقت أو خدمة خارجية. فتحكّم بما يعود من الحدود، بشرط ألّا تحاكي كل شيء حتى لا تختبر بديلك."
-  },
-  {
-   "id": "kinney-testing-p07",
-   "template": "section",
-   "kicker": "الحدود",
-   "kicker_en": "Boundaries",
-   "title": "شبكة ووقت تحت السيطرة",
-   "title_en": "Network and time under control",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "طلب شبكة مُحاكى يعود بما تريد",
-    "وساعة ثابتة تُوقف التذبذب",
-    "وتخزين محلي يُهيّأ لكل اختبار"
-   ],
-   "reveal_at": "auto",
-   "narration": "أكثر ما يجعل الاختبار متذبذبًا هو الشبكة والوقت: طلب مُحاكى يعود بما تريد، وساعة ثابتة، وتخزين محلي يُهيّأ لكل اختبار."
-  },
-  {
-   "id": "kinney-testing-p08",
-   "template": "section",
-   "kicker": "الواجهة",
-   "kicker_en": "The interface",
-   "title": "اختبر ما يراه المستخدم",
-   "title_en": "Test what the user sees",
-   "title_px": 100,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "ابحث بالنص لا بالمحدّد",
-    "وحاكِ نقر المستخدم",
-    "وانتظر النتيجة لا مؤقّتًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "في الواجهة ابحث عمّا يراه المستخدم: النص والدور، لا اسم الصنف. وحاكِ نقر المستخدم، وانتظر النتيجة نفسها بدل مؤقّت عشوائي."
-  },
-  {
-   "id": "kinney-testing-p09",
-   "template": "section",
-   "kicker": "الحدود",
-   "kicker_en": "Limits",
-   "title": "التغطية ليست الهدف",
-   "title_en": "Coverage is not the goal",
-   "title_px": 100,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "التغطية تقيس ما نُفِّذ لا ما تحقّق",
-    "والمسار غير السعيد يستحق اختبارًا",
-    "والتطوير المدفوع بالاختبارات أسلوب"
-   ],
-   "reveal_at": "auto",
-   "narration": "التغطية تقيس ما نُفِّذ لا ما تحقّق، فلا تجعلها هدفًا. والمسار غير السعيد يستحق اختبارًا، والتطوير المدفوع بالاختبارات أسلوب لا دين."
-  },
-  {
-   "id": "kinney-testing-p10",
-   "template": "takeaway",
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "In summary",
-   "title": "اختبار يشرح نفسه",
-   "title_en": "A test that explains itself",
-   "title_px": 104,
-   "item_px": 38,
-   "item_pad": 24,
-   "items": [
-    "ثلاث طبقات، وسؤال لكل طبقة",
-    "وعزل للشبكة والوقت",
-    "واسم يصف السلوك"
-   ],
-   "reveal_at": "auto",
-   "narration": "الخلاصة اختبار يشرح نفسه: ثلاث طبقات لكل سؤال، وعزل للشبكة والوقت، واسم يصف السلوك لا الدالة."
-  },
-  {
-   "id": "kinney-testing-p11",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "محرّر الشيفرة",
-   "title_en": "Visual Studio Code",
-   "title_px": 88,
-   "byline": "الفيديو الخامس عشر · Visual Studio Code",
-   "url": "/book/kinney/visual-studio-code/index/",
-   "note": "Introduction to Testing — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto",
-   "narration": "بهذا ينتهي فصل الاختبارات. الفصل التالي عن Visual Studio Code، حيث تُضبط الأدوات التي تكتب فيها كل هذا."
+  "version": 1,
+  "poster": {
+    "scene": 0,
+    "at": 4.817
   }
- ],
- "provenance": {
-  "page": "content/kinney/testing--index.md",
-  "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
-  "narration_source": "Achird reading of the narration text in this spec",
-  "closing_byline": "The closing card names its destination: الفيديو الخامس عشر · Visual Studio Code. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page prints a video label, so the byline carries it word for word rather than a bare 'الفصل التالي في هذا الكتاب'. Before: 'الدورة التالية في هذا الكتاب'."
- },
- "version": 1,
- "poster": {
-  "scene": 0,
-  "at": 4.817
- }
 }

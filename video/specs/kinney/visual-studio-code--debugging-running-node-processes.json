@@ -1,177 +1,186 @@
 {
- "id": "kinney/visual-studio-code--debugging-running-node-processes",
- "book": "kinney",
- "title": "Debugging Running Node Processes (تنقيح عمليات Node قيد التشغيل)",
- "head_left": "Visual Studio Code (محرّر الشيفرة)",
- "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "version": 1,
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/kinney/visual-studio-code--debugging-running-node-processes.md",
-  "authored": "2026-12-14, from the page's own text: the two ways to start Node with the inspector, the attach configuration with its request, address and port, the 9229 default, the F5 behaviour, and the auto-attach note. Nothing on a card is outside the page.",
-  "head": "head_left and head_right are the chapter video's own (video/specs/kinney/visual-studio-code--index.json).",
-  "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
-  "closing": "points at the next section in the chapter's manifest order, Advanced Debugging Techniques, named by its own title.",
-  "media_gate": [
-   "kinney-vsdbg-p03: narration lengthened for the 15 s code-card floor (more words, not tail silence). Before: أول خطوة أن تشغّل Node مع تمكين المفتّش. بهذه الصيغة يتوقّف عند السطر الأول.",
-   "kinney-vsdbg-p04: narration lengthened for the 15 s code-card floor (more words, not tail silence). Before: وإن أردت الاستماع فقط دون توقّف عند البداية، استخدم inspect بلا brk."
-  ]
- },
- "scenes": [
-  {
-   "id": "kinney-vsdbg-p01",
-   "template": "title",
-   "title_px": 72,
-   "eyebrow": "تنقيح عمليات Node قيد التشغيل",
-   "eyebrow_en": "Attaching the debugger",
-   "title": "أرفق المُنقّح بعملية تعمل",
-   "title_en": "Attach to a process already running",
-   "byline": "Steve Kinney · الدورة الخامسة عشرة في هذا الكتاب",
-   "lede": "بدلًا من أن يطلق المحرّر العملية، يلحق بها: شغّل Node بمفتّح، ثم أرفق بالمنفذ.",
-   "stats": [
+  "id": "kinney/visual-studio-code--debugging-running-node-processes",
+  "book": "kinney",
+  "title": "Debugging Running Node Processes (تنقيح عمليات Node قيد التشغيل)",
+  "head_left": "Visual Studio Code (محرّر الشيفرة)",
+  "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "version": 1,
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--debugging-running-node-processes.md",
+    "authored": "2026-12-14, from the page's own text: the two ways to start Node with the inspector, the attach configuration with its request, address and port, the 9229 default, the F5 behaviour, and the auto-attach note. Nothing on a card is outside the page.",
+    "head": "head_left and head_right are the chapter video's own (video/specs/kinney/visual-studio-code--index.json).",
+    "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
+    "closing": "points at the next section in the chapter's manifest order, Advanced Debugging Techniques, named by its own title.",
+    "media_gate": [
+      "kinney-vsdbg-p03: narration lengthened for the 15 s code-card floor (more words, not tail silence). Before: أول خطوة أن تشغّل Node مع تمكين المفتّش. بهذه الصيغة يتوقّف عند السطر الأول.",
+      "kinney-vsdbg-p04: narration lengthened for the 15 s code-card floor (more words, not tail silence). Before: وإن أردت الاستماع فقط دون توقّف عند البداية، استخدم inspect بلا brk."
+    ]
+  },
+  "scenes": [
     {
-     "value": "9229",
-     "label": "منفذ مفتّش Node"
+      "id": "kinney-vsdbg-p01",
+      "template": "title",
+      "title_px": 72,
+      "eyebrow": "تنقيح عمليات Node قيد التشغيل",
+      "eyebrow_en": "Attaching the debugger",
+      "title": "أرفق المُنقّح بعملية تعمل",
+      "title_en": "Attach to a process already running",
+      "byline": "Steve Kinney · الدورة الخامسة عشرة في هذا الكتاب",
+      "lede": "بدلًا من أن يطلق المحرّر العملية، يلحق بها: شغّل Node بمفتّح، ثم أرفق بالمنفذ.",
+      "stats": [
+        {
+          "value": "9229",
+          "label": "منفذ مفتّش Node"
+        },
+        {
+          "value": "2",
+          "label": "طريقتان للتشغيل"
+        },
+        {
+          "value": "F5",
+          "label": "مفتاح الإرفاق"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "بدلًا من أن يطلق المحرّر العملية بنفسه، يمكنك إرفاق المُنقّح بعملية Node قيد التشغيل بالفعل.",
+      "duration": 9.86
     },
     {
-     "value": "2",
-     "label": "طريقتان للتشغيل"
+      "id": "kinney-vsdbg-p02",
+      "template": "section",
+      "title_px": 96,
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "title": "العملية أُطلقت في مكان آخر",
+      "title_en": "The process started elsewhere",
+      "items": [
+        "العملية تُطلق خارج المحرّر",
+        "من طرفية، أو عبر nodemon",
+        "والإرفاق يصل إليها حيث هي"
+      ],
+      "reveal_at": "auto",
+      "narration": "هذا مفيد حين تُطلق عملية Node خارج المحرّر، من طرفية أو عبر nodemon، فتلحق بها بدلًا من أن تعيد إطلاقها.",
+      "duration": 11.9
     },
     {
-     "value": "F5",
-     "label": "مفتاح الإرفاق"
+      "id": "kinney-vsdbg-p03",
+      "template": "section",
+      "title_px": 92,
+      "kicker": "التشغيل",
+      "kicker_en": "Start it",
+      "title": "شغّل Node مع المفتّش",
+      "title_en": "Start Node with the inspector",
+      "code": "node --inspect-brk app.js",
+      "code_caption": "يتوقّف عند السطر الأول",
+      "reveal_at": "auto",
+      "narration": "أول خطوة أن تشغّل Node مع تمكين المفتّش، بإضافة inspect إلى الأمر. وبهذه الصيغة، inspect-brk، يتوقّف عند السطر الأول قبل أن تنفّذ الشيفرة.",
+      "duration": 16.86
+    },
+    {
+      "id": "kinney-vsdbg-p04",
+      "template": "section",
+      "title_px": 92,
+      "kicker": "أو",
+      "kicker_en": "Or",
+      "title": "الاستماع دون توقّف",
+      "title_en": "Listen without stopping",
+      "code": "node --inspect app.js",
+      "code_caption": "يستمع فقط، دون توقّف عند البداية",
+      "reveal_at": "auto",
+      "narration": "وإن أردت الاستماع فقط دون توقّف عند البداية، استخدم inspect بلا brk. حينها تبدأ العملية عملها، والمفتّش يستمع على المنفذ حتى تُرفق بها من المحرّر.",
+      "duration": 16.54
+    },
+    {
+      "id": "kinney-vsdbg-p05",
+      "template": "section",
+      "title_px": 88,
+      "kicker": "الإعداد",
+      "kicker_en": "The config",
+      "title": "إعداد يحمل attach",
+      "title_en": "A configuration that attaches",
+      "code": "{\n  \"type\": \"node\",\n  \"request\": \"attach\",\n  \"name\": \"Attach to Node\",\n  \"address\": \"localhost\",\n  \"port\": 9229\n}",
+      "code_caption": "في launch.json",
+      "reveal_at": "auto",
+      "narration": "ثم استخدم إعدادًا يحمل request بقيمة attach، مع تحديد المنفذ والعنوان. والمنفذ الافتراضي لمفتّش Node هو 9229، والعنوان مثل localhost إذا كان التشغيل محليًا.",
+      "duration": 18.82
+    },
+    {
+      "id": "kinney-vsdbg-p06",
+      "template": "section",
+      "title_px": 96,
+      "kicker": "F5",
+      "kicker_en": "F5",
+      "title": "ماذا يحدث عند الإرفاق",
+      "title_en": "What happens on F5",
+      "items": [
+        "يحاول المحرّر الإرفاق بذلك المضيف والمنفذ",
+        "ويعمل مع عملية أُطلقت من طرفية",
+        "أو من nodemon"
+      ],
+      "reveal_at": "auto",
+      "narration": "عند بدء هذا الإعداد، سيحاول المحرّر الإرفاق بـ Node على ذلك المضيف والمنفذ. وهذا ينفع حين تُطلق العملية خارج المحرّر.",
+      "duration": 13.02
+    },
+    {
+      "id": "kinney-vsdbg-p07",
+      "template": "section",
+      "title_px": 92,
+      "kicker": "أسرع",
+      "kicker_en": "Quicker",
+      "title": "الإرفاق التلقائي",
+      "title_en": "Auto attach",
+      "items": [
+        "يمكن للمحرّر أن يُرفق تلقائيًا بعمليات Node",
+        "في الطرفية المدمجة",
+        "إن مكّنت ذلك، وسنعود إليه في الميزات الأقل شهرة"
+      ],
+      "reveal_at": "auto",
+      "narration": "ويستطيع المحرّر أيضًا الإرفاق التلقائي بعمليات Node التي تعمل في الطرفية المدمجة، إن مكّنت ذلك. وسنعود إليه في الميزات الأقل شهرة.",
+      "duration": 15.47
+    },
+    {
+      "id": "kinney-vsdbg-p08",
+      "template": "takeaway",
+      "title_px": 92,
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In short",
+      "title": "ثلاث خطوات",
+      "title_en": "Three steps",
+      "items": [
+        "شغّل Node بمفتّح، بـ inspect أو inspect-brk",
+        "اكتب إعدادًا يحمل request بقيمة attach",
+        "وحدّد المنفذ والعنوان، ثم اضغط F5"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة ثلاث خطوات: شغّل Node بمفتّح، واكتب إعداد إرفاق، وحدّد المنفذ والعنوان ثم اضغط F5.",
+      "duration": 11.17
+    },
+    {
+      "id": "kinney-vsdbg-p09",
+      "template": "closing",
+      "title_px": 72,
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تقنيات تنقيح متقدّمة",
+      "title_en": "Advanced Debugging Techniques",
+      "byline": "القسم التالي · تقنيات تنقيح متقدّمة",
+      "url": "/book/kinney/visual-studio-code/advanced-debugging-techniques/",
+      "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "narration": "وبهذا تُنقّح عملية تعمل بالفعل. والقسم التالي يقدّم تقنيات تنقيح متقدّمة.",
+      "duration": 10.14
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "بدلًا من أن يطلق المحرّر العملية بنفسه، يمكنك إرفاق المُنقّح بعملية Node قيد التشغيل بالفعل."
-  },
-  {
-   "id": "kinney-vsdbg-p02",
-   "template": "section",
-   "title_px": 96,
-   "kicker": "لماذا",
-   "kicker_en": "Why",
-   "title": "العملية أُطلقت في مكان آخر",
-   "title_en": "The process started elsewhere",
-   "items": [
-    "العملية تُطلق خارج المحرّر",
-    "من طرفية، أو عبر nodemon",
-    "والإرفاق يصل إليها حيث هي"
-   ],
-   "reveal_at": "auto",
-   "narration": "هذا مفيد حين تُطلق عملية Node خارج المحرّر، من طرفية أو عبر nodemon، فتلحق بها بدلًا من أن تعيد إطلاقها."
-  },
-  {
-   "id": "kinney-vsdbg-p03",
-   "template": "section",
-   "title_px": 92,
-   "kicker": "التشغيل",
-   "kicker_en": "Start it",
-   "title": "شغّل Node مع المفتّش",
-   "title_en": "Start Node with the inspector",
-   "code": "node --inspect-brk app.js",
-   "code_caption": "يتوقّف عند السطر الأول",
-   "reveal_at": "auto",
-   "narration": "أول خطوة أن تشغّل Node مع تمكين المفتّش، بإضافة inspect إلى الأمر. وبهذه الصيغة، inspect-brk، يتوقّف عند السطر الأول قبل أن تنفّذ الشيفرة."
-  },
-  {
-   "id": "kinney-vsdbg-p04",
-   "template": "section",
-   "title_px": 92,
-   "kicker": "أو",
-   "kicker_en": "Or",
-   "title": "الاستماع دون توقّف",
-   "title_en": "Listen without stopping",
-   "code": "node --inspect app.js",
-   "code_caption": "يستمع فقط، دون توقّف عند البداية",
-   "reveal_at": "auto",
-   "narration": "وإن أردت الاستماع فقط دون توقّف عند البداية، استخدم inspect بلا brk. حينها تبدأ العملية عملها، والمفتّش يستمع على المنفذ حتى تُرفق بها من المحرّر."
-  },
-  {
-   "id": "kinney-vsdbg-p05",
-   "template": "section",
-   "title_px": 88,
-   "kicker": "الإعداد",
-   "kicker_en": "The config",
-   "title": "إعداد يحمل attach",
-   "title_en": "A configuration that attaches",
-   "code": "{\n  \"type\": \"node\",\n  \"request\": \"attach\",\n  \"name\": \"Attach to Node\",\n  \"address\": \"localhost\",\n  \"port\": 9229\n}",
-   "code_caption": "في launch.json",
-   "reveal_at": "auto",
-   "narration": "ثم استخدم إعدادًا يحمل request بقيمة attach، مع تحديد المنفذ والعنوان. والمنفذ الافتراضي لمفتّش Node هو 9229، والعنوان مثل localhost إذا كان التشغيل محليًا."
-  },
-  {
-   "id": "kinney-vsdbg-p06",
-   "template": "section",
-   "title_px": 96,
-   "kicker": "F5",
-   "kicker_en": "F5",
-   "title": "ماذا يحدث عند الإرفاق",
-   "title_en": "What happens on F5",
-   "items": [
-    "يحاول المحرّر الإرفاق بذلك المضيف والمنفذ",
-    "ويعمل مع عملية أُطلقت من طرفية",
-    "أو من nodemon"
-   ],
-   "reveal_at": "auto",
-   "narration": "عند بدء هذا الإعداد، سيحاول المحرّر الإرفاق بـ Node على ذلك المضيف والمنفذ. وهذا ينفع حين تُطلق العملية خارج المحرّر."
-  },
-  {
-   "id": "kinney-vsdbg-p07",
-   "template": "section",
-   "title_px": 92,
-   "kicker": "أسرع",
-   "kicker_en": "Quicker",
-   "title": "الإرفاق التلقائي",
-   "title_en": "Auto attach",
-   "items": [
-    "يمكن للمحرّر أن يُرفق تلقائيًا بعمليات Node",
-    "في الطرفية المدمجة",
-    "إن مكّنت ذلك، وسنعود إليه في الميزات الأقل شهرة"
-   ],
-   "reveal_at": "auto",
-   "narration": "ويستطيع المحرّر أيضًا الإرفاق التلقائي بعمليات Node التي تعمل في الطرفية المدمجة، إن مكّنت ذلك. وسنعود إليه في الميزات الأقل شهرة."
-  },
-  {
-   "id": "kinney-vsdbg-p08",
-   "template": "takeaway",
-   "title_px": 92,
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "In short",
-   "title": "ثلاث خطوات",
-   "title_en": "Three steps",
-   "items": [
-    "شغّل Node بمفتّح، بـ inspect أو inspect-brk",
-    "اكتب إعدادًا يحمل request بقيمة attach",
-    "وحدّد المنفذ والعنوان، ثم اضغط F5"
-   ],
-   "reveal_at": "auto",
-   "narration": "الخلاصة ثلاث خطوات: شغّل Node بمفتّح، واكتب إعداد إرفاق، وحدّد المنفذ والعنوان ثم اضغط F5."
-  },
-  {
-   "id": "kinney-vsdbg-p09",
-   "template": "closing",
-   "title_px": 72,
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تقنيات تنقيح متقدّمة",
-   "title_en": "Advanced Debugging Techniques",
-   "byline": "القسم التالي · تقنيات تنقيح متقدّمة",
-   "url": "/book/kinney/visual-studio-code/advanced-debugging-techniques/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto",
-   "narration": "وبهذا تُنقّح عملية تعمل بالفعل. والقسم التالي يقدّم تقنيات تنقيح متقدّمة."
-  }
- ]
+  ]
 }

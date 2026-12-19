@@ -1,232 +1,243 @@
 {
- "id": "kinney/visual-studio-code--index",
- "book": "kinney",
- "title": "Visual Studio Code (محرّر الشيفرة)",
- "head_left": "Visual Studio Code (محرّر الشيفرة)",
- "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "scenes": [
-  {
-   "id": "kinney-vscode-p01",
-   "template": "title",
-   "eyebrow": "دورة المحرّر",
-   "eyebrow_en": "The editor",
-   "title": "Visual Studio Code",
-   "title_en": "Visual Studio Code",
-   "title_px": 96,
-   "byline": "Steve Kinney · الدورة الخامسة عشرة في هذا الكتاب",
-   "lede": "المحرّر نفسه أداة: تخطيط، واختصارات، ومقتطفات، وتصحيح أخطاء.",
-   "stats": [
+  "id": "kinney/visual-studio-code--index",
+  "book": "kinney",
+  "title": "Visual Studio Code (محرّر الشيفرة)",
+  "head_left": "Visual Studio Code (محرّر الشيفرة)",
+  "head_right": "Lecture 15 of 16 (المحاضرة 15 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "scenes": [
     {
-     "value": "55",
-     "label": "قسمًا في الدورة"
+      "id": "kinney-vscode-p01",
+      "template": "title",
+      "eyebrow": "دورة المحرّر",
+      "eyebrow_en": "The editor",
+      "title": "Visual Studio Code",
+      "title_en": "Visual Studio Code",
+      "title_px": 96,
+      "byline": "Steve Kinney · الدورة الخامسة عشرة في هذا الكتاب",
+      "lede": "المحرّر نفسه أداة: تخطيط، واختصارات، ومقتطفات، وتصحيح أخطاء.",
+      "stats": [
+        {
+          "value": "55",
+          "label": "قسمًا في الدورة"
+        },
+        {
+          "value": "3",
+          "label": "طبقات للإعدادات"
+        },
+        {
+          "value": "1",
+          "label": "مستودع أمثلة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذه دورة Visual Studio Code. الفكرة أن المحرّر نفسه أداة تستحق الإتقان: تخطيط واختصارات ومقتطفات وتصحيح أخطاء.",
+      "duration": 12.33
     },
     {
-     "value": "3",
-     "label": "طبقات للإعدادات"
+      "id": "kinney-vscode-p02",
+      "template": "section",
+      "kicker": "الأساسيات",
+      "kicker_en": "The basics",
+      "title": "التخطيط ولوحة الأوامر",
+      "title_en": "Layout and the command palette",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "التخطيط يتغيّر بالسحب",
+        "ولوحة الأوامر تصل إلى كل أمر",
+        "والطرفية المدمجة تغني عن نافذة"
+      ],
+      "reveal_at": "auto",
+      "narration": "نبدأ بأساسيات المحرّر: تخطيط يتغيّر بالسحب، ولوحة أوامر تصل بك إلى كل أمر بلا قوائم. والطرفية المدمجة تغنيك عن نافذة أخرى.",
+      "duration": 14.88
     },
     {
-     "value": "1",
-     "label": "مستودع أمثلة"
+      "id": "kinney-vscode-p03",
+      "template": "section",
+      "kicker": "التنقّل",
+      "kicker_en": "Navigation",
+      "title": "مؤشرات متعدّدة وانتقال سريع",
+      "title_en": "Many cursors, fast jumps",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "مؤشرات متعدّدة تحرّر أسطرًا",
+        "والانتقال إلى الرمز أو الملف",
+        "والبحث والاستبدال بتعبير نمطي"
+      ],
+      "reveal_at": "auto",
+      "narration": "التنقّل هو ما يوفّر الوقت: مؤشرات متعدّدة تحرّر أسطرًا في ضربة، وانتقال مباشر إلى رمز أو ملف، وبحث واستبدال بتعبير نمطي.",
+      "duration": 13.65
+    },
+    {
+      "id": "kinney-vscode-p04",
+      "template": "section",
+      "kicker": "الإعدادات",
+      "kicker_en": "Settings",
+      "title": "أسبقية تحكم كل شيء",
+      "title_en": "Precedence rules everything",
+      "title_px": 100,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "إعداد المستخدم ثم مساحة العمل",
+        "وإعداد اللغة له الكلمة الأخيرة",
+        "وملف JSON يوضّح ما تخفيه الواجهة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الإعدادات ليست قائمة واحدة: إعداد المستخدم، ثم مساحة العمل، ثم إعداد اللغة الذي له الكلمة الأخيرة. وملف JSON يوضّح ما تخفيه الواجهة.",
+      "duration": 14.0
+    },
+    {
+      "id": "kinney-vscode-p05",
+      "template": "section",
+      "kicker": "الملفات الشخصية",
+      "kicker_en": "Profiles",
+      "title": "بيئة لكل مشروع",
+      "title_en": "An environment per project",
+      "title_px": 100,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "ملف شخصي بإضافاته",
+        "وإعدادات تُنسخ لا تُعاد",
+        "وتبديل بلا إعادة تشغيل"
+      ],
+      "reveal_at": "auto",
+      "narration": "الملف الشخصي يجمع الإضافات والإعدادات في بيئة واحدة لكل نوع مشروع. فتنسخ بيئتك بدل أن تعيد بناءها في كل جهاز.",
+      "duration": 11.89
+    },
+    {
+      "id": "kinney-vscode-p06",
+      "template": "section",
+      "kicker": "المقتطفات",
+      "kicker_en": "Snippets",
+      "title": "قوالب بمتغيّرات",
+      "title_en": "Templates with variables",
+      "title_px": 104,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "مقتطف بنصّ ونطاق",
+        "ومتغيّرات تملأ نفسها",
+        "واختصار يكتب الهيكل كاملًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "المقتطف قالب بنصّ ونطاق ومتغيّرات تملأ نفسها. فيكتب اختصار واحد هيكلًا كاملًا، ويبقى المؤشر حيث تريد أن تكمل.",
+      "duration": 11.3
+    },
+    {
+      "id": "kinney-vscode-p07",
+      "template": "section",
+      "kicker": "المهام",
+      "kicker_en": "Tasks",
+      "title": "أوامر المشروع داخل المحرّر",
+      "title_en": "Project commands inside the editor",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "مهمة تشغّل أداة البناء",
+        "ومطابق مشاكل يقرأ المخرجات",
+        "ومهمة مركّبة تربط الخطوات"
+      ],
+      "reveal_at": "auto",
+      "narration": "المهام تجعل أوامر المشروع داخل المحرّر: مهمة تشغّل أداة البناء، ومطابق مشاكل يقرأ مخرجاتها، ومهمة مركّبة تربط الخطوات.",
+      "duration": 15.09
+    },
+    {
+      "id": "kinney-vscode-p08",
+      "template": "section",
+      "kicker": "التصحيح",
+      "kicker_en": "Debugging",
+      "title": "نقطة توقّف ثم قراءة",
+      "title_en": "A breakpoint, then a reading",
+      "title_px": 100,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "نقطة توقّف في الشيفرة",
+        "وقيم تُقرأ لا تُطبع",
+        "وإعداد إطلاق لكل هدف"
+      ],
+      "reveal_at": "auto",
+      "narration": "التصحيح يبدأ بنقطة توقّف، ثم تقرأ القيم بدل أن تطبعها. وإعداد الإطلاق يصف كيف يعمل هدفك، فيتكرّر التشغيل بنقرة.",
+      "duration": 12.85
+    },
+    {
+      "id": "kinney-vscode-p09",
+      "template": "section",
+      "kicker": "الحاويات",
+      "kicker_en": "Dev containers",
+      "title": "بيئة واحدة للفريق",
+      "title_en": "One environment for the team",
+      "title_px": 100,
+      "item_px": 38,
+      "item_pad": 26,
+      "items": [
+        "حاوية تصف أدوات المشروع",
+        "وتُبنى من ملف واحد",
+        "فتختفي فروق الأجهزة"
+      ],
+      "reveal_at": "auto",
+      "narration": "حاويات التطوير تصف أدوات المشروع في ملف واحد، فتُبنى البيئة نفسها عند كل عضو في الفريق. وتختفي فروق الأجهزة التي تُضيّع يومًا كاملًا.",
+      "duration": 15.97
+    },
+    {
+      "id": "kinney-vscode-p10",
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "أتقن ما تستخدمه كل يوم",
+      "title_en": "Master what you use daily",
+      "title_px": 96,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "لوحة الأوامر قبل القوائم",
+        "ومقتطف لكل تكرار",
+        "وإعداد مشترك مع الفريق"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة أن المحرّر أداة تستحق الإتقان: لوحة الأوامر قبل القوائم، ومقتطف لكل ما تكرّره، وإعداد مشترك مع الفريق.",
+      "duration": 12.78
+    },
+    {
+      "id": "kinney-vscode-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أمن الويب",
+      "title_en": "Web Security",
+      "title_px": 104,
+      "byline": "الصفحة التالية · أمن الويب",
+      "url": "/book/kinney/web-security/index/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "narration": "بهذا ينتهي فصل المحرّر. الفصل الأخير في الكتاب عن أمن الويب، وفيه صفحة تعريفية تحيل إلى مستودع الدورة.",
+      "duration": 12.01
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "هذه دورة Visual Studio Code. الفكرة أن المحرّر نفسه أداة تستحق الإتقان: تخطيط واختصارات ومقتطفات وتصحيح أخطاء."
+  ],
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--index.md",
+    "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
+    "narration_source": "Achird reading of the narration text in this spec",
+    "closing_byline": "The closing card names its destination: الصفحة التالية · أمن الويب. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page has no video (chapter 16 is deliberately uncovered), so the byline names the page from its own title and carries no ordinal - a page with no video label has no number to print. Before: 'الدورة التالية في هذا الكتاب'."
   },
-  {
-   "id": "kinney-vscode-p02",
-   "template": "section",
-   "kicker": "الأساسيات",
-   "kicker_en": "The basics",
-   "title": "التخطيط ولوحة الأوامر",
-   "title_en": "Layout and the command palette",
-   "title_px": 96,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "التخطيط يتغيّر بالسحب",
-    "ولوحة الأوامر تصل إلى كل أمر",
-    "والطرفية المدمجة تغني عن نافذة"
-   ],
-   "reveal_at": "auto",
-   "narration": "نبدأ بأساسيات المحرّر: تخطيط يتغيّر بالسحب، ولوحة أوامر تصل بك إلى كل أمر بلا قوائم. والطرفية المدمجة تغنيك عن نافذة أخرى."
-  },
-  {
-   "id": "kinney-vscode-p03",
-   "template": "section",
-   "kicker": "التنقّل",
-   "kicker_en": "Navigation",
-   "title": "مؤشرات متعدّدة وانتقال سريع",
-   "title_en": "Many cursors, fast jumps",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "مؤشرات متعدّدة تحرّر أسطرًا",
-    "والانتقال إلى الرمز أو الملف",
-    "والبحث والاستبدال بتعبير نمطي"
-   ],
-   "reveal_at": "auto",
-   "narration": "التنقّل هو ما يوفّر الوقت: مؤشرات متعدّدة تحرّر أسطرًا في ضربة، وانتقال مباشر إلى رمز أو ملف، وبحث واستبدال بتعبير نمطي."
-  },
-  {
-   "id": "kinney-vscode-p04",
-   "template": "section",
-   "kicker": "الإعدادات",
-   "kicker_en": "Settings",
-   "title": "أسبقية تحكم كل شيء",
-   "title_en": "Precedence rules everything",
-   "title_px": 100,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "إعداد المستخدم ثم مساحة العمل",
-    "وإعداد اللغة له الكلمة الأخيرة",
-    "وملف JSON يوضّح ما تخفيه الواجهة"
-   ],
-   "reveal_at": "auto",
-   "narration": "الإعدادات ليست قائمة واحدة: إعداد المستخدم، ثم مساحة العمل، ثم إعداد اللغة الذي له الكلمة الأخيرة. وملف JSON يوضّح ما تخفيه الواجهة."
-  },
-  {
-   "id": "kinney-vscode-p05",
-   "template": "section",
-   "kicker": "الملفات الشخصية",
-   "kicker_en": "Profiles",
-   "title": "بيئة لكل مشروع",
-   "title_en": "An environment per project",
-   "title_px": 100,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "ملف شخصي بإضافاته",
-    "وإعدادات تُنسخ لا تُعاد",
-    "وتبديل بلا إعادة تشغيل"
-   ],
-   "reveal_at": "auto",
-   "narration": "الملف الشخصي يجمع الإضافات والإعدادات في بيئة واحدة لكل نوع مشروع. فتنسخ بيئتك بدل أن تعيد بناءها في كل جهاز."
-  },
-  {
-   "id": "kinney-vscode-p06",
-   "template": "section",
-   "kicker": "المقتطفات",
-   "kicker_en": "Snippets",
-   "title": "قوالب بمتغيّرات",
-   "title_en": "Templates with variables",
-   "title_px": 104,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "مقتطف بنصّ ونطاق",
-    "ومتغيّرات تملأ نفسها",
-    "واختصار يكتب الهيكل كاملًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "المقتطف قالب بنصّ ونطاق ومتغيّرات تملأ نفسها. فيكتب اختصار واحد هيكلًا كاملًا، ويبقى المؤشر حيث تريد أن تكمل."
-  },
-  {
-   "id": "kinney-vscode-p07",
-   "template": "section",
-   "kicker": "المهام",
-   "kicker_en": "Tasks",
-   "title": "أوامر المشروع داخل المحرّر",
-   "title_en": "Project commands inside the editor",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "مهمة تشغّل أداة البناء",
-    "ومطابق مشاكل يقرأ المخرجات",
-    "ومهمة مركّبة تربط الخطوات"
-   ],
-   "reveal_at": "auto",
-   "narration": "المهام تجعل أوامر المشروع داخل المحرّر: مهمة تشغّل أداة البناء، ومطابق مشاكل يقرأ مخرجاتها، ومهمة مركّبة تربط الخطوات."
-  },
-  {
-   "id": "kinney-vscode-p08",
-   "template": "section",
-   "kicker": "التصحيح",
-   "kicker_en": "Debugging",
-   "title": "نقطة توقّف ثم قراءة",
-   "title_en": "A breakpoint, then a reading",
-   "title_px": 100,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "نقطة توقّف في الشيفرة",
-    "وقيم تُقرأ لا تُطبع",
-    "وإعداد إطلاق لكل هدف"
-   ],
-   "reveal_at": "auto",
-   "narration": "التصحيح يبدأ بنقطة توقّف، ثم تقرأ القيم بدل أن تطبعها. وإعداد الإطلاق يصف كيف يعمل هدفك، فيتكرّر التشغيل بنقرة."
-  },
-  {
-   "id": "kinney-vscode-p09",
-   "template": "section",
-   "kicker": "الحاويات",
-   "kicker_en": "Dev containers",
-   "title": "بيئة واحدة للفريق",
-   "title_en": "One environment for the team",
-   "title_px": 100,
-   "item_px": 38,
-   "item_pad": 26,
-   "items": [
-    "حاوية تصف أدوات المشروع",
-    "وتُبنى من ملف واحد",
-    "فتختفي فروق الأجهزة"
-   ],
-   "reveal_at": "auto",
-   "narration": "حاويات التطوير تصف أدوات المشروع في ملف واحد، فتُبنى البيئة نفسها عند كل عضو في الفريق. وتختفي فروق الأجهزة التي تُضيّع يومًا كاملًا."
-  },
-  {
-   "id": "kinney-vscode-p10",
-   "template": "takeaway",
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "In summary",
-   "title": "أتقن ما تستخدمه كل يوم",
-   "title_en": "Master what you use daily",
-   "title_px": 96,
-   "item_px": 38,
-   "item_pad": 24,
-   "items": [
-    "لوحة الأوامر قبل القوائم",
-    "ومقتطف لكل تكرار",
-    "وإعداد مشترك مع الفريق"
-   ],
-   "reveal_at": "auto",
-   "narration": "الخلاصة أن المحرّر أداة تستحق الإتقان: لوحة الأوامر قبل القوائم، ومقتطف لكل ما تكرّره، وإعداد مشترك مع الفريق."
-  },
-  {
-   "id": "kinney-vscode-p11",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أمن الويب",
-   "title_en": "Web Security",
-   "title_px": 104,
-   "byline": "الصفحة التالية · أمن الويب",
-   "url": "/book/kinney/web-security/index/",
-   "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto",
-   "narration": "بهذا ينتهي فصل المحرّر. الفصل الأخير في الكتاب عن أمن الويب، وفيه صفحة تعريفية تحيل إلى مستودع الدورة."
+  "version": 1,
+  "poster": {
+    "scene": 0,
+    "at": 3.611
   }
- ],
- "provenance": {
-  "page": "content/kinney/visual-studio-code--index.md",
-  "page_commit": "f6a6dfedd5c6699910c6ee4aa7da50a0f22ca90a",
-  "narration_source": "Achird reading of the narration text in this spec",
-  "closing_byline": "The closing card names its destination: الصفحة التالية · أمن الويب. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page has no video (chapter 16 is deliberately uncovered), so the byline names the page from its own title and carries no ordinal - a page with no video label has no number to print. Before: 'الدورة التالية في هذا الكتاب'."
- },
- "version": 1,
- "poster": {
-  "scene": 0,
-  "at": 3.611
- }
 }

@@ -1,233 +1,244 @@
 {
- "id": "kinney/react-performance--index",
- "book": "kinney",
- "title": "React Performance (أداء React)",
- "head_left": "أداء React (قياس وأولويات)",
- "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 6.061
- },
- "provenance": {
-  "page": "content/kinney/react-performance--index.md",
-  "page_commit": "4623ee1a85af6fbb25835f7a017e6917e83c3eb1",
-  "narration_source": "Achird reading of the narration text in this spec",
-  "closing_byline": "The closing card names its destination: الفيديو العاشر · React مع TypeScript. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page prints a video label, so the byline carries it word for word rather than a bare 'الفصل التالي في هذا الكتاب'. Before: 'الفصل التالي في هذا الكتاب'.",
-  "title_byline": "The opening card carries a teaser headline, so nothing on it named the video: the eyebrow names the form and the byline named only the author and the ordinal. The byline now also names the subject, taken from the label الفيديو التاسع · أداء React, which is what the video teaches and what its lede describes. Headline and lede unchanged. Ordered 14 Dec; before: 'Steve Kinney · الدورة التاسعة في هذا الكتاب'."
- },
- "version": 1,
- "scenes": [
-  {
-   "id": "kinney-rp-p01",
-   "template": "title",
-   "eyebrow": "ملاحظات الورشة",
-   "eyebrow_en": "Workshop notes",
-   "title": "الأداء يُقاس لا يُخمَّن",
-   "title_en": "Performance is measured, not guessed",
-   "title_px": 96,
-   "byline": "Steve Kinney · الدورة التاسعة · أداء React",
-   "lede": "من مؤشّرات الويب إلى Fiber، ثم الحفظ والانتقالات.",
-   "stats": [
+  "id": "kinney/react-performance--index",
+  "book": "kinney",
+  "title": "React Performance (أداء React)",
+  "head_left": "أداء React (قياس وأولويات)",
+  "head_right": "Lecture 9 of 16 (المحاضرة 9 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 6.061
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--index.md",
+    "page_commit": "4623ee1a85af6fbb25835f7a017e6917e83c3eb1",
+    "narration_source": "Achird reading of the narration text in this spec",
+    "closing_byline": "The closing card names its destination: الفيديو العاشر · React مع TypeScript. Rule (14 Dec): the name in a closing byline must match the name the destination page prints, and the destination page prints a video label, so the byline carries it word for word rather than a bare 'الفصل التالي في هذا الكتاب'. Before: 'الفصل التالي في هذا الكتاب'.",
+    "title_byline": "The opening card carries a teaser headline, so nothing on it named the video: the eyebrow names the form and the byline named only the author and the ordinal. The byline now also names the subject, taken from the label الفيديو التاسع · أداء React, which is what the video teaches and what its lede describes. Headline and lede unchanged. Ordered 14 Dec; before: 'Steve Kinney · الدورة التاسعة في هذا الكتاب'."
+  },
+  "version": 1,
+  "scenes": [
     {
-     "value": "3",
-     "label": "مؤشّرات ويب أساسية"
+      "id": "kinney-rp-p01",
+      "template": "title",
+      "eyebrow": "ملاحظات الورشة",
+      "eyebrow_en": "Workshop notes",
+      "title": "الأداء يُقاس لا يُخمَّن",
+      "title_en": "Performance is measured, not guessed",
+      "title_px": 96,
+      "byline": "Steve Kinney · الدورة التاسعة · أداء React",
+      "lede": "من مؤشّرات الويب إلى Fiber، ثم الحفظ والانتقالات.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "مؤشّرات ويب أساسية"
+        },
+        {
+          "value": "2",
+          "label": "شجرتا عمل في Fiber"
+        },
+        {
+          "value": "3",
+          "label": "طرق للحفظ في الذاكرة"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "هذه ملاحظات ورشة عن أداء React، تبدأ من القياس وتنتهي بالانتقالات. القاعدة الأولى فيها أن الأداء يُقاس، ولا يُخمَّن من الإحساس.",
+      "duration": 9.78
     },
     {
-     "value": "2",
-     "label": "شجرتا عمل في Fiber"
+      "id": "kinney-rp-p02",
+      "template": "section",
+      "kicker": "قبل القياس",
+      "kicker_en": "Before you measure",
+      "title": "قِس نسخة الإنتاج",
+      "title_en": "Measure the production build",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "نسخة التطوير ليست مقياسًا",
+        "استبدل حزمة العرض بنسخة التهيئة للأداء",
+        "جهاز عادي وشبكة عادية"
+      ],
+      "reveal_at": "auto",
+      "narration": "ابدأ من نسخة الإنتاج، فنسخة التطوير تعطيك رقمًا لا يشبه ما يراه الناس. وقِس على جهاز وشبكة يشبهان جهاز مستخدميك.",
+      "duration": 8.46
     },
     {
-     "value": "3",
-     "label": "طرق للحفظ في الذاكرة"
+      "id": "kinney-rp-p03",
+      "template": "section",
+      "kicker": "مؤشّرات الويب",
+      "kicker_en": "Web Vitals",
+      "title": "ثلاثة أرقام تحكم الحكم",
+      "title_en": "Three numbers that decide",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "أكبر عنصر ظاهر خلال ثانيتين ونصف",
+        "استجابة التفاعل تحت مئتي مللي ثانية",
+        "انزياح التخطيط أقل من عُشر"
+      ],
+      "reveal_at": "auto",
+      "narration": "ثلاثة أرقام تلخّص التجربة: سرعة ظهور أكبر عنصر، وزمن الاستجابة، واستقرار التخطيط. ولكل واحد منها هدف واضح تسعى إليه.",
+      "duration": 11.83
+    },
+    {
+      "id": "kinney-rp-p04",
+      "template": "section",
+      "kicker": "إعادة التصيير",
+      "kicker_en": "Re-render",
+      "title": "ثلاثة أسباب فقط",
+      "title_en": "Only three reasons",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "تغيّرت حالة المكوّن",
+        "أُعيد تصيير المكوّن الأب",
+        "تغيّرت قيمة السياق"
+      ],
+      "reveal_at": "auto",
+      "narration": "المكوّن يعيد التصيير لثلاثة أسباب: تغيّرت حالته، أو صيّر أبوه، أو تغيّر السياق. وبعض هذا ضروري، وبعضه تراكم لا يخدم أحدًا.",
+      "duration": 11.13
+    },
+    {
+      "id": "kinney-rp-p05",
+      "template": "section",
+      "kicker": "المعمارية",
+      "kicker_en": "The architecture",
+      "title": "عمل يمكن مقاطعته",
+      "title_en": "Work you can interrupt",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "شجرة حالية وشجرة قيد الإعداد",
+        "React تتنازل للمتصفّح بين العقد",
+        "العمل الأهم يسبق الباقي"
+      ],
+      "reveal_at": "auto",
+      "narration": "قبل Fiber كان التصيير متزامنًا، فلا يتوقّف حتى ينتهي. الآن تسير React عقدة بعد عقدة، وتترك للمتصفّح دفة القيادة حين يطلبها.",
+      "duration": 10.37
+    },
+    {
+      "id": "kinney-rp-p06",
+      "template": "section",
+      "kicker": "الأولويات",
+      "kicker_en": "Priorities",
+      "title": "عاجل ومؤجَّل",
+      "title_en": "Urgent and deferred",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "إدخال المستخدم عاجل دائمًا",
+        "التحديث غير العاجل يُعلَن انتقالًا",
+        "العمل الأهم يُنجز أولًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "React تفرز العمل في مسارات، فما جاء من إدخال المستخدم عاجل، وما تعلنه أنت انتقالًا يستطيع الانتظار. فيقع المهم أولًا.",
+      "duration": 10.56
+    },
+    {
+      "id": "kinney-rp-p07",
+      "template": "section",
+      "kicker": "الحفظ في الذاكرة",
+      "kicker_en": "Memoization",
+      "title": "ثلاث أدوات وكلفتها",
+      "title_en": "Three tools, each with a cost",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "احفظ المكوّن حين تثبت خصائصه",
+        "احفظ ناتج حساب مكلف",
+        "ثبّت مرجع الدالة لأبنائك"
+      ],
+      "reveal_at": "auto",
+      "narration": "ثلاث أدوات للحفظ: مكوّن يتخطّى التصيير، وقيمة مكلفة تُخزَّن، ودالة يثبت مرجعها. لكن كلفة المقارنة قد تفوق ما توفّره.",
+      "duration": 8.9
+    },
+    {
+      "id": "kinney-rp-p08",
+      "template": "section",
+      "kicker": "المُصرِّف",
+      "kicker_en": "The compiler",
+      "title": "ما يفعله المُصرِّف عنك",
+      "title_en": "What the compiler does for you",
+      "title_px": 92,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "يطبّق أفضل الممارسات تلقائيًا",
+        "يقدّم السلامة على أي تحسين",
+        "لا يُغني عن الحفظ اليدوي دائمًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "مُصرِّف React يطبّق معظم هذا الحفظ تلقائيًا، ويترك التحسين إذا شكّ في سلامته. أما الحساب المكلف فيبقى مسؤوليتك أنت.",
+      "duration": 8.23
+    },
+    {
+      "id": "kinney-rp-p09",
+      "template": "section",
+      "kicker": "الاستجابة",
+      "kicker_en": "Responsiveness",
+      "title": "أبقِ الكتابة سريعة",
+      "title_en": "Keep typing fast",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 26,
+      "items": [
+        "أعلن التحديث غير العاجل انتقالًا",
+        "أجّل قيمة لا تتحكّم بتحديثها",
+        "اعرض النتيجة قبل رد الخادم"
+      ],
+      "reveal_at": "auto",
+      "narration": "الانتقالات لا تسرّع شيئًا فعليًا، لكنها تجعل الكتابة تبدو فورية. والقيمة المؤجّلة تنتظر الجديدة، والنتيجة المتفائلة تسبق الخادم.",
+      "duration": 10.61
+    },
+    {
+      "id": "kinney-rp-p10",
+      "template": "takeaway",
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In summary",
+      "title": "ما تحمله معك",
+      "title_en": "What you take away",
+      "title_px": 104,
+      "item_px": 38,
+      "item_pad": 24,
+      "items": [
+        "قِس على الإنتاج بمؤشّرات واضحة",
+        "اعرف سبب كل إعادة تصيير",
+        "أعطِ الأولوية لما يراه المستخدم"
+      ],
+      "reveal_at": "auto",
+      "narration": "تخرج بأرقام تقيسها على نسخة الإنتاج، وبفهم لسبب كل إعادة تصيير. وأولوية واضحة لما يراه المستخدم أولًا.",
+      "duration": 8.4
+    },
+    {
+      "id": "kinney-rp-p11",
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "React مع TypeScript",
+      "title_en": "React with TypeScript",
+      "title_px": 84,
+      "byline": "الفيديو العاشر · React مع TypeScript",
+      "url": "/book/kinney/react-typescript/index/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "narration": "بهذا ينتهي فصل أداء React. الفصل التالي يضيف TypeScript إلى مكوّنات React.",
+      "duration": 7.18
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "هذه ملاحظات ورشة عن أداء React، تبدأ من القياس وتنتهي بالانتقالات. القاعدة الأولى فيها أن الأداء يُقاس، ولا يُخمَّن من الإحساس."
-  },
-  {
-   "id": "kinney-rp-p02",
-   "template": "section",
-   "kicker": "قبل القياس",
-   "kicker_en": "Before you measure",
-   "title": "قِس نسخة الإنتاج",
-   "title_en": "Measure the production build",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "نسخة التطوير ليست مقياسًا",
-    "استبدل حزمة العرض بنسخة التهيئة للأداء",
-    "جهاز عادي وشبكة عادية"
-   ],
-   "reveal_at": "auto",
-   "narration": "ابدأ من نسخة الإنتاج، فنسخة التطوير تعطيك رقمًا لا يشبه ما يراه الناس. وقِس على جهاز وشبكة يشبهان جهاز مستخدميك."
-  },
-  {
-   "id": "kinney-rp-p03",
-   "template": "section",
-   "kicker": "مؤشّرات الويب",
-   "kicker_en": "Web Vitals",
-   "title": "ثلاثة أرقام تحكم الحكم",
-   "title_en": "Three numbers that decide",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "أكبر عنصر ظاهر خلال ثانيتين ونصف",
-    "استجابة التفاعل تحت مئتي مللي ثانية",
-    "انزياح التخطيط أقل من عُشر"
-   ],
-   "reveal_at": "auto",
-   "narration": "ثلاثة أرقام تلخّص التجربة: سرعة ظهور أكبر عنصر، وزمن الاستجابة، واستقرار التخطيط. ولكل واحد منها هدف واضح تسعى إليه."
-  },
-  {
-   "id": "kinney-rp-p04",
-   "template": "section",
-   "kicker": "إعادة التصيير",
-   "kicker_en": "Re-render",
-   "title": "ثلاثة أسباب فقط",
-   "title_en": "Only three reasons",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "تغيّرت حالة المكوّن",
-    "أُعيد تصيير المكوّن الأب",
-    "تغيّرت قيمة السياق"
-   ],
-   "reveal_at": "auto",
-   "narration": "المكوّن يعيد التصيير لثلاثة أسباب: تغيّرت حالته، أو صيّر أبوه، أو تغيّر السياق. وبعض هذا ضروري، وبعضه تراكم لا يخدم أحدًا."
-  },
-  {
-   "id": "kinney-rp-p05",
-   "template": "section",
-   "kicker": "المعمارية",
-   "kicker_en": "The architecture",
-   "title": "عمل يمكن مقاطعته",
-   "title_en": "Work you can interrupt",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "شجرة حالية وشجرة قيد الإعداد",
-    "React تتنازل للمتصفّح بين العقد",
-    "العمل الأهم يسبق الباقي"
-   ],
-   "reveal_at": "auto",
-   "narration": "قبل Fiber كان التصيير متزامنًا، فلا يتوقّف حتى ينتهي. الآن تسير React عقدة بعد عقدة، وتترك للمتصفّح دفة القيادة حين يطلبها."
-  },
-  {
-   "id": "kinney-rp-p06",
-   "template": "section",
-   "kicker": "الأولويات",
-   "kicker_en": "Priorities",
-   "title": "عاجل ومؤجَّل",
-   "title_en": "Urgent and deferred",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "إدخال المستخدم عاجل دائمًا",
-    "التحديث غير العاجل يُعلَن انتقالًا",
-    "العمل الأهم يُنجز أولًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "React تفرز العمل في مسارات، فما جاء من إدخال المستخدم عاجل، وما تعلنه أنت انتقالًا يستطيع الانتظار. فيقع المهم أولًا."
-  },
-  {
-   "id": "kinney-rp-p07",
-   "template": "section",
-   "kicker": "الحفظ في الذاكرة",
-   "kicker_en": "Memoization",
-   "title": "ثلاث أدوات وكلفتها",
-   "title_en": "Three tools, each with a cost",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "احفظ المكوّن حين تثبت خصائصه",
-    "احفظ ناتج حساب مكلف",
-    "ثبّت مرجع الدالة لأبنائك"
-   ],
-   "reveal_at": "auto",
-   "narration": "ثلاث أدوات للحفظ: مكوّن يتخطّى التصيير، وقيمة مكلفة تُخزَّن، ودالة يثبت مرجعها. لكن كلفة المقارنة قد تفوق ما توفّره."
-  },
-  {
-   "id": "kinney-rp-p08",
-   "template": "section",
-   "kicker": "المُصرِّف",
-   "kicker_en": "The compiler",
-   "title": "ما يفعله المُصرِّف عنك",
-   "title_en": "What the compiler does for you",
-   "title_px": 92,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "يطبّق أفضل الممارسات تلقائيًا",
-    "يقدّم السلامة على أي تحسين",
-    "لا يُغني عن الحفظ اليدوي دائمًا"
-   ],
-   "reveal_at": "auto",
-   "narration": "مُصرِّف React يطبّق معظم هذا الحفظ تلقائيًا، ويترك التحسين إذا شكّ في سلامته. أما الحساب المكلف فيبقى مسؤوليتك أنت."
-  },
-  {
-   "id": "kinney-rp-p09",
-   "template": "section",
-   "kicker": "الاستجابة",
-   "kicker_en": "Responsiveness",
-   "title": "أبقِ الكتابة سريعة",
-   "title_en": "Keep typing fast",
-   "title_px": 96,
-   "item_px": 36,
-   "item_pad": 26,
-   "items": [
-    "أعلن التحديث غير العاجل انتقالًا",
-    "أجّل قيمة لا تتحكّم بتحديثها",
-    "اعرض النتيجة قبل رد الخادم"
-   ],
-   "reveal_at": "auto",
-   "narration": "الانتقالات لا تسرّع شيئًا فعليًا، لكنها تجعل الكتابة تبدو فورية. والقيمة المؤجّلة تنتظر الجديدة، والنتيجة المتفائلة تسبق الخادم."
-  },
-  {
-   "id": "kinney-rp-p10",
-   "template": "takeaway",
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "In summary",
-   "title": "ما تحمله معك",
-   "title_en": "What you take away",
-   "title_px": 104,
-   "item_px": 38,
-   "item_pad": 24,
-   "items": [
-    "قِس على الإنتاج بمؤشّرات واضحة",
-    "اعرف سبب كل إعادة تصيير",
-    "أعطِ الأولوية لما يراه المستخدم"
-   ],
-   "reveal_at": "auto",
-   "narration": "تخرج بأرقام تقيسها على نسخة الإنتاج، وبفهم لسبب كل إعادة تصيير. وأولوية واضحة لما يراه المستخدم أولًا."
-  },
-  {
-   "id": "kinney-rp-p11",
-   "template": "closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "React مع TypeScript",
-   "title_en": "React with TypeScript",
-   "title_px": 84,
-   "byline": "الفيديو العاشر · React مع TypeScript",
-   "url": "/book/kinney/react-typescript/index/",
-   "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto",
-   "narration": "بهذا ينتهي فصل أداء React. الفصل التالي يضيف TypeScript إلى مكوّنات React."
-  }
- ]
+  ]
 }

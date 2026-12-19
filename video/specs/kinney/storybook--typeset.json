@@ -1,143 +1,150 @@
 {
- "id": "kinney/storybook--typeset",
- "book": "kinney",
- "title": "Type Set (عرض الخطوط باستخدام Typeset)",
- "head_left": "Design Systems in Storybook (أنظمة التصميم)",
- "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "size": [
-  1920,
-  1080
- ],
- "fps": 30,
- "version": 1,
- "poster": {
-  "scene": 0
- },
- "provenance": {
-  "page": "content/kinney/storybook--typeset.md",
-  "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
-  "head": "head_left and head_right are the chapter video's own.",
-  "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
-  "media_gate": "Code-card narration is written long enough for the 15 s floor, so no card needs tail silence.",
-  "closing": "points at the next section in the chapter's manifest order, named by its own title.",
-  "scene_merge": "The import line and the <Meta> line were two cards and are one, because each voiced at 9.1 s and 10.1 s against a 15 s floor that a tail pad can only reach from 12 s. They are one code block on the page, so the card carries both lines and the two voiced sentences were joined into one clip with the seam silence trimmed. The page therefore has 7 scenes, not the 8 first authored."
- },
- "scenes": [
-  {
-   "id": "kinney-st-p01",
-   "template": "title",
-   "title_px": 72,
-   "eyebrow": "عرض الخطوط باستخدام Typeset",
-   "eyebrow_en": "Typeset",
-   "title": "مقياس التنضيد في مكوّن واحد",
-   "title_en": "The type scale in one block",
-   "byline": "Steve Kinney · الدورة الثانية عشرة في هذا الكتاب",
-   "lede": "كما توفّر لوحات الألوان ومعارض الأيقونات مكوّناتها، يوفّر Storybook مكوّنًا يصيّر تنضيد نظام التصميم لديك.",
-   "stats": [
+  "id": "kinney/storybook--typeset",
+  "book": "kinney",
+  "title": "Type Set (عرض الخطوط باستخدام Typeset)",
+  "head_left": "Design Systems in Storybook (أنظمة التصميم)",
+  "head_right": "Lecture 12 of 16 (المحاضرة 12 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30,
+  "version": 1,
+  "poster": {
+    "scene": 0
+  },
+  "provenance": {
+    "page": "content/kinney/storybook--typeset.md",
+    "authored": "2026-12-14 from the page's own text; every card sentence is the page's, and every code card carries the page's own snippet.",
+    "head": "head_left and head_right are the chapter video's own.",
+    "reveal": "Every scene carries reveal_at auto, the title card included, because its numbers sit in .late.",
+    "media_gate": "Code-card narration is written long enough for the 15 s floor, so no card needs tail silence.",
+    "closing": "points at the next section in the chapter's manifest order, named by its own title.",
+    "scene_merge": "The import line and the <Meta> line were two cards and are one, because each voiced at 9.1 s and 10.1 s against a 15 s floor that a tail pad can only reach from 12 s. They are one code block on the page, so the card carries both lines and the two voiced sentences were joined into one clip with the seam silence trimmed. The page therefore has 7 scenes, not the 8 first authored."
+  },
+  "scenes": [
     {
-     "value": "13",
-     "label": "حجمًا في المقياس"
+      "id": "kinney-st-p01",
+      "template": "title",
+      "title_px": 72,
+      "eyebrow": "عرض الخطوط باستخدام Typeset",
+      "eyebrow_en": "Typeset",
+      "title": "مقياس التنضيد في مكوّن واحد",
+      "title_en": "The type scale in one block",
+      "byline": "Steve Kinney · الدورة الثانية عشرة في هذا الكتاب",
+      "lede": "كما توفّر لوحات الألوان ومعارض الأيقونات مكوّناتها، يوفّر Storybook مكوّنًا يصيّر تنضيد نظام التصميم لديك.",
+      "stats": [
+        {
+          "value": "13",
+          "label": "حجمًا في المقياس"
+        },
+        {
+          "value": "400",
+          "label": "وزن واحد"
+        },
+        {
+          "value": "1",
+          "label": "مقطع نصّي"
+        }
+      ],
+      "reveal_at": "auto",
+      "narration": "مكوّن واحد في Storybook يعرض المقياس كاملًا: ثلاثة عشر حجمًا، ووزن واحد، ونصّ عيّنة واحدة.",
+      "duration": 12.08
     },
     {
-     "value": "400",
-     "label": "وزن واحد"
+      "id": "kinney-st-p02",
+      "template": "section",
+      "title_px": 94,
+      "kicker": "المكان",
+      "kicker_en": "Where",
+      "title": "مكوّن مماثل للتنضيد",
+      "title_en": "A component for typography",
+      "items": [
+        "لوحات الألوان ومعارض الأيقونات لها مكوّناتها",
+        "و Typeset مكوّن مماثل للتنضيد",
+        "يوفّره Storybook في حزمة الكتل"
+      ],
+      "reveal_at": "auto",
+      "narration": "مثل لوحات الألوان ومعارض الأيقونات، يوفّر Storybook أيضًا مجموعة مفيدة من المكوّنات لتصيير تنضيد نظام التصميم لديك.",
+      "duration": 12.5
     },
     {
-     "value": "1",
-     "label": "مقطع نصّي"
+      "id": "kinney-st-p03",
+      "template": "section",
+      "title_px": 76,
+      "kicker": "الاستيراد والعنوان",
+      "kicker_en": "Import and title",
+      "title": "من حزمة الكتل إلى عنوان الصفحة",
+      "title_en": "From the blocks package to the page title",
+      "code": "import { Meta, Typeset } from '@storybook/blocks';\n\n<Meta title=\"Typography\" />",
+      "code_caption": "السطران كما في الصفحة",
+      "reveal_at": "auto",
+      "narration": "أول خطوة أن تستورد Meta و Typeset من حزمة الكتل في Storybook، فمنها يأتي ما تحتاجه في هذه الصفحة. ثم اكتب عنوان الصفحة بمكوّن Meta، وهنا Typography، وهو الاسم الذي ستجده في الشريط الجانبي لـ Storybook حين تفتح الصفحة.",
+      "duration": 21.51
+    },
+    {
+      "id": "kinney-st-p05",
+      "template": "section",
+      "title_px": 88,
+      "kicker": "المقاسات",
+      "kicker_en": "Sizes",
+      "title": "المقياس كاملًا",
+      "title_en": "The whole scale",
+      "code": "<Typeset\n  fontSizes={[12, 14, 16, 18, 20,\n    24, 30, 36, 48, 60, 72,\n    96, 128]}\n  fontWeight={400}\n  sampleText={\"The quick brown fox jumps over the lazy dog.\"}\n  fontFamily={\"system-ui, sans-serif\"}\n/>",
+      "code_caption": "ثلاثة عشر حجمًا، من 12 إلى 128",
+      "reveal_at": "auto",
+      "narration": "ومرّر إلى المكوّن مصفوفة المقاسات، وهي هنا ثلاثة عشر حجمًا من اثني عشر إلى مئة وثمانية وعشرين، فيصيّرها كلها في صفحة واحدة.",
+      "duration": 13.22
+    },
+    {
+      "id": "kinney-st-p06",
+      "template": "section",
+      "title_px": 88,
+      "kicker": "العيّنة",
+      "kicker_en": "The sample",
+      "title": "وزن ونصّ ونوع خط",
+      "title_en": "Weight, text and family",
+      "code": "fontWeight={400}\nsampleText={\"The quick brown fox jumps over the lazy dog.\"}\nfontFamily={\"system-ui, sans-serif\"}",
+      "code_caption": "الخصائص الثلاث الباقية",
+      "reveal_at": "auto",
+      "narration": "ومع المقاسات تمرّر ثلاثة أشياء: وزن الخط، ونصّ العيّنة الذي يُعرض بكل حجم، وعائلة الخط. وبهذا ترى تنضيد نظامك كما سيقرأه القارئ.",
+      "duration": 11.3
+    },
+    {
+      "id": "kinney-st-p07",
+      "template": "takeaway",
+      "title_px": 92,
+      "eyebrow": "الخلاصة",
+      "eyebrow_en": "In short",
+      "title": "ثلاثة أسطر",
+      "title_en": "Three lines",
+      "items": [
+        "استورد Meta و Typeset من حزمة الكتل",
+        "واكتب عنوان الصفحة بمكوّن Meta",
+        "ومرّر المقاسات والوزن والعيّنة"
+      ],
+      "reveal_at": "auto",
+      "narration": "الخلاصة ثلاثة أسطر: استورد المكوّنين، واكتب عنوان الصفحة، ومرّر المقاسات والوزن ونصّ العيّنة.",
+      "duration": 6.52
+    },
+    {
+      "id": "kinney-st-p08",
+      "template": "closing",
+      "title_px": 72,
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تنظيم القصص والتوثيق",
+      "title_en": "Organizing Stories and Documentation",
+      "byline": "القسم التالي · تنظيم القصص والتوثيق",
+      "url": "/book/kinney/storybook/naming-and-hierarchy/",
+      "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: تنظيم القصص والتوثيق.",
+      "duration": 4.65
     }
-   ],
-   "reveal_at": "auto",
-   "narration": "مكوّن واحد في Storybook يعرض المقياس كاملًا: ثلاثة عشر حجمًا، ووزن واحد، ونصّ عيّنة واحدة."
-  },
-  {
-   "id": "kinney-st-p02",
-   "template": "section",
-   "title_px": 94,
-   "kicker": "المكان",
-   "kicker_en": "Where",
-   "title": "مكوّن مماثل للتنضيد",
-   "title_en": "A component for typography",
-   "items": [
-    "لوحات الألوان ومعارض الأيقونات لها مكوّناتها",
-    "و Typeset مكوّن مماثل للتنضيد",
-    "يوفّره Storybook في حزمة الكتل"
-   ],
-   "reveal_at": "auto",
-   "narration": "مثل لوحات الألوان ومعارض الأيقونات، يوفّر Storybook أيضًا مجموعة مفيدة من المكوّنات لتصيير تنضيد نظام التصميم لديك."
-  },
-  {
-   "id": "kinney-st-p03",
-   "template": "section",
-   "title_px": 76,
-   "kicker": "الاستيراد والعنوان",
-   "kicker_en": "Import and title",
-   "title": "من حزمة الكتل إلى عنوان الصفحة",
-   "title_en": "From the blocks package to the page title",
-   "code": "import { Meta, Typeset } from '@storybook/blocks';\n\n<Meta title=\"Typography\" />",
-   "code_caption": "السطران كما في الصفحة",
-   "reveal_at": "auto",
-   "narration": "أول خطوة أن تستورد Meta و Typeset من حزمة الكتل في Storybook، فمنها يأتي ما تحتاجه في هذه الصفحة. ثم اكتب عنوان الصفحة بمكوّن Meta، وهنا Typography، وهو الاسم الذي ستجده في الشريط الجانبي لـ Storybook حين تفتح الصفحة."
-  },
-  {
-   "id": "kinney-st-p05",
-   "template": "section",
-   "title_px": 88,
-   "kicker": "المقاسات",
-   "kicker_en": "Sizes",
-   "title": "المقياس كاملًا",
-   "title_en": "The whole scale",
-   "code": "<Typeset\n  fontSizes={[12, 14, 16, 18, 20,\n    24, 30, 36, 48, 60, 72,\n    96, 128]}\n  fontWeight={400}\n  sampleText={\"The quick brown fox jumps over the lazy dog.\"}\n  fontFamily={\"system-ui, sans-serif\"}\n/>",
-   "code_caption": "ثلاثة عشر حجمًا، من 12 إلى 128",
-   "reveal_at": "auto",
-   "narration": "ومرّر إلى المكوّن مصفوفة المقاسات، وهي هنا ثلاثة عشر حجمًا من اثني عشر إلى مئة وثمانية وعشرين، فيصيّرها كلها في صفحة واحدة."
-  },
-  {
-   "id": "kinney-st-p06",
-   "template": "section",
-   "title_px": 88,
-   "kicker": "العيّنة",
-   "kicker_en": "The sample",
-   "title": "وزن ونصّ ونوع خط",
-   "title_en": "Weight, text and family",
-   "code": "fontWeight={400}\nsampleText={\"The quick brown fox jumps over the lazy dog.\"}\nfontFamily={\"system-ui, sans-serif\"}",
-   "code_caption": "الخصائص الثلاث الباقية",
-   "reveal_at": "auto",
-   "narration": "ومع المقاسات تمرّر ثلاثة أشياء: وزن الخط، ونصّ العيّنة الذي يُعرض بكل حجم، وعائلة الخط. وبهذا ترى تنضيد نظامك كما سيقرأه القارئ."
-  },
-  {
-   "id": "kinney-st-p07",
-   "template": "takeaway",
-   "title_px": 92,
-   "eyebrow": "الخلاصة",
-   "eyebrow_en": "In short",
-   "title": "ثلاثة أسطر",
-   "title_en": "Three lines",
-   "items": [
-    "استورد Meta و Typeset من حزمة الكتل",
-    "واكتب عنوان الصفحة بمكوّن Meta",
-    "ومرّر المقاسات والوزن والعيّنة"
-   ],
-   "reveal_at": "auto",
-   "narration": "الخلاصة ثلاثة أسطر: استورد المكوّنين، واكتب عنوان الصفحة، ومرّر المقاسات والوزن ونصّ العيّنة."
-  },
-  {
-   "id": "kinney-st-p08",
-   "template": "closing",
-   "title_px": 72,
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تنظيم القصص والتوثيق",
-   "title_en": "Organizing Stories and Documentation",
-   "byline": "القسم التالي · تنظيم القصص والتوثيق",
-   "url": "/book/kinney/storybook/naming-and-hierarchy/",
-   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto",
-   "narration": "وبهذا ينتهي هذا القسم. والقسم التالي: تنظيم القصص والتوثيق."
-  }
- ]
+  ]
 }

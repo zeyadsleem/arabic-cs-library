@@ -1,38 +1,39 @@
 {
- "id": "kinney/full-stack-typescript--index",
- "book": "kinney",
- "title": "Full Stack TypeScript (TypeScript للويب الكامل)",
- "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
- "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "scenes": [
-  {
-   "template": "closing",
-   "id": "kinney-full-stack-typescript--index-closing",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مساعدك الذكي الشخصي",
-   "title_en": "OpenClaw",
-   "title_px": 88,
-   "byline": "الفيديو السابع · مساعدك الذكي الشخصي",
-   "url": "/book/kinney/openclaw/index/",
-   "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "reveal_at": "auto"
-  }
- ],
- "provenance": {
-  "page": "content/kinney/full-stack-typescript--index.md",
-  "reconstructed": "closing-card only",
-  "read_from": "the served clip's opening frame (static/media/kinney/full-stack-typescript--index-poster.jpg) and its captions (static/media/kinney/full-stack-typescript--index.ar.vtt)",
-  "rebuild_guard": "Closing-card-only spec for a page that has a row in the video map and no spec anywhere in the tree (checked by provenance page, not by filename). head_left, head_right and the course's own Arabic card title were read from the served clip's opening frame; the destination comes from the clip's own closing narration, which says the next chapter moves to OpenClaw, and its Arabic and English names come from the manifest entry for openclaw/index. The closing frame itself was not among the artifacts available here, so the eyebrow, byline and title_px follow the book's standing card rule rather than a frame I could read. fps, size and voice are the book's renderer defaults. No narration, duration or audio reference is asserted: the splice copies the served audio untouched."
- },
- "version": 1
+  "id": "kinney/full-stack-typescript--index",
+  "book": "kinney",
+  "title": "Full Stack TypeScript (TypeScript للويب الكامل)",
+  "head_left": "Full Stack TypeScript (TypeScript للويب الكامل)",
+  "head_right": "Lecture 6 of 16 (المحاضرة 6 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "scenes": [
+    {
+      "template": "closing",
+      "id": "kinney-full-stack-typescript--index-closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مساعدك الذكي الشخصي",
+      "title_en": "OpenClaw",
+      "title_px": 88,
+      "byline": "الفيديو السابع · مساعدك الذكي الشخصي",
+      "url": "/book/kinney/openclaw/index/",
+      "note": "Full Stack TypeScript — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "reveal_at": "auto",
+      "duration": 141.83
+    }
+  ],
+  "provenance": {
+    "page": "content/kinney/full-stack-typescript--index.md",
+    "reconstructed": "closing-card only",
+    "read_from": "the served clip's opening frame (static/media/kinney/full-stack-typescript--index-poster.jpg) and its captions (static/media/kinney/full-stack-typescript--index.ar.vtt)",
+    "rebuild_guard": "Closing-card-only spec for a page that has a row in the video map and no spec anywhere in the tree (checked by provenance page, not by filename). head_left, head_right and the course's own Arabic card title were read from the served clip's opening frame; the destination comes from the clip's own closing narration, which says the next chapter moves to OpenClaw, and its Arabic and English names come from the manifest entry for openclaw/index. The closing frame itself was not among the artifacts available here, so the eyebrow, byline and title_px follow the book's standing card rule rather than a frame I could read. fps, size and voice are the book's renderer defaults. No narration, duration or audio reference is asserted: the splice copies the served audio untouched."
+  },
+  "version": 1
 }
