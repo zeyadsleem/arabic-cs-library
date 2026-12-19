@@ -1584,6 +1584,26 @@
       "sha256": "a4319bcfb86bd5f7cd6a998c0312585c09150b42e707b883a6200b14435ded5e",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_divide_and_conquer/summary/": {
+      "label": "الفصل الثاني عشر · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_divide_and_conquer--summary.mp4",
+      "poster": "/media/hello-algo/chapter_divide_and_conquer--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_divide_and_conquer--summary.ar.vtt",
+      "duration": "2:02",
+      "bytes": 2668994,
+      "sha256": "9a5812ca72354caabe6bc68ecb6ce21c45b8b424e2f299b038129955ce6a3859",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_graph/graph_operations/": {
+      "label": "الفصل التاسع · العمليات الأساسية على الرسوم البيانية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_graph--graph_operations.mp4",
+      "poster": "/media/hello-algo/chapter_graph--graph_operations-poster.jpg",
+      "captions": "/media/hello-algo/chapter_graph--graph_operations.ar.vtt",
+      "duration": "2:05",
+      "bytes": 2755121,
+      "sha256": "d6fcb7cb74c381e83e9d8ac289602680b6174c9dbeae2ad5615b5d88245b38e5",
+      "added": "2026-12-19"
+    },
     "/book/hello-algo/chapter_hello_algo/index/": {
       "label": "الفيديو الأول · المقدمة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/chapter_hello_algo--index-v3.mp4",
@@ -1693,6 +1713,26 @@
       "duration": "2:42",
       "bytes": 3337963,
       "sha256": "bbe26f080cf9f809a5b72b4b9ec69ea112150a931df6fa2fbdddcba3df842e60",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_searching/summary/": {
+      "label": "الفصل العاشر · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--summary.mp4",
+      "poster": "/media/hello-algo/chapter_searching--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_searching--summary.ar.vtt",
+      "duration": "2:07",
+      "bytes": 2669867,
+      "sha256": "700cba7009f9f16abb73a8414c95fa3d219e619ab2642ee37dac4095f344d372",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_sorting/index/": {
+      "label": "الفصل الحادي عشر · الترتيب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_sorting--index.mp4",
+      "poster": "/media/hello-algo/chapter_sorting--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_sorting--index.ar.vtt",
+      "duration": "1:50",
+      "bytes": 2463974,
+      "sha256": "38d5180e28f5476370095f043230202182f4624b9c02d167c9cc0047961976ca",
       "added": "2026-12-19"
     },
     "/book/hono/agents/index/": {
