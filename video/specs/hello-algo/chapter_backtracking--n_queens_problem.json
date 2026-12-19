@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_backtracking--n_queens_problem",
- "book": "hello-algo",
- "title": "N-Queens Problem (مسألة الملكات n)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Backtracking (التتبّع الرجعي)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_backtracking--n_queens_problem.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--n-queens-problem-p01",
-   "kicker": "القيد",
-   "kicker_en": "The constraint",
-   "title": "لا تهديد بين ملكتين",
-   "title_en": "No queen threatens another",
-   "items": [
-    "الملكة تهاجم صفها وعمودها وقطريها",
-    "فرتّب الملكات بلا تهديد",
-    "وللأقطار نوعان رئيسي ومضاد"
-   ],
-   "narration": "فق قواعد الشطرنج تستطيع الملكة مهاجمة أي قطعة في الصف نفسه أو العمود نفسه أو القطر نفسه. وبمعطى عدد من الملكات ورقعة مربّعة بعدد الصفوف نفسه، المطلوب ترتيب لا تستطيع فيه أي ملكتين مهاجمة إحداهما الأخرى. ورقعة الشطرنج كلها في كل لحظة هي الحالة، ومربّعاتها هي الخيارات، والقيود ثلاثة: الصف والعمود والقطر، والقطر نوعان: رئيسي ومضاد.",
-   "duration": 35.0,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_backtracking--n_queens_problem",
+  "book": "hello-algo",
+  "title": "N-Queens Problem (مسألة الملكات n)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Backtracking (التتبّع الرجعي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--n-queens-problem-p02",
-   "kicker": "صفًّا بصف",
-   "kicker_en": "Row by row",
-   "title": "ملكة في كل صف",
-   "title_en": "One queen per row",
-   "items": [
-    "عدد الملكات كعدد الصفوف",
-    "فكل صف يحمل ملكة واحدة",
-    "والوضع صفًّا بصف تشذيب بذاته"
-   ],
-   "narration": "بما أن عدد الملكات وعدد صفوف الرقعة متساويان، نستنتج أن كل صف يحمل ملكة واحدة فقط. ولهذا نعتمد استراتيجية الوضع صفًّا بصف: نبدأ من الصف الأول ونضع ملكة واحدة في كل صف حتى يكتمل الصف الأخير. وفي جوهر الأمر تؤدي هذه الاستراتيجية وظيفة التشذيب، إذ تتجنّب كل الفروع التي تظهر فيها ملكتان في الصف نفسه.",
-   "duration": 34.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--n-queens-problem-p03",
-   "kicker": "الأعمدة",
-   "kicker_en": "Columns",
-   "title": "عمود مشغول",
-   "title_en": "An occupied column",
-   "items": [
-    "مصفوفة تسجّل أعمدة الملكات",
-    "فتُشذَّب الأعمدة المشغولة",
-    "وتُحدَّث نزولًا وصعودًا"
-   ],
-   "narration": "لتحقيق قيد العمود نستخدم مصفوفة منطقية بطول عدد الصفوف تسجّل ما إذا كان في كل عمود ملكة. وقبل كل قرار وضع نستخدمها لتشذيب الأعمدة التي تحتوي ملكات، ونحدّث حالتها ديناميكيًّا أثناء التتبّع الرجعي: نضبطها عند الوضع ونعيدها عند الرجوع، وإلا بقيت آثار الملكات المرفوعة.",
-   "duration": 27.5,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_backtracking--n_queens_problem.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-backtracking--n-queens-problem-p04",
-   "kicker": "الأقطار",
-   "kicker_en": "Diagonals",
-   "title": "فرق ومجموع",
-   "title_en": "A difference and a sum",
-   "items": [
-    "في القطر الرئيسي الفرق ثابت",
-    "وفي المضاد المجموع ثابت",
-    "فمصفوفتان بعدد الأقطار"
-   ],
-   "narration": "أما الأقطار فالتحدّي فيها إيجاد النمط الذي يميّز خانات القطر الواحد. ففي القطر الرئيسي تكون قيمة الفرق بين فهرس الصف وفهرس العمود ثابتة لجميع مربّعاته، فإذا تساوى مربّعان في هذا الفرق فهما على القطر نفسه. وفي القطر المضاد تكون قيمة المجموع ثابتة. فنستخدم مصفوفتين تسجّلان ما إذا كانت هناك ملكة على كل قطر، وعدد الأقطار في كل اتجاه يساوي ضعف عدد الصفوف ناقص واحد. ويكون الزمن في حدود العاملي مضروبًا في مربّع العدد، والمساحة تربيعية، والتشذيب بالقيود يجعل البحث عمليًّا أفضل من هذا الحد.",
-   "duration": 52.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-backtracking--n-queens-problem-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "ملخص",
-   "title_en": "Summary",
-   "title_px": 88,
-   "byline": "الفصل الثالث عشر · ملخص",
-   "url": "/book/hello-algo/chapter_backtracking/summary/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية ملخص الفصل الثالث عشر.",
-   "reveal_at": "auto",
-   "duration": 6.27
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--n-queens-problem-p01",
+      "kicker": "القيد",
+      "kicker_en": "The constraint",
+      "title": "لا تهديد بين ملكتين",
+      "title_en": "No queen threatens another",
+      "items": [
+        "الملكة تهاجم صفها وعمودها وقطريها",
+        "فرتّب الملكات بلا تهديد",
+        "وللأقطار نوعان رئيسي ومضاد"
+      ],
+      "narration": "بحسب قواعد الشطرنج تستطيع الملكة مهاجمة أي قطعة في الصف نفسه أو العمود نفسه أو القطر نفسه. وبمعطى عدد من الملكات ورقعة مربّعة بعدد الصفوف نفسه، المطلوب ترتيب لا تستطيع فيه أي ملكتين مهاجمة إحداهما الأخرى. ورقعة الشطرنج كلها في كل لحظة هي الحالة، ومربّعاتها هي الخيارات، والقيود ثلاثة: الصف والعمود والقطر، والقطر نوعان: رئيسي ومضاد.",
+      "duration": 35.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--n-queens-problem-p02",
+      "kicker": "صفًّا بصف",
+      "kicker_en": "Row by row",
+      "title": "ملكة في كل صف",
+      "title_en": "One queen per row",
+      "items": [
+        "عدد الملكات كعدد الصفوف",
+        "فكل صف يحمل ملكة واحدة",
+        "والوضع صفًّا بصف تشذيب بذاته"
+      ],
+      "narration": "بما أن عدد الملكات وعدد صفوف الرقعة متساويان، نستنتج أن كل صف يحمل ملكة واحدة فقط. ولهذا نعتمد استراتيجية الوضع صفًّا بصف: نبدأ من الصف الأول ونضع ملكة واحدة في كل صف حتى يكتمل الصف الأخير. وفي جوهر الأمر تؤدي هذه الاستراتيجية وظيفة التشذيب، إذ تتجنّب كل الفروع التي تظهر فيها ملكتان في الصف نفسه.",
+      "duration": 34.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--n-queens-problem-p03",
+      "kicker": "الأعمدة",
+      "kicker_en": "Columns",
+      "title": "عمود مشغول",
+      "title_en": "An occupied column",
+      "items": [
+        "مصفوفة تسجّل أعمدة الملكات",
+        "فتُشذَّب الأعمدة المشغولة",
+        "وتُحدَّث نزولًا وصعودًا"
+      ],
+      "narration": "لتحقيق قيد العمود نستخدم مصفوفة منطقية بطول عدد الصفوف تسجّل ما إذا كان في كل عمود ملكة. وقبل كل قرار وضع نستخدمها لتشذيب الأعمدة التي تحتوي ملكات، ونحدّث حالتها ديناميكيًّا أثناء التتبّع الرجعي: نضبطها عند الوضع ونعيدها عند الرجوع، وإلا بقيت آثار الملكات المرفوعة.",
+      "duration": 27.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-backtracking--n-queens-problem-p04",
+      "kicker": "الأقطار",
+      "kicker_en": "Diagonals",
+      "title": "فرق ومجموع",
+      "title_en": "A difference and a sum",
+      "items": [
+        "في القطر الرئيسي الفرق ثابت",
+        "وفي المضاد المجموع ثابت",
+        "فمصفوفتان بعدد الأقطار"
+      ],
+      "narration": "أما الأقطار فالتحدّي فيها إيجاد النمط الذي يميّز خانات القطر الواحد. ففي القطر الرئيسي تكون قيمة الفرق بين فهرس الصف وفهرس العمود ثابتة لجميع مربّعاته، فإذا تساوى مربّعان في هذا الفرق فهما على القطر نفسه. وفي القطر المضاد تكون قيمة المجموع ثابتة. فنستخدم مصفوفتين تسجّلان ما إذا كانت هناك ملكة على كل قطر، وعدد الأقطار في كل اتجاه يساوي ضعف عدد الصفوف ناقص واحد. ويكون الزمن في حدود العاملي مضروبًا في مربّع العدد، والمساحة تربيعية، والتشذيب بالقيود يجعل البحث عمليًّا أفضل من هذا الحد.",
+      "duration": 52.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-backtracking--n-queens-problem-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملخص",
+      "title_en": "Summary",
+      "title_px": 88,
+      "byline": "الفصل الثالث عشر · ملخص",
+      "url": "/book/hello-algo/chapter_backtracking/summary/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ملخص الفصل الثالث عشر.",
+      "reveal_at": "auto",
+      "duration": 6.27
+    }
+  ]
 }
