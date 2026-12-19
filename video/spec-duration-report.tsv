@@ -96,6 +96,7 @@ backend-first-principles/rest-design--design-first.json	content/backend-first-pr
 mathematics-for-cs/1-0-overview.json	content/mathematics-for-cs/ch01-what-is-a-proof--index.md	61.00	4	4	84.00	+23.00	1.00
 mathematics-for-cs/ch05-induction-3.json	content/mathematics-for-cs/ch05-induction--sec-strong-vs-induction-vs-well-ordering.md	138.00	9	9	115.00	-23.00	2.25
 ostep/vm-dialogue.json	content/ostep/vm-dialogue--index.md	153.00	8	8	130.00	-23.00	2.00
+sicp/4-3-amb-and-search.json	content/sicp/c4-metalinguistic-abstraction--4-3.md	249.00	11	11	226.45	-22.55	2.75
 ostep/threads-api.json	content/ostep/threads-api--index.md	130.00	7	7	108.30	-21.70	1.75
 backend-first-principles/rest-design--naming-and-docs.json	content/backend-first-principles/rest-design--naming-and-docs.md	58.00	5	5	79.00	+21.00	1.25
 mathematics-for-cs/3-5-sat-problem.json	content/mathematics-for-cs/ch03-logical-formulas--sec-sat-problem.md	79.00	5	5	100.00	+21.00	1.25
