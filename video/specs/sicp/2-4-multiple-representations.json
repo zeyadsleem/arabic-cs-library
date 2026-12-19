@@ -34,7 +34,8 @@
       "narration": "حتى الآن كان لكل بيانات تمثيل واحد. الآن نريد بيانات لها أكثر من تمثيل في الوقت نفسه، ويعمل البرنامج معها كلها. سنرى هذا على الأعداد المركّبة: تمثيل مستطيل وتمثيل قطبي، ثم نتعلم كيف نتعامل مع الاثنين دون أن يتخاصم التمثيلان.",
       "reveal_at": "auto",
       "kicker": "القسم 2.4 · الفصل الثاني",
-      "kicker_en": "Section 2.4 · Chapter 2"
+      "kicker_en": "Section 2.4 · Chapter 2",
+      "duration": 21.34
     },
     {
       "template": "section",
@@ -52,7 +53,8 @@
       "narration": "العدد المركّب يمكن أن يمثّل بجزئه الحقيقي والتخيّلي، ويمكن أن يمثّل بمقداره وزاويته. الجمع طبيعي في التمثيل الأول، والضرب والقسمة طبيعيان في الثاني. فلا تمثيل واحد يخدم كل العمليات، ولهذا نريد الاثنين معًا.",
       "reveal_at": "auto",
       "kicker": "لماذا",
-      "kicker_en": "Why"
+      "kicker_en": "Why",
+      "duration": 20.15
     },
     {
       "template": "section",
@@ -70,7 +72,8 @@
       "narration": "نكتب الواجهة كاملة: الجزء الحقيقي، والجزء التخيّلي، والمقدار، والزاوية. الإجراء الأعلى، مثل جمع عددين مركّبين، يستعمل هذه الأسماء ولا يعرف أي تمثيل تحتها. ثم لكل تمثيل تنفيذه الخاص.",
       "reveal_at": "auto",
       "kicker": "العمليات",
-      "kicker_en": "The operations"
+      "kicker_en": "The operations",
+      "duration": 19.62
     },
     {
       "template": "section",
@@ -89,7 +92,8 @@
       "kicker": "البنّاؤون",
       "kicker_en": "The constructors",
       "code": "(define (add-complex z1 z2)\n  (make-from-real-imag\n   (+ (real-part z1) (real-part z2))\n   (+ (imag-part z1) (imag-part z2))))\n\n(define (mul-complex z1 z2)\n  (make-from-mag-ang\n   (* (magnitude z1) (magnitude z2))\n   (+ (angle z1) (angle z2))))",
-      "code_caption": "من 2.4.1"
+      "code_caption": "من 2.4.1",
+      "duration": 19.19
     },
     {
       "template": "section",
@@ -107,7 +111,8 @@
       "narration": "لكن كيف نعرف أي تمثيل بين أيدينا؟ نضع على البيانات وسمًا: اسم التمثيل. فتصبح البيانات موسومة، ويمكن قراءة الوسم بـ type-tag والمحتوى بـ contents. الوسم هو الذي يوجّه البرنامج إلى التنفيذ الصحيح.",
       "reveal_at": "auto",
       "kicker": "الوسوم",
-      "kicker_en": "Tags"
+      "kicker_en": "Tags",
+      "duration": 18.26
     },
     {
       "template": "section",
@@ -127,7 +132,8 @@
       "kicker": "التوجيه",
       "kicker_en": "Dispatch",
       "code": "(define (real-part z)\n  (cond ((eq? (type-tag z) 'rectangular)\n         (real-part-rectangular (contents z)))\n        ((eq? (type-tag z) 'polar)\n         (real-part-polar (contents z)))\n        (else (error \"unknown type\" (type-tag z)))))",
-      "code_caption": "من 2.4.2"
+      "code_caption": "من 2.4.2",
+      "duration": 20.43
     },
     {
       "template": "section",
@@ -145,7 +151,8 @@
       "narration": "لكن سلسلة cond تطول مع كل تمثيل جديد. البديل أن نضع التنفيذات في جدول: نسجّل باسم العملية ونوع الوسم، ونقرأ بـ get. صار الاختيار بيانات لا شيفرة، وهذا هو جوهر البرمجة الموجّهة بالبيانات.",
       "reveal_at": "auto",
       "kicker": "الجدول",
-      "kicker_en": "The table"
+      "kicker_en": "The table",
+      "duration": 17.97
     },
     {
       "template": "section",
@@ -163,7 +170,8 @@
       "narration": "المكسب الأكبر أن النظام صار قابلًا للإضافة: كل تمثيل يأتي في حزمة تسجّل عملياتها في الجدول. إضافة تمثيل ثالث لا تمسّ الأول ولا الثاني ولا الإجراءات العامة. هذا ما نسمّيه الإضافة، وهي معيار جودة التصميم هنا.",
       "reveal_at": "auto",
       "kicker": "الإضافة",
-      "kicker_en": "Additivity"
+      "kicker_en": "Additivity",
+      "duration": 18.37
     },
     {
       "template": "section",
@@ -181,7 +189,8 @@
       "narration": "هناك تنظيم ثالث للأمر نفسه: بدلًا من أن نوجّه من الخارج، نعطي البيانات نفسها القدرة على التنفيذ. يصبح العدد المركّب إجراءً يقبل اسم العملية ويعيد التنفيذ المناسب. هذا تمرير الرسائل، وهو الشكل الذي ستلتقي به مرة أخرى في الفصل الثالث.",
       "reveal_at": "auto",
       "kicker": "تمرير الرسائل",
-      "kicker_en": "Message passing"
+      "kicker_en": "Message passing",
+      "duration": 21.94
     },
     {
       "template": "takeaway",
@@ -199,7 +208,8 @@
       ],
       "id": "sicp-2-4-p10",
       "narration": "الخلاصة: حين تتعدد التمثيلات نحتاج وسمًا يقول أيها بين أيدينا، وجدولًا يوجّه إلى التنفيذ، وتصميمًا يسمح بإضافة تمثيل جديد دون لمس القديم. الواجهة تبقى ثابتة، والتمثيلات تتكاثر تحتها، وهذا هو التجريد في أقوى صوره.",
-      "reveal_at": "auto"
+      "reveal_at": "auto",
+      "duration": 19.8
     },
     {
       "template": "closing",
@@ -214,7 +224,7 @@
       "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
       "narration": "في الصفحة التالية أنظمة ذات عمليّات عامّة.",
       "reveal_at": "auto",
-      "duration": 6.27
+      "duration": 2.02
     }
   ],
   "provenance": {

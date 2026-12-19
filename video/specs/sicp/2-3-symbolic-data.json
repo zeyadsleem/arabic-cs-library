@@ -34,7 +34,8 @@
       "narration": "حتى الآن كانت بياناتنا أعدادًا. الآن نريد أن نتعامل مع الرموز نفسها: أسماء المتغيّرات، والعمليات، والتعبيرات كاملة. سنرى أن التعبير الجبري يمكن أن يكون بيانات، وأن نكتب إجراءً يشتقّه، ثم ننتقل إلى تمثيل المجموعات وترميز هوفمان.",
       "reveal_at": "auto",
       "kicker": "القسم 2.3 · الفصل الثاني",
-      "kicker_en": "Section 2.3 · Chapter 2"
+      "kicker_en": "Section 2.3 · Chapter 2",
+      "duration": 22.24
     },
     {
       "template": "section",
@@ -54,7 +55,8 @@
       "kicker": "الفكرة",
       "kicker_en": "The idea",
       "code": "(define a 1)\n(define b (quote a))   ; b هو الرمز a\n(define c 'a)          ; نفس الشيء\n(eq? 'a 'a)            ; #t\n(eq? 'a 'b)            ; #f",
-      "code_caption": "من 2.3.1"
+      "code_caption": "من 2.3.1",
+      "duration": 17.29
     },
     {
       "template": "section",
@@ -72,7 +74,8 @@
       "narration": "الرمز ليس نصًّا. النص سلسلة محارف تُقارن محرفًا محرفًا، أما الرمز فشيء واحد يُقارن بالهوية. ولهذا نستعمل eq? مع الرموز، وهي المقارنة التي تبني عليها كل العمليات الرمزية في هذا القسم.",
       "reveal_at": "auto",
       "kicker": "الرمز ليس نصًّا",
-      "kicker_en": "A symbol is not a string"
+      "kicker_en": "A symbol is not a string",
+      "duration": 20.06
     },
     {
       "template": "section",
@@ -91,7 +94,8 @@
       "kicker": "مثال",
       "kicker_en": "An example",
       "code": "(define (deriv exp var)\n  (cond ((number? exp) 0)\n        ((variable? exp)\n         (if (same-variable? exp var) 1 0))\n        ((sum? exp)\n         (make-sum (deriv (addend exp) var)\n                   (deriv (augend exp) var)))\n        ((product? exp) (make-product ...))\n        (else (error \"unknown type\" exp))))",
-      "code_caption": "من 2.3.2"
+      "code_caption": "من 2.3.2",
+      "duration": 17.94
     },
     {
       "template": "section",
@@ -109,7 +113,8 @@
       "narration": "لاحظ ما لم نفعله: لم نقل كيف يُمثَّل المجموع. اكتفينا بـ make-sum و addend و augend. أي أن الاشتقاق مكتوب فوق واجهة، ويمكن تغيير تمثيل التعبير تحته دون أن يتغيّر سطر واحد من الاشتقاق. هذا هو نفس فصل المستويات الذي تعلّمناه في تجريد البيانات.",
       "reveal_at": "auto",
       "kicker": "الفصل بين المستويين",
-      "kicker_en": "Separating the levels"
+      "kicker_en": "Separating the levels",
+      "duration": 25.34
     },
     {
       "template": "section",
@@ -127,7 +132,8 @@
       "narration": "المثال الثاني: المجموعات. نريد عمليتين فقط: هل العنصر في المجموعة، وأضف عنصرًا. ويبدو أن التمثيل تفصيل لا يهم، لكنه يهم: التمثيل هو الذي يحدّد تكلفة العملية، وسنرى ثلاثة تمثيلات لنفس الواجهة.",
       "reveal_at": "auto",
       "kicker": "المجموعات",
-      "kicker_en": "Sets"
+      "kicker_en": "Sets",
+      "duration": 21.69
     },
     {
       "template": "section",
@@ -145,7 +151,8 @@
       "narration": "في قائمة غير مرتّبة نفحص عنصرًا بعد عنصر حتى نجد أو ننتهي: n خطوة. فإن رتّبنا القائمة، أمكننا التوقف حين نتجاوز العنصر المطلوب، فيصير المتوسط نصف n. الواجهة لم تتغيّر، والثمن انخفض.",
       "reveal_at": "auto",
       "kicker": "التكلفة",
-      "kicker_en": "The cost"
+      "kicker_en": "The cost",
+      "duration": 17.99
     },
     {
       "template": "section",
@@ -163,7 +170,8 @@
       "narration": "التمثيل الثالث أقوى: شجرة بحث ثنائية. كل عقدة تحمل عنصرًا، وما دونه في فرع، وما فوقه في الفرع الآخر. فكل مقارنة تُسقط نصف الشجرة، والثمن هو ارتفاع الشجرة. شجرة متوازنة تعطي لوغاريتم n.",
       "reveal_at": "auto",
       "kicker": "الأشجار",
-      "kicker_en": "Trees"
+      "kicker_en": "Trees",
+      "duration": 19.57
     },
     {
       "template": "section",
@@ -181,7 +189,8 @@
       "narration": "المثال الثالث يعود إلى الرموز من جهة أخرى: ترميز حروف ملف نصّي. الفكرة أن الحرف الشائع يستحق ترميزًا قصيرًا، والنادر ترميزًا طويلًا، وأن الشجرة تُبنى من الأوزان: نضمّ الأخفّين في كل خطوة. والنتيجة ترميز بادئي لا يلتبس.",
       "reveal_at": "auto",
       "kicker": "هوفمان",
-      "kicker_en": "Huffman"
+      "kicker_en": "Huffman",
+      "duration": 20.72
     },
     {
       "template": "takeaway",
@@ -199,7 +208,8 @@
       ],
       "id": "sicp-2-3-p10",
       "narration": "الخلاصة: حين تصبح الرموز بيانات، يستطيع البرنامج أن يقرأ تعبيرًا ويشتقّه ويحلّله، لا أن يحسب عددًا فقط. وهذا ما يفتح الباب لكل ما يأتي: التفاضل، والمجموعات، والترميز، ثم المفسّر نفسه في الفصل الرابع.",
-      "reveal_at": "auto"
+      "reveal_at": "auto",
+      "duration": 21.2
     },
     {
       "template": "closing",
@@ -214,7 +224,7 @@
       "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
       "narration": "في الصفحة التالية تمثيلات متعدّدة للبيانات المجرّدة.",
       "reveal_at": "auto",
-      "duration": 6.27
+      "duration": 4.79
     }
   ],
   "provenance": {

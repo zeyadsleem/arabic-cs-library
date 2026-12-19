@@ -33,7 +33,8 @@
       "id": "sicp-2-2-p01",
       "narration": "بزوج واحد فقط يمكن بناء ما لا حدّ له. التسلسل سلسلة أزواج، والشجرة تسلسلٌ من أبناء، وكلٌّ منهما مبنيّ من الزوج نفسه. هذه هي خاصّيّة الإغلاق: عناصر البنية يمكن أن تكون بنًى من النوع نفسه.",
       "reveal_at": "auto",
-      "title_en": "Hierarchical Data and the Closure Property"
+      "title_en": "Hierarchical Data and the Closure Property",
+      "duration": 23.98
     },
     {
       "template": "section",
@@ -51,7 +52,8 @@
       "code_caption": "من 2.2.1",
       "id": "sicp-2-2-p02",
       "narration": "التسلسل يمثَّل كسلسلة أزواج: كل زوج يحمل عنصرًا وذيول التسلسل. car يعطينا الرأس، وcdr الذيل، وnil تنهي السلسلة. لا شيء جديد في التمثيل، لكن الشكل الذي ينتج عنه هو ما نسمّيه قائمة.",
-      "reveal_at": "auto"
+      "reveal_at": "auto",
+      "duration": 23.14
     },
     {
       "template": "section",
@@ -67,7 +69,8 @@
       ],
       "id": "sicp-2-2-p03",
       "narration": "فوق هذا التمثيل نكتب العمليّات التي نستخدمها فعلًا: الطول، والوصل، والتطبيق على كل عنصر. وكلها إجراءات تعاودية قصيرة، تعمل على الرأس ثم تستدعي نفسها على الذيل. الشكل يتكرّر في كل واحدة.",
-      "reveal_at": "auto"
+      "reveal_at": "auto",
+      "duration": 21.5
     },
     {
       "template": "takeaway",
@@ -83,7 +86,8 @@
       "id": "sicp-2-2-p04",
       "narration": "map هي المثال الأنقى: تأخذ إجراءً وقائمة، وتُعيد قائمة نتائجه على كل عنصر. لا حلقة ولا عدّاد، فقط رأس وذيل واستدعاء. وهي إجراء عالٍ الرتبة بالمعنى الذي رأيناه في الفصل الأول.",
       "reveal_at": "auto",
-      "eyebrow": "map"
+      "eyebrow": "map",
+      "duration": 20.67
     },
     {
       "template": "section",
@@ -99,7 +103,8 @@
       ],
       "id": "sicp-2-2-p05",
       "narration": "الشجرة قائمة أبنائها قوائم. count-leaves تعدّ الأوراق بتعاودٍ على الأبناء: إن كان العنصر ورقةً عدّه، وإن كان فرعًا هبط فيه. الشكل نفسه، لكن على بنية أعمق، وهنا يظهر لماذا سُمّي التعاود شجريًّا.",
-      "reveal_at": "auto"
+      "reveal_at": "auto",
+      "duration": 21.79
     },
     {
       "template": "section",
@@ -115,7 +120,8 @@
       ],
       "id": "sicp-2-2-p06",
       "narration": "scale-tree تأخذ شجرة وعاملًا، وتُعيد شجرة بالشكل نفسه وكل ورقة مضروبة. لاحظ أنّ الإجراء لا يعرف نوع الشجرة؛ يعرف فقط كيف ينزل فيها. هذا الفصل بين الشكل والعمليّة هو ما يجعل الإجراء عامًّا.",
-      "reveal_at": "auto"
+      "reveal_at": "auto",
+      "duration": 19.33
     },
     {
       "template": "section",
@@ -131,7 +137,8 @@
       ],
       "id": "sicp-2-2-p07",
       "narration": "هنا نصل إلى الفكرة القوية: التسلسل واجهة لا تمثيل. accumulate وfilter تُكتب مرة واحدة، وتعمل على أي تسلسل يقدّم car وcdr وnull?. من يغيّر التمثيل لا يمسّ هذه العمليّات، وهي نفسها التي ستخدمنا في بقية الفصل.",
-      "reveal_at": "auto"
+      "reveal_at": "auto",
+      "duration": 20.67
     },
     {
       "template": "takeaway",
@@ -148,7 +155,8 @@
       "narration": "الواجهة أطول عمرًا من التمثيل. التمثيل قد يتغيّر لأداءٍ أو لمساحة، أما العمليّات التي وعدنا بها فتبقى. هذا ما يجعل بناء طبقاتٍ ممكنًا: كل طبقة تعتمد على الوعد لا على التفاصيل.",
       "reveal_at": "auto",
       "eyebrow": "العقد",
-      "eyebrow_en": "The contract"
+      "eyebrow_en": "The contract",
+      "duration": 19.71
     },
     {
       "template": "section",
@@ -164,7 +172,8 @@
       ],
       "id": "sicp-2-2-p09",
       "narration": "القسم يختم بلغةٍ صغيرة لرسم الصور. الرسّام إجراء يأخذ إطارًا ويرسم داخله، والتركيب above وbeside يُنتجان صورًا من صور. لا شيء هنا عن الرسم نفسه؛ كل شيء عن تركيب إجراءاتٍ تُنتج إجراءات.",
-      "reveal_at": "auto"
+      "reveal_at": "auto",
+      "duration": 21.7
     },
     {
       "template": "takeaway",
@@ -181,7 +190,8 @@
       "narration": "من زوج واحد بنينا القوائم والأشجار ولغة رسم. القوّة ليست في تعقيد الأدوات، بل في أنّ ناتج التركيب يمكن أن يُركَّب مرّة أخرى. هذا هو الإغلاق، وهو ما يجعل بنيةً صغيرة تكفي لبناء ما لا حدّ له.",
       "reveal_at": "auto",
       "eyebrow": "الخلاصة",
-      "eyebrow_en": "In summary"
+      "eyebrow_en": "In summary",
+      "duration": 19.75
     },
     {
       "template": "closing",
@@ -196,7 +206,7 @@
       "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
       "narration": "في الصفحة التالية البيانات الرمزيّة.",
       "reveal_at": "auto",
-      "duration": 4.48
+      "duration": 2.49
     }
   ],
   "provenance": {

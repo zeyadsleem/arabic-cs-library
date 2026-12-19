@@ -34,7 +34,8 @@
       "narration": "القسم الأخير من هذا الفصل يجمع كل ما سبق: نريد عملية جمع واحدة تعمل مع الأعداد العادية والكسور والأعداد المركّبة. لا نكتب جمعًا لكل نوع، بل عملية عامة تُسجّل لكل نوع تنفيذه. ثم ننتقل إلى الإكراه، والجبر الرمزي.",
       "reveal_at": "auto",
       "kicker": "القسم 2.5 · الفصل الثاني",
-      "kicker_en": "Section 2.5 · Chapter 2"
+      "kicker_en": "Section 2.5 · Chapter 2",
+      "duration": 22.04
     },
     {
       "template": "section",
@@ -52,7 +53,8 @@
       "narration": "الفكرة أن نسمّي العملية باسم واحد: add. وتحت الاسم جدول يحمل تنفيذًا لكل نوع: جمع عددين عاديين، وجمع كسرين، وجمع عددين مركّبين. المتصل يكتب add ولا يبالي بالنوع، والنظام يختار التنفيذ من الوسوم.",
       "reveal_at": "auto",
       "kicker": "الفكرة",
-      "kicker_en": "The idea"
+      "kicker_en": "The idea",
+      "duration": 21.58
     },
     {
       "template": "section",
@@ -72,7 +74,8 @@
       "kicker": "التسجيل",
       "kicker_en": "Registration",
       "code": "(define (install-complex-package)\n  (put 'add '(complex complex)\n       (lambda (z1 z2) (make-from-real-imag\n                        (+ (real-part z1) (real-part z2))\n                        (+ (imag-part z1) (imag-part z2)))))\n  (put 'mul '(complex complex) ...))",
-      "code_caption": "من 2.5.1"
+      "code_caption": "من 2.5.1",
+      "duration": 20.26
     },
     {
       "template": "section",
@@ -90,7 +93,8 @@
       "narration": "لكن ماذا لو جمعنا عددًا عاديًا وكسرًا؟ لا يوجد تنفيذ مسجّل للزوج المختلف. هنا يظهر السؤال الحقيقي في هذا القسم: كيف نتعامل مع أنواع مختلفة في العملية نفسها دون أن نكتب كل الأزواج الممكنة؟",
       "reveal_at": "auto",
       "kicker": "الخلط",
-      "kicker_en": "Mixing types"
+      "kicker_en": "Mixing types",
+      "duration": 18.83
     },
     {
       "template": "section",
@@ -108,7 +112,8 @@
       "narration": "الحل الأول هو الإكراه: تحويل أحد النوعين إلى الآخر. العدد العادي يصبح كسرًا بمقام واحد، ثم تصير العملية جمع كسرين. نحتاج إجراءات تحويل مسجّلة أيضًا، وقاعدة تقول أي نوع يُرفع إلى أي.",
       "reveal_at": "auto",
       "kicker": "الإكراه",
-      "kicker_en": "Coercion"
+      "kicker_en": "Coercion",
+      "duration": 19.03
     },
     {
       "template": "section",
@@ -126,7 +131,8 @@
       "narration": "نرتّب الأنواع في سلّم: صحيح، ثم كسر، ثم حقيقي، ثم مركّب. وعند الخلط نرفع الأدنى إلى الأعلى خطوة خطوة، حتى يلتقيا في نوع واحد. السلّم نفسه بيانات في البرنامج، وتغييره لا يمسّ العمليات.",
       "reveal_at": "auto",
       "kicker": "السلّم",
-      "kicker_en": "The tower"
+      "kicker_en": "The tower",
+      "duration": 19.09
     },
     {
       "template": "section",
@@ -144,7 +150,8 @@
       "narration": "لكن السلّم ليس حلًّا كاملًا. قد يكون عندنا نوعان لا أحدهما فوق الآخر: عدد مركّب وكثير حدود، مثلًا. ولا رفع بينهما. هنا يعترف النص بأن التصميم له حدود، وأن الأنواع المتعددة تحتاج أكثر من سلسلة واحدة.",
       "reveal_at": "auto",
       "kicker": "الحدود",
-      "kicker_en": "The limits"
+      "kicker_en": "The limits",
+      "duration": 18.18
     },
     {
       "template": "section",
@@ -162,7 +169,8 @@
       "narration": "المثال الختامي يعود إلى الرموز: كثيرات الحدود. كثير الحدود قائمة حدود، وكل حد معامل وأُسّ. ونكتب عليه الجمع والضرب بالقواعد نفسها: عمليات عامة، وواجهة واحدة، وتمثيل تحتها. فتجتمع الرموز والعمليات العامة في مثال واحد.",
       "reveal_at": "auto",
       "kicker": "الجبر",
-      "kicker_en": "Symbolic algebra"
+      "kicker_en": "Symbolic algebra",
+      "duration": 22.48
     },
     {
       "template": "takeaway",
@@ -180,7 +188,8 @@
       ],
       "id": "sicp-2-5-p09",
       "narration": "الخلاصة: العمليات العامة تعطينا اسمًا واحدًا لكل شيء، والإكراه يخفّف عدد الحالات، والسلّم يرتّب الأنواع. لكن كل ذلك يضيف طبقات، ولكل تصميم حدّ يعترف به. وهذا آخر ما في الفصل الثاني: بيانات مجرّدة، ثم أنظمة تبني عليها.",
-      "reveal_at": "auto"
+      "reveal_at": "auto",
+      "duration": 22.75
     },
     {
       "template": "takeaway",
@@ -198,7 +207,8 @@
       ],
       "id": "sicp-2-5-p10",
       "narration": "بهذا ينتهي الفصل الثاني. كل ما بنيناه حتى الآن بلا حالة: بيانات تُبنى وتُقرأ ولا تتغيّر. في الفصل الثالث ندخل الحالة والتغيير: كائنات تتغيّر مع الزمن، وبيانات محلّية، وسؤال جديد عن معنى الهوية حين يتغيّر الشيء.",
-      "reveal_at": "auto"
+      "reveal_at": "auto",
+      "duration": 22.73
     },
     {
       "template": "closing",
@@ -213,7 +223,7 @@
       "note": "Structure and Interpretation of Computer Programs — Abelson & Sussman (CC BY-SA 4.0) · ⁦creativecommons.org/licenses/by-sa/4.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
       "narration": "ننتقل الآن إلى الوحدانية والكائنات والحالة.",
       "reveal_at": "auto",
-      "duration": 5.38
+      "duration": 5.74
     }
   ],
   "provenance": {
