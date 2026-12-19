@@ -220,10 +220,21 @@ def main():
             continue
         judged += 1
         if poster not in changed:
-            problems.append(
-                f"{path}: its poster inputs changed (durations, poster block or the poster "
-                f"scene's reveal) but {poster} did not - the committed poster is of the "
-                f"previous film")
+            # Two different faults wear the same sentence, and they are not the same
+            # work. A spec that did not exist at the base is new: its page already
+            # serves a film made earlier, so the poster belongs to that film and the
+            # page waits in the queue for its own. A spec that existed and moved is a
+            # mistake: someone changed the moment and did not re-draw the poster.
+            if before is None:
+                problems.append(
+                    f"{path}: the spec is new on this branch and {poster} was drawn for an "
+                    f"earlier film of the same page, so the poster is not this spec's - a "
+                    f"queue item, not a mistake: re-sample it when the film is rebuilt")
+            else:
+                problems.append(
+                    f"{path}: its poster inputs changed (durations, poster block or the poster "
+                    f"scene's reveal) but {poster} did not - an edited spec whose poster was "
+                    f"not re-drawn, which is a mistake, not a queue item")
 
     unjudged = spec_count() - len(specs)
     print(f"poster-follows-spec: {judged} spec(s) changed in a way that moves the poster, "
