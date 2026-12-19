@@ -59,7 +59,7 @@
    "items": [
     "yield تُنتج عنصرًا وتتوقف",
     "والدالة تحفظ موضعها",
-    "و next تطلب التالي"
+    "next تطلب التالي"
    ],
    "narration": "المولّد دالة فيها الكلمة المفتاحية التي تُنتج قيمة بدل أن تُرجعها. وكل مرة تُنفَّذ، تُعطي عنصرًا وتتوقف عندها، محتفظةً بموضعها ومتغيّراتها. ثم تطلب العنصر التالي فتستأنف من الموضع نفسه.",
    "code": "def counter(max_value: int):\n    number = 0\n    while number <= max_value:\n        yield number\n        number += 1\n\nnumbers = counter(10)\nprint(next(numbers))\nprint(next(numbers))",

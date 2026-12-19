@@ -100,8 +100,8 @@
    "item_pad": 10,
    "items": [
     "count تعدّ الورود",
-    "و replace تُعيد نصًا جديدًا",
-    "و isupper تفحص حالة الأحرف"
+    "replace تُعيد نصًا جديدًا",
+    "isupper تفحص حالة الأحرف"
    ],
    "narration": "بعض الطرق تعمل على النص والقائمة معًا: count تعدّ كم مرة ورد العنصر أو السلسلة الفرعية. وبعضها للنص وحده: replace تُعيد نصًا جديدًا بعد الاستبدال، وisupper تخبرك هل كل الحروف كبيرة. وتذكّر أن replace لا تعدّل الأصل، فأسند الناتج إن أردت الاحتفاظ به.",
    "code": "my_string = \"Hi there\"\nprint(my_string.replace(\"Hi\", \"Hey\"))\nprint(my_string.count(\"e\"))\nprint(\"XYZ\".isupper())",
