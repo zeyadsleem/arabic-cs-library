@@ -61,7 +61,7 @@
     "وأخرى تجمع كل المطابقات",
     "والنمط نص عادي"
    ],
-   "narration": "وحدة التعبيرات النمطية فيها دالة تجيب سؤالًا واحدًا: هل يوجد في النص ما يطابق النمط؟ وأخرى تجمع كل المطابقات في قائمة. والنمط نص عادي، فيمكن أن تأتي به من المستخدم وتجرّبه على أي نص.",
+   "narration": "في وحدة التعبيرات النمطية دالة تجيب سؤالًا واحدًا: هل يوجد في النص ما يطابق النمط؟ وأخرى تجمع كل المطابقات في قائمة. والنمط نص عادي، فيمكن أن تأتي به من المستخدم وتجرّبه على أي نص.",
    "code": "import re\n\nsentence = \"First, 2 !#third 44 five 678xyz962\"\nnumbers = re.findall(r\"\\d+\", sentence)\nprint(numbers)",
    "code_caption": "كل تسلسل أرقام في النص",
    "reveal_at": "auto",
@@ -153,7 +153,7 @@
    "title": "مكتبة pygame",
    "title_en": "pygame",
    "title_px": 84,
-   "byline": "الجزء 13 · القسم الأول · مكتبة pygame",
+   "byline": "الفيديو الثالث عشر · مكتبة pygame",
    "url": "/book/mooc/part-13/1-pygame/",
    "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
    "narration": "في الجزء الثالث عشر نخرج من الطرفية إلى نافذة: مكتبة pygame والرسم والتحريك.",
