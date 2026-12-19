@@ -51,18 +51,38 @@ if (!top.ok) {
          'anything and would pass every byline finding as a lead.');
 }
 
+// The base is what gh-pages last deployed, read from the deploy commit's own
+// message ("deploy: <sha>"). deploy/last-deployed.json is the fallback and only the
+// fallback: it is written by hand, and by 19 Dec it had not been written since 17
+// Dec while six deploys went out, so the gates were diffing two days of commits.
+// A manual record is the shallow-clone failure again; the deploy writes its own.
 let tip = null;
-try {
-  tip = (JSON.parse(readFileSync(join(top.out, 'deploy', 'last-deployed.json'), 'utf8')) || {}).source_tip || null;
-} catch {
-  tip = null;
+let where = '';
+const ghPages = tryGit(['log', '-1', '--format=%s', 'origin/gh-pages']);
+const subject = ghPages.ok ? ghPages.out : '';
+if (subject.startsWith('deploy:') && /^[0-9a-f]{7,40}$/.test(subject.slice(7).trim())) {
+  tip = subject.slice(7).trim();
+  where = 'origin/gh-pages head: ' + subject;
 }
 if (!tip) {
-  giveUp('deploy/last-deployed.json names no source_tip, so there is no base to diff ' +
-         'against (scripts/write-deploy-record.mjs writes it).');
+  try {
+    tip = (JSON.parse(readFileSync(join(top.out, 'deploy', 'last-deployed.json'), 'utf8')) || {}).source_tip || null;
+  } catch {
+    tip = null;
+  }
+  if (tip) {
+    where = 'FALLBACK to deploy/last-deployed.json source_tip, because the gh-pages head ' +
+            'could not be read (' + (ghPages.ok ? 'head is not a deploy commit: ' + subject : ghPages.out) + ')';
+    console.error('ensure-strict-base: ' + where);
+  }
+}
+if (!tip) {
+  giveUp('neither the gh-pages head commit nor deploy/last-deployed.json names a tip, ' +
+         'so there is no base to diff against.');
 }
 
 if (tryGit(['cat-file', '-e', `${tip}^{commit}`]).ok) {
+  console.error('ensure-strict-base: base ' + tip + ' (' + where + ')');
   process.exit(0);
 }
 

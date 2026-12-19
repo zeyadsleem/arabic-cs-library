@@ -85,6 +85,11 @@ try:
 except Exception:                                   # run as a script, not a module
     from fetch import fetch as fetch_clip, FetchError  # type: ignore
 
+try:
+    from scripts.video.deploy_base import resolve as resolve_deploy_base
+except Exception:                                   # run as a script, not a module
+    from deploy_base import resolve as resolve_deploy_base  # type: ignore
+
 FPS = 5               # frames a second across the poster's window
 WIDTH = 400           # the size a poster is actually met at, so the comparison is made there
 WINDOW_CAP = 30.0
@@ -229,18 +234,12 @@ def window_of(spec):
 
 
 def default_base():
-    """The tip this branch adds to: the deployed source tip, else origin/main."""
-    path = os.path.join(REPO, "deploy/last-deployed.json")
-    try:
-        with open(path, encoding="utf-8") as handle:
-            tip = json.load(handle).get("source_tip")
-    except (OSError, ValueError):
-        tip = None
+    """The tip this branch adds to: what gh-pages last deployed, else origin/main."""
+    tip, why = resolve_deploy_base(REPO)
     if tip:
-        res = subprocess.run(["git", "-C", REPO, "rev-parse", "--verify", tip],
-                             capture_output=True, text=True)
-        if res.returncode == 0:
-            return tip
+        print(f"poster-from-film: base {tip} ({why})", flush=True)
+        return tip
+    print(f"poster-from-film: no deploy base ({why}), falling back to origin/main", flush=True)
     return "origin/main"
 
 

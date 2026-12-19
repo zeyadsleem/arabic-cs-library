@@ -438,6 +438,11 @@ def strict_bylines(base=None):
 
 DEPLOY_RECORD = os.path.join("deploy", "last-deployed.json")
 
+try:
+    from .deploy_base import resolve as resolve_deploy_base
+except ImportError:  # run as a script: python3 scripts/video/check_spec.py
+    from deploy_base import resolve as resolve_deploy_base
+
 
 def strict_base(explicit=None):
     """The commit to diff against, and why: the last deployed source tip, else origin/main.
@@ -455,15 +460,10 @@ def strict_base(explicit=None):
     env = os.environ.get("SPEC_STRICT_BASE")
     if env:
         return env, "SPEC_STRICT_BASE"
-    path = os.path.join(repo_root(), DEPLOY_RECORD)
-    try:
-        with open(path, encoding="utf-8") as f:
-            tip = (json.load(f) or {}).get("source_tip")
-        if tip:
-            return tip, f"{DEPLOY_RECORD} source_tip"
-    except (OSError, ValueError):
-        pass
-    return "origin/main", f"no {DEPLOY_RECORD}, fell back to origin/main"
+    tip, why = resolve_deploy_base(repo_root())
+    if tip:
+        return tip, why
+    return "origin/main", f"no deploy base ({why}), fell back to origin/main"
 
 
 def repo_root():

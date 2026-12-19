@@ -35,20 +35,23 @@ import sys
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
 
+try:
+    from .deploy_base import resolve as resolve_deploy_base
+except ImportError:  # run as a script
+    from deploy_base import resolve as resolve_deploy_base
+
+
 def git(*args):
     return subprocess.run(["git", "-C", REPO] + list(args), capture_output=True, text=True)
 
 
 def default_base():
-    """The tip this branch adds to: the deployed source tip, else origin/main."""
-    path = os.path.join(REPO, "deploy/last-deployed.json")
-    try:
-        with open(path, encoding="utf-8") as handle:
-            tip = json.load(handle).get("source_tip")
-    except (OSError, ValueError):
-        tip = None
-    if tip and git("rev-parse", "--verify", tip).returncode == 0:
+    """The tip this branch adds to: what gh-pages last deployed, else origin/main."""
+    tip, why = resolve_deploy_base(REPO)
+    if tip:
+        print(f"poster-follows-spec: base {tip} ({why})", flush=True)
         return tip
+    print(f"poster-follows-spec: no deploy base ({why}), falling back to origin/main", flush=True)
     return "origin/main"
 
 
