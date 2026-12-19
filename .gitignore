@@ -44,3 +44,8 @@ content-src/learn-ocaml/mimetype
 # artefact, not a record. Named rather than a scripts/*.tsv glob so a real table
 # added under scripts/ is never silently ignored.
 scripts/licence-cards.tsv
+
+# Python bytecode: a run writes these next to the source, and a tracked one is binary
+# junk that is stale on the next run. Ignoring the directory covers every __pycache__ below.
+__pycache__/
+*.pyc
