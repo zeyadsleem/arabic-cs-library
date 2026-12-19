@@ -24,6 +24,12 @@ Run from the repo root:
     python3 -m scripts.video.check_posters --only /book/aosabook/v1-asterisk/index/
 
 Exit status: 1 when any poster is at or after its reveal, 0 otherwise. Needs Chrome.
+
+Not the poster gate. The gate is scripts/video/check_poster_from_film.py, which
+judges a poster against its own film and is what the chain runs; this file is kept
+as the render probe's subject (scripts/video/test_render_probe.py imports it) and as
+the tool for --retake. Deleting it would delete a chain-visible test's subject, which
+is a migration of that test, not a cleanup.
 """
 
 from __future__ import annotations
