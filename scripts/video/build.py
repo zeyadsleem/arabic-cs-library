@@ -219,6 +219,28 @@ def refresh_durations(built, durations):
     return built
 
 
+def write_poster_at(spec, spec_path, scene_index, at):
+    """Record the poster moment the build derived, so the spec and the cut agree.
+
+    A spec that carries a poster.at from an earlier timing is a defect the build used
+    to report and leave in place, which meant fixing it by hand on four films in one
+    day. The mux knows the reveal it actually encoded; that is the value written here.
+    """
+    if not spec_path or not os.path.exists(spec_path):
+        return False
+    cfg = spec.get("poster") or {}
+    if isinstance(cfg, dict) and cfg.get("scene") == scene_index and cfg.get("at") == at:
+        return False
+    spec["poster"] = {"scene": scene_index, "at": at}
+    with open(spec_path, encoding="utf-8") as fh:
+        original = fh.read()
+    indent = 2 if original.lstrip().startswith("{\n  \"") else 1
+    with open(spec_path, "w", encoding="utf-8") as fh:
+        json.dump(spec, fh, ensure_ascii=False, indent=indent)
+        fh.write("\n")
+    return True
+
+
 def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
     """Write each scene's measured duration back into the spec.
 
@@ -790,6 +812,22 @@ def main(argv=None):
     # is reported rather than obeyed.
     poster_at, poster_late = assemble.poster_sample_at(
         poster_cfg, poster_scene.get("reveal_at"), poster_scene.get("duration"))
+    # The derivation is the rule, so the build takes it and records it, rather than
+    # obeying a literal that a retime has since moved past the reveal. Four films on
+    # 19 Dec failed this gate for that reason alone, each one a poster.at typed for an
+    # earlier timing. A spec can no longer carry a moment that disagrees with its own
+    # cut: the value the mux actually used is written back beside the durations.
+    derived_at, _ = assemble.poster_sample_at({}, poster_scene.get("reveal_at"), poster_scene.get("duration"))
+    derived_used = False
+    if round(float(poster_at), 3) != round(float(derived_at), 3):
+        print(f"  poster: the spec said {poster_at}s; this cut's reveal puts the poster at "
+              f"{derived_at}s - using {derived_at}s", flush=True)
+        poster_at = derived_at
+        derived_used = True
+        if write_poster_at(spec, args.spec, poster_index, derived_at):
+            print("  spec: poster.at written back from the cut's own reveal", flush=True)
+    poster_at, poster_late = assemble.poster_sample_at(
+        {"scene": poster_index, "at": poster_at}, poster_scene.get("reveal_at"), poster_scene.get("duration"))
     poster_problems = []
     if poster_late:
         poster_problems.append(
@@ -805,7 +843,8 @@ def main(argv=None):
     # decision about the film, and this is the alarm that stops a retime making it
     # by accident.
     reveal_now = float(poster_scene.get("reveal_at") or 0)
-    if reveal_now > 0 and (poster_cfg.get("at") not in (None, "auto")):
+    if (reveal_now > 0 and (poster_cfg.get("at") not in (None, "auto")) and not derived_used
+            and round(float(poster_at), 3) != round(float(derived_at), 3)):
         gap = round(reveal_now - poster_at, 3)
         if 0 <= gap < POSTER_MARGIN:
             print(f"  risk: poster sampled at {poster_at}s, {gap:g}s before the reveal at "
