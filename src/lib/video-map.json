@@ -1494,6 +1494,56 @@
       "sha256": "52954d30d89c5989f3e69f0bcf8e331672731b9002b71ffc63cc86e65675ef1a",
       "added": "2026-12-12"
     },
+    "/book/hello-algo/chapter_array_and_linkedlist/array/": {
+      "label": "المصفوفة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_array_and_linkedlist--array.mp4",
+      "poster": "/media/hello-algo/chapter_array_and_linkedlist--array-poster.jpg",
+      "captions": "/media/hello-algo/chapter_array_and_linkedlist--array.ar.vtt",
+      "duration": "2:20",
+      "bytes": 3145768,
+      "sha256": "606a879c9f5ded5ce0d2c75b454536e05f33682d93bdcb35c622abbcad6ca6de",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_array_and_linkedlist/index/": {
+      "label": "المصفوفات والقوائم المترابطة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_array_and_linkedlist--index.mp4",
+      "poster": "/media/hello-algo/chapter_array_and_linkedlist--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_array_and_linkedlist--index.ar.vtt",
+      "duration": "1:45",
+      "bytes": 2443205,
+      "sha256": "f0442973d1e10d7ab8d78faa57971c9d8abf900907f875ca603f3d4759298687",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_array_and_linkedlist/linked_list/": {
+      "label": "القائمة المترابطة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_array_and_linkedlist--linked_list.mp4",
+      "poster": "/media/hello-algo/chapter_array_and_linkedlist--linked_list-poster.jpg",
+      "captions": "/media/hello-algo/chapter_array_and_linkedlist--linked_list.ar.vtt",
+      "duration": "2:31",
+      "bytes": 3285480,
+      "sha256": "4e0688175220d017d9cdaae298a8510e8df2eb3855882810d3ce24bb3af09865",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_computational_complexity/index/": {
+      "label": "تحليل التعقيد",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--index.mp4",
+      "poster": "/media/hello-algo/chapter_computational_complexity--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_computational_complexity--index.ar.vtt",
+      "duration": "1:38",
+      "bytes": 2202185,
+      "sha256": "8f82d8b2dc7bcd9f012f222d11c9a57dfb4063425cfbadbd09e94284a8a0a424",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_computational_complexity/iteration_and_recursion/": {
+      "label": "التكرار والتعاود",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--iteration_and_recursion.mp4",
+      "poster": "/media/hello-algo/chapter_computational_complexity--iteration_and_recursion-poster.jpg",
+      "captions": "/media/hello-algo/chapter_computational_complexity--iteration_and_recursion.ar.vtt",
+      "duration": "2:32",
+      "bytes": 3206869,
+      "sha256": "1b6a7704bdaf2da5abb1140e4f178bb4270559666dc519c5d5f2b32695c019d7",
+      "added": "2026-12-19"
+    },
     "/book/hello-algo/chapter_computational_complexity/performance_evaluation/": {
       "label": "الفيديو الرابع · تقييم كفاءة الخوارزمية",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hello-algo--chapter_computational_complexity--performance_evaluation-v3.mp4",
@@ -1503,6 +1553,36 @@
       "bytes": 4701615,
       "sha256": "48aa8237b737f3b617d07d506292043ecc954741395a7c12e8e9a7fa15426b46",
       "added": "2026-12-12"
+    },
+    "/book/hello-algo/chapter_computational_complexity/space_complexity/": {
+      "label": "التعقيد المكاني",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--space_complexity.mp4",
+      "poster": "/media/hello-algo/chapter_computational_complexity--space_complexity-poster.jpg",
+      "captions": "/media/hello-algo/chapter_computational_complexity--space_complexity.ar.vtt",
+      "duration": "2:08",
+      "bytes": 2855697,
+      "sha256": "cd70b7a085472bbabaad12ac0237bcacebc5cec5ebf4fd674defb95240ac97f5",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_computational_complexity/summary/": {
+      "label": "ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--summary.mp4",
+      "poster": "/media/hello-algo/chapter_computational_complexity--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_computational_complexity--summary.ar.vtt",
+      "duration": "1:52",
+      "bytes": 2484966,
+      "sha256": "7cd634c864c8b5b918e520861275ddc3e4a3d9bbe205d8297c14357ac563eefa",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_computational_complexity/time_complexity/": {
+      "label": "التعقيد الزمني",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--time_complexity.mp4",
+      "poster": "/media/hello-algo/chapter_computational_complexity--time_complexity-poster.jpg",
+      "captions": "/media/hello-algo/chapter_computational_complexity--time_complexity.ar.vtt",
+      "duration": "2:59",
+      "bytes": 3945572,
+      "sha256": "a4319bcfb86bd5f7cd6a998c0312585c09150b42e707b883a6200b14435ded5e",
+      "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_hello_algo/index/": {
       "label": "الفيديو الأول · المقدمة",
@@ -1525,6 +1605,16 @@
       "sha256": "273919d0fb4af5821cc5493cd550d33f21d3b39d0535d5c929151782910b6570",
       "appended": "2026-12-14"
     },
+    "/book/hello-algo/chapter_introduction/summary/": {
+      "label": "ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_introduction--summary.mp4",
+      "poster": "/media/hello-algo/chapter_introduction--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_introduction--summary.ar.vtt",
+      "duration": "2:20",
+      "bytes": 3180376,
+      "sha256": "37dde1b54bd0d56ef9e882d4d94e741a675a8a73a804bfc02fe929a2ff5d4937",
+      "added": "2026-12-19"
+    },
     "/book/hello-algo/chapter_preface/about_the_book/": {
       "label": "الفيديو الثاني · عن هذا الكتاب",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/chapter_preface--about_the_book-v3.mp4",
@@ -1534,6 +1624,56 @@
       "bytes": 4627717,
       "sha256": "2532ce54da3419734d24c0bc5ee557744b5db6c60afcb811bc9e2631bff7caef",
       "added": "2026-12-12"
+    },
+    "/book/hello-algo/chapter_preface/suggestions/": {
+      "label": "كيف تستخدم هذا الكتاب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_preface--suggestions.mp4",
+      "poster": "/media/hello-algo/chapter_preface--suggestions-poster.jpg",
+      "captions": "/media/hello-algo/chapter_preface--suggestions.ar.vtt",
+      "duration": "2:30",
+      "bytes": 3265353,
+      "sha256": "f3315b75b14cefb806641af2d11f051d3bf0f06d7f834ab4a5c1d70510f9dd51",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_searching/binary_search/": {
+      "label": "البحث الثنائي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--binary_search.mp4",
+      "poster": "/media/hello-algo/chapter_searching--binary_search-poster.jpg",
+      "captions": "/media/hello-algo/chapter_searching--binary_search.ar.vtt",
+      "duration": "2:37",
+      "bytes": 3372894,
+      "sha256": "e609c606df3acc54fa1dedaf98eae294bac0891180f2f5cc295d73a5ef5aebfc",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_searching/binary_search_edge/": {
+      "label": "حدود البحث الثنائي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--binary_search_edge.mp4",
+      "poster": "/media/hello-algo/chapter_searching--binary_search_edge-poster.jpg",
+      "captions": "/media/hello-algo/chapter_searching--binary_search_edge.ar.vtt",
+      "duration": "1:47",
+      "bytes": 2344394,
+      "sha256": "98be77cac93ad1b6ecefb7ef29069752572f4106c1b8ebbb8b7900a264a19aed",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_searching/binary_search_insertion/": {
+      "label": "نقطة الإدراج في البحث الثنائي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--binary_search_insertion.mp4",
+      "poster": "/media/hello-algo/chapter_searching--binary_search_insertion-poster.jpg",
+      "captions": "/media/hello-algo/chapter_searching--binary_search_insertion.ar.vtt",
+      "duration": "2:17",
+      "bytes": 2952104,
+      "sha256": "7ea4aa1e55c72b6488b90b12606d6ab6b2232c07327822775d47a9c55b0eaff8",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_searching/index/": {
+      "label": "البحث",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--index.mp4",
+      "poster": "/media/hello-algo/chapter_searching--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_searching--index.ar.vtt",
+      "duration": "1:48",
+      "bytes": 2473349,
+      "sha256": "f7852ccc764348446d3132a4f74c1955ddd0b7fbd93d3e58f9cdede8097c635f",
+      "added": "2026-12-19"
     },
     "/book/hono/agents/index/": {
       "label": "الفيديو الثامن · Hono لوكلاء البرمجة",
@@ -5478,8 +5618,7 @@
       "bytes": 2733114,
       "sha256": "d833cfe237a8f7d359711a4a1549f3e80cfaef38b5715a2c4f7f5e8274b08c54",
       "added": "2026-12-19"
-    }
-,
+    },
     "/book/mathematics-for-cs/ch09-number-theory/sec-turing-postscript/": {
       "label": "القسم ٩٫٩٫٥ · خاتمة عن تورنغ",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-turing-postscript.mp4",
