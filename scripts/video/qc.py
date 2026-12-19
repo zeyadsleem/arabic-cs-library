@@ -2244,6 +2244,32 @@ WAW_STANDALONE = {
     "\u0645\u0639", "\u0639\u0646\u062f", "\u0643\u0644", "\u0628\u0639\u0636", "\u063a\u064a\u0631",
 }
 
+# Words whose first letter is a waw that belongs to the word, not to the conjunction
+# before it: وحدة is the noun "the unit", وسيطة is "middleware", وراء is "behind".
+# Dropping the waw leaves حدة, سيطة, راء - none of which is a word - so the finding asked the
+# author to damage a correct sentence. It fired on وحدة on 19 Dec and did exactly that.
+#
+# This list is data, in one place, and it is the only way to tell the two apart without a
+# dictionary. The alternative - fire only on a standalone waw token - was measured and
+# rejected: 767 of the 834 findings in the tree open on a word beginning with waw and are
+# genuine clitics (وفي 113, وما 29, وبهذا 19, ومن 17), so that rule would clear the false
+# positives by going quiet on almost every real one, and the next film would be built with
+# وفي at the head of a line and nothing would say so.
+#
+# Add a word when the tree turns one up; do not widen it to a prefix, because وقت is the
+# noun and وقد is و + قد.
+WAW_WORD_INITIAL = {
+    "وحدة",   # the unit
+    "وصل",    # arrival, to arrive
+    "وقت",    # time
+    "وضع",    # situation, to put
+    "وسط",    # middle
+    "ورق",    # paper
+    "وجد",    # to find
+    "وراء",   # behind
+    "وسيطة",  # middleware
+}
+
 WAW_VERB_STEMS = {
     "\u0642\u0639",   # وقع
     "\u0635\u0644",   # وصل
@@ -2286,6 +2312,11 @@ def opens_on_clitic_waw(narration):
     # two letters spell. The stem list then covers the genuine assimilated verbs
     # (وَلَد، وَجَد، وَهَن) that no reader would call a conjunction.
     word = re.split(r"[\s\u060c\u061b\u061f.,:!?()\[\]]", rest, maxsplit=1)[0]
+    # A word whose own first letter is the waw is not a conjunction, whatever its second
+    # letter spells. This is asked first: it is a statement about the word, and the tests
+    # below are about what follows a conjunction.
+    if "\u0648" + word in WAW_WORD_INITIAL:
+        return False
     if word in WAW_STANDALONE:
         return True
     return rest[:2] not in WAW_VERB_STEMS
