@@ -1975,6 +1975,36 @@
       "sha256": "8672c74823e506b5f0b40d00b6f66b801833fd632fcc10d7d13f49aa6e7576c1",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_greedy/max_capacity_problem/": {
+      "label": "الفصل الخامس عشر · مسألة السعة القصوى",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_greedy--max_capacity_problem.mp4",
+      "poster": "/media/hello-algo/chapter_greedy--max_capacity_problem-poster.jpg",
+      "captions": "/media/hello-algo/chapter_greedy--max_capacity_problem.ar.vtt",
+      "duration": "2:16",
+      "bytes": 2902210,
+      "sha256": "ea5296a2ec179654bcc10a92ad486240c5c8499b8bb73ef01677c7a0b9837da1",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_greedy/max_product_cutting_problem/": {
+      "label": "الفصل الخامس عشر · مسألة القطع بأقصى حاصل ضرب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_greedy--max_product_cutting_problem.mp4",
+      "poster": "/media/hello-algo/chapter_greedy--max_product_cutting_problem-poster.jpg",
+      "captions": "/media/hello-algo/chapter_greedy--max_product_cutting_problem.ar.vtt",
+      "duration": "2:25",
+      "bytes": 3147784,
+      "sha256": "2f4267abce739374a0173575f30b4afcb7e6215f226c2776749ad1a73a3dfeea",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_greedy/summary/": {
+      "label": "الفصل الخامس عشر · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_greedy--summary.mp4",
+      "poster": "/media/hello-algo/chapter_greedy--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_greedy--summary.ar.vtt",
+      "duration": "2:08",
+      "bytes": 2780991,
+      "sha256": "0d88fe90b2c8a20ebeb3b43f691e5075372f770f8e945a8cab9b8a3f6c2f8eb8",
+      "added": "2026-12-19"
+    },
     "/book/hono/agents/index/": {
       "label": "الفيديو الثامن · Hono لوكلاء البرمجة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--agents--index-v2.mp4",
