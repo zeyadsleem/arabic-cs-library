@@ -1027,6 +1027,15 @@ def gate_closing_byline(spec, page_titles):
         if not needles:
             continue
         if not _stems_in_order(needles, _stem_tokens(title)):
+            # The same two shapes that make a destination unprintable for the card's
+            # own lines apply to its byline: a waw glued to a Latin token, or a code
+            # identifier in backticks. A card cannot carry such a name word for word
+            # while the text gates forbid printing it, so where the destination has
+            # that shape the byline is judged on its contiguous run and the case is
+            # recorded as a lead rather than a failure.
+            if _needs_two_shapes(title) and _latin_run_of(arabic, title):
+                LEAD_TWO_SHAPES.append((byline.strip(), title))
+                continue
             problems.append(
                 f"{scene.get('id', '?')}: the closing byline {byline.strip()!r} is not a "
                 f"shortening of the label its destination page prints {title!r}. The byline "
