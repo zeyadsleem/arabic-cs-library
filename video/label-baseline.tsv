@@ -5,283 +5,9 @@
 # ordinal (54), the page in words the page does not print (29), an ordinal alone (33), and
 # an ordinal naming a video the page does not carry (10). A new card is the one worth
 # stopping for, because it is the one a person can still write correctly.
-#
- 
-A
-d
-d
-e
-d
- 
-1
-8
- 
-D
-e
-c
- 
-w
-i
-t
-h
- 
-t
-h
-e
- 
-e
-i
-g
-h
-t
- 
-c
-h
-0
-9
- 
-f
-i
-l
-m
-s
-:
- 
-t
-h
-e
-i
-r
- 
-c
-l
-o
-s
-i
-n
-g
- 
-c
-a
-r
-d
-s
- 
-p
-r
-i
-n
-t
- 
-t
-h
-e
- 
-s
-e
-c
-t
-i
-o
-n
- 
-o
-r
-d
-i
-n
-a
-l
- 
-a
-l
-o
-n
-e
-
-
-#
- 
-(
-«
-ا
-ل
-ق
-س
-م
- 
-٩
-٫
-١
-٫
-٣
-»
-)
-,
- 
-w
-h
-i
-c
-h
- 
-i
-s
- 
-t
-r
-u
-e
- 
-a
-n
-d
- 
-t
-e
-r
-s
-e
- 
--
- 
-t
-h
-e
- 
-n
-a
-r
-r
-a
-t
-i
-o
-n
- 
-s
-a
-y
-s
- 
-t
-h
-e
- 
-n
-a
-m
-e
- 
-a
-n
-d
- 
-s
-o
- 
-d
-o
-e
-s
- 
-t
-h
-e
-
-
-#
- 
-d
-e
-s
-t
-i
-n
-a
-t
-i
-o
-n
-.
- 
-A
-c
-c
-e
-p
-t
-e
-d
- 
-a
-s
- 
-t
-h
-e
- 
-s
-a
-m
-e
- 
-c
-l
-a
-s
-s
- 
-a
-s
- 
-t
-h
-e
- 
-t
-w
-e
-n
-t
-y
--
-f
-i
-v
-e
- 
-a
-b
-o
-v
-e
-,
- 
-b
-y
- 
-d
-e
-c
-i
-s
-i
-o
-n
-,
- 
-n
-o
-t
- 
-r
-e
--
-c
-u
-t
-.
+# Added 18 Dec with the eight ch09 films: their closing cards print the section ordinal alone
+# («القسم ٩٫١٫٣»), which is true and terse - the narration says the name and so does the
+# destination. Accepted as the same class as the twenty-five above, by decision, not re-cut.
 # spec#scene	destination
 backend-first-principles/auth#backend-first-principles-auth-p09	/book/backend-first-principles/auth/stateful-and-stateless/
 backend-first-principles/benefits#backend-first-principles-benefits-p10	/book/backend-first-principles/http/index/
@@ -529,3 +255,21 @@ mathematics-for-cs/ch09-number-theory-1#mcs-9-1-p12	/book/mathematics-for-cs/ch0
 mathematics-for-cs/ch09-number-theory-2#mcs-9-2-p12	/book/mathematics-for-cs/ch09-number-theory/sec-the-pulverizer/
 sql-mystery/walkthrough#sql-mystery-walkthrough-p09	/book/sql-mystery/index/index/
 pgexercises/date--index#pgx-d-p10	/book/pgexercises/arrays/index/
+# Added 19 Dec, with 0043's six mathematics-for-cs rows: the same class again, and the
+# same decision. Each card below prints the section ordinal alone ("القسم ٦٫٤٫٣"), which
+# is a true prefix of the destination label - the label is that ordinal plus the section
+# title, and the destination page supplies the title. They were incomparable until 0043
+# gave those pages rows, which is why they arrive as new findings rather than as new
+# cards. Re-cutting them would mean re-rendering six films already on the archive with
+# verified sha256 and rewriting their bytes, to change the wording of a byline: the wrong
+# trade, by decision, not re-cut.
+# ORDINAL-ALONE IS CLOSED TO NEW ENTRIES. These six are the last. A card written from here
+# prints the destination label whole; the fix belongs to the card-field generation work
+# (generate the mechanical fields from one source rather than typing them per card), and a
+# card that prints an ordinal alone after this date is a defect, not a baseline entry.
+mathematics-for-cs/6-4-2-marriage-day#mcs-6-4-2-marriage-day-p05	/book/mathematics-for-cs/ch06-state-machines/sec-they-all-live-happily-ever-after/
+mathematics-for-cs/7-6-7-avl-insertions#mcs-7-6-7-avl-insertions-p05	/book/mathematics-for-cs/ch07-recursive-data-types/sec-induction-in-computer-science/
+mathematics-for-cs/8-1-2-countable-sets#mcs-8-1-2-countable-sets-p05	/book/mathematics-for-cs/ch08-infinite-sets/sec-power-sets-strictly-bigger/
+mathematics-for-cs/9-8-turings-code-v2#mcs-9-8-turings-code-v2-p05	/book/mathematics-for-cs/ch09-number-theory/sec-multiplicative-inverses-and-cancelling/
+mathematics-for-cs/ch07-recursive-data-types-4#mcs-7-4-p13	/book/mathematics-for-cs/ch07-recursive-data-types/sec-depth-versus-size/
+mathematics-for-cs/ch08-infinite-sets-1#mcs-8-1-p13	/book/mathematics-for-cs/ch08-infinite-sets/sec-infinite-cardinality/
