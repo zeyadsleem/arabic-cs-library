@@ -1,0 +1,195 @@
+{
+ "id": "mooc/part-3--2-working-with-strings",
+ "book": "mooc",
+ "title": "Working with Strings (العمل مع السلاسل النصية)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 3 · Loops and Strings (الجزء 3 · الحلقات والسلاسل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-3-2-p01",
+   "eyebrow": "نص يُقطَّع ويُفحص",
+   "eyebrow_en": "Text that can be cut and searched",
+   "title": "العمل مع السلاسل النصية",
+   "title_en": "Working with Strings",
+   "title_px": 96,
+   "byline": "الجزء 3 · القسم الثاني · العمل مع السلاسل النصية",
+   "lede": "دمج وتكرار، وطول وفهرس، وشريحة تُقتطع، وبحث عن سلسلة داخل سلسلة.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "فهرس يبدأ من الصفر"
+    },
+    {
+     "value": "0",
+     "label": "تسامح مع فهرس خارج النطاق"
+    },
+    {
+     "value": "2",
+     "label": "مشغّلان للدمج والتكرار"
+    }
+   ],
+   "narration": "السلسلة النصية ليست شيئًا جامدًا: يمكن دمجها مع أخرى، وتكرارها بعدد، وقياس طولها، واقتطاع جزء منها، والبحث عن سلسلة داخلها. وفي هذا القسم نمرّ على هذه العمليات، وعلى أشهر خطأ يقع فيه المبتدئ.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-2-p02",
+   "kicker": "الجزء 3 · القسم الثاني",
+   "kicker_en": "Part 3 · Section 2",
+   "title": "الدمج والتكرار",
+   "title_en": "Join and repeat",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "علامة الجمع تدمج سلسلتين",
+    "وعلامة الضرب تكرّرها بعدد",
+    "ومع حلقة يتكوّن شكل كامل"
+   ],
+   "narration": "علامة الجمع تدمج سلسلتين في واحدة، وعلامة الضرب مع عدد صحيح تكرّر السلسلة بعدد المرات. وبالعملية الثانية وحدها يمكن أن ترسم شكلًا كاملًا: سلسلة من علامات، مضروبة في عدد، تُعطي خطًّا بطول مطلوب، ومع حلقة يتكوّن هرم.",
+   "code": "begin = \"ex\"\nend = \"ample\"\nword = begin + end\nprint(word)\n\nprint(\"-\" * 20)",
+   "code_caption": "دمج مرة، وتكرار مرة",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-2-p03",
+   "kicker": "الجزء 3 · القسم الثاني",
+   "kicker_en": "Part 3 · Section 2",
+   "title": "الطول والفهرس",
+   "title_en": "Length and index",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الدالة len تعيد عدد المحارف",
+    "والفهرس يبدأ من الصفر",
+    "وآخر محرف فهرسه الطول ناقص واحد"
+   ],
+   "narration": "الدالة len تعيد عدد المحارف في السلسلة، وهو عدد صحيح دائمًا، ويشمل المسافات وعلامات الترقيم. ولكل محرف فهرس، والفهرس يبدأ من الصفر، فمحرف واحد فهرسه صفر، وآخر محرف في سلسلة طولها سبعة فهرسه ستة لا سبعة.",
+   "code": "input_string = input(\"Please type in a string: \")\nprint(input_string)\nprint(\"-\" * len(input_string))\nprint(input_string[0])",
+   "code_caption": "خطّ بطول النص، وأول محرف",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-2-p04",
+   "kicker": "الجزء 3 · القسم الثاني",
+   "kicker_en": "Part 3 · Section 2",
+   "title": "خطأ الفهرس",
+   "title_en": "The index error",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الفهرس غير الموجود يرفع خطأ",
+    "والبداية من الصفر تخدع",
+    "فاطلب الطول ناقص واحد"
+   ],
+   "narration": "إذا طلبت فهرسًا لا وجود له في السلسلة رفعت بايثون خطأ في النطاق، ويتوقف البرنامج. وأشهر سببه أن تنسى أن العدّ يبدأ من الصفر، فتطلب المحرف الأخير بالفهرس الذي يساوي الطول. الصحيح أن تطرح واحدًا من الطول.",
+   "code": "input_string = input(\"Please type in a string: \")\nprint(input_string[len(input_string) - 1])",
+   "code_caption": "آخر محرف بأمان",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-2-p05",
+   "kicker": "الجزء 3 · القسم الثاني",
+   "kicker_en": "Part 3 · Section 2",
+   "title": "الشرائح",
+   "title_en": "Slices",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الشريحة جزء من السلسلة",
+    "البداية داخل والنهاية خارج",
+    "وترك الطرف يعني من الأول أو إلى الآخر"
+   ],
+   "narration": "الشريحة جزء متصل من السلسلة، تُكتب بين قوسين مربعين بفاصل نقطتين: البداية والنهاية. والقاعدة أن البداية تُضمَّن والنهاية لا تُضمَّن. وإن تركت البداية بدأت من أول السلسلة، وإن تركت النهاية مضيت إلى آخرها.",
+   "code": "input_string = \"example\"\nprint(input_string[0:4])\nprint(input_string[4:])\nprint(input_string[:3])",
+   "code_caption": "ثلاث شرائح من سلسلة واحدة",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-2-p06",
+   "kicker": "الجزء 3 · القسم الثاني",
+   "kicker_en": "Part 3 · Section 2",
+   "title": "البحث داخل السلسلة",
+   "title_en": "Searching inside a string",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "in تسأل هل توجد السلسلة",
+    "والجواب قيمة منطقية",
+    "فتصلح شرطًا في حلقة"
+   ],
+   "narration": "المشغّل in يجيب سؤالًا واحدًا: هل تحتوي هذه السلسلة على تلك؟ وجوابه قيمة منطقية، ولهذا يصلح شرطًا في جملة أو حلقة. وبه تبحث عن كلمة داخل نص، أو تتحقق من صيغة مُدخَل قبل أن تعالجه.",
+   "code": "word = \"perpendicular\"\n\nwhile True:\n    part = input(\"What are you looking for? \")\n    if part in word:\n        print(\"Found it\")\n    else:\n        print(\"Not found\")",
+   "code_caption": "بحث متكرر داخل نص ثابت",
+   "reveal_at": "auto",
+   "duration": 22.29
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-3-2-p07",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "أربع عمليات على النص",
+   "title_en": "Four operations on text",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "ادمج وكرّر بالعلامتين",
+    "وقس الطول بالفهرس",
+    "واقتطع شريحة",
+    "واسأل عن سلسلة داخل سلسلة"
+   ],
+   "narration": "خلاصة: الدمج والتكرار بالعلامتين، والطول بالفهرسة من الصفر، والاقتطاع بالشريحة التي تشمل البداية وتستثني النهاية، والبحث بالمشغّل in. بهذه الأربع تتعامل مع النص كما تتعامل مع الأعداد.",
+   "reveal_at": "auto",
+   "duration": 17.2
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-3-2-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المزيد عن الحلقات",
+   "title_en": "More Loops",
+   "title_px": 84,
+   "byline": "الجزء 3 · القسم الثالث · المزيد عن الحلقات",
+   "url": "/book/mooc/part-3/3-more-loops/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نعود إلى الحلقة: break و continue، والحلقات المتداخلة.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-3--2-working-with-strings.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

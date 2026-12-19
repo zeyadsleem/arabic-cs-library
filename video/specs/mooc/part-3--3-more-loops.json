@@ -1,0 +1,174 @@
+{
+ "id": "mooc/part-3--3-more-loops",
+ "book": "mooc",
+ "title": "More Loops (المزيد عن الحلقات)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 3 · Loops and Strings (الجزء 3 · الحلقات والسلاسل)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-3-3-p01",
+   "eyebrow": "التحكم في الدورة",
+   "eyebrow_en": "Controlling the round",
+   "title": "المزيد عن الحلقات",
+   "title_en": "More Loops",
+   "title_px": 96,
+   "byline": "الجزء 3 · القسم الثالث · المزيد عن الحلقات",
+   "lede": "أمر يخرج، وأمر يتخطّى، وحلقة داخل حلقة، وعدّاد يقود.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "أمران يغيّران مسار الحلقة"
+    },
+    {
+     "value": "1",
+     "label": "حلقة داخل أخرى"
+    },
+    {
+     "value": "1",
+     "label": "عدّاد لكل حلقة"
+    }
+   ],
+   "narration": "بعد أن عرفت الحلقة البسيطة، تأتي أدوات التحكم فيها: أمر يخرج منها فورًا، وأمر يتخطّى دورة واحدة، وحلقة داخل حلقة تعمل على مستويين. ومعها يصير التكرار أداة دقيقة، لا مجرد إعادة.",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-3-p02",
+   "kicker": "الجزء 3 · القسم الثالث",
+   "kicker_en": "Part 3 · Section 3",
+   "title": "الخروج بأمر",
+   "title_en": "Leaving with break",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "break يوقف الحلقة فورًا",
+    "ويُكتب داخل شرط",
+    "والبديل شرط في رأس الحلقة"
+   ],
+   "narration": "الأمر break يوقف الحلقة عند السطر الذي يُنفَّذ فيه. ويمكن الاستغناء عنه بشرط في رأس الحلقة، لكن الكتابة به غالبًا أوضح: شرط الخروج يظهر مرة واحدة، ولا تحتاج إلى تهيئة المتغيّر قبل الحلقة.",
+   "code": "total = 0\n\nwhile True:\n    number = int(input(\"A number, -1 to exit: \"))\n    if number == -1:\n        break\n    total += number\n\nprint(f\"The sum is {total}\")",
+   "code_caption": "الشرط مرة واحدة، والخروج من الداخل",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-3-p03",
+   "kicker": "الجزء 3 · القسم الثالث",
+   "kicker_en": "Part 3 · Section 3",
+   "title": "تخطّي دورة",
+   "title_en": "Skipping a round",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "continue يقفز إلى بداية الحلقة",
+    "فيتخطّى ما بقي من الكتلة",
+    "والشرط يُفحص من جديد"
+   ],
+   "narration": "الأمر continue لا يخرج من الحلقة، بل يقفز إلى بدايتها فيتخطّى ما بقي من الكتلة، ثم يُفحص الشرط من جديد. وبه تُهمل حالات لا تهمّك، كعدد كبير لا تريد جمعه، من غير أن تعقّد الشرط في رأس الحلقة.",
+   "code": "total = 0\n\nwhile True:\n    number = int(input(\"A number, -1 to exit: \"))\n    if number == -1:\n        break\n    if number >= 10:\n        continue\n    total += number",
+   "code_caption": "الأعداد الكبيرة تُهمَل بلا خروج",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-3-p04",
+   "kicker": "الجزء 3 · القسم الثالث",
+   "kicker_en": "Part 3 · Section 3",
+   "title": "حلقة داخل حلقة",
+   "title_en": "A loop inside a loop",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الحلقة الداخلية تكتمل في كل دورة",
+    "والإزاحة تفصل المستويين",
+    "والخروج بأمر يخصّ الداخلية"
+   ],
+   "narration": "الحلقة الداخلية تكتمل في كل دورة من الخارجية، فتحصل على شبكة من التكرار لا خط واحد. والإزاحة هي التي تفصل المستويين. وانتبه أن الأمر break يخصّ الحلقة الداخلية التي هو فيها، لا الخارجية.",
+   "code": "while True:\n    number = int(input(\"Please type in a number: \"))\n    if number == -1:\n        break\n    while number > 0:\n        print(number)\n        number -= 1",
+   "code_caption": "عدّ تنازلي في كل دورة",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-3-3-p05",
+   "kicker": "الجزء 3 · القسم الثالث",
+   "kicker_en": "Part 3 · Section 3",
+   "title": "عدّاد يقود",
+   "title_en": "A counter that drives",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "هيّئ العدّاد قبل الحلقة",
+    "وزده في كل دورة",
+    "والشرط يقارنه بالحدّ"
+   ],
+   "narration": "أبسط صورة للحلقة أن يقودها عدّاد: يبدأ من قيمة، ويزيد في كل دورة، والشرط يقارنه بحدّ. وبتغيير مقدار الزيادة تتحكم في الخطوة، فتحصل على الأعداد الزوجية مثلًا إذا زدت اثنين كل مرة.",
+   "code": "limit = int(input(\"Please type in a number: \"))\ni = 0\n\nwhile i < limit:\n    print(i)\n    i += 2",
+   "code_caption": "خطوة بمقدار اثنين",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-3-3-p06",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "أربع أدوات للحلقة",
+   "title_en": "Four tools for a loop",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "break للخروج",
+    "و continue للتخطي",
+    "والتداخل لمستويين",
+    "والعدّاد لخطوة محددة"
+   ],
+   "narration": "خلاصة: break للخروج، وcontinue لتخطّي دورة، والتداخل لمستويين من التكرار، والعدّاد لخطوة تختارها. وبها تكتب حلقات دقيقة بدل أن تدور بلا هدف.",
+   "reveal_at": "auto",
+   "duration": 14.01
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-3-3-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تعريف الدوال",
+   "title_en": "Defining Functions",
+   "title_px": 84,
+   "byline": "الجزء 3 · القسم الرابع · تعريف الدوال",
+   "url": "/book/mooc/part-3/4-defining-functions/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نكتب دالتنا الأولى: اسم نطلقه على كتلة من الشيفرة، ونستدعيها حين نحتاج.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-3--3-more-loops.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

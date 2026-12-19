@@ -1,0 +1,173 @@
+{
+ "id": "mooc/part-1--5-conditional-statements",
+ "book": "mooc",
+ "title": "Conditional Statements (الجمل الشرطية)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 1 · Getting Started (الجزء 1 · البدء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-1-5-p01",
+   "eyebrow": "حين يختار البرنامج",
+   "eyebrow_en": "When the program chooses",
+   "title": "الجمل الشرطية",
+   "title_en": "Conditional Statements",
+   "title_px": 96,
+   "byline": "الجزء 1 · القسم الخامس · الجمل الشرطية",
+   "lede": "أمر لا يُنفَّذ إلا في حال معيّنة، وكتلة تعرفها المسافات البادئة، وشرط نتيجته صحيح أو خاطئ.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "شرط يحكم على كتلة كاملة"
+    },
+    {
+     "value": "6",
+     "label": "مشغّلات مقارنة"
+    },
+    {
+     "value": "2",
+     "label": "قيمتان منطقيتان لا ثالث"
+    }
+   ],
+   "narration": "حتى الآن نُفِّذ كل سطر في برنامجك بالترتيب، كل مرة. لكن كثيرًا ما نريد جزءًا لا يعمل إلا في حال معيّنة: برنامج يسأل عن العمر، ولا يطبع رسالة الرشد إلا لمن تجاوز السابعة عشرة. هذا هو باب القرار في البرمجة، وهو أول بنية تحكّم نتعلمها.",
+   "reveal_at": "auto",
+   "duration": 28.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-5-p02",
+   "kicker": "الجزء 1 · القسم الخامس",
+   "kicker_en": "Part 1 · Section 5",
+   "title": "جملة شرطية",
+   "title_en": "The if statement",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الكلمة if تفتح الجملة الشرطية",
+    "ثم شرط ثم نقطتان",
+    "والكتلة بعدها لا تعمل إلا إذا صحّ الشرط"
+   ],
+   "narration": "الجملة الشرطية تبدأ بالكلمة المفتاحية if، ثم شرط، ثم نقطتان. وما يأتي بعدها من سطور مزاحة هو الكتلة التي تنتمي إليها. فإن كان الشرط صحيحًا نُفِّذت الكتلة، وإن كان خاطئًا تجاوزها البرنامج إلى ما بعدها، حيث يكمل من جديد بلا شرط.",
+   "code": "age = int(input(\"How old are you? \"))\n\nif age > 17:\n    print(\"You are of age!\")\n    print(\"Here is a copy of the game for you.\")\n\nprint(\"Next customer, please!\")",
+   "code_caption": "رسالتان داخل الشرط، وواحدة خارجه",
+   "reveal_at": "auto",
+   "duration": 26.11
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-5-p03",
+   "kicker": "الجزء 1 · القسم الخامس",
+   "kicker_en": "Part 1 · Section 5",
+   "title": "مشغّلات المقارنة",
+   "title_en": "Comparison operators",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "يساوي بعلامتين متساويتين",
+    "ولا يساوي بعلامة تعجّب ثم يساوي",
+    "وأكبر وأصغر مع التساوي أو دونه"
+   ],
+   "narration": "الشروط غالبًا مقارنة بين قيمتين، ولبايثون ستة مشغّلات لها: يساوي بعلامتين متساويتين، ولا يساوي بعلامة تعجّب ثم علامة يساوي، وأكبر من، وأصغر من، ومعهما صيغتا التساوي. ولاحظ أن علامة يساوي الواحدة إسناد لا مقارنة، وهذا من أشهر ما يربك المبتدئ.",
+   "code": "number = int(input(\"Please type in a number: \"))\n\nif number < 0:\n    print(\"The number is negative.\")\nif number == 0:\n    print(\"The number is zero.\")\nif number > 0:\n    print(\"The number is positive.\")",
+   "code_caption": "ثلاثة شروط، وواحد منها فقط يصدق",
+   "reveal_at": "auto",
+   "duration": 25.48
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-5-p04",
+   "kicker": "الجزء 1 · القسم الخامس",
+   "kicker_en": "Part 1 · Section 5",
+   "title": "المسافات البادئة",
+   "title_en": "Indentation",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الإزاحة هي التي تحدّد الكتلة",
+    "والسطور في الكتلة تُزاح بالقدر نفسه",
+    "والمحرر يُزاح تلقائيًا بعد النقطتين"
+   ],
+   "narration": "بايثون تعرف أن سطورًا تنتمي إلى جملة شرطية بالإزاحة: كل سطر في الكتلة يبدأ بالمقدار نفسه من المسافات. والإزاحة الخاطئة تغيّر معنى البرنامج بدل أن ترفع خطأً، فاحرص أن تكون السطور المتساوية في الدور متساوية في الإزاحة. ومعظم المحررات تُزاح تلقائيًا بعد النقطتين.",
+   "code": "password = input(\"Please type in a password: \")\n\nif password == \"kittycat\":\n    print(\"You knew the password!\")\n    print(\"You must be the intended user.\")\n\nprint(\"The program has finished. Bye!\")",
+   "code_caption": "السطران المزاحان وحدهما داخل الشرط",
+   "reveal_at": "auto",
+   "duration": 27.39
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-5-p05",
+   "kicker": "الجزء 1 · القسم الخامس",
+   "kicker_en": "Part 1 · Section 5",
+   "title": "القيم المنطقية",
+   "title_en": "Boolean values",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "كل شرط ينتج صحيحًا أو خاطئًا",
+    "وللنوع المنطقي قيمتان فقط",
+    "ويمكن تخزين النتيجة في متغيّر"
+   ],
+   "narration": "كل شرط ينتج قيمة منطقية: صحيحة أو خاطئة، ولا ثالث. وفي بايثون هذا نوع بيانات قائم بذاته، وله قيمتان مكتوبتان بالحرف الأول الكبير. وأي مقطع شيفرة ينتج قيمة كهذه يسمّى تعبيرًا منطقيًا، ويمكن تخزين نتيجته في متغيّر كأي قيمة أخرى، ثم استخدام المتغيّر شرطًا.",
+   "code": "a = 3\ncondition = a < 5\nprint(condition)\n\nif condition:\n    print(\"a is less than 5\")",
+   "code_caption": "الشرط نتيجة تُطبع وتُخزَّن",
+   "reveal_at": "auto",
+   "duration": 28.03
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-1-5-p06",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاثة عناصر للقرار",
+   "title_en": "Three parts of a decision",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "if ثم شرط ثم نقطتان",
+    "وكتلة تحكمها الإزاحة",
+    "والشرط قيمة منطقية"
+   ],
+   "narration": "خلاصة: الجملة الشرطية ثلاث قطع، الكلمة if والشرط والنقطتان، ثم كتلة يحكمها مقدار الإزاحة، وشرط نتيجته قيمة منطقية. وبها يصير برنامجك قادرًا على أن يتجاهل سطورًا، لا أن ينفّذ كل شيء دائمًا.",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-1-5-p07",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مصطلحات البرمجة",
+   "title_en": "Programming Terminology",
+   "title_px": 84,
+   "byline": "الجزء 2 · القسم الأول · مصطلحات البرمجة",
+   "url": "/book/mooc/part-2/1-programming_terminology/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نسمّي ما استعملناه: الجملة والكتلة والتعبير والمتغيّر، بأسمائها الدقيقة.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-1--5-conditional-statements.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}
