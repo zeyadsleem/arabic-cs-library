@@ -68,6 +68,7 @@ hello-algo/algorithms-are-everywhere.json	content/hello-algo/chapter_introductio
 mathematics-for-cs/1-4-our-axioms.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-our-axioms.md	88.00	6	6	118.00	+30.00	1.50
 mathematics-for-cs/ch09-number-theory-4.json	content/mathematics-for-cs/ch09-number-theory--sec-rsa-public-key-encryption.md	188.00	11	11	158.00	-30.00	2.75
 mathematics-for-cs/ch15-cardinality-rules-1.json	content/mathematics-for-cs/ch15-cardinality-rules--index.md	163.00	10	10	133.00	-30.00	2.50
+sicp/2-5-generic-operations.json	content/sicp/c2-building-abstractions-with-data--2-5.md	242.00	11	11	212.71	-29.29	2.75
 ostep/vm-beyondphys.json	content/ostep/vm-beyondphys--index.md	172.00	9	9	143.50	-28.50	2.25
 mathematics-for-cs/2-3-factoring-into-primes.json	content/mathematics-for-cs/ch02-well-ordering--sec-factoring-into-primes.md	68.00	5	5	96.00	+28.00	1.25
 mathematics-for-cs/ch07-recursive-data-types-4.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-properties-of-recursive-trees.md	204.00	13	13	176.00	-28.00	3.25
@@ -76,6 +77,7 @@ sicp/1-2-procedures.json	content/sicp/c1-building-abstractions-with-procedures--
 backend-first-principles/layers--request-context.json	content/backend-first-principles/layers--request-context.md	52.00	5	5	79.00	+27.00	1.25
 mathematics-for-cs/1-6-proving-iff.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-proving-iff.md	91.00	6	6	118.00	+27.00	1.50
 open-data-structures/1-introduction.json	content/open-data-structures/1_Introduction--index.md	209.00	10	10	236.00	+27.00	2.50
+sicp/4-4-logic-programming.json	content/sicp/c4-metalinguistic-abstraction--4-4.md	244.00	11	11	217.57	-26.43	2.75
 crafting-interpreters/the-lox-language.json	content/crafting-interpreters/the-lox-language--index.md	159.00	11	11	185.40	+26.40	2.75
 mathematics-for-cs/1-7-proof-by-cases.json	content/mathematics-for-cs/ch01-what-is-a-proof--sec-proof-by-cases.md	90.00	6	6	116.00	+26.00	1.50
 mathematics-for-cs/4-3-functions.json	content/mathematics-for-cs/ch04-math-data-types--sec-functions.md	70.00	5	5	96.00	+26.00	1.25
