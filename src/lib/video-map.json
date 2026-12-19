@@ -3317,6 +3317,36 @@
       "sha256": "b6b8098c5d1f61d46231a6358bb2f59d4e1dd5aff00fbea4127a74b2d43b32d4",
       "added": "2026-12-17"
     },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-approximating-sums/": {
+      "label": "تقريب المجاميع",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-approximating-sums.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-approximating-sums-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-approximating-sums.ar.vtt",
+      "duration": "1:50",
+      "bytes": 2746101,
+      "sha256": "9d9931184779deb968386750a3dbfe9ff002bb99f2f36075d5c938a5d9823857",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-hanging-out-over-the-edge/": {
+      "label": "التدلّي فوق الحافة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-hanging-out-over-the-edge.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-hanging-out-over-the-edge-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-hanging-out-over-the-edge.ar.vtt",
+      "duration": "2:18",
+      "bytes": 3305153,
+      "sha256": "02dafd8efe51e29c7158adcef22923e406e3af6939fe902ec2e52c5c9ad3c37c",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-products/": {
+      "label": "الجداءات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-products.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-products-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-products.ar.vtt",
+      "duration": "1:32",
+      "bytes": 2276625,
+      "sha256": "8bdf1f16ad50dc3c65fc79592ea4595806769bc07d5526b01e937fd79fcdb406",
+      "added": "2026-12-19"
+    },
     "/book/mathematics-for-cs/ch15-cardinality-rules/index/": {
       "label": "الفصل الخامس عشر · الجزء الأول · قواعد العدّ",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch15-cardinality-rules--index-v2.mp4",
@@ -4972,6 +5002,26 @@
       "sha256": "860ca0d2ff9c45467bb3737de405dfdc1ccdac1194ed84cf5c6d8adb267139a3",
       "added": "2026-12-12"
     },
+    "/book/sicp/c1-building-abstractions-with-procedures/1-2/": {
+      "label": "الإجراءات والعمليات التي تولّدها",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c1-building-abstractions-with-procedures--1-2.mp4",
+      "poster": "/media/sicp/c1-building-abstractions-with-procedures--1-2-poster.jpg",
+      "captions": "/media/sicp/c1-building-abstractions-with-procedures--1-2.ar.vtt",
+      "duration": "5:07",
+      "bytes": 16873190,
+      "sha256": "86ccdd71d9f6450df9cb698d5ee7b256a2e180ddea9f84329a1c325741d7f61a",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c1-building-abstractions-with-procedures/1-3/": {
+      "label": "صياغة التجريدات بإجراءات عليا الرتبة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c1-building-abstractions-with-procedures--1-3.mp4",
+      "poster": "/media/sicp/c1-building-abstractions-with-procedures--1-3-poster.jpg",
+      "captions": "/media/sicp/c1-building-abstractions-with-procedures--1-3.ar.vtt",
+      "duration": "3:53",
+      "bytes": 11970478,
+      "sha256": "354ad317f805d618017fcb2ccfd185cfefe26a3762e2109124e58502a6e825c0",
+      "added": "2026-12-19"
+    },
     "/book/sicp/c1-building-abstractions-with-procedures/index/": {
       "label": "الفيديو الأول · بناء التجريدات بالإجراءات",
       "src": "https://archive.org/download/arabic-cs-library-videos/sicp-c1-building-abstractions-with-procedures--index-v2-lufs1.mp4",
@@ -4982,6 +5032,116 @@
       "sha256": "e6ebf5b8a8ce78b0654fbae4479bc458b038ab6cd527a3fa6a1441feb9805fc6",
       "added": "2026-12-12",
       "appended": "2026-12-14"
+    },
+    "/book/sicp/c2-building-abstractions-with-data/2-2/": {
+      "label": "البيانات الهرميّة وخاصّيّة الإغلاق",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c2-building-abstractions-with-data--2-2.mp4",
+      "poster": "/media/sicp/c2-building-abstractions-with-data--2-2-poster.jpg",
+      "captions": "/media/sicp/c2-building-abstractions-with-data--2-2.ar.vtt",
+      "duration": "3:42",
+      "bytes": 11095388,
+      "sha256": "3d585f27c74817458a8304e4031921dace2141295f9464bbcfb56e27e7622c36",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c2-building-abstractions-with-data/2-3/": {
+      "label": "البيانات الرمزيّة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c2-building-abstractions-with-data--2-3.mp4",
+      "poster": "/media/sicp/c2-building-abstractions-with-data--2-3-poster.jpg",
+      "captions": "/media/sicp/c2-building-abstractions-with-data--2-3.ar.vtt",
+      "duration": "3:36",
+      "bytes": 11806152,
+      "sha256": "f2d35259bc240dee662b8f4ca7b99f27aace32266a38add420bf4390f4c5d876",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c2-building-abstractions-with-data/2-4/": {
+      "label": "تمثيلات متعدّدة للبيانات المجرّدة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c2-building-abstractions-with-data--2-4.mp4",
+      "poster": "/media/sicp/c2-building-abstractions-with-data--2-4-poster.jpg",
+      "captions": "/media/sicp/c2-building-abstractions-with-data--2-4.ar.vtt",
+      "duration": "3:26",
+      "bytes": 11715357,
+      "sha256": "890450af474e701292136975dce18bef244d75bc752b2b01b56a9a952858fa0d",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c2-building-abstractions-with-data/2-5/": {
+      "label": "أنظمة ذات عمليّات عامّة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c2-building-abstractions-with-data--2-5.mp4",
+      "poster": "/media/sicp/c2-building-abstractions-with-data--2-5-poster.jpg",
+      "captions": "/media/sicp/c2-building-abstractions-with-data--2-5.ar.vtt",
+      "duration": "3:40",
+      "bytes": 11447374,
+      "sha256": "ad490e9d6349e4ffd56fbe469d63679af364887c0843c9db0f88a51d570e8763",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c3-modularity-objects-and-state/3-2/": {
+      "label": "نموذج البيئة للتقييم",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c3-modularity-objects-and-state--3-2.mp4",
+      "poster": "/media/sicp/c3-modularity-objects-and-state--3-2-poster.jpg",
+      "captions": "/media/sicp/c3-modularity-objects-and-state--3-2.ar.vtt",
+      "duration": "3:52",
+      "bytes": 12070498,
+      "sha256": "0da0adb1f3297440d44863b72d2d6308f182dabc5d50074ba80d0288e5315e26",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c3-modularity-objects-and-state/3-3/": {
+      "label": "النمذجة بالبيانات القابلة للتغيير",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c3-modularity-objects-and-state--3-3.mp4",
+      "poster": "/media/sicp/c3-modularity-objects-and-state--3-3-poster.jpg",
+      "captions": "/media/sicp/c3-modularity-objects-and-state--3-3.ar.vtt",
+      "duration": "4:24",
+      "bytes": 13480057,
+      "sha256": "cf708c8982bdc26e0f6385828a6c8311a2f1359fab1ddcf5e55183b7271a1f65",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c3-modularity-objects-and-state/3-4/": {
+      "label": "التزامن: الزمن أمرٌ جوهريّ",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c3-modularity-objects-and-state--3-4.mp4",
+      "poster": "/media/sicp/c3-modularity-objects-and-state--3-4-poster.jpg",
+      "captions": "/media/sicp/c3-modularity-objects-and-state--3-4.ar.vtt",
+      "duration": "4:33",
+      "bytes": 14385439,
+      "sha256": "c02ce88ebd4080c5af58f1c1c8838fdb509af078b0c0cf1da5e36543366737db",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c4-metalinguistic-abstraction/4-2/": {
+      "label": "تنويعات على Scheme — التقييم المتأخّر",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c4-metalinguistic-abstraction--4-2.mp4",
+      "poster": "/media/sicp/c4-metalinguistic-abstraction--4-2-poster.jpg",
+      "captions": "/media/sicp/c4-metalinguistic-abstraction--4-2.ar.vtt",
+      "duration": "3:52",
+      "bytes": 12004565,
+      "sha256": "f90ee5f8f1882556e277094387c1d74ed30384668bafd0ac97c3090f6875f2d4",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c4-metalinguistic-abstraction/4-3/": {
+      "label": "تنويعات على Scheme — الحوسبة غير الحتميّة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c4-metalinguistic-abstraction--4-3.mp4",
+      "poster": "/media/sicp/c4-metalinguistic-abstraction--4-3-poster.jpg",
+      "captions": "/media/sicp/c4-metalinguistic-abstraction--4-3.ar.vtt",
+      "duration": "3:54",
+      "bytes": 11618448,
+      "sha256": "955188ee33c1dabf12bdde8dee49484c87d7f12fde6f1e40a49e897ea4c77fa9",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c4-metalinguistic-abstraction/4-4/": {
+      "label": "البرمجة المنطقيّة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c4-metalinguistic-abstraction--4-4.mp4",
+      "poster": "/media/sicp/c4-metalinguistic-abstraction--4-4-poster.jpg",
+      "captions": "/media/sicp/c4-metalinguistic-abstraction--4-4.ar.vtt",
+      "duration": "3:47",
+      "bytes": 11210180,
+      "sha256": "ae5c53b919a7e9c46871d57a31095a26ac356c207d830bd1a83c70ffff6f3999",
+      "added": "2026-12-19"
+    },
+    "/book/sicp/c5-computing-with-register-machines/5-2/": {
+      "label": "محاكي آلة مسجّلات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c5-computing-with-register-machines--5-2.mp4",
+      "poster": "/media/sicp/c5-computing-with-register-machines--5-2-poster.jpg",
+      "captions": "/media/sicp/c5-computing-with-register-machines--5-2.ar.vtt",
+      "duration": "3:27",
+      "bytes": 10279773,
+      "sha256": "466c61114a48f0974875037f76308147c77a4a73e5dfc7cb93937a6f09147e9e",
+      "added": "2026-12-19"
     },
     "/book/sql-mystery/index/index/": {
       "label": "الفيديو الأول · لغز جريمة SQL",
