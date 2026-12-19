@@ -6268,6 +6268,26 @@
       "bytes": 3358648,
       "sha256": "018ba59e5cbe9ff6c6f0a2c95cf62db2c661ffe4762465eab021c42b7b7fa383",
       "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_hashing/hash_collision/": {
+      "label": "الفصل السادس · تصادم التجزئة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_hashing--hash_collision.mp4",
+      "poster": "/media/hello-algo/chapter_hashing--hash_collision-poster.jpg",
+      "captions": "/media/hello-algo/chapter_hashing--hash_collision.ar.vtt",
+      "duration": "2:49",
+      "bytes": 3515301,
+      "sha256": "7e0768f47549721da7082b6c1e0a008a9442b5c614be1db6c113fc192ab86480",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_tree/index/": {
+      "label": "الفصل السابع · الشجرة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_tree--index.mp4",
+      "poster": "/media/hello-algo/chapter_tree--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_tree--index.ar.vtt",
+      "duration": "1:49",
+      "bytes": 2457038,
+      "sha256": "a0e0a74453676a58c8637b1989df8916c7481aa49998e4895fff030ca3e5418e",
+      "added": "2026-12-20"
     }
   }
 }
