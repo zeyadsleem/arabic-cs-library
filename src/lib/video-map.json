@@ -1795,6 +1795,36 @@
       "sha256": "38d5180e28f5476370095f043230202182f4624b9c02d167c9cc0047961976ca",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_sorting/insertion_sort/": {
+      "label": "الفصل الحادي عشر · ترتيب الإدراج",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_sorting--insertion_sort.mp4",
+      "poster": "/media/hello-algo/chapter_sorting--insertion_sort-poster.jpg",
+      "captions": "/media/hello-algo/chapter_sorting--insertion_sort.ar.vtt",
+      "duration": "2:18",
+      "bytes": 2994663,
+      "sha256": "605e5c64ccd898cc6d3c98db71b45b4846d0a87c54f37d7f2a84cef0c004f657",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_sorting/merge_sort/": {
+      "label": "الفصل الحادي عشر · ترتيب الدمج",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_sorting--merge_sort.mp4",
+      "poster": "/media/hello-algo/chapter_sorting--merge_sort-poster.jpg",
+      "captions": "/media/hello-algo/chapter_sorting--merge_sort.ar.vtt",
+      "duration": "2:17",
+      "bytes": 2890845,
+      "sha256": "947fda00e54e953d1d8862e90982d51431bee76d7ccdc38eb8615081c9c5de95",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_sorting/heap_sort/": {
+      "label": "الفصل الحادي عشر · الترتيب بالكومة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_sorting--heap_sort.mp4",
+      "poster": "/media/hello-algo/chapter_sorting--heap_sort-poster.jpg",
+      "captions": "/media/hello-algo/chapter_sorting--heap_sort.ar.vtt",
+      "duration": "2:18",
+      "bytes": 2995945,
+      "sha256": "39b85c45047a9c025e9e535dcf3bd86a6f45d537cf3633b31993df28c72ef3e8",
+      "added": "2026-12-19"
+    },
     "/book/hono/agents/index/": {
       "label": "الفيديو الثامن · Hono لوكلاء البرمجة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--agents--index-v2.mp4",
