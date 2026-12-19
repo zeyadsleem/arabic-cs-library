@@ -5929,6 +5929,16 @@
       "sha256": "8e53d281ad2d83fb81394c85069fbbb6a066c7120bdd769c43ec7f3b240d58e4",
       "added": "2026-12-19"
     },
+    "/book/sicp/c3-modularity-objects-and-state/3-4/": {
+      "label": "القسم 3.4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c3-modularity-objects-and-state--3-4.mp4",
+      "poster": "/media/sicp/c3-modularity-objects-and-state--3-4-poster.jpg",
+      "captions": "/media/sicp/c3-modularity-objects-and-state--3-4.ar.vtt",
+      "duration": "4:36",
+      "bytes": 6403637,
+      "sha256": "53da8aeb25c5cfcf5b2db4edbca023c85413f21a303f619bd6686a9ea6814e00",
+      "added": "2026-12-19"
+    },
     "/book/mathematics-for-cs/ch09-number-theory/sec-divisibility/": {
       "label": "القسم ٩٫١ · القسمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-divisibility.mp4",
