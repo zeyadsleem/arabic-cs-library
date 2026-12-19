@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_dynamic_programming--knapsack_problem",
+ "book": "hello-algo",
+ "title": "0-1 Knapsack Problem (مشكلة الحقيبة 0-1)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Dynamic Programming (البرمجة الديناميكية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_dynamic_programming--knapsack_problem.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--knapsack-problem-p01",
+   "kicker": "قرار لكل عنصر",
+   "kicker_en": "A decision per item",
+   "title": "احمل ما ينفع",
+   "title_en": "Carry what pays",
+   "items": [
+    "عناصر بأوزان وقيم وحقيبة بسعة",
+    "وكل عنصر يُختار مرة واحدة على الأكثر",
+    "فما أقصى قيمة تحت السعة"
+   ],
+   "narration": "مشكلة الحقيبة مسألة تمهيدية ممتازة للبرمجة الديناميكية، ولها صور كثيرة. وفي صورتها الأولى: بمعطى عدد من العناصر، لكل عنصر وزن وقيمة، وحقيبة سعة محدودة، وكل عنصر يمكن اختياره مرة واحدة على الأكثر، فما أقصى قيمة يمكن وضعها في الحقيبة ضمن حدّ السعة؟ ولكل عنصر قراران: أن يوضع أو لا يوضع، فتحقّق المسألة نموذج شجرة القرار، وهدفها الأقصى، فيُرجَّح أنها مسألة برمجة ديناميكية.",
+   "duration": 38.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--knapsack-problem-p02",
+   "kicker": "الحالة",
+   "kicker_en": "The state",
+   "title": "عنصر وسعة",
+   "title_en": "An item and a capacity",
+   "items": [
+    "رقم العنصر الحالي وسعة الحقيبة",
+    "فالحالة زوج من رقم وسعة",
+    "والجدول بُعدان لا أكثر"
+   ],
+   "narration": "ولكل عنصر قرار: إن لم يوضع بقيت السعة كما هي، وإن وُضع نقصت السعة بمقدار وزنه. فالحالة تتكوّن من رقم العنصر الحالي وسعة الحقيبة، وتقابل أقصى قيمة يمكن تحقيقها باستخدام أول عدد من العناصر في حقيبة بهذه السعة. وما نريده هو حالة العنصر الأخير بالسعة الكاملة، ولذلك يكون الجدول ثنائي الأبعاد: عدد العناصر في بُعد، والسعة في البُعد الآخر.",
+   "duration": 36.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--knapsack-problem-p03",
+   "kicker": "معادلة الانتقال",
+   "kicker_en": "The transition",
+   "title": "خُذه أو دعه",
+   "title_en": "Take it or leave it",
+   "items": [
+    "دعه فتبقى السعة والعناصر أقلّ واحدًا",
+    "خُذه فتنقص السعة وتزيد القيمة",
+    "وإن تجاوز الوزن السعة فلا خيار إلا الدع"
+   ],
+   "narration": "بعد القرار بشأن العنصر الحالي تبقى مسألة أول العناصر قبله، وهي حالتان: إن لم نأخذه انتقلنا إلى العنصر السابق بالسعة نفسها؛ وإن أخذناه انتقلنا إلى العنصر السابق بسعة ناقصة بوزنه وقيمة زائدة بقيمته. فأقصى قيمة هي الأكبر بين الحالتين، وتُبنى المعادلة من ذلك. ولاحظ أن وزن العنصر إن تجاوز السعة المتبقية فلا خيار إلا عدم أخذه.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--knapsack-problem-p04",
+   "kicker": "الحدود والمساحة",
+   "kicker_en": "Boundaries and space",
+   "title": "صفّ أول أصفار",
+   "title_en": "A first row of zeros",
+   "items": [
+    "بلا عناصر أو بسعة صفر القيمة صفر",
+    "والبحث الشامل ينمو أسّيًّا",
+    "والصفّ الواحد يقتضي اجتيازًا عكسيًّا"
+   ],
+   "narration": "والشروط الحدية: إذا لم توجد عناصر أو كانت السعة صفرًا فالقيمة صفر، أي أن الصف الأول والعمود الأول أصفار. وكل حالة تنتقل من الحالة التي فوقها ومن الحالة الواقعة أعلى اليسار، فيُجتاز الجدول بحلقتين متداخلتين. والحل بالبحث الشامل يولّد فرعين لكل عنصر فينمو أسّيًّا، والحفظ ينزل بالزمن إلى حاصل ضرب عدد العناصر في السعة، وكذلك الجدول. وفي تحسين المساحة يكفي صفّ واحد، لكن الاجتياز يجب أن يكون عكسيًّا، وإلا كُتبت فوق القيم التي تحتاجها الانتقالات.",
+   "duration": 46.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-dynamic-programming--knapsack-problem-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مشكلة الحقيبة غير المحدودة",
+   "title_en": "Unbounded Knapsack Problem",
+   "title_px": 88,
+   "byline": "الفصل الرابع عشر · مشكلة الحقيبة غير المحدودة",
+   "url": "/book/hello-algo/chapter_dynamic_programming/unbounded_knapsack_problem/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية الصورة الثانية: الحقيبة غير المحدودة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

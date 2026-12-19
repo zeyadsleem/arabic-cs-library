@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_array_and_linkedlist--list",
+ "book": "hello-algo",
+ "title": "List (القائمة)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_array_and_linkedlist--list.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--list-p01",
+   "kicker": "مفهوم القائمة",
+   "kicker_en": "The concept",
+   "title": "عناصر مرتّبة بلا حدّ للسعة",
+   "title_en": "Ordered, without a capacity worry",
+   "items": [
+    "مجموعة مرتّبة من العناصر",
+    "تدعم الوصول والتعديل والإدراج والحذف",
+    "ولا تُلزمك بحدود السعة"
+   ],
+   "narration": "القائمة مفهوم مجرّد في بنى البيانات يمثّل مجموعة مرتّبة من العناصر، ويدعم الوصول إلى العناصر وتعديلها وإدراجها وحذفها واجتيازها، دون أن يقتضي من المستخدم مراعاة حدود السعة. ويمكن تنفيذ القوائم على قوائم مترابطة أو على مصفوفات. فالقائمة المترابطة قائمة بطبيعتها، وأما المصفوفة فطولها ثابت، فلا تكون قائمة إلا بسعة محدودة.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--list-p02",
+   "kicker": "المصفوفة الديناميكية",
+   "kicker_en": "The dynamic array",
+   "title": "الطول الذي يتغيّر",
+   "title_en": "A length that changes",
+   "items": [
+    "الطول الثابت يقيّد الاستعمال",
+    "فصغيرة لا تكفي وكبيرة تهدر",
+    "والمصفوفة الديناميكية تحلّ ذلك"
+   ],
+   "narration": "عند تنفيذ القائمة بمصفوفة يصير طولها الثابت قيدًا عمليًّا، لأننا لا نستطيع عادةً تحديد كمية البيانات مسبقًا: فإن كانت السعة صغيرة جدًّا لم تلبِ الحاجة، وإن كانت كبيرة جدًّا هدرت الذاكرة. ولحلّ ذلك تُستعمل المصفوفة الديناميكية، وهي ترث مزايا المصفوفة وتدعم تغيير الحجم أثناء التنفيذ، وبها تُنفَّذ أنواع القوائم في المكتبات القياسية في كثير من اللغات.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--list-p03",
+   "kicker": "العمليات",
+   "kicker_en": "The operations",
+   "title": "ثابتة هنا وخطية هناك",
+   "title_en": "Constant here, linear there",
+   "items": [
+    "الوصول والتعديل في زمن ثابت",
+    "والإضافة في النهاية كذلك",
+    "والإدراج في الوسط خطي"
+   ],
+   "narration": "العمليات على القائمة تشبه عمليات المصفوفة: الوصول إلى العنصر وتعديله بزمن ثابت، وإضافة عنصر في النهاية بزمن ثابت، أما الإدراج والحذف في الوسط فيبقيان بكفاءة المصفوفة نفسها، أي خطيين. ويمكن اجتياز القائمة بالفهرس أو بالتكرار المباشر، ودمج قائمة في نهاية أخرى، وترتيبها، وبعد الترتيب يصير البحث الثنائي والمؤشران ممكنين عليها.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--list-p04",
+   "kicker": "التنفيذ",
+   "kicker_en": "The implementation",
+   "title": "سعة وحجم وتوسيع",
+   "title_en": "Capacity, size, expansion",
+   "items": [
+    "سعة أولية معقولة",
+    "ومتغيّر يسجّل الحجم الحالي",
+    "وتوسيع إلى ضعف الحجم عند الامتلاء"
+   ],
+   "narration": "لتعميق الفهم نحاول تنفيذ قائمة بسيطة بثلاثة اعتبارات: سعة أولية معقولة للمصفوفة الأساسية؛ ومتغيّر يسجّل العدد الحالي للعناصر ويُحدَّث عند كل إدراج وحذف، وبه نعرف نهاية القائمة وهل يلزم توسيع؛ وآلية توسيع تعمل عند امتلاء السعة، فتُنشأ مصفوفة أكبر وتُنقل العناصر إليها بالترتيب، وفي مثالنا يتضاعف الحجم في كل مرة.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-array-and-linkedlist--list-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ذاكرة الوصول العشوائي وذاكرة التخزين المؤقت",
+   "title_en": "Random-Access Memory and Cache",
+   "title_px": 88,
+   "byline": "الفصل الرابع · ذاكرة الوصول العشوائي وذاكرة التخزين المؤقت",
+   "url": "/book/hello-algo/chapter_array_and_linkedlist/ram_and_cache/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ننزل إلى الذاكرة نفسها: الوصول العشوائي والذاكرة المؤقتة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

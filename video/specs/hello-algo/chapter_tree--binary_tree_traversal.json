@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_tree--binary_tree_traversal",
+ "book": "hello-algo",
+ "title": "Binary Tree Traversal (اجتياز الشجرة الثنائية)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Tree (الشجرة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_tree--binary_tree_traversal.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-tree--binary-tree-traversal-p01",
+   "kicker": "لماذا هو أصعب",
+   "kicker_en": "Why it is harder",
+   "title": "بنية غير خطية",
+   "title_en": "A non-linear structure",
+   "items": [
+    "الشجرة مبنية على قوائم مترابطة",
+    "لكن اجتيازها ليس مشيًا واحدًا",
+    "بل يحتاج خوارزمية بحث"
+   ],
+   "narration": "من منظور البنية الفيزيائية، الشجرة بنية قائمة على القوائم المترابطة، فاجتيازها يتضمّن الوصول إلى العقد عبر المراجع. لكنها بنية غير خطية، وهذا يجعل اجتيازها أعقد من اجتياز قائمة مترابطة ويستدعي خوارزميات بحث. وأساليبه الشائعة: الاجتياز بالمستويات، والاجتياز المسبق، والوسطي، واللاحق.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-tree--binary-tree-traversal-p02",
+   "kicker": "بالمستويات",
+   "kicker_en": "Level by level",
+   "title": "بالعرض أولًا",
+   "title_en": "Breadth first",
+   "items": [
+    "من الأعلى إلى الأسفل طبقةً طبقة",
+    "ومن اليسار إلى اليمين في كل طبقة",
+    "ويُنفَّذ بطابور"
+   ],
+   "narration": "الاجتياز بالمستويات يجتاز الشجرة من الأعلى إلى الأسفل طبقةً طبقة، ويزور في كل مستوى العقد من اليسار إلى اليمين. وهو في جوهره اجتياز بالعرض أولًا، يتقدّم نحو الخارج مستوى تلو الآخر. ويُنفَّذ عادةً بطابور، لأن الطابور يتبع قاعدة أول ما يدخل يخرج أولًا، والاجتياز يتقدّم طبقةً طبقة، والفكرتان واحدة.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-tree--binary-tree-traversal-p03",
+   "kicker": "بالعمق",
+   "kicker_en": "Depth first",
+   "title": "ثلاثة ترتيبات",
+   "title_en": "Three orders",
+   "items": [
+    "مسبق ووسطي ولاحق",
+    "وكلها بالعمق أولًا",
+    "ويُنفَّذ بالتعاود"
+   ],
+   "narration": "أما الاجتيازات المسبق والوسطي واللاحق فتنتمي إلى الاجتياز بالعمق أولًا، الذي يتعمّق قدر الإمكان ثم يتراجع. وهو أشبه بالمشي حول محيط الشجرة، فنصادف عند كل عقدة ثلاثة مواضع تقابل الترتيبات الثلاثة: قبل النزول إلى ابنيها، وبينهما، وبعد العودة منهما. ويُنفَّذ عادةً بالتعاود، وله مرحلتان متعاكستان: النزول، وهو استدعاء تعاودي جديد يزور العقدة التالية، والعودة، وهي عودة الاستدعاء بعد اكتمال معالجة العقدة.",
+   "duration": 38.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-tree--binary-tree-traversal-p04",
+   "kicker": "التعقيد",
+   "kicker_en": "The cost",
+   "title": "زمن خطي ومساحة خطية",
+   "title_en": "Linear time, linear space",
+   "items": [
+    "كل عقدة تُزار مرة واحدة",
+    "فالزمن خطي في عدد العقد",
+    "والمساحة خطية في أسوأ الحالات"
+   ],
+   "narration": "في الطريقتين يكون التعقيد الزمني خطيًّا في عدد العقد، لأن كل عقدة تُزار مرة واحدة. أما المساحة فخطية في أسوأ الحالات: في الاجتياز بالمستويات يحتوي الطابور قبل بلوغ المستوى السفلي على نحو نصف العقد في الشجرة التامة، وفي الاجتياز بالعمق إذا تدهورت الشجرة إلى قائمة مترابطة بلغ عمق التعاود عدد العقد، فشغل النظام إطارات مكدس بهذا الحجم.",
+   "duration": 35.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-tree--binary-tree-traversal-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التمثيل المصفوفي للأشجار الثنائية",
+   "title_en": "Array Representation of Binary Trees",
+   "title_px": 88,
+   "byline": "الفصل السابع · التمثيل المصفوفي للأشجار الثنائية",
+   "url": "/book/hello-algo/chapter_tree/array_representation_of_tree/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية تمثيل ثانٍ للشجرة نفسها: بالمصفوفة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

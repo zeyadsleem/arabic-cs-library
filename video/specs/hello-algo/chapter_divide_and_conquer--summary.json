@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_divide_and_conquer--summary",
+ "book": "hello-algo",
+ "title": "Summary (ملخص)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Divide and Conquer (التقسيم والتغلب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_divide_and_conquer--summary.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--summary-p01",
+   "kicker": "الاستراتيجية",
+   "kicker_en": "The strategy",
+   "title": "طوران وثلاثة معايير",
+   "title_en": "Two phases, three criteria",
+   "items": [
+    "التقسيم ثم التغلب",
+    "وتُنفَّذ بالتعاود",
+    "ومعاييرها ثلاثة"
+   ],
+   "narration": "خلاصة الفصل: التقسيم والتغلب استراتيجية شائعة تتألف من مرحلتين، التقسيم والتغلب، وتُنفَّذ عادةً بالتعاود. ومعايير الحكم على مسألة بأنها من مسائله ثلاثة: هل يمكن تفكيكها، وهل المسائل الفرعية مستقلة، وهل يمكن دمج حلولها. فإن غاب معيار فالاستراتيجية لا تنفع.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--summary-p02",
+   "kicker": "ترتيب الدمج",
+   "kicker_en": "Merge sort",
+   "title": "التطبيق النموذجي",
+   "title_en": "The model application",
+   "items": [
+    "يقسم نصفين متساويين",
+    "حتى يبقى عنصر واحد",
+    "ثم يدمج طبقةً بعد طبقة"
+   ],
+   "narration": "وترتيب الدمج تطبيقه النموذجي: يقسم المصفوفة تعاوديًّا إلى مصفوفتين متساويتين في الطول حتى لا يبقى إلا عنصر واحد، ثم يدمجهما طبقةً بعد طبقة حتى يكتمل الترتيب. وهو يستوفي المعايير الثلاثة بلا استثناء، ولهذا يُذكر أول ما يُذكر من التطبيقات.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--summary-p03",
+   "kicker": "لماذا تحسّن",
+   "kicker_en": "Why it helps",
+   "title": "عمليات أقل وتوازٍ",
+   "title_en": "Fewer operations, more cores",
+   "items": [
+    "تنزل عدد العمليات",
+    "وتُحلّ المسائل الفرعية على التوازي",
+    "فتحسن الكفاءة من وجهين"
+   ],
+   "narration": "وإدخال الاستراتيجية كثيرًا ما يحسّن كفاءة الخوارزمية من وجهين: فهو من جهة يقلّل عدد العمليات لأن التفكيك يقلّص الحد الثابت وصولًا إلى لوغاريتمي خطي، ومن جهة أخرى يسهّل تحسين التوازي من قبل النظام، لأن المسائل الفرعية مستقلة فيمكن معالجة عدة منها في وقت واحد.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--summary-p04",
+   "kicker": "ثلاثة تطبيقات",
+   "kicker_en": "Three applications",
+   "title": "بحث وبناء وأبراج",
+   "title_en": "Search, build, towers",
+   "items": [
+    "البحث الثنائي بلا دمج",
+    "وبناء الشجرة بتقسيم المجالات",
+    "وهانوي مسألتان وحجم واحد"
+   ],
+   "narration": "ويستطيع التقسيم والتغلب حلّ كثير من المسائل: فالبحث الثنائي تطبيق نموذجي لا يتضمن خطوة دمج لأن إيجاد الهدف هو حلّ المسألة؛ وفي بناء شجرة ثنائية نقسم البناء إلى بناء الشجرتين، ويُنجز ذلك بتقسيم مجالات الفهارس في الاجتيازين؛ وفي أبراج هانوي نقسم مسألة حجمها عدد إلى مسألتين حجم كل منهما عدد ناقص واحد ومسألة واحدة حجمها واحد، وبحلّها بالترتيب تُحلّ المسألة الأصلية.",
+   "duration": 38.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-divide-and-conquer--summary-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التتبّع الرجعي",
+   "title_en": "Backtracking",
+   "title_px": 88,
+   "byline": "الفصل الثالث عشر · التتبّع الرجعي",
+   "url": "/book/hello-algo/chapter_backtracking/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ الفصل الثالث عشر: التتبّع الرجعي.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

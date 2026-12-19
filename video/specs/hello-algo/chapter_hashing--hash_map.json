@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_hashing--hash_map",
+ "book": "hello-algo",
+ "title": "Hash Table (جدول التجزئة)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Hashing (التجزئة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_hashing--hash_map.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--hash-map-p01",
+   "kicker": "المشكلة",
+   "kicker_en": "The problem",
+   "title": "رقم الهوية والاسم",
+   "title_en": "An ID and a name",
+   "items": [
+    "لكل طالب اسم ورقم هوية",
+    "والسؤال: أعطِ الرقم وأعد الاسم",
+    "فكيف نجيب بسرعة"
+   ],
+   "narration": "لنفترض أن لدينا عددًا من الطلاب، ولكل طالب معلومتان: الاسم ورقم الهوية. والمطلوب دعم سؤال متكرر: أعطِ رقم الهوية وأعد الاسم المقابل. وهذا السؤال هو ما يجيب عنه جدول التجزئة بسرعة، لأنه لا يبحث في قائمة الأسماء بل يحسب موضع الرقم.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--hash-map-p02",
+   "kicker": "المقارنة",
+   "kicker_en": "The comparison",
+   "title": "ماذا تفعل المصفوفة",
+   "title_en": "What an array does",
+   "items": [
+    "الإضافة في النهاية بزمن ثابت",
+    "والاستعلام يطلب اجتيازًا كاملًا",
+    "والحذف كذلك خطي"
+   ],
+   "narration": "المصفوفة والقائمة المترابطة تستطيعان أيضًا تنفيذ هذه الوظيفة، لكن بكفاءة مختلفة: إضافة العناصر في النهاية تستغرق زمنًا ثابتًا، أما الاستعلام فيطلب اجتياز جميع العناصر لأن البيانات غير مرتّبة، فيستغرق زمنًا خطيًّا، والحذف كذلك يطلب أولًا تحديد الموضع ثم الإزالة، وهو خطي أيضًا.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--hash-map-p03",
+   "kicker": "الكفاءة",
+   "kicker_en": "The efficiency",
+   "title": "أربع عمليات ثابتة",
+   "title_en": "Four constant operations",
+   "items": [
+    "الإدراج والحذف والبحث والتحديث",
+    "كلها في زمن ثابت",
+    "فالجدول عالي الكفاءة"
+   ],
+   "narration": "أما في جدول التجزئة، فإن الإدراج والحذف والبحث والتحديث كلها بتعقيد زمني ثابت، وهذا ما يجعل جداول التجزئة عالية الكفاءة. والفرق ليس في سرعة الحاسوب بل في أن الجدول يعرف الموضع مباشرة، فلا يمشي على العناصر ليجده.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--hash-map-p04",
+   "kicker": "الدلو",
+   "kicker_en": "The bucket",
+   "title": "فهرس من مفتاح",
+   "title_en": "An index from a key",
+   "items": [
+    "كل خانة في المصفوفة دلو",
+    "ويتّسع لزوج مفتاح وقيمة",
+    "والفهرس باقي قسمة قيمة التجزئة على السعة"
+   ],
+   "narration": "لنبدأ بأبسط حالة: جدول تجزئة بمصفوفة وحدها. كل خانة فارغة في المصفوفة تسمى دلوًا، ويتّسع كل دلو لزوج مفتاح وقيمة واحد، فيتلخّص البحث في إيجاد دلو المفتاح وقراءة قيمته. ويُحسب الدلو في خطوتين: تُحسب قيمة التجزئة للمفتاح، ثم يُؤخذ باقي قسمتها على عدد الدلاء، فيكون الناتج فهرس المصفوفة.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-hashing--hash-map-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تصادم التجزئة",
+   "title_en": "Hash Collision",
+   "title_px": 88,
+   "byline": "الفصل السادس · تصادم التجزئة",
+   "url": "/book/hello-algo/chapter_hashing/hash_collision/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ما يحدث حين يقع مفتاحان على دلو واحد.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

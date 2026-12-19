@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_data_structure--number_encoding",
+ "book": "hello-algo",
+ "title": "Number Encoding * (ترميز الأعداد *)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Data Structures (بنى البيانات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_data_structure--number_encoding.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--number-encoding-p01",
+   "kicker": "ثلاثة تمثيلات",
+   "kicker_en": "Three representations",
+   "title": "لماذا سالب واحد زائد",
+   "title_en": "Why one extra negative",
+   "items": [
+    "أعلى بت هو بت الإشارة",
+    "ومتمم الواحد يقلب البتات",
+    "ومتمم الاثنين يضيف واحدًا"
+   ],
+   "narration": "في جدول الأنواع الصحيحة نلاحظ أن كل نوع يمثّل عددًا سالبًا واحدًا أكثر من الموجبة، فالنوع الصحيح ذو البايت الواحد نطاقه من مئة وثمانية وعشرين سالبًا إلى مئة وسبعة وعشرين. والسبب في ثلاث طرق للتمثيل: المقدار والإشارة، حيث أعلى بت إشارة والباقي قيمة؛ ومتمم الواحد، حيث تُقلب كل البتات عدا الإشارة في العدد السالب؛ ومتمم الاثنين، حيث يُضاف واحد إلى متمم الواحد.",
+   "duration": 38.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--number-encoding-p02",
+   "kicker": "حدود المقدار والإشارة",
+   "kicker_en": "Limits of sign-magnitude",
+   "title": "جمع خاطئ وصفران",
+   "title_en": "A wrong sum and two zeros",
+   "items": [
+    "لا يصلح للعمليات مباشرة",
+    "فجمع سالب مع موجب يعطي خطأ",
+    "وللصفر تمثيلان"
+   ],
+   "narration": "المقدار والإشارة، رغم بداهته، لا يصلح للعمليات مباشرة: حساب واحد زائد سالب اثنين به ينتج سالب ثلاثة، وهو خطأ بيّن. وفيه أيضًا للصفر تمثيلان، موجب وسالب، وهذا غموض قد يُفسد الأحكام الشرطية ويطلب عمليات إضافية. ولحلّ ذلك أدخلت الحواسيب متمم الواحد ثم متمم الاثنين.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--number-encoding-p03",
+   "kicker": "متمم الاثنين",
+   "kicker_en": "Two's complement",
+   "title": "صفر واحد وجمع فقط",
+   "title_en": "One zero, one adder",
+   "items": [
+    "الفيض في البت التاسع يُهمل",
+    "فيبقى للصفر تمثيل واحد",
+    "والطرح يصير جمعًا"
+   ],
+   "narration": "إضافة واحد إلى متمم الواحد للصفر السالب تولّد حملًا في البت التاسع، وهذا الفيض يُهمل لأن طول النوع ثمانية بتات، فيصير متمم الاثنين للصفر السالب هو نفسه للصفر الموجب، ويُحلّ الغموض. وبهذا تستطيع الحواسيب استخدام الدارات والعمليات نفسها لجمع الموجب والسالب، دون دارات خاصة للطرح، لأن الطرح يصير جمعًا للعدد السالب.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--number-encoding-p04",
+   "kicker": "الأعداد العائمة",
+   "kicker_en": "Floating point",
+   "title": "نطاق أوسع بدقة أقل",
+   "title_en": "Wider range, less precision",
+   "items": [
+    "بت إشارة وثمانية للأُس",
+    "وثلاثة وعشرون للكسر",
+    "والثمن هو الدقة"
+   ],
+   "narration": "قد يبدو غريبًا أن يكون للأعداد العشرية العائمة نطاق أوسع بكثير من الأعداد الصحيحة مع أن الاثنين يشغلان أربعة بايتات. والسبب أن العائم يستخدم تمثيلًا مختلفًا: بت للإشارة، وثمانية بتات للأُس، وثلاثة وعشرون للكسر. وبت الأُس هو ما يوسّع النطاق، وثمنه التضحية بالدقة، فكلما كبر العدد العائم كبر الفرق بين عددين متجاورين، ولهذا تبقى بعض البتات لمعانٍ خاصة كالصفر واللانهاية.",
+   "duration": 37.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-data-structure--number-encoding-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ترميز المحارف",
+   "title_en": "Character Encoding",
+   "title_px": 88,
+   "byline": "الفصل الثالث · ترميز المحارف",
+   "url": "/book/hello-algo/chapter_data_structure/character_encoding/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ننتقل من الأعداد إلى المحارف.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

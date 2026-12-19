@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_array_and_linkedlist--summary",
+ "book": "hello-algo",
+ "title": "Summary (ملخص)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_array_and_linkedlist--summary.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--summary-p01",
+   "kicker": "البنيتان",
+   "kicker_en": "The two structures",
+   "title": "قوة وضعف متكاملان",
+   "title_en": "Complementary strengths",
+   "items": [
+    "تخزين متجاور وتخزين متناثر",
+    "المصفوفة وصول عشوائي وذاكرة أقل",
+    "والقائمة إدراج وحذف وطول مرن"
+   ],
+   "narration": "خلاصة الفصل: المصفوفة والقائمة المترابطة بنيتان أساسيتان تمثّلان التخزين المتجاور والتخزين المتناثر، ونقاط قوتهما وضعفه متكاملة. فالمصفوفة تدعم الوصول العشوائي وتستهلك ذاكرة أقل، لكن إدراج العناصر وحذفها غير فعّال وطولها لا يتغيّر بعد التهيئة. والقائمة تحقّق الإدراج والحذف بكفاءة عبر تعديل المراجع، وطولها مرن، لكن الوصول إلى عقدها غير فعّال واستهلاك الذاكرة أعلى.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--summary-p02",
+   "kicker": "القائمة",
+   "kicker_en": "The list",
+   "title": "جدوى عملية بثمن",
+   "title_en": "Practical, at a price",
+   "items": [
+    "مصفوفة ديناميكية في الغالب",
+    "تحتفظ بمزايا المصفوفة وتتيح تغيير الطول",
+    "وقد تهدر بعض المساحة"
+   ],
+   "narration": "والقائمة مجموعة مرتّبة من العناصر تدعم الإدراج والحذف والبحث والتعديل، وتُنفَّذ عادةً على مصفوفة ديناميكية، فتحتفظ بمزايا المصفوفة وتتيح تعديل الطول بمرونة. وقد أدى ظهورها إلى تحسين الجدوى العملية للمصفوفات تحسينًا كبيرًا، غير أنه قد يهدر بعض المساحة، لأن الطول الابتدائي قد لا يُستغل كاملًا ولأن التوسيع يُجرى بمعامل فيبقى فراغ.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--summary-p03",
+   "kicker": "الذاكرة",
+   "kicker_en": "Memory",
+   "title": "كفاءة ومرونة",
+   "title_en": "Efficiency and flexibility",
+   "items": [
+    "المصفوفة أكفأ في المساحة",
+    "والقائمة أكثر مرونة في التخصيص والتحرير",
+    "والكاش يسرّع ما يُوصل إليه كثيرًا"
+   ],
+   "narration": "وأثناء تنفيذ البرنامج تُخزَّن البيانات أساسًا في الذاكرة. وتوفّر المصفوفة كفاءة مساحة أعلى، بينما تقدّم القائمة مرونة أكبر في التخصيص والتحرير، وإن كانت أكثر عرضة لتجزئة الذاكرة. وتوفّر الذاكرة المؤقتة وصولًا سريعًا للمعالج عبر أسطر التحميل والجلب المسبق والتموضع المكاني والزمني، فتحسّن كفاءة التنفيذ تحسينًا كبيرًا.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--summary-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "حسب الحالة",
+   "title_en": "By the case",
+   "items": [
+    "معدل إصابة الكاش في المصفوفة أعلى",
+    "فهي عادةً أكثر كفاءة في العمليات",
+    "والقائمة تصلح للبيانات الضخمة الديناميكية"
+   ],
+   "narration": "ولأن معدل إصابة الكاش في المصفوفة أعلى، فهي عموماً أكثر كفاءة من القائمة المترابطة، ولهذا تكون البنى المنفَّذة على المصفوفات أشيع عند حلّ مسائل الخوارزميات. لكن ارتفاع كفاءة الكاش لا يعني أنها أفضل في كل حال: فعند حلّ المسائل تُفضَّل المصفوفة، وحين تكون البيانات ضخمة ودرجة الديناميكية عالية ويصعب تقدير الحجم، تكون القائمة أنسب.",
+   "duration": 33.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-array-and-linkedlist--summary-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المكدسات والطوابير",
+   "title_en": "Stacks and Queues",
+   "title_px": 88,
+   "byline": "الفصل الخامس · المكدسات والطوابير",
+   "url": "/book/hello-algo/chapter_stack_and_queue/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ الفصل الخامس: المكدسات والطوابير.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

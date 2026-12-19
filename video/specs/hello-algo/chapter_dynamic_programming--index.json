@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_dynamic_programming--index",
+ "book": "hello-algo",
+ "title": "Dynamic Programming (البرمجة الديناميكية)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Dynamic Programming (البرمجة الديناميكية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_dynamic_programming--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--index-p01",
+   "kicker": "من الصغير إلى الكبير",
+   "kicker_en": "Small answers, large answer",
+   "title": "اجمع الحلول",
+   "title_en": "Gather the answers",
+   "items": [
+    "حلول مسائل صغيرة تُجمع في حلّ كبير",
+    "فتصل خطوةً بخطوة إلى الحلّ الكامل",
+    "وتفكيك المسألة أسلوب عام لا خاص"
+   ],
+   "narration": "تصبّ الجداول في الأنهار، وتصبّ الأنهار في البحر. والبرمجة الديناميكية تجمع حلول المسائل الصغيرة في حلّ المسألة الكبيرة، فتقود خطوةً بخطوة إلى الضفة الأخرى. وتفكيك المسألة إلى مسائل فرعية أسلوب عام، لكن البرمجة الديناميكية تختلف عن التقسيم والتغلب وعن التتبّع الرجعي في ما تؤكّد عليه.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--index-p02",
+   "kicker": "من الشامل إلى الاقتصادي",
+   "kicker_en": "From brute force to thrift",
+   "title": "نبدأ بحلّ بسيط",
+   "title_en": "Start with a plain solution",
+   "items": [
+    "مثال كلاسيكي يُحلّ أولًا بالتتبّع الرجعي",
+    "فتظهر مسائل فرعية متداخلة",
+    "ثم يُستخرج منها حلّ أكفأ"
+   ],
+   "narration": "يبدأ الفصل من مثال كلاسيكي: يعرض حلّه بالتتبّع الرجعي الشامل أولًا، ثم يلاحظ ما فيه من مسائل فرعية متداخلة تُحسب أكثر من مرة، فيستخرج منها حلًّا أكثر كفاءة. وهكذا يُبنى الحل الاقتصادي على حلّ صحيح لكنه مكرّر العمل، فالملاحظة هي التي تصنع الفرق.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--index-p03",
+   "kicker": "خصائص ومنهج",
+   "kicker_en": "Traits and method",
+   "title": "ما يجعلها ديناميكية",
+   "title_en": "What makes it dynamic",
+   "items": [
+    "خصائص مسائل البرمجة الديناميكية",
+    "ومنهج حلّها خطوةً بخطوة",
+    "وكيف تعرف أن مسألتك منها"
+   ],
+   "narration": "ثم يعرض الفصل خصائص مسائل البرمجة الديناميكية، أي ما يميّزها عمّا يشبهها، ويعرض منهج حلّها: الخطوات التي يُتّبع بها الحل بالترتيب، من وصف القرارات إلى تحديد الحالة إلى معادلة الانتقال والشروط الحدية.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--index-p04",
+   "kicker": "ثلاثة تطبيقات",
+   "kicker_en": "Three applications",
+   "title": "حقيبة ونصّان",
+   "title_en": "A bag and two strings",
+   "items": [
+    "مشكلة الحقيبة بصورتيها",
+    "ومسألة مسافة التحرير بين نصّين",
+    "تُستعمل في الاسترجاع ومعالجة اللغة"
+   ],
+   "narration": "ثم يطبّق المنهج على مشكلة الحقيبة بصورتيها: الحقيبة التي يُختار فيها كل عنصر مرة واحدة، والحقيبة غير المحدودة التي يُختار فيها العنصر مرارًا؛ وعلى مشكلة مسافة التحرير، أي أقلّ عدد تعديلات يحوّل بها نصّ نصًّا آخر، وهي مسألة تُستعمل في استرجاع المعلومات وفي معالجة اللغة الطبيعية لقياس تشابه تسلسلين.",
+   "duration": 30.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-dynamic-programming--index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقدمة في البرمجة الديناميكية",
+   "title_en": "Introduction to Dynamic Programming",
+   "title_px": 88,
+   "byline": "الفصل الرابع عشر · مقدمة في البرمجة الديناميكية",
+   "url": "/book/hello-algo/chapter_dynamic_programming/intro_to_dynamic_programming/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ بالمثال الأول: صعود الدرج.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

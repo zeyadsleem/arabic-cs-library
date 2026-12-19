@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_computational_complexity--iteration_and_recursion",
+ "book": "hello-algo",
+ "title": "Iteration and Recursion (التكرار والتعاود)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Complexity Analysis (تحليل التعقيد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_computational_complexity--iteration_and_recursion.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-computational-complexity--iteration-and-recursion-p01",
+   "kicker": "التكرار",
+   "kicker_en": "Iteration",
+   "title": "حلقتان",
+   "title_en": "Two loops",
+   "items": [
+    "حلقة for حين يُعرف عدد التكرارات",
+    "وحلقة while أكثر مرونة",
+    "والتداخل يرفع الرتبة إلى تربيعية"
+   ],
+   "narration": "التكرار بنية تحكم تنفّذ مهمة مرارًا حتى تتوقف الشروط عن التحقق. وحلقة for هي الشكل الأشيع، وتصلح حين يكون عدد التكرارات معروفًا مسبقًا. وحلقة while أكثر مرونة، إذ تصمّم فيها خطوتي التهيئة والتحديث بحرية، وقد تحدّث متغيّر الشرط مرتين في الجولة الواحدة. وإذا تداخلت حلقتان صار عدد العمليات متناسبًا مع مربّع حجم البيانات.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-computational-complexity--iteration-and-recursion-p02",
+   "kicker": "التعاود",
+   "kicker_en": "Recursion",
+   "title": "نزول ثم صعود",
+   "title_en": "Down, then up",
+   "items": [
+    "شرط التوقف",
+    "والاستدعاء التعاودي",
+    "وإعادة النتيجة"
+   ],
+   "narration": "التعاود استراتيجية تحلّ المسألة بجعل الدالة تستدعي نفسها، وله مرحلتان: النزول، وفيه تستدعي الدالة نفسها بمعاملات أصغر حتى تبلغ شرط التوقف، والصعود، وفيه تعود طبقةً طبقة وتجمع النتائج. وتتكوّن شيفرته من ثلاثة عناصر: شرط التوقف، والاستدعاء التعاودي، وإعادة النتيجة.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-computational-complexity--iteration-and-recursion-p03",
+   "kicker": "نموذجان",
+   "kicker_en": "Two models",
+   "title": "من الأسفل ومن الأعلى",
+   "title_en": "Bottom up, top down",
+   "items": [
+    "التكرار يبني من الأسفل إلى الأعلى",
+    "والتعاود يفكّك من الأعلى إلى الأسفل",
+    "والمسألة الواحدة تصلح للاثنين"
+   ],
+   "narration": "التكرار والتعاود يبلغان النتيجة نفسها، لكنهما نموذجان مختلفان في التفكير. التكرار يحلّ من الأسفل إلى الأعلى: يبدأ بأبسط الخطوات ويكرّرها حتى تكتمل المهمة. والتعاود يحلّ من الأعلى إلى الأسفل: يفكّك المسألة إلى مسائل أصغر بالصيغة نفسها حتى يبلغ حالة أساسية حلّها معروف. فمجموع الأعداد من واحد إلى n يصير في التعاود n زائد مجموع ما قبله.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-computational-complexity--iteration-and-recursion-p04",
+   "kicker": "مكدس الاستدعاء",
+   "kicker_en": "The call stack",
+   "title": "لكل نداء إطار",
+   "title_en": "A frame per call",
+   "items": [
+    "كل استدعاء يحجز إطارًا في المكدس",
+    "فالتعاود أثقل ذاكرة وأبطأ قليلًا",
+    "والاستدعاء الأخير قد يحسَّن إلى تكرار"
+   ],
+   "narration": "في كل مرة تستدعي فيها دالة تعاودية نفسها، يحجز النظام ذاكرة للدالة الجديدة تخزّن متغيراتها المحلية وعنوان عودتها، ولا تُحرَّر حتى تعود. فالتعاود يستهلك ذاكرة أكبر من التكرار، وعليه تكلفة زمنية إضافية، وقبل بلوغ شرط التوقف تكون في الذاكرة نسخ غير عائدة بعدد يساوي العمق، وقد يؤدي العمق الكبير إلى تجاوز سعة المكدس. وإذا جعلت الاستدعاء التعاودي آخر خطوة قبل العودة، فقد يحسّنه المترجم حتى تصير كفاءته المكانية كالتكرار، وتسمى هذه الحالة التعاود الذيل، لكن كثيرًا من اللغات لا تدعم هذا التحسين افتراضيًّا، ومنها Python.",
+   "duration": 53.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-computational-complexity--iteration-and-recursion-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التعقيد الزمني",
+   "title_en": "Time Complexity",
+   "title_px": 88,
+   "byline": "الفصل الثاني · التعقيد الزمني",
+   "url": "/book/hello-algo/chapter_computational_complexity/time_complexity/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ننتقل إلى التعقيد الزمني.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

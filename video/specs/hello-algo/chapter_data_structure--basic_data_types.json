@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_data_structure--basic_data_types",
+ "book": "hello-algo",
+ "title": "Basic Data Types (أنواع البيانات الأساسية)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Data Structures (بنى البيانات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_data_structure--basic_data_types.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--basic-data-types-p01",
+   "kicker": "ما يعالجه المعالج",
+   "kicker_en": "What the CPU handles",
+   "title": "من الصورة إلى الأنواع",
+   "title_en": "From a photo to a type",
+   "items": [
+    "النصوص والصور والفيديو كلها أنواع أساسية",
+    "والمعالج يتعامل معها مباشرة",
+    "أعداد ومحارف وقيم منطقية"
+   ],
+   "narration": "حين نتحدث عن البيانات المخزَّنة في الحواسيب يخطر في الذهن النصوص والصور والفيديوهات والنماذج ثلاثية الأبعاد. وكل هذه الأنواع، رغم اختلاف تنظيمها، تتكوّن من أنواع بيانات أساسية، وهي أنواع تستطيع وحدة المعالجة المركزية التعامل معها مباشرة: أعداد صحيحة بأحجامها، وأعداد عشرية عائمة، ومحارف، وقيم منطقية.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--basic-data-types-p02",
+   "kicker": "بت وبايت",
+   "kicker_en": "Bit and byte",
+   "title": "الحجم يحدّ النطاق",
+   "title_en": "Size sets the range",
+   "items": [
+    "التخزين صيغة ثنائية",
+    "والبايت ثمانية بتات",
+    "ونطاق القيم يعتمد على المساحة"
+   ],
+   "narration": "تُخزَّن هذه الأنواع في الحواسيب بالصيغة الثنائية، وخانة الرقم الثنائي الواحدة هي بت واحد، والبايت في معظم الأنظمة الحديثة ثمانية بتات. ويعتمد نطاق قيم النوع على المساحة التي يشغلها: النوع الصحيح الصغير الذي يشغل بايتًا واحدًا يمثّل مئتين وستًّا وخمسين عددًا، والنوع الصحيح الذي يشغل أربعة بايتات يمثّل اثنين وثلاثين بتًّا.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--basic-data-types-p03",
+   "kicker": "لكل لغة تعريفها",
+   "kicker_en": "Every language differs",
+   "title": "لا جدول واحد للجميع",
+   "title_en": "No single table",
+   "items": [
+    "النطاقات تختلف بين اللغات",
+    "وفي Python لا حدّ للعدد الصحيح",
+    "وفي C و C++ يعتمد على المنصة"
+   ],
+   "narration": "جدول الأحجام والنطاقات ينطبق على لغة بعينها، ولكل لغة تعريفاتها. ففي Python يكون العدد الصحيح بأي حجم ولا يحدّه إلا الذاكرة المتاحة، والعدد العشري مزدوج الدقة، ولا يوجد نوع محرف منفصل. وفي C وC++ لا تُحدَّد الأحجام تحديدًا صريحًا بل تختلف بحسب التنفيذ والمنصة. وحتى القيمة المنطقية، رغم أنها تحتاج بتًّا واحدًا، تُخزَّن عادةً بايتًا كاملًا لأن المعالجات الحديثة تعنون الذاكرة بالبايت.",
+   "duration": 38.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--basic-data-types-p04",
+   "kicker": "النوع والبنية",
+   "kicker_en": "Type and structure",
+   "title": "المحتوى والتنظيم",
+   "title_en": "Content and organization",
+   "items": [
+    "الأنواع الأساسية تعطي نوع المحتوى",
+    "وبنى البيانات تعطي طريقة التنظيم",
+    "فمصفوفة واحدة تحمل أنواعًا مختلفة"
+   ],
+   "narration": "فما العلاقة بين النوع الأساسي وبنية البيانات؟ الأنواع الأساسية توفّر نوع المحتوى، وبنى البيانات توفّر طريقة التنظيم. فإذا أردنا تمثيل صفّ من الأعداد ملنا إلى مصفوفة، لأن بنيتها الخطية تمثّل علاقات التجاور والترتيب، أما كون المحتوى عددًا صحيحًا أو عشريًّا أو محرفًا فأمر لا علاقة له ببنية البيانات.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-data-structure--basic-data-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ترميز الأعداد",
+   "title_en": "Number Encoding",
+   "title_px": 88,
+   "byline": "الفصل الثالث · ترميز الأعداد",
+   "url": "/book/hello-algo/chapter_data_structure/number_encoding/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نرى كيف تُخزَّن الأعداد فعلًا في الذاكرة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

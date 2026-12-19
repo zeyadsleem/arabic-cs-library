@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_sorting--counting_sort",
+ "book": "hello-algo",
+ "title": "Counting Sort (الترتيب بالعد)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Sorting (الترتيب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_sorting--counting_sort.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--counting-sort-p01",
+   "kicker": "عدّ الظهور",
+   "kicker_en": "Counting occurrences",
+   "title": "الفهرس مرتّب أصلًا",
+   "title_en": "The index is already sorted",
+   "items": [
+    "ابحث عن أكبر عدد",
+    "وعُدّ مرات ظهور كل عدد",
+    "وفهارس العدّ مرتّبة طبيعيًّا"
+   ],
+   "narration": "ترتيب العدّ يرتّب عبر عدّ مرات ظهور العناصر، ويُطبَّق عادةً على مصفوفات الأعداد الصحيحة. بمعطى مصفوفة عناصرها أعداد صحيحة غير سالبة، نجد أكبر عدد، ثم نُنشئ مصفوفة مساعدة بطول أكبر عدد زائد واحد، ونعدّ فيها مرات ظهور كل عدد. ولأن فهارس هذه المصفوفة مرتّبة ترتيبًا طبيعيًّا، فإن الأعداد تكون فعليًّا مرتّبة بمجرّد العدّ.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--counting-sort-p02",
+   "kicker": "النقص",
+   "kicker_en": "The gap",
+   "title": "الأعداد لا الكائنات",
+   "title_en": "Numbers, not objects",
+   "items": [
+    "إعادة كتابة الأعداد تكفي للأرقام",
+    "لكنها تُفقد الكائنات",
+    "فمن رتّب منتجات بالثمن لم يحصل إلا على الأثمان"
+   ],
+   "narration": "لكن هذه الطريقة لا تكفي إن كانت العناصر كائنات: فلو كان الإدخال منتجات نريد ترتيبها حسب السعر، فإن كتابة الأعداد مرّة أخرى لا تُنتج إلا ترتيب الأسعار نفسها، لا ترتيب المنتجات. فالنقص أن العدّ يعرف القيم ولا يعرف صاحب كل قيمة.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--counting-sort-p03",
+   "kicker": "المجاميع البادئة",
+   "kicker_en": "Prefix sums",
+   "title": "موضع كل عنصر",
+   "title_en": "Where each element goes",
+   "items": [
+    "اجمع العدّ تراكميًّا",
+    "فيصير لكل عدد موضع نهايته",
+    "واملأ من اليمين لتبقى مستقرًّا"
+   ],
+   "narration": "والحلّ أن نحسب المجاميع البادئة لمصفوفة العدّ، فمجموعها البادئ عند فهرس يساوي مجموع العدّ من البداية إلى ذلك الفهرس. ولهذا المجموع تفسير واضح: قيمة المجموع البادئ عند عدد ناقص واحد تعطي فهرس آخر ظهور لهذا العدد في المصفوفة الناتجة. ثم نجتاز المصفوفة الأصلية بترتيب عكسي، فنضع كل عنصر في موضعه وننقص المجموع البادئ، وبذلك يبقى الترتيب مستقرًّا لأن الاجتياز العكسي يحفظ ترتيب المتساويات.",
+   "duration": 39.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--counting-sort-p04",
+   "kicker": "القيود",
+   "kicker_en": "The limits",
+   "title": "نطاق صغير لا كبير",
+   "title_en": "Small range, not large",
+   "items": [
+    "لا ينطبق إلا على أعداد صحيحة غير سالبة",
+    "ويناسب عناصر كثيرة ونطاقًا صغيرًا",
+    "وإن كان النطاق أوسع من العدد صار أبطأ"
+   ],
+   "narration": "واستخدامه مقيّد: لا ينطبق إلا على الأعداد الصحيحة غير السالبة، فإن كانت هناك أعداد سالبة أُزيح كل عدد بثابت إلى النطاق غير السالب ثم أُعيد بعد الترتيب. ويناسب الحالات التي تحتوي عناصر كثيرة لكن نطاق قيمها صغير، فإن كان النطاق أوسع من عدد العناصر استهلك مساحة كبيرة وصار زمنه أطول من خوارزميات الترتيب اللوغاريتمية الخطية.",
+   "duration": 34.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-sorting--counting-sort-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الترتيب الجذري",
+   "title_en": "Radix Sort",
+   "title_px": 88,
+   "byline": "الفصل الحادي عشر · الترتيب الجذري",
+   "url": "/book/hello-algo/chapter_sorting/radix_sort/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ترتيب الجذري، الذي يعالج ضيق نطاق العدّ.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_stack_and_queue--summary",
+ "book": "hello-algo",
+ "title": "Summary (ملخص)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Stacks and Queues (المكدسات والطوابير)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_stack_and_queue--summary.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--summary-p01",
+   "kicker": "المكدس",
+   "kicker_en": "The stack",
+   "title": "قاعدة وأداء",
+   "title_en": "A rule and a cost",
+   "items": [
+    "آخر ما يدخل يخرج أولًا",
+    "والمصفوفة أعلى متوسطًا وأدنى عند التوسّع",
+    "والقائمة أثبت أداءً"
+   ],
+   "narration": "خلاصة الفصل: المكدس بنية تتبع مبدأ آخر ما يدخل يخرج أولًا، ويُنفَّذ بالمصفوفات أو بالقوائم المترابطة. وفي كفاءة الزمن يتمتع التنفيذ بالمصفوفة بكفاءة متوسطة أعلى، لكن عند التوسّع يتدهور تعقيد إدخال واحد إلى خطي، أما التنفيذ بالقائمة فيقدّم أداءً أكثر استقرارًا.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--summary-p02",
+   "kicker": "المساحة",
+   "kicker_en": "Space",
+   "title": "هدر مقابل مؤشرات",
+   "title_en": "Waste against pointers",
+   "items": [
+    "المصفوفة قد تهدر بسعتها",
+    "وعقد القائمة تحمل مؤشرات",
+    "فلا جزم دون تحليل"
+   ],
+   "narration": "وفي كفاءة المساحة قد يؤدي التنفيذ بالمصفوفة إلى هدر، لأن السعة الأولية قد تتجاوز الحاجة ولأن التوسيع يضاعفها. وفي المقابل تشغل عقد القائمة مساحة أكبر من عناصر المصفوفة، لأن كل عقدة تحمل مرجعًا إضافيًّا. فالحكم بينهما يطلب تحليل الحالة، لا قاعدة واحدة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--summary-p03",
+   "kicker": "الطابور",
+   "kicker_en": "The queue",
+   "title": "المبدأ نفسه معكوسًا",
+   "title_en": "The same, reversed",
+   "items": [
+    "أول ما يدخل يخرج أولًا",
+    "ويُنفَّذ بمصفوفة دائرية أو بقائمة",
+    "والاستنتاجات كما في المكدس"
+   ],
+   "narration": "والطابور بنية تتبع مبدأ أول ما يدخل يخرج أولًا، ويُنفَّذ أيضًا بالمصفوفات أو بالقوائم المترابطة، والاستنتاجات المتعلقة بمقارنة كفاءة الزمن والمساحة فيه مشابهة لتلك الخاصة بالمكدسات. والطابور المزدوج طابور بمرونة أكبر يتيح إضافة العناصر وإزالتها من كلا الطرفين.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--summary-p04",
+   "kicker": "سؤال وجواب",
+   "kicker_en": "Question and answer",
+   "title": "التراجع بمكدسين",
+   "title_en": "Undo with two stacks",
+   "items": [
+    "مكدس للتراجع ومكدس للإعادة",
+    "كل عملية تُدفع إلى الأول",
+    "والتراجع ينقل من الأول إلى الثاني"
+   ],
+   "narration": "ومن أسئلة الفصل: كيف تُنفَّذ عمليتا التراجع والإعادة؟ بمكدسين: مكدس للتراجع ومكدس للإعادة. فكلما نفّذ المستخدم عملية دُفعت إلى مكدس التراجع ومُسح مكدس الإعادة، وعندما يتراجع أُخرجت أحدث عملية من الأول ودُفعت إلى الثاني، وعندما يعيد أُخرجت من الثاني ودُفعت إلى الأول.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-stack-and-queue--summary-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التجزئة",
+   "title_en": "Hashing",
+   "title_px": 88,
+   "byline": "الفصل السادس · التجزئة",
+   "url": "/book/hello-algo/chapter_hashing/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ الفصل السادس: التجزئة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

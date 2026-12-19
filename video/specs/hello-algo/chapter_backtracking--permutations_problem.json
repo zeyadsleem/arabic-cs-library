@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_backtracking--permutations_problem",
+ "book": "hello-algo",
+ "title": "Permutations Problem (مسألة التباديل)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Backtracking (التتبّع الرجعي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_backtracking--permutations_problem.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--permutations-problem-p01",
+   "kicker": "سلسلة اختيارات",
+   "kicker_en": "A chain of choices",
+   "title": "كل ترتيب ممكن",
+   "title_en": "Every possible order",
+   "items": [
+    "اختر عنصرًا ثم آخر ثم آخر",
+    "والحالة ما اخترته حتى الآن",
+    "والخيارات كل عناصر المصفوفة"
+   ],
+   "narration": "مسألة التباديل تطبيق كلاسيكي للتتبّع الرجعي، وهي إيجاد جميع الترتيبات الممكنة لعناصر مجموعة. ويمكن تصوّر توليد التباديل كنتيجة سلسلة من الاختيارات: فإن اخترنا أولًا واحدًا ثم ثلاثة ثم اثنين حصلنا على تبديل، والرجوع يعني التراجع عن اختيار وتجربة غيره. ومجموعة المرشحين كل عناصر المصفوفة، والحالة هي العناصر التي اختيرت حتى الآن.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--permutations-problem-p02",
+   "kicker": "التشذيب بالمنتخب",
+   "kicker_en": "Pruning by selection",
+   "title": "كل عنصر مرة واحدة",
+   "title_en": "Each element once",
+   "items": [
+    "مصفوفة تسجّل ما اختير",
+    "فتُتخطّى العناصر المختارة",
+    "فينزل فضاء البحث إلى التباديل"
+   ],
+   "narration": "ولأن كل عنصر لا يمكن اختياره إلا مرة واحدة، يجب أن تكون عناصر الحالة فريدة. فنُدخل مصفوفة منطقية تسجّل ما إذا كان كل عنصر قد اختير: بعد اتخاذ القرار نضبط خانته على الصحيح، وعند اجتياز المرشحين نتخطى كل ما اختير، وهذا هو التشذيب. وبهذه العملية ينزل حجم فضاء البحث من عدد هائل إلى عدد التباديل نفسه، وكل ورقة في شجرة البحث تقابل تبديلًا واحدًا.",
+   "duration": 40.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--permutations-problem-p03",
+   "kicker": "المكررات",
+   "kicker_en": "Duplicates",
+   "title": "تباديل مكررة",
+   "title_en": "Repeated permutations",
+   "items": [
+    "عنصران متساويان يعطيان التبديل نفسه",
+    "فنصف النتائج مكرر",
+    "والتشذيب أنجع من إزالة التكرار بعدها"
+   ],
+   "narration": "وإذا احتوت المصفوفة عناصر مكرّرة، فإن الطريقة السابقة تولّد تباديل مكرّرة، لأن التمييز بين العنصرين المتساويين تمييز شكلي لا يغيّر التبديل. وأسلوب مباشر هو استخدام مجموعة تجزئة لإزالة تكرار النتائج، لكنه ليس أنيقًا، لأن الفروع التي تولّد التباديل المكرّرة غير ضرورية وينبغي تحديدها وتشذيبها مبكرًا، فذلك أحسن للكفاءة.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--permutations-problem-p04",
+   "kicker": "شرطان مختلفان",
+   "kicker_en": "Two different guards",
+   "title": "واحد للبحث وآخر للجولة",
+   "title_en": "One global, one per round",
+   "items": [
+    "المنتخب يسجّل ما في الحالة",
+    "والمكرر يسجّل ما جُرّب في الجولة",
+    "فالأول يمنع التكرار والثاني يمنع التساوي"
+   ],
+   "narration": "وللتشذيب هدفان مختلفان: المنتخب واحد طوال البحث، ويسجّل العناصر المضمّنة في الحالة الحالية، وهدفه منع ظهور عنصر مرتين في التبديل الواحد. والمكرر مجموعة تُهيّأ في كل جولة اختيار، وتسجّل العناصر التي جُرّبت في تلك الجولة، وهدفها ألّا يُختار من العناصر المتساوية إلا واحد في الموضع نفسه. وبافتراض أن العناصر مختلفة مثنى مثنى، يكون الزمن لوغاريتميًّا خطيًّا في عدد التباديل مضروبًا في طول التبديل، والمساحة تربيعية في عدد العناصر.",
+   "duration": 42.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-backtracking--permutations-problem-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مسألة مجموع المجموعات الجزئية",
+   "title_en": "Subset-Sum Problem",
+   "title_px": 88,
+   "byline": "الفصل الثالث عشر · مسألة مجموع المجموعات الجزئية",
+   "url": "/book/hello-algo/chapter_backtracking/subset_sum_problem/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية مسألة مجموع المجموعات الجزئية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

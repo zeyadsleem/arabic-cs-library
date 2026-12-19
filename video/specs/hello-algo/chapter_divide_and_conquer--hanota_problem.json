@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_divide_and_conquer--hanota_problem",
+ "book": "hello-algo",
+ "title": "Hanota Problem (مسألة أبراج هانوي)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Divide and Conquer (التقسيم والتغلب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_divide_and_conquer--hanota_problem.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--hanota-problem-p01",
+   "kicker": "القواعد",
+   "kicker_en": "The rules",
+   "title": "ثلاثة أعمدة وقرص واحد",
+   "title_en": "Three pegs, one disc",
+   "items": [
+    "انقل الأقراص من عمود إلى آخر",
+    "بقرص واحد في كل مرة",
+    "ولا يوضع كبير على صغير"
+   ],
+   "narration": "بمعطى ثلاثة أعمدة، على أحدها عدد من الأقراص مرصوفة من الأعلى إلى الأسفل بترتيب تصاعدي حسب الحجم، المطلوب نقلها إلى عمود آخر مع الحفاظ على ترتيبها، بثلاث قواعد: لا يُؤخذ قرص إلا من قمة عمود ويوضع فوق عمود آخر، ولا يُنقل إلا قرص واحد في كل مرة، ويجب أن يكون القرص الأصغر دائمًا فوق الأكبر.",
+   "duration": 34.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--hanota-problem-p02",
+   "kicker": "الحالتان الصغيرتان",
+   "kicker_en": "The small cases",
+   "title": "قرص وقرصان",
+   "title_en": "One disc, two discs",
+   "items": [
+    "قرص واحد يُنقل مباشرة",
+    "وقرصان يطلبان عمودًا مساعدًا",
+    "الصغير إلى المساعد ثم الكبير ثم الصغير"
+   ],
+   "narration": "في المسألة بقرص واحد ننقله مباشرة. وبقرصين نحتاج إلى العمود الثالث للمساعدة، لأن القرص الأصغر يجب أن يبقى فوق الأكبر: ننقل الأصغر إلى العمود المساعد، ثم الأكبر إلى الهدف، ثم الأصغر من المساعد إلى الهدف. وبهذا حللنا المسألة الصغيرة، وهي المفتاح إلى ما بعدها.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--hanota-problem-p03",
+   "kicker": "التفكيك",
+   "kicker_en": "The decomposition",
+   "title": "قرصان كوحدة",
+   "title_en": "Two discs as one",
+   "items": [
+    "اعتبر القرصين العلويين وحدة",
+    "انقلها إلى المساعد",
+    "ثم انقل الباقي وأعدها"
+   ],
+   "narration": "وبثلاثة أقراص نستعمل ما نعرفه: نعتبر القرصين العلويين وحدة واحدة، فنجعل العمود الثاني هدفًا والثالث مساعدًا وننقل قرصين إليه، ثم ننقل القرص المتبقي مباشرة إلى الهدف، ثم نجعل الثالث هدفًا والأول مساعدًا وننقل القرصين إليه. وهكذا تُفكَّك مسألة حجمها ثلاثة إلى مسألتين حجم كل منهما اثنان ومسألة واحدة حجمها واحد. وبالتعميم: انقل ما عدا القرص الأخير إلى المساعد، ثم انقل الأخير إلى الهدف، ثم أعد الباقي إلى الهدف، حتى تصل إلى مسألة حجمها واحد.",
+   "duration": 46.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--hanota-problem-p04",
+   "kicker": "التعقيد والأسطورة",
+   "kicker_en": "The cost and the legend",
+   "title": "أسّي وأسطورة",
+   "title_en": "Exponential, and a legend",
+   "items": [
+    "شجرة تعاود ارتفاعها عدد الأقراص",
+    "فالزمن أسّي والمساحة خطية",
+    "وحكاية الأقراص الأربعة والستين"
+   ],
+   "narration": "وتشكّل المسألة شجرة تعاود ارتفاعها يساوي عدد الأقراص، وكل عقدة فيها استدعاء تعاودي، فيكون التعقيد الزمني أسّيًّا والمساحة خطية. ولهذه المسألة أصل في أسطورة: رهبان في معبد هندي قديم عندهم أربعة وستون قرصًا ذهبيًّا، ويعتقدون أن العالم ينتهي حين يوضع القرص الأخير في موضعه. ولو نقلوا قرصًا كل ثانية لاستغرق الأمر ما يقارب خمسمئة وخمسة وثمانين مليار سنة، وهو أكثر من عمر الكون المقدّر، فلا داعي للقلق.",
+   "duration": 41.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-divide-and-conquer--hanota-problem-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ملخص",
+   "title_en": "Summary",
+   "title_px": 88,
+   "byline": "الفصل الثاني عشر · ملخص",
+   "url": "/book/hello-algo/chapter_divide_and_conquer/summary/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ملخص الفصل الثاني عشر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

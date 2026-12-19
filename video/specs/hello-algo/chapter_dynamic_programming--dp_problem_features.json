@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_dynamic_programming--dp_problem_features",
+ "book": "hello-algo",
+ "title": "Characteristics of Dynamic Programming Problems (خصائص مسائل البرمجة الديناميكية)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Dynamic Programming (البرمجة الديناميكية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_dynamic_programming--dp_problem_features.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--dp-problem-features-p01",
+   "kicker": "أين تفترق الطرق",
+   "kicker_en": "Where the paths part",
+   "title": "تفكيك بأشكال مختلفة",
+   "title_en": "Same split, different stress",
+   "items": [
+    "التقسيم والتغلب يفكّك إلى مسائل مستقلّة",
+    "والديناميكية إلى مسائل مترابطة متداخلة",
+    "والتتبّع الرجعي يعدّد ويشذّب"
+   ],
+   "narration": "تفكيك المسألة إلى مسائل فرعية منهج عام، لكن مواطن التركيز تختلف. فخوارزميات التقسيم والتغلب تفكّك المسألة إلى مسائل فرعية مستقلة حتى أصغرها ثم تدمج حلولها في الرجوع. أما البرمجة الديناميكية فتفكّك أيضًا، لكن مسائلها الفرعية مترابطة، وتظهر مسائل متداخلة كثيرة أثناء التفكيك. والتتبّع الرجعي يعدّد كل الحلول الممكنة بالتجربة والخطأ ويشذّب ما لا يلزم، وكل خطوة قرار فيه تعتبر ما قبلها مسألة فرعية.",
+   "duration": 39.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--dp-problem-features-p02",
+   "kicker": "البنية الفرعية المثلى",
+   "kicker_en": "Optimal substructure",
+   "title": "الأفضل من الأفضل",
+   "title_en": "The best from the best",
+   "items": [
+    "الحل الأمثل يُبنى من حلول مثلى",
+    "والتكلفة في المثال تُحسب بالحدّ الأدنى",
+    "والمعنى يتغيّر بتغيّر السؤال"
+   ],
+   "narration": "وتُستخدم البرمجة الديناميكية عادةً في مسائل التحسين، وتتميّز فوق التداخل بخصيصتين: البنية الفرعية المثلى، وانعدام التأثير اللاحق. والبنية الفرعية المثلى تعني أن الحل الأمثل للمسألة الأصلية يُبنى من الحلول المثلى للمسائل الفرعية. وإذا أضفنا إلى درج الصعود تكلفة للوقوف على كل درجة، صار المطلوب أقلّ تكلفة، فتُحسب الحالة الحالية بأخذ الأصغر من تكلفتي الحالتين السابقتين مضافًا إليه تكلفة الدرجة. ولاحظ أن المعنى مرن: مسألة العدّ نفسها تُظهر البنية الفرعية المثلى إذا سألنا عن أكبر عدد من الطرق.",
+   "duration": 48.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--dp-problem-features-p03",
+   "kicker": "انعدام التأثير اللاحق",
+   "kicker_en": "No aftereffects",
+   "title": "المستقبل من الحاضر فقط",
+   "title_en": "The future from the present alone",
+   "items": [
+    "تطوّر الحالة يعتمد عليها وحدها",
+    "وقيد متتالٍ يكسر هذه الخصيصة",
+    "فتُوسَّع الحالة لتستعيدها"
+   ],
+   "narration": "وانعدام التأثير اللاحق يعني أن تطوّر الحالة المستقبلي يرتبط بالحالة الحالية فقط ولا علاقة له بكل الحالات السابقة. فإذا منعنا القفز درجة واحدة في جولتين متتاليتين، لم يعد الخيار التالي يُحدَّد من رقم الدرجة وحده، بل يحتاج معرفة الجولة السابقة، وتفشل معادلة الانتقال البسيطة. والحلّ أن نوسّع تعريف الحالة ليشمل القفزة السابقة أيضًا، فنستعيد الخصيصة ونكتب معادلة انتقال جديدة تفرّق بين الحالتين.",
+   "duration": 38.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--dp-problem-features-p04",
+   "kicker": "حين يشتدّ الأثر",
+   "kicker_en": "When the effect is heavy",
+   "title": "متى نتخلّى عنها",
+   "title_en": "When to give it up",
+   "items": [
+    "عائق يُوضع على درجة لاحقة",
+    "فيصير الخيار رهن كل ما سبق",
+    "ومسائل مثل البائع المتجول تُحلّ بغيرها"
+   ],
+   "narration": "لكن بعض المسائل تحمل تأثيرات لاحقة شديدة: فإذا كان الوصول إلى درجة يضع عائقًا على درجة أعلى منها، صار القرار التالي يعتمد على جميع الحالات السابقة لا على الحالة الحالية وحدها، ويصعب حلّ هذه المسائل بالبرمجة الديناميكية. وكثير من مسائل التحسين التوافقي المعقّدة، مثل مسألة البائع المتجول، لا يحقّق انعدام التأثير اللاحق، فنستخدم لها طرقًا أخرى كالبحث الاستدلالي والخوارزميات الجينية والتعلّم المعزّز، لنحصل على حلول جيدة في زمن محدود.",
+   "duration": 43.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-dynamic-programming--dp-problem-features-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "منهج حل مسائل البرمجة الديناميكية",
+   "title_en": "Dynamic Programming Problem-Solving Approach",
+   "title_px": 88,
+   "byline": "الفصل الرابع عشر · منهج حل مسائل البرمجة الديناميكية",
+   "url": "/book/hello-algo/chapter_dynamic_programming/dp_solution_pipeline/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية: منهج الحل خطوةً بخطوة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

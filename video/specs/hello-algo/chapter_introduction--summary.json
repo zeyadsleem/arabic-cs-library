@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_introduction--summary",
+ "book": "hello-algo",
+ "title": "Summary (ملخص)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Encounter with Algorithms (لقاء مع الخوارزميات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_introduction--summary.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-introduction--summary-p01",
+   "kicker": "ثلاثة أمثلة",
+   "kicker_en": "Three examples",
+   "title": "من اليوم إلى الخوارزمية",
+   "title_en": "From the day to the algorithm",
+   "items": [
+    "القاموس يقابل البحث الثنائي",
+    "والورق يقابل ترتيب الإدراج",
+    "والباقي خوارزمية جشعة"
+   ],
+   "narration": "مراجعة الفصل تبدأ من ثلاثة أمثلة يومية. البحث في القاموس يقابل البحث الثنائي، وهو تجسيد لفكرة التقسيم والتغلب. وترتيب أوراق اللعب يشبه ترتيب الإدراج إلى حدّ بعيد، وهو صالح لترتيب مجموعات البيانات الصغيرة. وخطوات صرف الباقي هي في جوهرها خوارزمية جشعة، لأنها تتخذ الخيار الأفضل في كل خطوة بحسب الوضع الحالي. وبهذا تصير المفاهيم المجرّدة أشياء تستعملها بيدك.",
+   "duration": 36.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-introduction--summary-p02",
+   "kicker": "التعريفان",
+   "kicker_en": "The two definitions",
+   "title": "البنية أساس والخوارزمية حياة",
+   "title_en": "The structure is the base",
+   "items": [
+    "الخوارزمية خطوات، والبنية تنظيم",
+    "البنية أساس الخوارزمية",
+    "والخوارزمية تبعث الحياة فيها"
+   ],
+   "narration": "الخوارزمية مجموعة تعليمات أو خطوات تشغيلية تحلّ مسألة محدّدة في زمن محدود، وبنية البيانات طريقة لتنظيم البيانات وتخزينها في الحاسوب. والعلاقة بينهما وثيقة: البنية أساس الخوارزمية، والخوارزمية تبعث الحياة فيها. ويشبه الأمر تركيب مكعّبات البناء: المكعّبات هي البيانات، وشكل تركيبها هو البنية، وخطوات التركيب هي الخوارزمية.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-introduction--summary-p03",
+   "kicker": "سؤال شائع",
+   "kicker_en": "A common question",
+   "title": "لماذا أتعلّمها",
+   "title_en": "Why learn them at all",
+   "items": [
+    "المكتبات تغلّف الخوارزميات جاهزة",
+    "لكن الفائدة في الحكم المهني",
+    "لا في إعادة كتابتها من الصفر"
+   ],
+   "narration": "يسأل كثير من المبرمجين: لم أستعمل الخوارزميات يومًا في عملي، فالمكتبات تغلّفها وأستدعيها مباشرة. والجواب أن قيمتها ليست في أن تكتبها من الصفر، بل في أن تكتسب معرفة تمكّنك من إصدار حكم مهني سليم حين تحلّ مسألة، فيرتفع مستوى عملك كلّه. وهي كالمهارات الداخلية في الفنون القتالية، لا كالحركات الظاهرة التي يراها المشاهد.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-introduction--summary-p04",
+   "kicker": "مثال الترتيب",
+   "kicker_en": "The sorting example",
+   "title": "الفرق الذي يصنعه التعقيد",
+   "title_en": "What complexity buys you",
+   "items": [
+    "دالة الترتيب المدمجة لوغاريتمية خطية",
+    "وللأعداد الصحيحة بعدد خانات ثابت ترتيب جذري",
+    "والتعقيد الأدنى يوفّر زمنًا حقيقيًا"
+   ],
+   "narration": "خذ دالة الترتيب المدمجة في أي لغة. من لا يعرف التعقيد يمرّر إليها ما لديه ويمضي، فتعمل بسلاسة ولا تبدو هناك مشكلة. ومن يعرف أن تعقيدها لوغاريتمي خطي يعرف أيضًا أن الأعداد الصحيحة بعدد ثابت من الخانات يمكن ترتيبها بالترتيب الجذري بتعقيد خطي في حجم البيانات وعدد الخانات، وأن الزمن الموفَّر عند الأحجام الكبيرة يصير قيمة حقيقية: تكلفة أقل وتجربة أفضل.",
+   "duration": 38.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-introduction--summary-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحليل التعقيد",
+   "title_en": "Complexity Analysis",
+   "title_px": 88,
+   "byline": "الفصل الثاني · تحليل التعقيد",
+   "url": "/book/hello-algo/chapter_computational_complexity/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ الفصل الثاني: تحليل التعقيد.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_array_and_linkedlist--ram_and_cache",
+ "book": "hello-algo",
+ "title": "Random-Access Memory and Cache * (ذاكرة الوصول العشوائي وذاكرة التخزين المؤقت *)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Arrays and Linked Lists (المصفوفات والقوائم المترابطة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_array_and_linkedlist--ram_and_cache.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--ram-and-cache-p01",
+   "kicker": "الهرم",
+   "kicker_en": "The pyramid",
+   "title": "أسرع وأصغر وأغلى",
+   "title_en": "Faster, smaller, dearer",
+   "items": [
+    "قرص صلب وذاكرة وصول عشوائي وذاكرة مؤقتة",
+    "وكلما اقتربنا من القمة زادت السرعة",
+    "وقلّت السعة وعلا الثمن"
+   ],
+   "narration": "يتضمّن الحاسوب ثلاثة أنواع من وسائل التخزين: القرص الصلب، وذاكرة الوصول العشوائي، وذاكرة التخزين المؤقت. ويمكن تخيّل نظام التخزين كهرم: فكلما اقتربت الوسيلة من القمة كانت أسرع وأصغر سعة وأعلى تكلفة. وهذا التصميم متعدد الطبقات مقصود، وهو نتيجة تفكير متأنٍّ من المهندسين، لا مجرد تراكم.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--ram-and-cache-p02",
+   "kicker": "لماذا الطبقات",
+   "kicker_en": "Why layers",
+   "title": "لا واحدة تغني عن الأخرى",
+   "title_en": "None replaces another",
+   "items": [
+    "الذاكرة تفقد بياناتها بانقطاع الطاقة",
+    "وهي أغلى من القرص بعشرات المرات",
+    "والكاش لا يجمع السعة والسرعة"
+   ],
+   "narration": "لا يمكن لذاكرة الوصول العشوائي أن تحلّ محلّ القرص الصلب: فبياناتها تُفقد بانقطاع الطاقة، فلا تصلح للتخزين طويل الأمد، وهي أغلى من القرص بعشرات المرات. ولا تستطيع ذاكرة التخزين المؤقت أن تحقّق سعة كبيرة وسرعة عالية في آن واحد، فمع زيادة سعتها يكبر حجمها الفيزيائي وتزداد المسافة بينها وبين نواة المعالج، فيطول زمن الوصول. ولهذا يمثّل الهيكل متعدد الطبقات أفضل نقطة توازن بين السعة والسرعة والتكلفة.",
+   "duration": 41.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--ram-and-cache-p03",
+   "kicker": "الكاش",
+   "kicker_en": "The cache",
+   "title": "أسطر وجلب مسبق",
+   "title_en": "Lines and prefetch",
+   "items": [
+    "القرص للبيانات الدائمة والذاكرة للمعالجة",
+    "والكاش يحمّل ما يُوصل إليه كثيرًا",
+    "وإصابة الكاش تعني سرعة"
+   ],
+   "narration": "خلاصةً، يُستخدم القرص للتخزين طويل الأمد، وذاكرة الوصول العشوائي لتخزين البيانات قيد المعالجة، والذاكرة المؤقتة لتخزين البيانات والتعليمات كثيرة الوصول. فتُقرأ البيانات من القرص إلى الذاكرة ليحسبها المعالج، والكاش يحمّل من الذاكرة بذكاء. وهو لا ينقل بايتًا بايت بل أسطرًا، ويجلب مسبقًا ما يتوقع الوصول إليه، وينفع معه التموضع المكاني، إذ تُحمَّل البيانات القريبة، والتموضع الزمني، إذ تُحفظ البيانات التي وُصل إليها حديثًا.",
+   "duration": 39.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-array-and-linkedlist--ram-and-cache-p04",
+   "kicker": "المصفوفة والقائمة",
+   "kicker_en": "Array against list",
+   "title": "لماذا تسبق المصفوفة",
+   "title_en": "Why the array wins",
+   "items": [
+    "عقد القائمة تشغل مساحة أكبر",
+    "وبياناتها متناثرة تصعّب الجلب المسبق",
+    "فمعدل إصابة الكاش في المصفوفة أعلى"
+   ],
+   "narration": "وتختلف البنيتان في كفاءة الكاش: عناصر القائمة تشغل مساحة أكبر، فما يتّسع في الكاش من البيانات النافعة أقل؛ وبياناتها متناثرة، فيُحمَّل مع السطر قدر أكبر من غير النافع؛ وأنماط الوصول في المصفوفة أقرب إلى التنبؤ فيسهل الجلب المسبق. فمعدل إصابة الكاش في المصفوفة أعلى، ولهذا تتفوق عادةً في كفاءة العمليات. لكن ذلك لا يعني أنها أفضل في كل حال، فحين تكون البيانات ضخمة وشديدة الديناميكية تُفضَّل القائمة المترابطة.",
+   "duration": 42.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-array-and-linkedlist--ram-and-cache-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ملخص",
+   "title_en": "Summary",
+   "title_px": 88,
+   "byline": "الفصل الرابع · ملخص",
+   "url": "/book/hello-algo/chapter_array_and_linkedlist/summary/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ملخص الفصل الرابع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_stack_and_queue--queue",
+ "book": "hello-algo",
+ "title": "Queue (الطابور)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Stacks and Queues (المكدسات والطوابير)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_stack_and_queue--queue.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--queue-p01",
+   "kicker": "المبدأ",
+   "kicker_en": "The rule",
+   "title": "مقدمة ومؤخرة",
+   "title_en": "Front and rear",
+   "items": [
+    "أول ما يدخل يخرج أولًا",
+    "والإضافة إلى المؤخرة إدخال",
+    "والإزالة من المقدمة إخراج"
+   ],
+   "narration": "الطابور بنية خطية تتبع قاعدة أول ما يدخل يخرج أولًا، ويحاكي اصطفاف الناس: يلتحق القادمون بمؤخرة الطابور ويغادر من في المقدمة واحدًا بعد آخر. وتسمى مقدمة الطابور المقدمة ونهايته المؤخرة، وإضافة عنصر إلى المؤخرة إدخالًا، وإزالة العنصر الأمامي إخراجًا.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--queue-p02",
+   "kicker": "التنفيذ بقائمة",
+   "kicker_en": "The linked list",
+   "title": "رأس ومؤخرة",
+   "title_en": "Head and tail",
+   "items": [
+    "العقدة الرأسية مقدمة الطابور",
+    "والذيلية مؤخرته",
+    "ولا حذف إلا من المقدمة"
+   ],
+   "narration": "لتنفيذ طابور نحتاج بنية تتيح الإضافة من طرف والإزالة من الطرف الآخر، وتلبي القائمة والمصفوفة ذلك. وفي التنفيذ بالقائمة نعتبر العقدة الرأسية مقدمة الطابور والذيلية مؤخرته، بقاعدة ألّا تُضاف عقدة إلا في المؤخرة ولا تُحذف إلا من المقدمة، وكل ذلك بتعقيد ثابت.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--queue-p03",
+   "kicker": "مشكلة المصفوفة",
+   "kicker_en": "The array's problem",
+   "title": "مؤشران بدل الإزاحة",
+   "title_en": "Two indices instead of shifting",
+   "items": [
+    "حذف أول عنصر من مصفوفة خطي",
+    "فنحتفظ بمؤشر للمقدمة وحجم",
+    "والنطاق الصالح بين المقدمة والمؤخرة"
+   ],
+   "narration": "حذف العنصر الأول من مصفوفة له تعقيد خطي، وهو ما يجعل الإخراج من الطابور غير فعّال. والحلّ أن نحتفظ بمتغيّر يشير إلى فهرس العنصر الأمامي وآخر يسجّل الطول، فيكون موضع ما بعد آخر عنصر هو مجموع المقدمة والطول، والنطاق الصالح الذي يحتوي العناصر بين المقدمة وما قبل المؤخرة. فالإدخال يكتب عند المؤخرة، والإخراج يزيد المقدمة واحدًا، وكلاهما بعملية واحدة.",
+   "duration": 36.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-stack-and-queue--queue-p04",
+   "kicker": "المصفوفة الدائرية",
+   "kicker_en": "The circular array",
+   "title": "العودة إلى البداية",
+   "title_en": "Wrapping around",
+   "items": [
+    "المؤشران يتحركان نحو النهاية",
+    "فيتوقفان عندها لا محالة",
+    "وباقي القسمة يلفّهما إلى البداية"
+   ],
+   "narration": "لكن مع استمرار الإدخال والإخراج يتحرك المؤشران نحو اليمين، وعندما يبلغان نهاية المصفوفة لا يستطيعان مواصلة التحرك. ولحلّ ذلك تُعامل المصفوفة كمصفوفة دائرية يتصل رأسها بذيلها، فيُعاد المؤشر إلى البداية عند تجاوزه النهاية باستخدام باقي القسمة، فتبقى العمليتان ثابتتي الزمن مهما طال الاستعمال.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-stack-and-queue--queue-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الطابور المزدوج",
+   "title_en": "Deque",
+   "title_px": 88,
+   "byline": "الفصل الخامس · الطابور المزدوج",
+   "url": "/book/hello-algo/chapter_stack_and_queue/deque/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية الطابور الذي يعمل من الطرفين.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

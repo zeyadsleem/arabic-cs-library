@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_hashing--hash_collision",
+ "book": "hello-algo",
+ "title": "Hash Collision (تصادم التجزئة)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Hashing (التجزئة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_hashing--hash_collision.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--hash-collision-p01",
+   "kicker": "لماذا يقع",
+   "kicker_en": "Why it happens",
+   "title": "أوسع إلى أضيق",
+   "title_en": "From wide to narrow",
+   "items": [
+    "فضاء الإدخال أكبر من الإخراج",
+    "فعدة أعداد تُسند إلى دلو واحد",
+    "والتوسيع وحده مكلف"
+   ],
+   "narration": "في معظم الحالات تكون مساحة إدخال دالة التجزئة أكبر بكثير من مساحة إخراجها، فإذا كانت المدخلات جميع الأعداد الصحيحة والمخرجات بحجم سعة المصفوفة، فستُعيَّن حتمًا عدة أعداد إلى الدلو نفسه. وقد يؤدي ذلك إلى نتائج استعلام غير صحيحة، والحلّ الساذج هو توسيع الجدول عند كل تصادم، وهو مباشر لكنه مكلف لأنه ينقل بيانات كثيرة ويعيد حساب قيم التجزئة.",
+   "duration": 36.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--hash-collision-p02",
+   "kicker": "السلسلة المنفصلة",
+   "kicker_en": "Separate chaining",
+   "title": "دلو يحمل قائمة",
+   "title_en": "A bucket holds a list",
+   "items": [
+    "كل دلو يصير قائمة مترابطة",
+    "تُخزَّن فيه الأزواج المتصادمة",
+    "فالاستعلام يجتاز القائمة"
+   ],
+   "narration": "الطريقة الأولى السلسلة المنفصلة: يُستبدل العنصر الواحد في كل دلو بقائمة مترابطة، ويُعامل كل زوج مفتاح وقيمة كعقدة، فتُخزَّن جميع الأزواج المتصادمة في القائمة نفسها. والاستعلام يحسب الدلو ثم يجتاز قائمته مقارنًا المفاتيح، والإضافة والحذف كذلك. ولها ثمن: مؤشرات العقد تستهلك مساحة أكبر، والاستعلام يصير خطيًّا في طول القائمة. وإذا طالت القائمة جدًّا حُوّلت إلى شجرة متوازنة لينزل البحث إلى زمن لوغاريتمي.",
+   "duration": 38.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--hash-collision-p03",
+   "kicker": "العنونة المفتوحة",
+   "kicker_en": "Open addressing",
+   "title": "افحص الأمام",
+   "title_en": "Probe forward",
+   "items": [
+    "لا بنى إضافية بل فحص متكرر",
+    "وخطوة ثابتة في الفحص الخطي",
+    "والتكتّل عيبه"
+   ],
+   "narration": "الطريقة الثانية العنونة المفتوحة: لا تُدخل بنية إضافية، بل تعالج التصادم بالفحص المتكرر. في الفحص الخطي تُحسب الدلو، وإن كان مشغولًا يُفحص إلى الأمام بخطوة ثابتة حتى يُجد دلو فارغ، والبحث يتابع بالخطوة نفسها حتى يجد المفتاح أو يصادف دلوًا فارغًا. وعيب الفحص الخطي التكتّل: كلما طالت منطقة مشغولة متصلة زاد احتمال تصادم جديد داخلها، فتنمو أكثر وتتدهور الكفاءة.",
+   "duration": 36.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-hashing--hash-collision-p04",
+   "kicker": "الحذف الكسول",
+   "kicker_en": "Lazy deletion",
+   "title": "شاهد قبر",
+   "title_en": "A tombstone",
+   "items": [
+    "لا تحذف مباشرة في العنونة المفتوحة",
+    "فالدلو الفارغ يقطع الفحص",
+    "فاستخدم علامة حذف كسول"
+   ],
+   "narration": "ومن مشكلات العنونة المفتوحة أن الحذف المباشر يخلق دلوًا فارغًا يقطع مسار الفحص، فتصير العناصر الأبعد غير قابلة للوصول ويستنتج البرنامج خطأً أنها غير موجودة. والحلّ الحذف الكسول: يوضع في الدلو ثابت خاص كشاهد قبر، فيُعرف أنه كان مشغولًا، ويواصل الفحص عند مصادفته بدل أن يتوقف. لكن الشواهد تتراكم فتُبطئ البحث، ولذلك نسجّل فهرس أول شاهد نصادفه وننقل إليه العنصر الموجود، فتقترب العناصر من مواضعها المثالية.",
+   "duration": 41.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-hashing--hash-collision-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خوارزمية التجزئة",
+   "title_en": "Hash Algorithm",
+   "title_px": 88,
+   "byline": "الفصل السادس · خوارزمية التجزئة",
+   "url": "/book/hello-algo/chapter_hashing/hash_algorithm/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ما يقلّل التصادم من أصله: خوارزمية التجزئة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

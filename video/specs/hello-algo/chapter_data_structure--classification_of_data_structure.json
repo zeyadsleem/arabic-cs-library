@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_data_structure--classification_of_data_structure",
+ "book": "hello-algo",
+ "title": "Classification of Data Structures (تصنيف بنى البيانات)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Data Structures (بنى البيانات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_data_structure--classification_of_data_structure.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--classification-of-data-structure-p01",
+   "kicker": "البنية المنطقية",
+   "kicker_en": "Logical structure",
+   "title": "العلاقة قبل التخزين",
+   "title_en": "The relation first",
+   "items": [
+    "خطية في المصفوفات والقوائم",
+    "شجرية في الأشجار والكومة",
+    "وشبكية في الرسوم البيانية"
+   ],
+   "narration": "تكشف البنية المنطقية عن العلاقات المنطقية بين عناصر البيانات. ففي المصفوفات والقوائم المترابطة تُرتَّب البيانات بترتيب يعبّر عن علاقات خطية، وفي الأشجار تُرتَّب هرميًّا من الأعلى إلى الأسفل بما يعكس علاقة الأب بالسليل، والرسوم البيانية عقد وأضلاع تعكس علاقات شبكية. والبنى الخطية أكثر بداهة، لأن ترتيبها خطي، وغير الخطية على العكس من ذلك.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--classification-of-data-structure-p02",
+   "kicker": "واحد إلى متعدد",
+   "kicker_en": "One to many",
+   "title": "شجرية وشبكية",
+   "title_en": "Tree and network",
+   "items": [
+    "الخطية علاقة واحد إلى واحد",
+    "والشجرية واحد إلى متعدد",
+    "والشبكية متعدد إلى متعدد"
+   ],
+   "narration": "البنى الخطية، كالمصفوفات والقوائم والمكدسات والطوابير وجداول التجزئة، تكون بين عناصرها علاقة تسلسلية واحد إلى واحد. والبنى غير الخطية، كالأشجار والكومة والرسوم البيانية، تنقسم بدورها إلى بنى شجرية تكون فيها العلاقة واحد إلى متعدد، وبنى شبكية تكون فيها العلاقة متعدد إلى متعدد، وهي الرسوم البيانية.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--classification-of-data-structure-p03",
+   "kicker": "الذاكرة",
+   "kicker_en": "Memory",
+   "title": "لكل خلية عنوان",
+   "title_en": "An address per cell",
+   "items": [
+    "الذاكرة جدول ضخم من الخلايا",
+    "ولكل فضاء عنوان فريد",
+    "والذاكرة مورد مشترك بين البرامج"
+   ],
+   "narration": "عند تشغيل برنامج تُخزَّن البيانات التي يعالجها أساسًا في الذاكرة، ويمكن تخيّل الذاكرة كجدول بيانات ضخم تستطيع كل خلية فيه تخزين قدر معيّن. ويصل النظام إلى البيانات عبر عناوين الذاكرة، فلكل فضاء ذاكرة عنوان فريد. والذاكرة مورد مشترك بين البرامج، فعندما يشغل برنامج كتلة منها يتعذّر على غيره استخدامها، ولهذا تكون موارد الذاكرة اعتبارًا مهمًّا في تصميم البنى والخوارزميات.",
+   "duration": 36.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--classification-of-data-structure-p04",
+   "kicker": "البنية الفيزيائية",
+   "kicker_en": "Physical structure",
+   "title": "ديناميكية وثابتة",
+   "title_en": "Dynamic and static",
+   "items": [
+    "المصفوفات تخزين متجاور",
+    "والقوائم تخزين متناثر",
+    "والقوائم ديناميكية والمصفوفات ثابتة"
+   ],
+   "narration": "البنية الفيزيائية تنقسم إلى تخزين في مساحة متجاورة، وهو المصفوفات، وتخزين في مساحة متناثرة، وهو القوائم المترابطة، وهما متكاملتان في الكفاءة الزمنية والمكانية. وبعد التهيئة تستطيع القوائم تعديل طولها أثناء التنفيذ فتُسمى بنى بيانات ديناميكية، أما المصفوفات فطولها ثابت بعد التهيئة فتُسمى بنى ثابتة، مع قدر محدود من المرونة بإعادة تخصيص الذاكرة.",
+   "duration": 32.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-data-structure--classification-of-data-structure-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع البيانات الأساسية",
+   "title_en": "Basic Data Types",
+   "title_px": 88,
+   "byline": "الفصل الثالث · أنواع البيانات الأساسية",
+   "url": "/book/hello-algo/chapter_data_structure/basic_data_types/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ننزل إلى أصغر وحدة: أنواع البيانات الأساسية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_backtracking--summary",
+ "book": "hello-algo",
+ "title": "Summary (ملخص)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Backtracking (التتبّع الرجعي)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_backtracking--summary.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--summary-p01",
+   "kicker": "المحاولة والرجوع",
+   "kicker_en": "Attempt and undo",
+   "title": "عمليتان متعاكستان",
+   "title_en": "Two opposite moves",
+   "items": [
+    "بحث شامل بالعمق أولًا",
+    "يجد الحلول التي تحقّق الشروط",
+    "وينتهي باكتمال الاجتياز"
+   ],
+   "narration": "خلاصة الفصل: خوارزمية التتبّع الرجعي أسلوب بحث شامل، تجد الحلول التي تحقّق شروطًا محدّدة عبر اجتياز فضاء الحلول بالعمق أولًا، وتُسجّل كل حل يستوفي الشروط عند العثور عليه، وينتهي البحث إما بعد إيجاد كل الحلول وإما بعد اكتمال الاجتياز. وسيرها محاولة ورجوع، وهما متعاكستان في الاتجاه.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--summary-p02",
+   "kicker": "التشذيب",
+   "kicker_en": "Pruning",
+   "title": "القيود تقطع الفروع",
+   "title_en": "Constraints cut branches",
+   "items": [
+    "لكل مسألة قيود متعددة",
+    "وكل قيد يقطع فروعًا",
+    "فتحسّن الكفاءة كثيرًا"
+   ],
+   "narration": "وتحتوي مسائل التتبّع الرجعي عادةً على قيود متعددة يمكن استخدامها في التشذيب، والتشذيب ينهي فروع البحث غير الضرورية مبكرًا فيحسّن الكفاءة تحسينًا كبيرًا. ولهذا تُستخدم الخوارزمية أساسًا في مسائل البحث ومسائل استيفاء القيود، أما مسائل التحسين التوافقي فغالبًا ما تتوفر لها حلول أكفأ.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--summary-p03",
+   "kicker": "التباديل",
+   "kicker_en": "Permutations",
+   "title": "مرة واحدة لكل عنصر",
+   "title_en": "Once per element",
+   "items": [
+    "مصفوفة تسجّل ما اختير",
+    "والتكرارات تُشذَّب بمجموعة كل جولة",
+    "فلا يُختار متساويان في موضع واحد"
+   ],
+   "narration": "وفي مسألة التباديل نستخدم مصفوفة لتسجيل ما إذا كان كل عنصر قد اختير، فنشذّب الفروع التي تحاول اختياره مرارًا. وإذا احتوت المجموعة عناصر مكرّرة وجب قيد يقتضي ألّا تُختار العناصر المتساوية إلا مرة في كل جولة، ويتحقق ذلك عادةً بمجموعة تجزئة تُهيّأ في كل جولة.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-backtracking--summary-p04",
+   "kicker": "المجموع والملكات",
+   "kicker_en": "Sums and queens",
+   "title": "ترتيب وبداية وصفوف",
+   "title_en": "Sort, start, rows",
+   "items": [
+    "المجموع يطلب ترتيبًا ومتغيّر بداية",
+    "والملكات تطلب وضعًا صفًّا بصف",
+    "ومصفوفات للأعمدة والأقطار"
+   ],
+   "narration": "وفي مسألة مجموع المجموعات الجزئية نرتّب البيانات ونستخدم متغيّرًا يدلّ على نقطة بداية الاجتياز في كل جولة، فتشذّب الفروع التي تولّد مجموعات مكرّرة، ونشذّب العناصر المتساوية المتجاورة لضمان اختيار واحد منها. وفي مسألة الملكات نضع الملكات صفًّا بصف لتحقيق قيد الصف، ونستخدم مصفوفة للأعمدة ومصفوفتين للأقطار، والتحدّي فيها إيجاد نمط الفهارس الذي يميّز الخانات الواقعة على القطر نفسه.",
+   "duration": 36.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-backtracking--summary-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البرمجة الديناميكية",
+   "title_en": "Dynamic Programming",
+   "title_px": 88,
+   "byline": "الفصل الرابع عشر · البرمجة الديناميكية",
+   "url": "/book/hello-algo/chapter_dynamic_programming/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ الفصل الرابع عشر: البرمجة الديناميكية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

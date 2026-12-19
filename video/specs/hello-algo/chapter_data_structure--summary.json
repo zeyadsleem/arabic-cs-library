@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_data_structure--summary",
+ "book": "hello-algo",
+ "title": "Summary (ملخص)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Data Structures (بنى البيانات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_data_structure--summary.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--summary-p01",
+   "kicker": "التصنيف",
+   "kicker_en": "Classification",
+   "title": "بعدان لكل بنية",
+   "title_en": "Two dimensions for every structure",
+   "items": [
+    "المنطقية علاقات والفيزيائية تخزين",
+    "وخطية أو شجرية أو شبكية",
+    "ومتجاورة أو متناثرة"
+   ],
+   "narration": "خلاصة الفصل: تُصنَّف بنى البيانات من منظورين. فالبنية المنطقية تصف العلاقات المنطقية بين العناصر، وتشمل الخطية كالمصفوفات والقوائم والمكدسات والطوابير، وغير الخطية كالأشجار والرسوم البيانية والكومة، وقد يتضمن جدول التجزئة الاثنين معًا. والبنية الفيزيائية تصف التخزين في الذاكرة، وتنقسم إلى متجاورة كالمصفوفات ومتناثرة كالقوائم، وكل البنى تُنفَّذ بهما أو بمزيج منهما.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--summary-p02",
+   "kicker": "الأعداد",
+   "kicker_en": "Numbers",
+   "title": "متمم الاثنين",
+   "title_en": "Two's complement",
+   "items": [
+    "بت إشارة ثم مقلوبات ثم زائد واحد",
+    "وصفر واحد لا صفران",
+    "وجمع واحد للموجب والسالب"
+   ],
+   "narration": "وفي الأعداد: المقدار والإشارة ومتمم الواحد ومتمم الاثنين ثلاث طرق للترميز يمكن التحويل بينها، والبت الأعلى في المقدار والإشارة هو بت الإشارة. وتُخزَّن الأعداد الصحيحة بصيغة متمم الاثنين، فتعامل الحواسيب جمع الموجب والسالب معاملة واحدة، دون دارات خاصة للطرح، ودون غموض في الصفر الموجب والسالب.",
+   "duration": 28.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--summary-p03",
+   "kicker": "العائمة",
+   "kicker_en": "Floating point",
+   "title": "أُسّ مقابل دقة",
+   "title_en": "Exponent against precision",
+   "items": [
+    "بت إشارة وثمانية للأُس وثلاثة وعشرون للكسر",
+    "فالنطاق أوسع من الصحيح",
+    "والثمن دقة أقل"
+   ],
+   "narration": "وفي الأعداد العشرية العائمة يتكوّن الترميز من بت إشارة، وثماني بتات للأُس، وثلاث وعشرين بتًا للكسر. وبفضل بتات الأُس يكون نطاقها أكبر بكثير من نطاق الأعداد الصحيحة، وذلك على حساب الدقة، فالأعداد الكبيرة منها متباعدة أكثر من الصغيرة.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-data-structure--summary-p04",
+   "kicker": "المحارف",
+   "kicker_en": "Characters",
+   "title": "من ASCII إلى Unicode",
+   "title_en": "From ASCII to Unicode",
+   "items": [
+    "ASCII بايت ومئة وثمانية وعشرون محرفًا",
+    "GBK أكثر من عشرين ألف محرف صيني",
+    "UTF-8 الأكثر شيوعًا وتوافقًا"
+   ],
+   "narration": "وفي المحارف: ASCII أقدم مجموعة إنجليزية ببايت واحد ومئة وثمانية وعشرين محرفًا، وGBK مجموعة صينية تضم أكثر من عشرين ألف محرف، وUnicode تسعى إلى معيار كامل يجمع لغات العالم فيقضي على النصوص المشوّهة. وUTF-8 أشيع ترميزاته وأفضلها توافقًا، ويحسّن استعمال مساحة التخزين، أما Java وC# فتستخدمان UTF-16 افتراضيًّا.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-data-structure--summary-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المصفوفات والقوائم المترابطة",
+   "title_en": "Arrays and Linked Lists",
+   "title_px": 88,
+   "byline": "الفصل الرابع · المصفوفات والقوائم المترابطة",
+   "url": "/book/hello-algo/chapter_array_and_linkedlist/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ الفصل الرابع: المصفوفات والقوائم المترابطة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

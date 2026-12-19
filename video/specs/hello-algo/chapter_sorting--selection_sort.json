@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_sorting--selection_sort",
+ "book": "hello-algo",
+ "title": "Selection Sort (ترتيب الاختيار)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Sorting (الترتيب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_sorting--selection_sort.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--selection-sort-p01",
+   "kicker": "الفكرة",
+   "kicker_en": "The idea",
+   "title": "اختر الأصغر وضعه",
+   "title_en": "Pick the smallest and place it",
+   "items": [
+    "في كل جولة اختر أصغر غير مرتّب",
+    "وضعه في نهاية الجزء المرتّب",
+    "ثم وسّع الجزء المرتّب"
+   ],
+   "narration": "ترتيب الاختيار بسيط جدًّا في عمله: في كل جولة يختار أصغر عنصر من المجال غير المرتّب ويضعه في نهاية المجال المرتّب. فلا يحتاج إلى مقارنة متكرّرة للعنصر نفسه، بل يبحث عن الأصغر ثم يبدّله مرة واحدة في موضعه النهائي.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--selection-sort-p02",
+   "kicker": "السير",
+   "kicker_en": "The flow",
+   "title": "جولة بعد جولة",
+   "title_en": "Round after round",
+   "items": [
+    "اختر الأصغر في المجال كله",
+    "وبدّله مع أول موضع",
+    "ثم ضيّق المجال من اليسار"
+   ],
+   "narration": "في البداية تكون العناصر كلها غير مرتّبة، فيكون المجال من أول المصفوفة إلى آخرها. نختار أصغر عنصر فيه ونبدّله مع العنصر الأول، فيصبح الأول مرتّبًا. ثم نختار أصغر عنصر في المجال من الثاني إلى الأخير ونبدّله مع الثاني، فيصير الأولان مرتّبين، وهكذا. وبعد جولات بعدد العناصر ناقص واحد يكون العنصر المتبقي هو الأكبر، فلا حاجة إلى مزيد من الترتيب.",
+   "duration": 36.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--selection-sort-p03",
+   "kicker": "الخصائص",
+   "kicker_en": "The properties",
+   "title": "تربيعي وثابت المساحة",
+   "title_en": "Quadratic, constant space",
+   "items": [
+    "الحلقة الخارجية جولات والحلقة الداخلية تبحث",
+    "فالمجموع تربيعي",
+    "والمساحة الإضافية ثابتة"
+   ],
+   "narration": "أما كفاءته: الحلقة الخارجية تنفّذ جولات بعدد العناصر ناقص واحد، والحلقة الداخلية تنفّذ في الجولة الأولى بعدد العناصر ناقص واحد وفي الأخيرة مرة واحدة، فمجموع التكرارات نصف حاصل ضرب العدد في نفسه، ومن ثم فالتعقيد الزمني تربيعي. وتعقيده المكاني ثابت لأنه يستخدم مؤشرين فقط، فهو ترتيب في المكان. وهو غير تكيّفي: لا يستفيد من كون البيانات مرتّبة جزئيًّا، فيعمل الجهد نفسه على مصفوفة مرتّبة وعلى مصفوفة مبعثرة.",
+   "duration": 41.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-sorting--selection-sort-p04",
+   "kicker": "الاستقرار",
+   "kicker_en": "Stability",
+   "title": "التبديل يخلط المتساويات",
+   "title_en": "Swapping mixes the equals",
+   "items": [
+    "التبديل ينقل عنصرًا إلى يمين نظيره",
+    "فتنقلب نسبتهما",
+    "فلا يصلح للترتيب متعدد المستويات"
+   ],
+   "narration": "وهو ترتيب غير مستقر: التبديل قد ينقل العنصر إلى يمين عنصر مساوٍ له، فينقلب ترتيبهما النسبي. ولهذا لا يصلح للترتيب متعدد المستويات، ولا يُستعمل عمليًّا إلا في حالات قليلة، لأن ترتيب الإدراج يتفوّق عليه في البيانات المرتّبة جزئيًّا وفي التكلفة الحسابية لكل خطوة.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-sorting--selection-sort-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ترتيب الفقاعات",
+   "title_en": "Bubble Sort",
+   "title_px": 88,
+   "byline": "الفصل الحادي عشر · ترتيب الفقاعات",
+   "url": "/book/hello-algo/chapter_sorting/bubble_sort/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ترتيب الفقاعات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

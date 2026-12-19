@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_divide_and_conquer--index",
+ "book": "hello-algo",
+ "title": "Divide and Conquer (التقسيم والتغلب)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Divide and Conquer (التقسيم والتغلب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_divide_and_conquer--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--index-p01",
+   "kicker": "طوران",
+   "kicker_en": "Two phases",
+   "title": "فكّك ثم أعِد البناء",
+   "title_en": "Break down, then rebuild",
+   "items": [
+    "قسّم المسألة تعاوديًّا",
+    "حتى تبلغ أصغر مسألة",
+    "ثم ادمج الحلول من الأسفل"
+   ],
+   "narration": "التقسيم والتغلب استراتيجية شائعة في تصميم الخوارزميات، لها طوران: طور التقسيم، وفيه تُقسَّم المسألة الأصلية تعاوديًّا إلى مسألتين أو أكثر حتى تُبلَغ أصغر مسألة، وطور التغلب أو الدمج، وفيه تُبنى حلول المسائل الصغرى من الأسفل إلى الأعلى حتى يُبنى حلّ المسألة الأصلية. وتُنفَّذ الاستراتيجية عادةً بالتعاود، لأن كل مسألة فرعية تطلب الخطوة نفسها.",
+   "duration": 33.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--index-p02",
+   "kicker": "متى تصلح",
+   "kicker_en": "When it fits",
+   "title": "ثلاثة أسئلة",
+   "title_en": "Three questions",
+   "items": [
+    "هل يمكن تفكيك المسألة",
+    "وهل المسائل الفرعية مستقلة",
+    "وهل يمكن دمج حلولها"
+   ],
+   "narration": "لكن ليس كل مسألة تُحلّ بهذه الطريقة. فالحكم على مسألة بأنها من مسائل التقسيم والتغلب يمرّ بثلاثة أسئلة: هل يمكن تفكيك المسألة الأصلية إلى مسائل فرعية أصغر مشابهة تُفكَّك بالطريقة نفسها، وهل المسائل الفرعية مستقلة لا تداخل بينها، وهل يُحصل على حلّ المسألة الأصلية بدمج حلولها. فإن غاب أحدها فالتفكيك لا يفيد.",
+   "duration": 32.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--index-p03",
+   "kicker": "ثلاثة تطبيقات",
+   "kicker_en": "Three applications",
+   "title": "دمج وشجرة وأبراج",
+   "title_en": "Merge, tree, towers",
+   "items": [
+    "ترتيب الدمج يقسم نصفين",
+    "وبناء شجرة من اجتيازين",
+    "وأبراج هانوي بتفكيك مختلف"
+   ],
+   "narration": "ثم يطبّق الفصل الاستراتيجية على ثلاث مسائل: ترتيب الدمج الذي يقسم المصفوفة نصفين متساويين، وبناء شجرة ثنائية من اجتيازها المسبق واجتيازها الداخلي، ومسألة أبراج هانوي التي تختلف فيها استراتيجية التقسيم عن المسألتين السابقتين، لأن حجم المسألتين الفرعيتين فيها لا نصف حجم الأصلية.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-divide-and-conquer--index-p04",
+   "kicker": "فكرة منتشرة",
+   "kicker_en": "A quiet idea",
+   "title": "في كل مكان",
+   "title_en": "Everywhere",
+   "items": [
+    "في البحث الثنائي",
+    "وفي الأشجار والأكوام وجداول التجزئة",
+    "فكرة منتشرة بهدوء"
+   ],
+   "narration": "والتقسيم والتغلب فكرة منتشرة بهدوء: فهو في البحث الثنائي الذي يستبعد نصف المجال في كل خطوة، وفي ترتيب الدمج والترتيب السريع وترتيب الدلاء، وفي الأشجار بمختلف أنواعها وفي الأكوام، وحتى في جداول التجزئة حين تُحوَّل القوائم الطويلة إلى أشجار لتحسين البحث. والفصل يعرضهذه التطبيقات ليرى القارئ أن الفكرة الواحدة تعود بأشكال كثيرة.",
+   "duration": 32.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-divide-and-conquer--index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خوارزميات التقسيم والتغلب",
+   "title_en": "Divide and Conquer Algorithms",
+   "title_px": 88,
+   "byline": "الفصل الثاني عشر · خوارزميات التقسيم والتغلب",
+   "url": "/book/hello-algo/chapter_divide_and_conquer/divide_and_conquer/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ بالاستراتيجية نفسها: خطوتاها ومعاييرها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

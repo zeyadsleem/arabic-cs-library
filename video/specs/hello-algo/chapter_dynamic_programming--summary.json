@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_dynamic_programming--summary",
+ "book": "hello-algo",
+ "title": "Summary (ملخص)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Dynamic Programming (البرمجة الديناميكية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_dynamic_programming--summary.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--summary-p01",
+   "kicker": "تخزين الحلول",
+   "kicker_en": "Storing answers",
+   "title": "لا تعِد الحساب",
+   "title_en": "Do not recompute",
+   "items": [
+    "كل مسائلها تُحلّ بالبحث الشامل",
+    "لكن شجرة التعاود تنتفخ بالتكرار",
+    "والحفظ يجعل كل مسألة تُحسب مرة"
+   ],
+   "narration": "خلاصة الفصل: البرمجة الديناميكية تفكّك المسائل وتتجنّب الحساب المكرّر بتخزين حلول المسائل الفرعية، فتحسّن كفاءة الحساب تحسينًا كبيرًا. ومن دون النظر إلى الزمن يمكن حلّ كل مسائلها بالبحث الشامل، لكن شجرة التعاود تحتوي مسائل متداخلة كثيرة فتنخفض الكفاءة انخفاضًا شديدًا، وبإدخال قائمة الحفظ نضمن ألّا تُحسب المسألة المتداخلة إلا مرة واحدة.",
+   "duration": 31.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--summary-p02",
+   "kicker": "اتجاهان",
+   "kicker_en": "Two directions",
+   "title": "من أعلى ومن أسفل",
+   "title_en": "Top down, bottom up",
+   "items": [
+    "الحفظ تعاود من الأعلى",
+    "والبرمجة الديناميكية حلقات من الأسفل",
+    "وحذف بُعد يوفّر المساحة"
+   ],
+   "narration": "والحفظ حلّ تعاودي من الأعلى إلى الأسفل، والبرمجة الديناميكية المقابلة حلّ تكراري من الأسفل إلى الأعلى، أشبه بملء جدول. وبما أن الحالة الحالية تعتمد على حالات قريبة معيّنة فقط، يمكن حذف بُعد من الجدول لتقليل التعقيد المكاني، على أن يُختار ترتيب الاجتياز الذي يحفظ القيم التي تحتاجها الانتقالات.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--summary-p03",
+   "kicker": "الخصائص الثلاث",
+   "kicker_en": "Three traits",
+   "title": "تداخل وبنية وأثر",
+   "title_en": "Overlap, structure, effect",
+   "items": [
+    "مسائل فرعية متداخلة",
+    "وبنية فرعية مثلى",
+    "وانعدام التأثيرات اللاحقة"
+   ],
+   "narration": "وتتميّز مسائل البرمجة الديناميكية بثلاث خصائص: المسائل الفرعية المتداخلة، والبنية الفرعية المثلى، وانعدام التأثيرات اللاحقة. فإذا أمكن بناء الحل الأمثل من الحلول المثلى للمسائل الفرعية ففيها بنية فرعية مثلى. وانعدام التأثير اللاحق يعني أن تطوّر الحالة يعتمد عليها وحدها لا على كل ما سبقها، وكثير من مسائل التحسين التوليفي لا تستوفي ذلك فلا تُحلّ بها بكفاءة.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-dynamic-programming--summary-p04",
+   "kicker": "حقيبة ونصّان",
+   "kicker_en": "A bag and two texts",
+   "title": "صور المسألة الواحدة",
+   "title_en": "One problem, many shapes",
+   "items": [
+    "الحقيبة تتفاوت بحدّ العدد",
+    "والاتجاه يتغيّر مع كل صورة",
+    "ومسافة التحرير تحتاج متغيّرًا زائدًا"
+   ],
+   "narration": "ومسألة الحقيبة من أكثر مسائل البرمجة الديناميكية نموذجية، ولها صور: الحقيبة التي يُختار فيها كل عنصر مرة واحدة، وفيها يُجتاز الصفّ عكسيًّا بعد تحسين المساحة؛ والحقيبة غير المحدودة التي يُختار فيها العنصر مرارًا، وفيها يُجتاز أماميًّا. وتغيير العملات صورة منها تغيّر فيها المطلوب من الأقصى إلى الأدنى، ومن عدم التجاوز إلى التكوين الدقيق. أما مسافة التحرير فتعتمد حالتها على ثلاث خلايا حولها، فتحتاج متغيّرًا يحفظ أعلى اليسار لتُختصر المساحة.",
+   "duration": 43.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-dynamic-programming--summary-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الجشع",
+   "title_en": "Greedy",
+   "title_px": 88,
+   "byline": "الفصل الخامس عشر · الجشع",
+   "url": "/book/hello-algo/chapter_greedy/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ الفصل الخامس عشر: الجشع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
