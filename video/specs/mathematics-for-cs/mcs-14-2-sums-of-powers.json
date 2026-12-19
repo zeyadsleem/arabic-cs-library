@@ -1,0 +1,104 @@
+{
+  "id": "mathematics-for-cs/mcs-14-2-sums-of-powers",
+  "book": "mathematics-for-cs",
+  "title": "Sums of Powers (مجاميع القوى)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 14 · Sums and Asymptotics (الفصل الرابع عشر: المجاميع والتقريبات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "kicker": "القسم 14.2 · الفصل 14",
+      "title": "من أين تأتي هذه الصيغة؟",
+      "title_en": "Where does the formula come from?",
+      "duration": 30.0,
+      "items": [
+        "تحقّقنا من الصيغة في الفصل الخامس",
+        "لكن مصدرها ظلّ لغزًا",
+        "ومجموع المربعات أكثر إرباكًا"
+      ],
+      "narration": "تحقّقنا في الفصل الخامس من صيغة مجموع الأعداد من واحد إلى n، لكن مصدر هذه الصيغة ما يزال لغزًا. صحيح أننا نستطيع أن نبرهن صحّتها باستعمال الترتيب الجيد أو الاستقراء، لكن من أين جاء التعبير في الطرف الأيمن في المقام الأول؟ والأكثر إرباكًا من ذلك هو التعبير المغلق لمجموع المربعات المتتالية.",
+      "id": "mcs-14-2-sums-of-powers-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "حكاية غاوس",
+      "kicker_en": "Gauss",
+      "title": "الطفل الذي جمع مئة عدد",
+      "title_en": "The boy who added a hundred numbers",
+      "duration": 30.0,
+      "items": [
+        "نكتب المجموع بترتيبين: تصاعديًّا وتنازليًّا",
+        "جمعهما يعطي n مرة من (n+1)",
+        "فالمجموع n(n+1)/2"
+      ],
+      "narration": "يُقال إن غاوس برهن هذه الصيغة حين كان صبيًّا صغيرًا. فكرته أن نكتب المجموع بترتيبين، تصاعديًّا وتنازليًّا، ثم نجمعهما، فنحصل على n مرة من n زائد واحد، ومن ثمّ يكون المجموع n في n زائد واحد على اثنين. ليس سيئًا لطفل صغير.",
+      "id": "mcs-14-2-sums-of-powers-p02",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "التخمين",
+      "kicker_en": "Guess",
+      "title": "كثيرة حدود من الدرجة الثالثة",
+      "title_en": "A cubic guess",
+      "duration": 30.0,
+      "items": [
+        "الحيلة نفسها لا تنجح مع المربعات",
+        "لكن المجموع قد يكون كثيرة حدود في n",
+        "فنخمّن الصورة ونحدّد المعاملات"
+      ],
+      "narration": "لسوء الحظ، لا تنجح الحيلة نفسها في جمع المربعات المتتالية. لكننا نستطيع أن نلاحظ أن النتيجة قد تكون كثيرة حدود من الدرجة الثالثة في n، لأن المجموع يحتوي n حدًّا متوسطها قيمة تنمو تربيعيًّا. فإذا خمّنّا هذه الصورة أمكننا تحديد المعاملات بالتعويض بعدد قليل من القيم لـ n.",
+      "id": "mcs-14-2-sums-of-powers-p03",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الحلّ",
+      "kicker_en": "Solving",
+      "title": "جملة خطية تحدّد المعاملات",
+      "title_en": "A linear system fixes the coefficients",
+      "duration": 30.0,
+      "items": [
+        "كل قيمة لـ n تعطي معادلة خطية",
+        "قيم كافية تعطي جملة لها حلّ وحيد",
+        "فنحصل على الصيغة المغلقة"
+      ],
+      "narration": "كل قيمة نعوّضها لـ n تعطي معادلة خطية في المعاملات الأربعة، وإذا عوّضنا قيمًا كافية فقد نحصل على جملة خطية لها حلّ وحيد، وهو ما يعطينا الصيغة المغلقة لمجموع المربعات. وهذه الطريقة نفسها تعمل مع أيّ مجموع من القوى.",
+      "id": "mcs-14-2-sums-of-powers-p04",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mcs-14-2-sums-of-powers-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تقريب المجاميع",
+      "title_en": "Approximating Sums",
+      "title_px": 78,
+      "byline": "القسم ١٤٫٣",
+      "url": "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-approximating-sums/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية تقريب المجاميع.",
+      "reveal_at": "auto",
+      "duration": 5.0
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch14-sums-asymptotics--sec-sums-of-powers.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

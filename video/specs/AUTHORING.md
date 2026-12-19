@@ -1,0 +1,69 @@
+# Writing a spec
+
+A spec is the text one film is built from. It is authored from a page of the
+library, by hand, before anything is voiced or rendered. This file is what a
+second author needs; it is written so that two authors can work at the same time
+without touching the same file.
+
+## One spec, one page, one file
+
+    video/specs/<book>/<slug>.json
+
+`<slug>` is yours to choose but must be unique inside the book, and
+`provenance.page` must name the content page the film is about:
+
+    "provenance": {"page": "content/<book>/<file>.md", "narration_source": "..."}
+
+Two authors on two different books never write the same path, because the book is
+a directory. That is the whole concurrency story: no shared file, no lock, no
+claim list, as long as each author owns whole books rather than sections of one.
+
+An author does **not** write `src/lib/video-map.json` (the row is written by the
+pipeline owner after the film is uploaded and verified), does not touch
+`static/media/`, and does not number batches. Those are the only shared things.
+
+## Shape
+
+Five scenes: four that teach, one closing card.
+
+    scene 1..4   template "section", reveal_at "auto"
+    scene 5      template "closing"
+
+A teaching scene carries `kicker` (where you are: "القسم 14.2 · الفصل 14"),
+`title` (Arabic), `title_en`, three `items` (short Arabic phrases, no full
+sentences), and `narration`. The closing card carries `eyebrow` "التالي",
+`title`/`title_en` of the **destination page**, `byline` (that page's own section
+label, e.g. "القسم ١٤٫٣"), `url` (its live route), and `note` (the licence line).
+
+## Narration
+
+Written from the page's own Arabic content, not summarised from the English.
+Thirty to seventy words a scene, spoken register, no formulae read aloud: the
+card shows the formula, the voice says what it means. Open a scene on the idea,
+not on "in this section we will".
+
+## The closing card points at the next page that teaches
+
+Not the next page in reading order: the next page a reader should open after
+this one. Its route must exist. Its byline is that page's own label, so take it
+from the page, never from memory.
+
+## The licence line
+
+Per book, composed from that book's own row in `video/licences.tsv`
+(`required_credit`), never from a template and never from another book. A book
+that states no licence prints the no-licence statement.
+
+## Before you send it
+
+    python3 scripts/video/check_spec.py video/specs/<book>/<slug>.json --no-heads
+
+Exit 1 means the spec is not ready. It catches a Latin token glued to Arabic, a
+closing card pointing at a page the site does not build, a byline that is not the
+destination's own label, a bilingual head that would swap, a number range, and a
+missing duration. Add `--licences` to check the credit line against the register.
+
+The checker cannot tell you whether the narration is any good. Three things it
+cannot see, and a reviewer will: a scene that repeats the card's items word for
+word, a scene whose narration describes a different page, and a closing card
+that points somewhere true but not useful.

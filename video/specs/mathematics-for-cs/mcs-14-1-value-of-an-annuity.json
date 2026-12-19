@@ -1,0 +1,104 @@
+{
+  "id": "mathematics-for-cs/mcs-14-1-value-of-an-annuity",
+  "book": "mathematics-for-cs",
+  "title": "The Value of an Annuity (قيمة القسط السنوي)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 14 · Sums and Asymptotics (الفصل الرابع عشر: المجاميع والتقريبات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "kicker": "القسم 14.1 · الفصل 14",
+      "title": "مليون الآن أم خمسون ألفًا كل عام؟",
+      "title_en": "A million now, or fifty thousand a year?",
+      "duration": 30.0,
+      "items": [
+        "الإشباع الفوري لطيف",
+        "لكن مجموع الدفعات قد يكون أكبر بكثير",
+        "السؤال رسميًّا عن قيمة القسط السنوي"
+      ],
+      "narration": "هل تفضّل مليون دولار الآن أم خمسين ألف دولار سنويًّا لبقية حياتك؟ من جهة، الإشباع الفوري لطيف. ومن جهة أخرى، فإن مجموع الدولارات المستلمة بمعدّل خمسين ألف دولار سنويًّا أكبر بكثير إن عشت طويلًا بما يكفي. ورسميًّا، هذا سؤال عن قيمة القسط السنوي، وهو أداة مالية تدفع مبلغًا ثابتًا في بداية كل سنة لعدد محدّد من السنوات.",
+      "id": "mcs-14-1-value-of-an-annuity-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "القيمة المستقبلية",
+      "kicker_en": "Future value",
+      "title": "ماذا يساوي دولار يُدفع بعد سنة؟",
+      "title_en": "What is a dollar next year worth today?",
+      "duration": 30.0,
+      "items": [
+        "نستثمر المال بمعدّل فائدة سنوي ثابت p",
+        "عشرة دولارات اليوم تصير 10.80 بعد سنة",
+        "وعشرة بعد سنة تساوي 9.26 اليوم"
+      ],
+      "narration": "للإجابة عن أسئلة كهذه علينا أن نعرف قيمة دولار يُدفع في المستقبل اليوم. ولنمذجة ذلك، لنفترض أن المال يمكن استثماره بمعدّل فائدة سنوي ثابت. فعشرة دولارات تُستثمر اليوم بمعدّل ثمانية بالمئة تصير عشرة دولارات وثمانين سنتًا في سنة، وبالنظر من زاوية أخرى، فإن عشرة دولارات تُدفع بعد سنة لا تساوي فعلًا اليوم إلا تسعة دولارات وستة وعشرين سنتًا، لأننا لو كانت لدينا هذا المبلغ اليوم لأمكننا استثماره وكان لدينا عشرة دولارات في سنة على أيّ حال.",
+      "id": "mcs-14-1-value-of-an-annuity-p02",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "المجموع الهندسي",
+      "kicker_en": "Geometric sum",
+      "title": "القيمة الكلية للقسط",
+      "title_en": "The total value of the annuity",
+      "duration": 30.0,
+      "items": [
+        "الدفعة الأولى تساوي m كاملة",
+        "والثانية m/(1+p)، والثالثة m/(1+p)²",
+        "فالقيمة مجموع هندسي بسيط"
+      ],
+      "narration": "إذن، من أجل قسط سنوي لمدة n سنة بمقدار m للمرة الواحدة، تكون الدفعة الأولى m دولار. أما الدفعة الثانية بعد سنة فتساوي فقط m مقسومة على واحد زائد p، والدفعة الثالثة تساوي m مقسومة على مربّع واحد زائد p، وهكذا. والقيمة الكلية للقسط تساوي مجموع قيم الدفعات، وهو مجموع هندسي بسيط إذا عوّضنا x تساوي واحدًا على واحد زائد p.",
+      "id": "mcs-14-1-value-of-an-annuity-p03",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "طريقة الإزعاج",
+      "kicker_en": "The perturbation method",
+      "title": "نُزعج المجموع ثم نطرح",
+      "title_en": "Perturb, then subtract",
+      "duration": 30.0,
+      "items": [
+        "نضرب المجموع في x فنحصل على إزعاجه",
+        "الفرق بينهما يحذف كل الحدود الوسطى",
+        "فتبقى صيغة مغلقة"
+      ],
+      "narration": "إذا كان لدينا مجموع له بنية جميلة، فكثيرًا ما يكون من المفيد أن نُزعج المجموع حتى نستطيع بطريقة ما أن نجمعه مع الإزعاج فنحصل على شيء أبسط بكثير. فلو ضربنا المجموع في x لحدث حذف هائل عند الطرح، وتبقّى لنا تعبير مغلق يقودنا مباشرة إلى قيمة القسط السنوي.",
+      "id": "mcs-14-1-value-of-an-annuity-p04",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mcs-14-1-value-of-an-annuity-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مجاميع القوى",
+      "title_en": "Sums of Powers",
+      "title_px": 78,
+      "byline": "القسم ١٤٫٢",
+      "url": "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-sums-of-powers/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية مجاميع القوى.",
+      "reveal_at": "auto",
+      "duration": 5.0
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch14-sums-asymptotics--sec-the-value-of-an-annuity.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}
