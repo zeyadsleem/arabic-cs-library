@@ -5408,6 +5408,46 @@
       "bytes": 3085680,
       "sha256": "ca7b049b9e9606a2cdc763f97d97ec222a10433ded3474968d73e0479a020d41",
       "added": "2026-12-18"
+    },
+    "/book/mathematics-for-cs/ch08-infinite-sets/sec-the-halting-problem/": {
+      "label": "القسم ٨٫٢ · مسألة التوقّف",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch08-infinite-sets--sec-the-halting-problem.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-the-halting-problem-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-the-halting-problem.ar.vtt",
+      "duration": "1:41",
+      "bytes": 2473874,
+      "sha256": "1ac16fbeaf3a682daad4c167ab7be64a072fa7d05d0a422191b9dd48fcdc6107",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch08-infinite-sets/sec-large-infinities-in-computer-science/": {
+      "label": "القسم ٨٫٤٫١ · اللانهايات الكبرى في علوم الحاسوب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch08-infinite-sets--sec-large-infinities-in-computer-science.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-large-infinities-in-computer-science-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-large-infinities-in-computer-science.ar.vtt",
+      "duration": "1:27",
+      "bytes": 2143635,
+      "sha256": "2a3e3d8a91d4bb60125f68157e8d3e9f66d7537887aeec9af9f30a1112fd2ca6",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-turings-code-version-1/": {
+      "label": "القسم ٩٫٥٫١ · شفرة تورنغ (الإصدار ١٫٠)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-turings-code-version-1.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch09-number-theory--sec-turings-code-version-1-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch09-number-theory--sec-turings-code-version-1.ar.vtt",
+      "duration": "1:44",
+      "bytes": 2532699,
+      "sha256": "cec636b819fb88995125be21b55308050f63f264c201ca14c89dd80e73b43c06",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch08-infinite-sets/sec-diagonal-argument/": {
+      "label": "القسم ٨٫١٫٤ · الحجّة القُطرية ومسألة التوقّف",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch08-infinite-sets--sec-diagonal-argument.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-diagonal-argument-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch08-infinite-sets--sec-diagonal-argument.ar.vtt",
+      "duration": "3:16",
+      "bytes": 5430287,
+      "sha256": "5f447e5fcd916f28d82e66c1dbee05c5368004c86a0782e66b597657fa1d38b3",
+      "added": "2026-12-19"
     }
   }
 }
