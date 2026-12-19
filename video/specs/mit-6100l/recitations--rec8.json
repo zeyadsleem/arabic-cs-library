@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/recitations--rec8",
+  "book": "mit-6100l",
+  "title": "Recitation 8 (الجلسة التطبيقية 8: الاستدعاء الذاتي)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Recitation 8 (الجلسة التطبيقية 8)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "مراجعة · الفكرة",
+      "kicker_en": "Recap · the idea",
+      "title": "دالة تنادي نفسها",
+      "title_en": "A function that calls itself",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "بديل عن التكرار",
+        "وطريقة قسمة وتغلّب",
+        "وتحوّل المسألة إلى نسخة أصغر"
+      ],
+      "id": "mit-6100l-rec8-p01",
+      "reveal_at": "auto",
+      "narration": "الجلسة عن الاستدعاء الذاتي: أسلوب برمجي يُستخدم غالبًا بدل التكرار، وطريقة لتصميم الحلول بمبدأ القسمة والغلبة، أي تحويل المسألة إلى نسخة أبسط من نفسها. وفكرته الدلالية بسيطة: دالة تنادي نفسها، لكن على مسألة أقرب إلى النهاية في كل مرة.",
+      "duration": 25.37
+    },
+    {
+      "template": "section",
+      "kicker": "متى",
+      "kicker_en": "When",
+      "title": "علامات تدلّك",
+      "title_en": "Signs that point to it",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "تحلّ المسألة نفسها مرارًا",
+        "وعدد المرات غير معروف",
+        "أو تريد حلًّا أقصر"
+      ],
+      "id": "mit-6100l-rec8-p02",
+      "reveal_at": "auto",
+      "narration": "متى تستخدمه؟ حين تلاحظ أنك تحلّ المسألة نفسها مرات كثيرة، وحين لا تعرف عدد التكرارات مسبقًا، وحين تريد حلًّا أقصر وأقرب إلى شكل المسألة. وأمثلة الجلسة معروفة: فيبوناتشي، وبرج هانوي، والمتتاليات، وجمع أو ضرب متتاليات. أما إن كان الحل التكراري أوضح، فلا حاجة إلى العودية.",
+      "duration": 29.27
+    },
+    {
+      "template": "section",
+      "kicker": "البنية",
+      "kicker_en": "The structure",
+      "title": "أساس وخطوة",
+      "title_en": "A base case and a step",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "حالة أساس تعرفها",
+        "وخطوة تصغّر المسألة",
+        "ولا بد أن تصل إلى الأساس"
+      ],
+      "id": "mit-6100l-rec8-p03",
+      "reveal_at": "auto",
+      "narration": "البرنامج العودي يقوم على جزءين: حالة أساس بسيطة تعرف حلّها بلا حساب، وحالة استدعائية تسأل كيف أقلّل المسألة في هذه الخطوة. والشرط الحاسم أن تصل إلى الحالة الأساسية دائمًا، وإلا حصلت على استدعاء ذاتي لا نهائي يستهلك الذاكرة حتى يتوقف البرنامج. ولاحظ أن كل حالة يجب أن تُرجع النوع نفسه.",
+      "duration": 32.52
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الجلسة",
+      "eyebrow_en": "Session summary",
+      "title": "قلّل حتى تعرف",
+      "title_en": "Reduce until you know",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "قلّل المسألة في كل نداء",
+        "وتأكد من الوصول للنهاية",
+        "وتتبّع الإطارات لتفهم"
+      ],
+      "id": "mit-6100l-rec8-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة الجلسة: الاستدعاء الذاتي مهارة تقليص. قلّل المسألة في كل نداء، وتأكد أن السلسلة تنتهي، وتتبّع الإطارات لترى من ينتظر من. وبهذه العادة الثلاثية يصير الحل العودي مقروءًا، ويصير الخطأ فيه واضحًا حين يحدث بدل أن يظهر كتوقف غامض.",
+      "duration": 25.37
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجلسة التطبيقية 9: البرمجة الكائنية والوراثة",
+      "title_en": "Recitation 9",
+      "title_px": 72,
+      "byline": "الصفحة التالية · الجلسة التطبيقية 9: البرمجة الكائنية والوراثة",
+      "url": "/book/mit-6100l/recitations/rec9/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-rec8-p05",
+      "reveal_at": "auto",
+      "narration": "في الجلسة القادمة ننتقل إلى الأصناف: كيف تعرّف نوعك، وكيف ترتّب الأصناف في تسلسل.",
+      "duration": 12.26
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/recitations--rec8.md",
+    "narration_source": "Written for this film from that page's own Arabic recap text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-17--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 17 slides (شرائح المحاضرة 17: الأصناف في بايثون)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 17 · slides (المحاضرة 17 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "لماذا نوع خاص",
+      "kicker_en": "Why a new type",
+      "title": "بيانات وعمليات معًا",
+      "title_en": "Data and operations together",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الكائن يحمل بياناته",
+        "ويحمل ما يُفعل به",
+        "وأنت من يقرّر الاثنين"
+      ],
+      "id": "mit-6100l-l17n-p01",
+      "reveal_at": "auto",
+      "narration": "حتى الآن استخدمنا أنواعًا جاهزة: أعدادًا ونصوصًا وقوائم. والبرمجة كائنية التوجه تتيح لك أن تعرّف نوعك: كائن يجمع بياناته مع العمليات التي تُجرى عليه. وأنت من يتخذ قرارات التصميم: أي بيانات تمثّل الشيء، وما العمليات التي يسمح بها لمن يستخدمه. وهذا هو الفرق بين أن تخزّن إحداثيين في صف، وأن تعرّف نوعًا للإحداثيات له عملياته.",
+      "duration": 35.78
+    },
+    {
+      "template": "section",
+      "kicker": "الصنف والنسخة",
+      "kicker_en": "Class and instance",
+      "title": "تعريف لا كائن",
+      "title_en": "A definition, not an object",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الصنف مخطط",
+        "والنسخة كائن ملموس",
+        "والتعريف لا ينشئ شيئًا بعد"
+      ],
+      "id": "mit-6100l-l17n-p02",
+      "reveal_at": "auto",
+      "narration": "الصنف تعريف لا كائن: تكتب الصنف، فلا يوجد بعد شيء ملموس، بل مخطط لما ستكون عليه النسخ. وحين تنشئ نسخة، تُحجز بياناتها في الذاكرة، وتُهيّأ قيمها الأولى بالدالة الخاصة التي تُنفَّذ عند الإنشاء. وتسمّى النسخ كائنات من ذلك الصنف، ولكل واحدة بياناتها المستقلة، وإن كانت كلها تشترك في الشكل نفسه.",
+      "duration": 32.52
+    },
+    {
+      "template": "section",
+      "kicker": "الطرائق والنقطة",
+      "kicker_en": "Methods and dot notation",
+      "title": "النقطة تصل إلى السمات",
+      "title_en": "The dot reaches the attributes",
+      "title_px": 90,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "بيانات الكائن ودواله",
+        "والطريقة دالة داخل الصنف",
+        "تعرف كائنها فلا يُمرَّر"
+      ],
+      "id": "mit-6100l-l17n-p03",
+      "reveal_at": "auto",
+      "narration": "النقطة تصل إلى شيئين: بيانات الكائن، ودواله التي تسمّى طرائق. والطريقة دالة معرّفة داخل الصنف، وتأخذ كائنها نفسه أول مدخل، فتعرف على أي نسخة تعمل، ولذلك لا تمرّرها عند النداء. والاسم الذي يعنيه الكائن داخل الصنف هو ما يجعل الطريقة تصل إلى بيانات تلك النسخة بعينها لا إلى غيرها.",
+      "duration": 31.87
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "أنت مصمّم النوع",
+      "title_en": "You design the type",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اختر البيانات التي تمثّل الشيء",
+        "واختر العمليات المسموحة",
+        "وأخفِ ما لا يلزم المستخدم"
+      ],
+      "id": "mit-6100l-l17n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: الصنف أداة تصميم، وأنت صاحب القرار فيها. تختار البيانات التي تمثّل الشيء، والعمليات التي يستطيع المستخدم إجراءها عليه، وما تُخفيه عنه. وكل قرار من هذه القرارات يظهر لاحقًا في سهولة استخدام نوعك أو صعوبته، ولهذا يقال إن تصميم الأنواع فنّ قبل أن يكون قاعدة.",
+      "duration": 29.92
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 18: المزيد من دوال الأصناف في بايثون",
+      "title_en": "Lecture 18: More Python Class Methods",
+      "title_px": 74,
+      "byline": "الصفحة التالية · المحاضرة 18: المزيد من دوال الأصناف في بايثون",
+      "url": "/book/mit-6100l/lecture-18/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l17n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نضيف إلى أصنافنا ما يجعلها تتصرّف كالأنواع الجاهزة: عمليات حسابية وطباعة ومقارنة.",
+      "duration": 13.13
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-17--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

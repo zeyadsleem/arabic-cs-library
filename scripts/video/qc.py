@@ -2100,6 +2100,22 @@ BIDI_AR_NUMBER_FULLSTOP = re.compile(r"[\u0660-\u0669]\s*\.\s*[\u0660-\u0669]")
 # the word: strip the waw and ask whether what remains is one of the verb stems that
 # carry the waw as a radical. A word that is not one of those is a conjunction, and
 # "ومتعددة القيم" is still caught while "وقعت جريمة" is not.
+# Words that stand on their own after a conjunction waw. The list is not a
+# dictionary and does not try to be: it holds the shapes that actually appear at
+# the head of a narration, and anything missing falls through to the stem test,
+# which errs toward accepting a genuine verb. Add to it when a new shape is found
+# rather than widening the stem list, because widening that one lets real
+# conjunctions through - which is the defect this exists to close.
+WAW_STANDALONE = {
+    "\u0647\u0646\u0627\u0643", "\u0647\u0646\u0627\u0644\u0643", "\u0647\u0646\u0627", "\u0647\u0630\u0627",
+    "\u0647\u0630\u0647", "\u0647\u0630\u0627\u0646", "\u0647\u0624\u0644\u0627\u0621", "\u0644\u0647\u0630\u0627",
+    "\u0630\u0644\u0643", "\u062a\u0644\u0643", "\u0627\u0644\u0630\u064a", "\u0627\u0644\u062a\u064a",
+    "\u0627\u0644\u0630\u064a\u0646", "\u0645\u0627", "\u0645\u0646", "\u0641\u064a", "\u0639\u0644\u0649",
+    "\u0639\u0646", "\u0623\u0646", "\u0625\u0646", "\u0623\u0648", "\u0644\u0643\u0646", "\u0644\u0623\u0646",
+    "\u0644\u0645\u0627\u0630\u0627", "\u062d\u064a\u0646", "\u0642\u0628\u0644", "\u0628\u0639\u062f",
+    "\u0645\u0639", "\u0639\u0646\u062f", "\u0643\u0644", "\u0628\u0639\u0636", "\u063a\u064a\u0631",
+}
+
 WAW_VERB_STEMS = {
     "\u0642\u0639",   # وقع
     "\u0635\u0644",   # وصل
@@ -2133,6 +2149,17 @@ def opens_on_clitic_waw(narration):
     rest = re.sub(r"[\u064b-\u0652\u0670]", "", text[1:]).lstrip()
     if len(rest) < 2:
         return False
+    # A two-letter stem test alone is not enough: "وهناك" reads as وَ + "هناك" (there),
+    # but "هن" is also the stem of وهن, so the commonest conjunction shape of all
+    # passed the gate. The author of the mit-6100l book found that by hand on
+    # 19 Dec, after the gate had passed 52 scenes of the same shape. So the test
+    # now asks the narrower question first: is the rest of the word something that
+    # stands on its own? If it is, the waw is the conjunction, whatever the first
+    # two letters spell. The stem list then covers the genuine assimilated verbs
+    # (وَلَد، وَجَد، وَهَن) that no reader would call a conjunction.
+    word = re.split(r"[\s\u060c\u061b\u061f.,:!?()\[\]]", rest, maxsplit=1)[0]
+    if word in WAW_STANDALONE:
+        return True
     return rest[:2] not in WAW_VERB_STEMS
 
 BIDI_WAW_LATIN = re.compile(r"^\s*\u0648\s+[A-Za-z0-9]")

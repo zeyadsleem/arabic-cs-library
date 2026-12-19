@@ -1,106 +1,106 @@
 {
-  "id": "hello-algo/chapter_introduction--index",
-  "book": "hello-algo",
-  "title": "Encounter with Algorithms (لقاء مع الخوارزميات)",
-  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
-  "head_right": "Encounter with Algorithms (لقاء مع الخوارزميات)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ "id": "hello-algo/chapter_introduction--index",
+ "book": "hello-algo",
+ "title": "Encounter with Algorithms (لقاء مع الخوارزميات)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Encounter with Algorithms (لقاء مع الخوارزميات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_introduction--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-introduction--index-p01",
+   "kicker": "من الحياة اليومية",
+   "kicker_en": "From daily life",
+   "title": "الخوارزميات حولك",
+   "title_en": "Algorithms around you",
+   "items": [
+    "الكلمة تستدعي الرياضيات، والواقع أبسط",
+    "ترتيب بطاقات، بحث في قاموس، باقي دكّان",
+    "تعلّمنا كثيرًا منها دون أن نسمّيه"
+   ],
+   "narration": "حين نسمع كلمة خوارزمية يذهب الذهن إلى الرياضيات، لكن كثيرًا من الخوارزميات لا تحتاج رياضيات معقّدة، بل تعتمد على منطق بسيط يظهر في حياتنا اليومية: ترتيب بطاقات اللعب، والبحث عن كلمة في قاموس، وإرجاع الباقي في دكّان. وقد تعلّمنا خوارزميات كثيرة دون أن نسمّيها، ونستعملها في مسائل صغيرة وكبيرة.",
+   "duration": 30.6,
+   "reveal_at": "auto"
   },
-  "fps": 30,
-  "size": [
-    1920,
-    1080
-  ],
-  "poster": {
-    "scene": 0,
-    "at": 1.6
+  {
+   "template": "section",
+   "id": "hello-algo-introduction--index-p02",
+   "kicker": "تعريفان",
+   "kicker_en": "Two definitions",
+   "title": "الخوارزمية وبنية البيانات",
+   "title_en": "Algorithm and data structure",
+   "items": [
+    "الخوارزمية خطوات تحلّ مسألة في زمن محدود",
+    "بنية البيانات تنظيم البيانات وتخزينها",
+    "والعلاقة بينهما وثيقة"
+   ],
+   "narration": "الخوارزمية مجموعة تعليمات أو خطوات تشغيلية تحلّ مسألة محدّدة في زمن محدود، وبنية البيانات طريقة لتنظيم البيانات وتخزينها في الحاسوب. والعلاقة بينهما وثيقة: بنية البيانات أساس الخوارزمية، والخوارزمية تبعث الحياة في بنية البيانات. فالبيانات المنظّمة وحدها لا تحلّ شيئًا، والخطوات وحدها لا تجد ما تعمل عليه.",
+   "duration": 28.8,
+   "reveal_at": "auto"
   },
-  "provenance": {
-    "page": "content/hello-algo/chapter_introduction--index.md",
-    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  {
+   "template": "section",
+   "id": "hello-algo-introduction--index-p03",
+   "kicker": "المكعّبات",
+   "kicker_en": "The building blocks",
+   "title": "تشبيه مكعّبات البناء",
+   "title_en": "The building blocks",
+   "items": [
+    "المكعّبات هي البيانات",
+    "طريقة تشكيلها وربطها هي بنية البيانات",
+    "وخطوات تجميعها هي الخوارزمية"
+   ],
+   "narration": "يمكن تشبيه الاثنين بتجميع مكعّبات البناء. فالمكعّبات هي البيانات، وطريقة تشكيلها وربطها هي بنية البيانات، وخطوات تجميعها هي الخوارزمية، والنموذج المجمّع هو المخرج. وبهذا التشبيه يصير واضحًا أن البنية هي الشكل الذي ترتّب به القطع، وأن الخوارزمية هي ما تفعله بها حتى تصير نموذجًا.",
+   "duration": 27.5,
+   "reveal_at": "auto"
   },
-  "version": 1,
-  "scenes": [
-    {
-      "template": "section",
-      "id": "hello-algo-introduction--index-p01",
-      "kicker": "من الحياة اليومية",
-      "kicker_en": "From daily life",
-      "title": "الخوارزميات حولك",
-      "title_en": "Algorithms around you",
-      "items": [
-        "الكلمة تستدعي الرياضيات، والواقع أبسط",
-        "ترتيب بطاقات، بحث في قاموس، باقي دكّان",
-        "تعلّمنا كثيرًا منها دون أن نسمّيه"
-      ],
-      "narration": "حين نسمع كلمة خوارزمية يذهب الذهن إلى الرياضيات، لكن كثيرًا من الخوارزميات لا تحتاج رياضيات معقّدة، بل تعتمد على منطق بسيط يظهر في حياتنا اليومية: ترتيب بطاقات اللعب، والبحث عن كلمة في قاموس، وإرجاع الباقي في دكّان. وقد تعلّمنا خوارزميات كثيرة دون أن نسمّيها، ونستعملها في مسائل صغيرة وكبيرة.",
-      "duration": 30.6,
-      "reveal_at": "auto"
-    },
-    {
-      "template": "section",
-      "id": "hello-algo-introduction--index-p02",
-      "kicker": "تعريفان",
-      "kicker_en": "Two definitions",
-      "title": "الخوارزمية وبنية البيانات",
-      "title_en": "Algorithm and data structure",
-      "items": [
-        "الخوارزمية خطوات تحلّ مسألة في زمن محدود",
-        "بنية البيانات تنظيم البيانات وتخزينها",
-        "والعلاقة بينهما وثيقة"
-      ],
-      "narration": "الخوارزمية مجموعة تعليمات أو خطوات تشغيلية تحلّ مسألة محدّدة في زمن محدود، وبنية البيانات طريقة لتنظيم البيانات وتخزينها في الحاسوب. والعلاقة بينهما وثيقة: بنية البيانات أساس الخوارزمية، والخوارزمية تبعث الحياة في بنية البيانات. فالبيانات المنظّمة وحدها لا تحلّ شيئًا، والخطوات وحدها لا تجد ما تعمل عليه.",
-      "duration": 28.8,
-      "reveal_at": "auto"
-    },
-    {
-      "template": "section",
-      "id": "hello-algo-introduction--index-p03",
-      "kicker": "المكعّبات",
-      "kicker_en": "The building blocks",
-      "title": "تشبيه مكعّبات البناء",
-      "title_en": "The building blocks",
-      "items": [
-        "المكعّبات هي البيانات",
-        "طريقة تشكيلها وربطها هي بنية البيانات",
-        "وخطوات تجميعها هي الخوارزمية"
-      ],
-      "narration": "يمكن تشبيه الاثنين بتجميع مكعّبات البناء. فالمكعّبات هي البيانات، وطريقة تشكيلها وربطها هي بنية البيانات، وخطوات تجميعها هي الخوارزمية، والنموذج المجمّع هو المخرج. وبهذا التشبيه يصير واضحًا أن البنية هي الشكل الذي ترتّب به القطع، وأن الخوارزمية هي ما تفعله بها حتى تصير نموذجًا.",
-      "duration": 27.5,
-      "reveal_at": "auto"
-    },
-    {
-      "template": "section",
-      "id": "hello-algo-introduction--index-p04",
-      "kicker": "ما ينتظرك",
-      "kicker_en": "What waits for you",
-      "title": "ماذا يغطّي الفصل",
-      "title_en": "What this chapter covers",
-      "items": [
-        "الخوارزميات في كل مكان",
-        "ما هي الخوارزمية بدقة",
-        "ولماذا تُدرَس البنى مع الخوارزميات"
-      ],
-      "narration": "يبدأ هذا الفصل من أمثلة الحياة اليومية ليُظهر أن الخوارزميات ليست معرفة بعيدة، ومنها البحث في القاموس الذي يقوم على مبدأ البحث الثنائي. ثم يعطي التعريف الدقيق للخوارزمية وبنية البيانات والحدّ بينهما، وينتهي بسؤال لماذا لا تُدرَس الخوارزميات بمعزل عن بنى البيانات.",
-      "duration": 26.2,
-      "reveal_at": "auto"
-    },
-    {
-      "template": "closing",
-      "id": "hello-algo-introduction--index-p05",
-      "eyebrow": "التالي",
-      "eyebrow_en": "Next",
-      "title": "الخوارزميات في كل مكان",
-      "title_en": "Algorithms Are Everywhere",
-      "title_px": 88,
-      "byline": "الفيديو الثالث · الخوارزميات في كل مكان",
-      "url": "/book/hello-algo/chapter_introduction/algorithms_are_everywhere/",
-      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-      "narration": "في الصفحة التالية نبدأ بأمثلة من الحياة اليومية: الخوارزميات في كل مكان.",
-      "reveal_at": "auto",
-      "duration": 14
-    }
-  ]
+  {
+   "template": "section",
+   "id": "hello-algo-introduction--index-p04",
+   "kicker": "ما ينتظرك",
+   "kicker_en": "What waits for you",
+   "title": "ماذا يغطّي الفصل",
+   "title_en": "What this chapter covers",
+   "items": [
+    "الخوارزميات في كل مكان",
+    "ما هي الخوارزمية بدقة",
+    "ولماذا تُدرَس البنى مع الخوارزميات"
+   ],
+   "narration": "يبدأ هذا الفصل من أمثلة الحياة اليومية ليُظهر أن الخوارزميات ليست معرفة بعيدة، ومنها البحث في القاموس الذي يقوم على مبدأ البحث الثنائي. ثم يعطي التعريف الدقيق للخوارزمية وبنية البيانات والحدّ بينهما، وينتهي بسؤال لماذا لا تُدرَس الخوارزميات بمعزل عن بنى البيانات.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-introduction--index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الخوارزميات في كل مكان",
+   "title_en": "Algorithms Are Everywhere",
+   "title_px": 88,
+   "byline": "الفصل الأول · الخوارزميات في كل مكان",
+   "url": "/book/hello-algo/chapter_introduction/algorithms_are_everywhere/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ بأمثلة من الحياة اليومية: الخوارزميات في كل مكان.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
 }

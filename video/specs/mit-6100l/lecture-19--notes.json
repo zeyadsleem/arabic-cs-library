@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-19--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 19 slides (شرائح المحاضرة 19: الوراثة)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 19 · slides (المحاضرة 19 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "الجلب والتعيين",
+      "kicker_en": "Getters and setters",
+      "title": "الوصول عبر الطرائق",
+      "title_en": "Reach data through methods",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "دالة تُرجع القيمة",
+        "ودالة تضبطها",
+        "فيبقى الداخل مخفيًا"
+      ],
+      "id": "mit-6100l-l19n-p01",
+      "reveal_at": "auto",
+      "narration": "الطريقة الأفضل أن تصل إلى بيانات الكائن عبر دوال: دالة تجلب القيمة، ودالة تضبطها. فيبقى التمثيل الداخلي مخفيًا، ويستطيع منفّذ الصنف أن يغيّره دون أن ينكسر شيء عند المستخدم. وبايثون ليست متقنة في إخفاء المعلومات، لكن الأسلوب نفسه يبقى صحيحًا: حين يمرّ الوصول من الطرائق، صار لك مكان واحد تتحكم فيه.",
+      "duration": 33.17
+    },
+    {
+      "template": "section",
+      "kicker": "الوراثة",
+      "kicker_en": "Inheritance",
+      "title": "ابن يرث ويزيد",
+      "title_en": "A child inherits and extends",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "صنف أب فيه المشترك",
+        "وصنف ابن يزيد أو يتجاوز",
+        "فلا تكتب المشترك مرتين"
+      ],
+      "id": "mit-6100l-l19n-p02",
+      "reveal_at": "auto",
+      "narration": "الوراثة ترتّب الأصناف في تسلسل: صنف أب يحمل ما تشترك فيه المجموعة، وأصناف أبناء ترث صفاته وتزيد عليها أو تتجاوز بعضها. فإذا كان عندك أصناف حيوانات أو أشخاص أو طلبة، فالمشترك يُكتب مرة واحدة في الأب، والخاص يُكتب في الابن. وبهذا تختفي الشيفرة المكررة، ويصير التعديل في موضع واحد.",
+      "duration": 31.87
+    },
+    {
+      "template": "section",
+      "kicker": "من يُنادى",
+      "kicker_en": "Which one runs",
+      "title": "التجاوز والبحث صعودًا",
+      "title_en": "Override and look upward",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الابن يتجاوز طريقة الأب",
+        "وإن لم يجدها صعد إليها",
+        "والمتغيّر المشترك بين الجميع"
+      ],
+      "id": "mit-6100l-l19n-p03",
+      "reveal_at": "auto",
+      "narration": "حين تنادي طريقة على كائن، يبحث البرنامج عنها في صنفه أولًا، فإن لم يجدها صعد إلى صنف الأب، وهكذا. ولهذا يستطيع الابن أن يتجاوز طريقة الأب بغيرها، ويبقى النداء واحدًا في الشيفرة. وهناك أيضًا ما يشترك بين كل النسخ: متغيّر صنف واحد يقرأه الجميع، وتغييره من أي نسخة يظهر عند الكل.",
+      "duration": 33.17
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "تسلسل بدل تكرار",
+      "title_en": "A hierarchy instead of repetition",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المشترك في الأب",
+        "والخاص في الابن",
+        "والتجاوز عند الحاجة"
+      ],
+      "id": "mit-6100l-l19n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: الوراثة أداة لإزالة التكرار، لا غاية في نفسها. ضع المشترك في صنف أب، والخاص في الأبناء، وتجاوز ما يجب أن يختلف. وأضف إليها الوصول عبر الطرائق، فيبقى الداخل مخفيًا وقابلًا للتغيير. ومع هذا، فالتسلسل الطويل قد يعقّد الفهم، فاجعله بقدر ما تحتاجه المسألة.",
+      "duration": 29.27
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
+      "title_en": "Lecture 20: Fitness Tracker Object-Oriented Programming Example",
+      "title_px": 56,
+      "byline": "الصفحة التالية · المحاضرة 20: مثال البرمجة كائنية التوجه: متتبّع اللياقة",
+      "url": "/book/mit-6100l/lecture-20/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l19n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نجمع كل هذا في مثال واحد: متتبّع لياقة بأصنافه ووراثته.",
+      "duration": 11.38
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-19--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

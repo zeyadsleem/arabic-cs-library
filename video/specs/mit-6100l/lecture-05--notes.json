@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-05--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 5 slides (شرائح المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 5 · slides (المحاضرة 5 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "الكسور في الآلة",
+      "kicker_en": "Fractions in the machine",
+      "title": "مجموعة منتهية من البتات",
+      "title_en": "A finite set of bits",
+      "title_px": 90,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "كل عدد مجموع قوى للاثنين",
+        "وبعض الكسور لا تُكتب بهذه الصورة",
+        "فما يُخزَّن تقريب لا قيمة"
+      ],
+      "id": "mit-6100l-l05n-p01",
+      "reveal_at": "auto",
+      "narration": "لاحظنا في المحاضرة الماضية أن الأعداد تُبنى من قوى الاثنين. وهذا يعمل مع الكسور أيضًا، برفع الاثنين إلى أسّ سالب، لكن ليس مع كل كسر. فمجموعة منتهية من البتات لا تغطي مجموعة غير منتهية من القيم، فيُخزَّن أقرب تقريب، لا القيمة نفسها. ومن هنا تأتي النتائج المذهلة: مجموع بسيط لا يساوي ما تتوقعه.",
+      "duration": 34.47
+    },
+    {
+      "template": "section",
+      "kicker": "الخطأ يتراكم",
+      "kicker_en": "Error accumulates",
+      "title": "احذر المقارنة",
+      "title_en": "Be careful comparing",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "خطأ صغير في كل عملية",
+        "وكثير من العمليات يكبّره",
+        "فلا تساوِ بين عددين عشريين"
+      ],
+      "id": "mit-6100l-l05n-p02",
+      "reveal_at": "auto",
+      "narration": "العمليات على الأعداد العشرية تُدخل خطأً صغيرًا جدًا في كل مرة، والخطأ الصغير يتضخم إذا تكرّرت العملية مرات كثيرة. ولهذا لا يصح أن تسأل: هل هذا العدد العشري يساوي ذاك تمامًا؟ الجواب قد يكون لا، وأنت متأكد أنهما متساويان حسابيًا. والدرس العملي: قارن بفارق صغير تقبله، ولا تختبر التساوي التام.",
+      "duration": 32.52
+    },
+    {
+      "template": "section",
+      "kicker": "خوارزمية التقريب",
+      "kicker_en": "Approximation",
+      "title": "قريب كفاية",
+      "title_en": "Close enough",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "زيادة صغيرة كل دورة",
+        "وتوقّف عند القرب الكافي",
+        "وشرط ثانٍ إن تجاوزت الهدف"
+      ],
+      "id": "mit-6100l-l05n-p03",
+      "reveal_at": "auto",
+      "narration": "طريقة التقريب تشبه التخمين والتحقق بفارقين: نزيد بمقدار صغير بدل أن نعدّ واحدًا واحدًا، ونتوقف حين نقترب بما يكفي، لأن الدقة التامة غير ممكنة. والفارق الصغير الذي نرضاه يسمّى إبسيلون، وهو الذي يحدّد دقة الحل. والخطر أن تتجاوز الزيادة الهدف دون أن تلاحظ، فتحتاج شرط توقف ثانيًا يمسك هذه الحالة.",
+      "duration": 32.52
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "ثلاثة دروس تبقى",
+      "title_en": "Three lessons to keep",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "التخزين تقريب لا حقيقة",
+        "وشرط التوقف يحتاج احتياطًا",
+        "والمقارنة بفارق لا بتساوٍ"
+      ],
+      "id": "mit-6100l-l05n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة ثلاثة دروس: الأعداد العشرية لا تُمثَّل بدقة تامة في الذاكرة، فتعامل معها كتقريب دائم. وشرط التوقف القائم على القرب الكافي يحتاج احتياطًا، فقد تتجاوزه الزيادة في دورة واحدة. ولا تستخدم اختبار التساوي التام في شرط توقف أبدًا، واختبر شيفرتك على قيم صغيرة وكبيرة قبل أن تثق بها.",
+      "duration": 31.87
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 6: البحث بالتنصيف",
+      "title_en": "Lecture 6: Bisection search",
+      "title_px": 88,
+      "byline": "الصفحة التالية · المحاضرة 6: البحث بالتنصيف",
+      "url": "/book/mit-6100l/lecture-06/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l05n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نستبدل الزيادة الصغيرة بطريقة أسرع بكثير: البحث بالتنصيف.",
+      "duration": 9.63
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-05--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

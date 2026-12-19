@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-23--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 23 slides (شرائح المحاضرة 23: أمثلة على أصناف التعقيد)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 23 · slides (المحاضرة 23 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "الأصناف",
+      "kicker_en": "The classes",
+      "title": "سلّم النمو",
+      "title_en": "The ladder of growth",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "ثابت ثم لوغاريتمي",
+        "ثم خطي فتربيعي",
+        "والأُسّي في الأسفل"
+      ],
+      "id": "mit-6100l-l23n-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة كلها أمثلة على أصناف النمو. الثابت لا يتغير مع حجم المدخل، واللوغاريتمي ينمو ببطء شديد، والخطي ينمو بنسبة واحدة مع المدخل، والتربيعي يتضاعف أربع مرات كلما تضاعف المدخل، والأُسّي ينفجر. والسلّم نفسه هو الذي يجعلك تعرف أن تحسين رتبة خوارزمية أفضل من تحسين تفاصيل تنفيذها.",
+      "duration": 29.92
+    },
+    {
+      "template": "section",
+      "kicker": "من أين تأتي",
+      "kicker_en": "Where it comes from",
+      "title": "اقرأ الشيفرة بحثًا عن التكرار",
+      "title_en": "Read the code for repetition",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "حلقة بدلالة المدخل",
+        "أو حلقتان متداخلتان",
+        "أو عمق استدعاء ذاتي"
+      ],
+      "id": "mit-6100l-l23n-p02",
+      "reveal_at": "auto",
+      "narration": "تعرف الصنف بالنظر إلى ما يتكرر: هل توجد حلقة بعدد دورات يعتمد على المدخل؟ هل هناك حلقة داخل حلقة؟ إلى أي عمق تصل الاستدعاءات الذاتية؟ وهل تستخدم دالة مدمجة تعمل بدلالة حجم المدخل؟ وانتبه إلى ما هو المدخل أصلًا: الحرف الذي تسمّي به المتغير لا يحدّده، بل ما يعتمد عليه عدد الدورات.",
+      "duration": 33.82
+    },
+    {
+      "template": "section",
+      "kicker": "البحث",
+      "kicker_en": "Searching",
+      "title": "الترتيب قبل البحث",
+      "title_en": "Sort before you search",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "بحث خطي في غير المرتّب",
+        "وبحث بالتنصيف في المرتّب",
+        "والتكلفة تُحسب على كل الاستخدام"
+      ],
+      "id": "mit-6100l-l23n-p03",
+      "reveal_at": "auto",
+      "narration": "مثال البحث يجمع كل ما سبق: في قائمة غير مرتّبة لا مفر من بحث خطي يمرّ على العناصر، وفي قائمة مرتّبة ينفع البحث بالتنصيف في خطوات لوغاريتمية. والسؤال العملي: هل ترتّب مرة ثم تبحث مرات كثيرة، أم تبحث خطيًّا كل مرة؟ والحساب يكون على مجموع العمل كله، لا على عملية واحدة، وهذا ما يسمّى التكلفة المطفَّرة.",
+      "duration": 36.43
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "تنفيذان رتبتان",
+      "title_en": "Two implementations, two orders",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الفكرة نفسها رتبتان",
+        "حسب ما يتكرر فعلًا",
+        "والرتبة الأقل أفضل"
+      ],
+      "id": "mit-6100l-l23n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: الفكرة الواحدة قد تُنفَّذ برتبتين مختلفتين، كما رأيت في تنفيذَي البحث بالتنصيف، أحدهما ينسخ أجزاء من القائمة في كل خطوة فيدفع ثمنًا أكبر. والرتبة الأقل أفضل، لكنها ليست كل شيء: اقرأ الشيفرة، وحدّد مدخلها، ثم احسب ما يتكرر فيها فعلًا.",
+      "duration": 27.32
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 24: خوارزميات الترتيب",
+      "title_en": "Lecture 24: Sorting Algorithms",
+      "title_px": 88,
+      "byline": "الصفحة التالية · المحاضرة 24: خوارزميات الترتيب",
+      "url": "/book/mit-6100l/lecture-24/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l23n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نطبّق هذا السلّم على خوارزميات الترتيب، من الساذجة إلى الفعّالة.",
+      "duration": 11.38
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-23--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

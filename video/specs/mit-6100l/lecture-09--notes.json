@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-09--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 9 slides (شرائح المحاضرة 9: الدوال المجهولة والصفوف والقوائم)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 9 · slides (المحاضرة 9 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "الدوال المجهولة",
+      "kicker_en": "Anonymous functions",
+      "title": "دالة بلا اسم",
+      "title_en": "A function without a name",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "جسمها في سطر واحد",
+        "تُكتب حيث تُستخدم",
+        "وتُمرَّر كأي قيمة"
+      ],
+      "id": "mit-6100l-l09n-p01",
+      "reveal_at": "auto",
+      "narration": "تفتح المحاضرة بنوع من الدوال بلا اسم: تُكتب في سطر واحد، في الموضع الذي ستُستخدم فيه، ولا تحتاج تعريفًا منفصلًا ولا اسمًا تُنادى به. وهذا مفيد حين تحتاج دالة بسيطة مرة واحدة، أو حين تريد أن تمرّر سلوكًا إلى دالة أخرى. والقاعدة التي بُنيت عليها هي أن الدوال كائنات، فهي تُكتب وتُمرَّر كأي قيمة أخرى.",
+      "duration": 35.78
+    },
+    {
+      "template": "section",
+      "kicker": "الصفوف",
+      "kicker_en": "Tuples",
+      "title": "تسلسل لا يتغيّر",
+      "title_en": "A sequence that cannot change",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "فهرسة وتقطيع كالنص",
+        "لكن لا تعديل في مكانه",
+        "وتصلح لسجل ثابت"
+      ],
+      "id": "mit-6100l-l09n-p02",
+      "reveal_at": "auto",
+      "narration": "الصف تسلسل مرتّب من القيم، له فهرسة وتقطيع ومرور كما للنص، لكنه غير قابل للتغيير: لا تضيف إليه ولا تعدّل عنصرًا في مكانه. ويصلح حين تكون البيانات ثابتة، كزوج من إحداثيين أو رقم صفحة مع رقم سطر. وله فائدة عملية لطيفة: إرجاع صف واحد من دالة يعطيك قيمًا متعددة دفعة واحدة، وبها تُبدّل قيمتي متغيّرين دون متغيّر مؤقت.",
+      "duration": 37.73
+    },
+    {
+      "template": "section",
+      "kicker": "القوائم",
+      "kicker_en": "Lists",
+      "title": "تسلسل يقبل التغيير",
+      "title_en": "A sequence you can change",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "نفس الفهرسة والتقطيع",
+        "ويمكن تعديل عنصر",
+        "وتنمو بحسب الحاجة"
+      ],
+      "id": "mit-6100l-l09n-p03",
+      "reveal_at": "auto",
+      "narration": "القائمة قريبة الشبه بالصف والنص في الفهرسة والتقطيع والمرور، لكنها تقبل التغيير: تعدّل عنصرًا عند فهرسه، وتضيف عناصر، فتنمو بحسب الحاجة. ولهذا تصلح للبيانات التي تتغير، كقائمة أفلام شاهدتها أو ترتيب أغانٍ يتغير يوميًا. والفرق بين النوعين ليس تفصيلًا صغيرًا، بل هو موضوع المحاضرة القادمة كلها.",
+      "duration": 29.92
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "ثلاثة أنواع تدخل صندوقك",
+      "title_en": "Three types for the toolbox",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "دالة قصيرة بلا اسم",
+        "وصف ثابت لا يتغيّر",
+        "وقائمة تقبل النمو والتعديل"
+      ],
+      "id": "mit-6100l-l09n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: دالة قصيرة بلا اسم تُكتب في سطر وتُمرَّر كقيمة، وصف ثابت يُفهرس ويُقطَّع ولا يُعدَّل، وقائمة تفعل ما يفعل النص في القراءة وتزيد عليه التعديل والنمو. والثلاثة تتفق في الفهرسة والتقطيع والمرور على العناصر، وهذا الاتفاق هو ما سيجعل دوالك التكرارية تعمل على أي منها.",
+      "duration": 30.57
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 10: القوائم وقابلية التغيير",
+      "title_en": "Mutability",
+      "title_px": 84,
+      "byline": "الصفحة التالية · المحاضرة 10: القوائم وقابلية التغيير",
+      "url": "/book/mit-6100l/lecture-10/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l09n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نفتح ملف قابلية التغيير: ماذا يحدث فعلًا حين نعدّل قائمة في مكانها.",
+      "duration": 13.13
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-09--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

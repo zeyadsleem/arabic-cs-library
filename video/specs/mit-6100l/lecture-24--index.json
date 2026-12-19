@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-24--index",
+  "book": "mit-6100l",
+  "title": "Lecture 24 (المحاضرة 24: خوارزميات الترتيب)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 24 of 26 (المحاضرة 24 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "المحاضرة 24 · الموضوعات",
+      "kicker_en": "Lecture 24 · topics",
+      "title": "أربع طرق للترتيب",
+      "title_en": "Four ways to sort",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "العشوائي والفقاعي",
+        "والاختيار",
+        "والدمج في المقدمة"
+      ],
+      "id": "mit-6100l-l24i-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الرابعة والعشرون عن الترتيب، وفيها أربع خوارزميات تصعد بك من الأسوأ إلى الأفضل: ترتيب عشوائي لا سقف لزمنه، وترتيب فقاعي يقارن الجيران ويبدّل، وترتيب بالاختيار يبحث عن الأصغر ويضعه في مكانه، ثم ترتيب بالدمج يقسم القائمة ويجمعها مرتّبة. والغرض أن ترى الفرق بين خوارزميات تفعل الشيء نفسه بأسعار مختلفة.",
+      "duration": 32.52
+    },
+    {
+      "template": "section",
+      "kicker": "لماذا يهم",
+      "kicker_en": "Why it matters",
+      "title": "ثمن يُدفع مرة",
+      "title_en": "A cost paid once",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الترتيب شرط البحث السريع",
+        "والبحث يتكرر كثيرًا",
+        "فالترتيب استثمار"
+      ],
+      "id": "mit-6100l-l24i-p02",
+      "reveal_at": "auto",
+      "narration": "قيمة الترتيب تأتي من أنه يفتح باب البحث السريع: قائمة مرتّبة تُبحث بالتنصيف في خطوات قليلة، وقائمة غير مرتّبة لا تُبحث إلا بالمرور عليها كلها. فإن كنت ستبحث مرات كثيرة، فالترتيب ثمن صغير يُدفع مرة واحدة، ثم تصير كل عملية بحث رخيصة. وهذه المقايضة بين ثمن مرة وثمن متكرر تتكرر في البرمجة كلها.",
+      "duration": 34.47
+    },
+    {
+      "template": "section",
+      "kicker": "الخلاصة التقنية",
+      "kicker_en": "The technical point",
+      "title": "سقف الخطي اللوغاريتمي",
+      "title_en": "The linearithmic ceiling",
+      "title_px": 90,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "التربيعي يبطؤ سريعًا",
+        "والدمج يصل إلى الخطي اللوغاريتمي",
+        "وهو أسرع ترتيب بالمقارنة"
+      ],
+      "id": "mit-6100l-l24i-p03",
+      "reveal_at": "auto",
+      "narration": "الخوارزميات الثلاث الأولى تربيعية أو أسوأ، وزمنها يتضاعف أربع مرات كلما تضاعف المدخل، وهذا يظهر بسرعة على القوائم الكبيرة. والترتيب بالدمج يصل إلى رتبة خطية لوغاريتمية، وهي أسرع ما يمكن أن يبلغه ترتيب يعتمد على المقارنة. وبها يُقاس كل ما يأتي بعدها من خوارزميات الترتيب.",
+      "duration": 29.27
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "اختر الخوارزمية أولًا",
+      "title_en": "Choose the algorithm first",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الرتبة أهم من التفاصيل",
+        "والقسمة والغلبة تفوز",
+        "والقراءة المصاحبة في الفصل الثاني عشر"
+      ],
+      "id": "mit-6100l-l24i-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: حين تختار خوارزمية، فأنت تختار رتبتها، والفرق بين التربيعي والخطي اللوغاريتمي أكبر من أي تحسين في التفاصيل. وطريقة القسمة والغلبة التي رأيتها هنا ستعود في مسائل أخرى كثيرة. والقراءة المصاحبة للفصل الثاني عشر من كتاب المقرر تعمّق هذه الخوارزميات.",
+      "duration": 26.67
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 25: الرسم البياني",
+      "title_en": "Lecture 25: Plotting",
+      "title_px": 92,
+      "byline": "الصفحة التالية · المحاضرة 25: الرسم البياني",
+      "url": "/book/mit-6100l/lecture-25/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l24i-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة ننتقل من ترتيب البيانات إلى عرضها: كيف نرسمها لنفهمها.",
+      "duration": 10.51
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-24--index.md",
+    "narration_source": "Written for this film from that page's own Arabic text (its topics and readings) and the lecture's own deck; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

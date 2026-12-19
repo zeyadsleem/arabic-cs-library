@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-24--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 24 slides (شرائح المحاضرة 24: خوارزميات الترتيب)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 24 · slides (المحاضرة 24 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "من البحث إلى الترتيب",
+      "kicker_en": "From searching to sorting",
+      "title": "الثمن المدفوع مرة واحدة",
+      "title_en": "A price paid once",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "البحث السريع يحتاج قائمة مرتّبة",
+        "فالترتيب ثمنه مرة",
+        "والبحث الرخيص يتكرر"
+      ],
+      "id": "mit-6100l-l24n-p01",
+      "reveal_at": "auto",
+      "narration": "تبدأ المحاضرة من حيث انتهت السابقة: البحث بالتنصيف سريع، لكنه يحتاج قائمة مرتّبة، فمن يرتّب؟ والترتيب ثمن يُدفع مرة واحدة، ثم تصير كل عمليات البحث رخيصة، وهذا ما يسمّى التكلفة المطفَّرة. والسؤال الذي تطرحه المحاضرة: كم يكلّف الترتيب نفسه، وهل يمكن أن يكون أرخص من التربيعي.",
+      "duration": 29.92
+    },
+    {
+      "template": "section",
+      "kicker": "الطرق الساذجة",
+      "kicker_en": "The naive ways",
+      "title": "من العشوائي إلى التربيعي",
+      "title_en": "From random to quadratic",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الترتيب العشوائي بلا سقف",
+        "والفقاعي يقارن وتبدّل",
+        "والاختيار يبحث عن الأصغر"
+      ],
+      "id": "mit-6100l-l24n-p02",
+      "reveal_at": "auto",
+      "narration": "تبدأ الطرق من الأسوأ: ترتيب عشوائي يخلط العناصر ويسأل هل رتّبت نفسها، فلا سقف لزمنه أصلًا. ثم الترتيب الفقاعي: يقارن الجيران ويبدّل، فتصعد القيم الكبرى إلى النهاية، وزمنه تربيعي. ثم الترتيب بالاختيار: يبحث عن الأصغر ويضعه في مكانه، وزمنه تربيعي أيضًا، لكنه يضمن أن أول عناصر القائمة صارت مرتّبة بعد كل دورة.",
+      "duration": 33.82
+    },
+    {
+      "template": "section",
+      "kicker": "الترتيب بالدمج",
+      "kicker_en": "Merge sort",
+      "title": "اقسم ثم ادمج",
+      "title_en": "Divide, then merge",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اقسم القائمة نصفين",
+        "رتّب كل نصف عوديًّا",
+        "وادمج نصفيْن مرتّبيْن في خطوة خطية"
+      ],
+      "id": "mit-6100l-l24n-p03",
+      "reveal_at": "auto",
+      "narration": "الحل الأسرع هو القسمة والغلبة: اقسم القائمة نصفين، ورتّب كل نصف بالاستدعاء الذاتي حتى تصل إلى قوائم صغيرة، ثم ادمج نصفيْن مرتّبيْن في خطوة واحدة تمشي على العناصر مرة واحدة. شجرة الاستدعاء لها مستويات لوغاريتمية، وفي كل مستوى عمل خطي، فتصير الرتبة خطية لوغاريتمية، وهي أسرع ما يمكن أن يبلغه أي ترتيب بالمقارنة.",
+      "duration": 34.47
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "سقف الترتيب",
+      "title_en": "The ceiling for sorting",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "العشوائي بلا سقف",
+        "والفقاعي والاختيار تربيعيان",
+        "والدمج خطي لوغاريتمي"
+      ],
+      "id": "mit-6100l-l24n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة جدول صغير: الترتيب العشوائي بلا سقف، والفقاعي والاختيار بالتربيعي، والدمج بالخطي اللوغاريتمي. وهذا الأخير هو الحد الأدنى المعروف لترتيب يعتمد على المقارنات، فكل تحسين بعده يكون في الثوابت أو في حالات خاصة. والدرس الأعم: اختيار الخوارزمية يغيّر الرتبة، وتحسين التفاصيل لا يفعل.",
+      "duration": 28.62
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 25: الرسم البياني",
+      "title_en": "Lecture 25: Plotting",
+      "title_px": 92,
+      "byline": "الصفحة التالية · المحاضرة 25: الرسم البياني",
+      "url": "/book/mit-6100l/lecture-25/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l24n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نترك الأرقام وحدها، ونرسمها لنرى ما تخفيه.",
+      "duration": 8.76
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-24--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

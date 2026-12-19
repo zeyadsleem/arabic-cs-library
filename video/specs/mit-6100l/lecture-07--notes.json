@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-07--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 7 slides (شرائح المحاضرة 7: التفكيك والتجريد والدوال)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 7 · slides (المحاضرة 7 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "التجريد",
+      "kicker_en": "Abstraction",
+      "title": "الصندوق الأسود",
+      "title_en": "The black box",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "أخفِ التفاصيل عن المستخدم",
+        "واحتفظ بالواجهة وحدها",
+        "كما في الهاتف الذكي"
+      ],
+      "id": "mit-6100l-l07n-p01",
+      "reveal_at": "auto",
+      "narration": "تبدأ المحاضرة بمثال الهاتف الذكي: تضغط أيقونة فتُفتح الكاميرا، ولا تحتاج أن تعرف كيف يعمل المستشعر والعدسة. هذا هو التجريد: تخفي التفاصيل خلف واجهة بسيطة، فيستطيع المستخدم أن يبني على الشيء دون أن يفهمه كله. وهو ليس تنظيمًا جماليًا، بل شرط لبناء أنظمة كبيرة، لأن أحدًا لا يستطيع أن يحمل كل التفاصيل في رأسه.",
+      "duration": 35.13
+    },
+    {
+      "template": "section",
+      "kicker": "التفكيك",
+      "kicker_en": "Decomposition",
+      "title": "أجزاء مكتفية بذاتها",
+      "title_en": "Self-contained parts",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "قسّم المسألة إلى أجزاء",
+        "كل جزء يعمل ويُختبر وحده",
+        "ثم ركّب الأجزاء"
+      ],
+      "id": "mit-6100l-l07n-p02",
+      "reveal_at": "auto",
+      "narration": "التجريد يتيح التفكيك: تقسم المسألة الكبيرة إلى أجزاء مكتفية بذاتها، يعمل كل جزء ويُختبر وحده، ثم تركّب الأجزاء في كل. وبهذا تصير الشيفرة قابلة للقراءة والتعديل والصيانة، ويستطيع أكثر من شخص أن يعمل عليها. والمحاضرة تذكّر بأن هذين المبدأين ينطبقان على البرمجة كما ينطبقان على أي بناء كبير.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "الدوال",
+      "kicker_en": "Functions",
+      "title": "تعريف لا يعمل حتى يُستدعى",
+      "title_en": "A definition that waits to be called",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الدالة كائن له نوع",
+        "وجسمها لا يعمل إلا عند النداء",
+        "والنداء يُستبدل بالقيمة المُعادة"
+      ],
+      "id": "mit-6100l-l07n-p03",
+      "reveal_at": "auto",
+      "narration": "الدالة هي أداة التجريد في بايثون: صندوق أسود له مدخلات ومخرج. وكتابة تعريف الدالة لا تنفّذ شيئًا، بل تنشئ كائنًا من نوع دالة؛ والجسم لا يعمل إلا حين تنادي الدالة. وعند النداء تُربط المدخلات بأسماء المعاملات، ويُقيَّم الجسم، ويُستبدل النداء كله بالقيمة التي تُرجعها الدالة، تمامًا كما يُستبدل التعبير بقيمته.",
+      "duration": 32.52
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "الورق قبل الشيفرة",
+      "title_en": "Paper before code",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "ابدأ بمسألة أبسط",
+        "ثم أضف الوظيفة الجديدة",
+        "واختبر واطبع لتفسد أقل"
+      ],
+      "id": "mit-6100l-l07n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة عادة عمل: لا تكتب الشيفرة فورًا، بل ارسم الحل على الورق، وابدأ بحالة اختبار صغيرة، وحل مسألة أبسط ثم أضف الوظيفة الجديدة إليها. واختبر كثيرًا، وضع جمل طباعة لتفسير ما يجري حين تظهر نتيجة غريبة. الدوال تخفي التفاصيل وتدعم التنميط، لكنها لا تغني عن التفكير في البنية قبل الكتابة.",
+      "duration": 33.17
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 8: الدوال ككائنات",
+      "title_en": "Functions as Objects",
+      "title_px": 88,
+      "byline": "الصفحة التالية · المحاضرة 8: الدوال ككائنات",
+      "url": "/book/mit-6100l/lecture-08/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l07n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نأخذ الفكرة خطوة أبعد: الدوال نفسها كائنات، لها نطاق، ويمكن أن تُمرَّر كوسائط.",
+      "duration": 14.01
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-07--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

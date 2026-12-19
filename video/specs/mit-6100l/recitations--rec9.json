@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/recitations--rec9",
+  "book": "mit-6100l",
+  "title": "Recitation 9 (الجلسة التطبيقية 9: البرمجة الكائنية والوراثة)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Recitation 9 (الجلسة التطبيقية 9)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "مراجعة · الأصناف",
+      "kicker_en": "Recap · classes",
+      "title": "كل شيء كائن",
+      "title_en": "Everything is an object",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الصنف نوع",
+        "والنسخة كائن منه",
+        "وكل شيء في بايثون كائن"
+      ],
+      "id": "mit-6100l-rec9-p01",
+      "reveal_at": "auto",
+      "narration": "تبدأ الجلسة بتذكير بأن كل شيء في بايثون كائن: الأعداد والنصوص والقوائم كلها نسخ من أصناف مدمجة. والصنف نوع تعرّفه أنت، والنسخة كائن من ذلك النوع. وفائدة الأصناف أنها تجمع البيانات مع سلوكها، فتقلّ تعقيد الشيفرة وتصير إعادة استخدامها واختبارها أسهل.",
+      "duration": 26.67
+    },
+    {
+      "template": "section",
+      "kicker": "السمات والنقطة",
+      "kicker_en": "Attributes and the dot",
+      "title": "بيانات ودوال",
+      "title_en": "Data and functions",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "سمات بيانات وسمات إجراء",
+        "والنقطة تصل إلى الاثنين",
+        "والاسم الأول يشير للنسخة"
+      ],
+      "id": "mit-6100l-rec9-p02",
+      "reveal_at": "auto",
+      "narration": "الصنف له سمات: سمات بيانات هي الكائنات التي يتكوّن منها، وسمات إجراء هي الدوال التي لا تعمل إلا معه. والنقطة تصل إلى الاثنين. والدالة داخل الصنف تأخذ النسخة التي نوديت عليها أول معامل، فتعرف على أي كائن تعمل، ولهذا لا تمرّرها عند النداء، ولا تستعملها خارج تعريف الصنف.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "الإخفاء والقراءة",
+      "kicker_en": "Hiding and reading",
+      "title": "واجهة تحمي الداخل",
+      "title_en": "An interface that guards the inside",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "متغيّر الصنف مشترك",
+        "والوصول عبر دوال القراءة والإسناد",
+        "فيتغيّر الداخل بلا كسر"
+      ],
+      "id": "mit-6100l-rec9-p03",
+      "reveal_at": "auto",
+      "narration": "هناك متغيّرات صنف تُعرَّف خارج دالة الإنشاء وتشترك بين كل النسخ. والأفضل أن تصل إلى سمات البيانات عبر دوال قراءة وإسناد، لا مباشرة، فيبقى التمثيل الداخلي مخفيًّا، ويستطيع منفّذ الصنف أن يغيّره دون أن ينكسر شيء عند من يستخدمه، ويقلّ احتمال الأخطاء.",
+      "duration": 27.32
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الجلسة",
+      "eyebrow_en": "Session summary",
+      "title": "الوراثة إعادة استخدام",
+      "title_en": "Inheritance is reuse",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المشترك في الأب صريحًا",
+        "والفروق في الابن صريحة",
+        "فتوسّع بلا نسخ"
+      ],
+      "id": "mit-6100l-rec9-p04",
+      "reveal_at": "auto",
+      "narration": "تختم الجلسة بالوراثة: صنف أب يحمل المشترك، وأصناف أبناء توسّع الصنف بقدرات جديدة أو مختلفة. وفائدتها أن الشيفرة تُعاد استخدامها، وأن المشتركات تصير صريحة في الأب والفروق صريحة في الابن، فيقرأ من يقرأ الشيفرة البنية بدل أن يستنتجها من التكرار.",
+      "duration": 26.02
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجلسة التطبيقية 10: كفاءة البرامج والتعقيد",
+      "title_en": "Recitation 10",
+      "title_px": 72,
+      "byline": "الصفحة التالية · الجلسة التطبيقية 10: كفاءة البرامج والتعقيد",
+      "url": "/book/mit-6100l/recitations/rec10/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-rec9-p05",
+      "reveal_at": "auto",
+      "narration": "في الجلسة الأخيرة ننتقل من صحة البرنامج إلى سرعته: كيف نقيس الكفاءة، وكيف نحلّل رتبة النمو.",
+      "duration": 14.01
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/recitations--rec9.md",
+    "narration_source": "Written for this film from that page's own Arabic recap text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

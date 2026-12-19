@@ -21,7 +21,7 @@
       "kicker": "القسم 14.1 · الفصل 14",
       "title": "مليون الآن أم خمسون ألفًا كل عام؟",
       "title_en": "A million now, or fifty thousand a year?",
-      "duration": 30.0,
+      "duration": 30.93,
       "items": [
         "الإشباع الفوري لطيف",
         "لكن مجموع الدفعات قد يكون أكبر بكثير",
@@ -37,7 +37,7 @@
       "kicker_en": "Future value",
       "title": "ماذا يساوي دولار يُدفع بعد سنة؟",
       "title_en": "What is a dollar next year worth today?",
-      "duration": 30.0,
+      "duration": 44.52,
       "items": [
         "نستثمر المال بمعدّل فائدة سنوي ثابت p",
         "عشرة دولارات اليوم تصير 10.80 بعد سنة",
@@ -53,7 +53,7 @@
       "kicker_en": "Geometric sum",
       "title": "القيمة الكلية للقسط",
       "title_en": "The total value of the annuity",
-      "duration": 30.0,
+      "duration": 35.56,
       "items": [
         "الدفعة الأولى تساوي m كاملة",
         "والثانية m/(1+p)، والثالثة m/(1+p)²",
@@ -69,7 +69,7 @@
       "kicker_en": "The perturbation method",
       "title": "نُزعج المجموع ثم نطرح",
       "title_en": "Perturb, then subtract",
-      "duration": 30.0,
+      "duration": 27.08,
       "items": [
         "نضرب المجموع في x فنحصل على إزعاجه",
         "الفرق بينهما يحذف كل الحدود الوسطى",
@@ -93,7 +93,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية مجاميع القوى.",
       "reveal_at": "auto",
-      "duration": 5.0
+      "duration": 4.58
     }
   ],
   "provenance": {

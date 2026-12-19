@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-01--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 1 slides (شرائح المحاضرة 1: مقدمة)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 1 · slides (المحاضرة 1 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "المحاضرة 1 · الشرائح",
+      "kicker_en": "Lecture 1 · slides",
+      "title": "المعرفة نوعان",
+      "title_en": "Two kinds of knowledge",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "التقريرية: عبارات تذكر وقائع",
+        "الأمرية: وصفة تقول كيف",
+        "والبرمجة كتابة وصفات"
+      ],
+      "id": "mit-6100l-l01n-p01",
+      "reveal_at": "auto",
+      "narration": "تفتح المحاضرة بتفريق بين نوعين من المعرفة: معرفة تقريرية، وهي عبارات تذكر وقائع، ومعرفة أمرية، وهي وصفة تقول كيف تفعل شيئًا. والبرمجة هي كتابة وصفات لتوليد الوقائع. ثم تأخذ مثالًا: الجذر التربيعي لعدد. لا تحسبه بصيغة جاهزة، بل تبدأ بتخمين، وتحسّنه بمتوسط التخمين وناتج قسمة العدد عليه، وتكرّر حتى يقترب مربع التخمين من العدد.",
+      "duration": 35.13
+    },
+    {
+      "template": "section",
+      "kicker": "الآلة",
+      "kicker_en": "The machine",
+      "title": "الآلة تنفّذ الوصفة",
+      "title_en": "The machine runs the recipe",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "عمليات بسيطة بمليارات في الثانية",
+        "ذاكرة تحفظ النتائج",
+        "ولا تفعل إلا ما تأمرها به"
+      ],
+      "id": "mit-6100l-l01n-p02",
+      "reveal_at": "auto",
+      "narration": "الحاسوب يفعل شيئين فقط: يؤدّي عمليات بسيطة بمليارات في الثانية، ويتذكّر النتائج في ذاكرة واسعة. ومن هنا القاعدة التي تحكم المقرر كله: الآلة لا تفعل إلا ما تأمرها به، فإن أخطأت الوصفة نفّذت الخطأ بالأمانة والسرعة نفسها. وقبل الأربعينيات كانت الآلات ذات برنامج ثابت، ثم جاءت فكرة البرنامج المخزَّن: التعليمات تُخزَّن في الذاكرة كأي بيانات، ومفسّر ينفّذها بالترتيب، ويغيّر مسارها بالاختبارات، ويتوقّف عند تعليمة الإيقاف.",
+      "duration": 42.28
+    },
+    {
+      "template": "section",
+      "kicker": "أوجه اللغة",
+      "kicker_en": "Aspects of a language",
+      "title": "الصياغة والدلالة والأخطاء",
+      "title_en": "Syntax, semantics, and errors",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "بنى بدائية ثم صياغة",
+        "دلالات ساكنة ثم دلالات",
+        "وثلاثة أنواع من الأخطاء"
+      ],
+      "id": "mit-6100l-l01n-p03",
+      "reveal_at": "auto",
+      "narration": "أوجه اللغة أربعة: بنى بدائية، ثم صياغة تحدّد أي السلاسل مقبولة شكلًا، ثم دلالات ساكنة تحدّد أيّها له معنى، ثم دلالات هي المعنى نفسه. وبهذه الأوجه تصنّف المحاضرة الأخطاء: خطأ صياغة يرفضه المفسّر عند السطر، وخطأ دلالي ساكن قد يمرّ صامتًا، وخطأ ثالث أخطر لأنه لا يخالف اللغة أصلًا: البرنامج يعمل، ويعطي جوابًا، لكنه الجواب الخطأ.",
+      "duration": 36.43
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "الكائنات والتعابير والأسماء",
+      "title_en": "Objects, expressions, names",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "لكل كائن نوع يحدّد عملياته",
+        "التعبير يُقيَّم إلى قيمة واحدة",
+        "وعلامة المساواة إسناد"
+      ],
+      "id": "mit-6100l-l01n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة الشرائح: لكل كائن في الذاكرة نوع، والنوع يحدّد ما يمكن فعله به، فالسلسلة النصية تُقطَّع ولا تُقسم على عدد. والتعبير يُبنى من كائنات وعوامل، ويُقيَّم إلى قيمة واحدة، وبايثون تخزّن القيمة لا التعبير. والمتغيّر اسم مرتبط بقيمة، وعلامة المساواة إسناد لا تساوٍ: احسب الطرف الأيمن أولًا، ثم اربطه بالاسم، والأسطر تُنفَّذ بالترتيب.",
+      "duration": 34.47
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع",
+      "title_en": "Lecture 2: Strings, input/output, and branching",
+      "title_px": 80,
+      "byline": "الصفحة التالية · المحاضرة 2: النصوص، والإدخال/الإخراج، والتفرّع",
+      "url": "/book/mit-6100l/lecture-02/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l01n-p05",
+      "reveal_at": "auto",
+      "narration": "في شرائح المحاضرة القادمة ننتقل إلى السلاسل النصية، والإدخال والإخراج، والتفرّع.",
+      "duration": 9.63
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-01--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

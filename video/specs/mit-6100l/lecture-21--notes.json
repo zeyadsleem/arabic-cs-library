@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-21--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 21 slides (شرائح المحاضرة 21: قياس زمن البرامج وعدّ العمليات)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 21 · slides (المحاضرة 21 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "لماذا",
+      "kicker_en": "Why it matters",
+      "title": "الشيفرة نفسها بزمنين",
+      "title_en": "Same code, two clocks",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "البرامج تكبر مع المدخل",
+        "والزمن يفرق بين حاسوبين",
+        "فنحتاج مقياسًا لا يعتمد على الآلة"
+      ],
+      "id": "mit-6100l-l21n-p01",
+      "reveal_at": "auto",
+      "narration": "تبدأ المحاضرة بسؤال عملي: كيف تعرف أن برنامجك كفؤ؟ الشيفرة نفسها تعطي زمنين مختلفين على حاسوبين، والأقدم أبطأ بالضعفين تقريبًا. وحين يكبر المدخل يكبر الزمن بسرعة أكبر. فاحتجنا مقياسًا لا يعتمد على الآلة، يصف كيف ينمو البرنامج مع حجم المدخل، لا كم ثانية استغرق على هذا الجهاز بالذات.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "التوقيت",
+      "kicker_en": "Timing",
+      "title": "قياس لا يُعتمد عليه",
+      "title_en": "A measurement you cannot trust",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الزمن يتغير بين تشغيلين",
+        "ويتأثر بغير الشيفرة",
+        "ويخفي الفروق الصغيرة"
+      ],
+      "id": "mit-6100l-l21n-p02",
+      "reveal_at": "auto",
+      "narration": "قياس الزمن أداة حقيقية، لكنه غير متسق: يتغير بين تشغيلين على الجهاز نفسه، ويتأثر بما يعمل في الخلفية، ويختلف بين الآلات. وأمام مدخلات صغيرة يخفي الفروق التي تهم. ومع ذلك فهو مفيد كتجربة أولى، لأنه يعطيك إحساسًا بالحجم قبل أن تبدأ التحليل النظري.",
+      "duration": 27.97
+    },
+    {
+      "template": "section",
+      "kicker": "العدّ",
+      "kicker_en": "Counting",
+      "title": "عدّ العمليات",
+      "title_en": "Counting operations",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "العدّ لا يعتمد على الآلة",
+        "لكنه يعتمد على التنفيذ",
+        "فنحتاج خطوة أبعد"
+      ],
+      "id": "mit-6100l-l21n-p03",
+      "reveal_at": "auto",
+      "narration": "البديل أن تعدّ العمليات بدل أن تقيس الزمن: تحسب كم عملية تحتاجها الدالة بدلالة حجم المدخل. وهذا مستقل عن الآلة، لكنه يعتمد على التنفيذ بعينه، فتنفيذان للفكرة نفسها يعطيان عددين مختلفين. ولهذا تحتاج خطوة ثالثة: رتبة النمو، التي تصف الشكل العام وتتجاهل التفاصيل، وهي موضوع المحاضرة القادمة.",
+      "duration": 30.57
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "ثلاث طبقات للقياس",
+      "title_en": "Three layers of measurement",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "زمن يعتمد على الآلة",
+        "وعدّ يعتمد على التنفيذ",
+        "ورتبة تعتمد على الخوارزمية"
+      ],
+      "id": "mit-6100l-l21n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة ثلاث طبقات: التوقيت يعتمد على الآلة والتنفيذ والخوارزمية معًا، وعدّ العمليات يعتمد على التنفيذ والخوارزمية، ورتبة النمو تعتمد على الخوارزمية وحدها. والطبقة الثالثة هي التي تصلح للمقارنة بين خوارزميتين قبل أن تكتب واحدة منهما، وهي التي سنبني عليها بقية المقرر.",
+      "duration": 27.32
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 22: الصنف O الكبير والصنف ثيتا",
+      "title_en": "Lecture 22: Big Oh and Theta",
+      "title_px": 84,
+      "byline": "الصفحة التالية · المحاضرة 22: الصنف O الكبير والصنف ثيتا",
+      "url": "/book/mit-6100l/lecture-22/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l21n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نصل إلى التدوين الذي يصف النمو: الصنف O الكبير وثيتا.",
+      "duration": 11.38
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-21--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

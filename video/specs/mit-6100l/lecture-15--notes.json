@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-15--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 15 slides (شرائح المحاضرة 15: الاستدعاء الذاتي)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 15 · slides (المحاضرة 15 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "الدالة تنادي نفسها",
+      "title_en": "A function calls itself",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "حالة أساس تعرفها",
+        "وخطوة عودية تصغّر المسألة",
+        "ولا بد أن تقترب من الأساس"
+      ],
+      "id": "mit-6100l-l15n-p01",
+      "reveal_at": "auto",
+      "narration": "الاستدعاء الذاتي أسلوب في البرمجة: دالة تنادي نفسها، بعد أن تفكّك المسألة إلى جزءين. حالة أساس تعرف جوابها بلا حساب، وخطوة عودية تعيد المسألة نفسها على نسخة أصغر. والشرط الذي لا يُفاوض عليه: كل خطوة يجب أن تقترب من الحالة الأساسية، وإلا نادت الدالة نفسها أبدًا ولم تنته.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "كيف يجري",
+      "kicker_en": "How it runs",
+      "title": "انتظر ثم ابنِ",
+      "title_en": "Wait, then build up",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل نداء ينتظر نداءه الأصغر",
+        "والنتائج تعود من الأسفل",
+        "فيُبنى الجواب صعودًا"
+      ],
+      "id": "mit-6100l-l15n-p02",
+      "reveal_at": "auto",
+      "narration": "مثال الضرب بالجمع يوضّح المسار: تضرب عددًا في آخر بأن تجمع الأول مرة، ثم تنادي نفسك بالعدد ناقص واحد. فالنداء الأول ينتظر الثاني، والثاني ينتظر الثالث، حتى تصل إلى الحالة الأساسية، فتعود النتائج من الأسفل واحدًا بعد الآخر، ويُبنى الجواب صعودًا. وفهم هذا الانتظار هو نصف فهم الاستدعاء الذاتي.",
+      "duration": 31.87
+    },
+    {
+      "template": "section",
+      "kicker": "الاستقلال",
+      "kicker_en": "Independence",
+      "title": "كل نداء عالمه",
+      "title_en": "Each call has its own world",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "بيئة منفصلة لكل نداء",
+        "وأسماء منفصلة",
+        "فلا تتلوّث القيم بينها"
+      ],
+      "id": "mit-6100l-l15n-p03",
+      "reveal_at": "auto",
+      "narration": "كل نداء في السلسلة يحصل على بيئته الخاصة وأسمائه الخاصة، حتى لو كان الاسم نفسه يتكرر في كل نداء. فالنداء الأول لا يرى متغيّرات النداء الثاني، والعكس. وهذا الاستقلال التام هو ما يجعل التتبّع ممكنًا: ترسم البيئات فوق بعضها، وتنظر في كل واحدة على حدة، فترى من ينتظر من.",
+      "duration": 31.87
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "متى تنادي الدالة نفسها",
+      "title_en": "When to recurse",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "حين تكون المسألة عودية بطبيعتها",
+        "أو قابلة للتقسيم",
+        "والتكرار يبقى بديلًا دائمًا"
+      ],
+      "id": "mit-6100l-l15n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: الاستدعاء الذاتي أسلوب تقسيم وتغلّب، لا سحر. استخدمه حين تكون المسألة عودية بطبيعتها، أو حين تنقسم إلى نسخة أصغر من نفسها بسهولة. وكل ما يُكتب بالاستدعاء الذاتي يمكن كتابته بحلقة، والعكس ليس دائمًا سهلًا، فاختر ما يجعل الشيفرة أوضح لمن سيقرأها.",
+      "duration": 27.97
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 16: الاستدعاء الذاتي على غير الأعداد",
+      "title_en": "Lecture 16: Recursion on Non-Numerics",
+      "title_px": 74,
+      "byline": "الصفحة التالية · المحاضرة 16: الاستدعاء الذاتي على غير الأعداد",
+      "url": "/book/mit-6100l/lecture-16/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l15n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نطبّق الفكرة على بيانات غير عددية: القوائم والنصوص، حيث تكون العودية طبيعية أكثر.",
+      "duration": 14.01
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-15--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

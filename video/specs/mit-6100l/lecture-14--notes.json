@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-14--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 14 slides (شرائح المحاضرة 14: القواميس)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 14 · slides (المحاضرة 14 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "مفتاح وقيمة",
+      "kicker_en": "Key and value",
+      "title": "ابحث بالمفتاح لا بالموضع",
+      "title_en": "Look up by key, not by position",
+      "title_px": 84,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "كل مُدخل يربط مفتاحًا بقيمة",
+        "والوصول بمفتاح مباشرة",
+        "بلا حلقة تمرّ على الكل"
+      ],
+      "id": "mit-6100l-l14n-p01",
+      "reveal_at": "auto",
+      "narration": "تبدأ المحاضرة بمشكلة تخزين معلومات الطلبة: قائمتان متوازيتان تعملان، لكنهما هشّتان، لأن الوصول يحتاج بحثًا وحلقة. القاموس يحلّ ذلك: كل مُدخل يربط مفتاحًا بقيمة، فتحصل على القيمة بمفتاحها مباشرة، دون المرور على بقية المُدخلات. وهذا فرق جوهري في التفكير: لم تعد تبحث عن الموضع، بل عن الاسم.",
+      "duration": 30.57
+    },
+    {
+      "template": "section",
+      "kicker": "العمليات",
+      "kicker_en": "Operations",
+      "title": "أضف وغيّر واحذف",
+      "title_en": "Add, change, delete",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الإضافة والتغيير بكتابة واحدة",
+        "والاختبار قبل الوصول",
+        "والمرور على المفاتيح أو المُدخلات"
+      ],
+      "id": "mit-6100l-l14n-p02",
+      "reveal_at": "auto",
+      "narration": "القاموس له عملياته المعتادة: تضيف مُدخلًا جديدًا بكتابة مفتاحه وقيمته، وتغيّر قيمة مفتاح موجود بالطريقة نفسها، وتحذف مُدخلًا بمفتاحه. ومن المهم أن تختبر وجود المفتاح قبل أن تطلب قيمته، وإلا توقّف البرنامج بخطأ. ويمكنك المرور على المفاتيح وحدها، أو على المُدخلات كاملة بمفاتيحها وقيمها.",
+      "duration": 28.62
+    },
+    {
+      "template": "section",
+      "kicker": "المفاتيح",
+      "kicker_en": "Keys",
+      "title": "مفتاح ثابت وفريد",
+      "title_en": "An immutable, unique key",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المفتاح لا يتغيّر",
+        "ودالة تجزئة تحوّله إلى رقم",
+        "والقيمة أي كائن"
+      ],
+      "id": "mit-6100l-l14n-p03",
+      "reveal_at": "auto",
+      "narration": "المفتاح يجب أن يكون ثابتًا وفريدًا: ثابتًا لأن دالة التجزئة تحوّله إلى رقم يدلّ على موضعه، فلو تغيّر لتغيّر موضعه وضاع. ولهذا تصلح الأعداد والنصوص والصفوف، ولا تصلح القوائم. أما القيمة فمن أي نوع، حتى قاموس آخر، وبه تبني بنى متعددة المستويات، كقاموس للطلبة كل واحد منه قاموس بمواده ودرجاته.",
+      "duration": 32.52
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "قائمة أم قاموس",
+      "title_en": "List or dictionary",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "القائمة بالموضع",
+        "والقاموس بالمفتاح",
+        "والقاموس أسرع في البحث"
+      ],
+      "id": "mit-6100l-l14n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: القائمة تناسب تسلسلًا مرتّبًا تصل إليه بالموضع، والقاموس يناسب ربطًا بين أسماء وقيم تصل إليه بالمفتاح. والقاموس أسرع في البحث لأن الوصول لا يحتاج مرورًا على العناصر. ومثال عدّ تكرار الكلمات في نص يبيّن الفرق: بقاموس تحسب التكرار في مرور واحد، وبقائمة تحتاج بحثًا في كل كلمة.",
+      "duration": 31.87
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 15: الاستدعاء الذاتي",
+      "title_en": "Lecture 15: Recursion",
+      "title_px": 88,
+      "byline": "الصفحة التالية · المحاضرة 15: الاستدعاء الذاتي",
+      "url": "/book/mit-6100l/lecture-15/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l14n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نترك الحلقات قليلًا، ونجعل الدالة تنادي نفسها.",
+      "duration": 8.76
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-14--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

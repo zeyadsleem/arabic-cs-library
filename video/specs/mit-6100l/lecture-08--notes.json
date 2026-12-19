@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-08--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 8 slides (شرائح المحاضرة 8: الدوال ككائنات)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 8 · slides (المحاضرة 8 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "الإرجاع والطباعة",
+      "kicker_en": "Returning and printing",
+      "title": "دالة بلا قيمة مُعادة",
+      "title_en": "A function with nothing to return",
+      "title_px": 90,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الطباعة تُظهر على الشاشة",
+        "والإرجاع يعطي قيمة للمستخدم",
+        "وغالبًا لا يُرجعان الشيء نفسه"
+      ],
+      "id": "mit-6100l-l08n-p01",
+      "reveal_at": "auto",
+      "narration": "أول تفريق في المحاضرة بين أمرين يخلط بينهما المبتدئون: الطباعة تُظهر شيئًا على الشاشة، والإرجاع يعطي قيمة لمن نادى الدالة. فقد تطبع الدالة شيئًا ولا تُرجع شيئًا، وحينها تكون قيمتها كائنًا فارغًا خاصًا. وهذا يفسّر نتيجة غريبة تراها كثيرًا: تستدعي دالة فتظهر لك قيمة فارغة، لأنك طبعت النتيجة ولم تُرجعها.",
+      "duration": 32.52
+    },
+    {
+      "template": "section",
+      "kicker": "النطاق والبيئات",
+      "kicker_en": "Scope and environments",
+      "title": "لكل نداء بيئته",
+      "title_en": "Every call gets its own environment",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "البرنامج الرئيسي في البيئة العامة",
+        "وكل نداء بيئة مؤقتة جديدة",
+        "والأسماء المحلية لا تخرج منها"
+      ],
+      "id": "mit-6100l-l08n-p02",
+      "reveal_at": "auto",
+      "narration": "كل نداء دالة له بيئة جديدة: تُربط فيه أسماء المعاملات بالقيم التي مرّرتها، وتُقيَّم فيه أسطر الجسم، ثم تختفي البيئة عند الإرجاع. والبرنامج الرئيسي يعمل في بيئة عامة، والأسماء المحلية لا تتسرب منها. ولهذا قد يبدو اسم ما معروفًا في مكان ومجهولًا في آخر، والقاعدة التي تختصر كل ذلك: عليك أن تعرف أي تعبير تنفّذه لتعرف في أي بيئة أنت.",
+      "duration": 39.03
+    },
+    {
+      "template": "section",
+      "kicker": "الدوال كوسائط",
+      "kicker_en": "Functions as arguments",
+      "title": "كل شيء كائن",
+      "title_en": "Everything is an object",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "للدالة نوع وقيمة",
+        "فيمكن ربطها باسم وتمريرها",
+        "وإرجاعها من دالة أخرى"
+      ],
+      "id": "mit-6100l-l08n-p03",
+      "reveal_at": "auto",
+      "narration": "لأن كل شيء في بايثون كائن، فالدالة نفسها كائن: لها نوع، ويمكن ربطها باسم، وتمريرها وسيطًا إلى دالة أخرى، وإرجاعها قيمة. وهذا يفتح باب الإجراءات من الرتبة العليا: دالة تستقبل دالة وتطبّقها. وتتبّعها في الشرائح يجري بيئة بعد بيئة، لأن كل نداء داخل النداء يحصل على بيئته الخاصة.",
+      "duration": 31.22
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "الدوال أول مواطني اللغة",
+      "title_en": "Functions as first-class objects",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الإرجاع ليس الطباعة",
+        "والنطاق يحدّد ما تراه",
+        "والدوال تُمرَّر كأي قيمة"
+      ],
+      "id": "mit-6100l-l08n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: الإرجاع ليس الطباعة، ودالة لا تُرجع تُرجع قيمة فارغة. ولكل نداء بيئة مؤقتة تحمل أسماءه المحلية، وفهم البيئات هو ما يجعل تتبّع الشيفرة ممكنًا. والدوال كائنات من الرتبة الأولى، فتمرَّر وتُعاد كأي قيمة، وهذا ما سيجعل الشيفرة القادمة أقصر وأسهل قراءة.",
+      "duration": 27.97
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم",
+      "title_en": "Lists",
+      "title_px": 70,
+      "byline": "الصفحة التالية · المحاضرة 9: دوال Lambda، والصفوف (Tuples)، والقوائم",
+      "url": "/book/mit-6100l/lecture-09/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l08n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نضيف أنواعًا جديدة إلى صندوق أدواتنا: دوال قصيرة بلا اسم، والصفوف، والقوائم.",
+      "duration": 13.13
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-08--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

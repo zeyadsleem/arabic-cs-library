@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-18--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 18 slides (شرائح المحاضرة 18: المزيد من دوال الأصناف)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 18 · slides (المحاضرة 18 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "منظوران",
+      "kicker_en": "Two perspectives",
+      "title": "من ينفّذ ومن يستخدم",
+      "title_en": "Implementing and using",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "من ينفّذ الصنف يكتب طرائقه",
+        "ومن يستخدمه يناديها",
+        "والصنف يبنى من أصناف أخرى"
+      ],
+      "id": "mit-6100l-l18n-p01",
+      "reveal_at": "auto",
+      "narration": "الصنف له منظوران: من ينفّذه، ومن يستخدمه. المنفّذ يكتب البيانات والطرائق ويعرف التفاصيل، والمستخدم ينادي الطرائق ولا يحتاج أن يعرف كيف تعمل. وهذه هي الفائدة نفسها التي رأيناها في الدوال، لكنها هنا أكبر: صنف الدائرة مثلًا يستخدم صنف الإحداثيات لتمثيل مركزه، فتبني الأنواع من بعضها كما تبني الدوال من بعضها.",
+      "duration": 32.52
+    },
+    {
+      "template": "section",
+      "kicker": "العمليات دوال",
+      "kicker_en": "Operators are functions",
+      "title": "ما يبدو رمزًا هو دالة",
+      "title_en": "The symbol is a function underneath",
+      "title_px": 90,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الجمع والضرب والطباعة",
+        "كلها طرائق خاصة في الخلفية",
+        "فتصرّف نوعك كالأنواع الجاهزة"
+      ],
+      "id": "mit-6100l-l18n-p02",
+      "reveal_at": "auto",
+      "narration": "العمليات التي تستخدمها بلا تفكير، كالجمع والضرب والطباعة وطول الشيء، ليست إلا دوال تُنادى في الخلفية. ويمكنك أن تعرّفها لنوعك، فيتصرّف كائنك كالأنواع الجاهزة: يجمع، ويطبع بشكل مقروء، ويقارن. وهذا ما يسمّى الطرائق الخاصة، وهي التي تجعل نوعك يندمج في اللغة بدل أن يبقى غريبًا عنها.",
+      "duration": 29.92
+    },
+    {
+      "template": "section",
+      "kicker": "إخفاء التفاصيل",
+      "kicker_en": "Hiding details",
+      "title": "واجهة نظيفة",
+      "title_en": "A clean interface",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المستخدم يرى الطرائق",
+        "ولا يرى التمثيل الداخلي",
+        "فيمكن تغييره لاحقًا"
+      ],
+      "id": "mit-6100l-l18n-p03",
+      "reveal_at": "auto",
+      "narration": "الأصناف تخفي التفاصيل: المستخدم يرى الطرائق التي تناديها، ولا يرى كيف تُخزَّن البيانات في الداخل. وهذه الخفاء ليس زينة، بل هو ما يسمح لك أن تغيّر التمثيل الداخلي لاحقًا دون أن ينكسر شيء في الشيفرة التي تستخدم صنفك. ومتى ما عرضت البيانات مباشرة، صار كل من يستخدمها مرتبطًا بتفصيل داخلي لا يجب أن يعرفه.",
+      "duration": 35.13
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "نوع يشبه الأنواع الجاهزة",
+      "title_en": "A type that feels built in",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "طرائق خاصة للعمليات",
+        "وواجهة تخفي الداخل",
+        "ونوعك يندمج في اللغة"
+      ],
+      "id": "mit-6100l-l18n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: بالنوع الخاص تكتمل الصورة. تعرّف طرائق خاصة فتعمل العمليات على كائنك، وتعرض واجهة نظيفة تخفي التمثيل الداخلي، فيصير نوعك مقروءًا ومستخدمًا كأنه جزء من اللغة. وهذا هو سبب تجميع البيانات مع عملياتها: الشيفرة التي تستخدم النوع تصفه بما يفعله، لا بما يحويه.",
+      "duration": 28.62
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 19: الوراثة",
+      "title_en": "Lecture 19: Inheritance",
+      "title_px": 92,
+      "byline": "الصفحة التالية · المحاضرة 19: الوراثة",
+      "url": "/book/mit-6100l/lecture-19/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l18n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نرتّب الأصناف في تسلسل: صنف أب يعطي، وأصناف أبناء ترث وتزيد.",
+      "duration": 12.26
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-18--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_greedy--max_product_cutting_problem",
+ "book": "hello-algo",
+ "title": "Maximum Product Cutting Problem (مسألة القطع بأقصى حاصل ضرب)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Greedy (الجشع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_greedy--max_product_cutting_problem.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--max-product-cutting-problem-p01",
+   "kicker": "قطّع العدد",
+   "kicker_en": "Cut the number",
+   "title": "أجزاء وحاصل ضرب",
+   "title_en": "Parts and a product",
+   "items": [
+    "عدد صحيح موجب يُقطَّع إلى أجزاء",
+    "جزءان على الأقل",
+    "وأقصى حاصل ضرب للأجزاء"
+   ],
+   "narration": "بمعطى عدد صحيح موجب، المطلوب قطعه إلى مجموع عددين صحيحين موجبين على الأقل، وإيجاد أكبر حاصل ضرب للأعداد الناتجة. والسؤال يتعلّق بعدد الأجزاء وبقيمة كلّ جزء، أي كيف نوزّع العدد على أجزائه حتى يكون حاصل ضربها أقصى ما يمكن.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--max-product-cutting-problem-p02",
+   "kicker": "الضرب أكبر",
+   "kicker_en": "Product beats sum",
+   "title": "كل ما فوق ثلاثة يُقطَّع",
+   "title_en": "Anything above three gets cut",
+   "items": [
+    "اقتطاع اثنين يزيد الحاصل إذا كان العدد أربعة أو أكثر",
+    "فالأعداد الكبيرة تُقطَّع جميعها",
+    "ولا يبقى إلا واحد واثنان وثلاثة"
+   ],
+   "narration": "كقاعدة عامة كثيرًا ما يكون حاصل ضرب عددين أكبر من مجموعهما. فإذا قطعنا من العدد عاملًا قيمته اثنان، كان حاصل الضرب ضعف ما بقي، وهو لا يقلّ عن العدد نفسه إذا كان العدد أربعة أو أكثر. وهذا يدلّ على أن كل عدد أكبر من أو يساوي أربعة ينبغي أن يُقطَّع، وألّا يبقى في مخطط القطع النهائي إلا العوامل واحد واثنان وثلاثة.",
+   "duration": 38.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--max-product-cutting-problem-p03",
+   "kicker": "ثلاثة أفضل",
+   "kicker_en": "Threes win",
+   "title": "لا أكثر من اثنين",
+   "title_en": "No more than two twos",
+   "items": [
+    "الواحد أسوأ العوامل دائمًا",
+    "وثلاثة في ثلاثة تغلب ثلاثة عوامل من اثنين",
+    "فلا يبقى أكثر من عاملي اثنين"
+   ],
+   "narration": "بين العوامل الثلاثة الواحد هو الأسوأ، لأن اقتطاعه ينقص حاصل الضرب دائمًا. وأما الاثنان والثلاثة، فثلاثة في ثلاثة أكبر من حاصل ضرب ثلاثة عوامل من اثنين، فاقتطاع الثلاثة أنفع. ومن ذلك استراتيجية ثانية: ألّا يحتوي مخطط القطع على أكثر من عاملي اثنين، لأن ثلاثة عوامل من اثنين يمكن دائمًا استبدالها بعاملين من ثلاثة لتحصل على حاصل ضرب أكبر.",
+   "duration": 36.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--max-product-cutting-problem-p04",
+   "kicker": "القسمة والباقي",
+   "kicker_en": "Quotient and remainder",
+   "title": "بلا حلقة",
+   "title_en": "Without a loop",
+   "items": [
+    "اقطع الثلاثات حتى يصبح الباقي صفرًا أو واحدًا أو اثنين",
+    "وإذا كان الباقي واحدًا فاستبدل باثنين في اثنين",
+    "والمساحة ثابتة والزمن رهن الرفع إلى قوة"
+   ],
+   "narration": "فالخطوات: نستمرّ في اقتطاع الثلاثات حتى يصبح الباقي صفرًا أو واحدًا أو اثنين. فإن كان صفرًا فلا شيء، وإن كان اثنين نتركه، وإن كان واحدًا استبدلنا آخر ثلاثة مع هذا الواحد بعاملين من اثنين. ولا نحتاج حلقة، بل قسمة صحيحة تعطي عدد الثلاثات وباقي القسمة. وفي الحالة الحدّية حيث العدد ثلاثة أو أقل، نقتطع واحدًا ليكون الحاصل واحدًا في العدد ناقص واحد. والمساحة ثابتة، والزمن رهن طريقة الرفع إلى قوة في اللغة، وهو لوغاريتمي أو ثابت. والصحة تُثبت بالتناقض على الحالات الثلاث: عامل أكبر من ثلاثة، ووجود واحد، وأكثر من عاملي اثنين.",
+   "duration": 57.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-greedy--max-product-cutting-problem-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ملخص",
+   "title_en": "Summary",
+   "title_px": 88,
+   "byline": "الفصل الخامس عشر · ملخص",
+   "url": "/book/hello-algo/chapter_greedy/summary/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ملخص الفصل الخامس عشر.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

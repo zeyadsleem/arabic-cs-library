@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-02--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 2 slides (شرائح المحاضرة 2: النصوص والإدخال والإخراج والتفرّع)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 2 · slides (المحاضرة 2 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "السلاسل النصية",
+      "kicker_en": "Strings",
+      "title": "سلسلة من المحارف",
+      "title_en": "A sequence of characters",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "فهرسة تبدأ من الصفر",
+        "تقطيع ببداية ونهاية وخطوة",
+        "والسلسلة لا تُعدَّل في مكانها"
+      ],
+      "id": "mit-6100l-l02n-p01",
+      "reveal_at": "auto",
+      "narration": "تبدأ المحاضرة بنوع بيانات جديد: السلسلة النصية، وهي تسلسل من المحارف، حسّاس لحالة الحروف، ويُحصر بين علامتي تنصيص. ولها فهرسة تبدأ من الصفر، وآخر محرف فهرسه سالب واحد، فتصل إلى أي محرف من الأمام أو من الخلف. ولها تقطيع يحدّد البداية والنهاية والخطوة، وخطوة سالبة تقرأ السلسلة من اليمين إلى اليسار. وهي غير قابلة للتغيير: كل تعديل ينتج كائنًا جديدًا يُربط بالاسم.",
+      "duration": 40.33
+    },
+    {
+      "template": "section",
+      "kicker": "الإدخال والإخراج",
+      "kicker_en": "Input and output",
+      "title": "المدخل يصل نصًّا",
+      "title_en": "Input always arrives as text",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الطباعة تُخرج إلى الصدفة",
+        "والإدخال يعيد نصًّا",
+        "فالتحويل إلى عدد صريح"
+      ],
+      "id": "mit-6100l-l02n-p02",
+      "reveal_at": "auto",
+      "narration": "الإخراج يتم بأمر الطباعة، والإدخال يتم بأمر يطبع سؤالًا وينتظر كتابة المستخدم. وهنا الفخ الأول في المقرر: كل ما يدخله المستخدم يُقرأ نصًّا، حتى لو كتب رقمًا. فإن أردت حسابًا فحوّل النص إلى عدد تحويلًا صريحًا، وإلا كرّرت النص بدل أن تجمع الأعداد، وهذا خطأ يمرّ بلا رسالة ولا يتوقّف عنده المفسّر.",
+      "duration": 33.82
+    },
+    {
+      "template": "section",
+      "kicker": "التفريع",
+      "kicker_en": "Branching",
+      "title": "أول شرط صحيح يُنفَّذ",
+      "title_en": "The first true condition runs",
+      "title_px": 90,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اختبار المساواة يقارن ولا يربط",
+        "والشروط تُركَّب بالنفي والربط والفصل",
+        "والمسافة البادئة تحدّد الكتل"
+      ],
+      "id": "mit-6100l-l02n-p03",
+      "reveal_at": "auto",
+      "narration": "التفريع يحتاج اختبارات: علامة تساوٍ مزدوجة تسأل ولا تربط، وتُقيَّم إلى قيمة صواب أو خطأ. وبهذه القيم تبني الشروط المنطقية: النفي، والربط بشرط أن يتحقق الاثنان، والفصل إن تحقق أحدهما. وفي سلسلة الشروط يُنفَّذ أول فرع شرطه صحيح، وما بعده لا يُرى. والمسافة البادئة ليست تنسيقًا جماليًا، بل هي التي تحدّد كتل الشيفرة، والبنية المرئية يجب أن تطابق البنية الدلالية.",
+      "duration": 39.03
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "اكتب قليلًا واختبر كثيرًا",
+      "title_en": "Write a little, test a little",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "سلاسل تُقطَّع ولا تُعدَّل",
+        "والمدخل نص فحوّله",
+        "والتدريب يبني النموذج الذهني"
+      ],
+      "id": "mit-6100l-l02n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: السلسلة نوع بيانات له فهرسة وتقطيع، ولا يقبل التعديل في مكانه. والمدخل يصل نصًّا دائمًا، والتحويل مسؤوليتك. والتفريع ينفّذ أول شرط صحيح، والمسافة البادئة تحدّد ما ينتمي إلى أي كتلة. وأفضل عادة تخرج بها من هنا: اكتب قليلًا واختبر قليلًا، ولا تكتب برنامجًا كاملًا دفعة واحدة، وتتبّع الشيفرة خطوة بخطوة حين يخالف سلوكها توقّعك.",
+      "duration": 36.43
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 3: التكرار",
+      "title_en": "Lecture 3: Iteration",
+      "title_px": 88,
+      "byline": "الصفحة التالية · المحاضرة 3: التكرار",
+      "url": "/book/mit-6100l/lecture-03/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l02n-p05",
+      "reveal_at": "auto",
+      "narration": "في شرائح المحاضرة القادمة ننتقل إلى التكرار: كيف نكرّر كتلة من الشيفرة بلا أن نكتبها مرارًا.",
+      "duration": 14.01
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-02--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

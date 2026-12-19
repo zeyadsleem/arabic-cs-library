@@ -15,7 +15,7 @@
   ],
   "poster": {
     "scene": 0,
-    "at": 1.6
+    "at": 1.235
   },
   "scenes": [
     {
@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 28.09,
       "items": [
         "خذ الباقي في كل خطوة",
         "فلا يتضمّن الحساب إلا أعدادًا صغيرة",
@@ -41,7 +41,7 @@
       "kicker_en": "The example",
       "title": "قوى ضخمة",
       "title_en": "Huge powers",
-      "duration": 24,
+      "duration": 32.48,
       "items": [
         "مثل 44427 أس 3456789",
         "تمثيله العشري نحو عشرين مليون رقم",
@@ -60,7 +60,7 @@
       "kicker_en": "The result",
       "title": "أعداد صغيرة فقط",
       "title_en": "Only small numbers",
-      "duration": 22,
+      "duration": 19.96,
       "items": [
         "كل خطوة تبقى في المدى",
         "فالحساب سريع",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "خذ الباقي مبكرًا",
       "title_en": "Reduce early",
-      "duration": 16,
+      "duration": 12.28,
       "items": [
         "الباقي في كل خطوة لا يغيّر النتيجة",
         "ويحفظ الحساب صغيرًا",
@@ -103,10 +103,10 @@
       "title_px": 78,
       "byline": "القسم ٩٫٧٫١",
       "url": "/book/mathematics-for-cs/ch09-number-theory/sec-the-ring-zn/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية حلقة الأعداد الصحيحة النمطية.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 6.06
     }
   ],
   "provenance": {

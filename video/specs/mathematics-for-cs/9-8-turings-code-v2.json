@@ -15,7 +15,7 @@
   ],
   "poster": {
     "scene": 0,
-    "at": 1.6
+    "at": 2.485
   },
   "scenes": [
     {
@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 34,
       "item_pad": 18,
-      "duration": 22,
+      "duration": 23.05,
       "items": [
         "في ١٩٤٠ سقطت فرنسا",
         "ووقفت بريطانيا وحدها",
@@ -41,7 +41,7 @@
       "kicker_en": "Cat and mouse",
       "title": "من يعرف مواقع الآخر؟",
       "title_en": "Who knows where",
-      "duration": 22,
+      "duration": 33.28,
       "items": [
         "الغوّاصات الألمانية تجوب المحيط",
         "تحاول إغراق سفن الإمداد",
@@ -60,7 +60,7 @@
       "kicker_en": "The secret",
       "title": "إنيجما كُسرت",
       "title_en": "Enigma was broken",
-      "duration": 24,
+      "duration": 33.28,
       "items": [
         "لم يُعلن السبب حتى ١٩٧٤",
         "مكتب الشفرات البولندي كسرها أولًا",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "المعلومات تحسم",
       "title_en": "Information decides",
-      "duration": 16,
+      "duration": 13.72,
       "items": [
         "الحرب حُسمت بالمعلومات",
         "وكسر الشفرة كان السرّ",
@@ -103,10 +103,10 @@
       "title_px": 78,
       "byline": "القسم ٩٫٩",
       "url": "/book/mathematics-for-cs/ch09-number-theory/sec-multiplicative-inverses-and-cancelling/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية النظائر الضربية والاختصار.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 5.86
     }
   ],
   "provenance": {

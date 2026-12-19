@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-10--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 10 slides (شرائح المحاضرة 10: القوائم وقابلية التغيير)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 10 · slides (المحاضرة 10 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "التغيير في المكان",
+      "kicker_en": "Changing in place",
+      "title": "الكائن نفسه يتغيّر",
+      "title_en": "The same object changes",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "القائمة تقبل التعديل",
+        "بتغيير عنصر أو إضافة",
+        "والاسم يشير إلى الكائن نفسه"
+      ],
+      "id": "mit-6100l-l10n-p01",
+      "reveal_at": "auto",
+      "narration": "في القائمة يمكنك أن تعدّل عنصرًا عند فهرسه، أو تضيف عنصرًا في نهايتها، دون أن تُنشئ قائمة جديدة: الكائن نفسه هو الذي يتغيّر، والاسم يبقى مشيرًا إليه. وهذا هو معنى قابلية التغيير. أما الصف والنص فلا يقبلان ذلك، وكل تعديل عليهما ينتج كائنًا جديدًا يُربط بالاسم من جديد.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "الأثر الجانبي",
+      "kicker_en": "Side effects",
+      "title": "دوال تُغيّر ولا تُرجع",
+      "title_en": "Functions that change and return nothing",
+      "title_px": 88,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "بعض الدوال تعدّل مدخلها",
+        "وقيمتها فارغة",
+        "وبعضها يعيد نسخة جديدة"
+      ],
+      "id": "mit-6100l-l10n-p02",
+      "reveal_at": "auto",
+      "narration": "بعض الدوال تعدّل القائمة في مكانها ولا تُرجع شيئًا، فتكون قيمتها القيمة الفارغة، ويسمّى ذلك أثرًا جانبيًا. وبعضها الآخر لا يمسّ القائمة، بل يبني نسخة جديدة مرتّبة ويُعيدها. والخلط بينهما خطأ شائع: تأخذ نتيجة دالة من النوع الأول فتجدها فارغة، لأن التغيير حدث في القائمة نفسها لا في القيمة المُعادة.",
+      "duration": 32.52
+    },
+    {
+      "template": "section",
+      "kicker": "النقطة والأسماء",
+      "kicker_en": "Dot notation",
+      "title": "دوال تخصّ الكائن",
+      "title_en": "Methods of an object",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "النقطة تعني: دالة هذا الكائن",
+        "وهي تعرف كائنها",
+        "فلا تحتاج تمريره"
+      ],
+      "id": "mit-6100l-l10n-p03",
+      "reveal_at": "auto",
+      "narration": "النقطة في الاستدعاء تعني أن هذه الدالة تخصّ الكائن الذي قبلها: إنها إحدى طرائقه، وتعرف الكائن الذي تعمل عليه، فلا تحتاج أن تمرّره وسيطًا. ومن هنا تفهم لماذا تكتب بعد اسم القائمة مباشرة. والفهم نفسه يفسّر لماذا تُرجع بعض الطرائق قيمة فارغة: عملها أثر في الكائن، لا قيمة جديدة تعيدها.",
+      "duration": 32.52
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "افهم ما يتغيّر",
+      "title_en": "Know what changes",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "القائمة كائن يقبل التعديل",
+        "والصف ثابت كالنص",
+        "وتتبّع الذاكرة يكشف اللبس"
+      ],
+      "id": "mit-6100l-l10n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: القائمة كائن قابل للتعديل، فتفيد في الحالات الديناميكية التي تنمو وتتغير، والصف ثابت كالنص، فيفيد في السجلات التي لا تتغير. ودوال القوائم قسمان: ما يعدّل في مكانه ولا يُرجع شيئًا، وما يبني نسخة جديدة. وحين تحتار، ارسم مخطط الذاكرة: هو الذي يفضح الفرق بين اسمين لكائن واحد وكائنين.",
+      "duration": 32.52
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ",
+      "title_en": "Cloning",
+      "title_px": 74,
+      "byline": "الصفحة التالية · المحاضرة 11: الأسماء المستعارة (Aliasing) والاستنساخ",
+      "url": "/book/mit-6100l/lecture-11/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l10n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نتابع الخيط نفسه: اسمان لكائن واحد، والنسخة التي تنقذك من تغيير لا تريده.",
+      "duration": 14.01
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-10--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

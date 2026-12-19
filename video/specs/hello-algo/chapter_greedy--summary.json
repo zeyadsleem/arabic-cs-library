@@ -1,0 +1,106 @@
+{
+  "id": "hello-algo/chapter_greedy--summary",
+  "book": "hello-algo",
+  "title": "Summary (ملخص)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Greedy (الجشع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/hello-algo/chapter_greedy--summary.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-greedy--summary-p01",
+      "kicker": "قرار محلي",
+      "kicker_en": "A local decision",
+      "title": "اختيار يلو الاختيار",
+      "title_en": "Choice after choice",
+      "items": [
+        "قرارات مثلى محليًّا في كل مرحلة",
+        "والمسألة تصغر جولة بعد جولة",
+        "حتى تُحلّ كاملة"
+      ],
+      "narration": "خلاصة الفصل: تُستخدم الخوارزميات الجشعة عادةً لحل مسائل التحسين، ومبدأها اتخاذ قرارات مثلى محليًّا في كل مرحلة، طمعًا في حلّ أمثل شامل. وهي تتخذ خيارًا جشعًا تلو الآخر على نحو تكراري، فتحوّل المسألة في كل جولة إلى مسألة أصغر حتى تُحلّ.",
+      "duration": 25.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-greedy--summary-p02",
+      "kicker": "السرعة والثمن",
+      "kicker_en": "Speed and price",
+      "title": "أسرع لكن بلا ضمان",
+      "title_en": "Faster, not safer",
+      "items": [
+        "كفاءتها عالية وزمنها أقلّ من البرمجة الديناميكية",
+        "لكنها قد تعطي حلولًا رديئة",
+        "في مجموعات فئات لا تناسبها"
+      ],
+      "narration": "ميزتها ليست سهولة التنفيذ فقط، بل كفاءتها العالية أيضًا، فزمنها أقلّ من زمن البرمجة الديناميكية عادةً. لكن الثمن أن ضمان الحلّ الأمثل ليس عامًّا: في مسألة تغيير العملات تضمن الحلّ الأمثل في بعض تركيبات الفئات، وقد تجد في تركيبات أخرى حلولًا رديئة للغاية.",
+      "duration": 26.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-greedy--summary-p03",
+      "kicker": "الشرطان",
+      "kicker_en": "The two conditions",
+      "title": "اختيار جشع وبنية مثلى",
+      "title_en": "Greedy choice, optimal structure",
+      "items": [
+        "خاصية الاختيار الجشع",
+        "والبنية الفرعية المثلى",
+        "وإثبات الأولى هو الصعوبة"
+      ],
+      "narration": "تتمتّع المسائل الصالحة للحلّ بالخوارزميات الجشعة بخاصيتين: خاصية الاختيار الجشع، وهي أن تؤدي الخيارات المثلى محليًّا إلى حلّ أمثل، والبنية الفرعية المثلى. وفي المسائل المعقّدة ليس إثبات خاصية الاختيار الجشع بالأمر البسيط، ودحضها أسهل من إثباتها كما في مسألة العملات. ولهذا تحتاج الاستراتيجية إلى برهان، وإلى اختبار على حالات كثيرة.",
+      "duration": 31.2,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-greedy--summary-p04",
+      "kicker": "ثلاث مسائل",
+      "kicker_en": "Three problems",
+      "title": "جزء وأقصر وثلاثات",
+      "title_en": "A fraction, the shorter bar, threes",
+      "items": [
+        "الحقيبة الكسرية تقبل الأجزاء",
+        "والسعة القصوى تحرّك الأقصر",
+        "والقطع يفضّل الثلاثات"
+      ],
+      "narration": "في التطبيقات: الحقيبة الكسرية تسمح باختيار أجزاء من العناصر، فتُحلّ جشعًا بترتيب العناصر حسب القيمة الوحدية، وتُثبت صحتها بالتناقض. ومسألة السعة القصوى تُحلّ بالتعداد الشامل بزمن تربيعي، وباستراتيجية تحرّك الحاجز الأقصر إلى الداخل في كل جولة ينزل الزمن إلى حدّ خطّي. ومسألة القطع تُستنتج لها استراتيجيتان: تقطيع كل ما هو أربعة أو أكثر، وجعل الثلاثة هي العامل المفضّل، مع مراعاة الباقي في الحالتين.",
+      "duration": 39.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-greedy--summary-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الملحق",
+      "title_en": "Appendix",
+      "title_px": 88,
+      "byline": "hello-algo · الملحق",
+      "url": "/book/hello-algo/chapter_appendix/index/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "بهذا ينتهي الكتاب. في الصفحة التالية الملحق: مواد مرجعية وتثبيت ومصطلحات.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
+}

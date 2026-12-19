@@ -1,0 +1,105 @@
+{
+  "id": "mooc/mooc-p3-3-more-loops",
+  "book": "mooc",
+  "title": "More Loops (المزيد عن الحلقات)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 3 · More Loops (الجزء 3 · المزيد عن الحلقات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "kicker": "الجزء 3 · القسم الثالث",
+      "kicker_en": "Part 3 · Section 3",
+      "title": "حلقة بشرط في رأسها",
+      "title_en": "A loop with its condition on top",
+      "duration": 28.0,
+      "items": [
+        "while بشرط تتوقف حين يفشل الشرط",
+        "فلا نحتاج break لكل خروج",
+        "والشرط يُفحص قبل كل دورة"
+      ],
+      "narration": "بعد while True ننتقل إلى الصورة الأكثر شيوعًا: حلقة while يليها شرط في رأسها. وهي تفحص الشرط قبل كل دورة، فإن كان صحيحًا نفّذت الكتلة ثم عادت لتفحصه من جديد، وإن كان خاطئًا توقفت. وبهذا لا نحتاج أمر خروج في كل مرة.",
+      "id": "mooc-p3-3-more-loops-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "منطق التوقف",
+      "kicker_en": "Stopping logic",
+      "title": "متى تتوقف الحلقة",
+      "title_en": "When the loop stops",
+      "duration": 28.0,
+      "items": [
+        "شيء داخل الحلقة يجب أن يتغيّر",
+        "وإلّا بقي الشرط صحيحًا للأبد",
+        "فتُسمّى حلقة لا تنتهي"
+      ],
+      "narration": "لكل حلقة بشرط شيء يجب أن يتغيّر داخل جسمها، وإلّا بقي الشرط صحيحًا إلى الأبد وصارت حلقة لا تنتهي. وأشهر صور التغيّر أن يزيد عدّاد في كل دورة، أو أن يقرأ البرنامج إدخالًا جديدًا يغيّر الحالة التي يفحصها الشرط.",
+      "id": "mooc-p3-3-more-loops-p02",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "حلقة على مدى",
+      "kicker_en": "Looping over a range",
+      "title": "من نقطة إلى نقطة",
+      "title_en": "From one point to another",
+      "duration": 28.0,
+      "items": [
+        "الدالة range تعطي سلسلة أعداد",
+        "ويمكن تحديد البداية والنهاية والخطوة",
+        "والحلقة تمرّ عليها واحدة واحدة"
+      ],
+      "narration": "حين نعرف عدد الدورات مسبقًا نستعمل range، وهي تعطي سلسلة أعداد تبدأ من قيمة وتنتهي قبل قيمة أخرى، ويمكن تحديد خطوة بينها. فتمرّ الحلقة على الأعداد واحدًا واحدًا، وهو ما يجعل التكرار على مدى معروف أقصر وأوضح من إدارة عدّاد يدويًّا.",
+      "id": "mooc-p3-3-more-loops-p03",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "متى أيّهما",
+      "kicker_en": "Which loop",
+      "title": "أيّ حلقة أستعمل",
+      "title_en": "Which loop to use",
+      "duration": 28.0,
+      "items": [
+        "range حين يكون العدد معروفًا",
+        "while حين يتوقّف على شرط",
+        "والاختيار الصحيح يقصّر الشيفرة"
+      ],
+      "narration": "الاختيار بين الصورتين يعتمد على ما تعرفه قبل الحلقة: إن كان عدد الدورات معروفًا فالحلقة على مدى أوضح، وإن كان التوقف يعتمد على شرط يتغيّر أثناء التشغيل فحلقة بشرط هي المناسبة. والاختيار الصحيح يجعل الشيفرة أقصر وأسهل في القراءة، لا مجرّد شكل مختلف.",
+      "id": "mooc-p3-3-more-loops-p04",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mooc-p3-3-more-loops-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "محرر Visual Studio Code",
+      "title_en": "The Visual Studio Code editor",
+      "title_px": 78,
+      "byline": "الجزء 4 · القسم الأول · محرر Visual Studio Code ومفسر Python وأداة التصحيح",
+      "url": "/book/mooc/part-4/1-vscode/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية",
+      "narration": "في الصفحة التالية ننتقل إلى محرر Visual Studio Code.",
+      "reveal_at": "auto",
+      "duration": 5.0
+    }
+  ],
+  "provenance": {
+    "page": "content/mooc/part-3--3-more-loops.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

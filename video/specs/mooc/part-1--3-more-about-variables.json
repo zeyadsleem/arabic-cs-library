@@ -1,0 +1,236 @@
+{
+ "id": "mooc/part-1--3-more-about-variables",
+ "book": "mooc",
+ "title": "More About Variables (المزيد عن المتغيّرات)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 1 · Getting Started (الجزء 1 · البدء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-1-3-p01",
+   "eyebrow": "القيمة والنوع والطباعة",
+   "eyebrow_en": "Value, type and printing",
+   "title": "المزيد عن المتغيّرات",
+   "title_en": "More About Variables",
+   "title_px": 96,
+   "byline": "الجزء 1 · القسم الثالث · المزيد عن المتغيّرات",
+   "lede": "قيمة المتغيّر تتغيّر، ولكل قيمة نوع، وللطباعة صيغ أكثر مما يبدو.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "قيم يأخذها المتغيّر الواحد"
+    },
+    {
+     "value": "2",
+     "label": "نوعان: نص وعدد"
+    },
+    {
+     "value": "1",
+     "label": "حرف يفتح باب التنسيق"
+    }
+   ],
+   "narration": "المتغيّر ليس صندوقًا ثابتًا: قيمته تتغيّر، وله نوع يحدّد ما يجوز عليه من عمليات، وطباعة النتيجة تحتاج صيغة تناسب النوع. في هذا القسم نمرّ على الثلاثة، وننتهي إلى صيغة طباعة أوضح من الدمج بالفاصلة.",
+   "reveal_at": "auto",
+   "duration": 21.66
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-3-p02",
+   "kicker": "الجزء 1 · القسم الثالث",
+   "kicker_en": "Part 1 · Section 3",
+   "title": "الإسناد والترميز الثابت",
+   "title_en": "Assignment and hard-coding",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الإسناد يضع قيمة في متغيّر",
+    "والقيمة قد تُبنى من متغيّرات أخرى",
+    "وما يُكتب في الشيفرة لا يتغيّر"
+   ],
+   "code": "given_name = \"Paul\"\nfamily_name = \"Python\"\nname = given_name + \" \" + family_name\nprint(name)",
+   "code_caption": "الاسم الكامل يُبنى من جزأين",
+   "narration": "تكون القيمة أحيانًا من المستخدم، وأحيانًا مكتوبة في الشيفرة نفسها. هنا نبني الاسم الكامل من اسمين مخزّنين، ونضيف بينهما مسافة. والقيم المكتوبة في الشيفرة لا تتغيّر مع التشغيل، ويُسمّى ذلك ترميزًا ثابتًا للبيانات.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-3-p03",
+   "kicker": "الجزء 1 · القسم الثالث",
+   "kicker_en": "Part 1 · Section 3",
+   "title": "القيمة تتغيّر",
+   "title_en": "The value changes",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "كل إسناد جديد يستبدل القديم",
+    "ويمكن بناء الجديد من القديم",
+    "فالمتغيّر يتطوّر خلال التشغيل"
+   ],
+   "code": "word = input(\"Please type in a word: \")\nprint(word)\nword = word + \"!!!\"\nprint(word)",
+   "code_caption": "الكلمة نفسها بعد إضافة علامات التعجّب",
+   "narration": "أثناء التشغيل يأخذ المتغيّر قيمًا متتابعة، وكل إسناد جديد يستبدل ما قبله. ويمكن أن تُبنى القيمة الجديدة من القديمة: نقرأ كلمة، نطبعها، ثم نضيف إليها ثلاث علامات تعجّب، فتصير القيمة الجديدة كلمة أطول، لا كلمة أخرى.",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-3-p04",
+   "kicker": "الجزء 1 · القسم الثالث",
+   "kicker_en": "Part 1 · Section 3",
+   "title": "الأعداد الصحيحة",
+   "title_en": "Integers",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "العدد الصحيح بلا جزء عشري",
+    "ويُكتب بلا علامات تنصيص",
+    "والتنصيص يجعله سلسلة نصية"
+   ],
+   "code": "age = 24\nprint(age)",
+   "code_caption": "عدد لا سلسلة",
+   "narration": "الأعداد الصحيحة أعداد بلا جزء عشري، مثل أربعة وعشرين، أو صفر، أو خمسة عشر سالبًا. وتُكتب بلا علامات تنصيص. فلو أحطتها بتنصيص لصارت سلسلة نصية تحمل أرقامًا، لا عددًا يمكن الحساب به.",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-3-p05",
+   "kicker": "الجزء 1 · القسم الثالث",
+   "kicker_en": "Part 1 · Section 3",
+   "title": "النوع يهمّ",
+   "title_en": "Why the type matters",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الجمع يجمع الأعداد ويدمج النصوص",
+    "فالنتيجتان مختلفتان تمامًا",
+    "وبعض العمليات ترفض النوع الخاطئ"
+   ],
+   "code": "number1 = 100\nnumber2 = \"100\"\nprint(number1 + number1)\nprint(number2 + number2)",
+   "code_caption": "مئتان، ثم مئة مئة",
+   "narration": "لماذا يهمّ النوع؟ لأن العملية نفسها تعطي نتيجتين مختلفتين: مئة عددًا زائد مئة عدد تساوي مئتين، أما السلسلة النصية مئة فتُدمج مع نظيرتها فتصير مئة مئة. وبعض العمليات ترفض النوع تمامًا، كقسمة سلسلة نصية على عدد.",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-3-p06",
+   "kicker": "الجزء 1 · القسم الثالث",
+   "kicker_en": "Part 1 · Section 3",
+   "title": "التحويل إلى نص",
+   "title_en": "Converting to text",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "دالة str تحوّل العدد إلى سلسلة",
+    "أو فاصلة تفصل القيم في الطباعة",
+    "فالفاصلة تضيف مسافة تلقائيًا"
+   ],
+   "code": "result = 10 * 25\nprint(\"The result is \" + str(result))\nprint(\"The result is\", result)",
+   "code_caption": "طريقتان للنتيجة نفسها",
+   "narration": "لا يمكن دمج نص بعدد بعلامة الجمع، فالحاسوب يرفض خلط النوعين. والحل أن نحوّل العدد إلى سلسلة نصية بدالة str ثم ندمج. أو نضع فاصلة بين القيم داخل الطباعة، فتتولّى الطباعة العرض وتضيف مسافة بين الأجزاء.",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-3-p07",
+   "kicker": "الجزء 1 · القسم الثالث",
+   "kicker_en": "Part 1 · Section 3",
+   "title": "السلاسل ذات البادئة",
+   "title_en": "f-strings",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "حرف قبل السلسلة يفتح التنسيق",
+    "والأقواس المعقوفة تحمل المتغيّرات",
+    "فيتكوّن النص كما تريده"
+   ],
+   "code": "name = \"Mark\"\nage = 37\nprint(f\"Hi {name}, you are {age} years old.\")",
+   "code_caption": "النص والمتغيّرات في سلسلة واحدة",
+   "narration": "الصيغة الأقوى هي السلسلة النصية ذات البادئة f: حرف واحد قبل علامة التنصيص يخبر بايثون أن ما بعدها سلسلة تُنسَّق، وكل اسم بين قوسين معقوفين داخلها تُوضع قيمته في مكانه. فتحصل على الجملة كما تريدها، بلا فواصل زائدة ولا تحويلات.",
+   "reveal_at": "auto",
+   "duration": 25.48
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-3-p08",
+   "kicker": "الجزء 1 · القسم الثالث",
+   "kicker_en": "Part 1 · Section 3",
+   "title": "الأعداد العشرية",
+   "title_en": "Floating point numbers",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "العدد العشري يحمل نقطة عشرية",
+    "ويعمل كالعدد الصحيح غالبًا",
+    "والقسمة تعطي عشريًا دائمًا"
+   ],
+   "code": "number1 = 2.5\nnumber2 = -1.25\nmean = (number1 + number2) / 2\nprint(f\"Mean: {mean}\")",
+   "code_caption": "متوسط عددين عشريين",
+   "narration": "الأعداد العشرية هي الأعداد التي تحمل نقطة عشرية، وتُستخدم بالطريقة نفسها تقريبًا. وحين تظهر في أي حساب تصير النتيجة عشرية، والقسمة العادية تعطي عددًا عشريًا حتى بين عددين صحيحين.",
+   "reveal_at": "auto",
+   "duration": 18.47
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-1-3-p09",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاثة أبواب في المتغيّر",
+   "title_en": "Three doors into a variable",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "القيمة تتغيّر بالإسناد الجديد",
+    "والنوع يحدّد ما تجوز عليه العملية",
+    "والبادئة تنسّق الطباعة"
+   ],
+   "narration": "خلاصة: قيمة المتغيّر تتغيّر، ونوعه يحدّد ما يجوز عليه من عمليات، وصيغة البادئة f هي أسهل ما تُنسّق به الطباعة. هذه الثلاثة سترافقك في بقية الدورة.",
+   "reveal_at": "auto",
+   "duration": 16.56
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-1-3-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العمليات الحسابية",
+   "title_en": "Arithmetic Operations",
+   "title_px": 84,
+   "byline": "الجزء 1 · القسم الرابع · العمليات الحسابية",
+   "url": "/book/mooc/part-1/4-arithmetic-operations/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نحسب: المشغّلات الحسابية، وترتيب العمليات، وقراءة الأعداد من المستخدم.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-1--3-more-about-variables.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

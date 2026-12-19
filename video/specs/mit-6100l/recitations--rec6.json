@@ -1,0 +1,119 @@
+{
+  "id": "mit-6100l/recitations--rec6",
+  "book": "mit-6100l",
+  "title": "Recitation 6 (الجلسة التطبيقية 6: الأسماء المستعارة والاستنساخ وقوائم الفهم)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Recitation 6 (الجلسة التطبيقية 6)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "مراجعة · النسخ",
+      "kicker_en": "Recap · copying",
+      "title": "الاسم المستعار والنسخة",
+      "title_en": "The alias and the copy",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الإسناد في المتغيّر يشارك الكائن",
+        "والاستنساخ هو الخيار الآمن",
+        "وسطحي وعميق"
+      ],
+      "id": "mit-6100l-rec6-p01",
+      "reveal_at": "auto",
+      "narration": "تعيد الجلسة على الأسماء المستعارة: اسمان يشيران إلى القائمة نفسها، فالتغيير من أحدهما يظهر في الآخر، والإسناد في الأنواع القابلة للتغيير لا ينسخ. والاستنساخ هو الخيار الآمن، لكن انتبه إلى عمقه: النسخة السطحية تنسخ المستوى الأول فقط، فتبقى البنى الداخلية مشتركة، والنسخة العميقة تنسخ كل مستوى.",
+      "duration": 29.92
+    },
+    {
+      "template": "section",
+      "kicker": "أثناء المرور",
+      "kicker_en": "While iterating",
+      "title": "لا تعدّل ما تمرّ عليه",
+      "title_en": "Do not change what you walk over",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "التعديل أثناء الحلقة يفسد المرور",
+        "فامرر على نسخة",
+        "وميّز بين الترتيب المعدِّل والمرتِّب"
+      ],
+      "id": "mit-6100l-rec6-p02",
+      "reveal_at": "auto",
+      "narration": "القاعدة العملية التي تختم بها الجلسة هذا الباب: لا تعدّل قائمة وأنت تمرّ عليها في حلقة، لأن الحلقة تحسب مواضعها على قائمة تتغيّر تحت يدها. وإن اضطررت، فامرر على نسخة. وهنا يظهر فرق صغير عظيم الأثر: طريقة ترتّب القائمة في مكانها ولا تُرجع شيئًا، وأخرى تُرجع قائمة جديدة مرتّبة وتترك الأصل.",
+      "duration": 33.17
+    },
+    {
+      "template": "section",
+      "kicker": "قوائم الفهم",
+      "kicker_en": "Comprehensions",
+      "title": "قائمة في تعبير",
+      "title_en": "A list in one expression",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "من بنية موجودة إلى قائمة",
+        "مع شرط اختياري",
+        "والمعاملات الافتراضية تسهّل النداء"
+      ],
+      "id": "mit-6100l-rec6-p03",
+      "reveal_at": "auto",
+      "narration": "ثم تعرض الجلسة قوائم الفهم: طريقة أقصر لبناء قائمة جديدة من بنية موجودة، بمرور وشرط اختياري في تعبير واحد. ومعها المعاملات الافتراضية في الدوال: معامل له قيمة تُستعمل إن لم تمرّر شيئًا، فيبقى النداء العادي قصيرًا وتظهر التفاصيل عند الحاجة فقط.",
+      "duration": 26.67
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الجلسة",
+      "eyebrow_en": "Session summary",
+      "title": "اختبر قبل أن تصحّح",
+      "title_en": "Test before you debug",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اختبار وحدات وانحدار وتكامل",
+        "وصندوق أسود وصندوق زجاجي",
+        "وأثر المكدّس يدلّك"
+      ],
+      "id": "mit-6100l-rec6-p04",
+      "reveal_at": "auto",
+      "items_note": "",
+      "narration": "تنتهي الجلسة بالاختبار وتصحيح الأخطاء: اكتب شيفرة قابلة للتفكيك، واختبر كل دالة وحدها، وأضف اختبارًا لكل خطأ تعثر عليه، واختبر من الأعلى أن البرنامج يفعل ما تريد. وصمّم الحالات من دون النظر في الشيفرة مرة، ومن الشيفرة مرة، ولا تنسَ الحالات الحدّية. وحين يظهر خطأ، اطبع القيم واقرأ أثر المكدّس.",
+      "duration": 32.52
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجلسة التطبيقية 7: الاستثناءات والتأكيدات، والقواميس",
+      "title_en": "Recitation 7",
+      "title_px": 66,
+      "byline": "الصفحة التالية · الجلسة التطبيقية 7: الاستثناءات والتأكيدات، والقواميس",
+      "url": "/book/mit-6100l/recitations/rec7/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-rec6-p05",
+      "reveal_at": "auto",
+      "narration": "في الجلسة القادمة نتعامل مع ما يفسد أثناء التشغيل: الاستثناءات والتأكيدات، ثم القواميس.",
+      "duration": 11.38
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/recitations--rec6.md",
+    "narration_source": "Written for this film from that page's own Arabic recap text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-13--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 13 slides (شرائح المحاضرة 13: الاستثناءات والتأكيدات)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 13 · slides (المحاضرة 13 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "الاستثناءات",
+      "kicker_en": "Exceptions",
+      "title": "حين يفسد شيء",
+      "title_en": "When something goes wrong",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "خطأ وقت التشغيل يقطع البرنامج",
+        "فنحيط السطر بكتلة محاولة",
+        "ونعالج النوع المتوقّع"
+      ],
+      "id": "mit-6100l-l13n-p01",
+      "reveal_at": "auto",
+      "narration": "الاستثناء خطأ يحدث أثناء التشغيل فيقطع البرنامج: قسمة على صفر، أو نص يصل حيث تتوقع رقمًا، أو ملف غير موجود. نحيط الأسطر التي قد تفشل بكتلة محاولة، ونعالج بعدها نوع الخطأ المتوقع، ويمكن أن نضيف كتلة تنفَّذ إن لم يحدث خطأ وكتلة تُنفَّذ في كل الأحوال. والأهم أن تعالج النوع الذي تعرفه، لا أن تلتقط كل شيء بصمت.",
+      "duration": 37.73
+    },
+    {
+      "template": "section",
+      "kicker": "متى ترفع",
+      "kicker_en": "When to raise",
+      "title": "أبلغ ولا تُخف",
+      "title_en": "Report, do not hide",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المدخل السيّئ يستحق استثناءً",
+        "والتقاط كل شيء يخفي العطل",
+        "والرسالة الجيدة تدلّ على الموضع"
+      ],
+      "id": "mit-6100l-l13n-p02",
+      "reveal_at": "auto",
+      "narration": "إذا زوّد المستخدم البرنامج ببيانات سيّئة، فارفع استثناءً بدل أن تترك الحساب ينفجر في مكان بعيد عن السبب. والمعالجة ليست تبريرًا لالتقاط كل شيء: التقاط الخطأ ثم السكوت عنه يخفي عطلًا حقيقيًا ويجعل تتبعه أصعب. والرسالة الجيدة تقول ما الذي فشل، حتى يعرف من يقرأ الأثر من أين يبدأ البحث.",
+      "duration": 32.52
+    },
+    {
+      "template": "section",
+      "kicker": "التأكيدات",
+      "kicker_en": "Assertions",
+      "title": "شرط في العقد",
+      "title_en": "A clause in the contract",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "أداة برمجة دفاعية",
+        "تفرض شرطًا على المدخلات",
+        "وتكشف الخطأ عند موضعه"
+      ],
+      "id": "mit-6100l-l13n-p03",
+      "reveal_at": "auto",
+      "narration": "التأكيد أداة برمجة دفاعية: تضع شرطًا يجب أن يتحقق، فإن لم يتحقق توقّف البرنامج عند السطر نفسه. وبه تفرض عقدًا بينك وبين من يستخدم دالتك: هذه أنواع الوسائط المقبولة، وهذه خصائص البنية التي تعمل عليها، وهذه قيود القيمة المُعادة. وقيمته أنه يكشف الخطأ عند موضعه لا بعد مئة سطر، وهو مكمّل للاختبار لا بديل عنه.",
+      "duration": 35.78
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "لكل أداة موضعها",
+      "title_en": "Each tool has its place",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الاستثناء لمدخل غير متوقّع",
+        "والتأكيد لخطأ في البرمجة",
+        "وكلاهما يجعل الموضع واضحًا"
+      ],
+      "id": "mit-6100l-l13n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: الاستثناء لمعالجة ما لا تتحكم به، كمدخل مستخدم أو ملف مفقود، حين لا تريد أن يتوقف البرنامج. والتأكيد لخطأ في البرمجة نفسها، حين يجب أن يتوقف عند أول خرق للعقد. والاثنان يخدمان غاية واحدة: أن يظهر الخطأ في موضعه وبوصف واضح، لا أن يظهر بعد ساعات على هيئة نتيجة غريبة.",
+      "duration": 33.82
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 14: القواميس",
+      "title_en": "Dictionaries",
+      "title_px": 92,
+      "byline": "الصفحة التالية · المحاضرة 14: القواميس",
+      "url": "/book/mit-6100l/lecture-14/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l13n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة ننتقل إلى نوع يربط المفاتيح بالقيم، بدل أن يربط المواضع بالفهارس.",
+      "duration": 12.26
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-13--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}
