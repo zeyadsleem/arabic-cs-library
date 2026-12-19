@@ -6159,6 +6159,26 @@
       "sha256": "03ab4253c8cabc9908085d5f625f036c253a469f721179202ee1f24324cb123c",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_hashing/hash_map/": {
+      "label": "الفصل السادس · جدول التجزئة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_hashing--hash_map.mp4",
+      "poster": "/media/hello-algo/chapter_hashing--hash_map-poster.jpg",
+      "captions": "/media/hello-algo/chapter_hashing--hash_map.ar.vtt",
+      "duration": "1:59",
+      "bytes": 2596321,
+      "sha256": "703f6ce4a84e17db81a5d81459a6869ce0968c7f6414ea972fa4d26128d3b124",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_hashing/hash_algorithm/": {
+      "label": "الفصل السادس · خوارزمية التجزئة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_hashing--hash_algorithm.mp4",
+      "poster": "/media/hello-algo/chapter_hashing--hash_algorithm-poster.jpg",
+      "captions": "/media/hello-algo/chapter_hashing--hash_algorithm.ar.vtt",
+      "duration": "3:06",
+      "bytes": 3948173,
+      "sha256": "9bc1d434eb7c1d179b17283967a9dd742041c38972b19a9c6dd627a00c3f1446",
+      "added": "2026-12-19"
+    },
     "/book/hello-algo/chapter_stack_and_queue/stack/": {
       "label": "الفصل الخامس · المكدس",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_stack_and_queue--stack.mp4",

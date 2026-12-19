@@ -142,6 +142,7 @@ hello-algo/chapter_data_structure--character_encoding.json	content/hello-algo/ch
 hello-algo/chapter_sorting--summary.json	content/hello-algo/chapter_sorting--summary.md	160.00	5	5	146.76	-13.24	1.25
 mathematics-for-cs/4-0-overview.json	content/mathematics-for-cs/ch04-math-data-types--index.md	65.00	4	4	78.00	+13.00	1.00
 hello-algo/chapter_stack_and_queue--summary.json	content/hello-algo/chapter_stack_and_queue--summary.md	121.00	5	5	108.07	-12.93	1.25
+hello-algo/chapter_hashing--hash_algorithm.json	content/hello-algo/chapter_hashing--hash_algorithm.md	186.00	5	5	173.58	-12.42	1.25
 mathematics-for-cs/3-4-algebra-of-propositions.json	content/mathematics-for-cs/ch03-logical-formulas--sec-algebra-of-propositions.md	84.00	5	5	96.00	+12.00	1.25
 mathematics-for-cs/7-6-6-number-labels.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-number-labels.md	84.00	5	5	96.00	+12.00	1.25
 hello-algo/chapter_stack_and_queue--deque.json	content/hello-algo/chapter_stack_and_queue--deque.md	126.00	5	5	114.08	-11.92	1.25
@@ -274,6 +275,7 @@ devops-roadmap/growth--devsecops.json	content/devops-roadmap/growth--devsecops.m
 hono/middleware-builtin--method-override.json	content/hono/middleware-builtin--method-override.md	32.00	4	4	27.63	-4.37	1.00
 devops-roadmap/projects--container-best-practices.json	content/devops-roadmap/projects--container-best-practices.md	84.00	8	8	79.70	-4.30	2.00
 hono/getting-started--netlify.json	content/hono/getting-started--netlify.md	32.00	4	4	27.72	-4.28	1.00
+hello-algo/chapter_hashing--hash_map.json	content/hello-algo/chapter_hashing--hash_map.md	119.00	5	5	114.76	-4.24	1.25
 hono/helpers--conninfo.json	content/hono/helpers--conninfo.md	27.00	4	4	22.76	-4.24	1.00
 kinney/aws.json	content/kinney/aws--index.md	155.00	10	10	150.76	-4.24	2.50
 devops-roadmap/projects--kubernetes-operator.json	content/devops-roadmap/projects--kubernetes-operator.md	69.00	6	6	64.79	-4.21	1.50
