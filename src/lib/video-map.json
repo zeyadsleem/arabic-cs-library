@@ -660,7 +660,7 @@
       "added": "2026-12-12"
     },
     "/book/better-auth/concepts/index/": {
-      "label": "الفيديو الثاني · المفاهيم",
+      "label": "الفيديو الثاني · API",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/better-auth--concepts--index-v2.mp4",
       "poster": "/media/better-auth/concepts--index-poster.jpg",
       "captions": "/media/better-auth/concepts--index.ar.vtt",
@@ -1289,7 +1289,7 @@
       "added": "2026-12-12"
     },
     "/book/dive-into-systems/c0-introduction/index/": {
-      "label": "الفيديو الأول · ما هو نظام الحاسوب؟",
+      "label": "الفيديو الأول · مقدّمة",
       "src": "https://archive.org/download/arabic-cs-library-videos/dive-into-systems--c0-introduction--index-v2-lufs1.mp4",
       "poster": "/media/dive-into-systems/c0-introduction--index-poster.jpg",
       "captions": "/media/dive-into-systems/c0-introduction--index.ar.vtt",
@@ -1626,7 +1626,7 @@
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/basic/": {
-      "label": "الفيديو الأول · أول تطبيق بـ Hono",
+      "label": "الفيديو الأول · البدء",
       "src": "https://archive.org/download/arabic-cs-library-videos/hono--getting-started--basic-v3-lufs1.mp4",
       "poster": "/media/hono/getting-started--basic-poster.jpg",
       "captions": "/media/hono/getting-started--basic.ar.vtt",
@@ -1653,7 +1653,7 @@
       "duration": "1:30",
       "poster": "/media/hono/getting-started--index-poster.jpg",
       "captions": "/media/hono/getting-started--index.ar.vtt",
-      "label": "البدء مع هونو",
+      "label": "Hono",
       "added": "2026-12-14"
     },
     "/book/hono/getting-started/netlify/": {
@@ -2198,7 +2198,7 @@
       "added": "2026-12-13"
     },
     "/book/kinney/storybook/typeset/": {
-      "label": "الفيديو الثامن عشر · مقياس التنضيد في مكوّن واحد",
+      "label": "الفيديو الثامن عشر · إضافة ضبط الخطوط",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--storybook--typeset-v2.mp4",
       "poster": "/media/kinney/storybook--typeset-poster.jpg",
       "captions": "/media/kinney/storybook--typeset.ar.vtt",
@@ -2228,7 +2228,7 @@
       "added": "2026-12-13"
     },
     "/book/kinney/visual-studio-code/built-in-problem-matchers/": {
-      "label": "الفيديو العشرون · المخرجات تصبح أخطاء",
+      "label": "الفيديو العشرون · مطابِقات المشكلات المدمجة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--visual-studio-code--built-in-problem-matchers-v2.mp4",
       "poster": "/media/kinney/visual-studio-code--built-in-problem-matchers-poster.jpg",
       "captions": "/media/kinney/visual-studio-code--built-in-problem-matchers.ar.vtt",
@@ -4240,7 +4240,7 @@
       "added": "2026-12-14"
     },
     "/book/ostep/file-integrity/index/": {
-      "label": "الفيديو الخامس والأربعون · بياناتك كما كتبتها",
+      "label": "الفيديو الخامس والأربعون · سلامة البيانات وحمايتها",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/ostep--file-integrity--index-v2.mp4",
       "poster": "/media/ostep/file-integrity--index-poster.jpg",
       "captions": "/media/ostep/file-integrity--index.ar.vtt",
@@ -4723,7 +4723,7 @@
       "added": "2026-12-12"
     },
     "/book/select-star-sql/frontmatter/index/": {
-      "label": "مقدمة الكتاب · تعلّم SQL بالقراءة والتمرين",
+      "label": "مقدمة الكتاب · الدافع",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/select-star-sql--frontmatter--index-v3.mp4",
       "poster": "/media/select-star-sql/frontmatter--index-poster.jpg",
       "captions": "/media/select-star-sql/frontmatter--index.ar.vtt",
@@ -4743,7 +4743,7 @@
       "added": "2026-12-12"
     },
     "/book/select-star-sql/innocence/index/": {
-      "label": "الفصل الثالث · ادّعاءات البراءة",
+      "label": "الفصل الثالث · براءة محتملة",
       "src": "https://archive.org/download/arabic-cs-library-videos/select-star-sql--innocence--index-v3.mp4",
       "poster": "/media/select-star-sql/innocence--index-poster.jpg",
       "captions": "/media/select-star-sql/innocence--index.ar.vtt",
@@ -5200,7 +5200,7 @@
       "added": "2026-12-17"
     },
     "/book/mathematics-for-cs/ch06-state-machines/sec-applications/": {
-      "label": "الفصل السادس · الجزء الثالث · تطبيقات",
+      "label": "الفصل السادس · الجزء الثالث · تطبيقات طقس التزاوج",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/mathematics-for-cs--ch06-state-machines--sec-applications.mp4",
       "poster": "/media/mathematics-for-cs/ch06-state-machines--sec-applications-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch06-state-machines--sec-applications.ar.vtt",
@@ -5350,7 +5350,7 @@
       "added": "2026-12-18"
     },
     "/book/mathematics-for-cs/ch09-number-theory/sec-the-pulverizer/": {
-      "label": "القسم ٩٫٢٫٢ · خوارزمية الطحن",
+      "label": "القسم ٩٫٢٫٢ · المُسحِق",
       "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-the-pulverizer.mp4",
       "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-the-pulverizer-poster.jpg",
       "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-the-pulverizer.ar.vtt",
