@@ -281,15 +281,17 @@ def main(argv=None):
             f"names: " + "; ".join(record.get("problems") or ["judged not a pass"]))
 
     unjudged = spec_count() - len(specs)
-    print(f"poster-follows-spec: {judged} spec(s) changed in a way that moves the poster, "
-          f"{judged - len(problems)} clean, {len(problems)} problem(s); "
+    print(f"poster-follows-spec: against base {args.base}, {judged} spec(s) changed in a way "
+          f"that moves the poster, {judged - len(problems)} clean, {len(problems)} problem(s); "
           f"{clean} changed without moving it")
     print(f"poster-follows-spec: {same_bytes} of the judged kept a byte-identical poster and "
           f"were passed by the frame comparison - the right frame is not required to move; "
           f"{len(unjudged_frame)} could not be judged because the frame comparison was "
           f"unavailable, and are neither clean nor problems")
-    print(f"poster-follows-spec: {unjudged} spec(s) not changed on this branch are unjudged "
-          f"here - they are judged when built, and by check_poster_from_film in the sweep")
+    print(f"poster-follows-spec: {unjudged} spec(s) not changed against {args.base} are "
+          f"unjudged here - this gate reads a diff and cannot see them; they are judged when "
+          f"built, and by check_poster_from_film in the sweep. A green here is a statement "
+          f"about the diff, not about the tree")
     judged_margin, auto_margin, risks = margin_risks()
     print(f"poster-follows-spec: {judged_margin} spec(s) have a hand-written poster.at and a "
           f"numeric reveal_at to measure a margin on; {auto_margin} have an auto reveal, whose "

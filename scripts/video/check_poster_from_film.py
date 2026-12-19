@@ -403,10 +403,18 @@ def main():
         unnamed = sorted(f for f in files if f not in by_path)
         wanted = sorted({by_path[f] for f in touched})
         if unnamed:
-            print(f"poster-from-film: {len(unnamed)} file(s) under static/media are not named "
-                  f"as a poster by any row, so they are not judged here:", flush=True)
+            # Not a finding, and it must not read like one. A wiring commit adds a poster
+            # and its caption together, so every such commit printed "N file(s) ... are not
+            # named as a poster by any row" over three .ar.vtt files that are exactly where
+            # they belong - the shape of an orphan report, over a clean tree. Whether a media
+            # file is named by a row is check-video.mjs's video-file-orphan; this gate's only
+            # business with it is that it is not a poster.
+            print(f"poster-from-film: {len(unnamed)} changed file(s) under static/media are "
+                  f"outside this gate's population - a caption, a film or another medium, not "
+                  f"a poster - so they are not judged here and are not findings. A media file "
+                  f"no row names is video-file-orphan's, in check-video.mjs:", flush=True)
             for f in unnamed[:10]:
-                print(f"  {f}", flush=True)
+                print(f"  outside this gate  {f}", flush=True)
         if not wanted:
             print("poster-from-film: no poster changed on this branch, nothing to judge.")
             return 0
@@ -465,11 +473,16 @@ def main():
                           "unjudged": [{"key": k, "reason": w} for k, w in unjudged]},
                          ensure_ascii=False, indent=1))
     if args.changed:
-        print(f"poster-from-film: {len(touched)} poster(s) changed, {len(judged)} judged. "
-              f"The two numbers have to agree.", flush=True)
-    print(f"poster-from-film: {len(judged)} poster(s) judged, {len(failing)} not a usable "
-          f"frame of their own film; {len(unjudged)} could not be judged. The judged count is "
-          f"the coverage.",
+        print(f"poster-from-film: {len(touched)} poster(s) changed against {args.base}, "
+              f"{len(judged)} judged. The two numbers have to agree.", flush=True)
+    # The base belongs on the verdict, not only on a line above it: this gate cannot run
+    # over the whole tree in a push (it needs the films), so a green here is a statement
+    # about one diff. Saying which diff is what lets a reader tell "nothing to judge" from
+    # "judged and clean".
+    scope = f" against {args.base}" if args.changed else " over every row in the map"
+    print(f"poster-from-film: {len(judged)} poster(s) judged{scope}, {len(failing)} not a "
+          f"usable frame of their own film; {len(unjudged)} could not be judged. The judged "
+          f"count is the coverage.",
           flush=True)
     if unjudged:
         total = len(judged) + len(unjudged)
