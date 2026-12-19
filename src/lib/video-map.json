@@ -5512,12 +5512,12 @@
     },
     "/book/database-foundations/model-logisch/index/": {
       "label": "الفيديو السابع عشر · النموذج المنطقي للبيانات",
-      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-logisch--index.mp4",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-logisch--index-v2.mp4",
       "poster": "/media/database-foundations/model-logisch--index-poster.jpg",
       "captions": "/media/database-foundations/model-logisch--index.ar.vtt",
       "duration": "3:22",
-      "bytes": 5842271,
-      "sha256": "50e89604d8721ee56707a9049af92bc3088f6e39695fdc04f60d262f97928bbd",
+      "bytes": 5877479,
+      "sha256": "daf16576dc1fc5afe55fa94c5d10fa4012cb77254a589b2b6daaf8a35f4c97e8",
       "added": "2026-12-19"
     },
     "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-the-value-of-an-annuity/": {
