@@ -291,3 +291,42 @@ class CoverageFloor(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class BylineCarriesTheTitleItself(unittest.TestCase):
+    """The card decides from its own content, not from a flag a spec must set.
+
+    A byline is the destination's own label, and for a book whose labels are the
+    titles ("المحاضرة 19: الوراثة (Inheritance)") the byline already carries the
+    name. Printing the headline as well put the same words on the card twice, and
+    until now the only thing that stopped it was a `byline_carries_name` flag the
+    generator set - so a hand-written spec could still produce a duplicated card.
+    On 19 Dec ten mit-6100l specs did exactly that, and the checker found them by
+    comparing the printed line to the destination's label.
+    """
+
+    def card(self, **scene):
+        from scripts.video import scenes
+        base = {"template": "closing", "eyebrow": "التالي", "eyebrow_en": "Next", "title": "الوراثة",
+                "title_en": "Inheritance", "id": "t-p01", "note": "x",
+                "byline": "المحاضرة 19: الوراثة (Inheritance)", "url": "/x/"}
+        base.update(scene)
+        return scenes.build(base)
+
+    def test_a_byline_that_contains_the_title_drops_the_headline(self):
+        html = self.card()
+        self.assertNotIn("<h1", html)
+        self.assertIn("المحاضرة 19", html)
+
+    def test_a_byline_that_does_not_contain_the_title_keeps_the_headline(self):
+        html = self.card(title="الوراثة", byline="القسم ١٩")
+        self.assertIn("<h1", html)
+        self.assertIn("القسم ١٩", html)
+
+    def test_the_flag_still_short_circuits(self):
+        html = self.card(byline="القسم ١٩", byline_carries_name=True)
+        self.assertNotIn("<h1", html)
+
+    def test_an_empty_byline_keeps_the_headline(self):
+        html = self.card(byline="")
+        self.assertIn("<h1", html)

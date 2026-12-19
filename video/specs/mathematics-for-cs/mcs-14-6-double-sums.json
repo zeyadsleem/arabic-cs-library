@@ -1,0 +1,105 @@
+{
+  "id": "mathematics-for-cs/mcs-14-6-double-sums",
+  "book": "mathematics-for-cs",
+  "title": "Double Trouble (المجاميع المزدوجة)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 14 · Sums and Asymptotics (الفصل الرابع عشر: المجاميع والتقاربات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "kicker": "القسم 14.6 · الفصل 14",
+      "kicker_en": "Double sums",
+      "title": "مجموع داخل مجموع",
+      "title_en": "A sum inside a sum",
+      "duration": 30.0,
+      "items": [
+        "أحيانًا نقيّم مجاميع لمجاميع",
+        "يبدو شائكًا وهو كذلك أحيانًا",
+        "لكنه عادةً مباشر"
+      ],
+      "narration": "أحيانًا نضطرّ إلى تقييم مجاميع لمجاميع، وتُعرف أيضًا بالمجاميع المزدوجة. يبدو هذا شائكًا، وهو كذلك أحيانًا، لكنه عادةً مباشر: تقيّم المجموع الداخلي، وتستبدله بصيغة مغلقة، ثم تقيّم المجموع الخارجي الذي لم يبقَ داخله مجموع.",
+      "id": "mcs-14-6-double-sums-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الطريقة",
+      "kicker_en": "Inner, then outer",
+      "title": "الداخلي أولًا",
+      "title_en": "Inner first",
+      "duration": 30.0,
+      "items": [
+        "استبدل المجموع الداخلي بصيغته المغلقة",
+        "فيصير الخارجي مجموعًا بسيطًا",
+        "ثم قيّمه كما تعلمت"
+      ],
+      "narration": "الطريقة في معظم الحالات أن تبدأ بالمجموع الداخلي، فتعوّض فيه الصيغة المغلقة التي تعرفها، فيتحوّل المجموع المزدوج إلى مجموع واحد في المتغيّر الخارجي، ثم تقيّمه بالطرق التي بنيناها في هذا الفصل. والمثال الكامل يبدو طويلًا لكنه لا يخرج عن هذين الخطوتين.",
+      "id": "mcs-14-6-double-sums-p02",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الحيلة",
+      "kicker_en": "Swap the order",
+      "title": "بدّل ترتيب الجمع",
+      "title_en": "Swap the order of summation",
+      "duration": 30.0,
+      "items": [
+        "حين لا توجد صيغة مغلقة للداخلي",
+        "جرّب تبادل ترتيب الجمع",
+        "فتنقلب الصعوبة إلى السهولة"
+      ],
+      "narration": "وحين لا توجد صيغة مغلقة واضحة للمجموع الداخلي، فثمّة حيلة خاصة كثيرًا ما تكون مفيدة، هي محاولة تبادل ترتيب الجمع. فنجمع أولًا في المتغيّر الذي كان خارجيًّا، ثم في الداخلي، وكثيرًا ما ينقلب المجموع الصعب إلى مجموع سهل، كما في مجموع الأعداد التوافقية الأولى.",
+      "id": "mcs-14-6-double-sums-p03",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الفائدة",
+      "kicker_en": "Why it matters",
+      "title": "متى نلجأ إليها",
+      "title_en": "When to reach for it",
+      "duration": 30.0,
+      "items": [
+        "المجاميع المزدوجة تظهر في تحليل الحلقات المتداخلة",
+        "وترتيب الجمع يغيّر كلفة الحساب",
+        "والنتيجة نفسها لا تتغيّر"
+      ],
+      "narration": "المجاميع المزدوجة تظهر كثيرًا في تحليل الحلقات المتداخلة في البرامج، حيث يكون عدد الخطوات مجموعًا على متغيّرين. وتبادل ترتيب الجمع لا يغيّر النتيجة، لكنه يغيّر كلفة الحساب تغييرًا هائلًا، وهو الفرق بين حساب يفيد وحساب لا ينتهي.",
+      "id": "mcs-14-6-double-sums-p04",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mcs-14-6-double-sums-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترميز التقاربي",
+      "title_en": "Asymptotic Notation",
+      "title_px": 78,
+      "byline": "القسم ١٤٫٧",
+      "url": "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-asymptotic-notation/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الصفحة التالية الترميز التقاربي.",
+      "reveal_at": "auto",
+      "duration": 5.0
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch14-sums-asymptotics--sec-double-sums.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

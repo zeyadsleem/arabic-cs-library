@@ -223,6 +223,25 @@ def _flat(value) -> str:
     return " ".join(str(value or "").split())
 
 
+def _byline_has_title(scene: dict) -> bool:
+    """True when the card's byline already carries its title.
+
+    The byline is the destination's own label, and a label is often the title
+    with its section number in front: "القسم ٩٫١٠٫١" is chrome, but
+    "المحاضرة 19: الوراثة (Inheritance)" is the title itself. Printing both puts
+    the same words on the card twice, so the headline goes and the byline takes
+    its size. This used to depend on a `byline_carries_name` flag that a spec
+    had to set, which meant a hand-written spec could still duplicate the card;
+    the card's own content decides now, and the flag only short-circuits the
+    check for cards that were built before it existed.
+    """
+    if scene.get("byline_carries_name"):
+        return True
+    byline = " ".join(str(scene.get("byline") or "").split())
+    title = " ".join(str(scene.get("title") or "").split())
+    return bool(title) and title in byline
+
+
 def _repeats_title(scene: dict) -> bool:
     """True when the English line would print the Arabic title a second time.
 
@@ -358,6 +377,7 @@ def closing(scene: dict) -> str:
     lets a spec say which one this card means. Omitted, the old behaviour stands.
     """
     title_px = scene.get("title_px", 112)
+    carries = _byline_has_title(scene)
     title_dir = scene.get("title_dir") or ("ltr" if scene.get("latin_title_only") else "auto")
     if title_dir not in ("auto", "rtl", "ltr"):
         raise ValueError(f"title_dir must be auto, rtl or ltr, not {title_dir!r}")
@@ -366,10 +386,10 @@ def closing(scene: dict) -> str:
 <div class="zone">
   <div class="eyebrow">{esc(eyebrow_html(scene))}</div>
   {f'<div class="title-en" style="font-size:{_eyebrow_px(scene["title_en"], title_px)}px;letter-spacing:0.01em;margin-bottom:10px">{esc(scene["title_en"])}</div>' if (scene.get("title_en") and not scene.get("latin_title_only") and not _repeats_title(scene)) else ""}
-  {'' if scene.get("byline_carries_name") else f'<h1 dir="{title_dir}" style="{title_align}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc_isolated(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>'}
+  {'' if carries else f'<h1 dir="{title_dir}" style="{title_align}font-size:{title_px}px;margin-top:{30 if (scene.get("latin_title_only") or not scene.get("title_en") or _repeats_title(scene)) else 6}px;width:1450px">{esc_isolated(scene["title_en"] if scene.get("latin_title_only") else scene["title"])}</h1>'}
   <div style="height:1px;background:#b9a98d;margin:52px 0 28px;width:1450px"></div>
-  <div dir="auto" style="font-size:{_byline_px(title_px) if scene.get("byline_carries_name") else 34}px;font-weight:500;line-height:1.25">{esc(scene.get("byline", ""))}</div>
-  <div class="mono" style="font-size:26px;color:#14524a;margin-top:{26 if scene.get("byline_carries_name") else 12}px;text-align:right">{esc(scene.get("url", ""))}</div>
+  <div dir="auto" style="font-size:{_byline_px(title_px) if carries else 34}px;font-weight:500;line-height:1.25">{esc(scene.get("byline", ""))}</div>
+  <div class="mono" style="font-size:26px;color:#14524a;margin-top:{26 if carries else 12}px;text-align:right">{esc(scene.get("url", ""))}</div>
   <div dir="auto" style="font-size:{scene.get("note_px", 20)}px;color:#5f646d;margin-top:34px;text-align:right">{esc_isolated(scene.get("note", ""))}</div>
 </div>"""
 

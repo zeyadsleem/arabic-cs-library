@@ -1,0 +1,105 @@
+{
+  "id": "mathematics-for-cs/mcs-14-7-asymptotic-notation",
+  "book": "mathematics-for-cs",
+  "title": "Asymptotic Notation (الترميز التقاربي)",
+  "head_left": "Mathematics for Computer Science (رياضيات لعلوم الحاسوب)",
+  "head_right": "Chapter 14 · Sums and Asymptotics (الفصل الرابع عشر: المجاميع والتقاربات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "kicker": "القسم 14.7 · الفصل 14",
+      "kicker_en": "Asymptotic notation",
+      "title": "قياس سريع لسلوك دالة",
+      "title_en": "A quick measure of growth",
+      "duration": 30.0,
+      "items": [
+        "الترميز التقاربي اختصار لقياس النموّ",
+        "التكافؤ التقاربي يعني النموّ بالمعدّل نفسه",
+        "و o الصغيرة و O الكبيرة علاقتان أخريان"
+      ],
+      "narration": "الترميز التقاربي اختصار يُستعمل لإعطاء قياس سريع لسلوك دالة حين يكبر وسيطها. فالترميز التقاربي في التعريف السابق علاقة ثنائية تدلّ على أن دالتين تنموان بالمعدّل نفسه. وثمّة أيضًا علاقة «o الصغيرة» التي تدلّ على أن دالة تنمو بمعدّل أبطأ بكثير من أخرى، و«O الكبيرة» التي تدلّ على أن دالة لا تنمو أسرع بكثير من أخرى.",
+      "id": "mcs-14-7-asymptotic-notation-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "o الصغيرة",
+      "kicker_en": "Little oh",
+      "title": "أبطأ بكثير",
+      "title_en": "Much slower",
+      "duration": 30.0,
+      "items": [
+        "f أصغر تقاربيًّا من g حين تكون النسبة صفرًا",
+        "فأيّ قوة أصغر من أخرى هي o لها",
+        "واللوغاريتمات أبطأ من الجذور"
+      ],
+      "narration": "نقول إن دالة أصغر تقاربيًّا من أخرى إذا كانت النسبة بينهما تنتهي إلى الصفر حين يكبر الوسيط. فمثلًا، ألف في x أس واحد فاصل تسعة أصغر تقاربيًّا من x تربيع، لأن النسبة تنتهي إلى الصفر. وبصورة أعم، أيّ قوة أصغر من أخرى هي أصغر تقاربيًّا منها، واللوغاريتمات تنمو أبطأ من الجذور كلها.",
+      "id": "mcs-14-7-asymptotic-notation-p02",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "O الكبيرة",
+      "kicker_en": "Big oh",
+      "title": "حدّ أعلى للنموّ",
+      "title_en": "An upper bound on growth",
+      "duration": 30.0,
+      "items": [
+        "O الكبيرة تعطي حدًّا أعلى",
+        "تُستعمل لزمن تشغيل الخوارزمية",
+        "والتعريف بالنهاية العليا يسهّل الخواص"
+      ],
+      "narration": "«O الكبيرة» هي الترميز التقاربي الأكثر استعمالًا، وهي تُستعمل لإعطاء حدّ أعلى لنموّ دالة، مثل زمن تشغيل خوارزمية. والتعريف القياسي يبدو ثقيلًا، لكن تعريفًا بديلًا بالنهاية العليا يجعل عدة خواص أساسية واضحة، ويستلزم فورًا أن كل دالة هي o لأخرى تكون أيضًا O لها.",
+      "id": "mcs-14-7-asymptotic-notation-p03",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الترتيب",
+      "kicker_en": "The hierarchy",
+      "title": "سلّم النموّ",
+      "title_en": "The ladder of growth",
+      "duration": 30.0,
+      "items": [
+        "اللوغاريتم أبطأ من الجذر",
+        "والجذر أبطأ من كثيرة الحدود",
+        "وكثيرة الحدود أبطأ من الأسّي"
+      ],
+      "narration": "بجمع ما سبق نحصل على سلّم للنموّ: اللوغاريتم أبطأ من أيّ جذر، والجذر أبطأ من كثيرة الحدود، وكثيرة الحدود أبطأ من الأسّي، والأسّي أبطأ من المضروب. وهذا السلّم هو ما نستعمله للحكم على الخوارزميات، وهو خلاصة هذا الفصل.",
+      "id": "mcs-14-7-asymptotic-notation-p04",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mcs-14-7-asymptotic-notation-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قواعد العددية",
+      "title_en": "Cardinality Rules",
+      "title_px": 78,
+      "byline": "الفصل ١٥",
+      "url": "/book/mathematics-for-cs/ch15-cardinality-rules/index/",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "narration": "في الفصل التالي قواعد العددية.",
+      "reveal_at": "auto",
+      "duration": 5.0
+    }
+  ],
+  "provenance": {
+    "page": "content/mathematics-for-cs/ch14-sums-asymptotics--sec-asymptotic-notation.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}
