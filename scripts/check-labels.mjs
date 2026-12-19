@@ -17,6 +17,16 @@
 //
 // A card that matches neither shape is not guessed at: it goes in a third list for
 // a person to read.
+
+// WHICH PAGE'S LABEL A CARD IS JUDGED AGAINST (main, 19 Dec 18:03)
+//
+// A card sets the label of the page its url names, never the label of the page the card
+// sits on. The closing card at the end of one film points at another page, and the string
+// it has to match is that destination's label. This is the rule that decided sixteen
+// hello-algo rows on 19 Dec: each card printed the chapter chrome ("الفصل العاشر ·
+// البحث الثنائي") while its row said the bare page name, so the rows moved to what the
+// cards print and no film was re-cut. The chrome was the factual half - searching is the
+// tenth chapter - and the label is the card's to set.
 //
 // `--self-test` runs the six hand-known examples before anything else and exits
 // non-zero if any of them classifies wrongly. A check that cannot pass its own six
