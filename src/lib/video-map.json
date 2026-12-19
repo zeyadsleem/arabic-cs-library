@@ -5479,5 +5479,86 @@
       "sha256": "d833cfe237a8f7d359711a4a1549f3e80cfaef38b5715a2c4f7f5e8274b08c54",
       "added": "2026-12-19"
     }
+,
+    "/book/mathematics-for-cs/ch09-number-theory/sec-turing-postscript/": {
+      "label": "القسم ٩٫٩٫٥ · خاتمة عن تورنغ",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-turing-postscript.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-turing-postscript-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-turing-postscript.ar.vtt",
+      "duration": "1:33",
+      "bytes": 2188132,
+      "sha256": "f9329ab4a25eb3a56dc12ad894d1aae09a7d5f8397a1c7c39acca80d12504cd4",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-eulers-theorem/": {
+      "label": "القسم ٩٫١٠ · مبرهنة أويلر",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-eulers-theorem.mp4",
+      "poster": "/media/mathematics-for-cs/ch09-number-theory--sec-eulers-theorem-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch09-number-theory--sec-eulers-theorem.ar.vtt",
+      "duration": "1:52",
+      "bytes": 2601438,
+      "sha256": "c9c8a8a3f7d0f4a49071483d6e33e69524f92daec1ade15cd71282ec6ec6dd6f",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/index/": {
+      "label": "الفصل الرابع عشر · الجزء الأول · المجاميع والتقاربات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--index.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--index-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch14-sums-asymptotics--index.ar.vtt",
+      "duration": "2:39",
+      "bytes": 4354456,
+      "sha256": "0ec7eb62ae0f9b13dcf323334450e9c1054cf9d183f53e031b9fd9c28279e3bc",
+      "added": "2026-12-19"
+    },
+    "/book/database-foundations/model-logisch/index/": {
+      "label": "الفيديو السابع عشر · النموذج المنطقي للبيانات",
+      "src": "https://archive.org/download/arabic-cs-library-videos/database-foundations--model-logisch--index.mp4",
+      "poster": "/media/database-foundations/model-logisch--index-poster.jpg",
+      "captions": "/media/database-foundations/model-logisch--index.ar.vtt",
+      "duration": "3:22",
+      "bytes": 5842271,
+      "sha256": "50e89604d8721ee56707a9049af92bc3088f6e39695fdc04f60d262f97928bbd",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-the-value-of-an-annuity/": {
+      "label": "القسم ١٤٫١ · قيمة القسط السنوي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-the-value-of-an-annuity.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-the-value-of-an-annuity-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-the-value-of-an-annuity.ar.vtt",
+      "duration": "2:23",
+      "bytes": 3545491,
+      "sha256": "cbdcec7c89933932fc291d07a607162e0dcc385c9b23ef65b6bfc4833a795fdb",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-sums-of-powers/": {
+      "label": "القسم ١٤٫٢ · مجاميع القوى",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-sums-of-powers.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-sums-of-powers-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-sums-of-powers.ar.vtt",
+      "duration": "1:47",
+      "bytes": 2678574,
+      "sha256": "6578dd6d127815f12e0147ed99fbe1ec637b7b4db5eb612bba38300d99bb0416",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-double-sums/": {
+      "label": "القسم ١٤٫٦ · المجاميع المزدوجة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-double-sums.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-double-sums-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-double-sums.ar.vtt",
+      "duration": "1:40",
+      "bytes": 2397500,
+      "sha256": "5eda556b620710a988319b5b488fa02447c60a3f2319655c79bdb360fa7ef5fc",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch14-sums-asymptotics/sec-asymptotic-notation/": {
+      "label": "القسم ١٤٫٧ · الترميز التقاربي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch14-sums-asymptotics--sec-asymptotic-notation.mp4",
+      "poster": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-asymptotic-notation-poster.jpg",
+      "captions": "/media/mathematics-for-cs/ch14-sums-asymptotics--sec-asymptotic-notation.ar.vtt",
+      "duration": "1:55",
+      "bytes": 2699097,
+      "sha256": "03ab4253c8cabc9908085d5f625f036c253a469f721179202ee1f24324cb123c",
+      "added": "2026-12-19"
+    }
   }
 }
