@@ -5448,6 +5448,36 @@
       "bytes": 5430287,
       "sha256": "5f447e5fcd916f28d82e66c1dbee05c5368004c86a0782e66b597657fa1d38b3",
       "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-remainder-arithmetic/": {
+      "label": "القسم ٩٫٧ · حساب البواقي",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-remainder-arithmetic.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch09-number-theory--sec-remainder-arithmetic-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch09-number-theory--sec-remainder-arithmetic.ar.vtt",
+      "duration": "1:39",
+      "bytes": 2311098,
+      "sha256": "838979a1fe25a0d4e0ead6ea7bd069f2aaa5c88c03ff73e9334cc059298c66eb",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-turings-code-version-2/": {
+      "label": "القسم ٩٫٨ · شفرة تورنغ (الإصدار ٢٫٠)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-turings-code-version-2.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch09-number-theory--sec-turings-code-version-2-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch09-number-theory--sec-turings-code-version-2.ar.vtt",
+      "duration": "1:49",
+      "bytes": 2542853,
+      "sha256": "7e88f64bb1cf4792a2787c7d80051838e5f7610e033c84833935b2c0abec378d",
+      "added": "2026-12-19"
+    },
+    "/book/mathematics-for-cs/ch09-number-theory/sec-breaking-turings-code-version-2/": {
+      "label": "القسم ٩٫٩٫٤ · كسر شفرة تورنغ (الإصدار ٢٫٠)",
+      "src": "https://archive.org/download/arabic-cs-library-videos/mathematics-for-cs--ch09-number-theory--sec-breaking-turings-code-version-2.mp4",
+      "poster": "/media/mathematics-for-cs/mathematics-for-cs--ch09-number-theory--sec-breaking-turings-code-version-2-poster.jpg",
+      "captions": "/media/mathematics-for-cs/mathematics-for-cs--ch09-number-theory--sec-breaking-turings-code-version-2.ar.vtt",
+      "duration": "1:55",
+      "bytes": 2733114,
+      "sha256": "d833cfe237a8f7d359711a4a1549f3e80cfaef38b5715a2c4f7f5e8274b08c54",
+      "added": "2026-12-19"
     }
   }
 }
