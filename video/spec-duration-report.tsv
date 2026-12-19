@@ -195,6 +195,7 @@ mathematics-for-cs/5-1-2-familiar-example.json	content/mathematics-for-cs/ch05-i
 mathematics-for-cs/5-1-6-faulty-proof.json	content/mathematics-for-cs/ch05-induction--sec-a-faulty-induction-proof.md	91.00	5	5	98.00	+7.00	1.25
 mathematics-for-cs/7-3-1-standard-recursive-functions.json	content/mathematics-for-cs/ch07-recursive-data-types--sec-some-standard-recursive-functions.md	54.00	4	4	61.00	+7.00	1.00
 mathematics-for-cs/8-1-1-infinity-is-different.json	content/mathematics-for-cs/ch08-infinite-sets--sec-infinity-is-different.md	99.00	5	5	92.00	-7.00	1.25
+hello-algo/chapter_hashing--hash_collision.json	content/hello-algo/chapter_hashing--hash_collision.md	169.00	5	5	162.06	-6.94	1.25
 devops-roadmap/foundations--module-05.json	content/devops-roadmap/foundations--module-05.md	142.00	11	11	135.13	-6.87	2.75
 sicp/4-2-lazy-evaluation.json	content/sicp/c4-metalinguistic-abstraction--4-2.md	232.00	11	11	225.34	-6.66	2.75
 hello-algo/chapter_introduction--summary.json	content/hello-algo/chapter_introduction--summary.md	150.00	5	5	143.37	-6.63	1.25
@@ -222,6 +223,7 @@ mit-6100l/lecture-07.json	content/mit-6100l/lecture-07--index.md	155.00	10	10	14
 use-the-index-luke/sql-where-clause-the-equals-operator.json	content/use-the-index-luke/sql-where-clause-the-equals-operator--index.md	100.00	7	7	94.22	-5.78	1.75
 devops-roadmap/foundations--module-03.json	content/devops-roadmap/foundations--module-03.md	141.00	11	11	135.26	-5.74	2.75
 devops-roadmap/general--faq.json	content/devops-roadmap/general--faq.md	122.00	11	11	116.26	-5.74	2.75
+hello-algo/chapter_tree--index.json	content/hello-algo/chapter_tree--index.md	109.00	5	5	103.27	-5.73	1.25
 kinney/ai-development-setup.json	content/kinney/ai-development-setup--index.md	165.00	11	11	159.37	-5.63	2.75
 use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates.json	content/use-the-index-luke/sql-where-clause-searching-for-ranges-greater-less-between-tuning-sql-access-filter-predicates--index.md	161.00	9	9	155.37	-5.63	2.25
 use-the-index-luke/sql-where-clause-obfuscation.json	content/use-the-index-luke/sql-where-clause-obfuscation--index.md	105.00	7	7	99.38	-5.62	1.75
