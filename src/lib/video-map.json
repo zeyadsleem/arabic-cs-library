@@ -1495,7 +1495,7 @@
       "added": "2026-12-12"
     },
     "/book/hello-algo/chapter_array_and_linkedlist/array/": {
-      "label": "المصفوفة",
+      "label": "الفصل الرابع · المصفوفة",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_array_and_linkedlist--array.mp4",
       "poster": "/media/hello-algo/chapter_array_and_linkedlist--array-poster.jpg",
       "captions": "/media/hello-algo/chapter_array_and_linkedlist--array.ar.vtt",
@@ -1505,7 +1505,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_array_and_linkedlist/index/": {
-      "label": "المصفوفات والقوائم المترابطة",
+      "label": "الفصل الرابع · المصفوفات والقوائم المترابطة",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_array_and_linkedlist--index.mp4",
       "poster": "/media/hello-algo/chapter_array_and_linkedlist--index-poster.jpg",
       "captions": "/media/hello-algo/chapter_array_and_linkedlist--index.ar.vtt",
@@ -1515,7 +1515,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_array_and_linkedlist/linked_list/": {
-      "label": "القائمة المترابطة",
+      "label": "الفصل الرابع · القائمة المترابطة",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_array_and_linkedlist--linked_list.mp4",
       "poster": "/media/hello-algo/chapter_array_and_linkedlist--linked_list-poster.jpg",
       "captions": "/media/hello-algo/chapter_array_and_linkedlist--linked_list.ar.vtt",
@@ -1525,7 +1525,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_computational_complexity/index/": {
-      "label": "تحليل التعقيد",
+      "label": "الفصل الثاني · تحليل التعقيد",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--index.mp4",
       "poster": "/media/hello-algo/chapter_computational_complexity--index-poster.jpg",
       "captions": "/media/hello-algo/chapter_computational_complexity--index.ar.vtt",
@@ -1535,7 +1535,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_computational_complexity/iteration_and_recursion/": {
-      "label": "التكرار والتعاود",
+      "label": "الفصل الثاني · التكرار والتعاود",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--iteration_and_recursion.mp4",
       "poster": "/media/hello-algo/chapter_computational_complexity--iteration_and_recursion-poster.jpg",
       "captions": "/media/hello-algo/chapter_computational_complexity--iteration_and_recursion.ar.vtt",
@@ -1555,7 +1555,7 @@
       "added": "2026-12-12"
     },
     "/book/hello-algo/chapter_computational_complexity/space_complexity/": {
-      "label": "التعقيد المكاني",
+      "label": "الفصل الثاني · التعقيد المكاني",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--space_complexity.mp4",
       "poster": "/media/hello-algo/chapter_computational_complexity--space_complexity-poster.jpg",
       "captions": "/media/hello-algo/chapter_computational_complexity--space_complexity.ar.vtt",
@@ -1565,7 +1565,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_computational_complexity/summary/": {
-      "label": "ملخص",
+      "label": "الفصل الثاني · ملخص",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--summary.mp4",
       "poster": "/media/hello-algo/chapter_computational_complexity--summary-poster.jpg",
       "captions": "/media/hello-algo/chapter_computational_complexity--summary.ar.vtt",
@@ -1575,7 +1575,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_computational_complexity/time_complexity/": {
-      "label": "التعقيد الزمني",
+      "label": "الفصل الثاني · التعقيد الزمني",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_computational_complexity--time_complexity.mp4",
       "poster": "/media/hello-algo/chapter_computational_complexity--time_complexity-poster.jpg",
       "captions": "/media/hello-algo/chapter_computational_complexity--time_complexity.ar.vtt",
@@ -1606,7 +1606,7 @@
       "appended": "2026-12-14"
     },
     "/book/hello-algo/chapter_introduction/summary/": {
-      "label": "ملخص",
+      "label": "الفصل الأول · ملخص",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_introduction--summary.mp4",
       "poster": "/media/hello-algo/chapter_introduction--summary-poster.jpg",
       "captions": "/media/hello-algo/chapter_introduction--summary.ar.vtt",
@@ -1626,7 +1626,7 @@
       "added": "2026-12-12"
     },
     "/book/hello-algo/chapter_preface/suggestions/": {
-      "label": "كيف تستخدم هذا الكتاب",
+      "label": "الفصل 0 · كيف تستخدم هذا الكتاب",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_preface--suggestions.mp4",
       "poster": "/media/hello-algo/chapter_preface--suggestions-poster.jpg",
       "captions": "/media/hello-algo/chapter_preface--suggestions.ar.vtt",
@@ -1636,7 +1636,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_searching/binary_search/": {
-      "label": "البحث الثنائي",
+      "label": "الفصل العاشر · البحث الثنائي",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--binary_search.mp4",
       "poster": "/media/hello-algo/chapter_searching--binary_search-poster.jpg",
       "captions": "/media/hello-algo/chapter_searching--binary_search.ar.vtt",
@@ -1646,7 +1646,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_searching/binary_search_edge/": {
-      "label": "حدود البحث الثنائي",
+      "label": "الفصل العاشر · حدود البحث الثنائي",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--binary_search_edge.mp4",
       "poster": "/media/hello-algo/chapter_searching--binary_search_edge-poster.jpg",
       "captions": "/media/hello-algo/chapter_searching--binary_search_edge.ar.vtt",
@@ -1656,7 +1656,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_searching/binary_search_insertion/": {
-      "label": "نقطة الإدراج في البحث الثنائي",
+      "label": "الفصل العاشر · نقطة الإدراج في البحث الثنائي",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--binary_search_insertion.mp4",
       "poster": "/media/hello-algo/chapter_searching--binary_search_insertion-poster.jpg",
       "captions": "/media/hello-algo/chapter_searching--binary_search_insertion.ar.vtt",
@@ -1666,7 +1666,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_searching/index/": {
-      "label": "البحث",
+      "label": "الفصل العاشر · البحث",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--index.mp4",
       "poster": "/media/hello-algo/chapter_searching--index-poster.jpg",
       "captions": "/media/hello-algo/chapter_searching--index.ar.vtt",
@@ -1676,7 +1676,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_searching/replace_linear_by_hashing/": {
-      "label": "استراتيجية التحسين بالتجزئة",
+      "label": "الفصل العاشر · استراتيجية التحسين بالتجزئة",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--replace_linear_by_hashing.mp4",
       "poster": "/media/hello-algo/chapter_searching--replace_linear_by_hashing-poster.jpg",
       "captions": "/media/hello-algo/chapter_searching--replace_linear_by_hashing.ar.vtt",
@@ -1686,7 +1686,7 @@
       "added": "2026-12-19"
     },
     "/book/hello-algo/chapter_searching/searching_algorithm_revisited/": {
-      "label": "إعادة النظر في خوارزميات البحث",
+      "label": "الفصل العاشر · إعادة النظر في خوارزميات البحث",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_searching--searching_algorithm_revisited.mp4",
       "poster": "/media/hello-algo/chapter_searching--searching_algorithm_revisited-poster.jpg",
       "captions": "/media/hello-algo/chapter_searching--searching_algorithm_revisited.ar.vtt",
