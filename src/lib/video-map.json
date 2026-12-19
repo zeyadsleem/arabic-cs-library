@@ -6378,6 +6378,26 @@
       "bytes": 3332626,
       "sha256": "4b19f0085fc82b762cbabd75808c95d08b00736b8c97b85f614c77ac37d24ae2",
       "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_backtracking/n_queens_problem/": {
+      "label": "الفصل الثالث عشر · مسألة الملكات n",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_backtracking--n_queens_problem.mp4",
+      "poster": "/media/hello-algo/chapter_backtracking--n_queens_problem-poster.jpg",
+      "captions": "/media/hello-algo/chapter_backtracking--n_queens_problem.ar.vtt",
+      "duration": "2:36",
+      "bytes": 3319743,
+      "sha256": "3f61c0cac19a8f7af7b1e2b9bb8b2f2bc218589f1c1e5c8b24cdc0978fa8315e",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_backtracking/summary/": {
+      "label": "الفصل الثالث عشر · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_backtracking--summary.mp4",
+      "poster": "/media/hello-algo/chapter_backtracking--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_backtracking--summary.ar.vtt",
+      "duration": "2:15",
+      "bytes": 2963286,
+      "sha256": "751e07ade2fa1c7589acc832000eb7e6922f103c953460cfa897c7981a60de87",
+      "added": "2026-12-20"
     }
   }
 }
