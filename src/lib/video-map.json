@@ -1945,6 +1945,36 @@
       "sha256": "fd5569aaf6805871a3f3f353200c2877e66ae6034116d90bbf8226e7379d4fcd",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_greedy/index/": {
+      "label": "الفصل الخامس عشر · الجشع",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_greedy--index.mp4",
+      "poster": "/media/hello-algo/chapter_greedy--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_greedy--index.ar.vtt",
+      "duration": "1:40",
+      "bytes": 2326906,
+      "sha256": "1350979584d5395fcc8f89d7e7ef022a84cb3cd037a4a7cf76bcce2ad697a524",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_greedy/greedy_algorithm/": {
+      "label": "الفصل الخامس عشر · الخوارزمية الجشعة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_greedy--greedy_algorithm.mp4",
+      "poster": "/media/hello-algo/chapter_greedy--greedy_algorithm-poster.jpg",
+      "captions": "/media/hello-algo/chapter_greedy--greedy_algorithm.ar.vtt",
+      "duration": "2:51",
+      "bytes": 3695580,
+      "sha256": "fafe26d12d94d41296c07b9197ce67a5c62ca386efdb6d25454eeac3eb078edc",
+      "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_greedy/fractional_knapsack_problem/": {
+      "label": "الفصل الخامس عشر · مسألة الحقيبة الكسرية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_greedy--fractional_knapsack_problem.mp4",
+      "poster": "/media/hello-algo/chapter_greedy--fractional_knapsack_problem-poster.jpg",
+      "captions": "/media/hello-algo/chapter_greedy--fractional_knapsack_problem.ar.vtt",
+      "duration": "2:20",
+      "bytes": 2989017,
+      "sha256": "8672c74823e506b5f0b40d00b6f66b801833fd632fcc10d7d13f49aa6e7576c1",
+      "added": "2026-12-19"
+    },
     "/book/hono/agents/index/": {
       "label": "الفيديو الثامن · Hono لوكلاء البرمجة",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/hono--agents--index-v2.mp4",
