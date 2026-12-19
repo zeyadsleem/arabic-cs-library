@@ -71,13 +71,22 @@ Each has a writer with a staleness mode:
   python3 scripts/video/report_licence_credits.py           # write
   python3 scripts/video/report_licence_credits.py --check   # exit 1 when stale
 
-The rule: whoever commits a spec, a card or a register row regenerates the queue it
-feeds in the same commit. Neither check is in the chain yet, and the convention is
-what keeps the files true until they are. It is the same rule that applies to a
-map-touching patch: derive the number at the tip you are committing on, and say
-which tip that was.
+The mechanism is the chain, not memory: `pnpm content` runs `content:queues` before
+the gates, which rebuilds both files and then asserts with `--check` that the rebuild
+happened. A run therefore corrects a stale queue instead of failing on it, and
+`--check` is the assertion that the regeneration ran rather than a red light for
+someone to interpret at two in the morning.
 
-The reason it matters more than tidiness: the first version of the duration queue
-landed one push out of date, because the specs it describes were measured in the
-same push. A file that is known stale at the commit it landed on teaches the next
-person that the check cries wolf, and after that nobody reads it.
+The convention still stands on top of that, because a commit should carry the file it
+changed: whoever commits a spec, a card, a register row or a video-map row
+regenerates the queue it feeds in the same commit. The map row belongs in that list
+because wiring a film gives a spec something to be measured against - three rows in
+the duration queue arrived from one four-film wiring commit in which no spec changed.
+
+Why it took three passes to get right: these files went stale inside a push three
+times in one evening, once because a spec commit was not followed by a regeneration,
+once because the rule left out the map row, and once because the file had landed a
+push behind. Every one was caught by running `--check`, and none by anyone
+remembering a rule. That is the argument for making the correction automatic: a file
+that is known stale at its own landing commit teaches the next person that the check
+cries wolf, and after that nobody reads it.
