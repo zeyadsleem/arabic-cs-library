@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_greedy--max_capacity_problem",
+ "book": "hello-algo",
+ "title": "Max Capacity Problem (مسألة السعة القصوى)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Greedy (الجشع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_greedy--max_capacity_problem.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--max-capacity-problem-p01",
+   "kicker": "حاوية من حاجزين",
+   "kicker_en": "A container from two bars",
+   "title": "الأقصر يحكم الارتفاع",
+   "title_en": "The shorter sets the height",
+   "items": [
+    "مصفوفة ارتفاعات حوارز",
+    "وكل حاجزين يشكّلان حاوية",
+    "والسعة الارتفاع في العرض"
+   ],
+   "narration": "بمعطى مصفوفة يمثّل كل عنصر فيها ارتفاع حاجز عمودي، يمكن لأي حاجزين فيها مع المساحة بينهما أن يشكّلا حاوية. وتساوي سعة الحاوية حاصل ضرب ارتفاعها في عرضها: الارتفاع يتحدّد بالحاجز الأقصر، والعرض هو الفرق بين فهرسي الحاجزين. والمطلوب اختيار حاجزين بأقصى سعة ممكنة.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--max-capacity-problem-p02",
+   "kicker": "التعداد الشامل",
+   "kicker_en": "Brute force",
+   "title": "كل زوج ممكن",
+   "title_en": "Every pair",
+   "items": [
+    "عدد أزواج الحاجزين تربيعي",
+    "فحساب سعة كل زوج مكلف",
+    "لكنه يعطي الجواب الصحيح"
+   ],
+   "narration": "حالة هذه المسألة هي فهرسا الحاجزين، والسعة تُحسب بالأقصر مضروبًا في الفرق بين الفهرسين. وعدد طرق اختيار حاجزين تربيعي في طول المصفوفة، فالطريقة الأكثر مباشرة هي تعداد جميع الحالات وحساب سعة كلّ منها، وهي طريقة صحيحة لكنها تربيعية الزمن.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--max-capacity-problem-p03",
+   "kicker": "حرّك الأقصر",
+   "kicker_en": "Move the shorter one",
+   "title": "إلى الداخل",
+   "title_en": "Inward",
+   "items": [
+    "تحريك الأطول ينقص السعة حتمًا",
+    "وتحريك الأقصر قد يرفع الارتفاع",
+    "فالحركة المفيدة واحدة"
+   ],
+   "narration": "الحلّ الأكفأ يبدأ من ملاحظة بسيطة: إذا كان أحد الحاجزين أقصر، فتحريك الحاجز الأطول إلى الداخل ينقص العرض حتمًا، ولا يمكن للارتفاع إلا أن يبقى أو ينقص، لأن الأقصر يبقى هو الحاكم، فتقلّ السعة ولا تزيد. أما تحريك الحاجز الأقصر فقد ينقص العرض، لكن الارتفاع قد يزيد إذا كان الحاجز التالي أطول، فلا يمكن الحكم مسبقًا بتراجع السعة. فالحركة التي قد تُفيد هي تحريك الأقصر وحده.",
+   "duration": 41.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--max-capacity-problem-p04",
+   "kicker": "مؤشران",
+   "kicker_en": "Two pointers",
+   "title": "حتى يلتقيا",
+   "title_en": "Until they meet",
+   "items": [
+    "مؤشران في الطرفين",
+    "وحرّك مؤشر الأقصر خطوة",
+    "والمتخطّى لا يخفي حلًّا أفضل"
+   ],
+   "narration": "من ذلك تُستخلص الاستراتيجية الجشعة: نضع مؤشرين في طرفي المصفوفة، ونحسب السعة، ونحدّث الأقصى، ثم نحرّك مؤشر الحاجز الأقصر إلى الداخل موضعًا واحدًا، ونكرّر حتى يلتقيا. والزمن خطّي والمساحة ثابتة. وسبب السرعة أن كل جولة تتخطّى حالات كثيرة، وهذه الحالات المتخطّاة هي بالضبط الناتجة عن تحريك الحاجز الأطول، وقد ثبت أن تحريكه ينقص السعة حتمًا، فلا يمكن أن تكون أي منها هي الحلّ الأمثل، فتخطّيها آمن.",
+   "duration": 41.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-greedy--max-capacity-problem-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مسألة القطع بأقصى حاصل ضرب",
+   "title_en": "Maximum Product Cutting Problem",
+   "title_px": 88,
+   "byline": "الفصل الخامس عشر · مسألة القطع بأقصى حاصل ضرب",
+   "url": "/book/hello-algo/chapter_greedy/max_product_cutting_problem/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية: قطّع عددًا لتُعظّم حاصل الضرب.",
+   "reveal_at": "auto",
+   "duration": 7.17
+  }
+ ]
+}

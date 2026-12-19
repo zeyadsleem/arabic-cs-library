@@ -763,7 +763,16 @@ def main(argv=None):
         licences = {}
     numbering = _load_numbering(NUMBERING)
     drift_checked = drift_unchecked = 0
+    published_bidi = {}
     loaded = []
+    # The rows are needed inside the loop below, not only after it: whether a
+    # spec describes a published film decides whether a bidi finding fails the
+    # run or is reported as a known re-cut. Loading them later made every spec
+    # look unpublished, which is the bug that hid this for one run.
+    try:
+        globals()["_VIDEO_ROWS"] = json.load(open(VIDEO_MAP, encoding="utf-8"))["videos"]
+    except (OSError, ValueError, KeyError):
+        globals()["_VIDEO_ROWS"] = {}
     for path in paths:
         try:
             spec = json.load(open(path, encoding="utf-8"))
@@ -791,7 +800,25 @@ def main(argv=None):
         bilingual_counts[1] += len(bilingual_queued)
         for line in bilingual_queued:
             closing_leads.setdefault(path, []).append(line)
-        found = (list(qc.gate_text(spec)) + bilingual_defects
+        # The build refuses a film on qc.gate_bidi - a bare waw opening a
+        # narration, a waw set against a Latin token, a digit-colon pair - and
+        # this checker did not run it, so an author could pass review and then
+        # watch the build refuse the film minutes later. On 19 Dec that happened
+        # twice in one batch: 14.6 p03 opened on "وحين لا توجد..." and 14.7 p01
+        # set "و O الكبيرة" as an item. Both are cheap to fix in the spec and
+        # expensive to fix after the voice pass, which is where they were found.
+        # A spec whose page already has a row describes a film that is built, and
+        # its audio carries the text as recorded. Rewriting that text would make
+        # the spec describe a film that does not exist - a worse fault than the
+        # waw, and invisible. So the bidi findings are failures only for a page
+        # that has no row yet; on a published page they are reported as known,
+        # to be fixed in a re-cut, and do not fail the run.
+        bidi = list(qc.gate_bidi(spec))
+        if _row_for_page((spec.get("provenance") or {}).get("page")):
+            for line in bidi:
+                published_bidi.setdefault(path, []).append(line)
+            bidi = []
+        found = (list(qc.gate_text(spec)) + bidi + bilingual_defects
                  + qc.gate_closing_distinct(spec, titles, known_failures, path, PageLabels())
                  + check_links(spec, index))
         if args.closings:
@@ -1014,6 +1041,11 @@ def main(argv=None):
     if floor is not None and drift_checked > floor:
         print(f"closing-card coverage rose to {drift_checked} from {floor}; raise the "
               f"floor in {COVERAGE_FLOOR}.")
+    if published_bidi:
+        total = sum(len(v) for v in published_bidi.values())
+        print(f"published films: {total} bidi finding(s) across {len(published_bidi)} spec(s), "
+              f"known and not failing - the film's audio carries this text as recorded, so the "
+              f"spec is right and the card is not; fix in a re-cut, never by editing the spec")
     return 1 if problems else 0
 
 

@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-06--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 6 slides (شرائح المحاضرة 6: البحث بالتنصيف)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 6 · slides (المحاضرة 6 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "اقسم فضاء البحث",
+      "title_en": "Halve the search space",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "فضاء البحث مرتّب",
+        "والتخمين يخبرك أين أنت منه",
+        "فاحذف نصفه في كل خطوة"
+      ],
+      "id": "mit-6100l-l06n-p01",
+      "reveal_at": "auto",
+      "narration": "البحث بالتنصيف يستفيد من خاصيتين في المسألة: فضاء البحث مرتّب، والتخمين يخبرك إن كنت أقل من اللازم أو أكثر، أي أنك تعرف اتجاه الخطأ. فبدل أن تزيد خطوة صغيرة، تأخذ منتصف المجال، وتحذف النصف الذي لا يحتوي الجواب. ومع كل خطوة ينكمش المجال إلى نصفه، فيصل البحث إلى الدقة المطلوبة في خطوات قليلة.",
+      "duration": 34.47
+    },
+    {
+      "template": "section",
+      "kicker": "النمو اللوغاريتمي",
+      "kicker_en": "Logarithmic growth",
+      "title": "كل خطوة تنصّف",
+      "title_en": "Every step halves",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "ألف احتمال يحتاج نحو عشر خطوات",
+        "ومليون يحتاج نحو عشرين",
+        "فالتكلفة تنمو ببطء شديد"
+      ],
+      "id": "mit-6100l-l06n-p02",
+      "reveal_at": "auto",
+      "narration": "قوة هذه الطريقة في شكل النمو: كل خطوة تنصّف المجال، فالبحث في ألف احتمال يحتاج نحو عشر خطوات، وفي مليون نحو عشرين، لأن كل عشرة أضعاف في الحجم تضيف خطوات قليلة. هذه هي الفكرة التي سيعود إليها المقرر لاحقًا باسم النمو اللوغاريتمي، وهي أول مرة ترى فيها خوارزمية تنمو بهذا البطء.",
+      "duration": 33.17
+    },
+    {
+      "template": "section",
+      "kicker": "حدود الطريقة",
+      "kicker_en": "Where it breaks",
+      "title": "يحتاج طرفين مرتّبين",
+      "title_en": "It needs ordered bounds",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "لا يصلح بلا ترتيب",
+        "ولا بلا تغذية راجعة",
+        "والقيم بين الصفر والواحد تخدع الحدود"
+      ],
+      "id": "mit-6100l-l06n-p03",
+      "reveal_at": "auto",
+      "narration": "لكن الطريقة لا تنجح في كل مسألة: تحتاج طرفين للمجال، وترتيبًا في القيم، وتغذية راجعة تقول لك أدنى أم أعلى. والقيم بين الصفر والواحد تفشل مع الحد الأعلى الافتراضي، لأن الجذر التربيعي لعدد أصغر من واحد أكبر منه. والحل أن تختار الحد الأعلى بذكاء، فلا تفترض أنه دائمًا العدد نفسه.",
+      "duration": 32.52
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "خوارزميات تكرارية",
+      "title_en": "Iterative algorithms",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "التنصيف سريع ومشروط",
+        "ونيوتن ورافسون أسرع منه",
+        "وكلاهما يقترب في دورات"
+      ],
+      "id": "mit-6100l-l06n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: البحث بالتنصيف سريع لكنه مشروط بترتيب المجال وتغذية راجعة على التخمين. ونيوتن ورافسون طريقة أذكى لإيجاد الجذور، تستخدم ميل المنحنى عند التخمين لتحسب التخمين التالي، فتصل إلى الدقة في دورات أقل. والاثنتان مثال على الخوارزمية التكرارية: تخمين، ثم قياس الخطأ، ثم تخمين أفضل، حتى نقترب بما يكفي.",
+      "duration": 31.87
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 7: التفكيك والتجريد والدوال",
+      "title_en": "Lecture 7: Decomposition, abstraction, functions",
+      "title_px": 78,
+      "byline": "الصفحة التالية · المحاضرة 7: التفكيك والتجريد والدوال",
+      "url": "/book/mit-6100l/lecture-07/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l06n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة ننتقل من الخوارزمية إلى تنظيم الشيفرة نفسها: التفكيك والتجريد والدوال.",
+      "duration": 11.38
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-06--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

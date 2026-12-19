@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-11--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 11 slides (شرائح المحاضرة 11: الأسماء المستعارة والاستنساخ)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 11 · slides (المحاضرة 11 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "الاسم المستعار",
+      "kicker_en": "Aliasing",
+      "title": "اسمان لكائن واحد",
+      "title_en": "Two names, one object",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الاسم الثاني لا ينسخ",
+        "فالتغيير يظهر من كليهما",
+        "وتمرير القائمة يصنع اسمًا مستعارًا"
+      ],
+      "id": "mit-6100l-l11n-p01",
+      "reveal_at": "auto",
+      "narration": "حين تربط اسمًا ثانيًا بقائمة موجودة، فأنت لا تنسخها، بل تعطي الكائن نفسه اسمًا آخر. فتعديل من أحد الاسمين يظهر من الاسم الآخر، لأنهما يشيران إلى شيء واحد. وينطبق ذلك على نداء الدالة: القائمة التي تمرّرها تصير اسمًا مستعارًا للمعامل الشكلي داخل الدالة، فأي تعديل هناك يصل إلى قائمتك في الخارج.",
+      "duration": 33.17
+    },
+    {
+      "template": "section",
+      "kicker": "النسخ",
+      "kicker_en": "Cloning",
+      "title": "نسخة كائن جديد",
+      "title_en": "A copy is a new object",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "النسخة كائن مستقل",
+        "فالتعديل فيها لا يمسّ الأصل",
+        "والمرور على نسخة آمن"
+      ],
+      "id": "mit-6100l-l11n-p02",
+      "reveal_at": "auto",
+      "narration": "إذا أردت أن تعدّل دون أن تمسّ الأصل، فاصنع نسخة: كائن جديد يحمل العناصر نفسها. والتعديل في النسخة لا يظهر في الأصل، لأن الاسمين يشيران إلى كائنين. وهذا مفيد خصوصًا حين تمرّ على قائمة وتعدّلها في الوقت نفسه: المرور على نسخة يحفظ لك القائمة الأصلية، ويمنع أن تتخطى عناصر أو تتوقف الحلقة في منتصفها.",
+      "duration": 35.13
+    },
+    {
+      "template": "section",
+      "kicker": "سطحي وعميق",
+      "kicker_en": "Shallow and deep",
+      "title": "ما تنسخه النسخة",
+      "title_en": "What a copy actually copies",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "النسخة السطحية تنسخ الغلاف",
+        "والبنى الداخلية تبقى مشتركة",
+        "والنسخة العميقة تنسخ الكل"
+      ],
+      "id": "mit-6100l-l11n-p03",
+      "reveal_at": "auto",
+      "narration": "النسخة العادية سطحية: تنسخ البنية العليا وحدها، أما البنى الداخلية فتبقى مشتركة بين الأصل والنسخة. فإن كانت القائمة تحوي قوائم أخرى، فتعديل قائمة داخلية يظهر في الاثنتين. والنسخة العميقة تنسخ كل مستوى، فلا يبقى شيء مشترك. والدرس العملي: اعرف عمق بنيتك قبل أن تظن أن النسخة تحميك.",
+      "duration": 30.57
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "ارسم الذاكرة",
+      "title_en": "Draw the memory",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الاسم ليس الكائن",
+        "والنسخة ليست الاسم",
+        "والمخطط يكشف الفرق"
+      ],
+      "id": "mit-6100l-l11n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: الاسم ليس الكائن، بل يشير إليه، واسم ثانٍ لا يعني كائنًا ثانيًا. والنسخة كائن جديد، لكنها سطحية ما لم تطلب العمق. وحين يلتبس عليك سلوك برنامجك، ارسم مخطط الذاكرة: الأسماء في عمود، والكائنات في عمود، والأسهم بينها. هذا الرسم يحلّ أكثر أخطاء هذه المحاضرة قبل أن تكتب سطرًا واحدًا.",
+      "duration": 33.17
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء",
+      "title_en": "List Comprehension, Functions as Objects, Testing, and Debugging",
+      "title_px": 62,
+      "byline": "الصفحة التالية · المحاضرة 12: قوائم الفهم، والدوال ككائنات، والاختبار، وتصحيح الأخطاء",
+      "url": "/book/mit-6100l/lecture-12/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l11n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نكتب قوائم كاملة في سطر واحد، وننتقل إلى الاختبار وتصحيح الأخطاء.",
+      "duration": 12.26
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-11--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

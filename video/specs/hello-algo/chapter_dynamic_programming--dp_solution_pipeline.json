@@ -1,106 +1,106 @@
 {
- "id": "hello-algo/chapter_dynamic_programming--dp_solution_pipeline",
- "book": "hello-algo",
- "title": "Dynamic Programming Problem-Solving Approach (منهج حل مسائل البرمجة الديناميكية)",
- "head_left": "Hello Algo (مرحباً بالخوارزميات)",
- "head_right": "Dynamic Programming (البرمجة الديناميكية)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/hello-algo/chapter_dynamic_programming--dp_solution_pipeline.md",
-  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--dp-solution-pipeline-p01",
-   "kicker": "كيف تعرفها",
-   "kicker_en": "How to spot it",
-   "title": "شجرة قرار",
-   "title_en": "A decision tree",
-   "items": [
-    "إن كان الحل سلسلة قرارات فهي شجرة",
-    "وعلامات موجبة تدلّ عليها",
-    "وعلامات سالبة تصرفك عنها"
-   ],
-   "narration": "إذا كانت المسألة تتضمّن مسائل فرعية متداخلة وبنية فرعية مثلى وتخلو من التأثيرات اللاحقة، فهي عادةً مناسبة للبرمجة الديناميكية. لكن هذه الخصائص يصعب استخلاصها من نصّ المسألة، فنلاحظ أولًا هل تصلح للتتبّع الرجعي: المسائل التي تصلح له تستوفي نموذج شجرة القرار، حيث كل عقدة قرار وكل مسار سلسلة قرارات. ومن العلامات الموجبة وجود الأقصى أو الأدنى، وتمثيل الحالة بمصفوفة أو شجرة لها علاقة تعاودية بجيرانها. ومن العلامات السالبة أن يكون المطلوب كل الحلول لا الحل الأمثل، أو أن يكون لنصّ المسألة طابع التباديل والتوليفات.",
-   "duration": 52.5,
-   "reveal_at": "auto"
+  "id": "hello-algo/chapter_dynamic_programming--dp_solution_pipeline",
+  "book": "hello-algo",
+  "title": "Dynamic Programming Problem-Solving Approach (منهج حل مسائل البرمجة الديناميكية)",
+  "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+  "head_right": "Dynamic Programming (البرمجة الديناميكية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--dp-solution-pipeline-p02",
-   "kicker": "الخطوة الأولى",
-   "kicker_en": "Step one",
-   "title": "حدّد الحالة",
-   "title_en": "Define the state",
-   "items": [
-    "القرار في كل جولة",
-    "والحالة كل المتغيّرات التي تصف التقدّم",
-    "وكل متغيّر بُعد في الجدول"
-   ],
-   "narration": "والخطوة الأولى هي وصف القرارات وتحديد الحالة، ومنها نحصل على جدول dp. فالحالة تتكوّن من كل المتغيّرات التي تصف تقدّم الحل، ويجب أن تحمل معلومات كافية لاستنتاج الحالة التالية، وكل متغيّر مستقلّ فيها بُعد من أبعاد الجدول. وجوهر الجدول أنه تعيين بين الحالات وحلول المسائل الفرعية. والمثال المستخدم مسألة أصغر مجموع مسار في شبكة: يبدأ الروبوت من أعلى اليسار ولا يتحرّك إلا للأسفل أو لليمين، فالقرار في كل جولة اتجاه واحد، والحالة هي فهرسا الصف والعمود، وجدول الحالة بحجم الشبكة نفسها.",
-   "duration": 50.6,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--dp-solution-pipeline-p03",
-   "kicker": "الخطوتان الثانية والثالثة",
-   "kicker_en": "Steps two and three",
-   "title": "انتقال وحدود",
-   "title_en": "Transition and boundaries",
-   "items": [
-    "البنية المثلى تُنتج معادلة الانتقال",
-    "والحدود تهيّئ الجدول",
-    "وترتيب الاجتياز يضمن جاهزية ما تعتمد عليه"
-   ],
-   "narration": "ثم نحدّد البنية الفرعية المثلى ونستنتج منها معادلة انتقال الحالة: فالحالة في الشبكة لا تأتي إلا من الخلية التي فوقها أو التي على يسارها، فأصغر مجموع للوصول إليها هو الأصغر بين أصغري مجموعَي الخليتين مضافًا إليه تكلفتها. ثم نحدّد الشروط الحدية: الصف الأول والعمود الأول لا يأتيان إلا من جهة واحدة، وهما الحدّ الذي يهيّئ الجدول، كما تُستخدم الحدود في البحث للتشذيب. وجوهر ترتيب الانتقال أن تكون كل المسائل الأصغر التي تعتمد عليها الحالة قد حُسبت فعلًا عند حسابها.",
-   "duration": 49.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/hello-algo/chapter_dynamic_programming--dp_solution_pipeline.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
   },
-  {
-   "template": "section",
-   "id": "hello-algo-dynamic-programming--dp-solution-pipeline-p04",
-   "kicker": "ثلاث طرق",
-   "kicker_en": "Three methods",
-   "title": "من الشامل إلى الجدول",
-   "title_en": "From search to table",
-   "items": [
-    "البحث الشامل يفكّك من أعلى",
-    "والحفظ يمنع إعادة الحساب",
-    "والجدول يملأ من الأسفل في خطوتين اثنتين"
-   ],
-   "narration": "ويُعرض الحل ثلاث مرات بالترتيب نفسه الذي اعتدنا عليه: البحث بالقوة الغاشمة يفكّك الحالة من أعلى، وزمنه ينمو أسّيًّا بعدد خطوات المسار. ثم الحفظ بقائمة تسجّل حلول المسائل الفرعية، فينزل الزمن إلى عدد الحالات أي حجم الشبكة. ثم البرمجة الديناميكية بحلقات تملأ الجدول من الأسفل، فتحصل على الزمن نفسه ومساحة بحجم الشبكة، ويمكن بعدها الاستغناء عن الجدول بصفّ واحد يُحدَّث أثناء الاجتياز.",
-   "duration": 38.8,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "hello-algo-dynamic-programming--dp-solution-pipeline-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "مشكلة الحقيبة 0-1",
-   "title_en": "0-1 Knapsack Problem",
-   "title_px": 88,
-   "byline": "الفصل الرابع عشر · مشكلة الحقيبة 0-1",
-   "url": "/book/hello-algo/chapter_dynamic_programming/knapsack_problem/",
-   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
-   "narration": "في الصفحة التالية أول تطبيق كامل: مشكلة الحقيبة.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--dp-solution-pipeline-p01",
+      "kicker": "كيف تعرفها",
+      "kicker_en": "How to spot it",
+      "title": "شجرة قرار",
+      "title_en": "A decision tree",
+      "items": [
+        "إن كان الحل سلسلة قرارات فهي شجرة",
+        "وعلامات موجبة تدلّ عليها",
+        "وعلامات سالبة تصرفك عنها"
+      ],
+      "narration": "إذا كانت المسألة تتضمّن مسائل فرعية متداخلة وبنية فرعية مثلى وتخلو من التأثيرات اللاحقة، فهي عادةً مناسبة للبرمجة الديناميكية. لكن هذه الخصائص يصعب استخلاصها من نصّ المسألة، فنلاحظ أولًا هل تصلح للتتبّع الرجعي: المسائل التي تصلح له تستوفي نموذج شجرة القرار، حيث كل عقدة قرار وكل مسار سلسلة قرارات. ومن العلامات الموجبة وجود الأقصى أو الأدنى، وتمثيل الحالة بمصفوفة أو شجرة لها علاقة تعاودية بجيرانها. ومن العلامات السالبة أن يكون المطلوب كل الحلول لا الحل الأمثل، أو أن يكون لنصّ المسألة طابع التباديل والتوليفات.",
+      "duration": 52.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--dp-solution-pipeline-p02",
+      "kicker": "الخطوة الأولى",
+      "kicker_en": "Step one",
+      "title": "حدّد الحالة",
+      "title_en": "Define the state",
+      "items": [
+        "القرار في كل جولة",
+        "والحالة كل المتغيّرات التي تصف التقدّم",
+        "وكل متغيّر بُعد في الجدول"
+      ],
+      "narration": "الخطوة الأولى هي وصف القرارات وتحديد الحالة، ومنها نحصل على جدول dp. فالحالة تتكوّن من كل المتغيّرات التي تصف تقدّم الحل، ويجب أن تحمل معلومات كافية لاستنتاج الحالة التالية، وكل متغيّر مستقلّ فيها بُعد من أبعاد الجدول. وجوهر الجدول أنه تعيين بين الحالات وحلول المسائل الفرعية. والمثال المستخدم مسألة أصغر مجموع مسار في شبكة: يبدأ الروبوت من أعلى اليسار ولا يتحرّك إلا للأسفل أو لليمين، فالقرار في كل جولة اتجاه واحد، والحالة هي فهرسا الصف والعمود، وجدول الحالة بحجم الشبكة نفسها.",
+      "duration": 50.6,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--dp-solution-pipeline-p03",
+      "kicker": "الخطوتان الثانية والثالثة",
+      "kicker_en": "Steps two and three",
+      "title": "انتقال وحدود",
+      "title_en": "Transition and boundaries",
+      "items": [
+        "البنية المثلى تُنتج معادلة الانتقال",
+        "والحدود تهيّئ الجدول",
+        "وترتيب الاجتياز يضمن جاهزية ما تعتمد عليه"
+      ],
+      "narration": "ثم نحدّد البنية الفرعية المثلى ونستنتج منها معادلة انتقال الحالة: فالحالة في الشبكة لا تأتي إلا من الخلية التي فوقها أو التي على يسارها، فأصغر مجموع للوصول إليها هو الأصغر بين أصغري مجموعَي الخليتين مضافًا إليه تكلفتها. ثم نحدّد الشروط الحدية: الصف الأول والعمود الأول لا يأتيان إلا من جهة واحدة، وهما الحدّ الذي يهيّئ الجدول، كما تُستخدم الحدود في البحث للتشذيب. وجوهر ترتيب الانتقال أن تكون كل المسائل الأصغر التي تعتمد عليها الحالة قد حُسبت فعلًا عند حسابها.",
+      "duration": 49.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "hello-algo-dynamic-programming--dp-solution-pipeline-p04",
+      "kicker": "ثلاث طرق",
+      "kicker_en": "Three methods",
+      "title": "من الشامل إلى الجدول",
+      "title_en": "From search to table",
+      "items": [
+        "البحث الشامل يفكّك من أعلى",
+        "والحفظ يمنع إعادة الحساب",
+        "والجدول يملأ من الأسفل في خطوتين اثنتين"
+      ],
+      "narration": "يُعرض الحل ثلاث مرات بالترتيب نفسه الذي اعتدنا عليه: البحث بالقوة الغاشمة يفكّك الحالة من أعلى، وزمنه ينمو أسّيًّا بعدد خطوات المسار. ثم الحفظ بقائمة تسجّل حلول المسائل الفرعية، فينزل الزمن إلى عدد الحالات أي حجم الشبكة. ثم البرمجة الديناميكية بحلقات تملأ الجدول من الأسفل، فتحصل على الزمن نفسه ومساحة بحجم الشبكة، ويمكن بعدها الاستغناء عن الجدول بصفّ واحد يُحدَّث أثناء الاجتياز.",
+      "duration": 38.8,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "hello-algo-dynamic-programming--dp-solution-pipeline-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مشكلة الحقيبة 0-1",
+      "title_en": "0-1 Knapsack Problem",
+      "title_px": 88,
+      "byline": "الفصل الرابع عشر · مشكلة الحقيبة 0-1",
+      "url": "/book/hello-algo/chapter_dynamic_programming/knapsack_problem/",
+      "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية أول تطبيق كامل: مشكلة الحقيبة.",
+      "reveal_at": "auto",
+      "duration": 7.17
+    }
+  ]
 }

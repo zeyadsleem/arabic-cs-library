@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-26--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 26 slides (شرائح المحاضرة 26: الوصول إلى عناصر القائمة والتجزئة والمحاكاة)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 26 · slides (المحاضرة 26 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "القوائم في الذاكرة",
+      "kicker_en": "Lists in memory",
+      "title": "الوصول في زمن ثابت",
+      "title_en": "Access in constant time",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "القائمة عناوين متجاورة",
+        "فالفهرس يحسب الموضع",
+        "ولا حاجة إلى بحث"
+      ],
+      "id": "mit-6100l-l26n-p01",
+      "reveal_at": "auto",
+      "narration": "تبدأ المحاضرة الأخيرة من الداخل: لماذا الوصول إلى عنصر في القائمة زمن ثابت؟ لأن القائمة عناوين متجاورة في الذاكرة، فالفهرس يحسب الموضع مباشرة، ولا يمرّ على ما قبله. والقائمة قد تحمل أنواعًا مختلفة، لأنها تحمل عناوين إلى الكائنات لا الكائنات نفسها. وهذا يفسّر سرعة الوصول والحدود التي تقف عندها.",
+      "duration": 31.87
+    },
+    {
+      "template": "section",
+      "kicker": "التجزئة",
+      "kicker_en": "Hashing",
+      "title": "من الاسم إلى فهرس",
+      "title_en": "From name to index",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "القاموس الساذج يبحث سطرًا سطرًا",
+        "ودالة التجزئة تحوّل المفتاح إلى رقم",
+        "والتصادم مسموح"
+      ],
+      "id": "mit-6100l-l26n-p02",
+      "reveal_at": "auto",
+      "narration": "القاموس الساذج قائمة أزواج من مفتاح وقيمة، والبحث فيه يمرّ على الأزواج واحدًا واحدًا، فيصير خطيًّا. والحل دالة تجزئة تحوّل المفتاح إلى رقم، والرقم إلى فهرس في جدول، فتصل إلى القيمة في خطوة. ولا مشكلة أن يعطي مفتاحان الفهرس نفسه، فنتعامل معه على أنه تصادم، ونتحقق من المفتاح داخل الموضع.",
+      "duration": 32.52
+    },
+    {
+      "template": "section",
+      "kicker": "المحاكاة",
+      "kicker_en": "Simulation",
+      "title": "جرّب العالم على الحاسوب",
+      "title_en": "Try the world on a computer",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "قيم عشوائية بدل الواقع",
+        "وكرّر التجربة مرات",
+        "واقرأ النتائج بالرسم"
+      ],
+      "id": "mit-6100l-l26n-p03",
+      "reveal_at": "auto",
+      "narration": "ثم تنتقل المحاضرة إلى المحاكاة: بدل أن تحسب احتمال نتيجة حسابيًا، تجرّب التجربة آلاف المرات بقيم عشوائية، وتقرأ توزيع النتائج. ابدأ بحجر نرد، ثم سؤال أصعب: حوض يمتلئ بمعدل يتغير، فكم يستغرق؟ والتعديل على الشيفرة صغير، لأن الفكرة نفسها. وبالرسم ترى العلاقة بين المعدل والزمن، وهي أوضح من أي جدول.",
+      "duration": 32.52
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المقرر",
+      "eyebrow_en": "The course, in short",
+      "title": "الممارسة تحفظ ما تعلمت",
+      "title_en": "Practice is what keeps it",
+      "title_px": 90,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "أنواع وتعابير وتفريع وتكرار",
+        "ودوال وأصناف واستدعاء ذاتي",
+        "وتعقيد يصف النمو"
+      ],
+      "id": "mit-6100l-l26n-p04",
+      "reveal_at": "auto",
+      "narration": "ختام المقرر يعيد شريط ما مضى: أنواع وتعابير، تفريع وتكرار، دوال وأصناف واستدعاء ذاتي، ثم تعقيد يصف كيف ينمو البرنامج. والقاعدة التي تختم بها المحاضرة صريحة: من السهل أن تنسى كل هذا دون ممارسة. فاكتب برامج صغيرة بانتظام، وعد إلى هذه المفاهيم حين تتعثر، فهي الأساس الذي تُبنى عليه بقية الطريق.",
+      "duration": 33.17
+    },
+    {
+      "template": "closing",
+      "eyebrow": "الخاتمة",
+      "eyebrow_en": "The end",
+      "title": "أتممت المحاضرات الست والعشرين",
+      "title_en": "You finished the twenty-six lectures",
+      "title_px": 84,
+      "byline": "مقدمة في علوم الحاسوب والبرمجة باستخدام بايثون",
+      "url": "/book/mit-6100l/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l26n-p05",
+      "reveal_at": "auto",
+      "narration": "تنتهي هنا محاضرات المقرر. والخطوة الباقية عليك: اكتب، واختبر، وعد إلى ما تحتاجه من هذه الشرائح كلما نسيته.",
+      "duration": 15.76
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-26--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

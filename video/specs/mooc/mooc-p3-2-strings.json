@@ -1,0 +1,105 @@
+{
+  "id": "mooc/mooc-p3-2-strings",
+  "book": "mooc",
+  "title": "Working with Strings (العمل مع السلاسل النصية)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 3 · Working with Strings (الجزء 3 · العمل مع السلاسل النصية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "kicker": "الجزء 3 · القسم الثاني",
+      "kicker_en": "Part 3 · Section 2",
+      "title": "جمع السلاسل",
+      "title_en": "Joining strings",
+      "duration": 28.0,
+      "items": [
+        "المشغّل + يدمج سلسلتين",
+        "فينتج نص واحد جديد",
+        "والترتيب مهم في النتيجة"
+      ],
+      "narration": "يمكن دمج السلاسل النصية بواسطة المشغّل زائد، فينتج نص جديد هو الأول ثم الثاني. وهذا الدمج لا يضيف مسافة من نفسه، فإذا أردت فاصلًا بين الكلمتين كتبته صريحًا داخل إحدى السلسلتين أو بينهما.",
+      "id": "mooc-p3-2-strings-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "التكرار",
+      "kicker_en": "Repetition",
+      "title": "ضرب السلسلة",
+      "title_en": "Multiplying a string",
+      "duration": 28.0,
+      "items": [
+        "المشغّل * يكرّر السلسلة",
+        "فثلاثة في نص تعطي النص ثلاث مرات",
+        "وهو مفيد لرسم الفواصل"
+      ],
+      "narration": "المشغّل نجمة يكرّر السلسلة عددًا من المرات، فثلاثة في نص تعطي ذلك النص مكرّرًا ثلاث مرات متتالية. وهو مفيد في رسم الفواصل والأسطر، وفي بناء نصوص اختبار قصيرة دون كتابتها حرفًا حرفًا.",
+      "id": "mooc-p3-2-strings-p02",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الطول",
+      "kicker_en": "Length",
+      "title": "طول السلسلة",
+      "title_en": "The length of a string",
+      "duration": 28.0,
+      "items": [
+        "الدالة len تعطي عدد الأحرف",
+        "وتعدّ المسافات أيضًا",
+        "والنتيجة عدد صحيح"
+      ],
+      "narration": "الدالة len تعطي طول السلسلة، أي عدد الأحرف فيها، وتعدّ المسافات أحرفًا كغيرها. والنتيجة عدد صحيح يمكن استعماله في الحساب أو في شرط، كما في التحقّق من أن كلمة السر طويلة بما يكفي.",
+      "id": "mooc-p3-2-strings-p03",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الفهرسة",
+      "kicker_en": "Indexing",
+      "title": "الوصول إلى حرف واحد",
+      "title_en": "Reaching one character",
+      "duration": 28.0,
+      "items": [
+        "لكل حرف موضع يبدأ من الصفر",
+        "والفهرسة السالبة تعدّ من النهاية",
+        "وخارج المدى خطأ في التنفيذ"
+      ],
+      "narration": "لكل حرف في السلسلة موضع، وأول موضع رقمه صفر لا واحد. ويمكن أيضًا العدّ من النهاية بفهرس سالب، فيكون الموضع ناقص واحد هو الحرف الأخير. والخروج عن مدى السلسلة خطأ يوقف البرنامج، وهو من أكثر الأخطاء شيوعًا عند المبتدئين.",
+      "id": "mooc-p3-2-strings-p04",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mooc-p3-2-strings-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "محرر Visual Studio Code",
+      "title_en": "The Visual Studio Code editor",
+      "title_px": 78,
+      "byline": "الفيديو الرابع · المحرر والمفسّر",
+      "url": "/book/mooc/part-4/1-vscode/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ننتقل إلى محرر Visual Studio Code.",
+      "reveal_at": "auto",
+      "duration": 8.06
+    }
+  ],
+  "provenance": {
+    "page": "content/mooc/part-3--2-working-with-strings.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

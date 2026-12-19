@@ -1,0 +1,235 @@
+{
+ "id": "mooc/part-1--4-arithmetic-operations",
+ "book": "mooc",
+ "title": "Arithmetic Operations (العمليات الحسابية)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 1 · Getting Started (الجزء 1 · البدء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-1-4-p01",
+   "eyebrow": "الحساب أداة البرنامج",
+   "eyebrow_en": "Arithmetic as a tool",
+   "title": "العمليات الحسابية",
+   "title_en": "Arithmetic Operations",
+   "title_px": 96,
+   "byline": "الجزء 1 · القسم الرابع · العمليات الحسابية",
+   "lede": "مشغّلات معروفة، وترتيب عمليات مألوف، ونوع ناتج يُحسب قبل أن تراه.",
+   "stats": [
+    {
+     "value": "7",
+     "label": "مشغّلات حسابية أساسية"
+    },
+    {
+     "value": "2",
+     "label": "قسمتان: عشرية وصحيحة"
+    },
+    {
+     "value": "1",
+     "label": "تحويل قبل كل حساب"
+    }
+   ],
+   "narration": "الحساب في بايثون أقرب إلى الرياضيات مما تتوقّع: مشغّلات معروفة، وترتيب عمليات مألوف، وأقواس تغيّره. وفي هذا القسم نمرّ على المشغّلات، ثم على نوع الناتج، ثم على قراءة الأعداد من المستخدم.",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-4-p02",
+   "kicker": "الجزء 1 · القسم الرابع",
+   "kicker_en": "Part 1 · Section 4",
+   "title": "المشغّلات السبعة",
+   "title_en": "The seven operators",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الجمع والطرح والضرب كما اعتدت",
+    "والقسمة العادية تعطي عددًا عشريًا",
+    "والباقي والأس لهما علامتان"
+   ],
+   "code": "print(2 + 4)\nprint(9 / 2)\nprint(9 // 2)\nprint(9 % 2)\nprint(2 ** 3)",
+   "code_caption": "خمسة أسطر، خمس نتائج مختلفة",
+   "narration": "أكثر المشغّلات شيوعًا سبعة: الجمع والطرح والضرب، ثم القسمة التي تعطي عددًا عشريًا، فالقسمة التي تعطي عددًا صحيحًا، فباقي القسمة، ثم الأس. ولكل واحد علامة تُكتب بين القيمتين، والبطاقة تعرض مثالًا لكل منها.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-4-p03",
+   "kicker": "الجزء 1 · القسم الرابع",
+   "kicker_en": "Part 1 · Section 4",
+   "title": "ترتيب العمليات",
+   "title_en": "Order of operations",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الأس أولًا ثم الضرب والقسمة",
+    "والجمع والطرح في النهاية",
+    "والأقواس تسبق الجميع"
+   ],
+   "code": "print(2 + 3 * 3)\nprint((2 + 3) * 3)",
+   "code_caption": "أحد عشر، ثم خمسة عشر",
+   "narration": "ترتيب العمليات هو ترتيب الرياضيات نفسه: الأسس أولًا، ثم الضرب والقسمة، ثم الجمع والطرح. فالسطر الأول يحسب الضرب قبل الجمع فيطبع أحد عشر. والأقواس تغيّر الترتيب، فيصير الناتج خمسة عشر.",
+   "reveal_at": "auto",
+   "duration": 19.11
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-4-p04",
+   "kicker": "الجزء 1 · القسم الرابع",
+   "kicker_en": "Part 1 · Section 4",
+   "title": "نوع الناتج",
+   "title_en": "The type of the result",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "عددان صحيحان يعطيان عددًا صحيحًا",
+    "وعدد عشري واحد يغيّر الناتج",
+    "والقسمة استثناء دائم"
+   ],
+   "code": "height = 172.5\nweight = 68.55\nbmi = weight / (height / 100) ** 2\nprint(f\"The BMI is {bmi}\")",
+   "code_caption": "الطول يُحوَّل إلى أمتار داخل الصيغة",
+   "narration": "نوع الناتج يتبع نوع المُعاملات: عددان صحيحان يعطيان عددًا صحيحًا، وإذا كان أحدهما عشريًا صار الناتج عشريًا. والقسمة العادية استثناء، فناتجها عشري دائمًا حتى بين عددين صحيحين، كقسمة واحد على خمسة.",
+   "reveal_at": "auto",
+   "duration": 19.75
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-4-p05",
+   "kicker": "الجزء 1 · القسم الرابع",
+   "kicker_en": "Part 1 · Section 4",
+   "title": "القسمة الصحيحة والباقي",
+   "title_en": "Integer division and remainder",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "القسمة المزدوجة تقرّب إلى أسفل",
+    "وباقي القسمة يعطي ما تبقّى",
+    "والاثنان يقسمان ما لا ينقسم"
+   ],
+   "code": "x = 3\ny = 2\nprint(x / y)\nprint(x // y)",
+   "code_caption": "واحد ونصف، ثم واحد",
+   "narration": "القسمة المزدوجة تعطي عددًا صحيحًا وتقرّب إلى أسفل، وباقي القسمة يعطي ما تبقّى بعد القسمة. وبينهما تُحلّ مسائل التوزيع: كم مجموعة كاملة تتكوّن، وكم يبقى خارجها.",
+   "reveal_at": "auto",
+   "duration": 16.56
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-4-p06",
+   "kicker": "الجزء 1 · القسم الرابع",
+   "kicker_en": "Part 1 · Section 4",
+   "title": "الأعداد من المستخدم",
+   "title_en": "Numbers from the user",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الأمر input يعيد سلسلة نصية دائمًا",
+    "ودالة int تحوّلها إلى عدد صحيح",
+    "ودالة float إلى عدد عشري"
+   ],
+   "code": "year = int(input(\"Which year were you born? \"))\nprint(f\"You are {2021 - year} at the end of 2021\")",
+   "code_caption": "التحويل والقراءة في خطوة واحدة",
+   "narration": "الأمر input يعيد سلسلة نصية، فلو قرأت به عددًا لصار نصًا لا يُحسب. ولذلك نحوّله: دالة int للعدد الصحيح، ودالة float للعدد العشري. ويمكن أن يحدث التحويل والقراءة في خطوة واحدة، فتصير السنة عددًا يمكن الطرح منه.",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-4-p07",
+   "kicker": "الجزء 1 · القسم الرابع",
+   "kicker_en": "Part 1 · Section 4",
+   "title": "المتغيّر يجمع نفسه",
+   "title_en": "A variable that adds to itself",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الإسناد يقرأ القديم ويكتب الجديد",
+    "والصيغة المختصرة تجمع في مكانها",
+    "فتوفّر متغيّرًا مؤقتًا"
+   ],
+   "code": "total = 0\ntotal += int(input(\"First number: \"))\ntotal += int(input(\"Second number: \"))\nprint(f\"The sum is {total}\")",
+   "code_caption": "متغيّران فقط بدل أربعة",
+   "narration": "لجمع ثلاثة أعداد لا تحتاج ثلاثة متغيّرات: ابدأ بمتغيّر صفري، ثم أضف إليه كل مُدخَل في مكانه. والصيغة المختصرة تكتب الجمع والإسناد في خطوة واحدة، فتبقى الشيفرة أقصر وأسهل قراءة.",
+   "reveal_at": "auto",
+   "duration": 19.11
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-4-p08",
+   "kicker": "الجزء 1 · القسم الرابع",
+   "kicker_en": "Part 1 · Section 4",
+   "title": "أسماء تشرح الغرض",
+   "title_en": "Names that explain purpose",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "أعد استخدام المتغيّر لغرض واحد",
+    "ولا تحمل به اسمًا ثم عمرًا",
+    "والاسم الوصفي يمنع اللبس"
+   ],
+   "narration": "إعادة استخدام المتغيّر مشروعة عندما يكون الغرض واحدًا، كما في جمع الأعداد. أما أن تحمل المتغيّر نفسه اسمًا ثم عمرًا، فذلك يربك من يقرأ الشيفرة. والأفضل متغيّرات منفصلة بأسماء تصف ما تحمله.",
+   "reveal_at": "auto",
+   "duration": 20.38
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-1-4-p09",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "أربع قواعد للحساب",
+   "title_en": "Four rules of arithmetic",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "المشغّل يحدّد العملية",
+    "والترتيب كالرياضيات",
+    "والنوع يحدّد الناتج",
+    "والتحويل قبل الحساب"
+   ],
+   "narration": "خلاصة: اختر المشغّل الصحيح، وتذكّر ترتيب العمليات، وانتبه إلى نوع الناتج، وحوّل المُدخَل قبل أن تحسب. بهذه الأربع يطاوعك الحساب في بايثون.",
+   "reveal_at": "auto",
+   "duration": 14.01
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-1-4-p10",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الجمل الشرطية",
+   "title_en": "Conditional Statements",
+   "title_px": 84,
+   "byline": "الجزء 1 · القسم الخامس · الجمل الشرطية",
+   "url": "/book/mooc/part-1/5-conditional-statements/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية يتعلّم برنامجك أن يختار: الجمل الشرطية والمقارنات والمسافات البادئة.",
+   "reveal_at": "auto",
+   "duration": 10.0
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-1--4-arithmetic-operations.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

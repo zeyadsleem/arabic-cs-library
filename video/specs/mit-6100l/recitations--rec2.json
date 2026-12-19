@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/recitations--rec2",
+  "book": "mit-6100l",
+  "title": "Recitation 2 (الجلسة التطبيقية 2: النصوص والتكرار)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Recitation 2 (الجلسة التطبيقية 2)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "مراجعة · النصوص",
+      "kicker_en": "Recap · strings",
+      "title": "تسلسل من المحارف",
+      "title_en": "A sequence of characters",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "فهرسة وتقطيع",
+        "ودمج بعلامة الجمع",
+        "وتكرار بعلامة الضرب"
+      ],
+      "id": "mit-6100l-rec2-p01",
+      "reveal_at": "auto",
+      "narration": "تبدأ الجلسة بمراجعة النصوص: السلسلة تسلسل من المحارف، تفهرس من الصفر، وتقطّع بحدود واختيارية، وتُدمج بعلامة الجمع، وتُكرّر بضربها في عدد. وهذه العمليات الأربع تكفي لمعظم ما ستفعله بالنصوص لاحقًا، وستراها تعود في كل تمرين تقريبًا، فاحرص على أن تصير تلقائية عندك.",
+      "duration": 27.32
+    },
+    {
+      "template": "section",
+      "kicker": "الإدخال والإخراج",
+      "kicker_en": "Input and output",
+      "title": "المدخل نص والطباعة أداة",
+      "title_en": "Input is text, printing is a tool",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "كل ما يكتبه المستخدم نص",
+        "فحوّله قبل الحساب",
+        "واطبع لترى ما يجري"
+      ],
+      "id": "mit-6100l-rec2-p02",
+      "reveal_at": "auto",
+      "narration": "ثم تعيد الجلسة على الإدخال والإخراج: ما يدخله المستخدم يُقرأ نصًّا دائمًا، فإن أردت حسابًا فحوّله تحويلًا صريحًا. والطباعة تُخرج إلى الصدفة، وتفصل بين القيم بمسافة عند استخدام الفاصلة. وأهم من ذلك أنها أداة تصحيح: اطبع القيم داخل الحلقة لترى ما يحدث فعلًا، بدل أن تخمّن.",
+      "duration": 29.92
+    },
+    {
+      "template": "section",
+      "kicker": "التفريع",
+      "kicker_en": "Branching",
+      "title": "كتل تعمل بشرط",
+      "title_en": "Blocks that run on a condition",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الشرط يُقيَّم صوابًا أو خطأ",
+        "ويُنفَّذ أول فرع صحيح",
+        "والإزاحة تحدّد الكتلة"
+      ],
+      "id": "mit-6100l-rec2-p03",
+      "reveal_at": "auto",
+      "narration": "التفريع يعني أن تنفّذ كتلًا معيّنة فقط عند تحقق شروط: يُقيَّم الشرط إلى صواب أو خطأ، وتُنفَّذ الكتلة التابعة له، وإن جاءت شروط متتابعة نُفِّذ أولها صحيحًا. والمسافة البادئة هي التي تخبر بايثون أي الأسطر تنتمي إلى أي كتلة، فالخطأ فيها يغيّر المعنى بلا رسالة.",
+      "duration": 29.27
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الجلسة",
+      "eyebrow_en": "Session summary",
+      "title": "التكرار يعيد استخدام الشيفرة",
+      "title_en": "Loops reuse your code",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "حلقة على مجال أو نص",
+        "وحلقة على شرط",
+        "وكلتاهما تعيد الشيفرة"
+      ],
+      "id": "mit-6100l-rec2-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة الجلسة أن التكرار هو إعادة استخدام الشيفرة: حلقة على مجال من الأعداد أو على محارف نص، وحلقة تعمل ما دام شرطها صحيحًا. واختيار أيّهما يعتمد على ما تعرفه: إن كان لديك تسلسل تمرّ عليه فالثانية أسهل، وإن كان توقفك مرتبطًا بحالة تتغير فالأولى.",
+      "duration": 28.62
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجلسة التطبيقية 3: الأعداد الثنائية، والتقريب، والدوال",
+      "title_en": "Recitation 3",
+      "title_px": 66,
+      "byline": "الصفحة التالية · الجلسة التطبيقية 3: الأعداد الثنائية، والتقريب، والدوال",
+      "url": "/book/mit-6100l/recitations/rec3/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-rec2-p05",
+      "reveal_at": "auto",
+      "narration": "في الجلسة القادمة نراجع التخمين والأعداد الثنائية، وطرق التقريب، ثم الدوال.",
+      "duration": 9.63
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/recitations--rec2.md",
+    "narration_source": "Written for this film from that page's own Arabic recap text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

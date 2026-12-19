@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-12--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 12 slides (شرائح المحاضرة 12: قوائم الفهم والمعاملات الافتراضية والاختبار)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 12 · slides (المحاضرة 12 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "قوائم الفهم",
+      "kicker_en": "List comprehensions",
+      "title": "قائمة في سطر",
+      "title_en": "A list in one line",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "مرّ على تسلسل",
+        "واحتفظ بما يجتاز الاختبار",
+        "بدل حلقة تكتبها كاملة"
+      ],
+      "id": "mit-6100l-l12n-p01",
+      "reveal_at": "auto",
+      "narration": "قائمة الفهم طريقة مختصرة لبناء قائمة من تسلسل في سطر واحد: تمرّ على العناصر، وتضع في القائمة الجديدة ما يطابق شرطًا إن أردت. وهي تعادل حلقة كاملة تهيّئ قائمة فارغة ثم تضيف إليها في كل دورة. والاختصار ليس غاية في نفسه، لكنه يقرأ كجملة واحدة حين يكون التحويل بسيطًا، ويوفر أسطرًا كثيرة في الدوال الصغيرة.",
+      "duration": 35.78
+    },
+    {
+      "template": "section",
+      "kicker": "المعاملات",
+      "kicker_en": "Parameters",
+      "title": "قيم افتراضية وأسماء",
+      "title_en": "Defaults and keywords",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "قيمة افتراضية تُستعمل إن لم تُمرَّر",
+        "ومعامل يُنادى باسمه",
+        "وللمعاملات ترتيب لا يُخالف"
+      ],
+      "id": "mit-6100l-l12n-p02",
+      "reveal_at": "auto",
+      "narration": "يمكن للدالة أن تعطي معاملًا قيمة افتراضية، فتُستعمل إن لم تمرّر شيئًا، وهذا يجعل النداء العادي قصيرًا ويكشف التفاصيل عند الحاجة. ويمكنك أيضًا أن تنادي بذكر اسم المعامل، فيصير الترتيب غير مهم. والقاعدة التي لا تُخالف: المعاملات التي لها قيم افتراضية تأتي بعد المعاملات التي لا قيمة افتراضية لها.",
+      "duration": 31.87
+    },
+    {
+      "template": "section",
+      "kicker": "دوال تُعيد دوالًا",
+      "kicker_en": "Functions returning functions",
+      "title": "الدالة تحفظ بيئتها",
+      "title_en": "A function keeps its environment",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الدالة قيمة تُرجع",
+        "وتحمل معها أسماء بيئتها",
+        "فتعمل بعد أن تنتهي البيئة"
+      ],
+      "id": "mit-6100l-l12n-p03",
+      "reveal_at": "auto",
+      "narration": "لأن الدوال كائنات، يمكن لدالة أن تُرجع دالة. والدالة المُعادة تحمل معها بيئتها: الأسماء التي كانت مربوطة عند إنشائها تبقى معها بعد أن ينتهي النداء الذي أنشأها. وهذا ما يجعل دالة عامة تُنتج دوالًا متخصصة، كأن تبني من دالة ضرب واحدة دوالًا تضاعف أو تضاعف ثلاث مرات، دون أن تكتب كل واحدة بيدها.",
+      "duration": 34.47
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "الاختبار قبل التصحيح",
+      "title_en": "Test before you debug",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اكتب المواصفة أولًا",
+        "واختبر الصندوق الأسود والزجاجي",
+        "واطبع لتفسير ما يجري"
+      ],
+      "id": "mit-6100l-l12n-p04",
+      "reveal_at": "auto",
+      "narration": "النصف الثاني من المحاضرة عن الاختبار وتصحيح الأخطاء: اكتب مواصفة للدالة قبل أن تكتبها، فتعرف ما يجب أن تصير إليه. واختبر من الخارج بحالات تغطي الأطراف والقيم الشاذة، ومن الداخل بمسارات الشيفرة، مع علمك أن تغطية كل المسارات لا تضمن غياب الخطأ. وحين يظهر خطأ منطقي، اطبع القيم في المواضع المفصلية حتى يظهر موضع الفساد.",
+      "duration": 35.78
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات",
+      "title_en": "Assertions",
+      "title_px": 80,
+      "byline": "الصفحة التالية · المحاضرة 13: الاستثناءات (Exceptions) والتأكيدات",
+      "url": "/book/mit-6100l/lecture-13/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l12n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نتعامل مع الحالات غير المتوقّعة: كيف نلتقط الخطأ، ومتى نوقف البرنامج عند شرط لا يجوز تجاوزه.",
+      "duration": 16.64
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-12--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

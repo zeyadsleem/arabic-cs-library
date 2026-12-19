@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-26--index",
+  "book": "mit-6100l",
+  "title": "Lecture 26 (المحاضرة 26: الوصول إلى عناصر القائمة والتجزئة والمحاكاة والختام)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 26 of 26 (المحاضرة 26 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "المحاضرة 26 · الموضوعات",
+      "kicker_en": "Lecture 26 · topics",
+      "title": "ثلاثة خيوط وختام",
+      "title_en": "Three threads and a close",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "القوائم في الذاكرة",
+        "والتجزئة",
+        "والمحاكاة ثم الختام"
+      ],
+      "id": "mit-6100l-l26i-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة السادسة والعشرون والأخيرة تجمع ثلاثة خيوط ثم تختم المقرر. الأول كيف تُخزَّن القائمة في الذاكرة ولماذا يكون الوصول إلى عنصرها في زمن ثابت. والثاني التجزئة: كيف يصل القاموس إلى قيمته بهذه السرعة. والثالث المحاكاة: كيف نجرّب العالم على الحاسوب حين يصعب حسابه بالورقة.",
+      "duration": 28.62
+    },
+    {
+      "template": "section",
+      "kicker": "التجزئة",
+      "kicker_en": "Hashing",
+      "title": "من المفتاح إلى الفهرس",
+      "title_en": "From key to index",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "دالة تحوّل الاسم رقمًا",
+        "والرقم فهرسًا في جدول",
+        "والتصادم يُدار لا يُمنع"
+      ],
+      "id": "mit-6100l-l26i-p02",
+      "reveal_at": "auto",
+      "narration": "التجزئة هي سبب سرعة القاموس: دالة تحوّل المفتاح إلى رقم، والرقم إلى فهرس في جدول، فتُقرأ القيمة في خطوة واحدة بدل المرور على كل الأزواج. وحين يعطي مفتاحان الفهرس نفسه، لا نمنع ذلك بل نتعامل معه: نتفحص المفتاح في الموضع ونتابع. ودالة التجزئة الجيدة توزّع المفاتيح بانتظام، فلا تتكدس في موضع واحد.",
+      "duration": 33.82
+    },
+    {
+      "template": "section",
+      "kicker": "المحاكاة",
+      "kicker_en": "Simulation",
+      "title": "حين تعجز المعادلة",
+      "title_en": "When the equation is too hard",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "قيم عشوائية بدل الحساب",
+        "وتجربة تُعاد آلاف المرات",
+        "ونتيجة تُقرأ بالرسم"
+      ],
+      "id": "mit-6100l-l26i-p03",
+      "reveal_at": "auto",
+      "narration": "المحاكاة تجيب عن أسئلة يصعب حلها بالرياضيات: بدل أن تحسب الاحتمال، جرّب التجربة آلاف المرات بقيم عشوائية واقرأ توزيع النتائج. ابدأ برمي حجر نرد، ثم انتقل إلى مسألة حقيقية: حوض يمتلئ بمعدل يتغير، فكم يستغرق؟ والتعديل على الشيفرة صغير لأن الفكرة واحدة، والرسم يوضّح العلاقة.",
+      "duration": 29.27
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المقرر",
+      "eyebrow_en": "The course, in short",
+      "title": "الأساس الذي تبني عليه",
+      "title_en": "The base you build on",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اكتب واختبر باستمرار",
+        "وقس كفاءة ما تكتب",
+        "والممارسة تحفظ الباقي"
+      ],
+      "id": "mit-6100l-l26i-p04",
+      "reveal_at": "auto",
+      "narration": "ختام المقرر بهذه المحاضرة. والأساس الذي خرجت به: تكتب شيفرة واضحة، وتختبرها، وتقيس كفاءتها برتبة النمو، وتفكّك المسألة إلى دوال وأصناف. وما بعد المقرر أوسع: مكتبات وأدوات ومجالات تطبيق. لكن القاعدة التي تختم بها المحاضرة تبقى: من السهل أن تنسى دون ممارسة.",
+      "duration": 27.32
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 26: الوصول إلى عناصر القائمة، والتجزئة، والمحاكاة، والختام",
+      "title_en": "Lecture 26: List Access, Hashing, Simulations, and Wrap-Up",
+      "title_px": 56,
+      "byline": "الصفحة التالية · المحاضرة 26: الوصول إلى عناصر القائمة، والتجزئة، والمحاكاة، والختام",
+      "url": "/book/mit-6100l/lecture-26/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l26i-p05",
+      "reveal_at": "auto",
+      "narration": "في شرائح المحاضرة نفسها تجد التفاصيل كاملة: كيف يعمل الجدول، وكيف تُدار التصادم، وأمثلة المحاكاة.",
+      "duration": 13.13
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-26--index.md",
+    "narration_source": "Written for this film from that page's own Arabic text (its topics and readings) and the lecture's own deck; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

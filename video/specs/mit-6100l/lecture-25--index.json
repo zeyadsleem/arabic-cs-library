@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-25--index",
+  "book": "mit-6100l",
+  "title": "Lecture 25 (المحاضرة 25: الرسم البياني)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 25 of 26 (المحاضرة 25 من 26)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "المحاضرة 25 · الموضوعات",
+      "kicker_en": "Lecture 25 · topics",
+      "title": "مكتبة تمثيل مرئي",
+      "title_en": "A visualization library",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "قيم تدخل وصورة تخرج",
+        "بلا رسم يدوي",
+        "وبخيارات تحكم كاملة"
+      ],
+      "id": "mit-6100l-l25i-p01",
+      "reveal_at": "auto",
+      "narration": "المحاضرة الخامسة والعشرون عن مكتبة للتمثيل المرئي: تعطيها قوائم قيم فترسم لك خطًا أو نقاطًا أو أعمدة، دون أن ترسم شيئًا بيدك. والخيارات كثيرة: لون، ونمط، وعلامة، ومقياس للمحور، وأكثر من منحنى في صورة واحدة. وهي أداة تعمل في كل مشروع يحتاج بياناته أن تُرى لا أن تُقرأ.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ما لا تقوله الأرقام",
+      "title_en": "What numbers will not tell you",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "النمط يظهر في الصورة",
+        "والشذوذ يلفت العين",
+        "والمقارنة تحتاج مقياسًا واحدًا"
+      ],
+      "id": "mit-6100l-l25i-p02",
+      "reveal_at": "auto",
+      "narration": "قيمة الرسم أنه يكشف ما تخفيه الأرقام: نمطًا متكررًا، أو ارتفاعًا مفاجئًا، أو قيمة شاذة لا تراها في جدول. لكن الصورة قد تكذب إن لم تُحسن اختيار المقياس، فالمقارنة بين مدينتين لا تصح إلا على المدى نفسه، والنمو لا يظهر بوضوح إلا بمقياس نسبي. الرسم سؤال قبل أن يكون جوابًا.",
+      "duration": 32.52
+    },
+    {
+      "template": "section",
+      "kicker": "أمثلة المحاضرة",
+      "kicker_en": "The lecture's examples",
+      "title": "من السكان إلى الحرارة",
+      "title_en": "From population to temperature",
+      "title_px": 90,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "نمو سكان بلد",
+        "وتوزيع أول خانة",
+        "وحرارة مدن عبر السنين"
+      ],
+      "id": "mit-6100l-l25i-p03",
+      "reveal_at": "auto",
+      "narration": "المحاضرة تنتقل من مثال بسيط إلى بيانات حقيقية: نمو سكان بلد على مقياسين، ثم توزيع أول خانة في أعداد السكان، ثم حرارة مدن عبر عشرات السنين. وكل مثال يضيف سؤالًا جديدًا: كيف تقارن مدنًا بعدد أيام مختلف؟ وكيف ترى التغيّر مع الزمن لا المتوسط وحده؟ والقراءة المصاحبة في الفصل الثالث عشر من كتاب المقرر.",
+      "duration": 35.13
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "ارسم لتسأل",
+      "title_en": "Plot in order to ask",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "اختر نوع الرسم بحسب السؤال",
+        "واضبط المقياس قبل المقارنة",
+        "والصورة بداية لا نهاية"
+      ],
+      "id": "mit-6100l-l25i-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: نوع الرسم يتبع سؤالك، فخط يصل النقاط يناسب تطورًا متصلًا، ونقاط متفرقة تناسب قيمًا غير مرتّبة، وأعمدة تناسب مقارنة فئات. واضبط المقياس قبل أن تقارن، وإلا قارنت شكل الصورة لا شكل البيانات. والصورة بداية تحقيق، لا نهايته.",
+      "duration": 25.37
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 26: الوصول إلى عناصر القائمة، والتجزئة، والمحاكاة، والختام",
+      "title_en": "Lecture 26: List Access, Hashing, Simulations, and Wrap-Up",
+      "title_px": 56,
+      "byline": "الصفحة التالية · المحاضرة 26: الوصول إلى عناصر القائمة، والتجزئة، والمحاكاة، والختام",
+      "url": "/book/mit-6100l/lecture-26/index/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l25i-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة الأخيرة نعود إلى الداخل: سرعة الوصول في القائمة، وكيف يعمل القاموس من الداخل، والمحاكاة.",
+      "duration": 14.01
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-25--index.md",
+    "narration_source": "Written for this film from that page's own Arabic text (its topics and readings) and the lecture's own deck; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

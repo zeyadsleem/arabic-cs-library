@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-04--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 4 slides (شرائح المحاضرة 4: التكرار على النصوص والتخمين والأعداد الثنائية)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 4 · slides (المحاضرة 4 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "المرور على النص",
+      "kicker_en": "Walking a string",
+      "title": "كل محرف في دوره",
+      "title_en": "One character at a time",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الحلقة تمرّ على محارف السلسلة",
+        "لكل محرف دوره",
+        "والتوقّف المبكر عند الحاجة"
+      ],
+      "id": "mit-6100l-l04n-p01",
+      "reveal_at": "auto",
+      "narration": "تسلسل القيم في حلقة المرور ليس محصورًا في الأعداد: السلسلة النصية نفسها تسلسل، فتمرّ الحلقة على محارفها واحدًا واحدًا، وتنفّذ الكتلة عند كل محرف. وتضيف المحاضرة مخرجًا مبكرًا: أمر يقطع الحلقة عند أول ما تجد ما تبحث عنه، فتوفر بقية الدورات، وهذا هو أصل كل بحث يتوقف حين ينجح.",
+      "duration": 31.87
+    },
+    {
+      "template": "section",
+      "kicker": "التخمين والتحقّق",
+      "kicker_en": "Guess and check",
+      "title": "عدّد واختبر",
+      "title_en": "Enumerate and test",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "عدّد الحلول الممكنة",
+        "واختبر كل واحد منها",
+        "وتوقّف عند أول نجاح"
+      ],
+      "id": "mit-6100l-l04n-p02",
+      "reveal_at": "auto",
+      "narration": "التخمين والتحقّق خوارزمية بسيطة: عدّد كل الحلول الممكنة، واختبر كل واحد، وتوقّف عند أول ما ينجح. بها نجد جذرًا تربيعيًا أو تكعيبيًا بخطوات صغيرة متتابعة. لكن لا يمكن اختبار عدد لا نهائي من القيم، فلا بد من نقطة توقف. ويصلح هنا عَلَم منطقي: قيمة صواب تُرفع حين يحدث ما ننتظره، فيعرف البرنامج أن عليه أن يتوقف.",
+      "duration": 36.43
+    },
+    {
+      "template": "section",
+      "kicker": "الأعداد الثنائية",
+      "kicker_en": "Binary numbers",
+      "title": "الآلة تعدّ باثنين",
+      "title_en": "The machine counts in twos",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "حالتان فقط في العتاد",
+        "وكل عدد مجموع قوى للاثنين",
+        "والتحويل يكشف كيف تُخزَّن الأعداد"
+      ],
+      "id": "mit-6100l-l04n-p03",
+      "reveal_at": "auto",
+      "narration": "ثم تنتقل المحاضرة إلى الأعداد الثنائية، والدافع عتادي: العتاد يميّز حالتين فقط، فاصلة أو مفتاح مغلق. وكل عدد صحيح يُكتب مجموع قوى للاثنين، ولهذا يسهل تحويله إلى الثنائي والعكس. وهذا ليس تمرينًا مجانيًا: فهم التمثيل الثنائي هو ما سيفسّر لنا بعد قليل لماذا لا تُخزَّن الأعداد العشرية بدقة تامة.",
+      "duration": 31.87
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "ثلاث أدوات جديدة",
+      "title_en": "Three new tools",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "حلقة تمرّ على أي تسلسل",
+        "وخوارزمية تعدّد وتختبر",
+        "وتمثيل ثنائي يفسّر التخزين"
+      ],
+      "id": "mit-6100l-l04n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة ثلاث أدوات: حلقة تمرّ على أي تسلسل قيم، لا على الأعداد وحدها، ومعها مخرج يقطعها مبكرًا. وخوارزمية تخمين وتحقّق مضمونة النجاح ما دامت مجموعة الحلول قابلة للتعداد، بشرط نقطة توقف واضحة. وتمثيل ثنائي للأعداد يشرح كيف تخزّن الآلة القيم، وهو المدخل إلى مشكلة الأعداد العشرية في المحاضرة القادمة.",
+      "duration": 32.52
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب",
+      "title_en": "Lecture 5: Floats and approximation methods",
+      "title_px": 74,
+      "byline": "الصفحة التالية · المحاضرة 5: الأعداد العشرية العائمة وطرق التقريب",
+      "url": "/book/mit-6100l/lecture-05/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l04n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نرى ما يحدث حين لا يكفي التمثيل الثنائي للتعبير عن الكسر بدقة.",
+      "duration": 13.13
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-04--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

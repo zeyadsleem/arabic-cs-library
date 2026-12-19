@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/lecture-22--notes",
+  "book": "mit-6100l",
+  "title": "Lecture 22 slides (شرائح المحاضرة 22: الصنف O الكبير وثيتا)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Lecture 22 · slides (المحاضرة 22 · الشرائح)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "من العدّ إلى الرتبة",
+      "kicker_en": "From counting to order",
+      "title": "احتفظ بالحد الغالب",
+      "title_en": "Keep the dominant term",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الثوابت لا تغيّر الرتبة",
+        "والحدود الصغيرة تختفي",
+        "فتُكتب الرتبة بحجم المدخل"
+      ],
+      "id": "mit-6100l-l22n-p01",
+      "reveal_at": "auto",
+      "narration": "عدد العمليات الدقيق يعطيك صيغة مثل ثلاثة في المدخل زائد أربعة. وحين يكبر المدخل تصير الثوابت والحدود الصغيرة بلا أثر، فيبقى الحد الغالب وحده. ولهذا نقرّب: نحتفظ بالحد الأكبر، ونسقط الثوابت، ونكتب الرتبة بدلالة حجم المدخل. وهذا التقريب هو ما يجعل المقارنة بين خوارزميتين ممكنة بلا حساب طويل.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "التدوين",
+      "kicker_en": "The notation",
+      "title": "حد أعلى وحدّ مضبوط",
+      "title_en": "An upper bound and a tight one",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "O الكبير سقف للنمو",
+        "وثيتا سقف وأرضية معًا",
+        "وثيتا أدقّ حين تكون ممكنة"
+      ],
+      "id": "mit-6100l-l22n-p02",
+      "reveal_at": "auto",
+      "narration": "تدوين O الكبير يصف سقفًا: أن البرنامج لا ينمو أسرع من هذا الحد. وثيتا أضبط: سقف وأرضية معًا، أي أن النمو من الرتبة نفسها من الأعلى ومن الأسفل. وحين تستطيع أن تقول ثيتا فقلها، لأنها تصف الحالة بدقة أكبر. وأما السقف وحده فيبقى صالحًا، لكنه أوسع مما تحتاج.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "الحساب",
+      "kicker_en": "Working it out",
+      "title": "توالي وجمع، تداخل وضرب",
+      "title_en": "Series add, nesting multiplies",
+      "title_px": 90,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الحلقات المتتابعة تُجمع",
+        "والمتداخلة تُضرب",
+        "ويُبقى الحد الأكبر"
+      ],
+      "id": "mit-6100l-l22n-p03",
+      "reveal_at": "auto",
+      "narration": "حساب رتبة دالة يبدأ من الحلقات: الحلقتان المتتابعتان تُجمع رتبتاهما ويبقى الأكبر، والمتداخلتان تُضرب رتبتاهما فتصير خطية تربيعية. وأضف الاستدعاءات الذاتية بعمقها، والدوال المدمجة التي تعتمد على حجم المدخل. والقاعدة العامة: عبّر عن الرتبة بحجم المدخل الذي اخترته، لا بحرف ثابت في كل مرة.",
+      "duration": 28.62
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة المحاضرة",
+      "eyebrow_en": "Lecture summary",
+      "title": "مقياس واحد للجميع",
+      "title_en": "One measure for every algorithm",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الزمن للآلة",
+        "والعدّ للتنفيذ",
+        "والرتبة للخوارزمية"
+      ],
+      "id": "mit-6100l-l22n-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة المحاضرة: صار عندك مقياس يقارن الخوارزميات بمعزل عن الآلة والتنفيذ. رتبة النمو تصف الشكل العام، والرتبة الأقل أفضل، وثيتا تصفها من الأعلى والأسفل. وبهذا تستطيع أن تحكم على خوارزمية قبل أن تكتبها، وأن تعرف لماذا يبطؤ برنامجك حين يكبر مدخله.",
+      "duration": 26.67
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاضرة 23: أمثلة على أصناف التعقيد",
+      "title_en": "Lecture 23: Complexity Classes Examples",
+      "title_px": 84,
+      "byline": "الصفحة التالية · المحاضرة 23: أمثلة على أصناف التعقيد",
+      "url": "/book/mit-6100l/lecture-23/notes/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-l22n-p05",
+      "reveal_at": "auto",
+      "narration": "في المحاضرة القادمة نجرّب التدوين على شيفرة حقيقية، صنفًا بعد صنف.",
+      "duration": 9.63
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/lecture-22--notes.md",
+    "narration_source": "Written for this film from that page's own Arabic slide text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

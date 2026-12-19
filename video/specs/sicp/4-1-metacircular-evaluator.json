@@ -88,7 +88,7 @@
       "code": "(define (eval exp env)\n  (cond ((self-evaluating? exp) exp)\n        ((variable? exp)\n         (lookup-variable-value exp env))\n        ((if? exp) (eval-if exp env))\n        ((application? exp)\n         (apply (eval (operator exp) env)\n                (list-of-values (operands exp) env)))\n        (else (error \"Unknown\" exp))))",
       "code_caption": "من 4.1.1",
       "id": "sicp-4-1-p04",
-      "narration": "وهذا هو الهيكل كاملًا: سلسلة اختبارات نوع، وكل فرع يعيد قرارًا واحدًا. لاحظ الفرع الأخير: تطبيق يقيّم الإجراء والمعطيات ثم ينادي apply. والخطأ في النهاية يمسك أي شكل لم نفهمه، وهذا ما يجعل المقيّم صادقًا حين يخطئ.",
+      "narration": "هذا هو الهيكل كاملًا: سلسلة اختبارات نوع، وكل فرع يعيد قرارًا واحدًا. لاحظ الفرع الأخير: تطبيق يقيّم الإجراء والمعطيات ثم ينادي apply. والخطأ في النهاية يمسك أي شكل لم نفهمه، وهذا ما يجعل المقيّم صادقًا حين يخطئ.",
       "reveal_at": "auto"
     },
     {

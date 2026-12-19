@@ -1,0 +1,105 @@
+{
+  "id": "mooc/mooc-p2-3-combining",
+  "book": "mooc",
+  "title": "Combining Conditions (دمج الشروط)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 2 · Combining Conditions (الجزء 2 · دمج الشروط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "kicker": "الجزء 2 · القسم الثالث",
+      "kicker_en": "Part 2 · Section 3",
+      "title": "and و or",
+      "title_en": "and and or",
+      "duration": 28.0,
+      "items": [
+        "and تشترط صحة كل الشروط",
+        "or تكفي فيها واحدة",
+        "ونكتبهما بين شرطين"
+      ],
+      "narration": "يمكنك دمج الشروط باستخدام المشغّلات المنطقية and و or. فالمشغّل and يحدّد أن جميع الشروط المعطاة يجب أن تكون صحيحة في الوقت نفسه، والمشغّل or يحدّد أن واحدًا على الأقل منها يجب أن يكون صحيحًا. وبهما نكتب شرطًا واحدًا مكان جملتين متداخلتين.",
+      "id": "mooc-p2-3-combining-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "المدى",
+      "kicker_en": "The range",
+      "title": "شرط واحد للمدى",
+      "title_en": "One condition for a range",
+      "duration": 28.0,
+      "items": [
+        "بين خمسة وثمانية: شرطان معًا",
+        "فنكتبهما بـ and في سطر",
+        "ويُقرأ كأنه جملة واحدة"
+      ],
+      "narration": "فمثلًا، الشرط الذي يحدّد أن العدد يجب أن يكون خمسة على الأقل وثمانية على الأكثر في الوقت نفسه يُكتب بشرطين يجمعهما and. وهو أوضح من كتابة جملتين متداخلتين، لأن القارئ يرى المدى كاملًا في سطر واحد بدل أن يستنتجه من فرعين.",
+      "id": "mooc-p2-3-combining-p02",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "not",
+      "kicker_en": "not",
+      "title": "النفي",
+      "title_en": "Negation",
+      "duration": 28.0,
+      "items": [
+        "not تعكس قيمة الشرط",
+        "فتصير الصحيح خاطئًا والعكس",
+        "وتُستعمل لتجنّب شرط سالب معقّد"
+      ],
+      "narration": "المشغّل الثالث هو not، وهو يعكس قيمة الشرط: ما كان صحيحًا يصير خاطئًا وما كان خاطئًا يصير صحيحًا. ويُستعمل كثيرًا لتبسيط الشروط السالبة، فبدلًا من كتابة شرط معقّد لنفي حالة، نكتب الحالة ثم ننفيها بكلمة واحدة.",
+      "id": "mooc-p2-3-combining-p03",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "التداخل",
+      "kicker_en": "Nesting",
+      "title": "الشرط داخل الشرط",
+      "title_en": "A condition inside a condition",
+      "duration": 28.0,
+      "items": [
+        "يمكن وضع جملة شرطية داخل أخرى",
+        "لكن الدمج أوضح حين يكفي",
+        "والتداخل العميق يصعّب القراءة"
+      ],
+      "narration": "يمكن أيضًا وضع جملة شرطية داخل جملة شرطية، وهو ما يُسمّى التداخل. وهو مفيد حين يعتمد الشرط الثاني على نتيجة الأول فعلًا، لكن حين يمكن دمج الشرطين بمشغّل منطقي فالدمج أوضح، لأن التداخل العميق يجعل القارئ يتتبّع الإزاحات بدل أن يقرأ المنطق.",
+      "id": "mooc-p2-3-combining-p04",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mooc-p2-3-combining-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحلقات مع الشروط",
+      "title_en": "Loops with Conditions",
+      "title_px": 78,
+      "byline": "الفيديو الثالث · الحلقات مع الشروط",
+      "url": "/book/mooc/part-3/1-loops-with-conditions/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ننتقل إلى الحلقات مع الشروط.",
+      "reveal_at": "auto",
+      "duration": 7.17
+    }
+  ],
+  "provenance": {
+    "page": "content/mooc/part-2--3-combining-conditions.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

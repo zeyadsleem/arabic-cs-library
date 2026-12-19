@@ -15,7 +15,7 @@
   ],
   "poster": {
     "scene": 0,
-    "at": 1.6
+    "at": 3.506
   },
   "scenes": [
     {
@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 36,
       "item_pad": 20,
-      "duration": 22,
+      "duration": 30.77,
       "items": [
         "التشفير يحتاج بواقي قوى كبيرة",
         "ودالة أويلر φ(n)",
@@ -41,7 +41,7 @@
       "kicker_en": "Examples",
       "title": "سبعة واثنا عشر",
       "title_en": "Seven and twelve",
-      "duration": 24,
+      "duration": 35.52,
       "items": [
         "φ(7) تساوي 6، لأن كل الأعداد الموجبة دونه أوّلية نسبيًّا",
         "و φ(12) تساوي 4",
@@ -60,7 +60,7 @@
       "kicker_en": "The theorem",
       "title": "القوة والدالة",
       "title_en": "Powers and phi",
-      "duration": 24,
+      "duration": 23.92,
       "items": [
         "إذا كان القاسم واحدًا",
         "فإن القوة φ(n) تعطي ١ بالقياس n",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "دالة تعدّ الأوّلية النسبية",
       "title_en": "Counting coprimes",
-      "duration": 16,
+      "duration": 16.6,
       "items": [
         "φ(n) تعدّ الأعداد الأوّلية نسبيًّا",
         "وللأوّلي تساوي p-1",
@@ -103,10 +103,10 @@
       "title_px": 78,
       "byline": "القسم ٩٫١٠٫١",
       "url": "/book/mathematics-for-cs/ch09-number-theory/sec-computing-eulers-function/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية حساب دالة أويلر.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 4.98
     }
   ],
   "provenance": {

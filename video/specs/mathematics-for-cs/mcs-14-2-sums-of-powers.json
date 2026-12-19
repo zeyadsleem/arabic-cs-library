@@ -21,7 +21,7 @@
       "kicker": "القسم 14.2 · الفصل 14",
       "title": "من أين تأتي هذه الصيغة؟",
       "title_en": "Where does the formula come from?",
-      "duration": 30.0,
+      "duration": 28.49,
       "items": [
         "تحقّقنا من الصيغة في الفصل الخامس",
         "لكن مصدرها ظلّ لغزًا",
@@ -37,7 +37,7 @@
       "kicker_en": "Gauss",
       "title": "الطفل الذي جمع مئة عدد",
       "title_en": "The boy who added a hundred numbers",
-      "duration": 30.0,
+      "duration": 25.16,
       "items": [
         "نكتب المجموع بترتيبين: تصاعديًّا وتنازليًّا",
         "جمعهما يعطي n مرة من (n+1)",
@@ -53,7 +53,7 @@
       "kicker_en": "Guess",
       "title": "كثيرة حدود من الدرجة الثالثة",
       "title_en": "A cubic guess",
-      "duration": 30.0,
+      "duration": 26.28,
       "items": [
         "الحيلة نفسها لا تنجح مع المربعات",
         "لكن المجموع قد يكون كثيرة حدود في n",
@@ -69,7 +69,7 @@
       "kicker_en": "Solving",
       "title": "جملة خطية تحدّد المعاملات",
       "title_en": "A linear system fixes the coefficients",
-      "duration": 30.0,
+      "duration": 21.36,
       "items": [
         "كل قيمة لـ n تعطي معادلة خطية",
         "قيم كافية تعطي جملة لها حلّ وحيد",
@@ -93,7 +93,7 @@
       "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية تقريب المجاميع.",
       "reveal_at": "auto",
-      "duration": 5.0
+      "duration": 5.22
     }
   ],
   "provenance": {

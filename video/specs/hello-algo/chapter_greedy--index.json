@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_greedy--index",
+ "book": "hello-algo",
+ "title": "Greedy (الجشع)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Greedy (الجشع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_greedy--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--index-p01",
+   "kicker": "أفضل ما الآن",
+   "kicker_en": "The best right now",
+   "title": "قرار في كل مرحلة",
+   "title_en": "A decision at every stage",
+   "items": [
+    "مبدأها اختيار الأفضل محليًّا",
+    "أملًا في بلوغ الحلّ الأمثل",
+    "فتصغر المسألة اختيارًا بعد اختيار"
+   ],
+   "narration": "الخوارزمية الجشعة تُستعمل عادةً في مسائل التحسين، ومبدأها أن يُتخذ في كل مرحلة قرار هو الأفضل محليًّا، أملًا في الوصول إلى الحلّ الأمثل على المستوى الكلّي. وتتقدّم الخوارزمية اختيارًا جشعًا بعد اختيار، فتحوّل المسألة في كل جولة إلى مسألة أصغر حتى تنتهي.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--index-p02",
+   "kicker": "تشبه الديناميكية",
+   "kicker_en": "Like dynamic programming",
+   "title": "نفس البنية وطريقان",
+   "title_en": "Same structure, two roads",
+   "items": [
+    "كلتاهما لمسائل التحسين",
+    "وكلتاهما تعتمد البنية الفرعية المثلى",
+    "لكن إحداهما تنظر إلى الوراء والأخرى لا"
+   ],
+   "narration": "تشترك الخوارزمية الجشعة مع البرمجة الديناميكية في أنهما تُستعملان لمسائل التحسين، وفي اعتمادهما على البنية الفرعية المثلى، لكنهما تعملان بطريقتين مختلفتين: البرمجة الديناميكية تراعي القرارات السابقة عند اتخاذ القرار الحالي، والخوارزمية الجشعة لا تراعيها، بل تتقدّم إلى الأمام وتقصّر المسألة باستمرار حتى تحلّها.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--index-p03",
+   "kicker": "بسيط ولا يضمن",
+   "kicker_en": "Simple, not guaranteed",
+   "title": "قد يقترب ولا يبلغ",
+   "title_en": "Close, but maybe not there",
+   "items": [
+    "تنفيذها بسيط وكفاءتها عالية",
+    "لكنها قد تقع في حلّ قريب من الأمثل",
+    "ولا تصلح لكلّ مسألة"
+   ],
+   "narration": "الجشع بسيط التنفيذ وعالي الكفاءة، لكنه لا يصلح لكلّ مسألة: فقد يقع في حلّ قريب من الأمثل لا في الأمثل نفسه. ولهذا يكون اختياره بحسب المسألة، لا بحسب سهولته.",
+   "duration": 18.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--index-p04",
+   "kicker": "ثلاث مسائل",
+   "kicker_en": "Three problems",
+   "title": "حقيبة وحاجزان وعدد",
+   "title_en": "A bag, two bars, a number",
+   "items": [
+    "حقيبة يُسمح فيها بجزء من العنصر",
+    "وحاوية تُبنى من حاجزين في مصفوفة",
+    "وعدد صحيح يُقطَّع بأقصى حاصل ضرب"
+   ],
+   "narration": "ثم يعرض الفصل تطبيقاته: مسألة الحقيبة الكسرية التي يُسمح فيها باختيار جزء من العنصر، ومسألة السعة القصوى التي تُبنى فيها حاوية من حاجزين في مصفوفة، ومسألة القطع بأقصى حاصل ضرب التي يُقسَّم فيها عدد صحيح موجب إلى أجزاء.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-greedy--index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الخوارزمية الجشعة",
+   "title_en": "Greedy Algorithm",
+   "title_px": 88,
+   "byline": "الفصل الخامس عشر · الخوارزمية الجشعة",
+   "url": "/book/hello-algo/chapter_greedy/greedy_algorithm/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية مبدأ الخوارزمية الجشعة نفسها.",
+   "reveal_at": "auto",
+   "duration": 6.27
+  }
+ ]
+}

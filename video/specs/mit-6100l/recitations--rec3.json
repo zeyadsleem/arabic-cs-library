@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/recitations--rec3",
+  "book": "mit-6100l",
+  "title": "Recitation 3 (الجلسة التطبيقية 3: الأعداد الثنائية والتقريب والدوال)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Recitation 3 (الجلسة التطبيقية 3)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "مراجعة · التخمين والثنائي",
+      "kicker_en": "Recap · guessing and binary",
+      "title": "عدّد واختبر، ثم اكتب بالاثنين",
+      "title_en": "Enumerate, test, then write in twos",
+      "title_px": 78,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "خمّن وقيّم وعدّل",
+        "حتى تنفد الاحتمالات",
+        "وكل عدد مجموع قوى للاثنين"
+      ],
+      "id": "mit-6100l-rec3-p01",
+      "reveal_at": "auto",
+      "narration": "تبدأ الجلسة بالتخمين والتحقق: خمّن حلًّا، قيّمه، عدّل تخمينك تعديلًا مبنيًّا على فهم، وكرّر حتى تجد أو تنفد الاحتمالات. ثم تنتقل إلى الأعداد الثنائية: الآلة تخزّن حالتين فقط، وكل عدد يُكتب مجموع قوى للاثنين، وثماني بتات تخزّن حتى مئتين وستة وخمسين. والتحويل بين الأساسين تمرين تتقنه بالتكرار لا بالحفظ.",
+      "duration": 31.87
+    },
+    {
+      "template": "section",
+      "kicker": "الأعداد العشرية",
+      "kicker_en": "Floats",
+      "title": "تقريب وخطأ صغير",
+      "title_en": "Approximation and small error",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الفاصلة العائمة تقريب",
+        "والخطأ يتراكم بالعمليات",
+        "فاحذر المقارنة"
+      ],
+      "id": "mit-6100l-rec3-p02",
+      "reveal_at": "auto",
+      "narration": "ثم الأعداد العشرية: بايثون تقرّب الأعداد الحقيقية، فكل عملية تُدخل خطأً صغيرًا، وكثير من العمليات يحوّل الخطأ الصغير إلى خطأ ملحوظ. ولهذا لا تقارن عددين عشريين بالتساوي التام. وخوارزمية التقريب تعمل بالمنطق نفسه الذي رأيته في التخمين، لكنها تزيد بمقدار صغير وتتوقف عند «قريب كفاية»، ويحدّد ذلك مقدار الزيادة وإبسيلون.",
+      "duration": 32.52
+    },
+    {
+      "template": "section",
+      "kicker": "التنصيف ونيوتن",
+      "kicker_en": "Bisection and Newton",
+      "title": "نصف المجال في كل خطوة",
+      "title_en": "Halve the range each step",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "خمّن المنتصف",
+        "واسأل: أكبر أم أصغر",
+        "فينكمش المجال لوغاريتميًّا"
+      ],
+      "id": "mit-6100l-rec3-p03",
+      "reveal_at": "auto",
+      "narration": "البحث بالتنصيف يحتاج ترتيبًا طبيعيًّا في مجال الإجابات: خمّن المنتصف، فإن لم يكن هو الجواب فاسأل أهو أكبر أم أصغر، ثم غيّر المجال وكرّر. وبهذا تنقسم الاحتمالات إلى النصف في كل مرحلة، فتنمو التكلفة لوغاريتميًّا. ونيوتن ورافسون يذهبان أبعد: يستخدمان ميل المنحنى عند التخمين ليحسبا تخمينًا أفضل، فيصلان أسرع.",
+      "duration": 31.87
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الجلسة",
+      "eyebrow_en": "Session summary",
+      "title": "الدوال صناديق سوداء",
+      "title_en": "Functions are black boxes",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "مدخلات ومخرجات",
+        "والإرجاع للحاسوب لا للمستخدم",
+        "ولكل نداء إطار جديد"
+      ],
+      "id": "mit-6100l-rec3-p04",
+      "reveal_at": "auto",
+      "narration": "تنتهي الجلسة بالدوال والنطاق: الدالة صندوق أسود يأخذ معاملات ويُرجع قيمة، والإرجاع يختلف عن الطباعة، فالأول يعطي قيمة لبقية الشيفرة والثاني يعرض للمستخدم. ولكل نداء إطار مكدّس جديد يربط الأسماء بقيمها، ويُزال عند الإرجاع، وهذا ما يجعل تتبّع الشيفرة ممكنًا.",
+      "duration": 26.02
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجلسة التطبيقية 4: الدوال والنطاق، ودوال Lambda",
+      "title_en": "Recitation 4",
+      "title_px": 66,
+      "byline": "الصفحة التالية · الجلسة التطبيقية 4: الدوال والنطاق، ودوال Lambda",
+      "url": "/book/mit-6100l/recitations/rec4/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-rec3-p05",
+      "reveal_at": "auto",
+      "narration": "في الجلسة القادمة نعود إلى الدوال والنطاق بتفصيل أكبر، ثم إلى الدوال المجهولة والصفوف والقوائم.",
+      "duration": 13.13
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/recitations--rec3.md",
+    "narration_source": "Written for this film from that page's own Arabic recap text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

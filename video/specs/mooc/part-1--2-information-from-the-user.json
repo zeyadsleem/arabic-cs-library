@@ -1,0 +1,188 @@
+{
+ "id": "mooc/part-1--2-information-from-the-user",
+ "book": "mooc",
+ "title": "Information from the User (المعلومات من المستخدم)",
+ "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+ "head_right": "Part 1 · Getting Started (الجزء 1 · البدء)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 3.6
+ },
+ "scenes": [
+  {
+   "template": "title",
+   "id": "mooc-part-1-2-p01",
+   "eyebrow": "من الطباعة إلى القراءة",
+   "eyebrow_en": "From printing to reading",
+   "title": "المعلومات من المستخدم",
+   "title_en": "Information from the User",
+   "title_px": 96,
+   "byline": "الجزء 1 · القسم الثاني · المعلومات من المستخدم",
+   "lede": "الأمر input يطلب سطرًا من المستخدم، والمتغيّر يخزّنه، وعلامة الجمع تدمجه في نص مطبوع.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "سطر يقرأه input في كل مرة"
+    },
+    {
+     "value": "3",
+     "label": "مُدخلات في مثال واحد"
+    },
+    {
+     "value": "+",
+     "label": "يدمج النصوص في سلسلة"
+    }
+   ],
+   "narration": "حتى الآن كان برنامجك يطبع ما كتبته أنت. في هذا القسم نجعله يقرأ ما يكتبه المستخدم: الأمر input يطلب سطرًا وينتظر، ثم يخزّن ما كُتب في متغيّر، فنعيد استخدامه في الطباعة وفي الحساب.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-2-p02",
+   "kicker": "الجزء 1 · القسم الثاني",
+   "kicker_en": "Part 1 · Section 2",
+   "title": "أمر يقرأ سطرًا",
+   "title_en": "A command that reads a line",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الأمر input يقرأ سطرًا يكتبه المستخدم",
+    "والنص بين القوسين رسالة الطلب",
+    "وما يُقرأ يُخزَّن في متغيّر"
+   ],
+   "code": "name = input(\"What is your name? \")\nprint(\"Hi there, \" + name)",
+   "code_caption": "الطلب ثم الاسم ثم الطباعة",
+   "narration": "الأمر input يقرأ سطرًا واحدًا يكتبه المستخدم. والنص الذي بين القوسين هو الرسالة التي يراها ليعرف ما المطلوب منه. وما يكتبه لا يذهب إلى الشاشة وحده، بل يُخزَّن في متغيّر اسمه هنا name، ثم نطبعه مع تحية.",
+   "reveal_at": "auto",
+   "duration": 23.57
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-2-p03",
+   "kicker": "الجزء 1 · القسم الثاني",
+   "kicker_en": "Part 1 · Section 2",
+   "title": "المتغيّر موضع تخزين",
+   "title_en": "A variable holds a value",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "المتغيّر اسم لموضع يحمل قيمة",
+    "والقيمة قد تكون سلسلة أو عددًا",
+    "ويمكن تغييرها في أي وقت"
+   ],
+   "narration": "المتغيّر موضع في ذاكرة البرنامج، له اسم وله قيمة. والقيمة قد تكون سلسلة نصية كما رأينا، أو عددًا، أو شيئًا آخر. والاسم يبقى كما هو، أما القيمة فيمكن استبدالها بقيمة جديدة كلما احتجت.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-2-p04",
+   "kicker": "الجزء 1 · القسم الثاني",
+   "kicker_en": "Part 1 · Section 2",
+   "title": "الإشارة المتكرّرة والدمج",
+   "title_en": "Referring and joining",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "المتغيّر الواحد يُشار إليه مرّات",
+    "وعلامة الجمع تدمج النصوص",
+    "فتظهر القيمة حيث تضعها"
+   ],
+   "narration": "يمكن أن تشير إلى المتغيّر نفسه أكثر من مرة في البرنامج. وعلامة الجمع هنا لا تجمع أعدادًا، بل تدمج نصين في سلسلة واحدة. فتظهر قيمة المتغيّر في كل موضع تضع فيه اسمه، ويُطبع الاسم مرتين داخل جملة واحدة.",
+   "reveal_at": "auto",
+   "duration": 24.2
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-2-p05",
+   "kicker": "الجزء 1 · القسم الثاني",
+   "kicker_en": "Part 1 · Section 2",
+   "title": "أكثر من مُدخَل واحد",
+   "title_en": "More than one input",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "كل input يقرأ سطرًا جديدًا",
+    "ومتغيّر مختلف لكل مُدخَل",
+    "والقيمة الجديدة تحلّ محلّ القديمة"
+   ],
+   "code": "name = input(\"What is your name? \")\nemail = input(\"What is your email address? \")\nprint(\"Your name: \" + name)\nprint(\"Your email address: \" + email)",
+   "code_caption": "مُدخَلان، ومتغيّران",
+   "narration": "يمكن للبرنامج أن يطلب أكثر من مُدخَل: كل أمر input يقرأ سطرًا جديدًا ويخزّنه في متغيّر خاص به. وإن استخدمت المتغيّر نفسه مرتين، حلت القيمة الثانية محلّ الأولى، ولم تبق طريقة للوصول إلى ما كُتب أولًا.",
+   "reveal_at": "auto",
+   "duration": 22.93
+  },
+  {
+   "template": "section",
+   "id": "mooc-part-1-2-p06",
+   "kicker": "الجزء 1 · القسم الثاني",
+   "kicker_en": "Part 1 · Section 2",
+   "title": "تسمية المتغيّرات",
+   "title_en": "Naming variables",
+   "title_px": 76,
+   "item_px": 26,
+   "item_pad": 10,
+   "items": [
+    "الاسم لا يغيّر القيمة المخزّنة",
+    "والاسم الوصفي يشرح الشيفرة",
+    "والأسماء الإنجليزية عُرف شائع"
+   ],
+   "narration": "اسم المتغيّر لا يغيّر قيمته، فالحاسوب لا يفهم معنى الاسم. لكن الاسم الوصفي يشرح لمن يقرأ الشيفرة ما تحمله القيمة، ولهذا يُكتب بالإنجليزية عادةً، لأن من سيقرأ شيفرتك بعدك قد لا يعرف لغتك.",
+   "reveal_at": "auto",
+   "duration": 21.02
+  },
+  {
+   "template": "takeaway",
+   "id": "mooc-part-1-2-p07",
+   "eyebrow": "ما يبقى معك",
+   "eyebrow_en": "What stays with you",
+   "title": "ثلاث خطوات للقراءة",
+   "title_en": "Three steps of reading input",
+   "title_px": 76,
+   "item_px": 34,
+   "item_pad": 16,
+   "items": [
+    "input يطلب سطرًا وينتظره",
+    "والمتغيّر يخزّن ما كُتب",
+    "وعلامة الجمع تدمج في الطباعة"
+   ],
+   "narration": "خلاصة القسم: input يطلب سطرًا من المستخدم وينتظره، والمتغيّر يخزّن ما كتبه، وعلامة الجمع تدمج النصوص عند الطباعة. بهذه الثلاثة يصير برنامجك حوارًا، لا خطبة تُلقى في اتجاه واحد.",
+   "reveal_at": "auto",
+   "duration": 18.47
+  },
+  {
+   "template": "closing",
+   "id": "mooc-part-1-2-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المزيد عن المتغيّرات",
+   "title_en": "More About Variables",
+   "title_px": 84,
+   "byline": "الجزء 1 · القسم الثالث · المزيد عن المتغيّرات",
+   "url": "/book/mooc/part-1/3-more-about-variables/",
+   "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية مزيد عن المتغيّرات: كيف تتغيّر قيمة المتغيّر، وما نوعها، وكيف ننسّق الطباعة.",
+   "reveal_at": "auto",
+   "duration": 9.55
+  }
+ ],
+ "provenance": {
+  "page": "content/mooc/part-1--2-information-from-the-user.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1
+}

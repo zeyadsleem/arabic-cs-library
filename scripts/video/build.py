@@ -241,6 +241,20 @@ def write_poster_at(spec, spec_path, scene_index, at):
     return True
 
 
+def reload_spec(spec_path, fallback):
+    """The spec as it is on disk now, or the object we already have.
+
+    A write-back changes the file this process is building from, and the guards
+    below compare a delivered film against the spec. Comparing against the copy
+    loaded before the write compares the film to a number that no longer exists.
+    """
+    try:
+        with open(spec_path, encoding="utf-8") as fh:
+            return json.load(fh)
+    except (OSError, ValueError):
+        return fallback
+
+
 def write_durations(spec, spec_path, durations, tolerance=2.0, retime=False):
     """Write each scene's measured duration back into the spec.
 
@@ -697,6 +711,14 @@ def main(argv=None):
         if written:
             print(f"spec: {written} scene duration(s) written back from the narration clips",
                   flush=True)
+            # The guard further down measures the delivered file against this object,
+            # and this object still holds the numbers the write-back has just replaced.
+            # So a --retime run corrected the spec and then refused the film on the
+            # stale copy of it, and every film needed a second invocation to pass a
+            # guard that had already been answered. Reloading here is not a weaker
+            # guard: it is the guard reading the file it is checking.
+            spec = reload_spec(args.spec, spec)
+            scene_list = spec["scenes"]
 
     head_left = spec.get("head_left", theme.DEFAULT_HEAD_LEFT)
     head_right = spec.get("head_right", theme.DEFAULT_HEAD_RIGHT)

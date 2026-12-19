@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/recitations--rec10",
+  "book": "mit-6100l",
+  "title": "Recitation 10 (الجلسة التطبيقية 10: كفاءة البرامج والتعقيد)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Recitation 10 (الجلسة التطبيقية 10)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "مراجعة · لماذا",
+      "kicker_en": "Recap · why",
+      "title": "الصحة أولًا ثم السرعة",
+      "title_en": "Correct first, then fast",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "برنامج صحيح قد يكون بطيئًا",
+        "والتحسين يعني تنفيذًا أسرع",
+        "بثلاث طرق للقياس"
+      ],
+      "id": "mit-6100l-rec10-p01",
+      "reveal_at": "auto",
+      "narration": "الجلسة الأخيرة عن الكفاءة. تحدثنا طوال المقرر عن صحة النتائج، لكن البرنامج الصحيح قد يكون بطيئًا إلى حدّ لا ينفع معه. والتحسين يعني كتابة البرنامج بطريقة مختلفة لينفّذ أسرع. ولقياس ذلك ثلاث طرق: مؤقّت يقيس الزمن، أو عدّ للعمليات، أو تجريد رتبة النمو.",
+      "duration": 27.97
+    },
+    {
+      "template": "section",
+      "kicker": "الزمن الثابت",
+      "kicker_en": "Constant time",
+      "title": "خطوات لا تتغيّر",
+      "title_en": "Steps that do not grow",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "العمليات الحسابية والمقارنات",
+        "والإسناد والوصول للذاكرة",
+        "كلها زمن ثابت"
+      ],
+      "id": "mit-6100l-rec10-p02",
+      "reveal_at": "auto",
+      "narration": "قبل أن تعدّ، اعرف ما يُعدّ: العمليات الرياضية، والمقارنات، والإسنادات، والوصول إلى الكائنات في الذاكرة، كلها خطوات بزمن ثابت لا يتغيّر مع حجم المدخل. وعدّ العمليات يعني حساب كم من هذه الخطوات تحتاج دالتك بدلالة حجم المدخل، وهو مقياس مستقل عن سرعة الآلة.",
+      "duration": 27.97
+    },
+    {
+      "template": "section",
+      "kicker": "رتبة النمو",
+      "kicker_en": "Order of growth",
+      "title": "أسقط الثوابت",
+      "title_en": "Drop the constants",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الحد الأعلى يهيمن",
+        "وأسقط ما دونه والثوابت",
+        "واطلب أضيق حدّ"
+      ],
+      "id": "mit-6100l-rec10-p03",
+      "reveal_at": "auto",
+      "narration": "حين يكبر المدخل كثيرًا يهيمن الحد الأعلى رتبة، فنسقط ما دونه ونسقط الثوابت المضروبة والمضافة. وتدوين O الكبير يعطي سقفًا، لكنه ليس أضيق حدّ بالضرورة: خوارزمية خطية هي أيضًا ضمن التربيعي. وثيتا أضبط، لأنها حدّ أعلى وأدنى معًا. والمطلوب دائمًا أضيق حدّ تستطيع إثباته.",
+      "duration": 28.62
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الجلسة",
+      "eyebrow_en": "Session summary",
+      "title": "اعرف تكلفة ما تستخدمه",
+      "title_en": "Know what your tools cost",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "القاموس بحث بزمن ثابت",
+        "وإضافة القائمة ثابتة",
+        "والإدراج والحذف خطيان"
+      ],
+      "id": "mit-6100l-rec10-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة الجلسة أن تعرف تكلفة ما تستخدمه: البحث في القاموس وفحص المفتاح وإضافته بزمن ثابت، والإلحاق في القائمة وطولها كذلك، أما الإدراج والحذف والنسخ والبحث في قائمة غير مرتّبة فخطية، والترتيب خطي لوغاريتمي. وبهذه القائمة تحلّل دوالك: احسب دورات الحلقات، وعمق الاستدعاء الذاتي، وثمن كل دالة مدمجة تستدعيها.",
+      "duration": 31.22
+    },
+    {
+      "template": "closing",
+      "eyebrow": "الخاتمة",
+      "eyebrow_en": "The end",
+      "title": "أتممت المحاضرات والجلسات",
+      "title_en": "You finished the lectures and the recitations",
+      "title_px": 84,
+      "byline": "مقدمة في علوم الحاسوب والبرمجة باستخدام بايثون",
+      "url": "/book/mit-6100l/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-rec10-p05",
+      "reveal_at": "auto",
+      "narration": "تنتهي هنا محاضرات المقرر وجلساته. والخطوة الباقية عليك: خذ مسألة صغيرة، واكتبها، واختبر كل دالة وحدها، ثم قس رتبتها، وارجع إلى ما تحتاجه من هذه الجلسات كلما نسيت.",
+      "duration": 24.51
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/recitations--rec10.md",
+    "narration_source": "Written for this film from that page's own Arabic recap text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

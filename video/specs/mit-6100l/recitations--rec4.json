@@ -1,0 +1,118 @@
+{
+  "id": "mit-6100l/recitations--rec4",
+  "book": "mit-6100l",
+  "title": "Recitation 4 (الجلسة التطبيقية 4: الدوال والنطاق ودوال لامدا)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Recitation 4 (الجلسة التطبيقية 4)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "مراجعة · الدوال",
+      "kicker_en": "Recap · functions",
+      "title": "تعريف ونداء وإرجاع",
+      "title_en": "Define, call, return",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "الدالة تغلّف حسابًا",
+        "وتأخذ معاملات",
+        "وتُرجع قيمة واحدة"
+      ],
+      "id": "mit-6100l-rec4-p01",
+      "reveal_at": "auto",
+      "narration": "تعيد الجلسة أساس الدوال: الدالة تغلّف عملًا حسابيًّا في صندوق أسود، فتكتبه مرة وتستخدمه مرات، وتأخذ معاملات وتُرجع قيمة. والإرجاع ليس الطباعة: الطباعة تعرض للمستخدم، والإرجاع يسلّم قيمة إلى بقية الشيفرة. ودالة بلا إرجاع صريح تُرجع قيمة فارغة، ولا يُنفَّذ منها شيء بعد سطر الإرجاع.",
+      "duration": 29.27
+    },
+    {
+      "template": "section",
+      "kicker": "النطاق",
+      "kicker_en": "Scope",
+      "title": "إطار لكل نداء",
+      "title_en": "A frame per call",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "جدول رموز يربط الأسماء",
+        "يُنشأ عند النداء",
+        "ويُزال عند الإرجاع"
+      ],
+      "id": "mit-6100l-rec4-p02",
+      "reveal_at": "auto",
+      "narration": "النطاق هو ما يحدّد أي اسم تراه في أي موضع. إسنادات المتغيّرات تُتابَع في جدول رموز أو إطار مكدّس يربط كل اسم بقيمته، ويُنشأ إطار جديد عند كل نداء، ويُزال عند الإرجاع. ولهذا لا ترى الدالة أسماء لم تُمرَّر إليها، ولهذا أيضًا يمكن تتبّع النداءات المتداخلة إطارًا إطارًا.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "دوال لامدا",
+      "kicker_en": "Lambda functions",
+      "title": "دالة بلا اسم",
+      "title_en": "A function without a name",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "سطر واحد",
+        "وتُمرَّر كوسيط",
+        "وتُستخدم مرة واحدة"
+      ],
+      "id": "mit-6100l-rec4-p03",
+      "reveal_at": "auto",
+      "narration": "ثم دوال لامدا: دوال مجهولة تُكتب في سطر واحد، وتُستخدم في الموضع الذي تحتاجها فيه، وتُمرَّر وسيطًا إلى دالة أخرى. وهي مناسبة حين يكون العمل بسيطًا ولا يستحق تعريفًا كاملًا باسم. وأساسها ما رأيته قبل قليل: الدوال كائنات لها نوع، فتمرَّر وتُعاد كأي قيمة.",
+      "duration": 28.62
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الجلسة",
+      "eyebrow_en": "Session summary",
+      "title": "صفوف ثابتة وقوائم حرة",
+      "title_en": "Fixed tuples, free lists",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "الصف لا يتغيّر",
+        "والقائمة تتغيّر",
+        "وكلاهما يُفهرس ويُقطَّع"
+      ],
+      "id": "mit-6100l-rec4-p04",
+      "reveal_at": "auto",
+      "narration": "تختم الجلسة بالصفوف والقوائم: كلاهما تسلسل مرتّب يقبل أي نوع، وكلاهما يُفهرس ويُقطَّع ويُمرَّر عليه. والفرق أن الصف ثابت لا يتغيّر بعد إنشائه، والقائمة قابلة للتغيير. وهذا الفرق الصغير في الكلمة يغيّر سلوك برامجك كلها، وهو موضوع الجلسة القادمة.",
+      "duration": 25.37
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجلسة التطبيقية 5: القوائم وقابلية التغيير",
+      "title_en": "Recitation 5",
+      "title_px": 72,
+      "byline": "الصفحة التالية · الجلسة التطبيقية 5: القوائم وقابلية التغيير",
+      "url": "/book/mit-6100l/recitations/rec5/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-rec4-p05",
+      "reveal_at": "auto",
+      "narration": "في الجلسة القادمة نفتح ملف القوائم: كيف نضيف ونحذف، ولماذا تسبّب قابلية التغيير مفاجآت.",
+      "duration": 12.26
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/recitations--rec4.md",
+    "narration_source": "Written for this film from that page's own Arabic recap text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}

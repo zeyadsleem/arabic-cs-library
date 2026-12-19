@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_greedy--fractional_knapsack_problem",
+ "book": "hello-algo",
+ "title": "Fractional Knapsack Problem (مسألة الحقيبة الكسرية)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Greedy (الجشع)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_greedy--fractional_knapsack_problem.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--fractional-knapsack-problem-p01",
+   "kicker": "جزء من العنصر",
+   "kicker_en": "A part of an item",
+   "title": "خذ بعضه",
+   "title_en": "Take some of it",
+   "items": [
+    "عناصر بأوزان وقيم وسعة محدودة",
+    "ويجوز أخذ جزء من العنصر",
+    "وقيمته تتناسب مع الوزن المأخوذ"
+   ],
+   "narration": "بمعطى عدد من العناصر، لكلّ منها وزن وقيمة، وحقيبة بسعة محدودة، يمكن اختيار كل عنصر مرة واحدة فقط، لكن يجوز اختيار جزء منه، وتكون قيمته متناسبة مع الوزن المختار، فما أقصى قيمة إجمالية يمكن وضعها في حدود السعة؟ وهي تشبه حقيبة الاختيار الواحد في الحالة والهدف، والفرق الوحيد أن الجزء مسموح، فيمكن تجزئة العنصر كيفما شئنا وحساب قيمته بالتناسب.",
+   "duration": 36.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--fractional-knapsack-problem-p02",
+   "kicker": "القيمة الوحدية",
+   "kicker_en": "Value per unit",
+   "title": "كم يعطي كل كيلو",
+   "title_en": "What each unit pays",
+   "items": [
+    "قيمة العنصر مقسومة على وزنه",
+    "فنقيس بها جدوى كل عنصر",
+    "ونرتّب العناصر على أساسها"
+   ],
+   "narration": "لأن القيمة تتناسب مع الوزن، فالمقياس الطبيعي هو قيمة العنصر مقسومة على وزنه، أي ما يعطيه كل وحدة وزن منه، وتسمى القيمة الوحدية. فإذا وضعنا جزءًا وزنه معلوم، كانت القيمة المضافة إليه حاصل ضرب الوزن في القيمة الوحدية. وتعظيم القيمة الإجمالية يعني جوهريًّا إعطاء الأولوية للعناصر ذات القيمة الأعلى لكل وحدة وزن.",
+   "duration": 32.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--fractional-knapsack-problem-p03",
+   "kicker": "الاستراتيجية",
+   "kicker_en": "The strategy",
+   "title": "الأعلى قيمة أولًا",
+   "title_en": "Highest unit value first",
+   "items": [
+    "رتّب تنازليًّا بالقيمة الوحدية",
+    "وخذ في كل جولة الأعلى",
+    "وإن ضاقت السعة فخذ جزءًا"
+   ],
+   "narration": "فتُستخلص الاستراتيجية الجشعة: نرتّب العناصر حسب القيمة الوحدية من الأعلى إلى الأدنى، ثم نجتازها ونختار في كل جولة العنصر ذا القيمة الوحدية الأعلى. فإن لم تكفِ السعة المتبقية للعنصر كاملًا أخذنا منه جزءًا يملأ ما بقي، ثم توقّفنا. وبهذا لا يبقى في الحقيبة إلا ما يستحقّ، والسعة المتبقية لا تُهدر.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-greedy--fractional-knapsack-problem-p04",
+   "kicker": "البرهان",
+   "kicker_en": "The proof",
+   "title": "لا حلّ أفضل منه",
+   "title_en": "No better answer",
+   "items": [
+    "برهان بالتناقض على أفضل عنصر",
+    "فاستبدال وحدة وزن يزيد القيمة",
+    "والزمن للترتيب ثم للاجتياز"
+   ],
+   "narration": "تُثبت الصحة بالتناقض: لنفترض حلًّا أمثل لا يتضمّن العنصر ذا القيمة الوحدية الأعلى، ثم نُزل وحدة وزن من أي عنصر في الحقيبة ونستبدلها بوحدة من ذلك العنصر؛ فبما أنه الأعلى قيمة وحدية تزيد القيمة الإجمالية، وهذا يناقض كونه أمثل. فيثبت أن أي حلّ أمثل لا بدّ أن يتضمّنه، ويُبنى التناقض نفسه لغيره. أما الزمن فيغلبه الترتيب، ثم يجري الاجتياز خطّيًّا في أسوأ الحالات، والمساحة خطّية بعدد العناصر.",
+   "duration": 41.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-greedy--fractional-knapsack-problem-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مسألة السعة القصوى",
+   "title_en": "Max Capacity Problem",
+   "title_px": 88,
+   "byline": "الفصل الخامس عشر · مسألة السعة القصوى",
+   "url": "/book/hello-algo/chapter_greedy/max_capacity_problem/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية: حاوية من حاجزين في مصفوفة.",
+   "reveal_at": "auto",
+   "duration": 7.17
+  }
+ ]
+}

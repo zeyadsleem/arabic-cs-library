@@ -1,0 +1,105 @@
+{
+  "id": "mooc/mooc-p4-2-more-functions",
+  "book": "mooc",
+  "title": "More Functions (المزيد من الدوال)",
+  "head_left": "Python Programming MOOC 2026 (برمجة بايثون 2026)",
+  "head_right": "Part 4 · More Functions (الجزء 4 · المزيد من الدوال)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0
+  },
+  "scenes": [
+    {
+      "kicker": "الجزء 4 · القسم الثاني",
+      "kicker_en": "Part 4 · Section 2",
+      "title": "الدالة تُعرَّف بالكلمة def",
+      "title_en": "A function is defined with def",
+      "duration": 28.0,
+      "items": [
+        "def ثم اسم الدالة وقوسان",
+        "وما بداخلها يُزاح للداخل",
+        "ولا تعمل حتى تُستدعى باسمها"
+      ],
+      "narration": "الدوال في بايثون تُعرَّف بالكلمة المفتاحية def، ثم اسم الدالة وقوسان، ثم سطر منقّطتان وكتلة مُزاحة للداخل. والتعريف وحده لا ينفّذ شيئًا: الدالة تعمل فقط حين تُستدعى باسمها في مكان آخر من البرنامج، وعندها ينفّذ المفسّر كتلتها.",
+      "id": "mooc-p4-2-more-functions-p01",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الوسائط",
+      "kicker_en": "Arguments",
+      "title": "ما تدخله الدالة",
+      "title_en": "What goes into a function",
+      "duration": 28.0,
+      "items": [
+        "الوسائط تُكتب بين القوسين في التعريف",
+        "وتُمرَّر بين القوسين عند الاستدعاء",
+        "والترتيب هو ما يربط الاسم بالقيمة"
+      ],
+      "narration": "الوسائط هي ما تدخله الدالة من قيم، وتُكتب أسماءها بين القوسين في التعريف، وتُمرَّر القيم المقابلة بين القوسين عند الاستدعاء. والترتيب هو ما يربط الاسم بالقيمة، فإذا قدّمت القيمتين معكوستين حصلت الدالة على قيمتين صحيحتين في المكانين الخطأين دون أن يشتكي شيء.",
+      "id": "mooc-p4-2-more-functions-p02",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "الإعادة",
+      "kicker_en": "Return",
+      "title": "القيمة التي تخرج من الدالة",
+      "title_en": "The value a function gives back",
+      "duration": 28.0,
+      "items": [
+        "return تُنهي الدالة وتعيد قيمة",
+        "ويمكن استعمال القيمة في حساب",
+        "والدالة بلا return تعيد لا شيء"
+      ],
+      "narration": "الأمر return يُنهي الدالة ويعيد القيمة التي تليها إلى مكان الاستدعاء، فيمكن استعمالها في حساب أو في شرط أو في تمريرها إلى دالة أخرى. أما الدالة التي لا تنتهي إلى return فتعيد قيمة خاصة تعني لا شيء، ولهذا لا يمكن بناء نتيجة عليها.",
+      "id": "mooc-p4-2-more-functions-p03",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "kicker": "تلميحات النوع",
+      "kicker_en": "Type hints",
+      "title": "كتابة الأنواع",
+      "title_en": "Writing the types",
+      "duration": 28.0,
+      "items": [
+        "يمكن إضافة نوع الوسيط بعد اسمه",
+        "ونوع القيمة المعادة بعد السهم",
+        "وهي للتوثيق ولأدوات التحليل"
+      ],
+      "narration": "يمكن إضافة تلميح نوع بعد اسم كل وسيط، وتلميح لنوع القيمة المعادة بعد سهم صغير في رأس الدالة. وهذه التلميحات لا تفرض شيئًا وقت التشغيل، لكنها توثّق ما تتوقّعه الدالة، وتستعملها أدوات التحليل والمحرر لتنبيهك قبل أن تكتشف الخطأ بالتشغيل.",
+      "id": "mooc-p4-2-more-functions-p04",
+      "template": "section",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "mooc-p4-2-more-functions-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المزيد عن القوائم",
+      "title_en": "More Lists",
+      "title_px": 78,
+      "byline": "الفيديو الخامس · المزيد عن القوائم",
+      "url": "/book/mooc/part-5/1-more-lists/",
+      "note": "برمجة بايثون 2026 — جامعة هلسنكي — Erkki Kaila, Antti Laaksonen and Matti Luukkainen (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "narration": "في الصفحة التالية ننتقل إلى المزيد عن القوائم.",
+      "reveal_at": "auto",
+      "duration": 7.17
+    }
+  ],
+  "provenance": {
+    "page": "content/mooc/part-4--2-more-functions.md",
+    "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+  },
+  "version": 1
+}

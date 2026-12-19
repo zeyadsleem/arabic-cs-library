@@ -15,7 +15,7 @@
   ],
   "poster": {
     "scene": 0,
-    "at": 1.6
+    "at": 3.727
   },
   "scenes": [
     {
@@ -25,7 +25,7 @@
       "title_px": 96,
       "item_px": 34,
       "item_pad": 18,
-      "duration": 22,
+      "duration": 23.45,
       "items": [
         "بعد الحرب سُرق منزله",
         "فاعتقل تورنغ نفسه",
@@ -41,7 +41,7 @@
       "kicker_en": "The sentence",
       "title": "«علاج» هرموني",
       "title_en": "Hormonal treatment",
-      "duration": 22,
+      "duration": 15.32,
       "items": [
         "حُكم عليه بعلاج هرموني",
         "حُقن بالإستروجين",
@@ -60,7 +60,7 @@
       "kicker_en": "The end",
       "title": "تفاحة وسيانيد",
       "title_en": "An apple and cyanide",
-      "duration": 24,
+      "duration": 30.84,
       "items": [
         "أمه شرحت ما حدث في سيرة",
         "كان يجري تجارب كيميائية في بيته",
@@ -80,7 +80,7 @@
       "eyebrow_en": "What stays with you",
       "title": "من أسّس وأنقذ",
       "title_en": "He founded it and saved the country",
-      "duration": 16,
+      "duration": 18.32,
       "items": [
         "أسّس علوم الحاسوب",
         "وأنقذ بلده في الحرب",
@@ -103,10 +103,10 @@
       "title_px": 78,
       "byline": "القسم ٩٫١٠",
       "url": "/book/mathematics-for-cs/ch09-number-theory/sec-eulers-theorem/",
-      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/3.0 · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
+      "note": "رياضيات لعلوم الحاسوب — Lehman, Leighton & Meyer (CC BY-SA 3.0) · الترجمة العربية · ⁦creativecommons.org/licenses/by-sa/3.0⁩ · هذه الترجمة مرخّصة بـ CC BY-SA 3.0",
       "narration": "في الصفحة التالية مبرهنة أويلر.",
       "reveal_at": "auto",
-      "duration": 12
+      "duration": 4.66
     }
   ],
   "provenance": {

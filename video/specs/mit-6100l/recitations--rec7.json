@@ -1,0 +1,119 @@
+{
+  "id": "mit-6100l/recitations--rec7",
+  "book": "mit-6100l",
+  "title": "Recitation 7 (الجلسة التطبيقية 7: الاستثناءات والتأكيدات والقواميس)",
+  "head_left": "Introduction to Computer Science and Programming (مقدمة في علوم الحاسوب والبرمجة)",
+  "head_right": "Recitation 7 (الجلسة التطبيقية 7)",
+  "voice": {
+    "name": "Achird",
+    "register": "Modern Standard Arabic, calm educational register, even pace, warm and precise, keep English technical terms in English"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "kicker": "مراجعة · الاستثناءات",
+      "kicker_en": "Recap · exceptions",
+      "title": "صياغة سليمة وعملية ممنوعة",
+      "title_en": "Valid syntax, forbidden operation",
+      "title_px": 78,
+      "item_px": 36,
+      "item_pad": 20,
+      "items": [
+        "خطأ وقت التشغيل",
+        "فأحط السطر بكتلة محاولة",
+        "وحدّد النوع الذي تعالجه"
+      ],
+      "id": "mit-6100l-rec7-p01",
+      "reveal_at": "auto",
+      "items_note": "",
+      "narration": "تبدأ الجلسة بالاستثناءات: الشيفرة صحيحة الصياغة، لكنها تؤدّي عملية غير مسموحة، فيتوقف البرنامج. ولذلك نحيط الأسطر بكتلة محاولة ومعالجة: إن حدّدت نوع الخطأ عالجت ذلك النوع وحده، وإن تركتها عامة التقطت كل شيء، وهذا ما يخفي الأعطال الحقيقية. وهناك أيضًا الأمر الذي يرفع استثناءً بنفسك عند مدخل سيّئ.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "التأكيدات",
+      "kicker_en": "Assertions",
+      "title": "توقّف عند خرق الشرط",
+      "title_en": "Stop when the condition breaks",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "برمجة دفاعية",
+        "تفرض شرطًا متوقّعًا",
+        "فتكشف الخطأ في موضعه"
+      ],
+      "id": "mit-6100l-rec7-p02",
+      "reveal_at": "auto",
+      "narration": "التأكيد أداة برمجة دفاعية: تضع شرطًا يجب أن يتحقق، فإن لم يتحقق توقّف التنفيذ عند السطر نفسه. وبه تفرض عقدًا على من يستخدم دالتك: هذه أنواع الوسائط المقبولة، وهذه خصائص البنية. وقيمته أنه يجعل موضع الخطأ واضحًا، بدل أن يظهر بعد ذلك على هيئة نتيجة غريبة يصعب تتبّعها.",
+      "duration": 31.22
+    },
+    {
+      "template": "section",
+      "kicker": "القواميس",
+      "kicker_en": "Dictionaries",
+      "title": "مفتاح فريد وقيمة حرة",
+      "title_en": "A unique key, a free value",
+      "title_px": 96,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "المفاتيح ثابتة وفريدة",
+        "والقيم أي شيء",
+        "والاختبار على القاموس مباشرة"
+      ],
+      "id": "mit-6100l-rec7-p03",
+      "reveal_at": "auto",
+      "narration": "ثم القواميس: بنية تربط مفاتيح بقيم. المفاتيح يجب أن تكون ثابتة وفريدة، والقيم لا يشترط فيها شيء، والترتيب غير مضمون. والمرور على قاموس يعني المرور على مفاتيحه. وانتبه إلى تفصيل صغير في الكفاءة: اختبر انتماء المفتاح في القاموس نفسه، لا في قائمة مفاتيحه، لأن الأولى لا تبني قائمة جديدة.",
+      "duration": 31.87
+    },
+    {
+      "template": "takeaway",
+      "eyebrow": "خلاصة الجلسة",
+      "eyebrow_en": "Session summary",
+      "title": "ثلاث أدوات للحالات غير المتوقّعة",
+      "title_en": "Three tools for the unexpected",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 18,
+      "items": [
+        "معالجة تمنع الانهيار",
+        "ورفع يبلّغ عن مدخل سيّئ",
+        "وتأكيد يفضح خطأ البرمجة"
+      ],
+      "id": "mit-6100l-rec7-p04",
+      "reveal_at": "auto",
+      "narration": "خلاصة الجلسة ثلاث أدوات: معالجة تمنع الانهيار حين لا تريد إيقاف البرنامج، ورفع استثناء يبلّغ عن مدخل سيّئ بدل أن يمرّ، وتأكيد يكشف خطأ في البرمجة نفسها. والأدوات الثلاث تخدم غاية واحدة: أن يظهر العطل في موضعه، وبوصف يفهمه من يقرأ الرسالة.",
+      "duration": 27.32
+    },
+    {
+      "template": "closing",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الجلسة التطبيقية 8: الاستدعاء الذاتي",
+      "title_en": "Recitation 8",
+      "title_px": 80,
+      "byline": "الصفحة التالية · الجلسة التطبيقية 8: الاستدعاء الذاتي",
+      "url": "/book/mit-6100l/recitations/rec8/",
+      "note": "مقدمة في علوم الحاسوب والبرمجة باستخدام Python — Ana Bell, MIT OpenCourseWare (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+      "id": "mit-6100l-rec7-p05",
+      "reveal_at": "auto",
+      "narration": "في الجلسة القادمة نعود إلى الاستدعاء الذاتي: متى تستخدمه، وكيف تتأكد أنك لن تدخل في حلقة لا تنتهي.",
+      "duration": 15.76
+    }
+  ],
+  "provenance": {
+    "page": "content/mit-6100l/recitations--rec7.md",
+    "narration_source": "Written for this film from that page's own Arabic recap text; no code is read aloud and no identifier is spelled"
+  },
+  "version": 1
+}
