@@ -5273,6 +5273,16 @@
       "sha256": "3d585f27c74817458a8304e4031921dace2141295f9464bbcfb56e27e7622c36",
       "added": "2026-12-19"
     },
+    "/book/sicp/c2-building-abstractions-with-data/2-3/": {
+      "label": "القسم 2.3",
+      "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c2-building-abstractions-with-data--2-3.mp4",
+      "poster": "/media/sicp/c2-building-abstractions-with-data--2-3-poster.jpg",
+      "captions": "/media/sicp/c2-building-abstractions-with-data--2-3.ar.vtt",
+      "duration": "4:02",
+      "bytes": 5817360,
+      "sha256": "ce8d901c365312e227dfbd2675d8ad19aa0c99ba53b90712b04ed62020636033",
+      "added": "2026-12-19"
+    },
     "/book/sicp/c3-modularity-objects-and-state/3-2/": {
       "label": "نموذج البيئة للتقييم",
       "src": "https://archive.org/download/arabic-cs-library-videos/sicp--c3-modularity-objects-and-state--3-2.mp4",
