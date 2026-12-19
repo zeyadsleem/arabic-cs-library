@@ -55,3 +55,29 @@ Both times the check was right and the position was wrong. Before wiring anythin
 step it lands in actually has: source, the tree, the network, build output, or a binary. A gate
 that needs something the runner lacks does not guard the site, it stops it deploying, which is
 worse than the thing it was guarding against.
+
+## A committed queue is regenerated in the same commit
+
+Two files in this directory are generated from the tree and committed so a person can
+read the work instead of rediscovering it:
+
+  video/spec-duration-report.tsv   specs whose declared durations miss their film
+  video/licence-credit-queue.tsv   cards whose credit the register does not cover
+
+Each has a writer with a staleness mode:
+
+  python3 scripts/video/report_spec_durations.py            # write
+  python3 scripts/video/report_spec_durations.py --check    # exit 1 when stale
+  python3 scripts/video/report_licence_credits.py           # write
+  python3 scripts/video/report_licence_credits.py --check   # exit 1 when stale
+
+The rule: whoever commits a spec, a card or a register row regenerates the queue it
+feeds in the same commit. Neither check is in the chain yet, and the convention is
+what keeps the files true until they are. It is the same rule that applies to a
+map-touching patch: derive the number at the tip you are committing on, and say
+which tip that was.
+
+The reason it matters more than tidiness: the first version of the duration queue
+landed one push out of date, because the specs it describes were measured in the
+same push. A file that is known stale at the commit it landed on teaches the next
+person that the check cries wolf, and after that nobody reads it.
