@@ -1,0 +1,104 @@
+# video/claims.tsv - who is filming which spec.
+#
+# A builder adds its row BEFORE it starts a page, and reads this file before it
+# picks its next one. First claim wins; a second builder on the same id moves on.
+# The rows are in queue order, so the next page for a builder is the first
+# unclaimed row of its own run.
+#
+# Columns: spec_id, book, claimant, claimed_at, note
+# A spec id appears once. Two claimants on one id is a build spent twice,
+# and scripts/video/check_claims.py fails the chain on it.
+spec_id	book	claimant	claimed_at	note
+hello-algo/chapter_preface--suggestions	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_introduction--index	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_introduction--what_is_dsa	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_introduction--summary	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_computational_complexity--index	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_computational_complexity--iteration_and_recursion	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_computational_complexity--time_complexity	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_computational_complexity--space_complexity	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_computational_complexity--summary	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_data_structure--index	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_data_structure--classification_of_data_structure	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_data_structure--basic_data_types	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_data_structure--number_encoding	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_data_structure--character_encoding	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_data_structure--summary	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_array_and_linkedlist--index	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_array_and_linkedlist--array	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_array_and_linkedlist--linked_list	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_array_and_linkedlist--list	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_array_and_linkedlist--ram_and_cache	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_array_and_linkedlist--summary	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_stack_and_queue--index	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_stack_and_queue--stack	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_stack_and_queue--queue	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_stack_and_queue--deque	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_stack_and_queue--summary	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_hashing--index	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_hashing--hash_map	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_hashing--hash_collision	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_hashing--hash_algorithm	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_hashing--summary	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_tree--index	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_tree--binary_tree	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_tree--binary_tree_traversal	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_tree--array_representation_of_tree	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_tree--binary_search_tree	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_tree--avl_tree	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_tree--summary	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_heap--index	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_heap--heap	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_heap--build_heap	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_heap--top_k	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_heap--summary	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_graph--index	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_graph--graph	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_graph--graph_operations	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_graph--graph_traversal	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_graph--summary	hello-algo	builder-c	2026-12-19	run 1: preface to graph
+hello-algo/chapter_searching--index	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_searching--binary_search	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_searching--binary_search_insertion	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_searching--binary_search_edge	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_searching--replace_linear_by_hashing	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_searching--searching_algorithm_revisited	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_searching--summary	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--index	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--sorting_algorithm	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--selection_sort	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--bubble_sort	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--insertion_sort	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--quick_sort	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--merge_sort	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--heap_sort	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--bucket_sort	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--counting_sort	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--radix_sort	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_sorting--summary	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_divide_and_conquer--index	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_divide_and_conquer--divide_and_conquer	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_divide_and_conquer--binary_search_recur	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_divide_and_conquer--build_binary_tree_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_divide_and_conquer--hanota_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_divide_and_conquer--summary	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_backtracking--index	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_backtracking--backtracking_algorithm	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_backtracking--permutations_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_backtracking--subset_sum_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_backtracking--n_queens_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_backtracking--summary	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_dynamic_programming--index	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_dynamic_programming--intro_to_dynamic_programming	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_dynamic_programming--dp_problem_features	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_dynamic_programming--dp_solution_pipeline	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_dynamic_programming--knapsack_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_dynamic_programming--unbounded_knapsack_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_dynamic_programming--edit_distance_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_dynamic_programming--summary	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_greedy--index	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_greedy--greedy_algorithm	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_greedy--fractional_knapsack_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_greedy--max_capacity_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_greedy--max_product_cutting_problem	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
+hello-algo/chapter_greedy--summary	hello-algo	builder-b	2026-12-19	run 2: searching to greedy
