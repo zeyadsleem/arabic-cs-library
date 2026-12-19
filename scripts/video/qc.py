@@ -562,6 +562,24 @@ def _needs_two_shapes(title):
     return "`" in t or bool(_GLUED_WAW.search(t))
 
 
+def _names_two_shapes_destination(arabic, latin, label):
+    """True when a card names a two-shape destination in a form a reader can follow.
+
+    The exactness rule cannot be met for a destination whose own name carries a
+    backtick or a waw glued to a Latin token, because the text gates refuse that
+    shape on a card. So a card that carries the destination recognisably - the
+    Latin tokens it can print, or a contiguous run of the Arabic name - is a lead
+    rather than a failure. Demanding a string the text rules forbid was the defect.
+    """
+    if _latin_run_of(latin, label):
+        return True
+    if _is_contiguous_run(arabic, label):
+        return True
+    def toks(t):
+        return {w.lower() for w in re.findall(r"[A-Za-z][A-Za-z0-9._-]*", str(t or ""))}
+    return bool(toks(latin) & toks(label))
+
+
 def _latin_run_of(card_latin, title):
     """True when the card's Latin line is a contiguous token run of the title's Latin."""
     def toks(t):
@@ -651,6 +669,9 @@ def _closing_distinct_case(card_title, card_title_en, page_title, label=None,
         if _k(arabic) != _k(label):
             run = _is_contiguous_run(arabic, label)
             if not run:
+                if _needs_two_shapes(label) and _names_two_shapes_destination(arabic, latin, label):
+                    LEAD_TWO_SHAPES.append((arabic, label))
+                    return True, ""
                 return False, (
                     f"prints {arabic!r} where the destination's video label is {label!r}; the "
                     f"Arabic line carries the label verbatim, because the label is what a reader "
@@ -1027,6 +1048,13 @@ def gate_closing_byline(spec, page_titles):
         if not needles:
             continue
         if not _stems_in_order(needles, _stem_tokens(title)):
+            # A destination whose own name carries a backtick or a waw glued to a
+            # Latin token cannot be quoted exactly, because the text gates refuse
+            # that shape on a card. Demanding it anyway was the defect: where the
+            # card names the destination recognisably, it is a lead, not a failure.
+            if _needs_two_shapes(title) and _names_two_shapes_destination(arabic, arabic, title):
+                LEAD_TWO_SHAPES.append((arabic, title))
+                continue
             problems.append(
                 f"{scene.get('id', '?')}: the closing byline {byline.strip()!r} is not a "
                 f"shortening of the label its destination page prints {title!r}. The byline "
