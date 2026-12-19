@@ -124,6 +124,70 @@ def chapter_orders(book):
     return [], {}
 
 
+
+def route_for_page(page):
+    """The site route a spec's provenance.page will be served at, or None."""
+    if not page or not page.startswith("content/") or not page.endswith(".md"):
+        return None
+    rel = page[len("content/"):-3]
+    if "/" not in rel:
+        return None
+    book, name = rel.split("/", 1)
+    if name.endswith("--index"):
+        name = name[:-len("--index")] + "/index"
+    return "/book/%s/%s/" % (book, name.replace("--", "/"))
+
+
+def dead_end_cards(files):
+    """Closing cards that hand the reader to a page no spec will ever cover.
+
+    The card's route has to exist - check_spec.py proves that - but a route can
+    exist and still never carry a film: an exercise page on the author's own skip
+    list, a lab page, or a page nobody has written a spec for yet. A viewer
+    following that card lands on a real page with nothing to watch. On 19 Dec two
+    hello-algo cards did this and every other gate passed them, because the page
+    is real and the words on the card are right.
+
+    A destination with a spec is a film in waiting; a destination without one is a
+    dead end until somebody writes it. That distinction is the whole check.
+    """
+    # A page has a film if a spec exists for it (a film in waiting) or a row
+    # points at one (a film already published). Reading only the specs called
+    # every published film's page a dead end.
+    with_film = set()
+    try:
+        rows = json.load(open(os.path.join(REPO, "src/lib/video-map.json"),
+                              encoding="utf-8")).get("videos", {})
+    except (OSError, ValueError):
+        rows = {}
+    for route in rows:
+        with_film.add(route if route.endswith("/") else route + "/")
+    cards = []
+    for path in files:
+        try:
+            spec = json.load(open(path, encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        rel = os.path.relpath(path, REPO)
+        page = (spec.get("provenance") or {}).get("page")
+        route = route_for_page(page)
+        if route:
+            with_film.add(route)
+        for scene in spec.get("scenes", []):
+            if scene.get("template") == "closing" and scene.get("url"):
+                cards.append((rel, scene.get("id", "?"), scene["url"]))
+    def empty(url):
+        if url in with_film:
+            return False
+        # A chapter landing page is not empty when its own sections carry films:
+        # the reader arrives with something to watch one click away. A section
+        # page has no children, so the same test leaves it a dead end.
+        base = url[:-len("index/")] if url.endswith("/index/") else url
+        return not any(r.startswith(base) and r != url for r in with_film)
+
+    return [(rel, cid, url) for rel, cid, url in cards if empty(url)]
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--strict", action="store_true")
@@ -133,6 +197,7 @@ def main(argv=None):
     args = ap.parse_args(argv)
 
     files = sorted(glob.glob(os.path.join(SPECS, "**", "*.json"), recursive=True))
+    dead = dead_end_cards(files)
     reviewed = reviewed_cards()
     kept = []
     backward = []
@@ -212,6 +277,17 @@ def main(argv=None):
 
     in_scope = [b for b in backward if b[0].split("/")[2] not in OUT_OF_SCOPE_BOOKS]
     out_scope = [b for b in backward if b[0].split("/")[2] in OUT_OF_SCOPE_BOOKS]
+
+    if dead:
+        print()
+        print("dead ends: %d closing card(s) hand the reader to a page no spec covers, "
+              "so no film will be there to watch." % len(dead))
+        for rel, sid, url in dead:
+            print("    %s: %s -> %s" % (rel, sid, url))
+        print("A dead end is not a broken route: the page is real and its words are right. "
+              "It is a card that walks the reader into an empty page. Point it at the next "
+              "page that will have a film, walking past skipped pages and pages nobody has "
+              "written yet, even into the next chapter.")
 
     known, new = [], []
     if args.baseline:
