@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_searching--replace_linear_by_hashing",
+ "book": "hello-algo",
+ "title": "Hash Optimization Strategy (استراتيجية التحسين بالتجزئة)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Searching (البحث)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_searching--replace_linear_by_hashing.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-searching--replace-linear-by-hashing-p01",
+   "kicker": "المسألة",
+   "kicker_en": "The problem",
+   "title": "عددان مجموعهما هدف",
+   "title_en": "Two numbers that add up",
+   "items": [
+    "مصفوفة أعداد وقيمة مستهدفة",
+    "ابحث عن عنصرين مجموعهما القيمة",
+    "وأعد فهرسيهما"
+   ],
+   "narration": "في مسائل الخوارزميات كثيرًا ما نقلّل التعقيد الزمني باستبدال البحث الخطي بالبحث القائم على التجزئة. ولنأخذ مسألة: بمعطى مصفوفة أعداد صحيحة وقيمة مستهدفة، ابحث عن عنصرين مجموعهما القيمة المستهدفة ثم أعد فهرسيهما، وتكفي أي إجابة.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--replace-linear-by-hashing-p02",
+   "kicker": "القوة الغاشمة",
+   "kicker_en": "Brute force",
+   "title": "كل التركيبات",
+   "title_en": "Every pair",
+   "items": [
+    "حلقتان متداخلتان",
+    "تجربان كل زوج ممكن",
+    "فالزمن تربيعي والمساحة ثابتة"
+   ],
+   "narration": "أبسط تصوّر أن نجتاز جميع التركيبات الممكنة بحلقتين متداخلتين، ونتحقق في كل تكرار مما إذا كان مجموع عددين يساوي الهدف، فإن كان نعيد فهرسيهما. والتعقيد الزمني لهذه الطريقة تربيعي، وتعقيدها المكاني ثابت، فهي مستهلكة للوقت جدًّا عند المدخلات الكبيرة، لأنها لا تستفيد من أي شيء عرفته سابقًا.",
+   "duration": 29.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--replace-linear-by-hashing-p03",
+   "kicker": "جدول التجزئة",
+   "kicker_en": "A hash table",
+   "title": "اسأل عمّا ينقصك",
+   "title_en": "Ask what you are missing",
+   "items": [
+    "المفاتيح عناصر المصفوفة وقيمها فهارسها",
+    "تحقق أولًا من المتمم",
+    "ثم أضف العنصر الحالي"
+   ],
+   "narration": "والفكرة أن نستخدم جدول تجزئة تكون مفاتيحه عناصر المصفوفة وقيمه فهارسها. فنجتاز المصفوفة مرة واحدة: في كل تكرار نتحقق أولًا مما إذا كان العدد الذي يُكمل العنصر الحالي إلى الهدف موجودًا في الجدول، فإن كان أعدنا فهرسيه فورًا، ثم نضيف العنصر الحالي وفهرسه إلى الجدول. وبهذا لا نبحث عن الزوج، بل نسأل عمّا ينقصنا ونحن نمشي.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--replace-linear-by-hashing-p04",
+   "kicker": "المقايضة",
+   "kicker_en": "The trade",
+   "title": "مساحة مقابل زمن",
+   "title_en": "Space for time",
+   "items": [
+    "الزمن ينزل من تربيعي إلى خطي",
+    "والثمن مساحة إضافية خطية",
+    "وهي المقايضة المتوازنة"
+   ],
+   "narration": "تقلّل هذه الطريقة التعقيد الزمني من تربيعي إلى خطي عبر البحث القائم على التجزئة، فتحسّن كفاءة التشغيل تحسينًا كبيرًا. وبما أنه يلزم الاحتفاظ بجدول تجزئة إضافي، فالتعقيد المكاني خطي. ومع ذلك تقدّم هذه الطريقة مقايضة زمنية مكانية أكثر توازنًا، فتجعلها الحلّ الأمثل لهذه المسألة: نبذل مساحة صغيرة لنوفّر زمنًا كبيرًا.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-searching--replace-linear-by-hashing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعادة النظر في خوارزميات البحث",
+   "title_en": "Searching Algorithms Revisited",
+   "title_px": 88,
+   "byline": "الفصل العاشر · إعادة النظر في خوارزميات البحث",
+   "url": "/book/hello-algo/chapter_searching/searching_algorithm_revisited/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نعيد النظر في خوارزميات البحث كلها.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_searching--binary_search_insertion",
+ "book": "hello-algo",
+ "title": "Binary Search Insertion Point (نقطة الإدراج في البحث الثنائي)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Searching (البحث)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_searching--binary_search_insertion.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-searching--binary-search-insertion-p01",
+   "kicker": "المسألة",
+   "kicker_en": "The problem",
+   "title": "أين يُدرج",
+   "title_en": "Where it goes",
+   "items": [
+    "أدرج عنصرًا في مصفوفة مرتّبة",
+    "مع الحفاظ على الترتيب",
+    "وإلى يسار المتساويات"
+   ],
+   "narration": "لا يقتصر البحث الثنائي على البحث عن العناصر المستهدفة، بل يحلّ مسائل متغيّرة، ومنها إيجاد نقطة الإدراج. فبمعطى مصفوفة مرتّبة وعنصر، نُدرجه مع الحفاظ على ترتيبها، وإذا كان موجودًا أُدرج على يسار العناصر المتساوية معه، ونعيد فهرسه بعد الإدراج.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--binary-search-insertion-p02",
+   "kicker": "سؤالان",
+   "kicker_en": "Two questions",
+   "title": "حاضر وغائب",
+   "title_en": "Present and absent",
+   "items": [
+    "إن كان موجودًا فنقطة الإدراج فهرسه",
+    "وإن كان غائبًا فالنقطة هي المؤشر الأيسر",
+    "وكلتاهما من البحث نفسه"
+   ],
+   "narration": "لإعادة استخدام شيفرة البحث الثنائي يلزم جوابان. الأول: إذا كانت المصفوفة تحتوي الهدف، فهل نقطة الإدراج هي فهرس ذلك العنصر؟ نعم، لأن الإدراج على يسار المتساويات يعني أن العنصر الجديد يحلّ محلّ موضع العنصر الأصلي. والثاني: إذا لم تحتوِه، فنقطة الإدراج هي المؤشر الأيسر، لأن هذا المؤشر عند نهاية البحث يشير إلى أول عنصر أكبر من الهدف.",
+   "duration": 35.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--binary-search-insertion-p03",
+   "kicker": "لماذا المؤشر الأيسر",
+   "kicker_en": "Why the left pointer",
+   "title": "مؤشران يلتقيان",
+   "title_en": "Two pointers meet",
+   "items": [
+    "الأيسر يقترب من الأكبر أو المساوي",
+    "والأيمن من الأصغر أو المساوي",
+    "فينتهي الأول على أول أكبر"
+   ],
+   "narration": "لننظر إلى ما يفعله المؤشران. عندما تكون قيمة المنتصف أصغر من الهدف يتحرك المؤشر الأيسر، أي إنه يقترب دائمًا من العناصر الأكبر من الهدف أو المساوية له. وبالمثل يقترب المؤشر الأيمن دائمًا من العناصر الأصغر أو المساوية. ولذلك عند انتهاء البحث لا بدّ أن يشير الأيسر إلى أول عنصر أكبر من الهدف، والأيمن إلى أكبر عنصر أصغر منه، فتكون نقطة الإدراج هي الأيسر.",
+   "duration": 39.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--binary-search-insertion-p04",
+   "kicker": "مع المكررات",
+   "kicker_en": "With duplicates",
+   "title": "لا تكتفِ بأي تكرار",
+   "title_en": "Not just any copy",
+   "items": [
+    "البحث العادي يعيد أي تكرار",
+    "والاجتياز يسارًا يجعله خطيًّا",
+    "فقلّص بالتحريك عند التساوي"
+   ],
+   "narration": "إذا كانت المصفوفة قد تحتوي عناصر مكرّرة، فالبحث الثنائي العادي لا يستطيع إلا إعادة فهرس واحد من الهدف، ولا يحدّد كم عنصرًا يقع على يساره. والنهج المباشر أن نجده ثم نجتاز يسارًا، لكن ذلك يجعل الزمن خطيًّا ويُفقد الميزة عند كثرة التكرار. والحلّ أن نُعدّل التقليص: عند التساوي نقلّص المجال بالمؤشر الأيمن إلى ما قبل المنتصف، فيقترب من العناصر الأصغر، وعند نهاية الحلقة يكون المؤشر الأيسر عند أقصى يسار الهدف، وهو نقطة الإدراج.",
+   "duration": 45.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-searching--binary-search-insertion-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حدود البحث الثنائي",
+   "title_en": "Binary Search Boundaries",
+   "title_px": 88,
+   "byline": "الفصل العاشر · حدود البحث الثنائي",
+   "url": "/book/hello-algo/chapter_searching/binary_search_edge/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية الحدود: أول موضع وآخر موضع.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

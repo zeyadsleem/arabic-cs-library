@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_searching--index",
+ "book": "hello-algo",
+ "title": "Searching (البحث)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Searching (البحث)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_searching--index.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-searching--index-p01",
+   "kicker": "طريقتان",
+   "kicker_en": "Two ways",
+   "title": "كل المواضع أو قفزات",
+   "title_en": "Every place, or a few jumps",
+   "items": [
+    "البحث قد يمرّ على كل موضع",
+    "وقد يقفز إلى الهدف قفزات قليلة",
+    "والفرق في المعلومات المسبقة"
+   ],
+   "narration": "البحث في بنية بيانات قد يمرّ على كل موضع فيها، وقد يقفز إلى الهدف قفزات قليلة. والفرق بينهما ليس في سرعة الحاسوب بل في المعلومات المسبقة عن البيانات: فإن عرفنا عنها شيئًا، كأنها مرتّبة، استطعنا أن نستبعد أجزاءً منها بلا فحص.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--index-p02",
+   "kicker": "البحث الثنائي",
+   "kicker_en": "Binary search",
+   "title": "نصف المجال كل جولة",
+   "title_en": "Half the interval a round",
+   "items": [
+    "ينصّف مجال البحث في كل خطوة",
+    "بشرط أن تكون البيانات مرتّبة",
+    "وأن تكون في مصفوفة"
+   ],
+   "narration": "يعرض الفصل البحث الثنائي الذي ينصّف مجال البحث في كل خطوة، وثمنه شرط واحد: أن تكون البيانات مرتّبة، وأن تكون في مصفوفة أو في بنية مبنية على مصفوفة، لأنه يطلب وصولًا قافزًا إلى المنتصف.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--index-p03",
+   "kicker": "الصور",
+   "kicker_en": "The variants",
+   "title": "موضع الإدراج والحدود",
+   "title_en": "Insertion point and edges",
+   "items": [
+    "أين يُدرج عنصر في مصفوفة مرتّبة",
+    "وأين أول تكرار وآخره",
+    "وكلها صور للمسألة نفسها"
+   ],
+   "narration": "ولا يقف البحث الثنائي عند البحث عن عنصر بعينه: يعرض الفصل نقطة الإدراج، أي موضع إدراج عنصر في مصفوفة مرتّبة، ثم الحدود، أي أول موضع وآخر موضع لقيمة متكرّرة. وهي صور للمسألة نفسها، إذ يكفي تغيير ما نفعله عند تساوي القيمة لننتقل من صورة إلى أخرى.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--index-p04",
+   "kicker": "البديل الشامل",
+   "kicker_en": "The general alternative",
+   "title": "من دون معالجة مسبقة",
+   "title_en": "Without preprocessing",
+   "items": [
+    "البحث الخطي والبحث في الرسوم والأشجار",
+    "أعمّ استعمالًا ولا يطلب تهيئة",
+    "لكن تعقيده أعلى"
+   ],
+   "narration": "وفي المقابل يعرض الفصل البحث الشامل: البحث الخطي للمصفوفات والقوائم المترابطة، والبحث بالعرض والبحث بالعمق للرسوم والأشجار. وهذه الخوارزميات أعمّ استعمالًا ولا تحتاج معالجة مسبقة للبيانات، لكن تعقيدها الزمني أعلى. ثم يبيّن استراتيجية التحسين بالتجزئة: كثير من المسائل تُخفَّض كلفتها باستبدال البحث الخطي ببحث قائم على جدول تجزئة.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-searching--index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البحث الثنائي",
+   "title_en": "Binary Search",
+   "title_px": 88,
+   "byline": "الفصل العاشر · البحث الثنائي",
+   "url": "/book/hello-algo/chapter_searching/binary_search/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ بالبحث الثنائي.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

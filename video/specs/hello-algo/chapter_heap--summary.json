@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_heap--summary",
+ "book": "hello-algo",
+ "title": "Summary (ملخص)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Heap (الكومة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_heap--summary.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-heap--summary-p01",
+   "kicker": "ما الكومة",
+   "kicker_en": "What a heap is",
+   "title": "كاملة بشرط",
+   "title_en": "Complete, with a condition",
+   "items": [
+    "شجرة ثنائية كاملة",
+    "عظمى أو صغرى بحسب الشرط",
+    "وقمّتها أكبر العناصر أو أصغرها"
+   ],
+   "narration": "خلاصة الفصل: الكومة شجرة ثنائية كاملة، ووفقًا للخاصية التي تحقّقها تُصنَّف إلى كومة عظمى أو كومة صغرى، والعنصر الأعلى في العظمى أكبر العناصر وفي الصغرى أصغرها. وطابور الأولوية طابور تُسحب عناصره وفق الأولوية، ويُنفَّذ عادةً باستخدام كومة، ولهذا يُعدّان بنيتين متكافئتين في الاستعمال.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-heap--summary-p02",
+   "kicker": "العمليات",
+   "kicker_en": "The operations",
+   "title": "واحد ولوغاريتم",
+   "title_en": "One and logarithm",
+   "items": [
+    "الوصول إلى القمة ثابت",
+    "والإدراج والحذف لوغاريتميان",
+    "والتخزين في مصفوفة"
+   ],
+   "narration": "وتشمل عمليات الكومة الشائعة إدراج عنصر بزمن لوغاريتمي، وحذف العنصر الأعلى بزمن لوغاريتمي، والوصول إلى العنصر الأعلى بزمن ثابت. ولأن الأشجار الثنائية الكاملة تلائم التمثيل بالمصفوفات، تُخزَّن الأكوام عادةً في مصفوفات، وتُستنتج علاقات الأب والابن من صيغ الفهارس.",
+   "duration": 23.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-heap--summary-p03",
+   "kicker": "تعديل الكومة",
+   "kicker_en": "Heapify",
+   "title": "الخاصية تُصان",
+   "title_en": "Keeping the property",
+   "items": [
+    "تعديل الكومة يحفظ الخاصية",
+    "ويُوظَّف في الإدراج والحذف",
+    "وبناء الكومة يمكن أن يكون خطيًّا"
+   ],
+   "narration": "وتُستخدم عمليات تعديل الكومة للحفاظ على خاصيتها، وتُوظَّف في كل من الإدراج والحذف: صعودًا بعد الإدراج، وهبوطًا بعد الحذف. ويمكن تحسين بناء كومة من عناصر الإدخال ليصير خطيًّا بدل اللوغاريتمي الخطي، وهو أمر عالي الكفاءة.",
+   "duration": 21.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-heap--summary-p04",
+   "kicker": "سؤال وجواب",
+   "kicker_en": "Question and answer",
+   "title": "كومتان بالاسم نفسه",
+   "title_en": "Two heaps, one name",
+   "items": [
+    "كومة بنى البيانات ليست كومة الذاكرة",
+    "وإنما يشتركان في الاسم",
+    "ولأعلى k زمن لوغاريتمي في k"
+   ],
+   "narration": "ومن أسئلة الفصل: هل يعني مصطلح الكومة في بنى البيانات ما يعنيه في إدارة الذاكرة؟ الجواب لا، فهما يشتركان في الاسم فقط: كومة الذاكرة جزء من التخصيص الديناميكي، تحتاج إدارة أحرص وقد تؤدي إلى تسرّب في الذاكرة، أما كومة بنى البيانات فشجرة ثنائية كاملة. ومسألة أعلى k مسألة كلاسيكية تُحلّ بالكومة بزمن لوغاريتمي في حجم الكومة.",
+   "duration": 35.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-heap--summary-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الرسم البياني",
+   "title_en": "Graph",
+   "title_px": 88,
+   "byline": "الفصل التاسع · الرسم البياني",
+   "url": "/book/hello-algo/chapter_graph/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ الفصل التاسع: الرسم البياني.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

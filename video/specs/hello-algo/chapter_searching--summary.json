@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_searching--summary",
+ "book": "hello-algo",
+ "title": "Summary (ملخص)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Searching (البحث)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_searching--summary.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-searching--summary-p01",
+   "kicker": "الثنائي",
+   "kicker_en": "The binary one",
+   "title": "شرط واحد صارم",
+   "title_en": "One strict condition",
+   "items": [
+    "يعتمد على البيانات المرتّبة",
+    "وينصّف مجال البحث مرارًا",
+    "ولا ينطبق إلا على المصفوفات"
+   ],
+   "narration": "خلاصة الفصل: البحث الثنائي يعتمد على البيانات المرتّبة، ويبحث عبر تنصيف مجال البحث مرارًا وتكرارًا. وهو يشترط أن تكون بيانات الإدخال مرتّبة، ولا ينطبق إلا على المصفوفات أو على بنى البيانات القائمة على المصفوفات، لأن وصوله إلى المنتصف قافز.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--summary-p02",
+   "kicker": "الغاشمة",
+   "kicker_en": "Brute force",
+   "title": "عامة وبطيئة",
+   "title_en": "General and slow",
+   "items": [
+    "الخطي للمصفوفات والقوائم",
+    "والعرض والعمق للرسوم والأشجار",
+    "واسعة الانطباق وزمنها خطي"
+   ],
+   "narration": "والبحث بالقوة الغاشمة يحدّد موضع البيانات عبر اجتياز بنية البيانات. وينطبق البحث الخطي على المصفوفات والقوائم المترابطة، بينما ينطبق البحث بالعرض والبحث بالعمق على الرسوم والأشجار. وهذه الخوارزميات واسعة الانطباق ولا تطلب أي معالجة مسبقة للبيانات، لكن تعقيدها الزمني مرتفع نسبيًّا.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--summary-p03",
+   "kicker": "التكيّفي",
+   "kicker_en": "Adaptive",
+   "title": "سريعة بثمن",
+   "title_en": "Fast at a price",
+   "items": [
+    "التجزئة وبحث الشجرة والثنائي",
+    "تصل إلى لوغاريتمي أو ثابت",
+    "لكنها تطلب بنى إضافية"
+   ],
+   "narration": "والبحث القائم على التجزئة وبحث الشجرة والبحث الثنائي طرق فعّالة تستطيع تحديد موقع العناصر بسرعة في بنى بيانات محددة. ولهذه الخوارزميات كفاءة عالية يصل فيها التعقيد الزمني إلى لوغاريتمي أو حتى ثابت، لكنها تطلب عادةً بنى بيانات إضافية وصيانة لها.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-searching--summary-p04",
+   "kicker": "الاختيار",
+   "kicker_en": "Choosing",
+   "title": "أربع حالات",
+   "title_en": "Four cases",
+   "items": [
+    "الخطي للصغير أو كثير التحديث",
+    "والثنائي للكبير المرتّب",
+    "والتجزئة للاستعلام والعشوائي"
+   ],
+   "narration": "ونحتاج عمليًّا إلى تحليل حجم البيانات ومتطلبات الأداء وتكرار الاستعلام والتحديث لاختيار الطريقة. فيناسب البحث الخطي مجموعات البيانات الصغيرة أو التي تُحدَّث بكثرة، ويناسب الثنائي المجموعات المرتّبة الكبيرة، ويناسب التجزئة الحالات التي تُطلب فيها كفاءة استعلام عالية ولا حاجة فيها إلى استعلامات النطاق، ويناسب بحث الشجرة المجموعات الديناميكية الكبيرة التي يجب الحفاظ على ترتيبها. ويُعدّ استبدال البحث الخطي بالبحث بالتجزئة استراتيجية شائعة لتحسين الزمن، إذ يخفّض التعقيد من خطي إلى ثابت.",
+   "duration": 44.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-searching--summary-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الترتيب",
+   "title_en": "Sorting",
+   "title_px": 88,
+   "byline": "الفصل الحادي عشر · الترتيب",
+   "url": "/book/hello-algo/chapter_sorting/index/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية نبدأ الفصل الحادي عشر: الترتيب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

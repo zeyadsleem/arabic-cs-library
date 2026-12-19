@@ -1,0 +1,106 @@
+{
+ "id": "hello-algo/chapter_heap--top_k",
+ "book": "hello-algo",
+ "title": "Top-k Problem (مسألة أعلى k)",
+ "head_left": "Hello Algo (مرحباً بالخوارزميات)",
+ "head_right": "Heap (الكومة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيئًا نسبيًا، بلا حماس مبالغ فيه"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/hello-algo/chapter_heap--top_k.md",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "hello-algo-heap--top-k-p01",
+   "kicker": "المسألة",
+   "kicker_en": "The problem",
+   "title": "أكبر k من غير ترتيب",
+   "title_en": "The largest k, unsorted",
+   "items": [
+    "مصفوفة غير مرتّبة طولها n",
+    "أعد أكبر k عنصرًا فيها",
+    "بأقلّ جهد ممكن"
+   ],
+   "narration": "بمعطى مصفوفة غير مرتّبة طولها n، المطلوب إرجاع أكبر عدد من العناصر فيها. والفصل يعرض أولًا حلّين مباشرين، ثم حلًّا أكفأ قائمًا على الكومة، لأن المطلوب ليس ترتيب المصفوفة بل اختيار قمّتها.",
+   "duration": 20.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-heap--top-k-p02",
+   "kicker": "الاختيار التكراري",
+   "kicker_en": "Iterative selection",
+   "title": "جولة لكل عنصر",
+   "title_en": "A round per element",
+   "items": [
+    "k جولة اجتياز",
+    "تستخرج الأكبر ثم الذي يليه",
+    "والزمن يتناسب مع حاصل ضربهما"
+   ],
+   "narration": "الطريقة الأولى أن نُجري عددًا من الجولات يساوي k، فنستخرج في كل جولة العنصر الأكبر ثم الذي يليه، فيكون الزمن متناسبًا مع حاصل ضرب حجم المصفوفة في k. وهي لا تناسب إلا الحالة التي يكون فيها k صغيرًا جدًّا بالنسبة إلى n، لأنه عندما يقترب k من n يقترب الزمن من التربيعي فتنخفض الكفاءة، وعندما يتساويان نحصل على متتالية مرتّبة كاملة، وهو ما يكافئ ترتيب الاختيار.",
+   "duration": 41.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-heap--top-k-p03",
+   "kicker": "الترتيب",
+   "kicker_en": "Sorting",
+   "title": "جهد أكبر من اللازم",
+   "title_en": "More work than needed",
+   "items": [
+    "رتّب المصفوفة كلها",
+    "ثم خذ العناصر في أقصى اليمين",
+    "لكن الترتيب يعمل أكثر مما نطلب"
+   ],
+   "narration": "والطريقة الثانية أن نرتّب المصفوفة أولًا ثم نعيد العناصر الواقعة في أقصى اليمين، وزمنها لوغاريتمي خطي. وهي بسيطة، لكنها تبذل جهدًا أكبر من اللازم، لأننا نحتاج إلى إيجاد أكبر العناصر فقط، لا إلى ترتيب بقية المصفوفة، وترتيب ما لا نحتاجه عمل لا يعود بشيء.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "hello-algo-heap--top-k-p04",
+   "kicker": "الكومة",
+   "kicker_en": "The heap",
+   "title": "كومة صغرى بحجم k",
+   "title_en": "A min heap of size k",
+   "items": [
+    "ابدأ بأول k عنصر في كومة صغرى",
+    "وإن جاء أكبر من القمة أبدلها",
+    "فالزمن لوغاريتمي في k"
+   ],
+   "narration": "والطريقة الثالثة أكفأ: نُهيّئ كومة صغرى، فقمة الكومة فيها أصغر عناصرها، ثم نُدخل أول عناصر المصفوفة فيها، ثم من العنصر التالي فصاعدًا: إن كان العنصر الحالي أكبر من قمة الكومة نحذف القمة وندخل العنصر، وبهذا تبقى الكومة حاملة لأكبر العناصر التي مرّت. وبعد اكتمال الاجتياز تحتوي الكومة على أكبر العناصر المطلوبة، والزمن لوغاريتمي في حجم الكومة، فإذا كان k صغيرًا اقترب من الخطي، وإذا كان كبيرًا لم يتجاوز اللوغاريتمي الخطي. وإضافةً إلى ذلك تلائم هذه الطريقة تدفّقات البيانات الديناميكية، فيمكن تحديث أكبر العناصر مع وصول بيانات جديدة.",
+   "duration": 54.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "hello-algo-heap--top-k-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ملخص",
+   "title_en": "Summary",
+   "title_px": 88,
+   "byline": "الفصل الثامن · ملخص",
+   "url": "/book/hello-algo/chapter_heap/summary/",
+   "note": "Hello Algo — krahets (CC BY-NC-SA 4.0) · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في الصفحة التالية ملخص الفصل الثامن.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}
