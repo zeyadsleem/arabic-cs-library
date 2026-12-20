@@ -50,7 +50,7 @@
      "label": "إصدار اللغة الموثَّق"
     }
    ],
-   "duration": 27.0,
+   "duration": 22.234,
    "reveal_at": "auto",
    "narration": "نبدأ من الفصل الأول في دليل لغة OCaml، وهو الفصل الذي يفتح الكتاب: مقدّمة تعليمية إلى اللغة الأساسية. لا يفترض خبرة سابقة بلغات البرمجة الوظيفية، بل خبرة بلغة تقليدية مثل C أو Java."
   },
@@ -71,7 +71,7 @@
    ],
    "code": "# 1 + 2 * 3;;\n\n- : int = 7\n\n# let pi = 4.0 *. atan 1.0;;\n\nval pi : float = 3.14159265358979312",
    "code_caption": "جلسة في النظام التفاعلي",
-   "duration": 24.0,
+   "duration": 20.905,
    "reveal_at": "auto",
    "narration": "نبدأ من النظام التفاعلي. تكتب عبارة تنتهي بفاصلتين منقوطتين، فيترجمها النظام فورًا وينفّذها ويطبع ناتج التقييم. واحد زائد اثنين في ثلاثة يعطي سبعة، والنوع int مكتوب إلى جانب القيمة.",
    "extra_css": ".code pre{font-size:24px}"
@@ -93,7 +93,7 @@
    ],
    "code": "# let square x = x *. x;;\n\nval square : float -> float = <fun>\n\n# square (sin pi) +. square (cos pi);;\n\n- : float = 1.",
    "code_caption": "الدالة square ونوعها",
-   "duration": 23.0,
+   "duration": 18.838,
    "reveal_at": "auto",
    "narration": "القيمة والنوع يظهران معًا في كل عبارة. عرّفنا هنا الدالة square بلا تصريح بأنواع وسائطها، فاستنتج النظام أنها تأخذ عدد فاصلة وتُعيد عدد فاصلة. هذا هو استدلال الأنواع.",
    "extra_css": ".code pre{font-size:24px}"
@@ -116,7 +116,7 @@
    "code": "# 1.0 * 2;;\n\nError: The constant 1.0 has type float but an expression was expected of type\n         int",
    "code_caption": "خطأ يوقفه المصرِّف",
    "extra_css": ".code pre{font-size:22px}",
-   "duration": 22.0,
+   "duration": 19.415,
    "reveal_at": "auto",
    "narration": "لكنّ الأعداد الصحيحة وأعداد الفاصلة نوعان مختلفان، ولكل نوع معاملاته الحسابية. ضرب عدد فاصلة في عدد صحيح ليس تعبيرًا صحيحًا، فيرفضه المصرِّف ويسمّي النوعين المتعارضين."
   },
@@ -137,7 +137,7 @@
    ],
    "code": "# let l = [\"is\"; \"a\"; \"tale\"; \"told\"; \"etc.\"];;\n\nval l : string list = [\"is\"; \"a\"; \"tale\"; \"told\"; \"etc.\"]\n\n# \"Life\" :: l;;",
    "code_caption": "قائمة نصية وإضافة إلى مقدّمتها",
-   "duration": 23.0,
+   "duration": 20.65,
    "reveal_at": "auto",
    "narration": "بنى البيانات الجاهزة تشمل القوائم والمصفوفات والأزواج. القائمة تُكتب بين قوسين، أو تُبنى بإضافة عنصر إلى مقدّمة قائمة موجودة. وهي غير قابلة للتعديل: كل عملية تبني قائمة جديدة."
   },
@@ -158,7 +158,7 @@
    ],
    "code": "# let compose f g = fun x -> f (g x);;\n\nval compose : ('a -> 'b) -> ('c -> 'a) -> 'c -> 'b = <fun>\n\n# List.map (fun n -> n * 2 + 1) [0;1;2;3;4];;\n\n- : int list = [1; 3; 5; 7; 9]",
    "code_caption": "التركيب والتطبيق على قائمة",
-   "duration": 23.0,
+   "duration": 18.87,
    "reveal_at": "auto",
    "narration": "الدوال في OCaml قيم كاملة: تُمرَّر وسائط وتُعاد نتائج. الدالة compose تأخذ دالتين وتُعيد دالتهما المركّبة، والدالة List.map تطبّق دالة على كل عنصر وتُعيد قائمة النتائج.",
    "extra_css": ".code pre{font-size:24px}"
@@ -180,7 +180,7 @@
    ],
    "code": "# type ratio = {num: int; denom: int};;\n\ntype ratio = { num : int; denom : int; }\n\n# let add_ratio r1 r2 =\n    {num = r1.num * r2.denom + r2.num * r1.denom;\n     denom = r1.denom * r2.denom};;",
    "code_caption": "سجل لنوع الأعداد النسبية",
-   "duration": 24.0,
+   "duration": 18.862,
    "reveal_at": "auto",
    "narration": "ولبنى البيانات التي تعرّفها بنفسك تصريح type. السجل يجمع حقولًا بأسمائها كما في نوع ratio. والمتغيّر يعدّد الصور الممكنة للقيمة، وكل صورة تُبنى ببانٍ يبدأ بحرف كبير.",
    "extra_css": ".code pre{font-size:24px}"
@@ -202,7 +202,7 @@
    ],
    "code": "# type number = Int of int | Float of float | Error;;\n\n# add_num (Int 123) (Float 3.14159);;\n\n- : number = Float 126.14159",
    "code_caption": "متغيّر يجمع حالتين وخطأً",
-   "duration": 25.0,
+   "duration": 20.986,
    "reveal_at": "auto",
    "narration": "نوع number مثال على المتغيّر: إمّا عدد صحيح، أو عدد فاصلة، أو خطأ. ومطابقة الأنماط تفحص الحالات كلها، فيعرف المصرِّف أنك لم تنسَ حالة. والنوع option يمثّل قيمة أو غيابها بلا استثناء."
   },
@@ -222,21 +222,21 @@
     "الدوال قيم تُمرَّر وتُعاد",
     "البنى التي تعرّفها تُصرَّح وتُفحص بالمطابقة"
    ],
-   "duration": 24.0,
+   "duration": 20.341,
    "reveal_at": "auto",
    "narration": "ما يبقى من هذا الفصل أربعة أشياء: كل عبارة تحمل قيمة ونوعًا، والنوع يُستنتج من طريقة الاستعمال، والدوال قيم تُمرَّر وتُعاد، والبنى التي تعرّفها تُصرَّح بـ type وتُفحص بمطابقة الأنماط."
   },
   {
    "template": "closing",
    "id": "ocaml-manual-ch01-p10",
-   "eyebrow": "الفصل التالي",
-   "eyebrow_en": "The next chapter",
-   "title_en": "The module system",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title_en": "2 The module system",
    "title": "نظام الوحدات",
-   "byline": "Chapter 2: The module system (الفصل 2: نظام الوحدات)",
-   "url": "https://ocaml.org/manual/5.5/",
+   "byline": "الفصل التالي · نظام الوحدات",
+   "url": "/book/ocaml-manual/ch02/index/",
    "note": "دليل لغة OCaml — Xavier Leroy, Damien Doligez, Alain Frisch, Jacques Garrigue, Didier Rémy, KC Sivaramakrishnan and Jérôme Vouillon, INRIA (CC BY-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-sa/4.0 · هذه الترجمة مرخّصة بـ CC BY-SA 4.0",
-   "duration": 20.0,
+   "duration": 19.691,
    "reveal_at": "auto",
    "narration": "هذا الفصل يفتح الكتاب كله. في الفصل الثاني ننتقل إلى نظام الوحدات، وهو ما يبني به OCaml البرامج الكبيرة من أجزاء صغيرة. والدليل كامل على موقع ocaml.org."
   }
