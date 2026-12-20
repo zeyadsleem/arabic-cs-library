@@ -266,6 +266,31 @@ def licence_rows():
     return rows
 
 
+RECUT_QUEUE = os.path.join(REPO, "video", "recut-queue.tsv")
+
+
+def load_missing_closing(path=RECUT_QUEUE):
+    """Pages whose film has no closing card at all, recorded on the re-cut queue.
+
+    A film with no closing card has nothing to print a licence line on, so the finding
+    is a re-cut rather than a licence question and it does not belong in
+    licence-exceptions.tsv. The row already exists on the recut queue with the film's
+    sha256 as evidence; the gate reports the finding with that cause inline and keeps
+    failing until the re-cut lands (main, 20 Dec 2026). The distinction this makes is
+    not severity, it is whether anyone has explained the finding.
+    """
+    out = {}
+    if not os.path.exists(path):
+        return out
+    with open(path, encoding="utf-8") as fh:
+        rows = [l for l in fh if not l.startswith("#")]
+    for line in rows:
+        f = line.rstrip("\n").split("\t")
+        if len(f) >= 5 and f[2].strip() == "missing-closing":
+            out[f[0].strip()] = {"fault": f[2], "film": f[3], "why": f[4]}
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--report", action="store_true", help="list findings, always exit 0")
@@ -430,8 +455,12 @@ def main():
             print("  EXCEPTED %s - %s" % (site, why))
     if no_card:
         print("%d rows whose spec carries no closing card at all:" % len(no_card))
+        no_card_records = load_missing_closing()
         for site, spec_name in no_card:
-            print("  NO-CARD %s (spec %s)" % (site, spec_name))
+            rec = no_card_records.get(site)
+            cause = ("  [pending-target: %s - %s; %s]" % (rec["fault"], rec["film"], rec["why"])
+                     if rec else "")
+            print("  NO-CARD %s (spec %s)%s" % (site, spec_name, cause))
     if failures:
         print("%d rows fail their own closing card:" % len(failures))
         for site, why in failures:
