@@ -1,0 +1,116 @@
+{
+  "id": "kinney/self-testing-ai-agents--ci-as-the-loop-of-last-resort",
+  "book": "kinney",
+  "title": "CI as the Loop of Last Resort (التكامل المستمر كحلقة الملاذ الأخير)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "CI as the Loop of Last Resort",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--ci-as-the-loop-of-last-resort.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p01",
+      "kicker": "التأطير",
+      "kicker_en": "The framing",
+      "title": "ليس المكان الذي تعمل فيه الاختبارات",
+      "title_en": "Not where the tests run",
+      "items": [
+        "التأطير المعتاد: سير عمل يساوي مجموعة اختباراتك",
+        "وتأطيري مختلف",
+        "فكل ما بنيناه يعمل قبله"
+      ],
+      "narration": "اقتربنا من النهاية، وبقي درس واحد يعمل فيه كل ما بنيناه اليوم معًا دون إشراف داخل سير عمل تملكه أنت. وأريد تأطير هذا مسبقًا لأن تأطير التكامل المستمر المعتاد يختلف عن تأطيري: المعتاد أنه المكان الذي تعمل فيه الاختبارات، فتُعِدّه لأنك تحتاج إلى تشغيل اختباراتك في مكان ما، وسير العمل قائمة خطوات عند كل دفع، أي أن التكامل المستمر لديك هو مجموعة اختباراتك ببساطة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p02",
+      "kicker": "حلقة الملاذ",
+      "kicker_en": "Last resort",
+      "title": "كل شيء سبقه يعمل قبله",
+      "title_en": "Everything else runs before it",
+      "items": [
+        "lint والأنواع عند الحفظ",
+        "والاختبارات محليًّا وكشف الميت عند الدفع",
+        "والمراجعة عند فتح الطلب"
+      ],
+      "narration": "تأطيري أن التكامل المستمر هو حلقة الملاذ الأخير. فكل ما بنيناه اليوم حلقة تعمل قبله: الـ lint عند الحفظ، وفحص الأنواع عند الحفظ، والاختبارات محليًّا، وكشف الشيفرة الميتة عند الدفع، والمراجعة الآلية عند فتح طلب السحب، وفحص الوكيل لتغييراته قبل أن يعلن الانتهاء. وبحلول الوقت الذي يصل فيه الكود إليه يكون معظم الأخطاء قد التُقط بالفعل، ومهمته أن يلتقط الباقي، إضافة إلى صنف الأخطاء الذي لا يمكنك التقاطه محليًّا لأن حاسوبك ليس بيئة الإنتاج.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p03",
+      "kicker": "التحوّل",
+      "kicker_en": "The shift",
+      "title": "النسخ الصارمة لا كل شيء",
+      "title_en": "Strict copies, not everything",
+      "items": [
+        "مصفوفة المتصفّحات كاملة",
+        "والانحدار البصري كاملًا",
+        "وفحص الأسرار مقابل السجل"
+      ],
+      "narration": "هذا التحوّل يغيّر ما تضعه داخل الحلقة. إن كان المكان الذي تعمل فيه الاختبارات فستحشر كل شيء فيه وتنتظر عشر دقائق عند كل دفع. أما إن كان الملاذ الأخير فتضع النسخ الصارمة من كل فحص: مصفوفة المتصفّحات الكاملة، والانحدار البصري الكامل، وفحص الأسرار الكامل مقابل السجل، وتدقيق الاعتماديات الكامل. وتقبل أنه بطيء لأنك تشغّله مقابل البيئة التي تهمّك فعلًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The edge",
+      "title": "الأخضر ليس نهاية القصة",
+      "title_en": "Green is not the end",
+      "items": [
+        "ما بعد الدمج له حلقته",
+        "وما بعد النشر كذلك",
+        "والليل والمتصفحات ملحق أوسع"
+      ],
+      "narration": "ملاحظة على النطاق قبل أن نمضي: التكامل المستمر الأخضر ليس نهاية القصة. فالتحقّق بعد الدمج وبعد النشر يلتقط ما يحدث بعد الدمج أو معاينة النشر، ويبني الملحق حلقات الليل والمتصفحات المتعددة الأوسع بمزيد من التفصيل. فالحلقة الأخيرة في السلسلة ليست آخر ما يهمّ، بل آخر ما يعمل قبل أن يخرج التغيير إلى العالم.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p05",
+      "kicker": "الملفات",
+      "kicker_en": "The files",
+      "title": "بوابة يومية وإيقاع بطيء",
+      "title_en": "A daily gate and a slow rhythm",
+      "items": [
+        "سير عمل يومي للبوابة",
+        "وسير عمل ليلي للإيقاع البطيء",
+        "وقاعدة بيانات للاختبار"
+      ],
+      "narration": "الملفات الملموسة تهمّ هنا أيضًا: بنهاية المختبر تكون البوابة اليومية في ملف سير عمل رئيسي والإيقاع البطيء في ملف ليلي. ومهمة الطرف إلى الطرف تكتب قاعدة بيانات اختبار محلية، وتشغّل الاختبارات، ويمكنها عند الفشل رفع ناتج ملفّ الفشل إن كنت قد أكملت ذلك المختبر. أما السطح الثابت في النسخة الأولية فهو ثلاثة أوامر، وتوسّعه المختبرات اللاحقة بفحص الشيفرة الميتة وفحص الأسرار وتوليد الملف الجامع.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--ci-as-the-loop-of-last-resort-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر: اكتب سير عمل CI من الصفر",
+      "title_en": "Lab: Write the CI Workflow From Scratch",
+      "title_px": 60,
+      "byline": "القسم التالي · مختبر: اكتب سير عمل CI من الصفر",
+      "url": "/book/kinney/self-testing-ai-agents/lab-write-the-ci-workflow-from-scratch/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم المختبر الذي تكتب فيه سير العمل من الصفر، لا من نسخة جاهزة.",
+      "reveal_at": "auto"
+    }
+  ]
+}

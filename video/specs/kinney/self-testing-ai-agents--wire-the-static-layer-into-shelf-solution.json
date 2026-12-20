@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--wire-the-static-layer-into-shelf-solution",
+  "book": "kinney",
+  "title": "Solution (الحل)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Wire the Static Layer Into Shelf: Solution",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--wire-the-static-layer-into-shelf-solution.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--wire-the-static-layer-into-shelf-solution-p01",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "أطول مختبر وأطول حل",
+      "title_en": "The longest lab and solution",
+      "items": [
+        "نسخة قابلة للنسخ",
+        "كل جزء بالترتيب",
+        "ومعه سبب وأمر تحقّق"
+      ],
+      "narration": "هذا أطول مختبر وأطول حل. مشروع Shelf الأولي الحالي أصغر عمدًا، فهذا الحل هو النسخة القابلة للنسخ من الطبقة الساكنة التي تضيفها أثناء المختبر. سنستعرض كل جزء بالترتيب، ونعرض الملف الذي يجب إنشاؤه أو توسيعه، ونشرح السبب، ونعطي الأوامر التي تثبت أنه يعمل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--wire-the-static-layer-into-shelf-solution-p02",
+      "kicker": "القواعد",
+      "kicker_en": "The rules",
+      "title": "كتلتان لا كتلة واحدة",
+      "title_en": "Two blocks, not one",
+      "items": [
+        "كتلة عالمية لكل الملفات",
+        "وكتلة محصورة في اختبارات الطرفين",
+        "والتداخل يحدّد الشكل بدقة"
+      ],
+      "narration": "في ملف إعداد الـ lint، بعد الكتل القياسية، توجد كتلتان من القواعد المخصّصة. الكتلة الأولى تُطبَّق عالميًّا على كل ملف في المشروع، وتستخدم مطابقة عقدة بقيمة محدّدة لتمسك بحالة تحميل ممنوعة، ومطابقة تعبير متداخل لتمسك بقراءة الهوية من جسم الطلب. والتداخل مقصود، ففحص اسم خاصية بسيط سيُفعَّل مع كل كائن يصادف أن لديه الحقل نفسه، أما التداخل فيقول تحديدًا هذا الشكل، وهو شكل القراءة من جسم طلب مُحلَّل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--wire-the-static-layer-into-shelf-solution-p03",
+      "kicker": "التضييق",
+      "kicker_en": "The narrowing",
+      "title": "لماذا تُحصر قواعد الاختبارات",
+      "title_en": "Why the test rules are scoped",
+      "items": [
+        "الانتظار المهلّي مبالغة في التطبيق",
+        "وفي الاختبار تقلّب ينتظر",
+        "والمحدّد الخام هشّ"
+      ],
+      "narration": "الكتلة الثانية محصورة في ملفات اختبارات الطرف إلى الطرف فقط. فحظر الانتظار المهلّي في شيفرة التطبيق سيكون مبالغة، فهناك استخدامات مشروعة لمؤقّتات في منطق التطبيق. لكن في ملفات الاختبار كل انتظار مهلّي تقلّب ينتظر أن يحدث، وكل محدّد خام بمحدّد صنف هو محدّد هشّ ينبغي أن يكون محددًا دلاليًّا بدلًا منه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--wire-the-static-layer-into-shelf-solution-p04",
+      "kicker": "التكرار",
+      "kicker_en": "The repetition",
+      "title": "القاعدة المحصورة تستبدل الكل",
+      "title_en": "A scoped rule replaces the whole rule",
+      "items": [
+        "فتظهر قاعدة الحالة في الكتلتين",
+        "والكتلة العالمية تحمي الأدوات",
+        "والمحصورة تحمي الاختبارات"
+      ],
+      "narration": "قاعدة الحالة الممنوعة تظهر في كلتا الكتلتين، وهذا متعمّد: الكتلة العالمية تلتقط معالجات المسارات أو شيفرة الأدوات المساعدة التي قد تستدعي حالة التحميل، والكتلة المحصورة تضمن ألا تحجب كتلة قواعد الاختبارات الكتلة العالمية عن غير قصد. والسبب في التكرار أن القاعدة المحصورة في هذا النظام تستبدل القاعدة بأكملها عندما يعيد إعداد محصور تعريفها، فعلى كتلة الاختبار أن تعيد تضمين الأنماط التي تريد الاحتفاظ بها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--wire-the-static-layer-into-shelf-solution-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر: اكتب سير عمل CI من الصفر",
+      "title_en": "Lab: Write the CI Workflow From Scratch",
+      "title_px": 60,
+      "byline": "القسم التالي · مختبر: اكتب سير عمل CI من الصفر",
+      "url": "/book/kinney/self-testing-ai-agents/lab-write-the-ci-workflow-from-scratch/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم ننتقل من الطبقة الساكنة إلى حلقة الملاذ الأخير: سير عمل التكامل المستمر.",
+      "reveal_at": "auto"
+    }
+  ]
+}
