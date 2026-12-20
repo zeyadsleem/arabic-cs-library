@@ -1,8 +1,6 @@
 spec	page	film_seconds	scenes	scenes_with_duration	declared_seconds	gap_seconds	tolerance_seconds
 pgexercises/basic--index.json	content/pgexercises/basic--index.md	255.00	1	1	15.17	-239.83	1.00
-dive-into-systems/c0-introduction--index.json	content/dive-into-systems/c0-introduction--index.md	250.00	4	4	49.50	-200.50	1.00
 effective-go/concurrency.json	content/effective-go/concurrency--index.md	406.00	8	8	209.68	-196.32	2.00
-use-the-index-luke/sql-anatomy--index.json	content/use-the-index-luke/sql-anatomy--index.md	222.00	5	5	59.80	-162.20	1.25
 effective-go/control-structures.json	content/effective-go/control-structures--index.md	62.00	8	8	217.24	+155.24	2.00
 backend-first-principles/real-time--fanout-and-reconnect.json	content/backend-first-principles/real-time--fanout-and-reconnect.md	45.00	8	8	190.00	+145.00	2.00
 backend-first-principles/graceful-shutdown--cleanup-and-timeouts.json	content/backend-first-principles/graceful-shutdown--cleanup-and-timeouts.md	51.00	8	8	190.00	+139.00	2.00

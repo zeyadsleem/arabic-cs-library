@@ -1,95 +1,148 @@
 {
   "id": "dive-into-systems/c0-introduction--index",
   "book": "dive-into-systems",
-  "title": "0. Introduction (0. مقدّمة)",
+  "chapter": null,
   "head_left": "Dive into Systems (الغوص في الأنظمة)",
-  "head_right": "Chapter 0 (الفصل صفر)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
-  },
-  "fps": 30,
-  "size": [
-    1920,
-    1080
-  ],
+  "head_right": "Chapter by chapter · Chapter 0 (فصلاً فصلاً · الفصل 0)",
   "poster": {
     "scene": 0,
-    "at": 3.0
+    "at": 3.5
   },
   "scenes": [
     {
-      "template": "section",
       "id": "dis-c0-introduction-p01",
-      "kicker": "الوعد",
-      "kicker_en": "The promise",
-      "title": "ما ستفهمه",
-      "title_en": "What you will understand",
-      "title_px": 92,
-      "item_px": 34,
-      "item_pad": 20,
+      "template": "section",
+      "kicker": "الفصل 0 · المدخل",
+      "kicker_en": "Chapter 0 · Introduction",
+      "title": "ما هو نظام الحاسوب؟",
+      "title_en": "What Is a Computer System?",
       "items": [
-        "كيف يُنفَّذ برنامجك",
-        "على الحاسوب",
-        "من الأعلى إلى الأسفل"
+        "نظام الحاسوب: عتاد وبرمجيات نظام معًا",
+        "من برنامج بلغة عالية المستوى إلى ثنائي",
+        "كيف يعمل النظام، وكيف تقيس كلفته"
       ],
-      "narration": "الكتاب رحلة عبر أنظمة الحاسوب: كيف يُنفَّذ برنامجك المكتوب بلغة عالية المستوى على الحاسوب، وكيف تصل تعليماته إلى الدوائر.",
-      "duration": 12.7
+      "duration": 26.25,
+      "narration": "نبدأ من السؤال الأول في هذا الكتاب: ما نظام الحاسوب؟ الكتاب يأخذك في رحلة عبر الأنظمة، من برنامج تكتبه بلغة عالية المستوى، نستخدم فيها C، إلى تعليمات ثنائية تنفّذها الدوائر. وفي كل خطوة نرى كيف يعمل النظام، وكيف نقيس كلفة ما نكتبه عليه."
     },
     {
-      "template": "section",
       "id": "dis-c0-introduction-p02",
-      "kicker": "الطريق",
-      "kicker_en": "The road",
-      "title": "أربع محطات",
-      "title_en": "Four stops",
-      "title_px": 92,
-      "item_px": 34,
-      "item_pad": 20,
-      "items": [
-        "من لغة C إلى الثنائي",
-        "ثم المعمارية والتجميع",
-        "ثم الذاكرة ونظام التشغيل"
-      ],
-      "narration": "ستتعلّم كيف تُترجم تعليمات البرنامج إلى ثنائي، وكيف تنفّذ الدوائر ذلك الترميز، وكيف يدير نظام التشغيل البرامج التي تعمل فوقه.",
-      "duration": 13.3
-    },
-    {
       "template": "section",
-      "id": "dis-c0-introduction-p03",
-      "kicker": "لماذا",
-      "kicker_en": "Why",
-      "title": "الفهم يغيّر الشيفرة",
-      "title_en": "Understanding changes the code",
-      "title_px": 92,
-      "item_px": 34,
-      "item_pad": 20,
+      "kicker": "المكوّنات",
+      "kicker_en": "The components",
+      "title": "المكوّنات الخمسة",
+      "title_en": "The five components",
       "items": [
-        "فهم النظام",
-        "يجعلك تكتب شيفرة",
-        "تستفيد من قدرته"
+        "منافذ الإدخال والإخراج تأخذ وتعرض",
+        "المعالج CPU ينفّذ التعليمات ويحسب",
+        "الذاكرة RAM تحفظ برامج قيد التشغيل",
+        "التخزين الثانوي يحفظ بعد انقطاع الطاقة",
+        "نظام التشغيل OS طبقة بين العتاد والبرامج"
       ],
-      "narration": "فهم ما هو نظام الحاسوب وكيف يشغّل برامجك يساعدك على تصميم شيفرة تعمل بكفاءة وتستفيد استفادة مثلى من قدرة النظام الأساسي.",
-      "duration": 14.0
+      "duration": 41.75,
+      "narration": "ويجمع نظام الحاسوب بين العتاد وبرمجيات النظام. وله خمسة مكوّنات: منافذ الإدخال والإخراج، تأخذ المعلومات من البيئة وتعرضها؛ والمعالج، ينفّذ التعليمات ويحسب البيانات وعناوين الذاكرة؛ والذاكرة RAM، تحفظ بيانات البرامج قيد التشغيل وتعليماتها، وتفقدها عند انقطاع الطاقة؛ والتخزين الثانوي، يحفظ البرامج والبيانات بعد إغلاق الجهاز؛ وأخيرًا نظام التشغيل، طبقة برمجية بين العتاد والبرامج، تنفّذ التجريدات وتدير الموارد."
     },
     {
-      "template": "closing",
+      "id": "dis-c0-introduction-p03",
+      "template": "section",
+      "kicker": "الشرطان",
+      "kicker_en": "The two conditions",
+      "title": "شرطان لكل نظام",
+      "title_en": "Two conditions",
+      "items": [
+        "عام الغرض، ليس لتطبيق بعينه",
+        "قابل لإعادة البرمجة دون تغيير العتاد",
+        "الحاسبة بلا نظام تشغيل ولا تخزين ثانوي",
+        "المتحكّم الدقيق يشغّل برنامجًا واحدًا فقط"
+      ],
+      "duration": 41.25,
+      "narration": "ويشترط الكتاب شرطين. أن يكون النظام عام الغرض، أي أن وظيفته ليست مصمّمة لتطبيق بعينه. وأن يكون قابلًا لإعادة البرمجة، أي أنه يشغّل برنامجًا مختلفًا دون تعديل العتاد ولا برمجيات النظام. وبهما تخرج آلات كثيرة من التعريف: الآلة الحاسبة فيها معالج وذاكرة ومنافذ، لكنها بلا نظام تشغيل وبلا تخزين ثانوي. والمتحكّم الدقيق يُدمج في الأجهزة ليقلع ويشغّل برنامجًا واحدًا حتى انقطاع الطاقة."
+    },
+    {
       "id": "dis-c0-introduction-p04",
+      "template": "section",
+      "kicker": "العتاد",
+      "kicker_en": "The hardware",
+      "title": "أشكال العتاد",
+      "title_en": "Hardware shapes",
+      "items": [
+        "المكتبي والمحمول: المكوّنات نفسها",
+        "أحادي اللوحة: الحاسوب على بطاقة واحدة",
+        "معالج SoC بذاكرة ومعالج مدمجين",
+        "الباقي الذي نظام حاسوب أيضًا"
+      ],
+      "duration": 35.75,
+      "narration": "ثم يعرض الكتاب أشكال العتاد. فالمكتبي والمحمول يحملان المكوّنات نفسها، لكن المحمول أصغر وأكثر إحكامًا، وبطاريته وشاحنه الخارجي يعوّضان مزوّد الطاقة. ويتجه التصميم إلى أجهزة أصغر: حاسوب أحادي اللوحة بحجم بطاقة ائتمان، فيه معالج نظام على شريحة، بذاكرة ومعالج مدمجين، يستهلك نحو خمسة واط. والتقنية نفسها في الهواتف الذكية، والهاتف نظام حاسوب أيضًا."
+    },
+    {
+      "id": "dis-c0-introduction-p05",
+      "template": "section",
+      "kicker": "الأنوية",
+      "kicker_en": "The cores",
+      "title": "معالجات متعددة الأنوية",
+      "title_en": "Multicore processors",
+      "items": [
+        "كل الأنظمة المذكورة متعددة الأنوية",
+        "تنفيذ برامج متعددة في الوقت نفسه",
+        "التنفيذ المتوازي parallel",
+        "البرمجة متعددة الأنوية في الفصل 14"
+      ],
+      "duration": 29.0,
+      "narration": "وكل هذه الأنظمة، من المكتبي إلى الهاتف، فيها معالجات متعددة الأنوية، أي أنها تنفّذ برامج متعددة في الوقت نفسه. ويسمّي الكتاب هذا التنفيذ المتزامن التنفيذ المتوازي. وأساسيات البرمجة متعددة الأنوية تأتي في الفصل الرابع عشر، حيث نتعلّم كيف نستغل الأنوية كلها لا واحدًا منها."
+    },
+    {
+      "id": "dis-c0-introduction-p06",
+      "template": "section",
+      "kicker": "ما ستتعلّمه",
+      "kicker_en": "What you will learn",
+      "title": "ما ستتعلّمُه في الكتاب",
+      "title_en": "What you will learn",
+      "reveal_at": 3,
+      "items": [
+        "كيف تُترجم تعليمات C إلى ثنائي",
+        "كيف ينفّذ المعالج تلك التعليمات",
+        "كيف يدير نظام التشغيل البرامج",
+        "كيف تُقيَّم التكاليف النظامية للشيفرة"
+      ],
+      "duration": 37.75,
+      "narration": "وبحلول نهاية الكتاب ستعرف كيف يشغّل الحاسوب برنامجك. كيف ترمَّز بياناته إلى ثنائي، وكيف يترجم المصرّف شيفرة C إلى لغة تجميع وشيفرة آلة، وكيف ينفّذ المعالج تلك التعليمات، من البوابات المنطقية إلى الدوائر التي تخزّن القيم وتتحكم في التنفيذ. وكيف يدير نظام التشغيل البرامج وموارد النظام. وكيف تقيّم التكاليف النظامية لأداء برنامجك وتصمّمه ليعمل بكفاءة."
+    },
+    {
+      "id": "dis-c0-introduction-p07",
+      "template": "section",
+      "kicker": "الخلاصة",
+      "kicker_en": "In summary",
+      "title": "النظام في جملة",
+      "title_en": "The system in one line",
+      "items": [
+        "عتاد وبرمجيات نظام، لا عتاد وحده",
+        "عام الغرض، قابل لإعادة البرمجة",
+        "من الشيفرة إلى الثنائي إلى الدائرة"
+      ],
+      "duration": 28.0,
+      "narration": "نخلص إلى جملة واحدة: نظام الحاسوب عتاد وبرمجيات نظام معًا، عام الغرض وقابل لإعادة البرمجة. وكل ما بعد هذا الفصل تفصيل لها: كيف تتحوّل شيفرة C إلى ثنائي، وكيف ينفّذه المعالج، وكيف يديره نظام التشغيل، وكيف نقيس كلفته."
+    },
+    {
+      "id": "dis-c0-introduction-p08",
+      "template": "closing",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
-      "title": "بلغة C، بلغة C، بلغة C الجميلة",
+      "title": "بلغة C، بلغة C الجميلة",
       "title_en": "By the C, the Beautiful C",
-      "title_px": 88,
-      "byline": "الفصل الأول · بلغة C، بلغة C، بلغة C الجميلة",
-      "url": "/book/dive-into-systems/c1-intro/index",
-      "note": "Dive into Systems — Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
-      "narration": "بهذا ينتهي هذا الفصل. الفصل التالي عن بلغة C، بلغة C، بلغة C الجميلة.",
-      "duration": 9.5
+      "title_px": 104,
+      "byline": "الفصل الأول · بلغة C، بلغة C الجميلة",
+      "url": "/book/dive-into-systems/c1-intro/index/",
+      "note": "Suzanne J. Matthews, Tia Newhall and Kevin C. Webb (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "duration": 11.2,
+      "narration": ""
     }
   ],
   "provenance": {
     "page": "content/dive-into-systems/c0-introduction--index.md",
-    "narration_source": "Written for this lesson from that page's own Arabic text."
+    "reconstructed_from": "https://archive.org/download/arabic-cs-library-videos/dive-into-systems--c0-introduction--index.mp4",
+    "film_sha256": "75d30efa275da578e3d683b86857c101585b186ad820db6d58e807f0782d8993",
+    "narration_source": "Transcribed from the delivered caption track static/media/dive-into-systems/c0-introduction.ar.vtt",
+    "reconstruction": "Reconstructed on 2026-12-20 from the served film, which was published with no spec in the tree. Scene boundaries measured from the clip's own card changes at 26.25 / 68 / 109.25 / 145 / 174 / 211.75 / 239.75 s; every card string read off a frame of the scene it belongs to; narration taken cue by cue from the delivered caption track. It records what shipped, not what was intended, and cannot overrule the film it came from.",
+    "geometry_unverified": "The closing card is structurally the film's - the byline carries the title, so the Latin line sits above a promoted Arabic byline - but its geometry is not verified and is left open rather than tuned: check_spec_against_film puts block 2 five pixels down and block 3 seventeen across and twelve up from the film's, and title_px at 88, 96, 104, 112 and 120 does not clear it, so the difference is not the headline size. The card's words are right; what remains is a box width or an alignment, most likely a template variant this spec does not select."
   },
   "version": 1
 }

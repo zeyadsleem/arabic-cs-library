@@ -1,113 +1,161 @@
 {
   "id": "use-the-index-luke/sql-anatomy--index",
   "book": "use-the-index-luke",
-  "title": "Anatomy of an SQL Index (تشريح فهرس SQL)",
+  "chapter": null,
   "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
-  "head_right": "Anatomy of an SQL Index (تشريح فهرس SQL)",
-  "voice": {
-    "name": "Achird",
-    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
-  },
-  "fps": 30,
-  "size": [
-    1920,
-    1080
-  ],
+  "head_right": "Chapter 1 · Anatomy of an Index (الفصل الأول: تشريح الفهرس)",
   "poster": {
     "scene": 0,
-    "at": 3.0
+    "at": 3.5
   },
   "scenes": [
     {
+      "id": "utl-sql-anatomy-p01",
       "template": "section",
-      "id": "uitl-sql-anatomy--index-p01",
-      "kicker": "الفكرة",
-      "kicker_en": "The idea",
-      "title": "بنية مستقلة تشير إلى الجدول",
-      "title_en": "A separate structure pointing at the table",
-      "title_px": 84,
-      "item_px": 34,
-      "item_pad": 20,
+      "kicker": "القسم 1 · الفصل الأول",
+      "kicker_en": "Section 1 · Chapter 1",
+      "title": "الفهرس يجعل الاستعلام سريعًا",
+      "title_en": "An index makes the query fast",
       "items": [
-        "تُبنى بأمر إنشاء فهرس",
-        "وتحتل مساحة قرص خاصة",
-        "وتحفظ نسخة من بيانات الجدول"
+        "جملة تصف أهم جانب في الفهرس",
+        "لكنها لا تكفي لفهم الأداء",
+        "الفصل يصف البنية وصفًا سطحيًا"
       ],
-      "narration": "الفهرس بنية مستقلة في قاعدة البيانات تُبنى بأمر إنشاء فهرس، وتحتل مساحة قرص خاصة بها، وتحتفظ بنسخة من بيانات الجدول المفهرس.",
-      "duration": 14.0
+      "duration": 25.5,
+      "narration": "«الفهرس يجعل الاستعلام سريعًا»: هذه أبسط جملة قيلت في تعريف الفهرس، وهي تصف أهم جانب فيه وصفًا جيدًا. لكنها لا تكفي. هذا الفصل يصف بنية الفهرس بأسلوب أقل سطحية، دون أن يتعمق في التفاصيل، بقدر يكفي لفهم بقية الكتاب."
     },
     {
+      "id": "utl-sql-anatomy-p02",
       "template": "section",
-      "id": "uitl-sql-anatomy--index-p02",
-      "kicker": "التكرار",
-      "kicker_en": "Duplication",
-      "title": "تكرار محض لا يغيّر البيانات",
-      "title_en": "Pure duplication",
-      "title_px": 84,
-      "item_px": 34,
-      "item_pad": 20,
+      "kicker": "بنية مستقلة",
+      "kicker_en": "A structure of its own",
+      "title": "الفهرس تكرار محض",
+      "title_en": "An index is pure redundancy",
       "items": [
-        "الفهرسة لا تعدّل الجدول",
-        "بل تنشئ بنية جديدة",
-        "تشير إلى الصفوف فيه"
+        "يحتاج مساحة قرص خاصة به",
+        "يحتفظ بنسخة من بيانات الجدول المفهرس",
+        "لا يغيّر بيانات الجدول، بل يشير إليها"
       ],
-      "narration": "الفهرسة ليست عملية تغيّر بيانات الجدول، بل عملية تنشئ بنية بيانات جديدة تشير إلى الجدول، فهي تكرار محض.",
-      "duration": 12.1
+      "code": "create index\n  on employees (last_name)",
+      "code_caption": "الفهرس يُبنى بجملة مستقلة عن الجدول",
+      "duration": 26.0,
+      "narration": "الفهرس بنية مستقلة في قاعدة البيانات، تُبنى بجملة create index. يحتاج مساحة قرص خاصة به، ويحتفظ بنسخة من بيانات الجدول المفهرس. أي أنه تكرار محض: الفهرسة لا تغيّر بيانات الجدول، بل تنشئ بنية بيانات جديدة تشير إليه."
     },
     {
+      "id": "utl-sql-anatomy-p03",
       "template": "section",
-      "id": "uitl-sql-anatomy--index-p03",
-      "kicker": "التشبيه",
-      "kicker_en": "The analogy",
-      "title": "فهرس نهاية الكتاب",
-      "title_en": "The book index",
-      "title_px": 84,
-      "item_px": 34,
-      "item_pad": 20,
+      "kicker": "فهرس نهاية الكتاب",
+      "kicker_en": "Like a book's index",
+      "title": "مساحة خاصة وإشارة إلى الأصل",
+      "title_en": "Its own space, pointing at the data",
       "items": [
         "يشغل مساحته الخاصة",
-        "ويكرّر ما في الكتاب",
-        "ويدلّ على الموضع لا على المحتوى"
+        "شديد التكرار",
+        "يشير إلى المعلومات المخزنة في مكان آخر"
       ],
-      "narration": "فهرس قاعدة البيانات شبيه بفهرس نهاية الكتاب: يشغل مساحته الخاصة، ويكرّر ما في الكتاب، ويدلّ على الموضع بدل أن يحمل المحتوى.",
-      "duration": 14.0
+      "duration": 24.25,
+      "narration": "ولهذا يشبه فهرس قاعدة البيانات فهرس نهاية الكتاب: يشغل مساحته الخاصة، وهو شديد التكرار، ويشير إلى المعلومات الفعلية المخزنة في مكان آخر. ولاحظ أن إنشاء الفهرس لا يمسّ الجدول نفسه، بل يضيف طريقًا جديدًا للوصول إليه."
     },
     {
+      "id": "utl-sql-anatomy-p04",
       "template": "section",
-      "id": "uitl-sql-anatomy--index-p04",
-      "kicker": "المصطلح",
-      "kicker_en": "Naming",
-      "title": "فهرس عنقودي وجدول منظّم",
-      "title_en": "Clustered and index-organized",
-      "title_px": 84,
-      "item_px": 34,
-      "item_pad": 20,
+      "kicker": "نظرة أوسع للمعنى",
+      "kicker_en": "A wider meaning",
+      "title": "الفهرس العنقودية",
+      "title_en": "Clustered indexes",
       "items": [
-        "قواعد البيانات تختلف في التسمية",
-        "فبعضها يسمّي الجدول فهرسًا",
-        "والمعنى واحد تقريبًا"
+        "الجدول نفسه هو بنية الفهرس",
+        "تسمّيه بعض القواعد فهرسًا عنقوديًا",
+        "وفي أخرى: جدولًا منظّمًا بالفهرس"
       ],
-      "narration": "تختلف قواعد البيانات في التسمية: بعضها يسمّي الجدول الذي هو بنية الفهرس فهرسًا عنقوديًا، وأخرى تسمّيه جدولًا منظّمًا بالفهرس.",
-      "duration": 12.7
+      "code": "SQL Server, MySQL/InnoDB:  clustered index\nOracle:                   index-organized table",
+      "code_caption": "الاسم يختلف بين القواعد، والمعنى واحد",
+      "duration": 22.0,
+      "narration": "وقواعد البيانات لا تتفق كلها على معنى الفهرس. فبعضها يسمّي الجدول الذي يتكوّن من بنية الفهرس وحدها فهرسًا عنقوديًّا، وفي Oracle يُسمّى جدولًا منظَّمًا بالفهرس. والفصل الخامس يعود إلى هذه الجداول بمزيد من التفصيل."
     },
     {
+      "id": "utl-sql-anatomy-p05",
+      "template": "section",
+      "kicker": "دليل الهاتف",
+      "kicker_en": "The telephone directory",
+      "title": "الترتيب هو كل شيء",
+      "title_en": "Order is what makes search fast",
+      "items": [
+        "المدخلات مرتبة ترتيبًا محددًا جيدًا",
+        "الترتيب يحدد موضع كل مدخل",
+        "البحث في مجموعة مرتبة سريع وسهل"
+      ],
+      "duration": 24.25,
+      "narration": "والبحث في الفهرس شبيه بالبحث في دليل هاتف مطبوع. الفكرة الأساسية أن جميع المدخلات مرتبة ترتيبًا محددًا جيدًا، والترتيب نفسه هو ما يحدد موضع كل مدخل. ولهذا يكون العثور على البيانات في مجموعة مرتبة سريعًا وسهلًا."
+    },
+    {
+      "id": "utl-sql-anatomy-p06",
+      "template": "section",
+      "kicker": "لكن الفهرس يتغيّر",
+      "kicker_en": "An index never stands still",
+      "title": "لا وقت لطبعة تالية",
+      "title_en": "No time for the next printing",
+      "items": [
+        "الدليل المطبوع يؤجّل التحديثات إلى الطبعة التالية",
+        "قاعدة البيانات تعالج insert و delete و update فورًا",
+        "وتحفظ الترتيب دون نقل كميات كبيرة من البيانات"
+      ],
+      "duration": 34.0,
+      "narration": "لكن فهرس قاعدة البيانات أعقد من الدليل المطبوع، لأنه يخضع لتغيّر مستمر. تحديث الدليل عند كل تغيير مستحيل، لأنه لا توجد مساحة بين المدخلات القائمة، فيؤجّل ذلك إلى الطبعة التالية. أما قاعدة البيانات فلا تنتظر: عليها أن تعالج insert و delete و update فورًا، وتحفظ الترتيب دون نقل كميات كبيرة من البيانات."
+    },
+    {
+      "id": "utl-sql-anatomy-p07",
+      "template": "section",
+      "kicker": "البنيان",
+      "kicker_en": "Two structures, one index",
+      "title": "قائمة مترابطة وشجرة بحث",
+      "title_en": "A doubly linked list and a search tree",
+      "items": [
+        "القائمة المزدوجة تحفظ ترتيب المدخلات",
+        "الشجرة المتوازنة تجعل الوصول سريعًا",
+        "منهما تُفسَّر معظم خصائص الأداء"
+      ],
+      "duration": 24.75,
+      "narration": "لذلك تجمع قاعدة البيانات بين بنيتين: قائمة مترابطة مزدوجة، وشجرة بحث متوازنة. القائمة تحفظ ترتيب المدخلات، والشجرة تجعل الوصول إليها سريعًا. وهاتان البنيتان تفسّران معظم خصائص أداء قاعدة البيانات، وسنفصّلهما في الصفحتين التاليتين."
+    },
+    {
+      "id": "utl-sql-anatomy-p08",
+      "template": "section",
+      "kicker": "ما نخرج به",
+      "kicker_en": "What to keep",
+      "title": "ثلاث نقاط",
+      "title_en": "Three things to remember",
+      "items": [
+        "الفهرس تكرار مقصود، لا تعديل للبيانات",
+        "الترتيب هو ما يجعل البحث سريعًا",
+        "التغيّر الفوري هو ما يجعله معقّدًا"
+      ],
+      "note": "التالي: العقد الورقية، ثم شجرة البحث، ثم الفهارس البطيئة.",
+      "duration": 24.75,
+      "narration": "ما نخرج به من هذا الفصل ثلاث نقاط: الفهرس تكرار مقصود، لا تعديل لبيانات الجدول؛ والترتيب هو ما يجعل البحث سريعًا؛ والتغيّر الفوري هو ما يجعله معقّدًا. وفي الصفحة التالية نبدأ بالعقد الورقية، وهي القائمة المترابطة المزدوجة."
+    },
+    {
+      "id": "utl-sql-anatomy-p09",
       "template": "closing",
-      "id": "uitl-sql-anatomy--index-p05",
       "eyebrow": "التالي",
       "eyebrow_en": "Next",
       "title": "العقد الورقية للفهرس",
       "title_en": "The Index Leaf Nodes",
-      "title_px": 72,
-      "byline": "الفيديو الثالث · العقد الورقية للفهرس",
+      "title_px": 104,
+      "byline": "التشريح · العقد الورقية",
       "url": "/book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/",
       "note": "Use The Index, Luke — use-the-index-luke.com (كل الحقوق محفوظة — Markus Winand)",
-      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن العقد الورقية للفهرس.",
-      "duration": 7.0
+      "duration": 16.95,
+      "narration": ""
     }
   ],
   "provenance": {
     "page": "content/use-the-index-luke/sql-anatomy--index.md",
-    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+    "reconstructed_from": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-anatomy--index.mp4",
+    "film_sha256": "270a53a49d768091d2378c88aad43a6333c016f5290f3dd32caa24ff12273ff7",
+    "narration_source": "Transcribed from the delivered caption track static/media/use-the-index-luke/sql-anatomy.ar.vtt",
+    "reconstruction": "Reconstructed on 2026-12-20 from the served film, which was published with no spec in the tree. Scene boundaries measured from the clip's own card changes at 25.5 / 51.5 / 75.75 / 97.75 / 122 / 156 / 180.75 / 205.5 s; every card string read off a frame of the scene it belongs to; narration taken cue by cue from the delivered caption track. It records what shipped, not what was intended, and cannot overrule the film it came from.",
+    "geometry_unverified": "The closing card carries the film's words but its geometry is not verified: check_spec_against_film puts block 2 6.5px up and block 3 18px across and 4px up from the film's. The same class of mismatch shows on effective-go's and dive-into-systems' closing cards, so it is the closing template against these films rather than anything in this spec."
   },
   "version": 1
 }

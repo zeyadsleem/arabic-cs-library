@@ -2503,6 +2503,13 @@
     "text": "ومن غير المرجح أن يكون رياضيًا عبقريًا ك"
    }
   ],
+  "/book/mathematics-for-cs/ch02-well-ordering/sec-well-ordering-proofs/": [
+   {
+    "scene": "mathematics-for-cs-ch02-well-ordering--sec-well-ordering-proofs-p07",
+    "rule": "narration_waw",
+    "text": "وهنا يظهر الفرق بين الأعداد الصحيحة والج"
+   }
+  ],
   "/book/mathematics-for-cs/ch04-math-data-types/sec-sets/": [
    {
     "scene": "mcs-4-1-p06",
@@ -4757,7 +4764,7 @@
   "introtcs": 2,
   "kinney": 50,
   "learn-ocaml": 1,
-  "mathematics-for-cs": 58,
+  "mathematics-for-cs": 59,
   "mckinsey-ar": 1,
   "missing-semester": 7,
   "mit-6100l": 64,
@@ -4779,7 +4786,7 @@
   "xv6": 6
  },
  "counts_by_rule": {
-  "narration_waw": 764,
+  "narration_waw": 765,
   "digit_colon": 16,
   "item_waw_latin": 48
  }
