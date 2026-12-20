@@ -1785,6 +1785,16 @@
       "sha256": "124a5bdd44c4045feba82c963433f581a40e6ad01af1ecb5496c1a2ea3e0ec52",
       "added": "2026-12-19"
     },
+    "/book/hello-algo/chapter_preface/index/": {
+      "label": "الفصل 0 · المقدمة",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_preface--index.mp4",
+      "poster": "/media/hello-algo/chapter_preface--index-poster.jpg",
+      "captions": "/media/hello-algo/chapter_preface--index.ar.vtt",
+      "duration": "1:20",
+      "bytes": 1836321,
+      "sha256": "6637494cd6bf8f212bfac624ca992dd9d3fd2409515395d33f0bfea8f6ff06b2",
+      "added": "2026-12-20"
+    },
     "/book/hello-algo/chapter_preface/about_the_book/": {
       "label": "الفيديو الثاني · عن هذا الكتاب",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/chapter_preface--about_the_book-v3.mp4",
@@ -1804,6 +1814,16 @@
       "bytes": 3379564,
       "sha256": "38c577caecd862fdf33459d211427dae0821bd860d6caca921991d4293be26c6",
       "added": "2026-12-19"
+    },
+    "/book/hello-algo/chapter_preface/summary/": {
+      "label": "الفصل 0 · الملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_preface--summary.mp4",
+      "poster": "/media/hello-algo/chapter_preface--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_preface--summary.ar.vtt",
+      "duration": "1:29",
+      "bytes": 2084289,
+      "sha256": "558b2b72954ac57203961df9b4f35e2e86698f6e7be09967a5d22c6cabd20aa9",
+      "added": "2026-12-20"
     },
     "/book/hello-algo/chapter_searching/binary_search/": {
       "label": "الفصل العاشر · البحث الثنائي",
@@ -6399,6 +6419,16 @@
       "sha256": "7e0768f47549721da7082b6c1e0a008a9442b5c614be1db6c113fc192ab86480",
       "added": "2026-12-20"
     },
+    "/book/hello-algo/chapter_hashing/summary/": {
+      "label": "الفصل السادس · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_hashing--summary.mp4",
+      "poster": "/media/hello-algo/chapter_hashing--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_hashing--summary.ar.vtt",
+      "duration": "2:33",
+      "bytes": 3331380,
+      "sha256": "acd4e7b787f7b3149fe92f3dec5e72ba43cb8f46b258683e80828d7847035f52",
+      "added": "2026-12-20"
+    },
     "/book/hello-algo/chapter_tree/index/": {
       "label": "الفصل السابع · الشجرة",
       "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_tree--index.mp4",
@@ -6417,6 +6447,16 @@
       "duration": "2:41",
       "bytes": 3504431,
       "sha256": "afff02abeacc65fb4e3bd1f7bfe84ac8d50c178d4a49a4f04c65294236ffb9bb",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_tree/binary_tree_traversal/": {
+      "label": "الفصل السابع · اجتياز الشجرة الثنائية",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_tree--binary_tree_traversal.mp4",
+      "poster": "/media/hello-algo/chapter_tree--binary_tree_traversal-poster.jpg",
+      "captions": "/media/hello-algo/chapter_tree--binary_tree_traversal.ar.vtt",
+      "duration": "2:06",
+      "bytes": 2700218,
+      "sha256": "5a09fe1550bcf4a323fd44d076f5cb951e60bf640e896226895487739796a0dd",
       "added": "2026-12-20"
     },
     "/book/hello-algo/chapter_backtracking/index/": {
@@ -6487,6 +6527,16 @@
       "duration": "2:22",
       "bytes": 3059076,
       "sha256": "14bc8f2c06bd344394142007774a9a34d3ab52a833ffe84af57554adc1a3dade",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_divide_and_conquer/divide_and_conquer/": {
+      "label": "الفصل الثاني عشر · خوارزميات التقسيم والتغلب",
+      "src": "https://archive.org/download/arabic-cs-library-videos/hello-algo--chapter_divide_and_conquer--divide_and_conquer.mp4",
+      "poster": "/media/hello-algo/chapter_divide_and_conquer--divide_and_conquer-poster.jpg",
+      "captions": "/media/hello-algo/chapter_divide_and_conquer--divide_and_conquer.ar.vtt",
+      "duration": "2:49",
+      "bytes": 3723621,
+      "sha256": "426cceac267acc4b5ac53d5e01ed96ec37d32c822fd8ea67c6243e196b9236f9",
       "added": "2026-12-20"
     },
     "/book/hello-algo/chapter_divide_and_conquer/binary_search_recur/": {
