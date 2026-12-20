@@ -6949,6 +6949,26 @@
       "bytes": 2877057,
       "sha256": "abf245a73676dc5387041959ea5a3eace0113bdfaa24a60af6676462f73c0b51",
       "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/connecting-a-remote-node/": {
+      "label": "الفيديو التاسع والأربعون · الاتصال بـ OpenClaw البعيد بوصفه عقدة مقترنة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--connecting-a-remote-node.mp4",
+      "poster": "/media/kinney/openclaw--connecting-a-remote-node-poster.jpg",
+      "captions": "/media/kinney/openclaw--connecting-a-remote-node.ar.vtt",
+      "duration": "1:45",
+      "bytes": 2484695,
+      "sha256": "1aff9e54003bc63fe37791b0343e3636547a70095a3a53d5242cfa1ee10d5f6d",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/openclaw/syncing-cookies-to-a-remote-gateway/": {
+      "label": "الفيديو الخمسون · مزامنة كوكيز متصفحك مع Gateway بعيد",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--openclaw--syncing-cookies-to-a-remote-gateway.mp4",
+      "poster": "/media/kinney/openclaw--syncing-cookies-to-a-remote-gateway-poster.jpg",
+      "captions": "/media/kinney/openclaw--syncing-cookies-to-a-remote-gateway.ar.vtt",
+      "duration": "1:50",
+      "bytes": 2483722,
+      "sha256": "95549a7735f598a05e78cb24f5b0b40abcdee06636af2353b01e8676063ca11d",
+      "added": "2026-12-20"
     }
   }
 }
