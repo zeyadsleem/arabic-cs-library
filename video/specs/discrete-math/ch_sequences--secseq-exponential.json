@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_sequences--secseq-exponential",
+ "book": "discrete-math",
+ "title": "Exponential Sequences (المتتاليات الأسية)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 4 (الفصل الرابع · المتتاليات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_sequences--secseq-exponential.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_sequences--secseq-exponential-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "المتتاليات الأسية",
+   "title_en": "Exponential Sequences",
+   "title_px": 104,
+   "byline": "الفصل الرابع · القسم 4.4 · أوسكار ليفن",
+   "lede": "العلاقات التعاودية والجذور المميزة: كيف تُحلّ متتالية أسية بصيغة مغلقة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "أهداف"
+    },
+    {
+     "value": "4.4",
+     "label": "القسم"
+    },
+    {
+     "value": "1",
+     "label": "تقنية"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 24.6,
+   "narration": "القسم الرابع: المتتاليات الأسية. تُكشف من شكل علاقتها التعاودية، وتُحلّ بتقنية الجذور المميزة: افترض حلًّا من شكل قوّة، فيتحوّل التعاود إلى معادلة جذورها تعطي الحلّ. والشرط أن تكون العلاقة خطّية بمعاملات ثابتة."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-exponential-p02",
+   "kicker": "السؤال",
+   "title": "كيف تكبر الأسية",
+   "title_en": "How exponentials grow",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل حدّ مضروب في ثابت",
+    "فالصيغة قوّة",
+    "والنمو يتجاوز كل متعدّد حدود"
+   ],
+   "narration": "المتتالية الأسية تُبنى بضرب الحدّ في ثابت، فصيغتها المغلقة قوّة. وهذا يجعلها تتجاوز أي متعدّد حدود عند الأعداد الكبيرة، مهما كان معامله. فالفرق بين أسّي وتربيعي ليس فرقًا في السرعة بل في الصنف. ولهذا يهمّ تمييزها في تحليل الخوارزميات.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-exponential-p03",
+   "kicker": "الكشف",
+   "title": "من العلاقة التعاودية",
+   "title_en": "From the recurrence",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "انظر إلى شكل العلاقة",
+    "فإن كان ضربًا فأسية",
+    "وإن كان جمعًا فغير ذلك"
+   ],
+   "narration": "الهدف الأول أن تحدّد ما إذا كانت متتالية أسية بناءً على علاقتها التعاودية. والعلامة أن الحدّ يُعبَّر عنه بمضاعف ثابت للحدّ السابق، أو بتركيب خطّي لعدّة حدود سابقة. فالشكل هو الدليل. فمن عرف الشكل عرف النوع قبل أن يحسب حدًّا واحدًا.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-exponential-p04",
+   "kicker": "الجذور",
+   "title": "تقنية الجذور المميزة",
+   "title_en": "Characteristic roots",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "افترض حلًّا من شكل قوّة",
+    "فيتحول التعاود إلى معادلة",
+    "فجذورها تعطي الحلّ"
+   ],
+   "narration": "تقنية الجذور المميزة تبدأ بافتراض حلّ من شكل قوّة، فيتحوّل التعاود إلى معادلة في الأساس. فجذور هذه المعادلة تعطي الحلّ العام، والحدود الأولى تحدّد الثوابت. فالطريقة ميكانيكية إذا كان التعاود خطّيًّا بمعاملات ثابتة.",
+   "reveal_at": "auto",
+   "duration": 25.4
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-exponential-p05",
+   "kicker": "التطبيق",
+   "title": "متى تنطبق",
+   "title_en": "When it applies",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "للعلاقات الخطّية بمعاملات ثابتة",
+    "وإلا فالطريقة لا تصلح",
+    "فاعرف الشرط"
+   ],
+   "narration": "الهدف الثاني أن تطبّق التقنية على العلاقات التعاودية المناسبة. والشرط أن تكون العلاقة خطّية بمعاملات ثابتة. فإن كان فيها حدّ ثابت مضاف أو معاملات متغيّرة فالطريقة وحدها لا تكفي. فمن طبّقها بلا شرطها حصل على صيغة لا تصدق على الحدود.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-exponential-p06",
+   "kicker": "الحدّ",
+   "title": "حدود الطريقة",
+   "title_en": "Limits",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الحلّ العام قد يحتاج حالة خاصة",
+    "والتعاودات غير الخطّية تُعالج غيرها",
+    "فاعرف حدود أداتك"
+   ],
+   "narration": "الطريقة تعطي الحلّ العام للعلاقات المتجانسة، وللحالات غير المتجانسة تُضاف حلول خاصة. والتعاودات غير الخطّية تحتاج طرائق أخرى. فالأداة قوية في نطاقها لا في كل شيء. والاعتراف بحدودها جزء من استعمالها الصحيح.",
+   "reveal_at": "auto",
+   "duration": 24.6
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_sequences--secseq-exponential-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قوّة أساس",
+   "title_en": "A power base",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الشكل يكشف النوع",
+    "والجذور تعطي الصيغة",
+    "والشرط خطّي وثابت"
+   ],
+   "narration": "الخلاصة: المتتالية الأسية تُبنى بضرب في ثابت، وتُحلّ بتقنية الجذور المميزة إذا كانت علاقتها خطّية بمعاملات ثابتة. وجذور المعادلة تعطي الحلّ العام، والحدود الأولى تحدّد الثوابت. فاعرف الشرط قبل التطبيق.",
+   "reveal_at": "auto",
+   "duration": 23.1
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_sequences--secseq-exponential-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البرهان بالاستدلال",
+   "title_en": "Proof by Induction",
+   "title_px": 92,
+   "byline": "القسم التالي · البرهان بالاستدلال",
+   "url": "/book/discrete-math/ch_sequences/secseq-induction/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي البرهان بالاستدلال.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

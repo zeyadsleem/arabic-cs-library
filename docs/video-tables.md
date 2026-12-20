@@ -69,3 +69,23 @@ Fix the tree or fix the row, in one commit, and say which. Do not move the row t
 the tree without saying so: `patterns-dev` saying 1 closing card while the tree has 11
 means the row was written before a batch landed, and the next person needs to know that
 rather than see a number that happens to be right today.
+
+## Two flags that look alike and are not
+
+`--write-baseline` rewrites a whole list from the tree. `--prune` drops only the rows
+that have gone stale and leaves every other line byte-identical. Reach for `--prune`.
+
+The difference is not tidiness. On 20 December `check_rows_have_specs.py --write-baseline`
+took 33 lines out of `video/rows-without-specs.tsv` and put 3 in, because it rebuilds the
+file from the tree and the file's own comments are not in the tree; the six rows that
+were actually stale needed 6 lines out and nothing else. A flag that rewrites the file is
+a reset button, not a maintenance tool, and it loses the record of why a row was there.
+
+Prune flags, and the step a batch landing runs:
+
+    python3 scripts/video/check_rows_have_specs.py --prune
+    python3 scripts/video/check_spec.py --no-heads --bylines --duration-baseline \
+        --closings --prune-closing-backlog video/specs
+
+Both drop exactly the rows the run named stale, and both print the count they dropped, so
+a run that prunes nothing says so rather than passing quietly.

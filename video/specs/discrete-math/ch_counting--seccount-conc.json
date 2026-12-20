@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_counting--seccount-conc",
+ "book": "discrete-math",
+ "title": "Chapter Summary (خلاصة الفصل)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 3 (الفصل الثالث · العدّ)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_counting--seccount-conc.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_counting--seccount-conc-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "خلاصة الفصل",
+   "title_en": "Chapter Summary",
+   "title_px": 104,
+   "byline": "الفصل الثالث · القسم 3.9 · أوسكار ليفن",
+   "lede": "ما يبقى من فصل العدّ: مسألة واحدة تُلبس صورًا كثيرة، والتقنية تُختار من شكل السؤال.",
+   "stats": [
+    {
+     "value": "8",
+     "label": "أقسام"
+    },
+    {
+     "value": "3",
+     "label": "فصل"
+    },
+    {
+     "value": "1",
+     "label": "سؤال جامع"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 28.5,
+   "narration": "نختم فصل العدّ بخلاصته: تمرين واحد بستّ قطع بسكويت تُلبس صورًا كثيرة، وخريطة اختيار تُقرأ من السؤال: هل يهمّ الترتيب، وهل تتكرّر العناصر، وهل ثمّة حدود. والأدوات متتابعة من مبدأ الجمع إلى الاحتواء والاستبعاد، وكل صيغة تُبرَّر."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccount-conc-p02",
+   "kicker": "التمرين",
+   "title": "بسكويت حيوانات",
+   "title_en": "Animal biscuits",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "ستّ قطع",
+    "وأسئلة كثيرة",
+    "كلها عن الترتيب والتوزيع"
+   ],
+   "narration": "خلاصة الفصل تبدأ بتمرين واحد بستّ قطع بسكويت على هيئة حيوانات، ثم أسئلة متتابعة: كم موكبًا تصطفّه، وكم إن ظهرت أبجديًّا، وكم طريقة لإعطاء ستة أطفال قطعةً لكلٍّ منهم. فالسؤال واحد والصور كثيرة. والفرق بينها كله في كلمتين: هل يهمّ الترتيب، وهل تتكرّر القطع.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccount-conc-p03",
+   "kicker": "الخريطة",
+   "title": "خريطة الاختيار",
+   "title_en": "A map of choices",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "أيهمّ الترتيب؟",
+    "أتتكرّر العناصر؟",
+    "فالتقنية تُقرأ من الجواب"
+   ],
+   "narration": "من أسئلة الخلاصة تُستخرج خريطة: إن كان الترتيب يهمّ فتبديل، وإن لم يهمّ فتوفيق، وإن كانت العناصر تتكرّر فمجموعة متعدّدة بالعصي والحصى، وإن كان لكل خانة حدّ فمبدأ الاحتواء والاستبعاد. فالتقنية تُقرأ من شكل السؤال لا من ذاكرتك. وهذه الخريطة هي أهمّ ما تحمله من الفصل.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccount-conc-p04",
+   "kicker": "الأدوات",
+   "title": "الأدوات كلها",
+   "title_en": "All the tools",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مبدأ الجمع والضرب",
+    "والتباديل والتوافيق",
+    "والعصي والحصى والاحتواء"
+   ],
+   "narration": "الفصل أعطى أدوات متتابعة: مبدأ الجمع ومبدأ الضرب، ثم التباديل والتوافيق، ثم دمج النتائج والنتائج غير المتباعدة، ثم العصي والحصى والبراهين التركيبية، ثم الاحتواء والاستبعاد المتقدّم. وكل أداة تحلّ ما يعجز عنه ما قبلها. فمن رتّبها في ذهنه عرف من أين يبدأ في أي مسألة.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccount-conc-p05",
+   "kicker": "البرهان",
+   "title": "لا تنسَ البرهان",
+   "title_en": "Do not drop the proof",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "العدّ برهان لا حساب",
+    "فبيّن لماذا تصحّ الصيغة",
+    "والبرهان التركيبي أداة"
+   ],
+   "narration": "ما يميّز الفصل أن العدّ فيه برهان: كل صيغة تُبرَّر، إمّا بمبدأ الضرب أو بعدّ الشيء نفسه بطريقتين. فمن استعمل صيغة بلا برهان لم يعرف متى تنطبق. والبراهين التركيبية تعطي معنى للمتطابقات التي تبدو غريبة بالرموز. فاحتفظ بالبرهان مع الصيغة.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccount-conc-p06",
+   "kicker": "الخطأ",
+   "title": "أشيع خطأ",
+   "title_en": "The common error",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الجمع مع التداخل",
+    "أو الضرب بلا استقلال",
+    "فالجواب أكبر أو أصغر"
+   ],
+   "narration": "أشيع خطأين في العدّ: أن تجمع مجموعات متداخلة فتعدّ مرتين، وأن تضرب خيارات ليست مستقلة فتعدّ ما لا وجود له. وكلاهما يقع حين يُقرأ السؤال بسرعة. فالتحقّق من الانفصال والاستقلال قبل الحساب يوفّر إعادة العمل كلها.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_counting--seccount-conc-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "صورة واحدة",
+   "title_en": "One problem, many costumes",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "اقرأ السؤال أولًا",
+    "ثم اختر التقنية",
+    "ولا تفصل الصيغة عن برهانها"
+   ],
+   "narration": "الخلاصة: فصل العدّ يعطي خريطة اختيار تُقرأ من السؤال: الترتيب والتكرار والحدود. والأدوات متتابعة، والصيغ تُبرَّر. وأخطر خطأ هو الجمع مع التداخل أو الضرب بلا استقلال. فاقرأ السؤال قبل أن تحسب.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_counting--seccount-conc-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتتاليات",
+   "title_en": "Sequences",
+   "title_px": 92,
+   "byline": "القسم التالي · المتتاليات",
+   "url": "/book/discrete-math/ch_sequences/index/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي نبدأ الفصل الرابع: المتتاليات.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

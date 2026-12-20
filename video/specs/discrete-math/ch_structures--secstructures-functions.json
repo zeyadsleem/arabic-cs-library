@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_structures--secstructures-functions",
+ "book": "discrete-math",
+ "title": "Functions (الدوال)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 5 (الفصل الخامس · البنى المتقطعة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_structures--secstructures-functions.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_structures--secstructures-functions-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "الدوال",
+   "title_en": "Functions",
+   "title_px": 104,
+   "byline": "الفصل الخامس · القسم 5.2 · أوسكار ليفن",
+   "lede": "المجال والمجال المقابل والصورة، وأحجام الدوال: متباينة وشاملة وتقابل.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "أقسام فرعية"
+    },
+    {
+     "value": "5.2",
+     "label": "القسم"
+    },
+    {
+     "value": "3",
+     "label": "مفاهيم"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 25.4,
+   "narration": "القسم الثاني: الدوال. تعريفها قاعدة إسناد، ولها مجال ومجال مقابل وصورة. وأنواعها متباينة وشاملة وتقابل، وعدّها يعود إلى التباديل والتوافيق ومبدأ الاحتواء والاستبعاد. ولا اتصال ولا نهايات هنا، لأن المجال منفصل والسؤال كمّي."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_structures--secstructures-functions-p02",
+   "kicker": "التعريف",
+   "title": "قاعدة الإسناد",
+   "title_en": "The rule",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لكل مدخل مخرج واحد",
+    "والصورة هي المخرج",
+    "والمجال والمجال المقابل"
+   ],
+   "narration": "الدالة قاعدة تُسند إلى كل مدخل مخرجًا واحدًا بالضبط، ونسمّي المخرج صورة المدخل. ومجموعة المدخلات هي المجال، ومجموعة المخرجات المسموح بها هي المجال المقابل. فالمجال ما يدخل، والمجال المقابل ما يجوز أن يخرج، والصورة ما يخرج فعلًا. والفرق بين الثالث والثاني موضع خطأ شائع.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_structures--secstructures-functions-p03",
+   "kicker": "الفرق",
+   "title": "لماذا نختلف هنا",
+   "title_en": "Why this treatment differs",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مجالات غير متقطعة",
+    "ومسائل عدّ للأحجام",
+    "فالسؤال كم دالة"
+   ],
+   "narration": "يتضمن هذا القسم تفاصيل كثيرة عن الدوال، ويُفترض أن كثيرًا منها مألوف لك من سياقات غير متقطعة. والمهم أن تتأمّل كيف تختلف طريقة الحديث هنا: مجالنا مجموعات منفصلة، وسؤالنا كم دالة من مجموعة إلى أخرى. فالسؤال الكمّي هو ما يغيّر المعالجة.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_structures--secstructures-functions-p04",
+   "kicker": "الأنواع",
+   "title": "متباينة وشاملة",
+   "title_en": "Injective and surjective",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "متباينة: لا يلتقي مدخلان",
+    "وشاملة: كل مخرج له سابق",
+    "وتقابل: الاثنان معًا"
+   ],
+   "narration": "الدالة متباينة إذا لم يقع مدخلان مختلفان على المخرج نفسه، وشاملة إذا كان لكل عنصر في المجال المقابل سابق واحد على الأقل، وتقابل إذا كانت الاثنين معًا. وهذه الأنواع تُعدّ بالتوافيق التي تعلّمتها. فالخاصية هنا صارت مسألة عدّ.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_structures--secstructures-functions-p05",
+   "kicker": "العدّ",
+   "title": "عدّ الدوال",
+   "title_en": "Counting functions",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل الدوال",
+    "والمتباينة منها",
+    "والشاملة بالاحتواء والاستبعاد"
+   ],
+   "narration": "عدّ الدوال يعود إلى أدوات فصل العدّ: عدد كل الدوال من مجموعة إلى أخرى هو قوّة، وعدد المتباينة تباديل، وعدد الشاملة يُحسب بمبدأ الاحتواء والاستبعاد كما رأيت في القسم المتقدّم. فالربط هنا مباشر. فمن أتقن العدّ استطاع أن يعدّ الدوال بلا صيغ جديدة.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_structures--secstructures-functions-p06",
+   "kicker": "الحدّ",
+   "title": "ما لا يُقال هنا",
+   "title_en": "What is left aside",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لا اتصال ولا نهايات",
+    "فالمجال منفصل",
+    "والسؤال كمّي"
+   ],
+   "narration": "هذا القسم لا يتناول الاتصال ولا النهايات ولا غيرها من موضوعات الدوال في التحليل، لأن المجال منفصل والسؤال كمّي. فمن جاء من رياضيات أخرى قد يبحث عن هذه الموضوعات فلا يجدها. والغياب مقصود: ما يهمّ هنا البنية والعدّ لا السلوك المستمر.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_structures--secstructures-functions-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "قاعدة ومجموعات",
+   "title_en": "A rule and its sets",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المجال والمجال المقابل والصورة",
+    "ومتباينة وشاملة وتقابل",
+    "وعدّها يعود إلى التوافيق"
+   ],
+   "narration": "الخلاصة: الدالة قاعدة إسناد، ولها مجال ومجال مقابل وصورة، والفرق بين الأخيرين مهمّ. وأنواعها متباينة وشاملة وتقابل، وعدّها يعود إلى التباديل والتوافيق والاحتواء والاستبعاد. فالقسم يصل الفصل الخامس بفصل العدّ.",
+   "reveal_at": "auto",
+   "duration": 23.1
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_structures--secstructures-functions-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "ملاحق",
+   "title_en": "Backmatter",
+   "title_px": 92,
+   "byline": "القسم التالي · ملاحق",
+   "url": "/book/discrete-math/backmatter/index/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي ننتقل إلى ملاحق الكتاب.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

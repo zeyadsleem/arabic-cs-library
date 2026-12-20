@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/backmatter--secaddtops-genfun",
+ "book": "discrete-math",
+ "title": "Generating Functions (الدوال المولِّدة)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 6 (الفصل السادس · ملاحق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/backmatter--secaddtops-genfun.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-backmatter--secaddtops-genfun-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "الدوال المولِّدة",
+   "title_en": "Generating Functions",
+   "title_px": 104,
+   "byline": "الفصل السادس · القسم 6.1 · أوسكار ليفن",
+   "lede": "بدل متتالية لا نهائية، دالة واحدة ترمّزها: كيف تُبنى، ولماذا تنفع في العدّ.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "فكرة"
+    },
+    {
+     "value": "6.1",
+     "label": "القسم"
+    },
+    {
+     "value": "1",
+     "label": "تحويل"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 26.9,
+   "narration": "الملحق الأول: الدوال المولّدة. بدل متتالية لا نهائية ننظر إلى دالة واحدة ترمّزها، ومعامل كل قوّة هو حدّ منها. فتحوّل مسائل العدّ المركّبة إلى جبر، وتركيب الاختيارات يصير ضربًا. وهي تصل فصل العدّ بفصل المتتاليات."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-backmatter--secaddtops-genfun-p02",
+   "kicker": "الفكرة",
+   "title": "تحويل التمثيل",
+   "title_en": "A change of representation",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "بدل النظر إلى المتتالية",
+    "ننظر إلى دالة واحدة",
+    "ترمّزها كلها"
+   ],
+   "narration": "فكرة الدالة المولّدة أن ننظر، بدل متتالية لا نهائية، إلى دالة واحدة ترمّز المتتالية. فهي ليست دالة تعطي الحدّ ذا الفهرس ن بوصفه ناتجًا، بل دالة تعرض متسلسلة القوى الخاصة بها. فالتحويل في التمثيل لا في الموضوع. وهذا ما يجعل المسائل الصعبة تصير حسابًا.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-backmatter--secaddtops-genfun-p03",
+   "kicker": "البناء",
+   "title": "كيف تُبنى",
+   "title_en": "How it is built",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "معامل كل قوّة هو حدّ",
+    "فالمتتالية تُقرأ من المعاملات",
+    "والجمع والضرب يعملان"
+   ],
+   "narration": "تُبنى الدالة المولّدة بأن يوضع كل حدّ من المتتالية معاملًا لقوّة من المتغيّر. فالمتتالية تُقرأ من معاملات المتسلسلة. والجمع والضرب في هذه الدوال يقابلان عمليات على المتتاليات. فمن فهم هذا التقابل استطاع أن يحوّل مسألة عدّ إلى معادلة.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-backmatter--secaddtops-genfun-p04",
+   "kicker": "القوّة",
+   "title": "لماذا هي قوية",
+   "title_en": "Why it is powerful",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "تحوّل العدّ إلى جبر",
+    "فالمسائل المركّبة تصير ضربًا",
+    "والنتيجة تُقرأ معاملًا"
+   ],
+   "narration": "قوّتها أنها تحوّل العدّ إلى جبر: تركيب اختيارات يصير ضرب دوال، والنتيجة تُقرأ معاملًا. فمسألة عدّ معقّدة تصير عملية جبرية واحدة. وهذا هو سبب وصفها بأنها أداة بالغة القوة. فالقوّة في التحويل لا في الحساب نفسه.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-backmatter--secaddtops-genfun-p05",
+   "kicker": "الحدّ",
+   "title": "ما تحتاجه",
+   "title_en": "What it requires",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "راحة مع المتسلسلات",
+    "ودقّة في المعاملات",
+    "وإلا صار التحويل عبئًا"
+   ],
+   "narration": "الأداة تحتاج راحة مع متسلسلات القوى ودقّة في متابعة المعاملات. فمن لم يتعوّد هذا التمثيل وجد التحويل عبئًا لا مساعدة. ولهذا جاءت في الملاحق لا في المتن: هي إضافة لمن يريد أن يتقدّم، لا شرط لما سبق. فاعرف مستواك قبل أن تبدأ.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-backmatter--secaddtops-genfun-p06",
+   "kicker": "الربط",
+   "title": "بأي فصل يتصل",
+   "title_en": "Which chapter it joins",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "بالعدّ والمتتاليات",
+    "فالمعاملات توافيق",
+    "والمتتاليات تُعالج"
+   ],
+   "narration": "الدوال المولّدة تصل فصل العدّ بفصل المتتاليات: المعاملات توافيق، والمتتالية نفسها تُعالج ككائن واحد. فمن أتقن الفصلين وجد هنا تلاقيهما. وهذا يفسّر موضعها في الملاحق بعد الفصل الخامس. فالترتيب في الكتاب يعكس ترتيب الأدوات لا أهمية الموضوع.",
+   "reveal_at": "auto",
+   "duration": 28.5
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-backmatter--secaddtops-genfun-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "دالة ترمّز متتالية",
+   "title_en": "A function that encodes a sequence",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المعاملات هي الحدود",
+    "والتركيب يصير ضربًا",
+    "والعدّ يصير جبرًا"
+   ],
+   "narration": "الخلاصة: الدالة المولّدة ترمّز متتالية بدالة واحدة معاملاتها حدودها، فتحوّل مسائل العدّ المركّبة إلى جبر. وتحتاج راحة مع المتسلسلات. وهي تصل فصل العدّ بفصل المتتاليات، ولهذا جاءت في الملاحق.",
+   "reveal_at": "auto",
+   "duration": 22.3
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-backmatter--secaddtops-genfun-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقدمة في نظرية الأعداد",
+   "title_en": "Introduction to Number Theory",
+   "title_px": 92,
+   "byline": "القسم التالي · مقدمة في نظرية الأعداد",
+   "url": "/book/discrete-math/backmatter/secaddtops-numbth/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي مقدمة في نظرية الأعداد.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_structures--secstructures-sets",
+ "book": "discrete-math",
+ "title": "Sets (المجموعات)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 5 (الفصل الخامس · البنى المتقطعة)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_structures--secstructures-sets.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_structures--secstructures-sets-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "المجموعات",
+   "title_en": "Sets",
+   "title_px": 104,
+   "byline": "الفصل الخامس · القسم 5.1 · أوسكار ليفن",
+   "lede": "لغة نظرية المجموعات: العضوية، والمجموعة الجزئية، والاتحاد والتقاطع والفرق، والحجم.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "تعريف"
+    },
+    {
+     "value": "5.1",
+     "label": "القسم"
+    },
+    {
+     "value": "3",
+     "label": "عمليات"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 23.1,
+   "narration": "القسم الأول من الفصل الخامس: المجموعات. تعريفها تجميعة غير مرتّبة، وترميزها القياسي، وعملياتها الاتحاد والتقاطع والفرق. وحجمها عدد عناصرها، وقوانينه هي مبدأ الاحتواء والاستبعاد. والمجموعات الجزئية تربط الفصل بفصل العدّ."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_structures--secstructures-sets-p02",
+   "kicker": "التعريف",
+   "title": "ما المجموعة",
+   "title_en": "What a set is",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "تجميعة غير مرتّبة من الأشياء",
+    "والعنصر إمّا فيها أو لا",
+    "ولا تكرار"
+   ],
+   "narration": "بالنسبة إلينا، المجموعة ببساطة تجميعة غير مرتّبة من الأشياء. فالعنصر إمّا ينتمي إليها أو لا، والترتيب لا معنى له، والتكرار لا يغيّرها. وهذا التعريف البسيط هو أساس كل ما يأتي. فمن ظنّ أن المجموعة قائمة مرتّبة أخطأ في كل عملية بعدها.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_structures--secstructures-sets-p03",
+   "kicker": "الترميز",
+   "title": "الترميز القياسي",
+   "title_en": "Standard notation",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "أقواس لتعريف المجموعة",
+    "ورموز العضوية والجزئية",
+    "وقد يختلف قليلًا عمّا عرفت"
+   ],
+   "narration": "معظم الترميز المستعمل ترميز قياسي، وإن كان بعضه يختلف قليلًا عمّا رأيته من قبل. فالمجموعة تُكتب بأقواس، والعضوية والجزئية لهما رموزهما، والعمليات لها رموزها. فالهدف أن تقرأ هذا الترميز بلا التباس، لأن كل برهان لاحق مكتوب به. والاختلاف في الترميز لا في المعنى.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_structures--secstructures-sets-p04",
+   "kicker": "العمليات",
+   "title": "العمليات",
+   "title_en": "Operations",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الاتحاد",
+    "والتقاطع",
+    "والفرق"
+   ],
+   "narration": "العمليات الأساسية ثلاث: الاتحاد، وهو كل ما في إحدى المجموعتين، والتقاطع، وهو ما فيهما معًا، والفرق، وهو ما في الأولى وليس في الثانية. وهذه العمليات هي نفسها التي ظهرت في مخطّطات ڤين ومبدأ الاحتواء والاستبعاد. فالربط بين الفصلين هنا صريح.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_structures--secstructures-sets-p05",
+   "kicker": "الحجم",
+   "title": "الحجم",
+   "title_en": "Cardinality",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "عدد عناصر المجموعة",
+    "ويُستعمل في العدّ",
+    "ومنه تأتي قوانين الاتحاد"
+   ],
+   "narration": "حجم المجموعة هو عدد عناصرها، وهو ما يُستعمل في العدّ. فقانون الاتحاد لمجموعتين هو مجموع الحجمين ناقص حجم التقاطع، وهو مبدأ الاحتواء والاستبعاد نفسه بلغة المجموعات. فما تعلّمته في فصل العدّ صار هنا تعريفًا. فالفصلان يصفان الشيء نفسه بلغتين.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_structures--secstructures-sets-p06",
+   "kicker": "الجزئية",
+   "title": "المجموعة الجزئية",
+   "title_en": "Subsets",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل عناصرها في الأخرى",
+    "والعدد الكلي للمجموعات الجزئية",
+    "يُستعمل في العدّ"
+   ],
+   "narration": "المجموعة الجزئية مجموعة كل عناصرها في مجموعة أخرى. وعدد المجموعات الجزئية لمجموعة فيها ن عنصرًا هو قوّة اثنين، لأن كل عنصر إمّا يُختار أو لا. وهذا هو الأساس الذي بُني عليه مثلث باسكال في فصل العدّ. فالبنية هنا تفسّر الصيغة هناك.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_structures--secstructures-sets-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "تجميعة وعمليات",
+   "title_en": "A collection and its operations",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "العضوية والترتيب لا يهمّ",
+    "والاتحاد والتقاطع والفرق",
+    "والحجم يربطها بالعدّ"
+   ],
+   "narration": "الخلاصة: المجموعة تجميعة غير مرتّبة، وعملياتها الاتحاد والتقاطع والفرق، وحجمها عدد عناصرها. وقوانين الحجم هي مبدأ الاحتواء والاستبعاد بلغة أخرى. والمجموعات الجزئية تعطي قوّة اثنين ومثلث باسكال.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_structures--secstructures-sets-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الدوال",
+   "title_en": "Functions",
+   "title_px": 92,
+   "byline": "القسم التالي · الدوال",
+   "url": "/book/discrete-math/ch_structures/secstructures-functions/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي الدوال.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

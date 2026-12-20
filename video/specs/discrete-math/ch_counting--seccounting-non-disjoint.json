@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_counting--seccounting-non-disjoint",
+ "book": "discrete-math",
+ "title": "Non-Disjoint Outcomes (النتائج غير المتباعدة)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 3 (الفصل الثالث · العدّ)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_counting--seccounting-non-disjoint.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_counting--seccounting-non-disjoint-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "النتائج غير المتباعدة",
+   "title_en": "Non-Disjoint Outcomes",
+   "title_px": 104,
+   "byline": "الفصل الثالث · القسم 3.3 · أوسكار ليفن",
+   "lede": "مخطّطات ڤين ومبدأ الاحتواء والاستبعاد: كيف تعدّ الاتحاد حين تتداخل المجموعات.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أهداف"
+    },
+    {
+     "value": "3.3",
+     "label": "القسم"
+    },
+    {
+     "value": "3",
+     "label": "مجموعات"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 24.6,
+   "narration": "القسم الثالث: النتائج غير المتباعدة. يبدأ باستطلاع فطائر ثلاثتها، ثم يعرّف مخطّطات ڤين لعدّ الاتحاد، ويشرح مبدأ الاحتواء والاستبعاد: جمع المفردات وطرح الثنائيات وإضافة الثلاثية، وسبب صحّته بعدّ مرات الحساب لكل عنصر."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-non-disjoint-p02",
+   "kicker": "المسألة",
+   "title": "استطلاع الفطائر",
+   "title_en": "The pie survey",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "تفاح وتوت وكرز",
+    "والزبائن أجابوا بنعم أو لا",
+    "فكم يحبّ واحدة على الأقل"
+   ],
+   "narration": "مسألة الاستكشاف: حملة تسويقية لمحلّ فطائر أجرت استطلاعًا عن تفضيلات الزبائن: فطيرة التفاح، أو التوت الأزرق، أو الكرز، وأجاب المستجيبون بنعم أو لا عن كل نوع. والسؤال كم يحبّ واحدة على الأقل. فالجواب ليس مجموع الأعداد، لأن من يحبّ اثنتين يُحسب مرتين.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-non-disjoint-p03",
+   "kicker": "ڤين",
+   "title": "مخطّطات ڤين",
+   "title_en": "Venn diagrams",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "دوائر تتقاطع",
+    "والمناطق هي الحالات",
+    "فالتداخل مرئي"
+   ],
+   "narration": "مخطّطات ڤين تمثّل المجموعات بدوائر تتقاطع، والمناطق الناتجة هي الحالات الممكنة: في واحدة فقط، أو في اثنتين، أو في الثلاث. فالمخطّط أداة تصوّر قبل أن يكون أداة حساب. والهدف الأول للقسم أن تستعمله لعدّ الاتحاد.",
+   "reveal_at": "auto",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-non-disjoint-p04",
+   "kicker": "المبدأ",
+   "title": "الاحتواء والاستبعاد",
+   "title_en": "Inclusion and exclusion",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "اجمع المفردات",
+    "واطرح المتقاطعات",
+    "وأعد إضافة الثلاثية"
+   ],
+   "narration": "مبدأ الاحتواء والاستبعاد يعالج التداخل بالتبادل: اجمع أعداد المجموعات المفردة، ثم اطرح أعداد كل تقاطع ثنائي، ثم أعد إضافة التقاطع الثلاثي. فالطرح يعوّض ما حُسب مرتين، والإضافة تعوّض ما طُرح زيادة. فالمبدأ إيقاع جمع وطرح متبادل.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-non-disjoint-p05",
+   "kicker": "لماذا",
+   "title": "لماذا يصحّ",
+   "title_en": "Why it works",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل عنصر يُحسب بعدد ثابت",
+    "بحسب عدد المجموعات التي ينتمي إليها",
+    "فيساوي واحدًا في النهاية"
+   ],
+   "narration": "الهدف الثالث أن تشرح سبب صحّة المبدأ. والحجة أن كل عنصر يُحسب بعدد من المرات يعتمد فقط على عدد المجموعات التي ينتمي إليها، لا على هويته. والتبادل المصمَّم يجعل هذا العدد يساوي واحدًا في كل الحالات. فالبرهان يعمل بالحالات لا بالمثال.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-non-disjoint-p06",
+   "kicker": "الاستعمال",
+   "title": "مجموعتان أو ثلاث",
+   "title_en": "Two sets or three",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "للمجموعتين: جمع ثم طرح التقاطع",
+    "وللثلاث: جمع وطرح وإضافة",
+    "والمخطّط يرشدك"
+   ],
+   "narration": "الهدف الثاني أن تطبّق المبدأ على مجموعتين وثلاث مجموعات. ففي المجموعتين تجمع وتطرح التقاطع مرة، وفي الثلاث تجمع المفردات وتطرح الثنائيات وتضيف الثلاثية. والمخطّط يرشدك إلى أيّ حدّ وصلت. فمن حفظ الصيغة بلا مخطّط أخطأ في الإشارات.",
+   "reveal_at": "auto",
+   "duration": 28.5
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_counting--seccounting-non-disjoint-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "عوّض التداخل",
+   "title_en": "Compensate for overlap",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "المخطّط يكشف التداخل",
+    "والمبدأ يعوّض بالتبادل",
+    "والبرهان بالحالات"
+   ],
+   "narration": "الخلاصة: حين تتداخل المجموعات لا يصلح الجمع، فمخطّطات ڤين تكشف التداخل ومبدأ الاحتواء والاستبعاد يعوّضه بالجمع والطرح المتبادل. والبرهان يعدّ مرات الحساب لكل عنصر. فالمبدأ أداة لا صيغة تُحفظ.",
+   "reveal_at": "auto",
+   "duration": 22.3
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_counting--seccounting-non-disjoint-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التوافيق والتباديل",
+   "title_en": "Combinations and Permutations",
+   "title_px": 92,
+   "byline": "القسم التالي · التوافيق والتباديل",
+   "url": "/book/discrete-math/ch_counting/seccounting-combperm/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي التوافيق والتباديل.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

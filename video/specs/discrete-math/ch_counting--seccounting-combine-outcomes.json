@@ -1,0 +1,196 @@
+{
+ "id": "discrete-math/ch_counting--seccounting-combine-outcomes",
+ "book": "discrete-math",
+ "title": "Combining Outcomes (دمج النتائج)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 3 (الفصل الثالث · العدّ)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_counting--seccounting-combine-outcomes.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_counting--seccounting-combine-outcomes-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "دمج النتائج",
+   "title_en": "Combining Outcomes",
+   "title_px": 104,
+   "byline": "الفصل الثالث · القسم 3.2 · أوسكار ليفن",
+   "lede": "مبدأ الجمع ومبدأ الضرب: متى نجمع النتائج ومتى نضرب، ولماذا الضرب نتيجة للجمع.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أهداف"
+    },
+    {
+     "value": "3.2",
+     "label": "القسم"
+    },
+    {
+     "value": "52",
+     "label": "بطاقة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 26.2,
+   "narration": "القسم الثاني من فصل العدّ: دمج النتائج. مبدأ الجمع لنتائج مجموعات منفصلة، ومبدأ الضرب لاختيارات متتابعة، والضرب يُبرهن بمبدأ الجمع. وتُحلّ المسائل بمزيج من الاثنين بتقسيم إلى حالات. وتحذير: الجمع مع التداخل يعدّ مرتين."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-combine-outcomes-p02",
+   "kicker": "المسألة",
+   "title": "مجموعة ورق",
+   "title_en": "A deck of cards",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "اثنتان وخمسون بطاقة",
+    "أربع بدلات وثلاث عشرة قيمة",
+    "فكم بطاقة حمراء"
+   ],
+   "narration": "مسألة الاستكشاف: مجموعة قياسية من اثنتين وخمسين بطاقة، فيها أربع بدلات: البستوني والمعيّنات والقلوب والسكاكين، وكل بدلة ثلاث عشرة قيمة. والقلوب والمعيّنات حمراء. فالسؤال كم بطاقة حمراء، وجوابه سهل، لكن الطريق إليه هو موضوع القسم.",
+   "reveal_at": "auto",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-combine-outcomes-p03",
+   "kicker": "الجمع",
+   "title": "مبدأ الجمع",
+   "title_en": "The sum principle",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "نتائج في مجموعات منفصلة",
+    "فتُجمع الأعداد",
+    "لأن لا تداخل"
+   ],
+   "narration": "مبدأ الجمع يقول إن كانت النتائج المطلوبة تنقسم إلى مجموعات منفصلة لا تشترك في شيء، فعدد النتائج الكلي هو مجموع أعدادها. فشرطه المنفصلة: لا تُحسب نتيجة مرتين. وحين يختلّ هذا الشرط يفسد الجمع، وهذا ما سيُعالج في القسم التالي.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-combine-outcomes-p04",
+   "kicker": "الضرب",
+   "title": "مبدأ الضرب",
+   "title_en": "The product principle",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "اختيار في مراحل متتابعة",
+    "فتُضرب الأعداد",
+    "لأن كل اختيار يتكرّر مع كل سابق"
+   ],
+   "narration": "مبدأ الضرب يقول إن كانت النتيجة تُبنى باختيارات متتابعة، فعدد النتائج حاصل ضرب أعداد الخيارات في كل مرحلة. فمجموعة البطاقات: أربع بدلات وثلاث عشرة قيمة تعطي اثنتين وخمسين. وشرطه أن يكون كل اختيار ممكن مع كل ما قبله، لا أن تكون المراحل متصلة.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-combine-outcomes-p05",
+   "kicker": "لماذا",
+   "title": "لماذا الضرب نتيجة للجمع",
+   "title_en": "Why product follows from sum",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل اختيار أول يفتح مجموعة كاملة",
+    "والمجموعات منفصلة",
+    "فالجمع يتكرّر فيصير ضربًا"
+   ],
+   "narration": "الهدف الثالث أن تبرّر مبدأ الضرب بدلالة مبدأ الجمع. والحجة أن كل اختيار في المرحلة الأولى يفتح مجموعة كاملة من النتائج، وهذه المجموعات منفصلة. فالجمع يتكرّر بعدد متساوٍ فيصير ضربًا. فالضرب ليس قاعدة مستقلة بل اختصار جمع طويل.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-combine-outcomes-p06",
+   "kicker": "الخلط",
+   "title": "مزيج الاثنين",
+   "title_en": "Mixing both",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مسائل تحتاج الاثنين",
+    "فقسّم إلى حالات",
+    "واجمع نتائج كل حالة"
+   ],
+   "narration": "الهدف الثاني أن تحلّ مسائل تستعمل الاثنين معًا. والطريقة أن تقسّم المسألة إلى حالات منفصلة، وتحسب كل حالة بمبدأ الضرب، ثم تجمع الحالات بمبدأ الجمع. فالتقسيم هو المهارة الحقيقية: من أخطأ في التقسيم جمع ما لا يُجمع.",
+   "reveal_at": "auto",
+   "duration": 28.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--seccounting-combine-outcomes-p07",
+   "kicker": "التحذير",
+   "title": "متى لا يصلح الجمع",
+   "title_en": "When sum fails",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "إن تداخلت المجموعات",
+    "فالجمع يعدّ مرتين",
+    "فعدّ إلى الاحتواء والاستبعاد"
+   ],
+   "narration": "تحذير: إذا لم تكن المجموعات منفصلة فمبدأ الجمع يعدّ النتائج المشتركة مرتين، فيعطي جوابًا أكبر من الصحيح. وهذا ليس خطأً صغيرًا بل هو أشيع خطأ في العدّ. والقسم التالي يعالج هذا التداخل بمبدأ الاحتواء والاستبعاد. فاعرف حدّ أداتك.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_counting--seccounting-combine-outcomes-p08",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اجمع أو اضرب",
+   "title_en": "Add or multiply",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الجمع للمجموعات المنفصلة",
+    "والضرب للمراحل المتتابعة",
+    "والضرب اختصار جمع"
+   ],
+   "narration": "الخلاصة: مبدأ الجمع يجمع نتائج مجموعات منفصلة، ومبدأ الضرب يضرب خيارات مراحل متتابعة، والضرب نتيجة للجمع. والمسائل تحتاج الاثنين معًا بتقسيم إلى حالات. وأخطر خطأ هو الجمع مع تداخل.",
+   "reveal_at": "auto",
+   "duration": 22.3
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_counting--seccounting-combine-outcomes-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النتائج غير المتباعدة",
+   "title_en": "Non-Disjoint Outcomes",
+   "title_px": 92,
+   "byline": "القسم التالي · النتائج غير المتباعدة",
+   "url": "/book/discrete-math/ch_counting/seccounting-non-disjoint/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي النتائج غير المتباعدة.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

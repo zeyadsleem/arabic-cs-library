@@ -40,7 +40,6 @@
 /book/backend-first-principles/roadmap/index/
 /book/better-auth/concepts/index/
 /book/better-auth/getting-started/index/
-/book/crafting-interpreters/scanning/index/
 /book/database-foundations/model-conceptueel-oefeningen/index/
 /book/database-foundations/model-conceptueel/index/
 /book/database-foundations/model-data/index/
@@ -53,7 +52,6 @@
 /book/database-foundations/sql-select/index/
 /book/database-foundations/sql-where/index/
 /book/devops-roadmap/foundations/introduction/
-/book/dive-into-systems/c0-introduction/index/
 /book/effective-go/concurrency/index/
 /book/effective-go/control-structures/index/
 /book/effective-go/data/index/
@@ -66,10 +64,6 @@
 /book/mathematics-for-cs/ch16-generating-functions/sec-partial-fractions/
 /book/missing-semester/security/index/
 /book/nand2tetris-1/project01/index/
-/book/ostep/file-journaling/index/
-/book/ostep/file-lfs/index/
-/book/ostep/intro/index/
-/book/ostep/security-distributed/index/
 /book/pgexercises/basic/index/
 /book/use-the-index-luke/sql-anatomy-the-leaf-nodes/index/
 /book/use-the-index-luke/sql-anatomy-the-tree/index/

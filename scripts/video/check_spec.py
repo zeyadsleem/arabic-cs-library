@@ -718,6 +718,9 @@ def main(argv=None):
                     help="also require a closing byline to equal the destination page's "
                          "name and a closing heading to equal that name without its "
                          "ordinal; off by default, the library composes both today")
+    ap.add_argument("--prune-closing-backlog", action="store_true",
+                    help="drop the rows of video/closing-card-known-failures.tsv whose "
+                         "card passes on this tree; the step a batch landing runs")
     ap.add_argument("--closings", action="store_true",
                     help="also fail on a closing card that hands forward to a chapter "
                          "its own number does not name; off by default because one "
@@ -1120,6 +1123,23 @@ def main(argv=None):
           f"{bilingual_counts[1]} card rebuild(s) queued in {qc.CLOSING_CARD_REBUILDS}")
     for row in closing_rebuilds_bad:
         print(f"  {row}")
+    # A batch landing is what makes a backlog row stale, so the fix is a flag rather than
+    # a person remembering (main, 20 Dec 2026). It drops exactly the rows this run found
+    # stale and leaves every other line byte-identical - it is not a rewrite of the file.
+    if getattr(args, "prune_closing_backlog", False):
+        stale_rows = [key for key in known_failures if key not in qc.CLOSING_KNOWN_SEEN]
+        if stale_rows:
+            drop = {("%s\t%s" % key) for key in stale_rows}
+            path = qc.CLOSING_KNOWN_FAILURES
+            lines = open(path, encoding="utf-8").read().split("\n")
+            kept = [line for line in lines
+                    if "\t".join(line.split("\t")[:2]) not in drop]
+            open(path, "w", encoding="utf-8").write("\n".join(kept).rstrip("\n") + "\n")
+            print(f"prune: dropped {len(stale_rows)} stale row(s) from {path}; re-run to confirm")
+        else:
+            print("prune: nothing to drop; the backlog is current")
+        return 0
+
     if known_failures or qc.CLOSING_KNOWN_SEEN or known_rows_bad:
         print(f"closing cards: {len(qc.CLOSING_KNOWN_SEEN)} known failure(s) on this tree, "
               f"{len(known_failures) - len(qc.CLOSING_KNOWN_SEEN)} listed row(s) now stale, "

@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_sequences--secseq-growth",
+ "book": "discrete-math",
+ "title": "Rate of Growth (معدل النمو)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 4 (الفصل الرابع · المتتاليات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_sequences--secseq-growth.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_sequences--secseq-growth-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "معدل النمو",
+   "title_en": "Rate of Growth",
+   "title_px": 104,
+   "byline": "الفصل الرابع · القسم 4.2 · أوسكار ليفن",
+   "lede": "حسابية أو هندسية: الفرق الثابت مقابل النسبة الثابتة، وما يترتّب على كل منهما من صيغة.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "أهداف"
+    },
+    {
+     "value": "4.2",
+     "label": "القسم"
+    },
+    {
+     "value": "2",
+     "label": "نمط أساسي"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 23.1,
+   "narration": "القسم الثاني: معدل النمو. نمطان: الحسابية بفرق ثابت، والهندسية بنسبة ثابتة. ولكل منهما تعريف تكراري وصيغة مغلقة. والنوع يحدّد كلفة الخوارزمية، فالفرق بين خطّي وأسّي هو الفرق بين ممكن ومستحيل."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-growth-p02",
+   "kicker": "السؤال",
+   "title": "نمطان",
+   "title_en": "Two patterns",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "زيادة بفرق ثابت",
+    "أو زيادة بنسبة ثابتة",
+    "فما الفرق"
+   ],
+   "narration": "القسم يسأل سؤالًا واحدًا: كيف تنمو المتتالية؟ وثمّة نمطان أساسيان: زيادة بفرق ثابت، وزيادة بنسبة ثابتة. الفرق بينهما يبدو صغيرًا في الحدود الأولى، ثم يصير هائلًا بعد عشرين حدًّا. فالمتتالية الحسابية تكبر خطًّا، والهندسية تكبر انفجارًا.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-growth-p03",
+   "kicker": "الحسابية",
+   "title": "الحسابية",
+   "title_en": "Arithmetic",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "فرق ثابت بين الحدود",
+    "وصيغتها خطّية",
+    "وتعريفها تكراري بسيط"
+   ],
+   "narration": "المتتالية الحسابية تُبنى بإضافة ثابت في كل خطوة، فصيغتها المغلقة خطّية في الفهرس، وتعريفها التكراري بسيط. والهدف الأول أن تحدّد النوع من معدل النمو. فالمعيار هو الفرق: إن كان ثابتًا فالمتتالية حسابية. وهذا يُفحص بطرح الحدود المتتالية لا بالنظر إلى الأعداد.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-growth-p04",
+   "kicker": "الهندسية",
+   "title": "الهندسية",
+   "title_en": "Geometric",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "نسبة ثابتة بين الحدود",
+    "وصيغتها أسية",
+    "فتنمو أسرع بكثير"
+   ],
+   "narration": "المتتالية الهندسية تُبنى بضرب في ثابت في كل خطوة، فصيغتها المغلقة أسية، وتعريفها التكراري ضرب متكرّر. والمعيار هو النسبة: إن كانت ثابتة فالمتتالية هندسية. وهذا يُفحص بقسمة الحدود المتتالية. فالمتتالية قد تبدو حسابية في أولها وتكشف نفسها هندسية بعد أربعة حدود.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-growth-p05",
+   "kicker": "الصيغتان",
+   "title": "تعريف وصيغة",
+   "title_en": "Definition and formula",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لكل نوع تعريف تكراري",
+    "وصيغة مغلقة",
+    "والاثنان يُبرَّران"
+   ],
+   "narration": "الهدف الثاني أن تعطي تعريفات تعاودية وصيغًا مغلقة للمتتاليتين الحسابية والهندسية. والتعريف يترجم الوصف، والصيغة تختصره. والبرهان على الصيغة استدلال رياضي في القسم الخامس. فما هنا بناء، وما هناك إثبات. فاعرف موضع كل خطوة.",
+   "reveal_at": "auto",
+   "duration": 26.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-growth-p06",
+   "kicker": "الأثر",
+   "title": "لماذا يهمّ النوع",
+   "title_en": "Why the type matters",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الكلفة تُقاس بالنمو",
+    "فالأسّي يهزم الخطّي",
+    "وقرارك يعتمد على النوع"
+   ],
+   "narration": "معرفة النوع ليست تمرينًا: كلفة الخوارزمية تُقاس بمعدل نموّها، والفرق بين خطّي وأسّي هو الفرق بين ممكن ومستحيل عند أحجام كبيرة. فمن قال إن متتاليته «تكبر» بلا تحديد النوع لم يقل شيئًا. فالسؤال الصحيح: بأي معدل؟",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_sequences--secseq-growth-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "فرق أو نسبة",
+   "title_en": "Difference or ratio",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الحسابية بفرق ثابت",
+    "والهندسية بنسبة ثابتة",
+    "والنوع يحدّد الكلفة"
+   ],
+   "narration": "الخلاصة: المتتالية حسابية إن كان الفرق بين حدودها ثابتًا، وهندسية إن كانت النسبة ثابتة. ولكل نوع تعريف تكراري وصيغة مغلقة. والنوع هو ما يحدّد الكلفة، فالأسّي ليس خطًّا أسرع بل عالم آخر.",
+   "reveal_at": "auto",
+   "duration": 24.6
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_sequences--secseq-growth-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتتاليات متعدّدة الحدود",
+   "title_en": "Polynomial Sequences",
+   "title_px": 92,
+   "byline": "القسم التالي · المتتاليات متعدّدة الحدود",
+   "url": "/book/discrete-math/ch_sequences/secseq-polynomial/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي المتتاليات متعدّدة الحدود.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

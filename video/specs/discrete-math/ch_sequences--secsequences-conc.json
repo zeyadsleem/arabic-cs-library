@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_sequences--secsequences-conc",
+ "book": "discrete-math",
+ "title": "Chapter Summary (خلاصة الفصل)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 4 (الفصل الرابع · المتتاليات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_sequences--secsequences-conc.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_sequences--secsequences-conc-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "خلاصة الفصل",
+   "title_en": "Chapter Summary",
+   "title_px": 104,
+   "byline": "الفصل الرابع · القسم 4.7 · أوسكار ليفن",
+   "lede": "ما يبقى من فصل المتتاليات: وصف ثم نمو ثم برهان، مع تمرين يجمع الثلاثة.",
+   "stats": [
+    {
+     "value": "7",
+     "label": "أقسام"
+    },
+    {
+     "value": "4",
+     "label": "فصل"
+    },
+    {
+     "value": "1",
+     "label": "تمرين شامل"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 24.6,
+   "narration": "نختم فصل المتتاليات بخلاصته: تمرين حبوب الإسبريسو يجمع الوصف بتعريف تكراري، ثم معدل النمو، ثم البرهان بالاستدلال. والفصل يعلّم أدوات كشف واختيار: جدول الفروق، والجذور المميزة، وقالب الاستدلال. والمهارة في اختيار الأداة."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secsequences-conc-p02",
+   "kicker": "التمرين",
+   "title": "حبوب إسبريسو",
+   "title_en": "Chocolate espresso beans",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "المخزون يتضاعف كل يوم",
+    "ثم تأكل خمس حبات",
+    "والبداية عشر"
+   ],
+   "narration": "خلاصة الفصل تمرين واحد: مخزونك من حبوب الإسبريسو المغطاة بالشوكولاتة يتضاعف كل يوم، ثم تأكل خمس حبات، ولك عشر حبات في اليوم صفر. والمطلوب الحدود الأولى، ثم تعريف تكراري، ثم برهان بالاستدلال. فالتمرين يجمع الفصل كله: وصف، ثم نمو، ثم برهان.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secsequences-conc-p03",
+   "kicker": "الوصف",
+   "title": "الخطوة الأولى",
+   "title_en": "Step one",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "اكتب الحدود الأولى",
+    "ثم التعريف التكراري",
+    "وفسّر لماذا يصحّ"
+   ],
+   "narration": "الخطوة الأولى في أي مسألة كهذه أن تكتب الحدود الأولى بيدك، فتظهر البنية. ثم تكتب التعريف التكراري: الحدّ التالي يساوي ضعف الحالي ناقص خمسة. وتفسّر لماذا: التضاعف ثم الأكل. فالوصف هنا ترجمة للجملة، والتفسير هو ما يجعله تعريفًا لا تخمينًا.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secsequences-conc-p04",
+   "kicker": "البرهان",
+   "title": "الخطوة الثانية",
+   "title_en": "Step two",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "صغ العبارة بدقّة",
+    "وأثبت الأساس",
+    "ثم الخطوة"
+   ],
+   "narration": "ثم يأتي البرهان بالاستدلال: تصوغ العبارة بدقّة عن رقم معيّن في العدد عند يوم معيّن، وتثبت الأساس عند اليوم صفر، ثم الخطوة. فالتصيغ الدقيق هو نصف البرهان، لأن عبارة غامضة لا يمكن أن تُبرهن. والتمرين يطلب بالضبط هذا الترتيب.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secsequences-conc-p05",
+   "kicker": "الجمع",
+   "title": "ثلاثة في واحد",
+   "title_en": "Three in one",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "وصف المتتالية",
+    "ومعدل نموها",
+    "والبرهان عليها"
+   ],
+   "narration": "التمرين يجمع الفصل في ثلاث خطوات: وصف المتتالية بتعريف تكراري، ثم تحديد معدل نموها، ثم البرهان عليها بالاستدلال. فمن أتمّه عرف أن الفصل ليس ثلاثة مواضيع بل موضوع واحد بثلاث طبقات. وهذا هو معنى الخلاصة: إعادة التركيب لا التكرار.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secsequences-conc-p06",
+   "kicker": "الحدّ",
+   "title": "ما لا يعطيه الفصل",
+   "title_en": "What the chapter does not give",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لا صيغة مغلقة لكل متتالية",
+    "ولا قالب برهان لكل عبارة",
+    "فالاختيار مهارة"
+   ],
+   "narration": "الفصل لا يعطي صيغة مغلقة لكل متتالية، ولا قالبًا يصلح لكل عبارة. فما يعطيه هو أدوات كشف واختيار: جدول الفروق يكشف متعدّدات الحدود، والجذور تحلّ الأسية، والاستدلال يثبت. والمهارة في اختيار الأداة من شكل المسألة. وهذا ما يُبنى بالتمرين لا بالقراءة.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_sequences--secsequences-conc-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "وصف ونمو وبرهان",
+   "title_en": "Describe, grow, prove",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الحدود الأولى تكشف البنية",
+    "والنوع يحدّد الأداة",
+    "والقالب يثبت"
+   ],
+   "narration": "الخلاصة: فصل المتتاليات يعلّم ثلاث خطوات: الوصف بتعريف تكراري أو صيغة، ثم تحديد معدل النمو، ثم البرهان بالاستدلال أو القوي. والتمرين الشامل يجمعها. والمهارة في اختيار الأداة لا في حفظها.",
+   "reveal_at": "auto",
+   "duration": 23.1
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_sequences--secsequences-conc-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البنى المتقطعة",
+   "title_en": "Discrete Structures Revisited",
+   "title_px": 92,
+   "byline": "القسم التالي · البنى المتقطعة",
+   "url": "/book/discrete-math/ch_structures/index/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي نبدأ الفصل الخامس: البنى المتقطعة.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

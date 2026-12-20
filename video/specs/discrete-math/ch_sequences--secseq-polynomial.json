@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_sequences--secseq-polynomial",
+ "book": "discrete-math",
+ "title": "Polynomial Sequences (المتتاليات متعدّدة الحدود)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 4 (الفصل الرابع · المتتاليات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_sequences--secseq-polynomial.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_sequences--secseq-polynomial-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "المتتاليات متعدّدة الحدود",
+   "title_en": "Polynomial Sequences",
+   "title_px": 104,
+   "byline": "الفصل الرابع · القسم 4.3 · أوسكار ليفن",
+   "lede": "جدول الفروق: كيف تُقرأ درجة متعدّد الحدود من متتالية، وكيف يُلائم متعدّد حدود حدودَها الأولى.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أهداف"
+    },
+    {
+     "value": "4.3",
+     "label": "القسم"
+    },
+    {
+     "value": "1",
+     "label": "جدول فروق"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 26.2,
+   "narration": "القسم الثالث: المتتاليات متعدّدة الحدود. جدول الفروق يكشفها: اطرح حتى تثبت الفروق، فعدد مرات الطرح هو الدرجة. ثم تلائم متعدّد حدود مناسب الدرجة مع الحدود الأولى. وإن لم تثبت الفروق فالمتتالية ليست متعدّدة حدود."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-polynomial-p02",
+   "kicker": "الفكرة",
+   "title": "الفروق",
+   "title_en": "Differences",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "اطرح الحدود المتتالية",
+    "ثم اطرح الفروق",
+    "فالفرق الثابت يكشف الدرجة"
+   ],
+   "narration": "المتتاليات متعدّدة الحدود تُكشف بجدول الفروق: تطرح كل حدّ من الذي بعده، ثم تكرّر الطرح على الفروق نفسها. فإذا وصلت إلى فروق ثابتة فالمتتالية متعدّدة حدود، ودرجتها هي عدد مرات الطرح. فطريقة الكشف بسيطة وميكانيكية، وهذا سبب قوّتها.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-polynomial-p03",
+   "kicker": "الدرجة",
+   "title": "الدرجة",
+   "title_en": "Degree",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "عدد مرات الطرح قبل الثبات",
+    "هو درجة متعدّد الحدود",
+    "فتعرف نوع النمو"
+   ],
+   "narration": "الهدف الأول أن تحدّد أن لمتتالية صيغة مغلقة متعدّدة الحدود انطلاقًا من متتالية فروقها، وأن تحدّد درجة متعدّد الحدود. والدرجة تعطي معدل النمو: درجة أولى خطّي، وثانية تربيعي، وهكذا. فمن عرف الدرجة عرف سلوك المتتالية عند الأعداد الكبيرة.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-polynomial-p04",
+   "kicker": "الملاءمة",
+   "title": "ملاءمة متعدّد حدود",
+   "title_en": "Fitting a polynomial",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "خذ عددًا من الحدود الأولى",
+    "بعدد المجاهيل",
+    "وحلّ المعادلات"
+   ],
+   "narration": "الهدف الثاني أن تلائم متعدّد حدود مناسب الدرجة مع متتالية من الحدود الأولى. فمتعدّد حدود من درجة د له د زائد واحد معاملات، فتحتاج د زائد واحد حدود لتحلّ المعادلات. فالعمل جبري، لكن الجدول يخبرك بالدرجة قبل أن تبدأ. فبلا الجدول تخمّن الدرجة وتخطئ.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-polynomial-p05",
+   "kicker": "العلاقة",
+   "title": "لماذا تظهر",
+   "title_en": "Why they appear",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الفروق الثابتة تعني قوى",
+    "فالحدّ متعدّد حدود",
+    "والصيغة المغلقة نتيجة البنية"
+   ],
+   "narration": "الهدف الثالث أن تشرح كيف تتعلّق المتتاليات متعدّدة الحدود بصيغها المغلقة. والعلاقة أن الفروق الثابتة تعني أن الحدّ يُكتب بمجموع قوى، وهذا هو متعدّد الحدود. فالصيغة المغلقة ليست صدفة بل نتيجة بنية الفروق. وهذا يفسّر لماذا تظهر متعدّدات الحدود في مسائل العدّ والجمع.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-polynomial-p06",
+   "kicker": "الحدّ",
+   "title": "حدود الأداة",
+   "title_en": "Limits of the tool",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "إن لم تثبت الفروق",
+    "فليست متعدّدة حدود",
+    "فانظر إلى النسبة"
+   ],
+   "narration": "الأداة لها حدّ: إن استمرّت الفروق في التغيّر ولم تثبت، فالمتتالية ليست متعدّدة حدود، وعليك أن تنظر إلى النسبة بدل الفرق. فالمتتالية الأسية لا يكشفها جدول الفروق أبدًا. فمن استمرّ في الطرح بلا نهاية ضيّع الوقت في أداة لا تنطبق.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_sequences--secseq-polynomial-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "اطرح حتى تثبت",
+   "title_en": "Subtract until it settles",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الجدول يكشف الدرجة",
+    "والدرجة تعطي النمو",
+    "وإن لم تثبت فليست متعدّدة"
+   ],
+   "narration": "الخلاصة: جدول الفروق يكشف المتتاليات متعدّدة الحدود ودرجتها، والدرجة تعطي معدل النمو. ويُلام متعدّد حدود على الحدود الأولى بحلّ المعادلات. وإن لم تثبت الفروق فالمتتالية ليست متعدّدة حدود، فانظر إلى النسبة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_sequences--secseq-polynomial-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المتتاليات الأسية",
+   "title_en": "Exponential Sequences",
+   "title_px": 92,
+   "byline": "القسم التالي · المتتاليات الأسية",
+   "url": "/book/discrete-math/ch_sequences/secseq-exponential/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي المتتاليات الأسية.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

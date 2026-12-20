@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_sequences--secseq-strong-induction",
+ "book": "discrete-math",
+ "title": "Strong Induction (الاستدلال القوي)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 4 (الفصل الرابع · المتتاليات)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_sequences--secseq-strong-induction.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_sequences--secseq-strong-induction-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "الاستدلال القوي",
+   "title_en": "Strong Induction",
+   "title_px": 104,
+   "byline": "الفصل الرابع · القسم 4.6 · أوسكار ليفن",
+   "lede": "افترض كل ما قبل الحالة لا الحالة وحدها: الفرق عن الاستدلال العادي، ومتى تحتاجه.",
+   "stats": [
+    {
+     "value": "2",
+     "label": "أهداف"
+    },
+    {
+     "value": "4.6",
+     "label": "القسم"
+    },
+    {
+     "value": "1",
+     "label": "فرق دقيق"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 23.8,
+   "narration": "القسم السادس: الاستدلال القوي. فرضه أقوى: العبارة عند كل الحالات الأصغر لا عند واحدة، فيناسب المسائل المتفرّعة كتقطيع المربّع. وهو ليس أقوى منطقيًّا من الاستدلال العادي، بل أسهل صياغة. فالمعيار الوضوح."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-strong-induction-p02",
+   "kicker": "الفرق",
+   "title": "فرض أقوى",
+   "title_en": "A stronger assumption",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الاستدلال يفترض حالة واحدة",
+    "والقوي يفترض كل ما قبلها",
+    "والنتيجة نفسها"
+   ],
+   "narration": "الفرق بين الاستدلال والاستدلال القوي في الفرض: الأول يفترض العبارة عند حالة واحدة، والثاني يفترضها عند كل الحالات الأصغر. والغريب أن الفرض الأقوى لا يجعل البرهان أصعب بل أسهل، لأن عندك ما تستعمله أكثر. فالنتيجة واحدة في الحالتين، والفرق في الطريق.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-strong-induction-p03",
+   "kicker": "المسألة",
+   "title": "تقطيع المربّع",
+   "title_en": "Cutting a square",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مربّع من الورق",
+    "تقطعه إلى مربّعات",
+    "بلا هدر"
+   ],
+   "narration": "مسألة الاستكشاف: مربّع من الورق تريد تقطيعه إلى مربّعات أصغر بلا أي هدر. والسؤال عن عدد القطع وأحجامها. فالحالة الكبيرة لا تُبنى من الحالة التي قبلها وحدها، بل من قطع أصغر بأحجام مختلفة. ولهذا تحتاج فرضًا أقوى من حالة واحدة.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-strong-induction-p04",
+   "kicker": "التطبيق",
+   "title": "كيف يُكتب",
+   "title_en": "How it is written",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "افترض العبارة لكل ما هو أصغر",
+    "ثم اشتغل على الحالة",
+    "فالفرض متاح كله"
+   ],
+   "narration": "الهدف الثاني أن تستعمل الاستدلال القوي لإثبات العبارات. والكتابة تبدأ بأساس قد يحتاج أكثر من حالة، ثم خطوة تفترض العبارة لكل الحالات الأصغر من الحالة المطلوبة. فالمفتاح أن تختار من الفرض ما تحتاجه فعلًا. ولا تحتاج أن تثبت كل الحالات في الخطوة.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-strong-induction-p05",
+   "kicker": "المتى",
+   "title": "متى تحتاجه",
+   "title_en": "When you need it",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "حين تتفرّع الحالة إلى حالات أصغر",
+    "أو تحتاج أكثر من سابقة",
+    "فالافتراض الضعيف لا يكفي"
+   ],
+   "narration": "تحتاج الاستدلال القوي حين تتفرّع الحالة الكبيرة إلى حالات أصغر غير الحالة السابقة مباشرة، أو حين تحتاج أكثر من سابقة واحدة. فحينها لا يكفي فرض الحالة الواحدة. فاعرف من بنية المسألة: إن كانت الخطوة تستدعي حالتين مختلفتين فأنت في القوي لا العادي.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_sequences--secseq-strong-induction-p06",
+   "kicker": "التكافؤ",
+   "title": "هل هما مختلفان حقًّا",
+   "title_en": "Are they really different",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل برهان قوي يمكن صياغته عاديًّا",
+    "بعبارة أقوى",
+    "فالفرق في الصياغة لا في القوة"
+   ],
+   "narration": "المفارقة أن الاستدلال القوي ليس أقوى منطقيًّا: كل برهان قوي يمكن صياغته بالاستدلال العادي بعبارة أقوى، مثل: العبارة تصحّ لكل الحالات حتى الحالة ن. فالفرق في الصياغة والراحة لا في القوة. فاختر ما يجعل البرهان أوضح، فالمعيار هو الوضوح.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_sequences--secseq-strong-induction-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "افترض الأكثر",
+   "title_en": "Assume more",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الفرض يشمل كل ما قبل الحالة",
+    "فيتفرّع البرهان بسهولة",
+    "والقوة الحقيقية في الوضوح"
+   ],
+   "narration": "الخلاصة: الاستدلال القوي يفترض العبارة عند كل الحالات الأصغر لا عند واحدة، فيناسب المسائل المتفرّعة. وهو ليس أقوى منطقيًّا من العادي، بل أسهل صياغة. فاختر بحسب ما يجعل البرهان أوضح.",
+   "reveal_at": "auto",
+   "duration": 23.1
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_sequences--secseq-strong-induction-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خلاصة الفصل",
+   "title_en": "Chapter Summary",
+   "title_px": 92,
+   "byline": "القسم التالي · خلاصة الفصل",
+   "url": "/book/discrete-math/ch_sequences/secsequences-conc/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي خلاصة الفصل.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

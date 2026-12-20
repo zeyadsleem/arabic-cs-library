@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/backmatter--secaddtops-numbth",
+ "book": "discrete-math",
+ "title": "Introduction to Number Theory (مقدمة في نظرية الأعداد)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 6 (الفصل السادس · ملاحق)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/backmatter--secaddtops-numbth.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-backmatter--secaddtops-numbth-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "مقدمة في نظرية الأعداد",
+   "title_en": "Introduction to Number Theory",
+   "title_px": 104,
+   "byline": "الفصل السادس · القسم 6.2 · أوسكار ليفن",
+   "lede": "الأعداد الطبيعية كانت أداة، فنتوقف لنفحصها: القسمة والباقي والأعداد الأولية.",
+   "stats": [
+    {
+     "value": "1",
+     "label": "سؤال"
+    },
+    {
+     "value": "6.2",
+     "label": "القسم"
+    },
+    {
+     "value": "1",
+     "label": "أداة تُفحص"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 23.8,
+   "narration": "الملحق الثاني: مقدمة في نظرية الأعداد. الأعداد الطبيعية كانت أداة طوال الكتاب، والآن نتوقف لفحصها: القسمة والباقي والأعداد الأولية، وأسئلتها البسيطة الصياغة العميقة الحلّ. والملحق مقدمة لا مقرّر، وبها يُختم الكتاب."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-backmatter--secaddtops-numbth-p02",
+   "kicker": "التحوّل",
+   "title": "من الأداة إلى الموضوع",
+   "title_en": "From tool to subject",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "استعملنا الأعداد الطبيعية",
+    "لأن الأشياء تُعدّ صحيحة",
+    "فنتوقف لنفحصها"
+   ],
+   "narration": "استخدمنا الأعداد الطبيعية لحلّ المسائل، وكانت المجموعة المناسبة للعمل بها لأننا تعاملنا دائمًا مع عدد صحيح من الأشياء. فكانت أداة. والآن نتوقف لنفحص هذه الأداة: ما الاكتشافات الرياضية التي يمكن التوصل إليها عن الأعداد الطبيعية نفسها؟ هذا هو سؤال نظرية الأعداد.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-backmatter--secaddtops-numbth-p03",
+   "kicker": "الفرع",
+   "title": "ما تدرسه",
+   "title_en": "What it studies",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "القسمة والباقي",
+    "والأعداد الأولية",
+    "وعلاقات بينها"
+   ],
+   "narration": "نظرية الأعداد فرع يدرس خصائص الأعداد الصحيحة: القسمة والباقي، والأعداد الأولية، والعلاقات بينها. وأسئلتها تبدو بسيطة الصياغة وصعبة الحلّ. وهذا ما يميّزها: يمكن أن تشرح المسألة لطفل، ويقف أمامها الرياضيون قرونًا. فالبساطة في الصياغة لا تعني البساطة في الحلّ.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-backmatter--secaddtops-numbth-p04",
+   "kicker": "الأولية",
+   "title": "الأعداد الأولية",
+   "title_en": "Primes",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لا تقبل القسمة إلا على واحد ونفسها",
+    "وهي لبنات الأعداد",
+    "وتوزيعها سؤال مفتوح"
+   ],
+   "narration": "الأعداد الأولية لا تقبل القسمة إلا على واحد وعلى نفسها، وكل عدد صحيح يُحلّل إلى عوامل أولية تحليلًا وحيدًا. فهي لبنات الأعداد. لكن توزيعها على المستقيم سؤال لم يُحلّ تمامًا. فالمفهوم بسيط والسؤال عميق، وهذا نموذج لما تفعله نظرية الأعداد.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-backmatter--secaddtops-numbth-p05",
+   "kicker": "الاستعمال",
+   "title": "لماذا تهمّ",
+   "title_en": "Why it matters",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "في التشفير",
+    "وفي الخوارزميات",
+    "وفي فهم الأعداد نفسها"
+   ],
+   "narration": "نظرية الأعداد تهمّ في التشفير، لأن كثيرًا من أنظمة الحماية تعتمد على صعوبة مسائل فيها كتحليل الأعداد. وتهمّ في الخوارزميات عند حساب الباقي والقسمة. وتهمّ لذاتها كفهم للأداة التي استعملناها طوال الكتاب. فالفائدة عملية ونظرية معًا.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-backmatter--secaddtops-numbth-p06",
+   "kicker": "الحدّ",
+   "title": "ما لا يفعله الملحق",
+   "title_en": "What the appendix does not do",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مقدمة لا مقرّر",
+    "وأمثلة لا براهين طويلة",
+    "فالباب مفتوح"
+   ],
+   "narration": "هذا الملحق مقدمة لا مقرّر: يعرض المفاهيم والأمثلة، ولا يحاول بناء النظرية كلها. فمن أراد التوسّع وجد هنا الباب لا الغرفة. وهذا مناسب لموضعه في آخر الكتاب: تعريف بما يمكن أن تُكمل به بعد أن أتممت المتن.",
+   "reveal_at": "auto",
+   "duration": 28.5
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-backmatter--secaddtops-numbth-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "أداة تُفحص",
+   "title_en": "A tool examined",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الأعداد الطبيعية صارت موضوعًا",
+    "والقسمة والأولية أساسه",
+    "وأسئلتها بسيطة وعميقة"
+   ],
+   "narration": "الخلاصة: نظرية الأعداد تفحص الأعداد الطبيعية بعد أن استعملناها أداة: القسمة والباقي والأعداد الأولية، وأسئلة بسيطة الصياغة عميقة الحلّ. والملحق مقدمة لا مقرّر. وهو خاتمة مناسبة لكتاب بنى كله على العدّ.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-backmatter--secaddtops-numbth-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الرياضيات المتقطعة: مقدمة مفتوحة",
+   "title_en": "Discrete Mathematics: An Open Introduction",
+   "title_px": 92,
+   "byline": "القسم التالي · الرياضيات المتقطعة: مقدمة مفتوحة",
+   "url": "/book/discrete-math/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "نصل بذلك إلى آخر الكتاب، ونعود إلى صفحته الأولى.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

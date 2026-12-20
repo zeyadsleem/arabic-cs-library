@@ -170,6 +170,9 @@ def main(argv=None):
                     help="ignore the recorded baseline and fail on every row without a spec")
     ap.add_argument("--write-baseline", action="store_true",
                     help="rewrite video/rows-without-specs.tsv from the tree as it stands")
+    ap.add_argument("--prune", action="store_true",
+                    help="drop only the rows a spec now claims, leaving every other line "
+                         "byte-identical; this is the step a batch landing runs")
     args = ap.parse_args(argv)
 
     pages = pages_by_site()
@@ -213,6 +216,7 @@ def main(argv=None):
     for book, count in by_book.most_common():
         print("  %-28s %d" % (book, count))
 
+    stale = []
     problems = ["%s: %s" % (rel, msg) for rel, msg in SPEC_ERRORS]
     for site in stray:
         problems.append("row points at a page the manifest does not build: %s" % site)
@@ -238,8 +242,26 @@ def main(argv=None):
                 print("note: %s is on %s but the map has no row for it; nothing to cover"
                       % (site, os.path.relpath(BASELINE, REPO)))
                 continue
+            stale.append(site)
             problems.append("recorded as having no spec, but a spec claims it now; drop it "
                             "from %s: %s" % (os.path.relpath(BASELINE, REPO), site))
+
+    # A batch landing is what makes these rows stale, so the fix is a flag rather than a
+    # person remembering (main, 20 Dec 2026: three times is a pattern). --prune drops
+    # exactly the rows this run named and leaves every other line byte-identical, which
+    # --write-baseline does not: that one rewrites the file from the tree and takes the
+    # file's own comments with it.
+    if args.prune:
+        if not stale:
+            print("prune: nothing to drop; the list is current")
+            return 0
+        drop = set(stale)
+        lines = open(BASELINE, encoding="utf-8").read().split("\n")
+        kept = [row for row in lines if row.strip() not in drop]
+        open(BASELINE, "w", encoding="utf-8").write("\n".join(kept))
+        print("prune: dropped %d stale row(s) from %s; re-run without --prune to confirm"
+              % (len(drop), os.path.relpath(BASELINE, REPO)))
+        return 0
 
     for line in problems:
         print(line)
