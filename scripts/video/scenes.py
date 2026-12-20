@@ -457,6 +457,23 @@ LICENCE_RE = re.compile(r"(?:CC\s+BY(?:[\s-](?:NC|SA|ND))*\s+\d\.\d"
                         r"|creativecommons\.org/\S+|https?://\S+)")
 
 
+def _isolate_parens(text):
+    """Wrap a bracketed clause in its own directional isolate.
+
+    go-tasker film 6 draws its note as "... in Go — Sriniously (\u0627\u0644\u0645\u0635\u062f\u0631 \u0644\u0627 \u064a\u0630\u0643\u0631 \u062a\u0631\u062e\u064a\u0635\u064b\u0627) \u0627\u0644\u0645\u0643\u062a\u0628\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629...", where
+    the licence parenthetical's own "(" reads as if it brackets the Latin author name: the
+    note's tail before it is Arabic, so the parenthetical joins the Arabic run, and an RTL
+    run puts its logical end at its visual left. The database-foundations cards do not show
+    it because their tail is Latin.
+
+    An isolate pair fixes the class rather than the string: the clause keeps its own
+    direction and cannot merge into whatever run sits beside it, so it reads as a separate
+    clause whether the tail is Arabic or Latin. Reordering the clauses would repair this note
+    and break on the next one.
+    """
+    return re.sub(r"\(([^()]*)\)", "\u2068(\\1)\u2069", text or "")
+
+
 def _words(text):
     """Nowrap word units, with a separator kept interior to the unit around it.
 
@@ -487,7 +504,8 @@ def _words(text):
     for unit in units:
         if not unit:
             continue
-        if LICENCE_RE.search(unit.replace("\u00a0", " ")):
+        unit = _isolate_parens(unit)
+        if LICENCE_RE.search(unit.replace("\u00a0", " ").replace("\u2068", "").replace("\u2069", "")):
             out.append('<span data-note-atom="licence" style="white-space:nowrap">%s</span>'
                        % esc_isolated(unit))
         else:
