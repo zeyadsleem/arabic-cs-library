@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--navigation-links",
+  "book": "tanstack-router",
+  "title": "Navigation Links (روابط التنقّل)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 4 (الدرس الرابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-navigation-links-p01",
+      "kicker": "النقص",
+      "kicker_en": "The gap",
+      "title": "لا روابط",
+      "title_en": "No links",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الموجّه يعمل",
+        "لكن لا رابط ينقل المستخدم",
+        "فالصفحات معزولة"
+      ],
+      "narration": "في الدرس السابق بنينا موجّهًا يعمل، لكن المستخدم لا يستطيع الانتقال بين صفحاته لعدم وجود أي رابط.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-router-navigation-links-p02",
+      "kicker": "الشريط",
+      "kicker_en": "The bar",
+      "title": "تنقّل مشترك",
+      "title_en": "A shared bar",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "شريط تنقّل مشترك",
+        "مربوط بمكوّن الرابط",
+        "في كل صفحة"
+      ],
+      "narration": "نضيف شريط تنقّل مشتركًا ونربطه بصفحات التطبيق عبر مكوّن الرابط الخاص بالمكتبة.",
+      "duration": 8.2
+    },
+    {
+      "template": "section",
+      "id": "ts-router-navigation-links-p03",
+      "kicker": "الأمان",
+      "kicker_en": "Type safety",
+      "title": "رابط لا يقبل مسارًا وهميًا",
+      "title_en": "A link that refuses",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التنقّل آمن الأنواع",
+        "فالمسار غير الموجود يُرفض",
+        "قبل أن يصل المتصفّح"
+      ],
+      "narration": "التنقّل في هذه المكتبة آمن الأنواع، وأمان الأنواع هنا شرط لا رفاهية: الرابط يرفض المسارات غير الموجودة قبل أن تصل إلى المتصفّح.",
+      "duration": 14.6
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-navigation-links-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الموجّه بالملفات",
+      "title_en": "File Based Router",
+      "title_px": 88,
+      "byline": "الدرس الخامس · الموجّه بالملفات",
+      "url": "/book/tanstack-router/router/file-based-router",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن الموجّه بالملفات.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--navigation-links.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

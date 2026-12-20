@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--notes-on-form-submission",
+  "book": "tanstack-form",
+  "title": "Notes on Form Submission (ملاحظات على إرسال النموذج: المدخل والمخرَج والبيانات الوصفية)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 14 (الدرس الرابع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-notes-on-form-submission-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "خيار حاضر لا يفعل",
+      "title_en": "An option that did nothing",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بنينا استمارة كاملة",
+        "وخيار الإرسال حاضر",
+        "لكنه يطبع في الطرفية فقط"
+      ],
+      "narration": "بنينا في الدروس السابقة استمارة تسجيل كاملة، وكان خيار الإرسال حاضرًا منذ البداية لكنه لم يكن يفعل شيئًا يُذكر سوى الطباعة في الطرفية.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "ts-form-notes-on-form-submission-p02",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "ما الذي يصل",
+      "title_en": "What arrives",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ما الذي تصل إليه دالة الإرسال",
+        "وما شكل القيم",
+        "وما البيانات الوصفية معها"
+      ],
+      "narration": "نتوقّف عنده ونسأل سؤالًا واحدًا: ما الذي يصل إلى دالة الإرسال من القيم والبيانات الوصفية.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "ts-form-notes-on-form-submission-p03",
+      "kicker": "النتيجة",
+      "kicker_en": "The outcome",
+      "title": "المدخل والمخرج",
+      "title_en": "Input and output",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المدخل شكل الاستمارة",
+        "والمخرج ما تعيده الدالة",
+        "والحالة تُحدَّث بعده"
+      ],
+      "narration": "الدرس يفصل بين مدخل دالة الإرسال وشكل الاستمارة وبين ما تعيده، وبين ما تُحدَّث به حالة الاستمارة بعد الإرسال.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-notes-on-form-submission-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "استخدام مكوّنات shadcn: حين تتغيّر الواجهة ويبقى العقد",
+      "title_en": "Using shadcn Components",
+      "title_px": 88,
+      "byline": "الدرس الخامس عشر · استخدام مكوّنات shadcn: حين تتغيّر الواجهة ويبقى العقد",
+      "url": "/book/tanstack-form/form/using-shadcn-components",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن استخدام مكوّنات shadcn: حين تتغيّر الواجهة ويبقى العقد.",
+      "duration": 10.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--notes-on-form-submission.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

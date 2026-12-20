@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--catch-all-routes",
+  "book": "tanstack-router",
+  "title": "Catch-All Routes (المسارات الشاملة)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 11 (الدرس الحادي عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-catch-all-routes-p01",
+      "kicker": "الحاجة",
+      "kicker_en": "The need",
+      "title": "عنوان يشبه مسار ملف",
+      "title_en": "A file-like address",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل ما بعد مقطع هو عنوان ملف",
+        "فتصير مقاطع كثيرة",
+        "لا يكفيها معامل واحد"
+      ],
+      "narration": "مسارات تشبه مسار ملف، كعنوان فيه مجلدات واسم ملف، تجعل كل ما بعد المقطع عنوانًا واحدًا لا يكفيه معامل واحد.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "ts-router-catch-all-routes-p02",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "المسار الملتقِط",
+      "title_en": "The splat route",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مسار يأخذ الباقي كله",
+        "ويُسمّى المسار الملتقِط",
+        "فيلتقط كل المقاطع"
+      ],
+      "narration": "الحل مسار ملتقِط يأخذ الباقي كله، فيلتقط كل المقاطع بعد موضعه في عنوان واحد.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "ts-router-catch-all-routes-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "The use",
+      "title": "عند الحاجة للباقي",
+      "title_en": "When you need the rest",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "استخدمه حين لا تعرف عدد المقاطع",
+        "أو حين يكون الباقي قيمة واحدة",
+        "ولا تخلطه بالمعامل العادي"
+      ],
+      "narration": "يُستخدم حين لا تعرف عدد المقاطع أو حين يكون الباقي كله قيمة واحدة، ولا يُخلط بالمعامل العادي الذي يلتقط مقطعًا واحدًا.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-catch-all-routes-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المعاملات الاختيارية",
+      "title_en": "Optional Parameters",
+      "title_px": 88,
+      "byline": "الدرس الثاني عشر · المعاملات الاختيارية",
+      "url": "/book/tanstack-router/router/optional-parameters",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن المعاملات الاختيارية.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--catch-all-routes.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

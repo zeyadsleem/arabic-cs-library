@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--async-validations",
+  "book": "tanstack-form",
+  "title": "Async Validations (التحقّق غير المتزامن من الصحة)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 9 (الدرس التاسع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-async-validations-p01",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "المتصفّح لا يعرف",
+      "title_en": "The browser cannot know",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قواعدنا تحكم على قيمة بين يدينا",
+        "طولها أو شكلها",
+        "وذلك يكفي أحيانًا"
+      ],
+      "narration": "معظم قواعد التحقق تحكم على قيمة بين يديك: طولها أو شكلها أو مساواتها لقيمة أخرى.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "ts-form-async-validations-p02",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "الجواب عند الخادم",
+      "title_en": "The answer is on the server",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "هل الاسم مستخدم من قبل",
+        "وهل البريد مسجّل",
+        "لا يُعرف إلا بطلب شبكة"
+      ],
+      "narration": "ثمة أسئلة لا يملك المتصفّح جوابها أصلًا لأن الجواب عند الخادم وحده: هل هذا الاسم مستخدم من قبل، وهل هذا البريد مسجّل.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "ts-form-async-validations-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "تحقّق ينتظر",
+      "title_en": "Validation that waits",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "محقّق يُعيد وعدًا",
+        "فتنتظر الاستمارة الجواب",
+        "وتعرض ما وصل"
+      ],
+      "narration": "المحقّق غير المتزامن يُعيد وعدًا، فتنتظر الاستمارة الجواب وتتعامل معه كما تتعامل مع أي محقّق آخر.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-async-validations-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحقّق الديناميكي من الصحة",
+      "title_en": "Dynamic Validations",
+      "title_px": 88,
+      "byline": "الدرس العاشر · التحقّق الديناميكي من الصحة",
+      "url": "/book/tanstack-form/form/dynamic-validations",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التحقّق الديناميكي من الصحة.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--async-validations.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

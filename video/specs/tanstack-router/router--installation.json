@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--installation",
+  "book": "tanstack-router",
+  "title": "Installation (التثبيت (Installation))",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 2 (الدرس الثاني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-installation-p01",
+      "kicker": "الحلقة",
+      "kicker_en": "The loop",
+      "title": "أربع خطوات صغيرة",
+      "title_en": "Four small steps",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أنشئ المشروع",
+        "ثم ثبّت الحزم",
+        "ثم عدّل الإعداد وشغّل"
+      ],
+      "narration": "الدرس حلقة صغيرة من أربع خطوات: إنشاء مشروع، ثم تثبيت الحزم، ثم تعديل ملف الإعدادات، ثم تشغيل التطبيق للتأكد أن شيئًا لم ينكسر.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "ts-router-installation-p02",
+      "kicker": "الترتيب",
+      "kicker_en": "The order",
+      "title": "الترتيب يهمّ",
+      "title_en": "Order matters",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل خطأ في الترتيب يظهر",
+        "في المتصفّح مباشرةً",
+        "فالترتيب جزء من الدرس"
+      ],
+      "narration": "ترتيب الخطوات يهمّ، فأي خطأ في الترتيب يظهر مباشرة في المتصفّح، ولهذا تُكتب الخطوات مرتّبة لا مجموعة.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-router-installation-p03",
+      "kicker": "النهاية",
+      "kicker_en": "The end",
+      "title": "مشروع يعمل",
+      "title_en": "A project that runs",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الدرس ينتهي بمشروع",
+        "يُشغَّل ويظهر",
+        "فتكون الأرضية جاهزة"
+      ],
+      "narration": "الدرس ينتهي بمشروع يعمل ويظهر في المتصفّح، فيكون قد أعطاك أرضية جاهزة لكل ما بعده.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-installation-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الموجّه المبني على الكود",
+      "title_en": "Code Based Router",
+      "title_px": 88,
+      "byline": "الدرس الثالث · الموجّه المبني على الكود",
+      "url": "/book/tanstack-router/router/code-based-router",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن الموجّه المبني على الكود.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--installation.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

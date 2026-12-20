@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--ignored-folders",
+  "book": "tanstack-router",
+  "title": "Ignored Folders (المجلدات المتجاهلة ومجموعات المسارات)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 8 (الدرس الثامن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-ignored-folders-p01",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "كل ملف مسار",
+      "title_en": "Everything is a route",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل مجلد داخل routes",
+        "يصير جزءًا من الشجرة",
+        "وهذا ما لا تريده دائمًا"
+      ],
+      "narration": "القاعدة أن أي مجلد أو ملف داخل مجلد المسارات يصير جزءًا من شجرة المسارات، وهذا ما لا تريده دائمًا.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-router-ignored-folders-p02",
+      "kicker": "الاستثناء",
+      "kicker_en": "The exception",
+      "title": "شرطة في البداية",
+      "title_en": "A leading dash",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بادئة الشرطة تتجاهله",
+        "فلا يصير مسارًا",
+        "ويبقى بجوار صفحته"
+      ],
+      "narration": "بادئة الشرطة تجعل المولِّد يتجاهل المجلد تمامًا، فلا يحوّله إلى مسار، ويبقى ما فيه بجوار صفحته للتنظيم.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-router-ignored-folders-p03",
+      "kicker": "الفائدة",
+      "kicker_en": "The benefit",
+      "title": "تجاور الشيفرة",
+      "title_en": "Colocation",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مكوّنات الصفحة بجوارها",
+        "فتُقرأ الشيفرة معًا",
+        "ويقلّ التنقّل بين الملفات"
+      ],
+      "narration": "الفائدة أن مكوّنات الصفحة تبقى بجوار ملف مسارها، فتُقرأ الشيفرة معًا ويقلّ التنقّل بين الملفات.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-ignored-folders-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المسارات المسطحة",
+      "title_en": "Flat Routes",
+      "title_px": 88,
+      "byline": "الدرس التاسع · المسارات المسطحة",
+      "url": "/book/tanstack-router/router/flat-routes",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن المسارات المسطحة.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--ignored-folders.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--field-level-validations",
+  "book": "tanstack-form",
+  "title": "Field Level Validations (التحقّق من الصحة على مستوى الحقل)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 7 (الدرس السابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-field-level-validations-p01",
+      "kicker": "الحالة",
+      "kicker_en": "The state",
+      "title": "تقبل كل شيء",
+      "title_en": "Accepts anything",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اسم من حرف واحد",
+        "وحقل فارغ",
+        "وقيمة لا معنى لها"
+      ],
+      "narration": "حتى هذه اللحظة تقبل استمارتنا كل ما يُكتب فيها: اسم من حرف واحد، وحقل فارغ، وقيمة لا معنى لها.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-form-field-level-validations-p02",
+      "kicker": "الطبقة",
+      "kicker_en": "The layer",
+      "title": "قاعدة يملكها الحقل",
+      "title_en": "A rule the field owns",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "محقّق على مستوى الحقل",
+        "يُعلن في إعداد الحقل",
+        "ويحكم على قيمته وحدها"
+      ],
+      "narration": "نضيف أول طبقة حماية: قاعدة يملكها الحقل نفسه وتُشغَّل في اللحظة التي نختارها لا في اللحظة التي تفرضها المكتبة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-form-field-level-validations-p03",
+      "kicker": "التوقيت",
+      "kicker_en": "Timing",
+      "title": "نحن نختار",
+      "title_en": "We choose when",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عند كل ضغطة مفتاح",
+        "أو عند مغادرة الحقل",
+        "أو عند الإرسال"
+      ],
+      "narration": "المحقّق يُعلن في إعداد الحقل مع توقيت تشغيله: عند كل ضغطة مفتاح، أو عند مغادرة الحقل، أو عند الإرسال وحده.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-field-level-validations-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحقّق من الصحة على مستوى الاستمارة",
+      "title_en": "Form Level Validations",
+      "title_px": 88,
+      "byline": "الدرس الثامن · التحقّق من الصحة على مستوى الاستمارة",
+      "url": "/book/tanstack-form/form/form-level-validations",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التحقّق من الصحة على مستوى الاستمارة.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--field-level-validations.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

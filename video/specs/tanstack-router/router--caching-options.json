@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--caching-options",
+  "book": "tanstack-router",
+  "title": "Caching Options (خيارات التخزين المؤقّت)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 31 (الدرس الحادي والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-caching-options-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "سلوك افتراضي",
+      "title_en": "Default behaviour",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مسار يجلب كلمة عشوائية",
+        "يُشغَّل عند الزيارة",
+        "ويُستبق عند التمرير"
+      ],
+      "narration": "من دروس المُحمِّل والتحميل المسبق صار مسار يجلب كلمة عشوائية من واجهة خارجية، يُشغَّل عند الزيارة ويُستبق عند التمرير فوق رابطه.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-router-caching-options-p02",
+      "kicker": "الافتراضي",
+      "kicker_en": "The default",
+      "title": "الموجّه يقرّر",
+      "title_en": "The router decides",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "النتائج تُحفظ في الذاكرة",
+        "والموجّه وحده",
+        "يقرّر متى يعيد الطلب"
+      ],
+      "narration": "كل هذا كان سلوكًا افتراضيًّا لم نضبطه: النتائج تُحفظ في الذاكرة المؤقّتة، ويقرّر الموجّه وحده متى يعيد طلبها بصمت.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-router-caching-options-p03",
+      "kicker": "التحكّم",
+      "kicker_en": "The control",
+      "title": "الأزمنة بيدك",
+      "title_en": "Timing in your hands",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "متى تُعدّ النتيجة قديمة",
+        "ومتى تُعاد",
+        "بخيارات معلنة"
+      ],
+      "narration": "في هذا الدرس نتسلّم الأزمنة بأيدينا: متى تُعدّ نتيجة الجلب قديمة، ومتى تُعاد، وخيارات معلنة تحكم ذلك.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-caching-options-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حماية المسارات",
+      "title_en": "Protecting Routes",
+      "title_px": 88,
+      "byline": "الدرس الثاني والثلاثون · حماية المسارات",
+      "url": "/book/tanstack-router/router/protecting-routes",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن حماية المسارات.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--caching-options.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

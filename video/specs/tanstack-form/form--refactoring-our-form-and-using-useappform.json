@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--refactoring-our-form-and-using-useappform",
+  "book": "tanstack-form",
+  "title": "Refactoring Our Form & Using useAppForm (إعادة هيكلة الاستمارة وبناء خُطّاف `useAppForm`)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 16 (الدرس السادس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-refactoring-our-form-and-using-useappform-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "استمارة تعمل",
+      "title_en": "A working form",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تحقّق على مستويين",
+        "وعنوان متداخل ومصفوفة مهارات",
+        "وخيار للموافقة وزرّا إرسال"
+      ],
+      "narration": "استمارة التسجيل التي بنيناها تعمل: تحقّق على مستوى الحقل وعلى مستوى الاستمارة، وعنوان متداخل، ومصفوفة مهارات، وخيار للموافقة.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-form-refactoring-our-form-and-using-useappform-p02",
+      "kicker": "الثمن",
+      "kicker_en": "The cost",
+      "title": "ملف ضخم",
+      "title_en": "A bloated file",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نحو أربعمئة سطر",
+        "ومعظمها ليس منطقًا",
+        "بل شيفرة قالبية متكرّرة"
+      ],
+      "narration": "لكن ثمنها ظاهر في حجم الملف: نحو أربعمئة سطر، ومعظمها ليس منطقًا يخص هذه الاستمارة بل شيفرة قالبية متكرّرة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-form-refactoring-our-form-and-using-useappform-p03",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "خطّاف واحد",
+      "title_en": "One hook",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خطّاف مخصّص للاستمارة",
+        "يُبنى مرة",
+        "ثم تستعمله كل استمارة"
+      ],
+      "narration": "الحل إعادة الهيكلة إلى خطّاف مخصّص يُبنى مرة، ثم تستعمله كل استمارة فتحصل على السلوك نفسه بلا تكرار.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-refactoring-our-form-and-using-useappform-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء مكوّنات حقول قابلة لإعادة الاستخدام",
+      "title_en": "Creating Reusable Field Components",
+      "title_px": 88,
+      "byline": "الدرس السابع عشر · بناء مكوّنات حقول قابلة لإعادة الاستخدام",
+      "url": "/book/tanstack-form/form/creating-reusable-field-components",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن بناء مكوّنات حقول قابلة لإعادة الاستخدام.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--refactoring-our-form-and-using-useappform.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

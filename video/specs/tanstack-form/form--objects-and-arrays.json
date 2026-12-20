@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--objects-and-arrays",
+  "book": "tanstack-form",
+  "title": "Objects & Arrays (الكائنات والمصفوفات والقيم المنطقية)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 6 (الدرس السادس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-objects-and-arrays-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "حقول مسطّحة",
+      "title_en": "Flat fields",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل ما بنيناه حقول مسطّحة",
+        "سلسلة واحدة",
+        "يقابلها عنصر واحد"
+      ],
+      "narration": "كل ما بنيناه حتى الآن حقول مسطّحة: سلسلة نصية واحدة يقابلها عنصر إدخال واحد.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "ts-form-objects-and-arrays-p02",
+      "kicker": "التوسّع",
+      "kicker_en": "The expansion",
+      "title": "ثلاثة اتجاهات",
+      "title_en": "Three directions",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عنوان كائن مستقل",
+        "وقائمة مهارات مفتوحة الطول",
+        "وموافقة لا تحتمل إلا نعم أو لا"
+      ],
+      "narration": "الاستمارة الحقيقية نادرًا ما تكون مسطّحة: فيها عنوان بريد كائن مستقل، وقائمة مهارات لا تعرف طولها قبل أن يملأها المستخدم، وموافقة على الشروط.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "ts-form-objects-and-arrays-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "أنواع تتّسع",
+      "title_en": "Types that widen",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نوع الاستمارة يتّسع",
+        "فيعرف كل حقل موضعه",
+        "في الكائن أو المصفوفة"
+      ],
+      "narration": "الدرس يوسّع نوع الاستمارة في الاتجاهات الثلاثة، فيعرف كل حقل موضعه في الكائن أو المصفوفة، وتعمل الإضافة والحذف على العناصر.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-objects-and-arrays-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحقّق من الصحة على مستوى الحقل",
+      "title_en": "Field Level Validations",
+      "title_px": 88,
+      "byline": "الدرس السابع · التحقّق من الصحة على مستوى الحقل",
+      "url": "/book/tanstack-form/form/field-level-validations",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التحقّق من الصحة على مستوى الحقل.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--objects-and-arrays.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

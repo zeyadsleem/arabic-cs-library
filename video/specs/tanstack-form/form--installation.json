@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--installation",
+  "book": "tanstack-form",
+  "title": "Installation (تثبيت TanStack Form وإعداد أدوات التطوير)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 2 (الدرس الثاني)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-installation-p01",
+      "kicker": "الأرضية",
+      "kicker_en": "The ground",
+      "title": "مشروع ثم ثلاث حزم",
+      "title_en": "A project, then three packages",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مشروع React بالأنواع",
+        "يبينه أداة البناء",
+        "ثم ثلاث حزم"
+      ],
+      "narration": "قبل أن نكتب أول استمارة نحتاج أرضية صالحة: مشروع React مع TypeScript يبنيه Vite، ثم ثلاث حزم من TanStack تُضاف إليه.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-form-installation-p02",
+      "kicker": "الحزم",
+      "kicker_en": "The packages",
+      "title": "ثلاث حزم مختلفة",
+      "title_en": "Three different packages",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "واحدة تحمل منطق الاستمارات",
+        "وواحدة تبني لوحة الأدوات",
+        "وواحدة تربط بينهما"
+      ],
+      "narration": "الحزم ليست واحدة: واحدة تحمل منطق الاستمارات نفسها، وواحدة تبني لوحة أدوات التطوير، وواحدة تربط الاستمارات بهذه اللوحة.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-form-installation-p03",
+      "kicker": "اللوحة",
+      "kicker_en": "The panel",
+      "title": "مركّبة في نقطة واحدة",
+      "title_en": "Mounted once",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نثبّت الثلاث",
+        "ونركّب اللوحة",
+        "في نقطة واحدة من التطبيق"
+      ],
+      "narration": "نثبّت الحزم الثلاث ونركّب اللوحة في نقطة واحدة، فتكون الأرضية جاهزة لبقية الدروس.",
+      "duration": 8.9
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-installation-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أوّل استمارة: مثيل النموذج وتوصيل الحقول",
+      "title_en": "First Form",
+      "title_px": 88,
+      "byline": "الدرس الثالث · أوّل استمارة: مثيل النموذج وتوصيل الحقول",
+      "url": "/book/tanstack-form/form/first-form",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن أوّل استمارة: مثيل النموذج وتوصيل الحقول.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--installation.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

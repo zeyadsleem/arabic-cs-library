@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--caching",
+  "book": "tanstack-router",
+  "title": "Caching (التخزين المؤقّت)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 30 (الدرس الثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-caching-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "ذاكرة مدمجة",
+      "title_en": "A built-in cache",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الموجّه يحمل ذاكرة مؤقّتة",
+        "لمسارات زارها المستخدم",
+        "فتُقدَّم بياناتها فورًا"
+      ],
+      "narration": "يرافق الموجّه ذاكرة مؤقّتة مدمجة: بيانات مسار زرته قبل قليل تُقدَّم فورًا بينما يُعاد جلبها في الخلفية.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-router-caching-p02",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "تختفي مع التحديث",
+      "title_en": "Gone on refresh",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كلها تختفي",
+        "بمجرّد تحديث الصفحة",
+        "فهي ذاكرة جلسة"
+      ],
+      "narration": "هذه الذاكرة تختفي كلها بمجرّد تحديث الصفحة، فهي ذاكرة جلسة لا مخزن دائم.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "ts-router-caching-p03",
+      "kicker": "المفتاح",
+      "kicker_en": "The key",
+      "title": "تبعيات معلنة",
+      "title_en": "Declared dependencies",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مفتاح كل قيمة مخزَّنة",
+        "يقوم على تبعيات معلنة",
+        "فلا تختلط ذاكرة بذاكرة"
+      ],
+      "narration": "مفتاح كل قيمة مخزَّنة يقوم على تبعيات معلنة، فلا تختلط ذاكرة قيمة بذاكرة غيرها.",
+      "duration": 9.5
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-caching-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "خيارات التخزين المؤقّت",
+      "title_en": "Caching Options",
+      "title_px": 88,
+      "byline": "الدرس الحادي والثلاثون · خيارات التخزين المؤقّت",
+      "url": "/book/tanstack-router/router/caching-options",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن خيارات التخزين المؤقّت.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--caching.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

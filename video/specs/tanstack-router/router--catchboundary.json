@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--catchboundary",
+  "book": "tanstack-router",
+  "title": "CatchBoundary (حدّ أخطاء يقتصر على جزءٍ من الصفحة مع CatchBoundary)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 27 (الدرس السابع والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-catchboundary-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "تعليقات في وعد",
+      "title_en": "Comments in a promise",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التعليقات تُحمَّل في وعد",
+        "لا ينتظره المُحمِّل",
+        "فيتصيَّر المسار فورًا"
+      ],
+      "narration": "صارت تعليقات المنشور تُحمَّل في وعد لا ينتظره المُحمِّل، فيتصيَّر مسار المنشور فور جهوزيته ويبقى صندوق التعليقات في حالة انتظار.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "ts-router-catchboundary-p02",
+      "kicker": "النسق",
+      "kicker_en": "The pattern",
+      "title": "حدّ يلفّ المسار",
+      "title_en": "A boundary around the route",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل خطأ في التحميل أو التصيير",
+        "يلتقطه حدّ الأخطاء",
+        "الذي يلفّ المسار"
+      ],
+      "narration": "في درس معالجة الأخطاء بنينا نسقًا يجري عند الفشل: كل خطأ يحدث عند تحميل المسار أو أثناء تصييره يلتقطه حدّ الأخطاء الذي يلفّ المسار.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "id": "ts-router-catchboundary-p03",
+      "kicker": "الحدّ المحلي",
+      "kicker_en": "The local boundary",
+      "title": "خطأ في جزء",
+      "title_en": "An error in one part",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "حدّ يقتصر على جزء من الصفحة",
+        "فلا يسقط المسار كله",
+        "بسبب تعليقات فقط"
+      ],
+      "narration": "الحدّ المحلي يقتصر على جزء من الصفحة، فلا يسقط المسار كله بسبب فشل التعليقات وحدها.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-catchboundary-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تقسيم الشيفرة",
+      "title_en": "Code Splitting",
+      "title_px": 88,
+      "byline": "الدرس الثامن والعشرون · تقسيم الشيفرة",
+      "url": "/book/tanstack-router/router/code-splitting",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن تقسيم الشيفرة.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--catchboundary.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

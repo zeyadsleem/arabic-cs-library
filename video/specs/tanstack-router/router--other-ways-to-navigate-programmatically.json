@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--other-ways-to-navigate-programmatically",
+  "book": "tanstack-router",
+  "title": "Other ways to Navigate Programmatically (طرق أخرى للتنقّل البرمجي)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 17 (الدرس السابع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-other-ways-to-navigate-programmatically-p01",
+      "kicker": "الأصل",
+      "kicker_en": "The default",
+      "title": "الرابط أولًا",
+      "title_en": "Links first",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الرابط هو الأصل",
+        "لسهولة الوصول والتجربة",
+        "فلا تستبدله بلا سبب"
+      ],
+      "narration": "الأصل في التنقّل أن يُبنى على الروابط الصريحة، فهو الخيار الأمثل لسهولة الوصول وتجربة المستخدم.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "ts-router-other-ways-to-navigate-programmatically-p02",
+      "kicker": "الحاجة",
+      "kicker_en": "The need",
+      "title": "حين يتعذّر الرابط",
+      "title_en": "When a link cannot work",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بعد إرسال استمارة",
+        "أو بعد عملية غير متزامنة",
+        "أو توجيه شرطي أثناء التصيير"
+      ],
+      "narration": "هناك حالات يتعذّر فيها الرابط: التوجيه بعد إرسال استمارة، أو بعد اكتمال عملية غير متزامنة، أو توجيه شرطي أثناء التصيير.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "ts-router-other-ways-to-navigate-programmatically-p03",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "خطّاف التوجيه",
+      "title_en": "The navigation hook",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خطّاف توجيه برمجي",
+        "داخل المكوّنات",
+        "والتنقّل المباشر عبر الموجّه"
+      ],
+      "narration": "الحل خطّاف توجيه برمجي يُستدعى داخل المكوّنات، وإمكانية التنقّل المباشر عبر كائن الموجّه نفسه.",
+      "duration": 9.5
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-other-ways-to-navigate-programmatically-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "السياق (Context)",
+      "title_en": "Context",
+      "title_px": 88,
+      "byline": "الدرس الثامن عشر · السياق (Context)",
+      "url": "/book/tanstack-router/router/context",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن السياق (Context).",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--other-ways-to-navigate-programmatically.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

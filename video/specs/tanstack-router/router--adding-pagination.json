@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--adding-pagination",
+  "book": "tanstack-router",
+  "title": "Adding Pagination (إضافة ترقيم الصفحات)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 21 (الدرس الحادي والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-adding-pagination-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "العنوان يحدّد الصفحة",
+      "title_en": "The address picks the page",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عنوان فيه رقم صفحة",
+        "يعرض ما بعده",
+        "فالترقيم في العنوان"
+      ],
+      "narration": "نجعل العنوان هو من يحدّد أي صفحة تُعرض، فالترقيم يحكمه معامل بحث في العنوان.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "ts-router-adding-pagination-p02",
+      "kicker": "الخطوة الأولى",
+      "kicker_en": "First step",
+      "title": "تحقّق من الطبقة",
+      "title_en": "Check the data layer",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تأكد أن دالة الجلب تدعم الترقيم",
+        "فلا تكتب شيفرة جديدة",
+        "هناك"
+      ],
+      "narration": "أولًا نتحقق أن دالة الجلب تدعم الترقيم أصلًا في طبقة البيانات، فلا نكتب أي شيفرة جديدة هناك.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-router-adding-pagination-p03",
+      "kicker": "الخطوة الثانية",
+      "kicker_en": "Second step",
+      "title": "سجّل المعامل",
+      "title_en": "Register the parameter",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "سجّل معامل الصفحة للمسار",
+        "مع تحقق بمخطط",
+        "ثم اقرأه في الدالة"
+      ],
+      "narration": "ثانيًا نسجّل معامل الصفحة معاملَ بحث للمسار مع التحقق من صحته بمخطط، ثم نقرأه في دالة التحميل.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-adding-pagination-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحميل المتوازي: صفحة التدوينة المفردة",
+      "title_en": "Loading Data in Parallel: Single Blog Post Page",
+      "title_px": 88,
+      "byline": "الدرس الثاني والعشرون · التحميل المتوازي: صفحة التدوينة المفردة",
+      "url": "/book/tanstack-router/router/loading-data-in-parallel-single-blog-post-page",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التحميل المتوازي: صفحة التدوينة المفردة.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--adding-pagination.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

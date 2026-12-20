@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--first-form",
+  "book": "tanstack-form",
+  "title": "First Form (أوّل استمارة: مثيل النموذج وتوصيل الحقول)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 3 (الدرس الثالث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-first-form-p01",
+      "kicker": "الاستمارة",
+      "kicker_en": "The form",
+      "title": "تسجيل كامل",
+      "title_en": "A full signup form",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اسم أول واسم أخير",
+        "وعمر وبريد وكلمة سر",
+        "وتأكيدها"
+      ],
+      "narration": "نبني أول استمارة حقيقية: استمارة تسجيل فيها اسم أول واسم أخير وعمر وبريد وكلمة سر وتأكيدها.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "ts-form-first-form-p02",
+      "kicker": "التنوّع",
+      "kicker_en": "The variety",
+      "title": "كل أشكال البيانات",
+      "title_en": "Every data shape",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ثم عنوان متداخل",
+        "ومصفوفة مهارات",
+        "وخيار للموافقة"
+      ],
+      "narration": "التنوّع مقصود: بعد الحقول البسيطة عنوان متداخل ومصفوفة مهارات وخيار منطقي للموافقة، فالنوع الذي نكتبه في الأعلى يغطي كل أشكال البيانات.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-form-first-form-p03",
+      "kicker": "الربط",
+      "kicker_en": "The wiring",
+      "title": "مثيل وتوصيل",
+      "title_en": "Instance and connection",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مثيل للاستمارة",
+        "يُبنى مرة",
+        "ثم توصيل كل حقل به"
+      ],
+      "narration": "ننشئ مثيل الاستمارة مرة واحدة ثم نوصل كل حقل به، فتقرأ الحقول قيمها وتكتبها من الموضع نفسه.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-first-form-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بيانات الحقل الوصفية: ماذا تعرف الاستمارة عن حقولك؟",
+      "title_en": "Fields Meta Data",
+      "title_px": 88,
+      "byline": "الدرس الرابع · بيانات الحقل الوصفية: ماذا تعرف الاستمارة عن حقولك؟",
+      "url": "/book/tanstack-form/form/fields-meta-data",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن بيانات الحقل الوصفية: ماذا تعرف الاستمارة عن حقولك؟.",
+      "duration": 10.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--first-form.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

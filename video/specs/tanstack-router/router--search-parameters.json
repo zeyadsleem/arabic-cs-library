@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--search-parameters",
+  "book": "tanstack-router",
+  "title": "Search Parameters (معاملات البحث)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 13 (الدرس الثالث عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-search-parameters-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "حالة تضيع",
+      "title_en": "State that vanishes",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تصفية وترقيم وترتيب",
+        "حالة تنتهي مع الصفحة",
+        "إن عاشت في مكوّن وحده"
+      ],
+      "narration": "كثير من التطبيقات حالة لا تنتهي: تصفية وترقيم وترتيب، وحين تُخزَّن في حالة المكوّن وحده تفقدها عند مغادرة الصفحة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-router-search-parameters-p02",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "الحالة في العنوان",
+      "title_en": "State in the address",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تُخزَّن في معاملات البحث",
+        "فتُشارَك وتُحفظ",
+        "وتعود كما كانت"
+      ],
+      "narration": "حين تعيش الحالة في عنوان الصفحة يمكنك مشاركة الرابط وحفظه وفتحه في تبويب جديد، فتجده بالحالة نفسها.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-router-search-parameters-p03",
+      "kicker": "الأمان",
+      "kicker_en": "Type safety",
+      "title": "تحقّق يكشف الخطأ",
+      "title_en": "Validation catches typos",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "دالة تحقّق للمعاملات",
+        "تعطي أمان أنواع",
+        "فتظهر الأخطاء مبكرًا"
+      ],
+      "narration": "الدرس يعلّم كيف تمرّر المعاملات وتقرأها وتتحقّق منها، فينشأ أمان أنواع يكشف أخطاء الكتابة قبل أن تصل إلى المستخدم.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-search-parameters-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحقّق من معاملات البحث بـZod",
+      "title_en": "Validating Search Params with Zod",
+      "title_px": 88,
+      "byline": "الدرس الرابع عشر · التحقّق من معاملات البحث بـZod",
+      "url": "/book/tanstack-router/router/validating-search-params-with-zod",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التحقّق من معاملات البحث بـZod.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--search-parameters.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--handling-search-params-errors",
+  "book": "tanstack-router",
+  "title": "Handling Search Params Errors (معالجة أخطاء معاملات البحث)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 15 (الدرس الخامس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-handling-search-params-errors-p01",
+      "kicker": "الحالة",
+      "kicker_en": "The case",
+      "title": "قيمة غير صالحة",
+      "title_en": "An invalid value",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المستخدم يكتب قيمة غريبة",
+        "أو يُشارك رابطًا خاطئًا",
+        "فيفشل التحقق"
+      ],
+      "narration": "ماذا لو كتب المستخدم في شريط العنوان قيمة غير صالحة، أو شارك رابطًا يحمل معطيات خاطئة؟ في الحالة الافتراضية يفشل التحقق وتظهر شاشة خطأ.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "id": "ts-router-handling-search-params-errors-p02",
+      "kicker": "الطريقة الأولى",
+      "kicker_en": "First way",
+      "title": "شاشة خاصة بالمسار",
+      "title_en": "A route-level screen",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خصّص شاشة الخطأ للمسار",
+        "بخيار مكوّن الخطأ",
+        "فتشرح ما جرى"
+      ],
+      "narration": "الطريقة الأولى تخصيص شاشة الخطأ للمسار بخيار مكوّن الخطأ، فترى المستخدم رسالة تشرح ما جرى بدل شاشة صامتة.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-router-handling-search-params-errors-p03",
+      "kicker": "الطريقة الثانية",
+      "kicker_en": "Second way",
+      "title": "بديل افتراضي",
+      "title_en": "A fallback",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قدّم قيمة بديلة",
+        "فتُرَدّ المعطيات الخاطئة",
+        "إلى حالة مفهومة"
+      ],
+      "narration": "الطريقة الثانية تقديم بديل افتراضي، فتُردّ المعطيات الخاطئة إلى حالة مفهومة ويبقى التطبيق يعمل.",
+      "duration": 9.5
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-handling-search-params-errors-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مزيد عن مكوّن الرابط",
+      "title_en": "More on the Link Component",
+      "title_px": 88,
+      "byline": "الدرس السادس عشر · مزيد عن مكوّن الرابط",
+      "url": "/book/tanstack-router/router/more-on-the-link-component",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن مزيد عن مكوّن الرابط.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--handling-search-params-errors.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

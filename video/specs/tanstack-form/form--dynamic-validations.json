@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--dynamic-validations",
+  "book": "tanstack-form",
+  "title": "Dynamic Validations (التحقّق الديناميكي من الصحة)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 10 (الدرس العاشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-dynamic-validations-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "توقيت ثابت",
+      "title_en": "A fixed moment",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل قاعدة ربطناها بخطّاف",
+        "عند الكتابة أو المغادرة",
+        "أو عند الإرسال"
+      ],
+      "narration": "كل قاعدة تحقّق كتبناها حتى الآن كانت مرتبطة بخطّاف ثابت: عند الكتابة، أو عند مغادرة الحقل، أو عند الإرسال وحده.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "ts-form-dynamic-validations-p02",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "قرار واحد للعمر",
+      "title_en": "One decision for a lifetime",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُتَّخذ مرة عند الكتابة",
+        "ويلازم الاستمارة",
+        "طوال عمرها"
+      ],
+      "narration": "هذا الاختيار يُتَّخذ مرة واحدة عند كتابة المكوّن ويلازم الاستمارة طوال عمرها، والتوقيت المناسب ليس واحدًا في كل المراحل.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-form-dynamic-validations-p03",
+      "kicker": "المرونة",
+      "kicker_en": "The flexibility",
+      "title": "القاعدة تحدّد متى",
+      "title_en": "The rule picks its moment",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "محقّق يُعيد متى يعمل",
+        "فتتغيّر القاعدة",
+        "بحسب الحقل وحالته"
+      ],
+      "narration": "التحقّق الديناميكي يجعل القاعدة نفسها تحدّد متى تعمل، فتتغيّر بحسب الحقل وحالته لا بحسب اختيار ثابت.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-dynamic-validations-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحقول المرتبطة: حقلٌ يتحقّق من قيمة حقلٍ آخر",
+      "title_en": "Linked Fields",
+      "title_px": 88,
+      "byline": "الدرس الحادي عشر · الحقول المرتبطة: حقلٌ يتحقّق من قيمة حقلٍ آخر",
+      "url": "/book/tanstack-form/form/linked-fields",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن الحقول المرتبطة: حقلٌ يتحقّق من قيمة حقلٍ آخر.",
+      "duration": 10.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--dynamic-validations.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

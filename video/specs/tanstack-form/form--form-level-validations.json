@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--form-level-validations",
+  "book": "tanstack-form",
+  "title": "Form Level Validations (التحقّق من الصحة على مستوى الاستمارة)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 8 (الدرس الثامن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-form-level-validations-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "كل حقل يحكم على نفسه",
+      "title_en": "Each field alone",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل حقل له قواعده",
+        "فأصبح مسؤولًا عن قيمته",
+        "ولا شيء غيرها"
+      ],
+      "narration": "في الدرس السابق أعطينا كل حقل قواعده الخاصة، فأصبح كل حقل مسؤولًا عن صحة قيمته وحدها.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "ts-form-form-level-validations-p02",
+      "kicker": "الرفع",
+      "kicker_en": "The lift",
+      "title": "إلى الاستمارة",
+      "title_en": "Up to the form",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "محقّق على مستوى الاستمارة",
+        "في إعدادها",
+        "لا في إعداد الحقل"
+      ],
+      "narration": "نرفع المحقّق من الحقل إلى الاستمارة: نضعه في إعداد الاستمارة إلى جانب دالة الإرسال، فيرى الاستمارة كلها لا حقلًا واحدًا.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "ts-form-form-level-validations-p03",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "title": "قاعدة ترى الكل",
+      "title_en": "A rule that sees everything",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قاعدة تنظر إلى حقول عدة",
+        "أو إلى العلاقة بينها",
+        "فلا تُكتب في حقل واحد"
+      ],
+      "narration": "الفرق أن بعض القواعد لا تنظر إلى حقل واحد بل إلى الاستمارة كلها، فهي لا تُكتب في حقل واحد ولا تُفهم منفردة.",
+      "duration": 14.6
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-form-level-validations-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحقّق غير المتزامن من الصحة",
+      "title_en": "Async Validations",
+      "title_px": 88,
+      "byline": "الدرس التاسع · التحقّق غير المتزامن من الصحة",
+      "url": "/book/tanstack-form/form/async-validations",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التحقّق غير المتزامن من الصحة.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--form-level-validations.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

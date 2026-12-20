@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--dynamic-path-segments",
+  "book": "tanstack-router",
+  "title": "Dynamic Path Segments (مقاطع المسار الديناميكية)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 10 (الدرس العاشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-dynamic-path-segments-p01",
+      "kicker": "الحاجة",
+      "kicker_en": "The need",
+      "title": "قيمة لا تعرفها",
+      "title_en": "A value you cannot know",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عنوان يحمل معرّفًا",
+        "لا تعرفه قبل الوصول",
+        "كمعرّف منشور"
+      ],
+      "narration": "في حالات كثيرة يلزم في العنوان قيمة لا تعرفها مسبقًا، كمدوّنة تعرض منشوراتها بمعرّف لا تعرفه قبل الوصول إليه.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-router-dynamic-path-segments-p02",
+      "kicker": "الصياغة",
+      "kicker_en": "The syntax",
+      "title": "علامة دولار",
+      "title_en": "A dollar sign",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ضع علامة الدولار في الاسم",
+        "فيصير ما بعدها مقطعًا متغيّرًا",
+        "يطابق أي قيمة"
+      ],
+      "narration": "الصياغة في التوجيه المبني على الملفات بعلامة الدولار في اسم الملف، فيصير ما بعدها مقطعًا يطابق أي قيمة تلحق بالعنوان.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "ts-router-dynamic-path-segments-p03",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "مقطع واحد",
+      "title_en": "One segment",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الالتقاط يقف عند أول شطبة",
+        "فلا يأخذ ما بعدها",
+        "ولهذا يأتي درس آخر"
+      ],
+      "narration": "هذا المقطع يلتقط قيمة واحدة ويقف عند أول شطبة تالية، ولهذا تحتاج العناوين الأطول إلى مسار آخر يأخذ الباقي كله.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-dynamic-path-segments-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المسارات الشاملة",
+      "title_en": "Catch-All Routes",
+      "title_px": 88,
+      "byline": "الدرس الحادي عشر · المسارات الشاملة",
+      "url": "/book/tanstack-router/router/catch-all-routes",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن المسارات الشاملة.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--dynamic-path-segments.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

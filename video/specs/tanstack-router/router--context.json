@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--context",
+  "book": "tanstack-router",
+  "title": "Context (السياق (Context))",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 18 (الدرس الثامن عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-context-p01",
+      "kicker": "تنبيه",
+      "kicker_en": "A warning",
+      "title": "ليس سياق React",
+      "title_en": "Not React context",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفكرة قريبة من سياق React",
+        "لكنهما شيئان مختلفان",
+        "ويجتمعان في مشروع واحد"
+      ],
+      "narration": "السياق في الموجّه قريب من سياق React الذي قد تكون مألوفًا به، لكنهما شيئان مختلفان، ومن الممكن استخدامهما معًا في المشروع ذاته.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "ts-router-context-p02",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "عقدة تحمل سياقًا",
+      "title_en": "A node carries context",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أي عقدة في الشجرة",
+        "يمكن أن تحمل سياقًا",
+        "يقرؤه مكوّنها"
+      ],
+      "narration": "فكرة السياق أن أي عقدة من شجرة المسارات يمكن أن تحمل سياقًا معرَّفًا، فيقرؤه مكوّن ذلك المسار.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-router-context-p03",
+      "kicker": "الجذر",
+      "kicker_en": "The root",
+      "title": "متاح للجميع",
+      "title_en": "Available everywhere",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عرّفه عند مسار الجذر",
+        "يصير متاحًا لكل المسارات",
+        "وما وراءها"
+      ],
+      "narration": "إذا عرّفته عند مسار الجذر أثناء تهيئة الموجّه صار متاحًا لكل المسارات، ووصل إليه ما وراءها من العقد.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-context-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تمرير الحالة في السياق",
+      "title_en": "Passing State in Context",
+      "title_px": 88,
+      "byline": "الدرس التاسع عشر · تمرير الحالة في السياق",
+      "url": "/book/tanstack-router/router/passing-state-in-context",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن تمرير الحالة في السياق.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--context.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

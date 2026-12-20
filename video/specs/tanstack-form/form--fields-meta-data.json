@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--fields-meta-data",
+  "book": "tanstack-form",
+  "title": "Fields Meta Data (بيانات الحقل الوصفية: ماذا تعرف الاستمارة عن حقولك؟)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 4 (الدرس الرابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-fields-meta-data-p01",
+      "kicker": "ما نعرفه",
+      "kicker_en": "What we know",
+      "title": "قيمة ودالة",
+      "title_en": "A value and a function",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الحقل يعرف قيمته",
+        "ويعرف الدالة التي تغيّرها",
+        "ولا شيء بعد ذلك"
+      ],
+      "narration": "حتى الآن تعرف عن الحقل شيئين: قيمته الحالية والدالة التي تغيّرها، لكن الاستمارة تعرف أكثر من ذلك بكثير.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-form-fields-meta-data-p02",
+      "kicker": "ما تعرفه",
+      "kicker_en": "What it knows",
+      "title": "أربعة أسئلة",
+      "title_en": "Four questions",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "هل لُمس",
+        "وهل خرج منه",
+        "وهل تغيّرت قيمته أو عادت"
+      ],
+      "narration": "البيانات الوصفية للحقل تجيب: هل لمس المستخدم الحقل، وهل خرج منه، وهل تغيّرت قيمته فعلًا، وهل عادت إلى قيمتها الأولى.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "ts-form-fields-meta-data-p03",
+      "kicker": "الموضع",
+      "kicker_en": "The place",
+      "title": "بجانب القيمة",
+      "title_en": "Beside the value",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تُجمع في كائن واحد",
+        "بجانب القيمة",
+        "فتقرؤها الواجهة متى شاءت"
+      ],
+      "narration": "هذه المعلومات تُجمع في كائن واحد بجانب القيمة، فتقرؤها الواجهة متى شاءت لتعرض حالة الحقل كما هي.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-fields-meta-data-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التفاعلية والمستمعات: من يشترك في الاستمارة ومن يتفاعل معها؟",
+      "title_en": "Reactivity & Listeners",
+      "title_px": 88,
+      "byline": "الدرس الخامس · التفاعلية والمستمعات: من يشترك في الاستمارة ومن يتفاعل معها؟",
+      "url": "/book/tanstack-form/form/reactivity-and-listeners",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التفاعلية والمستمعات: من يشترك في الاستمارة ومن يتفاعل معها؟.",
+      "duration": 10.8
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--fields-meta-data.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

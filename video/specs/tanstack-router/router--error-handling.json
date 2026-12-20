@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--error-handling",
+  "book": "tanstack-router",
+  "title": "Error Handling (معالجة الأخطاء)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 25 (الدرس الخامس والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-error-handling-p01",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "حين يرمي المُحمِّل",
+      "title_en": "When the loader throws",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الصفحة اكتملت أدوارها",
+        "انتظار وجلب في الخلفية",
+        "وبقي سؤال الفشل"
+      ],
+      "narration": "جاءت صفحة المنشور في الدروس السابقة مكتملة الأدوار: مكوّن انتظار، ومُحمِّل يجلب في الخلفية، وبقي سؤال ما يُعرض حين يرمي المُحمِّل خطأً.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "ts-router-error-handling-p02",
+      "kicker": "التجربة",
+      "kicker_en": "The experiment",
+      "title": "رقم لا وجود له",
+      "title_en": "An id that does not exist",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "افتح مسار المنشور برقم لا وجود له",
+        "فيفشل الجلب",
+        "وتظهر رسالة الرمي حرفًا بحرف"
+      ],
+      "narration": "تبدأ التجربة من الشاشة نفسها: افتح مسار المنشور برقم لا يقابل منشورًا، فيفشل الجلب وتظهر رسالة الرمي على الشاشة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-router-error-handling-p03",
+      "kicker": "الدرس",
+      "kicker_en": "The lesson",
+      "title": "خطأ مفهوم",
+      "title_en": "A readable error",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا تُظهر الخطأ الخام",
+        "بل شاشة تشرح",
+        "وتعطي مخرجًا"
+      ],
+      "narration": "الدرس أن الخطأ الخام لا يُعرض للمستخدم، بل يُلتقط وتُعرض شاشة تشرح ما جرى وتعطي مخرجًا.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-error-handling-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أخطاء عدم الوجود",
+      "title_en": "Not Found Errors",
+      "title_px": 88,
+      "byline": "الدرس السادس والعشرون · أخطاء عدم الوجود",
+      "url": "/book/tanstack-router/router/not-found-errors",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن أخطاء عدم الوجود.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--error-handling.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

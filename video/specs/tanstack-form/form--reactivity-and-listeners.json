@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--reactivity-and-listeners",
+  "book": "tanstack-form",
+  "title": "Reactivity & Listeners (التفاعلية والمستمعات: من يشترك في الاستمارة ومن يتفاعل معها؟)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 5 (الدرس الخامس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-reactivity-and-listeners-p01",
+      "kicker": "السؤالان",
+      "kicker_en": "Two questions",
+      "title": "قراءة وفعل",
+      "title_en": "Reading and acting",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كيف نقرأ قيمة تتحدّث",
+        "أمام أعيننا",
+        "وكيف ننفّذ فعلًا عند تغيّرها"
+      ],
+      "narration": "الدرس يجيب عن سؤالين يبدوان سؤالًا واحدًا وليسا كذلك: كيف نقرأ قيمة من الاستمارة ونحن مطمئنون أنها ستتحدّث، وكيف ننفّذ فعلًا عند تغيّر حقل.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "id": "ts-form-reactivity-and-listeners-p02",
+      "kicker": "القراءة",
+      "kicker_en": "Reading",
+      "title": "اشتراك في الجزء",
+      "title_en": "Subscribing to a part",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اشترك في جزء محدّد",
+        "لا في الاستمارة كلها",
+        "فيُعاد التصيير عند تغيّره"
+      ],
+      "narration": "القراءة التفاعلية تعني الاشتراك في جزء محدّد من حالة الاستمارة، فيُعاد تصيير ما يشترك فيه وحده عند تغيّره.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-form-reactivity-and-listeners-p03",
+      "kicker": "الفعل",
+      "kicker_en": "Acting",
+      "title": "مستمع لا عرض",
+      "title_en": "A listener, not a render",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مستمع ينفّذ عند التغيّر",
+        "غير ما يعرضه التصيير",
+        "فلا يُخلط بينهما"
+      ],
+      "narration": "المستمع ينفّذ فعلًا عند تغيّر القيمة، وهو غير العرض: الخلط بينهما يجعل الفعل يتكرّر مع كل تصيير.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-reactivity-and-listeners-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الكائنات والمصفوفات والقيم المنطقية",
+      "title_en": "Objects & Arrays",
+      "title_px": 88,
+      "byline": "الدرس السادس · الكائنات والمصفوفات والقيم المنطقية",
+      "url": "/book/tanstack-form/form/objects-and-arrays",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن الكائنات والمصفوفات والقيم المنطقية.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--reactivity-and-listeners.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

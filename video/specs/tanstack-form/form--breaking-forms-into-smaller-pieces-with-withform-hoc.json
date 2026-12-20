@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--breaking-forms-into-smaller-pieces-with-withform-hoc",
+  "book": "tanstack-form",
+  "title": "Breaking Forms into Smaller Pieces with withForm HOC (تجزئة النموذج إلى أجزاء أصغر باستخدام `withForm`)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 20 (الدرس العشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-breaking-forms-into-smaller-pieces-with-withform-hoc-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "ملف طويل",
+      "title_en": "A long file",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نقلنا الحقول والأزرار إلى سجلّات",
+        "فقصر ملف النموذج",
+        "لكنه ما زال يحوي كل الحقول"
+      ],
+      "narration": "بعد أن نقلنا مكوّنات الحقول وزرّي الإرسال إلى سجلّات مركزية صار ملف النموذج أقصر، لكنه ما زال يحوي كل الحقول واحدًا خلف الآخر.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "ts-form-breaking-forms-into-smaller-pieces-with-withform-hoc-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "قسم المهارات",
+      "title_en": "The skills section",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قسم واحد يستهلك ثمانين سطرًا",
+        "حلقة على القيم",
+        "وحقل لكل مهارة وأزرار"
+      ],
+      "narration": "قسم المهارات وحده يستهلك نحو ثمانين سطرًا: حلقة على القيم، وحقل فرعي لكل مهارة، وزر إزالة، وزر إضافة.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-form-breaking-forms-into-smaller-pieces-with-withform-hoc-p03",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "تجزئة المكوّن",
+      "title_en": "Split the component",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُخرج القسم إلى مكوّن مستقل",
+        "فيعرض النموذج ترتيب أقسامه",
+        "لا تفاصيلها"
+      ],
+      "narration": "هذا كله في ملف الشاشة الرئيسية يجعل قراءة النموذج مشوّشة، فنُخرج القسم إلى مكوّن مستقل يعرض النموذج ترتيب أقسامه لا تفاصيلها.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-breaking-forms-into-smaller-pieces-with-withform-hoc-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء مجموعة حقول قابلة لإعادة الاستعمال باستخدام withFieldGroup",
+      "title_en": "Creating Reusable Group of Fields with withFieldGroup HOC",
+      "title_px": 88,
+      "byline": "الدرس الحادي والعشرون · بناء مجموعة حقول قابلة لإعادة الاستعمال باستخدام withFieldGroup",
+      "url": "/book/tanstack-form/form/creating-reusable-group-of-fields-with-withfieldgroup-hoc",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن بناء مجموعة حقول قابلة لإعادة الاستعمال باستخدام withFieldGroup.",
+      "duration": 10.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--breaking-forms-into-smaller-pieces-with-withform-hoc.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

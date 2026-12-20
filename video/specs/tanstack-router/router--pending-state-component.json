@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--pending-state-component",
+  "book": "tanstack-router",
+  "title": "Pending State Component (مكوّن حالة الانتظار وضبط توقيته)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 23 (الدرس الثالث والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-pending-state-component-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "شاشة لا تتغيّر",
+      "title_en": "A frozen screen",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الموجّه ينتظر المُحمِّل",
+        "فإن أبطأ الجلب",
+        "بقي المستخدم أمام شاشة ساكنة"
+      ],
+      "narration": "قبل أن يعرض الموجّه مسارًا جديدًا ينتظر انتهاء المُحمِّل، فإن استغرق الجلب ثوانٍ بقي المستخدم أمام شاشة لا تتغيّر، بلا رسالة ولا مؤشّر.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "ts-router-pending-state-component-p02",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "يظنّ التطبيق تعطّل",
+      "title_en": "Looks broken",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "صفحة خالية عند التحديث",
+        "أو الصفحة السابقة مجمّدة",
+        "فيظنّ المستخدم أن التطبيق تعطّل"
+      ],
+      "narration": "النتيجة إما صفحة خالية عند التحديث الكامل وإما الصفحة السابقة مجمّدة عند التنقّل، فيظنّ المستخدم أن التطبيق تعطّل.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-router-pending-state-component-p03",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "مكوّن انتظار بضبط",
+      "title_en": "A pending component with timing",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مكوّن انتظار للمسار",
+        "ثم عتبتان للتوقيت",
+        "متى يظهر ومتى يتأخر"
+      ],
+      "narration": "الحل مكوّن انتظار للمسار، ثم ضبط عتبتَي التوقيت اللتين تحكمانه: العتبة التي بعده يظهر المكوّن، والعتبة التي تجعله يتأخر.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-pending-state-component-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحميل البيانات في الخلفية",
+      "title_en": "Loading Data in the Background",
+      "title_px": 88,
+      "byline": "الدرس الرابع والعشرون · تحميل البيانات في الخلفية",
+      "url": "/book/tanstack-router/router/loading-data-in-the-background",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن تحميل البيانات في الخلفية.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--pending-state-component.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--not-found-errors",
+  "book": "tanstack-router",
+  "title": "Not Found Errors (أخطاء عدم الوجود)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 26 (الدرس السادس والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-not-found-errors-p01",
+      "kicker": "الحالة",
+      "kicker_en": "The case",
+      "title": "عنوان بلا مسار",
+      "title_en": "An address with no route",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المستخدم يطلب عنوانًا",
+        "لا يقابله مسار",
+        "فلا يجوز أن يرى شاشة فارغة"
+      ],
+      "narration": "حين يطلب المستخدم عنوانًا لا يقابله مسار لا يصحّ أن يرى شاشة فارغة أو رسالة خطأ تقنية.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-router-not-found-errors-p02",
+      "kicker": "التوليد",
+      "kicker_en": "The default",
+      "title": "خطأ عدم الوجود",
+      "title_en": "Not found",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الموجّه يسمّيها خطأ عدم الوجود",
+        "ويولّدها تلقائيًا",
+        "حين لا يجد مسارًا مطابقًا"
+      ],
+      "narration": "الموجّه يسمّي هذه الحالة خطأ عدم الوجود ويولّدها تلقائيًا حين لا يجد مسارًا يطابق العنوان المطلوب.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "ts-router-not-found-errors-p03",
+      "kicker": "التحكّم",
+      "kicker_en": "The control",
+      "title": "رسالة وتخطيط",
+      "title_en": "A message and a layout",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "رسالة بالعربية",
+        "ورابط يعيد للرئيسية",
+        "وتخطيط يحفظ التنقّل"
+      ],
+      "narration": "التوليد التلقائي وحده لا يكفي، فقد تريد رسالة بالعربية أو رابطًا يعيد الزائر إلى الرئيسية أو تخطيطًا يحفظ التنقّل حول الصفحة المفقودة.",
+      "duration": 14.6
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-not-found-errors-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حدّ أخطاء يقتصر على جزءٍ من الصفحة مع CatchBoundary",
+      "title_en": "CatchBoundary",
+      "title_px": 88,
+      "byline": "الدرس السابع والعشرون · حدّ أخطاء يقتصر على جزءٍ من الصفحة مع CatchBoundary",
+      "url": "/book/tanstack-router/router/catchboundary",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن حدّ أخطاء يقتصر على جزءٍ من الصفحة مع CatchBoundary.",
+      "duration": 10.8
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--not-found-errors.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

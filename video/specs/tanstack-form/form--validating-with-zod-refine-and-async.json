@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--validating-with-zod-refine-and-async",
+  "book": "tanstack-form",
+  "title": "Validating with ZOD (Refine and Async) (التحقّق من الصحة باستخدام Zod: refine والتحقّق غير المتزامن)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 13 (الدرس الثالث عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-validating-with-zod-refine-and-async-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "مخطّط لكل حقل",
+      "title_en": "A schema per field",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "وصف المخطّط كل حقل على حِدة",
+        "طوله وحدوده وشكله",
+        "وعدد أحرف كلمة السر"
+      ],
+      "narration": "في الدرس السابق نقلنا القواعد إلى مخطّط واحد وصف كل حقل على حِدة: طول الاسم، وحدود العمر، وشكل البريد، وعدد أحرف كلمة المرور.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "ts-form-validating-with-zod-refine-and-async-p02",
+      "kicker": "القاعدة الباقية",
+      "kicker_en": "The remaining rule",
+      "title": "علاقة بين حقلين",
+      "title_en": "A relation between two fields",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ثمّة قاعدة لا تصف حقلًا واحدًا",
+        "بل تصف العلاقة",
+        "بين حقلين"
+      ],
+      "narration": "بقي أن ثمّة قاعدة لا تصف حقلًا واحدًا بل تصف العلاقة بين حقلين، كمطابقة كلمة السر لتأكيدها.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-form-validating-with-zod-refine-and-async-p03",
+      "kicker": "الأداتان",
+      "kicker_en": "The tools",
+      "title": "تخصيص وغير متزامن",
+      "title_en": "Refine and async",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تخصيص يضيف قاعدة",
+        "على المخطّط نفسه",
+        "وغير متزامن يسأل الخادم"
+      ],
+      "narration": "الأداتان تُكملان المخطّط: التخصيص يضيف قاعدة على المخطّط نفسه، وغير المتزامن يسأل الخادم عن جواب لا يعرفه المتصفّح.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-validating-with-zod-refine-and-async-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملاحظات على إرسال النموذج: المدخل والمخرَج والبيانات الوصفية",
+      "title_en": "Notes on Form Submission",
+      "title_px": 88,
+      "byline": "الدرس الرابع عشر · ملاحظات على إرسال النموذج: المدخل والمخرَج والبيانات الوصفية",
+      "url": "/book/tanstack-form/form/notes-on-form-submission",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن ملاحظات على إرسال النموذج: المدخل والمخرَج والبيانات الوصفية.",
+      "duration": 10.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--validating-with-zod-refine-and-async.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

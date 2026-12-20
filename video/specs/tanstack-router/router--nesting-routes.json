@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--nesting-routes",
+  "book": "tanstack-router",
+  "title": "Nesting Routes (تداخل المسارات)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 6 (الدرس السادس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-nesting-routes-p01",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "صفحات تحت أب",
+      "title_en": "Pages under a parent",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كيف نجمع صفحات تحت أب",
+        "يعرض واجهة مشتركة",
+        "كصفحات الإعدادات"
+      ],
+      "narration": "السؤال كيف نجمع عدة صفحات تحت أب واحد يعرض واجهة مشتركة، كصفحات الملف الشخصي والدفع تحت الإعدادات.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-router-nesting-routes-p02",
+      "kicker": "الجواب",
+      "kicker_en": "The answer",
+      "title": "مجلّد داخل مجلّد",
+      "title_en": "A folder inside a folder",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مجلّد داخل مجلّد المسارات",
+        "وملفات داخله",
+        "فيتشكّل التداخل"
+      ],
+      "narration": "الجواب بالمجلّدات: مجلّد داخل مجلّد المسارات وملفات داخله، فيتشكّل التداخل من بنية الملفات نفسها.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "ts-router-nesting-routes-p03",
+      "kicker": "المقارنة",
+      "kicker_en": "The comparison",
+      "title": "صفحة مستقلة أو أب",
+      "title_en": "A page or a parent",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ملف يجعل الأب صفحة",
+        "وملف آخر يجعله حاوية",
+        "والفرق في العنوان"
+      ],
+      "narration": "الدرس يقارن طريقتين لتحصيل العنوان نفسه: ملف يجعله صفحة مستقلة لا علاقة لها ببناته، وملف آخر يجعله حاوية تعرض أبناءها.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-nesting-routes-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التخطيطات بلا مسار",
+      "title_en": "Pathless Layouts",
+      "title_px": 88,
+      "byline": "الدرس السابع · التخطيطات بلا مسار",
+      "url": "/book/tanstack-router/router/pathless-layouts",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التخطيطات بلا مسار.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--nesting-routes.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

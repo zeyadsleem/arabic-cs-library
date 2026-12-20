@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--protecting-multiple-routes-with-layouts",
+  "book": "tanstack-router",
+  "title": "Protecting Multiple Routes with Layouts (حماية مجموعة مسارات بتخطيط واحد)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 33 (الدرس الثالث والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-protecting-multiple-routes-with-layouts-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "شرط في كل ملف",
+      "title_en": "A condition per file",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "حمينا صفحة واحدة",
+        "بشرط مكتوب في ملفها",
+        "فيعمل لصفحة واحدة"
+      ],
+      "narration": "في الدرس السابق حمينا صفحة واحدة بشرط مكتوب داخل ملفها: إن لم يكن في السياق مستخدم يُرمى تحويل إلى صفحة الدخول.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-router-protecting-multiple-routes-with-layouts-p02",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "لا يتوسّع",
+      "title_en": "It does not scale",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل صفحة جديدة تعيد الشرط",
+        "والنسيان مرة واحدة",
+        "يكفي لتسريب صفحة كاملة"
+      ],
+      "narration": "هذا حل صحيح لصفحة واحدة لكنه لا يتوسّع: كل صفحة جديدة تعيد كتابة الشرط، وأخطر من التكرار أن نسيانه مرة واحدة يكفي لتسريب صفحة كاملة.",
+      "duration": 16.5
+    },
+    {
+      "template": "section",
+      "id": "ts-router-protecting-multiple-routes-with-layouts-p03",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "حماية تُورَّث",
+      "title_en": "Inherited protection",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مسار أب بلا مقطع في العنوان",
+        "يضع الشرط مرة",
+        "فترثه كل صفحاته"
+      ],
+      "narration": "الفكرة أن الحماية صفة تُورَّث لا شرط يُنسخ: ننشئ مسارًا أبًا لا مقطع له في العنوان ونضع فيه الشرط مرة، فترثه كل صفحاته.",
+      "duration": 15.2
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-protecting-multiple-routes-with-layouts-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الختام: حصاد الدورة والمواضيع التالية",
+      "title_en": "More Topics & Outro",
+      "title_px": 88,
+      "byline": "الدرس الرابع والثلاثون · الختام: حصاد الدورة والمواضيع التالية",
+      "url": "/book/tanstack-router/router/more-topics-and-outro",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن الختام: حصاد الدورة والمواضيع التالية.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--protecting-multiple-routes-with-layouts.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

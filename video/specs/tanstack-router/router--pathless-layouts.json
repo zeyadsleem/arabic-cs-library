@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--pathless-layouts",
+  "book": "tanstack-router",
+  "title": "Pathless Layouts (التخطيطات بلا مسار)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 7 (الدرس السابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-pathless-layouts-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "عنوان زائد",
+      "title_en": "A made-up address",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التنقّل المشترك يحتاج أبًا",
+        "والأب يحتاج عنوانًا",
+        "فتختلق عنوانًا بلا معنى"
+      ],
+      "narration": "حين تريد تنقّلًا مشتركًا يجمع صفحات لا تريد لها عنوانًا خاصًّا، تضطر في الطريقة السابقة إلى اختلاق عنوان زائد بلا معنى.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-router-pathless-layouts-p02",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "أب بلا عنوان",
+      "title_en": "A parent with no address",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مجلّد يبدأ بشرطة",
+        "فيتجاهله المولِّد",
+        "ويبقى أبًا في الشجرة"
+      ],
+      "narration": "الحل أن يجعل الموجّه المسار الأب بلا عنوان في الرابط: تضع ملفاته في مجلّد يبدأ بشرطة، فيبقى أبًا حقيقيًا في الشجرة بلا عنوان.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "ts-router-pathless-layouts-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "واجهة بلا مسار",
+      "title_en": "Layout without a path",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التخطيط يعرض أبناءه",
+        "ولا يظهر في العنوان",
+        "فتنظف الروابط"
+      ],
+      "narration": "الأثر أن التخطيط يعرض أبناءه المشتركين ولا يظهر في العنوان، فتبقى الروابط نظيفة بلا مقاطع مصطنعة.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-pathless-layouts-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المجلدات المتجاهلة ومجموعات المسارات",
+      "title_en": "Ignored Folders",
+      "title_px": 88,
+      "byline": "الدرس الثامن · المجلدات المتجاهلة ومجموعات المسارات",
+      "url": "/book/tanstack-router/router/ignored-folders",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن المجلدات المتجاهلة ومجموعات المسارات.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--pathless-layouts.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--validating-search-params-with-zod",
+  "book": "tanstack-router",
+  "title": "Validating Search Params with Zod (التحقّق من معاملات البحث بـZod)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 14 (الدرس الرابع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-validating-search-params-with-zod-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "يدويًا مرة لكل معامل",
+      "title_en": "Hand-written per param",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "معامل واحد يعمل",
+        "وخمسة معاملات تُتعب",
+        "فتُكتب البنية مرتين"
+      ],
+      "narration": "التحقق اليدوي يعمل مع معامل واحد، لكن صفحة المنتجات تحمل خمسة معاملات، فتضطر إلى كتابة الشكل مرتين وتذكّره عند كل تعديل.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-router-validating-search-params-with-zod-p02",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "مخطط يعلن الشكل",
+      "title_en": "A schema declares the shape",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مخطط من Zod",
+        "يُعلن ما نقبله",
+        "فيتولّى التحقق"
+      ],
+      "narration": "نستبدل الدالة اليدوية بمخطط يعلن الشكل الذي نقبله، فيتولّى المخطط التحقق ويضمن الأنواع.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "ts-router-validating-search-params-with-zod-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "تعديل في موضع واحد",
+      "title_en": "One place to edit",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الشكل مكتوب مرة",
+        "والأنواع تُستنتج منه",
+        "فلا تتناقض النسختان"
+      ],
+      "narration": "الأثر أن الشكل مكتوب في موضع واحد، والأنواع تُستنتج منه، فلا تتناقض نسختان بعد اليوم.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-validating-search-params-with-zod-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "معالجة أخطاء معاملات البحث",
+      "title_en": "Handling Search Params Errors",
+      "title_px": 88,
+      "byline": "الدرس الخامس عشر · معالجة أخطاء معاملات البحث",
+      "url": "/book/tanstack-router/router/handling-search-params-errors",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن معالجة أخطاء معاملات البحث.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--validating-search-params-with-zod.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

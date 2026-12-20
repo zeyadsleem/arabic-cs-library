@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--code-splitting",
+  "book": "tanstack-router",
+  "title": "Code Splitting (تقسيم الشيفرة)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 28 (الدرس الثامن والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-code-splitting-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "حزمة واحدة",
+      "title_en": "One bundle",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل ملفات المسارات تُجمع",
+        "في الحزمة الرئيسية",
+        "فيلحملها المتصفّح دفعة واحدة"
+      ],
+      "narration": "حتى هذا الدرس كان كل ما تكتبه في ملفات المسارات يُجمع في الحزمة الرئيسية التي يحملها المتصفّح دفعة واحدة عند فتح التطبيق.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "ts-router-code-splitting-p02",
+      "kicker": "الأسلوب",
+      "kicker_en": "The method",
+      "title": "تقسيم الشيفرة",
+      "title_en": "Code splitting",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قلّل ما يُحمَّل ابتداءً",
+        "فيفتح التطبيق أسرع",
+        "ثم أحضر الباقي عند الحاجة"
+      ],
+      "narration": "تقسيم الشيفرة يقلّل الشيفرة التي تُحمَّل عند التحميل الابتدائي فيفتح التطبيق أسرع، ثم تُحضر بقية المقاطع عند الحاجة إليها.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-router-code-splitting-p03",
+      "kicker": "الفائدة",
+      "kicker_en": "The benefit",
+      "title": "تحميل عند الطلب",
+      "title_en": "Load on demand",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل مسار يحمل شيفرته",
+        "حين يُزار",
+        "فتصغر البداية"
+      ],
+      "narration": "الفائدة أن كل مسار يحمل شيفرته حين يُزار، فتصغر البداية ويبقى التطبيق سريعًا في أول لقاء.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-code-splitting-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحميل المسبق",
+      "title_en": "Preloading",
+      "title_px": 88,
+      "byline": "الدرس التاسع والعشرون · التحميل المسبق",
+      "url": "/book/tanstack-router/router/preloading",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التحميل المسبق.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--code-splitting.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

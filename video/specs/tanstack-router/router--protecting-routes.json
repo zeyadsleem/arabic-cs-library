@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--protecting-routes",
+  "book": "tanstack-router",
+  "title": "Protecting Routes (حماية المسارات)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 32 (الدرس الثاني والثلاثون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-protecting-routes-p01",
+      "kicker": "الحالة",
+      "kicker_en": "The case",
+      "title": "صفحتان محميّتان",
+      "title_en": "Two guarded pages",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "صفحة لا يراها زائر غير مسجَّل",
+        "وصفحة لا يراها من سجّل",
+        "بسياق فيه المستخدم والدخول"
+      ],
+      "narration": "نضيف أبسط صورة من نظام الحماية: صفحة لا يجوز أن يراها زائر غير مسجَّل، وصفحة لا يجوز أن يراها من سجّل دخوله بالفعل.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "ts-router-protecting-routes-p02",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "السياق يكفي",
+      "title_en": "The context suffices",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا نملك مصادقة حقيقية بعد",
+        "لكن السياق يحمل المستخدم",
+        "ودالتَي الدخول والخروج"
+      ],
+      "narration": "لا نملك بعد نظام مصادقة حقيقيًا، لكن الموجّه يحمل في سياقه كائن المستخدم ودالتَي الدخول والخروج، وهذا يكفي لبناء الحماية والتحقق منها.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "ts-router-protecting-routes-p03",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "توقيت لا واجهة",
+      "title_en": "Timing, not a facade",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا نخفي الروابط وحدها",
+        "بل نمنع الوصول",
+        "قبل أن يُصيَّر المسار"
+      ],
+      "narration": "الفكرة التي يثبتها الدرس أن الحماية مسألة توقيت لا مسألة واجهة: لا يكفي إخفاء الروابط، بل يُمنع الوصول قبل أن يُصيَّر المسار.",
+      "duration": 14.6
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-protecting-routes-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حماية مجموعة مسارات بتخطيط واحد",
+      "title_en": "Protecting Multiple Routes with Layouts",
+      "title_px": 88,
+      "byline": "الدرس الثالث والثلاثون · حماية مجموعة مسارات بتخطيط واحد",
+      "url": "/book/tanstack-router/router/protecting-multiple-routes-with-layouts",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن حماية مجموعة مسارات بتخطيط واحد.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--protecting-routes.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

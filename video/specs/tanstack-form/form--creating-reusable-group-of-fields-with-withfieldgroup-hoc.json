@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--creating-reusable-group-of-fields-with-withfieldgroup-hoc",
+  "book": "tanstack-form",
+  "title": "Creating Reusable Group of Fields with withFieldGroup HOC (بناء مجموعة حقول قابلة لإعادة الاستعمال باستخدام `withFieldGroup`)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 21 (الدرس الحادي والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-creating-reusable-group-of-fields-with-withfieldgroup-hoc-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "حلّ ناقص",
+      "title_en": "A partial fix",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أنقذ المكوّن المستقل الملف الرئيسي",
+        "فصار يعرض ترتيب أقسامه",
+        "بدل تفاصيلها"
+      ],
+      "narration": "أنقذ الحل السابق الملف الرئيسي من التضخّم: نقلنا قسم المهارات إلى مكوّن مستقل، فصار النموذج يعرض ترتيب أقسامه بدلًا من تفاصيلها.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-form-creating-reusable-group-of-fields-with-withfieldgroup-hoc-p02",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "title": "مرتبط بنموذج واحد",
+      "title_en": "Tied to one form",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لكن القسم المنقول",
+        "مرتبط بهذا النموذج وحده",
+        "فلا يُعاد استعماله"
+      ],
+      "narration": "لكن هذا الحل له شرط لم نتحدّث عنه صراحة: القسم المنقول مرتبط بهذا النموذج وحده، فلا يصلح لغيره.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-form-creating-reusable-group-of-fields-with-withfieldgroup-hoc-p03",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "مجموعة تُعاد",
+      "title_en": "A reusable group",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خيارات النموذج تُبسط مرة",
+        "ثم تُبنى بها مجموعة حقول",
+        "تُعاد في أي نموذج"
+      ],
+      "narration": "الحل بناء مجموعة حقول قابلة لإعادة الاستعمال: تُبسط خيارات النموذج مرة، ثم تُبنى بها مجموعة تُعاد في أي نموذج آخر.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-creating-reusable-group-of-fields-with-withfieldgroup-hoc-p04",
+      "eyebrow": "الخاتمة",
+      "eyebrow_en": "The end",
+      "title": "أتممت الدورة",
+      "title_en": "You finished the course",
+      "title_px": 100,
+      "byline": "دورة TanStack Form الكاملة",
+      "url": "/book/tanstack-form/",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا تنتهي الدورة: استمارة آمنة الأنواع، وحقول صارت مكوّنات، ونموذج قُسّم إلى أجزاء تُعاد في أي استمارة.",
+      "duration": 11.4
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--creating-reusable-group-of-fields-with-withfieldgroup-hoc.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

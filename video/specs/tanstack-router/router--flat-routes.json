@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--flat-routes",
+  "book": "tanstack-router",
+  "title": "Flat Routes (المسارات المسطحة)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 9 (الدرس التاسع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-flat-routes-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "تداخل عميق",
+      "title_en": "Deep nesting",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مجلدات متداخلة لكل تخطيط",
+        "فتصير الشجرة عميقة",
+        "في المشاريع الكبيرة"
+      ],
+      "narration": "الطريقة السابقة تنشئ مجلدات متداخلة لكل تخطيط، فتؤدي في المشاريع الكبيرة إلى تداخل شجري عميق في بنية الملفات.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-router-flat-routes-p02",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "ملفات على مستوى واحد",
+      "title_en": "Files on one level",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تُسطَّح مجلد routes",
+        "فتصير الملفات في مستوى واحد",
+        "والتداخل يُكتب في الأسماء"
+      ],
+      "narration": "أسلوب المسارات المسطحة يُسطّح مجلد المسارات بالكامل، فتصير المسارات والتخطيطات ملفات مفردة على مستوى واحد.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "ts-router-flat-routes-p03",
+      "kicker": "التعبير",
+      "kicker_en": "Expressing nesting",
+      "title": "بالنقاط في الاسم",
+      "title_en": "Dots in the name",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التداخل يُعبَّر عنه في الاسم",
+        "لا بالمجلدات",
+        "فتقرأ الشجرة من الأسماء"
+      ],
+      "narration": "التداخل والتخطيطات تُعبَّر عنها في أسماء الملفات لا في المجلدات، فتقرأ شجرة المسارات من الأسماء مباشرة.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-flat-routes-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقاطع المسار الديناميكية",
+      "title_en": "Dynamic Path Segments",
+      "title_px": 88,
+      "byline": "الدرس العاشر · مقاطع المسار الديناميكية",
+      "url": "/book/tanstack-router/router/dynamic-path-segments",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن مقاطع المسار الديناميكية.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--flat-routes.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

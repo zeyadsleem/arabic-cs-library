@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--preloading",
+  "book": "tanstack-router",
+  "title": "Preloading (التحميل المسبق)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 29 (الدرس التاسع والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-preloading-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "بعد التقسيم",
+      "title_en": "After splitting",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عرفنا تقسيم الشيفرة",
+        "وكيف يصغّر الحزمة",
+        "فبقي أن نجعل التنقّل فوريًا"
+      ],
+      "narration": "بعد أن عرفنا تقسيم الشيفرة وكيف يقلل حجم الحزمة المبدئية، نأتي إلى الميزة المكمّلة التي تجعل التنقّل فوريًا: التحميل المسبق.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "ts-router-preloading-p02",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "قبل الضغط",
+      "title_en": "Before the click",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "شيفرة المكوّنات",
+        "وبيانات دوالّ التحميل",
+        "تُحضر قبل أن يضغط المستخدم"
+      ],
+      "narration": "التحميل المسبق يُحضر شيفرة المكوّنات وبيانات دوالّ التحميل قبل أن يضغط المستخدم على الرابط.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "ts-router-preloading-p03",
+      "kicker": "الاستراتيجيات",
+      "kicker_en": "Strategies",
+      "title": "ثلاث طرق",
+      "title_en": "Three strategies",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "النيّة",
+        "والظهور",
+        "والبقاء"
+      ],
+      "narration": "الاستراتيجيات ثلاث: النيّة، أي حين يقصد المستخدم الرابط، والظهور في الشاشة، والبقاء مدة على الرابط.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-preloading-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التخزين المؤقّت",
+      "title_en": "Caching",
+      "title_px": 88,
+      "byline": "الدرس الثلاثون · التخزين المؤقّت",
+      "url": "/book/tanstack-router/router/caching",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التخزين المؤقّت.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--preloading.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

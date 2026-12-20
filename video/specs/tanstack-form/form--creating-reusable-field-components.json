@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--creating-reusable-field-components",
+  "book": "tanstack-form",
+  "title": "Creating Reusable Field Components (بناء مكوّنات حقول قابلة لإعادة الاستخدام)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 17 (الدرس السابع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-creating-reusable-field-components-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "خطّاف فارغ",
+      "title_en": "An empty hook",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أنهينا الدرس السابق بخطّاف جاهز",
+        "لكن سجلّاته فارغة",
+        "فلم يتغيّر شيء"
+      ],
+      "narration": "أنهينا الدرس السابق بخطّاف جاهز لكنه فارغ: بُني بالسياقين وسجلّي مكوّنات خاليين، فلم يتغيّر شيء في الاستمارة.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-form-creating-reusable-field-components-p02",
+      "kicker": "السجلّ",
+      "kicker_en": "The registry",
+      "title": "مكوّنات الحقول",
+      "title_en": "Field components",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نملأ سجلّ مكوّنات الحقول",
+        "بثلاثة مكوّنات",
+        "كل واحد لنوعه"
+      ],
+      "narration": "نملأ السجل الأول، سجلّ مكوّنات الحقول، ونجني الثمرة التي من أجلها أعدنا الهيكلة: مكوّن حقل واحد يُكتب مرة ويُستعمل في كل حقل من نوعه.",
+      "duration": 15.9
+    },
+    {
+      "template": "section",
+      "id": "ts-form-creating-reusable-field-components-p03",
+      "kicker": "الثمرة",
+      "kicker_en": "The payoff",
+      "title": "تسمية واحدة",
+      "title_en": "One name",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تسمية واحدة تعطي حقلًا كاملًا",
+        "بعنوانه ووصفه",
+        "ورسالة خطئه"
+      ],
+      "narration": "بعد السجل تصير تسمية واحدة كافية لتحصل على حقل كامل بعنوانه ووصفه ورسالة خطئه.",
+      "duration": 9.5
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-creating-reusable-field-components-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء مكوّنات نموذج قابلة لإعادة الاستعمال",
+      "title_en": "Creating Reusable Form Components",
+      "title_px": 88,
+      "byline": "الدرس الثامن عشر · بناء مكوّنات نموذج قابلة لإعادة الاستعمال",
+      "url": "/book/tanstack-form/form/creating-reusable-form-components",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن بناء مكوّنات نموذج قابلة لإعادة الاستعمال.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--creating-reusable-field-components.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--more-on-the-link-component",
+  "book": "tanstack-router",
+  "title": "More on the Link Component (مزيد عن مكوّن الرابط)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 16 (الدرس السادس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-more-on-the-link-component-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "مسارات مطلقة",
+      "title_en": "Absolute paths",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كنا نمرّر مسارًا صريحًا",
+        "في خاصية الوجهة",
+        "فتعمل ومحمية بالأنواع"
+      ],
+      "narration": "في الدروس السابقة كنا نمرّر مسارات مطلقة صريحة إلى خاصية الوجهة، فتعمل ومحمية بالأنواع تمامًا.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "ts-router-more-on-the-link-component-p02",
+      "kicker": "الديناميكي",
+      "kicker_en": "Dynamic",
+      "title": "من كائن المسار",
+      "title_en": "From the route object",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اشتق الوجهة من كائن المسار",
+        "فلا تكتبها مرتين",
+        "وتظل آمنة"
+      ],
+      "narration": "يمكن تمرير المسارات بصورة ديناميكية باستخدام الخاصية المشتقة مباشرة من كائن المسار المصدر، فلا تكتب المسار مرتين ويبقى آمنًا.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-router-more-on-the-link-component-p03",
+      "kicker": "النسبي",
+      "kicker_en": "Relative",
+      "title": "من نقطة معلومة",
+      "title_en": "From a known point",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خاصية تحدّد نقطة الانطلاق",
+        "فالتنقّل نسبي إليها",
+        "وتكتب المسار القصير"
+      ],
+      "narration": "خاصية أخرى تحدّد نقطة الانطلاق، فيصير التنقّل نسبيًّا إليها وتكتب المسار القصير وحده.",
+      "duration": 8.9
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-more-on-the-link-component-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "طرق أخرى للتنقّل البرمجي",
+      "title_en": "Other ways to Navigate Programmatically",
+      "title_px": 88,
+      "byline": "الدرس السابع عشر · طرق أخرى للتنقّل البرمجي",
+      "url": "/book/tanstack-router/router/other-ways-to-navigate-programmatically",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن طرق أخرى للتنقّل البرمجي.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--more-on-the-link-component.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

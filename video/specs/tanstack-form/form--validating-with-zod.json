@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--validating-with-zod",
+  "book": "tanstack-form",
+  "title": "Validating with ZOD (التحقّق من الصحة بمخطّط Zod)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 12 (الدرس الثاني عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-validating-with-zod-p01",
+      "kicker": "التضخّم",
+      "kicker_en": "The bloat",
+      "title": "دوال لكل حقل",
+      "title_en": "A function per field",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل حقل يحمل محقّقه",
+        "دالة تستقبل القيمة",
+        "وتعيد نصًّا أو لا شيء"
+      ],
+      "narration": "حتى الآن كان كل حقل يحمل محقّقه الخاص: دالة تستقبل القيمة وتعيد نصًّا أو لا شيء، وهذا يعمل لكنه يتضخّم بسرعة.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-form-validating-with-zod-p02",
+      "kicker": "التكرار",
+      "kicker_en": "The repetition",
+      "title": "نسخ المنطق",
+      "title_en": "Copying the logic",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قاعدتان متشابهتان",
+        "تنسخان المنطق",
+        "وتغيّران الرسالة فقط"
+      ],
+      "narration": "كل قاعدة تحتاج سطورًا، وحين تتشابه قاعدتان بين حقلين تنسخ المنطق وتغيّر الرسالة فقط، حتى يصبح معظم الملف تحقّقًا لا واجهة.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-form-validating-with-zod-p03",
+      "kicker": "المخطّط",
+      "kicker_en": "The schema",
+      "title": "وصف واحد",
+      "title_en": "One description",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مخطّط واحد يصف الشكل",
+        "يمرَّر إلى خيار المحقّقات",
+        "فيتولّى كل القواعد"
+      ],
+      "narration": "نستبدل تلك الدوال بمخطّط واحد يصف الشكل المطلوب ويُمرَّر إلى خيار المحقّقات، فيتولّى هو التحقق كله.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-validating-with-zod-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحقّق من الصحة باستخدام Zod: refine والتحقّق غير المتزامن",
+      "title_en": "Validating with ZOD (Refine and Async)",
+      "title_px": 88,
+      "byline": "الدرس الثالث عشر · التحقّق من الصحة باستخدام Zod: refine والتحقّق غير المتزامن",
+      "url": "/book/tanstack-form/form/validating-with-zod-refine-and-async",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التحقّق من الصحة باستخدام Zod: refine والتحقّق غير المتزامن.",
+      "duration": 10.8
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--validating-with-zod.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

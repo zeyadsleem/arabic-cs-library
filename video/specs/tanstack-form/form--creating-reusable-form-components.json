@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--creating-reusable-form-components",
+  "book": "tanstack-form",
+  "title": "Creating Reusable Form Components (بناء مكوّنات نموذج قابلة لإعادة الاستعمال)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 18 (الدرس الثامن عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-creating-reusable-form-components-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "الحقول جاهزة",
+      "title_en": "Fields are ready",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نقلنا مكوّنات الحقول إلى سجلّ",
+        "فتسمية واحدة تعطي حقلًا كاملًا",
+        "بعنوانه ووصفه"
+      ],
+      "narration": "في الدرس السابق نقلنا مكوّنات الحقول إلى سجلّ مركزي، فصار استدعاء واحد كافيًا لتحصل على حقل كامل بعنوانه ووصفه ورسالة خطئه.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-form-creating-reusable-form-components-p02",
+      "kicker": "الباقي",
+      "kicker_en": "What remains",
+      "title": "زرّا الإرسال",
+      "title_en": "The submit buttons",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بقي في النموذج جزء لم نمسّه",
+        "زر يحفظ",
+        "وزر يحفظ ويعود"
+      ],
+      "narration": "بقي في النموذج جزء لم نمسّه: زرّا الإرسال، فكل نموذج يحتاج إلى زر يحفظ وزر يحفظ ثم يعود.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-form-creating-reusable-form-components-p03",
+      "kicker": "الحل",
+      "kicker_en": "The fix",
+      "title": "سجلّ ثانٍ",
+      "title_en": "A second registry",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "نملأ سجلّ مكوّنات النموذج",
+        "فتقرأ الأزرار حالة الاستمارة",
+        "وتعطّل نفسها عند الحاجة"
+      ],
+      "narration": "نملأ السجل الثاني، سجلّ مكوّنات النموذج، فتصير الأزرار تقرأ حالة الاستمارة وتعطّل نفسها عند الحاجة بلا تكرار في كل نموذج.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-creating-reusable-form-components-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحميل الكسول لمكوّنات النموذج",
+      "title_en": "Lazy Loading Form Components",
+      "title_px": 88,
+      "byline": "الدرس التاسع عشر · التحميل الكسول لمكوّنات النموذج",
+      "url": "/book/tanstack-form/form/lazy-loading-form-components",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التحميل الكسول لمكوّنات النموذج.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--creating-reusable-form-components.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

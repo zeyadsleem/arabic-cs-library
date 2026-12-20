@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--code-based-router",
+  "book": "tanstack-router",
+  "title": "Code Based Router (الموجّه المبني على الكود)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 3 (الدرس الثالث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-code-based-router-p01",
+      "kicker": "الشجرة",
+      "kicker_en": "The tree",
+      "title": "عقدة وأبناء",
+      "title_en": "A node and children",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مسار جذر",
+        "ومساران ابنان",
+        "ثم تركيب الشجرة"
+      ],
+      "narration": "كل تطبيق يحتاج شجرة مسارات: عقدة جذر وأبناء لها، وفي هذا الدرس نبنيها بأيدينا في الشيفرة ثم نسلّمها إلى الموجّه.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "ts-router-code-based-router-p02",
+      "kicker": "البناء",
+      "kicker_en": "The build",
+      "title": "يدويًا",
+      "title_en": "By hand",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مسار الجذر أولًا",
+        "ثم مسار الصفحة ومسار آخر",
+        "ثم التركيب"
+      ],
+      "narration": "نبني المسار الجذر ثم مسارين ابنين لصفحة البداية وصفحة أخرى، ثم نركّب الشجرة ونسلّمها إلى الموجّه الذي يعرضها.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-router-code-based-router-p03",
+      "kicker": "لماذا",
+      "kicker_en": "Why it matters",
+      "title": "لفهم المولَّد",
+      "title_en": "To read what is generated",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تعرف ما تولّده المكتبة",
+        "في الأسلوب المبني على الملفات",
+        "فتقرأ الشجرة بفهم"
+      ],
+      "narration": "فهم هذا الأسلوب مهم لأنك به تعرف ما تولّده المكتبة تلقائيًا في الأسلوب المبني على الملفات، فتقرأ الشجرة المولَّدة وأنت تفهم كل جزء.",
+      "duration": 15.2
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-code-based-router-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "روابط التنقّل",
+      "title_en": "Navigation Links",
+      "title_px": 88,
+      "byline": "الدرس الرابع · روابط التنقّل",
+      "url": "/book/tanstack-router/router/navigation-links",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن روابط التنقّل.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--code-based-router.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

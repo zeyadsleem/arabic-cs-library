@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--linked-fields",
+  "book": "tanstack-form",
+  "title": "Linked Fields (الحقول المرتبطة: حقلٌ يتحقّق من قيمة حقلٍ آخر)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 11 (الدرس الحادي عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-linked-fields-p01",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "حقل وحده",
+      "title_en": "A field alone",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل حقل رآه الدرس",
+        "يحكم على نفسه",
+        "وقيمته تكفي"
+      ],
+      "narration": "كل حقل رأيناه حتى الآن كان يحكم على نفسه: قيمته وحدها تكفي ليقول إن كانت صحيحة.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "ts-form-linked-fields-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "كلمة السر وتأكيدها",
+      "title_en": "A password and its confirmation",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الحقل الثاني لا يعرف شيئًا",
+        "إلا إذا قارن نفسه بالأول",
+        "فالمقارنة بين حقلين"
+      ],
+      "narration": "بعض الحقول لا معنى لها منفردة، وكلمة السر وتأكيدها المثال الأوضح: الحقل الثاني لا يعرف عن صحته شيئًا إلا إذا قارن نفسه بالأول.",
+      "duration": 15.2
+    },
+    {
+      "template": "section",
+      "id": "ts-form-linked-fields-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "تحقّق بين حقلين",
+      "title_en": "Validation across two fields",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يقرأ المحقّق قيمة حقل آخر",
+        "من سياق الاستمارة",
+        "فيحكم على العلاقة"
+      ],
+      "narration": "هذه المقارنة تنقلنا من تحقّق داخل الحقل إلى تحقّق بين حقلين: يقرأ المحقّق قيمة حقل آخر من سياق الاستمارة ويحكم على العلاقة.",
+      "duration": 14.6
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-linked-fields-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحقّق من الصحة بمخطّط Zod",
+      "title_en": "Validating with ZOD",
+      "title_px": 88,
+      "byline": "الدرس الثاني عشر · التحقّق من الصحة بمخطّط Zod",
+      "url": "/book/tanstack-form/form/validating-with-zod",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التحقّق من الصحة بمخطّط Zod.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--linked-fields.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

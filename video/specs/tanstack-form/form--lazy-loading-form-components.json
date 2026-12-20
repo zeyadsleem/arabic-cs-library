@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--lazy-loading-form-components",
+  "book": "tanstack-form",
+  "title": "Lazy Loading Form Components (التحميل الكسول لمكوّنات النموذج)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 19 (الدرس التاسع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-lazy-loading-form-components-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "سجلّ مركزي",
+      "title_en": "A central registry",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "سجلّ لمكوّنات الحقول في ملف واحد",
+        "فكل نموذج يستعمل التسميات",
+        "بدل عناصر مكتوبة في كل موضع"
+      ],
+      "narration": "في الدروس السابقة بنينا سجلًّا مركزيًّا لمكوّنات الحقول، فصار كل نموذج يستعمل التسميات بدلًا من كتابة عناصر في كل مكان.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "ts-form-lazy-loading-form-components-p02",
+      "kicker": "الفائدة",
+      "kicker_en": "The benefit",
+      "title": "اتساق",
+      "title_en": "Consistency",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مكوّن واحد يُعدَّل",
+        "فيظهر التعديل",
+        "في كل نموذج"
+      ],
+      "narration": "هذا السجل هو ما يمنحنا الاتساق: مكوّن واحد يُعدَّل فيظهر التعديل في كل نموذج.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "ts-form-lazy-loading-form-components-p03",
+      "kicker": "الثمن",
+      "kicker_en": "The cost",
+      "title": "تحميل دائم",
+      "title_en": "Always loaded",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لكن السجل يُحمَّل مع كل صفحة",
+        "حتى إن لم تستعمله",
+        "فيُثقل الحزمة"
+      ],
+      "narration": "لكن للاتساق ثمنًا: السجل يُحمَّل مع كل صفحة حتى إن لم تستعمل استمارة، فيُثقل الحزمة، ولهذا يأتي التحميل الكسول.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-lazy-loading-form-components-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تجزئة النموذج إلى أجزاء أصغر باستخدام withForm",
+      "title_en": "Breaking Forms into Smaller Pieces with withForm HOC",
+      "title_px": 88,
+      "byline": "الدرس العشرون · تجزئة النموذج إلى أجزاء أصغر باستخدام withForm",
+      "url": "/book/tanstack-form/form/breaking-forms-into-smaller-pieces-with-withform-hoc",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن تجزئة النموذج إلى أجزاء أصغر باستخدام withForm.",
+      "duration": 9.5
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--lazy-loading-form-components.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--file-based-router",
+  "book": "tanstack-router",
+  "title": "File Based Router (الموجّه بالملفات)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 5 (الدرس الخامس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-file-based-router-p01",
+      "kicker": "التحويل",
+      "kicker_en": "The switch",
+      "title": "من الكود إلى الملفات",
+      "title_en": "From code to files",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كانت الشجرة في ملف واحد",
+        "فتصير مجلّدًا",
+        "لكل صفحة ملف"
+      ],
+      "narration": "نحوّل الموجّه من الأسلوب المبني على الكود إلى الأسلوب المبني على الملفات، فيصير مجلّد المسارات مصدر الحقيقة الوحيد.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-router-file-based-router-p02",
+      "kicker": "المولِّد",
+      "kicker_en": "The generator",
+      "title": "ملف شجرة مولَّد",
+      "title_en": "A generated tree",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المولِّد يكتب شجرة المسارات",
+        "من الملفات",
+        "فتقرأ ما بناه"
+      ],
+      "narration": "المولِّد يكتب ملف شجرة المسارات آليًا من ملفات المجلّد، فترى الشجرة التي بناها وتعرف من أين جاء كل مسار.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-router-file-based-router-p03",
+      "kicker": "الفائدة",
+      "kicker_en": "The benefit",
+      "title": "تعديل في موضعه",
+      "title_en": "A change in one place",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل تعديل يقع في ملفه",
+        "لا في شجرة مجمَّعة",
+        "فتقلّ الأخطاء"
+      ],
+      "narration": "الفائدة أن أي تعديل على المسارات يصير تعديلًا على ملف واحد في موضعه، لا على شجرة مجمَّعة في الذاكرة.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-file-based-router-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تداخل المسارات",
+      "title_en": "Nesting Routes",
+      "title_px": 88,
+      "byline": "الدرس السادس · تداخل المسارات",
+      "url": "/book/tanstack-router/router/nesting-routes",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن تداخل المسارات.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--file-based-router.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

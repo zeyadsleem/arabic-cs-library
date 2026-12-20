@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--passing-state-in-context",
+  "book": "tanstack-router",
+  "title": "Passing State in Context (تمرير الحالة في السياق)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 19 (الدرس التاسع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-passing-state-in-context-p01",
+      "kicker": "النقص",
+      "kicker_en": "The gap",
+      "title": "قيمة ثابتة",
+      "title_en": "A fixed value",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "سياق الجذر ثابت",
+        "يُكتب مرة عند الإنشاء",
+        "والتطبيق الحقيقي يتبدّل"
+      ],
+      "narration": "في الدرس السابق عرّفنا سياقًا لمسار الجذر لكن قيمته ثابتة، والتطبيق الحقيقي لا يعمل بهذه الطريقة.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "ts-router-passing-state-in-context-p02",
+      "kicker": "المعضلة",
+      "kicker_en": "The problem",
+      "title": "خارج أي مكوّن",
+      "title_en": "Outside any component",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الموجّه يُنشأ خارج المكوّنات",
+        "والخطّافات لا تُستدعى",
+        "إلا داخل مكوّن"
+      ],
+      "narration": "المعضلة أن الموجّه يُنشأ على مستوى الوحدة خارج أي مكوّن، والخطّافات لا تُستدعى إلا داخل مكوّنات React.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-router-passing-state-in-context-p03",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "ثلاث طبقات",
+      "title_en": "Three layers",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "انقل مصدر الحالة إلى React",
+        "ثم مرّرها إلى الموجّه",
+        "ثم اقرأها في المسارات"
+      ],
+      "narration": "الحل يُبنى على ثلاث طبقات: ننقل مصدر الحالة إلى React، ثم نمرّره إلى الموجّه، ثم تقرؤه المسارات من السياق.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-passing-state-in-context-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دوالّ التحميل: صفحة المنشورات",
+      "title_en": "Loader Functions: Posts Page",
+      "title_px": 88,
+      "byline": "الدرس العشرون · دوالّ التحميل: صفحة المنشورات",
+      "url": "/book/tanstack-router/router/loader-functions-posts-page",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن دوالّ التحميل: صفحة المنشورات.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--passing-state-in-context.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

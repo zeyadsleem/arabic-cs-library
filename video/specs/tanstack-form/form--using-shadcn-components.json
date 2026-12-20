@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-form/form--using-shadcn-components",
+  "book": "tanstack-form",
+  "title": "Using shadcn Components (استخدام مكوّنات shadcn: حين تتغيّر الواجهة ويبقى العقد)",
+  "head_left": "TanStack Form Full Course (دورة كاملة في بناء الاستمارات)",
+  "head_right": "Form course · Lesson 15 (الدرس الخامس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-form-using-shadcn-components-p01",
+      "kicker": "الحالة",
+      "kicker_en": "The state",
+      "title": "وسوم خامّة",
+      "title_en": "Raw elements",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عناصرنا وسوم إدخال وزر خامّة",
+        "والتنسيق مكتوب يدويًا",
+        "في كل موضع"
+      ],
+      "narration": "حتى الآن كانت استمارتنا تعمل، لكن عناصرها وسوم إدخال وزر خامّة، والتنسيق مكتوب يدويًا في كل موضع.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-form-using-shadcn-components-p02",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "لا أحد يكرّر التنسيق",
+      "title_en": "Nobody rewrites the style",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مقبول في درس",
+        "وغير مقبول في تطبيق",
+        "فلا أحد يعيد كتابة التنسيق"
+      ],
+      "narration": "هذا مقبول في درس وغير مقبول في تطبيق: لا أحد يعيد كتابة تنسيق الحقل في كل استمارة.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "ts-form-using-shadcn-components-p03",
+      "kicker": "المكتبة",
+      "kicker_en": "The library",
+      "title": "مكوّنات جاهزة",
+      "title_en": "Ready components",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مكتبة مكوّنات جاهزة",
+        "تحلّ محلّ الوسوم الخامّة",
+        "ويبقى العقد بين الاستمارة والحقل"
+      ],
+      "narration": "الحل المعتاد مكتبة مكوّنات، وهي هنا shadcn/ui: تتغيّر الواجهة ويبقى العقد بين الاستمارة والحقل كما هو.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "ts-form-using-shadcn-components-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إعادة هيكلة الاستمارة وبناء خُطّاف useAppForm",
+      "title_en": "Refactoring Our Form & Using useAppForm",
+      "title_px": 88,
+      "byline": "الدرس السادس عشر · إعادة هيكلة الاستمارة وبناء خُطّاف useAppForm",
+      "url": "/book/tanstack-form/form/refactoring-our-form-and-using-useappform",
+      "note": "TanStack Form Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن إعادة هيكلة الاستمارة وبناء خُطّاف useAppForm.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-form/form--using-shadcn-components.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--optional-parameters",
+  "book": "tanstack-router",
+  "title": "Optional Parameters (المعاملات الاختيارية)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 12 (الدرس الثاني عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-optional-parameters-p01",
+      "kicker": "القياس",
+      "kicker_en": "The measure",
+      "title": "معامل إلزامي",
+      "title_en": "A required parameter",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "المعامل السابق إلزامي",
+        "فلا يطابق المسار",
+        "إلا إذا حضر في الرابط"
+      ],
+      "narration": "في الدرس السابق كان المعامل إلزاميًّا، فلا يطابق المسار إلا إذا حضر في الرابط.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "ts-router-optional-parameters-p02",
+      "kicker": "المرونة",
+      "kicker_en": "The flexibility",
+      "title": "أرشيف بعدة صور",
+      "title_en": "An archive in several shapes",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أرشيف كله",
+        "أو بسنة",
+        "أو بشهر أو برمز لغة"
+      ],
+      "narration": "نريد لعنوان الأرشيف أن يعمل وحده، وبسنة، وبشهر، وبرمز لغة اختياري في أوّله، وكلها عنوان واحد في نظر المستخدم.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "ts-router-optional-parameters-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "صياغة واحدة",
+      "title_en": "One pattern",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "معامل اختياري في الاسم",
+        "فيتحقق بعدة صور",
+        "وتقرأ القيمة إن حضرت"
+      ],
+      "narration": "المعامل الاختياري يُصاغ في اسم الملف فيتحقق بعدة صور، وتقرأ قيمته إن حضرت وتتركها إن غابت.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-optional-parameters-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "معاملات البحث",
+      "title_en": "Search Parameters",
+      "title_px": 88,
+      "byline": "الدرس الثالث عشر · معاملات البحث",
+      "url": "/book/tanstack-router/router/search-parameters",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن معاملات البحث.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--optional-parameters.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

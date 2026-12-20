@@ -1,0 +1,95 @@
+{
+  "id": "tanstack-router/router--loader-functions-posts-page",
+  "book": "tanstack-router",
+  "title": "Loader Functions: Posts Page (دوالّ التحميل: صفحة المنشورات)",
+  "head_left": "TanStack Router (دورة الموجّه الآمن)",
+  "head_right": "Router chapter · Lesson 20 (الدرس العشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "ts-router-loader-functions-posts-page-p01",
+      "kicker": "البداية",
+      "kicker_en": "Starting point",
+      "title": "السياق جاهز",
+      "title_en": "Context is ready",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مرّرنا سياقًا مشتركًا",
+        "يحمل المستخدم والدخول والخروج",
+        "ولم نستعمله في الجلب"
+      ],
+      "narration": "في الدرس السابق مرّرنا إلى الموجّه سياقًا مشتركًا يحمل المستخدم والدخول والخروج، ولم نستعمل هذا السياق بعد في جلب أي بيانات.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "ts-router-loader-functions-posts-page-p02",
+      "kicker": "الخطوة",
+      "kicker_en": "The step",
+      "title": "دالة تحميل",
+      "title_en": "A loader",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أضف دالة تحميل للمسار",
+        "تجلب قبل التصيير",
+        "ثم اعرض ما جلبته"
+      ],
+      "narration": "نضيف إلى مسار المنشورات دالة تحميل تجلب القائمة قبل أن يُصيَّر المكوّن، ثم نعرض ما جلبته في الصفحة.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "ts-router-loader-functions-posts-page-p03",
+      "kicker": "الطبقات",
+      "kicker_en": "Layers",
+      "title": "أربع خطوات",
+      "title_en": "Four steps",
+      "title_px": 92,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "دالة التحميل وما تستقبله",
+        "ثم دالة ما قبل التحميل",
+        "ثم طبقة بيانات صغيرة"
+      ],
+      "narration": "الدرس يمرّ بأربع خطوات: دالة التحميل وما تستقبله وما لا تستقبله، ثم دالة ما قبل التحميل ودورها في إعادة التوجيه، ثم طبقة بيانات صغيرة، ثم العرض.",
+      "duration": 17.2
+    },
+    {
+      "template": "closing",
+      "id": "ts-router-loader-functions-posts-page-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إضافة ترقيم الصفحات",
+      "title_en": "Adding Pagination",
+      "title_px": 88,
+      "byline": "الدرس الحادي والعشرون · إضافة ترقيم الصفحات",
+      "url": "/book/tanstack-router/router/adding-pagination",
+      "note": "TanStack Router Full Course — Ali Alaa (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن إضافة ترقيم الصفحات.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/tanstack-router/router--loader-functions-posts-page.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}
