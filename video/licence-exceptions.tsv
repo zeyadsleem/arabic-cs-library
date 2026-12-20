@@ -1,4 +1,2 @@
 book	card_id	assertion	reason
 ostep	ostep/cpu-intro-closing	credit	every element is on the card, arranged differently from the book's canonical form; measured pixel-different from the canonical card, so it is a re-cut and not a drawing artefact
-crafting-interpreters	crafting-interpreters-the-lox-language-p11	credit	the row prints the marker as its own string, "(CC BY-NC-ND 4.0)", where the published card prints the nested "(CC BY-NC-ND 4.0 for the text / MIT for the code)"; same marker, same split, card follows the row at the next re-cut
-game-programming-patterns	game-programming-patterns/command-closing	credit	the row prints the marker as its own string, "(CC BY-NC-ND 4.0)", where the published card prints the nested "(CC BY-NC-ND 4.0 for the text / MIT for the code)"; same marker, same split, card follows the row at the next re-cut
