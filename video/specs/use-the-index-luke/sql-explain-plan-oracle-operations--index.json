@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-oracle-operations--index",
+  "book": "use-the-index-luke",
+  "title": "Operations (العمليات)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Operations (العمليات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-oracle-operations--index-p01",
+      "kicker": "البحث الفريد",
+      "kicker_en": "Unique scan",
+      "title": "صف واحد",
+      "title_en": "One row",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجتياز شجرة B فقط",
+        "حين يضمن قيد فريد",
+        "ألا يطابق الشرط أكثر من مدخل"
+      ],
+      "narration": "البحث الفريد ينفّذ اجتياز شجرة B فحسب، وتستخدمه القاعدة إذا ضمن قيد فريد ألا يطابق البحث أكثر من مدخل واحد.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-oracle-operations--index-p02",
+      "kicker": "مسح النطاق",
+      "kicker_en": "Range scan",
+      "title": "عدة مدخلات",
+      "title_en": "Several entries",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجتياز ثم مشي في الأوراق",
+        "للعثور على كل المطابق",
+        "ومُسندات الترشيح تكلّفه"
+      ],
+      "narration": "مسح النطاق ينفّذ الاجتياز ثم يمشي في العقد الورقية للعثور على جميع المدخلات المطابقة، ومُسندات الترشيح كثيرًا ما تكلّفه.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-oracle-operations--index-p03",
+      "kicker": "المسح الكامل",
+      "kicker_en": "Full scan",
+      "title": "الفهرس كله",
+      "title_en": "The whole index",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يقرأ الفهرس بأكمله",
+        "بترتيب الفهرس",
+        "حين تحتاج كل الصفوف بهذا الترتيب"
+      ],
+      "narration": "المسح الكامل يقرأ الفهرس بأكمله بترتيب الفهرس، وتستخدمه القاعدة حين تحتاج جميع الصفوف بهذا الترتيب.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-oracle-operations--index-p04",
+      "kicker": "القراءة",
+      "kicker_en": "Reading",
+      "title": "مرجع للعمليات",
+      "title_en": "A reference",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لكل عملية معناها",
+        "والقسم التالي يميّز المُسندات",
+        "فتُقرأ الكلفة من موضعها"
+      ],
+      "narration": "لكل عملية معناها في الخطة، والقسم التالي يميّز مُسندات الوصول من مُسندات الترشيح، فتُقرأ الكلفة من موضعها الصحيح.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-oracle-operations--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التمييز بين مُسندات الوصول والترشيح",
+      "title_en": "Distinguishing Access and Filter-Predicates",
+      "title_px": 72,
+      "byline": "الصفحة التالية · التمييز بين مُسندات الوصول والترشيح",
+      "url": "/book/use-the-index-luke/sql-explain-plan-oracle-filter-predicates/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن التمييز بين مُسندات الوصول والترشيح.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-oracle-operations--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

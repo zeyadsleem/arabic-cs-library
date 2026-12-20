@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-mysql-operations--index",
+  "book": "use-the-index-luke",
+  "title": "Operations (العمليات)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Operations (العمليات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-operations--index-p01",
+      "kicker": "التحذير",
+      "kicker_en": "The warning",
+      "title": "أمان زائف",
+      "title_en": "False confidence",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الخطة تقول الكثير عن الفهارس",
+        "لكنها لا تعني كفاءة",
+        "فالأمان زائف"
+      ],
+      "narration": "خطة MySQL تعطي إحساسًا زائفًا بالأمان لأنها تقول الكثير عن الفهارس المستخدمة، وهذا لا يعني أنها استخدمتها بكفاءة.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-operations--index-p02",
+      "kicker": "الصف الواحد",
+      "kicker_en": "One row",
+      "title": "بحث بمفتاح فريد",
+      "title_en": "A unique lookup",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجتياز شجرة B لصف واحد",
+        "ثم جلب الأعمدة من الجدول",
+        "حين يضمن المفتاح التفرد"
+      ],
+      "narration": "عمليتا البحث بالثابت والمفتاح تنفّذان اجتياز شجرة B للعثور على صف واحد، ثم تجلبان أعمدة إضافية من الجدول عند الحاجة.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-operations--index-p03",
+      "kicker": "المدى",
+      "kicker_en": "Range",
+      "title": "عدة مدخلات",
+      "title_en": "Several entries",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجتياز ثم مشي في الأوراق",
+        "للعثور على كل المطابق",
+        "في عملية واحدة"
+      ],
+      "narration": "عمليتا المدى والمرجع تنفّذان اجتياز الشجرة ثم تمشيان عبر العقد الورقية للعثور على جميع المدخلات المطابقة.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-operations--index-p04",
+      "kicker": "الفخّ",
+      "kicker_en": "The trap",
+      "title": "كلمة لا تعني الكفاءة",
+      "title_en": "A word that misleads",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كلمة فهرس في النوع",
+        "لا تدلّ على فهرسة سليمة",
+        "فانظر إلى عمود الاستخدام"
+      ],
+      "narration": "حتى كلمة فهرس في عمود النوع لا تدلّ على فهرسة سليمة، فتحتاج إلى النظر في عمود الاستخدام لتعرف هل قُرئ الجدول أيضًا.",
+      "duration": 14.6
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-mysql-operations--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التمييز بين مُسندات الوصول والترشيح",
+      "title_en": "Distinguishing Access and Filter-Predicates",
+      "title_px": 72,
+      "byline": "الصفحة التالية · التمييز بين مُسندات الوصول والترشيح",
+      "url": "/book/use-the-index-luke/sql-explain-plan-mysql-access-filter-predicates/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن التمييز بين مُسندات الوصول والترشيح.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-mysql-operations--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-oracle-getting-an-execution-plan--index",
+  "book": "use-the-index-luke",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-oracle-getting-an-execution-plan--index-p01",
+      "kicker": "الخطوات",
+      "kicker_en": "The steps",
+      "title": "ثلاث خطوات",
+      "title_en": "Three steps",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تفعيل القياسات",
+        "ثم تنفيذ الجملة",
+        "ثم جلب الخطة"
+      ],
+      "narration": "عرض خطة تنفيذ مع القياسات الفعلية في Oracle يتم في ثلاث خطوات: تفعيل القياسات، ثم تنفيذ الجملة، ثم جلب الخطة.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-oracle-getting-an-execution-plan--index-p02",
+      "kicker": "التفعيل",
+      "kicker_en": "Activation",
+      "title": "قياسات زمن التشغيل",
+      "title_en": "Runtime statistics",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تلميح في الجملة نفسها",
+        "أو تفعيل على مستوى الجلسة",
+        "ليشمل ما بعدها"
+      ],
+      "narration": "لجمع إحصاءات زمن التشغيل فعّل القياسات بتلميح في الجملة المعنية، أو مرة واحدة في الجلسة ليشمل كل ما بعدها.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-oracle-getting-an-execution-plan--index-p03",
+      "kicker": "التنفيذ",
+      "kicker_en": "Execution",
+      "title": "الخطة تُخزَّن",
+      "title_en": "The plan is stored",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تشغيل الجملة يخزّن خطتها",
+        "في منطقة مشتركة",
+        "ومعها القياسات إن فُعّلت"
+      ],
+      "narration": "تشغيل الجملة يخزّن خطتها مؤقتًا في منطقة مشتركة، وتُضاف إليها إحصاءات زمن التشغيل إن كنت قد فعّلتها.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-oracle-getting-an-execution-plan--index-p04",
+      "kicker": "الجلب",
+      "kicker_en": "Fetching",
+      "title": "الخطة المخزّنة",
+      "title_en": "The stored plan",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تُجلب الخطة بعد التنفيذ",
+        "مع القياسات الفعلية",
+        "فتُقرأ الكلفة الحقيقية"
+      ],
+      "narration": "بعد التنفيذ تُجلب الخطة المخزّنة مع القياسات الفعلية، فتُقرأ الكلفة الحقيقية لا المتوقّعة.",
+      "duration": 8.9
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-oracle-getting-an-execution-plan--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العمليات",
+      "title_en": "Operations",
+      "title_px": 72,
+      "byline": "الصفحة التالية · العمليات",
+      "url": "/book/use-the-index-luke/sql-explain-plan-oracle-operations/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن العمليات.",
+      "duration": 6.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-oracle-getting-an-execution-plan--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

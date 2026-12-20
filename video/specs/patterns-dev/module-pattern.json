@@ -1,0 +1,140 @@
+{
+  "id": "patterns-dev/vanilla--module-pattern",
+  "book": "patterns-dev",
+  "title": "Module Pattern (نمط الوحدة)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Design patterns (أنماط التصميم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--module-pattern.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-module-pattern-p01",
+      "eyebrow": "أنماط التصميم · الفصل الأول",
+      "eyebrow_en": "Design patterns · Part one",
+      "title": "نمط الوحدة",
+      "title_en": "Module Pattern",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "الوحدة ملف يملك جزءًا من السلوك، ويحدّد ما يشاركه، ويحتفظ بالباقي لنفسه.",
+      "stats": [
+        {
+          "value": "ملف",
+          "label": "وحدة ونطاقها"
+        },
+        {
+          "value": "2015",
+          "label": "ما قبلها أنظمة وحدات قديمة"
+        },
+        {
+          "value": "ES",
+          "label": "المواصفة المدمجة اليوم"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: نمط الوحدة. والفكرة أن الوحدة ملف يملك جزءًا من السلوك، ويحدّد ما ينبغي مشاركته، ويحتفظ بما عداه لنفسه."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-module-pattern-p02",
+      "kicker": "اليوم",
+      "kicker_en": "Today",
+      "title": "وحدات ES مواصفة في اللغة",
+      "title_en": "ES modules are in the language",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "وحدات ES مدمجة في اللغة",
+        "ويدعمها كل متصفّح حديث و Node",
+        "فلا حاجة إلى محاكاة"
+      ],
+      "reveal_at": "auto",
+      "narration": "اليوم تعني وحدة في JavaScript وحدات ES: مواصفة حقيقية مدمجة في اللغة، ويدعمها كل متصفّح حديث وNode بصورة أصلية. وهذا يغيّر الدرس كلّه، لأن ما كان يُبنى بالحيل صار جزءًا من اللغة نفسها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-module-pattern-p03",
+      "kicker": "التاريخ",
+      "kicker_en": "The history",
+      "title": "ما قبل 2015",
+      "title_en": "Before 2015",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "إغلاقات تحاكي الخصوصية",
+        "ومحملات وحدات وأغلفة",
+        "وبقيت فضولًا تاريخيًا في معظمها"
+      ],
+      "reveal_at": "auto",
+      "narration": "أما الأنماط والمقايضات التي كانت تحدّد أنظمة الوحدات قبل ألفين وخمسة عشر، مثل الإغلاقات التي تحاكي الخصوصية ومحمّلات الوحدات وأغلفة النظام القديم، فبقيت فضولًا تاريخيًّا في معظمها. والبديل الذي حلّ محلها أكثر إثارة للاهتمام، وهو محور هذه الصفحة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-module-pattern-p04",
+      "kicker": "النموذج",
+      "kicker_en": "The model",
+      "title": "الملف هو النطاق",
+      "title_en": "The file is the scope",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الوحدة ملف",
+        "والملف نطاقها الخاص",
+        "وما تصدّره هو ما تشاركه"
+      ],
+      "reveal_at": "auto",
+      "narration": "النموذج الذهني مختصر: الوحدة ملف، والملف نطاق الوحدة الخاص به. وما تصدّره الوحدة هو ما تشاركه مع غيرها، وما لا تصدّره يبقى داخلها. وبهذا تحصل على الخصوصية بلا إغلاق يدوي ولا غلاف، لأن اللغة نفسها هي التي ترسم الحدّ."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-module-pattern-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "الحدّ يكتبه التصدير",
+      "title_en": "The export writes the boundary",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "الملف نطاق والتصدير حدوده",
+        "وما لا يُصدَّر يبقى داخليًّا",
+        "والحيل القديمة لم تعد لازمة"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: في وحدات ES الملف هو النطاق، والتصدير هو ما يرسم الحدّ بين ما يُشارك وما يبقى داخليًّا. والحيل القديمة التي كانت تحاكي الخصوصية لم تعد لازمة، لكن فهمها يفسّر شكل الشيفرة التي ما زالت تعيش في مشاريع قديمة."
+    },
+    {
+      "template": "closing",
+      "id": "patterns-dev-module-pattern-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط المراقب",
+      "title_en": "Observer Pattern",
+      "title_px": 104,
+      "byline": "نمط المراقب",
+      "url": "/book/patterns-dev/vanilla/observer-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى نمط المراقب.",
+      "reveal_at": "auto"
+    }
+  ]
+}

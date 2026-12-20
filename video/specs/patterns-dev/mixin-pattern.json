@@ -1,0 +1,140 @@
+{
+  "id": "patterns-dev/vanilla--mixin-pattern",
+  "book": "patterns-dev",
+  "title": "Mixin Pattern (نمط المزيج)",
+  "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+  "head_right": "Design patterns (أنماط التصميم)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/patterns-dev/vanilla--mixin-pattern.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "patterns-dev-mixin-pattern-p01",
+      "eyebrow": "أنماط التصميم · الفصل الأول",
+      "eyebrow_en": "Design patterns · Part one",
+      "title": "نمط المزيج",
+      "title_en": "Mixin Pattern",
+      "title_px": 118,
+      "byline": "Lydia Hallie & Addy Osmani",
+      "lede": "سلوك قابل لإعادة الاستخدام يُدمج في صنف دون أن يدخل في سلسلة وراثة: هذا ما يفتحه النمط، وهذا ما يكلّفه.",
+      "stats": [
+        {
+          "value": "وراثة واحدة",
+          "label": "ما تسمح به اللغة"
+        },
+        {
+          "value": "مسؤوليات",
+          "label": "تُشارك عبر أصناف متباعدة"
+        },
+        {
+          "value": "ليس الأول",
+          "label": "خيارًا في 2024 بحسب الصفحة"
+        }
+      ],
+      "reveal_at": 2.2,
+      "narration": "نأخذ في هذا الدرس صفحة واحدة من كتاب أنماط تصميم تطبيقات الويب: نمط المزيج. والفكرة أن حزمة سلوك قابلة لإعادة الاستخدام تُدمج في صنف أو كائن ليكتسب قدرات، دون أن يكون جزءًا من سلسلة وراثة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-mixin-pattern-p02",
+      "kicker": "الفجوة",
+      "kicker_en": "The gap",
+      "title": "وراثة واحدة لا تكفي",
+      "title_en": "One inheritance is not enough",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "JavaScript تسمح بوراثة صنف واحد",
+        "والمزيجات تسدّ هذه الفجوة",
+        "فتُشارك مسؤوليات مستقلة عبر أصناف"
+      ],
+      "reveal_at": "auto",
+      "narration": "تسمح JavaScript بوراثة صنف واحد فقط، لذلك تسدّ المزيجات هذه الفجوة: تتيح لك مشاركة مسؤوليات مستقلة، مثل التسجيل وتتبّع الاتساخ والتحليل التسلسلي وإدارة الأحداث، عبر أصناف لا تشترك في شيء آخر. وهذا هو موضع قوّتها: سلوك يُضاف حيث تحتاجه بلا سلسلة وراثة تحملها."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-mixin-pattern-p03",
+      "kicker": "الحضور",
+      "kicker_en": "Where it shows",
+      "title": "من TypeScript إلى Vue",
+      "title_en": "From TypeScript to Vue",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "أصناف المزيج في TypeScript",
+        "ومزيجات Vue 2 و Object.extend",
+        "وحتى تفاصيل المتصفح"
+      ],
+      "reveal_at": "auto",
+      "narration": "لا يزال النمط ظاهرًا في قواعد الشيفرة الحديثة، من أصناف المزيج في TypeScript إلى المزيجات في Vue 2 وObject.extend في Backbone، وحتى تفاصيل المتصفح مثل النطاق العام للعامل والنافذة. فالنمط لم يختفِ، لكنه صار يُكتب بأسماء وأشكال مختلفة."
+    },
+    {
+      "template": "section",
+      "id": "patterns-dev-mixin-pattern-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "نادرًا ما يكون الخيار الأول",
+      "title_en": "Rarely the first choice",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "التركيب والخطافات تغطي أكثر ما حلّه",
+        "وعادةً بمفاجآت أقل",
+        "فاسأل قبل أن تضيف مزيجًا"
+      ],
+      "reveal_at": "auto",
+      "narration": "لكنه نادرًا ما يكون الخيار الأول في عام ألفين وأربعة وعشرين كما تقول الصفحة، فالتركيب والخطافات ووحدات الأدوات الصغيرة تغطي معظم ما صُمّمت المزيجات لحلّه، عادةً مع مفاجآت أقل. والمفاجآت هنا هي الكلفة الحقيقية: اسم يُضاف إلى صنف من مكان آخر بلا أثر ظاهر في تعريفه."
+    },
+    {
+      "template": "takeaway",
+      "id": "patterns-dev-mixin-pattern-p05",
+      "eyebrow": "خلاصة الدرس",
+      "eyebrow_en": "What stays with you",
+      "title": "سلوك مشترك، وحذر في الدمج",
+      "title_en": "Shared behaviour, careful merging",
+      "title_px": 92,
+      "item_px": 38,
+      "item_pad": 20,
+      "items": [
+        "المزيج يشارك سلوكًا مستقلًّا بلا وراثة",
+        "وقارنه بالتركيب والخطافات قبل أن تختاره",
+        "فالدمج الخفي يكلّف في القراءة"
+      ],
+      "reveal_at": 2.2,
+      "narration": "الخلاصة: المزيج طريقة لمشاركة سلوك مستقل عبر أصناف متباعدة بلا سلسلة وراثة، لكنه ليس الخيار الأول حين يوجد تركيب أو خطّاف يغطي الحالة. وقبل أن تدمج مزيجًا اسأل ما الذي يضيفه على الصنف من مكان لا يراه قارئه، فالكلفة الحقيقية في القراءة لا في الكتابة."
+    },
+    {
+      "template": "closing",
+      "id": "patterns-dev-mixin-pattern-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمط الوحدة",
+      "title_en": "Module Pattern",
+      "title_px": 104,
+      "byline": "نمط الوحدة",
+      "url": "/book/patterns-dev/vanilla/module-pattern/",
+      "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+      "narration": "بهذا نغلق هذا الدرس. وفي الصفحة التالية ننتقل إلى نمط الوحدة.",
+      "reveal_at": "auto"
+    }
+  ]
+}

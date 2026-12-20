@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-mysql-getting-an-execution-plan--index",
+  "book": "use-the-index-luke",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-getting-an-execution-plan--index-p01",
+      "kicker": "الأمر",
+      "kicker_en": "The command",
+      "title": "كلمة قبل الجملة",
+      "title_en": "One keyword",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ضع كلمة الشرح قبل الجملة",
+        "فتُعرض الخطة",
+        "في صورة جدول"
+      ],
+      "narration": "الحصول على الخطة في MySQL بسيط: تضع كلمة الشرح قبل جملة SQL فتأتي الخطة في صورة جدول.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-getting-an-execution-plan--index-p02",
+      "kicker": "الأعمدة",
+      "kicker_en": "The columns",
+      "title": "ما تقرأه في الجدول",
+      "title_en": "What the table shows",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جدول وفهرس محتمل",
+        "ومفتاح مستخدم",
+        "وعدد صفوف"
+      ],
+      "narration": "الجدول يعرض الجدول والفهارس المحتملة والمفتاح المستخدم وعدد الصفوف المتوقّع، وهي أعمدة تحدد الكلفة.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-getting-an-execution-plan--index-p03",
+      "kicker": "أهم عمود",
+      "kicker_en": "The key column",
+      "title": "نوع الوصول",
+      "title_en": "The access type",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عمود النوع هو الأهم",
+        "يصف كيفية الوصول",
+        "لا نوع الربط"
+      ],
+      "narration": "أهم المعلومات في عمود النوع، وهو يصف كيفية الوصول إلى البيانات لا نوع الربط كما تسميه الوثائق.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-getting-an-execution-plan--index-p04",
+      "kicker": "القراءة",
+      "kicker_en": "Reading",
+      "title": "قيمة النوع",
+      "title_en": "The type value",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "القيمة تحدّد العملية",
+        "ومنها يُفهم المسح",
+        "والقسم التالي يشرح القيم"
+      ],
+      "narration": "قيمة النوع تحدّد العملية المستخدمة، ومنها يُفهم هل قرأ الاستعلام فهرسًا أم جدولًا، والقسم التالي يشرح القيم واحدة واحدة.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-mysql-getting-an-execution-plan--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العمليات",
+      "title_en": "Operations",
+      "title_px": 72,
+      "byline": "الصفحة التالية · العمليات",
+      "url": "/book/use-the-index-luke/sql-explain-plan-mysql-operations/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن العمليات.",
+      "duration": 6.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-mysql-getting-an-execution-plan--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-mysql-access-filter-predicates--index",
+  "book": "use-the-index-luke",
+  "title": "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-access-filter-predicates--index-p01",
+      "kicker": "الثلاثة",
+      "kicker_en": "Three ways",
+      "title": "كيف تُقيَّم الشروط",
+      "title_en": "How conditions are judged",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مُسند وصول",
+        "ومُسند ترشيح للفهرس",
+        "ومُسند ترشيح على الجدول"
+      ],
+      "narration": "تستخدم MySQL ثلاث طرق لتقييم شروط بند الشرط: مُسند وصول، ومُسند ترشيح للفهرس، ومُسند ترشيح على مستوى الجدول.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-access-filter-predicates--index-p02",
+      "kicker": "الوصول",
+      "kicker_en": "Access",
+      "title": "حدود المسح",
+      "title_en": "The scan bounds",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يحدّد بداية النطاق ونهايته",
+        "فيضيّق الصفوف المقروءة",
+        "وهو ما يهمّ للأداء"
+      ],
+      "narration": "مُسند الوصول يعبّر عن شرطَي البدء والتوقف لاجتياز العقد الورقية، فهو الذي يضيّق النطاق الممسوح.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-access-filter-predicates--index-p03",
+      "kicker": "الترشيح",
+      "kicker_en": "Filtering",
+      "title": "بعد المسح",
+      "title_en": "After the scan",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مُسند الترشيح يُقيَّم أثناء الاجتياز",
+        "ولا يضيّق النطاق",
+        "ومُسند الجدول يحتاج تحميل الصف"
+      ],
+      "narration": "مُسند ترشيح الفهرس يُطبَّق أثناء الاجتياز ولا يضيّق النطاق، ومُسند الترشيح على الجدول يحتاج تحميل الصف أولًا.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-mysql-access-filter-predicates--index-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "الخطة لا تفصّل",
+      "title_en": "The plan does not say which",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الخطة تسرد الأنواع",
+        "لا لكل شرط على حدة",
+        "فالاستنتاج عليك"
+      ],
+      "narration": "خطط MySQL لا تُظهر نوع المُسند لكل شرط، بل تسرد الأنواع المستخدمة فقط، فالاستنتاج أي شرط فعل ماذا يقع عليك.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-mysql-access-filter-predicates--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قاعدة بيانات Oracle",
+      "title_en": "Oracle Database",
+      "title_px": 72,
+      "byline": "الصفحة التالية · قاعدة بيانات Oracle",
+      "url": "/book/use-the-index-luke/sql-explain-plan-oracle/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن قاعدة بيانات Oracle.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-mysql-access-filter-predicates--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}
