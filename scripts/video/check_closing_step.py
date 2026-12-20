@@ -239,13 +239,29 @@ def main():
         seen = {(r[1], r[2]): r for r in judged}
         new = {k: v for k, v in seen.items() if k not in known}
         stale = {k: v for k, v in known.items() if k not in seen}
-        print("closing-step: %d judged card(s), %d known in %s, %d new, %d stale"
-              % (len(judged), len(judged) - len(new), args.baseline, len(new), len(stale)))
-        for (spec, card), row in sorted(new.items()):
-            pend = load_pending().get((spec, card))
-            print("  FAIL %s %s - %s to %s (%s)%s"
-                  % (spec, card, row[3], row[4], row[8],
-                     "  [pending-target: %s - %s]" % (pend["target"], pend["reason"]) if pend else ""))
+        pending = load_pending()
+        recorded = {k: v for k, v in new.items() if k in pending}
+        unrecorded = {k: v for k, v in new.items() if k not in pending}
+        stale_pending = [k for k in pending if k not in seen]
+        print("closing-step: %d judged card(s), %d known in %s, %d new "
+              "(%d recorded as pending-target, %d not), %d stale"
+              % (len(judged), len(judged) - len(new), args.baseline, len(new),
+                 len(recorded), len(unrecorded), len(stale)))
+        # A finding whose cause is recorded - a card stepping to a page whose film is in a
+        # build queue - is printed with its cause and does not fail the run. Main's ruling of
+        # 20 Dec 2026: holding the site for a card that points at a page whose film is 75
+        # films into a queue is disproportionate, and the record exists to say so. What the
+        # record does not do is excuse a finding nobody has explained: those still fail.
+        for (spec, card), row in sorted(recorded.items()):
+            pend = pending[(spec, card)]
+            print("  RECORDED %s %s - %s to %s (%s)  [pending-target: %s - %s]"
+                  % (spec, card, row[3], row[4], row[8], pend["target"], pend["reason"]))
+        for (spec, card), row in sorted(unrecorded.items()):
+            print("  FAIL %s %s - %s to %s (%s)"
+                  % (spec, card, row[3], row[4], row[8]))
+        for spec, card in sorted(stale_pending):
+            print("  PENDING-STALE %s %s - the film landed or the card moved; delete its row "
+                  "from video/closing-step-pending.tsv" % (spec, card))
         for (spec, card), reason in sorted(stale.items()):
             # A stale row here is the good direction: a re-cut landed, or a film appeared and
             # the card now steps to it. Failing the build for that would punish the fix, so a
@@ -254,11 +270,12 @@ def main():
                   % (spec, card))
         for err in errors:
             print("  ERROR %s" % err)
-        failures = len(new) + len(errors)
+        failures = len(unrecorded) + len(errors) + len(stale_pending)
         if failures:
             print("check_closing_step: %d failure(s)" % failures)
             return 1
-        print("check_closing_step: ok - every judged card is one the baseline accepts")
+        print("check_closing_step: ok - every judged card is one the baseline accepts, "
+              "and every new one has its cause recorded")
         return 0
 
     if args.tsv:

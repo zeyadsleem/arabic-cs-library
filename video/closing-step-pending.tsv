@@ -1,9 +1,10 @@
 # Findings whose cause is a film that is queued but not built: the card steps to a page
 # whose film is in a build queue, so the card is right about where the reader goes next and
-# the destination is simply not built yet. A row here does NOT excuse the finding - the
-# gate still fails it and prints it - it names the cause so the next run reads a known
-# finding rather than a fresh mystery (main, 20 Dec 2026). Delete the row when the film
-# lands; if the finding survives its film, the card is wrong and it becomes a fix.
+# the destination is simply not built yet. A row here is printed with its cause and does not
+# fail the run (main's ruling of 20 Dec 2026: a recorded pending row must not hold a deploy,
+# and holding the site for a card that points 75 films into a build queue is
+# disproportionate). A finding with no row still fails, and a row whose card has stopped
+# flagging is PENDING-STALE and fails until it is deleted: the film landed, so drop the row.
 # Columns: spec, card, target page, reason.
 spec	card	target	reason
 mathematics-for-cs/ch16-generating-functions--sec-partial-fractions	mathematics-for-cs-ch16-generating-functions--sec-partial-fractions-p10	/book/mathematics-for-cs/ch16-generating-functions/sec-formal-power-series/	the target page has no film yet; mathematics-for-cs has 75 films left in its build queue, and the card steps to the page that will carry the next one

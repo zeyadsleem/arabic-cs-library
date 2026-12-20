@@ -23,6 +23,8 @@ import argparse
 import glob
 import json
 import os
+import re
+import subprocess
 import sys
 
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -60,6 +62,62 @@ def film_seconds(text):
     return None
 
 
+CAPTIONS = os.path.join(REPO, "static")
+
+
+def _cache_dir():
+    from video.check_spec_against_film import CACHE
+    return CACHE
+
+
+def _ffprobe_seconds(path):
+    try:
+        out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
+                              "-of", "csv=p=0", path], capture_output=True, text=True,
+                             timeout=30).stdout.strip()
+        return float(out) if out else None
+    except (OSError, ValueError, subprocess.SubprocessError):
+        return None
+
+
+def _last_cue_start(path):
+    try:
+        text = open(path, encoding="utf-8", errors="replace").read()
+    except OSError:
+        return None
+    starts = [(int(h) * 3600 + int(m) * 60 + int(sec) + int(ms) / 1000.0)
+              for h, m, sec, ms in re.findall(r"(\d\d):(\d\d):(\d\d)\.(\d\d\d) --> ", text)]
+    return starts[-1] if starts else None
+
+
+def measured_closing(key, entry):
+    """How long the closing card really holds, from the film; None when there is no film.
+
+    The spec's declared closing length is an estimate even for a spec that describes a
+    real film: 44 of the 105 specs that declared a closing card over 15s matched their
+    film's total within 2s and still put the wrong length on one card. The film is the
+    only witness to how long its own closing card holds, so the shape rule reads it -
+    film duration minus the start of the last caption cue, because the closing narration
+    ends at the film's final sample.
+
+    Nothing is fetched here. A film that is not already in the cache is a film this gate
+    cannot measure, and the caller judges the declared number instead and says so.
+    """
+    src = (entry or {}).get("src") or ""
+    captions = (entry or {}).get("captions") or ""
+    if not src or not captions:
+        return None
+    film = os.path.join(_cache_dir(), os.path.basename(src))
+    vtt = os.path.join(CAPTIONS, captions.lstrip("/"))
+    if not (os.path.exists(film) and os.path.exists(vtt)):
+        return None
+    total = _ffprobe_seconds(film)
+    last = _last_cue_start(vtt)
+    if not total or last is None or last >= total:
+        return None
+    return total - last
+
+
 def rows(specs_dir):
     """(spec path, page key, film seconds or None, scene seconds or None) per spec."""
     vm = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
@@ -81,7 +139,7 @@ def rows(specs_dir):
         yield path, key, film, (total if dated else None), dated, len(scenes), spec
 
 
-def shape_problems(spec, film):
+def shape_problems(spec, film, closing_measured=None):
     """[(rule, detail)] for a spec whose shape cannot describe the film it claims.
 
     Three tests, each answering a different way a stub can be shaped like a spec:
@@ -99,11 +157,23 @@ def shape_problems(spec, film):
         dur = sc.get("duration")
         if not isinstance(dur, (int, float)):
             continue
-        if (sc.get("template") or "") == "closing" and dur > CARD_MAX_SECONDS:
-            out.append(("closing-card-too-long",
-                        "closing scene %s declares %.2fs, longer than a card can run "
-                        "(%.0fs): the film's length is parked on it"
-                        % (sc.get("id"), dur, CARD_MAX_SECONDS)))
+        if (sc.get("template") or "") == "closing":
+            if closing_measured is not None:
+                # The film is the witness: a card over the ceiling in the cut is a defect,
+                # whatever the spec declares, and a card under it is not one however much
+                # the plan over-estimated.
+                if closing_measured > CARD_MAX_SECONDS:
+                    out.append(("closing-card-too-long",
+                                "closing scene %s holds %.2fs in the film, longer than a card "
+                                "can run (%.0fs); the spec declares %.2fs"
+                                % (sc.get("id"), closing_measured, CARD_MAX_SECONDS, dur)))
+            elif dur > CARD_MAX_SECONDS:
+                # No film to measure: the declared number is the only one there is, and it is
+                # judged - but named as declared, so a count of these is not read as films.
+                out.append(("closing-card-too-long-declared",
+                            "closing scene %s declares %.2fs against a %.0fs ceiling, and the "
+                            "film is not cut yet, so this is a plan and not a measurement"
+                            % (sc.get("id"), dur, CARD_MAX_SECONDS)))
         if dur > film * SHARE_MAX and not (sc.get("narration") or "").strip():
             out.append(("silent-scene-carries-film",
                         "scene %s carries %.2fs of a %.2fs film (%.0f%%) with no "
@@ -119,8 +189,14 @@ def main(argv=None):
 
     stubs, compared, undated = [], 0, []
     shaped = []
+    measured = 0
+    video_rows = json.load(open(os.path.join(REPO, "src/lib/video-map.json"), encoding="utf-8"))["videos"]
     for path, key, film, total, dated, scenes, spec in rows(args.specs):
-        for rule, detail in shape_problems(spec, film):
+        entry = video_rows.get(key or "", {})
+        closing = measured_closing(key, entry)
+        if closing is not None:
+            measured += 1
+        for rule, detail in shape_problems(spec, film, closing):
             shaped.append({"spec": os.path.relpath(path, REPO), "page": key,
                            "rule": rule, "detail": detail, "film_s": film})
         rel = os.path.relpath(path, REPO)
@@ -147,8 +223,9 @@ def main(argv=None):
         print("SHAPE %-26s %s  %s" % (s["rule"], s["spec"], s["detail"]), flush=True)
     print("spec-stub: %d spec(s) with a film compared, %d stub(s) by the half rule, %d "
           "shaped failure(s) across %d spec(s); a spec under half its film's length is a "
-          "stub, and this gate has no baseline" % (compared, len(stubs), len(shaped),
-                                                   len({x["spec"] for x in shaped})),
+          "stub, and this gate has no baseline. %d spec(s) had their closing card measured "
+          "off the film; the rest are judged on the declared number and say so"
+          % (compared, len(stubs), len(shaped), len({x["spec"] for x in shaped}), measured),
           flush=True)
     return 1 if (stubs or shaped) else 0
 

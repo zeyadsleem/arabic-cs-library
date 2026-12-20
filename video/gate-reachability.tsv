@@ -7,11 +7,11 @@
 # in_*:     reached from that npm script's body, following `npm run <name>` into other npm
 #           scripts, the import graph between scripts, and the commands a .sh runs. An import
 #           counts as reached. A dash under npm_scripts means nothing names it directly.
-# scope:    87 of 264 scripts under scripts/ present themselves this way; 15 of those have no
+# scope:    89 of 266 scripts under scripts/ present themselves this way; 17 of those have no
 #           chain at all. test_* and *.test.* are excluded on both sides: a test that imports
 #           a gate is testing it, not running it. The three npm chains are read; the workflow
 #           file is not, so a "no" means no npm chain reaches it.
-# generated: 2026-12-20 from main 65449f35714f (this line is not compared by --check)
+# generated: 2026-12-20 from main e103bfe764b8 (this line is not compared by --check)
 script	in_content	in_build	in_deploy	npm_scripts	says
 scripts/audit-content.mjs	no	no	yes	audit:content,check:heavy	(no header comment)
 scripts/check-anchors.mjs	yes	no	no	check:anchors,check:library:blocking	Report in-page anchors that address nothing, per course.
@@ -71,8 +71,10 @@ scripts/video/check_captions.py	yes	no	no	check:library:blocking	Fail when a fil
 scripts/video/check_card_titles.py	yes	no	no	check:library:reporting,content:reporting:all	Report whether each closing card's headline is the destination page's own name.
 scripts/video/check_closing_complete.py	yes	no	no	check:library:blocking	Fail when a closing card is missing half of what it needs to be a card.
 scripts/video/check_closing_forward.py	yes	no	no	check:library:blocking	Report any closing card that points backward through its own book.
-scripts/video/check_closing_names.py	yes	no	no	check:library:reporting,content:reporting:all	Every closing card's byline against the name its destination actually carries.
+scripts/video/check_closing_names.py	yes	no	no	check:library:reporting,content:reporting:all	Every closing card's byline against the page it hands forward to.
+scripts/video/check_closing_note.py	no	no	no	-	Fail a closing note that breaks where a credit may not break.
 scripts/video/check_closing_step.py	yes	no	no	check:library:blocking	Report closing cards that do not step exactly one filmed page forward.
+scripts/video/check_cue_silence.py	no	no	no	-	Fail a caption cue that sits entirely over silence.
 scripts/video/check_film_exclusions.py	yes	no	no	check:library:blocking	The exclusions file has to be a record, not a note.
 scripts/video/check_licence_exceptions.py	yes	no	no	check:library:blocking	An exception that is no longer needed is a defect, not a record.
 scripts/video/check_licence_per_video.py	yes	no	no	check:library:blocking	Fail on the video, not on the total: every served video's own closing card.
