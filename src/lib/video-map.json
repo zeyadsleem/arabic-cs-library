@@ -5547,9 +5547,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-bind-parameters.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-bind-parameters--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-bind-parameters--index.ar.vtt",
-      "duration": "3:24",
-      "bytes": 5062836,
-      "sha256": "1805378321a65419a42ac75dd210275918cb55a3913265e1c67d24160f469326",
+      "duration": "3:23",
+      "bytes": 5102400,
+      "sha256": "e493af56e1666328e7329ecf7300931d254b737e188cf89e2d5f270ac45f5523",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-functions-case-insensitive-search/index/": {
@@ -5557,9 +5557,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-functions-case-insensitive-search.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions-case-insensitive-search--index.ar.vtt",
-      "duration": "2:49",
-      "bytes": 4364116,
-      "sha256": "171aabee422c789fdcec243d8fbf4c1c2e3e1bfe321e45cefa37f5fb97e98fda",
+      "duration": "2:48",
+      "bytes": 4410725,
+      "sha256": "84f20a18a52052de9f2c066b3c1cc45bdcb675928f4b9f67aa4d67326d42adbe",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-functions-over-indexing/index/": {
@@ -5567,9 +5567,9 @@
       "src": "https://archive.org/download/arabic-cs-library-videos/use-the-index-luke--sql-where-clause-functions-over-indexing.mp4",
       "poster": "/media/use-the-index-luke/sql-where-clause-functions-over-indexing--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions-over-indexing--index.ar.vtt",
-      "duration": "1:51",
-      "bytes": 2895865,
-      "sha256": "9fc0613939c2c32801181b9e7673073e559500ee093a8d6c21da675b618b618d",
+      "duration": "1:50",
+      "bytes": 2900779,
+      "sha256": "4006c1b8be02b33c25f331788fb1a77131dcaffc605411964cf3fc4c1e6c9861",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-functions-user-defined-functions/index/": {
@@ -5578,8 +5578,8 @@
       "poster": "/media/use-the-index-luke/sql-where-clause-functions-user-defined-functions--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions-user-defined-functions--index.ar.vtt",
       "duration": "1:54",
-      "bytes": 3000421,
-      "sha256": "d6322e6ec6bed3d64a0df23cdee8008d9614a70d26a2794c249d5f379f11de3a",
+      "bytes": 3011627,
+      "sha256": "2c138c5f2ffde22eac4e845667a6caddfaf523ca3a681645b3e131c3d948acca",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-functions/index/": {
@@ -5588,8 +5588,8 @@
       "poster": "/media/use-the-index-luke/sql-where-clause-functions--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-functions--index.ar.vtt",
       "duration": "2:00",
-      "bytes": 3107296,
-      "sha256": "0e7b4e750c9d8d8ed097bdccb79f5faaf54f31ad858922556c5a7c73ddae4ee2",
+      "bytes": 3166079,
+      "sha256": "64751a694da8edd80d331d2d98912f35730172c891e16961c58dc88025a66474",
       "added": "2026-12-13"
     },
     "/book/use-the-index-luke/sql-where-clause-null-index/index/": {
@@ -5598,8 +5598,8 @@
       "poster": "/media/use-the-index-luke/sql-where-clause-null-index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-null-index.ar.vtt",
       "duration": "2:19",
-      "bytes": 3531518,
-      "sha256": "fb06744ebba779685d74352bef03630c67cbb9e5cd9db6d40bf06bef459d814d",
+      "bytes": 3563562,
+      "sha256": "6d85f2882abc792242b2f6f7d0b532a94a271c6c41a7d033e378ac7338fbfed9",
       "added": "2026-12-14"
     },
     "/book/use-the-index-luke/sql-where-clause-null-partial-index/index/": {
@@ -5608,8 +5608,8 @@
       "poster": "/media/use-the-index-luke/sql-where-clause-null-partial-index--index-poster.jpg",
       "captions": "/media/use-the-index-luke/sql-where-clause-null-partial-index--index.ar.vtt",
       "duration": "2:13",
-      "bytes": 3365991,
-      "sha256": "cf0b17fac723058962a1c4bc2660a6a70a5be2f655f245aed4b3f4dfaac2b8cd",
+      "bytes": 3389698,
+      "sha256": "4e51330c09f7b1cafced26d584b9cd53066e8f503c6f204afe0d4ebf36bb8abb",
       "added": "2026-12-14"
     },
     "/book/use-the-index-luke/sql-where-clause-null/index/": {
