@@ -1,0 +1,95 @@
+{
+  "id": "use-the-index-luke/sql-glossary-heap-table--index",
+  "book": "use-the-index-luke",
+  "title": "Heap-Table (جدول كومة)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Heap-Table (جدول كومة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-heap-table--index-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "صفوف بلا ترتيب",
+      "title_en": "Rows with no order",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يخزّن الصفوف غير منظّمة",
+        "فلا ترتيب يحكم مواضعها",
+        "وهو الشكل الافتراضي"
+      ],
+      "narration": "جدول الكومة يخزّن الصفوف بترتيب غير منظّم، فلا ترتيب يحكم مواضعها في الصفحات.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-heap-table--index-p02",
+      "kicker": "البديل",
+      "kicker_en": "The alternative",
+      "title": "جدول في شجرة",
+      "title_en": "A table in a tree",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الجداول المنظّمة بالفهرس",
+        "والفهارس العنقودية",
+        "تخزّن الصفوف مرتّبة"
+      ],
+      "narration": "البديل هو الجداول المنظّمة بالفهرس والفهارس العنقودية، فهي تخزّن الصفوف في بنية شجرة B مرتّبة.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-heap-table--index-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "ما يتغيّر مع الشكل",
+      "title_en": "What the shape changes",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الوصول عبر فهرس ثانوي",
+        "يكون أبطأ في الشكل العنقودي",
+        "منه في الكومة"
+      ],
+      "narration": "الوصول إلى البيانات عبر فهرس ثانوي أبطأ في الشكل العنقودي منه في جدول الكومة، لأن الطريق يمرّ بطبقة إضافية.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-glossary-heap-table--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "فهرس ثانوي",
+      "title_en": "Secondary Index",
+      "title_px": 72,
+      "byline": "الصفحة التالية · فهرس ثانوي",
+      "url": "/book/use-the-index-luke/sql-glossary-secondary-index/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن فهرس ثانوي.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-glossary-heap-table--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

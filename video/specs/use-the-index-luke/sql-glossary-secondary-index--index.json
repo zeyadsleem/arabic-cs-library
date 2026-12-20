@@ -1,0 +1,95 @@
+{
+  "id": "use-the-index-luke/sql-glossary-secondary-index--index",
+  "book": "use-the-index-luke",
+  "title": "Secondary Index (فهرس ثانوي)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Secondary Index (فهرس ثانوي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-secondary-index--index-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "فهرس على فهرس",
+      "title_en": "An index on an index",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يشير إلى فهرس عنقودي",
+        "أو إلى جدول منظّم",
+        "فهو طبقة ثانية"
+      ],
+      "narration": "الفهرس الثانوي فهرس يشير إلى فهرس عنقودي أو إلى جدول منظّم بالفهرس، أي إنه فهرس على فهرس.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-secondary-index--index-p02",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "title": "أبطأ من الكومة",
+      "title_en": "Slower than a heap",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الوصول عبره أبطأ",
+        "من استعلام على كومة",
+        "لأنه يمرّ بطبقتين"
+      ],
+      "narration": "الوصول إلى بيانات الجدول عبر فهرس ثانوي أبطأ من استعلام مشابه على جدول كومة، لأنه يمرّ بطبقتين لا بواحدة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-secondary-index--index-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "The use",
+      "title": "حين تحتاج مسارًا آخر",
+      "title_en": "A second path",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُضاف لخدمة استعلام آخر",
+        "غير الذي يخدمه العنقودي",
+        "فلكل منهما ترتيبه"
+      ],
+      "narration": "يُضاف الفهرس الثانوي لخدمة استعلام لا يخدمه الفهرس العنقودي، فلكل منهما ترتيبه الذي يناسب شروطًا مختلفة.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-glossary-secondary-index--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "سكربتات أمثلة PostgreSQL لـ«الفرز والتجميع»",
+      "title_en": "PostgreSQL Example Scripts for “Sorting and Grouping”",
+      "title_px": 72,
+      "byline": "الصفحة التالية · سكربتات أمثلة PostgreSQL لـ«الفرز والتجميع»",
+      "url": "/book/use-the-index-luke/sql-example-schema-postgresql-sorting-grouping/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن سكربتات أمثلة PostgreSQL لـ«الفرز والتجميع».",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-glossary-secondary-index--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "use-the-index-luke/sql-glossary-index-organized-table--index",
+  "book": "use-the-index-luke",
+  "title": "Index-Organized Table (جدول منظَّم بالفهرس)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Index-Organized Table (جدول منظَّم بالفهرس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-organized-table--index-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "جدول في شجرة",
+      "title_en": "A table in a tree",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جدول مخزّن في شجرة الفهرس",
+        "بلا جدول كومة",
+        "في قاعدة Oracle"
+      ],
+      "narration": "الجدول المنظّم بالفهرس في Oracle جدول مخزّن في بنية شجرة B للفهرس، ولا توجد بنية بيانات ثانية له.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-organized-table--index-p02",
+      "kicker": "الإنشاء",
+      "kicker_en": "Creation",
+      "title": "بند في التعريف",
+      "title_en": "A clause in the definition",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُنشأ ببند التنظيم بالفهرس",
+        "والمفتاح الأساسي مفتاح العنقدة",
+        "دائمًا"
+      ],
+      "narration": "يُنشأ الجدول المنظّم بالفهرس ببند تنظيم خاص في تعريفه، ويستخدم المفتاح الأساسي مفتاحًا للعنقدة دائمًا.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-organized-table--index-p03",
+      "kicker": "التسمية",
+      "kicker_en": "Naming",
+      "title": "اسم آخر للشيء",
+      "title_en": "Another name",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قاعدة أخرى تسمّيه فهرسًا عنقوديًا",
+        "والمعنى قريب",
+        "فلا تخلط الاسمين"
+      ],
+      "narration": "تدعم قاعدة أخرى الجداول المنظّمة بالفهرس لكنها تسمّيها فهرسًا عنقوديًا، فالمعنى قريب والاسم مختلف.",
+      "duration": 9.5
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-glossary-index-organized-table--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المُحسِّن - مُحسِّن الاستعلام - مخطِّط الاستعلام",
+      "title_en": "Optimizer - Query Optimizer - Query Planner",
+      "title_px": 72,
+      "byline": "الصفحة التالية · المُحسِّن - مُحسِّن الاستعلام - مخطِّط الاستعلام",
+      "url": "/book/use-the-index-luke/sql-glossary-query-optimizer-query-planner/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن المُحسِّن - مُحسِّن الاستعلام - مخطِّط الاستعلام.",
+      "duration": 9.5
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-glossary-index-organized-table--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

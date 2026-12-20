@@ -1,0 +1,95 @@
+{
+  "id": "use-the-index-luke/sql-glossary-parsing-query-planning-compiling--index",
+  "book": "use-the-index-luke",
+  "title": "Parsing - Query Planning - Compiling (التحليل - تخطيط الاستعلام - الترجمة)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Parsing - Query Planning - Compiling (التحليل - تخطيط الاستعلام - الترجمة)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-parsing-query-planning-compiling--index-p01",
+      "kicker": "الأسماء",
+      "kicker_en": "The names",
+      "title": "ثلاثة لمصطلح واحد",
+      "title_en": "Three names",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تحليل وتخطيط وترجمة",
+        "أسماء لعملية واحدة",
+        "في قواعد مختلفة"
+      ],
+      "narration": "التحليل وتخطيط الاستعلام والترجمة أسماء لعملية واحدة: تحويل جملة SQL إلى خطة تنفيذ، ويختلف الاسم بحسب القاعدة.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-parsing-query-planning-compiling--index-p02",
+      "kicker": "الصلب",
+      "kicker_en": "Hard parsing",
+      "title": "بناء من الصفر",
+      "title_en": "Built from scratch",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بناء خطة جديدة",
+        "بفحص الجملة والفهارس",
+        "وترتيبات الربط"
+      ],
+      "narration": "التحليل الصلب بناء خطة تنفيذ من الصفر، وهو جهد كبير: فحص الجملة والفهارس وترتيبات الربط كلها.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-parsing-query-planning-compiling--index-p03",
+      "kicker": "اللين",
+      "kicker_en": "Soft parsing",
+      "title": "خطة مخزّنة",
+      "title_en": "A cached plan",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "البحث عن خطة مخزّنة",
+        "واستخدامها",
+        "بفحوص خفيفة"
+      ],
+      "narration": "التحليل اللين البحث عن خطة تنفيذ مخزّنة واستخدامها، مع فحوص خفيفة مثل حقوق الوصول، فيوفّر جهد البناء.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-glossary-parsing-query-planning-compiling--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "استخدم الفهرس يا لوقا!",
+      "title_en": "Use The Index, Luke!",
+      "title_px": 72,
+      "byline": "استخدم الفهرس يا لوقا!",
+      "url": "/book/use-the-index-luke/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن فهرس الكتاب.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-glossary-parsing-query-planning-compiling--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

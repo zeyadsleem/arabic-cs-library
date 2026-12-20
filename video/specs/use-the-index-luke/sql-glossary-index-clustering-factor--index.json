@@ -1,0 +1,95 @@
+{
+  "id": "use-the-index-luke/sql-glossary-index-clustering-factor--index",
+  "book": "use-the-index-luke",
+  "title": "Index Clustering Factor (عامل العنقدة في الفهرس)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Index Clustering Factor (عامل العنقدة في الفهرس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-clustering-factor--index-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "ترتيبان متقاربان",
+      "title_en": "Two orders compared",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "معيار للارتباط",
+        "بين ترتيب الفهرس",
+        "وترتيب صفوف الجدول"
+      ],
+      "narration": "عامل العنقدة في الفهرس معيار يعبّر عن الارتباط بين ترتيب صفوف الفهرس وترتيب صفوف الجدول.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-clustering-factor--index-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "جدول ينمو زمنيًا",
+      "title_en": "A table that grows in time",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهرس التاريخ يطابق ترتيب الجدول",
+        "فعامله منخفض",
+        "وفهرس العميل أعلى"
+      ],
+      "narration": "جدول طلبات ينمو زمنيًا: فهرس تاريخ الطلب يوافق ترتيب الجدول فعامله منخفض جدًا، وفهرس معرّف العميل يختلف عنه فعامله أعلى.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-clustering-factor--index-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "لماذا يهمّ",
+      "title_en": "Why it matters",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "العامل المنخفض يقرأ أقل",
+        "والمرتفع يقرأ صفحات أكثر",
+        "فتتغيّر الكلفة"
+      ],
+      "narration": "العامل المنخفض يعني قراءة صفحات متجاورة، والمرتفع يعني قراءة صفحات متفرّقة، فتتغيّر كلفة مسح الفهرس بحسبه.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-glossary-index-clustering-factor--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "فهرس مُغطٍّ",
+      "title_en": "Covering Index",
+      "title_px": 72,
+      "byline": "الصفحة التالية · فهرس مُغطٍّ",
+      "url": "/book/use-the-index-luke/sql-glossary-covering-index/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن فهرس مُغطٍّ.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-glossary-index-clustering-factor--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

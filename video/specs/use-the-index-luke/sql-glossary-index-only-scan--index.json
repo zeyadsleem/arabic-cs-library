@@ -1,0 +1,95 @@
+{
+  "id": "use-the-index-luke/sql-glossary-index-only-scan--index",
+  "book": "use-the-index-luke",
+  "title": "Index-Only Scan (مسح الفهرس فقط)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Index-Only Scan (مسح الفهرس فقط)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-only-scan--index-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "الفهرس وحده",
+      "title_en": "The index alone",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مسح بلا وصول للجدول",
+        "أي الوصول إلى الفهرس",
+        "وحده"
+      ],
+      "narration": "مسح الفهرس فقط هو مسح فهرس بلا وصول لاحق إلى الجدول، أي الوصول إلى الفهرس وحده.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-only-scan--index-p02",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "title": "كل الأعمدة في الفهرس",
+      "title_en": "Every column inside",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل البيانات المستعلَم عنها",
+        "في الفهرس",
+        "حتى أعمدة الاختيار"
+      ],
+      "narration": "يمكن تنفيذ استعلام بمسح الفهرس فقط إذا كانت جميع البيانات المستعلَم عنها متاحة في الفهرس، بما فيها أعمدة جملة الاختيار وحدها.",
+      "duration": 14.0
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-only-scan--index-p03",
+      "kicker": "الدعم",
+      "kicker_en": "Support",
+      "title": "قواعد حديثة",
+      "title_en": "Modern databases",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تدعمه الإصدارات الحديثة",
+        "في قواعد كثيرة",
+        "وبعضها منذ إصدار قديم"
+      ],
+      "narration": "تدعمه الإصدارات الحديثة من أشهر قواعد البيانات، وبعضها يدعمه منذ إصدار قديم، فليس ميزة نادرة.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-glossary-index-only-scan--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "جدول منظَّم بالفهرس",
+      "title_en": "Index-Organized Table",
+      "title_px": 72,
+      "byline": "الصفحة التالية · جدول منظَّم بالفهرس",
+      "url": "/book/use-the-index-luke/sql-glossary-index-organized-table/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن جدول منظَّم بالفهرس.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-glossary-index-only-scan--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "use-the-index-luke/sql-glossary-clustered-index--index",
+  "book": "use-the-index-luke",
+  "title": "Clustered Index / Non-Clustered Index (فهرس عنقودي / فهرس غير عنقودي)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Clustered Index / Non-Clustered Index (فهرس عنقودي / فهرس غير عنقودي)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-clustered-index--index-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "جدول داخل شجرة",
+      "title_en": "A table inside a tree",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جدول مخزّن في شجرة الفهرس",
+        "بلا بنية ثانية",
+        "في قواعد بعينها"
+      ],
+      "narration": "الفهرس العنقودي في بعض قواعد البيانات جدول مخزّن في بنية شجرة B للفهرس، بلا بنية بيانات ثانية للجدول.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-clustered-index--index-p02",
+      "kicker": "العنقودي وغيره",
+      "kicker_en": "Clustered and not",
+      "title": "ما يقابله",
+      "title_en": "Its counterpart",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "غير العنقودي فهرس عادي",
+        "يشير إلى بنية أخرى",
+        "تحمل أعمدة الجدول"
+      ],
+      "narration": "الفهرس غير العنقودي فهرس يشير إلى بنية بيانات أخرى تحمل أعمدة الجدول، فهو طبقة إضافية لا بديل عن الجدول.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-clustered-index--index-p03",
+      "kicker": "القواعد",
+      "kicker_en": "The rules",
+      "title": "واحد لكل جدول",
+      "title_en": "One per table",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "فهرس عنقودي واحد على الأكثر",
+        "وإسقاطه يعيد جدول الكومة",
+        "وإضافته تُسقط الكومة"
+      ],
+      "narration": "يمكن أن يوجد فهرس عنقودي واحد على الأكثر لكل جدول: إسقاطه يحوّل الجدول إلى كومة، وإضافته إلى كومة تُسقط بنيتها.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-glossary-clustered-index--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "عامل العنقدة في الفهرس",
+      "title_en": "Index Clustering Factor",
+      "title_px": 72,
+      "byline": "الصفحة التالية · عامل العنقدة في الفهرس",
+      "url": "/book/use-the-index-luke/sql-glossary-index-clustering-factor/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن عامل العنقدة في الفهرس.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-glossary-clustered-index--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

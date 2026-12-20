@@ -1,0 +1,95 @@
+{
+  "id": "use-the-index-luke/sql-glossary-execution-plan-explain-plan--index",
+  "book": "use-the-index-luke",
+  "title": "Execution Plan - Explain Plan - Query Plan (خطة التنفيذ - خطة الشرح - خطة الاستعلام)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Execution Plan - Explain Plan - Query Plan (خطة التنفيذ - خطة الشرح - خطة الاستعلام)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-execution-plan-explain-plan--index-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "برنامج للجملة",
+      "title_en": "A program for the statement",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تمثيل قابل للتنفيذ",
+        "لجملة SQL",
+        "يولّده المُحسِّن"
+      ],
+      "narration": "خطة التنفيذ تمثيل قابل للتنفيذ لجملة SQL، يولّده المُحسِّن قبل أن تنفّذ القاعدة الجملة.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-execution-plan-explain-plan--index-p02",
+      "kicker": "الوظيفة",
+      "kicker_en": "The job",
+      "title": "تسلسل العمليات",
+      "title_en": "The order of work",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تحدّد تسلسل العمليات",
+        "اللازمة للتنفيذ",
+        "ومنها تُقرأ الكلفة"
+      ],
+      "narration": "الخطة تحدّد تسلسل عمليات قاعدة البيانات اللازمة لتنفيذ الجملة، ومن هذا التسلسل تُقرأ الكلفة.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-execution-plan-explain-plan--index-p03",
+      "kicker": "الاسمان",
+      "kicker_en": "Two names",
+      "title": "خطة وشرح",
+      "title_en": "Plan and explain",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خطة التنفيذ وخطط الشرح",
+        "اسمان للشيء نفسه",
+        "في قواعد مختلفة"
+      ],
+      "narration": "خطة التنفيذ وخطة الشرح اسمان للشيء نفسه في قواعد بيانات مختلفة، فلا تظنّهما شيئين.",
+      "duration": 9.5
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-glossary-execution-plan-explain-plan--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "فهرس عنقودي / فهرس غير عنقودي",
+      "title_en": "Clustered Index / Non-Clustered Index",
+      "title_px": 72,
+      "byline": "الصفحة التالية · فهرس عنقودي / فهرس غير عنقودي",
+      "url": "/book/use-the-index-luke/sql-glossary-clustered-index/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن فهرس عنقودي / فهرس غير عنقودي.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-glossary-execution-plan-explain-plan--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

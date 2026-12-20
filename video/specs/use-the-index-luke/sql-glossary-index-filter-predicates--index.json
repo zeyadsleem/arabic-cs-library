@@ -1,0 +1,95 @@
+{
+  "id": "use-the-index-luke/sql-glossary-index-filter-predicates--index",
+  "book": "use-the-index-luke",
+  "title": "Index Filter Predicates (مُسندات ترشيح الفهرس)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Index Filter Predicates (مُسندات ترشيح الفهرس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-filter-predicates--index-p01",
+      "kicker": "الطريقتان",
+      "kicker_en": "Two uses",
+      "title": "وصول وترشيح",
+      "title_en": "Access and filter",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مُسند وصول يحدّد النطاق",
+        "ومُسند ترشيح يُقيَّم بعد الاجتياز",
+        "ولا يضيّق المسح"
+      ],
+      "narration": "تستخدم قواعد البيانات الفهرس بطريقتين: مُسندات وصول تحدّد بداية النطاق ونهايته، ومُسندات ترشيح تُقيَّم أثناء الاجتياز ولا تضيّق النطاق.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-filter-predicates--index-p02",
+      "kicker": "الملكية",
+      "kicker_en": "Ownership",
+      "title": "سمة للعملية",
+      "title_en": "A property of the operation",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مُسندات الوصول والترشيح",
+        "سمات لعمليات الخطة",
+        "لا للفهرس نفسه"
+      ],
+      "narration": "مُسندات الوصول والترشيح سمات لعمليات خطة الشرح لا سمات للفهرس، فالفهرس نفسه لا يحمل هذا التمييز.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-index-filter-predicates--index-p03",
+      "kicker": "النتيجة",
+      "kicker_en": "The consequence",
+      "title": "الشروط تتغيّر",
+      "title_en": "Conditions vary",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "بنود شرط مختلفة",
+        "تستخدم مُسندات مختلفة",
+        "على الفهرس نفسه"
+      ],
+      "narration": "يعني ذلك أن بنود شرط مختلفة يمكن أن تستخدم مُسندات وصول وترشيح مختلفة على الفهرس نفسه، فالفهرس واحد والتقييم يتغيّر.",
+      "duration": 13.3
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-glossary-index-filter-predicates--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "جدول كومة",
+      "title_en": "Heap-Table",
+      "title_px": 72,
+      "byline": "الصفحة التالية · جدول كومة",
+      "url": "/book/use-the-index-luke/sql-glossary-heap-table/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن جدول كومة.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-glossary-index-filter-predicates--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

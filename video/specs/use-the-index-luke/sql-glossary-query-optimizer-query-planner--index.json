@@ -1,0 +1,95 @@
+{
+  "id": "use-the-index-luke/sql-glossary-query-optimizer-query-planner--index",
+  "book": "use-the-index-luke",
+  "title": "Optimizer - Query Optimizer - Query Planner (المُحسِّن - مُحسِّن الاستعلام - مخطِّط الاستعلام)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Optimizer - Query Optimizer - Query Planner (المُحسِّن - مُحسِّن الاستعلام - مخطِّط الاستعلام)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-query-optimizer-query-planner--index-p01",
+      "kicker": "الوظيفة",
+      "kicker_en": "The job",
+      "title": "من جملة إلى برنامج",
+      "title_en": "From statement to program",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يترجم جملة SQL",
+        "إلى خطة تنفيذ",
+        "كما يفعل المترجم"
+      ],
+      "narration": "المُحسِّن يترجم جملة SQL إلى برنامج قابل للتنفيذ في صورة خطة تنفيذ، تمامًا كما يترجم المترجم الشيفرة المصدرية.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-query-optimizer-query-planner--index-p02",
+      "kicker": "القواعد",
+      "kicker_en": "Rule based",
+      "title": "قواعد صارمة",
+      "title_en": "Strict rules",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يتبع قواعد ثابتة",
+        "كاستخدام فهرس دائمًا",
+        "إن أمكن"
+      ],
+      "narration": "المُحسِّن القائم على القواعد يتبع مجموعة صارمة من القواعد لإنشاء الخطة، كاستخدام فهرس دائمًا إذا أمكن.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-glossary-query-optimizer-query-planner--index-p03",
+      "kicker": "التكلفة",
+      "kicker_en": "Cost based",
+      "title": "مقارنة الخطط",
+      "title_en": "Comparing plans",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يولّد خططًا مختلفة",
+        "ويقدّر كلفة كل منها",
+        "ويختار الأقل"
+      ],
+      "narration": "المُحسِّن القائم على التكلفة يولّد خططًا مختلفة ويقدّر كلفة كل منها ثم يختار الأقل كلفة بحسب الإحصاءات.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-glossary-query-optimizer-query-planner--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التحليل - تخطيط الاستعلام - الترجمة",
+      "title_en": "Parsing - Query Planning - Compiling",
+      "title_px": 72,
+      "byline": "الصفحة التالية · التحليل - تخطيط الاستعلام - الترجمة",
+      "url": "/book/use-the-index-luke/sql-glossary-parsing-query-planning-compiling/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن التحليل - تخطيط الاستعلام - الترجمة.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-glossary-query-optimizer-query-planner--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}
