@@ -3,14 +3,20 @@
 
 This is the derived test: no flag, no list of grandfathers, nothing that can go stale.
 
-A closing card names the page it points forward to. The card passes when its byline
-carries the destination's own name:
+A closing card names the page it points forward to. The destination's name is the map
+row's label where a row exists, and the page's own printed title (the Arabic half of the
+page's frontmatter title) where it does not. The card passes when its byline carries that
+name, or when it carries the name without the chrome the row puts in front of it:
 
-  * the destination has a map row  -> the byline must contain that row's label, or the
-    label must contain the byline (a card may print the label's own ordinal alone, which
-    is a true prefix of the label);
-  * the destination has no row     -> the byline must contain the page's own printed title
-    (the Arabic half of the page's frontmatter title), or the title must contain it.
+  * "الفيديو الثامن والعشرون · الضبط الدقيق" is the row's label, and "القسم التالي · الضبط
+    الدقيق" names the same page. The page itself does not print the ordinal; it lives only
+    in the row, so a card that hands forward without it is not naming a different page.
+    The name is what is compared, both sides read after their last "·".
+  * The chrome is optional, the number is not. A card that prints "الفيديو <number>" must
+    print the row's number, or it names the right page while placing the film somewhere
+    else in the series. That clause keys on الفيديو alone: a card may name its own unit
+    instead ("الوحدة السابعة", "المحاضرة الثالثة"), which says nothing about the video's
+    place and must not be refused for it.
 
 Anything else fails. The count of failures is the backlog. It is recorded in
 video/closing-names-baseline.json and the gate fails only when the count grows, so the
@@ -30,6 +36,7 @@ from __future__ import annotations
 import argparse
 import datetime
 import glob
+import re
 import json
 import os
 import sys
@@ -76,6 +83,23 @@ def carries(text, target):
     return target in text or text in target
 
 
+VIDEO_CLAIM = re.compile(r"الفيديو\s+[^\u00b7]+")
+
+
+def judged(byline, target):
+    """Whether a byline names the destination, chrome optional and number not."""
+    if not byline or not target:
+        return False
+    if carries(byline, target):
+        return True
+    if not carries(name_of(byline), name_of(target)):
+        return False
+    claim = VIDEO_CLAIM.search(byline)
+    if claim:
+        return claim.group(0).strip() in target
+    return True
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--gate", action="store_true")
@@ -109,7 +133,7 @@ def main(argv=None):
         row = doc.get(key)
         page = parts[i + 2] if take == 3 else parts[i + 3]
         target = row["label"] if row else page_title(parts[i + 1], parts[i + 2], page)
-        if carries(by, target):
+        if judged(by, target):
             continue
         fails += 1
         if not target:
@@ -123,7 +147,7 @@ def main(argv=None):
     print(f"  of those, destination resolves to no row and no page title: {unresolved}")
     if args.update_baseline:
         json.dump({"failing": fails, "cards": cards, "unresolved": unresolved, "measured_at": datetime.date.today().isoformat(),
-                   "method": "Every closing scene with a byline and a url. A card passes when its byline carries the destination's own name: the map row's label where a row exists, the page's printed title where it does not. This number is the backlog and may only fall."},
+                   "method": "Every closing scene with a byline and a url. A card passes when its byline carries the destination's own name: the map row's label where a row exists, the page's printed title where it does not. A card that carries the name without the row's chrome also passes, unless it prints a الفيديو <number> that is not the row's. This number is the backlog and may only fall."},
                   open(BASELINE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         open(BASELINE, "a", encoding="utf-8").write("\n")
         print(f"baseline written: {BASELINE}")

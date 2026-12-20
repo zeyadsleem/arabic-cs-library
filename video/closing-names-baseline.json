@@ -1,7 +1,7 @@
 {
-  "failing": 361,
-  "cards": 1399,
+  "failing": 198,
+  "cards": 1474,
   "unresolved": 6,
   "measured_at": "2026-12-20",
-  "method": "Every closing scene with a byline and a url. A card passes when its byline carries the destination's own name: the map row's label where a row exists, the page's printed title where it does not. This number is the backlog and may only fall."
+  "method": "Every closing scene with a byline and a url. A card passes when its byline carries the destination's own name: the map row's label where a row exists, the page's printed title where it does not. A card that carries the name without the row's chrome also passes, unless it prints a الفيديو <number> that is not the row's. This number is the backlog and may only fall."
 }
