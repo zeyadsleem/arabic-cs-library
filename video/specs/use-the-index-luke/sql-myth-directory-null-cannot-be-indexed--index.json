@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-myth-directory-null-cannot-be-indexed--index",
+  "book": "use-the-index-luke",
+  "title": "The Oracle Database Cannot Index NULL (لا تستطيع قاعدة بيانات Oracle فهرسة NULL)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "The Oracle Database Cannot Index NULL (لا تستطيع قاعدة بيانات Oracle فهرسة NULL)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-null-cannot-be-indexed--index-p01",
+      "kicker": "الخرافة",
+      "kicker_en": "The myth",
+      "title": "القيم الفارغة لا تُفهرس",
+      "title_en": "Nulls are not indexed",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يقال إن القاعدة تتجاهلها",
+        "فلا فهرس يحملها",
+        "وهذا غير دقيق"
+      ],
+      "narration": "يقال إن قاعدة البيانات لا تفهرس القيم الفارغة، والفرق بين هذه الصيغة والحقيقة صغير.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-null-cannot-be-indexed--index-p02",
+      "kicker": "الصيغة الصحيحة",
+      "kicker_en": "The correct form",
+      "title": "صف كله فارغ",
+      "title_en": "A row of nulls",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا تُدرج القاعدة الصف",
+        "إذا كانت كل أعمدته المفهرسة فارغة",
+        "فهذا هو الشرط"
+      ],
+      "narration": "الصيغة الصحيحة أن القاعدة لا تدرج الصف في الفهرس إذا كانت جميع الأعمدة المفهرسة فيه فارغة، لا عمود واحد.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-null-cannot-be-indexed--index-p03",
+      "kicker": "الحلّ",
+      "kicker_en": "The fix",
+      "title": "عمود ثانٍ غير فارغ",
+      "title_en": "A second, non-null column",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أضف عمودًا لا يقبل الفراغ",
+        "إلى الفهرس",
+        "فيُفهرس العمود الفارغ معه"
+      ],
+      "narration": "الحل أن تضيف إلى الفهرس عمودًا آخر لا يقبل أن يكون فارغًا، فيُفهرس العمود الفارغ بوجود رفيق غير فارغ.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-null-cannot-be-indexed--index-p04",
+      "kicker": "الدرس",
+      "kicker_en": "The lesson",
+      "title": "الخرافة صيغة ركيكة",
+      "title_en": "A sloppy phrasing",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الخرافة تشبه الحقيقة",
+        "لكنها تفقد شرطًا",
+        "فيتغيّر الحكم كله"
+      ],
+      "narration": "الخرافة تبدو صيغة ركيكة من الحقيقة: تنقصها كلمة واحدة هي شرط كل الأعمدة، فيتغيّر الحكم كله.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-myth-directory-null-cannot-be-indexed--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "SQL الديناميكي بطيء",
+      "title_en": "Dynamic SQL is Slow",
+      "title_px": 72,
+      "byline": "الصفحة التالية · SQL الديناميكي بطيء",
+      "url": "/book/use-the-index-luke/sql-myth-directory-dynamic-sql-is-slow/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن SQL الديناميكي بطيء.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-myth-directory-null-cannot-be-indexed--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

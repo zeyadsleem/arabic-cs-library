@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sqlite-operations--index",
+  "book": "use-the-index-luke",
+  "title": "SQLite Execution Plan Operations (عمليات خطة التنفيذ في SQLite)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "SQLite Execution Plan Operations (عمليات خطة التنفيذ في SQLite)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlite-operations--index-p01",
+      "kicker": "المسح",
+      "kicker_en": "Scan",
+      "title": "الجدول كله",
+      "title_en": "The whole table",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عملية مسح الجدول",
+        "تقرأ كل صفوفه",
+        "بلا فهرس"
+      ],
+      "narration": "عملية مسح الجدول تقرأ الجدول بأكمله، وهي ما يظهر في الخطة حين لا يوجد فهرس يخدم الشرط.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlite-operations--index-p02",
+      "kicker": "البحث بالفهرس",
+      "kicker_en": "Search with index",
+      "title": "شجرة ثم جلب",
+      "title_en": "Tree, then fetch",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجتياز شجرة الفهرس",
+        "وتتبع العقد الورقية",
+        "ثم جلب البيانات المقابلة"
+      ],
+      "narration": "البحث بالفهرس يجتاز شجرة الفهرس ويتتبع قائمة العقد الورقية ثم يجلب البيانات المقابلة من الجدول.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlite-operations--index-p03",
+      "kicker": "الفهرس الشامل",
+      "kicker_en": "Covering index",
+      "title": "بلا جلب",
+      "title_en": "No fetch",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجتياز الشجرة والأوراق",
+        "لجلب كل الصفوف المطابقة",
+        "دون الوصول إلى الجدول"
+      ],
+      "narration": "البحث بفهرس شامل يجتاز الشجرة ويتتبع الأوراق لجلب جميع الصفوف المطابقة، وهو ما يُعرف بمسح الفهرس فقط.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlite-operations--index-p04",
+      "kicker": "الربط",
+      "kicker_en": "Joins",
+      "title": "جدولان في المرة",
+      "title_en": "Two tables at a time",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل ربط يعالج جدولين",
+        "ثم النتيجة الوسيطة مع التالي",
+        "والترتيب يهمّ"
+      ],
+      "narration": "عمليات الربط تعالج جدولين في المرة، ثم تتابع النتيجة الوسيطة مع الجدول التالي، فالترتيب يهمّ في الكلفة.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-sqlite-operations--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العمل مع خطط التنفيذ في SQLBase",
+      "title_en": "Working With Execution Plans in SQLBase",
+      "title_px": 72,
+      "byline": "الصفحة التالية · العمل مع خطط التنفيذ في SQLBase",
+      "url": "/book/use-the-index-luke/sql-explain-plan-sqlbase/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن العمل مع خطط التنفيذ في SQLBase.",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-sqlite-operations--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

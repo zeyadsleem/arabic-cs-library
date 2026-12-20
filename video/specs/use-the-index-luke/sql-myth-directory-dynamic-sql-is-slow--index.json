@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-myth-directory-dynamic-sql-is-slow--index",
+  "book": "use-the-index-luke",
+  "title": "Dynamic SQL is Slow (SQL الديناميكي بطيء)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Dynamic SQL is Slow (SQL الديناميكي بطيء)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-dynamic-sql-is-slow--index-p01",
+      "kicker": "الخرافة",
+      "kicker_en": "The myth",
+      "title": "الديناميكي بطيء",
+      "title_en": "Dynamic SQL is slow",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يقال إنه بطيء دائمًا",
+        "والحقيقة أنه قد يكون",
+        "عند استخدامه خطأً"
+      ],
+      "narration": "جوهر الخرافة بسيط: SQL الديناميكي يمكن أن يكون بطيئًا عند استخدامه استخدامًا خاطئًا، لا لأنه ديناميكي.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-dynamic-sql-is-slow--index-p02",
+      "kicker": "المضمّن",
+      "kicker_en": "Embedded",
+      "title": "ساكن داخل الشيفرة",
+      "title_en": "Static in the code",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُكتب داخل لغة البرمجة",
+        "ويُترجم معها",
+        "فلا يتغيّر وقت التشغيل"
+      ],
+      "narration": "SQL المضمّن يُكتب داخل الشيفرة ويُترجم مع البرنامج، فلا يمكن تغييره في زمن التشغيل لأنه ساكن.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-dynamic-sql-is-slow--index-p03",
+      "kicker": "الديناميكي",
+      "kicker_en": "Dynamic",
+      "title": "نص يُبنى وقت التشغيل",
+      "title_en": "Text built at runtime",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُتعامل كنص داخل التطبيق",
+        "ويتغيّر قبل الإرسال",
+        "فتنشأ خطته في كل مرة"
+      ],
+      "narration": "SQL الديناميكي يُتعامل كنص داخل التطبيق، ويمكن تغييره في زمن التشغيل قبل تمريره إلى قاعدة البيانات.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-dynamic-sql-is-slow--index-p04",
+      "kicker": "السبب",
+      "kicker_en": "The real cause",
+      "title": "الاستخدام لا الأداة",
+      "title_en": "Use, not the tool",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُستخدم لسبب خاطئ",
+        "وأحيانًا دون علم",
+        "فاللوم على الاستخدام"
+      ],
+      "narration": "المشكلة أن الديناميكي كثيرًا ما يُستخدم لسبب خاطئ وأحيانًا دون علم، فاللوم على الاستخدام لا على الأداة.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-myth-directory-dynamic-sql-is-slow--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المخطط التوضيحي",
+      "title_en": "Example Schema",
+      "title_px": 72,
+      "byline": "الصفحة التالية · المخطط التوضيحي",
+      "url": "/book/use-the-index-luke/sql-example-schema/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن المخطط التوضيحي.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-myth-directory-dynamic-sql-is-slow--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

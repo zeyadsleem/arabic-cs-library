@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-postgresql-filter-predicates--index",
+  "book": "use-the-index-luke",
+  "title": "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Distinguishing Access and Filter-Predicates (التمييز بين مُسندات الوصول والترشيح)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-filter-predicates--index-p01",
+      "kicker": "الثلاثة",
+      "kicker_en": "Three ways",
+      "title": "تطبيق الشروط",
+      "title_en": "Applying conditions",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مُسند وصول",
+        "ومُسند ترشيح للفهرس",
+        "ومُسند ترشيح على الجدول"
+      ],
+      "narration": "تستخدم PostgreSQL ثلاث طرق لتطبيق شروط بند الشرط: مُسند وصول، ومُسند ترشيح للفهرس، ومُسند ترشيح على مستوى الجدول.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-filter-predicates--index-p02",
+      "kicker": "الوصول",
+      "kicker_en": "Access",
+      "title": "حدود الاجتياز",
+      "title_en": "The scan bounds",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يعبّر عن البدء والتوقف",
+        "فيضيّق النطاق الممسوح",
+        "ويظهر في قسمه الخاص"
+      ],
+      "narration": "مُسند الوصول يعبّر عن شرطَي البدء والتوقف لاجتياز العقد الورقية، فيضيّق النطاق الممسوح ويظهر في قسمه الخاص في الخطة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-filter-predicates--index-p03",
+      "kicker": "الترشيح",
+      "kicker_en": "Filtering",
+      "title": "بلا تضييق",
+      "title_en": "No narrowing",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يُطبَّق أثناء الاجتياز",
+        "ولا يساهم في الحدود",
+        "ويُقيَّم بعد الجلب إن كان على الجدول"
+      ],
+      "narration": "مُسند ترشيح الفهرس يُطبَّق أثناء الاجتياز ولا يضيّق النطاق، ومُسند الجدول يحتاج تحميل الصف من جدول الكومة أولًا.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-filter-predicates--index-p04",
+      "kicker": "التحذير",
+      "kicker_en": "The warning",
+      "title": "أمان زائف",
+      "title_en": "False confidence",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "استخدام الفهرس لا يعني الكفاءة",
+        "فالأداء يتدهور مع النمو",
+        "والحمل يكشف الفرق"
+      ],
+      "narration": "مُسندات الترشيح تعطي إحساسًا زائفًا بالأمان: استخدام الفهرس لا يعني الكفاءة، والأداء يتدهور سريعًا مع نمو البيانات أو الحمل.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-postgresql-filter-predicates--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قاعدة بيانات SQL Server",
+      "title_en": "SQL Server",
+      "title_px": 72,
+      "byline": "الصفحة التالية · قاعدة بيانات SQL Server",
+      "url": "/book/use-the-index-luke/sql-explain-plan-sql-server/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن قاعدة بيانات SQL Server.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-postgresql-filter-predicates--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

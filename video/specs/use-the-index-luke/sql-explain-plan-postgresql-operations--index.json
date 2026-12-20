@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-postgresql-operations--index",
+  "book": "use-the-index-luke",
+  "title": "Operations (العمليات)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Operations (العمليات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-operations--index-p01",
+      "kicker": "المسح",
+      "kicker_en": "The scan",
+      "title": "الجدول كله",
+      "title_en": "The whole table",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عملية مسح متسلسل",
+        "تقرأ العلاقة بأكملها",
+        "كما هي على القرص"
+      ],
+      "narration": "المسح المتسلسل يقرأ الجدول بأكمله كما هو مخزّن على القرص، وهو ما يقابل المسح الكامل في قواعد أخرى.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-operations--index-p02",
+      "kicker": "الفهرس",
+      "kicker_en": "The index",
+      "title": "اجتياز ثم جلب",
+      "title_en": "Walk, then fetch",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجتياز شجرة B",
+        "ومشي في العقد الورقية",
+        "ثم جلب بيانات الجدول"
+      ],
+      "narration": "مسح الفهرس ينفّذ اجتياز شجرة B ويمشي عبر العقد الورقية للعثور على المدخلات المطابقة، ثم يجلب بيانات الجدول المقابلة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-operations--index-p03",
+      "kicker": "الفهرس فقط",
+      "kicker_en": "Index only",
+      "title": "بلا وصول للجدول",
+      "title_en": "No table access",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الاجتياز والمشي نفسهما",
+        "بلا حاجة إلى الجدول",
+        "حين يحمل الفهرس كل الأعمدة"
+      ],
+      "narration": "مسح الفهرس فقط ينفّذ الاجتياز والمشي نفسهما دون حاجة إلى الوصول إلى الجدول، حين يحمل الفهرس كل الأعمدة المطلوبة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-operations--index-p04",
+      "kicker": "الترشيح",
+      "kicker_en": "Filtering",
+      "title": "كلفة على المسح",
+      "title_en": "A cost on the scan",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "مُسندات ترشيح الفهرس",
+        "تكلّف عملية المسح",
+        "وتحتاج تمييزًا في الخطة"
+      ],
+      "narration": "مُسندات ترشيح الفهرس كثيرًا ما تسبّب مشكلات أداء لعملية مسح الفهرس، والقسم التالي يشرح كيف تُحدَّد في الخطة.",
+      "duration": 12.1
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-postgresql-operations--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التمييز بين مُسندات الوصول والترشيح",
+      "title_en": "Distinguishing Access and Filter-Predicates",
+      "title_px": 72,
+      "byline": "الصفحة التالية · التمييز بين مُسندات الوصول والترشيح",
+      "url": "/book/use-the-index-luke/sql-explain-plan-postgresql-filter-predicates/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن التمييز بين مُسندات الوصول والترشيح.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-postgresql-operations--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

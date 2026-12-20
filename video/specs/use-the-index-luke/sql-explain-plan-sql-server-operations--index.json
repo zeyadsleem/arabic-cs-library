@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sql-server-operations--index",
+  "book": "use-the-index-luke",
+  "title": "Operations (العمليات)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Operations (العمليات)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sql-server-operations--index-p01",
+      "kicker": "المصطلح",
+      "kicker_en": "The vocabulary",
+      "title": "مسح وبحث",
+      "title_en": "Scan and seek",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عمليات المسح تقرأ الكل",
+        "وعمليات البحث تصل إلى جزء",
+        "بشجرة أو بعنوان فيزيائي"
+      ],
+      "narration": "لمصطلحات SQL Server بساطة: عمليات المسح تقرأ الفهرس أو الجدول بأكمله، وعمليات البحث تصل إلى جزء محدّد بشجرة B أو بعنوان فيزيائي.",
+      "duration": 14.6
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sql-server-operations--index-p02",
+      "kicker": "البحث",
+      "kicker_en": "Seek",
+      "title": "إلى الجزء المطلوب",
+      "title_en": "Into the right part",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "اجتياز شجرة B",
+        "ثم مشي في الأوراق",
+        "للعثور على كل المطابق"
+      ],
+      "narration": "عملية البحث تنفّذ اجتياز شجرة B ثم تمشي عبر العقد الورقية للعثور على جميع المدخلات المطابقة.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sql-server-operations--index-p03",
+      "kicker": "المسح",
+      "kicker_en": "Scan",
+      "title": "الفهرس كله",
+      "title_en": "The whole index",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يقرأ الفهرس بأكمله",
+        "بترتيب الفهرس",
+        "وقد يكون مناسبًا حين تحتاج كل الصفوف"
+      ],
+      "narration": "عملية المسح تقرأ الفهرس بأكمله بترتيب الفهرس، وقد تكون مناسبة حين تحتاج جميع الصفوف بهذا الترتيب.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sql-server-operations--index-p04",
+      "kicker": "القراءة",
+      "kicker_en": "Reading",
+      "title": "من الأسماء إلى الكلفة",
+      "title_en": "From names to cost",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل اسم عملية يقابل عملًا",
+        "والكلفة تُقرأ من موضعها",
+        "لا من الاسم وحده"
+      ],
+      "narration": "كل اسم عملية يقابل عملًا في محرّك التخزين، والكلفة تُقرأ من موضعها في الخطة لا من اسم العملية وحده.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-sql-server-operations--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التمييز بين مُسندات الوصول والترشيح",
+      "title_en": "Distinguishing Access and Filter-Predicates",
+      "title_px": 72,
+      "byline": "الصفحة التالية · التمييز بين مُسندات الوصول والترشيح",
+      "url": "/book/use-the-index-luke/sql-explain-plan-sql-server-filter-predicates/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن التمييز بين مُسندات الوصول والترشيح.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-sql-server-operations--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

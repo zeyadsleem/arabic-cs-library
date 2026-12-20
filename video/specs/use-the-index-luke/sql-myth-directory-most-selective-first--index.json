@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-myth-directory-most-selective-first--index",
+  "book": "use-the-index-luke",
+  "title": "Most Selective First (الأكثر انتقائية أولاً)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Most Selective First (الأكثر انتقائية أولاً)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-most-selective-first--index-p01",
+      "kicker": "الخرافة",
+      "kicker_en": "The myth",
+      "title": "الأكثر انتقائية أولًا",
+      "title_en": "Most selective first",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يقال إن العمود الأكثر انتقائية",
+        "يجب أن يتقدّم دائمًا",
+        "في كل فهرس مركّب"
+      ],
+      "narration": "تقول الخرافة إنه ينبغي دائمًا وضع العمود الأكثر انتقائية في الموضع الأول من الفهرس المركّب، وهذا خطأ محض.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-most-selective-first--index-p02",
+      "kicker": "المعيار",
+      "kicker_en": "The real criterion",
+      "title": "إمكان إعادة الاستخدام",
+      "title_en": "Reuse",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الأهم أن يُستخدم الفهرس",
+        "في أكبر عدد من الاستعلامات",
+        "فالترتيب يتبع ذلك"
+      ],
+      "narration": "أهم اعتبار عند تعريف فهرس مركّب هو ترتيب الأعمدة بحيث يمكن استخدامه بأكبر قدر ممكن من التكرار.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-most-selective-first--index-p03",
+      "kicker": "الاستثناء",
+      "kicker_en": "The exception",
+      "title": "الأقل انتقائية أولًا",
+      "title_en": "Less selective first",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أسباب حقيقية للعكس",
+        "كقفز الفهرس في بعض القواعد",
+        "لكنه خيار متقدّم"
+      ],
+      "narration": "هناك أسباب حقيقية لوضع العمود الأقل انتقائية أولًا، كاستخدام قفز الفهرس في بعض قواعد البيانات، لكنه خيار متقدّم.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-most-selective-first--index-p04",
+      "kicker": "الموضع",
+      "kicker_en": "The place",
+      "title": "أين تؤثّر الانتقائية",
+      "title_en": "Where selectivity matters",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "في شروط النطاق المستقلة",
+        "وحينها فقط",
+        "يؤثّر الاختيار في التصميم"
+      ],
+      "narration": "الانتقائية تؤثّر في تصميم الفهرس في حالة واحدة: فهرسة شروط النطاق المستقلة، وهي الحالة الوحيدة التي ينبغي أن يهمّ فيها الترتيب.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-myth-directory-most-selective-first--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لا تستطيع قاعدة بيانات Oracle فهرسة NULL",
+      "title_en": "The Oracle Database Cannot Index NULL",
+      "title_px": 72,
+      "byline": "الصفحة التالية · لا تستطيع قاعدة بيانات Oracle فهرسة NULL",
+      "url": "/book/use-the-index-luke/sql-myth-directory-null-cannot-be-indexed/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن لا تستطيع قاعدة بيانات Oracle فهرسة NULL.",
+      "duration": 9.5
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-myth-directory-most-selective-first--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

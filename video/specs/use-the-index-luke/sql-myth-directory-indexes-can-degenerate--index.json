@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-myth-directory-indexes-can-degenerate--index",
+  "book": "use-the-index-luke",
+  "title": "Indexes Can Degenerate (يمكن أن تتدهور الفهارس)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Indexes Can Degenerate (يمكن أن تتدهور الفهارس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-indexes-can-degenerate--index-p01",
+      "kicker": "الخرافة",
+      "kicker_en": "The myth",
+      "title": "الفهرس يتدهور",
+      "title_en": "Indexes degrade",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يقال إنه يتدهور بعد مدة",
+        "فيجب إعادة بنائه",
+        "بانتظام دائم"
+      ],
+      "narration": "أبرز الخرافات أن الفهرس يتدهور بعد مدة ويجب إعادة بنائه بانتظام، وهذا ما ينفيه الفصل.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-indexes-can-degenerate--index-p02",
+      "kicker": "الحقيقة",
+      "kicker_en": "The fact",
+      "title": "الشجرة متوازنة دائمًا",
+      "title_en": "The tree stays balanced",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قاعدة البيانات تحفظ التوازن",
+        "فلا ينمو فرع أعمق",
+        "ولا يبطؤ الاجتياز"
+      ],
+      "narration": "قاعدة البيانات تحافظ على توازن الشجرة دائمًا، فلا ينمو جزء منها أعمق فأعمق حتى يصير الاجتياز بطيئًا.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-indexes-can-degenerate--index-p03",
+      "kicker": "ما يحدث فعلًا",
+      "kicker_en": "What does happen",
+      "title": "مساحة غير مثالية",
+      "title_en": "Space, not depth",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الفهرس قد يكبر أكثر من اللازم",
+        "بعد كثرة التحديث والحذف",
+        "والعمق لا يتأثّر"
+      ],
+      "narration": "ما يمكن أن يحدث أن يصير الفهرس أكبر من اللازم بعد كثرة التحديث والحذف، أما عمقه فلا يتأثّر بذلك.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-myth-directory-indexes-can-degenerate--index-p04",
+      "kicker": "المكسب",
+      "kicker_en": "The gain",
+      "title": "نسبة صغيرة",
+      "title_en": "A small share",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "إعادة البناء تقلّل الأوراق",
+        "بنسبة محدودة",
+        "والمكسب في المسح الكامل وحده"
+      ],
+      "narration": "إعادة البناء قد تقلّل عدد العقد الورقية بنسبة محدودة، وأقصى ما تكسبه يظهر في المسح الكامل الباهظ لا في البحث الفريد.",
+      "duration": 14.0
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-myth-directory-indexes-can-degenerate--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأكثر انتقائية أولاً",
+      "title_en": "Most Selective First",
+      "title_px": 72,
+      "byline": "الصفحة التالية · الأكثر انتقائية أولاً",
+      "url": "/book/use-the-index-luke/sql-myth-directory-most-selective-first/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن الأكثر انتقائية أولاً.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-myth-directory-indexes-can-degenerate--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

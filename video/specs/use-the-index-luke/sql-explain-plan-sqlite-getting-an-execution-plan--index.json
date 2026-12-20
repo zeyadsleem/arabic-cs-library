@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sqlite-getting-an-execution-plan--index",
+  "book": "use-the-index-luke",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlite-getting-an-execution-plan--index-p01",
+      "kicker": "المستويان",
+      "kicker_en": "Two levels",
+      "title": "آلة وخطة",
+      "title_en": "Machine and plan",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "شيفرة آلة افتراضية",
+        "وخطة استعلام عالية المستوى",
+        "والدرس يعرض الثانية"
+      ],
+      "narration": "يقدّم SQLite مستويين لخطط التنفيذ: شيفرة الآلة الافتراضية، وخطة استعلام عالية المستوى، والدرس يعرض الثاني فقط.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlite-getting-an-execution-plan--index-p02",
+      "kicker": "الأمر",
+      "kicker_en": "The command",
+      "title": "قبل أي أمر",
+      "title_en": "Before any statement",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أمر الشرح يسبق الجملة",
+        "فتأتي الخطة بدل التنفيذ",
+        "بلا تغيير في البيانات"
+      ],
+      "narration": "يمكنك أن تسبق أي أمر SQL بأمر شرح خطة الاستعلام فتأتي الخطة بدل تنفيذ الأمر.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlite-getting-an-execution-plan--index-p03",
+      "kicker": "الخرج",
+      "kicker_en": "The output",
+      "title": "شجرة قصيرة",
+      "title_en": "A short tree",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "سطر الخطة الأولى",
+        "ثم عملية واحدة",
+        "في مثال بسيط"
+      ],
+      "narration": "المثال البسيط يعيد خطة قصيرة: سطر الخطة ثم عملية واحدة تقرأ صفًا ثابتًا.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlite-getting-an-execution-plan--index-p04",
+      "kicker": "القراءة",
+      "kicker_en": "Reading",
+      "title": "من الشجرة إلى العمل",
+      "title_en": "From tree to work",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "كل سطر عملية",
+        "وترتيبها يبيّن التتابع",
+        "والقسم التالي يشرح العمليات"
+      ],
+      "narration": "كل سطر في الخطة عملية، وترتيبها يبيّن تتابع التنفيذ، والقسم التالي يشرح أشهر هذه العمليات.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-sqlite-getting-an-execution-plan--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "عمليات خطة التنفيذ في SQLite",
+      "title_en": "SQLite Execution Plan Operations",
+      "title_px": 72,
+      "byline": "الصفحة التالية · عمليات خطة التنفيذ في SQLite",
+      "url": "/book/use-the-index-luke/sql-explain-plan-sqlite-operations/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن عمليات خطة التنفيذ في SQLite.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-sqlite-getting-an-execution-plan--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

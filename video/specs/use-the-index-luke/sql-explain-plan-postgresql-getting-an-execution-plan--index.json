@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-postgresql-getting-an-execution-plan--index",
+  "book": "use-the-index-luke",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-getting-an-execution-plan--index-p01",
+      "kicker": "الأمر",
+      "kicker_en": "The command",
+      "title": "كلمة قبل الجملة",
+      "title_en": "A keyword first",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الشرح يسبق الجملة",
+        "فتأتي الخطة بلا تنفيذ",
+        "وهو القيد المهم"
+      ],
+      "narration": "خطة PostgreSQL تُسترجَع بوضع أمر الشرح قبل جملة SQL، فتأتي الخطة دون تنفيذ الاستعلام.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-getting-an-execution-plan--index-p02",
+      "kicker": "القيد",
+      "kicker_en": "The limit",
+      "title": "وسائط الربط",
+      "title_en": "Bind parameters",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جمل الوسائط لا تُشرح مباشرة",
+        "فيجب تحضيرها أولًا",
+        "ثم شرح تنفيذها"
+      ],
+      "narration": "القيد أن الجمل التي تستخدم وسائط ربط لا يمكن شرحها مباشرة، بل تُحضَّر أولًا ثم يُشرح تنفيذها.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-getting-an-execution-plan--index-p03",
+      "kicker": "القيم",
+      "kicker_en": "The values",
+      "title": "الخطة تعرف القيم",
+      "title_en": "The plan sees the values",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الخطة تُبنى وقت التنفيذ",
+        "فتأخذ القيم الفعلية",
+        "فيختلف المسار بحسبها"
+      ],
+      "narration": "منذ إصدار قديم تُؤجَّل خطة التنفيذ إلى وقت التنفيذ، فتأخذ القيم الفعلية لوسائط الربط في الحسبان.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgresql-getting-an-execution-plan--index-p04",
+      "kicker": "العموم",
+      "kicker_en": "Generic",
+      "title": "خطة لا ترى القيم",
+      "title_en": "A plan blind to values",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "خيار لإلغاء أثر القيم",
+        "فتبنى الخطة عمومية",
+        "وتناسب الفحص لا التشغيل"
+      ],
+      "narration": "خطة لا تراعي القيم الفعلية متاحة بخيار أُضيف في إصدار حديث، فتُبنى الخطة عمومية لا تعتمد على قيمة بعينها.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-postgresql-getting-an-execution-plan--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العمليات",
+      "title_en": "Operations",
+      "title_px": 72,
+      "byline": "الصفحة التالية · العمليات",
+      "url": "/book/use-the-index-luke/sql-explain-plan-postgresql-operations/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن العمليات.",
+      "duration": 6.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-postgresql-getting-an-execution-plan--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

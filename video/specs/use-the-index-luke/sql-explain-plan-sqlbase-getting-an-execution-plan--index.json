@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sqlbase-getting-an-execution-plan--index",
+  "book": "use-the-index-luke",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlbase-getting-an-execution-plan--index-p01",
+      "kicker": "النمط",
+      "kicker_en": "The mode",
+      "title": "خطة فقط",
+      "title_en": "Plan only",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "أمر يفعّل النمط",
+        "فيعيد كل أمر خطته",
+        "بدل أن ينفّذه"
+      ],
+      "narration": "يمكنك إدخال الجلسة في نمط الخطة فقط بأمر واحد، فكل أمر بعده يعيد خطته بدل أن ينفّذه.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlbase-getting-an-execution-plan--index-p02",
+      "kicker": "الأفضلية",
+      "kicker_en": "The preference",
+      "title": "أكثر تفصيلًا",
+      "title_en": "More detail",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "هذا النمط هو الأفضل",
+        "لأن خرجه أكثر تفصيلًا",
+        "ويمكن تعطيله بمثله"
+      ],
+      "narration": "هذا النمط هو الأفضل للحصول على خطة لأن خرجه أكثر تفصيلًا، ويمكن تعطيله بالأمر نفسه مع قيمة الإيقاف.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlbase-getting-an-execution-plan--index-p03",
+      "kicker": "التخزين",
+      "kicker_en": "Storage",
+      "title": "جدول الخطط",
+      "title_en": "The plan table",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الخطة تُخزَّن أيضًا",
+        "في جدول خاص",
+        "فيمكن الاستعلام عنها"
+      ],
+      "narration": "الخطة التي يعرضها النمط تُخزَّن أيضًا في جدول الخطط، فيمكن الاستعلام عنها بعد ذلك.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlbase-getting-an-execution-plan--index-p04",
+      "kicker": "الترتيب",
+      "kicker_en": "Order",
+      "title": "عطّل النمط أولًا",
+      "title_en": "Turn it off first",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "قبل الاستعلام من الجدول",
+        "عطّل النمط",
+        "وإلا خطّطت الاستعلام نفسه"
+      ],
+      "narration": "قبل الاستعلام من جدول الخطط يجب تعطيل النمط، وإلا فأنت تخطّط للاستعلام عليه بدل تنفيذه.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-sqlbase-getting-an-execution-plan--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "عمليات خطة التنفيذ في SQLBase",
+      "title_en": "SQLBase Execution Plan Operations",
+      "title_px": 72,
+      "byline": "الصفحة التالية · عمليات خطة التنفيذ في SQLBase",
+      "url": "/book/use-the-index-luke/sql-explain-plan-sqlbase-operations/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن عمليات خطة التنفيذ في SQLBase.",
+      "duration": 8.2
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-sqlbase-getting-an-execution-plan--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

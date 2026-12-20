@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-postgres-concrete-planning--index",
+  "book": "use-the-index-luke",
+  "title": "Concrete Planning (التخطيط الملموس)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Concrete Planning (التخطيط الملموس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgres-concrete-planning--index-p01",
+      "kicker": "الذاكرة",
+      "kicker_en": "The cache",
+      "title": "خطط الجمل المحضَّرة",
+      "title_en": "Plans for prepared statements",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "ليست ذاكرة عامة",
+        "بل للجمل المحضَّرة وحدها",
+        "والاختيار للمطوّر"
+      ],
+      "narration": "ليس لـPostgreSQL ذاكرة مؤقتة مشتركة لخطط الاستعلام، لكنه يملك ذاكرة اختيارية لخطط الجمل المحضَّرة.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgres-concrete-planning--index-p02",
+      "kicker": "الاختيار",
+      "kicker_en": "The choice",
+      "title": "بذاكرة أو بلا",
+      "title_en": "With or without",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "جملة محضَّرة بذاكرة",
+        "أو بلا ذاكرة",
+        "والفرق في إعادة التخطيط"
+      ],
+      "narration": "يملك المطوّر الخيار بين استخدام جملة محضَّرة مع ذاكرة لخطتها أو بدونها، والفرق يظهر في إعادة استخدام الخطة.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgres-concrete-planning--index-p03",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "الذاكرة تُسقط",
+      "title_en": "The cache drops",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "تُسقط عند إغلاق الجملة",
+        "فلا تعيش أطول",
+        "من عمر الجملة نفسها"
+      ],
+      "narration": "الذاكرة تُسقط عند إغلاق الجملة المحضَّرة، فلا تعيش أطول من الجملة التي بُنيت لها.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-postgres-concrete-planning--index-p04",
+      "kicker": "اللغات",
+      "kicker_en": "Languages",
+      "title": "لكل لغة طريقتها",
+      "title_en": "Per language",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "واجهة أصلية بوظيفة خاصة",
+        "ومشغّل يتحكّم بحدّ التحضير",
+        "والأمثلة تعرض الاثنين"
+      ],
+      "narration": "لكل لغة طريقتها: الواجهة الأصلية توفّر دالة تسمح بوسائط الربط أثناء التحضير، والمشغّل يتحكّم بحدّ التحضير من جهة الخادم.",
+      "duration": 12.7
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-postgres-concrete-planning--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "سكربتات أمثلة Oracle لـ«الاختبار وقابلية التوسع»",
+      "title_en": "Oracle Example Scripts for “Testing and Scalability”",
+      "title_px": 72,
+      "byline": "الصفحة التالية · سكربتات أمثلة Oracle لـ«الاختبار وقابلية التوسع»",
+      "url": "/book/use-the-index-luke/sql-example-schema-oracle-performance-testing-scalability/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن سكربتات أمثلة Oracle لـ«الاختبار وقابلية التوسع».",
+      "duration": 8.9
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-postgres-concrete-planning--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sql-server-getting-an-execution-plan--index",
+  "book": "use-the-index-luke",
+  "title": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "Getting an Execution Plan (الحصول على خطة تنفيذ)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sql-server-getting-an-execution-plan--index-p01",
+      "kicker": "الطريقتان",
+      "kicker_en": "Two ways",
+      "title": "رسم وجدول",
+      "title_en": "Graph or table",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الرسم سهل الوصول",
+        "وصعب المشاركة",
+        "والجدول العكس"
+      ],
+      "narration": "لجلب خطة من SQL Server طريقتان: رسومية يسهل الوصول إليها ويصعب مشاركتها، وجدولية يصعب قراءتها ويسهل نسخها.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sql-server-getting-an-execution-plan--index-p02",
+      "kicker": "الرسم",
+      "kicker_en": "The graph",
+      "title": "تفاصيل عند التحويم",
+      "title_en": "Details on hover",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "التمثيل في أداة الإدارة",
+        "ومعلومات المُسندات مخفيّة",
+        "تظهر بتمرير المؤشّر"
+      ],
+      "narration": "التمثيل الرسومي متاح في أداة الإدارة، لكن معلومات المُسندات لا تظهر فيه إلا بتمرير المؤشّر فوق العملية المعنية.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sql-server-getting-an-execution-plan--index-p03",
+      "kicker": "الجدول",
+      "kicker_en": "The table",
+      "title": "كل المعلومات دفعة",
+      "title_en": "Everything at once",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "يعرض المعلومات كلها",
+        "في جدول واحد",
+        "فيسهل نسخه ومقارنته"
+      ],
+      "narration": "الخطة الجدولية تعرض جميع المعلومات ذات الصلة دفعة واحدة، فيسهل نسخها ومقارنتها بين تشغيلين.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sql-server-getting-an-execution-plan--index-p04",
+      "kicker": "الاختيار",
+      "kicker_en": "Choosing",
+      "title": "بحسب الغرض",
+      "title_en": "By purpose",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الرسم للفهم السريع",
+        "والجدول للمشاركة",
+        "وكلاهما من التشغيل نفسه"
+      ],
+      "narration": "الرسم يناسب الفهم السريع، والجدول يناسب المشاركة، وكلاهما يصف خطة التشغيل نفسه من زاويتين.",
+      "duration": 9.5
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-sql-server-getting-an-execution-plan--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "العمليات",
+      "title_en": "Operations",
+      "title_px": 72,
+      "byline": "الصفحة التالية · العمليات",
+      "url": "/book/use-the-index-luke/sql-explain-plan-sql-server-operations/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن العمليات.",
+      "duration": 6.0
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-sql-server-getting-an-execution-plan--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}

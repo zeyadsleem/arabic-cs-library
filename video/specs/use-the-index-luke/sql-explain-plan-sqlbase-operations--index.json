@@ -1,0 +1,113 @@
+{
+  "id": "use-the-index-luke/sql-explain-plan-sqlbase-operations--index",
+  "book": "use-the-index-luke",
+  "title": "SQLBase Execution Plan Operations (عمليات خطة التنفيذ في SQLBase)",
+  "head_left": "Use The Index, Luke (استخدم الفهرس يا لوقا)",
+  "head_right": "SQLBase Execution Plan Operations (عمليات خطة التنفيذ في SQLBase)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.0
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlbase-operations--index-p01",
+      "kicker": "السطر",
+      "kicker_en": "The line",
+      "title": "وصول واحد لكل سطر",
+      "title_en": "One line per access",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "سطر لكل وصول إلى جدول",
+        "والترتيب من الأعلى للأسفل",
+        "كحال MySQL"
+      ],
+      "narration": "يعرض SQLBase سطرًا واحدًا لكل وصول إلى جدول، وترتيب الوصول من الأعلى إلى الأسفل كما في MySQL.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlbase-operations--index-p02",
+      "kicker": "الفهرس",
+      "kicker_en": "The index",
+      "title": "عمود صريح",
+      "title_en": "An explicit column",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "عمود يسمّي الفهرس المستخدم",
+        "فتعرف ما استُخدم",
+        "بلا استنتاج"
+      ],
+      "narration": "يُعرض الفهرس المستخدم في عمود صريح، فتعرف أي فهرس استُخدم في كل وصول بلا استنتاج.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlbase-operations--index-p03",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "لا تمييز للنطاق",
+      "title_en": "No range distinction",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "لا إشارة إلى مسح نطاق",
+        "ولا إلى مسح فهرس فقط",
+        "فالخطة أقل تفصيلًا"
+      ],
+      "narration": "لا يعطي SQLBase إشارات إلى مسح النطاق مقابل المسح الفريد أو مسح الفهرس فقط، فالخطة أقل تفصيلًا من غيرها.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "uitl-sql-explain-plan-sqlbase-operations--index-p04",
+      "kicker": "الوثائق",
+      "kicker_en": "The documentation",
+      "title": "ناقصة",
+      "title_en": "Incomplete",
+      "title_px": 84,
+      "item_px": 34,
+      "item_pad": 20,
+      "items": [
+        "الوثائق تبدو ناقصة",
+        "والدليل المتقدم لا يشرح التمييز",
+        "فالقراءة تبقى حذرة"
+      ],
+      "narration": "الوثائق تبدو ناقصة في هذا الجانب، والدليل المتقدم لا يشرح كيفية تمييز العمليات، فتبقى القراءة حذرة.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "uitl-sql-explain-plan-sqlbase-operations--index-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مسرد الخرافات",
+      "title_en": "Myth Directory",
+      "title_px": 72,
+      "byline": "الصفحة التالية · مسرد الخرافات",
+      "url": "/book/use-the-index-luke/sql-myth-directory/index/",
+      "note": "Use The Index, Luke — ⁦use-the-index-luke.com⁩ (كل الحقوق محفوظة — Markus Winand)",
+      "narration": "بهذا ينتهي هذا القسم. الصفحة التالية عن مسرد الخرافات.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/use-the-index-luke/sql-explain-plan-sqlbase-operations--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1
+}
