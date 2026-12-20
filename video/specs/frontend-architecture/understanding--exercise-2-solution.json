@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/understanding--exercise-2-solution",
+  "book": "frontend-architecture",
+  "title": "Exercise 2: Solution (التمرين 2: الحل)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Understanding the Problem · Lesson 15 (فهم المشكلة · الدرس الخامس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-understanding--exercise-2-solution-p01",
+      "kicker": "النسخة",
+      "kicker_en": "The version",
+      "title": "حلك قد يختلف",
+      "title_en": "Yours may differ",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "نسخة واحدة من الحل",
+        "والاختلاف مقبول",
+        "ما دام التبرير قائمًا"
+      ],
+      "narration": "هذه نسخة من حل التمرين، وحلك قد يبدو مختلفًا تمامًا، وهذا مقبول ما دام التبرير قائمًا.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--exercise-2-solution-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "تتبّع الأفعال",
+      "title_en": "Tracking actions",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الحاجة إلى تتبّع أفعال العملاء",
+        "وعدم افتراض عميل مسجّل",
+        "تنتج متطلبين مؤثرين"
+      ],
+      "narration": "من الأمثلة متطلبان: ضرورة تتبّع أفعال العملاء، وعدم افتراض وجود عميل مسجّل دائمًا، فقد نحتاج مفهوم العميل الزائر.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--exercise-2-solution-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "سؤال يفتح قرارًا",
+      "title_en": "A question opens a decision",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "سلة الشراء عند التسجيل",
+        "سؤال صغير",
+        "يفتح قرارًا معماريًا"
+      ],
+      "narration": "سؤال الاحتفاظ بمحتويات سلة الشراء حين يصير الزائر مستخدمًا مسجّلًا يبدو صغيرًا، لكنه يفتح قرارًا معماريًا.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "fea-understanding--exercise-2-solution-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "القرارات المعمارية",
+      "title_en": "Architectural Decisions",
+      "title_px": 88,
+      "byline": "الدرس التالي · القرارات المعمارية",
+      "url": "/book/frontend-architecture/understanding/architectural-decisions",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن القرارات المعمارية.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/understanding--exercise-2-solution.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

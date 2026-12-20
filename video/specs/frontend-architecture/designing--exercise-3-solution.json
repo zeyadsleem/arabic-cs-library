@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/designing--exercise-3-solution",
+  "book": "frontend-architecture",
+  "title": "Exercise 3: Solution (التمرين 3: الحل)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Designing · Lesson 21 (التصميم · الدرس الحادي والعشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-designing--exercise-3-solution-p01",
+      "kicker": "الإكمال",
+      "kicker_en": "The completion",
+      "title": "كيانات ناقصة",
+      "title_en": "Missing entities",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "أُضيفت كيانات من القائمة",
+        "كأصناف القائمة وفئاتها",
+        "وخياراتها في السلة"
+      ],
+      "narration": "الحل أكمل قائمة الكيانات ببعض ما وجده، مثل أصناف القائمة وفئاتها وخيارات أصنافها في سلة الشراء.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "fea-designing--exercise-3-solution-p02",
+      "kicker": "السمات",
+      "kicker_en": "Attributes",
+      "title": "لكل كيان ما يخصّه",
+      "title_en": "Each its own",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "سمات رئيسية لكل كيان",
+        "وعمليات تُنسب إليه",
+        "فلا تختلط المسؤوليات"
+      ],
+      "narration": "أُضيفت لكل كيان سماته الرئيسية وعملياته، فصار لكل كيان ما يخصّه ولا تختلط المسؤوليات.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "fea-designing--exercise-3-solution-p03",
+      "kicker": "المخطط",
+      "kicker_en": "The diagram",
+      "title": "صيغة قابلة للرسم",
+      "title_en": "A drawable format",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "مخطط فئات بصيغة نصية",
+        "يُبنى من القائمة نفسها",
+        "ويُستخدم في الوثيقة"
+      ],
+      "narration": "المخطط بُني بصيغة نصية قابلة للرسم انطلاقًا من القائمة نفسها، ويُستخدم في وثيقة التصميم أو لشرح ميزة.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "fea-designing--exercise-3-solution-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تقسيم التطبيق",
+      "title_en": "Breaking Things Down",
+      "title_px": 88,
+      "byline": "الدرس التالي · تقسيم التطبيق",
+      "url": "/book/frontend-architecture/designing/breaking-things-down",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن تقسيم التطبيق.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/designing--exercise-3-solution.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

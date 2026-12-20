@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/understanding--exercise-1-container-diagram",
+  "book": "frontend-architecture",
+  "title": "Exercise 1: Container Diagram (التمرين 1: مخطط الحاويات)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Understanding the Problem · Lesson 10 (فهم المشكلة · الدرس العاشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-understanding--exercise-1-container-diagram-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "مخطط حاويات",
+      "title_en": "A container diagram",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "ارسم حاويات النظام",
+        "بالمستوى الثاني من النموذج",
+        "من مواصفات المشروع"
+      ],
+      "narration": "التمرين الأول أن ترسم مخطط حاويات لنظام المشروع، وهو المستوى الثاني من نموذج C4.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--exercise-1-container-diagram-p02",
+      "kicker": "المادة",
+      "kicker_en": "The material",
+      "title": "لا شيء يُخترع",
+      "title_en": "Nothing invented",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "كل المعلومات في المواصفات",
+        "فلا حاجة إلى تخمين",
+        "والرسم نقل لها"
+      ],
+      "narration": "كل المعلومات التي تحتاجها موجودة في مواصفات المشروع، فلا تحتاج إلى اختراع شيء، والرسم نقل لها.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--exercise-1-container-diagram-p03",
+      "kicker": "الغرض",
+      "kicker_en": "The purpose",
+      "title": "من السياق إلى النظام",
+      "title_en": "From context to system",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "نأخذ مخطط السياق",
+        "ونقرّب إلى نظام البرمجيات",
+        "فنرى الحاويات داخله"
+      ],
+      "narration": "جوهر التمرين أن تأخذ مخطط سياق النظام وتقرّب إلى نظام البرمجيات نفسه، فترى الحاويات داخله.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "fea-understanding--exercise-1-container-diagram-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التمرين 1: الحل",
+      "title_en": "Exercise 1: Solution",
+      "title_px": 88,
+      "byline": "الدرس التالي · التمرين 1: الحل",
+      "url": "/book/frontend-architecture/understanding/exercise-1-solution",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التمرين 1: الحل.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/understanding--exercise-1-container-diagram.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/designing--exercise-3-domain-modeling",
+  "book": "frontend-architecture",
+  "title": "Exercise 3: Domain Modeling (التمرين 3: نمذجة المجال)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Designing · Lesson 20 (التصميم · الدرس العشرون)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-designing--exercise-3-domain-modeling-p01",
+      "kicker": "التمرين",
+      "kicker_en": "The exercise",
+      "title": "أكمل النموذج",
+      "title_en": "Finish the model",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "قائمة كيانات نقطة بداية",
+        "لكل كيان سماته وعملياته",
+        "وأكمل ما ينقص"
+      ],
+      "narration": "التمرين أن تكمل نموذج مجال التطبيق، وقائمة الكيانات مع سماتها وعملياتها نقطة بداية.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "fea-designing--exercise-3-domain-modeling-p02",
+      "kicker": "الطريقة",
+      "kicker_en": "The method",
+      "title": "مرّ على القائمة",
+      "title_en": "Walk the list",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "راجع كل كيان",
+        "وأضف ما اكتشفته",
+        "وثبّت العلاقات"
+      ],
+      "narration": "الطريقة أن تمرّ على القائمة كيانًا كيانًا، وتضيف ما اكتشفته من سمات وعمليات، وتثبّت العلاقات بينها.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "fea-designing--exercise-3-domain-modeling-p03",
+      "kicker": "الفائدة",
+      "kicker_en": "The benefit",
+      "title": "المفهوم يترسّخ",
+      "title_en": "The idea settles",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "التمرين يرسّخ المفهوم",
+        "أكثر من القراءة",
+        "ومن قفز إلى الحل لا حكم عليه"
+      ],
+      "narration": "التمرين يرسّخ المفهوم أكثر من القراءة وحدها، ومن قفز مباشرة إلى الحل فلا حكم عليه.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "fea-designing--exercise-3-domain-modeling-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التمرين 3: الحل",
+      "title_en": "Exercise 3: Solution",
+      "title_px": 88,
+      "byline": "الدرس التالي · التمرين 3: الحل",
+      "url": "/book/frontend-architecture/designing/exercise-3-solution",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التمرين 3: الحل.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/designing--exercise-3-domain-modeling.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

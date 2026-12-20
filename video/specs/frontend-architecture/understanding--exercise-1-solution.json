@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/understanding--exercise-1-solution",
+  "book": "frontend-architecture",
+  "title": "Exercise 1: Solution (التمرين 1: الحل)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Understanding the Problem · Lesson 11 (فهم المشكلة · الدرس الحادي عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-understanding--exercise-1-solution-p01",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "نسخة واحدة بين نسخ",
+      "title_en": "One version among many",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "عرض نسخة الحل",
+        "مع أن نسخك قد تختلف",
+        "والاختلاف مقبول"
+      ],
+      "narration": "هذه نسخة من الحل، ونسختك قد تختلف عنها، والاختلاف مقبول ما دامت المخططات تحمل المعلومات نفسها.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--exercise-1-solution-p02",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "مسودة لا وثيقة",
+      "title_en": "A draft, not a document",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "أداة رسم خفيفة",
+        "فالمقصود البدء",
+        "والصقل يأتي لاحقًا"
+      ],
+      "narration": "استُخدمت أداة رسم خفيفة، فالمقصود أن تكون نقطة بداية لا نسخة مصقولة، والصقل يأتي في وثيقة التصميم.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--exercise-1-solution-p03",
+      "kicker": "البناء",
+      "kicker_en": "The build",
+      "title": "من الخارج إلى الداخل",
+      "title_en": "Outside in",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "النظام صندوق واحد",
+        "ثم الأنظمة الخارجية حوله",
+        "ثم الحاويات داخله"
+      ],
+      "narration": "البناء يمشي من الخارج إلى الداخل: النظام صندوق واحد، والأنظمة الخارجية حوله، ثم الحاويات داخله.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "fea-understanding--exercise-1-solution-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الدوافع المعمارية",
+      "title_en": "Architectural Drivers",
+      "title_px": 88,
+      "byline": "الدرس التالي · الدوافع المعمارية",
+      "url": "/book/frontend-architecture/understanding/architectural-drivers",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن الدوافع المعمارية.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/understanding--exercise-1-solution.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

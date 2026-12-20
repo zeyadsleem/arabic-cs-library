@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/designing--domain-modeling",
+  "book": "frontend-architecture",
+  "title": "Domain Modeling (نمذجة المجال)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Designing · Lesson 19 (التصميم · الدرس التاسع عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-designing--domain-modeling-p01",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "اكتشاف ووصف",
+      "title_en": "Discover and describe",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "طريقة لاكتشاف كيانات النظام",
+        "ووصف سماتها وعملياتها",
+        "وهي من أقوى الأدوات"
+      ],
+      "narration": "نمذجة المجال طريقة لاكتشاف كيانات النظام ووصف سماتها وعملياتها، وهي من أقوى أدوات مصمّم البرمجيات.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "fea-designing--domain-modeling-p02",
+      "kicker": "المرونة",
+      "kicker_en": "The flexibility",
+      "title": "لكل طبقة استخدامها",
+      "title_en": "A tool for every layer",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تصف مخطط قاعدة البيانات",
+        "وتعرّف الفئات والواجهات",
+        "وتوضّح الميزة"
+      ],
+      "narration": "مرونة الأداة أنها تصلح لوصف مخطط قاعدة البيانات، ولتعريف الفئات والواجهات، ولتوضيح ميزة بعينها.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "fea-designing--domain-modeling-p03",
+      "kicker": "المخطط",
+      "kicker_en": "The diagram",
+      "title": "صورة تُقرأ",
+      "title_en": "A picture others read",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "النموذج يُرسم",
+        "فيُقرأ بسرعة",
+        "ويُشارَك مع الفريق"
+      ],
+      "narration": "النموذج يُرسم في صورة تُقرأ بسرعة وتُشارك مع الفريق، فتصير الكيانات وعلاقاتها مرئية لا محفوظة في الرأس.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "fea-designing--domain-modeling-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التمرين 3: نمذجة المجال",
+      "title_en": "Exercise 3: Domain Modeling",
+      "title_px": 88,
+      "byline": "الدرس التالي · التمرين 3: نمذجة المجال",
+      "url": "/book/frontend-architecture/designing/exercise-3-domain-modeling",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التمرين 3: نمذجة المجال.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/designing--domain-modeling.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

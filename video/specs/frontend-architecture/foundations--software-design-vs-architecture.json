@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/foundations--software-design-vs-architecture",
+  "book": "frontend-architecture",
+  "title": "Software Design vs Architecture (تصميم البرمجيات مقابل المعمارية)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Foundations · Lesson 5 (الأساسيات · الدرس الخامس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-foundations--software-design-vs-architecture-p01",
+      "kicker": "التداخل",
+      "kicker_en": "The overlap",
+      "title": "مصطلحان متقاربان",
+      "title_en": "Two close terms",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تداخل كبير بينهما",
+        "واستخدامهما بالتبادل مقبول",
+        "لكن هناك فرق"
+      ],
+      "narration": "بين المصطلحين تداخل كبير، ولا مشكلة في استخدامهما بالتبادل، لكن هناك فرق واحد مهم.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "fea-foundations--software-design-vs-architecture-p02",
+      "kicker": "الطيف",
+      "kicker_en": "The spectrum",
+      "title": "من البنية إلى الشيفرة",
+      "title_en": "From structure to code",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "طرف للمعمارية",
+        "وطرف للتصميم",
+        "وما بينهما درجات"
+      ],
+      "narration": "يمكن رؤية العلاقة كطيف: عند طرف المعمارية أمور بنية النظام، وعند طرف التصميم أمور أقرب إلى الشيفرة وأنماط التصميم.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "fea-foundations--software-design-vs-architecture-p03",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "title": "أثر القرار",
+      "title_en": "The reach of a decision",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "قرارات المعمارية أبعد أثرًا",
+        "وأصعب تغييرًا",
+        "وقرارات التصميم أقرب"
+      ],
+      "narration": "الفرق أن قرارات المعمارية أبعد أثرًا وأصعب تغييرًا، وقرارات التصميم أقرب إلى الشيفرة وأسهل تعديلًا.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "fea-foundations--software-design-vs-architecture-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دور معماري الواجهات الأمامية",
+      "title_en": "The Frontend Architect Role",
+      "title_px": 88,
+      "byline": "الدرس التالي · دور معماري الواجهات الأمامية",
+      "url": "/book/frontend-architecture/foundations/the-frontend-architect-role",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن دور معماري الواجهات الأمامية.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/foundations--software-design-vs-architecture.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

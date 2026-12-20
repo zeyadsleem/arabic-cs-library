@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/foundations--what-is-software-architecture",
+  "book": "frontend-architecture",
+  "title": "What is Software Architecture? (ما معمارية البرمجيات؟)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Foundations · Lesson 3 (الأساسيات · الدرس الثالث)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-foundations--what-is-software-architecture-p01",
+      "kicker": "التعريف البديهي",
+      "kicker_en": "The intuitive take",
+      "title": "بنية النظام",
+      "title_en": "The structure",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "المعمارية تتعلق بالبنية",
+        "كما تتعلق معمارية البيت ببنائه",
+        "والوحدات التي يقف عليها"
+      ],
+      "narration": "التعريف البديهي أن المعمارية تتعلق ببنية النظام، كما أن معمارية البيت تتعلق ببنيته والوحدات التي يقف عليها.",
+      "duration": 11.4
+    },
+    {
+      "template": "section",
+      "id": "fea-foundations--what-is-software-architecture-p02",
+      "kicker": "التعريف الأدق",
+      "kicker_en": "The sharper definition",
+      "title": "قرارات تخدم صفات",
+      "title_en": "Decisions for qualities",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "مجموعة القرارات",
+        "المتعلقة بكيفية تنظيم النظام",
+        "لتعزيز صفات الجودة العليا"
+      ],
+      "narration": "التعريف الأدق أن المعمارية مجموعة القرارات المتعلقة بكيفية تنظيم النظام لتعزيز صفات الجودة العليا التي نريدها.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "fea-foundations--what-is-software-architecture-p03",
+      "kicker": "لماذا تهمّ",
+      "kicker_en": "Why it matters",
+      "title": "قرارات صعبة التغيير",
+      "title_en": "Hard to change",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "بعض القرارات تُكلّف كثيرًا",
+        "إن غيّرتها لاحقًا",
+        "فتُتخذ أولًا بعناية"
+      ],
+      "narration": "بعض القرارات تُكلّف كثيرًا إن غيّرتها لاحقًا، ولهذا تُتخذ في وقت مبكر وبعناية أكبر من غيرها.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "fea-foundations--what-is-software-architecture-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ما معمارية الواجهات الأمامية؟",
+      "title_en": "What is Frontend Architecture?",
+      "title_px": 88,
+      "byline": "الدرس التالي · ما معمارية الواجهات الأمامية؟",
+      "url": "/book/frontend-architecture/foundations/what-is-frontend-architecture",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن ما معمارية الواجهات الأمامية؟.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/foundations--what-is-software-architecture.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

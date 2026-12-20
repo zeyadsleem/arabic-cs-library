@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/designing--entities-modules-and-components",
+  "book": "frontend-architecture",
+  "title": "Entities, Modules, and Components (الكيانات والوحدات والمكونات)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Designing · Lesson 18 (التصميم · الدرس الثامن عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-designing--entities-modules-and-components-p01",
+      "kicker": "الكيانات",
+      "kicker_en": "Entities",
+      "title": "وحدات المجال",
+      "title_en": "Units of the domain",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تمثّل وحدات المجال البنائية",
+        "كالمطعم والعميل وصنف الطعام",
+        "ولها سمات وعمليات"
+      ],
+      "narration": "الكيانات تمثّل الوحدات البنائية الرئيسية للمجال، كالمطعم والعميل وصنف الطعام وسلة الشراء، ولها سمات وعمليات.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "fea-designing--entities-modules-and-components-p02",
+      "kicker": "الوحدات",
+      "kicker_en": "Modules",
+      "title": "تجميع الشيفرة",
+      "title_en": "Grouping the code",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تجمّع ما يتغيّر معًا",
+        "في وحدة واحدة",
+        "وتحدّد الحدود"
+      ],
+      "narration": "الوحدات تجمّع الشيفرة التي تتغيّر معًا في وحدة واحدة، وتحدّد الحدود بين أجزاء التطبيق.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "fea-designing--entities-modules-and-components-p03",
+      "kicker": "المكوّنات",
+      "kicker_en": "Components",
+      "title": "وحدات الواجهة",
+      "title_en": "Units of the interface",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "قطعة واجهة قابلة للتركيب",
+        "تُبنى من الكيانات",
+        "وتُركَّب في الصفحة"
+      ],
+      "narration": "المكوّنات قطع واجهة قابلة للتركيب، تُبنى من الكيانات وتُركَّب في الصفحة، ولكل منها مسؤولية واضحة.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "fea-designing--entities-modules-and-components-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نمذجة المجال",
+      "title_en": "Domain Modeling",
+      "title_px": 88,
+      "byline": "الدرس التالي · نمذجة المجال",
+      "url": "/book/frontend-architecture/designing/domain-modeling",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن نمذجة المجال.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/designing--entities-modules-and-components.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

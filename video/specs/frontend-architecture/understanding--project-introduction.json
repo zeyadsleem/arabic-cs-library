@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/understanding--project-introduction",
+  "book": "frontend-architecture",
+  "title": "Project Introduction (التعريف بالمشروع)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Understanding the Problem · Lesson 8 (فهم المشكلة · الدرس الثامن)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-understanding--project-introduction-p01",
+      "kicker": "المشروع",
+      "kicker_en": "The project",
+      "title": "تطبيق توصيل طعام",
+      "title_en": "A food delivery app",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "مشروع افتراضي اسمه FullSnack",
+        "تطبيق ويب لتوصيل الطعام",
+        "يُستخدم مثالًا لا منتجًا"
+      ],
+      "narration": "سنعمل على مشروع افتراضي اسمه FullSnack، وهو تطبيق ويب لتوصيل الطعام، يُستخدم أساسًا كمثال توضيحي.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--project-introduction-p02",
+      "kicker": "لماذا حقيقي",
+      "kicker_en": "Why a real app",
+      "title": "لأن السؤال يظهر",
+      "title_en": "Because questions appear",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "تطبيق حقيقي يطرح أسئلة",
+        "لا يطرحها مثال صغير",
+        "فتظهر المفاهيم في العمل"
+      ],
+      "narration": "استخدام تطبيق حقيقي يوضّح المفاهيم لأن الأسئلة التي تظهر في العمل لا تظهر في مثال صغير.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--project-introduction-p03",
+      "kicker": "الاستخدام",
+      "kicker_en": "The use",
+      "title": "مثال لا نسخة",
+      "title_en": "An example, not a copy",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "نأخذ منه ما يوضّح",
+        "ونترك ما يخصّه",
+        "فالمقصود المفهوم"
+      ],
+      "narration": "نأخذ من المشروع ما يوضّح المفاهيم ونترك ما يخصّ منتجًا بعينه، فالمقصود هو الفهم لا النسخ.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "fea-understanding--project-introduction-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "نموذج C4",
+      "title_en": "The C4 Model",
+      "title_px": 88,
+      "byline": "الدرس التالي · نموذج C4",
+      "url": "/book/frontend-architecture/understanding/the-c4-model",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن نموذج C4.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/understanding--project-introduction.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

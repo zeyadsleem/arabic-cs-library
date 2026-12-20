@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/foundations--the-frontend-architect-role",
+  "book": "frontend-architecture",
+  "title": "The Frontend Architect Role (دور معماري الواجهات الأمامية)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Foundations · Lesson 6 (الأساسيات · الدرس السادس)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-foundations--the-frontend-architect-role-p01",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "ما الذي تفعله هنا؟",
+      "title_en": "What do you do here",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "سؤال يخشاه المعماري",
+        "لأن الوصف الوظيفي غير جامع",
+        "فتُذكر المسؤوليات الشائعة"
+      ],
+      "narration": "السؤال الذي يخشاه كل معماري هو ما الذي يقوله إنه يفعله هنا، لأنه لا يوجد وصف وظيفي جامع لهذا الدور.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "fea-foundations--the-frontend-architect-role-p02",
+      "kicker": "المسؤوليات",
+      "kicker_en": "The responsibilities",
+      "title": "أكثر مما يظنّ الناس",
+      "title_en": "More than code",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "توجيه القرارات التقنية",
+        "وربط الفرق ببعضها",
+        "وحمل السياق الطويل"
+      ],
+      "narration": "المسؤوليات الشائعة أوسع من كتابة الشيفرة: توجيه القرارات التقنية، وربط الفرق، وحمل سياق القرارات عبر الزمن.",
+      "duration": 10.8
+    },
+    {
+      "template": "section",
+      "id": "fea-foundations--the-frontend-architect-role-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The impact",
+      "title": "عبر الفرق لا وحدها",
+      "title_en": "Across teams",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "العمل يمرّ عبر الآخرين",
+        "فالأثر جماعي",
+        "لا فردي"
+      ],
+      "narration": "أثر المعماري يمرّ عبر الآخرين، فهو يعمل بالفرق لا وحده، ولهذا يقاس نجاحه بما يحدث حوله.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "fea-foundations--the-frontend-architect-role-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قبل أن نبدأ",
+      "title_en": "Before We Start",
+      "title_px": 88,
+      "byline": "الدرس التالي · قبل أن نبدأ",
+      "url": "/book/frontend-architecture/understanding/index",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن قبل أن نبدأ.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/foundations--the-frontend-architect-role.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

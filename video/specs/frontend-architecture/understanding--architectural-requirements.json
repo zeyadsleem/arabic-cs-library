@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/understanding--architectural-requirements",
+  "book": "frontend-architecture",
+  "title": "Architectural Requirements (المتطلبات المعمارية)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Understanding the Problem · Lesson 13 (فهم المشكلة · الدرس الثالث عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-understanding--architectural-requirements-p01",
+      "kicker": "الوظيفة",
+      "kicker_en": "The role",
+      "title": "قائمة تحقّق",
+      "title_en": "A checklist",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "المتطلبات معايير نجاح",
+        "تُقاس بها المعمارية",
+        "لا تُترك للانطباع"
+      ],
+      "narration": "المتطلبات المعمارية قائمة تحقّق تحتوي معايير نجاح معماريتك، فلا تُترك جودتها للانطباع.",
+      "duration": 8.2
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--architectural-requirements-p02",
+      "kicker": "الاستكشاف",
+      "kicker_en": "Exploration",
+      "title": "في المشروع الحقيقي",
+      "title_en": "In a real project",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الوثيقة المنظّمة لا تكفي",
+        "فالمتطلبات تُستكشف",
+        "بالسؤال والملاحظة"
+      ],
+      "narration": "في مشروع حقيقي ستحتاج وثيقة منظّمة، لكنك ستضطر إلى استكشاف المتطلبات بنفسك بالسؤال والملاحظة.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--architectural-requirements-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "كل متطلب قرار",
+      "title_en": "Each requirement a decision",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "متطلب غير مكتوب",
+        "يصير قرارًا مفاجئًا",
+        "فتُكتب المتطلبات أولًا"
+      ],
+      "narration": "المتطلب غير المكتوب يصير لاحقًا قرارًا مفاجئًا، ولهذا تُكتب المتطلبات قبل أن تُتخذ القرارات.",
+      "duration": 9.5
+    },
+    {
+      "template": "closing",
+      "id": "fea-understanding--architectural-requirements-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التمرين 2: المتطلبات المعمارية",
+      "title_en": "Exercise 2: Architectural Requirements",
+      "title_px": 88,
+      "byline": "الدرس التالي · التمرين 2: المتطلبات المعمارية",
+      "url": "/book/frontend-architecture/understanding/exercise-2-architectural-requirements",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التمرين 2: المتطلبات المعمارية.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/understanding--architectural-requirements.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

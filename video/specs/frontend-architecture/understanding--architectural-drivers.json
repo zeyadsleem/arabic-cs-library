@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/understanding--architectural-drivers",
+  "book": "frontend-architecture",
+  "title": "Architectural Drivers (الدوافع المعمارية)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Understanding the Problem · Lesson 12 (فهم المشكلة · الدرس الثاني عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-understanding--architectural-drivers-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "ما يؤثر في المعمارية",
+      "title_en": "What shapes the architecture",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الدوافع أمور تؤثر في المعمارية",
+        "بقدر متفاوت",
+        "وهي تسبق المتطلبات"
+      ],
+      "narration": "الدوافع المعمارية هي الأمور التي تؤثر في معماريتك بقدر متفاوت، ويمكن التفكير فيها كالمؤثرات التي تحدّد شكل القرار.",
+      "duration": 12.1
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--architectural-drivers-p02",
+      "kicker": "التسلسل",
+      "kicker_en": "The chain",
+      "title": "دافع فمتطلب فقرار",
+      "title_en": "Driver, requirement, decision",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "الدوافع تحدّد المتطلبات",
+        "والمتطلبات تحدّد القرارات",
+        "والسلسلة واحدة"
+      ],
+      "narration": "الدوافع تحدّد المتطلبات المعمارية، والمتطلبات تحدّد القرارات، فالسلسلة واحدة من المؤثر إلى القرار.",
+      "duration": 8.9
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--architectural-drivers-p03",
+      "kicker": "المتطلبات",
+      "kicker_en": "The requirements",
+      "title": "معايير النجاح",
+      "title_en": "Success criteria",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "المتطلبات قائمة تحقّق",
+        "لما تحتاجه المعمارية",
+        "لتكون ناجحة"
+      ],
+      "narration": "المتطلبات المعمارية قائمة تحقّق تحتوي معايير نجاح المعمارية، أي كل ما تحتاج إلى تحقيقه لتكون ناجحة.",
+      "duration": 10.8
+    },
+    {
+      "template": "closing",
+      "id": "fea-understanding--architectural-drivers-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المتطلبات المعمارية",
+      "title_en": "Architectural Requirements",
+      "title_px": 88,
+      "byline": "الدرس التالي · المتطلبات المعمارية",
+      "url": "/book/frontend-architecture/understanding/architectural-requirements",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن المتطلبات المعمارية.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/understanding--architectural-drivers.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

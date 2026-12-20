@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/understanding--architectural-decisions",
+  "book": "frontend-architecture",
+  "title": "Architectural Decisions (القرارات المعمارية)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Understanding the Problem · Lesson 16 (فهم المشكلة · الدرس السادس عشر)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-understanding--architectural-decisions-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "قرارات بعيدة الأثر",
+      "title_en": "Decisions with reach",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "قرارات قريبة من طرف المعمارية",
+        "لأنها تمسّ البنية",
+        "أو يصعب تغييرها"
+      ],
+      "narration": "القرارات المعمارية هي القرارات القريبة من طرف المعمارية، لأنها تمسّ بنية النظام أو يصعب تغييرها أو لها آثار بعيدة.",
+      "duration": 12.7
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--architectural-decisions-p02",
+      "kicker": "التوقيت",
+      "kicker_en": "The timing",
+      "title": "في البداية أكثر",
+      "title_en": "Mostly early",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "في بداية المشروع",
+        "معظم القرارات معمارية",
+        "لقلة المعلومات المتاحة"
+      ],
+      "narration": "في المراحل المبكرة تكون معظم القرارات معمارية، لأننا لا نملك معلومات كافية لاتخاذ قرارات دقيقة.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--architectural-decisions-p03",
+      "kicker": "التوثيق",
+      "kicker_en": "Documentation",
+      "title": "سجل للقرار",
+      "title_en": "A record of the decision",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "يُكتب القرار وسببه",
+        "والبدائل التي رُفضت",
+        "فيفهمه من يأتي بعدك"
+      ],
+      "narration": "يُوثَّق القرار بسببه والبدائل التي رُفضت، فيفهمه من يأتي بعدك بدل أن يخمّن لماذا اختير هذا الطريق.",
+      "duration": 11.4
+    },
+    {
+      "template": "closing",
+      "id": "fea-understanding--architectural-decisions-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مقدمة وحدة التصميم",
+      "title_en": "Module Introduction",
+      "title_px": 88,
+      "byline": "الدرس التالي · مقدمة وحدة التصميم",
+      "url": "/book/frontend-architecture/designing/index",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن مقدمة وحدة التصميم.",
+      "duration": 7.0
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/understanding--architectural-decisions.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

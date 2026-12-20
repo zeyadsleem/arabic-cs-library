@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/understanding--index",
+  "book": "frontend-architecture",
+  "title": "Before We Start (قبل أن نبدأ)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Understanding the Problem · Lesson 7 (فهم المشكلة · الدرس السابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-understanding--index-p01",
+      "kicker": "الترتيب",
+      "kicker_en": "The order",
+      "title": "فهم ثم تصميم ثم تنفيذ",
+      "title_en": "Understand, design, build",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "نبدأ بالفهم",
+        "ثم التصميم",
+        "ثم التنفيذ"
+      ],
+      "narration": "ترتيب الكورس يبدأ بمرحلة الفهم، ثم التصميم، ثم التنفيذ حيث تتحوّل المعمارية إلى شيفرة.",
+      "duration": 9.5
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--index-p02",
+      "kicker": "التنبيه",
+      "kicker_en": "The caveat",
+      "title": "ليس منهج شلال",
+      "title_en": "Not a waterfall",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "هذا ترتيب تعلّم",
+        "لا ترتيب مشروع حقيقي",
+        "فالعمل يعود ويراجع"
+      ],
+      "narration": "هذا ترتيب للتعلّم لا ترتيب عمل في مشروع حقيقي، فمنهج الشلال لا يسمح بإعادة ما نتعلّمه أثناء التنفيذ إلى التصميم.",
+      "duration": 13.3
+    },
+    {
+      "template": "section",
+      "id": "fea-understanding--index-p03",
+      "kicker": "الواقع",
+      "kicker_en": "The reality",
+      "title": "دورات قصيرة",
+      "title_en": "Short loops",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "نفهم قليلًا",
+        "ثم نصمّم",
+        "ثم ننفّذ ونرجع"
+      ],
+      "narration": "في المشروع الحقيقي نعمل بدورات قصيرة: نفهم قليلًا ثم نصمّم ثم ننفّذ ثم نرجع فنصحّح.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "fea-understanding--index-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "التعريف بالمشروع",
+      "title_en": "Project Introduction",
+      "title_px": 88,
+      "byline": "الدرس التالي · التعريف بالمشروع",
+      "url": "/book/frontend-architecture/understanding/project-introduction",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن التعريف بالمشروع.",
+      "duration": 6.3
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/understanding--index.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}

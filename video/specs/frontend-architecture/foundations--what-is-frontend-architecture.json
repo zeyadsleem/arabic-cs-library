@@ -1,0 +1,95 @@
+{
+  "id": "frontend-architecture/foundations--what-is-frontend-architecture",
+  "book": "frontend-architecture",
+  "title": "What is Frontend Architecture? (ما معمارية الواجهات الأمامية؟)",
+  "head_left": "Frontend Architecture (معمارية الواجهات الأمامية)",
+  "head_right": "Foundations · Lesson 4 (الأساسيات · الدرس الرابع)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "scenes": [
+    {
+      "template": "section",
+      "id": "fea-foundations--what-is-frontend-architecture-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "التعريف نفسه بكلمة زائدة",
+      "title_en": "The same definition, twice",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "نضيف كلمة الواجهة الأمامية",
+        "في موضعين",
+        "فيصلح للحديث عنها"
+      ],
+      "narration": "يمكن استخدام تعريف معمارية البرمجيات نفسه لمعمارية الواجهات بمجرد إضافة كلمة الواجهة الأمامية في موضعين.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "fea-foundations--what-is-frontend-architecture-p02",
+      "kicker": "الصياغة",
+      "kicker_en": "The wording",
+      "title": "تنظيم طبقة الواجهة",
+      "title_en": "Organising the frontend layer",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "قرارات تنظيم الطبقة الأمامية",
+        "لتعزيز صفات الجودة",
+        "لا مجرد اختيار مكتبة"
+      ],
+      "narration": "معمارية الواجهات الأمامية مجموعة القرارات المتعلقة بكيفية تنظيم طبقة الواجهة الأمامية لتعزيز صفات الجودة العليا.",
+      "duration": 10.2
+    },
+    {
+      "template": "section",
+      "id": "fea-foundations--what-is-frontend-architecture-p03",
+      "kicker": "النسخة القصيرة",
+      "kicker_en": "The short form",
+      "title": "بلا تفاصيل",
+      "title_en": "Without the detail",
+      "title_px": 96,
+      "item_px": 36,
+      "item_pad": 22,
+      "items": [
+        "يمكن اختصار التعريف",
+        "إلى جملة واحدة",
+        "لكن التفاصيل هي العمل"
+      ],
+      "narration": "يمكن اختصار التعريف إلى جملة واحدة قصيرة، لكن العمل الحقيقي في تفاصيل القرارات التي يتضمنها.",
+      "duration": 10.2
+    },
+    {
+      "template": "closing",
+      "id": "fea-foundations--what-is-frontend-architecture-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تصميم البرمجيات مقابل المعمارية",
+      "title_en": "Software Design vs Architecture",
+      "title_px": 88,
+      "byline": "الدرس التالي · تصميم البرمجيات مقابل المعمارية",
+      "url": "/book/frontend-architecture/foundations/software-design-vs-architecture",
+      "note": "أساسيات معمارية الواجهات الأمامية — ماكسي فيريرا، المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+      "narration": "بهذا ينتهي هذا الدرس. الدرس التالي عن تصميم البرمجيات مقابل المعمارية.",
+      "duration": 7.6
+    }
+  ],
+  "provenance": {
+    "page": "content/frontend-architecture/foundations--what-is-frontend-architecture.md",
+    "narration_source": "Written for this lesson from that page's own Arabic transcript; every card line is the page's own."
+  },
+  "version": 1
+}
