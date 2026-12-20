@@ -15,6 +15,7 @@
 # film, page it was built for, what is missing
 overview	content/library.json	the library landing page renders no video block, so the film has nowhere to appear
 0-b-fundamentals-of-web-apps	content/0/part0b.md	the page is not in the build; only content-src holds it
+1-1-elements	sicp--c1-building-abstractions-with-procedures--1-1.mp4	duplicate: c1's index page carries section 1.1 and already serves a film, so this one is withdrawn rather than wired
 2-1-data-abstraction	content-src/sicp/c2-building-abstractions-with-data/2-1.md	no Arabic page: 2.1 was never translated
 3-1-local-state	content-src/sicp/c3-modularity-objects-and-state/3-1.md	no Arabic page: 3.1 was never translated
 4-1-metacircular-evaluator	content-src/sicp/c4-metalinguistic-abstraction/4-1.md	no Arabic page: 4.1 was never translated
