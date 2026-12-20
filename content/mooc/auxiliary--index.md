@@ -10,6 +10,19 @@ source: "https://programming-26.mooc.fi/"
 
 تتكوّن دورة مقدمة في البرمجة من الأجزاء 1 إلى 7 في المادة، أما دورة البرمجة المتقدمة فتتكوّن من الأجزاء 8 إلى 14.
 
+**صفحات هذا القسم:**
+
+- [Frontmatter Guide (دليل بيانات الترويسة الأمامية)](/book/mooc/auxiliary/frontmatter-guide)
+- [Vocabulary (المفردات)](/book/mooc/auxiliary/vocabulary)
+- [Error Messages (رسائل الأخطاء الشائعة)](/book/mooc/auxiliary/error_messages)
+- [Faq (الأسئلة الشائعة)](/book/mooc/auxiliary/faq)
+- [Exam Adv (اختبار الدورة المتقدمة في البرمجة 15.08.)](/book/mooc/auxiliary/exam_adv)
+- [Exam Intro (اختبار مقدمة في البرمجة 05.09.)](/book/mooc/auxiliary/exam_intro)
+- [Support and Assistance (الدعم والمساعدة)](/book/mooc/auxiliary/support-and-assistance)
+- [All Exercises (جميع التمارين)](/book/mooc/auxiliary/all-exercises)
+- [Exam (اختبار 4.6.)](/book/mooc/auxiliary/exam)
+- [Grading and Exams (التقييم والاختبارات)](/book/mooc/auxiliary/grading-and-exams)
+
 ## Support channels on the course (قنوات الدعم في الدورة)
 
 تتوفّر قنوات دعم الدورة الرسمية من خلال الإرشاد في ورش العمل في الحرم الجامعي وعلى Discord. أمّا قنوات الدورة على Discord فتتوفّر من خلال [هذا الرابط](https://study.cs.helsinki.fi/discord/join/ohjelmoinnin_mooc).
