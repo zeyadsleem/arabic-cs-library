@@ -77,6 +77,22 @@ def page_title(book, chapter, page):
     return None
 
 
+CODE_SPAN = re.compile(r"`([^`]*)`")
+
+
+def plain(text):
+    """A name with its code spans unwrapped: `flushSync` reads flushSync.
+
+    A destination's name is written in markdown, so a Latin identifier in it is a
+    code span, and a card cannot print a backtick. Comparing the two literally
+    fails a card for a difference the card is not allowed to show, which is what
+    put kinney's flushSync card and use-the-index-luke's ASC card on the baseline
+    on 20 Dec. The backticks come off both sides and nothing else does, so a name
+    that differs in words still fails.
+    """
+    return CODE_SPAN.sub(lambda m: m.group(1), text or "")
+
+
 def carries(text, target):
     if not text or not target:
         return False
@@ -90,6 +106,7 @@ def judged(byline, target):
     """Whether a byline names the destination, chrome optional and number not."""
     if not byline or not target:
         return False
+    byline, target = plain(byline), plain(target)
     if carries(byline, target):
         return True
     if not carries(name_of(byline), name_of(target)):
@@ -147,7 +164,7 @@ def main(argv=None):
     print(f"  of those, destination resolves to no row and no page title: {unresolved}")
     if args.update_baseline:
         json.dump({"failing": fails, "cards": cards, "unresolved": unresolved, "measured_at": datetime.date.today().isoformat(),
-                   "method": "Every closing scene with a byline and a url. A card passes when its byline carries the destination's own name: the map row's label where a row exists, the page's printed title where it does not. A card that carries the name without the row's chrome also passes, unless it prints a الفيديو <number> that is not the row's. This number is the backlog and may only fall."},
+                   "method": "Every closing scene with a byline and a url. A card passes when its byline carries the destination's own name: the map row's label where a row exists, the page's printed title where it does not. A card that carries the name without the row's chrome also passes, unless it prints a الفيديو <number> that is not the row's. A code span in the destination's name is unwrapped on both sides before the comparison, because a card cannot print a backtick; no other word is ignored. This number is the backlog and may only fall."},
                   open(BASELINE, "w", encoding="utf-8"), ensure_ascii=False, indent=2)
         open(BASELINE, "a", encoding="utf-8").write("\n")
         print(f"baseline written: {BASELINE}")

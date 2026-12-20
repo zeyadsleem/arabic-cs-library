@@ -38,3 +38,30 @@ class NameOf(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class CodeSpansInTheDestinationName(unittest.TestCase):
+    """A card cannot print a backtick, so a code span never decides a name.
+
+    On 20 Dec two real cards were on the baseline for exactly this: the label read
+    "مساعد `Factory`" and "`unknown` مقابل `any`", and the card prints the same words
+    without the ticks. The ticks come off both sides and nothing else does, so the
+    difference the card cannot show stops failing it and a difference in words still
+    fails.
+    """
+
+    def test_a_name_that_differs_only_by_its_code_spans_passes(self):
+        self.assertTrue(c.judged("الصفحة التالية · مساعد Factory", "مساعد `Factory`"))
+
+    def test_a_name_that_differs_in_words_still_fails(self):
+        self.assertFalse(c.judged("الصفحة التالية · مساعد Factory", "مساعد `Router`"))
+
+    def test_a_card_that_prints_the_ticks_is_judged_the_same_way(self):
+        self.assertTrue(c.judged("القسم التالي · `unknown` مقابل `any`", "`unknown` مقابل `any`"))
+
+    def test_the_number_clause_survives_the_unwrapping(self):
+        self.assertTrue(c.judged("الفيديو الثالث · `flushSync` والـ DOM", "`flushSync` والـ DOM"))
+        self.assertFalse(c.judged("الفيديو الثالث · `flushSync` والـ DOM", "الفيديو الرابع · flushSync والـ DOM"))
+
+    def test_plain_leaves_every_other_character_alone(self):
+        self.assertEqual(c.plain("الفيديو ٢ · `a b` و`c`"), "الفيديو ٢ · a b وc")
