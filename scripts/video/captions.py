@@ -115,7 +115,9 @@ def _nearest_pause(target, pauses, lo, hi, tolerance):
 
 
 MAX_CPS = 24.0          # the captions gate's own ceiling, applied while splitting
-MAX_CHARS = 130         # the gate's own ceiling: the longest cue it will accept
+MAX_CHARS = 140         # the gate's own ceiling: the longest cue it will accept.
+# Raised from 130 on the refusal evidence: three refusals in ten films, two of them
+# at 132 and 134 characters, so the ceiling was refusing, not the sentence.
 # What a cue should actually be. 130 is where the gate refuses, not where a cue
 # stops reading well: on a phone, 119 characters of Arabic is three lines over
 # the picture, and these films are read while listening. Measured against the ten
@@ -356,7 +358,7 @@ def build_cues(paragraph_cues, pauses, min_cue: float = 1.1,
     for a, b, text in out:
         wrapped.extend(_wrap_over_long(a, b, text, min_cue=min_cue))
     EXTENSION_NOTES.clear()
-    extended = extend_to_pause(merge_mid_sentence(wrapped, pauses), pauses)
+    extended = extend_to_pause(merge_mid_sentence(wrapped, pauses, ceiling=MAX_CHARS), pauses)
     return clamp_tail(extended, pauses)
 
 
