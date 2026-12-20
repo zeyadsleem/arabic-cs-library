@@ -1,0 +1,116 @@
+{
+  "id": "kinney/visual-studio-code--advanced-debugging-techniques",
+  "book": "kinney",
+  "title": "Advanced Debugging Techniques (تقنيات تنقيح متقدّمة)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Advanced Debugging Techniques",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--advanced-debugging-techniques.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--advanced-debugging-techniques-p01",
+      "kicker": "الشرط",
+      "kicker_en": "The condition",
+      "items": [
+        "توقّف عند شرط فقط",
+        "فتتجنّب خطوة خطوة",
+        "عبر شيفرة لا تخصّ المشكلة"
+      ],
+      "title": "نقاط توقّف شرطية",
+      "title_en": "Conditional breakpoints",
+      "narration": "تتيح لك نقاط التوقّف الشرطية إيقاف التنفيذ فقط عند تحقّق شرط محدّد. وهذا مفيد للغاية حين تحتاج إلى التحقيق في خطأ لا يظهر إلا في ظروف معيّنة، فيغني عن التقدّم سطرًا بسطر عبر شيفرة لا علاقة لها بالمشكلة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--advanced-debugging-techniques-p02",
+      "kicker": "الضبط",
+      "kicker_en": "Setting it",
+      "items": [
+        "تعديل نقطة قائمة",
+        "ثم اختيار تعبير",
+        "فلا تُفعَّل إلا إذا كان صحيحًا"
+      ],
+      "title": "تعبير يقرّر التوقّف",
+      "title_en": "An expression decides",
+      "narration": "لضبط نقطة توقّف شرطية انقر بزر الفأرة الأيمن على نقطة قائمة واختر تعديل نقطة التوقّف، ثم اختر تعبيرًا من القائمة المنسدلة وأدخل تعبيرًا يُقيَّم إلى صحيح أو خطأ. ولن تُفعَّل نقطة التوقّف إلا إذا كان التعبير صحيحًا، وهذا هو الفرق بين نقطة عادية ونقطة تعرف متى تهمّ.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--advanced-debugging-techniques-p03",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "items": [
+        "حلقة لا تتوقّف إلا داخل شرطها",
+        "بشرطين معًا",
+        "بدل مئات الخطوات"
+      ],
+      "title": "توقّف داخل الحلقة",
+      "title_en": "Stopping inside the loop",
+      "narration": "تخيّل أنك تنقّح حلقة ولا تريد التوقّف إلا عندما يكون العدّاد أكبر من مئة وحالة العنصر مساوية لخطأ. لن يتوقّف المنقّح الآن إلا داخل الحلقة عندما يكون كلا الشرطين صحيحًا، وهذا أكفأ بكثير من التقدّم يدويًّا عبر الحلقة مئات المرّات.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--advanced-debugging-techniques-p04",
+      "kicker": "الأدوات",
+      "kicker_en": "The other tools",
+      "items": [
+        "نقاط تسجيل بدل الطباعة",
+        "ونقاط عدّ تراكمي",
+        "ونقاط بيانات ودوال"
+      ],
+      "title": "أربعة أنواع غير العادية",
+      "title_en": "Four more kinds",
+      "narration": "بجانب النقاط الشرطية هناك أدوات أخرى: نقاط التسجيل التي تكتب في الطرفية بدل أن توقف التنفيذ وتغني عن الطباعة اليدوية، ونقاط التوقّف التراكمية التي تتوقّف عند مرور عدد محدّد من المرات، ونقاط توقّف البيانات التي تراقب تغيّر قيمة، ونقاط توقّف الدوال التي تتوقّف عند استدعاء دالة بالاسم.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--advanced-debugging-techniques-p05",
+      "kicker": "الأبعد",
+      "kicker_en": "Further out",
+      "items": [
+        "تنقيح عن بُعد",
+        "وتنقيح الاختبارات بحسب إطارها",
+        "وفحص المتغيّرات وتعبيرات المراقبة"
+      ],
+      "title": "خارج جهازك",
+      "title_en": "Beyond your machine",
+      "narration": "ثم ما يخرج عن جهازك: التنقيح عن بُعد لعملية تعمل في مكان آخر، وتنقيح الاختبارات بمقاربات خاصة بكل إطار، وفحص المتغيّرات وتعبيرات المراقبة التي تتابع قيمة أثناء التنفيذ بلا أن تكتبها في الشيفرة. وكل واحدة منها تجيب عن سؤال مختلف: أين الخطأ، ومتى يظهر، وبأي قيمة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-visual-studio-code--advanced-debugging-techniques-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مساحات العمل متعدّدة الجذور",
+      "title_en": "Multi-Root Workspaces",
+      "title_px": 62,
+      "byline": "القسم التالي · مساحات العمل متعدّدة الجذور",
+      "url": "/book/kinney/visual-studio-code/multi-root-workspaces/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من التنقيح داخل مشروع واحد إلى العمل على عدة مشاريع معًا: مساحات العمل متعدّدة الجذور.",
+      "reveal_at": "auto"
+    }
+  ]
+}

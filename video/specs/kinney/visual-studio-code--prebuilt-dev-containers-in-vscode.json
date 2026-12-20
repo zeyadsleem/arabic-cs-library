@@ -1,0 +1,116 @@
+{
+  "id": "kinney/visual-studio-code--prebuilt-dev-containers-in-vscode",
+  "book": "kinney",
+  "title": "Prebuilt Dev Containers in Visual Studio Code (حاويات التطوير الجاهزة في Visual Studio Code)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Prebuilt Dev Containers in Visual Studio Code",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--prebuilt-dev-containers-in-vscode.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--prebuilt-dev-containers-in-vscode-p01",
+      "kicker": "المصدر",
+      "kicker_en": "The source",
+      "items": [
+        "تعريفات جاهزة من المحرّر والمجتمع",
+        "لبيئات شائعة",
+        "بلا كتابة من الصفر"
+      ],
+      "title": "تعريفات يوفّرها غيرك",
+      "title_en": "Definitions someone else wrote",
+      "narration": "يوفّر المحرّر والمجتمع مجموعة غنية من تعريفات حاويات التطوير الجاهزة، وهي مفيدة للغاية للإعداد السريع لبيئات تطوير شائعة دون كتابة ملف الحاوية من الصفر. والبداية من تعريف موجود تعني أنك ترث قرارات أدوات وإعدادات اختبرها غيرك قبل عام.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--prebuilt-dev-containers-in-vscode-p02",
+      "kicker": "الوصول",
+      "kicker_en": "Accessing",
+      "items": [
+        "أمر يعرض قائمة",
+        "مجلوبة من مستودع القوالب",
+        "فتختار ثم تعدّل"
+      ],
+      "title": "قائمة عند الأمر",
+      "title_en": "A list at the command",
+      "narration": "عندما تستخدم أمر إضافة ملفات تهيئة حاوية تطوير، يعرض عليك المحرّر قائمة من التعريفات المعرّفة مسبقًا، وتُجلب من مستودع القوالب على الشبكة. فتختار تعريفًا ثم تعدّله، وبهذا يصير التعريف نقطة بداية لا صندوقًا مغلقًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--prebuilt-dev-containers-in-vscode-p03",
+      "kicker": "اليومي",
+      "kicker_en": "Daily use",
+      "items": [
+        "سير عمل يومي داخل الحاوية",
+        "فالتشغيل والاختبار هناك",
+        "لا على الجهاز المضيف"
+      ],
+      "title": "الحاوية في يومك",
+      "title_en": "The container in your day",
+      "narration": "بعد الإعداد يصير السؤال كيف تعمل داخل الحاوية يوميًّا: التشغيل والاختبار والأدوات كلها هناك، لا على جهازك المضيف. وهذا هو معنى أن الحاوية صارت بيئة التطوير: لم تعد خطوة إعداد تُنجز مرة، بل المكان الذي يجري فيه العمل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--prebuilt-dev-containers-in-vscode-p04",
+      "kicker": "التخصيص",
+      "kicker_en": "Customizing",
+      "items": [
+        "عدّل التعريف الجاهز",
+        "بأدوات وإضافات مشروعك",
+        "وإلا بقي بيئة غيرك"
+      ],
+      "title": "افصّل بيئتك على مقاسك",
+      "title_en": "Tailor it to your project",
+      "narration": "التخصيص هو الفرق بين حاوية جاهزة وحاوية تخصّ مشروعك: تعدّل التعريف بأدوات مشروعك وإضافاته ومتغيّراته، وإلا بقيت تعمل في بيئة شخص آخر. والتعديل هنا نص في المستودع، فيراه فريقك ويرثه من يلتحق بعدك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--prebuilt-dev-containers-in-vscode-p05",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "items": [
+        "حلّ مشكلات وأفضل ممارسات",
+        "فالتعريف الجاهز قد يفشل",
+        "والفشل له أسباب معروفة"
+      ],
+      "title": "حين لا تعمل",
+      "title_en": "When it does not work",
+      "narration": "للتعريفات الجاهزة مشكلاتها: فقد تفشل في البناء، أو تنقصها أداة يحتاجها مشروعك، أو تتعارض مع إعداد سابق. ولهذا يجمع الدرس حلّ المشكلات وأفضل الممارسات في موضع واحد، لأن الفشل هنا متكرّر ومعروف السبب، لا حادث فريد.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-visual-studio-code--prebuilt-dev-containers-in-vscode-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أسبقية الإعدادات في Visual Studio Code",
+      "title_en": "Settings Precedence in Visual Studio Code",
+      "title_px": 54,
+      "byline": "القسم التالي · أسبقية الإعدادات في Visual Studio Code",
+      "url": "/book/kinney/visual-studio-code/settings-precedence-vscode/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من إعداد بيئة كاملة إلى سؤال أي إعداد يحكم عند التعارض: أسبقية الإعدادات.",
+      "reveal_at": "auto"
+    }
+  ]
+}
