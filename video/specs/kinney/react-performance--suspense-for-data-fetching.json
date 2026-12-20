@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--suspense-for-data-fetching",
+  "book": "kinney",
+  "title": "Suspense for Data Fetching (Suspense لجلب البيانات)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Suspense for Data Fetching",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--suspense-for-data-fetching.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--suspense-for-data-fetching-p01",
+      "kicker": "التحوّل",
+      "kicker_en": "The shift",
+      "items": [
+        "بدل مؤشرات تحميل يدوية",
+        "حدود تحميل تصريحية",
+        "تتولّى العمليات غير المتزامنة"
+      ],
+      "title": "حدود لا مؤشرات",
+      "title_en": "Boundaries, not spinners",
+      "narration": "يغيّر Suspense جذريًّا طريقة تفكيرنا في حالات التحميل وجلب البيانات. فبدلًا من توصيل مؤشرات التحميل وحدود الأخطاء يدويًّا في أنحاء شجرة مكوّناتك، يتيح لك تعريف حدود تحميل تصريحية تتولّى العمليات غير المتزامنة بسلاسة. وتُركّب هذه الحدود بذكاء لإبقاء أجزاء من واجهتك تفاعلية بينما تُحمَّل أجزاء أخرى.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--suspense-for-data-fetching-p02",
+      "kicker": "المكسب",
+      "kicker_en": "The gain",
+      "items": [
+        "لا كلٌّ ينتظر كلًّا",
+        "بل محتوى يُكشف بمجرد جهوزه",
+        "بدل حجب الصفحة كلها"
+      ],
+      "title": "من الحجب إلى التدفّق",
+      "title_en": "From blocking to streaming",
+      "narration": "القوة الحقيقية تأتي من تعاون حدود التحميل مع أنماط جلب البيانات الحديثة لإنشاء واجهات متدفقة تكشف المحتوى بمجرد جهوزه، بدل حجب الصفحة كلها انتظارًا لأبطأ اعتماد بيانات. فالنمط القديم ينتظر أبطأ جزء، والنمط المتدفق يعطيك ما جاهز الآن.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--suspense-for-data-fetching-p03",
+      "kicker": "الشرط",
+      "kicker_en": "The requirement",
+      "items": [
+        "التصيير أثناء الجلب",
+        "فالخطّاف يرمي وعدًا",
+        "والحدّ يلتقطه"
+      ],
+      "title": "نمط الجلب المتوافق",
+      "title_en": "The compatible fetch pattern",
+      "narration": "لكي يعمل مع هذا النظام يحتاج جلب بياناتك إلى اتّباع نمط التصيير أثناء الجلب. فالخطّاف المتوافق يرمي وعدًا أثناء الانتظار، والحدّ يلتقطه فيعرض الحالة البديلة، ثم يعيد التصيير حين يحلّ الوعد. وإن جلب بياناتك على طريقة أخرى فسيعرض الحدّ بديله إلى الأبد أو لا يعرض شيئًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--suspense-for-data-fetching-p04",
+      "kicker": "التخزين",
+      "kicker_en": "The cache",
+      "items": [
+        "رمي الوعود يحتاج تخزينًا",
+        "وإلا أُعيد الجلب كل تصيير",
+        "فتضيع الفائدة"
+      ],
+      "title": "ميكانيكا التخزين المؤقت",
+      "title_en": "The caching mechanics",
+      "narration": "هذه الصفحة تركّز على أنماط الجلب المتمركزة حول التحميل، وميكانيكا التخزين المؤقت، والمزالق الشائعة. وأهمّها أن رمي الوعود يحتاج تخزينًا يحفظ الوعد نفسه لكل مفتاح، وإلا أُعيد الجلب في كل تصيير فضاعت الفائدة وضاع الأداء. فالتخزين هو ما يجعل الرمي آمنًا وقابلًا للتكرار.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--suspense-for-data-fetching-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحليل الحزم بعمق",
+      "title_en": "Bundle Analysis Deep Dive",
+      "title_px": 62,
+      "byline": "القسم التالي · تحليل الحزم بعمق",
+      "url": "/book/kinney/react-performance/bundle-analysis-deep-dive/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن صار التحميل تدريجيًّا، يأتي ما يُقاس فعلًا: حجم الحزمة وتحليلها.",
+      "reveal_at": "auto"
+    }
+  ]
+}

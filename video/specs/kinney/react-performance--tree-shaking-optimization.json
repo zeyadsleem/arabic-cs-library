@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--tree-shaking-optimization",
+  "book": "kinney",
+  "title": "Tree Shaking Optimization (تحسين اهتزاز الشجرة)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Tree Shaking Optimization",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--tree-shaking-optimization.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--tree-shaking-optimization-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "items": [
+        "إزالة ما استوردته ولم تستخدمه",
+        "نظريًّا بسيط",
+        "وعمليًّا معقّد"
+      ],
+      "title": "إزالة الشيفرة الميتة",
+      "title_en": "Removing dead code",
+      "narration": "اهتزاز الشجرة هو عملية إزالة الشيفرة الميتة من حزمتك، أي الشيفرة المستوردة لكن غير المستخدمة فعليًّا. نظريًّا يبدو الأمر بسيطًا: إذا استوردت دالة ولم تنادها قط فلا تضمّنها في الحزمة النهائية. أما عمليًّا فطبيعة JavaScript الديناميكية ووحدات النظام القديم والآثار الجانبية تجعل اهتزاز الشجرة تحسينًا معقّدًا يتطلّب فهم كيفية تحليل أدوات التجميع لاعتمادات شيفرتك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--tree-shaking-optimization-p02",
+      "kicker": "الرهان",
+      "kicker_en": "The stakes",
+      "items": [
+        "مكتبة واحدة سيئة التحسين",
+        "مئات الكيلوبايتات",
+        "سبعون لأجل دالة واحدة"
+      ],
+      "title": "المخاطر عالية",
+      "title_en": "The stakes are high",
+      "narration": "المخاطر عالية: استيراد مكتبة واحدة سيئة التحسين قد يضخّم حزمتك بمئات الكيلوبايتات. أتستورد مكتبة أدوات كاملة وأنت لا تحتاج إلا دالة تأخير واحدة؟ ذاك سبعون كيلوبايت من الشيفرة غير المستخدمة. أتستورد كل أيقونات مكتبة واجهة وأنت لا تستخدم إلا خمسًا؟ ذاك أكثر من خمسمئة كيلوبايت من الهدر. أتقن اهتزاز الشجرة ولن تُرسل إلا الشيفرة التي يحتاجها مستخدموك فعلًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--tree-shaking-optimization-p03",
+      "kicker": "الكيف",
+      "kicker_en": "The mechanism",
+      "items": [
+        "تحليل ساكن للوحدات",
+        "رسم بياني للاعتمادات",
+        "وحذف ما لا يُستورد"
+      ],
+      "title": "كيف يعمل",
+      "title_en": "How it works",
+      "narration": "يعتمد اهتزاز الشجرة على التحليل الساكن لوحدات ES6: فتحلّل أدوات التجميع عبارات الاستيراد والتصدير لديك لبناء رسم بياني للاعتمادات، ثم تحذف أي تصديرات لا تُستورد في أي موضع. ويعمل هذا لأن وحدات ES6 ذات بنية ساكنة، إذ يمكن تحديد الاستيرادات والتصديرات وقت الترجمة دون تنفيذ الشيفرة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--tree-shaking-optimization-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "items": [
+        "الآثار الجانبية تعطّله",
+        "والاستيراد الديناميكي يخفيه",
+        "فالتحليل الساكن له حدود"
+      ],
+      "title": "حين يتوقّف عن العمل",
+      "title_en": "When it stops working",
+      "narration": "التحليل الساكن له حدود: فالآثار الجانبية تجعل الأداة تحتفظ بشيفرة لا يبدو أنها مستخدمة لأن تنفيذها قد يغيّر شيئًا، والاستيراد الديناميكي يخفي الاعتماد عن الرسم البياني. ولهذا يُشترط أن تكون المكتبة نفسها مهيّأة لتحمل وصفًا خالصًا بلا آثار جانبية، وإلا بقي الحذف ناقصًا مهما فعلت في مشروعك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--tree-shaking-optimization-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ميزانيات الأداء والأتمتة",
+      "title_en": "Performance Budgets and Automation",
+      "title_px": 60,
+      "byline": "القسم التالي · ميزانيات الأداء والأتمتة",
+      "url": "/book/kinney/react-performance/performance-budgets-and-automation/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن عرفت ما يُحذف، يبقى أن تمنع عودته: ميزانيات الأداء والأتمتة.",
+      "reveal_at": "auto"
+    }
+  ]
+}
