@@ -1085,14 +1085,36 @@ def main(argv=None):
         else:
             fully.append(path)
     no_durations = partial + none
+    # Two facts hide inside "fully timed", and reporting them as one reads as coverage when
+    # it is partly a plan: a duration measured off a film that exists is a fact about a cut
+    # that plays, and a duration derived before the film existed is a plan for one. The
+    # library has far more specs than films, so the second number is a backlog and saying so
+    # is the point of printing it.
+    # The map is read here rather than through check_posters: that module refuses to run
+    # unless it is invoked as `python3 -m scripts.video.check_posters`, so importing it from
+    # this file stopped check:specs at a guard before the coverage line printed. A dict read
+    # of the same file is less brittle and does the same job.
+    def _map_key(page):
+        parts = [x for x in (page or "").split("/") if x]
+        if len(parts) < 3 or parts[0] != "content":
+            return None
+        book, rest = parts[1], "/".join(parts[2:])
+        if rest.endswith(".md"):
+            rest = rest[:-3]
+        head, _, tail = rest.rpartition("--")
+        return "/book/%s/%s/%s/" % (book, head, tail) if head else None
+
+    def _filmed(spec):
+        key = _map_key((spec.get("provenance") or {}).get("page") or "")
+        return bool((globals().get("_VIDEO_ROWS") or {}).get(key or "", {}).get("src"))
+
+    timed_filmed = sum(1 for p_, s_, _f in loaded if p_ in fully and _filmed(s_))
+    timed_planned = len(fully) - timed_filmed
     print(f"duration coverage: {len(fully)} of {len(loaded)} readable specs declare a duration "
-          f"on every scene ({len(partial)} on some scenes only, {len(none)} on none); the "
-          f"backlog is the {len(no_durations)} that are not fully timed")
-    # The old line raised on any tree with a duration lead, after the per-spec
-    # verdicts had already printed, so the tail read as a pass and the exit code was
-    # the only signal. declaring is both populations the lead can be judged against:
-    # the fully timed specs and the partially timed ones.
-    declaring = len(fully) + len(partial)
+          f"on every scene ({len(partial)} on some scenes only, {len(none)} on none); of the "
+          f"fully timed, {timed_filmed} are measured off a film that exists and {timed_planned} "
+          f"are plans for films not yet cut; the backlog is the {len(no_durations)} that are "
+          f"not fully timed")
     if args.duration_baseline:
         try:
             ok, message = duration_baseline_status(len(no_durations))
@@ -1209,6 +1231,15 @@ def main(argv=None):
             if len(rows) > 3:
                 print(f"    ... and {len(rows) - 3} more of this reason")
     if duration_leads:
+        # The denominator is the population duration_lead can fire on: a spec that
+        # declares a duration on at least one scene. It used to be a name that was
+        # never assigned, so the line raised NameError on any tree with a lead and the
+        # check died after printing clean verdicts - the tail read as a pass.
+        # Counted from `loaded`, not from the coverage lists: `partial` is rebound to a
+        # bool by the coverage-floor block further down, so len(partial) here raised
+        # "object of type 'bool' has no len()" on any tree with a duration lead.
+        declaring = sum(1 for _p, _s, _f in loaded
+                        if any((sc.get("duration") or 0) > 0 for sc in (_s.get("scenes") or [])))
         print(f"duration lead {len(duration_leads)} of {declaring} specs that declare "
               f"durations. A stale set "
               f"changes no frame a reader sees; it means a rebuild from that spec would not "

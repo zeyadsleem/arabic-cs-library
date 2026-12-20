@@ -1,0 +1,150 @@
+{
+  "id": "network-security/foreword--index",
+  "book": "network-security",
+  "title": "الكلمة الافتتاحية",
+  "title_en": "Foreword",
+  "head_left": "Network Security: A Systems Approach (أمن الشبكات: مقاربة الأنظمة)",
+  "head_right": "Foreword (الكلمة الافتتاحية)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 3.6
+  },
+  "provenance": {
+    "page": "content/network-security/foreword--index.md",
+    "page_commit": "65449f35714fa8db227d46d76930aceb29b4028e",
+    "narration_source": "Achird reading of the narration text in this spec; the words were written from the page's own 890 words of Arabic, cut to what a film can carry and keeping its argument in its own order",
+    "durations_source": "plan, not a measurement: no film exists for this page, so each duration is the narration's word count at 1.545 words a second, the rate measured on this book's own film for chapter 2 (network-security principles, 28 cues, 317 words, 205.132 s), not a general constant"
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "title",
+      "id": "network-security-foreword-p01",
+      "eyebrow": "الكلمة الافتتاحية",
+      "eyebrow_en": "Foreword",
+      "title": "الكلمة الافتتاحية",
+      "title_en": "Foreword",
+      "title_px": 104,
+      "byline": "بقلم براد كارب · جامعة كوليدج لندن",
+      "lede": "لماذا لا يكفي أن تضيف التشفير، وما الذي يجعله وحده عاجزًا عن تأمين الأنظمة الموصولة.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "أمثلة لا يحلّها التشفير"
+        },
+        {
+          "value": "4",
+          "label": "تطوّرات حديثة يسردها"
+        },
+        {
+          "value": "1",
+          "label": "منهجية يطلبها: الأنظمة"
+        }
+      ],
+      "narration": "هذه كلمة افتتاحية كتبها براد كارب من جامعة كوليدج لندن لكتاب أمن الشبكات. وحجّته واحدة من أول سطر إلى آخرها: أنّ تأمين الشبكات ليس مسألة أن تضيف التشفير، بل مسألة أن تنظر إلى النظام كله.",
+      "reveal_at": "auto",
+      "duration": 22.7
+    },
+    {
+      "template": "section",
+      "id": "network-security-foreword-p02",
+      "kicker": "من أين جاءت المشكلة",
+      "kicker_en": "Where the problem came from",
+      "title": "شبكة بُنيت بلا أمان",
+      "title_en": "A network built without security",
+      "title_px": 96,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "الإنترنت منح العالم وصولًا غير مسبوق إلى المعلومات",
+        "وربط أيضًا مجرمي العالم بأنظمة العالم الطرفية",
+        "والخدمات الحيوية تكدّس في خوادمها معلوماتٍ شخصية هائلة"
+      ],
+      "narration": "منحت الإنترنت سكان العالم وصولًا غير مسبوق إلى المعلومات، وربطت في الوقت نفسه بين مجرمي العالم وأنظمة العالم الطرفية. ولم يمض وقت طويل حتى راحت الخدمات البعيدة التي يعتمد عليها المستخدمون في المصرفية والرعاية الصحية والحكومة تكدّس في خوادم موصولة بالإنترنت كمّاتٍ هائلة من المعلومات الشخصية. وعقود من الاختراقات وانقطاع الخدمات تشهد بأنّ هذه الخدمات الجوهرية أهدافٌ جذّابة، وكانت أيضًا أهدافًا قابلة للاختراق.",
+      "reveal_at": "auto",
+      "duration": 40.8
+    },
+    {
+      "template": "section",
+      "id": "network-security-foreword-p03",
+      "kicker": "حدود الحلّ البسيط",
+      "kicker_en": "The limits of the simple fix",
+      "title": "«أضف التشفير» لا يكفي",
+      "title_en": "Adding cryptography is not enough",
+      "title_px": 96,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "توزيع المفاتيح على مليارات المستخدمين بلا علاقة ثقة سابقة",
+        "الرسالة المشفّرة المُعادة، وتوقيعها الذي يبقى صالحًا",
+        "زمن الشبكة: رحلة إضافية واحدة قد تُضعف التجربة"
+      ],
+      "narration": "قد يتوقّع المبتدئ أنّ بناء الشبكات الآمنة مسألة أن تضيف التشفير: مكتبة جيّدة، وتحديث للبروتوكولات لتشفير الرسائل وتوقيعها، ثم لا حاجة إلى شيء آخر. لكنّ التشفير يحتاج مفاتيح ترتبط بمستخدمين وخوادم، فكيف توزّع المفاتيح الصحيحة على مليارات المستخدمين الذين لا تربطهم علاقة ثقة مُعلنة؟ ثم إنّ خصمًا قد يسجّل رسالة مشفّرة ويعيد إرسالها، ويبقى التوقيع داخلها صالحًا، فكيف يكتشف المرسَل إليه التكرار ويتجاهله؟ وأخيرًا فإنّ زمن الاستجابة في المساحات الواسعة يحدّ من أداء التطبيقات، فرحلة إضافية واحدة ذهابًا وإيابًا قد تُضعف تجربة المستخدم.",
+      "reveal_at": "auto",
+      "duration": 53.7
+    },
+    {
+      "template": "section",
+      "id": "network-security-foreword-p04",
+      "kicker": "ما يقدّمه الكتاب",
+      "kicker_en": "What the book does",
+      "title": "منهجية فظيحية",
+      "title_en": "A systems approach",
+      "title_px": 96,
+      "item_px": 33,
+      "item_pad": 18,
+      "items": [
+        "خصائص الأمان المطلوبة طرفًا إلى طرف",
+        "مظاهر التهديد عبر المكوّنات والطبقات وتفاعلاتها",
+        "دفاعات متينة في كلّ مكوّن وكلّ طبقة"
+      ],
+      "narration": "سرعان ما يتبيّن أنّ تصميم أنظمةٍ تؤمّن بيانات المستخدمين وتحفظ توافر الخدمات مشروعٌ أبعدُ نطاقًا من أن تضيف التشفير. فالخصم يبحث بفعالية عن ثغرات التصميم في أيّ مكوّن، ولذلك تلزم منهجية فظيحية حقيقية: أن تستنتج بدقّة خصائص الأمان المطلوبة طرفًا إلى طرف، وأن تنظر في كيفية ظهور التهديدات عبر مكوّنات النظام وطبقاته وتفاعلاتها، ثم أن تصمّم دفاعات متينة ضدّها في كلّ تلك المكوّنات. وهذا ما يفعله بيترسون ودافي: مبادئ التصميم، ثم حقيبة أدوات من لبنات التشفير، ثم تطبيقها في أنظمة شبكات آمنة واسعة الاستخدام.",
+      "reveal_at": "auto",
+      "duration": 54.4
+    },
+    {
+      "template": "takeaway",
+      "id": "network-security-foreword-p05",
+      "eyebrow": "ما يبقى",
+      "eyebrow_en": "What stays",
+      "title": "الأمن ميزة من الميزات",
+      "title_en": "Security is a feature",
+      "title_px": 104,
+      "item_px": 36,
+      "item_pad": 18,
+      "items": [
+        "كلّما حسّن طرفٌ متانة نظام، تكيّف المهاجم مع ما تبقّى",
+        "المستخدمون يقدّرون الميزة الظاهرة أسرع مما يقدّرون الأمن",
+        "غياب العمليات غير المصرّح بها ليس شيئًا يُرى"
+      ],
+      "note": "من الكلمة الافتتاحية: لماذا لا يزال أمن الإنترنت تحدّيًا استثنائيًّا في ديمومته.",
+      "narration": "الأمن، تقريبًا، غياب العمليات غير المصرّح بها وغير المرغوبة، فهو ميزة من الميزات لكنها لا تُرى. والمستخدمون ومشغّلو الخدمات يقدّرون الوظائف الجديدة الظاهرة بوصفها ميزاتٍ تبرّر ازدياد التعقيد أو التكلفة، ولا يدركون بالسرعة نفسها أنّ الأمن ميزة. وهو تنافسيّ بطبيعته: كلّما حسّن طرفٌ متانة نظامٍ ما، تكيّف المهاجمون في عبء عملهم على استهداف ما تبقّى من نقصٍ أو إهمال.",
+      "reveal_at": "auto",
+      "duration": 38.2
+    },
+    {
+      "template": "closing",
+      "id": "network-security-foreword-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المقدمة",
+      "title_en": "Preface",
+      "title_px": 104,
+      "byline": "المقدمة",
+      "url": "/book/network-security/preface/index/",
+      "note": "Network Security: A Systems Approach — Peterson & Davie (CC BY-NC-ND 4.0) · creativecommons.org/licenses/by-nc-nd/4.0 · الترجمة العربية",
+      "narration": "بهذا تنتهي الكلمة الافتتاحية. وفي الصفحة التالية يكتب المؤلفان مقدمتهما: لماذا كتابٌ آخر في الأمن، وأين يضعان حدّه.",
+      "reveal_at": "auto",
+      "duration": 11.7
+    }
+  ]
+}

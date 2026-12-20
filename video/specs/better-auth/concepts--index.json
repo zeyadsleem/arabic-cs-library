@@ -1,6 +1,6 @@
 {
   "id": "better-auth/concepts",
-  "book": "database-foundations",
+  "book": "better-auth",
   "title": "API (واجهة برمجة التطبيقات)",
   "head_left": "Better Auth — مصادقة شاملة لـ TypeScript",
   "head_right": "Concepts (فصلاً فصلاً · المفاهيم)",
