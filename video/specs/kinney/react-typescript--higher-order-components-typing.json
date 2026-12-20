@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--higher-order-components-typing",
+ "book": "kinney",
+ "title": "Higher Order Components Typing (أنواع المكوّنات ذات الرتبة العليا)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--higher-order-components-typing.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-higher-order-components-typing-p01",
+   "kicker": "بقية من الأمس",
+   "kicker_en": "A survivor",
+   "title": "دالة تأخذ مكوّنًا وتعيده",
+   "title_en": "A component in, a component out",
+   "items": [
+    "نمط قديم ما زال في الشيفرة القائمة",
+    "تأخذه دالة وتعيد مكوّنًا بسلوك زائد",
+    "والخُطّافات حلّت محلّه غالبًا"
+   ],
+   "narration": "المكوّنات ذات الرتبة العليا كانت حلّ React الأصلي لإعادة استخدام المكوّنات قبل الخُطّافات. والخُطّافات حلّت محلّها في معظم الحالات، لكنك ستقابلها في قواعد شيفرة قديمة أو عند التكامل مع مكتبة لم تنتقل بعد. وهي في جوهرها ليست إلا دالة تأخذ مكوّنًا وتعيد مكوّنًا جديدًا بسلوك إضافي.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-higher-order-components-typing-p02",
+   "kicker": "أين يصعب",
+   "kicker_en": "Where it gets hard",
+   "title": "ثلاثة أسئلة للأنواع",
+   "title_en": "Three questions for the types",
+   "items": [
+    "ما الخصائص التي يستقبلها الملفوف؟",
+    "وما الذي يحقنه الغلاف؟",
+    "وكيف تمرّ المراجع؟"
+   ],
+   "narration": "الصعب ليس النمط بل جعل TypeScript يفهمه: أي الخصائص يتلقّاها المكوّن الملفوف، وأيها يحقنها الغلاف من عنده، وكيف تمرّ المراجع عبر الطبقة الجديدة. والإجابة الصحيحة على هذه الأسئلة هي ما يفرّق بين غلاف يحافظ على واجهة المكوّن الأصلي وغلاف يبتلعها.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-higher-order-components-typing-p03",
+   "kicker": "النوع العام",
+   "kicker_en": "The generic",
+   "title": "قيد ونوع ومزج",
+   "title_en": "A constraint, a type, a merge",
+   "items": [
+    "قيد يضمن أن الخصائص كائن",
+    "ونوع يمثّل أي مكوّن",
+    "ومزج بين الخصائص والحقن"
+   ],
+   "narration": "الفكرة المفتاحية أن الغلاف يجب أن يعمل مع أي مكوّن ويحفظ خصائصه بعينها، فتُكتب دالّة عامّة: قيد على المعامل العام يضمن أن الخصائص كائن، ونوع يمثّل أي مكوّن يقبل تلك الخصائص، ونوع نهائي يمزج خصائص المكوّن الأصلي مع الخصائص التي يحقنها الغلاف. وبهذا يعرف المستخدم ما يجب أن يمرّره وما سيحصل عليه.",
+   "duration": 32.5,
+   "reveal_at": "auto",
+   "code": "function withLoading<T extends {}>(\n  Wrapped: ComponentType<T>\n) {\n  return (props: T & WithLoadingProps) => ...\n}",
+   "code_caption": "قيد ونوع مكوّن ومزج الخصائص"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-higher-order-components-typing-p04",
+   "kicker": "الاسم والمرجع",
+   "kicker_en": "Name and ref",
+   "title": "ما يُفقد في اللفّ",
+   "title_en": "What the wrapper hides",
+   "items": [
+    "الاسم يضيع في أدوات التطوير",
+    "والمرجع لا يعبر تلقائيًّا",
+    "فتُعالج كلتاهما صراحةً"
+   ],
+   "narration": "اللفّ يفقد شيئين إن لم تعالجهما: الاسم في أدوات التطوير، والمرجع الذي لا يعبر الطبقة تلقائيًّا. فتُضبط التسمية بعد اللفّ، ويُمرَّر المرجع صراحةً إن كان الغلاف يحتاج إليه. واليوم يُفضَّل الخُطّاف حين يكفي، ويُحتفظ بالنمط حين يكون موجودًا أصلًا في قاعدة الشيفرة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-higher-order-components-typing-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع مكوّنات خادم React",
+   "title_en": "React Server Components Types",
+   "title_px": 88,
+   "byline": "القسم التالي · أنواع مكوّنات خادم React",
+   "url": "/book/kinney/react-typescript/react-server-components-types/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أنواع مكوّنات خادم React.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--testing-third-party-authentication",
+  "book": "kinney",
+  "title": "Testing Third-Party Authentication (اختبار المصادقة عبر طرف ثالث)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Testing Third-Party Authentication",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--testing-third-party-authentication.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--testing-third-party-authentication-p01",
+      "kicker": "الحدّ",
+      "kicker_en": "The boundary",
+      "title": "أنت لا تملك شاشة المزوّد",
+      "title_en": "You do not own the provider's screen",
+      "items": [
+        "لا تملك واجهة المزوّد",
+        "ولا حدود طلباته",
+        "ولا تقويم حوادث غيره"
+      ],
+      "narration": "أصعب خلل مصادقة يمكن شرحه للفريق هو أن كل طلب سحب ينتظر شاشة تسجيل الدخول عند مزوّد خارجي. والمغري أن تُعامل واجهة المزوّد كجزء من مجموعة الاختبار، وهذا هو الحدّ الخاطئ: أنت لا تملك تلك الواجهة، ولا حدود طلباتها، ولا كشفها للبوتات، ولا الشاشة الإضافية التي تظهر عندها أحيانًا. فإن جعلتها جزءًا من كل تشغيل، فأنت تستأجر مجموعتك من تقويم حوادث شخص آخر.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--testing-third-party-authentication-p02",
+      "kicker": "الأسئلة",
+      "kicker_en": "The questions",
+      "title": "ثلاثة أسئلة منفصلة",
+      "title_en": "Three separate questions",
+      "items": [
+        "هل يبدأ المستخدم التدفّق",
+        "هل تُنشأ الجلسة بعد العودة",
+        "هل يتصرّف التطبيق بعد الدخول"
+      ],
+      "narration": "في المصادقة عبر طرف ثالث ثلاثة أسئلة منفصلة حقًّا: هل يستطيع المستخدم أن يبدأ التدفّق من تطبيقك، وهل يستطيع تطبيقك إنشاء الجلسة الصحيحة بعد استدعاء عودة ناجح، وهل يتصرّف تطبيقك بشكل صحيح بعد أن يسجّل المستخدم الدخول. وهذه لا تستحق النوع نفسه من الاختبار: الأول فحص تكامل ضيّق، والثاني شأن تطبيقك، والثالث هو ما تدور حوله معظم مجموعتك. وإن جمعتها في اختبار واحد عملاق دفعت أعلى كلفة مقابل أقل إشارة نافعة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--testing-third-party-authentication-p03",
+      "kicker": "النمط",
+      "kicker_en": "The pattern",
+      "title": "هيّئ جلستك لا جلسة المزوّد",
+      "title_en": "Bootstrap your own session",
+      "items": [
+        "نقطة نهاية للاختبار تُنشئ الجلسة",
+        "تُستدعى في مشروع الإعداد",
+        "وتُحفظ حالتها للبقية"
+      ],
+      "narration": "إن كان المزوّد ينتج في النهاية كوكي جلسة عادية في تطبيقك، فأنظف نمط أن تضيف نقطة نهاية خاصة بالاختبار تُنشئ تلك الجلسة نفسها لمستخدم اختبار معروف في بيئة الاختبار. تستدعيها من مشروع الإعداد، وتحفظ حالة التخزين الناتجة، وتدع بقية المجموعة تعيد استخدامها. وهذا ليس غشًّا، بل اختيار الفاصل الصحيح: تختبر ما تملكه، ولا تنتظر شاشة لا تملكها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--testing-third-party-authentication-p04",
+      "kicker": "الحماية",
+      "kicker_en": "The guard",
+      "title": "نقطة النهاية للاختبار وحدها",
+      "title_en": "A test-only endpoint",
+      "items": [
+        "لا تعمل في الإنتاج",
+        "وتقبل مستخدم اختبار معروفًا",
+        "وتُحرس كما يُحرس أي باب"
+      ],
+      "narration": "الخطر الذي يجب أن يُقال صريحًا: نقطة نهاية تُنشئ جلسة لمستخدم معروف هي باب خلفي إن تُركت مفتوحة. فاجعلها تعمل في بيئة الاختبار أو التهيئة فقط، واقبل فيها مستخدم اختبار محدّدًا لا أي مستخدم، واحرسها كما تحرس أي باب. وبهذا الشرط يصير النمط اختيارًا هندسيًّا سليمًا لا اختصارًا يفتح ثقبًا في الإنتاج.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--testing-third-party-authentication-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "APIRequestContext: ما هو أبعد من حالة التخزين",
+      "title_en": "APIRequestContext: Beyond Storage State",
+      "title_px": 66,
+      "byline": "القسم التالي · APIRequestContext: ما هو أبعد من حالة التخزين",
+      "url": "/book/kinney/self-testing-ai-agents/api-request-context-beyond-storage-state/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "حين تصير الجلسة جاهزة، يأتي السؤال التالي: كيف تُهيّئ البيانات نفسها قبل الاختبار؟ الجواب في سياق طلبات API.",
+      "reveal_at": "auto"
+    }
+  ]
+}

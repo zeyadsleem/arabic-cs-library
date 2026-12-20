@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--prop-combinations-and-unions",
+ "book": "kinney",
+ "title": "Prop Combinations and Unions (تركيبات الخصائص والأنواع الاتحادية)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--prop-combinations-and-unions.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-prop-combinations-and-unions-p01",
+   "kicker": "الواجهة عقد",
+   "kicker_en": "Props are a contract",
+   "title": "ما يُسمح وما لا يُسمح",
+   "title_en": "What is allowed",
+   "items": [
+    "واجهة المكوّن تحدّد تركيباته المنطقية",
+    "والتساهل يسمح بتركيبات بلا معنى",
+    "فيكتب القاعدة في النوع نفسه"
+   ],
+   "narration": "الواجهة عقد يحدّد أي تركيبات من الخصائص منطقية وأيها غير منطقي. لكننا كثيرًا ما نصمّم واجهات تسمح بتركيبات بلا معنى، فتخلّق ارتباكًا وقت التشغيل وصعوبة في الصيانة. ويمنحنا TypeScript أدوات لتشفير هذه القواعد في الأنواع نفسها، فتصير الحالات غير الصالحة مستحيلة التمثيل.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-prop-combinations-and-unions-p02",
+   "kicker": "الخصائص المتساهلة",
+   "kicker_en": "The permissive interface",
+   "title": "نافذة بحالين",
+   "title_en": "A dialog with two modes",
+   "items": [
+    "مكوّن يمكن التحكّم به أو يتحكّم بنفسه",
+    "والواجهة المتساهلة تقبل الاثنين معًا",
+    "فتظهر تركيبات لا معنى لها"
+   ],
+   "narration": "تأمّل نافذة حوار يمكن التحكّم بها من الخارج أو تتحكّم بحالتها بنفسها، ولكلّ حالة سلوك مختلف. الواجهة المتساهلة التي تقبل كل الخصائص معًا مرنة تقنيًّا ومربكة عمليًّا، لأنه لا شيء يمنع تمرير خصائص التحكّم وخصائص الاستقلال في الوقت نفسه، فتصير النافذة في حالة لا يعرفها أحد.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-prop-combinations-and-unions-p03",
+   "kicker": "السماح والتقييد",
+   "kicker_en": "Allow and constrain",
+   "title": "صيغ متبادلة الحصرية",
+   "title_en": "Exclusive variants",
+   "items": [
+    "صيغة محكومة وأخرى مستقلة",
+    "never يمنع خاصية الصيغة الأخرى",
+    "فالتركيب الخاطئ لا يُكتب"
+   ],
+   "narration": "النمط الأول يجعل الصيغ واضحة ومتبادلة الحصرية: إما أن تُمرَّر خصائص التحكّم، وإما ألّا تُمرَّر، وتُمنع الأخرى صراحةً بنوع لا يقبل قيمة. والنمط الثاني يقيّد الخصائص المتاحة بحسب صيغة المكوّن، فيتغيّر ما يقبله الزرّ بحسب نوعه، ويبقى الإكمال التلقائي في المحرّر مرشدًا للمستخدم.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-prop-combinations-and-unions-p04",
+   "kicker": "المترابطة",
+   "kicker_en": "Props that travel together",
+   "title": "خصائص لا تنفرد",
+   "title_en": "Props that cannot stand alone",
+   "items": [
+    "الخصائص المترابطة تُشترط معًا",
+    "والتعدّد الزائد للدوال يزيد الدقّة",
+    "Zod يتحقّق وقت التشغيل"
+   ],
+   "narration": "بعض الخصائص لا معنى لها إلا معًا، كخاصية تصف عنصرًا وأخرى تحمل نصّه البديل؛ فتُكتب الأنواع الشرطية بحيث تُشترط المجموعة كاملة أو تُمنع كاملة. وللدقّة الأكبر تُستخدم التحميلات الزائدة للدوال فتُعرَّف كل تركيبة تعريفًا مستقلًّا. وأما الخصائص التي تأتي من مصدر خارجي فتضاف إليها مرحلة تحقّق وقت التشغيل، لأن الأنواع وحدها لا تفحص ما يصل من الشبكة.",
+   "duration": 35.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-prop-combinations-and-unions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "useState مع TypeScript: الأساسيات",
+   "title_en": "useState with TypeScript: The Basics",
+   "title_px": 80,
+   "byline": "القسم التالي · useState مع TypeScript: الأساسيات",
+   "url": "/book/kinney/react-typescript/usestate-typescript-basics/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى useState مع TypeScript من الأساسيات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

@@ -1,107 +1,107 @@
 {
- "id": "kinney/tailwind--button-solutions",
- "book": "kinney",
- "title": "Secondary and Dangerous Buttons (الأزرار الثانوية والخطرة)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--button-solutions.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--button-solutions-p01",
-   "kicker": "الحل",
-   "kicker_en": "The solution",
-   "title": "أزرار بأدوار مختلفة",
-   "title_en": "Buttons with different roles",
-   "items": [
-    "زر ثانوي",
-    "وآخر خطر",
-    "وثالث شفاف",
-    "وكلها من قاعدة واحدة"
-   ],
-   "narration": "الصفحة تعرض حلولًا لأزرار بأدوار مختلفة: ثانوي وخطر وشفاف. والقيمة أنها مبنية من القاعدة نفسها، فتستطيع أن تقارن ما يختلف بينها: الخلفية والحدّ والنص، مع بقاء الحشو والاستدارة والحالات واحدة.",
-   "duration": 15.4,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--button-solutions",
+  "book": "kinney",
+  "title": "Secondary and Dangerous Buttons (الأزرار الثانوية والخطرة)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--button-solutions-p02",
-   "kicker": "الثانوي",
-   "kicker_en": "Secondary",
-   "title": "بيضاء بحدّ",
-   "title_en": "White with a border",
-   "items": [
-    "خلفية بيضاء",
-    "وحدّ خفيف",
-    "ونص داكن"
-   ],
-   "narration": "الزر الثانوي أبيض بحدّ خفيف ونص داكن: يقول إنه إجراء متاح لكنه ليس الإجراء الأساسي في الشاشة. والحدّ هو ما يجعله ظاهرًا، وبدونه يذوب في الخلفية ويظنّ المستخدم أنه نص لا زر.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--button-solutions-p03",
-   "kicker": "الحالات",
-   "kicker_en": "States",
-   "title": "ما يشترك بينها",
-   "title_en": "What they share",
-   "items": [
-    "حالة تركيز واضحة",
-    "وتحويم ونشط",
-    "وحشو واحد"
-   ],
-   "narration": "ما يشترك بين الحلول أهم مما يختلف: حالة تركيز واضحة، وتحويم ونشط، وحشو واحد. وهذا هو الدرس العملي: الأزرار تختلف في اللون والدور، وتتفق في المقاس والحالات، فمن يغيّر أحدهما في موضع يغيّره في الجميع.",
-   "duration": 17.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--button-solutions.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--button-solutions-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "قاعدة تُنسخ لا تُعاد",
-   "title_en": "A base you copy, not rebuild",
-   "items": [
-    "ابدأ من الحلّ",
-    "وغيّر اللون فقط",
-    "فتبقى الحالات صحيحة"
-   ],
-   "narration": "الأثر أنك تبدأ من حلّ جاهز وتغيّر اللون فقط، فتبقى الحالات صحيحة. وهذا أنفع من بناء زر من الصفر كل مرة، لأن ما يُنسى عادةً هو الحالات، وهي أول ما يشتكي منه المستخدم حين ينقر ولا يرى استجابة.",
-   "duration": 19.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--button-solutions-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أداة Class Variance Authority",
-   "title_en": "Class Variance Authority",
-   "title_px": 88,
-   "byline": "القسم التالي · أداة Class Variance Authority",
-   "url": "/book/kinney/tailwind/cva-tailwind/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى أداة Class Variance Authority.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--button-solutions-p01",
+      "kicker": "الحل",
+      "kicker_en": "The solution",
+      "title": "أزرار بأدوار مختلفة",
+      "title_en": "Buttons with different roles",
+      "items": [
+        "زر ثانوي",
+        "وآخر خطر",
+        "وثالث شفاف",
+        "وكلها من قاعدة واحدة"
+      ],
+      "narration": "الصفحة تعرض حلولًا لأزرار بأدوار مختلفة: ثانوي وخطر وشفاف. والقيمة أنها مبنية من القاعدة نفسها، فتستطيع أن تقارن ما يختلف بينها: الخلفية والحدّ والنص، مع بقاء الحشو والاستدارة والحالات واحدة.",
+      "duration": 15.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--button-solutions-p02",
+      "kicker": "الثانوي",
+      "kicker_en": "Secondary",
+      "title": "بيضاء بحدّ",
+      "title_en": "White with a border",
+      "items": [
+        "خلفية بيضاء",
+        "وحدّ خفيف",
+        "ونص داكن"
+      ],
+      "narration": "الزر الثانوي أبيض بحدّ خفيف ونص داكن: يقول إنه إجراء متاح لكنه ليس الإجراء الأساسي في الشاشة. والحدّ هو ما يجعله ظاهرًا، وبدونه يذوب في الخلفية ويظنّ المستخدم أنه نص لا زر.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--button-solutions-p03",
+      "kicker": "الحالات",
+      "kicker_en": "States",
+      "title": "ما يشترك بينها",
+      "title_en": "What they share",
+      "items": [
+        "حالة تركيز واضحة",
+        "وتحويم ونشط",
+        "وحشو واحد"
+      ],
+      "narration": "ما يشترك بين الحلول أهم مما يختلف: حالة تركيز واضحة، وتحويم ونشط، وحشو واحد. وهذا هو الدرس العملي: الأزرار تختلف في اللون والدور، وتتفق في المقاس والحالات، فمن يغيّر أحدهما في موضع يغيّره في الجميع.",
+      "duration": 17.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--button-solutions-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "قاعدة تُنسخ لا تُعاد",
+      "title_en": "A base you copy, not rebuild",
+      "items": [
+        "ابدأ من الحلّ",
+        "وغيّر اللون فقط",
+        "فتبقى الحالات صحيحة"
+      ],
+      "narration": "الأثر أنك تبدأ من حلّ جاهز وتغيّر اللون فقط، فتبقى الحالات صحيحة. وهذا أنفع من بناء زر من الصفر كل مرة، لأن ما يُنسى عادةً هو الحالات، وهي أول ما يشتكي منه المستخدم حين ينقر ولا يرى استجابة.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--button-solutions-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أداة Class Variance Authority",
+      "title_en": "Class Variance Authority",
+      "title_px": 88,
+      "byline": "القسم التالي · أداة Class Variance Authority",
+      "url": "/book/kinney/tailwind/cva-tailwind/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى أداة Class Variance Authority.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

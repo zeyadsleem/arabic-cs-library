@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--styling-form-state",
- "book": "kinney",
- "title": "Even More Form State Styling Improvements (المزيد من تحسينات تنسيق حالة النماذج)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--styling-form-state.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--styling-form-state-p01",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "تنسيق بحسب الحالة",
-   "title_en": "Style by state",
-   "items": [
-    "بلا منطق شرطي",
-    "بل بأصناف حالة",
-    "فيعرف العنصر حالته"
-   ],
-   "narration": "تستطيع أن تنسّق عناصر النماذج بحسب حالتها دون منطق شرطي في الشيفرة: الحقل غير الصالح، والمعطّل، والمركَّز. والعنصر نفسه يعرف حالته، فيكفي أن تصف الشكل الذي تريده لكل حالة.",
-   "duration": 14.9,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--styling-form-state",
+  "book": "kinney",
+  "title": "Even More Form State Styling Improvements (المزيد من تحسينات تنسيق حالة النماذج)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--styling-form-state-p02",
-   "kicker": "غير الصالح",
-   "kicker_en": "Invalid",
-   "title": "ما بعد التحقّق",
-   "title_en": "After validation",
-   "items": [
-    "حالة يعلنها المتصفح",
-    "فتُلوّن الحدّ",
-    "فيُنبَّه المستخدم"
-   ],
-   "narration": "حالة عدم الصلاحية يعلنها المتصفح بعد التحقّق، فتلوّن الحدّ أو النصّ. والمهم أنها تظهر بعد أن يحاول المستخدم لا قبل أن يكتب، لأن التلوين المبكر يجعل الحقل يبدو مخطئًا وهو فارغ، وهذا ما ينفّر من النموذج.",
-   "duration": 18.5,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--styling-form-state-p03",
-   "kicker": "المعطّل",
-   "kicker_en": "Disabled",
-   "title": "أخبر أنه لا يعمل",
-   "title_en": "Say it cannot be used",
-   "items": [
-    "مؤشّر مختلف",
-    "وخلفية باهتة",
-    "فلا يظنّ المستخدم أنه عطل"
-   ],
-   "narration": "الحالة المعطّلة تحتاج إشارتين: مؤشّر مختلف وخلفية باهتة، فيعرف المستخدم أن الحقل لا يعمل لا أنه معطوب. وهذا التفصيل يقلّل الأسئلة، لأن من ينقر حقلًا بلا استجابة يظنّ أن الصفحة تعطّلت.",
-   "duration": 15.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--styling-form-state.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--styling-form-state-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "حالات تُرى بلا شيفرة",
-   "title_en": "States you see, no script",
-   "items": [
-    "الشكل يتبع الحالة",
-    "بلا حالة محفوظة",
-    "فتقلّ التناقضات"
-   ],
-   "narration": "الأثر أن الشكل يتبع الحالة بلا حالة تحفظها في الشيفرة، فتقلّ التناقضات بين ما تقوله حالتك وما يظهر فعلًا. وهذا ما يجعل النموذج يعمل بلا منطق إضافي، ويبقى صحيحًا حين يتغيّر التحقّق من مكان آخر.",
-   "duration": 17.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--styling-form-state-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أدوات has-*",
-   "title_en": "has-*",
-   "title_px": 88,
-   "byline": "القسم التالي · أدوات has-*",
-   "url": "/book/kinney/tailwind/has-utility/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى أدوات has-*.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--styling-form-state-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "تنسيق بحسب الحالة",
+      "title_en": "Style by state",
+      "items": [
+        "بلا منطق شرطي",
+        "بل بأصناف حالة",
+        "فيعرف العنصر حالته"
+      ],
+      "narration": "تستطيع أن تنسّق عناصر النماذج بحسب حالتها دون منطق شرطي في الشيفرة: الحقل غير الصالح، والمعطّل، والمركَّز. والعنصر نفسه يعرف حالته، فيكفي أن تصف الشكل الذي تريده لكل حالة.",
+      "duration": 14.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--styling-form-state-p02",
+      "kicker": "غير الصالح",
+      "kicker_en": "Invalid",
+      "title": "ما بعد التحقّق",
+      "title_en": "After validation",
+      "items": [
+        "حالة يعلنها المتصفح",
+        "فتُلوّن الحدّ",
+        "فيُنبَّه المستخدم"
+      ],
+      "narration": "حالة عدم الصلاحية يعلنها المتصفح بعد التحقّق، فتلوّن الحدّ أو النصّ. والمهم أنها تظهر بعد أن يحاول المستخدم لا قبل أن يكتب، لأن التلوين المبكر يجعل الحقل يبدو مخطئًا وهو فارغ، وهذا ما ينفّر من النموذج.",
+      "duration": 18.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--styling-form-state-p03",
+      "kicker": "المعطّل",
+      "kicker_en": "Disabled",
+      "title": "أخبر أنه لا يعمل",
+      "title_en": "Say it cannot be used",
+      "items": [
+        "مؤشّر مختلف",
+        "وخلفية باهتة",
+        "فلا يظنّ المستخدم أنه عطل"
+      ],
+      "narration": "الحالة المعطّلة تحتاج إشارتين: مؤشّر مختلف وخلفية باهتة، فيعرف المستخدم أن الحقل لا يعمل لا أنه معطوب. وهذا التفصيل يقلّل الأسئلة، لأن من ينقر حقلًا بلا استجابة يظنّ أن الصفحة تعطّلت.",
+      "duration": 15.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--styling-form-state-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "حالات تُرى بلا شيفرة",
+      "title_en": "States you see, no script",
+      "items": [
+        "الشكل يتبع الحالة",
+        "بلا حالة محفوظة",
+        "فتقلّ التناقضات"
+      ],
+      "narration": "الأثر أن الشكل يتبع الحالة بلا حالة تحفظها في الشيفرة، فتقلّ التناقضات بين ما تقوله حالتك وما يظهر فعلًا. وهذا ما يجعل النموذج يعمل بلا منطق إضافي، ويبقى صحيحًا حين يتغيّر التحقّق من مكان آخر.",
+      "duration": 17.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--styling-form-state-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أدوات has-*",
+      "title_en": "has-*",
+      "title_px": 88,
+      "byline": "القسم التالي · أدوات has-*",
+      "url": "/book/kinney/tailwind/has-utility/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى أدوات has-*.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

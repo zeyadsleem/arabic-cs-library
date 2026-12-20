@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--building-an-image-card-hover-overlay",
- "book": "kinney",
- "title": "Building an Image Card with an Overlay (بناء بطاقة صورة مع طبقة تغطية)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--building-an-image-card-hover-overlay.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--building-an-image-card-hover-overlay-p01",
-   "kicker": "البنية",
-   "kicker_en": "The structure",
-   "title": "بطاقة وصورة",
-   "title_en": "A card and an image",
-   "items": [
-    "حاوية بحدود مستديرة",
-    "وصورة بداخلها",
-    "وظل خفيف"
-   ],
-   "narration": "نبدأ من بطاقة: حاوية بحدود مستديرة وظل خفيف، وصورة بداخلها. والتفصيل الذي يهمّ أن الصورة تُقصّ على استدارة الحاوية بدلًا من أن تبرز من زواياها، وهذا ما يجعل البطاقة تبدو قطعة واحدة لا صورة داخل إطار.",
-   "duration": 18.5,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--building-an-image-card-hover-overlay",
+  "book": "kinney",
+  "title": "Building an Image Card with an Overlay (بناء بطاقة صورة مع طبقة تغطية)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--building-an-image-card-hover-overlay-p02",
-   "kicker": "الطبقة",
-   "kicker_en": "The overlay",
-   "title": "طبقة تغطية",
-   "title_en": "An overlay",
-   "items": [
-    "طبقة فوق الصورة",
-    "مخفية في الأصل",
-    "وتظهر عند التحويم"
-   ],
-   "narration": "الطبقة عنصر فوق الصورة، مخفي في الأصل، يظهر عند التحويم. والمهم أن تكون الطبقة داخل البطاقة ومحدودة بها، وإلا ظهرت خارجها أو غطّت ما حولها، وهو أول ما يحدث حين تُنسّق الطبقة بموضع مطلق دون أب موقّع.",
-   "duration": 19.0,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--building-an-image-card-hover-overlay-p03",
-   "kicker": "الحركة",
-   "kicker_en": "Motion",
-   "title": "انتقال قصير",
-   "title_en": "A short transition",
-   "items": [
-    "مدة قصيرة",
-    "وتغيّر في الشفافية",
-    "فلا قفزة"
-   ],
-   "narration": "الحركة تفصيل صغير يفرق كثيرًا: مدة قصيرة وتغيّر في الشفافية بدلًا من الظهور المفاجئ. والانتقال الطويل يجعل البطاقة تبدو بطيئة، والمفاجئ بلا انتقال يجعلها تبدو مقطوعة، والقصير بينهما هو ما يبدو طبيعيًا.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--building-an-image-card-hover-overlay.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--building-an-image-card-hover-overlay-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "محتوى يُقرأ فوق الصورة",
-   "title_en": "Content readable over the image",
-   "items": [
-    "تباين كافٍ",
-    "ونص واضح",
-    "فلا يضيع فوق الصورة"
-   ],
-   "narration": "الأثر أن الطبقة تحمل معنى لا زخرفة: تباين كافٍ ليُقرأ النص فوق أي صورة، ومحتوى يقول شيئًا. والطبقة التي تُعتّم الصورة فقط تجعلها أغبش بلا فائدة، لأنها لم تضف معلومة ولم تحسّن قراءة.",
-   "duration": 16.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--building-an-image-card-hover-overlay-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "لون currentColor",
-   "title_en": "currentColor",
-   "title_px": 88,
-   "byline": "القسم التالي · لون currentColor",
-   "url": "/book/kinney/tailwind/current-color/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى لون currentColor.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--building-an-image-card-hover-overlay-p01",
+      "kicker": "البنية",
+      "kicker_en": "The structure",
+      "title": "بطاقة وصورة",
+      "title_en": "A card and an image",
+      "items": [
+        "حاوية بحدود مستديرة",
+        "وصورة بداخلها",
+        "وظل خفيف"
+      ],
+      "narration": "نبدأ من بطاقة: حاوية بحدود مستديرة وظل خفيف، وصورة بداخلها. والتفصيل الذي يهمّ أن الصورة تُقصّ على استدارة الحاوية بدلًا من أن تبرز من زواياها، وهذا ما يجعل البطاقة تبدو قطعة واحدة لا صورة داخل إطار.",
+      "duration": 18.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--building-an-image-card-hover-overlay-p02",
+      "kicker": "الطبقة",
+      "kicker_en": "The overlay",
+      "title": "طبقة تغطية",
+      "title_en": "An overlay",
+      "items": [
+        "طبقة فوق الصورة",
+        "مخفية في الأصل",
+        "وتظهر عند التحويم"
+      ],
+      "narration": "الطبقة عنصر فوق الصورة، مخفي في الأصل، يظهر عند التحويم. والمهم أن تكون الطبقة داخل البطاقة ومحدودة بها، وإلا ظهرت خارجها أو غطّت ما حولها، وهو أول ما يحدث حين تُنسّق الطبقة بموضع مطلق دون أب موقّع.",
+      "duration": 19.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--building-an-image-card-hover-overlay-p03",
+      "kicker": "الحركة",
+      "kicker_en": "Motion",
+      "title": "انتقال قصير",
+      "title_en": "A short transition",
+      "items": [
+        "مدة قصيرة",
+        "وتغيّر في الشفافية",
+        "فلا قفزة"
+      ],
+      "narration": "الحركة تفصيل صغير يفرق كثيرًا: مدة قصيرة وتغيّر في الشفافية بدلًا من الظهور المفاجئ. والانتقال الطويل يجعل البطاقة تبدو بطيئة، والمفاجئ بلا انتقال يجعلها تبدو مقطوعة، والقصير بينهما هو ما يبدو طبيعيًا.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--building-an-image-card-hover-overlay-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "محتوى يُقرأ فوق الصورة",
+      "title_en": "Content readable over the image",
+      "items": [
+        "تباين كافٍ",
+        "ونص واضح",
+        "فلا يضيع فوق الصورة"
+      ],
+      "narration": "الأثر أن الطبقة تحمل معنى لا زخرفة: تباين كافٍ ليُقرأ النص فوق أي صورة، ومحتوى يقول شيئًا. والطبقة التي تُعتّم الصورة فقط تجعلها أغبش بلا فائدة، لأنها لم تضف معلومة ولم تحسّن قراءة.",
+      "duration": 16.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--building-an-image-card-hover-overlay-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "لون currentColor",
+      "title_en": "currentColor",
+      "title_px": 88,
+      "byline": "القسم التالي · لون currentColor",
+      "url": "/book/kinney/tailwind/current-color/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى لون currentColor.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

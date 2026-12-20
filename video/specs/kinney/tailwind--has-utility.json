@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--has-utility",
- "book": "kinney",
- "title": "has-* (أدوات has-*)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--has-utility.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--has-utility-p01",
-   "kicker": "الأساس",
-   "kicker_en": "The basis",
-   "title": "أب ينسّق نفسه",
-   "title_en": "A parent that styles itself",
-   "items": [
-    "مبنية على فئة CSS",
-    "تسأل عن وجود ابن",
-    "فيستجيب الأب"
-   ],
-   "narration": "هذه الأدوات مبنية على فئة في CSS تسأل عن وجود عنصر داخل آخر، فتصير قواعدها على الأب نفسه لا على الابن. وهذا عكس ما اعتدنا عليه، إذ كان الأب يعرف حالته فقط، وصار يعرف ما بداخله.",
-   "duration": 18.5,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--has-utility",
+  "book": "kinney",
+  "title": "has-* (أدوات has-*)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--has-utility-p02",
-   "kicker": "المثال",
-   "kicker_en": "The example",
-   "title": "حقل فيه قيمة",
-   "title_en": "A field with a value",
-   "items": [
-    "حقل فارغ",
-    "وآخر فيه نصّ",
-    "فتختلف تسميتهما"
-   ],
-   "narration": "المثال الأوضح حقل إدخال: حين يكون فيه نصّ يتغيّر شكل تسميته أو موضعها، وحين يكون فارغًا يعود. وهذا سلوك كان يحتاج شيفرة تتابع الحقل، وصار قاعدة واحدة على الغلاف تتبع ما بداخله.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--has-utility-p03",
-   "kicker": "الحدّ",
-   "kicker_en": "The limit",
-   "title": "ما يكلّفه السؤال",
-   "title_en": "What the question costs",
-   "items": [
-    "السؤال يعمل عند التغيير",
-    "وقد يكلّف في قوائم طويلة",
-    "فاختبر قبل أن تعمّم"
-   ],
-   "narration": "الحدّ أن السؤال عن وجود ابن يعمل عند كل تغيير في الشجرة، وقد يكلّف في قوائم طويلة أو صفحات كثيرة العناصر. فاستخدمه في مواضع محدودة حيث يعطي وضوحًا، واختبر أثره قبل أن تعمّمه على كل غلاف.",
-   "duration": 18.5,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--has-utility.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--has-utility-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "حالة مشتقّة بلا شيفرة",
-   "title_en": "A derived state, no script",
-   "items": [
-    "الشكل يتبع المحتوى",
-    "بلا حالة في الشيفرة",
-    "فتقلّ الأخطاء"
-   ],
-   "narration": "الأثر أن الشكل يتبع المحتوى بلا حالة تحفظها في الشيفرة: لا راية تقول هل الحقل مملوء، لأن القاعدة تسأل الحقل نفسه. وهذا يقلّل الأخطاء التي تحدث حين تختلف الحالة المحفوظة عمّا هو معروض.",
-   "duration": 16.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--has-utility-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تحديات has-*",
-   "title_en": "has-* Challenges",
-   "title_px": 88,
-   "byline": "القسم التالي · تحديات has-*",
-   "url": "/book/kinney/tailwind/has-challenges/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى تحديات has-*.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--has-utility-p01",
+      "kicker": "الأساس",
+      "kicker_en": "The basis",
+      "title": "أب ينسّق نفسه",
+      "title_en": "A parent that styles itself",
+      "items": [
+        "مبنية على فئة CSS",
+        "تسأل عن وجود ابن",
+        "فيستجيب الأب"
+      ],
+      "narration": "هذه الأدوات مبنية على فئة في CSS تسأل عن وجود عنصر داخل آخر، فتصير قواعدها على الأب نفسه لا على الابن. وهذا عكس ما اعتدنا عليه، إذ كان الأب يعرف حالته فقط، وصار يعرف ما بداخله.",
+      "duration": 18.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--has-utility-p02",
+      "kicker": "المثال",
+      "kicker_en": "The example",
+      "title": "حقل فيه قيمة",
+      "title_en": "A field with a value",
+      "items": [
+        "حقل فارغ",
+        "وآخر فيه نصّ",
+        "فتختلف تسميتهما"
+      ],
+      "narration": "المثال الأوضح حقل إدخال: حين يكون فيه نصّ يتغيّر شكل تسميته أو موضعها، وحين يكون فارغًا يعود. وهذا سلوك كان يحتاج شيفرة تتابع الحقل، وصار قاعدة واحدة على الغلاف تتبع ما بداخله.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--has-utility-p03",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "ما يكلّفه السؤال",
+      "title_en": "What the question costs",
+      "items": [
+        "السؤال يعمل عند التغيير",
+        "وقد يكلّف في قوائم طويلة",
+        "فاختبر قبل أن تعمّم"
+      ],
+      "narration": "الحدّ أن السؤال عن وجود ابن يعمل عند كل تغيير في الشجرة، وقد يكلّف في قوائم طويلة أو صفحات كثيرة العناصر. فاستخدمه في مواضع محدودة حيث يعطي وضوحًا، واختبر أثره قبل أن تعمّمه على كل غلاف.",
+      "duration": 18.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--has-utility-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "حالة مشتقّة بلا شيفرة",
+      "title_en": "A derived state, no script",
+      "items": [
+        "الشكل يتبع المحتوى",
+        "بلا حالة في الشيفرة",
+        "فتقلّ الأخطاء"
+      ],
+      "narration": "الأثر أن الشكل يتبع المحتوى بلا حالة تحفظها في الشيفرة: لا راية تقول هل الحقل مملوء، لأن القاعدة تسأل الحقل نفسه. وهذا يقلّل الأخطاء التي تحدث حين تختلف الحالة المحفوظة عمّا هو معروض.",
+      "duration": 16.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--has-utility-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تحديات has-*",
+      "title_en": "has-* Challenges",
+      "title_px": 88,
+      "byline": "القسم التالي · تحديات has-*",
+      "url": "/book/kinney/tailwind/has-challenges/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى تحديات has-*.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

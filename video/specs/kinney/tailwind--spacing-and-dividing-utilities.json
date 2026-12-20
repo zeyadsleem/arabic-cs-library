@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--spacing-and-dividing-utilities",
- "book": "kinney",
- "title": "Spacing and Dividing Utilities (أدوات التباعد والفصل)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--spacing-and-dividing-utilities.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--spacing-and-dividing-utilities-p01",
-   "kicker": "الاختصار",
-   "kicker_en": "The shortcut",
-   "title": "مسافة بين الأبناء",
-   "title_en": "Space between children",
-   "items": [
-    "أداة واحدة",
-    "تضيف هوامش بين العناصر",
-    "بلا صنف على كل واحد"
-   ],
-   "narration": "أدوات المسافة بين العناصر تضيف هوامش بين الأبناء بلا أن تضع صنفًا على كل عنصر. وهي مجرّد اختصار لما كنت ستكتبه بيدك، لكنها تختصر ما يتكرّر فعلًا، وتُبقي المسافة قرارًا واحدًا في الأب لا عشرة قرارات في الأبناء.",
-   "duration": 19.5,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--spacing-and-dividing-utilities",
+  "book": "kinney",
+  "title": "Spacing and Dividing Utilities (أدوات التباعد والفصل)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--spacing-and-dividing-utilities-p02",
-   "kicker": "الفاصل",
-   "kicker_en": "Dividers",
-   "title": "خط بين لا حول",
-   "title_en": "A line between, not around",
-   "items": [
-    "حدّ بين العناصر",
-    "لا على الأطراف",
-    "فتُقرأ القائمة كقائمة"
-   ],
-   "narration": "أدوات الفاصل تضيف حدًّا بين العناصر لا حولها، فتبدو القائمة قائمة لا صندوقًا. والفرق مهم في القراءة: الحدّ على الأطراف يجعل كل عنصر صندوقًا مستقلًا، والحدّ بينها يجعلها مجموعة واحدة متصلة.",
-   "duration": 15.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--spacing-and-dividing-utilities-p03",
-   "kicker": "الحدّ",
-   "kicker_en": "The limit",
-   "title": "حين لا تصلح",
-   "title_en": "When they do not fit",
-   "items": [
-    "التفاف يكسرها",
-    "وإخفاء عنصر يترك أثرًا",
-    "فاستخدم فجوة الشبكة"
-   ],
-   "narration": "الحدّ أن هذه الأدوات تعمل على تدفّق واحد: حين تلتفت العناصر أو تُخفى إحداها، تظهر مسافة في موضع خاطئ أو فاصل بلا جار. وفي تلك الحالات استخدم فجوة الشبكة، لأنها تُحسب من التخطيط لا من الهوامش.",
-   "duration": 18.5,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--spacing-and-dividing-utilities.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--spacing-and-dividing-utilities-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "مسافة موصوفة مرة",
-   "title_en": "Spacing described once",
-   "items": [
-    "قرار في الأب",
-    "وكل الأبناء يتبعونه",
-    "فيتغيّر بتغيير واحد"
-   ],
-   "narration": "الأثر أن المسافة تُوصف مرة في الأب، فيتبعها كل الأبناء، وتتغيّر بتغيير واحد. وهذا هو الفرق بين قائمة تضيف فيها هوامش لكل عنصر وتنسى واحدًا فتظهر فجوة غريبة، وقائمة تُعرَّف مسافتها في موضع واحد.",
-   "duration": 17.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--spacing-and-dividing-utilities-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الحدود والأُطُر الخارجية والحلقات",
-   "title_en": "Borders, Outlines, and Rings",
-   "title_px": 88,
-   "byline": "القسم التالي · الحدود والأُطُر الخارجية والحلقات",
-   "url": "/book/kinney/tailwind/border-outline-ring/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى الحدود والأُطُر الخارجية والحلقات.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--spacing-and-dividing-utilities-p01",
+      "kicker": "الاختصار",
+      "kicker_en": "The shortcut",
+      "title": "مسافة بين الأبناء",
+      "title_en": "Space between children",
+      "items": [
+        "أداة واحدة",
+        "تضيف هوامش بين العناصر",
+        "بلا صنف على كل واحد"
+      ],
+      "narration": "أدوات المسافة بين العناصر تضيف هوامش بين الأبناء بلا أن تضع صنفًا على كل عنصر. وهي مجرّد اختصار لما كنت ستكتبه بيدك، لكنها تختصر ما يتكرّر فعلًا، وتُبقي المسافة قرارًا واحدًا في الأب لا عشرة قرارات في الأبناء.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--spacing-and-dividing-utilities-p02",
+      "kicker": "الفاصل",
+      "kicker_en": "Dividers",
+      "title": "خط بين لا حول",
+      "title_en": "A line between, not around",
+      "items": [
+        "حدّ بين العناصر",
+        "لا على الأطراف",
+        "فتُقرأ القائمة كقائمة"
+      ],
+      "narration": "أدوات الفاصل تضيف حدًّا بين العناصر لا حولها، فتبدو القائمة قائمة لا صندوقًا. والفرق مهم في القراءة: الحدّ على الأطراف يجعل كل عنصر صندوقًا مستقلًا، والحدّ بينها يجعلها مجموعة واحدة متصلة.",
+      "duration": 15.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--spacing-and-dividing-utilities-p03",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "حين لا تصلح",
+      "title_en": "When they do not fit",
+      "items": [
+        "التفاف يكسرها",
+        "وإخفاء عنصر يترك أثرًا",
+        "فاستخدم فجوة الشبكة"
+      ],
+      "narration": "الحدّ أن هذه الأدوات تعمل على تدفّق واحد: حين تلتفت العناصر أو تُخفى إحداها، تظهر مسافة في موضع خاطئ أو فاصل بلا جار. وفي تلك الحالات استخدم فجوة الشبكة، لأنها تُحسب من التخطيط لا من الهوامش.",
+      "duration": 18.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--spacing-and-dividing-utilities-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "مسافة موصوفة مرة",
+      "title_en": "Spacing described once",
+      "items": [
+        "قرار في الأب",
+        "وكل الأبناء يتبعونه",
+        "فيتغيّر بتغيير واحد"
+      ],
+      "narration": "الأثر أن المسافة تُوصف مرة في الأب، فيتبعها كل الأبناء، وتتغيّر بتغيير واحد. وهذا هو الفرق بين قائمة تضيف فيها هوامش لكل عنصر وتنسى واحدًا فتظهر فجوة غريبة، وقائمة تُعرَّف مسافتها في موضع واحد.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--spacing-and-dividing-utilities-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحدود والأُطُر الخارجية والحلقات",
+      "title_en": "Borders, Outlines, and Rings",
+      "title_px": 88,
+      "byline": "القسم التالي · الحدود والأُطُر الخارجية والحلقات",
+      "url": "/book/kinney/tailwind/border-outline-ring/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى الحدود والأُطُر الخارجية والحلقات.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

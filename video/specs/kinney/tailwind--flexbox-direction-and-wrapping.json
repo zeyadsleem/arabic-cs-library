@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--flexbox-direction-and-wrapping",
- "book": "kinney",
- "title": "Direction and Wrapping (الاتجاه والالتفاف)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--flexbox-direction-and-wrapping.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--flexbox-direction-and-wrapping-p01",
-   "kicker": "البداية",
-   "kicker_en": "The start",
-   "title": "حاوية مرنة",
-   "title_en": "A flex container",
-   "items": [
-    "أعلن الحاوية مرنة",
-    "فتصير العناصر صفًّا",
-    "بلا حسابات"
-   ],
-   "narration": "تبدأ بالحاوية: تُعلن أنها مرنة، فتصطف العناصر في صفّ افتراضيًا بلا حسابات. وهذا هو الفرق الأساسي عن الطفو أو العرض الثابت، إذ تتولّى الحاوية توزيع المساحة بين أبنائها.",
-   "duration": 14.4,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--flexbox-direction-and-wrapping",
+  "book": "kinney",
+  "title": "Direction and Wrapping (الاتجاه والالتفاف)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--flexbox-direction-and-wrapping-p02",
-   "kicker": "الاتجاه",
-   "kicker_en": "Direction",
-   "title": "صف أو عمود",
-   "title_en": "Row or column",
-   "items": [
-    "صف هو الأصل",
-    "والعمود بديل",
-    "ولكل منهما اتجاه معكوس"
-   ],
-   "narration": "الاتجاه صفّ أو عمود، ولكل منهما نسخة معكوسة. والعمود يفيد حين تريد ترتيبًا رأسيًا داخل حاوية، والمعكوس يفيد حين يتغيّر الترتيب المرئي دون أن تغيّر ترتيب العناصر في الشيفرة، وهذا فرق مهم لقارئ الشاشة.",
-   "duration": 17.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--flexbox-direction-and-wrapping-p03",
-   "kicker": "الالتفاف",
-   "kicker_en": "Wrapping",
-   "title": "ماذا يحدث حين تضيق",
-   "title_en": "What happens when it gets tight",
-   "items": [
-    "بلا التفاف يضغط",
-    "ومعه ينزل",
-    "فاختر بحسب المحتوى"
-   ],
-   "narration": "الالتفاف يحدّد ما يحدث حين تضيق المساحة: بلا التفاف تضغط العناصر أو تفيض، ومعه تنزل إلى سطر جديد. والاختيار بحسب المحتوى، فالصفوف التي تحمل أزرارًا تريد الالتفاف، والتي تحمل أعمدة متساوية لا تريده.",
-   "duration": 16.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--flexbox-direction-and-wrapping.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--flexbox-direction-and-wrapping-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "تخطيط يشرح نفسه",
-   "title_en": "A layout that reads itself",
-   "items": [
-    "الاتجاه والالتفاف ظاهران",
-    "فيفهم غيرك النية",
-    "بلا فتح ملف أنماط"
-   ],
-   "narration": "الأثر أن التخطيط يشرح نفسه: الاتجاه والالتفاف مكتوبان في الحاوية، فيفهم من يقرأ الشيفرة النيّة بلا ملف أنماط آخر. وهذا ما يجعل التعديل آمنًا، لأن من يغيّر الترتيب يرى أثره في الموضع نفسه.",
-   "duration": 16.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--flexbox-direction-and-wrapping-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "المحاذاة",
-   "title_en": "Alignment",
-   "title_px": 88,
-   "byline": "القسم التالي · المحاذاة",
-   "url": "/book/kinney/tailwind/flexbox-alignment/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى المحاذاة.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--flexbox-direction-and-wrapping-p01",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "حاوية مرنة",
+      "title_en": "A flex container",
+      "items": [
+        "أعلن الحاوية مرنة",
+        "فتصير العناصر صفًّا",
+        "بلا حسابات"
+      ],
+      "narration": "تبدأ بالحاوية: تُعلن أنها مرنة، فتصطف العناصر في صفّ افتراضيًا بلا حسابات. وهذا هو الفرق الأساسي عن الطفو أو العرض الثابت، إذ تتولّى الحاوية توزيع المساحة بين أبنائها.",
+      "duration": 14.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--flexbox-direction-and-wrapping-p02",
+      "kicker": "الاتجاه",
+      "kicker_en": "Direction",
+      "title": "صف أو عمود",
+      "title_en": "Row or column",
+      "items": [
+        "صف هو الأصل",
+        "والعمود بديل",
+        "ولكل منهما اتجاه معكوس"
+      ],
+      "narration": "الاتجاه صفّ أو عمود، ولكل منهما نسخة معكوسة. والعمود يفيد حين تريد ترتيبًا رأسيًا داخل حاوية، والمعكوس يفيد حين يتغيّر الترتيب المرئي دون أن تغيّر ترتيب العناصر في الشيفرة، وهذا فرق مهم لقارئ الشاشة.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--flexbox-direction-and-wrapping-p03",
+      "kicker": "الالتفاف",
+      "kicker_en": "Wrapping",
+      "title": "ماذا يحدث حين تضيق",
+      "title_en": "What happens when it gets tight",
+      "items": [
+        "بلا التفاف يضغط",
+        "ومعه ينزل",
+        "فاختر بحسب المحتوى"
+      ],
+      "narration": "الالتفاف يحدّد ما يحدث حين تضيق المساحة: بلا التفاف تضغط العناصر أو تفيض، ومعه تنزل إلى سطر جديد. والاختيار بحسب المحتوى، فالصفوف التي تحمل أزرارًا تريد الالتفاف، والتي تحمل أعمدة متساوية لا تريده.",
+      "duration": 16.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--flexbox-direction-and-wrapping-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "تخطيط يشرح نفسه",
+      "title_en": "A layout that reads itself",
+      "items": [
+        "الاتجاه والالتفاف ظاهران",
+        "فيفهم غيرك النية",
+        "بلا فتح ملف أنماط"
+      ],
+      "narration": "الأثر أن التخطيط يشرح نفسه: الاتجاه والالتفاف مكتوبان في الحاوية، فيفهم من يقرأ الشيفرة النيّة بلا ملف أنماط آخر. وهذا ما يجعل التعديل آمنًا، لأن من يغيّر الترتيب يرى أثره في الموضع نفسه.",
+      "duration": 16.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--flexbox-direction-and-wrapping-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المحاذاة",
+      "title_en": "Alignment",
+      "title_px": 88,
+      "byline": "القسم التالي · المحاذاة",
+      "url": "/book/kinney/tailwind/flexbox-alignment/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى المحاذاة.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

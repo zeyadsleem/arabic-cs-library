@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--lint-and-types-as-guardrails",
+  "book": "kinney",
+  "title": "Lint and Types as Guardrails (الـ lint والأنواع كحواجز)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Lint and Types as Guardrails",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--lint-and-types-as-guardrails.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lint-and-types-as-guardrails-p01",
+      "kicker": "المسلّم",
+      "kicker_en": "The baseline",
+      "title": "الإعداد الموصى به والوضع الصارم",
+      "title_en": "The recommended setup and strict mode",
+      "items": [
+        "شغّلهما وستغلق أبوابًا كاملة",
+        "لا وقت لتبريرهما",
+        "فأنت تؤمن بهما أصلًا"
+      ],
+      "narration": "إعداد الـ lint الموصى به جيد، والوضع الصارم في الأنواع جيد. وإن لم تفعل شيئًا آخر فشغّل كليهما وستكون قد أغلقت الباب أمام فئات كاملة من أخطاء الوكيل. ولن أضيع وقتًا في تبرير أي منهما، فإن كنت هنا فأنت تؤمن بهما أصلًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lint-and-types-as-guardrails-p02",
+      "kicker": "ما بعد الافتراضي",
+      "kicker_en": "Beyond the defaults",
+      "title": "القواعد التي تكتبها أنت",
+      "title_en": "The rules you write yourself",
+      "items": [
+        "لأن لقاعدتك أنماط فشل خاصة",
+        "ولأن الوكيل يكرّر الخطأ",
+        "حتى تصرخ فيه قاعدة"
+      ],
+      "narration": "ما أريد الحديث عنه هو القواعد التي تتجاوز الافتراضات: تلك التي تكتبها لأن لقاعدة شيفرتك أنماط فشل خاصة بها، ولأن الوكيل يظل يرتكب الخطأ نفسه حتى تصرخ فيه قاعدة lint. فالافتراضي يحمي من الأخطاء العامة، والقاعدة المخصّصة تحمي من أخطائك المتكرّرة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lint-and-types-as-guardrails-p03",
+      "kicker": "العقلية",
+      "kicker_en": "The mindset",
+      "title": "كل قاعدة من الصباح مرشّحة",
+      "title_en": "Every rule from this morning is a candidate",
+      "items": [
+        "الانتظار المهلّي محظور",
+        "ومحدّد CSS غير مستحسن",
+        "والدخول اليدوي في اختبار محظور"
+      ],
+      "narration": "كل قاعدة من صباح اليوم مرشحة لأن تكون قاعدة lint، وهذا هو الإطار: الانتظار المهلّي محظور فافحصه بـlint، والمحدّد بغير الدلالي غير مستحسن فافحصه، والدخول اليدوي في ملف اختبار غير إعدادي محظور فافحصه. والقائمة تطول بقدر ما تكرّر عليك الوكيل الخطأ نفسه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lint-and-types-as-guardrails-p04",
+      "kicker": "الجانب الخادم",
+      "kicker_en": "The server side",
+      "title": "قواعد تحرس الهوية",
+      "title_en": "Rules that guard identity",
+      "items": [
+        "قراءة الهوية من جسم الطلب",
+        "والتقاط الخطأ وإعادة نجاح",
+        "كلاهما قاعدة لا مراجعة"
+      ],
+      "narration": "وليس الأمر في الاختبارات وحدها: قراءة معرّف المستخدم من جسم الطلب بدلًا من السياق الموثَّق محظورة، ومعالج يلتقط الخطأ ويعيد نجاحًا محظور، وكلتاهما تُفحص بقاعدة لا بمراجعة بشرية تتذكّرها أحيانًا. وبهذا تصير الحواجز معرفة مؤسسية مكتوبة بدل نصيحة في رأس أحدهم.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--lint-and-types-as-guardrails-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر",
+      "title_en": "Lab",
+      "title_px": 66,
+      "byline": "القسم التالي · مختبر",
+      "url": "/book/kinney/self-testing-ai-agents/lab-wire-the-static-layer-into-shelf/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم يأتي المختبر الذي يربط هذه القواعد والأعلام بـ Shelf.",
+      "reveal_at": "auto"
+    }
+  ]
+}

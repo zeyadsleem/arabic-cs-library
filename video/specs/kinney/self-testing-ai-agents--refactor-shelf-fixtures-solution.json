@@ -1,0 +1,116 @@
+{
+  "id": "kinney/self-testing-ai-agents--refactor-shelf-fixtures-solution",
+  "book": "kinney",
+  "title": "Solution (الحل)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Refactor Shelf Fixtures: Solution",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--refactor-shelf-fixtures-solution.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p01",
+      "kicker": "الإيداع 1",
+      "kicker_en": "Commit 1",
+      "title": "الأسماء تصف ما توفّره",
+      "title_en": "Names that describe what is provided",
+      "items": [
+        "تعدّ مستخدمًا",
+        "توفّر القارئ المزروع",
+        "اثنتان تكذبان على القارئ"
+      ],
+      "narration": "أولًا الأسماء. واحدة تصف ما تفعله التجهيزة، وأخرى تصف ما توفّره. وكانت تجهيزتان تسمّيان نفسيهما رفًّا فارغًا ورفًّا بكتب، وكلتاهما تستدعي إعادة الزرع الذي يضع الكتابين على الرف دائمًا، فلا واحدة منهما توفّر رفًّا فارغًا. فادمجهما في تجهيزة واحدة، وحدّث تفكيكات معاملات المواصفة لتطابق ذلك. ثم شغّل المواصفة: ما زالت تنجح، فأودِع.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p02",
+      "kicker": "الإيداع 2",
+      "kicker_en": "Commit 2",
+      "title": "نصف التفكيك بعد الاستخدام",
+      "title_en": "The teardown half",
+      "items": [
+        "كل تجهيزة تغيّر الحالة لها تفكيك",
+        "ومسبوق دائمًا بـawait",
+        "وصفر استثناءات"
+      ],
+      "narration": "لاحظ استدعاء إعادة الزرع الجديد بعد أن يسلّمك الاختبار الطلب: هذا هو نصف التفكيك. لم تكن الحالة الابتدائية تحتويه، وكان الاختبار ينجح بدونه لأن الاختبار التالي كان يستدعيه أيضًا، وأداة الزرع عديمة الأثر عند التكرار. لكن لحظة أن تضيف اختبارًا لا يستدعيه يصبح التسريب مرئيًّا. والقاعدة: كل تجهيزة تغيّر الحالة لها نصف تفكيك مسبوق بـawait، صفر استثناءات. وإن وُجد بلا await ظنّ Playwright أن التجهيزة انتهت فتسابق إعداد الاختبار التالي.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p03",
+      "kicker": "الإيداع 3",
+      "kicker_en": "Commit 3",
+      "title": "أنزل رتبة الأدوات المساعدة",
+      "title_en": "Demote the helpers",
+      "items": [
+        "تجهيزة تنتقل وتتحقق ليست تجهيزة",
+        "والثانية صارت دالة عادية",
+        "والتفكيك يعود إلى المستدعي"
+      ],
+      "narration": "كانت إحدى التجهيزات كذبة: تقول ها هي صفحة موثَّقة، والحال أن التهيئة الافتراضية الموثَّقة موجودة بالفعل، وكانت تنتقل وتتحقق من المسار، وهذا ليس تجهيزة بل سطرا شيفرة. فاحذفها وضع الانتقال في المواصفة. والأخرى كانت تجهيزة حقيقية لكنها استُخدمت في اختبار واحد وتصارع الحالة الموثَّقة الافتراضية، فنزلت إلى دالة مساعدة عادية تترك التفكيك للمستدعي، لأن التجهيزات وحدها تستطيع أن تملك التفكيك داخل دورة حياة Playwright.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p04",
+      "kicker": "الإيداع 4",
+      "kicker_en": "Commit 4",
+      "title": "تعليق يسمّي النطاق وسببه",
+      "title_en": "A comment that names the scope",
+      "items": [
+        "كل تجهيزة وتعليق من سطر",
+        "ولا واحدة على مستوى العامل",
+        "فالتبرير يفضح القرار"
+      ],
+      "narration": "قاعدة الدرس أن كل تجهيزة لها تعليق من سطر واحد يسمّي اختيار النطاق وسببه. ولا واحدة من التجهيزتين على مستوى العامل، وهذا هو الجواب الصادق: لا واحدة منهما تحمل بيانات قراءة مكلفة تستحق نطاقًا مشتركًا. والإغراء بجعل تجهيزة الزرع على مستوى العامل حقيقي، لأنها ستكون أسرع، لكن كل اختبار في العامل سيرث عندئذٍ أي حالة خلّفها الاختبار السابق، وهذا بالضبط الخطأ الذي يمنعه الدرس. وكتابة التبرير في تعليق تجعل القرار مرئيًّا للشخص التالي.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p05",
+      "kicker": "الملف النهائي",
+      "kicker_en": "The final file",
+      "title": "خمس تجهيزات صارت اثنتين",
+      "title_en": "Five fixtures become two",
+      "items": [
+        "والملف أقصر",
+        "والقصد أوضح",
+        "والتفكيكات مسبوقة بـawait"
+      ],
+      "narration": "الملف بعد إعادة الهيكلة: خمس تجهيزات صارت تجهيزتين وأداة مساعدة واحدة. والملف أقصر، والقصد أوضح، والتفكيكات مسبوقة بـawait، واختيارات النطاق موثَّقة. وإن كانت نسختك مشابهة في الشكل ومختلفة في التفاصيل فأسماء تجهيزات مختلفة وقرارات مختلفة حول أي أداة تُنزَل رتبتها، فذلك صحيح تمامًا: لا توجد إعادة هيكلة واحدة صحيحة، بل مجموعة مبادئ يحترمها ملفك أو لا يحترمها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--refactor-shelf-fixtures-solution-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر: تحصين اختبار تقييم الكتاب المتذبذب",
+      "title_en": "Lab: Harden the Flaky Rate-Book Test",
+      "title_px": 62,
+      "byline": "القسم التالي · مختبر: تحصين اختبار تقييم الكتاب المتذبذب",
+      "url": "/book/kinney/self-testing-ai-agents/lab-harden-the-flaky-rate-book-test/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن صارت التجهيزات نظيفة، يأتي المختبر الذي يحصّن اختبارًا متذبذبًا على هذه الأرضية.",
+      "reveal_at": "auto"
+    }
+  ]
+}

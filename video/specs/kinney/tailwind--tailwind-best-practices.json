@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--tailwind-best-practices",
- "book": "kinney",
- "title": "Best Practices (أفضل الممارسات)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--tailwind-best-practices.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--tailwind-best-practices-p01",
-   "kicker": "الأساس",
-   "kicker_en": "The basis",
-   "title": "CSS حديث أولًا",
-   "title_en": "Modern CSS first",
-   "items": [
-    "طبقات تسلسل",
-    "وألوان حديثة",
-    "وميزات جديدة"
-   ],
-   "narration": "من الإصدار الرابع تتبنّى المكتبة CSS الحديث بالكامل: طبقات التسلسل، وألوان بفضاء حديث، وميزات لم تكن متاحة قبل سنوات. وهذا يغيّر الممارسة، لأن كثيرًا من الحلول القديمة صارت غير ضرورية أو ضارّة.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--tailwind-best-practices",
+  "book": "kinney",
+  "title": "Best Practices (أفضل الممارسات)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--tailwind-best-practices-p02",
-   "kicker": "الطبقات",
-   "kicker_en": "Layers",
-   "title": "اعتمد على الترتيب",
-   "title_en": "Lean on the order",
-   "items": [
-    "طبقة للأساس",
-    "وطبقة للمكوّنات",
-    "وطبقة للأدوات"
-   ],
-   "narration": "الممارسة الأولى أن تعتمد على مكدّس الطبقات: الأساس ثم المكوّنات ثم الأدوات. وبهذا يصير ترتيب الأولوية مكتوبًا في الطبقات لا في اختيارات متكرّرة، وتقلّ الحاجة إلى تعليمات تتجاوز بعضها بعضًا.",
-   "duration": 15.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--tailwind-best-practices-p03",
-   "kicker": "الكتابة",
-   "kicker_en": "Writing",
-   "title": "أصناف تُقرأ",
-   "title_en": "Classes that read",
-   "items": [
-    "جمّع ما يخصّ شيئًا واحدًا",
-    "ورتّب بحسب الشكل",
-    "واترك التعليقات للسبب"
-   ],
-   "narration": "الممارسة الثانية أن تُقرأ الأصناف: ما يخصّ شيئًا واحدًا في موضع واحد، وترتيبها بحسب الشكل لا بحسب الترتيب الذي أضفتها به. والتعليق يشرح السبب لا الشكل، لأن الشكل مكتوب في الأصناف أصلًا.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--tailwind-best-practices.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--tailwind-best-practices-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "قليل من الشيفرة المخصّصة",
-   "title_en": "Little custom CSS",
-   "items": [
-    "استخدم ما تقدّمه المكتبة",
-    "وأضف عند الحاجة",
-    "فلا ملف أنماط موازٍ"
-   ],
-   "narration": "الأثر أن الشيفرة المخصّصة تصير قليلة: تستخدم ما تقدّمه المكتبة، وتضيف حين لا يوجد ما يصلح. وهذا ما يمنع أن ينشأ ملف أنماط موازٍ يعيد بناء ما هو موجود، ويصير هو ما يُصان ويُنسى معه الأصل.",
-   "duration": 18.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--tailwind-best-practices-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "الأنماط المضادة",
-   "title_en": "Anti-Patterns",
-   "title_px": 88,
-   "byline": "القسم التالي · الأنماط المضادة",
-   "url": "/book/kinney/tailwind/tailwind-anti-patterns/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى الأنماط المضادة.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--tailwind-best-practices-p01",
+      "kicker": "الأساس",
+      "kicker_en": "The basis",
+      "title": "CSS حديث أولًا",
+      "title_en": "Modern CSS first",
+      "items": [
+        "طبقات تسلسل",
+        "وألوان حديثة",
+        "وميزات جديدة"
+      ],
+      "narration": "من الإصدار الرابع تتبنّى المكتبة CSS الحديث بالكامل: طبقات التسلسل، وألوان بفضاء حديث، وميزات لم تكن متاحة قبل سنوات. وهذا يغيّر الممارسة، لأن كثيرًا من الحلول القديمة صارت غير ضرورية أو ضارّة.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--tailwind-best-practices-p02",
+      "kicker": "الطبقات",
+      "kicker_en": "Layers",
+      "title": "اعتمد على الترتيب",
+      "title_en": "Lean on the order",
+      "items": [
+        "طبقة للأساس",
+        "وطبقة للمكوّنات",
+        "وطبقة للأدوات"
+      ],
+      "narration": "الممارسة الأولى أن تعتمد على مكدّس الطبقات: الأساس ثم المكوّنات ثم الأدوات. وبهذا يصير ترتيب الأولوية مكتوبًا في الطبقات لا في اختيارات متكرّرة، وتقلّ الحاجة إلى تعليمات تتجاوز بعضها بعضًا.",
+      "duration": 15.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--tailwind-best-practices-p03",
+      "kicker": "الكتابة",
+      "kicker_en": "Writing",
+      "title": "أصناف تُقرأ",
+      "title_en": "Classes that read",
+      "items": [
+        "جمّع ما يخصّ شيئًا واحدًا",
+        "ورتّب بحسب الشكل",
+        "واترك التعليقات للسبب"
+      ],
+      "narration": "الممارسة الثانية أن تُقرأ الأصناف: ما يخصّ شيئًا واحدًا في موضع واحد، وترتيبها بحسب الشكل لا بحسب الترتيب الذي أضفتها به. والتعليق يشرح السبب لا الشكل، لأن الشكل مكتوب في الأصناف أصلًا.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--tailwind-best-practices-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "قليل من الشيفرة المخصّصة",
+      "title_en": "Little custom CSS",
+      "items": [
+        "استخدم ما تقدّمه المكتبة",
+        "وأضف عند الحاجة",
+        "فلا ملف أنماط موازٍ"
+      ],
+      "narration": "الأثر أن الشيفرة المخصّصة تصير قليلة: تستخدم ما تقدّمه المكتبة، وتضيف حين لا يوجد ما يصلح. وهذا ما يمنع أن ينشأ ملف أنماط موازٍ يعيد بناء ما هو موجود، ويصير هو ما يُصان ويُنسى معه الأصل.",
+      "duration": 18.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--tailwind-best-practices-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الأنماط المضادة",
+      "title_en": "Anti-Patterns",
+      "title_px": 88,
+      "byline": "القسم التالي · الأنماط المضادة",
+      "url": "/book/kinney/tailwind/tailwind-anti-patterns/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى الأنماط المضادة.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

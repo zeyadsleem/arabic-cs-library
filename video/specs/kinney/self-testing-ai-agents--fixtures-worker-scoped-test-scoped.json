@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--fixtures-worker-scoped-test-scoped",
+  "book": "kinney",
+  "title": "Fixtures: Worker-Scoped, Test-Scoped, and the Trap Between Them (التجهيزات: على مستوى العامل، وعلى مستوى الاختبار، والفخّ بينهما)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Fixtures: Worker-Scoped and Test-Scoped",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--fixtures-worker-scoped-test-scoped.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--fixtures-worker-scoped-test-scoped-p01",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "title": "كل اختبار يستخدمها أصلًا",
+      "title_en": "Every test already uses them",
+      "items": [
+        "الصفحة والسياق والمتصفح تجهيزات",
+        "والتوسيع يضيف تجهيزاتك",
+        "ونداء الاستخدام هو الفاصل"
+      ],
+      "narration": "أول توسيع تكتبه يبدو كالسحر: اختبارات كثيرة تنطوي في توقيع نظيف بلا إعداد متكرر. والحقيقة أن كل اختبار متصفح كتبته يستخدم التجهيزات أصلًا، فالصفحة والسياق والمتصفح والطلب ليست متغيّرات عامة يمنحك إياها الإطار، بل تجهيزات يفحصها الإطار ويشغّلها بترتيب تبعياتها ثم يسلّمك نتائجها. والتوسيع طريقتك لإضافة تجهيزاتك إلى ذلك النظام.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--fixtures-worker-scoped-test-scoped-p02",
+      "kicker": "التفكيك",
+      "kicker_en": "Teardown",
+      "title": "ما بعد الاستخدام هو الفكرة",
+      "title_en": "What follows use is the point",
+      "items": [
+        "ما قبل الاستخدام إعداد",
+        "وما بعده تفكيك",
+        "والنقص يتسرّب إلى الاختبار التالي"
+      ],
+      "narration": "هنا يخطئ الوكلاء بانتظام: يرون الإعداد ويتركون التفكيك، فتنتهي الحالة إلى الاختبار التالي. ونداء الاستخدام هو الفاصل بين الاثنين، فما قبله يعمل قبل الاختبار وما بعده يعمل بعده. والعراض الناتج يبدو كتذبذب، والسبب تفكيك ناقص، والإصلاح كلمة انتظار في سطر لم يكن موجودًا. والأسوأ تفكيك موجود وغير منتظَر، فيتسابق مع إعداد الاختبار التالي ولا يظهر فساده إلا تحت الحمل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--fixtures-worker-scoped-test-scoped-p03",
+      "kicker": "التركيب",
+      "kicker_en": "Composition",
+      "title": "تجهيزة تعتمد على أخرى",
+      "title_en": "A fixture built on a fixture",
+      "items": [
+        "الاعتماد هو الميزة",
+        "فيصعد المستدعي مستوى",
+        "بلا تسجيل دخول متكرر"
+      ],
+      "narration": "تستطيع تجهيزة أن تعتمد على تجهيزة أخرى، وهذا كل شيء، وهو أنفع ما في المنظومة. فحين يطلب اختبار تجهيزة الطلب الموثَّق، يحصل على عميل طلبات يحمل أصلًا كوكي جلسة القارئ، دون أن يسجّل الدخول من جديد ودون أن يقرأ ملف حالة التخزين بنفسه. وهذه هي اللحظة التي يترسّخ فيها النموذج الذهني: تجهيزاتك وتجهيزات الإطار لها الشكل نفسه، فتبني فوقها وتستبدلها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--fixtures-worker-scoped-test-scoped-p04",
+      "kicker": "التجاوز",
+      "kicker_en": "Overriding",
+      "title": "تجهيزة تغلّف المدمجة",
+      "title_en": "A fixture that wraps the built-in",
+      "items": [
+        "الصفحة تجهيزة قابلة للتجاوز",
+        "فتغلّف المدمج وتزيد عليه",
+        "وكل مواصفة تستفيد مجانًا"
+      ],
+      "narration": "الصفحة والسياق والمتصفح تجهيزات معرّفة في الأساس، فتستطيع تجاوزها بالتوسيع، وحينها يصير كل ما كان صحيحًا في تجهيزاتك صحيحًا في تجهيزات الإطار. والنسخة المكتملة من المشروع تفعل ذلك: تجهيزة باسم الصفحة تعتمد على الصفحة المدمجة وتغلّفها، فتمرّر أخطاء وحدة التحكّم والطلبات الفاشلة إلى المخرج، فتظهر في المبلّغ والتقرير وملف التشخيص. وكل مواصفة تستورد الاختبار من ذلك الملف تحصل على ذلك مجانًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--fixtures-worker-scoped-test-scoped-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أين تساعد التجهيزات فعلًا",
+      "title_en": "Where Fixtures Actually Help",
+      "title_px": 80,
+      "byline": "القسم التالي · أين تساعد التجهيزات فعلًا",
+      "url": "/book/kinney/self-testing-ai-agents/where-fixtures-actually-help/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن عرفت شكل التجهيزة وتفكيكها، يأتي السؤال العملي: أين تستحق أن تُكتب؟",
+      "reveal_at": "auto"
+    }
+  ]
+}

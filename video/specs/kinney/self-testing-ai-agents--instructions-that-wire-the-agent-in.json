@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--instructions-that-wire-the-agent-in",
+  "book": "kinney",
+  "title": "Writing Good Instructions (كتابة تعليمات جيدة)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Writing Good Instructions",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--instructions-that-wire-the-agent-in.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--instructions-that-wire-the-agent-in-p01",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "ما لا يستطيع الوكيل فعله لا يُكتب",
+      "title_en": "If the agent cannot act on it, it does not belong",
+      "items": [
+        "«اكتب شيفرة نظيفة» بلا معيار",
+        "و«أفضل الممارسات» بلا مرجع",
+        "والتفضيلات انطباعات لا تُفحص"
+      ],
+      "narration": "ملف التعليمات هو أول ما يقرأه الوكيل قبل أن يفعل شيئًا، ومعظم ما يُكتب فيه لا يستطيع أن يفعله. فـ«اكتب شيفرة نظيفة» لا يعطي معيارًا، و«اتّبع أفضل الممارسات» لا يسمّي ممارسة، و«كن موجزًا» تفضيل جمالي. وهذه ليست خطأً بقدر ما هي غير قابلة للتنفيذ: لا يعرف الوكيل هل اتّبعها، ولا تعرف أنت. والقاعدة التي تختصر الدرس: أي شيء لا يستطيع الوكيل التصرّف فيه آليًا لا مكان له في الملف.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--instructions-that-wire-the-agent-in-p02",
+      "kicker": "البديل",
+      "kicker_en": "The alternative",
+      "title": "أمر ومسار وواجهة",
+      "title_en": "A command, a path, an API",
+      "items": [
+        "أمر يُشغَّل قبل إعلان الانتهاء",
+        "ومسار ملف يُفتح عند الفشل",
+        "وقاعدة تسمّي ما يُمنع بعينه"
+      ],
+      "narration": "القاعدة نفسها تولّد ما ينفع: اكتب ما يستطيع الوكيل أن يفعله في الثلاثين ثانية التالية. شغّل الاختبارات قبل أن تعلن الانتهاء، واقرأ ملف التتبّع قبل أن تخمّن إصلاحًا، ولا تستخدم انتظارًا زمنيًّا ثابتًا في اختبار متصفح. والقاسم المشترك أن كل سطر يسمّي أمرًا أو مسارًا أو واجهة برمجية، فيمتثل الوكيل أو لا يمتثل، وتعرف أيّهما من الفرق في الشيفرة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--instructions-that-wire-the-agent-in-p03",
+      "kicker": "المرتكز",
+      "kicker_en": "The anchor",
+      "title": "ما معنى النجاح هنا",
+      "title_en": "What success means here",
+      "items": [
+        "تعريف واحد للنجاح",
+        "بالأوامر الدقيقة ورموز الخروج",
+        "فيصير قابلًا للفحص"
+      ],
+      "narration": "إن كنت ستضع شيئًا واحدًا في ملف التعليمات فليكن تعريف النجاح: أن تنتهي أوامر الفحص كلها بالرمز صفر، وأن تُسمّى هذه الأوامر بأسمائها. هذا المقطع وحده يلتقط من مخرجات الوكيل أكثر مما تلتقطه صفحة من التوجيهات العامة، لأنه آلي وقابل للفحص ويُغلق الحلقة. وكل قسم يضيفه الملف بعد ذلك يأخذ الشكل نفسه: أمر، أو مسار، أو واجهة، أو تعديل محرَّم بعينه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--instructions-that-wire-the-agent-in-p04",
+      "kicker": "الحدود",
+      "kicker_en": "The limits",
+      "title": "الأذونات لا النثر",
+      "title_en": "Permissions, not prose",
+      "items": [
+        "الأسرار والملفات المحظورة",
+        "تُوضع في نموذج الوصول",
+        "لا في طلب مؤدّب"
+      ],
+      "narration": "ثم تأتي الأذونات، وهي النقطة التي يتوقف عندها «من فضلك لا تلمس هذا» عن كونه طلبًا ليصير حدًّا. إن كان الملف محظورًا حقًّا، فاجعله محظورًا في نموذج وصول الوكيل، لتفشل قراءته قبل أن تصير فرقًا. واستخدمها للحدود الثابتة: أسرار لا تُقرأ، وملفات إعداد للقراءة فقط، ومخرجات مولّدة لا يُعاد كتابتها. والفارق الدقيق أن قواعد الأدوات لا تمنع عملية طرفية من قراءة الملف، فالأحكام الصارمة تحتاج عزلًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--instructions-that-wire-the-agent-in-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحل",
+      "title_en": "Solution",
+      "title_px": 88,
+      "byline": "القسم التالي · الحل",
+      "url": "/book/kinney/self-testing-ai-agents/rewrite-the-bad-claude-md-solution/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "لترى القاعدة مطبَّقة على ملف سيّئ، اقرأ حلّ مختبر إعادة كتابة ملف التعليمات.",
+      "reveal_at": "auto"
+    }
+  ]
+}

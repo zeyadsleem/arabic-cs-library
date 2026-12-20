@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf",
+  "book": "kinney",
+  "title": "Lab (مختبر)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Lab: Build a Failure Dossier for Shelf",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf-p01",
+      "kicker": "المختبر",
+      "kicker_en": "The lab",
+      "title": "أضف البنية واكسر اختبارًا",
+      "title_en": "Add the structure, break a test",
+      "items": [
+        "لماذا كل قطعة موجودة",
+        "ثم اكسر اختبارًا",
+        "وراقب الحلقة تُغلَق"
+      ],
+      "narration": "هذا مختبر قصير: أضف بنية ملفّ الفشل إلى Shelf من جديد، وافهم لماذا كل قطعة موجودة، ثم اكسر اختبارًا وراقب الحلقة تُغلَق. فالفهم قبل الإضافة هو نصف الفائدة، والكسر العمدي هو الذي يثبت أن الحلقة تعمل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf-p02",
+      "kicker": "المخرجات",
+      "kicker_en": "The outputs",
+      "title": "أربعة ملفات تحت التقرير",
+      "title_en": "Four files under the report",
+      "items": [
+        "الآثار وتقرير HTML",
+        "وتقرير JSON",
+        "وملخّص ماركداون"
+      ],
+      "narration": "حين تُوصَّل البنية يكتب Shelf الآثار تحت مجلّد نتائج الاختبار، وتقرير HTML في مجلّد آخر، وتقرير JSON، والملخّص بصيغة ماركداون إلى ملفّ مستقل. وأبسط طريقة مضبوطة لإجبار فشل على مجموعة الاختبارات الدنيا هي تغيير تحقّق واحد في مواصفة الدخان، ثم تشغيل الاختبارات ومشاهدة المواصفة تحمرّ، ثم تشغيل أمر ملفّ الفشل وقراءة الماركداون المولّد، ثم الرجوع وإعادة التشغيل حتى يخضرّ.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf-p03",
+      "kicker": "التهيئة",
+      "kicker_en": "The config",
+      "title": "ثلاثة مُبلِّغات بأدوار مختلفة",
+      "title_en": "Three reporters, three jobs",
+      "items": [
+        "JSON يحمل الثقل",
+        "HTML ينظر إليه البشر",
+        "والقائمة تتدفّق إلى الطرفية"
+      ],
+      "narration": "في تهيئة Playwright مُبلِّغ JSON هو الحامل للثقل، فسكربت ملفّ الفشل يقرأه. ومُبلِّغ HTML هو ما ينظر إليه البشر. ومُبلِّغ list هو ما يتدفّق إلى الطرفية أثناء تشغيل المجموعة. ولكل واحد دور لا يقوم به الآخر، ولهذا تجتمع الثلاثة في تهيئة واحدة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf-p04",
+      "kicker": "السؤال",
+      "kicker_en": "The question",
+      "title": "لماذا الاحتفاظ عند الفشل فقط",
+      "title_en": "Why retain on failure",
+      "items": [
+        "الاحتفاظ الدائم يملأ القرص",
+        "مئات الميغابايتات لتشغيلات خضراء",
+        "فالاحتفاظ عند الفشل أرخص"
+      ],
+      "narration": "سؤال يستحق التوقّف: لماذا الاحتفاظ عند الفشل بدلًا من الاحتفاظ الدائم؟ لأن الدائم يحتفظ بالتتبّعات ولقطات الشاشة والفيديوهات لكل اختبار، ناجحًا كان أو فاشلًا، وعلى مجموعة من ثمانية وثلاثين اختبارًا يضيف ذلك مئات الميغابايتات من الآثار لتشغيلات لا تحتاجها. أما الاحتفاظ عند الفشل فيُبقي الحلقة رخيصة حين تكون خضراء، وكريمة حين تكون حمراء.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--lab-build-a-failure-dossier-for-shelf-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحل",
+      "title_en": "Solution",
+      "title_px": 66,
+      "byline": "القسم التالي · الحل",
+      "url": "/book/kinney/self-testing-ai-agents/build-a-failure-dossier-for-shelf-solution/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في الصفحة التالية الحل كاملًا، بملفّاته الأربعة وإعداداته.",
+      "reveal_at": "auto"
+    }
+  ]
+}

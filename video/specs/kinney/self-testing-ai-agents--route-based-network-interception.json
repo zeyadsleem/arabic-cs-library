@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--route-based-network-interception",
+  "book": "kinney",
+  "title": "Route-Based Network Interception (اعتراض الشبكة القائم على المسارات)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Route-Based Network Interception",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--route-based-network-interception.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--route-based-network-interception-p01",
+      "kicker": "المكان",
+      "kicker_en": "Where it fits",
+      "title": "حين لا تحتاج تسجيلًا كاملًا",
+      "title_en": "When a full recording is too much",
+      "items": [
+        "نقطة نهاية واحدة",
+        "أو حجب الصور",
+        "أو استجابة 500 من الخادم"
+      ],
+      "narration": "غطّت دروس HAR نهج سجّل كل شيء وأعِد تشغيله إلى الأبد، وهي الأداة الصحيحة عندما تحاكي سطح API واسعًا بعشرات نقاط النهاية. لكنك لا تحتاج دائمًا إلى تسجيل كامل: تحتاج أحيانًا إلى محاكاة نقطة نهاية واحدة، أو حجب الصور، أو محاكاة استجابة خطأ من الخادم، أو إزالة ترويسة قبل أن تصل إلى تطبيقك. هنا يأتي دور الاعتراض القائم على المسارات ويستحق مكانه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--route-based-network-interception-p02",
+      "kicker": "الأساسيات",
+      "kicker_en": "The basics",
+      "title": "نمط URL ومعالج",
+      "title_en": "A URL pattern and a handler",
+      "items": [
+        "كل طلب مطابق يمر عبر المعالج",
+        "استجابة جاهزة بدل الخادم",
+        "الاختبار حتمي وسريع"
+      ],
+      "narration": "يأخذ اعتراض المسار نمط عنوان ودالة معالج، وكل طلب يطابق النمط يمر عبر معالجك بدلًا من الشبكة الحقيقية. فأي طلب إلى عنوان ينتهي بالمسار المطلوب يحصل على استجابتك الجاهزة بدلًا من الوصول إلى الخادم. والنتيجة أن الاختبار يصير حتميًّا وسريعًا، ويمكنك قراءة المحاكاة مباشرة في ملف الاختبار بدل أن تبحث عنها في تسجيل طويل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--route-based-network-interception-p03",
+      "kicker": "النطاق",
+      "kicker_en": "The scope",
+      "title": "صفحة أم سياق؟",
+      "title_en": "Page or context?",
+      "items": [
+        "route على الصفحة لسيناريو واحد",
+        "route على السياق لكل الصفحات",
+        "والفرق يغيّر ما تخفيه"
+      ],
+      "narration": "يمكنك أيضًا حصر الاعتراض في سياق المتصفّح كاملًا، وهو ينطبق على كل صفحة في السياق بما في ذلك النوافذ المنبثقة. والفرق مهم: اعتراض الصفحة يعترض فقط الطلبات الصادرة من تلك الصفحة تحديدًا، واعتراض السياق يعترض الطلبات من كل صفحة يفتحها. في معظم السيناريوهات اعتراض الصفحة هو ما تريده، واعتراض السياق لمن يحتاج حجب شيء على المستوى العام كالتحليلات ونصوص الأطراف الثالثة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--route-based-network-interception-p04",
+      "kicker": "القاعدة",
+      "kicker_en": "The rule",
+      "title": "اختر الأضيق الذي يكفي",
+      "title_en": "Choose the narrowest that works",
+      "items": [
+        "السياق عندما لا تملك كائن الصفحة",
+        "الصفحة عندما يتخفّى النطاق الواسع",
+        "فالنطاق الواسع بنية محيطة"
+      ],
+      "narration": "القاعدة السريعة أن تستخدم اعتراض الصفحة عندما تنتمي المحاكاة إلى صفحة واحدة وسيناريو واحد، واعتراض السياق عندما تكون المحاكاة جزءًا من بيئة الاختبار كله. واستخدم السياق كلما لم تكن تملك كائن الصفحة الهدف بعد، فأول طلب من نافذة منبثقة يحدث قبل أن تحصل على مقبضها. وفضّل الصفحة عندما يجعل النطاق الأوسع المحاكاة خفية جدًا، فالمحاكاة على مستوى السياق بنية اختبار محيطة، وهي جيدة حين تكون حقيقية وسيئة حين تغيّر صفحات لا تخصّها بهدوء.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--route-based-network-interception-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "محاكاة واجهات المتصفح البرمجية",
+      "title_en": "Mocking Browser APIs",
+      "title_px": 66,
+      "byline": "القسم التالي · محاكاة واجهات المتصفح البرمجية",
+      "url": "/book/kinney/self-testing-ai-agents/mocking-browser-apis/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد الشبكة يأتي ما لا يمرّ بها أصلًا: واجهات المتصفّح نفسه، وكيف تُحاكى في الاختبار.",
+      "reveal_at": "auto"
+    }
+  ]
+}

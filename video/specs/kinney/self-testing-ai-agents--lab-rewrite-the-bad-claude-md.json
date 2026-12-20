@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--lab-rewrite-the-bad-claude-md",
+  "book": "kinney",
+  "title": "Lab (Optional) [مختبر (اختياري)]",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Lab: Rewrite the Bad CLAUDE.md",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--lab-rewrite-the-bad-claude-md.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-rewrite-the-bad-claude-md-p01",
+      "kicker": "المهمة",
+      "kicker_en": "The task",
+      "title": "أحكِم الملف أو احذف",
+      "title_en": "Tighten it or delete it",
+      "items": [
+        "كل قاعدة قابلة للتنفيذ",
+        "والحذف الجسور مسموح",
+        "وتحت ستين سطرًا"
+      ],
+      "narration": "المختبر يضعك أمام ملف تعليمات مقبول لكنه غامض في مواضع. مهمتك أن تحكمه حتى تصير كل قاعدة فيه شيئًا يستطيع الوكيل التصرّف فيه آليًا. يُسمح لك بالحذف بجرأة، بل يُشجَّع لك أن تحذف أكثر مما تبقي، وأن تُبقي الملف تحت ستين سطرًا. فإن تجاوز الستين فأنت على الأرجح تكتب تعليمات لنفسك لا للوكيل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-rewrite-the-bad-claude-md-p02",
+      "kicker": "المحتوى",
+      "kicker_en": "The content",
+      "title": "خمس قواعد لا أقل",
+      "title_en": "Five rules at the least",
+      "items": [
+        "أوامر النجاح بأسمائها الحقيقية",
+        "وقاعدة للاختبار ومحدّدات المتصفح",
+        "وصوت المنتج وما يُمنع"
+      ],
+      "narration": "الملف الجديد يحتاج قسمًا يسمّي الأوامر الدقيقة التي تُشغَّل قبل إعلان الانتهاء، وأسماءها تؤخذ من ملف الحزم لا تُختلق. ويحتاج قاعدة عن كتابة الاختبارات، وقاعدة عن اختيار محدّدات المتصفح، وقاعدة تُبقي نصوص الواجهة بصوت المنتج فتُخرج ملاحظات الدورة وتعليل الاختبارات إلى الوثائق. وقاعدة أخيرة عن شيء يجب ألّا يفعله الوكيل في هذه الشيفرة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-rewrite-the-bad-claude-md-p03",
+      "kicker": "القبول",
+      "kicker_en": "Acceptance",
+      "title": "كل بند يُفحص وحده",
+      "title_en": "Each item checks itself",
+      "items": [
+        "عدّ الأسطر بحدّ الستين",
+        "والبحث عن الكلمات الغامضة",
+        "وكل مسار مذكور يُحلّ"
+      ],
+      "narration": "معايير القبول كلها قابلة للفحص باستقلال: عدّ الأسطر، ووجود ثلاثة أوامر صدفية على الأقل، ووجود كل أمر منها فعلًا في ملف الحزم. والملف لا يحتوي كلمة «نظيف» ولا «أفضل الممارسات» ولا «جيد»، وكل مسار يذكره يُحلّ على القرص، وفيه قاعدة تسمّي واجهة برمجية محدّدة في المتصفح. ولا تنتقل حتى تُعلَّم كلها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-rewrite-the-bad-claude-md-p04",
+      "kicker": "الفحص",
+      "kicker_en": "The check",
+      "title": "ضربة واحدة ثم جولة",
+      "title_en": "One shot, then a round",
+      "items": [
+        "مقطع واحد يشغّل كل الفحوص",
+        "ويطبع القاعدة الفاشلة",
+        "ثم جرّب الوكيل بمهمة"
+      ],
+      "narration": "بعد كل تعديل شغّل المقطع الجامع الذي يفحص كل ما سبق دفعة واحدة: يخرج بالرمز صفر حين ينجح الملف، ويطبع القاعدة الفاشلة بعينها حين لا ينجح. وحين يطبع النجاح يكون النصف الآلي قد انتهى، ويبقى السؤال الحقيقي: هل يغيّر الملف سلوك الوكيل فعلًا؟ جرّبه بمهمة صغيرة، ولاحظ هل قرأ الملف واستخرج قاعدة الانتهاء قبل أن يلمس الشيفرة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--lab-rewrite-the-bad-claude-md-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحل",
+      "title_en": "Solution",
+      "title_px": 88,
+      "byline": "القسم التالي · الحل",
+      "url": "/book/kinney/self-testing-ai-agents/rewrite-the-bad-claude-md-solution/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن تنتهي، قارن ملفك بالحلّ في القسم التالي.",
+      "reveal_at": "auto"
+    }
+  ]
+}

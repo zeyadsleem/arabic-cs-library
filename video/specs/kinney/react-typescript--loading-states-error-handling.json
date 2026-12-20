@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--loading-states-error-handling",
+ "book": "kinney",
+ "title": "Loading States and Error Handling (حالات التحميل ومعالجة الأخطاء)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--loading-states-error-handling.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-loading-states-error-handling-p01",
+   "kicker": "الأعلام المنطقية",
+   "kicker_en": "Boolean flags",
+   "title": "ثلاثة أعلام وحالات مستحيلة",
+   "title_en": "Three flags, impossible states",
+   "items": [
+    "تحميل وخطأ وبيانات منفصلة",
+    "فتُكتب حالات لا وجود لها",
+    "وما يمكن تمثيله سيحدث"
+   ],
+   "narration": "الطريقة التي يبدأ بها كثير من المطوّرين هي ثلاثة أعلام منفصلة: واحد للتحميل وواحد للخطأ وواحد للبيانات. المشكلة أن هذه الأعلام تستطيع تمثيل حالات مستحيلة، كأن يكون الطلب في التحميل وفي الوقت نفسه هناك خطأ، وما يمكن تمثيله سيحدث في يوم من الأيام.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-loading-states-error-handling-p02",
+   "kicker": "الاتحاد المُميَّز",
+   "kicker_en": "The tagged union",
+   "title": "حالة واحدة تحمل شكلها",
+   "title_en": "One state, one shape",
+   "items": [
+    "حالة واحدة بأربعة أشكال",
+    "وكل شكل يحمل حقوله",
+    "فلا تُقرأ البيانات قبل النجاح"
+   ],
+   "narration": "البديل اتحاد مُميَّز: حالة واحدة لها أربعة أشكال، لكل شكل وسمه وحقوله وحدها. فيصير من المستحيل أن تكون الحالة في التحميل وفيها خطأ، ولا يسمح لك TypeScript بقراءة البيانات قبل أن تتحقّق من أن الحالة نجاح. وهذا النوع يمكن تعميمه ليُعاد استعماله في كل طلب في التطبيق.",
+   "duration": 29.4,
+   "reveal_at": "auto",
+   "code": "type State =\n  | { kind: \"loading\" }\n  | { kind: \"success\"; data: Todo[] }\n  | { kind: \"error\"; message: string }",
+   "code_caption": "شكل الحالة الواحدة بأشكالها"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-loading-states-error-handling-p03",
+   "kicker": "تجربة المستخدم",
+   "kicker_en": "The user experience",
+   "title": "هيكل عظمي ورسالة مفهومة",
+   "title_en": "A skeleton and a clear message",
+   "items": [
+    "شاشة هيكلية أثناء الانتظار",
+    "ورسالة خطأ يقولها المستخدم",
+    "وزرّ إعادة محاولة"
+   ],
+   "narration": "الحالة الجيدة لا تُقاس بأنواعها وحدها: أثناء الانتظار تُعرض شاشة هيكلية تعطي إحساسًا بالسرعة قبل أن تصل البيانات، وعند الفشل تُعرض رسالة يفهمها المستخدم ويستطيع التصرّف بناءً عليها، مع إعادة محاولة. وأما الأخطاء التي تقع أثناء التصيير فتلتقطها حدود الأخطاء، وهي طبقة أخرى غير حالات الطلب.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-loading-states-error-handling-p04",
+   "kicker": "حدود النمط",
+   "kicker_en": "Where it stops",
+   "title": "بيانات قديمة وعمليات متعدّدة",
+   "title_en": "Stale data, many requests",
+   "items": [
+    "البيانات القديمة تبقى معروضة",
+    "وعدّة طلبات تحتاج دمجًا",
+    "وكل انتقال حالة يجب أن يُعالج"
+   ],
+   "narration": "للنمط حدود يجب الاعتراف بها: البيانات القديمة قد تبقى معروضة أثناء تحديث جديد، فتحتاج قرارًا واعيًا هل تُبقيها أم تُفرغ الشاشة، وعدّة طلبات متزامنة تحتاج دمجًا في حالة واحدة لا حالات متفرّقة، وكل انتقال بين شكلين يجب أن يكون معالجًا. وإغفال انتقال واحد يُنتج شاشة تنتظر إلى الأبد.",
+   "duration": 30.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-loading-states-error-handling-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إرسال البيانات",
+   "title_en": "Sending Data",
+   "title_px": 88,
+   "byline": "القسم التالي · إرسال البيانات",
+   "url": "/book/kinney/react-typescript/creating-todos-post-typescript/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى إنشاء المهام بطلب POST.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

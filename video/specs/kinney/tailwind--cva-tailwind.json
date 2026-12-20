@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--cva-tailwind",
- "book": "kinney",
- "title": "Class Variance Authority (أداة Class Variance Authority)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--cva-tailwind.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--cva-tailwind-p01",
-   "kicker": "الأداة",
-   "kicker_en": "The tool",
-   "title": "تعريف بديل واحد",
-   "title_en": "One variant definition",
-   "items": [
-    "أداة محايدة تجاه الأطر",
-    "لأنماط المكوّن",
-    "بأصناف المكتبة"
-   ],
-   "narration": "هذه الأداة محايدة تجاه الأطر، وتُستخدم لإنشاء بدائل المكوّن بأصناف المكتبة. والفكرة أن تصف البدائل مرة واحدة في تعريف، فيصير المكوّن نفسه قصيرًا، ويبقى وصف مظهره في موضع واحد.",
-   "duration": 14.9,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--cva-tailwind",
+  "book": "kinney",
+  "title": "Class Variance Authority (أداة Class Variance Authority)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--cva-tailwind-p02",
-   "kicker": "الشكل",
-   "kicker_en": "The shape",
-   "title": "أساس ثم بدائل",
-   "title_en": "A base, then variants",
-   "items": [
-    "أنماط أساسية",
-    "وأنماط لكل بديل",
-    "وقيمة افتراضية"
-   ],
-   "narration": "الشكل طبقتان: أنماط أساسية تُطبَّق دائمًا، وأنماط لكل بديل تُضاف عند اختياره، مع قيمة افتراضية. وبهذا لا تكرّر الأساس في كل بديل، وهو التكرار الذي يجعل تغيير الحشو عملية تبحث فيها في عشرة مواضع.",
-   "duration": 17.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--cva-tailwind-p03",
-   "kicker": "الأنواع",
-   "kicker_en": "Types",
-   "title": "مفاتيح معروفة",
-   "title_en": "Known keys",
-   "items": [
-    "المفاتيح تصير أنواعًا",
-    "فلا اسم بديل مخترع",
-    "والمحرّر يقترح"
-   ],
-   "narration": "المكسب النوعي أن مفاتيح تعريفك تصير أنواعًا، فلا يمرّر أحد بديلًا غير موجود، ويقترح المحرّر المتاح. وبهذا يظهر الخطأ في موضع الكتابة، بدلًا من أن يظهر كمكوّن بلا شكل في الصفحة بلا سبب واضح.",
-   "duration": 17.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--cva-tailwind.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--cva-tailwind-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "مكوّن قصير وتعريف واضح",
-   "title_en": "A short component, a clear definition",
-   "items": [
-    "الأصناف في التعريف",
-    "والمنطق في المكوّن",
-    "فتُقرأ الشيفرة بسرعة"
-   ],
-   "narration": "الأثر أن المكوّن يصير قصيرًا: الأصناف في تعريفها والمنطق في مكانه. ومن يفتح الملف يفهم بسرعة أي البدائل موجودة وما تفعله، بدلًا من أن يتتبّع شروطًا متداخلة داخل جسم المكوّن ليعرف أي صنف يُطبَّق.",
-   "duration": 17.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--cva-tailwind-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "حلول تحديات أدوات has-*",
-   "title_en": "Solutions for `has-*` Challenges",
-   "title_px": 88,
-   "byline": "القسم التالي · حلول تحديات أدوات has-*",
-   "url": "/book/kinney/tailwind/has-solutions/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى حلول تحديات أدوات has-*.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--cva-tailwind-p01",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "تعريف بديل واحد",
+      "title_en": "One variant definition",
+      "items": [
+        "أداة محايدة تجاه الأطر",
+        "لأنماط المكوّن",
+        "بأصناف المكتبة"
+      ],
+      "narration": "هذه الأداة محايدة تجاه الأطر، وتُستخدم لإنشاء بدائل المكوّن بأصناف المكتبة. والفكرة أن تصف البدائل مرة واحدة في تعريف، فيصير المكوّن نفسه قصيرًا، ويبقى وصف مظهره في موضع واحد.",
+      "duration": 14.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--cva-tailwind-p02",
+      "kicker": "الشكل",
+      "kicker_en": "The shape",
+      "title": "أساس ثم بدائل",
+      "title_en": "A base, then variants",
+      "items": [
+        "أنماط أساسية",
+        "وأنماط لكل بديل",
+        "وقيمة افتراضية"
+      ],
+      "narration": "الشكل طبقتان: أنماط أساسية تُطبَّق دائمًا، وأنماط لكل بديل تُضاف عند اختياره، مع قيمة افتراضية. وبهذا لا تكرّر الأساس في كل بديل، وهو التكرار الذي يجعل تغيير الحشو عملية تبحث فيها في عشرة مواضع.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--cva-tailwind-p03",
+      "kicker": "الأنواع",
+      "kicker_en": "Types",
+      "title": "مفاتيح معروفة",
+      "title_en": "Known keys",
+      "items": [
+        "المفاتيح تصير أنواعًا",
+        "فلا اسم بديل مخترع",
+        "والمحرّر يقترح"
+      ],
+      "narration": "المكسب النوعي أن مفاتيح تعريفك تصير أنواعًا، فلا يمرّر أحد بديلًا غير موجود، ويقترح المحرّر المتاح. وبهذا يظهر الخطأ في موضع الكتابة، بدلًا من أن يظهر كمكوّن بلا شكل في الصفحة بلا سبب واضح.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--cva-tailwind-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "مكوّن قصير وتعريف واضح",
+      "title_en": "A short component, a clear definition",
+      "items": [
+        "الأصناف في التعريف",
+        "والمنطق في المكوّن",
+        "فتُقرأ الشيفرة بسرعة"
+      ],
+      "narration": "الأثر أن المكوّن يصير قصيرًا: الأصناف في تعريفها والمنطق في مكانه. ومن يفتح الملف يفهم بسرعة أي البدائل موجودة وما تفعله، بدلًا من أن يتتبّع شروطًا متداخلة داخل جسم المكوّن ليعرف أي صنف يُطبَّق.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--cva-tailwind-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "حلول تحديات أدوات has-*",
+      "title_en": "Solutions for `has-*` Challenges",
+      "title_px": 88,
+      "byline": "القسم التالي · حلول تحديات أدوات has-*",
+      "url": "/book/kinney/tailwind/has-solutions/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى حلول تحديات أدوات has-*.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

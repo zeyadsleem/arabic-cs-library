@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--forwardref-memo-and-displayname",
+ "book": "kinney",
+ "title": "forwardRef, memo, and displayName (forwardRef و memo و displayName)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--forwardref-memo-and-displayname.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-forwardref-memo-and-displayname-p01",
+   "kicker": "ثلاث أدوات",
+   "kicker_en": "Three tools",
+   "title": "سرعة ومراجع وأسماء",
+   "title_en": "Speed, refs, names",
+   "items": [
+    "forwardRef يمرّر المرجع",
+    "memo يمنع إعادة التصيير",
+    "displayName يسمّي المكوّن"
+   ],
+   "narration": "هذه الأدوات الثلاث تُستخدم لبناء مكوّنات سريعة وقابلة لإعادة الاستخدام: واحدة تمرّر المرجع إلى عنصر داخلي، وواحدة تمنع إعادة التصيير حين لا تتغيّر الخصائص، وواحدة تعطي المكوّن اسمًا يظهر في أدوات التطوير. وكل واحدة مفيدة وحدها، والتعقيد يبدأ حين تُركَّب معًا.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-forwardref-memo-and-displayname-p02",
+   "kicker": "ما ينكسر",
+   "kicker_en": "What breaks",
+   "title": "اسم مفقود وأنواع ملتفّة",
+   "title_en": "A lost name, wrapped types",
+   "items": [
+    "أدوات التطوير تعرض Anonymous",
+    "والمعاملات العامة تتلخبط",
+    "والإكمال التلقائي يضعف"
+   ],
+   "narration": "حين تُركَّب الأدوات بلا تفكير تظهر أربع مشكلات: اسم العرض يضيع فتعرض أدوات التطوير اسمًا مجهولًا أو سلسلة من الأغلفة، والمعاملات العامة تتلخبط في الترتيب، والنوع النهائي يصير فوضى من تواقيع الدوال الملفوفة، والإكمال التلقائي يضعف لأن الأنواع أعقد مما ينبغي.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-forwardref-memo-and-displayname-p03",
+   "kicker": "المرجع",
+   "kicker_en": "The ref",
+   "title": "معاملان بالترتيب",
+   "title_en": "Two type parameters",
+   "items": [
+    "الأول نوع العنصر المشار إليه",
+    "والثاني نوع الخصائص",
+    "ComponentPropsWithoutRef أنظف"
+   ],
+   "narration": "مع تمرير المرجع يجب أن تكون صريحًا في نوعه: المعامل العام الأول يخبر TypeScript بنوع العنصر الذي يشير إليه المرجع، والثاني يعرّف خصائص المكوّن. والأفضل أن تُشتق الخصائص من نوع العنصر نفسه وتُستبعد منها خاصية المرجع، لأن تمرير المرجع يتولّاها.",
+   "duration": 25.0,
+   "reveal_at": "auto",
+   "code": "forwardRef<HTMLInputElement, InputProps>(\n  (props, ref) => <input ref={ref} {...props} />\n)",
+   "code_caption": "معاملان: نوع العنصر ثم نوع الخصائص"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-forwardref-memo-and-displayname-p04",
+   "kicker": "الاسم",
+   "kicker_en": "The name",
+   "title": "سمّه ليظهر",
+   "title_en": "Name it so it shows",
+   "items": [
+    "displayName يظهر في أدوات التطوير",
+    "ويُكتب بعد اللفّ لا قبله",
+    "فيسهل تتبّع المكوّن"
+   ],
+   "narration": "أما الاسم فيُضبط بعد اللفّ لا قبله، لأن اللفّ هو ما يخفي الاسم الأصلي. وبهذا تظهر في أدوات التطوير أسماء مفهومة بدل سلسلة من الأغلفة، وهو ما يفرق بين تصحيح سريع وساعة من البحث عن أي مكوّن أعاد التصيير.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-forwardref-memo-and-displayname-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "محاكاة خصائص DOM",
+   "title_en": "Mirroring DOM Props",
+   "title_px": 88,
+   "byline": "القسم التالي · محاكاة خصائص DOM",
+   "url": "/book/kinney/react-typescript/mirror-dom-props/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى محاكاة خصائص DOM.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

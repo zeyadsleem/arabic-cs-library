@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--lab-locator-challenges",
+  "book": "kinney",
+  "title": "Lab (مختبر)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Lab: Locator Challenges",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--lab-locator-challenges.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-locator-challenges-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "التدرّج في العضلات لا في الذاكرة",
+      "title_en": "The hierarchy in your fingers",
+      "items": [
+        "تعرف الترتيب لكن لا تستعمله",
+        "وصفحة ملعب بأحد عشر قسمًا",
+        "وكل قسم يمرّن جزءًا منه"
+      ],
+      "narration": "تدرّج محدّدات الموقع سهل الفهم وصعب الاستيعاب: تعرف أن الدور يأتي أولًا وأن معرّف الاختبار ملاذ أخير، لكن حين تحتاج زر الحذف الثاني، أو حقلًا بلا تسمية، أو عنصر قائمة على عمق ثلاثة مستويات، فالمعرفة شيء والاستعمال شيء آخر. لهذا يشحن المشروع صفحة ملعب فيها أحد عشر قسمًا من أنماط الواجهة، كل قسم يمرّن جزءًا مختلفًا من المحدّدات.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-locator-challenges-p02",
+      "kicker": "المهمة",
+      "kicker_en": "The task",
+      "title": "تحدٍّ لكل كتلة اختبار",
+      "title_en": "One test per challenge",
+      "items": [
+        "ملف واحد في مجلد الاختبارات",
+        "وكل تحدٍّ كتلة مستقلة",
+        "وشغّله حتى يخضرّ"
+      ],
+      "narration": "المهمة أن تكتب محدّدات لكل تحدٍّ في المختبر، وتشغّلها، وتراها تنجح. تنشئ ملف اختبار واحدًا في مجلد الاختبارات، وكل تحدٍّ كتلة اختبار واحدة فيه، وتشغّل الملف وحده حتى يخضرّ. والصفحة التي تستهدفها موجودة في المشروع ولا تحتاج تعديلًا، بل تحتاج استهدافًا: اقرأ بنيتها، ثم اكتب المحدّد الذي يصل إلى الهدف من غير أن يتشبّث بالبنية.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-locator-challenges-p03",
+      "kicker": "الحكم",
+      "kicker_en": "The judgement",
+      "title": "أعلى أولوية متاح",
+      "title_en": "The highest priority available",
+      "items": [
+        "نجاح الاختبار لا يكفي",
+        "فالمهم أي محدّد استخدمت",
+        "وملاذ أخير مبكر إخفاق"
+      ],
+      "narration": "الحكم في هذا المختبر ليس هل نجح الاختبار، بل هل استخدم كل حل المحدّد الأعلى أولويةً المتاح له. فإن نجح اختبارك لأنك مددت يدك إلى معرّف الاختبار أو إلى بديل مبكر، فذلك يُحتسب إخفاقًا لغرض المختبر. والصفحة تحتفظ عمدًا بأنماط مضادة في إمكانية الوصول، مثل عنصر يتظاهر بأنه زر وزر أيقونة بلا اسم متاح، ليكون للتحدّيات الأخيرة هدف حقيقي.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-locator-challenges-p04",
+      "kicker": "الحدود",
+      "kicker_en": "The limits",
+      "title": "محلي بالكامل",
+      "title_en": "Entirely local",
+      "items": [
+        "لا معاينة نشر ولا خدمة خارجية",
+        "واختم بفحص الأنواع والبناء",
+        "وإن اضطررت لمعرّف فالترميز هو المشكلة"
+      ],
+      "narration": "المختبر محلي بالكامل: لا يعتمد على مستضيف ولا على معاينة نشر ولا على خدمة طرف ثالث، والحكم فيه على المحدّد وحده. واختم بفحص الأنواع والبناء لتؤكد أن الصفحة ما زالت سليمة رغم الترميز السيّئ المتعمّد في قسمين منها. والدرس الذي يخرج به المتعلّم صريح: إن لم تستطع الوصول إلى شيء إلا بمعرّف اختبار، فالمشكلة في الترميز نفسه لا في المحدّد.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--lab-locator-challenges-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحل",
+      "title_en": "Solution",
+      "title_px": 88,
+      "byline": "القسم التالي · الحل",
+      "url": "/book/kinney/self-testing-ai-agents/locator-challenges-solution/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن تكتب محدّداتك، قارنها بالحلّ في القسم التالي.",
+      "reveal_at": "auto"
+    }
+  ]
+}

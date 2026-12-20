@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--mirror-dom-props",
+ "book": "kinney",
+ "title": "Mirroring DOM Props (محاكاة خصائص DOM)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--mirror-dom-props.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-mirror-dom-props-p01",
+   "kicker": "غلاف حول عنصر",
+   "kicker_en": "A wrapper",
+   "title": "الخصائص تتراكم",
+   "title_en": "The props pile up",
+   "items": [
+    "غلاف حول زرّ أصلي",
+    "ثم انقر ثم تعطيل ثم تسمية",
+    "فتكتب عشرات الخصائص بيدك"
+   ],
+   "narration": "بناء مكوّن غلاف حول عنصر DOM أصلي يبدو بسيطًا حتى تدرك أنك تحتاج دعم جميع خصائصه. تبني زرًّا جميلًا، ثم يطلب أحدهم معالجة النقر، ثم التعطيل، ثم التسمية للقارئ الشاشي، وقبل أن تنتبه تجد نفسك تكتب عشرات الخصائص التي يدعمها العنصر الأصلي أصلًا.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-mirror-dom-props-p02",
+   "kicker": "الكتابة اليدوية",
+   "kicker_en": "Writing them by hand",
+   "title": "ناقصة وتحتاج صيانة",
+   "title_en": "Incomplete and costly",
+   "items": [
+    "ستنسى خصائص يحتاجها المستخدمون",
+    "وكل طلب جديد يعني تعديل الواجهة",
+    "والإكمال التلقائي يضيع"
+   ],
+   "narration": "الكتابة اليدوية تحمل أربع مشكلات: أنها ناقصة فلا بدّ أن تنسى خصائص يحتاجها المستخدمون، وأنها عبء صيانة فكل متطلب جديد يعني تعديل الواجهة، وأن خصائصك قد تنزاح عن سلوك العنصر الحقيقي، وأن المستخدم يفقد الإكمال التلقائي لخصائص HTML القياسية.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-mirror-dom-props-p03",
+   "kicker": "الحل",
+   "kicker_en": "The fix",
+   "title": "اشتقّ من العنصر نفسه",
+   "title_en": "Derive from the element",
+   "items": [
+    "نوع أدوات يستخرج الخصائص",
+    "ويطرح خاصية المرجع",
+    "فتدعم كل ما يدعمه العنصر"
+   ],
+   "narration": "الحلّ نوع أدوات يستخرج جميع خصائص عنصر HTML معيّن ويطرح منها خاصية المرجع لتُعالَج وحدها عند الحاجة. فتصير واجهة الغلاف مدعومة تلقائيًّا بكل ما يدعمه العنصر الأصلي، وتبقى محدَّثة مع معايير الويب دون أن تعرف أنت قائمة الخصائص أو تصونها.",
+   "duration": 25.0,
+   "reveal_at": "auto",
+   "code": "type ButtonProps =\n  ComponentPropsWithoutRef<'button'> & {\n    variant?: 'primary' | 'ghost'\n  }",
+   "code_caption": "كل خصائص الزرّ الأصلية بلا ref"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-mirror-dom-props-p04",
+   "kicker": "التعارض",
+   "kicker_en": "Conflicts",
+   "title": "خصيصتك تخالف الأصل",
+   "title_en": "When yours clashes",
+   "items": [
+    "بعض الخصائص تتعارض مع الأصلية",
+    "فاحذفها من النوع الموروث",
+    "أو غيّر نوعها صراحةً"
+   ],
+   "narration": "قد تتعارض خصيصة من عندك مع خصيصة أصلية بالاسم نفسه، فيُحذف الأصل بالاستبعاد ثم يُضاف نوعك، أو يُغيَّر نوعه صراحةً إن كان الغلاف يغيّر السلوك فعلًا. وأما المرجع فيُضاف بعد الاشتقاق، لأن الاشتقاق طرحه عمدًا ليتولّاه الغلاف.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-mirror-dom-props-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع المكوّنات ذات الرتبة العليا",
+   "title_en": "Higher Order Components Typing",
+   "title_px": 80,
+   "byline": "القسم التالي · أنواع المكوّنات ذات الرتبة العليا",
+   "url": "/book/kinney/react-typescript/higher-order-components-typing/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أنواع المكوّنات ذات الرتبة العليا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

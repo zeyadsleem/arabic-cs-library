@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--accessibility-as-a-quality-gate",
+  "book": "kinney",
+  "title": "Accessibility as a Quality Gate (إمكانية الوصول كبوابة جودة)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Accessibility as a Quality Gate",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--accessibility-as-a-quality-gate.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--accessibility-as-a-quality-gate-p01",
+      "kicker": "الثغرة",
+      "kicker_en": "The gap",
+      "title": "محدّدات جميلة وواجهة سيئة",
+      "title_en": "Fine locators, bad experience",
+      "items": [
+        "المجموعة تبدو صالحة",
+        "وقارئ الشاشة يعاني",
+        "وهذه هي الثغرة"
+      ],
+      "narration": "إن كنت كتبت يومًا اختبارًا جميلًا بالمحدّدات الدلالية وشحنت مع ذلك واجهة غير متاحة، فأهلًا بك في النادي، فقد فعلتها. كانت مجموعة الاختبارات تبدو صالحة مستقيمة، وكانت تجربة قارئ الشاشة مع ذلك سيئة، وهذه هي الثغرة التي يُغلقها هذا الدرس.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--accessibility-as-a-quality-gate-p02",
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "title": "ضروري وغير كافٍ",
+      "title_en": "Necessary, not sufficient",
+      "items": [
+        "المحدّدات تفرض الأسماء والأدوار",
+        "لكنها أثر جانبي للسلوك",
+        "لا حلقة مخصّصة للوصول"
+      ],
+      "narration": "تقرّبك المحدّدات الدلالية من واجهة متاحة لأنها تفرض الأسماء والأدوار والتسميات في الترميز، وهذه قيمة حقيقية. لكنها تبقى أثرًا جانبيًّا لاختبار السلوك، لا حلقة مخصّصة لإمكانية الوصول. فالوكيل يحتاج إلى حلقة تقول صراحةً: هذا التغيير أدخل انحدارًا في إمكانية الوصول، وهذا علامة توقّف.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--accessibility-as-a-quality-gate-p03",
+      "kicker": "الأسئلة",
+      "kicker_en": "The questions",
+      "title": "سؤال واحد مقابل مجموعة",
+      "title_en": "One question versus many",
+      "items": [
+        "هل يصل إليه مستخدم لوحة المفاتيح",
+        "هل ترتيب التركيز منطقي",
+        "هل يُعلن النموذج عن خطئه"
+      ],
+      "narration": "انضباط المحدّدات يجيب في الأغلب عن سؤال واحد: هل يستطيع الاختبار أن يجد الشيء كما يجده المستخدم؟ أما إمكانية الوصول فتسأل مجموعة أوسع: هل يستطيع مستخدم لوحة المفاتيح الوصول إليه، وهل ترتيب التركيز منطقي، وهل يعلن عنصر التحكّم عن نفسه بوضوح لتقنيات المساعدة، وهل يُظهِر النموذج حالة الخطأ لا أن يصيّرها بالأحمر فقط.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--accessibility-as-a-quality-gate-p04",
+      "kicker": "البوابة",
+      "kicker_en": "The gate",
+      "title": "علامة توقّف لا أثر جانبي",
+      "title_en": "A stop sign, not a side effect",
+      "items": [
+        "الحلقة تقول هذا انحدار",
+        "وتقول هذا توقّف",
+        "فيتصرّف الوكيل قبل الدمج"
+      ],
+      "narration": "الفرق العملي أن إمكانية الوصول تصير بوابة: فحصًا صريحًا يفشل ويوقف، لا أثرًا يظهر في اختبار آخر. والوكيل يحتاج هذا الفصل لأنه يتصرّف على الإشارة التي تُعطى له: إن كان فشل الوصول مضمّنًا في اختبار سلوك عام فلن يعرف أنه انحدار وصول، وإن كان فحصًا مستقلًّا باسم واضح عرف ما كسره وأين يصلحه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--accessibility-as-a-quality-gate-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر",
+      "title_en": "Lab",
+      "title_px": 66,
+      "byline": "القسم التالي · مختبر",
+      "url": "/book/kinney/self-testing-ai-agents/lab-wire-accessibility-checks-into-shelf/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم المختبر: اربط فحوص إمكانية الوصول بـ Shelf واجعلها بوابة.",
+      "reveal_at": "auto"
+    }
+  ]
+}

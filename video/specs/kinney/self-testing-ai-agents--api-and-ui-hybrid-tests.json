@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--api-and-ui-hybrid-tests",
+  "book": "kinney",
+  "title": "API and UI Hybrid Tests (الاختبارات المدمجة بين API والواجهة)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "API and UI Hybrid Tests",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--api-and-ui-hybrid-tests.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--api-and-ui-hybrid-tests-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "العميل إلى جانب الصفحة",
+      "title_en": "The request client beside the page",
+      "items": [
+        "عميل HTTP كامل",
+        "بالعنوان نفسه وسياق المصادقة",
+        "لتهيئة الحالة أو التأكيد عليها"
+      ],
+      "narration": "تحصل اختبارات Playwright على تجهيزة طلبات إلى جانب الصفحة، وهي عميل HTTP كامل له عنوان القاعدة وسياق المصادقة نفسيهما اللذين للمتصفح. تستخدمه لتهيئة الحالة أو التأكيد عليها حين كان ذلك يتطلّب خلاف ذلك النقر عبر ست صفحات من الواجهة. والتوليفة بين التهيئة عبر الواجهة البرمجية والفعل والتأكيد عبر الواجهة هي ما يسمّى اختبارًا مدمجًا، وهي الافتراضي الصحيح لمعظم اختبارات الطرف إلى الطرف.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--api-and-ui-hybrid-tests-p02",
+      "kicker": "النمط المضاد",
+      "kicker_en": "The antipattern",
+      "title": "اختبار يفعل أكثر من اللازم",
+      "title_en": "A test that does too much",
+      "items": [
+        "موضوعه صفحة الإحصاءات",
+        "ومعظمه تهيئة للكتب",
+        "وينكسر لأسباب لا تخصّه"
+      ],
+      "narration": "كثيرًا ما يبدأ اختبار طرف إلى طرف كلاسيكي لصفحة الإحصاءات بحلقة تنشئ الكتب عبر المتصفح. فالاختبار عن صفحة الإحصاءات، لكن معظمه تهيئة، وكل تكرار فيه رحلة ذهاب وعودة كاملة. وهو بطيء، ويغطّي سلوكًا مُختبَرًا في اختبارات أخرى، وإن تغيّر أي منها انكسر هذا الاختبار لأسباب لا علاقة لها بالإحصاءات. هذا نمط مضاد شائع: اختبار طرف إلى طرف يصبح على غير قصد اختبار تكامل لكل ميزة يمسّها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--api-and-ui-hybrid-tests-p03",
+      "kicker": "النسخة المدمجة",
+      "kicker_en": "The hybrid version",
+      "title": "تهيئة برمجية وتأكيد بصري",
+      "title_en": "Seed by API, assert in the browser",
+      "items": [
+        "أسرع بثلاث مرات",
+        "وأنصف طولًا",
+        "ولا يختبر إلا صفحته"
+      ],
+      "narration": "في النسخة المدمجة التهيئة استدعاءات واجهة برمجية، والتأكيد ما زال متصفحًا حقيقيًّا يتنقّل في صفحة حقيقية. والاختبار الآن أسرع بثلاث مرات وأنصف طولًا، والأهم أنه لا يختبر إلا صفحة الإحصاءات: فإن انكسرت واجهة إضافة كتاب بقي هذا الاختبار ناجحًا، لأن هذا الاختبار ليس عنها، والاختبار الخاص بها هو الذي ينكسر كما ينبغي.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--api-and-ui-hybrid-tests-p04",
+      "kicker": "الميراث",
+      "kicker_en": "What it inherits",
+      "title": "التجهيزة ترث تهيئتك",
+      "title_en": "The fixture inherits your config",
+      "items": [
+        "تصادق تلقائيًّا بحالة التخزين",
+        "تحترم العنوان والترويسات",
+        "فلا تُعِد بناء التهيئة بيدك"
+      ],
+      "narration": "تتصادق تجهيزة الطلبات تلقائيًّا بحالة التخزين التي يستخدمها مشروع الاختبار، فلا تحتاج إلى إرفاق كوكيز أو رموز، وهذا هو مغزى التجهيزة كلّه مقابل استخدام طلب خام. وهي ترث أيضًا تهيئة Playwright التي كتبتها: تحترم العنوان الأساسي والترويسات الإضافية، فإن كان مشروعك يعرف أين يعيش التطبيق وأي حالة مصادقة يحملها، فالعميل يعرف ذلك أيضًا. ولا تُعِد بناء تلك التهيئة بيدك إلا إذا كنت تنشئ فاعلًا ثانيًا عن قصد.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--api-and-ui-hybrid-tests-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر: تحصين اختبار تقييم الكتاب المتذبذب",
+      "title_en": "Lab: Harden the Flaky Rate-Book Test",
+      "title_px": 62,
+      "byline": "القسم التالي · مختبر: تحصين اختبار تقييم الكتاب المتذبذب",
+      "url": "/book/kinney/self-testing-ai-agents/lab-harden-the-flaky-rate-book-test/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن عرفت التوليفة، يأتي المختبر الذي يطبّقها على اختبار متذبذب في Shelf.",
+      "reveal_at": "auto"
+    }
+  ]
+}

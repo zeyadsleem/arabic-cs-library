@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--performance-budgets-as-a-feedback-loop",
+  "book": "kinney",
+  "title": "Performance Budgets as a Feedback Loop (ميزانيات الأداء كحلقة تغذية راجعة)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Performance Budgets as a Feedback Loop",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--performance-budgets-as-a-feedback-loop.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--performance-budgets-as-a-feedback-loop-p01",
+      "kicker": "الخطأ",
+      "kicker_en": "The error",
+      "title": "يعمل، ويبدو صحيحًا، وصار أبطأ",
+      "title_en": "It works, and it got slower",
+      "items": [
+        "الميزة تعمل والاختبارات تنجح",
+        "واللقطة تطابق",
+        "والصفحة صارت أبطأ بشكل ملحوظ"
+      ],
+      "narration": "ثمة صنف من الأخطاء يبرع الوكلاء في إدخاله بشكل غريب: الميزة تعمل، والاختبارات تنجح، ولقطة الشاشة تطابق، والصفحة صارت الآن أبطأ بشكل ملحوظ. ولا أحد يكتب ذلك الخطأ عن قصد، ومع ذلك يُشحن طوال الوقت.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--performance-budgets-as-a-feedback-loop-p02",
+      "kicker": "الميزانية",
+      "kicker_en": "The budget",
+      "title": "رخيصة ومملّة وقابلة للفرض",
+      "title_en": "Cheap, boring, enforceable",
+      "items": [
+        "ليست بطولية",
+        "وليست رصدًا كاملًا قبل الغداء",
+        "بوابة تكفي"
+      ],
+      "narration": "هذا الدرس عن إضافة حلقة أخرى: ميزانية أداء رخيصة ومملّة وقابلة للفرض. ليست بطولية، وليست من نوع لنبنِ برنامج رصد كاملًا قبل الغداء، بل بوابة كافية لأن لا يستطيع وكيل أن يضاعف وزن مسارك بهدوء أو يحوّل تفاعلًا سريعًا إلى تفاعل لزج.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--performance-budgets-as-a-feedback-loop-p03",
+      "kicker": "لماذا",
+      "kicker_en": "Why separately",
+      "title": "اللقطات تقول ما تغيّر، لا ما ثقل",
+      "title_en": "A diff shows change, not weight",
+      "items": [
+        "الانحدار البصري يخبر بما تغيّر",
+        "والميزانية تخبر بالثقل",
+        "فالسؤالان مختلفان"
+      ],
+      "narration": "يفترض هذا الدرس أنك ربطت الانحدار البصري بالفعل، لأن فروق لقطات الشاشة تخبرك بما تغيّر بصريًّا. أما ميزانيات الأداء فتخبرك ما إن كان التغيير نفسه قد جعل التطبيق أثقل أو أبطأ. ولهذا تحتاج الأداء حلقتها الخاصة: معظم الحلقات التي بنيناها تجيب عن أسئلة الصحة، هل تتصرّف الواجهة كما ينبغي، وهل ما تزال تبدو صحيحة، وهل تتبع الشيفرة القواعد، ولا واحدة منها تسأل عن الكلفة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--performance-budgets-as-a-feedback-loop-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "رقمان لا منصة",
+      "title_en": "Two numbers, not a platform",
+      "items": [
+        "وزن الحزمة",
+        "ووقت المسار المهم",
+        "وما زاد على ذلك مؤجّل"
+      ],
+      "narration": "القصد أن تبقى الحلقة صغيرة: وزن الحزمة المشحونة، ووقت المسار المهم، رقمان يُفرضان فيسألان الوكيل قبل الدمج: هل هذا الثقل مقصود؟ وما زاد على ذلك من رصد وتتبّع مؤجّل إلى أن تحتاجه فعلًا، لأن بوابة تُشغَّل دائمًا أنفع من منصة تُبنى ولا تكتمل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--performance-budgets-as-a-feedback-loop-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر",
+      "title_en": "Failure Dossiers: What Agents Actually Need From a Red Build",
+      "title_px": 56,
+      "byline": "القسم التالي · ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر",
+      "url": "/book/kinney/self-testing-ai-agents/failure-dossiers-what-agents-actually-need-from-a-red-build/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "قبل المختبر يبقى سؤال: ماذا يحتاج الوكيل حين يصير البناء أحمر؟ الجواب في ملفّات الفشل.",
+      "reveal_at": "auto"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--deleting-todos-state-cleanup",
+ "book": "kinney",
+ "title": "DELETE Requests and State Cleanup (طلبات DELETE وتنظيف الحالة)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--deleting-todos-state-cleanup.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-deleting-todos-state-cleanup-p01",
+   "kicker": "ليس مجرّد إزالة",
+   "kicker_en": "More than a splice",
+   "title": "الحذف في الإنتاج",
+   "title_en": "Deletion in production",
+   "items": [
+    "تأكيد قبل الإجراء المدمّر",
+    "وإمكانية تراجع بعده",
+    "وحذف ناعم يبقي البيانات"
+   ],
+   "narration": "يبدو حذف عنصر من مصفوفة أمرًا بسيطًا، لكن التطبيقات الحقيقية تحتاج أكثر: نافذة تأكيد قبل الإجراء المدمّر، وإمكانية تراجع بعده، وحذفًا ناعمًا يوسم العنصر بدل أن يزيله، وتنظيفًا للبيانات المرتبطة به. ولكل واحد من هذه الأنماط شكله في الأنواع.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-deleting-todos-state-cleanup-p02",
+   "kicker": "الحذف المتفائل",
+   "kicker_en": "Optimistic delete",
+   "title": "أزلها ثم أرجعها",
+   "title_en": "Remove, then restore",
+   "items": [
+    "احذف من الشاشة فورًا",
+    "واحفظ العنصر ومكانه",
+    "وأعده إن فشل الطلب"
+   ],
+   "narration": "الحذف المتفائل يعني إزالة العنصر من الشاشة قبل أن يؤكّد الخادم، مع حفظ نسخة منه ومكانه في المصفوفة. فإن نجح الطلب انتهى الأمر، وإن فشل أُعيد العنصر إلى مكانه نفسه لا إلى آخر المصفوفة، وإلا تغيّر ترتيب القائمة أمام المستخدم الذي لم يفعل شيئًا.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-deleting-todos-state-cleanup-p03",
+   "kicker": "الحذف الناعم",
+   "kicker_en": "Soft delete",
+   "title": "وسم بدل إزالة",
+   "title_en": "Tag it, do not erase",
+   "items": [
+    "حقل اختياري يسجّل وقت الحذف",
+    "فتبقى البيانات قابلة للاسترجاع",
+    "وكل قراءة تتجاهل الموسوم"
+   ],
+   "narration": "الحذف الناعم يضيف حقلًا اختياريًّا يسجّل وقت الحذف، فتبقى البيانات في الخادم قابلة للاسترجاع، وتتجاهلها قراءات القائمة لأنها تفلتر الموسوم. وهذا النمط يجعل التراجع عن الحذف عملية كتابة حقل واحد بدل استعادة نسخة احتياطية.",
+   "duration": 21.2,
+   "reveal_at": "auto",
+   "code": "type Todo = {\n  id: string\n  title: string\n  deletedAt?: string\n}",
+   "code_caption": "الحقل الاختياري هو وسم الحذف الناعم"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-deleting-todos-state-cleanup-p04",
+   "kicker": "الحذف بالدفعات",
+   "kicker_en": "Bulk delete",
+   "title": "المتتالي والجماعي",
+   "title_en": "Cascades and batches",
+   "items": [
+    "حذف الدفعة يحتاج تقدّمًا",
+    "والحذف المتتالي ينظّف المرتبط",
+    "وكل حالة حدّية تُختبر"
+   ],
+   "narration": "أما الحذف بالدفعات فيحتاج عرض تقدّم، لأن العملية قد تطول ويظنّ المستخدم أن الواجهة تجمّدت. والحذف المتتالي ينظّف البيانات المرتبطة بالعنصر المحذوف، وترتيبه مهم: إن حذفت الأصل قبل التابع بقيت صفوف يتيمة. وأخيرًا تُختبر الحالات الحدّية: انقطاع الشبكة، والحذف المتزامن لعنصر حُذف بالفعل.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-deleting-todos-state-cleanup-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أنواع المكوّنات المركّبة والخانات",
+   "title_en": "Compound Components and Slots Typing",
+   "title_px": 80,
+   "byline": "القسم التالي · أنواع المكوّنات المركّبة والخانات",
+   "url": "/book/kinney/react-typescript/compound-components-and-slots-typing/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى أنواع المكوّنات المركّبة والخانات.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

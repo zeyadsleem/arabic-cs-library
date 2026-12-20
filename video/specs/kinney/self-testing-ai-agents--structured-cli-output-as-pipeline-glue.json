@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--structured-cli-output-as-pipeline-glue",
+  "book": "kinney",
+  "title": "Structured CLI Output as Pipeline Glue (مخرجات سطر الأوامر المُهيكلة كغراء للخطوط الأنبوبية)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Structured CLI Output as Pipeline Glue",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--structured-cli-output-as-pipeline-glue.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--structured-cli-output-as-pipeline-glue-p01",
+      "kicker": "الاتجاه",
+      "kicker_en": "The direction",
+      "title": "سكربتك يستدعي الوكيل",
+      "title_en": "Your script calls the agent",
+      "items": [
+        "درس MCP غلّف شيفرتك للوكيل",
+        "وهذا الدرس يعكس الاتجاه",
+        "فالسكربت يقرأ JSON في المقابل"
+      ],
+      "narration": "علّمك درس الأدوات اتجاهًا واحدًا من فكرة العقد المُهيكل: تُغلّف منطق التحقّق لديك في أداة، فيستدعيها الوكيل ويحصل على نتيجة مُنمّطة يستطيع الاستدلال عليها، فشيفرتك تخدم الوكيل. هذا الدرس هو الاتجاه الآخر: سكربتاتك تستدعي الوكيل وتحصل على JSON مُنمّط في المقابل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--structured-cli-output-as-pipeline-glue-p02",
+      "kicker": "الفائدة",
+      "kicker_en": "The payoff",
+      "title": "حكم الوكيل خطوة في خط",
+      "title_en": "The agent's judgement as a step",
+      "items": [
+        "تقلّب عابر أم خلل حقيقي",
+        "أي الأخطاء هو السبب الجذري",
+        "تمرّره على jq وتتفرّع عليه"
+      ],
+      "narration": "بهذا يصير حكم الوكيل خطوة في خط أنابيب: هل هذا الفشل تقلّب عابر أم خلل حقيقي، وهل يُدخل هذا الفرق مشكلة أمنية، وأي هذه الأخطاء الخمسة هو السبب الجذري. ويمكنك أن تمرّر هذا الحكم على أدوات معالجة النصوص، وتتفرّع عليه، وتغذّي به المرحلة التالية. والفرضية نفسها كدرس الأدوات: عقود مُهيكلة بين الشيفرة والنماذج اللغوية الكبيرة، لكن الاتجاه مختلف.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--structured-cli-output-as-pipeline-glue-p03",
+      "kicker": "الإغلاق",
+      "kicker_en": "Hermetic",
+      "title": "لا حالة محيطة تتسرّب",
+      "title_en": "No ambient state",
+      "items": [
+        "يتخطّى ملفات التعليمات والخطّافات",
+        "وخوادم الأدوات والذاكرة",
+        "فالنتيجة نفسها في كل مكان"
+      ],
+      "narration": "الخيار الذي يجعل الاستدعاء محكم الإغلاق يتخطّى اكتشاف ملفات التعليمات، والخطّافات المحلية، وخوادم الأدوات، والذاكرة التلقائية. فحين تشغّل الوكيل كخطوة في خط أنابيب لا تريد حالة محيطة تتسرّب إلى النتيجة، وينبغي أن يُنتج الأمر المخرجات نفسها على حاسوبك وفي التكامل المستمر وعلى جهاز زميل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--structured-cli-output-as-pipeline-glue-p04",
+      "kicker": "المصافحة",
+      "kicker_en": "The handshake",
+      "title": "أنت تعرّف الشكل وتملؤه",
+      "title_en": "You define the shape, it fills it",
+      "items": [
+        "المغلّف يحمل بيانات التشغيل",
+        "وبياناتك في حقلها الخاص",
+        "والمخطّط يقيّد الاستجابة"
+      ],
+      "narration": "طلب المخرجات بصيغة JSON يجعل الوكيل يُعيد JSON بدلًا من نص عادي، ويحمل المغلّف الخارجي بيانات وصفية عن التشغيل، وبياناتك المُهيكلة تعيش في حقلها الخاص على المستوى الأعلى. وقيد المخطّط يجعل الاستجابة تطابق الشكل الذي عرّفته، ويظلّ الوكيل قادرًا على استخدام الأدوات والاستدلال للوصول إلى هناك، لكن المخرجات النهائية JSON مُتحقَّق منه. هذه هي المصافحة كلها: أنت تعرّف الشكل، والوكيل يملؤه، وسكربتك يقرأه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--structured-cli-output-as-pipeline-glue-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الرأي الثاني",
+      "title_en": "The Second Opinion",
+      "title_px": 66,
+      "byline": "القسم التالي · الرأي الثاني",
+      "url": "/book/kinney/self-testing-ai-agents/the-second-opinion/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم نرى ما يفعله رأي ثانٍ حين يُطلب من وكيل آخر أن يراجع ما أنتجه الأول.",
+      "reveal_at": "auto"
+    }
+  ]
+}

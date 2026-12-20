@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--rsc-server-actions",
+ "book": "kinney",
+ "title": "RSC Server Actions (مكوّنات الخادم وإجراءات الخادم)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--rsc-server-actions.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-rsc-server-actions-p01",
+   "kicker": "ما الذي يعمل أين",
+   "kicker_en": "What runs where",
+   "title": "الخادم يصيَّر والإجراء يُستدعى",
+   "title_en": "Rendered there, called from here",
+   "items": [
+    "مكوّن الخادم ينفّذ على الخادم",
+    "ويصل إلى قاعدة البيانات والملفات",
+    "والإجراء دالة خادم تُستدعى من العميل"
+   ],
+   "narration": "مكوّنات الخادم تُصيَّر على الخادم وتصل إلى ما لا يصل إليه المتصفّح: قاعدة البيانات ونظام الملفات ومتغيّرات البيئة، ويُبثّ مخرجها إلى العميل. وإجراءات الخادم دوال تعمل على الخادم لكن يمكن استدعاؤها من مكوّن خادم أو من مكوّن عميل، فهي كنداءات بعيدة آمنة الأنواع مع اندماج جاهز للنماذج.",
+   "duration": 29.4,
+   "reveal_at": "auto",
+   "code": "async function addToCart(formData: FormData) {\n  'use server'\n  await db.cart.add(formData.get('id'))\n}",
+   "code_caption": "إجراء خادم يُستدعى من نموذج"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-rsc-server-actions-p02",
+   "kicker": "ماذا يعرف TypeScript",
+   "kicker_en": "What the types know",
+   "title": "وعد وإجراء ونموذج",
+   "title_en": "A promise, an action, a form",
+   "items": [
+    "الدالة تُعيد وعدًا لا قيمة",
+    "والإجراء يُربط بنموذج",
+    "والمعطيات تُسلسَل تلقائيًّا"
+   ],
+   "narration": "ما يجعل النمط عمليًّا أن TypeScript يعرف أن دالّة الجلب تُعيد وعدًا لا قيمة، وأن الإجراء يمكن استدعاؤه من نموذج أو من معالج حدث، وأن كل ما يعبر بين الخادم والعميل يُسلسَل تلقائيًّا. فتصير الحدود مكتوبة في الأنواع لا محفوظة في الذاكرة.",
+   "duration": 26.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-rsc-server-actions-p03",
+   "kicker": "الخمول",
+   "kicker_en": "Idleness",
+   "title": "كل خادم وعد",
+   "title_en": "Every server component is a promise",
+   "items": [
+    "مكوّنات الخادم خاملة افتراضيًّا",
+    "فتُعالَج الوعود صراحةً",
+    "وحدود الأخطاء حولها"
+   ],
+   "narration": "مكوّنات الخادم خاملة افتراضيًّا، فما تُرجعه وعد يُنتظر، ويجب أن تتعامل مع أنواع الوعود على الوجه الصحيح بدل أن تفترض قيمة جاهزة. ولجلب أعقد تُوضع حدود أخطاء حول الأجزاء التي قد تفشل، فيبقى بقية الصفحة معروضًا حين يتعثّر جزء واحد.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-rsc-server-actions-p04",
+   "kicker": "الفصل",
+   "kicker_en": "Separation",
+   "title": "افصل الجلب عن العرض",
+   "title_en": "Fetching apart from rendering",
+   "items": [
+    "منطق الجلب خارج المكوّن",
+    "والعرض يستقبل نتيجة جاهزة",
+    "فيسهل الاختبار وإعادة الاستخدام"
+   ],
+   "narration": "أفضل ممارسة أن يُفصل منطق جلب البيانات عن منطق تصييرها: دالّة تجلب وتعيد نوعًا معروفًا، ومكوّن يعرض ما وصل. وبهذا يصير الجلب قابلًا للاختبار وحده، والعرض قابلًا لإعادة الاستخدام مع بيانات ثابتة، ويبقى كل ما يعبر الحدّ صريحًا في نوعه.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-rsc-server-actions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "وأنواع حمولات الترطيب",
+   "title_en": "Edge, SSR, and Hydration Payload Types",
+   "title_px": 80,
+   "byline": "القسم التالي · وأنواع حمولات الترطيب",
+   "url": "/book/kinney/react-typescript/edge-ssr-hydration/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى الحوافّ والتصيير على الخادم وأنواع حمولات الترطيب.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

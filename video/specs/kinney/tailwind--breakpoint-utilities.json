@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--breakpoint-utilities",
- "book": "kinney",
- "title": "Breakpoint Utilities (أدوات نقاط التوقف)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--breakpoint-utilities.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--breakpoint-utilities-p01",
-   "kicker": "النهج",
-   "kicker_en": "The approach",
-   "title": "الجوال أولًا",
-   "title_en": "Mobile first",
-   "items": [
-    "بلا بادئة لكل المقاسات",
-    "وببادئة لما فوق نقطة",
-    "فالتوسيع لا التقليص"
-   ],
-   "narration": "المكتبة تتبع نهج الجوال أولًا: الأدوات بلا بادئة تنطبق على كل المقاسات، وما عليه بادئة ينطبق من نقطة توقّف وما فوقها. وبهذا تكتب الحالة الصغرى أولًا ثم تضيف، بدلًا من أن تكتب الكبرى ثم تحاول تقليصها.",
-   "duration": 18.5,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--breakpoint-utilities",
+  "book": "kinney",
+  "title": "Breakpoint Utilities (أدوات نقاط التوقف)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--breakpoint-utilities-p02",
-   "kicker": "النقاط",
-   "kicker_en": "The points",
-   "title": "نقاط جاهزة",
-   "title_en": "Default breakpoints",
-   "items": [
-    "نقطة للصغير",
-    "وأخرى للمتوسط",
-    "وثالثة للكبير"
-   ],
-   "narration": "النقاط الافتراضية قيم معروفة تبدأ من شاشة صغيرة وتتدرّج: نقطة للصغير، وأخرى للمتوسط، وثالثة للكبير، وما بعدها. وهذه القيم ليست مقدّسة، لكن معرفتها تجعل قراءة أي شيفرة سريعة، لأنك تعرف أي مقاس تعنيه كل بادئة.",
-   "duration": 17.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--breakpoint-utilities-p03",
-   "kicker": "الترتيب",
-   "kicker_en": "Order",
-   "title": "الأدقّ يفوز",
-   "title_en": "The more specific wins",
-   "items": [
-    "قاعدة عامة",
-    "ثم قاعدة أضيق",
-    "فتُطبَّق الأخيرة"
-   ],
-   "narration": "الترتيب هو ما يجعل النهج يعمل: القاعدة العامة تُكتب أولًا، والأضيق بعدها، فتفوز الأخيرة عند تحقّق شرطها. وهذا يعني أن ترتيب الأدوات في الصنف نفسه يحمل معنى، وأن عكسه يغيّر النتيجة بلا أن يظهر خطأ.",
-   "duration": 17.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--breakpoint-utilities.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--breakpoint-utilities-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "تخصيص بلا فوضى",
-   "title_en": "Customisation without chaos",
-   "items": [
-    "أضف نقطة إن احتجت",
-    "وأبقِ النهج",
-    "فلا استعلامات متفرّقة"
-   ],
-   "narration": "الأثر أنك تستطيع أن تضيف نقطة توقّف خاصة بمشروعك وأن تبقى داخل النهج نفسه: لا استعلامات وسائط متفرّقة في ملفات الأنماط، ولا حالات تكتبها بيدك لكل مقاس. وكل ما يخصّ المقاسات يبقى في الأدوات نفسها.",
-   "duration": 17.9,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--breakpoint-utilities-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "استعلامات الحاويات",
-   "title_en": "Container Queries",
-   "title_px": 88,
-   "byline": "القسم التالي · استعلامات الحاويات",
-   "url": "/book/kinney/tailwind/container-queries/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى استعلامات الحاويات.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--breakpoint-utilities-p01",
+      "kicker": "النهج",
+      "kicker_en": "The approach",
+      "title": "الجوال أولًا",
+      "title_en": "Mobile first",
+      "items": [
+        "بلا بادئة لكل المقاسات",
+        "وببادئة لما فوق نقطة",
+        "فالتوسيع لا التقليص"
+      ],
+      "narration": "المكتبة تتبع نهج الجوال أولًا: الأدوات بلا بادئة تنطبق على كل المقاسات، وما عليه بادئة ينطبق من نقطة توقّف وما فوقها. وبهذا تكتب الحالة الصغرى أولًا ثم تضيف، بدلًا من أن تكتب الكبرى ثم تحاول تقليصها.",
+      "duration": 18.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--breakpoint-utilities-p02",
+      "kicker": "النقاط",
+      "kicker_en": "The points",
+      "title": "نقاط جاهزة",
+      "title_en": "Default breakpoints",
+      "items": [
+        "نقطة للصغير",
+        "وأخرى للمتوسط",
+        "وثالثة للكبير"
+      ],
+      "narration": "النقاط الافتراضية قيم معروفة تبدأ من شاشة صغيرة وتتدرّج: نقطة للصغير، وأخرى للمتوسط، وثالثة للكبير، وما بعدها. وهذه القيم ليست مقدّسة، لكن معرفتها تجعل قراءة أي شيفرة سريعة، لأنك تعرف أي مقاس تعنيه كل بادئة.",
+      "duration": 17.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--breakpoint-utilities-p03",
+      "kicker": "الترتيب",
+      "kicker_en": "Order",
+      "title": "الأدقّ يفوز",
+      "title_en": "The more specific wins",
+      "items": [
+        "قاعدة عامة",
+        "ثم قاعدة أضيق",
+        "فتُطبَّق الأخيرة"
+      ],
+      "narration": "الترتيب هو ما يجعل النهج يعمل: القاعدة العامة تُكتب أولًا، والأضيق بعدها، فتفوز الأخيرة عند تحقّق شرطها. وهذا يعني أن ترتيب الأدوات في الصنف نفسه يحمل معنى، وأن عكسه يغيّر النتيجة بلا أن يظهر خطأ.",
+      "duration": 17.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--breakpoint-utilities-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "تخصيص بلا فوضى",
+      "title_en": "Customisation without chaos",
+      "items": [
+        "أضف نقطة إن احتجت",
+        "وأبقِ النهج",
+        "فلا استعلامات متفرّقة"
+      ],
+      "narration": "الأثر أنك تستطيع أن تضيف نقطة توقّف خاصة بمشروعك وأن تبقى داخل النهج نفسه: لا استعلامات وسائط متفرّقة في ملفات الأنماط، ولا حالات تكتبها بيدك لكل مقاس. وكل ما يخصّ المقاسات يبقى في الأدوات نفسها.",
+      "duration": 17.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--breakpoint-utilities-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "استعلامات الحاويات",
+      "title_en": "Container Queries",
+      "title_px": 88,
+      "byline": "القسم التالي · استعلامات الحاويات",
+      "url": "/book/kinney/tailwind/container-queries/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى استعلامات الحاويات.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--grid-arbitrary-column-counts",
- "book": "kinney",
- "title": "Arbitrary Column Counts (أعداد الأعمدة التعسّفية)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--grid-arbitrary-column-counts.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--grid-arbitrary-column-counts-p01",
-   "kicker": "الأداة",
-   "kicker_en": "The tool",
-   "title": "ما تولّده الأداة",
-   "title_en": "What the utility produces",
-   "items": [
-    "صنف لعدد الأعمدة",
-    "يُترجم إلى قاعدة",
-    "بأعمدة مرنة متساوية"
-   ],
-   "narration": "أصناف عدد الأعمدة تُترجم إلى قاعدة شبكة بأعمدة مرنة متساوية، فلا تكتب القاعدة بيدك. وفهم ما تولّده يفيدك حين تحتاج شيئًا لا يوجد له صنف، لأنك تعرف الشكل الذي تبني عليه لا الاسم فقط.",
-   "duration": 17.4,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--grid-arbitrary-column-counts",
+  "book": "kinney",
+  "title": "Arbitrary Column Counts (أعداد الأعمدة التعسّفية)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--grid-arbitrary-column-counts-p02",
-   "kicker": "الحدّ",
-   "kicker_en": "The limit",
-   "title": "ما لا يغطّيه الصنف",
-   "title_en": "What the class misses",
-   "items": [
-    "عدد غير معتاد",
-    "أو نسب مختلفة",
-    "فيأتي الصنف الحرّ"
-   ],
-   "narration": "الأصناف تغطّي أعدادًا معتادة، وحين تحتاج عددًا غير معتاد أو نسبًا مختلفة يأتي الصنف الحرّ الذي تكتب فيه القيمة. وهذا هو الباب الذي يفتح لك ما لا يوجد له اسم جاهز، لكنه يخرجك من مجموعة القيم المعروفة.",
-   "duration": 19.0,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--grid-arbitrary-column-counts-p03",
-   "kicker": "الاختيار",
-   "kicker_en": "Choosing",
-   "title": "صنف جاهز أم قيمة",
-   "title_en": "A class or a value",
-   "items": [
-    "ابدأ بالمعروف",
-    "واستخدم الحرّ عند الحاجة",
-    "فلا قيم عشوائية"
-   ],
-   "narration": "الاختيار أن تبدأ بالصنف المعروف، وتستخدم القيمة الحرّة عند حاجة حقيقية. والخطر في الثانية أنها تسمح بأي رقم، فتظهر أعداد لا تتبع نظامًا، ويصير التخطيط مجموعة استثناءات لا قاعدة يفهمها غيرك.",
-   "duration": 15.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--grid-arbitrary-column-counts.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--grid-arbitrary-column-counts-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "تخطيط متجاوب بلا أنماط",
-   "title_en": "Responsive without a stylesheet",
-   "items": [
-    "عدد لكل مقاس",
-    "في الصنف نفسه",
-    "فتُقرأ النية"
-   ],
-   "narration": "الأثر أن التخطيط المتجاوب يصير مكتوبًا في موضعه: عدد أعمدة لكل مقاس في الصنف نفسه، فتُقرأ النية بلا ملف أنماط. وهذا ما يجعل تعديل التخطيط في موضعه المباشر، ولا يحتاج منك أن تبحث عن قاعدة في موضع آخر.",
-   "duration": 19.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--grid-arbitrary-column-counts-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "قوالب Grid المعقّدة",
-   "title_en": "Complex Grid Templates",
-   "title_px": 88,
-   "byline": "القسم التالي · قوالب Grid المعقّدة",
-   "url": "/book/kinney/tailwind/complex-grid-templates/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى قوالب Grid المعقّدة.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--grid-arbitrary-column-counts-p01",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "ما تولّده الأداة",
+      "title_en": "What the utility produces",
+      "items": [
+        "صنف لعدد الأعمدة",
+        "يُترجم إلى قاعدة",
+        "بأعمدة مرنة متساوية"
+      ],
+      "narration": "أصناف عدد الأعمدة تُترجم إلى قاعدة شبكة بأعمدة مرنة متساوية، فلا تكتب القاعدة بيدك. وفهم ما تولّده يفيدك حين تحتاج شيئًا لا يوجد له صنف، لأنك تعرف الشكل الذي تبني عليه لا الاسم فقط.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--grid-arbitrary-column-counts-p02",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "ما لا يغطّيه الصنف",
+      "title_en": "What the class misses",
+      "items": [
+        "عدد غير معتاد",
+        "أو نسب مختلفة",
+        "فيأتي الصنف الحرّ"
+      ],
+      "narration": "الأصناف تغطّي أعدادًا معتادة، وحين تحتاج عددًا غير معتاد أو نسبًا مختلفة يأتي الصنف الحرّ الذي تكتب فيه القيمة. وهذا هو الباب الذي يفتح لك ما لا يوجد له اسم جاهز، لكنه يخرجك من مجموعة القيم المعروفة.",
+      "duration": 19.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--grid-arbitrary-column-counts-p03",
+      "kicker": "الاختيار",
+      "kicker_en": "Choosing",
+      "title": "صنف جاهز أم قيمة",
+      "title_en": "A class or a value",
+      "items": [
+        "ابدأ بالمعروف",
+        "واستخدم الحرّ عند الحاجة",
+        "فلا قيم عشوائية"
+      ],
+      "narration": "الاختيار أن تبدأ بالصنف المعروف، وتستخدم القيمة الحرّة عند حاجة حقيقية. والخطر في الثانية أنها تسمح بأي رقم، فتظهر أعداد لا تتبع نظامًا، ويصير التخطيط مجموعة استثناءات لا قاعدة يفهمها غيرك.",
+      "duration": 15.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--grid-arbitrary-column-counts-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "تخطيط متجاوب بلا أنماط",
+      "title_en": "Responsive without a stylesheet",
+      "items": [
+        "عدد لكل مقاس",
+        "في الصنف نفسه",
+        "فتُقرأ النية"
+      ],
+      "narration": "الأثر أن التخطيط المتجاوب يصير مكتوبًا في موضعه: عدد أعمدة لكل مقاس في الصنف نفسه، فتُقرأ النية بلا ملف أنماط. وهذا ما يجعل تعديل التخطيط في موضعه المباشر، ولا يحتاج منك أن تبحث عن قاعدة في موضع آخر.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--grid-arbitrary-column-counts-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "قوالب Grid المعقّدة",
+      "title_en": "Complex Grid Templates",
+      "title_px": 88,
+      "byline": "القسم التالي · قوالب Grid المعقّدة",
+      "url": "/book/kinney/tailwind/complex-grid-templates/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى قوالب Grid المعقّدة.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

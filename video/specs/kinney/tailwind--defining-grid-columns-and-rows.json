@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--defining-grid-columns-and-rows",
- "book": "kinney",
- "title": "Defining Grid Columns and Rows (تعريف أعمدة Grid وصفوفه)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--defining-grid-columns-and-rows.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--defining-grid-columns-and-rows-p01",
-   "kicker": "الأساس",
-   "kicker_en": "The basics",
-   "title": "أعمدة وصفوف",
-   "title_en": "Columns and rows",
-   "items": [
-    "عدد ثابت من الأعمدة",
-    "أو بعرض محدّد",
-    "ثم صفوف بحسب الحاجة"
-   ],
-   "narration": "تعريف الشبكة يبدأ من الأعمدة والصفوف، وتوفّر المكتبة أدوات لهما. والاختيار الأول أن تكون الأعمدة بعدد ثابت متساوٍ، أو بعروض تحدّدها بنفسك، وهذا القرار هو ما يحدّد شكل التخطيط قبل أي تنسيق آخر.",
-   "duration": 16.9,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--defining-grid-columns-and-rows",
+  "book": "kinney",
+  "title": "Defining Grid Columns and Rows (تعريف أعمدة Grid وصفوفه)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--defining-grid-columns-and-rows-p02",
-   "kicker": "العدد",
-   "kicker_en": "The count",
-   "title": "عدد ثابت",
-   "title_en": "A fixed number",
-   "items": [
-    "قل العدد مرة",
-    "فتُقسَم المساحة",
-    "بلا حسابات"
-   ],
-   "narration": "العدد الثابت أسهل ما تبدأ به: تقول كم عمودًا تريد فتُقسم المساحة بينها بلا حسابات. وهو الأنسب حين تكون الأعمدة متشابهة في المحتوى، لأن الفرق في المحتوى سيخلق فرقًا في الارتفاع لا في العرض.",
-   "duration": 17.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--defining-grid-columns-and-rows-p03",
-   "kicker": "العرض",
-   "kicker_en": "The width",
-   "title": "عرض تحدّده",
-   "title_en": "A width you set",
-   "items": [
-    "عمود ضيّق وعمود واسع",
-    "بقيم تحدّدها",
-    "فتتحكّم في النسبة"
-   ],
-   "narration": "حين تختلف أهمية الأعمدة تحدّد عرضها: عمود ضيّق للشريط وآخر واسع للمحتوى، أو نسب تختارها. والتحكّم هنا هو ما يفصل تخطيطًا يخدم المحتوى عن تخطيط يجبر المحتوى على التساوي.",
-   "duration": 14.9,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--defining-grid-columns-and-rows.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--defining-grid-columns-and-rows-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "تخطيط يتبع المحتوى",
-   "title_en": "A layout that follows content",
-   "items": [
-    "اختر العدد أو النسبة",
-    "ثم اترك الباقي يتدفّق",
-    "فلا حسابات في كل عنصر"
-   ],
-   "narration": "الأثر أنك تقرّر مرة: عدد الأعمدة أو نسبتها، ثم يتبع كل عنصر القاعدة بلا حسابات في كل موضع. وهذا ما يجعل تعديل التخطيط قرارًا واحدًا، بدلًا من سلسلة تعديلات في كل عنصر تنسى أحدها فينكسر الصف.",
-   "duration": 18.5,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--defining-grid-columns-and-rows-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "وضع عناصر Grid (التمدّد والموضع)",
-   "title_en": "Placing Grid Items (Spanning and Positioning)",
-   "title_px": 88,
-   "byline": "القسم التالي · وضع عناصر Grid (التمدّد والموضع)",
-   "url": "/book/kinney/tailwind/placing-grid-items-spanning-and-positioning/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى وضع عناصر Grid (التمدّد والموضع).",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--defining-grid-columns-and-rows-p01",
+      "kicker": "الأساس",
+      "kicker_en": "The basics",
+      "title": "أعمدة وصفوف",
+      "title_en": "Columns and rows",
+      "items": [
+        "عدد ثابت من الأعمدة",
+        "أو بعرض محدّد",
+        "ثم صفوف بحسب الحاجة"
+      ],
+      "narration": "تعريف الشبكة يبدأ من الأعمدة والصفوف، وتوفّر المكتبة أدوات لهما. والاختيار الأول أن تكون الأعمدة بعدد ثابت متساوٍ، أو بعروض تحدّدها بنفسك، وهذا القرار هو ما يحدّد شكل التخطيط قبل أي تنسيق آخر.",
+      "duration": 16.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--defining-grid-columns-and-rows-p02",
+      "kicker": "العدد",
+      "kicker_en": "The count",
+      "title": "عدد ثابت",
+      "title_en": "A fixed number",
+      "items": [
+        "قل العدد مرة",
+        "فتُقسَم المساحة",
+        "بلا حسابات"
+      ],
+      "narration": "العدد الثابت أسهل ما تبدأ به: تقول كم عمودًا تريد فتُقسم المساحة بينها بلا حسابات. وهو الأنسب حين تكون الأعمدة متشابهة في المحتوى، لأن الفرق في المحتوى سيخلق فرقًا في الارتفاع لا في العرض.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--defining-grid-columns-and-rows-p03",
+      "kicker": "العرض",
+      "kicker_en": "The width",
+      "title": "عرض تحدّده",
+      "title_en": "A width you set",
+      "items": [
+        "عمود ضيّق وعمود واسع",
+        "بقيم تحدّدها",
+        "فتتحكّم في النسبة"
+      ],
+      "narration": "حين تختلف أهمية الأعمدة تحدّد عرضها: عمود ضيّق للشريط وآخر واسع للمحتوى، أو نسب تختارها. والتحكّم هنا هو ما يفصل تخطيطًا يخدم المحتوى عن تخطيط يجبر المحتوى على التساوي.",
+      "duration": 14.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--defining-grid-columns-and-rows-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "تخطيط يتبع المحتوى",
+      "title_en": "A layout that follows content",
+      "items": [
+        "اختر العدد أو النسبة",
+        "ثم اترك الباقي يتدفّق",
+        "فلا حسابات في كل عنصر"
+      ],
+      "narration": "الأثر أنك تقرّر مرة: عدد الأعمدة أو نسبتها، ثم يتبع كل عنصر القاعدة بلا حسابات في كل موضع. وهذا ما يجعل تعديل التخطيط قرارًا واحدًا، بدلًا من سلسلة تعديلات في كل عنصر تنسى أحدها فينكسر الصف.",
+      "duration": 18.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--defining-grid-columns-and-rows-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "وضع عناصر Grid (التمدّد والموضع)",
+      "title_en": "Placing Grid Items (Spanning and Positioning)",
+      "title_px": 88,
+      "byline": "القسم التالي · وضع عناصر Grid (التمدّد والموضع)",
+      "url": "/book/kinney/tailwind/placing-grid-items-spanning-and-positioning/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى وضع عناصر Grid (التمدّد والموضع).",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

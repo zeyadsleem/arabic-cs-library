@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--building-a-button",
- "book": "kinney",
- "title": "Building a Button (بناء زر)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--building-a-button.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--building-a-button-p01",
-   "kicker": "البداية",
-   "kicker_en": "The start",
-   "title": "زر يعمل",
-   "title_en": "A button that works",
-   "items": [
-    "خلفية وحشو",
-    "ونص أبيض",
-    "فيعمل ويبدو زرًّا"
-   ],
-   "narration": "نبدأ من زر يعمل: خلفية وحشو أفقي ورأسي ونص أبيض، فيبدو زرًّا بلا شك. والدرس لا يبدأ من الصفر بل من حالة تعمل، لأن التحسين على شيء قائم يعلّمك ما يضيفه كل صنف بدلًا من أن تحفظ تركيبة.",
-   "duration": 19.5,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--building-a-button",
+  "book": "kinney",
+  "title": "Building a Button (بناء زر)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--building-a-button-p02",
-   "kicker": "الشكل",
-   "kicker_en": "Shape",
-   "title": "استدارة وحدّ",
-   "title_en": "Radius and border",
-   "items": [
-    "استدر الحواف",
-    "وأضف حدًّا خفيفًا",
-    "فيتحدّد الشكل"
-   ],
-   "narration": "الخطوة التالية استدارة الحواف وحدّ خفيف، فيتحدّد شكل الزر بدلًا من أن يذوب في الخلفية. والقيم هنا قرار ذوق لا قاعدة، لكن الأثر واحد: زر بلا استدارة ولا حدّ يبدو مستطيلًا ملوّنًا لا عنصرًا يمكن النقر عليه.",
-   "duration": 19.0,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--building-a-button-p03",
-   "kicker": "الحالات",
-   "kicker_en": "States",
-   "title": "لكل حالة مظهر",
-   "title_en": "A look per state",
-   "items": [
-    "تحويم ونشط",
-    "ونصّ واضح",
-    "فيعرف المستخدم أنه فعل"
-   ],
-   "narration": "بعد الشكل تأتي الحالات: مظهر عند التحويم وآخر عند النقر، ونصّ يبقى واضحًا في الحالتين. وهذه ليست زخرفة، بل إخبار المستخدم بأن الزر استجاب، وهو ما يفقده الزر الذي لا يتغيّر حتى ينتهي الفعل.",
-   "duration": 17.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--building-a-button.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--building-a-button-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "أصناف تُقرأ",
-   "title_en": "Classes that read",
-   "items": [
-    "كل صنف سبب ظاهر",
-    "فلا خصائص متفرّقة",
-    "وتعديل في موضع واحد"
-   ],
-   "narration": "الأثر أن أصناف الزر تُقرأ كقائمة أسباب: هذا للخلفية، وهذا للحشو، وهذا للحالة. وبهذا يصير التعديل في موضع واحد، ولا تحتاج إلى ملف أنماط تفهم منه أي قاعدة تغلبت على أي، وهو ما يحدث حين تختلط الطريقتان.",
-   "duration": 19.0,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--building-a-button-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أدوات التباعد والفصل",
-   "title_en": "Spacing and Dividing Utilities",
-   "title_px": 88,
-   "byline": "القسم التالي · أدوات التباعد والفصل",
-   "url": "/book/kinney/tailwind/spacing-and-dividing-utilities/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى أدوات التباعد والفصل.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--building-a-button-p01",
+      "kicker": "البداية",
+      "kicker_en": "The start",
+      "title": "زر يعمل",
+      "title_en": "A button that works",
+      "items": [
+        "خلفية وحشو",
+        "ونص أبيض",
+        "فيعمل ويبدو زرًّا"
+      ],
+      "narration": "نبدأ من زر يعمل: خلفية وحشو أفقي ورأسي ونص أبيض، فيبدو زرًّا بلا شك. والدرس لا يبدأ من الصفر بل من حالة تعمل، لأن التحسين على شيء قائم يعلّمك ما يضيفه كل صنف بدلًا من أن تحفظ تركيبة.",
+      "duration": 19.5,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--building-a-button-p02",
+      "kicker": "الشكل",
+      "kicker_en": "Shape",
+      "title": "استدارة وحدّ",
+      "title_en": "Radius and border",
+      "items": [
+        "استدر الحواف",
+        "وأضف حدًّا خفيفًا",
+        "فيتحدّد الشكل"
+      ],
+      "narration": "الخطوة التالية استدارة الحواف وحدّ خفيف، فيتحدّد شكل الزر بدلًا من أن يذوب في الخلفية. والقيم هنا قرار ذوق لا قاعدة، لكن الأثر واحد: زر بلا استدارة ولا حدّ يبدو مستطيلًا ملوّنًا لا عنصرًا يمكن النقر عليه.",
+      "duration": 19.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--building-a-button-p03",
+      "kicker": "الحالات",
+      "kicker_en": "States",
+      "title": "لكل حالة مظهر",
+      "title_en": "A look per state",
+      "items": [
+        "تحويم ونشط",
+        "ونصّ واضح",
+        "فيعرف المستخدم أنه فعل"
+      ],
+      "narration": "بعد الشكل تأتي الحالات: مظهر عند التحويم وآخر عند النقر، ونصّ يبقى واضحًا في الحالتين. وهذه ليست زخرفة، بل إخبار المستخدم بأن الزر استجاب، وهو ما يفقده الزر الذي لا يتغيّر حتى ينتهي الفعل.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--building-a-button-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "أصناف تُقرأ",
+      "title_en": "Classes that read",
+      "items": [
+        "كل صنف سبب ظاهر",
+        "فلا خصائص متفرّقة",
+        "وتعديل في موضع واحد"
+      ],
+      "narration": "الأثر أن أصناف الزر تُقرأ كقائمة أسباب: هذا للخلفية، وهذا للحشو، وهذا للحالة. وبهذا يصير التعديل في موضع واحد، ولا تحتاج إلى ملف أنماط تفهم منه أي قاعدة تغلبت على أي، وهو ما يحدث حين تختلط الطريقتان.",
+      "duration": 19.0,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--building-a-button-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أدوات التباعد والفصل",
+      "title_en": "Spacing and Dividing Utilities",
+      "title_px": 88,
+      "byline": "القسم التالي · أدوات التباعد والفصل",
+      "url": "/book/kinney/tailwind/spacing-and-dividing-utilities/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى أدوات التباعد والفصل.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

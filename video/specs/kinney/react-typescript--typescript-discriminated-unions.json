@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--typescript-discriminated-unions",
+ "book": "kinney",
+ "title": "Discriminated Unions (الأنواع الاتحادية المُميَّزة)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-discriminated-unions.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-discriminated-unions-p01",
+   "kicker": "وسم مشترك",
+   "kicker_en": "A shared tag",
+   "title": "خاصية تفرّق بين الأشكال",
+   "title_en": "One property tells them apart",
+   "items": [
+    "خاصية مشتركة تميّز كل شكل",
+    "وقيمتها الحرفية هي الوسم",
+    "فتعرف أيّ فرع تعمل عليه"
+   ],
+   "narration": "النوع الاتحادي المُميَّز نمط تستخدم فيه خاصية مشتركة للتمييز بين أشكال مختلفة من البيانات. والنوع الاتحادي العادي يقول إن القيمة قد تكون واحدًا من عدّة أنواع، أما المُميَّز فيضيف خاصية مشتركة قيمتها حرفية، تعمل كوسم يخبر المصرِّف وأنت أيّ فرع من الاتحاد تعمل عليه.",
+   "duration": 27.5,
+   "reveal_at": "auto",
+   "code": "type State =\n  | { kind: \"idle\" }\n  | { kind: \"loading\" }\n  | { kind: \"done\"; data: Todo }\n  | { kind: \"error\"; message: string }",
+   "code_caption": "الوسم kind هو ما يميّز كل شكل"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-discriminated-unions-p02",
+   "kicker": "تضييق النوع",
+   "kicker_en": "Narrowing",
+   "title": "فحص الوسم يضيّق",
+   "title_en": "Check the tag, narrow the type",
+   "items": [
+    "فحص قيمة الوسم يضيّق النوع",
+    "فيظهر ما يخصّ الفرع وحده",
+    "والفحص الشامل يكشف ما نسيته"
+   ],
+   "narration": "يحدث السحر حين يستخدم TypeScript الوسم لتضييق النوع: تفحص قيمة الوسم، فيعرف المصرِّف أنك داخل فرع بعينه، ولا يسمح لك بقراءة خاصية لا تنتمي إليه. ويزيد على ذلك أن الفحص الشامل لكل الفروع يجعل المصرِّف ينبّهك حين تنسى فرعًا أضفته لاحقًا.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-discriminated-unions-p03",
+   "kicker": "حالات مستحيلة",
+   "kicker_en": "Impossible states",
+   "title": "ما لا يمكن تمثيله",
+   "title_en": "What cannot be represented",
+   "items": [
+    "الحالة غير الصالحة تصير غير قابلة للكتابة",
+    "فلا تحتاج فحصًا وقت التشغيل",
+    "ومكوّن جلب البيانات مثالها"
+   ],
+   "narration": "القوة الحقيقية أن الحالات غير الصالحة تصير مستحيلة التمثيل: فبدل أن تحمل كائنًا فيه حقل خطأ وحقل بيانات معًا وتذكر نفسك بفحص أيّهما، تصير الحالة اتحادًا من فراغ وتحميل ونجاح وخطأ، لكلٍّ منها حقوله وحدها. ومكوّن جلب البيانات هو المثال الواضح: لا يمكن أن يكون في حالة نجاح وخطأ في الوقت نفسه.",
+   "duration": 32.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-discriminated-unions-p04",
+   "kicker": "نماذج وأفعال",
+   "kicker_en": "Forms and actions",
+   "title": "من النموذج إلى المخفّض",
+   "title_en": "From form to reducer",
+   "items": [
+    "النماذج تناسبها الحالات الموسومة",
+    "وسير الإرسال خطوات موسومة",
+    "والمخفّض يتألّق بها"
+   ],
+   "narration": "تنطبق الفكرة نفسها على النماذج: التحقّق وخطؤه والإرسال والنجاح والخطأ تصير حالات موسومة يتعامل معها العرض بلا التباس. ويتألّق النمط في المخفّضات، حيث كل فعل نوع موسوم وكل فرع يعرف حقوله، وكذلك في حالة التوجيه والعمليات غير المتزامنة، فيبقى كل شكل من الحالة معزولًا عن غيره.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-discriminated-unions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "حالات التحميل ومعالجة الأخطاء",
+   "title_en": "Loading States and Error Handling",
+   "title_px": 80,
+   "byline": "القسم التالي · حالات التحميل ومعالجة الأخطاء",
+   "url": "/book/kinney/react-typescript/loading-states-error-handling/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى حالات التحميل ومعالجة الأخطاء.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

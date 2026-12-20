@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--bugbot-on-a-planted-bug-solution",
+  "book": "kinney",
+  "title": "Solution (الحل)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Bugbot on a Planted Bug: Solution",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--bugbot-on-a-planted-bug-solution.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--bugbot-on-a-planted-bug-solution-p01",
+      "kicker": "الحدّ",
+      "kicker_en": "The boundary",
+      "title": "نصف محلي ونصف خارجي",
+      "title_en": "Half local, half hosted",
+      "items": [
+        "التأليف داخل المستودع",
+        "والتركيب وطلب السحب على GitHub",
+        "وسأكون صريحًا في موضع الحدّ"
+      ],
+      "narration": "هذا مختبر هجين. جزء منه تأليف محلي داخل المستودع، والبقية، وهي تركيب روبوت المراجعة وإنشاء طلب السحب وتعليق المراجعة نفسه، تتطلّب نسخة متشعّبة على GitHub وحسابًا على المنصّة. وسأمضي في النصفين وأكون صريحًا بشأن موضع الحدّ بينهما، فلا أدّعي أنك جرّبت ما لم تجرّبه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--bugbot-on-a-planted-bug-solution-p02",
+      "kicker": "السياق",
+      "kicker_en": "Context",
+      "title": "أخبر المراجع بما ينظر إليه",
+      "title_en": "Tell the reviewer what to look at",
+      "items": [
+        "المكدّس في جملة واحدة",
+        "أدوات تشغيل الاختبارات",
+        "ومساعدات التخويل"
+      ],
+      "narration": "ملف الإعداد يحمل ثلاثة أقسام، أولها السياق: يسمّي المكدّس في جملة واحدة، ويسمّي أدوات تشغيل الاختبارات، ويشير إلى مساعدات التخويل. وهذا هو نوع التأصيل نفسه الذي قمنا به في ملف تعليمات الوكيل: أخبر المراجع بما ينظر إليه حتى لا يضطر إلى التخمين.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--bugbot-on-a-planted-bug-solution-p03",
+      "kicker": "الفئات",
+      "kicker_en": "The categories",
+      "title": "أنماط محدّدة لا نصائح عامة",
+      "title_en": "Specific patterns, not advice",
+      "items": [
+        "الهوية من جسم الطلب",
+        "فحص مجرّد بدل مساعد التخويل",
+        "واستعلامات لا تقيّد النطاق"
+      ],
+      "narration": "القسم الثاني يسرد سبع فئات، كل واحدة تسمّي نمطًا محدّدًا وموضعًا محدّدًا: معالجات واجهة تقرأ الهوية من جسم الطلب بدلًا من المستخدم المحلّي، ومسارات إشراف تستخدم فحصًا مجرّدًا بدلًا من مساعد التخويل، واستعلامات لا تقيّد النطاق بالمستخدم الحالي على الموارد المملوكة للمستخدم، ومعالجة أخطاء تلتقط الخطأ وتعيد نجاحًا. وهذه الفئات هي التي تجعل المراجعة تلتقط ما تريده بدلًا من أن تعلّق على الأسلوب.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--bugbot-on-a-planted-bug-solution-p04",
+      "kicker": "الدرس",
+      "kicker_en": "The lesson",
+      "title": "المراجع أداة لا حكم",
+      "title_en": "A reviewer, not a verdict",
+      "items": [
+        "يعلّق على الفرق",
+        "وأنت تقرّر ما يُصلَح",
+        "والحدّ بين النصفين معلن"
+      ],
+      "narration": "الفائدة الحقيقية أن روبوت المراجعة يعلّق على الفرق لا على الشيفرة كلها، فتشغيله على خطأ مزروع يعلّمك شكل تعليقه قبل أن تثق به على خطأ حقيقي. وهو أداة لا حكم: يقرأ الفرق ويقترح، وأنت تقرّر ما يُصلَح وما يُترك. ولهذا يهمّ أن تعرف أي نصف من المختبر جرّبته فعلًا وأي نصف قرأته فقط.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--bugbot-on-a-planted-bug-solution-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر",
+      "title_en": "Lab",
+      "title_px": 66,
+      "byline": "القسم التالي · مختبر",
+      "url": "/book/kinney/self-testing-ai-agents/lab-wire-the-static-layer-into-shelf/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم ننتقل إلى الطبقة الساكنة، وإلى المختبر الذي يربطها بـ Shelf.",
+      "reveal_at": "auto"
+    }
+  ]
+}

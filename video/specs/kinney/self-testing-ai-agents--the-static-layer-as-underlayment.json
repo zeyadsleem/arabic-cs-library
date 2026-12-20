@@ -1,0 +1,116 @@
+{
+  "id": "kinney/self-testing-ai-agents--the-static-layer-as-underlayment",
+  "book": "kinney",
+  "title": "The Static Layer as Underlayment (الطبقة الساكنة كأساس مفروش)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "The Static Layer as Underlayment",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--the-static-layer-as-underlayment.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--the-static-layer-as-underlayment-p01",
+      "kicker": "الترتيب",
+      "kicker_en": "The order",
+      "title": "لماذا الآن لا أولًا",
+      "title_en": "Why here, not first",
+      "items": [
+        "الفحوص الساكنة أرخص حلقة",
+        "لكن المقدمة كانت خطأ",
+        "فالسياق لم يكن موجودًا"
+      ],
+      "narration": "نحن في منتصف النهار تقريبًا، بعد نحو ست ساعات من العمل، وهنا أشرح لماذا يظهر الآن الدرس الذي كنت تتوقع رؤيته أولًا. فعندما رسمت هذه الورشة في الأصل كانت الطبقة الساكنة تأتي مباشرة بعد الافتتاح، والمنطق أن الفحوص الساكنة أرخص حلقة تغذية راجعة لدينا وأنك تريدها في مكانها قبل أي شيء. والمنطق صحيح، والترتيب كان خاطئًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--the-static-layer-as-underlayment-p02",
+      "kicker": "السبب",
+      "kicker_en": "The reason",
+      "title": "بلا سياق تصير فكرة مجرّدة",
+      "title_en": "Without context it is abstract",
+      "items": [
+        "تثبيت حزم وملفات تهيئة",
+        "ثم سؤال عن السبب",
+        "كنت ستتخطاها في مشروعك"
+      ],
+      "narration": "لو وضعت الطبقة الساكنة في المقدمة لكنت أمضيت ساعة أطلب منك تثبيت حزمة من الحزم وكتابة حزمة من ملفات التهيئة، ولكنت أمضيت أنت بعد الظهر تتساءل عن السبب. فبدون سياق حزمة اختبارات حقيقية، وسير عمل انحدار بصري، وروبوت مراجعة، وملف تقرير فشل، تصير قاعدة تمنع الانتظار المهلّي فكرة جيدة مجرّدة كنت ستتخطاها على الأرجح.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--the-static-layer-as-underlayment-p03",
+      "kicker": "الآن",
+      "kicker_en": "Now",
+      "title": "كل فحص جواب عن سؤال طرحته",
+      "title_en": "Every check answers your own question",
+      "items": [
+        "تعرف لماذا تمنع تلك القاعدة",
+        "ولماذا تريد الخطّاف",
+        "ولماذا تريد كشف الكود الميت"
+      ],
+      "narration": "الآن السياق موجود: أنت تعرف لماذا تريد قاعدة الـ lint تلك، لأنك أمضيت ساعة هذا الصباح تشرح المنع لنفسك والآن تريد من الحاسوب أن يشرحه في المرة القادمة. وتعرف لماذا تريد خطّافًا يمنع الالتزام إذا تغيّرت لقطات الشاشة دون تفسير، ولماذا تريد كشف الكود الميت. كل فحص ساكن في هذا الدرس جواب عن سؤال طرحته أنت اليوم بالفعل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--the-static-layer-as-underlayment-p04",
+      "kicker": "النموذج",
+      "kicker_en": "The model",
+      "title": "طبقة تُفرش مرة وتعمل دائمًا",
+      "title_en": "Laid once, works under everything",
+      "items": [
+        "lint عند الكتابة والأنواع عند التحرير",
+        "الكود الميت عند الاستيراد",
+        "والخطّاف عند الالتزام"
+      ],
+      "narration": "فكّر في الفحوص الساكنة كطبقة أساس تُفرش تحت كل شيء: تضعها مرة واحدة فتعمل تحت كل ما عداها وتلتقط فئة محدّدة من الأخطاء قبل أن تنطلق أي من الحلقات الأغلى. الـ lint يلتقط الأنماط السيئة في لحظة الكتابة، والأنواع تلتقط عدم تطابق الأشكال في لحظة التحرير، وكشف الكود الميت يلتقط الملفات اليتيمة في لحظة الاستيراد، والخطّافات تلتقط الأخطاء في لحظة الالتزام، وفحص الأسرار يلتقط بيانات الاعتماد في لحظة الدفع. وكل واحد منها يعمل في نطاق المللي ثانية إلى الثواني، ولا شيء منها يحتاج متصفّحًا ولا قاعدة بيانات.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--the-static-layer-as-underlayment-p05",
+      "kicker": "في Shelf",
+      "kicker_en": "In Shelf",
+      "title": "سطح ملموس يتوسّع",
+      "title_en": "A concrete surface that grows",
+      "items": [
+        "قواعد مخصّصة وأعلام صارمة",
+        "وقائمة سماح للأسرار",
+        "وثلاثة أوامر تبدأ صغيرة"
+      ],
+      "narration": "في Shelf تصير تلك الطبقة ملموسة بمجرد أن تكمل مختبر الطبقة الساكنة: ملف إعداد الـ lint يحمل قواعد مخصّصة، وملف الأنواع يحمل الأعلام الصارمة، وملف كشف الكود الميت يخبر الأداة بما يُعدّ قابلًا للوصول، وخطّاف الالتزام يصل بين مرحلتين، وملف الأسرار يعرّف قائمة السماح. ويبدأ المشروع الأولي أصغر بثلاثة أوامر فقط، ثم يوسّع المختبر ذلك السطح بأمرين آخرين، فتنمو الطبقة بقدر ما تعرف سببه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--the-static-layer-as-underlayment-p06",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر",
+      "title_en": "Lab",
+      "title_px": 66,
+      "byline": "القسم التالي · مختبر",
+      "url": "/book/kinney/self-testing-ai-agents/lab-wire-the-static-layer-into-shelf/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم نصل إلى المختبر الذي يربط هذه الطبقة بـ Shelf قطعة قطعة.",
+      "reveal_at": "auto"
+    }
+  ]
+}

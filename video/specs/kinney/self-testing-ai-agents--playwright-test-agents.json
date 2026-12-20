@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--playwright-test-agents",
+  "book": "kinney",
+  "title": "Playwright Test Agents (وكلاء الاختبار في Playwright)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Playwright Test Agents",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--playwright-test-agents.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--playwright-test-agents-p01",
+      "kicker": "الجديد",
+      "kicker_en": "What changed",
+      "title": "ثلاثة وكلاء داخل الحلقة",
+      "title_en": "Three agents inside the loop",
+      "items": [
+        "ليس إكمالًا تلقائيًّا للكود",
+        "بل أدوات وتعليمات ومتصفّح",
+        "يشغّلون ويفحصون ويكرّرون"
+      ],
+      "narration": "أطلقت Playwright الإصدار واحد فاصلة ستة وخمسين بشيء جديد حقًّا: ثلاثة وكلاء مدمجين يمكنهم كتابة حزمة اختباراتك وصيانتها من داخل حلقة وكيل البرمجة. وليس هذا إكمالًا تلقائيًّا بمساعدة الذكاء الاصطناعي لكود الاختبار، بل وكلاء فعليون يملكون أدوات وتعليمات وقدرة على تشغيل متصفّح وفحص النتيجة والتكرار. وهذا يهمنا لأنه يغيّر شكل حلقة التغذية الراجعة: صارت طبقة التحقق شيئًا يمكن للوكيل بناؤه وصيانته لا مجرد استهلاكه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--playwright-test-agents-p02",
+      "kicker": "الأدوار",
+      "kicker_en": "The roles",
+      "title": "مخطِّط ومولِّد ومعالِج",
+      "title_en": "Planner, generator, healer",
+      "items": [
+        "المخطِّط يستكشف وينتج خطة",
+        "المولِّد يحوّلها إلى ملفات",
+        "والمعالِج يصلح الفاشل حتى ينجح"
+      ],
+      "narration": "يتولى كل وكيل مرحلة واحدة من دورة حياة الاختبار. المخطِّط يستكشف تطبيقك في متصفّح حقيقي وينتج خطة اختبار منظمة. والمولِّد يأخذ تلك الخطة ويحوّلها إلى ملفات اختبار قابلة للتنفيذ، ويتحقق من المحددات والتأكيدات أثناء ذلك. والمعالِج يشغّل اختبارًا فاشلًا، ويفحص الواجهة الحالية، ويصلح الاختبار، ويعيد التشغيل حتى ينجح، أو يعلّمه ليتخطّاه إن بدت الوظيفة نفسها معطلة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--playwright-test-agents-p03",
+      "kicker": "التركيب",
+      "kicker_en": "Composition",
+      "title": "خط أنابيب بلا محدد واحد",
+      "title_en": "A pipeline with no locator written",
+      "items": [
+        "كل وكيل يعمل وحده",
+        "وربط الثلاثة يعطي الخط",
+        "من تطبيقي إلى حزمة ناجحة"
+      ],
+      "narration": "الفكرة الأساسية أن الوكلاء قابلون للتركيب: لا يحتاج المخطِّط إلى المولِّد، ولا يحتاج المعالِج إلى أي منهما. لكنك إن ربطت الثلاثة حصلت على خط أنابيب يمتد من هذا تطبيقي، إلى هذه حزمة اختبارات ناجحة، إلى الاختبارات ما زالت تنجح بعد إعادة الهيكلة، دون أن تكتب محددًا واحدًا بيدك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--playwright-test-agents-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "title": "أدوات لا سحر",
+      "title_en": "Tools, not magic",
+      "items": [
+        "ملفات اختبار حقيقية",
+        "اقرأ المخرجات وحرّرها وأودِعها",
+        "وراجع الفروق قبل إعادة التشغيل"
+      ],
+      "narration": "هؤلاء الوكلاء أدوات لا سحر. ينتجون ملفات اختبار حقيقية، بنفس كتل الاختبار وتأكيدات التوقّع والمحددات التي كنت ستكتبها يدويًّا. فيمكنك بل وينبغي لك أن تقرأ المخرجات وتحرّرها وتودِعها، فهم مسرّعات للحلقة وليسوا بديلًا عن فهم ما تفعله الاختبارات. وإن تعطّل وكيل أو أخطأ فأعد تشغيله، لكن راجع الفروق أولًا، لأن تشغيلًا جزئيًّا ربما عدّل ملفات بالفعل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--playwright-test-agents-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "مختبر",
+      "title_en": "Lab",
+      "title_px": 66,
+      "byline": "القسم التالي · مختبر",
+      "url": "/book/kinney/self-testing-ai-agents/lab-generate-and-heal-with-playwright-agents/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "إلى المختبر الآن: ولّد واشفِ بيديك، وراجع ما ينتجه الوكلاء.",
+      "reveal_at": "auto"
+    }
+  ]
+}

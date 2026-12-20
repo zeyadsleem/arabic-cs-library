@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--text-styles-and-font-families",
- "book": "kinney",
- "title": "Text Styles and Font Families (أنماط النص وعائلات الخطوط)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--text-styles-and-font-families.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--text-styles-and-font-families-p01",
-   "kicker": "العائلات",
-   "kicker_en": "Families",
-   "title": "خط لكل دور",
-   "title_en": "A font per role",
-   "items": [
-    "عائلة للنصّ",
-    "وأخرى للعناوين",
-    "وثالثة للشيفرة"
-   ],
-   "narration": "تبدأ من العائلات: عائلة للنصّ الطويل، وأخرى للعناوين، وثالثة للشيفرة إن كانت عندك. والقرار المهم أن تحدّدها في مكان واحد، فتصير تغييرًا واحدًا حين تريد تبديل خط، لا بحثًا في كل موضع كتبت فيه اسمه.",
-   "duration": 17.9,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--text-styles-and-font-families",
+  "book": "kinney",
+  "title": "Text Styles and Font Families (أنماط النص وعائلات الخطوط)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--text-styles-and-font-families-p02",
-   "kicker": "المقاس",
-   "kicker_en": "Size",
-   "title": "سلّم أحجام",
-   "title_en": "A scale of sizes",
-   "items": [
-    "أحجام متدرّجة",
-    "لا قيم عشوائية",
-    "فتُقرأ الصفحة كوحدات"
-   ],
-   "narration": "بعد العائلة يأتي الحجم: سلّم متدرّج بدلًا من قيم تختارها بالذوق في كل موضع. والسلّم هو ما يجعل الصفحة تبدو وحدات متسقة، لأن الفرق بين عنوان وفقرة يصير نسبة معروفة لا رقمًا اخترته في لحظة.",
-   "duration": 17.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--text-styles-and-font-families-p03",
-   "kicker": "الوزن",
-   "kicker_en": "Weight",
-   "title": "الوزن والتباعد",
-   "title_en": "Weight and spacing",
-   "items": [
-    "وزن للتمييز",
-    "وتباعد أسطر للقراءة",
-    "فيتغيّر الأثر"
-   ],
-   "narration": "الوزن والتباعد يفعلان أكثر مما يُظنّ: وزن أثقل يميّز عنوانًا بلا تغيير حجمه، وتباعد أوسع يجعل النصّ الطويل مقروءًا. وهما قراران لا يظهران في الشكل وحده، بل في الراحة التي يشعر بها من يقرأ.",
-   "duration": 17.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--text-styles-and-font-families.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--text-styles-and-font-families-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "نظام طباعة صغير",
-   "title_en": "A small type system",
-   "items": [
-    "عائلات قليلة",
-    "وسلّم معروف",
-    "فلا قرارات في كل موضع"
-   ],
-   "narration": "الأثر أن عندك نظام طباعة صغيرًا: عائلات قليلة، وسلّم أحجام معروف، وقواعد للوزن والتباعد. وبهذا تختفي القرارات الصغيرة من كل صفحة، ويصير السؤال كيف تُعرض هذه الفكرة لا أي حجم أكتبه هنا.",
-   "duration": 16.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--text-styles-and-font-families-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "تباعد الأسطر وتباعد الأحرف",
-   "title_en": "Line Spacing and Letter Spacing",
-   "title_px": 88,
-   "byline": "القسم التالي · تباعد الأسطر وتباعد الأحرف",
-   "url": "/book/kinney/tailwind/line-spacing-and-letter-spacing/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى تباعد الأسطر وتباعد الأحرف.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--text-styles-and-font-families-p01",
+      "kicker": "العائلات",
+      "kicker_en": "Families",
+      "title": "خط لكل دور",
+      "title_en": "A font per role",
+      "items": [
+        "عائلة للنصّ",
+        "وأخرى للعناوين",
+        "وثالثة للشيفرة"
+      ],
+      "narration": "تبدأ من العائلات: عائلة للنصّ الطويل، وأخرى للعناوين، وثالثة للشيفرة إن كانت عندك. والقرار المهم أن تحدّدها في مكان واحد، فتصير تغييرًا واحدًا حين تريد تبديل خط، لا بحثًا في كل موضع كتبت فيه اسمه.",
+      "duration": 17.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--text-styles-and-font-families-p02",
+      "kicker": "المقاس",
+      "kicker_en": "Size",
+      "title": "سلّم أحجام",
+      "title_en": "A scale of sizes",
+      "items": [
+        "أحجام متدرّجة",
+        "لا قيم عشوائية",
+        "فتُقرأ الصفحة كوحدات"
+      ],
+      "narration": "بعد العائلة يأتي الحجم: سلّم متدرّج بدلًا من قيم تختارها بالذوق في كل موضع. والسلّم هو ما يجعل الصفحة تبدو وحدات متسقة، لأن الفرق بين عنوان وفقرة يصير نسبة معروفة لا رقمًا اخترته في لحظة.",
+      "duration": 17.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--text-styles-and-font-families-p03",
+      "kicker": "الوزن",
+      "kicker_en": "Weight",
+      "title": "الوزن والتباعد",
+      "title_en": "Weight and spacing",
+      "items": [
+        "وزن للتمييز",
+        "وتباعد أسطر للقراءة",
+        "فيتغيّر الأثر"
+      ],
+      "narration": "الوزن والتباعد يفعلان أكثر مما يُظنّ: وزن أثقل يميّز عنوانًا بلا تغيير حجمه، وتباعد أوسع يجعل النصّ الطويل مقروءًا. وهما قراران لا يظهران في الشكل وحده، بل في الراحة التي يشعر بها من يقرأ.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--text-styles-and-font-families-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "نظام طباعة صغير",
+      "title_en": "A small type system",
+      "items": [
+        "عائلات قليلة",
+        "وسلّم معروف",
+        "فلا قرارات في كل موضع"
+      ],
+      "narration": "الأثر أن عندك نظام طباعة صغيرًا: عائلات قليلة، وسلّم أحجام معروف، وقواعد للوزن والتباعد. وبهذا تختفي القرارات الصغيرة من كل صفحة، ويصير السؤال كيف تُعرض هذه الفكرة لا أي حجم أكتبه هنا.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--text-styles-and-font-families-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "تباعد الأسطر وتباعد الأحرف",
+      "title_en": "Line Spacing and Letter Spacing",
+      "title_px": 88,
+      "byline": "القسم التالي · تباعد الأسطر وتباعد الأحرف",
+      "url": "/book/kinney/tailwind/line-spacing-and-letter-spacing/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى تباعد الأسطر وتباعد الأحرف.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--visual-regression-as-a-feedback-loop",
+  "book": "kinney",
+  "title": "Visual Regression as a Feedback Loop (الانحدار البصري كحلقة تغذية راجعة)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Visual Regression as a Feedback Loop",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--visual-regression-as-a-feedback-loop.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--visual-regression-as-a-feedback-loop-p01",
+      "kicker": "إعادة التأطير",
+      "kicker_en": "The reframe",
+      "title": "ليست بوابة CI بالدرجة الأولى",
+      "title_en": "Not a CI gate first",
+      "items": [
+        "أضيق حلقة تغذية راجعة",
+        "تخبر الوكيل أن التغيير يبدو خاطئًا",
+        "بطرق لا يلتقطها تأكيد"
+      ],
+      "narration": "أمضيت سنوات أعتبر فيها اختبار الانحدار البصري شأنًا يخصّ التكامل المستمر وحده: تُودِع لقطة، ثم يقارنها البناء باللقطة في التشغيل التالي ويفشل إن وُجد اختلاف، ميزة لطيفة إن توفّرت ومزعجة بعض الشيء في صيانتها. ثم بدأت أستخدم الوكلاء بجدّية فانقلب الأمر: لم يعد الانحدار البصري بوابة بالدرجة الأولى، بل صار أضيق حلقة تغذية راجعة أملكها لأخبر الوكيل أن تغييره يبدو خاطئًا بطرق لن يلتقطها أي تأكيد.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--visual-regression-as-a-feedback-loop-p02",
+      "kicker": "الخطآن",
+      "kicker_en": "The two errors",
+      "title": "سلوك ومظهر",
+      "title_en": "Behaviour and appearance",
+      "items": [
+        "خطأ سلوك تلتقطه الاختبارات",
+        "وخطأ مظهر لا يلتقطه شيء",
+        "حتى تضيف فرق لقطة"
+      ],
+      "narration": "عندما يلمس وكيل واجهة المستخدم يوجد نوعان من الخطأ. الأول خطأ في السلوك: زرّ لا يُرسل، أو نموذج لا يتحقّق، أو رابط يقود إلى المكان الخطأ، وهذه تلتقطها اختبارات Playwright. والثاني خطأ في المظهر: الزرّ موجود ويُرسل فعلًا، لكنه أطول بثلاثة بكسلات مما كان فأصبحت البطاقة تفيض، أو صار النص أبيض على أبيض بسبب مشكلة في التتالي. ولا شيء في مجموعة اختباراتك يلتقط ذلك، لأن لا اختبار يؤكّد على المظهر البصري، إلى أن تضيف فرق لقطة شاشة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--visual-regression-as-a-feedback-loop-p03",
+      "kicker": "الإشارة",
+      "kicker_en": "The signal",
+      "title": "فرق مقروء بالنسبة للوكيل",
+      "title_en": "A diff the agent can read",
+      "items": [
+        "غيّرت المكوّن فاختلفت اللقطة",
+        "أهذا مقصود؟",
+        "والجواب إصلاح أو تحديث أساس"
+      ],
+      "narration": "الآن صار لدى الوكيل إشارة: لقد غيّرت مكوّن الزر، ولقطة صفحة الرفّ مختلفة، وهذا هو الفرق، فهل كان ذلك مقصودًا؟ في معظم الأحيان يكون الجواب لا، أصلحه من فضلك، وأحيانًا يكون نعم، حدّث الأساس. وفي الحالتين يعرف الوكيل أن شيئًا قد حدث لن تشير إليه أي اختبارات وظيفية. والجزء الذي لم أتوقّعه أن الفرق مقروء بالنسبة للوكيل: تمرّر فرقًا بصريًّا إلى وكيل يقرأ الصور فيخبرك بلغة واضحة بما تغيّر، وهذه تغذية راجعة قابلة للتنفيذ دون إنسان في الحلقة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--visual-regression-as-a-feedback-loop-p04",
+      "kicker": "الأداة",
+      "kicker_en": "The tool",
+      "title": "تأكيد اللقطات المدمج",
+      "title_en": "The built-in screenshot assertion",
+      "items": [
+        "مجاني ويعمل محليًّا",
+        "واللقطات تُودَع في git",
+        "ويكفي لحلقة التطوير"
+      ],
+      "narration": "يملك Playwright تأكيدًا على لقطات الشاشة يكفي لبناء مجموعة انحدار بصري حقيقية عليه. ليس بلمعان الأدوات التجارية المدفوعة، لكنه مجاني، ويعمل محليًّا، ويُودِع اللقطات في git إلى جانب الشيفرة، ويفعل بالضبط ما نحتاجه لحلقة التغذية الراجعة أثناء التطوير. وهو الأداة التي سنستخدمها لكل الانحدار البصري في هذه الورشة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--visual-regression-as-a-feedback-loop-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الحل",
+      "title_en": "Solution",
+      "title_px": 66,
+      "byline": "القسم التالي · الحل",
+      "url": "/book/kinney/self-testing-ai-agents/wire-visual-regression-into-the-dev-loop-solution/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم يأتي المختبر الذي يربط هذه البوابة بـ Shelf، والحل بعده.",
+      "reveal_at": "auto"
+    }
+  ]
+}

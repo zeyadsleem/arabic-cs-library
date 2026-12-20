@@ -1,0 +1,86 @@
+{
+  "id": "kinney/self-testing-ai-agents--lab-add-performance-budgets-to-shelf",
+  "book": "kinney",
+  "title": "Lab (مختبر)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Lab: Add Performance Budgets to Shelf",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--lab-add-performance-budgets-to-shelf.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-add-performance-budgets-to-shelf-p01",
+      "kicker": "المهمة",
+      "kicker_en": "The task",
+      "title": "فحصان فقط",
+      "title_en": "Just two checks",
+      "items": [
+        "الحزمة المشحونة لم تصبح أثقل",
+        "والمسار المهم لم يصبح أبطأ",
+        "وهذا يكفي"
+      ],
+      "narration": "ستضيف إلى Shelf فحصين: فحصًا يقول إن حزمة العميل المشحونة لم تصبح أثقل بهدوء، وفحصًا يقول إن هذا المسار أو هذا التفاعل المهم لم يصبح أبطأ بهدوء. وهذا يكفي لتحويل الأداء من طموح غامض إلى حلقة تغذية راجعة حقيقية.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-add-performance-budgets-to-shelf-p02",
+      "kicker": "المسبق",
+      "kicker_en": "Prerequisite",
+      "title": "اقصد النسخة الصغيرة",
+      "title_en": "Build the small version on purpose",
+      "items": [
+        "لا منصة أداء كاملة",
+        "ميزانيتان فقط",
+        "وابدأ من درس الميزانيات"
+      ],
+      "narration": "أكمل درس ميزانيات الأداء كحلقة تغذية راجعة أولًا، فهذا المختبر يفترض أنك تبني عمدًا النسخة الصغيرة ذات الميزانيتين، لا منصة أداء كاملة. والقصد أن تخرج بحلقة تعمل اليوم لا بمشروع رصد يكبر ويُؤجَّل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--lab-add-performance-budgets-to-shelf-p03",
+      "kicker": "ما تضيفه",
+      "kicker_en": "What you add",
+      "title": "خمس قطع متعاونة",
+      "title_en": "Five cooperating pieces",
+      "items": [
+        "بناء الإحصاءات وملف الميزانيات",
+        "سكربت الفحص ومواصفة الوقت",
+        "وأوامر التشغيل"
+      ],
+      "narration": "بادئ Shelf لا يتضمّن حلقة ميزانيات الأداء، وهذا المختبر هو حيث تضيف بناء الإحصاءات، وملف الميزانيات، وسكربت الفحص، ومواصفة وقت التشغيل، وأوامر التشغيل. ثبّت اعتماد بناء الإحصاءات أولًا، ثم ابنِ القطع واحدة فوق الأخرى حتى تعمل الحلقة من طرفها إلى طرفها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--lab-add-performance-budgets-to-shelf-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر",
+      "title_en": "Failure Dossiers: What Agents Actually Need From a Red Build",
+      "title_px": 56,
+      "byline": "القسم التالي · ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر",
+      "url": "/book/kinney/self-testing-ai-agents/failure-dossiers-what-agents-actually-need-from-a-red-build/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "ثم ننتقل إلى ما يفعله الوكيل حين يصير البناء أحمر: ملفّات الفشل.",
+      "reveal_at": "auto"
+    }
+  ]
+}

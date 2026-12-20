@@ -1,0 +1,106 @@
+{
+ "id": "kinney/react-typescript--typescript-type-inference-mastery",
+ "book": "kinney",
+ "title": "Type Inference (استنتاج الأنواع)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-type-inference-mastery.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-inference-mastery-p01",
+   "kicker": "القاعدة الذهبية",
+   "kicker_en": "The golden rule",
+   "title": "صريح عند الحدود",
+   "title_en": "Explicit at the boundaries",
+   "items": [
+    "كن صريحًا عند الحدود",
+    "وضمنيًّا في التنفيذ",
+    "فلا تكتب ما يعرفه المصرِّف"
+   ],
+   "narration": "الأمر المهمّ في استنتاج الأنواع قاعدة واحدة: كن صريحًا عند الحدود وضمنيًّا في التنفيذ. فالحدود هي ما يراه غيرك: معاملات الدوال وخصائص المكوّنات وتصديرات الوحدات. وأما داخل الدالة فالمصرِّف يعرف ما يجري، وكتابة الأنواع فيه تكرار لا يضيف شيئًا.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-inference-mastery-p02",
+   "kicker": "حين يعرف",
+   "kicker_en": "When it knows",
+   "title": "اتركه يستنتج",
+   "title_en": "Let it infer",
+   "items": [
+    "متغيّر يُهيّأ بقيمة",
+    "وأنواع إرجاع الدوال البسيطة",
+    "ومعالِجات الأحداث في JSX"
+   ],
+   "narration": "ثمة مواضع تثق فيها بالاستنتاج بلا قلق: المتغيّر الذي يُهيّأ بقيمة يعرف نوعها، وأنواع إرجاع الدوال البسيطة، ودوال المصفوفات التمريرية، ومعالِجات الأحداث في JSX التي يستنتجها من اسم الحدث نفسه. وكتابة الأنواع في هذه المواضع تُطيل الشيفرة بلا فائدة.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-inference-mastery-p03",
+   "kicker": "حين تكون صريحًا",
+   "kicker_en": "When to be explicit",
+   "title": "معاملات وخصائص وفارغ",
+   "title_en": "Parameters, props, empty values",
+   "items": [
+    "معاملات الدوال تحتاج نوعًا",
+    "وخصائص المكوّنات كذلك",
+    "والمصفوفة الفارغة تُستنتج خطأً بلا نوع"
+   ],
+   "narration": "أما مواضع الصراحة فهي معاملات الدوال، إذ لا شيء يعرف به المصرِّف ما تتوقّعه، وخصائص المكوّنات التي تشكّل عقد المكوّن مع مستخدميه، والمصفوفات والكائنات الفارغة التي يستنتجها المصرِّف نوعًا واسعًا بلا فائدة، وأنواع الاتحادات التي تريد تقييد القيم بها.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-type-inference-mastery-p04",
+   "kicker": "أخطاء شائعة",
+   "kicker_en": "Common bugs",
+   "title": "التوسيع وما يشبهه",
+   "title_en": "Widening and its neighbours",
+   "items": [
+    "القيمة الحرفية تتوسّع إلى نصّ عام",
+    "وخصائص الكائنات تُستنتج واسعة",
+    "ومعامل satisfies يضبط ذلك"
+   ],
+   "narration": "أكثر أخطاء الاستنتاج شيوعًا التوسيع: أن تُستنتج القيمة الحرفية نصًّا عامًّا فتفقد دقّتها، وأن تُستنتج خصائص الكائنات واسعة أكثر مما تريد، وأن يعود نوع إرجاع لا يقصد. وقد أضاف TypeScript معامل satisfies ليضبط الاستنتاج مع القيد، فتحصل على فحص القيمة وعلى نوعها الدقيق في الوقت نفسه.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-type-inference-mastery-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تركيبات الخصائص والأنواع الاتحادية",
+   "title_en": "Prop Combinations and Unions",
+   "title_px": 80,
+   "byline": "القسم التالي · تركيبات الخصائص والأنواع الاتحادية",
+   "url": "/book/kinney/react-typescript/prop-combinations-and-unions/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى تركيبات الخصائص والأنواع الاتحادية.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

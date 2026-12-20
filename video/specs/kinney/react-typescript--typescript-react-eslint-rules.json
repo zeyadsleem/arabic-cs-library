@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--typescript-react-eslint-rules",
+ "book": "kinney",
+ "title": "ESLint Rules (قواعد ESLint)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--typescript-react-eslint-rules.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-eslint-rules-p01",
+   "kicker": "حارس ثابت",
+   "kicker_en": "A static guard",
+   "title": "قواعد تُمسك الخطأ قبل التشغيل",
+   "title_en": "Rules that catch it first",
+   "items": [
+    "كل قاعدة بمستوى تحذير أو خطأ",
+    "وتعمل قبل أن تُشغّل التطبيق",
+    "فتمنع أخطاء React الشائعة"
+   ],
+   "narration": "هذه القواعد تعمل قبل أن تشغّل التطبيق، فتمنع أخطاء React الشائعة بدل أن تكتشفها في المتصفّح. ولكل قاعدة مستوى: خطأ يوقف الفحص، أو تحذير ينبّهك. ومعرفتها تفيدك حتى لو لم تكتب الإعداد بنفسك، لأنك سترى رسائلها كثيرًا.",
+   "duration": 23.1,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-eslint-rules-p02",
+   "kicker": "أخطاء JSX",
+   "kicker_en": "JSX mistakes",
+   "title": "مفاتيح وخصائص مكرّرة",
+   "title_en": "Keys and duplicate props",
+   "items": [
+    "لكل عنصر في مصفوفة مفتاح فريد",
+    "ولا خصائص مكرّرة في العنصر",
+    "ولا مكوّن غير معرَّف"
+   ],
+   "narration": "أشهر ما تمسكه هذه القواعد داخل JSX: العناصر التي تُصيَّر في مصفوفة أو مكرّر بلا مفتاح فريد، والخصائص المكرّرة في العنصر نفسه، والمكوّن غير المعرَّف الذي يكون في الغالب خطأ إملائيًا في اسمه، والتعليق الذي يُكتب كنص فيظهر على الشاشة للمستخدم.",
+   "duration": 25.6,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-eslint-rules-p03",
+   "kicker": "أمان ووصول",
+   "kicker_en": "Safety and access",
+   "title": "روابط وخصائص DOM",
+   "title_en": "Links and DOM props",
+   "items": [
+    "الرابط الذي يفتح في تبويب جديد يحتاج حماية",
+    "ولا يُجمع المحتوى الخام مع الأبناء",
+    "واسم الخاصية كما يعرفه DOM"
+   ],
+   "narration": "في الأمان تطلب القواعد حمايةً للرابط الذي يفتح في تبويب جديد، فلا يُترك التبويب الجديد يتحكّم في صفحتك. وتمنع جمع المحتوى الخام مع الأبناء في عنصر واحد لأن React لا يعرف أيّهما يصيّر، وتمنع الكيانات غير المهرَّبة التي تظهر كرموز على الشاشة، وتلتقط اسم الخاصية الذي تكتبه كما في HTML بدل اسمه في DOM.",
+   "duration": 33.8,
+   "reveal_at": "auto",
+   "code": "<a href=\"https://example.com\"\n   target=\"_blank\"\n   rel=\"noopener noreferrer\">",
+   "code_caption": "الرابط الجديد يحتاج rel=\"noopener noreferrer\""
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-typescript-react-eslint-rules-p04",
+   "kicker": "الخُطّافات",
+   "kicker_en": "Hooks",
+   "title": "قاعدتان لا تُعطَّلان",
+   "title_en": "Two rules never turned off",
+   "items": [
+    "react-hooks/rules-of-hooks: خطأ",
+    "react-hooks/exhaustive-deps: تحذير",
+    "والأولى لا تُعطَّل أبدًا"
+   ],
+   "narration": "أهمّ قاعدتين في الملف هما قاعدتا الخُطّافات: الأولى تفرض ألّا تُستدعى الخُطّافات إلا في المستوى الأعلى من المكوّن وألّا تُستدعى إلا من دالة React، وهي حاسمة لأن ترتيب الخُطّافات هو ما يربط الحالة بالمكوّن. والثانية تحذّر حين تنقص الاعتماديات في قوائم الاعتماديات، فتمنع الأخطاء الناتجة عن الإغلاقات القديمة التي تقرأ قيمة لم تعد صحيحة.",
+   "duration": 33.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-typescript-react-eslint-rules-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "استنتاج الأنواع",
+   "title_en": "Type Inference",
+   "title_px": 88,
+   "byline": "القسم التالي · استنتاج الأنواع",
+   "url": "/book/kinney/react-typescript/typescript-type-inference-mastery/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى استنتاج الأنواع: متى تتركه ومتى تكون صريحًا.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

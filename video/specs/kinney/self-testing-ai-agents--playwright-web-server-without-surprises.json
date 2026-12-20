@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--playwright-web-server-without-surprises",
+  "book": "kinney",
+  "title": "Configuring the Web Server (تهيئة خادم الويب)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Configuring the Web Server",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--playwright-web-server-without-surprises.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--playwright-web-server-without-surprises-p01",
+      "kicker": "العقد",
+      "kicker_en": "The contract",
+      "title": "مشغّل عمليات مع فحص جاهزية",
+      "title_en": "A process launcher with a readiness check",
+      "items": [
+        "شغّل الأمر",
+        "انتظر المنفذ أو العنوان",
+        "ثم شغّل الاختبارات وأوقف العملية"
+      ],
+      "narration": "معظم مشكلات خادم الاختبار لا تبدو في ظاهرها مشكلات خادم: تبدو كاختبار متقلّب، أو تطبيق يعمل محليًا ولا يعمل في التكامل المستمر، أو خادم يعلن جاهزيته والصفحة ليست جاهزة. والواقع أن هذا الخيار يجيب عن سؤالين فقط: أي عملية ينبغي أن تكون عاملة قبل أن تبدأ المجموعة، وكيف نعرف أنها جاهزة؟ فهو مشغّل عمليات مع فحص جاهزية، لا نظام نشر ولا تهيئة بيانات.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--playwright-web-server-without-surprises-p02",
+      "kicker": "الأشكال",
+      "kicker_en": "The shapes",
+      "title": "عملية أو عمليتان أو هدف منشور",
+      "title_en": "One process, two, or a hosted target",
+      "items": [
+        "تطبيق واحد وعملية واحدة",
+        "أو واجهة وخلفية في قائمة",
+        "أو هدف مستضاف بلا خادم"
+      ],
+      "narration": "معظم الإعدادات الحقيقية تقع في ثلاثة أشكال. تطبيق واحد وعملية واحدة، وهو التدفق المعتاد في أطر الواجهة الحديثة. وواجهة أمامية مع خلفية، فتقبل التهيئة قائمة من عمليتين، وهنا يهمّ أن تسمّي كل واحدة كي تفهم سجلاتها المتشابكة. وهدف منشور أصلًا، كعنوان معاينة أو بيئة تجريبية، فوجّه العنوان إليه ولا تضف خادمًا محليًّا مزيفًا لمجرد التماثل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--playwright-web-server-without-surprises-p03",
+      "kicker": "المزالق",
+      "kicker_en": "The traps",
+      "title": "الجاهزية ليست جاهزية الصفحة",
+      "title_en": "Ready is not the same as rendered",
+      "items": [
+        "المنفذ يعني أنه يستمع",
+        "والعنوان يعني أنه يستجيب",
+        "ورموز الخطأ تُحتسب جاهزية"
+      ],
+      "narration": "أول مزلق يستحق الحفظ هو الفرق بين المنفذ والعنوان: المنفذ ينتظر أن يقبل شيء اتصالات، والعنوان ينتظر رمز حالة مسموحًا، والرموز المسموحة أوسع مما يتوقع الناس، فحتى رموز الرفض تُحتسب جاهزية. وهذا مقصود: السؤال هل الخادم يستمع ويستجيب، لا هل رسم التطبيق الصفحة التي أردتها. فإن كان للتطبيق نقطة صحة أو تسخين، فاستهدف العنوان لا المنفذ.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--playwright-web-server-without-surprises-p04",
+      "kicker": "الخيارات",
+      "kicker_en": "The options",
+      "title": "دليل وبيئة وإعادة استخدام",
+      "title_en": "Working directory, environment, reuse",
+      "items": [
+        "دليل البدء يخالف الافتراضي في المستودع الأحادي",
+        "وبيئة الاختبار صغيرة وصريحة",
+        "وإعادة الاستخدام محليًا لا في CI"
+      ],
+      "narration": "قائمة الخيارات أطول من حاجة الفريق المتوسط. دليل البدء يعود افتراضيًا إلى دليل التهيئة، وهو خاطئ في مستودع أحادي كبير، فاضبطه عن قصد. والبيئة ترث بيئة العملية ويضاف إليها علم ثابت يقول إن التطبيق يعمل تحت الاختبار، فاستخدمها لأعلام صغيرة صريحة لا لنسخ تهيئة الإنتاج. وإعادة استخدام خادم قائم تناسب العمل المحلي، ولا تناسب التكامل المستمر حيث تريد خادمًا نقيًّا في كل مرة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--playwright-web-server-without-surprises-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المصادقة بحالة التخزين",
+      "title_en": "Storage State Authentication",
+      "title_px": 80,
+      "byline": "القسم التالي · المصادقة بحالة التخزين",
+      "url": "/book/kinney/self-testing-ai-agents/storage-state-authentication/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن يعمل الخادم بلا مفاجآت، يأتي السؤال التالي: كيف يدخل الاختبار إلى تطبيق محمي؟ الجواب في المصادقة بحالة التخزين.",
+      "reveal_at": "auto"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--creating-todos-post-typescript",
+ "book": "kinney",
+ "title": "Sending Data (إرسال البيانات)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--creating-todos-post-typescript.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-creating-todos-post-typescript-p01",
+   "kicker": "تدفّق الإنشاء",
+   "kicker_en": "The create flow",
+   "title": "ستّ خطوات بين الضغط والظهور",
+   "title_en": "Six steps, one press",
+   "items": [
+    "كتابة ثم تحقّق من المدخلات",
+    "ثم طلب POST إلى الواجهة",
+    "ثم تحديث الحالة والتغذية الراجعة"
+   ],
+   "narration": "حين يكتب المستخدم مهمة ويضغط الإرسال يجري تدفّق من ستّ خطوات: تحقّق من المدخلات، ثم طلب POST إلى الواجهة البرمجية، ثم معالجة الاستجابة، ثم تحديث الحالة المحلية، ثم تغذية راجعة للمستخدم. ولكل خطوة شكل بياناتها، وTypeScript يجعل هذا الشكل صريحًا من حقل الإدخال حتى استجابة الخادم.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-creating-todos-post-typescript-p02",
+   "kicker": "الطلب الأساسي",
+   "kicker_en": "The plain request",
+   "title": "أرسل وانتظر الردّ",
+   "title_en": "Send and await",
+   "items": [
+    "جسم الطلب بنوع معروف",
+    "والاستجابة بنوع آخر",
+    "والخادم قد يرفض"
+   ],
+   "narration": "أبسط صورة أن ترسل الجسم بنوع معروف وتنتظر استجابة بنوع آخر: الحقل الذي يكتبه المستخدم لا يشمل المعرّف ولا وقت الإنشاء، فالخادم هو من يضيفهما. ولهذا يكون نوع المُرسَل أقلّ من نوع المهمة الكاملة، وهذا التفريق يمنعك من إرسال معرّف لم يولّده أحد.",
+   "duration": 26.9,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-creating-todos-post-typescript-p03",
+   "kicker": "التحديث المتفائل",
+   "kicker_en": "Optimistic update",
+   "title": "أظهرها قبل أن تصل",
+   "title_en": "Show it before it lands",
+   "items": [
+    "أضف المهمة فورًا بمعرّف مؤقّت",
+    "ثم استبدلها بما يعيده الخادم",
+    "وإن فشل الطلب فارجع"
+   ],
+   "narration": "لتجربة أسرع تُعرض المهمة فورًا بمعرّف مؤقّت قبل أن يعود الخادم، ثم تُستبدل بما يعيده عند النجاح. والفشل هو نصف النمط: إن رفض الخادم الطلب وجب حذف المهمة المؤقّتة وإبلاغ المستخدم، وإلا بقيت مهمة في الشاشة لا وجود لها في الخادم.",
+   "duration": 25.6,
+   "reveal_at": "auto",
+   "code": "const res = await fetch(\"/todos\", {\n  method: \"POST\",\n  body: JSON.stringify({ title }),\n})",
+   "code_caption": "الإرسال يعيد نوعًا مختلفًا عن المُرسَل"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-creating-todos-post-typescript-p04",
+   "kicker": "ما بعد الإرسال",
+   "kicker_en": "After the send",
+   "title": "تحقّق هنا وهناك",
+   "title_en": "Validate here and there",
+   "items": [
+    "تحقّق في المتصفّح قبل الإرسال",
+    "ولا تعتمد عليه وحده",
+    "فالخادم يرفض أيضًا"
+   ],
+   "narration": "التحقّق يجري في مكانين: في المتصفّح قبل الإرسال ليعرف المستخدم الخطأ بسرعة، وفي الخادم لأن المتصفّح ليس موضع ثقة. وحين يرفض الخادم يعيد تفاصيل الرفض، فتعرضها بجانب الحقل الذي سببها لا كرسالة عامة. ويمكن جمع المنطق كله في خطّاف مخصّص يعيد حالة الإرسال وأخطاءه.",
+   "duration": 27.5,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-creating-todos-post-typescript-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "طلبات DELETE وتنظيف الحالة",
+   "title_en": "DELETE Requests and State Cleanup",
+   "title_px": 88,
+   "byline": "القسم التالي · طلبات DELETE وتنظيف الحالة",
+   "url": "/book/kinney/react-typescript/deleting-todos-state-cleanup/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى طلبات DELETE وتنظيف الحالة.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

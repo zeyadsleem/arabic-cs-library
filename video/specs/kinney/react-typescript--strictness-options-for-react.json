@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--strictness-options-for-react",
+ "book": "kinney",
+ "title": "Strictness Options for React (خيارات الصرامة في React)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--strictness-options-for-react.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-strictness-options-for-react-p01",
+   "kicker": "إنذار مبكر",
+   "kicker_en": "An early alarm",
+   "title": "أخطاء تُلتقط قبل الإنتاج",
+   "title_en": "Caught before production",
+   "items": [
+    "الصرامة ليست ترفًا في فحص الأنواع",
+    "بل إنذار مبكر لأخطاء وقت التشغيل",
+    "تظهر بعد أن ينقر المستخدم بعيدًا"
+   ],
+   "narration": "الوضع الصارم في TypeScript لا يقتصر على إرضاء فحص الأنواع، بل يلتقط الأخطاء الدقيقة التي كانت ستمرّ لتصيب يومًا ما في ساعة متأخرة. وحين تبني تطبيقات React، تعمل بعض خيارات الصرامة كإنذار مبكر من نوع الأخطاء التي تجعل المستخدمين ينقرون بعيدًا ويجعل المهندسين يتساءلون عن قراراتهم.",
+   "duration": 28.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-strictness-options-for-react-p02",
+   "kicker": "الخيارات الأربعة",
+   "kicker_en": "The four options",
+   "title": "ما يستحقّ التفعيل أولًا",
+   "title_en": "What to turn on first",
+   "items": [
+    "خيار واحد يفعّل معظم الفحوص",
+    "وآخر يوقف تخمين الأنواع",
+    "وثالث يجبرك على تبنّي حالة الغياب"
+   ],
+   "narration": "ليست جميع خيارات الصرامة متساوية: بعضها يلتقط أخطاء حرجة وبعضها إصرار على التفاصيل. وفي تطبيقات React تقدّم أربعة خيارات أكبر قيمة: الخيار الجامع الذي يفعّل معظم الفحوص دفعة واحدة، ومنع النوع الضمني المفتوح الذي يوقف تخمين الأنواع، وفحص الغياب الذي يميّز بين النوع وبينه وبين الغياب، ثم إلزام كل مسار بإرجاع قيمة وأمان توقيعات الدوال. وأكثرها أثرًا في React هو فحص الغياب، لأنه يمسّ الخصائص الاختيارية واستجابات الشبكة والحالة غير المتزامنة.",
+   "duration": 44.4,
+   "reveal_at": "auto",
+   "code": "\"strict\": true\n\"noImplicitAny\": true\n\"strictNullChecks\": true\n\"noImplicitReturns\": true\n\"strictFunctionTypes\": true",
+   "code_caption": "الخيارات الخمسة في tsconfig.json"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-strictness-options-for-react-p03",
+   "kicker": "التبنّي التدريجي",
+   "kicker_en": "Gradual adoption",
+   "title": "مفتاح بعد مفتاح",
+   "title_en": "One switch at a time",
+   "items": [
+    "ابدأ بـ noImplicitAny",
+    "ثم أضف strictNullChecks",
+    "ثم noImplicitReturns و strictFunctionTypes"
+   ],
+   "narration": "تفعيل الصرامة في مستودع قائم لا يلزم أن يكون مؤلمًا. ابدأ بمنع النوع الضمني، فله أعلى نسبة أخطاء إلى قيمة، ومعظم ما يطلبه إضافة أنواع صريحة للخصائص ومعالِجات الأحداث. ثم أضف فحص الغياب وتعامل مع المكوّنات واحدًا واحدًا. وبعد أن يستقرّ الخياران أضف الباقي طبقةً فوق طبقة، فتكون الأخطاء أقلّ وتمسّ حالات حدّية دقيقة.",
+   "duration": 33.8,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-strictness-options-for-react-p04",
+   "kicker": "ما بعد الأساسيات",
+   "kicker_en": "Beyond the basics",
+   "title": "فخّ الخاصية الاختيارية",
+   "title_en": "The optional-property trap",
+   "items": [
+    "الخاصية الاختيارية قد تكون موجودة وغائبة",
+    "وتوقيع معالج الحدث قد يعاند",
+    "وخيارات متقدّمة تضبط ذلك"
+   ],
+   "narration": "بعد إتقان الأساسيات تظهر فخاخ دقيقة: الخاصية الاختيارية التي تعني أن القيمة قد تكون موجودة وقد تكون غائبة، وتوقيع معالج الحدث الذي يعاند الأنواع الصارمة حتى تكتبه كما تتوقّعه، وأنماط تحميل البيانات غير المتزامنة التي يتألّق فيها فحص الغياب. ولذلك تضبط الخيارات المتقدّمة هذه الحالات صراحةً بدل أن تتركها للتخمين.",
+   "duration": 31.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-strictness-options-for-react-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قواعد ESLint",
+   "title_en": "ESLint Rules",
+   "title_px": 88,
+   "byline": "القسم التالي · قواعد ESLint",
+   "url": "/book/kinney/react-typescript/typescript-react-eslint-rules/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى قواعد ESLint التي تحرس مكوّنات React.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

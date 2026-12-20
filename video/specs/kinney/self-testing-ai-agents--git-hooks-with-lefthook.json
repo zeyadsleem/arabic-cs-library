@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--git-hooks-with-lefthook",
+  "book": "kinney",
+  "title": "Git Hooks with Lefthook (خطّافات Git مع Lefthook)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Git Hooks with Lefthook",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--git-hooks-with-lefthook.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--git-hooks-with-lefthook-p01",
+      "kicker": "المشكلة",
+      "kicker_en": "The problem",
+      "title": "ثلاث حزم مقابل ملف",
+      "title_en": "Three packages against one file",
+      "items": [
+        "حزمتان وسطحا إعداد",
+        "وسكربت صدفة يربطهما",
+        "وملف واحد يفعل ذلك"
+      ],
+      "narration": "تركيبة الخطّافات المعتادة ثلاث حزم: واحدة تكتب الخطّاف، وواحدة تصفّي الملفات المرحّلة، وسكربت صدفة ينادي سكربتًا في ملف الحزم ينادي المُدقّق. وهي تعمل، لكن في كل مرة تُعِدّها تتساءل: كل هذا الالتفاف مقابل أن يُشغَّل المدقّق على الملفات التي أنت على وشك الالتزام بها. والأداة التي تنهي ذلك تعطي ملفًا واحدًا بصيغة واحدة، وتتولّى تصفية الملفات المرحّلة بنفسها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--git-hooks-with-lefthook-p02",
+      "kicker": "الإعداد",
+      "kicker_en": "The config",
+      "title": "حدث ثم أمر ثم ما يُشغَّل",
+      "title_en": "Event, command, what runs",
+      "items": [
+        "ملف واحد في الجذر",
+        "والملفات المرحّلة متغيّر",
+        "والتوازي يشغّل الاثنين"
+      ],
+      "narration": "الإعداد كله في ملف واحد في جذر المستودع، بتسلسل واضح: حدث دورة الحياة، ثم اسم الأمر، ثم ما يُشغَّل. والملفات المرحّلة تصل إلى الأمر كمتغيّر يتوسّع إلى القائمة المطابقة للنمط، فتستغني عن الحزمة الثانية. وخيار التوازي يشغّل التدقيق والتنسيق معًا، فإن فشل أحدهما حُجب الالتزام. وقاعدة عملية: نمط واحد لكل مستودع، إمّا الأوامر المسمّاة أو القائمة، والتزم به.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--git-hooks-with-lefthook-p03",
+      "kicker": "الدفع",
+      "kicker_en": "Pushing",
+      "title": "البطيء ينتقل إلى الدفع",
+      "title_en": "Slow checks move to push",
+      "items": [
+        "الالتزام أقل من عشر ثوانٍ",
+        "والدفع أقل من دقيقتين",
+        "وما هو أبطأ فمكانه CI"
+      ],
+      "narration": "بعض الفحوص بطيئة جدًّا على الالتزام ومهمة جدًّا بحيث لا تُتخطّى، فمكانها حدث الدفع. الملف نفسه، وحدث مختلف: فحص الأنواع، وكشف الشيفرة الميتة، واختبارات الوحدة، فإن فشل أحدها حُجب الدفع وظهر الناتج في الطرفية. والقاعدة التي تحكم التوزيع: الالتزام أقل من عشر ثوانٍ، والدفع أقل من دقيقتين، وكل ما هو أبطأ مكانه التكامل المستمر.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--git-hooks-with-lefthook-p04",
+      "kicker": "الأسرار",
+      "kicker_en": "Secrets",
+      "title": "لا تغادر بيانات الاعتماد جهازك",
+      "title_en": "Credentials never leave your machine",
+      "items": [
+        "فحص الأسرار في الالتزام",
+        "والملف الواحد يشرح البوابات",
+        "والتخطّي للطوارئ وحدها"
+      ],
+      "narration": "أهم ما في الخطّاف أن يمنع بيانات الاعتماد من مغادرة جهازك: فحص الأسرار في الالتزام يحجب الالتزام إذا وجد مفتاحًا مكتوبًا صراحةً في الفرق المرحّل، فلا يودع إنسان ولا وكيل سرًّا بالخطأ. وفائدة الملف الواحد أنه يجيب عن سؤال «ما الذي يعمل عند الالتزام؟» بقراءة ملف واحد، ويستطيع الوكيل أن يُوجَّه إليه بدل ثلاثة ملفات بثلاث صيغ. والتخطّي موجود للطوارئ، فإن كثر فاضبط الخطّاف لا تصارع الفريق.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--git-hooks-with-lefthook-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "محدِّدات المواقع والتسلسل الهرمي لإمكانية الوصول",
+      "title_en": "Locators and the Accessibility Hierarchy",
+      "title_px": 64,
+      "byline": "القسم التالي · محدِّدات المواقع والتسلسل الهرمي لإمكانية الوصول",
+      "url": "/book/kinney/self-testing-ai-agents/locators-and-the-accessibility-hierarchy/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "مع الطبقة الساكنة في مكانها، ننتقل إلى ما يختاره الوكيل داخل الصفحة: محدّدات المواقع والتسلسل الهرمي لإمكانية الوصول.",
+      "reveal_at": "auto"
+    }
+  ]
+}

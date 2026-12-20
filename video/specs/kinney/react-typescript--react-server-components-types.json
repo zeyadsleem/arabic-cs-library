@@ -1,0 +1,108 @@
+{
+ "id": "kinney/react-typescript--react-server-components-types",
+ "book": "kinney",
+ "title": "React Server Components Types (أنواع مكوّنات خادم React)",
+ "head_left": "React with TypeScript (React مع TypeScript)",
+ "head_right": "Lecture 10 of 16 (المحاضرة 10 من 16)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/kinney/react-typescript--react-server-components-types.md",
+  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-server-components-types-p01",
+   "kicker": "حدود جديدة",
+   "kicker_en": "New boundaries",
+   "title": "ثلاثة أنواع من المكوّنات",
+   "title_en": "Three kinds of component",
+   "items": [
+    "مكوّنات الخادم تعمل عليه فقط",
+    "ومكوّنات العميل تُوسم وتعمل في المتصفّح",
+    "والمشتركة بحسب مكان الاستيراد"
+   ],
+   "narration": "مكوّنات خادم React تغيّر حدود العميل والخادم: بدل تصيير كل شيء في المتصفّح، تعمل بعض المكوّنات على الخادم، وبعضها في العميل، وبعضها يصلح للاثنين بحسب مكان استيراده. وهذه المرونة قوية بشرط أن تكون مقصودًا فيما يعبر الشبكة من بيانات.",
+   "duration": 24.4,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-server-components-types-p02",
+   "kicker": "ما يعبر الشبكة",
+   "kicker_en": "What crosses",
+   "title": "قابل للتسلسل فقط",
+   "title_en": "Serializable only",
+   "items": [
+    "لا دوال ولا نسخ أصناف عبر الحدّ",
+    "ولا قيم لا تُسلسَل إلى JSON",
+    "والنوع يفرض ذلك قبل التشغيل"
+   ],
+   "narration": "النقطة الصعبة أن كل ما يعبر الحدّ يجب أن يكون قابلًا للتسلسل: لا دوال ولا نسخ أصناف ولا قيم لا تُسلسَل. ويمكن لـ TypeScript أن يفرض القاعدة إن أعددت القيود المناسبة، فيصير الخطأ خطأ تصريف لا خطأ وقت تشغيل يظهر عند أول مستخدم.",
+   "duration": 26.9,
+   "reveal_at": "auto",
+   "code": "\"use client\"\n\ntype Serializable<T> = T extends (...args: any) => any ? never : T",
+   "code_caption": "وسم العميل ونوع يُسقط غير القابل للتسلسل"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-server-components-types-p03",
+   "kicker": "العقود",
+   "kicker_en": "Contracts",
+   "title": "نوع يمنع غير القابل",
+   "title_en": "A type that removes the impossible",
+   "items": [
+    "نوع مساعد يُسقط غير القابل للتسلسل",
+    "ثم عقود بيانات مبنية عليه",
+    "فيلتقط المصرِّف المشكلة مبكرًا"
+   ],
+   "narration": "الطريق إلى ذلك نوع مساعد يُسقط من أي نوع ما لا يمكن تسلسله، ثم عقود بيانات تُبنى عليه بين الخادم والعميل. فإذا حاول أحدهم تمرير دالّة في خصائص مكوّن عميل رفض المصرِّف، ويبقى النوع صادقًا مع ما يعبر الشبكة فعلًا.",
+   "duration": 25.0,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "kinney-react-typescript-react-server-components-types-p04",
+   "kicker": "الحرّاس",
+   "kicker_en": "Guards",
+   "title": "افصل بيئات الوحدات",
+   "title_en": "Separate the module graphs",
+   "items": [
+    "حلّ الوحدات يفرض الحدّ",
+    "وحرّاس الأنواع يوثّقونه",
+    "والتصريف يسبق التشغيل"
+   ],
+   "narration": "تُقوّى الحدود بحلّ الوحدات: ملفات تُعلن بيئتها، فمن استورد مكوّن خادم في مكوّن عميل نال خطأً واضحًا. ومعها حرّاس أنواع توثّق الحدّ للقارئ. والمحصّلة أن مخالفة الحدّ تُلتقط في التصريف، وهو أرخص مكان لالتقاطها.",
+   "duration": 21.2,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "kinney-react-typescript-react-server-components-types-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مكوّنات الخادم وإجراءات الخادم",
+   "title_en": "RSC Server Actions",
+   "title_px": 80,
+   "byline": "القسم التالي · مكوّنات الخادم وإجراءات الخادم",
+   "url": "/book/kinney/react-typescript/rsc-server-actions/",
+   "note": "Steve Kinney — ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+   "narration": "في القسم التالي ننتقل إلى إجراءات الخادم.",
+   "reveal_at": "auto",
+   "duration": 14
+  }
+ ]
+}

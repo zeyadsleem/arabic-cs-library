@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--user-preference-variants",
- "book": "kinney",
- "title": "User Preference Variants (صيغ تفضيلات المستخدم)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--user-preference-variants.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--user-preference-variants-p01",
-   "kicker": "الفكرة",
-   "kicker_en": "The idea",
-   "title": "حسب تفضيل المستخدم",
-   "title_en": "By the user's preference",
-   "items": [
-    "وضع داكن",
-    "وتقليل الحركة",
-    "وتباين أعلى"
-   ],
-   "narration": "المتغيّرات المبنية على تفضيلات المستخدم تتيح أن تنسّق بحسب ما اختاره في نظامه: الوضع الداكن، وتقليل الحركة، والتباين الأعلى. وهذا ليس تحسينًا تجميليًا، بل شرط أن يكون التطبيق قابلًا للاستخدام عند من يحتاج هذه الإعدادات.",
-   "duration": 17.9,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--user-preference-variants",
+  "book": "kinney",
+  "title": "User Preference Variants (صيغ تفضيلات المستخدم)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--user-preference-variants-p02",
-   "kicker": "الداكن",
-   "kicker_en": "Dark",
-   "title": "وضع يتبع النظام",
-   "title_en": "A mode that follows the system",
-   "items": [
-    "يتبع اختيار المستخدم",
-    "بلا زرّ في التطبيق",
-    "فتقلّ الحالات"
-   ],
-   "narration": "الوضع الداكن يتبع اختيار النظام بلا زرّ في تطبيقك، فتقلّ الحالات التي تحفظها. وإن أضفت تبديلًا يدويًا صار قرارًا ثانيًا يجب أن يتذكّر ما اختاره النظام، وهذا موضع أخطاء معروف في التطبيقات.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--user-preference-variants-p03",
-   "kicker": "الحركة",
-   "kicker_en": "Motion",
-   "title": "من يقلّل الحركة",
-   "title_en": "Those who reduce motion",
-   "items": [
-    "بعض المستخدمين يطفئونها",
-    "لأسباب صحية",
-    "فاحترم الاختيار"
-   ],
-   "narration": "بعض المستخدمين يقلّلون الحركة لأسباب صحية، والحركة المفروضة عليهم تجعل التطبيق غير مريح أو غير قابل للاستخدام. فاجعل الحركة تتبع التفضيل: أبقِ الانتقال وأزله حين يُطلب، لا أن تلغيه للجميع.",
-   "duration": 15.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--user-preference-variants.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--user-preference-variants-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "احترام بلا شيفرة",
-   "title_en": "Respect without a script",
-   "items": [
-    "تفضيل يُقرأ في الأنماط",
-    "فلا حالة محفوظة",
-    "ويعمل في أول زيارة"
-   ],
-   "narration": "الأثر أن التفضيل يُقرأ في الأنماط نفسها، فلا حالة تحفظها ولا شيفرة تنتظر التحميل. ويعمل في أول زيارة، لأن المتصفح يعرف التفضيل قبل أن يعمل تطبيقك، وهذا ما يجعل التجربة صحيحة من اللحظة الأولى.",
-   "duration": 17.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--user-preference-variants-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "بناء بطاقة صورة مع طبقة تغطية",
-   "title_en": "Building an Image Card with an Overlay",
-   "title_px": 88,
-   "byline": "القسم التالي · بناء بطاقة صورة مع طبقة تغطية",
-   "url": "/book/kinney/tailwind/building-an-image-card-hover-overlay/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى بناء بطاقة صورة مع طبقة تغطية.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--user-preference-variants-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "title": "حسب تفضيل المستخدم",
+      "title_en": "By the user's preference",
+      "items": [
+        "وضع داكن",
+        "وتقليل الحركة",
+        "وتباين أعلى"
+      ],
+      "narration": "المتغيّرات المبنية على تفضيلات المستخدم تتيح أن تنسّق بحسب ما اختاره في نظامه: الوضع الداكن، وتقليل الحركة، والتباين الأعلى. وهذا ليس تحسينًا تجميليًا، بل شرط أن يكون التطبيق قابلًا للاستخدام عند من يحتاج هذه الإعدادات.",
+      "duration": 17.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--user-preference-variants-p02",
+      "kicker": "الداكن",
+      "kicker_en": "Dark",
+      "title": "وضع يتبع النظام",
+      "title_en": "A mode that follows the system",
+      "items": [
+        "يتبع اختيار المستخدم",
+        "بلا زرّ في التطبيق",
+        "فتقلّ الحالات"
+      ],
+      "narration": "الوضع الداكن يتبع اختيار النظام بلا زرّ في تطبيقك، فتقلّ الحالات التي تحفظها. وإن أضفت تبديلًا يدويًا صار قرارًا ثانيًا يجب أن يتذكّر ما اختاره النظام، وهذا موضع أخطاء معروف في التطبيقات.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--user-preference-variants-p03",
+      "kicker": "الحركة",
+      "kicker_en": "Motion",
+      "title": "من يقلّل الحركة",
+      "title_en": "Those who reduce motion",
+      "items": [
+        "بعض المستخدمين يطفئونها",
+        "لأسباب صحية",
+        "فاحترم الاختيار"
+      ],
+      "narration": "بعض المستخدمين يقلّلون الحركة لأسباب صحية، والحركة المفروضة عليهم تجعل التطبيق غير مريح أو غير قابل للاستخدام. فاجعل الحركة تتبع التفضيل: أبقِ الانتقال وأزله حين يُطلب، لا أن تلغيه للجميع.",
+      "duration": 15.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--user-preference-variants-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "احترام بلا شيفرة",
+      "title_en": "Respect without a script",
+      "items": [
+        "تفضيل يُقرأ في الأنماط",
+        "فلا حالة محفوظة",
+        "ويعمل في أول زيارة"
+      ],
+      "narration": "الأثر أن التفضيل يُقرأ في الأنماط نفسها، فلا حالة تحفظها ولا شيفرة تنتظر التحميل. ويعمل في أول زيارة، لأن المتصفح يعرف التفضيل قبل أن يعمل تطبيقك، وهذا ما يجعل التجربة صحيحة من اللحظة الأولى.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--user-preference-variants-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "بناء بطاقة صورة مع طبقة تغطية",
+      "title_en": "Building an Image Card with an Overlay",
+      "title_px": 88,
+      "byline": "القسم التالي · بناء بطاقة صورة مع طبقة تغطية",
+      "url": "/book/kinney/tailwind/building-an-image-card-hover-overlay/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى بناء بطاقة صورة مع طبقة تغطية.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }

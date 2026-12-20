@@ -1,0 +1,101 @@
+{
+  "id": "kinney/self-testing-ai-agents--add-performance-budgets-to-shelf-solution",
+  "book": "kinney",
+  "title": "Solution (الحل)",
+  "head_left": "Self-Testing AI Agents (وكلاء ذكاء اصطناعي يختبرون أنفسهم)",
+  "head_right": "Add Performance Budgets to Shelf: Solution",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/self-testing-ai-agents--add-performance-budgets-to-shelf-solution.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--add-performance-budgets-to-shelf-solution-p01",
+      "kicker": "القيمة",
+      "kicker_en": "The value",
+      "title": "أرقام يفرضها سكربت",
+      "title_en": "Numbers a script enforces",
+      "items": [
+        "تبدو بيروقراطية حتى تنقذك",
+        "فيتضاعف الحجم ولا يلاحظ أحد",
+        "ثم يصير حجم التطبيق فحسب"
+      ],
+      "narration": "ميزانيات الأداء من تلك الأشياء التي تبدو بيروقراطية إلى أن تنقذك أول مرة: تُشحن إعادة هيكلة فيتضاعف حجم الحزمة، ولا يلاحظ أحد ذلك أسبوعين، ثم يصبح الأمر هذا هو حجم التطبيق فحسب. والهدف من هذا المختبر أن يجعل ذلك السيناريو مستحيلًا بتحويل الحجم والسرعة إلى أرقام يستطيع سكربت فرضها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--add-performance-budgets-to-shelf-solution-p02",
+      "kicker": "المصدر",
+      "kicker_en": "The source of truth",
+      "title": "ملف ميزانيات واحد",
+      "title_en": "One budgets file",
+      "items": [
+        "البناء والاختبار يقرآن منه",
+        "بالكيلوبايت بعد ضغط gzip",
+        "وسقف وقت للمسار"
+      ],
+      "narration": "ملف الميزانيات هو المصدر الوحيد للحقيقة لكل عتبة: سكربت البناء واختبار Playwright كلاهما يقرأ منه، وذلك مقصود، فإن أردت تشديد ميزانية أو تخفيفها فتغيّر رقمًا واحدًا في مكان واحد. وعتبات البناء بالكيلوبايت بعد ضغط gzip لأن ذلك هو ما ينتقل فعلًا على الشبكة، وأما عتبة وقت التشغيل فهي سقف زمن تحميل المحتوى بالمللي ثانية لمسار الرفّ.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--add-performance-budgets-to-shelf-solution-p03",
+      "kicker": "نصف البناء",
+      "kicker_en": "The build half",
+      "title": "من الإحصاءات إلى gzip",
+      "title_en": "From stats to gzip bytes",
+      "items": [
+        "ثلاث خرائط مترابطة",
+        "معرّف فريد يقود إلى gzipLength",
+        "ووحدات جهة العميل فقط"
+      ],
+      "narration": "سكربت الفحص هو نصف الحلقة الخاص بوقت البناء: يقرأ إحصاءات البناء وملف الميزانيات، ثم يسير في بنية الإحصاءات ليحسب أحجام حزمة العميل. والجزء المثير كيف ينتقل من الملف إلى أرقام gzip الفعلية، فالإحصاءات تنظّم البيانات في ثلاث خرائط مترابطة: واحدة تربط كل وحدة مصدرية بأجزائها، وقاموس من اسم الحزمة الناتج إلى معرّف فريد، وذلك المعرّف يُفهرَس حيث يقيم طول gzip الفعلي. ويجمع السكربت بايتات gzip لكل حزمة ثم يرشّح إلى قطع جهة العميل فقط، لأن حزم الخادم لا تهمّ للأداء الذي يراه المستخدم.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-self-testing-ai-agents--add-performance-budgets-to-shelf-solution-p04",
+      "kicker": "رموز الخروج",
+      "kicker_en": "Exit codes",
+      "title": "تجاوز أم خطأ في السكربت",
+      "title_en": "Over budget or broken script",
+      "items": [
+        "واحد يعني ميزانية تجاوزت",
+        "واثنان يعني السكربت أخطأ",
+        "والفرق يهمّ في التكامل المستمر"
+      ],
+      "narration": "بعد حساب المجاميع يقارن السكربت النتائج بملف الميزانيات ويخرج برمز غير صفري إن تجاوز شيء العتبة. ورمز الخروج واحد يعني أن ميزانية تجاوزت، ورمز الخروج اثنين يعني أن السكربت نفسه أخطأ، بملف مفقود أو JSON سيئ. وهذا التمييز يهمّ حين توصّله بالتكامل المستمر، فالفشل بسبب ميزانية قرار سياسي، لا انهيار في الأداة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-self-testing-ai-agents--add-performance-budgets-to-shelf-solution-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر",
+      "title_en": "Failure Dossiers: What Agents Actually Need From a Red Build",
+      "title_px": 56,
+      "byline": "القسم التالي · ملفّات الفشل: ما يحتاجه الوكلاء فعلًا من بناء أحمر",
+      "url": "/book/kinney/self-testing-ai-agents/failure-dossiers-what-agents-actually-need-from-a-red-build/",
+      "note": "Self-Testing AI Agents — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن صار للبناء عتبات، يأتي السؤال: ماذا يقرأ الوكيل حين يسقط البناء؟",
+      "reveal_at": "auto"
+    }
+  ]
+}

@@ -1,106 +1,106 @@
 {
- "id": "kinney/tailwind--tailwind-plugins",
- "book": "kinney",
- "title": "Tailwind Plugins (ملحقات Tailwind)",
- "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
- "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
- "voice": {
-  "name": "Achird",
-  "register": "فصحى تعليمية هادئة"
- },
- "fps": 30,
- "size": [
-  1920,
-  1080
- ],
- "poster": {
-  "scene": 0,
-  "at": 1.6
- },
- "provenance": {
-  "page": "content/kinney/tailwind--tailwind-plugins.md",
-  "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
- },
- "version": 1,
- "scenes": [
-  {
-   "template": "section",
-   "id": "kinney-tailwind--tailwind-plugins-p01",
-   "kicker": "الإضافة",
-   "kicker_en": "The plugin",
-   "title": "ما تضيفه مكتبة خارجية",
-   "title_en": "What an outside library adds",
-   "items": [
-    "أنماط افتراضية للنماذج",
-    "أو لتنضيب النصوص",
-    "فتقلّ الكتابة اليدوية"
-   ],
-   "narration": "الإضافات توفّر أنماطًا افتراضية لما تكتبه بيدك كل مرة: نماذج تبدو معقولة بلا تنسيق طويل، ونصوصًا منضّبة للقراءة الطويلة. وقيمتها أنها تحسم قرارات صغيرة كثيرة، فتبدأ من حالة جيدة بدلًا من الصفر.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "id": "kinney/tailwind--tailwind-plugins",
+  "book": "kinney",
+  "title": "Tailwind Plugins (ملحقات Tailwind)",
+  "head_left": "Tailwind (إطار عمل للأنماط بأدوات مساعدة)",
+  "head_right": "Lecture 13 of 16 (المحاضرة 13 من 16)",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة، إلقاء تعليمي واضح وبطيء نسبيًا، بلا حماس مبالغ فيه"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--tailwind-plugins-p02",
-   "kicker": "المكوّنات",
-   "kicker_en": "Components",
-   "title": "مكتبة مكوّنات جاهزة",
-   "title_en": "A ready component library",
-   "items": [
-    "مكوّنات مبنية بالأصناف",
-    "تُنسخ إلى مشروعك",
-    "فتصير ملكك"
-   ],
-   "narration": "ثمة نوع آخر من المكتبات: مكوّنات جاهزة مبنية بالأصناف تُنسخ إلى مشروعك لا تُثبَّت كاعتمادية. والفرق كبير: ما تنسخه تصير مسؤولًا عنه وتعدّله كما تشاء، وما تثبّته يتبع صاحبه في تحديثاته.",
-   "duration": 15.9,
-   "reveal_at": "auto"
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--tailwind-plugins-p03",
-   "kicker": "الاختيار",
-   "kicker_en": "Choosing",
-   "title": "أضف ما تحتاجه",
-   "title_en": "Add what you need",
-   "items": [
-    "إضافة لكل حاجة حقيقية",
-    "لا لكل ما تراه",
-    "فكل واحدة تُصان"
-   ],
-   "narration": "الاختيار أن تضيف ما تحتاجه فعلًا: إضافة النماذج إن كانت عندك نماذج كثيرة، وإضافة النصوص إن كانت عندك صفحات تُقرأ. وكل إضافة تدخل مشروعك تصير شيئًا تُصانه وتُحدّثه، فلا تُدخلها لأنها معروفة.",
-   "duration": 16.4,
-   "reveal_at": "auto"
+  "provenance": {
+    "page": "content/kinney/tailwind--tailwind-plugins.md",
+    "narration_source": "Written from that page's own Arabic text; voiced by Achird through the pipeline"
   },
-  {
-   "template": "section",
-   "id": "kinney-tailwind--tailwind-plugins-p04",
-   "kicker": "الأثر",
-   "kicker_en": "The effect",
-   "title": "بداية جيدة بلا تبعية زائدة",
-   "title_en": "A good start, few dependencies",
-   "items": [
-    "قرارات جاهزة",
-    "وقائمة قصيرة",
-    "فلا تعارض بين الإضافات"
-   ],
-   "narration": "الأثر أنك تبدأ من حالة جيدة بقائمة قصيرة: قرارات صغيرة محسومة، وقليل من التبعيات. وهذا ما يقلّل التعارض بين إضافتين تريدان تعديل الشيء نفسه، وهو ما يظهر عادةً بعد أن يكبر المشروع ويصعب فكّه.",
-   "duration": 17.4,
-   "reveal_at": "auto"
-  },
-  {
-   "template": "closing",
-   "id": "kinney-tailwind--tailwind-plugins-p05",
-   "eyebrow": "التالي",
-   "eyebrow_en": "Next",
-   "title": "أنماط النص وعائلات الخطوط",
-   "title_en": "Text Styles and Font Families",
-   "title_px": 88,
-   "byline": "القسم التالي · أنماط النص وعائلات الخطوط",
-   "url": "/book/kinney/tailwind/text-styles-and-font-families/",
-   "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
-   "narration": "في القسم التالي ننتقل إلى أنماط النص وعائلات الخطوط.",
-   "reveal_at": "auto",
-   "duration": 14
-  }
- ]
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-tailwind--tailwind-plugins-p01",
+      "kicker": "الإضافة",
+      "kicker_en": "The plugin",
+      "title": "ما تضيفه مكتبة خارجية",
+      "title_en": "What an outside library adds",
+      "items": [
+        "أنماط افتراضية للنماذج",
+        "أو لتنضيب النصوص",
+        "فتقلّ الكتابة اليدوية"
+      ],
+      "narration": "الإضافات توفّر أنماطًا افتراضية لما تكتبه بيدك كل مرة: نماذج تبدو معقولة بلا تنسيق طويل، ونصوصًا منضّبة للقراءة الطويلة. وقيمتها أنها تحسم قرارات صغيرة كثيرة، فتبدأ من حالة جيدة بدلًا من الصفر.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--tailwind-plugins-p02",
+      "kicker": "المكوّنات",
+      "kicker_en": "Components",
+      "title": "مكتبة مكوّنات جاهزة",
+      "title_en": "A ready component library",
+      "items": [
+        "مكوّنات مبنية بالأصناف",
+        "تُنسخ إلى مشروعك",
+        "فتصير ملكك"
+      ],
+      "narration": "ثمة نوع آخر من المكتبات: مكوّنات جاهزة مبنية بالأصناف تُنسخ إلى مشروعك لا تُثبَّت كاعتمادية. والفرق كبير: ما تنسخه تصير مسؤولًا عنه وتعدّله كما تشاء، وما تثبّته يتبع صاحبه في تحديثاته.",
+      "duration": 15.9,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--tailwind-plugins-p03",
+      "kicker": "الاختيار",
+      "kicker_en": "Choosing",
+      "title": "أضف ما تحتاجه",
+      "title_en": "Add what you need",
+      "items": [
+        "إضافة لكل حاجة حقيقية",
+        "لا لكل ما تراه",
+        "فكل واحدة تُصان"
+      ],
+      "narration": "الاختيار أن تضيف ما تحتاجه فعلًا: إضافة النماذج إن كانت عندك نماذج كثيرة، وإضافة النصوص إن كانت عندك صفحات تُقرأ. وكل إضافة تدخل مشروعك تصير شيئًا تُصانه وتُحدّثه، فلا تُدخلها لأنها معروفة.",
+      "duration": 16.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-tailwind--tailwind-plugins-p04",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "title": "بداية جيدة بلا تبعية زائدة",
+      "title_en": "A good start, few dependencies",
+      "items": [
+        "قرارات جاهزة",
+        "وقائمة قصيرة",
+        "فلا تعارض بين الإضافات"
+      ],
+      "narration": "الأثر أنك تبدأ من حالة جيدة بقائمة قصيرة: قرارات صغيرة محسومة، وقليل من التبعيات. وهذا ما يقلّل التعارض بين إضافتين تريدان تعديل الشيء نفسه، وهو ما يظهر عادةً بعد أن يكبر المشروع ويصعب فكّه.",
+      "duration": 17.4,
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-tailwind--tailwind-plugins-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أنماط النص وعائلات الخطوط",
+      "title_en": "Text Styles and Font Families",
+      "title_px": 88,
+      "byline": "القسم التالي · أنماط النص وعائلات الخطوط",
+      "url": "/book/kinney/tailwind/text-styles-and-font-families/",
+      "note": "Tailwind — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "في القسم التالي ننتقل إلى أنماط النص وعائلات الخطوط.",
+      "reveal_at": "auto",
+      "duration": 14
+    }
+  ]
 }
