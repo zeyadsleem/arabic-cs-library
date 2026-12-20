@@ -1,0 +1,196 @@
+{
+ "id": "discrete-math/preface--index",
+ "book": "discrete-math",
+ "title": "Preface (تصدير)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 0 (الفصل صفر · مقدّمة وتمهيد)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/preface--index.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-preface--index-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "تصدير",
+   "title_en": "Preface",
+   "title_px": 104,
+   "byline": "تصدير · أوسكار ليفن",
+   "lede": "كيف صُمِّم الكتاب، ولماذا رُتّبت موضوعاته هذا الترتيب، وكيف يُستعمل في صفّ قائم على الاستقصاء أو في الدراسة الذاتية.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "طرق للتدريس"
+    },
+    {
+     "value": "9",
+     "label": "فصول"
+    },
+    {
+     "value": "44",
+     "label": "صفحة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 24.6,
+   "narration": "في التصدير يشرح المؤلف كيف صُمِّم الكتاب: صفّ قائم على الاستقصاء، كل قسم يبدأ بمعاينة وسؤال، وينتهي بأسئلة قراءة. وفيه ثلاث طرق لتدريسه، وسبب اختيار الموضوعات. فمنه تعرف كيف تقرأ ما بعده."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-preface--index-p02",
+   "kicker": "التصميم",
+   "title": "لماذا هذا الشكل",
+   "title_en": "Why this shape",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الكتاب لصف قائم على الاستقصاء",
+    "أو موجَّه نحو حل المشكلات",
+    "لا لمحاضرة تُلقى"
+   ],
+   "narration": "صُمِّم هذا الكتاب للاستخدام في صف يُدرَّس بأساليب موجَّهة نحو المشكلات أو قائمة على الاستقصاء. فليس الغرض أن يُلقى على الطالب، بل أن يبدأ هو بالمحاولة. وهذا التصميم يفسّر شكل كل قسم فيه: معاينة وسؤال قبل الشرح لا بعده.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-preface--index-p03",
+   "kicker": "المعاينة",
+   "title": "استكشف!",
+   "title_en": "Investigate!",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل قسم يبدأ بمعاينة",
+    "وفيها سؤال محفِّز مفتوح",
+    "ونشاط منظَّم بعده"
+   ],
+   "narration": "يبدأ كل قسم بمعاينة لمحتواه تتضمن سؤالًا محفِّزًا مفتوح النهاية يحمل عنوان استكشف، إلى جانب نشاط معاينة منظَّم. وقد بُنيت هذه الأنشطة بعناية لتوفّر مدخلًا إلى موضوع القسم وتهيئة للتعامل مع المادة بعمق. فالسؤال ليس زينة في أول الصفحة بل هو بداية الدرس.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-preface--index-p04",
+   "kicker": "ثلاث طرق",
+   "title": "ثلاث طرق للتدريس",
+   "title_en": "Three ways to teach it",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "المعاينة وحدها قبل الحصة",
+    "أو عمل جماعي داخل الصف",
+    "أو القسم كله قبل الحصة"
+   ],
+   "narration": "بحسب إيقاع الصف نجحت مع المؤلف إحدى ثلاث طرق: أن تُسنَد معاينة القسم وحدها إلى الطلبة قبل الحصة، أو أن يُستغل نشاط المعاينة عملًا جماعيًّا داخل الصف، أو أن يُسنَد القسم بأكمله ليُقرأ قبل الحصة. فالمادة تحتمل ثلاثة إيقاعات لا إيقاعًا واحدًا.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-preface--index-p05",
+   "kicker": "أسئلة القراءة",
+   "title": "تحفيز القراءة",
+   "title_en": "Reading questions",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل قسم ينتهي بأسئلة قراءة",
+    "قليلة ومحدّدة",
+    "تُسند لتشجيع القراءة"
+   ],
+   "narration": "ينتهي كل قسم بمجموعة صغيرة من أسئلة القراءة التي يمكن إسنادها لتشجيع الطلبة على القراءة فعلًا. فالسؤال هنا أداة لا امتحان: يكشف من قرأ ومن مرّ على الصفحة. وهذا هو الفرق بين قسم يُقرأ وقسم يُتصفَّح.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-preface--index-p06",
+   "kicker": "الدراسة الذاتية",
+   "title": "لمن يدرس وحده",
+   "title_en": "For self-study",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "تنظيم الأقسام يحاكي صفًّا",
+    "فيسير القارئ على الإيقاع نفسه",
+    "ويقف عند المعاينة"
+   ],
+   "narration": "أما القرّاء الذين يستعملون الكتاب للدراسة الذاتية، فعلى أمل أن يحاكي تنظيم الأقسام أسلوب صفٍّ ثري قائم على الاستقصاء. فمن يدرس وحده يقف عند المعاينة ويحاول قبل أن يقرأ الشرح. فالتنظيم نفسه هو المعلّم حين لا يكون ثمّة صف.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-preface--index-p07",
+   "kicker": "اختيار الموضوعات",
+   "title": "لماذا هذه الموضوعات",
+   "title_en": "Why these topics",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "اختيرت لحاجات طلبة حقيقيين",
+    "المنطق والبراهين والرسوم",
+    "والتوافقيات والمتتاليات"
+   ],
+   "narration": "اختيرت الموضوعات المشمولة لتلائم حاجات الطلبة الذين يدرّسهم المؤلف. ومجالات الدراسة الرئيسية هي المنطق والبراهين، ونظرية الرسوم، والتوافقيات، والمتتاليات. فترتيب الكتاب انعكاس لترتيب تدريس لا لترتيب تاريخي، وهذا يفسّر ما قُدّم وما أُخّر.",
+   "reveal_at": "auto",
+   "duration": 25.4
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-preface--index-p08",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "كتاب للاستقصاء",
+   "title_en": "A book for inquiry",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "معاينة قبل كل شرح",
+    "وثلاث طرق لتدريسه",
+    "وأسئلة قراءة في نهاية كل قسم"
+   ],
+   "narration": "الخلاصة: التصدير يشرح كتابًا مصمَّمًا للاستقصاء: معاينة قبل الشرح، وثلاث طرق لتدريسه، وأسئلة قراءة في نهاية كل قسم. والموضوعات اختيرت لحاجات طلبة حقيقيين. فاقرأ التصدير كدليل استعمال لا كمقدّمة تُتخطّى.",
+   "reveal_at": "auto",
+   "duration": 23.1
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-preface--index-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقدّمة",
+   "title_en": "Introduction",
+   "title_px": 92,
+   "byline": "القسم التالي · مقدّمة",
+   "url": "/book/discrete-math/ch_intro/index/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي مقدّمة الفصل صفر.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

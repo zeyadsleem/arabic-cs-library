@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_counting--index",
+ "book": "discrete-math",
+ "title": "Counting (العدّ)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 3 (الفصل الثالث · العدّ)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_counting--index.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_counting--index-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "العدّ",
+   "title_en": "Counting",
+   "title_px": 104,
+   "byline": "الفصل الثالث · العدّ · أوسكار ليفن",
+   "lede": "من مثلث باسكال إلى التوافيق والتباديل، والنتائج غير المتباعدة، والمجموعات المتعدّدة، والبراهين التركيبية، ومبدأ الاحتواء والاستبعاد.",
+   "stats": [
+    {
+     "value": "9",
+     "label": "أقسام"
+    },
+    {
+     "value": "3",
+     "label": "فصل"
+    },
+    {
+     "value": "44",
+     "label": "صفحة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 23.8,
+   "narration": "نبدأ الفصل الثالث: العدّ. من مثلث باسكال الحسابي إلى التوافيق والتباديل، والنتائج غير المتباعدة، والمجموعات المتعدّدة، والبراهين التركيبية، ثم مبدأ الاحتواء والاستبعاد. وكل أداة تُبرهن لا تُحفظ، لأن العدّ هنا برهان."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--index-p02",
+   "kicker": "الغرض",
+   "title": "ما يفعله هذا الفصل",
+   "title_en": "What this chapter does",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "فصل العدّ",
+    "من باسكال إلى التوافيق",
+    "وينتهي بالاحتواء والاستبعاد"
+   ],
+   "narration": "هذا الفصل موضوعه العدّ: من جدول باسكال إلى التوافيق والتباديل، والنتائج غير المتباعدة، والمجموعات المتعدّدة، والبراهين التركيبية، ختامًا بمبدأ الاحتواء والاستبعاد. فكل قسم يعطي أداة عدّ جديدة تُبنى على ما قبلها. والفصل كله جواب عن سؤال واحد: كم؟",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--index-p03",
+   "kicker": "البداية",
+   "title": "مثلث باسكال",
+   "title_en": "Pascal triangle",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "جدول أعداد صغير",
+    "يجيب عن مسائل كثيرة",
+    "فما سبب قوّته"
+   ],
+   "narration": "يبدأ الفصل بمثلث باسكال الحسابي، وهو جدول أعداد صغير يجيب عن مسائل عدّ تبدو مختلفة تمامًا: المسارات الشبكية، والسلاسل الثنائية، والمجموعات الجزئية. فالسؤال الأول في الفصل ليس كيف نعدّ بل لماذا يصلح جدول واحد لكل هذا. والجواب في القسم الأول.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--index-p04",
+   "kicker": "الأدوات",
+   "title": "الأدوات بالترتيب",
+   "title_en": "The tools in order",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مبدأ الجمع والضرب",
+    "ثم التباديل والتوافيق",
+    "ثم المجموعات المتعدّدة والاحتواء"
+   ],
+   "narration": "ثم تتوالى الأدوات: مبدأ الجمع والضرب، ثم التباديل والتوافيق، ثم دمج النتائج والنتائج غير المتباعدة، ثم المجموعات المتعدّدة والبراهين التركيبية، وأخيرًا الاحتواء والاستبعاد. وكل أداة تحلّ ما يعجز عنه ما قبلها. فترتيب الفصل هو نفسه ترتيب استعمالك لها.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--index-p05",
+   "kicker": "البرهان",
+   "title": "العدّ برهان",
+   "title_en": "Counting as proof",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "إيجاد الصيغة نصف العمل",
+    "وإثباتها بالنظر إلى البنية",
+    "فهذا ما يميّز الفصل"
+   ],
+   "narration": "ما يميّز هذا الفصل أن العدّ فيه برهان لا حساب فقط: لا يكفي أن تجد الصيغة، بل تبيّن لماذا هي صحيحة. والبراهين التركيبية تعمل بالنظر إلى البنية من جهتين. فالقدرة على العدّ بثقة تحتاج أن تعرف لماذا يعمل ما تستعمله.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_counting--index-p06",
+   "kicker": "الاستعمال",
+   "title": "أين تحتاجه",
+   "title_en": "Where you need it",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "احتمالات",
+    "وخوارزميات",
+    "وقرارات تُحصى"
+   ],
+   "narration": "العدّ أساس الاحتمال، لأن الاحتمال نسبة حالات إلى حالات، وأساس تحليل الخوارزميات، لأن كلفة الخوارزمية تُعدّ. وهو كذلك أداة قرار: كم خيارًا أمامي فعلًا؟ فالمسائل التي تبدو صغيرة تكبر سريعًا حين تُعدّ، وهذا ما يبيّنه الفصل.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_counting--index-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "كم؟ ولماذا؟",
+   "title_en": "How many, and why",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "جدول واحد لمسائل كثيرة",
+    "وأدوات تتوالى",
+    "وبرهان لا حساب"
+   ],
+   "narration": "الخلاصة: الفصل يعطي أدوات العدّ بالترتيب من باسكال إلى الاحتواء والاستبعاد، وكل أداة تُبرهن لا تُحفظ. وموضوعه سؤال واحد: كم؟ فابدأ بمثلث باسكال لتفهم لماذا يصلح لمسائل تبدو مختلفة.",
+   "reveal_at": "auto",
+   "duration": 22.3
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_counting--index-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مثلث باسكال الحسابي",
+   "title_en": "Pascal’s Arithmetical Triangle",
+   "title_px": 92,
+   "byline": "القسم التالي · مثلث باسكال الحسابي",
+   "url": "/book/discrete-math/ch_counting/seccounting-pascal/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي مثلث باسكال الحسابي.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "id": "discrete-math/ch_graphtheory--sectrees",
+ "book": "discrete-math",
+ "title": "Trees (الأشجار)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 2 (الفصل الثاني · نظرية الرسوم البيانية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_graphtheory--sectrees.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_graphtheory--sectrees-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "الأشجار",
+   "title_en": "Trees",
+   "title_px": 104,
+   "byline": "الفصل الثاني · القسم 2.2 · أوسكار ليفن",
+   "lede": "الأشجار: رسوم متصلة بلا دوائر. خصائصها، والمبرهنات التي تُستعمل بها، والأشجار الممتدة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أهداف"
+    },
+    {
+     "value": "2.2",
+     "label": "القسم"
+    },
+    {
+     "value": "1",
+     "label": "تعريف جامع"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 24.6,
+   "narration": "القسم الثاني: الأشجار. الشجرة رسم متّصل بلا دوائر، فبين كل رأسين طريق واحد. وفيه خصائصها: n رأسًا تعني n ناقص واحد حافة، والحذف يفصل والإضافة تصنع دائرة. ثم الأشجار الممتدة وكيف تُبنى."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--sectrees-p02",
+   "kicker": "التعريف",
+   "title": "ما الشجرة",
+   "title_en": "What a tree is",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "رسم متّصل",
+    "بلا دوائر",
+    "فبين كل رأسين طريق واحد"
+   ],
+   "narration": "الشجرة رسم بياني متّصل لا يحتوي دائرة. ومن هنا نتيجة مباشرة: بين كل رأسين في الشجرة طريق واحد لا أكثر. فلو كان ثمّة طريقان لكانت ثمّة دائرة. وهذا التعريف البسيط هو أصل كل خصائص القسم.",
+   "reveal_at": "auto",
+   "duration": 26.9
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--sectrees-p03",
+   "kicker": "الخصائص",
+   "title": "حقائق أساسية",
+   "title_en": "Basic facts",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "شجرة بعدد n رأسًا لها n ناقص واحد حافة",
+    "وإزالة أي حافة تفصلها",
+    "وإضافة أي حافة تصنع دائرة"
+   ],
+   "narration": "من الخصائص الأساسية: الشجرة التي فيها n رأسًا لها n ناقص واحد حافة، وإزالة أي حافة منها تفصلها إلى جزءين، وإضافة أي حافة بين رأسين فيها تصنع دائرة. وكل واحدة من هذه الثلاث تُبرهن بسهولة، وكلها تُستعمل في المسائل. فالهدف الأول للقسم أن تثبت حقائق كهذه.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--sectrees-p04",
+   "kicker": "البرهان",
+   "title": "كيف تُبرهن",
+   "title_en": "How the proofs go",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "بالحذف أو بالإضافة",
+    "أو بالاستقراء على عدد الرؤوس",
+    "والقالب يتبع الصيغة"
+   ],
+   "narration": "براهين الأشجار تستعمل غالبًا حذف حافة أو إضافة حافة، أو الاستقراء على عدد الرؤوس. والقاعدة أن تختار القالب من الصيغة كما رأيت في فصل المنطق. فالمبرهنة التي تقول لكل شجرة كذا تطلب استقراءً أو حذفًا، لا جدول صدق.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--sectrees-p05",
+   "kicker": "الاستعمال",
+   "title": "من المبرهنة إلى المسألة",
+   "title_en": "From theorem to problem",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "استعمل مبرهنات الأشجار",
+    "في مسائل الشبكات",
+    "والتفرّع والترتيب"
+   ],
+   "narration": "الهدف الثاني أن تستعمل مبرهنات الأشجار في حلّ المسائل. فالشجرة تنمذج الشبكات التي لا تحتاج دورات: التفرّع، والترتيب، وشبكات الاتصال الأقلّ تكلفة. فالمبرهنة هنا أداة حساب: عدد الحواف يعطي التكلفة قبل أن ترسم شيئًا.",
+   "reveal_at": "auto",
+   "duration": 26.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--sectrees-p06",
+   "kicker": "الممتدة",
+   "title": "الأشجار الممتدة",
+   "title_en": "Spanning trees",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "شجرة تحتوي كل رؤوس الرسم",
+    "وتُبنى بالحذف أو بالإضافة",
+    "ولها خوارزميات"
+   ],
+   "narration": "الشجرة الممتدة هي شجرة تحتوي كل رؤوس الرسم الأصلي، وحوافها من حوافه. وتُبنى بالحذف من الرسم حتى تبقى شجرة، أو بالإضافة حتى يتّصل. والهدف الثالث للقسم أن تميّز بين الأشجار الممتدة وأنشئها. فالمسألة العملية هي: أيّ شجرة ممتدة تختار؟",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--sectrees-p07",
+   "kicker": "التمرين",
+   "title": "رسم بسبعة رؤوس",
+   "title_en": "A graph of seven vertices",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "رؤوس في ثلاثة صفوف",
+    "وحواف تشكّل مربّعًا",
+    "فأوجد شجرة ممتدة"
+   ],
+   "narration": "مسألة الاستكشاف تعرض رسمًا بسبعة رؤوس مرتّبة في ثلاثة صفوف، والرؤوس الأربعة في الأعلى والأسفل تربط بينها حواف تشكّل مربّعًا. والمطلوب إيجاد شجرة ممتدة. فالمسألة تختبر الفرق بين الرسم والشجرة: كم حافة تحذف حتى يبقى متّصلًا بلا دوائر.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_graphtheory--sectrees-p08",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "متّصل بلا دوائر",
+   "title_en": "Connected, acyclic",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "تعريف واحد",
+    "وثلاث خصائص تُبرهن",
+    "وأشجار ممتدة تُبنى"
+   ],
+   "narration": "الخلاصة: الشجرة رسم متّصل بلا دوائر، ومنها عدد الحواف والقطع بالإضافة والحذف. وتُستعمل مبرهناتها في المسائل، والشجرة الممتدة تحمل كل الرؤوس. فالتعريف واحد والنتائج تتفرّع عنه.",
+   "reveal_at": "auto",
+   "duration": 20.0
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_graphtheory--sectrees-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الرسوم البيانية المستوية",
+   "title_en": "Planar Graphs",
+   "title_px": 92,
+   "byline": "القسم التالي · الرسوم البيانية المستوية",
+   "url": "/book/discrete-math/ch_graphtheory/secgt-planar/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي الرسوم البيانية المستوية.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

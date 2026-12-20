@@ -1,0 +1,196 @@
+{
+ "id": "discrete-math/ch_logic--seclogic-implications",
+ "book": "discrete-math",
+ "title": "Implications (الاستلزامات)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 1 (الفصل الأول · المنطق والبراهين)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_logic--seclogic-implications.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_logic--seclogic-implications-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "الاستلزامات",
+   "title_en": "Implications",
+   "title_px": 104,
+   "byline": "الفصل الأول · القسم 1.2 · أوسكار ليفن",
+   "lede": "أهم أنواع العبارات في الرياضيات وأقلّها حدسيًّا: متى يكون «إذا كان P فإن Q» صادقًا، وما عكسه وعكس مقابله.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أهداف"
+    },
+    {
+     "value": "1.2",
+     "label": "القسم"
+    },
+    {
+     "value": "3",
+     "label": "صيغ متكافئة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 23.1,
+   "narration": "القسم الثاني: الاستلزامات. الاستلزام أهم أنواع العبارات في الرياضيات وأقلّها حدسيًّا، لأنه يقصر ادعاءً عامًّا على نوع من الكائنات. وفيه تعريف الفرضية والنتيجة، وحكاية البروكلي، والفرق بين العكس وعكس المقابل."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-implications-p02",
+   "kicker": "الحدس",
+   "title": "ماذا يعني إذا",
+   "title_en": "What if means",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الاستلزام يقصر الادعاء",
+    "على نوع معيّن من الكائنات",
+    "خذ أي شيء، فإن كان من النوع فكذا"
+   ],
+   "narration": "تدور الرياضيات حول تقديم ادعاءات عامة، لكن نادرًا ما يكون الادعاء صحيحًا لكل كائن رياضي على الإطلاق. والطريقة التي نقصر بها ادعاءاتنا على نوع معيّن هي الاستلزام: خذ أي كائن شئت، فإن كان من النوع المناسب، فإن هذا الأمر صحيح بالنسبة إليه. فحتى «كل مربع مستطيل» استلزام في الحقيقة.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-implications-p03",
+   "kicker": "التعريف",
+   "title": "تعريف الاستلزام",
+   "title_en": "The definition",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "عبارة مركبة من الشكل P يؤول إلى Q",
+    "P هي الفرضية",
+    "والنتيجة Q"
+   ],
+   "narration": "الاستلزام، أو الشرطي، عبارة مركبة من الشكل: P تستلزم Q، حيث P وQ عبارتان. وتسمّى P الفرضية وتسمّى Q النتيجة. وهذه التسمية هي التي تحدّد بعدها ما يُفترض وما يُطلب إثباته في أي برهان. فمن أخطأ فيها كتب برهانًا لسؤال آخر.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-implications-p04",
+   "kicker": "البروكلي",
+   "title": "حكاية البروكلي",
+   "title_en": "The broccoli story",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "إذا لم تأكل البروكلي فلا مثلجات",
+    "فأكل البروكلي كله",
+    "ثم لم يحصل على المثلجات"
+   ],
+   "narration": "أم تيمي أخبرت ابنها: إذا لم تأكل كل البروكلي فلن تحصل على أي مثلجات. فأكل البروكلي كله، ثم لم يحصل على المثلجات. أيحقّ له أن ينزعج؟ الجواب يكشف أن الاستلزام لا يعد بشيء عن الحالة التي تتحقّق فيها الفرضية. وهذا هو الحدس الذي يخطئ فيه أكثر الناس.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-implications-p05",
+   "kicker": "العكس",
+   "title": "العكس وعكس المقابل",
+   "title_en": "Converse and contrapositive",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "العكس يقلب الطرفين",
+    "وعكس المقابل ينفيهما ويقلبهما",
+    "والثاني مكافئ للأصل"
+   ],
+   "narration": "لكل استلزام عكس يقلب طرفيه، وعكس مقابل ينفي الطرفين ويقلبهما. والعكس ليس مكافئًا للأصل، أمّا عكس المقابل فمكافئ له. فهذه المكافأة هي أداة البرهان بنقيض المضمون التي ستأتي بعد قسمين. فمن خلط بين العكس وعكس المقابل أخطأ في القراءة والكتابة معًا.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-implications-p06",
+   "kicker": "فيثاغورس",
+   "title": "نظرية فيثاغورس كمثال",
+   "title_en": "Pythagoras as an implication",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "المعادلة وحدها ليست النظرية",
+    "فالرموز تحتاج مكمِّمًا",
+    "والشرط هو ما يجعلها صادقة"
+   ],
+   "narration": "خذ نظرية فيثاغورس: المعادلة وحدها ليست النظرية، فللرموز معنى يحتاج مكمِّمًا كليًّا. والمعادلة صحيحة ما دام الطرفان ضلعي مثلث قائم والوتر هو الثالث. فالصيغة الصحيحة استلزام: إذا كان هذا مثلثًا قائمًا بهذه الأضلاع فالمعادلة تصحّ. فالاستلزام يحمل الشرط الذي يجعل الادعاء صادقًا.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-implications-p07",
+   "kicker": "الهدف",
+   "title": "ماذا تخرج به",
+   "title_en": "What you take",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "متى يكون الاستلزام صادقًا",
+    "وما يكافئه وما لا يكافئه",
+    "وقراءة الاستلزام في النص"
+   ],
+   "narration": "هدف القسم أن تشرح الشروط التي يكون الاستلزام تحتها صحيحًا، وأن تحدّد العبارات المكافئة لاستلزام معطى أو لعكسه، وأن تشرح العلاقة بين قيم صدق الاستلزام وعكسه وعكس مقابله. فهذه ثلاثة أهداف عملية تظهر في كل برهان تكتبه بعدها.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_logic--seclogic-implications-p08",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "شرط لا وعد",
+   "title_en": "A condition, not a promise",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الاستلزام يقصر الادعاء",
+    "وعكسه ليس مكافئًا له",
+    "وعكس المقابل مكافئ"
+   ],
+   "narration": "الخلاصة: الاستلزام يقصر ادعاءً عامًّا على نوع من الكائنات، وصدقه لا يعد بشيء حين تفشل الفرضية. وعكسه لا يكافئه، وعكس المقابل يكافئه. فافهم الفرق، فكل برهان مباشر أو بنقيض المضمون يبني عليه.",
+   "reveal_at": "auto",
+   "duration": 24.6
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_logic--seclogic-implications-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "قواعد المنطق",
+   "title_en": "Rules of Logic",
+   "title_px": 92,
+   "byline": "القسم التالي · قواعد المنطق",
+   "url": "/book/discrete-math/ch_logic/seclogic-rules/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي قواعد المنطق.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

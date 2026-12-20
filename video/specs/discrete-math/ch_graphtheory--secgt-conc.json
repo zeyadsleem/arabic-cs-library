@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_graphtheory--secgt-conc",
+ "book": "discrete-math",
+ "title": "Chapter Summary (خلاصة الفصل)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 2 (الفصل الثاني · نظرية الرسوم البيانية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_graphtheory--secgt-conc.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_graphtheory--secgt-conc-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "خلاصة الفصل",
+   "title_en": "Chapter Summary",
+   "title_px": 104,
+   "byline": "الفصل الثاني · القسم 2.8 · أوسكار ليفن",
+   "lede": "ما يبقى من الفصل: أي زوج إمّا مرتبط أو لا، والسؤال عن الرسم يعتمد على التطبيق.",
+   "stats": [
+    {
+     "value": "8",
+     "label": "أقسام"
+    },
+    {
+     "value": "2",
+     "label": "فصل"
+    },
+    {
+     "value": "1",
+     "label": "فكرة جامعة"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 24.6,
+   "narration": "نختم الفصل الثاني بخلاصته: الرسوم البيانية تنمذج أي علاقة ارتباط، والتمثيل نصف الحل. وأدوات الفصل شروط تُفحص قبل البحث: مبرهنة المصافحة وصيغة أويلر وشرط أويلر وشرط هول. وقوالبه هي قوالب المنطق نفسها."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-conc-p02",
+   "kicker": "الأساس",
+   "title": "فكرة واحدة",
+   "title_en": "One idea",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "أي زوج مرتبط أو غير مرتبط",
+    "والمعنى يعتمد على السياق",
+    "فالتطبيقات كثيرة"
+   ],
+   "narration": "من أسباب غنى نظرية الرسوم البيانية أنها تتناول مفهومًا أساسيًّا جدًّا: أي زوج من الأشياء إمّا أن يكون مرتبطًا أو غير مرتبط. أما ما هي الأشياء وما معنى مرتبط فيعتمد على السياق، وهذا ما يقود إلى تطبيقات كثيرة في العلوم وفي مجالات أخرى من الرياضيات.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-conc-p03",
+   "kicker": "التمثيل",
+   "title": "التمثيل هو نصف الحل",
+   "title_en": "Representation is half the work",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "بلدات أو جزر أو مواقع",
+    "أو رؤوس مجرّدة",
+    "فاختر التمثيل أولًا"
+   ],
+   "narration": "قد تكون الأشياء بلدات، فيكون بلدان مرتبطان إذا تشتركا في حدّ، أو كتل يابسة يربطها جسر، أو مواقع ويب تربطها وصلة. أو يمكن أن نكون مجرّدين: رؤوسًا مرتبطة بحواف. فاختيار التمثيل هو نصف الحلّ، لأن السؤال يتبدّل بتبدّله.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-conc-p04",
+   "kicker": "الأسئلة",
+   "title": "أسئلة تتفرّع",
+   "title_en": "Questions that branch",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "السؤال يعتمد على التطبيق",
+    "ويقود إلى أسئلة أعمّ",
+    "فتُبرهن مرّة وتُطبّق كثيرًا"
+   ],
+   "narration": "السؤال الذي نسأله عن الرسم البياني يعتمد على التطبيق، لكنه غالبًا يقود إلى أسئلة أعمّ وأكثر تجريدًا تستحق الدرس. فمن سؤال عن جسور مدينة يخرج سؤال عن الدروب، ومن سؤال عن خرائط يخرج سؤال عن التلوين. فالتجريد هو ما يجعل النظرية تنفع في غير موضعها.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-conc-p05",
+   "kicker": "الأدوات",
+   "title": "ما تحمله معك",
+   "title_en": "What you carry out",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مبرهنة المصافحة",
+    "وصيغة أويلر",
+    "وشروط أويلر وهول"
+   ],
+   "narration": "ما تحمله من الفصل أدوات قليلة قوية: مبرهنة المصافحة عن الدرجات، وصيغة أويلر للرسوم المستوية، وشرط أويلر للدروب، وشرط هول للتطابق. وكلها شروط تُفحص قبل البحث، فتوفر وقتًا. فالأداة هنا ليست صيغة تُحسب بل شرط يستبعد أو يوجب.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-conc-p06",
+   "kicker": "البرهان",
+   "title": "ثلاثة قوالب استُعملت",
+   "title_en": "Three templates used",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "التناقض في الاستواء",
+    "والبناء في التطابق",
+    "والاستقراء في الأشجار"
+   ],
+   "narration": "الفصل استعمل القوالب الثلاثة التي تعلّمتها في المنطق: التناقض لإثبات عدم الاستواء، والبناء لإيجاد التطابق، والاستقراء في الأشجار. فالقوالب نفسها تتكرّر في كل فرع من الرياضيات. فما تعلّمته في الفصل الأول ليس تمرينًا انتهى.",
+   "reveal_at": "auto",
+   "duration": 26.2
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_graphtheory--secgt-conc-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "شرط قبل بحث",
+   "title_en": "A condition before a search",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "فكرة الارتباط",
+    "وأدوات تُفحص",
+    "وقوالب تتكرّر"
+   ],
+   "narration": "الخلاصة: نظرية الرسوم البيانية تبدأ من فكرة الارتباط وتنمذج بها تطبيقات كثيرة. وأدوات الفصل شروط تُفحص قبل البحث، وقوالبه هي قوالب المنطق نفسها. فما تحمله معك قلّة نافعة، لا قائمة طويلة.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_graphtheory--secgt-conc-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "العدّ",
+   "title_en": "Counting",
+   "title_px": 92,
+   "byline": "القسم التالي · العدّ",
+   "url": "/book/discrete-math/ch_counting/index/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي نبدأ الفصل الثالث: العدّ.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

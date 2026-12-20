@@ -1,0 +1,196 @@
+{
+ "id": "discrete-math/ch_graphtheory--secgt-paths",
+ "book": "discrete-math",
+ "title": "Euler Trails and Circuits (دروب ودوائر أويلر)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 2 (الفصل الثاني · نظرية الرسوم البيانية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_graphtheory--secgt-paths.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_graphtheory--secgt-paths-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "دروب ودوائر أويلر",
+   "title_en": "Euler Trails and Circuits",
+   "title_px": 104,
+   "byline": "الفصل الثاني · القسم 2.4 · أوسكار ليفن",
+   "lede": "درب أويلر يمرّ بكل حافة مرة واحدة. متى يوجد، ولماذا الشرط لازم، وكيف يختلف عن مسار هاميلتون.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أهداف"
+    },
+    {
+     "value": "2.4",
+     "label": "القسم"
+    },
+    {
+     "value": "7",
+     "label": "جسور كونيجسبرغ"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 30.8,
+   "narration": "القسم الرابع: دروب ودوائر أويلر. درب أويلر يعبر كل حافة مرة واحدة، ودائرة أويلر تعود إلى البداية. والشرط اللازم أن تكون الدرجات كلها زوجية أو رأسين فرديين بالضبط، وحجّته أن كل زيارة تستهلك حافتين. ثم الفرق بينه وبين مسار هاميلتون."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-paths-p02",
+   "kicker": "المسألة",
+   "title": "العنكبوتة والمجسم",
+   "title_en": "A spider on an octahedron",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "عنكبوتة على ثماني الوجوه",
+    "تريد عبور كل حافة مرة",
+    "فهل تقدر"
+   ],
+   "narration": "مسألة الاستكشاف: عنكبوتة على أحد أوجه ثماني الوجوه، وهو مجسم له ثمانية أوجه ثلاثية، تريد أن تزحف من وجه إلى وجه بحيث تعبر كل حافة مرة واحدة. فالسؤال هو سؤال أويلر نفسه بلباس مجسم. والجواب يعتمد على درجات الرؤوس لا على شكل الزحف.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-paths-p03",
+   "kicker": "التعريف",
+   "title": "درب ودائرة",
+   "title_en": "Trail and circuit",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "درب أويلر يعبر كل حافة مرة",
+    "ودائرة أويلر تعود إلى البداية",
+    "والمتعدّد يُسمح فيه بتكرار الحافة"
+   ],
+   "narration": "درب أويلر مسار يعبر كل حافة في الرسم مرة واحدة بالضبط، ودائرة أويلر درب يعود إلى نقطة البداية. ويُعرَّف الأمر نفسه للرسم المتعدّد الذي يُسمح فيه بحافتين بين الرأسين. فالتمييز بين الدرب والدائرة تمييز في نقطة البداية والنهاية لا في المرور.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-paths-p04",
+   "kicker": "الشرط",
+   "title": "الشرط اللازم",
+   "title_en": "The necessary condition",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "دائرة أويلر تحتاج درجات كلها زوجية",
+    "ودرب أويلر يحتاج رأسين فرديين فقط",
+    "وإلا فلا وجود"
+   ],
+   "narration": "الشرط اللازم: الرسم المتّصل له دائرة أويلر إذا كانت كل درجاته زوجية، وله درب أويلر إذا كان فيه رأسان فرديان بالضبط. فالمرور بكل حافة يعني دخول كل رأس وخروجه، فكل حافة تستهلك درجتين. وهذا يفسّر مسألة الجسور: أربع درجات فردية تمنع المرور.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-paths-p05",
+   "kicker": "اللماذا",
+   "title": "لماذا الشرط لازم",
+   "title_en": "Why it must hold",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل زيارة تستهلك حافتين",
+    "إلا عند البداية والنهاية",
+    "فالفردية محدودة"
+   ],
+   "narration": "الهدف الثاني أن تبرّر لماذا يكون هذا الشرط لازمًا. والحجة بسيطة وقوية: كل مرة تدخل فيها رأسًا لا بدّ أن تخرج، فكل زيارة تستهلك حافتين، إلا عند نقطة البداية والنهاية. لذلك لا يمكن أن يكون في الرسم أكثر من رأسين فرديين. فالشرط ليس قاعدة تُحفظ بل نتيجة تُبرهن.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-paths-p06",
+   "kicker": "هاميلتون",
+   "title": "أويلر وهاميلتون",
+   "title_en": "Euler and Hamilton",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "أويلر يعبر كل حافة مرة",
+    "وهاميلتون يزور كل رأس مرة",
+    "والسؤالان مختلفان"
+   ],
+   "narration": "الهدف الثالث أن تميّز بين دروب أويلر ومسارات هاميلتون. فدرب أويلر يعبر كل حافة مرة واحدة، ومسار هاميلتون يزور كل رأس مرة واحدة. والسؤالان يبدوان متشابهين وهما مختلفان: الأول له شرط بسيط في الدرجات، والثاني من أصعب المسائل. فاختيار السؤال الصحيح جزء من الحلّ.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-paths-p07",
+   "kicker": "الاختيار",
+   "title": "أيّهما يناسب مسألتك",
+   "title_en": "Which fits your problem",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "أتهتم بالحواف أم بالرؤوس",
+    "فالأول أويلر والثاني هاميلتون",
+    "وحدّد قبل أن تبدأ"
+   ],
+   "narration": "قبل أن تختار، حدّد ما الذي يجب أن يُغطّى: الحواف أم الرؤوس. فإن كانت الحواف فالسؤال أويلري وله شرط فحص سريع، وإن كانت الرؤوس فالسؤال هاميلتوني ويحتاج بحثًا. فكثير من المسائل تُحلّ خطأً لأن صاحبها أجاب عن سؤال آخر. والتحديد أول خطوة.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_graphtheory--secgt-paths-p08",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "درجات تقرّر المرور",
+   "title_en": "Degrees decide the walk",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "درب أويلر: رأسين فرديين",
+    "دائرة أويلر: كلها زوجية",
+    "وهاميلتون سؤال آخر"
+   ],
+   "narration": "الخلاصة: درب أويلر يعبر كل حافة مرة، ودائرة أويلر تعود إلى البداية. والشرط اللازم درجات زوجية أو رأسان فرديان، وحجّته أن كل زيارة تستهلك حافتين. وهاميلتون سؤال مختلف تمامًا عن الرؤوس.",
+   "reveal_at": "auto",
+   "duration": 23.8
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_graphtheory--secgt-paths-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التلوين",
+   "title_en": "Coloring",
+   "title_px": 92,
+   "byline": "القسم التالي · التلوين",
+   "url": "/book/discrete-math/ch_graphtheory/seccoloring/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي التلوين.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

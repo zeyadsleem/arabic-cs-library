@@ -1,0 +1,196 @@
+{
+ "id": "discrete-math/ch_logic--seclogic-statements",
+ "book": "discrete-math",
+ "title": "Mathematical Statements (العبارات الرياضية)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 1 (الفصل الأول · المنطق والبراهين)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_logic--seclogic-statements.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_logic--seclogic-statements-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "العبارات الرياضية",
+   "title_en": "Mathematical Statements",
+   "title_px": 104,
+   "byline": "الفصل الأول · القسم 1.1 · أوسكار ليفن",
+   "lede": "كيف نتحدّث عن الرياضيات ونكتب عنها: العبارة، والروابط المنطقية، والمكمِّمات، والحجة الصالحة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أهداف"
+    },
+    {
+     "value": "1.1",
+     "label": "القسم"
+    },
+    {
+     "value": "6",
+     "label": "أقسام الفصل"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 26.2,
+   "narration": "نبدأ الفصل الأول بقسم العبارات الرياضية. فيه نتعلّم أن الرياضيات تُكتب لا تُحسب فقط: الحجة الصالحة والخاتمة والمقدمات، والحجة السليمة التي تصدق مقدماتها، والروابط المنطقية والمكمِّمات التي تُبنى بها العبارات. وفيه لغز الأقزام الثلاثة."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-statements-p02",
+   "kicker": "الهدف",
+   "title": "الرياضيات تُكتب",
+   "title_en": "Mathematics is written",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "العمل الرياضي صار كتابةً",
+    "والهدف إثبات حقائق عامة",
+    "والحجة تُعرَّف تعريفًا فنّيًّا"
+   ],
+   "narration": "حتى نمارس الرياضيات يجب أن نتمكّن من الحديث والكتابة عنها. فالهدف الرئيسي للرياضيات، بوصفها تخصّصًا قائمًا بذاته، هو إثبات الحقائق الرياضية العامة: المبرهنات والقضايا. ونبني لذلك حججًا صالحة تسمّى البراهين. والحجة هنا تعريف فنّي لا معنى يومي.",
+   "reveal_at": "auto",
+   "duration": 28.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-statements-p03",
+   "kicker": "الحجة",
+   "title": "الحجة الصالحة",
+   "title_en": "A valid argument",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "تسلسل من العبارات",
+    "آخرها الخاتمة وما قبلها المقدمات",
+    "وصالحة إن لزمت الخاتمة"
+   ],
+   "narration": "الحجة تسلسل من العبارات، تُسمّى آخِرُها الخاتمة ويُسمّى ما عداها المقدمات. وتوصف بأنها صالحة متى كانت الخاتمة لا بدّ أن تكون صادقة ما دامت جميع المقدمات صادقة. فالصحة هنا علاقة بين المقدمات والخاتمة، لا حكمًا على صدق المقدمات نفسها.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-statements-p04",
+   "kicker": "السليمة",
+   "title": "الحجة السليمة",
+   "title_en": "A sound argument",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "صالحة",
+    "ومقدماتها كلها صادقة",
+    "فالبرهان حجة سليمة"
+   ],
+   "narration": "توصف الحجة بأنها سليمة متى كانت صالحة وكانت جميع مقدماتها صادقة. أمّا برهان عبارة ما فهو حجة سليمة. فالفرق بين الصالحة والسليمة فرق بين الشكل والمادة: الأولى تحفظ اللزوم، والثانية تضيف صدق المقدمات. وهذا التمييز يفسّر لماذا قد يكون برهان صالح الشكل خاطئ المادة.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-statements-p05",
+   "kicker": "الروابط",
+   "title": "الروابط المنطقية",
+   "title_en": "Logical connectives",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "العبارة تُبنى من أبسط منها",
+    "بالروابط المنطقية",
+    "والمكمِّمات تضيف العموم"
+   ],
+   "narration": "قد تجمع عبارة ما بين عبارات أبسط منها باستخدام الروابط المنطقية، وكثيرًا ما نستعين بمتغيرات ونُكمِّم عليها. وتحديد ما إذا كانت عبارة صادقة أم كاذبة اعتمادًا على هذه الروابط والمكمِّمات هو كلّ ما تتناوله المنطقيات. فمن هنا يبدأ كل شيء لاحق.",
+   "reveal_at": "auto",
+   "duration": 31.5
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-statements-p06",
+   "kicker": "المكمِّمات",
+   "title": "المكمِّمات",
+   "title_en": "Quantifiers",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لكلّ",
+    "ويوجد",
+    "وتغيّر قيمة الصدق"
+   ],
+   "narration": "المكمِّمات تميّز بين عبارة تقول شيئًا عن كل الكائنات وعبارة تقول إن بعضها فقط. وهذا التمييز هو الذي يجعل عبارة صادقة في حالة وكاذبة في أخرى. والقسم يعرض كذلك كيفية الترجمة بين العبارات المكتوبة باللغة الطبيعية وبين الرموز المنطقية. فالترجمة مهارة لا زينة.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-statements-p07",
+   "kicker": "اللغز",
+   "title": "لغز الأقزام الثلاثة",
+   "title_en": "Three trolls",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل قزم فارس أو غشّاش",
+    "والفارس يصدق والغشّاش يكذب",
+    "فاستنتج من قال ماذا"
+   ],
+   "narration": "مسألة الاستكشاف في القسم: ثلاثة أقزام يحرسون جسرًا، كل واحد إمّا فارس يصدق دائمًا أو غشّاش يكذب دائمًا، ولكل منهم عبارة واحدة. والمطلوب تحديد كل واحد منهم بدقّة. فالمسألة تختبر فهمك للروابط والمكمِّمات قبل أن تشرحها لك الصفحة.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_logic--seclogic-statements-p08",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "عبارة وحجة",
+   "title_en": "A statement and an argument",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الحجة الصالحة تحفظ اللزوم",
+    "والسليمة تصدق مقدماتها",
+    "والمكمِّمات تحدّد العموم"
+   ],
+   "narration": "الخلاصة: القسم يفرّق بين الحجة الصالحة والسليمة، ويعرّف البرهان بأنه حجة سليمة. ويعرض الروابط والمكمِّمات التي تُبنى بها العبارات. فالمفردات كلها هنا، وما بعدها تطبيق عليها.",
+   "reveal_at": "auto",
+   "duration": 20.0
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_logic--seclogic-statements-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الاستلزامات",
+   "title_en": "Implications",
+   "title_px": 92,
+   "byline": "القسم التالي · الاستلزامات",
+   "url": "/book/discrete-math/ch_logic/seclogic-implications/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي الاستلزامات.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

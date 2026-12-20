@@ -1,0 +1,196 @@
+{
+ "id": "discrete-math/ch_graphtheory--secmatchings",
+ "book": "discrete-math",
+ "title": "Matching in Bipartite Graphs (التطابق في الرسوم البيانية ثنائية الأجزاء)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 2 (الفصل الثاني · نظرية الرسوم البيانية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_graphtheory--secmatchings.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_graphtheory--secmatchings-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "التطابق في الرسوم البيانية ثنائية الأجزاء",
+   "title_en": "Matching in Bipartite Graphs",
+   "title_px": 104,
+   "byline": "الفصل الثاني · القسم 2.7 · أوسكار ليفن",
+   "lede": "التطابق التام في رسم ثنائي الأجزاء: متى يوجد، وما الموانع، وكيف تُبرهن المبرهنة.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أهداف"
+    },
+    {
+     "value": "2.7",
+     "label": "القسم"
+    },
+    {
+     "value": "12",
+     "label": "رأسًا في المثال"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 26.9,
+   "narration": "القسم السابع: التطابق في الرسوم البيانية ثنائية الأجزاء. التطابق مجموعة حواف لا تتشارك رأسًا، وتامّ إذا غطّى كل الرؤوس. والمبرهنة تقول إنه موجود إذا وفقط إذا كفى جيران كل مجموعة، وهو شرط هول. والبرهان إنشائي."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secmatchings-p02",
+   "kicker": "المسألة",
+   "title": "هل يوجد تطابق",
+   "title_en": "Is there a matching",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "رسم ثنائي الأجزاء",
+    "بستة رؤوس في كل جانب",
+    "فهل يوجد تطابق تام"
+   ],
+   "narration": "مسألة الاستكشاف تعرض رسمًا ثنائي الأجزاء فيه اثنا عشر رأسًا في مجموعتين من ستة، وتطلب إيجاد تطابق. وليست كل الرسوم ثنائية الأجزاء لها تطابقات، والمطلوب رسم أمثلة للتي لا تملك. فالهدف أن تجد الموانع كلها لا مثالًا واحدًا.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secmatchings-p03",
+   "kicker": "التعريف",
+   "title": "ما التطابق",
+   "title_en": "What a matching is",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مجموعة حواف لا تتشارك رأسًا",
+    "وتامّ إن غطّى كل الرؤوس",
+    "والثنائي: مجموعتان والحواف بينهما"
+   ],
+   "narration": "التطابق مجموعة من الحواف لا تتشارك أي رأس، أي أن كل رأس يظهر في حافة واحدة على الأكثر. ويكون تامًّا إذا غطّى كل رؤوس الرسم. والرسم ثنائي الأجزاء إذا أمكن تقسيم رؤوسه إلى مجموعتين والحواف بينهما فقط. فالتطابق التام هنا يعني تزويجًا كاملًا بين المجموعتين.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secmatchings-p04",
+   "kicker": "الموانع",
+   "title": "متى يستحيل",
+   "title_en": "When it is impossible",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "مجموعة أصغر من جيرانها",
+    "فلا تكفي الرؤوس",
+    "وهذا مانع كافٍ"
+   ],
+   "narration": "الموانع التي تبحث عنها في الاستكشاف لها شكل واحد: مجموعة من الرؤوس في جانب، عدد جيرانها في الجانب الآخر أقلّ من عددها. فحينها لا تكفي الرؤوس المقابلة، فيستحيل التطابق التام. وهذا المانع ليس مجرّد مثال بل هو المانع الوحيد، كما ستبرهن المبرهنة.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secmatchings-p05",
+   "kicker": "المبرهنة",
+   "title": "مبرهنة هول",
+   "title_en": "Hall theorem",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "شرط هول لازم وكافٍ",
+    "لكل مجموعة جيران بعدد كافٍ",
+    "فإن تحقّق وُجد التطابق"
+   ],
+   "narration": "مبرهنة هول تقول إن التطابق التام موجود إذا وفقط إذا كان لكل مجموعة من الرؤوس في جانب جيران في الجانب الآخر بعدد لا يقلّ عن عددها. فالشرط لازم كما رأيت، وكافٍ وهنا موضع البرهان. وهذه مبرهنة تُستعمل في مسائل التوزيع والجدولة كثيرًا.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secmatchings-p06",
+   "kicker": "البرهان",
+   "title": "كيف يُبرهن الكفاية",
+   "title_en": "Proving sufficiency",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "بالتناقض أو بالبناء",
+    "فإمّا توجد مجموعة مخالفة",
+    "أو تُبنى حواف التطابق"
+   ],
+   "narration": "برهان الكفاية يعمل عادةً على وجهين: إن وُجدت مجموعة مخالفة انتهى الأمر بالمانع، وإن لم توجد يُبنى التطابق حافةً حافة مع الحفاظ على الإمكان. فالبرهان إنشائي في جوهره: لا يقول إن التطابق موجود فقط، بل يعطي طريقة للعثور عليه.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secmatchings-p07",
+   "kicker": "الاستعمال",
+   "title": "أين تظهر",
+   "title_en": "Where it appears",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "توزيع مهام على أشخاص",
+    "وجدولة قاعات",
+    "وإسناد موارد"
+   ],
+   "narration": "التطابق الثنائي يظهر في مسائل التوزيع: مهام على أشخاص كلٌّ يجيد بعضها، وقاعات على حصص، وموارد على احتياجات. وفي كل حالة يكون السؤال: هل يوجد إسناد كامل؟ وشرط هول يعطي جوابًا يُفحص قبل البحث عن إسناد. فالمبرهنة توفّر وقتًا حقيقيًّا.",
+   "reveal_at": "auto",
+   "duration": 30.8
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_graphtheory--secmatchings-p08",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "شرط لازم وكافٍ",
+   "title_en": "Necessary and sufficient",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "تطابق تام",
+    "إذا كفى جيران كل مجموعة",
+    "وإلا استحال"
+   ],
+   "narration": "الخلاصة: التطابق التام في رسم ثنائي الأجزاء موجود إذا وفقط إذا كان لكل مجموعة جيران بعدد كافٍ، وهذا شرط هول. والمانع الوحيد هو مجموعة جيرانها أقلّ من عددها. والبرهان إنشائي، فالمبرهنة تعطي طريقة لا مجرّد وجود.",
+   "reveal_at": "auto",
+   "duration": 27.7
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_graphtheory--secmatchings-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "خلاصة الفصل",
+   "title_en": "Chapter Summary",
+   "title_px": 92,
+   "byline": "القسم التالي · خلاصة الفصل",
+   "url": "/book/discrete-math/ch_graphtheory/secgt-conc/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي خلاصة الفصل.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

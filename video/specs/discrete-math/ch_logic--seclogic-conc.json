@@ -1,0 +1,196 @@
+{
+ "id": "discrete-math/ch_logic--seclogic-conc",
+ "book": "discrete-math",
+ "title": "Chapter Summary (خلاصة الفصل)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 1 (الفصل الأول · المنطق والبراهين)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_logic--seclogic-conc.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_logic--seclogic-conc-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "خلاصة الفصل",
+   "title_en": "Chapter Summary",
+   "title_px": 104,
+   "byline": "الفصل الأول · القسم 1.6 · أوسكار ليفن",
+   "lede": "ما يبقى من الفصل: المنطق أداة قراءة البرهان، والصيغة المنطقية تدلّ على شكل البرهان.",
+   "stats": [
+    {
+     "value": "6",
+     "label": "أقسام"
+    },
+    {
+     "value": "1",
+     "label": "فصل"
+    },
+    {
+     "value": "1",
+     "label": "حدس مفتوح"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 27.7,
+   "narration": "نختم الفصل الأول بخلاصته: العبارات تُبنى بالروابط والمكمِّمات، وهدف البرهان بيان سبب الصدق بخطوات لا تستلزم خطأً. وفيه قراءة حدس غولدباخ بالمكمِّمات لنرى كيف يبدأ البرهان المباشر وكيف يبدأ التناقض. فالصيغة المنطقية هي التي تختار القالب."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-conc-p02",
+   "kicker": "الروابط",
+   "title": "من أين بدأنا",
+   "title_en": "Where we started",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "عبارات تُبنى بالروابط",
+    "ومكمِّمات تحدّد العموم",
+    "فتُحدَّد قيمة الصدق"
+   ],
+   "narration": "في أبسط المستويات قد تجمع عبارة ما بين عبارات أبسط باستخدام الروابط المنطقية، وكثيرًا ما نستعين بمتغيرات ونُكمِّم عليها. وتحديد قيمة الصدق اعتمادًا على هذه الروابط والمكمِّمات هو ما تتناوله المنطقيات. ومن ثمّ نقرّر ما إذا كانت عبارتان متكافئتان أو عبارة تستلزم أخرى.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-conc-p03",
+   "kicker": "هدف البرهان",
+   "title": "هدف البرهان",
+   "title_en": "The aim of a proof",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "بيان سبب صحّة عبارة",
+    "وألّا تستلزم الحجة خطأً",
+    "فتحقيق الصدق شرط"
+   ],
+   "narration": "عند كتابة البراهين هدفنا بيان سبب صحّة عبارة رياضية. ولذلك من الضروري ألّا تستلزم حجّتنا خطأً بدل صحّة العبارة. وللتأكّد من ذلك علينا أن نعرف ما الذي يعنيه أن تكون العبارة صادقة، وأن نتأكّد أن العبارات التي يتكوّن منها البرهان تستلزم النتيجة استلزامًا صحيحًا.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-conc-p04",
+   "kicker": "القراءة",
+   "title": "فهم المنطق يوجّه البرهان",
+   "title_en": "Logic points the way",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "البنية المنطقية للعبارة",
+    "تومئ إلى كيفية البرهان",
+    "فتختار القالب قبل الكتابة"
+   ],
+   "narration": "ثمّة سبب آخر يجعل فهم المنطق نافعًا: فهم البنية المنطقية لعبارة ما يوحي عادةً بكيفية كتابة برهان لها. فالعبارة التي تبدأ بمكمِّم كليّ واستلزام تطلب برهانًا مباشرًا، والتي تبدأ بنفي تطلب تناقضًا. فاختيار القالب قرار يُقرأ من الصيغة.",
+   "reveal_at": "auto",
+   "duration": 29.2
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-conc-p05",
+   "kicker": "غولدباخ",
+   "title": "مثال يُقرأ لا يُبرهن",
+   "title_en": "An example read, not proved",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "كل زوجي مجموع أوليين",
+    "ونكتبها بالمكمِّمات والروابط",
+    "فيظهر شكل البرهان"
+   ],
+   "narration": "لنحاول مع حدس غولدباخ: كل عدد زوجي أكبر من اثنين يمكن كتابته مجموع عددين أوليين. لن نبرهنه هنا، لكن يمكننا أن نصف كيف قد يبدو البرهان انطلاقًا من صيغته المنطقية. فالأفضل أن نكتب العبارة بحيث تُبرز المكمِّمات والروابط: لكل عدد صحيح ن، إذا كان زوجيًّا أكبر من اثنين فإن ثمّة أوليين مجموعهما ن.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-conc-p06",
+   "kicker": "البرهان المباشر",
+   "title": "كيف يبدأ المباشر",
+   "title_en": "How the direct proof opens",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "لتكن ن اعتباطيًّا",
+    "افترض أن ن أكبر من اثنين وزوجي",
+    "ثم ابحث عن الأوليين"
+   ],
+   "narration": "العبارة تبدأ بمكمِّم كليّ، فإننا نبدأ فنقول: لتكن ن عددًا صحيحًا اعتباطيًّا. وبقية العبارة استلزام، وفي البرهان المباشر نفترض جزء الشرط: افترض أن ن أكبر من اثنين وأنه زوجي. ولا نعرف ما يأتي بعد ذلك، لكننا سنحتاج في النهاية إلى إيجاد الأوليين وشرح سبب معرفتنا أن مجموعهما ن.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_logic--seclogic-conc-p07",
+   "kicker": "التناقض",
+   "title": "وكيف يبدأ التناقض",
+   "title_en": "How contradiction opens",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "افترض النفي",
+    "واصوغه بدقّة",
+    "فالنفي الخاطئ يفسد كل شيء"
+   ],
+   "narration": "أو نجرّب البرهان بالتناقض، فنفترض أولًا نفي العبارة التي نريد إثباتها. وما هذا النفي؟ من خلال ما درسناه ينبغي أن نتمكّن من تمييزه: هناك عدد صحيح ن زوجي أكبر من اثنين، ولكن لكل عددين صحيحين ب و س إمّا أن يكون أحدهما غير أوّلي أو أن مجموعهما لا يساوي ن. فالنفي صار صريحًا، والبرهان يبدأ من هنا.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_logic--seclogic-conc-p08",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "صيغة تقود إلى برهان",
+   "title_en": "A formula that leads to a proof",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الروابط والمكمِّمات أولًا",
+    "ثم هدف البرهان وصدق خطواته",
+    "والصيغة تدلّ على القالب"
+   ],
+   "narration": "الخلاصة: الفصل يربط المنطق بالبرهان: العبارات تُبنى بالروابط والمكمِّمات، وهدف البرهان بيان سبب الصدق بخطوات صحيحة، والصيغة المنطقية تدلّ على القالب. وحدس غولدباخ مثال يُقرأ ولا يُبرهن. فبهذا الترتيب تكتب برهانًا لا حجّة.",
+   "reveal_at": "auto",
+   "duration": 25.4
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_logic--seclogic-conc-p09",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نظرية الرسوم البيانية",
+   "title_en": "Graph Theory",
+   "title_px": 92,
+   "byline": "القسم التالي · نظرية الرسوم البيانية",
+   "url": "/book/discrete-math/ch_graphtheory/index/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي نبدأ الفصل الثاني: نظرية الرسوم البيانية.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}

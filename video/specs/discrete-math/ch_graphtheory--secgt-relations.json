@@ -1,0 +1,178 @@
+{
+ "id": "discrete-math/ch_graphtheory--secgt-relations",
+ "book": "discrete-math",
+ "title": "Relations and Graphs (العلاقات والرسوم البيانية)",
+ "head_left": "Discrete Mathematics: An Open Introduction (الرياضيات المتقطعة)",
+ "head_right": "Chapter 2 (الفصل الثاني · نظرية الرسوم البيانية)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0,
+  "at": 1.6
+ },
+ "provenance": {
+  "page": "content/discrete-math/ch_graphtheory--secgt-relations.md",
+  "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "discrete-math-ch_graphtheory--secgt-relations-p01",
+   "eyebrow": "Discrete Mathematics: An Open Introduction",
+   "eyebrow_en": "",
+   "title": "العلاقات والرسوم البيانية",
+   "title_en": "Relations and Graphs",
+   "title_px": 104,
+   "byline": "الفصل الثاني · القسم 2.6 · أوسكار ليفن",
+   "lede": "العلاقة هي الرسم البياني في ثوب آخر، وعلاقة التكافؤ تقسم المجموعة إلى أجزاء.",
+   "stats": [
+    {
+     "value": "3",
+     "label": "أهداف"
+    },
+    {
+     "value": "2.6",
+     "label": "القسم"
+    },
+    {
+     "value": "3",
+     "label": "خصائص"
+    }
+   ],
+   "reveal_at": "auto",
+   "duration": 23.8,
+   "narration": "القسم السادس: العلاقات والرسوم البيانية. الرسم البياني علاقة، وكل علاقة رسم. وفيه الخصائص الثلاث: انعكاسية ومتماثلية ومتعدّية. وعلاقة التكافؤ تجمعها وتقسم المجموعة، وكل تقسيم يعرّف علاقة تكافؤ. ويبدأ بمسألة الأقراص الثلاثة."
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-relations-p02",
+   "kicker": "المسألة",
+   "title": "ثلاثة أقراص",
+   "title_en": "Three spinners",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "قرصان مختلفان",
+    "وتسع نتائج ممكنة",
+    "فأيّهما أفضل"
+   ],
+   "narration": "مسألة الاستكشاف: ثلاثة أقراص دوارة، تختار أنت وصديقك قرصين مختلفين وتدوّران، فتنتج تسع نتائج ممكنة. والسؤال أيّ القرصين أفضل. فالمسألة عن مقارنة علاقات، وهذا ما يمهّد للربط بين العلاقات والرسوم. فما يبدو لعبة هو تعريف علاقة على مجموعة نتائج.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-relations-p03",
+   "kicker": "الربط",
+   "title": "علاقة أم رسم",
+   "title_en": "Relation or graph",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "الرسم البياني علاقة بين الرؤوس",
+    "والعلاقة رسم إذا رسمنا أزواجها",
+    "فالمفهومان وجهان"
+   ],
+   "narration": "الهدف الأول أن تشرح العلاقة بين الرسم البياني والعلاقة. فالرسم البياني نفسه علاقة بين رؤوسه: الحافة تعني أن الزوج مرتبط. وبالعكس، كل علاقة على مجموعة يمكن رسمها برؤوس وحواف. فالمفهومان وجهان لشيء واحد، والاختيار بينهما بحسب ما يسهّل السؤال.",
+   "reveal_at": "auto",
+   "duration": 30.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-relations-p04",
+   "kicker": "الخصائص",
+   "title": "ثلاث خصائص",
+   "title_en": "Three properties",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "انعكاسية: كل عنصر يرتبط بنفسه",
+    "ومتماثلية: إن ارتبط أ ب بـ ب فالعكس",
+    "ومتعدّية: الانتقال"
+   ],
+   "narration": "الهدف الثاني أن تحدّد ما إذا كانت علاقة ما انعكاسية أو متماثلية أو متعدّية. والانعكاسية أن يرتبط كل عنصر بنفسه، والمتماثلية أن يلزم من ارتباط أ ب بـ ب ارتباط ب بـ أ، والمتعدّية أن ينتقل الارتباط. وكل خاصية تُفحص بأمثلة مضادة قبل أن تُنفى أو تُثبت.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-relations-p05",
+   "kicker": "التكافؤ",
+   "title": "علاقة التكافؤ",
+   "title_en": "Equivalence relation",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "ثلاث الخصائص معًا",
+    "تعطي تقسيمًا للمجموعة",
+    "والتقسيم يعطي علاقة"
+   ],
+   "narration": "علاقة التكافؤ هي التي تجمع الخصائص الثلاث: انعكاسية ومتماثلية ومتعدّية. وهي تقسم المجموعة إلى أجزاء لا تتقاطع، وفي كل جزء عناصر متكافئة. وبالعكس، كل تقسيم يعرّف علاقة تكافؤ. فالهدف الثالث أن تستعمل كلًّا منهما لبناء الآخر. وهذا أحد أنفع الأفكار في الكتاب.",
+   "reveal_at": "auto",
+   "duration": 32.0
+  },
+  {
+   "template": "section",
+   "id": "discrete-math-ch_graphtheory--secgt-relations-p06",
+   "kicker": "الاستعمال",
+   "title": "لماذا يهمّ",
+   "title_en": "Why it matters",
+   "title_px": 96,
+   "item_px": 34,
+   "item_pad": 20,
+   "items": [
+    "العلاقات تصف التشابه",
+    "والتقسيم ينظّم العدّ",
+    "فالفصلان يلتقيان"
+   ],
+   "narration": "قيمة الربط أن العلاقات تصف التشابه بين العناصر، والتقسيم ينظّم العدّ والحساب. فحين تريد عدّ أشياء متكافئة تعرّف علاقة تكافؤ وتعدّ الأجزاء لا العناصر. وهذا ما سيظهر في فصل العدّ. فالفكرة هنا أداة، وسيأتي استعمالها بعد فصلين.",
+   "reveal_at": "auto",
+   "duration": 28.5
+  },
+  {
+   "template": "takeaway",
+   "id": "discrete-math-ch_graphtheory--secgt-relations-p07",
+   "eyebrow": "خلاصة القسم",
+   "eyebrow_en": "What stays with you",
+   "title": "وجهان لشيء واحد",
+   "title_en": "Two faces of one thing",
+   "item_px": 38,
+   "item_pad": 20,
+   "items": [
+    "الرسم علاقة",
+    "والتكافؤ تقسيم",
+    "والاثنان يُبنيان أحدهما من الآخر"
+   ],
+   "narration": "الخلاصة: الرسم البياني علاقة، والعلاقة رسم. وعلاقة التكافؤ تجمع الانعكاسية والتماثل والتعدّي، وتقسم المجموعة، وكل تقسيم يعرّفها. فالفصل يصل بين بنيتين درستهما سابقًا، وهذا الربط هو الفائدة.",
+   "reveal_at": "auto",
+   "duration": 20.8
+  },
+  {
+   "template": "closing",
+   "id": "discrete-math-ch_graphtheory--secgt-relations-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التطابق في الرسوم البيانية ثنائية الأجزاء",
+   "title_en": "Matching in Bipartite Graphs",
+   "title_px": 92,
+   "byline": "القسم التالي · التطابق في الرسوم البيانية ثنائية الأجزاء",
+   "url": "/book/discrete-math/ch_graphtheory/secmatchings/",
+   "note": "الرياضيات المتقطعة: مقدمة مفتوحة — Oscar Levin (CC BY-NC-SA 4.0) · الترجمة العربية · creativecommons.org/licenses/by-nc-sa/4.0",
+   "narration": "في القسم التالي التطابق في الرسوم البيانية ثنائية الأجزاء.",
+   "reveal_at": "auto",
+   "duration": 18
+  }
+ ]
+}
