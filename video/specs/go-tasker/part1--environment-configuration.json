@@ -98,7 +98,7 @@
    "title_en": "Observability and email",
    "byline": "الدرس التالي · المراقبة والبريد الإلكتروني",
    "url": "/book/go-tasker/part1/observability-and-email/",
-   "note": "Production Ready Task Management Backend in Go — Sriniously ؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
+   "note": "Production Ready Task Management Backend in Go — Sriniously؛ الترجمة العربية: المكتبة العربية لعلوم الحاسوب (المصدر لا يذكر ترخيصًا)",
    "narration": "في الدرس القادم ننشئ حساب المراقبة وحساب البريد، ونأخذ مفتاح كل منهما ونضعه في ملف المتغيّرات.",
    "reveal_at": "auto",
    "duration": 14

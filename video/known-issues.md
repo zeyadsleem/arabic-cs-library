@@ -1894,3 +1894,53 @@ prints no Arabic at all, because the check returns early there. So the number ri
 commit with the page named, and it is the only rise this file has taken: every other change to it
 has been a fall after rows were fixed. (video, 20 Dec)
 - `gen_closing_cards.credit_line()` wraps the licence URI in bidi isolates (U+2066/U+2069) when it composes a note, and no spec may carry an isolate: the isolates belong to render time (`qc.card_note` adds them). The 405 ShareAlike cards rewritten on 20 Dec took the sentence from that function and left the isolates out. Regenerating a spec with the generator as it stands would write them back in, so the function needs fixing before the next regeneration - found 20 Dec, not fixed.
+
+## The closing notes in two books were in an old shape, and the check found them (20 Dec)
+
+The note a spec stores and the note a card prints are different strings by design: `qc.card_note`
+adds the bidi isolate pair around the licence URI at render time, and no spec may store the pair.
+Until now the evidence for that split was the files someone happened to open.
+
+Run over every closing note in the library, 1,256 differed from `qc.card_note`'s output and the
+split was not clean:
+
+  1,127  differed by the isolate pair alone - the source shape, working as designed
+     79  use-the-index-luke: the stored note was `Use The Index, Luke — use-the-index-luke.com`
+         where the licence row now composes that plus `(كل الحقوق محفوظة — Markus Winand)` and the
+         translation line. The rendered card was right because card_note rebuilds the line from the
+         licence table; only the stored source was short, which is why nothing caught it.
+     50  go-tasker: a stray space before the Arabic semicolon, `Sriniously ؛` against `Sriniously؛`.
+
+All 129 were re-written through `spec_write.write_spec` with `scenes.<n>.note` as the only allowed
+field, and none was refused. The render is unchanged in every case: card_note is idempotent on its
+own plain output, so the string a card prints today is the string it printed before the fix.
+
+Expected numbers now: 1,206 differ by the pair alone, 50 match exactly, 0 in any other shape. Re-run
+it with:
+
+    python3 - <<'PY'
+    import glob, json, sys
+    sys.path.insert(0, 'scripts/video')
+    import qc
+    lic = qc.load_licences()
+    pair_only = other = 0
+    for path in glob.glob('video/specs/**/*.json', recursive=True):
+        doc = json.load(open(path, encoding='utf-8'))
+        for scene in doc.get('scenes') or []:
+            if scene.get('template') != 'closing' or scene.get('note') is None:
+                continue
+            stored = scene['note']
+            want = qc.card_note(doc.get('book'), stored, lic)
+            if want == stored:
+                continue
+            if want.replace('\u2066', '').replace('\u2069', '') == stored:
+                pair_only += 1
+            else:
+                other += 1
+                print('SHAPE', path, scene.get('id'))
+    print('pair alone:', pair_only, '| other:', other)
+    PY
+
+A non-zero `other` is a note in the render shape or in an older shape, and the file and scene it
+prints are the ones to look at. This is the check that would have caught the 405 ShareAlike cards
+rewritten on 20 Dec. (video, 20 Dec)
