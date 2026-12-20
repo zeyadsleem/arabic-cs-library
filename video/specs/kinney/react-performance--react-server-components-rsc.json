@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--react-server-components-rsc",
+  "book": "kinney",
+  "title": "React Server Components (مكوّنات الخادم في React)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "React Server Components",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--react-server-components-rsc.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--react-server-components-rsc-p01",
+      "kicker": "التحوّل",
+      "kicker_en": "The shift",
+      "items": [
+        "الحساب ينتقل إلى الخادم",
+        "والأجزاء التفاعلية إلى العميل",
+        "فلا حزمة ضخمة على الجهاز"
+      ],
+      "title": "هدف تصيير جديد",
+      "title_en": "A new render target",
+      "narration": "تغيّر مكوّنات الخادم في React جذريًّا نظرتنا إلى التطبيقات: فهي تنقل الحساب إلى الخادم وتبثّ الأجزاء التفاعلية إلى العميل. فبدلًا من إرسال حزم ضخمة وجعل كل مكوّن على جهة العميل افتراضيًّا، تتيح لك تصيير المكوّنات على الخادم، فتبقي جلب البيانات الثقيل ومكتبات الطرف الثالث ومنطق العمل بعيدًا عن جهاز مستخدمك، ولا تُرطّب إلا الأجزاء التي تحتاج إلى تفاعل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--react-server-components-rsc-p02",
+      "kicker": "لماذا",
+      "kicker_en": "Why",
+      "items": [
+        "حزم كبيرة",
+        "وتحميل أولي بطيء",
+        "وحالة خادم معقّدة"
+      ],
+      "title": "ثلاث مشكلات يعالجها",
+      "title_en": "Three problems it addresses",
+      "narration": "إن كنت تصارع أحجام الحزم، أو بطء التحميل الأولي، أو تعقيد إدارة حالة الخادم، فهذه المكوّنات تقدّم طريقًا واعدًا. والأهم أن تعرف متى وكيف تستخدمها بفعالية، لأن نقل الحساب إلى الخادم يحلّ مشكلة ويضيف كلفة، فليس كل مكوّن يستحق أن يكون على الخادم.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--react-server-components-rsc-p03",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "items": [
+        "تعمل على الخادم حصريًّا",
+        "ولا تُرطَّب أبدًا",
+        "وتصل إلى قاعدة البيانات مباشرة"
+      ],
+      "title": "مكوّن لا يصل إلى المتصفّح",
+      "title_en": "A component that never reaches the browser",
+      "narration": "تعمل مكوّنات الخادم على الخادم حصريًّا ولا تُرطَّب على العميل أبدًا. وتستطيع الوصول مباشرة إلى قاعدة بياناتك، أو نظام الملفات، أو أي واجهات خاصة بالخادم، من دون المخاوف الأمنية أو تضخّم الحزمة الذي يأتي مع شيفرة جهة العميل. وعندما يُصيّر مكوّن الخادم، يُسلسل React خرجه ويبثّه إلى العميل بصيغة خاصة يمكن دمجها بسلاسة مع مكوّنات العميل لديك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--react-server-components-rsc-p04",
+      "kicker": "الفرق",
+      "kicker_en": "The difference",
+      "items": [
+        "ليس نصًّا ساكنًا كالتصيير التقليدي",
+        "بل شجرة غنية تفاعلية",
+        "تجمع الخادم بالعميل"
+      ],
+      "title": "ما يميّزها عن التصيير التقليدي",
+      "title_en": "How it differs from classic SSR",
+      "narration": "فكّر في مكوّنات الخادم كهدف تصيير جديد، شبيه بتصيير React إلى نص، لكنك بدلًا من HTML ساكن تحصل على شجرة غنية وتفاعلية يمكن أن تجمع بين محتوى مصيّر على الخادم ومكوّنات على جهة العميل. وهذا الفرق هو ما يجعلها مناسبة لتطبيق حقيقي لا لصفحة جامدة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--react-server-components-rsc-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أداء البيانات الزمنية الحقيقية في React",
+      "title_en": "Real-Time Data Performance in React",
+      "title_px": 58,
+      "byline": "القسم التالي · أداء البيانات الزمنية الحقيقية في React",
+      "url": "/book/kinney/react-performance/real-time-data-performance/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من الحساب على الخادم إلى البيانات التي تتغيّر كل لحظة: أداء البيانات الزمنية الحقيقية.",
+      "reveal_at": "auto"
+    }
+  ]
+}

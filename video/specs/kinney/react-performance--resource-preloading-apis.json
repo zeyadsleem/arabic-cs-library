@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--resource-preloading-apis",
+  "book": "kinney",
+  "title": "Resource Preloading APIs (واجهات التحميل المسبق للموارد)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Resource Preloading APIs",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--resource-preloading-apis.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--resource-preloading-apis-p01",
+      "kicker": "الألم",
+      "kicker_en": "The pain",
+      "items": [
+        "نقرة ثم مؤشّر دوّار",
+        "والمستخدم يتساءل أأحدّث الصفحة",
+        "وسيفعلها على الأرجح"
+      ],
+      "title": "انتظار يجعل السريع يبدو بطيئًا",
+      "title_en": "Waiting makes fast feel slow",
+      "narration": "انتظار تحميل الموارد من الأمور التي تجعل تطبيقات الويب تبدو متثاقلة حتى وهي سريعة فعلًا. ينقر المستخدم زرًّا، ويحدّق في مؤشّر تحميل دوّار، ويتساءل إن كان عليه تحديث الصفحة، وسيفعل ذلك على الأرجح. والانتظار هنا لا يقاس بالثواني بل بالإحساس.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--resource-preloading-apis-p02",
+      "kicker": "الحلّ",
+      "kicker_en": "The fix",
+      "items": [
+        "جهّز ذاكرة المتصفح مسبقًا",
+        "بما سيحتاجه المستخدم بعد قليل",
+        "قبل أن يحتاجه فعلًا"
+      ],
+      "title": "قهوة جاهزة قبل أن تستيقظ",
+      "title_en": "Coffee ready before you wake",
+      "narration": "هنا تأتي واجهات التحميل المسبق للموارد في React تسعة عشر، وهي مجموعة من الدوال تتيح لك تهيئة ذاكرة المتصفّح المؤقتة بالموارد التي سيحتاجها المستخدمون بعد قليل، قبل أن يحتاجوها فعلًا. تخيّل الأمر كأن تكون قهوتك جاهزة قبل أن تستيقظ تمامًا، فبحلول الوقت الذي تحتاج فيه هذه الموارد فعلًا تكون هناك بالفعل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--resource-preloading-apis-p03",
+      "kicker": "العائلة",
+      "kicker_en": "The family",
+      "items": [
+        "دالة تنزّل وتخزّن",
+        "وأخرى تجهّز اسم النطاق",
+        "وثالثة تُهيّئ وتربط"
+      ],
+      "title": "ثلاث دوال لا واحدة",
+      "title_en": "Three functions, not one",
+      "narration": "تمنحك React تسعة عشر ثلاث دوال رئيسية للتحميل المسبق: واحدة تنزّل موردًا وتخزّنه مؤقتًا لكنها لا تنفّذه، وواحدة تجهّز اسم النطاق قبل الطلب، وواحدة تُهيّئ المورد وتربطه. ولكل منها غرض مختلف، ومعرفة متى تستخدم أيّها قد تصنع الفرق بين تجربة سلسة وأخرى متعثّرة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--resource-preloading-apis-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "items": [
+        "ما لم يبدأ بعد لا يُسرَّع",
+        "وما يُحمَّل بلا حاجة يزاحم",
+        "فالتهيئة قرار لا عادة"
+      ],
+      "title": "التنزيل ليس التنفيذ",
+      "title_en": "Downloading is not running",
+      "narration": "التنزيل المسبق ليس تنفيذًا: فالدالة التي تنزّل موردًا لا تشغّله، وهذا مقصود لأن التنفيذ قد يكلّف حتى قبل الحاجة. والحدّ الآخر أن ما تحمّله بلا حاجة يزاحم ما يحتاجه المستخدم الآن على الشبكة نفسها، فالتهيئة المسبقة قرار يُتخذ عند مسار معروف لا عادة تُضاف إلى كل صفحة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--resource-preloading-apis-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "الترطيب الانتقائي في تطبيقات React الحديثة",
+      "title_en": "Selective Hydration in Modern React Apps",
+      "title_px": 54,
+      "byline": "القسم التالي · الترطيب الانتقائي في تطبيقات React الحديثة",
+      "url": "/book/kinney/react-performance/selective-hydration-react-19/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من تجهيز الموارد مسبقًا إلى تجهيز المكوّنات بالتفاعل: الترطيب الانتقائي.",
+      "reveal_at": "auto"
+    }
+  ]
+}

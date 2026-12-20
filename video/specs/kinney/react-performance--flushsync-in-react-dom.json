@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--flushsync-in-react-dom",
+  "book": "kinney",
+  "title": "Flushsync In React Dom (flushSync في react-dom)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "flushSync in react-dom",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--flushsync-in-react-dom.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--flushsync-in-react-dom-p01",
+      "kicker": "الاستثناء",
+      "kicker_en": "The exception",
+      "items": [
+        "التجميع في دفعات ميزة",
+        "لكن أحيانًا تريد الآن",
+        "فالأداة تدفع فورًا"
+      ],
+      "title": "حين لا تريد الدفعات",
+      "title_en": "When batching is not what you want",
+      "narration": "التصيير المتزامن في React واحد من أقوى مزاياه: فهو يجمع التحديثات في دفعات، ويرتّب أولويات العمل، ويُبقي تطبيقك سريع الاستجابة عبر تقسيم التصيير إلى قطع. لكن أحيانًا تحتاج إلى إخبار React أنك تحتاج فعلًا إلى هذا التحديث الآن. هنا يأتي دور الأداة الحادة التي تُجبر React على دفع التحديثات فورًا وبشكل متزامن.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--flushsync-in-react-dom-p02",
+      "kicker": "التشبيه",
+      "kicker_en": "The analogy",
+      "items": [
+        "فرامل طوارئ لا دواسة بنزين",
+        "تنفع مع الواجهات الأمرية",
+        "ومقايضتها في الأداء حقيقية"
+      ],
+      "title": "فرامل الطوارئ",
+      "title_en": "The emergency brake",
+      "narration": "تخيّل الأداة كفرامل الطوارئ في نظام التصيير. إنها مفيدة للغاية عندما تحتاج إلى التنسيق مع واجهات برمجية أمرية، مثل تركيز العناصر أو قياس عقد DOM أو تشغيل الحركات، لكنها تأتي بمقايضات أداء تجعلها شيئًا ينبغي أن تلجأ إليه نادرًا وعن قصد. فهي ليست دواسة بنزين للسرعة، بل فرامل تُستخدم حين لا بدّ.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--flushsync-in-react-dom-p03",
+      "kicker": "المعنى",
+      "kicker_en": "The meaning",
+      "items": [
+        "دفع ما هو معلّق قبل المتابعة",
+        "بلا تجميع وبلا جدولة",
+        "وبلا انتظار"
+      ],
+      "title": "ما تفعله بالضبط",
+      "title_en": "What it does exactly",
+      "narration": "الأداة دالة من حزمة التصيير للويب تُجبر React على دفع أي تحديثات معلّقة بشكل متزامن قبل المتابعة. وعندما تغلّف تحديث حالة داخلها، تطبّق React ذلك التحديث على DOM فورًا، بلا تجميع في دفعات، وبلا جدولة متزامنة، وبلا انتظار. والفرق الجوهري هو التوقيت: عادةً تجمع React التحديثات وتدفعها خلال دورة التصيير التالية، أما هنا فأنت تُجبر الدفع على الحدوث فورًا داخل التنفيذ الحالي.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--flushsync-in-react-dom-p04",
+      "kicker": "الاستخدام",
+      "kicker_en": "The use",
+      "items": [
+        "معظم الوقت لا تحتاجه",
+        "والافتراضي هو ما تريد",
+        "وسيناريوهات قليلة تصير فيه ضروريًّا"
+      ],
+      "title": "متى تحتاجه فعلًا",
+      "title_en": "When you actually need it",
+      "narration": "في معظم الأوقات لا تحتاج إليها، فالسلوك الافتراضي في React بتجميع التحديثات هو غالبًا ما تريده. لكن هناك سيناريوهات محدّدة تصبح فيها التحديثات المتزامنة ضرورية، وهي السيناريوهات التي تقرأ فيها من DOM بعد التحديث مباشرة أو تنسّق مع واجهة أمرية تحتاج القيمة الجديدة الآن. وقاعدة الاستخدام أن تعرف السبب قبل أن تكتبها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--flushsync-in-react-dom-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "أنماط تسريع GPU",
+      "title_en": "GPU Acceleration Patterns",
+      "title_px": 62,
+      "byline": "القسم التالي · أنماط تسريع GPU",
+      "url": "/book/kinney/react-performance/gpu-acceleration-patterns/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من التحكّم الدقيق في التوقيت إلى نقل العمل الثقيل: أنماط تسريع الرسوميات.",
+      "reveal_at": "auto"
+    }
+  ]
+}

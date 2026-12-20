@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--memory-leak-detection",
+  "book": "kinney",
+  "title": "Memory Leak Detection in React Applications (كشف تسرّبات الذاكرة في تطبيقات React)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Memory Leak Detection",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--memory-leak-detection.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--memory-leak-detection-p01",
+      "kicker": "القاتل الصامت",
+      "kicker_en": "The silent killer",
+      "items": [
+        "يبدأ سلسًا",
+        "وبعد ساعة يستهلك نصف غيغابايت",
+        "ويتنقّل المستخدم وتُفكَّك المكوّنات"
+      ],
+      "title": "تطبيق يثقل بلا سبب ظاهر",
+      "title_en": "An app that gets heavy",
+      "narration": "تسرّبات الذاكرة في تطبيقات React قتلة صامتة. يبدأ تطبيقك بسلاسة، لكنه بعد ساعة من الاستخدام يستهلك خمسمئة ميغابايت من الذاكرة ويصير بطيئًا ثقيلًا. يتنقّل المستخدمون بين الصفحات وتُركَّب المكوّنات وتُفكَّك، لكن شيئًا ما يتشبّث بذاكرة كان ينبغي تحريرها. يعمل جامع المهملات، لكن استهلاك الذاكرة يواصل الارتفاع، وفي النهاية ينهار التبويب أو يقتل متصفّح الجوال تطبيقك.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--memory-leak-detection-p02",
+      "kicker": "الخبث",
+      "kicker_en": "The insidious part",
+      "items": [
+        "غير مرئي أثناء التطوير",
+        "وكارثي في الإنتاج",
+        "ويبدو كأنه طبيعي"
+      ],
+      "title": "لماذا هي خطيرة بشكل خاص",
+      "title_en": "Why they are especially dangerous",
+      "narration": "الطبيعة الخبيثة لتسرّبات الذاكرة تجعلها خطيرة بشكل خاص: فهي غير مرئية أثناء التطوير لكنها كارثية في الإنتاج. فمستمع حدث واحد لا يُزال أبدًا، أو إغلاق يحتفظ بكائن كبير، أو مؤقّت لا يُلغى قط، قد يحوّل تطبيق React خفيفًا إلى وحش نهم للذاكرة، بلا خطأ يُطبع وبلا اختبار يفشل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--memory-leak-detection-p03",
+      "kicker": "التعريف",
+      "kicker_en": "The definition",
+      "items": [
+        "مرجع يبقى بعد فكّ التركيب",
+        "فلا يجمع الجامع ما يُجمع",
+        "والمرجع هو السبب"
+      ],
+      "title": "ما هو التسرّب",
+      "title_en": "What a leak is",
+      "narration": "تحدث تسرّبات الذاكرة عندما تحتفظ شيفرة JavaScript لديك بمراجع إلى كائنات كان ينبغي أن يجمعها جامع المهملات. وفي تطبيقات React تتبع هذه التسرّبات عادةً أنماطًا معروفة: مستمعات الأحداث التي لا تُزال عند فكّ تركيب المكوّن، والمؤقّتات والفترات التي تستمر في العمل بعد تنظيف المكوّن.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--memory-leak-detection-p04",
+      "kicker": "المفتاح",
+      "kicker_en": "The key",
+      "items": [
+        "كشف منهجي لا تخمين",
+        "وفهم للأنماط الشائعة",
+        "وممارسة دفاعية في كل تنظيف"
+      ],
+      "title": "ثلاثة أعمدة",
+      "title_en": "Three pillars",
+      "narration": "المفتاح ثلاثة أمور: الكشف المنهجي، وفهم الأنماط الشائعة، وبناء ممارسات برمجة دفاعية. فالكشف يخبرك أن هناك تسرّبًا، والأنماط تخبرك أين تبحث، والممارسة الدفاعية تمنع عودته: كل مستمع يُزال، وكل مؤقّت يُلغى، وكل مرجع ثقيل يُترك عند فكّ التركيب.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-react-performance--memory-leak-detection-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "إدارة الذاكرة بعمق",
+      "title_en": "Memory Management Deep Dive",
+      "title_px": 62,
+      "byline": "القسم التالي · إدارة الذاكرة بعمق",
+      "url": "/book/kinney/react-performance/memory-management-deep-dive/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "لفهم ما يحدث تحت السطح، يأتي ما بعدها: إدارة الذاكرة بعمق.",
+      "reveal_at": "auto"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "kinney/react-performance--web-workers-with-react",
+  "book": "kinney",
+  "title": "Web Workers with React (عمّال الويب مع React)",
+  "head_left": "React Performance (أداء React)",
+  "head_right": "Web Workers with React",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/react-performance--web-workers-with-react.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-react-performance--web-workers-with-react-p01",
+      "kicker": "الألم",
+      "kicker_en": "The pain",
+      "items": [
+        "تحويل ضخم أو معالجة صور",
+        "تحجب الخيط الرئيسي",
+        "فتتجمّد الواجهة وتتلعثم الحركة"
+      ],
+      "title": "تطبيق يتعثّر حتى يتوقّف",
+      "title_en": "An app that grinds to a halt",
+      "narration": "يتعثّر تطبيق React لديك حتى يتوقّف. والسبب تحويل ضخم للبيانات، أو حساب معقّد، أو مهمة معالجة صور تحجب الخيط الرئيسي. وبينما تطحن الشيفرة الأرقام تتجمّد واجهتك، وتتلعثم الحركات، وينقر المستخدمون بغضب على أزرار لا تستجيب.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--web-workers-with-react-p02",
+      "kicker": "الحلّ",
+      "kicker_en": "The fix",
+      "items": [
+        "لا تحسين الخوارزمية وحده",
+        "بل نقلها خارج الخيط",
+        "إلى خيط خلفي متوازٍ"
+      ],
+      "title": "انقلها خارج الخيط الرئيسي",
+      "title_en": "Move it off the main thread",
+      "narration": "الحل ليس تحسين الخوارزمية، وإن كان عليك فعل ذلك أيضًا، بل نقلها خارج الخيط الرئيسي تمامًا باستخدام عمّال الويب. فهي تتيح لك تشغيل الشيفرة في خيوط خلفية بالتوازي مع خيط تنفيذك الرئيسي، فتعمل حساباتك المكلفة دون حجب تفاعلات المستخدم، وتبقى تطبيقات React سريعة الاستجابة حتى أثناء المعالجة الثقيلة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--web-workers-with-react-p03",
+      "kicker": "الكلفة",
+      "kicker_en": "The cost",
+      "items": [
+        "مزامنة حالة دقيقة",
+        "وإدارة دورة حياة",
+        "وأنواع مكتوبة بعناية"
+      ],
+      "title": "ما يجعله صعبًا",
+      "title_en": "What makes it hard",
+      "narration": "لكن دمج العمّال مع نموذج مكوّنات React يتطلّب تعاملًا دقيقًا مع مزامنة الحالة وإدارة دورة الحياة وكتابة أنواع واضحة. فالعامل يعيش خارج الشجرة ولا يشاركها الحالة، وكل ما يعبر بينهما رسائل، فالانتقال إلى هناك يغيّر شكل الشيفرة لا سطرًا واحدًا منها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-react-performance--web-workers-with-react-p04",
+      "kicker": "الحدّ",
+      "kicker_en": "The limit",
+      "items": [
+        "لا وصول إلى الصفحة",
+        "ولا إلى عناصرها",
+        "فما يعبر هو البيانات"
+      ],
+      "title": "ما يستطيع العامل فعله",
+      "title_en": "What a worker can do",
+      "narration": "قبل الغوص في التكامل افهم ما يستطيع العمّال فعله وما لا يستطيعون: فالعامل لا يصل إلى الصفحة ولا إلى عناصرها، ولا يشارك شجرة المكوّنات. وما يعبر بينهما هو البيانات برسائل، وهذا القيد هو الذي يحدّد ما يستحق أن يُنقل إلى هناك: الحساب الثقيل نعم، والتفاعل مع الواجهة لا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney/react-performance--web-workers-with-react-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "دمج WebAssembly في React",
+      "title_en": "WebAssembly Integration in React",
+      "title_px": 62,
+      "byline": "القسم التالي · دمج WebAssembly في React",
+      "url": "/book/kinney/react-performance/webassembly-integration/",
+      "note": "React Performance — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "متى نقلت الحساب إلى خيط آخر، يبقى سؤال لغة الحساب نفسه: دمج WebAssembly في React.",
+      "reveal_at": "auto"
+    }
+  ]
+}
