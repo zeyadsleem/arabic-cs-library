@@ -110,6 +110,7 @@ ostep/threads-api.json	content/ostep/threads-api--index.md	130.00	7	7	108.30	-21
 sicp/4-3-amb-and-search.json	content/sicp/c4-metalinguistic-abstraction--4-3.md	248.00	11	11	226.45	-21.55	2.75
 backend-first-principles/rest-design--naming-and-docs.json	content/backend-first-principles/rest-design--naming-and-docs.md	58.00	5	5	79.00	+21.00	1.25
 mathematics-for-cs/3-5-sat-problem.json	content/mathematics-for-cs/ch03-logical-formulas--sec-sat-problem.md	79.00	5	5	100.00	+21.00	1.25
+hello-algo/chapter_tree--avl_tree.json	content/hello-algo/chapter_tree--avl_tree.md	132.00	5	5	152.88	+20.88	1.25
 backend-first-principles/auth--stateful-and-stateless.json	content/backend-first-principles/auth--stateful-and-stateless.md	57.00	5	5	77.00	+20.00	1.25
 backend-first-principles/object-storage-part-2--ranges-and-streaming.json	content/backend-first-principles/object-storage-part-2--ranges-and-streaming.md	58.00	5	5	78.00	+20.00	1.25
 mathematics-for-cs/3-0-overview.json	content/mathematics-for-cs/ch03-logical-formulas--index.md	56.00	4	4	76.00	+20.00	1.00

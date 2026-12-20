@@ -2758,6 +2758,86 @@
       "sha256": "9a7c0a6d8cdff656f40050a9da4e493bc7997f874a1c5d839d7a2c8e33d121fe",
       "added": "2026-12-13"
     },
+    "/book/kinney/python-ai/what-is-hugging-face/": {
+      "label": "الفيديو الرابع والعشرون · ما هو Hugging Face؟",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--python-ai--what-is-hugging-face.mp4",
+      "poster": "/media/kinney/python-ai--what-is-hugging-face-poster.jpg",
+      "captions": "/media/kinney/python-ai--what-is-hugging-face.ar.vtt",
+      "duration": "1:30",
+      "bytes": 2122067,
+      "sha256": "8826648293638ef9122d34f201294852873bb2f8be456ef018c6a4b54b27e066",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/python-ai/pipeline-basics/": {
+      "label": "الفيديو الخامس والعشرون · أساسيات خطوط الأنابيب",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--python-ai--pipeline-basics.mp4",
+      "poster": "/media/kinney/python-ai--pipeline-basics-poster.jpg",
+      "captions": "/media/kinney/python-ai--pipeline-basics.ar.vtt",
+      "duration": "2:45",
+      "bytes": 3826562,
+      "sha256": "ccf98c292b5c18a17cbafcbcd6adf6906e455a50af6848723232bc7ff4cbbf7b",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/python-ai/attention-mechanism/": {
+      "label": "الفيديو السادس والعشرون · آلية الانتباه",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--python-ai--attention-mechanism.mp4",
+      "poster": "/media/kinney/python-ai--attention-mechanism-poster.jpg",
+      "captions": "/media/kinney/python-ai--attention-mechanism.ar.vtt",
+      "duration": "2:42",
+      "bytes": 3852700,
+      "sha256": "9047059d85084c15f7f676d73c55381050a782aedaa7a44a4f80ad68eac394c2",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/python-ai/attention-and-pipeline-checklist/": {
+      "label": "الفيديو السابع والعشرون · قوائم تحقّق سريعة — خطوط المعالجة والانتباه والتوليد",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--python-ai--attention-and-pipeline-checklist.mp4",
+      "poster": "/media/kinney/python-ai--attention-and-pipeline-checklist-poster.jpg",
+      "captions": "/media/kinney/python-ai--attention-and-pipeline-checklist.ar.vtt",
+      "duration": "1:29",
+      "bytes": 2026374,
+      "sha256": "7064b383ff923428b6a1b918b27774f50a97c1c17278c0b63dd0de4d2abac2d1",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/python-ai/fine-tuning/": {
+      "label": "الفيديو الثامن والعشرون · الضبط الدقيق لنماذج المحوّلات",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--python-ai--fine-tuning.mp4",
+      "poster": "/media/kinney/python-ai--fine-tuning-poster.jpg",
+      "captions": "/media/kinney/python-ai--fine-tuning.ar.vtt",
+      "duration": "2:45",
+      "bytes": 3954530,
+      "sha256": "b3fc98237f6b957fc42ab63d0ee6af17ba53fe8b7c1f7e8dc10ba39a5fb36732",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/python-ai/image-generation/": {
+      "label": "الفيديو التاسع والعشرون · توليد الصور من النص",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--python-ai--image-generation.mp4",
+      "poster": "/media/kinney/python-ai--image-generation-poster.jpg",
+      "captions": "/media/kinney/python-ai--image-generation.ar.vtt",
+      "duration": "2:01",
+      "bytes": 2718453,
+      "sha256": "56a584ad3cb10375a5591767dc8df8771d53f9c0e5fd2fea0189fe3f6de85ce4",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/python-ai/image-to-image/": {
+      "label": "الفيديو الثلاثون · التحويلات من صورة إلى صورة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--python-ai--image-to-image.mp4",
+      "poster": "/media/kinney/python-ai--image-to-image-poster.jpg",
+      "captions": "/media/kinney/python-ai--image-to-image.ar.vtt",
+      "duration": "2:14",
+      "bytes": 3134231,
+      "sha256": "40734403f9cc4daad76ede22f86fc2210f2cf75087a4a8d510e362e821ec585a",
+      "added": "2026-12-20"
+    },
+    "/book/kinney/python-ai/dreambooth/": {
+      "label": "الفيديو الحادي والثلاثون · DreamBooth — تخصيص نماذج النص إلى صورة",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--python-ai--dreambooth.mp4",
+      "poster": "/media/kinney/python-ai--dreambooth-poster.jpg",
+      "captions": "/media/kinney/python-ai--dreambooth.ar.vtt",
+      "duration": "2:03",
+      "bytes": 2741892,
+      "sha256": "0e99e1e882055dff089837be5ba04515022387504ffae6eb088761a68302d564",
+      "added": "2026-12-20"
+    },
     "/book/kinney/react-performance/index/": {
       "label": "الفيديو التاسع · أداء React",
       "src": "https://archive.org/download/arabic-cs-library-videos-2/kinney--react-performance--index-v3.mp4",
@@ -6478,6 +6558,26 @@
       "duration": "2:13",
       "bytes": 2747257,
       "sha256": "26b1ddcc32dc913ac033b8e2486d9b92f4761e0ed0307913c561485c90dc34d0",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_tree/avl_tree/": {
+      "label": "الفصل السابع · شجرة AVL",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hello-algo--chapter_tree--avl_tree.mp4",
+      "poster": "/media/hello-algo/chapter_tree--avl_tree-poster.jpg",
+      "captions": "/media/hello-algo/chapter_tree--avl_tree.ar.vtt",
+      "duration": "2:12",
+      "bytes": 2824062,
+      "sha256": "80f7d29a5379cb1f75ebc7ca69ac6604d75e7e6bd314360bfc8ea777092ec837",
+      "added": "2026-12-20"
+    },
+    "/book/hello-algo/chapter_tree/summary/": {
+      "label": "الفصل السابع · ملخص",
+      "src": "https://archive.org/download/arabic-cs-library-videos-2/hello-algo--chapter_tree--summary.mp4",
+      "poster": "/media/hello-algo/chapter_tree--summary-poster.jpg",
+      "captions": "/media/hello-algo/chapter_tree--summary.ar.vtt",
+      "duration": "2:01",
+      "bytes": 2623529,
+      "sha256": "feb092e2fde3d7b6ff987805fe12aa3ff410d8f0f3b8a32bbba462303a67bd20",
       "added": "2026-12-20"
     },
     "/book/hello-algo/chapter_backtracking/index/": {
