@@ -304,3 +304,27 @@ class BoundaryNotesMeasureToPauseEdges(unittest.TestCase):
         self.assertEqual(captions.pause_gap(11.0, 10.0, 13.2), 0.0)
         self.assertAlmostEqual(captions.pause_gap(13.7, 10.0, 13.2), 0.5)
         self.assertAlmostEqual(captions.pause_gap(9.4, 10.0, 13.2), 0.6)
+
+
+class CaptionCoverage(unittest.TestCase):
+    """The track against the film, and nothing else - no spec, no declared duration."""
+
+    def test_a_track_that_stops_at_a_quarter_of_the_film_is_reported(self):
+        cues = [(0.0, 4.0, "a"), (4.0, 51.2, "b")]
+        why = captions.coverage_problem(cues, 165.0)
+        self.assertIsNotNone(why)
+        self.assertIn("51.2s of a 165.0s film", why)
+        self.assertIn("31%", why)
+
+    def test_a_track_that_reaches_the_end_is_silent(self):
+        cues = [(0.0, 4.0, "a"), (4.0, 51.19, "b")]
+        self.assertIsNone(captions.coverage_problem(cues, 51.199))
+
+    def test_a_track_running_past_the_film_is_reported(self):
+        cues = [(0.0, 60.0, "a")]
+        why = captions.coverage_problem(cues, 51.199)
+        self.assertIsNotNone(why)
+        self.assertIn("past the end", why)
+
+    def test_an_empty_track_is_reported(self):
+        self.assertEqual(captions.coverage_problem([], 51.199), "the caption track is empty")

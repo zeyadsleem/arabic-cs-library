@@ -541,6 +541,32 @@ def pause_gap(t, start, end):
     return min(abs(t - start), abs(t - end))
 
 
+COVERAGE_TOLERANCE = 2.0   # a track may stop this far before the film and still cover it
+
+
+def coverage_problem(cues, duration, tolerance: float = COVERAGE_TOLERANCE):
+    """None when the caption track covers the film, or a message saying where it stops.
+
+    A caption file that exists was treated as a caption file that covers, and ten published
+    films disproved it: their tracks stop at a quarter of what their specs declare. The spec
+    was the wrong number there, but nothing in the chain could tell the two apart, because
+    every check read the spec and the captions separately and never compared the track to the
+    film. This compares the track to the film and to nothing else - no spec, no declared
+    duration, so a plan in a spec cannot make it lie.
+    """
+    if not cues:
+        return "the caption track is empty"
+    last = max(b for _, b, _ in cues)
+    if last > duration + tolerance:
+        return ("the caption track runs %.1fs past the end of a %.1fs film"
+                % (last - duration, duration))
+    if last < duration - tolerance:
+        return ("the caption track stops at %.1fs of a %.1fs film, %.0f%% of it - a viewer who "
+                "needs captions has none for the rest"
+                % (last, duration, 100.0 * last / duration))
+    return None
+
+
 def qc_cues(cues, duration: float, max_chars: int = MAX_CHARS, max_cps: float = MAX_CPS):
     """Gate: monotonic, in range, no overlap, readable length and speed."""
     problems = []
