@@ -1,0 +1,86 @@
+{
+  "id": "kinney/visual-studio-code--more-on-multi-root-namespaces",
+  "book": "kinney",
+  "title": "More on Multi-Root Namespaces (المزيد عن النطاقات متعدّدة الجذور)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "More on Multi-Root Namespaces",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--more-on-multi-root-namespaces.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--more-on-multi-root-namespaces-p01",
+      "kicker": "الملف",
+      "kicker_en": "The file",
+      "items": [
+        "ملف واحد يعرّف المساحة",
+        "ويسرد مجلّداتها",
+        "ويحمل إعداداتها"
+      ],
+      "title": "مساحة العمل ملف لا مجلّد",
+      "title_en": "A workspace is a file",
+      "narration": "تُعرَّف مساحات العمل متعدّدة الجذور بملف مخصّص، وهو لا يسرد المجلدات المشمولة في مساحة العمل فحسب، بل يتيح لك أيضًا تخزين إعدادات وتكوينات خاصة بمساحة العمل. وهذه إضافة صغيرة في الشكل وكبيرة في الأثر، لأن الإعداد صار جزءًا من المشروع.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--more-on-multi-root-namespaces-p02",
+      "kicker": "المشاركة",
+      "kicker_en": "Sharing",
+      "items": [
+        "احفظه في المستودع",
+        "فيدخل التحكّم في المصدر",
+        "ويستخدم الفريق البيئة نفسها"
+      ],
+      "title": "بيئة يتشاركها الفريق",
+      "title_en": "An environment the team shares",
+      "narration": "هذا الملف يمكن حفظه وإدارته بالتحكّم في الإصدارات ومشاركته مع فريقك، بما يضمن أن يستخدم الجميع بيئة تطوير متّسقة. فالنصيحة العملية أن تحفظ مساحة عملك في هذا الملف لتتمكّن بسهولة من إعادة فتح إعدادك متعدّد الجذور ومشاركته، بدل أن يعيد كل واحد بناءه من الذاكرة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--more-on-multi-root-namespaces-p03",
+      "kicker": "الإدارة",
+      "kicker_en": "Managing",
+      "items": [
+        "أمر يضيف مجلّدًا",
+        "وأمر يزيله",
+        "وسحب يعيد الترتيب"
+      ],
+      "title": "تعديل المساحة بلا إغلاق",
+      "title_en": "Changing the workspace in place",
+      "narration": "يوفّر المحرّر أوامر لإدارة مجلدات مساحة العمل ديناميكيًّا: من لوحة الأوامر تشغّل أمر إضافة مجلّد إلى مساحة العمل أو إزالة مجلّد منها لتعديل مساحتك بسرعة. ويمكنك أيضًا إعادة ترتيب المجلدات بسحبها في المستكشف، مما يتيح لك إعطاء أولوية لمشاريع معيّنة بلا أن تعيد بناء المساحة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney/visual-studio-code--more-on-multi-root-namespaces-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "استكشاف devcontainer.json",
+      "title_en": "Exploring devcontainer.json",
+      "title_px": 60,
+      "byline": "القسم التالي · استكشاف devcontainer.json",
+      "url": "/book/kinney/visual-studio-code/exploring-devcontainer-json/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "من مساحة عمل في ملف إلى بيئة كاملة في ملف: استكشاف ملف حاويات التطوير.",
+      "reveal_at": "auto"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "id": "kinney/visual-studio-code--vscode-dev-containers",
+  "book": "kinney",
+  "title": "Dev Containers (حاويات التطوير)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Dev Containers",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--vscode-dev-containers.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-dev-containers-p01",
+      "kicker": "الفكرة",
+      "kicker_en": "The idea",
+      "items": [
+        "بيئة مفصّلة على مقاس المشروع",
+        "ومعزولة عن جهازك",
+        "وهذا ما توفّره الحاويات"
+      ],
+      "title": "بيئة لكل مشروع",
+      "title_en": "An environment per project",
+      "narration": "تخيّل أن تكون لديك بيئة تطوير مفصّلة على مقاس كل مشروع، ومعزولة عن جهازك المضيف. هذا بالضبط ما توفّره حاويات التطوير، فهي تستخدم في جوهرها حاويات النظام لتعريف بيئة تطوير كاملة وتوفيرها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-dev-containers-p02",
+      "kicker": "الأساس",
+      "kicker_en": "The base",
+      "items": [
+        "حزمة خفيفة قائمة بذاتها",
+        "فيها الشيفرة وبيئة التشغيل",
+        "وأدوات النظام والمكتبات"
+      ],
+      "title": "ما الحاوية أصلًا",
+      "title_en": "What a container is",
+      "narration": "فكّر في حاوية النظام كحزمة خفيفة الوزن، قائمة بذاتها وقابلة للتنفيذ، تضمّ كل ما يلزم لتشغيل قطعة من البرمجيات، بما في ذلك الشيفرة، وبيئة التشغيل، وأدوات النظام، والمكتبات، والإعدادات. وحاويات التطوير توسّع هذا المفهوم بدمجه بسلاسة في المحرّر.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-dev-containers-p03",
+      "kicker": "التركيب",
+      "kicker_en": "The composition",
+      "items": [
+        "حاوية ترث العزل والنقل",
+        "ومهيّأة كبيئة تطوير كاملة",
+        "ومدمجة مع المحرّر"
+      ],
+      "title": "ثلاثة أجزاء في تعريف واحد",
+      "title_en": "Three parts in one definition",
+      "narration": "باختصار، حاوية التطوير ثلاثة أجزاء: حاوية نظام مبنية على تقنية الحاويات وترث مزاياها مثل العزل وقابلية النقل، وبيئة تطوير مهيّأة تحديدًا لتكون كاملة ومحمّلة مسبقًا بالأدوات وبيئات التشغيل والمكتبات والإضافات اللازمة لمشروع معيّن، وتكامل مع المحرّر ليس مجرد حاوية تعمل في مكان ما.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-dev-containers-p04",
+      "kicker": "التكامل",
+      "kicker_en": "The integration",
+      "items": [
+        "المحرّر يعمل داخلها",
+        "والطرفية والمنقّح والإضافات",
+        "كل شيء داخل الحاوية"
+      ],
+      "title": "تعمل داخلها لا بجانبها",
+      "title_en": "Working inside it",
+      "narration": "الجزء الذي يغيّر كل شيء أن المحرّر يتّصل بهذه الحاوية ويعمل داخلها، معاملًا إياها كجهاز التطوير. فشيفرتك، والطرفية، والمنقّح، والإضافات، كل شيء يعمل داخل الحاوية. ولهذا لا تشعر أنك تنقل عملك إلى مكان آخر، بل تعمل في بيئة معرّفة بالمشروع نفسه.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney/visual-studio-code--vscode-dev-containers-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "استكشاف devcontainer.json",
+      "title_en": "Exploring devcontainer.json",
+      "title_px": 60,
+      "byline": "القسم التالي · استكشاف devcontainer.json",
+      "url": "/book/kinney/visual-studio-code/exploring-devcontainer-json/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن عرفت ما الحاوية، يأتي الملف الذي يعرّفها: استكشاف devcontainer.json.",
+      "reveal_at": "auto"
+    }
+  ]
+}

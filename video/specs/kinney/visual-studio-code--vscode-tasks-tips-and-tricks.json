@@ -1,0 +1,86 @@
+{
+  "id": "kinney/visual-studio-code--vscode-tasks-tips-and-tricks",
+  "book": "kinney",
+  "title": "Tasks: Tips and Tricks (المهام: نصائح وحيل)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Tasks: Tips and Tricks",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--vscode-tasks-tips-and-tricks.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-tasks-tips-and-tricks-p01",
+      "kicker": "المطابِق",
+      "kicker_en": "The matcher",
+      "items": [
+        "مخرجات أي أداة سطر أوامر",
+        "تُقرأ وتُفسَّر",
+        "فتصير الأخطاء قابلة للنقر"
+      ],
+      "title": "افهم مخرجات أدواتك",
+      "title_en": "Understand your tool output",
+      "narration": "يمكنك تعريف مطابِقات مشكلات مخصّصة لتحليل مخرجات أي أداة من أدوات سطر الأوامر. وهذا مفيد جدًّا إن كان لديك مصرّف خاص أو حلّ مخصّص لفحص الشيفرة، ويستطيع مطابِق مخصّص إبراز مسارات الملفات وأرقام الأسطر في الأخطاء لتتمكّن من النقر عليها والانتقال مباشرة إلى الشيفرة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-tasks-tips-and-tricks-p02",
+      "kicker": "العرض",
+      "kicker_en": "Presentation",
+      "items": [
+        "متى تُظهر اللوحة",
+        "وهل تُحفظ لكل مهمة",
+        "وهل تُمسح قبل التشغيل"
+      ],
+      "title": "تحكّم في شكل المخرجات",
+      "title_en": "Control how output appears",
+      "narration": "يمكنك التحكّم في طريقة عرض مخرجات المهمة من ثلاثة أوجه: متى تُظهر اللوحة تلقائيًّا أو عند وجود مشكلة فقط، وهل تُحفظ مخرجات كل مهمة في لوحة منفصلة أم تُعاد استخدام لوحة طرفية واحدة، وهل تُمسح المخرجات السابقة قبل تشغيل المهمة الجديدة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-tasks-tips-and-tricks-p03",
+      "kicker": "الأثر",
+      "kicker_en": "The effect",
+      "items": [
+        "لوحة واحدة تخلط مهمتين",
+        "فتظنّ الخطأ من التي أمامك",
+        "والفصل يمنع هذا اللبس"
+      ],
+      "title": "الخلط الذي يضلّلك",
+      "title_en": "The mix-up that misleads you",
+      "narration": "قيمة هذه الخيارات تظهر في اللحظة التي تفشل فيها مهمة: فلوحة واحدة تخلط مخرجات مهمتين تجعلك تظنّ أن الخطأ من المهمة التي أمامك، والفصل بين اللوحات أو المسح قبل كل تشغيل يمنع هذا اللبس. وهي إعدادات صغيرة تُوفّر وقتًا في كل مرة تبحث فيها عن سبب فشل.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney/visual-studio-code--vscode-tasks-tips-and-tricks-p04",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المهام المركّبة",
+      "title_en": "Compound Tasks",
+      "title_px": 62,
+      "byline": "القسم التالي · المهام المركّبة",
+      "url": "/book/kinney/visual-studio-code/compound-tasks-vscode/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن صارت المخرجات مقروءة، يأتي جمع المهام في أمر واحد: المهام المركّبة.",
+      "reveal_at": "auto"
+    }
+  ]
+}

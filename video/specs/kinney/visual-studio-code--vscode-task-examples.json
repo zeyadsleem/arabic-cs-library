@@ -1,0 +1,101 @@
+{
+  "id": "kinney/visual-studio-code--vscode-task-examples",
+  "book": "kinney",
+  "title": "Tasks: Examples (المهام: أمثلة)",
+  "head_left": "Visual Studio Code (محرّر Visual Studio Code)",
+  "head_right": "Tasks: Examples",
+  "voice": {
+    "name": "Achird",
+    "register": "فصحى تعليمية هادئة"
+  },
+  "fps": 30,
+  "size": [
+    1920,
+    1080
+  ],
+  "poster": {
+    "scene": 0,
+    "at": 1.6
+  },
+  "provenance": {
+    "page": "content/kinney/visual-studio-code--vscode-task-examples.md",
+    "narration_source": "Written for this lesson from that page's own Arabic text; every card line is the page's own."
+  },
+  "version": 1,
+  "scenes": [
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-task-examples-p01",
+      "kicker": "الأساس",
+      "kicker_en": "The base",
+      "items": [
+        "مهمة للفحص",
+        "ومهمة للاختبار",
+        "ومهمة للبناء وأخرى للتشغيل"
+      ],
+      "title": "أربع مهام في مشروع واحد",
+      "title_en": "Four tasks in one project",
+      "narration": "في مشروع حديث نموذجي لدينا مهام منفصلة لفحص الشيفرة والاختبار والبناء وتشغيل تطبيق التطوير. ووجودها منفصلة مقصود: فأنت تشغّل واحدة في وقت وتشغّل أخرى في وقت آخر، والمحرّر يوفّر لكل واحدة أمرًا وطريقًا مختصرًا.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-task-examples-p02",
+      "kicker": "المجموعة",
+      "kicker_en": "The group",
+      "items": [
+        "وسم يجعل المهمة بناءً",
+        "ووسم يجعلها اختبارًا",
+        "فتصل إليها بأمرين سريعين"
+      ],
+      "title": "وسم المجموعة",
+      "title_en": "The group tag",
+      "narration": "توسم خاصية المجموعة مهمة الفحص كمهمة متعلّقة بالبناء ومهمة الاختبار كمهمة في مجموعة الاختبار، ما يتيح وصولًا سريعًا عبر أمري تشغيل مهمة البناء وتشغيل مهمة الاختبار. وتشغّل مهمة البناء بناء مشروعك للإنتاج، وتربط مطابِق مشكلات TypeScript لالتقاط أخطاء الترجمة.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-task-examples-p03",
+      "kicker": "الخلفية",
+      "kicker_en": "Background",
+      "items": [
+        "خادم تطوير لا ينتهي",
+        "ووسم يمنع اعتباره منتهيًا",
+        "فيبقى عامرًا حتى توقفه"
+      ],
+      "title": "مهمة لا تنتهي",
+      "title_en": "A task that never ends",
+      "narration": "تعمل مهمة خادم التطوير في الخلفية لتستمر في العمل بينما تراقب تغييرات الملفات. ووسمها كخلفية يمنع المحرّر من اعتبارها منتهية، فتبقى عاملة حتى توقفها يدويًّا. وهذا الوسم هو الفرق بين خادم يعمل في صمت ومهمة تُعلن الانتهاء بعد ثانية من بدئها.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "section",
+      "id": "kinney-visual-studio-code--vscode-task-examples-p04",
+      "kicker": "التوسيع",
+      "kicker_en": "Extending",
+      "items": [
+        "أضف خدمة خلفية",
+        "بمهام إضافية صغيرة",
+        "بلا أن تخرج عن الملف"
+      ],
+      "title": "خادم خلفي أيضًا",
+      "title_en": "A backend too",
+      "narration": "لنفترض الآن أننا أردنا أيضًا تشغيل واجهة الخدمة الخلفية، فيمكننا إضافة بعض المهام الإضافية. وهنا يظهر معنى أن تكون المهام بيانات لا خطوات: توسيع المشروع بمهمة جديدة سطر في ملف، لا إعادة ترتيب سير العمل كله.",
+      "reveal_at": "auto"
+    },
+    {
+      "template": "closing",
+      "id": "kinney-visual-studio-code--vscode-task-examples-p05",
+      "eyebrow": "التالي",
+      "eyebrow_en": "Next",
+      "title": "المهام المركّبة",
+      "title_en": "Compound Tasks",
+      "title_px": 62,
+      "byline": "القسم التالي · المهام المركّبة",
+      "url": "/book/kinney/visual-studio-code/compound-tasks-vscode/",
+      "note": "Visual Studio Code — Steve Kinney، ترجمة عربية داخل هذه المكتبة. (المصدر لا يذكر ترخيصًا)",
+      "narration": "بعد أن صارت المهام منفصلة، يأتي جمعها في أمر واحد: المهام المركّبة.",
+      "reveal_at": "auto"
+    }
+  ]
+}
