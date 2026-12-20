@@ -13,6 +13,24 @@ React ليس بالطبع مكتبة واجهة المستخدم الوحيدة.
 
 ولأن React يركّز على التركيب، يمكنه مطابقة عناصر نظام التصميم لديك بدقة. وبذلك، فإن التصميم من أجل React يكافئك في التفكير بطريقة معيارية. فهو يتيح لك تصميم المكوّنات الفردية قبل تجميع صفحة أو عرض، لتفهم نطاق كل مكوّن وغرضه تمامًا، وهي عملية تسمى *التجميع المعتمد على المكوّنات* (componentization).
 
+يغطّي هذا القسم الأنماط التالية:
+
+- [العرض في جانب العميل (client-side-rendering)](/book/patterns-dev/react/client-side-rendering)
+- [النمط المركّب (compound-pattern)](/book/patterns-dev/react/compound-pattern)
+- [نمط المكوّن من رتبة عليا (hoc-pattern)](/book/patterns-dev/react/hoc-pattern)
+- [نمط الخطافات (hooks-pattern)](/book/patterns-dev/react/hooks-pattern)
+- [التوليد الساكن التزايدي (incremental-static-rendering)](/book/patterns-dev/react/incremental-static-rendering)
+- [نظرة عامة على Next.js (nextjs)](/book/patterns-dev/react/nextjs)
+- [تحسين تطبيقات Next.js وفق Core Web Vitals (nextjs-vitals)](/book/patterns-dev/react/nextjs-vitals)
+- [نمط الحاوية/العرض التقديمي (presentational-container-pattern)](/book/patterns-dev/react/presentational-container-pattern)
+- [الترطيب التدريجي (progressive-hydration)](/book/patterns-dev/react/progressive-hydration)
+- [أنماط حزمة React (react-2026)](/book/patterns-dev/react/react-2026)
+- [مكوّنات React الخادمية (react-server-components)](/book/patterns-dev/react/react-server-components)
+- [نمط خصائص العرض (render-props-pattern)](/book/patterns-dev/react/render-props-pattern)
+- [العرض في جانب الخادم (server-side-rendering)](/book/patterns-dev/react/server-side-rendering)
+- [العرض الساكن (static-rendering)](/book/patterns-dev/react/static-rendering)
+- [البث مع العرض في جانب الخادم (streaming-ssr)](/book/patterns-dev/react/streaming-ssr)
+
 ## Terminology we will use (المصطلحات التي سنستخدمها)
 
 - **React / React.js / ReactJS** - مكتبة React، التي أنشأتها Facebook عام 2013

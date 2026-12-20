@@ -1,0 +1,100 @@
+{
+ "id": "patterns-dev/react--nextjs-vitals",
+ "book": "patterns-dev",
+ "title": "Optimize Next.js apps for the Core Web Vitals (تحسين تطبيقات Next.js وفق Core Web Vitals)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "React patterns (أنماط React)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/react--nextjs-vitals.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-nextjs-vitals-p01",
+   "title": "تحسين تطبيقات Next.js وفق Core Web Vitals",
+   "title_en": "Optimize Next.js apps for the Core Web Vitals",
+   "items": [
+    "صور وسكربتات وخطوط",
+    "وإعداد لكل منها",
+    "وأداء أفضل"
+   ],
+   "narration": "ثلاثة مكوّنات في Next.js تعالج أكثر ما يُبطئ الصفحات: الصور، والسكربتات الخارجية، والخطوط. لكلّ واحد إعداداته، وكلّها تحوّل ممارسة يوصي بها خبراء الأداء إلى افتراض في الشيفرة.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-nextjs-vitals-p02",
+   "kicker": "الصور",
+   "title": "مكوّن الصورة",
+   "title_en": "Image",
+   "items": [
+    "أحجام مضبوطة",
+    "وصيغ حديثة",
+    "وتحميل بحسب الظهور"
+   ],
+   "narration": "مكوّن الصورة يضبط الأبعاد فيمنع الإزاحة عند التحميل، ويقدّم صيغًا حديثة أصغر، ويؤجّل تحميل ما هو خارج الشاشة. فتحصل على ما كان يحتاج إعدادًا يدويًّا في سطر واحد.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-nextjs-vitals-p03",
+   "kicker": "السكربتات",
+   "title": "مكوّن السكربت",
+   "title_en": "Script",
+   "items": [
+    "استراتيجية تحميل",
+    "قبل أو بعد التفاعل",
+    "فتُضبط الأولوية"
+   ],
+   "narration": "مكوّن السكربت يتيح تحديد استراتيجية التحميل: قبل التفاعل، أو بعده، أو عند الخمول. فتُحمّل سكربتات الطرف الثالث في الوقت المناسب بدل أن تزاحم ما تحتاجه الصفحة أوّلًا.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-nextjs-vitals-p04",
+   "kicker": "الخطوط",
+   "title": "مكوّن الخط",
+   "title_en": "Font",
+   "items": [
+    "جلب محلي",
+    "وبلا طلب خارجي",
+    "وبلا إزاحة للنص"
+   ],
+   "narration": "مكوّن الخط يجلب الخطّ ويضبط بديله، فلا ينتقل النصّ عند وصوله. ويفضّل الجلب المحلي على الطلب من خادم خارجي، فيقلّ زمن الاتصال ويقلّ ما يعتمد على طرف ثالث.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-nextjs-vitals-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمط الحاوية/العرض التقديمي",
+   "title_en": "Container/Presentational Pattern",
+   "byline": "نمط الحاوية/العرض التقديمي",
+   "url": "/book/patterns-dev/react/presentational-container-pattern/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى حال React في 2026.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

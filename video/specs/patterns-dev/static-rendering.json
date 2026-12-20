@@ -1,0 +1,115 @@
+{
+ "id": "patterns-dev/react--static-rendering",
+ "book": "patterns-dev",
+ "title": "Static Rendering (العرض الساكن)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "React patterns (أنماط React)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/react--static-rendering.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-static-rendering-p01",
+   "title": "العرض الساكن",
+   "title_en": "Static Rendering",
+   "items": [
+    "بناء مرّة",
+    "وتقديم ملف جاهز",
+    "وسرعة قصوى"
+   ],
+   "narration": "العرض الساكن يبني الصفحة مرّة، وقت البناء، ويقدّمها ملفًّا جاهزًا. لا رسم عند كلّ طلب ولا انتظار لبيانات، وأسرع ما يمكن أن يصل للمستخدم، بشرط ألّا يتغيّر المحتوى لكلّ زائر.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-static-rendering-p02",
+   "kicker": "أين يتقدم",
+   "title": "أين يتقدّم",
+   "title_en": "Where static wins",
+   "items": [
+    "محتوى لا يتغيّر كثيرًا",
+    "وتوزيع من حافة",
+    "وكلفة خادم صفر"
+   ],
+   "narration": "يتقدّم حيث لا يتغيّر المحتوى كثيرًا: مقالات، ووثائق، وصفحات تسويق. فالصفحة تُبنى مرّة وتُخزَّن وتُقدَّم من أقرب حافة، بلا قاعدة بيانات ولا رسم، وكلفة الخادم تقترب من الصفر.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-static-rendering-p03",
+   "kicker": "المسارات",
+   "title": "المسارات الديناميكية",
+   "title_en": "Dynamic routes",
+   "items": [
+    "قائمة مسارات مسبقة",
+    "تُبنى وقت البناء",
+    "فلا رسم عند الطلب"
+   ],
+   "narration": "المسار الديناميكي يُبنى بتعداد مساراته وقت البناء، فتُولَّد صفحة لكلّ عنصر في القائمة. وبذلك تبقى الصفحات ساكنة كلّها، ويُحدَّد ما يُبنى بقائمة تعطيها للبناء لا بطلب الزائر.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-static-rendering-p04",
+   "kicker": "الجزئي",
+   "title": "العرض الجزئي المسبق",
+   "title_en": "Partial prerendering",
+   "items": [
+    "هيكل ساكن",
+    "وفتحات ديناميكية",
+    "تُبثّ عند الطلب"
+   ],
+   "narration": "حين يكون جزء من الصفحة ساكنًا وجزء متغيّرًا، يمكن بناء الهيكل ساكنًا وترك فتحات تُبثّ عند الطلب. فيرى المستخدم الإطار فورًا، ويمتلئ المتغيّر بعد لحظة، بلا انتظار للكلّ.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-static-rendering-p05",
+   "kicker": "الحدود",
+   "title": "متى لا يكفي",
+   "title_en": "When it is not enough",
+   "items": [
+    "بيانات لكل زائر",
+    "أو تحديث لحظي",
+    "فتحتاج غيره"
+   ],
+   "narration": "لا يكفي إذا كانت الصفحة تعرض بيانات خاصة بكلّ زائر، أو تحتاج تحديثًا لحظيًّا. وإعادة البناء المتكرّرة قد تصير أثقل من الرسم عند الطلب، وحينها ينتقل الاختيار إلى العرض من الخادم أو التوليد التدريجي.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-static-rendering-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "البث مع العرض في جانب الخادم",
+   "title_en": "Streaming Server-Side Rendering",
+   "byline": "البث مع العرض في جانب الخادم",
+   "url": "/book/patterns-dev/react/streaming-ssr/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى التوليد الساكن التدريجي.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

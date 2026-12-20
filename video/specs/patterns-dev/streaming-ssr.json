@@ -1,0 +1,115 @@
+{
+ "id": "patterns-dev/react--streaming-ssr",
+ "book": "patterns-dev",
+ "title": "Streaming Server-Side Rendering (البث مع العرض في جانب الخادم)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "React patterns (أنماط React)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/react--streaming-ssr.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-streaming-ssr-p01",
+   "title": "البث مع العرض في جانب الخادم",
+   "title_en": "Streaming Server-Side Rendering",
+   "items": [
+    "شل يبدأ فورًا",
+    "وأجزاء تكمل",
+    "فيرى المستخدم أسرع"
+   ],
+   "narration": "بدل أن ينتظر الخادم جهوزية الصفحة كلّها ثم يرسلها، يبدأ البثّ بالشل فورًا ويُكمل الأجزاء البطيئة في الطريق. فيرى المستخدم الإطار سريعًا، ويصل الباقي قبل أن ينتبه إلى غيابه.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-streaming-ssr-p02",
+   "kicker": "الواجهتان",
+   "title": "واجهتا البث",
+   "title_en": "The two APIs",
+   "items": [
+    "واحدة لـ Node",
+    "وواحدة للحافة",
+    "والفرق في نوع الجدول"
+   ],
+   "narration": "في React 18 وما بعدها واجهتان للبث: واحدة على Node تعيد جدولًا قابلًا للتدفق، وأخرى على بيئات الحافة تعيد جدولًا من نوع الويب. والمنطق واحد، والفرق في الشكل الذي تفهمه كلّ بيئة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-streaming-ssr-p03",
+   "kicker": "التوقيت",
+   "title": "متى تبدأ",
+   "title_en": "When to start",
+   "items": [
+    "عند جهوزية الشل",
+    "أو عند جهوزية الكل",
+    "والأول أسرع"
+   ],
+   "narration": "القرار الحقيقي في لحظة البدء: تبدأ عند جهوزية الشل، فيرى المستخدم الإطار ولا ينتظر البيانات البطيئة، أو تبدأ عند جهوزية الكل، فتأتي الصفحة كاملة لكن متأخّرة. والأول هو المقصود بالبث.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-streaming-ssr-p04",
+   "kicker": "الحدود",
+   "title": "حدود الأخطاء",
+   "title_en": "Error boundaries",
+   "items": [
+    "جزء يفشل",
+    "فيُستبدل ببديل",
+    "لا أن تسقط الصفحة"
+   ],
+   "narration": "مع البثّ تصير حدود الأخطاء ضرورة لا خيارًا: جزء قد يفشل بعد أن أُرسل ما قبله، فلا يمكن التراجع. فتُحيط كلّ جزء بحدّ يعرض بديلًا عند الفشل، وتبقى بقية الصفحة سليمة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-streaming-ssr-p05",
+   "kicker": "الكلفة",
+   "title": "تكلفة البث",
+   "title_en": "What it costs",
+   "items": [
+    "تعقيد في الخادم",
+    "وترطيب على مراحل",
+    "وقياس مختلف"
+   ],
+   "narration": "الثمن تعقيد: الخادم يدير بثًّا، والترطيب يجري على مراحل، والقياس يصير أصعب لأنّ الصفحة تكتمل تدريجيًّا. ويُستعمل حين تكون البيانات البطيئة جزءًا حقيقيًّا من الصفحة، لا لأنّه أحدث.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-streaming-ssr-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مقدمة",
+   "title_en": "Introduction",
+   "byline": "مقدمة",
+   "url": "/book/patterns-dev/vue/index/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى الترطيب التدريجي.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": "patterns-dev/vue--render-functions",
+ "book": "patterns-dev",
+ "title": "Render functions (دوال العرض)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--render-functions.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-render-functions-p01",
+   "title": "دوال العرض",
+   "title_en": "Render functions",
+   "items": [
+    "القالب يتحول",
+    "إلى دالة عرض",
+    "تُكتب عند الحاجة"
+   ],
+   "narration": "القالب يُترجم في النهاية إلى دالة عرض تعيد شجرة عناصر. ويمكن كتابتها بنفسك حين يكون القالب أضعف من التعبير المطلوب: عدد متغيّر من العناصر، أو منطق لا يُكتب في قالب.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-render-functions-p02",
+   "kicker": "السبب",
+   "title": "لماذا",
+   "title_en": "But why",
+   "items": [
+    "تعبير أقوى",
+    "وأقل تكرارًا",
+    "وحين يعجز القالب"
+   ],
+   "narration": "القالب يغطّي معظم الحالات، لكنّه يعجز حين يعتمد الشكل على منطق معقّد. فدالة العرض تعطي تعبيرًا كاملًا بلغة جافاسكربت: تحسب، وتكرّر، وتبني الشجرة كما تريد بلا توجيهات خاصة.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-render-functions-p03",
+   "kicker": "الشكل",
+   "title": "دوال العرض",
+   "title_en": "Render functions",
+   "items": [
+    "دالة تعيد عناصر",
+    "وتستقبل خصائص",
+    "وتُبنى بالنداء"
+   ],
+   "narration": "دالة العرض دالة تعيد شجرة عناصر مبنية بنداءات: نوع العنصر، وخصائصه، وأبناؤه. وتستقبل الخصائص والسياق كما يستقبلها القالب، فيبقى المكوّن نفسه قابلًا للاستعمال من الخارج بالطريقة نفسها.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-render-functions-p04",
+   "kicker": "الوظيفية",
+   "title": "المكوّنات الوظيفية",
+   "title_en": "Functional components",
+   "items": [
+    "بلا حالة",
+    "وبلا دورة حياة",
+    "وأخفّ في الرسم"
+   ],
+   "narration": "المكوّن الوظيفي دالة بلا حالة ولا دورة حياة: تستقبل الخصائص وتعيد العناصر. فهو أخفّ، ويصلح للعرض المحض، ولا يصلح حين تحتاج إلى حالة أو إلى أثر جانبي.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-render-functions-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المكوّنات بلا عرض",
+   "title_en": "Renderless components",
+   "byline": "المكوّنات بلا عرض",
+   "url": "/book/patterns-dev/vue/renderless-components/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى المكوّنات بلا عرض.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "id": "patterns-dev/react--react-2026",
+ "book": "patterns-dev",
+ "title": "React Stack Patterns (أنماط حزمة React)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "React patterns (أنماط React)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/react--react-2026.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-react-2026-p01",
+   "title": "أنماط حزمة React",
+   "title_en": "React Stack Patterns",
+   "items": [
+    "خيارات مفتوحة",
+    "وإرشادات تتغير",
+    "وأدوات جديدة"
+   ],
+   "narration": "React اليوم مكتبة بلا رأي في الأدوات: تختار البناء والتوجيه وإدارة الحالة بنفسك. هذا الفصل يرسم خريطة الخيارات في 2025 و2026، وما تغيّر في الإرشادات الرسمية مع نموّ الإطار.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-react-2026-p02",
+   "kicker": "الأدوات",
+   "title": "أدوات البناء",
+   "title_en": "Build tools",
+   "items": [
+    "أدوات سريعة",
+    "وأخرى مدمجة",
+    "والاختيار بحسب المشروع"
+   ],
+   "narration": "في أدوات البناء خياران: أداة عامّة سريعة تعمل مع أطر عدّة، وأداة مدمجة مع الإطار. والأولى تناسب المشاريع الحرّة، والثانية تناسب من يريد أقلّ إعداد وأقرب طريق إلى الإنتاج.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-react-2026-p03",
+   "kicker": "التوجيه",
+   "title": "حلول التوجيه",
+   "title_en": "Routing",
+   "items": [
+    "مكتبة قديمة",
+    "وأخرى أحدث",
+    "وموجّه الإطار"
+   ],
+   "narration": "في التوجيه مكتبة قديمة يعرفها الجميع، وأخرى أحدث بأنواع أفضل، وموجّه مدمج في الإطار. والاختيار يتبع حاجة المشروع إلى الأنواع والبيانات المتداخلة، لا شعبية المكتبة وحدها.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-react-2026-p04",
+   "kicker": "الحالة",
+   "title": "الحالة والبيانات",
+   "title_en": "State and data",
+   "items": [
+    "مكتبة حالة",
+    "وأخرى للجلب",
+    "والخطافات بينهما"
+   ],
+   "narration": "لإدارة الحالة مكتبات معروفة، ولجلب البيانات مكتبات تعتمد على التخزين المؤقت وإعادة الجلب. وكثير من الحالات تكفي فيها الخطافات وحدها، فالمكتبة تُضاف حين تكبر الحاجة لا قبلها.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-react-2026-p05",
+   "kicker": "الذكاء",
+   "title": "React والذكاء الاصطناعي",
+   "title_en": "React and AI",
+   "items": [
+    "واجهات للمحادثة",
+    "وبث للردود",
+    "وحالة غير متزامنة"
+   ],
+   "narration": "ظهرت حاجة جديدة: واجهات لمحادثة تبثّ الردّ تدريجيًّا وتتعامل مع حالة غير متزامنة. وقد صار ذلك سببًا لاختيار أدوات بعينها، ولتغيير في طريقة التفكير في الحالة والآثار.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-react-2026-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "مكوّنات React الخادمية",
+   "title_en": "React Server Components",
+   "byline": "مكوّنات React الخادمية",
+   "url": "/book/patterns-dev/react/react-server-components/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "بهذا يكتمل قسم React في الكتاب.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

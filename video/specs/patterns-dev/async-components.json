@@ -1,0 +1,85 @@
+{
+ "id": "patterns-dev/vue--async-components",
+ "book": "patterns-dev",
+ "title": "Async Components (المكوّنات غير المتزامنة)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--async-components.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-async-components-p01",
+   "title": "المكوّنات غير المتزامنة",
+   "title_en": "Async Components",
+   "items": [
+    "يُطلب عند الحاجة",
+    "بتعريف مؤجّل",
+    "وواجهة تحميل"
+   ],
+   "narration": "المكوّن غير المتزامن يُطلب عند الحاجة لا مع الحزمة الأولى: تُعرّفه دالة تُرجع وعدًا، فلا ينزل إلّا حين يُركَّب. وهذا هو طريق تقسيم الحزمة في Vue، مع واجهة للتحميل وأخرى للخطأ.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-async-components-p02",
+   "kicker": "التعريف",
+   "title": "تعريف غير متزامن",
+   "title_en": "defineAsyncComponent",
+   "items": [
+    "دالة تعيد وعدًا",
+    "فتُجلب عند التركيب",
+    "ولا مع الحزمة الأولى"
+   ],
+   "narration": "تُعرَّف الدالة دالةً تُرجع وعدًا بمكوّن. فلا يدخل المكوّن الحزمة الأولى، بل يُطلب عند أوّل تركيب له. وهذا يقلّل ما يُنزَّل في البداية، ويؤجّل الباقي إلى حين الحاجة إليه.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-async-components-p03",
+   "kicker": "الواجهة",
+   "title": "التحميل والخطأ",
+   "title_en": "Loading and error",
+   "items": [
+    "مكوّن للتحميل",
+    "ومكوّن للخطأ",
+    "وتأخير قبل الظهور"
+   ],
+   "narration": "يمكن تحديد مكوّن يُعرض أثناء التحميل، وآخر يُعرض عند الفشل، ومدّة تأخير قبل ظهور الأوّل حتى لا يظهر وميض لمن انتهى تحميله بسرعة. فتصير التجربة مفهومة لا فراغًا صامتًا.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-async-components-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المكوّنات",
+   "title_en": "Components",
+   "byline": "المكوّنات",
+   "url": "/book/patterns-dev/vue/components/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى التوفير والحقن.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

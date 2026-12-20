@@ -1,0 +1,100 @@
+{
+ "id": "patterns-dev/react--presentational-container-pattern",
+ "book": "patterns-dev",
+ "title": "Container/Presentational Pattern (نمط الحاوية/العرض التقديمي)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "React patterns (أنماط React)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/react--presentational-container-pattern.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-presentational-container-pattern-p01",
+   "title": "نمط الحاوية/العرض التقديمي",
+   "title_en": "Container/Presentational Pattern",
+   "items": [
+    "حاوية تجلب",
+    "وعرضي يرسم",
+    "وفصل يسهّل الاختبار"
+   ],
+   "narration": "نمط يفصل ما يعرف البيانات عمّا يرسمها: مكوّن حاوية يجلب الحالة ويديرها، ومكوّن عرضي يستقبلها ويعرضها. والفصل نفسه الذي رأيته في Vue، هنا بصيغة React ثم بالخطافات.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-presentational-container-pattern-p02",
+   "kicker": "العرضي",
+   "title": "المكوّن العرضي",
+   "title_en": "Presentational",
+   "items": [
+    "يستقبل خصائص",
+    "ويستدعي دوالًّا",
+    "ولا يعرف المصدر"
+   ],
+   "narration": "المكوّن العرضي يستقبل ما يعرضه كخصائص، ويستدعي دوالًّا وصلته حين يتفاعل المستخدم. لا يعرف الشبكة ولا المخزن، فيمكن اختباره بخصائص ثابتة واستعماله في موضعين بمصدرين.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-presentational-container-pattern-p03",
+   "kicker": "الحاوية",
+   "title": "مكوّن الحاوية",
+   "title_en": "Container",
+   "items": [
+    "يجلب ويدير",
+    "ويمرّر للعرضي",
+    "فهو موضع المعرفة"
+   ],
+   "narration": "الحاوية تتولّى الجلب وإدارة الحالة ومعالجة الأحداث، وتمرّر النتيجة إلى العرضي. فهي الموضع الوحيد الذي يعرف من أين تأتي البيانات، وما تحتها لا يعرف عنها شيئًا.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-presentational-container-pattern-p04",
+   "kicker": "الخطافات",
+   "title": "الخطّافات",
+   "title_en": "Hooks",
+   "items": [
+    "منطق في خطاف",
+    "والقالب واحد",
+    "والفصل يبقى"
+   ],
+   "narration": "بالخطافات يمكن جمع منطق الحاوية في خطاف مخصّص، فيبقى المكوّن واحدًا ويُعاد استعمال المنطق. والفصل يبقى قائمًا: الخطاف يعرف البيانات، والمكوّن يعرف الشكل.",
+   "duration": 16,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-presentational-container-pattern-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الترطيب التدريجي",
+   "title_en": "Progressive Hydration",
+   "byline": "الترطيب التدريجي",
+   "url": "/book/patterns-dev/react/progressive-hydration/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى Next.js.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

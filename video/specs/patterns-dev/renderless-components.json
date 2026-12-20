@@ -1,0 +1,85 @@
+{
+ "id": "patterns-dev/vue--renderless-components",
+ "book": "patterns-dev",
+ "title": "Renderless components (المكوّنات بلا عرض)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--renderless-components.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-renderless-components-p01",
+   "title": "المكوّنات بلا عرض",
+   "title_en": "Renderless components",
+   "items": [
+    "منطق بلا شكل",
+    "والقالب يمرّره",
+    "فتُعاد الاستعمال"
+   ],
+   "narration": "مكوّن بلا عرض لا يرسم شيئًا بنفسه: يدير حالة وسلوكًا، ويعطي ما يديره إلى القالب الذي يمرّره المستعمل. فيُعاد استعمال المنطق مع حرّية كاملة في الشكل.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-renderless-components-p02",
+   "kicker": "الفكرة",
+   "title": "الفكرة",
+   "title_en": "The idea",
+   "items": [
+    "مكوّن يدير الحالة",
+    "ويعرض ما يمرّره",
+    "فلا يفرض شكلًا"
+   ],
+   "narration": "المكوّن بلا عرض يحمل الحالة والسلوك، ويعرض ما يمرّره المستعمل بدل قالب ثابت فيه. فتحصل على المنطق نفسه مع أيّ شكل تريد: زرّ، أو مفتاح، أو رابط، بلا نسخ المنطق في كلّ مرّة.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-renderless-components-p03",
+   "kicker": "المقارنة",
+   "title": "الدوال والمكوّنات",
+   "title_en": "Composables versus renderless",
+   "items": [
+    "الدالة أخفّ",
+    "والمكوّن أنسب للقالب",
+    "والاختيار بحسب الاستعمال"
+   ],
+   "narration": "دالة التركيب تعطي المنطق نفسه بلا مكوّن، وهي الأخفّ في معظم الحالات. والمكوّن بلا عرض يفيد حين تريد أن يبقى المنطق داخل شجرة المكوّنات ويُستعمل من القالب مباشرة، كأنّه مكوّن عادي.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-renderless-components-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إعداد السكربت",
+   "title_en": "<script setup>",
+   "byline": "إعداد السكربت",
+   "url": "/book/patterns-dev/vue/script-setup/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى إعداد السكربت.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

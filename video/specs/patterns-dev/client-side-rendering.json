@@ -1,0 +1,115 @@
+{
+ "id": "patterns-dev/react--client-side-rendering",
+ "book": "patterns-dev",
+ "title": "Client-side Rendering (العرض في جانب العميل)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "React patterns (أنماط React)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/react--client-side-rendering.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-client-side-rendering-p01",
+   "title": "العرض في جانب العميل",
+   "title_en": "Client-side Rendering",
+   "items": [
+    "صفحة شبه فارغة",
+    "والشيفرة تبني",
+    "وأول رسم يتأخّر"
+   ],
+   "narration": "في العرض من جانب العميل يصل المتصفّح إلى صفحة شبه فارغة، ثم تنزل الشيفرة وتبني الواجهة. بسيط في الإعداد، وسريع بعد التحميل، لكنّ أوّل رسم يتأخّر حتى تصل الشيفرة وتُنفَّذ.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-client-side-rendering-p02",
+   "kicker": "متى يناسب",
+   "title": "متى يناسب ومتى لا",
+   "title_en": "When CSR fits",
+   "items": [
+    "يناسب التطبيقات المحمية",
+    "ولا يناسب المحتوى العام",
+    "ولا الشبكات البطيئة"
+   ],
+   "narration": "يناسب التطبيقات التي تعيش خلف تسجيل دخول، حيث لا يهمّ محرّك البحث في محتواها. ولا يناسب صفحات المحتوى العام التي يجب أن تُقرأ وتُفهرَس، ولا المستخدمين على شبكات بطيئة وأجهزة قديمة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-client-side-rendering-p03",
+   "kicker": "الشكل",
+   "title": "الشكل الأدائي",
+   "title_en": "The performance shape",
+   "items": [
+    "أول رسم بعد الشيفرة",
+    "وأكبر محتوى متأخر",
+    "والوقت حتى التفاعل"
+   ],
+   "narration": "الشكل الأدائي معروف: أوّل رسم للمحتوى لا يحدث إلّا بعد تنزيل الشيفرة وتنفيذها، وأكبر محتوى مرئي يتأخّر معه، والوقت حتى التفاعل يمتدّ بقدر ما تحمل الحزمة. وكلّ تحسين هنا يقلّل الشيفرة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-client-side-rendering-p04",
+   "kicker": "المقايضات",
+   "title": "المقايضات",
+   "title_en": "Tradeoffs",
+   "items": [
+    "إعداد بسيط",
+    "وخادم رخيص",
+    "وزمن أول أطول"
+   ],
+   "narration": "في المقابل: الإعداد أبسط، والخادم لا يرسم شيئًا فلا يحتاج قدرة، والتنقل بعد التحميل سريع. والثمن كلّه في الزمن الأوّل: من يفتح الصفحة أوّل مرّة ينتظر أكثر ممّن يتنقّل داخلها.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-client-side-rendering-p05",
+   "kicker": "التحسين",
+   "title": "استخراج المزيد",
+   "title_en": "Squeezing more",
+   "items": [
+    "قسّم الحزمة",
+    "وحمل عند الحاجة",
+    "وقِس النتيجة"
+   ],
+   "narration": "ما يُحسّن الصورة: تقسيم الحزمة، والتحميل عند التفاعل أو الظهور، والجلب المسبق للمسار المرجّح، وتقليل ما يُنزَّل قبل أوّل رسم. وهذه هي أنماط الأداء التي يشرحها القسم الآخر من الكتاب.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-client-side-rendering-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "النمط المركّب",
+   "title_en": "Compound Pattern",
+   "byline": "النمط المركّب",
+   "url": "/book/patterns-dev/react/compound-pattern/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى العرض في جانب الخادم.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

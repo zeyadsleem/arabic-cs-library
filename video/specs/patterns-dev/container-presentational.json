@@ -1,0 +1,100 @@
+{
+ "id": "patterns-dev/vue--container-presentational",
+ "book": "patterns-dev",
+ "title": "Container/Presentational Pattern (نمط الحاوية/العرضية)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--container-presentational.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-container-presentational-p01",
+   "title": "نمط الحاوية/العرضية",
+   "title_en": "Container/Presentational Pattern",
+   "items": [
+    "حاوية تجلب",
+    "وعرضي يرسم",
+    "وفصل يسهّل الاختبار"
+   ],
+   "narration": "نمط يفصل ما يعرف البيانات عمّا يعرضها: مكوّن حاوية يجلب الحالة ويمرّرها، ومكوّن عرضي يستقبلها ويرسمها. فيصير العرض قابلًا لإعادة الاستعمال والاختبار بلا بيانات حقيقية.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-container-presentational-p02",
+   "kicker": "العرضي",
+   "title": "المكوّن العرضي",
+   "title_en": "Presentational",
+   "items": [
+    "يستقبل خصائص",
+    "ويصدر أحداثًا",
+    "ولا يعرف المصدر"
+   ],
+   "narration": "المكوّن العرضي يستقبل ما يعرضه كخصائص، ويصدر أحداثًا حين يتفاعل المستخدم. لا يعرف من أين جاءت البيانات ولا كيف تُحفظ، فيمكن استعماله في موضعين بمصدرين مختلفين بلا تغيير.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-container-presentational-p03",
+   "kicker": "الحاوية",
+   "title": "المكوّن الحاوية",
+   "title_en": "Container",
+   "items": [
+    "يجلب البيانات",
+    "ويدير الحالة",
+    "ويمرّر للعرضي"
+   ],
+   "narration": "المكوّن الحاوية يتولّى الجلب وإدارة الحالة ومعالجة الأحداث، ثم يمرّر ما يلزم إلى العرضي. فهو المكان الذي تُعرف فيه الشبكة والمخزن، وما تحته لا يعرف عنهما شيئًا.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-container-presentational-p04",
+   "kicker": "البديل",
+   "title": "دوال التركيب",
+   "title_en": "Composables",
+   "items": [
+    "منطق في دالة",
+    "والقالب يبقى",
+    "أو فصل كامل"
+   ],
+   "narration": "في Vue الحديثة يمكن جمع المنطق في دالة تركيب بدل مكوّن حاوية كامل، فيبقى القالب واحدًا ويُعاد استعمال المنطق. والفصل الكامل يبقى مفيدًا حين تريد أن يكون العرض بلا أيّ معرفة بالبيانات.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-container-presentational-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمط مزوّد البيانات",
+   "title_en": "Data Provider Pattern",
+   "byline": "نمط مزوّد البيانات",
+   "url": "/book/patterns-dev/vue/data-provider/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى نمط مزوّد البيانات.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

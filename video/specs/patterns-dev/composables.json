@@ -1,0 +1,100 @@
+{
+ "id": "patterns-dev/vue--composables",
+ "book": "patterns-dev",
+ "title": "Composables (دوال التركيب)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--composables.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-composables-p01",
+   "title": "دوال التركيب",
+   "title_en": "Composables",
+   "items": [
+    "من الخيارات إلى التركيب",
+    "ومنطق في دالة",
+    "يُعاد استعماله"
+   ],
+   "narration": "قبل واجهة التركيب كان المنطق يوزّع على خيارات المكوّن: بيانات وطرق ودورات حياة. ومع دوال التركيب صار المنطق يُجمع في دالة واحدة تُعيد ما تحتاجه، فتصير قابلة لإعادة الاستعمال والاختبار.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-composables-p02",
+   "kicker": "الخيارات",
+   "title": "واجهة الخيارات",
+   "title_en": "Options API",
+   "items": [
+    "بيانات وطرق",
+    "ودورات حياة",
+    "ومنطق موزّع"
+   ],
+   "narration": "هذه الواجهة تنظّم المكوّن بحسب نوع الخيار: بيانات، وطرق، وخصائص محسوبة، ودورات حياة. تناسب المكوّنات الصغيرة، لكنّ المنطق المترابط يتفرّق بين الخيارات، فيصعب تتبّعه وإعادة استعماله.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-composables-p03",
+   "kicker": "التركيب",
+   "title": "واجهة التركيب",
+   "title_en": "Composition API",
+   "items": [
+    "دالة setup",
+    "ومتغيّرات ودوال",
+    "ومعها دورة حياة"
+   ],
+   "narration": "التركيب يجمع المنطق في دالة إعداد واحدة: تُعلن الحالة، وتكتب الدوال، وتربط دورات الحياة، ثم تُعيد ما يحتاجه القالب. فما يخصّ ميزة واحدة يبقى متجاورًا في مكان واحد.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-composables-p04",
+   "kicker": "الدوال",
+   "title": "دوال التركيب",
+   "title_en": "Composables",
+   "items": [
+    "دالة تستعمل التركيب",
+    "وتعيد حالة ودوالًّا",
+    "فتُستعمل في مكوّنات"
+   ],
+   "narration": "دالة التركيب دالة عادية تستعمل واجهة التركيب وتعيد حالة ودوالًّا جاهزة. فيستعملها مكوّن واحد أو عشرة، وكلّ واحد يحصل على نسخته المستقلة. وهي البديل الحديث عن الخلط في Vue.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-composables-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمط الحاوية/العرضية",
+   "title_en": "Container/Presentational Pattern",
+   "byline": "نمط الحاوية/العرضية",
+   "url": "/book/patterns-dev/vue/container-presentational/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى نمط الحاوية والعرض.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

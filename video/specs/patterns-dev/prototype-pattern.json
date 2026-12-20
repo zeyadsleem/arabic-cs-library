@@ -1,0 +1,115 @@
+{
+ "id": "patterns-dev/vanilla--prototype-pattern",
+ "book": "patterns-dev",
+ "title": "Prototype Pattern (نمط النموذج الأولي)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Design patterns (أنماط التصميم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vanilla--prototype-pattern.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-prototype-pattern-p01",
+   "title": "نمط النموذج الأولي",
+   "title_en": "Prototype Pattern",
+   "items": [
+    "تفويض عبر النموذج الأولي",
+    "أو استنساخ",
+    "والحالة لا تُشارك"
+   ],
+   "narration": "JavaScript مبنيّ على النماذج الأولية: كلّ كائن يشير إلى كائن آخر، والقراءة تمشي في السلسلة حتى تجد الخاصّية. هذا النمط يستثمر ذلك للسلوك، ويستعمل الاستنساخ حين تكون الحالة هي المطلوبة.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prototype-pattern-p02",
+   "kicker": "التفويض",
+   "title": "كل كائن يشير إلى آخر",
+   "title_en": "Delegation",
+   "items": [
+    "خانة داخلية في كل كائن",
+    "والقراءة تفحص السلسلة",
+    "والكتابة على الكائن نفسه"
+   ],
+   "narration": "لكلّ كائن خانة داخلية تشير إلى كائن آخر أو إلى لا شيء. وحين تقرأ خاصّية، يفحص المحرّك الكائن ثم نموذجه الأولي ثم الذي بعده، حتى يجدها. والكتابة تضعها على الكائن نفسه لا على السلسلة.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prototype-pattern-p03",
+   "kicker": "الاستنساخ",
+   "title": "متى لا يكفي التفويض",
+   "title_en": "Cloning",
+   "items": [
+    "السلوك يُشارك",
+    "والحالة تُنسخ",
+    "فلا تختلط نسختان"
+   ],
+   "narration": "التفويض ممتاز لمشاركة السلوك، وهو الأداة الخطأ لمشاركة الحالة. فإذا احتاج كائنان نسختين مستقلّتين من التكوين نفسه، فالاستنساخ هو الجواب، وإلّا غيّر أحدهما حالة الآخر بلا قصد.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prototype-pattern-p04",
+   "kicker": "في المتصفح",
+   "title": "قالب DOM",
+   "title_en": "The DOM template",
+   "items": [
+    "عنصر قالب خامل",
+    "يُستنسخ عند الحاجة",
+    "ثم يُدرج في الشجرة"
+   ],
+   "narration": "المتصفح نفسه يستعمل النمط: تضع ترميزًا خاملًا في قالب، ثم تستنسخه كلّما احتجت نسخة جديدة وتدرجه في الشجرة. وهذا أسرع من بناء العناصر عنصرًا عنصرًا، ويحفظ الشكل الذي كتبته.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prototype-pattern-p05",
+   "kicker": "الحدود",
+   "title": "متى يناسب النمط",
+   "title_en": "Where it fits",
+   "items": [
+    "قواميس بلا نموذج",
+    "وسجلات غير قابلة للتغيير",
+    "وبانئات للاختبار"
+   ],
+   "narration": "ثمة استعمالات قريبة: كائن بلا نموذج أولي لقاموس مفتاح وقيمة، والسجلات والمجموعات حين تصير جزءًا من اللغة، وبانئات الكائنات في بيانات الاختبار. وكلّها استنساخ أو تفويض بقبعة أخرى.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-prototype-pattern-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمط الوسيط",
+   "title_en": "Proxy Pattern",
+   "byline": "نمط الوسيط",
+   "url": "/book/patterns-dev/vanilla/proxy-pattern/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى نمط الوسيط.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

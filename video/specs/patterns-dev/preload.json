@@ -1,0 +1,100 @@
+{
+ "id": "patterns-dev/vanilla--preload",
+ "book": "patterns-dev",
+ "title": "Preload (التحميل المسبق)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Web performance (الأداء في الويب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vanilla--preload.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-preload-p01",
+   "title": "التحميل المسبق",
+   "title_en": "Preload",
+   "items": [
+    "إعلان أهمّية",
+    "للصفحة الحالية",
+    "وقبل الاكتشاف"
+   ],
+   "narration": "الجلب المسبق ينزّل موردًا للاستعمال القادم، والتحميل المسبق يعلن أهمّية مورد تحتاجه الصفحة الحالية الآن. الإعلان المبكر يجعل المتصفّح يطلبه قبل أن يكتشفه في مكانه، فلا يتأخّر.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-preload-p02",
+   "kicker": "الفكرة",
+   "title": "الفكرة",
+   "title_en": "The idea",
+   "items": [
+    "إعلان في الرأس",
+    "فيرفعه المتصفح",
+    "ويطلبه مبكرًا"
+   ],
+   "narration": "التحميل المسبق إعلان في رأس الصفحة يقول للمتصفّح: هذا المورد مهمّ للصفحة الحالية. فيرفع أولويته ويطلبه قبل أن يصل المحلّل إلى موضعه، وهذا يقلّل الزمن حتى يصير جاهزًا.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-preload-p03",
+   "kicker": "الحيلة",
+   "title": "حيلة async",
+   "title_en": "The async trick",
+   "items": [
+    "أولوية عالية",
+    "وبلا حجب للمحلل",
+    "وقد لا تحتاجها اليوم"
+   ],
+   "narration": "إذا أردت تنزيل سكربت بأولوية عالية دون أن ينتظر المحلّل، يمكنك الجمع بين التحميل المسبق وحيلة تجعله لا يحجب. لكنّ المتصفّحات الحديثة عالجت سلوك الطابور، فصار بعض هذه الحيل زائدًا.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-preload-p04",
+   "kicker": "الاعتدال",
+   "title": "الاعتدال",
+   "title_en": "Restraint",
+   "items": [
+    "كل إعلان يزاحم",
+    "والزيادة تؤخّر",
+    "وقِس دائمًا"
+   ],
+   "narration": "كلّ مورد تعلن أهمّيته يزاحم غيره على النطاق. فإن أعلنت كثيرًا، لم يبقَ للأهمّ أولوية. والتحميل المسبق يُستعمل باعتدال ويُقاس أثره في الإنتاج، فقد يسبق صورةً موضعها في آخر الصفحة.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-preload-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمط النموذج الأولي",
+   "title_en": "Prototype Pattern",
+   "byline": "نمط النموذج الأولي",
+   "url": "/book/patterns-dev/vanilla/prototype-pattern/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى تقسيم المسارات.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

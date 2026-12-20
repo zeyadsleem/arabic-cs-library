@@ -1,0 +1,85 @@
+{
+ "id": "patterns-dev/vue--provide-inject",
+ "book": "patterns-dev",
+ "title": "Provide/Inject (التوفير/الحقن)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--provide-inject.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-provide-inject-p01",
+   "title": "التوفير/الحقن",
+   "title_en": "Provide/Inject",
+   "items": [
+    "توفير من الأعلى",
+    "وحقن في البعيد",
+    "بلا طبقات تمرير"
+   ],
+   "narration": "حين تحتاج حالة إلى مكوّن بعيد في الشجرة، يضيع تمرير الخصائص في طبقات لا تستهلكها. التوفير والحقن يمرّرها مباشرة: مكوّن يوفّر، ومن يحتاجها يحقنها، بلا وسائط.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-provide-inject-p02",
+   "kicker": "الآلية",
+   "title": "التوفير والحقن",
+   "title_en": "Provide and inject",
+   "items": [
+    "الأب يوفّر قيمة",
+    "والابن يحقنها",
+    "بلا وسيط"
+   ],
+   "narration": "المكوّن الأعلى يوفّر قيمة بمفتاح، وأيّ مكوّن تحته يحقنها بالمفتاح نفسه. فتمرّ القيمة عبر الطبقات بلا أن يعرفها الوسطاء ولا يمرّروها، وهذا يزيل سلاسل الخصائص الطويلة.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-provide-inject-p03",
+   "kicker": "المقارنة",
+   "title": "الخصائص أم الحقن",
+   "title_en": "Props versus inject",
+   "items": [
+    "الخصائص صريحة",
+    "والحقن أوسع",
+    "والتبعية تصير خفيّة"
+   ],
+   "narration": "الخصائص تجعل التبعية مرئية في القالب، فيعرف من يقرأ المكوّن ما يحتاجه. والحقن أوسع وأخفّ، لكنّه يخفي التبعية: المكوّن يعمل فقط إن وُفّرت القيمة فوقه. فيُستعمل للسياق العام لا لكلّ شيء.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-provide-inject-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المكوّنات الديناميكية",
+   "title_en": "Dynamic Components",
+   "byline": "المكوّنات الديناميكية",
+   "url": "/book/patterns-dev/vue/dynamic-components/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى دوال العرض.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

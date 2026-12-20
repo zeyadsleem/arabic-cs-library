@@ -1,0 +1,101 @@
+{
+ "id": "patterns-dev/vanilla--index",
+ "book": "patterns-dev",
+ "title": "Introduction (مقدمة)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Design patterns (أنماط التصميم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vanilla--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-index-p01",
+   "title": "مقدمة",
+   "title_en": "Introduction",
+   "items": [
+    "حلول لمشكلات متكررة",
+    "وتغيّرت مع الويب",
+    "React غيّر بعضها"
+   ],
+   "narration": "هذا مدخل الكتاب: أنماط التصميم حلول نموذجية لمشكلات متكرّرة في بناء البرمجيات. وقد تغيّرت كثير من هذه الحلول مع الويب الحديث، وبعضها حلّت محلّه الخطافات في React، وبعضها بقي كما هو.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-index-p02",
+   "kicker": "المحتوى",
+   "title": "ما يغطيه الكتاب",
+   "title_en": "What the book covers",
+   "items": [
+    "أنماط التصميم",
+    "وأنماط الأداء",
+    "أنماط React و Vue"
+   ],
+   "narration": "يغطّي الكتاب أنماط التصميم الشائعة وفوائدها ومزالقها، ثم أنماط الأداء التي تُسرّع تحميل الصفحة وتفاعلها، ثم أنماط React وتعديلها بالخطافات، وأنماط Vue التي تناظرها في إطارها.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-index-p03",
+   "kicker": "التغيّر",
+   "title": "لماذا تغيّرت الأنماط",
+   "title_en": "Why the patterns moved",
+   "items": [
+    "React انتشرت سريعًا",
+    "والخطافات حلّت محلّ أنماط",
+    "والأدوات تغيّرت"
+   ],
+   "narration": "انتشار React غيّر الأنماط: أنماط كاملة وُجدت لمشاركة المنطق بين المكوّنات، ثم حلّت الخطافات محلّ معظمها. وفي الوقت نفسه تغيّرت أدوات البناء ووسائل تحسين الأداء، فتبدّلت التوصيات معها.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "patterns-dev-index-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "items": [
+    "النمط حلّ لمشكلة",
+    "والمشكلة تتغيّر",
+    "فالنمط يتغيّر معها"
+   ],
+   "narration": "الدرس الذي يفتح الكتاب: النمط ليس وصفة تُحفظ، بل حلّ لمشكلة في سياق. فإذا تغيّر السياق أو الأداة، تغيّر الحلّ، وبقي السؤال: ما المشكلة التي نحلّها الآن؟",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تقسيم الحزمة",
+   "title_en": "Bundle Splitting",
+   "byline": "تقسيم الحزمة",
+   "url": "/book/patterns-dev/vanilla/bundle-splitting/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم نبدأ بأنماط الأداء، وأولها تقسيم الحزمة.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

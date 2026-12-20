@@ -1,0 +1,115 @@
+{
+ "id": "patterns-dev/vanilla--observer-pattern",
+ "book": "patterns-dev",
+ "title": "Observer Pattern (نمط المراقب)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Design patterns (أنماط التصميم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vanilla--observer-pattern.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-observer-pattern-p01",
+   "title": "نمط المراقب",
+   "title_en": "Observer Pattern",
+   "items": [
+    "موضوع ومستهلكون",
+    "دفع التحديث",
+    "وفكّ الاشتراك"
+   ],
+   "narration": "نمط المراقب يفصل من يعرف الخبر عمّن يريد سماعه: موضوع يحفظ قائمة مستهلكين، ويدفع إليهم التحديث حين يتغيّر. فلا يعرف الموضوع من يستمع، ولا يحتاج المستهلك إلى سؤال متكرّر.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-observer-pattern-p02",
+   "kicker": "الشكل الأساسي",
+   "title": "الشكل الأساسي",
+   "title_en": "The core shape",
+   "items": [
+    "مكان لحفظ المراقبين",
+    "إضافة وإزالة",
+    "ودفع التحديثات"
+   ],
+   "narration": "يحتاج الموضوع إلى ثلاثة أمور: مكان يحفظ فيه المراقبين، وطريقة لإضافتهم وإزالتهم، وطريقة يدفع بها التحديث حين تتغيّر حالته. وبذلك يصير الاشتراك عقدًا واضحًا لا استدعاءً متفرّقًا.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-observer-pattern-p03",
+   "kicker": "مثال ملموس",
+   "title": "مؤشر أسعار",
+   "title_en": "A stock ticker",
+   "items": [
+    "موضوع واحد",
+    "ومستهلكون كثر",
+    "وكل منهم يتصرّف"
+   ],
+   "narration": "مؤشر الأسعار موضوع يدفع السعر الجديد إلى مستهلكين: واجهة تعرضه، وسجلّ يكتبه، وتنبيه يقارنه بحدّ. كلّهم يشتركون في الموضوع نفسه، ولا يعرف الموضوع أيّهم يفعل ماذا بالسعر.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-observer-pattern-p04",
+   "kicker": "المدمج في المتصفح",
+   "title": "EventTarget",
+   "title_en": "The built-in observer",
+   "items": [
+    "موجود في المتصفح",
+    "قابل للإنشاء",
+    "ويغنيك عن موضوع خاص"
+   ],
+   "narration": "لا تحتاج دائمًا إلى كتابة موضوع بنفسك: المتصفح يوفّر كائنًا قابلًا للإنشاء يعمل بهذه الآلية، فتضيف مستمعًا وتزيله وتطلق حدثًا. وهذا ما تستعمله عناصر الصفحة نفسها في أحداثها.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-observer-pattern-p05",
+   "kicker": "المزالق",
+   "title": "المزالق والحدود",
+   "title_en": "Pitfalls",
+   "items": [
+    "اشتراك منسي يسرّب",
+    "والنشر يختلف عنه",
+    "وأحيانًا لا تحتاجه"
+   ],
+   "narration": "أشهر المزالق اشتراك لا يُفكّ، فيبقى المستهلك في الذاكرة ما دام الموضوع حيًّا. والنمط يشبه النشر والاشتراك لكنّه ليس إيّاه، فبينهما وسيط. وحين يكون لك مستهلك واحد فقط، فقد لا تحتاجه.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-observer-pattern-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "الجلب المسبق",
+   "title_en": "Prefetch",
+   "byline": "الجلب المسبق",
+   "url": "/book/patterns-dev/vanilla/prefetch/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى نمط النموذج الأولي.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

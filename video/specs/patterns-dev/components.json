@@ -1,0 +1,85 @@
+{
+ "id": "patterns-dev/vue--components",
+ "book": "patterns-dev",
+ "title": "Components (المكوّنات)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--components.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-components-p01",
+   "title": "المكوّنات",
+   "title_en": "Components",
+   "items": [
+    "لبنة قابلة للإعادة",
+    "وقالب وسلوك",
+    "وشجرة مكوّنات"
+   ],
+   "narration": "المكوّن في Vue لبنة بناء قابلة لإعادة الاستعمال: قالب وسلوك وحالة. ويُركّب مع غيره في شجرة، فتصير الواجهة مجموعة قطع صغيرة يعرف كلّ منها مسؤوليته وحده.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-components-p02",
+   "kicker": "اللبنات",
+   "title": "لبنات البناء",
+   "title_en": "Building blocks",
+   "items": [
+    "قسم واحد لكل مسؤولية",
+    "ويُركّب في الأعلى",
+    "فتتضح الشجرة"
+   ],
+   "narration": "المكوّن يجمع ما يخصّ جزءًا من الواجهة في مكان واحد: قالبه وسلوكه وحالته. ويُستعمل داخل مكوّن آخر، فتتكوّن شجرة واضحة من الأعلى إلى الأسفل، ويسهل تغيير جزء دون مسّ غيره.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-components-p03",
+   "kicker": "الحالة",
+   "title": "الحالة التفاعلية",
+   "title_en": "Reactive state",
+   "items": [
+    "البيانات تفاعلية",
+    "والتغيير يعيد الرسم",
+    "والحساب يتبع"
+   ],
+   "narration": "حالة المكوّن تفاعلية: حين تتغيّر قيمة، يعيد Vue رسم ما يعتمد عليها وحده. وتُكتب الخصائص المحسوبة لتعتمد على الحالة فتُحدَّث معها، فلا تحتاج إلى تحديث يدويّ لكلّ موضع.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-components-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دوال التركيب",
+   "title_en": "Composables",
+   "byline": "دوال التركيب",
+   "url": "/book/patterns-dev/vue/composables/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى دوال التركيب.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

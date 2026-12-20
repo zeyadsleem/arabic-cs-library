@@ -1,0 +1,115 @@
+{
+ "id": "patterns-dev/react--nextjs",
+ "book": "patterns-dev",
+ "title": "Overview of Next.js (نظرة عامة على Next.js)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "React patterns (أنماط React)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/react--nextjs.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-nextjs-p01",
+   "title": "نظرة عامة على Next.js",
+   "title_en": "Overview of Next.js",
+   "items": [
+    "إطار فوق React",
+    "وتوجيه وعرض",
+    "وبناء جاهز"
+   ],
+   "narration": "Next.js إطار عمل فوق React يضيف التوجيه والعرض من الخادم والبناء، فيتحوّل ما تكتبه من مكوّنات إلى تطبيق كامل. هذا الفصل يعرض بنيته الأساسية وأدواته ثم طريق البدء.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-nextjs-p02",
+   "kicker": "البنية",
+   "title": "البنية الأساسية",
+   "title_en": "Core architecture",
+   "items": [
+    "مجلد الصفحات",
+    "أو مجلد التطبيق",
+    "وكل ملف مسار"
+   ],
+   "narration": "البنية تقوم على المجلّدات: كلّ ملفّ في مجلّد الصفحات أو التطبيق يصير مسارًا، والملفّات ذات الأسماء الخاصة تتولّى التخطيط والتحميل والأخطاء. فالتوجيه يُقرأ من الشجرة لا يُكتب في إعداد.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-nextjs-p03",
+   "kicker": "البيانات",
+   "title": "جلب البيانات",
+   "title_en": "Data fetching",
+   "items": [
+    "جلب على الخادم",
+    "أو في العميل",
+    "والاختيار بحسب الحاجة"
+   ],
+   "narration": "يمكن جلب البيانات على الخادم قبل الرسم، أو في العميل بعد التحميل. ولكلّ اختيار أثره: الجلب على الخادم يعطي محتوى كاملًا سريعًا، والجلب في العميل يفيد في البيانات الخاصة بالزائر أو المتغيّرة كثيرًا.",
+   "duration": 23,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-nextjs-p04",
+   "kicker": "الأداء",
+   "title": "تحسين الأداء",
+   "title_en": "Performance",
+   "items": [
+    "صور محسّنة",
+    "وخطوط",
+    "وتقسيم تلقائي"
+   ],
+   "narration": "يوفّر الإطار تحسينات جاهزة: مكوّن للصور يضبط الأحجام والصيغ، ومكوّن للخطوط يجلبها بلا إزاحة للنصّ، وتقسيمًا تلقائيًّا للشيفرة بحسب المسار. وكلّها تعمل بلا إعداد منك.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-nextjs-p05",
+   "kicker": "البداية",
+   "title": "البداية",
+   "title_en": "Getting started",
+   "items": [
+    "أمر إنشاء",
+    "وقالب جاهز",
+    "ثم مجلد التطبيق"
+   ],
+   "narration": "تبدأ بأمر إنشاء يبني مشروعًا بقالب جاهز، ثم تكتب أوّل صفحة في مجلّد التطبيق. وبعدها تأتي الميزات المتقدّمة تدريجيًّا: عرض من الخادم، ثم توليد ساكن، ثم بثّ، بحسب حاجة المشروع.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-nextjs-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "تحسين تطبيقات Next.js وفق Core Web Vitals",
+   "title_en": "Optimize Next.js apps for the Core Web Vitals",
+   "byline": "تحسين تطبيقات Next.js وفق Core Web Vitals",
+   "url": "/book/patterns-dev/react/nextjs-vitals/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى مكوّنات الأداء في Next.js.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

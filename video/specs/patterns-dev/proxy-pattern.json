@@ -1,0 +1,115 @@
+{
+ "id": "patterns-dev/vanilla--proxy-pattern",
+ "book": "patterns-dev",
+ "title": "Proxy Pattern (نمط الوسيط)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Design patterns (أنماط التصميم)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vanilla--proxy-pattern.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-proxy-pattern-p01",
+   "title": "نمط الوسيط",
+   "title_en": "Proxy Pattern",
+   "items": [
+    "وسيط يعترض",
+    "وتحكّم في السلوك",
+    "والهدف كما هو"
+   ],
+   "narration": "الوسيط كائن يقف أمام كائن آخر ويعترض عملياته: قراءة وكتابة واستدعاء. فتُضاف تحقّق أو تسجيل أو تحميل كسول دون أن يتغيّر الكائن الأصلي، ولا أن يعرف المستدعي أنّ بينه وبينه وسيطًا.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-proxy-pattern-p02",
+   "kicker": "الفكرة",
+   "title": "الفكرة",
+   "title_en": "The idea",
+   "items": [
+    "يغلّف الهدف",
+    "ويعترض العمليات",
+    "ثم يمرّرها"
+   ],
+   "narration": "الوسيط يغلّف الكائن الهدف ويستقبل العمليات قبله. فيمكنه أن يمرّرها كما هي، أو يعدّلها، أو يرفضها، أو يؤجّلها. والكائن الهدف لا يعرف بوجوده، ولا يتغيّر سطر فيه.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-proxy-pattern-p03",
+   "kicker": "الاستعمال",
+   "title": "أين يفيد",
+   "title_en": "Where it helps",
+   "items": [
+    "تحقّق من المدخلات",
+    "وتسجيل للعمليات",
+    "وتحميل عند أول طلب"
+   ],
+   "narration": "أشهر استعمالاته: التحقّق من القيم قبل تمريرها، وتسجيل ما يجري على الكائن، والتحميل الكسول حين لا يُجلب الشيء إلّا عند أوّل استعمال. وفي كلّها يُفصل السلوك العرضي عن الكائن نفسه.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-proxy-pattern-p04",
+   "kicker": "الانعكاس",
+   "title": "كائن Reflect",
+   "title_en": "Reflect",
+   "items": [
+    "يمرّر العملية الأصلية",
+    "ويقلّل الأخطاء",
+    "عند التعامل مع الهدف"
+   ],
+   "narration": "مع الوسيط يفيد كائن Reflect المدمج، فهو ينفّذ العملية على الهدف بالطريقة القياسية. فبدل أن تعيد كتابة المنطق، تمرّر العملية إليه، فيبقى السلوك الأصلي سليمًا ويسهل تصحيح الوسيط.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-proxy-pattern-p05",
+   "kicker": "المقايضات",
+   "title": "الثمن",
+   "title_en": "Tradeoffs",
+   "items": [
+    "قوة ومرونة",
+    "وكلفة صغيرة",
+    "وتصحيح أصعب"
+   ],
+   "narration": "الوسيط قويّ، لكنّه يضيف طبقة: كلّ عملية تمرّ به، والقراءة في الشيفرة تصير أطول، وتتبّع الخطأ يحتاج خطوة إضافية. فيُستعمل حين تكون الحاجة حقيقية، لا لأنّه ممكن.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-proxy-pattern-p06",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "نمط PRPL",
+   "title_en": "PRPL Pattern",
+   "byline": "نمط PRPL",
+   "url": "/book/patterns-dev/vanilla/prpl/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى نمط المفرد.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

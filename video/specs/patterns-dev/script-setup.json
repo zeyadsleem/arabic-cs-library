@@ -1,0 +1,85 @@
+{
+ "id": "patterns-dev/vue--script-setup",
+ "book": "patterns-dev",
+ "title": "<script setup> (إعداد السكربت)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--script-setup.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-script-setup-p01",
+   "title": "إعداد السكربت",
+   "title_en": "<script setup>",
+   "items": [
+    "صيغة مختصرة",
+    "وما تعلنه يصل",
+    "بلا إعادة"
+   ],
+   "narration": "إعداد السكربت صيغة تختصر المكوّن: ما تعلنه في السكربت يصل إلى القالب مباشرة، بلا دالة إعداد ولا إعادة كتابة. فتصغر الشيفرة، ويقلّ ما يُكتب مرّتين.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-script-setup-p02",
+   "kicker": "الاختصار",
+   "title": "إعداد السكربت",
+   "title_en": "Script setup",
+   "items": [
+    "إعلان مباشر",
+    "والقالب يراه",
+    "وبلا إعادة كتابة"
+   ],
+   "narration": "في هذه الصيغة تُعلن المتغيّرات والدوال في أعلى الملفّ، فيراها القالب بلا إعادة كتابتها في كائن. ويُصدَّر ما تريد أن يراه الأب صراحةً، فيبقى الحدّ بين الداخل والخارج واضحًا.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-script-setup-p03",
+   "kicker": "المقارنة",
+   "title": "مقابل دالة الإعداد",
+   "title_en": "Versus setup()",
+   "items": [
+    "أقل شيفرة",
+    "وأنواع أوضح",
+    "وأداء أفضل قليلًا"
+   ],
+   "narration": "مقابل الدالة التقليدية، الصيغة الجديدة أقلّ شيفرة وأوضح في الأنواع، وتُصرَّف إلى دالة إعداد في النهاية. والفروق الصغيرة في الأداء تأتي من أنّ المترجم يعرف ما يستعمله القالب بالضبط.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-script-setup-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "إدارة الحالة",
+   "title_en": "State Management",
+   "byline": "إدارة الحالة",
+   "url": "/book/patterns-dev/vue/state-management/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى إدارة الحالة.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

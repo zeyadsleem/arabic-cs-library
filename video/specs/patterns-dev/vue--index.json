@@ -1,0 +1,101 @@
+{
+ "id": "patterns-dev/vue--index",
+ "book": "patterns-dev",
+ "title": "Introduction (مقدمة)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--index.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-index-p01",
+   "title": "مقدمة",
+   "title_en": "Introduction",
+   "items": [
+    "إطار تقدّمي",
+    "يُتبنّى تدريجيًّا",
+    "وينمو مع الأدوات"
+   ],
+   "narration": "Vue إطار عمل تقدّمي بلغة جافاسكربت لبناء واجهات المستخدم، صُمّم ليُتبنّى تدريجيًّا: يبدأ بسيطًا كأيّ مكتبة، ثم ينمو مع أدوات التطوير الحديثة إلى تطبيق متكامل. وهذا القسم في أنماطه.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-index-p02",
+   "kicker": "المحتوى",
+   "title": "ما يغطيه القسم",
+   "title_en": "What it covers",
+   "items": [
+    "دوال التركيب",
+    "وإعداد السكربت",
+    "وإدارة الحالة"
+   ],
+   "narration": "يغطّي القسم الأنماط والسلوكيات الشائعة في Vue: دوال التركيب التي تجمع المنطق وتعيد استعماله، وإعداد السكربت الذي يختصر المكوّن، وإدارة الحالة بين المكوّنات، وأنماط العرض والتوفير والحقن.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-index-p03",
+   "kicker": "المبدأ",
+   "title": "الفكرة الجامعة",
+   "title_en": "The shared idea",
+   "items": [
+    "منطق يُجمع",
+    "وحالة تُمرَّر",
+    "ومكوّنات أصغر"
+   ],
+   "narration": "الفكرة الجامعة أنّ المنطق يُجمع في وحدة قابلة لإعادة الاستعمال، وأنّ الحالة تُمرَّر بصراحة إلى من يحتاجها، وأنّ المكوّنات تُقسَّم بحسب المسؤولية لا بحسب الشكل. وكلّ نمط بعد هذا تفصيل فيها.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "takeaway",
+   "id": "patterns-dev-index-p04",
+   "eyebrow": "الخلاصة",
+   "eyebrow_en": "The takeaway",
+   "title": "ما يبقى معك",
+   "title_en": "What stays with you",
+   "items": [
+    "اجمع المنطق",
+    "ومرّر الحالة بصراحة",
+    "وقسّم بالمسؤولية"
+   ],
+   "narration": "قبل الدخول في الأنماط: اجمع المنطق في مكان واحد، ومرّر الحالة بصراحة إلى من يحتاجها، وقسّم المكوّنات بحسب المسؤولية. وهذه القاعدة هي ما يُقاس عليه كلّ نمط في القسم.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-index-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "المكوّنات غير المتزامنة",
+   "title_en": "Async Components",
+   "byline": "المكوّنات غير المتزامنة",
+   "url": "/book/patterns-dev/vue/async-components/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم نبدأ بالمكوّنات كلبنات بناء.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

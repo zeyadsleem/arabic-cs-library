@@ -1,0 +1,100 @@
+{
+ "id": "patterns-dev/vanilla--prefetch",
+ "book": "patterns-dev",
+ "title": "Prefetch (الجلب المسبق)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Web performance (الأداء في الويب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vanilla--prefetch.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-prefetch-p01",
+   "title": "الجلب المسبق",
+   "title_en": "Prefetch",
+   "items": [
+    "تنزيل مسبق",
+    "في وقت الخمول",
+    "فيصير الطلب فوريًّا"
+   ],
+   "narration": "بين لحظة تحميل الصفحة ولحظة حاجة المستخدم إلى وحدة معيّنة تأخير محسوس. الجلب المسبق يستغلّ ذلك الوقت: ينزّل ما سيُحتاج قريبًا ويضعه في ذاكرة المتصفّح، فيصير الطلب لاحقًا فوريًّا.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prefetch-p02",
+   "kicker": "الفكرة",
+   "title": "الفكرة",
+   "title_en": "The idea",
+   "items": [
+    "وقت خامل",
+    "وتنزيل في الخلفية",
+    "وتخزين في المتصفح"
+   ],
+   "narration": "الجلب المسبق يستعمل وقت الخمول لتنزيل مورد يُتوقّع طلبه، ويبقى في ذاكرة المتصفّح حتى يُطلب. فلا ينتظر المستخدم عند الطلب، لأنّ التنزيل حدث سابقًا بلا أن يشعر.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prefetch-p03",
+   "kicker": "التقدير",
+   "title": "ماذا تجلب",
+   "title_en": "What to prefetch",
+   "items": [
+    "ما سيُطلب قريبًا",
+    "لا كل شيء",
+    "وإلّا ضاع الوقت"
+   ],
+   "narration": "الاختيار هو كلّ شيء: تجلب ما يُتوقّع طلبه قريبًا، كصفحة الرابط الذي يبدو أنّه المقصود. وإن جلبت كلّ شيء استهلكت نطاق المستخدم وشغلت المتصفّح بما قد لا يُطلب أبدًا.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prefetch-p04",
+   "kicker": "الحذر",
+   "title": "الحذر",
+   "title_en": "Caveats",
+   "items": [
+    "لا يضمن الترتيب",
+    "ويستهلك النطاق",
+    "وقِس الأثر"
+   ],
+   "narration": "الجلب المسبق لا يضمن أن يحدث قبل الحاجة، ولا يوفّر النطاق على من يدفع ثمناه. فيُستعمل باعتدال، ويُقاس أثره في الإنتاج، لأنّ ما يفيد على شبكة سريعة قد يضرّ على شبكة بطيئة.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-prefetch-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التحميل المسبق",
+   "title_en": "Preload",
+   "byline": "التحميل المسبق",
+   "url": "/book/patterns-dev/vanilla/preload/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى التحميل المسبق.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

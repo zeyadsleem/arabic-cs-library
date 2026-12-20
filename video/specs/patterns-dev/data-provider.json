@@ -1,0 +1,85 @@
+{
+ "id": "patterns-dev/vue--data-provider",
+ "book": "patterns-dev",
+ "title": "Data Provider Pattern (نمط مزوّد البيانات)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--data-provider.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-data-provider-p01",
+   "title": "نمط مزوّد البيانات",
+   "title_en": "Data Provider Pattern",
+   "items": [
+    "جلب في مكان واحد",
+    "وواجهة واحدة",
+    "والعرض نظيف"
+   ],
+   "narration": "نمط مزوّد البيانات يفصل الجلب عن العرض: مكوّن أو دالة تتولّى جلب البيانات وحالتها، وتعطي الباقي واجهة واحدة للقراءة والتحديث. فيبقى العرض نظيفًا ويتكرّر الجلب بلا تكرار.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-data-provider-p02",
+   "kicker": "النمط",
+   "title": "نمط مزوّد البيانات",
+   "title_en": "Data provider",
+   "items": [
+    "يجلب ويعالج",
+    "ويكشف حالة",
+    "ودالة تحديث"
+   ],
+   "narration": "المزوّد يتولّى الجلب ومعالجة الأخطاء وحالة التحميل، ويكشف ما يحتاجه العرض: البيانات، وهل تُحمّل، وهل فشلت، ودالة لإعادة الجلب. فلا يتكرّر منطق الشبكة في كلّ مكوّن يحتاج البيانات.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-data-provider-p03",
+   "kicker": "البديل",
+   "title": "دوال التركيب",
+   "title_en": "Composables",
+   "items": [
+    "دالة تعيد الحالة",
+    "وتُستعمل حيث شئت",
+    "بلا مكوّن وسيط"
+   ],
+   "narration": "في Vue يمكن أن يكون المزوّد دالة تركيب بدل مكوّن: تستدعيها في أيّ مكوّن، فتحصل على الحالة والدوال. وهذا أخفّ من مكوّن وسيط يغلّف الشجرة، ويعطي الفصل نفسه بلا طبقة إضافية.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-data-provider-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التوفير/الحقن",
+   "title_en": "Provide/Inject",
+   "byline": "التوفير/الحقن",
+   "url": "/book/patterns-dev/vue/provide-inject/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى المكوّنات الديناميكية.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

@@ -1,0 +1,145 @@
+{
+ "id": "patterns-dev/vanilla--prpl",
+ "book": "patterns-dev",
+ "title": "PRPL Pattern (نمط PRPL)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Web performance (الأداء في الويب)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vanilla--prpl.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-prpl-p01",
+   "title": "نمط PRPL",
+   "title_en": "PRPL Pattern",
+   "items": [
+    "أربعة أعمدة",
+    "لأول مسار",
+    "وأدواتها تغيّرت"
+   ],
+   "narration": "PRPL حزمة أفكار من عام 2016 لتحميل أوّل مسار بأسرع ما يمكن: ادفع ما يلزم، واعرض بسرعة، وخزّن مسبقًا، وحمّل الباقي عند الحاجة. الأفكار ما زالت صحيحة، لكنّ أدوات تنفيذها تغيّرت.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prpl-p02",
+   "kicker": "الأعمدة",
+   "title": "الأعمدة الأربعة",
+   "title_en": "The four pillars",
+   "items": [
+    "دفع ما يلزم",
+    "وعرض سريع",
+    "وتخزين وتحميل كسول"
+   ],
+   "narration": "الأعمدة أربعة: دفع الموارد الحرجة مع الاستجابة، وعرض المسار الأوّل بأسرع ما يمكن، وتخزين ما سيُحتاج مسبقًا، وتحميل الباقي عند الحاجة. وكلّها تخدم هدفًا واحدًا: أن يرى المستخدم شيئًا سريعًا.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prpl-p03",
+   "kicker": "الدفع",
+   "title": "الدفع",
+   "title_en": "Push",
+   "items": [
+    "دفع الخادم قديمًا",
+    "وتلميحات مبكرة اليوم",
+    "فلا ينتظر الاكتشاف"
+   ],
+   "narration": "كانت التوصية دفع الأنماط الحرجة والشيفرة الأولية مع استجابة الصفحة، فلا يضطر المتصفّح إلى اكتشافها وطلبها. وقد تغيّرت الأداة: دفع الخادم تراجع، وحلّت محلّه تلميحات مبكّرة ترسل قبل الجسم.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prpl-p04",
+   "kicker": "العرض",
+   "title": "العرض",
+   "title_en": "Render",
+   "items": [
+    "أسرع رسم ممكن",
+    "والمقياس تغيّر",
+    "إلى أكبر محتوى مرئي"
+   ],
+   "narration": "حرف العرض يعني إظهار المسار الأوّل بأسرع ما يمكن، والنصيحة لم تتغيّر. لكنّ المقياس تغيّر: لم يبقَ الهدف أن تصير الصفحة تفاعلية بسرعة، بل أن يظهر أكبر محتوى مرئي فيها مبكرًا.",
+   "duration": 22,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prpl-p05",
+   "kicker": "التخزين",
+   "title": "التخزين المسبق",
+   "title_en": "Pre-cache",
+   "items": [
+    "عامل الخدمة",
+    "والجلب المسبق",
+    "وحواف الشبكة"
+   ],
+   "narration": "العمود الثالث يستعمل وقت الخمول للتحضير للطلب التالي، بثلاث طبقات معًا: عامل خدمة يخزّن ما يحتاجه المسار التالي، وجلب مسبق للموارد المرجّحة، وحواف شبكة قريبة من المستخدم.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prpl-p06",
+   "kicker": "الكسل",
+   "title": "التحميل الكسول",
+   "title_en": "Lazy-load",
+   "items": [
+    "أصعب الأعمدة سابقًا",
+    "وأسهلها اليوم",
+    "بأوليات المنصة"
+   ],
+   "narration": "كان التحميل الكسول أكثر الأعمدة تطلبًا للعمل: تقسيم الشيفرة حسب المسار واستيرادات ديناميكية. واليوم تكفي أوليات المنصّة في معظم الحالات، فصار تنفيذه أبسط ممّا كان.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-prpl-p07",
+   "kicker": "الحكم",
+   "title": "هل ما زال صالحًا",
+   "title_en": "Is PRPL still right",
+   "items": [
+    "كل فكرة صحيحة",
+    "والحزمة قديمة",
+    "والهيكل تراجع"
+   ],
+   "narration": "يمكن فهم PRPL كحزمة أفكار من عام 2016، كلّ فكرة منها ما زالت صحيحة منفردة، لكنّ الحزمة نفسها تبدو قديمة: هيكل التطبيق تراجع، وبعض الأدوات زالت. فخُذ الأفكار واترك الشكل.",
+   "duration": 21,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-prpl-p08",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "التقسيم حسب المسار",
+   "title_en": "Route Based Splitting",
+   "byline": "التقسيم حسب المسار",
+   "url": "/book/patterns-dev/vanilla/route-based/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى انتقالات العرض.",
+   "duration": 5,
+   "reveal_at": "auto"
+  }
+ ]
+}

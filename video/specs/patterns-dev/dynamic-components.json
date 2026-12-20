@@ -1,0 +1,85 @@
+{
+ "id": "patterns-dev/vue--dynamic-components",
+ "book": "patterns-dev",
+ "title": "Dynamic Components (المكوّنات الديناميكية)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--dynamic-components.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-dynamic-components-p01",
+   "title": "المكوّنات الديناميكية",
+   "title_en": "Dynamic Components",
+   "items": [
+    "مكوّن بحسب قيمة",
+    "وتبديل بلا توجيه",
+    "وحالة تُحفظ"
+   ],
+   "narration": "أحيانًا يكون المكوّن نفسه متغيّرًا: تبويب يعرض واحدًا من عدّة مكوّنات، أو خطوة تُبدّل شاشتها. Vue يتيح تركيب مكوّن بحسب قيمة، مع الحفاظ على حالة ما تريد إبقاءه.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-dynamic-components-p02",
+   "kicker": "الفكرة",
+   "title": "الفكرة",
+   "title_en": "The idea",
+   "items": [
+    "خاصية تحمل اسمًا",
+    "والقالب يركّب",
+    "فلا شروط متعددة"
+   ],
+   "narration": "بدل سلسلة من الشروط في القالب، تحمل خاصية واحدة اسم المكوّن المطلوب، والقالب يركّبه. فيبقى القالب قصيرًا، ويُضاف مكوّن جديد إلى القائمة بلا تعديل الشروط كلّها.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-dynamic-components-p03",
+   "kicker": "الحالة",
+   "title": "الحفاظ على الحالة",
+   "title_en": "Preserving state",
+   "items": [
+    "التبديل يهدم المكوّن",
+    "فقد تفقد حالته",
+    "إلّا أن تُبقيها"
+   ],
+   "narration": "التبديل الافتراضي يهدم المكوّن القديم فيفقد حالته. وإذا أردت أن تبقى، تُبقي المكوّن حيًّا داخل غلاف يخزّنه. وهذا يفيد في التبويبات: تعود إلى تبويب فتجد ما كتبته فيه.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-dynamic-components-p04",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "دوال العرض",
+   "title_en": "Render functions",
+   "byline": "دوال العرض",
+   "url": "/book/patterns-dev/vue/render-functions/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "ثم ننتقل إلى المكوّنات غير المتزامنة.",
+   "duration": 6,
+   "reveal_at": "auto"
+  }
+ ]
+}

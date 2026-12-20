@@ -1,0 +1,100 @@
+{
+ "id": "patterns-dev/vue--state-management",
+ "book": "patterns-dev",
+ "title": "State Management (إدارة الحالة)",
+ "head_left": "Patterns.dev — Web Design Patterns (أنماط تصميم تطبيقات الويب)",
+ "head_right": "Vue patterns (أنماط Vue)",
+ "voice": {
+  "name": "Achird",
+  "register": "فصحى تعليمية هادئة"
+ },
+ "fps": 30,
+ "size": [
+  1920,
+  1080
+ ],
+ "poster": {
+  "scene": 0
+ },
+ "provenance": {
+  "page": "content/patterns-dev/vue--state-management.md",
+  "page_commit": "97b2d56272de2d1f80ed37b62c3268f5dbe83002",
+  "narration_source": "Written for this lesson from that page's own content; voiced by Achird through the main agent"
+ },
+ "version": 1,
+ "scenes": [
+  {
+   "template": "title",
+   "id": "patterns-dev-state-management-p01",
+   "title": "إدارة الحالة",
+   "title_en": "State Management",
+   "items": [
+    "أين تعيش الحالة",
+    "من الخصائص إلى المخزن",
+    "ثم مكتبة"
+   ],
+   "narration": "حين تتشارك مكوّنات عدّة الحالة نفسها، يبدأ السؤال: أين تعيش؟ يمرّ الجواب بثلاث درجات: خصائص وأحداث، ثم مخزن بسيط، ثم مكتبة إدارة حالة كاملة.",
+   "duration": 17,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-state-management-p02",
+   "kicker": "الأساس",
+   "title": "الخصائص والأحداث",
+   "title_en": "Props and events",
+   "items": [
+    "الأب يمرّر",
+    "والابن يصدر",
+    "فتصعد التغييرات"
+   ],
+   "narration": "أبسط صورة: الأب يمرّر الحالة كخصائص، والابن يصدر حدثًا حين يريد تغييرها، فيتولّى الأب التغيير. يعمل جيّدًا حين تكون الشجرة قريبة، ويصير متعبًا حين تبعد المسافة.",
+   "duration": 18,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-state-management-p03",
+   "kicker": "المخزن",
+   "title": "إدارة بسيطة",
+   "title_en": "Simple state management",
+   "items": [
+    "كائن تفاعلي مشترك",
+    "يُستورد حيث يلزم",
+    "بلا مكتبة"
+   ],
+   "narration": "الدرجة الثانية كائن تفاعلي في وحدة مستقلّة، يستورده من يحتاجه ويقرأ منه أو يكتب فيه. وهذا يكفي في كثير من التطبيقات، ويكفّ عن تمرير الخصائص عبر طبقات لا تستهلكها.",
+   "duration": 20,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "section",
+   "id": "patterns-dev-state-management-p04",
+   "kicker": "المكتبة",
+   "title": "مكتبة الحالة",
+   "title_en": "Pinia",
+   "items": [
+    "مخازن منظّمة",
+    "وأدوات تطوير",
+    "وقواعد أوضح"
+   ],
+   "narration": "الدرجة الثالثة مكتبة إدارة حالة كاملة، تنظّم المخازن وتمنح أدوات تطوير وتسجيلًا للتغييرات وقواعد أوضح للكتابة. وتُختار حين تكبر الحالة وتتعدّد مصادرها، لا لمجرّد أنّها الطريقة الشائعة.",
+   "duration": 19,
+   "reveal_at": "auto"
+  },
+  {
+   "template": "closing",
+   "id": "patterns-dev-state-management-p05",
+   "eyebrow": "التالي",
+   "eyebrow_en": "Next",
+   "title": "أتممت الكتاب",
+   "title_en": "You finished the book",
+   "byline": "Patterns.dev",
+   "url": "/book/patterns-dev/",
+   "note": "Patterns.dev — Lydia Hallie & Addy Osmani (CC BY-NC 4.0) · creativecommons.org/licenses/by-nc/4.0",
+   "narration": "بهذا يكتمل القسم: من المكوّن إلى الحالة المشتركة.",
+   "duration": 7,
+   "reveal_at": "auto"
+  }
+ ]
+}
